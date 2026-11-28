@@ -918,6 +918,7 @@
 ## Funciones y herramientas avanzadas <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
 * [Explorador de gráficos de conocimiento](advanced-functions-and-tools/knowledge-graph-explorer.md)
+* [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
 * [AI Workforce](advanced-functions-and-tools/ai_workforce/README.md)
   * [Conectar AI Workforce con Teams y Discord](advanced-functions-and-tools/ai-workforce-chat-connections.md)
   * [Revisar lo que ha aprendido un agente de IA](advanced-functions-and-tools/ai-workforce-agent-memory.md)

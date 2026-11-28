@@ -44,7 +44,7 @@ The two specialist agents only help on knowledge bases that have the matching in
 
 ## What is not available
 
-* An **own search provider with your own key** for web search is planned and not yet available. Web search itself is optional and off by default: see [Web search](web-search.md). <!-- web search: admin switch under Functions, default off; DocOperator route without key, best effort -->
+* An **own search provider with your own key** for web search is planned and not yet available. Web search itself is optional and off by default: see [Switch on and control web search](web-search-admin.md) and [Use web search in the assistant](web-search-use.md). <!-- web search: admin switch under Functions, default off; DocOperator route without key, best effort -->
 * The agents do not run code in a sandbox, do not use chat channels and do not use your own language models. See [What it can and cannot do](what-it-can-and-cannot-do.md).
 
 ## How to recognize an agent in the list

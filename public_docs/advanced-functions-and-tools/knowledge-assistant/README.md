@@ -53,6 +53,7 @@ Lesen Sie [Was er kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie s
 | --- | --- |
 | [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) | Klickweg für jede Aufgabe: einrichten, hochladen, fragen, Quellen prüfen, Wissensdatenbanken verwalten |
 | [Den richtigen Agenten wählen](choose-the-right-agent.md) | Die integrierten Agenten verstehen und den passenden für Ihre Frage wählen |
+| [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md) | Fragen, warum Menge, Einheit oder Preis einer Rechnung von Bestellung, Wareneingang und Frachtbrief abweichen, und die Antwort lesen |
 | [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) | Fragen, warum eine Rechnung zu spät bezahlt wurde, und die Antwort mit Tagen je Schritt lesen |
 | [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md) | Administratoren: die Funktion pro Organisation einschalten und prüfen |
 | [Fehlerbehebung](troubleshooting.md) | Ein Symptom nachschlagen und die passende Maßnahme finden |

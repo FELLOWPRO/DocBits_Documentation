@@ -56,6 +56,7 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
+| [Set up unit of measure reconcile](uom-reconcile-setup.md) | Administrators: switch on the function per organization, check master data and tolerances |
 | [Troubleshooting](troubleshooting.md) | Look up a symptom and the action that helps |
 | [What it can and cannot do](what-it-can-and-cannot-do.md) | Understand the limits and what has been tested |
 | [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information, read the sources and know the limits |

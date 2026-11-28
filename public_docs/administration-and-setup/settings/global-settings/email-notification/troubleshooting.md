@@ -1,6 +1,6 @@
 # Troubleshooting
 
-These are some tips and additional delayed notification troubleshooting steps you can take to resolve delays in notification delivery:
+These tips and additional troubleshooting steps help you resolve delays in notification delivery:
 
 ## Delayed notifications:
 

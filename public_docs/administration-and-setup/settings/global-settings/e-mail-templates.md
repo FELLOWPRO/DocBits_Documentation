@@ -2,7 +2,7 @@
 
 ## **Overview**
 
-Email Templates let you customize the automated emails that DocBits sends — for example approval reminders or error notifications. A template defines the subject line and body, and can include dynamic fields (e.g. `{{InvoiceNumber}}`), images and rich-text formatting.
+Email Templates let you customize the automated emails that DocBits sends — for example approval reminders or error notifications. A template defines the subject line and body, and can include dynamic fields (e.g. `{{invoice_id}}`), images and rich-text formatting.
 
 ## **Accessing Email Templates**
 

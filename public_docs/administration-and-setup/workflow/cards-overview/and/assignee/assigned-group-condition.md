@@ -29,7 +29,7 @@ This workflow card executes operations based on whether a task or document is as
 
 **User Interactions:**
 
-* **Setup and Configuration:**&#x55;sers configure the card by selecting an operator and specifying the relevant groups from the Groups List. Setup should be user-friendly and intuitive to accommodate selections from potentially large group bases.
+* **Setup and Configuration:** Users configure the card by selecting an operator and specifying the relevant groups from the Groups List. Setup should be user-friendly and intuitive to accommodate selections from potentially large group bases.
 * **Monitoring and Reporting:**\
   The system should provide functionality to monitor and report on the operations triggered by this card, offering insights into assignment accuracy and process efficiency.
 * **Error Handling and Notifications:**\

@@ -93,7 +93,7 @@ To get this behaviour on an existing workflow, replace the version 3 card with a
 
 Version 2 also compares per charge and combines the results document-wide with the **Any / All** setting, but it has no case classification, which changes what happens whenever charges are not present on both sides:
 
-* Version 2 has no **Missing Data Behaviour** option. Its sentence ends after the tolerance type.
+* Version 2 has no **Missing Data Behaviour** option; its settings end after the tolerance type.
 * Version 2 does not sort the matched lines, so it does not recognise a charge that exists on one side only. It compares the amount that is there against the 0.00 held for the missing side, and the operator decides: **Within** is not satisfied and the workflow stops, **Outside** is satisfied and the workflow continues. The card log shows the comparison against 0.00.
 * With no charges on either side there is nothing for version 2 to compare, so it reports missing data instead of treating the absence on both sides as agreement.
 

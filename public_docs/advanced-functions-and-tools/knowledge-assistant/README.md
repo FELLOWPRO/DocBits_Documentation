@@ -53,6 +53,7 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | --- | --- |
 | [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task: set up, upload, ask, check sources, manage knowledge bases |
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
+| [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
 | [Troubleshooting](troubleshooting.md) | Look up a symptom and the action that helps |

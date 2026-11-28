@@ -934,6 +934,7 @@
 * [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [Tasks and where to find them](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Choose the right agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Have unit of measure differences explained in the chat](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)
   * [Have invoice processing times explained in the chat](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times.md)
   * [Set up invoice processing times](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup.md)
   * [Troubleshooting](advanced-functions-and-tools/knowledge-assistant/troubleshooting.md)

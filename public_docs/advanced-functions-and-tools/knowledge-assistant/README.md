@@ -47,6 +47,8 @@ Lesen Sie [Was er kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie s
 | --- | --- |
 | [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) | Klickweg für jede Aufgabe: einrichten, hochladen, fragen, Quellen prüfen, Wissensdatenbanken verwalten |
 | [Den richtigen Agenten wählen](choose-the-right-agent.md) | Die integrierten Agenten verstehen und den passenden für Ihre Frage wählen |
+| [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) | Fragen, warum eine Rechnung zu spät bezahlt wurde, und die Antwort mit Tagen je Schritt lesen |
+| [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md) | Administratoren: die Funktion pro Organisation einschalten und prüfen |
 | [Fehlerbehebung](troubleshooting.md) | Ein Symptom nachschlagen und die passende Maßnahme finden |
 | [Was er kann und was nicht](what-it-can-and-cannot-do.md) | Grenzen verstehen und wissen, was getestet wurde |
 | [Websuche](web-search.md) | Die optionale Websuche einschalten und Rückfrage, Datenschutz und Grenzen verstehen |

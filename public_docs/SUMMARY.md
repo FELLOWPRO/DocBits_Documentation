@@ -929,6 +929,8 @@
 * [Wissensassistent](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [Aufgaben und wo Sie sie finden](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Den richtigen Agenten wählen](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Rechnungs-Durchlaufzeiten im Chat erklären lassen](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times.md)
+  * [Rechnungs-Durchlaufzeiten einrichten](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup.md)
   * [Fehlerbehebung](advanced-functions-and-tools/knowledge-assistant/troubleshooting.md)
   * [Was er kann und was nicht](advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do.md)
   * [Websuche](advanced-functions-and-tools/knowledge-assistant/web-search.md)

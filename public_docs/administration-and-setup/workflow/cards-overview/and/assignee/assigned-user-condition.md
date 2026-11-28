@@ -43,7 +43,7 @@ The "Assigned User Condition" workflow card is a critical tool for managing docu
 
 **When to use:** Continue only when a document is assigned to an approved reviewer.
 
-**Configuration:** Select is-one-of and the configured demo users `Demo Reviewer A` and `Demo Reviewer B`.
+**Configuration:** Select the **IS** operator and the configured demo users `Demo Reviewer A` and `Demo Reviewer B`.
 
 **Expected result and counterexample:** A document assigned to `Demo Reviewer B` passes; one assigned to a different user fails.
 

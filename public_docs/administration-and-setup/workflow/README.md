@@ -81,7 +81,7 @@ Card SDK is for custom extensions. Here developers can use a template, upload a 
 
 **Preparation checklist**
 
-Before building, I confirm the organization, access, required license, document fields and intended result. I decide whether a linear rule is enough. The next lesson builds a Standard Workflow step by step.
+Before building, I confirm the organization, access, required license, document fields and intended result. I decide whether a linear rule is enough. The next lesson shows how to build a Standard Workflow step by step.
 
 </details>
 

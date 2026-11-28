@@ -43,7 +43,7 @@ The "Single Assigned User Condition" workflow card is essential for precise, use
 
 **When to use:** Handle the queue of one particular reviewer.
 
-**Configuration:** Select the equals operator and `Demo Reviewer A`.
+**Configuration:** Select the **IS** operator and `Demo Reviewer A`.
 
 **Expected result and counterexample:** A document assigned to that user passes; another assigned user fails.
 

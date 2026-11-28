@@ -42,7 +42,7 @@ Use **Status** to check whether a document has a chosen status or whether its st
 
 ## Table
 
-These cards examine document table rows. The visible options include date checks, text patterns, shelf life, and comparisons between columns. Select the **Table name** and **Column Name** before choosing an operator or pattern. See [Table](table/).
+These cards examine document table rows. The visible options include date checks, text patterns, shelf life, and comparisons between columns. Select the table name and the column name before choosing an operator or pattern. See [Table](table/).
 
 <figure><img src="../../../../.gitbook/assets/prior-u041-en.png" alt="Data-table conditions."><figcaption><p>Data-table conditions.</p></figcaption></figure>
 

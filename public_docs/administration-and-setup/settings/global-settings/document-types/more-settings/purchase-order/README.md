@@ -16,7 +16,7 @@ Begin met de matchingregels en toleranties en pas daarna het gedrag rond matchin
 
 * [Regels voor het matchen van inkooporders](purchase-order-matching-rules.md) en [Aankooporder tolerantie-instellingen / Extra aankooporder tolerantie](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) bepalen hoe factuur- en inkooporderregels worden vergeleken.
 * [Opties voor Auto Match & Export](auto-match-and-export-options.md), [Export niet gematchte PO-regels](export-not-matched-po-lines.md) en [Alternatieve export](alternate-export.md) behandelen wat er na een match gebeurt.
-* [Exporthoeveelheid in basiseenheid](export-quantity-in-base-unit-of-measure.md) rekent de geëxporteerde hoeveelheid en eenheidsprijs om naar de basiseenheid, voor de Infor LN-export.
+* [Exporthoeveelheid in basiseenheid](export-quantity-in-base-unit-of-measure.md) rekent de geëxporteerde hoeveelheid en eenheidsprijs om naar de basiseenheid, voor de Infor ERP / SAP-export.
 * [PO-tabel in Layout Builder](po-table-in-layout-builder.md), [Status van geconsumeerde PO-regel](consumed-po-line-status.md) en [Bereken PO-eenheidsprijs](calculate-po-unit-price.md) wijzigen wat gebruikers in de matchingweergave zien.
 * [Automatische controle op PO-updates](auto-check-for-po-updates.md), [PO-uitschakelstatussen](purchase-order-disable-statuses.md) en [De inkooporderstatus van het document bijwerken](update-document-purchase-order-status.md) bepalen hoe inkoopordergegevens en statussen actueel blijven.
 * [Mapping van leveranciersartikelnummers: beheerdersdocumentatie](supplier-item-number-map-admin-documentation.md) en de algemene pagina [Inkooporder](purchase-order.md) geven meer achtergrond.

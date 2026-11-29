@@ -1,6 +1,6 @@
 # Problemen oplossen
 
-Dit zijn enkele tips en aanvullende stappen voor het oplossen van problemen met vertraagde meldingen die u kunt nemen om vertragingen in de levering van meldingen op te lossen:
+Deze tips en aanvullende stappen voor probleemoplossing helpen u vertragingen in de levering van meldingen op te lossen:
 
 ## Vertraagde meldingen:
 

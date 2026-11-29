@@ -9,7 +9,7 @@ Derselbe Bedingungseditor wird in allen drei Regelfunktionen verwendet:
 | Funktion | Bezeichnung im Editor | Wenn die Bedingung zutrifft … | Wenn sie nicht zutrifft … | Wenn sie leer bleibt … |
 | --- | --- | --- | --- | --- |
 | [Benutzerdefinierte Validierungsregeln](custom-validation-rules.md) | Schritt 2 **Applies when** | wird die Prüfung aus Schritt 3 ausgeführt | wird die Regel übersprungen – kein Fehler, keine Warnung | wird die Prüfung für jedes Dokument ausgeführt |
-| [Transformationsregeln](transformation-rules.md) | Schritt 2 **When it runs** → **Only when…** | ändert die Pipeline den Wert | bleibt der Wert unverändert | wählen Sie **Always**: Die Regel läuft für jedes Dokument |
+| [Transformationsregeln](transformation-rules/) | Schritt 2 **When it runs** → **Only when…** | ändert die Pipeline den Wert | bleibt der Wert unverändert | wählen Sie **Always**: Die Regel läuft für jedes Dokument |
 | [Layout-Auswahlregeln](layout-manager/layout-selection-rules.md) | Schritt 2 **Applies when** | erhält das Dokument das Layout dieser Regel (die erste Übereinstimmung gewinnt) | probiert DocBits die nächste Regel | passt die Regel bei ihrer Priorität auf jedes Dokument |
 
 Lernen Sie es einmal hier, dann können Sie es überall anwenden.

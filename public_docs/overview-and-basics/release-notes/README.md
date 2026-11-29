@@ -34,7 +34,7 @@ Wählen Sie einen Release-Kanal, um zu sehen, welche Änderungen für Ihr Team r
 
 ### Anleitungen zur Einrichtung von Regeln
 
-* [**Transformationsregeln**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md): Extrahierte Werte bereinigen und umschreiben, eine Schrittsequenz erstellen und das Ergebnis in der Vorschau prüfen. **Ansehen:** [Video ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/de.mp4).
+* [**Transformationsregeln**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/): Extrahierte Werte bereinigen und umschreiben, eine Schrittsequenz erstellen und das Ergebnis in der Vorschau prüfen. **Ansehen:** [Video ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/de.mp4).
 * [**Benutzerdefinierte Validierungsregeln**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md): Definieren Sie Prüfungen für Felder und Tabellenzeilen, wählen Sie Bedingungen und Schweregrade aus und testen Sie Ihre Regeln. **Video:** [Video ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/de.mp4).
 * [**Bestellabgleichregeln**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md): Konfigurieren Sie Abgleicharten, Toleranzen und Ausführungsreihenfolge und verwalten Sie Regelversionen. **Zugehöriges Video — Die richtige Automatisierung wählen:** [Video ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/de.mp4).
 

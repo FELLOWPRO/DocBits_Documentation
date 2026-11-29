@@ -10,7 +10,7 @@ DocBits bietet mehrere Möglichkeiten, Dokumente zu ändern, zu prüfen und weit
 
 | Ich möchte … | Verwenden | Warum |
 | --- | --- | --- |
-| Einen Wert bereinigen oder umschreiben (Trimmen, Präfix, Datumsformat, Einheiten-Mapping, Standardwert) | [Transformationsregeln](settings/global-settings/document-types/transformation-rules.md) | Kein Code, Live-Vorschau, läuft bei jedem Durchlauf und jedem Speichern |
+| Einen Wert bereinigen oder umschreiben (Trimmen, Präfix, Datumsformat, Einheiten-Mapping, Standardwert) | [Transformationsregeln](settings/global-settings/document-types/transformation-rules/) | Kein Code, Live-Vorschau, läuft bei jedem Durchlauf und jedem Speichern |
 | Sicherstellen, dass Daten vollständig und plausibel sind, und Dokumente stoppen, bei denen das nicht der Fall ist | [Benutzerdefinierte Validierungsregeln](settings/global-settings/document-types/custom-validation-rules.md) | Deklarative Prüfungen, Error oder Warning, blockiert den Auto-Export |
 | Rechnungspositionen mit Bestellpositionen abgleichen | [PO-Abgleichsregeln](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Regelwerke mit Toleranzen, Fallbacks und einem visuellen Diagramm |
 | Etwas tun, das eine Regel nicht ausdrücken kann: ein Lookup, eine Berechnung über Felder und Tabellen, eine Aufgabe, eine Statusänderung zu einem exakten Zeitpunkt | [Skript](settings/global-settings/document-types/script/README.md) | Python an 13 Auslösepunkten im Ablauf |
@@ -74,7 +74,7 @@ Ein Workflow, der ein Feld schreibt, verhält sich wie eine Person, die das Doku
 * **Sie laufen** beim ersten Transformationsdurchlauf, in einem optionalen Durchlauf nach dem Stammdaten-Lookup, erneut nach dem Bestellabgleich und bei jedem Speichern. Der Validierungsbildschirm zeigt eine Vorschau.
 * **Sie können** Kopffelder, Tabellenspalten und -zeilen sowie die Unterorganisation ändern. Jede Regel lässt sich auf bestimmte Lieferanten oder Bedingungen beschränken.
 * **Sie können nicht** ein Dokument stoppen, andere Systeme aufrufen, Stammdaten-Lookups verwenden oder Aufgaben erstellen. Eine Regel, die sich nicht anwenden lässt, belässt den Wert unverändert.
-* **Mehr dazu:** [Transformationsregeln](settings/global-settings/document-types/transformation-rules.md)
+* **Mehr dazu:** [Transformationsregeln](settings/global-settings/document-types/transformation-rules/)
 
 ### Benutzerdefinierte Validierungsregeln
 
@@ -149,7 +149,7 @@ Ein Workflow, der ein Feld schreibt, verhält sich wie eine Person, die das Doku
 
 ## Verwandte Seiten
 
-* [Transformationsregeln](settings/global-settings/document-types/transformation-rules.md)
+* [Transformationsregeln](settings/global-settings/document-types/transformation-rules/)
 * [Benutzerdefinierte Validierungsregeln](settings/global-settings/document-types/custom-validation-rules.md)
 * [PO-Abgleichsregeln](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Skript](settings/global-settings/document-types/script/README.md)

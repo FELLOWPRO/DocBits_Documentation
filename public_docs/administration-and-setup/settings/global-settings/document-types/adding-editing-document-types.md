@@ -29,7 +29,7 @@ Suchen Sie die Karte des Typs unter **Standard-Dokumenttypen** oder **Benutzerde
 | **Felder** | Öffnet die Feldkonfiguration. Siehe [Hinzufügen und Bearbeiten von Feldern](fields/adding-and-editing-fields.md). |
 | **Tabellen** | Öffnet die Tabellenspalten für diesen Dokumenttyp. |
 | **Validierungsregeln** | Öffnet die [benutzerdefinierten Validierungsregeln](custom-validation-rules.md) dieses Dokumenttyps. Wird angezeigt, wenn der Regelmanager verfügbar ist. |
-| **Transformationsregeln** | Öffnet die [Transformationsregeln](transformation-rules.md) dieses Dokumenttyps. Wird angezeigt, wenn der Regelmanager verfügbar ist. |
+| **Transformationsregeln** | Öffnet die [Transformationsregeln](transformation-rules/) dieses Dokumenttyps. Wird angezeigt, wenn der Regelmanager verfügbar ist. |
 | **Skripte** | Öffnet die Verarbeitungsskripte, wenn diese Funktion verfügbar ist. |
 | **Modell Training** | Öffnet Trainingsdaten und Modelloptionen. |
 | **E-Doc** | Öffnet die E-Dokument-Einstellungen, sofern verfügbar. Siehe [E-Dokumente](edi/README.md). |

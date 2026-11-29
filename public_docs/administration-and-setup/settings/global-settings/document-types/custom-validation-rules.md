@@ -310,6 +310,6 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 ## Verwandte Themen
 
 * [Rule Conditions (Applies when)](rule-conditions-applies-when.md): Bedingungen im Detail
-* [Transformationsregeln](transformation-rules.md): Werte korrigieren, bevor sie validiert werden
+* [Transformationsregeln](transformation-rules/): Werte korrigieren, bevor sie validiert werden
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md): das Layout wählen, das ein Dokument verwendet
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md): Validierungseinstellungen pro Feld

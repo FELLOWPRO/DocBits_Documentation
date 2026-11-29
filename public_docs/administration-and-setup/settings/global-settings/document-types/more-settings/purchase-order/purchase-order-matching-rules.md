@@ -118,7 +118,7 @@ Vergleichen Sie sie mit `==`, `!=`, `>`, `>=`, `<`, `<=` und kombinieren Sie meh
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — wann immer etwas abgeglichen werden soll.
 
 {% hint style="warning" %}
-Aktivierungsbedingungen sind der häufigste Grund, warum eine Regel „nichts tut“. Eine Regel Abgleich auf den Gesamtbetrag mit der Bedingung `[[count(table_lines)]] > 1` läuft nie für eine einzeilige Rechnung — und eine [Transformationsregel](../../transformation-rules.md), die die Rechnung in eine Gesamtposition zusammenfasst, erzeugt genau ein solches Dokument. Prüfen Sie die Zählwerte im Matching-Verlauf, bevor Sie die Regel selbst ändern.
+Aktivierungsbedingungen sind der häufigste Grund, warum eine Regel „nichts tut“. Eine Regel Abgleich auf den Gesamtbetrag mit der Bedingung `[[count(table_lines)]] > 1` läuft nie für eine einzeilige Rechnung — und eine [Transformationsregel](../../transformation-rules/), die die Rechnung in eine Gesamtposition zusammenfasst, erzeugt genau ein solches Dokument. Prüfen Sie die Zählwerte im Matching-Verlauf, bevor Sie die Regel selbst ändern.
 {% endhint %}
 
 #### Spaltenvergleich (Matching-Kriterien)
@@ -211,7 +211,7 @@ Das definierte Regelwerk steuert direkt die Effizienz und Integrität des PO-Mat
 ## Weitere Einflussfaktoren auf das Ergebnis
 
 * **Wann der Abgleich läuft:** Während der Dokumentenverarbeitung, wenn ein Benutzer auf **Automatischer PO-Abgleich** klickt, und **bei jedem Speichern**, bei dem sich die Bestellnummer geändert hat oder zuvor nie abgefragt wurde (zum Beispiel wenn Stammdaten sie nachträglich gefüllt haben). Ein Speichern überschreibt niemals einen bereits bestehenden Abgleich.
-* [**Transformationsregeln**](../../transformation-rules.md) laufen vor dem Abgleich und können die Positionen verändern — und damit die Zeilenzahlen, auf die sich die Aktivierungsbedingungen beziehen. Eine Tabellenregel, die die Positionen neu aufbaut, behält einen bestehenden Abgleich bei, solange die Positionen gleich bleiben; ersetzt sie abgeglichene Positionen, wird der Abgleich gelöscht und der Name der Regel als Grund angezeigt.
+* [**Transformationsregeln**](../../transformation-rules/) laufen vor dem Abgleich und können die Positionen verändern — und damit die Zeilenzahlen, auf die sich die Aktivierungsbedingungen beziehen. Eine Tabellenregel, die die Positionen neu aufbaut, behält einen bestehenden Abgleich bei, solange die Positionen gleich bleiben; ersetzt sie abgeglichene Positionen, wird der Abgleich gelöscht und der Name der Regel als Grund angezeigt.
 * [**Berechnung des PO-Einzelpreises**](calculate-po-unit-price.md) ändert, welchen Stückpreis die Regeln auf der Bestellseite vergleichen.
 * [**Toleranzeinstellungen**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) und [**deaktivierte Status**](purchase-order-disable-statuses.md) bestimmen, wie streng der Vergleich ist und welche Bestellpositionen überhaupt angeboten werden.
 

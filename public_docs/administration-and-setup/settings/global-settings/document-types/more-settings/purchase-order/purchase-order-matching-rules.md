@@ -118,7 +118,7 @@ Compare-as com `==`, `!=`, `>`, `>=`, `<`, `<=` e combine várias condições co
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — sempre que houver algo para corresponder.
 
 {% hint style="warning" %}
-As condições de ativação são o motivo mais comum pelo qual uma regra "não faz nada". Uma regra de partida no total com a condição `[[count(table_lines)]] > 1` nunca é executada para uma fatura de uma linha — e uma [regra de transformação](../../transformation-rules.md) que reduz a fatura a uma única linha de total produz exatamente esse tipo de documento. Verifique as contagens no histórico de correspondência antes de alterar a própria regra.
+As condições de ativação são o motivo mais comum pelo qual uma regra "não faz nada". Uma regra de partida no total com a condição `[[count(table_lines)]] > 1` nunca é executada para uma fatura de uma linha — e uma [regra de transformação](../../transformation-rules/) que reduz a fatura a uma única linha de total produz exatamente esse tipo de documento. Verifique as contagens no histórico de correspondência antes de alterar a própria regra.
 {% endhint %}
 
 #### Comparação de Colunas (Critérios de Correspondência)
@@ -211,7 +211,7 @@ O conjunto de regras definido governa diretamente a eficiência e a integridade 
 ## O que mais influencia o resultado
 
 * **Quando a correspondência é executada:** durante o processamento do documento, quando um usuário clica em **Correspondência automática de PO**, e **a cada salvamento** em que o número do pedido de compra mudou ou nunca foi consultado antes (por exemplo, quando os dados mestres o preencheram após o processamento). Um salvamento nunca sobrescreve uma correspondência que já existe.
-* [**Regras de transformação**](../../transformation-rules.md) são executadas antes da correspondência e podem alterar os itens de linha — e com eles as contagens de linhas que as condições de ativação observam. Uma regra de tabela que reconstrói as linhas mantém uma correspondência existente enquanto as linhas permanecerem as mesmas; se substituir linhas correspondidas, a correspondência é descartada e o nome da regra é mostrado como motivo.
+* [**Regras de transformação**](../../transformation-rules/) são executadas antes da correspondência e podem alterar os itens de linha — e com eles as contagens de linhas que as condições de ativação observam. Uma regra de tabela que reconstrói as linhas mantém uma correspondência existente enquanto as linhas permanecerem as mesmas; se substituir linhas correspondidas, a correspondência é descartada e o nome da regra é mostrado como motivo.
 * [**Calcular preço unitário do pedido de compra**](calculate-po-unit-price.md) altera qual preço unitário as regras comparam no lado do pedido de compra.
 * [**Configurações de tolerância**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) e [**status desativados**](purchase-order-disable-statuses.md) decidem quão rigorosa é a comparação e quais linhas do pedido de compra são oferecidas.
 

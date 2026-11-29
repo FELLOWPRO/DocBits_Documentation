@@ -88,7 +88,7 @@ Três cartões ficam logo abaixo do cartão Ordem de compra:
 
 * **Gerenciar layouts** ativa a visão geral do Gerenciar layouts para este tipo de documento. Veja o [Layout Manager](../layout-manager/README.md).
 * **Regras de Validação Personalizadas** ativa suas próprias regras de validação. **Gerenciar regras de validação** as abre. Veja [Regras de Validação Personalizadas](../custom-validation-rules.md).
-* **Regras de Transformação** ativa as regras de transformação. **Gerenciar regras de transformação** as abre. Veja [Regras de Transformação](../transformation-rules.md).
+* **Regras de Transformação** ativa as regras de transformação. **Gerenciar regras de transformação** as abre. Veja [Regras de Transformação](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-pt.png" alt="Os cartões Gerenciar layouts, Regras de Validação Personalizadas e Regras de Transformação"><figcaption><p>Os três cartões com seus interruptores.</p></figcaption></figure>
 

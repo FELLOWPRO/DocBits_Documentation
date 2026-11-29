@@ -473,7 +473,7 @@
           * [🇩🇪 ZUGFERD 2.5](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-2-5.md)
       * [规则条件（应用条件）](administration-and-setup/settings/global-settings/document-types/rule-conditions-applies-when.md)
       * [自定义验证规则](administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)
-      * [转换规则](administration-and-setup/settings/global-settings/document-types/transformation-rules.md)
+      * [转换规则](administration-and-setup/settings/global-settings/document-types/transformation-rules/)
         * [转换规则：完整实践概览](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
         * [基础、作用范围与安全测试](administration-and-setup/settings/global-settings/document-types/transformation-rules/01-foundations.md)
         * [文本清理：大小写、修剪和字符](administration-and-setup/settings/global-settings/document-types/transformation-rules/02-text-cleaning.md)

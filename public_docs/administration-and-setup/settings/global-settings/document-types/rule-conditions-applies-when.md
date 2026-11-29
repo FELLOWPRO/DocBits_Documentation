@@ -9,7 +9,7 @@ DocBits 的每项规则功能中都有一个 **Applies when**（应用条件）�
 | 功能 | 构建器中的标签 | 条件为真时…… | 条件为假时…… | 留空时…… |
 | --- | --- | --- | --- | --- |
 | [自定义验证规则](custom-validation-rules.md) | 步骤 2 **Applies when** | 执行步骤 3 中的检查 | 跳过规则——不显示错误或警告 | 对每份文档都执行检查 |
-| [转换规则](transformation-rules.md) | 步骤 2 **When it runs** → **Only when…** | 工作流会更改该值 | 保留原值 | 选择 **Always**：对每份文档都执行规则 |
+| [转换规则](transformation-rules/) | 步骤 2 **When it runs** → **Only when…** | 工作流会更改该值 | 保留原值 | 选择 **Always**：对每份文档都执行规则 |
 | [布局选择规则](layout-manager/layout-selection-rules.md) | 步骤 2 **Applies when** | 文档会使用此规则的布局（优先采用第一个匹配项） | DocBits 会尝试下一条规则 | 该规则会在其优先级下匹配每份文档 |
 
 在这里了解一次，就能在各处使用。

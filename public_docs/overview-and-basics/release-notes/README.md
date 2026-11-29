@@ -34,7 +34,7 @@
 
 ### 规则设置指南
 
-* [**转换规则**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md)：清理并改写提取的值，创建一系列步骤并预览结果。[观看英文演示视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4)。
+* [**转换规则**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)：清理并改写提取的值，创建一系列步骤并预览结果。[观看英文演示视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4)。
 * [**自定义验证规则**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)：为字段和表格行定义检查项，选择条件和严重级别，并测试规则。[观看英文演示视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4)。
 * [**采购订单匹配规则**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)：配置匹配类型、公差和执行顺序，并管理规则版本。[观看“选择合适的自动化方式”英文演示视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/en.mp4)。
 

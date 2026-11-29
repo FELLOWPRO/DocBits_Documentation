@@ -130,7 +130,7 @@ Card SDK służy do własnych rozszerzeń. Programiści mogą użyć szablonu, p
 
 **Sprawdzenie przygotowania**
 
-Przed budową potwierdzam organizację, dostęp, potrzebną licencję, pola dokumentu i oczekiwany wynik. Decyduję, czy wystarczy reguła liniowa. W następnej lekcji pokazujemy, jak krok po kroku zbudować Standard Workflow.
+Przed budową potwierdzam organizację, dostęp, potrzebną licencję, pola dokumentu i oczekiwany wynik. Decyduję, czy wystarczy reguła liniowa. W następnym filmie tworzymy Standard Workflow krok po kroku.
 
 </details>
 

@@ -93,7 +93,7 @@ Aby uzyskać to zachowanie w istniejącym Workflow, zastąp kartę w wersji 3 ka
 
 Wersja 2 również porównuje opłatę po opłacie i łączy wyniki w skali dokumentu ustawieniem **Dowolny/Wszystkie**, ale nie ma klasyfikacji przypadków, co zmienia to, co się dzieje, gdy opłaty nie są obecne po obu stronach:
 
-* Wersja 2 nie ma opcji **Zachowanie przy brakujących danych**. Jej ustawienia kończą się po typie tolerancji.
+* Wersja 2 nie ma opcji **Zachowanie przy brakujących danych**. Jej zdanie kończy się po typie tolerancji.
 * Wersja 2 nie klasyfikuje dopasowanych pozycji i dlatego nie rozpoznaje opłaty istniejącej tylko po jednej stronie. Porównuje obecną kwotę z 0,00 przyjętym dla brakującej strony, a decyduje operator: **w** nie jest spełniony i Workflow zatrzymuje się, **Poza** jest spełniony i Workflow jest kontynuowany. Dziennik karty pokazuje porównanie z 0,00.
 * Jeśli żadna ze stron nie zawiera opłat, wersja 2 nie ma czego porównywać i zgłasza brakujące dane, zamiast uznać brak po obu stronach za zgodność.
 

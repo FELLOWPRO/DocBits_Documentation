@@ -43,7 +43,7 @@ Karta przepływu pracy "Single Assigned User Condition" jest niezbędna do precy
 
 **Kiedy używać:** Obsługuj kolejkę jednego konkretnego recenzenta.
 
-**Konfiguracja:** Wybierz operator **IS** i `Demo Reviewer A`.
+**Konfiguracja:** Wybierz operator równości i `Demo Reviewer A`.
 
 **Oczekiwany wynik i kontrprzykład:** Dokument przypisany do tego użytkownika przechodzi pomyślnie; inny przypisany użytkownik kończy się niepowodzeniem.
 

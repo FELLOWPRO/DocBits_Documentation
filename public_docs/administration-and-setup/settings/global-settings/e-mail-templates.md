@@ -2,7 +2,7 @@
 
 ## **Przegląd**
 
-Email Templates pozwalają dostosować automatyczne e-maile wysyłane przez DocBits — na przykład przypomnienia o zatwierdzeniu lub powiadomienia o błędach. Szablon określa temat i treść wiadomości oraz może zawierać pola dynamiczne (np. `{{InvoiceNumber}}`), obrazy i formatowanie tekstu sformatowanego.
+Email Templates pozwalają dostosować automatyczne e-maile wysyłane przez DocBits — na przykład przypomnienia o zatwierdzeniu lub powiadomienia o błędach. Szablon określa temat i treść wiadomości oraz może zawierać pola dynamiczne (np. `{{invoice_id}}`), obrazy i formatowanie tekstu sformatowanego.
 
 ## **Dostęp do szablonów e-maili**
 

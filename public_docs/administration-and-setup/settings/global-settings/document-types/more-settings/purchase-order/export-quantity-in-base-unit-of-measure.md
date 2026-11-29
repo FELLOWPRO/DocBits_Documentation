@@ -1,6 +1,6 @@
 # Eksportowana ilość w podstawowej jednostce miary
 
-Przełącznik **Export quantity in base unit of measure** znajduje się w sekcji **Purchase Order** w **More Settings** typu dokumentu. Zmienia ilość i cenę jednostkową, które eksport do Infor LN zapisuje dla dopasowanych linii zamówienia.
+Przełącznik **Export quantity in base unit of measure** znajduje się w sekcji **Purchase Order** w **More Settings** typu dokumentu. Zmienia ilość i cenę jednostkową, które eksport do Infor ERP / SAP zapisuje dla dopasowanych linii zamówienia.
 
 Otwórz go w **Settings → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu i rozwiń **Purchase Order**.
 
@@ -12,12 +12,12 @@ Otwórz go w **Settings → Document Types**, wybierz ikonę koła zębatego (**
 Linia bez współczynnika przeliczeniowego jest eksportowana bez zmian, więc brakujący współczynnik nie blokuje eksportu.
 
 {% hint style="info" %}
-Przeliczenie dotyczy wyłącznie eksportu do Infor LN. Pozostałe cele eksportu zachowują jednostkę zafakturowaną.
+Przeliczenie dotyczy wyłącznie eksportu do Infor ERP / SAP. Pozostałe cele eksportu zachowują jednostkę zafakturowaną.
 {% endhint %}
 
 ## Kiedy go używać
 
-Włącz przełącznik, gdy instancja Infor LN oczekuje ilości zamówienia w podstawowej jednostce miary. Przeliczenie używa współczynnika zapisanego w linii zamówienia, a nie współczynnika, który DocBits oblicza z kartoteki towarów.
+Włącz przełącznik, gdy instancja Infor ERP / SAP oczekuje ilości zamówienia w podstawowej jednostce miary. Przeliczenie używa współczynnika zapisanego w linii zamówienia, a nie współczynnika, który DocBits oblicza z kartoteki towarów.
 
 Ustawienia mogą wpływać na dokumenty w użyciu. Sprawdź wynik na dokumencie testowym, zanim zapiszesz zmianę w środowisku produkcyjnym. Przełącznik zmienia eksportowane wartości; nie zmienia sposobu dopasowywania linii faktury i zamówienia.
 

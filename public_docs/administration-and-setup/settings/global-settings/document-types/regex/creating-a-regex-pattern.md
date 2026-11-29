@@ -22,7 +22,7 @@
 * Wybierz odpowiednie operatory i konstrukcje wyrażeń regularnych, aby opisać zidentyfikowane wzorce.&#x20;
 *   Należą do nich metaznaki, takie jak&#x20;
 
-    ´.´ (dowolny znak), ´\*´ (dowolna liczba), ´+´ (co najmniej jedno wystąpienie), ´? (zero lub jedno wystąpienie) oraz klasy znaków, takie jak ´\d´ (znak cyfrowy), ´\w´ (znak alfanumeryczny) i ´\ (spacja).
+    ´.´ (dowolny znak), ´\*´ (dowolna liczba), ´+´ (co najmniej jedno wystąpienie), ´?´ (zero lub jedno wystąpienie) oraz klasy znaków, takie jak ´\d´ (znak cyfrowy), ´\w´ (znak alfanumeryczny) i ´\ ´ (spacja).
 
 
 

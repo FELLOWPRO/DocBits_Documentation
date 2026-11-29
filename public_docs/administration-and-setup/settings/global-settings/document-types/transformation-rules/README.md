@@ -115,7 +115,7 @@ In den folgenden Beispielen markiert `·` ein Leerzeichen, damit führende, absc
 | Schritt            | Einstellungen                                                                             | Beispiel Eingabe → Ausgabe                                                                 |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
-| **Trim**           | Seite (both, left, right); Zeichen (leer = Leerraum)                                       | `··4711·` → `4711`; mit Zeichen `0` und Seite left: `004711` → `4711`                   |
+| **Trim**           | side (both, left, right); Zeichen (leer = Leerraum)                                       | `··4711·` → `4711`; mit Zeichen `0` und side left: `004711` → `4711`                   |
 | **Pad**            | Länge, Füllzeichen, Seite                                                                 | Länge 10, `0`, left: `4711` → `0000004711`                                                |
 | **Truncate**       | maximale Länge                                                                            | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                          |
 | **Affix**          | add prefix, add suffix, strip prefix, strip suffix; Text                                  | add prefix `INV-`: `4711` → `INV-4711`; strip prefix `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
@@ -142,7 +142,7 @@ Regeln für **Table rows** verwenden zwei andere Schritte, die auf Zeilen statt 
 **Reformat date** erwartet das Datum so, wie DocBits es intern speichert (`YYYY-MM-DD`). Wenden Sie den Schritt auf das Feld selbst an, nicht auf einen Text, der bereits ein formatiertes Datum enthält.
 {% endhint %}
 
-### Live-Vorschau
+### Live preview
 
 Die Live-Vorschau führt die Regel während des Erstellens auf einem Beispiel aus:
 
@@ -169,7 +169,7 @@ Header field **Invoice Number** · nur wenn _Supplier ID is HP0000278_ · Trim �
 
 ### Einheitencodes zuordnen
 
-Table column **INVOICE\_TABLE / UNIT** · always · Trim → Map values `STK → PCE`, `KG → KGM`, `Std → HUR`, **Ignore case when matching** aktiv, Wert ohne Treffer leer (Eingabe behalten).
+Table column **INVOICE\_TABLE / UNIT** · always · Trim → Map values `STK → PCE`, `KG → KGM`, `Std → HUR`, **Ignore case when matching** on, Wert ohne Treffer leer (Eingabe behalten).
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-column-value-map.png" alt="Value mapping for a table column in the transformation editor."><figcaption><p>Wertezuordnung für eine Tabellenspalte im Transformations-Editor.</p></figcaption></figure>
 
@@ -209,7 +209,7 @@ Wenn die Rechnung `Art.-Nr. ab-12/3` schreibt und die Bestellung `AB123` enthäl
 | Einen falsch extrahierten Wert entfernen         | Header _Discount Term_                           | nur wenn _Supplier ID is 20723_          | Clear                                                   |
 | Preisbasis pro Einheit                           | Column _UNIT\_PRICE\_PER_                        | nur wenn _row.UNIT\_PRICE\_PER is empty_ | Fix value `1`                                           |
 | Lieferanten einer Unterorganisation zuordnen    | Routing                                          | _Supplier ID is one of_ `10040, 10041`    | eine feste Unterorganisation zuweisen                   |
-| Führende Nullen aus der PO-Nummer entfernen      | Header _Purchase Order_                          | always                                    | Trim Zeichen `0`, Seite left                          |
+| Führende Nullen aus der PO-Nummer entfernen      | Header _Purchase Order_                          | always                                    | Trim Zeichen `0`, side left                          |
 | Nur die Ziffern der PO-Nummer behalten           | Header _Purchase Order_                          | always                                    | Sanitise: keep digits only (`PO-45001234` → `45001234`) |
 | Eine zu lange PO-Referenz kürzen                 | Header _Purchase Order_                          | nur wenn _Supplier ID is 20723_          | Auf 10 Zeichen kürzen                                   |
 | Das von Ihrem ERP erwartete Präfix an die PO-Nummer anhängen | Header _Purchase Order_                | nur wenn _Supplier ID is 10040_          | Affix: add prefix `4500`                                |

@@ -1,6 +1,6 @@
 # Cantidad exportada en la unidad de medida base
 
-El interruptor **Export quantity in base unit of measure** se encuentra en la sección **Purchase Order** de **More Settings** de un tipo de documento. Cambia la cantidad y el precio unitario que la exportación a Infor LN escribe para las líneas de pedido coincidentes.
+El interruptor **Export quantity in base unit of measure** se encuentra en la sección **Purchase Order** de **More Settings** de un tipo de documento. Cambia la cantidad y el precio unitario que la exportación a Infor ERP / SAP escribe para las líneas de pedido coincidentes.
 
 Ábralo en **Settings → Document Types**, seleccione el icono de engranaje (**More Settings**) en la tarjeta del tipo de documento y despliegue **Purchase Order**.
 
@@ -12,12 +12,12 @@ El interruptor **Export quantity in base unit of measure** se encuentra en la se
 Una línea sin factor de conversión se exporta sin cambios, de modo que un factor ausente no bloquea la exportación.
 
 {% hint style="info" %}
-La conversión se aplica solo a la exportación a Infor LN. Los demás destinos de exportación conservan la unidad facturada.
+La conversión se aplica solo a la exportación a Infor ERP / SAP. Los demás destinos de exportación conservan la unidad facturada.
 {% endhint %}
 
 ## Cuándo usarlo
 
-Active el interruptor cuando la instancia de Infor LN espere cantidades de pedido en la unidad de medida base. La conversión utiliza el factor almacenado en la línea de pedido, no un factor que DocBits calcule a partir del maestro de artículos.
+Active el interruptor cuando la instancia de Infor ERP / SAP espere cantidades de pedido en la unidad de medida base. La conversión utiliza el factor almacenado en la línea de pedido, no un factor que DocBits calcule a partir del maestro de artículos.
 
 La configuración puede afectar a documentos en uso. Compruebe el resultado con un documento de prueba antes de guardar el cambio en producción. El interruptor cambia los valores exportados; no cambia cómo se comparan las líneas de factura y de pedido.
 

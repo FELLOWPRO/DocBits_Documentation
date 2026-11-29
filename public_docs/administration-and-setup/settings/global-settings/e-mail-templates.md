@@ -2,7 +2,7 @@
 
 ## **Visión general**
 
-Las plantillas de correo electrónico (Email Templates) le permiten personalizar los correos electrónicos automáticos que envía DocBits, por ejemplo recordatorios de aprobación o notificaciones de error. Una plantilla define la línea de asunto y el cuerpo, y puede incluir campos dinámicos (p. ej. `{{InvoiceNumber}}`), imágenes y formato de texto enriquecido.
+Las plantillas de correo electrónico (Email Templates) le permiten personalizar los correos electrónicos automáticos que envía DocBits, por ejemplo recordatorios de aprobación o notificaciones de error. Una plantilla define la línea de asunto y el cuerpo, y puede incluir campos dinámicos (p. ej. `{{invoice_id}}`), imágenes y formato de texto enriquecido.
 
 ## **Acceso a las plantillas de correo electrónico**
 

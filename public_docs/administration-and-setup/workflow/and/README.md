@@ -44,7 +44,7 @@ Verwenden Sie **Status**, um zu prüfen, ob ein Dokument einen ausgewählten Sta
 
 ## Tabelle
 
-Diese Karten untersuchen Dokumenttabellenzeilen. Zu den sichtbaren Optionen gehören Datumsprüfungen, Textmuster, Haltbarkeit und Vergleiche zwischen Spalten. Wählen Sie den Tabellennamen und den Spaltennamen aus, bevor Sie einen Operator oder ein Muster auswählen. Siehe [Tabelle](table).
+Diese Karten untersuchen Dokumenttabellenzeilen. Zu den sichtbaren Optionen gehören Datumsprüfungen, Textmuster, Haltbarkeit und Vergleiche zwischen Spalten. Wählen Sie **Tabellenname** und **Spaltenname** aus, bevor Sie einen Operator oder ein Muster auswählen. Siehe [Tabelle](table).
 
 <figure><img src="../../../.gitbook/assets/workflow-card-qa-20261021-category-526dc164847b-de.png" alt="Verfügbare Karten der ausgewählten Kategorie. Füllen Sie die Platzhalter vor der Verwendung aus. Einzelne Beschriftungen dieser Kartenversion sind in der Oberfläche noch unübersetzt oder fachlich ungenau. Die Erläuterungen auf dieser Seite verwenden die passenden Begriffe."><figcaption><p>Verfügbare Karten der ausgewählten Kategorie. Füllen Sie die Platzhalter vor der Verwendung aus. Einzelne Beschriftungen dieser Kartenversion sind in der Oberfläche noch unübersetzt oder fachlich ungenau. Die Erläuterungen auf dieser Seite verwenden die passenden Begriffe.</p></figcaption></figure>
 

@@ -142,7 +142,7 @@ Das Card SDK ist für eigene Erweiterungen gedacht. Entwickler können eine Vorl
 
 **Vorbereitung prüfen**
 
-Vor dem Aufbau prüfe ich Organisation, Zugriff, benötigte Lizenz, Dokumentfelder und gewünschtes Ergebnis. Ich entscheide, ob eine lineare Regel genügt. Die nächste Lektion zeigt, wie man einen Standard Workflow Schritt für Schritt aufbaut.
+Vor dem Aufbau prüfe ich Organisation, Zugriff, benötigte Lizenz, Dokumentfelder und gewünschtes Ergebnis. Ich entscheide, ob eine lineare Regel genügt. Im nächsten Video erstellen wir einen Standard Workflow Schritt für Schritt.
 
 </details>
 

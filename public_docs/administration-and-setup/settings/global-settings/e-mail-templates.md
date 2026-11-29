@@ -6,7 +6,7 @@ Mit E-Mail-Vorlagen passen Sie die automatisierten E-Mails an, die DocBits verse
 
 ## **Zugriff auf E-Mail-Vorlagen**
 
-Navigieren Sie zu **Einstellungen → Communication & Notifications → Email Templates**. Die Liste zeigt jede Vorlage mit **Name**, **Betreff**, **Dokumenttyp**, Datum der **letzten Änderung** und **Aktionen** (Bearbeiten oder Löschen).
+Navigieren Sie zu **Settings → Communication & Notifications → Email Templates**. Die Liste zeigt jede Vorlage mit **Name**, **Subject**, **Document Type**, Datum der **Last Modified** und **Actions** (Bearbeiten oder Löschen).
 
 <figure><img src="../../../.gitbook/assets/email_templates_dashboard_list-de.png" alt="Liste der E-Mail-Vorlagen"><figcaption><p>Die Liste der E-Mail-Vorlagen</p></figcaption></figure>
 

@@ -130,7 +130,7 @@ Card SDK is voor eigen uitbreidingen. Ontwikkelaars kunnen een sjabloon gebruike
 
 **Voorbereiding controleren**
 
-Voordat ik begin, controleer ik de organisatie, toegang, benodigde licentie, documentvelden en het gewenste resultaat. Ik bepaal of een lineaire regel voldoende is. In de volgende video bouwen we stap voor stap een Standard Workflow.
+Voordat ik begin, controleer ik de organisatie, toegang, benodigde licentie, documentvelden en het gewenste resultaat. Ik bepaal of een lineaire regel voldoende is. De volgende les laat zien hoe u stap voor stap een Standard Workflow bouwt.
 
 </details>
 

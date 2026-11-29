@@ -2,7 +2,7 @@
 
 ## **Overzicht**
 
-Met e-mailtemplates past u de geautomatiseerde e-mails aan die DocBits verzendt — bijvoorbeeld goedkeuringsherinneringen of foutmeldingen. Een template definieert de onderwerpregel en de berichttekst en kan dynamische velden (bijv. `{{InvoiceNumber}}`), afbeeldingen en opmaak met rijke tekst bevatten.
+Met e-mailtemplates past u de geautomatiseerde e-mails aan die DocBits verzendt — bijvoorbeeld goedkeuringsherinneringen of foutmeldingen. Een template definieert de onderwerpregel en de berichttekst en kan dynamische velden (bijv. `{{invoice_id}}`), afbeeldingen en opmaak met rijke tekst bevatten.
 
 ## **Toegang tot e-mailtemplates**
 

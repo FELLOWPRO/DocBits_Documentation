@@ -43,7 +43,7 @@ De workflow-kaart "Single Assigned User Condition" is essentieel voor nauwkeurig
 
 **Wanneer gebruiken:** Behandel de wachtrij van een bepaalde revisor.
 
-**Configuratie:** Selecteer de gelijk-operator en `Demo Reviewer A`.
+**Configuratie:** Selecteer de operator **IS** en `Demo Reviewer A`.
 
 **Verwacht resultaat en tegenvoorbeeld:** Een document dat aan die gebruiker is toegewezen, is geslaagd; een andere toegewezen gebruiker mislukt.
 

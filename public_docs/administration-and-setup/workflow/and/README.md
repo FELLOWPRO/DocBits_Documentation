@@ -42,7 +42,7 @@ Gebruik **Status** om te controleren of een document een gekozen status heeft of
 
 ## Tabel
 
-Deze kaarten onderzoeken documenttabelrijen. De zichtbare opties omvatten datumcontroles, tekstpatronen, houdbaarheid en vergelijkingen tussen kolommen. Selecteer de **Tabelnaam** en **Kolomnaam** voordat u een operator of patroon kiest. Zie [Tabel](table).
+Deze kaarten onderzoeken documenttabelrijen. De zichtbare opties omvatten datumcontroles, tekstpatronen, houdbaarheid en vergelijkingen tussen kolommen. Selecteer de tabelnaam en de kolomnaam voordat u een operator of patroon kiest. Zie [Tabel](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-nl.png" alt="Voorwaarden voor gegevenstabellen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon."><figcaption><p>Voorwaarden voor gegevenstabellen. Sommige kaartlabels blijven Engelstalig of zijn onjuist vertaald. Tafel betekent hier gegevenstabel, retouren zijn teruggegeven waarden, Winkel is een opslagactie en Cessionaris is de toegewezen persoon.</p></figcaption></figure>
 

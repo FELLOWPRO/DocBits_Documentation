@@ -1,6 +1,6 @@
 # Exporthoeveelheid in basiseenheid
 
-De schakelaar **Export quantity in base unit of measure** staat in het gedeelte **Purchase Order** van de **More Settings** van een documenttype. Hij wijzigt de hoeveelheid en de eenheidsprijs die de Infor LN-export voor gematchte inkooporderregels wegschrijft.
+De schakelaar **Export quantity in base unit of measure** staat in het gedeelte **Purchase Order** van de **More Settings** van een documenttype. Hij wijzigt de hoeveelheid en de eenheidsprijs die de Infor ERP / SAP-export voor gematchte inkooporderregels wegschrijft.
 
 U opent hem onder **Settings → Document Types**, selecteert het tandwielpictogram (**More Settings**) op de kaart van het documenttype en klapt **Purchase Order** open.
 
@@ -12,12 +12,12 @@ U opent hem onder **Settings → Document Types**, selecteert het tandwielpictog
 Een regel zonder conversiefactor wordt ongewijzigd geëxporteerd; een ontbrekende factor blokkeert de export dus niet.
 
 {% hint style="info" %}
-De omrekening geldt alleen voor de Infor LN-export. Andere exportdoelen behouden de gefactureerde eenheid.
+De omrekening geldt alleen voor de Infor ERP / SAP-export. Andere exportdoelen behouden de gefactureerde eenheid.
 {% endhint %}
 
 ## Wanneer u hem gebruikt
 
-Zet de schakelaar aan wanneer de Infor LN-instantie orderhoeveelheden in de basiseenheid verwacht. De omrekening gebruikt de factor die op de inkooporderregel is opgeslagen, niet een factor die DocBits uit de artikelstam berekent.
+Zet de schakelaar aan wanneer de Infor ERP / SAP-instantie orderhoeveelheden in de basiseenheid verwacht. De omrekening gebruikt de factor die op de inkooporderregel is opgeslagen, niet een factor die DocBits uit de artikelstam berekent.
 
 Instellingen kunnen live documenten beïnvloeden. Controleer het resultaat met een testdocument voordat u de wijziging in productie opslaat. De schakelaar wijzigt de geëxporteerde waarden; hij wijzigt niet hoe factuur- en inkooporderregels worden gematcht.
 

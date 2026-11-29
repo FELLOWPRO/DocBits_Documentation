@@ -88,7 +88,7 @@ Tres tarjetas se encuentran directamente debajo de la tarjeta Orden de compra:
 
 * **Gestionar diseños** activa la vista general de Gestionar diseños para este tipo de documento. Consulta el [Gestor de Diseño](../layout-manager/README.md).
 * **Reglas de validación personalizadas** activa tus propias reglas de validación. **Gestionar reglas de validación** las abre. Consulta [Reglas de validación personalizadas](../custom-validation-rules.md).
-* **Reglas de transformación** activa las reglas de transformación. **Gestionar las reglas de transformación** las abre. Consulta [Reglas de transformación](../transformation-rules.md).
+* **Reglas de transformación** activa las reglas de transformación. **Gestionar las reglas de transformación** las abre. Consulta [Reglas de transformación](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-es.png" alt="Las tarjetas Gestionar diseños, Reglas de validación personalizadas y Reglas de transformación"><figcaption><p>Las tres tarjetas con sus interruptores.</p></figcaption></figure>
 

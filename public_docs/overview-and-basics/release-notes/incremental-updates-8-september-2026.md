@@ -14,7 +14,7 @@
 
 ## Documentación
 
-- Nueva página [Reglas de transformación](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nueva página [Reglas de transformación](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Reglas de coincidencia de órdenes de compra](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) ahora cubre tipos de reglas, condiciones de activación, reglas de respaldo, el conjunto de reglas predeterminado, tipos de tolerancia y las columnas efectivas.
 - [Calcular precio unitario de OC](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) describe el cálculo del importe neto.
 - [Pantalla de coincidencia de órdenes de compra](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) explica los mensajes de "por qué no hay coincidencia" y el historial de coincidencias.

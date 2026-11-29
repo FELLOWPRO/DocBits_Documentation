@@ -45,7 +45,7 @@ Mensajes habituales y pasos siguientes:
 | Sin líneas de pedido abiertas | Compruebe los [estados de línea consumida](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) y los estados excluidos. |
 
 {% hint style="warning" %}
-Guardar puede volver a activar la coincidencia tras un número de OC cambiado o recién detectado. Compruebe el resultado mostrado después de guardar. Si una coincidencia no se puede guardar, lea el error mostrado en pantalla y pida a un administrador que revise la [transformación](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) y las [reglas de coincidencia](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
+Guardar puede volver a activar la coincidencia tras un número de OC cambiado o recién detectado. Compruebe el resultado mostrado después de guardar. Si una coincidencia no se puede guardar, lea el error mostrado en pantalla y pida a un administrador que revise la [transformación](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) y las [reglas de coincidencia](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
 {% endhint %}
 
 Use **Historial de coincidencias** (icono de reloj, si sus permisos lo permiten) para inspeccionar cómo se decidió una coincidencia anterior. Es una vista de solo lectura. Puede revisar qué reglas se ejecutaron y por qué un candidato no coincidió; abrir el historial no exporta el documento.

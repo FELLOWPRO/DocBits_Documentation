@@ -118,7 +118,7 @@ Compáralas con `==`, `!=`, `>`, `>=`, `<`, `<=` y combina varias condiciones co
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)`: siempre que haya algo que emparejar.
 
 {% hint style="warning" %}
-Las condiciones de activación son el motivo más habitual por el que una regla "no hace nada". Una regla de coincidencia por total con la condición `[[count(table_lines)]] > 1` nunca se ejecuta para una factura de una sola línea, y una [regla de transformación](../../transformation-rules.md) que reduce la factura a una única línea de total produce exactamente un documento así. Comprueba los recuentos en el historial de coincidencias antes de cambiar la regla en sí.
+Las condiciones de activación son el motivo más habitual por el que una regla "no hace nada". Una regla de coincidencia por total con la condición `[[count(table_lines)]] > 1` nunca se ejecuta para una factura de una sola línea, y una [regla de transformación](../../transformation-rules/) que reduce la factura a una única línea de total produce exactamente un documento así. Comprueba los recuentos en el historial de coincidencias antes de cambiar la regla en sí.
 {% endhint %}
 
 #### Comparación de columnas (criterios de coincidencia)
@@ -211,7 +211,7 @@ El conjunto de reglas definido rige directamente la eficiencia e integridad del 
 ## Qué más influye en el resultado
 
 * **Cuándo se ejecuta la coincidencia:** durante el procesamiento del documento, cuando un usuario hace clic en **Auto PO Match**, y **en cada guardado** en el que el número de orden de compra haya cambiado o no se haya consultado nunca (por ejemplo, cuando los datos maestros lo completaron después del procesamiento). Un guardado nunca sobrescribe una coincidencia que ya existe.
-* Las [**reglas de transformación**](../../transformation-rules.md) se ejecutan antes de la coincidencia y pueden cambiar las líneas del documento y, con ellas, los recuentos de líneas que consultan las condiciones de activación. Una regla de tabla que reconstruye las líneas conserva una coincidencia existente mientras las líneas sigan siendo las mismas; si sustituye líneas ya emparejadas, la coincidencia se descarta y se muestra el nombre de la regla como motivo.
+* Las [**reglas de transformación**](../../transformation-rules/) se ejecutan antes de la coincidencia y pueden cambiar las líneas del documento y, con ellas, los recuentos de líneas que consultan las condiciones de activación. Una regla de tabla que reconstruye las líneas conserva una coincidencia existente mientras las líneas sigan siendo las mismas; si sustituye líneas ya emparejadas, la coincidencia se descarta y se muestra el nombre de la regla como motivo.
 * [**Calcular el precio unitario del pedido**](calculate-po-unit-price.md) cambia qué precio unitario comparan las reglas en el lado de la orden de compra.
 * La [**configuración de tolerancia**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) y los [**estados desactivados**](purchase-order-disable-statuses.md) deciden lo estricta que es la comparación y qué líneas de orden de compra se ofrecen.
 

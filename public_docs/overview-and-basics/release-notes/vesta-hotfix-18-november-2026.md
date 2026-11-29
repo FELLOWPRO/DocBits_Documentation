@@ -9,7 +9,7 @@ El siguiente hotfix de VESTA incorpora **todas las funciones anteriormente dispo
 ## Qué cambia para su equipo
 
 * **Las antiguas funcionalidades beta se convierten en funcionalidades regulares de VESTA.** Los equipos que no han utilizado la beta de VESTA obtienen acceso a estas capacidades a través de este hotfix.
-* **Los controles de reglas y diseños pasan a estar directamente disponibles.** Esto incluye **Gestionar diseños**, [**Reglas de validación personalizadas**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) y [**Reglas de transformación**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) en la configuración avanzada del tipo de documento, sin un enlace de beta.
+* **Los controles de reglas y diseños pasan a estar directamente disponibles.** Esto incluye **Gestionar diseños**, [**Reglas de validación personalizadas**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) y [**Reglas de transformación**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) en la configuración avanzada del tipo de documento, sin un enlace de beta.
 * **La configuración y los permisos existentes siguen aplicándose.** Los administradores continúan controlando la configuración de la organización y los interruptores de tipo de documento; los usuarios necesitan los derechos de acceso adecuados.
 
 | Versión | Disponibilidad de las antiguas funcionalidades beta de VESTA |
@@ -19,7 +19,7 @@ El siguiente hotfix de VESTA incorpora **todas las funciones anteriormente dispo
 
 ## Guías para configurar reglas
 
-* [**Reglas de transformación**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md): limpie y reescriba los valores extraídos, construya una secuencia de pasos y previsualice el resultado. **Ver:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/es.mp4).
+* [**Reglas de transformación**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/): limpie y reescriba los valores extraídos, construya una secuencia de pasos y previsualice el resultado. **Ver:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/es.mp4).
 * [**Reglas de validación personalizadas**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md): defina comprobaciones para campos y filas de tablas, elija condiciones y severidad, y pruebe sus reglas. **Ver:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/es.mp4).
 * [**Reglas de conciliación de pedidos**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md): configure tipos de coincidencia, tolerancias y orden de ejecución, y gestione versiones de reglas. **Video relacionado — Elija la automatización adecuada:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/es.mp4).
 

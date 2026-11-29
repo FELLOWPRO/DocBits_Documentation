@@ -29,7 +29,7 @@ Busque la tarjeta del tipo en **Tipos de documentos predeterminados** o **Tipos 
 | **Campos** | Abre la configuración de campos. Consulte [agregar y editar campos](fields/adding-and-editing-fields.md). |
 | **Tablas** | Abre las columnas de tabla para este tipo de documento. |
 | **Reglas de validación** | Abre las [reglas de validación personalizadas](custom-validation-rules.md) de este tipo de documento. Se muestra cuando el gestor de reglas está disponible. |
-| **Reglas de transformación** | Abre las [reglas de transformación](transformation-rules.md) de este tipo de documento. Se muestra cuando el gestor de reglas está disponible. |
+| **Reglas de transformación** | Abre las [reglas de transformación](transformation-rules/) de este tipo de documento. Se muestra cuando el gestor de reglas está disponible. |
 | **Scripts** | Abre los scripts de procesamiento cuando esa función esté disponible. |
 | **Entrenamiento del modelo** | Abre los datos de entrenamiento y las opciones del modelo. |
 | **E-Doc** | Abre la configuración de documentos electrónicos cuando esté disponible. Consulte [Configuración de E-Doc](edi/README.md). |

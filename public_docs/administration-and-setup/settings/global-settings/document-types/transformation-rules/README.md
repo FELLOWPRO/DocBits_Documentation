@@ -121,7 +121,7 @@ In den folgenden Beispielen markiert `·` ein Leerzeichen, damit führende, absc
 | **Affix**          | add prefix, add suffix, strip prefix, strip suffix; Text                                  | add prefix `INV-`: `4711` → `INV-4711`; strip prefix `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
 | **Sanitise**       | keep only (alphanumeric, letters, digits, alphanumeric + space) oder angegebene Zeichen entfernen | keep alphanumeric: `DE 123.456.789` → `DE123456789`                                |
 | **Take a slice**   | start, length oder end                                                                    | start 0, length 4: `2026-09-29` → `2026`                                                   |
-| **Extract**        | Muster, Capture-Gruppe                                                                    | Muster `PO[- ]?(\d+)`, Gruppe 1: `Order PO-45001234` → `45001234`                          |
+| **Extract**        | Muster, Capture-Gruppe                                                                    | Muster `PO[- ]?(\d+)`, group 1: `Order PO-45001234` → `45001234`                          |
 | **Find & replace** | Muster, replace with, Anzahl (0 = alle)                                                   | Muster `\s+`, replace with ein Leerzeichen: `ACME····GmbH` → `ACME·GmbH`                        |
 | **Map values**     | Zuordnungen (from → to), Wert ohne Treffer (leer = Eingabe behalten), ignore case          | `STK → PCE`: `stk` → `PCE`                                                                 |
 | **Reformat date**  | Ausgabemuster (`%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y`)                            | `%d.%m.%Y`: `2026-09-29` → `29.09.2026`                                                    |

@@ -93,7 +93,7 @@ Para obtener este comportamiento en un Workflow existente, sustituya la tarjeta 
 
 La versión 2 también compara cargo por cargo y combina los resultados a nivel de documento con el ajuste **Cualquiera/Todos**, pero no tiene clasificación por casos, lo que cambia lo que ocurre en cuanto los cargos no están presentes en ambos lados:
 
-* La versión 2 no tiene la opción **Comportamiento de los datos faltantes**. Su configuración termina después del tipo de tolerancia.
+* La versión 2 no tiene la opción **Comportamiento de los datos faltantes**. Su frase termina después del tipo de tolerancia.
 * La versión 2 no clasifica las líneas emparejadas y por tanto no reconoce un cargo que existe solo en un lado. Compara el importe presente contra el 0,00 retenido para el lado que falta, y el operador decide: **dentro** no se cumple y el Workflow se detiene, **En el exterior** se cumple y el Workflow continúa. El registro de la tarjeta muestra la comparación contra 0,00.
 * Si ninguno de los dos lados lleva cargos, la versión 2 no tiene nada que comparar e informa de datos faltantes en lugar de considerar la ausencia en ambos lados como coincidencia.
 

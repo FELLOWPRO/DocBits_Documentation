@@ -62,7 +62,7 @@ Utilice **Estado** para comprobar si un documento tiene un estado elegido o si s
 
 ## Tabla
 
-Estas tarjetas examinan las filas de la tabla de documentos. Las opciones visibles incluyen verificaciones de fechas, patrones de texto, vida útil y comparaciones entre columnas. Seleccione el nombre de la tabla y el nombre de la columna antes de elegir un operador o patrón. Consulte la [Tabla](table).
+Estas tarjetas examinan las filas de la tabla de documentos. Las opciones visibles incluyen verificaciones de fechas, patrones de texto, vida útil y comparaciones entre columnas. Seleccione **Nombre de tabla** y **Nombre de columna** antes de elegir un operador o patrón. Consulte la [Tabla](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-es.png" alt="Categoría de condiciones sobre tablas de datos."><figcaption><p>Categoría de condiciones sobre tablas de datos.</p></figcaption></figure>
 

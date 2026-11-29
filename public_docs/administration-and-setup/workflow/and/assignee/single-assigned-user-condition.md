@@ -43,7 +43,7 @@ La tarjeta de flujo de trabajo "Single Assigned User Condition" es esencial para
 
 **Cuándo utilizar:** Manejar la cola de un revisor en particular.
 
-**Configuración:** Seleccione el operador **IS** y `Demo Reviewer A`.
+**Configuración:** Seleccione el operador igual y `Demo Reviewer A`.
 
 **Resultado esperado y contraejemplo:** Pasa un documento asignado a ese usuario; otro usuario asignado falla.
 

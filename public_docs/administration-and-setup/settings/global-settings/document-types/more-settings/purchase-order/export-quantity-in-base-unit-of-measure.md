@@ -1,6 +1,6 @@
 # Quantité exportée dans l'unité de mesure de base
 
-Le commutateur **Export quantity in base unit of measure** se trouve dans la section **Purchase Order** des **More Settings** d'un type de document. Il modifie la quantité et le prix unitaire que l'export vers Infor LN écrit pour les lignes de commande appariées.
+Le commutateur **Export quantity in base unit of measure** se trouve dans la section **Purchase Order** des **More Settings** d'un type de document. Il modifie la quantité et le prix unitaire que l'export vers Infor ERP / SAP écrit pour les lignes de commande appariées.
 
 Ouvrez-le sous **Settings → Document Types**, sélectionnez l'icône d'engrenage (**More Settings**) sur la carte du type de document et déployez **Purchase Order**.
 
@@ -12,12 +12,12 @@ Ouvrez-le sous **Settings → Document Types**, sélectionnez l'icône d'engrena
 Une ligne sans facteur de conversion est exportée sans modification ; un facteur manquant ne bloque donc pas l'export.
 
 {% hint style="info" %}
-La conversion ne s'applique qu'à l'export vers Infor LN. Les autres destinations d'export conservent l'unité facturée.
+La conversion ne s'applique qu'à l'export vers Infor ERP / SAP. Les autres destinations d'export conservent l'unité facturée.
 {% endhint %}
 
 ## Quand l'utiliser
 
-Activez le commutateur lorsque l'instance Infor LN attend des quantités de commande dans l'unité de mesure de base. La conversion utilise le facteur enregistré sur la ligne de commande, et non un facteur que DocBits calcule à partir de la fiche article.
+Activez le commutateur lorsque l'instance Infor ERP / SAP attend des quantités de commande dans l'unité de mesure de base. La conversion utilise le facteur enregistré sur la ligne de commande, et non un facteur que DocBits calcule à partir de la fiche article.
 
 Les paramètres peuvent affecter des documents en cours d'utilisation. Vérifiez le résultat avec un document de test avant d'enregistrer la modification en production. Le commutateur modifie les valeurs exportées ; il ne change pas la façon dont les lignes de facture et de commande sont appariées.
 

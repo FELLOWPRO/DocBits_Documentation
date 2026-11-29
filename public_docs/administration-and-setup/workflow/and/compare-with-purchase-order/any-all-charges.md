@@ -93,7 +93,7 @@ Pour obtenir ce comportement dans un Workflow existant, remplacez la carte en ve
 
 La version 2 compare elle aussi frais par frais et fusionne les résultats à l'échelle du document avec le réglage **N'importe quel/Tous**, mais elle n'a pas de classement par cas, ce qui change ce qui se produit dès que des frais ne sont pas présents des deux côtés :
 
-* La version 2 n'a pas d'option **Comportement lié aux données manquantes**. Sa phrase se termine après le type de tolérance.
+* La version 2 n'a pas d'option **Comportement lié aux données manquantes**. Ses paramètres se terminent après le type de tolérance.
 * La version 2 ne trie pas les lignes appariées et ne reconnaît donc pas un frais qui n'existe que d'un seul côté. Elle compare le montant présent au 0,00 retenu pour le côté manquant, et l'opérateur décide : **dans** n'est pas satisfait et le Workflow s'arrête, **A l'extérieur** est satisfait et le Workflow continue. Le journal de la carte montre la comparaison contre 0,00.
 * Si aucun des deux côtés ne porte de frais, la version 2 n'a rien à comparer et signale des données manquantes au lieu de considérer l'absence des deux côtés comme un accord.
 

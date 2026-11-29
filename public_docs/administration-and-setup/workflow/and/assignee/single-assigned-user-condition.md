@@ -43,7 +43,7 @@ La carte de workflow « Single Assigned User Condition » est essentielle pour u
 
 **Quand utiliser :** Gérez la file d'attente d'un réviseur particulier.
 
-**Configuration :** Sélectionnez l'opérateur égal et `Demo Reviewer A`.
+**Configuration :** Sélectionnez l'opérateur **IS** et `Demo Reviewer A`.
 
 **Résultat attendu et contre-exemple :** Un document attribué à cet utilisateur réussit ; un autre utilisateur affecté échoue.
 

@@ -22,7 +22,7 @@
 * Choisissez les opérateurs et constructions Regex appropriés pour décrire les motifs identifiés.&#x20;
 *   Ceux-ci comprennent des métacaractères tels que&#x20;
 
-    ´.´ (n'importe quel caractère), ´\*´ (un nombre quelconque d'occurrences), ´+´ (au moins une occurrence), ´? (zéro ou une occurrence) ainsi que des classes de caractères telles que ´\d´ (caractère numérique), ´\w´ (caractère alphanumérique) et ´\ (espace).
+    ´.´ (n'importe quel caractère), ´\*´ (un nombre quelconque d'occurrences), ´+´ (au moins une occurrence), ´?´ (zéro ou une occurrence) ainsi que des classes de caractères telles que ´\d´ (caractère numérique), ´\w´ (caractère alphanumérique) et ´\ (espace).
 
 
 

@@ -2,7 +2,7 @@
 
 ## **Aperçu**
 
-Les modèles d'e-mails vous permettent de personnaliser les e-mails automatisés envoyés par DocBits — par exemple les rappels d'approbation ou les notifications d'erreur. Un modèle définit l'objet et le corps du message, et peut inclure des champs dynamiques (par exemple `{{InvoiceNumber}}`), des images et une mise en forme en texte enrichi.
+Les modèles d'e-mails vous permettent de personnaliser les e-mails automatisés envoyés par DocBits — par exemple les rappels d'approbation ou les notifications d'erreur. Un modèle définit l'objet et le corps du message, et peut inclure des champs dynamiques (par exemple `{{invoice_id}}`), des images et une mise en forme en texte enrichi.
 
 ## **Accès aux modèles d'e-mails**
 

@@ -1,6 +1,6 @@
 # Dépannage
 
-Voici quelques conseils et étapes supplémentaires de dépannage des notifications retardées que vous pouvez suivre pour résoudre les retards de livraison des notifications :
+Ces conseils et étapes supplémentaires de dépannage vous aident à résoudre les retards de livraison des notifications :
 
 ## Notifications retardées :
 

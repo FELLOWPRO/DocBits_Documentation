@@ -115,7 +115,7 @@ Negli esempi seguenti `·` indica uno spazio, in modo che gli spazi iniziali, fi
 | Passo               | Impostazioni                                                                                  | Esempio input → output                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
-| **Trim**           | lato (both, left, right); caratteri (vuoto = spazi bianchi)                                 | `··4711·` → `4711`; con caratteri `0` e lato left: `004711` → `4711`                   |
+| **Trim**           | side (both, left, right); caratteri (vuoto = spazi bianchi)                                 | `··4711·` → `4711`; con caratteri `0` e side left: `004711` → `4711`                   |
 | **Pad**            | lunghezza, carattere di riempimento, lato                                                              | lunghezza 10, `0`, left: `4711` → `0000004711`                                                |
 | **Truncate**       | lunghezza massima                                                                            | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                          |
 | **Affix**          | aggiungi prefisso, aggiungi suffisso, rimuovi prefisso, rimuovi suffisso; testo                                  | aggiungi prefisso `INV-`: `4711` → `INV-4711`; rimuovi prefisso `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
@@ -148,7 +148,7 @@ L'anteprima live esegue la regola su un campione mentre la si costruisce:
 
 * **Sample input** — digitare un valore come arriverebbe dal documento. Per le regole di tabella di dati, inserire il numero di righe estratte (**Sample table**) e i valori per i campi che le nuove righe leggono (**Row source values**).
 * **Condition values** — per le regole con una condizione, digitare i valori dei campi della condizione. L'anteprima mostra **Conditions match — rule runs** oppure **Conditions do not match — rule is skipped**.
-* Sotto si vede il valore dopo **ogni passo** e il risultato finale che verrebbe scritto ("invoice\_id → INV-230620-03A", oppure "invariato").
+* Sotto si vede il valore dopo **ogni passo** e il risultato finale che verrebbe scritto ("invoice\_id → INV-230620-03A", oppure "unchanged").
 
 **Spazi nei valori di esempio:** `·` qui sotto rappresenta uno spazio ordinario. I marcatori rendono leggibile l'input; inserire spazi reali in **Sample input**.
 
@@ -187,7 +187,7 @@ Campo di intestazione **Purchase Order** · solo quando _Purchase Order is empty
 
 <figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>La regola e la sua anteprima live: <code>po-4711</code> diventa <code>PO-4711</code> in <code>purchase_order</code>. Regola di esempio su un tipo di documento di test.</p></figcaption></figure>
 
-Alcuni fornitori stampano il numero d'ordine dove l'estrazione si aspetta il numero di fattura. Allora **Invoice Number** contiene il numero d'ordine e **Purchase Order** è vuoto, e il matcher degli ordini di acquisto non trova nulla da abbinare. Questa regola copia il valore prima che inizi l'abbinamento. In un test su un sistema di sviluppo, un documento con esattamente questo problema è passato da _non abbinato_ a _completamente abbinato_ (2 of 2 lines) quando è stato salvato con la regola. La regola viene eseguita solo mentre **Purchase Order** è vuoto, quindi non sovrascrive mai un numero estratto correttamente.
+Alcuni fornitori stampano il numero d'ordine dove l'estrazione si aspetta il numero di fattura. Allora **Invoice Number** contiene il numero d'ordine e **Purchase Order** è vuoto, e il matcher degli ordini di acquisto non trova nulla da abbinare. Questa regola copia il valore prima che inizi l'abbinamento. In un test su un sistema di sviluppo, un documento con esattamente questo problema è passato da _not matched_ a _fully matched_ (2 of 2 lines) quando è stato salvato con la regola. La regola viene eseguita solo mentre **Purchase Order** è vuoto, quindi non sovrascrive mai un numero estratto correttamente.
 
 ### Rendere comparabili i numeri articolo per il PO matching
 

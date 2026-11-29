@@ -118,7 +118,7 @@ Vergelijk ze met `==`, `!=`, `>`, `>=`, `<`, `<=` en combineer meerdere voorwaar
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — wanneer er iets te matchen is.
 
 {% hint style="warning" %}
-Activatievoorwaarden zijn de meest voorkomende reden waarom een regel "niets doet". Een regel Match op totaal met de voorwaarde `[[count(table_lines)]] > 1` wordt nooit uitgevoerd voor een factuur met één regel — en een [transformatieregel](../../transformation-rules.md) die de factuur samenvouwt tot één totaalregel produceert precies zo'n document. Controleer de aantallen in de matchgeschiedenis voordat je de regel zelf wijzigt.
+Activatievoorwaarden zijn de meest voorkomende reden waarom een regel "niets doet". Een regel Match op totaal met de voorwaarde `[[count(table_lines)]] > 1` wordt nooit uitgevoerd voor een factuur met één regel — en een [transformatieregel](../../transformation-rules/) die de factuur samenvouwt tot één totaalregel produceert precies zo'n document. Controleer de aantallen in de matchgeschiedenis voordat je de regel zelf wijzigt.
 {% endhint %}
 
 #### Kolomvergelijking (matchcriteria)
@@ -211,7 +211,7 @@ De gedefinieerde regelset bepaalt direct de efficiëntie en integriteit van de P
 ## Wat beïnvloedt het resultaat verder
 
 * **Wanneer matching wordt uitgevoerd:** tijdens de documentverwerking, wanneer een gebruiker op **Automatische PO-match** klikt, en **bij elke opslag** waarbij het inkoopordernummer is gewijzigd of nog nooit eerder is opgezocht (bijvoorbeeld wanneer masterdata het na de verwerking invult). Een opslag overschrijft nooit een bestaande match.
-* [**Transformatieregels**](../../transformation-rules.md) worden vóór de match uitgevoerd en kunnen de regelitems wijzigen — en daarmee de regelaantallen waar de activatievoorwaarden naar kijken. Een tabelregel die de regels herbouwt behoudt een bestaande match zolang de regels hetzelfde blijven; als hij gematchte regels vervangt, vervalt de match en wordt de naam van de regel als reden getoond.
+* [**Transformatieregels**](../../transformation-rules/) worden vóór de match uitgevoerd en kunnen de regelitems wijzigen — en daarmee de regelaantallen waar de activatievoorwaarden naar kijken. Een tabelregel die de regels herbouwt behoudt een bestaande match zolang de regels hetzelfde blijven; als hij gematchte regels vervangt, vervalt de match en wordt de naam van de regel als reden getoond.
 * [**Bereken PO-eenheidsprijs**](calculate-po-unit-price.md) verandert welke eenheidsprijs de regels aan de inkooporderzijde vergelijken.
 * [**Tolerantie-instellingen**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) en [**uitgeschakelde statussen**](purchase-order-disable-statuses.md) bepalen hoe strikt de vergelijking is en welke inkooporderregels überhaupt worden aangeboden.
 

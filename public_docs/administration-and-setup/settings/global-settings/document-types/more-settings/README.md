@@ -88,7 +88,7 @@ Drie kaarten staan direct onder de kaart Inkooporder:
 
 * **Lay-outs beheren** schakelt het overzicht Lay-outs beheren in voor dit documenttype. Zie de [Layout Manager](../layout-manager/README.md).
 * **Aangepaste validatieregels** schakelt je eigen validatieregels in. **Validatieregels beheren** opent ze. Zie [Aangepaste validatieregels](../custom-validation-rules.md).
-* **Transformatieregels** schakelt de transformatieregels in. **Transformatieregels beheren** opent ze. Zie [Transformatieregels](../transformation-rules.md).
+* **Transformatieregels** schakelt de transformatieregels in. **Transformatieregels beheren** opent ze. Zie [Transformatieregels](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-nl.png" alt="De kaarten Lay-outs beheren, Aangepaste validatieregels en Transformatieregels"><figcaption><p>De drie kaarten met hun schakelaars.</p></figcaption></figure>
 

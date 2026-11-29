@@ -9,7 +9,7 @@ Dezelfde voorwaardenbouwer wordt gebruikt in alle drie de regelfuncties:
 | Functie | Label in de bouwer | Als de voorwaarde waar is… | Als de voorwaarde onwaar is… | Als de voorwaarde leeg is gelaten… |
 | --- | --- | --- | --- | --- |
 | [Aangepaste validatieregels](custom-validation-rules.md) | Stap 2 **Applies when** | wordt de controle uit stap 3 uitgevoerd | wordt de regel overgeslagen — geen fout, geen waarschuwing | wordt de controle op elk document uitgevoerd |
-| [Transformatieregels](transformation-rules.md) | Stap 2 **Als het actief is** → **Alleen als…** | wijzigt de pipeline de waarde | blijft de waarde ongewijzigd | kies **Always**: de regel wordt op elk document uitgevoerd |
+| [Transformatieregels](transformation-rules/) | Stap 2 **Als het actief is** → **Alleen als…** | wijzigt de pipeline de waarde | blijft de waarde ongewijzigd | kies **Always**: de regel wordt op elk document uitgevoerd |
 | [Lay-outselectieregels](layout-manager/layout-selection-rules.md) | Stap 2 **Applies when** | krijgt het document de lay-out van deze regel (de eerste overeenkomst wint) | probeert DocBits de volgende regel | komt de regel overeen met elk document op zijn prioriteit |
 
 Leer het hier één keer en u kunt het overal gebruiken.

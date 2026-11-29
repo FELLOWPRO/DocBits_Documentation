@@ -10,7 +10,7 @@ DocBits biedt meerdere manieren om documenten te wijzigen, te controleren en te 
 
 | Ik wil … | Gebruik | Waarom |
 | --- | --- | --- |
-| Een waarde opschonen of herschrijven (trimmen, voorvoegsel, datumformaat, eenheidsmapping, standaardwaarde) | [Transformatieregels](settings/global-settings/document-types/transformation-rules.md) | Geen code, live voorbeeld, draait bij elke verwerking en elke opslag |
+| Een waarde opschonen of herschrijven (trimmen, voorvoegsel, datumformaat, eenheidsmapping, standaardwaarde) | [Transformatieregels](settings/global-settings/document-types/transformation-rules/) | Geen code, live voorbeeld, draait bij elke verwerking en elke opslag |
 | Zorgen dat gegevens compleet en aannemelijk zijn, en documenten stoppen die dat niet zijn | [Aangepaste validatieregels](settings/global-settings/document-types/custom-validation-rules.md) | Declaratieve controles, fout of waarschuwing, blokkeert automatische export |
 | Factuurregels matchen met inkooporderregels | [Regels voor het matchen van inkooporders](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Regelsets met toleranties, terugvalopties en een visueel diagram |
 | Iets doen wat een regel niet kan uitdrukken: een lookup, een berekening over velden en tabellen heen, een taak, een statuswijziging op een exact moment | [Script](settings/global-settings/document-types/script/README.md) | Python op 13 triggerpunten in de flow |
@@ -74,7 +74,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 * **Ze draaien** in de eerste transformatieronde, in een optionele ronde na de stamgegevens-lookup, opnieuw na de PO-matching en bij elke opslag. Het validatiescherm toont een voorbeeld.
 * **Ze kunnen** headervelden, tabelkolommen en -rijen en de suborganisatie wijzigen. Elke regel kan worden beperkt tot bepaalde leveranciers of voorwaarden.
 * **Ze kunnen niet** een document stoppen, andere systemen aanroepen, stamgegevens-lookups gebruiken of taken aanmaken. Een regel die niet kan worden toegepast, laat de waarde ongewijzigd.
-* **Meer lezen:** [Transformatieregels](settings/global-settings/document-types/transformation-rules.md)
+* **Meer lezen:** [Transformatieregels](settings/global-settings/document-types/transformation-rules/)
 
 ### Aangepaste validatieregels
 
@@ -149,7 +149,7 @@ Een workflow die een veld schrijft, gedraagt zich als een persoon die het docume
 
 ## Gerelateerde pagina's
 
-* [Transformatieregels](settings/global-settings/document-types/transformation-rules.md)
+* [Transformatieregels](settings/global-settings/document-types/transformation-rules/)
 * [Aangepaste validatieregels](settings/global-settings/document-types/custom-validation-rules.md)
 * [Regels voor het matchen van inkooporders](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

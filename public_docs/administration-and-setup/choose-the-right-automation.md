@@ -10,7 +10,7 @@ DocBits ofrece varias formas de modificar, comprobar y enrutar documentos: **Tra
 
 | Quiero … | Usar | Por qué |
 | --- | --- | --- |
-| Limpiar o reescribir un valor (recortar, prefijo, formato de fecha, mapeo de unidades, valor por defecto) | [Reglas de transformación](settings/global-settings/document-types/transformation-rules.md) | Sin código, vista previa en directo, se ejecutan en cada pasada y al guardar |
+| Limpiar o reescribir un valor (recortar, prefijo, formato de fecha, mapeo de unidades, valor por defecto) | [Reglas de transformación](settings/global-settings/document-types/transformation-rules/) | Sin código, vista previa en directo, se ejecutan en cada pasada y al guardar |
 | Asegurarme de que los datos estén completos y sean plausibles, y detener los documentos que no lo sean | [Reglas de validación personalizadas](settings/global-settings/document-types/custom-validation-rules.md) | Comprobaciones declarativas, error o advertencia, bloquean la exportación automática |
 | Conciliar las líneas de factura con las líneas de la orden de compra | [Reglas de coincidencia de órdenes de compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Conjuntos de reglas con tolerancias, alternativas y un diagrama visual |
 | Hacer algo que una regla no puede expresar: una búsqueda, un cálculo entre campos y tablas, una tarea, un cambio de estado en un momento exacto | [Script](settings/global-settings/document-types/script/README.md) | Python en 13 puntos de activación del flujo |
@@ -74,7 +74,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 * **Se ejecutan** en la primera pasada de transformación, en una pasada opcional tras la búsqueda en datos maestros, de nuevo tras el PO matching y en cada guardado. La pantalla de validación muestra una vista previa.
 * **Pueden** modificar campos de encabezado, columnas y filas de tabla, y la suborganización. Cada regla puede limitarse a ciertos proveedores o condiciones.
 * **No pueden** detener un documento, llamar a otros sistemas, usar búsquedas en datos maestros ni crear tareas. Una regla que no se puede aplicar deja el valor como está.
-* **Más información:** [Reglas de transformación](settings/global-settings/document-types/transformation-rules.md)
+* **Más información:** [Reglas de transformación](settings/global-settings/document-types/transformation-rules/)
 
 ### Reglas de validación personalizadas
 
@@ -149,7 +149,7 @@ Un workflow que escribe un campo se comporta como una persona que guarda el docu
 
 ## Páginas relacionadas
 
-* [Reglas de transformación](settings/global-settings/document-types/transformation-rules.md)
+* [Reglas de transformación](settings/global-settings/document-types/transformation-rules/)
 * [Reglas de validación personalizadas](settings/global-settings/document-types/custom-validation-rules.md)
 * [Reglas de coincidencia de órdenes de compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

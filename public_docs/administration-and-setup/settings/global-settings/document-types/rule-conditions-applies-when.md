@@ -9,7 +9,7 @@ El mismo constructor de condiciones se utiliza en las tres funciones de reglas:
 | Función | Etiqueta en el constructor | Cuando la condición es verdadera… | Cuando es falsa… | Cuando se deja vacía… |
 | --- | --- | --- | --- | --- |
 | [Reglas de validación personalizadas](custom-validation-rules.md) | Paso 2 **Applies when** | se ejecuta la comprobación del paso 3 | la regla se omite: sin error ni advertencia | la comprobación se ejecuta en todos los documentos |
-| [Transformation Rules](transformation-rules.md) | Paso 2 **Cuando se ejecuta** → **Solo cuando…** | el pipeline cambia el valor | el valor se deja como está | elija **Always**: la regla se ejecuta en todos los documentos |
+| [Transformation Rules](transformation-rules/) | Paso 2 **Cuando se ejecuta** → **Solo cuando…** | el pipeline cambia el valor | el valor se deja como está | elija **Always**: la regla se ejecuta en todos los documentos |
 | [Reglas de selección de diseño](layout-manager/layout-selection-rules.md) | Paso 2 **Applies when** | el documento recibe el diseño de esta regla (gana la primera coincidencia) | DocBits prueba con la siguiente regla | la regla coincide con todos los documentos en su prioridad |
 
 Apréndala una vez aquí y podrá usarla en todas partes.

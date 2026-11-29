@@ -1,6 +1,6 @@
 # Quantità esportata nell'unità di misura base
 
-L'interruttore **Export quantity in base unit of measure** si trova nella sezione **Purchase Order** dei **More Settings** di un tipo di documento. Modifica la quantità e il prezzo unitario che l'esportazione verso Infor LN scrive per le righe di ordine abbinate.
+L'interruttore **Export quantity in base unit of measure** si trova nella sezione **Purchase Order** dei **More Settings** di un tipo di documento. Modifica la quantità e il prezzo unitario che l'esportazione verso Infor ERP / SAP scrive per le righe di ordine abbinate.
 
 Aprilo in **Settings → Document Types**, seleziona l'icona a ingranaggio (**More Settings**) sulla scheda del tipo di documento ed espandi **Purchase Order**.
 
@@ -12,12 +12,12 @@ Aprilo in **Settings → Document Types**, seleziona l'icona a ingranaggio (**Mo
 Una riga senza fattore di conversione viene esportata invariata, quindi un fattore mancante non blocca l'esportazione.
 
 {% hint style="info" %}
-La conversione vale solo per l'esportazione verso Infor LN. Gli altri destinatari dell'esportazione mantengono l'unità fatturata.
+La conversione vale solo per l'esportazione verso Infor ERP / SAP. Gli altri destinatari dell'esportazione mantengono l'unità fatturata.
 {% endhint %}
 
 ## Quando usarlo
 
-Attiva l'interruttore quando l'istanza Infor LN si aspetta quantità d'ordine nell'unità di misura base. La conversione usa il fattore memorizzato sulla riga d'ordine, non un fattore che DocBits calcola dall'anagrafica articoli.
+Attiva l'interruttore quando l'istanza Infor ERP / SAP si aspetta quantità d'ordine nell'unità di misura base. La conversione usa il fattore memorizzato sulla riga d'ordine, non un fattore che DocBits calcola dall'anagrafica articoli.
 
 Le impostazioni possono influire sui documenti in uso. Verifica il risultato con un documento di prova prima di salvare la modifica in produzione. L'interruttore cambia i valori esportati; non cambia il modo in cui vengono abbinate le righe di fattura e d'ordine.
 

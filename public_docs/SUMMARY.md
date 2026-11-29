@@ -468,7 +468,7 @@
           * [🇩🇪 ZUGFERD 2.5](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-2-5.md)
       * [Condiciones de la regla (se aplica cuando)](administration-and-setup/settings/global-settings/document-types/rule-conditions-applies-when.md)
       * [Reglas de validación personalizadas](administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)
-      * [Reglas de transformación](administration-and-setup/settings/global-settings/document-types/transformation-rules/)
+      * [Reglas de transformación](administration-and-setup/settings/global-settings/document-types/transformation-rules/README.md)
         * [Reglas de transformación: panorama práctico completo](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
         * [Fundamentos, ámbitos de aplicación y pruebas seguras](administration-and-setup/settings/global-settings/document-types/transformation-rules/01-foundations.md)
         * [Limpiar texto: escritura, recorte y caracteres](administration-and-setup/settings/global-settings/document-types/transformation-rules/02-text-cleaning.md)

@@ -88,7 +88,7 @@ Purchase Order 卡片下方紧接着有三张卡片：
 
 * **Manage Layouts**：为此文档类型启用 Manage Layouts 概览。请参阅 [Layout Manager](../layout-manager/)。
 * **Custom Validation Rules**：启用自定义验证规则。点击 **Manage Validation Rules** 可打开规则。请参阅 [自定义校验规则](../custom-validation-rules.md)。
-* **Transformation Rules**：启用转换规则。点击 **Manage Transformation Rules** 可打开规则。请参阅 [Transformation Rules](../transformation-rules.md)。
+* **Transformation Rules**：启用转换规则。点击 **Manage Transformation Rules** 可打开规则。请参阅 [Transformation Rules](../transformation-rules/)。
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="Manage Layouts、Custom Validation Rules 和 Transformation Rules 卡片"><figcaption><p>包含各自开关的三张卡片。</p></figcaption></figure>
 

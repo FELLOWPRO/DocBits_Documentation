@@ -10,7 +10,7 @@ DocBits 提供了多种方式来更改、检查和路由文档：**转换规则*
 
 | 我想要…… | 使用 | 原因 |
 | --- | --- | --- |
-| 清理或重写一个值（去除空格、添加前缀、设置日期格式、映射单位、设置默认值） | [转换规则](settings/global-settings/document-types/transformation-rules.md) | 无需代码，可实时预览；每次处理和保存时都会运行 |
+| 清理或重写一个值（去除空格、添加前缀、设置日期格式、映射单位、设置默认值） | [转换规则](settings/global-settings/document-types/transformation-rules/) | 无需代码，可实时预览；每次处理和保存时都会运行 |
 | 确保数据完整且合理，并阻止不符合要求的文档继续处理 | [自定义验证规则](settings/global-settings/document-types/custom-validation-rules.md) | 声明式检查，可报错或警告，并阻止自动导出 |
 | 将发票行项目与采购订单行项目匹配 | [采购订单匹配规则](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | 支持容差、回退规则和可视化图表的规则集 |
 | 执行规则无法表达的操作：查询、跨字段和表格计算、创建任务，或在特定时刻更改状态 | [脚本](settings/global-settings/document-types/script/README.md) | 使用 Python，在流程中的 13 个触发点运行 |
@@ -74,7 +74,7 @@ DocBits 提供了多种方式来更改、检查和路由文档：**转换规则*
 * **运行时机**：首次转换时、主数据查询后的可选执行阶段、采购订单匹配后，以及每次保存时。验证界面会显示预览。
 * **可以执行**：更改抬头字段、表格列和行，以及子组织。每条规则都可以限制为特定供应商或条件。
 * **无法执行**：阻止文档、调用其他系统、查询主数据或创建任务。无法应用规则时，值会保持不变。
-* **了解更多：** [转换规则](settings/global-settings/document-types/transformation-rules.md)
+* **了解更多：** [转换规则](settings/global-settings/document-types/transformation-rules/)
 
 ### 自定义验证规则
 
@@ -149,7 +149,7 @@ DocBits 提供了多种方式来更改、检查和路由文档：**转换规则*
 
 ## 相关页面
 
-* [转换规则](settings/global-settings/document-types/transformation-rules.md)
+* [转换规则](settings/global-settings/document-types/transformation-rules/)
 * [自定义验证规则](settings/global-settings/document-types/custom-validation-rules.md)
 * [采购订单匹配规则](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [脚本](settings/global-settings/document-types/script/README.md)

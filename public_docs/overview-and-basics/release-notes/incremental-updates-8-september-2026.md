@@ -14,7 +14,7 @@
 
 ## 文档
 
-- 新增页面 [转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md)。
+- 新增页面 [转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)。
 - [采购订单匹配规则](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) 现已介绍规则类型、启用条件、回退规则、默认规则集、容差类型和生效列。
 - [计算采购订单单价](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) 介绍净金额计算方式。
 - [采购订单匹配屏幕](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) 说明“为何没有匹配”消息和匹配历史。

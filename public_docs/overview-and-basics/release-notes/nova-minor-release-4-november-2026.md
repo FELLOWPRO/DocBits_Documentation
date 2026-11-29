@@ -16,7 +16,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 ## 原 VESTA 测试版功能：已包含在 NOVA <a href="#former-vesta-beta-features-included-in-nova" id="former-vesta-beta-features-included-in-nova"></a>
 
-**所有原 VESTA 测试版功能均已作为常规功能纳入 NOVA 沙盒。** 对于未使用 VESTA 测试版的客户，这扩展了其团队可用的功能，包括 **管理布局**、[**自定义验证规则**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和 [**转换规则**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md)。组织设置、文档类型开关和访问权限继续适用。
+**所有原 VESTA 测试版功能均已作为常规功能纳入 NOVA 沙盒。** 对于未使用 VESTA 测试版的客户，这扩展了其团队可用的功能，包括 **管理布局**、[**自定义验证规则**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和 [**转换规则**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)。组织设置、文档类型开关和访问权限继续适用。
 
 这些原测试版功能将在 **下一个 VESTA 热修复版本（计划于 [2026 年 11 月 18 日](vesta-hotfix-18-november-2026.md) 发布）** 中成为 VESTA 的正式功能。本公告说明原 VESTA 测试版功能的正式开放；以下章节还介绍了 NOVA 的其他新增功能和改进。
 
@@ -87,7 +87,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 现有的 [无接触智能](../../administration-and-setup/analytics-dashboard/touchless-intelligence/README.md) 仪表板新增了审核和跟进流程：
 
-* **学习到的规则建议。** 重复的手动修正可以建议一条[转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md)。管理员可以查看该规则将写入的内容、支持示例，以及该规则将在哪些文档上替换团队已接受的值。建议需经审核后方可成为生效规则。
+* **学习到的规则建议。** 重复的手动修正可以建议一条[转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)。管理员可以查看该规则将写入的内容、支持示例，以及该规则将在哪些文档上替换团队已接受的值。建议需经审核后方可成为生效规则。
 * **来自审核者的改进请求。** 用户可以从文档助手提交改进请求，供管理员在无接触智能中审核。请求将说明和决策保留在一起。
 * **衡量激活后的效果。** 对于支持的转换规则，DocBits 会比较激活前后的手动修正情况，并在旁边显示无接触处理率。衡量使用 14 天周期，并在数据不足时明确标识，而非虚构改进结果。修改规则会为该修订版启动新的衡量周期。
 * **咨询报告。** 管理员可以生成跨提取、主数据、采购订单匹配、会计、设置和处理流程的改进机会排名视图。在未经衡量之前，预估影响会标注为估算值。
@@ -106,7 +106,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 ## 规则和布局：直接访问和更好的诊断
 
-* **原测试版控件成为正式功能。** 管理布局、[自定义验证规则](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和[转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) 在 NOVA 的文档类型高级设置中直接可见，无需测试版链接。其启用开关仍由管理员控制。这些控件将随所有其他原 VESTA 测试版功能一起包含在计划于 2026 年 11 月 18 日发布的 VESTA 热修复中。
+* **原测试版控件成为正式功能。** 管理布局、[自定义验证规则](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和[转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) 在 NOVA 的文档类型高级设置中直接可见，无需测试版链接。其启用开关仍由管理员控制。这些控件将随所有其他原 VESTA 测试版功能一起包含在计划于 2026 年 11 月 18 日发布的 VESTA 热修复中。
 * **更实用的规则诊断。** 布局选择规则新增了 **记录执行** 选项。规则搜索支持规则标识符，打开编辑器时会加载当前已保存的规则。现有的规则执行日志仍然是查看已执行内容的位置。
 * **选择并打开布局时获得更多上下文。** 搜索目标布局、预览其内容，并从选择规则中直接打开目标。审批选择规则可正确接受受支持的审批布局类型。管理员还可以从文档验证中获取快捷方式，直接跳转到该文档类型的布局编辑器。
 * **选择多个条件值。** 诸如 **属于以下之一** 等条件支持选择多个值。
@@ -114,7 +114,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 主数据查找后的转换、基本规则执行日志、更宽的规则编辑器以及标准规则克隆修复已在 VESTA 基线中实现。NOVA 延续了这些功能，并将原测试版管理控件作为常规功能提供。
 
-有关设置步骤、示例和测试，请参阅 [自定义验证规则](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和 [转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md)。要选择文档使用的布局，请参阅 [布局选择规则](../../administration-and-setup/settings/global-settings/document-types/layout-manager/layout-selection-rules.md)。
+有关设置步骤、示例和测试，请参阅 [自定义验证规则](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) 和 [转换规则](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/)。要选择文档使用的布局，请参阅 [布局选择规则](../../administration-and-setup/settings/global-settings/document-types/layout-manager/layout-selection-rules.md)。
 
 ## 电子发票验证：更清晰的发现结果和策略控制
 

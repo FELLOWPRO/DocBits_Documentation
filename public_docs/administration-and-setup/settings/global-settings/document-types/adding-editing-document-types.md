@@ -29,7 +29,7 @@
 | **字段**             | 打开字段配置。请参阅[添加和编辑字段](fields/adding-and-editing-fields.md)。                                                                                     |
 | **Tables**             | 打开此文档类型的表格列设置。                                                                                                                                   |
 | **验证规则** | 打开此文档类型的[自定义验证规则](custom-validation-rules.md)。规则管理器可用时显示。 |
-| **转换规则** | 打开此文档类型的[转换规则](transformation-rules.md)。规则管理器可用时显示。 |
+| **转换规则** | 打开此文档类型的[转换规则](transformation-rules/)。规则管理器可用时显示。 |
 | **Scripts**            | 如果该功能可用，则打开处理脚本。                                                                                                                               |
 | **Model Training**     | 打开训练数据和模型选项。                                                                                                                                       |
 | **E-Doc**              | 如果可用，则打开电子文档设置。请参阅 [E-Doc 设置](edi/)。                                                                                                       |

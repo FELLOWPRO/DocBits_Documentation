@@ -88,7 +88,7 @@ Tre schede si trovano direttamente sotto la scheda Ordine di acquisto:
 
 * **Gestisci i layout** attiva la panoramica Gestisci i layout per questo tipo di documento. Vedi il [Layout Manager](../layout-manager/README.md).
 * **Regole di convalida personalizzate** attiva le tue regole di convalida. **Gestisci le regole di convalida** le apre. Vedi [Regole di convalida personalizzate](../custom-validation-rules.md).
-* **Regole di trasformazione** attiva le regole di trasformazione. **Gestire le regole di trasformazione** le apre. Vedi [Regole di trasformazione](../transformation-rules.md).
+* **Regole di trasformazione** attiva le regole di trasformazione. **Gestire le regole di trasformazione** le apre. Vedi [Regole di trasformazione](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-it.png" alt="Le schede Gestisci i layout, Regole di convalida personalizzate e Regole di trasformazione"><figcaption><p>Le tre schede con i loro interruttori.</p></figcaption></figure>
 

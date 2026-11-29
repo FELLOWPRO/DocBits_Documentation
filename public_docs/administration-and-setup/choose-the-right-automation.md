@@ -10,7 +10,7 @@ DocBits offre diversi modi per modificare, controllare e instradare i documenti:
 
 | Voglio … | Usa | Perché |
 | --- | --- | --- |
-| Pulire o riscrivere un valore (rimuovere spazi, aggiungere un prefisso, formato data, mappatura unità, valore predefinito) | [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules.md) | Nessun codice, anteprima dal vivo, viene eseguita a ogni passaggio e a ogni salvataggio |
+| Pulire o riscrivere un valore (rimuovere spazi, aggiungere un prefisso, formato data, mappatura unità, valore predefinito) | [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/) | Nessun codice, anteprima dal vivo, viene eseguita a ogni passaggio e a ogni salvataggio |
 | Assicurarmi che i dati siano completi e plausibili e fermare i documenti che non lo sono | [Regole di convalida personalizzate](settings/global-settings/document-types/custom-validation-rules.md) | Controlli dichiarativi, errore o avviso, bloccano l'esportazione automatica |
 | Abbinare le righe della fattura alle righe dell'ordine di acquisto | [Regole di Corrispondenza degli Ordini di Acquisto](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Set di regole con tolleranze, alternative e un diagramma visivo |
 | Fare qualcosa che una regola non può esprimere: una ricerca, un calcolo tra campi e tabelle, un'attività, un cambio di stato in un momento preciso | [Script](settings/global-settings/document-types/script/README.md) | Python in 13 punti di attivazione del flusso |
@@ -74,7 +74,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 * **Vengono eseguite** al primo passaggio di trasformazione, a un passaggio facoltativo dopo la ricerca nei dati anagrafici, di nuovo dopo l'abbinamento PO e a ogni salvataggio. La schermata di convalida mostra un'anteprima.
 * **Possono** modificare campi di intestazione, colonne e righe di tabella e la sotto-organizzazione. Ogni regola può essere limitata a determinati fornitori o condizioni.
 * **Non possono** fermare un documento, chiamare altri sistemi, usare ricerche nei dati anagrafici o creare attività. Una regola che non può essere applicata lascia il valore com'è.
-* **Approfondisci:** [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules.md)
+* **Approfondisci:** [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/)
 
 ### Regole di convalida personalizzate
 
@@ -149,7 +149,7 @@ Un workflow che scrive un campo si comporta come una persona che salva il docume
 
 ## Pagine correlate
 
-* [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules.md)
+* [Regole di Trasformazione](settings/global-settings/document-types/transformation-rules/)
 * [Regole di convalida personalizzate](settings/global-settings/document-types/custom-validation-rules.md)
 * [Regole di Corrispondenza degli Ordini di Acquisto](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

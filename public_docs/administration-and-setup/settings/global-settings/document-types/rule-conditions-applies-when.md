@@ -9,7 +9,7 @@ Lo stesso costruttore di condizioni è usato in tutte e tre le funzioni di regol
 | Funzione | Etichetta nel costruttore | Quando la condizione è vera… | Quando è falsa… | Quando è lasciata vuota… |
 | --- | --- | --- | --- | --- |
 | [Regole di convalida personalizzate](custom-validation-rules.md) | Passaggio 2 **Applies when** | viene eseguito il controllo del passaggio 3 | la regola viene saltata — nessun errore, nessun avviso | il controllo viene eseguito su ogni documento |
-| [Regole di trasformazione](transformation-rules.md) | Passaggio 2 **Quando corre** → **Solo quando…** | la pipeline modifica il valore | il valore resta com'è | scegliere **Always**: la regola viene eseguita su ogni documento |
+| [Regole di trasformazione](transformation-rules/) | Passaggio 2 **Quando corre** → **Solo quando…** | la pipeline modifica il valore | il valore resta com'è | scegliere **Always**: la regola viene eseguita su ogni documento |
 | [Regole di selezione del layout](layout-manager/layout-selection-rules.md) | Passaggio 2 **Applies when** | il documento riceve il layout di questa regola (vince la prima corrispondenza) | DocBits prova la regola successiva | la regola corrisponde a ogni documento con la sua priorità |
 
 Imparandolo qui una volta, è possibile usarlo ovunque.

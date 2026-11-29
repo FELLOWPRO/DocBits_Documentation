@@ -29,7 +29,7 @@ Trovare la carta del tipo sotto **Tipi di documento predefiniti** o **Tipi di do
 | **Campi** | Apre la configurazione dei campi. Vedere la pagina dei [Campi](fields/adding-and-editing-fields.md). |
 | **Tavoli** | Apre le colonne della tabella per questo tipo di documento. |
 | **Regole di convalida** | Apre le [regole di convalida personalizzate](custom-validation-rules.md) di questo tipo di documento. Visibile quando il gestore delle regole è disponibile. |
-| **Regole di trasformazione** | Apre le [regole di trasformazione](transformation-rules.md) di questo tipo di documento. Visibile quando il gestore delle regole è disponibile. |
+| **Regole di trasformazione** | Apre le [regole di trasformazione](transformation-rules/) di questo tipo di documento. Visibile quando il gestore delle regole è disponibile. |
 | **Script** | Apre gli script di elaborazione quando la funzione è disponibile. |
 | **Modello di formazione** | Apre i dati di addestramento e le opzioni del modello. |
 | **E-Doc** | Apre le impostazioni dei documenti elettronici quando disponibili. Vedere [Documenti elettronici](edi/README.md). |

@@ -118,7 +118,7 @@ Confrontale con `==`, `!=`, `>`, `>=`, `<`, `<=` e combina più condizioni con `
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — ogni volta che c’è qualcosa da abbinare.
 
 {% hint style="warning" %}
-Le condizioni di attivazione sono la ragione più comune per cui una regola "non fa nulla". Una regola di partita sul totale con la condizione `[[count(table_lines)]] > 1` non viene mai eseguita per una fattura a riga singola — e una [regola di trasformazione](../../transformation-rules.md) che riduce la fattura a una riga totale produce esattamente un documento di questo tipo. Controlla i conteggi nella cronologia delle corrispondenze prima di modificare la regola stessa.
+Le condizioni di attivazione sono la ragione più comune per cui una regola "non fa nulla". Una regola di partita sul totale con la condizione `[[count(table_lines)]] > 1` non viene mai eseguita per una fattura a riga singola — e una [regola di trasformazione](../../transformation-rules/) che riduce la fattura a una riga totale produce esattamente un documento di questo tipo. Controlla i conteggi nella cronologia delle corrispondenze prima di modificare la regola stessa.
 {% endhint %}
 
 #### Confronto Colonne (Criteri di Corrispondenza)
@@ -211,7 +211,7 @@ Il set di regole definito governa direttamente l’efficienza e l’integrità d
 ## Cos’altro influenza il risultato
 
 * **Quando la corrispondenza viene eseguita:** durante l’elaborazione del documento, quando un utente clicca su **Abbinamento automatico PO**, e **ad ogni salvataggio** in cui il numero dell’ordine di acquisto è cambiato o non è mai stato cercato prima (per esempio quando i dati anagrafici lo hanno inserito dopo l’elaborazione). Un salvataggio non sovrascrive mai una corrispondenza già esistente.
-* Le [**regole di trasformazione**](../../transformation-rules.md) vengono eseguite prima della corrispondenza e possono modificare le righe — e con esse i conteggi delle righe che le condizioni di attivazione osservano. Una regola tabella che ricostruisce le righe mantiene una corrispondenza esistente finché le righe restano le stesse; se sostituisce righe abbinate, la corrispondenza viene eliminata e il nome della regola è mostrato come motivo.
+* Le [**regole di trasformazione**](../../transformation-rules/) vengono eseguite prima della corrispondenza e possono modificare le righe — e con esse i conteggi delle righe che le condizioni di attivazione osservano. Una regola tabella che ricostruisce le righe mantiene una corrispondenza esistente finché le righe restano le stesse; se sostituisce righe abbinate, la corrispondenza viene eliminata e il nome della regola è mostrato come motivo.
 * [**Calcolo del prezzo unitario dell’OP**](calculate-po-unit-price.md) modifica quale prezzo unitario le regole confrontano sul lato ordine di acquisto.
 * Le [**impostazioni di tolleranza**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) e gli [**stati disabilitati**](purchase-order-disable-statuses.md) decidono quanto è rigoroso il confronto e quali righe dell’ordine di acquisto sono offerte.
 

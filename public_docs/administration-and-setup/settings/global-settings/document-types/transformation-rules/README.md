@@ -42,7 +42,7 @@ Transformation rules vervangen het grootste deel van de kleine scripts die organ
 | Leveranciers sturen Duitse eenheidscodes (`STK`, `Std`), het ERP verwacht UN/ECE-codes (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR`                               |
 | Artikelnummers komen met een voorvoegsel zoals `Art.-Nr. 4711`                               | Table column _ITEM\_NUMBER_: Affix: strip prefix `Art.-Nr.`                                        |
 | Btw-nummers bevatten spaties en punten                                                       | Header field _Supplier Tax ID_: Sanitise, keep alphanumeric                                        |
-| Een leverancier wordt op het totaal gematcht, niet op de regels                              | Table rows: Clear all rows → Add a row met het nettobedrag                                         |
+| Een leverancier wordt op het totaal gematcht, niet op de regels                              | Table rows: Clear all rows → Add a row with het nettobedrag                                         |
 | Alle documenten van bepaalde leveranciers horen bij een sub-organisatie                     | Routing: de sub-organisatie instellen wanneer _Supplier ID is one of …_                           |
 | Datums moeten in een vast formaat in een vrij tekstveld worden geschreven                   | Header field: Reformat date `%d.%m.%Y`                                                             |
 | Het PO-nummer staat in het verkeerde formulierveld (bijvoorbeeld in _Invoice Number_)        | Header field _Purchase Order_: read from _Invoice Number_, alleen wanneer _Purchase Order is empty_ |
@@ -121,7 +121,7 @@ In de voorbeelden hieronder markeert `·` één spatie, zodat voorloop-, volg- e
 | **Affix**          | add prefix, add suffix, strip prefix, strip suffix; tekst                                 | add prefix `INV-`: `4711` → `INV-4711`; strip prefix `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
 | **Sanitise**       | alleen behouden (alphanumeric, letters, digits, alphanumeric + space) of opgegeven tekens verwijderen | keep alphanumeric: `DE 123.456.789` → `DE123456789`                                        |
 | **Take a slice**   | start, lengte of einde                                                                    | start 0, lengte 4: `2026-09-29` → `2026`                                                   |
-| **Extract**        | patroon, capture group                                                                    | patroon `PO[- ]?(\d+)`, groep 1: `Order PO-45001234` → `45001234`                          |
+| **Extract**        | patroon, capture group                                                                    | patroon `PO[- ]?(\d+)`, group 1: `Order PO-45001234` → `45001234`                          |
 | **Find & replace** | patroon, replace with, aantal (0 = alles)                                                 | patroon `\s+`, vervangen door één spatie: `ACME····GmbH` → `ACME·GmbH`                     |
 | **Map values**     | toewijzingen (van → naar), waarde als niets matcht (leeg = invoer behouden), ignore case  | `STK → PCE`: `stk` → `PCE`                                                                 |
 | **Reformat date**  | uitvoerpatroon (`%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y`)                            | `%d.%m.%Y`: `2026-09-29` → `29.09.2026`                                                    |
@@ -175,7 +175,7 @@ Table column **INVOICE\_TABLE / UNIT** · altijd · Trim → Map values `STK →
 
 ### Eén totaalregel voor een leverancier die op het totaal wordt gematcht
 
-Table rows **INVOICE\_TABLE** · alleen wanneer _Supplier ID is HP0000278_ · Clear all rows → Add a row met `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
+Table rows **INVOICE\_TABLE** · alleen wanneer _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Niet-opgeslagen transformatiestap om een rij aan een gegevenstabel toe te voegen.</p></figcaption></figure>
 
@@ -203,8 +203,8 @@ Als de factuur `Art.-Nr. ab-12/3` schrijft en de purchase order `AB123` heeft, m
 | ------------------------------------------------ | ------------------------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
 | Spaties en punten uit het btw-nummer verwijderen | Header _Supplier Tax ID_                         | altijd                                    | Sanitise: keep alphanumeric                             |
 | Het artikelvoorvoegsel verwijderen               | Column _ITEM\_NUMBER_                            | altijd                                    | Affix: strip prefix `Art.-Nr.`                          |
-| Leveranciersnummers van 10 cijfers               | Header _Supplier ID_                             | altijd                                    | Trim → Pad lengte 10 met `0`, left                      |
-| Het PO-nummer uit een referentietekst halen      | Header _Purchase Order_, read from another field | alleen wanneer _Purchase Order is empty_  | Extract `PO[- ]?(\d+)`, groep 1                         |
+| Leveranciersnummers van 10 cijfers               | Header _Supplier ID_                             | altijd                                    | Trim → Pad length 10 with `0`, left                      |
+| Het PO-nummer uit een referentietekst halen      | Header _Purchase Order_, read from another field | alleen wanneer _Purchase Order is empty_  | Extract `PO[- ]?(\d+)`, group 1                         |
 | Altijd één valuta voor een leverancier gebruiken | Header _Currency_                                | alleen wanneer _Supplier ID is 10040_     | Fix value `CHF`                                         |
 | Een verkeerd geëxtraheerde waarde verwijderen    | Header _Discount Term_                           | alleen wanneer _Supplier ID is 20723_     | Clear                                                   |
 | Prijsbasis per eenheid                           | Column _UNIT\_PRICE\_PER_                        | alleen wanneer _row.UNIT\_PRICE\_PER is empty_ | Fix value `1`                                       |

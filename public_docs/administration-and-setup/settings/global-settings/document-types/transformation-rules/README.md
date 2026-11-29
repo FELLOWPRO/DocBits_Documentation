@@ -42,7 +42,7 @@ Transformationsregeln ersetzen die meisten kleinen Skripte, die Organisationen f
 | Lieferanten senden deutsche Einheitencodes (`STK`, `Std`), das ERP erwartet UN/ECE-Codes (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR`                        |
 | Artikelnummern enthalten ein Präfix wie `Art.-Nr. 4711`                                      | Table column _ITEM\_NUMBER_: Affix: strip prefix `Art.-Nr.`                                        |
 | USt-IdNrn. enthalten Leerzeichen und Punkte                                                  | Header field _Supplier Tax ID_: Sanitise, keep alphanumeric                                       |
-| Ein Lieferant wird über die Summe zugeordnet, nicht über Positionen                         | Table rows: Clear all rows → Add a row mit dem Nettobetrag                                        |
+| Ein Lieferant wird über die Summe zugeordnet, nicht über Positionen                         | Table rows: Clear all rows → Add a row with dem Nettobetrag                                        |
 | Alle Dokumente bestimmter Lieferanten gehören zu einer Unterorganisation                     | Routing: Unterorganisation setzen, wenn _Supplier ID is one of …_                                |
 | Datumswerte müssen in einem festen Format in ein Freitextfeld geschrieben werden             | Header field: Reformat date `%d.%m.%Y`                                                             |
 | Die PO-Nummer steht im falschen Feld (zum Beispiel in _Invoice Number_)                      | Header field _Purchase Order_: aus _Invoice Number_ lesen, nur wenn _Purchase Order is empty_     |
@@ -175,7 +175,7 @@ Table column **INVOICE\_TABLE / UNIT** · always · Trim → Map values `STK →
 
 ### Eine Summenzeile für einen über die Summe zugeordneten Lieferanten
 
-Table rows **INVOICE\_TABLE** · nur wenn _Supplier ID is HP0000278_ · Clear all rows → Add a row mit `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
+Table rows **INVOICE\_TABLE** · nur wenn _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Nicht gespeicherter Transformationsschritt zum Hinzufügen einer Tabellenzeile.</p></figcaption></figure>
 

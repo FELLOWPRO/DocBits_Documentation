@@ -938,6 +938,8 @@
   * [Have invoice processing times explained in the chat](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times.md)
   * [Set up invoice processing times](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup.md)
   * [Set up unit of measure reconcile](advanced-functions-and-tools/knowledge-assistant/uom-reconcile-setup.md)
+  * [Investigate purchasing, receiving, payables and supplier quality in the chat](advanced-functions-and-tools/knowledge-assistant/supply-chain-investigations.md)
+  * [Set up supply chain investigations](advanced-functions-and-tools/knowledge-assistant/supply-chain-investigations-setup.md)
   * [Troubleshooting](advanced-functions-and-tools/knowledge-assistant/troubleshooting.md)
   * [What it can and cannot do](advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do.md)
   * [Use web search in the assistant](advanced-functions-and-tools/knowledge-assistant/web-search-use.md)

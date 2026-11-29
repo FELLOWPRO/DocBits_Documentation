@@ -57,6 +57,8 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
 | [Set up unit of measure reconcile](uom-reconcile-setup.md) | Administrators: switch on the function per organization, check master data and tolerances |
+| [Investigate purchasing, receiving, payables and supplier quality in the chat](supply-chain-investigations.md) | Ask about a purchase order line, goods receipts, the UVR, overdue invoices or a supplier lot, and read the answer (demo data at this stage) |
+| [Set up supply chain investigations](supply-chain-investigations-setup.md) | Administrators: switch on the function per organization, understand the demo data and the limits |
 | [Troubleshooting](troubleshooting.md) | Look up a symptom and the action that helps |
 | [What it can and cannot do](what-it-can-and-cannot-do.md) | Understand the limits and what has been tested |
 | [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information, read the sources and know the limits |

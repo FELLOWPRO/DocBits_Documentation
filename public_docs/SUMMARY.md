@@ -933,6 +933,8 @@
   * [Rechnungs-Durchlaufzeiten im Chat erklären lassen](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times.md)
   * [Rechnungs-Durchlaufzeiten einrichten](advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup.md)
   * [Mengeneinheiten-Abgleich einrichten](advanced-functions-and-tools/knowledge-assistant/uom-reconcile-setup.md)
+  * [Einkauf, Wareneingang, Kreditoren und Lieferantenqualität im Chat untersuchen](advanced-functions-and-tools/knowledge-assistant/supply-chain-investigations.md)
+  * [Lieferketten-Untersuchungen einrichten](advanced-functions-and-tools/knowledge-assistant/supply-chain-investigations-setup.md)
   * [Fehlerbehebung](advanced-functions-and-tools/knowledge-assistant/troubleshooting.md)
   * [Was er kann und was nicht](advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do.md)
   * [Websuche im Assistenten nutzen](advanced-functions-and-tools/knowledge-assistant/web-search-use.md)

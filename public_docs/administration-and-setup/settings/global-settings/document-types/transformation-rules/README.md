@@ -42,7 +42,7 @@ Zasady transformacji zastępują większość małych skryptów, które organiza
 | Dostawcy przysyłają niemieckie kody jednostek (`STK`, `Std`), a ERP oczekuje kodów UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR` |
 | Numery pozycji mają prefiks, na przykład `Art.-Nr. 4711` | Table column _ITEM\_NUMBER_: Affix: usuń prefiks `Art.-Nr.` |
 | Identyfikatory podatkowe zawierają spacje i kropki | Header field _Supplier Tax ID_: Sanitise, zachowaj tylko znaki alfanumeryczne |
-| Dostawca jest dopasowywany po sumie, a nie po pozycjach | Table rows: Clear all rows → Add a row z kwotą netto |
+| Dostawca jest dopasowywany po sumie, a nie po pozycjach | Table rows: Clear all rows → Add a row with kwotą netto |
 | Wszystkie dokumenty określonych dostawców należą do podorganizacji | Routing: ustaw podorganizację, gdy _Supplier ID is one of …_ |
 | Daty muszą być zapisywane w stałym formacie w polu tekstowym | Header field: Reformat date `%d.%m.%Y` |
 | Numer PO znajduje się w niewłaściwym polu formularza (na przykład w _Invoice Number_) | Header field _Purchase Order_: odczytaj z _Invoice Number_, tylko gdy _Purchase Order is empty_ |
@@ -175,7 +175,7 @@ Table column **INVOICE\_TABLE / UNIT** · zawsze · Trim → Map values `STK →
 
 ### Jeden wiersz sumy dla dostawcy dopasowywanego po sumie
 
-Table rows **INVOICE\_TABLE** · tylko gdy _Supplier ID is HP0000278_ · Clear all rows → Add a row z `POSITION` = wartość `001`, `QUANTITY` = wartość `1`, `NET_AMOUNT` = pole formularza _Total Net Amount_.
+Table rows **INVOICE\_TABLE** · tylko gdy _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = wartość `001`, `QUANTITY` = wartość `1`, `NET_AMOUNT` = pole formularza _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Niezapisany krok transformacji dodający wiersz tabeli danych.</p></figcaption></figure>
 

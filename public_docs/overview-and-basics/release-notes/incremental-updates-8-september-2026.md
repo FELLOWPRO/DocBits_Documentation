@@ -14,7 +14,7 @@
 
 ## Dokumentation
 
-- Neue Seite [Transformationsregeln](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Neue Seite [Transformationsregeln](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Regeln für den Bestellabgleich](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) behandelt jetzt Regeltypen, Aktivierungsbedingungen, Fallback-Regeln, das Standardregelset, Toleranztypen und die wirksamen Spalten.
 - [Bestell-Einheitspreis berechnen](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) beschreibt die Netto-Betragsberechnung.
 - [Bildschirm Bestellabgleich](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) erklärt die Meldungen „Warum gibt es keinen Abgleich“ und die Abgleichhistorie.

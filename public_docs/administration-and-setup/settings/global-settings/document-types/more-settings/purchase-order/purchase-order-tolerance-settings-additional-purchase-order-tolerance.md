@@ -4,7 +4,7 @@ Mengen, Einzelpreise und zusätzliche Kosten dürfen nur innerhalb der fachlich 
 
 ## PO-Abgleichsregeln und Toleranzen konfigurieren
 
-Der Rundgang öffnet den Dokumenttyp Rechnung, prüft die veröffentlichte Regelversion und erstellt daraus einen inaktiven Entwurf. Er erklärt Regeltypen, Priorität innerhalb der Abgleichstufe, Vergleichsspalten, Mengenbasis, Abgleichmodi und Toleranzberechnungen. Gespeichert wird nur der Tutorial-Entwurf; die aktive Version und die globalen Toleranzen bleiben unverändert. Die Rechnung mit fünf Prozent dient als Beispiel und ändert keine aktive Toleranz.
+Der Rundgang öffnet den Dokumenttyp Rechnung, prüft die veröffentlichte Regelversion und erstellt daraus einen inaktiven Entwurf. Er erklärt Regeltypen, Priorität innerhalb der Abgleichstufe, Vergleichsspalten, Mengenbasis, Abgleichmodi und Toleranzberechnungen. Gespeichert wird nur der Tutorial-Entwurf; die aktive Version und die globalen Toleranzen bleiben unverändert. Die im Rundgang verwendete Toleranz von fünf Prozent ist ein Beispiel und ändert keine aktive Toleranz.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/de.mp4" %}
 

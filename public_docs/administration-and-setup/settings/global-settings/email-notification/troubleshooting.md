@@ -1,6 +1,6 @@
 # Fehlerbehebung
 
-Dies sind einige Tipps und zusätzliche Schritte zur Fehlerbehebung bei verzögerten Benachrichtigungen, die Sie unternehmen können, um Verzögerungen bei der Zustellung von Benachrichtigungen zu beheben:
+Diese Tipps und zusätzlichen Schritte zur Fehlerbehebung helfen Ihnen, Verzögerungen bei der Zustellung von Benachrichtigungen zu beheben:
 
 ## Verzögerte Benachrichtigungen:
 

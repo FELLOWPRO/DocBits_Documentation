@@ -43,7 +43,7 @@ Die Workflow-Karte "Single Assigned User Condition" ist unverzichtbar für ein p
 
 **Verwendungszweck:** Behandeln Sie die Warteschlange eines bestimmten Prüfers.
 
-**Konfiguration:** Wählen Sie den Gleichheitsoperator und `Demo Reviewer A`.
+**Konfiguration:** Wählen Sie den Operator **IS** und `Demo Reviewer A` aus.
 
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein diesem Benutzer zugewiesenes Dokument besteht; ein anderer zugewiesener Benutzer schlägt fehl.
 

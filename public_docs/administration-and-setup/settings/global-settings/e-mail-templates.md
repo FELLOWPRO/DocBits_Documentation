@@ -2,7 +2,7 @@
 
 ## **Überblick**
 
-Mit E-Mail-Vorlagen passen Sie die automatisierten E-Mails an, die DocBits versendet — zum Beispiel Genehmigungserinnerungen oder Fehlerbenachrichtigungen. Eine Vorlage definiert Betreffzeile und Inhalt und kann dynamische Felder (z. B. `{{InvoiceNumber}}`), Bilder und Rich-Text-Formatierungen enthalten.
+Mit E-Mail-Vorlagen passen Sie die automatisierten E-Mails an, die DocBits versendet — zum Beispiel Genehmigungserinnerungen oder Fehlerbenachrichtigungen. Eine Vorlage definiert Betreffzeile und Inhalt und kann dynamische Felder (z. B. `{{invoice_id}}`), Bilder und Rich-Text-Formatierungen enthalten.
 
 ## **Zugriff auf E-Mail-Vorlagen**
 

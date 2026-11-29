@@ -116,7 +116,7 @@ In de voorbeelden hieronder markeert `·` één spatie, zodat voorloop-, volg- e
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
 | **Trim**           | side (both, left, right); tekens (leeg = witruimte)                                      | `··4711·` → `4711`; met tekens `0` en side left: `004711` → `4711`                        |
-| **Pad**            | lengte, vulteken, zijde                                                                   | lengte 10, `0`, left: `4711` → `0000004711`                                                |
+| **Pad**            | length, fill character, side                                                                   | lengte 10, `0`, left: `4711` → `0000004711`                                                |
 | **Truncate**       | maximale lengte                                                                           | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                          |
 | **Affix**          | add prefix, add suffix, strip prefix, strip suffix; tekst                                 | add prefix `INV-`: `4711` → `INV-4711`; strip prefix `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
 | **Sanitise**       | alleen behouden (alphanumeric, letters, digits, alphanumeric + space) of opgegeven tekens verwijderen | keep alphanumeric: `DE 123.456.789` → `DE123456789`                                        |

@@ -43,7 +43,7 @@
 
 **何时使用：** 仅当将文档分配给经批准的审阅者时才继续。
 
-**配置：** 选择 is-one-of 以及配置的演示用户`Demo Reviewer A` 和 `Demo Reviewer B`。
+**配置：** 选择 **IS** 运算符以及配置的演示用户`Demo Reviewer A` 和 `Demo Reviewer B`。
 
 **预期结果及反例：**分配给`Demo Reviewer B`的文档通过；分配给不同用户的失败。
 

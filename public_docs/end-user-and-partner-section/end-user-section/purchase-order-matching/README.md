@@ -45,7 +45,7 @@ Veelvoorkomende meldingen en vervolgstappen:
 | Geen openstaande orderregels | Controleer de [statussen van geconsumeerde regels](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) en de uitgesloten statussen. |
 
 {% hint style="warning" %}
-Opslaan kan het matchen opnieuw starten na een gewijzigd of nieuw gedetecteerd PO-nummer. Controleer het getoonde resultaat na het opslaan. Als een match niet kan worden opgeslagen, leest u de foutmelding op het scherm en vraagt u een beheerder de [transformatieregel](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) en de [matchregels](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) te controleren.
+Opslaan kan het matchen opnieuw starten na een gewijzigd of nieuw gedetecteerd PO-nummer. Controleer het getoonde resultaat na het opslaan. Als een match niet kan worden opgeslagen, leest u de foutmelding op het scherm en vraagt u een beheerder de [transformatieregel](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) en de [matchregels](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) te controleren.
 {% endhint %}
 
 Gebruik **Matchgeschiedenis** (klokpictogram, voor zover uw rechten dat toestaan) om te inspecteren hoe een eerdere match is bepaald. Dit is een alleen-lezen weergave. U kunt bekijken welke regels zijn uitgevoerd en waarom een kandidaat niet matchte; het openen van de geschiedenis exporteert het document niet.

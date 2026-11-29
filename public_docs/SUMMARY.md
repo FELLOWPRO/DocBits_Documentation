@@ -467,7 +467,7 @@
           * [🇩🇪 ZUGFERD 2.5](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-2-5.md)
       * [Regelvoorwaarden (Applies when)](administration-and-setup/settings/global-settings/document-types/rule-conditions-applies-when.md)
       * [Aangepaste validatieregels](administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)
-      * [Transformatieregels](administration-and-setup/settings/global-settings/document-types/transformation-rules.md)
+      * [Transformatieregels](administration-and-setup/settings/global-settings/document-types/transformation-rules/README.md)
         * [Transformatieregels: volledig praktisch overzicht](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
         * [Basisprincipes, toepassingsbereiken en veilige tests](administration-and-setup/settings/global-settings/document-types/transformation-rules/01-foundations.md)
         * [Tekst opschonen: Schrijfwijze, trimmen en tekens](administration-and-setup/settings/global-settings/document-types/transformation-rules/02-text-cleaning.md)

@@ -14,7 +14,7 @@
 
 ## Documentatie
 
-- Nieuwe pagina [Transformatierules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nieuwe pagina [Transformatierules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Purchase Order Matching Rules](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) behandelt nu regeltypes, activatievoorwaarden, fallback regels, de standaard regelsset, tolerantie types en de effectieve kolommen.
 - [Calculate PO unit price](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) beschrijft de netto-bedrag berekening.
 - [Purchase Order Matching Screen](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) legt de "waarom is er geen match" berichten en de matching geschiedenis uit.

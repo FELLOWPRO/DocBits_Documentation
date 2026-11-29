@@ -29,7 +29,7 @@ Zoek de kaart van het type onder **Standaarddocumenttypen** of **Aangepaste docu
 | **Velden** | Opent de veldconfiguratie. Zie [Velden toevoegen en bewerken](fields/adding-and-editing-fields.md). |
 | **Tabellen** | Opent de tabelkolommen van dit documenttype. |
 | **Validatieregels** | Opent de [aangepaste validatieregels](custom-validation-rules.md) van dit documenttype. Wordt getoond wanneer de regelbeheerder beschikbaar is. |
-| **Transformatieregels** | Opent de [transformatieregels](transformation-rules.md) van dit documenttype. Wordt getoond wanneer de regelbeheerder beschikbaar is. |
+| **Transformatieregels** | Opent de [transformatieregels](transformation-rules/) van dit documenttype. Wordt getoond wanneer de regelbeheerder beschikbaar is. |
 | **Scripts** | Opent verwerkingsscripts wanneer die functie beschikbaar is. |
 | **Modeltraining** | Opent trainingsgegevens en modelopties. |
 | **E-Doc** | Opent de instellingen voor elektronische documenten wanneer beschikbaar. Zie [e-docs](edi/README.md). |

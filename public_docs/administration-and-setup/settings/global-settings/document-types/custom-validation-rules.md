@@ -308,6 +308,6 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 ## Gerelateerd
 
 * [Regelvoorwaarden (Applies when)](rule-conditions-applies-when.md) — voorwaarden in detail
-* [Transformatieregels](transformation-rules.md) — waarden corrigeren voordat ze worden gevalideerd
+* [Transformatieregels](transformation-rules/) — waarden corrigeren voordat ze worden gevalideerd
 * [Lay-outselectieregels](layout-manager/layout-selection-rules.md) — de lay-out kiezen die een document gebruikt
 * [Validatie en matchscore instellen](fields/setting-validation-and-match-score.md) — validatie-instellingen per veld

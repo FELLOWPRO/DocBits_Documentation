@@ -34,7 +34,7 @@ Kies een releasekanaal om te zien wat er verandert voor uw team. **In de NOVA-cy
 
 ### Handleidingen voor het instellen van regels
 
-* [**Transformatieregels**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md): maak geëxtraheerde waarden schoon en herschrijf ze, bouw een reeks stappen en bekijk het resultaat vooraf. **Bekijk:** [Video bekijken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/nl.mp4).
+* [**Transformatieregels**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/): maak geëxtraheerde waarden schoon en herschrijf ze, bouw een reeks stappen en bekijk het resultaat vooraf. **Bekijk:** [Video bekijken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/nl.mp4).
 * [**Aangepaste validatieregels**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md): definieer controles voor velden en tabelrijen, kies voorwaarden en ernst, en test uw regels. **Bekijk:** [Engelse video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4).
 * [**Inkoopordermatchingsregels**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md): configureer matchingtypes, toleranties en uitvoervolgorde, en beheer regelversies. **Gerelateerde video — Kies de juiste automatisering:** [Video bekijken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/nl.mp4).
 

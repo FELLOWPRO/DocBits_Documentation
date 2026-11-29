@@ -115,7 +115,7 @@ Dans les exemples ci-dessous, `·` marque un espace afin que les espaces de déb
 | Étape              | Paramètres                                                                                | Exemple d'entrée → sortie                                                                  |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
-| **Trim**           | côté (both, left, right) ; caractères (vide = espaces)                                    | `··4711·` → `4711` ; avec les caractères `0` et le côté left : `004711` → `4711`           |
+| **Trim**           | side (both, left, right) ; caractères (vide = espaces)                                    | `··4711·` → `4711` ; avec les caractères `0` et side left : `004711` → `4711`           |
 | **Pad**            | longueur, caractère de remplissage, côté                                                  | longueur 10, `0`, left : `4711` → `0000004711`                                             |
 | **Truncate**       | longueur maximale                                                                         | 10 : `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                         |
 | **Affix**          | ajouter un préfixe, ajouter un suffixe, supprimer le préfixe, supprimer le suffixe ; texte | ajouter le préfixe `INV-` : `4711` → `INV-4711` ; supprimer le préfixe `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |

@@ -42,7 +42,7 @@ Las reglas de transformación sustituyen la mayoría de los pequeños scripts qu
 | Los proveedores envían códigos de unidad alemanes (`STK`, `Std`) y el ERP espera códigos UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR` |
 | Los números de artículo llegan con un prefijo como `Art.-Nr. 4711` | Table column _ITEM\_NUMBER_: Affix: quitar prefijo `Art.-Nr.` |
 | Los ID fiscales contienen espacios y puntos | Header field _Supplier Tax ID_: Sanitise, conservar alfanumérico |
-| Un proveedor se compara por el total, no por líneas | Table rows: Clear all rows → Add a row con el importe neto |
+| Un proveedor se compara por el total, no por líneas | Table rows: Clear all rows → Add a row with el importe neto |
 | Todos los documentos de determinados proveedores pertenecen a una suborganización | Routing: establecer la suborganización cuando _Supplier ID is one of …_ |
 | Las fechas deben escribirse en un formato fijo en un campo de texto libre | Header field: Reformat date `%d.%m.%Y` |
 | El número de pedido está en el campo equivocado (por ejemplo, en _Invoice Number_) | Header field _Purchase Order_: leer de _Invoice Number_, solo cuando _Purchase Order is empty_ |
@@ -175,7 +175,7 @@ Table column **INVOICE\_TABLE / UNIT** · siempre · Trim → Map values `STK �
 
 ### Una única línea de total para un proveedor comparado por el total
 
-Table rows **INVOICE\_TABLE** · solo cuando _Supplier ID is HP0000278_ · Clear all rows → Add a row con `POSITION` = valor `001`, `QUANTITY` = valor `1`, `NET_AMOUNT` = campo _Total Net Amount_.
+Table rows **INVOICE\_TABLE** · solo cuando _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = valor `001`, `QUANTITY` = valor `1`, `NET_AMOUNT` = campo _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Paso de transformación sin guardar para añadir una fila a una tabla de datos.</p></figcaption></figure>
 

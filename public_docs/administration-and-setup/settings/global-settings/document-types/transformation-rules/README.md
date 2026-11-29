@@ -42,7 +42,7 @@ Le regole di trasformazione sostituiscono la maggior parte dei piccoli script ch
 | I fornitori inviano codici unità tedeschi (`STK`, `Std`), l'ERP si aspetta codici UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR`                               |
 | I numeri articolo arrivano con un prefisso come `Art.-Nr. 4711`                                      | Table column _ITEM\_NUMBER_: Affix: strip prefix `Art.-Nr.`                                        |
 | Gli ID fiscali contengono spazi e punti                                                              | Header field _Supplier Tax ID_: Sanitise, keep alphanumeric                                        |
-| Un fornitore viene abbinato sul totale, non sulle righe                                             | Table rows: Clear all rows → Add a row con l'importo netto                                         |
+| Un fornitore viene abbinato sul totale, non sulle righe                                             | Table rows: Clear all rows → Add a row with l'importo netto                                         |
 | Tutti i documenti di determinati fornitori appartengono a una sotto-organizzazione                              | Routing: imposta la sotto-organizzazione quando _Supplier ID is one of …_                                   |
 | Le date devono essere scritte in un formato fisso in un campo di testo libero                               | Header field: Reformat date `%d.%m.%Y`                                                             |
 | Il numero d'ordine si trova nel campo sbagliato (per esempio in _Invoice Number_)                      | Header field _Purchase Order_: leggi da _Invoice Number_, solo quando _Purchase Order is empty_     |
@@ -175,7 +175,7 @@ Colonna di tabella di dati **INVOICE\_TABLE / UNIT** · sempre · Trim → Map v
 
 ### Un'unica riga totale per un fornitore abbinato sul totale
 
-Righe di tabella di dati **INVOICE\_TABLE** · solo quando _Supplier ID is HP0000278_ · Clear all rows → Add a row con `POSITION` = valore `001`, `QUANTITY` = valore `1`, `NET_AMOUNT` = campo _Total Net Amount_.
+Righe di tabella di dati **INVOICE\_TABLE** · solo quando _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = valore `001`, `QUANTITY` = valore `1`, `NET_AMOUNT` = campo _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Passo di trasformazione non salvato per aggiungere una riga di tabella di dati.</p></figcaption></figure>
 

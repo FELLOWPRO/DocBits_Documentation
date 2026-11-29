@@ -21,7 +21,7 @@
 
 * Escolha os operadores e construções Regex apropriados para descrever os padrões identificados.
 * Isso inclui metacaracteres como
-    ´.´ (qualquer caractere), ´*´ (qualquer número), ´+´ (pelo menos uma ocorrência), ´?´ (zero ou uma ocorrência) e classes de caracteres como ´\d´ (caractere digital), ´\w´ (caractere alfanumérico) e ´\s´ (espaço).
+    ´.´ (qualquer caractere), ´*´ (qualquer número), ´+´ (pelo menos uma ocorrência), ´?´ (zero ou uma ocorrência) e classes de caracteres como ´\d´ (caractere de dígito), ´\w´ (caractere alfanumérico) e ´\s´ (espaço).
 
 
 

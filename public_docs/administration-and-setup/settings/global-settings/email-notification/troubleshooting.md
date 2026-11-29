@@ -1,6 +1,6 @@
 # Solução de problemas
 
-Estas são algumas dicas e etapas adicionais de solução de problemas de notificações atrasadas que você pode adotar para resolver atrasos na entrega de notificações:
+Estas dicas e etapas adicionais de solução de problemas ajudam a resolver atrasos na entrega de notificações:
 
 ## Notificações atrasadas:
 

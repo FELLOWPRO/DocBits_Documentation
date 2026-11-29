@@ -2,7 +2,7 @@
 
 ## Regels en toleranties voor inkoopordermatching instellen
 
-De rondleiding opent het documenttype factuur, controleert de gepubliceerde regelversie en maakt een inactief concept. Ze behandelt regeltypen, prioriteit binnen de matchfase, vergelijkingskolommen, hoeveelheidsbasis, matchmodi en tolerantieberekeningen. Alleen het tutorialconcept wordt opgeslagen; de actieve versie en globale toleranties blijven behouden. De tolerantie van vijf procent in de rondleiding is een voorbeeld en wijzigt de actieve tolerantie niet.
+De rondleiding opent het documenttype factuur, controleert de gepubliceerde regelversie en maakt een inactief concept. Ze behandelt regeltypen, prioriteit binnen de matchfase, vergelijkingskolommen, hoeveelheidsbasis, matchmodi en tolerantieberekeningen. Alleen het tutorialconcept wordt opgeslagen; de actieve versie en globale toleranties blijven behouden. De berekening met vijf procent is een voorbeeld en wijzigt de actieve tolerantie niet.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/nl.mp4" %}
 

@@ -43,7 +43,7 @@ De workflow-kaart "Assigned User Condition" is een essentieel hulpmiddel voor he
 
 **Wanneer gebruiken:** Ga alleen verder als een document is toegewezen aan een goedgekeurde revisor.
 
-**Configuratie:** Selecteer de operator **IS** en de geconfigureerde demogebruikers `Demo Reviewer A` en `Demo Reviewer B`.
+**Configuratie:** Selecteer is-een-van en de geconfigureerde demogebruikers `Demo Reviewer A` en `Demo Reviewer B`.
 
 **Verwacht resultaat en tegenvoorbeeld:** Een document toegewezen aan `Demo Reviewer B` is geslaagd; één toegewezen aan een andere gebruiker mislukt.
 

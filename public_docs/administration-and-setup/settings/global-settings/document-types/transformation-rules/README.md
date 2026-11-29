@@ -38,16 +38,16 @@ Le regole di trasformazione sostituiscono la maggior parte dei piccoli script ch
 
 | Requisito                                                                                  | Regola                                                                                               |
 | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Un fornitore stampa il numero di fattura senza il prefisso `INV-` che il nostro ERP si aspetta               | Header field _Invoice Number_, solo per quel fornitore: Trim → UPPERCASE → Affix: aggiungi prefisso `INV-` |
+| Un fornitore stampa il numero di fattura senza il prefisso `INV-` che il nostro ERP si aspetta               | Header field _Invoice Number_, solo per quel fornitore: Trim → UPPERCASE → Affix: add prefix `INV-` |
 | I fornitori inviano codici unità tedeschi (`STK`, `Std`), l'ERP si aspetta codici UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR`                               |
-| I numeri articolo arrivano con un prefisso come `Art.-Nr. 4711`                                      | Table column _ITEM\_NUMBER_: Affix: rimuovi prefisso `Art.-Nr.`                                        |
-| Gli ID fiscali contengono spazi e punti                                                              | Header field _Supplier Tax ID_: Sanitise, mantieni alfanumerico                                        |
+| I numeri articolo arrivano con un prefisso come `Art.-Nr. 4711`                                      | Table column _ITEM\_NUMBER_: Affix: strip prefix `Art.-Nr.`                                        |
+| Gli ID fiscali contengono spazi e punti                                                              | Header field _Supplier Tax ID_: Sanitise, keep alphanumeric                                        |
 | Un fornitore viene abbinato sul totale, non sulle righe                                             | Table rows: Clear all rows → Add a row con l'importo netto                                         |
 | Tutti i documenti di determinati fornitori appartengono a una sotto-organizzazione                              | Routing: imposta la sotto-organizzazione quando _Supplier ID is one of …_                                   |
 | Le date devono essere scritte in un formato fisso in un campo di testo libero                               | Header field: Reformat date `%d.%m.%Y`                                                             |
 | Il numero d'ordine si trova nel campo sbagliato (per esempio in _Invoice Number_)                      | Header field _Purchase Order_: leggi da _Invoice Number_, solo quando _Purchase Order is empty_     |
-| Il numero d'ordine ha zeri iniziali o un prefisso che l'ordine di acquisto non ha        | Header field _Purchase Order_: Trim `0` a sinistra, oppure Affix: rimuovi prefisso                        |
-| I numeri articolo differiscono dalle righe dell'ordine di acquisto per maiuscole, spazi o prefissi                | Table column _ITEM\_NUMBER_: Affix: rimuovi prefisso → Sanitise → UPPERCASE                            |
+| Il numero d'ordine ha zeri iniziali o un prefisso che l'ordine di acquisto non ha        | Header field _Purchase Order_: Trim `0` a sinistra, oppure Affix: strip prefix                        |
+| I numeri articolo differiscono dalle righe dell'ordine di acquisto per maiuscole, spazi o prefissi                | Table column _ITEM\_NUMBER_: Affix: strip prefix → Sanitise → UPPERCASE                            |
 
 ## Attivare le regole di trasformazione
 
@@ -116,9 +116,9 @@ Negli esempi seguenti `·` indica uno spazio, in modo che gli spazi iniziali, fi
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
 | **Trim**           | side (both, left, right); caratteri (vuoto = spazi bianchi)                                 | `··4711·` → `4711`; con caratteri `0` e side left: `004711` → `4711`                   |
-| **Pad**            | lunghezza, carattere di riempimento, lato                                                              | lunghezza 10, `0`, left: `4711` → `0000004711`                                                |
+| **Pad**            | length, fill character, side                                                              | lunghezza 10, `0`, left: `4711` → `0000004711`                                                |
 | **Truncate**       | lunghezza massima                                                                            | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                          |
-| **Affix**          | aggiungi prefisso, aggiungi suffisso, rimuovi prefisso, rimuovi suffisso; testo                                  | aggiungi prefisso `INV-`: `4711` → `INV-4711`; rimuovi prefisso `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
+| **Affix**          | add prefix, add suffix, strip prefix, strip suffix; text                                  | aggiungi prefisso `INV-`: `4711` → `INV-4711`; rimuovi prefisso `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
 | **Sanitise**       | mantieni solo (alphanumeric, letters, digits, alphanumeric + space) oppure rimuovi i caratteri indicati | mantieni alfanumerico: `DE 123.456.789` → `DE123456789`                                        |
 | **Take a slice**   | inizio, lunghezza o fine                                                                      | inizio 0, lunghezza 4: `2026-09-29` → `2026`                                                   |
 | **Extract**        | pattern, gruppo di cattura                                                                    | pattern `PO[- ]?(\d+)`, gruppo 1: `Order PO-45001234` → `45001234`                          |
@@ -165,7 +165,7 @@ Niente viene salvato mentre si usa l'anteprima. Fare clic su **Save** per memori
 
 ### Ripulire il numero di fattura di un fornitore
 
-Campo di intestazione **Invoice Number** · solo quando _Supplier ID is HP0000278_ · Trim → Change case UPPERCASE → Affix aggiungi prefisso `INV-`. Campione `··230620-03a·` → `INV-230620-03A` (`·` = uno spazio). Vedere lo screenshot della pipeline qui sopra.
+Campo di intestazione **Invoice Number** · solo quando _Supplier ID is HP0000278_ · Trim → Change case UPPERCASE → Affix add prefix `INV-`. Campione `··230620-03a·` → `INV-230620-03A` (`·` = uno spazio). Vedere lo screenshot della pipeline qui sopra.
 
 ### Mappare i codici unità
 
@@ -191,7 +191,7 @@ Alcuni fornitori stampano il numero d'ordine dove l'estrazione si aspetta il num
 
 ### Rendere comparabili i numeri articolo per il PO matching
 
-Colonna di tabella di dati **INVOICE\_TABLE / ITEM\_NUMBER** · sempre · Affix: rimuovi prefisso `Art.-Nr.` → Sanitise: mantieni alfanumerico → Change case UPPERCASE.
+Colonna di tabella di dati **INVOICE\_TABLE / ITEM\_NUMBER** · sempre · Affix: strip prefix `Art.-Nr.` → Sanitise: keep alphanumeric → Change case UPPERCASE.
 
 <figure><img src="../../../../../.gitbook/assets/transformation-item-number-compare.png" alt="The rule builder for the item number rule with the live preview"><figcaption><p>L'anteprima live mostra ogni passo: <code>Art.-Nr. ab-12/3</code> diventa <code>AB123</code></p></figcaption></figure>
 
@@ -201,20 +201,20 @@ Se la fattura riporta `Art.-Nr. ab-12/3` e l'ordine di acquisto ha `AB123`, le r
 
 | Obiettivo                                             | Ambito                                            | Condizione                                 | Passi                                                   |
 | ------------------------------------------------ | ------------------------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
-| Rimuovere spazi e punti dall'ID fiscale           | Header _Supplier Tax ID_                         | sempre                                    | Sanitise: mantieni alfanumerico                             |
-| Rimuovere il prefisso articolo                         | Column _ITEM\_NUMBER_                            | sempre                                    | Affix: rimuovi prefisso `Art.-Nr.`                          |
-| Numeri fornitore di 10 cifre                        | Header _Supplier ID_                             | sempre                                    | Trim → Pad lunghezza 10 con `0`, left                     |
+| Rimuovere spazi e punti dall'ID fiscale           | Header _Supplier Tax ID_                         | sempre                                    | Sanitise: keep alphanumeric                             |
+| Rimuovere il prefisso articolo                         | Column _ITEM\_NUMBER_                            | sempre                                    | Affix: strip prefix `Art.-Nr.`                          |
+| Numeri fornitore di 10 cifre                        | Header _Supplier ID_                             | sempre                                    | Trim → Pad length 10 con `0`, left                     |
 | Estrarre il numero d'ordine da un testo di riferimento       | Header _Purchase Order_, leggi da un altro campo | solo quando _Purchase Order is empty_       | Extract `PO[- ]?(\d+)`, gruppo 1                         |
 | Usare sempre una valuta per un fornitore           | Header _Currency_                                | solo quando _Supplier ID is 10040_          | Fix value `CHF`                                         |
 | Rimuovere un valore estratto in modo errato                 | Header _Discount Term_                           | solo quando _Supplier ID is 20723_          | Clear                                                   |
 | Base del prezzo per unità                             | Column _UNIT\_PRICE\_PER_                        | solo quando _row.UNIT\_PRICE\_PER is empty_ | Fix value `1`                                           |
 | Instradare i fornitori verso una sotto-organizzazione            | Routing                                          | _Supplier ID is one of_ `10040, 10041`    | assegna una sotto-organizzazione fissa                         |
-| Rimuovere gli zeri iniziali dal numero d'ordine          | Header _Purchase Order_                          | sempre                                    | Trim caratteri `0`, lato left                          |
-| Mantenere solo le cifre del numero d'ordine              | Header _Purchase Order_                          | sempre                                    | Sanitise: mantieni solo cifre (`PO-45001234` → `45001234`) |
+| Rimuovere gli zeri iniziali dal numero d'ordine          | Header _Purchase Order_                          | sempre                                    | Trim characters `0`, side left                          |
+| Mantenere solo le cifre del numero d'ordine              | Header _Purchase Order_                          | sempre                                    | Sanitise: keep digits only (`PO-45001234` → `45001234`) |
 | Ridurre un riferimento d'ordine troppo lungo                    | Header _Purchase Order_                          | solo quando _Supplier ID is 20723_          | Truncate a 10 caratteri                               |
-| Aggiungere al numero d'ordine il prefisso che l'ERP si aspetta | Header _Purchase Order_                          | solo quando _Supplier ID is 10040_          | Affix: aggiungi prefisso `4500`                                |
+| Aggiungere al numero d'ordine il prefisso che l'ERP si aspetta | Header _Purchase Order_                          | solo quando _Supplier ID is 10040_          | Affix: add prefix `4500`                                |
 | Scrivere gli importi come li legge l'ERP        | Header _Total Amount_                            | sempre                                    | Format number, locale `de_DE`, 2 decimali               |
-| Rimuovere spazi nei numeri articolo                | Column _ITEM\_NUMBER_                            | sempre                                    | Sanitise: rimuovi i caratteri (spazio)                  |
+| Rimuovere spazi nei numeri articolo                | Column _ITEM\_NUMBER_                            | sempre                                    | Sanitise: strip the characters (spazio)                  |
 | Usare maiuscole per i numeri articolo                  | Column _ITEM\_NUMBER_                            | sempre                                    | Change case UPPERCASE                                   |
 | Inviare gli ordini di acquisto di uno stabilimento a una sotto-organizzazione      | Routing                                          | _Purchase Order starts with_ `4500`       | assegna una sotto-organizzazione fissa                         |
 

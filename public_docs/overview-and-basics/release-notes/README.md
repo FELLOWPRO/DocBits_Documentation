@@ -34,7 +34,7 @@ Choisissez un canal de version pour voir les changements pour votre équipe. **L
 
 ### Guides pour la configuration des règles
 
-* [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) : nettoyez et réécrivez les valeurs extraites, créez une séquence d'étapes et prévisualisez le résultat. **Regarder :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/fr.mp4).
+* [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) : nettoyez et réécrivez les valeurs extraites, créez une séquence d'étapes et prévisualisez le résultat. **Regarder :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/fr.mp4).
 * [**Règles de validation personnalisées**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) : définissez des contrôles pour les champs et les lignes de tableau, choisissez les conditions et la sévérité, et testez vos règles. **Vidéo :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/fr.mp4).
 * [**Règles de rapprochement des commandes**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) : configurez les types de rapprochement, les tolérances et l'ordre d'exécution, et gérez les versions des règles. **Vidéo associée — Choisir la bonne automatisation :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/fr.mp4).
 

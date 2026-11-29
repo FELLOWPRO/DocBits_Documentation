@@ -29,7 +29,7 @@ Trouvez la carte du type sous **Types de documents par défaut** ou **Types de d
 | **Champs** | Ouvre la configuration des champs. Voir [Ajout et Édition de Champs](fields/adding-and-editing-fields.md). |
 | **Tables** | Ouvre les colonnes de table de ce type de document. |
 | **Règles de validation** | Ouvre les [règles de validation personnalisées](custom-validation-rules.md) de ce type de document. Affiché lorsque le gestionnaire de règles est disponible. |
-| **Règles de transformation** | Ouvre les [règles de transformation](transformation-rules.md) de ce type de document. Affiché lorsque le gestionnaire de règles est disponible. |
+| **Règles de transformation** | Ouvre les [règles de transformation](transformation-rules/) de ce type de document. Affiché lorsque le gestionnaire de règles est disponible. |
 | **Scénarios** | Ouvre les scripts de traitement lorsque cette fonctionnalité est disponible. |
 | **Formation du modèle** | Ouvre les données d'entraînement et les options du modèle. |
 | **E-Doc** | Ouvre les paramètres des documents électroniques lorsqu'ils sont disponibles. Voir [Paramètres e-docs](edi/README.md). |

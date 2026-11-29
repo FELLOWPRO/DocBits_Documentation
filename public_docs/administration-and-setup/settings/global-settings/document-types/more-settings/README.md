@@ -88,7 +88,7 @@ Trois cartes se trouvent directement sous la carte Bon de commande :
 
 * **Gérer les mises en page** active l'aperçu Gérer les mises en page pour ce type de document. Voir le [Gestionnaire de mises en page](../layout-manager/README.md).
 * **Règles de validation personnalisées** active vos propres règles de validation. **Gérer les règles de validation** les ouvre. Voir [Règles de validation personnalisées](../custom-validation-rules.md).
-* **Règles de transformation** active les règles de transformation. **Gérer les règles de transformation** les ouvre. Voir [Règles de transformation](../transformation-rules.md).
+* **Règles de transformation** active les règles de transformation. **Gérer les règles de transformation** les ouvre. Voir [Règles de transformation](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-fr.png" alt="Les cartes Gérer les mises en page, Règles de validation personnalisées et Règles de transformation"><figcaption><p>Les trois cartes avec leurs interrupteurs.</p></figcaption></figure>
 

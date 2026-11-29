@@ -227,5 +227,5 @@ Cliquez sur **Créer la règle** (ou **Enregistrer la règle** lors d'une modifi
 
 * [Conditions de règle (S'applique quand)](../rule-conditions-applies-when.md)
 * [Règles de validation personnalisées](../custom-validation-rules.md)
-* [Règles de transformation](../transformation-rules.md)
+* [Règles de transformation](../transformation-rules/)
 * [Navigation dans le Gestionnaire de mise en page](navigating-the-layout-manager.md)

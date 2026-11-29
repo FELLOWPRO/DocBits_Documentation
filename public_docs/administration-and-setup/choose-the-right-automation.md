@@ -10,7 +10,7 @@ DocBits propose plusieurs moyens de modifier, de contrôler et d'acheminer les d
 
 | Je veux … | Utiliser | Pourquoi |
 | --- | --- | --- |
-| Nettoyer ou réécrire une valeur (suppression d'espaces, préfixe, format de date, mappage d'unités, valeur par défaut) | [Règles de transformation](settings/global-settings/document-types/transformation-rules.md) | Sans code, aperçu en direct, exécution à chaque passage et à chaque enregistrement |
+| Nettoyer ou réécrire une valeur (suppression d'espaces, préfixe, format de date, mappage d'unités, valeur par défaut) | [Règles de transformation](settings/global-settings/document-types/transformation-rules/) | Sans code, aperçu en direct, exécution à chaque passage et à chaque enregistrement |
 | S'assurer que les données sont complètes et plausibles, et bloquer les documents qui ne le sont pas | [Règles de validation personnalisées](settings/global-settings/document-types/custom-validation-rules.md) | Contrôles déclaratifs, erreur ou avertissement, bloquent l'export automatique |
 | Rapprocher les lignes de facture des lignes de bon de commande | [Règles de correspondance des bons de commande](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Ensembles de règles avec tolérances, solutions de repli et diagramme visuel |
 | Faire ce qu'une règle ne sait pas exprimer : une recherche, un calcul sur plusieurs champs et tableaux, une tâche, un changement de statut à un moment précis | [Script](settings/global-settings/document-types/script/README.md) | Python à 13 points de déclenchement du flux |
@@ -74,7 +74,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 * **Elles s'exécutent** au premier passage de transformation, lors d'un passage optionnel après la recherche dans les données de base, de nouveau après le rapprochement avec le bon de commande, et à chaque enregistrement. L'écran de validation affiche un aperçu.
 * **Elles peuvent** modifier les champs d'en-tête, les colonnes et les lignes de tableau, ainsi que la sous-organisation. Chaque règle peut être limitée à certains fournisseurs ou conditions.
 * **Elles ne peuvent pas** bloquer un document, appeler d'autres systèmes, utiliser des recherches dans les données de base ni créer de tâches. Une règle qui ne peut pas être appliquée laisse la valeur telle quelle.
-* **En savoir plus :** [Règles de transformation](settings/global-settings/document-types/transformation-rules.md)
+* **En savoir plus :** [Règles de transformation](settings/global-settings/document-types/transformation-rules/)
 
 ### Règles de validation personnalisées
 
@@ -149,7 +149,7 @@ Un workflow qui écrit dans un champ se comporte comme une personne qui enregist
 
 ## Pages associées
 
-* [Règles de transformation](settings/global-settings/document-types/transformation-rules.md)
+* [Règles de transformation](settings/global-settings/document-types/transformation-rules/)
 * [Règles de validation personnalisées](settings/global-settings/document-types/custom-validation-rules.md)
 * [Règles de correspondance des bons de commande](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

@@ -14,7 +14,7 @@
 
 ## Documentação
 
-- Nova página [Regras de Transformação](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nova página [Regras de Transformação](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Regras de Correspondência de Pedido de Compra](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) agora cobre tipos de regras, condições de ativação, regras de fallback, o conjunto padrão de regras, tipos de tolerância e as colunas efetivas.
 - [Calcular preço unitário do PO](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) descreve o cálculo do valor líquido.
 - [Tela de Correspondência de Pedido de Compra](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) explica as mensagens "por que não há correspondência" e o histórico de correspondência.

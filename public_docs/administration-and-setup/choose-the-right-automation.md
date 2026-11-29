@@ -10,7 +10,7 @@ O DocBits oferece várias formas de alterar, verificar e encaminhar documentos: 
 
 | Quero … | Usar | Por quê |
 | --- | --- | --- |
-| Limpar ou reescrever um valor (aparar, prefixo, formato de data, mapeamento de unidade, valor padrão) | [Regras de Transformação](settings/global-settings/document-types/transformation-rules.md) | Sem código, pré-visualização ao vivo, executada em cada passagem e ao salvar |
+| Limpar ou reescrever um valor (aparar, prefixo, formato de data, mapeamento de unidade, valor padrão) | [Regras de Transformação](settings/global-settings/document-types/transformation-rules/) | Sem código, pré-visualização ao vivo, executada em cada passagem e ao salvar |
 | Garantir que os dados estejam completos e plausíveis e barrar os documentos que não estão | [Regras de Validação Personalizadas](settings/global-settings/document-types/custom-validation-rules.md) | Verificações declarativas, erro ou aviso, bloqueiam a exportação automática |
 | Correlacionar linhas da fatura com linhas do pedido de compra | [Regras de Correspondência de Pedido de Compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Conjuntos de regras com tolerâncias, fallbacks e um diagrama visual |
 | Fazer algo que uma regra não consegue expressar: uma consulta, um cálculo entre campos e tabelas, uma tarefa, uma mudança de status em um momento exato | [Script](settings/global-settings/document-types/script/README.md) | Python em 13 pontos de acionamento do fluxo |
@@ -74,7 +74,7 @@ Um workflow que grava um campo se comporta como uma pessoa que salva o documento
 * **Elas são executadas** na primeira passagem de transformação, em uma passagem opcional após a consulta de dados mestres, novamente após a correspondência de PO e em cada salvamento. A tela de validação mostra uma pré-visualização.
 * **Elas podem** alterar campos de cabeçalho, colunas e linhas de tabela e a suborganização. Cada regra pode ser limitada a determinados fornecedores ou condições.
 * **Elas não podem** barrar um documento, chamar outros sistemas, usar consultas de dados mestres nem criar tarefas. Uma regra que não pode ser aplicada deixa o valor como está.
-* **Saiba mais:** [Regras de Transformação](settings/global-settings/document-types/transformation-rules.md)
+* **Saiba mais:** [Regras de Transformação](settings/global-settings/document-types/transformation-rules/)
 
 ### Regras de Validação Personalizadas
 
@@ -149,7 +149,7 @@ Um workflow que grava um campo se comporta como uma pessoa que salva o documento
 
 ## Páginas relacionadas
 
-* [Regras de Transformação](settings/global-settings/document-types/transformation-rules.md)
+* [Regras de Transformação](settings/global-settings/document-types/transformation-rules/)
 * [Regras de Validação Personalizadas](settings/global-settings/document-types/custom-validation-rules.md)
 * [Regras de Correspondência de Pedido de Compra](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Script](settings/global-settings/document-types/script/README.md)

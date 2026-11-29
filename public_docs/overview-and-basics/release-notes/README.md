@@ -34,7 +34,7 @@ Escolha um canal de lançamento para ver o que muda para a sua equipa. **O ciclo
 
 ### Guias para configurar regras
 
-* [**Regras de transformação**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md): limpe e reescreva valores extraídos, crie uma sequência de passos e pré-visualize o resultado. **Ver:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pt.mp4).
+* [**Regras de transformação**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/): limpe e reescreva valores extraídos, crie uma sequência de passos e pré-visualize o resultado. **Ver:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pt.mp4).
 * [**Regras de validação personalizadas**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md): defina verificações para campos e linhas de tabela, escolha condições e gravidade, e teste as suas regras. **Ver:** [Vídeo em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4).
 * [**Regras de correspondência de encomendas**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md): configure tipos de correspondência, tolerâncias e ordem de execução, e gerir versões de regras. **Vídeo relacionado — Escolher a Automação Certa:** [Ver vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/pt.mp4).
 

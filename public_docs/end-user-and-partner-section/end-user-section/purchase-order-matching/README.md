@@ -45,7 +45,7 @@ Mensagens comuns e próximos passos:
 | Nenhuma linha de ordem aberta | Verifique os [status de linha consumida](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) e os status excluídos. |
 
 {% hint style="warning" %}
-Salvar pode acionar a correspondência novamente após um número de PO alterado ou recém-detectado. Verifique o resultado exibido após salvar. Se uma correspondência não puder ser salva, leia o erro exibido na tela e peça a um administrador para verificar a [transformação](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) e as [regras de correspondência](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
+Salvar pode acionar a correspondência novamente após um número de PO alterado ou recém-detectado. Verifique o resultado exibido após salvar. Se uma correspondência não puder ser salva, leia o erro exibido na tela e peça a um administrador para verificar a [transformação](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) e as [regras de correspondência](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
 {% endhint %}
 
 Use o **Histórico de correspondência** (ícone de relógio, onde suas permissões permitirem) para inspecionar como uma correspondência anterior foi decidida. É uma visão somente leitura. Você pode revisar quais regras foram executadas e por que um candidato não correspondeu; abrir o histórico não exporta o documento.

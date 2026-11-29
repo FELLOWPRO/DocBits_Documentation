@@ -9,7 +9,7 @@ O mesmo construtor de condições é usado nos três recursos de regras:
 | Recurso | Rótulo no construtor | Quando a condição é verdadeira… | Quando é falsa… | Quando fica vazia… |
 | --- | --- | --- | --- | --- |
 | [Regras de Validação Personalizadas](custom-validation-rules.md) | Etapa 2 **Applies when** | a verificação da etapa 3 é executada | a regra é ignorada — sem erro, sem aviso | a verificação é executada em todos os documentos |
-| [Regras de Transformação](transformation-rules.md) | Etapa 2 **When it runs** → **Only when…** | o pipeline altera o valor | o valor permanece como está | escolha **Always**: a regra é executada em todos os documentos |
+| [Regras de Transformação](transformation-rules/) | Etapa 2 **When it runs** → **Only when…** | o pipeline altera o valor | o valor permanece como está | escolha **Always**: a regra é executada em todos os documentos |
 | [Regras de Seleção de Layout](layout-manager/layout-selection-rules.md) | Etapa 2 **Applies when** | o documento recebe o layout desta regra (a primeira correspondência vence) | o DocBits tenta a próxima regra | a regra corresponde a todos os documentos nessa prioridade |
 
 Aprenda uma vez aqui e use em qualquer lugar.

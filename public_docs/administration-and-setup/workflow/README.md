@@ -132,7 +132,7 @@ O Card SDK serve para extensões próprias. Os programadores podem utilizar um m
 
 **Verificar a preparação**
 
-Antes de construir confirmo a organização, o acesso, a licença necessária, os campos do documento e o resultado pretendido. Decido se uma regra linear é suficiente. A próxima lição mostra como criar um Standard Workflow passo a passo.
+Antes de construir confirmo a organização, o acesso, a licença necessária, os campos do documento e o resultado pretendido. Decido se uma regra linear é suficiente. No próximo vídeo criamos um Standard Workflow passo a passo.
 
 </details>
 

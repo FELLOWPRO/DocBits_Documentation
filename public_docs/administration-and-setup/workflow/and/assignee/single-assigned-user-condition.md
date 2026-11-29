@@ -43,7 +43,7 @@ O cartão de fluxo de trabalho "Single Assigned User Condition" é essencial par
 
 **Quando usar:** Lida com a fila de um revisor específico.
 
-**Configuração:** Selecione o operador **IS** e `Demo Reviewer A`.
+**Configuração:** Selecione o operador igual e `Demo Reviewer A`.
 
 **Resultado esperado e contra-exemplo:** Um documento atribuído a esse usuário é aprovado; outro usuário atribuído falha.
 

@@ -42,7 +42,7 @@ Use **Estado** para verificar se um documento tem um status escolhido ou se seu 
 
 ## Tabela
 
-Esses cartões examinam as linhas da tabela do documento. As opções visíveis incluem verificações de data, padrões de texto, prazo de validade e comparações entre colunas. Selecione o nome da tabela e o nome da coluna antes de escolher um operador ou padrão. Veja [Tabela](table).
+Esses cartões examinam as linhas da tabela do documento. As opções visíveis incluem verificações de data, padrões de texto, prazo de validade e comparações entre colunas. Selecione **Nome da tabela** e **Nome da coluna** antes de escolher um operador ou padrão. Veja [Tabela](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-pt.png" alt="Condições de tabelas de dados. Mesa significa tabela de dados."><figcaption><p>Condições de tabelas de dados. Mesa significa tabela de dados.</p></figcaption></figure>
 

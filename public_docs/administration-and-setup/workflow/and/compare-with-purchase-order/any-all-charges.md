@@ -93,7 +93,7 @@ Para obter este comportamento num Workflow existente, substitua o cartão da ver
 
 A versão 2 também compara encargo por encargo e combina os resultados à escala do documento com a definição **Qualquer/Todos**, mas não tem classificação por casos, o que altera o que acontece assim que os encargos não estão presentes em ambos os lados:
 
-* A versão 2 não tem a opção **Comportamento de dados ausentes**. As suas configurações terminam após o tipo de tolerância.
+* A versão 2 não tem a opção **Comportamento de dados ausentes**. A sua frase termina após o tipo de tolerância.
 * A versão 2 não classifica as linhas emparelhadas e por isso não reconhece um encargo que existe apenas de um lado. Compara o montante presente contra o 0,00 mantido para o lado ausente, e o operador decide: **dentro de** não fica satisfeito e o Workflow para, **Fora** fica satisfeito e o Workflow continua. O registo do cartão mostra a comparação contra 0,00.
 * Se nenhum dos dois lados tiver encargos, a versão 2 não tem nada a comparar e comunica dados ausentes em vez de considerar a ausência em ambos os lados como concordância.
 

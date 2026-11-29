@@ -32,7 +32,7 @@ This card is designed to manage actions on documents contingent upon their type,
 
 ## Conclusion:
 
-The "Document Type Condition" workflow card plays a crucial role in managing document-based operations with precision and flexibility. By using simple conditional logic, it helps ensure that documents are processed appropriately, enhancing efficiency and compliance. Documenting this card clearly will help users understand how to implement and utilize it effectively, making it a valuable part of your ERP system's documentation.
+The **Document Type Operation one of** workflow card routes or blocks a document by its document type. Add one card for each list of document types that should take the same path.
 
 <!-- workflow-card-practical-example-20261021 -->
 

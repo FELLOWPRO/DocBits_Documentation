@@ -29,7 +29,7 @@ The country names shown as code are fixed input values for this example.
 
 ## Limits and checks
 
-`false` does not invert the comparison. Even a matching country does not produce a positive condition with that setting. To check the opposite condition, select `isnot` with `true`.
+`false` does not invert the comparison. Even a matching country does not produce a positive condition with that setting. To check the opposite condition, select **Is Not** with `true`.
 
 Handle missing fields and empty country values separately; they can return a missing-data result rather than an ordinary non-match.
 

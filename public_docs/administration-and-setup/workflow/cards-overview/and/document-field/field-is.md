@@ -55,7 +55,7 @@ These are expected-result examples. Add an appropriate content condition to vali
 
 ## Administrator example video
 
-When I use the card, where to find it and how to detect missing invoice numbers. The examples show expected results.
+The video shows where to find the card in the Workflow Builder and how it identifies documents that are missing invoice numbers. The examples show expected results.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/en.mp4" %}
 

@@ -28,7 +28,7 @@ Een transformatie wijzigt bestaande gegevens; zij voert niet opnieuw OCR uit. Zi
 * een **header field** (factuurnummer, valuta, btw-nummer van de leverancier …),
 * een **kolom** in elke rij van een gegevenstabel (eenheid, artikelnummer, prijsbasis …),
 * de **rijen** van een gegevenstabel (ze wissen, een rij toevoegen),
-* een **attribuut van het document** — vandaag de sub-organisatie waartoe het behoort (**Routing**).
+* een **attribuut van het document** — momenteel de sub-organisatie waartoe het behoort (**Routing**).
 
 Elke regel **leest** een waarde, stuurt die door een korte **pijplijn** van stappen en **schrijft** het resultaat terug. De uitvoering hangt af van de geconfigureerde fase. Controleer de configuratie van de regel en het uitvoeringsspoor voordat u op een volgorde ten opzichte van lookup, validatie of scripts vertrouwt. De optie na de lookup en het gedrag bij eenmalige uitvoering worden hieronder uitgelegd.
 
@@ -82,7 +82,7 @@ Klik op **New rule**. De builder heeft drie stappen aan de linkerkant en een **L
 | **Header field** | één waarde per document                                    | een header field, bijv. _Invoice Number_            | eenmalig per document |
 | **Table rows**   | hele regelitem-rijen — ze wissen of rijen toevoegen        | een gegevenstabel, bijv. `INVOICE_TABLE`            | eenmalig per document |
 | **Table column** | een waarde in elke regelitem-rij                           | een gegevenstabel en een kolom, bijv. `INVOICE_TABLE` / `UNIT` | eenmalig per rij |
-| **Routing**      | een attribuut van het document — vandaag de sub-organisatie | _sub-organisatie_                                  | eenmalig per document |
+| **Routing**      | een attribuut van het document — momenteel de sub-organisatie | _sub-organisatie_                                  | eenmalig per document |
 
 Voer daarna de **Rule Name** in (de **Rule key** wordt daarvan afgeleid), kies het **Target field** / **Table name** / **Target column** en optioneel een **Description**. **Log execution** schrijft één logboekregel per toepassing — handig terwijl u een regel afstelt.
 
@@ -115,7 +115,7 @@ In de voorbeelden hieronder markeert `·` één spatie, zodat voorloop-, volg- e
 | Stap               | Instellingen                                                                              | Voorbeeld invoer → uitvoer                                                                 |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Change case**    | UPPERCASE, lowercase, Title Case, Capitalise first                                        | `inv-4711` → `INV-4711`                                                                    |
-| **Trim**           | zijde (both, left, right); tekens (leeg = witruimte)                                      | `··4711·` → `4711`; met tekens `0` en zijde left: `004711` → `4711`                        |
+| **Trim**           | side (both, left, right); tekens (leeg = witruimte)                                      | `··4711·` → `4711`; met tekens `0` en side left: `004711` → `4711`                        |
 | **Pad**            | lengte, vulteken, zijde                                                                   | lengte 10, `0`, left: `4711` → `0000004711`                                                |
 | **Truncate**       | maximale lengte                                                                           | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ`                                                          |
 | **Affix**          | add prefix, add suffix, strip prefix, strip suffix; tekst                                 | add prefix `INV-`: `4711` → `INV-4711`; strip prefix `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
@@ -125,7 +125,7 @@ In de voorbeelden hieronder markeert `·` één spatie, zodat voorloop-, volg- e
 | **Find & replace** | patroon, replace with, aantal (0 = alles)                                                 | patroon `\s+`, vervangen door één spatie: `ACME····GmbH` → `ACME·GmbH`                     |
 | **Map values**     | toewijzingen (van → naar), waarde als niets matcht (leeg = invoer behouden), ignore case  | `STK → PCE`: `stk` → `PCE`                                                                 |
 | **Reformat date**  | uitvoerpatroon (`%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y`)                            | `%d.%m.%Y`: `2026-09-29` → `29.09.2026`                                                    |
-| **Format number**  | locale (de\_DE, en\_US, en\_GB, fr\_FR), min. en max. decimalen                            | de\_DE, 2 decimalen: `1234.5` → `1234,50`                                                  |
+| **Format number**  | locale (de\_DE, en\_US, en\_GB, fr\_FR), min. en max. decimalen                            | de\_DE, 2 decimals: `1234.5` → `1234,50`                                                  |
 | **Fix value**      | de waarde                                                                                 | schrijft altijd de waarde, ongeacht wat het formulierveld bevatte                          |
 | **Clear**          | –                                                                                         | maakt het formulierveld leeg                                                               |
 
@@ -213,7 +213,7 @@ Als de factuur `Art.-Nr. ab-12/3` schrijft en de purchase order `AB123` heeft, m
 | Alleen de cijfers van het PO-nummer behouden     | Header _Purchase Order_                          | altijd                                    | Sanitise: keep digits only (`PO-45001234` → `45001234`) |
 | Een te lange PO-referentie afkappen               | Header _Purchase Order_                          | alleen wanneer _Supplier ID is 20723_     | Truncate to 10 characters                               |
 | Het voorvoegsel toevoegen dat uw ERP van het PO-nummer verwacht | Header _Purchase Order_            | alleen wanneer _Supplier ID is 10040_     | Affix: add prefix `4500`                                |
-| Bedragen schrijven zoals uw ERP ze leest         | Header _Total Amount_                            | altijd                                    | Format number, locale `de_DE`, 2 decimalen               |
+| Bedragen schrijven zoals uw ERP ze leest         | Header _Total Amount_                            | altijd                                    | Format number, locale `de_DE`, 2 decimals               |
 | Spaties binnen artikelnummers verwijderen        | Column _ITEM\_NUMBER_                            | altijd                                    | Sanitise: strip the characters (space)                  |
 | Hoofdletters gebruiken voor artikelnummers       | Column _ITEM\_NUMBER_                            | altijd                                    | Change case UPPERCASE                                   |
 | PO's van één vestiging naar een sub-organisatie sturen | Routing                                    | _Purchase Order starts with_ `4500`       | een vaste sub-organisatie toewijzen                     |

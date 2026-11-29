@@ -42,7 +42,7 @@ As regras de transformação substituem a maior parte dos pequenos scripts que a
 | Os fornecedores enviam códigos de unidade alemães (`STK`, `Std`), o ERP espera códigos UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR` |
 | Os números de artigo vêm com um prefixo como `Art.-Nr. 4711` | Table column _ITEM\_NUMBER_: Affix: strip prefix `Art.-Nr.` |
 | Os NIF contêm espaços e pontos | Header field _Supplier Tax ID_: Sanitise, keep alphanumeric |
-| Um fornecedor é correspondido pelo total, não pelas linhas | Table rows: Clear all rows → Add a row com o valor líquido |
+| Um fornecedor é correspondido pelo total, não pelas linhas | Table rows: Clear all rows → Add a row with o valor líquido |
 | Todos os documentos de determinados fornecedores pertencem a uma sub-organização | Routing: definir a sub-organização quando _Supplier ID is one of …_ |
 | As datas têm de ser escritas num formato fixo num campo de texto livre | Header field: Reformat date `%d.%m.%Y` |
 | O número de PO está no campo errado (por exemplo em _Invoice Number_) | Header field _Purchase Order_: ler de _Invoice Number_, apenas quando _Purchase Order is empty_ |
@@ -175,7 +175,7 @@ Table column **INVOICE\_TABLE / UNIT** · sempre · Trim → Map values `STK →
 
 ### Uma única linha de total para um fornecedor correspondido pelo total
 
-Table rows **INVOICE\_TABLE** · apenas quando _Supplier ID is HP0000278_ · Clear all rows → Add a row com `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
+Table rows **INVOICE\_TABLE** · apenas quando _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = value `001`, `QUANTITY` = value `1`, `NET_AMOUNT` = field _Total Net Amount_.
 
 <figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Passo de transformação não guardado para adicionar uma linha à tabela de dados.</p></figcaption></figure>
 

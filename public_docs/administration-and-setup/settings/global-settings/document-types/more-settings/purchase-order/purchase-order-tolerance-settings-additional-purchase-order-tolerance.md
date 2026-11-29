@@ -2,7 +2,7 @@
 
 ## Configurare regole di abbinamento e tolleranze
 
-Il percorso apre il tipo di documento fattura, controlla la versione pubblicata e crea un clone come bozza inattiva. Spiega tipi di regola, priorità nella fase di abbinamento, colonne, quantità di riferimento, modalità e calcoli delle tolleranze. Viene salvata solo la bozza del tutorial; versione attiva e tolleranze globali restano invariate. La tolleranza del cinque per cento usata nel percorso è un esempio e non cambia la tolleranza attiva.
+Il percorso apre il tipo di documento fattura, controlla la versione pubblicata e crea un clone come bozza inattiva. Spiega tipi di regola, priorità nella fase di abbinamento, colonne, quantità di riferimento, modalità e calcoli delle tolleranze. Viene salvata solo la bozza del tutorial; versione attiva e tolleranze globali restano invariate. Il calcolo al cinque per cento è un esempio e non cambia la tolleranza attiva.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/it.mp4" %}
 

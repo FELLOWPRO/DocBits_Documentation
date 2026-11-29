@@ -43,7 +43,7 @@ La scheda di workflow "Single Assigned User Condition" è essenziale per una ges
 
 **Quando utilizzarlo:** Gestisci la coda di un particolare revisore.
 
-**Configurazione:** Seleziona l'operatore **IS** e `Demo Reviewer A`.
+**Configurazione:** Seleziona l'operatore uguale e `Demo Reviewer A`.
 
 **Risultato atteso e controesempio:** Passa un documento assegnato a quell'utente; un altro utente assegnato fallisce.
 

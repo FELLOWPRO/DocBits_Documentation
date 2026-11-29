@@ -42,7 +42,7 @@ Usa **Stato** per verificare se un documento ha uno stato scelto o se il suo sta
 
 ## Tabella
 
-Queste schede esaminano le righe della tabella dei documenti. Le opzioni visibili includono controlli della data, modelli di testo, durata di conservazione e confronti tra colonne. Seleziona il nome della tabella e il nome della colonna prima di scegliere un operatore o un modello. Vedi [Tabella](table).
+Queste schede esaminano le righe della tabella dei documenti. Le opzioni visibili includono controlli della data, modelli di testo, durata di conservazione e confronti tra colonne. Seleziona **Nome tabella** e **Nome colonna** prima di scegliere un operatore o un modello. Vedi [Tabella](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-it.png" alt="Condizioni sulle tabelle di dati. Alcuni testi delle schede restano in inglese o presentano traduzioni inesatte nel prodotto."><figcaption><p>Condizioni sulle tabelle di dati. Alcuni testi delle schede restano in inglese o presentano traduzioni inesatte nel prodotto.</p></figcaption></figure>
 

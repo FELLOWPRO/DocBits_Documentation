@@ -22,7 +22,7 @@
 * Scegli gli operatori e i costrutti regex adatti per descrivere i pattern individuati.&#x20;
 *   Tra questi rientrano metacaratteri come&#x20;
 
-    ´.´ (qualsiasi carattere), ´\*´ (qualsiasi numero), ´+´ (almeno un'occorrenza), ´?´ (zero o una occorrenza) e classi di caratteri come ´\d´ (carattere numerico), ´\w´ (carattere alfanumerico) e ´\ (spazio).
+    ´.´ (qualsiasi carattere), ´\*´ (qualsiasi numero), ´+´ (almeno un'occorrenza), ´?´ (zero o una occorrenza) e classi di caratteri come ´\d´ (carattere numerico), ´\w´ (carattere alfanumerico) e ´\ ´ (spazio).
 
 
 

@@ -57,6 +57,8 @@ Lesen Sie [Was er kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie s
 | [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) | Fragen, warum eine Rechnung zu spät bezahlt wurde, und die Antwort mit Tagen je Schritt lesen |
 | [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md) | Administratoren: die Funktion pro Organisation einschalten und prüfen |
 | [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md) | Administratoren: die Funktion pro Organisation einschalten, Stammdaten und Toleranzen prüfen |
+| [Einkauf, Wareneingang, Kreditoren und Lieferantenqualität im Chat untersuchen](supply-chain-investigations.md) | Zu einer Bestellzeile, Wareneingängen, der UVR, überfälligen Rechnungen oder einer Lieferantencharge fragen und die Antwort lesen (in dieser Stufe Demodaten) |
+| [Lieferketten-Untersuchungen einrichten](supply-chain-investigations-setup.md) | Administratoren: die Funktion pro Organisation einschalten, Demodaten und Grenzen verstehen |
 | [Fehlerbehebung](troubleshooting.md) | Ein Symptom nachschlagen und die passende Maßnahme finden |
 | [Was er kann und was nicht](what-it-can-and-cannot-do.md) | Grenzen verstehen und wissen, was getestet wurde |
 | [Websuche im Assistenten nutzen](web-search-use.md) | Benutzer: Fragen mit öffentlichem Informationsbedarf stellen, Quellen lesen und die Grenzen kennen |

@@ -16,7 +16,7 @@ This DocBits card performs a comparison between two columns in a specified table
   * **Not Equals (≠):** Ensures values in the two columns are not equal.
   * **Greater Than (>):** Confirms that values in the first column are greater than those in the second column.
   * **Greater or Equals (≥):** Ensures values in the first column are greater than or equal to those in the second column.
-  * **Lesser Than (<):** Checks if values in the first column are less than those in the second column.
+  * **Less Than (<):** Checks if values in the first column are less than those in the second column.
   * **Less or Equals (≤):** Ensures values in the first column are less than or equal to those in the second column.
 * **Regex Dependency:** This card includes a dependency feature that allows users to define a regex pattern for a third column. The comparison condition is only applied if at least one value in the dependency column matches the regex pattern.
 

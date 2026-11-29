@@ -18,8 +18,8 @@ This workflow card is designed to evaluate whether the combined value of unit pr
      * **Not Equals (≠)**: Ensures the combined value of the unit price and the field is different from the specified value.
      * **Greater Than (>)**: Verifies if the combined value of the unit price and the field exceeds the specified value.
      * **Greater or Equals (≥)**: Verifies if the combined value of the unit price and the field is greater than or equal to the specified value.
-     * **Lesser Than (<)**: Verifies if the combined value of the unit price and the field is less than the specified value.
-     * **Lesser or Equals (≤)**: Verifies if the combined value of the unit price and the field is less than or equal to the specified value.
+     * **Less Than (<)**: Verifies if the combined value of the unit price and the field is less than the specified value.
+     * **Less or Equals (≤)**: Verifies if the combined value of the unit price and the field is less than or equal to the specified value.
 3. **Value:**
    * **Description**: Specifies the value against which the combined unit price and field value will be compared.
    * **Detail**: This numeric value represents the threshold for comparison. If the combined value of the unit price and field exceeds or falls short of this value (based on the selected operator), the condition will trigger the specified actions.

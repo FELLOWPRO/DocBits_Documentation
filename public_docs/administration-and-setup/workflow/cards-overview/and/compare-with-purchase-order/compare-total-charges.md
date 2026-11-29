@@ -18,8 +18,8 @@ This workflow card compares the total charges in a document field with the corre
      * **Not Equals (≠)**: Ensures the total charge in the document is different from the charge in the purchase order.
      * **Greater Than (>)**: Verifies if the total charge in the document is greater than the charge in the purchase order.
      * **Greater or Equals (≥)**: Verifies if the total charge in the document is greater than or equal to the charge in the purchase order.
-     * **Lesser Than (<)**: Verifies if the total charge in the document is less than the charge in the purchase order.
-     * **Lesser or Equals (≤)**: Verifies if the total charge in the document is less than or equal to the charge in the purchase order.
+     * **Less Than (<)**: Verifies if the total charge in the document is less than the charge in the purchase order.
+     * **Less or Equals (≤)**: Verifies if the total charge in the document is less than or equal to the charge in the purchase order.
 3. **Tolerance Amount**
    * **Description**: Specifies the tolerance threshold for comparing the total charges.
    * **Detail**: This numeric value represents the allowed variance in charges between the document and the purchase order.

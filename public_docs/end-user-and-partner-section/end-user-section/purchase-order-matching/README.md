@@ -45,7 +45,7 @@ Typowe komunikaty i kolejne kroki:
 | Brak otwartych pozycji zamówienia | Sprawdź [statusy zużytych pozycji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) i wykluczone statusy. |
 
 {% hint style="warning" %}
-Zapisanie może ponownie uruchomić dopasowywanie po zmienionym lub nowo wykrytym numerze zamówienia. Sprawdź wyświetlony wynik po zapisaniu. Jeśli dopasowania nie da się zapisać, odczytaj błąd wyświetlony na ekranie i poproś administratora o sprawdzenie [przekształceń](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) i [reguł dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
+Zapisanie może ponownie uruchomić dopasowywanie po zmienionym lub nowo wykrytym numerze zamówienia. Sprawdź wyświetlony wynik po zapisaniu. Jeśli dopasowania nie da się zapisać, odczytaj błąd wyświetlony na ekranie i poproś administratora o sprawdzenie [przekształceń](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) i [reguł dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
 {% endhint %}
 
 Użyj **Historii dopasowań** (ikona zegara, jeśli pozwalają na to Twoje uprawnienia), aby sprawdzić, jak rozstrzygnięto wcześniejsze dopasowanie. Jest to widok tylko do odczytu. Możesz przeanalizować, które reguły zostały uruchomione i dlaczego kandydat nie został dopasowany; otwarcie historii nie eksportuje dokumentu.

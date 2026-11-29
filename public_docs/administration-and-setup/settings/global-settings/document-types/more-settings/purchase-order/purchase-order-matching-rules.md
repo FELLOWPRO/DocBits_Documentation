@@ -118,7 +118,7 @@ Porównuj je za pomocą `==`, `!=`, `>`, `>=`, `<`, `<=` i łącz kilka warunkó
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — zawsze, gdy jest cokolwiek do dopasowania.
 
 {% hint style="warning" %}
-Warunki aktywacji są najczęstszym powodem, dla którego zasada "nic nie robi". Zasada dopasowania do sumy z warunkiem `[[count(table_lines)]] > 1` nigdy nie uruchamia się dla faktury jednolinijkowej — a [zasada transformacji](../../transformation-rules.md), która redukuje fakturę do jednej linii sumarycznej, generuje dokładnie taki dokument. Sprawdź liczby w historii dopasowań przed zmianą samej zasady.
+Warunki aktywacji są najczęstszym powodem, dla którego zasada "nic nie robi". Zasada dopasowania do sumy z warunkiem `[[count(table_lines)]] > 1` nigdy nie uruchamia się dla faktury jednolinijkowej — a [zasada transformacji](../../transformation-rules/), która redukuje fakturę do jednej linii sumarycznej, generuje dokładnie taki dokument. Sprawdź liczby w historii dopasowań przed zmianą samej zasady.
 {% endhint %}
 
 #### Porównanie kolumn (Kryteria dopasowania)
@@ -211,7 +211,7 @@ Zdefiniowany zestaw zasad bezpośrednio wpływa na efektywność i integralnoś�
 ## Co jeszcze wpływa na wynik
 
 * **Kiedy uruchamiane jest dopasowanie:** podczas przetwarzania dokumentu, gdy użytkownik kliknie **Automatyczne dopasowanie zamówienia**, oraz **przy każdym zapisie**, w którym numer zamówienia został zmieniony lub nigdy wcześniej nie był wyszukiwany (np. gdy dane podstawowe wypełniły go po przetwarzaniu). Zapis nigdy nie nadpisuje istniejącego dopasowania.
-* **[Zasady transformacji](../../transformation-rules.md)** uruchamiane są przed dopasowaniem i mogą zmieniać pozycje linii — a wraz z nimi liczby linii, które sprawdzają warunki aktywacji. Zasada tabeli, która przebudowuje linie, zachowuje istniejące dopasowanie, o ile linie pozostają takie same; jeśli zastępuje dopasowane linie, dopasowanie jest usuwane, a nazwa zasady jest podawana jako powód.
+* **[Zasady transformacji](../../transformation-rules/)** uruchamiane są przed dopasowaniem i mogą zmieniać pozycje linii — a wraz z nimi liczby linii, które sprawdzają warunki aktywacji. Zasada tabeli, która przebudowuje linie, zachowuje istniejące dopasowanie, o ile linie pozostają takie same; jeśli zastępuje dopasowane linie, dopasowanie jest usuwane, a nazwa zasady jest podawana jako powód.
 * **[Oblicz cenę jednostkową zamówienia](calculate-po-unit-price.md)** zmienia, którą cenę jednostkową zasady porównują po stronie zamówienia.
 * **[Ustawienia tolerancji](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)** oraz **[wyłączone statusy](purchase-order-disable-statuses.md)** decydują o rygorze porównania i o tym, które linie zamówienia są w ogóle oferowane.
 

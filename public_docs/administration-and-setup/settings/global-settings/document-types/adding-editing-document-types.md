@@ -29,7 +29,7 @@ Znajdź kartę typu w sekcji **Domyślne typy dokumentów** lub **Niestandardowe
 | **Pola** | Otwiera konfigurację pól. Zobacz [Dodawanie i Edytowanie Pól](fields/adding-and-editing-fields.md). |
 | **Tabele** | Otwiera kolumny tabeli dla tego typu dokumentu. |
 | **Zasady walidacji** | Otwiera [niestandardowe reguły walidacji](custom-validation-rules.md) tego typu dokumentu. Widoczne, gdy menedżer reguł jest dostępny. |
-| **Zasady transformacji** | Otwiera [zasady transformacji](transformation-rules.md) tego typu dokumentu. Widoczne, gdy menedżer reguł jest dostępny. |
+| **Zasady transformacji** | Otwiera [zasady transformacji](transformation-rules/) tego typu dokumentu. Widoczne, gdy menedżer reguł jest dostępny. |
 | **Skrypty** | Otwiera skrypty przetwarzania, gdy ta funkcja jest dostępna. |
 | **Szkolenie modelowe** | Otwiera dane treningowe i opcje modelu. |
 | **E-dokument** | Otwiera ustawienia dokumentów elektronicznych, jeśli są dostępne. Zobacz [Dokumenty elektroniczne](edi/README.md). |

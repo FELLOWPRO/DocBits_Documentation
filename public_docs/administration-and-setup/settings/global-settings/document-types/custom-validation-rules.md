@@ -308,6 +308,6 @@ Header field · Error · *Purchase Order* · Dotyczy, gdy *Total Amount* greater
 ## Powiązane
 
 * [Warunki reguł (Dotyczy, gdy)](rule-conditions-applies-when.md) — szczegółowe omówienie warunków
-* [Reguły transformacji](transformation-rules.md) — poprawianie wartości przed ich walidacją
+* [Reguły transformacji](transformation-rules/) — poprawianie wartości przed ich walidacją
 * [Reguły wyboru układu](layout-manager/layout-selection-rules.md) — wybór układu używanego przez dokument
 * [Ustawianie walidacji i wyniku dopasowania](fields/setting-validation-and-match-score.md) — ustawienia walidacji dla każdego pola

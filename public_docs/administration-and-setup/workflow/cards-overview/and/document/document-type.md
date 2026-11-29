@@ -32,7 +32,7 @@ This workflow card is designed to evaluate whether a document matches a specific
 
 ## Conclusion:
 
-The "Document Type Comparison" workflow card is essential for ensuring that workflows proceed based on the type of document being processed. By comparing the document type, it helps organizations automate document routing and processing tasks, ensuring that documents are handled appropriately based on their type.
+The **Document Type** workflow card lets a workflow proceed only for the document types you name. By comparing the document type, it helps organizations automate document routing and processing tasks, ensuring that documents are handled appropriately based on their type.
 
 <!-- workflow-card-practical-example-20261021 -->
 

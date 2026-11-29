@@ -18,8 +18,8 @@ This workflow card is designed to validate the **promised delivery date of line 
      * **Not Equals (≠):** The line item date must fall outside the tolerance window.
      * **Greater Than (>):** The line item date must be after the tolerance window.
      * **Greater or Equals (≥):** The line item date must be on or after the start of the tolerance window.
-     * **Lesser Than (<):** The line item date must be before the tolerance window.
-     * **Lesser or Equals (≤):** The line item date must be on or before the end of the tolerance window.<br>
+     * **Less Than (<):** The line item date must be before the tolerance window.
+     * **Less or Equals (≤):** The line item date must be on or before the end of the tolerance window.<br>
 2. **Tolerance Days**
    * **Description:**\
      Specifies the number of days used to calculate the acceptable tolerance window around the purchase order promised delivery date.

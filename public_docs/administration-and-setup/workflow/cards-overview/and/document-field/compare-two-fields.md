@@ -18,7 +18,7 @@ This workflow card is designed to automate actions by comparing the values of tw
      * **Not Equals (≠):** Ensures the values of the two fields are different.
      * **Greater Than (>):** Confirms that the value of the first field is greater than the second field.
      * **Greater or Equals (≥):** Validates that the value of the first field is equal to or greater than the second field.
-     * **Lesser Than (<):** Checks if the value of the first field is less than the second field.
+     * **Less Than (<):** Checks if the value of the first field is less than the second field.
      * **Less or Equals (≤):** Ensures the value of the first field is less than or equal to the second field.
 3. **Field Name (2)**
    * **Description:** Specifies the second document field to be compared against the first field.

@@ -18,8 +18,8 @@ This workflow card is designed to evaluate whether the tax value in a document f
      * **Not Equals (≠)**: Ensures the tax in the document field does not match the tax in the purchase order.
      * **Greater Than (>)**: Verifies if the tax in the document field is greater than the tax in the purchase order.
      * **Greater or Equals (≥)**: Checks if the tax in the document field is greater than or equal to the tax in the purchase order.
-     * **Lesser Than (<)**: Verifies if the tax in the document field is less than the tax in the purchase order.
-     * **Lesser or Equals (≤)**: Checks if the tax in the document field is less than or equal to the tax in the purchase order.
+     * **Less Than (<)**: Verifies if the tax in the document field is less than the tax in the purchase order.
+     * **Less or Equals (≤)**: Checks if the tax in the document field is less than or equal to the tax in the purchase order.
 3. **Master Data Table**
    * **Description**: The table that contains the purchase order details, including the charge ID and tax values.
    * **Detail**: This table must have a reference to the charge ID associated with the purchase order tax value.

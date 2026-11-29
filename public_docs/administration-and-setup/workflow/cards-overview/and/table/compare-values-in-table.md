@@ -16,7 +16,7 @@ This DocBits card performs a comparison between values in two specified columns 
   * **Not Equals (≠):** Ensures values in the two columns are not equal.
   * **Greater Than (>):** Confirms that values in the first column are greater than those in the second column.
   * **Greater or Equals (≥):** Ensures values in the first column are greater than or equal to those in the second column.
-  * **Lesser Than (<):** Checks if values in the first column are less than those in the second column.
+  * **Less Than (<):** Checks if values in the first column are less than those in the second column.
   * **Less or Equals (≤):** Ensures values in the first column are less than or equal to those in the second column.
 * **Table and Column Selection:** Users specify the table and the two columns they wish to compare.
 

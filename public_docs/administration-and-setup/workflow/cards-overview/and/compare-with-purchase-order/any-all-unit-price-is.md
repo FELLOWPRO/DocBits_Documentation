@@ -26,8 +26,8 @@ This workflow card is used to compare the unit price in a document against the u
      * **Not Equals (≠)**: Ensures the unit price is different from the specified value.
      * **Greater Than (>)**: Verifies if the unit price is greater than the specified value.
      * **Greater or Equals (≥)**: Verifies if the unit price is greater than or equal to the specified value.
-     * **Lesser Than (<)**: Verifies if the unit price is less than the specified value.
-     * **Lesser or Equals (≤)**: Verifies if the unit price is less than or equal to the specified value.
+     * **Less Than (<)**: Verifies if the unit price is less than the specified value.
+     * **Less or Equals (≤)**: Verifies if the unit price is less than or equal to the specified value.
 
 ## **Additional Components in Version 4:**
 

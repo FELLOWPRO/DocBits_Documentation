@@ -52,7 +52,7 @@ The tolerance window defines a range of acceptable dates around the purchase ord
     * Any date **before 6 Jan**
   * <mark style="color:red;">**Important:**</mark>\
     This operator allows dates _inside_ the tolerance window **and beyond it**.
-* **Lesser or Equals (≤)**
+* **Less or Equals (≤)**
   * **Meaning:**\
     The line item delivery date must be on or before the **end of the tolerance window**.
   * **Valid Dates:**
@@ -66,7 +66,7 @@ The tolerance window defines a range of acceptable dates around the purchase ord
     * **13 Jan → any future date**
   * **Invalid Dates:**
     * Any date **on or before 12 Jan**
-* **Lesser Than (<)**
+* **Less Than (<)**
   * **Meaning:**\
     The line item delivery date must be _strictly before_ the tolerance window.
   * **Valid Dates:**

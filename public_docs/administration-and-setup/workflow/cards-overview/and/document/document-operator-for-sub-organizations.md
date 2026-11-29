@@ -50,11 +50,11 @@ This workflow card evaluates whether a document is part of a specific sub-organi
 
 ## Setup and Configuration:
 
-* Users configure the card by selecting the document field containing the document and specifying the sub-organization to check against. The operator is then chosen from a dropdown list to define whether the document must be part of or not part of the specified sub-organization. Finally, users set the continue condition (true or false), which dictates the next step in the workflow.
+* Users configure the card by selecting the document field that holds the sub-organisation and naming the sub-organisation to check against. The operator is then chosen from a dropdown list to define whether the document must be part of or not part of that sub-organisation. Finally, users set the continue condition (true or false), which dictates the next step in the workflow.
 
 ## Conclusion:
 
-The "Document in Sub-organization" workflow card is a helpful tool for automating actions based on whether a document belongs to a particular sub-organization. By ensuring documents are processed according to sub-organization-specific rules, this card improves workflow efficiency and ensures that actions are executed within the correct organizational context.
+The **Document Operator for Sub-Organizations** workflow card runs actions only for documents that belong to a particular sub-organisation. Rules that differ per plant or per legal entity can therefore live in one workflow.
 
 <!-- workflow-card-practical-example-20261021 -->
 

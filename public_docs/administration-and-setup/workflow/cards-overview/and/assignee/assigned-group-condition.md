@@ -44,7 +44,7 @@ The "Assigned Group Condition" workflow card is essential for managing document 
 
 **When to use:** Apply the same rule to two review teams.
 
-**Configuration:** Select is-one-of and the configured groups `Demo Finance` and `Demo Procurement`.
+**Configuration:** Select **IS** and the configured groups `Demo Finance` and `Demo Procurement`.
 
 **Expected result and counterexample:** A document assigned to either selected group passes. A document assigned only to `Demo Support` fails.
 

@@ -24,8 +24,8 @@ This workflow card is designed to compare the quantity in a document against the
      * **Not Equals (≠)**: Ensures the quantity is different from the specified tolerance value.
      * **Greater Than (>)**: Verifies if the quantity is greater than the specified tolerance.
      * **Greater or Equals (≥)**: Checks if the quantity is greater than or equal to the specified tolerance.
-     * **Lesser Than (<)**: Verifies if the quantity is less than the specified tolerance.
-     * **Lesser or Equals (≤)**: Checks if the quantity is less than or equal to the specified tolerance.
+     * **Less Than (<)**: Verifies if the quantity is less than the specified tolerance.
+     * **Less or Equals (≤)**: Checks if the quantity is less than or equal to the specified tolerance.
 3. **Tolerance Amount:**
    * **Description**: Specifies the tolerance value that the document quantity will be compared against.
    * **Detail**: This value is numeric and represents the threshold of allowed variance in the quantity

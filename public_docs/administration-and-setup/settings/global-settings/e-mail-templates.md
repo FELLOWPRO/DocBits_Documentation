@@ -2,7 +2,7 @@
 
 ## **Visão geral**
 
-Os modelos de e-mail permitem personalizar os e-mails automáticos que o DocBits envia — por exemplo, lembretes de aprovação ou notificações de erro. Um modelo define a linha de assunto e o corpo e pode incluir campos dinâmicos (por exemplo, `{{InvoiceNumber}}`), imagens e formatação de texto rico.
+Os modelos de e-mail permitem personalizar os e-mails automáticos que o DocBits envia — por exemplo, lembretes de aprovação ou notificações de erro. Um modelo define a linha de assunto e o corpo e pode incluir campos dinâmicos (por exemplo, `{{invoice_id}}`), imagens e formatação de texto rico.
 
 ## **Acessando os modelos de e-mail**
 

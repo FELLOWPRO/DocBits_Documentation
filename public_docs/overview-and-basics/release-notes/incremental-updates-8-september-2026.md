@@ -14,7 +14,7 @@
 
 ## Documentation
 
-- Nouvelle page [Règles de transformation](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nouvelle page [Règles de transformation](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Règles de correspondance des bons de commande](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) couvre désormais les types de règles, conditions d’activation, règles de secours, ensemble de règles par défaut, types de tolérance et colonnes effectives.
 - [Calculer le prix unitaire du bon de commande](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) décrit le calcul du montant net.
 - [Écran de correspondance des bons de commande](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) explique les messages « pourquoi il n’y a pas de correspondance » et l’historique des correspondances.

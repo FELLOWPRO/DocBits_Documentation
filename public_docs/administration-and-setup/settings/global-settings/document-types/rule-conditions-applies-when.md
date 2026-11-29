@@ -9,7 +9,7 @@ Le même générateur de conditions est utilisé dans les trois fonctions de rè
 | Fonction | Libellé dans le générateur | Lorsque la condition est vraie… | Lorsqu'elle est fausse… | Lorsqu'elle est laissée vide… |
 | --- | --- | --- | --- | --- |
 | [Règles de validation personnalisées](custom-validation-rules.md) | Étape 2 **S'applique quand** | la vérification de l'étape 3 s'exécute | la règle est ignorée — ni erreur, ni avertissement | la vérification s'exécute sur chaque document |
-| [Règles de transformation](transformation-rules.md) | Étape 2 **Quand elle s'exécute** → **Seulement lorsque…** | le pipeline modifie la valeur | la valeur reste telle quelle | choisissez **Toujours** : la règle s'exécute sur chaque document |
+| [Règles de transformation](transformation-rules/) | Étape 2 **Quand elle s'exécute** → **Seulement lorsque…** | le pipeline modifie la valeur | la valeur reste telle quelle | choisissez **Toujours** : la règle s'exécute sur chaque document |
 | [Règles de sélection de mise en page](layout-manager/layout-selection-rules.md) | Étape 2 **S'applique quand** | le document obtient la mise en page de cette règle (la première correspondance l'emporte) | DocBits essaie la règle suivante | la règle correspond à tous les documents à sa priorité |
 
 Apprenez-le une fois ici et vous pourrez l'utiliser partout.

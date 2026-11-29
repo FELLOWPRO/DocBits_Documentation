@@ -118,7 +118,7 @@ Comparez-les avec `==`, `!=`, `>`, `>=`, `<`, `<=` et combinez plusieurs conditi
 * `([[count(po_lines)]] >= 1) & ([[count(table_lines)]] >= 1)` — chaque fois qu'il y a quelque chose à apparier.
 
 {% hint style="warning" %}
-Les conditions d'activation sont la raison la plus fréquente pour laquelle une règle "ne fait rien". Une règle de correspondance sur le total avec la condition `[[count(table_lines)]] > 1` ne s'exécute jamais pour une facture à une ligne — et une [règle de transformation](../../transformation-rules.md) qui réduit la facture à une ligne totale produit exactement un tel document. Vérifiez les comptes dans l'historique des correspondances avant de modifier la règle elle-même.
+Les conditions d'activation sont la raison la plus fréquente pour laquelle une règle "ne fait rien". Une règle de correspondance sur le total avec la condition `[[count(table_lines)]] > 1` ne s'exécute jamais pour une facture à une ligne — et une [règle de transformation](../../transformation-rules/) qui réduit la facture à une ligne totale produit exactement un tel document. Vérifiez les comptes dans l'historique des correspondances avant de modifier la règle elle-même.
 {% endhint %}
 
 #### Comparaison des colonnes (Critères de correspondance)
@@ -211,7 +211,7 @@ L'ensemble de règles défini gouverne directement l'efficacité et l'intégrit�
 ## Autres facteurs influençant le résultat
 
 * **Quand la correspondance s'exécute :** lors du traitement du document, quand un utilisateur clique sur **Correspondance automatique de bon de commande**, et **à chaque sauvegarde** où le numéro de bon de commande a changé ou n'a jamais été recherché auparavant (par exemple lorsque les données maîtres l'ont rempli après traitement). Une sauvegarde ne remplace jamais une correspondance déjà existante.
-* Les [**règles de transformation**](../../transformation-rules.md) s'exécutent avant la correspondance et peuvent modifier les lignes — et avec elles les comptes de lignes que les conditions d'activation examinent. Une règle de tableau qui reconstruit les lignes conserve une correspondance existante tant que les lignes restent les mêmes ; si elle remplace des lignes appariées, la correspondance est supprimée et le nom de la règle est affiché comme raison.
+* Les [**règles de transformation**](../../transformation-rules/) s'exécutent avant la correspondance et peuvent modifier les lignes — et avec elles les comptes de lignes que les conditions d'activation examinent. Une règle de tableau qui reconstruit les lignes conserve une correspondance existante tant que les lignes restent les mêmes ; si elle remplace des lignes appariées, la correspondance est supprimée et le nom de la règle est affiché comme raison.
 * [**Calculer le prix unitaire de la commande**](calculate-po-unit-price.md) modifie le prix unitaire que les règles comparent côté bon de commande.
 * Les [**paramètres de tolérance**](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) et les [**statuts désactivés**](purchase-order-disable-statuses.md) déterminent la rigueur de la comparaison et quelles lignes de bon de commande sont proposées.
 

@@ -9,7 +9,7 @@ Le prochain correctif VESTA intègre **toutes les fonctionnalités précédemmen
 ## Ce qui change pour votre équipe
 
 * **Les anciennes fonctionnalités bêta deviennent des fonctionnalités standard de VESTA.** Les équipes qui n'ont pas utilisé la bêta VESTA accèdent à ces capacités via ce correctif.
-* **Les contrôles de règles et de mises en page deviennent directement disponibles.** Cela inclut **Gérer les mises en page**, les [**Règles de validation personnalisées**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) et les [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) dans les paramètres avancés du type de document, sans lien bêta.
+* **Les contrôles de règles et de mises en page deviennent directement disponibles.** Cela inclut **Gérer les mises en page**, les [**Règles de validation personnalisées**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) et les [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) dans les paramètres avancés du type de document, sans lien bêta.
 * **La configuration et les autorisations existantes s'appliquent toujours.** Les administrateurs continuent de contrôler les paramètres de l'organisation et les interrupteurs de type de document ; les utilisateurs doivent disposer des droits d'accès appropriés.
 
 | Version | Disponibilité des anciennes fonctionnalités bêta VESTA |
@@ -19,7 +19,7 @@ Le prochain correctif VESTA intègre **toutes les fonctionnalités précédemmen
 
 ## Guides pour la configuration des règles
 
-* [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) : nettoyez et réécrivez les valeurs extraites, créez une séquence d'étapes et prévisualisez le résultat. **Regarder :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/fr.mp4).
+* [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) : nettoyez et réécrivez les valeurs extraites, créez une séquence d'étapes et prévisualisez le résultat. **Regarder :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/fr.mp4).
 * [**Règles de validation personnalisées**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) : définissez des vérifications pour les champs et les lignes de tableau, choisissez les conditions et la gravité, et testez vos règles. **Regarder :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/fr.mp4).
 * [**Règles de rapprochement des commandes**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) : configurez les types de rapprochement, les tolérances et l'ordre d'exécution, et gérez les versions des règles. **Vidéo associée — Choisir la bonne automatisation :** [Voir la vidéo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/fr.mp4).
 

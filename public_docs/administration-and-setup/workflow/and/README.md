@@ -42,7 +42,7 @@ Utilisez **Statut** pour vérifier si un document a un statut choisi ou si son s
 
 ## Tableau
 
-Ces cartes examinent les lignes du tableau des documents. Les options visibles incluent les vérifications de date, les modèles de texte, la durée de conservation et les comparaisons entre les colonnes. Sélectionnez le nom de la table et le nom de la colonne avant de choisir un opérateur ou un modèle. Voir [Tableau](table).
+Ces cartes examinent les lignes du tableau des documents. Les options visibles incluent les vérifications de date, les modèles de texte, la durée de conservation et les comparaisons entre les colonnes. Sélectionnez le **Nom de la table** et le **Nom de la colonne** avant de choisir un opérateur ou un modèle. Voir [Tableau](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-fr.png" alt="Conditions sur les tableaux de données."><figcaption><p>Conditions sur les tableaux de données.</p></figcaption></figure>
 

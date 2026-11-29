@@ -2,7 +2,7 @@
 
 ## Configurer les règles de rapprochement et les tolérances
 
-Le parcours ouvre le type de document facture, vérifie la version publiée des règles et la clone en brouillon inactif. Il explique les types de règles, la priorité au sein de l’étape de rapprochement, les colonnes, la quantité de référence, les modes et le calcul des tolérances. Seul le brouillon du tutoriel est enregistré ; la version active et les tolérances globales restent inchangées. La tolérance de cinq pour cent utilisée dans le parcours est une illustration, pas une modification de la tolérance active.
+Le parcours ouvre le type de document facture, vérifie la version publiée des règles et la clone en brouillon inactif. Il explique les types de règles, la priorité au sein de l’étape de rapprochement, les colonnes, la quantité de référence, les modes et le calcul des tolérances. Seul le brouillon du tutoriel est enregistré ; la version active et les tolérances globales restent inchangées. Le calcul à cinq pour cent est une illustration, pas une modification de la tolérance active.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/fr.mp4" %}
 

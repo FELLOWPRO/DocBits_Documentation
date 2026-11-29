@@ -132,7 +132,7 @@ Card SDK sirve para extensiones propias. Los desarrolladores pueden usar una pla
 
 **Comprobar la preparación**
 
-Antes de empezar confirmo la organización, el acceso, la licencia necesaria, los campos del documento y el resultado deseado. Decido si basta una regla lineal. En el siguiente vídeo creamos un Standard Workflow paso a paso.
+Antes de empezar confirmo la organización, el acceso, la licencia necesaria, los campos del documento y el resultado deseado. Decido si basta una regla lineal. La siguiente lección muestra cómo crear un Standard Workflow paso a paso.
 
 </details>
 

@@ -21,7 +21,7 @@
 
 * Elija los operadores y construcciones Regex apropiados para describir los patrones identificados.
 * Estos incluyen metacaracteres como
-    ´.´ (cualquier carácter), ´*´ (cualquier número), ´+´ (al menos una ocurrencia), ´?´ (cero o una ocurrencia) y clases de caracteres como ´\d´ (carácter digital), ´\w´ (carácter alfanumérico) y ´\s´ (espacio).
+    ´.´ (cualquier carácter), ´*´ (cualquier número), ´+´ (al menos una ocurrencia), ´?´ (cero o una ocurrencia) y clases de caracteres como ´\d´ (carácter de dígito), ´\w´ (carácter alfanumérico) y ´\s´ (espacio).
 
 
 

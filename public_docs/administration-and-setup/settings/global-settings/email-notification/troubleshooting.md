@@ -1,6 +1,6 @@
 # Solución de problemas
 
-Estos son algunos consejos y pasos adicionales para solucionar problemas de notificaciones retrasadas que puede seguir para resolver los retrasos en la entrega de notificaciones:
+Estos consejos y pasos adicionales de solución de problemas le ayudan a resolver los retrasos en la entrega de notificaciones:
 
 ## Notificaciones retrasadas:
 

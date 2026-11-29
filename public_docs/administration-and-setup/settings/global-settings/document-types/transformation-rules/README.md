@@ -1,0 +1,288 @@
+# Zasady transformacji
+
+## Od wyodrębnionej wartości do późniejszej weryfikacji
+
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Wyodrębniona wartość staje się wartością odpowiednio przetworzoną. Schemat jest poglądowy; o rzeczywistym zachowaniu decydują aktywne ustawienia Twojej organizacji.</p></figcaption></figure>
+
+Transformacja zmienia istniejące dane; nie wykonuje ponownie OCR. Odczytuje wartość wejściową, sprawdza jej warunek, wykonuje skonfigurowane kroki i zapisuje wynik z powrotem. Jeśli warunek nie jest spełniony, reguła jest pomijana.
+
+**Przykład:** Komórka tabeli danych zawiera `STK`. Mapowanie wartości, które dotyczy dostawcy, zapisuje `PCE`. Późniejszy PO matching używa następnie znormalizowanego kodu jednostki. Przetestuj też wartość, która jest już znormalizowana, oraz wartość, do której reguła nie powinna być stosowana.
+
+1. **Wyzwalanie:** Podczas przetwarzania reguły mogą być uruchamiane po ekstrakcji. W nowszych wersjach opcja **Run after lookup population (before PO match)** dodaje przebieg po Lookup. Reguły jednorazowe korzystające z tej opcji są wstrzymywane podczas przebiegu po ekstrakcji. Zapisanie zmienionych danych ekstrakcji może również uruchomić reguły ponownie.
+2. **Kolejność:** W obrębie jednego uruchomienia zakresy są przetwarzane w tej kolejności: **Header field → Routing → Table rows → Table column**. W obrębie każdego zakresu o kolejności decydują priorytet i klucz.
+3. **Efekt:** Reguła tabeli danych może zmieniać lub usuwać pozycje. Może to zmienić liczbę wierszy oraz warunki wstępne dla PO matching. Zastąpienie wierszy, które zostały już dopasowane, może usunąć istniejące przypisanie.
+4. **Kontrola:** Porównaj dane wejściowe, podgląd i zapisany wynik. Gdy rejestrowanie wykonania jest włączone, ślad warunku pokazuje, dlaczego reguła została zastosowana lub pominięta.
+
+**Sprawdź powtórzenia:** Reguła nie powinna zmieniać swojej już przygotowanej wartości przy każdym zapisie. Użyj odpowiednich kroków idempotentnych, niezmienionego źródła lub zamierzonego jednorazowego wykonania. Szczegóły i przykłady znajdują się poniżej; [reguły PO matching](../more-settings/purchase-order/purchase-order-matching-rules.md) wyjaśniają późniejsze mapowanie.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+
+## Praktyczny przykład
+
+[Poprawianie błędu OCR w numerze PO](correct-po-number-ocr-error.md): zmień dotknięty prefiks `060` na `06O`, zachowaj pozostałe znaki i sprawdź wartości, których to nie dotyczy.
+
+## Przegląd
+
+**Zakres:** Reguła dotyczy jednego z następujących elementów:
+
+* **header field** (numer faktury, waluta, Supplier Tax ID …),
+* **kolumny** w każdym wierszu tabeli danych (jednostka, numer pozycji, podstawa ceny …),
+* **wierszy** tabeli danych (**Table rows** — wyczyszczenie ich, dodanie wiersza),
+* **atrybutu dokumentu** — dziś jest nim podorganizacja, do której dokument należy (**Routing**).
+
+Każda reguła **odczytuje** wartość, przepuszcza ją przez krótki **potok** kroków i **zapisuje** wynik z powrotem. Wykonanie zależy od skonfigurowanego etapu. Przed poleganiem na kolejności względem Lookup, Validation Rules lub skryptów sprawdź konfigurację reguły i ślad wykonania. Opcja działania po Lookup i jej zachowanie przy uruchomieniu jednorazowym są wyjaśnione poniżej.
+
+Zasady transformacji zastępują większość małych skryptów, które organizacje pisały po to, by „zawsze przycinać to pole formularza”, „mapować kody jednostek tego dostawcy”, „dodawać prefiks, którego oczekuje nasz ERP” lub „scalać wiersze tego dostawcy w jeden wiersz sumy” — formularzem, podglądem na żywo i bez kodu.
+
+### Problemy, które rozwiązują
+
+| Wymaganie | Reguła |
+| --- | --- |
+| Dostawca drukuje numer faktury bez prefiksu `INV-`, którego oczekuje nasz ERP | Header field _Invoice Number_, tylko dla tego dostawcy: Trim → UPPERCASE → Affix: dodaj prefiks `INV-` |
+| Dostawcy przysyłają niemieckie kody jednostek (`STK`, `Std`), a ERP oczekuje kodów UN/ECE (`PCE`, `HUR`) | Table column _UNIT_: Map values `STK → PCE`, `KG → KGM`, `Std → HUR` |
+| Numery pozycji mają prefiks, na przykład `Art.-Nr. 4711` | Table column _ITEM\_NUMBER_: Affix: usuń prefiks `Art.-Nr.` |
+| Identyfikatory podatkowe zawierają spacje i kropki | Header field _Supplier Tax ID_: Sanitise, zachowaj tylko znaki alfanumeryczne |
+| Dostawca jest dopasowywany po sumie, a nie po pozycjach | Table rows: Clear all rows → Add a row with kwotą netto |
+| Wszystkie dokumenty określonych dostawców należą do podorganizacji | Routing: ustaw podorganizację, gdy _Supplier ID is one of …_ |
+| Daty muszą być zapisywane w stałym formacie w polu tekstowym | Header field: Reformat date `%d.%m.%Y` |
+| Numer PO znajduje się w niewłaściwym polu formularza (na przykład w _Invoice Number_) | Header field _Purchase Order_: odczytaj z _Invoice Number_, tylko gdy _Purchase Order is empty_ |
+| Numer PO ma zera wiodące lub prefiks, którego nie ma zamówienie | Header field _Purchase Order_: Trim `0` po lewej, lub Affix: usuń prefiks |
+| Numery pozycji różnią się od pozycji zamówienia wielkością liter, spacjami lub prefiksami | Table column _ITEM\_NUMBER_: Affix: usuń prefiks → Sanitise → UPPERCASE |
+
+## Włączanie zasad transformacji
+
+Zasady transformacji są włączane **dla każdego typu dokumentu** przez **administratora organizacji**.
+
+1. Przejdź do **Settings → Document Processing → Document Types**.
+2. Kliknij ikonę **settings** (koło zębate) na karcie workflow typu dokumentu.
+3. Otwórz **Transformation Rules** i włącz przełącznik. Kliknij **Manage transformation rules**, aby otworzyć listę.
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>Przełącznik Transformation Rules w ustawieniach dodatkowych typu dokumentu</p></figcaption></figure>
+
+Karta workflow typu dokumentu pokazuje teraz link **Transformation Rules** oraz link **Logs** do dzienników wykonania.
+
+## Lista reguł
+
+Lista pokazuje wszystkie reguły typu dokumentu w kolejności ich uruchamiania, każdą z jednozdaniowym podsumowaniem („When invoice\_id is abcd, take invoice\_id, make it UPPERCASE, and save it back.”), jej zakresem (**Header**, **Table**, **Column**, **Routing**), liczbą kroków, źródłem oraz informacją, czy **Log execution** jest włączone. Filtruj według zakresu i według **Active / Inactive**, wyszukuj i używaj menu **⋮**, aby zduplikować lub usunąć regułę.
+
+Reguły pochodzą z trzech źródeł, podobnie jak w Validation Rules: reguły **System default** dostarczane z DocBits (kliknij **Customize**, aby otrzymać edytowalną kopię), **Customized** reguły systemowe (**Reset to Default** przywraca oryginał) oraz utworzone przez Ciebie reguły **Custom**.
+
+## Tworzenie reguły
+
+Kliknij **New rule**. Kreator ma trzy kroki po lewej stronie i **Live preview** po prawej. U góry podsumowuje regułę w jednym zdaniu podczas jej budowania.
+
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>Zakresy transformacji: pole formularza, wiersze tabeli danych, kolumna tabeli danych i Routing.</p></figcaption></figure>
+
+### Krok 1 — Co i gdzie
+
+**Co zmienia ta reguła?** — zakres:
+
+| Zakres | Zmiany | Cel | Uruchomienie |
+| --- | --- | --- | --- |
+| **Header field** | jedna wartość na dokument | pole formularza, np. _Invoice Number_ | raz na dokument |
+| **Table rows** | całe wiersze pozycji — wyczyść je lub dodaj wiersze | tabela danych, np. `INVOICE_TABLE` | raz na dokument |
+| **Table column** | wartość w każdym wierszu pozycji | tabela danych i kolumna, np. `INVOICE_TABLE` / `UNIT` | raz na wiersz |
+| **Routing** | atrybut dokumentu — dziś podorganizacja | _sub-organisation_ | raz na dokument |
+
+Następnie wpisz **Rule Name** (z niego generowany jest **Rule key**), wybierz **Target field** / **Table name** / **Target column** i opcjonalnie **Description**. **Log execution** zapisuje jeden wpis dziennika na każde zastosowanie — przydatne podczas dostrajania reguły.
+
+### Krok 2 — Kiedy się uruchamia
+
+* **Always** — reguła uruchamia się dla każdego dokumentu tego typu.
+* **Only when…** — reguła uruchamia się tylko wtedy, gdy warunek jest spełniony, na przykład _Supplier ID is HP0000278_. W przypadku reguł **Table column** warunek może korzystać z kolumn bieżącego wiersza i jest sprawdzany wiersz po wierszu. Wszystkie pola, operatory i przykłady znajdziesz w [Rule Conditions (Applies when)](../rule-conditions-applies-when.md). Warunek może też odwoływać się do tekstu samego dokumentu (pola **Document text**, takie jak _Document Content_ i _First Page Content_, oznaczone jako **Slower**) — zobacz [Document text](../rule-conditions-applies-when.md#document-text-doc).
+
+Dwie opcje kontrolują, jak często reguła jest stosowana:
+
+| Opcja | Efekt |
+| --- | --- |
+| **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotency](./#run-once-and-idempotency)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
+| **Run after lookup population (before PO match)** | _(nowsze wersje)_ Uruchamia regułę w dodatkowym przebiegu po uzupełnieniu danych Lookup (na przykład danych podstawowych dostawcy) i przed PO matching. Użyj tej opcji, gdy reguła potrzebuje wartości dostarczanej przez Lookup. Reguła nadal uruchamia się też na zwykłych etapach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. |
+
+### Krok 3 — Potok
+
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-pipeline.png" alt="Processing steps of a transformation rule in the English editor."><figcaption><p>Kroki przetwarzania zasady transformacji w edytorze angielskim.</p></figcaption></figure>
+
+* **Read from** — **samo pole formularza (lub kolumna)**, albo **inne pole formularza**. Odczyt z innego pola formularza pozwala wypełnić pole formularza wartością z innego, na przykład skopiować numer zamówienia z pola tekstowego.
+* **Steps** — wartość przechodzi przez kroki **od góry do dołu**; wynik jednego kroku jest wejściem następnego. Dodawaj kroki przez **+ Add a step**, zmieniaj ich kolejność strzałkami, usuwaj przez **✕**. Każdy krok pokazuje po prawej stronie wartość pośrednią próbki.
+* **Write to** — cel z kroku 1. DocBits zapisuje przechowywaną wartość i automatycznie odświeża potem wartość wyświetlaną.
+
+### Kroki
+
+W poniższych przykładach `·` oznacza jedną spację, aby spacje na początku, na końcu i powtórzone pozostały widoczne. W DocBits wpisz rzeczywistą spację, a nie symbol `·`.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Wszystkie kroki pogrupowane według przeznaczenia</p></figcaption></figure>
+
+| Krok | Ustawienia | Przykład wejście → wyjście |
+| --- | --- | --- |
+| **Change case** | UPPERCASE, lowercase, Title Case, Capitalise first | `inv-4711` → `INV-4711` |
+| **Trim** | strona (both, left, right); znaki (puste = białe znaki) | `··4711·` → `4711`; ze znakami `0` i stroną left: `004711` → `4711` |
+| **Pad** | długość, znak wypełnienia, strona | długość 10, `0`, left: `4711` → `0000004711` |
+| **Truncate** | maksymalna długość | 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ` |
+| **Affix** | add prefix, add suffix, strip prefix, strip suffix; tekst | dodaj prefiks `INV-`: `4711` → `INV-4711`; usuń prefiks `Art.-Nr.` : `Art.-Nr. 4711` → `4711` |
+| **Sanitise** | zachowaj tylko (alphanumeric, letters, digits, alphanumeric + space) lub usuń podane znaki | zachowaj znaki alfanumeryczne: `DE 123.456.789` → `DE123456789` |
+| **Take a slice** | start, długość lub koniec | start 0, długość 4: `2026-09-29` → `2026` |
+| **Extract** | wzorzec, grupa przechwytywania | wzorzec `PO[- ]?(\d+)`, grupa 1: `Order PO-45001234` → `45001234` |
+| **Find & replace** | wzorzec, zamień na, liczba (0 = wszystkie) | wzorzec `\s+`, zamień na jedną spację: `ACME····GmbH` → `ACME·GmbH` |
+| **Map values** | mapowania (from → to), wartość przy braku dopasowania (puste = zachowaj dane wejściowe), ignore case | `STK → PCE`: `stk` → `PCE` |
+| **Reformat date** | wzorzec wyjściowy (`%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y`) | `%d.%m.%Y`: `2026-09-29` → `29.09.2026` |
+| **Format number** | locale (de\_DE, en\_US, en\_GB, fr\_FR), min. i max. liczba miejsc dziesiętnych | de\_DE, 2 miejsca dziesiętne: `1234.5` → `1234,50` |
+| **Fix value** | wartość | zawsze zapisuje wartość, niezależnie od tego, co zawierało pole formularza |
+| **Clear** | – | opróżnia pole formularza |
+
+**Capitalise first** zmienia `hELLO wORLD` na `Hello world`; **Title Case** zmienia je na `Hello World`. Oba tryby zamieniają pozostałe litery na małe.
+
+Reguły **Table rows** używają dwóch innych kroków, które działają na wierszach, a nie na wartościach:
+
+| Krok | Efekt |
+| --- | --- |
+| **Clear all rows** | usuwa każdy wyodrębniony wiersz. Wiersze dodane przez późniejszy krok pozostają. |
+| **Add a row** | dodaje jeden wiersz **po ostatnim wierszu** lub **przed pierwszym wierszem**. Dla każdej kolumny wybierz **Value** (stała wartość) lub **Field** (wartość pola formularza nagłówka). Pominięte kolumny pozostają puste. |
+
+{% hint style="info" %}
+**Reformat date** oczekuje daty w postaci, w jakiej DocBits przechowuje ją wewnętrznie (`YYYY-MM-DD`). Stosuj go do samego pola formularza, a nie do tekstu, który już zawiera sformatowaną datę.
+{% endhint %}
+
+### Live preview
+
+Podgląd na żywo uruchamia regułę na próbce podczas jej budowania:
+
+* **Sample input** — wpisz wartość taką, jaka przyszłaby z dokumentu. W przypadku reguł tabeli danych podaj liczbę wyodrębnionych wierszy (**Sample table**) oraz wartości pól formularza, które odczytują nowe wiersze (**Row source values**).
+* **Condition values** — w przypadku reguł z warunkiem wpisz wartości pól formularza warunku. Podgląd pokazuje **Conditions match — rule runs** lub **Conditions do not match — rule is skipped**.
+* Poniżej widzisz wartość po **każdym kroku** oraz wynik końcowy, który zostałby zapisany („invoice\_id → INV-230620-03A” lub „unchanged”).
+
+**Spacje w wartościach próbki:** `·` poniżej oznacza jedną zwykłą spację. Znaczniki czynią dane wejściowe czytelnymi; w **Sample input** wpisz rzeczywiste spacje.
+
+| Krok | Przykładowe wejście (spacje pokazane jako `·`) | Wynik |
+| --- | --- | --- |
+| Trim, obie strony | `··4711·` | `4711` |
+| Find & replace: `\s+` na jedną spację | `ACME····GmbH` | `ACME·GmbH` |
+
+Trim usuwa białe znaki na końcach; nie zwija spacji między słowami. W przypadku Find & replace wpisz jedną rzeczywistą spację w **Replace with**.
+
+Podczas korzystania z podglądu nic nie jest zapisywane. Kliknij **Save**, aby zapisać regułę.
+
+## Przykłady
+
+### Porządkowanie numeru faktury dostawcy
+
+Header field **Invoice Number** · tylko gdy _Supplier ID is HP0000278_ · Trim → Change case UPPERCASE → Affix dodaj prefiks `INV-`. Próbka `··230620-03a·` → `INV-230620-03A` (`·` = jedna spacja). Zobacz zrzut ekranu potoku powyżej.
+
+### Mapowanie kodów jednostek
+
+Table column **INVOICE\_TABLE / UNIT** · zawsze · Trim → Map values `STK → PCE`, `KG → KGM`, `Std → HUR`, **Ignore case when matching** włączone, wartość przy braku dopasowania pusta (zachowaj dane wejściowe).
+
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-column-value-map.png" alt="Value mapping for a table column in the transformation editor."><figcaption><p>Mapowanie wartości dla kolumny tabeli danych w edytorze transformacji.</p></figcaption></figure>
+
+### Jeden wiersz sumy dla dostawcy dopasowywanego po sumie
+
+Table rows **INVOICE\_TABLE** · tylko gdy _Supplier ID is HP0000278_ · Clear all rows → Add a row with `POSITION` = wartość `001`, `QUANTITY` = wartość `1`, `NET_AMOUNT` = pole formularza _Total Net Amount_.
+
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-add-row-columns.png" alt="Unsaved transformation step to add a table row."><figcaption><p>Niezapisany krok transformacji dodający wiersz tabeli danych.</p></figcaption></figure>
+
+Kolejność ma znaczenie: **Clear all rows** musi występować **przed** **Add a row**. Kreator ostrzega, jeśli tak nie jest („Clear all rows runs after Add a row …”), a także ostrzega, gdy krok **Add a row** nie jest poprzedzony przez **Clear all rows**, ponieważ reguła dopisywałaby wtedy kolejną kopię wiersza przy każdym zapisie. Połącz tę regułę z regułą PO matching dopasowującą po sumie, aktywną dla dokumentów jednopozycyjnych.
+
+### Uzupełnianie zamówienia z pola numeru faktury
+
+Header field **Purchase Order** · tylko gdy _Purchase Order is empty_ · **Read from** _Invoice Number_ → Trim → Change case UPPERCASE.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>Reguła i jej podgląd na żywo: <code>po-4711</code> staje się <code>PO-4711</code> w <code>purchase_order</code>. Przykładowa reguła na testowym typie dokumentu.</p></figcaption></figure>
+
+Niektórzy dostawcy drukują numer zamówienia tam, gdzie ekstrakcja oczekuje numeru faktury. Wtedy **Invoice Number** zawiera numer PO, a **Purchase Order** jest puste, więc moduł dopasowujący zamówienia nie znajduje nic do dopasowania. Ta reguła kopiuje wartość, zanim rozpocznie się dopasowywanie. W teście na systemie deweloperskim dokument z dokładnie tym problemem przeszedł z _not matched_ do _fully matched_ (2 of 2 lines), gdy został zapisany z regułą. Reguła działa tylko wtedy, gdy **Purchase Order** jest puste, więc nigdy nie nadpisuje numeru wyodrębnionego poprawnie.
+
+### Uporównywalnianie numerów pozycji na potrzeby PO matching
+
+Table column **INVOICE\_TABLE / ITEM\_NUMBER** · zawsze · Affix: usuń prefiks `Art.-Nr.` → Sanitise: zachowaj znaki alfanumeryczne → Change case UPPERCASE.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-item-number-compare.png" alt="The rule builder for the item number rule with the live preview"><figcaption><p>Podgląd na żywo pokazuje każdy krok: <code>Art.-Nr. ab-12/3</code> staje się <code>AB123</code></p></figcaption></figure>
+
+Jeśli faktura zawiera `Art.-Nr. ab-12/3`, a zamówienie `AB123`, wiersze nie pasują do siebie. Reguła doprowadza wartość z faktury do postaci stosowanej w zamówieniu. Sprawdź postać, której używają Twoje zamówienia, i dostosuj kroki.
+
+### Więcej przykładów
+
+| Cel | Zakres | Warunek | Kroki |
+| --- | --- | --- | --- |
+| Usuń spacje i kropki z identyfikatora podatkowego | Header _Supplier Tax ID_ | zawsze | Sanitise: zachowaj znaki alfanumeryczne |
+| Usuń prefiks artykułu | Column _ITEM\_NUMBER_ | zawsze | Affix: usuń prefiks `Art.-Nr.` |
+| 10-cyfrowe numery dostawców | Header _Supplier ID_ | zawsze | Trim → Pad długość 10 znakiem `0`, left |
+| Wyodrębnij numer PO z tekstu referencyjnego | Header _Purchase Order_, odczyt z innego pola formularza | tylko gdy _Purchase Order is empty_ | Extract `PO[- ]?(\d+)`, grupa 1 |
+| Zawsze używaj jednej waluty dla dostawcy | Header _Currency_ | tylko gdy _Supplier ID is 10040_ | Fix value `CHF` |
+| Usuń błędnie wyodrębnioną wartość | Header _Discount Term_ | tylko gdy _Supplier ID is 20723_ | Clear |
+| Podstawa ceny na jednostkę | Column _UNIT\_PRICE\_PER_ | tylko gdy _row.UNIT\_PRICE\_PER is empty_ | Fix value `1` |
+| Kieruj dostawców do podorganizacji | Routing | _Supplier ID is one of_ `10040, 10041` | przypisz stałą podorganizację |
+| Usuń zera wiodące z numeru PO | Header _Purchase Order_ | zawsze | Trim znaki `0`, strona left |
+| Zachowaj tylko cyfry numeru PO | Header _Purchase Order_ | zawsze | Sanitise: zachowaj tylko cyfry (`PO-45001234` → `45001234`) |
+| Skróć zbyt długie odniesienie PO | Header _Purchase Order_ | tylko gdy _Supplier ID is 20723_ | Truncate do 10 znaków |
+| Dodaj do numeru PO prefiks, którego oczekuje Twój ERP | Header _Purchase Order_ | tylko gdy _Supplier ID is 10040_ | Affix: dodaj prefiks `4500` |
+| Zapisuj kwoty tak, jak odczytuje je Twój ERP | Header _Total Amount_ | zawsze | Format number, locale `de_DE`, 2 miejsca dziesiętne |
+| Usuń spacje wewnątrz numerów pozycji | Column _ITEM\_NUMBER_ | zawsze | Sanitise: usuń znaki (spacja) |
+| Używaj wielkich liter w numerach pozycji | Column _ITEM\_NUMBER_ | zawsze | Change case UPPERCASE |
+| Kieruj zamówienia z jednego zakładu do podorganizacji | Routing | _Purchase Order starts with_ `4500` | przypisz stałą podorganizację |
+
+## Reguły Routing (podorganizacja)
+
+Reguła **Routing** nie zmienia pola formularza. Nadaje dokumentowi atrybut, gdy jej warunki są spełnione — dziś jest nim **podorganizacja**. Wybierz **Assign a fixed sub-organisation** i wskaż ją z listy albo **Map from a field**, aby mapować wartości wyodrębnionego pola formularza na podorganizacje. Dokument należy wtedy do tej podorganizacji wraz z jej użytkownikami, uprawnieniami i ustawieniami. Wartość, która nie jest prawidłową podorganizacją, nigdy nie jest zapisywana.
+
+## Kiedy reguły się uruchamiają
+
+* **Podczas przetwarzania** — po ekstrakcji, z dodatkowym przebiegiem po Lookup dla reguł skonfigurowanych tak, by z niego korzystały w nowszych wersjach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. Względna kolejność skryptów zależy od ich wyzwalacza.
+* Przy **każdym zapisie** dokumentu, w którym zmieniły się wyodrębnione dane. Reguły bez **Run only once per document** są stosowane ponownie za każdym razem.
+* W obrębie jednego przebiegu reguły uruchamiają się zakres po zakresie w tej kolejności: **Header → Routing → Table rows → Table column**. Reguła kolumny stosuje się więc także do wierszy, które właśnie dodała reguła tabeli danych. W obrębie zakresu reguły uruchamiają się według priorytetu, a następnie według klucza.
+
+### Uruchomienie jednorazowe i idempotencja
+
+Większość kroków daje ten sam wynik, gdy działa na własnym wyniku — przycinanie już przyciętej wartości, ponowne mapowanie `PCE`, dodawanie prefiksu, który już jest. Takie reguły mogą bezpiecznie działać przy każdym zapisie.
+
+Obecny edytor traktuje **Take a slice**, **Extract** i **Find & replace** jako kroki zależne od pozycji i wymaga **Read from another field**, dzięki czemu ich dane wejściowe pozostają oddzielone od celu. **Run only once per document** nie znosi tego ograniczenia. Jeśli wymagane jest warunkowe zastąpienie prefiksu, użyj [dwóch kroków Affix w samouczku dotyczącym prefiksu PO](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix).
+
+## Zasady transformacji a PO matching
+
+Reguły uruchamiają się **przed** PO matching, więc mogą przygotować dokładnie to, co odczytuje moduł dopasowujący:
+
+| Moduł dopasowujący odczytuje | Reguła może | Przykład |
+| --- | --- | --- |
+| Numer zamówienia w nagłówku | skopiować go z innego pola formularza, wyodrębnić z tekstu, usunąć prefiksy i zera wiodące | [Uzupełnianie zamówienia z pola numeru faktury](./#fill-the-purchase-order-from-the-invoice-number-field) |
+| Numery pozycji wierszy | usunąć prefiksy, usunąć znaki specjalne, ujednolicić wielkość liter | [Uporównywalnianie numerów pozycji](./#make-item-numbers-comparable-for-purchase-order-matching) |
+| Kody jednostek | mapować kody dostawcy na Twoje | [Mapowanie kodów jednostek](./#map-unit-codes) |
+| Liczbę wierszy | scalić wiersze w jeden wiersz sumy | [Jeden wiersz sumy](./#one-total-line-for-a-supplier-matched-on-the-total) |
+
+Reguły tabeli danych i reguły kolumn zmieniają to, co widzi moduł dopasowujący PO:
+
+* Reguła tabeli danych, która **odtwarza** wiersze (na przykład czyści wszystkie wiersze i dodaje jeden wiersz sumy), zachowuje istniejące dopasowanie zamówienia, o ile tworzy **ponownie te same wiersze** — wartości są porównywane znaczeniowo, więc `1.0` i `1.00` to ten sam wiersz. Wiersze zachowują tożsamość, a dopasowanie przetrwa każdy zapis.
+* Jeśli reguła **zastępuje lub usuwa dopasowane wiersze**, dopasowania nie można zachować. Dokument zapisuje wtedy, która reguła je usunęła, ekran Purchase Order Matching pokazuje to jako przyczynę („_The PO match could not be saved: the transformation rule "…" rebuilt the table_”) oraz administratorzy otrzymują link do reguły. **Historia dopasowań** dokumentu pokazuje krok _Transformation rules_ przed pierwszym etapem dopasowywania wraz z regułami, które zostały uruchomione.
+* Liczba wierszy po zastosowaniu reguł jest tym, co liczą [warunki aktywacji](../more-settings/purchase-order/purchase-order-matching-rules.md#activation-conditions) reguł dopasowujących. Reguła, która scala fakturę w **jeden** wiersz, ma sens tylko razem z regułą dopasowującą po sumie, aktywną dla dokumentów jednopozycyjnych (`[[count(table_lines)]] >= 1`).
+
+## Logs
+
+Gdy **Log execution** jest włączone, każde zastosowanie reguły jest zapisywane w **Document Types → (document type) → Logs**, wraz z wynikiem (applied, no change, skipped), dokumentem oraz — w przypadku reguł pominiętych — śladem warunku wyjaśniającym dlaczego. Zobacz [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+
+## Sprawdzone praktyki
+
+* **Jedno zadanie na regułę.** „Porządkowanie numeru faktury” i „Mapowanie kodów jednostek” to dwie reguły, a nie jedna.
+* **Buduj z podglądem na żywo**, używając rzeczywistych wartości skopiowanych z dokumentów, także nietypowych (spacje, małe litery, prefiksy).
+* **Ograniczaj reguły specyficzne dla dostawcy warunkiem**, zamiast pozwalać im działać na wszystkim.
+* **Preferuj kroki idempotentne.** Używaj uruchomienia jednorazowego tylko tam, gdzie jest potrzebne.
+* **Obserwuj dopasowanie zamówienia** po dodaniu reguł tabeli danych; sprawdź historię dopasowań kilku dokumentów.
+* **Wyłącz Log execution**, gdy reguła działa.
+
+## Rozwiązywanie problemów
+
+| Objaw | Co sprawdzić |
+| --- | --- |
+| Reguła niczego nie zmieniła | Czy jest aktywna i czy funkcja jest włączona dla tego typu dokumentu? Czy warunek jest spełniony dla tego dokumentu (dokładna wartość, z uwzględnieniem spacji i wielkości liter)? Czy reguła **run once** została już zastosowana do dokumentu? Sprawdź ślad w dzienniku. |
+| Wartość zmienia się ponownie przy każdym zapisie | Sprawdź kroki i ich warunki. Kroki zależne od pozycji wymagają w obecnym edytorze osobnego pola formularza źródłowego; Run only once nie znosi tego ograniczenia. |
+| Tabela danych zyskuje jeden wiersz przy każdym zapisie | Krok **Add a row** bez wcześniejszego **Clear all rows**. Dodaj najpierw krok czyszczenia albo włącz run once. |
+| Dopasowanie zamówienia ginie po zapisie | Reguła tabeli danych zastąpiła dopasowane wiersze. Przyczyna na dokumencie wskazuje regułę; spraw, by reguła odtwarzała te same wiersze, albo ustaw ją na uruchomienie jednorazowe. |
+| Reguła dopasowująca nigdy nie uruchamia się po transformacji | Reguła zmieniła liczbę wierszy; dostosuj warunek aktywacji reguły dopasowującej. |
+| Reguła potrzebuje wartości z danych podstawowych dostawcy, ale jest ona nadal pusta | Włącz **Run after lookup population (before PO match)**. |
+| Data nie jest przeformatowywana | Reformat date oczekuje na wejściu `YYYY-MM-DD`. |
+
+## Powiązane
+
+* [Rule Conditions (Applies when)](../rule-conditions-applies-when.md) — warunki szczegółowo
+* [Custom Validation Rules](../custom-validation-rules.md) — sprawdzanie przekształconych wartości
+* [Layout Selection Rules](../layout-manager/layout-selection-rules.md) — wybór układu używanego przez dokument
+* [Purchase Order Matching Rules](../more-settings/purchase-order/purchase-order-matching-rules.md)
+
+## Szczegółowe szkolenie praktyczne
+
+[Kompletny przegląd praktyczny i dziewięć samouczków dla administratorów](complete-practical-guide.md) obejmuje wszystkie sprawdzone operacje transformacji, przetestowane przykłady, kontrprzykłady i obecne ograniczenia podglądu.

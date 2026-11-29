@@ -9,7 +9,7 @@ Następna poprawka VESTA wprowadza **wszystkie funkcje dostępne wcześniej w we
 ## Co zmienia się dla Twojego zespołu
 
 * **Dawne funkcje beta stają się standardowymi funkcjami VESTA.** Zespoły, które nie korzystały z wersji beta VESTA, uzyskają dostęp do tych możliwości dzięki tej poprawce.
-* **Kontrola reguł i układów staje się bezpośrednio dostępna.** Obejmuje to **Zarządzaj układami**, [**Niestandardowe reguły walidacji**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) i [**Zasady transformacji**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md) w ustawieniach zaawansowanych typu dokumentu, bez linku beta.
+* **Kontrola reguł i układów staje się bezpośrednio dostępna.** Obejmuje to **Zarządzaj układami**, [**Niestandardowe reguły walidacji**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) i [**Zasady transformacji**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) w ustawieniach zaawansowanych typu dokumentu, bez linku beta.
 * **Istniejąca konfiguracja i uprawnienia nadal obowiązują.** Administratorzy nadal kontrolują ustawienia organizacji i przełączniki typów dokumentów; użytkownicy muszą posiadać odpowiednie prawa dostępu.
 
 | Wydanie | Dostępność dawnych funkcji beta VESTA |
@@ -19,7 +19,7 @@ Następna poprawka VESTA wprowadza **wszystkie funkcje dostępne wcześniej w we
 
 ## Przewodniki dotyczące konfigurowania reguł
 
-* [**Zasady transformacji**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md): porządkuj i przepisuj wyodrębnione wartości, twórz sekwencje kroków i podglądaj wyniki. **Obejrzyj:** [Obejrzyj film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pl.mp4).
+* [**Zasady transformacji**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/): porządkuj i przepisuj wyodrębnione wartości, twórz sekwencje kroków i podglądaj wyniki. **Obejrzyj:** [Obejrzyj film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pl.mp4).
 * [**Niestandardowe reguły walidacji**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md): definiuj sprawdzenia dla pól i wierszy tabel, wybieraj warunki i poziomy ważności oraz testuj swoje reguły. **Obejrzyj:** [Film po angielsku](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/custom-validation-rules/v1/en.mp4).
 * [**Reguły dopasowywania zamówień**](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md): konfiguruj typy dopasowań, tolerancje i kolejność wykonania oraz zarządzaj wersjami reguł. **Powiązane wideo — Wybierz właściwą automatyzację:** [Obejrzyj film](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/pl.mp4).
 

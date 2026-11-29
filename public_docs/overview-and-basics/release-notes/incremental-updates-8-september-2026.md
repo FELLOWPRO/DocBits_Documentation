@@ -14,7 +14,7 @@
 
 ## Dokumentacja
 
-- Nowa strona [Reguły transformacji](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nowa strona [Reguły transformacji](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Reguły dopasowywania zamówień zakupowych](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) obejmują teraz typy reguł, warunki aktywacji, reguły zapasowe, domyślny zestaw reguł, typy tolerancji oraz efektywne kolumny.
 - [Obliczanie ceny jednostkowej PO](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) opisuje obliczanie kwoty netto.
 - [Ekran dopasowywania zamówień zakupowych](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) wyjaśnia komunikaty „dlaczego nie ma dopasowania” oraz historię dopasowań.

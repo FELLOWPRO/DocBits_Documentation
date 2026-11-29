@@ -10,7 +10,7 @@ DocBits oferuje kilka sposobów zmiany, sprawdzania i kierowania dokumentów: **
 
 | Chcę … | Użyj | Dlaczego |
 | --- | --- | --- |
-| Oczyścić lub przepisać wartość (przycięcie, prefiks, format daty, mapowanie jednostek, wartość domyślna) | [Zasady transformacji](settings/global-settings/document-types/transformation-rules.md) | Bez kodu, podgląd na żywo, działają przy każdym przebiegu i zapisie |
+| Oczyścić lub przepisać wartość (przycięcie, prefiks, format daty, mapowanie jednostek, wartość domyślna) | [Zasady transformacji](settings/global-settings/document-types/transformation-rules/) | Bez kodu, podgląd na żywo, działają przy każdym przebiegu i zapisie |
 | Upewnić się, że dane są kompletne i wiarygodne, oraz zatrzymać dokumenty, które takie nie są | [Niestandardowe reguły walidacji](settings/global-settings/document-types/custom-validation-rules.md) | Deklaratywne kontrole, błąd lub ostrzeżenie, blokują automatyczny eksport |
 | Dopasować pozycje faktury do pozycji zamówienia zakupu | [Zasady Dopasowywania Zamówień Zakupu](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) | Zestawy reguł z tolerancjami, regułami awaryjnymi i diagramem wizualnym |
 | Zrobić coś, czego reguła nie wyrazi: wyszukiwanie, obliczenie na polach i tabelach, zadanie, zmianę statusu w dokładnie określonym momencie | [Skrypt](settings/global-settings/document-types/script/README.md) | Python w 13 punktach wyzwalania w przepływie |
@@ -74,7 +74,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 * **Działają** w pierwszym przebiegu transformacji, w opcjonalnym przebiegu po wyszukiwaniu danych głównych, ponownie po dopasowaniu zamówienia zakupu oraz przy każdym zapisie. Ekran walidacji pokazuje podgląd.
 * **Mogą** zmieniać pola nagłówka, kolumny i wiersze tabel oraz podorganizację. Każdą zasadę można ograniczyć do wybranych dostawców lub warunków.
 * **Nie mogą** zatrzymać dokumentu, wywoływać innych systemów, używać wyszukiwań danych głównych ani tworzyć zadań. Zasada, której nie da się zastosować, pozostawia wartość bez zmian.
-* **Więcej informacji:** [Zasady transformacji](settings/global-settings/document-types/transformation-rules.md)
+* **Więcej informacji:** [Zasady transformacji](settings/global-settings/document-types/transformation-rules/)
 
 ### Niestandardowe reguły walidacji
 
@@ -149,7 +149,7 @@ Workflow, który zapisuje pole, zachowuje się jak osoba zapisująca dokument: d
 
 ## Powiązane strony
 
-* [Zasady transformacji](settings/global-settings/document-types/transformation-rules.md)
+* [Zasady transformacji](settings/global-settings/document-types/transformation-rules/)
 * [Niestandardowe reguły walidacji](settings/global-settings/document-types/custom-validation-rules.md)
 * [Zasady Dopasowywania Zamówień Zakupu](settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
 * [Skrypt](settings/global-settings/document-types/script/README.md)

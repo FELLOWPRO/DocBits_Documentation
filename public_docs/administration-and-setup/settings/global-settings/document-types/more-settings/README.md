@@ -88,7 +88,7 @@ Bezpośrednio pod kartą Zamówienie zakupu znajdują się trzy karty:
 
 * **Zarządzaj układami** włącza przegląd Zarządzaj układami dla tego typu dokumentu. Zobacz [Layout Manager](../layout-manager/README.md).
 * **Niestandardowe reguły walidacji** włącza Twoje własne reguły walidacji. **Zarządzaj regułami walidacji** je otwiera. Zobacz [Niestandardowe reguły walidacji](../custom-validation-rules.md).
-* **Zasady transformacji** włącza reguły transformacji. **Zarządzaj regułami transformacji** je otwiera. Zobacz [Zasady transformacji](../transformation-rules.md).
+* **Zasady transformacji** włącza reguły transformacji. **Zarządzaj regułami transformacji** je otwiera. Zobacz [Zasady transformacji](../transformation-rules/).
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles-pl.png" alt="Karty Zarządzaj układami, Niestandardowe reguły walidacji i Zasady transformacji"><figcaption><p>Trzy karty z ich przełącznikami.</p></figcaption></figure>
 

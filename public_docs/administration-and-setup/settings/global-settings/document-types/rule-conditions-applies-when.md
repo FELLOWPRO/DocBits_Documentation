@@ -9,7 +9,7 @@ Ten sam kreator warunków jest używany we wszystkich trzech funkcjach reguł:
 | Funkcja | Etykieta w kreatorze | Gdy warunek jest prawdziwy… | Gdy jest fałszywy… | Gdy pozostawiono go pusty… |
 | --- | --- | --- | --- | --- |
 | [Niestandardowe reguły walidacji](custom-validation-rules.md) | Krok 2 **Applies when** | uruchamiana jest kontrola z kroku 3 | reguła jest pomijana — bez błędu i bez ostrzeżenia | kontrola działa dla każdego dokumentu |
-| [Zasady transformacji](transformation-rules.md) | Krok 2 **Kiedy działa** → **Tylko gdy…** | potok zmienia wartość | wartość pozostaje bez zmian | wybierz **Always**: reguła działa dla każdego dokumentu |
+| [Zasady transformacji](transformation-rules/) | Krok 2 **Kiedy działa** → **Tylko gdy…** | potok zmienia wartość | wartość pozostaje bez zmian | wybierz **Always**: reguła działa dla każdego dokumentu |
 | [Reguły wyboru układu](layout-manager/layout-selection-rules.md) | Krok 2 **Applies when** | dokument otrzymuje układ tej reguły (wygrywa pierwsze dopasowanie) | DocBits sprawdza następną regułę | reguła pasuje do każdego dokumentu przy swoim priorytecie |
 
 Naucz się tego raz tutaj, a użyjesz tego wszędzie.

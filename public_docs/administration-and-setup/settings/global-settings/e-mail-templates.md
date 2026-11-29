@@ -2,11 +2,11 @@
 
 ## **Überblick**
 
-Mit E-Mail-Vorlagen passen Sie die automatisierten E-Mails an, die DocBits versendet — zum Beispiel Genehmigungserinnerungen oder Fehlerbenachrichtigungen. Eine Vorlage definiert Betreffzeile und Inhalt und kann dynamische Felder (z. B. `{{InvoiceNumber}}`), Bilder und Rich-Text-Formatierungen enthalten.
+Mit E-Mail-Vorlagen passen Sie die automatisierten E-Mails an, die DocBits versendet — zum Beispiel Genehmigungserinnerungen oder Fehlerbenachrichtigungen. Eine Vorlage definiert Betreffzeile und Inhalt und kann dynamische Felder (z. B. `{{invoice_id}}`), Bilder und Rich-Text-Formatierungen enthalten.
 
 ## **Zugriff auf E-Mail-Vorlagen**
 
-Navigieren Sie zu **Einstellungen → Communication & Notifications → Email Templates**. Die Liste zeigt jede Vorlage mit **Name**, **Betreff**, **Dokumenttyp**, Datum der **letzten Änderung** und **Aktionen** (Bearbeiten oder Löschen).
+Navigieren Sie zu **Settings → Communication & Notifications → Email Templates**. Die Liste zeigt jede Vorlage mit **Name**, **Subject**, **Document Type**, Datum der **Last Modified** und **Actions** (Bearbeiten oder Löschen).
 
 <figure><img src="../../../.gitbook/assets/email_templates_dashboard_list-de.png" alt="Liste der E-Mail-Vorlagen"><figcaption><p>Die Liste der E-Mail-Vorlagen</p></figcaption></figure>
 

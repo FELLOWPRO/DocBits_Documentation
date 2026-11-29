@@ -1,6 +1,6 @@
 # Exportmenge in Basismaßeinheit
 
-Der Schalter **Export quantity in base unit of measure** steht im Abschnitt **Purchase Order** der **More Settings** eines Dokumenttyps. Er ändert die Menge und den Stückpreis, die der Infor-LN-Export für zugeordnete Bestellzeilen schreibt.
+Der Schalter **Export quantity in base unit of measure** steht im Abschnitt **Purchase Order** der **More Settings** eines Dokumenttyps. Er ändert die Menge und den Stückpreis, die der Infor ERP / SAP-Export für zugeordnete Bestellzeilen schreibt.
 
 Sie öffnen ihn unter **Settings → Document Types**, wählen auf der Karte des Dokumenttyps das Zahnradsymbol (**More Settings**) und klappen **Purchase Order** auf.
 
@@ -12,12 +12,12 @@ Sie öffnen ihn unter **Settings → Document Types**, wählen auf der Karte des
 Eine Zeile ohne Umrechnungsfaktor wird unverändert exportiert; ein fehlender Faktor blockiert den Export also nicht.
 
 {% hint style="info" %}
-Die Umrechnung gilt nur für den Infor-LN-Export. Andere Exportziele behalten die abgerechnete Einheit.
+Die Umrechnung gilt nur für den Infor ERP / SAP-Export. Andere Exportziele behalten die abgerechnete Einheit.
 {% endhint %}
 
 ## Wann Sie ihn einsetzen
 
-Schalten Sie den Schalter ein, wenn die Infor-LN-Instanz Bestellmengen in der Basismaßeinheit erwartet. Die Umrechnung nutzt den Faktor, der an der Bestellzeile gespeichert ist, nicht einen Faktor, den DocBits aus dem Artikelstamm berechnet.
+Schalten Sie den Schalter ein, wenn die Infor ERP / SAP-Instanz Bestellmengen in der Basismaßeinheit erwartet. Die Umrechnung nutzt den Faktor, der an der Bestellzeile gespeichert ist, nicht einen Faktor, den DocBits aus dem Artikelstamm berechnet.
 
 Einstellungen können Live-Dokumente betreffen. Prüfen Sie das Ergebnis mit einem Testdokument, bevor Sie die Änderung in der Produktion speichern. Der Schalter ändert die exportierten Werte; er ändert nicht, wie Rechnungs- und Bestellzeilen abgeglichen werden.
 

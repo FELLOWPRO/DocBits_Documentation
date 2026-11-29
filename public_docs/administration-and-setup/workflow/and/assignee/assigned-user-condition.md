@@ -43,7 +43,7 @@ Karta przepływu pracy "Assigned User Condition" jest kluczowym narzędziem do z
 
 **Kiedy używać:** Kontynuuj tylko wtedy, gdy dokument jest przypisany zatwierdzonemu recenzentowi.
 
-**Konfiguracja:** Wybierz jest-jednym z i skonfigurowanych użytkowników demonstracyjnych `Demo Reviewer A` i `Demo Reviewer B`.
+**Konfiguracja:** Wybierz operator **IS** i skonfigurowanych użytkowników demonstracyjnych `Demo Reviewer A` i `Demo Reviewer B`.
 
 **Oczekiwany wynik i kontrprzykład:** Dokument przypisany do `Demo Reviewer B` przechodzi; przypisany do innego użytkownika kończy się niepowodzeniem.
 

@@ -1,6 +1,6 @@
 # Rozwiązywanie problemów
 
-Oto kilka wskazówek oraz dodatkowych kroków rozwiązywania problemów z opóźnionymi powiadomieniami, które możesz podjąć, aby wyeliminować opóźnienia w dostarczaniu powiadomień:
+Te wskazówki i dodatkowe kroki rozwiązywania problemów pomagają wyeliminować opóźnienia w dostarczaniu powiadomień:
 
 ## Opóźnione powiadomienia:
 

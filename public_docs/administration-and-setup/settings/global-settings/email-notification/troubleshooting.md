@@ -1,6 +1,6 @@
 # Risoluzione dei problemi
 
-Questi sono alcuni suggerimenti e ulteriori passaggi per la risoluzione dei problemi relativi alle notifiche ritardate che puoi adottare per risolvere i ritardi nella consegna delle notifiche:
+Questi suggerimenti e ulteriori passaggi di risoluzione dei problemi ti aiutano a risolvere i ritardi nella consegna delle notifiche:
 
 ## Notifiche ritardate:
 

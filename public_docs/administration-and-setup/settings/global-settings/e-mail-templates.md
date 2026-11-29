@@ -2,7 +2,7 @@
 
 ## **Panoramica**
 
-I modelli di email ti permettono di personalizzare le email automatiche inviate da DocBits — ad esempio i promemoria di approvazione o le notifiche di errore. Un modello definisce l'oggetto e il corpo del messaggio e può includere campi dinamici (ad es. `{{InvoiceNumber}}`), immagini e formattazione rich text.
+I modelli di email ti permettono di personalizzare le email automatiche inviate da DocBits — ad esempio i promemoria di approvazione o le notifiche di errore. Un modello definisce l'oggetto e il corpo del messaggio e può includere campi dinamici (ad es. `{{invoice_id}}`), immagini e formattazione rich text.
 
 ## **Accesso ai Modelli di Email**
 

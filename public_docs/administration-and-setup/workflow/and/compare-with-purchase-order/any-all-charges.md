@@ -93,7 +93,7 @@ Per ottenere questo comportamento in un Workflow esistente, sostituire la scheda
 
 Anche la versione 2 confronta addebito per addebito e combina i risultati a livello di documento con l'impostazione **Qualsiasi/Tutti**, ma non ha una classificazione per casi, il che cambia ciò che avviene appena gli addebiti non sono presenti su entrambi i lati:
 
-* La versione 2 non ha l'opzione **Comportamento relativo ai dati mancanti**. La sua frase termina dopo il tipo di tolleranza.
+* La versione 2 non ha l'opzione **Comportamento relativo ai dati mancanti**. Le sue impostazioni terminano dopo il tipo di tolleranza.
 * La versione 2 non classifica le righe appaiate e perciò non riconosce un addebito presente su un solo lato. Confronta l'importo presente contro lo 0,00 mantenuto per il lato mancante, e l'operatore decide: **entro** non è soddisfatto e il Workflow si arresta, **All'esterno** è soddisfatto e il Workflow prosegue. Il registro della scheda mostra il confronto contro 0,00.
 * Se nessuno dei due lati porta addebiti, la versione 2 non ha nulla da confrontare e segnala dati mancanti invece di considerare l'assenza su entrambi i lati come un accordo.
 

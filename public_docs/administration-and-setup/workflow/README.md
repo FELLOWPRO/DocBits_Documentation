@@ -130,7 +130,7 @@ Card SDK serve per estensioni personalizzate. Gli sviluppatori possono usare un 
 
 **Verificare la preparazione**
 
-Prima di costruire confermo organizzazione, accesso, licenza necessaria, campi del documento e risultato desiderato. Decido se basta una regola lineare. Nel prossimo video creiamo uno Standard Workflow passo dopo passo.
+Prima di costruire confermo organizzazione, accesso, licenza necessaria, campi del documento e risultato desiderato. Decido se basta una regola lineare. La prossima lezione mostra come creare uno Standard Workflow passo dopo passo.
 
 </details>
 

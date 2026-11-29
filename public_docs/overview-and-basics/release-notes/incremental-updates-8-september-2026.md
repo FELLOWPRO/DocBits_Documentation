@@ -14,7 +14,7 @@
 
 ## Documentazione
 
-- Nuova pagina [Transformation Rules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules.md).
+- Nuova pagina [Transformation Rules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/).
 - [Purchase Order Matching Rules](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) ora copre i tipi di regole, condizioni di attivazione, regole di fallback, il set di regole predefinito, tipi di tolleranza e le colonne effettive.
 - [Calculate PO unit price](../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/calculate-po-unit-price.md) descrive il calcolo dell'importo netto.
 - [Purchase Order Matching Screen](../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) spiega i messaggi "perché non c'è corrispondenza" e la cronologia della corrispondenza.

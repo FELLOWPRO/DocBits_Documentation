@@ -308,6 +308,6 @@ Campo intestazione · Errore · *Ordine d'acquisto* · Si applica quando *Import
 ## Vedi anche
 
 * [Condizioni delle regole (Applies when)](rule-conditions-applies-when.md) — le condizioni in dettaglio
-* [Transformation Rules](transformation-rules.md) — correggi i valori prima che vengano convalidati
+* [Transformation Rules](transformation-rules/) — correggi i valori prima che vengano convalidati
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — scegli il layout usato da un documento
 * [Setting Validation and Match Score](fields/setting-validation-and-match-score.md) — impostazioni di convalida per campo

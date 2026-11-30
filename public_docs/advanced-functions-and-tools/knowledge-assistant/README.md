@@ -14,6 +14,8 @@ _Company Brain: del conocimiento compartido a la automatización con agentes · 
 
 [Descargar el vídeo Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/es.mp4)
 
+<figure><img src="../../.gitbook/assets/ka-source-preview-es.png" alt="Respuesta española en el chat con la fuente abierta a la derecha y la indicación Encontrado en la página 1"><figcaption><p>Una respuesta con su fuente: el documento se abre junto al chat.</p></figcaption></figure>
+
 {% hint style="info" %}
 Todos los ejemplos de esta sección utilizan **datos de demostración inventados**: empresas ficticias, números de documentos, importes y valores. Solo muestran cómo funciona el asistente. No son datos de clientes ni una promesa de resultados con tus documentos.
 {% endhint %}

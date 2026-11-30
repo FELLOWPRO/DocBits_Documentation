@@ -12,7 +12,7 @@ Walidacja, zatwierdzanie, odrzucanie i przegląd to osobne ekrany, a każdy z ni
 
 #### Karty układów
 
-Na karcie **Layouts** każdy układ wybranego ekranu jest kartą. Karta pokazuje nazwę układu, informację, czy należy do Twojej organizacji (**Custom**), czy jest **System default**, kiedy był ostatnio edytowany oraz czy wskazuje go reguła wyboru. **Edit** otwiera układ w Layout Builder, **Clone** kopiuje go pod wybraną przez Ciebie nazwą, a **Delete** usuwa go — domyślny układ systemowy można tylko przeglądać, nie można go zmienić ani usunąć. **New layout** prosi o nazwę i otwiera Layout Builder na nowym, pustym układzie. Filtr nad kartami przełącza między **All**, **My layouts** i **System**.
+Na zakładce **Layouts** każdy układ wybranego ekranu jest kartą. Karta pokazuje nazwę układu, informację, czy należy do Twojej organizacji (**Custom**), czy jest **System default**, kiedy był ostatnio edytowany oraz czy wskazuje go reguła wyboru. **Edit** otwiera układ w Layout Builder, **Clone** kopiuje go pod wybraną przez Ciebie nazwą, a **Delete** usuwa go — domyślny układ systemowy można tylko przeglądać, nie można go zmienić ani usunąć. **New layout** prosi o nazwę i otwiera Layout Builder na nowym, pustym układzie. Filtr nad kartami przełącza między **All**, **My layouts** i **System**.
 
 #### Layout Builder
 
@@ -26,7 +26,7 @@ Na karcie **Layouts** każdy układ wybranego ekranu jest kartą. Karta pokazuje
 
 #### Jaki układ otrzymuje dokument
 
-Karta **Selection rules** każdego ekranu zawiera reguły wybierające układ, a wiersz **FALLBACK** to domyślny układ używany, gdy żadna reguła nie pasuje. Zobacz [Reguły wyboru układu](layout-selection-rules.md).
+Zakładka **Selection rules** każdego ekranu zawiera reguły wybierające układ, a wiersz **FALLBACK** to domyślny układ używany, gdy żadna reguła nie pasuje. Zobacz [Reguły wyboru układu](layout-selection-rules.md).
 
 #### Powiązane strony
 

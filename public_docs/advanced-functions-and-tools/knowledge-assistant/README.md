@@ -14,6 +14,8 @@ _Company Brain: od wspólnej wiedzy do automatyzacji przez agentów · Polski ·
 
 [Pobierz film Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pl.mp4)
 
+<figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Polska odpowiedź na czacie ze źródłem otwartym po prawej stronie i informacją Znaleziono na stronie 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
+
 {% hint style="info" %}
 Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne**: fikcyjne firmy, numery dokumentów, kwoty i wartości. Pokazują jedynie sposób działania asystenta. Nie są to dane klientów ani obietnica rezultatów z Twoimi dokumentami.
 {% endhint %}

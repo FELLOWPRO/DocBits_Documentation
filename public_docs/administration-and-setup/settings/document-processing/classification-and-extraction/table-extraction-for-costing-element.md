@@ -1,21 +1,21 @@
-# Extracción de tablas para el elemento de costos
+# Extracción de tablas para el elemento de coste
 
-Los elementos de costos son cargos u otros importes representados como líneas de la tabla de la factura. Si esta función está activada y el documento tiene líneas extraídas, DocBits puede clasificar esas líneas según los elementos de costos configurados para la organización. Un revisor puede corregir la clasificación de una línea en la tabla del documento.
+Los elementos de coste son cargos u otros importes representados como líneas de la tabla de la factura. Si esta función está activada y el documento tiene líneas extraídas, DocBits puede clasificar esas líneas según los elementos de coste configurados para la organización. Un revisor puede corregir la clasificación de una línea en la tabla del documento.
 
 ## Activar el ajuste
 
-1. Abra **Ajustes → Procesamiento de documentos → Clasificación y extracción**.
-2. Permanezca en **General** y despliegue **Extracción**.
-3. Busque **Extracción de tablas para el cálculo de costes** debajo de los campos solicitados para la extracción de tablas. Un administrador puede activar este interruptor para la organización.
+1. Abra **Settings → Document Types** y seleccione **Classification and Extraction** debajo de la entrada **Document Types**.
+2. Permanezca en **General** y despliegue **Extraction**.
+3. Busque **Table extraction for costing element** debajo de los campos solicitados para la extracción de tablas. Un administrador puede activar este interruptor para la organización.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-146-costing-setting-es-20261011.png" alt="Ajustes de Clasificación y extracción en español con el interruptor Extracción de tablas para el cálculo de costes visible y activado"><figcaption><p>El interruptor aparece activado en esta captura sintética. La imagen no demuestra el estado de una organización real.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p>El interruptor <strong>Table extraction for costing element</strong> está entre <strong>Use Structured Extraction (AI)</strong> y <strong>Auto extract tax code</strong>. En la organización utilizada para esta guía está desactivado.</p></figcaption></figure>
 
 {% hint style="info" %}
-El interruptor por sí solo no crea elementos de costos ni líneas de factura. Configure primero los elementos e importe los datos necesarios. La [guía de configuración de elementos de costos](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) vinculada explica el ejemplo de M3. Consulte [Clasificación y extracción](README.md) para ver los demás controles de extracción.
+El interruptor por sí solo no crea elementos de coste ni líneas de factura. Configure primero los elementos e importe los datos necesarios. La [guía de configuración de elementos de coste](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) vinculada explica el ejemplo de M3. Consulte [Classification and Extraction](README.md) para ver los demás controles de extracción.
 {% endhint %}
 
 ## Revisar o corregir una línea
 
-Abra un documento cuya tabla de factura contenga líneas extraídas y observe el icono de elemento de costos junto a la línea correspondiente. Seleccione el icono para abrir las clasificaciones disponibles. Elija el elemento de costos configurado correcto, o elija **Uncategorize** si la línea es un artículo ordinario. Después revise la línea resultante y los totales antes de guardar el documento.
+Abra un documento cuya tabla de factura contenga líneas extraídas y observe el icono de elemento de coste junto a la línea correspondiente. Seleccione el icono para abrir las clasificaciones disponibles. Elija el elemento de coste configurado correcto, o elija **Uncategorize** si la línea es un artículo ordinario. Después revise la línea resultante y los totales antes de guardar el documento.
 
-Si el icono o una clasificación falta, confirme primero que el documento tiene líneas extraídas, que la función está activada y que hay un elemento de costos configurado para la organización. El documento de prueba sintético usado para esta comprobación de la documentación no tenía líneas de factura extraídas, por lo que el menú de clasificación no pudo mostrarse ni probarse. Los pasos de arriba reflejan el control de documentos actual; no se guardó ninguna clasificación durante esta comprobación.
+Si falta el icono o una clasificación, confirme primero que el documento tiene líneas extraídas, que la función está activada y que hay un elemento de coste configurado para la organización.

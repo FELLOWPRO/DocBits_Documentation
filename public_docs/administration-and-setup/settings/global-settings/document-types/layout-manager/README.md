@@ -1,29 +1,40 @@
 # Gestor de Layouts
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-pt.png" alt="Regras de layout e seleção para o tipo de documento INVOICE: as abas Layouts e Regras de seleção com os respetivos contadores, o tipo de documento, as abas Validação de Campo, Aprovação, Rejeitar e Análise, os cartões de layout com o rótulo Personalizado e as ações Editar, Clone e Excluir, e o botão Novo layout"><figcaption>O gestor de layouts para o tipo de documento Invoice.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Layouts and Selection Rules for the Invoice document type: the Layouts and Selection rules tabs with their counts, the Document Type chip, the Field Validation, Approval, Reject and Review screen tabs, the layout cards with their Custom badge and Edit, Clone and Delete actions, and the New layout button"><figcaption>O Layout Manager do tipo de documento Invoice.</figcaption></figure>
 
-O **gestor de layouts** determina o aspeto de um tipo de documento para quem valida, aprova, rejeita e analisa documentos: que campos e grupos aparecem no ecrã, por que ordem e como se comporta cada campo. Cada tipo de documento tem os seus próprios layouts.
+O **Layout Manager** determina o aspeto de um tipo de documento para as pessoas que validam, aprovam, rejeitam e revêem documentos: que campos e grupos aparecem no ecrã, em que ordem e como se comporta cada campo. Cada tipo de documento tem os seus próprios layouts.
 
-A página abre como **Regras de layout e seleção**: os layouts são arranjos de campos reutilizáveis, independentes da origem do documento, e as regras decidem que layout um documento recebe.
+A página abre como **Layouts & Selection Rules**: os layouts são disposições de campos reutilizáveis, independentes da origem do documento, e as regras determinam o layout que cada documento recebe.
 
 #### Ecrãs e tipos de layout
 
-Validação, aprovação, rejeição e análise são ecrãs distintos, e cada um tem os seus próprios layouts, as suas próprias regras e o seu próprio layout predefinido — uma regra de aprovação nunca altera o ecrã de validação. Mude de ecrã com as abas **Validação de Campo**, **Aprovação**, **Rejeitar** e **Análise**.
+Validação, aprovação, rejeição e revisão são ecrãs separados, e cada um deles tem os seus próprios layouts, as suas próprias regras e o seu próprio layout predefinido — uma regra de aprovação nunca altera o ecrã de validação. Mude de ecrã com os separadores **Field Validation**, **Approval**, **Reject** e **Review**.
 
 #### Cartões de layout
 
-Na aba **Layouts**, cada layout do ecrã selecionado é um cartão. O cartão mostra o nome do layout, se pertence à sua organização (**Personalizado**) ou é o layout predefinido do sistema, quando foi editado pela última vez e se alguma regra de seleção o utiliza. **Editar** abre o layout no Layout Builder, **Clone** copia-o com o nome que escolher e **Excluir** remove-o — o layout predefinido do sistema só pode ser consultado, não alterado nem eliminado. **Novo layout** pede um nome e abre o Layout Builder com o novo layout vazio. O filtro acima dos cartões alterna entre **Todos**, **Meus layouts** e **Sistema**.
+No separador **Layouts**, cada layout do ecrã selecionado é um cartão. Um cartão mostra o nome do layout, se pertence à sua organização (**Custom**) ou se é o **System default**, quando foi editado pela última vez e se alguma regra de seleção o tem por destino. **Edit** abre o layout no Layout Builder, **Clone** copia-o com um nome à sua escolha e **Delete** remove-o — o layout predefinido do sistema só pode ser visualizado, não alterado nem eliminado. **New layout** pede um nome e abre o Layout Builder no novo layout vazio. O filtro acima dos cartões alterna entre os layouts **All**, **My layouts** e **System**.
 
 #### O Layout Builder
 
-**Editar** abre o [Layout Builder](navigating-the-layout-manager.md):
+**Edit** abre o [Layout Builder](navigating-the-layout-manager.md):
 
-* **Estrutura**, **Campos** e **Elementos** à esquerda — o layout em forma de árvore, cada campo do tipo de documento com um contador dos campos já colocados, e os grupos e elementos de formulário que arrasta para a área de trabalho.
-* A **área de trabalho** ao centro mostra o layout tal como o utilizador o vê. **Layout principal** e **Tabela** alternam entre a página e uma tabela de linhas, e **Documento** abre o documento de exemplo ao lado.
-* O painel **Propriedades** à direita acompanha o elemento selecionado; as definições estão agrupadas em apresentação, comportamento, valores e listas, automação, e limites e espaçamento.
+* **Structure**, **Fields** e **Elements** à esquerda — o layout em forma de árvore, todos os campos do tipo de documento com um contador dos campos já colocados, e os grupos e elementos de formulário que pode arrastar para a área de edição.
+* A **área de edição** ao centro mostra o layout tal como o utilizador o vê. **Main layout** e **Table** alternam entre a página e uma tabela de linhas de item, e **Document** abre o documento de exemplo ao lado.
+* O painel **Properties** à direita acompanha o elemento selecionado, com as respetivas definições agrupadas em **Display**, **Behaviour**, **Values & lists** e **Automation**. Os grupos e os separadores horizontais têm também **Borders & spacing**.
 
-**Salvar** no cabeçalho guarda o layout. Para as restantes ações do cabeçalho, consulte [Salvar e aplicar alterações](save-and-apply-changes.md).
+**Save** no cabeçalho guarda o layout. Consulte [Guardar e aplicar alterações](save-and-apply-changes.md) para as restantes ações do cabeçalho.
 
-#### Que layout um documento recebe
+#### Que layout recebe um documento
 
-A aba **Regras de seleção** de cada ecrã contém as regras que escolhem o layout: são avaliadas por prioridade, a primeira correspondência vence e aplica-se um layout alternativo padrão quando nenhuma regra corresponde. Consulte [Regras de seleção de layout](layout-selection-rules.md).
+O separador **Selection rules** de cada ecrã contém as regras que escolhem o layout, e a linha **FALLBACK** é o layout predefinido utilizado quando nenhuma regra corresponde. Consulte [Regras de seleção de layout](layout-selection-rules.md).
+
+#### Páginas relacionadas
+
+* [Objetivo e utilização](purpose-and-use.md)
+* [Navegar no Layout Builder](navigating-the-layout-manager.md)
+* [Configurar propriedades de campos](configuring-field-properties.md)
+* [Utilizar a pré-visualização do modelo](using-the-template-preview.md)
+* [Guardar e aplicar alterações](save-and-apply-changes.md)
+* [Regras de seleção de layout](layout-selection-rules.md)
+* [Boas práticas](best-practices.md)
+* [Resolução de problemas](troubleshooting.md)

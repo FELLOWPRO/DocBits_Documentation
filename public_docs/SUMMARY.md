@@ -919,6 +919,7 @@
 
 * [Eksplorator grafów wiedzy](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
+  * [Czym jest baza wiedzy DocBits?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
 * [AI Workforce](advanced-functions-and-tools/ai_workforce/README.md)
   * [Łączenie AI Workforce z Teams i Discord](advanced-functions-and-tools/ai-workforce-chat-connections.md)
   * [Sprawdzanie tego, czego nauczył się agent AI](advanced-functions-and-tools/ai-workforce-agent-memory.md)

@@ -4,7 +4,7 @@ description: DocBits mit Claude verbinden, um Fragen zu den synchronisierten ERP
 
 # Ihre ERP-Daten in Claude
 
-Claude bitten, Bestelltes, Geliefertes und Berechnetes zu vergleichen. Claude nutzt die nach DocBits synchronisierten ERP-Datensätze, sodass sich eine Mengenabweichung nachverfolgen, nach den Quelldokumenten fragen und das Ergebnis in ein Diagramm überführen lässt.
+Claude bitten, Bestelltes, Geliefertes und in Rechnung Gestelltes zu vergleichen. Claude nutzt die nach DocBits synchronisierten ERP-Datensätze, sodass sich eine Mengenabweichung nachverfolgen, nach den Quelldokumenten fragen und das Ergebnis in ein Diagramm überführen lässt.
 
 ## DocBits mit Claude verbinden
 

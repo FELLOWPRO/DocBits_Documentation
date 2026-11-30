@@ -1,12 +1,16 @@
 # Przykłady
 
-Po połączeniu DocBits MCP (zobacz [Konfiguracja](setup-and-configuration.md)) rozmawiasz z asystentem zwykłym językiem — to on dobiera dla Ciebie właściwe narzędzia DocBits. Poniżej znajdziesz realistyczne zadania, które wykonują klienci, wraz z przykładowym poleceniem, które możesz wpisać, i narzędziami używanymi przez asystenta w tle.
+Po połączeniu DocBits MCP (zobacz [Konfiguracja](setup-and-configuration.md)) rozmawiasz z asystentem zwykłym językiem — to on dobiera dla Ciebie właściwe narzędzia DocBits. Poniżej znajdziesz realistyczne zadania, które wykonują klienci, wraz z przykładowym poleceniem, które wpiszesz, i narzędziami, których asystent używa w tle.
 
 {% hint style="info" %}
 Działa to tak samo w Claude Code, Gemini CLI i Codex — polecenia są pisane językiem naturalnym, a nie komendami.
 {% endhint %}
 
-## Przegląd kolejki pracy
+## Obejrzyj przykłady wideo
+
+Zobacz [DocBits MCP w praktyce](video-examples/README.md): codzienna praca, administracja, planowanie Workflow oraz analizy Infor z wykresami i porannymi przeglądami.
+
+## Segregowanie kolejki pracy
 
 > *"Ile dokumentów czeka na walidację i jakiego są typu?"*
 
@@ -14,7 +18,7 @@ Używa `get_pending_documents_count`, `get_pending_tasks_detail`, `get_top_docum
 
 > *"Pokaż mi faktury, które dziś zakończyły się błędem, i powiedz, dlaczego."*
 
-Używa `search_documents` / `query_document_dashboard` oraz `get_document_logs`, aby znaleźć dokumenty z błędem i wyjaśnić jego przyczynę na podstawie logów.
+Używa `search_documents` / `query_document_dashboard` oraz `get_document_logs`, aby znaleźć dokumenty z błędem i wyjaśnić niepowodzenie na podstawie logów.
 
 ## Znajdowanie i sprawdzanie dokumentu
 
@@ -38,15 +42,15 @@ Używa `get_export_preview`, a po Twoim potwierdzeniu `validate_and_export`.
 
 ## Naprawa ekstrakcji tabeli
 
-> *"W tabeli pozycji tego dokumentu dostawy brakuje dwóch wierszy — wyodrębnij ją ponownie za pomocą AI, ukryj kolumnę *Charges* i zapamiętaj to dla tego dostawcy."*
+> *"W tabeli pozycji tego dokumentu dostawy brakuje dwóch wierszy — wyodrębnij ją ponownie za pomocą AI, ukryj kolumnę *Charges* i zachowaj to dla tego dostawcy."*
 
-Używa `extract_table_ai`, aby ponownie uruchomić tabelę AI na dokumencie, `apply_ai_table_formatting`, aby ukryć kolumnę, oraz `save_table_training_rules`, aby zapisać wynik dla dostawcy; kolejny dokument dostawy od niego będzie wyodrębniany w ten sam sposób. `get_extracted_tables` pokazuje końcową tabelę. Przydatne w przypadku dokumentów, w których ekstrakcja oparta na regułach pominęła wiersze.
+Używa `extract_table_ai`, aby ponownie uruchomić tabelę AI na dokumencie, `apply_ai_table_formatting`, aby ukryć kolumnę, oraz `save_table_training_rules`, aby zapisać wynik dla dostawcy; kolejny dokument dostawy od tego dostawcy jest wyodrębniany w ten sam sposób. `get_extracted_tables` pokazuje końcową tabelę. Przydatne w dokumentach, w których ekstrakcja oparta na regułach pominęła wiersze.
 
 ## Analityka i raportowanie
 
 > *"Przygotuj podsumowanie dla zarządu za ten miesiąc: trend wolumenu, wskaźnik touchless i 5 najczęstszych typów dokumentów."*
 
-Używa `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_top_document_types`. Świetne do szybkiej informacji dla kierownictwa bez otwierania pulpitu.
+Używa `get_executive_summary`, `get_volume_trends`, `get_success_rates`, `get_top_document_types`. Świetne do szybkiej aktualizacji dla kierownictwa bez otwierania Dashboardu.
 
 ## E-fakturowanie (eDocs)
 
@@ -56,7 +60,7 @@ Używa `list_electronic_document_types` oraz `test_electronic_document`, a nast�
 
 ## Dane podstawowe i wzbogacanie danych dostawców
 
-> *"Dodaj nowego dostawcę (nazwa, NIP/VAT, IBAN) do danych podstawowych, a potem ponownie uruchom wyszukiwanie dostawcy dla dokumentu 84500."*
+> *"Dodaj nowego dostawcę (nazwa, VAT, IBAN) do danych podstawowych, a potem ponownie uruchom Lookup dostawcy dla dokumentu 84500."*
 
 Używa `upsert_vendor_master_data` oraz `trigger_supplier_lookup`.
 
@@ -82,5 +86,5 @@ Używa `check_api_health`, `check_celery_health`, `get_current_user`.
 
 - **Precyzyjnie wskaż dokument** — ID lub dokładna nazwa pliku działa najszybciej; w przeciwnym razie asystent najpierw wyszuka dokument.
 - **Poproś o podgląd przed eksportem** — `get_export_preview` pozwala potwierdzić ładunek dla ERP, zanim `validate_and_export` go wyśle.
-- **Obowiązują uprawnienia** — asystent może zrobić tylko to, na co pozwala Twój użytkownik DocBits lub klucz API. Zatwierdzanie i eksport respektują Twoją rolę i ACL.
+- **Obowiązują uprawnienia** — asystent może zrobić tylko to, na co pozwala Twój użytkownik DocBits lub klucz API. Zatwierdzenia i eksporty respektują Twoją rolę i ACL.
 - **Ostrożność na produkcji** — MCP działa na rzeczywistych danych. W środowiskach klienta/produkcyjnych preferuj akcje odczytu i podglądu oraz potwierdzaj przed zatwierdzeniem, eksportem lub usunięciem.

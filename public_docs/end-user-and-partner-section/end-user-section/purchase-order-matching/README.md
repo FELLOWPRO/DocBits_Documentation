@@ -1,79 +1,69 @@
 # Ekran dopasowywania zamówień zakupu
 
-**Dopasowywanie zamówień zakupu (PO Matching)** służy do porównania pozycji zamówienia załadowanych dla dokumentu z wyodrębnionymi pozycjami faktury. Dane zamówienia mogą pochodzić z integracji z systemem ERP lub z innego skonfigurowanego importu. Ekran wyświetla dokument obok obu tabel, dzięki czemu przed zapisaniem lub eksportem możesz sprawdzić numery, ilości, ceny i różnice.
+Użyj **PO Matching**, aby porównać pozycje zamówienia zakupu wczytane dla dokumentu z jego wyodrębnionymi pozycjami faktury. Dane zamówienia zakupu mogą pochodzić z integracji ERP lub innego skonfigurowanego importu. Ekran pokazuje dokument obok obu tabel, dzięki czemu przed zapisaniem lub eksportem możesz sprawdzić liczby, ilości, ceny i różnice.
 
-## Uzgadnianie pozycji faktury z zamówieniem
+## Dopasuj pozycje faktury do zamówienia zakupu
 
-Prezentacja zaczyna się od rozpoznanego numeru zamówienia i trzech dopasowanych pozycji faktury. Następnie pokazuje wyszukiwanie ręczne jako wyjątek, celowo błędne połączenie, dopasowanie częściowe, dopasowanie automatyczne i zapis. Sprawdź wynik po ponownym wczytaniu: sam zapis nie zatwierdza ani nie eksportuje faktury.
+Przewodnik zaczyna się od rozpoznanego numeru zamówienia zakupu i trzech dopasowanych pozycji faktury. Następnie pokazuje wyszukiwanie ręczne jako wyjątek, celowo błędne połączenie, dopasowanie częściowe, dopasowanie automatyczne i zapis. Sprawdź wynik po ponownym wczytaniu; zapisanie dopasowania samo nie zatwierdza ani nie eksportuje faktury.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.mp4" %}
 
-[Obejrzyj film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/pl.html)
+[Obejrzyj film z napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-customer/v4/en.html)
 
 {% hint style="info" %}
-Nagranie wykorzystuje syntetyczne dane testowe: trzy wyodrębnione pozycje faktury i odpowiadające im zamówienie. Papier, pudła archiwizacyjne i dostawa dają łącznie 118 EUR netto. Pełne dopasowanie pokazuje 118 EUR dopasowanych i brak otwartej kwoty.
+Nagranie wykorzystuje syntetyczne dane testowe z trzema wyodrębnionymi pozycjami faktury i odpowiadającym im zamówieniem zakupu. Papier, pudła archiwizacyjne i dostawa dają łącznie 118 EUR netto. Pełne dopasowanie pokazuje 118 EUR dopasowanych i brak otwartej kwoty.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-pl.png" alt="Pełne dopasowanie: wszystkie trzy pozycje są połączone, dopasowano 118 EUR, a otwarta kwota wynosi 0 EUR."><figcaption><p>Pełne dopasowanie: wszystkie trzy pozycje są połączone, dopasowano 118 EUR, a otwarta kwota wynosi 0 EUR.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-tutorial-v4-full-en.png" alt="Full match: all three invoice lines are connected, with EUR 118 matched and EUR 0 open."><figcaption><p>Pełne dopasowanie: wszystkie trzy pozycje faktury są połączone, dopasowano 118 EUR i otwarte pozostaje 0 EUR.</p></figcaption></figure>
 
-## Znajdź i sprawdź zamówienie
+## Znajdź i sprawdź zamówienie zakupu
 
-1. Otwórz fakturę w **Dopasowywaniu zamówień zakupu**. Po rozpoznaniu numeru zamówienia DocBits wczytuje odpowiednie zamówienie. Wyszukuj ręcznie, gdy brakuje numeru lub chcesz sprawdzić inne zamówienie.
-2. Wybierz ikonę filtra obok pola wyszukiwania, aby ustawić kryteria: **Słowo kluczowe**, **Dostawca**, **Status**, **Status zamówienia**, daty, zakres kwot, sortowanie i liczbę wyświetlanych rekordów. Wybierz **Więcej**, aby dodać kolejne kryteria. Wybierz **Stosować**, aby wyszukać, lub **Jasne**, aby zresetować filtry.
-3. Wybierz numer zamówienia nad tabelą, aby sprawdzić jego pozycje. Ikona odświeżenia obok numeru ponownie ładuje dane tego zamówienia. Ponowne ładowanie może zależeć od skonfigurowanej integracji.
-4. Porównaj każdą pozycję zamówienia z fakturą i jej wyodrębnioną tabelą. Znak **+** otwiera istniejące szczegóły dopasowania; sam nie łączy pozycji z fakturą.
+1. Otwórz fakturę w **PO Matching**. Gdy numer zamówienia zakupu zostanie rozpoznany, DocBits wczytuje odpowiednie zamówienie. Wyszukuj ręcznie, gdy numeru brakuje lub gdy musisz sprawdzić inne zamówienie.
+2. Wybierz ikonę filtra obok pola wyszukiwania, aby ustawić **Keyword**, **Supplier**, **Status**, **Order Status**, daty, zakres kwot, sortowanie i liczbę wyświetlanych rekordów. Wybierz **More**, aby dodać kolejne kryteria. Wybierz **Apply**, aby wyszukać, lub **Clear**, aby zresetować filtry.
+3. Wybierz numer zamówienia zakupu nad tabelą, aby sprawdzić jego pozycje. Ikona odświeżania obok numeru ponownie wczytuje dane tego zamówienia. Ponowne wczytanie może zależeć od skonfigurowanej integracji.
+4. Porównaj każdą pozycję zamówienia zakupu z fakturą i jej wyodrębnioną tabelą. Znak **+** otwiera istniejące szczegóły dopasowania; sam nie łączy pozycji z fakturą.
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-pl.png" alt="Wyszukiwanie ręczne pokazuje trzy pozycje zamówienia testowego. Używaj filtrów w razie potrzeby; rozpoznanego numeru zamówienia nie trzeba wyszukiwać ponownie."><figcaption><p>Wyszukiwanie ręczne pokazuje trzy pozycje zamówienia testowego. Używaj filtrów w razie potrzeby; rozpoznanego numeru zamówienia nie trzeba wyszukiwać ponownie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-tutorial-v4-search-en.png" alt="Manual search shows the three lines of the test purchase order. Use the filters when needed; a recognized order number does not require a second search."><figcaption><p>Wyszukiwanie ręczne pokazuje trzy pozycje testowego zamówienia zakupu. Używaj filtrów w razie potrzeby; rozpoznany numer zamówienia nie wymaga drugiego wyszukiwania.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-pl.png" alt="Dopasowanie częściowe: dopasowano papier o wartości 50 EUR, a 68 EUR pozostaje otwarte. Nie oznacza to stałego progu pięćdziesięciu procent."><figcaption><p>Dopasowanie częściowe: dopasowano papier o wartości 50 EUR, a 68 EUR pozostaje otwarte. Nie oznacza to stałego progu pięćdziesięciu procent.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/po-tutorial-v4-partial-en.png" alt="Partial match: paper accounts for EUR 50 matched; EUR 68 remains open. Partial match does not mean a fixed fifty-percent threshold."><figcaption><p>Dopasowanie częściowe: papier odpowiada 50 EUR dopasowanym; 68 EUR pozostaje otwarte. Dopasowanie częściowe nie oznacza stałego progu pięćdziesięciu procent.</p></figcaption></figure>
 
 ## Dopasuj pozycje i sprawdź wynik
 
-Gdy obie tabele zawierają pozycje, połącz pozycję faktury z odpowiadającą jej pozycją zamówienia przez przeciągnięcie albo użyj akcji dopasowania w menu kontekstowym pozycji. **Automatyczne dopasowanie** próbuje połączyć kwalifikujące się pozycje według reguł Twojej organizacji. Sprawdź wynik przed zapisaniem: sama zgodność numeru przedmiotu nie dowodzi, że ilość, cena lub warunki dostawy są zgodne. Zobacz [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching-tools.md) — opis paska narzędzi, sterowania kolumnami i akcji ręcznych — oraz [Skróty klawiaturowe](keyboard-shortcuts.md) — akcje klawiaturowe.
+Gdy obie tabele zawierają pozycje, połącz pozycję faktury z odpowiednią pozycją zamówienia zakupu, przeciągając ją, albo użyj akcji dopasowania z menu kontekstowego pozycji. **Auto Match** próbuje połączyć kwalifikujące się pozycje według reguł Twojej organizacji. Sprawdź wynik przed zapisaniem: sama zgodność numeru artykułu nie dowodzi, że ilość, cena lub warunki dostawy są zgodne. Opis paska narzędzi, sterowania kolumnami i akcji ręcznych znajdziesz w [Narzędziach dopasowywania zamówień zakupu](purchase-order-matching-tools.md), a akcje klawiaturowe w [Skrótach klawiaturowych](keyboard-shortcuts.md).
 
-Jeśli dokument nie został dopasowany, odczytaj powód wyświetlony nad obszarem zamówienia. Może on mówić, że brakuje numeru zamówienia, zamówienie nie zostało znalezione, jego pozycje są niedostępne albo faktura nie ma wyodrębnionych pozycji. Popraw dokument lub konfigurację wskazaną przez ten powód. Administrator może sprawdzić [reguły dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) i [wyodrębnianie tabel](../../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md), gdy nie pojawiają się pozycje faktury.
+Jeśli dokument nie został dopasowany, odczytaj powód wyświetlony nad obszarem zamówienia zakupu. Może on mówić, że brakuje numeru PO, zamówienie nie zostało znalezione, jego pozycje są niedostępne albo faktura nie ma wyodrębnionych pozycji. Popraw dokument lub konfigurację wskazaną przez ten powód. Administrator może sprawdzić [reguły dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) i [wyodrębnianie tabel](../../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md), gdy nie pojawiają się żadne pozycje faktury.
 
 Typowe komunikaty i kolejne kroki:
 
 | Co widzisz | Co sprawdzić |
 | --- | --- |
-| Brak numeru zamówienia | Wpisz lub popraw numer zamówienia na dokumencie, następnie zapisz. |
-| Nie znaleziono zamówienia | Sprawdź numer i to, czy zamówienie zostało zaimportowane do tej organizacji. |
-| Zamówienie znalezione, ale niepołączone | Spróbuj użyć **Automatycznego dopasowania** albo połącz pozycje ręcznie po sprawdzeniu obu tabel. |
-| Żadna pozycja zamówienia nie pasuje | Porównaj wartości z faktury z zamówieniem i sprawdź historię dopasowań. |
-| Brak pozycji faktury | Sprawdź [wyodrębnianie tabel](../../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md), zanim spróbujesz dopasować. |
+| Brak numeru zamówienia zakupu | Wpisz lub popraw numer PO na dokumencie, a następnie zapisz. |
+| Nie znaleziono zamówienia zakupu | Sprawdź numer i to, czy zamówienie zostało zaimportowane do tej organizacji. |
+| Zamówienie znaleziono, ale nie jest połączone | Wypróbuj **Auto Match** albo po sprawdzeniu obu tabel połącz pozycje ręcznie. |
+| Żadna pozycja zamówienia nie pasuje | Porównaj wartości z faktury z zamówieniem i sprawdź Matching history. |
+| Brak pozycji faktury | Sprawdź [wyodrębnianie tabel](../../../administration-and-setup/settings/document-processing/classification-and-extraction/README.md) przed próbą dopasowania. |
 | Brak otwartych pozycji zamówienia | Sprawdź [statusy zużytych pozycji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) i wykluczone statusy. |
 
 {% hint style="warning" %}
-Zapisanie może ponownie uruchomić dopasowywanie po zmienionym lub nowo wykrytym numerze zamówienia. Sprawdź wyświetlony wynik po zapisaniu. Jeśli dopasowania nie da się zapisać, odczytaj błąd wyświetlony na ekranie i poproś administratora o sprawdzenie [przekształceń](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) i [reguł dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
+Zapisanie może ponownie uruchomić dopasowywanie po zmienionym lub nowo wykrytym numerze PO. Po zapisaniu sprawdź wyświetlony wynik. Jeśli dopasowania nie można zapisać, odczytaj błąd wyświetlony na ekranie i poproś administratora o sprawdzenie [reguł transformacji](../../../administration-and-setup/settings/global-settings/document-types/transformation-rules/README.md) i [reguł dopasowywania](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
 {% endhint %}
 
-Użyj **Historii dopasowań** (ikona zegara, jeśli pozwalają na to Twoje uprawnienia), aby sprawdzić, jak rozstrzygnięto wcześniejsze dopasowanie. Jest to widok tylko do odczytu. Możesz przeanalizować, które reguły zostały uruchomione i dlaczego kandydat nie został dopasowany; otwarcie historii nie eksportuje dokumentu.
-
-### Przejście od dopasowania do innej karty zamówienia zakupu
-
-Każde zamówienie zakupu otwiera się na własnej karcie nad tabelą, a pozycję faktury można dopasować do pozycji należących do różnych kart. Ikona dopasowania przy pozycji faktury przełącza na kartę dopasowanego zamówienia i przewija do dopasowanej pozycji; każde kolejne kliknięcie pokazuje następną dopasowaną pozycję. Jeśli pozycja jest połączona na więcej niż jednej karcie, ikona najpierw pokazuje listę pod **Matched on other PO tabs**, gdzie wybierasz zamówienie, którego pozycję chcesz zobaczyć. Po stronie zamówienia ikona działa odwrotnie: kliknięcie przechodzi przez dopasowane pozycje faktury, a najechanie na nią je podświetla.
-
-### Pominięte reguły
-
-Auto PO Match używa każdej reguły dopasowania, która może działać na odczytanej tabeli. Reguła jest pomijana, gdy w tabeli brakuje kolumny, którą ta reguła odczytuje. Na przykład reguła łącząca pozycje według numeru artykułu nie może działać, gdy nie odczytano numeru artykułu. Pozostałe reguły nadal działają, a dopasowanie zostaje zapisane.
-
-Ostrzeżenie wskazuje wtedy reguły, których nie wypróbowano, oraz kolumny brakujące w tabeli. Pozycje, które te reguły dopasowałyby, pozostają otwarte. Dodaj brakującą kolumnę do układu lub do odczytu tabeli albo połącz pozycje ręcznie, zanim wyeksportujesz dokument.
+Użyj **Matching history** (ikona zegara, jeśli pozwalają na to Twoje uprawnienia), aby sprawdzić, jak rozstrzygnięto wcześniejsze dopasowanie. To widok tylko do odczytu. Możesz przejrzeć, które reguły zostały uruchomione i dlaczego kandydat nie został dopasowany; otwarcie historii nie eksportuje dokumentu.
 
 ### Więcej niż jedna pozycja na dopasowanie
 
-Pojedyncza pozycja faktury może odpowiadać kilku pozycjom zamówienia lub odwrotnie, jeśli pozwalają na to Twoje reguły dopasowywania. Otwórz szczegóły **+** przy pozycji, aby sprawdzić istniejące dopasowanie wielokrotne. Sprawdzaj łączną ilość i cenę, a nie tylko jedną pozycję. Pusty panel szczegółów oznacza brak dopasowania wielokrotnego do sprawdzenia. Zobacz [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching-tools.md) w sprawie zmiany połączeń.
+Pojedyncza pozycja faktury może odpowiadać kilku pozycjom zamówienia lub odwrotnie, jeśli pozwalają na to Twoje reguły dopasowywania. Otwórz szczegóły **+** przy pozycji, aby sprawdzić istniejące dopasowanie wielokrotne. Sprawdź łączną ilość i cenę, a nie tylko jedną pozycję. Pusty panel szczegółów oznacza, że nie ma dopasowania wielokrotnego do sprawdzenia. Zmianę połączeń opisuje [Narzędzia dopasowywania zamówień zakupu](purchase-order-matching-tools.md).
 
 ### Ilości, różnice i rabaty
 
-W zależności od konfiguracji dopasowywanie może porównywać ilość zamówioną, otrzymaną lub pozostałą do dostawy, a także cenę jednostkową, numer przedmiotu i inne zmapowane pola. Różnica może zostać zaakceptowana, jeśli typ dokumentu ma skonfigurowaną tolerancję. Sprawdź wyświetloną rozbieżność przed jej akceptacją. [Ustawienia tolerancji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) i [poradnik rabatów](discounts.md) wyjaśniają te przypadki.
+W zależności od konfiguracji dopasowywanie może porównywać zamówioną, otrzymaną lub pozostałą ilość do dostawy, a także cenę jednostkową, numer artykułu i inne zmapowane pola. Różnica może zostać zaakceptowana, jeśli typ dokumentu ma skonfigurowaną tolerancję. Przed jej zaakceptowaniem sprawdź wyświetloną rozbieżność. Te przypadki wyjaśniają [ustawienia tolerancji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) i [wskazówki dotyczące rabatów](discounts.md).
 
-Obszar sum, gdy jest dostępny, pomaga zestawić kwotę netto z faktury z dopasowanymi pozycjami i dodatkowymi kosztami. Jeśli pozostaje **Kwota nierozliczona**, sprawdź poszczególne wartości pozycji i ewentualne [elementy kosztowe](../../../administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md) przed eksportem.
+Obszar sum, gdy jest dostępny, pomaga uzgodnić kwotę netto z faktury z dopasowanymi pozycjami i opłatami. Jeśli pozostaje **Unsettled amount**, przed eksportem sprawdź wartości poszczególnych pozycji i ewentualny [element kosztowy](../../../administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md).
 
 ## Sprawdź sumy i zapisz
 
-Sprawdź podgląd faktury po prawej i porównaj sumy pozycji oraz ewentualne dodatkowe koszty. Pełny opis akcji na górnym pasku narzędzi znajdziesz w [Narzędziach dopasowywania zamówień zakupu](purchase-order-matching-tools.md). Wybierz **Zapisz** po zmianie dopasowań. Wybierz **Eksport** dopiero po sprawdzeniu dokumentu i wyniku dopasowania; strzałka obok Eksportu pokazuje dodatkowe skonfigurowane opcje eksportu. Twoja organizacja może mieć inne akcje eksportu.
+Przejrzyj podgląd faktury po prawej i porównaj sumy pozycji oraz ewentualne opłaty. Pełne wyjaśnienie akcji na górnym pasku narzędzi znajdziesz w [Narzędziach dopasowywania zamówień zakupu](purchase-order-matching-tools.md). Po zmianie dopasowań wybierz **Save**. **Export** wybierz dopiero po sprawdzeniu dokumentu i wyniku dopasowania; strzałka obok Export pokazuje dodatkowe skonfigurowane opcje eksportu. Twoja organizacja może mieć inne akcje eksportu.
 
-Pasek narzędzi podglądu pozwala przechodzić między stronami dokumentu, powiększać, pobierać oryginał i otwierać większy widok. Użyj go, aby zweryfikować, że numer zamówienia i wartości pozycji naprawdę występują na fakturze. Jeśli opuścisz ekran z niezapisanymi zmianami dopasowań, mogą one zostać utracone.
+Pasek narzędzi podglądu pozwala przechodzić między stronami dokumentu, powiększać, pobierać oryginał i otwierać większy widok. Użyj go, aby zweryfikować, że numer zamówienia zakupu i wartości pozycji naprawdę występują na fakturze. Jeśli opuścisz ekran z niezapisanymi zmianami dopasowań, mogą one zostać utracone.
 
-Dostępne porównania i wartości tolerancji zależą od ustawień typu dokumentu. Przeczytaj [Reguły dopasowywania zamówień](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md), [Ustawienia tolerancji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md), [Wyłączone statusy](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-disable-statuses.md) i [Status zużytej pozycji zamówienia](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) — ustawienia administracyjne. W sprawie pozycji wiele-do-jednej zobacz [Rabaty](discounts.md) i [Narzędzia dopasowywania](purchase-order-matching-tools.md).
+Dostępne porównania i wartości tolerancji zależą od ustawień typu dokumentu. Przeczytaj [Reguły PO Matching](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md), [Ustawienia tolerancji](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md), [Wyłączone statusy](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-disable-statuses.md) i [Status zużytej pozycji PO](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/consumed-po-line-status.md) — ustawienia administracyjne. W sprawie pozycji wiele-do-jednej zobacz [Rabaty](discounts.md) i [Narzędzia dopasowywania](purchase-order-matching-tools.md).

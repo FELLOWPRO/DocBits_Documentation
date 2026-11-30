@@ -1,21 +1,21 @@
 # Tabellenextraktion für Kostenelemente
 
-Kostenelemente sind Gebühren oder sonstige Beträge, die als Positionen in der Rechnungstabelle dargestellt werden. Ist diese Funktion aktiviert und enthält das Dokument extrahierte Positionen, kann DocBits diese Positionen anhand der für die Organisation konfigurierten Kostenelemente klassifizieren. Ein Prüfer kann die Klassifizierung einer Position in der Dokumenttabelle korrigieren.
+Kostenelemente sind Gebühren oder andere Beträge, die als Zeilen der Rechnungstabelle dargestellt werden. Ist diese Funktion aktiviert und enthält das Dokument extrahierte Zeilen, kann DocBits diese Zeilen anhand der für die Organisation konfigurierten Kostenelemente klassifizieren. Ein Prüfer kann die Klassifizierung einer Zeile in der Dokumenttabelle korrigieren.
 
 ## Einstellung aktivieren
 
-1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Klassifizierung und Extraktion**.
-2. Bleiben Sie auf **Allgemein** und klappen Sie **Extraktion** auf.
-3. Suchen Sie **Tabellenextraktion für Kalkulationselement** unterhalb der Felder, die für die Tabellenextraktion angefordert wurden. Ein Administrator kann diesen Schalter für die Organisation einschalten.
+1. **Settings → Document Types** öffnen und unter dem Eintrag **Document Types** die Option **Classification and Extraction** auswählen.
+2. Auf **General** bleiben und **Extraction** aufklappen.
+3. **Table extraction for costing element** unterhalb der für die Tabellenextraktion angeforderten Felder suchen. Ein Administrator kann diesen Schalter für die Organisation einschalten.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-146-costing-setting-de-20261011.png" alt="Synthetische deutschsprachige Einstellung Klassifizierung und Extraktion mit dem sichtbaren, eingeschalteten Schalter Tabellenextraktion für Kalkulationselement"><figcaption><p>Der Schalter erscheint in dieser synthetischen Aufnahme eingeschaltet. Das Bild belegt nicht den Zustand einer realen Organisation.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p>Der Schalter <strong>Table extraction for costing element</strong> befindet sich zwischen <strong>Use Structured Extraction (AI)</strong> und <strong>Auto extract tax code</strong>. In der für diese Anleitung verwendeten Organisation ist er ausgeschaltet.</p></figcaption></figure>
 
 {% hint style="info" %}
-Der Schalter allein erzeugt keine Kostenelemente oder Rechnungspositionen. Konfigurieren Sie zuerst die Kostenelemente und importieren Sie die benötigten Daten. Die verknüpfte [Anleitung zur Einrichtung von Kostenelementen](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) zeigt das M3-Beispiel. Weitere Extraktionseinstellungen finden Sie unter [Klassifizierung und Extraktion](README.md).
+Der Schalter allein erzeugt keine Kostenelemente oder Rechnungszeilen. Zuerst die Elemente konfigurieren und die benötigten Daten importieren. Die verknüpfte [Anleitung zur Einrichtung von Kostenelementen](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) erläutert das M3-Beispiel. Die übrigen Extraktionseinstellungen sind unter [Classification and Extraction](README.md) beschrieben.
 {% endhint %}
 
-## Position prüfen oder korrigieren
+## Zeile prüfen oder korrigieren
 
-Öffnen Sie ein Dokument, dessen Rechnungstabelle extrahierte Positionen enthält, und sehen Sie sich das Kostenelement-Symbol neben der betreffenden Position an. Wählen Sie das Symbol aus, um die verfügbaren Klassifizierungen zu öffnen. Wählen Sie das richtige konfigurierte Kostenelement, oder wählen Sie **Uncategorize**, wenn die Position ein gewöhnlicher Artikel ist. Prüfen Sie anschließend die resultierende Position und die Summen, bevor Sie das Dokument speichern.
+Ein Dokument öffnen, dessen Rechnungstabelle extrahierte Zeilen enthält, und das Kostenelement-Symbol neben der betreffenden Zeile prüfen. Das Symbol auswählen, um die verfügbaren Klassifizierungen zu öffnen. Das korrekte konfigurierte Kostenelement wählen oder **Uncategorize** wählen, wenn die Zeile ein gewöhnlicher Artikel ist. Anschließend die resultierende Zeile und die Summen prüfen, bevor das Dokument gespeichert wird.
 
-Wenn das Symbol oder eine Klassifizierung fehlt, prüfen Sie zuerst, ob das Dokument extrahierte Positionen hat, die Funktion aktiviert ist und ein Kostenelement für die Organisation konfiguriert wurde.
+Fehlt das Symbol oder eine Klassifizierung, zunächst prüfen, ob das Dokument extrahierte Zeilen enthält, die Funktion aktiviert ist und ein Kostenelement für die Organisation konfiguriert wurde.

@@ -6,6 +6,10 @@ Una vez conectado DocBits MCP (consulte [Configuración e instalación](setup-an
 Estos ejemplos funcionan igual en Claude Code, Gemini CLI y Codex: las instrucciones están en lenguaje natural, no son comandos.
 {% endhint %}
 
+## Vea los ejemplos en vídeo
+
+Consulte [DocBits MCP en la práctica](video-examples/README.md): trabajo diario, administración, planificación de Workflows e información de Infor con gráficos e informes matutinos.
+
 ## Priorizar la cola de trabajo
 
 > *"¿Cuántos documentos están esperando validación y de qué tipos son?"*
@@ -22,7 +26,7 @@ Utiliza `search_documents` / `query_document_dashboard` + `get_document_logs` pa
 
 Utiliza `get_document_by_name`, `get_extracted_fields`, `get_extracted_tables`. El asistente devuelve los datos de cabecera y la tabla, y puede obtener la imagen de la página con `get_page_image` si desea ver el origen.
 
-> *"Busca todos los documentos del proveedor 'ACME GmbH' del mes pasado por más de 10.000 €."*
+> *"Busca todos los documentos del proveedor 'ACME GmbH' del mes pasado por más de €10,000."*
 
 Utiliza `search_documents` / `query_document_dashboard` con filtros por campo.
 
@@ -38,7 +42,7 @@ Utiliza `get_export_preview` y, una vez que usted lo confirma, `validate_and_exp
 
 ## Corregir una extracción de tabla
 
-> *"La tabla de líneas de este albarán de entrega tiene dos filas que faltan; vuelve a extraerla con IA, oculta la columna *Charges* y conserva esto para este proveedor."*
+> *"A la tabla de líneas de este albarán de entrega le faltan dos filas; vuelve a extraerla con IA, oculta la columna *Charges* y conserva esto para este proveedor."*
 
 Utiliza `extract_table_ai` para volver a ejecutar la tabla de IA en el documento, `apply_ai_table_formatting` para ocultar la columna y `save_table_training_rules` para guardar el resultado para el proveedor; el siguiente albarán de entrega de ese proveedor se extrae de la misma manera. `get_extracted_tables` muestra la tabla final. Resulta útil en documentos en los que la extracción basada en reglas omitió filas.
 

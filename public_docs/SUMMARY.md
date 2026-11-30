@@ -917,6 +917,7 @@
 ## Geavanceerde functies en tools <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
 * [Kennisgrafiekverkenner](advanced-functions-and-tools/knowledge-graph-explorer.md)
+* [Wat is de DocBits-kennisbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
 * [AI Workforce](advanced-functions-and-tools/ai_workforce/README.md)
   * [AI Workforce met Teams en Discord verbinden](advanced-functions-and-tools/ai-workforce-chat-connections.md)
   * [Controleren wat een AI-agent heeft geleerd](advanced-functions-and-tools/ai-workforce-agent-memory.md)

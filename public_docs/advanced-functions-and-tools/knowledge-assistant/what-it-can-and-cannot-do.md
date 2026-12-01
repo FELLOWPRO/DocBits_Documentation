@@ -72,7 +72,7 @@ Kennzeichnungen in der letzten Spalte:
 | Jede Organisation hat einen eigenen Bereich. Eine zweite Organisation erhielt keinen Zugriff auf Wissensdatenbank, Dokumente, Download und Assistenten der ersten. | Im Test belegt |
 | Rollen: Wer nur lesen darf (Viewer), kann nicht hochladen, ändern, löschen oder herunterladen. Mitglieder haben standardmäßig Contributor-Rechte. | Im Test belegt |
 | Gelöschte Dokumente erscheinen nicht mehr in Antworten; der Speicher wird freigegeben. | Im Test belegt |
-| **Unterorganisationen werden nicht getrennt.** Der Wissensassistent trennt nach Organisation. Alle Nutzer einer Organisation sehen dieselben Wissensdatenbanken, auch wenn sie in DocBits unterschiedlichen Unterorganisationen zugeordnet sind. Planen Sie vertrauliche Dokumente entsprechend. Das stammt aus der Analyse des Programms, nicht aus einem Live-Test. | Bekannte Einschränkung |
+| **Unterorganisationen werden getrennt.** Eine Wissensdatenbank gehört zu den Unterorganisationen, die Zugriff darauf haben, und jedes Dokument gehört zu genau einer Unterorganisation. Wer in einer Unterorganisation arbeitet, sieht die Daten dieser Unterorganisation und organisationsweite Daten, nicht die Daten einer anderen Unterorganisation; jede Unterorganisation liest und ändert nur ihre eigenen Dokumente. Die Ansicht **CROSS** zeigt alle Unterorganisationen. Sie ist schreibgeschützt, und Chats bleiben privat; um eine Wissensdatenbank anzulegen oder Dokumente hochzuladen, wählen Sie zuerst eine Unterorganisation. Das folgt aus dem Programm und seinen automatischen Isolationsprüfungen. Wir haben es nicht Ende zu Ende auf einer Live-Umgebung getestet; prüfen Sie es deshalb in einem Pilot, bevor Sie vertrauliche Dokumente ablegen. | Bekannte Einschränkung |
 | Es gibt ein Speicherkontingent je Organisation; bei Überschreitung wird der Upload abgewiesen. | Im Test belegt |
 
 Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung beantworten wir für Ihre Umgebung verbindlich im Angebot. Diese Dokumentation macht dazu keine Aussage.
@@ -107,7 +107,7 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 
 Die Websuche ist optional und standardmäßig aus; ein Administrator schaltet sie ein (siehe [Websuche aktivieren und steuern](web-search-admin.md) und [Websuche im Assistenten nutzen](web-search-use.md)). Sie ist als Best Effort gekennzeichnet und ersetzt keine Registerabfrage. Ein eigener Suchanbieter mit eigenem Schlüssel ist geplant und noch nicht verfügbar.
 
-Folgendes gehört heute nicht zum Wissensassistenten und wird nicht angeboten: Ausführen von Code in einer Sandbox, Chat-Kanäle wie E-Mail oder Messenger, eigene Sprachmodelle, getrennte Unterorganisationen und eine Desktop-App. Einen Termin nennen wir für nichts davon.
+Folgendes gehört heute nicht zum Wissensassistenten und wird nicht angeboten: Ausführen von Code in einer Sandbox, Chat-Kanäle wie E-Mail oder Messenger, eigene Sprachmodelle und eine Desktop-App. Einen Termin nennen wir für nichts davon.
 
 ## Nicht getestet (keine Aussage möglich)
 

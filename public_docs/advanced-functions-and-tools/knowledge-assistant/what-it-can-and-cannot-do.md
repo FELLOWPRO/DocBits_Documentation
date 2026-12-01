@@ -72,7 +72,7 @@ Labels used below:
 | Each organization has its own area. A second organization got no access to the first one's knowledge base, documents, download and assistants. | Proven in test |
 | Roles: someone who may only read (Viewer) cannot upload, change, delete or download. Members have Contributor rights by default. | Proven in test |
 | Deleted documents no longer appear in answers; the storage is released. | Proven in test |
-| **Sub-organizations are not separated.** The Knowledge Assistant separates by organization. All users of an organization see the same knowledge bases, even if they are assigned to different sub-organizations in DocBits. Plan confidential documents accordingly. This comes from analysis of the program, not from a live test. | Known limitation |
+| **Sub-organizations are separated.** A knowledge base belongs to the sub-organizations that have access to it, and every document belongs to exactly one sub-organization. A user who works in a sub-organization sees the data of that sub-organization and organization-wide data, not the data of another sub-organization; each sub-organization reads and changes only its own documents. The view **CROSS** shows all sub-organizations. It is read-only and chats stay private; to create a knowledge base or upload documents you choose a sub-organization first. This follows from the program and its automated isolation checks. We have not tested it end to end on a live environment, so check it in a pilot before you store confidential documents. | Known limitation |
 | There is a storage quota per organization; when it is exceeded the upload is rejected. | Proven in test |
 
 Questions about processing location, the language model used and data processing agreements are answered for your environment, bindingly, in your quotation. This documentation makes no statement about them.
@@ -107,7 +107,7 @@ Questions about processing location, the language model used and data processing
 
 Web search is optional and off by default; an administrator switches it on (see [Switch on and control web search](web-search-admin.md) and [Use web search in the assistant](web-search-use.md)). It is marked best effort and does not replace a register lookup. An own search provider with your own key is planned and not yet available.
 
-These are not part of the Knowledge Assistant today and are not offered: running code in a sandbox, chat channels such as e-mail or messengers, your own language models, separate sub-organizations and a desktop app. We state no date for any of them.
+These are not part of the Knowledge Assistant today and are not offered: running code in a sandbox, chat channels such as e-mail or messengers, your own language models and a desktop app. We state no date for any of them.
 
 ## Not tested (no statement possible)
 

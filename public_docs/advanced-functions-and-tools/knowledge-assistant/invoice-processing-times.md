@@ -50,6 +50,8 @@ Die Werte stammen aus der erfundenen Demo-Rechnung DEMO-UC1-R09. Der Wortlaut ei
 > * Freigabe: 9 Tage.
 > * Zahlung: 1 Tag.
 
+<figure><img src="../../.gitbook/assets/ka-invoice-timeline-en.png" alt="Chat-Antwort zu einer Rechnung: eine Tabelle mit den Tagen je Schritt vom Rechnungsdatum bis zur Zahlung, die Rechnung 6 Tage zu spät bezahlt, und der Hinweis, dass die längsten Schritte Hinweise und kein Beweis der Ursache sind"><figcaption><p>Die Tage je Schritt in einer echten Antwort auf die Frage „Wo sind die Tage geblieben? Warum wurde diese Rechnung zu spät bezahlt?“ Das Bildschirmfoto zeigt die englische Oberfläche.</p></figcaption></figure>
+
 So lesen Sie die Antwort: Am längsten dauerten die ersten 10 Tage und die 9 Tage der Freigabe. Diese beiden Schritte erklären den größten Teil der Verspätung. Öffnen Sie die Rechnung in DocBits, um den Verlauf hinter jedem Schritt zu sehen.
 
 ## Vertragsangaben

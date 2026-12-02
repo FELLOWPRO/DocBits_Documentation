@@ -1,6 +1,6 @@
 # Have invoice processing times explained in the chat
 
-If an invoice was paid late, the Knowledge Assistant can tell you **where the time went**. You ask about a single invoice, and the assistant explains the processing time step by step, with days for each step. It builds the answer from the document history, the invoice data and the time of import.
+If an invoice was paid late, Company Brain can tell you **where the time went**. You ask about a single invoice, and the assistant explains the processing time step by step, with days for each step. It builds the answer from the document history, the invoice data and the time of import.
 
 {% hint style="info" %}
 This function is optional and **off by default**. An administrator switches it on per organization (see [Set up invoice processing times](invoice-processing-times-setup.md)). If the assistant does not give you a timeline, ask your administrator whether **Invoice processing times** is switched on.
@@ -26,7 +26,7 @@ If a contract contains a payment term (for example in a framework agreement), th
 
 ## How to ask
 
-1. Open **Knowledge Assistant** → **Chat**.
+1. Open **Company Brain** → **Chat**.
 2. Choose the agent **Smart Reasoning** below the input field. See [Choose the right agent](choose-the-right-agent.md).
 3. Ask about one invoice and give the **invoice number** or the **document ID**.
 

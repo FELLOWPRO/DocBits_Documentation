@@ -1,6 +1,6 @@
-# Knowledge Assistant
+# DocBits Company Brain
 
-The Knowledge Assistant answers questions from **your own documents**, inside the DocBits client. Every answer names the document it comes from, and one click opens that document next to the answer at the place where the information was found. You do not have to trust the answer: you open the source and check it.
+DocBits Company Brain answers questions from **your own documents**, inside the DocBits client. Every answer names the document it comes from, and one click opens that document next to the answer at the place where the information was found. You do not have to trust the answer: you open the source and check it.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -31,14 +31,14 @@ All examples in this section use **invented demo data**: fictitious companies, d
 
 ## How it works in four steps
 
-1. **An administrator switches the Knowledge Assistant on** for your organization and, if wanted, an industry template. See [Tasks and where to find them](tasks-and-where-to-find-them.md#switch-on-the-knowledge-assistant-administrator).
+1. **An administrator switches Company Brain on** for your organization and, if wanted, an industry template. See [Tasks and where to find them](tasks-and-where-to-find-them.md#switch-on-company-brain-administrator).
 2. **You upload documents** into a knowledge base (PDF, scanned PDF, Word, Excel, Markdown, text, photos).
 3. **You ask a question in Chat** and choose an agent. See [Choose the right agent](choose-the-right-agent.md).
 4. **You open the source** below the answer and confirm the value in the document.
 
 ## What it is not
 
-The Knowledge Assistant is a **research aid with sources**. It does not replace checking the original, and it does not decide for you.
+Company Brain is a **research aid with sources**. It does not replace checking the original, and it does not decide for you.
 
 * It gives **no legal advice** and makes no approval, payment or compliance decision.
 * It is **not an archive**. Your archive or document management system stays the place for originals.
@@ -53,12 +53,15 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | --- | --- |
 | [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task: set up, upload, ask, check sources, manage knowledge bases |
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
+| [Review connection types](review-connection-types.md) | Approve, change or reject the connection types the assistant proposes for the knowledge graph, and undo each decision |
+| [Choose where a connection comes from](set-connection-source.md) | Allow a connection type or a kind of entry only from certain sources, for example orders only from the table |
 | [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
 | [Set up unit of measure reconcile](uom-reconcile-setup.md) | Administrators: switch on the function per organization, check master data and tolerances |
 | [Troubleshooting](troubleshooting.md) | Look up a symptom and the action that helps |
 | [What it can and cannot do](what-it-can-and-cannot-do.md) | Understand the limits and what has been tested |
+| [Models, limits and glossary](models-limits-glossary.md) | See which kinds of models are used, where the knowledge graph is kept, its limits and the terms used |
 | [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information, read the sources and know the limits |
 | [Switch on and control web search](web-search-admin.md) | Administrators: switch on the optional web search, set confirmation, and understand data protection and limits |
 | [Industry templates](industry-templates/README.md) | See what the template for your industry provides, with example questions |

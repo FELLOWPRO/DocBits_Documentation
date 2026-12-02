@@ -1,10 +1,10 @@
 # Tasks and where to find them
 
-Everything starts in the DocBits client under **Knowledge Assistant**. The menu on the left shows **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** and **Settings**. You ask questions in **Chat**, manage documents in the **Knowledge Base**, and an administrator switches on industry templates under **Settings**. **Toolbox** and **Shared Space** are not covered in this documentation.
+Everything starts in the DocBits client under **Company Brain**. The menu on the left shows **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** and **Settings**. You ask questions in **Chat**, manage documents in the **Knowledge Base**, and an administrator switches on industry templates under **Settings**. **Toolbox** and **Shared Space** are not covered in this documentation.
 
 The screens follow the language of your DocBits user. We checked English and German; the names below are the English ones, exactly as they appear on screen. The names of the knowledge bases and assistants that come with an industry template are currently in German, also in the English interface.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Knowledge Assistant menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Quick Answer"><figcaption><p>The Knowledge Assistant menu and an empty chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Company Brain menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Quick Answer"><figcaption><p>The Company Brain menu and an empty chat.</p></figcaption></figure>
 
 Status column: **Available** works in our tests. **Limited** works with the stated limitation. **Not available** is deliberately switched off or not offered.
 
@@ -12,15 +12,15 @@ Status column: **Available** works in our tests. **Limited** works with the stat
 
 | Task | Click path | What happens | Status |
 | --- | --- | --- | --- |
-| Switch on the Knowledge Assistant | Settings → Module → Document Integration → card **Knowledge Assistant** (administrator) | The **Knowledge Assistant** entry appears in the left menu. | Available |
-| Switch on web search (optional) | Settings → Module → Document Integration → card **Knowledge Assistant** → **Functions** → **Web search** (administrator) | The assistant may search the public internet; every search text needs your confirmation by default. See [Switch on and control web search](web-search-admin.md). | Limited: best effort |
-| Use web search in a question | Knowledge Assistant → Chat → agent **Smart Reasoning** → ask a question that needs public information | The assistant proposes a search text; you confirm it with **Send**, unless your administrator switched confirmation off. See [Use web search in the assistant](web-search-use.md). | Limited: best effort |
-| Switch on an industry template | Knowledge Assistant → Settings → **Industry templates** (administrator) | Three knowledge bases and three assistants are created. | Available |
-| Switch on unit of measure reconcile (optional) | Settings → Module → Document Integration → card **Knowledge Assistant** → **Functions** → **Unit of measure reconcile** (administrator) | The assistant can explain unit, pack size, quantity and price differences of a single invoice against order, goods receipt and bill of lading. See [Set up unit of measure reconcile](uom-reconcile-setup.md). | Limited: one invoice per question, read only |
-| Switch on invoice processing times (optional) | Settings → Module → Document Integration → card **Knowledge Assistant** → **Functions** → **Invoice processing times** (administrator) | The assistant can explain the processing time of a single invoice step by step. See [Set up invoice processing times](invoice-processing-times-setup.md). | Limited: one invoice per question |
-| Ask why an invoice was paid late | Knowledge Assistant → Chat → agent **Smart Reasoning** → ask with the invoice number or document ID | You get the days per step. See [Have invoice processing times explained in the chat](invoice-processing-times.md). | Limited: no amounts, no evaluation across many invoices |
-| Ask why quantities or units of an invoice do not agree | Knowledge Assistant → Chat → agent **Smart Reasoning** → ask with the invoice number, file name or document ID | You get the documents per line, the conversion factor with its source and the tolerance. See [Have unit of measure differences explained in the chat](uom-reconcile.md). | Limited: one invoice per question, no changes to factors |
-| Ask a question | Knowledge Assistant → Chat → choose an agent below the input field → type the question | You get an answer with a source reference. | Available |
+| Switch on Company Brain | Settings → Module → Document Integration → card **Company Brain** (administrator) | The **Company Brain** entry appears in the left menu. | Available |
+| Switch on web search (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Web search** (administrator) | The assistant may search the public internet; every search text needs your confirmation by default. See [Switch on and control web search](web-search-admin.md). | Limited: best effort |
+| Use web search in a question | Company Brain → Chat → agent **Smart Reasoning** → ask a question that needs public information | The assistant proposes a search text; you confirm it with **Send**, unless your administrator switched confirmation off. See [Use web search in the assistant](web-search-use.md). | Limited: best effort |
+| Switch on an industry template | Company Brain → Settings → **Industry templates** (administrator) | Three knowledge bases and three assistants are created. | Available |
+| Switch on unit of measure reconcile (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Unit of measure reconcile** (administrator) | The assistant can explain unit, pack size, quantity and price differences of a single invoice against order, goods receipt and bill of lading. See [Set up unit of measure reconcile](uom-reconcile-setup.md). | Limited: one invoice per question, read only |
+| Switch on invoice processing times (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Invoice processing times** (administrator) | The assistant can explain the processing time of a single invoice step by step. See [Set up invoice processing times](invoice-processing-times-setup.md). | Limited: one invoice per question |
+| Ask why an invoice was paid late | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number or document ID | You get the days per step. See [Have invoice processing times explained in the chat](invoice-processing-times.md). | Limited: no amounts, no evaluation across many invoices |
+| Ask why quantities or units of an invoice do not agree | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number, file name or document ID | You get the documents per line, the conversion factor with its source and the tolerance. See [Have unit of measure differences explained in the chat](uom-reconcile.md). | Limited: one invoice per question, no changes to factors |
+| Ask a question | Company Brain → Chat → choose an agent below the input field → type the question | You get an answer with a source reference. | Available |
 | Open a source | Chat → click the source reference below the answer | The document opens on the right, with the page where the answer was found. | Available; limited for Excel and images |
 | Start a new conversation | **New chat** (the **+** button next to the chat list) | An empty conversation without the earlier history. | Available |
 | Create a knowledge base | Knowledge Base → **Create Knowledge Base** | You choose type and indexing and enter a name. | Available |
@@ -37,27 +37,27 @@ Status column: **Available** works in our tests. **Limited** works with the stat
 | Maintain metadata | Open a document → **Custom metadata** → pencil | Up to 20 custom fields per document. | Available |
 | Trace changes | Knowledge base → gear symbol → **Management & Audit** → **Activity** | A list of creation, upload and changes with time and person. | Available |
 | View images from documents | Knowledge base → **Gallery** tab | Shows images embedded in documents. | Limited |
-| Weekly overview | Knowledge Assistant → **Automations** | An assistant compiles an overview of expiring documents. | Limited |
+| Weekly overview | Company Brain → **Automations** | An assistant compiles an overview of expiring documents. | Limited |
 | Copy a knowledge base | **Copy** function of the knowledge base | The copy is created in the background, including folders. | Limited: the path on screen was not checked separately |
 | Move documents between knowledge bases | – | Not offered in the multi-selection. | Not available |
 | Fetch a document by web address | – | Import by web address is switched off. | Not available |
 
-## Switch on the Knowledge Assistant (administrator)
+## Switch on Company Brain (administrator)
 
 1. Open **Settings** → **Module** → **Document Integration**.
-2. Find the card **Knowledge Assistant** and switch it on. The card reads: "Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations." and "After you switch this on, Knowledge Assistant appears in the left menu."
+2. Find the card **Company Brain** and switch it on. The card reads: "Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations." and "After you switch this on, Company Brain appears in the left menu."
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: the Knowledge Assistant card with its description and a switch that is on"><figcaption><p>The Knowledge Assistant card under Document Integration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: the Company Brain card with its description and a switch that is on"><figcaption><p>The Company Brain card under Document Integration.</p></figcaption></figure>
 
 {% hint style="info" %}
-If the **Knowledge Assistant** entry is missing in the left menu, the module is not switched on for your organization. Ask your administrator.
+If the **Company Brain** entry is missing in the left menu, the module is not switched on for your organization. Ask your administrator.
 {% endhint %}
 
 ## Switch on an industry template (administrator)
 
-Open **Knowledge Assistant** → **Settings** → **Industry templates**. Templates exist for Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering and Transport. See [Industry templates](industry-templates/README.md) for what each one provides.
+Open **Company Brain** → **Settings** → **Industry templates**. Templates exist for Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering and Transport. See [Industry templates](industry-templates/README.md) for what each one provides.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Knowledge Assistant Settings, Industry templates tab: eight cards, each marked On, with 3 agents and 3 knowledge bases and a Switch off button"><figcaption><p>The Industry templates tab with all eight templates switched on.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, Industry templates tab: eight cards, each marked On, with 3 agents and 3 knowledge bases and a Switch off button"><figcaption><p>The Industry templates tab with all eight templates switched on.</p></figcaption></figure>
 
 1. Open the card of your industry and switch it on. The card then shows "On" and "3 agents · 3 knowledge bases".
 2. Upload documents to the knowledge bases.

@@ -1,4 +1,4 @@
-# Knowledge Assistant for Mechanical and Plant Engineering
+# Company Brain for Mechanical and Plant Engineering
 
 Your service team gives every answer on maintenance, spare parts and suppliers from the valid document, with the source in view, so no technician sets off with the wrong part or an outdated plan.
 
@@ -10,7 +10,7 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Knowledge Assistant** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 

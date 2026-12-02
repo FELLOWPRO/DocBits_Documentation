@@ -1,6 +1,6 @@
 # Have unit of measure differences explained in the chat
 
-If the quantity, the unit or the price on an invoice does not agree with the purchase order, the goods receipt or the bill of lading, the Knowledge Assistant can tell you **why**. You ask about a single invoice. The assistant compares invoice, purchase order, goods receipt and bill of lading line by line, converts everything to one base unit and names the conversion factor and where it comes from. Without this function you would have to check two or three places yourself.
+If the quantity, the unit or the price on an invoice does not agree with the purchase order, the goods receipt or the bill of lading, Company Brain can tell you **why**. You ask about a single invoice. The assistant compares invoice, purchase order, goods receipt and bill of lading line by line, converts everything to one base unit and names the conversion factor and where it comes from. Without this function you would have to check two or three places yourself.
 
 {% hint style="info" %}
 This function is optional and **off by default**. An administrator switches it on per organization (see [Set up unit of measure reconcile](uom-reconcile-setup.md)). If the assistant does not compare the documents, ask your administrator whether **Unit of measure reconcile** is switched on.
@@ -39,7 +39,7 @@ Where DocBits has them, the answer also contains:
 
 ## How to ask
 
-1. Open **Knowledge Assistant** → **Chat**.
+1. Open **Company Brain** → **Chat**.
 2. Choose the agent **Smart Reasoning** below the input field. See [Choose the right agent](choose-the-right-agent.md).
 3. Ask about one invoice and give the **invoice number**, the **file name** or the **document ID**.
 

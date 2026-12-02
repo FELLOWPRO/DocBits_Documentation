@@ -1,6 +1,6 @@
 # What it can and cannot do
 
-The Knowledge Assistant is a **research aid with sources**. It finds what is in your documents and shows where. It replaces neither checking at the source nor a professional, legal or quality-assurance decision. For chemistry, life sciences and dangerous goods in particular: **open the source and read the passage yourself before every decision.**
+Company Brain is a **research aid with sources**. It finds what is in your documents and shows where. It replaces neither checking at the source nor a professional, legal or quality-assurance decision. For chemistry, life sciences and dangerous goods in particular: **open the source and read the passage yourself before every decision.**
 
 Our tests used invented, short and clean demo documents (30 per industry, eight industries). Most of them ran on a separate test installation in November 2026. On the current development environment we additionally checked the screens, one example question with its source preview, the industry templates and the document list. Deleting documents, roles, the separation of organizations and the processing of uploads were not re-tested there. How well the assistant works with your documents only a pilot with your own documents can show.
 
@@ -20,9 +20,9 @@ Labels used below:
 | For contradictions between two versions the assistant names the newer one and points to the older one; for two different values it names both with their sources. | Proven in test |
 | Validity questions: if an expired document itself carries the note "valid", the answer sometimes hedges. With the addition "Answer with yes or no and state the valid-until date." it was clear in the cases we checked. | Proven in test |
 | Calculation questions across several documents (difference of two values) were answered correctly in the test. A difference question about a section number, which is not a quantity, was not. | Proven in test |
-| Totals, lists and filters across many documents ("all open invoices over 10,000 EUR") come from the DocBits dashboard and the extracted fields, not from the Knowledge Assistant. | Known limitation |
-| The Knowledge Assistant makes no decisions and gives no legal advice. Approving, paying and assessing stay with your specialists. It is not an archive; originals stay in your archive or document management system. | Known limitation |
-| The Knowledge Assistant is not a validated system. For GxP uses, for example in life sciences, use it only as a lookup aid, not as a validated basis for decisions. | Known limitation |
+| Totals, lists and filters across many documents ("all open invoices over 10,000 EUR") come from the DocBits dashboard and the extracted fields, not from Company Brain. | Known limitation |
+| Company Brain makes no decisions and gives no legal advice. Approving, paying and assessing stay with your specialists. It is not an archive; originals stay in your archive or document management system. | Known limitation |
+| Company Brain is not a validated system. For GxP uses, for example in life sciences, use it only as a lookup aid, not as a validated basis for decisions. | Known limitation |
 
 ## Documents and formats
 
@@ -72,7 +72,7 @@ Labels used below:
 | Each organization has its own area. A second organization got no access to the first one's knowledge base, documents, download and assistants. | Proven in test |
 | Roles: someone who may only read (Viewer) cannot upload, change, delete or download. Members have Contributor rights by default. | Proven in test |
 | Deleted documents no longer appear in answers; the storage is released. | Proven in test |
-| **Sub-organizations are not separated.** The Knowledge Assistant separates by organization. All users of an organization see the same knowledge bases, even if they are assigned to different sub-organizations in DocBits. Plan confidential documents accordingly. This comes from analysis of the program, not from a live test. | Known limitation |
+| **Sub-organizations are separated.** A knowledge base belongs to the sub-organizations that have access to it, and every document belongs to exactly one sub-organization. A user who works in a sub-organization sees the data of that sub-organization and organization-wide data, not the data of another sub-organization; each sub-organization reads and changes only its own documents. The view **CROSS** shows all sub-organizations. It is read-only and chats stay private; to create a knowledge base or upload documents you choose a sub-organization first. This follows from the program and its automated isolation checks. We have not tested it end to end on a live environment, so check it in a pilot before you store confidential documents. | Known limitation |
 | There is a storage quota per organization; when it is exceeded the upload is rejected. | Proven in test |
 
 Questions about processing location, the language model used and data processing agreements are answered for your environment, bindingly, in your quotation. This documentation makes no statement about them.
@@ -94,7 +94,7 @@ Questions about processing location, the language model used and data processing
 | The copy of a knowledge base has the same name as the original. | Known limitation |
 | DocBits documents (invoices, delivery notes, contracts) as a knowledge source without uploading again (**From DocBits**): the transfer was verified through the interface for developers and the selection panel exists. We did not add documents through the panel. Everyone who can open the knowledge base can read the added content. | Known limitation |
 | The weekly overview (Automations) is off by default, delivers its result into the assistant's history and sends no e-mail. In the tests it ran on manual start in all eight industries. | Proven in test |
-| Tools that require signing in to an external service cannot currently be signed in to in the Knowledge Assistant. | Known limitation |
+| Tools that require signing in to an external service cannot currently be signed in to in Company Brain. | Known limitation |
 | Wiki and knowledge graph were tested on a separate demo knowledge base, not on the industry templates. | Known limitation |
 
 ## Response times
@@ -107,7 +107,7 @@ Questions about processing location, the language model used and data processing
 
 Web search is optional and off by default; an administrator switches it on (see [Switch on and control web search](web-search-admin.md) and [Use web search in the assistant](web-search-use.md)). It is marked best effort and does not replace a register lookup. An own search provider with your own key is planned and not yet available.
 
-These are not part of the Knowledge Assistant today and are not offered: running code in a sandbox, chat channels such as e-mail or messengers, your own language models, separate sub-organizations and a desktop app. We state no date for any of them.
+These are not part of Company Brain today and are not offered: running code in a sandbox, chat channels such as e-mail or messengers, your own language models and a desktop app. We state no date for any of them.
 
 ## Not tested (no statement possible)
 

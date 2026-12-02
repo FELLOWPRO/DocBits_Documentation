@@ -1,6 +1,6 @@
 # Set up unit of measure reconcile
 
-With **Unit of measure reconcile** the Knowledge Assistant can explain, for a single invoice, why quantity, unit or price do not agree with the purchase order, the goods receipt or the bill of lading. It compares the four documents line by line, converts them to a base unit and names the conversion factor with its source. This page is for **administrators**. Your users find the question examples under [Have unit of measure differences explained in the chat](uom-reconcile.md).
+With **Unit of measure reconcile** Company Brain can explain, for a single invoice, why quantity, unit or price do not agree with the purchase order, the goods receipt or the bill of lading. It compares the four documents line by line, converts them to a base unit and names the conversion factor with its source. This page is for **administrators**. Your users find the question examples under [Have unit of measure differences explained in the chat](uom-reconcile.md).
 
 The function is a switch **per organization** and **off by default**. It only reads; it changes no documents, units or factors.
 
@@ -11,7 +11,7 @@ How the function behaves with your documents and in your environment is not cove
 ## Switch it on
 
 1. Open **Settings** → **Module** → **Document Integration**.
-2. Open the card **Knowledge Assistant** and go to **Functions**.
+2. Open the card **Company Brain** and go to **Functions**.
 3. Switch on **Unit of measure reconcile**.
 
 The setting applies to the whole organization. In the German interface the switch is called **Mengeneinheiten-Abgleich**.

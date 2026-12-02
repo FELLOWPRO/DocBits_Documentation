@@ -1,4 +1,4 @@
-# Knowledge Assistant for Life Sciences
+# Company Brain for Life Sciences
 
 Find expired supplier documents, superseded versions and contradictory figures yourself, before an auditor does. Every answer shows the document, its version and status, and the passage.
 
@@ -10,7 +10,7 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Knowledge Assistant** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
@@ -45,6 +45,6 @@ You can ask in German, English or French. In our tests the answer followed the l
 
 ## Not tested with the demo set
 
-The Knowledge Assistant is a lookup aid. It is **not a validated GxP system** and replaces neither your quality management system nor your deadline register. Every answer is a pointer that you check against the original. Patient data and raw study data do not belong in the knowledge bases. The demo set contains no CAPA or deviation reports, batch records or training records, so we make no statement about them.
+Company Brain is a lookup aid. It is **not a validated GxP system** and replaces neither your quality management system nor your deadline register. Every answer is a pointer that you check against the original. Patient data and raw study data do not belong in the knowledge bases. The demo set contains no CAPA or deviation reports, batch records or training records, so we make no statement about them.
 
 How well the assistant works with your documents, such as long contracts, handwriting, stamps or poor copies, only a pilot with your own documents can show. See [What it can and cannot do](../what-it-can-and-cannot-do.md).

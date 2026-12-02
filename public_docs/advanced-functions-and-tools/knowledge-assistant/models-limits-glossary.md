@@ -1,10 +1,10 @@
 # Modele, ograniczenia i słownik pojęć
 
-Ta strona wyjaśnia, czego Knowledge Assistant używa do czytania, wyszukiwania i odpowiadania, czego graf wiedzy nie potrafi oraz jakie pojęcia występują w tej sekcji.
+Ta strona wyjaśnia, czego Company Brain używa do czytania, wyszukiwania i odpowiadania, czego graf wiedzy nie potrafi oraz jakie pojęcia występują w tej sekcji.
 
 ## Czego używa
 
-Knowledge Assistant współpracuje z modelami o różnych zadaniach. Udostępnia je platforma.
+Company Brain współpracuje z modelami o różnych zadaniach. Udostępnia je platforma.
 
 | Zadanie | Co robi |
 | --- | --- |

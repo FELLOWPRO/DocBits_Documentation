@@ -1,6 +1,6 @@
 # Sprawdzanie typów połączeń
 
-Gdy Knowledge Assistant czyta Twoje dokumenty, może zbudować **graf wiedzy**: elementy, które znajduje (firmy, faktury, zamówienia, umowy), oraz **połączenia** między nimi, na przykład „dostawca wystawia fakturę”. Rodzaj połączenia, tutaj „wystawia”, nazywa się **typem połączenia**.
+Gdy Company Brain czyta Twoje dokumenty, może zbudować **graf wiedzy**: elementy, które znajduje (firmy, faktury, zamówienia, umowy), oraz **połączenia** między nimi, na przykład „dostawca wystawia fakturę”. Rodzaj połączenia, tutaj „wystawia”, nazywa się **typem połączenia**.
 
 Gdy włączona jest opcja **Find new connection types automatically**, asystent proponuje także typy połączeń, których nikt wcześniej nie wymienił. Propozycja niczego nie zmienia, dopóki nie podejmiesz decyzji: jej połączenia pozostają **ukryte** i nie są używane w wyszukiwaniu ani na czacie. Każdy typ zatwierdzasz, zmieniasz lub odrzucasz, a swoje decyzje możesz cofnąć.
 

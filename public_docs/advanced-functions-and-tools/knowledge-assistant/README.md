@@ -1,6 +1,6 @@
-# Knowledge Assistant
+# DocBits Company Brain
 
-Knowledge Assistant odpowiada na pytania na podstawie **Twoich własnych dokumentów**, bezpośrednio w kliencie DocBits. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi w miejscu, w którym znaleziono informację. Nie musisz ufać odpowiedzi bez sprawdzenia: otwórz źródło i zweryfikuj ją.
+Company Brain odpowiada na pytania na podstawie **Twoich własnych dokumentów**, bezpośrednio w kliencie DocBits. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi w miejscu, w którym znaleziono informację. Nie musisz ufać odpowiedzi bez sprawdzenia: otwórz źródło i zweryfikuj ją.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -31,14 +31,14 @@ Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne
 
 ## Jak to działa w czterech krokach
 
-1. **Administrator włącza Knowledge Assistant** dla Twojej organizacji oraz, jeśli jest to potrzebne, szablon branżowy. Zobacz [Zadania i gdzie je znaleźć](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-the-knowledge-assistant-administrator).
+1. **Administrator włącza Company Brain** dla Twojej organizacji oraz, jeśli jest to potrzebne, szablon branżowy. Zobacz [Zadania i gdzie je znaleźć](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-company-brain-administrator).
 2. **Przesyłasz dokumenty** do bazy wiedzy (PDF, zeskanowane PDF, Word, Excel, Markdown, tekst, zdjęcia).
 3. **Zadajesz pytanie na czacie** i wybierasz agenta. Zobacz [Wybór odpowiedniego agenta](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent).
 4. **Otwierasz źródło** pod odpowiedzią i potwierdzasz wartość w dokumencie.
 
 ## Czym nie jest
 
-Knowledge Assistant to **narzędzie badawcze ze źródłami**. Nie zastępuje sprawdzenia oryginału i nie podejmuje decyzji za Ciebie.
+Company Brain to **narzędzie badawcze ze źródłami**. Nie zastępuje sprawdzenia oryginału i nie podejmuje decyzji za Ciebie.
 
 * Nie udziela **porad prawnych** i nie podejmuje decyzji dotyczących zatwierdzeń, płatności ani zgodności.
 * Nie jest **archiwum**. Twoje archiwum lub system zarządzania dokumentami pozostaje miejscem przechowywania oryginałów.

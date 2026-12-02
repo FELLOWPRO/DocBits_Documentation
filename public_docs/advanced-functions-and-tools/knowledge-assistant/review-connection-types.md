@@ -1,6 +1,6 @@
 # Vérifier les types de connexion
 
-Lorsque le Knowledge Assistant lit vos documents, il peut construire un **graphe de connaissances** : les éléments qu'il trouve (entreprises, factures, commandes, contrats) et les **connexions** entre eux, par exemple « le fournisseur émet la facture ». La nature d'une connexion, ici « émet », s'appelle un **type de connexion**.
+Lorsque Company Brain lit vos documents, il peut construire un **graphe de connaissances** : les éléments qu'il trouve (entreprises, factures, commandes, contrats) et les **connexions** entre eux, par exemple « le fournisseur émet la facture ». La nature d'une connexion, ici « émet », s'appelle un **type de connexion**.
 
 Lorsque **Find new connection types automatically** est activé, l'assistant propose aussi des types de connexion que personne n'avait indiqués au préalable. Une proposition ne change rien tant que vous n'avez pas décidé : ses connexions restent **masquées** et ne sont pas utilisées dans la recherche ni dans le chat. Vous approuvez, modifiez ou rejetez chaque type, et vous pouvez revenir sur vos décisions.
 

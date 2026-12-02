@@ -1,6 +1,6 @@
-# Knowledge Assistant
+# DocBits Company Brain
 
-Le Knowledge Assistant répond aux questions à partir de **vos propres documents**, directement dans le client DocBits. Chaque réponse indique le document dont elle est issue. Un clic ouvre ce document à côté de la réponse, à l'endroit où l'information a été trouvée. Vous n'avez pas à faire confiance aveuglément à la réponse : ouvrez la source et vérifiez-la.
+Company Brain répond aux questions à partir de **vos propres documents**, directement dans le client DocBits. Chaque réponse indique le document dont elle est issue. Un clic ouvre ce document à côté de la réponse, à l'endroit où l'information a été trouvée. Vous n'avez pas à faire confiance aveuglément à la réponse : ouvrez la source et vérifiez-la.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -31,14 +31,14 @@ Tous les exemples de cette section utilisent des **données de démonstration in
 
 ## Fonctionnement en quatre étapes
 
-1. **Un administrateur active le Knowledge Assistant** pour votre organisation et, si souhaité, un modèle sectoriel. Voir [Tâches et où les trouver](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-the-knowledge-assistant-administrator).
+1. **Un administrateur active Company Brain** pour votre organisation et, si souhaité, un modèle sectoriel. Voir [Tâches et où les trouver](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-company-brain-administrator).
 2. **Vous téléchargez des documents** dans une base de connaissances (PDF, PDF numérisés, Word, Excel, Markdown, texte, photos).
 3. **Vous posez une question dans le chat** et choisissez un agent. Voir [Choisir le bon agent](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent).
 4. **Vous ouvrez la source** sous la réponse et confirmez la valeur dans le document.
 
 ## Ce qu'il n'est pas
 
-Le Knowledge Assistant est une **aide à la recherche avec sources**. Il ne remplace pas la vérification de l'original et ne décide pas à votre place.
+Company Brain est une **aide à la recherche avec sources**. Il ne remplace pas la vérification de l'original et ne décide pas à votre place.
 
 * Il ne fournit **aucun conseil juridique** et ne prend aucune décision d'approbation, de paiement ou de conformité.
 * Ce n'est **pas une archive**. Votre archive ou votre système de gestion documentaire reste l'emplacement des originaux.

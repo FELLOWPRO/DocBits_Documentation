@@ -918,6 +918,9 @@
 
 * [Kennisgrafiekverkenner](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Wat is de DocBits-kennisbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
+* [Verbindingstypen beoordelen](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
+* [Kiezen waar een verbinding vandaan komt](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
+* [Modellen, grenzen en verklarende woordenlijst](advanced-functions-and-tools/knowledge-assistant/models-limits-glossary.md)
 * [AI Workforce](advanced-functions-and-tools/ai_workforce/README.md)
   * [AI Workforce met Teams en Discord verbinden](advanced-functions-and-tools/ai-workforce-chat-connections.md)
   * [Controleren wat een AI-agent heeft geleerd](advanced-functions-and-tools/ai-workforce-agent-memory.md)

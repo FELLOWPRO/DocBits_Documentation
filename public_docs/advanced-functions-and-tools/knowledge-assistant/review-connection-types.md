@@ -1,6 +1,6 @@
 # Review connection types
 
-When the Knowledge Assistant reads your documents, it can build a **knowledge graph**: the things it finds (companies, invoices, orders, contracts) and the **connections** between them, for example "supplier issues invoice". The kind of a connection, here "issues", is called a **connection type**.
+When Company Brain reads your documents, it can build a **knowledge graph**: the things it finds (companies, invoices, orders, contracts) and the **connections** between them, for example "supplier issues invoice". The kind of a connection, here "issues", is called a **connection type**.
 
 With **Find new connection types automatically** switched on, the assistant also proposes connection types that nobody listed beforehand. A proposal changes nothing until you decide: its connections stay **hidden** and are not used in search and chat. You approve, change or reject each type, and you can take your decisions back.
 

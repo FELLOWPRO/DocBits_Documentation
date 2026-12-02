@@ -1,6 +1,6 @@
 # Industry templates
 
-An industry template gives you a starting point: three knowledge bases and three assistants that fit typical tasks in your industry. An administrator switches it on with one click under **Knowledge Assistant** → **Settings** → **Industry templates**. You then upload your documents and start asking. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator).
+An industry template gives you a starting point: three knowledge bases and three assistants that fit typical tasks in your industry. An administrator switches it on with one click under **Company Brain** → **Settings** → **Industry templates**. You then upload your documents and start asking. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator).
 
 <!-- VIDEO: rag/industry-templates/v1/en.mp4 noch nicht veröffentlicht -->
 
@@ -8,7 +8,7 @@ An industry template gives you a starting point: three knowledge bases and three
 All examples on the industry pages use **invented demo data**: 30 short, clean fictitious documents per industry. Companies, document numbers, amounts and values are made up. Each page also says what we did not test.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/ka-industry-templates-en.png" alt="Industry templates tab with eight template cards, each switched on, showing three agents and three knowledge bases"><figcaption><p>The eight industry templates under Knowledge Assistant, Settings.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ka-industry-templates-en.png" alt="Industry templates tab with eight template cards, each switched on, showing three agents and three knowledge bases"><figcaption><p>The eight industry templates under Company Brain, Settings.</p></figcaption></figure>
 
 | Industry | Typical documents |
 | --- | --- |

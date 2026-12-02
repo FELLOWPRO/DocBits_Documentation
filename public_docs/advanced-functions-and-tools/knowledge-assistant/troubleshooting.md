@@ -53,4 +53,4 @@ These did not occur in our tests:
 * **A document stays on "In queue" for a long time.** With large imports, documents wait in turn. Wait a few minutes; if **May be stuck** appears, proceed as above.
 * **Numbers from PDF tables look wrong.** Check the value in the preview (see [What it can and cannot do](what-it-can-and-cannot-do.md#pdf-tables)).
 * **The answer is in the wrong language.** In all tests the answer followed the language of the question, even for documents in another language. This is not guaranteed. If needed, state in the question which language you want the answer in.
-* **The Knowledge Assistant menu entry is missing.** The module must be switched on for your organization. Contact your administrator.
+* **The Company Brain menu entry is missing.** The module must be switched on for your organization. Contact your administrator.

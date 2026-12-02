@@ -1,6 +1,6 @@
 # Use web search in the assistant
 
-With web search the Knowledge Assistant can look up **public information on the internet** in addition to your own documents, for example the current address of a company or the current base interest rate. An administrator switches it on per organization. It is **off by default**. This page is for **users**; administrators find the settings under [Switch on and control web search](web-search-admin.md).
+With web search Company Brain can look up **public information on the internet** in addition to your own documents, for example the current address of a company or the current base interest rate. An administrator switches it on per organization. It is **off by default**. This page is for **users**; administrators find the settings under [Switch on and control web search](web-search-admin.md).
 
 {% hint style="warning" %}
 Web search is a **best-effort** function. Results are links with a short text snippet from public websites. They are not verified and do not replace a lookup in an official register. Check every value on the page the result points to.

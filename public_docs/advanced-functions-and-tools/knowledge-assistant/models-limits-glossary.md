@@ -1,10 +1,10 @@
 # Models, limits and glossary
 
-This page explains what the Knowledge Assistant uses to read, search and answer, what the knowledge graph cannot do, and the words used in this section.
+This page explains what Company Brain uses to read, search and answer, what the knowledge graph cannot do, and the words used in this section.
 
 ## What it uses
 
-The Knowledge Assistant works with models of different roles. The platform provides them.
+Company Brain works with models of different roles. The platform provides them.
 
 | Role | What it does |
 | --- | --- |

@@ -931,7 +931,7 @@
 ## Advanced functions and tools
 
 * [Knowledge Graph Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
-* [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
+* [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [What is the DocBits Knowledge Base?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Tasks and where to find them](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Choose the right agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)

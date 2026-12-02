@@ -1,6 +1,6 @@
 # What is the DocBits Knowledge Base?
 
-The **DocBits Knowledge Base** is your own library inside the Knowledge Assistant. You put documents in, and the assistant answers questions from exactly these documents. Every answer names the document it comes from, and one click opens that document next to the answer at the place where the information was found.
+The **DocBits Knowledge Base** is your own library inside Company Brain. You put documents in, and the assistant answers questions from exactly these documents. Every answer names the document it comes from, and one click opens that document next to the answer at the place where the information was found.
 
 <figure><img src="../../.gitbook/assets/knowledge-base-overview-en.png" alt="Overview in three columns: add documents, ask questions, check the source. Each column shows three steps."><figcaption><p>The Knowledge Base in three steps: documents go in, you ask in plain language, every answer shows its source.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ You sort documents with folders and tags, and you can add up to 20 custom fields
 
 ## How you use it
 
-1. Open **Knowledge Assistant** → **Chat**, choose an agent and ask your question in your own words.
+1. Open **Company Brain** → **Chat**, choose an agent and ask your question in your own words.
 2. Read the answer and click the source reference below it. The document opens next to the answer at the place where the information was found.
 3. If the information is not in your documents, the assistant says so (“not in the documents”) instead of inventing a value.
 
@@ -51,4 +51,4 @@ Technically, the Knowledge Base works by retrieval-augmented generation (RAG): d
 
 ## Next steps
 
-[Knowledge Assistant](README.md) · [Tasks and where to find them](tasks-and-where-to-find-them.md) · [What it can and cannot do](what-it-can-and-cannot-do.md)
+[Company Brain](README.md) · [Tasks and where to find them](tasks-and-where-to-find-them.md) · [What it can and cannot do](what-it-can-and-cannot-do.md)

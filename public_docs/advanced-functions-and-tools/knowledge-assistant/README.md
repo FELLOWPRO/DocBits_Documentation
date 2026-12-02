@@ -1,6 +1,6 @@
-# Knowledge Assistant
+# DocBits Company Brain
 
-Il Knowledge Assistant risponde alle domande usando **i tuoi documenti**, direttamente nel client DocBits. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta, nel punto in cui è stata trovata l'informazione. Non devi fidarti alla cieca della risposta: apri la fonte e verificala.
+Company Brain risponde alle domande usando **i tuoi documenti**, direttamente nel client DocBits. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta, nel punto in cui è stata trovata l'informazione. Non devi fidarti alla cieca della risposta: apri la fonte e verificala.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -31,14 +31,14 @@ Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende f
 
 ## Come funziona in quattro passaggi
 
-1. **Un amministratore attiva il Knowledge Assistant** per la tua organizzazione e, se desiderato, un modello settoriale. Vedi [Attività e dove trovarle](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-the-knowledge-assistant-administrator).
+1. **Un amministratore attiva Company Brain** per la tua organizzazione e, se desiderato, un modello settoriale. Vedi [Attività e dove trovarle](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-company-brain-administrator).
 2. **Carichi i documenti** in una knowledge base (PDF, PDF scansionati, Word, Excel, Markdown, testo, foto).
 3. **Fai una domanda nella chat** e scegli un agente. Vedi [Scegliere l'agente giusto](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent).
 4. **Apri la fonte** sotto la risposta e confermi il valore nel documento.
 
 ## Cosa non è
 
-Il Knowledge Assistant è uno **strumento di ricerca con fonti**. Non sostituisce la verifica dell'originale e non decide al posto tuo.
+Company Brain è uno **strumento di ricerca con fonti**. Non sostituisce la verifica dell'originale e non decide al posto tuo.
 
 * Non fornisce **consulenza legale** e non prende decisioni su approvazioni, pagamenti o conformità.
 * Non è **un archivio**. Il tuo archivio o sistema di gestione documentale resta il luogo in cui conservare gli originali.

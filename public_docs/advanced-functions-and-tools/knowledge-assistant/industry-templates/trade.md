@@ -1,4 +1,4 @@
-# Wissensassistent für Handel
+# Company Brain für Handel
 
 Bevor Sie eine Rechnung freigeben, eine Lieferung reklamieren oder einen Vertrag verlängern, liegt die vereinbarte Bedingung samt Fundstelle im Dokument vor Ihnen.
 
@@ -14,7 +14,7 @@ Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: 30 fiktive Do
 
 ## Was die Vorlage bietet
 
-Ein Administrator schaltet die Vorlage dieser Branche unter **Wissensassistent** → **Einstellungen** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
+Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Einstellungen** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
 
 **Wissensdatenbanken** (in sie laden Sie Ihre Dokumente hoch):
 
@@ -51,4 +51,4 @@ Sie können auf Deutsch, Englisch oder Französisch fragen. In unseren Tests fol
 
 Der Abgleich einer Rechnung mit einem Rahmenvertrag und das Entwerfen einer Reklamation wurden am Demo-Satz nicht getestet, der keine Rechnungen enthält. Der Assistent zahlt nicht, kündigt nicht und versendet nichts.
 
-Wie gut der Assistent mit Ihren Dokumenten arbeitet, etwa mit langen Verträgen, Handschrift, Stempeln oder schlechten Kopien, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was er kann und was nicht](../what-it-can-and-cannot-do.md).
+Wie gut der Assistent mit Ihren Dokumenten arbeitet, etwa mit langen Verträgen, Handschrift, Stempeln oder schlechten Kopien, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was Company Brain kann und was nicht](../what-it-can-and-cannot-do.md).

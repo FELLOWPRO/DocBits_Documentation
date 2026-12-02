@@ -1,6 +1,6 @@
 # Mengeneinheiten-Abweichungen im Chat erklären lassen
 
-Stimmen Menge, Einheit oder Preis einer Rechnung nicht mit der Bestellung, dem Wareneingang oder dem Frachtbrief überein, kann der Wissensassistent Ihnen sagen, **warum**. Sie fragen zu einer einzelnen Rechnung. Der Assistent vergleicht Rechnung, Bestellung, Wareneingang und Frachtbrief Zeile für Zeile, rechnet alles auf eine Basiseinheit um und nennt den Umrechnungsfaktor und seine Quelle. Ohne diese Funktion müssten Sie zwei bis drei Stellen selbst prüfen.
+Stimmen Menge, Einheit oder Preis einer Rechnung nicht mit der Bestellung, dem Wareneingang oder dem Frachtbrief überein, kann Company Brain Ihnen sagen, **warum**. Sie fragen zu einer einzelnen Rechnung. Der Assistent vergleicht Rechnung, Bestellung, Wareneingang und Frachtbrief Zeile für Zeile, rechnet alles auf eine Basiseinheit um und nennt den Umrechnungsfaktor und seine Quelle. Ohne diese Funktion müssten Sie zwei bis drei Stellen selbst prüfen.
 
 {% hint style="info" %}
 Diese Funktion ist optional und **standardmäßig aus**. Ein Administrator schaltet sie pro Organisation ein (siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md)). Vergleicht der Assistent die Belege nicht, fragen Sie Ihren Administrator, ob **Mengeneinheiten-Abgleich** eingeschaltet ist.
@@ -39,7 +39,7 @@ Soweit DocBits sie hat, enthält die Antwort außerdem:
 
 ## So fragen Sie
 
-1. Öffnen Sie **Wissensassistent** → **Chat**.
+1. Öffnen Sie **Company Brain** → **Chat**.
 2. Wählen Sie unter dem Eingabefeld den Agenten **Smart Reasoning**. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 3. Fragen Sie zu **einer** Rechnung und nennen Sie die **Rechnungsnummer**, den **Dateinamen** oder die **Dokument-ID**.
 
@@ -165,4 +165,4 @@ Sie sehen nur Rechnungen **Ihrer eigenen Sicht**. Arbeitet Ihr Benutzer in einer
 | nicht protokolliert | DocBits hat für diese Zeile keinen protokollierten Match-Grund. | Nichts nötig. |
 | Standard (Toleranz) | Es wurde keine Toleranz Ihrer Organisation gefunden; es gelten die Standardwerte. | Fragen Sie Ihren Administrator, ob eine Toleranz konfiguriert werden soll. |
 
-Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md), [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md), [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

@@ -1,4 +1,4 @@
-# Wissensassistent für Transport, Zoll und Luftfahrtteile
+# Company Brain für Transport, Zoll und Luftfahrtteile
 
 Kommt eine Schadenmeldung oder eine Prüfung, haben Sie die Unterlagen zu einer Sendung schnell beisammen, auch aus einem Scan, und sehen Unterschiede zwischen den Papieren, bevor ein Nachweis verloren geht.
 
@@ -14,7 +14,7 @@ Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: 30 fiktive Do
 
 ## Was die Vorlage bietet
 
-Ein Administrator schaltet die Vorlage dieser Branche unter **Wissensassistent** → **Einstellungen** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
+Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Einstellungen** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
 
 **Wissensdatenbanken** (in sie laden Sie Ihre Dokumente hoch):
 
@@ -51,4 +51,4 @@ Sie können auf Deutsch, Englisch oder Französisch fragen. In unseren Tests fol
 
 Das Entwerfen eines Schadenschreibens und der Abgleich von Bestellung, Lieferschein und Freigabebescheinigung für Teile wurden am Demo-Satz nicht getestet. Der Assistent gibt keine Rechtsberatung, erkennt keine Haftung an und gibt kein Teil frei.
 
-Wie gut der Assistent mit Ihren Dokumenten arbeitet, etwa mit langen Verträgen, Handschrift, Stempeln oder schlechten Kopien, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was er kann und was nicht](../what-it-can-and-cannot-do.md).
+Wie gut der Assistent mit Ihren Dokumenten arbeitet, etwa mit langen Verträgen, Handschrift, Stempeln oder schlechten Kopien, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was Company Brain kann und was nicht](../what-it-can-and-cannot-do.md).

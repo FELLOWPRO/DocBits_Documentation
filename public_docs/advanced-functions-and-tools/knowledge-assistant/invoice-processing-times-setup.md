@@ -1,6 +1,6 @@
 # Rechnungs-Durchlaufzeiten einrichten
 
-Mit **Rechnungs-Durchlaufzeiten** kann der Wissensassistent zu einer einzelnen Rechnung erklären, wo die Durchlaufzeit geblieben ist: Eingang, Anlage im System, Extraktion, Validierung, Freigabe, Export und Zahlung, jeweils mit Tagen. Diese Seite richtet sich an **Administratoren**. Ihre Benutzer finden Beispielfragen unter [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md).
+Mit **Rechnungs-Durchlaufzeiten** kann Company Brain zu einer einzelnen Rechnung erklären, wo die Durchlaufzeit geblieben ist: Eingang, Anlage im System, Extraktion, Validierung, Freigabe, Export und Zahlung, jeweils mit Tagen. Diese Seite richtet sich an **Administratoren**. Ihre Benutzer finden Beispielfragen unter [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md).
 
 Die Funktion ist ein Schalter **pro Organisation** und **standardmäßig aus**.
 
@@ -11,7 +11,7 @@ Das hier beschriebene Verhalten haben wir am 28. November 2026 auf unserer DocBi
 ## Einschalten
 
 1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
-2. Öffnen Sie die Karte **Wissensassistent** und gehen Sie zu **Funktionen**.
+2. Öffnen Sie die Karte **Company Brain** und gehen Sie zu **Funktionen**.
 3. Schalten Sie **Rechnungs-Durchlaufzeiten** ein.
 
 Die Einstellung gilt für die ganze Organisation. In der englischen Oberfläche heißt der Schalter **Invoice processing times**.
@@ -46,4 +46,4 @@ Die Funktion folgt der **Sub-Organisations-Sicht des fragenden Benutzers**. Rech
 * **Der Freigeber als Person wird nicht ausgewertet.**
 * **Kalendertage**, gerundet: 8,83 Tage Freigabe werden als 9 Tage genannt.
 
-Siehe auch: [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

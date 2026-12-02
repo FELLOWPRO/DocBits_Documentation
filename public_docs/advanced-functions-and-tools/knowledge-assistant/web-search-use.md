@@ -1,6 +1,6 @@
 # Websuche im Assistenten nutzen
 
-Mit der Websuche kann der Wissensassistent zusätzlich zu Ihren eigenen Dokumenten **öffentliche Informationen im Internet** nachschlagen, zum Beispiel die aktuelle Adresse einer Firma oder den aktuellen Basiszinssatz. Ein Administrator schaltet sie pro Organisation ein. Sie ist **standardmäßig aus**. Diese Seite richtet sich an **Benutzer**; Administratoren finden die Einstellungen unter [Websuche aktivieren und steuern](web-search-admin.md).
+Mit der Websuche kann Company Brain zusätzlich zu Ihren eigenen Dokumenten **öffentliche Informationen im Internet** nachschlagen, zum Beispiel die aktuelle Adresse einer Firma oder den aktuellen Basiszinssatz. Ein Administrator schaltet sie pro Organisation ein. Sie ist **standardmäßig aus**. Diese Seite richtet sich an **Benutzer**; Administratoren finden die Einstellungen unter [Websuche aktivieren und steuern](web-search-admin.md).
 
 {% hint style="warning" %}
 Die Websuche ist eine Funktion nach dem Prinzip **Best Effort**. Treffer sind Links mit einem kurzen Textauszug aus öffentlichen Webseiten. Sie sind nicht geprüft und ersetzen keine Abfrage in einem amtlichen Register. Prüfen Sie jeden Wert auf der Seite, auf die der Treffer verweist.
@@ -57,4 +57,4 @@ Treffer sind **ungeprüfte Webinhalte**. Ob Sie einer Quelle vertrauen, entschei
 | Zu viele Websuchen in kurzer Zeit. | Die Zahl der Suchen ist begrenzt. | Warten Sie einen Moment. |
 | Die Websuche ist für dieses Konto nicht erlaubt. | Ihr Konto darf sie nicht nutzen. | Fragen Sie Ihren Administrator. |
 
-Siehe auch: [Websuche aktivieren und steuern](web-search-admin.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Websuche aktivieren und steuern](web-search-admin.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

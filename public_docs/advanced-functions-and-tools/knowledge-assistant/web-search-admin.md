@@ -1,6 +1,6 @@
 # Websuche aktivieren und steuern
 
-Mit der Websuche kann der Wissensassistent **öffentliche Informationen im Internet** nachschlagen. Sie schalten sie als Administrator **pro Organisation** ein. Sie ist **standardmäßig aus**. Ihre Benutzer finden, wie sie fragen und Treffer lesen, unter [Websuche im Assistenten nutzen](web-search-use.md).
+Mit der Websuche kann Company Brain **öffentliche Informationen im Internet** nachschlagen. Sie schalten sie als Administrator **pro Organisation** ein. Sie ist **standardmäßig aus**. Ihre Benutzer finden, wie sie fragen und Treffer lesen, unter [Websuche im Assistenten nutzen](web-search-use.md).
 
 {% hint style="warning" %}
 Die Websuche ist eine Funktion nach dem Prinzip **Best Effort**. Treffer sind Links mit einem kurzen Textauszug aus öffentlichen Webseiten. Sie sind nicht geprüft und ersetzen keine Abfrage in einem amtlichen Register.
@@ -13,7 +13,7 @@ Das hier beschriebene Verhalten haben wir am 28. November 2026 auf unserer DocBi
 ## Websuche einschalten
 
 1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
-2. Öffnen Sie die Karte **Wissensassistent** und gehen Sie zu **Funktionen**.
+2. Öffnen Sie die Karte **Company Brain** und gehen Sie zu **Funktionen**.
 3. Schalten Sie **Websuche** ein.
 
 Die Einstellung gilt für die ganze Organisation. Ist die Websuche aus, weist der Assistent den Benutzer darauf hin, dass ein Administrator sie unter **Funktionen** einschalten kann.
@@ -58,4 +58,4 @@ Standardmäßig läuft die Websuche **über DocBits**. Sie brauchen weder einen 
 | Zu viele Websuchen in kurzer Zeit. | Die Zahl der Suchen ist begrenzt. | Der Benutzer wartet einen Moment. |
 | Die Websuche ist für dieses Konto nicht erlaubt. | Das Konto darf sie nicht nutzen. | Prüfen Sie, ob dieses Konto die Websuche nutzen darf. |
 
-Siehe auch: [Websuche im Assistenten nutzen](web-search-use.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Websuche im Assistenten nutzen](web-search-use.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

@@ -51,6 +51,6 @@ Die meisten Probleme lösen Sie mit **Dokument neu aufbauen** (das Dokument erne
 Diese Fälle sind in unseren Tests nicht aufgetreten:
 
 * **Ein Dokument bleibt lange auf „In queue“.** Bei großen Importen warten Dokumente der Reihe nach. Warten Sie einige Minuten; erscheint ein Stillstand-Hinweis, gehen Sie wie oben vor.
-* **Zahlen aus PDF-Tabellen wirken falsch.** Prüfen Sie den Wert in der Vorschau (siehe [Was er kann und was nicht](what-it-can-and-cannot-do.md#pdf-tabellen)).
+* **Zahlen aus PDF-Tabellen wirken falsch.** Prüfen Sie den Wert in der Vorschau (siehe [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md#pdf-tabellen)).
 * **Die Antwort kommt in der falschen Sprache.** In allen Tests folgte die Antwort der Sprache der Frage, auch bei Dokumenten in einer anderen Sprache. Das ist nicht garantiert. Nennen Sie bei Bedarf in der Frage die gewünschte Sprache der Antwort.
-* **Der Menüpunkt Wissensassistent fehlt.** Das Modul muss für Ihre Organisation eingeschaltet sein. Wenden Sie sich an Ihren Administrator.
+* **Der Menüpunkt Company Brain fehlt.** Das Modul muss für Ihre Organisation eingeschaltet sein. Wenden Sie sich an Ihren Administrator.

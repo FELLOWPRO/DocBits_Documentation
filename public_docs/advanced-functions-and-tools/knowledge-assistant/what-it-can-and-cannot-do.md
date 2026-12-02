@@ -1,6 +1,6 @@
-# Was er kann und was nicht
+# Was Company Brain kann und was nicht
 
-Der Wissensassistent ist eine **Recherchehilfe mit Quellen**. Er findet, was in Ihren Dokumenten steht, und zeigt, wo. Er ersetzt weder die Prüfung an der Quelle noch eine fachliche, rechtliche oder qualitätssichernde Entscheidung. Besonders bei Chemie, Life Sciences und Gefahrgut gilt: **Öffnen Sie vor jeder Entscheidung die Quelle und lesen Sie die Stelle selbst.**
+Company Brain ist eine **Recherchehilfe mit Quellen**. Es findet, was in Ihren Dokumenten steht, und zeigt, wo. Es ersetzt weder die Prüfung an der Quelle noch eine fachliche, rechtliche oder qualitätssichernde Entscheidung. Besonders bei Chemie, Life Sciences und Gefahrgut gilt: **Öffnen Sie vor jeder Entscheidung die Quelle und lesen Sie die Stelle selbst.**
 
 Unsere Tests nutzten erfundene, kurze und saubere Demo-Dokumente (30 je Branche, acht Branchen). Die meisten liefen im November 2026 auf einer separaten Testinstallation. Auf der aktuellen Entwicklungsumgebung haben wir zusätzlich die Oberfläche, eine Beispielfrage mit Quellenvorschau, die Branchenvorlagen und die Dokumentliste geprüft. Löschen von Dokumenten, Rollen, die Trennung von Organisationen und die Verarbeitung von Uploads haben wir dort nicht erneut getestet. Wie gut der Assistent mit Ihren Dokumenten arbeitet, zeigt nur ein Pilot mit Ihren eigenen Dokumenten.
 
@@ -20,9 +20,9 @@ Kennzeichnungen in der letzten Spalte:
 | Bei Widersprüchen zwischen zwei Fassungen nennt der Assistent die neuere und verweist auf die ältere; bei zwei verschiedenen Werten nennt er beide mit ihren Quellen. | Im Test belegt |
 | Gültigkeitsfragen: Trägt ein abgelaufenes Dokument selbst den Vermerk „gültig“, fällt die Antwort manchmal vorsichtig aus. Mit dem Zusatz „Antworte mit Ja oder Nein und nenne das Gültig-bis-Datum.“ war sie in den geprüften Fällen eindeutig. | Im Test belegt |
 | Rechenfragen über mehrere Dokumente (Differenz zweier Werte) wurden im Test richtig beantwortet. Eine Differenzfrage zu einer Abschnittsnummer, die keine Menge ist, nicht. | Im Test belegt |
-| Summen, Listen und Filter über viele Dokumente („alle offenen Rechnungen über 10.000 EUR“) kommen aus dem DocBits-Dashboard und den extrahierten Feldern, nicht aus dem Wissensassistenten. | Bekannte Einschränkung |
-| Der Wissensassistent trifft keine Entscheidungen und gibt keine Rechtsberatung. Freigeben, Zahlen und Bewerten bleiben bei Ihren Fachleuten. Er ist kein Archiv; Originale bleiben in Ihrem Archiv oder Dokumentenmanagementsystem. | Bekannte Einschränkung |
-| Der Wissensassistent ist kein validiertes System. Für GxP-Anwendungen, zum Beispiel in Life Sciences, nutzen Sie ihn nur als Nachschlagehilfe, nicht als validierte Entscheidungsgrundlage. | Bekannte Einschränkung |
+| Summen, Listen und Filter über viele Dokumente („alle offenen Rechnungen über 10.000 EUR“) kommen aus dem DocBits-Dashboard und den extrahierten Feldern, nicht aus Company Brain. | Bekannte Einschränkung |
+| Company Brain trifft keine Entscheidungen und gibt keine Rechtsberatung. Freigeben, Zahlen und Bewerten bleiben bei Ihren Fachleuten. Es ist kein Archiv; Originale bleiben in Ihrem Archiv oder Dokumentenmanagementsystem. | Bekannte Einschränkung |
+| Company Brain ist kein validiertes System. Für GxP-Anwendungen, zum Beispiel in Life Sciences, nutzen Sie es nur als Nachschlagehilfe, nicht als validierte Entscheidungsgrundlage. | Bekannte Einschränkung |
 
 ## Dokumente und Formate
 
@@ -72,7 +72,7 @@ Kennzeichnungen in der letzten Spalte:
 | Jede Organisation hat einen eigenen Bereich. Eine zweite Organisation erhielt keinen Zugriff auf Wissensdatenbank, Dokumente, Download und Assistenten der ersten. | Im Test belegt |
 | Rollen: Wer nur lesen darf (Viewer), kann nicht hochladen, ändern, löschen oder herunterladen. Mitglieder haben standardmäßig Contributor-Rechte. | Im Test belegt |
 | Gelöschte Dokumente erscheinen nicht mehr in Antworten; der Speicher wird freigegeben. | Im Test belegt |
-| **Unterorganisationen werden nicht getrennt.** Der Wissensassistent trennt nach Organisation. Alle Nutzer einer Organisation sehen dieselben Wissensdatenbanken, auch wenn sie in DocBits unterschiedlichen Unterorganisationen zugeordnet sind. Planen Sie vertrauliche Dokumente entsprechend. Das stammt aus der Analyse des Programms, nicht aus einem Live-Test. | Bekannte Einschränkung |
+| **Unterorganisationen werden getrennt.** Eine Wissensdatenbank gehört zu den Unterorganisationen, die Zugriff darauf haben, und jedes Dokument gehört zu genau einer Unterorganisation. Wer in einer Unterorganisation arbeitet, sieht die Daten dieser Unterorganisation und organisationsweite Daten, nicht die Daten einer anderen Unterorganisation; jede Unterorganisation liest und ändert nur ihre eigenen Dokumente. Die Ansicht **CROSS** zeigt alle Unterorganisationen. Sie ist schreibgeschützt, und Chats bleiben privat; um eine Wissensdatenbank anzulegen oder Dokumente hochzuladen, wählen Sie zuerst eine Unterorganisation. Das folgt aus dem Programm und seinen automatischen Isolationsprüfungen. Wir haben es nicht Ende zu Ende auf einer Live-Umgebung getestet; prüfen Sie es deshalb in einem Pilot, bevor Sie vertrauliche Dokumente ablegen. | Bekannte Einschränkung |
 | Es gibt ein Speicherkontingent je Organisation; bei Überschreitung wird der Upload abgewiesen. | Im Test belegt |
 
 Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung beantworten wir für Ihre Umgebung verbindlich im Angebot. Diese Dokumentation macht dazu keine Aussage.
@@ -94,7 +94,7 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 | Die Kopie einer Wissensdatenbank trägt denselben Namen wie das Original. | Bekannte Einschränkung |
 | DocBits-Dokumente (Rechnungen, Lieferscheine, Verträge) als Wissensquelle ohne erneutes Hochladen (**Aus DocBits**): Die Übernahme haben wir über die Schnittstelle für Entwickler geprüft, das Auswahlpanel ist vorhanden. Dokumente über das Panel haben wir nicht hinzugefügt. Wer die Wissensdatenbank öffnen darf, kann den hinzugefügten Inhalt lesen. | Bekannte Einschränkung |
 | Die Wochenübersicht (Automations) ist standardmäßig aus, liefert ihr Ergebnis in den Verlauf des Assistenten und versendet keine E-Mail. In den Tests lief sie bei manuellem Start in allen acht Branchen. | Im Test belegt |
-| Werkzeuge, die eine Anmeldung bei einem externen Dienst verlangen, lassen sich im Wissensassistenten derzeit nicht anmelden. | Bekannte Einschränkung |
+| Werkzeuge, die eine Anmeldung bei einem externen Dienst verlangen, lassen sich in Company Brain derzeit nicht anmelden. | Bekannte Einschränkung |
 | Wiki und Wissensgraph wurden an einer eigenen Demo-Wissensdatenbank getestet, nicht an den Branchenvorlagen. | Bekannte Einschränkung |
 
 ## Antwortzeiten
@@ -107,7 +107,7 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 
 Die Websuche ist optional und standardmäßig aus; ein Administrator schaltet sie ein (siehe [Websuche aktivieren und steuern](web-search-admin.md) und [Websuche im Assistenten nutzen](web-search-use.md)). Sie ist als Best Effort gekennzeichnet und ersetzt keine Registerabfrage. Ein eigener Suchanbieter mit eigenem Schlüssel ist geplant und noch nicht verfügbar.
 
-Folgendes gehört heute nicht zum Wissensassistenten und wird nicht angeboten: Ausführen von Code in einer Sandbox, Chat-Kanäle wie E-Mail oder Messenger, eigene Sprachmodelle, getrennte Unterorganisationen und eine Desktop-App. Einen Termin nennen wir für nichts davon.
+Folgendes gehört heute nicht zu Company Brain und wird nicht angeboten: Ausführen von Code in einer Sandbox, Chat-Kanäle wie E-Mail oder Messenger, eigene Sprachmodelle und eine Desktop-App. Einen Termin nennen wir für nichts davon.
 
 ## Nicht getestet (keine Aussage möglich)
 

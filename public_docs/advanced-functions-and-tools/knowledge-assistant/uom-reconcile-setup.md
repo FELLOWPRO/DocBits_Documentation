@@ -1,6 +1,6 @@
 # Mengeneinheiten-Abgleich einrichten
 
-Mit dem **Mengeneinheiten-Abgleich** kann der Wissensassistent zu einer einzelnen Rechnung erklären, warum Menge, Einheit oder Preis nicht mit der Bestellung, dem Wareneingang oder dem Frachtbrief übereinstimmen. Er vergleicht die vier Belege Zeile für Zeile, rechnet sie auf eine Basiseinheit um und nennt den Umrechnungsfaktor mit seiner Quelle. Diese Seite richtet sich an **Administratoren**. Ihre Benutzer finden Beispielfragen unter [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md).
+Mit dem **Mengeneinheiten-Abgleich** kann Company Brain zu einer einzelnen Rechnung erklären, warum Menge, Einheit oder Preis nicht mit der Bestellung, dem Wareneingang oder dem Frachtbrief übereinstimmen. Er vergleicht die vier Belege Zeile für Zeile, rechnet sie auf eine Basiseinheit um und nennt den Umrechnungsfaktor mit seiner Quelle. Diese Seite richtet sich an **Administratoren**. Ihre Benutzer finden Beispielfragen unter [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md).
 
 Die Funktion ist ein Schalter **pro Organisation** und **standardmäßig aus**. Sie liest nur; sie ändert keine Belege, Einheiten oder Faktoren.
 
@@ -11,7 +11,7 @@ Wie sich die Funktion mit Ihren Belegen und in Ihrer Umgebung verhält, sagt die
 ## Einschalten
 
 1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
-2. Öffnen Sie die Karte **Wissensassistent** und gehen Sie zu **Funktionen**.
+2. Öffnen Sie die Karte **Company Brain** und gehen Sie zu **Funktionen**.
 3. Schalten Sie **Mengeneinheiten-Abgleich** ein.
 
 Die Einstellung gilt für die ganze Organisation. In der englischen Oberfläche heißt der Schalter **Unit of measure reconcile**.
@@ -56,4 +56,4 @@ Die Funktion folgt der **Sub-Organisations-Sicht des fragenden Benutzers**. Rech
 * **Keine Pflege von Faktoren.** Die Funktion ändert keine Faktoren, Einheiten oder Toleranzen. Vorschläge zur Korrektur gehören nicht zu dieser Funktion.
 * **Der Match-Grund** stammt aus dem Protokoll des Bestellabgleichs. Hat DocBits für eine Zeile nichts protokolliert, sagt die Antwort „nicht protokolliert“.
 
-Siehe auch: [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md), [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

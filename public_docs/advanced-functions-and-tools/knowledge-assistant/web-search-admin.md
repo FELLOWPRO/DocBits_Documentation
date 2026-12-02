@@ -1,6 +1,6 @@
 # Switch on and control web search
 
-With web search the Knowledge Assistant can look up **public information on the internet**. You switch it on **per organization** as an administrator. It is **off by default**. Your users find how to ask and read results under [Use web search in the assistant](web-search-use.md).
+With web search Company Brain can look up **public information on the internet**. You switch it on **per organization** as an administrator. It is **off by default**. Your users find how to ask and read results under [Use web search in the assistant](web-search-use.md).
 
 {% hint style="warning" %}
 Web search is a **best-effort** function. Results are links with a short text snippet from public websites. They are not verified and do not replace a lookup in an official register.
@@ -13,7 +13,7 @@ We measured the behavior described here on our DocBits Local test installation o
 ## Switch on web search
 
 1. Open **Settings** → **Module** → **Document Integration**.
-2. Open the card **Knowledge Assistant** and go to **Functions**.
+2. Open the card **Company Brain** and go to **Functions**.
 3. Switch on **Web search**.
 
 The setting applies to the whole organization. If web search is off, the assistant tells the user that an administrator can switch it on under **Functions**.

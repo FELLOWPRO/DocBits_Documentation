@@ -1,4 +1,4 @@
-# Knowledge Assistant for Transport, Customs and Aviation Parts
+# Company Brain for Transport, Customs and Aviation Parts
 
 When a damage claim or an inspection comes in, you get the documents for a shipment together quickly, even from a scan, and you see differences between the papers before evidence is lost.
 
@@ -14,7 +14,7 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Knowledge Assistant** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 

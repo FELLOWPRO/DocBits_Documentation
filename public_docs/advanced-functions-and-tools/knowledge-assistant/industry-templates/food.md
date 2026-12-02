@@ -1,4 +1,4 @@
-# Knowledge Assistant for Food and Beverage
+# Company Brain for Food and Beverage
 
 Before an audit you check figures and document versions in a targeted way, with the original documents right next to them: for example a supplier certificate, a specification or a CCP record, once these documents are in your knowledge base.
 
@@ -14,7 +14,7 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Knowledge Assistant** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 

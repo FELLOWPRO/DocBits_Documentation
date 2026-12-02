@@ -1,4 +1,4 @@
-# Knowledge Assistant for Construction, Buildings and Energy
+# Company Brain for Construction, Buildings and Energy
 
 Find the contract value, change order or certificate you need in the valid version, with the exact place in the document. This helps when a change order, a contractual penalty or a retention is disputed.
 
@@ -10,7 +10,7 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Knowledge Assistant** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 

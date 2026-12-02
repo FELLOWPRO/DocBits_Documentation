@@ -1,6 +1,6 @@
 # Set up invoice processing times
 
-With **Invoice processing times** the Knowledge Assistant can explain, for a single invoice, where the processing time went: receipt, creation in the system, extraction, validation, approval, export and payment, each with days. This page is for **administrators**. Your users find the question examples under [Have invoice processing times explained in the chat](invoice-processing-times.md).
+With **Invoice processing times** Company Brain can explain, for a single invoice, where the processing time went: receipt, creation in the system, extraction, validation, approval, export and payment, each with days. This page is for **administrators**. Your users find the question examples under [Have invoice processing times explained in the chat](invoice-processing-times.md).
 
 The function is a switch **per organization** and **off by default**.
 
@@ -11,7 +11,7 @@ We measured the behavior described here on our DocBits Local test installation o
 ## Switch it on
 
 1. Open **Settings** → **Module** → **Document Integration**.
-2. Open the card **Knowledge Assistant** and go to **Functions**.
+2. Open the card **Company Brain** and go to **Functions**.
 3. Switch on **Invoice processing times**.
 
 The setting applies to the whole organization. In the German interface the switch is called **Rechnungs-Durchlaufzeiten**.

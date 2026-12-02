@@ -1,6 +1,6 @@
-# Wissensassistent
+# DocBits Company Brain
 
-Der Wissensassistent beantwortet Fragen aus **Ihren eigenen Dokumenten**, direkt im DocBits-Client. Jede Antwort nennt das Dokument, aus dem sie stammt. Ein Klick öffnet dieses Dokument neben der Antwort an der Stelle, an der die Information gefunden wurde. Sie müssen der Antwort nicht blind vertrauen: Sie öffnen die Quelle und prüfen sie.
+DocBits Company Brain beantwortet Fragen aus **Ihren eigenen Dokumenten**, direkt im DocBits-Client. Jede Antwort nennt das Dokument, aus dem sie stammt. Ein Klick öffnet dieses Dokument neben der Antwort an der Stelle, an der die Information gefunden wurde. Sie müssen der Antwort nicht blind vertrauen: Sie öffnen die Quelle und prüfen sie.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/de.mp4" %}
 
@@ -31,21 +31,21 @@ Alle Beispiele in diesem Bereich verwenden **erfundene Demo-Daten**: fiktive Fir
 
 ## So funktioniert es in vier Schritten
 
-1. **Ein Administrator schaltet den Wissensassistent** für Ihre Organisation ein und, falls gewünscht, eine Branchenvorlage. Siehe [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md#den-wissensassistenten-einschalten-administrator).
+1. **Ein Administrator schaltet Company Brain** für Ihre Organisation ein und, falls gewünscht, eine Branchenvorlage. Siehe [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md#company-brain-einschalten-administrator).
 2. **Sie laden Dokumente** in eine Wissensdatenbank hoch (PDF, gescanntes PDF, Word, Excel, Markdown, Text, Fotos).
 3. **Sie stellen im Chat eine Frage** und wählen einen Agenten. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 4. **Sie öffnen die Quelle** unter der Antwort und bestätigen den Wert im Dokument.
 
-## Was er nicht ist
+## Was Company Brain nicht ist
 
-Der Wissensassistent ist eine **Recherchehilfe mit Quellen**. Er ersetzt nicht die Prüfung des Originals und entscheidet nicht für Sie.
+Company Brain ist eine **Recherchehilfe mit Quellen**. Es ersetzt nicht die Prüfung des Originals und entscheidet nicht für Sie.
 
-* Er gibt **keine Rechtsberatung** und trifft keine Freigabe-, Zahlungs- oder Compliance-Entscheidung.
-* Er ist **kein Archiv**. Ihr Archiv oder Dokumentenmanagementsystem bleibt der Ort für Originale.
-* Er **ersetzt keine Auswertungen und Dashboards in DocBits**. Summen, Listen und Filter über viele Dokumente („alle offenen Rechnungen über 10.000 EUR“) kommen aus dem DocBits-Dashboard und den extrahierten Feldern.
-* Er ist **kein validiertes System**. In regulierten Bereichen wie Life Sciences nutzen Sie ihn nur als Nachschlagehilfe.
+* Company Brain gibt **keine Rechtsberatung** und trifft keine Freigabe-, Zahlungs- oder Compliance-Entscheidung.
+* Company Brain ist **kein Archiv**. Ihr Archiv oder Dokumentenmanagementsystem bleibt der Ort für Originale.
+* Company Brain **ersetzt keine Auswertungen und Dashboards in DocBits**. Summen, Listen und Filter über viele Dokumente („alle offenen Rechnungen über 10.000 EUR“) kommen aus dem DocBits-Dashboard und den extrahierten Feldern.
+* Company Brain ist **kein validiertes System**. In regulierten Bereichen wie Life Sciences nutzen Sie es nur als Nachschlagehilfe.
 
-Lesen Sie [Was er kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie sich bei wichtigen Entscheidungen darauf verlassen.
+Lesen Sie [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie sich bei wichtigen Entscheidungen darauf verlassen.
 
 ## In diesem Bereich
 
@@ -60,7 +60,7 @@ Lesen Sie [Was er kann und was nicht](what-it-can-and-cannot-do.md), bevor Sie s
 | [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md) | Administratoren: die Funktion pro Organisation einschalten und prüfen |
 | [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md) | Administratoren: die Funktion pro Organisation einschalten, Stammdaten und Toleranzen prüfen |
 | [Fehlerbehebung](troubleshooting.md) | Ein Symptom nachschlagen und die passende Maßnahme finden |
-| [Was er kann und was nicht](what-it-can-and-cannot-do.md) | Grenzen verstehen und wissen, was getestet wurde |
+| [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md) | Grenzen verstehen und wissen, was getestet wurde |
 | [Modelle, Grenzen und Glossar](models-limits-glossary.md) | Sehen, welche Arten von Modellen genutzt werden, wo der Wissensgraph liegt, welche Grenzen er hat und was die Begriffe bedeuten |
 | [Websuche im Assistenten nutzen](web-search-use.md) | Benutzer: Fragen mit öffentlichem Informationsbedarf stellen, Quellen lesen und die Grenzen kennen |
 | [Websuche aktivieren und steuern](web-search-admin.md) | Administratoren: die optionale Websuche einschalten, Rückfrage festlegen, Datenschutz und Grenzen verstehen |

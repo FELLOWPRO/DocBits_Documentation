@@ -1,6 +1,6 @@
 # Was ist die DocBits Wissensdatenbank?
 
-Die **DocBits Wissensdatenbank** ist Ihre eigene Bibliothek im Wissensassistenten. Sie legen Dokumente hinein, und der Assistent beantwortet Fragen genau aus diesen Dokumenten. Jede Antwort nennt das Dokument, aus dem sie stammt, und ein Klick öffnet dieses Dokument neben der Antwort an der Stelle, an der die Information gefunden wurde.
+Die **DocBits Wissensdatenbank** ist Ihre eigene Bibliothek in Company Brain. Sie legen Dokumente hinein, und der Assistent beantwortet Fragen genau aus diesen Dokumenten. Jede Antwort nennt das Dokument, aus dem sie stammt, und ein Klick öffnet dieses Dokument neben der Antwort an der Stelle, an der die Information gefunden wurde.
 
 <figure><img src="../../.gitbook/assets/knowledge-base-overview-de.png" alt="Übersicht in drei Spalten: Dokumente hinzufügen, Fragen stellen, Quelle prüfen. Jede Spalte zeigt drei Schritte."><figcaption><p>Die Wissensdatenbank in drei Schritten: Dokumente hinein, in Alltagssprache fragen, jede Antwort zeigt ihre Quelle.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ Sie ordnen Dokumente mit Ordnern und Tags, und Sie können je Dokument bis zu 20
 
 ## So nutzen Sie sie
 
-1. Öffnen Sie **Wissensassistent** → **Chat**, wählen Sie einen Agenten und stellen Sie Ihre Frage in eigenen Worten.
+1. Öffnen Sie **Company Brain** → **Chat**, wählen Sie einen Agenten und stellen Sie Ihre Frage in eigenen Worten.
 2. Lesen Sie die Antwort und klicken Sie auf den Quellenverweis darunter. Das Dokument öffnet sich neben der Antwort an der Stelle, an der die Information gefunden wurde.
 3. Steht die Information nicht in Ihren Dokumenten, sagt der Assistent das („nicht in den Dokumenten“), statt einen Wert zu erfinden.
 
@@ -51,4 +51,4 @@ Technisch arbeitet die Wissensdatenbank mit Retrieval-Augmented Generation (RAG)
 
 ## Nächste Schritte
 
-[Wissensassistent](README.md) · [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) · [Was er kann und was nicht](what-it-can-and-cannot-do.md)
+[Company Brain](README.md) · [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) · [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md)

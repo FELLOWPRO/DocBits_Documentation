@@ -1,6 +1,6 @@
 # Branchenvorlagen
 
-Eine Branchenvorlage gibt Ihnen einen Startpunkt: drei Wissensdatenbanken und drei Assistenten, die zu typischen Aufgaben Ihrer Branche passen. Ein Administrator schaltet sie mit einem Klick unter **Wissensassistent** → **Einstellungen** → **Branchenvorlagen** ein. Danach laden Sie Ihre Dokumente hoch und fangen an zu fragen. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator).
+Eine Branchenvorlage gibt Ihnen einen Startpunkt: drei Wissensdatenbanken und drei Assistenten, die zu typischen Aufgaben Ihrer Branche passen. Ein Administrator schaltet sie mit einem Klick unter **Company Brain** → **Einstellungen** → **Branchenvorlagen** ein. Danach laden Sie Ihre Dokumente hoch und fangen an zu fragen. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator).
 
 <!-- VIDEO: rag/industry-templates/v1/de.mp4 noch nicht veröffentlicht -->
 
@@ -8,7 +8,7 @@ Eine Branchenvorlage gibt Ihnen einen Startpunkt: drei Wissensdatenbanken und dr
 Alle Beispiele auf den Branchenseiten verwenden **erfundene Demo-Daten**: 30 kurze, saubere, fiktive Dokumente je Branche. Firmen, Dokumentnummern, Beträge und Werte sind ausgedacht. Jede Seite sagt auch, was wir nicht getestet haben.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/ka-industry-templates-de.png" alt="Reiter Branchenvorlagen mit acht Vorlagenkarten, jeweils eingeschaltet, mit drei Agenten und drei Wissensbasen"><figcaption><p>Die acht Branchenvorlagen unter Wissensassistent, Einstellungen.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ka-industry-templates-de.png" alt="Reiter Branchenvorlagen mit acht Vorlagenkarten, jeweils eingeschaltet, mit drei Agenten und drei Wissensbasen"><figcaption><p>Die acht Branchenvorlagen unter Company Brain, Einstellungen.</p></figcaption></figure>
 
 | Branche | Typische Dokumente |
 | --- | --- |

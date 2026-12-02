@@ -1,6 +1,6 @@
 # Verbindungsarten prüfen
 
-Wenn der Wissensassistent Ihre Dokumente liest, kann er einen **Wissensgraphen** aufbauen: die Dinge, die er findet (Firmen, Rechnungen, Bestellungen, Verträge), und die **Verbindungen** zwischen ihnen, zum Beispiel „Lieferant stellt Rechnung aus“. Die Art einer Verbindung, hier „stellt aus“, heißt **Verbindungsart**.
+Wenn Company Brain Ihre Dokumente liest, kann es einen **Wissensgraphen** aufbauen: die Dinge, die es findet (Firmen, Rechnungen, Bestellungen, Verträge), und die **Verbindungen** zwischen ihnen, zum Beispiel „Lieferant stellt Rechnung aus“. Die Art einer Verbindung, hier „stellt aus“, heißt **Verbindungsart**.
 
 Ist **Neue Verbindungsarten automatisch finden** eingeschaltet, schlägt der Assistent auch Verbindungsarten vor, die vorher niemand aufgelistet hat. Ein Vorschlag ändert nichts, bis Sie entscheiden: Seine Verbindungen bleiben **ausgeblendet** und werden in Suche und Chat nicht verwendet. Sie geben jede Art frei, ändern sie oder lehnen sie ab, und Sie können Ihre Entscheidungen zurücknehmen.
 

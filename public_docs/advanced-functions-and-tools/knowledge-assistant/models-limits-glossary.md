@@ -1,10 +1,10 @@
 # Modelle, Grenzen und Glossar
 
-Diese Seite erklärt, was der Wissensassistent zum Lesen, Suchen und Antworten nutzt, was der Wissensgraph nicht kann und welche Begriffe in diesem Bereich vorkommen.
+Diese Seite erklärt, was Company Brain zum Lesen, Suchen und Antworten nutzt, was der Wissensgraph nicht kann und welche Begriffe in diesem Bereich vorkommen.
 
-## Was er nutzt
+## Was Company Brain nutzt
 
-Der Wissensassistent arbeitet mit Modellen verschiedener Aufgaben. Die Plattform stellt sie bereit.
+Company Brain arbeitet mit Modellen verschiedener Aufgaben. Die Plattform stellt sie bereit.
 
 | Aufgabe | Was es tut |
 | --- | --- |
@@ -41,5 +41,5 @@ Die Verbindungen des Wissensgraphen liegen im selben Suchsystem wie Ihre Dokumen
 | **Verbindungsart** | Die Art einer Verbindung, zum Beispiel „stellt aus“ |
 | **Freigegeben, abgelehnt** | Ihre Entscheidung über eine vorgeschlagene Verbindungsart. Abgelehnte Arten sind ausgeblendet und werden nicht erneut vorgeschlagen |
 | **Quelle** | Wo eine Verbindung gefunden wurde: Dokument, DocBits-Beleg, Tabelle oder Wiki |
-| **Unterorganisation** | Ein Teil Ihrer Organisation in DocBits. Wissensdatenbanken und Dokumente gehören zu Unterorganisationen. Siehe [Was er kann und was nicht](what-it-can-and-cannot-do.md) |
+| **Unterorganisation** | Ein Teil Ihrer Organisation in DocBits. Wissensdatenbanken und Dokumente gehören zu Unterorganisationen. Siehe [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md) |
 | **CROSS** | Die Sicht über alle Unterorganisationen. Sie ist schreibgeschützt, und Chats bleiben privat. Um eine Wissensdatenbank anzulegen oder Dokumente hochzuladen, wählen Sie zuerst eine Unterorganisation |

@@ -1,10 +1,10 @@
 # Aufgaben und wo Sie sie finden
 
-Alles beginnt im DocBits-Client unter **Wissensassistent**. Das Menü links zeigt **Chat**, **Wissensdatenbank**, **Agenten**, **Automatisierungen**, **Werkzeuge**, **Gemeinsamer Bereich** und **Einstellungen**. Im **Chat** stellen Sie Fragen, in der **Wissensdatenbank** verwalten Sie Dokumente, und ein Administrator schaltet unter **Einstellungen** Branchenvorlagen ein. **Werkzeuge** und **Gemeinsamer Bereich** werden in dieser Dokumentation nicht behandelt.
+Alles beginnt im DocBits-Client unter **Company Brain**. Das Menü links zeigt **Chat**, **Wissensdatenbank**, **Agenten**, **Automatisierungen**, **Werkzeuge**, **Gemeinsamer Bereich** und **Einstellungen**. Im **Chat** stellen Sie Fragen, in der **Wissensdatenbank** verwalten Sie Dokumente, und ein Administrator schaltet unter **Einstellungen** Branchenvorlagen ein. **Werkzeuge** und **Gemeinsamer Bereich** werden in dieser Dokumentation nicht behandelt.
 
 Die Oberfläche folgt der Sprache Ihres DocBits-Benutzers. Wir haben Englisch und Deutsch geprüft; die Bezeichnungen unten sind die deutschen, genau so, wie sie auf dem Bildschirm erscheinen. Die Namen der Wissensdatenbanken und Assistenten, die mit einer Branchenvorlage kommen, sind derzeit deutsch, auch in der englischen Oberfläche.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-de.png" alt="Menü des Wissensassistenten mit Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen sowie der leere Chat mit Eingabefeld und der Agentenauswahl Quick Answer"><figcaption><p>Das Menü des Wissensassistenten und ein leerer Chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-chat-start-de.png" alt="Menü von Company Brain mit Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen sowie der leere Chat mit Eingabefeld und der Agentenauswahl Quick Answer"><figcaption><p>Das Menü von Company Brain und ein leerer Chat.</p></figcaption></figure>
 
 Spalte Status: **Verfügbar** funktioniert in unseren Tests. **Eingeschränkt** funktioniert mit der genannten Einschränkung. **Nicht verfügbar** ist bewusst abgeschaltet oder wird nicht angeboten.
 
@@ -12,15 +12,15 @@ Spalte Status: **Verfügbar** funktioniert in unseren Tests. **Eingeschränkt** 
 
 | Aufgabe | Klickweg | Was passiert | Status |
 | --- | --- | --- | --- |
-| Wissensassistent einschalten | Einstellungen → Module → Dokumentenintegration → Karte **Wissensassistent** (Administrator) | Der Eintrag **Wissensassistent** erscheint im linken Menü. | Verfügbar |
-| Websuche einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Wissensassistent** → **Funktionen** → **Websuche** (Administrator) | Der Assistent darf im öffentlichen Internet suchen; jeder Suchtext braucht standardmäßig Ihre Bestätigung. Siehe [Websuche aktivieren und steuern](web-search-admin.md). | Eingeschränkt: Best Effort |
-| Websuche in einer Frage nutzen | Wissensassistent → Chat → Agent **Smart Reasoning** → eine Frage stellen, die öffentliche Informationen braucht | Der Assistent schlägt einen Suchtext vor; Sie bestätigen ihn mit **Senden**, sofern Ihr Administrator die Rückfrage nicht abgeschaltet hat. Siehe [Websuche im Assistenten nutzen](web-search-use.md). | Eingeschränkt: Best Effort |
-| Branchenvorlage einschalten | Wissensassistent → Einstellungen → **Branchenvorlagen** (Administrator) | Drei Wissensdatenbanken und drei Assistenten werden angelegt. | Verfügbar |
-| Mengeneinheiten-Abgleich einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Wissensassistent** → **Funktionen** → **Mengeneinheiten-Abgleich** (Administrator) | Der Assistent kann Einheiten-, Packungsgrößen-, Mengen- und Preisabweichungen einer einzelnen Rechnung gegenüber Bestellung, Wareneingang und Frachtbrief erklären. Siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md). | Eingeschränkt: eine Rechnung pro Frage, nur lesend |
-| Rechnungs-Durchlaufzeiten einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Wissensassistent** → **Funktionen** → **Rechnungs-Durchlaufzeiten** (Administrator) | Der Assistent kann die Durchlaufzeit einer einzelnen Rechnung Schritt für Schritt erklären. Siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md). | Eingeschränkt: eine Rechnung pro Frage |
-| Fragen, warum eine Rechnung zu spät bezahlt wurde | Wissensassistent → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer oder Dokument-ID fragen | Sie erhalten die Tage je Schritt. Siehe [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md). | Eingeschränkt: keine Beträge, keine Auswertung über viele Rechnungen |
-| Fragen, warum Mengen oder Einheiten einer Rechnung nicht übereinstimmen | Wissensassistent → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer, Dateiname oder Dokument-ID fragen | Sie erhalten die Belege je Zeile, den Umrechnungsfaktor mit Quelle und die Toleranz. Siehe [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md). | Eingeschränkt: eine Rechnung pro Frage, keine Änderung von Faktoren |
-| Eine Frage stellen | Wissensassistent → Chat → unter dem Eingabefeld einen Agenten wählen → Frage eintippen | Sie erhalten eine Antwort mit Quellenhinweis. | Verfügbar |
+| Company Brain einschalten | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** (Administrator) | Der Eintrag **Company Brain** erscheint im linken Menü. | Verfügbar |
+| Websuche einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Websuche** (Administrator) | Der Assistent darf im öffentlichen Internet suchen; jeder Suchtext braucht standardmäßig Ihre Bestätigung. Siehe [Websuche aktivieren und steuern](web-search-admin.md). | Eingeschränkt: Best Effort |
+| Websuche in einer Frage nutzen | Company Brain → Chat → Agent **Smart Reasoning** → eine Frage stellen, die öffentliche Informationen braucht | Der Assistent schlägt einen Suchtext vor; Sie bestätigen ihn mit **Senden**, sofern Ihr Administrator die Rückfrage nicht abgeschaltet hat. Siehe [Websuche im Assistenten nutzen](web-search-use.md). | Eingeschränkt: Best Effort |
+| Branchenvorlage einschalten | Company Brain → Einstellungen → **Branchenvorlagen** (Administrator) | Drei Wissensdatenbanken und drei Assistenten werden angelegt. | Verfügbar |
+| Mengeneinheiten-Abgleich einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Mengeneinheiten-Abgleich** (Administrator) | Der Assistent kann Einheiten-, Packungsgrößen-, Mengen- und Preisabweichungen einer einzelnen Rechnung gegenüber Bestellung, Wareneingang und Frachtbrief erklären. Siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md). | Eingeschränkt: eine Rechnung pro Frage, nur lesend |
+| Rechnungs-Durchlaufzeiten einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Rechnungs-Durchlaufzeiten** (Administrator) | Der Assistent kann die Durchlaufzeit einer einzelnen Rechnung Schritt für Schritt erklären. Siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md). | Eingeschränkt: eine Rechnung pro Frage |
+| Fragen, warum eine Rechnung zu spät bezahlt wurde | Company Brain → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer oder Dokument-ID fragen | Sie erhalten die Tage je Schritt. Siehe [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md). | Eingeschränkt: keine Beträge, keine Auswertung über viele Rechnungen |
+| Fragen, warum Mengen oder Einheiten einer Rechnung nicht übereinstimmen | Company Brain → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer, Dateiname oder Dokument-ID fragen | Sie erhalten die Belege je Zeile, den Umrechnungsfaktor mit Quelle und die Toleranz. Siehe [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md). | Eingeschränkt: eine Rechnung pro Frage, keine Änderung von Faktoren |
+| Eine Frage stellen | Company Brain → Chat → unter dem Eingabefeld einen Agenten wählen → Frage eintippen | Sie erhalten eine Antwort mit Quellenhinweis. | Verfügbar |
 | Eine Quelle öffnen | Chat → Quellenhinweis unter der Antwort anklicken | Das Dokument öffnet sich rechts, mit der Seite, auf der die Antwort gefunden wurde. | Verfügbar; eingeschränkt bei Excel und Bildern |
 | Neues Gespräch beginnen | **Neuer Chat** (die **+**-Schaltfläche neben der Chatliste) | Ein leeres Gespräch ohne den früheren Verlauf. | Verfügbar |
 | Wissensdatenbank anlegen | Wissensdatenbank → **Wissensdatenbank erstellen** | Sie wählen Typ und Indexierung und geben einen Namen ein. | Verfügbar |
@@ -37,27 +37,27 @@ Spalte Status: **Verfügbar** funktioniert in unseren Tests. **Eingeschränkt** 
 | Metadaten pflegen | Dokument öffnen → **Benutzerdefinierte Metadaten** → Stift | Bis zu 20 eigene Felder je Dokument. | Verfügbar |
 | Änderungen nachvollziehen | Wissensdatenbank → Zahnradsymbol → Bereich für Verwaltung und Audit → Aktivität | Eine Liste von Anlage, Upload und Änderungen mit Zeit und Person. | Verfügbar |
 | Bilder aus Dokumenten ansehen | Wissensdatenbank → Reiter **Galerie** | Zeigt in Dokumente eingebettete Bilder. | Eingeschränkt |
-| Wochenübersicht | Wissensassistent → **Automatisierungen** | Ein Assistent stellt eine Übersicht ablaufender Dokumente zusammen. | Eingeschränkt |
+| Wochenübersicht | Company Brain → **Automatisierungen** | Ein Assistent stellt eine Übersicht ablaufender Dokumente zusammen. | Eingeschränkt |
 | Wissensdatenbank kopieren | Funktion zum Kopieren der Wissensdatenbank | Die Kopie entsteht im Hintergrund, samt Ordnern. | Eingeschränkt: Der Weg in der Oberfläche wurde nicht gesondert geprüft |
 | Dokumente zwischen Wissensdatenbanken verschieben | – | In der Mehrfachauswahl nicht angeboten. | Nicht verfügbar |
 | Dokument über Web-Adresse holen | – | Der Import über Web-Adresse ist abgeschaltet. | Nicht verfügbar |
 
-## Den Wissensassistenten einschalten (Administrator)
+## Company Brain einschalten (Administrator)
 
 1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
-2. Suchen Sie die Karte **Wissensassistent** und schalten Sie sie ein. Die Karte lautet: „Chatten Sie mit Ihren Dokumenten. Antworten nennen ihre Quellen. Mit Wissensdatenbanken, Agenten und Automatisierungen.“ und „Nach dem Einschalten erscheint der Wissensassistent im linken Menü.“
+2. Suchen Sie die Karte **Company Brain** und schalten Sie sie ein. Die Karte lautet: „Chatten Sie mit Ihren Dokumenten. Antworten nennen ihre Quellen. Mit Wissensdatenbanken, Agenten und Automatisierungen.“ und „Nach dem Einschalten erscheint Company Brain im linken Menü.“
 
-<figure><img src="../../.gitbook/assets/ka-module-card-de.png" alt="Einstellungen, Module, Dokumentenintegration: die Karte Wissensassistent mit Beschreibung und einem eingeschalteten Schalter"><figcaption><p>Die Karte Wissensassistent unter Dokumentenintegration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-de.png" alt="Einstellungen, Module, Dokumentenintegration: die Karte Company Brain mit Beschreibung und einem eingeschalteten Schalter"><figcaption><p>Die Karte Company Brain unter Dokumentenintegration.</p></figcaption></figure>
 
 {% hint style="info" %}
-Fehlt der Eintrag **Wissensassistent** im linken Menü, ist das Modul für Ihre Organisation nicht eingeschaltet. Fragen Sie Ihren Administrator.
+Fehlt der Eintrag **Company Brain** im linken Menü, ist das Modul für Ihre Organisation nicht eingeschaltet. Fragen Sie Ihren Administrator.
 {% endhint %}
 
 ## Eine Branchenvorlage einschalten (Administrator)
 
-Öffnen Sie **Wissensassistent** → **Einstellungen** → **Branchenvorlagen**. Vorlagen gibt es für Bau, Chemie, Elektro, Handel, Lebensmittel, Life Sciences, Maschinenbau und Transport. Was jede Vorlage bietet, steht unter [Branchenvorlagen](industry-templates/README.md).
+Öffnen Sie **Company Brain** → **Einstellungen** → **Branchenvorlagen**. Vorlagen gibt es für Bau, Chemie, Elektro, Handel, Lebensmittel, Life Sciences, Maschinenbau und Transport. Was jede Vorlage bietet, steht unter [Branchenvorlagen](industry-templates/README.md).
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-de.png" alt="Einstellungen des Wissensassistenten, Reiter Branchenvorlagen: acht Karten, jeweils mit An, 3 Agenten und 3 Wissensbasen und der Schaltfläche Ausschalten"><figcaption><p>Der Reiter Branchenvorlagen mit allen acht eingeschalteten Vorlagen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-industry-templates-de.png" alt="Einstellungen von Company Brain, Reiter Branchenvorlagen: acht Karten, jeweils mit An, 3 Agenten und 3 Wissensbasen und der Schaltfläche Ausschalten"><figcaption><p>Der Reiter Branchenvorlagen mit allen acht eingeschalteten Vorlagen.</p></figcaption></figure>
 
 1. Öffnen Sie die Karte Ihrer Branche und schalten Sie sie ein. Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
 2. Laden Sie Dokumente in die Wissensdatenbanken hoch.
@@ -194,4 +194,4 @@ Einschränkungen: Das Ergebnis erscheint im Verlauf des Assistenten; es gibt kei
 
 Diese Rollenregeln stammen aus unseren Tests auf einer separaten Testinstallation; auf der aktuellen Entwicklungsumgebung haben wir sie nicht erneut getestet.
 
-Siehe auch: [Fehlerbehebung](troubleshooting.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Fehlerbehebung](troubleshooting.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

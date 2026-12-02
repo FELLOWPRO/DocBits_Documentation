@@ -1,6 +1,6 @@
 # Wat is de DocBits-kennisbank?
 
-De **DocBits-kennisbank** is uw eigen bibliotheek in de Knowledge Assistant. U legt documenten erin en de assistent beantwoordt vragen precies uit die documenten. Elk antwoord noemt het document waaruit het komt, en met één klik opent dat document naast het antwoord op de plek waar de informatie is gevonden.
+De **DocBits-kennisbank** is uw eigen bibliotheek in Company Brain. U legt documenten erin en de assistent beantwoordt vragen precies uit die documenten. Elk antwoord noemt het document waaruit het komt, en met één klik opent dat document naast het antwoord op de plek waar de informatie is gevonden.
 
 <figure><img src="../../.gitbook/assets/knowledge-base-overview-nl.png" alt="Overzicht in drie kolommen: documenten toevoegen, vragen stellen, bron controleren. Elke kolom toont drie stappen."><figcaption><p>De kennisbank in drie stappen: documenten gaan erin, u vraagt in gewone taal, elk antwoord toont zijn bron.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ U ordent documenten met mappen en tags en kunt per document maximaal 20 eigen ve
 
 ## Zo gebruikt u het
 
-1. Open **Knowledge Assistant** → **Chat**, kies een agent en stel uw vraag in uw eigen woorden.
+1. Open **Company Brain** → **Chat**, kies een agent en stel uw vraag in uw eigen woorden.
 2. Lees het antwoord en klik op de bronverwijzing eronder. Het document opent naast het antwoord op de plek waar de informatie is gevonden.
 3. Staat de informatie niet in uw documenten, dan zegt de assistent dat („niet in de documenten”) in plaats van een waarde te verzinnen.
 

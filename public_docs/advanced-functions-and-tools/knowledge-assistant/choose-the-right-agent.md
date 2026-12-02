@@ -47,10 +47,10 @@ Die beiden Spezialagenten helfen nur bei Wissensdatenbanken, die den passenden I
 ## Was nicht verfügbar ist
 
 * Ein **eigener Suchanbieter mit eigenem Schlüssel** für die Websuche ist geplant und noch nicht verfügbar. Die Websuche selbst ist optional und standardmäßig aus: siehe [Websuche aktivieren und steuern](web-search-admin.md) und [Websuche im Assistenten nutzen](web-search-use.md). <!-- Websuche: Admin-Schalter unter Funktionen, Standard aus; DocOperator-Weg ohne Schlüssel, Best Effort -->
-* Die Agenten führen keinen Code in einer Sandbox aus, nutzen keine Chat-Kanäle und keine eigenen Sprachmodelle. Siehe [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+* Die Agenten führen keinen Code in einer Sandbox aus, nutzen keine Chat-Kanäle und keine eigenen Sprachmodelle. Siehe [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).
 
 ## Woran Sie einen Agenten in der Liste erkennen
 
 Orientieren Sie sich am **Namen**; er ist in der Liste und unter dem Eingabefeld derselbe. Die Symbole helfen nur wenig: <!-- builtin_agents.yaml avatars: 102 Graph, 139 Diagramm, 184 Bücher; keine bei Quick Answer und Smart Reasoning (Zeilen 12, 55) --> Wiki Questioner, DocBits Data Analyst und Knowledge Graph Expert zeigen ein kleines Bild (Bücher, Balkendiagramm, Netz). Schnelle Antwort und Intelligentes Schlussfolgern zeigen ein schlichtes Symbol. Die eigenen Agenten der Branchenvorlagen zeigen eine farbige Kachel mit dem Anfangsbuchstaben ihres Namens.
 
-Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md#eine-frage-stellen-und-die-quelle-öffnen) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md#eine-frage-stellen-und-die-quelle-öffnen) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

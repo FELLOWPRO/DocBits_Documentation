@@ -1,6 +1,6 @@
 # Rechnungs-Durchlaufzeiten im Chat erklären lassen
 
-Wurde eine Rechnung zu spät bezahlt, kann der Wissensassistent Ihnen sagen, **wo die Zeit geblieben ist**. Sie fragen zu einer einzelnen Rechnung, und der Assistent erklärt die Durchlaufzeit Schritt für Schritt, mit Tagen je Schritt. Er berechnet die Antwort aus dem Dokument-Verlauf, den Rechnungsdaten und dem Importzeitpunkt.
+Wurde eine Rechnung zu spät bezahlt, kann Company Brain Ihnen sagen, **wo die Zeit geblieben ist**. Sie fragen zu einer einzelnen Rechnung, und der Assistent erklärt die Durchlaufzeit Schritt für Schritt, mit Tagen je Schritt. Er berechnet die Antwort aus dem Dokument-Verlauf, den Rechnungsdaten und dem Importzeitpunkt.
 
 {% hint style="info" %}
 Diese Funktion ist optional und **standardmäßig aus**. Ein Administrator schaltet sie pro Organisation ein (siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md)). Liefert der Assistent Ihnen keinen Ablauf, fragen Sie Ihren Administrator, ob **Rechnungs-Durchlaufzeiten** eingeschaltet ist.
@@ -26,7 +26,7 @@ Enthält ein Vertrag eine Zahlungsfrist (zum Beispiel in einem Rahmenvertrag), v
 
 ## So fragen Sie
 
-1. Öffnen Sie **Wissensassistent** → **Chat**.
+1. Öffnen Sie **Company Brain** → **Chat**.
 2. Wählen Sie unter dem Eingabefeld den Agenten **Smart Reasoning**. Siehe [Den richtigen Agenten wählen](choose-the-right-agent.md).
 3. Fragen Sie zu **einer** Rechnung und nennen Sie die **Rechnungsnummer** oder die **Dokument-ID**.
 
@@ -83,4 +83,4 @@ Sie sehen nur Rechnungen **Ihrer eigenen Sicht**. Arbeitet Ihr Benutzer in einer
 | nicht erfasst (bei einem Schritt) | DocBits hat für diesen Schritt keinen Zeitstempel. | Öffnen Sie die Rechnung und prüfen Sie ihren Verlauf. |
 | kein strukturierter Vertrag | Für diese Rechnung liegt keine Vertragsangabe vor. | Nichts nötig; der Assistent arbeitet nur mit den Rechnungsdaten. |
 
-Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md) und [Was er kann und was nicht](what-it-can-and-cannot-do.md).
+Siehe auch: [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md), [Den richtigen Agenten wählen](choose-the-right-agent.md) und [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md).

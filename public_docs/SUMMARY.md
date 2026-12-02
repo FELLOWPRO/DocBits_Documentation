@@ -926,7 +926,7 @@
 ## Erweiterte Funktionen und Werkzeuge <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
 * [Wissensgraph-Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
-* [Wissensassistent](advanced-functions-and-tools/knowledge-assistant/README.md)
+* [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [Was ist die DocBits Wissensdatenbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Aufgaben und wo Sie sie finden](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Den richtigen Agenten wählen](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)

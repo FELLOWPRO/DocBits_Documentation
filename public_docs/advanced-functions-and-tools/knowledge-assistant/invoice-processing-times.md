@@ -50,6 +50,8 @@ The values come from the invented demo invoice DEMO-UC1-R09. The wording of an a
 > * Approval: 9 days.
 > * Payment: 1 day.
 
+<figure><img src="../../.gitbook/assets/ka-invoice-timeline-en.png" alt="Chat answer for an invoice: a table with the days for each step from invoice date to payment, the invoice paid 6 days late, and the note that the longest steps are hints and not proof of the cause"><figcaption><p>The days per step in a real answer to the question "Where did the days go for this invoice? Why was it paid late?"</p></figcaption></figure>
+
 How to read it: the longest parts were the first 10 days and the 9 days of approval. These two steps explain most of the delay. Open the invoice in DocBits to see the history behind each step.
 
 ## Contract terms

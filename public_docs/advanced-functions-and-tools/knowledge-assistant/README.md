@@ -55,6 +55,8 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
 | [Review connection types](review-connection-types.md) | Approve, change or reject the connection types the assistant proposes for the knowledge graph, and undo each decision |
 | [Choose where a connection comes from](set-connection-source.md) | Allow a connection type or a kind of entry only from certain sources, for example orders only from the table |
+| [Ask about a supplier and get the document as proof](ask-about-a-supplier.md) | Ask what was agreed with a supplier and get the value with the clause and the contract as a source |
+| [Check an invoice against the contract](check-invoice-against-contract.md) | Compare an invoice with the framework agreement and the delivery note and get every deviation with its source |
 | [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
@@ -64,6 +66,7 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | [Models, limits and glossary](models-limits-glossary.md) | See which kinds of models are used, where the knowledge graph is kept, its limits and the terms used |
 | [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information, read the sources and know the limits |
 | [Switch on and control web search](web-search-admin.md) | Administrators: switch on the optional web search, set confirmation, and understand data protection and limits |
+| [Investigate supply chain cases in the chat (preview)](supply-chain-investigation-preview.md) | See what the investigation functions answer for order changes, receipts, overdue invoices, unvouchered receipts and quality cases, with sample data |
 | [Industry templates](industry-templates/README.md) | See what the template for your industry provides, with example questions |
 
 {% hint style="warning" %}

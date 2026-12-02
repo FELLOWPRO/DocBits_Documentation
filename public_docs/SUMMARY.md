@@ -917,7 +917,7 @@
 ## Funções e ferramentas avançadas <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
 * [Explorador de Gráficos de Conhecimento](advanced-functions-and-tools/knowledge-graph-explorer.md)
-* [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
+* [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [O que é a base de conhecimento do DocBits?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
 * [AI Workforce](advanced-functions-and-tools/ai_workforce/README.md)
   * [Ligar AI Workforce ao Teams e ao Discord](advanced-functions-and-tools/ai-workforce-chat-connections.md)

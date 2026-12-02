@@ -1,6 +1,6 @@
 # Rever os tipos de ligação
 
-Quando o Knowledge Assistant lê os seus documentos, pode construir um **grafo de conhecimento**: os elementos que encontra (empresas, faturas, encomendas, contratos) e as **ligações** entre eles, por exemplo «o fornecedor emite a fatura». O género de uma ligação, aqui «emite», chama-se **tipo de ligação**.
+Quando o Company Brain lê os seus documentos, pode construir um **grafo de conhecimento**: os elementos que encontra (empresas, faturas, encomendas, contratos) e as **ligações** entre eles, por exemplo «o fornecedor emite a fatura». O género de uma ligação, aqui «emite», chama-se **tipo de ligação**.
 
 Com **Find new connection types automatically** ativado, o assistente propõe também tipos de ligação que ninguém tinha indicado previamente. Uma proposta não altera nada até decidir: as suas ligações permanecem **ocultas** e não são usadas na pesquisa nem no chat. Aprova, altera ou rejeita cada tipo e pode anular as suas decisões.
 

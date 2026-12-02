@@ -1,10 +1,10 @@
 # Modelos, limites e glossário
 
-Esta página explica o que o Knowledge Assistant utiliza para ler, pesquisar e responder, o que o grafo de conhecimento não consegue fazer e os termos usados nesta secção.
+Esta página explica o que o Company Brain utiliza para ler, pesquisar e responder, o que o grafo de conhecimento não consegue fazer e os termos usados nesta secção.
 
 ## O que utiliza
 
-O Knowledge Assistant trabalha com modelos de diferentes funções. A plataforma disponibiliza-os.
+O Company Brain trabalha com modelos de diferentes funções. A plataforma disponibiliza-os.
 
 | Função | O que faz |
 | --- | --- |

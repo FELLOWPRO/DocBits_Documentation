@@ -924,6 +924,9 @@
 
 * [知识图谱探索器](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [什么是 DocBits 知识库？](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
+* [审核连接类型](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
+* [选择连接的来源](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
+* [模型、限制和术语表](advanced-functions-and-tools/knowledge-assistant/models-limits-glossary.md)
 * [AI 工作团队](advanced-functions-and-tools/ai_workforce.md)
   * [将 AI Workforce 连接到 Teams 和 Discord](advanced-functions-and-tools/ai-workforce-chat-connections.md)
   * [检查 AI 智能体学到的内容](advanced-functions-and-tools/ai-workforce-agent-memory.md)

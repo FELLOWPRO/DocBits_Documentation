@@ -918,7 +918,7 @@
 ## Funciones y herramientas avanzadas <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
 * [Explorador de gráficos de conocimiento](advanced-functions-and-tools/knowledge-graph-explorer.md)
-* [Knowledge Assistant](advanced-functions-and-tools/knowledge-assistant/README.md)
+* [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [¿Qué es la base de conocimiento de DocBits?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Revisar los tipos de conexión](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [Elegir de dónde procede una conexión](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)

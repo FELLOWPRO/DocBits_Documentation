@@ -1,6 +1,6 @@
 # Revisar los tipos de conexión
 
-Cuando Knowledge Assistant lee tus documentos, puede construir un **grafo de conocimiento**: los elementos que encuentra (empresas, facturas, pedidos, contratos) y las **conexiones** entre ellos, por ejemplo «el proveedor emite la factura». La clase de una conexión, aquí «emite», se llama **tipo de conexión**.
+Cuando Company Brain lee tus documentos, puede construir un **grafo de conocimiento**: los elementos que encuentra (empresas, facturas, pedidos, contratos) y las **conexiones** entre ellos, por ejemplo «el proveedor emite la factura». La clase de una conexión, aquí «emite», se llama **tipo de conexión**.
 
 Con **Find new connection types automatically** activado, el asistente propone también tipos de conexión que nadie había indicado de antemano. Una propuesta no cambia nada hasta que decides: sus conexiones permanecen **ocultas** y no se usan en la búsqueda ni en el chat. Apruebas, modificas o rechazas cada tipo, y puedes deshacer tus decisiones.
 

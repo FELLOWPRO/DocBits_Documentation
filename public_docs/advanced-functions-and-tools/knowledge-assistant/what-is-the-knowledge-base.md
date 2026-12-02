@@ -1,6 +1,6 @@
 # ¿Qué es la base de conocimiento de DocBits?
 
-La **base de conocimiento de DocBits** es tu propia biblioteca dentro de Knowledge Assistant. Subes documentos y el asistente responde a las preguntas exactamente a partir de esos documentos. Cada respuesta indica el documento del que procede y un clic abre ese documento junto a la respuesta, en el lugar donde se encontró la información.
+La **base de conocimiento de DocBits** es tu propia biblioteca dentro de Company Brain. Subes documentos y el asistente responde a las preguntas exactamente a partir de esos documentos. Cada respuesta indica el documento del que procede y un clic abre ese documento junto a la respuesta, en el lugar donde se encontró la información.
 
 <figure><img src="../../.gitbook/assets/knowledge-base-overview-es.png" alt="Resumen en tres columnas: añadir documentos, hacer preguntas, comprobar la fuente. Cada columna muestra tres pasos."><figcaption><p>La base de conocimiento en tres pasos: los documentos entran, preguntas con palabras normales y cada respuesta muestra su fuente.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ Ordenas los documentos con carpetas y etiquetas, y puedes añadir hasta 20 campo
 
 ## Cómo se usa
 
-1. Abre **Knowledge Assistant** → **Chat**, elige un agente y haz tu pregunta con tus propias palabras.
+1. Abre **Company Brain** → **Chat**, elige un agente y haz tu pregunta con tus propias palabras.
 2. Lee la respuesta y haz clic en la referencia de la fuente situada debajo. El documento se abre junto a la respuesta, en el lugar donde se encontró la información.
 3. Si la información no está en tus documentos, el asistente lo dice («no está en los documentos») en lugar de inventar un valor.
 
@@ -51,4 +51,4 @@ Técnicamente, la base de conocimiento funciona con Retrieval-Augmented Generati
 
 ## Siguientes pasos
 
-[Knowledge Assistant](README.md)
+[Company Brain](README.md)

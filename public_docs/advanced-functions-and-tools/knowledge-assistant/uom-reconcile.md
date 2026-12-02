@@ -54,6 +54,8 @@ Der Assistent braucht **eine Rechnung**. Passen auf Ihre Angabe mehrere Rechnung
 
 ## So lesen Sie die Antwort
 
+<figure><img src="../../.gitbook/assets/ka-uom-reconcile-en.png" alt="Chat-Antwort zu einer Rechnung, deren Mengen nicht zur Bestellung passen: eine Tabelle mit Bestellung, Rechnung, Wareneingang und Frachtbrief mit Menge und Basismenge und die Erklärung, dass die Packungsgröße abweicht: 40 lb je Kiste in der Bestellung, 50 lb je Kiste im Frachtbrief"><figcaption><p>Eine echte Antwort: dieselben 4.000 lb, aber eine 40-lb-Kiste in der Bestellung und eine 50-lb-Kiste in der Lieferung. Das Bildschirmfoto zeigt die englische Oberfläche.</p></figcaption></figure>
+
 Eine Antwort besteht jedes Mal aus denselben Bausteinen. Der Wortlaut ist von Fall zu Fall verschieden.
 
 * **Belege je Zeile.** Menge, Einheit, Preis je Einheit und Summe jedes Belegs, mit der Beleg-ID.

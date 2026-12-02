@@ -1,6 +1,6 @@
-# Knowledge Assistant
+# DocBits Company Brain
 
-Knowledge Assistant responde a preguntas a partir de **tus propios documentos**, dentro del cliente DocBits. Cada respuesta indica el documento del que procede y un clic abre ese documento junto a la respuesta, en el lugar donde se encontró la información. No tienes que confiar ciegamente en la respuesta: abre la fuente y compruébala.
+Company Brain responde a preguntas a partir de **tus propios documentos**, dentro del cliente DocBits. Cada respuesta indica el documento del que procede y un clic abre ese documento junto a la respuesta, en el lugar donde se encontró la información. No tienes que confiar ciegamente en la respuesta: abre la fuente y compruébala.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -31,14 +31,14 @@ Todos los ejemplos de esta sección utilizan **datos de demostración inventados
 
 ## Cómo funciona en cuatro pasos
 
-1. **Un administrador activa Knowledge Assistant** para tu organización y, si se desea, una plantilla sectorial. Consulta [Tareas y dónde encontrarlas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-the-knowledge-assistant-administrator).
+1. **Un administrador activa Company Brain** para tu organización y, si se desea, una plantilla sectorial. Consulta [Tareas y dónde encontrarlas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-company-brain-administrator).
 2. **Cargas documentos** en una base de conocimiento (PDF, PDF escaneados, Word, Excel, Markdown, texto, fotos).
 3. **Haces una pregunta en el chat** y eliges un agente. Consulta [Elegir el agente adecuado](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent).
 4. **Abres la fuente** debajo de la respuesta y confirmas el valor en el documento.
 
 ## Qué no es
 
-Knowledge Assistant es una **herramienta de investigación con fuentes**. No sustituye la comprobación del original ni decide por ti.
+Company Brain es una **herramienta de investigación con fuentes**. No sustituye la comprobación del original ni decide por ti.
 
 * No ofrece **asesoramiento jurídico** ni toma decisiones de aprobación, pago o cumplimiento.
 * No es **un archivo**. Tu archivo o sistema de gestión documental sigue siendo el lugar de los originales.
@@ -53,12 +53,15 @@ Lee [Qué puede y qué no puede hacer](https://docs.docbits.com/advanced-functio
 | --- | --- |
 | [Tareas y dónde encontrarlas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them) | Saber dónde hacer clic para cada tarea: configurar, cargar, preguntar, comprobar fuentes y gestionar bases de conocimiento |
 | [Elegir el agente adecuado](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent) | Comprender los agentes integrados y elegir el adecuado para tu pregunta |
+| [Revisar los tipos de conexión](review-connection-types.md) | Aprobar, modificar o rechazar los tipos de conexión que el asistente propone para el grafo de conocimiento, y deshacer cada decisión |
+| [Elegir de dónde procede una conexión](set-connection-source.md) | Permitir un tipo de conexión o un tipo de elemento solo desde determinadas fuentes, por ejemplo pedidos solo desde la tabla |
 | [Solicitar en el chat una explicación de las diferencias en unidades de medida](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/uom-reconcile) | Preguntar por qué la cantidad, la unidad o el precio de una factura difieren del pedido, la recepción y el conocimiento de embarque, y leer la respuesta |
 | [Solicitar en el chat una explicación de los tiempos de procesamiento de facturas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/invoice-processing-times) | Preguntar por qué una factura se pagó tarde y leer la respuesta con los días de cada etapa |
 | [Configurar los tiempos de procesamiento de facturas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup) | Administradores: activar la función por organización y comprobarla |
 | [Configurar la conciliación de unidades de medida](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/uom-reconcile-setup) | Administradores: activar la función por organización y comprobar los datos maestros y las tolerancias |
 | [Solución de problemas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/troubleshooting) | Buscar un síntoma y la acción que ayuda a resolverlo |
 | [Qué puede y qué no puede hacer](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) | Comprender los límites y lo que se ha probado |
+| [Modelos, límites y glosario](models-limits-glossary.md) | Ver qué tipos de modelos se utilizan, dónde se almacena el grafo de conocimiento, sus límites y los términos empleados |
 | [Usar la búsqueda web en el asistente](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/web-search-use) | Usuarios: hacer preguntas que requieran información pública, leer las fuentes y conocer los límites |
 | [Activar y controlar la búsqueda web](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/web-search-admin) | Administradores: activar la búsqueda web opcional, configurar la confirmación y comprender la protección de datos y los límites |
 | [Plantillas sectoriales](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/industry-templates) | Ver qué ofrece la plantilla de tu sector, con preguntas de ejemplo |

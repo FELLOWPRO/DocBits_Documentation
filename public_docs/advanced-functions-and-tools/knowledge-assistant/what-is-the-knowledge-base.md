@@ -1,6 +1,6 @@
 # Czym jest baza wiedzy DocBits?
 
-**Baza wiedzy DocBits** to Twoja własna biblioteka w Knowledge Assistant. Wkładasz do niej dokumenty, a asystent odpowiada na pytania dokładnie na ich podstawie. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi w miejscu, w którym znaleziono informację.
+**Baza wiedzy DocBits** to Twoja własna biblioteka w Company Brain. Wkładasz do niej dokumenty, a asystent odpowiada na pytania dokładnie na ich podstawie. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi w miejscu, w którym znaleziono informację.
 
 <figure><img src="../../.gitbook/assets/knowledge-base-overview-pl.png" alt="Przegląd w trzech kolumnach: dodaj dokumenty, zadaj pytanie, sprawdź źródło. Każda kolumna pokazuje trzy kroki."><figcaption><p>Baza wiedzy w trzech krokach: dokumenty trafiają do bazy, pytasz zwykłym językiem, każda odpowiedź pokazuje swoje źródło.</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ Dokumenty porządkujesz za pomocą folderów i tagów, a do każdego dokumentu m
 
 ## Jak z niej korzystać
 
-1. Otwórz **Knowledge Assistant** → **Chat**, wybierz agenta i zadaj pytanie własnymi słowami.
+1. Otwórz **Company Brain** → **Chat**, wybierz agenta i zadaj pytanie własnymi słowami.
 2. Przeczytaj odpowiedź i kliknij odnośnik do źródła pod nią. Dokument otwiera się obok odpowiedzi w miejscu, w którym znaleziono informację.
 3. Jeśli informacji nie ma w Twoich dokumentach, asystent to mówi („nie ma w dokumentach”) zamiast zmyślać wartość.
 
@@ -51,4 +51,4 @@ Technicznie baza wiedzy działa w oparciu o Retrieval-Augmented Generation (RAG)
 
 ## Kolejne kroki
 
-[Knowledge Assistant](README.md)
+[Company Brain](README.md)

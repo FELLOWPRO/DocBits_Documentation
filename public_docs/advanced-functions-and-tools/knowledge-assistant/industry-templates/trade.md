@@ -45,6 +45,8 @@ You can ask in German, English or French. In our tests the answer followed the l
 
 ## Not tested with the demo set
 
-Checking an invoice against a framework contract and drafting a complaint were not tested with the demo set, which contains no invoices. The assistant does not pay, terminate or send anything.
+Drafting a complaint was not tested in this section. The assistant does not pay, terminate or send anything.
+
+Checking an invoice against a framework contract and a delivery note was tested with an invented invoice that carries three deviations on purpose. See [Check an invoice against the contract](../check-invoice-against-contract.md). Asking about a supplier's terms is described in [Ask about a supplier and get the document as proof](../ask-about-a-supplier.md).
 
 How well the assistant works with your documents, such as long contracts, handwriting, stamps or poor copies, only a pilot with your own documents can show. See [What it can and cannot do](../what-it-can-and-cannot-do.md).

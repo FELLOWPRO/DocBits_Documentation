@@ -1,10 +1,10 @@
 # Modellen, grenzen en verklarende woordenlijst
 
-Deze pagina legt uit wat de Knowledge Assistant gebruikt om te lezen, te zoeken en te antwoorden, wat de kennisgrafiek niet kan en welke termen in dit onderdeel voorkomen.
+Deze pagina legt uit wat Company Brain gebruikt om te lezen, te zoeken en te antwoorden, wat de kennisgrafiek niet kan en welke termen in dit onderdeel voorkomen.
 
-## Wat hij gebruikt
+## Wat Company Brain gebruikt
 
-De Knowledge Assistant werkt met modellen met verschillende taken. Het platform stelt ze beschikbaar.
+Company Brain werkt met modellen met verschillende taken. Het platform stelt ze beschikbaar.
 
 | Taak | Wat het doet |
 | --- | --- |

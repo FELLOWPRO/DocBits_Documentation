@@ -1,6 +1,6 @@
 # Verbindingstypen beoordelen
 
-Wanneer de Knowledge Assistant uw documenten leest, kan hij een **kennisgrafiek** opbouwen: de dingen die hij vindt (bedrijven, facturen, bestellingen, contracten) en de **verbindingen** daartussen, bijvoorbeeld "leverancier stelt factuur uit". De soort van een verbinding, hier "stelt uit", heet **verbindingstype**.
+Wanneer Company Brain uw documenten leest, kan het een **kennisgrafiek** opbouwen: de dingen die het vindt (bedrijven, facturen, bestellingen, contracten) en de **verbindingen** daartussen, bijvoorbeeld "leverancier stelt factuur uit". De soort van een verbinding, hier "stelt uit", heet **verbindingstype**.
 
 Als **Find new connection types automatically** is ingeschakeld, stelt de assistent ook verbindingstypen voor die niemand vooraf had opgegeven. Een voorstel verandert niets totdat u beslist: de verbindingen blijven **verborgen** en worden niet gebruikt in zoekopdrachten en chat. U keurt elk type goed, past het aan of wijst het af, en u kunt uw beslissingen terugdraaien.
 

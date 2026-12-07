@@ -13,3 +13,6 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/global-settings/email-notification/best-practice: administration-and-setup/settings/global-settings/email-notification/configuring-notifications.md
+    administration-and-setup/settings/global-settings/dashboard/customizing-filters: administration-and-setup/settings/global-settings/dashboard/status-filter.md
+    administration-and-setup/settings/global-settings/dashboard/page-1: administration-and-setup/settings/global-settings/dashboard/status-filter.md

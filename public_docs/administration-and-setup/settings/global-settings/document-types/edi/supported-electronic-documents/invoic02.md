@@ -4,10 +4,8 @@ description: INVOIC02 elektronische Dokumentenunterstützung in DocBits
 
 # INVOIC02
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [International](international.md). Zuordnungen für Rechnungen, Bestellungen, Antworten und Versandanzeigen sind voneinander getrennt. Die Dateiverarbeitung selbst stellt weder einen Peppol-Zugangspunkt noch eine Verbindung zu Handelspartnern bereit.
+**Bevor Sie sich auf dieses Format verlassen.** Diese Seite behandelt nur die Nachricht INVOIC (Rechnung). Bestell-, Antwort- und Lieferavis-Nachrichten verwenden andere Zuordnungen. DocBits liest die Datei; es stellt weder einen Peppol-Zugangspunkt noch eine Verbindung zu Handelspartnern bereit. Länderübersicht: [International](international.md).
 {% endhint %}
 
 | Eigenschaft          | Wert                    |
@@ -19,13 +17,19 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 
 INVOIC02 ist eine UN/EDIFACT-Rechnungsnachricht auf Basis der Verzeichnisversion D.02B. EDIFACT (Electronic Data Interchange for Administration, Commerce and Transport) ist ein weit verbreiteter EDI-Standard in Logistik, Handel und Fertigung. DocBits analysiert die EDIFACT-Segmentstruktur und extrahiert Kopf-, Positions- und Summenfelder.
 
-## Unterstützungsstatus
+## Wo Sie es finden
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie den Dokumenttyp aus und öffnen Sie **E-Doc**. Dort sehen Sie die drei Schritte, die DocBits für dieses Format ausführt (Transformation, Extraction Paths, Preview). Siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md).
+
+## Was DocBits bietet
 
 | Komponente       | Status         |
 | ---------------- | -------------- |
 | Vorschau         | ✅ Unterstützt |
 | Feldextraktion   | ✅ Unterstützt |
 | Transformation   | ✅ Unterstützt |
+
+Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestätigen weder eine digitale Signatur noch die Annahme durch eine Steuerbehörde oder ein Netzwerk. Testen Sie vor dem Produktivstart repräsentative Dateien Ihrer eigenen Handelspartner.
 
 ## Standard-Vorschau
 

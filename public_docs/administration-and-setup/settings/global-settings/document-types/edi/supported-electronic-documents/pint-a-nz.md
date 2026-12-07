@@ -4,10 +4,10 @@ description: Unterstützung für elektronisches Dokument PINT A-NZ in DocBits
 
 # 🇦🇺 PINT A-NZ
 
-<!-- edocs-country-scope -->
+Verwenden Sie diese Seite, wenn Lieferanten aus Australien oder Neuseeland PINT-A-NZ-E-Rechnungen senden. DocBits liest das UBL-XML und füllt daraus die Rechnungsfelder. Dies ist die technische Referenzseite mit der vollständigen Feldzuordnung; die Übersichtsseiten sind [AUNZ PINT](aunz-pint.md) und [AUNZ PINT Self-Billing](aunz-pint-self-billing.md).
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Australien](australia.md). Die aktive Familienbezeichnung enthält keine feste PINT-Veröffentlichungsnummer. Prüfen Sie die Anpassungs- und Profilkennungen. Die Netzwerkzustellung erfordert eine separate Integration.
+Der Eintrag hat keine feste PINT-Versionsnummer. Prüfen Sie daher die Customization- und Profilkennungen in Ihrer Datei (siehe Klassifizierungsregel unten). Die Zustellung über das Peppol-Netzwerk ist eine separate Integration und nicht Teil des Lesens der Datei. Die Konfigurationskomponenten stehen in der [Anleitung Australien](australia.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -18,15 +18,7 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 | **Standard** | PINT A-NZ (Peppol International Model for Australia-New Zealand) |
 | **Locale** | `en_AU` |
 
-PINT A-NZ (Peppol International Model for Australia-New Zealand) ist die lokalisierte Peppol-Rechnungsspezifikation für die Australien/Neuseeland-Region. Sie erweitert das globale PINT-Modell um A-NZ-spezifische Geschäftsregeln, Steuerkategorien (GST) und Identifikationsschemata (ABN, NZBN). Dies ist die technische Referenzseite mit der vollständigen Feldzuordnung.
-
-## Unterstützungsstatus
-
-| Komponente | Status |
-|-----------|--------|
-| Vorschau | ✅ Unterstützt |
-| Feldextraktion | ✅ Unterstützt |
-| Transformation | ✅ Unterstützt |
+PINT A-NZ (Peppol International Model for Australia-New Zealand) ist die lokalisierte Peppol-Rechnungsspezifikation für die Region Australien/Neuseeland. Sie erweitert das globale PINT-Modell um A-NZ-spezifische Geschäftsregeln, Steuerkategorien (GST) und Kennungsschemata (ABN, NZBN).
 
 ## Standardvorschau
 
@@ -81,15 +73,10 @@ Zeilenpfad: `cac:InvoiceLine`
 
 DocBits erkennt PINT A-NZ-Dokumente durch Abgleich des `CustomizationID`-Elements:
 
-```
-urn:peppol.org:pint:billing-1@aunz
-```
-
-Für Self-Billing-Dokumente lautet das Muster:
-
-```
-urn:peppol.org:pint:selfbilling-1@aunz
-```
+| Dokument | `CustomizationID` |
+| -------- | ----------------- |
+| Standardrechnung | `urn:peppol.org:pint:billing-1@aunz` |
+| Self-Billing-Dokument | `urn:peppol.org:pint:selfbilling-1@aunz` |
 
 Beide werden unter dem elektronischen Dokumenttyp `PINT A-NZ` klassifiziert.
 

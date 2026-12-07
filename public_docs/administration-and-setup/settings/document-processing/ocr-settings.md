@@ -36,11 +36,14 @@ Se un documento non soddisfa il livello di qualità definito, DocBits consente t
 * **Utilizzare DESKEW se disponibile**\
   Questa opzione corregge automaticamente l'allineamento dei documenti scansionati. Il raddrizzamento delle immagini inclinate aiuta a migliorare la precisione OCR.
 *   **Versione AI OCR**\
-    Consente di selezionare una versione specifica del motore OCR basato su AI.\
-    Questo può essere utile se:
+    Stabilisce quale versione del riconoscimento del testo con IA di DocBits legge i tuoi documenti. Oltre alle versioni numerate (**1\_2**, **2\_0**, **2\_1**) puoi scegliere **Nexus** o **Nexus Classic**.
 
-    * Non stai ottenendo i risultati desiderati con la versione attualmente selezionata.
-    * Stai risolvendo problemi relativi alle prestazioni o alla precisione di OCR.
+    * **Nexus** è la nuova versione di OCR. Legge il testo così com’è stampato. Un numero di documento come `D-64372` viene riconosciuto come un unico elemento.
+    * **Nexus Classic** legge gli stessi documenti, ma tratta la punteggiatura, come i trattini, come elementi separati: `D-64372` diventa quindi `D - 64372`.
+
+    **Quale scegliere?** Usa **Nexus** per le nuove configurazioni. Se hai già regole di estrazione create con una versione OCR precedente, seleziona **Nexus Classic**. Le regole esistenti continueranno a funzionare esattamente come prima e non dovrai ricrearle.
+
+    Puoi anche cambiare versione se i risultati non sono quelli attesi o mentre analizzi la qualità dell’OCR. Passa il cursore sull’icona della guida accanto a **Versione AI OCR** per vedere una breve spiegazione nell’applicazione.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-it.png" alt="Opzioni generali OCR: testo elettronico, raddrizzamento e versione del motore."><figcaption>Opzioni generali OCR: testo elettronico, raddrizzamento e versione del motore.</figcaption></figure>
 

@@ -17,7 +17,7 @@ A table column is one field of the line-item table. Everything that DocBits does
 ## Scope
 
 * Table columns are configured **per table**, and a table belongs to a **document type**. Invoice columns do not affect delivery notes.
-* The configuration is **per organization**. Sub-organizations inherit it.
+* The configuration is **per organization**.
 * Which columns are *filled* for a given supplier is decided by that supplier's training or by the AI; the column configuration only says which columns exist.
 
 ## Typical reasons to change the configuration

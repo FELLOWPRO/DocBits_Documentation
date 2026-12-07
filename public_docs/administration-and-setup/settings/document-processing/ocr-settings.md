@@ -30,7 +30,15 @@ Les valeurs et les options affichées dans les captures illustrent la configurat
 
 * **Utiliser l’E-Texte s’il est disponible** : DocBits utilise le texte électronique intégré, par exemple dans un PDF, au lieu d’effectuer une reconnaissance optique. L’extraction directe du texte peut améliorer la vitesse et la précision du traitement.
 * **Utiliser DESKEW s’il est disponible** : DocBits redresse les images numérisées inclinées pour améliorer la reconnaissance du texte.
-* **Version AI OCR** : sélectionnez la version du moteur OCR à utiliser. Ce réglage peut servir à comparer les résultats ou à examiner un problème de performances ou de précision avec la version sélectionnée.
+*   **Version AI OCR**\
+    Détermine quelle version de la reconnaissance de texte par IA de DocBits lit vos documents. Outre les versions numérotées (**1\_2**, **2\_0**, **2\_1**), vous pouvez choisir **Nexus** ou **Nexus Classic**.
+
+    * **Nexus** est la nouvelle version d’OCR. Elle lit le texte tel qu’il est imprimé. Un numéro de document comme `D-64372` est reconnu comme un seul élément.
+    * **Nexus Classic** lit les mêmes documents, mais traite la ponctuation, comme les traits d’union, comme des éléments distincts : `D-64372` devient alors `D - 64372`.
+
+    **Laquelle choisir ?** Utilisez **Nexus** pour les nouvelles configurations. Si vous avez déjà des règles d’extraction créées avec une version d’OCR antérieure, sélectionnez **Nexus Classic**. Vos règles existantes continuent alors de fonctionner exactement comme avant et vous n’avez pas à les recréer.
+
+    Vous pouvez aussi changer de version si les résultats ne correspondent pas à vos attentes ou pendant l’analyse de la qualité de l’OCR. Survolez l’icône d’aide à côté de **Version AI OCR** pour afficher une courte explication dans l’application.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-fr.png" alt="Paramètres généraux de l’OCR : E-Texte, redressement DESKEW et version du moteur AI OCR."><figcaption><p>Paramètres généraux de l’OCR : E-Texte, redressement DESKEW et version du moteur AI OCR.</p></figcaption></figure>
 

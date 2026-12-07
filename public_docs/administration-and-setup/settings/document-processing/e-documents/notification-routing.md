@@ -2,7 +2,11 @@
 
 <figure><img src="../../../../.gitbook/assets/einvoice-notification-routing-es.png" alt="Rutas de notificación"><figcaption><p>Asignación de hallazgos de validación a agentes</p></figcaption></figure>
 
-La página **Enrutamiento de notificaciones** (**Documentos electrónicos → Acciones**) asigna los hallazgos de validación a los **agentes de AI Workforce**. Cada hallazgo bloqueante activa exactamente un agente: aquel cuyo prefijo de código coincide más. Todo lo que no coincida recae en el agente de notificación al proveedor predeterminado.
+Cuando una factura electrónica entrante no supera la validación, DocBits puede notificar el problema al proveedor. **Enrutamiento de notificaciones** le permite decidir qué agente de notificación (un agente de AI Workforce que prepara el mensaje) gestiona cada tipo de hallazgo, de modo que, por ejemplo, los problemas de datos bancarios y los de NIF-IVA reciban cada uno un mensaje adecuado.
+
+Ábrala en **Ajustes** → **Procesamiento de documentos** → **Documentos electrónicos** → **Enrutamiento de notificaciones**. Solo surte efecto cuando **Validar facturas electrónicas entrantes** está activado en los [ajustes de Documentos electrónicos](README.md).
+
+Cada hallazgo bloqueante activa exactamente un agente: aquel cuyo prefijo de código de hallazgo coincide de forma más específica (el prefijo coincidente más largo). Por ejemplo, un código de hallazgo que empieza por un prefijo de reglas de negocio alemanas lo gestiona la ruta de **Reglas de negocio alemanas**. Un hallazgo que no coincide con ninguna ruta va al agente de notificación al proveedor predeterminado.
 
 ## Rutas de notificación
 
@@ -16,7 +20,11 @@ Elija quién gestiona cada tipo de problema de factura. Todo lo que no figure va
 | **Comprobaciones de NIF-IVA** | Hallazgos sobre el formato del NIF-IVA. |
 | **Todo lo demás** | El respaldo predeterminado para todo lo no coincidente. |
 
-Para cada ruta, elija el agente responsable en el menú desplegable. **Avanzado (reglas de código personalizadas)** permite enrutar por un código de hallazgo exacto cuando necesita un control más fino.
+Para cada ruta, elija el agente responsable en el menú desplegable. **Avanzado (reglas de código personalizadas)** permite enrutar por un código de hallazgo exacto cuando necesita un control más fino que el de las rutas anteriores.
+
+{% hint style="warning" %}
+Compruebe la asignación antes de cambiarla: si una ruta apunta al agente equivocado, los proveedores reciben un mensaje que no se corresponde con el problema.
+{% endhint %}
 
 ## Agentes disponibles
 
@@ -29,6 +37,6 @@ La sección **Agentes disponibles** es un registro de solo lectura de los agente
 | **Notificación de proveedor predeterminada** | Correo genérico de notificación al proveedor; el agente comodín cuando ningún agente más específico coincide. |
 | **Banking Bot** | Plantilla especializada para hallazgos de datos de pago (correcciones de IBAN/BIC). |
 | **Tax Bot** | Notificación al proveedor específica para NIF-IVA. |
-| **Compliance Bot** | Gestiona los hallazgos de cumplimiento. |
+| **Compliance Bot** | Agente de notificación para hallazgos relacionados con el cumplimiento normativo. |
 
-Cada agente muestra su tarea de Celery y los prefijos de código de hallazgo que gestiona de forma predeterminada.
+Cada agente muestra también los prefijos de código de hallazgo que gestiona de forma predeterminada.

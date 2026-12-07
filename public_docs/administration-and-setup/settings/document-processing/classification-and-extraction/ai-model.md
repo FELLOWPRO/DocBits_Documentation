@@ -3,31 +3,31 @@
 ## Descripción general
 
 La opción **AI Model** permite definir qué modelo de IA se usa de forma predeterminada para la **extracción de campos** y la **extracción de tablas** durante el procesamiento de documentos.\
-Use el selector de modelo actual y la tabla de preferencias de plantilla para revisar la configuración de la organización y las anulaciones. Para los costes, consulte la información disponible en su entorno y las condiciones de su suscripción.
+La elección del modelo afecta a la calidad de la extracción, al tiempo de procesamiento y al coste en tokens. Los costes dependen de las condiciones de su suscripción.
 
 ## Cómo acceder
 
-1.  Vaya a **Settings** → **Document Types** → **Classification and Extraction** → **General**
+1.  Vaya a **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="../../../../.gitbook/assets/site-complete-global-ai-model-options-es.png" alt="Ajustes de extracción actuales y menú AI Model: Full, Fast, Nexus, Nexus Flash, Auto y Auto Nexus. Los valores privados de la tabla están ocultos; no se ha seleccionado ningún modelo ni eliminado preferencias."><figcaption><p>Ajustes de extracción actuales y menú AI Model: Full, Fast, Nexus, Nexus Flash, Auto y Auto Nexus. Los valores privados de la tabla están ocultos; no se ha seleccionado ningún modelo ni eliminado preferencias.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/site-complete-global-ai-model-options-es.png" alt="La sección Extraction de los ajustes de Classification and Extraction con el menú AI Model abierto"><figcaption><p>El menú <strong>AI Model</strong> en los ajustes de Extraction.</p></figcaption></figure>
 2.  Despliegue **Extraction** y localice la opción **AI Model**.
 
 
 
 ## Opciones de modelo de IA
 
-El menú actual ofrece **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** y **Auto Nexus**. Son nombres de niveles de producto. Las opciones disponibles, los modelos subyacentes y los costes por token pueden cambiar; compruebe la información de su entorno actual y las condiciones de su suscripción en lugar de fiarse de un nombre histórico de modelo de proveedor o de un precio fijo.
+El menú actual ofrece **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** y **Auto Nexus**. Son nombres de niveles de producto, no nombres de modelos de proveedor. Las opciones disponibles, los modelos subyacentes y los costes por token pueden cambiar, así que consulte las condiciones de su suscripción para conocer los costes actuales.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-six-model-options-en-20261031.png" alt="Menú desplegable AI Model actual con Full, Fast, Nexus, Nexus Flash, Auto y Auto Nexus"><figcaption><p>Detalle de los seis niveles de extracción en el menú actual del entorno de desarrollo. Abrir y cerrar el menú dejó la selección existente sin cambios.</p></figcaption></figure>
-
-| Opción | Qué comprobar con documentos representativos |
+| Opción | Cuándo usarla |
 | --- | --- |
-| **Full** | Resultados de extracción en diseños complejos, tiempo de procesamiento y coste. |
-| **Fast** | Resultados y tiempo de procesamiento en documentos del día a día; el nombre no es una garantía para todos los documentos. |
-| **Nexus** | Compare esta opción alternativa con la misma muestra de documentos. |
-| **Nexus Flash** | Compruebe tanto la calidad como la latencia en sus diseños reales. |
-| **Auto** | Compruebe los resultados y los costes de la selección automática. |
-| **Auto Nexus** | Compruebe los resultados y los costes de la opción de selección automática de Nexus. |
+| **Full** | Diseños complejos en los que la calidad de la extracción es lo más importante; compruebe el tiempo de procesamiento y el coste. |
+| **Fast** | Documentos del día a día en los que importa la velocidad; el nombre no es una garantía para todos los documentos. |
+| **Nexus** | Nivel alternativo; compárelo con la misma muestra de documentos antes de cambiar. |
+| **Nexus Flash** | Variante más rápida del nivel Nexus; compruebe tanto la calidad como la latencia en sus diseños. |
+| **Auto** | DocBits selecciona un nivel automáticamente; compruebe los resultados y los costes. |
+| **Auto Nexus** | Selección automática dentro de los niveles Nexus; compruebe los resultados y los costes. |
+
+Las reglas exactas de selección de las opciones automáticas no se describen aquí. Antes de cambiar el modelo, ejecute la misma muestra de documentos representativos con cada candidato.
 
 Cuando la plantilla de extracción actual no tiene anulación, su ajuste de modelo recurre a la configuración de la organización. Un valor específico de proveedor sin definir no significa de forma universal Fast. Compare una muestra fija antes de cambiar de modelo; un cambio de modelo por sí solo no garantiza la validación de campos, la conciliación con pedidos, la aprobación ni un export correcto.
 
@@ -61,8 +61,8 @@ Antes de que un administrador elimine una entrada, debe identificar su plantilla
 
 
 
-Tras la eliminación, el procesamiento posterior lee la configuración de organización aplicable y los valores de reserva de esta plantilla. Otras plantillas asociadas al mismo proveedor pueden conservar anulaciones independientes. La eliminación no reprocesa automáticamente documentos históricos. Para esta guía no se ha eliminado ninguna entrada ni se ha realizado la extracción resultante.
+Tras la eliminación, el procesamiento posterior lee la configuración de organización aplicable y los valores de reserva de esta plantilla. Otras plantillas asociadas al mismo proveedor pueden conservar anulaciones independientes. La eliminación no reprocesa automáticamente documentos históricos.
 
 ## Ajustes y anulaciones
 
-Structured Output tiene un ajuste de organización/plantilla propio, separado del nivel de modelo. Cámbielo en More options del documento; la confirmación guarda la anulación y reinicia ese documento. Los indicadores de la lista de ajustes son de solo lectura. Eliminar una entrada de preferencia puede quitar varias anulaciones a la vez. [Structured Output para tablas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Structured Output es un ajuste independiente del nivel de modelo. Cámbielo en **More options** del documento; al confirmar se guarda la anulación y se reinicia ese documento. Los indicadores de la lista de ajustes son de solo lectura. Eliminar una entrada de preferencia puede quitar varias anulaciones a la vez. Consulte [Structured Output para tablas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

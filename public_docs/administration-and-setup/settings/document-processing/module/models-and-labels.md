@@ -4,6 +4,8 @@
 
 La opción **Models & Labels** desbloquea el área de **AI Models** en DocBits. Cuando está activada, aparece una pestaña adicional **AI Models** en la página de configuración **Classify & Extract**, donde puede gestionar los modelos de IA personalizados que se usan para reconocer y extraer datos de sus documentos.
 
+Un **modelo** es aquí un modelo de IA personalizado que su organización utiliza para reconocer y extraer datos de sus propios tipos de documentos, además de los modelos integrados. Para los demás ajustes de extracción, consulte [Classification and Extraction](../classification-and-extraction/README.md) y [AI Model](../classification-and-extraction/ai-model.md).
+
 Esta opción está **desactivada de forma predeterminada**.
 
 ### ¿Qué hace?
@@ -15,20 +17,16 @@ Esta opción está **desactivada de forma predeterminada**.
 Esta opción controla el acceso a la **gestión de modelos de IA personalizados**. Está pensada para organizaciones que entrenan o mantienen sus propios modelos de extracción.
 {% endhint %}
 
-### Beneficios
-
-* **Extracción personalizada**: Gestione modelos de IA adaptados a sus propios tipos de documentos.
-* **Mejor reconocimiento con el tiempo**: Mantenga los modelos que impulsan la detección de campos.
-* **Sin estorbar**: La pestaña AI Models solo aparece para las organizaciones que la necesitan.
-
 ### Cómo usarla
 
 1. Vaya a **Configuración**.
 2. Seleccione **Procesamiento de documentos**.
-3. Seleccione **Módulo**.
+3. Seleccione **Módulo** y abra **Document Integration**.
 4. Abra la sección **Tipo de documento**.
 5. Busque **Models & Labels** y active el interruptor.
-6. La pestaña **AI Models** aparece entonces en la página **Classify & Extract**, donde puede gestionar sus modelos personalizados.
+6. La pestaña **AI Models** aparece entonces en la página **Classify & Extract** (**Settings → Document Processing → Classify & Extract**), donde puede gestionar sus modelos personalizados.
+
+Solo los administradores pueden cambiar los ajustes de los módulos.
 
 ### Cuándo usar esta función
 

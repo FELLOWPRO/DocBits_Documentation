@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ documenta ejemplos de asignación para facturas, notas de débito y notas de crédito. El gestor de reglas puede utilizar reglas y expresiones `conflict_resolution` configuradas para determinar las acciones de procesamiento. Esta documentación no acredita que exista una plantilla predefinida desplegada en su entorno.
 
-Las asignaciones de campos, los tipos de transacción y las decisiones del flujo deben configurarse para la integración Infor M3/LN correspondiente. Los ejemplos explican esa configuración; no garantizan resultados exactos, una integración sin ajustes ni el cumplimiento de normas financieras internacionales.
+Las asignaciones de campos, los tipos de transacción y las decisiones del flujo deben configurarse para la integración Infor ERP / SAP correspondiente. Los ejemplos explican esa configuración; no garantizan resultados exactos, una integración sin ajustes ni el cumplimiento de normas financieras internacionales.
 
 ### Áreas de configuración
 
 * **Asignación:** Defina los campos de origen y destino de cada tipo de transacción y verifique los datos resultantes.
 * **Personalización:** Configure las reglas del flujo de negocio y del proceso de aprobación.
 * **Automatización:** Automatice únicamente las decisiones cubiertas expresamente por las reglas y expresiones activas.
-* **Integración:** Compruebe la asignación de exportación y los requisitos del sistema Infor M3/LN de destino.
+* **Integración:** Compruebe la asignación de exportación y los requisitos del sistema Infor ERP / SAP de destino.
 * **Cumplimiento:** Revise por separado los requisitos contables y fiscales; la configuración no garantiza por sí sola el cumplimiento legal.
 
 ## Casos ilustrativos de resolución de conflictos
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+Los siguientes casos son asignaciones configuradas a modo de ilustración, no una plantilla predeterminada cuyo despliegue se haya verificado. Las páginas de cada caso solo repiten la nota breve y remiten a esta página. Los casos que aprueban una desviación pueden asignarla de otra forma, por ejemplo conservando el precio del PO y contabilizando la diferencia como cargo de línea (casos 4 y 5) o asumiendo los valores aprobados de la factura (casos 8b y 9b); cuál se aplica depende de sus reglas. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
 
 ### [Casos 1, 2 y 3: Cantidad y precio unitario dentro de tolerancia](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ El siguiente escenario es un ejemplo de asignación configurada, no una plantill
 
 **Acción ilustrativa:** La asignación ilustrativa utiliza el cargo de cabecera del PO o el aprobado. Cualquier nota separada depende del tratamiento configurado.
 
-### [Líneas de impuestos](tax-lines.md "mention")
+### [Líneas de impuestos](tax-lines.md)
 
 **Escenario:** Los importes de impuestos de la factura y del PO difieren.
 

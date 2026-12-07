@@ -1,29 +1,10 @@
 # Clasificación y extracción
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output para tablas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## ¿Qué ajuste actúa en qué paso del proceso?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-es-20261028.png" alt="Del archivo al dato reconocido: vea por separado el tipo de documento, la fuente de datos y la ruta de extracción."><figcaption><p>Vea por separado el tipo de documento, la fuente de datos y la ruta de extracción. El diagrama es esquemático; el comportamiento real lo determinan los ajustes activos de su organización.</p></figcaption></figure>
-
-La clasificación responde a la pregunta **“¿Qué tipo de documento es este?”**. La extracción responde **“¿Qué valores contiene?”**. Los ajustes de esta página afectan a distintos puntos del procesamiento y no deben entenderse como un único interruptor de IA.
-
-1. **Preparar la entrada:** en los PDF se puede usar el texto existente o el OCR; los documentos electrónicos compatibles pueden aportar valores estructurados. Una división activada puede separar un documento entrante según el código de barras o los criterios QR configurados.
-2. **Determinar el tipo de documento:** las reglas de clasificación y los modelos asignan los documentos a un tipo y, si es necesario, a un subtipo. Esta asignación debe distinguirse de la posterior extracción de campos y tablas.
-3. **Extraer los valores:** las tablas pueden seguir rutas distintas según la configuración y las reglas guardadas aplicables. Los campos de cabecera tienen sus propios indicadores de origen. Por tanto, el modelo de IA seleccionado por sí solo no explica cada fila ni cada valor de campo.
-4. **Trazar el resultado:** en la pantalla de validación, compruebe qué pestaña de tabla contiene las filas y qué indicador de origen tiene un campo de cabecera. Si falta un paso de procesamiento, lea los logs del documento antes de cambiar ajustes.
-
-### Distinguir entre ruta de reglas y ruta de IA
-
-Las reglas de tabla guardadas adecuadas pueden determinar la extracción de la tabla para la plantilla o el proveedor correspondiente. Sin reglas adecuadas, se puede usar la ruta de IA cuando la extracción de tablas por IA está activada. Las columnas individuales pueden tener sus propias opciones de IA. Que un campo de cabecera tenga una fuente de IA no significa que toda la tabla provenga de la IA.
-
-La guía de diagnóstico [¿Qué ruta de extracción se utilizó?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explica pestañas, identificadores de origen y protocolos. La página [AI model](ai-model.md) explica el estándar de la organización y las anulaciones relacionadas con la plantilla.
-
-<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Clasificación y extracción con General, Classification Rules y AI Models, además de Document Splitting y Document Processing"><figcaption><p>General contiene los ajustes de procesamiento. AI Models es visible aquí porque el módulo está habilitado; sus modelos de clasificación personalizados son independientes del selector de nivel de extracción. El patrón de código de barras guardado está oculto.</p></figcaption></figure>
-
 ## Descripción general
 
-En los ajustes de **Classification and Extraction** puede:
+**Classification and Extraction** controla cómo reconoce DocBits qué tipo de documento ha recibido (clasificación) y cómo lee de él los valores y las tablas (extracción). Los administradores lo utilizan para ajustar la división, la extracción de tablas, la comparación de importes y la asignación automática del tipo de documento para toda la organización. Los cambios afectan a los documentos que se procesen después.
+
+En estos ajustes puede:
 
 * Controlar cómo se **dividen** los documentos cargados y cuántas páginas se procesan
 * Configurar el **formato de importes** para la comparación de importes
@@ -42,7 +23,30 @@ La página tiene **General** y **Classification Rules**, además de **AI Models*
 
 ## Acceder a los ajustes de Classification and Extraction
 
-Vaya a **Settings → Document Types → Classification and Extraction**.
+Vaya a **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## ¿Qué ajuste actúa en qué paso del proceso?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-es-20261028.png" alt="Proceso desde el archivo hasta el dato reconocido: entrada, tipo de documento, valores extraídos y resultado"><figcaption><p>Clasificación y extracción en cada paso del proceso. El diagrama es esquemático; el comportamiento real lo determinan los ajustes activos de su organización.</p></figcaption></figure>
+
+La clasificación responde a la pregunta **“¿Qué tipo de documento es este?”**. La extracción responde **“¿Qué valores contiene?”**. Los ajustes de esta página afectan a distintos puntos del procesamiento y no deben entenderse como un único interruptor de IA.
+
+1. **Preparar la entrada:** en los PDF se puede usar el texto existente o el OCR; los documentos electrónicos compatibles pueden aportar valores estructurados. Una división activada puede separar un documento entrante según el código de barras o los criterios QR configurados.
+2. **Determinar el tipo de documento:** las reglas de clasificación y los modelos asignan los documentos a un tipo y, si es necesario, a un subtipo. Esta asignación debe distinguirse de la posterior extracción de campos y tablas.
+3. **Extraer los valores:** las tablas pueden seguir rutas distintas según la configuración y las reglas guardadas aplicables. Los campos de cabecera tienen sus propios indicadores de origen. Por tanto, el modelo de IA seleccionado por sí solo no explica cada fila ni cada valor de campo.
+4. **Trazar el resultado:** en la pantalla de validación, compruebe qué pestaña de tabla contiene las filas y qué indicador de origen tiene un campo de cabecera. Si falta un paso de procesamiento, lea los logs del documento antes de cambiar ajustes.
+
+### Distinguir entre ruta de reglas y ruta de IA
+
+Las reglas de tabla guardadas adecuadas pueden determinar la extracción de la tabla para la plantilla o el proveedor correspondiente. Sin reglas adecuadas, se puede usar la ruta de IA cuando la extracción de tablas por IA está activada. Las columnas individuales pueden tener sus propias opciones de IA. Que un campo de cabecera se haya rellenado con IA no significa que la tabla también se haya extraído con IA; los campos de cabecera y las tablas se deciden por separado.
+
+La guía de diagnóstico [¿Qué ruta de extracción se utilizó?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explica pestañas, identificadores de origen y protocolos. La página [AI model](ai-model.md) explica el estándar de la organización y las anulaciones relacionadas con la plantilla.
+
+<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Clasificación y extracción con General, Classification Rules y AI Models, además de Document Splitting y Document Processing"><figcaption><p>General contiene los ajustes de procesamiento. AI Models es visible aquí porque el módulo está habilitado; sus modelos de clasificación personalizados son independientes del selector de nivel de extracción.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Los ajustes de aquí se aplican a toda la organización y a los documentos que se procesen después. Reinicie un documento para volver a extraerlo con un ajuste modificado.
+{% endhint %}
 
 ## General
 
@@ -55,7 +59,7 @@ La pestaña **General** agrupa los ajustes en secciones plegables. La mayoría d
 * **Do not split uploaded documents** – el valor predeterminado; el documento se procesa como un solo archivo.
 * **Split by Barcode/QR-Code** – el documento se divide en cada código de barras detectado.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la división por código de barras y código QR, los tipos de código de barras seleccionados y el campo Barcode Pattern oculto"><figcaption><p>Revise el método de división y los tipos de código de barras antes de cambiarlos. El patrón específico de la organización está oculto; no se ha modificado ningún valor.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la división por código de barras y código QR, los tipos de código de barras seleccionados y el campo Barcode Pattern oculto"><figcaption><p>Revise el método de división y los tipos de código de barras antes de cambiarlos.</p></figcaption></figure>
 
 Cuando se selecciona **Split by Barcode/QR-Code**, aparecen dos campos más:
 
@@ -81,10 +85,13 @@ Dos interruptores controlan cómo se comparan los importes con los datos maestro
 
 <figure><img src="../../../../.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting con Allow Rounding During Amount Comparison y Require Exact Match for Amount Comparison"><figcaption><p>Los dos interruptores de comparación de importes aparecen desactivados en este ejemplo. Inspeccione la política prevista antes de cambiar cualquiera de los dos.</p></figcaption></figure>
 
-* **Allow Rounding During Amount Comparison** – si está activado, se permite una tolerancia de ±0.5. Si está desactivado, se aplica ±0.05.
-* **Require Exact Match for Amount Comparison** – si está activado, los importes deben coincidir exactamente, con tolerancia cero. Si está desactivado, se aplica ±0.05.
+| Allow Rounding | Require Exact Match | Diferencia permitida al comparar importes |
+| --- | --- | --- |
+| desactivado | desactivado | ±0.05 (comportamiento predeterminado) |
+| activado | desactivado | ±0.5 |
+| desactivado | activado | ninguna, los importes deben coincidir exactamente |
 
-Solo uno de los dos interruptores puede estar activo a la vez; activar uno desactiva el otro.
+Solo uno de los dos interruptores puede estar activo a la vez; activar uno desactiva el otro. Elija la coincidencia exacta solo si sus datos maestros y sus pedidos contienen los mismos importes hasta el céntimo.
 
 ### Table Extraction
 
@@ -99,7 +106,7 @@ Solo uno de los dos interruptores puede estar activo a la vez; activar uno desac
 
 Puede extraer tablas de los documentos activando **Table Extraction** o **AI Table Extraction**. Una tabla entrenada (ya sea basada en IA o manual) siempre está vinculada a un proveedor concreto.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controles de extracción para la extracción de tablas por reglas y por IA, el modo de visión, la extracción estructurada, los campos ocultos y el selector de modelo de IA"><figcaption><p>El selector de nivel de extracción está dentro de General → Extraction. La cabecera de la tabla de anulación por proveedor se muestra debajo; los datos de las filas existentes están ocultos y no se ha cambiado ningún ajuste.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controles de extracción para la extracción de tablas por reglas y por IA, el modo de visión, la extracción estructurada, los campos ocultos y el selector de modelo de IA"><figcaption><p>El selector de nivel de extracción está dentro de General → Extraction.</p></figcaption></figure>
 
 **Table Extraction:** activa la extracción de tablas basada en reglas. Las tablas se entrenan por proveedor en la pantalla de validación (*Go to table extraction view*).\
 Más información sobre el entrenamiento [aquí](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
@@ -113,9 +120,11 @@ Más información sobre el entrenamiento [aquí](../../../setup/document-trainin
 * **Hybrid (text and images)** – la capa de texto y la imagen de la página se combinan en la misma solicitud.
 * **Auto (decided per document)** – DocBits elige la entrada de solo texto o híbrida para cada documento.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Desplegable Vision actual en inglés con Off (text only), Images only, Hybrid (text and images) y Auto (decided per document)"><figcaption><p>Los cuatro modos de entrada en el menú English Dev actual. El menú se abrió y se cerró sin seleccionar otro modo; no se ejecutó ninguna extracción.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Desplegable Vision actual en inglés con Off (text only), Images only, Hybrid (text and images) y Auto (decided per document)"><figcaption><p>Los cuatro modos de entrada.</p></figcaption></figure>
 
 **Use Structured Extraction (AI):** el interruptor establece el valor predeterminado de salida estructurada de la organización. Las columnas solicitadas dependen de la selección de tres estados de Use AI; las anulaciones de plantilla y el entrenamiento del proveedor también influyen. Lea la [guía completa de configuración, vista previa y ejemplo](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) para Structured Output para tablas.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-es-20261104.png" alt="Controles actuales de Extraction. Structured Output está desactivado en esta configuración existente, por lo que no se muestra ninguna vista previa del esquema."><figcaption><p>Controles actuales de Extraction. Structured Output está desactivado en esta configuración existente, por lo que no se muestra ninguna vista previa del esquema.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** si está activado, DocBits puede extraer elementos de coste de las tablas a nivel de línea y clasificarlos en consecuencia.\
 Explicación detallada disponible [aquí](table-extraction-for-costing-element.md).
@@ -166,7 +175,7 @@ Cada interruptor de esta sección se guarda como una preferencia de la organizac
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | nombre del nivel: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (se establece con el selector AI Model; los valores técnicos almacenados los gestiona DocBits) |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | cadena de versión |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -193,7 +202,7 @@ La pestaña **Classification Rules** lista las reglas que asignan un tipo de doc
 
 Cambie a la pestaña haciendo clic en **Classification Rules** en la parte superior de la página.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add y las cabeceras de la tabla de reglas"><figcaption><p>Busque reglas existentes o elija Add para preparar una regla. Las filas de reglas existentes están ocultas; este no es un ejemplo de lista vacía.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add y las cabeceras de la tabla de reglas"><figcaption><p>Busque reglas existentes o elija Add para preparar una regla.</p></figcaption></figure>
 
 La tabla tiene una fila por regla con estas columnas:
 
@@ -210,7 +219,7 @@ El campo de búsqueda situado encima de la tabla filtra todas las columnas, incl
 
 1.  Haga clic en **Add** encima de la tabla.
 
-    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Diálogo Configure classification Rule vacío con Pattern, Show help, Type, organización, tipo de documento, Cancel y Save"><figcaption><p>Add abre este formulario de regla vacío. Compruebe el patrón y el tipo de destino antes de Save; Cancel lo cierra sin crear ninguna regla.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Diálogo Configure classification Rule vacío con Pattern, Show help, Type, organización, tipo de documento, Cancel y Save"><figcaption><p>Add abre este formulario de regla vacío.</p></figcaption></figure>
 2. Rellene los campos:
    * **Pattern** (obligatorio) – la regex que busca la regla.
    * **Type** (obligatorio) – **Barcode** o **E-Mail**. Esto decide contra qué nombre de origen se compara el patrón.
@@ -291,9 +300,9 @@ Haga clic en el icono del lápiz de una fila de etiqueta para abrir el diálogo 
 
 ## Páginas relacionadas
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output para tablas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – los seis niveles de extracción y cómo obtiene un proveedor su propio modelo
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-es-20261104.png" alt="Controles actuales de Extraction. Structured Output está desactivado en esta configuración existente, por lo que no se muestra ninguna vista previa del esquema. No se ha cambiado ningún ajuste de extracción."><figcaption><p>Controles actuales de Extraction. Structured Output está desactivado en esta configuración existente, por lo que no se muestra ninguna vista previa del esquema. No se ha cambiado ningún ajuste de extracción.</p></figcaption></figure>

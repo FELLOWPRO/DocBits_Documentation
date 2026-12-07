@@ -93,7 +93,7 @@ Con **Comportamiento predeterminado**, las tareas abiertas siguen abiertas cuand
 ### Cómo usarla
 
 1. Vaya a **Ajustes**.
-2. Seleccione **Procesamiento de documentos**.
+2. Seleccione **Procesamiento de documentos** (grupo **Procesamiento de documentos** de la barra lateral).
 3. Seleccione **Módulo**.
 4. Abra la sección **Tipo de Documento**.
 5. Active **Tareas y notificaciones**.

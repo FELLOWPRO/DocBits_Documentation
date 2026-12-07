@@ -4,6 +4,8 @@ Lo que ocurre con la tabla de líneas de detalle cuando un documento se aprueba 
 
 ## Dos tipos de exportación
 
+Los nombres de los métodos de exportación de la tabla son los identificadores técnicos de los tipos de exportación que configura en [Exportar](export.md). Los métodos JSON/XML (webhook, SFTP) envían la tabla tal cual. Los métodos de Infor envían lo que DocBits deriva de ella para el ERP.
+
 | Método de exportación | Qué se envía de la tabla |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | La tabla tal como está en la pantalla de validación: todas las [columnas de tabla](../global-settings/document-types/table-columns/README.md) no ocultas de todas las filas, con valor, valor formateado y confianza. |
@@ -27,7 +29,7 @@ Para que la coincidencia de PO funcione, la tabla debe tener las columnas predet
 
 Antes de que un documento pueda aprobarse, DocBits comprueba la tabla:
 
-1. Toda columna marcada como **Obligatoria** (*Is Required*, en Configuración → Tipos de documentos → Columnas de tabla) debe tener un valor en todas las filas.
+1. Toda columna marcada como **Obligatoria** (*Is Required*; **Configuración → Tipos de documentos → Columnas de tabla**) debe tener un valor en todas las filas.
 2. Toda fila debe superar la **comprobación del total de línea**: `total = cantidad × precio unitario + cargos − descuento` con una tolerancia de 0,02. Las filas que fallan se marcan; el mensaje indica el valor esperado y el real.
 3. La **suma de los totales de línea** se compara con el importe neto de la cabecera. Una diferencia es una advertencia y no bloquea la aprobación.
 
@@ -43,7 +45,9 @@ Detalles de los mensajes: [Solución de problemas de extracción de tablas](../.
 
 ## Comprobar antes de aprobar
 
-Los partners y el soporte con acceso a la API o al MCP pueden solicitar la carga útil de la exportación de un documento antes de enviarla: la herramienta MCP `get_export_preview(doc_id)` devuelve exactamente lo que la exportación va a enviar: `receipt_lines`, `cost_lines` y `tax_lines` en las exportaciones a Infor, `tables` en las exportaciones JSON. Úsala cuando el ERP informe de líneas que faltan: si `receipt_lines` está vacío, la factura no se emparejó con una PO; si `cost_lines` está vacío, no existe registro contable.
+Si el ERP informa de líneas que faltan, pida al soporte o a su partner de DocBits que compruebe la carga útil de la exportación del documento antes de enviarla. Muestra exactamente lo que la exportación va a enviar: `receipt_lines`, `cost_lines` y `tax_lines` en las exportaciones a Infor, `tables` en las exportaciones JSON. Si `receipt_lines` está vacío, la factura no se emparejó con una PO; si `cost_lines` está vacío, no existe registro contable.
+
+_Para partners con acceso a la API o al MCP: la herramienta MCP `get_export_preview(doc_id)` devuelve esta carga útil._
 
 ## Páginas relacionadas
 

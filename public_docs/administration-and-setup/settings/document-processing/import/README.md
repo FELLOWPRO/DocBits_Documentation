@@ -2,7 +2,13 @@
 
 ## Descripción general
 
-Para crear una conexión se necesita una cuenta de administrador. Use **Import** para configurar la importación automática de documentos desde un servidor FTP/SFTP, un buzón conectado o la dirección de correo entrante de DocBits. Compruebe la organización y el entorno actuales antes de introducir los datos de conexión.
+Use **Import** para configurar cómo llegan los documentos a DocBits automáticamente, sin carga manual: desde un servidor FTP/SFTP, desde un buzón conectado o por correo electrónico a la dirección entrante de DocBits. Para crear una conexión se necesita una cuenta de administrador. Compruebe la organización y el entorno actuales antes de introducir los datos de conexión.
+
+| Si sus documentos... | Use |
+| --- | --- |
+| se depositan como archivos en un servidor FTP, FTPS o SFTP | [FTP Import](#ftp-import) |
+| llegan a un buzón de su propiedad (IMAP o Microsoft 365) | [Email Import](#email-import) |
+| pueden enviarse sin más a una dirección de DocBits por remitentes aprobados | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-es-20261109.png" alt="Página de ajustes Import con el diagrama Import Pipeline, la lista FTP Import con un botón New y la lista Email Import con un botón New"><figcaption><p>La página Import: el diagrama Import Pipeline de solo lectura, la lista FTP Import y la lista Email Import, cada una con su propio botón <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ Para crear una conexión se necesita una cuenta de administrador. Use **Import**
 1. Vaya a **Settings** → **Document Processing** → **Import**.
 2. Despliegue la sección necesaria. **FTP Import** y **Email Import** tienen cada una su propio botón **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-La página Import actual contiene **Import Pipeline**, **FTP Import**, **Email Import** y, cuando está habilitada, **Inbound Emails**. El recorte de páginas, los plazos de pago predeterminados y los campos de patrón de fecha no son controles de esta vista Import.
+**Import Pipeline** es un diagrama de solo lectura de la topología de enrutamiento FTP/SFTP, incluidas las regiones de origen y destino. Revise cualquier aviso mostrado antes de cambiar una conexión. La pestaña de pipeline **Email** muestra actualmente un mensaje de próxima disponibilidad.
 
-**Import Pipeline** muestra la topología de enrutamiento FTP/SFTP, incluidas las regiones de origen y destino. Revise cualquier aviso mostrado antes de cambiar una conexión. La pestaña de pipeline **Email** muestra actualmente un mensaje de próxima disponibilidad; no muestra ningún diagrama de procesamiento de correo.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabla FTP Import con el botón New y columnas para tipo, servidor, nombre de usuario, puerto, suborganización y directorio"><figcaption><p>Use New en FTP Import para añadir una conexión de servidor. En este ejemplo, las filas de conexiones existentes están ocultas.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ El menú **Actions** de la conexión guardada ofrece:
 
 Las pruebas, la activación, la edición y la eliminación afectan a una conexión real. Verifique la fila y la organización seleccionadas antes de usarlas.
 
-## **Email Import**
+## Email Import
 
 Un buzón conectado es distinto de la dirección de correo entrante de DocBits que se describe en el tutorial siguiente. Elija el método que se ajuste a su proceso.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabla Email Import con New, el icono del registro de importación y columnas de configuración del buzón"><figcaption><p>Use New para una conexión de buzón o el icono de registro para revisar las importaciones. En este ejemplo, las filas de conexiones existentes y el enlace informativo están ocultos.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Solo se importarán documentos con los siguientes tipos de archivo:
+{% hint style="warning" %}
+**Note**: Solo se importarán documentos con los siguientes tipos de archivo.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -151,11 +157,12 @@ Inbox de correo y resolución de errores
 
 Algunas etiquetas nativas del producto pueden permanecer en otro idioma. Se conservan los identificadores técnicos de los campos.
 
-En ajustes e importación, en este ejemplo utilizo la dirección entrante de DocBits. Un buzón conectado directamente es un método de importación distinto. Para esta formación, trabajo en una organización de demostración dedicada con facturas sintéticas. Las notificaciones permanecen desactivadas.
+El vídeo muestra la dirección entrante de DocBits (distinta de un buzón conectado) en una organización de demostración. Puntos clave:
 
-Primero compruebo la dirección de recepción mostrada y el alcance. La dirección pertenece exactamente a esta organización y a su entorno. Para otra empresa o un entorno de producción, siempre utilizo la dirección que se muestra realmente allí.
-
-Aquí restringo la Inbox a nuestro remitente de prueba aprobado. Solo selecciono la asignación a una suborganización si pertenece al proceso previsto. Guardo el ajuste y lo abro de nuevo. El remitente permitido se ha conservado; los correos de respuesta automática siguen desactivados en esta formación.
+* Compruebe la dirección de recepción mostrada. Pertenece exactamente a esta organización y a su entorno; utilice la dirección que se muestra allí.
+* Restrinja la Inbox a los remitentes aprobados, guarde y vuelva a abrir el ajuste para confirmar que se ha conservado la lista de remitentes.
+* En el registro, compruebe el asunto, el remitente y el archivo adjunto; después abra el documento creado y compare el nombre del archivo, el número de factura, el proveedor y el importe. Una importación correcta no dice nada sobre una aprobación ni sobre una contabilización en el ERP.
+* Ante un mensaje rechazado, busque en el registro de entrada con el filtro de errores. Los detalles indican la causa (por ejemplo, un remitente no aprobado). Compruebe la lista de remitentes y, ante errores técnicos, entregue al soporte el identificador de seguimiento y el mensaje de error en lugar de desencadenar la importación varias veces.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Remitente permitido guardado con las notificaciones desactivadas"><figcaption><p>Remitente permitido guardado con las notificaciones desactivadas</p></figcaption></figure>
 

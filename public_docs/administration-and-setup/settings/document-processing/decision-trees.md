@@ -6,7 +6,11 @@ Cómo crear un árbol de decisión en DocBits (condiciones, políticas, pruebas 
 
 ## Descripción general
 
-Los árboles de decisión son una función potente que permite automatizar el enrutamiento y el proceso de toma de decisiones a partir de reglas predefinidas. Esta función resulta especialmente útil en entornos complejos donde es necesario evaluar diversas condiciones para determinar el curso de acción correcto, como asignar precios, determinar cantidades o enrutar documentos.
+Un árbol de decisión es una tabla de reglas: describes condiciones sobre los campos del documento (por ejemplo, *Total Amount <= 1000*) y qué debe devolverse cuando se cumplen las condiciones (por ejemplo, un usuario o un grupo). DocBits evalúa las reglas para un documento y devuelve el resultado, de modo que puedes automatizar decisiones de enrutamiento y asignación sin programar scripts. Un uso habitual es elegir el grupo de aprobación de una factura según su importe.
+
+Los árboles de decisión se utilizan desde los flujos de trabajo: una tarjeta de flujo de trabajo puede pedir a un árbol de decisión un usuario o un grupo, por ejemplo para asignar una tarea. Consulta [Workflow](../../workflow/README.md).
+
+Abre la página desde **Settings → Document Processing → Decision Trees**. Solo los administradores pueden verla.
 
 #### Componentes principales
 
@@ -17,7 +21,7 @@ Los árboles de decisión son una función potente que permite automatizar el en
 
 #### Lista de árboles de decisión
 
-La lista de árboles de decisión muestra todos los árboles de decisión configurados. Ábrela desde **Settings → Document Processing → Decision Trees**.
+La lista de árboles de decisión muestra todos los árboles de decisión configurados.
 
 <figure><img src="../../../.gitbook/assets/site-extra-decision-trees-es.png" alt="Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía."><figcaption><p>Lista de árboles de decisión con los registros ocultos. La columna «Last Modified At» sigue en inglés y significa fecha de última modificación; las filas enmascaradas no indican una lista vacía.</p></figcaption></figure>
 
@@ -47,27 +51,55 @@ El Diseñador de árboles de decisión te permite configurar las reglas que rige
 
 ### **Componentes del Diseñador de árboles de decisión**
 
-* **Reglas**: Cada regla consta de condiciones y acciones.
+* **Select Decision Tree Policy**: Elige cómo se combinan varias reglas coincidentes en un único resultado. Es obligatorio; un árbol no se puede guardar sin una política. Consulta [Política del árbol de decisión](#política-del-árbol-de-decisión).
+* **Reglas**: Cada regla es una fila. Consta de condiciones y un resultado.
 * **Select Source**: Este menú desplegable te permite especificar el campo de origen que se evaluará.
 * **Select Operator**: Define el operador lógico (p. ej. `<=`, `>=`, `=`, `!=`) que se aplicará al campo de origen.
-* **Result**: Define el resultado o la acción que debe ejecutarse cuando se cumplan las condiciones.
+* **Result**: Define el resultado que se devuelve cuando se cumplen todas las condiciones de la fila. Para cada columna de resultado eliges un **Return Type**:
+
+| Return Type | Qué devuelve la regla |
+| --- | --- |
+| **Return Value** | Un valor fijo que escribes. |
+| **Return User** | Un usuario. Si se devuelven varios usuarios, solo se asigna el primero. |
+| **Return Group** | Un grupo. |
+| **Priority** | Un número de prioridad, utilizado por la política Priority. |
+| **Return Document Field** | El valor de un campo de documento seleccionado. |
+| **Set Document Field** | Escribe un valor en un campo de documento seleccionado. |
+
 * **Add New Row**: Te permite añadir reglas adicionales al árbol de decisión.
 
 ### Ejemplo de configuración de un árbol de decisión
 
 Este árbol de decisión evalúa el campo **Total Amount** y lo asigna a distintos grupos según condiciones predefinidas. Cada regla compara el importe total con un valor específico y, según qué condición sea verdadera, se devuelve el **Group** correspondiente.
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_total_amount.png" alt="Ejemplo de árbol de decisión con importe total"><figcaption></figcaption></figure>
+| Regla | Condición | Return Group |
+| ---- | --------- | ------------ |
+| 1 | Total Amount <= 1000 | GROUP_1 |
+| 2 | Total Amount <= 5000 | GROUP_2 |
+| 3 | Total Amount <= 20000 | GROUP_3 |
 
 Este árbol de decisión evalúa dos condiciones clave para determinar qué grupo debe asignarse: **Total Amount** y **Warehouse Status**. El árbol utiliza umbrales basados en el importe total para definir qué grupo se devuelve, con la distinción adicional de si el almacén está designado como "Warehouse Main", "Warehouse Sub" o "Not Warehouse Main".
 
 <figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Ejemplo de árbol de decisión con estado de almacén"><figcaption></figcaption></figure>
 
-Cada regla se evalúa de forma secuencial.
+Cómo se combinan varias reglas coincidentes depende de la política que elijas (véase más abajo). Ten en cuenta que, con el ejemplo anterior, un importe de 800 coincide con las tres reglas, por lo que la política decide qué grupo se devuelve.
 
 ## Política del árbol de decisión
 
-La política del árbol de decisión define cómo se procesan varias reglas dentro de un árbol de decisión. Puedes elegir entre varias políticas:
+La política del árbol de decisión define cómo se procesan varias reglas dentro de un árbol de decisión. Elige la política en **Select Decision Tree Policy**, en la parte superior del diseñador.
+
+| Si quieres... | Usa |
+| --- | --- |
+| Asegurarte de que solo pueda coincidir una regla y tratar cualquier otro caso como un error | [Único](decision-trees/unique-policy.md) |
+| Tomar la primera regla coincidente empezando por arriba | [En primer lugar](decision-trees/first-policy.md) |
+| Dar a cada regla una prioridad y tomar la mejor | [Prioridad](decision-trees/priority-policy.md) |
+| Sumar los valores de todas las reglas coincidentes | [Recaudar (Suma)](decision-trees/collect-sum-policy.md) |
+| Obtener el valor más pequeño o más grande, o el número de reglas coincidentes | [Recoger (Min/Max/Recuento)](decision-trees/collect-min-max-count-policy.md) |
+| Obtener los resultados de todas las reglas coincidentes como lista, en el orden de las reglas | [Regla Orden](decision-trees/rule-order-policy.md) |
+| Aceptar varias reglas coincidentes solo si todas devuelven el mismo resultado | [Cualquier](decision-trees/any-policy.md) |
+| Encontrar una cadena de dos aprobadores a través del solicitante | [Primero y adyacentes](decision-trees/first-and-adjacent-policy.md) |
+
+Puedes elegir entre estas políticas:
 
 * [Único](decision-trees/unique-policy.md)
 * [En primer lugar](decision-trees/first-policy.md)
@@ -77,6 +109,7 @@ La política del árbol de decisión define cómo se procesan varias reglas dent
 * [Regla Orden](decision-trees/rule-order-policy.md)
 * [Cualquier](decision-trees/any-policy.md)
 * [Primero y adyacentes](decision-trees/first-and-adjacent-policy.md)
+* **First & Next**: devuelve el resultado de la primera regla coincidente y el resultado de la regla situada directamente debajo.
 
 ## **Probar el árbol de decisión**
 

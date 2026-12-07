@@ -1,16 +1,31 @@
 # Procesamiento de documentos
 
-Los ajustes de **Procesamiento de documentos** determinan cómo DocBits lee, enriquece y exporta documentos. Abra **Ajustes** y elija el área que necesite en **Procesamiento de documentos**.
+Los ajustes de **Procesamiento de documentos** determinan cómo DocBits lee, clasifica, enriquece, valida y exporta documentos, y durante cuánto tiempo los conserva. Los encontrará en **Ajustes**, en el grupo **Procesamiento de documentos**.
 
-* [Configuración de OCR](ocr-settings.md): cómo se lee el texto de los documentos.
-* [Búsqueda de datos maestros](master-data-lookup.md): cómo se comparan los valores extraídos con sus datos maestros.
-* [Cálculo de fecha de vencimiento](due-date-calculation.md): cómo se calculan las fechas de vencimiento.
-* [Exportar](export.md): adónde y cómo se exportan los documentos procesados.
+La mayoría de las áreas cambian el comportamiento para **cada documento nuevo** de la organización. Compruebe un cambio primero con un documento de prueba y cambie una sola área cada vez para poder saber qué cambio tuvo qué efecto.
 
-Por ejemplo, abra **Configuración de OCR** para revisar **Configuración general del OCR**. El ajuste **Utilice E-Text si está disponible** utiliza el texto electrónico incrustado. El ajuste **Utilizar DESKEW si está disponible** endereza las páginas escaneadas. El ajuste **Versión AI OCR** selecciona la versión del motor de reconocimiento. Consulte [Configuración de OCR](ocr-settings.md) para conocer los controles en detalle.
+| Área | Para qué sirve | Cuándo cambiarla |
+| --- | --- | --- |
+| [Tipos de documentos](../global-settings/document-types/README.md) | Campos, tablas y opciones por tipo de documento. | Cuando un tipo de documento necesita otros campos o comportamiento. |
+| [Importar](import/README.md) | Importación automática por FTP/SFTP y correo electrónico. | Cuando los documentos deben llegar automáticamente. |
+| [Configuración de OCR](ocr-settings.md) | Cómo se lee el texto de los documentos. | Cuando falta texto o se lee de forma incorrecta. |
+| [Clasificación y extracción](classification-and-extraction/README.md) | Cómo se reconoce el tipo de documento y se extraen los valores. | Cuando los documentos se asignan al tipo equivocado o faltan valores. |
+| [Búsqueda de datos maestros](master-data-lookup.md) | Compara los valores extraídos con sus datos maestros. | Cuando los valores deben completarse o comprobarse con datos de referencia. |
+| [Listas de valores](list-of-values.md) | Listas de valores permitidos para los campos. | Cuando un campo solo debe aceptar valores definidos. |
+| [Gestión de reglas](rule-manager/README.md) | Reglas para resolver diferencias entre los datos de la factura y del pedido. | Cuando la correspondencia con el pedido o la exportación necesitan reglas de resolución propias. |
+| [Árboles de decisión](decision-trees.md) | Enrutamiento y decisiones basados en reglas. | Cuando los documentos deben enrutarse o valorarse según condiciones. |
+| [Documentos electrónicos](e-documents/README.md) | Validación de facturas electrónicas (por ejemplo, XRechnung, ZUGFeRD). | Cuando las facturas electrónicas entrantes deben comprobarse con las normas. |
+| [Cálculo de fecha de vencimiento](due-date-calculation.md) | Cómo se derivan las fechas de vencimiento y de descuento de las condiciones de pago. | Cuando las fechas de vencimiento difieren de sus condiciones de pago. |
+| [Exportar](export.md) | Adónde y cómo se exportan los documentos procesados. | Cuando los documentos deben salir de DocBits de otra forma. |
+| [Módulo](module/README.md) | Interruptores de los módulos opcionales, por ejemplo pedidos y finanzas. | Cuando un módulo debe activarse o desactivarse. |
+| [Caducidad de documentos](documents-expiry.md) | Durante cuánto tiempo se conservan los documentos antes de eliminarse. | Cuando cambian las reglas de conservación. |
 
-<figure><img src="../../../.gitbook/assets/ocr-general-20261207-es.png" alt="Ajustes generales de OCR en la interfaz española de DocBits con los controles de E-Text, DESKEW y versión de AI OCR"><figcaption><p>Los ajustes generales de OCR son un área del procesamiento de documentos. Los valores seleccionados dependen de su organización.</p></figcaption></figure>
+## Por dónde empezar cuando algo falla
 
-Otras áreas de esta sección son [Importar](import/README.md), [Clasificación y extracción](classification-and-extraction/README.md), [Gestión de reglas](rule-manager/README.md), [Listas de valores](list-of-values.md) y [Módulo](module/README.md).
-
-Si un ajuste no se comporta como se espera, compruébelo primero con un documento de prueba. Un cambio puede afectar a todos los documentos nuevos de la organización.
+| Qué quiere comprobar | Guía |
+| --- | --- |
+| Falta texto o se lee de forma incorrecta | [Configuración de OCR](ocr-settings.md) |
+| Un valor debe compararse con datos de referencia | [Búsqueda de datos maestros](master-data-lookup.md) o [Listas de valores](list-of-values.md) |
+| Una fecha de vencimiento es inesperada | [Cálculo de fecha de vencimiento](due-date-calculation.md) |
+| Un documento debe salir de DocBits | [Exportar](export.md) |
+| Una regla debe enrutar o cambiar un documento | [Árboles de decisión](decision-trees.md) |

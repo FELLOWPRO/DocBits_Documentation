@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-es.png" alt="Ajustes del cálculo de fecha de vencimiento"><figcaption><p>Ajustes del cálculo de fecha de vencimiento</p></figcaption></figure>
 
-La página **Cálculo de fecha de vencimiento** (**Procesamiento de documentos → Cálculo de fecha de vencimiento**) controla cómo DocBits calcula las fechas de vencimiento de las facturas, las fechas de vencimiento del descuento (Skonto) y las condiciones de pago a partir de los códigos de condiciones de pago encontrados en las facturas.
+La página **Cálculo de fecha de vencimiento** (**Ajustes → Procesamiento de documentos → Cálculo de fecha de vencimiento**) controla cómo DocBits calcula las fechas de vencimiento de las facturas, las fechas de vencimiento del descuento (Skonto) y las condiciones de pago a partir de los códigos de condiciones de pago encontrados en las facturas. Por ejemplo, el código `N30` significa neto a 30 días; el ajuste de fin de semana descrito más abajo decide entonces qué ocurre si la fecha resultante es sábado o domingo. La fecha de vencimiento del descuento sigue la misma lógica a partir de las condiciones de descuento (un descuento, o *Skonto*, es una reducción del precio por pronto pago).
 
 La tarjeta **Invoice Due Date Calculation** contiene los ajustes generales. Use **Guardar** en su encabezado para guardar los cambios. Más abajo están las tablas de condiciones de descuento y de pago y una referencia de los formatos admitidos.
 
@@ -26,19 +26,17 @@ Elija el **Tratamiento de fines de semana** para controlar cómo se ajusta una f
 
 ### Código de asignación de cuentas por pagar (AP)
 
-Asigne las condiciones de pago del proveedor a códigos de asignación de AP para el enrutamiento automatizado de facturas seleccionando el **campo de código de asignación de AP**.
+Seleccione el **campo de código de asignación de AP** para rellenar el código de asignación de AP de la factura a partir de las condiciones de pago del proveedor. Ese código puede utilizarse después para enrutar las facturas automáticamente, por ejemplo a distintos aprobadores o grupos de cuentas por pagar, según las condiciones de pago.
 
 ## Anulaciones de condiciones de descuento
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-es.png" alt="Anulaciones de condiciones de descuento"><figcaption><p>Anulaciones de condiciones de descuento</p></figcaption></figure>
-
-Use las **Anulaciones de condiciones de descuento** para asignar un prefijo concreto a un porcentaje de descuento y un número de días. Haga clic en **Añadir asignación** para agregar una fila con **Prefijo**, **Porcentaje** y **Días**. Para cambiar o eliminar una asignación existente, use el menú (⋮) al final de la fila.
+Use las **Anulaciones de condiciones de descuento** para definir su propio significado de un código de descuento. Un **Prefijo** es el comienzo del código tal como aparece en la factura. La asignación otorga a este prefijo un porcentaje de descuento y un número de días, en lugar de la lectura estándar del código (véase Formatos admitidos). Haga clic en **Añadir asignación** para agregar una fila con **Prefijo**, **Porcentaje** y **Días**. Para cambiar o eliminar una asignación existente, use el menú (⋮) al final de la fila.
 
 ## Anulaciones de condiciones de pago
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-es.png" alt="Anulaciones de condiciones de pago"><figcaption><p>Anulaciones de condiciones de pago</p></figcaption></figure>
 
-Use las **Anulaciones de condiciones de pago** para asignar un código de condiciones de pago a un tipo de plazo, un número de días y una descripción. Haga clic en **Añadir asignación** para agregar una fila y use el menú (⋮) al final de la fila para cambiarla o eliminarla.
+Use las **Anulaciones de condiciones de pago** para definir su propio significado de un código de condiciones de pago, por ejemplo un código específico de un proveedor. Una fila asigna al código un tipo de plazo, un número de días y una descripción. Haga clic en **Añadir asignación** para agregar una fila con **Código**, **Tipo de plazo**, **Días** y **Descripción**, y use el menú (⋮) al final de la fila para cambiarla o eliminarla.
 
 ## Formatos admitidos
 

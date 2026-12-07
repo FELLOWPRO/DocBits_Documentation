@@ -108,18 +108,19 @@ La búsqueda con IA y la búsqueda vectorial no son intercambiables: la vectoria
 * La infraestructura OpenSearch funciona en segundo plano para alimentar el índice.
 * La primera vez que se activa el módulo se reindexan todos los documentos existentes. La duración escala con la cantidad de documentos de la organización.
 * Solo los administradores de la organización pueden activar o desactivar módulos.
+* El módulo de texto completo y los permisos necesarios deben estar disponibles para usar la búsqueda de texto completo. Si aparece un aviso de módulo necesario, solicite a su administrador que compruebe la disponibilidad y el acceso.
 
 ## Cómo activar el módulo
 
-1. Vaya a **Configuración → Procesamiento de documentos → Módulo**.
-2. Bajo el grupo **Tableros**, active **Búsqueda de texto completo**.
+1. Vaya a **Configuración → Procesamiento de documentos → Módulo** (grupo **Procesamiento de documentos** de la barra lateral).
+2. Bajo el grupo **Tableros**, active **Búsqueda de texto completo** (en esta guía, el módulo se llama Fulltext Search).
 3. Confirme el cuadro de diálogo de suscripción si aparece.
 4. Espere a que termine la reindexación inicial antes de utilizar consultas de texto completo.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-es.png" alt="Disponibilidad del módulo de búsqueda de texto completo."><figcaption><p>Disponibilidad del módulo de búsqueda de texto completo.</p></figcaption></figure>
 
 {% hint style="info" %}
-El precio del módulo de búsqueda de texto completo se gestiona a través de su contacto comercial de DocBits. La confirmación de suscripción se muestra la primera vez que se activa el módulo.
+El precio del módulo de búsqueda de texto completo se gestiona a través de su contacto comercial de DocBits. La confirmación de suscripción se muestra la primera vez que se activa el módulo. Al activar el módulo por primera vez se reindexan todos los documentos existentes, por lo que los resultados de búsqueda de los documentos más antiguos solo estarán disponibles cuando termine la reindexación.
 {% endhint %}
 
 ## Véase también
@@ -127,6 +128,3 @@ El precio del módulo de búsqueda de texto completo se gestiona a través de su
 * [Configuración de búsqueda de texto completo](../../log-settings/fulltext-search-settings.md) — gestión del índice e interruptor del índice vectorial.
 * [Funciones de Fulltext y Vector Search](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — API de scripting para `fulltext_search()` y `vector_search()`.
 * [Resumen de módulos](README.md) — lista completa de los módulos opcionales de DocBits.
-
-
-La búsqueda de texto completo requiere el módulo y los permisos correspondientes. Si aparece un aviso de módulo necesario, solicite a su administrador que compruebe la disponibilidad y el acceso.

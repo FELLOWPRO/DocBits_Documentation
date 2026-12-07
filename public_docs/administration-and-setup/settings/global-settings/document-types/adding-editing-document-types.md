@@ -22,7 +22,7 @@ Administrators can create a custom document type or change the settings of an ex
 
 <figure><img src="../../../../.gitbook/assets/dbdc180-custom-new-en.png" alt="Custom Document Types section with the New button"><figcaption><p>The New button starts the custom document type wizard.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc180-create-form-en.png" alt="Create New Document Type form with Name, Table available, Description, Auto, Regex and Next controls"><figcaption><p>Choose the type and recognition method before selecting Next.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-create-wizard-20261207.png" alt="Create New Document Type page with the steps Create, Upload and Fields & groups, the fields Name and Description, the Table available checkbox, the Auto and Regex buttons and Next"><figcaption><p>The first step of the wizard. Choose Auto or Regex and select Next, which saves the new type.</p></figcaption></figure>
 
 ## Edit an existing document type
 

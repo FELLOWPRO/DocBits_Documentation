@@ -4,7 +4,7 @@
 
 **More Settings** holds the options that belong to one document type, for example the Invoice. A setting that you switch on here applies only to that document type. The page is made of collapsible cards, one per topic. Open a card to see its settings.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview.png" alt="The More Settings page of the Invoice document type with ten collapsed cards, from Purchase Order to Duplicate Detection"><figcaption><p>The cards of the More Settings page, all collapsed.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207.png" alt="The More Settings page of the Invoice document type with eleven collapsed cards: Purchase Order, Manage Layouts, Custom Validation Rules, Transformation Rules, Approval & Rejection, Vertex Tax Verification, E-Invoice Validation, Table Extraction, Total Amount Validation, Export Settings and Duplicate Detection"><figcaption><p>The cards of the More Settings page for the Invoice, all collapsed.</p></figcaption></figure>
 
 ## How to Access
 
@@ -31,7 +31,7 @@ The breadcrumb at the top of the page shows the path to **More Settings**. Which
 
 The **Purchase Order** card (**PO Matching & Validation**) controls how documents of this type are matched with purchase orders.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="The Purchase Order card with its switches"><figcaption><p>The Purchase Order card with its options.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207.png" alt="The opened Purchase Order card with the switches Purchase Order, PO match server side with Configure PO Matching Rules, PO table in layout builder, Auto check for PO updates, Matchable PO lines only, Allow pre-payment before goods receipt and the tolerance settings below"><figcaption><p>The Purchase Order card with its options.</p></figcaption></figure>
 
 * [**Purchase Order**](purchase-order/purchase-order.md): Toggles whether the document is processed in the Purchase Order Matching screen. You can also specify which quantity the matching is based on.
 * [**PO match server side**](purchase-order/purchase-order-matching-rules.md): Matches with the configurable rule set. **Configure PO Matching Rules** opens the [rules page](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Three cards sit directly below the Purchase Order card:
 
 The **Approval & Rejection** card holds the approval workflow and the forms that users see while they review or reject a document.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval.png" alt="The Approval and Rejection card"><figcaption><p>The Approval &#x26; Rejection card.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207.png" alt="The opened Approval & Rejection card with Approve before export switched on and the options Approve before export V2, Second Approval, Approval Stamp, Approval History, Design In Review Form and Design Reject Form"><figcaption><p>The Approval & Rejection card with Approve before export switched on.</p></figcaption></figure>
 
 * **Approve before export**: Documents must be approved before they can be exported; until then they wait for a reviewer. **Design Approval Form** opens the **Layout Builder** for the approval screen. Make sure reviewers and permissions exist before you switch it on.
 * **Approve before export V2**: Activates Approval V2, which supports dynamic fields in place of static ones. It appears only while **Approve before export** is on.
@@ -116,9 +116,11 @@ The **E-Invoice Validation** card switches the validation of incoming e-invoices
 
 The **Total Amount Validation** card sets how strictly the calculated total amount of a document is compared with the extracted one: an exact match, or a tolerance as an amount or a percentage. The card is shown for the Invoice, Order Confirmation, Credit Note and Customer Orders. See [Total Amount Validation](total-amount-validation.md).
 
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207.png" alt="The opened Total Amount Validation card with the switch Allow a tolerance for the total amount switched on and the fields Max. difference and Unit"><figcaption><p>The Total Amount Validation card with the tolerance switched on.</p></figcaption></figure>
+
 ## Export Settings
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings.png" alt="The Export Settings card"><figcaption><p>The Export Settings card.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207.png" alt="The opened Export Settings card with Multiple Export, Export PDF Format with the Export File Format dropdown and Alternate Export"><figcaption><p>The Export Settings card.</p></figcaption></figure>
 
 * **Multiple Export**: Allows more than one export configuration for the document type. It is off by default; without it, a second export configuration for the same document type is refused. Use it deliberately: several configurations that export to the same ERP can create double postings.
 * **Export PDF Format**: **Export File Format** sets the PDF format that is used when documents are exported, for example **Original Document**.

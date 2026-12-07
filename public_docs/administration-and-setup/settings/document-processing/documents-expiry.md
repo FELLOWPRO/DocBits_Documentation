@@ -14,7 +14,7 @@ The deleted documents are marked as deleted (soft delete). The application offer
 
 There is no **Save** button. Changing a dropdown saves the value immediately and shows the message *Saved Successfully!*.
 
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Documents Expiry settings"><figcaption><p>The two retention settings of Documents Expiry.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-full-20261207.png" alt="General Document Settings page with the Documents Expiry card and its two settings, Delete document after (48 Hours) and Delete finished document after (4 Weeks)"><figcaption><p>The two retention settings of Documents Expiry.</p></figcaption></figure>
 
 ## The two settings
 
@@ -27,7 +27,7 @@ Both periods count from the **upload** of the document, not from its last change
 
 Use the second setting if finished documents should be removed earlier than documents that are still in process. For each setting choose a period from the dropdown:
 
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Documents Expiry options"><figcaption><p>The available retention periods.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-dropdown-20261207.png" alt="The opened dropdown of Delete finished document after with the entries (empty), Default, 48 Hours, 1 Week, 2 Weeks and 4 Weeks; 4 Weeks is selected"><figcaption><p>The available retention periods.</p></figcaption></figure>
 
 | Option | Meaning |
 | --- | --- |

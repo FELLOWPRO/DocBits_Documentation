@@ -47,6 +47,6 @@ Remove unrelated columns from the CSV copy. Review a few rows, including special
 
 Open **Settings → Document Processing → Classification and Extraction → Extraction** and find **Table extraction for costing element**. Check that the setting is configured for the document type you are testing. Then reopen a suitable document and confirm the original configuration error is gone. If it remains, give your administrator the document type, costing element code and the exact error text.
 
-<figure><img src="../../../.gitbook/assets/image (430).png" alt="Historical DocBits Classification and Extraction screen showing the Table extraction for costing element setting"><figcaption><p>The current setting is under Classification and Extraction; screen layout may differ from this historical image.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Current DocBits Classification and Extraction screen, Extraction section, showing the Table extraction for costing element setting"><figcaption><p>The setting is in the Extraction section of Classification and Extraction.</p></figcaption></figure>
 
-The Sandbox screenshots above show the current controls in the synthetic **DocBits Documentation Test A** organisation. No M3 export or CSV was uploaded while preparing this guide, so the import outcome must be checked in your own environment.
+The Sandbox screenshots of the Lookup Master Data and Upload CSV dialogs show the current controls in the synthetic **DocBits Documentation Test A** organisation. No M3 export or CSV was uploaded while preparing this guide, so the import outcome must be checked in your own environment.

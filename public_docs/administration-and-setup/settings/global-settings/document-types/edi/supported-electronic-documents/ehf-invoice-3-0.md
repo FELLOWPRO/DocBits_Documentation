@@ -1,31 +1,35 @@
 ---
-description: Supporto in DocBits per il documento elettronico EHF INVOICE 3.0
+description: "Supporto in DocBits per il documento elettronico EHF INVOICE 3.0"
 ---
 
 # 🇳🇴 EHF INVOICE 3.0
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Norvegia](norway.md). Scegliete la mappatura per il documento aziendale effettivo. Un ordine o un avviso di spedizione non è una fattura.
+**Prima di fare affidamento su questo formato.** Scegliete la mappatura per il documento aziendale effettivo. Un ordine o un avviso di spedizione non è una fattura. Panoramica del paese: [Norvegia](norway.md).
 {% endhint %}
 
-| Proprietà             | Valore                                            |
-| --------------------- | ------------------------------------------------- |
-| **Paese / Regione**   | Norvegia                                          |
-| **Tipi di documento** | Fattura, nota di credito                          |
-| **Formato**           | UBL 2.1 XML                                       |
-| **Standard**          | EHF Invoice 3.0 (basato su Peppol BIS Billing 3.0) |
+| Proprietà | Valore |
+| --- | --- |
+| **Paese / Regione** | Norvegia |
+| **Tipi di documento** | Fattura, nota di credito |
+| **Formato** | UBL 2.1 XML |
+| **Standard** | EHF Invoice 3.0 (basato su Peppol BIS Billing 3.0) |
 
 EHF (Elektronisk Handelsformat) Invoice 3.0 è lo standard norvegese di fatturazione elettronica, mantenuto dall'Agenzia per la gestione pubblica e l'eGovernment (Difi). La versione 3.0 è allineata a Peppol BIS Billing 3.0, il che rende le fatture elettroniche norvegesi interoperabili nell'intera rete europea Peppol.
 
-## Stato del supporto
+## Dove trovarlo
+
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
 
 | Componente           | Stato         |
 | -------------------- | ------------- |
 | Anteprima            | ✅ Supportato |
 | Estrazione dei campi | ✅ Supportato |
 | Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 

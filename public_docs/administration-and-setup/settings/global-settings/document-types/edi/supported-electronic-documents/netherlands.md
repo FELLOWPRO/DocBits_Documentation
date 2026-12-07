@@ -4,21 +4,9 @@ description: "SI-UBL 2.0 ha una voce dedicata."
 
 # Paesi Bassi
 
-Usate questa guida per identificare la famiglia configurata e l’ambito delle versioni prima di provare un file sorgente.
+Questa guida mostra quali formati di fattura elettronica DocBits ha configurato per questo paese (Paesi Bassi), quali versioni e sintassi coprono le voci e dove trovarle nelle impostazioni. Indica che cosa verificare prima di provare una fattura elettronica in arrivo da questo paese.
 
-[Tutti i paesi e ambito del supporto](README.md)
-
-## Video esplicativo del paese
-
-La narrazione localizzata e i sottotitoli WebVTT spiegano la selezione del formato, la configurazione e le verifiche di accettazione.
-
-Questa panoramica in sola lettura mostra la configurazione esistente del paese in DocBits. Verificate la fonte utilizzata e la versione attiva, quindi provate fatture, note di credito ed esportazioni rappresentative nella vostra organizzazione.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_netherlands/v2/it.mp4" %}
-
-[Paesi Bassi — Video esplicativo del paese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_netherlands/v2/it.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_netherlands/v2/it.vtt)
+[Tutti i paesi e ambito del supporto](./)
 
 ## Varianti e limiti delle versioni
 
@@ -28,38 +16,24 @@ SI-UBL 2.0 ha una voce dedicata.
 
 Un file UBL non è automaticamente SI-UBL 2.0. Verificate il suo identificatore di personalizzazione e la mappatura nazionale corrispondente.
 
-Le tabelle riportano una verifica del catalogo di sviluppo effettuata il 17 ottobre 2026 e del relativo codice di elaborazione. Descrivono le regole e i componenti di configurazione disponibili, senza certificare ogni file, requisito legale o distribuzione in produzione. L’organizzazione può sostituire le impostazioni predefinite.
+## Formati e componenti
 
-## Matrice delle regole e dei componenti esaminati
+Ogni formato della tabella ha configurati tutti e quattro i componenti (riconoscimento, Trasformazione, Anteprima e Percorsi di estrazione). Il tipo di documento è il tipo con cui viene cercata la configurazione. Una Trasformazione può comunque classificare una nota di credito tramite una mappatura di fattura: provate quindi una nota di credito e verificate il tipo di documento memorizzato.
 
-| Etichetta esatta del formato | Chiave del documento della regola | Componenti disponibili |
-| --- | --- | --- |
-| `SI-UBL 2.0` | `INVOICE` | C / T / P / E |
+| Formato | Tipo di documento |
+| --- | --- |
+| `SI-UBL 2.0` | Fattura |
 
-C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. La chiave del documento è la chiave di ricerca della regola o configurazione; non garantisce il valore finale memorizzato di invoice_type. Una trasformazione può classificare una nota di credito tramite una mappatura INVOICE.
+## Video di presentazione
 
-Un trattino indica che la verifica dello stato non ha rilevato un componente dedicato per questa esatta combinazione di formato e chiave del documento. Non esclude una mappatura condivisa o di ripiego. Verificate il meccanismo di risoluzione effettivamente utilizzato e un file rappresentativo prima di fare affidamento su quel percorso.
+Questo breve video illustra la scelta del formato e la configurazione per questo paese (Paesi Bassi).
 
-## Trovare la mappatura in DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-netherlands-it.png" alt="Paesi Bassi: SI-UBL 2.0"><figcaption><p>Interfaccia reale di sviluppo: il formato rappresentativo e i relativi componenti di configurazione disponibili. Le altre versioni sono elencate nella matrice.</p></figcaption></figure>
-
-## Verifiche di accettazione
-
-La verifica di un componente conferma la presenza della configurazione. Non è un test di elaborazione completo per ogni versione. Provate il contenuto esatto e il percorso di elaborazione di fatture o note di credito richiesto dall’integrazione.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_netherlands/v2/it.mp4" %}
 
 ## Verificare un formato nell’organizzazione
 
-1. Conservate l’XML originale o il PDF con il relativo XML incorporato. Leggete lo spazio dei nomi, lo schema o l’identificatore di personalizzazione, nonché la versione e il profilo dichiarati.
-
-2. Aprite Impostazioni → Tipi di documento → E-Doc per il documento aziendale pertinente. Cercate il formato esatto del documento elettronico indicato nella guida.
-
-3. Verificate la sorgente Default o Custom effettivamente utilizzata e la sua versione di configurazione attiva. Esaminate Transformation, Preview ed Extraction Paths. Salvare una bozza non la attiva.
-
-4. Provate file sorgente rappresentativi per ogni sintassi, versione e documento aziendale necessari. Verificate i campi principali, gli importi, le imposte, la classificazione fattura/nota di credito e l’esportazione ERP.
-
-5. Confermate separatamente i criteri di validazione e il trasporto. Conservate le mappature personalizzate e controllate le approvazioni e la cronologia delle esportazioni prima di riavviare l’elaborazione dei documenti esistenti.
+Conservate l’XML originale (o il PDF con il relativo XML incorporato) e leggetene la versione o il profilo dichiarati. Aprite poi **Impostazioni → Elaborazione Documenti → Tipi di documento → Fattura → E-Doc** e cercate l’etichetta esatta del formato indicata nella tabella qui sopra. La procedura generale, compresi i test e l’attivazione sicura, è descritta in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione). Il significato dei componenti è spiegato in [Leggere correttamente la matrice di supporto](README.md#leggere-correttamente-la-matrice-di-supporto).
 
 ## Riferimento al formato correlato
 
-- [🇳🇱 SI-UBL 2.0](si-ubl-2-0.md)
+* [🇳🇱 SI-UBL 2.0](si-ubl-2-0.md)

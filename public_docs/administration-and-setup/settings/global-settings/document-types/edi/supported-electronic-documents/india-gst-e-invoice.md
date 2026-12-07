@@ -1,17 +1,15 @@
 ---
-description: Supporto per la fattura elettronica GST indiana in DocBits
+description: "Supporto per la fattura elettronica GST indiana in DocBits"
 ---
 
 # 🇮🇳 India GST E-Invoice
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [India](india.md). L’adattatore documentato elabora XML SignedInvoice. Non date per scontato che JSON IRP grezzo, un’immagine QR o un PDF acquisito tramite scansione segua lo stesso percorso di estrazione.
+**Prima di fare affidamento su questo formato.** L’adattatore documentato elabora XML SignedInvoice. Non date per scontato che JSON IRP grezzo, un’immagine QR o un PDF acquisito tramite scansione segua lo stesso percorso di estrazione. Panoramica del paese: [India](india.md).
 {% endhint %}
 
 | Proprietà | Valore |
-|----------|-------|
+| --- | --- |
 | **Paese / Regione** | India |
 | **Tipi di documento** | Fattura (INV), Nota di credito (CRN), Nota di debito (DBN) |
 | **Formato** | XML (`<SignedInvoice>`) |
@@ -23,33 +21,41 @@ La fattura elettronica GST indiana è lo standard obbligatorio di fatturazione e
 DocBits rileva i documenti GST E-Invoice dalla presenza di `<SignedInvoice>` come elemento radice. Il formato include tre componenti fiscali GST:
 
 | Componente fiscale | Descrizione |
-|--------------|-------------|
+| --- | --- |
 | IGST | GST integrata — applicata alle transazioni inter-statali |
 | CGST | GST centrale — applicata alle transazioni intra-statali (componente centrale) |
 | SGST | GST statale — applicata alle transazioni intra-statali (componente statale) |
 
-L'identificatore del contribuente è il **GSTIN** (Goods and Services Tax Identification Number), un codice alfanumerico di 15 caratteri nel formato `29AABCU9603R1ZM` (codice stato a 2 cifre + PAN a 10 cifre + numero entità + cifra di controllo). Le date utilizzano il formato `GG/MM/AAAA`.
+L’identificativo del contribuente è il **GSTIN** (Goods and Services Tax Identification Number), un codice alfanumerico di 15 caratteri nel formato `29AABCU9603R1ZM` (codice di stato di 2 cifre + PAN di 10 cifre + numero dell’entità + cifra di controllo). Le date usano il formato `DD/MM/YYYY`.
 
-## Stato supporto
+## Dove trovarlo
 
-| Componente | Stato |
-|-----------|--------|
-| Anteprima | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione | ✅ Supportato |
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="India GST E-Invoice preview in DocBits"><figcaption><p>Anteprima predefinita DocBits per una fattura elettronica GST indiana</p></figcaption></figure>
 
-## Mappatura campi
+## Mappatura dei campi
 
-### Campi intestazione
+Le tabelle mostrano dove DocBits legge ogni valore nel file XML (colonna XPath). Per la maggior parte dei lettori bastano la prima e l’ultima colonna: il campo DocBits e la relativa nota.
+
+### Campi di testata
 
 | Campo DocBits | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `invoice_id` | `Invoice/DocDtls/No` | Numero fattura |
-| `invoice_date` | `Invoice/DocDtls/Dt` | Data di emissione (`GG/MM/AAAA`) |
+| `invoice_date` | `Invoice/DocDtls/Dt` | Data di emissione (`DD/MM/YYYY`) |
 | `invoice_type` | `Invoice/DocDtls/Typ` | INV=Fattura, CRN=Nota di credito, DBN=Nota di debito |
 | `currency` | Fisso: `INR` | Sempre in rupia indiana |
 | `net_amount` | `Invoice/ValDtls/AssVal` | Valore imponibile / tassabile |
@@ -77,12 +83,12 @@ L'identificatore del contribuente è il **GSTIN** (Goods and Services Tax Identi
 | `ack_number` | `AckNo` | Numero di ricevuta IRP |
 | `ack_date` | `AckDt` | Data di ricevuta IRP |
 
-### Tabella righe (`INVOICE_TABLE`)
+### Tabella delle righe articolo (`INVOICE_TABLE`)
 
 Percorso riga: `Invoice/ItemList/Item`
 
 | Colonna | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `POSITION` | `SlNo` | Numero sequenziale riga |
 | `DESCRIPTION` | `PrdDesc` | Descrizione prodotto / servizio |
 | `QUANTITY` | `Qty` | Quantità fatturata |
@@ -97,10 +103,10 @@ Percorso riga: `Invoice/ItemList/Item`
 DocBits rileva i documenti India GST E-Invoice confrontando l'elemento radice:
 
 | Tipo di documento elettronico | Pattern |
-|--------------------------|---------|
+| --- | --- |
 | INDIA GST E-INVOICE | L'elemento radice contiene `<SignedInvoice` |
 
 ## Correlati
 
-- [Standard di fatturazione elettronica attualmente supportati](README.md)
-- [Documenti elettronici supportati](./)
+* [Formati eDocs, versioni e guide per paese](README.md)
+* [Documenti elettronici supportati](./)

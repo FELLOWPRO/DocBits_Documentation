@@ -1,17 +1,15 @@
 ---
-description: Supporto per i documenti elettronici CHILE DTE in DocBits
+description: "Supporto per i documenti elettronici CHILE DTE in DocBits"
 ---
 
 # 🇨🇱 CHILE DTE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Cile](chile.md). Selezionate il tipo di documento aziendale prima di verificare i campi. Fatture, note di credito e informazioni di consegna usano mappature diverse.
+**Prima di fare affidamento su questo formato.** Selezionate il tipo di documento aziendale prima di verificare i campi. Fatture, note di credito e informazioni di consegna usano mappature diverse. Panoramica del paese: [Cile](chile.md).
 {% endhint %}
 
 | Proprietà | Valore |
-|----------|-------|
+| --- | --- |
 | **Paese / Regione** | Cile |
 | **Tipi di documento** | Fattura, Nota di credito, Nota di addebito, Bolla di consegna |
 | **Formato** | XML |
@@ -21,20 +19,26 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 DTE (Documento Tributario Electrónico) è lo standard cileno per i documenti fiscali elettronici regolato dal Servicio de Impuestos Internos (SII). Tutti i documenti DTE condividono il namespace `http://www.sii.cl/SiiDte`. DocBits rileva automaticamente il codice tipo DTE (`TipoDTE`) e instrada verso le regole di estrazione appropriate:
 
 | Codice tipo | Tipo di documento |
-|-----------|--------------|
+| --- | --- |
 | 33 | Factura Electrónica (Fattura) |
 | 34 | Factura No Afecta o Exenta (Fattura esente) |
 | 52 | Guía de Despacho (Bolla di consegna) |
 | 56 | Nota de Débito (Nota di addebito) |
 | 61 | Nota de Crédito (Nota di credito) |
 
-## Stato del supporto
+## Dove trovarlo
 
-| Componente | Stato |
-|-----------|--------|
-| Anteprima | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione | ✅ Supportato |
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 
@@ -42,10 +46,12 @@ DTE (Documento Tributario Electrónico) è lo standard cileno per i documenti fi
 
 ## Mappatura dei campi
 
-### Campi di intestazione
+Le tabelle mostrano dove DocBits legge ogni valore nel file XML (colonna XPath). Per la maggior parte dei lettori bastano la prima e l’ultima colonna: il campo DocBits e la relativa nota.
+
+### Campi di testata
 
 | Campo DocBits | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `invoice_id` | `Folio` | Numero di folio del documento |
 | `invoice_date` | `FchEmis` | Data di emissione ISO 8601 |
 | `due_date` | `FchVenc` | Data di scadenza |
@@ -64,12 +70,12 @@ DTE (Documento Tributario Electrónico) è lo standard cileno per i documenti fi
 | `buyer_city` | `CiudadRecep` | Città del destinatario |
 | `buyer_country` | Fisso: `CL` | Sempre Cile |
 
-### Tabella delle righe (`INVOICE_TABLE`)
+### Tabella delle righe articolo (`INVOICE_TABLE`)
 
 Percorso della riga: `Detalle`
 
 | Colonna | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `POSITION` | `NroLinDet` | Numero di riga |
 | `DESCRIPTION` | `NmbItem` | Descrizione dell'articolo |
 | `QUANTITY` | `QtyItem` | Quantità |
@@ -84,7 +90,7 @@ Percorso della riga: `Detalle`
 DocBits rileva i documenti Chile DTE confrontando il namespace XML e `TipoDTE`:
 
 | Tipo di documento elettronico | Modello |
-|--------------------------|---------|
+| --- | --- |
 | CHILE DTE FACTURA | `http://www.sii.cl/SiiDte` + `<TipoDTE>33</TipoDTE>` |
 | CHILE DTE FACTURA ELECTRONICA | `http://www.sii.cl/SiiDte` + `<TipoDTE>34</TipoDTE>` |
 | CHILE DTE GUIA DESPACHO | `http://www.sii.cl/SiiDte` + `<TipoDTE>52</TipoDTE>` |
@@ -92,7 +98,7 @@ DocBits rileva i documenti Chile DTE confrontando il namespace XML e `TipoDTE`:
 
 L'elemento involucro è `<EnvioDTE>` e ogni DTE è racchiuso in `<DTE><Documento>`.
 
-## Vedi anche
+## Correlati
 
-- [Standard di e-fatturazione attualmente supportati](README.md)
-- [Documenti elettronici supportati](./)
+* [Formati eDocs, versioni e guide per paese](README.md)
+* [Documenti elettronici supportati](./)

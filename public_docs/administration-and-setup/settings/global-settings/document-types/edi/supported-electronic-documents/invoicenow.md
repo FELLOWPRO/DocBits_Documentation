@@ -1,31 +1,39 @@
 ---
-description: Supporto per documenti elettronici INVOICENOW in DocBits
+description: "Supporto per documenti elettronici INVOICENOW in DocBits"
 ---
 
 # 🇸🇬 INVOICENOW
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Singapore](singapore.md). Verificate gli identificatori del profilo di Singapore. Un profilo nazionale e Peppol BIS generico possono condividere la sintassi UBL senza condividere tutte le regole aziendali.
+**Prima di fare affidamento su questo formato.** Verificate gli identificatori del profilo di Singapore. Un profilo nazionale e Peppol BIS generico possono condividere la sintassi UBL senza condividere tutte le regole aziendali. Panoramica del paese: [Singapore](singapore.md).
 {% endhint %}
 
-| Proprietà             | Valore               |
-| --------------------- | -------------------- |
-| **Paese / Regione**   | Singapore            |
-| **Tipi di documento** | Invoice, Credit Note |
-| **Formato**           | UBL 2.1 XML (Peppol) |
-| **Standard**          | InvoiceNow (IMDA)    |
+| Proprietà | Valore |
+| --- | --- |
+| **Paese / Regione** | Singapore |
+| **Tipi di documento** | Fattura, nota di credito |
+| **Formato** | UBL 2.1 XML (Peppol) |
+| **Standard** | InvoiceNow (IMDA) |
 
 InvoiceNow è l'iniziativa nazionale di Singapore per la fatturazione elettronica, basata sulla rete Peppol e guidata dall'IMDA (Infocomm Media Development Authority). Consente alle aziende di scambiare fatture elettroniche strutturate tramite i Peppol Access Point utilizzando il formato UBL 2.1.
 
-## Stato del supporto
+## InvoiceNow SG
 
-| Componente         | Stato       |
-| ------------------ | ----------- |
-| Anteprima          | ✅ Supported |
-| Estrazione campi   | ✅ Supported |
-| Trasformazione     | ✅ Supported |
+DocBits dispone anche di una voce **InvoiceNow SG**. È la localizzazione specifica per Singapore dello standard Peppol BIS Billing: estende il modello Peppol di base con regole di business specifiche di Singapore, la gestione dell’imposta GST e i requisiti di identificazione tramite UEN (Unique Entity Number). Entrambe le voci usano XML UBL 2.1, la stessa anteprima e lo stesso insieme di componenti, per cui sono descritte in questa pagina. Verificate gli identificatori del profilo di Singapore nel file per capire quale voce si applica.
+
+## Dove trovarlo
+
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 
@@ -33,6 +41,6 @@ InvoiceNow è l'iniziativa nazionale di Singapore per la fatturazione elettronic
 
 ## Correlati
 
-* [Documenti elettronici supportati](./)
-* [InvoiceNow SG](invoicenow.md)
+* [Singapore](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
+* [Documenti elettronici supportati](./)

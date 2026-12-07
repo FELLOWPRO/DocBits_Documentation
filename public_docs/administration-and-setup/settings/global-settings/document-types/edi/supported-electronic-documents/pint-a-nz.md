@@ -1,32 +1,24 @@
 ---
-description: Supporto documenti elettronici PINT A-NZ in DocBits
+description: "Supporto documenti elettronici PINT A-NZ in DocBits"
 ---
 
 # 🇦🇺 PINT A-NZ
 
-<!-- edocs-country-scope -->
+Usate questa pagina quando fornitori dell’Australia o della Nuova Zelanda inviano e-fatture PINT A-NZ. DocBits legge l’XML UBL e ne compila i campi della fattura. Questa è la pagina di riferimento tecnico con la mappatura completa dei campi; le pagine di panoramica sono [AUNZ PINT](aunz-pint.md) e [AUNZ PINT Self-Billing](aunz-pint-self-billing.md).
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Australia](australia.md). L’etichetta della famiglia attiva non ha un numero di pubblicazione PINT fisso. Verificate gli identificatori di personalizzazione e di profilo; la consegna tramite rete è un’integrazione separata.
+La voce non ha un numero di pubblicazione PINT fisso: verificate quindi gli identificatori di personalizzazione e di profilo nel file (vedere la regola di classificazione più avanti). La consegna tramite la rete Peppol è un’integrazione separata e non fa parte della lettura del file. I componenti di configurazione sono riportati nella [guida Australia](australia.md).
 {% endhint %}
 
 | Proprietà | Valore |
-|----------|-------|
+| --- | --- |
 | **Paese / Regione** | Australia / Nuova Zelanda |
-| **Tipi di documento** | Fattura, Nota di credito |
+| **Tipi di documento** | Fattura, nota di credito |
 | **Formato** | UBL 2.1 XML |
 | **Standard** | PINT A-NZ (Peppol International Model for Australia-New Zealand) |
 | **Locale** | `en_AU` |
 
-PINT A-NZ (Peppol International Model for Australia-New Zealand) è la specifica di fatturazione Peppol localizzata per la regione Australia/Nuova Zelanda. Estende il modello PINT globale con regole di business specifiche A-NZ, categorie fiscali (GST) e schemi di identificazione (ABN, NZBN). Questa è la pagina di riferimento tecnico con la mappatura completa dei campi.
-
-## Stato del supporto
-
-| Componente | Stato |
-|-----------|--------|
-| Anteprima | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione | ✅ Supportato |
+PINT A-NZ (Peppol International Model for Australia-New Zealand) è la specifica di fatturazione Peppol localizzata per la regione Australia/Nuova Zelanda. Estende il modello PINT globale con regole di business specifiche A-NZ, categorie fiscali (GST) e schemi di identificazione (ABN, NZBN).
 
 ## Anteprima predefinita
 
@@ -34,10 +26,10 @@ PINT A-NZ (Peppol International Model for Australia-New Zealand) è la specifica
 
 ## Mappatura dei campi
 
-### Campi di intestazione
+### Campi di testata
 
 | Campo DocBits | XPath sorgente (UBL 2.1) | Note |
-|---|---|---|
+| --- | --- | --- |
 | `invoice_id` | `cbc:ID` | Numero fattura |
 | `invoice_date` | `cbc:IssueDate` | Data ISO 8601 |
 | `due_date` | `cbc:DueDate` | Data di scadenza |
@@ -62,12 +54,12 @@ PINT A-NZ (Peppol International Model for Australia-New Zealand) è la specifica
 | `buyer_country` | `cac:AccountingCustomerParty/cac:Party/cac:PostalAddress/cac:Country/cbc:IdentificationCode` | Codice paese ISO |
 | `iban` | `cac:PaymentMeans/cac:PayeeFinancialAccount/cbc:ID` | ID conto di pagamento |
 
-### Tabella delle righe (`INVOICE_TABLE`)
+### Tabella delle righe articolo (`INVOICE_TABLE`)
 
 Percorso riga: `cac:InvoiceLine`
 
 | Colonna | XPath sorgente (UBL 2.1) | Note |
-|---|---|---|
+| --- | --- | --- |
 | `POSITION` | `cbc:ID` | Numero riga |
 | `DESCRIPTION` | `cac:Item/cbc:Description` | Descrizione prodotto/servizio |
 | `QUANTITY` | `cbc:InvoicedQuantity` | Quantità (codice unità in `@unitCode`) |
@@ -81,20 +73,15 @@ Percorso riga: `cac:InvoiceLine`
 
 DocBits rileva i documenti PINT A-NZ corrispondendo l'elemento `CustomizationID`:
 
-```
-urn:peppol.org:pint:billing-1@aunz
-```
-
-Per i documenti di autofatturazione, il pattern è:
-
-```
-urn:peppol.org:pint:selfbilling-1@aunz
-```
+| Documento | `CustomizationID` |
+| --- | --- |
+| Fattura standard | `urn:peppol.org:pint:billing-1@aunz` |
+| Documento di autofatturazione | `urn:peppol.org:pint:selfbilling-1@aunz` |
 
 Entrambi sono classificati sotto il tipo di documento elettronico `PINT A-NZ`.
 
-## Vedi anche
+## Correlati
 
-- [AUNZ PINT](aunz-pint.md) — Panoramica e funzionalità specifiche A-NZ
-- [AUNZ PINT Self-Billing](aunz-pint-self-billing.md) — Variante di autofatturazione
-- [Documenti elettronici supportati](./)
+* [AUNZ PINT](aunz-pint.md) — Panoramica e funzionalità specifiche A-NZ
+* [AUNZ PINT Self-Billing](aunz-pint-self-billing.md) — Variante di autofatturazione
+* [Documenti elettronici supportati](./)

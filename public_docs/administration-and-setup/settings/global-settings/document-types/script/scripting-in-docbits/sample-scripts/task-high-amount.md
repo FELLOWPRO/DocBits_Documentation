@@ -4,9 +4,14 @@
 
 Tworzy zadanie zatwierdzenia gdy suma faktury przekracza próg (np. 100 000). Zadanie jest przypisywane do grupy "Finance Approval" i wyzwala powiadomienie e-mail w celu zapewnienia terminowego przeglądu.
 
+## Zanim go użyjesz
+
+* Musi istnieć grupa użytkowników o nazwie „Finance Approval” (zobacz `get_group_by_name()`). Jeśli nie istnieje, zadanie jest tworzone bez osoby przypisanej.
+* Próg 100 000 jest zapisany na stałe w skrypcie, a waluta nie jest sprawdzana. Dostosuj liczbę albo porównaj także pole waluty, jeśli przetwarzasz kilka walut.
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 

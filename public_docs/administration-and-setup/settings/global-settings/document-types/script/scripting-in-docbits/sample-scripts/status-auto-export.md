@@ -1,12 +1,16 @@
 # Auto-Eksport na Podstawie Warunków
 
+{% hint style="danger" %}
+**Ryzyko:** Ten skrypt przesuwa dokumenty w stronę eksportu bez ręcznej kontroli. Włącz go dopiero po przetestowaniu w organizacji testowej, utrzymuj ścisłe warunki i przejrzyj pierwsze wyniki produkcyjne. Nazwa statusu `ready_for_export` musi istnieć w Twoim przepływie przetwarzania; zobacz [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update\_document\_status\_with\_doc\_id).
+{% endhint %}
+
 ## Co robi ten skrypt?
 
 Automatycznie ustawia status dokumentu na "gotowy do eksportu" gdy spełnione są określone warunki: dostawca jest znanym/zaufanym dostawcą ORAZ kwota faktury jest poniżej progu. Pomija to ręczną walidację dla faktur niskiego ryzyka.
 
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 
@@ -21,7 +25,7 @@ except ValueError:
     net_float = 0
 
 # Zdefiniuj zaufanych dostawców do auto-eksportu
-auto_export_suppliers = ["OFFICEDEPOT", "STAPLES", "AMAZON"]
+auto_export_suppliers = ["SUPPLIER_A", "SUPPLIER_B", "SUPPLIER_C"]  # zastąp swoimi zatwierdzonymi dostawcami, zapisanymi wielkimi literami bez spacji
 
 # Auto-eksport dla znanych dostawców z małymi kwotami
 if any(s in supplier for s in auto_export_suppliers) and net_float < 500:

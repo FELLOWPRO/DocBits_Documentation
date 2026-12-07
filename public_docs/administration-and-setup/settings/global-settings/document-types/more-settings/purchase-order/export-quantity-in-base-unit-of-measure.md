@@ -2,14 +2,14 @@
 
 Przełącznik **Export quantity in base unit of measure** znajduje się w sekcji **Purchase Order** w **More Settings** typu dokumentu. Zmienia ilość i cenę jednostkową, które eksport do Infor ERP / SAP zapisuje dla dopasowanych linii zamówienia.
 
-Otwórz go w **Settings → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu i rozwiń **Purchase Order**.
+Otwórz go w **Settings → Document Processing → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu i rozwiń **Purchase Order**.
 
 ## Co robi przełącznik
 
 * **Off:** DocBits eksportuje ilość i cenę jednostkową w jednostce faktury.
 * **On:** DocBits przelicza ilość i cenę jednostkową każdej dopasowanej linii zamówienia na podstawową jednostkę miary tej linii za pomocą jej współczynnika przeliczeniowego i zapisuje kod jednostki podstawowej zamiast kodu jednostki zafakturowanej.
 
-Linia bez współczynnika przeliczeniowego jest eksportowana bez zmian, więc brakujący współczynnik nie blokuje eksportu.
+Na przykład, jeśli linia zamówienia jest zamawiana w jednostce podstawowej „sztuki” ze współczynnikiem przeliczeniowym 12 dla jednostki *karton*, linia faktury na 2 kartony zostanie wyeksportowana jako 24 sztuki, a cena jednostkowa zostanie przeliczona na cenę za sztukę. Linia bez współczynnika przeliczeniowego jest eksportowana bez zmian, więc brakujący współczynnik nie blokuje eksportu.
 
 {% hint style="info" %}
 Przeliczenie dotyczy wyłącznie eksportu do Infor ERP / SAP. Pozostałe cele eksportu zachowują jednostkę zafakturowaną.
@@ -26,5 +26,3 @@ Ustawienia mogą wpływać na dokumenty w użyciu. Sprawdź wynik na dokumencie 
 * [Zamówienie zakupu](README.md)
 * [Eksport niepasujących linii PO](export-not-matched-po-lines.md)
 * [Alternatywny eksport](alternate-export.md)
-
-<!-- Documentation review 2026-11-27: switch label, help text and behaviour checked against DocBits_Web src/pages/Settings/Components/DocTypes/PO.vue on origin/sandbox-nova (DOP-53, commit feb262ab89, contained in the deployed NOVA build 11.24.8). -->

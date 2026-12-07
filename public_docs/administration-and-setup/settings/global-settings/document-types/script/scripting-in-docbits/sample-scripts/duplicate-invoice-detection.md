@@ -1,16 +1,20 @@
 # Wykrywanie Duplikatow Faktur
 
 {% hint style="info" %}
-**Dostepne od wersji 11.48.0** — Wymaga licencji `OPENSEARCH_ENABLED`.
+**Wymaganie wstępne:** Wyszukiwanie pełnotekstowe musi być włączone dla Twojej organizacji (preferencja `OPENSEARCH_ENABLED`); zobacz [Funkcje Wyszukiwania Fulltext i Wektorowego](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Co robi ten skrypt?
 
 Przeszukuje archiwum dokumentow w poszukiwaniu istniejacych faktur z tym samym numerem faktury od tego samego dostawcy. Jesli zostanie znaleziony potencjalny duplikat, pole numeru faktury jest oznaczane jako nieprawidlowe z ostrzezeniem pokazujacym nazwe i status duplikatu.
 
+{% hint style="warning" %}
+**Możliwe fałszywe trafienia:** Wyszukiwanie obejmuje pełny tekst wszystkich dokumentów. Numer faktury może pojawić się także w innym dokumencie tego samego dostawcy, na przykład jako odwołanie w nocie kredytowej, i wtedy zostać uznany za duplikat. Skrypt pokazuje więc tylko ostrzeżenie do sprawdzenia przez osobę i ignoruje bieżący dokument. Porównywane są tylko dokumenty ze statusami `ready_for_validation` i `exported`; odrzucone lub usunięte dokumenty nie są liczone. Dostosuj listę w `status=` do swojego przepływu przetwarzania.
+{% endhint %}
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pelny Skrypt
 
@@ -29,7 +33,11 @@ if inv_id and vendor:
 
     # Wyklucz biezacy dokument z wynikow
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # ignoruj noty kredytowe i inne dokumenty, które wspominają numer
+    ]
 
     if duplicates:
         dup = duplicates[0]

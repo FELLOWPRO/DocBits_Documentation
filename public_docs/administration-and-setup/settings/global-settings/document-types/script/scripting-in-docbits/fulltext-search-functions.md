@@ -1,18 +1,18 @@
 # Funkcje Wyszukiwania Fulltext i Wektorowego
 
 {% hint style="info" %}
-**Dostepne od wersji 11.48.0**
-
-Te funkcje wymagaja aktywacji licencji/preferencji **OPENSEARCH\_ENABLED** dla organizacji. Bez niej wszystkie funkcje generuja `RuntimeError("Fulltext search license is missing")`.
+**Wymaganie wstępne:** Te funkcje wymagają włączenia wyszukiwania pełnotekstowego dla Twojej organizacji (preferencja organizacji `OPENSEARCH_ENABLED`). Bez niego każda funkcja zgłasza `RuntimeError("Fulltext search license is missing")`. Jeśli nie masz pewności, czy jest włączone, zapytaj swój kontakt w DocBits.
 {% endhint %}
+
+Użyj tych funkcji, gdy skrypt ma wyjść poza bieżący dokument, na przykład aby znaleźć wcześniejszą fakturę o tym samym numerze, znaleźć podobne dokumenty albo sprawdzić dostawcę względem danych głównych ERP.
+
+Skrypty tworzy się w **Settings → Document Types** (grupa **Document Processing**), wybierając **Scripts** przy typie dokumentu; zobacz [Aktywacja skryptów i zarządzanie nimi](../script-activation-and-management.md).
 
 Funkcje do przeszukiwania archiwow dokumentow, znajdowania podobnych dokumentow i odpytywania danych bazowych ERP. Przeszukuja **wszystkie dokumenty** organizacji — w przeciwienstwie do `get_document_content()`, ktore czyta tylko tekst biezacego dokumentu.
 
 {% hint style="success" %}
-**Bezpieczeństwo:** `org_id` jest automatycznie wstrzykiwane przez piaskownicę skryptu. Nigdy nie musisz go przekazywać — Twoje skrypty zawsze działają w ramach danych Twojej organizacji.
+**Bezpieczeństwo:** Funkcje wyszukiwania na tej stronie nie mają parametru `org_id`. DocBits zawsze przeszukuje wyłącznie dane Twojej organizacji.
 {% endhint %}
-
-**Zrodlo:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -77,6 +77,10 @@ results = fulltext_search("Rechn", search_type="prefix",
 
 {% hint style="warning" %}
 **Puste zapytanie:** Przekazanie pustego ciagu zwraca natychmiast `[]` bez wykonywania wywolania HTTP.
+{% endhint %}
+
+{% hint style="warning" %}
+**Fałszywe trafienia:** Wyszukiwanie obejmuje pełny tekst wszystkich dokumentów. Wartość taka jak numer faktury może pojawić się także w innym dokumencie, na przykład jako odwołanie. Sprawdź zwrócone `vendor_name`, `doc_type` lub `total_amount`, zanim zareagujesz na trafienie, i nie oznaczaj dokumentu jako nieprawidłowego na podstawie samego słabego dopasowania.
 {% endhint %}
 
 {% hint style="info" %}

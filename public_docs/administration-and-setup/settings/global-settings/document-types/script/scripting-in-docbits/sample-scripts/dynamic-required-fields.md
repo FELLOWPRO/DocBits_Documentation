@@ -6,7 +6,7 @@ Dynamicznie ustawia wymagania pól na podstawie zawartości dokumentu. W tym prz
 
 ## Wyzwalacz
 
-`ON_FIELD_CHANGE` na typie dokumentu **INVOICE**
+`ON_FIELD_CHANGE` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers). Waluta `EUR` oznacza Twoją walutę krajową; zastąp ją walutą, w której księguje Twoja organizacja.
 
 ## Pełny skrypt
 

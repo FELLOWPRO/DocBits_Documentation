@@ -1,8 +1,8 @@
 # Funkcje Logiki Biznesowej
 
-Funkcje do wyszukiwan, dopasowywania ZZ, zadan, zarzadzania uzytkownikami/grupami i zmian statusow.
+Użyj tych funkcji, gdy skrypt ma wyjść poza sam dokument: sprawdzić dostawcę względem danych głównych, uruchomić dopasowanie PO, utworzyć zadanie zatwierdzenia dla grupy użytkowników, przypisać podorganizację lub zmienić status dokumentu.
 
-**Zrodlo:** `module/script/helper/document_script_functions.py`
+Skrypty tworzy się w **Settings → Document Types** (grupa **Document Processing**), wybierając **Scripts** przy typie dokumentu; zobacz [Aktywacja skryptów i zarządzanie nimi](../script-activation-and-management.md). Zmienne używane poniżej (`document_data`, `tables_dict`, `org_id`, `user`) są dostarczane automatycznie; zobacz [Zmienne kontekstowe](context-variables.md). `org_id` to organizacja dokumentu, `user` to użytkownik, dla którego skrypt jest uruchamiany, a `document_json` to sam dokument.
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | Kontekst uzytkownika |
 | `title` | `str` | Tytul zadania |
 | `description` | `str` | Opis |
-| `priority` | `str/int` | Priorytet |
+| `priority` | `str/int` | Priorytet, na przykład `"HIGH"` lub `"MEDIUM"`, jak w przykładach na tej stronie |
 | `assigned_to_user_id` | `str/None` | Przypisany uzytkownik |
 | `assigned_to_group_id` | `str/None` | Przypisana grupa |
 | `send_email` | `bool` | Wyslij powiadomienie e-mail |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Kwota faktury: {amount} przekracza prog 50 000",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # grupa musi istnieć
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | Nazwa | Typ | Opis |
 | ---- | ---- | ----------- |
 | `doc_id` | `str` | UUID dokumentu |
-| `status` | `str` | Nowy status (np. `"error"`, `"ready_for_validation"`) |
+| `status` | `str` | Nowy status, zapisany jako wewnętrzna nazwa statusu (np. `"error"`, `"ready_for_validation"`, `"ready_for_export"`). Używaj tylko nazw statusów, które pojawiają się na Twoim pulpicie. |
 | `message` | `str/None` | Wiadomosc statusu |
 | `doc_classification_class` | `str/None` | Dla statusu `CLASSIFIED`: nowy typ dokumentu |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**Uwaga:** Zmiany statusu wyzwalaja dalsze akcje (przeplywy DocFlow, hooki zmian statusu). Uzywaj tylko w razie potrzeby.
+**Uwaga:** Zmiany statusu wyzwalają dalsze akcje (przepływy DocFlow, hooki zmian statusu) i mogą uruchomić eksport. Używaj tylko w razie potrzeby i najpierw przetestuj w organizacji testowej.
 {% endhint %}
 
 ---
@@ -315,8 +315,56 @@ if match:
 ```
 
 {% hint style="info" %}
-Wynik jest buforowany przez 60 sekund (pamiec podreczna TTL z maks. 128 wpisami).
+Tekst jest buforowany na krótki czas (60 sekund). Skrypt uruchomiony ponownie zaraz po zmianie tekstu może nadal widzieć poprzedni tekst.
 {% endhint %}
+
+---
+
+## get\_electronic\_document\_content()
+
+Zwraca tekst źródłowy dokumentu elektronicznego (na przykład XML e-faktury). Jest odpowiednikiem `get_document_content()`: ta funkcja zwraca tekst OCR, a ta plik wysłany przez dostawcę. Użyj jej do wyszukiwania danych, które zawiera tylko plik, takich jak kod kategorii podatkowej lub uwaga.
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**Zwraca:** `str` — tekst źródłowy albo pusty ciąg, jeśli dokument nie jest dokumentem elektronicznym, jego plik nie zawiera XML lub nie należy do Twojej organizacji. Nie przekazujesz organizacji; DocBits używa tej, w której skrypt jest uruchamiany.
+
+**Przykład — odczyt uwagi z e-faktury:**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+Przypisuje dokument do użytkownika albo, jeśli wartość nie jest ID użytkownika, do grupy.
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**Parametry:**
+
+| Nazwa | Typ | Opis |
+| ---- | ---- | ----------- |
+| `user_or_group_id` | `int/str` | Liczba całkowita (lub tekst liczbowy) jest odczytywana jako **ID użytkownika**; wartość w formie UUID jest odczytywana jako **ID grupy**. |
+
+**Zwraca:** `bool` — `True`, jeśli wartość dało się użyć jako ID użytkownika lub grupy, `False`, jeśli nie jest żadnym z nich (przypisanie pozostaje wtedy bez zmian).
+
+**Skutki uboczne:** Funkcja zmienia tylko dane dokumentu w uruchomieniu skryptu (`assigned_to` i `assigned_to_group_id`); przypisanie jest zapisywane podczas zapisu dokumentu. Nie sprawdza, czy użytkownik lub grupa istnieje ani czy może otrzymać dokument, i nie wysyła powiadomienia. Przypisanie do użytkownika czyści grupę i odwrotnie.
+
+**Przykład — przypisanie dużych faktur do grupy:**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # zastąp ID swojej grupy
+```
 
 ---
 

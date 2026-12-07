@@ -4,77 +4,48 @@
 DocBits Wyjaśnienie skryptów dokumentów: Zautomatyzuj niestandardową logikę w obiegu dokumentów
 {% endembed %}
 
-## Aby utworzyć nowy skrypt w DocBits, postępuj zgodnie z poniższymi szczegółowymi instrukcjami:
+Utwórz skrypt, gdy chcesz, aby DocBits stosował Twoją własną regułę do każdego dokumentu danego typu. Skrypty są pisane w Pythonie; edytor nie ma wyboru języka. Potrzebujesz modułu **Document Script** (w przeciwnym razie brakuje łącza **Scripts**) oraz konta administratora (w przeciwnym razie edytor pokazuje kartę **No access**). Ta strona wyjaśnia edytor i pokazuje pierwszy działający przykład. Włączanie i wyłączanie skryptów, wersje i kolejność wykonania opisuje [Aktywacja skryptów i zarządzanie nimi](script-activation-and-management.md).
 
-**Wybierz język skryptowy:**
+## Tworzenie skryptu
 
-Wybierz typ skryptu i język rzeczywiście dostępne w edytorze oraz środowisku wykonawczym swojej instalacji DocBits. Dostępne typy i konteksty wykonania zależą od wdrożonej wersji.
+1. Otwórz **Settings → Document Processing → Document Types** i wybierz **Scripts** na karcie typu dokumentu.
+2. Kliknij **New**. Otworzy się edytor skryptu.
+3. Wypełnij pola u góry edytora:
 
-**Otwórz środowisko programistyczne skryptów:**
+| Pole | Znaczenie |
+| --- | --- |
+| **Name** | Znacząca nazwa opisująca przeznaczenie skryptu. |
+| **Document Type** | Typ dokumentu, do którego skrypt się odnosi. |
+| **Sub Document Type** | Opcjonalne. Ogranicza skrypt do podtypu dokumentu. |
+| **Trigger On** | Kiedy skrypt jest uruchamiany, na przykład **After Extraction** lub **Before Validation**. Zobacz listę w [Skrypt](README.md). |
+| **Execution order** | Liczba całkowita od 0 wzwyż. Wśród skryptów z **tym samym wyzwalaczem** najpierw uruchamiane są niższe numery; skrypty z różnymi wyzwalaczami są uruchamiane w kolejności etapów przetwarzania, a **All** jest uruchamiane na końcu. |
 
-Zaloguj się do DocBits i przejdź do środowiska programistycznego skryptów. Znajduje się ono w obszarze administracyjnym.
+4. Napisz kod. Każdy skrypt otrzymuje dokument jako `document_data`; dostępne funkcje opisano w [Skrypty w DocBits](scripting-in-docbits/README.md). Nowy skrypt zaczyna od szablonu. Pasek narzędzi edytora oferuje **Format**, **Undo Unsaved Changes**, **Save**, czat AI ([Asystent AI w edytorze skryptów](script-ai-assistant.md)) oraz **Show Version History**.
+5. Kliknij **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-pl.png" alt="Lista skryptów z ukrytymi nazwami, datami i danymi organizacji."><figcaption><p>Lista skryptów z ukrytymi nazwami, datami i danymi organizacji.</p></figcaption></figure>
+## Pierwszy przykład
 
-**Utwórz nowy skrypt:**
-
-Kliknij przycisk "+ New", aby otworzyć nowy edytor skryptów.
-
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37-pl.png" alt="Edytor nowego skryptu z dostarczonym szablonem początkowym; nie jest to samodzielny przykład w Pythonie przedstawiony poniżej."><figcaption><p>Edytor nowego skryptu z dostarczonym szablonem początkowym; nie jest to samodzielny przykład w Pythonie przedstawiony poniżej.</p></figcaption></figure>
-
-**Napisz kod:**
-
-Użyj edytora, aby napisać kod swojego skryptu. Zacznij od podstawowej składni wybranego języka skryptowego.
-
-Na przykład, jeśli używasz Pythona, Twój skrypt może wyglądać następująco:
-
-## 1. Przykładowy skrypt w Pythonie
-
-
-
-## Funkcja czyszczenia nazwisk pacjentów
-
-Ten samodzielny przykład w Pythonie ilustruje składnię. Nie jest to zweryfikowany punkt wykonania w cyklu życia DocBits; przed użyciem dostosuj go do udokumentowanego kontekstu skryptu.
+Ten skrypt mapuje symbole i słowa walut na kody ISO. Ustaw **Trigger On** na **After Extraction**, a typ dokumentu na **Invoice**.
 
 ```python
-def clean_patient_name(name):
-    cleaned_name = name.strip().title()
-    return cleaned_name
-
-if __name__ == "__main__":
-    patient_name = " john doe "
-    cleaned_name = clean_patient_name(patient_name)
-    print("Cleaned patient name:", cleaned_name)
+currency_map = {
+    "€": "EUR",
+    "EURO": "EUR",
+    "$": "USD",
+    "£": "GBP"
+}
+currency_value = get_field_value(document_data, "currency", None)
+if currency_value:
+    currency_value = currency_value.upper()
+    if currency_value in currency_map:
+        currency_value = currency_map[currency_value]
+    set_field_value(document_data, "currency", currency_value)
 ```
 
-## 2. Przykładowy skrypt
+Więcej przykładów znajdziesz w [przykładowych skryptach](scripting-in-docbits/sample-scripts/README.md).
 
+## Zanim zaczniesz polegać na skrypcie
 
+Aktywny skrypt jest uruchamiany dla każdego nowego dokumentu danego typu. Po zapisaniu sprawdź status **Active/Inactive**, przetestuj skrypt, przetwarzając reprezentatywne dokumenty (edytor nie ma przycisku **Test**), i pozostaw go nieaktywnym, dopóki wynik nie będzie prawidłowy. Zobacz [Testowanie skryptów](testing-scripts.md).
 
-**Przetestuj skrypt:**
-
-Sprawdź kod pod kątem błędów i przetestuj go w środowisku testowym. Upewnij się, że skrypt daje oczekiwane wyniki i działa prawidłowo.
-
-
-
-**Zapisz skrypt:**
-
-Zapisz skrypt w DocBits i nadaj mu znaczącą nazwę opisującą jego przeznaczenie.
-
-
-
-**Mapowanie skryptu do typów dokumentów:**
-
-Ważnym krokiem jest zmapowanie skryptu do odpowiednich typów dokumentów. Określa to, kiedy i w jaki sposób skrypt jest stosowany. Zazwyczaj można to zrobić w interfejsie konfiguracji DocBits, w którym możesz przypisać skrypt do konkretnego typu dokumentu i określić, w jakich warunkach ma być stosowany.
-
-
-
-**Przejrzyj i opublikuj:**
-
-Po utworzeniu, przetestowaniu i zmapowaniu skryptu sprawdź go ponownie pod kątem błędów i niespójności. Jeśli wszystko jest w porządku, możesz opublikować skrypt w środowisku produkcyjnym DocBits.
-
-
-
-
-
-Dzięki tym krokom możesz z powodzeniem utworzyć, przetestować i wdrożyć nowy skrypt w DocBits, aby automatyzować procesy i poprawić efektywność dokumentacji medycznej.
+Aby zmienić skrypt, który jest już opublikowany, utwórz wersję roboczą z jego historii wersji; zobacz [Aktywacja skryptów i zarządzanie nimi](script-activation-and-management.md).

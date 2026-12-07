@@ -2,13 +2,13 @@
 
 Pola wyboru sterują wymaganymi wartościami, edycją i widocznością. Use AI konfiguruje się osobno na opisanej poniżej liście trzech stanów.
 
-Wszystko oprócz tytułu zmienia się bezpośrednio na liście; nie ma okna edycji.
+Flagi i Use AI zmienia się bezpośrednio na liście. Tytuł edytuje się w miejscu lub w oknie *Update translation key* (zobacz niżej).
 
-**Gdzie:** Settings → Document Processing → Document Types → Table Columns
+**Gdzie:** Settings → Document Processing → Document Types → karta typu dokumentu → łącze **Tables** (tylko administratorzy)
 
 ## Przełączanie flagi
 
-Zaznacz lub odznacz pole wyboru w wierszu. Zmiana jest zapisywana natychmiast (*Successfully saved*).
+Zaznacz lub odznacz pole wyboru w wierszu. Zmiana jest zapisywana natychmiast; nie pojawia się żaden komunikat potwierdzenia.
 
 | Flaga | Włączona | Wyłączona |
 |---|---|---|
@@ -23,7 +23,12 @@ Flagi obowiązują dla dokumentów przesłanych lub uruchomionych ponownie **po*
 
 ## Zmiana tytułu
 
-Kliknij ikonę tłumaczenia w kolumnie *Actions* (*Update translation key*), wpisz nową etykietę i potwierdź. Ikona informacji obok pokazuje, która etykieta obowiązuje obecnie i skąd pochodzi. Zmienia się tylko etykieta; techniczna *Column name* pozostaje taka sama, więc skrypty, mapowania eksportu i wytrenowane reguły nadal działają.
+Są dwa sposoby:
+
+* Kliknij tytuł na liście, zmień tekst w oknie podręcznym *Update title* i naciśnij Enter.
+* Kliknij ikonę tłumaczenia w kolumnie *Actions*, aby otworzyć okno *Update translation key*. Pokazuje ono *Column name* (tylko do odczytu), *Title* i *Translation Key* (tylko do odczytu, z przyciskiem **Auto-Generate**) oraz przyciski **Back** i **Update**. Po **Update** pojawia się komunikat potwierdzenia.
+
+Ikona informacji obok pokazuje, która etykieta obowiązuje obecnie i skąd pochodzi. Zmienia się tylko etykieta; techniczna *Column name* pozostaje taka sama, więc skrypty, mapowania eksportu i wytrenowane reguły nadal działają.
 
 ## Zmiana typu lub tabeli
 
@@ -31,10 +36,10 @@ Nie jest to możliwe. Ukryj kolumnę (lub usuń ją, jeśli jest Twoja własna) 
 
 ## Usuwanie kolumny
 
-Akcja usuwania jest dostępna tylko dla kolumn utworzonych przez Twoją organizację. Kolumn domyślnych nie można usunąć, ukryj je.
+Akcja usuwania jest dostępna tylko dla kolumn utworzonych przez Twoją organizację. Kolumn domyślnych nie można usunąć; zamiast tego ukryj je.
 
 1. Otwórz menu z trzema kropkami w kolumnie *Actions* i wybierz **Delete**. Dla kolumn domyślnych ta pozycja nie jest dostępna.
-2. Potwierdź.
+2. Kolumna jest usuwana natychmiast. Nie ma okna potwierdzenia, więc sprawdź wiersz, zanim klikniesz.
 
 Co się dzieje:
 
@@ -45,7 +50,7 @@ Co się dzieje:
 
 ## Cofnięcie usunięcia
 
-Usuniętej kolumny nie można przywrócić z listy. Dodaj ją ponownie z tym samym tytułem: nazwa techniczna jest tworzona na podstawie tytułu, więc kolumna utworzona z tym samym tytułem otrzymuje tę samą *Column name* i istniejące mapowania znów do niej pasują.
+Usuniętej kolumny nie można przywrócić z listy. Możesz dodać ją ponownie z tym samym tytułem: nazwa techniczna jest tworzona na podstawie tytułu, więc nowa kolumna otrzymuje tę samą *Column name*. Sprawdź potem, czy mapowania i skrypty działają zgodnie z oczekiwaniami.
 
 ## Use AI: Domyślne, Tak lub Nie
 
@@ -61,4 +66,4 @@ Powrót do **Default** usuwa jawny wybór. Nowa własna kolumna zwykle nie nale�
 
 **Required**, **Read Only** i **Hidden** sterują kompletnością, edycją i widocznością; nie zastępują wyboru AI. **Nie** nie usuwa kolumny ani jej wartości i nie blokuje reguł, skryptów lub innych źródeł danych. Trening dostawcy i dodatkowe tagi AI mogą rozszerzyć faktyczne żądanie: rozwiąż sprzeczności także tam. Przełącznik nie zastępuje automatycznie wyniku pochodzącego wyłącznie z reguł.
 
-[Structured Output dla tabel](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Zobacz też [Structured Output dla tabel](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

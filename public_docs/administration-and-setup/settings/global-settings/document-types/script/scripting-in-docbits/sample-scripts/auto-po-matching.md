@@ -4,9 +4,13 @@
 
 Automatycznie uruchamia dopasowanie ZZ (Zamówienia Zakupu) gdy na fakturze obecny jest numer ZZ. Mikroserwis po-match-service porównuje pozycje faktury z pozycjami ZZ i uzupełnia wyniki dopasowania.
 
+## Zanim go użyjesz
+
+Skrypt usuwa początkowe „PO” z numeru zamówienia zakupu, niezależnie od tego, co następuje dalej. Jeśli Twoje rzeczywiste numery zamówień zaczynają się od liter PO (na przykład „POLE-5”), usuń blok czyszczenia, w przeciwnym razie dopasowanie będzie szukać niewłaściwego numeru. Numery PO, które zostały już zweryfikowane, są zapamiętywane w dokumencie i nie są dopasowywane po raz drugi.
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 

@@ -44,7 +44,7 @@ Następnie dodaj dla typu dokumentu konfigurację eksportu typu **Wierzchołek**
 
 Pola, które użytkownicy widzą na ekranie weryfikacji, są projektowane dla każdego typu dokumentu osobno.
 
-1. Otwórz **Ustawienia** → **Ustawienia globalne** → **Typy dokumentów**, wybierz typ dokumentu i kliknij **Więcej ustawień**.
+1. Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Typy dokumentów**, wybierz typ dokumentu i kliknij ikonę koła zębatego (**Więcej ustawień**).
 2. Otwórz kartę **Weryfikacja podatkowa Vertex** i kliknij **Weryfikacja podatkowa Design Vertex**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-pl.png" alt="Karta Weryfikacja podatkowa Vertex w ustawieniach typu dokumentu"><figcaption><p>Karta Weryfikacja podatkowa Vertex.</p></figcaption></figure>

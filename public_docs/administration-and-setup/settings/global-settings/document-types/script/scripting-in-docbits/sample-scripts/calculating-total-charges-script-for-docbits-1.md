@@ -1,37 +1,42 @@
-# Skrypt Obliczania Całkowitych Opłat dla DocBits
+# Obliczanie Łącznych Opłat
 
-### Przegląd
+## Co robi ten skrypt?
 
-Ten dokument opisuje szczegółowo skrypt „Calculating Total Charges", automatyzację zaprojektowaną do obliczania łącznych opłat na fakturach w DocBits. Skrypt identyfikuje pola zawierające termin „charge" i agreguje ich wartości, upraszczając procesy finansowe.
+Dodaje dodatkowe opłaty, tutaj fracht i pakowanie, i zapisuje sumę w polu `total_charges`. Użyj go, gdy Twoje dokumenty zawierają opłaty w osobnych polach, a eksport wymaga jednej sumy.
 
-### Cel
+## Zanim go użyjesz
 
-Głównym celem tego skryptu jest zwiększenie dokładności i efektywności przetwarzania faktur poprzez automatyczne sumowanie wszystkich pól związanych z opłatami w jeden całkowity wynik. Jest to niezbędne dla firm wymagających precyzyjnych obliczeń finansowych.
+Nazwy pól `additional_amount_2` (fracht) i `additional_amount` (pakowanie) oraz pole docelowe `total_charges` to przykłady. Zastąp je polami swojego typu dokumentu.
 
-### Przegląd Skryptu
+## Wyzwalacz
 
-Skrypt iteruje przez wszystkie pola dokumentu faktury, filtruje pola zawierające „charge" w nazwie i sumuje ich wartości.
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
-#### Fragment Kodu
+## Pełny skrypt
 
 ```python
-# Initialize total charges to zero
-total_charges = 0
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Iterate through all fields in the document
-for field_name, field_data in fields_dict.items():
-    # Check if 'charge' is in the field name (case insensitive)
-    if 'charge' in field_name.lower():
-        # Get the field value and add to total
-        charge_value = get_field_value(fields_dict, field_name, 0)
-        if charge_value:
-            total_charges += float(charge_value)
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # ignoruj wartości, które nie są zwykłymi liczbami
 
-# Update or create the total_charges field
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', total_charges)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', total_charges)
+# set_field_value tworzy pole, jeśli nie istnieje
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## Wyjaśnienie krok po kroku
+
+1. **Odczytaj kwoty frachtu i pakowania** za pomocą `get_field_value()`.
+2. **Dodaj wartości, które są liczbami**. Puste pola liczą się jako 0, a wartość, która nie jest zwykłą liczbą, jest pomijana zamiast zatrzymywać skrypt.
+3. **Zapisz sumę** z dwoma miejscami po przecinku w `total_charges`. Pole jest tworzone automatycznie, jeśli nie istnieje.
+
+## Użyte funkcje
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Odczyt wartości pola
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Zapis wartości pola, tworzy pole w razie potrzeby

@@ -17,7 +17,7 @@ Kolumna tabeli to jedno pole tabeli pozycji. Wszystko, co DocBits robi z tabelą
 ## Zakres
 
 * Kolumny tabeli są konfigurowane **dla każdej tabeli**, a tabela należy do **typu dokumentu**. Kolumny faktury nie wpływają na dowody dostawy.
-* Konfiguracja jest **dla każdej organizacji**. Podorganizacje ją dziedziczą.
+* Konfiguracja jest **dla każdej organizacji**.
 * To, które kolumny są *wypełniane* dla danego dostawcy, zależy od trenowania tego dostawcy lub od AI; konfiguracja kolumn określa tylko, które kolumny istnieją.
 
 ## Typowe powody zmiany konfiguracji

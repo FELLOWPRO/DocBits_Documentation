@@ -1,54 +1,69 @@
-# Wyszukiwanie Tekstu Zgodnosci (Reverse Charge)
+# Wyszukiwanie Tekstu Zgodności (Reverse Charge)
 
 {% hint style="info" %}
-**Dostepne od wersji 11.48.0** — Wymaga licencji `OPENSEARCH_ENABLED`.
+**Wymaganie wstępne:** Wyszukiwanie pełnotekstowe musi być włączone dla Twojej organizacji (preferencja `OPENSEARCH_ENABLED`); zobacz [Funkcje Wyszukiwania Fulltext i Wektorowego](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Co robi ten skrypt?
 
-Wyszukuje tekst zwiazany ze zgodnosciami, taki jak "REVERSE CHARGE", w archiwum dokumentow. Jesli zostanal znalezione pasujace dokumenty, kod podatkowy jest automatycznie ustawiany. Obsluguje zarowno dokladne dopasowanie frazy, jak i wyszukiwanie rozmyte (tolerancja bledow OCR).
+Pokazuje, jak użyć archiwum dokumentów, aby sprawdzić, czy dostawca użył frazy zgodności, takiej jak „REVERSE CHARGE”, na wcześniejszych fakturach, i zwrócić na to uwagę osoby sprawdzającej. Ponieważ wyszukiwanie w archiwum obejmuje **wszystkie** dokumenty organizacji, nigdy nie może samo rozstrzygać, co zawiera bieżąca faktura.
+
+{% hint style="warning" %}
+**Nie ustawiaj kodu podatkowego na podstawie archiwum.** `fulltext_search()` przeszukuje wszystkie dokumenty. Jeśli jakakolwiek faktura w archiwum zawiera tę frazę, wyszukiwanie zwraca trafienie dla każdej nowej faktury. Aby sprawdzić, czy **bieżący** dokument zawiera frazę, odczytaj jego własny tekst za pomocą `get_document_content()`, jak pokazano w [Wykrywanie Kodu Podatkowego](tax-code-detection.md).
+{% endhint %}
 
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
-## Pelny Skrypt
+## Pełny Skrypt
+
+Skrypt szuka wcześniejszych faktur tego **samego dostawcy**, które zawierają frazę, i pokazuje tylko wskazówkę.
 
 ```python
-# Szukaj "REVERSE CHARGE" w archiwum dokumentow organizacji
-rc_docs = fulltext_search(
-    "REVERSE CHARGE",
-    search_type="match_phrase",
-    doc_type="INVOICE",
-    size=5
-)
+vendor = get_field_value(document_data, "supplier_name", "")
 
-if rc_docs:
-    set_field_value(document_data, "tax_code", "RC")
+if vendor:
+    earlier = fulltext_search(
+        "REVERSE CHARGE",
+        search_type="match_phrase",
+        doc_type="INVOICE",
+        vendor_name=vendor,
+        size=5
+    )
+
+    current_doc_id = document_json["doc_id"]
+    earlier = [d for d in earlier if d["doc_id"] != current_doc_id]
+
+    if earlier:
+        set_field_as_invalid(
+            document_data, "tax_code",
+            f"Earlier invoices of this supplier mention reverse charge (for example {earlier[0]['name']}) - please check the tax code"
+        )
 ```
 
-## Wariant: Wyszukiwanie Rozmyte (Tolerancja Bledow OCR)
+## Wariant: Wyszukiwanie Rozmyte (Tolerancja Błędów OCR)
+
+Użyj `search_type="fuzzy"`, aby znaleźć także teksty z błędami odczytu OCR, takimi jak „REVERS CHARG” (do 2 znaków różnicy). Znajduje więcej, ale daje też więcej fałszywych trafień.
 
 ```python
-# Wyszukiwanie rozmyte toleruje bledy OCR jak "REVERS CHARG" lub "REVERSE GHARGE"
-rc_fuzzy = fulltext_search(
+earlier = fulltext_search(
     "REVERSE CHARGE",
     search_type="fuzzy",
-    vendor_name="ACME Corp"
+    doc_type="INVOICE",
+    vendor_name=vendor,
+    size=5
 )
-
-if rc_fuzzy:
-    set_field_value(document_data, "tax_code", "RC")
 ```
 
-## Wyjasnienie Krok po Kroku
+## Wyjaśnienie Krok po Kroku
 
-1. **Przeszukaj archiwum** pod katem dokladnej frazy "REVERSE CHARGE" za pomoca `fulltext_search()`
-2. **Filtruj po typie dokumentu** aby szukac tylko w fakturach
-3. **Jesli znaleziono**: Automatycznie ustaw pole kodu podatkowego na "RC"
-4. **Wariant rozmyty**: Uzyj `search_type="fuzzy"` aby wylapac bledy odczytu OCR (do 2 znakow roznicy)
+1. **Odczytaj nazwę dostawcy** bieżącego dokumentu.
+2. **Przeszukaj archiwum** pod kątem frazy, ograniczając do faktur tego dostawcy.
+3. **Wyklucz bieżący dokument** z trafień.
+4. **Pokaż wskazówkę** przy kodzie podatkowym, aby osoba sprawdzająca zweryfikowała traktowanie podatkowe. Skrypt nie zmienia kodu podatkowego.
 
-## Uzyte Funkcje
+## Użyte Funkcje
 
-- [fulltext\_search()](../fulltext-search-functions.md#fulltext\_search) — Przeszukaj tekst OCR wszystkich dokumentow
-- [set\_field\_value()](../field-functions.md#set\_field\_value) — Zapisz wartosc pola
+- [fulltext\_search()](../fulltext-search-functions.md#fulltext\_search) — Przeszukaj tekst OCR wszystkich dokumentów
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Pokaż komunikat walidacyjny

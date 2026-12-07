@@ -23,7 +23,7 @@ Wbudowane funkcje Pythona, operacje na ciagach znakow, matematyka, wyrazenia reg
 
 ### [Funkcje Wyszukiwania Fulltext i Wektorowego](fulltext-search-functions.md)
 
-Przeszukiwanie archiwow dokumentow, znajdowanie podobnych dokumentow i odpytywanie danych bazowych ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Dostepne od wersji 11.48.0**, wymaga licencji `OPENSEARCH_ENABLED`.
+Przeszukiwanie archiwow dokumentow, znajdowanie podobnych dokumentow i odpytywanie danych bazowych ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Wymaga włączenia wyszukiwania pełnotekstowego dla Twojej organizacji.
 
 ## Szybka referencja
 

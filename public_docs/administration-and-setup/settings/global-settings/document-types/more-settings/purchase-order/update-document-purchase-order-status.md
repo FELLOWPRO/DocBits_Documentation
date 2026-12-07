@@ -1,14 +1,16 @@
 # Aktualizuj status zamówienia zakupu
 
-To ustawienie dotyczy rodzajów dokumentów, które korzystają z zamówień zakupu. Kontroluje ono, czy dokument może otrzymywać aktualizacje statusu z powiązanego zamówienia zakupu. Przełącznik jest konfigurowany osobno dla każdego rodzaju dokumentu. Aby zobaczyć status zamówienia zakupu na tablicy rozdzielczej, odpowiednie pole musi być również dostępne i widoczne jako kolumna.
+**Aktualizacja dokumentu Status zamówienia zakupu** utrzymuje status zamówienia zakupu wyświetlany na tablicy rozdzielczej zgodny ze statusem zamówienia. Gdy zmienia się status powiązanego zamówienia zakupu, zmienia się razem z nim wartość **Statusu PO** dokumentu, dzięki czemu użytkownicy widzą na tablicy rozdzielczej, czy zamówienie jest nadal otwarte, odebrane lub zamknięte, bez otwierania dokumentu.
 
-Przed zmianą ustawienia wybierz właściwą organizację i rodzaj dokumentu. Do edycji ustawień rodzaju dokumentu potrzebny jest dostęp administratora. Zamówienie zakupu musi być powiązane z dokumentem, zanim zmiana statusu może zostać sprawdzona.
+Przełącznik jest konfigurowany osobno dla każdego rodzaju dokumentu. Aby zobaczyć status zamówienia zakupu na tablicy rozdzielczej, odpowiednie pole musi być również dostępne i widoczne jako kolumna.
+
+Do edycji ustawień rodzaju dokumentu potrzebny jest dostęp administratora. Zamówienie zakupu musi być powiązane z dokumentem, zanim jego status będzie mógł zostać zaktualizowany.
 
 ## Włącz ustawienie
 
 1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 2. Znajdź rodzaj dokumentu używany dla dokumentów powiązanych z zamówieniem zakupu, na przykład **Faktura**, i wybierz zębatkę na jego karcie, aby otworzyć **Więcej Ustawień**.
-3. Rozwiń sekcję **Zamówienie zakupu**. Znajdź **Aktualizacja dokumentu Status zamówienia zakupu** i włącz je. Ikona pomocy obok wyjaśnia tę opcję w aplikacji. Zmiana tego przełącznika nie zmienia pozostałych ustawień zamówienia zakupu w tej samej sekcji.
+3. Rozwiń sekcję **Zamówienie zakupu**. Znajdź **Aktualizacja dokumentu Status zamówienia zakupu** i włącz je. Ikona pomocy obok przełącznika wyjaśnia tę opcję w aplikacji.
 
 <figure><img src="../../../../../../.gitbook/assets/dbdc700-document-types-pl-20261011.png" alt="Strona Typy dokumentów z kartą Faktura i zębatką Więcej Ustawień"><figcaption>Otwórz ustawienia rodzaju dokumentu, którego używasz.</figcaption></figure>
 
@@ -26,7 +28,7 @@ Okno kolumn zawiera sekcje **Ukryte kolumny** i **Widoczne kolumny**. Strzałki 
 
 ## Sprawdź wyszukiwanie zamówienia zakupu
 
-W **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Pola → Ustawienia Danych Głównych** rozwiń **Wyszukaj dane główne**, a następnie **Order Header Lookup**. Sprawdź, czy wymagane mapowanie pól zamówienia zakupu istnieje i czy odpowiednie wyszukiwanie ma włączone **Automatyczne Wyzwalanie**, gdy potrzebne jest automatyczne wyszukiwanie. Poniższy zrzut ekranu pokazuje listę konfiguracji; czerwone krzyżyki oznaczają, że **Automatyczne Wyzwalanie** jest wyłączone dla tych przykładowych wierszy. Zrzut nie demonstruje zaktualizowanego statusu zamówienia zakupu.
+W **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Pola → Ustawienia Danych Głównych** rozwiń **Wyszukaj dane główne**, a następnie **Order Header Lookup**. Sprawdź, czy wymagane mapowanie pól zamówienia zakupu istnieje i czy odpowiednie wyszukiwanie ma włączone **Automatyczne Wyzwalanie**, gdy potrzebne jest automatyczne wyszukiwanie. Poniższy zrzut ekranu pokazuje listę konfiguracji. Czerwony krzyżyk oznacza, że **Automatyczne Wyzwalanie** jest wyłączone dla danego wiersza.
 
 <figure><img src="../../../../../../.gitbook/assets/dbdc700-lookup-po-header-pl-20261011.png" alt="Konfiguracja wyszukiwania Order Header Lookup ze statusem Przeszukiwalny i Automatyczne Wyzwalanie dla każdego pola"><figcaption>Sprawdź faktyczne wiersze wyszukiwania dla danego rodzaju dokumentu.</figcaption></figure>
 
@@ -34,13 +36,4 @@ Pomoc w konfigurowaniu wyszukiwania znajdziesz w artykule [Konfiguracja danych r
 
 ## Zweryfikuj na znanym dokumencie
 
-Użyj dokumentu już powiązanego z testowym zamówieniem zakupu. Zmień status tego zamówienia zakupu w zwykły sposób, odśwież tablicę rozdzielczą i sprawdź dokument oraz widoczne pole statusu zamówienia zakupu. Jeśli status nie aktualizuje się, sprawdź powiązanie dokumentu z zamówieniem zakupu, konfigurację wyszukiwania oraz to, czy odpowiednie pole zostało dodane na tablicę rozdzielczą. Nie zakładaj pomyślnej aktualizacji na podstawie samego przełącznika.
-
-## Znalezione tłumaczenia w aplikacji
-
-Podczas weryfikacji zrzutów ekranu w języku polskim stwierdzono następujące problemy w tłumaczeniu samej aplikacji (nie w tej dokumentacji). Zgłoszono je do zespołu aplikacji; w dokumentacji użyto terminów aplikacji dokładnie tak, jak brzmią:
-
-- Przełącznik nazywa się **Aktualizacja dokumentu Status zamówienia zakupu** — dziwnie złamana składnia (dosłownie „Update Document Purchase Order Status”); angielski oryginał to „Update Document Purchase Order Status”.
-- W menu **Typy dokumentów** karty pokazują angielskie nazwy **Purchase Order**, **Delivery Note**, **Order Confirmation**, **Customs Declaration**, **Freight Letter** oraz angielskie etykiety **Extraction** i **Standard** zamiast polskich.
-- W oknie **Ustawienia kolumn** przycisk **Zrobione** to dosłowne tłumaczenie angielskiego „Done”; w tym kontekście poprawne byłoby „Gotowe”.
-- W sekcji wyszukiwania nagłówek kolumny **Pole Walidacji** ma wartości **No Match** pozostawione po angielsku.
+Użyj dokumentu powiązanego z testowym zamówieniem zakupu. Zmień status tego zamówienia zakupu w zwykły sposób, odśwież tablicę rozdzielczą i sprawdź kolumnę **Status PO** dokumentu. Jeśli status nie aktualizuje się, sprawdź powiązanie dokumentu z zamówieniem zakupu, konfigurację wyszukiwania oraz to, czy pole zostało dodane na tablicę rozdzielczą.

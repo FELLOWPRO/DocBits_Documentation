@@ -1,18 +1,20 @@
-# Zamówienie zakupu
+# Włączanie dopasowania zamówień zakupu
 
 ## Przegląd
 
-To ustawienie włącza sekcję [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/), która staje się dostępna po walidacji dokumentu.
+Ustawienie **Purchase Order** włącza sekcję [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/), która staje się dostępna po walidacji dokumentu.
 
-<mark style="color:red;">**Uwaga**</mark>: Dla typu dokumentu **Invoice** muszą być spełnione następujące dodatkowe wymagania:
+{% hint style="warning" %}
+Dla typu dokumentu **Invoice** muszą być spełnione wszystkie poniższe warunki, zanim sekcja dopasowania stanie się dostępna:
 
-* Ustawienie **Purchase Order** musi być włączone (jak opisano na tej stronie)
-* Faktura musi być typu **Purchase Invoice**
-* Musi być obecna **Extracted Table**
+* Ustawienie **Purchase Order** jest włączone (jak opisano na tej stronie).
+* Faktura jest typu **Purchase Invoice**.
+* Obecna jest **Extracted Table**.
+{% endhint %}
 
 ## Kroki aktywacji <a href="#activation-steps" id="activation-steps"></a>
 
-1. Przejdź do **Settings → Document Types**.
+1. Przejdź do **Settings → Document Processing → Document Types**.
 2. Znajdź kartę typu dokumentu i kliknij ikonę koła zębatego (**More Settings**).
 3. Otwórz sekcję **Purchase Order** i włącz **Purchase Order**.
 
@@ -24,14 +26,14 @@ Po włączeniu ustawienia sekcja [**Purchase Order Matching**](../../../../../..
 
 ### Która ilość jest porównywana
 
-To, którą ilość zamówienia porównuje dopasowanie, zależy od **PO match server side**:
+To, którą ilość zamówienia porównuje dopasowanie, zależy od **PO match server side**. Przy wyłączonej opcji DocBits dopasowuje własnym mechanizmem. Przy włączonej dopasowanie działa według zasad dopasowywania typu dokumentu.
 
 * **PO match server side off** – obok przełącznika **Purchase Order** pojawia się lista **Match quantity**. Wybierz **Quantity**, **Received Quantity** lub **Received Delivery Open Quantity**. DocBits porównuje wybraną ilość własnym mechanizmem dopasowania.
 * **PO match server side on** – dopasowanie działa według zestawu reguł typu dokumentu, a **Match quantity** jest częścią tych reguł. Wiersz nagłówka sekcji pokazuje wtedy link **Configure PO matching rules**, który otwiera reguły. Zobacz [Purchase Order Matching Rules](purchase-order-matching-rules.md).
 
-{% hint style="info" %}
-Zrzut powyżej wykonano z włączonym **PO match server side**, dlatego lista **Match quantity** nie jest widoczna na tym ekranie - ustawia się ją w regułach dopasowania.
-{% endhint %}
+### Matchable PO lines only
+
+Przełącznik **Matchable PO lines only** wczytuje tylko linie zamówienia zakupu, które można jeszcze dopasować. Użytkownicy mogą pokazać wszystkie linie na ekranie dopasowania PO. Pojawia się, gdy **Purchase Order** i **PO match server side** są włączone. Nie ma wpływu, gdy włączone jest **Export non-matched PO lines** lub **Allow pre-payment before goods receipt**, ponieważ te opcje wymagają wszystkich linii zamówienia zakupu; strona ustawień pokazuje wtedy odpowiednią uwagę.
 
 ### Przedpłata przed przyjęciem towaru
 

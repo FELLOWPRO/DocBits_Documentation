@@ -1,8 +1,12 @@
 # Funkcje Tabel
 
-Funkcje do odczytu, zapisu i manipulacji tabelami oraz wierszami tabel.
+Użyj tych funkcji, gdy skrypt ma pracować na pozycjach dokumentu: odczytać kolumnę, obliczyć sumę wiersza, dodać kolumnę lub usunąć wiersze, które nie powinny być eksportowane. Typowy przypadek to sprawdzenie, czy suma wszystkich sum wierszy równa się kwocie netto.
 
-**Zrodlo:** `module/script/helper/document_table_script_functions.py`
+Skrypty tworzy się w **Settings → Document Types** (grupa **Document Processing**), wybierając **Scripts** przy typie dokumentu; zobacz [Aktywacja skryptów i zarządzanie nimi](../script-activation-and-management.md). Zmienne używane poniżej (`document_data`, `tables_dict`, `org_id`, `user`) są dostarczane automatycznie; zobacz [Zmienne kontekstowe](context-variables.md).
+
+{% hint style="warning" %}
+**Liczenie wierszy:** `remove_rows_from_table()` liczy od 0 (pierwszy wiersz ma indeks 0), natomiast `remove_all_rows_except_one_from_table()` liczy od 1 (pierwszy wiersz to wiersz 1). Sprawdź liczenie na dokumencie testowym, zanim zaczniesz polegać na skrypcie.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Liczba wierszy do usuniecia |
 | `start` | `int` | Indeks poczatkowy (od 0) |
 
-**Wyrzuca:** `ValueError` jesli `start` lub `count` jest poza zakresem
+**Wyrzuca:** `ValueError` jeśli `start` lub `count` jest poza zakresem. Kolejność parametrów to najpierw `count`, potem `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` usuwa 2 wiersze, zaczynając od pierwszego wiersza.
 
 **Przyklad — Usuwanie wierszy naglowka lub ostatniego wiersza:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Efekty uboczne:**
 - Zapisuje tabele pod `last_deleted_table`
-- Usuwa `po_items`, `po_multi_matched`, `po_match_status`
+- Usuwa `po_items`, `po_multi_matched`, `po_match_status`, więc wcześniejszy wynik dopasowania PO zostaje utracony
 
 **Przyklad:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Przywraca tabele wczesniej usuniete za pomoca `delete_tables()`.
+Przywraca tabele wcześniej usunięte za pomocą `delete_tables()`. Nie przyjmuje innych parametrów i działa tylko wtedy, gdy tabele zostały wcześniej usunięte przez `delete_tables()`; wynik dopasowania PO usunięty przez `delete_tables()` nie jest częścią kopii zapasowej.
 
 ```python
 restore_tables(document_data)

@@ -22,7 +22,7 @@ Lorsque la qualité du document est inférieure au seuil sélectionné, choisiss
 * **Exécuter à nouveau après confirmation** : DocBits demande une confirmation avant de poursuivre le traitement.
 * **Lancer une erreur** : le traitement s’arrête et un message indique que le seuil de qualité n’est pas atteint.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-fr.png" alt="Qualité OCR : seuil minimal et comportement lorsque la qualité du document est insuffisante."><figcaption><p>Qualité OCR : seuil minimal et comportement lorsque la qualité du document est insuffisante.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-fr.png" alt="Qualité OCR : seuil minimal et comportement lorsque la qualité du document est insuffisante."><figcaption><p>Qualité OCR : seuil minimal et comportement lorsque la qualité du document est insuffisante.</p></figcaption></figure>
 
 Les valeurs et les options affichées dans les captures illustrent la configuration observée ; elles ne constituent pas des valeurs par défaut pour toutes les organisations.
 
@@ -46,7 +46,7 @@ Les valeurs et les options affichées dans les captures illustrent la configurat
 
 **Utiliser les données de l’IA pour les tableaux si elles sont disponibles** permet d’utiliser les données OCR des tableaux plutôt que le texte électronique intégré, même lorsque **Utiliser l’E-Texte s’il est disponible** est activé.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-fr.png" alt="Paramètres OCR pour les tableaux : utilisation des données de l’IA lorsqu’elles sont disponibles."><figcaption><p>Paramètres OCR pour les tableaux : utilisation des données de l’IA lorsqu’elles sont disponibles.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-fr.png" alt="Paramètres OCR pour les tableaux : utilisation des données de l’IA lorsqu’elles sont disponibles."><figcaption><p>Paramètres OCR pour les tableaux : utilisation des données de l’IA lorsqu’elles sont disponibles.</p></figcaption></figure>
 
 ## Paramètres OCR pour les champs d’en-tête
 
@@ -55,6 +55,6 @@ Les valeurs et les options affichées dans les captures illustrent la configurat
 
 Lorsque les deux options sont activées, l’ordre d’exécution est le suivant : **extraction par règles → extraction de l’IA**.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-fr.png" alt="Paramètres OCR pour les champs d’en-tête : extraction par règles et extraction de l’IA."><figcaption><p>Paramètres OCR pour les champs d’en-tête : extraction par règles et extraction de l’IA.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-fr.png" alt="Paramètres OCR pour les champs d’en-tête : extraction par règles et extraction de l’IA."><figcaption><p>Paramètres OCR pour les champs d’en-tête : extraction par règles et extraction de l’IA.</p></figcaption></figure>
 
 Pour obtenir de meilleurs résultats et un comportement cohérent, activez les deux options afin de combiner l’extraction par règles et l’extraction de l’IA. Vérifiez les résultats sur vos documents avant de retenir la configuration adaptée.

@@ -4,10 +4,8 @@ description: Prise en charge des documents électroniques CHILE DTE dans DocBits
 
 # 🇨🇱 CHILE DTE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Chili](chile.md). Sélectionnez le type de document métier avant de vérifier les champs. La facture, l’avoir et les informations de livraison utilisent des correspondances différentes.
+**Avant de vous appuyer sur ce format.** Sélectionnez le type de document métier avant de vérifier les champs. La facture, l’avoir et les informations de livraison utilisent des correspondances différentes. Aperçu du pays : [Chili](chile.md).
 {% endhint %}
 
 | Propriété | Valeur |
@@ -28,7 +26,11 @@ DTE (Documento Tributario Electrónico) est la norme chilienne de documents fisc
 | 56 | Nota de Débito (Note de débit) |
 | 61 | Nota de Crédito (Note de crédit) |
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant | Statut |
 |-----------|--------|
@@ -36,11 +38,15 @@ DTE (Documento Tributario Electrónico) est la norme chilienne de documents fisc
 | Extraction des champs | ✅ Pris en charge |
 | Transformation | ✅ Pris en charge |
 
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
+
 ## Aperçu par défaut
 
 <figure><img src="../../../../../../.gitbook/assets/chile-dte-preview.png" alt="Aperçu de facture Chile DTE dans DocBits"><figcaption><p>Aperçu par défaut DocBits pour une CHILE DTE FACTURA (type 33)</p></figcaption></figure>
 
 ## Mappage des champs
+
+Les tableaux indiquent où DocBits lit chaque valeur dans le fichier XML (colonne XPath). La plupart des lecteurs n’ont besoin que de la première et de la dernière colonne : le champ DocBits et sa remarque.
 
 ### Champs d'en-tête
 
@@ -94,5 +100,5 @@ L'élément enveloppe est `<EnvioDTE>` et chaque DTE est enveloppé dans `<DTE><
 
 ## Voir aussi
 
-- [Normes de e-facturation actuellement prises en charge](README.md)
+- [Formats eDocs, versions et guides par pays](README.md)
 - [Documents électroniques pris en charge](./)

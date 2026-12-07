@@ -4,28 +4,24 @@ description: Prise en charge des documents électroniques MYINVOIS dans DocBits
 
 # 🇲🇾 MYINVOIS
 
-<!-- edocs-country-scope -->
+Utilisez cette page lorsque des fournisseurs malaisiens envoient des documents MyInvois au format XML UBL 2.1. DocBits lit le XML et en renseigne les champs de la facture.
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Malaisie](malaysia.md). Le chemin d’extraction examiné repose sur XML. La plateforme nationale accepte aussi JSON, mais cela ne démontre pas la prise en charge de l’import JSON par cette correspondance DocBits.
+DocBits lit le chemin XML de ce format. La plateforme nationale accepte aussi JSON, mais cela ne signifie pas que l’import JSON est disponible dans ce mappage DocBits. La lecture d’un fichier ne soumet rien à la LHDN, et un fichier lu avec succès ne prouve pas que la LHDN l’a accepté.
 {% endhint %}
 
 | Propriété | Valeur |
 | --------- | ------ |
 | **Pays / Région** | Malaisie |
 | **Types de documents** | Facture, Note de crédit, Note de débit, Facture d'autofacturation |
-| **Format** | XML UBL 2.1 / JSON |
+| **Format** | XML UBL 2.1 |
 | **Norme** | MyInvois (LHDN - Lembaga Hasil Dalam Negeri) |
 
-MyInvois est le système de facturation électronique de la Malaisie, exploité par l'administration fiscale (LHDN). En vigueur depuis août 2024 pour les grandes entreprises, il exige que toutes les factures soient soumises au portail MyInvois pour validation et reçoivent un identifiant unique. Le système utilise UBL 2.1 et prend en charge les formats de soumission XML et JSON.
+MyInvois est le système de facturation électronique de la Malaisie, exploité par l’administration fiscale (LHDN). Il exige que les factures soient soumises au portail MyInvois pour validation, où elles reçoivent un identifiant unique. Le système utilise UBL 2.1 ; consultez les annonces de la LHDN pour connaître les dates de déploiement en vigueur pour la taille de votre entreprise.
 
-## Statut de prise en charge
+## Comment DocBits la traite
 
-| Composant | Statut |
-| --------- | ------ |
-| Aperçu | ✅ Pris en charge |
-| Extraction des champs | ✅ Pris en charge |
-| Transformation | ✅ Pris en charge |
+DocBits dispose d’une entrée de format dédiée pour cette norme (libellé exact : `MYINVOIS`). Les factures et les avoirs disposent chacun de leur propre entrée de règle avec classification, transformation, aperçu et chemins d’extraction. Le [Guide Malaisie](malaysia.md) répertorie les composants de configuration exacts. Vous pouvez vérifier ou remplacer le mappage sous **Paramètres → Traitement des documents → Types de documents → E-Doc** ; les paramètres de votre organisation prévalent sur les valeurs par défaut.
 
 ## Aperçu par défaut
 
@@ -34,3 +30,4 @@ MyInvois est le système de facturation électronique de la Malaisie, exploité 
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
+* [Guide Malaisie](malaysia.md)

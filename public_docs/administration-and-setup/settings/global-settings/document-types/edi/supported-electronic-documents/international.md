@@ -4,21 +4,15 @@ description: "Les entrées internationales comprennent Peppol BIS 3.0, UBL 2.1, 
 
 # International
 
-Utilisez ce guide pour identifier la famille configurée et le périmètre des versions avant de tester un fichier source.
+Cette page répertorie les formats de documents électroniques internationaux configurés dans DocBits, les libellés de format exacts à rechercher dans les paramètres et les composants de configuration disponibles pour chacun. La manière de vérifier et de tester un format est décrite dans la [vue d’ensemble](README.md#verifier-un-format-dans-votre-organisation).
 
 [Tous les pays et périmètre de prise en charge](README.md)
 
 ## Vidéo explicative du pays
 
-La narration localisée et les sous-titres WebVTT expliquent le choix du format, la configuration et les vérifications d’acceptation.
-
-Cette visite en lecture seule montre la configuration existante du pays dans DocBits. Vérifiez la source utilisée et la version active, puis testez des factures, des avoirs et des exports représentatifs dans votre organisation.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_international/v2/fr.mp4" %}
 
-[International — Vidéo explicative du pays](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_international/v2/fr.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_international/v2/fr.vtt)
+[Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_international/v2/fr.vtt)
 
 ## Variantes et limites de version
 
@@ -28,11 +22,20 @@ Les entrées internationales comprennent Peppol BIS 3.0, UBL 2.1, CII pur, EDI, 
 
 Les correspondances de facture, de commande, de réponse et d’expédition sont distinctes. Le traitement des fichiers ne fournit pas, à lui seul, de point d’accès Peppol ni de connexion aux partenaires commerciaux.
 
-Les tableaux consignent une vérification du catalogue de développement effectuée le 17 octobre 2026 et du code de traitement correspondant. Ils décrivent les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Votre organisation peut remplacer les valeurs par défaut.
+Les tableaux reflètent une vérification de la configuration d’octobre 2026. Ils répertorient les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Voir [comment lire la matrice des composants](README.md#lire-la-matrice-des-composants-sur-les-pages-par-pays).
+
+## Les familles de formats
+
+* **Peppol BIS 3.0 et les autres entrées Peppol :** documents des spécifications métier Peppol (facture, commande, réponse à commande, avis d’expédition), fondés sur XML UBL.
+* **UBL 2.1 et CII pur :** deux syntaxes XML pour les factures et avoirs électroniques. Les entrées CII pur sont listées par version (D16B à D24B) et pour les variantes UE et hors UE.
+* **EDI et INVOIC02 :** messages classiques de type EDI pour la commande, la confirmation de commande et la facture.
+* **cXML et OCI :** formats de commande et de confirmation de commande utilisés par les catalogues d’achat et de punch-out.
+* **BOD :** Business Object Documents (commande). L’entrée nommée `BOD` ne dispose que de la classification ; `PURCHASE ORDER BOD` dispose de tous les composants.
+* **SPS Commerce RSX 7.7.4 :** un format XML pour partenaires commerciaux ; consultez la matrice pour ses types de documents.
 
 ## Matrice des règles et composants examinés
 
-| Libellé exact du format | Clé de document de la règle | Composants disponibles |
+| Libellé exact du format | Type de document | Composants disponibles (C / T / P / E) |
 | --- | --- | --- |
 | `BOD` | `PURCHASE_ORDER` | C / — / — / — |
 | `CXML ORDER CONFIRMATION` | `ORDER_CONFIRMATION` | C / T / P / E |
@@ -78,29 +81,15 @@ Les tableaux consignent une vérification du catalogue de développement effectu
 | `UBL 2.1 ORDER` | `PURCHASE_ORDER` | C / T / P / E |
 | `UBL 2.1 ORDER RESPONSE` | `ORDER_CONFIRMATION` | C / T / P / E |
 
-C = classification, T = Transformation, P = Preview, E = Extraction Paths. La clé de document sert à rechercher la règle ou la configuration ; elle ne garantit pas la valeur finale enregistrée de invoice_type. Une transformation peut classifier un avoir au moyen d’une correspondance INVOICE.
-
-Un tiret signifie que la vérification de l’état n’a pas signalé de composant dédié pour cette combinaison exacte de format et de clé de document. Cela n’exclut pas une correspondance partagée ou de repli. Vérifiez le mécanisme de résolution effectivement utilisé et un fichier représentatif avant de vous appuyer sur ce chemin.
+C = classification, T = Transformation, P = Aperçu, E = Chemins d’extraction. Un tiret signifie qu’aucun composant dédié n’a été signalé pour ce format et ce type de document. Détails : [lire la matrice des composants](README.md#lire-la-matrice-des-composants-sur-les-pages-par-pays).
 
 ## Trouver la correspondance dans DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-international-fr.png" alt="International: UBL 2.1"><figcaption><p>Interface réelle de développement : le format représentatif et ses composants de configuration disponibles. Les autres versions figurent dans la matrice.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-international-fr.png" alt="Liste E-Doc dans les paramètres avec UBL 2.1 et ses composants de configuration"><figcaption><p>Le format représentatif dans la liste E-Doc avec ses composants de configuration. Les autres versions figurent dans la matrice.</p></figcaption></figure>
 
-## Vérifications d’acceptation
+## Tester avant le déploiement
 
-La vérification d’un composant confirme la présence d’une configuration. Ce n’est pas un test de traitement de bout en bout pour chaque version. Testez le contenu exact et le chemin de traitement de facture ou d’avoir requis par votre intégration.
-
-## Vérifier un format dans votre organisation
-
-1. Conservez le XML d’origine ou le PDF avec son XML intégré. Relevez l’espace de noms, le schéma ou l’identifiant de personnalisation, ainsi que la version et le profil déclarés.
-
-2. Ouvrez Paramètres → Types de documents → E-Doc pour le document métier concerné. Recherchez le format exact de document électronique indiqué dans le guide.
-
-3. Vérifiez la source Default ou Custom effectivement utilisée et sa version de configuration active. Examinez Transformation, Preview et Extraction Paths. Enregistrer un brouillon ne l’active pas.
-
-4. Testez des fichiers source représentatifs pour chaque syntaxe, version et document métier dont vous avez besoin. Vérifiez les champs clés, les montants, les taxes, la classification facture/avoir et l’export ERP.
-
-5. Confirmez séparément la politique de validation et le transport. Préservez les correspondances personnalisées et vérifiez les approbations ainsi que l’historique des exports avant de relancer des documents existants.
+Testez un fichier source représentatif avant de vous appuyer sur un format, comme décrit dans [Vérifier un format dans votre organisation](README.md#verifier-un-format-dans-votre-organisation) et [Vérifications d’acceptation](README.md#acceptance-checks).
 
 ## Référence de format associée
 

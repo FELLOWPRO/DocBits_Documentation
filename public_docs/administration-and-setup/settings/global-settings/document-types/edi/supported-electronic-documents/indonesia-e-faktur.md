@@ -4,10 +4,8 @@ description: Prise en charge du document électronique INDONESIA E-FAKTUR dans D
 
 # 🇮🇩 INDONESIA E-FAKTUR
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Indonésie](indonesia.md). L’entrée ne précise pas de numéro de version. Confirmez le contenu XML réel ; une facture imprimée ou une image QR ne démontre pas la prise en charge XML.
+**Avant de vous appuyer sur ce format.** L’entrée ne précise pas de numéro de version. Confirmez le contenu XML réel ; une facture imprimée ou une image QR ne démontre pas la prise en charge XML. Aperçu du pays : [Indonésie](indonesia.md).
 {% endhint %}
 
 | Propriété              | Valeur                                     |
@@ -19,13 +17,19 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 
 e-Faktur est le système indonésien de facture fiscale électronique exploité par la Direction générale des impôts (DJP). Il est obligatoire pour tous les contribuables PKP (Pengusaha Kena Pajak) et comprend le numéro de série NSFP (Nomor Seri Faktur Pajak), les identifiants fiscaux NPWP et les calculs de PPN (TVA).
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant             | Statut           |
 | --------------------- | ---------------- |
 | Aperçu                | ✅ Pris en charge |
 | Extraction des champs | ✅ Pris en charge |
 | Transformation        | ✅ Pris en charge |
+
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
 
 ## Aperçu par défaut
 

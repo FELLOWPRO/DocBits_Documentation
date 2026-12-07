@@ -7,7 +7,7 @@ description: Support du document électronique BRAZIL NF-E dans DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Brésil](brazil.md). Il s’agit de familles de documents différentes. Une version NFS-e configurée ne certifie pas chaque schéma municipal ni chaque structure nationale de facture de services.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Brésil](brazil.md). La NF-e couvre les biens et le commerce interétatique ; les factures de services forment une autre famille (voir [BRAZIL NFS-E](brazil-nfse.md)). Une version configurée ne certifie pas chaque structure possible.
 {% endhint %}
 
 | Propriété | Valeur |

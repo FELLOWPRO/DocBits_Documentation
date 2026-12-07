@@ -4,10 +4,10 @@ description: Prise en charge des documents électroniques MEXICO CFDI 3.3 dans D
 
 # 🇲🇽 MEXICO CFDI 3.3
 
-<!-- edocs-country-scope -->
+Utilisez cette page pour les fichiers CFDI mexicains de version 3.3. Cette version a été remplacée par [CFDI 4.0](mexico-cfdi-4-0.md) ; vous la rencontrerez surtout sur des factures historiques.
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Mexique](mexico.md). Vérifiez l’espace de noms, la version et TipoDeComprobante. Un montant négatif ne suffit pas à identifier un avoir ; l’analyse du fichier ne certifie pas la validation par le SAT.
+Vérifiez l’espace de noms, la version et l’attribut `TipoDeComprobante` du fichier pour savoir de quel type de document et de quelle version il s’agit. Un avoir ne se reconnaît pas à un montant négatif seul. La lecture d’un fichier ne soumet rien au SAT, et un fichier lu avec succès ne prouve pas que le SAT l’a accepté.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -19,13 +19,13 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 
 CFDI 3.3 est la génération précédente de la norme mexicaine de reçu fiscal numérique émise par le SAT (Servicio de Administración Tributaria). Bien qu'elle ait été remplacée par CFDI 4.0, de nombreuses factures historiques utilisent encore cette version. Elle comprend l'UUID (folio fiscal), les identifiants RFC et les calculs de taxes IEPS/IVA.
 
-## Statut de prise en charge
+## Comment DocBits la traite
 
-| Composant | Statut |
-| --------- | ------ |
-| Aperçu | ✅ Pris en charge |
-| Extraction des champs | ✅ Pris en charge |
-| Transformation | ✅ Pris en charge |
+DocBits dispose d’une entrée de format dédiée pour cette norme (libellé exact : `MEXICO CFDI 3.3`). Pour les factures, la classification, la transformation, l’aperçu et les chemins d’extraction sont disponibles. Le [Guide Mexique](mexico.md) répertorie les composants de configuration exacts. Vous pouvez vérifier ou remplacer le mappage sous **Paramètres → Traitement des documents → Types de documents → E-Doc** ; les paramètres de votre organisation prévalent sur les valeurs par défaut.
+
+## Limites
+
+* Avoirs : la liste des règles ne contient pas d’entrée d’avoir distincte pour ce format. Une transformation peut classer un avoir via le mappage de facture ; testez donc un avoir représentatif avant de vous y fier.
 
 ## Aperçu par défaut
 
@@ -34,3 +34,4 @@ CFDI 3.3 est la génération précédente de la norme mexicaine de reçu fiscal 
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
+* [Guide Mexique](mexico.md)

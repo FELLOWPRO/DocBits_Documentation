@@ -4,21 +4,15 @@ description: "Thailand E-Tax Invoice è la famiglia configurata."
 
 # Thailandia
 
-Usate questa guida per identificare la famiglia configurata e l’ambito delle versioni prima di provare un file sorgente.
+Questa pagina elenca i formati di documento elettronico configurati in DocBits per la Thailandia, le etichette esatte da cercare nelle impostazioni e i componenti di configurazione disponibili per ciascuno. Come verificare e provare un formato è descritto nella [panoramica](README.md#verificare-un-formato-nellorganizzazione).
 
 [Tutti i paesi e ambito del supporto](README.md)
 
 ## Video esplicativo del paese
 
-La narrazione localizzata e i sottotitoli WebVTT spiegano la selezione del formato, la configurazione e le verifiche di accettazione.
-
-Questa panoramica in sola lettura mostra la configurazione esistente del paese in DocBits. Verificate la fonte utilizzata e la versione attiva, quindi provate fatture, note di credito ed esportazioni rappresentative nella vostra organizzazione.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_thailand/v2/it.mp4" %}
 
-[Thailandia — Video esplicativo del paese](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_thailand/v2/it.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_thailand/v2/it.vtt)
+[Sottotitoli (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_thailand/v2/it.vtt)
 
 ## Varianti e limiti delle versioni
 
@@ -26,40 +20,26 @@ Thailand E-Tax Invoice è la famiglia configurata.
 
 **Sintassi:** XML
 
-L’etichetta non indica una versione. Confermate la struttura XML sorgente; la verifica delle firme e la consegna alla piattaforma fiscale richiedono controlli separati.
+L’etichetta non indica una versione. Conferma la struttura XML sorgente; la verifica delle firme e la consegna alla piattaforma fiscale richiedono controlli separati.
 
-Le tabelle riportano una verifica del catalogo di sviluppo effettuata il 17 ottobre 2026 e del relativo codice di elaborazione. Descrivono le regole e i componenti di configurazione disponibili, senza certificare ogni file, requisito legale o distribuzione in produzione. L’organizzazione può sostituire le impostazioni predefinite.
+Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili; non certificano ogni file, requisito legale o distribuzione in produzione. Vedi [come leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
 
 ## Matrice delle regole e dei componenti esaminati
 
-| Etichetta esatta del formato | Chiave del documento della regola | Componenti disponibili |
+| Etichetta esatta del formato | Tipo di documento | Componenti disponibili (C / T / P / E) |
 | --- | --- | --- |
 | `THAILAND E-TAX INVOICE` | `INVOICE` | C / T / P / E |
 
-C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. La chiave del documento è la chiave di ricerca della regola o configurazione; non garantisce il valore finale memorizzato di invoice_type. Una trasformazione può classificare una nota di credito tramite una mappatura INVOICE.
-
-Un trattino indica che la verifica dello stato non ha rilevato un componente dedicato per questa esatta combinazione di formato e chiave del documento. Non esclude una mappatura condivisa o di ripiego. Verificate il meccanismo di risoluzione effettivamente utilizzato e un file rappresentativo prima di fare affidamento su quel percorso.
+C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un trattino indica che per questo formato e questo tipo di documento non è stato riportato alcun componente dedicato. Dettagli: [leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
 
 ## Trovare la mappatura in DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-thailand-it.png" alt="Thailandia: THAILAND E-TAX INVOICE"><figcaption><p>Interfaccia reale di sviluppo: il formato rappresentativo e i relativi componenti di configurazione disponibili. Le altre versioni sono elencate nella matrice.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-thailand-it.png" alt="Elenco E-Doc nelle impostazioni con THAILAND E-TAX INVOICE e i relativi componenti di configurazione"><figcaption><p>Il formato rappresentativo nell’elenco E-Doc con i relativi componenti di configurazione. Le altre versioni sono elencate nella matrice.</p></figcaption></figure>
 
-## Verifiche di accettazione
+## Prova prima della messa in produzione
 
-La verifica di un componente conferma la presenza della configurazione. Non è un test di elaborazione completo per ogni versione. Provate il contenuto esatto e il percorso di elaborazione di fatture o note di credito richiesto dall’integrazione.
-
-## Verificare un formato nell’organizzazione
-
-1. Conservate l’XML originale o il PDF con il relativo XML incorporato. Leggete lo spazio dei nomi, lo schema o l’identificatore di personalizzazione, nonché la versione e il profilo dichiarati.
-
-2. Aprite Impostazioni → Tipi di documento → E-Doc per il documento aziendale pertinente. Cercate il formato esatto del documento elettronico indicato nella guida.
-
-3. Verificate la sorgente Default o Custom effettivamente utilizzata e la sua versione di configurazione attiva. Esaminate Transformation, Preview ed Extraction Paths. Salvare una bozza non la attiva.
-
-4. Provate file sorgente rappresentativi per ogni sintassi, versione e documento aziendale necessari. Verificate i campi principali, gli importi, le imposte, la classificazione fattura/nota di credito e l’esportazione ERP.
-
-5. Confermate separatamente i criteri di validazione e il trasporto. Conservate le mappature personalizzate e controllate le approvazioni e la cronologia delle esportazioni prima di riavviare l’elaborazione dei documenti esistenti.
+Prova un file sorgente rappresentativo prima di fare affidamento su un formato, come descritto in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione) e nelle [Verifiche di accettazione](README.md#verifiche-di-accettazione).
 
 ## Riferimento al formato correlato
 
-- [🇹🇭 THAILAND E-TAX INVOICE](thailand-e-tax-invoice.md)
+* [🇹🇭 THAILAND E-TAX INVOICE](thailand-e-tax-invoice.md)

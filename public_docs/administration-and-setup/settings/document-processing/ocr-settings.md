@@ -68,7 +68,7 @@ Se um documento não atingir a qualidade definida, o DocBits oferece três opç�
 
     Também pode mudar de versão se não obtiver os resultados esperados ou enquanto analisa a qualidade do OCR. Passe o cursor sobre o ícone de ajuda junto a **Versão OCR de IA** para ver uma breve explicação na aplicação.
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-pt.png" alt="Configurações gerais de OCR: utilização de E-Text, correção de inclinação com DESKEW e seleção da versão OCR de IA."><figcaption><p>Configurações gerais de OCR: utilização de E-Text, correção de inclinação com DESKEW e seleção da versão OCR de IA.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-pt.png" alt="Configurações gerais de OCR com a lista da versão OCR de IA aberta: 1_2, 2_0, 2_1, Nexus e Nexus Classic"><figcaption><p>Configurações gerais de OCR com a lista da versão OCR de IA aberta: 1_2, 2_0, 2_1, Nexus e Nexus Classic</p></figcaption></figure>
 
 ## Configurações OCR para tabelas
 

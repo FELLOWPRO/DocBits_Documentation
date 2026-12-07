@@ -26,7 +26,7 @@ ebInterface es el estándar austriaco de facturación electrónica mantenido por
 | Transformación | ✅ Compatible |
 
 ## Vista previa predeterminada
-<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Vista previa de factura Austria ebInterface en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una factura AUSTRIA EBINTERFACE</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Vista previa predeterminada de DocBits de una factura Austria ebInterface"><figcaption><p>Vista previa predeterminada de DocBits para una factura AUSTRIA EBINTERFACE</p></figcaption></figure>
 
 ## Asignación de campos
 ### Campos de encabezado
@@ -82,7 +82,14 @@ Ruta de fila: `eb:Details/eb:ItemList/eb:ListLineItem`
 
 Todas las versiones comparten el elemento raíz `<eb:Invoice>` con el URI de espacio de nombres correspondiente.
 
+## Diferencias entre versiones
+
+La asignación de campos anterior se aplica a ebInterface 6.0 y 6.1, que solo se diferencian en su espacio de nombres y en los cambios introducidos por el estándar:
+
+| Versión | Espacio de nombres | Notas |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Introdujo la armonización con la norma europea EN 16931 manteniendo la compatibilidad con los requisitos específicos de Austria. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Reglas de validación actualizadas, mejor soporte de notas de crédito y mayor compatibilidad con la red Peppol para la facturación transfronteriza. |
+
 ## Relacionados
-- [Austria ebInterface 6.0](austria-ebinterface.md)
-- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Documentos electrónicos compatibles](./)

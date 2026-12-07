@@ -1,6 +1,6 @@
 # Mapeo EDI 810 (Factura)
 
-Estas son referencias ilustrativas a campos de origen de X12 004010, no un mapeo activo de DocBits verificado. Antes de configurar la extracción, compruebe la guía de implementación del socio, los bucles de segmentos, calificadores, estado, moneda, unidades y base del precio. Los importes N2 tienen dos decimales implícitos. Multiplicar cantidad por precio unitario no añade impuestos; aplique por separado las reglas acordadas de impuestos y descuentos.
+Estas son referencias ilustrativas a campos de origen de X12 004010, no un mapeo activo de DocBits verificado. Compruébelas con la guía de implementación de su socio y pruébelas con un archivo representativo antes de utilizarlas. Los importes N2 tienen dos decimales implícitos.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

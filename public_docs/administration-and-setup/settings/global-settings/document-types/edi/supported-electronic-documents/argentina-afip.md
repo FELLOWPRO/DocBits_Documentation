@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico ARGENTINA A
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Argentina](argentina.md). La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Verifique la asignación utilizada y pruebe un ejemplo real de nota de crédito.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Argentina](argentina.md). Existe una entrada de clasificación de notas de crédito, pero no tiene un paquete de extracción dedicado. Verifique la asignación vigente y pruebe con un ejemplo real de nota de crédito.
 {% endhint %}
 
 | Propiedad            | Valor                                                                      |
@@ -18,7 +18,7 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 | **Estándar**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Configuración regional** | `es_AR`                                                              |
 
-El estándar ARGENTINA AFIP es el formato de factura electrónica de la autoridad tributaria federal argentina (AFIP). Los documentos se identifican mediante `<tipoComprobante>`; por ejemplo, el tipo `001` = Factura A. Cada factura incluye un número CAE (Código de Autorización Electrónica) y un código de barras para la validación de la AFIP.
+El estándar ARGENTINA AFIP es el formato de factura electrónica de la autoridad tributaria federal argentina (AFIP). Los documentos se identifican mediante `<tipoComprobante>`; por ejemplo, el tipo `001` = Factura A. Cada factura incluye un número CAE (Código de Autorización Electrónica) y un código de barras para la validación de la AFIP. Esta página cubre únicamente el tipo `001` (Factura A); el resto de tipos de comprobante se tratan en [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Estado de compatibilidad
 

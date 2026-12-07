@@ -1,39 +1,39 @@
 # Caso 15: Recargo de cabecera - Recargo por unidad fuera de la tolerancia (Rechazado)
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+{% hint style="info" %}
+Este es un ejemplo ilustrativo de una asignación configurada, no un comportamiento predeterminado. Los resultados reales dependen de las reglas activas, de la asignación de exportación y de las decisiones de aprobación. Consulte la [descripción general](README.md).
+{% endhint %}
 
 ## Escenario:
 
-El recargo de cabecera por unidad está fuera de tolerancia y no ha sido aprobado.
+El recargo de cabecera por unidad está fuera de la tolerancia y no se ha aprobado.
 
 ## Acción:
 
-El sistema ajusta el recargo de cabecera para que coincida con la orden de compra, procesa la transacción en consecuencia y genera las notas necesarias.
+La asignación de ejemplo ajusta el recargo de cabecera al de la orden de compra, procesa la transacción en consecuencia y, si la asignación de exportación lo prevé, asigna la diferencia a una nota de débito o de crédito.
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $4.00
-  * Quantity: 1,500 units
-  * Total Header Charge Amount: $6,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $5.00 — 25% above the PO value, outside the configured ±5% tolerance; rejected.
-  * Quantity: 1,500 units
-  * Total Header Charge Amount: $7,500.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **Orden de compra (PO):**
+  * Recargo de cabecera por unidad: $4.00
+  * Cantidad: 1,500 unidades
+  * Importe total del recargo de cabecera: $6,000.00
+* **Factura recibida:**
+  * Recargo de cabecera por unidad: $5.00 — 25 % por encima del valor de la PO, fuera de la tolerancia configurada de ±5 %; rechazado.
+  * Cantidad: 1,500 unidades
+  * Importe total del recargo de cabecera: $7,500.00
+* **Niveles de tolerancia:**
+  * Tolerancia del recargo de cabecera por unidad: ±5 %
 
-Dado que el Header Charge Per Unit ($5.00) excede el rango de tolerancia aceptable del 5% y no ha sido aprobado, el sistema:
+Dado que el recargo de cabecera por unidad ($5.00) supera el rango de tolerancia aceptable del 5 % y no se ha aprobado, la asignación de ejemplo hace lo siguiente:
 
-1. **Rechazar el recargo de cabecera facturado por unidad:** El sistema no acepta el recargo de cabecera facturado por unidad de $5.00 debido a que la variación excede el límite de tolerancia.
-2. **Ajustar el recargo de cabecera por unidad:** El sistema ajusta el cargo por unidad para que coincida con la orden de compra original o el cargo aprobado por unidad:
-   * Adjusted Header Charge Per Unit = $4.00 (from PO)
-3. **Recalcular el monto total del recargo de cabecera:** El sistema vuelve a calcular el monto total del cargo en función del cargo ajustado por unidad:
-   * **Corrected Total Header Charge Amount = Quantity × Adjusted Header Charge Per Unit**
-   * **Corrected Total Header Charge Amount = 1,500 units × $4.00 = $6,000.00**
-4. **Generar una nota de crédito:** Dado que el total de la factura original era mayor que el total corregido, el sistema genera una nota de crédito por el monto cobrado de más:
-   * **Credit Note Amount = Original Invoice Total - Corrected Total Header Charge Amount**
-   * **Credit Note Amount = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Procesar la factura:** El sistema procesa la factura con el monto de cargo total corregido de $6,000.00 y emite una nota de crédito por $1,500.00 para contabilizar el monto cobrado de más.
-
-Este enfoque garantiza que la transacción esté alineada con los términos originales de la orden de compra, manteniendo un procesamiento financiero preciso y corrigiendo cualquier sobrecargo.
+1. **Rechazar el recargo de cabecera facturado por unidad:** La asignación de ejemplo no acepta el recargo de cabecera facturado por unidad de $5.00 porque la desviación supera el límite de tolerancia.
+2. **Ajustar el recargo de cabecera por unidad:** La asignación de ejemplo ajusta el recargo por unidad al de la orden de compra original o al recargo por unidad aprobado:
+   * Recargo de cabecera por unidad ajustado = $4.00 (de la PO)
+3. **Recalcular el importe total del recargo de cabecera:** La asignación de ejemplo recalcula el importe total del recargo a partir del recargo por unidad ajustado:
+   * **Importe total corregido del recargo de cabecera = Cantidad × Recargo de cabecera por unidad ajustado**
+   * **Importe total corregido del recargo de cabecera = 1,500 unidades × $4.00 = $6,000.00**
+4. **Asignar la diferencia:** Como el total de la factura original era superior al total corregido, el importe cobrado de más puede asignarse a una nota de débito o de crédito si la asignación de exportación lo prevé:
+   * **Importe cobrado de más = Total de la factura original - Importe total corregido del recargo de cabecera**
+   * **Importe cobrado de más = $7,500.00 - $6,000.00 = $1,500.00**
+5. **Procesar la factura:** La asignación de ejemplo procesa la factura con el importe total corregido del recargo de $6,000.00 y, si está asignado, gestiona el cobro de más de $1,500.00 como nota de débito o de crédito.

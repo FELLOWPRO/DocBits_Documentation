@@ -6,12 +6,19 @@ description: "Diagnostique y corrija el tipo de documento de las notas de crédi
 
 Una nota de crédito electrónica puede aparecer como **Invoice** aunque su XML original contenga un código de nota de crédito. Compruebe la configuración que se está utilizando antes de considerarlo un defecto del producto. Una **TRANSFORMATION** específica de la organización tiene prioridad sobre la predeterminada para ese formato eDoc. Por tanto, un valor constante como `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` puede sobrescribir la clasificación predeterminada.
 
+## Respuesta breve
+
+1. **Causa:** el código de tipo del XML original indica nota de crédito (por ejemplo `381`), pero la Transformation activa de su organización escribe el tipo `Invoice` como valor fijo.
+2. **Dónde:** **Ajustes → Tipos de documentos → Invoice → E-Doc** (grupo **Procesamiento de documentos**), formato del documento afectado, paso **Transformation**.
+3. **Qué hacer:** abra la versión activa, cambie la condición de clasificación en un **borrador**, pruébelo con una nota de crédito y una factura, y solo entonces active el borrador. Los detalles siguen a continuación.
+
+Esta página está pensada para administradores que mantienen reglas de E-Doc. Las secciones técnicas (códigos de tipo, XPath, herramientas MCP) son para la persona que edita las reglas.
 
 ## Comprobar la clasificación de notas de crédito electrónicas
 
-El vídeo muestra una revisión de solo lectura en DocBits con FACTURX 1.0.05 / ZUGFeRD 2.1 como ejemplo. Las asignaciones y versiones pueden variar en su organización. Compruebe siempre la Transformation activa del formato detectado.
+El vídeo muestra una revisión de solo lectura en DocBits con FACTURX 1.0.05 / ZUGFeRD 2.1 como ejemplo. Las asignaciones y versiones pueden variar en su organización. Compruebe siempre la Transformation activa del formato detectado. La interfaz puede verse ligeramente distinta a la del vídeo; los pasos siguientes siguen la administración actual de E-Doc descrita en [Documentos electrónicos y configuración EDI](README.md).
 
-El ejemplo XSLT antiguo del vídeo contiene ramas para 381 y 389. Compruebe en la Transformation real qué códigos conserva esta versión concreta; la lista general de códigos no demuestra su cobertura en todas las asignaciones históricas.
+La hoja de estilos de ejemplo que muestra el vídeo contiene ramas para los códigos 381 y 389. Compruebe en la Transformation real qué códigos conserva su versión; la lista general de códigos no demuestra su cobertura en todas las asignaciones históricas.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_credit_note/v2/es.mp4" %}
 
@@ -35,26 +42,22 @@ La asignación predeterminada de notas de crédito de FACTURX/ZUGFeRD incluye **
 
 ## Localice dónde cambia el valor
 
-1. **Identifique el formato real.** Abra **Configuración → Tipos de documento → Invoice → E-Doc**. Seleccione el formato detectado para el documento afectado, por ejemplo, **FACTURX**. Un PDF ZUGFeRD puede contener XML Factur-X; comprobar las reglas de otro formato no explicará el comportamiento de este documento.
-2. **Compruebe el origen y la versión utilizados.** Revise **TRANSFORMATION**. La lista distingue entre **Default** y **Custom**. Abra la regla y anote la versión activa y su código fuente. Un borrador más reciente no está necesariamente activo. Para un documento histórico, identifique el origen y la versión utilizados en aquella ejecución; la versión activa actual puede ser diferente. Compare el código fuente personalizado de la organización con el predeterminado; no dé por hecho que se está utilizando el predeterminado.
-
-<figure><img src="../../../../../.gitbook/assets/edocs-rules-es.png" alt="Reglas FACTURX en DocBits con Transformation, Preview y Extraction Paths en estado Default."><figcaption>El estado identifica el origen de cada regla. Este ejemplo utiliza las reglas predeterminadas.</figcaption></figure>
+1. **Identifique el formato real.** Abra **Ajustes → Tipos de documentos → Invoice → E-Doc**. Abra el país y seleccione el formato detectado para el documento afectado, por ejemplo **FACTURX** en Alemania. Un PDF ZUGFeRD puede contener XML Factur-X; comprobar las reglas de otro formato no explicará el comportamiento de este documento.
+2. **Compruebe el origen y la versión utilizados.** Abra la tarjeta **Transformation**. El desplegable de versiones de la cabecera muestra las versiones y su estado. Anote la versión activa y su origen (predeterminado o específico de la organización). Un borrador más reciente no está necesariamente activo. Para un documento histórico, identifique el origen y la versión utilizados en aquella ejecución; la versión activa actual puede ser diferente. Compare la versión de la organización con la predeterminada; no dé por hecho que se está utilizando la predeterminada.
 
 3. **Revise el XML transformado.** Para FACTURX/ZUGFeRD, busque `INVOICE_TYPE` en la XSLT que se está utilizando. Si el código original es 381, una salida fija de `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` indica un problema de configuración. Pruebe la transformación propuesta y revise su salida; el resultado previsto para una nota de crédito es `Credit Note`. Conserve todas las demás asignaciones específicas que necesite la organización.
 4. **Compruebe Extraction Paths.** Confirme que el ID de campo de DocBits `invoice_type` lee el nodo de clasificación previsto del **XML transformado**. FACTURX/ZUGFeRD suele utilizar `INVOICE_TYPE`; XRechnung puede conservar `TypeCode` (CII), `InvoiceTypeCode` o `CreditNoteTypeCode` (UBL). Revise el origen efectivo y su salida antes de elegir una ruta. Después de reestructurar el XML, las rutas que apuntan al archivo original pueden dejar de ser válidas. Consulte la [guía de Extraction Paths](edi/edi-extraction-paths-file-guide.md).
 5. **Compruebe el procesamiento posterior.** Revise los scripts que pueden asignar `invoice_type` y compare después el campo almacenado, el panel y los datos de exportación. Una transformación correcta no demuestra por sí sola que un script posterior conserve el valor. Una **Preview** renderizada muestra la presentación; no demuestra la clasificación almacenada.
 
-<figure><img src="../../../../../.gitbook/assets/edocs-transformation-es.png" alt="Código fuente de solo lectura de la transformación FACTURX en el editor de versiones de DocBits."><figcaption>Revise el origen y la versión seleccionados antes de crear o activar un cambio.</figcaption></figure>
-
-El procedimiento MCP completo se explica en [Configurar DocBits con Claude o Codex](../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md). `list_edoc_custom_attributes`, `get_edoc_attribute_source` y `list_edoc_attribute_versions` identifican fuente y valor activo. `preview_edoc_custom_xslt` prueba una transformación candidata. `compare_edoc_extraction` solo compara Extraction Paths y requiere un atributo Custom de rutas de extracción. `test_electronic_document` prueba la configuración activa, no un borrador inactivo.
+**Opcional: con un asistente de IA (MCP).** Si su equipo utiliza DocBits con Claude o Codex, toda la comprobación puede realizarse con las herramientas descritas en [Configurar DocBits con Claude o Codex](../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md). Muestran el origen y la versión activa de una regla, previsualizan una Transformation candidata y prueban la configuración activa (no un borrador inactivo).
 
 ## Corrija y active de forma segura
 
 1. Anote la versión activa actual y conserve su código fuente para poder volver a ella.
-2. Cree un **borrador** con el icono del lápiz. Modifique la condición de clasificación o la ruta de extracción que haya identificado durante el diagnóstico. Evite sustituir toda la transformación para corregir un solo campo.
-3. Seleccione el borrador y **guárdelo**. Guardar un borrador **no** lo activa.
+2. Edite la versión desde el desplegable de versiones. Editar una versión activa o ya usada crea una copia **borrador**. Modifique la condición de clasificación o la ruta de extracción que haya identificado durante el diagnóstico. Evite sustituir toda la transformación para corregir un solo campo.
+3. Guarde el borrador (**Ctrl + S**). Guardar un borrador **no** lo activa.
 4. Pruebe el borrador en una organización de desarrollo o de pruebas con documentos representativos: códigos 380 y 381. Incluya 261, 383 y 384 cuando el formato detectado y su flujo de trabajo los acepten. Compruebe la clasificación, los importes y los demás campos personalizados. Compare los resultados con la versión activa.
-5. Una vez superadas las comprobaciones, utilice la **marca de verificación** del borrador para activarlo. Confirme que la versión prevista ahora aparece como **Activa**. Con MCP, la activación se realiza mediante `activate_edoc_attribute_version`; es un cambio independiente de la prueba sin cambios.
+5. Una vez superadas las comprobaciones, active el borrador desde el desplegable de versiones. Confirme que la versión prevista ahora aparece como **Activa**. La activación es un paso independiente de guardar o probar un borrador.
 6. Procese un documento de prueba nuevo. Verifique el campo `invoice_type` almacenado, el panel, los importes y la exportación a **Infor ERP / SAP** o a su sistema de destino. Mantenga disponible la versión anterior para poder volver a ella.
 
 {% hint style="warning" %}
@@ -67,4 +70,3 @@ La clasificación y el signo de los importes son comprobaciones relacionadas. [E
 
 Si el resultado sigue siendo incorrecto con el código fuente activo ya verificado, conserve para el equipo de soporte el XML original, el formato detectado, los ID de versión, la salida transformada, la asignación de extracción y cualquier cambio posterior realizado por scripts. Estos datos permiten determinar si la discrepancia procede de la configuración o requiere una investigación adicional del producto.
 
-<!-- Internal evidence: TRL-72. The organization-specific constant is a likely cause; later scripts/effective historical versions were not conclusively excluded. -->

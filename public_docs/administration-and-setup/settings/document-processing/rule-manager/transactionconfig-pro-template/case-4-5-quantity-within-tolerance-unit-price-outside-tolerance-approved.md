@@ -1,63 +1,63 @@
-# Caso 4, 5: Cantidad dentro de la tolerancia, Precio unitario fuera de la tolerancia (Aprobado)
+# Casos 4, 5: Cantidad dentro de la tolerancia, precio unitario fuera de la tolerancia (aprobado)
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+{% hint style="info" %}
+Este es un ejemplo ilustrativo de una asignación configurada, no un comportamiento predeterminado. Los resultados reales dependen de las reglas activas, de la asignación de exportación y de las decisiones de aprobación. Consulte la [descripción general](README.md).
+{% endhint %}
 
 ## Escenario:
 
-La cantidad en la factura está dentro de la tolerancia, pero el precio unitario está fuera del rango de tolerancia aceptable. Sin embargo, esta variación en el precio unitario ha sido revisada y aprobada por las autoridades correspondientes.
+La cantidad de la factura está dentro de la tolerancia, pero el precio unitario está fuera del rango de tolerancia aceptable. Sin embargo, esta desviación del precio unitario ha sido revisada y aprobada por las instancias competentes.
 
 ## Acción:
 
-El sistema ajusta el precio unitario para que coincida con la orden de compra y aplica los cargos de línea necesarios para contabilizar la diferencia.
+La asignación de ejemplo ajusta el precio unitario al de la orden de compra y aplica los cargos de línea necesarios para reflejar la diferencia.
 
 ## Ejemplo:
 
-**Purchase Order (PO):**
+**Orden de compra (PO):**
 
-Quantity: <mark style="color:green;">100</mark> units
+Cantidad: 100 unidades
 
 Precio unitario: $10.00 por unidad
 
-Total Amount: <mark style="color:purple;">$1,000.00</mark>
+Importe total: $1,000.00
 
-**Invoice Received:**
+**Factura recibida:**
 
-Cantidad: <mark style="color:green;">100</mark> unidades (dentro de la tolerancia)
+Cantidad: 100 unidades (dentro de la tolerancia)
 
-Precio unitario: <mark style="color:red;">$11.00</mark> por unidad (fuera de la tolerancia de ±5%)
+Precio unitario: $11.00 por unidad (fuera de la tolerancia de ±5 %)
 
-Total Amount: <mark style="color:red;">$1,100.00</mark>
+Importe total: $1,100.00
 
-**Tolerance Levels:**
+**Niveles de tolerancia:**
 
-Quantity Tolerance: ±2%
+Tolerancia de cantidad: ±2 %
 
-Tolerancia del precio unitario: ±5 % (rango esperado: $9.50 a $10.50)
+Tolerancia de precio unitario: ±5 % (rango esperado: $9.50 a $10.50)
 
-**Approval:**
+**Aprobación:**
 
-• El precio unitario de $11.00 está fuera del rango de tolerancia pero ha sido aprobado manualmente por el departamento correspondiente.
+* El precio unitario de $11.00 está fuera del rango de tolerancia, pero el departamento competente lo ha aprobado manualmente.
 
-Dado que la cantidad está dentro de la tolerancia pero el precio unitario está fuera de la tolerancia (aún aprobado), el sistema:
+Dado que la cantidad está dentro de la tolerancia pero el precio unitario está fuera de ella (aunque aprobado), la asignación de ejemplo hace lo siguiente:
 
-1\. **Ajustar el precio unitario**: el sistema vuelve a ajustar el precio unitario al precio unitario de PO porque se aprobó la variación:
+1. **Ajustar el precio unitario**: La asignación de ejemplo restablece el precio unitario al de la PO, porque la desviación fue aprobada:
 
-• **Precio unitario ajustado = $10.00 por unidad**
+* **Precio unitario ajustado = $10.00 por unidad**
 
-• **Monto total ajustado = 100 unidades × $10.00 por unidad = $1,000.00**
+* **Importe total ajustado = 100 unidades × $10.00 por unidad = $1,000.00**
 
-2\. **Aplicar un cargo de línea por la diferencia**: Dado que el precio unitario aprobado de $11.00 es mayor que el precio unitario de la orden de compra de $10.00, el sistema aplica un cargo de línea para contabilizar esta diferencia:
+2. **Aplicar un cargo de línea por la diferencia**: Como el precio unitario aprobado de $11.00 es superior al precio unitario de la PO de $10.00, la asignación de ejemplo aplica un cargo de línea para reflejar esta diferencia:
 
-• **Monto del cargo de línea = (Precio unitario de la factura aprobada - precio unitario de la orden de compra) × Cantidad**
+* **Importe del cargo de línea = (Precio unitario aprobado de la factura - Precio unitario de la PO) × Cantidad**
 
-• **Monto del cargo de línea = ($11.00 - $10.00) × 100 unidades = $100.00**
+* **Importe del cargo de línea = ($11.00 - $10.00) × 100 unidades = $100.00**
 
-3\. **Procesar la Factura**: El sistema procesa la factura con:
+3. **Procesar la factura**: La asignación de ejemplo procesa la factura con:
 
-• **Base Amount:** $1,000.00
+* **Importe base:** $1,000.00
 
-• **Line Charge:** $100.00
+* **Cargo de línea:** $100.00
 
-• **Monto total procesado:** $1,100.00
-
-Esto garantiza que, si bien los valores de la orden de compra se mantienen para mantener la coherencia, la variación aprobada en el precio unitario se contabiliza mediante un cargo de línea adicional, lo que da como resultado un procesamiento financiero y un mantenimiento de registros precisos.
+* **Importe total procesado:** $1,100.00

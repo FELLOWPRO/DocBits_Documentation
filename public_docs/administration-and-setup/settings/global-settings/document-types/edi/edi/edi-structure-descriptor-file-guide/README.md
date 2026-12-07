@@ -13,38 +13,38 @@ _Encontrará un ejemplo completo con el detalle de los segmentos en_ [_Structure
 
 #### **Acceso al archivo**
 
-1. Vaya a **Settings** → **Document Types** y abra **E-Doc** para el tipo de documento que desea configurar (por ejemplo, _Purchase Order_). Necesita acceso de administrador en su organización para editar estos archivos.
+1. Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos** y abra **E-Doc** del tipo de documento que desea configurar (por ejemplo, _Purchase Order_). Normalmente son los administradores quienes mantienen estos archivos.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Página E-Doc del Sandbox en inglés con el formato EDI desplegado y la fila del JSON STRUCTURE DESCRIPTOR listada sobre TRANSFORMATION, PREVIEW y EXTRACTION PATHS"><figcaption>Abra E-Doc para su tipo de documento; el formato EDI enumera sus archivos de configuración.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Vista anterior de la página E-Doc con el formato EDI desplegado y la fila del JSON STRUCTURE DESCRIPTOR listada sobre TRANSFORMATION, PREVIEW y EXTRACTION PATHS"><figcaption>Abra E-Doc para su tipo de documento; el formato EDI enumera sus archivos de configuración.</figcaption></figure>
 
-2. Despliegue el formato **EDI**. Sus archivos de configuración aparecen juntos: **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** y **EXTRACTION PATHS**.
-3. Haga clic en la fila **STRUCTURE DESCRIPTOR**, marcada como **JSON**, para abrirla.
+2. Despliegue el formato **EDI**. Sus pasos se muestran como tarjetas de pipeline, y el Structure Descriptor aparece junto con los demás atributos del formato.
+3. Seleccione el **Structure Descriptor** (tipo JSON) para abrirlo.
 
 #### **Gestión de borradores**
 
-La columna izquierda muestra la lista de **Version** del archivo. La versión marcada como **Active** es la que utiliza DocBits.
+El desplegable **Version** de la cabecera enumera las versiones del archivo. La versión marcada como **Active** es la que utiliza DocBits.
 
-* **Crear un borrador**: haga clic en el icono de lápiz ✏️ que está junto a la versión activa para empezar a editar. El archivo activo no se puede editar directamente.
-* **Eliminar borradores**: utilice el icono de papelera 🗑️ para quitar los borradores que no utilice.
+* **Crear un borrador**: haga clic en **Edit** (o en el lápiz ✏️ del desplegable) para empezar a editar. El archivo activo no se puede editar directamente.
+* **Eliminar borradores**: utilice el icono de papelera 🗑️ para quitar los borradores inactivos que no utilice.
 * **Activar cambios**: haga clic en el icono de marca de verificación ✅ de un borrador para aprobar y publicar los cambios.
   * <mark style="color:red;">**Nota**</mark>: al activar una versión nueva, la anterior se **desactiva automáticamente**.
+* **Save** está desactivado mientras el JSON no sea válido.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Editor JSON de Structure Descriptor del Sandbox en inglés con la lista de versiones a la izquierda, donde la versión 1 aparece marcada como Active y hay un icono de lápiz para crear un borrador"><figcaption>El archivo Structure Descriptor con su lista de versiones; el lápiz crea un borrador que puede editar.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Vista anterior del editor JSON de Structure Descriptor con la lista de versiones a la izquierda, donde la versión 1 aparece marcada como Active y hay un icono de lápiz para crear un borrador"><figcaption>El archivo Structure Descriptor con su lista de versiones; el lápiz crea un borrador que puede editar.</figcaption></figure>
 
-## 3. Función Preview (salida analizada)
+## 3. Pruebe con un documento de ejemplo (salida analizada)
 
-La **función Preview** le permite comprobar cómo se analiza un archivo EDI cargado con el Structure Descriptor que se muestra en ese momento, antes de activar cualquier cambio.
+El selector **Sample document** y **Run all steps** le permiten comprobar cómo se analiza un archivo EDI cargado con el Structure Descriptor que se muestra en ese momento, antes de activar cualquier cambio.
 
 #### Uso
 
 * Cargue un archivo EDI mediante el proceso de carga habitual.
-* Copie el **Document ID** del archivo cargado.
 * Abra el archivo **Structure Descriptor** tal como se describe más arriba.
-* Haga clic en **Preview**, en la esquina superior derecha, para abrir el panel de prueba.
+* En **Sample document**, elija el archivo cargado en la lista de los documentos más recientes, o pegue su ID o URL de documento.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Página Structure Descriptor del Sandbox en inglés con el panel de prueba Preview abierto, donde se ven el campo Document Id y el botón Test" width="560"><figcaption>El panel de prueba: introduzca un Document ID y pulse Test.</figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Vista anterior de la página Structure Descriptor con el panel de prueba abierto, donde se ven el campo Document Id y el botón Test" width="560"><figcaption>El panel de prueba en la vista anterior; hoy se elige un Sample document y se hace clic en Run all steps.</figcaption></figure></div>
 
-* Introduzca el **Document ID** en el campo y pulse **Test**.
+* Haga clic en **Run all steps**.
 * La **salida estructurada** resultante aparece junto al editor.
 
 Esto resulta especialmente útil para depurar los mappings y validar las agrupaciones estructurales en tiempo real. Se requiere un documento EDI representativo de su propio formato; el resultado mostrado depende del archivo cargado.
@@ -54,4 +54,4 @@ Esto resulta especialmente útil para depurar los mappings y validar las agrupac
 En la [página de vídeos](../edi-videos.md) encontrará una guía en vídeo para este tipo de archivo.\
 Úsela para seguir la configuración, la edición y la previsualización.
 
-Las imágenes muestran una configuración y una versión ya existentes. Los ajustes varían según el tipo de documento y el formato. Valide los cambios en un borrador antes de activarlos.
+**Riesgo:** activar un borrador sustituye de inmediato la versión activa para los documentos EDI nuevos. Valide los cambios en un borrador con **Run all steps** antes de activarlo.

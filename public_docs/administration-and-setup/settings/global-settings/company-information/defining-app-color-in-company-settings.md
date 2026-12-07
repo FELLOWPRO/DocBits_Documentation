@@ -1,41 +1,32 @@
-# Definir el Color de la Aplicación en la Configuración de la Empresa
+# Definir el color de la aplicación
 
-## Descripción General
+## Descripción general
 
-La configuración de **Color de la Aplicación** permite a los administradores definir el esquema de color de la interfaz de la aplicación. Esta función es particularmente útil para distinguir entre diferentes entornos como pruebas, sandbox y producción. Al asignar colores distintos a cada entorno, los usuarios pueden identificar fácilmente en qué entorno están trabajando, reduciendo el riesgo de realizar acciones críticas en el entorno equivocado.
+El ajuste **Color de la aplicación** permite a un administrador definir el color principal de la interfaz de DocBits para la organización. Su uso principal es distinguir entornos, por ejemplo un entorno de pruebas, sandbox y producción: cuando cada uno tiene un aspecto distinto, los usuarios advierten de inmediato en qué entorno trabajan y es menos probable que realicen una acción crítica en el entorno equivocado.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-es.png" alt="Sección Color de la aplicación en la configuración de la empresa con el campo Color y los botones Restablecer y Guardar"><figcaption><p>Color de la aplicación en Ajustes → Configuración de la empresa</p></figcaption></figure>
+El color de la aplicación es una tarjeta de la página **Appearance**. Appearance también controla el tema de color completo, el radio de esquina, la densidad, la sombra y la fuente; consulte [Appearance](../../appearance.md). Esta página describe únicamente la tarjeta del color de la aplicación, que ya no forma parte de la página Información de la empresa.
 
-## Acceder a la Configuración de Color de la Aplicación
+## Dónde encontrarlo
 
-1. **Navegar a la Configuración de la Empresa**:
-   * Ve a **Ajustes** → **Configuración de la empresa**.
-2. **Localizar la Sección de Color de la Aplicación**:
-   * Despliega la sección **Color de la aplicación** (*Personalice los colores y la marca de la aplicación para diferentes entornos*).
+Abra **Ajustes → Organización y Acceso → Appearance** (solo para administradores de la organización) y busque la tarjeta **Color de la aplicación** (*Personalice los colores y la marca de la aplicación para diferentes entornos*). La tarjeta está debajo de **Templates** y encima de **General**.
 
-## Establecer el Color de la Aplicación
+## Establecer el color de la aplicación
 
-1. **Elegir un Color**:
-   * Haz clic en el icono del cuentagotas a la derecha del campo **Color**. Se abre el selector de color.
-   * Elige el color que quieras. El campo **Color** muestra el valor hexadecimal del color seleccionado.
-2. **Guardar el Color**:
-   * Una vez que haya seleccionado el color, haga clic en el botón **Guardar** para aplicar el cambio.
-   * La interfaz de la aplicación se actualiza al nuevo color de inmediato.
-3. **Restablecer a Predeterminado**:
-   * Haz clic en **Restablecer** para volver al color predeterminado, **#2388AE**. El valor predeterminado se guarda de inmediato, no hace falta nada más.
+1. Haga clic en el icono del cuentagotas situado a la derecha del campo **Color**. Se abre un selector de color. Como alternativa, escriba un valor hexadecimal en el campo: tres o seis dígitos, con o sin el `#` inicial (por ejemplo `#2388AE` o `2388ae`); se admiten mayúsculas y minúsculas.
+2. Elija el color. El campo **Color** muestra el valor hexadecimal del color seleccionado. Mientras escribe o elige, DocBits aplica el color en directo a la aplicación en su propia sesión del navegador, de modo que puede valorarlo enseguida. Los demás usuarios todavía no ven nada. Si abandona la página sin guardar, se restablece el color anterior.
+3. Haga clic en el botón **Guardar** de la barra de encabezado de la página Appearance. No hay un guardado independiente para el color de la aplicación: el mismo botón guarda también los cambios de tema que haya realizado. Tras guardar, la interfaz utiliza el nuevo color.
 
-## Mejores Prácticas para Colores de Entorno
+Para volver al color predeterminado **#2388AE**, haga clic en **Restablecer** en la tarjeta del color de la aplicación. Esto solo introduce el valor predeterminado en el campo (el botón está desactivado mientras ya esté establecido el valor predeterminado); el cambio surte efecto cuando haga clic en **Guardar**. El botón **Reset theme** del encabezado de la página no modifica el color de la aplicación; consulte [Appearance](../../appearance.md#guardar-y-restablecer).
 
-Para evitar confusiones, se recomienda establecer un esquema de color estándar para cada entorno:
+Si en la página Appearance aparece el aviso «Organisation themes are not available for this organisation», solo está bloqueada la parte del tema. El color de la aplicación se puede seguir cambiando y guardando.
 
-* **Producción**: Use un color neutral o predeterminado, como **#FFFFFF** (blanco) o **#f0f0f0** (gris claro), para indicar el entorno en vivo.
-* **Pruebas**: Use un color brillante o de alerta, como **#ffcc00** (amarillo) o **#ffa500** (naranja), para indicar un entorno de pruebas.
-* **Sandbox**: Use un color distinto, como **#007bff** (azul) o **#6c757d** (gris), para indicar un entorno de sandbox o desarrollo.
+## Elegir colores que distingan los entornos
 
-## Suscripción
+* Asigne a cada entorno un color claramente distinto, por ejemplo un color cálido como amarillo o naranja para un entorno de pruebas, azul para un sandbox y el color predeterminado para producción.
+* Elija colores con suficiente contraste con el texto blanco y los fondos blancos. Un color muy claro (blanco o gris claro) puede dificultar la lectura de botones y texto.
+* Acuerde el esquema de colores con su equipo y documéntelo, para que cada nuevo entorno lo siga.
 
-Los datos de la suscripción están en una página propia dentro de los ajustes; no forman parte de esta sección.
+## Páginas relacionadas
 
-## Importancia del Color de la Aplicación
-
-La configuración de Color de la Aplicación es una herramienta simple pero efectiva para ayudar a los usuarios a reconocer rápidamente el entorno en el que están trabajando. Al seleccionar y gestionar cuidadosamente estos colores, las organizaciones pueden minimizar errores y mejorar la eficiencia del flujo de trabajo.
+* [Appearance](../../appearance.md)
+* [Información de la empresa](README.md)

@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Descripción general
+Peppol BIS Billing 3.0 es el formato europeo de facturación electrónica utilizado en la red Peppol. Es una factura XML UBL que sigue la norma europea EN 16931. DocBits lee una factura de este tipo directamente a partir de su XML, extrae los datos de la factura a los campos de DocBits y genera una vista previa en PDF legible, de modo que no hay que introducir datos a mano ni reconocerlos a partir de un escaneo.
 
-Esta sección describe el plan de implementación para importar y mapear datos de archivos XML utilizando el esquema Peppol BIS Billing 3.0. Peppol BIS Billing 3.0 se desarrolló para estandarizar los procesos de facturación electrónica y garantizar el cumplimiento de los estándares europeos.
+Utilice esta página para ver qué elementos Peppol lee DocBits y dónde puede ajustarlos.
 
-### Objetivos
+{% hint style="info" %}
+DocBits procesa el **archivo** de la factura Peppol. Recibir archivos de la red Peppol requiere un punto de acceso u otra forma de entregar el XML a DocBits (por ejemplo correo electrónico o carga); es una integración independiente. Consulte la [guía Internacional](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Garantizar el cumplimiento total de las especificaciones de Peppol BIS Billing 3.0.
-* Integración perfecta de los datos de facturación electrónica en nuestro sistema de cuentas por pagar utilizando DocBits.
-* Mejorar la calidad de los datos y la eficiencia del procesamiento.
+## Dónde encontrarlo
 
-### Alcance
+**Ajustes → Procesamiento de documentos → Tipos de documentos → Invoice → E-Doc**; después abra el formato **PEPPOL BIS 3.0** (listado en Internacional). El formato tiene los tres pasos **Transformation**, **Extraction Paths** y **Preview**; consulte [Documentos electrónicos y configuración EDI](../README.md) para saber cómo funcionan en conjunto.
 
-El alcance de este proyecto es mapear elementos clave del esquema Peppol BIS Billing 3.0 a nuestras estructuras de datos internas. En particular, el mapeo cubrirá las siguientes áreas:
+* La Transformation de este formato y su mapeo XML se documentan en [Archivo de Transformación y Mapeo](transformation-file-and-mapping.md), con una descarga del archivo de Transformation estándar.
+* Para modificar un paso, cree un borrador con el icono de lápiz, pruébelo con un documento representativo y actívelo con la marca de verificación.
 
-* Detalles del vendedor y del comprador
-* Detalles de la factura
-* Líneas de factura
-* Instrucciones de pago
-* Información fiscal y legal
+## Qué lee DocBits
 
-### Elementos clave y mapeo
+La configuración estándar cubre estas áreas de la factura Peppol:
 
-**Información del vendedor:**
+| Área | Elemento UBL | Contenido |
+| --- | --- | --- |
+| Proveedor | `cac:AccountingSupplierParty` | Dirección electrónica (`cbc:EndpointID`), nombre, número de registro legal (`cbc:CompanyID`), calle, ciudad y código postal |
+| Comprador | `cac:AccountingCustomerParty` | Dirección electrónica, nombre, número de registro legal, calle, ciudad y código postal |
+| Detalles de la factura | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Número de factura, fecha de emisión, fecha de vencimiento y tipo de factura |
+| Líneas de factura | `cac:InvoiceLine` | Número de línea, cantidad facturada, importe de la línea, descripción, nombre del artículo, número de artículo del proveedor, precio por unidad y cantidad base |
+| Instrucciones de pago | `cac:PaymentMeans` | Código del medio de pago (`cbc:PaymentMeansCode`) e identificador de pago (`cbc:PaymentID`) |
+| Impuestos | `cac:TaxTotal` | Importe total de impuestos y los detalles por subtotal de impuestos (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: Dirección electrónica del vendedor
-  * cbc:Name: Nombre comercial del vendedor
-  * cbc:CompanyID: Número de registro legal del vendedor
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Detalles de la dirección del vendedor
+La Transformation asigna cada uno de estos elementos a un árbol XML estructurado, que las Extraction Paths asignan después a campos y columnas de tabla de DocBits. La lista completa de elementos está en [Archivo de Transformación y Mapeo](transformation-file-and-mapping.md).
 
-**Información del comprador:**
+## Vista previa
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: Dirección electrónica del comprador
-  * cbc:Name: Nombre comercial del comprador
-  * cbc:CompanyID: Número de registro legal del comprador
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Detalles de la dirección del comprador
-
-**Detalles de la factura:**
-
-* cbc:ID: Número de factura
-* cbc:IssueDate: Fecha de emisión de la factura
-* cbc:DueDate: Fecha de vencimiento de la factura
-* cbc:InvoiceTypeCode: Tipo de factura
-
-**Líneas de factura:**
-
-* cac:InvoiceLine
-  * cbc:ID: Número de línea de factura
-  * cbc:InvoicedQuantity: Cantidad facturada
-  * cbc:LineExtensionAmount: Importe de extensión de línea
-  * cbc:Description: Descripción de la posición de facturación
-  * cac:Item
-    * cbc:Name: Nombre del artículo
-    * cbc:SellerItemIdentification/cbc:ID: Número de artículo del vendedor
-  * cac:Price
-    * cbc:PriceAmount: Precio por unidad
-    * cbc:BaseQuantity: Cantidad base para el precio
-
-**Instrucciones de pago:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: Código para identificar el método de pago
-  * cbc:PaymentID: Identificador de pago
-
-**Información fiscal:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: Importe total de impuestos
-  * cac:TaxSubtotal: Detalles para cada importe de impuesto provisional
-
-### Vista previa en PDF para factura electrónica
-
-Se genera un documento PDF de acuerdo con un diseño estándar con los campos importados para proporcionar al usuario una vista previa para fines de referencia. Es posible realizar una mayor personalización del diseño de la vista previa en PDF, pero requiere un esfuerzo adicional.
+DocBits genera un PDF a partir de los campos importados con un diseño estándar, para que los usuarios dispongan de un documento legible como referencia. El diseño se define en el paso **Preview** del formato y se puede ajustar allí.

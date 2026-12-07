@@ -6,10 +6,10 @@ Estos ejemplos históricos muestran la factura en los sistemas de destino extern
 
 <figure><img src="../../../../../../.gitbook/assets/image (15) (1) (2) (1).png" alt="Ejemplo histórico de IDM con una factura de muestra y sus atributos. La interfaz externa de IDM utiliza alemán e inglés."><figcaption><p>Ejemplo histórico de IDM con una factura de muestra y sus atributos. La interfaz externa de IDM utiliza alemán e inglés.</p></figcaption></figure>
 
-## Exportación a Infor ERP (LN)
+## Exportación a Infor ERP / SAP
 
-<figure><img src="../../../../../../.gitbook/assets/image (359).png" alt="Ejemplo histórico de una factura recibida en Infor ERP (LN). La interfaz externa de ERP utiliza inglés; los identificadores de los campos del documento se conservan."><figcaption><p>Ejemplo histórico de una factura recibida en Infor ERP (LN). La interfaz externa de ERP utiliza inglés; los identificadores de los campos del documento se conservan.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (359).png" alt="Ejemplo histórico de una factura recibida en Infor ERP / SAP. La interfaz externa de ERP utiliza inglés; los identificadores de los campos del documento se conservan."><figcaption><p>Ejemplo histórico de una factura recibida en Infor ERP / SAP. La interfaz externa de ERP utiliza inglés; los identificadores de los campos del documento se conservan.</p></figcaption></figure>
 
-## Exportación a Infor ERP (M3)
+## Exportación a Infor M3
 
-<figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Ejemplo histórico de una factura de proveedor recibida en Infor ERP (M3). La interfaz externa de ERP utiliza inglés."><figcaption><p>Ejemplo histórico de una factura de proveedor recibida en Infor ERP (M3). La interfaz externa de ERP utiliza inglés.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Ejemplo histórico de una factura de proveedor recibida en Infor M3. La interfaz externa de ERP utiliza inglés."><figcaption><p>Ejemplo histórico de una factura de proveedor recibida en Infor M3. La interfaz externa de ERP utiliza inglés.</p></figcaption></figure>

@@ -1,8 +1,8 @@
 # Descripción de la estructura EDI
 
-El objetivo principal del descriptor de estructura es delinear los elementos de un mensaje EDI de manera lógica y organizada, de modo que los datos sean más fáciles de gestionar y analizar. Refleja la jerarquía del mensaje.
+Esta página explica un descriptor de estructura para un mensaje X12 de tipo orden de compra, tal como se utiliza en los ejemplos. El objetivo principal del descriptor de estructura es delinear los elementos de un mensaje EDI de manera lógica y organizada, de modo que los datos sean más fáciles de gestionar y analizar. Refleja la jerarquía del mensaje.
 
-### Elementos del descriptor de estructura
+## Elementos del descriptor de estructura
 
 **N1** – Contiene los siguientes campos:
 
@@ -34,9 +34,11 @@ El objetivo principal del descriptor de estructura es delinear los elementos de 
 * **SAC** – Información de servicio, promoción, descuento o cargo (puede usarse de forma independiente o dentro del bucle IT1 para representar cargos/descuentos adicionales).
 * **TXI** – Información de impuestos relacionada con SAC (por ejemplo, impuestos sobre cargos o descuentos).
 
-### Aquí tienes el ejemplo completo de un descriptor de estructura en formato JSON:
+## Ejemplo completo (JSON)
 
-```
+Cada clave de primer nivel es un grupo de segmentos. `fields` enumera los segmentos que pertenecen al grupo; `loops` enumera los subgrupos repetidos dentro de él (por ejemplo, el segmento de descuento/cargo `SAC` dentro de una partida `IT1`).
+
+```json
 {
     "N1": {
         "fields": [

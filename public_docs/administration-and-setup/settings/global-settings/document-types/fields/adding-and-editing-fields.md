@@ -4,9 +4,9 @@
 
 ### Add a new field
 
-* Log in and access Document Management:
+* Log in, open **Settings** and select **Document Processing → Document Types**:
 
-<figure><img src="../../../../../.gitbook/assets/settings_navigation_step1.png" alt="Settings Navigation Step 1"><figcaption><p>Settings</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings_navigation_step1-20261207.png" alt="Settings Navigation Step 1"><figcaption><p>Settings</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/settings_document_types_step2.png" alt="Settings Document Types Step 2"><figcaption><p>Settings Document Types</p></figcaption></figure>
 
@@ -18,7 +18,7 @@
 
 **Basic Configuration:**
 
-<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form.png" alt="Field Basic Configuration Form" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207.png" alt="Field Basic Configuration Form" width="375"><figcaption></figcaption></figure>
 
 * **Name**
   * Choose a meaningful and descriptive name.

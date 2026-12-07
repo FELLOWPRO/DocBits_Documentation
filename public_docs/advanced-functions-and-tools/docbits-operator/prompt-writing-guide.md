@@ -35,7 +35,7 @@ Aby otworzyć okno dialogowe zmiennych polecenia, kliknij ikonę **koła zębate
 
 ## Układ i kontrolki okna dialogowego
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FftlMKp0ql0miqBTdCtt3%252Fimage.png%3Falt%3Dmedia%26token%3D979b7c8e-0728-4a10-bb8a-3275203c4c3d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b07844a9&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><figure><img src="../../.gitbook/assets/prompt-variables-popup-20261207.png" alt="Okno zmiennych polecenia" width="375"><figcaption></figcaption></figure></div>
 
 * **Pole wprowadzania klucza:** Wprowadź nazwę zmiennej tutaj (bez nawiasów klamrowych).
 * **Pole wprowadzania wartości:** Wprowadź wartość, która ma być użyta dla tej zmiennej podczas uruchamiania polecenia.

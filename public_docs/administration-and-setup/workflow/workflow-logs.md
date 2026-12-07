@@ -1,6 +1,6 @@
 # Dzienniki przepływów pracy
 
-Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-builder/videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Oba rozdziały są dostępne w języku angielskim i niemieckim, wraz z plikami napisów i transkrypcjami.
+Objaśnienia w formie narracji do widoku zaawansowanych dzienników znajdziesz w rozdziałach [Znajdź właściwe wykonanie](advanced-workflow-videos.md#find-the-relevant-execution) i [Śledź węzły i diagnozuj](advanced-workflow-videos.md#trace-nodes-and-diagnose). Oba rozdziały są dostępne w języku angielskim i niemieckim, wraz z plikami napisów i transkrypcjami.
 
 ## **Przegląd**
 
@@ -54,7 +54,7 @@ Aby uzyskać dostęp do dzienników przepływów pracy:
    * <mark style="color:red;">**Uwaga**</mark>: Funkcja Workflow musi być włączona, aby uzyskać dostęp do tej opcji.
 4.  Otwiera się **panel boczny** z podsumowaniem wykonanych przepływów pracy.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Panel z panelem bocznym dzienników przepływu pracy, z licznikami podsumowania i tabelą wykonanych przepływów pracy z ikonami wyniku" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Panel z panelem bocznym dzienników przepływu pracy, z licznikami podsumowania i tabelą wykonanych przepływów pracy z ikonami wyniku" width="563"><figcaption></figcaption></figure></div>
 
 ## **Otwórz dziennik jako osobną stronę**
 

@@ -55,7 +55,7 @@ Są to przykłady oczekiwanych wyników. Do sprawdzania poprawności samego nume
 
 ## Film z przykładem administratora
 
-Kiedy używam karty, gdzie ją znaleźć i jak wykrywać brakujące numery faktur. Przykłady pokazują oczekiwane wyniki.
+Film pokazuje, gdzie znaleźć kartę w Workflow Builder i jak wykrywa ona dokumenty bez numeru faktury. Przykłady pokazują oczekiwane wyniki.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/pl.mp4" %}
 

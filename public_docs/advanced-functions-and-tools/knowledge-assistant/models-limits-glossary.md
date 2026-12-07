@@ -41,5 +41,5 @@ Połączenia grafu wiedzy są przechowywane w tym samym systemie wyszukiwania co
 | **Typ połączenia** | Rodzaj połączenia, na przykład „wystawia” |
 | **Zatwierdzony, odrzucony** | Decyzja dotycząca proponowanego typu połączenia. Typy odrzucone są ukryte i nie są proponowane ponownie |
 | **Źródło** | Gdzie znaleziono połączenie: dokument, dokument DocBits, tabela lub wiki |
-| **Podorganizacja** | Część Twojej organizacji w DocBits. Bazy wiedzy i dokumenty należą do podorganizacji. Zobacz [Co potrafi, a czego nie](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Podorganizacja** | Część Twojej organizacji w DocBits. Bazy wiedzy i dokumenty należą do podorganizacji. Zobacz [Co potrafi, a czego nie](what-it-can-and-cannot-do.md) |
 | **CROSS** | Widok wszystkich podorganizacji. Jest tylko do odczytu, a czaty pozostają prywatne. Aby utworzyć bazę wiedzy lub wgrać dokumenty, najpierw wybierz podorganizację |

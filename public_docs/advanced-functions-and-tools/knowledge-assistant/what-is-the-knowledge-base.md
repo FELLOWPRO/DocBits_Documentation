@@ -51,4 +51,4 @@ Technicznie baza wiedzy działa w oparciu o Retrieval-Augmented Generation (RAG)
 
 ## Kolejne kroki
 
-[Company Brain](README.md)
+[Company Brain](README.md) · [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md) · [Co potrafi, a czego nie](what-it-can-and-cannot-do.md)

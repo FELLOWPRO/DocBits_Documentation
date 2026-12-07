@@ -7,7 +7,7 @@ description: CHILE DTE elektronisches Dokument in DocBits unterstützt
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Chile](countries/chile.md). Wählen Sie den Geschäftsdokumenttyp aus, bevor Sie die Felder prüfen. Rechnungen, Gutschriften und Lieferinformationen verwenden unterschiedliche Zuordnungen.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Chile](chile.md). Wählen Sie den Geschäftsdokumenttyp aus, bevor Sie die Felder prüfen. Rechnungen, Gutschriften und Lieferinformationen verwenden unterschiedliche Zuordnungen.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -94,5 +94,5 @@ Das Hüllenelement ist `<EnvioDTE>` und jedes DTE ist in `<DTE><Documento>` eing
 
 ## Siehe auch
 
-- [Aktuell unterstützte E-Rechnungsstandards](../currently-supported-e-invoice-standards/README.md)
+- [Aktuell unterstützte E-Rechnungsstandards](README.md)
 - [Unterstützte elektronische Dokumente](./)

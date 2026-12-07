@@ -7,7 +7,7 @@ description: INVOICENOW elektronische Dokumentenunterstützung in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Singapur](countries/singapore.md). Prüfen Sie die Profilkennungen für Singapur. Ein nationales Profil und generisches Peppol BIS können dieselbe UBL-Syntax verwenden, ohne alle Geschäftsregeln zu teilen.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Singapur](singapore.md). Prüfen Sie die Profilkennungen für Singapur. Ein nationales Profil und generisches Peppol BIS können dieselbe UBL-Syntax verwenden, ohne alle Geschäftsregeln zu teilen.
 {% endhint %}
 
 | Eigenschaft          | Wert                 |
@@ -34,5 +34,5 @@ InvoiceNow ist Singapurs nationale E-Invoicing-Initiative auf Basis des Peppol-N
 ## Verwandte Seiten
 
 * [Unterstützte elektronische Dokumente](./)
-* [InvoiceNow SG](invoicenow-sg.md)
+* [InvoiceNow SG](invoicenow.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

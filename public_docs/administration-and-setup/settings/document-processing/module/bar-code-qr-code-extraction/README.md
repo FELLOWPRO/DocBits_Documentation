@@ -57,4 +57,4 @@ DocBits unterstützt die Extraktion der folgenden Code-Typen:
 
 ### **Verwandte Seiten**
 
-[Barcode-Extraktion – Details](bar-code-extractions.md)
+[Barcode-Extraktion – Details](README.md)

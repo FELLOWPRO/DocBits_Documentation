@@ -13,4 +13,4 @@ Der frühere direkte Regex-Link auf der Dokumenttypkarte ist in der aktuellen Ob
 3. Ändern Sie das Muster und vergleichen Sie die tatsächlichen Treffer mit den erwarteten Werten.
 4. Übernehmen Sie die Änderung erst nach erfolgreicher Prüfung in die dafür vorgesehene Konfiguration.
 
-Eine ausführliche Anleitung finden Sie unter [Regex-Muster bearbeiten und speichern](editing-and-saving-regex-patterns.md).
+Eine ausführliche Anleitung finden Sie unter [Regex-Muster bearbeiten und speichern](README.md).

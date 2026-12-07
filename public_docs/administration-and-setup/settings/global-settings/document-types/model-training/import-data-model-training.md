@@ -43,4 +43,4 @@ Um die Klassifizierung zu prüfen, wählen Sie **Test-Klassifizierung** und lade
 
 <figure><img src="../../../../../.gitbook/assets/dbdc646-test-dialog-de-20261011.png" alt="Dialog Test-Klassifizierung mit Bereich zum Ablegen von Dateien und Upload-Feld"><figcaption><p>Mit Test-Klassifizierung prüfen Sie das Modell mit einem weiteren Dokument.</p></figcaption></figure>
 
-Zur Deutung des Ergebnisses siehe [Das Modell testen](testing-the-model.md). Wenn das Ergebnis schlecht ist, prüfen Sie die [Trainingsdaten](manage-training-data.md) und die [Fehlerbehebung](troubleshooting.md), bevor Sie weitere Beispiele hinzufügen.
+Zur Deutung des Ergebnisses siehe [Das Modell testen](testing-the-model.md). Wenn das Ergebnis schlecht ist, prüfen Sie die [Trainingsdaten](manage-training-data.md) und die [Fehlerbehebung](README.md), bevor Sie weitere Beispiele hinzufügen.

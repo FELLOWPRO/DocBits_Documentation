@@ -14,7 +14,7 @@ Alle neun Praxisfolgen können Sie hier direkt abspielen. Die einzelnen Lektions
 Grundlagen, Geltungsbereiche und sichere Tests
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](01-grundlagen.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 02 · Text bereinigen: Schreibweise, Trimmen und Zeichen
 
@@ -22,7 +22,7 @@ Grundlagen, Geltungsbereiche und sichere Tests
 Text bereinigen: Schreibweise, Trimmen und Zeichen
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-02-text-cleaning-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](02-text-bereinigen.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-02-text-cleaning-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 03 · Nummern formen: Auffüllen, Kürzen, Präfix und Suffix
 
@@ -30,7 +30,7 @@ Text bereinigen: Schreibweise, Trimmen und Zeichen
 Nummern formen: Auffüllen, Kürzen, Präfix und Suffix
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-03-numbers-and-affixes-preview-admin/v2/de.html) · [Schrittanleitung und Beispiele](03-nummern-und-affixe.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-03-numbers-and-affixes-preview-admin/v2/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 04 · Teilstücke und Muster: Ausschneiden, Extrahieren, Ersetzen
 
@@ -38,7 +38,7 @@ Nummern formen: Auffüllen, Kürzen, Präfix und Suffix
 Teilstücke und Muster: Ausschneiden, Extrahieren, Ersetzen
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-04-substrings-and-patterns-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](04-teilstuecke-und-muster.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-04-substrings-and-patterns-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 05 · Wertzuordnungen und Regeln pro Tabellenzeile
 
@@ -46,7 +46,7 @@ Teilstücke und Muster: Ausschneiden, Extrahieren, Ersetzen
 Wertzuordnungen und Regeln pro Tabellenzeile
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-05-value-mapping-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](05-werte-zuordnen.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-05-value-mapping-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 06 · Datum und Zahlen richtig formatieren
 
@@ -54,7 +54,7 @@ Wertzuordnungen und Regeln pro Tabellenzeile
 Datum und Zahlen richtig formatieren
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-06-dates-and-numbers-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](06-datum-und-zahlen.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-06-dates-and-numbers-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 07 · Felder übernehmen, Festwerte, Leeren und Standardwerte
 
@@ -62,7 +62,7 @@ Datum und Zahlen richtig formatieren
 Felder übernehmen, Festwerte, Leeren und Standardwerte
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](07-felduebernahme-und-standardwerte.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 08 · Tabellenzeilen neu aufbauen
 
@@ -70,7 +70,7 @@ Felder übernehmen, Festwerte, Leeren und Standardwerte
 Tabellenzeilen neu aufbauen
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-08-table-rows-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](08-tabellenzeilen.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-08-table-rows-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ### 09 · Routing, Reihenfolge, Stammdaten und Wiederholungen
 
@@ -78,7 +78,7 @@ Tabellenzeilen neu aufbauen
 Routing, Reihenfolge, Stammdaten und Wiederholungen
 {% endembed %}
 
-[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-09-routing-and-execution-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](09-routing-und-ausfuehrung.md)
+[Mit deutschen Untertiteln und Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-09-routing-and-execution-preview-admin/v1/de.html) · [Schrittanleitung und Beispiele](praxisueberblick.md)
 
 ## Vier Geltungsbereiche
 
@@ -121,15 +121,15 @@ Der geprüfte Editor bietet 14 Wertschritte für Kopf/Spalte, zwei Schritte für
 
 ## Neun ausführliche Praxisfolgen
 
-- [01 · Grundlagen, Geltungsbereiche und sichere Tests](01-grundlagen.md)
-- [02 · Text bereinigen: Schreibweise, Trimmen und Zeichen](02-text-bereinigen.md)
-- [03 · Nummern formen: Auffüllen, Kürzen, Präfix und Suffix](03-nummern-und-affixe.md)
-- [04 · Teilstücke und Muster: Ausschneiden, Extrahieren, Ersetzen](04-teilstuecke-und-muster.md)
-- [05 · Wertzuordnungen und Regeln pro Tabellenzeile](05-werte-zuordnen.md)
-- [06 · Datum und Zahlen richtig formatieren](06-datum-und-zahlen.md)
-- [07 · Felder übernehmen, Festwerte, Leeren und Standardwerte](07-felduebernahme-und-standardwerte.md)
-- [08 · Tabellenzeilen neu aufbauen](08-tabellenzeilen.md)
-- [09 · Routing, Reihenfolge, Stammdaten und Wiederholungen](09-routing-und-ausfuehrung.md)
+- [01 · Grundlagen, Geltungsbereiche und sichere Tests](praxisueberblick.md)
+- [02 · Text bereinigen: Schreibweise, Trimmen und Zeichen](praxisueberblick.md)
+- [03 · Nummern formen: Auffüllen, Kürzen, Präfix und Suffix](praxisueberblick.md)
+- [04 · Teilstücke und Muster: Ausschneiden, Extrahieren, Ersetzen](praxisueberblick.md)
+- [05 · Wertzuordnungen und Regeln pro Tabellenzeile](praxisueberblick.md)
+- [06 · Datum und Zahlen richtig formatieren](praxisueberblick.md)
+- [07 · Felder übernehmen, Festwerte, Leeren und Standardwerte](praxisueberblick.md)
+- [08 · Tabellenzeilen neu aufbauen](praxisueberblick.md)
+- [09 · Routing, Reihenfolge, Stammdaten und Wiederholungen](praxisueberblick.md)
 
 | Folge | Inhalt | Konkreter Prüfpunkt |
 | --- | --- | --- |

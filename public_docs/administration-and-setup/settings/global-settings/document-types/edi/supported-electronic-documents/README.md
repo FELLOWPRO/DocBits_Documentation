@@ -25,46 +25,46 @@ Die Übersicht verlinkt 39 Länderanleitungen und eine internationale Anleitung.
 
 | Land / Region | Familien und Versionsumfang | Katalogergebnis |
 | --- | --- | --- |
-| [Österreich](countries/austria.md) | Für ebInterface 4.3, 5.0, 6.0 und 6.1 gibt es separate Einträge. | Einträge gefunden |
-| [Dänemark](countries/denmark.md) | OIOUBL 2.1 ist der namentlich aufgeführte dänische Eintrag. | Einträge gefunden |
-| [Finnland](countries/finland.md) | Für Finvoice 1.3, 2.0, 2.01 und 3.0 gibt es separate Einträge. TEAPPSXML ist eine weitere Familie. | Einträge gefunden |
-| [Frankreich](countries/france.md) | Für Factur-X gibt es generische und veröffentlichungsspezifische Einträge, darunter 1.0.05, 1.08 und 1.09. VRBL FR CIUS 1.0 ist separat. | Einträge gefunden |
-| [Deutschland](countries/germany.md) | XRechnung hat dreizehn Versionsbezeichnungen von 1.0 bis 3.0.2, jeweils in CII und UBL. ZUGFeRD umfasst ältere Profile sowie Einträge für 2.5 in CII und UBL. | Einträge gefunden |
-| [Italien](countries/italy.md) | FatturaPA ist die konfigurierte italienische Familie. | Einträge gefunden |
-| [Niederlande](countries/netherlands.md) | Für SI-UBL 2.0 gibt es einen eigenen Eintrag. | Einträge gefunden |
-| [Norwegen](countries/norway.md) | EHF Invoice 3.0 ist neben EHF Order, Order Response und Despatch Advice aufgeführt. | Einträge gefunden |
-| [Polen](countries/poland.md) | Für KSeF gibt es generische Einträge sowie Einträge für FA2 und FA3. | Einträge gefunden |
-| [Slowenien](countries/slovenia.md) | Für e-SLOG 1.6 und 2.0 gibt es separate Einträge. | Einträge gefunden |
-| [Spanien](countries/spain.md) | Für Facturae gibt es generische Einträge sowie Einträge für 3.2, 3.2.1 und 3.2.2. | Einträge gefunden |
-| [Schweden](countries/sweden.md) | Svefaktura 1.0 ist der namentlich aufgeführte schwedische Eintrag. | Einträge gefunden |
-| [Australien](countries/australia.md) | PINT A-NZ hat Regeleinträge für Rechnungen und Gutschriften, die gemeinsam mit Neuseeland verwendet werden. | Einträge gefunden |
-| [Neuseeland](countries/new-zealand.md) | PINT A-NZ hat Regeleinträge für Rechnungen und Gutschriften, die gemeinsam mit Australien verwendet werden. | Einträge gefunden |
-| [Indien](countries/india.md) | Für India GST E-Invoice und GST CreditNote gibt es separate Einträge. | Einträge gefunden |
-| [Indonesien](countries/indonesia.md) | Indonesia E-Faktur ist die konfigurierte Familie. | Einträge gefunden |
-| [China](countries/china.md) | Der Katalog enthält Fapiao, E-Fapiao, General VAT Invoice und Special VAT Invoice. | Einträge gefunden |
-| [Japan](countries/japan.md) | JP PINT und JP PINT Self-Billing sind separate Einträge. | Einträge gefunden |
-| [Südkorea](countries/korea.md) | Korea E-Tax Invoice und Korea NTS sind konfigurierte Familien. | Einträge gefunden |
-| [Malaysia](countries/malaysia.md) | Für MyInvois gibt es Regeleinträge für Rechnungen und Gutschriften. | Einträge gefunden |
-| [Philippinen](countries/philippines.md) | Philippines EIS ist die konfigurierte Familie. | Einträge gefunden |
-| [Singapur](countries/singapore.md) | Für InvoiceNow gibt es Rechnungs- und Gutschrifteinträge. InvoiceNow SG ist eine weitere konfigurierte Bezeichnung. | Einträge gefunden |
-| [Taiwan](countries/taiwan.md) | Taiwan eGUI ist die konfigurierte Familie. | Einträge gefunden |
-| [Thailand](countries/thailand.md) | Thailand E-Tax Invoice ist die konfigurierte Familie. | Einträge gefunden |
-| [Vietnam](countries/vietnam.md) | Vietnam E-Invoice ist die konfigurierte Familie. | Einträge gefunden |
-| [Argentinien](countries/argentina.md) | Argentina AFIP und Factura Electronica sind konfigurierte Bezeichnungen. | Einträge gefunden |
-| [Brasilien](countries/brazil.md) | Für Brasilien gibt es Einträge für NF-e, NFC-e, CT-e, NFS-e und SPED NFS-e. NFS-e umfasst die Versionen 1.00 und 2.00 bis 2.04, SPED die Versionen 1.00.02 und 1.01. | Einträge gefunden |
-| [Chile](countries/chile.md) | Für Chile DTE gibt es Einträge für Rechnungen, Gutschriften und Versandbegleitdokumente. | Einträge gefunden |
-| [Kolumbien](countries/colombia.md) | Für Colombia Factura Electronica und Documento Soporte gibt es separate Einträge. | Einträge gefunden |
-| [Costa Rica](countries/costa-rica.md) | Die ältere Dokumentation nennt Costa Rica. Im geprüften Entwicklungskatalog wurde jedoch kein passender Klassifizierungs- oder Konfigurationseintrag gefunden. | Nicht bestätigt |
-| [Ecuador](countries/ecuador.md) | Für Ecuador SRI gibt es generische Einträge sowie Einträge für 1.0.0, 1.1.0, 2.0.0 und 2.1.0. Quellensteuer ist ein separater Dokumenttyp. | Einträge gefunden |
-| [Mexiko](countries/mexico.md) | Für Mexico CFDI 3.3 und 4.0 gibt es separate Einträge. | Einträge gefunden |
-| [Paraguay](countries/paraguay.md) | Paraguay DTE, SIFEN und SIFEN 150 sind konfigurierte Bezeichnungen. | Einträge gefunden |
-| [Peru](countries/peru.md) | Für Peru CPE gibt es generische Einträge sowie Einträge für UBL 2.0 und UBL 2.1. Factura Electronica ist eine weitere Bezeichnung. | Einträge gefunden |
-| [Uruguay](countries/uruguay.md) | Für Uruguay CFE gibt es generische Einträge sowie Einträge für 24 und 25. E-Factura und E-Nota Credito sind ebenfalls aufgeführt. | Einträge gefunden |
-| [Kasachstan](countries/kazakhstan.md) | Kazakhstan ESF ist die konfigurierte Familie. | Einträge gefunden |
-| [Saudi-Arabien](countries/saudi-arabia.md) | Für ZATCA Fatoorah, Reporting, Simplified und Tax Invoice gibt es separate Einträge. | Einträge gefunden |
-| [Türkei](countries/turkey.md) | Turkey E-Fatura und E-Arsiv sind separate konfigurierte Familien. | Einträge gefunden |
-| [Vereinigte Arabische Emirate](countries/united-arab-emirates.md) | UAE VAT Invoice ist die konfigurierte Bezeichnung. | Einträge gefunden |
-| [International](countries/international.md) | Internationale Einträge umfassen Peppol BIS 3.0, UBL 2.1, reines CII, EDI, INVOIC02, cXML, OCI, BOD und SPS Commerce RSX 7.7.4. | Einträge gefunden |
+| [Österreich](austria.md) | Für ebInterface 4.3, 5.0, 6.0 und 6.1 gibt es separate Einträge. | Einträge gefunden |
+| [Dänemark](denmark.md) | OIOUBL 2.1 ist der namentlich aufgeführte dänische Eintrag. | Einträge gefunden |
+| [Finnland](finland.md) | Für Finvoice 1.3, 2.0, 2.01 und 3.0 gibt es separate Einträge. TEAPPSXML ist eine weitere Familie. | Einträge gefunden |
+| [Frankreich](france.md) | Für Factur-X gibt es generische und veröffentlichungsspezifische Einträge, darunter 1.0.05, 1.08 und 1.09. VRBL FR CIUS 1.0 ist separat. | Einträge gefunden |
+| [Deutschland](germany.md) | XRechnung hat dreizehn Versionsbezeichnungen von 1.0 bis 3.0.2, jeweils in CII und UBL. ZUGFeRD umfasst ältere Profile sowie Einträge für 2.5 in CII und UBL. | Einträge gefunden |
+| [Italien](italy.md) | FatturaPA ist die konfigurierte italienische Familie. | Einträge gefunden |
+| [Niederlande](netherlands.md) | Für SI-UBL 2.0 gibt es einen eigenen Eintrag. | Einträge gefunden |
+| [Norwegen](norway.md) | EHF Invoice 3.0 ist neben EHF Order, Order Response und Despatch Advice aufgeführt. | Einträge gefunden |
+| [Polen](poland.md) | Für KSeF gibt es generische Einträge sowie Einträge für FA2 und FA3. | Einträge gefunden |
+| [Slowenien](slovenia.md) | Für e-SLOG 1.6 und 2.0 gibt es separate Einträge. | Einträge gefunden |
+| [Spanien](spain.md) | Für Facturae gibt es generische Einträge sowie Einträge für 3.2, 3.2.1 und 3.2.2. | Einträge gefunden |
+| [Schweden](sweden.md) | Svefaktura 1.0 ist der namentlich aufgeführte schwedische Eintrag. | Einträge gefunden |
+| [Australien](australia.md) | PINT A-NZ hat Regeleinträge für Rechnungen und Gutschriften, die gemeinsam mit Neuseeland verwendet werden. | Einträge gefunden |
+| [Neuseeland](new-zealand.md) | PINT A-NZ hat Regeleinträge für Rechnungen und Gutschriften, die gemeinsam mit Australien verwendet werden. | Einträge gefunden |
+| [Indien](india.md) | Für India GST E-Invoice und GST CreditNote gibt es separate Einträge. | Einträge gefunden |
+| [Indonesien](indonesia.md) | Indonesia E-Faktur ist die konfigurierte Familie. | Einträge gefunden |
+| [China](china.md) | Der Katalog enthält Fapiao, E-Fapiao, General VAT Invoice und Special VAT Invoice. | Einträge gefunden |
+| [Japan](japan.md) | JP PINT und JP PINT Self-Billing sind separate Einträge. | Einträge gefunden |
+| [Südkorea](korea.md) | Korea E-Tax Invoice und Korea NTS sind konfigurierte Familien. | Einträge gefunden |
+| [Malaysia](malaysia.md) | Für MyInvois gibt es Regeleinträge für Rechnungen und Gutschriften. | Einträge gefunden |
+| [Philippinen](philippines.md) | Philippines EIS ist die konfigurierte Familie. | Einträge gefunden |
+| [Singapur](singapore.md) | Für InvoiceNow gibt es Rechnungs- und Gutschrifteinträge. InvoiceNow SG ist eine weitere konfigurierte Bezeichnung. | Einträge gefunden |
+| [Taiwan](taiwan.md) | Taiwan eGUI ist die konfigurierte Familie. | Einträge gefunden |
+| [Thailand](thailand.md) | Thailand E-Tax Invoice ist die konfigurierte Familie. | Einträge gefunden |
+| [Vietnam](vietnam.md) | Vietnam E-Invoice ist die konfigurierte Familie. | Einträge gefunden |
+| [Argentinien](argentina.md) | Argentina AFIP und Factura Electronica sind konfigurierte Bezeichnungen. | Einträge gefunden |
+| [Brasilien](brazil.md) | Für Brasilien gibt es Einträge für NF-e, NFC-e, CT-e, NFS-e und SPED NFS-e. NFS-e umfasst die Versionen 1.00 und 2.00 bis 2.04, SPED die Versionen 1.00.02 und 1.01. | Einträge gefunden |
+| [Chile](chile.md) | Für Chile DTE gibt es Einträge für Rechnungen, Gutschriften und Versandbegleitdokumente. | Einträge gefunden |
+| [Kolumbien](colombia.md) | Für Colombia Factura Electronica und Documento Soporte gibt es separate Einträge. | Einträge gefunden |
+| [Costa Rica](README.md) | Die ältere Dokumentation nennt Costa Rica. Im geprüften Entwicklungskatalog wurde jedoch kein passender Klassifizierungs- oder Konfigurationseintrag gefunden. | Nicht bestätigt |
+| [Ecuador](ecuador.md) | Für Ecuador SRI gibt es generische Einträge sowie Einträge für 1.0.0, 1.1.0, 2.0.0 und 2.1.0. Quellensteuer ist ein separater Dokumenttyp. | Einträge gefunden |
+| [Mexiko](mexico.md) | Für Mexico CFDI 3.3 und 4.0 gibt es separate Einträge. | Einträge gefunden |
+| [Paraguay](paraguay.md) | Paraguay DTE, SIFEN und SIFEN 150 sind konfigurierte Bezeichnungen. | Einträge gefunden |
+| [Peru](peru.md) | Für Peru CPE gibt es generische Einträge sowie Einträge für UBL 2.0 und UBL 2.1. Factura Electronica ist eine weitere Bezeichnung. | Einträge gefunden |
+| [Uruguay](uruguay.md) | Für Uruguay CFE gibt es generische Einträge sowie Einträge für 24 und 25. E-Factura und E-Nota Credito sind ebenfalls aufgeführt. | Einträge gefunden |
+| [Kasachstan](kazakhstan.md) | Kazakhstan ESF ist die konfigurierte Familie. | Einträge gefunden |
+| [Saudi-Arabien](saudi-arabia.md) | Für ZATCA Fatoorah, Reporting, Simplified und Tax Invoice gibt es separate Einträge. | Einträge gefunden |
+| [Türkei](turkey.md) | Turkey E-Fatura und E-Arsiv sind separate konfigurierte Familien. | Einträge gefunden |
+| [Vereinigte Arabische Emirate](united-arab-emirates.md) | UAE VAT Invoice ist die konfigurierte Bezeichnung. | Einträge gefunden |
+| [International](international.md) | Internationale Einträge umfassen Peppol BIS 3.0, UBL 2.1, reines CII, EDI, INVOIC02, cXML, OCI, BOD und SPS Commerce RSX 7.7.4. | Einträge gefunden |
 
 ## Factur-X / ZUGFeRD: keine Veröffentlichungsversion erfinden
 

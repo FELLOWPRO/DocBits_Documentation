@@ -7,7 +7,7 @@ Use this overview when DocBits cannot find a supplier, purchase order or other e
 ## Check synchronization
 
 1. Confirm the intended organization, relevant sub-organization and source ERP company.
-2. Open **Settings → Activity Logging → Data Synchronization**. Older layouts place it under **Log Settings**.
+2. Open the **Data Synchronization** page (`/settings/data-sync-settings`). It is available to administrators.
 3. Find the relevant **Data Type** and read its **Last Synchronization Time** using your configured date format. Newest updates appear first.
 4. Compare that time with the expected source change. A recent supplier update says nothing about purchase-order freshness.
 5. Find the actual missing identifier in the appropriate master-data or PO view. Compare company, supplier/PO number and line identifiers with the source.

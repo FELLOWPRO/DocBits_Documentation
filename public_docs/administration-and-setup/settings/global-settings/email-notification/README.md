@@ -1,29 +1,21 @@
 # Email Notification
 
-<figure><img src="../../../../.gitbook/assets/email_notification.png" alt="Email Notification"><figcaption><p>Email Notification Page</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/email_notification.png" alt="Email Notification"><figcaption><p>The Email Notification page lists all notification rules of the organization.</p></figcaption></figure>
 
-Configuring email notifications is critical. Email notifications in DocBits can be configured to notify users of various document-related events, such as: Processing completion, import or export errors, or user intervention requests. This tool is essential for maintaining effective communication and operational continuity in document processing environments. Here are some reasons why this is important:
+Email notifications tell people when a document has reached a certain status and stays there, for example when a document is ready for validation and nobody has picked it up. Each notification is a **rule** that connects a document type and a document status to an email template and a recipient.
 
-**Real-time communication:**
+You find the page under **Settings → Communication & Notifications → Email Notification**.
 
-* Email alerts allow users to be immediately notified of important events or changes in their document management system. This ensures that all relevant parties are immediately informed of important updates.
+## How it works
 
-**Transparency and traceability:**
+1. Create an [email template](../e-mail-templates.md) for the document type. The template provides the subject and the message.
+2. [Configure a notification rule](configuring-notifications.md): choose the document type, the template, the status, the delay and the recipient.
+3. [Manage the rule](managing-notifications.md): activate, edit, deactivate, delete it or open its logs.
 
-* By configuring email notifications, users can track and monitor the status of document processing events. This improves transparency and traceability in the document management system.
+The email is sent after the selected delay if the document status has not changed in the meantime. The minimum delay is five minutes.
 
-**Timely reactions:**
+## In this section
 
-* Automatic notification of events such as document releases, comments, or approvals allows users to quickly respond to requests or updates. This helps increase efficiency and productivity.
-
-**Automation of workflows:**
-
-* Email notifications can be integrated into workflows to automatically send notifications to relevant users when certain actions are taken. This enables seamless automation of business processes.
-
-**Reminders and deadlines:**
-
-* Email notification configuration can be used to remind users of upcoming deadlines or outstanding tasks. This helps ensure important tasks are completed on time.
-
-Overall, email notification configuration plays an important role in improving communication, increasing efficiency, and ensuring that document processing events are managed in a timely and effective manner. By automating notifications, organizations can ensure that important information is not lost and that all relevant parties are always kept up to date.
-
-This setting is critical for ensuring that stakeholders are kept informed about the processing status of important documents, which aids in rapid decision-making and efficient management of document workflows.
+* [Configuring Notifications](configuring-notifications.md): the fields of a rule, with tips for good rules.
+* [Managing Notifications](managing-notifications.md): an example, and how to edit, activate and check rules.
+* [Troubleshooting](troubleshooting.md): what to check if an email does not arrive.

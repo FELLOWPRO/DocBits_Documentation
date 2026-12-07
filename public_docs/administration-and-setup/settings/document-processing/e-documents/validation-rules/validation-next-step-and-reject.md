@@ -30,3 +30,7 @@ The buttons at the end of the report:
 Select **Cancel** to keep the document as it is.
 
 > Only users who are allowed to edit documents see **Reject document**. The button is hidden when the document is already rejected or completed.
+
+## Reject from the error screen
+
+The [error screen](validation-error-screen.md) offers the same action as **Reject** in its **Next step** box. The dialog names the file, the seller and the invoice number, and tells you that the document gets the status **Rejected** with a note in its history and that the supplier is not told. It asks for a reason and confirms with **Reject now**. If something fails, the message appears inside the dialog and you can try again. The box also offers **Download invoice XML** (the file as it was received, for example to send it back to the supplier) and **Print report**.

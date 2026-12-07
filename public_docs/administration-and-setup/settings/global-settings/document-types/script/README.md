@@ -1,12 +1,12 @@
 # Script
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25.png" alt="English script list with names and dates hidden."><figcaption><p>English script list with names and dates hidden.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25.png" alt="Scripts list of a document type with the script cards, their search and filter controls and the New button"><figcaption><p>The Scripts list of a document type.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits Document Scripts Explained: Automate Custom Logic in Your Document Workflow
 {% endembed %}
 
-#### What scripts are for
+## What scripts are for
 
 Scripts automate rules that are specific to your organization, so people do not have to apply them by hand in the validation screen. Typical uses in DocBits:
 
@@ -17,19 +17,25 @@ Scripts automate rules that are specific to your organization, so people do not 
 
 Scripts are managed under **Settings → Document Types** (group **Document Processing**): select **Scripts** on a document type. Start with [Script Activation and Management](script-activation-and-management.md).
 
-#### Overview
+## Overview
 
-Scripts in DocBits are typically written in a scripting language supported by the system Python. They are triggered during the document processing workflow to apply complex business logic or to ensure data integrity and accuracy before the data is further processed or stored.
+Scripts add your own business logic to document processing: fill or correct fields, calculate dates and totals, make fields required or hidden, mark values as invalid, or create tasks. Scripts are written in Python and run automatically at the point of processing that you choose, for each document of the selected document type.
 
-#### Key Features and Options
+Use a script when a rule cannot be expressed with the standard field settings or validation rules, for example "map the currency symbol to an ISO code" or "set the due date 30 days after the invoice date".
 
-1. **Script Management**:
-   * **Name**: Each script is given a unique name for identification.
-   * **Document Type**: Associates the script with a specific document type, determining which documents the script will be applied to.
-   * **Trigger On**: Defines when the script is triggered (e.g., on document upload, before data export, after data validation).
-   * **Active/Inactive Status**: Allows administrators to activate or deactivate scripts without deleting them, providing flexibility in testing and deployment.
-2. **Script Editor**:
-   * Provides an interface where scripts can be written and edited. The editor typically supports syntax highlighting, error highlighting, and other features to assist in script development.
-   * **Example Script**: Scripts can include operations such as looping through invoice lines to validate totals or to remove entries that do not meet certain criteria.
+Open the scripts under **Settings → Document Processing → Document Types** and select **Scripts** on the card of the document type.
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37.png" alt="English script editor with a technical Python example."><figcaption><p>English script editor with a technical Python example.</p></figcaption></figure>
+## Key features and options
+
+1. **Script management**:
+   * **Name**: unique name of the script.
+   * **Document Type** and **Sub Document Type**: the documents the script applies to.
+   * **Trigger On**: when the script runs. Available options: **After Extraction**, **Before Transformation**, **After Transformation**, **Before Validation**, **After Validation**, **Before Formatting**, **After Formatting**, **On Field Change**, **On Table Change**, **Before PO Matching**, **On Save**, **Approval** and **All**.
+   * **Execution order**: scripts with a lower number run first.
+   * **Active/Inactive**: switch a script on or off without deleting it. An inactive script does not run.
+2. **Script editor**: write and edit the Python code, with an AI assistant and a version history. See [Creating and Editing Scripts](creating-and-editing-scripts.md) and [AI Assistant in the Script Editor](script-ai-assistant.md).
+3. **Functions and examples**: [Scripting in DocBits](scripting-in-docbits/README.md) lists the functions, the [context variables](scripting-in-docbits/context-variables.md) and ready-made [sample scripts](scripting-in-docbits/sample-scripts/README.md).
+
+## Before you use scripts
+
+A script that runs automatically can change values on every document. Test it first with representative documents, preferably in a test organization, and switch it on only when the result is correct. See [Testing Scripts](testing-scripts.md) and [Script Activation and Management](script-activation-and-management.md).

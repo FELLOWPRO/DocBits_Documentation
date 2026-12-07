@@ -66,7 +66,4 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇺🇾 URUGUAY CFE](uruguay-cfe.md)
-* [🇺🇾 URUGUAY CFE 24](uruguay-cfe-24.md)
-* [🇺🇾 URUGUAY CFE 25](uruguay-cfe-25.md)
-* [🇺🇾 URUGUAY E-FACTURA](uruguay-e-factura.md)
 * [🇺🇾 URUGUAY E-NOTA CREDITO](uruguay-e-nota-credito.md)

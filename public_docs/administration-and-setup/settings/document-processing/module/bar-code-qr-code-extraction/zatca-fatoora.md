@@ -1,5 +1,9 @@
 # ZATCA Fatoora (Saudi Arabia)
 
+{% hint style="info" %}
+This page is a reference for the extracted field names, which are returned in the document API response. It is mainly useful for integration partners and for mapping fields in exports and validation.
+{% endhint %}
+
 ## Overview
 
 **ZATCA Fatoora** is the e-invoicing QR code mandated by the Zakat, Tax and Customs Authority of Saudi Arabia. Since **December 2021 (Phase 1)** every B2C invoice issued in the Kingdom must carry a Fatoora QR with the five core invoice fields, and since **January 2023 (Phase 2)** the QR additionally carries a cryptographic signature envelope. DocBits decodes both phases and returns every Phase 1 payment field as a named property in the document API response.
@@ -7,13 +11,6 @@
 ### Feature Overview
 
 ZATCA Fatoora uses a **binary TLV** format (1-byte tag ID, 1-byte length, value) wrapped in **Base64**. All text is UTF-8, so Arabic seller names decode cleanly. The extractor exposes Phase 1 tags 1–5 as structured fields and — when present — Phase 2 tags 6–9 as Base64 strings for downstream compliance tooling. **Signature and hash verification are intentionally out of scope**; they belong to dedicated e-invoicing compliance stacks.
-
-#### Key Benefits
-
-* **Mandatory compliance coverage**: every Saudi B2C invoice is parsed.
-* **Arabic support**: UTF-8 seller names round-trip without re-encoding.
-* **Phase 1 and Phase 2**: both phases are detected; the phase is exposed in the output.
-* **Phase 2 envelope preserved**: hash, signature, public key and certificate signature are retained as Base64 strings for compliance tooling.
 
 ***
 
@@ -53,7 +50,7 @@ All fields use the `zatca_` prefix:
 | `zatca_public_key` | Public key — Phase 2 only, Base64 |
 | `zatca_certificate_signature` | Certificate signature — Phase 2 only, Base64 |
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Out of scope**: DocBits does not verify the cryptographic signature, hash or certificate chain. That verification is a dedicated compliance concern and should be handled by a ZATCA-certified e-invoicing stack.
 {% endhint %}
 
@@ -70,17 +67,6 @@ All fields use the `zatca_` prefix:
 }
 ```
 
-***
+### How to enable
 
-### How to Enable
-
-ZATCA Fatoora parsing is covered by the general **Bar-Code / QR Code Extraction** module toggle — no standard-specific configuration is required.
-
-1. **Navigate to Settings**:
-   * From the Dashboard, go to **Settings**.
-   * Select **Document Processing** and then choose **Module**.
-2. **Enable the Feature**:
-   * Scroll down to locate the **Bar-Code / QR Code Extraction** option.
-   * Toggle the slider to enable it.
-
-For a full list of Payment QR Code standards, see the [Overview](./README.md) page.
+No standard-specific configuration is required. Parsing is covered by the general **Bar-Code / QR Code Extraction** module switch. See [How to enable Bar-Code / QR Code Extraction](README.md#how-to-enable-bar-code--qr-code-extraction) for the steps and the [overview of all Payment QR Code standards](README.md#payment-qr-code-standards).

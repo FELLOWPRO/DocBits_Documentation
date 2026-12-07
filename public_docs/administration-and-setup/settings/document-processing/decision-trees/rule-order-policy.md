@@ -1,6 +1,8 @@
 # Rule Order Policy
 
-This policy applies rules in the order they appear in the decision tree and returns the result of the rule that matches first.
+This policy checks every rule and returns the results of **all** rules that match, as a list in the order in which the rules appear in the decision tree. In contrast to the [First Policy](first-policy.md), it does not stop at the first match.
+
+Use it when a document can legitimately qualify for several results at once, for example when you want to collect every group that applies and let a follow-up step decide how to use the list.
 
 **Example:**
 
@@ -20,10 +22,12 @@ Given that the input value is **Total Amount = 2500**, the evaluation of the rul
 * **Rule 4**: Total Amount <= 4000 (matches)
 * **Rule 5**: Total Amount <= 5000 (matches)
 
-Under **Rule Order**, the tree will process the rules in the order they are listed. So, the matching rules will be:
+Under **Rule Order**, all matching rules are returned in the order in which they are listed:
 
 * **Rule 3**: GROUP_3
 * **Rule 4**: GROUP_4
 * **Rule 5**: GROUP_5
 
 **Result**: **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+If no rule matches, no result is returned.

@@ -87,6 +87,6 @@ For each country, the country guides list the exact format labels, XML syntax, v
 
 ## Related pages
 
-* [Using the XSLT Editor](edi/using-the-xslt-editor.md)
+* [EDI settings](edi/README.md)
 * [EDI Transformation File Guide](edi/edi-transformation-file-guide.md)
 * [Supported Electronic Documents](supported-electronic-documents/README.md)

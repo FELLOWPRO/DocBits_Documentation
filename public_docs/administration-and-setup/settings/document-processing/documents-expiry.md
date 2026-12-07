@@ -1,39 +1,41 @@
 # Documents Expiry
 
-## Two retention rules instead of a general deletion period
+**Documents Expiry** controls how long DocBits keeps your documents. After the period you choose, DocBits deletes the documents automatically. Use it to meet your own retention rules and data protection requirements, and to keep the amount of stored data under control.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-en-20261028.png" alt="Document expiration and deletion: View two retention settings separately."><figcaption><p>View two retention settings separately. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>
+{% hint style="warning" %}
+Deletion happens automatically and applies to every document that exceeds the chosen period. Agree on the periods with the departments that need the documents, and make sure that the exported copy in your ERP or archive is complete before documents expire.
+{% endhint %}
 
-Document expiration distinguishes general document retention from completed document retention. Check both settings together with the requirements of your process and the intended target archive.
+## Where to find it
 
-| Setting | What you should clarify |
+**Settings → Document Processing → Documents Expiry**. Changing a dropdown saves the value immediately.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Documents Expiry settings"><figcaption><p>The two retention settings of Documents Expiry.</p></figcaption></figure>
+
+## The two settings
+
+| Setting | Applies to |
 | --- | --- |
-| **Delete document after** | Which document retention value is actually effective in your organization. |
-| **Delete finished document after** | Which value applies to completed, fully processed and exported documents. |
-| **Default** | Which system standard is stored in your deployment. The name alone does not indicate duration. |
+| **Delete document after** | Documents in general. |
+| **Delete finished document after** | Documents that are finished, that is fully processed and exported. |
 
-The diagram is **not a timeline drawn to scale**. It specifies neither the technical start of the retention period nor which setting takes precedence. A dropdown value alone does not establish a deletion time accurate to the second. For reliable planning, also confirm how often cleanup runs.
+Use the second setting if finished documents should be removed earlier than documents that are still in process. For each setting choose a period from the dropdown:
 
-### Separate export, retention and backups
-
-A successful export does not prove that the DocBits copy has already been deleted. Conversely, deleting a document in DocBits does not remove an independently stored ERP or archive copy. Backups may have separate retention rules; deleting a document from the live system does not prove that every backup copy has been removed at the same time.
-
-Check the deadlines before making changes and agree on the target archive and the handling of backups. The [Data storage, retention and deletion](../../../security/data-storage-and-retention.md) overview explains the differences between documents, OCR intermediate files, logs and backups.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Documents Expiry settings"><figcaption><p>Documents Expiry settings</p></figcaption></figure>
-
-Under Document Processing → Documents Expiry, configure document retention. Check the effective settings, the target archive and the deletion scope for your organization before changing them.
-
-For each of the two settings you choose a time frame from the dropdown. **Delete document after** applies to any processed document; **Delete finished document after** applies to documents that are fully processed and exported.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Documents Expiry options"><figcaption><p>Available retention periods</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Documents Expiry options"><figcaption><p>The available retention periods.</p></figcaption></figure>
 
 | Option | Meaning |
-|--------|---------|
-| **Default** | Use the system default retention period (no custom override). |
-| **48 Hours** | Explicit retention value of 48 hours; confirm the start of the period and cleanup schedule separately. |
-| **1 Week** | Explicit retention value of one week. |
-| **2 Weeks** | Explicit retention value of two weeks. |
-| **4 Weeks** | Explicit retention value of four weeks. |
+| --- | --- |
+| *(empty)* | No value is set for this setting. |
+| **Default** | The system default retention period applies. |
+| **48 Hours** | Documents are deleted after 48 hours. |
+| **1 Week** | Documents are deleted after one week. |
+| **2 Weeks** | Documents are deleted after two weeks. |
+| **4 Weeks** | Documents are deleted after four weeks. |
 
-These settings support planned document retention. They do not replace confirming the effective retention periods, target archive and treatment of backups for your organization.
+## What to consider
+
+* **Export is not retention.** A successful export does not mean the document has already been deleted in DocBits. Deleting a document in DocBits does not remove the copy in your ERP or archive.
+* **Backups have their own schedule.** Deleting a document in DocBits does not remove backup copies at the same moment. They expire when the retention period of the respective backup ends.
+* **Other data follows other rules.** Temporary OCR files, logs and backups are not controlled by this setting. The page [Data storage, retention and deletion](../../../security/data-storage-and-retention.md) explains the differences.
+* **Check the effective values.** Your DocBits contact can tell you which period **Default** stands for in your environment, and from when the period is counted.
+* **Test first.** Choose a long period first and shorten it only when you are sure that nobody needs the documents any longer.

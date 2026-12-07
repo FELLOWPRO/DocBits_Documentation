@@ -4,8 +4,10 @@ description: KOREA NTS electronic document support in DocBits
 
 # 🇰🇷 KOREA NTS
 
+Use this page when you receive Korean tax documents in the National Tax Service (NTS) XML structure. DocBits reads the XML as structured data and uses it for the preview and the invoice fields.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [South Korea](korea.md). The labels do not name a release. Match the actual XML structure and do not treat extraction as proof of tax-platform acceptance.
+DocBits reads the file, shows it in the preview and fills the invoice fields. It does not submit anything to the Korean tax platform, and a successfully read file is not proof that the Korean tax platform has accepted it. Korea NTS and [Korea E-Tax Invoice](korea-e-tax-invoice.md) are separate entries without a release number, so compare the XML structure of your file with the entry.
 {% endhint %}
 
 | Property             | Value                      |
@@ -17,13 +19,13 @@ Check the country guide for version limits, effective configuration and the coun
 
 Korea NTS refers to the broader National Tax Service electronic document system that encompasses tax invoices, cash receipts, and other tax-related documents. DocBits processes NTS documents and extracts all standard fields including business registration numbers, supply values, and tax amounts.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `KOREA NTS`). For invoices, classification, transformation, preview and extraction paths are available. The [South Korea guide](korea.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
+
+## Limits
+
+* The entry has no release number. Match the actual XML structure of your file and test representative documents.
 
 ## Default Preview
 
@@ -32,4 +34,5 @@ Korea NTS refers to the broader National Tax Service electronic document system 
 ## Related
 
 * [Supported Electronic Documents](./)
+* [South Korea guide](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

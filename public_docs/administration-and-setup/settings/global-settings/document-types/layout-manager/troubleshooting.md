@@ -16,7 +16,7 @@
 
 ### Data is not extracted correctly:
 
-* The Layout Builder only decides which fields are shown and in which order. Extraction, OCR and matching are configured on the field itself: go to **Settings → Document Types**, find the document type and select **Fields**.
+* The Layout Builder only decides which fields are shown and in which order. Extraction, OCR and matching are configured on the field itself: go to **Settings → Document Processing → Document Types**, find the document type and select **Fields**.
 * Check the capture quality on the sample document in the **Document** preview before changing the layout — a field that is captured wrongly there is a field settings or model problem, not a layout problem.
 
 ### Faulty data validation:
@@ -36,5 +36,3 @@
 * Group related fields instead of listing everything in one block, and put the fields people need first inside each group.
 * Keep fields that belong together side by side with **Element width**, and use **Tab index** to set the order in which the keyboard moves through the fields.
 * Use the **Table** view of the canvas for line items — a long line-item table is easier to read when the important columns come first.
-
-By applying these best practices and troubleshooting as appropriate, you can create efficient and accurate document layouts that enable smooth data capture and processing.

@@ -7,7 +7,7 @@ description: >-
 # 🇨🇳 CHINA FAPIAO
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [China](china.md). The documented adapter uses the XML namespace urn:china:tax:fapiao:1.0. Do not assume that every native OFD, PDF or tax-platform export uses that contract.
+**Before you rely on this format.** The documented adapter uses the XML namespace urn:china:tax:fapiao:1.0. Do not assume that every native OFD, PDF or tax-platform export uses that contract. Country overview: [China](china.md).
 {% endhint %}
 
 | Property             | Value                                                            |
@@ -26,7 +26,11 @@ The catalogue includes Fapiao, E-Fapiao, General VAT Invoice and Special VAT Inv
 | 专用发票               | Special VAT Invoice (SPECIAL VAT INVOICE)          |
 | 电子发票               | E-Fapiao (E-FAPIAO)                                |
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -34,11 +38,15 @@ The catalogue includes Fapiao, E-Fapiao, General VAT Invoice and Special VAT Inv
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/china-fapiao-preview.png" alt="China Fapiao General VAT Invoice preview in DocBits"><figcaption><p>Default DocBits preview for a China Fapiao General VAT Invoice (普通发票)</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

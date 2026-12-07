@@ -6,7 +6,7 @@ This page shows how to add such a field to a document type. Fields in general ar
 
 ## Step 1 — Open the field settings of the document type
 
-1. Go to **Settings → Document Types**.
+1. Go to **Settings → Document Processing → Document Types**.
 2. On the card of the document type, click **Fields**.
 
 The **Field Settings** page of that document type opens. At the top are the recognition defaults — the **OCR** and **MATCH SCORE** sliders and **Restore defaults** — and below them the fields, grouped by area of the document: *Invoice details*, *Payment details*, *Purchase order* and so on. Every group has its own **Create field** button.
@@ -37,10 +37,9 @@ The list of costing elements is not part of the field settings — it comes from
 
 From now on the field is extracted with the document and carries its charge type.
 
-## Working with the field list
+## Effect and limits
 
-* **Edit a field** — click its name. The same dialog opens; save with **Save**.
-* **Group fields** — **Create new group** adds a group of your own. To move fields between groups, tick them in the first column and choose **Reassign Field Group** from the **⋮** menu in the table header.
-* **Find a field** — type into **Search by Name**.
-* **Recognition per field** — set **OCR** and **MATCH SCORE** per field. They override the defaults from the top of the page for that field.
-* **Master data** — **Master Data Settings** opens the master data configuration for the document type.
+* The amount of the field is passed on with the charge type you selected instead of as a generic line. The costing elements come from your master data; if the dropdown is empty, configure them first (see the hint above).
+* Name and data type cannot be changed afterwards. Choose the costing mapping carefully when you create the field.
+
+Editing fields, groups, search, **OCR** and **MATCH SCORE** per field and **Master Data Settings** are described in [Fields](README.md) and [Adding and Editing Fields](adding-and-editing-fields.md).

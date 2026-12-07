@@ -5,7 +5,7 @@ description: ZUGFERD 2.3 electronic document support in DocBits
 # 🇩🇪 ZUGFERD 2.3
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Germany](germany.md). Syntax, publication version and profile are different choices. Do not infer a Factur-X publication from the shared 1p0 marker.
+Check the country guide for version limits, effective configuration and the country explainer: [Germany](germany.md). Syntax, publication version and profile are different choices; a catalogue entry alone does not prove that every file or profile is processed.
 {% endhint %}
 
 | Property             | Value                  |
@@ -18,20 +18,12 @@ Check the country guide for version limits, effective configuration and the coun
 
 ZUGFeRD 2.3, released in September 2024, is equivalent to Factur-X 1.0.07. It updates the CII XML to the D22B specification, adds improved validation rules, and introduces support for the XRechnung reference profile to meet German B2G requirements.
 
-## Support Status
+## Configuration
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
-
-## Default Preview
-
-<figure><img src="../../../../../../.gitbook/assets/zugferd-preview.png" alt="ZUGFeRD 2.3 invoice preview in DocBits"><figcaption><p>Default DocBits preview for a Germany ZUGFeRD 2.3 invoice</p></figcaption></figure>
+DocBits provides Preview, Field Extraction and Transformation entries for ZUGFeRD 2.3 under **Settings → Document Processing → Document Types → Invoice → E-Doc**. See [ZUGFeRD Configuration](../zugferd/configuration.md) for how to review or change them. These entries confirm available configuration, not successful processing of every file or profile. Test representative invoices and credit notes, required fields and the ERP export before productive use.
 
 ## Related
 
-* [ZUGFeRD Configuration](../zugferd/)
-* [ZUGFeRD Field Mapping](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/edi/zugferd/versions/README.md)
+* [ZUGFeRD 2.3 field mapping](../zugferd/zugferd-2-3.md)
+* [ZUGFeRD Configuration](../zugferd/configuration.md)
 * [Supported Electronic Documents](./)

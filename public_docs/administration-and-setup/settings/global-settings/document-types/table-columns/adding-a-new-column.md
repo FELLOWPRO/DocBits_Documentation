@@ -4,16 +4,16 @@ Añada una columna cuando deba capturarse por línea un valor que las columnas p
 
 ## Antes de empezar
 
-* Decida a qué **tabla** pertenece la columna. La mayoría de los tipos de documento tienen una tabla (por ejemplo, `INVOICE_TABLE`). Si la lista está vacía, haga clic primero en **Create new table**; el cuadro de diálogo solo pide un nombre de tabla.
+* Decida a qué **tabla** pertenece la columna. La mayoría de los tipos de documento tienen una tabla (por ejemplo, `INVOICE_TABLE`). Si la lista está vacía, haga clic primero en **Crear nueva tabla**; el cuadro de diálogo solo pide un nombre de tabla.
 * Decida el **tipo**: **Amount** para dinero, **Number** para cantidades, **Date**, **BOOLEAN** para sí/no y **STRING** para todo lo demás. El desplegable muestra exactamente estas etiquetas. El tipo no se puede cambiar después de guardar.
 * Compruebe si ya existe una **columna predeterminada** con el mismo significado pero oculta. Las columnas ocultas aparecen en la lista con el indicador *Hidden* activado; muéstrela en lugar de crear un duplicado.
 
 ## Pasos
 
 1. Abra **Settings → Document Processing → Document Types** y haga clic en el enlace **Tables** del pie de la tarjeta del tipo de documento. La página se titula *Table columns* y solo está disponible para los administradores.
-2. Haga clic en **Add new table column**.
+2. Haga clic en **Agregar nueva columna de tabla**.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Cuadro de diálogo Add new table column con Title, Is column required, Select column type y Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207-es.png" alt="Cuadro de diálogo Agregar nueva columna de tabla con Título, ¿Se requiere columna?, Seleccionar el tipo de columna y Seleccionar tabla"><figcaption><p>Agregar nueva columna de tabla</p></figcaption></figure>
 
 3. Rellene el cuadro de diálogo:
 
@@ -44,6 +44,6 @@ Añada una columna cuando deba capturarse por línea un valor que las columnas p
 | *Column name already exists* | Ya hay una columna con este nombre técnico en la tabla, posiblemente una columna predeterminada oculta. Elija otro título o desmarque *Hidden* en la columna existente. |
 | *Another column with this name already exists.* | El servidor encontró una columna con este nombre al guardar. Elija otro título. |
 | *Column name already exists – Please activate it in Table Column settings* | Un mensaje general que aparece cuando falla la creación de la columna. Si el nombre no está ocupado, compruebe el título y el tipo e inténtelo de nuevo; si sigue fallando, contacte con el soporte. |
-| *No table exists. Please create table before creating columns.* | El tipo de documento aún no tiene tabla: haga clic primero en **Create new table**. |
+| *No table exists. Please create table before creating columns.* | El tipo de documento aún no tiene tabla: haga clic primero en **Crear nueva tabla**. |
 
 Para saber cómo usa la IA las columnas, consulte [Structured Output para tablas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

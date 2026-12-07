@@ -2,7 +2,7 @@
 
 La página **Configuración de campo** de un tipo de documento enumera todos los campos que DocBits extrae o almacena para ese tipo. Aquí decide qué campos necesita la validación y qué grado de confianza de reconocimiento exige cada uno. Abra la página desde la tarjeta del tipo de documento: **Configuración → Procesamiento de Documentos → Tipos de Documento** y, a continuación, **Campos** en la tarjeta.
 
-<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Página de configuración de campo del tipo de documento Factura con los controles deslizantes de reconocimiento en la parte superior y el grupo de campos Detalles de la factura debajo"><figcaption>La página <strong>Configuración de campo</strong> del tipo de documento Factura. Los interruptores y umbrales de una fila se aplican solo a ese campo.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-es.png" alt="Página Configuración de campo del tipo de documento Factura con los controles deslizantes de reconocimiento, el cuadro Buscar por nombre y el grupo Detalles de la factura"><figcaption><p>La página <strong>Configuración de campo</strong> del tipo de documento Factura. Los interruptores y umbrales de una fila se aplican solo a ese campo.</p></figcaption></figure>
 
 ## Descripción general
 
@@ -16,6 +16,8 @@ Cada campo se puede ajustar para optimizar la precisión y la eficiencia de la c
 * **Buscar por nombre**: filtra la lista mientras escribe; coincide con el nombre para mostrar, el nombre técnico y el título del grupo.
 * **Guardar ajustes**: guarda los cambios realizados en las filas de campos (interruptores, umbrales, nombres para mostrar). La creación de un campo o de un grupo se guarda de inmediato y no lo necesita; **Restaurar los valores predeterminados** también se aplica de inmediato.
 * **Ajustes de datos maestros**: abre los datos maestros de búsqueda del tipo de documento.
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-es.png" alt="Cuadro de diálogo para crear un nuevo grupo de campos"><figcaption><p>El cuadro de diálogo de <strong>Crea un nuevo grupo</strong>.</p></figcaption></figure>
 
 ## Las columnas de una fila de campo
 
@@ -31,11 +33,17 @@ Cada campo se puede ajustar para optimizar la precisión y la eficiencia de la c
 
 La casilla de la cabecera de las columnas **REQUERIDO**, **SOLO LECTURA**, **OCULTO** y **FORZAR LA VALIDACIÓN** activa o desactiva esa columna para todos los campos del tipo de documento a la vez. Si algunos ajustes no se pueden aplicar, un mensaje le pide que revise las filas.
 
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-es.png" alt="Desplegable Utilizar IA de una fila de campo con las opciones Predeterminado, Sí y No"><figcaption><p>El desplegable <strong>Utilizar IA</strong> de una fila.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-es.png" alt="Cuadro de diálogo Actualizar clave de traducción de un campo"><figcaption><p>El cuadro de diálogo <strong>Actualizar clave de traducción</strong>.</p></figcaption></figure>
+
 ## Editar un campo
 
 No existe un cuadro de diálogo de edición para un campo existente. Cambie el nombre para mostrar en la celda **Campos** de la fila, cambie los interruptores y umbrales en la misma fila y haga clic en **Guardar ajustes**. El nombre y el tipo de datos de un campo existente no se pueden cambiar; para obtener otro nombre u otro tipo, cree un campo nuevo.
 
 Para mover campos a otro grupo, márquelos en la primera columna, elija **Reasignar el grupo de campo** en el menú de la cabecera de la tabla y seleccione el grupo de destino.
+
+<figure><img src="../../../../../.gitbook/assets/field-reassign-group-20261207-es.png" alt="Cuadro de diálogo para reasignar los campos marcados a otro grupo"><figcaption><p>El cuadro de diálogo para reasignar los campos marcados a otro grupo.</p></figcaption></figure>
 
 ## Tipos de documento con subtipos
 

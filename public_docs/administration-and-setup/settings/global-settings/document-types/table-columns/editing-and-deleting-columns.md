@@ -2,7 +2,7 @@
 
 Las casillas controlan obligatoriedad, edición y visibilidad. Use AI se configura por separado mediante el desplegable de tres estados explicado abajo.
 
-Los indicadores y Use AI se cambian directamente en la lista. El título se edita en la propia lista o en el cuadro de diálogo *Update translation key* (véase más abajo).
+Los indicadores y Use AI se cambian directamente en la lista. El título se edita en la propia lista o en el cuadro de diálogo *Actualizar clave de traducción* (véase más abajo).
 
 **Dónde:** Settings → Document Processing → Document Types → tarjeta del tipo de documento → enlace **Tables** (solo administradores)
 
@@ -26,9 +26,11 @@ Los indicadores surten efecto en los documentos cargados o reiniciados **despué
 Hay dos formas:
 
 * Haga clic en el título en la lista, cambie el texto en la ventana emergente *Update title* y pulse Intro.
-* Haga clic en el icono de traducción de la columna *Actions* para abrir el cuadro de diálogo *Update translation key*. Muestra el *Column name* (solo lectura), el *Title* y la *Translation Key* (solo lectura, con un botón **Auto-Generate**), y los botones **Back** y **Update**. Tras **Update** aparece un mensaje de confirmación.
+* Haga clic en el icono de traducción de la columna *Actions* para abrir el cuadro de diálogo *Actualizar clave de traducción*. Muestra el *Nombre de columna* (solo lectura), el *Título* y la *Clave de traducción* (solo lectura, con un botón de generación automática), y los botones **Atrás** y **Actualizar**. Tras **Actualizar** aparece un mensaje de confirmación.
 
 El icono de información situado junto a él muestra qué etiqueta está en vigor actualmente y de dónde procede. Solo cambia la etiqueta; el *Column name* técnico permanece igual, de modo que los scripts, los mapeos de exportación y las reglas entrenadas siguen funcionando.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207-es.png" alt="Cuadro de diálogo Actualizar clave de traducción de una columna con Nombre de columna, Título y Clave de traducción"><figcaption><p>El cuadro de diálogo <strong>Actualizar clave de traducción</strong>.</p></figcaption></figure>
 
 ## Cambiar el tipo o la tabla
 
@@ -38,7 +40,9 @@ No es posible. Oculte la columna (o elimínela si es suya) y añada una nueva co
 
 La acción de eliminar solo se ofrece para columnas creadas por su organización. Las columnas predeterminadas no se pueden eliminar; ocúltelas en su lugar.
 
-1. Abra el menú de tres puntos de la columna *Actions* y elija **Delete**. La entrada no aparece en las columnas predeterminadas.
+1. Abra el menú de tres puntos de la columna *Actions* y elija **Borrar**. La entrada no aparece en las columnas predeterminadas.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207-es.png" alt="Menú de tres puntos de una fila con la entrada Borrar"><figcaption><p>El menú de tres puntos de la columna <em>Acciones</em> con <strong>Borrar</strong>.</p></figcaption></figure>
 2. La columna se elimina de inmediato. No hay cuadro de diálogo de confirmación, así que compruebe la fila antes de hacer clic.
 
 Qué ocurre:

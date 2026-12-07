@@ -4,7 +4,7 @@ La **Configuración de campo** controla, por tipo de documento, cómo se trata c
 
 Abra la página en **Configuración → Procesamiento de Documentos → Tipos de Documento** y seleccione **Campos** en la tarjeta del tipo de documento.
 
-<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Página de configuración de campo del tipo de documento Factura con los controles deslizantes de reconocimiento en la parte superior y el grupo de campos Detalles de la factura debajo"><figcaption><p>Configuración de campo del tipo de documento Factura: controles deslizantes de reconocimiento en la parte superior y una fila por campo debajo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-es.png" alt="Página Configuración de campo del tipo de documento Factura con los controles deslizantes de reconocimiento en la parte superior y el grupo de campos Detalles de la factura debajo"><figcaption><p>Configuración de campo del tipo de documento Factura: controles deslizantes de reconocimiento en la parte superior y una fila por campo debajo.</p></figcaption></figure>
 
 ## Cuándo cambiar la configuración de los campos
 

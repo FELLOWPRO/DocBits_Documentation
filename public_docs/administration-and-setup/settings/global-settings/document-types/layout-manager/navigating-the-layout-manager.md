@@ -16,6 +16,8 @@ La barra superior del creador muestra el nombre del diseño con un icono de láp
 
 Elija otro **Tipo de Documento** o **Tipo de diseño** para pasar a un diseño de ese tipo. Si su organización tiene exactamente un diseño del tipo de destino, se abre. Si tiene varios, DocBits le pide que elija uno (**Elegir un diseño**). Si todavía no tiene ninguno, se le pregunta si desea crearlo: **Copiar predeterminado** copia el diseño predeterminado del sistema y **Crear vacío** empieza con un diseño vacío. El nuevo diseño recibe el nombre del tipo de documento y del tipo de diseño. Antes se comprueban los cambios sin guardar; consulte [Guardar y aplicar cambios](save-and-apply-changes.md).
 
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-es.png" alt="Cuadro de diálogo Elegir un diseño con la lista de diseños de Factura – Aprobación"><figcaption><p>El cuadro de diálogo <strong>Elegir un diseño</strong> aparece cuando hay varios diseños del tipo elegido.</p></figcaption></figure>
+
 ## Trabajar con las tres pestañas del panel
 
 El panel de la izquierda tiene tres pestañas: **Estructura**, **Campos** y **Elementos**. El administrador se abre en **Campos**.

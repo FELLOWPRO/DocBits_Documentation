@@ -9,7 +9,7 @@ Les paramètres de **Traitement des documents** déterminent comment DocBits lit
 
 Par exemple, ouvrez **Paramètres OCR** pour consulter **Paramètres généraux de l'OCR**. Le paramètre **Utiliser l'E-Texte s'il est disponible** utilise le texte électronique intégré. Le paramètre **Utiliser DESKEW s'il est disponible** redresse les pages numérisées. Le paramètre **Version AI OCR** sélectionne la version du moteur de reconnaissance. Consultez [Paramètres OCR](ocr-settings.md) pour connaître les commandes en détail.
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-fr-20261031.png" alt="Paramètres généraux d’OCR dans l’interface française de DocBits avec les commandes E-Text, DESKEW et version AI OCR"><figcaption><p>Les paramètres généraux d’OCR constituent un domaine du traitement des documents. Les valeurs sélectionnées dépendent de votre organisation.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-fr.png" alt="Paramètres généraux d’OCR dans l’interface française de DocBits avec les commandes E-Text, DESKEW et version AI OCR"><figcaption><p>Les paramètres généraux d’OCR constituent un domaine du traitement des documents. Les valeurs sélectionnées dépendent de votre organisation.</p></figcaption></figure>
 
 Cette section comprend également [Importation](import/README.md), [Classification et extraction](classification-and-extraction/README.md), [Gestion des règles](rule-manager/README.md), [Listes de valeurs](list-of-values.md) et [Module](module/README.md).
 

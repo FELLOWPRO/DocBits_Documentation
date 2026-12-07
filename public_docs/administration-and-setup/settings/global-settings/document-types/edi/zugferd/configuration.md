@@ -1,78 +1,61 @@
-# ZUGFeRD Konfiguration
+# ZUGFeRD-Konfiguration
 
 {% embed url="https://youtu.be/AxrHNEmmXtg" %}
 DocBits-Anleitung für E-Rechnungen: XRechnung und ZUGFeRD (Factur-X) verarbeiten, Daten validieren und Workflows automatisieren
 {% endembed %}
 
-## **Unterstützte ZUGFeRD-Versionen**
+ZUGFeRD-Rechnungen funktionieren sofort: Die Standardkonfiguration ist immer aktiv. Ändern Sie sie nur, wenn die Dateien Ihrer Lieferanten Werte an Stellen enthalten, die der Standard nicht liest, oder wenn Sie ein zusätzliches Feld in der Validierungsmaske benötigen. Diese Seite erklärt, wo Sie die drei Konfigurationsschritte eines ZUGFeRD-Formats ändern und wie Sie eine Änderung sicher in Betrieb nehmen. Die Liste der Felder, die DocBits standardmäßig liest, steht in der [ZUGFeRD-Übersicht](README.md).
 
-DocBits unterstützt alle wichtigen Versionen von ZUGFeRD, einschließlich:
+## Unterstützte Versionen
 
-* **1.0**
-* **2.0**
-* **2.1** (entspricht FACTUR-X 1.0.05)
-* **2.2**
-* **2.3** (entspricht FACTUR-X 1.07.2)
-* **2.3.2**
+DocBits unterstützt die ZUGFeRD-Versionen 1.0, 2.0, 2.1, 2.2, 2.3, 2.3.2, 2.4 und 2.5 (CII und UBL), jeweils mit eigenen E-Doc-Einträgen. Einzelheiten stehen in der [Versionstabelle](README.md#unterstutzte-zugferd-versionen) und in der [Anleitung Deutschland](../supported-electronic-documents/germany.md).
 
-#### Standard-Aktivierung und Änderung
+## Die Konfiguration öffnen
 
-Der ZUGFeRD-Standard ist standardmäßig immer aktiv, Sie können ihn jedoch bei Bedarf anpassen.
+1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Rechnung**.
+2. Klicken Sie auf **E-Doc**. Die Liste zeigt alle verfügbaren elektronischen Dokumentformate, nach Ländern gruppiert.
+3. Öffnen Sie die ZUGFeRD-Version, die Sie ändern möchten. Jede Version hat die drei Schritte **Transformation**, **Preview** und **Extraction Paths**.
 
-### **Schritte zur Änderung der ZUGFeRD-Einstellungen:**
+## Welchen Schritt ändere ich?
 
-1. Navigieren Sie zu **Settings → Document Processing → Document Types → Invoice**.
-2. Klicken Sie auf **E-Doc**.\\
-3. Eine Liste aller verfügbaren E-Docs wird angezeigt.
-4. Suchen Sie die **ZUGFeRD**-Version, die Sie ändern möchten.\\
+| Schritt | Was er tut | Ändern Sie ihn, wenn |
+| --- | --- | --- |
+| **Transformation** | Liest das XML im PDF und speichert die Werte in einer neuen, einfacheren XML-Struktur. | Ein Wert an einer Stelle steht, die der Standard nicht liest, oder Sie einen Wert ableiten möchten. |
+| **Preview** | Erzeugt eine lesbare Ansicht des Dokuments. | Nur bei **Factur-X**. ZUGFeRD-Dokumente verwenden das Original-PDF als Vorschau. |
+| **Extraction Paths** | Füllt die DocBits-Felder in der Validierungsmaske, zum Beispiel die Rechnungstabelle. | Sie einen anderen XML-Wert in einem vorhandenen DocBits-Feld wünschen oder ein neues Feld gefüllt werden soll. |
 
-## **Konfiguration von Transformation und XML-Pfad:**
+## Einen Schritt sicher ändern
 
-In den **Transformations-Einstellungen** können Sie den Pfad definieren, um bestimmte Informationen innerhalb der XML-Datei zu finden und in einer neuen Struktur zu speichern, was den Zugriff auf die Daten erleichtert.\
-<mark style="color:red;">**Hinweis**</mark>: Wenn Sie diese Funktionalität nutzen, müssen Sie in der **Preview** und im **Extraktionspfad** die neu erstellten XML-Pfade verwenden, nicht die ursprünglichen XML-Pfade.
+Alle drei Schritte folgen demselben Muster. Ein Entwurf wirkt sich erst auf produktive Dokumente aus, wenn Sie ihn aktivieren.
 
-### **Schritte zur Änderung der Transformationsdatei:**
+1. Öffnen Sie den Schritt (**Transformation**, **Preview** oder **Extraction Paths**).
+2. Legen Sie mit dem **Stiftsymbol** einen neuen Entwurf an und wählen Sie ihn aus.
+3. Legen Sie ein neues Feld an oder ändern Sie ein bestehendes (siehe die schrittspezifischen Hinweise unten).
+4. Klicken Sie auf **Save**. Das Speichern sichert nur einen Entwurf.
+5. Testen Sie den Entwurf mit dem Testbereich der **Preview** und einem repräsentativen hochgeladenen Dokument.
+6. Aktivieren Sie den Entwurf mit dem **Häkchen**.
 
-1. Öffnen Sie die **Transformation**.
-2. Erstellen Sie einen neuen Entwurf, indem Sie auf das **Stiftsymbol** klicken.
-3. Wählen Sie den neu erstellten Entwurf aus.
-4. Erstellen Sie entweder ein neues Feld oder ändern Sie ein bestehendes.
-5. Legen Sie den gewünschten Pfad für die Datenextraktion fest.
-6. Klicken Sie auf **Save**.
+{% hint style="warning" %}
+Nach der Aktivierung wird die neue Version für alle künftigen ZUGFeRD-Dokumente dieses Formats in Ihrer Organisation verwendet. Testen Sie zuvor mit einer repräsentativen Rechnung und einer Gutschrift.
+{% endhint %}
 
-### Wichtige Hinweise:
+### Transformation
 
-* Die **Vorschaudatei** wird nur für **FACTUR-X** verwendet und nicht für **ZUGFeRD**. ZUGFeRD verwendet das Original-**PDF**.
+In der Transformation legen Sie den Pfad fest, der einen Wert in der XML-Datei findet, und speichern ihn in einer neuen Struktur, wodurch sich später leichter auf die Daten zugreifen lässt.
 
-## Vorschau-PDF-Konfiguration
+Wenn Sie hier Werte hinzufügen oder umbenennen, müssen Sie in der **Preview** und in den **Extraction Paths** die **neu erstellten XML-Pfade** verwenden, nicht die ursprünglichen.
 
-Die **Vorschau-PDF-Konfiguration** wird verwendet, um eine für Benutzer lesbare Version des Dokuments zu erzeugen. Sie können sie mit HTML an Ihre Bedürfnisse anpassen.
+### Preview
 
-### **Schritte zur Änderung der Vorschaudatei:**
+Die Preview wird nur für **Factur-X** verwendet, nicht für ZUGFeRD; ZUGFeRD verwendet das Original-PDF. Für Factur-X erzeugt sie eine für Benutzer lesbare Version des Dokuments, die Sie mit HTML anpassen können. Wenn Sie die Transformation geändert haben, verweisen Sie im Preview-Layout auf die neuen XML-Pfade.
 
-1. Öffnen Sie die **Preview**.
-2. Erstellen Sie einen neuen Entwurf, indem Sie auf das **Stiftsymbol** klicken.
-3. Wählen Sie den neu erstellten Entwurf aus.
-4. Erstellen Sie entweder ein neues Feld oder ändern Sie ein bestehendes.
-5. Legen Sie den gewünschten Pfad für die Datenextraktion fest.
-6. Klicken Sie auf **Save**.
+### Extraction Paths
 
-## Konfiguration der Extraktionspfade
+Die Extraction Paths füllen die Validierungsmaske, etwa die Rechnungstabelle oder die im Rechnungslayout konfigurierten Felder.
 
-Die **Konfiguration der Extraktionspfade** wird verwendet, um Daten zu extrahieren und Felder in der **Validierungsmaske** zu füllen, wie z. B. die Rechnungstabelle oder die im Rechnungslayout konfigurierten Felder.
-
-### **Schritte zur Änderung der** **Extraktionspfade**:
-
-1. Öffnen Sie die **Extraktionspfade**.
-2. Erstellen Sie einen neuen Entwurf, indem Sie auf das **Stiftsymbol** klicken.
-3. Wählen Sie den neu erstellten Entwurf aus.
-4. Erstellen Sie ein neues Feld oder ändern Sie ein bestehendes.
-5. Die linke Seite steht für die **DocBits-Feld-ID**, die Sie unter **Settings → Document Processing → Document Types → Invoice → Fields** finden.\\
-6. Die rechte Seite steht für den **Pfad zum Feld**, das in der Transformation erstellt wurde.
-7. Klicken Sie auf **Save**.
-
-Wenn Sie diese Schritte befolgen, stellen Sie eine genaue Datenextraktion und Validierung für ZUGFeRD-Rechnungen sicher.
+* Die linke Seite ist die **DocBits-Feld-ID**. Die IDs finden Sie unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Rechnung → Felder**.
+* Die rechte Seite ist der **Pfad zum Wert**, der in der Transformation erstellt wurde.
 
 ## Verwendete Regeln und Aktivierung
 
-Organisationsspezifische Regeln haben Vorrang vor den Standardregeln für das erkannte eDoc-Format. Prüfen Sie die aktive TRANSFORMATION und prüfen Sie, welcher Knoten im transformierten XML invoice_type liefert; der Pfad hängt vom Format ab. Speichern sichert einen Entwurf; aktivieren Sie ihn nach dem Testen über das Häkchen. Eine gerenderte Preview belegt nicht den gespeicherten Dokumenttyp. Die [Anleitung zur Fehlerbehebung bei der Klassifizierung](../credit-note-recognized-as-invoice.md) erläutert die Codes 381/261, spätere Skripte und Vorsichtsmaßnahmen bei der erneuten Verarbeitung.
+Organisationsspezifische Regeln haben Vorrang vor den Standardregeln für das erkannte eDoc-Format. Prüfen Sie die aktive Transformation und prüfen Sie, welcher Knoten im transformierten XML `invoice_type` liefert; der Pfad hängt vom Format ab. Eine gerenderte Preview belegt nicht den gespeicherten Dokumenttyp. Die [Anleitung zur Fehlerbehebung bei der Klassifizierung](../credit-note-recognized-as-invoice.md) erläutert die Codes 381/261, spätere Skripte und Vorsichtsmaßnahmen bei der erneuten Verarbeitung.

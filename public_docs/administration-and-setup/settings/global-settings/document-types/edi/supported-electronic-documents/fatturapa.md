@@ -4,10 +4,8 @@ description: FATTURAPA elektronische Dokumentenunterstützung in DocBits
 
 # 🇮🇹 FATTURAPA
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Italien](italy.md). Die Familienbezeichnung bestätigt nicht jede FatturaPA-Veröffentlichung oder die Übertragung über SDI. Prüfen Sie das Quellschema und die Anforderungen des Empfängers.
+**Bevor Sie sich auf dieses Format verlassen.** Die Familienbezeichnung bestätigt weder jede FatturaPA-Version noch die Übermittlung über SDI. Prüfen Sie das Quellschema und die Anforderungen des Empfängers. Länderübersicht: [Italien](italy.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -19,13 +17,19 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 
 FatturaPA ist der italienische E-Rechnungsstandard, der von der Agenzia delle Entrate vorgeschrieben ist. Seit Januar 2019 müssen alle Rechnungen zwischen italienischen Unternehmen über das Sistema di Interscambio (SDI) übermittelt werden. DocBits verarbeitet FatturaPA-XML-Dokumente und extrahiert alle Kopf- und Positionsfelder.
 
-## Unterstützungsstatus
+## Wo Sie es finden
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie den Dokumenttyp aus und öffnen Sie **E-Doc**. Dort sehen Sie die drei Schritte, die DocBits für dieses Format ausführt (Transformation, Extraction Paths, Preview). Siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md).
+
+## Was DocBits bietet
 
 | Komponente | Status |
 | ---------- | ------ |
 | Vorschau | ✅ Unterstützt |
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
+
+Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestätigen weder eine digitale Signatur noch die Annahme durch eine Steuerbehörde oder ein Netzwerk. Testen Sie vor dem Produktivstart repräsentative Dateien Ihrer eigenen Handelspartner.
 
 ## Standard-Vorschau
 

@@ -21,7 +21,7 @@ Sobald die Einstellung aktiviert ist, können Sie einen Dokumentstatus auswähle
 * **Status** – der Dokumentstatus, in dem die zusätzliche Exportoption angeboten wird.
 * **Exportkonfiguration** – die Exportkonfiguration, die diese Option verwendet.
 
-Informationen zum Erstellen oder Ändern von Exportkonfigurationen finden Sie unter [Export](../../../../document-processing/export.md).
+Informationen zum Erstellen oder Ändern von Exportkonfigurationen finden Sie unter [Export](../../../../document-processing/export/README.md).
 
 Wählen Sie einen der folgenden Status. Status wie **Validiert, zum Export anstehend** oder **Genehmigt und zur Ausfuhr vorgesehen** sind typische Optionen, weil das Dokument in diesen Status zum Verlassen von DocBits bereit ist:
 

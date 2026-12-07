@@ -4,33 +4,33 @@ description: Unterstützung für das elektronische Dokument ZATCA TAX INVOICE in
 
 # 🇸🇦 ZATCA TAX INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Saudi-Arabien](saudi-arabia.md). Diese Bezeichnungen beschreiben unterschiedliche Prozesse und Rechnungsvarianten. Das Einlesen belegt keine Signierung, Freigabe oder Meldung über ZATCA.
+ZATCA ist die saudi-arabische Steuerbehörde (Zakat, Tax and Customs Authority). DocBits liest ZATCA-UBL-2.1-XML-Dateien, zeigt sie in der Vorschau an und ordnet ihre Felder zu. Es signiert Rechnungen nicht, führt keine Freigabe (Clearance) bei ZATCA durch und meldet sie nicht an ZATCA; diese Schritte bleiben beim System des Ausstellers. Zu den vier ZATCA-Bezeichnungen und zur Konfigurationsprüfung siehe die Länderanleitung: [Saudi-Arabien](saudi-arabia.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
-|---|---|
+| --- | --- |
 | **Land / Region** | Saudi-Arabien |
 | **Dokumenttypen** | Standard-Steuerrechnung |
 | **Format** | UBL 2.1 XML |
 | **Standard** | ZATCA Standard Tax Invoice |
 
-Die ZATCA Tax Invoice ist das standardmäßige B2B-Steuerrechnungsformat im saudi-arabischen E-Invoicing-System. Sie erfordert die vollständige Identifikation von Käufer und Verkäufer (einschließlich der USt-Registrierungsnummern), detaillierte Rechnungspositionen mit Umsatzsteuerberechnung und muss über die ZATCA-Plattform freigegeben (Clearance) werden, bevor sie an den Käufer weitergegeben wird.
+Die ZATCA Tax Invoice ist die standardmäßige B2B-Steuerrechnung (Business-to-Business) im saudi-arabischen E-Rechnungssystem. Sie erfordert die vollständige Identifikation von Käufer und Verkäufer (einschließlich der USt-Registrierungsnummern) sowie detaillierte Rechnungspositionen mit Umsatzsteuerberechnung. Der Aussteller muss sie über die ZATCA-Plattform freigeben (Clearance), bevor er sie an den Käufer weitergibt.
+
+Vereinfachte Rechnungen an Verbraucher (Business-to-Consumer) verwenden stattdessen [ZATCA SIMPLIFIED](zatca-simplified.md).
 
 ## Unterstützungsstatus
 
 | Komponente | Status |
-| ---------- | ------ |
+| --- | --- |
 | Vorschau | ✅ Unterstützt |
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
 
-## Standard-Vorschau
+## Verwandte Themen
 
-<figure><img src="../../../../../../.gitbook/assets/zatca-tax-invoice-preview.png" alt="ZATCA Tax Invoice Vorschau in DocBits"><figcaption><p>Standardvorschau in DocBits für eine ZATCA Tax Invoice aus Saudi-Arabien</p></figcaption></figure>
-
-## Verwandte Seiten
-
+* [ZATCA FATOORAH](zatca-fatoorah.md)
+* [ZATCA REPORTING](zatca-reporting.md)
+* [ZATCA SIMPLIFIED](zatca-simplified.md)
+* [Anleitung Saudi-Arabien](saudi-arabia.md)
 * [Unterstützte elektronische Dokumente](./)

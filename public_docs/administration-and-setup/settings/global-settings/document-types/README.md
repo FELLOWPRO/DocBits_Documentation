@@ -1,57 +1,98 @@
 # Dokumenttypen
 
-Das Referenzfeld eines eigenen Testtyps konfigurieren, Beschriftung und Prüfmerkmale speichern und nach dem Neuladen kontrollieren.
+Ein Dokumenttyp sagt DocBits, welche Art von Dokument verarbeitet wird (zum Beispiel eine Rechnung oder eine Auftragsbestätigung) und wie: welche Felder und Tabellenspalten extrahiert werden, wie Werte korrigiert und geprüft werden, welches Layout der Prüfer sieht und welche Skripte laufen. Jeder Dokumenttyp wird separat konfiguriert.
+
+**Wo:** Einstellungen → Dokumentenverarbeitung → Dokumenttypen (Seitenleistengruppe **Dokumentenverarbeitung**). Sie benötigen Administratorzugriff.
+
+{% embed url="https://youtu.be/pFz_6tvNlU4" %}
+Dokumenttypen in DocBits erklärt: Verarbeitungseinstellungen anlegen, konfigurieren und zuweisen
+{% endembed %}
+
+<figure><img src="../../../../.gitbook/assets/document-types-overview-page-en-20261014.png" alt="Die Seite Dokumenttypen in den DocBits-Einstellungen: Standard-Dokumenttypen (Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Bestellung, Vertrag) und benutzerdefinierte Dokumenttypen, jede Karte mit den Schaltern Aktivieren und Extraktion, einem Einstellungs-Zahnrad und Links zu Layouts, Feldern, Tabellen, Validierungsregeln, Transformationsregeln, Skripten, Modelltraining, E-Doc, Dokument-Untertypen und Protokollen (englische Oberfläche)"><figcaption><p>Die Seite Dokumenttypen. Jede Karte enthält die Schalter Aktivieren und Extraktion, das Einstellungs-Zahnrad und die unten beschriebenen Konfigurationslinks.</p></figcaption></figure>
+
+## Übersicht
+
+Die Seite Dokumenttypen listet alle Dokumenttypen auf, die DocBits erkennt und verarbeitet. Sie ist in zwei Abschnitte gegliedert:
+
+* **Standard-Dokumenttypen**: Vorkonfigurierte Typen von DocBits (zum Beispiel Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Bestellung und Vertrag; die genaue Liste hängt von Ihrer Organisation ab). Jede Karte trägt ein Badge **Standard**. Diese Typen können nicht gelöscht werden. Typen, die für Ihre Benutzergruppe nicht verfügbar sind, werden nicht angezeigt.
+* **Benutzerdefinierte Dokumenttypen**: Typen, die Sie für Ihre spezifischen geschäftlichen Anforderungen anlegen. Eine benutzerdefinierte Karte zeigt zusätzlich ein Papierkorb-Symbol zum Löschen des Typs. Ein benutzerdefinierter Typ kann nach dem Anlegen nicht umbenannt werden.
+
+## Steuerelemente je Dokumenttyp
+
+Jede Dokumenttyp-Karte zeigt:
+
+| Steuerelement | Beschreibung |
+|---------|-------------|
+| **Aktivieren** | Schalter, der diesen Dokumenttyp für die Verarbeitung ein- oder ausschaltet. Siehe [Dokumenttyp aktivieren oder deaktivieren](activation.md). |
+| **Extraktion** | Schalter, der den Extraktionsmodus wählt, **Flex** oder **Fix**. Er schaltet die Extraktion nicht ein oder aus. Der Modus kann nur bei benutzerdefinierten Dokumenttypen geändert werden; bei Standardtypen wird die Änderung mit einer Fehlermeldung abgelehnt. |
+| **Einstellungen** (Zahnrad-Symbol) | Öffnet [Weitere Einstellungen](more-settings/README.md) für diesen Dokumenttyp, zum Beispiel Benutzerdefinierte Validierungsregeln, Transformationsregeln und Duplikaterkennung. |
+| **Löschen** (Papierkorb-Symbol, nur benutzerdefinierte Typen) | Löscht den benutzerdefinierten Dokumenttyp nach einer Bestätigung. Siehe [Benutzerdefinierten Dokumenttyp löschen](#benutzerdefinierten-dokumenttyp-löschen). |
+
+## Konfigurationslinks
+
+Unter den Schaltern Aktivieren und Extraktion enthält jede Karte Links zu den Konfigurationsbereichen dieses Dokumenttyps. **Layouts**, **Felder**, **Tabellen**, **Modelltraining** und **Dokument-Untertypen** werden immer angezeigt. **Validierungsregeln**, **Transformationsregeln**, **Skripte**, **E-Doc** und **Protokolle** erscheinen nur, wenn die jeweilige Funktion für den Typ oder die Organisation eingeschaltet ist; eine Karte kann daher weniger Links zeigen als die folgende Liste.
+
+| Link | Was Sie konfigurieren | Anleitung |
+|------|--------------------|-------|
+| **Layouts** | Wo die Felder in der Validierungsansicht auf dem Dokumentbild liegen. | [Layout-Manager](layout-manager/README.md) |
+| **Felder** | Die Datenfelder, die DocBits aus diesem Dokumenttyp extrahiert. | [Felder](fields/README.md) |
+| **Tabellen** | Die Spalten der Positionstabelle. | [Tabellenspalten](table-columns/README.md) |
+| **Validierungsregeln** | Ihre eigenen Regeln für Werte, die korrekt sein müssen, bevor ein Dokument exportiert werden kann. | [Benutzerdefinierte Validierungsregeln](custom-validation-rules.md) |
+| **Transformationsregeln** | Schritte, die Werte nach der Extraktion und vor der Validierung korrigieren. | [Transformationsregeln](transformation-rules/README.md) |
+| **Skripte** | Skripte, die während der Verarbeitung eines Dokuments laufen. | [Skripte](script/README.md) |
+| **Modelltraining** | Die Trainingsdaten und das Modell für diesen Dokumenttyp. | [Modelltraining](model-training/README.md) |
+| **E-Doc** | Standards für elektronische Dokumente wie XRechnung, ZUGFeRD, EDI und FatturaPA. | [E-Docs](edi/README.md) |
+| **Dokument-Untertypen** | Unterkategorien dieses Dokumenttyps, zum Beispiel eine je Lieferantenvorlage. | [Dokument-Untertypen](document-sub-types.md) |
+| **Protokolle** | Ein Eintrag je Auswertung einer Validierungs-, Transformations- oder Layoutauswahlregel, einschließlich der Bedingungsverfolgung. | [Protokolle](custom-validation-rules.md#logs) |
+
+## Benutzerdefinierte Validierungsregeln
+
+Benutzerdefinierte Validierungsregeln sind Regeln, die **Sie** für einen einzelnen Dokumenttyp schreiben. Sie prüfen Werte, die die Standardfeldprüfungen nicht abdecken können, zum Beispiel eine Steuer-ID des Lieferanten, die nur für deutsche Rechnungen über 250 EUR erforderlich ist, oder ein Fälligkeitsdatum, das nicht vor dem Rechnungsdatum liegen darf. Jede Regel hat eine Bedingung, die entscheidet, ob sie überhaupt greift, eine Prüfung, die erfüllt sein muss, und einen Schweregrad, der entscheidet, ob ein Verstoß das Dokument blockiert (Fehler) oder nur eine Meldung zeigt (Warnung).
+
+Zwei Dinge sollten Sie vor der Nutzung wissen:
+
+* Die Regeln werden **je Dokumenttyp** eingeschaltet, nicht für die ganze Organisation. Öffnen Sie das Zahnrad der Karte, öffnen Sie das Panel **Benutzerdefinierte Validierungsregeln** und schalten Sie den Schalter ein. Die Karte zeigt dann den Link **Validierungsregeln**.
+* Solange der Schalter an ist, werden die eingebauten Betragsprüfungen (Gesamtbetrag = Netto + Steuer sowie die Positionsbetragsprüfungen) durch Ihre Regeln ersetzt. Legen Sie die Prüfungen, auf die Sie sich verlassen, als Regeln neu an, bevor Sie den Schalter einschalten.
+
+Der Link auf der Karte öffnet die Regelliste des Dokumenttyps, in der Sie Regeln anlegen, aktivieren, bearbeiten, testen und löschen.
+
+{% hint style="info" %}
+Um eine Regel zu kopieren, statt sie neu aufzubauen, folgen Sie [Benutzerdefinierte Validierungsregel duplizieren](duplicate-a-custom-validation-rule.md).
+{% endhint %}
+
+[Benutzerdefinierte Validierungsregeln](custom-validation-rules.md) erklärt den gesamten Ablauf: Aktivieren, die Regelliste, die drei Ebenen (Kopffeld, Tabellenzeile, gesamte Tabelle), die Prüfungen (Erforderlich, Formel, Muster, Bereich, Felder vergleichen, Erlaubte Werte, Werteliste), den Bedingungsschritt [Regelbedingungen (Gilt, wenn)](rule-conditions-applies-when.md), das Testen einer Regel an einem Dokument, die Ausführungs-[Protokolle](custom-validation-rules.md#logs), fertige Rezepte und die Fehlerbehebung.
+
+## Felder und Pflichtangaben
+
+Der Link **Felder** einer Karte öffnet die Feldkonfiguration des Dokumenttyps: Gruppe, technischer Feldname, Anzeigebeschriftung, erforderlich, schreibgeschützt, ausgeblendet sowie die Schwellenwerte für OCR und Match-Score. Eine lesbare Anzeigebeschriftung ist eine eigene Einstellung, getrennt vom technischen Feldnamen; ihre Änderung legt kein neues Feld an. Ein Feld als erforderlich zu markieren bedeutet, dass ein Wert angegeben werden muss. Es erfindet keinen fehlenden Wert und garantiert keine korrekte Extraktion. Siehe [Felder](fields/README.md) und [Felder hinzufügen und bearbeiten](fields/adding-and-editing-fields.md).
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/de.mp4" %}
-Dokumenttypen
+Felder eines Dokumenttyps konfigurieren
 {% endembed %}
 
 [Mit Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/de.html)
 
-Die Aufnahme zeigt die echte Oberfläche. Einzelne Produktbeschriftungen können noch unübersetzt sein.
+Testen Sie eine geänderte Konfiguration mit repräsentativen Dokumenten, bevor Sie sie produktiv einsetzen.
 
-## Übersicht
+## Benutzerdefinierten Dokumenttyp anlegen
 
-Dokumenttypen legen fest, welche Felder und Verarbeitungseinstellungen für eine Belegart gelten. DocBits stellt Standardtypen wie Rechnung und Gutschrift bereit. Für weitere Belegarten können Administratoren eigene Typen konfigurieren. Standardtypen lassen sich nicht löschen; eigene Typen verwalten Sie mit den entsprechenden Organisationsberechtigungen.
+1. Scrollen Sie zum Abschnitt **Benutzerdefinierte Dokumenttypen**.
+2. Klicken Sie auf **+ Neu**.
+3. Geben Sie einen eindeutigen Namen für den neuen Dokumenttyp ein. Der Name darf Buchstaben, Ziffern, Leerzeichen, Bindestriche und Unterstriche enthalten. DocBits wandelt Leerzeichen in Unterstriche und den Namen in Großbuchstaben um; er darf keinem vorhandenen Standard- oder benutzerdefinierten Typ entsprechen. Der Name kann später nicht geändert werden.
+4. Durchlaufen Sie die angebotenen Einrichtungsschritte für den vorgesehenen Extraktionsmodus, Felder, Gruppen und gegebenenfalls Tabellen.
+5. Schalten Sie danach auf der neuen Karte **Aktivieren** ein. **Ein neuer Dokumenttyp ist standardmäßig inaktiv** und verarbeitet keine Dokumente, bis Sie ihn aktivieren.
 
-## Steuerelemente einer Dokumenttyp-Karte
+Modelltraining und Extraktionskonfiguration sind unabhängig vom bloßen Speichern eines Pflichtfeldmerkmals.
 
-| Steuerelement | Bedeutung |
-| --- | --- |
-| Aktivieren | Schaltet den Dokumenttyp für die Verarbeitung ein oder aus. |
-| Extraktion (in älteren Ansichten „Extraction“) | Wählt den angezeigten Extraktionsmodus Flex oder Fix. Dieser Schalter ist von der Aktivierung des Dokumenttyps getrennt. |
-| Zahnrad | Öffnet weitere Einstellungen des Dokumenttyps. |
+## Benutzerdefinierten Dokumenttyp löschen
 
-Welche Verknüpfungen erscheinen, hängt vom Dokumenttyp, den Berechtigungen und den aktivierten Modulen ab. Dazu gehören Layouts, Felder, Tabellen, Skripte, Modelltraining und Dokument-Untertypen. Transformationsregeln, Validierungsregeln und E-Doc-Einstellungen werden bei den entsprechenden Funktionen angeboten. Weitere Optionen können innerhalb der Dokumenttyp-Einstellungen liegen.
+Nur benutzerdefinierte Dokumenttypen können gelöscht werden. Standardtypen haben kein Papierkorb-Symbol.
 
-## Felder und Pflichtangaben konfigurieren
+1. Klicken Sie auf der Karte des benutzerdefinierten Typs auf das Papierkorb-Symbol.
+2. Bestätigen Sie den Dialog **Sind Sie sicher?** mit **Löschen**. In der Oberfläche gibt es kein Rückgängigmachen.
 
-Das Video verwendet einen bereits angelegten eigenen Testtyp. Die gezeigten Änderungen betreffen dessen Referenzfeld.
-
-1. Öffnen Sie den Dokumenttyp und wählen Sie **Felder**.
-2. Prüfen Sie Feldgruppe und technischen Feldnamen. Die sichtbare Beschriftung lässt sich ändern; die technische Feld-ID bleibt dabei erhalten.
-3. Aktivieren Sie **Erforderlich** für das Referenzfeld. Das Feld bleibt sichtbar und bearbeitbar. Die Pflichtangabe muss ausgefüllt werden; die Einstellung ergänzt keinen fehlenden Wert und garantiert keine korrekte Erkennung.
-4. Legen Sie mit **Überprüfung erforderlich** die ausdrückliche Feldprüfung gesondert fest. Schreibschutz, Sichtbarkeit sowie OCR- und Match-Score-Schwellenwerte haben jeweils eine eigene Bedeutung.
-5. Wählen Sie **Einstellungen speichern**, öffnen Sie die Seite erneut und kontrollieren Sie die gespeicherte Beschriftung und die gesetzten Merkmale.
-
-<figure><img src="../../../../.gitbook/assets/admin-reload-de-47188f97ee80.png" alt="Gespeicherte Feldmerkmale eines eigenen Testtyps."><figcaption><p>Gespeicherte Feldmerkmale eines eigenen Testtyps.</p></figcaption></figure>
-
-Das Video zeigt das Speichern und erneute Laden der Konfiguration. Prüfen Sie vor dem produktiven Einsatz zusätzlich repräsentative Dokumente und den vorgesehenen Ablauf mit einem normalen Benutzerkonto. Modelltraining, Rechnungsfreigabe und Export haben eigene Abläufe.
-
-## Benutzerdefinierte Validierungsregeln
-
-Falls die Funktion verfügbar ist, öffnen Sie die Validierungsregeln des Dokumenttyps. Eine vorhandene Regel können Sie nach der Anleitung [Benutzerdefinierte Validierungsregel duplizieren](duplicate-a-custom-validation-rule.md) wiederverwenden. Diese Regeln werden getrennt von den einzelnen Feldmerkmalen im Video verwaltet.
-
-## Eigenen Dokumenttyp anlegen
-
-Öffnen Sie den Bereich für benutzerdefinierte Dokumenttypen, wählen Sie **Neu** und vergeben Sie einen verständlichen Namen. Durchlaufen Sie die angebotenen Schritte für Extraktionsmodus, Felder, Gruppen und gegebenenfalls Tabellen. Die Einrichtung und ein erforderliches Modelltraining gehen über das Speichern eines Pflichtfeldmerkmals hinaus.
+Das Löschen entfernt den Typ zusammen mit seinen Feldgruppen, Feldern, Feldvalidierungsregeln, Tabellen und Tabellenspalten. Es wird nicht geprüft, ob Dokumente dieses Typs existieren, und vorhandene Dokumente werden weder geändert noch entfernt. Deaktivieren Sie den Typ, statt ihn zu löschen, wenn Sie nur die Verarbeitung beenden möchten, denn beim Deaktivieren bleibt die gesamte Konfiguration erhalten (siehe [Dokumenttyp aktivieren oder deaktivieren](activation.md)).
 
 {% hint style="info" %}
-Die Einrichtung beschreibt [Dokumenttyp einrichten](../../../setup/document-types/).
+Detaillierte Einrichtungsanweisungen finden Sie unter [Dokumenttyp einrichten](../../../setup/document-types/).
 {% endhint %}
-
-## Weiteres Video
-
-{% embed url="https://youtu.be/pFz_6tvNlU4" %}
-Dokumenttypen
-{% endembed %}

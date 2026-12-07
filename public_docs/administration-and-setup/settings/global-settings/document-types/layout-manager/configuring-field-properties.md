@@ -1,52 +1,67 @@
-# Konfigurieren von Feldeigenschaften
+# Feldeigenschaften konfigurieren
 
-## Die Konfiguration von Feldeigenschaften ist entscheidend, um sicherzustellen, dass die in einem Beleg erfassten Daten spezifische Anforderungen und Verarbeitungsprozesse erfüllen.
+Der **Layout Builder** steuert, wie ein Feld in einem Dokumentlayout erscheint: seine Bezeichnung, seine Breite und sein Verhalten, während jemand ein Dokument bearbeitet. Er ist getrennt von den [Feldeinstellungen](../fields/configuring-field-properties-1.md) des Dokumenttyps, in denen Sie Pflichtwerte, Validierung, OCR und Abgleich konfigurieren.
 
-### Hier sind die Schritte zum Konfigurieren von Feldeigenschaften, um spezifische Anforderungen an die Datenverarbeitung zu erfüllen:
+Der Bereich **Eigenschaften** auf der rechten Seite des Builders ist immer geöffnet und folgt dem, was Sie auswählen. So können Sie das Layout durcharbeiten und ein Feld nach dem anderen anpassen, ohne die Seite zu verlassen.
 
-#### Wählen Sie einen Feldtyp aus:
+## Das Feld auswählen, das Sie ändern möchten
 
-* Beginnen Sie mit der Auswahl des richtigen Feldtyps für Ihre Daten.
+1. Gehen Sie zu **Einstellungen → Dokumenttypen** und wählen Sie auf der Karte eines Dokumenttyps **Layouts**.
+2. Wählen Sie **Edit** beim Layout, das Sie ändern möchten. Der Layout Builder öffnet sich auf dem Tab **Felder**.
+3. Wählen Sie das Feld auf der Arbeitsfläche oder eine Zeile im Tab **Struktur** oder **Felder**. Das Feld wird auf der Arbeitsfläche hervorgehoben, und der Bereich **Eigenschaften** zeigt es: die Bezeichnung und direkt unter der Überschrift den technischen Feldnamen mit einem Kopiersymbol.
 
-* Dies hängt davon ab, welche Art von Informationen das Feld enthalten wird.
+<figure><img src="../../../../../.gitbook/assets/s150-image-146-de.png" alt="Feldeigenschaften im deutschen Layout-Builder."><figcaption><p>Der Bereich Eigenschaften zeigt das ausgewählte Feld mit seinem technischen Namen.</p></figcaption></figure>
 
-* Mögliche Feldtypen sind Text, Zahl, Datum, Dropdown-Menü, Kontrollkästchen usw.
+Lesen Sie den technischen Feldnamen, bevor Sie eine Option ändern. Zwei Felder können dieselbe Bezeichnung tragen, zum Beispiel zwei Felder namens **Lieferdatum**, und nur der technische Name unterscheidet sie.
 
-<figure><img src="../../../../../.gitbook/assets/s150-image-146-de.png" alt="Feldeigenschaften im deutschen Layout-Builder."><figcaption><p>Feldeigenschaften im deutschen Layout-Builder.</p></figcaption></figure>
+## Die Abschnitte des Bereichs Eigenschaften
 
-#### Validierung und Formatierung festlegen:
+Der Bereich gliedert seine Optionen in einklappbare Abschnitte. Es werden nur die Abschnitte angezeigt, die für das ausgewählte Element gelten – ein Textelement hat zum Beispiel keinen Abschnitt **Verhalten**. Wählen Sie eine Abschnittsüberschrift, um ihn zu öffnen oder zu schließen.
 
-* Legen Sie Validierungsregeln fest, um sicherzustellen, dass die eingegebenen Daten den erwarteten Kriterien entsprechen.
-* Dies kann die Prüfung auf bestimmte Zeichenfolgenmuster, numerische Grenzwerte, Datumsformate oder andere Bedingungen beinhalten.
+| Abschnitt | Optionen | Was er ändert |
+| --- | --- | --- |
+| **Darstellung** | **Label**, **Field Name**, **Display Label On Left**, **Element Width in Percentage**, **Is Textarea** | Den für das Feld angezeigten Text, den Namen, unter dem die App es speichert, die Position der Bezeichnung, die Breite innerhalb der Zeile und ob die Eingabe mehrere Zeilen umfasst. |
+| **Verhalten** | **Readonly**, **Hidden**, **Tab index** | Ob das Feld bearbeitet werden kann, ob es in diesem Layout ausgeblendet ist und seine Position, wenn jemand mit der Tab-Taste durch das Formular wechselt. |
+| **Werte & Listen** | **Select AI modeltype**, **Select list of values**, **Field length**, **Banned keywords** | Welches KI-Modell und welche Werteliste das Feld verwenden darf, die maximale Zeichenzahl und die Wörter, die das Feld nicht akzeptieren darf. |
+| **Automatisierung** | **Run workflow on change**, **Run script on Change** | Startet einen Workflow oder ein Skript, sobald sich der Wert des Feldes ändert. Konfigurieren Sie den Workflow oder das Skript zuerst. |
 
-#### Standardwerte definieren:
+**Element Width in Percentage** nimmt eine Zahl; die Voreinstellungen **25**, **33**, **50**, **66**, **75** und **100** daneben setzen sie mit einem Klick. Ein Feld mit **50** füllt die Hälfte seiner Zeile; zwei Felder mit **50** passen nebeneinander.
 
-* Wenn bestimmte Felder normalerweise einen Standardwert haben, können Sie diesen als Standardwert festlegen.
-* Dies erleichtert die Dateneingabe, da Benutzer nicht jedes Mal denselben Wert eingeben müssen.
+**Banned keywords** akzeptiert eine kommagetrennte Liste, zum Beispiel `_, *`. **Field length** begrenzt, wie viele Zeichen das Feld annimmt.
 
-#### Benutzerberechtigungen festlegen:
+### Optionen, die vom Element abhängen
 
-* Legen Sie fest, welche Benutzergruppen Zugriff auf das Feld haben sollen und welche Art von Zugriffsrechten sie haben.
+Einige Optionen erscheinen nur für bestimmte Elemente:
 
-* Dies kann Lese-, Schreib- oder Bearbeitungsrechte beinhalten.
+| Element | Option | Was sie bewirkt |
+| --- | --- | --- |
+| Feld mit eingeschaltetem **Display Label On Left** | **Label Width in Percentage** | Anteil der Zeile, den die Bezeichnung einnimmt, von 3 bis 100. |
+| Textfeld | **Enforce list of values** (nachdem Sie eine Werteliste gewählt haben) | Es werden nur Werte aus der gewählten Liste akzeptiert. |
+| Check Box | **Field group**, **Field threshold** | Gruppe und Schwellenwert, zu denen die Check Box gehört. |
+| Button | **Select Button Type** | Was der Button tut. Buttons in Genehmigungslayouts haben zusätzlich **Select Button Appearance**. |
+| Button Save and go back to Dashboard | **Enforce validation** | Validiert das Dokument, bevor der Button es speichert. |
+| Horizontal Separator | **Color**, **Size** | Farbe und Stärke (1 bis 10) der Linie. |
+| Extracted Tables | **Column Header Prefix** | Text, der den Spaltenüberschriften vorangestellt wird. |
+| Gruppe | **Is Sticky Group**, **Is Hidden Group**, Gruppen-Tastenkürzel | Eine Sticky-Gruppe wird als fixierter Bereich der Validierungsmaske markiert. Eine ausgeblendete Gruppe wird weggelassen, siehe unten. Mit dem Tastenkürzel legen Sie eine Tastenkombination für die Gruppe fest; ist sie bereits vergeben, meldet der Builder das, und **Shift+K** zeigt die vorhandenen Tastenkürzel. |
+| Gruppe | **Borders & spacing**: **Active Right Border**, **Active Bottom Border** | Welche Rahmen der Gruppe gezeichnet werden. |
+| Horizontal Separator | **Borders & spacing**: **Space From Top**, **Space From Bottom** | Der Abstand über und unter der Linie. |
+| Table Of Checkboxes, Extracted Table | Abschnitt **Table** | Einstellungen der ausgewählten Tabelle, Zeile oder Spalte. |
+| Button | **Translation Key** | Übersetzung der Bezeichnung, siehe [Layout Builder](../../../../setup/document-types/layout-builder.md). |
 
-#### Link zu anderen Daten:
+Ist ein Feld in den [Feldeinstellungen](../fields/configuring-field-properties-1.md) als ausgeblendet markiert, sehen Benutzer es nicht, auch wenn es Teil des Layouts ist; der Bereich **Eigenschaften** weist darauf hin und bietet einen Button **Make visible** an.
 
-* In einigen Fällen müssen Daten aus einem Feld mit Daten aus einem anderen Feld oder einer anderen Datenquelle verknüpft werden.
-* Konfigurieren Sie entsprechende Links oder Beziehungen, um eine konsistente Datenintegration sicherzustellen.
+## Eine Gruppe ausblenden
 
-#### Sichtbarkeitsregeln anwenden:
+Eine ganze Gruppe, zum Beispiel **Details der Rechnung**, lässt sich in der Validierungsmaske ausblenden. Wählen Sie die Gruppe auf der Arbeitsfläche oder im Tab **Struktur** und schalten Sie im Bereich **Eigenschaften** **Is Hidden Group** ein. Neue Gruppen sind zunächst sichtbar.
 
-* Legen Sie fest, unter welchen Bedingungen ein Feld sichtbar oder ausgeblendet sein soll.
-* Dies kann nützlich sein, um die Benutzeroberfläche basierend auf bestimmten Daten oder Benutzeraktionen dynamisch anzupassen.
+Eine ausgeblendete Gruppe wird nur in der Validierungsmaske weggelassen. Ihre Felder behalten ihre Werte und werden weiterhin validiert und exportiert.
 
-#### Historisierung aktivieren:
+Um eine Gruppe je Dokument aus- oder einzublenden, verwenden Sie die Skriptfunktion [`set_group_is_hidden()`](../script/scripting-in-docbits/field-functions.md#set_group_is_hidden). Eine Skripteinstellung überschreibt den Schalter für dieses Dokument: Ein Skript kann eine Gruppe anzeigen, die das Layout ausblendet, oder eine Gruppe ausblenden, die das Layout anzeigt.
 
-* Aktivieren Sie bei Bedarf die Historisierung von Feldern, um Änderungen historisch zu verfolgen.
-* Dies ermöglicht es Ihnen, Änderungen an den Daten zu verfolgen und den Verlauf von Datenänderungen zu überwachen.
+## Die Änderung speichern
 
-#### Dokumentationsnotizen hinzufügen:
+Jede Änderung wird sofort auf der Arbeitsfläche angezeigt und bleibt ungespeichert, bis Sie in der Kopfzeile des Builders **Speichern** wählen. Die weiteren Aktionen der Kopfzeile, einschließlich Vorlagenerzeugung und Standardvorlagen, beschreibt [Änderungen speichern und anwenden](save-and-apply-changes.md).
 
-* Fügen Sie Notizen oder Beschreibungen hinzu, um den Benutzern zu erklären, wie das Feld zu verwenden ist oder welche Art von Daten erwartet wird.
+Validierung, OCR, Abgleich und Pflichtwerte gehören nicht zu diesem Bereich. Konfigurieren Sie sie in den Feldeinstellungen des Dokumenttyps, beschrieben unter [Feldeigenschaften konfigurieren](../fields/configuring-field-properties-1.md). Einen Rundgang durch den ganzen Bildschirm bietet [Im Layout Builder navigieren](navigating-the-layout-manager.md).
 
-Durch Befolgen dieser Schritte und Konfigurieren der entsprechenden Feldeigenschaften können Sie sicherstellen, dass Ihre Belege spezifische Anforderungen an die Datenhandhabung, den Benutzerzugriff und die Datengenauigkeit erfüllen.
+Technische Feldnamen und konfigurierte Origin-Namen werden nicht automatisch übersetzt. Speichern Sie nur beabsichtigte Änderungen und testen Sie die resultierende Validierungsmaske mit repräsentativen Dokumenten. Zu den Schwellenwerten für Validierung und Erkennung des Dokumenttyps siehe [Validierung und Match Score festlegen](../fields/setting-validation-and-match-score.md).

@@ -4,10 +4,8 @@ description: India GST E-Rechnung – Unterstützung elektronischer Dokumente in
 
 # 🇮🇳 Indien GST E-Rechnung
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Indien](india.md). Der dokumentierte Adapter verarbeitet SignedInvoice-XML. Setzen Sie nicht voraus, dass unbearbeitetes IRP-JSON, ein QR-Bild oder ein PDF-Scan denselben Extraktionspfad verwendet.
+**Bevor Sie sich auf dieses Format verlassen.** Der dokumentierte Adapter verarbeitet SignedInvoice-XML. Gehen Sie nicht davon aus, dass rohes IRP-JSON, ein QR-Bild oder ein PDF-Scan demselben Extraktionspfad folgt. Länderübersicht: [Indien](india.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -30,7 +28,11 @@ DocBits erkennt GST-E-Rechnungsdokumente anhand des Vorhandenseins von `<SignedI
 
 Die Steuerpflichtige-Kennung ist die **GSTIN** (Goods and Services Tax Identification Number), ein 15-stelliger alphanumerischer Code im Format `29AABCU9603R1ZM` (2-stelliger Staatscode + 10-stellige PAN + Entitätsnummer + Prüfziffer). Datumsangaben verwenden das Format `TT/MM/JJJJ`.
 
-## Unterstützungsstatus
+## Wo Sie es finden
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie den Dokumenttyp aus und öffnen Sie **E-Doc**. Dort sehen Sie die drei Schritte, die DocBits für dieses Format ausführt (Transformation, Extraction Paths, Preview). Siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md).
+
+## Was DocBits bietet
 
 | Komponente | Status |
 |------------|--------|
@@ -38,11 +40,15 @@ Die Steuerpflichtige-Kennung ist die **GSTIN** (Goods and Services Tax Identific
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
 
+Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestätigen weder eine digitale Signatur noch die Annahme durch eine Steuerbehörde oder ein Netzwerk. Testen Sie vor dem Produktivstart repräsentative Dateien Ihrer eigenen Handelspartner.
+
 ## Standardvorschau
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="Indien GST E-Rechnung Vorschau in DocBits"><figcaption><p>Standardvorschau von DocBits für eine Indien GST E-Rechnung</p></figcaption></figure>
 
 ## Feldzuordnung
+
+Die Tabellen zeigen, wo DocBits jeden Wert in der XML-Datei liest (Spalte XPath). Die meisten Leser benötigen nur die erste und die letzte Spalte: das DocBits-Feld und den zugehörigen Hinweis.
 
 ### Kopfzeilenfelder
 
@@ -102,5 +108,5 @@ DocBits erkennt Indien GST E-Rechnungsdokumente anhand des Wurzelelements:
 
 ## Verwandte Themen
 
-- [Derzeit unterstützte E-Invoice-Standards](README.md)
-- [Unterstützte elektronische Dokumente](./)
+* [eDocs-Formate, Versionen und Länderanleitungen](README.md)
+* [Unterstützte elektronische Dokumente](./)

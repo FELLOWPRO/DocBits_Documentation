@@ -4,20 +4,23 @@ hidden: true
 
 # EDI-Attribute konfigurieren
 
-Wählen Sie das tatsächliche Nachrichtenformat und den Dokumenttyp. Prüfen Sie die vorhandenen Attribute und aktiven Versionen, bevor Sie die Konfiguration ändern.
+Eine EDI-Vorlage in DocBits besteht aus bis zu vier Dateien für ein E-Doc-Format eines Dokumenttyps. Sie verwalten sie alle unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → E-Doc**: Öffnen Sie die Formatgruppe (zum Beispiel **EDI**); jede Datei wird als Karte mit den Chips **Standard** oder **Benutzerdefiniert**, ihrem Typ (JSON oder XSLT), ihrer Version und ihrem Datum angezeigt.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-de.png" alt="Vorhandenes EDI-Format mit seinen vier konfigurierten Attributen."><figcaption><p>Vorhandenes EDI-Format mit seinen vier konfigurierten Attributen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Ältere Ansicht der E-Doc-Einstellungsseite mit den vier EDI-Vorlagendateien des Dokumenttyps PURCHASE_ORDER: Structure Descriptor, Transformation, Preview und Extraction Paths (englische Oberfläche)"><figcaption><p>Die EDI-Vorlagendateien eines Dokumenttyps auf der E-Doc-Einstellungsseite.</p></figcaption></figure>
 
-Definieren Sie Segmente, Elemente und Schleifen in einer JSON-Strukturbeschreibung. Testen Sie repräsentative Nachrichten und prüfen Sie das erzeugte XML-Zwischenformat.
+Klicken Sie auf eine Karte, um ihren Editor zu öffnen. Die Detailseite zeigt in der Kopfzeile ein Dropdown **Version** (die verwendete Version ist als **Aktiv** gekennzeichnet), die Auswahl **Beispieldokument**, **Alle Schritte ausführen**, den Editor und **Speichern**. In der Code-Ansicht können Sie den Code mit **Formatieren** neu einrücken. Das Bearbeiten einer Standarddatei erstellt zuerst die eigene Kopie Ihrer Organisation als Entwurf; aktivieren Sie eine Version über das Versions-Dropdown, um sie in Betrieb zu nehmen.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-detail-de.png" alt="Aktives Attribut STRUCTUREDESCRIPTOR: JSON-Strukturbeschreibung im schreibgeschützten Editor."><figcaption><p>Aktives Attribut STRUCTUREDESCRIPTOR: JSON-Strukturbeschreibung im schreibgeschützten Editor.</p></figcaption></figure>
+| Datei | Typ | Zweck | Details |
+| :--- | :--- | :--- | :--- |
+| Structure Descriptor | JSON | Gruppiert wiederkehrende EDI-Segmente; DocBits erzeugt daraus ein XML-Zwischenformat. | [Anleitung](edi-structure-descriptor-file-guide/README.md) |
+| Transformation | XSLT | Ordnet das XML-Zwischenformat dem strukturierten XML zu, das DocBits verwendet. Es ist keine direkte Umwandlung von JSON in XML. | [Anleitung](edi-transformation-file-guide.md) |
+| Extraction Paths | JSON | XPath-Ausdrücke, die das resultierende XML DocBits-Feldern und Tabellenspalten zuordnen. | [Anleitung](edi-extraction-paths-file-guide.md) |
+| Preview | XSLT | Lesbare Darstellung des Dokuments; wird getrennt konfiguriert. | [Anleitung](edi-preview-file-guide.md) |
 
-Ordnen Sie mit TRANSFORMATION-XSLT das XML-Zwischenformat dem benötigten Standard-XML zu. Konfigurieren Sie PREVIEW getrennt für die Darstellung; XSLT verarbeitet dabei nicht unmittelbar JSON.
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="Der Vorlageneditor der Transformation für das EDI-Format des Dokumenttyps PURCHASE_ORDER mit der Versionsliste mit Badge Aktiv, dem XSLT-Code-Editor sowie den Schaltflächen Formatieren und Speichern (englische Oberfläche)"><figcaption><p>Der Editor der Transformation (XSLT) mit der Versionsliste links.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-de.png" alt="Aktives Attribut TRANSFORMATION: XSLT-Quelltext zur Transformation des XML-Zwischenformats."><figcaption><p>Aktives Attribut TRANSFORMATION: XSLT-Quelltext zur Transformation des XML-Zwischenformats.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="Der Vorlageneditor der Extraction Paths für das EDI-Format des Dokumenttyps PURCHASE_ORDER mit der JSON-Datei mit Feld- und Tabellenextraktionspfaden (englische Oberfläche)"><figcaption><p>Der Editor der Extraction Paths (JSON) mit Feld- und Tabellenpfaden.</p></figcaption></figure>
 
-Konfigurieren Sie EXTRACTIONPATHS als JSON mit XPath-Ausdrücken für das resultierende XML. Prüfen Sie Felder, Zeilen und Beträge anhand echter Beispiele. Validieren Sie einen Entwurf vor der Aktivierung; die Bilder zeigen eine vorhandene aktive Konfiguration.
+## Vor der Aktivierung testen
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-de.png" alt="Aktives Attribut EXTRACTIONPATHS: JSON-Konfiguration mit XPath-Ausdrücken für die Extraktion."><figcaption><p>Aktives Attribut EXTRACTIONPATHS: JSON-Konfiguration mit XPath-Ausdrücken für die Extraktion.</p></figcaption></figure>
-
-Einzelne Bezeichnungen wie Custom, Default und Electronice im Feldnamen entsprechen der derzeitigen Produktoberfläche. Die technischen Attributnamen und der Konfigurationscode bleiben unverändert.
+Öffnen Sie die Vorlage, die Sie prüfen möchten, wählen Sie ein **Beispieldokument** und klicken Sie auf **Alle Schritte ausführen**. Das Ergebnis zeigt die Ausgabe der ausgewählten Version, sodass Sie sie mit einer repräsentativen Nachricht prüfen können. Testen Sie Felder, Zeilen und Beträge anhand echter Beispiele und prüfen Sie einen Entwurf vor der Aktivierung. Das Gesamtbild finden Sie in der [Übersicht der EDI-Einstellungen](README.md).

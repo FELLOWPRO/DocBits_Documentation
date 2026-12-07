@@ -16,6 +16,8 @@ Schlägt die Prüfung fehl, markiert DocBits das Feld oder die Zelle auf dem **V
 
 Regeln werden pro **Document Type** definiert und laufen für jedes Dokument dieses Typs: bei der Verarbeitung und bei jedem Speichern des Dokuments.
 
+Jeder, der die Einstellungen öffnen kann, kann die Regeln lesen und testen. Zum Erstellen, Bearbeiten, Aktivieren, Importieren und Löschen von Regeln ist ein **Organisationsadministrator** erforderlich; andere Benutzer erhalten die Fehlermeldung „Organisationsadministrator erforderlich“.
+
 ### Probleme, die sie lösen
 
 | Geschäftliche Anforderung | Ohne benutzerdefinierte Regeln | Mit einer benutzerdefinierten Regel |
@@ -44,7 +46,7 @@ Ab sofort zeigt die Karte des Dokumenttyps zusätzlich einen Link **Validation R
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="Die Dokumenttyp-Karte mit dem Link Validation Rules"><figcaption><p>Die Links auf der Dokumenttyp-Karte</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Der Schalter ersetzt die integrierten Betragsprüfungen.** Solange benutzerdefinierte Validierungsregeln für einen Dokumenttyp aktiviert sind, werden die fest codierten Prüfungen „Gesamtbetrag = Nettobetrag + Steuerbetrag“ sowie die Prüfungen von Zeilenbetrag und Rabatt für ihn **nicht** ausgeführt; die konfigurierbaren Regeln treten an ihre Stelle. Bilden Sie die Prüfungen, auf die Sie sich verlassen, als Regeln nach (siehe die [Rezepte](#rezepte)), bevor Sie den Schalter einschalten. Wenn Sie den Schalter ausschalten, werden die integrierten Prüfungen wiederhergestellt. Alle übrigen Feldvalidierungen (Pflichtfelder, Formate, Stammdaten) laufen weiterhin.
+**Der Schalter ändert, wie die Betragsprüfungen laufen.** Solange benutzerdefinierte Validierungsregeln für einen Dokumenttyp aktiviert sind, werden die Betragsprüfungen von Regeln übernommen: Die Summenprüfung („Gesamtbetrag = Nettobetrag + Steuerbetrag“) kehrt als **aktive System-Standardregel** (`totals_sum_check_us` / `totals_sum_check_eu`) zurück, Sie müssen sie also nicht nachbilden. Die Prüfungen von Zeilenbetrag und Rabatt (`line_total_math*`) sind System-Standardregeln, die standardmäßig **inaktiv** sind; aktivieren Sie die passende, wenn Sie sich auf sie verlassen. Siehe [Katalog der System-Standardregeln](#katalog-der-system-standardregeln). Alle übrigen Feldvalidierungen (Pflichtfelder, Formate, Stammdaten) laufen weiterhin.
 {% endhint %}
 
 ## Die Regelliste
@@ -53,7 +55,9 @@ Ab sofort zeigt die Karte des Dokumenttyps zusätzlich einen Link **Validation R
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-de.png" alt="Verwaltung benutzerdefinierter Validierungsregeln mit ausgeblendeten Konfigurationsnamen."><figcaption><p>Verwaltung benutzerdefinierter Validierungsregeln mit ausgeblendeten Konfigurationsnamen.</p></figcaption></figure>
 
-Jede Karte zeigt Namen und Beschreibung der Regel sowie die Badges für ihre **Ebene** (Header / Line / Table), **Schwere** (Error / Warning), das **Feld**, an dem der Fehler angezeigt wird, und ihre **Quelle**. Mit dem Schalter rechts aktivieren oder deaktivieren Sie eine Regel, über das Menü **⋮** bearbeiten, duplizieren oder löschen Sie sie. Filtern Sie die Liste nach Ebene (**All / Header / Line / Table**) und Status (**All / Active / Inactive**) oder durchsuchen Sie sie.
+Jede Karte zeigt Namen und Beschreibung der Regel sowie die Badges für ihre **Ebene** (Header / Line / Table / Field group), **Schwere** (Error / Warning), das **Feld**, an dem der Fehler angezeigt wird, und ihre **Quelle**. Mit dem Schalter rechts aktivieren oder deaktivieren Sie eine Regel, über das Menü **⋮** bearbeiten, duplizieren, exportieren oder löschen Sie sie. Filtern Sie die Liste nach Ebene (**All / Header / Line / Table / Field group**) und Status (**All / Active / Inactive**) oder durchsuchen Sie sie. Jede Karte zeigt außerdem, wer die Regel zuletzt und wann geändert hat. Der Schalter wird sofort gespeichert.
+
+Die Werkzeugleiste hat die Schaltflächen **Import** und **Export**. Export schreibt die Regeln des Dokumenttyps in eine Datei; Import liest eine solche Datei in denselben oder einen anderen Dokumenttyp bzw. eine andere Organisation ein. Das Menü **⋮** einer Regel bietet zudem **Export** für diese einzelne Regel. Prüfen Sie importierte Regeln mit **Test rule**, bevor Sie sich auf sie verlassen.
 
 ### System-Standardregeln, angepasste und benutzerdefinierte Regeln
 
@@ -65,9 +69,22 @@ Jede Karte zeigt Namen und Beschreibung der Regel sowie die Badges für ihre **E
 
 Änderungen an System-Standardregeln wirken sich nie auf andere Organisationen aus.
 
+### Katalog der System-Standardregeln
+
+DocBits liefert diese System-Standardregeln für den Dokumenttyp Rechnung mit (mehrere gibt es auch für andere Dokumenttypen wie Gutschriften). Schalten Sie die ein, die Sie brauchen; Aktiv bedeutet, dass die Regel ohne Ihr Zutun läuft.
+
+| Regelschlüssel | Prüft | Standardzustand |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Gesamtbetrag = Nettobetrag + Steuerbetrag (Toleranz 0,05 / 0,10; bei elektronischen Dokumenten übersprungen) | **Aktiv** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Zeilensumme = Menge × Stückpreis, mit den Rabattvarianten | Inaktiv |
+| `lines_sum_matches_net` | Die Zeilen ergeben zusammen den Nettobetrag (Warnung) | Inaktiv |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Format der deutschen USt-IdNr., SEPA-IBAN-Format, zulässige deutsche Steuersätze | Inaktiv |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Plausibilität von Datumsangaben | Inaktiv |
+| `line_quantity_positive` | Menge in Zeilen größer als null | Inaktiv |
+
 ## Eine Regel erstellen
 
-Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rule** und **Save** befinden sich oben rechts.
+Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rule** und **Save** befinden sich oben rechts. **Save** speichert die Regel und aktiviert sie sofort; schalten Sie sie in der Liste aus, wenn sie noch nicht laufen soll.
 
 ### Schritt 1: Name & Geltungsbereich
 
@@ -82,6 +99,7 @@ Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rul
 | **Beschreibung** | Optionale Erläuterung für andere Administratoren. |
 | **Name der Tabelle** | *Nur Tabellenzeile.* Die Tabelle, deren Zeilen geprüft werden, zum Beispiel `INVOICE_TABLE`. |
 | **Attach error to field / column** | Das Feld (bei Tabellenzeilen die Spalte), das den Fehler auf dem Validierungsbildschirm anzeigt. |
+| **Log execution** | Schreibt pro Auswertung einen Protokolleintrag, einschließlich der Begründung, warum die Regel galt oder nicht. Siehe [Regelausführungsprotokolle](rule-execution-logs.md). |
 
 #### Regelebenen
 
@@ -90,6 +108,9 @@ Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rul
 | **Kopffeld** | einmal pro Dokument | einem Kopffeld | `header.*`, `doc.*` | „Die Steuernummer des Lieferanten ist für deutsche Rechnungen erforderlich“ |
 | **Tabellenzeile** | einmal für jede Zeile der gewählten Tabelle | der Zelle der fehlerhaften Zeile | `row.*` (die aktuelle Zeile), `header.*`, `doc.*` | „Die Menge muss größer als null sein“ |
 | **Gesamte Tabelle** | einmal pro Dokument, über alle Zeilen zusammen | einem Kopffeld | Summen über die Zeilen (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | „Die Zeilennettobeträge müssen sich zum Nettobetrag aufsummieren“ |
+| **Feldgruppe** | einmal für jede Instanz einer Feldgruppe | die Feldgruppen-Instanz | die Felder der Gruppe (`group.*`), `header.*`, `doc.*` | eine Prüfung, die für jede Instanz einer wiederholten Feldgruppe gilt |
+
+**Gesamte Tabelle**-Regeln bieten nur die Prüfung **Formula**; die anderen Prüfungen sind auf dieser Ebene nicht verfügbar. Bei einer **Feldgruppen**-Regel zeigt Schritt 1 eine Auswahl **Field group** (die Regel wird mit dem Badge *Field group · Name* aufgelistet).
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Schritt 1 für eine Tabellenzeilen-Regel"><figcaption><p>Eine Tabellenzeilen-Regel: die Tabelle und die Spalte, die den Fehler anzeigt</p></figcaption></figure>
 
@@ -224,7 +245,7 @@ Testen Sie jede neue Regel an mindestens einem Dokument, das fehlschlagen soll, 
 * **Bei der Verarbeitung**, zusammen mit den anderen Validierungen, nach der Extraktion und den Transformationsregeln.
 * **Bei jedem Speichern** des Dokuments auf dem Validierungsbildschirm.
 * **Nach einer Regeländerung** werden bestehende Dokumente **nicht** alle auf einmal erneut geprüft. Jedes Dokument wird beim nächsten Speichern oder bei der nächsten erneuten Verarbeitung mit den neuen Regeln geprüft. Bereits exportierte Dokumente sind nicht betroffen.
-* Regeln laufen in der Reihenfolge ihrer Priorität (danach nach Schlüssel). Ein Feld zeigt **einen** Fehler: Schlagen zwei Regeln für dasselbe Feld fehl, gewinnt die erste; spätere Regeln überschreiben sie nicht.
+* Regeln mit der Schwere Fehler laufen vor Regeln mit der Schwere Warnung; innerhalb jeder Gruppe legt der Regelschlüssel die Reihenfolge fest. Es gibt keine Prioritätseinstellung. Ein Feld zeigt **einen** Fehler: Schlagen zwei Regeln für dasselbe Feld fehl, gewinnt die erste; spätere Regeln überschreiben sie nicht.
 * Warnungen werden separat gesammelt und verdecken nie einen Fehler: Ein Feld, das auch eine harte Regel verletzt, zeigt nur den Fehler, und dort gibt es nichts zu bestätigen.
 * Kann eine Regel nicht ausgewertet werden, zum Beispiel wegen einer Division durch null in einer Formel, wird sie übersprungen. Eine defekte Regel markiert ein Dokument nie fälschlicherweise als ungültig.
 
@@ -242,15 +263,9 @@ Die Schaltfläche **Zur Kenntnis genommen** steht für Kopffelder zur Verfügung
 
 ## Protokolle <a id="logs"></a>
 
-Jede Regel kann ihre Auswertungen protokollieren lassen. Öffnen Sie dazu beim Dokumenttyp die Seite **Regelausführungsprotokolle**: Der Seitenkopf nennt den Dokumenttyp, das Aktualisieren-Symbol oben rechts lädt die Liste neu.
+Schalten Sie **Log execution** in einer Regel ein, um ihre Auswertungen aufzuzeichnen. Die Option ist standardmäßig aus. Jede Auswertung erscheint dann unter **Document Types → (Dokumenttyp) → Logs**, mit dem Ergebnis (**passed**, **failed** oder **skipped**), dem Dokument und der Bedingungsverfolgung, die erklärt, warum. Dieselbe Seite zeigt auch die Protokolle der Transformations- und Layout-Auswahlregeln.
 
-Mit **Finden durch** legen Sie fest, wonach gesucht wird; voreingestellt ist **Rule key**, den Wert tragen Sie in das Suchfeld daneben ein. Beim Suchen nach einem Dokument ist **Regeltyp** erforderlich. Mit **Ergebnis**, **Ausgeführt**, **Von Datum** und **Miteinander ausgehen** grenzen Sie die Treffer weiter ein — das Bis-Datum trägt in der Oberfläche die Beschriftung **Miteinander ausgehen**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-de.png" alt="Die Regelausführungsprotokolle"><figcaption><p>Die Seite Regelausführungsprotokolle: oben die Filter, darunter eine Zeile pro Auswertung. Solange nicht gesucht wurde, nennt die Tabelle den Suchweg.</p></figcaption></figure>
-
-Öffnen Sie einen Eintrag, um seine Details zu sehen, darunter die **Bedingungsverfolgung**: jede Zeile von *Applies when* mit dem erwarteten Wert, dem tatsächlichen Wert des Dokuments und ob sie erfüllt wurde. Siehe [Bedingungen im Detail](rule-conditions-applies-when.md).
-
-Dieselbe Seite zeigt auch die Protokolle der Transformations- und Layout-Auswahlregeln.
+Suchen Sie nach Regelschlüssel, Regel-ID oder Dokument und grenzen Sie die Liste nach Regeltyp, Ergebnis, Ausführung und Datumsbereich ein. Die Filter, die Spalten, die Eintragsdetails und die Hinweise zum Tabellenwachstum finden Sie unter [Regelausführungsprotokolle](rule-execution-logs.md). Schalten Sie **Log execution** wieder aus, wenn Sie die Analyse der Regel abgeschlossen haben.
 
 ## Rezepte
 
@@ -259,10 +274,10 @@ Kopieren Sie diese Regeln als Ausgangspunkt. Feld- und Spaltenschlüssel stammen
 **1. Steuernummer des Lieferanten bei deutschen Rechnungen über 250 EUR**
 Header field · Error · an *Supplier Tax ID* anhängen · Applies when **Alle**: *Document Origin* ist *Deutsch*, *Total Amount* greater than *250* · Prüfung **Required** · Meldung „Die Steuernummer des Lieferanten fehlt. Deutsche Rechnungen über 250 EUR müssen sie enthalten.“ · Code `REQUIRED_CONDITIONAL`.
 
-**2. Kopfsummen ergeben die Gesamtsumme** (ersetzt die integrierte Prüfung)
+**2. Kopfsummen ergeben die Gesamtsumme** (eine strengere Variante der aktiven System-Standardregel `totals_sum_check_*`)
 Header field · Error · an *Total Amount* anhängen · immer · **Formel** `header.total_amount == header.total_net_amount + header.total_tax_amount`, Toleranz `0.01` · Meldung „Die Summe {actual} entspricht nicht Netto plus Steuer ({expected}).“
 
-**3. Zeilen ergeben den Nettobetrag** (ersetzt die integrierte Prüfung)
+**3. Zeilen ergeben den Nettobetrag** (ähnlich der inaktiven System-Standardregel `lines_sum_matches_net`)
 Whole table · Error · an *Total Net Amount* anhängen · immer · **Formel** `sum(row.NET_AMOUNT) == header.total_net_amount`, Toleranz `0.05` · Meldung „Die Zeilennettobeträge ergeben {actual}, der Nettobetrag der Rechnung beträgt jedoch {expected}.“ · Code `LINES_HEADER_MISMATCH`.
 
 **4. Menge muss bei Artikelzeilen positiv sein**
@@ -288,7 +303,7 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 
 ## Bewährte Vorgehensweisen
 
-* **Beginnen Sie mit einer Warnung.** Speichern Sie eine neue Regel zunächst mit der Schwere **Warnung**, beobachten Sie sie einige Tage (Test rule) und stellen Sie sie dann auf **FEHLER** um. Benutzer müssen den Wert nicht korrigieren, werden aber angehalten, bis sie jeden Treffer bestätigt haben.
+* **Beginnen Sie mit einer Warnung.** Da das Speichern eine Regel sofort aktiviert, wählen Sie für eine neue Regel zunächst die Schwere **Warnung**, beobachten Sie sie einige Tage (Test rule) und stellen Sie sie dann auf **FEHLER** um. Benutzer müssen den Wert nicht korrigieren, werden aber angehalten, bis sie jeden Treffer bestätigt haben.
 * **Eine Regel, eine Meldung.** Mehrere kleine Regeln mit klaren Meldungen sind leichter zu verstehen als eine große Formel.
 * **Verwenden Sie Applies when statt Kopien.** Eine Regel mit einer Bedingung ist besser als fünf Kopien für fünf Lieferanten.
 * **Seien Sie bei Geldbeträgen tolerant.** Geben Sie Betragsformeln immer eine Toleranz.
@@ -300,10 +315,10 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 | --- | --- |
 | Die Regel löst nie einen Fehler aus | Ist die Funktion für den Dokumenttyp aktiviert und die Regel **aktiv**? Führen Sie **Test rule** am Dokument aus: „skipped“ bedeutet, dass *Applies when* falsch war. |
 | Ein leeres Feld wird nicht gemeldet | Nur **Required** meldet leere Werte. Fügen Sie eine Required-Regel hinzu. |
-| Die integrierten Summenprüfungen sind verschwunden | Erwartetes Verhalten, solange benutzerdefinierte Regeln aktiv sind. Bilden Sie sie als Formula-Regeln nach (Rezepte 2 und 3). |
+| Die Zeilenbetragsprüfungen laufen nicht | Die System-Standardregeln `line_total_math*` sind standardmäßig inaktiv. Aktivieren Sie die passende oder legen Sie eine Formula-Regel an (Rezept 5). Die Summenprüfung ist eine aktive System-Standardregel. |
 | Eine geänderte Regel hat keine Wirkung auf ein Dokument | Dokumente werden beim nächsten Speichern erneut geprüft. Speichern Sie das Dokument oder verarbeiten Sie es erneut. |
 | Ein Pattern trifft auf Werte zu, auf die es nicht zutreffen sollte | Patterns durchsuchen den Wert. Verankern Sie sie mit `^` und `$`. |
-| An einem Feld wird nur einer von zwei Fehlern angezeigt | Ein Feld zeigt nur die erste fehlgeschlagene Regel. Passen Sie die Prioritäten an oder hängen Sie eine der Regeln an ein anderes Feld an. |
+| An einem Feld wird nur einer von zwei Fehlern angezeigt | Ein Feld zeigt nur die erste fehlgeschlagene Regel (Fehler vor Warnungen). Hängen Sie eine der Regeln an ein anderes Feld an oder fassen Sie sie zu einer Regel zusammen. |
 | Tabellenspalten fehlen in *Applies when* | Sie stehen nur auf der Ebene **Tabellenzeile** zur Verfügung. |
 | Die System-Standardregel kann nicht geändert werden | Klicken Sie auf **Customize**, um eine eigene Kopie zu erstellen. |
 

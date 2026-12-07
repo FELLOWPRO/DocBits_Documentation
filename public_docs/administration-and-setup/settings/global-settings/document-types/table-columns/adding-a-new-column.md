@@ -35,7 +35,7 @@ Fügen Sie eine Spalte hinzu, wenn pro Position ein Wert erfasst werden muss, de
 * Die Spalte ist bei **bestehenden Dokumenten leer**. Sie wird bei Dokumenten gefüllt, die nach der Änderung hochgeladen oder neu gestartet werden.
 * Bei Lieferanten mit **trainierten Regeln** öffnen Sie eines ihrer Dokumente im Tabellentraining und ordnen die neue Spalte zu, sonst bleibt die Spalte für diesen Lieferanten leer. Siehe [Tabellen und Spalten definieren](../../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
 * Setzen Sie bei strukturierter KI-Extraktion die eigene Spalte unter Use AI auf Ja und kontrollieren Sie die Vorschau. Das Anlegen allein fordert sie nicht an. Prüfen Sie gespeicherte Lieferantenzuordnungen und Anweisungen, verarbeiten Sie einen Testbeleg erneut und kontrollieren Sie das Ergebnis.
-* Fügen Sie die Spalte dem **Export-Mapping** hinzu, wenn das ERP sie erhalten soll, siehe [Export](../../../document-processing/export.md).
+* Fügen Sie die Spalte dem **Export-Mapping** hinzu, wenn das ERP sie erhalten soll, siehe [Export](../../../document-processing/export/README.md).
 
 ## Meldungen
 

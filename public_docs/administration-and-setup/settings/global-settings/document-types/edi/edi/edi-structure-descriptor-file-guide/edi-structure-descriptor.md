@@ -1,8 +1,8 @@
-# EDI Strukturbeschreibung
+# EDI-Strukturdeskriptor
 
-Das Hauptziel des Strukturdeskriptors besteht darin, die Elemente einer EDI-Nachricht logisch und übersichtlich darzustellen, damit sich die Daten einfacher verwalten und analysieren lassen. Er gibt die Hierarchie der Nachricht wieder.
+Diese Seite erklärt einen Strukturdeskriptor für eine Nachricht im Stil einer X12-Bestellung, wie er in den Beispielen verwendet wird. Das Hauptziel des Strukturdeskriptors besteht darin, die Elemente einer EDI-Nachricht logisch und übersichtlich darzustellen, damit sich die Daten einfacher verwalten und analysieren lassen. Er gibt die Hierarchie der Nachricht wieder.
 
-### Elemente des Strukturdeskriptors
+## Elemente des Strukturdeskriptors
 
 **N1** – Enthält die folgenden Felder:
 
@@ -13,7 +13,7 @@ Das Hauptziel des Strukturdeskriptors besteht darin, die Elemente einer EDI-Nach
 
 **N9** – Enthält das folgende Feld:
 
-* **N9** – Referenzkennung (z. B. Bestellnummer oder Steuerkennung).
+* **N9** – Referenzkennung (z. B. Bestellnummer oder Kontrollnummer).
 * **Schleifen:**
   * **MSG01** – Enthält das folgende Feld:
     * **MSG01** – Freitextnachricht (in der Regel eine Notiz oder spezielle Anweisung im Zusammenhang mit der Transaktion).
@@ -34,9 +34,11 @@ Das Hauptziel des Strukturdeskriptors besteht darin, die Elemente einer EDI-Nach
 * **SAC** – Service-, Werbe-, Zulagen- oder Gebühreninformationen (kann unabhängig oder innerhalb der IT1-Schleife verwendet werden, um zusätzliche Gebühren/Rabatte darzustellen).
 * **TXI** – Steuerinformationen zu SAC (z. B. Steuern auf Gebühren oder Zulagen).
 
-### Hier ist das vollständige Beispiel einer Strukturbeschreibung im JSON-Format:
+## Vollständiges Beispiel (JSON)
 
-```
+Jeder Schlüssel der obersten Ebene ist eine Segmentgruppe. `fields` listet die Segmente auf, die zur Gruppe gehören; `loops` listet wiederkehrende Untergruppen darin auf (zum Beispiel das Segment `SAC` für Zu- und Abschläge innerhalb einer `IT1`-Position).
+
+```json
 {
     "N1": {
         "fields": [

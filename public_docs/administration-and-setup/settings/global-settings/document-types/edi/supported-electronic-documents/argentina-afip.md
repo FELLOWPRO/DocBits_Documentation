@@ -7,7 +7,7 @@ description: Unterstützung des elektronischen Dokuments ARGENTINA AFIP in DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Argentinien](argentina.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und testen Sie ein echtes Gutschriftbeispiel.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Argentinien](argentina.md). Ein Gutschrift-Klassifizierungseintrag ist vorhanden, hat aber kein eigenes Extraktionspaket. Prüfen Sie die tatsächlich verwendete Zuordnung und testen Sie mit einem echten Gutschriftbeispiel.
 {% endhint %}
 
 | Eigenschaft          | Wert                                                                       |
@@ -18,7 +18,7 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 | **Standard**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Locale**           | `es_AR`                                                                    |
 
-Der Standard ARGENTINA AFIP ist das elektronische Rechnungsformat der argentinischen Bundessteuerbehörde (AFIP). Dokumente werden über `<tipoComprobante>` identifiziert, z. B. Typ `001` = Factura A. Jede Rechnung enthält eine CAE-Nummer (Código de Autorización Electrónica) und einen Barcode zur AFIP-Validierung.
+Der Standard ARGENTINA AFIP ist das elektronische Rechnungsformat der argentinischen Bundessteuerbehörde (AFIP). Dokumente werden über `<tipoComprobante>` identifiziert, z. B. Typ `001` = Factura A. Jede Rechnung enthält eine CAE-Nummer (Código de Autorización Electrónica) und einen Barcode zur AFIP-Validierung. Diese Seite behandelt nur den Typ `001` (Factura A); alle anderen Comprobante-Typen deckt [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md) ab.
 
 ## Unterstützungsstatus
 

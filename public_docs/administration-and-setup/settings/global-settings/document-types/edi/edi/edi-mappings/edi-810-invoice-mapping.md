@@ -1,6 +1,6 @@
 # EDI 810 (Rechnung) Mapping
 
-Dies sind beispielhafte Quellfeldverweise für X12 004010, keine verifizierte aktive DocBits-Zuordnung. Prüfen Sie vor der Extraktionskonfiguration den Implementierungsleitfaden des Partners, Segmentschleifen, Qualifier, Status, Währung, Einheiten und Preisbasis. N2-Beträge haben zwei implizite Dezimalstellen. Menge mal Einzelpreis fügt keine Steuer hinzu; wenden Sie vereinbarte Steuer- und Nachlassregeln gesondert an.
+Dies sind beispielhafte X12-004010-Quellfeldverweise, keine verifizierte aktive DocBits-Zuordnung. Prüfen Sie sie anhand des Implementierungsleitfadens Ihres Partners und testen Sie mit einer repräsentativen Datei, bevor Sie sich darauf verlassen. N2-Beträge haben zwei implizite Dezimalstellen.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

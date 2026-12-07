@@ -4,28 +4,28 @@ description: Unterstützung für das elektronische Dokument TEAPPSXML in DocBits
 
 # 🇫🇮 TEAPPSXML
 
-<!-- edocs-country-scope -->
+Verwenden Sie diese Seite, wenn finnische Lieferanten Rechnungen als TEAPPSXML senden. DocBits liest das XML und verwendet es für die Vorschau und die Rechnungsfelder.
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Finnland](finland.md). Prüfen Sie die Version der Quelldatei, bevor Sie eine Zuordnung auswählen. Die Bezeichnung TEAPPSXML nennt keine Veröffentlichungsversion.
+Der TEAPPSXML-Eintrag nennt keine Veröffentlichungsversion. Prüfen Sie die Version der Quelldatei, bevor Sie sich auf die Zuordnung verlassen.
 {% endhint %}
 
 | Eigenschaft | Wert |
-| ----------- | ---- |
+| --- | --- |
 | **Land / Region** | Finnland |
 | **Dokumenttypen** | Rechnung, Gutschrift |
 | **Format** | XML |
-| **Standard** | TEAPPSXML 3.0 |
+| **Standard** | TEAPPSXML |
 
-TEAPPSXML ist ein finnisches E-Rechnungsformat, das von Tieto (heute TietoEVRY) für den Rechnungsaustausch verwendet wird. Es kommt auf dem finnischen Markt häufig zusammen mit Finvoice zum Einsatz, insbesondere bei Organisationen, die ERP- und Finanzsysteme auf Tieto-Basis nutzen.
+TEAPPSXML ist ein finnisches XML-Rechnungsformat. Es wird neben den Finvoice-Versionen 1.3, 2.0, 2.01 und 3.0 geführt, die eigene Einträge haben; siehe die Anleitung Finnland.
 
-## Unterstützungsstatus
+## So verarbeitet DocBits das Format
 
-| Komponente | Status |
-| ---------- | ------ |
-| Vorschau | ✅ Unterstützt |
-| Feldextraktion | ✅ Unterstützt |
-| Transformation | ✅ Unterstützt |
+DocBits hat für diesen Standard einen eigenen Formateintrag (genaue Bezeichnung: `TEAPPSXML`). Für Rechnungen sind Klassifizierung, Transformation, Vorschau und Extraktionspfade vorhanden. Die [Anleitung Finnland](finland.md) listet die genauen Konfigurationskomponenten auf. Sie können die Zuordnung unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → E-Doc** prüfen oder überschreiben; die Einstellungen Ihrer Organisation haben Vorrang vor den Standardwerten.
+
+## Grenzen
+
+* Gutschriften: Die Regelliste enthält für dieses Format keinen eigenen Gutschrifteintrag. Eine Transformation kann eine Gutschrift über die Rechnungszuordnung klassifizieren; testen Sie daher eine repräsentative Gutschrift, bevor Sie sich darauf verlassen.
 
 ## Standard-Vorschau
 
@@ -34,3 +34,4 @@ TEAPPSXML ist ein finnisches E-Rechnungsformat, das von Tieto (heute TietoEVRY) 
 ## Verwandte Themen
 
 * [Unterstützte elektronische Dokumente](./)
+* [Anleitung Finnland](finland.md)

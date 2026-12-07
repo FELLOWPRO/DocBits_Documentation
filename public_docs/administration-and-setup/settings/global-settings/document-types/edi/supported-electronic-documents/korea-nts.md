@@ -4,10 +4,10 @@ description: KOREA NTS elektronische Dokumentenunterstützung in DocBits
 
 # 🇰🇷 KOREA NTS
 
-<!-- edocs-country-scope -->
+Verwenden Sie diese Seite, wenn Sie koreanische Steuerdokumente in der XML-Struktur des National Tax Service (NTS) erhalten. DocBits liest das XML als strukturierte Daten und verwendet es für die Vorschau und die Rechnungsfelder.
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Südkorea](korea.md). Die Bezeichnungen nennen keine Veröffentlichungsversion. Gleichen Sie die tatsächliche XML-Struktur ab und betrachten Sie die Extraktion nicht als Nachweis einer Annahme durch die Steuerplattform.
+DocBits liest die Datei, zeigt sie in der Vorschau an und füllt die Rechnungsfelder. Es übermittelt nichts an die koreanische Steuerplattform, und eine erfolgreich gelesene Datei ist kein Nachweis dafür, dass die koreanische Steuerplattform sie angenommen hat. Korea NTS und [Korea E-Tax Invoice](korea-e-tax-invoice.md) sind getrennte Einträge ohne Versionsnummer. Vergleichen Sie daher die XML-Struktur Ihrer Datei mit dem Eintrag.
 {% endhint %}
 
 | Eigenschaft          | Wert                       |
@@ -19,13 +19,13 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 
 Korea NTS bezeichnet das übergreifende System für elektronische Dokumente der nationalen Steuerbehörde (National Tax Service), das Steuerrechnungen, Kassenbelege und weitere steuerrelevante Dokumente umfasst. DocBits verarbeitet NTS-Dokumente und extrahiert alle Standardfelder, darunter Unternehmensregistrierungsnummern, Lieferwerte und Steuerbeträge.
 
-## Unterstützungsstatus
+## So verarbeitet DocBits das Format
 
-| Komponente       | Status         |
-| ---------------- | -------------- |
-| Vorschau         | ✅ Unterstützt |
-| Feldextraktion   | ✅ Unterstützt |
-| Transformation   | ✅ Unterstützt |
+DocBits hat einen eigenen Formateintrag für diesen Standard (genaue Bezeichnung: `KOREA NTS`). Für Rechnungen stehen Klassifizierung, Transformation, Vorschau und Extraction Paths zur Verfügung. Die [Anleitung Südkorea](korea.md) listet die genauen Konfigurationskomponenten auf. Sie können die Zuordnung unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → E-Doc** prüfen oder überschreiben; die Einstellungen Ihrer Organisation haben Vorrang vor den Standardwerten.
+
+## Grenzen
+
+* Der Eintrag hat keine Versionsnummer. Gleichen Sie die tatsächliche XML-Struktur Ihrer Datei ab und testen Sie repräsentative Dokumente.
 
 ## Standard-Vorschau
 
@@ -34,4 +34,5 @@ Korea NTS bezeichnet das übergreifende System für elektronische Dokumente der 
 ## Verwandte Seiten
 
 * [Unterstützte elektronische Dokumente](./)
+* [Anleitung Südkorea](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

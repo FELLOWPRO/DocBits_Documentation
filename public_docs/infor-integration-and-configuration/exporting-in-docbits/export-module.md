@@ -16,4 +16,4 @@ Sie finden es unter: **Settings** → **Document Processing** → **Export**
 
 Ausführliche Anleitungen zur Konfiguration der einzelnen Exporttypen, einschließlich Screenshots und Feldbeschreibungen, finden Sie im vollständigen Leitfaden:
 
-[Leitfaden zur Exportkonfiguration anzeigen](../../administration-and-setup/settings/document-processing/export.md)
+[Leitfaden zur Exportkonfiguration anzeigen](../../administration-and-setup/settings/document-processing/export/README.md)

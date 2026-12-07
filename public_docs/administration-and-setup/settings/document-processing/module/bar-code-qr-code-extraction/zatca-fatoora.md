@@ -1,5 +1,9 @@
 # ZATCA Fatoora (Saudi-Arabien)
 
+{% hint style="info" %}
+Diese Seite ist eine Referenz der extrahierten Feldnamen, die in der Dokumenten-API-Antwort zurückgegeben werden. Sie ist vor allem für Integrationspartner und für die Zuordnung von Feldern in Export und Validierung nützlich.
+{% endhint %}
+
 ## Überblick
 
 **ZATCA Fatoora** ist der von der Zakat-, Steuer- und Zollbehörde Saudi-Arabiens vorgeschriebene E-Invoicing-QR-Code. Seit **Dezember 2021 (Phase 1)** muss jede im Königreich ausgestellte B2C-Rechnung einen Fatoora-QR mit den fünf Kern-Rechnungsfeldern tragen; seit **Januar 2023 (Phase 2)** enthält der QR zusätzlich eine kryptografische Signatur-Hülle. DocBits decodiert beide Phasen und liefert alle Phase-1-Zahlungsfelder als benannte Eigenschaften in der Dokumenten-API-Antwort.
@@ -7,15 +11,6 @@
 ### Funktions-Überblick
 
 ZATCA Fatoora nutzt ein **binäres TLV**-Format (1 Byte Tag-ID, 1 Byte Länge, Wert), verpackt in **Base64**. Der gesamte Text ist UTF-8, daher werden arabische Verkäufernamen sauber dekodiert. Der Extraktor stellt Phase-1-Tags 1–5 als strukturierte Felder bereit und — falls vorhanden — Phase-2-Tags 6–9 als Base64-Strings für nachgelagerte Compliance-Tools. **Signatur- und Hash-Verifikation sind bewusst nicht Teil des Scopes**; sie gehören in spezialisierte E-Invoicing-Compliance-Stacks.
-
-#### Hauptvorteile
-
-* **Pflicht-Compliance-Abdeckung**: Jede saudische B2C-Rechnung wird geparst.
-* **Arabisch-Unterstützung**: UTF-8-Verkäufernamen bleiben ohne erneutes Encoding erhalten.
-* **Phase 1 und Phase 2**: Beide Phasen werden erkannt; die Phase wird in der Ausgabe angezeigt.
-* **Phase-2-Hülle erhalten**: Hash, Signatur, Public Key und Zertifikatssignatur bleiben als Base64-Strings für Compliance-Tools verfügbar.
-
-***
 
 ### Erkennung
 
@@ -53,7 +48,7 @@ Alle Felder verwenden das Präfix `zatca_`:
 | `zatca_public_key` | Public Key — nur Phase 2, Base64 |
 | `zatca_certificate_signature` | Zertifikatssignatur — nur Phase 2, Base64 |
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Ausserhalb des Scopes**: DocBits verifiziert weder die kryptografische Signatur noch den Hash oder die Zertifikatskette. Diese Prüfung ist eine eigenständige Compliance-Aufgabe und sollte von einem ZATCA-zertifizierten E-Invoicing-Stack übernommen werden.
 {% endhint %}
 
@@ -74,13 +69,4 @@ Alle Felder verwenden das Präfix `zatca_`:
 
 ### So aktivieren Sie die Funktion
 
-Die ZATCA-Fatoora-Erkennung ist Teil der allgemeinen **Bar-Code / QR-Code-Extraktion** — eine standardspezifische Konfiguration ist nicht nötig.
-
-1. **Einstellungen öffnen**:
-   * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** und dann **Modul**.
-2. **Funktion aktivieren**:
-   * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
-   * Schalten Sie den Schieberegler um, um sie zu aktivieren.
-
-Eine vollständige Liste der Payment-QR-Code-Standards finden Sie auf der [Übersichtsseite](./README.md).
+Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Bar-Code / QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code--qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).

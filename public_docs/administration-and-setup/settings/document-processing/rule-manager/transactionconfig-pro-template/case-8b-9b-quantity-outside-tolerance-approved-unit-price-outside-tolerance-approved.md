@@ -1,15 +1,16 @@
 # Fall 8b, 9b: Menge außerhalb der Toleranz (genehmigt), Stückpreis außerhalb der Toleranz (genehmigt)
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
-
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
 ## Szenario:
 
-Sowohl die Quantity als auch der Unit Price liegen außerhalb der Toleranz, wurden jedoch genehmigt.
+Sowohl die Menge als auch der Stückpreis liegen außerhalb der Toleranz, wurden jedoch genehmigt.
 
 ## Aktion:
 
-Das System verarbeitet die Transaktion anhand der Rechnungswerte für Quantity und Unit Price und berücksichtigt gegebenenfalls erforderliche Anpassungen oder Positionszuschläge.
+Die Beispielzuordnung verarbeitet die Transaktion anhand der Rechnungswerte für Menge und Stückpreis und berücksichtigt gegebenenfalls erforderliche Anpassungen oder Positionszuschläge.
 
 ## Beispiel:
 
@@ -25,14 +26,12 @@ Das System verarbeitet die Transaktion anhand der Rechnungswerte für Quantity u
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Sowohl die Quantity (220 Einheiten) als auch der Unit Price ($27.00) liegen außerhalb der zulässigen Toleranzgrenzen, wurden jedoch genehmigt. Das System führt folgende Schritte aus:
+Sowohl die Menge (220 Einheiten) als auch der Stückpreis ($27.00) liegen außerhalb der zulässigen Toleranzgrenzen, wurden jedoch genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Accept the Approved Quantity:** Das System akzeptiert die berechnete Menge von 220 Einheiten, da sie trotz Überschreitung des Toleranzbereichs genehmigt wurde.
-2. **Accept the Approved Unit Price:** Das System akzeptiert den berechneten Stückpreis von $27.00 je Einheit, da er trotz Überschreitung des Toleranzbereichs genehmigt wurde.
-3. **Calculate the Total Amount:** Das System berechnet den Gesamtbetrag anhand der genehmigten Rechnungswerte:
+1. **Accept the Approved Quantity:** Die Beispielzuordnung akzeptiert die berechnete Menge von 220 Einheiten, da sie trotz Überschreitung des Toleranzbereichs genehmigt wurde.
+2. **Accept the Approved Unit Price:** Die Beispielzuordnung akzeptiert den berechneten Stückpreis von $27.00 je Einheit, da er trotz Überschreitung des Toleranzbereichs genehmigt wurde.
+3. **Calculate the Total Amount:** Die Beispielzuordnung berechnet den Gesamtbetrag anhand der genehmigten Rechnungswerte:
    * **Total Amount = Quantity × Unit Price**
    * **Total Amount = 220 units × $27.00 per unit = $5,940.00**
-4. **Apply Necessary Adjustments or Line Charges:** Je nach den Organisationsrichtlinien zum Umgang mit genehmigten Abweichungen kann das System zusätzliche Positionszuschläge oder Anpassungen berücksichtigen.
-5. **Process the Invoice:** Das System verarbeitet die Rechnung mit den genehmigten Werten für Menge und Stückpreis und schließt die Transaktion mit dem Gesamtbetrag von $5,940.00 ab.
-
-Damit wird die Transaktion entsprechend den genehmigten Abweichungen flexibel verarbeitet und die Finanzdaten bleiben korrekt.
+4. **Apply Necessary Adjustments or Line Charges:** Je nach den Organisationsrichtlinien zum Umgang mit genehmigten Abweichungen kann die Beispielzuordnung zusätzliche Positionszuschläge oder Anpassungen berücksichtigen.
+5. **Process the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit den genehmigten Werten für Menge und Stückpreis und schließt die Transaktion mit dem Gesamtbetrag von $5,940.00 ab.

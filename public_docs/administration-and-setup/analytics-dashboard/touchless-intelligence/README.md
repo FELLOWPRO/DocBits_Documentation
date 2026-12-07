@@ -2,6 +2,14 @@
 
 Touchless Intelligence erklärt zwei unterschiedliche Fragen: **Hat DocBits die Rechnung richtig ausgelesen?** Und: **Konnte der gesamte Prozess ohne Bearbeitungseingriff abschließen?** Korrekte Auslesung kann bei abweichenden Infor-Daten trotzdem Nacharbeit auslösen. AP bezeichnet die menschliche Kreditorenbuchhaltung.
 
+## Video: Überblick über den Touchless-Bericht
+
+Diese bebilderte Einführung erklärt, wie DocBits aus Dokumenten Touchless-Verarbeitungsergebnisse macht, wie Sie die Touchless-Quote und den Trend lesen und wie der Dokumentverlauf (Document Trace) Ihnen hilft, wiederkehrende Blocker zu finden und zu beseitigen.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4" %}
+
+[English version ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4)
+
 ## Video: Funktionen des Touchless-Berichts
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence-preview-admin/v2/de.mp4" %}

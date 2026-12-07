@@ -82,4 +82,6 @@ Klicken Sie auf **Speichern**, um Ihre Änderungen zu übernehmen.
 
 {% hint style="info" %}
 Das Einschränken von Absendern (Methode 2) und die Wahl des richtigen Ziels der **Dokumentenweiterleitung** (Methode 1) sind die zwei gängigsten Wege, eine eingehende Pipeline sauber zu halten — nur die erwarteten Dokumente, dorthin geleitet, wo Sie sie haben möchten.
+
+Ohne Absenderbeschränkung nimmt die Importadresse Dokumente von jedem Absender an, der sie kennt. Aktivieren Sie **Import Document only from predefined E‑Mail(s)**, wenn die Adresse außerhalb Ihrer Organisation weitergegeben werden könnte. Aktivieren Sie außerdem die Fehlerantwort, damit fehlgeschlagene Importe bemerkt werden.
 {% endhint %}

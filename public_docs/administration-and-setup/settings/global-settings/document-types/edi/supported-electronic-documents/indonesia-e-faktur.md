@@ -4,10 +4,8 @@ description: INDONESIA E-FAKTUR elektronische Dokumentenunterstützung in DocBit
 
 # 🇮🇩 INDONESIA E-FAKTUR
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Indonesien](indonesia.md). Der Eintrag nennt keine Veröffentlichungsnummer. Bestätigen Sie den tatsächlichen XML-Dateninhalt. Eine gedruckte Rechnung oder ein QR-Bild belegt keine XML-Unterstützung.
+**Bevor Sie sich auf dieses Format verlassen.** Der Eintrag nennt keine Versionsnummer. Bestätigen Sie die tatsächliche XML-Nutzlast; eine gedruckte Rechnung oder ein QR-Bild belegt keine XML-Unterstützung. Länderübersicht: [Indonesien](indonesia.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -19,13 +17,19 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 
 e-Faktur ist das indonesische elektronische Steuerrechnungssystem der Steuerbehörde (Directorate General of Taxes, DJP). Es ist für alle PKP-Steuerpflichtigen (Pengusaha Kena Pajak) verpflichtend und umfasst die Seriennummer NSFP (Nomor Seri Faktur Pajak), die Steuerkennungen NPWP sowie PPN-Berechnungen (Umsatzsteuer).
 
-## Unterstützungsstatus
+## Wo Sie es finden
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie den Dokumenttyp aus und öffnen Sie **E-Doc**. Dort sehen Sie die drei Schritte, die DocBits für dieses Format ausführt (Transformation, Extraction Paths, Preview). Siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md).
+
+## Was DocBits bietet
 
 | Komponente | Status |
 | ---------- | ------ |
 | Vorschau | ✅ Unterstützt |
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
+
+Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestätigen weder eine digitale Signatur noch die Annahme durch eine Steuerbehörde oder ein Netzwerk. Testen Sie vor dem Produktivstart repräsentative Dateien Ihrer eigenen Handelspartner.
 
 ## Standard-Vorschau
 

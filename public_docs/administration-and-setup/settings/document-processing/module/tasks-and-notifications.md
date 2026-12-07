@@ -95,7 +95,7 @@ Bei **Standardverhalten** bleiben offene Aufgaben offen, wenn ein Dokument zurü
 ### Verwendung
 
 1. Gehen Sie zu **Einstellungen**.
-2. Wählen Sie **Verarbeitung von Dokumenten**.
+2. Wählen Sie **Dokumentenverarbeitung** (Seitenleistengruppe **Dokumentenverarbeitung**).
 3. Wählen Sie **Module**.
 4. Öffnen Sie den Abschnitt **Dokumenttyp**.
 5. Schalten Sie **Aufgaben und Benachrichtigungen** ein.

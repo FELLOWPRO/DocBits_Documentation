@@ -4,14 +4,14 @@ description: Unterstützung für das elektronische Dokument TAIWAN EGUI in DocBi
 
 # 🇹🇼 TAIWAN EGUI
 
-<!-- edocs-country-scope -->
+Verwenden Sie diese Seite, wenn Sie taiwanische Government Uniform Invoices (eGUI) als XML erhalten. DocBits liest das XML und verwendet es für die Vorschau und die Rechnungsfelder.
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Taiwan](taiwan.md). Die Familienbezeichnung bestätigt nicht jede MIG-Veröffentlichung. Prüfen Sie das tatsächliche XML-Schema und testen Sie repräsentative elektronische Rechnungen.
+Der Eintrag deckt eGUI als eine Familie ohne Versionsnummer ab. Prüfen Sie das tatsächliche XML-Schema Ihrer Datei und testen Sie repräsentative elektronische Rechnungen.
 {% endhint %}
 
 | Eigenschaft | Wert |
-| ----------- | ---- |
+| --- | --- |
 | **Land / Region** | Taiwan |
 | **Dokumenttypen** | Rechnung (Uniform Invoice), Gutschrift |
 | **Format** | XML |
@@ -19,13 +19,13 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 
 Taiwan eGUI ist das elektronische Government-Uniform-Invoice-System des Finanzministeriums. Es ist ein verpflichtender E-Rechnungsstandard für alle Geschäftsvorgänge in Taiwan. Die Rechnungen werden auf der staatlichen Plattform gespeichert und anhand eines eindeutigen Rechnungsnummernformats identifiziert.
 
-## Unterstützungsstatus
+## So verarbeitet DocBits das Format
 
-| Komponente | Status |
-| ---------- | ------ |
-| Vorschau | ✅ Unterstützt |
-| Feldextraktion | ✅ Unterstützt |
-| Transformation | ✅ Unterstützt |
+DocBits hat für diesen Standard einen eigenen Formateintrag (genaue Bezeichnung: `TAIWAN EGUI`). Für Rechnungen sind Klassifizierung, Transformation, Vorschau und Extraktionspfade vorhanden. Die [Anleitung Taiwan](taiwan.md) listet die genauen Konfigurationskomponenten auf. Sie können die Zuordnung unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → E-Doc** prüfen oder überschreiben; die Einstellungen Ihrer Organisation haben Vorrang vor den Standardwerten.
+
+## Grenzen
+
+* Gutschriften: Die Regelliste enthält für dieses Format keinen eigenen Gutschrifteintrag. Eine Transformation kann eine Gutschrift über die Rechnungszuordnung klassifizieren; testen Sie daher eine repräsentative Gutschrift, bevor Sie sich darauf verlassen.
 
 ## Standard-Vorschau
 
@@ -34,3 +34,4 @@ Taiwan eGUI ist das elektronische Government-Uniform-Invoice-System des Finanzmi
 ## Verwandte Themen
 
 * [Unterstützte elektronische Dokumente](./)
+* [Anleitung Taiwan](taiwan.md)

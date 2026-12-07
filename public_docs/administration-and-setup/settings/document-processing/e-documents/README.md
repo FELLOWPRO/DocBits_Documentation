@@ -1,27 +1,29 @@
 # E-Dokumente
 
-DocBits validiert eingehende elektronische Rechnungen (E-Rechnungen) anhand der offiziellen Standards – **XRechnung**, **ZUGFeRD** und **Factur-X** – und leitet gefundene Probleme an die richtige Stelle weiter. Die Einstellungsgruppe **E-Dokumente** (unter **Dokumentenverarbeitung**) umfasst diese Seiten:
+DocBits validiert eingehende elektronische Rechnungen (E-Rechnungen) anhand der offiziellen Standards – **XRechnung**, **ZUGFeRD** und **Factur-X** – und leitet gefundene Probleme an die richtige Stelle weiter. Diese Standards beschreiben die strukturierten Daten in einer Rechnungsdatei, damit die Rechnung ohne manuelle Neuerfassung verarbeitet werden kann. Die Einstellungsgruppe **E-Dokumente** (**Settings → Document Processing → E-Documents**) umfasst diese Seiten:
 
-* **[E-Rechnungs-Prüfung](validation-rules.md)** – legen Sie fest, welche E-Rechnungs-Versionen und -Profile Sie akzeptieren, und bestimmen Sie den Schweregrad jeder Validierungsregel für Ihre Organisation.
-* **[Prüfbericht](validation-report.md)** – was ein Benutzer sieht, wenn eine Rechnung die Prüfung nicht besteht: die Findings in verständlicher Sprache, der nächste Schritt und die Möglichkeit, das Dokument abzulehnen.
-* **[Prüfung je Dokumenttyp](validation-per-document-type.md)** – für Administratoren: Prüfung je Dokumenttyp aktivieren und festlegen, ob sie blockiert, mit Änderungsprotokoll.
-* **[Benachrichtigungsrouting](notification-routing.md)** – ordnen Sie Validierungs-Findings dem KI-Workforce-Agenten zu, der sie bearbeiten soll.
+* **[E-Rechnungs-Prüfung](validation-rules/)** – legen Sie fest, welche E-Rechnungs-Versionen und -Profile Sie akzeptieren, und bestimmen Sie den Schweregrad jeder Validierungsregel für Ihre Organisation.
+* **[Prüfbericht](validation-rules/validation-report.md)** – was ein Benutzer sieht, wenn eine Rechnung die Prüfung nicht besteht: die Findings in verständlicher Sprache, der nächste Schritt und die Möglichkeit, das Dokument abzulehnen.
+* **[Prüfung je Dokumenttyp](validation-rules/validation-per-document-type.md)** – für Administratoren: Prüfung je Dokumenttyp aktivieren und festlegen, ob sie blockiert, mit Änderungsprotokoll.
+* **[Benachrichtigungsrouting](notification-routing.md)** – legen Sie fest, welche Findings an welche Stelle (einen automatisierten Agenten) zur Nachbearbeitung weitergegeben werden.
 
 Gemeinsam legen Sie damit fest, **was auf einer eingehenden E-Rechnung als Problem gilt** und **wer sich darum kümmert**.
 
 ## E-Rechnungs-Validierung aktivieren oder deaktivieren
 
-Die E-Dokumente-Seiten greifen erst, wenn die **E-Rechnungs-Validierung für den Dokumenttyp eingeschaltet** ist. Der Schalter befindet sich am Dokumenttyp selbst, nicht im Menü E-Dokumente.
+Die E-Dokumente-Seiten greifen erst, wenn die **E-Rechnungs-Validierung für den Dokumenttyp eingeschaltet** ist. Der Hauptschalter befindet sich am Dokumenttyp selbst.
 
-Gehen Sie zu **Einstellungen → Dokumenttypen → Rechnung → Erweiterte Einstellungen** und öffnen Sie den Abschnitt **E-Rechnungs-Validierung**.
+Gehen Sie zu **Settings → Document Processing → Document Types**, wählen Sie auf der Karte **Invoice** das Zahnradsymbol (**More Settings**) und öffnen Sie die Karte **E-Invoice Validation**.
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-de.png" alt="Die Schalter für die E-Rechnungs-Validierung am Dokumenttyp Rechnung"><figcaption><p>E-Rechnungs-Validierung je Dokumenttyp ein- oder ausschalten, mit optionaler Lieferantenbenachrichtigung</p></figcaption></figure>
 
-* **Eingehende E-Rechnungen validieren** – der Hauptschalter. Ist er **aktiviert**, wird jede hochgeladene Rechnung anhand der KoSIT-XRechnung-Schematron-Regeln sowie der semantischen Prüfungen L0 (PDF/A-3) und L4 (IBAN/USt) geprüft, mit den Schweregraden, die Sie auf der Seite [E-Rechnungs-Prüfung](validation-rules.md) festgelegt haben. Ungültige Rechnungen werden blockiert. Ist er **deaktiviert**, überspringen Rechnungen die E-Rechnungs-Validierung vollständig, und die Seiten E-Rechnungs-Prüfung und Benachrichtigungsrouting haben keine Wirkung.
+* **Eingehende E-Rechnungen validieren** – der Hauptschalter. Ist er **aktiviert**, wird jede hochgeladene Rechnung anhand der offiziellen XRechnung-Regeln (des KoSIT-Regelwerks), der PDF/A-3-Formatanforderungen der eingebetteten Rechnungsdatei und von Prüfungen der IBAN und der USt-IdNr. geprüft, mit den Schweregraden, die Sie auf der Seite [E-Rechnungs-Prüfung](validation-rules/) festgelegt haben. Ungültige Rechnungen werden blockiert. Ist er **deaktiviert**, überspringen Rechnungen die E-Rechnungs-Validierung vollständig, und die Seiten E-Rechnungs-Prüfung und Benachrichtigungsrouting haben keine Wirkung.
 * **Lieferanten bei Ablehnung benachrichtigen** – erscheint, sobald die Validierung aktiviert ist. Ist er **aktiviert**, löst eine abgelehnte Rechnung eine E-Mail an den Lieferanten aus, die die fehlenden oder fehlerhaften Felder auflistet, damit er die Rechnung neu ausstellen kann. Wer welches Finding erhält und bearbeitet, wird auf der Seite [Benachrichtigungsrouting](notification-routing.md) konfiguriert.
 
-> Die E-Rechnungs-Validierung wird **je Dokumenttyp** konfiguriert. Derzeit gilt sie für den Dokumenttyp **Rechnung**; aktivieren Sie sie für jeden Dokumenttyp, der validiert werden soll.
+> Der hier beschriebene Schalter steht für den Dokumenttyp **Rechnung** zur Verfügung. Die Tabelle [Prüfung je Dokumenttyp](validation-rules/validation-per-document-type.md) auf der Seite E-Rechnungs-Prüfung zeigt den Prüfstatus je Dokumenttyp und lässt Administratoren außerdem festlegen, ob eine fehlgeschlagene Prüfung das Dokument blockiert.
 
 Sie können auch direkt hierher springen — mit der **globalen Schnellsuche**: Drücken Sie <kbd>Cmd</kbd> + <kbd>K</kbd> (<kbd>Strg</kbd> + <kbd>K</kbd> unter Windows und Linux) an beliebiger Stelle in DocBits und tippen Sie *e-invoice*.
 
 <figure><img src="../../../../.gitbook/assets/einvoice-quicksearch-de.png" alt="Globale Schnellsuche springt zur E-Rechnungs-Validierung"><figcaption><p>Tippen Sie „e-invoice" in die Schnellsuche, um direkt zum Schalter zu springen.</p></figcaption></figure>
+
+Zur Steuercode-Umsetzung für das ERP siehe [E-Rechnungs-Steuerkategorien ERP-Steuercodes zuordnen](tax-code-mapping.md).

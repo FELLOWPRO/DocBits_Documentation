@@ -31,4 +31,8 @@ Die Schaltflächen am Ende des Berichts:
 
 Wählen Sie **Cancel**, um das Dokument unverändert zu lassen.
 
+## Aus der Fehleransicht ablehnen
+
+Die [Fehleransicht](validation-error-screen.md) bietet dieselbe Aktion als **Reject** im Block **Next step** an. Der Dialog nennt die Datei, den Verkäufer und die Rechnungsnummer und teilt mit, dass das Dokument den Status **Rejected** mit einer Notiz in seinem Verlauf erhält und dass der Lieferant nicht informiert wird. Er fragt nach einer Begründung und wird mit **Reject now** bestätigt. Schlägt etwas fehl, erscheint die Meldung im Dialog und Sie können es erneut versuchen. Der Block bietet außerdem **Download invoice XML** (die Datei so, wie sie empfangen wurde, zum Beispiel um sie an den Lieferanten zurückzusenden) und **Print report**.
+
 > **Reject document** sehen nur Benutzer, die Dokumente bearbeiten dürfen. Die Schaltfläche ist ausgeblendet, wenn das Dokument bereits abgelehnt oder abgeschlossen ist.

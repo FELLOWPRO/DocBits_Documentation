@@ -1,46 +1,76 @@
 # Änderungen speichern und anwenden
 
-Änderungen im Layout Builder werden erst wirksam, wenn Sie sie speichern. Beim Speichern wird das Layout für den Belegtyp hinterlegt, sodass neue Belege es verwenden.
+Änderungen im Layout Builder sind erst wirksam, wenn Sie sie speichern. Beim Speichern wird das Layout für den Dokumenttyp abgelegt, sodass neue Dokumente es verwenden.
 
-## Ihre Änderungen speichern
+## Änderungen speichern
 
-Nachdem Sie das Layout bearbeitet haben, wählen Sie oben rechts in der Kopfzeile **Speichern**.
+Wählen Sie nach der Bearbeitung des Layouts in der Kopfzeile oben rechts **Speichern** oder drücken Sie **Strg+S** (**Cmd+S** auf dem Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-de.png" alt="Kopfzeile des Layout Builders mit den Layout-Auswahlfeldern links sowie der Schaltfläche Speichern und dem Menü mit den drei Punkten rechts"><figcaption>Die Schaltfläche **Speichern** befindet sich oben rechts im Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-de.png" alt="Kopfzeile des Layout Builders mit Layoutname und Auswahlfeldern links sowie den Layout-Aktionssymbolen und dem Button Speichern rechts"><figcaption>Der Button Speichern befindet sich oben rechts im Layout Builder.</figcaption></figure>
 
 Während Sie arbeiten, zeigt die Kopfzeile den Stand Ihrer Änderungen:
 
-- Eine Schaltfläche **Speichern** ohne Hinweis daneben bedeutet, dass das Layout unverändert ist.
-- **Nicht gespeicherte Änderungen** erscheint, sobald Sie das Layout ändern. Wählen Sie **Speichern**, um die Änderungen zu sichern.
+- **Speichern** ist ausgegraut, solange das Layout unverändert ist – es gibt nichts zu speichern.
+- **Nicht gespeicherte Änderungen** erscheint, sobald Sie das Layout ändern, auch durch Umbenennen. **Speichern** ist dann verfügbar.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-de.png" alt="Kopfzeile des Layout Builders mit dem Hinweis Nicht gespeicherte Änderungen neben der Schaltfläche Speichern"><figcaption>Der Hinweis **Nicht gespeicherte Änderungen** erscheint, solange das Layout noch nicht gespeichert ist.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-de.png" alt="Kopfzeile des Layout Builders mit dem Hinweis Nicht gespeicherte Änderungen neben dem Button Speichern"><figcaption>Der Hinweis auf nicht gespeicherte Änderungen erscheint, solange das Layout nicht gespeichert ist.</figcaption></figure>
 
-Nach dem erfolgreichen Speichern ersetzt der Zeitpunkt der letzten Speicherung den Hinweis. **Speichern** erneut zu wählen ist unbedenklich: Hat sich seit dem letzten Speichern nichts geändert, wird auch nichts geschrieben.
+Nach erfolgreichem Speichern wird der Hinweis durch den Zeitpunkt ersetzt, zu dem das Layout zuletzt gespeichert wurde.
 
-Wenn Sie den Layout Builder mit nicht gespeicherten Änderungen verlassen wollen, fragt DocBits unter **Änderungen verwerfen?** nach. Wählen Sie **Abbrechen**, um zu bleiben und zu speichern, oder **Ok**, um ohne Speichern zu gehen.
+Ein **Systemstandard**-Layout lässt sich nicht ändern. Seine Kopfzeile zeigt „This is a system default layout and cannot be edited.“ und hat keinen Button **Speichern**. [Klonen](README.md) Sie das Layout auf dem Tab **Layouts** und bearbeiten Sie die Kopie.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-de.png" alt="Dialog, der das Verlassen des Layout Builders mit nicht gespeicherten Änderungen bestätigen lässt"><figcaption>Rückfrage beim Verlassen mit nicht gespeicherten Änderungen.</figcaption></figure>
+### Die Prüfung vor dem Speichern
 
-## Weitere Aktionen in der Kopfzeile
+Bevor ein Layout gespeichert wird, prüft DocBits es. Stimmt etwas nicht, listet ein Dialog jedes Problem auf, und die Auswahl eines Eintrags springt zum Element auf der Arbeitsfläche:
 
-Das Menü mit den drei Punkten neben **Speichern** enthält die übrigen Layout-Aktionen:
+- das Layout hat **keinen Namen** (jedes Layout braucht einen – benennen Sie es mit dem Stift neben dem Namen um),
+- ein **Feld wird doppelt verwendet**,
+- eine **Gruppe ist leer**,
+- ein Feld im Layout **existiert nicht mehr** in den [Feldeinstellungen](../fields/configuring-field-properties-1.md) des Dokumenttyps, zum Beispiel weil es umbenannt wurde.
 
-- **Vorlage automatisch generieren** – erzeugt ein Layout automatisch aus den Feldern des Belegtyps.
-- **JSON bearbeiten** – bearbeitet die Layout-Definition direkt als JSON.
-- **JSON kopieren** – kopiert die Layout-Definition in die Zwischenablage.
-- **Layout-Einstellungen** – öffnet die allgemeinen Layout-Einstellungen.
+Für den letzten Fall bietet der Dialog **Remove missing fields** und **Remove missing fields (and save)** an. Beide entfernen die betroffenen Elemente aus dem Layout; Sie können das Feld anschließend unter seinem neuen Namen erneut platzieren. Beheben Sie die anderen Probleme auf der Arbeitsfläche und wählen Sie erneut **Speichern**. Layouts, in denen ein Feldname doppelt vorkommt, werden zudem mit einer Meldung abgelehnt, die das Feld nennt.
 
-**Vorlage automatisch generieren** ersetzt das bestehende Layout. Prüfen Sie daher vorher, welches Layout geöffnet ist. **JSON bearbeiten** richtet sich an fortgeschrittene Anwender und sollte nur verwendet werden, wenn Ihnen das Format der Vorlage vertraut ist.
+### Mit nicht gespeicherten Änderungen verlassen
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-de.png" alt="Menü mit den drei Punkten im Layout Builder mit den Einträgen Vorlage automatisch generieren, JSON bearbeiten, JSON kopieren und Layout-Einstellungen"><figcaption>Die Aktionen im Menü mit den drei Punkten.</figcaption></figure>
+Wenn Sie den Layout Builder mit nicht gespeicherten Änderungen verlassen wollen, fragt DocBits **Discard changes?**. Wählen Sie **Cancel**, um zu bleiben und zu speichern, oder **OK**, um ohne Speichern zu verlassen. Dieselbe Frage erscheint, wenn Sie den Dokumenttyp, den Layouttyp oder im herkunftsbasierten Builder die Origin wechseln. Schließen Sie den Browser-Tab, warnt der Browser selbst.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-de.png" alt="Dialog, der bestätigt, den Layout Builder mit nicht gespeicherten Änderungen zu verlassen"><figcaption>Bestätigung beim Verlassen mit nicht gespeicherten Änderungen.</figcaption></figure>
+
+## Weitere Aktionen der Kopfzeile
+
+Die weiteren Layout-Aktionen sind separate Symbolschaltflächen neben **Speichern**; fahren Sie mit der Maus über ein Symbol, um seinen Namen zu sehen:
+
+- **Undo** und **Redo** – gehen in Ihren Änderungen im Builder zurück und vor. **Strg+Z** macht rückgängig, **Strg+Umschalt+Z** (oder **Strg+Y**) wiederholt; auf dem Mac verwenden Sie **Cmd** statt **Strg**. In einem Textfeld gilt das Rückgängig des Browsers.
+- **Edit JSON** (bei einem schreibgeschützten Layout: **View JSON**) – zeigt oder bearbeitet die Rohdefinition des Layouts als JSON. Verwenden Sie es nur, wenn Sie das Layoutformat verstehen.
+- **Copy JSON** – kopiert die Layoutdefinition in die Zwischenablage.
+- **Layout settings** – öffnet die allgemeinen Einstellungen des Layouts, siehe unten.
+- **Auto generate template** – erstellt ein Layout automatisch aus den Feldern des Dokumenttyps. Nur bei Feldvalidierungs-Layouts verfügbar.
+- **Apply Default layout to Origins** und **Use default template** – werden nur angezeigt, wenn **Manage Layouts** für den Dokumenttyp ausgeschaltet ist (der herkunftsbasierte Builder, siehe [Origin-Layouts](../../../../setup/document-types/origin-layouts.md)). **Apply Default layout to Origins** kopiert das Standardlayout in die Layouts der von Ihnen gewählten Origins; **Use default template** setzt das aktuelle Layout nach Ihrer Bestätigung auf den Standard zurück. Beide ersetzen die angezeigte Anordnung; prüfen Sie daher zuerst Dokumenttyp und Layout oder klonen Sie das Layout vorher.
+
+{% hint style="warning" %}
+**Auto generate template** und **Use default template** ersetzen die Anordnung im Builder. Prüfen Sie das Ergebnis, bevor Sie **Speichern** wählen.
+{% endhint %}
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-de.png" alt="Kopfzeile des Layout Builders mit den Layout-Aktionssymbolen neben dem Button Speichern"><figcaption>Die Layout-Aktionen in der Kopfzeile.</figcaption></figure>
+
+### Layout-Einstellungen
+
+**Layout settings** öffnet einen kleinen Dialog mit Kontrollkästchen für das ganze Layout:
+
+- **Show Tab Index** – zeigt die Tab-Index-Nummer an den Feldern im Builder, damit Sie die Tabulatorreihenfolge prüfen können. Es ist eine Anzeigehilfe für die Bearbeitung.
+- **Auto generate tab index** – Tab-Indizes werden den Eingabefeldern automatisch in fortlaufender Reihenfolge zugewiesen.
+- **Disable Extraction** – blendet das graue Extraktions-Bestätigungsfeld in der Validierungsmaske aus.
+- **Validation time spent counter** – zeigt in der Validierungsansicht einen Zähler für die aufgewendete Zeit.
+
+Denken Sie daran, nach der Änderung einer Einstellung **Speichern** zu wählen.
 
 ## Die Änderungen anwenden
 
-Nach dem Speichern verwendet der Belegverarbeitungs-Workflow das Layout für diesen Belegtyp:
+Ein Layout wird nicht auf ein Dokument kopiert. DocBits wählt das Layout für ein Dokument bei jedem Öffnen des Dokuments und erneut nach dem Speichern, indem es die [Auswahlregeln](layout-selection-rules.md) gegen die aktuellen Werte des Dokuments prüft:
 
-- Neue Belege, die mit diesem Belegtyp verarbeitet werden, nutzen das aktualisierte Layout.
-- Bereits verarbeitete Belege behalten das Layout, mit dem sie erfasst wurden.
+- Nach dem Speichern wird das aktualisierte Layout von jedem Dokument verwendet, dem die Regeln es zuweisen, neuen wie bereits verarbeiteten.
+- Um zu ändern, welches Layout ein Dokument erhält, ändern Sie die Auswahlregeln, nicht das Layout.
 
 ## Die Änderungen testen
 
-Öffnen Sie nach dem Speichern einen Beleg dieses Belegtyps und prüfen Sie, ob die Felder und Gruppen wie gewünscht erscheinen. Fehlt etwas, kehren Sie in den Layout Builder zurück, passen das Layout an und speichern erneut.
+Öffnen Sie nach dem Speichern ein Dokument dieses Dokumenttyps und prüfen Sie, ob die Felder und Gruppen wie vorgesehen erscheinen. Fehlt etwas, kehren Sie zum Layout Builder zurück, passen das Layout an und speichern erneut.

@@ -6,9 +6,9 @@ Administratoren legen für jeden Dokumenttyp fest, ob DocBits eingehende E-Rechn
 
 ## Die Tabelle
 
-Gehen Sie zu **Settings → E-Documents → E-Invoice Validation**. Der Tab **Rules and policy** beginnt mit der Tabelle **Validation for each document type**.
+Gehen Sie zu **Settings → Document Processing → E-Documents → E-Invoice Validation**. Der Tab **Rules and policy** beginnt mit der Tabelle **Validation for each document type**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp. Konfigurierte Namen sind ausgeblendet. Beispiel aus Dev."><figcaption><p>Prüfung und Blockierung je Dokumenttyp. Konfigurierte Namen sind ausgeblendet. Beispiel aus Dev.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Die Tabelle mit den Schaltern Enabled und Blocking.</p></figcaption></figure>
 
 | Schalter | Was er bewirkt |
 | --- | --- |
@@ -20,7 +20,7 @@ Hat ein Dokumenttyp Überschreibungen für Untertypen, zeigt die Tabelle einen H
 ## Eine Einstellung ändern
 
 1. Wählen Sie den Schalter, den Sie ändern möchten.
-2. DocBits zeigt **Confirm validation change** mit dem Dokumenttyp und der Änderung, zum Beispiel *QUOTE: Enabled → On*.
+2. DocBits zeigt **Confirm validation change** mit dem Dokumenttyp und der Änderung, zum Beispiel *Invoice: Blocking → On*.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-de.png" alt="Bestätigung einer Einstellungsänderung. Die Änderung wurde für diese Aufnahme abgebrochen."><figcaption><p>Bestätigung einer Einstellungsänderung. Die Änderung wurde für diese Aufnahme abgebrochen.</p></figcaption></figure>
 

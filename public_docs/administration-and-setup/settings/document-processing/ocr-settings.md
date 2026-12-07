@@ -40,7 +40,7 @@ El umbral mostrado es un ejemplo; compruebe los resultados de extracción con do
 
     También puede cambiar de versión si no obtiene los resultados esperados o mientras investiga la calidad del OCR. Pase el cursor por el icono de ayuda situado junto a **Versión AI OCR** para ver una breve explicación en la aplicación.
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-es.png" alt="Configuración general del OCR: opciones de E-Text y DESKEW y versión del motor OCR. Los estados mostrados son ejemplos de configuración."><figcaption><p>Configuración general del OCR: opciones de E-Text y DESKEW y versión del motor OCR. Los estados mostrados son ejemplos de configuración.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-es.png" alt="Configuración general del OCR con la lista de la versión AI OCR abierta: 1_2, 2_0, 2_1, Nexus y Nexus Classic"><figcaption><p>Configuración general del OCR con la lista de la versión AI OCR abierta: 1_2, 2_0, 2_1, Nexus y Nexus Classic</p></figcaption></figure>
 
 ## Configuración de OCR para tablas
 

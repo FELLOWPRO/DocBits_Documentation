@@ -163,7 +163,7 @@ Se desideri aggiungere tutti i sovrapprezzi come sconto negativo nella colonna d
 
 Dopo aver calcolato i sovrapprezzi, potresti voler notificare a un utente specifico di autorizzare la conferma d'ordine. A tale scopo puoi utilizzare la card di notifica.
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Workflow Notification Card"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-it.png" alt="La scheda Compito nella sezione Poi… di una bozza di Workflow non salvata"><figcaption></figcaption></figure>
 
 A seconda delle impostazioni, all'utente viene assegnata una nuova attività in DocBits e, facoltativamente, un'email per notificargli la nuova attività.
 

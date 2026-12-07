@@ -17,14 +17,14 @@ Il `{{magic_link}}` è un segnaposto che viene sostituito dinamicamente con un U
 #### Accesso all'Editor dei Modelli di Email
 
 1. **Naviga ai Modelli di Email**:
-   * Vai alla sezione **Modelli di e-mail** dal menu principale.
+   * Apri **Impostazioni → Comunicazione e notifiche → Modelli di e-mail**.
 2. **Seleziona un Modello da Modificare**:
    * Scegli il modello di email che desideri modificare facendo clic sul nome del modello (ad es., "Supplier Invitation Email").
 3. **Modifica il Modello**:
    * L'editor ti consente di modificare sia il codice HTML che il design visivo dell'email.
    * Puoi passare tra la modifica visiva e la modifica del codice utilizzando le schede fornite.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-it.png" alt="L'editor di un modello di e-mail con i campi Nome, Tipo di documento e Oggetto, l'opzione Includi documento come allegato e la barra degli strumenti dell'editor"><figcaption></figcaption></figure>
 
 #### Definire `{{magic_link}}` come Link
 

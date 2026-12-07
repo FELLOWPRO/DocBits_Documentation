@@ -38,10 +38,10 @@ Om dit probleem op te lossen, schakel je de functie E-tekst uit—ofwel voor de 
 
 1.  Ga naar **Instellingen → Documentverwerking → OCR-instellingen**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-nl.png" alt="OCR-instellingen in de Nederlandstalige interface."><figcaption><p>OCR-instellingen in de Nederlandstalige interface.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-nl.png" alt="OCR-instellingen in de Nederlandstalige interface."><figcaption><p>OCR-instellingen in de Nederlandstalige interface.</p></figcaption></figure>
 
 2.  Onder **Algemene OCR-instellingen**, vink de optie **Gebruik E-tekst indien beschikbaar** uit.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-nl.png" alt="Algemene OCR-instellingen met de optie voor elektronische tekst."><figcaption><p>Algemene OCR-instellingen met de optie voor elektronische tekst.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-nl.png" alt="Algemene OCR-instellingen met de optie voor elektronische tekst."><figcaption><p>Algemene OCR-instellingen met de optie voor elektronische tekst.</p></figcaption></figure>
 
 De afbeeldingen gebruiken een fictieve factuur met beschikbare OCR-tekst. Ze tonen interfacecontroles, geen gereproduceerd incident met ontbrekende tekst.

@@ -9,7 +9,7 @@ De instellingen voor **Documentverwerking** bepalen hoe DocBits documenten leest
 
 Open bijvoorbeeld **OCR-instellingen** om **Algemene OCR-instellingen** te bekijken. De optie **Gebruik E-tekst indien beschikbaar** gebruikt ingesloten elektronische tekst. De optie **Gebruik DESKEW indien beschikbaar** zet gescande pagina’s recht. De optie **AI OCR-versie** selecteert de versie van de herkenningsengine. Zie [OCR-instellingen](ocr-settings.md) voor meer informatie over de bedieningselementen.
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-nl-20261031.png" alt="Algemene OCR-instellingen in de Nederlandse DocBits-interface met bedieningselementen voor E-Text, DESKEW en de AI OCR-versie"><figcaption><p>De algemene OCR-instellingen vormen één onderdeel van de documentverwerking. De geselecteerde waarden zijn afhankelijk van uw organisatie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-nl.png" alt="Algemene OCR-instellingen in de Nederlandse DocBits-interface met bedieningselementen voor E-Text, DESKEW en de AI OCR-versie"><figcaption><p>De algemene OCR-instellingen vormen één onderdeel van de documentverwerking. De geselecteerde waarden zijn afhankelijk van uw organisatie.</p></figcaption></figure>
 
 Andere onderdelen in deze sectie zijn [Importeren](import/README.md), [Classificatie en extractie](classification-and-extraction/README.md), [Regelbeheer](rule-manager/README.md), [Waardenlijsten](list-of-values.md) en [Module](module/README.md).
 

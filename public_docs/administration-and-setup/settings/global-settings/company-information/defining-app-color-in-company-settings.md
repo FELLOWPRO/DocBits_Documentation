@@ -18,6 +18,8 @@ Open **Settings → Organization & Access → Appearance** (organisation adminis
 
 To go back to the default colour **#2388AE**, click **Reset** on the App-Color card. This only puts the default into the field (the button is disabled while the default is already set); the change takes effect once you click **Save**. The **Reset theme** button in the page header does not touch the App-Color; see [Appearance](../../appearance.md#save-and-reset).
 
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207.png" alt="App-Color card on the Appearance page with the colour picker open"><figcaption><p>The App-Color card with the colour picker opened by the eyedropper icon.</p></figcaption></figure>
+
 If the notice "Organisation themes are not available for this organisation" is shown on the Appearance page, only the theme part is locked. The App-Color can still be changed and saved.
 
 ## Choose colours that tell environments apart

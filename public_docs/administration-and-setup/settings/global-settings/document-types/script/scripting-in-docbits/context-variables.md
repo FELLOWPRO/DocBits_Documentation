@@ -1,5 +1,7 @@
 # Context Variables
 
+This page is a reference for people who write scripts. If you only use existing scripts, you do not need it. For an introduction to scripts see [Scripting in DocBits](README.md).
+
 Every script automatically receives the following variables in its execution context. These do **not** need to be imported — they are simply available.
 
 ---

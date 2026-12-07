@@ -13,3 +13,10 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/global-settings/document-types/fields/best-practices-3: administration-and-setup/settings/global-settings/document-types/fields/README.md
+    administration-and-setup/settings/global-settings/document-types/model-training/troubleshooting: administration-and-setup/settings/global-settings/document-types/model-training/README.md
+    administration-and-setup/settings/global-settings/document-types/regex/purpose-and-use: administration-and-setup/settings/global-settings/document-types/regex/README.md
+    administration-and-setup/settings/global-settings/document-types/regex/creating-a-regex-pattern: administration-and-setup/settings/global-settings/document-types/regex/README.md
+    administration-and-setup/settings/global-settings/document-types/regex/editing-and-saving-regex-patterns: administration-and-setup/settings/global-settings/document-types/regex/README.md
+    administration-and-setup/settings/global-settings/document-types/regex/best-practices-4: administration-and-setup/settings/global-settings/document-types/regex/README.md
+    administration-and-setup/settings/global-settings/document-types/regex/troubleshooting-3: administration-and-setup/settings/global-settings/document-types/regex/README.md

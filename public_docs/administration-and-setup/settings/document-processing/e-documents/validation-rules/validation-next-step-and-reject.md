@@ -32,3 +32,7 @@ I pulsanti alla fine del rapporto:
 Seleziona **Cancel** per lasciare il documento com'è.
 
 > Solo gli utenti autorizzati a modificare i documenti vedono **Reject document**. Il pulsante è nascosto quando il documento è già rifiutato o completato.
+
+## Rifiutare dalla schermata di errore
+
+La [schermata di errore](validation-error-screen.md) offre la stessa azione **Reject** nel suo riquadro **Next step**. La finestra indica il file, il fornitore e il numero di fattura e ti informa che il documento riceve lo stato **Rejected** con una nota nella sua cronologia e che il fornitore non viene avvisato. Chiede un motivo e conferma con **Reject now**. Se qualcosa fallisce, il messaggio compare nella finestra e puoi riprovare. Il riquadro offre anche **Download invoice XML** (il file così come è stato ricevuto, ad esempio per restituirlo al fornitore) e **Print report**.

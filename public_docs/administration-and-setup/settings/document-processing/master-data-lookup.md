@@ -1,17 +1,6 @@
 # Ricerca dei dati anagrafici
 
-## Video tutorial: Dati anagrafici ed elenchi di valori
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/it.mp4" %}
-Fonti dei dati anagrafici, elenchi di valori e impostazioni dei dati master in DocBits
-{% endembed %}
-
-Il video mostra le fonti dei dati anagrafici, gli elenchi di valori e le impostazioni dei dati master di un tipo di documento.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-La **Ricerca dei dati anagrafici** (barra laterale: **Lookup Master Data**) consente di visualizzare e gestire i dati anagrafici che DocBits utilizza per convalidare i dati estratti dai documenti rispetto al sistema ERP. È essenziale per un PO matching accurato, la convalida dei fornitori e il completamento automatico dei campi. Aprila da **Impostazioni → Elaborazione dei documenti → Lookup Master Data**.
+La **Ricerca dei dati anagrafici** (voce della barra laterale: **Lookup Master Data**) consente di visualizzare e gestire i dati anagrafici che DocBits utilizza per convalidare i dati estratti dai documenti rispetto al sistema ERP. È essenziale per un PO matching accurato, la convalida dei fornitori e il completamento automatico dei campi. Aprila da **Impostazioni → Elaborazione dei documenti → Lookup Master Data** (gruppo **Elaborazione dei documenti** della barra laterale).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-it.png" alt="Ricerca dei dati anagrafici: sorgenti e tabella dei fornitori, con i valori dell’organizzazione nascosti."><figcaption><p>Ricerca dei dati anagrafici: sorgenti e tabella dei fornitori, con i valori dell’organizzazione nascosti.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Fai clic su **Settings** (icona dell'ingranaggio) in basso a sinistra nel pannel
 
 **Delete Purchase Order After**: scegli quando devono essere rimossi gli ordini d'acquisto chiusi. Dopo il periodo selezionato, i record vengono eliminati automaticamente.
 
+{% hint style="warning" %}
+Gli ordini di acquisto eliminati non sono più disponibili per il PO matching. Scegli un periodo più lungo di quello in cui possono ancora arrivare fatture per questi ordini.
+{% endhint %}
+
 {% hint style="info" %}
 Per scoprire come caricare i dati anagrafici in DocBits, consulta [Importare i dati anagrafici](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Video tutorial
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/it.mp4" %}
+Fonti dei dati anagrafici, elenchi di valori e impostazioni dei dati master in DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

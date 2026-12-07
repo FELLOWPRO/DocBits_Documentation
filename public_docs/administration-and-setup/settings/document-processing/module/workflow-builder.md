@@ -17,21 +17,30 @@ Attivare l'interruttore non si limita a cambiare un'impostazione, ma avvia un **
 **Workflow Builder è l'interruttore principale che attiva o disattiva DocFlow per l'intera organizzazione.** Poiché gestisce un abbonamento, attivarlo apre una finestra di selezione del piano e disattivarlo annulla l'abbonamento DocFlow attivo.
 {% endhint %}
 
-### Vantaggi
+### Standard e Advanced
 
-* **Automazione**: Sostituisci i passaggi manuali con passaggi automatizzati (instradamento, approvazioni, condizioni).
-* **Coerenza**: Ogni documento segue lo stesso processo definito.
-* **Visibilità**: I flussi di lavoro vengono progettati e gestiti in un unico posto.
+DocFlow offre due tipi di workflow, con licenza separata (la finestra dei piani elenca gli abbonamenti disponibili):
+
+| Piano | Tipo di workflow | Adatto per |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard Workflow: una regola lineare di **When** (trigger), **And** (condizioni) e **Then** (azioni). | Automazioni semplici come instradamento o notifiche. |
+| **DocFlow Advanced** | Advanced Workflow: collegamenti espliciti, così successo, una condizione falsa e un errore possono seguire percorsi diversi. | Processi con percorsi alternativi. |
+
+Vedi [Workflow](../../../workflow/README.md) per i designer. Per il prezzo e le condizioni contrattuali di un piano, consulta la finestra dei piani e le condizioni del tuo abbonamento.
 
 ### Come usarla
 
 1. Vai su **Impostazioni**.
 2. Seleziona **Elaborazione documenti**.
-3. Seleziona **Modulo**.
+3. Seleziona **Modulo** e apri **Document Integration**.
 4. Apri la sezione **Tipo di documento**.
 5. Trova **Workflow Builder** e attiva l'interruttore.
 6. Nella finestra di dialogo, scegli il tuo piano DocFlow (Standard, facoltativamente Advanced) e conferma. DocFlow viene attivato una volta creato l'abbonamento.
 7. In seguito, progetta i tuoi flussi di lavoro documentali in DocFlow — vedi la sezione [Workflow](../../../workflow/README.md) per sapere come crearli.
+
+### Prima di disattivarlo
+
+Disattivare l'interruttore annulla l'abbonamento DocFlow e interrompe i workflow per l'intera organizzazione. I documenti che attendono un passaggio del workflow (ad esempio un'approvazione) non sono più gestiti da quel workflow, quindi liberali o riassegnali prima. Controlla quali workflow sono attivi prima di disattivarlo e concorda la modifica con le persone che ne dipendono.
 
 ### Quando usare questa funzione
 

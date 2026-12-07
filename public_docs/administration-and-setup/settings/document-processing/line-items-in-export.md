@@ -4,6 +4,8 @@ Cosa succede alla tabella delle voci di riga quando un documento viene approvato
 
 ## Due tipi di esportazione
 
+I nomi dei metodi di esportazione nella tabella sono gli identificatori tecnici dei tipi di esportazione che configuri in [Esportazione](export.md). I metodi JSON/XML (webhook, SFTP) inviano la tabella così com'è. I metodi Infor inviano ciò che DocBits ne ricava per l'ERP.
+
 | Metodo di esportazione | Cosa viene inviato per la tabella |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | La tabella così com'è nella schermata di validazione: ogni [colonna della tabella](../global-settings/document-types/table-columns/README.md) non nascosta di ogni riga, con valore, valore formattato e confidenza. |
@@ -27,7 +29,7 @@ Perché il PO matching funzioni, la tabella deve avere le colonne predefinite **
 
 Prima che un documento possa essere approvato, DocBits controlla la tabella:
 
-1. Ogni colonna contrassegnata **Obbligatoria** (Impostazioni → Tipi di Documento → Colonne della Tabella) deve avere un valore in ogni riga.
+1. Ogni colonna contrassegnata **Obbligatoria** (**Settings → Document Types → Table Columns**) deve avere un valore in ogni riga.
 2. Ogni riga deve superare il **controllo del totale riga**: `totale = quantità × prezzo unitario + oneri − sconto` con una tolleranza di 0,02. Le righe che non lo superano vengono evidenziate; il messaggio indica il valore atteso e quello effettivo.
 3. La **somma dei totali di riga** viene confrontata con l'importo netto nell'intestazione. Una differenza genera un avviso e non blocca l'approvazione.
 
@@ -43,7 +45,9 @@ Dettagli sui messaggi: [Risoluzione dei Problemi di Estrazione delle Tabelle](..
 
 ## Verificare prima di approvare
 
-Partner e supporto con accesso all'API o all'MCP possono richiedere il payload di esportazione di un documento prima che venga inviato: lo strumento MCP `get_export_preview(doc_id)` restituisce esattamente ciò che l'esportazione invierà, `receipt_lines`, `cost_lines` e `tax_lines` per le esportazioni Infor, `tables` per le esportazioni JSON. Usalo quando l'ERP segnala righe mancanti: se `receipt_lines` è vuoto, la fattura non è stata abbinata a un PO; se `cost_lines` è vuoto, non esiste alcuna registrazione contabile.
+Se l'ERP segnala righe mancanti, chiedi al supporto o al tuo partner DocBits di controllare il payload di esportazione del documento prima che venga inviato. Mostra esattamente ciò che l'esportazione invia: `receipt_lines`, `cost_lines` e `tax_lines` per le esportazioni Infor, `tables` per le esportazioni JSON. Se `receipt_lines` è vuoto, la fattura non è stata abbinata a un PO; se `cost_lines` è vuoto, non esiste alcuna registrazione contabile.
+
+_Per i partner con accesso all'API o all'MCP: lo strumento MCP `get_export_preview(doc_id)` restituisce questo payload._
 
 ## Pagine correlate
 

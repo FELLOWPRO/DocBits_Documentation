@@ -2,17 +2,17 @@
 
 ## **Panoramica**
 
-La sezione **Ordine di Spedizione PO** fornisce una panoramica dello stato di consegna e fatturazione degli elementi dell'Ordine di Acquisto corrispondenti. Questa sezione appare all'interno dello schermo di **Corrispondenza dell'Ordine di Acquisto** quando la funzionalità è abilitata.
+La sezione **Ordine di Spedizione PO** fornisce una panoramica dello stato di consegna e fatturazione degli elementi dell'Ordine di Acquisto corrispondenti. È utile quando un ordine di acquisto viene consegnato e fatturato in più parti: vedi per ogni riga quanto è stato spedito, quanto è stato fatturato e quanto resta ancora da fatturare. Questa sezione appare all'interno dello schermo di **Corrispondenza dell'Ordine di Acquisto** quando la funzionalità è abilitata.
 
 ## **Come Abilitare**
 
 Per attivare questa funzionalità:
 
-1. Vai su **Impostazioni** → **Modulo**.
+1. Vai su **Impostazioni** → **Elaborazione documenti** → **Modulo** (gruppo **Elaborazione documenti** della barra laterale).
 2. Apri la sezione **Ordine di acquisto** (*Corrispondenza e convalida degli ordini di acquisto*).
 3.  Abilita l'opzione **PO Ordine di spedizione**.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-it.png" alt="Sezione Ordine di acquisto in Impostazioni → Modulo con l'interruttore PO Ordine di spedizione" width="563"><figcaption><p>Impostazioni → Modulo → Ordine di acquisto</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-it.png" alt="Sezione Ordine di acquisto in Impostazioni → Elaborazione documenti → Modulo con l'interruttore PO Ordine di spedizione" width="563"><figcaption><p>Impostazioni → Elaborazione documenti → Modulo → Ordine di acquisto</p></figcaption></figure></div>
 
 La stessa sezione contiene altri due interruttori: **Cruscotto PO** aggiunge alla navigazione un cruscotto degli ordini di acquisto, mentre **Cruscotto dell'ordine di spedizione** aggiunge un cruscotto che elenca le consegne in arrivo per singola riga dell'ordine di acquisto.
 

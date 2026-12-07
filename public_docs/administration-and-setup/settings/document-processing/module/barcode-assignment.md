@@ -6,9 +6,19 @@ L'impostazione **Assegnazione tramite codice a barre** (Barcode Assignment) aggi
 
 Questa impostazione è **disattivata per impostazione predefinita**.
 
+### Come attivarla
+
+1. Vai su **Impostazioni**.
+2. Seleziona **Elaborazione documenti** (gruppo **Elaborazione documenti** della barra laterale).
+3. Seleziona **Modulo**.
+4. Apri la sezione **Tipo di documento**.
+5. Trova **Assegnazione tramite codice a barre** e attiva l'interruttore.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruttore Assegnazione tramite codice a barre"><figcaption><p>L'interruttore Assegnazione tramite codice a barre in Impostazioni → Elaborazione documenti → Modulo.</p></figcaption></figure>
+
 ### Cosa ottieni attivandola
 
-Una volta attivata l'impostazione, un nuovo **pulsante codice a barre** (un'icona di codice QR) compare nella barra degli strumenti sul lato destro della **schermata di validazione** (`/field_validation_v1/…`). Questo pulsante è il punto di accesso all'intera funzione — senza l'impostazione, l'icona resta nascosta.
+Una volta attivata l'impostazione, un nuovo **pulsante codice a barre** (un'icona di codice QR) compare nella barra degli strumenti sul lato destro della **schermata di validazione**. Questo pulsante è il punto di accesso all'intera funzione — senza l'impostazione, l'icona resta nascosta.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="L'icona codice a barre (codice QR) nella barra degli strumenti di validazione"><figcaption><p>Con l'impostazione attivata, l'icona codice a barre compare nella barra degli strumenti di validazione.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits rileva i codici a barre durante l'elaborazione del documento e offre i l
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Fattura dimostrativa contenente più tipi di codici a barre"><figcaption><p>Esempio di fattura dimostrativa DocBits contenente tre tipi di codici a barre (codice QR → numero d'ordine, Code 128 → numero di fattura, EAN-13 → GLN del fornitore), ciascuno dei quali codifica un valore assegnabile a un campo.</p></figcaption></figure>
 
 {% hint style="info" %}
-Quali tipi di codici a barre vengono rilevati è determinato dall'impostazione **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Se la finestra di dialogo mostra *«no barcodes extracted found»*, assicurati che l'estrazione dei codici a barre sia attivata e che i tipi attesi (es. `QRCODE`, `CODE128`, `EAN13`) siano selezionati. Vedi [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Quali tipi di codici a barre vengono rilevati è determinato dall'impostazione **Bar-Code / QR Code Extraction**. Se la finestra di dialogo mostra *«no barcodes extracted found»*, assicurati che l'estrazione dei codici a barre sia attivata e che i tipi attesi (ad esempio QR code, Code 128, EAN-13) siano selezionati. Vedi [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Usare la finestra di dialogo di Assegnazione tramite codice a barre
@@ -41,16 +51,6 @@ Quali tipi di codici a barre vengono rilevati è determinato dall'impostazione *
 5. Non appena selezioni un campo, questo viene compilato con il valore del codice a barre.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-it.png" alt="Associazione non salvata al campo dell’ordine di acquisto."><figcaption><p>Associazione non salvata al campo dell’ordine di acquisto.</p></figcaption></figure>
-
-### Come attivarla
-
-1. Vai su **Impostazioni**.
-2. Seleziona **Elaborazione documenti**.
-3. Seleziona **Modulo**.
-4. Apri la sezione **Tipo di documento**.
-5. Trova **Assegnazione tramite codice a barre** e attiva l'interruttore.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruttore Assegnazione tramite codice a barre"><figcaption><p>L'interruttore Assegnazione tramite codice a barre in Impostazioni → Elaborazione documenti → Modulo.</p></figcaption></figure>
 
 ### Vantaggi
 

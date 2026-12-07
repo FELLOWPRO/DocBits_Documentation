@@ -1,18 +1,18 @@
 # URI di pagamento crypto (BIP21 / BIP321)
 
+{% hint style="info" %}
+Questa pagina è un riferimento per i nomi dei campi estratti, che vengono restituiti nella risposta API del documento. È utile soprattutto per i partner di integrazione e per la mappatura dei campi nelle esportazioni e nella validazione.
+{% endhint %}
+
 ## Panoramica
 
 Gli URI di pagamento crypto sono lo standard informale ma ampiamente adottato per codificare richieste di pagamento in criptovaluta all'interno di QR code. DocBits riconosce sia **BIP21** (l'URI originale di pagamento Bitcoin) sia **BIP321** (l'estensione modernizzata del 2024), sulle cinque blockchain più diffuse: **Bitcoin**, **Lightning Network**, **Zcash**, **Ethereum** e **Litecoin**.
 
+Questi codici sono rilevanti solo se i tuoi documenti li contengono davvero; vengono riconosciuti automaticamente e altrimenti ignorati.
+
 ### Panoramica della funzione
 
 Un payload QR crypto è un URI con uno schema (`bitcoin:`, `lightning:`, `zcash:`, `ethereum:`, `litecoin:`), un indirizzo del destinatario e un insieme di parametri in stile URL. DocBits estrae tutti i parametri BIP21 standard (`amount`, `label`, `message`) e le estensioni più recenti BIP321 (`lightning=` fallback, `pj=` / `pjos=` payjoin). Secondo la specifica BIP21, i parametri con prefisso `req-` possono essere rifiutati dai client se non supportati — DocBits li mantiene quindi in un campo separato (`crypto_required_params`) affinché i client decidano come gestirli.
-
-#### Vantaggi principali
-
-* **Multi-chain**: Bitcoin, Lightning, Zcash, Ethereum e Litecoin con un solo estrattore.
-* **BIP21 + BIP321**: entrambe le versioni sono riconosciute; la versione è esposta nell'output.
-* **Schema case-insensitive**: `BITCOIN:` e `bitcoin:` sono trattati in modo identico.
 
 ***
 
@@ -64,17 +64,6 @@ Tutti i campi utilizzano il prefisso `crypto_`:
 }
 ```
 
-***
-
 ### Come abilitare la funzione
 
-Il parsing degli URI crypto è coperto dall'interruttore generale **Estrazione di codici a barre / QR** — non è richiesta alcuna configurazione specifica dello standard.
-
-1. **Aprire Impostazioni**:
-   * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** e poi **Modulo**.
-2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   * Spostare il cursore per abilitarla.
-
-Per l'elenco completo degli standard di QR code di pagamento, consultare la [pagina di Panoramica](./README.md).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).

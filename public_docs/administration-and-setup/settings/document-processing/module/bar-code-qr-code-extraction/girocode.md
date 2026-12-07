@@ -1,5 +1,9 @@
 # GiroCode (EPC069-12)
 
+{% hint style="info" %}
+Questa pagina è un riferimento per i nomi dei campi estratti, che vengono restituiti nella risposta API del documento. È utile soprattutto per i partner di integrazione e per la mappatura dei campi nelle esportazioni e nella validazione.
+{% endhint %}
+
 ## Panoramica
 
 Il **GiroCode** è il QR code di pagamento SEPA definito dall'European Payments Council nella specifica **EPC069-12**. È lo standard de facto sulle fatture di banche tedesche e austriache (Sparkasse, VR-Banken, Deutsche Bank, Commerzbank, PSA Austria) e viene emesso anche nei Paesi Bassi, Belgio e Finlandia. DocBits decodifica entrambe le revisioni (**v001** e **v002**) e restituisce il payload SEPA completo nella risposta API del documento.
@@ -7,12 +11,6 @@ Il **GiroCode** è il QR code di pagamento SEPA definito dall'European Payments 
 ### Panoramica della funzione
 
 Un GiroCode contiene tutto il necessario per avviare un bonifico SEPA: BIC e IBAN del beneficiario, nome del beneficiario, importo, causale e una referenza strutturata o un testo libero di causale. DocBits normalizza il payload in modo che **gli importi con `.` o `,` come separatore decimale** — una deviazione frequente dai generatori tedeschi rispetto alla specifica — siano accettati senza errori.
-
-#### Vantaggi principali
-
-* **Ampia copertura DE / AT**: tutte le grandi banche retail stampano GiroCode sulle fatture.
-* **Entrambe le revisioni supportate**: v001 (BIC obbligatorio) e v002 (BIC opzionale nell'EEA).
-* **Tollerante al separatore decimale**: accetta indistintamente `227.01` e `227,01`.
 
 ***
 
@@ -40,13 +38,13 @@ Tutti i campi utilizzano il prefisso `girocode_`:
 
 ### Esempio di risposta API
 
-Esempio reale (fattura Dr. Meindl u. Partner):
+Esempio con dati fittizi:
 
 ```json
 {
-  "girocode_bic": "DAAEDEDDXXX",
-  "girocode_creditor_name": "Dr. Meindl u. Partner",
-  "girocode_iban": "DE69300606010006343686",
+  "girocode_bic": "TESTDEFFXXX",
+  "girocode_creditor_name": "Example GmbH",
+  "girocode_iban": "DE89370400440532013000",
   "girocode_amount": 227.01,
   "girocode_currency": "EUR",
   "girocode_unstructured_remittance": "38710498001705 - QR",
@@ -54,17 +52,6 @@ Esempio reale (fattura Dr. Meindl u. Partner):
 }
 ```
 
-***
-
 ### Come abilitare la funzione
 
-Il parsing GiroCode è coperto dall'interruttore generale **Estrazione di codici a barre / QR** — non è richiesta alcuna configurazione specifica dello standard.
-
-1. **Aprire Impostazioni**:
-   * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** e poi **Modulo**.
-2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   * Spostare il cursore per abilitarla.
-
-Per l'elenco completo degli standard di QR code di pagamento, consultare la [pagina di Panoramica](./README.md).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).

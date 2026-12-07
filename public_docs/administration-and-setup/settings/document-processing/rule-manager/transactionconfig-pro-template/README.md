@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ documenta esempi di mappatura per fatture, note di debito e note di credito. Il gestore delle regole può usare regole ed espressioni `conflict_resolution` configurate per determinare le azioni di elaborazione. Questa documentazione non dimostra che un modello predefinito sia distribuito nel proprio ambiente.
 
-Le mappature dei campi, i tipi di transazione e le decisioni del flusso devono essere configurati per l’integrazione Infor M3/LN interessata. Gli esempi spiegano tale configurazione; non garantiscono risultati esatti, un’integrazione senza adattamenti o la conformità agli standard finanziari internazionali.
+Le mappature dei campi, i tipi di transazione e le decisioni del flusso devono essere configurati per l’integrazione Infor ERP / SAP interessata. Gli esempi spiegano tale configurazione; non garantiscono risultati esatti, un’integrazione senza adattamenti o la conformità agli standard finanziari internazionali.
 
 ### Aree di configurazione
 
 * **Mappatura:** Definire i campi di origine e destinazione per ogni tipo di transazione e verificare i dati risultanti.
 * **Personalizzazione:** Configurare le regole del processo aziendale e delle approvazioni.
 * **Automazione:** Automatizzare solo le decisioni espressamente coperte dalle regole e dalle espressioni attive.
-* **Integrazione:** Verificare la mappatura di esportazione e i requisiti del sistema Infor M3/LN di destinazione.
+* **Integrazione:** Verificare la mappatura di esportazione e i requisiti del sistema Infor ERP / SAP di destinazione.
 * **Conformità:** Esaminare separatamente i requisiti contabili e fiscali; la sola configurazione non garantisce la conformità legale.
 
 ## Casi illustrativi di risoluzione dei conflitti
 
-Lo scenario seguente illustra una mappatura configurata, non un modello predefinito di cui sia stata verificata la distribuzione. L’output effettivo, gli importi, i segni e i tipi di documento dipendono dalle regole e dalle espressioni `conflict_resolution` attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Qualsiasi nota di debito o di credito descritta è subordinata a tale configurazione; l’esempio non ne garantisce l’emissione automatica né la conformità legale.
+I casi seguenti sono mappature configurate a titolo illustrativo, non un modello predefinito di cui sia stata verificata la distribuzione. Le singole pagine dei casi ripetono solo la breve nota e rimandano a questa pagina. I casi che approvano una variazione possono mapparla in modo diverso, ad esempio mantenendo il prezzo del PO e registrando la differenza come costo di riga (Casi 4, 5) oppure adottando i valori approvati della fattura (Casi 8b, 9b); quale si applichi dipende dalle tue regole. L’output effettivo, gli importi, i segni e i tipi di documento dipendono dalle regole e dalle espressioni `conflict_resolution` attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Qualsiasi nota di debito o di credito descritta di seguito è subordinata a tale configurazione; l’esempio non ne garantisce l’emissione automatica né la conformità legale.
 
 ### [Casi 1, 2, 3: Quantità e prezzo unitario entro tolleranza](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ Lo scenario seguente illustra una mappatura configurata, non un modello predefin
 
 **Azione illustrativa:** La mappatura illustrativa usa l’onere di testata del PO o quello approvato. Qualsiasi nota separata dipende dal trattamento configurato.
 
-### [Righe fiscali](tax-lines.md "mention")
+### [Righe fiscali](tax-lines.md)
 
 **Scenario:** Gli importi fiscali della fattura e del PO differiscono.
 

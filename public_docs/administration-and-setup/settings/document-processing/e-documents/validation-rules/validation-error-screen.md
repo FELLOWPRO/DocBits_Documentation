@@ -1,5 +1,7 @@
 # La schermata di errore per una fattura elettronica rifiutata
 
+Questa pagina è rivolta a tutti coloro che elaborano fatture; gli amministratori la usano per vedere cosa vedono i loro utenti quando un controllo non viene superato. Si trova qui perché il suo contenuto dipende dalle impostazioni di validazione del tipo di documento.
+
 > In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.
 
 Quando carichi una fattura elettronica errata, DocBits non la perde. Il documento riceve lo stato **Error** e la schermata di errore ti dice cosa non va, dove e cosa fare dopo. Questa pagina mostra due esempi: un file XML non ben formato e una fattura che viola una regola aziendale.
@@ -12,7 +14,7 @@ Una e-invoice rifiutata dal validatore porta il proprio stato di validazione e-i
 
 Un fornitore invia un file XML in cui un tag di chiusura non corrisponde al tag di apertura. Il file non può essere letto, quindi DocBits si ferma al primo controllo, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-it.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>Schermata di errore di un XML fittizio con un tag di chiusura volutamente errato. In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-it.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Schermata di errore di un XML con un tag di chiusura volutamente errato. In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.</p></figcaption></figure>
 
 La schermata ha due lati:
 
@@ -27,9 +29,9 @@ Il rapporto indica la posizione esatta (qui riga 5, colonna 4081) e riporta il m
 
 ## Esempio 2: la fattura viola una regola aziendale
 
-L'XML è corretto, ma manca un campo obbligatorio. Ad esempio, il venditore non può essere identificato perché non è presente alcun identificativo del venditore, identificativo di registrazione o identificativo IVA (regola `BR-CO-26`).
+L'XML è corretto, ma manca un campo obbligatorio. Ad esempio, il venditore non può essere identificato perché la fattura non contiene né un identificativo del venditore, né un identificativo di registrazione, né una partita IVA (regola `BR-CO-26`). La soluzione è chiedere al fornitore una fattura che ne contenga almeno uno.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-it.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Schermata di errore di una fattura di esempio interamente fittizia: il livello L3 · Business Rules, il codice della regola e un passo successivo. In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-it.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Schermata di errore di una fattura di esempio: il livello L3 · Business Rules, il codice della regola e un passo successivo. In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.</p></figcaption></figure>
 
 La scheda indica il livello **L3 · Business Rules** e il codice `BR-CO-26`. Il rapporto elenca tutti gli esiti della fattura, vedi [Rapporto di convalida](validation-report.md).
 
@@ -45,28 +47,18 @@ Si tratta di un guasto tecnico, non di un giudizio sulla fattura:
 
 ## Il riquadro Next step e i pulsanti
 
-Per una fattura elettronica non valida la pagina inizia con un riquadro **Next step**. Contiene l'azione che aiuta in questo caso:
+Per una fattura elettronica non valida la pagina inizia con un riquadro **Next step** con l'azione che aiuta in questo caso. **Reject**, i download e la stampa sono descritti in [Passo successivo e rifiuto di un documento](validation-next-step-and-reject.md).
 
-| Azione | Cosa fa |
-| --- | --- |
-| **Reject** | Rifiuta il documento. La finestra indica il file, il fornitore e il numero di fattura, ti informa che il documento riceve lo stato **Rejected** con una nota nella sua cronologia e che il fornitore non viene avvisato, e spiega come annullare il rifiuto. Chiede un motivo e conferma con **Reject now**. Se qualcosa fallisce, il messaggio compare nella finestra e puoi riprovare. |
-| **Download invoice XML** | Scarica il file così come è stato ricevuto, ad esempio per verificarlo fuori da DocBits o per restituirlo al fornitore. |
-| **Print report** | Stampa il [rapporto di convalida](validation-report.md). |
-
-La scheda nomina inoltre il controllo in parole comprensibili, con il codice della regola come piccolo riferimento.
-
-**Restart Processing** esegue di nuovo l'elaborazione del documento, ad esempio dopo aver modificato un'impostazione; il controllo usa le impostazioni attuali. Si trova sotto il riquadro Next step perché un riavvio di un file invariato fallisce allo stesso modo. Gli altri pulsanti restano accanto:
+Sotto il riquadro ci sono questi pulsanti:
 
 | Pulsante | Cosa fa |
 | --- | --- |
-| **Restart Processing** | Esegue di nuovo l'elaborazione del documento, ad esempio dopo aver modificato un'impostazione. Il controllo usa le impostazioni attuali. |
+| **Restart Processing** | Esegue di nuovo l'elaborazione del documento, ad esempio dopo aver modificato un'impostazione; il controllo usa le impostazioni attuali. Il riavvio di un file invariato fallisce allo stesso modo. |
 | **View DocFlow** | Mostra il workflow del documento. |
 | **Copy Details** | Copia i dettagli dell'errore, ad esempio per un messaggio al tuo amministratore. |
 | **Create ticket** | Apre un ticket di supporto con i dettagli dell'errore. |
 
 Seleziona **Show technical details** sulla scheda per le informazioni tecniche grezze.
-
-Mentre il motivo si carica, la pagina mostra un segnaposto invece di una scheda scritta a metà. Se il motivo non può essere caricato, la pagina propone di ricaricarlo, e un passo il cui nome è sconosciuto viene contrassegnato come tale invece di mostrare un campo vuoto. Su uno schermo stretto XML e spiegazione sono impilati invece di stare fianco a fianco.
 
 ## Cosa fare dopo
 

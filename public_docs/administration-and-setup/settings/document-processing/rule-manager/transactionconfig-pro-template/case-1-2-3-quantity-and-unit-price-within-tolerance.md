@@ -1,6 +1,8 @@
 # Caso 1, 2, 3: Quantità e prezzo unitario entro la tolleranza
 
-Lo scenario seguente illustra una mappatura configurata, non un modello predefinito di cui sia stata verificata la distribuzione. L’output effettivo, gli importi, i segni e i tipi di documento dipendono dalle regole e dalle espressioni `conflict_resolution` attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Qualsiasi nota di debito o di credito descritta è subordinata a tale configurazione; l’esempio non ne garantisce l’emissione automatica né la conformità legale.
+{% hint style="info" %}
+Questo è un esempio illustrativo di una mappatura configurata, non un comportamento predefinito. I risultati effettivi dipendono dalle regole attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Vedi la [panoramica](README.md).
+{% endhint %}
 
 ## Scenario:
 
@@ -8,7 +10,7 @@ Sia la quantità che il prezzo unitario sulla fattura rientrano in un intervallo
 
 ## Azione:
 
-Il sistema accetta i valori della fattura e calcola l'importo totale in base alla quantità fornita e al prezzo unitario.
+La mappatura di esempio accetta i valori della fattura e calcola l'importo totale in base alla quantità fornita e al prezzo unitario.
 
 ## Esempio:
 
@@ -35,17 +37,15 @@ Quantity Tolerance: ±2%
 Unit Price Tolerance: ±1%
 
 
-Poiché la quantità (101 unità) e il prezzo unitario ($10.05) rientrano entrambi nei livelli di tolleranza accettabili rispetto all'ordine di acquisto, il sistema:
+Poiché la quantità (101 unità) e il prezzo unitario ($10.05) rientrano entrambi nei livelli di tolleranza accettabili rispetto all'ordine di acquisto, la mappatura di esempio esegue quanto segue:
 
 
-1\. **Accetta i valori della fattura:** La quantità e il prezzo unitario sulla fattura vengono accettati come validi perché rientrano nei limiti di tolleranza definiti.
+1. **Accetta i valori della fattura:** La quantità e il prezzo unitario sulla fattura vengono accettati come validi perché rientrano nei limiti di tolleranza definiti.
 
-2\. **Calcola l'importo totale:** L'importo totale viene calcolato utilizzando i valori accettati:
+2. **Calcola l'importo totale:** L'importo totale viene calcolato utilizzando i valori accettati:
 
-• Total Amount = Quantity × Unit Price
+* Total Amount = Quantity × Unit Price
 
-• Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Total Amount = 101 units × $10.05 per unit = $1,015.05
 
-3\. **Elabora la fattura:** La fattura viene elaborata con l'importo totale di $1,015.05 e i record finanziari vengono aggiornati di conseguenza.
-
-Questo approccio garantisce che discrepanze minori che rientrano entro livelli di tolleranza accettabili non portino al rifiuto delle fatture o a ritardi nei pagamenti, snellendo così il processo finanziario.
+3. **Elabora la fattura:** La fattura viene elaborata con l'importo totale di $1,015.05 e i record finanziari vengono aggiornati di conseguenza.

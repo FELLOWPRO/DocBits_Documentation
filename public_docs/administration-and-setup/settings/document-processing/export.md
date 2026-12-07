@@ -1,45 +1,32 @@
 # Esportazione
 
-## Panoramica
-
-La pagina Esportazione mostra tutte le configurazioni di esportazione impostate, incluso se sono attive o inattive. Da qui, gli utenti possono:
-
-* Visualizzare e gestire le configurazioni di esportazione esistenti
-* Creare nuove connessioni di esportazione (ad es. verso **Infor**, **Infor & IDM**, **Webhook** o **SFTP**)
-* Modificare o eliminare configurazioni di esportazione esistenti
+Le esportazioni inviano i documenti approvati e i loro dati estratti a un sistema di destinazione: il tuo ERP, un archivio come Infor IDM, un file server o qualsiasi sistema che accetti un webhook. Qui definisci una o più configurazioni di esportazione per tipo di documento. Quale configurazione viene eseguita per un documento dipende dal suo tipo di documento e, facoltativamente, dalla sua sotto-organizzazione.
 
 ## Dove trovarlo
 
-Lo trovi in: **Impostazioni** → **Elaborazione documenti** → **Esportazione**
+**Impostazioni** → **Elaborazione documenti** → **Esportazione** (gruppo **Elaborazione documenti** della barra laterale).
 
 <figure><img src="../../../.gitbook/assets/s150-export_settings_menu_access-it.png" alt="Accesso alla configurazione delle esportazioni dalle impostazioni."><figcaption><p>Accesso alla configurazione delle esportazioni dalle impostazioni.</p></figcaption></figure>
 
-## **Utilizzo della pagina Esportazione**
+## L'elenco delle esportazioni
 
-Quando apri la pagina Esportazione, vedrai un elenco di tutte le configurazioni di esportazione esistenti.
+La pagina Esportazione mostra tutte le esportazioni configurate e se sono attive. Ogni riga mostra:
 
-Ogni riga nell'elenco mostra:
+* **Indicatore di stato**: verde significa che l'esportazione è attiva, rosso che è disattivata.
+* **Nome**: il nome della configurazione di esportazione.
+* **Tipo di documento**: il tipo di documento per cui è configurata l'esportazione.
+* **Sotto-organizzazione**: indicata se l'esportazione è limitata a una sotto-organizzazione.
+* **Metodo di esportazione**: dove viene inviato il documento (ad esempio Infor, IDM, SFTP).
+* **Azioni**: modificare, eliminare, oppure attivare/disattivare la configurazione.
 
-* **Indicatore di stato**
-  * **Verde** significa che l'esportazione è attiva
-  * **Rosso** significa che l'esportazione è disattivata
-* **Nome** – il nome della configurazione di esportazione
-* **Tipo di documento** – il tipo di documento per cui è configurata l'esportazione
-* **Sotto-organizzazione** – se l'esportazione è limitata a una sotto-organizzazione specifica
-* **Metodo di esportazione** – dove verrà inviato il documento (ad es. Infor, IDM, SFTP)
-* **Azioni** – pulsanti per **modificare, eliminare** o **attivare/disattivare** la configurazione
+### Regole per le esportazioni attive
 
-#### **Regole importanti per la configurazione dell'esportazione**
+Per ogni tipo di documento all'interno di un'organizzazione o sotto-organizzazione:
 
-Per ogni **tipo di documento** **all'interno di una data organizzazione o sotto-organizzazione**, si applicano le seguenti regole:
+* Puoi avere **una sola esportazione Infor attiva**.
+* Puoi avere **una sola esportazione non Infor attiva** (ad esempio Webhook o SFTP).
 
-* Puoi avere **solo un'esportazione Infor attiva**
-* Puoi avere **solo un'esportazione non-Infor attiva** (ad es. Webhook, SFTP)
-
-Tuttavia, è possibile avere:
-
-* **Un'esportazione Infor attiva** _e_ **un'esportazione non-Infor attiva** contemporaneamente per lo stesso tipo di documento
-* **Diverse configurazioni di esportazione per diverse sotto-organizzazioni** — ad esempio, un'esportazione Infor per la Sotto-Org A e un'altra esportazione Infor per la Sotto-Org B
+Puoi avere contemporaneamente un'esportazione Infor attiva e un'esportazione non Infor attiva per lo stesso tipo di documento. Puoi anche configurare esportazioni diverse per sotto-organizzazioni diverse, ad esempio un'esportazione Infor per la Sotto-Org A e un'altra per la Sotto-Org B.
 
 ## Attivazione dalla schermata di modifica
 
@@ -52,285 +39,177 @@ DocBits attiva o disattiva quindi la configurazione con lo stesso controllo usat
 
 <figure><img src="../../../.gitbook/assets/core2163-export-edit-active-toggle-it.png" alt="Schermata di modifica di una configurazione di esportazione con l'interruttore Attivo nel piè di pagina tra Annulla e Salva"><figcaption><p>L'interruttore Attivo accanto a Salva nella schermata di modifica della configurazione di esportazione.</p></figcaption></figure>
 
-## **Creazione di una nuova esportazione**
+## Creare una nuova esportazione
 
-Per creare una nuova esportazione:
-
-1. Clicca sul pulsante **"Nuovo"**.
+1. Seleziona **Nuovo**.
+2. Seleziona il **Tipo di esportazione** (vedi la tabella sotto).
+3. Compila i campi comuni e i campi specifici del tipo di esportazione.
+4. Salva la configurazione.
 
 <figure><img src="../../../.gitbook/assets/s150-export_create_new_button-it.png" alt="Bozza non salvata di una configurazione di esportazione."><figcaption><p>Bozza non salvata di una configurazione di esportazione.</p></figcaption></figure>
 
-2. Seleziona il **Tipo di esportazione** che vuoi configurare (ad es. Infor, IDM, SFTP).
-3. Compila i campi richiesti in base al tipo di esportazione.
-4. Salva la configurazione.
+## Quale tipo di esportazione mi serve?
 
-## Opzioni di esportazione
+| Tipo di esportazione | Usalo quando |
+| --- | --- |
+| **Webhook** | Un tuo sistema accetta documenti tramite un URL HTTP. |
+| **SFTP** | Consegni file a un server SFTP, eventualmente trasformati con un file XSLT. |
+| **SMB** | Consegni file a una condivisione di rete Windows, eventualmente trasformati con un file di mappatura JPL. |
+| **Infor Export to SFTP** | Invii l'output della mappatura Infor (IDM e BOD) a una cartella SFTP. |
+| **Infor IDM** | Archivi documenti in Infor IDM. |
+| **Infor ION** | Invii documenti a Infor tramite ION come BOD. |
+| **Infor IDM + ION BOD** | Archivi in IDM e invii un BOD tramite ION in un'unica configurazione. |
+| **Infor IDM + LN** | Archivi in IDM e registri in Infor ERP (LN) per CloudSuite. |
+| **Infor IDM + M3** | Archivi in IDM e registri in Infor M3 per CloudSuite. |
+| **Infor IDM + M3 (toml)** | Come sopra, ma la mappatura M3 è un file TOML (ad esempio creato con il rule manager). |
 
-#### Webhook
+## Campi comuni
 
-<details>
+Questi campi esistono in ogni tipo di esportazione:
 
-<summary>Webhook</summary>
+| Campo | Descrizione |
+| --- | --- |
+| **Title** | Nome della configurazione di esportazione, mostrato nell'elenco delle esportazioni. |
+| **Sub-Organization** (facoltativo) | Se vuoto, l'esportazione vale per l'organizzazione principale. Se selezionato, vale solo per quella sotto-organizzazione. |
+| **Document Type** | Il tipo di documento a cui si applica questa esportazione. |
+
+## Campi per tipo di esportazione
+
+### Webhook
 
 <figure><img src="../../../.gitbook/assets/prior-t006-it.png" alt="Bozza di configurazione dell’esportazione tramite Webhook."><figcaption><p>Bozza di configurazione dell’esportazione tramite Webhook.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **Export URL** | L'URL di destinazione a cui viene inviato il documento. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **Export URL** L'URL di destinazione dove il documento deve essere esportato.
-
-</details>
-
-#### SFTP
-
-<details>
-
-<summary>SFTP</summary>
+### SFTP
 
 <figure><img src="../../../.gitbook/assets/prior-t007-it.png" alt="Bozza di configurazione dell’esportazione tramite SFTP."><figcaption><p>Bozza di configurazione dell’esportazione tramite SFTP.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **Username** | Nome utente per il server SFTP. |
+| **Password** | Password dell'account SFTP. L'account deve avere accesso in scrittura alla cartella. |
+| **Server URL** | Nome host o indirizzo IP del server SFTP. |
+| **Port** | Porta del server SFTP. |
+| **Folder** | Percorso sul server in cui vengono caricati i documenti (ad esempio `/incoming/invoices/`). La cartella deve esistere ed essere scrivibile. |
+| **XSLT File (optional)** | Trasforma il formato di esportazione predefinito di DocBits. Usalo solo se il sistema ricevente richiede una struttura diversa. Lascialo vuoto se il formato predefinito è sufficiente. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **Nome utente** Il nome utente utilizzato per autenticarsi sul server SFTP.
-* **Password** La password corrispondente per l'account SFTP. Assicurati che l'account abbia accesso in scrittura alla cartella specificata.
-* **URL del server** Il nome host o l'indirizzo IP del server SFTP di destinazione.
-* **Porta** La porta utilizzata per connettersi al server SFTP.
-* **Cartella** Il percorso sul server SFTP dove i documenti devono essere caricati (ad es. `/incoming/invoices/`). Deve esistere ed essere scrivibile.
-*   **XSLT File (Opzionale)**
+**Impostazioni avanzate**
 
-    Il **file XSLT** permette la trasformazione del formato di esportazione predefinito di DocBits.
-
-    * **Quando usarlo:** Solo se il sistema ricevente richiede una struttura diversa o una formattazione specifica diversa da quella predefinita di DocBits.
-    * **Lasciarlo vuoto** se il formato di esportazione predefinito soddisfa i requisiti.
-
-**Impostazioni avanzate:**
-
-* **Modalità di esportazione del nome file** Specifica se il file esportato mantiene il nome file originale o viene rinominato usando l'ID documento DocBits.
-* **Includi cronologia documenti** Quando abilitato, il file esportato includerà la cronologia del documento basata sui log disponibili nella dashboard.
-
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/export_sftp_2.png)
+| Impostazione | Descrizione |
+| --- | --- |
+| **Filename Export Mode** | Se il file esportato mantiene il nome file originale o viene rinominato con l'ID documento DocBits. |
+| **Include Document History** | Se attivo, il file esportato include la cronologia del documento, basata sui log disponibili nella dashboard. |
 
 <figure><img src="../../../.gitbook/assets/prior-u016-it.png" alt="Opzioni avanzate non salvate dell’esportazione SFTP."><figcaption><p>Opzioni avanzate non salvate dell’esportazione SFTP.</p></figcaption></figure>
 
-</details>
-
-#### Esportazione Infor su SFTP
-
-<details>
-
-<summary>Esportazione Infor su SFTP</summary>
+### Infor Export to SFTP
 
 <figure><img src="../../../.gitbook/assets/prior-u017-it.png" alt="Bozza di esportazione tramite Infor SFTP."><figcaption><p>Bozza di esportazione tramite Infor SFTP.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **Folder** | Percorso sul server in cui vengono caricati i documenti (ad esempio `/incoming/invoices/`). La cartella deve esistere ed essere scrivibile. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **File di mappatura BOD** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
-* **Cartella** Il percorso sul server SFTP dove i documenti devono essere caricati (ad es. `/incoming/invoices/`). Deve esistere ed essere scrivibile.
-
-</details>
-
-#### **SMB**
-
-<details>
-
-<summary>SMB</summary>
+### SMB
 
 <figure><img src="../../../.gitbook/assets/prior-u018-it.png" alt="Bozza di esportazione tramite SMB; mantenere il protocollo previsto. L’etichetta PMI indica qui il protocollo SMB ed è una traduzione errata."><figcaption><p>Bozza di esportazione tramite SMB; mantenere il protocollo previsto. L’etichetta PMI indica qui il protocollo SMB ed è una traduzione errata.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **Username** | Nome utente per la condivisione SMB. |
+| **Password** | Password per l'autenticazione SMB. |
+| **Server URL** | Indirizzo del server SMB. |
+| **Port** | Porta della condivisione SMB. |
+| **Folder** | Percorso della cartella all'interno della condivisione in cui vengono salvati i documenti (ad esempio `/incoming/invoices/`). La cartella deve esistere ed essere scrivibile. |
+| **JPL Mapping File (optional)** | Trasforma i dati esportati prima che vengano scritti sulla condivisione. Usalo solo se i dati devono corrispondere a una formattazione esterna o alle aspettative del sistema. Lascialo vuoto se non serve alcuna trasformazione. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **Nome utente** Il nome utente utilizzato per connettersi alla condivisione SMB.
-* **Password** La password corrispondente per l'autenticazione SMB.
-* **URL del server** L'indirizzo del server SMB.
-* **Porta** Numero di porta utilizzato per accedere alla condivisione SMB.
-* **Cartella** Il percorso della cartella all'interno della condivisione SMB dove i documenti devono essere salvati (ad es. `/incoming/invoices/`). Deve esistere ed essere scrivibile.
-*   **JPL Mapping File (Opzionale)**
-
-    Il **file JPL** è utilizzato per definire una trasformazione dei dati esportati prima che vengano scritti sulla condivisione SMB.
-
-    * **Quando usarlo:** Solo quando i dati del documento esportato devono essere adattati per corrispondere alla formattazione esterna o alle aspettative del sistema.
-    * **Lasciarlo vuoto** se non è necessaria alcuna trasformazione.
-
-</details>
-
-#### **Infor IDM**
-
-<details>
-
-<summary>Infor IDM</summary>
+### Infor IDM
 
 <figure><img src="../../../.gitbook/assets/prior-u019-it.png" alt="Bozza di esportazione verso Infor IDM. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **Cloud / On-Prem toggle** | Cloud: selezionalo per Infor CloudSuite. On-Prem: selezionalo se Infor è self-hosted. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **Cloud / On-Prem Toggle** Un interruttore per indicare il tipo di distribuzione Infor:
-  * **Distribuzione cloud**: Seleziona questo se sei un cliente Infor CloudSuite.
-  * **On-Prem**: Seleziona questo se Infor è self-hosted.
-
-</details>
-
-#### **Infor ION**
-
-<details>
-
-<summary>Infor ION</summary>
+### Infor ION
 
 <figure><img src="../../../.gitbook/assets/prior-u020-it.png" alt="Bozza di esportazione verso Infor ION. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor ION. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **BOD Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **Cloud / On-Prem toggle** | Cloud: selezionalo per Infor CloudSuite. On-Prem: selezionalo se Infor è self-hosted. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura BOD** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
-* **Cloud / On-Prem Toggle** Un interruttore per indicare il tipo di distribuzione Infor:
-  * **Distribuzione cloud**: Seleziona questo se sei un cliente Infor CloudSuite.
-  * **On-Prem**: Seleziona questo se Infor è self-hosted.
-
-</details>
-
-#### Infor IDM + ION BOD
-
-<details>
-
-<summary>Infor IDM + ION BOD</summary>
+### Infor IDM + ION BOD
 
 <figure><img src="../../../.gitbook/assets/prior-u021-it.png" alt="Bozza di esportazione verso Infor IDM ION BOD. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM ION BOD. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **BOD Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md). |
+| **Cloud / On-Prem toggle** | Cloud: selezionalo per Infor CloudSuite. On-Prem: selezionalo se Infor è self-hosted. |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **File di mappatura BOD** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping BOD](../../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
-* **Cloud / On-Prem Toggle** Un interruttore per indicare il tipo di distribuzione Infor:
-  * **Distribuzione cloud**: Seleziona questo se sei un cliente Infor CloudSuite.
-  * **On-Prem**: Seleziona questo se Infor è self-hosted.
-
-</details>
-
-### Per i clienti Infor CloudSuite
-
-#### Infor IDM + LN
-
-<details>
-
-<summary>Infor IDM + LN</summary>
+### Infor IDM + LN (CloudSuite)
 
 <figure><img src="../../../.gitbook/assets/prior-u022-it.png" alt="Bozza di esportazione verso Infor IDM LN. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM LN. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **LN Mapping File** | Seleziona un file di mappatura dal file manager. Vedi l'[Esempio di mappatura LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/). |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **File di mappatura LN** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta l'Esempio di Mapping LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/)
-
-</details>
-
-#### Infor IDM + M3
-
-<details>
-
-<summary>Infor IDM + M3</summary>
+### Infor IDM + M3 (CloudSuite)
 
 <figure><img src="../../../.gitbook/assets/prior-u023-it.png" alt="Bozza di esportazione verso Infor IDM M3. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM M3. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 Mapping File** | Seleziona un file di mappatura dal file manager. Vedi l'[Esempio di mappatura M3](../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md). |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **File di mappatura M3** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta l'Esempio di Mapping M3](../../../infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
-
-</details>
-
-#### Infor IDM + M3 (toml)
-
-<details>
-
-<summary>Infor IDM + M3 (toml)</summary>
+### Infor IDM + M3 (toml) (CloudSuite)
 
 <figure><img src="../../../.gitbook/assets/prior-u024-it.png" alt="Bozza di esportazione verso Infor IDM M3 con TOML. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM M3 con TOML. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
-**Descrizione dei campi**
+| Campo | Descrizione |
+| --- | --- |
+| **ION Mapping File** | Seleziona un file di mappatura dal file manager. |
+| **IDM Mapping File** | Seleziona un file di mappatura dal file manager. Vedi la [Guida alla mappatura IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md). |
+| **M3 toml Mapping File** | Seleziona un file di mappatura dal file manager, oppure usa l'opzione **Select TOML** per usare un file TOML creato con il rule manager. Vedi la [Guida al Rule Manager](rule-manager/README.md). |
 
-* **Titolo** Il nome della configurazione di esportazione. Apparirà nell'elenco delle esportazioni.
-* **Sotto-organizzazione** _(opzionale)_ Un menu a tendina con tutte le sotto-organizzazioni disponibili.
-  * Se lasciato vuoto: si applica all'organizzazione principale.
-  * Se selezionato: l'esportazione si applicherà solo alla sotto-organizzazione scelta.
-* **Tipo di documento** Menu a tendina che elenca tutti i tipi di documento disponibili. Questo determina a quale tipo di documento si applica questa configurazione di esportazione.
-* **File di mappatura ION** Seleziona un file di mapping dal file manager.
-* **File di mappatura IDM** Seleziona un file di mapping dal file manager. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Mapping IDM](../../../infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
-* **File di mappatura M3 TOML** Seleziona un file di mapping dal file manager o usa l'opzione seleziona Toml per usare un toml creato con il gestore delle regole. [Hai bisogno di aiuto per crearne uno? Consulta la Guida al Gestore delle Regole](rule-manager/)
-
-</details>
-
-
-## Video tutorial: Configurare e testare l’esportazione verso l’ERP
+## Video tutorial: configurare e testare l'esportazione verso l'ERP
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/it.mp4" %}
-Configurare e testare l’esportazione verso l’ERP
+Configurare e testare l'esportazione verso l'ERP
 {% endembed %}
 
 [Guarda con sottotitoli e capitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/erp-export-admin/v1/it.html)
 
-Alcune etichette native possono rimanere in un’altra lingua. Gli identificatori tecnici dei campi sono conservati.
+Il video usa una configurazione di test dedicata con fatture sintetiche e un destinatario di prova che non effettua registrazioni in un ERP di produzione. Alcune etichette native del prodotto possono rimanere in un'altra lingua; gli identificatori tecnici dei campi sono conservati.
 
-Utilizzo una configurazione e un tipo di documento dedicati al test. Le fatture contengono dati fittizi. Il destinatario di prova verifica la trasmissione, senza effettuare registrazioni in un ERP di produzione. Non modifico le altre integrazioni.
+### Passaggi mostrati nel video
 
-Nella configurazione di esportazione, controllo il tipo di documento, l'organizzazione e il tipo di esportazione. Questo esempio utilizza Generic API nel cloud. Le credenziali JSON e la mappatura dei campi TOML sono file separati. Nei progetti reali, il sistema di destinazione, le autorizzazioni e la sottorganizzazione devono corrispondere al processo previsto.
+1. Nella configurazione di esportazione, controlla il tipo di documento, l'organizzazione e il tipo di esportazione. L'esempio usa un'esportazione API generica nel cloud. Le credenziali (JSON) e la mappatura dei campi TOML sono file separati.
+2. Carica il file di mappatura TOML corretto e salva la configurazione. Riaprila per verificare che la modifica sia stata salvata.
+3. Torna alla fattura con l'esportazione non riuscita e riavvia l'esportazione una sola volta. Attendi la fine dell'elaborazione; la sola accettazione della richiesta non dimostra che la trasmissione sia riuscita.
+4. Verifica che DocBits mostri la fattura come completata e che la ricevuta del destinatario corrisponda alla fattura (numero di fattura, fornitore, importo, valuta).
 
-<figure><img src="../../../.gitbook/assets/admin-configuration-it-recovery-export-v1.png" alt="Configurazione di esportazione limitata al tipo di documento di formazione"><figcaption><p>Configurazione di esportazione limitata al tipo di documento di formazione</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/admin-configuration-it-recovery-export-v1.png" alt="Configurazione di esportazione limitata al tipo di documento di formazione"><figcaption><p>Configurazione di esportazione limitata al tipo di documento di formazione.</p></figcaption></figure>
 
-Nella mappatura corretta, il campo DocBits invoice_id fornisce il numero di fattura inviato al destinatario di prova. Sono associati anche il fornitore, l’importo totale e la valuta. Questo test controlla i dati di intestazione. Le righe di fattura e la registrazione nell’ERP richiedono verifiche aziendali separate per ogni progetto.
+<figure><img src="../../../.gitbook/assets/admin-receipt-it-recovery-export-v1.png" alt="Ricezione presso il destinatario di test; nessuna registrazione nell'ERP"><figcaption><p>Ricevuta presso il destinatario di test. Una ricevuta conferma la trasmissione, non una registrazione nell'ERP.</p></figcaption></figure>
 
-Carico il file TOML corretto e salvo la configurazione. Poi la riapro e verifico che la modifica sia stata salvata. Le credenziali di test restano invariate; quelle di produzione non devono comparire nella registrazione.
-
-Torno alla fattura di test con errore di esportazione e riavvio l'esportazione esattamente una volta. Attendo che il processo sia concluso. La sola accettazione della richiesta non dimostra che la trasmissione sia riuscita.
-
-DocBits mostra ora la fattura come completata. Inoltre, controllo la conferma di ricezione del destinatario di prova. Il numero di fattura, il fornitore, l’importo e la valuta coincidono con la fattura di test. L’autenticazione e la trasmissione sono riuscite. Il destinatario di prova non conferma alcuna registrazione nell’ERP.
-
-<figure><img src="../../../.gitbook/assets/admin-receipt-it-recovery-export-v1.png" alt="Ricezione effettiva presso il destinatario di test; nessuna registrazione nell’ERP"><figcaption><p>Ricezione effettiva presso il destinatario di test; nessuna registrazione nell’ERP</p></figcaption></figure>
+{% hint style="info" %}
+Nel video, il numero di fattura inviato al destinatario deriva dal campo DocBits `invoice_id`. Il test riguarda solo i dati di intestazione. Le righe di fattura e le registrazioni nell'ERP richiedono verifiche aziendali separate per ogni progetto. Nei progetti reali, il sistema di destinazione, le autorizzazioni e la sotto-organizzazione devono corrispondere al processo previsto.
+{% endhint %}

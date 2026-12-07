@@ -1,5 +1,9 @@
 # SPAYD / Short Payment Descriptor (Ceco)
 
+{% hint style="info" %}
+Questa pagina è un riferimento per i nomi dei campi estratti, che vengono restituiti nella risposta API del documento. È utile soprattutto per i partner di integrazione e per la mappatura dei campi nelle esportazioni e nella validazione.
+{% endhint %}
+
 ## Panoramica
 
 **SPAYD** (Short Payment Descriptor), noto anche come **SPD**, è il QR code di pagamento standard definito dall'Associazione Bancaria Ceca. Viene stampato su praticamente ogni fattura aziendale ceca ed è utilizzato parzialmente anche in Slovacchia. DocBits decodifica i payload SPAYD e restituisce l'istruzione di pagamento completa — inclusi i simboli specifici cechi (variable, specific, constant) — nella risposta API del documento.
@@ -7,12 +11,6 @@
 ### Panoramica della funzione
 
 Un payload SPAYD è una lista di coppie chiave:valore separate da asterischi. I valori sono percent-encoded, quindi i nomi di destinatari e messaggi in UTF-8 vengono preservati. DocBits supporta la variante comune `ACC` (IBAN più BIC opzionale, separati da `+`), `ALT-ACC` (IBAN alternativi, separati da virgole) e preserva tutte le chiavi specifiche di fornitori sconosciuti in un campo dedicato (`spayd_raw_pairs`), in modo che i consumatori a valle non perdano dati.
-
-#### Vantaggi principali
-
-* **Copertura completa dei pagamenti cechi**: IBAN/BIC e i simboli VS/SS/KS vengono estratti in campi dedicati.
-* **Sicuro in Unicode**: nomi di destinatari e messaggi UTF-8 percent-encoded viaggiano integri.
-* **Compatibile in avanti**: le chiavi sconosciute sono preservate in `spayd_raw_pairs`.
 
 ***
 
@@ -57,17 +55,6 @@ Tutti i campi utilizzano il prefisso `spayd_`:
 }
 ```
 
-***
-
 ### Come abilitare la funzione
 
-Il parsing SPAYD è coperto dall'interruttore generale **Estrazione di codici a barre / QR** — non è richiesta alcuna configurazione specifica dello standard.
-
-1. **Aprire Impostazioni**:
-   * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** e poi **Modulo**.
-2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   * Spostare il cursore per abilitarla.
-
-Per l'elenco completo degli standard di QR code di pagamento, consultare la [pagina di Panoramica](./README.md).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).

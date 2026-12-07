@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-it.png" alt="Impostazioni del calcolo della data di scadenza"><figcaption><p>Impostazioni del calcolo della data di scadenza</p></figcaption></figure>
 
-La pagina **Calcolo della data di scadenza** (**Elaborazione dei documenti → Calcolo della data di scadenza**) controlla come DocBits calcola le date di scadenza delle fatture, le date di scadenza dello sconto (Skonto) e le condizioni di pagamento a partire dai codici delle condizioni di pagamento trovati sulle fatture.
+La pagina **Calcolo della data di scadenza** (**Settings → Document Processing → Due Date Calculation**) controlla come DocBits calcola le date di scadenza delle fatture, le date di scadenza dello sconto (Skonto) e le condizioni di pagamento a partire dai codici delle condizioni di pagamento trovati sulle fatture. Ad esempio, il codice `N30` significa netto 30 giorni; l'impostazione dei fine settimana qui sotto decide poi cosa succede se la data risultante è un sabato o una domenica. La data di scadenza dello sconto segue la stessa logica a partire dalle condizioni di sconto (uno sconto, o *Skonto*, è una riduzione del prezzo per il pagamento anticipato).
 
 La scheda **Invoice Due Date Calculation** raccoglie le impostazioni generali. Usa **Salva** nella sua intestazione per memorizzare le modifiche. Più in basso ci sono le tabelle delle condizioni di sconto e di pagamento e un riferimento dei formati supportati.
 
@@ -26,19 +26,17 @@ Scegli la **Gestione dei fine settimana** per controllare come viene rettificata
 
 ### Codice di assegnazione contabilità fornitori (AP)
 
-Associa le condizioni di pagamento del fornitore ai codici di assegnazione AP per l'instradamento automatizzato delle fatture selezionando il **campo del codice di assegnazione AP**.
+Seleziona il **campo del codice di assegnazione AP** per compilare il codice di assegnazione AP della fattura a partire dalle condizioni di pagamento del fornitore. Il codice può poi essere usato per instradare automaticamente le fatture, ad esempio verso approvatori o gruppi di contabilità fornitori diversi, a seconda delle condizioni di pagamento.
 
 ## Sostituzioni delle condizioni di sconto
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-it.png" alt="Sostituzioni delle condizioni di sconto"><figcaption><p>Sostituzioni delle condizioni di sconto</p></figcaption></figure>
-
-Usa le **Sostituzioni delle condizioni di sconto** per associare un prefisso specifico a una percentuale di sconto e a un numero di giorni. Fai clic su **Aggiungi associazione** per aggiungere una riga con **Prefisso**, **Percentuale** e **Giorni**. Per modificare o eliminare un’associazione esistente, usa il menu (⋮) a fine riga.
+Usa le **Sostituzioni delle condizioni di sconto** per definire un significato tuo per un codice di sconto. Un **Prefisso** è l'inizio del codice così come compare sulla fattura. L'associazione assegna a questo prefisso una percentuale di sconto e un numero di giorni, al posto della lettura standard del codice (vedi Formati supportati). Fai clic su **Aggiungi associazione** per aggiungere una riga con **Prefisso**, **Percentuale** e **Giorni**. Per modificare o eliminare un’associazione esistente, usa il menu (⋮) a fine riga.
 
 ## Sostituzioni dei termini di pagamento
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-it.png" alt="Sostituzioni dei termini di pagamento"><figcaption><p>Sostituzioni dei termini di pagamento</p></figcaption></figure>
 
-Usa le **Sostituzioni dei termini di pagamento** per associare un codice di condizione di pagamento a un tipo di termine, a un numero di giorni e a una descrizione. Fai clic su **Aggiungi associazione** per aggiungere una riga e usa il menu (⋮) a fine riga per modificarla o eliminarla.
+Usa le **Sostituzioni dei termini di pagamento** per definire un significato tuo per un codice di condizione di pagamento, ad esempio un codice specifico di un fornitore. Una riga assegna al codice un tipo di termine, un numero di giorni e una descrizione. Fai clic su **Aggiungi associazione** per aggiungere una riga e usa il menu (⋮) a fine riga per modificarla o eliminarla.
 
 ## Formati supportati
 

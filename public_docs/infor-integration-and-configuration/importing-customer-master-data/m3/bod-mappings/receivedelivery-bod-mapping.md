@@ -1,2 +1,0 @@
-# Mappage BOD ReceiveDelivery
-

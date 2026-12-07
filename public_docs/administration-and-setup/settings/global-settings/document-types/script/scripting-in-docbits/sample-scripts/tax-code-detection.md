@@ -4,9 +4,13 @@
 
 Automatycznie określa prawidłowy kod podatkowy na podstawie pełnego tekstu dokumentu oraz kwot podatku/netto. Wykrywa scenariusze odwrotnego obciążenia, faktury wolne od podatku i oblicza stawkę podatkową w celu przypisania odpowiedniego kodu (np. S1 dla 19%, S2 dla 7%).
 
+## Zanim go użyjesz
+
+Kody podatkowe `RC`, `Z0`, `S1`, `S2` i `S3` oraz stawki 19 % i 7 % to przykłady (stawki to niemiecka stawka podstawowa i obniżona). Zastąp je kodami podatkowymi swojego systemu ERP i stawkami swojego kraju. Obliczona stawka jest zaokrąglana do pełnego procentu, więc stawka taka jak 18,6 % jest traktowana jak 19 %.
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Reguła 3: Oblicz stawkę podatkową z kwot
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # pełny procent
+    if tax_rate == 19:   # przykład: niemiecka stawka podstawowa
         set_field_value(document_data, "tax_code", "S1")    # Stawka standardowa
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Stawka obniżona

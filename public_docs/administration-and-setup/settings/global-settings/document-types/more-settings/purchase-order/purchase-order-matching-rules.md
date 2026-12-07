@@ -2,7 +2,9 @@
 
 ## Konfigurowanie reguł uzgadniania zamówień i tolerancji
 
-Prezentacja otwiera typ dokumentu faktura, sprawdza opublikowaną wersję reguł i tworzy nieaktywną wersję roboczą. Wyjaśnia typy reguł, priorytet w danym etapie dopasowania, kolumny porównania, podstawę ilości, tryby i obliczanie tolerancji. Zapisywana jest wyłącznie wersja robocza samouczka; aktywna wersja i tolerancje globalne pozostają bez zmian. Obliczenie z pięcioma procentami jest przykładem, a nie zmianą aktywnej tolerancji.
+Zasady dopasowywania zamówień zakupu decydują, jak linie faktury są parowane z liniami zamówienia zakupu i jak bardzo wartości mogą się różnić, zanim linia zostanie uznana za niezgodną. Dobrze dostrojone zasady zwiększają odsetek dokumentów dopasowywanych automatycznie; zbyt luźne zasady mogą sparować niewłaściwe linie. Zmiany wprowadza się w wersji roboczej i wchodzą w życie dopiero po aktywowaniu nowej wersji, więc możesz je przygotować i sprawdzić bez wpływu na dokumenty w obiegu.
+
+Film prowadzi przez stronę zasad i obliczenie tolerancji. Obliczenie z pięcioma procentami jest tylko przykładem.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/pl.mp4" %}
 
@@ -15,7 +17,7 @@ Dopasowywanie Zamówień Zakupu (PO) to kluczowy proces zapewniający spójnoś�
 Ta strona konfiguracji służy do definiowania i zarządzania zasadami, które określają _jak_ pozycje zamówienia PO są dopasowywane do odpowiadającego dokumentu przychodzącego (Faktura, Potwierdzenie Zamówienia).
 
 {% hint style="info" %}
-**Wymaganie wstępne:** zasady dopasowywania są używane tylko wtedy, gdy **Serwer dopasowania PO** jest włączony dla typu dokumentu (Settings → Document Types → More Settings → Zamówienie zakupu). Przy wyłączonym przełączniku DocBits dopasowuje za pomocą wbudowanego mechanizmu (ilość, cena jednostkowa, numer pozycji, numer zamówienia) i ignoruje zestaw zasad.
+**Wymaganie wstępne:** zasady dopasowywania są używane tylko wtedy, gdy **Serwer dopasowania PO** jest włączony dla typu dokumentu (Settings → Document Processing → Document Types → More Settings → Zamówienie zakupu). Przy wyłączonym przełączniku DocBits dopasowuje za pomocą wbudowanego mechanizmu (ilość, cena jednostkowa, numer pozycji, numer zamówienia) i ignoruje zestaw zasad.
 {% endhint %}
 
 ***
@@ -38,7 +40,7 @@ U góry strony znajdują się trzy przyciski:
 * **Zapisz zasady** zapisuje zmiany w wersji roboczej, którą edytujesz.
 * **Konfiguruj wersjonowanie** otwiera historię wersji. Zobacz Wersje i wersje robocze.
 
-Pod przyciskami pojawia się informacja **Read Only**, gdy oglądasz opublikowaną wersję: *To jest opublikowana wersja i nie można jej edytować. Sklonuj jako wersję roboczą, aby wprowadzić zmiany.* Poniżej znajdują się karta **Ustawienia globalne (Zasady podstawowe)** i **Lista zasad**. Wybierz zasadę na liście, aby skonfigurować ją w obszarze **Konfiguracja reguł** pod listą.
+Pod przyciskami pojawia się informacja **Read Only**, gdy oglądasz opublikowaną wersję: *To jest opublikowana wersja i nie można jej edytować. Sklonuj jako wersję roboczą, aby wprowadzić zmiany.* Poniżej znajdują się karta **Ustawienia globalne (Zasady podstawowe)** i **Lista zasad**. Wybierz zasadę na liście, aby skonfigurować ją w obszarze **Konfiguracja reguł** pod listą. Każdy wiersz zasady ma przełącznik **Active** oraz menu wiersza z opcjami **Duplicate** i **Delete**. Przyciski zamykania nad panelami bocznymi (**Hide Images**, **Hide Comparison Images**) ukrywają przykładowe obrazy dokumentu obok konfiguracji zasady, dzięki czemu konfiguracja zajmuje całą szerokość.
 
 ***
 
@@ -54,7 +56,7 @@ Te ustawienia ustanawiają ramy, które mają zastosowanie do wszystkich zasad d
   * **Zależność:** Określa podstawę dla wszystkich zasad dopasowywania, które uwzględniają ilość w kryteriach porównania.
 * **Ustawienie:** Tolerancja standardowa (Domyślna tolerancja)
   * **Cel:** Określa, jak bardzo wartość numeryczna w dokumencie może się różnić od wartości zamówienia i nadal być uznana za dopasowanie. Kompensuje różnice zaokrągleń. Dotyczy **każdej kolumny numerycznej** z włączoną opcją "Zezwól na tolerancję" — zarówno ilości, jak i ceny jednostkowej.
-  * **Dopuszczalna wartość:** Liczba dziesiętna. Czy jest odczytywana jako **wartość bezwzględna** (0.005 = odchylenie do 0.005 w porównywanej ilości lub cenie) czy jako **procent** (0.5 = 0,5 % wartości porównywanej) jest ustawiane przez **typ tolerancji** zestawu zasad (`value` lub `percent`; nowe zestawy używają `value`). Tolerancje dla poszczególnych pozycji (zobacz [Ustawienia tolerancji](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) nadpisują standardową tolerancję dla tej pozycji.
+  * **Dopuszczalna wartość:** Liczba dziesiętna. Czy jest odczytywana jako **wartość bezwzględna** (0.005 = odchylenie do 0.005 w porównywanej ilości lub cenie) czy jako **procent** (0.5 = 0,5 % wartości porównywanej) jest ustawiane przez **typ tolerancji** zestawu zasad (wartość bezwzględna lub procent; nowe zestawy używają wartości bezwzględnej). Tolerancje dla poszczególnych pozycji (zobacz [Ustawienia tolerancji](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) nadpisują standardową tolerancję dla tej pozycji.
   * **Zależność:** Dotyczy zasad używających pól numerycznych do dopasowania i mających włączoną opcję "Zezwól na tolerancję".
 * **Ustawienie:** Włącz awaryjne dopasowanie pojedyncze
   * **Cel:** Po włączeniu ostatnia pozostała niedopasowana pozycja zamówienia jest dopasowywana automatycznie, nawet jeśli numer dowodu dostawy jest inny. Dopasowanie jest oznaczane jako niezgodność do Twojej weryfikacji.
@@ -86,7 +88,7 @@ Ten szczegółowy obszar konfiguracji definiuje konkretną logikę i kryteria dl
 
 #### Parametry bazowe
 
-* **Typ reguły:** Określa krotność dopasowania.
+* **Typ reguły:** Określa, ile linii jest ze sobą dopasowywanych: jedna do jednej, kilka do jednej albo cała suma.
 
 | Typ reguły | Co robi | Typowe zastosowanie |
 | ---------- | ------- | ------------------- |
@@ -128,9 +130,10 @@ To jest podstawowa definicja logiki zasady, określająca, które pola muszą si
 1. Definiowanie kolumn do porównania:
    * **Kolumny PO:** Pole pobierane z danych Zamówienia Zakupu (np. numer linii).
    * **Wyodrębnione kolumny tabeli:** Odpowiadające pole wyodrębnione lub sparsowane z dokumentu przychodzącego (Faktura/Potwierdzenie Zamówienia) (np. `POSITION`).
-2. **Typ porównania:** Określa charakter wymaganego dopasowania (np. Tt dla porównania tekstowego/stringowego, wymagającego dokładnego dopasowania znak po znaku; # dla porównania numerycznego).
+2. **Typ porównania:** Określa charakter wymaganego dopasowania (porównanie tekstowe wymaga dokładnego dopasowania znak po znaku; porównanie numeryczne porównuje liczby i może używać tolerancji).
 3. **Zezwól na tolerancję:** Dla pól numerycznych (ilość, cena) włączenie tej opcji nakazuje systemowi zastosować wcześniej zdefiniowaną globalną tolerancję standardową. Jeśli ta opcja _nie_ jest włączona dla pola numerycznego, wartości muszą się dokładnie zgadzać.
-4. **Ignoruj w przypadku dopasowania ręcznego:** Jeśli zaznaczone, to kryterium jest łagodniejsze podczas ręcznej interwencji. Przydatne dla pól takich jak opisy lub odniesienia wewnętrzne, które mogą się nieznacznie różnić, pozwalając użytkownikowi na pominięcie drobnych, niekrytycznych rozbieżności.
+4. **Allow Mismatch:** Przełącznik w każdym wierszu kolumny, z ikoną informacji, która wyjaśnia go w produkcie. Łagodzi porównanie dla tej kolumny. Nie można go włączyć dla kolumn identyfikatorów pozycji ani dla agregujących strategii dopasowania (**aggregate** i **aggregate within tolerance**), ponieważ one określają, które linie należą do siebie.
+5. **Ignoruj w przypadku dopasowania ręcznego:** Jeśli zaznaczone, to kryterium jest łagodniejsze podczas ręcznej interwencji. Przydatne dla pól takich jak opisy lub odniesienia wewnętrzne, które mogą się nieznacznie różnić, pozwalając użytkownikowi na pominięcie drobnych, niekrytycznych rozbieżności.
 
 **Które kolumny można porównywać**
 
@@ -178,7 +181,7 @@ DocBits przechodzi przez pięć etapów od góry do dołu. Każdy etap ma do trz
 | 4. Single mismatch validation | Stosuje zasady pojedynczego dopasowania ponownie, z pominięciem ceny jednostkowej. |
 | 5. Fallback logic | Łączy ostatnią linię zamówienia z ostatnią linią tabeli, gdy po każdej stronie pozostała dokładnie jedna linia. |
 
-Pod wykresem panel wymienia reguły każdego etapu według priorytetu, wraz z kolumnami, które każda reguła porównuje. Uwaga u góry informuje, skąd pochodzą tolerancje: z zestawu reguł lub, gdy `CUSTOM_RANGE_FOR_PO_TOLERANCE` jest włączone, z [ustawień typu dokumentu](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Pod wykresem panel wymienia reguły każdego etapu według priorytetu, wraz z kolumnami, które każda reguła porównuje. Uwaga u góry informuje, skąd pochodzą tolerancje: z zestawu reguł lub, gdy atrybut typu dokumentu `CUSTOM_RANGE_FOR_PO_TOLERANCE` jest włączony (ustawienie administratora, dzięki któremu tolerancje ceny jednostkowej i ilości pochodzą z typu dokumentu), z [ustawień typu dokumentu](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-pl.png" alt="Lista reguł według priorytetu dla każdego etapu z porównywanymi kolumnami, tolerancją i opcjami reguły"><figcaption><p>Pod wykresem: reguły każdego etapu z porównywanymi kolumnami, tolerancją oraz opcjami Automatyczne dopasowanie, Dopasowanie ręczne i Awaryjny.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ Zasady dopasowywania są wersjonowane. Możesz edytować tylko **wersję robocz�
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-pl.png" alt="Historia wersji z wersją roboczą, zatwierdzoną i aktywną"><figcaption><p>Historia wersji ze wszystkimi wersjami zestawu reguł.</p></figcaption></figure>
 
-Każda wersja pokazuje swój numer, datę i godzinę oraz status, na przykład **Projekt** lub **Zatwierdzony**. Menu wersji oferuje dostępne dla niej akcje. Aby zmienić domyślny zestaw reguł, najpierw go sklonuj: otwórz **Konfiguruj wersjonowanie** i wybierz **Klonuj jako wersję roboczą** z opcji karty wersji. Edytuj wersję roboczą, kliknij **Stosować** przy każdej zmienionej zasadzie i **Zapisz zasady**. Zmienione zasady zaczynają obowiązywać po aktywowaniu wersji.
+Każda wersja pokazuje swój numer, datę i godzinę oraz status, na przykład **Projekt** lub **Zatwierdzony**. Menu wersji oferuje **Zatwierdź**, **Aktywuj** lub **Dezaktywuj**, **Klonuj jako wersję roboczą**, **Resetuj do ustawień domyślnych** i, tam gdzie to dozwolone, **Usuń**. Aby zmienić domyślny zestaw reguł, najpierw go sklonuj: otwórz **Konfiguruj wersjonowanie** i wybierz **Klonuj jako wersję roboczą** z opcji karty wersji. Edytuj wersję roboczą, kliknij **Stosować** przy każdej zmienionej zasadzie i **Zapisz zasady**. Zmienione zasady zaczynają obowiązywać po aktywowaniu wersji.

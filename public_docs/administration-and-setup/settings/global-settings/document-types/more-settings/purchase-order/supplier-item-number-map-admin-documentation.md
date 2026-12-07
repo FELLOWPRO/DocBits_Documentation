@@ -1,43 +1,34 @@
-# Mapa numerów przedmiotów dostawcy - dokumentacja administracyjna
+# Mapa numerów pozycji dostawcy
 
-## **Przegląd**
+## Przegląd
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+**Supplier Item Number Map** to tabela przypisań między Twoimi wewnętrznymi numerami pozycji a numerami pozycji, których dostawca używa dla tego samego produktu. DocBits wykorzystuje te przypisania podczas dopasowywania zamówień zakupu, dzięki czemu linię faktury z numerem pozycji dostawcy można dopasować do linii zamówienia zakupu z Twoim numerem pozycji. Jako administrator możesz przeglądać tabelę i usuwać nieprawidłowe przypisania.
 
-Jako administrator masz możliwość przeglądania i zarządzania mapowaniami między wewnętrznymi numerami przedmiotów a numerami przedmiotów dostawcy. Ta funkcja zapewnia, że niezgodności między Twoim systemem a systemami dostawców są obsługiwane efektywnie. Możesz przeglądać, edytować i usuwać niepoprawne mapowania, aby utrzymać dokładność danych.
+## Gdzie to znaleźć
 
-<figure><img src="../../../../../../.gitbook/assets/supplier_item_number_map_interface.png" alt=""><figcaption></figcaption></figure>
+Przejdź do **Settings → Document Processing → Document Types**, wybierz ikonę koła zębatego (**More Settings**) na karcie typu dokumentu i przewiń do karty **Supplier Item Number Map** na końcu strony, pod ustawieniami Purchase Order.
 
-**Dostęp do mapy numerów przedmiotów dostawcy**
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-pl.png" alt="Tabela Supplier Item Number Map"><figcaption><p>Supplier Item Number Map w ustawieniach typu dokumentu.</p></figcaption></figure>
 
-1. **Przejdź do Ustawień:**
-   * Przejdź do sekcji **Ustawienia** w swoim panelu administracyjnym.
-2. **Dostęp do Typów dokumentów:**
-   * W sekcji **Ustawienia** wybierz **Typy dokumentów**.
-3. **Więcej ustawień:**
-   * Kliknij **Więcej ustawień**, aby uzyskać dostęp do dodatkowych opcji konfiguracyjnych.
-4. **Mapa numerów przedmiotów dostawcy:**
-   * W sekcji **Więcej ustawień** znajdziesz tabelę **Mapa numerów przedmiotów dostawcy**. Tabela ta zawiera wszystkie aktualne mapowania między Twoimi wewnętrznymi numerami przedmiotów a odpowiadającymi im numerami przedmiotów dostawcy.
+## Tabela
 
-## **Zarządzanie mapowaniami numerów przedmiotów**
+| Kolumna | Znaczenie |
+| --- | --- |
+| **Supplier ID** | Identyfikator dostawcy. |
+| **Item Number** | Twój wewnętrzny numer pozycji. |
+| **Supplier Item Number** | Numer pozycji, którego dostawca używa dla tego samego produktu. |
+| **Action** | Usunięcie przypisania (ikona kosza). |
 
-1. **Przeglądanie mapowań:**
-   * Tabela wyświetla następujące kolumny:
-     * **ID dostawcy:** Unikalny identyfikator dostawcy.
-     * **Numer przedmiotu:** Twój wewnętrzny numer przedmiotu dla produktu.
-     * **Numer przedmiotu dostawcy:** Odpowiadający numer przedmiotu używany przez dostawcę.
-     * **Akcja:** Opcje zarządzania mapowaniami.
-2. **Usuwanie niepoprawnych mapowań:**
-   * Jeśli zidentyfikujesz niepoprawne mapowanie, możesz je usunąć, klikając ikonę kosza (🗑) w kolumnie **Akcja**.
-   * Pojawi się okno potwierdzenia, aby upewnić się, że chcesz usunąć mapowanie.
-3. **Edycja mapowań:**
-   * (Jeśli dotyczy) Możesz również mieć możliwość edytowania istniejących mapowań, aby skorygować wszelkie niezgodności. Może to obejmować kliknięcie numeru przedmiotu lub dostawcy, aby wprowadzić zmiany.
+Użyj pola wyszukiwania nad tabelą (**Search by column**), aby znaleźć wpis według ID dostawcy, numeru pozycji lub numeru pozycji dostawcy.
 
-## **Przykładowy przepływ pracy**
+## Usuwanie nieprawidłowego przypisania
 
-1. **Identyfikacja niezgodności:**
-   * Regularnie przeglądaj **Mapę numerów przedmiotów dostawcy**, aby zidentyfikować wszelkie niezgodności lub niepoprawne mapowania.
-2. **Usuwanie niepoprawnych mapowań:**
-   * W przypadku jakichkolwiek niepoprawnych mapowań kliknij ikonę kosza, aby je usunąć.
-3. **Ponowne wprowadzenie poprawnych mapowań:**
-   * Upewnij się, że poprawne mapowania są wprowadzane ręcznie podczas następnej transakcji lub poprzez edytowanie istniejących wpisów, jeśli system to wspiera.
+1. Znajdź wpis za pomocą pola wyszukiwania.
+2. Kliknij ikonę kosza w kolumnie **Action**.
+3. Potwierdź komunikat.
+
+Tabeli nie można edytować w miejscu. Usuń przypisanie, gdy jest błędne, ponieważ nieprawidłowe przypisanie może prowadzić do dopasowania linii do niewłaściwej pozycji. Sprawdzaj tabelę, gdy dostawca zmienia numerację swoich pozycji.
+
+{% hint style="warning" %}
+Usunięcia wpisu nie można cofnąć z poziomu tej tabeli. Przed potwierdzeniem sprawdź ID dostawcy i oba numery pozycji.
+{% endhint %}

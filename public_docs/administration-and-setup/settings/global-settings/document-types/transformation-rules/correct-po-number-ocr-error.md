@@ -4,7 +4,7 @@ Trzecim znakiem `06O123` jest **litera O**. Jeżeli ekstrakcja zwraca `060123`, 
 
 ## Konfigurowanie poprawki prefiksu
 
-1. Otwórz **Ustawienia → Typy dokumentów → koło zębate → Reguły transformacji → Zarządzaj regułami transformacji**. Administrator organizacji musi włączyć funkcję dla wybranego typu.
+1. Otwórz **Settings → Document Processing → Document Types → koło zębate → Reguły transformacji → Zarządzaj regułami transformacji**. Administrator organizacji musi włączyć funkcję dla wybranego typu.
 2. Utwórz regułę **pola nagłówka** z **Numerem zamówienia (`Purchase Order`)** jako polem docelowym. Odczytuj z **tego samego pola**.
 3. Dla wykonania warunkowego wybierz numer zamówienia, **zaczyna się od** oraz `060`.
 4. Usuń początkowy krok usuwania spacji. Dodaj **Afiks → Usuń prefiks → `060`**, a następnie **Afiks → Dodaj prefiks → `06O`**. W drugim kroku wpisz wielką literę O. Warunek ogranicza oba kroki do pasującego prefiksu; pozostałe znaki nie zmieniają się.

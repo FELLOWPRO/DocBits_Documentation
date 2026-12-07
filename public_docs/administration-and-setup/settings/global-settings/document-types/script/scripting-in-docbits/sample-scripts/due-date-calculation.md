@@ -6,7 +6,7 @@ Oblicza termin płatności na podstawie daty faktury, dodając konfigurowalną l
 
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 

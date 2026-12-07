@@ -26,7 +26,7 @@ Administratorzy zawsze widzą tę akcję. Ustawienie nie włącza funkcji. Modu�
 
 ## Użyj wierszy kwoty netto dla dopasowanej kwoty całkowitej widocznej dla
 
-Ekran dopasowania PO może obliczać **Całkowita liczba dopasowań** na podstawie **Kwoty netto** dopasowanych linii faktury, zamiast ją wyliczać. To ustawienie określa, kto może włączyć to obliczenie:
+Ekran dopasowania PO może obliczać **Całkowita liczba dopasowań** na podstawie **Kwoty netto** dopasowanych linii faktury, zamiast z rekordów dopasowania PO. To ustawienie określa, kto może włączyć to obliczenie:
 
 | Wartość | Kto widzi przełącznik |
 | ------- | --------------------- |

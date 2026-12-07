@@ -1,8 +1,8 @@
 # Funkcje Pomocnicze
 
-Wbudowane funkcje do przetwarzania ciagow znakow, matematyki, operacji na datach, wyrazen regularnych i typow danych.
+Użyj tych funkcji, aby czyścić wartości, porównywać nazwy, wybierać wartości z tekstu dokumentu za pomocą wyrażenia regularnego i pracować z datami. Większość z nich zachowuje się jak funkcja Pythona o tej samej nazwie; przydaje się podstawowa znajomość Pythona. Ogólne zachowanie Pythona opisuje dokumentacja Pythona.
 
-**Zrodlo:** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Skrypty tworzy się w **Settings → Document Types** (grupa **Document Processing**), wybierając **Scripts** przy typie dokumentu; zobacz [Aktywacja skryptów i zarządzanie nimi](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Czeste u klientow niemieckich:** Daty dostawy sa czesto podawane jako "KW 12". Wzorzec:
+**Tygodnie kalendarzowe:** Daty dostawy są często zapisywane jako tydzień kalendarzowy, na przykład „KW 12” w dokumentach niemieckich. Wzorzec:
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Wyjscie debugowania (tylko do testow)
 ```
 
 {% hint style="warning" %}
-`print()` jest dostepne tylko do celow debugowania. Wyjscie trafia do logu serwera, nie do uzytkownika.
+`print()` jest dostepne tylko do celow debugowania. Wyjście trafia do logu serwera, nie do użytkownika, więc administratorzy go nie widzą. Aby uwidocznić wynik pośredni, pokaż go jako komunikat walidacyjny za pomocą `set_field_as_invalid()` lub `set_field_as_valid()` i usuń komunikat po teście.
 {% endhint %}

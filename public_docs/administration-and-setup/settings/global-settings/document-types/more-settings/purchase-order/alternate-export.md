@@ -2,12 +2,13 @@
 
 ## Przegląd
 
-Możesz skonfigurować opcję alternatywnego eksportu, aby pojawiła się w rozwijanej liście eksportu w sekcji zamówienia zakupu, gdy dokument znajduje się w określonym statusie.\
-Ta strona wyjaśnia, jak skonfigurować tę opcję. Ustawienie znajduje się w sekcji **Ustawienia eksportu** typu dokumentu.
+**Alternatywny eksport** dodaje drugą opcję eksportu do rozwijanej listy eksportu na ekranie dopasowania zamówienia zakupu. Opcja pojawia się tylko wtedy, gdy dokument ma wybrany przez Ciebie status, i eksportuje z wybraną przez Ciebie konfiguracją eksportu. Użyj jej, gdy dokumenty w danym statusie wymagają innego eksportu niż standardowy, na przykład innego celu lub innego mapowania pól dla dokumentów zatwierdzonych i oczekujących na eksport.
+
+Ustawienie znajduje się w sekcji **Ustawienia eksportu** typu dokumentu, a nie w sekcji Zamówienie zakupu. Ta strona wyjaśnia, jak je skonfigurować.
 
 ## Kroki aktywacji
 
-1. Przejdź do **Ustawienia** -> **Ustawienia globalne** -> **Typy dokumentów**
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 2.  Znajdź kartę typu dokumentu i otwórz ustawienia ikoną koła zębatego (**Więcej ustawień**).
 
     ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FZSKdVhneopjjzzIBnbax%252Fpo_settings_1.png%3Falt%3Dmedia%26token%3Dab57e25e-9c6a-4273-b21b-ae328579839c\&width=768\&dpr=4\&quality=100\&sign=29a04f7d\&sv=2)
@@ -22,9 +23,9 @@ Po włączeniu ustawienia możesz wybrać status dokumentu i przypisać zdefinio
 * **Status** - status dokumentu, w którym oferowana jest dodatkowa opcja eksportu.
 * **Eksportuj konfigurację** - konfiguracja eksportu używana przez tę opcję.
 
-Więcej informacji na temat konfigurowania konfiguracji eksportu można znaleźć [tutaj](../../../../document-processing/export.md).
+Aby utworzyć lub zmienić konfiguracje eksportu, zobacz [Eksport](../../../../document-processing/export.md).
 
-Możesz wybierać spośród następujących statusów:
+Wybierz jeden z poniższych statusów. Typowym wyborem są statusy takie jak **Zatwierdzono, oczekuje na eksport** lub **Zatwierdzono w oczekiwaniu na eksport**, ponieważ w nich dokument jest gotowy do opuszczenia DocBits:
 
 * Sklasyfikowany
 * Oczekujące na potwierdzenie
@@ -40,6 +41,6 @@ Możesz wybierać spośród następujących statusów:
 * Błąd
 * W przeglądzie
 
-Po skonfigurowaniu dodatkowa opcja eksportu pojawi się w zamówieniu zakupu, odpowiadającym opcjom eksportu. Ta opcja wykorzystuje określoną konfigurację eksportu, gdy dokument odpowiada zdefiniowanemu statusowi.
+Po skonfigurowaniu dodatkowa opcja eksportu pojawia się w opcjach eksportu na ekranie dopasowania zamówienia zakupu. Używa ona określonej konfiguracji eksportu i jest oferowana tylko wtedy, gdy dokument ma zdefiniowany status.
 
 ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FRiWDfk8lO8FDpaNuLRf8%252Fpo_settings_alternate_export_2.png%3Falt%3Dmedia%26token%3D9b3a7f8a-05eb-44d0-b382-c37152d1d602\&width=768\&dpr=4\&quality=100\&sign=67223197\&sv=2)

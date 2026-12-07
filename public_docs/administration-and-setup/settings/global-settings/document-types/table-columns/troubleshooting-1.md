@@ -3,7 +3,7 @@
 ## Nowa kolumna nie pojawia się na ekranie walidacji
 
 * Dokument został przetworzony przed dodaniem kolumny. Zmiany obowiązują dla dokumentów przesłanych lub uruchomionych ponownie później, więc **uruchom dokument ponownie** (Dashboard → menu dokumentu → Restart).
-* Kolumna jest **Hidden**. Sprawdź flagę na liście Table Columns.
+* Kolumna jest **Hidden**. Sprawdź flagę na liście Table columns.
 * Kolumna została dodana do **innej tabeli** niż wyświetlana. Ekran walidacji pokazuje tabele typu dokumentu; porównaj kolumnę *Table name*.
 * Dokument nie jest typu, który skonfigurowano.
 
@@ -14,7 +14,9 @@
 
 ## „Column name already exists"
 
-Kolumna o tej samej nazwie technicznej już istnieje w tabeli. Jeśli nie ma jej na liście, jest to ukryta kolumna domyślna: komunikat brzmi *Please activate it in Table Column settings*. Odznacz *Hidden* dla tej kolumny zamiast tworzyć nową.
+Kolumna o tej samej nazwie technicznej już istnieje w tabeli. Może to być ukryta kolumna domyślna, której nie widzisz na ekranie walidacji, ale która nadal znajduje się na liście Table columns. Odznacz *Hidden* dla tej kolumny zamiast tworzyć nową.
+
+Dłuższy komunikat *Column name already exists – Please activate it in Table Column settings* pojawia się za każdym razem, gdy utworzenie kolumny się nie powiedzie, także z innych powodów. Jeśli kolumna o tej nazwie nie istnieje, sprawdź tytuł i typ i spróbuj ponownie.
 
 ## Zatwierdzenie jest blokowane przez wymaganą kolumnę
 

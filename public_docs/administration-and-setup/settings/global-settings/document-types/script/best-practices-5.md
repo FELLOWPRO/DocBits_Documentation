@@ -1,45 +1,33 @@
 # Najlepsze praktyki
 
-## Oto kilka najlepszych praktyk dotyczących tworzenia skryptów w DocBits, takich jak utrzymywanie modułowości skryptów, prawidłowa obsługa błędów oraz dokumentowanie celu i funkcji każdego skryptu.
+Zalecenia dla skryptów uruchamianych w przetwarzaniu dokumentów DocBits. Mechanikę opisują [Aktywacja skryptów i zarządzanie nimi](script-activation-and-management.md) oraz [Skrypty w DocBits](scripting-in-docbits/README.md).
 
-### Tworzenie modułowe:
+## Każdy skrypt ma być mały i mieć jeden cel
 
-* Dbaj o modułową i dobrze uporządkowaną strukturę skryptów.&#x20;
-* Dziel złożone zadania na mniejsze, łatwiejsze w zarządzaniu moduły.&#x20;
-* Dzięki temu skrypty są nie tylko łatwiejsze w utrzymaniu i aktualizacji, ale także możesz ponownie wykorzystywać kod i poprawić jego czytelność.
+* Jeden skrypt na jedno zadanie, na przykład „oblicz termin płatności” lub „sprawdź dostawcę”. Małe skrypty łatwiej testować, wyłączać i wyjaśniać.
+* Kilka skryptów przy typie dokumentu jest uruchamianych jeden po drugim. Ustaw **Execution order**, gdy jeden skrypt zależy od wyniku innego skryptu z tym samym wyzwalaczem (najpierw uruchamiane są niższe numery). Skrypty z różnymi wyzwalaczami są uruchamiane w kolejności etapów przetwarzania.
+* Nadaj każdemu skryptowi nazwę, która mówi, co robi.
 
-### Obsługa błędów:
+## Wybieraj wyzwalacz świadomie
 
-* Wdrażaj solidną obsługę błędów w swoich skryptach.&#x20;
-* Upewnij się, że Twój kod wykrywa przypadki błędów i odpowiednio na nie reaguje, czy to przez przechwytywanie i rejestrowanie błędów, wyświetlanie pomocnych komunikatów o błędach, czy podejmowanie działań naprawczych.
+* Używaj `AFTER_FORMATTING` do kontroli i obliczeń na świeżo przetworzonych dokumentach; uruchamia się raz na przebieg przetwarzania.
+* Używaj `ON_FIELD_CHANGE` tylko dla reguł, które muszą reagować, gdy osoba edytuje dokument, takich jak „wymagane, jeśli”. Uruchamia się przy każdej zmianie pola, więc takie skrypty powinny być krótkie.
+* Lista wyzwalaczy znajduje się w [Przykładowych skryptach](scripting-in-docbits/sample-scripts/README.md#triggers).
 
-### Dokumentacja:
+## Korzystaj z funkcji dostarczanych przez DocBits
 
-* Szczegółowo dokumentuj cel, funkcje i sposób użycia każdego skryptu.&#x20;
-* Opisz, jakie zadania wykonuje skrypt, jakich danych wejściowych oczekuje, jakie dane wyjściowe generuje i jak integruje się z przepływem przetwarzania dokumentów.&#x20;
-* Przejrzysta dokumentacja ułatwia innym programistom zrozumienie i utrzymanie Twoich skryptów.
+* Odczytuj i zapisuj wartości za pomocą `get_field_value()` i `set_field_value()` oraz sprawdzaj wynik za pomocą `set_field_as_invalid()` i `set_field_as_valid()`, aby użytkownicy widzieli czytelny komunikat przy polu.
+* Zabezpieczaj obliczenia: pole może być puste, a `float("abc")` zgłasza błąd. Otocz konwersje blokiem `try` / `except ValueError` i używaj wartości domyślnych.
+* Nie polegaj na `print()`; jego wyjście trafia do logu serwera i nie jest widoczne w edytorze.
 
-### Komentowanie:
+## Testuj przed aktywacją
 
-* Dokładnie komentuj swój kod, aby wyjaśnić jego działanie i logikę.&#x20;
-* Używaj znaczących komentarzy, aby wyjaśnić ważne kroki lub złożone fragmenty kodu.&#x20;
-* Ułatwia to zrozumienie kodu nie tylko innym, ale także Tobie samemu podczas przyszłych zmian lub aktualizacji.
+* Przetestuj każdy nowy lub zmieniony skrypt w organizacji testowej na reprezentatywnych dokumentach, także na dokumentach z pustymi polami i nietypowymi wartościami.
+* Opublikowana wersja jest tylko do odczytu. Zmieniasz ją, tworząc wersję roboczą w **Version History**, testując ją, a następnie ustawiając jako wersję aktywną. Zachowaj poprzednią wersję, aby móc do niej wrócić.
+* Skrypty zmieniające statusy, tworzące zadania lub eksportujące dokumenty mają skutki w dalszych krokach. Testuj je ze szczególną starannością.
 
-### Wersjonowanie:
+## Dbaj o bezpieczeństwo i możliwość śledzenia
 
-* Wdróż skuteczny system kontroli wersji dla swoich skryptów.&#x20;
-* Pozwala to śledzić zmiany, zarządzać różnymi wersjami i w razie potrzeby wracać do poprzednich wersji.&#x20;
-* Jest to szczególnie przydatne, gdy nad tymi samymi skryptami pracuje wielu programistów lub gdy chcesz testować różne iteracje.
-
-### Bezpieczeństwo:&#x20;
-
-* Upewnij się, że Twoje skrypty są bezpieczne i wolne od potencjalnych luk w zabezpieczeniach.&#x20;
-* Na przykład unikaj niebezpiecznych praktyk, takich jak bezpośrednie wykonywanie danych wprowadzonych przez użytkownika lub przechowywanie wrażliwych informacji w postaci jawnego tekstu.&#x20;
-* Zamiast tego stosuj najlepsze praktyki bezpieczeństwa i regularnie przeprowadzaj audyt kodu pod kątem luk w zabezpieczeniach.
-
-
-
-Stosując te najlepsze praktyki tworzenia skryptów w DocBits, możesz tworzyć wydajne, niezawodne i dobrze udokumentowane skrypty, które poprawiają funkcjonalność i bezpieczeństwo Twojego przepływu przetwarzania dokumentów.
-
-
-
+* Nie umieszczaj w skrypcie haseł, tokenów ani innych sekretów.
+* Wyłącz skrypt, który nie jest już potrzebny (**Inactive**), zamiast zostawiać go aktywnym z niejasnym celem.
+* Dodawaj krótkie komentarze wyjaśniające biznesowy powód („Dostawca X zawsze wysyła kwotę netto bez transportu”), a nie tylko to, co robi kod.

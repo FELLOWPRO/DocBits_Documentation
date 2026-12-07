@@ -5,12 +5,12 @@ Dodaj kolumnę, gdy dla każdej pozycji trzeba zapisać wartość, której nie o
 ## Zanim zaczniesz
 
 * Zdecyduj, do której **tabeli** należy kolumna. Większość typów dokumentów ma jedną tabelę (na przykład `INVOICE_TABLE`). Jeśli lista jest pusta, najpierw kliknij **Create new table**; okno prosi tylko o nazwę tabeli.
-* Zdecyduj o **typie**: `AMOUNT` dla kwot pieniężnych, `NUMBER` dla ilości, `DATE`, `BOOLEAN` dla tak/nie, `CURRENCY` dla kodu waluty ISO, `STRING` dla wszystkiego innego. Po zapisaniu nie można zmienić typu.
-* Sprawdź, czy **kolumna domyślna** o tym samym znaczeniu już istnieje, ale jest ukryta. Ukryte kolumny są wyświetlane z ustawioną flagą *Hidden*; zamiast tworzyć duplikat, odkryj ją.
+* Zdecyduj o **typie**: **Amount** dla kwot pieniężnych, **Number** dla ilości, **Date**, **BOOLEAN** dla tak/nie, **STRING** dla wszystkiego innego. Lista rozwijana pokazuje dokładnie te etykiety. Po zapisaniu nie można zmienić typu.
+* Sprawdź, czy **kolumna domyślna** o tym samym znaczeniu już istnieje, ale jest ukryta. Ukryte kolumny są wyświetlane z ustawioną flagą *Hidden*; więc odkryj ją zamiast tworzyć duplikat.
 
 ## Kroki
 
-1. Otwórz **Settings → Document Processing → Document Types → Table Columns**.
+1. Otwórz **Settings → Document Processing → Document Types**, a następnie kliknij łącze **Tables** w stopce karty typu dokumentu. Strona nosi tytuł *Table columns* i jest dostępna tylko dla administratorów.
 2. Kliknij **Add new table column**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Okno Add new table column z polami Title, Is column required, Select column type i Select Table"><figcaption><p>Dodaj nową kolumnę tabeli</p></figcaption></figure>
@@ -19,10 +19,10 @@ Dodaj kolumnę, gdy dla każdej pozycji trzeba zapisać wartość, której nie o
 
 | Pole | Co wpisać |
 |---|---|
-| **Title** | Etykieta widoczna dla użytkownika na ekranie walidacji, na przykład `Cost Centre`. Tylko litery i cyfry. DocBits tworzy z niej techniczną *Column name* (`COST_CENTRE`). |
+| **Title** | Etykieta widoczna dla użytkownika na ekranie walidacji, na przykład `Cost Centre`. Używaj wyłącznie liter i cyfr (podpowiedź w oknie brzmi *Only use Words and numbers*). Spacje zamieniane są na podkreślenia; umlauty i myślniki są odrzucane. DocBits tworzy z niej techniczną *Column name* wielkimi literami (`COST_CENTRE`). |
 | **Is column required?** | Zaznacz, gdy dokumentu nie wolno zatwierdzić, dopóki kolumna jest pusta w którymkolwiek wierszu. |
 | **Select column type** | Zobacz listę typów powyżej. |
-| **Select Table** | Tabela, która otrzyma kolumnę. |
+| **Select Table** | Tabela, która otrzyma kolumnę. Wstępnie wybrana, gdy typ dokumentu ma jedną lub dwie tabele. |
 
 4. Kliknij **Przystępować**. Okno potwierdzenia przypomina, że nowa kolumna dotyczy **wszystkich przyszłych faktur każdego dostawcy**, a nie tylko otwartego dokumentu.
 
@@ -41,8 +41,9 @@ Dodaj kolumnę, gdy dla każdej pozycji trzeba zapisać wartość, której nie o
 
 | Komunikat | Znaczenie |
 |---|---|
-| *Column name already exists* | Kolumna o tej nazwie technicznej już istnieje w tabeli. Wybierz inny tytuł. |
-| *Column name already exists – Please activate it in Table Column settings* | Ukryta kolumna domyślna ma tę nazwę. Zamiast tworzyć nową, wyłącz jej flagę *Hidden*. |
+| *Column name already exists* | Kolumna o tej nazwie technicznej już istnieje w tabeli, możliwe że jako ukryta kolumna domyślna. Wybierz inny tytuł albo odznacz *Hidden* przy istniejącej kolumnie. |
+| *Another column with this name already exists.* | Serwer znalazł przy zapisie kolumnę o tej nazwie. Wybierz inny tytuł. |
+| *Column name already exists – Please activate it in Table Column settings* | Ogólny komunikat wyświetlany, gdy utworzenie kolumny się nie powiedzie. Jeśli nazwa nie jest zajęta, sprawdź tytuł i typ i spróbuj ponownie; jeśli błąd się powtarza, skontaktuj się z pomocą techniczną. |
 | *No table exists. Please create table before creating columns.* | Typ dokumentu nie ma jeszcze tabeli: najpierw kliknij **Create new table**. |
 
-[Structured Output dla tabel](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Informacje o tym, jak AI używa kolumn, znajdziesz w [Structured Output dla tabel](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

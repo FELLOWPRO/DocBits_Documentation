@@ -169,7 +169,7 @@ Znajomość tych zasad pozwala uniknąć większości niespodzianek:
 2. **Wszystko inne jest porównywane jako tekst, po usunięciu początkowych i końcowych spacji.** `" EUR "` to `EUR`.
 3. **Wielkość liter ma znaczenie**, chyba że włączono **Aa** (ignoruj wielkość liter).
 4. **Puste to przypadek szczególny.** Pole, którego brakuje lub które jest puste:
-   * jest prawdziwe dla **is empty** i **is not**,
+   * jest prawdziwe dla **is empty** oraz dla każdego porównania zanegowanego, takiego jak **is not**,
    * jest fałszywe dla **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** oraz wszystkich porównań liczbowych.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Każda funkcja pozwala wypróbować warunek, zanim na nim polegasz:
 
 ### Odczyt śladu warunku w logach
 
-Włącz **Log execution** w regule. Każda ocena jest wtedy zapisywana w **Document Types → (typ dokumentu) → Logs**. Otwórz wpis: w sekcji **Log details** każda linia warunku jest wymieniona wraz z wartością oczekiwaną przez regułę, wartością faktycznie występującą w dokumencie oraz informacją, czy linia została spełniona.
+Włącz **Log execution** w regule. Każda ocena jest wtedy zapisywana w **Document Types → (typ dokumentu) → Logs**, zobacz [Rule Execution Logs](rule-execution-logs.md). Otwórz wpis: **Log Details** pokazuje rekord jako JSON. Na liście `conditions` każda linia warunku ma swój operator, pole, wartość oczekiwaną przez regułę, wartość faktycznie występującą w dokumencie oraz informację, czy linia została spełniona.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Wpis logu ze śladem warunku"><figcaption><p>Wpis logu wyjaśnia, dlaczego reguła została pominięta: reguła oczekiwała <code>abcd</code>, dokument miał <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Szczegóły wpisu logu pominiętej reguły transformacji ze śladem warunku w Log Details"><figcaption><p>Wpis logu wyjaśnia, dlaczego reguła została pominięta: reguła oczekiwała <code>abcd</code>, dokument miał <code>911892112</code></p></figcaption></figure>
 
-Logi można przeszukiwać według **Rule key**, **Rule ID** lub **Document** oraz filtrować według typu reguły, wyniku i daty. Po zakończeniu ponownie wyłącz **Log execution** — zapisuje on jeden wpis na każdą ocenę, a reguły uruchamiają się przy każdym zapisie.
+Logi można przeszukiwać według **Rule key**, **Rule ID** lub **Document** oraz filtrować według typu reguły, wyniku i daty. Po zakończeniu ponownie wyłącz **Log execution** — zapisuje on jeden wpis na każdą ocenę (dla reguł uruchamianych dla każdego wiersza tabeli możliwie jeden wpis na wiersz), a tabela logów stale rośnie.
 
 ## Typowe błędy
 

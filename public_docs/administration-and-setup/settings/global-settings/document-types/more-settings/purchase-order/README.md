@@ -1,16 +1,16 @@
 # Zamówienie zakupu
 
-Karta **Purchase Order** w **More Settings** typu dokumentu określa, jak dokumenty tego typu są dopasowywane do zamówień zakupu. Ustawienia dotyczą jednego typu dokumentu naraz, więc najpierw otwórz typ dokumentu, który chcesz zmienić, w **Settings → Document Types**.
+Karta **Purchase Order** w **More Settings** typu dokumentu określa, jak dokumenty tego typu są dopasowywane do zamówień zakupu. Ustawienia dotyczą jednego typu dokumentu naraz, więc najpierw otwórz typ dokumentu, który chcesz zmienić, w **Settings → Document Processing → Document Types**.
 
 Aby znaleźć ustawienia faktury:
 
-1. Otwórz **Settings → Document Types**.
+1. Otwórz **Settings → Document Processing → Document Types**.
 2. Znajdź kartę **Invoice** i wybierz jej ikonę koła zębatego (**More Settings**).
 3. Otwórz sekcję **Purchase Order**, aby przejrzeć opcje dopasowywania i walidacji.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>Karta Invoice w bieżącym angielskim środowisku testowym Dev. Ikona koła zębatego otwiera More Settings; pozostałe elementy sterujące dotyczą typu dokumentu.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>Karta Invoice. Ikona koła zębatego otwiera More Settings; pozostałe elementy sterujące dotyczą typu dokumentu.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>Sekcja Purchase Order w More Settings, pokazana w stanie zwiniętym. Rozwiń jej nagłówek, aby zobaczyć opcje; do tego zrzutu nie zmieniono żadnego ustawienia.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>Sekcja Purchase Order w More Settings, pokazana w stanie zwiniętym. Rozwiń jej nagłówek, aby zobaczyć opcje.</p></figcaption></figure>
 
 Zacznij od reguł dopasowania i tolerancji, a następnie dostosuj zachowanie dopasowania i eksportu:
 

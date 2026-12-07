@@ -1,16 +1,22 @@
 # Walidacja Dostawcy ERP
 
 {% hint style="info" %}
-**Dostepne od wersji 11.48.0** — Wymaga licencji `OPENSEARCH_ENABLED`.
+**Wymaganie wstępne:** Wyszukiwanie pełnotekstowe musi być włączone dla Twojej organizacji (preferencja `OPENSEARCH_ENABLED`); zobacz [Funkcje Wyszukiwania Fulltext i Wektorowego](../fulltext-search-functions.md).
 {% endhint %}
+
+Dane główne ERP (dostawcy, zamówienia zakupu, klienci, materiały) muszą być zaindeksowane dla Twojej organizacji. Zapytaj swój kontakt w DocBits, czy jest to skonfigurowane.
 
 ## Co robi ten skrypt?
 
 Sprawdza, czy dostawca na fakturze istnieje w danych bazowych ERP zaindeksowanych w OpenSearch. Jesli dostawca nie zostanie znaleziony w ERP, pole jest oznaczane jako nieprawidlowe. Uzupelnia istniejaca funkcje `is_supplier_valid()` przeszukujac indeks ERP zamiast tabeli wyszukiwania.
 
+{% hint style="warning" %}
+**Wyszukiwanie po nazwie jest przybliżone:** Wyszukiwanie po nazwie dostawcy może zwrócić także podobnych dostawców, więc nazwa jedynie zbliżona do prawdziwego dostawcy może zostać uznana za prawidłową. Gdy dokument ma numer dostawcy, preferuj poniższy wariant „Walidacja z Numerem Dostawcy”.
+{% endhint %}
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pelny Skrypt
 

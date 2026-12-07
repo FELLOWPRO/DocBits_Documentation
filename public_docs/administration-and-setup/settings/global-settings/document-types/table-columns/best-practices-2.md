@@ -6,7 +6,7 @@ Kontrole pozycji (*ilość × cena jednostkowa = wartość pozycji*) oraz dopaso
 
 ## Ukrywaj, nie usuwaj
 
-Niepotrzebne kolumny domyślne są ukrywane, a nie usuwane; i tak nie można ich usunąć. W przypadku własnych kolumn ukrycie jest również bezpieczniejszym wyborem, dopóki nie masz pewności, czy skrypt lub mapowanie eksportu nadal odwołuje się do tej kolumny.
+Niepotrzebne kolumny domyślne są ukrywane, a nie usuwane; i tak nie można ich usunąć. W przypadku własnych kolumn ukrycie jest również bezpieczniejszym wyborem, ponieważ usuwanie nie ma okna potwierdzenia. Ukryj kolumnę, dopóki nie masz pewności, czy skrypt lub mapowanie eksportu nadal się do niej odwołuje.
 
 ## Oznaczaj jako wymagane tylko to, co blokuje eksport
 

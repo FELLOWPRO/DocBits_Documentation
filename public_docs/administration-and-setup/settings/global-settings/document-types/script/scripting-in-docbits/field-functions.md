@@ -2,8 +2,6 @@
 
 Funkcje do odczytu, zapisu i kontroli pol dokumentu.
 
-**Zrodlo:** `module/script/helper/document_script_functions.py`
-
 ---
 
 ## get\_field\_value()

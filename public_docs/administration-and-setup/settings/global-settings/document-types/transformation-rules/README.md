@@ -8,14 +8,14 @@ Transformacja zmienia istniejące dane; nie wykonuje ponownie OCR. Odczytuje war
 
 **Przykład:** Komórka tabeli danych zawiera `STK`. Mapowanie wartości, które dotyczy dostawcy, zapisuje `PCE`. Późniejszy PO matching używa następnie znormalizowanego kodu jednostki. Przetestuj też wartość, która jest już znormalizowana, oraz wartość, do której reguła nie powinna być stosowana.
 
-1. **Wyzwalanie:** Podczas przetwarzania reguły mogą być uruchamiane po ekstrakcji. W nowszych wersjach opcja **Run after lookup population (before PO match)** dodaje przebieg po Lookup. Reguły jednorazowe korzystające z tej opcji są wstrzymywane podczas przebiegu po ekstrakcji. Zapisanie zmienionych danych ekstrakcji może również uruchomić reguły ponownie.
-2. **Kolejność:** W obrębie jednego uruchomienia zakresy są przetwarzane w tej kolejności: **Header field → Routing → Table rows → Table column**. W obrębie każdego zakresu o kolejności decydują priorytet i klucz.
+1. **Wyzwalanie:** Reguły uruchamiają się po ekstrakcji oraz ponownie przy każdym zapisie dokumentu ze zmienionymi danymi ekstrakcji. Opcja **Also run after master data lookup** dodaje kolejny przebieg po wyszukiwaniu danych głównych i przed PO matching.
+2. **Kolejność:** W obrębie jednego uruchomienia zakresy są przetwarzane w tej kolejności: reguły **Header field** i **Field group** razem (według priorytetu) → **Routing** → **Table rows** → **Table column**. W obrębie zakresu o kolejności decydują priorytet i klucz reguły. Uruchamiane są wszystkie pasujące reguły, jedna po drugiej; nie obowiązuje zasada „wygrywa pierwsze dopasowanie” (zobacz [Gdy kilka reguł zapisuje ten sam cel](#gdy-kilka-regul-zapisuje-ten-sam-cel)).
 3. **Efekt:** Reguła tabeli danych może zmieniać lub usuwać pozycje. Może to zmienić liczbę wierszy oraz warunki wstępne dla PO matching. Zastąpienie wierszy, które zostały już dopasowane, może usunąć istniejące przypisanie.
 4. **Kontrola:** Porównaj dane wejściowe, podgląd i zapisany wynik. Gdy rejestrowanie wykonania jest włączone, ślad warunku pokazuje, dlaczego reguła została zastosowana lub pominięta.
 
 **Sprawdź powtórzenia:** Reguła nie powinna zmieniać swojej już przygotowanej wartości przy każdym zapisie. Użyj odpowiednich kroków idempotentnych, niezmienionego źródła lub zamierzonego jednorazowego wykonania. Szczegóły i przykłady znajdują się poniżej; [reguły PO matching](../more-settings/purchase-order/purchase-order-matching-rules.md) wyjaśniają późniejsze mapowanie.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/pl.mp4" %}
 
 ## Praktyczny przykład
 
@@ -26,11 +26,12 @@ Transformacja zmienia istniejące dane; nie wykonuje ponownie OCR. Odczytuje war
 **Zakres:** Reguła dotyczy jednego z następujących elementów:
 
 * **header field** (numer faktury, waluta, Supplier Tax ID …),
+* **field group**: pole wewnątrz powtarzalnej grupy układu, przetwarzane raz dla każdej kopii grupy,
 * **kolumny** w każdym wierszu tabeli danych (jednostka, numer pozycji, podstawa ceny …),
 * **wierszy** tabeli danych (**Table rows** — wyczyszczenie ich, dodanie wiersza),
 * **atrybutu dokumentu** — dziś jest nim podorganizacja, do której dokument należy (**Routing**).
 
-Każda reguła **odczytuje** wartość, przepuszcza ją przez krótki **potok** kroków i **zapisuje** wynik z powrotem. Wykonanie zależy od skonfigurowanego etapu. Przed poleganiem na kolejności względem Lookup, Validation Rules lub skryptów sprawdź konfigurację reguły i ślad wykonania. Opcja działania po Lookup i jej zachowanie przy uruchomieniu jednorazowym są wyjaśnione poniżej.
+Każda reguła **odczytuje** wartość, przepuszcza ją przez krótki **potok** kroków i **zapisuje** wynik z powrotem. Reguły uruchamiają się przed PO matching; dokładne przebiegi opisuje [Kiedy reguły się uruchamiają](#kiedy-reguly-sie-uruchamiaja). Jeśli reguła musi działać w ustalonej kolejności względem Validation Rules lub skryptów, najpierw sprawdź log wykonania.
 
 Zasady transformacji zastępują większość małych skryptów, które organizacje pisały po to, by „zawsze przycinać to pole formularza”, „mapować kody jednostek tego dostawcy”, „dodawać prefiks, którego oczekuje nasz ERP” lub „scalać wiersze tego dostawcy w jeden wiersz sumy” — formularzem, podglądem na żywo i bez kodu.
 
@@ -51,11 +52,11 @@ Zasady transformacji zastępują większość małych skryptów, które organiza
 
 ## Włączanie zasad transformacji
 
-Zasady transformacji są włączane **dla każdego typu dokumentu** przez **administratora organizacji**.
+Zasady transformacji są włączane **dla każdego typu dokumentu** przez **administratora organizacji**. Przełącznik jest **domyślnie wyłączony**: dopóki jest wyłączony dla typu dokumentu, żadna z jego reguł nie jest uruchamiana, nawet jeśli reguły istnieją.
 
 1. Przejdź do **Settings → Document Processing → Document Types**.
 2. Kliknij ikonę **settings** (koło zębate) na karcie workflow typu dokumentu.
-3. Otwórz **Transformation Rules** i włącz przełącznik. Kliknij **Manage transformation rules**, aby otworzyć listę.
+3. Otwórz **Transformation Rules** i włącz przełącznik (dopóki tego nie zrobisz, jest wyłączony). Kliknij **Manage transformation rules**, aby otworzyć listę.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>Przełącznik Transformation Rules w ustawieniach dodatkowych typu dokumentu</p></figcaption></figure>
 
@@ -63,15 +64,41 @@ Karta workflow typu dokumentu pokazuje teraz link **Transformation Rules** oraz 
 
 ## Lista reguł
 
-Lista pokazuje wszystkie reguły typu dokumentu w kolejności ich uruchamiania, każdą z jednozdaniowym podsumowaniem („When invoice\_id is abcd, take invoice\_id, make it UPPERCASE, and save it back.”), jej zakresem (**Header**, **Table**, **Column**, **Routing**), liczbą kroków, źródłem oraz informacją, czy **Log execution** jest włączone. Filtruj według zakresu i według **Active / Inactive**, wyszukuj i używaj menu **⋮**, aby zduplikować lub usunąć regułę.
+Lista pokazuje wszystkie reguły typu dokumentu, posortowane według **priorytetu**, a następnie według nazwy. To **nie** jest kolejność, w jakiej reguły się uruchamiają: podczas przetwarzania dokumentu najpierw decyduje zakres (zobacz [Kiedy reguły się uruchamiają](#kiedy-reguly-sie-uruchamiaja)); priorytet decyduje tylko o kolejności wewnątrz zakresu.
 
-Reguły pochodzą z trzech źródeł, podobnie jak w Validation Rules: reguły **System default** dostarczane z DocBits (kliknij **Customize**, aby otrzymać edytowalną kopię), **Customized** reguły systemowe (**Reset to Default** przywraca oryginał) oraz utworzone przez Ciebie reguły **Custom**.
+### Co pokazuje karta reguły
+
+* **Numer rangi i uchwyt przeciągania** po lewej (zobacz [Zmiana kolejności](#zmiana-kolejnosci)).
+* **Nazwa** reguły i jednozdaniowe podsumowanie tego, co robi.
+* **Etykiety**: zakres (**Header**, **Table rows**, **Table column**, **Field group**, **Routing**), liczba kroków, **once per doc** (Run only once per document), **after lookup** (Also run after master data lookup), źródło reguły (zobacz niżej), **created via assistant/MCP** (reguła została utworzona przez asystenta ustawień lub przez interfejs MCP, a nie w kreatorze) oraz **Log execution**, gdy rejestrowanie jest włączone.
+* Kto zmienił regułę i kiedy.
+* Przełącznik **Active**. Wyłączenie reguły zachowuje ją, ale przestaje być uruchamiana. Włączenie lub wyłączenie reguły **System default** tworzy Twoją własną jej kopię.
+* Menu **⋮** z opcjami **Customize** (reguły System default), **Duplicate**, **Reset to default** (dostosowane reguły systemowe) i **Delete**.
+
+Nad listą możesz wyszukiwać, filtrować według zakresu (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) i według **Active / Inactive** oraz używać **Export**, **Import** i **New rule**.
+
+Reguły pochodzą z trzech źródeł, podobnie jak w Validation Rules, pokazanych w trzech kolorach z legendą: reguły **System default** dostarczane z DocBits (użyj **Customize**, aby otrzymać edytowalną kopię), **Customized** reguły systemowe (**Reset to default** przywraca oryginał) oraz utworzone przez Ciebie reguły **Custom**.
+
+### Zmiana kolejności
+
+Przeciągnij kartę reguły za uchwyt w nowe miejsce. DocBits zapisuje nową kolejność jako **priorytet** reguł (0, 1, 2 …); reguły o niższym numerze uruchamiają się wcześniej w obrębie swojego zakresu. Zapisywane są tylko reguły, których pozycja się zmieniła. Przeciąganie jest dostępne tylko wtedy, gdy nie jest aktywne wyszukiwanie ani filtr. Jeśli przeniesiesz regułę **System default**, DocBits najpierw tworzy Twoją własną jej kopię.
+
+Zmieniaj kolejność świadomie, gdy dwie reguły zapisują ten sam cel (zobacz niżej).
+
+### Eksport i import reguł
+
+**Export** otwiera selektor, w którym wybierasz reguły do wyeksportowania; DocBits pobiera je jako jeden plik JSON (`transformation_rules_<document type>_<date>.json`). **Import** przyjmuje taki plik przez przeciągnięcie lub wybór pliku. Jeśli reguła o tym samym kluczu już istnieje, wybierasz sposób obsługi konfliktu:
+
+* **Skip**: zachowaj istniejącą regułę i zignoruj importowaną.
+* **Rename**: zaimportuj regułę pod nowym kluczem obok istniejącej.
+
+Po zakończeniu importu lista wyników pokazuje dla każdej reguły, czy została **created**, **revived**, **renamed**, **skipped** czy **failed**. Użyj eksportu i importu, aby przenosić reguły między typami dokumentów lub środowiskami. Sprawdź zaimportowane reguły w podglądzie na żywo, zanim zaczniesz na nich polegać.
 
 ## Tworzenie reguły
 
 Kliknij **New rule**. Kreator ma trzy kroki po lewej stronie i **Live preview** po prawej. U góry podsumowuje regułę w jednym zdaniu podczas jej budowania.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>Zakresy transformacji: pole formularza, wiersze tabeli danych, kolumna tabeli danych i Routing.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Karty zakresu kreatora reguł (header field, table rows, table column i routing; karta Field group nie jest widoczna na tym starszym zrzucie)."><figcaption><p>Karty zakresu kreatora reguł. W bieżącej wersji piąta karta, <strong>Field group</strong>, następuje po <strong>Table column</strong>.</p></figcaption></figure>
 
 ### Krok 1 — Co i gdzie
 
@@ -82,9 +109,10 @@ Kliknij **New rule**. Kreator ma trzy kroki po lewej stronie i **Live preview** 
 | **Header field** | jedna wartość na dokument | pole formularza, np. _Invoice Number_ | raz na dokument |
 | **Table rows** | całe wiersze pozycji — wyczyść je lub dodaj wiersze | tabela danych, np. `INVOICE_TABLE` | raz na dokument |
 | **Table column** | wartość w każdym wierszu pozycji | tabela danych i kolumna, np. `INVOICE_TABLE` / `UNIT` | raz na wiersz |
+| **Field group** | pole wewnątrz powtarzalnej grupy układu (podgrupy) | grupa pól i pole w niej; źródłem może być inne pole tej samej grupy | raz dla każdej kopii grupy |
 | **Routing** | atrybut dokumentu — dziś podorganizacja | _sub-organisation_ | raz na dokument |
 
-Następnie wpisz **Rule Name** (z niego generowany jest **Rule key**), wybierz **Target field** / **Table name** / **Target column** i opcjonalnie **Description**. **Log execution** zapisuje jeden wpis dziennika na każde zastosowanie — przydatne podczas dostrajania reguły.
+Przy **Field group** wybierasz też grupę w polu **Field group**; selektor jest pusty, gdy żaden układ typu dokumentu nie ma powtarzalnej grupy. Następnie wpisz **Rule Name** (z niego generowany jest **Rule key**), wybierz **Target field** / **Table name** / **Target column** i opcjonalnie **Description**. **Log execution** zapisuje jeden wpis dziennika na każde zastosowanie — przydatne podczas dostrajania reguły.
 
 ### Krok 2 — Kiedy się uruchamia
 
@@ -96,7 +124,7 @@ Dwie opcje kontrolują, jak często reguła jest stosowana:
 | Opcja | Efekt |
 | --- | --- |
 | **Run only once per document** | Zwykle reguły uruchamiają się ponownie przy każdym zapisie. Po włączeniu tej opcji reguła jest stosowana do dokumentu **co najwyżej raz** i następnie zostaje z nim zakończona. Przebieg, w którym warunki nie są spełnione, nie jest liczony, więc reguła może jeszcze zostać zastosowana przy późniejszym zapisie. Potrzebne dla kroków, które przy każdym zapisie zmieniłyby wartość ponownie (zobacz [Idempotency](./#run-once-and-idempotency)), oraz dla reguł tabeli danych, które nie powinny ponownie odtwarzać wierszy. |
-| **Run after lookup population (before PO match)** | _(nowsze wersje)_ Uruchamia regułę w dodatkowym przebiegu po uzupełnieniu danych Lookup (na przykład danych podstawowych dostawcy) i przed PO matching. Użyj tej opcji, gdy reguła potrzebuje wartości dostarczanej przez Lookup. Reguła nadal uruchamia się też na zwykłych etapach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. |
+| **Also run after master data lookup** | Uruchamia regułę w dodatkowym przebiegu po uzupełnieniu danych Lookup (na przykład danych podstawowych dostawcy) i przed PO matching. Użyj tej opcji, gdy reguła potrzebuje wartości dostarczanej przez Lookup. Reguła nadal uruchamia się też na zwykłych etapach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. |
 
 ### Krok 3 — Potok
 
@@ -185,9 +213,9 @@ Kolejność ma znaczenie: **Clear all rows** musi występować **przed** **Add a
 
 Header field **Purchase Order** · tylko gdy _Purchase Order is empty_ · **Read from** _Invoice Number_ → Trim → Change case UPPERCASE.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>Reguła i jej podgląd na żywo: <code>po-4711</code> staje się <code>PO-4711</code> w <code>purchase_order</code>. Przykładowa reguła na testowym typie dokumentu.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>Reguła i jej podgląd na żywo: <code>po-4711</code> staje się <code>PO-4711</code> w <code>purchase_order</code>. Przykładowa reguła z przykładową wartością.</p></figcaption></figure>
 
-Niektórzy dostawcy drukują numer zamówienia tam, gdzie ekstrakcja oczekuje numeru faktury. Wtedy **Invoice Number** zawiera numer PO, a **Purchase Order** jest puste, więc moduł dopasowujący zamówienia nie znajduje nic do dopasowania. Ta reguła kopiuje wartość, zanim rozpocznie się dopasowywanie. W teście na systemie deweloperskim dokument z dokładnie tym problemem przeszedł z _not matched_ do _fully matched_ (2 of 2 lines), gdy został zapisany z regułą. Reguła działa tylko wtedy, gdy **Purchase Order** jest puste, więc nigdy nie nadpisuje numeru wyodrębnionego poprawnie.
+Niektórzy dostawcy drukują numer zamówienia tam, gdzie ekstrakcja oczekuje numeru faktury. Wtedy **Invoice Number** zawiera numer PO, a **Purchase Order** jest puste, więc moduł dopasowujący zamówienia nie znajduje nic do dopasowania. Ta reguła kopiuje wartość, zanim rozpocznie się dopasowywanie. Dokument z dokładnie tym problemem może przejść z _not matched_ do _fully matched_ po zapisaniu z regułą. Reguła działa tylko wtedy, gdy **Purchase Order** jest puste, więc nigdy nie nadpisuje numeru wyodrębnionego poprawnie.
 
 ### Uporównywalnianie numerów pozycji na potrzeby PO matching
 
@@ -224,15 +252,24 @@ Reguła **Routing** nie zmienia pola formularza. Nadaje dokumentowi atrybut, gdy
 
 ## Kiedy reguły się uruchamiają
 
-* **Podczas przetwarzania** — po ekstrakcji, z dodatkowym przebiegiem po Lookup dla reguł skonfigurowanych tak, by z niego korzystały w nowszych wersjach. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. Względna kolejność skryptów zależy od ich wyzwalacza.
+* **Podczas przetwarzania** — po ekstrakcji, z dodatkowym przebiegiem po wyszukiwaniu danych głównych dla reguł z włączoną opcją **Also run after master data lookup**. Reguła jednorazowa z tą opcją jest wstrzymywana podczas przebiegu po ekstrakcji; jeśli Lookup zostanie pominięty, późniejszy przebieg może ją jeszcze zastosować. Względna kolejność skryptów zależy od ich wyzwalacza.
 * Przy **każdym zapisie** dokumentu, w którym zmieniły się wyodrębnione dane. Reguły bez **Run only once per document** są stosowane ponownie za każdym razem.
-* W obrębie jednego przebiegu reguły uruchamiają się zakres po zakresie w tej kolejności: **Header → Routing → Table rows → Table column**. Reguła kolumny stosuje się więc także do wierszy, które właśnie dodała reguła tabeli danych. W obrębie zakresu reguły uruchamiają się według priorytetu, a następnie według klucza.
+* W obrębie jednego przebiegu reguły uruchamiają się w tej kolejności: reguły **Header** i **Field group** razem (według priorytetu) → **Routing** → **Table rows** → **Table column**. Reguła kolumny stosuje się więc także do wierszy, które właśnie dodała reguła tabeli danych. W obrębie zakresu reguły uruchamiają się według priorytetu, a następnie według klucza reguły. Kolejność listy na stronie ustawień (priorytet we wszystkich zakresach) nie jest więc kolejnością uruchamiania między zakresami.
+
+### Gdy kilka reguł zapisuje ten sam cel
+
+DocBits nie zatrzymuje się na pierwszej pasującej regule. **Uruchamiana jest każda reguła, której warunek jest spełniony**, jedna po drugiej, i każda zapisuje swój cel. Jeśli dwie reguły zapisują to samo pole, ta uruchamiana później nadpisuje wynik wcześniejszej. Preferuj jedną regułę na cel albo ustaw priorytet (przeciąganie), tak aby reguła, która ma wygrać, uruchamiała się jako ostatnia.
+
+### Błędy
+
+* Jeśli warunku reguły nie da się ocenić, reguła jest traktowana jako **niepasująca** i jest pomijana; błąd jest zapisywany w logach.
+* Jeśli wyrażenie regularne w kroku **Extract** lub **Find & replace** trwa zbyt długo, DocBits je zatrzymuje i pozostawia wartość **bez zmian**.
 
 ### Uruchomienie jednorazowe i idempotencja
 
 Większość kroków daje ten sam wynik, gdy działa na własnym wyniku — przycinanie już przyciętej wartości, ponowne mapowanie `PCE`, dodawanie prefiksu, który już jest. Takie reguły mogą bezpiecznie działać przy każdym zapisie.
 
-Obecny edytor traktuje **Take a slice**, **Extract** i **Find & replace** jako kroki zależne od pozycji i wymaga **Read from another field**, dzięki czemu ich dane wejściowe pozostają oddzielone od celu. **Run only once per document** nie znosi tego ograniczenia. Jeśli wymagane jest warunkowe zastąpienie prefiksu, użyj [dwóch kroków Affix w samouczku dotyczącym prefiksu PO](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix).
+Obecny edytor traktuje **Take a slice**, **Extract** i **Find & replace** jako kroki zależne od pozycji i wymaga **Read from another field**, dzięki czemu ich dane wejściowe pozostają oddzielone od celu. **Run only once per document** nie znosi tego ograniczenia. Jeśli wymagane jest warunkowe zastąpienie prefiksu, użyj [dwóch kroków Affix w przykładzie dotyczącym prefiksu PO](correct-po-number-ocr-error.md).
 
 ## Zasady transformacji a PO matching
 
@@ -253,7 +290,7 @@ Reguły tabeli danych i reguły kolumn zmieniają to, co widzi moduł dopasowuj�
 
 ## Logs
 
-Gdy **Log execution** jest włączone, każde zastosowanie reguły jest zapisywane w **Document Types → (document type) → Logs**, wraz z wynikiem (applied, no change, skipped), dokumentem oraz — w przypadku reguł pominiętych — śladem warunku wyjaśniającym dlaczego. Zobacz [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+Gdy **Log execution** jest włączone, każde zastosowanie reguły jest zapisywane w **Document Types → (document type) → Logs**, wraz z wynikiem (applied, no change, skipped), dokumentem oraz — w przypadku reguł pominiętych — śladem warunku wyjaśniającym dlaczego. Zobacz [Rule Execution Logs](../rule-execution-logs.md) i [Odczyt śladu warunku](../rule-conditions-applies-when.md#odczyt-sladu-warunku-w-logach).
 
 ## Sprawdzone praktyki
 
@@ -273,7 +310,8 @@ Gdy **Log execution** jest włączone, każde zastosowanie reguły jest zapisywa
 | Tabela danych zyskuje jeden wiersz przy każdym zapisie | Krok **Add a row** bez wcześniejszego **Clear all rows**. Dodaj najpierw krok czyszczenia albo włącz run once. |
 | Dopasowanie zamówienia ginie po zapisie | Reguła tabeli danych zastąpiła dopasowane wiersze. Przyczyna na dokumencie wskazuje regułę; spraw, by reguła odtwarzała te same wiersze, albo ustaw ją na uruchomienie jednorazowe. |
 | Reguła dopasowująca nigdy nie uruchamia się po transformacji | Reguła zmieniła liczbę wierszy; dostosuj warunek aktywacji reguły dopasowującej. |
-| Reguła potrzebuje wartości z danych podstawowych dostawcy, ale jest ona nadal pusta | Włącz **Run after lookup population (before PO match)**. |
+| Reguła potrzebuje wartości z danych podstawowych dostawcy, ale jest ona nadal pusta | Włącz **Also run after master data lookup**. |
+| Pole ma inną wartość, niż powinna zapisać reguła | Inna reguła może później zapisywać ten sam cel. Sprawdź kolejność na liście (numer rangi) i kolejność uruchamiania według zakresów; wygrywa późniejsza reguła. |
 | Data nie jest przeformatowywana | Reformat date oczekuje na wejściu `YYYY-MM-DD`. |
 
 ## Powiązane
@@ -285,4 +323,4 @@ Gdy **Log execution** jest włączone, każde zastosowanie reguły jest zapisywa
 
 ## Szczegółowe szkolenie praktyczne
 
-[Kompletny przegląd praktyczny i dziewięć samouczków dla administratorów](complete-practical-guide.md) obejmuje wszystkie sprawdzone operacje transformacji, przetestowane przykłady, kontrprzykłady i obecne ograniczenia podglądu.
+[Zasady transformacji: przykłady praktyczne](complete-practical-guide.md) zbiera przetestowane dane wejściowe i wyniki dla każdego kroku, kontrprzykłady, ograniczenia podglądu oraz dziewięć krótkich samouczków wideo.

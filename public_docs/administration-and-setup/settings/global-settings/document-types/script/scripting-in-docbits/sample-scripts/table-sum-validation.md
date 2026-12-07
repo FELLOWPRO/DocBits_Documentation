@@ -2,11 +2,15 @@
 
 ## Co robi ten skrypt?
 
-Waliduje, czy suma wszystkich kwot pozycji w tabeli faktury odpowiada kwocie netto dokumentu. Jeśli rozbieżność przekracza 0,01, obliczona suma zastępuje wyodrębnioną kwotę netto — zapewniając spójność między pozycjami a polami nagłówka.
+Sprawdza, czy suma wszystkich kwot pozycji w tabeli faktury odpowiada kwocie netto dokumentu. Jeśli różnica przekracza 0,01, pierwszy skrypt poniżej nadpisuje wyodrębnioną kwotę netto obliczoną sumą.
+
+{% hint style="warning" %}
+**Ryzyko:** Nadpisanie kwoty netto ukrywa błędy ekstrakcji, ponieważ wartość nagłówka zawsze zgadza się wtedy z pozycjami. Jeśli chcesz, aby osoba przyjrzała się różnicom, użyj poniższego wariantu „Oznaczenie jako nieprawidłowe zamiast nadpisywania”.
+{% endhint %}
 
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 

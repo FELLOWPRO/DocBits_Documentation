@@ -1,34 +1,23 @@
 # Testowanie skryptów
 
-## Dokładne testowanie skryptów w kontrolowanym środowisku jest kluczowe przed wdrożeniem ich do działającego przepływu pracy przetwarzania dokumentów. Oto kilka powodów, dlaczego jest to ważne.
+Skrypt automatycznie zmienia dane dokumentu. Błędny skrypt może zapisać złe wartości w każdym dokumencie danego typu, dlatego przetestuj każdy skrypt, zanim zostanie uruchomiony na prawdziwych dokumentach. Jest to szczególnie ważne w środowiskach klientów, takich jak sandbox, demo i produkcja.
 
-### Zapobieganie błędom:
+Edytor skryptów nie ma przycisku **Test**. Skrypt testujesz, przetwarzając prawdziwe lub testowe dokumenty, jak opisano poniżej.
 
-* Skrypty mogą zawierać błędy, czy to z powodu błędów składniowych, błędów logicznych, czy nieprzewidzianych przypadków brzegowych.&#x20;
-* Testowanie w kontrolowanym środowisku pozwala zidentyfikować i naprawić te błędy, zanim skrypt zostanie wdrożony w działającym przepływie pracy.&#x20;
-* Pomaga to uniknąć potencjalnych problemów i przestojów.
+## Jak testować skrypt
 
-### Bezpieczeństwo danych:
+1. **Najpierw pracuj w organizacji testowej lub środowisku deweloperskim.** Nie wypróbowuj nowego skryptu na produkcji.
+2. **Zachowaj skrypt nieaktywny na czas testów.** Utwórz skrypt lub wersję roboczą zmienionej wersji i pozostaw ją nieaktywną albo ją wyłącz. Zobacz [Aktywacja skryptów i zarządzanie nimi](script-activation-and-management.md): opublikowana wersja jest tylko do odczytu, więc zmiany wprowadza się w wersji roboczej i aktywuje dopiero wtedy, gdy jest gotowa.
+3. **Wybierz reprezentatywne dokumenty.** Uwzględnij zwykły dokument, dokumenty z brakującymi wartościami oraz dokument z nietypowymi wartościami, takimi jak inne waluty lub daty.
+4. **Włącz skrypt i przetwórz dokumenty.** Prześlij je lub uruchom ponownie istniejące dokumenty testowe, aby skrypt został uruchomiony przy swoim wyzwalaczu.
+5. **Sprawdź wynik.** Porównaj wartości pól z oczekiwanymi. Na ekranie walidacji dokumentu log skryptów wymienia uruchomione skrypty (nazwa, wyzwalacz, status, ostatnie wykonanie i czas), dzięki czemu widać, czy Twój skrypt został uruchomiony i czy zawiódł.
+6. **Popraw i powtórz.** Edytuj wersję roboczą, zapisz ją i uruchom te same dokumenty ponownie, aż wynik będzie prawidłowy.
+7. **Wdróż.** Uczyń przetestowaną wersję aktywną w środowisku docelowym i sprawdź pierwsze prawdziwe dokumenty.
 
-* W działającym przepływie pracy użycie wadliwych skryptów może spowodować utratę lub uszkodzenie danych, co może prowadzić do poważnych problemów z bezpieczeństwem.&#x20;
-* Testowanie w kontrolowanym środowisku pozwala zidentyfikować i naprawić potencjalne luki w zabezpieczeniach, zanim dotkną one wrażliwych danych.
+## Typowe błędy
 
-### Zapewnienie funkcjonalności:
+* Błędny **Trigger On** lub **Execution order**: skrypt uruchamia się za wcześnie lub za późno albo po innym skrypcie, który nadpisuje jego wynik. Kolejność wykonania sortuje tylko skrypty z tym samym wyzwalaczem.
+* Literówka w nazwie pola: `get_field_value` zwraca wtedy wartość domyślną, a `set_field_value` tworzy nowe pole zamiast wypełnić istniejące. Sprawdź techniczne nazwy pól na stronie [Pola](../fields/README.md).
+* Skrypt, który działa na jednym dokumencie, ale zawodzi na dokumentach z pustą wartością: zawsze testuj z pustymi wartościami.
 
-* Skrypty są projektowane w celu automatyzacji określonych zadań lub usprawnienia procesów.&#x20;
-* Dokładne testowanie pomaga upewnić się, że skrypt prawidłowo wykonuje pożądane funkcje i daje zamierzone rezultaty.&#x20;
-* Pomaga to poprawić wydajność i jakość przetwarzania dokumentów.
-
-### Dostosowanie do różnych środowisk:
-
-* Kontrolowane środowisko testowe pozwala przetestować skrypt w różnych warunkach i upewnić się, że działa on stabilnie w różnych środowiskach.&#x20;
-* Jest to szczególnie ważne, gdy skrypt jest wdrażany w różnych konfiguracjach systemowych lub z różnymi zestawami danych.
-
-### Użyteczność:
-
-* Testowanie w kontrolowanym środowisku pozwala również sprawdzić użyteczność skryptu i upewnić się, że jest on łatwy w użyciu i zrozumiały.&#x20;
-* Informacje zwrotne z procesu testowania pozwalają w razie potrzeby dostroić skrypt, aby poprawić komfort użytkowania.
-
-
-
-Ogólnie rzecz biorąc, dokładne testowanie skryptów w kontrolowanym środowisku pomaga zapewnić niezawodność, bezpieczeństwo i skuteczność przetwarzania dokumentów. Jest to nieodzowny krok pozwalający zidentyfikować potencjalne problemy i upewnić się, że skrypt działa optymalnie przed wdrożeniem go w działającym przepływie pracy.
+Jeśli skrypt zawodzi lub nie daje żadnego efektu, sprawdź najpierw status w logu skryptów, a potem kod. [Asystent AI](script-ai-assistant.md) może pomóc wyjaśnić błąd.

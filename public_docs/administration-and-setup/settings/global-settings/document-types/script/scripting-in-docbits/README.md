@@ -8,13 +8,15 @@ Najważniejsze funkcje skryptów w DocBits
 
 Film pokazuje w edytorze skryptów, jak odczytać pole (`get_field_value`), ustawić wartość (`set_field_value`), obliczyć termin płatności (`set_date_value`), oznaczyć pole jako nieprawidłowe (`set_field_as_invalid`) i uczynić je obowiązkowym (`set_is_required`).
 
-## Przewodnik po skryptach Docbits
+## Przewodnik po skryptach DocBits
 
-Witamy w przewodniku po skryptach Docbits! Tutaj dowiesz się, jak używać skryptów do automatyzacji i ulepszania przetwarzania dokumentów w Docbits. Skrypty umożliwiają niestandardową manipulację polami, transformację danych i implementację logiki w różnych typach dokumentów.
+Witamy w przewodniku po skryptach DocBits! Tutaj dowiesz się, jak używać skryptów do automatyzacji i ulepszania przetwarzania dokumentów w DocBits. Skrypty umożliwiają niestandardową manipulację polami, transformację danych i implementację logiki w różnych typach dokumentów.
 
 ### Pierwsze kroki
 
-Skrypty w Docbits są pisane w języku Python. Wchodzą w interakcję z polami dokumentów i metadanymi, aby wykonywać szeroki zakres operacji, od prostego formatowania danych po złożoną logikę.
+Skrypty w DocBits są pisane w języku Python. Wchodzą w interakcję z polami dokumentów i metadanymi, aby wykonywać szeroki zakres operacji, od prostego formatowania danych po złożoną logikę. Skrypt jest uruchamiany w punkcie przetwarzania ustawionym w opcji **Trigger On** (na przykład **After Extraction** lub **Before Validation**); pełną listę znajdziesz w [Skrypt](../README.md), a edytor opisuje [Tworzenie i edycja skryptów](../creating-and-editing-scripts.md).
+
+Zmienne, które otrzymuje każdy skrypt, takie jak `document_data`, są wymienione w [Zmienne kontekstowe](context-variables.md). Funkcje są pogrupowane w [Funkcje](functions.md).
 
 #### Kluczowe funkcje
 
@@ -50,4 +52,4 @@ if currency_value:
     set_field_value(document_data, "currency", currency_value)
 ```
 
-
+Więcej przykładów dla wyszukiwania, dopasowania PO, zadań, terminów płatności, kodów podatkowych i wykrywania duplikatów znajduje się w [przykładowych skryptach](sample-scripts/README.md). Przetestuj każdy skrypt, zanim go włączysz, zobacz [Testowanie skryptów](../testing-scripts.md).

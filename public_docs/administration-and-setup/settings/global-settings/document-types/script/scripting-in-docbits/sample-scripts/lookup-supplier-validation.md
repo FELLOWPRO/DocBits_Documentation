@@ -4,9 +4,14 @@
 
 Waliduje numer dostawcy z faktury względem danych podstawowych w tabeli wyszukiwania. Jeśli dostawca zostanie znaleziony, jego nazwa i warunki płatności są automatycznie uzupełniane. Jeśli nie zostanie znaleziony, pole jest oznaczane jako nieprawidłowe, aby użytkownik mógł je poprawić.
 
+## Zanim go użyjesz
+
+* W Twojej organizacji musi istnieć tabela wyszukiwania o nazwie `supplier` z kolumnami `VENDOR_ID`, `NAME` i `PAYMENT_TERMS`. Zmień nazwę tabeli i kolumn w skrypcie, aby pasowały do Twoich danych głównych.
+* Typ dokumentu potrzebuje pól `supplier_id`, `supplier_name` i `payment_terms`.
+
 ## Wyzwalacz
 
-`AFTER_FORMATTING` na typie dokumentu **INVOICE**
+`AFTER_FORMATTING` na typie dokumentu **INVOICE**. Wyzwalacz wybiera się przy tworzeniu skryptu; zobacz [Przykładowe Skrypty](README.md#triggers).
 
 ## Pełny skrypt
 

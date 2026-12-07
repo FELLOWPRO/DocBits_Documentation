@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Overview
+Peppol BIS Billing 3.0 is the European e-invoicing format used on the Peppol network. It is a UBL XML invoice that follows the European standard EN 16931. DocBits reads such an invoice directly from its XML, extracts the invoice data into the DocBits fields and renders a readable PDF preview, so that no data has to be keyed in or recognised from a scan.
 
-This section describes the implementation plan for importing and mapping data from XML files using the Peppol BIS Billing 3.0 schema. Peppol BIS Billing 3.0 was developed to standardize e-billing processes and ensure compliance with European standards.
+Use this page to see which Peppol elements DocBits reads, and where you can adjust them.
 
-### Objectives&#x20;
+{% hint style="info" %}
+DocBits processes the Peppol invoice **file**. Receiving files from the Peppol network requires an access point or another way to deliver the XML to DocBits (for example e-mail or upload); this is a separate integration. See the [International guide](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Ensure full compliance with Peppol BIS Billing 3.0 specifications.
-* Seamless integration of e-invoice data into our accounts payable system using DocBits.
-* Improve data quality and processing efficiency.
+## Where to find it
 
-### Scope&#x20;
+**Settings → Document Processing → Document Types → Invoice → E-Doc**, then open the format **PEPPOL BIS 3.0** (listed under International). The format has the three steps **Transformation**, **Extraction Paths** and **Preview**; see [Electronic documents and EDI configuration](../README.md) for how they work together.
 
-The scope of this project is to map key elements of the Peppol BIS Billing 3.0 schema to our internal data structures. In particular, the mapping will cover the following areas:
+* The Transformation of this format and its XML mapping are documented in [Transformation file and Mapping](transformation-file-and-mapping.md), including a download of the standard Transformation file.
+* To change a step, create a draft with the pencil icon, test it with a representative document and activate it with the checkmark.
 
-* Vendor and Buyer details
-* Invoice details&#x20;
-* Invoice lines
-* Payment instructions
-* Tax and legal information
+## What DocBits reads
 
-### Key elements and mapping
+The standard configuration covers these areas of the Peppol invoice:
 
-**Vendor information:**
+| Area | UBL element | Content |
+| --- | --- | --- |
+| Vendor | `cac:AccountingSupplierParty` | Electronic address (`cbc:EndpointID`), name, legal registration number (`cbc:CompanyID`), street, city and postal code |
+| Buyer | `cac:AccountingCustomerParty` | Electronic address, name, legal registration number, street, city and postal code |
+| Invoice details | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Invoice number, issue date, due date and invoice type |
+| Invoice lines | `cac:InvoiceLine` | Line number, invoiced quantity, line amount, description, item name, the vendor's item number, price per unit and base quantity |
+| Payment instructions | `cac:PaymentMeans` | Code for the payment method (`cbc:PaymentMeansCode`) and payment identifier (`cbc:PaymentID`) |
+| Tax | `cac:TaxTotal` | Total tax amount and the details per tax subtotal (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: Electronic address of the vendor
-  * cbc:Name: Trade name of the vendor
-  * cbc:CompanyID: Legal registration number of the vendor
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Address details of the vendor
+The Transformation maps each of these elements to a structured XML tree, which the Extraction Paths then assign to DocBits fields and table columns. The complete element list is in [Transformation file and Mapping](transformation-file-and-mapping.md).
 
-**Buyer information:**
+## Preview
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: Electronic address of the buyer
-  * cbc:Name: Trade name of the buyer
-  * cbc:CompanyID: Legal registration number of the buyer
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Address details of the buyer
-
-**Invoice details:**
-
-* cbc:ID: Invoice number
-* cbc:IssueDate: Issue date of the invoice
-* cbc:DueDate: Invoice due date
-* cbc:InvoiceTypeCode: Invoice type
-
-**Invoice lines:**
-
-* cac:InvoiceLine
-  * cbc:ID: Invoice line number
-  * cbc:InvoicedQuantity: Invoiced quantity
-  * cbc:LineExtensionAmount: Line extension amount
-  * cbc:Description: Description of the billing position
-  * cac:Item
-    * cbc:Name: Item name
-    * cbc:SellerItemIdentification/cbc:ID: Item number of the vendor
-  * cac:Price
-    * cbc:PriceAmount: Price per unit
-    * cbc:BaseQuantity: Base quantity for the price
-
-**Payment instructions:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: Code to identify the payment method
-  * cbc:PaymentID: Payment identifier
-
-**Tax information:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: Total tax amount
-  * cac:TaxSubtotal: Details for each interim tax amount
-
-### PDF preview for e-invoice
-
-A PDF document is generated according to a standard layout with the imported fields in order to provide the user with a preview for reference purposes. Further customization of the PDF preview layout is possible but requires additional effort.
+DocBits generates a PDF from the imported fields with a standard layout, so users have a readable document for reference. The layout is defined in the **Preview** step of the format and can be adjusted there.

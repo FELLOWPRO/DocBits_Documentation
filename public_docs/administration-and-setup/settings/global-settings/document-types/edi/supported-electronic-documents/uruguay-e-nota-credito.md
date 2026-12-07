@@ -19,7 +19,7 @@ Uruguay e-Nota de Crédito is the electronic credit note within the CFE system, 
 
 ## What DocBits does with it
 
-DocBits recognizes the document as a credit note (dedicated classification). Field extraction, transformation and preview use the shared invoice paths; there is no separate credit-note bundle for this label. Before relying on it, check that the effective invoice or credit-note mapping in your organization produces the right values (amounts, tax, reference to the original e-Factura) with a representative file. The related [URUGUAY E-FACTURA](uruguay-e-factura.md) entry covers the invoice itself.
+DocBits recognizes the document as a credit note (dedicated classification). Field extraction, transformation and preview use the shared invoice paths; there is no separate credit-note bundle for this label. Before relying on it, check that the effective invoice or credit-note mapping in your organization produces the right values (amounts, tax, reference to the original e-Factura) with a representative file. The related [URUGUAY E-FACTURA](uruguay-cfe.md) entry covers the invoice itself.
 
 ## Default Preview
 
@@ -28,5 +28,5 @@ DocBits recognizes the document as a credit note (dedicated classification). Fie
 ## Related
 
 * [Uruguay country guide](uruguay.md)
-* [URUGUAY E-FACTURA](uruguay-e-factura.md)
+* [URUGUAY E-FACTURA](uruguay-cfe.md)
 * [Supported Electronic Documents](./)

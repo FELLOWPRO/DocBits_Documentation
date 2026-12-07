@@ -24,7 +24,7 @@ DocBits provides Preview, Field Extraction and Transformation entries for ZUGFeR
 
 ## Related
 
-* [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx-1-0-07-2-zugferd-2-3-2.md)
-* [ZUGFeRD 2.3.2 field mapping](../zugferd/zugferd-2-3-2.md)
+* [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
+* [ZUGFeRD 2.3.2 field mapping](../zugferd/README.md)
 * [ZUGFeRD Configuration](../zugferd/configuration.md)
 * [Supported Electronic Documents](./)

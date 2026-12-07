@@ -25,4 +25,4 @@ Una factura alemana con categoría `S` y porcentaje `19` necesita el código con
 
 Compare país, categoría, porcentaje, alcance y activación. Compruebe la respuesta de integración antes de repetir una exportación con resultado incierto. Eliminar la asignación cambia operaciones futuras; no revierte exportaciones anteriores.
 
-Consulte [Validación de facturas electrónicas](validation-rules.md) y [Exportación](../export.md).
+Consulte [Validación de facturas electrónicas](validation-rules/README.md) y [Exportación](../export.md).

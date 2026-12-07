@@ -8,7 +8,7 @@ Cómo crear un árbol de decisión en DocBits (condiciones, políticas, pruebas 
 
 Un árbol de decisión es una tabla de reglas: describes condiciones sobre los campos del documento (por ejemplo, *Total Amount <= 1000*) y qué debe devolverse cuando se cumplen las condiciones (por ejemplo, un usuario o un grupo). DocBits evalúa las reglas para un documento y devuelve el resultado, de modo que puedes automatizar decisiones de enrutamiento y asignación sin programar scripts. Un uso habitual es elegir el grupo de aprobación de una factura según su importe.
 
-Los árboles de decisión se utilizan desde los flujos de trabajo: una tarjeta de flujo de trabajo puede pedir a un árbol de decisión un usuario o un grupo, por ejemplo para asignar una tarea. Consulta [Workflow](../../../workflow/README.md).
+Los árboles de decisión se utilizan desde los flujos de trabajo: una tarjeta de flujo de trabajo puede pedir a un árbol de decisión un usuario o un grupo, por ejemplo para asignar una tarea. Consulta [Workflow](../../workflow/README.md).
 
 Abre la página desde **Settings → Document Processing → Decision Trees**. Solo los administradores pueden verla.
 

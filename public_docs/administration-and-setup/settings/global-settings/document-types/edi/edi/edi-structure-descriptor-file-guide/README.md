@@ -13,9 +13,9 @@ _For a full example with segment details, see_ [_Structure Descriptor Example_](
 
 #### **Accessing the File**
 
-1. Go to **Settings** → **Document Types** and open **E-Doc** for the document type you want to configure (for example _Purchase Order_). You need administrator access in your organization to edit these files.
+1. Go to **Settings → Document Processing → Document Types** and open **E-Doc** for the document type you want to configure (for example _Purchase Order_). You need administrator access in your organization to edit these files.
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="English Sandbox E-Doc page with the EDI format expanded and the STRUCTURE DESCRIPTOR JSON row listed above TRANSFORMATION, PREVIEW and EXTRACTION PATHS"><figcaption>Open E-Doc for your document type; the EDI format lists its configuration files.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="E-Doc page with the EDI format expanded and the STRUCTURE DESCRIPTOR JSON row listed above TRANSFORMATION, PREVIEW and EXTRACTION PATHS"><figcaption>Open E-Doc for your document type; the EDI format lists its configuration files.</figcaption></figure>
 
 2. Expand the **EDI** format. Its configuration files are listed together: **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** and **EXTRACTION PATHS**.
 3. Click the **STRUCTURE DESCRIPTOR** row, marked **JSON**, to open it.
@@ -29,7 +29,7 @@ The left column shows the file **Version** list. The version marked **Active** i
 * **Activate Changes**: Click the ✅ checkmark icon on a draft to approve and publish your changes.
   * <mark style="color:red;">**Note**</mark>: Activating a new version will **automatically deactivate** the previous one.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="English Sandbox Structure Descriptor JSON editor with the version list on the left showing version 1 marked Active and a pencil icon to create a draft"><figcaption>The Structure Descriptor file with its version list; the pencil creates a draft you can edit.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Structure Descriptor JSON editor with the version list on the left showing version 1 marked Active and a pencil icon to create a draft"><figcaption>The Structure Descriptor file with its version list; the pencil creates a draft you can edit.</figcaption></figure>
 
 ## 3. Preview Function (Preview Parsed Output)
 
@@ -42,7 +42,7 @@ The **Preview Function** lets you test how an uploaded EDI file is parsed with t
 * Open the **Structure Descriptor** file as described above.
 * Click **Preview** in the upper right to open the test panel.
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="English Sandbox Structure Descriptor page with the Preview test panel open, showing the Document Id input field and the Test button" width="560"><figcaption>The test panel: enter a Document ID and press Test.</figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Structure Descriptor page with the Preview test panel open, showing the Document Id input field and the Test button" width="560"><figcaption>The test panel: enter a Document ID and press Test.</figcaption></figure></div>
 
 * Enter the **Document ID** into the field and press **Test**.
 * The resulting **structured output** is displayed next to the editor.
@@ -54,4 +54,4 @@ This is especially useful for debugging mappings and validating structural group
 A video guide for this file type is available on the [Videos page.](../edi-videos.md)\
 Use it to follow along with setup, editing, and previewing.
 
-The views show an existing configuration and version. Settings vary by document type and format. Validate changes in a draft before activation.
+**Risk:** activating a draft replaces the active version immediately for new EDI documents. Validate changes in a draft with the Preview function before you activate.

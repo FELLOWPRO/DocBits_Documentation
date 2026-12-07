@@ -27,4 +27,4 @@ Jeśli odpowiedź nie ma użytecznego źródła, spróbuj bardziej szczegółowe
 
 Asystent przeszukuje **publiczne strony pomocy DocBits**. Nie przeszukuje faktur ani innych dokumentów biznesowych przesłanych przez Twoją organizację. Aby je przeszukiwać, zobacz [Fulltext Search](../document-processing/module/fulltext-search.md).
 
-Więcej o tym, [jak wyszukiwanie w dokumentacji pozostaje aktualne](documentation-search.md).
+Więcej o tym, [jak wyszukiwanie w dokumentacji pozostaje aktualne](README.md).

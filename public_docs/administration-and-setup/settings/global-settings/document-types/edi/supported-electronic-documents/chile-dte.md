@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych CHILE DTE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Chile](countries/chile.md). Wybierz typ dokumentu biznesowego przed sprawdzeniem pól. Faktury, noty kredytowe i informacje o dostawie używają różnych mapowań.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Chile](chile.md). Wybierz typ dokumentu biznesowego przed sprawdzeniem pól. Faktury, noty kredytowe i informacje o dostawie używają różnych mapowań.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -94,5 +94,5 @@ Element koperty to `<EnvioDTE>`, a każdy DTE jest opakowany w `<DTE><Documento>
 
 ## Zobacz również
 
-- [Obecnie obsługiwane standardy e-faktur](../currently-supported-e-invoice-standards/README.md)
+- [Obecnie obsługiwane standardy e-faktur](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

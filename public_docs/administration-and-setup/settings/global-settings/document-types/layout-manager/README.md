@@ -30,11 +30,11 @@ Zakładka **Selection rules** każdego ekranu zawiera reguły wybierające ukła
 
 #### Powiązane strony
 
-* [Przeznaczenie i zastosowanie](purpose-and-use.md)
+* [Przeznaczenie i zastosowanie](README.md)
 * [Poruszanie się po Layout Builderze](navigating-the-layout-manager.md)
 * [Konfigurowanie właściwości pól](configuring-field-properties.md)
 * [Korzystanie z podglądu szablonu](using-the-template-preview.md)
 * [Zapisywanie i stosowanie zmian](save-and-apply-changes.md)
 * [Reguły wyboru układu](layout-selection-rules.md)
-* [Najlepsze praktyki](best-practices.md)
+* [Najlepsze praktyki](README.md)
 * [Rozwiązywanie problemów](troubleshooting.md)

@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego JP PINT w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Japonia](countries/japan.md). Samofakturowanie jest wariantem procesu biznesowego, a nie wyborem języka. Sprawdź identyfikator dostosowania i skonfigurowany wariant.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Japonia](japan.md). Samofakturowanie jest wariantem procesu biznesowego, a nie wyborem języka. Sprawdź identyfikator dostosowania i skonfigurowany wariant.
 {% endhint %}
 
 | Właściwość           | Wartość                                        |
@@ -34,4 +34,4 @@ JP PINT to japońskie wdrożenie międzynarodowego modelu faktury Peppol (PINT).
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [JP PINT Self-Billing](jp-pint-self-billing.md)
+* [JP PINT Self-Billing](jp-pint.md)

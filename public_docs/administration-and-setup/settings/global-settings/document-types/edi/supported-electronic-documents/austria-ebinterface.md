@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego AUSTRIA EBINTERFACE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Austria](countries/austria.md). Dopasuj przestrzeń nazw XML do skonfigurowanej wersji. Inna przestrzeń nazw może wymagać innego mapowania.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Austria](austria.md). Dopasuj przestrzeń nazw XML do skonfigurowanej wersji. Inna przestrzeń nazw może wymagać innego mapowania.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -95,6 +95,6 @@ Wszystkie wersje współdzielą element główny `<eb:Invoice>` z odpowiednim UR
 
 ## Powiązane
 
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+- [Austria ebInterface 6.0](austria-ebinterface.md)
+- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Obsługiwane dokumenty elektroniczne](./)

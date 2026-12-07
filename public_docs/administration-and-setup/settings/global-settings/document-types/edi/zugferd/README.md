@@ -10,12 +10,12 @@ DocBits wyodrębnia pola z dokumentów ZUGFeRD i porównuje je z systemami ERP I
 
 DocBits obsługuje wiele wersji standardu ZUGFeRD:
 
-* [ZUGFeRD 1.0](versions/zugferd-1-0.md)
-* [ZUGFeRD 2.0](versions/zugferd-2-0.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](versions/zugferd-2-1.md)
-* [ZUGFeRD 2.2](versions/zugferd-2-2.md)
-* [ZUGFeRD 2.3](versions/zugferd-2-3.md)
-* [ZUGFeRD 2.3.2](versions/zugferd-2-3-2.md)
+* [ZUGFeRD 1.0](README.md)
+* [ZUGFeRD 2.0](README.md)
+* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
+* [ZUGFeRD 2.2](README.md)
+* [ZUGFeRD 2.3](README.md)
+* [ZUGFeRD 2.3.2](README.md)
 
 ## Pełne mapowanie pól nagłówka {#vollstandige-header-feldzuordnung}
 

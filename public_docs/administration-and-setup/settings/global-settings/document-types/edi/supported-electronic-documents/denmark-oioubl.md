@@ -7,7 +7,7 @@ description: Obsługa elektronicznych dokumentów Denmark OIOUBL 2.1 w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Dania](countries/denmark.md). OIOUBL i Peppol BIS to odrębne profile. Sama składnia UBL nie określa profilu krajowego.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Dania](denmark.md). OIOUBL i Peppol BIS to odrębne profile. Sama składnia UBL nie określa profilu krajowego.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -91,5 +91,5 @@ Elementem głównym jest `<Invoice>` (lub `<CreditNote>`) w przestrzeni nazw UBL
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy e-faktur](../currently-supported-e-invoice-standards/README.md)
+- [Aktualnie obsługiwane standardy e-faktur](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

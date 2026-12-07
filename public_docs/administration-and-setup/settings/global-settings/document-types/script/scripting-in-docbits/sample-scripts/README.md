@@ -28,6 +28,6 @@ Gotowe do użycia przykłady skryptów dla typowych przypadków automatyzacji w 
 ### Starsze przykłady
 - [Obliczanie Łącznych Opłat](calculating-total-charges-script-for-docbits-1.md) — Sumowanie kwot frachtu i pakowania
 - [Usuwanie Pustych Wierszy](delete-lines-with-empty-quantity-and-amount.md) — Usuwanie wierszy z zerową ilością/kwotą
-- [Numery Certyfikatów Eksportowych](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Dopełnianie numerów referencyjnych zerami wiodącymi
-- [Rozszerzone Numery Faktur](generating-extended-invoice-numbers-script-for-docbits-1.md) — Łączenie ID faktury i numeru ZZ
+- [Numery Certyfikatów Eksportowych](more-examples.md) — Dopełnianie numerów referencyjnych zerami wiodącymi
+- [Rozszerzone Numery Faktur](more-examples.md) — Łączenie ID faktury i numeru ZZ
 - [USD jako Domyślna Waluta](usd-as-default-currency.md) — Ustawienie USD jako domyślnej waluty

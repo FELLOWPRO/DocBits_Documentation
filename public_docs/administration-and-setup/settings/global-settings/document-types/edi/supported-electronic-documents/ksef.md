@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego KSEF w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Polska](countries/poland.md). FA2 i FA3 mają różne struktury. Potwierdź schemat źródłowy i przetestuj właściwe mapowanie; parsowanie nie przesyła faktury do KSeF.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Polska](poland.md). FA2 i FA3 mają różne struktury. Potwierdź schemat źródłowy i przetestuj właściwe mapowanie; parsowanie nie przesyła faktury do KSeF.
 {% endhint %}
 
 | Właściwość           | Wartość                                          |
@@ -34,5 +34,5 @@ KSeF to Krajowy System e-Faktur prowadzony przez Ministerstwo Finansów. Stanie 
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* [KSeF FA2](ksef.md)
+* [KSeF FA3](ksef.md)

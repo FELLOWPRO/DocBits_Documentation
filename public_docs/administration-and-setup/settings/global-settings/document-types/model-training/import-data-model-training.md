@@ -43,4 +43,4 @@ Aby sprawdzić klasyfikację, wybierz **Klasyfikacja testów**, a następnie prz
 
 <figure><img src="../../../../../.gitbook/assets/dbdc651-test-dialog-pl-20261011.png" alt="Okno dialogowe Klasyfikacja testów z obszarem przeciągnij i upuść oraz polem Wgrywać"><figcaption><p>Użyj Klasyfikacja testów, aby sprawdzić model na innym dokumencie.</p></figcaption></figure>
 
-Informacje o interpretacji wyniku znajdziesz w sekcji [Testowanie modelu](testing-the-model.md). Jeśli wynik jest słaby, przejrzyj [dane treningowe](manage-training-data.md) i [przewodnik rozwiązywania problemów](troubleshooting.md), zanim dodasz więcej próbek.
+Informacje o interpretacji wyniku znajdziesz w sekcji [Testowanie modelu](testing-the-model.md). Jeśli wynik jest słaby, przejrzyj [dane treningowe](manage-training-data.md) i [przewodnik rozwiązywania problemów](README.md), zanim dodasz więcej próbek.

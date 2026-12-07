@@ -57,4 +57,4 @@ Oprócz ogólnego dekodowania kodów QR, DocBits rozpoznaje **siedem odrębnych 
 
 ### **Powiązane strony**
 
-[Szczegóły ekstrakcji kodów kreskowych](bar-code-extractions.md)
+[Szczegóły ekstrakcji kodów kreskowych](README.md)

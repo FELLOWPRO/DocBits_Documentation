@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego URUGUAY CFE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Urugwaj](countries/uruguay.md). Wpisy not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Potwierdź wersję CFE i faktycznie używane mapowanie faktur lub not kredytowych.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Urugwaj](uruguay.md). Wpisy not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Potwierdź wersję CFE i faktycznie używane mapowanie faktur lub not kredytowych.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -34,5 +34,5 @@ CFE (Comprobante Fiscal Electrónico) to urugwajski standard elektronicznego dok
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [Uruguay CFE 24](uruguay-cfe-24.md)
-* [Uruguay CFE 25](uruguay-cfe-25.md)
+* [Uruguay CFE 24](uruguay-cfe.md)
+* [Uruguay CFE 25](uruguay-cfe.md)

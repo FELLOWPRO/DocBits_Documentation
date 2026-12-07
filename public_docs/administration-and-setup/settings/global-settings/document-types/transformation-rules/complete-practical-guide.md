@@ -70,15 +70,15 @@ Zweryfikowany edytor oferuje 14 kroków wartości dla nagłówka/kolumny, dwa kr
 
 ## Dziewięć szczegółowych sekwencji praktycznych
 
-- [01 · Podstawy, zakresy obowiązywania i bezpieczne testy](01-foundations.md)
-- [02 · Czyszczenie tekstu: wielkość liter, przycinanie i znaki](02-text-cleaning.md)
-- [03 · Kształtowanie numerów: wypełnienie, skrócenie, prefiks i sufiks](03-numbers-and-affixes.md)
-- [04 · Fragmenty i wzorce: wycinanie, wydobywanie, zamiana](04-substrings-and-patterns.md)
-- [05 · Mapowania wartości i reguły na wiersz tabeli](05-value-mapping.md)
-- [06 · Prawidłowe formatowanie dat i liczb](06-dates-and-numbers.md)
-- [07 · Przejmowanie pól, wartości stałe, opróżnianie i wartości domyślne](07-field-copy-and-defaults.md)
-- [08 · Odbudowa wierszy tabeli](08-table-rows.md)
-- [09 · Routing, kolejność, dane podstawowe i powtórzenia](09-routing-and-execution.md)
+- [01 · Podstawy, zakresy obowiązywania i bezpieczne testy](complete-practical-guide.md)
+- [02 · Czyszczenie tekstu: wielkość liter, przycinanie i znaki](complete-practical-guide.md)
+- [03 · Kształtowanie numerów: wypełnienie, skrócenie, prefiks i sufiks](complete-practical-guide.md)
+- [04 · Fragmenty i wzorce: wycinanie, wydobywanie, zamiana](complete-practical-guide.md)
+- [05 · Mapowania wartości i reguły na wiersz tabeli](complete-practical-guide.md)
+- [06 · Prawidłowe formatowanie dat i liczb](complete-practical-guide.md)
+- [07 · Przejmowanie pól, wartości stałe, opróżnianie i wartości domyślne](complete-practical-guide.md)
+- [08 · Odbudowa wierszy tabeli](complete-practical-guide.md)
+- [09 · Routing, kolejność, dane podstawowe i powtórzenia](complete-practical-guide.md)
 
 | Sekwencja | Treść | Konkretny punkt kontrolny |
 | --- | --- | --- |

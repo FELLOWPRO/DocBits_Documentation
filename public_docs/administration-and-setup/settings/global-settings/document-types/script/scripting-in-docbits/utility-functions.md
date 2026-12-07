@@ -1,8 +1,8 @@
 # Hulpfuncties
 
-Ingebouwde functies voor stringverwerking, wiskunde, datumbewerkingen, regex en datatypes.
+Gebruik deze functies om waarden op te schonen, namen te vergelijken, met een reguliere expressie waarden uit de documenttekst te halen en met datums te werken. De meeste gedragen zich als de Python-functie met dezelfde naam; basiskennis van Python is nuttig. Voor het algemene gedrag van Python, zie de Python-documentatie.
 
-**Source:** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Scripts maakt u aan onder **Instellingen → Documenttypen** (groep **Documentverwerking**) door bij een documenttype **Scripts** te selecteren; zie [Scripts activeren en beheren](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Veelvoorkomend bij Duitse klanten:** Leverdata worden vaak opgegeven als "KW 12". Patroon:
+**Kalenderweken:** Leverdata worden vaak als kalenderweek opgegeven, bijvoorbeeld "KW 12" in Duitse documenten. Patroon:
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Debug-uitvoer (alleen voor testen)
 ```
 
 {% hint style="warning" %}
-`print()` is alleen beschikbaar voor debugdoeleinden. Uitvoer gaat naar het serverlog, niet naar de gebruiker.
+`print()` is alleen beschikbaar voor debugdoeleinden. Uitvoer gaat naar het serverlog, niet naar de gebruiker, dus beheerders zien haar niet. Om een tussenresultaat zichtbaar te maken, toont u het als validatiemelding met `set_field_as_invalid()` of `set_field_as_valid()` en verwijdert u de melding na de test.
 {% endhint %}

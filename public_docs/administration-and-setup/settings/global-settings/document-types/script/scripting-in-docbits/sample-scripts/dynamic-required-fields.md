@@ -6,7 +6,7 @@ Stelt dynamisch veldvereisten in op basis van de documentinhoud. In dit voorbeel
 
 ## Trigger
 
-`ON_FIELD_CHANGE` op documenttype **INVOICE**
+`ON_FIELD_CHANGE` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers). De valuta `EUR` staat voor uw thuisvaluta; vervang haar door de valuta waarin uw organisatie boekt.
 
 ## Volledig Script
 

@@ -6,7 +6,7 @@ De controles op regelniveau (*hoeveelheid × eenheidsprijs = regeltotaal*) en PO
 
 ## Verbergen, niet verwijderen
 
-Standaardkolommen die u niet nodig hebt, worden verborgen, niet verwijderd; ze kunnen sowieso niet worden verwijderd. Ook voor uw eigen kolommen is verbergen de veiligere keuze zolang u niet zeker weet of een script of een exportmapping nog naar de kolom verwijst.
+Standaardkolommen die u niet nodig hebt, worden verborgen, niet verwijderd; ze kunnen sowieso niet worden verwijderd. Ook voor uw eigen kolommen is verbergen de veiligere keuze, omdat verwijderen geen bevestigingsvenster heeft. Verberg de kolom zolang u niet zeker weet of een script of een exportmapping er nog naar verwijst.
 
 ## Markeer alleen als verplicht wat de export blokkeert
 

@@ -1,61 +1,33 @@
 # Problemen oplossen
 
-## Scriptproblemen in DocBits oplossen en prestaties verbeteren
+Veelvoorkomende redenen waarom een script niet doet wat u verwacht, en wat u kunt controleren. De editor toont het script; de scriptlijst toont de trigger, uitvoeringsvolgorde, versie en status (zie [Scripts activeren en beheren](script-activation-and-management.md)).
 
-### Tips om fouten op te sporen:
+## Het script draait helemaal niet
 
-**Hulpmiddelen voor foutopsporing gebruiken:**
+| Controle | Uitleg |
+| --- | --- |
+| Is het script **Active**? | Een inactief script draait niet tijdens de documentverwerking. Controleer de schakelaar op de scriptkaart. |
+| Is de juiste versie actief? | Het opslaan van een concept activeert het niet. In **Version History** is de versie met het label **ACTIVE** degene die draait. |
+| Is het aan het juiste documenttype toegewezen? | Een script draait alleen voor documenten van het documenttype dat in het script is geselecteerd. |
+| Is de trigger juist? | Een script met `AFTER_FORMATTING` draait één keer per verwerkingsrun en reageert niet op latere bewerkingen door een gebruiker; daarvoor is `ON_FIELD_CHANGE` de trigger. Zie [Voorbeeldscripts](scripting-in-docbits/sample-scripts/README.md#triggers). |
+| Overschrijft een ander script het resultaat? | Scripts met dezelfde trigger draaien in uitvoeringsvolgorde en een script met een hoger nummer kan een waarde opnieuw wijzigen. Scripts met verschillende triggers draaien in de volgorde van de verwerkingsstappen (bijvoorbeeld **After Extraction** vóór **Before Validation**), ongeacht hun nummers; **All** draait als laatste. Controleer de labels voor trigger en **Execution order** op de kaarten. |
 
-* Gebruik debuggers of loggingframeworks om het verloop van het script te volgen en mogelijke foutbronnen te vinden.
+## Het script draait, maar het resultaat is fout of ontbreekt
 
-**Stap voor stap uitvoeren:**
+| Symptoom | Waarschijnlijke oorzaak | Wat te doen |
+| --- | --- | --- |
+| Een veld blijft leeg of ongewijzigd | De veldnaam in het script verschilt van de veldnaam van uw documenttype | Vergelijk de naam met de veldenlijst van het documenttype. |
+| `ValueError` bij het rekenen | De waarde is leeg of geen gewoon getal, bijvoorbeeld `1.234,56` of een lege tekenreeks | Converteer met `try` / `except ValueError` en gebruik een standaardwaarde, zoals in de [voorbeelden](scripting-in-docbits/sample-scripts/README.md). |
+| Een tabel wordt niet gevonden | De tabelnaam in `tables_dict.get("...")` is niet de naam van uw tabel | Controleer de tabelnaam van het documenttype. Een script dat op `INVOICE_TABLE` werkt, vindt niets in een andere tabel. |
+| Een datum of bedrag ziet er anders uit dan verwacht | Waarden worden opgemaakt met het datum- en bedragformaat van het document | Gebruik `set_date_value()` en `set_amount_value()`, die het formaat toepassen, zie [Veldfuncties](scripting-in-docbits/field-functions.md). |
+| Een zoekfunctie geeft `Fulltext search license is missing` | Full-text search is niet ingeschakeld voor de organisatie | Zie [Fulltext & Vector Zoekfuncties](scripting-in-docbits/fulltext-search-functions.md), of neem contact op met uw DocBits-contactpersoon. |
 
-* Voer het script stap voor stap uit en controleer na elke stap of het verwachte gedrag optreedt.
-* Dit helpt het precieze moment en de oorzaak van een fout te bepalen.
+## De oorzaak vinden
 
-**Tussenresultaten weergeven:**
+1. Reproduceer het probleem met één testdocument in een testorganisatie.
+2. Maak tussenwaarden zichtbaar: gebruik `set_field_as_invalid()` of `set_field_as_valid()` met een melding die de waarde bevat, bijvoorbeeld `f"net={net}"`. De uitvoer van `print()` gaat naar het serverlogboek, niet naar de editor. Verwijder dergelijke testmeldingen daarna.
+3. Schakel andere scripts van het documenttype tijdelijk uit, of vergelijk hun uitvoeringsvolgorde, om te vinden welk script de waarde wijzigt.
+4. Wijzig één ding tegelijk in een concept, test het en maak het concept pas daarna de actieve versie.
+5. Gebruikt u de [AI-assistent in de scripteditor](script-ai-assistant.md), geef hem dan het symptoom en een voorbeeldwaarde; vergelijk zijn suggestie met deze pagina voordat u haar activeert.
 
-* Laat gericht variabelen of tussenresultaten weergeven om de toestand van de code te controleren en de werking te begrijpen.
-
-### Onverwacht scriptgedrag onderzoeken:
-
-**Het probleem isoleren:**
-
-* Beperk het probleem tot een specifieke plek in de code of bepaalde invoergegevens om de oorzaak van het onverwachte gedrag te vinden.
-
-**Externe afhankelijkheden controleren:**
-
-Controleer of externe bronnen en bibliotheken correct zijn geïnstalleerd en ingesteld en of uw script er toegang toe heeft.
-
-**Wijzigingen controleren:**
-
-* Treedt het gedrag na een codewijziging op, controleer dan de recente wijzigingen en beoordeel of deze het probleem kunnen hebben veroorzaakt.
-
-### Prestaties verbeteren:
-
-**Knelpunten bepalen:**
-
-* Analyseer het script om knelpunten en inefficiënte onderdelen te vinden die de prestaties beïnvloeden.
-
-**Kritieke onderdelen optimaliseren:**
-
-* Controleer kritieke code en zoek verbeteringen, bijvoorbeeld met efficiëntere algoritmen of gegevensstructuren.
-
-**Schaalbaarheid beoordelen:**
-
-* Beoordeel hoe scripts zich gedragen bij een toenemende belasting.
-* Test onder verschillende belastingen om te controleren of het script ook bij intensief gebruik efficiënt werkt.
-
-### Documenteren en kennis delen:
-
-**Stappen voor probleemoplossing vastleggen:**
-
-* Leg vast welke stappen u hebt uitgevoerd om problemen te onderzoeken en op te lossen.
-* Zo kunt u vergelijkbare problemen later sneller herkennen en verhelpen.
-
-**Bronnen en deskundigheid raadplegen:**
-
-* Gebruik online bronnen, fora en de documentatie van de gebruikte scripttaal voor hulp bij probleemoplossing.
-* Ervaringen uitwisselen met andere ontwikkelaars kan ook helpen.
-
-Met deze tips kunt u veelvoorkomende scriptproblemen in DocBits gerichter onderzoeken en oplossen en de prestaties van scripts verbeteren.
+Blijft de oorzaak onduidelijk, neem dan contact op met support met de scriptnaam, versie, het documenttype, de trigger en een voorbeelddocument.

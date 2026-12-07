@@ -2,40 +2,39 @@
 
 ## **Overzicht**
 
-De **PO-uitschakelstatussen** instelling stelt gebruikers in staat om inkooporder (PO) statussen op te geven die voorkomen dat facturen aan die PO's worden gekoppeld. Als een inkooporder een status heeft die in deze instelling is vermeld, kan deze **niet** worden gebruikt voor factuurmatching in het PO-matching scherm, waardoor verdere verwerking van gerelateerde facturen wordt stopgezet totdat de status van de PO verandert in een die niet is uitgeschakeld.\
-\
-Door deze instelling te gebruiken, kunnen gebruikers ervoor zorgen dat inkooporders met specifieke statussen geen verdere factuurverwerking ondergaan, wat fouten vermindert en onnodige betalingen voorkomt.
+De instelling **PO-uitschakelstatussen** bepaalt welke statussen van inkooporderregels van het matchen worden uitgesloten. Een regel met een uitgeschakelde status wordt in het matchingscherm doorgehaald weergegeven en kan niet naar een match worden gesleept. Gebruik de instelling om te voorkomen dat facturen worden gematcht met regels die uw proces als afgesloten beschouwt, bijvoorbeeld geannuleerde of verwijderde regels.
+
+De selectie geldt per documenttype. Standaard is er geen status geselecteerd, dus elke regel kan worden gematcht.
 
 ## **Activatiestappen**
 
-1.  Ga naar **Instellingen → Globale instellingen → Documenttypen**
+1. Open **Instellingen → Documentverwerking → Documenttypen**.
+2. Zoek het documenttype dat u wilt configureren. In het voorbeeld hieronder is dat **Factuur**. Open het tandwiel (**Meer instellingen**).
 
-    <figure><img src="../../../../../../.gitbook/assets/Calculate_PO_unit_price_1_nl.png" alt=""><figcaption></figcaption></figure>
-2.  Selecteer het gewenste documenttype en klik op **Meer instellingen**.
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-invoice-card-native-en-20261102.png" alt="Kaart van het documenttype Invoice met het tandwiel Meer instellingen"><figcaption><p>De kaart Invoice en het tandwiel Meer instellingen.</p></figcaption></figure>
 
-    <figure><img src="../../../../../../.gitbook/assets/Calculate_PO_unit_price_2_nl.png" alt=""><figcaption></figcaption></figure>
-3.  Ga in de sectie **Inkooporder** naar de optie **PO-uitschakelstatussen**.
+3. Open het accordeon **Inkooporder** en zoek **PO-uitschakelstatussen**.
 
-    <figure><img src="../../../../../../.gitbook/assets/disable_po_status_3_nl.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-field-native-en-20261102.png" alt="Het veld PO disable statuses met pijl voor de dropdown en de knop Apply"><figcaption><p>Het veld PO-uitschakelstatussen en de knop Toepassen. Standaard is er geen status geselecteerd.</p></figcaption></figure>
 
-### **Hoe een uitgeschakelde inkooporder te identificeren**
+### **Hoe u een uitgeschakelde inkooporder herkent**
 
-In het **PO-matching** scherm verschijnt een uitgeschakelde inkooporder **doorgehaald**. Dit geeft visueel aan dat de PO momenteel beperkt is in het matchen vanwege zijn status.
+In het [PO-matchingscherm](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) wordt een regel waarvan de status is uitgeschakeld doorgehaald weergegeven en kan hij niet naar een match worden gesleept. Als een regel niet kan worden gematcht, vergelijk dan de status ervan met de lijst met uitgeschakelde statussen van het documenttype.
 
-<figure><img src="../../../../../../.gitbook/assets/disable_po_status_6.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disabled-row-historical-strike-strokes-masked-20261102.png" alt="Geannuleerde inkooporderregel doorgehaald weergegeven"><figcaption><p>Een inkooporderregel met de status Geannuleerd wordt doorgehaald weergegeven en kan niet worden gematcht. Identificatiegegevens en nummers zijn verborgen.</p></figcaption></figure>
 
-### **Hoe het in te stellen**
+### **Hoe u het instelt**
 
-1. In de instelling **PO-uitschakelstatussen** zie je een selectievak aan de linkerkant.
-2.  Door op dit vak te klikken, opent een dropdownlijst met beschikbare PO-statussen.
+1. Klik op het veld **PO-uitschakelstatussen** om de beschikbare statussen te openen.
+2. Selecteer de selectievakjes van de statussen die uw proces van het matchen uitsluit. Wis een selectievakje om die status uit de selectie te verwijderen.
 
-    <figure><img src="../../../../../../.gitbook/assets/disable_po_status_4_nl.png" alt="" width="261"><figcaption></figcaption></figure>
-3. Selecteer een of meer statussen door erop te klikken. Klik opnieuw om te deselecteren.
-4.  Klik op de knop **Toepassen** om je wijzigingen op te slaan.
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Dropdown PO disable statuses met alle elf statusvakjes en de knop Apply"><figcaption><p>De beschikbare statussen met elk een selectievakje, en de knop Toepassen.</p></figcaption></figure>
 
-    <figure><img src="../../../../../../.gitbook/assets/disable_po_status_5_nl.png" alt=""><figcaption></figcaption></figure>
+3. Klik op **Toepassen** om de selectie voor dit documenttype op te slaan. Alleen het openen van de dropdown slaat geen wijziging op.
 
 **Beschikbare statussen**
+
+Dit zijn de statussen van de inkooporderregel zoals uw ERP ze aanlevert. Meestal worden de statussen uitgeschakeld die betekenen dat de order niet meer kan worden gefactureerd, zoals Geannuleerd, Verwijderd of Gesloten. Statussen zoals Open of Gedeeltelijk ontvangen blijven normaal ingeschakeld, omdat facturen daartegen worden gematcht.
 
 * Geannuleerd
 * Verwijderd

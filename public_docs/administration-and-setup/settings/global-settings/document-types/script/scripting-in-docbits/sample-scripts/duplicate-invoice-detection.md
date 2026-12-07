@@ -1,16 +1,20 @@
 # Dubbele Factuur Detectie
 
 {% hint style="info" %}
-**Beschikbaar vanaf versie 11.48.0** — Vereist `OPENSEARCH_ENABLED` licentie.
+**Voorwaarde:** Full-text search moet voor uw organisatie zijn ingeschakeld (voorkeur `OPENSEARCH_ENABLED`); zie [Fulltext & Vector Zoekfuncties](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Wat doet dit script?
 
 Doorzoekt het documentarchief op bestaande facturen met hetzelfde factuurnummer van dezelfde leverancier. Als een mogelijk duplicaat wordt gevonden, wordt het factuurnummerveld als ongeldig gemarkeerd met een waarschuwing die de documentnaam en status van het duplicaat toont.
 
+{% hint style="warning" %}
+**Mogelijke valse treffers:** De zoekopdracht kijkt in de volledige tekst van alle documenten. Een factuurnummer kan ook in een ander document van dezelfde leverancier voorkomen, bijvoorbeeld als verwijzing in een creditnota, en dan als duplicaat tellen. Het script toont daarom alleen een waarschuwing die een persoon moet controleren en negeert het huidige document. Alleen documenten met de statussen `ready_for_validation` en `exported` worden vergeleken; afgewezen of verwijderde documenten tellen niet mee. Pas de lijst in `status=` aan uw verwerkingsflow aan.
+{% endhint %}
+
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 
@@ -29,7 +33,11 @@ if inv_id and vendor:
 
     # Huidig document uitsluiten van resultaten
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # creditnota's en andere documenten die het nummer noemen negeren
+    ]
 
     if duplicates:
         dup = duplicates[0]

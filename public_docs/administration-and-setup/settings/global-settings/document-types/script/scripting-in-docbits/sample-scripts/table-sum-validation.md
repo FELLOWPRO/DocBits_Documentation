@@ -2,11 +2,15 @@
 
 ## Wat doet dit script?
 
-Valideert dat de som van alle regeltotalen in de factuurtabel overeenkomt met het nettobedrag van het document. Als er een verschil groter dan 0,01 is, vervangt de berekende som het geextraheerde nettobedrag — dit garandeert consistentie tussen regelitems en koptekstvelden.
+Controleert of de som van alle regeltotalen in de factuurtabel overeenkomt met het nettobedrag van het document. Is het verschil groter dan 0,01, dan overschrijft het eerste script hieronder het geëxtraheerde nettobedrag met de berekende som.
+
+{% hint style="warning" %}
+**Risico:** Het overschrijven van het nettobedrag verbergt extractiefouten, omdat de headerwaarde dan altijd met de regels overeenstemt. Wilt u dat een persoon naar verschillen kijkt, gebruik dan de variatie "Als ongeldig markeren in plaats van overschrijven" hieronder.
+{% endhint %}
 
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 

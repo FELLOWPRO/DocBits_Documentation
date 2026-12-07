@@ -44,7 +44,7 @@ Voeg daarna een exportconfiguratie van het type **Vertex** toe voor het document
 
 De velden die gebruikers op het verificatiescherm zien, worden per documenttype ontworpen.
 
-1. Open **Instellingen** → **Globale instellingen** → **Documenttypen**, selecteer het documenttype en klik op **Meer instellingen**.
+1. Open **Instellingen** → **Documentverwerking** → **Documenttypen**, selecteer het documenttype en klik op het tandwielpictogram (**Meer instellingen**).
 2. Open de kaart **Vertex belastingverificatie** en klik op **Ontwerp Vertex Belastingverificatie**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-nl.png" alt="De kaart Vertex belastingverificatie in de documenttype-instellingen"><figcaption><p>De kaart Vertex belastingverificatie.</p></figcaption></figure>

@@ -4,9 +4,13 @@
 
 Start automatisch PO (Purchase Order)-matching wanneer een PO-nummer aanwezig is op de factuur. De po-match-service microservice vergelijkt factuurregelitems met de PO en vult de matchresultaten in.
 
+## Voordat u het gebruikt
+
+Het script verwijdert een voorlooptekst "PO" uit het inkoopordernummer, ongeacht wat erop volgt. Beginnen uw echte ordernummers met de letters PO (bijvoorbeeld "POLE-5"), verwijder dan het opschoonblok, anders zoekt de matching naar het verkeerde nummer. Reeds geverifieerde PO-nummers worden op het document onthouden en niet een tweede keer gematcht.
+
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 

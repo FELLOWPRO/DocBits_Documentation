@@ -5,12 +5,12 @@ Voeg een kolom toe wanneer per regelitem een waarde moet worden vastgelegd die d
 ## Voordat u begint
 
 * Bepaal bij welke **tabel** de kolom hoort. De meeste documenttypen hebben één tabel (bijvoorbeeld `INVOICE_TABLE`). Als de lijst leeg is, klikt u eerst op **Nieuwe tabel maken**; het dialoogvenster vraagt alleen om een tabelnaam.
-* Bepaal het **type**: `AMOUNT` voor geldbedragen, `NUMBER` voor hoeveelheden, `DATE`, `BOOLEAN` voor ja/nee, `CURRENCY` voor een ISO-valutacode, `STRING` voor al het andere. Het type kan na het opslaan niet meer worden gewijzigd.
+* Bepaal het **type**: **Amount** voor geldbedragen, **Number** voor hoeveelheden, **Date**, **BOOLEAN** voor ja/nee, **STRING** voor al het andere. De keuzelijst toont precies deze labels. Het type kan na het opslaan niet meer worden gewijzigd.
 * Controleer of er al een **standaardkolom** met dezelfde betekenis bestaat die verborgen is. Verborgen kolommen staan in de lijst met de vlag *Hidden* ingeschakeld; maak die zichtbaar in plaats van een duplicaat aan te maken.
 
 ## Stappen
 
-1. Open **Settings → Document Processing → Document Types → Table Columns**.
+1. Open **Instellingen → Documentverwerking → Documenttypen** en klik daarna op de link **Tables** in de voettekst van de kaart van het documenttype. De pagina heet *Tabelkolommen* en is alleen voor beheerders beschikbaar.
 2. Klik op **Nieuwe tabelkolom toevoegen**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Dialoogvenster Nieuwe tabelkolom toevoegen met Titel, Is kolom verplicht, Selecteer kolomtype en Selecteer tabel"><figcaption><p>Nieuwe tabelkolom toevoegen</p></figcaption></figure>
@@ -19,10 +19,10 @@ Voeg een kolom toe wanneer per regelitem een waarde moet worden vastgelegd die d
 
 | Veld | Wat u invoert |
 |---|---|
-| **Title** | Label dat de gebruiker op het validatiescherm ziet, bijvoorbeeld `Cost Centre`. Alleen letters en cijfers. DocBits leidt hieruit de technische *Kolomnaam* af (`COST_CENTRE`). |
+| **Title** | Label dat de gebruiker op het validatiescherm ziet, bijvoorbeeld `Cost Centre`. Gebruik alleen letters en cijfers (de hint in het dialoogvenster zegt *Only use Words and numbers*). Spaties worden underscores; umlauts en koppeltekens worden geweigerd. DocBits leidt hieruit in hoofdletters de technische *Kolomnaam* af (`COST_CENTRE`). |
 | **Is kolom verplicht?** | Vink aan wanneer het document niet mag worden goedgekeurd zolang de kolom in een rij leeg is. |
 | **Selecteer kolomtype** | Zie de typelijst hierboven. |
-| **Selecteer tabel** | De tabel die de kolom krijgt. |
+| **Selecteer tabel** | De tabel die de kolom krijgt. Vooraf geselecteerd wanneer het documenttype één of twee tabellen heeft. |
 
 4. Klik op **Doorgaan**. Een bevestigingsvenster wijst erop dat de nieuwe kolom geldt voor **alle toekomstige facturen van elke leverancier**, niet alleen voor het geopende document.
 
@@ -41,8 +41,9 @@ Voeg een kolom toe wanneer per regelitem een waarde moet worden vastgelegd die d
 
 | Melding | Betekenis |
 |---|---|
-| *Column name already exists* | Een kolom met deze technische naam staat al in de tabel. Kies een andere titel. |
-| *Column name already exists – Please activate it in Table Column settings* | Een verborgen standaardkolom heeft deze naam. Schakel de vlag *Hidden* van die kolom uit in plaats van een nieuwe kolom aan te maken. |
+| *Column name already exists* | Een kolom met deze technische naam staat al in de tabel, mogelijk een verborgen standaardkolom. Kies een andere titel, of schakel *Hidden* uit bij de bestaande kolom. |
+| *Another column with this name already exists.* | De server vond bij het opslaan een kolom met deze naam. Kies een andere titel. |
+| *Column name already exists – Please activate it in Table Column settings* | Een algemene melding wanneer het aanmaken van de kolom mislukt. Is de naam niet in gebruik, controleer dan de titel en het type en probeer het opnieuw; blijft het mislukken, neem dan contact op met support. |
 | *No table exists. Please create table before creating columns.* | Het documenttype heeft nog geen tabel: klik eerst op **Nieuwe tabel maken**. |
 
-[Structured Output voor tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Voor hoe de AI de kolommen gebruikt, zie [Structured Output voor tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

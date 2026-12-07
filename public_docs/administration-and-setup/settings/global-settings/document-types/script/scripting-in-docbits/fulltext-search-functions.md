@@ -1,18 +1,18 @@
 # Fulltext & Vector Zoekfuncties
 
 {% hint style="info" %}
-**Beschikbaar vanaf versie 11.48.0**
-
-Deze functies vereisen dat de **OPENSEARCH\_ENABLED** licentie/voorkeur is geactiveerd voor uw organisatie. Zonder activering geven alle functies een `RuntimeError("Fulltext search license is missing")`.
+**Voorwaarde:** Deze functies vereisen dat full-text search voor uw organisatie is ingeschakeld (de organisatievoorkeur `OPENSEARCH_ENABLED`). Zonder activering geeft elke functie een `RuntimeError("Fulltext search license is missing")`. Vraag uw DocBits-contactpersoon als u niet zeker weet of de functie is ingeschakeld.
 {% endhint %}
+
+Gebruik deze functies wanneer een script verder moet kijken dan het huidige document, bijvoorbeeld om een eerdere factuur met hetzelfde nummer te vinden, vergelijkbare documenten te vinden of een leverancier tegen ERP-stamgegevens te controleren.
+
+Scripts maakt u aan onder **Instellingen → Documenttypen** (groep **Documentverwerking**) door bij een documenttype **Scripts** te selecteren; zie [Scripts activeren en beheren](../script-activation-and-management.md).
 
 Functies voor het doorzoeken van documentarchieven, het vinden van vergelijkbare documenten en het opvragen van ERP-stamgegevens. Deze zoeken in **alle documenten** van de organisatie — in tegenstelling tot `get_document_content()` dat alleen de tekst van het huidige document leest.
 
 {% hint style="success" %}
-**Beveiliging:** De `org_id` wordt automatisch geïnjecteerd door de scriptsandbox. U hoeft het nooit door te geven; uw scripts werken altijd binnen de gegevens van uw eigen organisatie.
+**Beveiliging:** De zoekfuncties op deze pagina hebben geen parameter `org_id`. DocBits zoekt altijd binnen de gegevens van uw eigen organisatie.
 {% endhint %}
-
-**Bron:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -74,6 +74,10 @@ results = fulltext_search("REVERSE CHARGE",
 results = fulltext_search("Rechn", search_type="prefix",
                           date_range="last_90_days")
 ```
+
+{% hint style="warning" %}
+**Valse treffers:** De zoekopdracht kijkt naar de volledige tekst van alle documenten. Een waarde zoals een factuurnummer kan ook in een ander document voorkomen, bijvoorbeeld als verwijzing. Controleer de teruggegeven `vendor_name`, `doc_type` of `total_amount` voordat u handelt op een treffer en markeer een document niet alleen op basis van een zwakke match als ongeldig.
+{% endhint %}
 
 {% hint style="warning" %}
 **Lege zoekopdracht:** Het doorgeven van een lege string retourneert direct `[]` zonder een HTTP-aanroep te doen.

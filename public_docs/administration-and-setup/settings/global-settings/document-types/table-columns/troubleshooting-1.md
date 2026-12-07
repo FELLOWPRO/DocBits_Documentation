@@ -3,7 +3,7 @@
 ## De nieuwe kolom verschijnt niet op het validatiescherm
 
 * Het document is verwerkt voordat de kolom werd toegevoegd. Wijzigingen gelden voor documenten die daarna worden geüpload of opnieuw gestart: **start het document opnieuw** (Dashboard → documentmenu → Opnieuw starten).
-* De kolom is **Verborgen**. Controleer de vlag in de lijst met tabelkolommen.
+* De kolom is **Verborgen**. Controleer de vlag in de lijst Tabelkolommen.
 * De kolom is toegevoegd aan een **andere tabel** dan de getoonde. Het validatiescherm toont de tabellen van het documenttype; vergelijk de kolom *Tabelnaam*.
 * Het document heeft niet het documenttype dat u hebt geconfigureerd.
 
@@ -14,7 +14,9 @@
 
 ## "Column name already exists"
 
-Een kolom met dezelfde technische naam staat al in de tabel. Als die niet in de lijst staat, is het een verborgen standaardkolom: de melding zegt dan *Please activate it in Table Column settings*. Schakel *Verborgen* voor die kolom uit in plaats van een nieuwe kolom aan te maken.
+Een kolom met dezelfde technische naam staat al in de tabel. Het kan een verborgen standaardkolom zijn die u niet ziet op het validatiescherm maar die nog wel in de lijst Tabelkolommen staat. Schakel *Hidden* voor die kolom uit in plaats van een nieuwe kolom aan te maken.
+
+De langere melding *Column name already exists – Please activate it in Table Column settings* verschijnt telkens wanneer het aanmaken van een kolom mislukt, ook om andere redenen. Bestaat er geen kolom met die naam, controleer dan de titel en het type en probeer het opnieuw.
 
 ## Goedkeuring wordt geblokkeerd door een verplichte kolom
 

@@ -2,17 +2,17 @@
 
 Selectievakjes regelen verplichte waarden, bewerkbaarheid en zichtbaarheid. Use AI wordt apart ingesteld met de hieronder beschreven keuzelijst met drie toestanden.
 
-Alles behalve de titel wordt direct in de lijst gewijzigd; er is geen bewerkingsdialoog.
+Vlaggen en Use AI worden direct in de lijst gewijzigd. De titel bewerkt u ter plaatse of in het dialoogvenster *Vertaalsleutel bijwerken* (zie hieronder).
 
-**Waar:** Settings → Document Processing → Document Types → Table Columns
+**Waar:** Instellingen → Documentverwerking → Documenttypen → kaart van het documenttype → link **Tables** (alleen beheerders)
 
 ## Een vlag omschakelen
 
-Vink het selectievakje in de rij aan of uit. De wijziging wordt direct opgeslagen (*Successfully saved*).
+Vink het selectievakje in de rij aan of uit. De wijziging wordt direct opgeslagen; er verschijnt geen bevestigingsmelding.
 
 | Vlag | Aan | Uit |
 |---|---|---|
-| **Required** | Goedkeuring wordt geblokkeerd zolang de kolom in een rij leeg is; het validatiescherm markeert de cel. | Lege cellen zijn toegestaan. |
+| **Is Required** | Goedkeuring wordt geblokkeerd zolang de kolom in een rij leeg is; het validatiescherm markeert de cel. | Lege cellen zijn toegestaan. |
 | **Read Only** | De waarde wordt getoond, maar kan niet worden overschreven. Gebruik dit voor waarden die uit een lookup of een script komen. | Gebruikers kunnen de cel bewerken. |
 | **Hidden** | De kolom verdwijnt van het validatiescherm en uit de export. De gegevens blijven bewaard. | De kolom wordt getoond en geëxporteerd. |
 
@@ -23,7 +23,12 @@ Vlaggen gelden voor documenten die **na** de wijziging worden geüpload of opnie
 
 ## De titel hernoemen
 
-Klik op het vertaalpictogram in de kolom *Acties* (*Vertaalsleutel bijwerken*), voer het nieuwe label in en bevestig. Het infopictogram ernaast toont welk label momenteel actief is en waar het vandaan komt. Alleen het label verandert; de technische *Kolomnaam* blijft gelijk, zodat scripts, exportmappings en getrainde regels blijven werken.
+Er zijn twee manieren:
+
+* Klik op de titel in de lijst, wijzig de tekst in de pop-up *Update title* en druk op Enter.
+* Klik op het vertaalpictogram in de kolom *Acties* om het dialoogvenster *Vertaalsleutel bijwerken* te openen. Het toont de *Kolomnaam* (alleen-lezen), de *Title* en de *Translation Key* (alleen-lezen, met een knop **Auto-Generate**), en de knoppen **Back** en **Update**. Na **Update** verschijnt een bevestigingsmelding.
+
+Het infopictogram ernaast toont welk label momenteel actief is en waar het vandaan komt. Alleen het label verandert; de technische *Kolomnaam* blijft gelijk, zodat scripts, exportmappings en getrainde regels blijven werken.
 
 ## Het type of de tabel wijzigen
 
@@ -34,7 +39,7 @@ Niet mogelijk. Verberg de kolom (of verwijder de kolom als het uw eigen kolom is
 De verwijderactie wordt alleen aangeboden voor kolommen die uw organisatie heeft aangemaakt. Standaardkolommen kunnen niet worden verwijderd; verberg ze.
 
 1. Open het menu met drie puntjes in de kolom *Acties* en kies **Delete**. Bij standaardkolommen ontbreekt deze optie.
-2. Bevestig.
+2. De kolom wordt direct verwijderd. Er is geen bevestigingsvenster, dus controleer de rij voordat u klikt.
 
 Wat er gebeurt:
 
@@ -45,7 +50,7 @@ Wat er gebeurt:
 
 ## Een verwijdering ongedaan maken
 
-Een verwijderde kolom kan niet vanuit de lijst worden hersteld. Voeg de kolom opnieuw toe met dezelfde titel: de technische naam wordt van de titel afgeleid, dus een kolom die met dezelfde titel wordt aangemaakt, krijgt dezelfde *Kolomnaam* en bestaande mappings kloppen weer.
+Een verwijderde kolom kan niet vanuit de lijst worden hersteld. U kunt de kolom opnieuw toevoegen met dezelfde titel: de technische naam wordt van de titel afgeleid, dus de nieuwe kolom krijgt dezelfde *Kolomnaam*. Controleer daarna of mappings en scripts werken zoals verwacht.
 
 ## Use AI: Standaard, Ja of Nee
 
@@ -61,4 +66,4 @@ Terug naar **Default** verwijdert de uitdrukkelijke keuze. Een nieuwe eigen kolo
 
 **Required**, **Read Only** en **Hidden** regelen volledigheid, bewerkbaarheid en zichtbaarheid; ze vervangen de AI-keuze niet. **No** verwijdert de kolom of bestaande waarden niet en verhindert niet dat regels, scripts of andere bronnen haar vullen. Leverancierstraining en extra AI-tags kunnen de werkelijke aanvraag uitbreiden: los tegenstrijdigheden daar ook op. De schakelaar vervangt niet automatisch een resultaat dat uitsluitend uit regels komt.
 
-[Structured Output voor tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Zie ook [Structured Output voor tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

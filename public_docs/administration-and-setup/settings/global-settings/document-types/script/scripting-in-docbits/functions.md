@@ -23,7 +23,7 @@ Python-ingebouwde functies, stringbewerkingen, wiskunde, regex, datum/tijd en da
 
 ### [Fulltext & Vector Zoekfuncties](fulltext-search-functions.md)
 
-Documentarchieven doorzoeken, vergelijkbare documenten vinden en ERP-stamgegevens opvragen — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Beschikbaar vanaf versie 11.48.0**, vereist `OPENSEARCH_ENABLED` licentie.
+Documentarchieven doorzoeken, vergelijkbare documenten vinden en ERP-stamgegevens opvragen — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Vereist dat full-text search voor uw organisatie is ingeschakeld.
 
 ## Snelreferentie
 

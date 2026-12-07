@@ -26,7 +26,7 @@ Beheerders zien de actie altijd. De instelling schakelt de functie niet in. De m
 
 ## Gebruik de regels 'Nettobedrag' voor het overeenkomende totaal dat zichtbaar is voor
 
-Het PO-matchingscherm kan het **Totaal overeenkomend** berekenen op basis van het **Nettobedrag** van de gematchte factuurregels in plaats van het zelf uit te rekenen. Deze instelling bepaalt wie die berekening kan inschakelen:
+Het PO-matchingscherm kan het **Totaal overeenkomend** berekenen op basis van het **Nettobedrag** van de gematchte factuurregels in plaats van op basis van de PO-matchingrecords. Deze instelling bepaalt wie die berekening kan inschakelen:
 
 | Waarde | Wie ziet de schakelaar |
 | ------ | ---------------------- |

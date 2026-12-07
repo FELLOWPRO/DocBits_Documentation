@@ -1,8 +1,8 @@
 # Bedrijfslogica Functies
 
-Functies voor lookups, PO-matching, taken, gebruikers-/groepsbeheer en statuswijzigingen.
+Gebruik deze functies wanneer een script verder moet gaan dan het document zelf: een leverancier tegen stamgegevens controleren, PO-matching starten, een goedkeuringstaak voor een gebruikersgroep aanmaken, een suborganisatie toewijzen of de documentstatus wijzigen.
 
-**Source:** `module/script/helper/document_script_functions.py`
+Scripts maakt u aan onder **Instellingen → Documenttypen** (groep **Documentverwerking**) door bij een documenttype **Scripts** te selecteren; zie [Scripts activeren en beheren](../script-activation-and-management.md). De hieronder gebruikte variabelen (`document_data`, `tables_dict`, `org_id`, `user`) worden automatisch aangeleverd; zie [Contextvariabelen](context-variables.md). `org_id` is de organisatie van het document, `user` is de gebruiker voor wie het script draait en `document_json` is het document zelf.
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | Gebruikerscontext |
 | `title` | `str` | Taaktitel |
 | `description` | `str` | Beschrijving |
-| `priority` | `str/int` | Prioriteit |
+| `priority` | `str/int` | Prioriteit, bijvoorbeeld `"HIGH"` of `"MEDIUM"` zoals in de voorbeelden op deze pagina |
 | `assigned_to_user_id` | `str/None` | Toegewezen gebruiker |
 | `assigned_to_group_id` | `str/None` | Toegewezen groep |
 | `send_email` | `bool` | E-mailnotificatie versturen |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Factuurbedrag: {amount} overschrijdt drempel van 50.000",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # de groep moet bestaan
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | Naam | Type | Beschrijving |
 | ---- | ---- | ----------- |
 | `doc_id` | `str` | Document-UUID |
-| `status` | `str` | Nieuwe status (bijv. `"error"`, `"ready_for_validation"`) |
+| `status` | `str` | Nieuwe status, geschreven als interne statusnaam (bijv. `"error"`, `"ready_for_validation"`, `"ready_for_export"`). Gebruik alleen statusnamen die op uw dashboard voorkomen. |
 | `message` | `str/None` | Statusbericht |
 | `doc_classification_class` | `str/None` | Voor `CLASSIFIED`-status: nieuw documenttype |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**Let op:** Statuswijzigingen activeren downstream-acties (DocFlow-workflows, statuswijzigingshooks). Gebruik alleen wanneer noodzakelijk.
+**Let op:** Statuswijzigingen activeren downstream-acties (DocFlow-workflows, statuswijzigingshooks) en kunnen een export starten. Gebruik alleen wanneer noodzakelijk en test eerst in een testorganisatie.
 {% endhint %}
 
 ---
@@ -315,10 +315,59 @@ if match:
 ```
 
 {% hint style="info" %}
-Het resultaat wordt 60 seconden gecachet (TTL-cache met maximaal 128 vermeldingen).
+De tekst wordt kort gecachet (60 seconden). Een script dat direct nadat de tekst is gewijzigd opnieuw draait, kan nog de vorige tekst zien.
 {% endhint %}
 
 ---
+
+## get\_electronic\_document\_content()
+
+Geeft de brontekst van een elektronisch document terug (bijvoorbeeld de XML van een e-factuur). Het is het tegenstuk van `get_document_content()`: die functie geeft de OCR-tekst, deze het bestand dat de leverancier heeft gestuurd. Gebruik haar om te zoeken naar gegevens die alleen in het bestand staan, zoals een belastingcategoriecode of een opmerking.
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**Retourneert:** `str` — de brontekst, of een lege string als het document geen elektronisch document is, het bestand geen XML bevat of het document niet tot uw organisatie behoort. U geeft de organisatie niet door; DocBits gebruikt die waarin het script draait.
+
+**Voorbeeld — Een opmerking uit een e-factuur lezen:**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+Wijst het document toe aan een gebruiker of, als de waarde geen gebruikers-ID is, aan een groep.
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**Parameters:**
+
+| Naam | Type | Beschrijving |
+| ---- | ---- | ----------- |
+| `user_or_group_id` | `int/str` | Een geheel getal (of numerieke tekst) wordt gelezen als **gebruikers-ID**; een waarde in UUID-vorm als **groeps-ID**. |
+
+**Retourneert:** `bool` — `True` als de waarde als gebruikers- of groeps-ID kon worden gebruikt, `False` als ze geen van beide is (de toewijzing blijft dan ongewijzigd).
+
+**Neveneffecten:** De functie wijzigt alleen de documentgegevens van de scriptrun (`assigned_to` en `assigned_to_group_id`); de toewijzing wordt opgeslagen wanneer het document wordt opgeslagen. Ze controleert niet of de gebruiker of groep bestaat of het document mag ontvangen en verstuurt geen melding. Toewijzen aan een gebruiker wist de groep en andersom.
+
+**Voorbeeld — Grote facturen aan een groep toewijzen:**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # vervang door het ID van uw groep
+```
+
+---
+
 
 ## get\_user\_by\_id() / get\_user\_by\_email()
 

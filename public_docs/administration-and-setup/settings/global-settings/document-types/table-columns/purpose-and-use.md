@@ -17,7 +17,7 @@ Een tabelkolom is één veld van de regelitemtabel. Alles wat DocBits met een ta
 ## Bereik
 
 * Tabelkolommen worden **per tabel** geconfigureerd, en een tabel hoort bij een **documenttype**. Factuurkolommen hebben geen invloed op leveringsbonnen.
-* De configuratie geldt **per organisatie**. Suborganisaties erven deze.
+* De configuratie geldt **per organisatie**.
 * Welke kolommen voor een bepaalde leverancier *gevuld* worden, wordt bepaald door de training van die leverancier of door de AI; de kolomconfiguratie zegt alleen welke kolommen bestaan.
 
 ## Typische redenen om de configuratie te wijzigen

@@ -1,80 +1,53 @@
 # Scripts maken en bewerken
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
-DocBits-scripthandleiding: workflows automatiseren met Python-code
+DocBits-scripts uitgelegd: eigen logica automatiseren in uw documentworkflow
 {% endembed %}
 
-## Een nieuw script aanmaken in DocBits
+Maak een script wanneer u wilt dat DocBits uw eigen regel toepast op elk document van een documenttype. Scripts zijn in Python geschreven; de editor heeft geen taalkeuze. U hebt de module **Document Script** nodig (anders ontbreekt de link **Scripts**) en een beheerdersaccount (anders toont de editor een kaart **No access**). Deze pagina legt de editor uit en toont een eerste werkend voorbeeld. Scripts in- en uitschakelen, versies en uitvoeringsvolgorde komen aan bod in [Scripts activeren en beheren](script-activation-and-management.md).
 
-**De scripttaal kiezen:**
+## Een script aanmaken
 
-Kies een taal die de editor en runtime van uw DocBits-installatie daadwerkelijk aanbieden. In de scriptlijst kunnen onder meer Python en JavaScript worden aangeduid; de beschikbare mogelijkheden hangen af van de implementatie. Ga niet zonder controle uit van SQL-ondersteuning.
+1. Open **Instellingen → Documentverwerking → Documenttypen** en selecteer **Scripts** op de kaart van het documenttype.
+2. Klik op **New**. De scripteditor opent.
+3. Vul de velden boven in de editor in:
 
-**De scriptontwikkelomgeving openen:**
+| Veld | Betekenis |
+| --- | --- |
+| **Name** | Een betekenisvolle naam die het doel van het script beschrijft. |
+| **Document Type** | Het documenttype waarop het script van toepassing is. |
+| **Sub Document Type** | Optioneel. Beperkt het script tot een subdocumenttype. |
+| **Trigger On** | Wanneer het script draait, bijvoorbeeld **After Extraction** of **Before Validation**. Zie de lijst in [Script](README.md). |
+| **Execution order** | Een geheel getal vanaf 0. Bij scripts met **dezelfde trigger** draaien lagere nummers eerst; scripts met verschillende triggers draaien in de volgorde van de verwerkingsstappen en **All** draait als laatste. |
 
-Meld u aan bij DocBits en open de scriptontwikkelomgeving in het beheergedeelte.
+4. Schrijf de code. Elk script ontvangt het document als `document_data`; de beschikbare functies staan beschreven onder [Scripting in DocBits](scripting-in-docbits/README.md). Een nieuw script begint met een sjabloon. De werkbalk van de editor biedt **Format**, **Undo Unsaved Changes**, **Save**, de AI-chat ([AI-assistent in de scripteditor](script-ai-assistant.md)) en **Show Version History**.
+5. Klik op **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-nl.png" alt="Scriptlijst met verborgen namen, datums en organisatiegegevens."><figcaption><p>Scriptlijst met verborgen namen, datums en organisatiegegevens.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37-nl.png" alt="Editor voor een nieuw script met het meegeleverde startsjabloon"><figcaption><p>Editor voor een nieuw script met het meegeleverde startsjabloon.</p></figcaption></figure>
 
-**Een nieuw script aanmaken:**
+## Een eerste voorbeeld
 
-Klik op de knop "+ New" om een nieuwe scripteditor te openen.
-
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37-nl.png" alt="Editor voor een nieuw script met het meegeleverde startsjabloon; dit staat los van het zelfstandige Python-voorbeeld hieronder."><figcaption><p>Editor voor een nieuw script met het meegeleverde startsjabloon; dit staat los van het zelfstandige Python-voorbeeld hieronder.</p></figcaption></figure>
-
-**De code schrijven:**
-
-Schrijf de code voor uw script in de editor. Begin met de basissyntaxis van de gekozen scripttaal.
-
-Als u Python gebruikt, kan uw script er bijvoorbeeld als volgt uitzien:
-
-## 1. Voorbeeldscript in Python
-
-
-
-## Functie om patiëntnamen op te schonen
-
-Dit zelfstandige Python-voorbeeld demonstreert alleen de syntaxis. Het is geen geverifieerde DocBits-lifecyclehook en moet voor de juiste scriptcontext worden aangepast.
+Dit script zet valutasymbolen en -woorden om naar ISO-codes. Stel **Trigger On** in op **After Extraction** en het documenttype op **Invoice**.
 
 ```python
-def clean_patient_name(name):
-    cleaned_name = name.strip().title()
-    return cleaned_name
-
-if __name__ == "__main__":
-    patient_name = " john doe "
-    cleaned_name = clean_patient_name(patient_name)
-    print("Cleaned patient name:", cleaned_name)
+currency_map = {
+    "€": "EUR",
+    "EURO": "EUR",
+    "$": "USD",
+    "£": "GBP"
+}
+currency_value = get_field_value(document_data, "currency", None)
+if currency_value:
+    currency_value = currency_value.upper()
+    if currency_value in currency_map:
+        currency_value = currency_map[currency_value]
+    set_field_value(document_data, "currency", currency_value)
 ```
 
-## 2. Voorbeeldscript
+Meer voorbeelden staan bij de [voorbeeldscripts](scripting-in-docbits/sample-scripts/README.md).
 
+## Voordat u op een script vertrouwt
 
+Een actief script draait op elk nieuw document van het documenttype. Controleer na het opslaan de status **Active/Inactive**, test het script door representatieve documenten te verwerken (de editor heeft geen knop **Test**) en houd het inactief totdat het resultaat klopt. Zie [Scripts testen](testing-scripts.md).
 
-**Het script testen:**
-
-Controleer de code op fouten en test deze in een testomgeving. Ga na of het script de verwachte resultaten oplevert en correct werkt.
-
-
-
-**Het script opslaan:**
-
-Sla het script op in DocBits en geef het een betekenisvolle naam die het doel beschrijft.
-
-
-
-**Het script aan documenttypen koppelen:**
-
-Koppel het script aan de juiste documenttypen om te bepalen wanneer en hoe het wordt toegepast. Dit gebeurt doorgaans via een configuratiescherm in DocBits, waar u het script aan een documenttype toewijst en de toepassingsvoorwaarden opgeeft.
-
-
-
-**Controleren en publiceren:**
-
-Controleer het script na het aanmaken, testen en koppelen nogmaals op fouten en inconsistenties. Als alles klopt, kunt u het publiceren naar de productieomgeving van DocBits.
-
-
-
-
-
-Met deze stappen kunt u een script in DocBits aanmaken, testen en implementeren om processen te automatiseren en medische documentatie efficiënter te verwerken.
+Om een script te wijzigen dat al is gepubliceerd, maakt u een concept aan vanuit de versiegeschiedenis; zie [Scripts activeren en beheren](script-activation-and-management.md).

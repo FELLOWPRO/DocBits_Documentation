@@ -4,9 +4,14 @@
 
 Valideert het leveranciersnummer van de factuur tegen stamgegevens in de lookup-tabel. Als de leverancier wordt gevonden, worden de naam en betalingstermijnen automatisch ingevuld. Als de leverancier niet wordt gevonden, wordt het veld als ongeldig gemarkeerd zodat de gebruiker het kan corrigeren.
 
+## Voordat u het gebruikt
+
+* Er moet een lookup-tabel met de naam `supplier` met de kolommen `VENDOR_ID`, `NAME` en `PAYMENT_TERMS` in uw organisatie bestaan. Pas de tabel- en kolomnamen in het script aan uw stamgegevens aan.
+* Het documenttype heeft de velden `supplier_id`, `supplier_name` en `payment_terms` nodig.
+
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 

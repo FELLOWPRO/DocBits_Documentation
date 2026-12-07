@@ -34,11 +34,14 @@ Jeżeli dokument nie spełnia określonego poziomu jakości, DocBits udostępnia
 * **Użyj DESKEW, jeśli jest dostępny**\
   Ta opcja automatycznie koryguje wyrównanie zeskanowanych dokumentów. Prostowanie przekrzywionych obrazów pomaga poprawić dokładność OCR.
 *   **Wersja AI OCR**\
-    Umożliwia wybranie konkretnej wersji silnika OCR opartego na AI.\
-    Może to być przydatne, jeśli:
+    Określa, którą wersję rozpoznawania tekstu opartego na AI w DocBits wykorzystuje się do odczytu Twoich dokumentów. Oprócz wersji numerowanych (**1\_2**, **2\_0**, **2\_1**) możesz wybrać **Nexus** lub **Nexus Classic**.
 
-    * Przy aktualnie wybranej wersji nie osiągasz pożądanych rezultatów.
-    * Rozwiązujesz problemy związane z wydajnością lub dokładnością OCR.
+    * **Nexus** to nowa wersja OCR. Odczytuje tekst tak, jak jest wydrukowany. Numer dokumentu, taki jak `D-64372`, jest rozpoznawany jako jeden element.
+    * **Nexus Classic** odczytuje te same dokumenty, ale znaki interpunkcyjne, takie jak myślniki, traktuje jako osobne elementy, więc `D-64372` staje się `D - 64372`.
+
+    **Którą wybrać?** Dla nowych konfiguracji używaj **Nexus**. Jeśli masz już reguły ekstrakcji utworzone w starszej wersji OCR, wybierz **Nexus Classic**. Dotychczasowe reguły będą wtedy działać dokładnie tak jak wcześniej i nie musisz ich tworzyć od nowa.
+
+    Wersję możesz też zmienić, jeśli wyniki nie spełniają oczekiwań lub gdy badasz jakość OCR. Najedź kursorem na ikonę pomocy obok **Wersja AI OCR**, aby zobaczyć krótkie wyjaśnienie w aplikacji.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-pl.png" alt="Ogólne ustawienia OCR: korzystanie z osadzonego tekstu, prostowanie obrazu i wybór wersji OCR."><figcaption><p>Ogólne ustawienia OCR: korzystanie z osadzonego tekstu, prostowanie obrazu i wybór wersji OCR.</p></figcaption></figure>
 

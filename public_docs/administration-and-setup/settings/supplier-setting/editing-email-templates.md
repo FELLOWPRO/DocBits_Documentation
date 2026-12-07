@@ -17,14 +17,14 @@ Funkcja Email Templates pozwala administratorom tworzyć i dostosowywać komunik
 #### Dostęp do edytora szablonów e-maili
 
 1. **Przejdź do Email Templates**:
-   * Przejdź z menu głównego do sekcji **Szablony e-maili**.
+   * Otwórz **Ustawienia → Komunikacja i powiadomienia → Szablony e-maili**.
 2. **Wybierz szablon do edycji**:
    * Wybierz szablon e-maila, który chcesz edytować, klikając jego nazwę (np. „Supplier Invitation Email”).
 3. **Edytuj szablon**:
    * Edytor pozwala modyfikować zarówno kod HTML, jak i wizualny wygląd e-maila.
    * Możesz przełączać się między edycją wizualną a edycją kodu za pomocą dostępnych zakładek.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-pl.png" alt="Edytor szablonu e-mail z polami Nazwa, Typ dokumentu i Temat, opcją Dołącz dokument jako załącznik oraz paskiem narzędzi edytora"><figcaption></figcaption></figure>
 
 #### Definiowanie `{{magic_link}}` jako linku
 

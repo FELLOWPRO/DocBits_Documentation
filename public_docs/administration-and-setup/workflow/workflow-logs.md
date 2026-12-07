@@ -48,17 +48,17 @@ Uwaga u góry pojawia się, gdy przepływ pracy osiągnął swój limit wykonani
 
 Aby uzyskać dostęp do dzienników przepływów pracy:
 
-1. Przejdź do **Dashboard**.
-2. Kliknij **Actions menu** (ikona trzech kropek) obok wybranego dokumentu.
-3. Wybierz **Workflow Logs** z menu.
-   * <mark style="color:red;">**Note**</mark>: Funkcja Workflow musi być włączona, aby uzyskać dostęp do tej opcji.
-4.  Otwiera się **side panel** z podsumowaniem wykonanych przepływów pracy.\\
+1. Przejdź do **Panel**.
+2. Kliknij menu **Akcje** (ikona trzech kropek) obok wybranego dokumentu.
+3. Wybierz **Dzienniki przepływu pracy** z menu.
+   * <mark style="color:red;">**Uwaga**</mark>: Funkcja Workflow musi być włączona, aby uzyskać dostęp do tej opcji.
+4.  Otwiera się **panel boczny** z podsumowaniem wykonanych przepływów pracy.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Panel z panelem bocznym dzienników przepływu pracy, z licznikami podsumowania i tabelą wykonanych przepływów pracy z ikonami wyniku" width="563"><figcaption></figcaption></figure></div>
 
 ## **Otwórz dziennik jako osobną stronę**
 
-Side panel zasłania listę dokumentów. Jeśli przez dłuższy czas analizujesz przepływ pracy dla jakiegoś dokumentu, otwórz ten sam dziennik jako pełną stronę: wybierz ikonę nowego okna w nagłówku panelu. Strona ma adres `/workflows/logs/<document id>`, więc możesz trzymać ją otwartą w drugim oknie przeglądarki lub wysłać ten adres współpracownikowi, który ma dostęp do dokumentu.
+Panel boczny zasłania listę dokumentów. Jeśli przez dłuższy czas analizujesz przepływ pracy dla jakiegoś dokumentu, otwórz ten sam dziennik jako pełną stronę: wybierz ikonę nowego okna w nagłówku panelu. Strona ma adres `/workflows/logs/<document id>`, więc możesz trzymać ją otwartą w drugim oknie przeglądarki lub wysłać ten adres współpracownikowi, który ma dostęp do dokumentu.
 
 Strona pokazuje te same liczniki podsumowania, tę samą tabelę wykonanych przepływów pracy i ten sam widok szczegółów co panel.
 
@@ -91,7 +91,7 @@ Każdy wiersz tabeli reprezentuje jedno wykonanie przepływu pracy i zawiera:
 
 Kliknięcie **strzałki** po lewej stronie każdego wiersza rozwija **widok szczegółów przepływu pracy**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-pl.png" alt="Rozwinięty wiersz dziennika przepływu pracy z kartą Gdy… ze znacznikiem potwierdzenia, szarą kartą Następnie… która nie została wykonana oraz dziennikami kart" width="563"><figcaption></figcaption></figure></div>
 
 ### **Widok szczegółów przepływu pracy**
 

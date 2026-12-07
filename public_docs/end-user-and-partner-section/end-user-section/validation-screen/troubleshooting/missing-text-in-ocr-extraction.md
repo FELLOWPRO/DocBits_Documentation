@@ -38,10 +38,10 @@ Pour résoudre ce problème, désactivez la fonctionnalité E-Text—soit pour l
 
 1.  Allez dans **Paramètres → Traitement des documents → Paramètres de l'OCR**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-fr.png" alt="Paramètres OCR de l’interface française."><figcaption><p>Paramètres OCR de l’interface française.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-fr.png" alt="Paramètres OCR de l’interface française."><figcaption><p>Paramètres OCR de l’interface française.</p></figcaption></figure>
 
 2.  Sous **Paramètres généraux de l'OCR**, décochez l'option **Utiliser l'E-Texte s'il est disponible**.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-fr.png" alt="Paramètres OCR généraux avec l’option d’utilisation du texte électronique."><figcaption><p>Paramètres OCR généraux avec l’option d’utilisation du texte électronique.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-fr.png" alt="Paramètres OCR généraux avec l’option d’utilisation du texte électronique."><figcaption><p>Paramètres OCR généraux avec l’option d’utilisation du texte électronique.</p></figcaption></figure>
 
 Les images utilisent une facture fictive avec du texte OCR disponible. Elles illustrent des vérifications de l’interface, pas un incident reproduit de texte manquant.

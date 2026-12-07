@@ -6,7 +6,7 @@ La página **Plan de suscripción** ofrece a los administradores una visión gen
 
 > **Acceso:** La página solo está disponible para administradores.
 
-La página tiene cuatro secciones desplegables. **Suscripciones de funciones** y **Usage analytics** están abiertas al entrar; **Plan de suscripción** y **Uso de la suscripción** empiezan contraídas. Dos secciones muestran el consumo: **Usage analytics** compara su consumo con la asignación incluida y le avisa antes de que se agote, y **Uso de la suscripción** enumera con detalle el consumo por periodo.
+La página tiene cuatro secciones desplegables. **Suscripciones con funciones** y **Análisis de uso** están abiertas al entrar; **Plan de suscripción** y **Uso de suscripción** empiezan contraídas. Dos secciones muestran el consumo: **Análisis de uso** compara su consumo con la asignación incluida y le avisa antes de que se agote, y **Uso de suscripción** enumera con detalle el consumo por periodo.
 
 ## Plan de suscripción
 
@@ -53,6 +53,8 @@ El diálogo **Elige tu plan** muestra una tarjeta por cada plan disponible con s
 
 > **Advertencia:** **Confirmar** en este diálogo crea o modifica una suscripción real de su organización. No lo utilice para explorar la página.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-es.png" alt="Suscripciones con funciones con el menú Acciones de una aplicación abierto"><figcaption><p>El menú Acciones de una aplicación. No use Confirmar en el diálogo del plan solo para explorar.</p></figcaption></figure>
+
 Una suscripción en cancelación sigue activa hasta su fecha de fin. Compruebe la fecha de fin antes de cancelar una aplicación de la que dependen sus procesos.
 
 ## Usage analytics
@@ -80,13 +82,17 @@ Si ninguna suscripción lleva una asignación de tokens, la tarjeta muestra **No
 
 ## Uso de la suscripción
 
-La sección **Uso de la suscripción** (subtítulo: Monitor your token and workflow usage) empieza contraída. Ábrala para ver qué consumió su organización en un periodo.
+La sección **Uso de suscripción** (subtítulo: Supervise el uso de sus tokens y flujo de trabajo) empieza contraída. Ábrala para ver qué consumió su organización en un periodo.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-20261207-es.png" alt="Sección Uso de suscripción abierta con la tabla de uso por tipo, período y tokens"><figcaption><p>La sección Uso de suscripción abierta.</p></figcaption></figure>
 
 | Columna | Descripción |
 | --- | --- |
 | **Tipo** | La categoría de uso. **Documento** siempre aparece. **Flujo de trabajo**, **Flujo de trabajo avanzado** y **DocNet** solo aparecen cuando la función correspondiente está activada para su organización. |
-| **Desde / Hasta** | El período del que se informa el uso. |
-| **Tokens usados** | Tokens consumidos en el período. |
-| **Tokens restantes** | El crédito restante de su suscripción activa. Este valor no depende del periodo seleccionado y puede ser negativo cuando se han usado más tokens de los incluidos. |
+| **De / A** | El período del que se informa el uso. |
+| **Tokens usado** | Tokens consumidos en el período. |
+| **Fichas restantes** | El crédito restante de su suscripción activa. Este valor no depende del periodo seleccionado y puede ser negativo cuando se han usado más tokens de los incluidos. |
 
 Por defecto, la tabla abarca el mes natural actual. Use **Seleccionar** para abrir un calendario y elegir otro rango, y confirme con **OK** (o salga con **Cerrar**). Al seleccionar un solo día, se informa únicamente de ese día. Para ordenar, haga clic en la pequeña flecha hacia arriba o hacia abajo situada junto a la etiqueta de **Tipo**, **Desde**, **Hasta** o **Tokens restantes**; hacer clic en la propia etiqueta no ordena.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-es.png" alt="Tabla Uso de suscripción con el calendario de selección abierto"><figcaption><p>El calendario de selección para elegir otro período.</p></figcaption></figure>

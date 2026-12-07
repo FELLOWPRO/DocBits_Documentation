@@ -1,16 +1,31 @@
 # Przetwarzanie dokumentów
 
-Ustawienia sekcji **Przetwarzanie Dokumentów** określają, jak DocBits odczytuje, wzbogaca i eksportuje dokumenty. Otwórz **Ustawienia** i wybierz potrzebny obszar w sekcji **Przetwarzanie Dokumentów**.
+Ustawienia w sekcji **Document Processing** określają, jak DocBits odczytuje, klasyfikuje, wzbogaca, waliduje i eksportuje dokumenty oraz jak długo je przechowuje. Znajdziesz je w **Settings** w grupie **Document Processing**.
 
-* [Ustawienia OCR](ocr-settings.md): sposób odczytywania tekstu z dokumentów.
-* [Wyszukiwanie danych podstawowych](master-data-lookup.md): sposób porównywania wyodrębnionych wartości z danymi podstawowymi.
-* [Obliczanie terminu płatności](due-date-calculation.md): sposób obliczania terminów płatności.
-* [Eksport](export.md): miejsce i sposób eksportowania przetworzonych dokumentów.
+Większość obszarów zmienia zachowanie dla **każdego nowego dokumentu** organizacji. Najpierw sprawdź zmianę na dokumencie testowym i zmieniaj jeden obszar naraz, aby wiedzieć, która zmiana jaki miała skutek.
 
-Na przykład otwórz **Ustawienia OCR**, aby sprawdzić **Ogólne ustawienia OCR**. Opcja **Użyj E-Textu, jeśli jest dostępny** wykorzystuje osadzony tekst elektroniczny. Opcja **Użyj DESKEW, jeśli jest dostępny** prostuje zeskanowane strony. Opcja **Wersja AI OCR** wybiera wersję silnika rozpoznawania. Szczegółowy opis elementów sterujących znajdziesz na stronie [Ustawienia OCR](ocr-settings.md).
+| Obszar | Do czego służy | Kiedy go zmienić |
+| --- | --- | --- |
+| [Document Types](../global-settings/document-types/README.md) | Pola, tabele i opcje dla każdego typu dokumentu. | Gdy typ dokumentu potrzebuje innych pól lub zachowania. |
+| [Import](import/README.md) | Automatyczny import przez FTP/SFTP i e-mail. | Gdy dokumenty mają trafiać automatycznie. |
+| [OCR Settings](ocr-settings.md) | Sposób odczytywania tekstu z dokumentów. | Gdy brakuje tekstu lub jest odczytany błędnie. |
+| [Classification And Extraction](classification-and-extraction/README.md) | Sposób rozpoznawania typu dokumentu i wyodrębniania wartości. | Gdy dokumenty są przypisywane do złego typu lub brakuje wartości. |
+| [Master Data Lookup](master-data-lookup.md) | Porównuje wyodrębnione wartości z danymi podstawowymi. | Gdy wartości mają być uzupełniane lub sprawdzane względem danych referencyjnych. |
+| [List Of Values](list-of-values.md) | Listy dozwolonych wartości pól. | Gdy pole ma przyjmować tylko zdefiniowane wartości. |
+| [Rule Manager](rule-manager/README.md) | Reguły rozwiązywania różnic między danymi faktury i zamówienia. | Gdy dopasowanie PO lub eksport wymaga własnych reguł rozwiązywania. |
+| [Decision Trees](decision-trees.md) | Routing i decyzje oparte na regułach. | Gdy dokumenty mają być kierowane lub wyceniane według warunków. |
+| [E-Documents](e-documents/README.md) | Walidacja faktur elektronicznych (na przykład XRechnung, ZUGFeRD). | Gdy przychodzące faktury elektroniczne mają być sprawdzane względem standardów. |
+| [Due Date Calculation](due-date-calculation.md) | Jak terminy płatności i terminy rabatów wynikają z warunków płatności. | Gdy terminy płatności odbiegają od Twoich warunków płatności. |
+| [Export](export.md) | Gdzie i jak eksportowane są przetworzone dokumenty. | Gdy dokumenty mają opuszczać DocBits w inny sposób. |
+| [Module](module/README.md) | Przełączniki modułów opcjonalnych, na przykład zamówień i finansów. | Gdy moduł ma zostać włączony lub wyłączony. |
+| [Documents Expiry](documents-expiry.md) | Jak długo dokumenty są przechowywane, zanim zostaną usunięte. | Gdy zmieniają się zasady retencji. |
 
-<figure><img src="../../../.gitbook/assets/ocr-general-20261207-pl.png" alt="Ogólne ustawienia OCR w polskim interfejsie DocBits z elementami sterującymi E-Text, DESKEW i wersją AI OCR"><figcaption><p>Ogólne ustawienia OCR to jeden z obszarów przetwarzania dokumentów. Wybrane wartości zależą od organizacji.</p></figcaption></figure>
+## Od czego zacząć, gdy coś jest nie tak
 
-Pozostałe obszary w tej sekcji to [Import](import/README.md), [Klasyfikacja i ekstrakcja](classification-and-extraction/README.md), [Zarządzanie regułami](rule-manager/README.md), [Listy wartości](list-of-values.md) i [Moduł](module/README.md).
-
-Jeśli ustawienie nie działa zgodnie z oczekiwaniami, sprawdź je najpierw za pomocą dokumentu testowego. Zmiana może wpłynąć na każdy nowy dokument organizacji.
+| Co chcesz sprawdzić | Przewodnik |
+| --- | --- |
+| Brakuje tekstu lub jest odczytany błędnie | [OCR Settings](ocr-settings.md) |
+| Wartość ma być porównana z danymi referencyjnymi | [Master Data Lookup](master-data-lookup.md) lub [List Of Values](list-of-values.md) |
+| Termin płatności jest nieoczekiwany | [Due Date Calculation](due-date-calculation.md) |
+| Dokument ma opuścić DocBits | [Export](export.md) |
+| Reguła ma kierować lub zmieniać dokument | [Decision Trees](decision-trees.md) |

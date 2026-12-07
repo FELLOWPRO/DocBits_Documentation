@@ -32,3 +32,7 @@ Przyciski na końcu raportu:
 Wybierz **Cancel**, aby zostawić dokument bez zmian.
 
 > **Reject document** widzą tylko użytkownicy, którzy mogą edytować dokumenty. Przycisk jest ukryty, gdy dokument jest już odrzucony lub zakończony.
+
+## Odrzucenie z ekranu błędu
+
+[Ekran błędu](validation-error-screen.md) oferuje tę samą akcję jako **Reject** w polu **Next step**. Okno podaje nazwę pliku, dostawcę i numer faktury oraz informuje, że dokument otrzyma status **Rejected** z notatką w historii i że dostawca nie zostanie powiadomiony. Prosi o powód i potwierdza przyciskiem **Reject now**. Jeśli coś się nie uda, komunikat pojawia się w oknie i możesz spróbować ponownie. Pole oferuje także **Download invoice XML** (plik w takiej postaci, w jakiej został odebrany, na przykład aby odesłać go dostawcy) oraz **Print report**.

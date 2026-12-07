@@ -4,4 +4,6 @@
 
 Strona **Licencje API** przedstawia wszystkie pakiety oprogramowania firm trzecich używane przez DocBits w tabeli z kolumnami **Nazwa**, **Licencja** i **Wersja**. Strona jest tylko do odczytu i służy zapewnieniu zgodności oraz przejrzystości: możesz na niej sprawdzić, jakie licencje open source obejmują pakiety używane w Twojej instalacji DocBits.
 
-Aby ją otworzyć, wybierz **Ustawienia**, a następnie w grupie **SYSTEM I ADMINISTRACJA** pozycję **Licencje systemowe**. Sama strona ma tytuł **Licencje API**.
+Znajdziesz ją w **Ustawienia → System i administracja → Licencje systemowe**. Pozycja menu nazywa się **Licencje systemowe**; strona, którą otwiera, ma tytuł **Licencje API**.
+
+Skorzystaj z niej na przykład wtedy, gdy dział prawny lub compliance pyta, jakie licencje open source obowiązują dla oprogramowania, na którym zbudowano DocBits. Tylko administratorzy mogą ją otworzyć.

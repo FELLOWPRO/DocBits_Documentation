@@ -1,20 +1,20 @@
 # Szwajcarski QR Bill
 
+{% hint style="info" %}
+Ta strona jest odniesieniem do nazw wyodrębnianych pól, które są zwracane w odpowiedzi API dokumentu. Przydaje się głównie partnerom integracyjnym oraz przy mapowaniu pól w eksportach i walidacji.
+{% endhint %}
+
 ## Przegląd
 
 **Szwajcarski QR Bill** to krajowy standard pokwitowań płatności, który od 30 czerwca 2020 zastąpił pomarańczowe i czerwone szwajcarskie druki wpłat. Każda krajowa szwajcarska faktura — od dostawców mediów, ubezpieczycieli po partnerów biznesowych — zawiera dziś kod Swiss QR Bill. DocBits dekoduje te kody automatycznie i udostępnia każde pole płatności w odpowiedzi API.
+
+Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawierają; są rozpoznawane automatycznie, a w przeciwnym razie ignorowane.
 
 ### Przegląd funkcji
 
 Szwajcarskie QR Billy są zgodne ze standardem płatności **ISO 20022** i są wydawane w dwóch wersjach: **v1.0** (wczesne wdrożenie) i **v2.0** (aktualna). Ekstraktor DocBits obsługuje obie. Rozpoznane payloady są dekodowane do pełnego zestawu pól — wierzyciel, dłużnik, IBAN / QR-IBAN, kwota, waluta, typ referencji (QRR, SCOR lub NON), wiadomości strukturalne i swobodne oraz alternatywne schematy płatności.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-#### Kluczowe korzyści
-
-* **Zero ręcznego wprowadzania** dla szwajcarskich faktur: IBAN, kwota, referencja i wierzyciel trafiają bezpośrednio do dokumentu.
-* **Obsługa obu wersji**: v1.0 i v2.0 są wykrywane automatycznie.
-* **Zachowane typy referencji**: QRR, SCOR i NON pozostają dokładnie takie, jak wydrukowane, co utrzymuje poprawność uzgadniania downstream.
+<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt="Przykład kodu QR, który DocBits dekoduje na pola płatności"><figcaption><p>Przykład kodu QR, który DocBits dekoduje na pola płatności.</p></figcaption></figure>
 
 ***
 
@@ -64,19 +64,6 @@ Wszystkie pola używają prefiksu `swissqr_`:
 }
 ```
 
-***
+### Jak włączyć
 
-### Jak włączyć funkcję
-
-Parsowanie szwajcarskiego QR Bill jest objęte ogólnym przełącznikiem **Ekstrakcja kodów kreskowych / QR** — nie jest wymagana konfiguracja specyficzna dla standardu.
-
-1. **Otwórz Ustawienia**:
-   * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
-2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   * Ustaw przełącznik na włączony.
-
-<figure><img src="../../../../../.gitbook/assets/image (444).png" alt=""><figcaption></figcaption></figure>
-
-Pełną listę standardów płatniczych kodów QR znajdziesz na stronie [Przegląd](./README.md).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).

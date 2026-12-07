@@ -17,21 +17,30 @@ Włączenie przełącznika nie tylko zmienia ustawienie — uruchamia **subskryp
 **Workflow Builder to główny przełącznik, który włącza lub wyłącza DocFlow dla całej organizacji.** Ponieważ zarządza subskrypcją, włączenie go otwiera okno wyboru planu, a wyłączenie anuluje aktywną subskrypcję DocFlow.
 {% endhint %}
 
-### Korzyści
+### Standard i Advanced
 
-* **Automatyzacja**: Zastąp ręczne przekazywanie zautomatyzowanymi krokami (kierowanie, zatwierdzenia, warunki).
-* **Spójność**: Każdy dokument przechodzi przez ten sam zdefiniowany proces.
-* **Widoczność**: Przepływy pracy są projektowane i zarządzane w jednym miejscu.
+DocFlow oferuje dwa typy przepływów pracy, licencjonowane osobno (okno planu pokazuje dostępne subskrypcje):
+
+| Plan | Typ przepływu pracy | Odpowiedni dla |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard Workflow: liniowa reguła złożona z **When** (wyzwalacz), **And** (warunki) i **Then** (akcje). | Prostych automatyzacji, takich jak kierowanie lub powiadamianie. |
+| **DocFlow Advanced** | Advanced Workflow: jawne połączenia, dzięki czemu sukces, fałszywy warunek i błąd mogą prowadzić różnymi ścieżkami. | Procesów z alternatywnymi ścieżkami. |
+
+Projektanty opisano w [Workflow](../../../workflow/README.md). Cenę i warunki umowy planu sprawdź w oknie planu i w warunkach subskrypcji.
 
 ### Jak używać
 
 1. Przejdź do **Ustawienia**.
 2. Wybierz **Przetwarzanie dokumentów**.
-3. Wybierz **Moduł**.
+3. Wybierz **Moduł** i otwórz **Document Integration**.
 4. Otwórz sekcję **Typ dokumentu**.
 5. Znajdź **Workflow Builder** i włącz przełącznik.
 6. W oknie dialogowym wybierz swój plan DocFlow (Standard, opcjonalnie Advanced) i potwierdź. DocFlow zostaje aktywowany po utworzeniu subskrypcji.
 7. Następnie zaprojektuj swoje przepływy pracy dla dokumentów w DocFlow — zobacz sekcję [Workflow](../../../workflow/README.md), jak je tworzyć.
+
+### Przed wyłączeniem
+
+Wyłączenie przełącznika anuluje subskrypcję DocFlow i zatrzymuje przepływy pracy dla całej organizacji. Dokumenty, które czekają na krok przepływu pracy (na przykład zatwierdzenie), nie są już obsługiwane przez ten przepływ, więc najpierw je zamknij lub przepisz. Przed wyłączeniem sprawdź, które przepływy pracy są aktywne, i uzgodnij zmianę z osobami, które na nich polegają.
 
 ### Kiedy używać tej funkcji
 

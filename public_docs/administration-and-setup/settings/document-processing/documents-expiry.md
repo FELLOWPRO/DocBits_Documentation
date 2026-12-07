@@ -1,46 +1,48 @@
 # Wygaśnięcie dokumentów
 
-## Dwie reguły przechowywania zamiast ogólnego okresu usuwania
+**Documents Expiry** określa, jak długo DocBits przechowuje Twoje dokumenty. Po wybranym okresie DocBits usuwa dokumenty automatycznie. Ustawienia dotyczą całej organizacji i tylko administratorzy mogą je zmieniać. Użyj ich, aby spełnić własne zasady retencji i wymagania ochrony danych oraz zachować kontrolę nad ilością przechowywanych danych.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-pl-20261028.png" alt="Wygaśnięcie i usunięcie dokumentu: Wyświetl osobno dwa ustawienia przechowywania."><figcaption><p>Wyświetl osobno dwa ustawienia przechowywania. Schemat ma charakter schematyczny; aktywne ustawienia Twojej organizacji określają rzeczywiste zachowanie.</p></figcaption></figure>
+{% hint style="warning" %}
+Usuwanie odbywa się automatycznie i dotyczy każdego dokumentu starszego niż wybrany okres. Działa też **wstecznie**: po zapisaniu okresu dokumenty, które są już starsze niż ten okres, są usuwane przy następnym uruchomieniu czyszczenia, które następuje w ciągu kilku minut i nie wysyła wcześniejszego ostrzeżenia. W przypadku **Delete document after** dotyczy to również dokumentów, które są jeszcze w trakcie przetwarzania, na przykład w weryfikacji, zatwierdzaniu lub oczekujących na eksport.
 
-Wygaśnięcie dokumentu odróżnia ogólne przechowywanie dokumentów od przechowywania dokumentów zakończonych. Sprawdź oba ustawienia wraz z wymaganiami procesu i zamierzonym archiwum docelowym.
+Usunięte dokumenty są oznaczane jako usunięte (soft delete). Aplikacja nie oferuje możliwości ich przywrócenia. Uzgodnij okresy z działami, które potrzebują dokumentów, i upewnij się, że wyeksportowana kopia w Twoim ERP lub archiwum jest kompletna, zanim dokumenty wygasną.
+{% endhint %}
 
-| Ustawienie | Co powinieneś wyjaśnić |
+## Gdzie to znaleźć
+
+**Settings → Document Processing → Documents Expiry**. Strona nosi tytuł **General Document Settings** i zawiera jedną zwijaną kartę, **Documents Expiry**, domyślnie otwartą. Jest dostępna tylko dla administratorów.
+
+Nie ma przycisku **Save**. Zmiana wartości na liście rozwijanej zapisuje ją natychmiast i wyświetla komunikat *Saved Successfully!*.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Ustawienia wygaśnięcia dokumentów"><figcaption><p>Dwa ustawienia przechowywania w Documents Expiry.</p></figcaption></figure>
+
+## Dwa ustawienia
+
+| Ustawienie | Dotyczy |
 | --- | --- |
-| **Delete document after** | Która wartość przechowywania dokumentów jest faktycznie efektywna w Twojej organizacji. |
-| **Delete finished document after** | Która wartość dotyczy dokumentów wypełnionych, w pełni przetworzonych i wyeksportowanych. |
-| **Default** | Który standard systemu jest przechowywany w Twoim wdrożeniu. Sama nazwa nie wskazuje czasu trwania. |
+| **Delete document after** | Dokumentów w ogóle, w dowolnym statusie. |
+| **Delete finished document after** | Dokumentów zakończonych: tych ze statusem classified, error, export error, e-invoice validation failed lub finished. Dokumenty ze statusem **exported** **nie** są objęte tym ustawieniem. |
 
-Diagram **nie jest osią czasu narysowaną w odpowiedniej skali**. Nie określa technicznego początku okresu przechowywania ani tego, które ustawienie ma pierwszeństwo. Sama wartość rozwijana nie określa czasu usuwania z dokładnością do sekundy. Aby zapewnić niezawodne planowanie, należy również potwierdzić częstotliwość uruchamiania czyszczenia.
+Oba okresy liczone są od **przesłania** dokumentu, a nie od ostatniej zmiany ani zakończenia. Oba ustawienia są od siebie niezależne: jeśli ustawiono oba, dokument zakończony jest usuwany, gdy tylko jest starszy niż krótszy z dwóch okresów.
 
-### Oddzielny eksport, przechowywanie i kopie zapasowe
+Użyj drugiego ustawienia, jeśli dokumenty zakończone mają być usuwane wcześniej niż dokumenty, które są jeszcze w trakcie przetwarzania. Dla każdego ustawienia wybierz okres z listy rozwijanej:
 
-Pomyślny eksport nie oznacza, że kopia DocBits została już usunięta. I odwrotnie, usunięcie dokumentu w DocBits nie powoduje usunięcia niezależnie zapisanej kopii ERP lub archiwum. Kopie zapasowe mogą mieć osobne zasady przechowywania; usunięcie dokumentu z aktywnego systemu nie oznacza, że ​​wszystkie kopie zapasowe zostały usunięte w tym samym czasie.
-
-Przed wprowadzeniem zmian sprawdź terminy i uzgodnij archiwum docelowe oraz sposób postępowania z kopiami zapasowymi. Przegląd [Przechowywanie, przechowywanie i usuwanie danych](../../../security/data-storage-and-retention.md) wyjaśnia różnice pomiędzy dokumentami, plikami pośrednimi OCR, logami i kopiami zapasowymi.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Ustawienia wygaśnięcia dokumentów"><figcaption><p>Ustawienia wygaśnięcia dokumentów</p></figcaption></figure>
-
-W obszarze Przetwarzanie dokumentów → Wygaśnięcie dokumentów skonfiguruj przechowywanie dokumentów. Przed ich zmianą sprawdź obowiązujące ustawienia, archiwum docelowe i zakres usuwania dla swojej organizacji.
-
-Automatyczne usuwanie kontrolują dwa ustawienia:
-
-| Ustawienie | Co kontroluje |
-|---------|------------------|
-| **Delete document after** | Jak długo każdy przetworzony dokument jest przechowywany, zanim zostanie automatycznie usunięty. |
-| **Usuń gotowy dokument po** | Jak długo dokument zakończony (w pełni przetworzony i wyeksportowany) jest przechowywany, zanim zostanie automatycznie usunięty. |
-
-Dla każdego ustawienia wybierasz przedział czasu z listy rozwijanej:
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opcje wygaśnięcia dokumentów"><figcaption><p>Dostępne okresy przechowywania</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opcje wygaśnięcia dokumentów"><figcaption><p>Dostępne okresy przechowywania.</p></figcaption></figure>
 
 | Opcja | Znaczenie |
-|--------|---------|
-| **Default** | Użyj domyślnego okresu przechowywania systemu (bez własnego nadpisania). |
-| **48 Hours** | Wyraźna wartość przechowywania wynosząca 48 godzin; oddzielnie potwierdzić początek okresu i harmonogram sprzątania. |
-| **1 Week** | Jawna wartość przechowywania wynosząca jeden tydzień. |
-| **2 Weeks** | Jawna wartość przechowywania wynosząca dwa tygodnie. |
-| **4 Weeks** | Wyraźna wartość przechowywania wynosząca cztery tygodnie. |
+| --- | --- |
+| *(puste)* | To ustawienie nie usuwa dokumentów automatycznie. |
+| **Default** | To ustawienie nie usuwa dokumentów automatycznie. |
+| **48 Hours** | Dokumenty są usuwane po 48 godzinach. |
+| **1 Week** | Dokumenty są usuwane po tygodniu. |
+| **2 Weeks** | Dokumenty są usuwane po dwóch tygodniach. |
+| **4 Weeks** | Dokumenty są usuwane po czterech tygodniach. |
 
-Te ustawienia obsługują planowane przechowywanie dokumentów. Nie zastępują one potwierdzenia obowiązujących okresów przechowywania, docelowego archiwum i postępowania z kopiami zapasowymi w Twojej organizacji.
+## Na co zwrócić uwagę
+
+* **Eksport to nie retencja.** Pomyślny eksport nie oznacza, że dokument został już usunięty w DocBits. Usunięcie dokumentu w DocBits nie usuwa kopii w Twoim ERP lub archiwum.
+* **Kopie zapasowe mają własny harmonogram.** Usunięcie dokumentu w DocBits nie usuwa kopii zapasowych w tym samym momencie. Wygasają one, gdy kończy się okres przechowywania danej kopii zapasowej.
+* **Inne dane podlegają innym regułom.** Tymczasowe pliki OCR, logi i kopie zapasowe nie są kontrolowane przez to ustawienie. Strona [Przechowywanie, retencja i usuwanie danych](../../../security/data-storage-and-retention.md) wyjaśnia różnice.
+* **Najkrótszy okres to 48 godzin.** Lista rozwijana nie oferuje krótszego okresu.
+* **Sprawdź wartości efektywne.** **Default** i opcja pusta same niczego nie usuwają. Wybierz jeden z okresów, jeśli dokumenty mają być usuwane.
+* **Najpierw przetestuj.** Najpierw wybierz długi okres i skracaj go dopiero wtedy, gdy masz pewność, że nikt już nie potrzebuje tych dokumentów.

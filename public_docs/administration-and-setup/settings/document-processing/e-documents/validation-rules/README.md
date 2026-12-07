@@ -2,13 +2,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pl.mp4" %}
 
-Strona **Walidacja faktur elektronicznych** (**Settings → E-Documents → E-Invoice Validation**, ścieżka `/settings/einvoice-validation`; wcześniej _Validation Rules_) kontroluje, jak DocBits waliduje przychodzące faktury elektroniczne. Opiera się na oficjalnym zestawie reguł **KoSIT XRechnung + ZUGFeRD** oraz wewnętrznych kodach ustaleń walidatora i pozwala nadpisać wagę każdej reguły dla Twojej organizacji.
+Strona **Walidacja faktur elektronicznych** (**Settings → Document Processing → E-Documents → E-Invoice Validation**; wcześniej _Validation Rules_) kontroluje, jak DocBits waliduje przychodzące faktury elektroniczne. Opiera się na oficjalnym zestawie reguł **KoSIT XRechnung + ZUGFeRD** oraz dodatkowych kontrolach DocBits i pozwala nadpisać wagę każdej reguły dla Twojej organizacji.
 
 > Ta strona dotyczy **faktur elektronicznych** (XRechnung, ZUGFeRD, Factur-X). To nie jest to samo co **Data Validation Rules**, które sprawdzają wyodrębnione pola dokumentów.
 
 ## Co jest na tej stronie
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-pl-20261104.png" alt="Walidacja i blokowanie według typu dokumentu. Skonfigurowane nazwy są ukryte. Przykład ze środowiska deweloperskiego."><figcaption><p>Walidacja i blokowanie według typu dokumentu. Skonfigurowane nazwy są ukryte. Przykład ze środowiska deweloperskiego.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-pl-20261104.png" alt="Walidacja i blokowanie według typu dokumentu."><figcaption><p>Walidacja i blokowanie według typu dokumentu.</p></figcaption></figure>
 
 | Temat | Co robi | Dla kogo |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

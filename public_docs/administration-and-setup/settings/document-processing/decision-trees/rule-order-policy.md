@@ -1,6 +1,8 @@
 # Kolejność reguł
 
-Ta polityka stosuje reguły w kolejności, w jakiej pojawiają się w drzewie decyzyjnym, i zwraca wynik reguły, która zostanie dopasowana jako pierwsza.
+Ta polityka sprawdza każdą regułę i zwraca wyniki **wszystkich** pasujących reguł jako listę, w kolejności, w jakiej reguły występują w drzewie decyzyjnym. W przeciwieństwie do [polityki Pierwszy](first-policy.md) nie zatrzymuje się na pierwszym dopasowaniu.
+
+Użyj jej, gdy dokument może zasadnie kwalifikować się do kilku wyników naraz, na przykład gdy chcesz zebrać wszystkie pasujące grupy i pozwolić kolejnemu krokowi zdecydować, jak użyć listy.
 
 **Przykład:**
 
@@ -20,10 +22,12 @@ Zakładając, że wartością wejściową jest **Total Amount = 2500**, ocena re
 * **Reguła 4**: Total Amount <= 4000 (dopasowanie)
 * **Reguła 5**: Total Amount <= 5000 (dopasowanie)
 
-W ramach polityki **Kolejność reguł** drzewo przetwarza reguły w kolejności, w jakiej są wymienione. Dopasowanymi regułami będą zatem:
+W ramach polityki **Kolejność reguł** wszystkie pasujące reguły są zwracane w kolejności, w jakiej są wymienione:
 
 * **Reguła 3**: GROUP_3
 * **Reguła 4**: GROUP_4
 * **Reguła 5**: GROUP_5
 
 **Wynik**: **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+Jeśli żadna reguła nie pasuje, nie jest zwracany żaden wynik.

@@ -94,7 +94,7 @@ Przy opcji **Domyślne zachowanie** otwarte zadania pozostają otwarte po odesł
 ### Jak używać
 
 1. Przejdź do **Ustawienia**.
-2. Wybierz **Przetwarzanie dokumentów**.
+2. Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
 3. Wybierz **Moduł**.
 4. Otwórz sekcję **Typ dokumentu**.
 5. Włącz **Zadania i powiadomienia**.

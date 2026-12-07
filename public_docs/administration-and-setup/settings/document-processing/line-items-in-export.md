@@ -4,6 +4,8 @@ To, co dzieje się z tabelą pozycji, gdy dokument zostaje zatwierdzony i wyeksp
 
 ## Dwa rodzaje eksportu
 
+Nazwy metod eksportu w tabeli to techniczne identyfikatory typów eksportu konfigurowanych w sekcji [Eksport](export.md). Metody JSON/XML (webhook, SFTP) wysyłają tabelę w niezmienionej postaci. Metody Infor wysyłają to, co DocBits z niej wyprowadza dla ERP.
+
 | Metoda eksportu | Co jest wysyłane dla tabeli |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Tabela w takiej postaci, jak na ekranie walidacji: każda nieukryta [kolumna tabeli](../global-settings/document-types/table-columns/README.md) każdego wiersza, z wartością, wartością sformatowaną i pewnością. |
@@ -27,7 +29,7 @@ Aby dopasowanie PO działało, tabela musi mieć kolumny domyślne **numer pozyc
 
 Zanim dokument będzie można zatwierdzić, DocBits sprawdza tabelę:
 
-1. Każda kolumna oznaczona **Wymagana** (*Is Required*, Ustawienia → Typy dokumentów → Kolumny tabeli) musi mieć wartość w każdym wierszu.
+1. Każda kolumna oznaczona **Wymagana** (*Is Required*, **Ustawienia → Typy dokumentów → Kolumny tabeli**) musi mieć wartość w każdym wierszu.
 2. Każdy wiersz musi przejść **kontrolę sumy pozycji**: `suma = ilość × cena jednostkowa + opłaty − rabat` z tolerancją 0,02. Wiersze, które jej nie przechodzą, są oznaczane; komunikat podaje wartość oczekiwaną i rzeczywistą.
 3. **Suma sum pozycji** jest porównywana z kwotą netto w nagłówku. Różnica jest ostrzeżeniem i nie blokuje zatwierdzenia.
 
@@ -43,7 +45,9 @@ Szczegóły komunikatów: [Rozwiązywanie problemów z ekstrakcją tabeli](../..
 
 ## Sprawdzenie przed zatwierdzeniem
 
-Partnerzy i wsparcie z dostępem do API lub MCP mogą pobrać ładunek eksportu dokumentu przed jego wysłaniem: narzędzie MCP `get_export_preview(doc_id)` zwraca dokładnie to, co wyśle eksport, czyli `receipt_lines`, `cost_lines` i `tax_lines` dla eksportów Infor oraz `tables` dla eksportów JSON. Użyj go, gdy ERP zgłasza brakujące pozycje: jeśli `receipt_lines` jest puste, faktura nie została dopasowana do PO; jeśli `cost_lines` jest puste, nie istnieje rekord księgowy.
+Jeśli ERP zgłasza brakujące pozycje, poproś wsparcie lub partnera DocBits o sprawdzenie ładunku eksportu dokumentu przed jego wysłaniem. Pokazuje on dokładnie, co wysyła eksport: `receipt_lines`, `cost_lines` i `tax_lines` dla eksportów Infor oraz `tables` dla eksportów JSON. Jeśli `receipt_lines` jest puste, faktura nie została dopasowana do PO; jeśli `cost_lines` jest puste, nie istnieje rekord księgowy.
+
+_Dla partnerów z dostępem do API lub MCP: narzędzie MCP `get_export_preview(doc_id)` zwraca ten ładunek._
 
 ## Powiązane strony
 

@@ -2,6 +2,8 @@
 
 > W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.
 
+Ta strona jest przeznaczona dla wszystkich, którzy przetwarzają faktury; administratorzy używają jej, aby zobaczyć, co widzą ich użytkownicy, gdy kontrola się nie powiedzie. Znajduje się tutaj, ponieważ jej treść zależy od ustawień walidacji typu dokumentu.
+
 Gdy wgrasz błędną e-fakturę, DocBits jej nie gubi. Dokument dostaje status **Error**, a ekran błędu pokazuje, co jest nie tak, gdzie i co zrobić dalej. Ta strona pokazuje dwa przykłady: plik XML, który nie jest poprawnie sformułowany, oraz fakturę, która łamie regułę biznesową.
 
 > Faktura dostaje status **Error** tylko wtedy, gdy walidacja jest **on** i **blocking** dla jej typu dokumentu. Zobacz [Walidacja dla każdego typu dokumentu](validation-per-document-type.md).
@@ -12,7 +14,7 @@ Faktura e-invoice odrzucona przez walidator ma własny status walidacji e-invoic
 
 Dostawca wysyła plik XML, w którym znacznik zamykający nie pasuje do znacznika otwierającego. Pliku nie można odczytać, więc DocBits zatrzymuje się na pierwszej kontroli, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pl.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>Ekran błędu fikcyjnego pliku XML z celowo uszkodzonym znacznikiem zamykającym. W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pl.png" alt="Ekran błędu uszkodzonego pliku XML. Błędna linia jest zaznaczona w XML."><figcaption><p>Ekran błędu pliku XML z uszkodzonym znacznikiem zamykającym. W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.</p></figcaption></figure>
 
 Ekran ma dwie strony:
 
@@ -27,7 +29,7 @@ Raport podaje dokładną pozycję (tutaj wiersz 5, kolumna 4081) i techniczny ko
 
 ## Przykład 2: faktura łamie regułę biznesową
 
-XML jest poprawny, ale brakuje wymaganego pola. Na przykład nie można zidentyfikować sprzedawcy, ponieważ brak identyfikatora sprzedawcy, identyfikatora rejestracyjnego lub identyfikatora VAT (reguła `BR-CO-26`).
+XML jest poprawny, ale brakuje wymaganego pola. Na przykład nie można zidentyfikować sprzedawcy, ponieważ faktura nie zawiera ani identyfikatora sprzedawcy, ani identyfikatora rejestracyjnego, ani numeru VAT (reguła `BR-CO-26`). Rozwiązaniem jest poproszenie dostawcy o fakturę zawierającą co najmniej jedno z nich.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pl.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Ekran błędu całkowicie fikcyjnej przykładowej faktury: warstwa L3 · Business Rules, kod reguły i następny krok</p></figcaption></figure>
 
@@ -45,28 +47,18 @@ To awaria techniczna, a nie werdykt o fakturze:
 
 ## Next step i przyciski
 
-Dla nieprawidłowej e-faktury na początku strony stoi **Next step** z akcją, która pomaga w tym przypadku:
+Dla nieprawidłowej e-faktury na początku strony stoi pole **Next step** z akcją, która pomaga w tym przypadku. **Reject**, pobieranie plików i wydruk opisano na stronie [Następny krok i odrzucenie dokumentu](validation-next-step-and-reject.md).
 
-| Akcja | Co robi |
-| --- | --- |
-| **Reject** | Odrzuca dokument. Okno podaje nazwę pliku, dostawcę i numer faktury, informuje, że dokument otrzyma status **Rejected** z notatką w historii i że dostawca nie zostanie powiadomiony, oraz wyjaśnia, jak cofnąć odrzucenie. Prosi o powód i potwierdza przyciskiem **Reject now**. Jeśli coś się nie uda, komunikat pojawia się w oknie i możesz spróbować ponownie. |
-| **Download invoice XML** | Pobiera plik w takiej postaci, w jakiej został odebrany, na przykład aby sprawdzić go poza DocBits lub odesłać dostawcy. |
-| **Print report** | Drukuje [raport walidacyjny](validation-report.md). |
-
-Karta podaje też nazwę kontroli zrozumiałymi słowami, z kodem reguły jako małym odniesieniem.
-
-**Restart Processing** uruchamia przetwarzanie dokumentu ponownie, na przykład po zmianie ustawienia; kontrola używa bieżących ustawień. Znajduje się pod polem Next step, ponieważ ponowne uruchomienie niezmienionego pliku kończy się tak samo. Pozostałe przyciski stoją obok:
+Pod polem znajdują się następujące przyciski:
 
 | Przycisk | Co robi |
 | --- | --- |
-| **Restart Processing** | Uruchamia przetwarzanie dokumentu ponownie, na przykład po zmianie ustawienia. Kontrola używa bieżących ustawień. |
+| **Restart Processing** | Uruchamia przetwarzanie dokumentu ponownie, na przykład po zmianie ustawienia; kontrola używa bieżących ustawień. Ponowne uruchomienie niezmienionego pliku kończy się tak samo. |
 | **View DocFlow** | Pokazuje przepływ pracy dokumentu. |
 | **Copy Details** | Kopiuje szczegóły błędu, na przykład do wiadomości dla administratora. |
 | **Create ticket** | Otwiera zgłoszenie do wsparcia ze szczegółami błędu. |
 
 Wybierz **Show technical details** na karcie, aby zobaczyć surowe informacje techniczne.
-
-Podczas ładowania powodu strona pokazuje symbol zastępczy zamiast na wpół zapisanej karty. Jeśli powodu nie można wczytać, strona proponuje wczytanie go ponownie, a krok o nieznanej nazwie jest tak oznaczony zamiast pokazywać puste pole. Na wąskim ekranie XML i wyjaśnienie układają się jeden pod drugim zamiast obok siebie.
 
 ## Co zrobić dalej
 

@@ -6,9 +6,19 @@ Ustawienie **Przypisanie na podstawie kodu kreskowego** (Barcode Assignment) dod
 
 To ustawienie jest **domyślnie wyłączone**.
 
+### Jak włączyć
+
+1. Przejdź do **Ustawienia**.
+2. Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
+3. Wybierz **Moduł**.
+4. Otwórz sekcję **Typ dokumentu**.
+5. Znajdź **Przypisanie na podstawie kodu kreskowego** i włącz suwak.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Suwak Przypisanie na podstawie kodu kreskowego"><figcaption><p>Suwak Przypisanie na podstawie kodu kreskowego w Ustawienia → Przetwarzanie dokumentów → Moduł.</p></figcaption></figure>
+
 ### Co otrzymujesz po włączeniu
 
-Po włączeniu ustawienia na pasku narzędzi po prawej stronie **ekranu walidacji** (`/field_validation_v1/…`) pojawia się nowy **przycisk kodu kreskowego** (ikona kodu QR). Ten przycisk jest punktem wejścia do całej funkcji — bez tego ustawienia ikona pozostaje ukryta.
+Po włączeniu ustawienia na pasku narzędzi po prawej stronie **ekranu walidacji** pojawia się nowy **przycisk kodu kreskowego** (ikona kodu QR). Ten przycisk jest punktem wejścia do całej funkcji — bez tego ustawienia ikona pozostaje ukryta.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="Ikona kodu kreskowego (kod QR) na pasku narzędzi walidacji"><figcaption><p>Gdy ustawienie jest włączone, ikona kodu kreskowego pojawia się na pasku narzędzi walidacji.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits wykrywa kody kreskowe podczas przetwarzania dokumentu i udostępnia ich 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Przykładowa faktura zawierająca kilka typów kodów kreskowych"><figcaption><p>Przykładowa faktura demonstracyjna DocBits zawierająca trzy typy kodów kreskowych (kod QR → numer zamówienia, Code 128 → numer faktury, EAN-13 → GLN dostawcy), z których każdy koduje wartość możliwą do przypisania do pola.</p></figcaption></figure>
 
 {% hint style="info" %}
-To, które typy kodów kreskowych są wykrywane, określa ustawienie **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Jeśli okno dialogowe pokazuje *„no barcodes extracted found”*, upewnij się, że wyodrębnianie kodów kreskowych jest włączone i że wybrano oczekiwane typy (np. `QRCODE`, `CODE128`, `EAN13`). Zobacz [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+To, które typy kodów kreskowych są wykrywane, określa ustawienie **Bar-Code / QR Code Extraction** . Jeśli okno dialogowe pokazuje *„no barcodes extracted found”*, upewnij się, że wyodrębnianie kodów kreskowych jest włączone i że wybrano oczekiwane typy (na przykład kod QR, Code 128, EAN-13). Zobacz [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Korzystanie z okna dialogowego Przypisanie na podstawie kodu kreskowego
@@ -41,16 +51,6 @@ To, które typy kodów kreskowych są wykrywane, określa ustawienie **Bar-Code 
 5. Gdy tylko wybierzesz pole, zostaje ono wypełnione wartością kodu kreskowego.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-pl.png" alt="Niezapisane przypisanie do pola zamówienia zakupu."><figcaption><p>Niezapisane przypisanie do pola zamówienia zakupu.</p></figcaption></figure>
-
-### Jak włączyć
-
-1. Przejdź do **Ustawienia**.
-2. Wybierz **Przetwarzanie dokumentów**.
-3. Wybierz **Moduł**.
-4. Otwórz sekcję **Typ dokumentu**.
-5. Znajdź **Przypisanie na podstawie kodu kreskowego** i włącz suwak.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Suwak Przypisanie na podstawie kodu kreskowego"><figcaption><p>Suwak Przypisanie na podstawie kodu kreskowego w Ustawienia → Przetwarzanie dokumentów → Moduł.</p></figcaption></figure>
 
 ### Korzyści
 

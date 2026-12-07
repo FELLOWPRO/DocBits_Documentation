@@ -24,7 +24,7 @@ Si un documento no cumple con el nivel de calidad definido, puede elegir cómo c
 
 El umbral mostrado es un ejemplo; compruebe los resultados de extracción con documentos representativos de su proceso.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-es.png" alt="Calidad de OCR: umbral mínimo y opción de volver a ejecutar después de la confirmación. El valor mostrado es un ejemplo de configuración."><figcaption><p>Calidad de OCR: umbral mínimo y opción de volver a ejecutar después de la confirmación. El valor mostrado es un ejemplo de configuración.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-es.png" alt="Calidad de OCR: umbral mínimo y opción de volver a ejecutar después de la confirmación. El valor mostrado es un ejemplo de configuración."><figcaption><p>Calidad de OCR: umbral mínimo y opción de volver a ejecutar después de la confirmación. El valor mostrado es un ejemplo de configuración.</p></figcaption></figure>
 
 ## Configuración general de OCR
 
@@ -46,7 +46,7 @@ El umbral mostrado es un ejemplo; compruebe los resultados de extracción con do
 
 * **Utilizar los datos de la IA para las tablas si están disponibles**: si esta opción está activada y los datos están disponibles, DocBits utiliza los datos OCR para las tablas en lugar del texto electrónico incrustado, incluso si también está activada la opción **Utilice E-Text si está disponible**. Compruebe las filas, columnas y valores extraídos en sus documentos de ejemplo.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-es.png" alt="Configuración del OCR para tablas: opción de utilizar los datos de la IA cuando están disponibles. El estado mostrado es un ejemplo de configuración."><figcaption><p>Configuración del OCR para tablas: opción de utilizar los datos de la IA cuando están disponibles. El estado mostrado es un ejemplo de configuración.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-es.png" alt="Configuración del OCR para tablas: opción de utilizar los datos de la IA cuando están disponibles. El estado mostrado es un ejemplo de configuración."><figcaption><p>Configuración del OCR para tablas: opción de utilizar los datos de la IA cuando están disponibles. El estado mostrado es un ejemplo de configuración.</p></figcaption></figure>
 
 ## Configuración de OCR para campos de cabecera
 
@@ -57,4 +57,4 @@ El umbral mostrado es un ejemplo; compruebe los resultados de extracción con do
 
 Seleccione los métodos según los documentos y las reglas de su organización. Si utiliza ambos, compruebe los valores finales después de la extracción; los estados de los interruptores de la imagen no son una recomendación general para todos los procesos.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-es.png" alt="Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración."><figcaption><p>Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-es.png" alt="Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración."><figcaption><p>Configuración del OCR para los campos de cabecera: extracción por reglas y extracción con IA. Los estados mostrados son ejemplos de configuración.</p></figcaption></figure>

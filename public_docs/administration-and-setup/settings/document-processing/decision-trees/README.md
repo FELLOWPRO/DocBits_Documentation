@@ -6,7 +6,11 @@
 
 ## 概述
 
-决策树是一项强大的功能，可根据预定义规则自动执行路由和决策流程。此功能尤其适用于复杂环境，需要评估各种条件以确定正确的操作，例如分配价格、确定数量或路由文档。
+决策树是一张规则表：您描述对文档字段的条件（例如 *Total Amount <= 1000*），以及条件成立时应返回什么（例如某个用户或某个组）。DocBits 会为文档评估这些规则并返回结果，因此您无需编写脚本即可自动完成路由和分配决策。常见用法是根据金额为发票选择审批组。
+
+决策树在工作流中使用：工作流卡片可以向决策树请求用户或组，例如用于分配任务。请参阅[工作流](../../../workflow/README.md)。
+
+从**设置 → 文档处理 → 决策树**打开该页面。只有管理员可以看到它。
 
 #### 关键组件
 
@@ -17,7 +21,7 @@
 
 #### 决策树列表
 
-决策树列表会显示所有已配置的决策树。可从 **设置 → 文档处理 → 决策树** 打开该列表。
+决策树列表会显示所有已配置的决策树。
 
 <figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-zh.png" alt="决策树列表，已隐藏名称和组织数据；隐藏的行不表示列表为空。"><figcaption><p>决策树列表，已隐藏名称和组织数据；隐藏的行不表示列表为空。</p></figcaption></figure>
 
@@ -47,27 +51,55 @@
 
 ### **决策树设计器的组件**
 
-* **规则**：每条规则由条件和操作组成。
+* **Select Decision Tree Policy**：选择如何将多条匹配的规则合并为一个结果。此项为必填；没有策略就无法保存决策树。请参阅[决策树策略](#决策树策略)。
+* **规则**：每条规则是一行，由条件和结果组成。
 * **Select Source**：此下拉菜单用于指定要评估的源字段。
 * **Select Operator**：定义要应用于源字段的逻辑运算符（例如 `<=`、`>=`、`=`、`!=`）。
-* **结果**：定义满足条件时应采取的结果或操作。
+* **结果**：定义该行所有条件均满足时返回的结果。对于每个结果列，您需要选择一个 **Return Type**：
+
+| Return Type | 规则返回的内容 |
+| --- | --- |
+| **Return Value** | 您输入的固定值。 |
+| **Return User** | 一个用户。如果返回多个用户，则只分配第一个。 |
+| **Return Group** | 一个组。 |
+| **Priority** | 优先级数字，供 Priority 策略使用。 |
+| **Return Document Field** | 所选文档字段的值。 |
+| **Set Document Field** | 将值写入所选的文档字段。 |
+
 * **Add New Row**：用于向决策树添加其他规则。
 
 ### 决策树配置示例
 
 此决策树会评估 **Total Amount** 字段，并根据预定义条件将其分配到不同的组。每条规则都会将总金额与特定值进行比较，并根据满足的条件返回相应的 **Group**。
 
-<figure><img src="../../../../.gitbook/assets/image (118).png" alt="决策树示例：总金额"><figcaption></figcaption></figure>
+| 规则 | 条件 | Return Group |
+| ---- | --------- | ------------ |
+| 1 | Total Amount <= 1000 | GROUP_1 |
+| 2 | Total Amount <= 5000 | GROUP_2 |
+| 3 | Total Amount <= 20000 | GROUP_3 |
 
 此决策树会评估两个关键条件，以确定应分配哪个组：**Total Amount** 和 **Warehouse Status**。决策树根据总金额设置阈值，以确定返回哪个组；此外，还会区分仓库是否标记为“Warehouse Main”“Warehouse Sub”或“Not Warehouse Main”。
 
 <figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="决策树示例：仓库状态"><figcaption></figcaption></figure>
 
-每条规则都会按顺序进行评估。
+多条匹配的规则如何合并，取决于您选择的策略（见下文）。请注意，在上面的示例中，金额 800 匹配全部三条规则，因此由策略决定返回哪个组。
 
 ## 决策树策略
 
-决策树策略定义如何处理决策树中的多条规则。可从以下策略中选择：
+决策树策略定义如何处理决策树中的多条规则。请在设计器顶部的 **Select Decision Tree Policy** 中选择策略。
+
+| 如果您想…… | 使用 |
+| --- | --- |
+| 确保只有一条规则可以匹配，其他任何情况都视为错误 | [唯一策略](unique-policy.md) |
+| 从上往下取第一条匹配的规则 | [首条策略](first-policy.md) |
+| 让每条规则带有优先级并取最优的一条 | [优先级策略](priority-policy.md) |
+| 将所有匹配规则的值相加 | [汇总（求和）策略](collect-sum-policy.md) |
+| 获取最小值、最大值或匹配规则的数量 | [汇总（最小值/最大值/计数）策略](collect-min-max-count-policy.md) |
+| 按规则顺序以列表形式获取所有匹配规则的结果 | [规则顺序策略](rule-order-policy.md) |
+| 仅当多条匹配的规则都返回相同结果时才接受 | [任意策略](any-policy.md) |
+| 通过申请人找到两位审批人的链条 | [首条及相邻策略](first-and-adjacent-policy.md) |
+
+您可以选择以下策略：
 
 * [唯一策略](unique-policy.md)
 * [首条策略](first-policy.md)
@@ -77,6 +109,7 @@
 * [规则顺序策略](rule-order-policy.md)
 * [任意策略](any-policy.md)
 * [首条及相邻策略](first-and-adjacent-policy.md)
+* **First & Next**：返回第一条匹配规则的结果，以及紧接其下一条规则的结果。
 
 ## **测试决策树**
 

@@ -2,6 +2,14 @@
 
 Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正确地提取了发票？**以及：**整个流程是否在没有处理干预的情况下完成？**即使提取正确，只要 Infor 数据不同，仍可能需要返工。AP 指人工应付账款团队。
 
+## 视频：Touchless 报告概览
+
+这段图文介绍视频说明 DocBits 如何将文档转化为 Touchless 处理结果、如何解读 Touchless 率与趋势，以及文档追踪如何帮助您发现并消除反复出现的阻塞点。
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4" %}
+
+视频为英文版；也可以[观看德语版](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4)。
+
 ## 视频：Touchless 报告功能
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence-preview-admin/v2/zh.mp4" %}

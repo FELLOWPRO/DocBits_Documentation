@@ -6,9 +6,19 @@
 
 此设置默认**处于禁用状态**。
 
+### 如何启用
+
+1. 前往**设置**。
+2. 选择**文档处理**（侧边栏分组**文档处理**）。
+3. 选择**模块**。
+4. 打开**文档类型**部分。
+5. 找到**条码分配**并打开开关。
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="条码分配开关"><figcaption><p>“设置” → “文档处理” → “模块”中的条码分配开关。</p></figcaption></figure>
+
 ### 启用后可用的功能
 
-启用此设置后，**验证界面**（`/field_validation_v1/…`）右侧工具栏中会出现一个新的**条码按钮**（QR 码图标）。这是使用整个功能的入口；如果未启用此设置，该图标会被隐藏。
+启用此设置后，**验证界面**右侧工具栏中会出现一个新的**条码按钮**（QR 码图标）。这是使用整个功能的入口；如果未启用此设置，该图标会被隐藏。
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="验证工具栏中的条码（QR 码）图标"><figcaption><p>启用此设置后，验证工具栏中会显示条码图标。</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits 会在文档处理期间检测条码，并提供解码后的值供您分
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="包含多种条码类型的演示发票"><figcaption><p>DocBits 演示发票示例，包含三种条码类型（QR 码 → 采购订单，Code 128 → 发票编号，EAN-13 → 供应商 GLN），每种条码都编码了一个可映射到字段的值。</p></figcaption></figure>
 
 {% hint style="info" %}
-检测哪些条码类型由**条码/QR 码提取**设置（`Barcode Extraction Types`）控制。如果对话框显示 *“no barcodes extracted found”*，请确认已启用条码提取，并已选择预期的类型（例如 `QRCODE`、`CODE128`、`EAN13`）。请参阅[条码/QR 码提取](bar-code-qr-code-extraction/README.md)。
+检测哪些条码类型由**条码/QR 码提取**设置控制。如果对话框显示 *“no barcodes extracted found”*，请确认已启用条码提取，并已选择预期的类型（例如 QR 码、Code 128、EAN-13）。请参阅[条码/QR 码提取](bar-code-qr-code-extraction/README.md)。
 {% endhint %}
 
 ### 使用条码分配对话框
@@ -41,16 +51,6 @@ DocBits 会在文档处理期间检测条码，并提供解码后的值供您分
 5. 选择字段后，该字段会立即填入条码的值。
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-zh.png" alt="未保存的采购订单字段映射。"><figcaption><p>未保存的采购订单字段映射。</p></figcaption></figure>
-
-### 如何启用
-
-1. 前往**设置**。
-2. 选择**文档处理**。
-3. 选择**模块**。
-4. 打开**文档类型**部分。
-5. 找到**条码分配**并打开开关。
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="条码分配开关"><figcaption><p>“设置” → “文档处理” → “模块”中的条码分配开关。</p></figcaption></figure>
 
 ### 优势
 

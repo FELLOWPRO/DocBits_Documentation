@@ -2,6 +2,8 @@
 
 > 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。
 
+本页面向所有处理发票的人员；管理员可通过它了解在检查失败时用户会看到什么。它之所以放在这里，是因为其内容取决于文档类型的验证设置。
+
 上传有误的电子发票时，DocBits 不会丢弃它。文档的状态会变为 **Error**，错误界面会告诉您问题所在、出现的位置以及接下来该怎么做。本页展示两个示例：格式不正确的 XML 文件，以及违反业务规则的发票。
 
 > 只有在该文档类型已启用验证且验证设为**blocking**时，发票的状态才会变为 **Error**。请参阅[按文档类型验证](validation-per-document-type.md)。
@@ -12,7 +14,7 @@
 
 供应商发送的 XML 文件中，结束标签与开始标签不匹配。该文件无法读取，因此 DocBits 会在第一个检查 **L1 · Well-formedness**处停止。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-zh.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>虚构 XML 文件的错误界面；结束标签已被故意损坏。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-zh.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>虚构 XML 文件的错误界面；结束标签已被故意损坏。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
 
 界面分为两部分：
 
@@ -27,7 +29,7 @@
 
 ## 示例 2：发票违反业务规则
 
-XML 本身没有问题，但缺少必填字段。例如，没有卖方标识符、注册标识符或 VAT 标识符，因此无法识别卖方（规则 `BR-CO-26`）。
+XML 本身没有问题，但缺少必填字段。例如，发票中没有卖方标识符、没有注册标识符，也没有增值税号，因此无法识别卖方（规则 `BR-CO-26`）。解决办法是向供应商索取至少包含其中一项的发票。
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>完全虚构的示例发票的错误界面：层级 L3 · Business Rules、规则代码和一个下一步。</p></figcaption></figure>
 
@@ -45,28 +47,18 @@ XML 本身没有问题，但缺少必填字段。例如，没有卖方标识符�
 
 ## Next step 框和按钮
 
-对于无效的电子发票，页面以 **Next step** 框开头。其中包含在此情况下有帮助的操作：
+对于无效的电子发票，页面以 **Next step** 框开头，其中包含在此情况下有帮助的操作。**Reject**、下载和打印的说明见[下一步操作与拒绝文档](validation-next-step-and-reject.md)。
 
-| 操作 | 功能 |
+该框下方有以下按钮：
+
+| 按钮 | 功能 |
 | --- | --- |
-| **Reject** | 拒绝该文档。对话框会显示文件、供应商和发票编号，告知您文档将获得 **Rejected** 状态并在历史记录中添加备注，且不会通知供应商，同时说明如何撤销拒绝。对话框要求填写原因，并通过 **Reject now** 确认。如果出现错误，消息会显示在对话框内，您可以重试。 |
-| **Download invoice XML** | 下载收到的原始文件，例如在 DocBits 之外检查，或退还给供应商。 |
-| **Print report** | 打印[验证报告](validation-report.md)。 |
-
-卡片还会用通俗的词语说明该检查，并以规则代码作为小号参照。
-
-**Restart Processing** 会重新处理文档，例如在您更改设置之后；检查会使用当前设置。它位于 Next step 框下方，因为重启未更改的文件也会以同样方式失败。其他按钮位于其旁：
-
-| 按钮                   | 功能                                                                                                                       |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Restart Processing** | 重新处理文档，例如在您更改设置后。检查会使用当前设置。 |
-| **View DocFlow**       | 显示文档的工作流。                                                                                      |
-| **Copy Details**       | 复制错误详情，例如用于向管理员发送消息。                                               |
-| **Create ticket**      | 创建包含错误详情的支持工单。                                                                           |
+| **Restart Processing** | 重新处理文档，例如在您更改设置之后；检查会使用当前设置。重启未更改的文件也会以同样方式失败。 |
+| **View DocFlow** | 显示文档的工作流。 |
+| **Copy Details** | 复制错误详情，例如用于向管理员发送消息。 |
+| **Create ticket** | 创建包含错误详情的支持工单。 |
 
 在卡片上选择 **Show technical details**，查看原始技术信息。
-
-原因加载期间，页面显示占位符，而不是写了一半的卡片。如果无法加载原因，页面会提供重新加载；名称未知的步骤会标明为未知，而不是显示空字段。在窄屏上，XML 与说明上下排列，而不是并排显示。
 
 ## 接下来该怎么做
 

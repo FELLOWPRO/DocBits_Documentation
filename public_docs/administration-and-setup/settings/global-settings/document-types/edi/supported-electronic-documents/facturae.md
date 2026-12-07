@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico FACTURAE
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [España](countries/spain.md). Compruebe el espacio de nombres y la versión del esquema. Extraer datos de un XML firmado no verifica por sí solo su firma ni su aceptación por FACe.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [España](spain.md). Compruebe el espacio de nombres y la versión del esquema. Extraer datos de un XML firmado no verifica por sí solo su firma ni su aceptación por FACe.
 {% endhint %}
 
 | Propiedad              | Valor                                       |
@@ -34,6 +34,6 @@ Facturae es el estándar español de facturación electrónica obligatorio para 
 ## Relacionado
 
 * [Documentos electrónicos compatibles](./)
-* [Facturae 3.2](facturae-3-2.md)
-* [Facturae 3.2.1](facturae-3-2-1.md)
-* [Facturae 3.2.2](facturae-3-2-2.md)
+* [Facturae 3.2](facturae.md)
+* [Facturae 3.2.1](facturae.md)
+* [Facturae 3.2.2](facturae.md)

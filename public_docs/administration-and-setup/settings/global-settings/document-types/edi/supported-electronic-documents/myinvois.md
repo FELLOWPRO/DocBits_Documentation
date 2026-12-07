@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico MYINVOIS
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Malasia](countries/malaysia.md). La ruta de extracción inspeccionada se basa en XML. La plataforma nacional también acepta JSON, pero eso no demuestra la compatibilidad con la importación JSON en esta asignación de DocBits.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Malasia](malaysia.md). La ruta de extracción inspeccionada se basa en XML. La plataforma nacional también acepta JSON, pero eso no demuestra la compatibilidad con la importación JSON en esta asignación de DocBits.
 {% endhint %}
 
 | Propiedad              | Valor                                                 |

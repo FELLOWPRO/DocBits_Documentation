@@ -43,4 +43,4 @@ Para comprobar la clasificación, seleccione **Clasificación de prueba** y suba
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-647-test-dialog-es-20261011.png" alt="Diálogo Clasificación de prueba con el área de arrastrar y soltar y el campo Subir"><figcaption><p>Use Clasificación de prueba para comprobar el modelo con otro documento.</p></figcaption></figure>
 
-Para interpretar el resultado, consulte [Probar el modelo](testing-the-model.md). Si el resultado es pobre, revise los [datos de entrenamiento](manage-training-data.md) y la [guía de solución de problemas](troubleshooting.md) antes de añadir más muestras.
+Para interpretar el resultado, consulte [Probar el modelo](testing-the-model.md). Si el resultado es pobre, revise los [datos de entrenamiento](manage-training-data.md) y la [guía de solución de problemas](README.md) antes de añadir más muestras.

@@ -6,7 +6,7 @@ description: Soporte para el documento electrónico AUSTRIA EBINTERFACE en DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Austria](countries/austria.md). Haga coincidir el espacio de nombres XML con la versión configurada. Un espacio de nombres diferente puede requerir otra asignación.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Austria](austria.md). Haga coincidir el espacio de nombres XML con la versión configurada. Un espacio de nombres diferente puede requerir otra asignación.
 {% endhint %}
 | Propiedad | Valor |
 |-----------|-------|
@@ -83,6 +83,6 @@ Ruta de fila: `eb:Details/eb:ItemList/eb:ListLineItem`
 Todas las versiones comparten el elemento raíz `<eb:Invoice>` con el URI de espacio de nombres correspondiente.
 
 ## Relacionados
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+- [Austria ebInterface 6.0](austria-ebinterface.md)
+- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Documentos electrónicos compatibles](./)

@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico EHF INVOICE
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Noruega](countries/norway.md). Elija la asignación para el documento de negocio real. Un pedido o un aviso de expedición no es una factura.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Noruega](norway.md). Elija la asignación para el documento de negocio real. Un pedido o un aviso de expedición no es una factura.
 {% endhint %}
 
 | Propiedad              | Valor                                             |

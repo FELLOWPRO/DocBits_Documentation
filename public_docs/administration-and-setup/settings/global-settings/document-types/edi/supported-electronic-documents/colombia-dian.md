@@ -7,7 +7,7 @@ description: Compatibilidad con documentos electrónicos DIAN de Colombia en Doc
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Colombia](countries/colombia.md). La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Confirme la asignación utilizada en lugar de deducir su compatibilidad a partir de la entrada de facturas.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Colombia](colombia.md). La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Confirme la asignación utilizada en lugar de deducir su compatibilidad a partir de la entrada de facturas.
 {% endhint %}
 
 | Propiedad | Valor |
@@ -85,5 +85,5 @@ El elemento raíz es `<Invoice>` (UBL 2.1) para facturas, `<CreditNote>` para no
 
 ## Relacionado
 
-- [Estándares de factura electrónica compatibles actualmente](../currently-supported-e-invoice-standards/README.md)
+- [Estándares de factura electrónica compatibles actualmente](README.md)
 - [Documentos electrónicos compatibles](./)

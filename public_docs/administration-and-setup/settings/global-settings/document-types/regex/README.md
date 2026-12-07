@@ -13,4 +13,4 @@ El antiguo enlace directo a Regex de la tarjeta del tipo de documento no está d
 3. Compare las coincidencias reales después de cada cambio.
 4. Guarde la configuración prevista solo después de comprobar sus resultados.
 
-Consulte [Edición y guardado de patrones Regex](editing-and-saving-regex-patterns.md).
+Consulte [Edición y guardado de patrones Regex](README.md).

@@ -7,7 +7,7 @@ description: Soporte de documentos electrónicos ZATCA FATOORAH en DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Arabia Saudí](countries/saudi-arabia.md). Estas etiquetas describen procesos y variantes de factura diferentes. Analizar el archivo no demuestra la firma, la autorización ni la comunicación a través de ZATCA.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Arabia Saudí](saudi-arabia.md). Estas etiquetas describen procesos y variantes de factura diferentes. Analizar el archivo no demuestra la firma, la autorización ni la comunicación a través de ZATCA.
 {% endhint %}
 
 | Propiedad            | Valor                                                     |

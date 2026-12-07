@@ -6,7 +6,7 @@ Calculates the payment due date based on the invoice date by adding a configurab
 
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

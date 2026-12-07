@@ -100,5 +100,5 @@ The envelope element is `<EnvioDTE>` and each DTE is wrapped in `<DTE><Documento
 
 ## Related
 
-* [Currently Supported E-Invoice Standards](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs formats, versions and country guides](README.md)
 * [Supported Electronic Documents](./)

@@ -32,6 +32,14 @@ Every format in the country guides is shown with its **components**. Each compon
 
 A configured profile does not necessarily have its own recognition rule. The document type shown in a country guide is the type under which the configuration is looked up; a Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored type. Rendering or extracting a file also does not by itself verify all legal rules, signatures, tax clearance or network delivery.
 
+## Important notes
+
+* Catalogue entries describe available configuration. Check the effective rules in your organization and test representative source files before you rely on a format.
+* File processing, legal validation and network transmission require separate checks.
+* **Chorus Pro** is a transmission platform. Processing Factur-X or Peppol XML does not establish connectivity to Chorus Pro or tax clearance. Confirm the required connector, environment and transmission process separately.
+* For an additional requirement, keep an original sample and identify its format, syntax, version, profile and business document type. Compare it with the country guide, then test the required extraction and export in your organization.
+* Version references: [ZUGFeRD 2.5](zugferd-2-5.md), [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md).
+
 ## Country guides
 
 The table links to the guide of each country or region and to one international guide. Each guide lists the exact format labels as they appear in DocBits, the document types and the available components.

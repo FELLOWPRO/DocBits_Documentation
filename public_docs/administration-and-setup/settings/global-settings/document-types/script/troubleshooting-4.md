@@ -1,66 +1,33 @@
 # Troubleshooting
 
-## Here is some advice on troubleshooting common scripting problems in DocBits: e.g. tips for debugging, dealing with unexpected script behavior, and performance optimization.
+Common reasons why a script does not do what you expect, and what to check. The editor shows the script; the script list shows its trigger, execution order, version and status (see [Script Activation and Management](script-activation-and-management.md)).
 
-### Debugging tips:
+## The script does not run at all
 
-**Use debugging tools:**
+| Check | Explanation |
+| --- | --- |
+| Is the script **Active**? | An inactive script does not run during document processing. Check the switch on the script card. |
+| Is the right version active? | Saving a draft does not activate it. In **Version History**, the version marked **ACTIVE** is the one that runs. |
+| Is it assigned to the right document type? | A script runs only for documents of the document type selected in the script. |
+| Is the trigger correct? | A script with `AFTER_FORMATTING` runs once per processing run and does not react to later edits by a user; for that, `ON_FIELD_CHANGE` is the trigger. See [Sample Scripts](scripting-in-docbits/sample-scripts/README.md#triggers). |
+| Does another script overwrite the result? | Scripts run in execution order. A script with a higher number can change a value again. Check the **Execution order** chips on the cards. |
 
-* Use debuggers or logging frameworks to trace the flow of your script and identify potential sources of errors.
+## The script runs, but the result is wrong or missing
 
-**Step-by-step execution:**&#x20;
+| Symptom | Likely cause | What to do |
+| --- | --- | --- |
+| A field stays empty or unchanged | The field name in the script differs from the field name of your document type | Compare the name with the field list of the document type. |
+| `ValueError` when calculating | The value is empty or not a plain number, for example `1.234,56` or an empty string | Convert with `try` / `except ValueError` and use a default, as in the [examples](scripting-in-docbits/sample-scripts/README.md). |
+| A table is not found | The table name in `tables_dict.get("...")` is not the name of your table | Check the table name of the document type. A script that works on `INVOICE_TABLE` finds nothing in another table. |
+| A date or amount looks different than expected | Values are formatted with the document's date and amount format | Use `set_date_value()` and `set_amount_value()`, which apply the format, see [Field Functions](scripting-in-docbits/field-functions.md). |
+| A search function raises `Fulltext search license is missing` | Fulltext search is not enabled for the organization | See [Fulltext & Vector Search Functions](scripting-in-docbits/fulltext-search-functions.md), or ask your DocBits contact. |
 
-* Run your script step-by-step and check after each step that the expected behavior occurs.&#x20;
-* This can help you pinpoint the exact time and cause of an error.
+## How to find the cause
 
-**Print intermediate results:**
+1. Reproduce the problem with a single test document in a test organization.
+2. Make intermediate values visible: use `set_field_as_invalid()` or `set_field_as_valid()` with a message that contains the value, for example `f"net={net}"`. `print()` output goes to the server log, not to the editor. Remove such test messages afterwards.
+3. Switch off other scripts of the document type temporarily, or compare their execution order, to find which script changes the value.
+4. Change one thing at a time in a draft, test it, and only then make the draft the active version.
+5. If you use the [AI Assistant in the Script Editor](script-ai-assistant.md), give it the symptom and a sample value; check its suggestion against this page before you activate it.
 
-* Include targeted output from variables or intermediate results in your script to check the state of the code and understand what is happening.
-
-### Dealing with unexpected script behavior:
-
-**Isolate the problem:**
-
-* Try to isolate the problem to a specific place in the code or a specific input data to find the source of the unexpected behavior.
-
-**Check external dependencies:**
-
-Make sure that external resources or libraries are installed and configured correctly and that your script can access them properly.
-
-**Check changes:**
-
-* If the unexpected behavior occurs after a code change, review your recent changes and consider whether they might have caused the problem.
-
-### Performance tuning:
-
-**Identify bottlenecks:**
-
-* Analyze your script to identify bottlenecks or inefficient areas that might affect performance.
-
-**Optimize critical sections:**
-
-* Review critical sections of your code and look for ways to optimize them, such as using more efficient algorithms or data structures.
-
-**Consider scaling:**
-
-* Think about the scaling of your scripts and how they behave as the load increases.&#x20;
-* Test your script under different load conditions to make sure it works efficiently even under heavy use.
-
-### Documentation and knowledge sharing:
-
-**Document your troubleshooting steps:**
-
-* Keep track of the steps you took to diagnose and resolve issues.&#x20;
-* This can help you identify and resolve similar issues more quickly in the future.
-
-**Seek resources and expertise:**
-
-* Use online resources, forums, or the documentation of the scripting language you are using to get help with troubleshooting.&#x20;
-* Sharing experiences with other developers can also be helpful.
-
-
-
-Applying these tips will help you more effectively diagnose and resolve common scripting issues in DocBits and optimize the performance of your scripts.
-
-
-
+If the cause stays unclear, contact support with the script name, version, document type, trigger and a sample document.

@@ -6,7 +6,13 @@ As an organisation administrator you can **require every member to use two-facto
 
 Single sign-on (SSO) logins — Google, Microsoft, SAML — are **exempt**: their identity provider already enforces its own MFA, so the requirement only affects password logins.
 
-This setting lives in **Settings → Organization & Access → Company Information → Two-factor authentication** and is available to organisation administrators only.
+This setting lives in **Settings → Organization & Access → Company Information → Two-factor authentication** and is available to organisation administrators only. Members who log in with a password are affected; members who log in through SSO are not.
+
+## Before you switch it on
+
+* Open the **MFA adoption** panel (below) and see how many members already have a second factor. The fewer members have one, the more people have to enrol at their next login.
+* Tell your team in advance which methods they can choose (authenticator app, email code or passkey) and when the change takes effect.
+* Make sure that the administrators who manage the requirement know how to enrol their own second factor.
 
 ## Require MFA for your organisation
 
@@ -44,4 +50,4 @@ A member who is required to enrol is sent to the 2FA setup on their next login a
 
 ## Related security controls
 
-The organisation-wide MFA requirement complements the built-in protections that always apply once a user has 2FA on: single-use login codes, a TOTP replay guard, per-challenge and per-account attempt limits (an account is temporarily locked after too many failed attempts), and automatic revocation of trusted devices when a member changes their password.
+The requirement complements protections that always apply once a user has 2FA on, such as single-use login codes, limits on failed attempts (an account is temporarily locked after too many failures) and automatic removal of trusted devices when a member changes the password.

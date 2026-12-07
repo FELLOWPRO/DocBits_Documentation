@@ -1,27 +1,28 @@
 # Approval Stamp
 
-An approval stamp is an annotation in the approval workflow when the option is enabled for that document type. It helps a reviewer check who approved a document and when. Verify the annotation and PDF result with a test invoice in the workflow your organisation actually uses.
+The approval stamp marks a document as approved. When the option is on and a reviewer approves a document, DocBits places a stamp on the document page that shows the approver's name and the date and time of the approval. Anyone who opens the document, or the document PDF your workflow produces, can see who released it and when without opening the approval history.
 
-## Find the option
+The stamp is added once per document: if the document already carries an approval stamp, a further approval does not add a second one. It is an optional extra of the [approval workflow](README.md) and is separate from **Second Approval** and [Approval History](approval-history.md); switching one on does not switch the others on.
 
-1. With an administrator account, open **Document Types** in the administration settings. Find the type you want to configure, such as **Invoice**, and select the **gear icon** on its card. The gear opens **More settings** for that document type.
+## Switch the stamp on
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-en-20261031.png" alt="Current English Invoice card with Activate, Extraction and the gear for More settings"><figcaption><p>Actual Invoice card in the English Dev interface. The gear opens More settings; no control was changed.</p></figcaption></figure>
+1. Open **Settings → Document Processing → Document Types**.
+2. On the card of the document type, for example **Invoice**, select the **gear icon** to open **More Settings**.
 
-   **Activate** controls the document type's availability and **Extraction** its extraction mode. The links at the bottom of the card open separate areas: **Layouts**, **Fields**, **Tables**, **Validation Rules**, **Transformation Rules**, **Scripts**, **Model Training**, **E-Doc**, **Document Sub Types** and **Logs**. Available links depend on the type's modules and settings. Use the gear to find the stamp setting.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-en-20261031.png" alt="Invoice document type card with the gear icon that opens More Settings"><figcaption><p>The gear icon on the document type card opens More Settings.</p></figcaption></figure>
 
-2. In **More settings**, expand **Approval & Rejection**. Find **Approval Stamp** next to **Approve before export**, **Second Approval** and **Approval History**. The image shows the existing stamp setting **off**; the state in your organisation may differ. It does not show an approved document.
+3. Expand **Approval & Rejection** and switch **Approval Stamp** on. The switch sits next to **Approve before export**, **Second Approval** and **Approval History**. The setting is saved as soon as you change the switch and applies to this document type only.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-en-20261031.png" alt="Current English Invoice Approval and Rejection section with Approval Stamp off and the other workflow options"><figcaption><p>Actual Approval &amp; Rejection view in English Dev. The switch states were only read.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-en-20261031.png" alt="Approval and Rejection card with the Approval Stamp switch next to the other approval options"><figcaption><p>The Approval &#x26; Rejection card. Approval Stamp is shown switched off here.</p></figcaption></figure>
 
-   **Approve before export**, **Approve before export V2**, **Second Approval** and **Approval History** are separate workflow settings. **DESIGN APPROVAL FORM**, **DESIGN IN REVIEW FORM** and **DESIGN REJECT FORM** open the respective form editors. You do not need to open these editors to inspect the stamp setting.
+The stamp is placed when a document is approved, so it only appears for documents that go through an approval step.
 
-3. Change **Approval Stamp** only after agreeing how approvals and exports work in your organisation. **Changing the switch saves the setting immediately.** Keep a record of the previous state so you can verify the effect on a test invoice.
+## What to check
 
-## Verify an approval
+* Approve a test document of this type with an authorised account, reopen it and check that the stamp shows the expected name and date.
+* If your process downloads or exports the document as PDF, check that file as well, because the PDF your workflow uses decides whether the stamp is visible there.
+* If the stamp is missing, check the document type, the approval status of the document and the switch.
 
-Send a synthetic invoice of this document type through the configured approval workflow. At that workflow's approval step, approve it with an authorised test account. Reopen the approved document and check that the annotation contains the expected name and date. Inspect the downloaded PDF your workflow actually uses as well. If the stamp is absent, check the document type, approval status, setting and export configuration.
-
-An approval stamp is separate from **Second Approval** and **Approval History**. Enabling one does not prove that the others are configured. The available dashboard download actions and IDM export format depend on the environment and were not verified for this page, so this guide does not promise specific download menu labels or automatic IDM output.
-
-Both captures show actual English Dev views. No switch was changed and no document was approved or exported during this check. The stamped end state requires a separate synthetic approved test invoice.
+{% hint style="info" %}
+The stamp contains the name of the approving user. Consider this before you share approved documents with external parties.
+{% endhint %}

@@ -7,7 +7,7 @@ The third character of `06O123` is the **letter O**. If extraction produces `060
 ## Video walkthrough
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.mp4" %}
-Mike demonstrates the prefix correction, five preview cases and the saved document result.
+The video demonstrates the prefix correction, five preview cases and the saved document result.
 {% endembed %}
 
 [Watch with English captions, chapters and transcript](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.html).
@@ -16,7 +16,7 @@ The walkthrough uses a synthetic invoice with a deliberately prepared extraction
 
 ## Configure the prefix correction
 
-1. Open **Settings → Document Types → settings (gear) → Transformation Rules → Manage transformation rules**. An organisation administrator must enable transformation rules for the selected document type.
+1. Open **Settings → Document Processing → Document Types → settings (gear) → Transformation Rules → Manage transformation rules**. An organisation administrator must enable transformation rules for the selected document type.
 2. Create a **Header field** rule with **Purchase Order** as its target. Read from **the field itself**.
 3. Under **Only when…**, select **Purchase Order → starts with → `060`**.
 4. Remove the initial Trim step. Add **Affix → Strip prefix → `060`**, then **Affix → Add prefix → `06O`**. Enter a capital letter O in the second step. The condition limits both steps to the affected prefix; the remaining characters stay unchanged.

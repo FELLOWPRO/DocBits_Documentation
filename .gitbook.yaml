@@ -13,3 +13,17 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-basic: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md
+    administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-comfort: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md
+    administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-extended: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/01-foundations: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/02-text-cleaning: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/03-numbers-and-affixes: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/04-substrings-and-patterns: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/05-value-mapping: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/06-dates-and-numbers: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/07-field-copy-and-defaults: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/08-table-rows: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/transformation-rules/09-routing-and-execution: administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md
+    administration-and-setup/settings/global-settings/document-types/more-settings/best-practices: administration-and-setup/settings/global-settings/document-types/more-settings/README.md
+    administration-and-setup/settings/global-settings/document-types/more-settings/troubleshooting: administration-and-setup/settings/global-settings/document-types/more-settings/README.md

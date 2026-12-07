@@ -25,17 +25,29 @@ Use a script when a rule cannot be expressed with the standard field settings or
 
 Open the scripts under **Settings → Document Processing → Document Types** and select **Scripts** on the card of the document type.
 
+## Prerequisites
+
+* The module **Document Script** must be enabled for your organization. Without it, the **Scripts** link does not appear on the document type card.
+* Opening the editor requires an administrator. If you have no access, the editor shows a **No access** card instead of the script.
+* The editor accepts **Python** only; there is no language selection.
+
 ## Key features and options
 
 1. **Script management**:
    * **Name**: unique name of the script.
    * **Document Type** and **Sub Document Type**: the documents the script applies to.
    * **Trigger On**: when the script runs. Available options: **After Extraction**, **Before Transformation**, **After Transformation**, **Before Validation**, **After Validation**, **Before Formatting**, **After Formatting**, **On Field Change**, **On Table Change**, **Before PO Matching**, **On Save**, **Approval** and **All**.
-   * **Execution order**: scripts with a lower number run first.
+   * **Execution order**: decides the order of scripts that run at the **same trigger** (lower numbers first). Scripts with different triggers run in the order of the processing steps (for example **After Extraction** before **Before Validation**), whatever their numbers; scripts with trigger **All** run last.
    * **Active/Inactive**: switch a script on or off without deleting it. An inactive script does not run.
 2. **Script editor**: write and edit the Python code, with an AI assistant and a version history. See [Creating and Editing Scripts](creating-and-editing-scripts.md) and [AI Assistant in the Script Editor](script-ai-assistant.md).
 3. **Functions and examples**: [Scripting in DocBits](scripting-in-docbits/README.md) lists the functions, the [context variables](scripting-in-docbits/context-variables.md) and ready-made [sample scripts](scripting-in-docbits/sample-scripts/README.md).
 
+## How scripts run
+
+* Scripts run in a restricted Python environment. You can use the DocBits functions and standard Python operations, but not `import`, `open`, `eval` or similar functions; the script is checked when you save it and again when it runs.
+* If a script fails, the document is **not** stopped: DocBits records the failure for that script (success or failure, run time and error message) and continues processing with the next script. The script log on the validation screen of the document shows it.
+* Only **active** scripts run. Execution order only sorts scripts that share a trigger (see above).
+
 ## Before you use scripts
 
-A script that runs automatically can change values on every document. Test it first with representative documents, preferably in a test organization, and switch it on only when the result is correct. See [Testing Scripts](testing-scripts.md) and [Script Activation and Management](script-activation-and-management.md).
+A script that runs automatically can change values on every document. The editor has no **Test** button. Test it first by processing representative documents, preferably in a test organization, and switch it on only when the result is correct. See [Testing Scripts](testing-scripts.md) and [Script Activation and Management](script-activation-and-management.md).

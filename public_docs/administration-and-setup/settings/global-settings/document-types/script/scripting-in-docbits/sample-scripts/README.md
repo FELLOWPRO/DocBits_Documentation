@@ -12,7 +12,7 @@ Scripts belong to a document type. Open **Settings → Document Types** (group *
 
 ## Triggers
 
-The trigger names below appear in the trigger selection of the script editor. The examples use mainly `AFTER_FORMATTING` and `ON_FIELD_CHANGE`.
+The trigger names below are the ones the script editor offers, with one exception: `ON_AUTO_LOOKUP_POPULATION` is started by the system when a lookup fills fields and **cannot be selected** in the editor. The examples use mainly `AFTER_FORMATTING` and `ON_FIELD_CHANGE`.
 
 | Trigger | When the script runs |
 | --- | --- |
@@ -23,10 +23,10 @@ The trigger names below appear in the trigger selection of the script editor. Th
 | `BEFORE_FORMATTING`, `AFTER_FORMATTING` | Before or after the values are formatted (dates, amounts). `AFTER_FORMATTING` is the usual choice for checks and calculations on freshly processed documents; it runs once per processing run. |
 | `ON_FIELD_CHANGE` | Whenever a user changes a field in the validation screen, so rules such as "required if" stay up to date while people work. |
 | `ON_TABLE_CHANGE` | Whenever a user changes a table. |
-| `ON_AUTO_LOOKUP_POPULATION` | When a lookup populates fields automatically. |
+| `ON_AUTO_LOOKUP_POPULATION` | When a lookup populates fields automatically. Not selectable in the editor. |
 | `ON_SAVE` | When a user saves the document. |
 | `APPROVAL` | In the approval step. |
-| `ALL` | At all trigger points. Use with care, because the script then runs very often. |
+| `ALL` | At most trigger points, and always after the scripts of the specific trigger. Use with care, because the script then runs very often. |
 
 ## Examples by use case
 

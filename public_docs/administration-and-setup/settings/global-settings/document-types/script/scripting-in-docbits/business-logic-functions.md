@@ -320,6 +320,54 @@ The text is cached for a short time (60 seconds). A script that runs again right
 
 ---
 
+## get\_electronic\_document\_content()
+
+Returns the source text of an electronic document (for example the XML of an e-invoice). It is the counterpart of `get_document_content()`: that function returns the OCR text, this one the file the supplier sent. Use it to search for data that only the file contains, such as a tax category code or a note.
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**Returns:** `str` — the source text, or an empty string if the document is not an electronic document, its file contains no XML, or it does not belong to your organization. You do not pass the organization; DocBits uses the one the script runs in.
+
+**Example — Read a note from an e-invoice:**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+Assigns the document to a user or, if the value is not a user ID, to a group.
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**Parameters:**
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `user_or_group_id` | `int/str` | A whole number (or numeric text) is read as a **user ID**; a value in UUID form is read as a **group ID**. |
+
+**Returns:** `bool` — `True` if the value could be used as a user or group ID, `False` if it is neither (the assignment then stays unchanged).
+
+**Side effects:** The function only changes the document data of the script run (`assigned_to` and `assigned_to_group_id`); the assignment is stored when the document is saved. It does not check whether the user or group exists or whether it may receive the document, and it does not send a notification. Assigning to a user clears the group and the other way round.
+
+**Example — Assign large invoices to a group:**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # replace with the ID of your group
+```
+
+---
+
 ## get\_user\_by\_id() / get\_user\_by\_email()
 
 Looks up a user by ID or email.

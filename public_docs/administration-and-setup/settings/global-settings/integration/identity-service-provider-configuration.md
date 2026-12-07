@@ -1,35 +1,30 @@
 # Configuratie van identiteitsserviceprovider
 
-Het configureren van de Identity Service Provider (IdP) om te integreren met DocBits vereist een paar specifieke stappen. Hier is een gids om dat te doen:
+De **Identity Service Provider Settings** vertellen DocBits welke identiteitsprovider (IdP) uw gebruikers aanmeldt. Configureer ze nadat u DocBits bij uw IdP hebt geregistreerd, omdat het IdP-metadatabestand dat u hier nodig hebt pas dan beschikbaar is. De sectie geldt voor elke SAML-provider, bijvoorbeeld Microsoft Entra ID of Infor OS Portal.
 
-<figure><img src="../../../../.gitbook/assets/docbits_edit_menu_option.png" alt="Docbits Edit Menu Option"><figcaption></figcaption></figure>
+**Waar:** Settings → System & Administration → Integration & SSO → Identity Service Provider Settings. U hebt beheerderstoegang nodig.
 
-**Toegang krijgen tot de IdP-configuratie-interface**
+<figure><img src="../../../../.gitbook/assets/docbits_edit_menu_option.png" alt="Identity Service Provider Settings met het veld Tenant ID, de rij Upload file met de knop Import en de knop Configure"><figcaption><p>Identity Service Provider Settings: Tenant ID, metadatabestand en Configure.</p></figcaption></figure>
 
-* Log in op uw Identity Service Provider (IdP) als beheerder.
-* Navigeer naar de instellingen of configuratie-interface die is gewijd aan het beheren van SAML-integraties.
+## Velden
 
-**De Tenant ID invoeren:**
+| Veld | Wat u invoert |
+| --- | --- |
+| **Tenant ID** | De tenant-identificatie van uw identiteitsprovider, bijvoorbeeld de Microsoft-tenant-ID of de Infor-tenant-ID. |
+| **Upload file** | De SAML-metadata-XML die uit uw identiteitsprovider is geëxporteerd. Gebruik **Import** om het bestand te selecteren. |
+| **Configure** | Uploadt het bestand samen met de Tenant ID en slaat de configuratie op. |
 
-* Zoek naar het gedeelte dat configuratie voor nieuwe SAML-integraties mogelijk maakt.
-* Voer de DocBits Tenant ID in. Deze ID identificeert uw DocBits-account bij de IdP and maakt veilige communicatie tussen de twee systemen mogelijk.
+## Stappen
 
-**De vereiste bestanden importeren:**
+1. Registreer DocBits bij uw identiteitsprovider met de waarden uit **SSO Service Provider Settings** (Entity ID, SSO Url, SLO Url, of de gedownloade metadata van de serviceprovider).
+2. Exporteer de SAML-metadata-XML van de identiteitsprovider.
+3. Voer in DocBits de **Tenant ID** in, selecteer het XML-bestand met **Import** en selecteer **Configure**. Een Tenant ID alleen is niet genoeg; selecteer het bestand voordat u **Configure** kiest.
+4. Test de aanmelding met één toegewezen gebruiker.
 
-* DocBits vereist meestal het downloaden van metagegevens of het toevoegen van specifieke configuratiegegevens. Raadpleeg de documentatie van uw IdP om te zien welke stappen vereist zijn.
-* Download het DocBits-metagegevensbestand of importeer het in het configuratiemenu van uw IdP. Als alternatief kunt u de vereiste configuratiegegevens handmatig invoeren, afhankelijk van wat uw IdP ondersteunt.
+Upload hier niet de metadata van de DocBits-serviceprovider. Die beschrijft DocBits, niet uw identiteitsprovider.
 
-**Integratie-instellingen configureren:**
+{% hint style="warning" %}
+Een onjuiste Tenant ID of een verkeerd metadatabestand kan verhinderen dat gebruikers zich via SSO aanmelden. Houd een beheerderssessie open terwijl u configureert en test, en test met één gebruiker voordat u iedereen informeert.
+{% endhint %}
 
-* Zorg ervoor dat de integratie-instellingen, zoals de SSO-URL, Entity ID and het SAML-certificaat, correct zijn.
-* Controleer of de Single Log-Out (SLO) URL and andere vereiste parameters correct zijn geconfigureerd. Deze zijn cruciaal voor een soepele authenticatie and afmelding via SAML.
-
-**Configuratie verifiëren:**
-
-* Neem de tijd om te controleren of alle ingevoerde informatie correct is and of er geen typefouten of onjuiste configuraties zijn.
-* Voer tests uit om er zeker van te zijn dat gebruikers succesvol kunnen inloggen op DocBits via SAML and dat Single Log-Out correct werkt.
-
-**Beveiligingsoverwegingen:**
-
-* Zorg ervoor dat alle overgedragen bestanden and configuratiegegevens veilig worden behandeld om datalekken of ongeautoriseerde toegang te voorkomen.
-* Bescherm gevoelige informatie zoals SAML-certificaten and inloggegevens tegen ongeautoriseerde toegang and bewaar ze op een veilige locatie.
+Voor de volledige procedures zie [Microsoft Entra SSO](configuring-single-sign-on-sso/sso-configuration/azure-sso.md) en [Infor OS Portal V2](configuring-single-sign-on-sso/sso-configuration/v2.md). Algemene opmerkingen staan in [Single Sign-On (SSO) configureren](configuring-single-sign-on-sso/README.md) en [Veelvoorkomende problemen oplossen](troubleshooting-common-issues.md).

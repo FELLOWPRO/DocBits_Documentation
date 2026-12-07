@@ -93,7 +93,7 @@ Om dit gedrag in een bestaande workflow te krijgen, vervangt u de kaart van vers
 
 Ook versie 2 vergelijkt per kost en voegt de resultaten documentbreed samen met de instelling **Elk/Alle**, maar ze heeft geen gevalsindeling, wat verandert wat er gebeurt zodra kosten niet aan beide zijden aanwezig zijn:
 
-* Versie 2 heeft geen optie **Gedrag bij ontbrekende gegevens**. Haar zin eindigt na het tolerantietype.
+* Versie 2 heeft geen optie **Gedrag bij ontbrekende gegevens**. De instellingen eindigen na het tolerantietype.
 * Versie 2 sorteert de gekoppelde regels niet en herkent daardoor geen kost die slechts aan één zijde bestaat. Ze vergelijkt het aanwezige bedrag tegen de 0,00 van de ontbrekende zijde, en de operator beslist: **binnenin** is niet voldaan en de workflow stopt, **Buiten** is voldaan en de workflow loopt verder. Het kaartlogboek toont de vergelijking tegen 0,00.
 * Draagt geen van beide zijden kosten, dan heeft versie 2 niets te vergelijken en meldt ze ontbrekende gegevens in plaats van het ontbreken aan beide zijden als overeenstemming te beschouwen.
 

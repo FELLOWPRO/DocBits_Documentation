@@ -1,32 +1,17 @@
 # Problemen oplossen
 
-Deze tips en aanvullende stappen voor probleemoplossing helpen u vertragingen in de levering van meldingen op te lossen:
+Als een verwachte e-mail niet aankomt, werkt u de onderstaande tabel af. Controleer eerst de regel, dan het document en vervolgens de ontvanger.
 
-## Vertraagde meldingen:
+| Symptoom | Waarschijnlijke oorzaak | Wat u doet |
+| --- | --- | --- |
+| Helemaal geen e-mail | De regel is niet actief. | Open in **Settings → Communication & Notifications → Email Notification** het menu **Actions** van de regel en selecteer **Activeren**. |
+| Geen e-mail voor een document | Het document heeft de status van de regel nooit bereikt, of het type verschilt van het type van de regel. | Controleer de status en het documenttype van het document aan de hand van de regel. |
+| E-mail komt later dan verwacht | De vertraging van de regel is nog niet verstreken. De minimale vertraging bedraagt vijf minuten. | Controleer **Tijdseenheid** en **Vertraging** van de regel. |
+| Geen e-mail hoewel de vertraging is verstreken | De documentstatus is gewijzigd voordat de vertraging afliep. De e-mail wordt alleen verzonden als de status na de vertraging ongewijzigd is. | Open de **Logboeken** van de regel om te zien welke meldingen zijn geactiveerd. |
+| Het sjabloon kan in de regel niet worden geselecteerd | Er is geen e-mailsjabloon voor het documenttype. | Maak een sjabloon voor het documenttype aan onder **Settings → Communication & Notifications → Email Templates** en keer daarna terug naar de regel. Zie [E-mailsjablonen](../e-mail-templates.md). |
+| De ontvanger krijgt de e-mail niet | **E-mail verzenden naar toegewezen gebruiker/groep** staat aan, maar er is niemand aan het document toegewezen, of het vaste e-mailadres is onjuist. | Controleer de toewijzing van het document of het **E-mailadres** van de regel. Vraag de ontvanger ook de spammap te controleren. |
+| Te veel e-mails | **Herhalen** staat aan met een korte vertraging. | Schakel over op **Niet herhalen** of verleng de vertraging. |
 
-* **Controleer netwerkvertragingen**:
-* Zorg ervoor dat het netwerk waarover meldingen worden verzonden niet overbelast of verstoord is. Netwerkproblemen zoals pakketverlies of vertragingen kunnen de levering van e-mail beïnvloeden.
+## De logboeken controleren
 
-
-
-* **E-mailwachtrijbewaking:**
-* Controleer de wachtrij van de e-mailserver om te bepalen of meldingen correct in de wachtrij worden geplaatst and worden verzonden. Een groot aantal e-mails in de wachtrij kan duiden op problemen met de e-mailserver.
-
-
-
-* **Verificatie van SMTP-configuratie:**
-* Controleer of de SMTP-configuratie correct is en of de e-mailserver correct is geconfigureerd om uitgaande e-mails te verzenden. Controleer de authenticatie-instellingen en het serveradres om er zeker van te zijn dat ze correct zijn.
-
-
-
-* **Controleer firewalls en beveiligingsinstellingen:**
-* Controleer firewall-instellingen en andere beveiligingsinstellingen om er zeker van te zijn dat de e-mailserver correct is geconfigureerd om uitgaande e-mail te verzenden en dat er geen poorten die voor e-mail worden gebruikt, worden geblokkeerd.
-
-
-
-* **Controle van servergebruik:**
-* Controleer het gebruik van de server waarop het documentbeheersysteem wordt gehost om er zeker van te zijn dat er geen knelpunten in de middelen zijn die de levering van meldingen kunnen beïnvloeden.
-
-
-
-Door deze aanvullende controles uit te voeren, kunt u mogelijke oorzaken van vertraagde meldingen identificeren and passende maatregelen nemen om de levering van meldingen te optimaliseren and ervoor te zorgen dat gebruikers tijdig worden geïnformeerd.
+Open het menu **Actions** van de regel en selecteer **Logboeken**. Het logboek toont de documentnaam, het triggertijdstip, de ontvanger en de status van elke melding. Verschijnt het document niet in het logboek, dan is de regel er niet voor geactiveerd. Verschijnt het wel, dan is de e-mail geactiveerd en is de volgende stap het controleren van het ontvangeradres en de spammap.

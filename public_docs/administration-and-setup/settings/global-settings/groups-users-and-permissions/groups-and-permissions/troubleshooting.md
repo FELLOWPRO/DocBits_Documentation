@@ -1,72 +1,57 @@
 # Problemen met toegangscontrole en machtigingen oplossen
 
-Als gebruikers onverwachte toegangsbeperkingen ervaren, zoals ontbrekende documenten, onvermogen om velden te bewerken of geweigerde acties, gebruik dan de volgende checklist om het probleem te identificeren en op te lossen op basis van hoe machtigingen zijn geconfigureerd in DocBits.
+Gebruik deze pagina wanneer gebruikers onverwachte beperkingen melden, zoals ontbrekende documenten, velden die niet kunnen worden bewerkt of geweigerde acties. Werk eerst de snelle tabel af en daarna de checklist.
 
-### 1. Controleer of toegangscontrole is ingeschakeld
+## Snelle tabel
 
-Toegangscontrole-instellingen zijn alleen van toepassing als de functie is **ingeschakeld**.
+| Wat de gebruiker meldt | Controleer eerst |
+|---|---|
+| "Ik zie geen enkel document van een type" | Het documenttype is **Enabled** voor een van de groepen van de gebruiker en **List** en **View** staan niet op **No Access** ([stap 3](#3-bekijk-de-toegangsmachtigingen-van-de-groep)) |
+| "Ik zie sommige documenten wel en andere niet" | Het bereik **Owner** of **Assignee** van **List**/**View** en of het document aan de gebruiker is toegewezen ([stap 5](#5-controleer-documenttoewijzingen)) |
+| "Ik kan een veld niet bewerken" | Het veldniveau is **Read Only** of **No Access** ([stap 4](#4-bevestig-machtigingen-op-veldniveau)) |
+| "Ik kan niet goedkeuren" | **First/Second Approval** is ingesteld en **Edit** en **View** zijn ook verleend ([Toegangscontrole](access-control.md#goedkeuring-vereist-ook-bewerken)) |
+| "Voor niemand is iets beperkt" | De schakelaar Groups & Permissions staat uit, of de gebruiker is beheerder ([stap 1](#1-controleer-of-groepen-en-machtigingen-aan-staat)) |
 
-* Ga naar: `Instellingen` > `Documentverwerking` > `Module`.
-* Zorg ervoor dat de schakelaar voor **Toegangscontrole** is ingeschakeld.
-* Als deze is uitgeschakeld, hebben alle gebruikers meestal onbeperkte toegang, ongeacht groeps- of veldmachtigingen.
+## 1. Controleer of Groepen en machtigingen aan staat
 
-### 2. Controleer groepstoewijzingen
+Toegangscontrole wordt alleen toegepast zolang het groepssysteem is ingeschakeld.
 
-Zorg ervoor dat de gebruiker correct is toegewezen aan de juiste groep(en):
+* Open **Settings → Organization & Access → Groups and Permissions**.
+* Controleer of de schakelaar **Activate/de-activate Groups & Permissions** bovenaan aan staat.
+* Als hij uit staat, worden groepsmachtigingen niet toegepast. Bedenk ook dat **organisatiebeheerders Toegangscontrole altijd omzeilen**, dus test met een gebruiker zonder beheerdersrechten.
 
-* Ga naar: `Instellingen` > `Organisatie & Toegang` > `Groepen en machtigingen`.
-* Selecteer **Groepen en machtigingen**.
-* Bevestig dat de gebruiker wordt vermeld onder de verwachte groep.
-* Als de groep specifieke toegangscontrole gebruikt, zal een ontbrekende groepstoewijzing de toegang tot documenten en acties blokkeren.
+## 2. Controleer groepstoewijzingen
 
-### 3. Bekijk groepstoegangsmachtigingen
+* Selecteer op **Settings → Organization & Access → Groups and Permissions** de groep in de navigator.
+* Bevestig dat de gebruiker lid is van de verwachte groep.
+* Een gebruiker die in geen enkele groep zit, is beperkt tot de documenten die hij heeft geüpload of die aan hem zijn toegewezen. Zit de gebruiker in meerdere groepen, dan geldt de hoogste machtiging per actie.
 
-Toegang wordt verleend per documenttype en per actie:
+## 3. Bekijk de toegangsmachtigingen van de groep
 
-* Controleer in het scherm **Toegangscontrole** voor de groep het documenttype (bijv. Factuur, Inkooporder).
-* Valideer machtigingen zoals:
-  * **Lijst**, **Weergave**, **Edit**, **Delete**, **Massaal bijwerken**
-  * **Goedkeuringsniveaus** (1e, 2e), **Document ontgrendelen**
-* Zorg ervoor dat het toegangsniveau niet beperkt is tot **Eigenaar** of **Beheerder** tenzij passend.
+Toegang wordt verleend per documenttype en per actie.
 
-### 4. Bevestig veldniveau-machtigingen
+* Open het menu **⋮** van de groep en kies **Manage Access Control**.
+* Controleer het documenttype (bijvoorbeeld Invoice of Purchase Order): staat de badge **Access** op **ENABLED**? Nieuwe documenttypen beginnen als **Disabled** met **No Access**.
+* Controleer de acties **List**, **View**, **Edit**, **Delete**, **Mass Update**, **First Approval** en **Second Approval**.
+* Controleer het bereik van elke actie: **No Access**, **Everyone**, **Owner**, **Assignee** of **Owner & Assignee**. Een bereik **Owner** of **Assignee** werkt alleen voor documenten die de gebruiker heeft geüpload of die aan hem zijn toegewezen.
 
-Toegang kan ook worden beperkt op veldniveau, wat bewerken of zichtbaarheid kan blokkeren:
+## 4. Bevestig machtigingen op veldniveau
 
-* Ga naar de toegangscontroleconfiguratie van de groep, navigeer naar het documenttype en controleer de instellingen op veldniveau.
-* Bevestig of velden zijn ingesteld op:
-  * **Lezen/Schrijven**, **Read Only**, **Eigenaar schrijven**, **Geen**
-* Pas indien nodig aan op basis van de rol van de gebruiker.
+* Klik in de Toegangscontrole van de groep op de rij van het documenttype en open het paneel **Field Permissions**.
+* Controleer of het veld **Read/Write**, **Read Only**, **Approval** of **No Access** is. Pas het aan volgens de rol van de gebruiker.
 
-### 5. Controleer de instelling "Alleen toegewezen documenten"
+## 5. Controleer documenttoewijzingen
 
-Deze wereldwijde instelling beperkt de zichtbaarheid van documenten:
+Als een actie op **Owner**, **Assignee** of **Owner & Assignee** staat, zien of verwerken gebruikers alleen documenten die ze hebben geüpload of die aan hen of aan een van hun groepen zijn toegewezen. Open het document als beheerder en controleer of wijzig de toewijzing in de detailweergave van het document. Zie [Machtigingen activeren](activating-permissions.md#gebruikers-beperken-tot-hun-eigen-of-toegewezen-documenten).
 
-* Ga naar: `Instellingen` > `Organisatie & Toegang` > `Groepen en machtigingen`.
-* Als **Alleen toegewezen documenten** is **ingeschakeld**, kunnen gebruikers alleen documenten zien die expliciet aan hen of hun groep zijn toegewezen.
-* Als gebruikers verwachte documenten niet kunnen zien:
-  * Controleer documenttoewijzingen.
-  * Schakel de instelling tijdelijk uit om te testen of dit de oorzaak is.
+## 6. Vergelijk met een gebruiker bij wie het werkt
 
-### 6. Test met een bekende werkende gebruiker of groep
+Meld u aan als een gebruiker uit een groep met bevestigde toegang en vergelijk welke documenten en acties beschikbaar zijn. Zo ziet u of het probleem specifiek is voor één gebruiker, één groep of de hele organisatie.
 
-Om het probleem te isoleren:
+## 7. Wijzig machtigingen zorgvuldig
 
-* Log in met een gebruiker van een groep met bevestigde toegang.
-* Vergelijk de zichtbaarheid van documenten en beschikbare acties.
-* Dit helpt te bepalen of het probleem specifiek is voor de gebruiker, de groep of het hele systeem.
+Als machtigingen onlangs zijn gewijzigd of gebruikers tussen groepen zijn verplaatst, controleer dan of de instellingen voor Toegangscontrole nog overeenkomen met de nieuwe groepsindeling.
 
-### 7. Controleer documenttoewijzingen opnieuw
-
-Als "Alleen toegewezen documenten" is **ingeschakeld**, zorg ervoor dat:
-
-* Het document is toegewezen aan de gebruiker of een van hun groepen.
-* Gebruik de toewijzingsbedieningen in de detailweergave van het document om toewijzingen te maken of te controleren.
-
-### 8. Herstel of herconfigureer machtigingen
-
-Als machtigingen recentelijk zijn gewijzigd of gebruikers zijn verplaatst tussen groepen:
-
-* Bevestig dat de instellingen voor toegangscontrole de nieuwe groepsconfiguraties weerspiegelen.
-* Pas veld- en documentmachtigingen aan indien nodig.
-* Als u twijfelt, maak dan een testgroep met brede machtigingen en test de toegangsfunctie voordat u wijzigingen aanbrengt in live groepen.
+{% hint style="warning" %}
+Experimenteer niet met brede machtigingen op een live groep. Maak een testgroep en een testgebruiker om wijzigingen uit te proberen, of gebruik een testorganisatie, want een groep met brede machtigingen geeft haar leden toegang tot echte documenten.
+{% endhint %}

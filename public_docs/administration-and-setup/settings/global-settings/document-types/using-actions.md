@@ -1,21 +1,22 @@
 # Acties gebruiken
 
-Hier leest u hoe u de acties "Copy" en "Delete" gebruikt om subtypen efficiënt te beheren:
+Het menu **Actions** van een subtype biedt ook **Copy** en **Delete**. Open het via **Settings → Document Processing → Document Types → Document Sub Types**, in de rij van het subtype. De overige onderdelen (**Fields**, **Layout Builder**, **Scripts**) worden beschreven in [Subtypen configureren](configure-subtypes.md).
 
-## **Een subtype kopiëren:**
+## Een subtype kopiëren
 
-* Open de instellingen voor subtypebeheer in uw documentbeheersysteem.
-* Selecteer het subtype dat u wilt kopiëren, klik op "Copy" en voer zo nodig een nieuwe naam in voor het gekopieerde subtype.
-* Bevestig de actie. Het systeem maakt een kopie van het geselecteerde subtype met alle bestaande instellingen, velden, lay-outs en scripts.
+Gebruik **Copy** wanneer een nieuw subtype moet beginnen vanuit een bestaand subtype, bijvoorbeeld een tweede leveranciersvariant met kleine verschillen.
 
-<figure><img src="../../../../.gitbook/assets/docbits_confirmation_dialog_generic.png" alt="Algemeen bevestigingsvenster in DocBits"><figcaption></figcaption></figure>
+1. Open in de rij van het subtype **Actions** en selecteer **Copy**.
+2. Laat in het venster **Clone Sub Document Type** de voorgestelde naam staan (deze eindigt op `_copy`) of voer een duidelijkere naam in.
+3. Selecteer **Save** om de kopie aan te maken, of **Cancel** om te sluiten zonder een kopie te maken.
 
-## Een subtype verwijderen:
+De kopie begint met de velden, veldinstellingen en lay-outs van het origineel. Scripts worden **niet** gekopieerd; koppel ze opnieuw aan de kopie onder **Scripts**. De titel van de kopie is aanvankelijk gelijk aan de naam, dus wijzig deze onder **Edit** als u een andere weergavenaam wilt. Wijzigingen aan de kopie veranderen het origineel niet.
 
-* Open de instellingen voor subtypebeheer en selecteer het subtype dat u wilt verwijderen.
-* Klik op het prullenbakpictogram rechts in het actiemenu.
-* Bevestig het verwijderen als er een bevestigingsmelding verschijnt.
-* Houd er rekening mee dat bij het verwijderen van een subtype alle bijbehorende documenten en gegevens onherroepelijk kunnen worden verwijderd. Neem de noodzakelijke voorzorgsmaatregelen en controleer vooraf of het subtype niet meer nodig is.
+## Een subtype verwijderen
 
-Met deze acties beheert u subtypen efficiënt. Door te kopiëren kunt u bestaande configuraties hergebruiken voor nieuwe subtypen; door te verwijderen ruimt u overbodige subtypen op. Ga voorzichtig te werk bij het verwijderen om gegevensverlies te voorkomen.\
-\\
+1. Open in de rij van het subtype **Actions** en selecteer **Delete**.
+2. Bevestig de melding **Are you sure?** met **Delete**.
+
+{% hint style="warning" %}
+Verwijderen verwijdert alleen het subtype zelf; het bovenliggende documenttype en de bijbehorende documenten worden niet verwijderd. Verwijder een subtype alleen wanneer het niet meer nodig is en controleer vooraf of documenten of leveranciers het nog gebruiken. In de interface is geen ongedaan maken mogelijk; wilt u alleen iets uitproberen, gebruik dan **Copy** en werk op de kopie.
+{% endhint %}

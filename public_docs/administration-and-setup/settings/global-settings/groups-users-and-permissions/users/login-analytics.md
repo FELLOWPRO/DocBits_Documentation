@@ -1,46 +1,33 @@
-# Aanmeldingsanalyses
+# Aanmeldingen (Activity & Audit)
 
-## Videotutorial: Bedrijf, abonnement en audit
+Het tabblad **Sign-ins** toont beheerders wanneer mensen zich bij DocBits hebben aangemeld, hoe ze zich hebben aangemeld en welke pogingen zijn mislukt. Het vervangt de voormalige pagina Aanmeldingsanalyses; het oude adres `/settings/login-analytics` opent dit tabblad.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/nl.mp4" %}
-Bedrijfsinformatie, abonnementsplan en auditlogboeken in DocBits
-{% endembed %}
+> **Toegang:** Open met een beheerdersaccount **Settings → System & Administration → Activity & Audit** en kies het tabblad **Sign-ins**. Voor de laatste aanmelding van één gebruiker volstaat de pagina [Gebruikers](README.md).
 
-De video toont de bedrijfsinformatie en bedrijfsvoorkeuren, het abonnementsplan, de aanmeldingsactiviteit en de auditlogboeken.
+## Aanmeldingen zoeken
 
-Met **Aanmeldingsanalyses** krijgen beheerders een alleen-lezen overzicht voor de hele organisatie van *wanneer* en *hoe vaak* mensen zich bij DocBits aanmelden. Het beantwoordt vragen als "stijgt het aantal aanmeldingen?", "hoeveel verschillende gebruikers waren deze maand actief?" en "wanneer treden de gebruikspieken op?" — zonder de inloggegevens of persoonlijke gegevens van een individuele gebruiker prijs te geven.
+| Besturingselement | Wat het doet |
+|---|---|
+| **Search** | Zoekt aanmeldingen van een persoon. Voer minimaal twee tekens in. |
+| **Period** | Beperkt de lijst tot de laatste 7, 30 of 90 dagen (standaard: 30). Langere periodes worden alleen aangeboden als de omgeving zoveel geschiedenis bewaart. |
+| **Result** | Toont alleen **Successful** of alleen **Failed** aanmeldingen; zonder keuze worden beide getoond. |
+| **Refresh** | Laadt de lijst opnieuw. |
 
-> **Toegang:** Open **Instellingen → Organisatie & Toegang → Gebruikers** en klik op de knop **Aanmeldingsanalyses** rechtsboven (`/settings/login-analytics`).
+## Grafiek en samenvatting
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-nl.png" alt="Overzicht van aanmeldanalyses."><figcaption><p>Overzicht van aanmeldanalyses.</p></figcaption></figure>
+Boven de tabel toont een grafiek de geslaagde en mislukte aanmeldingen over de gekozen periode, met een zin die de periode samenvat (aantal aanmeldingen en aantal verschillende personen). Als er mislukte pogingen zijn, verwijst de zin ernaar, zodat u de lijst met één klik kunt filteren.
 
-## Tijdsbereik
+## Tabel
 
-Kies de te analyseren periode met de selector rechtsboven: **7D**, **30D**, **90D**, **180D**, **Jaar** of **Aangepast** voor een vrij datumbereik. Alles op de pagina — de grafiek en de samenvattingskaarten — wordt opnieuw berekend voor de periode die u kiest.
+| Kolom | Betekenis |
+|---|---|
+| **User** | De persoon die zich heeft aangemeld. |
+| **When** | Datum en tijd van de poging. |
+| **Method** | Hoe de persoon zich heeft aangemeld: wachtwoord, SAML, Microsoft, Google of overig. |
+| **Result** | **Successful** of **Failed**. Herhaalde mislukte pogingen achter elkaar worden als één vermelding met hun aantal getoond. |
+| **Reason** | Bij mislukte pogingen de reden, bijvoorbeeld een onjuist wachtwoord. |
+| **Browser · Device** | De browser en het soort apparaat (desktop, tablet of mobiel). |
 
-De banner **Gegevensinformatie** herhaalt het exacte venster dat in beeld is (bijv. *Gegevens van 19.05.2026 tot 18.06.2026*), zodat altijd duidelijk is welke datums de cijfers dekken.
+User, When, Method en Result kunt u sorteren door op de kop te klikken. De tabel toont 10, 25 of 50 vermeldingen per pagina.
 
-## Grafiek van aanmeldingsactiviteit
-
-De grafiek toont twee reeksen over de geselecteerde periode:
-
-| Reeks | Betekenis |
-|--------|---------|
-| **Totaal aantal aanmeldingen** | Het aantal aanmeldingen per dag, inclusief herhaalde aanmeldingen door dezelfde persoon. |
-| **Unieke gebruikers** | Hoeveel *verschillende* gebruikers zich die dag hebben aangemeld. |
-
-Beweeg de muis over een punt om de exacte waarde voor die dag te lezen. Pieken tonen uw drukste dagen; een vlakke lijn **Unieke gebruikers** onder een grillige lijn **Totaal aantal aanmeldingen** betekent dat een paar mensen zich vaak hebben aangemeld.
-
-## Samenvattingskaarten
-
-Onder de grafiek vatten drie kaarten de hele geselecteerde periode samen:
-
-| Kaart | Betekenis |
-|------|---------|
-| **Totaal aantal aanmeldingen** | Alle aanmeldingen over de periode. |
-| **Unieke gebruikers** | Verschillende gebruikers die zich minstens één keer hebben aangemeld. |
-| **Gem./dag** | Gemiddeld aantal aanmeldingen per dag over de periode. |
-
-## Privacy
-
-Aanmeldingsanalyses rapporteert uitsluitend **geaggregeerde** cijfers — aantallen en trends voor de organisatie als geheel. Het toont geen individuele gebruikers, e-mailadressen of IP-adressen. Gebruik in plaats daarvan de pagina [Gebruikers](README.md) om het account van een specifieke persoon te bekijken of te bewerken.
+Accounts en hun rechten wijzigt u op de pagina [Gebruikers](README.md). Voor wie resources heeft aangemaakt, gewijzigd of verwijderd, zie [Access Audit](../../../log-settings/access-audit.md).

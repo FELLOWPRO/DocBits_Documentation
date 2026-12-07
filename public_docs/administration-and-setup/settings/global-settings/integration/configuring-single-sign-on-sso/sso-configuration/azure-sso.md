@@ -1,92 +1,29 @@
 ---
-description: DocBits met uw Microsoft-account gebruiken zonder een afzonderlijk wachtwoord
+description: Meld u bij DocBits aan via Microsoft Entra ID met SAML single sign-on.
 ---
 
-# Azure-SSO
+# Microsoft Entra SSO
 
-### SAML-SSO aanmaken in Azure AD
+Gebruik deze handleiding als uw organisatie wil dat gebruikers zich via Microsoft Entra ID bij DocBits aanmelden. U hebt een beheerder nodig voor zowel DocBits als de Microsoft Entra-tenant. Test met één toegewezen gebruiker voordat u de aanmelding voor iedereen wijzigt.
 
-Voer de volgende stappen uit om SAML-SSO toe te voegen in Azure AD:
+## 1. De gegevens van de DocBits-serviceprovider ophalen
 
-*   Open in Azure de console \`Azure Active Directory\`.
+Open in DocBits **Settings → System & Administration → Integration & SSO**. Kies onder **SSO Service Provider Settings** de optie **Download Metadata** om de XML-metadata van de serviceprovider te verkrijgen. Deze bevat de Entity ID, de Assertion Consumer Service-URL (ACS) en de single logout-URL die voor de Entra-configuratie nodig zijn. **Download Certificate** levert het DocBits-certificaat als uw identiteitsprovider daarom vraagt. Gebruik het bestand van uw eigen organisatie en omgeving; de afbeelding verbergt organisatiespecifieke waarden.
 
-    ![Startpagina van de Azure-portal met Azure Active Directory bij de favorieten in de linkernavigatie](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_1.png)
-* Klik in het linkerpaneel op \`Enterprise applications\`.
+De kopieerknoppen naast **Entity ID**, **SSO Url** en **SLO Url** kopiëren de getoonde waarden. Vergelijk voordat u ze gebruikt elk volledig adres met de gedownloade XML. Wijkt een waarde af, gebruik dan de overeenkomende metadatawaarde en meld de afwijking. Behoud het volledige schema, de host en het pad, inclusief een eventueel padvoorvoegsel.
 
-![Linkernavigatie van Azure Active Directory met de groep Beheren en het item Bedrijfstoepassingen](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_2.png)
+<figure><img src="../../../../../../.gitbook/assets/site-extra-sso-settings-nl.png" alt="DocBits-instellingen voor Integration & SSO met Entity ID, SSO- en SLO-URL's en de download van metadata en certificaat"><figcaption><p>DocBits SSO-instellingen: bekijk de waarden van de serviceprovider of download de metadata en het certificaat hierboven; selecteer de XML van de identiteitsprovider en configureer die hieronder. Organisatiespecifieke waarden zijn verborgen.</p></figcaption></figure>
 
-* Klik op \`+ New application\`.
+## 2. De Microsoft Entra-toepassing aanmaken
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_azure_sso_new_app_2.png" alt="Pagina Bedrijfstoepassingen van Azure Active Directory met de lijst Alle toepassingen en de knop Nieuwe toepassing"><figcaption></figcaption></figure>
+Maak in het [Microsoft Entra-beheercentrum](https://entra.microsoft.com/) een **Enterprise application** aan met **New application → Create your own application** en de optie voor toepassingen buiten de galerij. Open **Single sign-on → SAML**. Gebruik bij **Basic SAML Configuration** de Entity ID uit de DocBits-metadata (`EntityDescriptor` → `entityID`) als Microsoft **Identifier (Entity ID)**. Gebruik het ACS-adres (`AssertionConsumerService` → `Location`) als **Reply URL (ACS URL)**. Stel de logout-URL uit `SingleLogoutService` → `Location` in als uw configuratie die vereist. Controleer een eventuele extra aanmeld-URL en de vereisten voor claims met uw identiteitsbeheerder.
 
-* Klik op \`+ Create your own application\`.
+Wijs onder **Users and groups** een testgebruiker of -groep toe. De [actuele handleiding van Microsoft voor SAML-instelling en gebruikerstoewijzing](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso) toont de stappen in de Entra-portal en legt deze velden uit. Microsoft onderhoudt de schermafbeeldingen van de Entra-portal.
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/docbits_azure_sso_create_own_app_2.png" alt="Venster Azure AD-galerie verkennen met de knoppen Eigen toepassing maken en Nieuwe galerij-app aanvragen en het zoekveld Toepassing zoeken"><figcaption></figcaption></figure></div>
+## 3. Microsoft-metadata in DocBits importeren
 
-* Voer een naam voor uw toepassing in. Behoud de overige standaardkeuzes.
+Download in de SAML-instelling van de Entra-toepassing de **Federation Metadata XML**. Microsoft documenteert dit bestand in zijn [handleiding voor federatiemetadata](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso-rpsts#download-metadata-and-certificates-from-microsoft-entra). Ga in DocBits terug naar **Settings → System & Administration → Integration & SSO → Identity Service Provider Settings**. Voer de Microsoft **Tenant ID** in. Gebruik in de rij **Upload file** de knop **Import** om het Federation Metadata XML-bestand te selecteren en selecteer daarna **Configure** om het te uploaden en op te slaan. Selecteer het XML-bestand voordat u **Configure** kiest; een Tenant ID alleen is niet voldoende. Houd een werkende beheerdersaanmelding beschikbaar terwijl u SSO test.
 
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_5.png" alt="Venster Eigen toepassing maken met de naam MyApplication en de gekozen optie Een andere toepassing integreren die u niet in de galerij vindt"><figcaption></figcaption></figure>
+## 4. De aanmelding testen
 
-* Klik op \`Create\`.
-
-### Gebruikers toewijzen aan de SSO-configuratie
-
-Wijs vervolgens gebruikers of groepen toe aan de SSO-configuratie.
-
-**Belangrijk**: maak eerst gebruikers en groepen aan in Azure AD. Als die nog ontbreken, maakt u ze aan voordat u doorgaat.
-
-* Klik onder \`Getting Started\` op \`Assign Users and Groups\`.
-* Klik op \`+ Add user\`.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_6.png" alt="Pagina Gebruikers en groepen van de toepassing MyApplication met de knoppen Gebruiker toevoegen, Bewerken, Verwijderen en Bijwerken en de melding Geen toepassingstoewijzingen gevonden" width="563"><figcaption></figcaption></figure>
-
-* Selecteer de gebruikers en groepen die u aan deze SSO-configuratie wilt toewijzen. Deze gebruikers kunnen zich met SSO aanmelden bij DocBits.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_7.png" alt="Selectiepaneel voor gebruikers met meerdere gebruikers in de lijst en de sectie Geselecteerd"><figcaption></figcaption></figure>
-
-* Klik op \`Select\`.
-* Klik op \`Assign\` wanneer de selectie klopt.
-
-![Venster Toewijzing toevoegen van de tenant chimdustries met de melding 2 gebruikers geselecteerd en 2 groepen geselecteerd](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_8.png)
-
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/docbits_azure_sso_groups.png" alt="Knop Toewijzen met een groene rand in het toewijzingsvenster van Azure Active Directory"><figcaption></figcaption></figure></div>
-
-* Open de lijstweergave \`Groups\` en zoek de toegewezen groepen.
-
-### SSO instellen in Azure
-
-Voltooi vervolgens de configuratie voor eenmalige aanmelding in Azure.\\
-
-* Klik in het linkerpaneel op \`Single sign-on\`.
-
-![Linkernavigatie van de bedrijfstoepassing MyApplication met het item Eenmalige aanmelding](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_10.png)
-
-* Klik op \`SAML\`.
-
-![Pagina Eenmalige aanmelding met de tegel SAML en de tekst Veilige en betrouwbare verificatie voor toepassingen via het SAML-protocol](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_11.png)
-
-* Klik op \`Upload metadata file\`.
-
-![Pagina Aanmelding op basis van SAML met de koppelingen Metadatabestand uploaden en Eenmalige aanmelding instellen](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_12.png)
-
-* Upload het DocBits-bestand **metadata.xml**. U vindt dit in uw DocBits-account in het instellingenmenu **Integration**, onder **SSO Service Provider Settings**.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_Metadata-1024x216.png" alt="Instellingen van de SSO-serviceprovider in DocBits met de Entity ID, de SLO-URI en de SSO-URI en de knoppen Certificaat downloaden en Metagegevens downloaden"><figcaption></figcaption></figure>
-
-* Bewerk \`Basic SAML Configuration\`.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.png" alt="Pagina Eenmalige aanmelding met SAML instellen met de sectie Basisconfiguratie voor SAML en de velden Id Entiteits-ID, Antwoord-URL, Aanmeldings-URL, Relaystatus en Afmeldings-URL"><figcaption></figcaption></figure>
-
-* Controleer of \`Entity ID\`, \`ACS URL\`, \`Sign on URL\` en \`Logout URL\` correct zijn ingevuld.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.1.png" alt="Basisconfiguratie voor SAML in Azure met de beschrijvingsteksten, de Id Entiteits-ID ingesteld op de SAML-metagegevens-URL van de tenant en de Antwoord-URL als Assertion Consumer Service URL"><figcaption></figcaption></figure>
-
-* Download het nieuw gegenereerde bestand **Federation Metadata XML**.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_14.png" alt="Sectie SAML-ondertekeningscertificaat met de status Actief, de vingerafdruk, de vervaldatum, het meldings-e-mailadres en de downloadkoppelingen Certificaat onbewerkt en Federatiemetagegevens-XML"><figcaption></figcaption></figure>
-
-* Upload FederationMetadata.xml naar **Identity Service Provider Settings** in uw DocBits-account, in het instellingenmenu **Integration**.
-
-\\
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_15-1024x204.png" alt="Instellingen van de identiteitsserviceprovider in DocBits met de Tenant-ID, de knoppen Bestand uploaden en Importeren en de vermelding van het bestaande bestand"><figcaption></figcaption></figure>
+Vraag de toegewezen testgebruiker een nieuwe browsersessie te starten en zich aan te melden via het geconfigureerde Microsoft-account. Controleer of de gebruiker in de bedoelde DocBits-organisatie terechtkomt en de verwachte toegang heeft. Mislukt de aanmelding, vergelijk dan de Entity ID, de ACS-URL, de tenant, de toewijzingen, de claims en de metadata in beide systemen voordat u de configuratie wijzigt.

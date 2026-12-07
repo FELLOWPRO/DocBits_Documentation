@@ -4,6 +4,13 @@
 
 Leveranciersindelingen bepalen formulieren voor leveranciers en interne medewerkers. Ze veranderen geen afgedrukte factuur en trainen geen extractie. U hebt beheerdersrechten en afgesproken informatiebehoeften per doelgroep nodig.
 
+Kort gezegd: gebruik de leveranciersindeling om te bepalen welke velden een leverancier bij de registratie invult en welke velden uw eigen medewerkers in het leveranciersdossier zien, en om elk veld als **Required**, **Read Only** of **Hidden** te markeren.
+
+Twee voorbeelden:
+
+* **Een veld verplicht maken.** Om ervoor te zorgen dat elke nieuwe leverancier een btw-nummer opgeeft, opent u het veld onder **Supplier Fields**, schakelt u **Required** in en plaatst u het in de indeling voor **Supplier User**.
+* **Een veld intern houden.** Om een waarde op te slaan die alleen uw medewerkers mogen zien, zoals een interne opmerking, voegt u het veld toe aan de indeling **Supplier Management** en laat u het weg uit de indeling **Supplier User**, of markeert u het daar als **Hidden**.
+
 ## De doelgroep kiezen
 
 1. Open **Instellingen → Leveranciersinstellingen → Leveranciersindeling**.

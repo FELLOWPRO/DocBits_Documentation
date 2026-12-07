@@ -6,6 +6,10 @@ DocBits Origin-instelling uitgelegd: Landstandaarden voor datum- en nummerformat
 
 DocBits blinkt uit in het aanpassen van documentlay-outs op basis van hun geografische oorsprong, terwijl elementen zoals valutaformaten worden gestandaardiseerd op basis van de browserinstellingen van de gebruiker. Laten we verkennen hoe u de Layout Builder kunt gebruiken om lay-outs aan te passen voor verschillende oorsprongen, zoals de VS en Duitsland.
 
+{% hint style="info" %}
+Deze pagina beschrijft de op oorsprong gebaseerde builder. Hij wordt gebruikt voor documenttypen waarvoor **Manage Layouts** is uitgeschakeld: de koppeling **Layouts** op de kaart van het documenttype opent **Layouts & Selection Rules** en de lay-outs openen in deze builder, met links boven een oorsprongselector. Is **Manage Layouts** ingeschakeld, dan kiezen selectieregels de lay-out en is de oorsprong slechts één voorwaarde onder vele; zie [Lay-outselectieregels](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-nl.png" alt="Lay-outbouwer met Nederlandstalige bediening."><figcaption><p>Lay-outbouwer met Nederlandstalige bediening.</p></figcaption></figure>
 
 ## **Begrijpen van op oorsprong gebaseerde aanpassing**
@@ -20,7 +24,7 @@ DocBits blinkt uit in het aanpassen van documentlay-outs op basis van hun geogra
 
 ## **Gebruik van de Layout Builder**
 
-* Origin Layout selecteren: Kies in de Layout Builder de basislay-out die overeenkomt met de oorsprong van het document.
+* Origin Layout selecteren: Kies in de Layout Builder de oorsprong in de selector linksboven. Dit laadt de lay-out van die oorsprong; is er nog geen, dan maakt DocBits haar aan. DocBits vraagt eerst om bevestiging als u niet-opgeslagen wijzigingen hebt.
 * Velden aanpassen: Pas de lay-out aan door velden toe te voegen of te verwijderen. Neem bijvoorbeeld 'City Tax' op voor een VS-lay-out.
 * Toepassen en testen: Pas na aanpassing de lay-out toe op uw documenten en test om nauwkeurigheid te garanderen.
 
@@ -34,7 +38,7 @@ DocBits blinkt uit in het aanpassen van documentlay-outs op basis van hun geogra
 
 ## Standaardlay-out toepassen op meerdere Origins
 
-Wanneer u de standaardlay-out op meerdere oorsprongen wilt toepassen, drukt u op **Standaardindeling toepassen op oorsprongen**.
+Wanneer u de standaardlay-out op meerdere oorsprongen wilt toepassen, selecteert u het pictogram **Apply Default layout to Origins** in de kop van de builder.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-nl.png" alt="Bronselectie; geconfigureerde bronnamen blijven ongewijzigd."><figcaption><p>Bronselectie; geconfigureerde bronnamen blijven ongewijzigd.</p></figcaption></figure>
 

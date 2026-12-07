@@ -1,49 +1,44 @@
 # Machtigingen activeren
 
+De groepsgebaseerde machtigingen worden met één schakelaar in- of uitgeschakeld: **Activate/de-activate Groups & Permissions**, bovenaan **Settings → Organization & Access → Groups and Permissions**. De schakelaar geldt in één keer voor alle gebruikers van de organisatie en wordt direct opgeslagen, dus wijzig hem weloverwogen.
+
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
 DocBits Zelfstudie Groepen en machtigingen: gebruikersrollen en toegangsrechten instellen en uw werkruimte beveiligen
 {% endembed %}
 
-Het in- of uitschakelen van het machtigingssysteem met de schakelaar heeft verschillende effecten op de functionaliteit in DocBits.
+| | Ingeschakeld | Uitgeschakeld |
+|---|---|---|
+| Groepenlijst op de pagina | Wordt getoond; u kunt groepen maken en machtigingen instellen | Wordt niet getoond |
+| Toegang van gebruikers | Gebruikers zonder beheerdersrechten krijgen alleen wat hun groepen toestaan; zit een gebruiker in meerdere groepen, dan geldt de hoogste machtiging per actie | Groepsmachtigingen worden niet toegepast; alle gebruikers hebben volledige toegang |
+| Organisatiebeheerders | Nooit beperkt | Nooit beperkt |
 
-## **Het machtigingssysteem inschakelen:**
+## Het machtigingssysteem inschakelen
 
-<figure><img src="../../../../../.gitbook/assets/prior-u007-nl.png" alt="Een groep selecteren om de rechten te bekijken."><figcaption><p>Een groep selecteren om de rechten te bekijken.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u009-nl.png" alt="Pagina Groepen en machtigingen met de activeringsschakelaar bovenaan en de lijst met groepen"><figcaption><p>De activeringsschakelaar bovenaan de pagina staat aan; daaronder staan de groepen.</p></figcaption></figure>
 
-* Wanneer het machtigingssysteem is ingeschakeld, worden de toegangsrechten voor gebruikers en groepen toegepast.
-* Gebruikers krijgen alleen toegang tot de bronnen waarvoor ze expliciet zijn geautoriseerd op basis van de toegewezen machtigingen.
-* Beheerders kunnen de machtigingen voor individuele gebruikers en groepen beheren en ervoor zorgen dat alleen geautoriseerde personen de gegevens kunnen bekijken of bewerken.
+* Wanneer het machtigingssysteem is ingeschakeld, worden de toegangsrechten van gebruikers en groepen toegepast.
+* Gebruikers krijgen alleen toegang tot wat de machtigingen van hun groepen expliciet toestaan.
+* Beheerders beheren de machtigingen per groep en zorgen ervoor dat alleen geautoriseerde personen de gegevens kunnen bekijken of bewerken.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u004-nl.png" alt="Rechtenmatrix per documenttype en actie. De toegangsniveaus Owner, Everyone en No Access blijven Engelstalig."><figcaption><p>Rechtenmatrix per documenttype en actie. De toegangsniveaus Owner, Everyone en No Access blijven Engelstalig.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u004-nl.png" alt="Pagina Toegangscontrole van een groep met toegang, lijst, bekijken, bewerken, verwijderen, bulkupdate en goedkeuringsniveaus per documenttype"><figcaption><p>De machtigingenmatrix van een groep (zie <a href="access-control.md">Toegangscontrole</a>). De toegangsniveaus Owner, Everyone en No Access blijven Engelstalig.</p></figcaption></figure>
 
-## Alleen toegewezen documenten
+{% hint style="warning" %}
+Richt voordat u het systeem in een live organisatie inschakelt eerst de groepen en hun machtigingen in en test ze met een testgebruiker zonder beheerdersrechten. Een documenttype dat door geen enkele groep is ingeschakeld, is niet beschikbaar voor gebruikers zonder beheerdersrechten. Een gebruiker die in geen enkele groep zit, is op het dashboard beperkt tot de documenten die hij heeft geüpload of die aan hem zijn toegewezen, dus controleer of elke gebruiker in de juiste groep zit.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u008-nl.png" alt="Toegangsniveaus per actie in de rechtenmatrix. De toegangsniveaus Owner, Everyone en No Access blijven Engelstalig."><figcaption><p>Toegangsniveaus per actie in de rechtenmatrix. De toegangsniveaus Owner, Everyone en No Access blijven Engelstalig.</p></figcaption></figure>
+## Gebruikers beperken tot hun eigen of toegewezen documenten
 
-De schakelaar **Alleen toegewezen documenten** bepaalt de zichtbaarheid van documenten voor gebruikers op basis van hun groepstoewijzingen. Wanneer de schakelaar aan staat, kunnen gebruikers alleen documenten zien die specifiek aan hen of aan een groep waartoe zij behoren zijn toegewezen. Wanneer de schakelaar uit staat, kunnen gebruikers met de juiste weergavemachtiging alle documenten zien, ongeacht de toewijzing.
+Hiervoor is geen aparte schakelaar. Stel in de [Toegangscontrole](access-control.md) van de groep het bereik van een actie zoals **List** of **View** in op **Owner**, **Assignee** of **Owner & Assignee**. Leden zien of verwerken dan alleen documenten die zij hebben geüpload of die aan hen of aan een van hun groepen zijn toegewezen. Documenten die niemand heeft toegewezen, zijn voor zulke leden onzichtbaar, dus controleer uw toewijzingsproces voordat u deze bereiken gebruikt.
 
-#### Functionaliteit
+## Het machtigingssysteem uitschakelen
 
-* **Uit (standaard)**:
-  * Wanneer de schakelaar uit staat, kunnen gebruikers die deel uitmaken van een groep alle documenten bekijken als zij de juiste weergavemachtiging hebben. De toewijzing van documenten heeft geen invloed op de zichtbaarheid.
-* **Aan**:
-  * Wanneer de schakelaar aan staat, kunnen gebruikers alleen documenten bekijken die expliciet aan hen of aan een groep waarvan zij deel uitmaken zijn toegewezen. Dit dwingt een strengere documentzichtbaarheid af op basis van groepstoewijzingen.
+* Wanneer het machtigingssysteem is uitgeschakeld, blijven de groepsinstellingen opgeslagen maar worden ze niet toegepast en hebben alle gebruikers volledige toegang.
+* Dit kan nuttig zijn wanneer tijdelijk open samenwerking vereist is.
+* Het risico op gegevenslekken of ongeautoriseerde toegang neemt toe, omdat gebruikers mogelijk gevoelige informatie kunnen openen waarvoor ze niet zijn geautoriseerd.
 
-#### Voorbeeldscenario
+Het in- of uitschakelen van het machtigingssysteem is een belangrijke beslissing op basis van uw beveiligingseisen en de manier waarop uw organisatie werkt. Laat het systeem ingeschakeld waar privacy en toegangscontrole cruciaal zijn. Schakel het alleen tijdelijk en met voorzichtigheid uit.
 
-1. **Standaard (uit)**:
-   * Een gebruiker die deel uitmaakt van de groep "Sales" kan alle documenten in het systeem zien die hij of zij mag bekijken, ook als die documenten niet aan hem of haar zijn toegewezen.
-2. **Ingeschakeld (aan)**:
-   * Een gebruiker in de groep "Sales" kan alleen documenten bekijken die aan hem of haar of aan de groep "Sales" zijn toegewezen, waardoor de toegang tot documenten buiten de eigen toewijzingen wordt beperkt.
+## Gerelateerde pagina's
 
-## Het machtigingssysteem uitschakelen:
-
-<figure><img src="../../../../../.gitbook/assets/prior-u009-nl.png" alt="Optie om rechtenbeheer te activeren."><figcaption><p>Optie om rechtenbeheer te activeren.</p></figcaption></figure>
-
-* Wanneer het machtigingssysteem is uitgeschakeld, worden alle toegangsrechten verwijderd en hebben gebruikers doorgaans onbeperkte toegang tot alle bronnen.
-* Dit kan nuttig zijn wanneer open samenwerking tijdelijk vereist is zonder de beperkingen van toegangscontrole.
-* Er kan echter een verhoogd risico zijn op gegevenslekken of ongeautoriseerde toegang, aangezien gebruikers mogelijk toegang hebben tot gevoelige informatie waarvoor ze niet zijn geautoriseerd.
-
-Het in- of uitschakelen van het machtigingssysteem is een belangrijke beslissing op basis van de beveiligingseisen en de manier waarop de organisatie opereert. In omgevingen waar privacy en toegangscontrole cruciaal zijn, is het gebruikelijk om het machtigingssysteem ingeschakeld te laten om de integriteit en vertrouwelijkheid van gegevens te waarborgen. In andere gevallen kan het tijdelijk noodzakelijk zijn om het machtigingssysteem uit te schakelen om samenwerking te vergemakkelijken, maar dit moet met voorzichtigheid worden gedaan om mogelijke beveiligingsrisico's te minimaliseren.
-
-De huidige interface gebruikt een rechtenmatrix per documenttype en actie. Sommige toegangsniveaus kunnen Engelstalig blijven. Instructies voor de oude schakelaar Only Assigned Documents gelden alleen voor versies die deze aanbieden.
+* [Toegangscontrole](access-control.md) voor de machtigingenmatrix.
+* [Problemen oplossen](troubleshooting.md) als gebruikers geen documenten of acties kunnen zien.

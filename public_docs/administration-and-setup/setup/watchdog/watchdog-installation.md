@@ -9,7 +9,7 @@
 * Windows Server of Windows 10/11
 * Beheerderstoegang (Administrator)
 * Netwerkverbinding met de DocBits-API
-* DocBits API Key (beschikbaar onder Instellingen → WatchDog → tabblad General)
+* DocBits API Key (beschikbaar onder Settings → System & Administration → Watchdog → tabblad General)
 
 ## Installatiestappen
 
@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Download `WatchDog.exe` uit de DocBits-applicatie:
 
-**Instellingen → Documentverwerking → WatchDog → tabblad General → Download**
+**Settings → System & Administration → Watchdog → tabblad General → Download**
 
 Plaats het gedownloade bestand `WatchDog.exe` in `C:\WatchDog\`.
 
@@ -59,7 +59,7 @@ WatchDog.exe start
 
 ### 6. Maak configuraties aan in DocBits
 
-Navigeer in DocBits naar **Instellingen → Documentverwerking → WatchDog → tabblad Configurations**:
+Navigeer in DocBits naar **Settings → System & Administration → Watchdog → tabblad Configurations**:
 
 * Klik op **New Import Configuration** om bewaakte mappen in te stellen
 * Klik op **New Export Configuration** om exportbestemmingen in te stellen
@@ -78,7 +78,7 @@ Navigeer in DocBits naar **Instellingen → Documentverwerking → WatchDog → 
 
 Controleer na de installatie de WatchDog-status in DocBits:
 
-**Instellingen → WatchDog → tabblad General**
+**Settings → System & Administration → Watchdog → tabblad General**
 
 <figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab — Service Status"><figcaption></figcaption></figure>
 
@@ -112,7 +112,7 @@ De onderstaande V1-installatiemethode met lokale configuratiebestanden is **vero
 ### WatchDog configureren in DocBits (V1)
 
 1. **Toegang tot de WatchDog-instellingen**
-   * Navigeer naar **Instellingen → Documentverwerking → WatchDog**
+   * Navigeer naar **Settings → System & Administration → Watchdog**
 2. **Mapinstellingen**
    * Definieer de paden: `C:/WatchDog/Read` en `C:/WatchDog/Processed`
 

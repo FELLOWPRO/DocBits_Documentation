@@ -34,7 +34,7 @@ Dynamische velden worden bij het verzenden van de e-mail vervangen door document
 
 ## **Een test-e-mail verzenden**
 
-Klik in de editor op **Send Test**, voer een **Receiver Email**-adres in en klik op **Send**. DocBits verstuurt een voorbeeld van de template, zodat u de opmaak kunt controleren en vóór het opslaan kunt nagaan of de dynamische velden correct worden ingevuld.
+Klik in de editor op **Send Test**, voer een **Receiver Email**-adres in en klik op **Send**. DocBits verstuurt een voorbeeld van de template, zodat u de opmaak kunt controleren en kunt nagaan of de dynamische velden correct worden ingevuld voordat u de template naar ontvangers verzendt.
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-nl.png" alt="Dialoogvenster Send Test"><figcaption><p>Het dialoogvenster Send Test</p></figcaption></figure>
 

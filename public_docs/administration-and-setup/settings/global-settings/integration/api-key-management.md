@@ -12,7 +12,7 @@ Doordat elke integratie een eigen sleutel kan hebben, kunt u er één uitschakel
 
 ## Het beheer van API keys openen
 
-Ga naar **Instellingen** en selecteer **Integratie & SSO** onder **Systeem & Beheer**.
+Ga naar **Settings → System & Administration → Integration & SSO**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t020-nl.png" alt="Toegang tot API-sleutelbeheer."><figcaption><p>Toegang tot API-sleutelbeheer.</p></figcaption></figure>
 
@@ -26,12 +26,12 @@ De sectie **API-sleutel** bovenaan de pagina toont elke sleutel die uw organisat
 
 | Kolom | Wat die u vertelt |
 | --- | --- |
-| **Sleutel** | De eerste tekens van de sleutel, gevolgd door `****`. De rest wordt na het aanmaken nooit meer getoond — zie [Een API-sleutel aanmaken](#een-api-sleutel-aanmaken). |
+| **Sleutel** | De eerste tekens van de sleutel, gevolgd door `****`. Het kopieerpictogram ernaast kopieert dit zichtbare voorvoegsel, niet de volledige sleutel. De rest wordt na het aanmaken nooit meer getoond — zie [Een API-sleutel aanmaken](#een-api-sleutel-aanmaken). |
 | **Naam** | De naam die u de sleutel hebt gegeven, met de beschrijving eronder. |
 | **Verloopt** | De datum waarop de sleutel stopt met werken, of **Nooit** als u er geen hebt ingesteld. |
 | **Laatst gebruikt** | Wanneer er voor het laatst een verzoek met deze sleutel binnenkwam. **Nooit gebruikt** betekent dat nog geen enkel systeem die heeft gebruikt — handig om sleutels op te sporen die u veilig kunt verwijderen. |
 | **Status** | **Actief** betekent dat de sleutel werkt. Een ingetrokken sleutel is permanent uitgeschakeld. |
-| **Acties** | Het menu met drie puntjes, waar u de sleutel kunt intrekken. |
+| **Acties** | Het menu met drie puntjes: **Edit** wijzigt de naam en de beschrijving, **Revoke** schakelt de sleutel permanent uit en **Delete** verwijdert een sleutel die al is ingetrokken. |
 
 Als u meer sleutels hebt dan er op één pagina passen, gebruik dan de paginabesturing onderaan de lijst.
 
@@ -52,8 +52,7 @@ Als u meer sleutels hebt dan er op één pagina passen, gebruik dan de paginabes
 | **Beschrijving** | Optioneel. Ruimte voor een notitie over waar de sleutel voor is of wie die heeft ingesteld. |
 | **Vervaldatum** | Kies een vervaldatum, of laat die op **Verloopt nooit** staan. Een vervaldatum is de veiligere keuze: de sleutel trekt zichzelf terug als de integratie ooit wordt vergeten. |
 
-3. Klik op **Creëren**. DocBits toont u de nieuwe sleutel:
-
+3. Klik op **Creëren**. DocBits toont u de nieuwe sleutel eenmalig, in een venster met een kopieerpictogram.
 4. Kopieer de sleutel met het kopieerpictogram en plak die rechtstreeks in het systeem dat die gaat gebruiken, of in uw wachtwoordmanager.
 5. Vink **Ik heb deze sleutel gekopieerd en opgeslagen.** aan en klik op **Done**.
 
@@ -65,4 +64,8 @@ Behandel de sleutel als een wachtwoord. Wie die heeft, kan handelen met de docum
 
 Zie [Veilige opslag van inloggegevens](../../../../security/secure-storage-of-credentials.md).
 
-De volledige API-sleutel verschijnt slechts eenmaal na het aanmaken. Kopieer de sleutel naar de goedgekeurde veilige opslag en controleer dit voordat u het venster sluit. De lijst toont de volledige geheime sleutel niet opnieuw.
+## Een sleutel intrekken of verwijderen
+
+* **Revoke**: trek een sleutel in zodra hij is blootgesteld of de integratie is beëindigd. DocBits vraagt om bevestiging en waarschuwt dat *deze actie niet ongedaan kan worden gemaakt*; de sleutel werkt direct niet meer.
+* **Delete** is alleen beschikbaar voor sleutels die zijn ingetrokken. Het verwijdert de sleutel definitief uit de lijst en kan niet ongedaan worden gemaakt.
+* Maak na het intrekken van een sleutel een nieuwe aan en werk de integratie bij die hem gebruikte. Gebruik één sleutel per systeem en vervang sleutels regelmatig door eerst de nieuwe sleutel aan te maken en daarna de oude in te trekken.

@@ -106,7 +106,7 @@ De uitvoeringsvolgorde is belangrijk als meerdere workflows hetzelfde document v
 
 **Standard Workflow**
 
-Voor een regel met één pad gebruik ik een standaardworkflow. Wanneer bepaalt de trigger, En voegt voorwaarden toe, en Dan voert acties uit. De kaartbibliotheek bevat de beschikbare bouwstenen.
+Voor een regel met één pad gebruik ik een standaardworkflow. **Wanneer** bepaalt de trigger, **En** voegt voorwaarden toe, en **Dan** voert acties uit. De kaartbibliotheek bevat de beschikbare bouwstenen.
 
 **Advanced Workflow**
 
@@ -130,7 +130,7 @@ Card SDK is voor eigen uitbreidingen. Ontwikkelaars kunnen een sjabloon gebruike
 
 **Voorbereiding controleren**
 
-Voordat ik begin, controleer ik de organisatie, toegang, benodigde licentie, documentvelden en het gewenste resultaat. Ik bepaal of een lineaire regel voldoende is. In de volgende video bouwen we stap voor stap een Standard Workflow.
+Voordat ik begin, controleer ik de organisatie, toegang, benodigde licentie, documentvelden en het gewenste resultaat. Ik bepaal of een lineaire regel voldoende is. In de volgende video laten we zien hoe u stap voor stap een Standard Workflow bouwt.
 
 </details>
 

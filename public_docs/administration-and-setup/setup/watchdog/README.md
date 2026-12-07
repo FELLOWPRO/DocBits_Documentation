@@ -20,7 +20,7 @@
 
 ### 1. WatchDog downloaden
 
-Download `WatchDog.exe` via **Instellingen → Documentverwerking → WatchDog → Tabblad Algemeen** in de DocBits-applicatie.
+Download `WatchDog.exe` via **Settings → System & Administration → Watchdog → Tabblad Algemeen** in de DocBits-applicatie.
 
 ### 2. Configureren met API Key
 
@@ -43,7 +43,7 @@ WatchDog.exe start
 
 Alle import- en exportconfiguraties worden rechtstreeks in de **DocBits-applicatie** gemaakt:
 
-**Instellingen → Documentverwerking → WatchDog → Tabblad Configuraties**
+**Settings → System & Administration → Watchdog → Tabblad Configuraties**
 
 * **Import Configurations** — definieer bewaakte mappen en documenttypen
 * **Exportconfiguraties** — definieer exportbestemmingen, XSLT-templates en exportmethoden

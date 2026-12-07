@@ -7,7 +7,7 @@ Gebruik dit overzicht wanneer een leverancier, inkooporder of ander stamgegeven 
 ## Stappen
 
 1. Controleer organisatie, relevante suborganisatie en ERP-bronbedrijf.
-2. Open **Instellingen → Activiteitenlogboek → Gegevenssynchronisatie**. In oudere indelingen staat dit onder loginstellingen.
+2. Open de pagina **Data Synchronization** (`/settings/data-sync-settings`). Deze is beschikbaar voor beheerders.
 3. Zoek het type onder **Data Type** en lees **Last Synchronization Time** met uw datumindeling. Nieuwste updates staan bovenaan.
 4. Vergelijk de tijd met de verwachte bronwijziging. Een recente leveranciersupdate bewijst geen actuele inkooporders.
 5. Zoek de ontbrekende identificatie in stamgegevens of inkooporders. Vergelijk bedrijf, leverancier-/ordernummer en regelidentificaties met de bron.

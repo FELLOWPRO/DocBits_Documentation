@@ -1,147 +1,107 @@
-# Settings Assistant: wat de chat kan doen
+# Instellingenassistent: wat de chat kan doen
 
-## Overzicht
+De chat van de [Settings Assistant](README.md) beantwoordt vragen over uw instellingen, waarschuwt u wanneer een import niet meer werkt en wijzigt, met uw bevestiging, een instelling voor u. Hij bespaart u het zoeken in het menu Settings wanneer u weet **wat** u wilt maar niet **waar** de instelling staat, of wanneer u zich afvraagt **waarom** iets niet gebeurt.
 
-De chat van de **Settings Assistant** beantwoordt vragen over uw instellingen, waarschuwt u wanneer een import niet meer werkt en wijzigt, met uw bevestiging, een instelling voor u. Voordat u hem gebruikt, moet een beheerder [de assistent inschakelen](README.md).
+{% hint style="warning" %}
+De assistent kan instellingen van uw live organisatie wijzigen, waaronder het uitschakelen van documenttypen en het verwijderen van een veld of een importverbinding. Hij wijzigt nooit iets uit zichzelf: u ziet altijd eerst een voorbeeld en bevestigt. Lees het voorbeeld zorgvuldig, vooral de waarden **current → proposed**. Zie [Instellingen veilig wijzigen](#instellingen-veilig-wijzigen).
+{% endhint %}
 
-### Wat hij kan
+## Wat hij kan
 
 | U wilt… | Voorbeeld | Wat u krijgt |
-| --- | --- | --- |
+|---|---|---|
 | Een instelling vinden | "Waar vind ik de instellingen voor e-mailimport?" | Het pad (bijvoorbeeld Settings / Import) en een knop **Open setting** die naar de instelling springt en deze markeert |
-| Een instelling begrijpen | "Hoe schakel ik barcodedetectie in?" | Een korte uitleg van elke passende instelling: wanneer u haar inschakelt, wanneer u haar uit laat |
-| Uw configuratie controleren | "Waarom is de bestelafstemming niet actief?" | De huidige waarde van elke gerelateerde instelling in uw organisatie (**Current: On** of **Current: Off**) en welke instelling u blokkeert |
-| Een kapotte import opmerken | Een rode kaart bovenaan het paneel | Welke mailbox of FTP-verbinding faalt, hoe vaak en een waarschijnlijke reden |
-| Een instelling veilig wijzigen | **Switch off** bij een falende mailbox in een bevindingskaart | Een voorbeeld van de wijziging. Er wordt niets opgeslagen voordat u bevestigt. Elke wijziging kan ongedaan worden gemaakt. |
-| Een pagina leren kennen | **Watch video explanation** | Een korte video voor de pagina waarop u zich bevindt (beschikbaar voor geselecteerde pagina's) |
-
-{% hint style="info" %}
-De assistent draait op het AI-niveau **Fast**. Er is geen organisatie-instelling om een ander model te kiezen.
-{% endhint %}
+| Een instelling begrijpen | "Hoe schakel ik barcodedetectie in?" | Een korte uitleg van elke passende instelling: wanneer u haar inschakelt en wanneer u haar uit laat |
+| Uw configuratie controleren | "Why isn't PO matching active?" | De huidige waarde van elke gerelateerde instelling in uw organisatie (**Current: On** of **Current: Off**) en welke u blokkeert |
+| Een kapotte import opsporen | Een rode kaart bovenaan het paneel | Welke mailbox of FTP-verbinding faalt, hoe vaak en een waarschijnlijke reden |
+| Een instelling veilig wijzigen | **Switch off** bij een falende mailbox in een bevindingenkaart | Een voorbeeld van de wijziging. Er wordt niets opgeslagen totdat u bevestigt. |
+| Een pagina leren kennen | **Watch video explanation** | Een korte video voor de pagina waarop u zich bevindt (alleen op bepaalde pagina's) |
 
 ## Vragen stellen
 
 Typ een vraag in het veld onderaan ("Ask a question about your settings…") en druk op **Enter**. De assistent toont wat hij doet ("Reading configuration…", "Searching documentation…", "Writing answer…") en u kunt hem op elk moment stoppen met **Stop**.
 
-### Het paneel weet op welke pagina u bent
-
-Wanneer u het paneel op een instellingenpagina opent, begroet het u voor **die pagina** en biedt het drie vragen aan die erbij passen. Dit zijn echte voorbeelden:
+Wanneer u het paneel op een instellingenpagina opent, begroet het u voor **die pagina** en biedt het drie passende vragen aan. Klik op een vraag en ze wordt direct verzonden. Tijdens een gesprek blijft de chip **Help with this page** onderaan staan en vraagt "What can I configure on this page?".
 
 | Pagina | Voorbeeldvragen |
-| --- | --- |
+|---|---|
 | Company Information | "Hoe wijzig ik ons bedrijfsadres?", "Waar upload ik ons logo?", "Welke domeinen zijn voor onze organisatie geregistreerd?" |
-| Import | "Is e-mailimport voor ons actief?", "Naar welk e-mailadres sturen we documenten?", "Hoe stel ik een FTP- of SFTP-import in?" |
-| Classify & Extract | "Welk AI-model wordt voor extractie gebruikt?", "Is het splitsen van documenten op barcodes voor ons actief?", "Kan ik voor een leverancier een ander AI-model gebruiken?" |
+| Import | "Is e-mailimport voor ons actief?", "Naar welk e-mailadres sturen wij documenten?", "Hoe stel ik een FTP- of SFTP-import in?" |
+| Classify & Extract | "Welk AI-model wordt voor de extractie gebruikt?", "Is het splitsen van documenten op barcodes voor ons actief?", "Kan ik voor één leverancier een ander AI-model gebruiken?" |
 | Users | "Hoe nodig ik een nieuwe gebruiker uit?", "Hoe maak ik een gebruiker beheerder?", "Hoe deactiveer ik een gebruiker?" |
-| Settings overview | "Hoe schakel ik barcodedetectie in?", "Waarom is de bestelafstemming niet actief?", "Waar vind ik de instellingen voor e-mailimport?" |
+| Overzicht van Settings | "Hoe schakel ik barcodedetectie in?", "Why isn't PO matching active?", "Waar vind ik de instellingen voor e-mailimport?" |
 
-Klik op een vraag en ze wordt direct verstuurd. Onder de drie vragen zegt het paneel *I can also help with any other setting — just ask.* Tijdens een gesprek blijft de chip **Help with this page** onderaan staan en vraagt "What can I configure on this page?".
-
-### Voorbeeld 1: Een instelling vinden
+### Voorbeeld: een instelling vinden
 
 U vraagt **"Hoe wijzig ik ons bedrijfsadres?"**
 
-<figure><img src="../../../.gitbook/assets/settings-assistant-answer-company-address-nl.png" alt="De assistent antwoordt met het pad naar het bedrijfsadres en een knop Open setting"><figcaption><p>Het antwoord noemt de plek, en de kaart geeft u het exacte pad en een knop <strong>Open setting</strong>.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-assistant-answer-company-address-nl.png" alt="De assistent antwoordt met het pad naar het bedrijfsadres en een knop Open setting"><figcaption><p>Het antwoord noemt de plek; de kaart geeft het exacte pad en een knop <strong>Open setting</strong>.</p></figcaption></figure>
 
-Het antwoord zegt waar het adres staat. De kaart eronder toont het pad (**Settings / Company Settings**) en de knop **Open setting**. Klik erop: DocBits opent de pagina, scrolt naar de instelling en markeert haar een paar seconden.
+Klik op **Open setting**: DocBits opent de pagina, scrolt naar de instelling en markeert haar enkele seconden.
 
-### Voorbeeld 2: Een instelling begrijpen die meerdere namen heeft
+### Voorbeeld: een instelling begrijpen die meerdere namen heeft
 
 U vraagt **"Hoe schakel ik barcodedetectie in?"**
 
-<figure><img src="../../../.gitbook/assets/settings-assistant-answer-barcode-nl.png" alt="De assistent legt de drie barcode-instellingen uit en wanneer u elk moet inschakelen"><figcaption><p>Wanneer een woord bij meerdere instellingen past, somt de assistent ze allemaal op met <strong>Enable when</strong> en <strong>Leave off when</strong>.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-assistant-answer-barcode-nl.png" alt="De assistent legt de drie barcode-instellingen uit en wanneer u elk ervan inschakelt"><figcaption><p>Wanneer een woord bij meerdere instellingen past, somt de assistent ze allemaal op met <strong>Enable when</strong> en <strong>Leave off when</strong>.</p></figcaption></figure>
 
-"Barcodedetectie" kan drie verschillende instellingen betekenen, dus de assistent vraagt *Did you mean: QR Code Extraction, Barcode Assignment, or Split Document on Barcode?* en legt ze uit:
+"Barcodedetectie" kan drie verschillende instellingen betekenen, dus de assistent vraagt _Did you mean: QR Code Extraction, Barcode Assignment, or Split Document on Barcode?_ en legt elk ervan uit:
 
-* **QR Code Extraction**: leest ondersteunde barcodes en QR-codes automatisch tijdens de verwerking. Schakel haar in wanneer uw documenten nuttige codes bevatten.
-* **Barcode Assignment**: laat een beoordelaar tijdens de validatie gedecodeerde barcodewaarden handmatig aan velden toewijzen. Ze heeft extractie nodig om de code eerst te detecteren en maakt de verwerking niet touchless.
-* **Split Document on Barcode**: splitst een geüpload bestand op scheidingspagina's in afzonderlijke documenten. Gebruik haar alleen wanneer de scheidingscodes betrouwbaar zijn.
+* **QR Code Extraction**: leest ondersteunde barcodes en QR-codes automatisch tijdens de verwerking. Schakel haar in wanneer uw documenten bruikbare codes bevatten.
+* **Barcode Assignment**: laat een beoordelaar tijdens de validatie gedecodeerde barcodewaarden met de hand aan velden toewijzen. Ze heeft extractie nodig om de code eerst te detecteren en maakt de verwerking niet touchless.
+* **Split Document on Barcode**: splitst één geüpload bestand op scheidingspagina's in afzonderlijke documenten. Gebruik haar alleen wanneer de scheidingscodes betrouwbaar zijn.
 
-### Voorbeeld 3: Uitzoeken waarom iets niet gebeurt
+### Voorbeeld: uitzoeken waarom iets niet gebeurt
 
-U vraagt **"Waarom is de bestelafstemming niet actief?"**
+U vraagt **"Why isn't PO matching active?"**
 
-<figure><img src="../../../.gitbook/assets/settings-assistant-answer-po-matching-nl.png" alt="De assistent toont de huidige waarde van elke instelling voor PO-matching"><figcaption><p>Bij een "waarom"-vraag leest de assistent uw configuratie en toont elke instelling met haar <strong>Current</strong>-waarde.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-assistant-answer-po-matching-nl.png" alt="De assistent toont de huidige waarde van elke PO-matching-instelling"><figcaption><p>Bij een "waarom"-vraag leest de assistent uw configuratie en toont elke instelling met haar <strong>Current</strong>-waarde.</p></figcaption></figure>
 
-De assistent leest de instellingen van uw organisatie en meldt wat hij heeft gevonden. In dit voorbeeld staat PO-matching **On** voor alle vier de documenttypen, en de instelling **Auto export if PO matched 100%** staat **Off**, dus automatische matching en export draaien niet. Elke kaart toont **Current: On / Off** en een knop **Open setting**, zodat u het meteen kunt oplossen.
+In dit voorbeeld staat PO Matching **On** voor alle vier de documenttypen en staat de instelling **Auto export if PO matched 100%** **Off**, dus automatisch matchen en exporteren worden niet uitgevoerd. Elke kaart toont **Current: On / Off** en een knop **Open setting**, zodat u het direct kunt oplossen. Voor de matchingregels en toleranties zie [Matchingregels voor inkooporders](../global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md). Om te zien waarom documenten van een leverancier niet matchen, opent u [Touchless Intelligence: PO Matching Diagnosis](../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
-### Voorbeeld 4: PO-matching
+### Voorbeeld: aangepaste validatieregels
 
-U opent **Settings → Document Types** en vraagt **"Is PO matching active for invoices?"** (deze vraag is ook een van de drie suggesties op die pagina).
+Op **Settings → Document Types → Custom Validation Rules** stelt het paneel vragen voor die bij die pagina passen, zoals **Which validation rules exist for this document type?** en **What happens when a validation rule fails?**
 
-<figure><img src="../../../.gitbook/assets/settings-assistant-in-document-types-po-matching-nl.png" alt="De pagina Documenttypen in Instellingen met de Settings Assistant rechts, die antwoordt dat PO-matching aan staat voor facturen en drie gerelateerde instellingen toont"><figcaption><p>De pagina <strong>Document Types</strong> met de assistent rechts. Het antwoord zegt <strong>PO Matching is active for invoices in your organisation</strong> en toont drie gerelateerde instellingen: <strong>PO Matching</strong> (Current: On), de <strong>PO match rules</strong> en <strong>Auto export if PO matched 100%</strong> (Current: Off).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-assistant-in-custom-validation-rules-nl.png" alt="De pagina Custom Validation Rules met de regellijst in het midden en de Settings Assistant met drie voorgestelde vragen rechts"><figcaption><p>De pagina <strong>Custom Validation Rules</strong> met de assistent aan de rechterkant.</p></figcaption></figure>
 
-De assistent leest de instelling voor het documenttype en voegt de instellingen toe die erbij horen. In dit voorbeeld staat matching aan, maar automatische export na een match van 100 % staat uit, dus gematchte facturen wachten nog op een persoon. Elke kaart heeft een knop **Open setting**.
-
-* Voor de **matchingregels en toleranties** gebruikt u de pagina [Regels voor het Matchen van Inkooporders](../global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
-* Om te zien **waarom documenten van een leverancier niet matchen**, opent u [Touchless Intelligence: PO-matchingdiagnose](../../touchless-po-matching-diagnosis.md). Die toont de reden, de getroffen documenten en de beslisstroom.
-
-### Voorbeeld 5: Veldvalidatie (aangepaste validatieregels)
-
-Op de pagina **Settings → Document Types → Custom Validation Rules** begroet het paneel u voor deze pagina en stelt het drie vragen voor.
-
-<figure><img src="../../../.gitbook/assets/settings-assistant-in-custom-validation-rules-nl.png" alt="De pagina Custom Validation Rules in Instellingen met de regellijst in het midden en de Settings Assistant met drie voorgestelde vragen rechts"><figcaption><p>De pagina <strong>Custom Validation Rules</strong> met de assistent rechts. De lijst met regels staat in het midden, de drie suggesties van het paneel zijn: <strong>Which validation rules exist for this document type?</strong>, <strong>How do I create a new validation rule?</strong> en <strong>What happens when a validation rule fails?</strong></p></figcaption></figure>
-
-Gebruik de assistent hier om de juiste instelling te **vinden** en om te leren wat een regel doet. Om een regel te **maken of te wijzigen**, werkt u op de pagina zelf: zie [Aangepaste validatieregels](../global-settings/document-types/custom-validation-rules.md) en [Een aangepaste validatieregel dupliceren](../global-settings/document-types/duplicate-a-custom-validation-rule.md). Als de assistent een regel voor u aanmaakt, wordt de regel altijd **inactief** aangemaakt, en schakelt u haar zelf in.
-
-{% hint style="info" %}
-Verwar **Custom Validation Rules** (regels voor de velden van een documenttype) niet met **E-Invoice Validation** (de controle van XRechnung-, ZUGFeRD- en Factur-X-bestanden). Het zijn twee verschillende pagina's.
-{% endhint %}
-
-### Voorbeeld 6: Meer vragen om te proberen
-
-* "Welk AI-model wordt voor extractie gebruikt?"
-* "Is het splitsen van documenten op barcodes voor ons actief?"
-* "Hoe deactiveer ik een gebruiker?"
-* "Where do I set how long documents are kept?"
-* "Which settings affect the touchless rate?"
-* "Show me a screenshot of the supplier portal settings."
-
-{% hint style="info" %}
-Als een vraag buiten het gebied van de instellingen valt, of de assistent er niets over vindt in de DocBits-informatie waarover hij beschikt, zegt hij dat. Een vraag over iets dat geen instelling is, levert bijvoorbeeld *I can't find anything about … in the DocBits information available here* op, samen met een link naar de dichtstbijzijnde pagina. Hij gokt niet.
-{% endhint %}
+Gebruik de assistent hier om de juiste instelling te vinden en te leren wat een regel doet. Om een regel aan te maken of te wijzigen, werkt u op de pagina zelf: zie [Aangepaste validatieregels](../global-settings/document-types/custom-validation-rules.md) en [Een aangepaste validatieregel dupliceren](../global-settings/document-types/duplicate-a-custom-validation-rule.md). Verwar **Custom Validation Rules** (regels voor de velden van een documenttype) niet met **E-Invoice Validation** (de controle van XRechnung-, ZUGFeRD- en Factur-X-bestanden).
 
 ### Links en schermafbeeldingen in antwoorden
 
-* Antwoorden kunnen **View documentation**-links bevatten. Ze verwijzen alleen naar docs.docbits.com en openen in een nieuw tabblad. Documentatielinks verschijnen wanneer de documentatiezoekfunctie beschikbaar is voor uw omgeving.
+* Antwoorden kunnen koppelingen **View documentation** bevatten. Ze verwijzen alleen naar docs.docbits.com en openen in een nieuw tabblad. Ze verschijnen wanneer de documentatiezoekopdracht voor uw omgeving beschikbaar is.
 * Antwoorden kunnen **schermafbeeldingen** uit de documentatie tonen. Klik op een miniatuur om die te vergroten.
 * **Copy answer** (het kleine kopieerpictogram naast een antwoord) kopieert de tekst.
 
+Valt een vraag buiten het gedeelte Instellingen, of vindt de assistent er niets over in de DocBits-informatie waarover hij beschikt, dan zegt hij dat (_I can't find anything about … in the DocBits information available here_) en verwijst hij naar de dichtstbijzijnde pagina. Hij raadt niet.
+
 ## Bevindingen: de assistent waarschuwt u
 
-Wanneer iets in uw configuratie niet meer werkt, verschijnt bovenaan het paneel een **rode kaart**. U hoeft niets te vragen. De assistent controleert opnieuw wanneer u het paneel opent en wanneer u terugkeert naar het browsertabblad.
+Wanneer iets in uw configuratie niet meer werkt, verschijnt er een **rode kaart** bovenaan het paneel. U hoeft niets te vragen. De assistent controleert opnieuw wanneer u het paneel opent en wanneer u terugkeert naar het browsertabblad.
 
-<figure><img src="../../../.gitbook/assets/settings-assistant-finding-expanded-nl.png" alt="Een uitgeklapte bevindingskaart met één mailbox die is uitgeschakeld na drie mislukte pogingen"><figcaption><p>Een uitgeklapte bevinding: de mailbox, de status (<strong>Switched off</strong>), het aantal mislukte pogingen en de reden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-assistant-finding-expanded-nl.png" alt="Een uitgeklapte bevindingenkaart met één mailbox die na drie mislukte pogingen is uitgeschakeld"><figcaption><p>Een uitgeklapte bevinding: de mailbox, zijn status (<strong>Switched off</strong>), het aantal mislukte pogingen en de reden.</p></figcaption></figure>
 
 Er zijn momenteel twee controles:
 
-| Controle | Titel van de kaart | Wat ze telt |
-| --- | --- | --- |
-| E-mailimport | "Email import: 1 mailbox affected" / "Email import: 3 mailboxes affected" | Mailboxen met mislukte aanmeldingen |
-| FTP-import | "FTP import: 1 connection affected" / "FTP import: 2 connections affected" | Verbindingen met mislukte verbindings- of aanmeldpogingen |
+| Controle | Titel van de kaart | Wat wordt geteld |
+|---|---|---|
+| E-mailimport | "Email import: 1 mailbox affected" | Mailboxen met mislukte aanmeldingen |
+| FTP-import | "FTP import: 2 connections affected" | Verbindingen met mislukte verbindings- of aanmeldpogingen |
 
 Elke kaart heeft drie knoppen:
 
-* **Show errors** (daarna **Hide**): toont de getroffen mailboxen of verbindingen, maximaal tien, met de status (**Switched off** of **Retrying**), het aantal mislukte pogingen en de reden.
-* **Open import settings**: opent **Settings → Import**.
-* **Help me fix this**: start een chat. De assistent stelt zichzelf de vraag "My email import has stopped working. Can you help me fix it?" en loopt met u de reden door.
+* **Show errors** (daarna **Hide**) toont maximaal tien getroffen mailboxen of verbindingen met de status (**Switched off** of **Retrying**), het aantal mislukte pogingen en de reden.
+* **Open import settings** opent **Settings → Import**.
+* **Help me fix this** start een chat waarin de assistent u door de reden heen leidt.
 
-De samenvattingsregel vertelt u hoe erg het is:
-
-| Samenvattingsregel | Betekenis |
-| --- | --- |
-| *Switched off: nothing is being imported from here.* | Alle getroffen mailboxen zijn uitgeschakeld. Er komt niets binnen. |
-| *Still being retried, but imports are probably failing.* | DocBits blijft proberen, maar de aanmelding werkt niet. |
-| *1 switched off, 2 still being retried.* | Een mix van beide. |
+De samenvattingsregel geeft aan hoe ernstig het is: _Switched off: nothing is being imported from here._ betekent dat er niets binnenkomt; _Still being retried, but imports are probably failing._ betekent dat DocBits het blijft proberen maar de aanmelding niet werkt; een combinatie van beide wordt getoond als bijvoorbeeld _1 switched off, 2 still being retried._
 
 ### Redenen die u kunt zien
 
-De assistent vertaalt de technische fout naar een van deze redenen:
-
-| Getoonde reden | Wat te doen |
-| --- | --- |
-| Sign-in blocked by policy (bijvoorbeeld basisverificatie uitgeschakeld, of een app-wachtwoord/MFA is vereist) | Vraag uw mailbeheerder om een app-wachtwoord of zet de mailbox over op moderne verificatie |
-| Sign-in rejected (controleer gebruikersnaam en wachtwoord) | Het wachtwoord is gewijzigd. Voer het nieuwe in bij de importinstellingen |
+| Getoonde reden | Wat u doet |
+|---|---|
+| Sign-in blocked by policy (bijvoorbeeld basisauthenticatie uitgeschakeld, of een app-wachtwoord/MFA is vereist) | Vraag uw mailbeheerder om een app-wachtwoord of schakel de mailbox over op moderne authenticatie |
+| Sign-in rejected (check username and password) | Het wachtwoord is gewijzigd. Voer het nieuwe in bij de importinstellingen |
 | Mailbox or path not found | De mailbox is hernoemd of verwijderd. Controleer het adres of de map |
 | Server not reachable | Controleer de servernaam en uw firewall |
 | Timeout while connecting | De server is traag of geblokkeerd. Probeer het later opnieuw |
@@ -150,80 +110,68 @@ De assistent vertaalt de technische fout naar een van deze redenen:
 
 ### Een falende verbinding uitschakelen of verwijderen
 
-In een uitgeklapte rij kunt u **Switch off** (alleen getoond als de verbinding nog aan staat) of **Delete** gebruiken. Beide volgen dezelfde veilige stroom:
-
-1. U klikt op de knop. De assistent vraagt *Switch off (name)? Nothing will be imported from this mailbox until it is switched on again.* of *Delete (name)? It is removed permanently and cannot be undone.*
-2. U bevestigt met **Yes, switch off** of **Yes, delete**, of u klikt op **Cancel**.
-3. De resultaatregel verschijnt: *(name) was switched off.* met een knop **Undo**. Een verwijderde verbinding heeft geen **Undo**, omdat verwijderen definitief is.
-
-Als iemand anders de mailbox intussen heeft gewijzigd, ziet u *This mailbox was changed in the meantime. Please check it and try again.* Er wordt niets gewijzigd.
+In een uitgeklapte rij kunt u **Switch off** (alleen getoond zolang de verbinding aan staat) of **Delete** gebruiken. Beide vragen eerst om bevestiging. Na **Switch off** verschijnt een resultaatregel met een knop **Undo**. **Delete is permanent**: _It is removed permanently and cannot be undone_, en de resultaatregel heeft geen **Undo**. Als iemand anders de mailbox intussen heeft gewijzigd, ziet u _This mailbox was changed in the meantime. Please check it and try again._ en wordt er niets gewijzigd.
 
 ## Instellingen veilig wijzigen
 
-De assistent wijzigt nooit zelf iets. Elke wijziging volgt dezelfde vier stappen:
+De assistent wijzigt nooit iets uit zichzelf. Elke wijziging volgt dezelfde stappen:
 
-1. **Preview**: u ziet de instelling, haar bereik (**Organization**) en de waarde **current → proposed**. Er is nog niets opgeslagen.
+1. **Voorbeeld**: u ziet de instelling, haar bereik (**Organization**) en de waarde **current → proposed**. Er is nog niets opgeslagen.
 2. **Uw bevestiging**: u klikt op **Confirm** (of **Yes**). Alleen een organisatiebeheerder kan dit doen.
-3. **Resultaatregel**: de chat toont **Changed: (setting) → (value)**.
-4. **Undo**: met een knop met aftelling ("14 min left") kunt u de wijziging terugdraaien. De wijziging wordt ook in het logboek vastgelegd.
+3. **Resultaatregel**: de chat toont **Changed: (instelling) → (waarde)**.
+4. **Undo**: waar een wijziging ongedaan kan worden gemaakt, kunt u met een knop met aftelling (bijvoorbeeld "14 min left") de wijziging binnen 15 minuten terugdraaien. De wijziging wordt ook in het logboek vastgelegd.
 
-**Voorbeeld (illustratief).** Een aanbevelingskaart voor een instelling die de assistent mag schrijven, toont een knop **Apply** naast **Open setting**. Stel dat de kaart over **Auto export if PO matched 100%** gaat. U klikt op **Apply**. Het dialoogvenster **Apply this change?** toont *Current: Off → Proposed: On*. U klikt op **Confirm**. Er verschijnt een melding **Setting updated.** met een knop **Undo**. Als u binnen ongeveer 15 minuten een fout opmerkt, klikt u op **Undo** en is de oude waarde terug. Kaarten zonder knop **Apply** zijn alleen voor navigatie: gebruik **Open setting** en wijzig de waarde zelf.
+Is de waarde gewijzigd sinds u het venster opende, dan ziet u _This setting changed since you opened this dialog. Preview it again._ en wordt niets toegepast.
 
-Als de waarde is veranderd sinds u het dialoogvenster opende, ziet u *This setting changed since you opened this dialog. Preview it again.* en wordt er niets toegepast.
+**Voorbeeld (ter illustratie).** Een aanbevelingskaart voor **Auto export if PO matched 100%** toont een knop **Apply** naast **Open setting**. U klikt op **Apply**; het venster **Apply this change?** toont _Current: Off → Proposed: On_; u klikt op **Confirm**; **Setting updated.** verschijnt met een knop **Undo**. Kaarten zonder knop **Apply** zijn alleen voor navigatie: gebruik **Open setting** en wijzig de waarde zelf.
 
 ### Wat de assistent kan wijzigen
 
-| Wijziging | Voorbeeldverzoek (illustratief) |
-| --- | --- |
-| Een enkele organisatie-instelling (**Apply** bij een aanbeveling) | "Switch on automatic PO match and export" |
-| Documenttypen aan of uit | "Deactivate document type Delivery Note" |
-| Een toegangsgroep hernoemen | "Rename the group Buyers to Purchasing" |
-| Zoekmodus van een opzoekveld (Auto of Manual) | "Search suppliers manually instead of automatically" |
-| Een veld verwijderen | "Delete the field Cost Center" |
-| Een inactieve validatieregel uit een catalogus aanmaken | Open de pagina **Custom Validation Rules** en beschrijf de controle |
-| Een inactieve transformatieregel aanmaken | "Create a rule that removes dashes from the supplier VAT number" |
-| Een importverbinding uitschakelen of verwijderen | Gebruik de knoppen in de bevindingskaart |
+| Wijziging | Voorbeeldverzoek (ter illustratie) |
+|---|---|
+| Een enkele organisatie-instelling (**Apply** bij een aanbeveling) | "Schakel automatische PO-match en export in" |
+| Documenttypen aan of uit | "Deactiveer documenttype Delivery Note" |
+| Een toegangsgroep hernoemen | "Hernoem de groep Buyers naar Purchasing" |
+| Zoekmodus van een opzoekveld (Auto of Manual) | "Zoek leveranciers handmatig in plaats van automatisch" |
+| Een veld verwijderen | "Verwijder het veld Cost Center" |
+| Een inactieve validatieregel uit een catalogus aanmaken | Open **Custom Validation Rules** en beschrijf de controle |
+| Een inactieve transformatieregel aanmaken | "Maak een regel die streepjes uit het btw-nummer van de leverancier verwijdert" |
+| Een importverbinding uitschakelen of verwijderen | Gebruik de knoppen in de bevindingenkaart |
+
+Het uitschakelen van een documenttype, het verwijderen van een veld en het verwijderen van een importverbinding raken de live verwerking. Controleer het voorbeeld tweemaal. Het verwijderen van een importverbinding kan niet ongedaan worden gemaakt en ga er bij de andere wijzigingen niet van uit dat **Undo** wordt aangeboden.
 
 ### Regelconcepten
 
-Als u om een **transformatieregel** vraagt, toont de assistent eerst een **Rule preview**:
+Als u om een **transformatieregel** vraagt, toont de assistent eerst een **Rule preview**: de naam van de regel en een duidelijke zin ("Remove dashes from the supplier VAT number"), het doel (kopveld, kolom van een tabel, rijen van een tabel, documentattribuut) en een test op voorbeelddocumenten, bijvoorbeeld **Applies to 4 of 5 samples** (de aantallen zijn een voorbeeld), waarbij elk document is gemarkeerd als **Applies**, **Does not apply** of **Applies, no change**.
 
-* de naam van de regel en een gewone zin ("Remove dashes from the supplier VAT number"),
-* het doel (headerveld, kolom van een tabel, rijen van een tabel, documentattribuut),
-* een test op voorbeelddocumenten: **Applies to 4 of 5 samples**, waarbij elk document is gemarkeerd als **Applies**, **Does not apply** of **Applies, no change**.
-
-Met **Create rule** slaat u de regel op. De regel wordt **inactief** aangemaakt: u activeert haar zelf na controle. U kunt het aanmaken **15 minuten** lang ongedaan maken. Daarna verwijdert u de regel in de regellijst. Via de assistent kunnen maximaal **10 regels per uur** worden aangemaakt.
+Met **Create rule** slaat u haar op. De regel wordt **inactief** aangemaakt: u activeert haar zelf na controle. U kunt het aanmaken 15 minuten lang ongedaan maken; daarna verwijdert u de regel in de regellijst.
 
 ## Uitlegvideo's
 
-Op geselecteerde pagina's (momenteel **Layouts**, **Users** en **Sub-Organizations**) biedt de assistent **Watch video explanation** aan. De video wordt in het paneel afgespeeld, heeft ondertitels en een transcript (**Show transcript**), en gebruikt uw taal wanneer er een versie bestaat.
+Op bepaalde pagina's (momenteel **Layouts**, **Users** en **Sub-Organizations**) biedt de assistent **Watch video explanation**. De video wordt in het paneel afgespeeld, heeft ondertitels en een transcript (**Show transcript**) en gebruikt uw taal wanneer er een versie bestaat.
 
 ## Limieten en meldingen
 
+Een vraag kan maximaal 4000 tekens bevatten, een gesprek bewaart de laatste 50 beurten in uw browser en er kunnen per uur maximaal 10 regels via de assistent worden aangemaakt.
+
 | Melding | Betekenis |
-| --- | --- |
-| Too many requests. Please wait a moment. | U hebt snel veel vragen gestuurd. **Retry** wordt actief na een korte wachttijd. |
+|---|---|
+| Too many requests. Please wait a moment. | U hebt snel veel vragen verzonden. **Retry** wordt na een korte wachttijd actief. |
 | Available to administrators only. | Uw account is geen organisatiebeheerder. |
-| The assistant is temporarily unavailable. | Probeer het over een paar minuten opnieuw. |
+| The assistant is temporarily unavailable. | Probeer het over enkele minuten opnieuw. |
 | The assistant is taking too long to respond. | Het antwoord is niet op tijd begonnen. Klik op **Retry**. |
 | Something went wrong. Please try again. | Een algemene fout. De **Error ID** kan voor support worden gekopieerd. |
 | The assistant is being set up | De functie is nog niet beschikbaar in uw omgeving. |
 | You've switched organizations — this response no longer applies here. | U hebt van organisatie gewisseld terwijl een antwoord of een wijziging openstond. |
 
-Een gesprek bewaart de laatste 50 beurten in uw browser. Een vraag kan maximaal 4000 tekens bevatten.
-
 ## Tips
 
-* Vraag **één ding tegelijk**. "Where is the email import and is it on?" werkt beter als twee vragen.
-* Gebruik de **paginabegroeting**. De drie vragen zijn geschreven voor de pagina waarop u zich bevindt, en ze zijn de snelste start.
-* Zeg **wat u wilt bereiken**, niet de naam van een instelling. "I want invoices to be exported without anyone looking at them" vindt de juiste instellingen.
-* Controleer het **voorbeeld** voordat u bevestigt, vooral de waarden **current → proposed**.
-* Weet u het niet zeker? Gebruik **Open setting** en bekijk de pagina. De assistent verbergt nooit waar een instelling staat.
+* Vraag om **één ding tegelijk**. "Waar is de e-mailimport en staat hij aan?" werkt beter als twee vragen.
+* Zeg **wat u wilt bereiken**, niet de naam van een instelling. "Ik wil dat facturen zonder dat iemand ernaar kijkt worden geëxporteerd" vindt de juiste instellingen.
+* Niet zeker? Gebruik **Open setting** en bekijk de pagina.
 
 ## Gerelateerde pagina's
 
-* [Settings Assistant: inschakelen](README.md)
-* [Analyse-dashboard](../../analytics-dashboard.md)
+* [Settings Assistant](README.md)
+* [Analytics Dashboard](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
-
-<!-- Source notes (not shown): the assistant answers for custom validation rules and for PO tolerance / "why not matched" questions are weak on dev (tracked in the CORE project, CORE-6433), so this page shows only the greeting for validation and the PO matching status answer. Re-test and add answer screenshots after the fix. facts read from the doc2app code on dev (SettingsAssistant, AssistantChat components) and checked in the dev UI on 14 Oct 2026. "Fast tier, no organisation switch" and "documentation search not configured on Sandbox yet" come from the feature team (CORE-6379). Strings for the apply/action cards not verified in the UI are described, not quoted. -->

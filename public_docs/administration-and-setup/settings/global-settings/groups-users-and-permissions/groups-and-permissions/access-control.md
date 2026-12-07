@@ -4,10 +4,10 @@
 
 访问控制针对单个**组**（角色）精确定义其成员可以执行的操作，包括**文档类型级别**（他们可以查看哪些文档类型以及可以执行哪些操作）和**字段级别**（他们可以读取或编辑哪些具体字段）。
 
-权限始终按**组**评估。用户会继承其所属所有组的权限。
+权限始终按**组**评估。用户会继承其所属所有组的权限；如果多个组对同一操作设置了不同级别，则以**最高**权限为准。
 
 {% hint style="info" %}
-只有启用 **Groups & Permissions**（组与权限）系统后，才会强制执行访问控制（请参阅[激活权限](activating-permissions.md)）。**管理员始终不受访问控制限制**，无论此页面上的设置如何，都可以查看和执行所有操作。
+只有启用 **Groups & Permissions**（组与权限）系统后，才会强制执行访问控制（请参阅[激活权限](activating-permissions.md)）。**管理员始终不受访问控制限制**，无论此页面上的设置如何，都可以查看和执行所有操作。如果用户看不到或无法执行本应可以的操作，请参阅[故障排查](troubleshooting.md)。
 {% endhint %}
 
 每个组都可以配置以下内容：
@@ -18,21 +18,19 @@
 
 ## 激活
 
-1. 转到 **Settings**（设置）。
-2. 选择 **Document Processing**（文档处理）。
-3. 选择 **Module.**（模块）。
-4. 启用滑块以激活 **Access Control**（访问控制）。
-
-<!-- Obsolete illustration retired: Retire an obsolete English menu/scope/example illustration. Complete access-scope and field-permission explanations remain; the native matrix is shown separately without claiming hidden policy values. -->
+访问控制是 Groups & Permissions 系统的一部分。请使用 **设置 → 组织与访问权限 → 组和权限** 页面顶部的开关 **Activate/de-activate Groups & Permissions** 将其开启。它没有第二个开关。参见[激活权限](activating-permissions.md)。
 
 ## 打开组的访问控制
 
-1. 转到 **Settings**。
-2. 在 **Organization & Access** 下选择 **Groups and Permissions**。
-3. 要管理某个组（例如 PROCUREMENT\_DIRECTOR）的权限，请点击屏幕右侧的三个点。
-4. 选择 **管理访问控制**。
+1. 打开 **设置 → 组织与访问权限 → 组和权限**。
+2. 在组导航中，打开要配置的组（例如 PROCUREMENT\_DIRECTOR）的 **⋮** 菜单。
+3. 选择 **Manage Access Control**。
 
 <!-- Obsolete illustration retired: Retire an obsolete English menu/scope/example illustration. Complete access-scope and field-permission explanations remain; the native matrix is shown separately without claiming hidden policy values. -->
+
+## 访问控制页面
+
+页面以组名称为标题，并带有返回 **Groups and Permissions** 的箭头，以及用于保存矩阵的 **Save** 按钮。
 
 ## 如何评估权限
 
@@ -47,7 +45,7 @@
 
 矩阵中的每一行代表一种文档类型（发票、贷项通知单、采购订单等）。
 
-第一列是**启用 / 禁用**切换开关。将其禁用后，该组将完全无法使用此文档类型 — 此类型会从他们的仪表板中消失。启用后，七个操作列即可编辑。
+**Access** 列显示一个徽章，**ENABLED** 或 **Disabled**，点击即可切换。将其禁用后，该组将完全无法使用此文档类型 — 此类型会从他们的仪表板中消失，并且该行显示为灰色。启用后，七个操作列即可编辑。新建的或尚未配置的文档类型起初为 Disabled，且为 **No Access**。每个列标题都有一个 (i) 提示，用于说明该操作。
 
 | 操作 | 控制该组是否可以… |
 |--------|----------------------------------|
@@ -58,6 +56,8 @@
 | **Mass Update**（批量更新） | 一次对多个文档应用批量更新。 |
 | **First Approval**（首次审批） | 授予第一级审批。 |
 | **Second Approval**（二级审批） | 授予第二级审批。 |
+
+最后一行 **Unclassified** 涵盖尚无文档类型的文档。它始终处于启用状态，只提供 **Everyone** 和 **Owner**（默认为 **Owner**），并且没有审批列。
 
 <figure><img src="../../../../../.gitbook/assets/site-complete-access-control-matrix-zh.png" alt="中文访问控制矩阵的列结构。AI_TEST_ACL 是测试组标识；权限范围和字段数据已隐藏，不能据此判断某个用户的有效权限。"><figcaption><p>中文访问控制矩阵的列结构。AI_TEST_ACL 是测试组标识；权限范围和字段数据已隐藏，不能据此判断某个用户的有效权限。</p></figcaption></figure>
 
@@ -79,11 +79,11 @@
 
 <!-- Obsolete illustration retired: Retire an obsolete English menu/scope/example illustration. Complete access-scope and field-permission explanations remain; the native matrix is shown separately without claiming hidden policy values. -->
 
-### 审批还需要编辑权限
+### 审批还需要编辑权限 <a href="#approval-also-needs-edit" id="approval-also-needs-edit"></a>
 
 审批文档时，后台会触发**两个操作**：DocBits 先**Save**文档，然后将其状态更改为已审批。保存步骤需要**Edit**权限，因此这两种权限是关联的。
 
-如果用户只获得 **First Approval**（首次审批）或 **Second Approval**（二级审批）权限，*却没有* **Edit**（编辑）权限，那么保存步骤会触发权限错误，用户也就无法审批该文档。
+如果用户只获得 **First Approval**（首次审批）或 **Second Approval**（二级审批）权限，*却没有* **Edit**（编辑）权限，那么保存步骤可能会触发权限错误，用户也就可能无法审批该文档。
 
 {% hint style="warning" %}
 授予 **First Approval**（首次审批）或 **Second Approval**（二级审批）权限时，也要为同一文档类型授予 **Edit**（编辑）和 **View**（查看）权限。仅授予审批权限是不够的。
@@ -91,13 +91,13 @@
 
 ## 字段级权限
 
-点击某个文档类型的行，即可在下方打开 **Field Permissions**（字段权限）面板。字段按选项卡分类（例如 *Table columns*（表格列）、*Invoice details*（发票详细信息）、*Payment details*（付款详细信息）、*Tax rates & Amounts*（税率和金额））。每个字段都有自己的访问级别：
+点击已启用文档类型的名称，即可在下方打开 **Field Permissions**（字段权限）面板。该面板有自己的 **Save** 和一个 **Close** 按钮；页面顶部的 **Save** 只保存上方的矩阵，因此两者都更改后请分别保存。字段默认为 **Read/Write**。字段按选项卡分类（例如 *Table columns*（表格列）、*Invoice details*（发票详细信息）、*Payment details*（付款详细信息）、*Tax rates & Amounts*（税率和金额））。每个字段都有自己的访问级别：
 
 | 级别 | 对字段的影响 |
 |-------|---------------------|
 | **Read/Write**（读写） | 字段可见，**并且**可以编辑。 |
 | **Read Only**（只读） | 字段可见，但**无法编辑**（显示为灰色）。 |
-| **Approval**（审批） | 字段可以编辑，但更改必须经过**审批工作流**才能应用。 |
+| **Approval**（审批） | 该字段被标记为需要审批。 |
 | **No Access**（无访问权限） | 字段会被**完全隐藏** — 用户始终看不到该字段。 |
 
 {% hint style="info" %}
@@ -114,7 +114,7 @@
 
 | 操作 | 范围 |
 |--------|-------|
-| Enabled（已启用） | ✅ 开 |
+| Enabled（已启用） | 开 |
 | List（列表） | Everyone（所有人） |
 | View（查看） | Everyone（所有人） |
 | Edit（编辑） | Owner & Assignee（所有者与受派人） |
@@ -135,21 +135,21 @@
 
 **Maria（INV-4711 的所有者*和*受派人）：**
 
-* ✅ 在仪表板列表中看到 INV-4711（*List = Everyone*）。
-* ✅ 打开该发票（*View = Everyone*）。
-* ✅ 编辑供应商名称和行项目（*Edit = Owner & Assignee — 她是所有者*）。
-* 🔒 可以看到 `TOTAL_AMOUNT`，但该字段显示为灰色，她无法更改（*Read Only*）。
-* 🚫 完全看不到 `CUSTOMER_DISCOUNT` 字段（*No Access*）。
-* 🚫 **Delete**（删除）按钮已隐藏（*Delete = No Access — 组内无人可以删除*）。
-* ✅ 可以授予**首次审批**（*First Approval = Assignee — 她是受派人*）。
+* 在仪表板列表中看到 INV-4711（*List = Everyone*）。
+* 打开该发票（*View = Everyone*）。
+* 编辑供应商名称和行项目（*Edit = Owner & Assignee — 她是所有者*）。
+* 可以看到 `TOTAL_AMOUNT`，但该字段显示为灰色，她无法更改（*Read Only*）。
+* 完全看不到 `CUSTOMER_DISCOUNT` 字段（*No Access*）。
+* **Delete**（删除）按钮已隐藏（*Delete = No Access — 组内无人可以删除*）。
+* 可以授予**首次审批**（*First Approval = Assignee — 她是受派人*）。
 
 **Tom（同属此组，但他*没有*上传 INV-4711，而且该发票也*没有*指派给他）：**
 
-* ✅ 在列表中看到该发票，并且 ✅ 可以打开（*List & View = Everyone*）。
-* 🚫 无法编辑任何内容 — 文档以**Read Only**方式打开（*Edit = Owner & Assignee — Tom 两者都不是*）。
-* 🔒 / 🚫 看到的字段可见性与 Maria 完全相同：`TOTAL_AMOUNT` 已锁定，`CUSTOMER_DISCOUNT` 已隐藏（*字段规则适用于整个组*）。
-* 🚫 无法授予首次审批（*First Approval = Assignee — Tom 不是受派人*）。
-* 🚫 无法删除（*No Access*）。
+* 在列表中看到该发票，并且可以打开（*List & View = Everyone*）。
+* 无法编辑任何内容 — 文档以**Read Only**方式打开（*Edit = Owner & Assignee — Tom 两者都不是*）。
+* 看到的字段可见性与 Maria 完全相同：`TOTAL_AMOUNT` 已锁定，`CUSTOMER_DISCOUNT` 已隐藏（*字段规则适用于整个组*）。
+* 无法授予首次审批（*First Approval = Assignee — Tom 不是受派人*）。
+* 无法删除（*No Access*）。
 
 **此示例说明**
 

@@ -6,13 +6,13 @@
 
 ## 前提条件
 
-必须在 **Settings → Module → Dashboards & Analytics → Full text search** 中激活 Fulltext Search 模块。如果未启用该模块，对话框会提供三个操作:
+必须在 **Settings → Document Processing → Module → Dashboards & Analytics → Full text search** 中激活 Fulltext Search 模块。如果未启用该模块，对话框会提供三个操作:
 
 * **Help (?)** — 在更改任何设置之前，在新标签页中打开全文搜索文档。
 * **Go to Modules** — 打开 Dashboards & Analytics 模块设置以检查配置。
 * **Enable Now** — 打开订阅对话框。在启用模块之前，请检查并确认该对话框；仅点击此按钮不会启用它。
 
-模块激活后，设置页面本身才可用。
+模块激活后，设置页面本身才可用。您可以在 **Settings → System & Administration** 下找到它，名为 **Fulltext Search Settings**，位于 **System Licenses** 下方。
 
 ## 页面布局
 
@@ -27,7 +27,7 @@ Documents 标签页涵盖与索引已处理文档相关的所有内容:
 * **Reindex actions** — 启动完整或增量重新索引。重新索引运行期间，您可以看到实时进度（每分钟文档数、预计剩余时间）、当前流状态以及最近一次失败（如有）。
 * **Sync diagnostics** — 当索引似乎与底层文档存储不同步时，按需运行诊断。
 
-<mark>重新索引是非破坏性的——在新索引重建期间，现有搜索继续工作。</mark>
+重新索引是非破坏性的：在新索引重建期间，现有搜索继续工作。
 
 ### ERP 标签页
 

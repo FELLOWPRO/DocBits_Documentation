@@ -1,35 +1,30 @@
 # 身份服务提供商配置
 
-配置身份服务提供商（IdP）以与 DocBits 集成，需要执行几个特定步骤。以下是操作指南：
+**Identity Service Provider Settings** 用于告知 DocBits 由哪个身份提供商（IdP）为您的用户登录。请在 IdP 中注册 DocBits 之后再进行配置，因为此处所需的 IdP 元数据文件只有在注册之后才能获得。该部分适用于每个 SAML 提供商，例如 Microsoft Entra ID 或 Infor OS Portal。
 
-<figure><img src="../../../../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+**位置：** 设置 → 系统与管理 → 集成和单点登录 → Identity Service Provider Settings。您需要管理员权限。
 
-**访问 IdP 配置界面**
+<figure><img src="../../../../.gitbook/assets/image (199).png" alt="Identity Service Provider Settings：Tenant ID 字段、带有 Import 按钮的 Upload file 行和 Configure 按钮。"><figcaption><p>Identity Service Provider Settings：Tenant ID、元数据文件和 Configure。</p></figcaption></figure>
 
-* 以管理员身份登录身份服务提供商（IdP）。
-* 前往用于管理 SAML 集成的设置或配置界面。
+## 字段
 
-**输入租户 ID：**
+| 字段 | 输入内容 |
+| --- | --- |
+| **Tenant ID** | 您的身份提供商的租户标识符，例如 Microsoft 租户 ID 或 Infor 租户 ID。 |
+| **Upload file** | 从您的身份提供商导出的 SAML 元数据 XML。使用 **Import** 选择文件。 |
+| **Configure** | 将文件连同 Tenant ID 一起上传并保存配置。 |
 
-* 找到可配置新 SAML 集成的部分。
-* 输入 DocBits 租户 ID。此 ID 用于向 IdP 标识您的 DocBits 账户，并支持两个系统之间的安全通信。
+## 步骤
 
-**导入所需文件：**
+1. 使用 **SSO Service Provider Settings** 中的值（Entity ID、SSO Url、SLO Url，或下载的服务提供商元数据）在您的身份提供商处注册 DocBits。
+2. 导出身份提供商的 SAML 元数据 XML。
+3. 在 DocBits 中输入 **Tenant ID**，使用 **Import** 选择 XML 文件，然后选择 **Configure**。仅有 Tenant ID 是不够的；请在选择 **Configure** 之前先选择文件。
+4. 使用一位已分配的用户测试登录。
 
-* DocBits 通常要求下载元数据或添加特定配置详细信息。请查阅 IdP 文档，了解所需步骤。
-* 下载 DocBits 元数据文件，或将其导入 IdP 的配置菜单。您也可以根据 IdP 支持的功能，手动输入所需的配置详细信息。
+请勿在此处上传 DocBits 服务提供商元数据。它描述的是 DocBits，而不是您的身份提供商。
 
-**配置集成设置：**
+{% hint style="warning" %}
+错误的 Tenant ID 或元数据文件可能导致用户无法通过 SSO 登录。配置和测试期间请保持管理员会话处于打开状态，并在通知所有人之前先用一位用户进行测试。
+{% endhint %}
 
-* 确保集成设置（例如 SSO URL、实体 ID 和 SAML 证书）正确无误。
-* 检查单点注销（SLO）URL 和其他必需参数是否配置正确。这些参数对于通过 SAML 顺利进行身份验证和注销至关重要。
-
-**验证配置：**
-
-* 仔细检查所有输入的信息是否正确，以及是否存在拼写错误或配置错误。
-* 运行测试，确保用户能够通过 SAML 成功登录 DocBits，并且单点注销功能正常运行。
-
-**安全注意事项：**
-
-* 确保安全处理所有传输的文件和配置详细信息，以避免数据泄露或未经授权的访问。
-* 防止未经授权的人员访问 SAML 证书和凭据等敏感信息，并将其存放在安全的位置。
+完整步骤请参阅 [Microsoft Entra SSO](configuring-single-sign-on-sso/sso-configuration/azure-sso.md) 和 [Infor OS Portal V2](configuring-single-sign-on-sso/sso-configuration/v2.md)。一般说明见[配置单点登录 (SSO)](configuring-single-sign-on-sso/README.md)和[常见问题排查](troubleshooting-common-issues.md)。

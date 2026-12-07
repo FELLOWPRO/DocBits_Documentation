@@ -146,6 +146,7 @@
 * [设置](administration-and-setup/settings/README.md)
   * [熟悉新版布局](administration-and-setup/settings/ui-redesign-guide.md)
   * [设置助手](administration-and-setup/settings/settings-assistant/README.md)
+    * [Settings Assistant：聊天可以做什么](administration-and-setup/settings/settings-assistant/settings-assistant-chat.md)
   * [全局设置](administration-and-setup/settings/global-settings/README.md)
     * [公司信息](administration-and-setup/settings/global-settings/company-information/README.md)
       * [公司偏好](administration-and-setup/settings/global-settings/company-information/company-preferences.md)

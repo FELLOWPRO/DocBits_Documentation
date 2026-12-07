@@ -1,6 +1,6 @@
 # WatchDog 配置
 
-本指南介绍如何在 DocBits 应用中配置 WatchDog 服务。所有配置均可直接在 **设置 → 文档处理 → WatchDog** 中管理。
+本指南介绍如何在 DocBits 应用中配置 WatchDog 服务。所有配置均可直接在 **设置 → System & Administration → Watchdog** 中管理。
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-zh.svg" alt="WatchDog 四个配置选项卡的功能。"><figcaption><p>WatchDog 四个配置选项卡的功能。</p></figcaption></figure>
 
@@ -74,7 +74,7 @@ WatchDog.exe -api YOUR_API_KEY
 | :--- | :--- |
 | **文件夹（监控器）** | 将 PDF + XML 导出到本地文件夹 |
 | **Infor IDM** | 上传到 Infor Document Management |
-| **Infor BOD** | 将 BOD XML 发送到 Infor LN/M3 |
+| **Infor BOD** | 将 BOD XML 发送到 Infor ERP / SAP |
 | **ION API** | 调用 Infor ION API 端点 |
 | **GLS840MI** | M3 批处理（通过 REST API） |
 | **REST API** | 使用 ION OAuth 身份验证发送到外部 API |

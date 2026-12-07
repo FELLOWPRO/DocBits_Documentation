@@ -6,6 +6,10 @@ DocBits 原属地设置说明：日期和数字格式的国家标准
 
 DocBits 擅长根据文档的地理来源调整文档布局，同时根据用户的浏览器设置统一货币格式等元素。下面介绍如何使用 Layout Builder（布局构建器）为美国和德国等不同来源自定义布局。
 
+{% hint style="info" %}
+本页介绍基于来源的构建器。它用于 **Manage Layouts** 已关闭的文档类型：文档类型卡片上的 **Layouts** 链接会打开 **Layouts & Selection Rules**，布局在此构建器中打开，左上角有一个来源选择器。如果 **Manage Layouts** 已开启，则由选择规则选择布局，来源只是众多条件之一；参见[布局选择规则](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md)。
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-zh.png" alt="带中文控件的布局构建器。"><figcaption><p>带中文控件的布局构建器。</p></figcaption></figure>
 
 ## **了解基于原属地的自定义**
@@ -20,7 +24,7 @@ DocBits 擅长根据文档的地理来源调整文档布局，同时根据用户
 
 ## **使用 Layout Builder（布局构建器）**
 
-* 选择原属地布局：在 Layout Builder（布局构建器）中，选择与文档来源相对应的基础布局。
+* 选择原属地布局：在 Layout Builder（布局构建器）中，使用左上角的选择器选择来源。这会加载该来源的布局；如果尚无布局，DocBits 会创建一个。如果存在未保存的更改，DocBits 会先询问。
 * 自定义字段：通过添加或移除字段来调整布局。例如，在美国布局中添加“City Tax”（城市税）。
 * 应用并测试：完成自定义后，将布局应用于文档并进行测试，确保准确无误。
 
@@ -34,7 +38,7 @@ DocBits 擅长根据文档的地理来源调整文档布局，同时根据用户
 
 ## 将默认布局应用于多个原属地
 
-如果要将默认布局应用于多个原属地，请点击 **将默认布局应用于来源**。
+如果要将默认布局应用于多个原属地，请选择构建器页眉中的 **Apply Default layout to Origins** 图标。
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-zh.png" alt="选择来源；已配置的来源名称保持不变。"><figcaption><p>选择来源；已配置的来源名称保持不变。</p></figcaption></figure>
 

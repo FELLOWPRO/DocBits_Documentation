@@ -1,5 +1,9 @@
 # Crypto-betalings-URIs (BIP21 / BIP321)
 
+{% hint style="info" %}
+Deze pagina is een naslag van de geëxtraheerde veldnamen, die in de API-respons van het document worden teruggegeven. Ze is vooral nuttig voor integratiepartners en voor het koppelen van velden in exports en validatie.
+{% endhint %}
+
 ## Overzicht
 
 Crypto-betalings-URIs zijn de informele maar breed geadopteerde standaard voor het coderen van cryptovaluta-betalingsverzoeken in QR-codes. DocBits herkent zowel **BIP21** (de oorspronkelijke Bitcoin-betalings-URI) als **BIP321** (de gemoderniseerde uitbreiding uit 2024), over de vijf meest voorkomende blockchains: **Bitcoin**, **Lightning Network**, **Zcash**, **Ethereum** en **Litecoin**.
@@ -8,11 +12,7 @@ Crypto-betalings-URIs zijn de informele maar breed geadopteerde standaard voor h
 
 Een crypto QR-payload is een URI met een schema (`bitcoin:`, `lightning:`, `zcash:`, `ethereum:`, `litecoin:`), een ontvangeradres en een reeks URL-achtige parameters. DocBits extraheert alle standaard BIP21-parameters (`amount`, `label`, `message`) en de nieuwere BIP321-uitbreidingen (`lightning=` betalingsfallback, `pj=` / `pjos=` payjoin-endpoints). Per BIP21-specificatie kunnen parameters met `req-`-prefix door consumers worden afgewezen als ze niet worden ondersteund — DocBits bewaart ze daarom in een apart veld (`crypto_required_params`) zodat clients zelf kunnen beslissen.
 
-#### Belangrijkste Voordelen
-
-* **Multi-chain-ondersteuning**: Bitcoin, Lightning, Zcash, Ethereum en Litecoin in één extractor.
-* **BIP21 + BIP321**: beide versies worden herkend; de versie wordt blootgesteld in de output.
-* **Schema is hoofdletterongevoelig**: `BITCOIN:` en `bitcoin:` worden identiek behandeld.
+Deze codes zijn alleen relevant als uw documenten ze daadwerkelijk bevatten; ze worden automatisch herkend en anders genegeerd.
 
 ***
 
@@ -64,17 +64,6 @@ Alle velden gebruiken de prefix `crypto_`:
 }
 ```
 
-***
+### Activeren
 
-### Hoe de Functie In te Schakelen
-
-Parsing van crypto-URIs wordt afgedekt door de algemene **Barcode / QR-Code Extractie** schakelaar — er is geen standaardspecifieke configuratie nodig.
-
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   * Gebruik de schuifregelaar om deze in te schakelen.
-
-Voor de volledige lijst van Betalings-QR-code standaarden, zie de [Overzichtspagina](./README.md).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).

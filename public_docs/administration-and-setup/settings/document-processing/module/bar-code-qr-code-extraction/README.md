@@ -6,7 +6,7 @@
 
 ## **Overzicht**
 
-Deze functie maakt automatische extractie van informatie mogelijk van **zowel barcodes als QR-codes** die in documenten zijn ingesloten. Het is een alles-of-niets instelling — inschakelen activeert de extractie voor beide typen.
+Deze module extraheert tijdens de verwerking informatie uit **barcodes en QR-codes** die in documenten zijn ingesloten. Eén schakelaar activeert de extractie voor beide soorten codes. De geëxtraheerde waarden kunnen worden gebruikt voor matching, validatie en export, om een waarde aan een veld toe te wijzen en om scans van meerdere pagina's in afzonderlijke documenten te splitsen.
 
 ## Hoe Barcode / QR-Code Extractie In te Schakelen
 
@@ -14,7 +14,7 @@ Volg deze stappen om de Barcode / QR-Code Extractie functie in te schakelen:
 
 1. **Navigeer naar Instellingen**:
    * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
+   * Selecteer **Documentverwerking** (zijbalkgroep **Documentverwerking**) en kies vervolgens **Module**.
 2. **Schakel de Functie In**:
    * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
    *   Gebruik de schuifregelaar om Barcode / QR-Code Extractie in te schakelen.
@@ -40,7 +40,7 @@ DocBits ondersteunt extractie van de volgende code typen:
 
 ## Betalings-QR-code Standaarden
 
-Naast de generieke QR-decodering herkent DocBits **zeven afzonderlijke betalings-QR-codestandaarden** en extraheert hun betalingsvelden automatisch in de API-respons van het document. Klanten hoeven deze QR-strings niet meer handmatig te decoderen — elke standaard levert een eigen veldprefix (bijv. `swissqr_*`, `girocode_*`), zodat de waarden rechtstreeks doorstromen naar matching, validatie en export.
+Naast de generieke QR-decodering herkent DocBits **zeven afzonderlijke betalings-QR-codestandaarden** en extraheert hun betalingsvelden automatisch in de API-respons van het document. Elke standaard levert een eigen veldprefix (bijvoorbeeld `swissqr_*`, `girocode_*`), zodat de waarden zonder handmatig decoderen beschikbaar zijn voor matching, validatie en export.
 
 | # | Standaard | Regio | Veldprefix | Typisch gebruik |
 |---|-----------|-------|------------|-----------------|
@@ -53,3 +53,19 @@ Naast de generieke QR-decodering herkent DocBits **zeven afzonderlijke betalings
 | 7 | [ZATCA Fatoora](zatca-fatoora.md) | Saoedi-Arabië | `zatca_*` | Verplicht op elke KSA-factuur |
 
 **Detectie is automatisch.** Elke gedecodeerde QR-string wordt gecontroleerd op zijn magische prefix (bijv. `SPC\n0200` voor Zwitserse QR Bill v2.0 of `PAGOPA|002|` voor PagoPA); alleen herkende standaarden worden omgezet in gestructureerde velden.
+
+## Barcodetoewijzing
+
+Met Barcodetoewijzing kunnen validators tijdens de veldvalidatie een geëxtraheerde barcodewaarde aan een documentveld toewijzen, zoals PO Number of Invoice Number. De functie heeft een eigen schakelaar onder **Settings → Document Processing → Module**. Zie [Barcodetoewijzing](../barcode-assignment.md).
+
+## Documenten splitsen op barcode / QR-code
+
+U kunt een document van meerdere pagina's in afzonderlijke documenten splitsen wanneer een pagina een overeenkomende barcode bevat.
+
+1. Ga naar **Settings → Document Processing → Classification and Extraction**.
+2. Zoek de optie **Document Splitting**.
+3. Selecteer bij **Split** de optie **Split by Barcode / QR Code**.
+4. Kies bij **Barcode Type** een of meer van de hierboven genoemde ondersteunde codetypen.
+5. Definieer bij **Barcode Pattern** het patroon dat een splitsing activeert. Dit kan een vaste tekenreeks of een reguliere expressie zijn, bijvoorbeeld `^INV\d{6}$` voor barcodes zoals `INV123456`.
+
+Tijdens de verwerking start elke pagina die een overeenkomende barcode bevat een **nieuw document**.

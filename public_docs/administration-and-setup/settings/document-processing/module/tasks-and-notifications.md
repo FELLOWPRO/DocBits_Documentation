@@ -94,7 +94,7 @@ Met **Standaardgedrag** blijven openstaande taken open wanneer een document word
 ### Hoe te gebruiken
 
 1. Ga naar **Instellingen**.
-2. Selecteer **Documentverwerking**.
+2. Selecteer **Document Processing** (zijbalkgroep **Documentverwerking**).
 3. Selecteer **Module**.
 4. Open de sectie **Documenttype**.
 5. Zet **Taken en meldingen** aan.

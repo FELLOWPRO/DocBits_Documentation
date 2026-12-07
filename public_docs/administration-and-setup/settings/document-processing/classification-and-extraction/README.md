@@ -1,30 +1,8 @@
 # Classificatie en extractie
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
+**Classification and Extraction** bepaalt hoe DocBits herkent wat voor soort document het heeft ontvangen (classificatie) en hoe het de waarden en tabellen eruit leest (extractie). Beheerders gebruiken het om splitsing, tabelextractie, bedragvergelijking en de automatische toewijzing van documenttypen voor de hele organisatie af te stellen. Wijzigingen gelden voor documenten die daarna worden verwerkt.
 
-## Welke instelling werkt bij welke processtap?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-nl-20261028.png" alt="Van bestand naar herkende gegevens: bekijk documenttype, gegevensbron en extractiepad afzonderlijk."><figcaption><p>Bekijk documenttype, gegevensbron en extractiepad afzonderlijk. Het diagram is schematisch; de actieve instellingen van je organisatie bepalen het werkelijke gedrag.</p></figcaption></figure>
-
-Classificatie beantwoordt de vraag **“Wat voor soort document is dit?”**. Extractie beantwoordt **“Welke waarden bevat het?”**. De instellingen op deze pagina beïnvloeden verschillende punten in de verwerking en mogen niet als één enkele AI-schakelaar worden opgevat.
-
-1. **Invoer voorbereiden:** Voor PDF's kan bestaande tekst of OCR worden gebruikt; ondersteunde elektronische documenten kunnen gestructureerde waarden leveren. Een geactiveerde splitsing kan een binnenkomend document scheiden op basis van de geconfigureerde barcode- of QR-criteria.
-2. **Documenttype bepalen:** Classificatieregels en -modellen wijzen documenten toe aan een type en, indien nodig, een subtype. Deze toewijzing is te onderscheiden van de latere veld- en tabelextractie.
-3. **Waarden extraheren:** Tabellen kunnen verschillende paden volgen, afhankelijk van de configuratie en de geldende opgeslagen regels. Kopvelden hebben hun eigen bronindicatoren. Het geselecteerde AI-model alleen verklaart dus niet elke rij- of veldwaarde.
-4. **Het resultaat volgen:** Controleer in het validatiescherm welk tabeltabblad de rijen bevat en welke bronindicator een kopveld heeft. Ontbreekt een verwerkingsstap, lees dan de documentlogboeken voordat je instellingen wijzigt.
-
-### Onderscheid tussen regelpad en AI-pad
-
-Geschikte opgeslagen tabelregels kunnen de tabelextractie voor het betreffende sjabloon of de betreffende leverancier bepalen. Zonder geschikte regels kan het AI-pad worden gebruikt wanneer AI-tabelextractie is geactiveerd. Afzonderlijke kolommen kunnen eigen AI-opties hebben. Een AI-bron voor een kopveld betekent niet dat de hele tabel uit de AI komt.
-
-De diagnosehandleiding [Welk extractiepad is gebruikt?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) legt tabbladen, bronaanduidingen en protocollen uit. De pagina [AI model](ai-model.md) legt de organisatiestandaard en de sjabloongebonden afwijkingen uit.
-
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificatie en extractie met General, Classification Rules en AI Models, plus Document Splitting en Document Processing"><figcaption><p>General bevat de verwerkingsinstellingen. AI Models is hier zichtbaar omdat de module is ingeschakeld; de aangepaste classificatiemodellen staan los van de selectie van de extractielaag. Het opgeslagen barcodepatroon is verborgen.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
-
-## Overzicht
-
-In de instellingen **Classification and Extraction** kun je:
+In deze instellingen kun je:
 
 * Bepalen hoe geüploade documenten worden **gesplitst** en hoeveel pagina's worden verwerkt
 * **Bedragopmaak** configureren voor de vergelijking van bedragen
@@ -43,7 +21,30 @@ De pagina heeft **General** en **Classification Rules**, plus **AI Models** wann
 
 ## De instellingen Classificatie en extractie openen
 
-Ga naar **Settings → Document Types → Classification and Extraction**.
+Ga naar **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## Welke instelling werkt bij welke processtap?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-nl-20261028.png" alt="Proces van bestand tot herkende gegevens: invoer, documenttype, geëxtraheerde waarden en resultaat"><figcaption><p>Classificatie en extractie per processtap. Het diagram is schematisch; de actieve instellingen van je organisatie bepalen het werkelijke gedrag.</p></figcaption></figure>
+
+Classificatie beantwoordt de vraag **“Wat voor soort document is dit?”**. Extractie beantwoordt **“Welke waarden bevat het?”**. De instellingen op deze pagina beïnvloeden verschillende punten in de verwerking en mogen niet als één enkele AI-schakelaar worden opgevat.
+
+1. **Invoer voorbereiden:** Voor PDF's kan bestaande tekst of OCR worden gebruikt; ondersteunde elektronische documenten kunnen gestructureerde waarden leveren. Een geactiveerde splitsing kan een binnenkomend document scheiden op basis van de geconfigureerde barcode- of QR-criteria.
+2. **Documenttype bepalen:** Classificatieregels en -modellen wijzen documenten toe aan een type en, indien nodig, een subtype. Deze toewijzing is te onderscheiden van de latere veld- en tabelextractie.
+3. **Waarden extraheren:** Tabellen kunnen verschillende paden volgen, afhankelijk van de configuratie en de geldende opgeslagen regels. Kopvelden hebben hun eigen bronindicatoren. Het geselecteerde AI-model alleen verklaart dus niet elke rij- of veldwaarde.
+4. **Het resultaat volgen:** Controleer in het validatiescherm welk tabeltabblad de rijen bevat en welke bronindicator een kopveld heeft. Ontbreekt een verwerkingsstap, lees dan de documentlogboeken voordat je instellingen wijzigt.
+
+### Onderscheid tussen regelpad en AI-pad
+
+Geschikte opgeslagen tabelregels kunnen de tabelextractie voor het betreffende sjabloon of de betreffende leverancier bepalen. Zonder geschikte regels kan het AI-pad worden gebruikt wanneer AI-tabelextractie is geactiveerd. Afzonderlijke kolommen kunnen eigen AI-opties hebben. Een kopveld dat door AI is ingevuld, betekent niet dat ook de tabel door AI is geëxtraheerd; kopvelden en tabellen worden afzonderlijk bepaald.
+
+De diagnosehandleiding [Welk extractiepad is gebruikt?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) legt tabbladen, bronaanduidingen en protocollen uit. De pagina [AI model](ai-model.md) legt de organisatiestandaard en de sjabloongebonden afwijkingen uit.
+
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificatie en extractie met General, Classification Rules en AI Models, plus Document Splitting en Document Processing"><figcaption><p>General bevat de verwerkingsinstellingen. AI Models is hier zichtbaar omdat de module is ingeschakeld; de aangepaste classificatiemodellen staan los van de selectie van de extractielaag.</p></figcaption></figure>
+
+{% hint style="warning" %}
+Instellingen hier gelden voor de hele organisatie en voor documenten die daarna worden verwerkt. Start een document opnieuw om het met een gewijzigde instelling opnieuw te extraheren.
+{% endhint %}
 
 ## General
 
@@ -56,7 +57,7 @@ Het tabblad **General** groepeert de instellingen in uitklapbare secties. De mee
 * **Do not split uploaded documents** – de standaard; het document wordt als één bestand verwerkt.
 * **Split by Barcode/QR-Code** – het document wordt bij elke gedetecteerde barcode gesplitst.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting met splitsen op barcode en QR-code, geselecteerde barcodetypen en het verborgen veld Barcode Pattern"><figcaption><p>Controleer de splitsingsmethode en de barcodetypen voordat je ze wijzigt. Het organisatiespecifieke patroon is verborgen; er is geen waarde gewijzigd.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting met splitsen op barcode en QR-code, geselecteerde barcodetypen en het verborgen veld Barcode Pattern"><figcaption><p>Controleer de splitsingsmethode en de barcodetypen voordat je ze wijzigt.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Wanneer **Split by Barcode/QR-Code** is geselecteerd, verschijnen er twee velden bij:
@@ -85,10 +86,13 @@ Twee schakelaars bepalen hoe bedragen worden vergeleken met stamgegevens en inko
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting met Allow Rounding During Amount Comparison en Require Exact Match for Amount Comparison"><figcaption><p>De twee schakelaars voor bedragvergelijking staan in dit voorbeeld uit. Controleer het beoogde beleid voordat je een van beide omzet.</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
-* **Allow Rounding During Amount Comparison** – indien ingeschakeld is een tolerantie van ±0.5 toegestaan. Indien uitgeschakeld geldt ±0.05.
-* **Require Exact Match for Amount Comparison** – indien ingeschakeld moeten bedragen exact overeenkomen, met een tolerantie van nul. Indien uitgeschakeld geldt ±0.05.
+| Allow Rounding | Require Exact Match | Toegestaan verschil bij het vergelijken van bedragen |
+| --- | --- | --- |
+| uit | uit | ±0.05 (standaardgedrag) |
+| aan | uit | ±0.5 |
+| uit | aan | geen, bedragen moeten exact overeenkomen |
 
-Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen van de ene schakelt de andere uit.
+Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen van de ene schakelt de andere uit. Kies de exacte overeenkomst alleen als uw stamgegevens en inkooporders dezelfde bedragen tot op de cent bevatten.
 
 ### Table Extraction
 
@@ -103,7 +107,7 @@ Slechts één van de twee schakelaars kan tegelijk actief zijn; het inschakelen 
 
 Je kunt tabellen uit documenten extraheren door **Table Extraction** of **AI Table Extraction** in te schakelen. Een getrainde tabel (of die nu AI-gebaseerd of handmatig is) is altijd gekoppeld aan een specifieke leverancier.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Bedieningselementen voor tabelextractie op basis van regels en AI, visiemodus, gestructureerde extractie, verborgen velden en de AI-modelselector"><figcaption><p>De selectie van de extractielaag staat in General → Extraction. De kop van de tabel met leveranciersafwijkingen staat hieronder; bestaande rijgegevens zijn verborgen en er is geen instelling gewijzigd.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Bedieningselementen voor tabelextractie op basis van regels en AI, visiemodus, gestructureerde extractie, verborgen velden en de AI-modelselector"><figcaption><p>De selectie van de extractielaag staat in General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** Activeert regelgebaseerde tabelextractie. Tabellen worden per leverancier getraind op het validatiescherm (*Go to table extraction view*).\
@@ -118,10 +122,12 @@ Meer informatie over trainen vind je [hier](../../../setup/document-training/tra
 * **Hybrid (text and images)** – Tekstlaag en pagina-afbeelding worden in dezelfde aanvraag gecombineerd.
 * **Auto (decided per document)** – DocBits kiest per document voor alleen tekst of voor hybride invoer.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Huidige Engelse Vision-keuzelijst met Off (text only), Images only, Hybrid (text and images) en Auto (decided per document)"><figcaption><p>De vier invoermodi in het huidige Engelse Dev-menu. Het menu is geopend en gesloten zonder een andere modus te selecteren; er is geen extractie uitgevoerd.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Huidige Engelse Vision-keuzelijst met Off (text only), Images only, Hybrid (text and images) en Auto (decided per document)"><figcaption><p>De vier invoermodi van het Vision-menu.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** De schakelaar bepaalt de standaard voor gestructureerde uitvoer van de organisatie. De gevraagde kolommen hangen af van de keuze in drie standen onder Use AI; sjabloonafwijkingen en leverancierstraining spelen ook mee. Lees de volledige [handleiding voor configuratie, voorbeeld en praktijkvoorbeeld](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) voor Structured Output for Tables.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-nl-20261104.png" alt="Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond."><figcaption><p>Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** Indien ingeschakeld kan DocBits kostenelementen op regelniveau uit tabellen extraheren en deze dienovereenkomstig classificeren.\
 Een gedetailleerde uitleg vind je [hier](table-extraction-for-costing-element.md).
@@ -172,7 +178,7 @@ Elke schakelaar in deze sectie wordt opgeslagen als organisatievoorkeur. Gebruik
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | niveaunaam: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (ingesteld via de selector AI Model; de opgeslagen technische waarden worden door DocBits beheerd) |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | versiestring |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -200,7 +206,7 @@ Het tabblad **Classification Rules** toont de regels die tijdens de verwerking a
 
 Schakel naar het tabblad door boven aan de pagina op **Classification Rules** te klikken.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules met Search by column, Add en de koppen van de regeltabel"><figcaption><p>Zoek bestaande regels of kies Add om een regel voor te bereiden. Bestaande regelrijen zijn verborgen; dit is geen voorbeeld van een lege lijst.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules met Search by column, Add en de koppen van de regeltabel"><figcaption><p>Zoek bestaande regels of kies Add om een regel voor te bereiden.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 De tabel heeft één rij per regel, met deze kolommen:
@@ -218,7 +224,7 @@ Het zoekveld boven de tabel filtert alle kolommen, inclusief de weergegeven labe
 
 1.  Klik boven de tabel op **Add**.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leeg dialoogvenster Configure classification Rule met Pattern, Show help, Type, organisatie, documenttype, Cancel en Save"><figcaption><p>Add opent dit lege regelformulier. Controleer het patroon en het doeltype vóór Save; Cancel sluit het venster zonder een regel aan te maken.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leeg dialoogvenster Configure classification Rule met Pattern, Show help, Type, organisatie, documenttype, Cancel en Save"><figcaption><p>Add opent dit lege regelformulier.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Vul de velden in:
    * **Pattern** (verplicht) – de regex waarnaar de regel zoekt.
@@ -302,9 +308,9 @@ Klik op het penpictogram in een labelrij om het bewerkingsvenster te openen. Het
 
 ## Gerelateerde pagina's
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – de zes extractielagen en hoe een leverancier een eigen model krijgt
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-nl-20261104.png" alt="Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond. Er is geen extractie-instelling gewijzigd."><figcaption><p>Huidige extractie-instellingen. Structured Output staat uit in deze bestaande configuratie; daarom wordt geen schemavoorbeeld getoond. Er is geen extractie-instelling gewijzigd.</p></figcaption></figure>

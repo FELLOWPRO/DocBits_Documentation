@@ -4,4 +4,6 @@
 
 De pagina **API-Licenties** bevat een overzicht van alle softwarepakketten van derden die door DocBits worden gebruikt, met de **Naam**, de **Licentie** en de **Versie** van elk pakket. De pagina is alleen-lezen en is bedoeld voor naleving en transparantie: gebruik de pagina om te controleren welke opensourcelicenties uw DocBits-installatie gebruikt.
 
-U vindt deze pagina via **Instellingen** in de groep **SYSTEEM & BEHEER** onder **Systeemlicenties**; de pagina zelf heet **API-Licenties**.
+U vindt deze pagina via **Instellingen → SYSTEEM & BEHEER → Systeemlicenties**. De menu-optie heet **Systeemlicenties**; de pagina die zich opent heet **API-Licenties**.
+
+Gebruik de pagina bijvoorbeeld wanneer uw juridische afdeling of compliance-team vraagt welke opensourcelicenties gelden voor de software waarop DocBits is gebouwd. Alleen beheerders kunnen de pagina openen.

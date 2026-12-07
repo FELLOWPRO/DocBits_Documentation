@@ -1,20 +1,13 @@
 # Eerste en aangrenzende
 
-Kiest het resultaat van de regel die aangrenzend is aan de eerste regel die waar is.
+Dit beleid is bedoeld voor goedkeuringsketens op basis van een kostenplaats en een aanvrager. Het geeft twee resultaten terug: het resultaat van de eerste regel waarvan de voorwaarden waar zijn, en het resultaat van een tweede regel die via de **requisitioner** (aanvrager) aan de eerste is gekoppeld.
 
-**Voorbeeld:**
+Zo werkt het:
 
-| Regel | Voorwaarde           | Geretourneerde groep |
-| ---- | -------------------- | ------------ |
-| 1    | Total Amount <= 1000 | GROUP_1     |
-| 2    | Total Amount <= 2000 | GROUP_2     |
-| 3    | Total Amount <= 3000 | GROUP_3     |
-| 4    | Total Amount <= 4000 | GROUP_4     |
-| 5    | Total Amount <= 5000 | GROUP_5     |
+1. De regels worden van boven naar beneden gecontroleerd. De eerste regel waarvan alle voorwaarden waar zijn, levert het eerste resultaat, doorgaans een gebruiker.
+2. DocBits zoekt vervolgens een regel met een voorwaarde op het veld **requisitioner** waarvan de waarde de gebruiker is die de eerste regel teruggaf, en waarvan de overige voorwaarden ook waar zijn. Het resultaat daarvan wordt het tweede resultaat, bijvoorbeeld de volgende goedkeurder in de keten.
+3. Komt in stap 1 geen regel overeen, dan meldt de beslissingsboom dat er geen overeenkomende voorwaarden voor kostenplaats en gebruiker zijn gevonden.
 
-Als het totaalbedrag **1500** is, worden de volgende regels geëvalueerd:
+Omdat het beleid afhankelijk is van de velden **requisitioner** en kostenplaats, gebruikt u het alleen voor beslissingsbomen van dit soort goedkeurderketens. Gebruik voor alle andere beslissingen [Eerst](first-policy.md), [Regelvolgorde](rule-order-policy.md) of een ander beleid.
 
-* **Regel 1**: Total Amount <= 1000 (komt niet overeen)
-* **Regel 2**: Total Amount <= 2000 (komt overeen)
-
-Omdat **Regel 2** de eerste regel is die overeenkomt, zou **Eerste en aangrenzende** het resultaat van **Regel 3** toepassen: **GROUP_3**.
+Wilt u de eerste overeenkomst en eenvoudigweg de regel direct eronder, gebruik dan het beleid **First & Next**.

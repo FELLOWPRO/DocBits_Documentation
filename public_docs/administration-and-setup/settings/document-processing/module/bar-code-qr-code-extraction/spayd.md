@@ -1,5 +1,9 @@
 # SPAYD / Short Payment Descriptor (Tsjechisch)
 
+{% hint style="info" %}
+Deze pagina is een naslag van de geëxtraheerde veldnamen, die in de API-respons van het document worden teruggegeven. Ze is vooral nuttig voor integratiepartners en voor het koppelen van velden in exports en validatie.
+{% endhint %}
+
 ## Overzicht
 
 **SPAYD** (Short Payment Descriptor), ook bekend als **SPD**, is de standaard betalings-QR-code gedefinieerd door de Tsjechische Bankiersvereniging. Deze wordt afgedrukt op vrijwel elke Tsjechische zakelijke factuur en wordt gedeeltelijk ook in Slowakije gebruikt. DocBits decodeert SPAYD-payloads en retourneert de volledige betalingsinstructie — inclusief Tsjechisch-specifieke symbolen (variable, specific, constant) — in de API-respons van het document.
@@ -7,12 +11,6 @@
 ### Functieoverzicht
 
 Een SPAYD-payload is een door sterretjes gescheiden lijst van sleutel:waarde-paren. Waarden zijn percent-encoded, zodat UTF-8-ontvangernamen en -berichten bewaard blijven. DocBits ondersteunt de gangbare `ACC`-variant (IBAN plus optionele BIC, plus-gescheiden), `ALT-ACC` (alternatieve IBANs, komma-gescheiden) en bewaart onbekende leverancier-specifieke sleutels in een apart veld (`spayd_raw_pairs`), zodat downstream consumers geen gegevens verliezen.
-
-#### Belangrijkste Voordelen
-
-* **Volledige dekking Tsjechische betalingen**: IBAN/BIC plus de VS/SS/KS-symbolen worden naar benoemde velden geëxtraheerd.
-* **Unicode-veilig**: percent-encoded UTF-8-ontvangernamen en -berichten komen heel door.
-* **Voorwaarts compatibel**: onbekende sleutels worden bewaard in `spayd_raw_pairs`.
 
 ***
 
@@ -57,17 +55,6 @@ Alle velden gebruiken de prefix `spayd_`:
 }
 ```
 
-***
+### Activeren
 
-### Hoe de Functie In te Schakelen
-
-Parsing van SPAYD wordt afgedekt door de algemene **Barcode / QR-Code Extractie** schakelaar — er is geen standaardspecifieke configuratie nodig.
-
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   * Gebruik de schuifregelaar om deze in te schakelen.
-
-Voor de volledige lijst van Betalings-QR-code standaarden, zie de [Overzichtspagina](./README.md).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).

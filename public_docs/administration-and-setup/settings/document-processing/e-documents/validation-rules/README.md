@@ -2,13 +2,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/nl.mp4" %}
 
-De pagina **E-factuurvalidatie** (**Settings → E-Documents → E-Invoice Validation**, pad `/settings/einvoice-validation`; eerder _Validation Rules_ geheten) bepaalt hoe DocBits inkomende e-facturen valideert. De pagina is gebaseerd op de officiële regelset **KoSIT XRechnung + ZUGFeRD** plus de interne foutcodes van de validator, en laat u de ernst van elke regel voor uw organisatie overschrijven.
+De pagina **E-factuurvalidatie** (**Settings → Document Processing → E-Documents → E-Invoice Validation**; eerder _Validation Rules_ geheten) bepaalt hoe DocBits inkomende e-facturen valideert. De pagina is gebaseerd op de officiële regelset **KoSIT XRechnung + ZUGFeRD** plus aanvullende DocBits-controles, en laat u de ernst van elke regel voor uw organisatie overschrijven.
 
 > Deze pagina gaat over **e-facturen** (XRechnung, ZUGFeRD, Factur-X). Het is niet hetzelfde als **Data Validation Rules**, die geëxtraheerde documentvelden controleren.
 
 ## Wat er op deze pagina staat
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-nl-20261104.png" alt="Validatie en blokkering per documenttype. Ingestelde namen zijn afgeschermd. Voorbeeld uit de ontwikkelomgeving."><figcaption><p>Validatie en blokkering per documenttype. Ingestelde namen zijn afgeschermd. Voorbeeld uit de ontwikkelomgeving.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-nl-20261104.png" alt="Validatie en blokkering per documenttype"><figcaption><p>Validatie en blokkering per documenttype.</p></figcaption></figure>
 
 | Onderwerp | Wat het doet | Voor wie |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

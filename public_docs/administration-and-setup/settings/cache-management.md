@@ -1,25 +1,19 @@
 # Cachebeheer
 
-<figure><img src="../../.gitbook/assets/cache_management.png" alt="Cachebeheer"><figcaption><p>Pagina Cachebeheer</p></figcaption></figure>
+DocBits bewaart bepaalde gegevens tijdelijk in een cache, zodat pagina's sneller laden. Met **Cachebeheer** kan een beheerder die cache voor de organisatie wissen. Gebruik dit wanneer een pagina verouderde informatie blijft tonen nadat de onderliggende gegevens of instellingen zijn gewijzigd, of wanneer DocBits-support u daarom vraagt.
 
-Cachebeheer regelt het automatisch wissen van de cache voor vaak opgevraagde gegevens. Het inschakelen van caching verbetert de prestaties doordat herhaalde API-aanroepen worden verminderd.
+Open **Instellingen → SYSTEEM & BEHEER → Systeemlicenties → Cachebeheer**. De pagina is beschikbaar voor beheerders.
+
+<figure><img src="../../.gitbook/assets/cache_management.png" alt="Pagina Cachebeheer met de knop Clear Cache"><figcaption><p>Cachebeheer met de knop Clear Cache.</p></figcaption></figure>
 
 ## Cache wissen
 
-Klik op de knop **Clear Cache** (rechtsboven) om alle gecachete gegevens direct handmatig ongeldig te maken.
+1. Selecteer rechtsboven in het paneel **Cachebeheer** de knop **Clear Cache**.
+2. Wacht op de bevestigingsmelding **Cache cleared successfully**. Als het wissen mislukt, verschijnt in plaats daarvan een foutmelding.
+3. Laad de weergave die verouderde gegevens toonde opnieuw en controleer of nu de verwachte waarden worden getoond.
 
-## Cachetabel
+Het wissen van de cache verwijdert geen documenten of instellingen. Gegevens die in de cache stonden, moeten daarna opnieuw worden geladen, waardoor de eerste weergaven na het wissen iets trager kunnen zijn.
 
-| Kolom | Beschrijving |
-|--------|-------------|
-| **Object** | Het type gecachete gegevens (bijv. Receive Delivery Cache, Purchase Order Cache). |
-| **Status** | Schakelaar om caching voor dit object in of uit te schakelen. |
-| **TTL** | Time to Live in minuten: hoe lang gecachete gegevens geldig blijven voordat ze automatisch worden vernieuwd. Stel in op `0` om het automatisch verlopen uit te schakelen. |
-
-## Beschikbare caches
-
-| Cache | Beschrijving |
-|-------|-------------|
-| **Receive Delivery Cache** | Cachet ontvangstgegevens van leveringen die worden gebruikt tijdens PO-matching. |
-| **Purchase Order Cache** | Cachet inkoopordergegevens voor sneller opzoeken tijdens de documentverwerking. |
-| **Task and Notification Cache** | Cachet taakaantallen en notificatiegegevens die in het dashboard worden getoond. |
+{% hint style="info" %}
+**Clear Cache** is de enige actie op deze pagina. Er zijn geen schakelaars of tijdslimieten voor afzonderlijke caches.
+{% endhint %}

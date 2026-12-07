@@ -6,9 +6,9 @@ Beheerders bepalen per documenttype of DocBits binnenkomende e-facturen valideer
 
 ## De tabel
 
-Ga naar **Settings → E-Documents → E-Invoice Validation**. Het tabblad **Rules and policy** begint met de tabel **Validation for each document type**.
+Ga naar **Settings → Document Processing → E-Documents → E-Invoice Validation**. Het tabblad **Rules and policy** begint met de tabel **Validation for each document type**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-nl-20261104.png" alt="Validatie en blokkering per documenttype. Ingestelde namen zijn verborgen. Voorbeeld uit Dev."><figcaption><p>Validatie en blokkering per documenttype. Ingestelde namen zijn verborgen. Voorbeeld uit Dev.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-nl-20261104.png" alt="Validatie en blokkering per documenttype"><figcaption><p>De tabel met de schakelaars Enabled en Blocking.</p></figcaption></figure>
 
 | Schakelaar | Wat hij doet |
 | --- | --- |
@@ -20,7 +20,7 @@ Als een documenttype overschrijvingen voor subtypen heeft, toont de tabel daarov
 ## Een instelling wijzigen
 
 1. Selecteer de schakelaar die u wilt wijzigen.
-2. DocBits toont **Confirm validation change** met het documenttype en de wijziging, bijvoorbeeld *QUOTE: Ingeschakeld → Aan*.
+2. DocBits toont **Confirm validation change** met het documenttype en de wijziging, bijvoorbeeld *Invoice: Blocking → On*.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-nl.png" alt="Bevestiging van een instellingswijziging. De wijziging is voor deze opname geannuleerd."><figcaption><p>Bevestiging van een instellingswijziging. De wijziging is voor deze opname geannuleerd.</p></figcaption></figure>
 

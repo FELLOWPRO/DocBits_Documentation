@@ -64,6 +64,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇵🇪 PERU CPE](peru-cpe.md)
-* [🇵🇪 PERU CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [🇵🇪 PERU CPE UBL 2.1](peru-cpe-ubl-2-1.md)
-* [🇵🇪 PERU FACTURA ELECTRONICA](peru-factura-electronica.md)

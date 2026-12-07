@@ -4,38 +4,15 @@ hidden: true
 
 # Troubleshooting
 
-## Here is some advice on troubleshooting common problems:
+DocBits receives and reads EDI messages; it does not send them. Problems therefore come from one of the four configuration files of the [EDI settings](README.md) or from the message itself. Test with the **Preview** button and the Document ID of the affected document.
 
-**Data formatting errors:**
+| Symptom | Likely cause | What to check |
+| :--- | :--- | :--- |
+| Related segments (for example name and address lines) are not grouped | The [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) does not list the segment or loop | Open the Structure Descriptor and test the Document ID in its Preview panel. |
+| The transformed XML is empty or lacks a value | The [Transformation](edi-transformation-file-guide.md) does not select the segment that holds the value | Compare the XSLT `select` expressions with the segments of your message. |
+| A DocBits field or table is empty although the XML contains the value | The XPath in the [Extraction Paths](edi-extraction-paths-file-guide.md) does not match the XML structure | Copy the path from the transformed XML of your own document. |
+| The readable view looks wrong, but the field values are right | The [Preview](edi-preview-file-guide.md) stylesheet | Fix the PREVIEW file. A correct preview does not prove the stored document type. |
+| A change has no effect | The change is still a draft, or a Custom version takes precedence over the Default | Check which version is marked **Active** and its Status (Default or Custom). |
+| A credit note is shown as an invoice | The type code is not mapped to the credit note type | See [Electronic credit note is recognized as an invoice](../credit-note-recognized-as-invoice.md). |
 
-* Carefully review the EDI structure and format of your messages to ensure they comply with standards and specifications.
-* Validate data fields for correct syntax and formatting according to agreed standards such as ANSI X12 or EDIFACT.
-* Make sure the transformations and templates used are correctly configured to properly format and interpret the data.
-
-**Partner compatibility issues:**
-
-* Review your business partner's configurations and specifications to ensure they match your own.
-* Communicate with your partner to identify any discrepancies or incompatibilities and work together to find solutions.
-* Implement adjustments in your EDI configurations if necessary to improve compatibility with your partner.
-
-**Handling transmission errors:**
-
-* Monitor your EDI transmissions regularly to identify potential errors or failures early.
-* Implement mechanisms for error detection and remediation, such as automated notifications of transmission errors or setting up retry mechanisms for failed transmissions.
-* Perform regular tests of your transmission processes to ensure they work reliably and without errors.
-
-**Documentation and logging of errors:**
-
-* Keep detailed logging of all errors and problems in EDI transactions, including causes and actions taken.
-* Document solutions to recurring problems to resolve and prevent future errors more quickly.
-
-**Involve subject matter experts:**
-
-* When necessary, bring in subject matter experts or EDI consultants to solve complex problems or address specific challenges.
-* Use resources such as forums, training, or support from EDI providers for additional assistance with troubleshooting.
-
-By systematically applying these tips, you can effectively troubleshoot EDI transactions and ensure the reliability of your electronic business communications.
-
-## Effective rules and activation
-
-If an electronic credit note appears as Invoice, follow the [classification troubleshooting guide](../credit-note-recognized-as-invoice.md). It covers the effective custom/default source, type codes, Extraction Paths and safe activation.
+If a field is listed as "not mapped yet" in the [EDI mappings](edi-mappings/README.md), the reference has no source element for it; add one in the Transformation and Extraction Paths if your partner sends it.

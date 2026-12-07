@@ -32,3 +32,10 @@ Use Download Certificate and the metadata download in the DocBits service provid
 ## Test sign-in and supported sign-out
 
 Test that a user can sign in to DocBits through the configured IdP. Test Single Log-Out only if both the IdP and DocBits support it and it is configured on both sides. Logging out of DocBits does not by itself guarantee logout from every other connected application.
+
+## Recommendations
+
+* **Keep a working administrator sign-in** while you configure and test SSO, and test with one assigned user before switching everybody.
+* **Watch the certificate and metadata expiry** at your identity provider. When the certificate is renewed, export the new metadata and import it again under Identity Service Provider Settings.
+* **Treat certificates and metadata as confidential** and store them where only administrators can reach them.
+* **Write down changes** to the SSO settings (who, when, which metadata file) so that you can return to the previous configuration if necessary.

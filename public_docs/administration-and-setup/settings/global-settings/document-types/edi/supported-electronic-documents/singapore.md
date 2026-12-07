@@ -63,4 +63,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇸🇬 INVOICENOW](invoicenow.md)
-* [🇸🇬 INVOICENOW SG](invoicenow-sg.md)

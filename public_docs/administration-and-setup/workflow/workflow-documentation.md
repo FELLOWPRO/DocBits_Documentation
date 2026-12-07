@@ -163,7 +163,7 @@ Si vous souhaitez ajouter toutes les surcharges comme une remise négative dans 
 
 Après avoir calculé les surcharges, vous pouvez vouloir notifier un utilisateur spécifique pour qu'il autorise la confirmation de commande. Pour cela, vous pouvez utiliser la carte de notification.
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Carte de notification du flux de travail"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-fr.png" alt="La carte Tâche dans la section Dans ce cas… d'un brouillon de flux de travail non enregistré"><figcaption></figcaption></figure>
 
 Selon les paramètres, l'utilisateur se voit assigner une nouvelle tâche dans DocBits et, en option, un e-mail pour l'informer de sa nouvelle tâche.
 

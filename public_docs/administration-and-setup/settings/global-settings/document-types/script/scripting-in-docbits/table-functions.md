@@ -1,8 +1,12 @@
 # Funzioni di Tabella
 
-Funzioni per leggere, scrivere e manipolare tabelle e righe di tabella.
+Usa queste funzioni quando uno script deve lavorare con le righe di un documento: leggere una colonna, calcolare il totale di una riga, aggiungere una colonna o rimuovere righe che non devono essere esportate. Un caso tipico è controllare che la somma di tutti i totali di riga sia uguale all'importo netto.
 
-**Sorgente:** `module/script/helper/document_table_script_functions.py`
+Gli script si creano in **Impostazioni → Tipi di documento** (gruppo **Elaborazione documenti**) selezionando **Scripts** su un tipo di documento; vedi [Attivare e gestire gli script](../script-activation-and-management.md). Le variabili usate di seguito (`document_data`, `tables_dict`, `org_id`, `user`) vengono fornite automaticamente; vedi [Variabili di Contesto](context-variables.md).
+
+{% hint style="warning" %}
+**Conteggio delle righe:** `remove_rows_from_table()` conta da 0 (la prima riga ha l'indice 0), mentre `remove_all_rows_except_one_from_table()` conta da 1 (la prima riga è la riga 1). Controlla il conteggio su un documento di prova prima di affidarti a uno script.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Numero di righe da rimuovere |
 | `start` | `int` | Indice di partenza (basato su 0) |
 
-**Solleva:** `ValueError` se `start` o `count` sono fuori intervallo
+**Solleva:** `ValueError` se `start` o `count` sono fuori intervallo. L'ordine dei parametri è prima `count`, poi `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` rimuove 2 righe a partire dalla prima riga.
 
 **Esempio — Rimuovere righe di intestazione o l'ultima riga:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Ripristina le tabelle precedentemente eliminate con `delete_tables()`.
+Ripristina le tabelle precedentemente eliminate con `delete_tables()`. Non accetta altri parametri e ha effetto solo se le tabelle sono state eliminate prima con `delete_tables()`; il risultato dell'abbinamento PO rimosso da `delete_tables()` non fa parte del backup.
 
 ```python
 restore_tables(document_data)

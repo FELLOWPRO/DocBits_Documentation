@@ -2,13 +2,13 @@
 
 Le caselle controllano valori obbligatori, modificabilità e visibilità. Use AI si configura separatamente nel menu a tre stati spiegato sotto.
 
-Tutto, tranne il titolo, si modifica direttamente nell'elenco; non esiste una finestra di modifica.
+I flag e Use AI si modificano direttamente nell'elenco. Il titolo si modifica direttamente o nella finestra *Aggiorna chiave di traduzione* (vedi sotto).
 
-**Dove:** Settings → Document Processing → Document Types → Colonne della Tabella
+**Dove:** Impostazioni → Elaborazione documenti → Tipi di documento → scheda del tipo di documento → link **Tables** (solo amministratori)
 
 ## Attivare o disattivare un flag
 
-Spunta o togli la spunta alla casella nella riga. La modifica viene salvata immediatamente (*Successfully saved*).
+Spunta o togli la spunta alla casella nella riga. La modifica viene salvata immediatamente; non compare alcun messaggio di conferma.
 
 | Flag | Attivo | Disattivo |
 |---|---|---|
@@ -23,7 +23,12 @@ I flag hanno effetto sui documenti caricati o riavviati **dopo** la modifica. I 
 
 ## Rinominare il titolo
 
-Fai clic sull'icona di traduzione nella colonna *Azioni* (*Aggiorna chiave di traduzione*), inserisci la nuova etichetta e conferma. L'icona info accanto mostra quale etichetta è attualmente in uso e da dove proviene. Cambia solo l'etichetta; il *Nome colonna* tecnico resta lo stesso, quindi script, mappature di esportazione e regole addestrate continuano a funzionare.
+Ci sono due modi:
+
+* Fai clic sul titolo nell'elenco, modifica il testo nel popup *Update title* e premi Invio.
+* Fai clic sull'icona di traduzione nella colonna *Azioni* per aprire la finestra *Aggiorna chiave di traduzione*. Mostra il *Nome colonna* (sola lettura), il *Titolo* e la *Chiave di traduzione* (sola lettura, con un pulsante **Auto-Generate**) e i pulsanti **Indietro** e **Aggiorna**. Dopo **Aggiorna** compare un messaggio di conferma.
+
+L'icona info accanto mostra quale etichetta è attualmente in uso e da dove proviene. Cambia solo l'etichetta; il *Nome colonna* tecnico resta lo stesso, quindi script, mappature di esportazione e regole addestrate continuano a funzionare.
 
 ## Modificare il tipo o la tabella
 
@@ -31,10 +36,10 @@ Non è possibile. Nascondi la colonna (o eliminala se è una colonna personalizz
 
 ## Eliminare una colonna
 
-L'azione di eliminazione è disponibile solo per le colonne create dalla tua organizzazione. Le colonne predefinite non possono essere eliminate: nascondile.
+L'azione di eliminazione è disponibile solo per le colonne create dalla tua organizzazione. Le colonne predefinite non possono essere eliminate; nascondile invece.
 
 1. Apri il menu a tre punti nella colonna *Azioni* e scegli **Delete**. La voce non compare per le colonne predefinite.
-2. Conferma.
+2. La colonna viene eliminata immediatamente. Non c'è alcuna finestra di conferma, quindi controlla la riga prima di fare clic.
 
 Cosa succede:
 
@@ -45,11 +50,11 @@ Cosa succede:
 
 ## Annullare un'eliminazione
 
-Una colonna eliminata non può essere ripristinata dall'elenco. Aggiungila di nuovo con lo stesso titolo: il nome tecnico deriva dal titolo, quindi una colonna creata con lo stesso titolo riceve lo stesso *Nome colonna* e le mappature esistenti tornano a corrispondere.
+Una colonna eliminata non può essere ripristinata dall'elenco. Puoi aggiungerla di nuovo con lo stesso titolo: il nome tecnico deriva dal titolo, quindi la nuova colonna riceve lo stesso *Nome colonna*. Verifica poi che mappature e script funzionino come previsto.
 
 ## Use AI: Predefinito, Sì o No
 
-Aprire le [colonne di tabella](README.md) del tipo di documento e della tabella corretti. **Utilizzare l'IA (Use AI)** è un menu a tre stati, non una casella. La modifica viene salvata immediatamente.
+Aprire le [Table columns](README.md) del tipo di documento e della tabella corretti. **Utilizzare l'IA (Use AI)** è un menu a tre stati, non una casella. La modifica viene salvata immediatamente.
 
 | Scelta attuale | Effetto sullo schema base |
 | --- | --- |
@@ -61,4 +66,4 @@ Tornare a **Default** rimuove la scelta esplicita. Una nuova colonna personalizz
 
 **Obbligatoria**, **Read Only** e **Hidden** controllano completezza, modificabilità e visibilità; non sostituiscono la scelta AI. **No** non elimina la colonna né cancella valori e non impedisce a regole, script o altre fonti di compilarla. Addestramento del fornitore e tag AI possono ampliare la richiesta effettiva: risolvere anche lì eventuali contraddizioni. L'interruttore non sostituisce automaticamente un risultato basato soltanto su regole.
 
-[Structured Output per le tabelle](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Vedi anche [Structured Output per le tabelle](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

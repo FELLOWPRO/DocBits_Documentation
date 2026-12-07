@@ -1,24 +1,42 @@
 # Esportazione alternativa
 
-L’esportazione alternativa rende disponibile una configurazione di esportazione aggiuntiva quando il documento soddisfa lo stato configurato. **Stato è una condizione di disponibilità, non lo stato assegnato dopo l’esportazione.**
+## Panoramica
 
-## Aprire le impostazioni
+Un'**esportazione alternativa** aggiunge una seconda opzione di esportazione al menu di esportazione della schermata di abbinamento degli ordini di acquisto. L'opzione compare solo mentre il documento si trova in uno stato da te scelto ed esporta con una configurazione di esportazione da te scelta. Usala quando i documenti in un determinato stato richiedono un'esportazione diversa da quella standard, ad esempio una destinazione diversa o una mappatura dei campi diversa per i documenti approvati e in attesa di esportazione.
 
-Apri **Impostazioni → Tipi di documenti**, scegli l’ingranaggio del tipo interessato e individua **Impostazioni di esportazione → Esportazione alternativa**.
+L'impostazione si trova nella sezione **Impostazioni di esportazione** del tipo di documento, non nella sezione Purchase Order. Questa pagina spiega come configurarla.
 
-<figure><img src="../../../../../../.gitbook/assets/native-document-types-it-20261023.png" alt="Tipi di documento con ingranaggi e accesso a Campi. Contrarre è la traduzione errata del tipo Contratto nella versione illustrata. Nessun interruttore è stato modificato."><figcaption><p>Tipi di documento con ingranaggi e accesso a Campi. Contrarre è la traduzione errata del tipo Contratto nella versione illustrata. Nessun interruttore è stato modificato.</p></figcaption></figure>
+## Passaggi di attivazione
 
-<figure><img src="../../../../../../.gitbook/assets/po-settings-alternate-export-20261103-it.png" alt="Impostazioni di esportazione del tipo di documento Fattura con Esportazione alternativa attiva, la scelta dello stato e la configurazione di esportazione"><figcaption><p>L'interruttore <strong>Esportazione alternativa</strong> in <strong>Impostazioni di esportazione</strong>. Attivandolo compaiono <strong>Stato</strong> e <strong>Configurazione dell'esportazione</strong>. Nessuna esportazione è stata eseguita.</p></figcaption></figure>
+1. Vai su **Impostazioni → Elaborazione documenti → Tipi di documento**.
+2. Trova la scheda del tipo di documento e fai clic sull'icona a ingranaggio (**Altre impostazioni**).
+3. Apri la sezione **Impostazioni di esportazione** e attiva **Esportazione alternativa**.
 
-## Preparare la configurazione
+<figure><img src="../../../../../../.gitbook/assets/po-settings-alternate-export-20261103-it.png" alt="Impostazioni di esportazione del tipo di documento Fattura con Esportazione alternativa attiva, la scelta dello stato e la configurazione di esportazione"><figcaption><p>L'interruttore <strong>Esportazione alternativa</strong> in <strong>Impostazioni di esportazione</strong>. Attivandolo compaiono accanto i menu <strong>Stato</strong> e <strong>Configurazione dell'esportazione</strong>.</p></figcaption></figure>
 
-Predisponi la configurazione di esportazione richiesta, selezionala nell’impostazione alternativa e scegli lo stato del documento per il quale deve essere proposta. Usa gli stati realmente presenti nel selettore della tua installazione; un elenco di un’altra versione non è un catalogo universale.
+## Come configurare
 
-* **Stato** — lo stato del documento in cui viene offerta l'esportazione aggiuntiva.
-* **Configurazione dell'esportazione** — la configurazione usata da questa opzione.
+Dopo aver attivato l'impostazione, puoi scegliere uno stato del documento e assegnare una configurazione di esportazione predefinita.
 
-Consulta [Esportazione](../../../../document-processing/export.md) per le configurazioni. Se la configurazione deve essere usata soltanto come alternativa, verifica anche che non venga eseguita dal normale percorso automatico.
+* **Stato** — lo stato del documento in cui viene offerta l'opzione di esportazione aggiuntiva.
+* **Configurazione dell'esportazione** — la configurazione di esportazione usata da questa opzione.
 
-## Verificare il risultato
+Per creare o modificare le configurazioni di esportazione, consulta [Esportazione](../../../../document-processing/export.md).
 
-Su un documento di prova nello stato previsto, controlla la disponibilità dell’opzione nell’abbinamento degli ordini e la configurazione selezionata. Il menu e l’esito di un’esportazione non sono stati riprodotti durante la verifica delle immagini. Un’opzione disponibile non certifica l’accettazione del documento da parte del sistema destinatario.
+Scegli uno dei seguenti stati. Stati come **Validato, in attesa di esportazione** o **Approvato in attesa di esportazione** sono scelte tipiche, perché in questi stati il documento è pronto a lasciare DocBits:
+
+* Classificato
+* In attesa di conferma
+* In attesa di approvazione
+* In attesa della seconda approvazione
+* Validato, in attesa di esportazione
+* Approvato in attesa di esportazione
+* Rifiutato
+* Terminato
+* Esportato
+* In sospeso
+* Workflow
+* Errore
+* In revisione
+
+Dopo la configurazione, l'opzione di esportazione aggiuntiva compare tra le opzioni di esportazione della schermata di abbinamento degli ordini di acquisto. Utilizza la configurazione di esportazione indicata ed è offerta solo mentre il documento si trova nello stato definito.

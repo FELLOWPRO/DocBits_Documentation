@@ -4,9 +4,13 @@
 
 Determina automaticamente il codice fiscale corretto basandosi sul testo completo del documento e sugli importi di imposta/netto. Rileva scenari di reverse charge, fatture esenti da imposta e calcola l'aliquota fiscale per assegnare il codice appropriato (es. S1 per il 19%, S2 per il 7%).
 
+## Prima di usarlo
+
+I codici fiscali `RC`, `Z0`, `S1`, `S2` e `S3` e le aliquote del 19 % e del 7 % sono esempi (le aliquote sono quelle tedesche ordinaria e ridotta). Sostituiscili con i codici fiscali del tuo sistema ERP e con le aliquote del tuo paese. L'aliquota calcolata viene arrotondata a un percento intero, quindi un'aliquota come il 18,6 % viene trattata come 19 %.
+
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Regola 3: Calcolare l'aliquota fiscale dagli importi
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # percento intero
+    if tax_rate == 19:   # esempio: aliquota ordinaria tedesca
         set_field_value(document_data, "tax_code", "S1")    # Aliquota standard
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Aliquota ridotta

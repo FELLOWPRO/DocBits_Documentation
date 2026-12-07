@@ -4,9 +4,9 @@ Il terzo carattere di `06O123` è la **lettera O**. Se l'estrazione produce `060
 
 ## Configurare la correzione del prefisso
 
-1. Aprite **Impostazioni → Tipi di documento → ingranaggio → Regole di trasformazione → Gestisci regole di trasformazione**. Un amministratore dell'organizzazione deve attivare la funzione per il tipo selezionato.
+1. Aprite **Impostazioni → Elaborazione documenti → Tipi di documento → ingranaggio → Regole di trasformazione → Gestisci regole di trasformazione**. Un amministratore dell'organizzazione deve attivare la funzione per il tipo selezionato.
 2. Create una regola per un **campo di intestazione** con **Numero d'ordine (`Purchase Order`)** come destinazione. Leggete dal **campo stesso**.
-3. Per l'esecuzione condizionale, selezionate il numero d'ordine, **inizia con** e `060`.
+3. In **Only when…** selezionate **Purchase Order → starts with → `060`**.
 4. Rimuovete il passaggio iniziale di eliminazione degli spazi. Aggiungete **Affisso → Rimuovi prefisso → `060`**, poi **Affisso → Aggiungi prefisso → `06O`**. Nel secondo passaggio inserite la O maiuscola. La condizione limita entrambe le operazioni al prefisso interessato; gli altri caratteri restano invariati.
 5. Verificate l'anteprima, salvate la regola e riapritela. Provate un documento, salvatelo e ricaricatelo per verificare il numero d'ordine memorizzato.
 

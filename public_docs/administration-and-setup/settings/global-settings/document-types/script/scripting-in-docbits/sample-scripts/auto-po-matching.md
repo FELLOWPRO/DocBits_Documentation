@@ -4,9 +4,13 @@
 
 Attiva automaticamente l'abbinamento OA (Ordine di Acquisto) quando un numero OA e presente sulla fattura. Il microservizio po-match-service confronta le voci della fattura con l'OA e popola i risultati dell'abbinamento.
 
+## Prima di usarlo
+
+Lo script rimuove un «PO» iniziale dal numero dell'ordine di acquisto, qualunque cosa segua. Se i tuoi veri numeri d'ordine iniziano con le lettere PO (ad esempio «POLE-5»), rimuovi il blocco di pulizia, altrimenti l'abbinamento cercherà il numero sbagliato. I numeri PO già verificati vengono memorizzati nel documento e non vengono abbinati una seconda volta.
+
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 

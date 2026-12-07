@@ -17,7 +17,7 @@ Una colonna della tabella è un campo della tabella delle voci di riga. Tutto ci
 ## Ambito
 
 * Le colonne della tabella sono configurate **per tabella**, e una tabella appartiene a un **tipo di documento**. Le colonne delle fatture non influiscono sulle bolle di consegna.
-* La configurazione è **per organizzazione**. Le sotto-organizzazioni la ereditano.
+* La configurazione è **per organizzazione**.
 * Quali colonne vengono *compilate* per un determinato fornitore lo decide l'addestramento di quel fornitore o l'AI; la configurazione delle colonne stabilisce solo quali colonne esistono.
 
 ## Motivi tipici per modificare la configurazione

@@ -2,8 +2,6 @@
 
 Funzioni per leggere, scrivere e controllare i campi del documento.
 
-**Sorgente:** `module/script/helper/document_script_functions.py`
-
 ---
 
 ## get\_field\_value()

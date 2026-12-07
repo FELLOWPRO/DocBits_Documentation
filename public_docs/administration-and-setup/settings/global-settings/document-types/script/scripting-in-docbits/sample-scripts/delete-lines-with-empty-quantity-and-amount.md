@@ -1,92 +1,67 @@
-# Eliminare righe con quantita e importo vuoti
+# Eliminare Righe Vuote e Controllare l'Importo Netto
 
-#### Parte 1: Eliminare Righe con Quantita e Importo Vuoti
+## Cosa fa questo script?
 
-Questa sezione dello script elabora una tabella di fattura per rimuovere tutte le righe in cui sia la quantita che l'importo totale sono zero o non forniti.
+Due passaggi in un unico script per fatture con una tabella di righe:
 
-* **Verifica INVOICE\_TABLE:** Inizia verificando se la chiave `INVOICE_TABLE` esiste nel dizionario `tables_dict`.
-* **Iterare sulle Righe:** Per ogni riga nella tabella, lo script inizializza flag e variabili per determinare se esistono le colonne `TOTAL_AMOUNT` e `QUANTITY` e per catturare i loro valori.
-* **Verificare i Nomi delle Colonne:** Iterando attraverso ogni colonna di una riga, cerca le colonne chiamate `TOTAL_AMOUNT` e `QUANTITY`.
-  * Se viene trovato `TOTAL_AMOUNT`, cattura il valore. Se questo valore non e zero, lo converte in un numero a virgola mobile.
-  * Analogamente per `QUANTITY`, catturando e convertendo il valore se non e zero.
-* **Marcare la Riga per l'Eliminazione:** Dopo aver verificato entrambe le colonne in una riga, se sia l'importo totale che la quantita sono effettivamente zero (o essendo zero o non esistendo), la riga viene marcata per l'eliminazione impostando `row['is_deleted']` su `True`.
+1. **Rimuovere le righe vuote.** Le righe in cui quantità e importo di riga sono entrambi vuoti o pari a zero vengono contrassegnate come eliminate. Spesso si tratta di piè di pagina o righe vuote lette per errore come righe di tabella, che altrimenti verrebbero esportate.
+2. **Controllare i totali.** Gli importi di riga vengono sommati e confrontati con l'importo netto del documento. Se differiscono di più di 0,05, l'importo netto viene contrassegnato come non valido, così che una persona lo controlli.
 
-#### Parte 2: Validare il Totale delle Righe rispetto al Totale della Fattura
+## Prima di usarlo
 
-Questa sezione calcola l'importo totale da tutte le righe di una fattura e lo confronta con il totale riportato della fattura per validare la loro coerenza.
+* La tabella `INVOICE_TABLE`, le colonne `TOTAL_AMOUNT` e `QUANTITY` e il campo `net_amount` sono esempi; usa i nomi del tuo tipo di documento.
+* Lo script contrassegna le righe con `is_deleted`; non usa `remove_rows_from_table()`. Provalo su documenti di esempio e controlla le righe nella schermata di validazione prima di affidarti a esso. Per rimuovere invece le righe per posizione, vedi [Funzioni di Tabella](../table-functions.md#remove\_rows\_from\_table).
+* La tolleranza di 0,05 è un esempio. [Validazione Somma Tabella](table-sum-validation.md) usa 0,01; scegli un unico valore per tutti i tuoi script.
 
-* **Inizializzare il Totale delle Righe:** Inizia impostando una variabile `lines_total` a 0.0 per accumulare l'importo totale da tutte le righe.
-* **Sommare gli Importi delle Righe:** Itera su ogni riga nella `INVOICE_TABLE`, estraendo il `TOTAL_AMOUNT` da ciascuna e aggiungendolo a `lines_total`.
-* **Recuperare e Convertire il Totale della Fattura:** Ottiene l'importo totale della fattura usando la funzione helper `get_field_value` e lo converte in un numero a virgola mobile.
-* **Confrontare i Totali:** Infine, verifica se la differenza assoluta tra il totale calcolato delle righe (`lines_total`) e il totale riportato della fattura (`total_amount`) supera una soglia di 0,05. Se si, contrassegna il campo del totale fattura come non valido usando la funzione helper `set_field_as_invalid`, segnalando una discrepanza.
+## Trigger
+
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
+
+## Script Completo
 
 ```python
-##################################################
-# Eliminare righe con quantita e importo vuoti
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
+if table:
+    # Passaggio 1: contrassegnare come eliminate le righe con quantità e importo vuoti
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # lascia invariate le righe con valori non numerici
 
+    # Passaggio 2: confrontare la somma delle righe rimanenti con l'importo netto
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
-
-##################################################
-# Fine: Eliminare righe con quantita e importo vuoti
-##################################################
-
-##################################################
-# Validare il totale delle righe rispetto al totale della fattura
-##################################################
-lines_total = 0.0
-# Ottenere il totale delle righe
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Ottenere il totale della fattura
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Confrontare il totale delle righe con il totale della fattura
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# Fine: Validare il totale delle righe rispetto al totale della fattura
-##################################################
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### Riepilogo
+## Spiegazione Passo per Passo
 
-Lo script garantisce efficacemente l'integrita dei dati mediante:
+1. **Leggere la tabella** `INVOICE_TABLE`. Non succede nulla se il documento non ha una tabella di questo tipo.
+2. **Contrassegnare le righe vuote**: una riga viene contrassegnata come eliminata quando quantità e importo di riga sono entrambi zero o vuoti.
+3. **Sommare le righe rimanenti** (le righe eliminate vengono saltate).
+4. **Confrontare** la somma con l'importo netto. Se la differenza è superiore a 0,05, l'importo netto viene contrassegnato come non valido con il codice `AMOUNTS_MISMATCH` e il messaggio «Invoice total mismatches lines total».
 
-1. Rimozione delle righe di dati che non contribuiscono al totale finanziario della fattura a causa di quantita o importi mancanti.
-2. Validazione della coerenza tra la somma degli importi delle singole righe e il totale complessivo della fattura, evidenziando le discrepanze per ulteriori azioni.
+Questo aiuta a mantenere coerenti i dati per un sistema ERP che si aspetta importi esatti.
 
-Questa automazione aiuta a mantenere registri finanziari accurati e puo essere cruciale per sistemi come ERP che richiedono dati precisi per la contabilita e la reportistica finanziaria.
+## Funzioni Utilizzate
+
+- [get\_column\_value()](../table-functions.md#get\_column\_value) — Leggere i valori delle colonne dalle righe
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Leggere l'importo netto
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Mostrare un messaggio di validazione

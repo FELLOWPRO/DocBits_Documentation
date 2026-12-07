@@ -3,7 +3,7 @@
 ## La nuova colonna non compare nella schermata di validazione
 
 * Il documento è stato elaborato prima che la colonna fosse aggiunta. Le modifiche valgono per i documenti caricati o riavviati in seguito: **riavvia il documento** (Dashboard → menu del documento → Riavvia).
-* La colonna è **Nascosta**. Controlla il flag nell'elenco Colonne della Tabella.
+* La colonna è **Nascosta**. Controlla il flag nell'elenco Table columns.
 * La colonna è stata aggiunta a una **tabella diversa** da quella mostrata. La schermata di validazione mostra le tabelle del tipo di documento; confronta la colonna *Nome tabella*.
 * Il documento non è del tipo di documento che hai configurato.
 
@@ -14,7 +14,9 @@
 
 ## "Column name already exists"
 
-Nella tabella esiste già una colonna con lo stesso nome tecnico. Se non compare nell'elenco, si tratta di una colonna predefinita nascosta: il messaggio dice *Please activate it in Table Column settings*. Disattiva *Nascosta* su quella colonna invece di crearne una nuova.
+Nella tabella esiste già una colonna con lo stesso nome tecnico. Può trattarsi di una colonna predefinita nascosta, che non vedi nella schermata di validazione ma che è ancora presente nell'elenco Table columns. Disattiva *Hidden* su quella colonna invece di crearne una nuova.
+
+Il messaggio più lungo *Column name already exists – Please activate it in Table Column settings* compare ogni volta che la creazione di una colonna fallisce, anche per altri motivi. Se non esiste alcuna colonna con quel nome, controlla il titolo e il tipo e riprova.
 
 ## L'approvazione è bloccata da una colonna obbligatoria
 

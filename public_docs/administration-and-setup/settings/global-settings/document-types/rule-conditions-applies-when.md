@@ -169,7 +169,7 @@ Conoscere queste regole evita la maggior parte delle sorprese:
 2. **Tutto il resto viene confrontato come testo, dopo aver rimosso gli spazi iniziali e finali.** `" EUR "` equivale a `EUR`.
 3. **Maiuscole e minuscole contano**, a meno che **Aa** (ignora maiuscole/minuscole) non sia attivo.
 4. **Il vuoto è speciale.** Un campo mancante o vuoto:
-   * è vero per **is empty** e **is not**,
+   * è vero per **is empty** e per ogni confronto negato come **is not**,
    * è falso per **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** e tutti i confronti numerici.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Ogni funzione consente di provare una condizione prima di farvi affidamento:
 
 ### Leggere la traccia della condizione nei log
 
-Attivare **Log execution** in una regola. Ogni valutazione viene allora scritta in **Document Types → (tipo di documento) → Logs**. Aprire una voce: sotto **Log details** ogni riga di condizione è elencata con il valore atteso dalla regola, il valore che il documento aveva effettivamente e se la riga è stata superata.
+Attivare **Log execution** in una regola. Ogni valutazione viene allora scritta in **Document Types → (tipo di documento) → Logs**, vedi [Log di esecuzione delle regole](rule-execution-logs.md). Aprire una voce: **Log Details** mostra il record come JSON. Nell'elenco `conditions` ogni riga di condizione riporta il suo operatore, il campo, il valore atteso dalla regola, il valore che il documento aveva effettivamente e se la riga è stata superata.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Una voce di log con la traccia della condizione"><figcaption><p>La voce di log spiega perché la regola è stata saltata: la regola si aspettava <code>abcd</code>, il documento aveva <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="I dettagli di una voce di log di una regola di trasformazione saltata, con la traccia delle condizioni nei Log Details"><figcaption><p>La voce di log spiega perché la regola è stata saltata: la regola si aspettava <code>abcd</code>, il documento aveva <code>911892112</code></p></figcaption></figure>
 
-I log possono essere cercati per **Rule key**, **Rule ID** o **Document** e filtrati per tipo di regola, esito e data. Disattivare di nuovo **Log execution** al termine — scrive una voce per ogni valutazione e le regole vengono eseguite a ogni salvataggio.
+I log possono essere cercati per **Rule key**, **Rule ID** o **Document** e filtrati per tipo di regola, esito e data. Disattivare di nuovo **Log execution** al termine — scrive una voce per ogni valutazione (per le regole eseguite per ogni riga di tabella, eventualmente una per riga) e la tabella dei log continua a crescere.
 
 ## Errori comuni
 

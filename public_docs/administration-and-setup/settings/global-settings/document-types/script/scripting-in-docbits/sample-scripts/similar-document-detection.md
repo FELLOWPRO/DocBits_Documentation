@@ -1,16 +1,20 @@
 # Rilevamento Documenti Simili (Ricerca Vettoriale)
 
 {% hint style="info" %}
-**Disponibile dalla versione 11.48.0** — Richiede la licenza `OPENSEARCH_ENABLED`.
+**Prerequisito:** la ricerca fulltext deve essere abilitata per la tua organizzazione (preferenza `OPENSEARCH_ENABLED`); vedi [Funzioni di Ricerca Fulltext e Vettoriale](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Cosa fa questo script?
 
-Utilizza la ricerca di similarita basata su vettori per trovare documenti semanticamente simili a quello corrente. Se viene trovato un documento con piu del 95% di similarita, il numero fattura viene contrassegnato come potenzialmente fraudolento o duplicato.
+Cerca documenti il cui contenuto è quasi identico a quello del documento corrente e mostra un **avviso** sul numero di fattura. L'avviso aiuta una persona a decidere se il documento è una copia rinviata di una fattura già elaborata.
+
+{% hint style="warning" %}
+**Perché è solo un avviso:** Le fatture dello stesso fornitore usano di solito lo stesso layout e formulazioni simili, quindi anche fatture diverse possono essere molto simili. Un'alta similarità da sola non prova quindi né un duplicato né una frode. Usa una soglia alta (ad esempio il 98 % o più) e lascia decidere a una persona nella fase di controllo. Per un controllo esatto dei duplicati usa [Rilevamento Fatture Duplicate](duplicate-invoice-detection.md).
+{% endhint %}
 
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 
@@ -19,29 +23,24 @@ doc_id = document_json["doc_id"]
 similar = vector_search(doc_id, k=5)
 
 for doc in similar:
-    if doc["similarity_percent"] > 95:
+    if doc["similarity_percent"] >= 98:
         set_field_as_invalid(
             document_data, "invoice_id",
-            f"95%+ similar to: {doc['name']} (Score: {doc['similarity_percent']}%)"
+            f"Molto simile a: {doc['name']} ({doc['similarity_percent']}%) - controllare se è un duplicato"
         )
         break
 ```
 
 ## Spiegazione Passo per Passo
 
-1. **Ottieni l'ID del documento corrente** da `document_json`
-2. **Trova documenti simili** con `vector_search()` restituendo i 5 vicini piu prossimi
-3. **Controlla la soglia di similarita**: Se un documento supera il 95% di similarita, viene contrassegnato
-4. **Contrassegna come non valido** con il nome del documento simile e il punteggio di similarita
+1. **Ottenere l'ID del documento corrente** da `document_json`.
+2. **Trovare documenti simili** con `vector_search()`, che restituisce i 5 documenti più vicini.
+3. **Applicare una soglia alta**: solo un documento con una similarità del 98 % o più fa scattare l'avviso.
+4. **Mostrare l'avviso** sul numero di fattura con il nome del documento simile, così chi controlla può aprirlo e confrontarlo.
 
 ## Come Funziona la Ricerca Vettoriale
 
-Il testo OCR di ogni documento viene convertito in un embedding vettoriale a 384 dimensioni quando viene indicizzato. `vector_search()` trova i vicini piu prossimi in questo spazio vettoriale utilizzando k-NN (k-Nearest Neighbors), restituendo documenti il cui contenuto e semanticamente simile — anche se le parole esatte sono diverse.
-
-**Casi d'uso:**
-- Rilevamento frodi (fatture quasi identiche da "fornitori" diversi)
-- Rilevamento duplicati che va oltre la corrispondenza esatta del testo
-- Ricerca di documenti correlati in formati o lingue diverse
+Quando un documento viene indicizzato, il suo testo viene convertito in un'impronta numerica. `vector_search()` restituisce i documenti la cui impronta è più vicina, cioè documenti con contenuto simile anche se le parole esatte differiscono. La similarità viene mostrata come percentuale.
 
 ## Funzioni Utilizzate
 

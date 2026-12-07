@@ -17,21 +17,30 @@ Activar el interruptor no solo cambia un ajuste, sino que inicia una **suscripci
 **Workflow Builder es el interruptor principal que activa o desactiva DocFlow para toda la organización.** Como gestiona una suscripción, activarlo abre un cuadro de selección de plan y desactivarlo cancela la suscripción activa de DocFlow.
 {% endhint %}
 
-### Beneficios
+### Standard y Advanced
 
-* **Automatización**: Sustituya las entregas manuales por pasos automatizados (enrutamiento, aprobaciones, condiciones).
-* **Coherencia**: Cada documento sigue el mismo proceso definido.
-* **Visibilidad**: Los flujos de trabajo se diseñan y gestionan en un solo lugar.
+DocFlow ofrece dos tipos de flujo de trabajo, que se licencian por separado (el cuadro de diálogo de planes muestra las suscripciones disponibles):
+
+| Plan | Tipo de flujo de trabajo | Adecuado para |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard Workflow: una regla lineal de **When** (desencadenante), **And** (condiciones) y **Then** (acciones). | Automatizaciones sencillas, como el enrutamiento o el aviso. |
+| **DocFlow Advanced** | Advanced Workflow: conexiones explícitas, de modo que el éxito, una condición falsa y un error pueden seguir rutas distintas. | Procesos con caminos alternativos. |
+
+Consulte [Workflow](../../../workflow/README.md) para ver los diseñadores. Para el precio y las condiciones contractuales de un plan, consulte el cuadro de diálogo de planes y las condiciones de su suscripción.
 
 ### Cómo usarla
 
 1. Vaya a **Configuración**.
 2. Seleccione **Procesamiento de documentos**.
-3. Seleccione **Módulo**.
+3. Seleccione **Módulo** y abra **Document Integration**.
 4. Abra la sección **Tipo de documento**.
 5. Busque **Workflow Builder** y active el interruptor.
 6. En el cuadro de diálogo, elija su plan de DocFlow (Standard, opcionalmente Advanced) y confirme. DocFlow se activa una vez creada la suscripción.
 7. Después, diseñe sus flujos de trabajo de documentos en DocFlow; consulte la sección [Workflow](../../../workflow/README.md) para saber cómo crearlos.
+
+### Antes de desactivarlo
+
+Desactivar el interruptor cancela la suscripción a DocFlow y detiene los flujos de trabajo de toda la organización. Los documentos que estén esperando un paso del flujo (por ejemplo, una aprobación) dejan de ser gestionados por ese flujo, así que despéjelos o reasígnelos primero. Compruebe qué flujos de trabajo están activos antes de desactivarlo y acuerde el cambio con las personas que dependen de ellos.
 
 ### Cuándo usar esta función
 

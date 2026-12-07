@@ -82,4 +82,6 @@ Haga clic en **Guardar** para aplicar los cambios.
 
 {% hint style="info" %}
 Restringir los remitentes (Método 2) y elegir el destino correcto de **Enrutamiento de documentos** (Método 1) son las dos formas más habituales de mantener limpia una canalización entrante: solo los documentos que espera, dirigidos adonde usted quiere.
+
+Sin la restricción de remitentes, la dirección de importación acepta documentos de cualquier remitente que la conozca. Active **Import Document only from predefined E‑Mail(s)** si la dirección pudiera compartirse fuera de su organización. Active también la respuesta de error para que se detecten las importaciones fallidas.
 {% endhint %}

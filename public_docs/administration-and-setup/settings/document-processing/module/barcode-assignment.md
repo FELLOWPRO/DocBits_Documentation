@@ -6,9 +6,19 @@ La opción **Asignación por código de barras** (Barcode Assignment) añade una
 
 Esta opción está **desactivada de forma predeterminada**.
 
+### Cómo activarla
+
+1. Vaya a **Configuración**.
+2. Seleccione **Procesamiento de documentos** (grupo **Procesamiento de documentos** de la barra lateral).
+3. Seleccione **Módulo**.
+4. Abra la sección **Tipo de documento**.
+5. Busque **Asignación por código de barras** y active el interruptor.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruptor de Asignación por código de barras"><figcaption><p>El interruptor de Asignación por código de barras en Configuración → Procesamiento de documentos → Módulo.</p></figcaption></figure>
+
 ### Qué obtiene al activarla
 
-Una vez activada la opción, aparece un nuevo **botón de código de barras** (un icono de código QR) en la barra de herramientas del lado derecho de la **pantalla de validación** (`/field_validation_v1/…`). Este botón es el punto de entrada a toda la función — sin la opción, el icono permanece oculto.
+Una vez activada la opción, aparece un nuevo **botón de código de barras** (un icono de código QR) en la barra de herramientas del lado derecho de la **pantalla de validación**. Este botón es el punto de entrada a toda la función — sin la opción, el icono permanece oculto.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="El icono de código de barras (QR) en la barra de herramientas de validación"><figcaption><p>Con la opción activada, el icono de código de barras aparece en la barra de herramientas de validación.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits detecta los códigos de barras durante el procesamiento del documento y 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Factura de demostración con varios tipos de código de barras"><figcaption><p>Factura de demostración de DocBits con tres tipos de código de barras (código QR → número de pedido, Code 128 → número de factura, EAN-13 → GLN de proveedor), cada uno codificando un valor que puede asignar a un campo.</p></figcaption></figure>
 
 {% hint style="info" %}
-Qué tipos de código de barras se detectan lo controla la opción **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Si el diálogo muestra *«no barcodes extracted found»*, asegúrese de que la extracción de códigos de barras está activada y de que los tipos esperados (p. ej., `QRCODE`, `CODE128`, `EAN13`) están seleccionados. Consulte [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Qué tipos de código de barras se detectan lo controla la opción **Bar-Code / QR Code Extraction**. Si el diálogo muestra *«no barcodes extracted found»*, asegúrese de que la extracción de códigos de barras está activada y de que los tipos esperados (por ejemplo, código QR, Code 128, EAN-13) están seleccionados. Consulte [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Uso del diálogo de Asignación por código de barras
@@ -41,16 +51,6 @@ Qué tipos de código de barras se detectan lo controla la opción **Bar-Code / 
 5. En cuanto selecciona un campo, este se rellena con el valor del código de barras.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-es.png" alt="Borrador sin guardar: DEMO-PO-150 asignado a Orden de compra; el identificador de la factura queda sin asignar."><figcaption><p>Borrador sin guardar: DEMO-PO-150 asignado a Orden de compra; el identificador de la factura queda sin asignar.</p></figcaption></figure>
-
-### Cómo activarla
-
-1. Vaya a **Configuración**.
-2. Seleccione **Procesamiento de documentos**.
-3. Seleccione **Módulo**.
-4. Abra la sección **Tipo de documento**.
-5. Busque **Asignación por código de barras** y active el interruptor.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruptor de Asignación por código de barras"><figcaption><p>El interruptor de Asignación por código de barras en Configuración → Procesamiento de documentos → Módulo.</p></figcaption></figure>
 
 ### Beneficios
 

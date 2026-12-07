@@ -100,7 +100,7 @@ Karta **Weryfikacja podatkowa Vertex** zawiera przycisk **Weryfikacja podatkowa 
 
 ## Walidacja e-faktury
 
-Karta **Walidacja e-faktury** włącza walidację przychodzących e-faktur i pozwala zdecydować, czy dostawca jest powiadamiany o odrzuceniu faktury. Używaj jej, gdy otrzymujesz e-faktury i chcesz wychwytywać nieprawidłowe przy wpłynięciu; powiadamianie dostawcy jest opcjonalne, więc przed włączeniem sprawdź, czy Twoi dostawcy powinni otrzymywać takie wiadomości. Zobacz [Walidacja e-faktury](../../../document-processing/e-documents/validation-rules.md).
+Karta **Walidacja e-faktury** włącza walidację przychodzących e-faktur i pozwala zdecydować, czy dostawca jest powiadamiany o odrzuceniu faktury. Używaj jej, gdy otrzymujesz e-faktury i chcesz wychwytywać nieprawidłowe przy wpłynięciu; powiadamianie dostawcy jest opcjonalne, więc przed włączeniem sprawdź, czy Twoi dostawcy powinni otrzymywać takie wiadomości. Zobacz [Walidacja e-faktury](../../../document-processing/e-documents/validation-rules/README.md).
 
 ## Ekstrakcja tabeli
 

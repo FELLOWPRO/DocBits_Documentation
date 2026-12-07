@@ -53,14 +53,14 @@ Para resolver este problema, desactive la función E-Text—ya sea para el [prov
 
 
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-es.png" alt="Configuración de OCR en español."><figcaption><p>Configuración de OCR en español.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-es.png" alt="Configuración de OCR en español."><figcaption><p>Configuración de OCR en español.</p></figcaption></figure>
 
 
 2.  En **Configuración general del OCR**, desmarque la opción **Utilice E-Text si está disponible**.
 
 
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-es.png" alt="Configuración general de OCR y uso de E-Text."><figcaption><p>Configuración general de OCR y uso de E-Text.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-es.png" alt="Configuración general de OCR y uso de E-Text."><figcaption><p>Configuración general de OCR y uso de E-Text.</p></figcaption></figure>
 
 
 Las imágenes usan una factura ficticia con texto OCR disponible. Muestran comprobaciones de la interfaz, no un incidente reproducido de texto ausente.

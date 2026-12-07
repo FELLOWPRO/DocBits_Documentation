@@ -48,6 +48,8 @@ Wählen Sie eine Karte, um diesen Schritt zu öffnen. Das Drei-Punkte-Menü eine
 | **Auf Standard zurücksetzen** | Benutzerdefinierter Schritt | Entfernt Ihren benutzerdefinierten Schritt mit **allen seinen Versionen**, sodass wieder der Standard gilt. Dies kann nicht rückgängig gemacht werden. |
 | **Löschen** | Administratoransicht | Löscht den benutzerdefinierten Schritt mit allen seinen Versionen. Ein Standardschritt kann nicht gelöscht werden. Dies kann nicht rückgängig gemacht werden. |
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-de.png" alt="Drei-Punkte-Menü der Karte Transformation des EDI-Formats mit der Aktion Anpassen"><figcaption><p>Das Drei-Punkte-Menü eines Standardschritts bietet <strong>Anpassen</strong>.</p></figcaption></figure>
+
 Über den Karten fügt **Neu** ein zusätzliches Attribut für das Format hinzu, und **Alle auf Standard zurücksetzen** (nur sichtbar, wenn benutzerdefinierte Schritte existieren) entfernt alle benutzerdefinierten Schritte des Formats mit allen ihren Versionen. Die Oberfläche zeigt **Neu**, **Alle auf Standard zurücksetzen** und **Löschen** nur Administratoren.
 
 ## Einen Schritt bearbeiten
@@ -61,7 +63,11 @@ Die Detailseite hat für alle drei Schritte den gleichen Aufbau:
 * **Speichern** (oder **Strg + S**) speichert einen Entwurf. Speichern ist deaktiviert, solange das XML (XSLT) oder JSON ungültig ist, sodass Fehler abgefangen werden, bevor sie gespeichert werden.
 * Wenn Sie einen Schritt mit nicht gespeicherten Änderungen verlassen, fragt DocBits, ob Sie abbrechen, verwerfen oder speichern möchten.
 
-Das Bearbeiten einer aktiven oder bereits verwendeten Version ändert diese nicht: DocBits erstellt eine Entwurfskopie und öffnet diese. Ein Standardschritt wird nie geändert: Die erste Bearbeitung erstellt die eigene Kopie Ihrer Organisation. Ein unbenutzter Entwurf wird direkt bearbeitet. Ein von Hand geschriebener Schritt öffnet sich im Tab **Builder** mit einem Banner, das anbietet, ihn in den Builder umzuwandeln; die Umwandlung erstellt eine neue Version, und das Original bleibt erhalten.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-de.png" alt="Das geöffnete Versions-Dropdown der EDI-Transformation in der Kopfzeile mit v4 Aktiv, v3 Genehmigt und v2 Genehmigt samt Datum, Häkchen zum Aktivieren und Stiften zum Bearbeiten"><figcaption><p>Das Versions-Dropdown listet jede Version mit ihrem Status und bietet die Aktionen Aktivieren und Bearbeiten.</p></figcaption></figure>
+
+Das Bearbeiten einer aktiven oder bereits verwendeten Version ändert diese nicht: DocBits erstellt eine Entwurfskopie und öffnet diese. Ein Standardschritt wird nie geändert: Die erste Bearbeitung erstellt die eigene Kopie Ihrer Organisation. Ein unbenutzter Entwurf wird direkt bearbeitet. Ein von Hand geschriebener Schritt ist noch keine Builder-Vorlage: Der Tab **Builder** weist darauf hin und bietet **Neue Version erstellen und umwandeln** an, und der Tab **Code** zeigt dasselbe Angebot als Banner (**In Builder-Vorlage umwandeln**). Die Umwandlung erstellt eine neue Version, und das Original bleibt erhalten.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-de.png" alt="Tab Builder des Schritts Vorschau des EDI-Formats mit dem Hinweis Dieser Schritt ist noch keine Builder-Vorlage und den Schaltflächen Code anzeigen und Neue Version erstellen und umwandeln"><figcaption><p>Ein von Hand geschriebener Schritt bietet an, in eine Builder-Vorlage umgewandelt zu werden.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-de.png" alt="Die Detailseite einer Transformation mit Versions-Dropdown, den Tabs Builder, Code und Ablauf, der Beispieldokument-Auswahl und dem Stylesheet im Code-Editor"><figcaption><p>Die Detailseite: Versions-Dropdown in der Kopfzeile, Tabs Builder, Code und Ablauf, Beispieldokument und der Schritt selbst.</p></figcaption></figure>
 
@@ -70,6 +76,8 @@ Das Bearbeiten einer aktiven oder bereits verwendeten Version ändert diese nich
 Der **Builder** zeigt das Quell-XML links, das Mapping in der Mitte und das resultierende XML rechts. Wählen Sie ein Element im Quellbaum und ziehen Sie es auf ein Feld, oder fügen Sie einen festen Textwert hinzu.
 
 Ein Feld kann aus mehreren Teilen bestehen, und jeder Teil kann eine Bedingung haben: **existiert**, **fehlt**, **ist gleich**, **ist nicht gleich** oder ein freier XPath-Ausdruck, verknüpft mit **alle** oder **eine**. Die drei Bereiche lassen sich in der Größe ändern, und der Ergebnisbereich hat eine **Felder**-Liste und die **XML**-Ansicht.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-de.png" alt="Tab Builder der EDI-Transformation mit dem Quell-XML-Baum links, dem Mapping mit Bedingungen in der Mitte und dem Ergebnis mit den Ansichten Felder und XML rechts; noch kein Beispieldokument gewählt"><figcaption><p>Der Transformations-Builder: Quell-XML, Mapping mit Bedingungen und Ergebnis.</p></figcaption></figure>
 
 ### Extraktionspfade
 
@@ -84,6 +92,8 @@ Der Vorschau-Builder ordnet das PDF mit Drag-and-drop-Blöcken an und zeigt das 
 ### Ablauf
 
 **Ablauf** zeigt die gesamte Pipeline für das gewählte Beispieldokument: was die Transformation erzeugt hat, welche Werte die Extraktionspfade gefunden haben und wie die Vorschau sie darstellt. So prüfen Sie eine Änderung von Anfang bis Ende, ohne die Seite zu verlassen.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-de.png" alt="Tab Ablauf der EDI-Transformation mit der Pipeline Quell-XML, Transformation, DocBits-XML, Extraktionspfade mit Felder und Tabellen sowie Vorschau mit Vorschaudokument; der Detailbereich verlangt zuerst ein Beispieldokument"><figcaption><p>Der Tab Ablauf zeigt die gesamte Pipeline. Wählen Sie ein Beispieldokument, um die Daten in jeder Stufe zu sehen.</p></figcaption></figure>
 
 ## Wirksame Regeln und Aktivierung
 

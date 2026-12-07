@@ -16,11 +16,11 @@ O **WatchDog** é um serviço on-premise baseado em Windows que monitora pastas 
 
 ## Início Rápido
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
 
 ### 1. Baixe o WatchDog
 
-Baixe o `WatchDog.exe` em **Settings → Document Processing → WatchDog → General Tab** no aplicativo DocBits.
+Baixe o `WatchDog.exe` em **Settings → System & Administration → Watchdog → General Tab** no aplicativo DocBits.
 
 ### 2. Configure com a API Key
 
@@ -43,7 +43,7 @@ WatchDog.exe start
 
 Todas as configurações de importação e exportação são criadas diretamente no **aplicativo DocBits**:
 
-**Settings → Document Processing → WatchDog → Configurations Tab**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
 * **Import Configurations** — definem as pastas monitoradas e os tipos de documento
 * **Export Configurations** — definem os destinos de exportação, os modelos XSLT e os métodos de exportação

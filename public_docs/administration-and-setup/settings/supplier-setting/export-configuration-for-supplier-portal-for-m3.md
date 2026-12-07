@@ -1,49 +1,53 @@
-# Exportação de Configuração para o Portal do Fornecedor
+# Configuração de exportação do portal de fornecedores
 
 <figure><img src="../../../.gitbook/assets/prior-t014-pt.png" alt="Configuração de exportação do portal de fornecedores."><figcaption><p>Configuração de exportação do portal de fornecedores.</p></figcaption></figure>
 
-## Visão Geral
+## Visão geral
 
-O arquivo de configuração de exportação é um componente crucial no portal do fornecedor, definindo como os dados são mapeados entre o portal do fornecedor e o sistema ERP. Essa configuração garante que os dados sejam transferidos e sincronizados com precisão entre os sistemas, permitindo operações suaves e eficientes.
+Quando um fornecedor se regista ou altera os seus dados no portal de fornecedores, o DocBits pode criar ou atualizar o fornecedor no seu sistema ERP. A **configuração de exportação** define como: que programa ERP é chamado, que campo do portal vai para que campo do ERP e que valores fixos ou calculados são acrescentados. A configuração é um arquivo JSON, por isso é normalmente preparada por um consultor de integração ou por um administrador do DocBits que conheça tanto os campos do portal como os campos do ERP. Os exemplos desta página usam as interfaces do Infor ERP (programa `CRS620MI`).
 
-## Estrutura do Arquivo de Configuração
+Abra-a em **Configurações → Configurações do fornecedor → Configuração de exportação**. A página está disponível para administradores.
 
-O arquivo de configuração de exportação é estruturado como um objeto JSON que contém múltiplos mapeamentos. Cada mapeamento está associado a um programa específico no sistema ERP e define as ações a serem realizadas, os campos a serem mapeados e quaisquer condições a serem aplicadas.
+## Carregar ou alterar a configuração
 
-## Componentes Principais
+1. Abra **Configuração de exportação**.
+2. No painel da esquerda, as seções **ION-Mapping File**, **IDM Mapping File** e **Supplier Details Mapping** têm cada uma um campo **URL**. As duas primeiras permitem também carregar um arquivo de mapeamento. Se um arquivo já foi carregado antes, um botão **Download** permite recuperá-lo.
+3. A própria configuração JSON é mostrada no editor à direita. Edite-a aí ou substitua-a pelo modelo padrão.
+4. Selecione **Salvar** para aplicar a configuração.
 
-### 1. Programa
+Outros botões no editor:
 
-* **Definição**: Especifica o programa ERP ao qual o mapeamento se aplica.
-* **Exemplo**: `"program": "CRS620MI"`
+* **Usar modelo padrão** substitui o conteúdo atual pelo modelo de configuração padrão fornecido pelo DocBits. Use-o deliberadamente, porque as suas próprias alterações no editor são substituídas.
+* **Format** reformata o JSON para o tornar mais fácil de ler.
 
-### 2. Ações
+{% hint style="warning" %}
+A configuração controla o que é escrito no seu sistema ERP. Teste as alterações primeiro com um fornecedor de teste num ambiente que não seja de produção e guarde uma cópia da configuração funcional antes de a alterar.
+{% endhint %}
 
-* **Definição**: Define as ações que podem ser realizadas, como adicionar ou atualizar registros.
-*   **Exemplo**:
+## Estrutura do arquivo de configuração
 
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
+O arquivo é uma lista JSON. Cada entrada é um mapeamento para um programa ERP e define as ações a executar, os campos a mapear e eventuais condições.
 
-### 3. Mapeamento
+| Chave | Significado | Exemplo |
+| --- | --- | --- |
+| `program` | O programa ERP ao qual o mapeamento se aplica. | `"program": "CRS620MI"` |
+| `actions` | As ações ERP usadas para adicionar e para atualizar um registo. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | A lista de mapeamentos de campos. | Ver abaixo. |
+| `loop_on` | Repete o mapeamento para cada item de uma lista nos dados do portal, por exemplo cada endereço ou referência de contacto. | `"loop_on": "address_details"` |
 
-• Definição: Especifica o mapeamento entre campos no sistema ERP e campos no portal do fornecedor.
+### Entradas de mapeamento de campos
 
-• Componentes:
+| Chave | Significado |
+| --- | --- |
+| `erp_field_name` | O nome do campo no sistema ERP. |
+| `value_field_name` | O nome do campo correspondente no portal de fornecedores. |
+| `main_value_field` | Um campo do registo principal do fornecedor, usado dentro de um ciclo. |
+| `value` | Um valor fixo, usado quando não existe campo no portal. |
+| `if_conditions` | Condições opcionais que alteram o valor consoante um campo do portal. |
+| `value_field_calculated` | Um valor calculado em tempo de execução, por exemplo `now()` para a data atual. |
+| `mapping_field_name` e `mapping_list` | Traduzem um valor do portal para um valor ERP usando uma lista. |
 
-• erp\_field\_name: O nome do campo no sistema ERP.
-
-• value\_field\_name: O nome do campo correspondente no portal do fornecedor.
-
-• value: Um valor estático a ser usado se nenhum campo correspondente existir no portal do fornecedor.
-
-• if\_conditions: Condições opcionais que determinam o valor com base em certos critérios.
-
-• Exemplo:
+Exemplos:
 
 ```json
 {
@@ -52,19 +56,7 @@ O arquivo de configuração de exportação é estruturado como um objeto JSON q
 }
 ```
 
-### 4. Lógica Condicional (if\_conditions)
-
-• Definição: Especifica condições que devem ser atendidas para que um valor específico seja utilizado.
-
-• Componentes:
-
-• field\_name: O nome do campo no portal do fornecedor que é avaliado.
-
-• field\_value: O valor que aciona a condição.
-
-• then\_value: O valor a ser usado se a condição for atendida.
-
-• Exemplo:
+Um valor fixo que muda consoante o grupo de fornecedores (`SUTY` é `0`, mas `5` para o grupo `FRT`):
 
 ```json
 {
@@ -78,21 +70,7 @@ O arquivo de configuração de exportação é estruturado como um objeto JSON q
 }
 ```
 
-### 5. Laços (loop\_on)
-
-• Definição: Define as seções onde a configuração deve iterar sobre uma lista de itens, como detalhes de endereço ou referência.
-
-• Exemplo:
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Campos Calculados (value\_field\_calculated)
-
-• Definição: Especifica campos que devem ser calculados em tempo de execução, como gerar a data atual.
-
-• Exemplo:
+Um valor calculado:
 
 ```json
 {
@@ -101,17 +79,7 @@ O arquivo de configuração de exportação é estruturado como um objeto JSON q
 }
 ```
 
-### 7. Mapeamentos de Campo com Listas (mapping\_field\_name e mapping\_list)
-
-• Definição: Mapeia valores específicos do portal do fornecedor para valores correspondentes no sistema ERP com base em uma lista pré-definida.
-
-• Componentes:
-
-• mapping\_field\_name: O campo que determina o mapeamento.
-
-• mapping\_list: Um dicionário que traduz valores do portal do fornecedor para o sistema ERP.
-
-• Exemplo:
+Um valor traduzido através de uma lista:
 
 ```json
 {
@@ -128,97 +96,15 @@ O arquivo de configuração de exportação é estruturado como um objeto JSON q
 }
 ```
 
-## Exemplo de Quebra de Configuração
+## O que faz o exemplo completo abaixo
 
-### Adição e Atualização de Fornecedor (CRS620MI)
+| Mapeamento | Ações ERP | Dados do portal usados |
+| --- | --- | --- |
+| Fornecedor | `AddSupplier`, `UpdSupplier` | Número de fornecedor (`SUNO`), nome (`SUNM`), país (`CSCD`), número fiscal (`TINO`), mais valores fixos e condicionais. |
+| Endereços (`loop_on: address_details`) | `AddAddress` para adicionar e atualizar | Número de fornecedor, endereço (`ADR1`), cidade (`TOWN`), código postal (`PONO`); a data de início é calculada com `now()`. |
+| Referências (`loop_on: reference_details`) | `AddSupplierRef` para adicionar e atualizar | Número de fornecedor, tipo de referência, nome, telefone e e-mail; o tipo de referência é traduzido através de uma lista. |
 
-• Programa: CRS620MI
-
-• Ações:
-
-• Adicionar Fornecedor: AddSupplier
-
-• Atualizar Fornecedor: UpdSupplier
-
-• Campos de Mapeamento:
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• Campos adicionais incluem valores estáticos e mapeamentos condicionais.
-
-### Detalhes de Endereço (CRS620MI)
-
-• Loop Em: _**address\_details**_
-
-• Ações:
-
-• Adicionar Endereço: AddAddress
-
-• Atualizar Endereço: AddAddress
-
-• Campos de Mapeamento:
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• Campos adicionais incluem campos calculados como now() para a data atual.
-
-### Detalhes de Referência (CRS620MI)
-
-• Loop Em: _**reference\_details**_
-
-• Ações:
-
-• Adicionar Referência de Fornecedor: AddSupplierRef
-
-• Atualizar Referência de Fornecedor: AddSupplierRef
-
-• Campos de Mapeamento:
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID é mapeado usando uma lista para traduzir tipos como “PURCHASING”, “QA” e “FINANCE”.
-
-## Usando a Configuração de Exportação
-
-### 1. Carregando o Arquivo de Configuração
-
-#### 1. Navegue até a Configuração de Exportação:
-
-• Vá para a seção de Configuração de Exportação no menu principal.
-
-#### 2. Carregue o Arquivo de Configuração:
-
-• Clique nas seções ION-Mapping File ou IDM Mapping File para carregar o respectivo arquivo de configuração.
-
-#### 3. Salve a Configuração:
-
-• Após o upload, clique no botão Salvar para aplicar a configuração.
-
-### 2. Usando Modelos Padrão
-
-• Clique no botão Usar Modelo Padrão se desejar reverter para o modelo de configuração padrão fornecido pelo sistema.
-
-### 3. Formatando o JSON
-
-• Use o botão Formatar para formatar automaticamente o código JSON para melhor legibilidade.
-
-## Conclusão
-
-Este arquivo de configuração é essencial para garantir que os dados entre o portal do fornecedor e o sistema ERP sejam corretamente mapeados e sincronizados. Ao entender a estrutura e os componentes principais, os administradores podem gerenciar e personalizar efetivamente o processo de exportação para atender a seus requisitos de negócios específicos.
-
-## Exemplo Completo&#x20;
+## Exemplo completo
 
 ```json
 [{
@@ -279,7 +165,7 @@ Este arquivo de configuração é essencial para garantir que os dados entre o p
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

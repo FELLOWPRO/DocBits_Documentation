@@ -1,36 +1,17 @@
-# Solução de problemas
+# Resolução de problemas
 
-Estas dicas e etapas adicionais de solução de problemas ajudam a resolver atrasos na entrega de notificações:
+Se um e-mail esperado não chegar, percorra a tabela seguinte. Verifique primeiro a regra, depois o documento e, por fim, o destinatário.
 
-## Notificações atrasadas:
+| Sintoma | Causa provável | O que fazer |
+| --- | --- | --- |
+| Nenhum e-mail | A regra não está ativa. | Em **Configurações → Comunicação e Notificações → Notificação por e-mail**, abra o menu **Ações** da regra e selecione **Ativar**. |
+| Nenhum e-mail para um documento | O documento nunca atingiu o estado da regra, ou o seu tipo difere do tipo da regra. | Compare o estado e o tipo do documento com a regra. |
+| O e-mail chega mais tarde do que o esperado | O atraso da regra ainda não decorreu. O atraso mínimo é de cinco minutos. | Verifique **Unidade de tempo** e **Atraso** da regra. |
+| Nenhum e-mail apesar de o atraso ter decorrido | O estado do documento mudou antes de o atraso terminar. O e-mail só é enviado se o estado não tiver mudado após o atraso. | Abra os **Registros** da regra para ver que notificações foram acionadas. |
+| O modelo não pode ser selecionado na regra | Não existe modelo de e-mail para o tipo de documento. | Crie um modelo para o tipo de documento em **Configurações → Comunicação e Notificações → Modelos de e-mail** e volte à regra. Consulte [Modelos de e-mail](../e-mail-templates.md). |
+| O destinatário não recebe o e-mail | **Enviar e-mail para usuário/grupo atribuído** está ativo, mas ninguém está atribuído ao documento, ou o endereço de e-mail fixo está errado. | Verifique a atribuição do documento ou o **Endereço de email** da regra. Peça também ao destinatário que verifique a pasta de spam. |
+| E-mails em excesso | **Repita** está ativo com um atraso curto. | Mude para **Não repita** ou aumente o atraso. |
 
-* **Verifique atrasos de rede**:&#x20;
-* Certifique-se de que a rede pela qual as notificações são enviadas não esteja congestionada ou interrompida. Problemas de rede, como perda de pacotes ou atrasos, podem afetar a entrega de e-mails.
+## Verificar os registos
 
-
-
-* **Monitoramento da fila de e-mails:**&#x20;
-* Verifique a fila do servidor de e-mail para determinar se as notificações estão sendo enfileiradas e enviadas corretamente. Um grande número de e-mails na fila pode indicar problemas com o servidor de e-mail.
-
-
-
-* **Verificação da configuração SMTP:**
-* &#x20;Verifique se a configuração SMTP está correta e se o servidor de e-mail está configurado corretamente para enviar e-mails de saída. Confira as configurações de autenticação e o endereço do servidor para garantir que estejam corretos.
-
-
-
-* **Verifique firewalls e configurações de segurança:**&#x20;
-* Verifique as configurações de firewall e outras configurações de segurança para garantir que o servidor de e-mail esteja configurado corretamente para enviar e-mails de saída e que nenhuma porta usada para e-mail esteja bloqueada. O envio é necessário.
-
-
-
-* **Verificação da utilização do servidor:**&#x20;
-* Verifique a utilização do servidor que hospeda o sistema de gerenciamento de documentos para garantir que não haja gargalos de recursos que possam afetar a entrega das notificações.
-
-
-
-Ao realizar essas verificações adicionais, você pode identificar possíveis causas de notificações atrasadas e tomar as medidas adequadas para otimizar a entrega das notificações e garantir que os usuários sejam informados a tempo.
-
-\
-
-
+Abra o menu **Ações** da regra e selecione **Registros**. O registo lista o nome do documento, a hora de acionamento, o destinatário e o estado de cada notificação. Se o documento não aparecer no registo, a regra não foi acionada para ele. Se aparecer, o e-mail foi acionado e o passo seguinte é verificar o endereço do destinatário e a pasta de spam.

@@ -1,35 +1,30 @@
 # Configuração do Identity Service Provider
 
-Configurar o Identity Service Provider (IdP) para integrar com o DocBits requer algumas etapas específicas. Aqui está um guia para fazer isso:
+As **Configurações do Provedor de Serviços de Identidade** indicam ao DocBits qual fornecedor de identidade (IdP) autentica os seus usuários. Configure-as depois de ter registado o DocBits no seu IdP, porque o arquivo de metadados do IdP de que precisa aqui só está disponível nessa altura. A secção aplica-se a qualquer fornecedor SAML, por exemplo Microsoft Entra ID ou Infor OS Portal.
 
-<figure><img src="../../../../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+**Onde:** Configurações → Sistema e Administração → Integração e SSO → Configurações do Provedor de Serviços de Identidade. Precisa de acesso de administrador.
 
-**Acessando a interface de configuração do IdP**
+<figure><img src="../../../../.gitbook/assets/image (199).png" alt="Configurações do Provedor de Serviços de Identidade com o campo ID do tenant, a linha Carregar arquivo com o botão Importar e o botão Configurar"><figcaption><p>Configurações do Provedor de Serviços de Identidade: ID do tenant, arquivo de metadados e Configurar.</p></figcaption></figure>
 
-* Faça login no seu Identity Service Provider (IdP) como administrador.
-* Navegue até as configurações ou a interface de configuração dedicada ao gerenciamento de integrações SAML.
+## Campos
 
-**Inserindo o Tenant ID:**
+| Campo | O que introduzir |
+| --- | --- |
+| **ID do tenant** | O identificador do tenant do seu fornecedor de identidade, por exemplo o ID do tenant da Microsoft ou o ID do tenant da Infor. |
+| **Carregar arquivo** | Os metadados XML SAML exportados do seu fornecedor de identidade. Use **Importar** para selecionar o arquivo. |
+| **Configurar** | Carrega o arquivo juntamente com o ID do tenant e salva a configuração. |
 
-* Procure a seção que permite a configuração de novas integrações SAML.
-* Insira o tenant ID do DocBits. Este ID identifica a sua conta do DocBits para o IdP e permite a comunicação segura entre os dois sistemas.
+## Passos
 
-**Importando os arquivos necessários:**
+1. Registe o DocBits no seu fornecedor de identidade com os valores de **Configurações do provedor de serviços SSO** (ID da entidade, URL do SSO, URL SLO, ou os metadados do provedor de serviços transferidos).
+2. Exporte os metadados XML SAML do fornecedor de identidade.
+3. No DocBits, introduza o **ID do tenant**, selecione o arquivo XML com **Importar** e selecione **Configurar**. Um ID do tenant sozinho não é suficiente; selecione o arquivo antes de escolher **Configurar**.
+4. Teste o início de sessão com um usuário atribuído.
 
-* O DocBits geralmente requer o download de metadados ou a adição de detalhes de configuração específicos. Consulte a documentação do seu IdP para ver quais etapas são necessárias.
-* Baixe o arquivo de metadados do DocBits ou importe-o no menu de configuração do seu IdP. Como alternativa, você pode inserir manualmente os detalhes de configuração necessários, dependendo do que o seu IdP suporta.
+Não carregue aqui os metadados do provedor de serviços do DocBits. Eles descrevem o DocBits, não o seu fornecedor de identidade.
 
-**Configurar as definições de integração:**
+{% hint style="warning" %}
+Um ID do tenant ou um arquivo de metadados errado pode impedir os usuários de iniciar sessão através do SSO. Mantenha uma sessão de administrador aberta enquanto configura e testa, e teste com um usuário antes de informar todos.
+{% endhint %}
 
-* Certifique-se de que as definições de integração, como a SSO URL, o Entity ID e o certificado SAML, estejam corretas.
-* Verifique se a URL de Single Log-Out (SLO) e os demais parâmetros necessários estão configurados corretamente. Eles são essenciais para uma autenticação e um logout tranquilos via SAML.
-
-**Verificar a configuração:**
-
-* Reserve um tempo para garantir que todas as informações inseridas estejam corretas e que não haja erros de digitação ou configurações incorretas.
-* Execute testes para garantir que os usuários consigam fazer login no DocBits via SAML com sucesso e que o Single Log-Out esteja funcionando corretamente.
-
-**Considerações de segurança:**
-
-* Certifique-se de que todos os arquivos transferidos e os detalhes de configuração sejam tratados de forma segura para evitar vazamentos de dados ou acessos não autorizados.
-* Proteja informações sensíveis, como certificados SAML e credenciais, contra acesso não autorizado e armazene-as em um local seguro.
+Para os procedimentos completos, consulte [SSO do Microsoft Entra](configuring-single-sign-on-sso/sso-configuration/azure-sso.md) e [Infor OS Portal V2](configuring-single-sign-on-sso/sso-configuration/v2.md). As notas gerais encontram-se em [Configurar o início de sessão único (SSO)](configuring-single-sign-on-sso/README.md) e [Resolução de Problemas Comuns](troubleshooting-common-issues.md).

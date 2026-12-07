@@ -1,46 +1,33 @@
-# Análise de Logins
+# Sign-ins (Activity & Audit)
 
-## Vídeo tutorial: Empresa, assinatura e auditoria
+A aba **Sign-ins** mostra aos administradores quando as pessoas iniciaram sessão no DocBits, como o fizeram e que tentativas falharam. Substitui a antiga página Análise de Logins; o endereço antigo `/settings/login-analytics` abre esta aba.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/pt.mp4" %}
-Informações da empresa, plano de assinatura e registros de auditoria no DocBits
-{% endembed %}
+> **Acesso:** abra **Configurações → Sistema e Administração → Activity & Audit** com uma conta de administrador e escolha a aba **Sign-ins**. Para o último login de um único usuário, a página [Usuários](README.md) é suficiente.
 
-O vídeo mostra as informações e as preferências da empresa, o plano de assinatura, a atividade de login e os registros de auditoria.
+## Encontrar logins
 
-A **Análise de Logins** oferece aos administradores uma visão somente leitura, abrangendo toda a organização, sobre *quando* e *com que frequência* as pessoas acessam o DocBits. Ela responde a perguntas como "os logins estão em tendência de alta?", "quantos usuários distintos estiveram ativos neste mês?" e "quando ocorrem os picos de uso?" — sem expor as credenciais ou os dados pessoais de qualquer usuário individual.
+| Controle | O que faz |
+|---|---|
+| **Search** | Encontra os logins de uma pessoa. Introduza pelo menos dois caracteres. |
+| **Period** | Limita a lista aos últimos 7, 30 ou 90 dias (padrão: 30). Períodos mais longos só são oferecidos se o ambiente guardar esse histórico. |
+| **Result** | Mostra apenas logins **Successful** ou apenas **Failed**; sem escolha, são mostrados ambos. |
+| **Refresh** | Carrega a lista novamente. |
 
-> **Acesso:** Abra **Configurações → Organização e Acesso → Usuários** e clique no botão **Análise de Logins** no canto superior direito (`/settings/login-analytics`).
+## Gráfico e resumo
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-pt.png" alt="Resumo da análise de acessos."><figcaption><p>Resumo da análise de acessos.</p></figcaption></figure>
+Acima da tabela, um gráfico mostra os logins bem-sucedidos e falhados ao longo do período selecionado, com uma frase que resume o período (número de logins e de pessoas distintas). Se existirem tentativas falhadas, a frase liga a elas para que possa filtrar a lista com um clique.
 
-## Intervalo de tempo
+## Tabela
 
-Escolha o período a ser analisado com o seletor no canto superior direito: **7D**, **30D**, **90D**, **180D**, **Ano** ou **Personalizado** para um intervalo de datas livre. Tudo na página — o gráfico e os cartões de resumo — é recalculado para o período que você escolher.
+| Coluna | Significado |
+|---|---|
+| **User** | A pessoa que iniciou sessão. |
+| **When** | Data e hora da tentativa. |
+| **Method** | Como a pessoa iniciou sessão: senha, SAML, Microsoft, Google ou outro. |
+| **Result** | **Successful** ou **Failed**. Tentativas falhadas repetidas em sequência são mostradas como uma única entrada com o seu número. |
+| **Reason** | Para tentativas falhadas, o motivo, por exemplo uma senha errada. |
+| **Browser · Device** | O navegador e o tipo de dispositivo (computador, tablet ou telemóvel). |
 
-O banner **Informações de dados** indica novamente a janela exata em exibição (por exemplo, *Showing data from 19.05.2026 to 18.06.2026*), de modo que fica sempre claro quais datas os números abrangem.
+User, When, Method e Result podem ser ordenados clicando no cabeçalho. A tabela mostra 10, 25 ou 50 entradas por página.
 
-## Gráfico de atividade de login
-
-O gráfico traça duas séries ao longo do período selecionado:
-
-| Série | Significado |
-|--------|-------------|
-| **Total de logins** | O número de acessos por dia, incluindo logins repetidos pela mesma pessoa. |
-| **Usuários únicos** | Quantos usuários *distintos* fizeram login naquele dia. |
-
-Passe o cursor sobre qualquer ponto para ler o valor exato daquele dia. Os picos mostram os seus dias de maior movimento; uma linha de **Usuários únicos** plana sob uma linha de **Total de logins** cheia de picos significa que poucas pessoas fizeram login muitas vezes.
-
-## Cartões de resumo
-
-Abaixo do gráfico, três cartões resumem todo o período selecionado:
-
-| Cartão | Significado |
-|------|-------------|
-| **Total de logins** | Todos os acessos ao longo do período. |
-| **Usuários únicos** | Usuários distintos que fizeram login pelo menos uma vez. |
-| **Média/Dia** | Número médio de logins por dia ao longo do período. |
-
-## Privacidade
-
-A Análise de Logins informa apenas números **agregados** — contagens e tendências da organização como um todo. Ela não lista usuários individuais, endereços de e-mail ou endereços IP. Para visualizar ou editar a conta de uma pessoa específica, utilize a página [Usuários](README.md).
+As contas e os seus direitos são alterados na página [Usuários](README.md). Para saber quem criou, alterou ou excluiu recursos, consulte a [Auditoria de acesso](../../../log-settings/access-audit.md).

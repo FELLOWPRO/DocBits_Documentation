@@ -140,6 +140,7 @@
 * [Configurações](administration-and-setup/settings/README.md)
   * [Orientação no Novo Layout](administration-and-setup/settings/ui-redesign-guide.md)
   * [Assistente de Configurações](administration-and-setup/settings/settings-assistant/README.md)
+    * [Assistente de Configurações: o que o chat pode fazer](administration-and-setup/settings/settings-assistant/settings-assistant-chat.md)
   * [Configurações globais](administration-and-setup/settings/global-settings/README.md)
     * [Informações da empresa](administration-and-setup/settings/global-settings/company-information/README.md)
       * [Preferências da empresa](administration-and-setup/settings/global-settings/company-information/company-preferences.md)

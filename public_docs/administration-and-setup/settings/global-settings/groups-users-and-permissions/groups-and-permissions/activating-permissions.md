@@ -1,49 +1,44 @@
-# Ativando Permissões
+# Ativar Permissões
+
+O sistema de permissões baseado em grupos é ligado ou desligado com um único interruptor, **Ativar/desativar grupos e permissões**, na parte superior de **Configurações → Organização e Acesso → Grupos e Permissões**. O interruptor afeta de uma só vez todos os usuários da organização e é salvo imediatamente, por isso decida com cuidado quando o alterar.
 
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
 Tutorial de grupos e permissões do DocBits: definir funções dos utilizadores, direitos de acesso e proteger a sua área de trabalho
 {% endembed %}
 
-Habilitar ou desabilitar o sistema de permissões usando o interruptor tem vários efeitos na funcionalidade do DocBits.
+| | Ligado | Desligado |
+|---|---|---|
+| Lista de grupos na página | Mostrada; pode criar grupos e definir permissões | Não mostrada |
+| Acesso dos usuários | Os usuários sem direitos de administrador recebem apenas o que os seus grupos permitem; se um usuário estiver em vários grupos, aplica-se a permissão mais alta por ação | As permissões de grupo não são aplicadas; todos os usuários têm acesso total |
+| Administradores da organização | Nunca restringidos | Nunca restringidos |
 
-## **Habilitando o sistema de permissões:**
+## Ativar o sistema de permissões
 
-<figure><img src="../../../../../.gitbook/assets/prior-u007-pt.png" alt="Seleção de um grupo para consultar as permissões."><figcaption><p>Seleção de um grupo para consultar as permissões.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/groups-and-permissions-toggle-on-20261207.png" alt="Página Grupos e Permissões com o interruptor de ativação ligado e a lista de grupos"><figcaption><p>O interruptor de ativação na parte superior da página está ligado; os grupos são listados abaixo dele.</p></figcaption></figure>
 
-* Quando o sistema de permissões está habilitado, as permissões de acesso para usuários e grupos são aplicadas.
-* Os usuários só recebem acesso aos recursos que estão explicitamente autorizados a acessar com base nas permissões atribuídas.
-* Os administradores podem gerenciar as permissões para usuários e grupos individuais e garantir que apenas pessoas autorizadas possam visualizar ou editar os dados.
+* Quando o sistema de permissões está ativado, as permissões de acesso de usuários e grupos são aplicadas.
+* Os usuários só têm acesso ao que as permissões dos seus grupos permitem explicitamente.
+* Os administradores gerenciam as permissões por grupo e garantem que apenas pessoas autorizadas possam ver ou editar os dados.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u004-pt.png" alt="Matriz de permissões por tipo de documento e ação. Alguns níveis de acesso permanecem em inglês."><figcaption><p>Matriz de permissões por tipo de documento e ação. Alguns níveis de acesso permanecem em inglês.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/group-permission-matrix-20261207.png" alt="Página de Controle de Acesso de um grupo com Acesso, Listar, Visualizar, Editar, Excluir, Atualização em Massa e níveis de aprovação por tipo de documento"><figcaption><p>A matriz de permissões de um grupo (consulte <a href="access-control.md">Controle de Acesso</a>).</p></figcaption></figure>
 
-## Apenas documentos atribuídos
+{% hint style="warning" %}
+Antes de ativar o sistema numa organização em produção, configure primeiro os grupos e as suas permissões e teste-os com um usuário de teste sem direitos de administrador. Um tipo de documento que nenhum grupo tenha habilitado não está disponível para usuários não administradores. Um usuário que não pertence a nenhum grupo fica limitado, no painel, aos documentos que carregou ou que lhe foram atribuídos, por isso verifique se cada usuário está no grupo certo.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u008-pt.png" alt="Níveis de acesso por ação na matriz de permissões. Alguns níveis de acesso permanecem em inglês."><figcaption><p>Níveis de acesso por ação na matriz de permissões. Alguns níveis de acesso permanecem em inglês.</p></figcaption></figure>
+## Limitar os usuários aos seus próprios documentos ou aos atribuídos
 
-O botão de alternância **Somente documentos atribuídos** controla a visibilidade dos documentos para os usuários com base em suas atribuições de grupo. Quando habilitado, os usuários só podem ver documentos atribuídos especificamente a eles ou a um grupo do qual façam parte. Quando desabilitado, os usuários com a permissão de visualização apropriada podem ver todos os documentos, independentemente da atribuição.
+Não existe um interruptor separado para isto. No [Controle de Acesso](access-control.md) do grupo, defina o escopo de uma ação como **Listar** ou **Visualizar** como **Owner**, **Assignee** ou **Owner & Assignee**. Os membros passam então a ver ou tratar apenas documentos que carregaram ou que lhes foram atribuídos, ou a um dos seus grupos. Os documentos que ninguém atribuiu ficam invisíveis para esses membros, por isso verifique o seu processo de atribuição antes de usar estes escopos.
 
-#### Funcionalidade
+## Desativar o sistema de permissões
 
-* **Estado desligado (padrão)**:
-  * Quando a alternância está desligada, os usuários que fazem parte de um grupo podem ver todos os documentos se tiverem a permissão de visualização apropriada. A atribuição de documentos não afeta a visibilidade.
-* **Estado ligado**:
-  * Quando a alternância está ligada, os usuários só podem ver documentos atribuídos explicitamente a eles ou a um grupo do qual façam parte. Isso impõe uma visibilidade de documentos mais restrita, baseada nas atribuições de grupo.
+* Quando o sistema de permissões está desligado, as configurações dos grupos permanecem guardadas mas não são aplicadas, e todos os usuários têm acesso total.
+* Isto pode ser útil quando é temporariamente necessária uma colaboração aberta.
+* O risco de fuga de dados ou de acesso não autorizado aumenta, porque os usuários podem conseguir abrir informações sensíveis que não estão autorizados a ver.
 
-#### Cenário de Exemplo
+Ativar ou desativar o sistema de permissões é uma decisão importante, baseada nos seus requisitos de segurança e na forma de trabalhar da sua organização. Onde a privacidade e o controle de acesso são críticos, deixe o sistema ativado. Desligue-o apenas temporariamente e com cautela.
 
-1. **Padrão (estado desligado)**:
-   * Um usuário que faz parte do grupo "Sales" pode ver todos os documentos do sistema que tem permissão para visualizar, mesmo que não estejam atribuídos a ele.
-2. **Habilitado (estado ligado)**:
-   * Um usuário do grupo "Sales" só pode ver documentos atribuídos a ele ou ao grupo "Sales", o que restringe o acesso a documentos fora de suas atribuições.
+## Páginas relacionadas
 
-## Desabilitando o sistema de permissões:
-
-<figure><img src="../../../../../.gitbook/assets/prior-u009-pt.png" alt="Opção para ativar a gestão de permissões."><figcaption><p>Opção para ativar a gestão de permissões.</p></figcaption></figure>
-
-* Quando o sistema de permissões está desabilitado, todas as permissões de acesso são removidas e os usuários normalmente têm acesso irrestrito a todos os recursos.
-* Isso pode ser útil quando a colaboração aberta é temporariamente necessária sem as restrições do controle de acesso.
-* No entanto, pode haver um risco aumentado de vazamento de dados ou acesso não autorizado, pois os usuários podem ser capazes de acessar informações sensíveis às quais não estão autorizados a acessar.
-
-Habilitar ou desabilitar o sistema de permissões é uma decisão importante com base nos requisitos de segurança e na forma como a organização opera. Em ambientes onde a privacidade e o controle de acesso são críticos, é comum deixar o sistema de permissões habilitado para garantir a integridade e a confidencialidade dos dados. Em outros casos, desabilitar o sistema de permissões pode ser temporariamente necessário para facilitar a colaboração, mas deve ser usado com cautela para minimizar os potenciais riscos de segurança.
-
-A interface atual utiliza uma matriz de permissões por tipo de documento e ação. Alguns níveis de acesso podem permanecer em inglês. As instruções do antigo controlo Only Assigned Documents aplicam-se apenas às versões que o disponibilizam.
+* [Controle de Acesso](access-control.md) para a matriz de permissões.
+* [Resolução de problemas](troubleshooting.md) se os usuários não conseguirem ver documentos ou ações.

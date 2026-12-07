@@ -1,6 +1,6 @@
-# Orientação no Novo Layout
+# Orientação no DocBits
 
-Esta página é uma orientação rápida ao layout atual do DocBits — onde encontrar as coisas, como funciona a navegação e como usar as novas ajudas. Use como referência se uma tela parecer diferente do que você lembra ou se não conseguir encontrar uma configuração imediatamente.
+Esta página é uma orientação rápida à navegação do DocBits: como funciona a barra lateral, onde fica cada tipo de configuração e como saltar de uma tela para a sua documentação. Use-a se não conseguir encontrar uma configuração imediatamente. A lista completa das páginas de Configurações está na página [Configurações](README.md).
 
 ## A barra lateral
 
@@ -11,37 +11,32 @@ A barra lateral principal lista cada seção do DocBits para a qual você tem pe
 
 Para a explicação completa de reordenar, ocultar e fixar, veja [Barra Lateral Personalizável](../../end-user-and-partner-section/end-user-section/customizable-sidebar.md).
 
-## Onde as configurações ficam agora
+## Onde ficam as configurações
 
-O menu Configurações está agrupado por intenção, e não por modelo de dados. Se você lembra de uma configuração mas não consegue encontrá-la, tente o grupo correspondente abaixo:
+O menu Configurações tem cinco grupos: Organização e Acesso, Processamento de documentos, Comunicação e Notificações, Sistema e Administração e Configurações do fornecedor. Se você lembra de uma configuração mas não consegue encontrá-la, tente a entrada correspondente abaixo:
 
-| Você procura… | Abra Settings → |
+| Você procura… | Abra Configurações → |
 |---|---|
-| Nome da empresa, logotipo, fuso horário, cor do app | Empresa e Usuários → Company Information |
-| Usuários, grupos, permissões | Empresa e Usuários → Grupos, Usuários e Permissões |
-| Chaves de API, conexões ERP, configurações de exportação | Integração |
-| Tipos de documento, campos, scripts, EDI, treinamento de modelo | Tipos de Documento |
-| Configurações OCR, árvores de decisão, listas de valores, gerenciador de regras | Processamento de Documentos |
-| Auditoria de acesso, analítica, índice de texto completo, log de eventos | Logs e Pesquisa |
-| Portal do fornecedor, Watchdog | Configuração |
-
-Dentro de cada grupo, as páginas mais usadas ficam no topo.
-
-## Páginas de configurações longas — navegação por âncoras
-
-As páginas de configurações com muitas seções (como a visão geral das configurações ou a configuração de um Tipo de Documento) agora exibem uma lista de links de âncora no cabeçalho. Clique em uma âncora para saltar até aquela seção. A URL é atualizada conforme você rola, então o link para uma seção específica pode ser compartilhado ou favoritado.
+| Nome da empresa, endereço e identificadores legais | Organização e Acesso → Informações da empresa |
+| Cor do app e tema | Organização e Acesso → Aparência |
+| Usuários, suborganizações, grupos, permissões | Organização e Acesso → Usuários, Suborganizações, Grupos e Permissões |
+| Tipos de documento, campos, scripts, treinamento de modelo | Processamento de documentos → Tipos de documentos |
+| Documentos eletrônicos (EDI) | Processamento de documentos → Documentos eletrônicos |
+| Configurações OCR, árvores de decisão | Processamento de documentos → Configurações de OCR, Árvores de Decisão |
+| Listas de valores, gerenciador de regras | Processamento de documentos → Pesquisar Dados Mestres → Lista de Valores, Gerenciamento de regras |
+| Configurações de exportação | Processamento de documentos → Exportar |
+| Chaves de API, início de sessão único | Sistema e Administração → Integração e SSO |
+| Integrações de terceiros (ERP), Watchdog | Sistema e Administração → Integrações de terceiros, Cão de guarda |
+| Auditoria de acesso e log de eventos | Sistema e Administração → Activity & Audit |
+| Portal do fornecedor | Configurações do fornecedor |
 
 ## Encontrando documentação enquanto trabalha — ícones de ajuda
 
-A maioria das páginas de configurações, diálogos e telas de ferramentas agora exibe um pequeno ícone **?** no cabeçalho.
+Muitas páginas de configurações, diálogos e telas de ferramentas exibem um pequeno ícone **?** no cabeçalho.
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-pt.png" alt="Ícone de ajuda no cabeçalho de uma página"><figcaption><p>O ícone de ajuda abre a página de documentação correspondente em uma nova aba.</p></figcaption></figure>
 
 Um clique abre a página correspondente em `docs.docbits.com` em uma nova aba — sem precisar pesquisar a documentação. O ícone respeita o idioma da interface e abre a documentação traduzida quando existe; caso contrário, recorre ao inglês.
-
-## Entrando
-
-A tela de login, a redefinição de senha e os pontos de entrada SSO (Microsoft 365, Google, Infor OS) compartilham o mesmo layout do restante do DocBits. Os erros aparecem diretamente sob o campo que os gerou; a redefinição de senha e o link de ajuda ficam ao final do formulário. O fluxo é o mesmo de antes — apenas a aparência foi atualizada.
 
 ## Se algo parecer faltar
 

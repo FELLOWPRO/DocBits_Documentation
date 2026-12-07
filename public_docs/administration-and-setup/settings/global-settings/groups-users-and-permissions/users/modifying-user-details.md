@@ -1,45 +1,44 @@
-# Modificando Detalhes do Usuário
+# Modificar os dados do usuário
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-pt.png" alt="Gestão de utilizadores com dados pessoais ocultos."><figcaption><p>Gestão de utilizadores com dados pessoais ocultos.</p></figcaption></figure>
+Use esta página para alterar os dados ou os direitos de um usuário, desativar uma conta quando alguém sai ou remover um usuário definitivamente. Precisa de direitos de administrador. Abra **Configurações → Organização e Acesso → Usuários**.
 
-* **Fazendo login como administrador:** Faça login com seus privilégios de administrador.
-* **Acessando a gestão de usuários:** Navegue até as configurações do usuário onde você pode editar usuários existentes.
-* **Selecionando usuários:** Encontre e selecione o usuário cujos detalhes você deseja alterar. Isso pode ser feito clicando no nome de usuário ou em um botão de edição ao lado do usuário.
+<figure><img src="../../../../../.gitbook/assets/prior-u001-pt.png" alt="Lista de usuários em Configurações com as colunas Nome, E-mail, Último login, Administrador, Administrador do sistema e Ativo"><figcaption><p>Configurações → Organização e Acesso → Usuários. Clique numa linha para abrir o usuário ou use o menu Ações da linha.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="Lista de seleção de usuários"><figcaption></figcaption></figure>
+## Editar um usuário
 
-*   **Editando detalhes do usuário:** Um formulário aparecerá contendo os detalhes atuais do usuário. Edite os campos necessários de acordo com as alterações que você deseja fazer. Os detalhes típicos a serem editados incluem:
+1. Abra **Configurações → Organização e Acesso → Usuários**.
+2. Encontre o usuário (se a lista for longa, use a barra de **Pesquisa**, que procura por nome e endereço de e-mail) e escolha **Editar** no menu da linha, ou clique na linha e use **Editar** na página de detalhes.
+3. Altere os campos na caixa de diálogo **Editar usuário**:
 
-    * Nome e sobrenome
-    * Endereço de e-mail
-    * Função do usuário ou nível de permissão
+   | Campo | O que faz |
+   |---|---|
+   | **Primeiro nome**, **Sobrenome** | O nome do usuário como é mostrado no DocBits. O sobrenome é obrigatório. |
+   | **E-mail** | Somente leitura. O endereço de e-mail não pode ser alterado. |
+   | **Senha** e **Confirme sua senha** | Opcionais. Preencha-os apenas se quiser definir uma nova senha para o usuário. A senha precisa de pelo menos 8 caracteres, com uma letra minúscula, uma maiúscula, um dígito e um caractere especial; a caixa de diálogo mostra que regras estão cumpridas e avisa se as duas entradas não coincidirem. Uma nova senha definida aqui encerra as sessões atuais do usuário. |
+   | **Conta ativa** | Desligue-a para impedir o usuário de fazer login sem excluir a conta. |
+   | **Administrador** | Concede direitos de administrador: acesso a todas as configurações e à gestão de usuários. Marcar **Administrador do sistema** define-o automaticamente. |
+   | **Administrador do sistema** | A única conta que o DocBits usa para ações automáticas. Se a organização já tiver uma, o DocBits recusa uma segunda. Não pode alterar isto para a sua própria conta. Consulte [Privilégios de Administrador](admin-privileges.md#administrador-vs-administrador-do-sistema). |
 
-    <figure><img src="../../../../../.gitbook/assets/prior-u002-pt.png" alt="Formulário de edição de utilizador com valores ocultos."><figcaption><p>Formulário de edição de utilizador com valores ocultos.</p></figcaption></figure>
-* **Salvando Alterações:** Revise quaisquer alterações que você fez e clique em Salvar para salvar os novos detalhes do usuário.
+   <figure><img src="../../../../../.gitbook/assets/prior-u002-pt.png" alt="Caixa de diálogo Editar usuário com nome, e-mail, senha, Conta ativa e campos de função"><figcaption><p>A caixa de diálogo Editar usuário.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="Botão para salvar as alterações do usuário"><figcaption></figcaption></figure>
+4. Clique em **Salvar**.
 
-* **Revise o impacto das alterações de função:** Se você alterou a função do usuário, revise o impacto dessa mudança nos níveis de acesso de segurança. Certifique-se de que, após a mudança de função, o usuário tenha as permissões necessárias para continuar desempenhando suas funções.
-* **Enviar notificação (opcional):** Você pode enviar uma notificação ao usuário para informá-lo sobre as alterações feitas.
+Uma alteração de função aplica-se ao que o usuário pode fazer em Configurações. Se atribuir ou retirar direitos de **Administrador**, verifique depois que o usuário ainda consegue fazer o seu trabalho. Os documentos que o usuário vê são controlados separadamente por [Grupos e Permissões](../groups-and-permissions/README.md).
 
-Após concluir essas etapas, os detalhes do usuário são atualizados com sucesso e o usuário possui as novas informações e permissões de acordo com as alterações feitas.
+## A página de detalhes do usuário
 
-## Removendo Usuários:
+Clique numa linha para abrir a página de detalhes. Mostra o nome, um selo **Ativo** ou **Inativo**, o endereço de e-mail e o último login, e oferece os botões **Reenviar e-mail de definição de senha**, **Editar** e **Excluir usuário**. Abaixo, cartões mostram as informações da conta (data de criação, empresa, função, se o usuário é Administrador ou Administrador do sistema), os grupos e suborganizações a que o usuário pertence e a atividade recente (último login, quem editou a conta por último, histórico de logins).
 
-* **Selecionando Usuários:** Encontre e selecione o usuário cujo acesso você deseja remover. Isso pode ser feito clicando no nome do usuário ou em um botão de edição ao lado do usuário.
+**Reenviar e-mail de definição de senha** envia um novo link após uma confirmação. O link é válido por 24 horas; um link anterior continua válido. O DocBits permite um e-mail por usuário e por minuto e não o envia para contas desativadas.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="Seleção de usuário para exclusão"><figcaption></figcaption></figure>
+## Desativar um usuário em vez de excluir
 
-* **Removendo Acesso:** Clique em "deletar" para remover o usuário.
+Quando alguém sai da empresa ou se ausenta por muito tempo, desligue **Conta ativa**. O usuário deixa de poder fazer login e a conta permanece na lista (mostrada com a caixa **Ativo** desmarcada), para que possa voltar a ativá-la mais tarde. As associações a suborganizações são mantidas. Prefira isto à exclusão.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="Botão para excluir usuário"><figcaption></figcaption></figure>
+## Excluir um usuário
 
-* **Confirmação:** Você será solicitado a confirmar a remoção do usuário.
+A exclusão é permanente e remove o usuário da sua organização e de todas as suas suborganizações. Não pode excluir a sua própria conta. O DocBits avisa: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="Caixa de diálogo de confirmação de exclusão do usuário"><figcaption></figcaption></figure>
-
-* **Notificação Opcional:** Você pode opcionalmente enviar uma notificação ao usuário para informá-lo sobre a remoção de seu acesso.
-* **Revisar Tarefas e Documentos:** Antes de remover o usuário, revise quais tarefas ou documentos estão atribuídos ao usuário. Mova ou transfira a responsabilidade por essas tarefas ou documentos para outro usuário para garantir que nada seja perdido ou deixado inacabado.
-* **Salvar Alterações:** Confirme a remoção do usuário e salve as alterações.
-
-Seguindo essas etapas, você pode garantir que o acesso do usuário seja removido com segurança enquanto gerencia adequadamente todas as tarefas e documentos relevantes.
+1. Antes de excluir, verifique que tarefas ou documentos estão atribuídos ao usuário e passe-os a um colega, para que nada fique por concluir.
+2. Escolha **Excluir** no menu da linha do usuário (ou **Excluir usuário** na página de detalhes).
+3. Confirme com **Excluir usuário**.

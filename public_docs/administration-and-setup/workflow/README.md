@@ -108,7 +108,7 @@ A ordem de execução importa quando vários workflows processam o mesmo documen
 
 **Fluxo de trabalho padrão**
 
-Para uma regra linear escolho Standard Workflow. Quando define o evento inicial, E acrescenta condições, e Então executa as ações. A biblioteca contém os cartões disponíveis.
+Para uma regra linear escolho Standard Workflow. **Quando** define o evento inicial, **E** acrescenta condições, e **Então** executa as ações. A biblioteca contém os cartões disponíveis.
 
 **Fluxo de trabalho avançado**
 
@@ -132,7 +132,7 @@ O Card SDK serve para extensões próprias. Os programadores podem utilizar um m
 
 **Verificar a preparação**
 
-Antes de construir confirmo a organização, o acesso, a licença necessária, os campos do documento e o resultado pretendido. Decido se uma regra linear é suficiente. No próximo vídeo criamos um Standard Workflow passo a passo.
+Antes de construir confirmo a organização, o acesso, a licença necessária, os campos do documento e o resultado pretendido. Decido se uma regra linear é suficiente. O próximo vídeo mostra como criar um Standard Workflow passo a passo.
 
 </details>
 

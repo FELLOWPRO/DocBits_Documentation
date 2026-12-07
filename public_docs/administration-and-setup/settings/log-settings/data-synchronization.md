@@ -7,7 +7,7 @@ Utilize esta vista quando faltar um fornecedor, uma encomenda ou outro dado mest
 ## Passo a passo
 
 1. Confirme organização, suborganização relevante e empresa de origem do ERP.
-2. Abra **Definições → Registo de atividade → Sincronização de dados**. As versões antigas colocam a vista nas definições dos registos.
+2. Abra a página **Sincronização de dados** (`/settings/data-sync-settings`). Está disponível para administradores.
 3. Localize o tipo em **Data Type** e leia **Last Synchronization Time** no formato de data configurado. As atualizações recentes surgem primeiro.
 4. Compare a hora com a alteração esperada na origem. Uma atualização recente de fornecedores não comprova encomendas atualizadas.
 5. Procure o identificador em falta nos dados mestres ou encomendas. Compare empresa, número de fornecedor/encomenda e identificadores das linhas com a origem.

@@ -4,7 +4,7 @@
 
 Esta documentação ajuda os administradores a entender as mensagens de erro do WatchDog e a solucionar problemas.
 
-**Local na interface:** Settings → Document Processing → WatchDog
+**Local na interface:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -12,7 +12,7 @@ Esta documentação ajuda os administradores a entender as mensagens de erro do 
 
 ### 1.1 Aba General
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
 
 * **Download:** Baixe o WatchDog.exe mais recente
 * **API Key:** Copie o comando de configuração
@@ -38,7 +38,7 @@ Esta documentação ajuda os administradores a entender as mensagens de erro do 
 
 ### 1.4 Aba Logs
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
 
 * Mostra todos os eventos do WatchDog vindos do OpenSearch
 * Filtrável por tipo de evento, período etc.
@@ -56,7 +56,7 @@ Esta documentação ajuda os administradores a entender as mensagens de erro do 
 
 ### 1.5 Aba XSLT Templates
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
 
 * Envie e gerencie modelos de transformação XSLT
 * Validação em tempo real com análise de campos

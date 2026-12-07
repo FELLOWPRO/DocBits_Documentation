@@ -12,7 +12,7 @@ Como cada integração pode ter a sua própria chave, pode desligar uma sem pert
 
 ## Abrir a gestão de chaves API
 
-Vá a **Configurações** e selecione **Integração e SSO** em **Sistema e Administração**.
+Vá a **Configurações → Sistema e Administração → Integração e SSO**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t020-pt.png" alt="Acesso à gestão de chaves API."><figcaption><p>Acesso à gestão de chaves API.</p></figcaption></figure>
 
@@ -26,12 +26,12 @@ A secção **Chave de API** no topo da página lista todas as chaves que a sua o
 
 | Coluna | O que lhe diz |
 | --- | --- |
-| **Chave** | Os primeiros caracteres da chave, seguidos de `****`. O resto nunca mais é mostrado depois de a criar — consulte [Criar uma chave API](#criar-uma-chave-api). |
+| **Chave** | Os primeiros caracteres da chave, seguidos de `****`. O ícone de cópia junto dele copia este prefixo visível, não a chave completa. O resto nunca mais é mostrado depois de a criar — consulte [Criar uma chave API](#criar-uma-chave-api). |
 | **Nome** | O nome que deu à chave, com a descrição por baixo. |
 | **Expira** | A data em que a chave deixa de funcionar, ou **Nunca** se não tiver definido nenhuma. |
 | **Último uso** | Quando chegou pela última vez um pedido com esta chave. **Nunca usado** significa que nenhum sistema a usou ainda — útil para detetar chaves que pode remover com segurança. |
 | **Status** | **Ativo** significa que a chave funciona. Uma chave revogada fica desligada permanentemente. |
-| **Ações** | O menu de três pontos, onde pode revogar a chave. |
+| **Ações** | O menu de três pontos: **Editar** altera o nome e a descrição, **Revogar** desliga a chave permanentemente e **Excluir** remove uma chave que já foi revogada. |
 
 Se tiver mais chaves do que cabem numa página, use os controlos de paginação no fundo da lista.
 
@@ -52,7 +52,7 @@ Se tiver mais chaves do que cabem numa página, use os controlos de paginação 
 | **Descrição** | Opcional. Espaço para uma nota sobre para que serve a chave ou quem a configurou. |
 | **Validade** | Escolha uma data de expiração, ou deixe em **Nunca expira**. Uma data de expiração é a opção mais segura: a chave reforma-se sozinha se a integração alguma vez for esquecida. |
 
-3. Clique em **Criar**. O DocBits mostra-lhe a nova chave:
+3. Clique em **Criar**. O DocBits mostra-lhe a nova chave uma única vez, numa caixa de diálogo com um ícone de cópia.
 
 4. Copie a chave com o ícone de cópia e cole-a diretamente no sistema que a vai usar, ou no seu gestor de palavras-passe.
 5. Assinale **Copiei e salvei esta chave.** e clique em **Feito**.
@@ -65,4 +65,8 @@ Trate a chave como uma palavra-passe. Qualquer pessoa que a tenha pode atuar sob
 
 Consulte [Armazenamento seguro de credenciais](../../../../security/secure-storage-of-credentials.md).
 
-A chave API completa aparece apenas uma vez, durante a criação. Copie-a para o armazenamento seguro aprovado e verifique a cópia antes de fechar a janela. A lista não volta a mostrar a chave secreta completa.
+## Revogar ou excluir uma chave
+
+* **Revogue** uma chave assim que for exposta ou a integração for desativada. O DocBits pede confirmação e avisa que *esta ação não pode ser anulada*; a chave deixa de funcionar imediatamente.
+* **Excluir** só está disponível para chaves já revogadas. Remove a chave da lista de forma permanente e não pode ser anulado.
+* Depois de revogar uma chave, crie uma nova e atualize a integração que a usava. Use uma chave por sistema e substitua as chaves regularmente, criando primeiro a nova chave e revogando depois a antiga.

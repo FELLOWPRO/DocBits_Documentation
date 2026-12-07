@@ -10,56 +10,93 @@ O vídeo mostra as informações e as preferências da empresa, o plano de assin
 
 <figure><img src="../../../../.gitbook/assets/subscriptions_overview.png" alt="Plano de subscrição"><figcaption><p>Página Plano de subscrição</p></figcaption></figure>
 
-A página **Plano de subscrição** oferece uma visão geral completa da sua subscrição DocBits num único local: o plano em si, as subscrições de aplicações e funcionalidades ativadas para a sua organização e a utilização de tokens. Abra-a em **Definições → Organização e acesso → Plano de subscrição**.
+A página **Plano de subscrição** oferece aos administradores uma visão geral completa da subscrição DocBits num único local: o próprio plano, as subscrições de aplicações e funcionalidades ativadas para a sua organização e a utilização de tokens. Abra-a em **Configurações → Organização e Acesso → Plano de Assinatura**.
+
+> **Acesso:** a página está disponível apenas para administradores.
+
+A página tem quatro secções recolhíveis. **Assinaturas de recursos** e **Usage analytics** estão abertas quando chega; **Plano de Assinatura** e **Uso da assinatura** começam recolhidas. Duas secções mostram o consumo: **Usage analytics** compara o seu consumo com a quantidade incluída e avisa antes de esta se esgotar, e **Uso da assinatura** lista o consumo por período em detalhe.
 
 ## Plano de subscrição
 
-O primeiro cartão mostra a sua subscrição DocBits — o número de dias restantes e as datas de início e fim — juntamente com contagens em tempo real da sua organização:
+Esta secção começa recolhida. Mostra um cartão por subscrição principal. O cabeçalho do cartão é o nome do plano da subscrição (por exemplo **DocBits**) com o número de dias restantes e as datas de início e fim. Sem subscrição, o cartão indica **Sem assinatura**. Por baixo existem três cartões com valores em tempo real da sua organização, cada um com uma linha **Contar**:
 
 | Cartão | Descrição |
-|------|-------------|
-| **DocBits** | Dias restantes e datas de início e fim da sua subscrição. |
-| **Utilizadores** | O número de utilizadores na sua organização. |
+| --- | --- |
+| **Usuários** | O número de usuários na sua organização. |
 | **Suborganização** | O número de suborganizações. |
-| **Fornecedores** | O número de fornecedores. |
+| **Fornecedores** | O número de fornecedores (organizações de fornecedores libertadas para si). |
 
-## Subscrições de funcionalidades
+## Assinaturas de recursos
 
-<figure><img src="../../../../.gitbook/assets/subscriptions_feature_subscriptions.png" alt="Subscrições de funcionalidades"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subscriptions_feature_subscriptions.png" alt="Assinaturas de recursos"><figcaption></figcaption></figure>
 
-Esta secção lista cada aplicação e funcionalidade DocBits e indica se está ativada para a sua organização.
-
-| Coluna | Descrição |
-|--------|-------------|
-| **Aplicação** | A aplicação ou funcionalidade DocBits (p. ex., AI Workforce, Operator, DocFlow, AI Search, BOD Ingestion, SQL BI Connector). |
-| **Subscrição** | O plano subscrito para essa aplicação. |
-| **Estado** | **Ativo**, **A cancelar** (ativo até à data de fim e depois termina) ou **Nenhum** quando a aplicação não está subscrita. |
-| **Início / Fim** | O período da subscrição. |
-| **Dias restantes** | Dias até à data de fim. |
-| **Ações** | Menu de ações por aplicação. |
-
-## Utilização da subscrição
-
-<figure><img src="../../../../.gitbook/assets/subscriptions_usage.png" alt="Utilização da subscrição"><figcaption></figcaption></figure>
-
-Monitorize a utilização de tokens e de fluxos de trabalho durante um período selecionado. Utilize o botão **Selecionar** para escolher o intervalo de datas.
-
-| Coluna | Descrição |
-|--------|-------------|
-| **Tipo** | A categoria de utilização — Documento, Fluxo de trabalho, Fluxo de trabalho avançado ou DocNet. |
-| **De / Até** | O período a que se refere a utilização. |
-| **Tokens utilizados** | Tokens consumidos no período. |
-| **Tokens restantes** | Tokens disponíveis no período. |
-
-## Usage
-
-O painel **Usage** por baixo do cartão começa recolhido. Abra-o para ver o que a sua organização consumiu por período.
+Esta secção está aberta por predefinição. Lista um conjunto fixo de 11 aplicações e funcionalidades DocBits e mostra se cada uma está subscrita para a sua organização: AI Workforce, Operator, DocFlow, DocFlow Advanced, AI Search, AI Warehouse, BOD Ingestion, Integration 3rd Party, Supplier Portal, SQL BI Connector e DocScan.
 
 | Coluna | Descrição |
 | --- | --- |
-| **Type** | A categoria de utilização: Document, Workflow, Advanced Workflow ou DocNet. |
-| **From / To** | O período para o qual a utilização é reportada. |
-| **Tokens used** | Tokens consumidos no período. |
-| **Remaining tokens** | Tokens restantes para o período. |
+| **Aplicativo** | A aplicação ou funcionalidade DocBits. |
+| **Subscrição** | O plano subscrito para essa aplicação, ou **Não inscrito**. |
+| **Status** | Consulte a tabela de estados abaixo. |
+| **Data de início / Data de término** | O período da subscrição (duas colunas). |
+| **Dias restantes** | Dias restantes até à data de fim. |
+| **Ações** | Menu da linha (três pontos). As entradas dependem do estado da aplicação, ver abaixo. |
 
-Use **Select** para escolher o intervalo de datas que a tabela abrange e clique no cabeçalho de uma coluna para ordenar as linhas por essa coluna.
+| Status | Significado |
+| --- | --- |
+| **Ativo** | A subscrição está em vigor e renova-se automaticamente. |
+| **Cancelando** | A subscrição ainda está ativa, mas a renovação automática está desligada, por isso termina na data de fim. |
+| **Expirado** | A subscrição já não está ativa. |
+| **Nenhum** | A aplicação nunca foi subscrita. |
+
+### Ações por aplicação
+
+| Ação | Mostrada quando | O que faz |
+|---|---|---|
+| **Subscribe** | O estado é **Nenhum** ou **Expirado** | Abre a caixa de diálogo **Escolha o seu plano**. |
+| **Gerenciar** | O estado é **Ativo** | Abre a mesma caixa de diálogo para alterar o plano desta aplicação. |
+| **Resume subscription** | O estado é **Cancelando** | Reativa imediatamente a subscrição, para que continue em vez de terminar. |
+| **Alterar início do contrato** | A aplicação tem uma subscrição, e apenas para administradores globais do DocBits | Altera a data a partir da qual os tokens restantes são contados por ano de contrato. |
+
+A caixa de diálogo **Escolha o seu plano** mostra um cartão por plano disponível, com o seu nome e a duração em dias. Um selo assinala o plano atualmente **Ativo** e o plano **Recomendado**. Use **Cancelar** para sair sem alterações.
+
+> **Aviso:** **Confirmar** nesta caixa de diálogo cria ou altera uma subscrição real da sua organização. Não o use para explorar a página.
+
+Uma subscrição em cancelamento permanece ativa até à sua data de fim. Verifique a data de fim antes de cancelar uma aplicação de que os seus processos dependem.
+
+## Usage analytics
+
+<figure><img src="../../../../.gitbook/assets/subscriptions_usage_analytics.png" alt="Usage analytics"><figcaption><p>Cartão Usage analytics</p></figcaption></figure>
+
+Esta secção está aberta por predefinição. Mostra quanto da quantidade de tokens incluída as suas aplicações subscritas já utilizaram no período de faturação atual. A linha de cabeçalho indica esse período, por exemplo `Current billing period: Jan 1, 2026 – Dec 31, 2026`. O período é o seu ano de contrato: vai de um aniversário do início da subscrição ao seguinte, pelo que só é um ano civil se o contrato começar a 1 de janeiro. Só são incluídas as subscrições da própria organização que não expiraram.
+
+Cada aplicação com uma quantidade de tokens tem uma linha:
+
+| Elemento | Descrição |
+| --- | --- |
+| **Aplicação** e plano | A aplicação e a subscrição a que a quantidade pertence (p. ex. AI Workforce, DocNet). |
+| Barra de progresso | Parte dos tokens incluídos já utilizada. |
+| Texto de utilização | Tokens utilizados da quantidade incluída, com a percentagem, p. ex. `5,040,000 of 12,000,000 tokens used (42%)`. |
+| Estado | **Within limit**, **Approaching limit** a partir de 80% da quantidade incluída, ou **Over limit** a partir de 100%. |
+
+Quando uma linha ultrapassa o limite, acrescenta a linha **Over the included amount by N tokens**. Se a utilização ainda não foi calculada para uma subscrição, a linha indica **Usage is not available yet for this subscription**, e se o carregamento falhar o cartão mostra **Usage data could not be loaded. Please try again later.** A nota de rodapé do cartão indica os limiares: aviso a partir de 80% da quantidade incluída, acima do limite a partir de 100%.
+
+A página apenas comunica o estado. Esta documentação não faz qualquer afirmação sobre o que acontece ao processamento quando um limite é excedido; pergunte ao seu contacto DocBits se o contrato define consequências.
+
+### Utilização nos últimos seis meses
+
+O gráfico por baixo das linhas mostra o consumo mensal de tokens de uma única aplicação, para o mês atual e os cinco meses anteriores. Escolha a aplicação na lista **Aplicativo** acima do gráfico.
+
+Se nenhuma subscrição tiver uma quantidade de tokens, o cartão mostra **No active subscription with a token allowance** e o gráfico mostra **No usage recorded in the last six months**.
+
+## Uso da assinatura
+
+A secção **Uso da assinatura** (subtítulo: monitorize a utilização de tokens e de fluxos de trabalho) começa recolhida. Abra-a para ver o que a sua organização consumiu num período.
+
+| Coluna | Descrição |
+| --- | --- |
+| **Tipo** | A categoria de utilização. **Documento** está sempre listado. **Fluxo de trabalho**, **Fluxo de trabalho avançado** e **DocNet** só são listados quando a respetiva função está ativada para a sua organização. |
+| **De / Para** | O período a que se refere a utilização. |
+| **Tokens utilizados** | Tokens consumidos no período. |
+| **Fichas restantes** | O crédito restante da sua subscrição ativa. Este valor não depende do período selecionado e pode ser negativo quando foram utilizados mais tokens do que os incluídos. |
+
+Por predefinição, a tabela abrange o mês civil atual. Use **Selecione** para abrir um calendário e escolher outro intervalo, e confirme com **OK** (ou saia com **Fechar**). Selecionar um único dia comunica apenas esse dia. Para ordenar, clique na pequena seta para cima ou para baixo junto à etiqueta de **Tipo**, **De**, **Para** ou **Fichas restantes**; clicar na própria etiqueta não ordena.

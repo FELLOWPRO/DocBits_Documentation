@@ -1,35 +1,28 @@
-# Gerenciando notificações
+# Gerir notificações
 
-Para editar, desativar ou excluir notificações existentes e adaptá-las a mudanças nos fluxos de trabalho de processamento de documentos ou nas responsabilidades dos usuários, você pode fazer o seguinte:
+Abra **Configurações → Comunicação e Notificações → Notificação por e-mail** para ver as regras da sua organização. Uma regra liga um estado de documento a um modelo de e-mail e a um destinatário. O exemplo abaixo mostra uma regra para faturas.
 
-**Navegue até as configurações de notificação:** Vá até as configurações do seu sistema, onde você pode gerenciar notificações. Você as encontra na seção “Settings”, “Global Settings” e, em seguida, em “Email notification”.
+## Exemplo: uma fatura está pronta para validação
 
-<figure><img src="../../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+Antes de criar uma regra, prepare um modelo de e-mail para **Fatura** em **Configurações → Comunicação e Notificações → Modelos de e-mail**. O modelo fornece o assunto e a mensagem do e-mail.
 
-<figure><img src="../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+1. Selecione **+ Novo** na página **Notificação por e-mail**.
+2. Introduza um nome como **Fatura pronta para validação**, selecione **Fatura** como tipo de documento e escolha o modelo de e-mail preparado.
+3. Escolha **Pronto para validação** como estado e **Médio** como prioridade. Defina **Unidade de tempo** como **MINUTOS** e **Atraso** como **10**. O atraso mínimo para minutos é cinco.
+4. Selecione **Enviar e-mail para usuário/grupo atribuído**. Ative **Não repita** se a mensagem deve ser enviada apenas uma vez. Reveja o destinatário e a temporização e, depois, selecione **Salvar**.
 
-**Procure a lista de notificações existentes:** Nas configurações de notificação, você encontra uma lista de notificações existentes. Essa lista mostra todas as notificações que estão configuradas no momento.
+<figure><img src="../../../../.gitbook/assets/dbdc-164-example-form-en-20260930.png" alt="Regra de notificação preenchida para Fatura, Pronto para validação, atraso de dez minutos e o utilizador ou grupo atribuído"><figcaption><p>A regra de exemplo aberta para edição. Os seus valores mostram quando e a quem a notificação é enviada.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+A regra aparece agora na lista. Verifique o nome, o tipo de documento, o estado, o atraso e o destinatário antes de ativar uma regra. Uma regra que não está ativa mostra **Ativar** no menu **Ações**.
 
-**Edite uma notificação:** Para editar uma notificação existente, localize-a na lista e selecione a opção de edição. Isso permite alterar as configurações da notificação, como o tipo de documento, o status, os eventos de acionamento ou os destinatários.
+<figure><img src="../../../../.gitbook/assets/dbdc-164-example-list-en-20260930.png" alt="Lista de notificações por e-mail com a regra de exemplo para Fatura"><figcaption><p>A regra aparece na lista.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="192"><figcaption></figcaption></figure>
+## Editar, ativar ou eliminar uma regra
 
-<figure><img src="../../../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="375"><figcaption></figcaption></figure>
+Abra o menu **Ações** da linha. **Editar** abre a regra e os seus valores atuais. **Ativar** ativa uma regra inativa; uma regra ativa oferece **Desativar**. **Registros** abre o histórico de notificações da regra: para cada notificação, lista o nome do documento, a hora em que foi acionada, o destinatário e o estado, para que possa verificar se e quando foi enviado um e-mail para um documento. **Excluir** remove a regra após confirmação. Verifique os destinatários e a temporização antes de ativar ou alterar uma regra: um atraso curto combinado com **Repita** pode levar a muitos e-mails para o mesmo documento.
 
-**Desative uma notificação:** Se quiser desativar uma notificação temporariamente, localize-a na lista e selecione a opção para desativá-la. Isso interrompe a notificação temporariamente sem excluí-la, para que você possa reativá-la mais tarde, se necessário.
+<figure><img src="../../../../.gitbook/assets/dbdc-164-example-actions-en-20260930.png" alt="Menu Ações de uma regra de notificação inativa com Editar, Ativar, Registros e Excluir"><figcaption><p>As ações disponíveis dependem de a regra estar ativa ou não.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="116"><figcaption></figcaption></figure>
+Se a lista indicar **Nenhum registro encontrado!**, crie primeiro uma regra. Se a lista de **Tipo de documento** ou de modelos de e-mail estiver vazia, configure um tipo de documento ativo e um modelo correspondente antes de voltar a este formulário.
 
-**Exclua uma notificação:** Para remover uma notificação permanentemente, localize-a na lista e selecione a opção de exclusão. Isso remove a notificação completamente do sistema e ela não pode ser restaurada.
-
-<figure><img src="../../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="106"><figcaption></figcaption></figure>
-
-**Adapte-se às mudanças:** Revise periodicamente as suas configurações de notificação e ajuste-as conforme necessário para refletir mudanças nos fluxos de trabalho de processamento de documentos ou nas responsabilidades dos usuários. Isso pode incluir atualizar notificações devido a novos eventos, mudanças de responsabilidades ou outras mudanças organizacionais.
-
-**Salve as alterações:** Depois de fazer as alterações, não se esqueça de salvá-las para que entrem em vigor.
-
-<figure><img src="../../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1).png" alt="" width="150"><figcaption></figcaption></figure>
-
-Ao revisar e ajustar regularmente as suas configurações de notificação, você garante que as notificações sempre atendam às necessidades e aos fluxos de trabalho atuais. Isso ajuda a manter uma comunicação eficiente e garante que as pessoas certas sejam notificadas a tempo sobre eventos importantes.
+Para mais informações sobre a configuração inicial, consulte [Configurar notificações](configuring-notifications.md). Se os e-mails não chegarem como esperado, consulte [Resolução de problemas](troubleshooting.md).

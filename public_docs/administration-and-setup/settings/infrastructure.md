@@ -1,83 +1,101 @@
 # Infraestrutura
 
-A página **Infrastructure** dá aos administradores uma visão atual de onde cada parte da plataforma é executada (EU ou US) e se o processamento está saudável. A página é só de leitura, portanto nada aqui é configurado.
+A página **Infrastructure** dá aos administradores uma visão só de leitura de onde cada parte da plataforma é executada (EU ou US), de como um documento percorre o DocBits e de se o processamento está saudável. Nada nesta página é configurado aqui; as únicas ações são ligações para as páginas onde altera algo (**Activate**, **Edit**) e os botões **Refresh** ou **Retry**.
 
-> **Access:** Infrastructure é uma página apenas para administradores. Abra **Settings → Organization & Access → Infrastructure**.
+> **Acesso:** Infrastructure é uma página apenas para administradores. Abra **Settings → Organization & Access → Infrastructure**.
 
-A página tem três abas. Cada aba carrega os seus dados na primeira vez que é aberta, por isso alternar entre elas não volta a pedir tudo.
+A página tem seis abas. **Document flow** abre por predefinição. Cada aba pode ser aberta diretamente através de uma ligação, para que outras páginas de configurações o possam enviar para o local certo.
 
-| Tab | Answers |
+| Aba | Responde a |
 |-----|---------|
-| **Topology** | Onde é executado cada componente e como é que um documento percorre o DocBits? |
+| **Document flow** | Como viaja um documento pelo DocBits e que etapas opcionais estão ativas para a sua organização? |
+| **Import channels** | Que pastas FTP e caixas de e-mail alimentam a sua organização com documentos? |
+| **Search index** | O índice de pesquisa está ativo e quantos dos seus documentos estão indexados? |
+| **Architecture** | Onde é executado cada componente e os críticos estão saudáveis? (Anteriormente chamada **Topology**.) |
 | **Processing** | As etapas do processamento de documentos estão a ser executadas e o trabalho está a acumular-se? |
 | **Scheduled Tasks** | As tarefas de fundo recorrentes são acionadas dentro do prazo? |
 
-## Topology
+## Document flow
 
-**Topology** abre por predefinição. Mostra a plataforma em duas vistas: **Architecture** e **Process**. Use o comutador acima do diagrama para alternar entre elas; o indicador ao lado mostra **live** enquanto a vista transmite o seu estado.
+A aba **Document flow** mostra um diagrama estático do caminho que um documento percorre. Não é animado.
+
+* **Entrada:** **Email inbox**, **FTP folder** e **Web upload**. Email e FTP mostram um contador como «2 of 3 active», ou «not set up», e um selo de região; clicar neles abre **Import channels**. O Web upload está sempre ativo.
+* **Etapas:** API, OCR, Extraction, PO Matching, Auto Accounting e Export.
+* **Armazenamentos de dados:** uma barra por baixo mostra **Database** e **File storage**.
+
+PO Matching e Auto Accounting são opcionais. Cada um tem um selo **Active** ou **Inactive**. Uma etapa inativa fica cinzenta e oferece uma ligação **Activate**: para PO Matching leva a **Document Types**, para Auto Accounting às configurações do módulo **Order & Finance**.
+
+## Import channels
+
+A aba **Import channels** lista as fontes que alimentam a sua organização. Use o interruptor no topo para mostrar **FTP folder** ou **Email inbox**. O botão **Edit** abre as configurações de importação, onde as altera.
+
+* **FTP folder:** um aviso de região indica se o destino FTP é executado na região da sua organização e nomeia o host do destino. Por baixo, cada fonte mostra o seu tipo e URL do servidor, um selo **Active** ou **Inactive**, o diretório de importação, o diretório de arquivo, se as subpastas estão incluídas e uma substituição de região, se estiver definida. As credenciais nunca são mostradas.
+* **Email inbox:** cada caixa de correio mostra o seu endereço, protocolo, pasta, se é uma caixa de correio partilhada e um selo **Active** ou **Inactive**.
+
+Se nada estiver configurado, a aba indica-o. Se o carregamento falhar, use **Retry**.
+
+## Search index
+
+A aba **Search index** mostra até que ponto os seus documentos estão indexados para pesquisa.
+
+* Se o módulo de pesquisa de texto completo estiver desligado, um aviso indica que não está ativo e oferece **Activate**, que leva às configurações do módulo **Dashboards & Analytics**.
+* Caso contrário, a aba mostra o caminho da base de dados até ao índice de pesquisa com selos de região e três barras de cobertura: **slim**, **text** e **vector**. Cada barra compara os documentos indexados com os documentos na base de dados e mostra uma percentagem. A barra vector indica **off** quando a pesquisa vetorial não está ativada para a sua organização.
+* Aparece uma nota quando a base de dados e o índice de pesquisa são executados em regiões diferentes. Use **Retry** se o carregamento falhar.
+
+## Architecture
+
+A aba **Architecture** desenha a plataforma como faixas de cartões de componentes: Edge / Web, Core API, Import, Background Services, Modules, Data e Authentication. As setas mostram as ligações entre os cartões. Não há comutador de vista nem controlo de reprodução ao vivo; o diagrama é um instantâneo tirado quando abre a aba.
 
 Um aviso acima do diagrama resume a verificação de regiões:
 
-* **Green**: todos os componentes são executados na região da sua organização e o aviso indica essa região (por exemplo **EU**).
-* **Red**: um componente marcado como crítico é executado fora da região da sua organização.
-* **Amber**: o aviso indica componentes que estão noutra região, embora a verificação global seja bem-sucedida. Trata-se de uma diferença de região, não de uma falha.
+* **Green**: todos os componentes são executados na região da sua organização e o aviso indica essa região (por exemplo **EU**). Não é mostrado enquanto existir um aviso de advertência.
+* **Red**: um componente crítico é executado fora da região da sua organização («A component is in the WRONG region»).
+* **Amber**: **Cross-region (non-blocking)** indica componentes não críticos que estão noutra região. Trata-se de uma diferença de região, não de uma falha.
 
-### Vista de arquitetura
+Cada cartão mostra o nome do componente e um selo de região, com o host numa dica. Os componentes críticos (Database, Cache/Queue e Search Store) mostram também um ponto de estado: verde com a latência em milissegundos quando o componente responde, vermelho quando não responde.
 
-A vista de arquitetura desenha a plataforma como faixas de cartões de componentes, por exemplo Edge / Web, Core API, Import, Background Services e Modules. As setas mostram as ligações entre os cartões.
-
-Cada cartão mostra o nome do componente, um selo de região e, nos componentes críticos, um ponto de estado que fica verde quando o componente responde e mostra a latência em milissegundos quando é comunicado um valor.
-
-| Badge | Meaning |
+| Selo | Significado |
 |-------|---------|
 | **EU ✓** / **US ✓** | O componente é executado na região da sua organização. |
 | **SHARED** | Um componente global como o CDN, sem uma região única. É o esperado. |
 | **EU ⓘ** / **US ⓘ** | O componente é executado noutra região e é comunicado como aviso. |
 | **EU ⚠** / **US ⚠** | O componente é executado noutra região e é comunicado como erro. Comunique-o ao suporte. |
-| Selo cinzento, sem marca | A região deste componente não é conhecida. |
-
-### Vista de processo
-
-A vista de processo anima um único documento pela pipeline: as fontes de entrada **Email**, **FTP** e **Web** convergem em **API** e depois passam por **OCR**, **Extraction**, **PO matching**, **Auto Accounting** e **Export**. Cada etapa liga-se a uma barra de armazenamento de dados com **Postgres** e armazenamento de ficheiros. Uma legenda indica a etapa que está a ser animada e o botão de reprodução pausa ou retoma a animação.
-
-PO matching e Auto Accounting são opcionais. Quando um deles está desativado para a sua organização, a etapa correspondente fica cinzenta e a animação salta-a.
+| **N/A** | A região deste componente não é conhecida. |
 
 ### Módulos opcionais
 
-Os módulos opcionais (Full-Text Search, DocFlow, Auto-Accounting, DocNet e PO Matching) têm no cartão um selo **active** ou **inactive**. Um módulo desativado oferece um botão **Activate** que o leva à página onde o ativa: as definições de Modules para a maioria dos módulos, ou **Document Types** para o PO Matching, que é ativado por tipo de documento.
+Os cartões de Full-Text Search, DocFlow, Auto-Accounting e DocNet têm um selo **Active** ou **Inactive**. Um módulo inativo oferece **Activate**, que leva às configurações do módulo: **Dashboards & Analytics** para Full-Text Search, **Document Integration** para DocFlow e DocNet, e **Order & Finance** para Auto-Accounting. PO Matching aparece apenas na aba **Document flow**.
 
 ## Processing
 
-A aba **Processing** lista as etapas do processamento de documentos da sua organização e indica se o trabalho está a fluir ou a acumular-se.
+A aba **Processing** mostra quando cada etapa do processamento de documentos foi executada pela última vez para a sua organização. **Refresh** recarrega os valores.
 
-| Column | Description |
+| Coluna | Descrição |
 |--------|-------------|
-| **Process** | A etapa de processamento: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction e PO Match. |
-| **Last run** | Há quanto tempo a etapa foi executada pela última vez. Passe o cursor por cima para ver o registo de data e hora exato. **Never run** significa que nenhum documento chegou ainda a esta etapa. |
+| **Process** | A etapa de processamento: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction e PO Match. Uma etapa só é listada quando tem dados. |
+| **Last run** | Há quanto tempo a etapa foi executada pela última vez. Passe o cursor por cima para ver o registo de data e hora exato. **Never run yet** significa que nenhum documento chegou ainda a esta etapa. |
 | **Status** | Um ou mais selos (ver abaixo). |
 
-Os selos de estado são sinais independentes:
+Os selos de estado são sinais independentes, e os números contam tarefas:
 
-* Selo vermelho **Errors (N)**: `N` documentos falharam recentemente nesta etapa.
-* Selo âmbar com uma contagem: `N` documentos estão a ser processados por esta etapa neste momento.
-* Selo verde **OK**: sem erros recentes e nada em espera.
+* **Errors (N)** a vermelho: `N` tarefas falharam nesta etapa nas últimas 24 horas.
+* **In progress (N)** a âmbar: `N` tarefas estão abertas (pendentes ou iniciadas), independentemente da idade. As tarefas bloqueadas há muito tempo estão incluídas, pelo que um número persistentemente alto merece investigação.
+* **OK** a verde: sem erros nas últimas 24 horas e sem tarefas abertas.
 
-Como os erros e o trabalho em curso são contados em separado, uma etapa pode mostrar ambos ao mesmo tempo, pelo que uma falha continua visível enquanto outros documentos estão a ser processados.
+Como os erros e as tarefas abertas são contados em separado, uma etapa pode mostrar ambos os selos ao mesmo tempo.
 
 ## Scheduled Tasks
 
-A aba **Scheduled Tasks** lista as tarefas de fundo recorrentes que mantêm o DocBits a funcionar, por exemplo atualizações de cache, alertas de estado, tempos limite de documentos e sincronizações de saída. Cada linha indica se a tarefa é acionada a horas.
+A aba **Scheduled Tasks** lista as tarefas de fundo recorrentes que mantêm o DocBits a funcionar, por exemplo atualizações de cache, alertas de estado, tempos limite de documentos e sincronizações de saída. Estas tarefas pertencem a toda a instância do DocBits, não à sua organização, pelo que a lista é a mesma para todas as organizações nela. **Refresh** recarrega os valores.
 
-| Column | Description |
+| Coluna | Descrição |
 |--------|-------------|
 | **Task** | O nome da tarefa agendada, com os separadores substituídos por espaços. |
-| **Last run** | Há quanto tempo foi executada pela última vez. Passe o cursor por cima para ver o registo de data e hora exato. **Never run** significa que ainda não foi acionada. |
+| **Last run** | Há quanto tempo foi executada pela última vez. Passe o cursor por cima para ver o registo de data e hora exato. **Never run yet** significa que ainda não foi acionada. |
 | **Status** | Estado do agendamento (ver abaixo). |
 
-| Status | Meaning |
+| Estado | Significado |
 |--------|---------|
 | **On schedule** (verde) | A tarefa é executada no intervalo esperado. |
-| **Delayed** (vermelho) | A tarefa não foi executada quando era esperada. Investigue ou comunique ao suporte. |
+| **Delayed** (vermelho) | A próxima execução está atrasada. Investigue ou comunique ao suporte. |
 | **Unknown** (cinzento) | Não foi possível determinar o estado do agendamento. |
-
-Ambas as tabelas têm um botão **Refresh** que recarrega os valores atuais a pedido.

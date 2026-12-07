@@ -1,6 +1,6 @@
 # Configuração do WatchDog
 
-Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Todas as configurações são gerenciadas diretamente em **Configurações → Processamento de documentos → WatchDog**.
+Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Todas as configurações são gerenciadas diretamente em **Configurações → Sistema e Administração → Watchdog**.
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-pt.svg" alt="Configuração do WatchDog: funções dos quatro separadores."><figcaption><p>Configuração do WatchDog: funções dos quatro separadores.</p></figcaption></figure>
 
@@ -10,7 +10,7 @@ Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Tod
 
 A aba General oferece instruções de configuração, links de download e opções de atualização.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Aba General do WatchDog"><figcaption></figcaption></figure>
 
 ### 1.1 Download e configuração
 
@@ -74,7 +74,7 @@ Defina como e para onde os documentos processados são exportados.
 | :--- | :--- |
 | **Folder (watcher)** | Exporta PDF + XML para uma pasta local |
 | **Infor IDM** | Envia para o Infor Document Management |
-| **Infor BOD** | Envia BOD XML para o Infor ERP / SAP ou M3 |
+| **Infor BOD** | Envia BOD XML para o Infor ERP / SAP |
 | **ION API** | Chama endpoints da API Infor ION |
 | **GLS840MI** | Processamento em lote do M3 (via REST API) |
 | **REST API** | Envia para uma API externa com autenticação ION OAuth |
@@ -121,7 +121,7 @@ Monitore a integridade e a atividade do serviço WatchDog.
 
 Veja todos os eventos do WatchDog armazenados no OpenSearch.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logs do WatchDog"><figcaption></figcaption></figure>
 
 * Filtre por data, tipo de evento ou palavras-chave
 * Tipos de evento: `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED`, `SERVICE_RESTART_COMPLETED`
@@ -132,7 +132,7 @@ Veja todos os eventos do WatchDog armazenados no OpenSearch.
 
 Gerencie os modelos de transformação XSLT usados nas exportações XML.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista de modelos XSLT"><figcaption></figcaption></figure>
 
 * Faça upload e edite modelos XSLT
 * **Validação em tempo real** — teste os modelos com um XML de exemplo, com análise de campos

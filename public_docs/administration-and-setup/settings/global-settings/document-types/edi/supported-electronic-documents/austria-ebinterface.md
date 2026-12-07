@@ -7,7 +7,7 @@ description: Prise en charge du document électronique AUSTRIA EBINTERFACE dans 
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Autriche](countries/austria.md). Faites correspondre l’espace de noms XML à la version configurée. Un espace de noms différent peut nécessiter une autre correspondance.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Autriche](austria.md). Faites correspondre l’espace de noms XML à la version configurée. Un espace de noms différent peut nécessiter une autre correspondance.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -95,6 +95,6 @@ Toutes les versions partagent l'élément racine `<eb:Invoice>` avec l'URI d'esp
 
 ## Voir aussi
 
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+- Austria ebInterface 6.0
+- Austria ebInterface 6.1
 - [Documents électroniques pris en charge](./)

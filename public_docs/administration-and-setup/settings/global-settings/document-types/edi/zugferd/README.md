@@ -10,12 +10,12 @@ DocBits extrait les champs des documents ZUGFeRD et les rapproche des systèmes 
 
 DocBits prend en charge plusieurs versions de la norme ZUGFeRD :
 
-* [ZUGFeRD 1.0](versions/zugferd-1-0.md)
-* [ZUGFeRD 2.0](versions/zugferd-2-0.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](versions/zugferd-2-1.md)
-* [ZUGFeRD 2.2](versions/zugferd-2-2.md)
-* [ZUGFeRD 2.3](versions/zugferd-2-3.md)
-* [ZUGFeRD 2.3.2](versions/zugferd-2-3-2.md)
+* ZUGFeRD 1.0
+* ZUGFeRD 2.0
+* ZUGFeRD 2.1 (Factur-X 1.0)
+* ZUGFeRD 2.2
+* ZUGFeRD 2.3
+* ZUGFeRD 2.3.2
 
 ## Mappage complet des champs d'en-tête
 

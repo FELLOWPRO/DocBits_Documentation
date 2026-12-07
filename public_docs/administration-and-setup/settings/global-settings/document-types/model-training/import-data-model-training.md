@@ -43,4 +43,4 @@ Pour vérifier la classification, sélectionnez **Test de classification**, puis
 
 <figure><img src="../../../../../.gitbook/assets/dbdc648-test-dialog-fr-20261011.png" alt="Dialogue Test de classification avec zone de glisser-déposer et champ Télécharger"><figcaption><p>Utilisez Test de classification pour vérifier le modèle avec un autre document.</p></figcaption></figure>
 
-Pour interpréter le résultat, voir [Tester le modèle](testing-the-model.md). Si le résultat est mauvais, examinez les [données d'entraînement](manage-training-data.md) et le [guide de dépannage](troubleshooting.md) avant d'ajouter d'autres échantillons.
+Pour interpréter le résultat, voir [Tester le modèle](testing-the-model.md). Si le résultat est mauvais, examinez les [données d'entraînement](manage-training-data.md) et le [guide de dépannage](README.md) avant d'ajouter d'autres échantillons.

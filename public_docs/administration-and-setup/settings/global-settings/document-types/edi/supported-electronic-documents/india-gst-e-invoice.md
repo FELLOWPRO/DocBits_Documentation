@@ -7,7 +7,7 @@ description: Prise en charge de la facture électronique GST indienne dans DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Inde](countries/india.md). L’adaptateur documenté traite du XML SignedInvoice. Ne supposez pas que du JSON IRP brut, une image QR ou un PDF numérisé suit le même chemin d’extraction.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Inde](india.md). L’adaptateur documenté traite du XML SignedInvoice. Ne supposez pas que du JSON IRP brut, une image QR ou un PDF numérisé suit le même chemin d’extraction.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -102,5 +102,5 @@ DocBits détecte les documents India GST E-Invoice en faisant correspondre l'él
 
 ## Voir aussi
 
-- [Standards de facture électronique actuellement pris en charge](../currently-supported-e-invoice-standards/README.md)
+- [Standards de facture électronique actuellement pris en charge](README.md)
 - [Documents électroniques pris en charge](./)

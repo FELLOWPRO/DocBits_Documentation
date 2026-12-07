@@ -7,7 +7,7 @@ description: Prise en charge du document électronique FACTURAE dans DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Espagne](countries/spain.md). Vérifiez l’espace de noms et la version du schéma. L’extraction d’un fichier XML signé ne vérifie pas, à elle seule, sa signature ni son acceptation par FACe.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Espagne](spain.md). Vérifiez l’espace de noms et la version du schéma. L’extraction d’un fichier XML signé ne vérifie pas, à elle seule, sa signature ni son acceptation par FACe.
 {% endhint %}
 
 | Propriété              | Valeur                                   |
@@ -34,6 +34,6 @@ Facturae est la norme espagnole de facturation électronique, obligatoire pour l
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
-* [Facturae 3.2](facturae-3-2.md)
-* [Facturae 3.2.1](facturae-3-2-1.md)
-* [Facturae 3.2.2](facturae-3-2-2.md)
+* Facturae 3.2
+* Facturae 3.2.1
+* Facturae 3.2.2

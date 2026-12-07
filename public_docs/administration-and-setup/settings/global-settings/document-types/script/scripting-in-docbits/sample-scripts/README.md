@@ -28,6 +28,6 @@ Scripts d'exemple prêts pour la production pour les cas d'utilisation courants 
 ### Exemples Legacy
 - [Calcul des Frais Totaux](calculating-total-charges-script-for-docbits-1.md) — Additionner les montants de fret et d'emballage
 - [Supprimer les Lignes Vides](delete-lines-with-empty-quantity-and-amount.md) — Supprimer les lignes avec quantité/montant nul
-- [Numéros de Certificat d'Exportation](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Compléter les numéros de référence avec des zéros
-- [Numéros de Facture Étendus](generating-extended-invoice-numbers-script-for-docbits-1.md) — Concaténer l'ID de facture et le numéro de BC
+- [Numéros de Certificat d'Exportation](more-examples.md) — Compléter les numéros de référence avec des zéros
+- [Numéros de Facture Étendus](more-examples.md) — Concaténer l'ID de facture et le numéro de BC
 - [USD comme Devise par Défaut](usd-as-default-currency.md) — Définir USD comme devise par défaut

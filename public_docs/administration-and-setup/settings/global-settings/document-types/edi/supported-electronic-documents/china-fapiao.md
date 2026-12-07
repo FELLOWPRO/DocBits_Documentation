@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques China Fapiao (FAPIAO, 
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Chine](countries/china.md). L’adaptateur documenté utilise l’espace de noms XML urn:china:tax:fapiao:1.0. Ne supposez pas que chaque fichier OFD natif, PDF ou export de plateforme fiscale respecte ce contrat.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Chine](china.md). L’adaptateur documenté utilise l’espace de noms XML urn:china:tax:fapiao:1.0. Ne supposez pas que chaque fichier OFD natif, PDF ou export de plateforme fiscale respecte ce contrat.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -89,5 +89,5 @@ L'élément racine est `<fapiao>` avec le namespace `urn:china:tax:fapiao:1.0`. 
 
 ## Voir aussi
 
-- [Normes de e-facturation actuellement prises en charge](../currently-supported-e-invoice-standards/README.md)
+- [Normes de e-facturation actuellement prises en charge](README.md)
 - [Documents électroniques pris en charge](./)

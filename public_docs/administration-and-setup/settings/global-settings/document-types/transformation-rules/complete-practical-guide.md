@@ -70,15 +70,15 @@ L'éditeur vérifié propose 14 étapes de valeur pour l'en-tête/la colonne, de
 
 ## Neuf séquences pratiques détaillées
 
-- [01 · Fondamentaux, domaines d'application et tests sûrs](01-foundations.md)
-- [02 · Nettoyage de texte : casse, trimmage et caractères](02-text-cleaning.md)
-- [03 · Façonnage de numéros : remplissage, troncature, préfixe et suffixe](03-numbers-and-affixes.md)
-- [04 · Sous-chaînes et motifs : découpage, extraction, remplacement](04-substrings-and-patterns.md)
-- [05 · Mappages de valeurs et règles par ligne de tableau](05-value-mapping.md)
-- [06 · Formater correctement les dates et les nombres](06-dates-and-numbers.md)
-- [07 · Reprise de champs, valeurs fixes, vidage et valeurs par défaut](07-field-copy-and-defaults.md)
-- [08 · Reconstruction des lignes de tableau](08-table-rows.md)
-- [09 · Routage, ordre, données de base et répétitions](09-routing-and-execution.md)
+- 01 · Fondamentaux, domaines d'application et tests sûrs
+- 02 · Nettoyage de texte : casse, trimmage et caractères
+- 03 · Façonnage de numéros : remplissage, troncature, préfixe et suffixe
+- 04 · Sous-chaînes et motifs : découpage, extraction, remplacement
+- 05 · Mappages de valeurs et règles par ligne de tableau
+- 06 · Formater correctement les dates et les nombres
+- 07 · Reprise de champs, valeurs fixes, vidage et valeurs par défaut
+- 08 · Reconstruction des lignes de tableau
+- 09 · Routage, ordre, données de base et répétitions
 
 | Séquence | Contenu | Point de vérification concret |
 | --- | --- | --- |

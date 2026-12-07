@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques KSEF dans DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Pologne](countries/poland.md). FA2 et FA3 utilisent des structures différentes. Confirmez le schéma source et testez la correspondance appropriée ; l’analyse d’une facture ne la soumet pas à KSeF.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Pologne](poland.md). FA2 et FA3 utilisent des structures différentes. Confirmez le schéma source et testez la correspondance appropriée ; l’analyse d’une facture ne la soumet pas à KSeF.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -34,5 +34,5 @@ KSeF est le système national polonais de facturation électronique, exploité p
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* KSeF FA2
+* KSeF FA3

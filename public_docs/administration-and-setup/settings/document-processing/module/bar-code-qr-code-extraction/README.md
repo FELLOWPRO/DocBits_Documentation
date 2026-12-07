@@ -57,4 +57,4 @@ Au-delà du décodage générique, DocBits reconnaît **sept standards distincts
 
 ### **Pages associées**
 
-[Détails sur l'extraction de codes-barres](bar-code-extractions.md)
+Détails sur l'extraction de codes-barres

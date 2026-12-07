@@ -1,6 +1,6 @@
-# Orientamento nel Nuovo Layout
+# Orientamento in DocBits
 
-Questa pagina è un breve orientamento al layout attuale di DocBits — dove trovare le cose, come funziona la navigazione e come usare i nuovi aiuti. Usala come riferimento se una schermata sembra diversa da come la ricordi o se non trovi subito un'impostazione.
+Questa pagina è un breve orientamento alla navigazione di DocBits: come funziona la barra laterale, dove si trova ciascun tipo di impostazione e come passare da una schermata alla relativa documentazione. Usala se non trovi subito un'impostazione. L'elenco completo delle pagine delle Impostazioni si trova nella pagina [Impostazioni](README.md).
 
 ## La barra laterale
 
@@ -13,35 +13,30 @@ Per la procedura completa di riordinamento, nascondimento e fissaggio, consulta 
 
 ## Dove vivono ora le impostazioni
 
-Il menu Impostazioni è raggruppato per intento invece che per modello dei dati. Se ricordi un'impostazione ma non la ritrovi, prova il gruppo corrispondente qui sotto:
+Il menu Impostazioni ha cinque gruppi: Organization & Access, Document Processing, Communication & Notifications, System & Administration e Supplier Settings. Se ricordi un'impostazione ma non la ritrovi, prova la voce corrispondente qui sotto:
 
 | Stai cercando… | Apri Settings → |
 |---|---|
-| Nome azienda, logo, fuso orario, colore dell'app | Azienda e Utenti → Informazioni Azienda |
-| Utenti, gruppi, permessi | Azienda e Utenti → Gruppi, Utenti e Permessi |
-| Chiavi API, connessioni ERP, configurazioni di export | Integrazione |
-| Tipi di documento, campi, script, EDI, addestramento del modello | Tipi di Documento |
-| Impostazioni OCR, alberi decisionali, liste di valori, gestore regole | Elaborazione Documenti |
-| Audit di accesso, analitiche, indice a testo completo, log eventi | Log e Ricerca |
-| Portale fornitori, Watchdog | Configurazione |
-
-All'interno di ogni gruppo, le pagine più usate sono posizionate in cima.
-
-## Pagine di impostazioni lunghe — navigazione per àncore
-
-Le pagine di impostazioni con molte sezioni (come la panoramica delle impostazioni o la configurazione di un Tipo di Documento) ora mostrano una lista di link àncora nell'intestazione. Clicca su un'àncora per saltare a quella sezione. L'URL si aggiorna durante lo scorrimento, così il link a una sezione specifica può essere condiviso o salvato nei preferiti.
+| Nome dell'azienda, indirizzo e identificativi legali | Organization & Access → Company Information |
+| Colore e tema dell'app | Organization & Access → Appearance |
+| Utenti, sotto-organizzazioni, gruppi, permessi | Organization & Access → Users, Sub-Organizations, Groups and Permissions |
+| Tipi di documento, campi, script, addestramento del modello | Document Processing → Document Types |
+| E-document (EDI) | Document Processing → E-Documents |
+| Impostazioni OCR, alberi decisionali | Document Processing → OCR Settings, Decision Trees |
+| Liste di valori, gestore regole | Document Processing → Lookup Master Data → List of Values, Rule Management |
+| Configurazioni di export | Document Processing → Export |
+| Chiavi API, single sign-on | System & Administration → Integration & SSO |
+| Integrazioni di terze parti (ERP), Watchdog | System & Administration → Third-party integrations, Watchdog |
+| Audit di accesso e log eventi | System & Administration → Activity & Audit |
+| Portale fornitori | Supplier Settings |
 
 ## Trovare la documentazione mentre lavori — icone di aiuto
 
-La maggior parte delle pagine di impostazioni, finestre e schermi di strumenti mostra ora una piccola icona **?** nell'intestazione.
+Molte pagine di impostazioni, finestre e schermi di strumenti mostrano una piccola icona **?** nell'intestazione.
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-it.png" alt="Icona di aiuto nell'intestazione di una pagina"><figcaption><p>L'icona di aiuto apre la pagina di documentazione corrispondente in una nuova scheda.</p></figcaption></figure>
 
 Un clic apre la pagina corrispondente su `docs.docbits.com` in una nuova scheda — senza dover cercare la pagina giusta nella documentazione. L'icona rispetta la tua lingua dell'interfaccia e apre la documentazione tradotta quando esiste; altrimenti ripiega sull'inglese.
-
-## Accedere
-
-La schermata di accesso, il reset della password e i punti di ingresso SSO (Microsoft 365, Google, Infor OS) condividono lo stesso layout del resto di DocBits. Gli errori appaiono direttamente sotto il campo che li ha generati; il reset della password e il link di aiuto si trovano in fondo al modulo. Il flusso è invariato — è cambiato solo l'aspetto.
 
 ## Se qualcosa sembra mancare
 

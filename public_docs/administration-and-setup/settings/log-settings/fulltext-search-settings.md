@@ -6,13 +6,13 @@ Le Impostazioni della Ricerca a testo completo stabiliscono cosa DocBits indiciz
 
 ## Prerequisiti
 
-Il modulo Fulltext Search deve essere attivato in **Settings → Module → Dashboards & Analytics → Full text search**. Se il modulo non è attivato, la finestra offre tre azioni:
+Il modulo Fulltext Search deve essere attivato in **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. Se il modulo non è attivato, la finestra offre tre azioni:
 
 * **Help (?)** — apre la documentazione della Ricerca a testo completo in una nuova scheda prima di modificare qualsiasi impostazione.
 * **Go to Modules** — apre le impostazioni del modulo Dashboards & Analytics per verificare la configurazione.
 * **Enable Now** — apre la finestra dell'abbonamento. Esamina e conferma quella finestra prima che il modulo venga attivato; il solo clic su questo pulsante non lo attiva.
 
-La pagina delle impostazioni stessa diventa disponibile quando il modulo è attivo.
+La pagina delle impostazioni stessa diventa disponibile quando il modulo è attivo. La trovi in **Settings → System & Administration**, come **Fulltext Search Settings** sotto **System Licenses**.
 
 ## Struttura della pagina
 
@@ -27,7 +27,7 @@ La scheda Documents copre tutto ciò che riguarda l'indicizzazione dei documenti
 * **Reindex actions** — avvia una reindicizzazione completa o incrementale. Mentre una reindicizzazione è in corso, vedi il progresso in tempo reale (documenti al minuto, ETA), lo stato del flusso corrente e l'ultimo errore (se presente).
 * **Sync diagnostics** — diagnostica su richiesta per i casi in cui l'indice sembra non essere sincronizzato con l'archivio dei documenti sottostante.
 
-<mark>La reindicizzazione non è distruttiva — la ricerca esistente continua a funzionare mentre il nuovo indice viene ricostruito.</mark>
+La reindicizzazione non è distruttiva: la ricerca esistente continua a funzionare mentre il nuovo indice viene ricostruito.
 
 ### Scheda ERP
 

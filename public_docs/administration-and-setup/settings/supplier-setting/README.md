@@ -1,6 +1,15 @@
 # Impostazione del Fornitore
 
-1. **Permessi del Fornitore**: Questa impostazione definisce quali azioni un fornitore può o non può compiere all'interno del sistema. Ad esempio, è possibile controllare se i fornitori possono visualizzare solo le proprie transazioni, inviare fatture, accedere alla cronologia dei pagamenti o aggiornare le proprie informazioni. Impostare questi permessi aiuta a mantenere la sicurezza del sistema e garantisce che i fornitori accedano solo ai dati necessari per le loro interazioni con la tua azienda.
-2. **Gruppo Fornitori**: I fornitori possono essere categorizzati in diversi gruppi in base a criteri come il tipo di prodotti che forniscono, la loro posizione geografica o il loro ruolo all'interno della catena di approvvigionamento. La suddivisione dei fornitori consente una gestione più efficiente e può agevolare l'applicazione di flussi di lavoro o regole specifiche a un insieme di fornitori anziché individualmente.
-3. **Mappatura Utente e Gruppo Fornitori**: Questa impostazione coinvolge il collegamento degli utenti all'interno della tua organizzazione a uno o più gruppi di fornitori. Questo è cruciale per gestire quali dipendenti hanno accesso alle informazioni e alle capacità di interazione con specifici gruppi di fornitori. Ad esempio, un responsabile degli acquisti nella tua azienda potrebbe avere bisogno di accesso a tutti i gruppi di fornitori, mentre un project manager potrebbe avere solo bisogno di accedere ai fornitori relativi ai loro progetti.
-4. **Politica e Dichiarazione sulla Privacy**: È essenziale avere politiche chiare e dichiarazioni sulla privacy accessibili ai fornitori riguardo a come verranno utilizzati e protetti i loro dati. Questa impostazione ti consente di gestire e comunicare questi documenti ai fornitori, garantendo il rispetto degli standard legali e costruendo fiducia con i tuoi fornitori mostrando in modo trasparente come vengono gestite le loro informazioni.
+Il gruppo **Impostazioni fornitori** in **Impostazioni** configura il portale fornitori: come si registrano i fornitori, che cosa vedono, quali email ricevono, come i loro dati arrivano al tuo sistema ERP e quali dei tuoi collaboratori gestiscono quali fornitori. Il gruppo è disponibile per gli amministratori quando il portale fornitori è in uso; per il processo complessivo vedi [Portale fornitori](../../setup/supplier-portal/README.md).
+
+Aprilo da **Impostazioni → Impostazioni fornitori**.
+
+| Pagina | Che cosa configuri |
+| --- | --- |
+| [Impostazioni generali del fornitore](supplier-general-settings.md) | Campi aggiuntivi per l'invito del fornitore, il flusso di stati della registrazione e chi approva ciascuno stato, il raggruppamento degli ID fornitore, il logo del portale, la politica e l'informativa sulla privacy e i documenti di riferimento per la registrazione. |
+| [Modelli di email](editing-email-templates.md) | Il testo e il layout delle email che il portale fornitori invia ai fornitori. |
+| [Layout fornitori](supplier-layout.md) | I moduli che vedono i fornitori e il personale interno di gestione fornitori: quali campi compaiono e quali sono obbligatori, di sola lettura o nascosti. |
+| [Configurazione di esportazione](export-configuration-for-supplier-portal-for-m3.md) | Come i dati dei fornitori del portale vengono scritti nel tuo sistema ERP. |
+| [Permessi fornitore](supplier-permissions.md) | I gruppi di fornitori e quali dei tuoi utenti sono associati a quali gruppi di fornitori. |
+
+Sequenza tipica per una nuova configurazione: definire i gruppi di fornitori e l'associazione degli utenti, adattare il layout e le impostazioni generali, regolare i modelli di email e infine verificare la configurazione di esportazione con un fornitore di prova.

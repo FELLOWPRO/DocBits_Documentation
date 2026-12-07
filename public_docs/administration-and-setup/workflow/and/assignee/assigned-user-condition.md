@@ -43,7 +43,7 @@ La scheda di workflow "Assigned User Condition" è uno strumento fondamentale pe
 
 **Quando utilizzarlo:** Continuare solo quando un documento viene assegnato a un revisore approvato.
 
-**Configurazione:** Selezionare is-one-of e gli utenti demo configurati `Demo Reviewer A` e `Demo Reviewer B`.
+**Configurazione:** Selezionare l’operatore **IS** e gli utenti demo configurati `Demo Reviewer A` e `Demo Reviewer B`.
 
 **Risultato atteso e controesempio:** Un documento assegnato a `Demo Reviewer B` passa; quello assegnato a un utente diverso fallisce.
 

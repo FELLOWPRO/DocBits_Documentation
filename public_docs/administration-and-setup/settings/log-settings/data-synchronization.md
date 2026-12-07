@@ -7,7 +7,7 @@ Usare questa vista quando mancano un fornitore, un ordine o altri dati anagrafic
 ## Procedura
 
 1. Confermare organizzazione, eventuale sotto-organizzazione e società ERP di origine.
-2. Aprire **Impostazioni → Registro attività → Sincronizzazione dati**. Le versioni precedenti la collocano nelle impostazioni dei registri.
+2. Aprire la pagina **Sincronizzazione dati** (`/settings/data-sync-settings`). È disponibile per gli amministratori.
 3. Cercare il tipo in **Data Type** e leggere **Last Synchronization Time** con il formato data configurato. Gli aggiornamenti recenti appaiono per primi.
 4. Confrontare l'orario con la modifica attesa all'origine. Un aggiornamento fornitori recente non dimostra ordini aggiornati.
 5. Cercare l'identificativo mancante nelle anagrafiche o negli ordini. Confrontare società, numero fornitore/ordine e identificativi delle righe con l'origine.

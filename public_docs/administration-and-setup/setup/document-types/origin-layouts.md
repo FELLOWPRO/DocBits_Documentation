@@ -6,6 +6,10 @@ Impostazione Origin di DocBits spiegata: Standard nazionali per formati di data 
 
 DocBits eccelle nell'adattare i layout dei documenti in base alle loro origini geografiche, standardizzando al contempo elementi come i formati di valuta in base alle impostazioni del browser dell'utente. Esploriamo come puoi sfruttare il Layout Builder per personalizzare i layout per diverse origini, come gli Stati Uniti e la Germania.
 
+{% hint style="info" %}
+Questa pagina descrive il builder basato sull'origine. Viene usato per i tipi di documento in cui **Manage Layouts** è disattivato: il link **Layouts** sulla scheda del tipo di documento apre **Layouts & Selection Rules**, e i layout si aprono in questo builder, con un selettore dell'origine in alto a sinistra. Se **Manage Layouts** è attivo, sono le regole di selezione a scegliere il layout e l'origine è solo una condizione tra molte; vedi [Regole di selezione del layout](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-it.png" alt="Generatore di layout con i comandi in italiano."><figcaption><p>Generatore di layout con i comandi in italiano.</p></figcaption></figure>
 
 ## **Comprendere la personalizzazione basata sull'origine**
@@ -20,7 +24,7 @@ DocBits eccelle nell'adattare i layout dei documenti in base alle loro origini g
 
 ## **Utilizzo del Layout Builder**
 
-* Selezionare l'Origin Layout: Nel Layout Builder, scegli il layout di base corrispondente all'origine del documento.
+* Selezionare l'Origin Layout: Nel Layout Builder, scegli l'origine nel selettore in alto a sinistra. Viene caricato il layout di quell'origine; se non ne esiste ancora uno, DocBits lo crea. Se hai modifiche non salvate, DocBits lo chiede prima.
 * Personalizzare i campi: Adatta il layout aggiungendo o rimuovendo campi. Ad esempio, includi 'City Tax' per un layout USA.
 * Applicare e testare: Una volta personalizzato, applica il layout ai tuoi documenti e verifica per garantire l'accuratezza.
 
@@ -34,7 +38,7 @@ DocBits eccelle nell'adattare i layout dei documenti in base alle loro origini g
 
 ## Applicare il layout predefinito a più Origins
 
-Quando desideri applicare il layout predefinito a più origini, premi **Applica il layout predefinito alle origini**.
+Quando desideri applicare il layout predefinito a più origini, seleziona l'icona **Applica il layout predefinito alle origini** nell'intestazione del builder.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-it.png" alt="Selezione dell’origine; i nomi delle origini configurate restano invariati."><figcaption><p>Selezione dell’origine; i nomi delle origini configurate restano invariati.</p></figcaption></figure>
 

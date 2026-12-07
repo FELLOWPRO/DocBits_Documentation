@@ -4,46 +4,50 @@
 
 ## Panoramica
 
-Il file di configurazione per l'esportazione è un componente cruciale nel portale fornitori, che definisce come i dati vengono mappati tra il portale fornitori e il sistema ERP. Questa configurazione garantisce che i dati vengano trasferiti e sincronizzati accuratamente tra i sistemi, consentendo operazioni fluide ed efficienti.
+Quando un fornitore si registra o modifica i propri dati nel portale fornitori, DocBits può creare o aggiornare il fornitore nel tuo sistema ERP. La **configurazione di esportazione** definisce come: quale programma ERP viene chiamato, quale campo del portale confluisce in quale campo ERP e quali valori fissi o calcolati vengono aggiunti. La configurazione è un file JSON, perciò di solito viene preparata da un consulente di integrazione o da un amministratore DocBits che conosce sia i campi del portale sia i campi ERP. Gli esempi di questa pagina usano le interfacce di Infor ERP (programma `CRS620MI`).
 
-## Struttura del File di Configurazione
+Aprila da **Impostazioni → Impostazioni fornitori → Configurazione di esportazione**. La pagina è disponibile per gli amministratori.
 
-Il file di configurazione per l'esportazione è strutturato come un oggetto JSON che contiene più mappature. Ogni mappatura è associata a un programma specifico nel sistema ERP e definisce le azioni da eseguire, i campi da mappare e eventuali condizioni da applicare.
+## Caricare o modificare la configurazione
 
-## Componenti Chiave
+1. Apri **Configurazione di esportazione**.
+2. Nel pannello a sinistra le sezioni **ION-Mapping File**, **IDM Mapping File** e **Supplier Details Mapping** hanno ciascuna un campo **URL**. Le prime due consentono anche di caricare un file di mappatura. Se in precedenza è stato caricato un file, il pulsante **Download** permette di scaricarlo.
+3. La configurazione JSON stessa è mostrata nell'editor a destra. Modificala lì oppure sostituiscila con il modello predefinito.
+4. Seleziona **Salva** per applicare la configurazione.
 
-### 1. Programma
+Altri pulsanti dell'editor:
 
-* **Definizione**: Specifica il programma ERP a cui si applica la mappatura.
-* **Esempio**: `"program": "CRS620MI"`
+* **Usa modello predefinito** sostituisce il contenuto attuale con il modello di configurazione predefinito fornito da DocBits. Usalo con cautela, perché le tue modifiche nell'editor vengono sostituite.
+* **Formatta** riformatta il JSON in modo che sia più facile da leggere.
 
-### 2. Azioni
+{% hint style="warning" %}
+La configurazione controlla che cosa viene scritto nel tuo sistema ERP. Verifica prima le modifiche con un fornitore di prova in un ambiente non di produzione e conserva una copia della configurazione funzionante prima di modificarla.
+{% endhint %}
 
-* **Definizione**: Definisce le azioni che possono essere eseguite, come l'aggiunta o l'aggiornamento di record.
-*   **Esempio**:
+## Struttura del file di configurazione
 
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
+Il file è un elenco JSON. Ogni voce è una mappatura per un programma ERP e definisce le azioni da eseguire, i campi da mappare ed eventuali condizioni.
 
-### 3. Mappatura
+| Chiave | Significato | Esempio |
+| --- | --- | --- |
+| `program` | Il programma ERP a cui si applica la mappatura. | `"program": "CRS620MI"` |
+| `actions` | Le azioni ERP usate per aggiungere e per aggiornare un record. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | L'elenco delle mappature dei campi. | Vedi sotto. |
+| `loop_on` | Ripete la mappatura per ogni elemento di un elenco nei dati del portale, per esempio ogni indirizzo o riferimento di contatto. | `"loop_on": "address_details"` |
 
-• Definizione: Specifica la mappatura tra i campi del sistema ERP e i campi del portale fornitori.
+### Voci di mappatura dei campi
 
-• Componenti:
+| Chiave | Significato |
+| --- | --- |
+| `erp_field_name` | Il nome del campo nel sistema ERP. |
+| `value_field_name` | Il nome del campo corrispondente nel portale fornitori. |
+| `main_value_field` | Un campo del record fornitore principale, usato all'interno di un ciclo. |
+| `value` | Un valore fisso, usato quando non esiste un campo del portale. |
+| `if_conditions` | Condizioni opzionali che modificano il valore in base a un campo del portale. |
+| `value_field_calculated` | Un valore calcolato in fase di esecuzione, per esempio `now()` per la data corrente. |
+| `mapping_field_name` e `mapping_list` | Traducono un valore del portale in un valore ERP tramite un elenco. |
 
-• erp\_field\_name: Il nome del campo nel sistema ERP.
-
-• value\_field\_name: Il nome del campo corrispondente nel portale fornitori.
-
-• value: Un valore statico da utilizzare se nel portale fornitori non esiste un campo corrispondente.
-
-• if\_conditions: Condizioni opzionali che determinano il valore in base a determinati criteri.
-
-• Esempio:
+Esempi:
 
 ```json
 {
@@ -52,19 +56,7 @@ Il file di configurazione per l'esportazione è strutturato come un oggetto JSON
 }
 ```
 
-### 4. Logica Condizionale (if\_conditions)
-
-• Definizione: Specifica le condizioni che devono essere soddisfatte per utilizzare un determinato valore.
-
-• Componenti:
-
-• field\_name: Il nome del campo nel portale fornitori che viene valutato.
-
-• field\_value: Il valore che attiva la condizione.
-
-• then\_value: Il valore da utilizzare se la condizione è soddisfatta.
-
-• Esempio:
+Un valore fisso che cambia in base al gruppo fornitori (`SUTY` è `0`, ma `5` per il gruppo `FRT`):
 
 ```json
 {
@@ -78,21 +70,7 @@ Il file di configurazione per l'esportazione è strutturato come un oggetto JSON
 }
 ```
 
-### 5. Cicli (loop\_on)
-
-• Definizione: Definisce le sezioni in cui la configurazione deve iterare su un elenco di elementi, come i dettagli degli indirizzi o dei riferimenti.
-
-• Esempio:
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Campi Calcolati (value\_field\_calculated)
-
-• Definizione: Specifica i campi che devono essere calcolati in fase di esecuzione, ad esempio per generare la data corrente.
-
-• Esempio:
+Un valore calcolato:
 
 ```json
 {
@@ -101,17 +79,7 @@ Il file di configurazione per l'esportazione è strutturato come un oggetto JSON
 }
 ```
 
-### 7. Mappature di Campo con Liste (mapping\_field\_name e mapping\_list)
-
-• Definizione: Associa valori specifici del portale fornitori ai valori corrispondenti nel sistema ERP in base a un elenco predefinito.
-
-• Componenti:
-
-• mapping\_field\_name: Il campo che determina la mappatura.
-
-• mapping\_list: Un dizionario che traduce i valori dal portale fornitori al sistema ERP.
-
-• Esempio:
+Un valore tradotto tramite un elenco:
 
 ```json
 {
@@ -128,97 +96,15 @@ Il file di configurazione per l'esportazione è strutturato come un oggetto JSON
 }
 ```
 
-## Esempio di Analisi della Configurazione
+## Che cosa fa l'esempio completo qui sotto
 
-### Aggiunta e Aggiornamento Fornitori (CRS620MI)
+| Mappatura | Azioni ERP | Dati del portale usati |
+| --- | --- | --- |
+| Fornitore | `AddSupplier`, `UpdSupplier` | Numero fornitore (`SUNO`), nome (`SUNM`), paese (`CSCD`), codice fiscale (`TINO`), più valori fissi e condizionali. |
+| Indirizzi (`loop_on: address_details`) | `AddAddress` per aggiunta e aggiornamento | Numero fornitore, indirizzo (`ADR1`), città (`TOWN`), CAP (`PONO`); la data di inizio viene calcolata con `now()`. |
+| Riferimenti (`loop_on: reference_details`) | `AddSupplierRef` per aggiunta e aggiornamento | Numero fornitore, tipo di riferimento, nome, telefono ed email; il tipo di riferimento viene tradotto tramite un elenco. |
 
-• Programma: CRS620MI
-
-• Azioni:
-
-• Aggiungi fornitore: AddSupplier
-
-• Aggiorna fornitore: UpdSupplier
-
-• Campi di mappatura:
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• I campi aggiuntivi includono valori statici e mappature condizionali.
-
-### Dettagli degli Indirizzi (CRS620MI)
-
-• Loop On: _**address\_details**_
-
-• Azioni:
-
-• Aggiungi indirizzo: AddAddress
-
-• Aggiorna indirizzo: AddAddress
-
-• Campi di mappatura:
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• I campi aggiuntivi includono campi calcolati come now() per la data corrente.
-
-### Dettagli dei Riferimenti (CRS620MI)
-
-• Loop On: _**reference\_details**_
-
-• Azioni:
-
-• Aggiungi riferimento fornitore: AddSupplierRef
-
-• Aggiorna riferimento fornitore: AddSupplierRef
-
-• Campi di mappatura:
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID viene mappato tramite un elenco per tradurre tipi come “PURCHASING”, “QA” e “FINANCE”.
-
-## Utilizzo della Configurazione di Esportazione
-
-### 1. Caricamento del File di Configurazione
-
-#### 1. Vai su Configurazione dell’esportazione:
-
-• Vai alla sezione Export Configuration dal menu principale.
-
-#### 2. Carica il File di Configurazione:
-
-• Clicca sulle sezioni ION-Mapping File o IDM Mapping File per caricare il rispettivo file di configurazione.
-
-#### 3. Salva la Configurazione:
-
-• Dopo il caricamento, clicca sul pulsante Save per applicare la configurazione.
-
-### 2. Utilizzo dei Template Predefiniti
-
-• Clicca sul pulsante Use Default Template se desideri ripristinare il template di configurazione predefinito fornito dal sistema.
-
-### 3. Formattazione del JSON
-
-• Usa il pulsante Format per formattare automaticamente il codice JSON e renderlo più leggibile.
-
-## Conclusione
-
-Questo file di configurazione è essenziale per garantire che i dati tra il portale fornitori e il sistema ERP siano mappati e sincronizzati correttamente. Comprendendo la struttura e i componenti chiave, gli amministratori possono gestire e personalizzare in modo efficace il processo di esportazione per soddisfare le proprie specifiche esigenze aziendali.
-
-## Esempio Completo&#x20;
+## Esempio completo
 
 ```json
 [{
@@ -279,7 +165,7 @@ Questo file di configurazione è essenziale per garantire che i dati tra il port
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

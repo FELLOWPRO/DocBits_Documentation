@@ -1,6 +1,6 @@
 # Costruttore di Layout
 
-Usa il Costruttore di Layout per organizzare i campi e i controlli che le persone vedono quando convalidano o approvano un documento. Un layout appartiene a un tipo di documento, a un'origine e a un tipo di layout: prima di salvare, controlla questi tre elementi nella parte superiore della pagina.
+Usa il Costruttore di Layout per organizzare i campi e i controlli che le persone vedono quando convalidano o approvano un documento. Un layout appartiene a un tipo di documento e a un tipo di layout (Field Validation, Approval, Reject o Review): prima di salvare, controlla questi elementi nella parte superiore della pagina. Quale layout riceve un documento è deciso dalle [regole di selezione](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md); solo quando **Manage Layouts** è disattivato per il tipo di documento decide l'origine del documento, vedi [Origin Layouts](origin-layouts.md).
 
 {% embed url="https://youtu.be/-m45XGiIeig" %}
 DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Cleaner Validation
@@ -8,19 +8,22 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 
 ## Aprire il layout
 
-1. Apri **Settings → Document Types**.
-2. Seleziona il tipo di documento che vuoi modificare e apri **Layout Builder**. Per un sottotipo di documento, apri il Costruttore di Layout di quel sottotipo.
-3. Controlla l'intestazione. Il selettore a sinistra è **origin** (ad esempio **Default**), seguito da **Document Type** (ad esempio **Invoice**) e **Layout type** (ad esempio **Field Validation**). Ogni selettore apre un elenco; scegliendo un'altra voce viene caricato il layout corrispondente. Se il Costruttore di Layout non è disponibile, un amministratore potrebbe dover attivare il modulo per la tua organizzazione.
+1. Apri **Settings → Document Processing → Document Types**.
+2. Trova il tipo di documento e seleziona **Layouts** sulla sua scheda. Si apre **Layouts & Selection Rules**, l'elenco dei layout. Per un sottotipo di documento, apri i layout dal sottotipo.
+3. Seleziona **Edit** su un layout, oppure **New layout** per iniziarne uno nuovo. Un layout **System default** si apre in sola lettura (**View**).
+4. Controlla l'intestazione. Mostra il nome del layout con una matita per rinominarlo, seguito da **Document Type** (ad esempio **Invoice**) e **Layout type** (ad esempio **Field Validation**). Ogni selettore apre un elenco; scegliendo un'altra voce viene caricato un layout di quel tipo, oppure viene offerto di crearne uno. Quando **Manage Layouts** è disattivato, il selettore a sinistra è l'**origin** al posto del nome del layout, vedi [Origin Layouts](origin-layouts.md). Se il Costruttore di Layout non è disponibile, un amministratore potrebbe dover attivare il modulo per la tua organizzazione.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="Il Costruttore di Layout per una fattura in DocBits, con i selettori origin, tipo di documento e tipo di layout, le schede Structure, Fields ed Elements, l’area del layout e il pannello Properties a destra"><figcaption><p>Il Costruttore di Layout: i selettori nell’intestazione, gli elenchi di elementi a sinistra, l’area del layout al centro e il pannello Properties a destra.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="Il Costruttore di Layout per una fattura in DocBits, con i selettori nell’intestazione, le schede Structure, Fields ed Elements, l’area del layout e il pannello Properties a destra"><figcaption><p>Il Costruttore di Layout: l’intestazione, gli elenchi di elementi a sinistra, l’area del layout al centro e il pannello Properties a destra.</p></figcaption></figure>
 
 ## Lavorare con l'intestazione
 
-* **Document Type** e **Layout type** cambiano layout. La pagina ricarica il layout scelto.
-* Accanto a **Save**, DocBits indica se il layout presenta **unsaved changes**. Dopo un salvataggio mostra quando il layout è stato salvato l'ultima volta.
-* **Save** memorizza il layout per il tipo di documento, l'origine e il tipo di layout selezionati.
-* Il menu **More** (tre punti) contiene **Auto Generate template**, **Apply Default layout to Origins**, **Use default template**, **Edit JSON**, **Copy JSON** e **Layout settings**. **Auto Generate template** e **Use default template** sostituiscono un layout personalizzato: controlla prima il tipo di documento e il layout selezionati. **Edit JSON** serve alla configurazione avanzata e va usato solo se conosci il formato del modello.
-* Se esci dalla pagina con modifiche non salvate, DocBits chiede se salvarle o scartarle.
+* **Document Type** e **Layout type** cambiano layout. Se il tipo di destinazione ha più dei tuoi layout, ne scegli uno; se non ne ha, puoi usare **Copy default** o **Create empty**.
+* Accanto a **Save**, DocBits mostra **Unsaved changes** oppure quando il layout è stato salvato l'ultima volta. **Save** è disattivato finché non cambia nulla; anche **Ctrl+S** (**Cmd+S** su Mac) salva. Prima di salvare, DocBits controlla il layout ed elenca i problemi, come un nome mancante, un campo usato due volte o un gruppo vuoto.
+* Pulsanti a icona accanto a **Save**: **Undo** e **Redo**, **Edit JSON** (**View JSON** su un layout in sola lettura), **Copy JSON** e **Layout settings**. **Auto generate template** compare sui layout Field Validation e sostituisce la disposizione, perciò controlla il risultato prima di salvare. **Edit JSON** serve alla configurazione avanzata e va usato solo se conosci il formato del modello.
+* Quando **Manage Layouts** è disattivato vengono mostrati anche **Apply Default layout to Origins** e **Use default template**. Sostituiscono i layout, perciò controlla prima il tipo di documento e il layout selezionati.
+* Se esci dalla pagina con modifiche non salvate, DocBits chiede **Discard changes?**.
+
+Tutte le azioni dell'intestazione sono spiegate in [Salvare e applicare le modifiche](../../settings/global-settings/document-types/layout-manager/save-and-apply-changes.md).
 
 ## Trovare elementi: Structure, Fields, Elements
 
@@ -29,8 +32,8 @@ A sinistra sono disponibili tre schede:
 | Scheda | A cosa serve |
 | --- | --- |
 | **Structure** | Visualizza il layout come struttura ad albero. I gruppi e i relativi campi sono elencati nell'ordine in cui compaiono nell'area del layout, con il numero di campi posizionati e disponibili. |
-| **Fields** | Tutti i campi configurati per il tipo di documento, raggruppati per gruppo di campi e compressi per impostazione predefinita. Il filtro passa tra i campi **All**, **Unused** e **Hidden**, e sotto l'etichetta del campo è indicato il nome tecnico. |
-| **Elements** | Controlli di presentazione e interazione come Text, Label, Check Box, separatori, tabelle, pulsanti e sottogruppi. |
+| **Fields** | Tutti i campi configurati per il tipo di documento, raggruppati per gruppo di campi e compressi per impostazione predefinita. Il filtro passa tra i campi **All**, **Unused** e **Hidden**, e accanto all'etichetta del campo è indicato in grigio il nome tecnico. |
+| **Elements** | Controlli di presentazione e interazione come Text, Label, Check Box, separatori, tabelle, pulsanti e sottogruppi. I layout Approval, Reject e Review hanno un proprio insieme, per esempio Document Approver, Second Approver e Notes. |
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="La scheda Structure del Costruttore di Layout con i gruppi Invoice details, Payment details, Purchase Order e Delivery Details espansi nei rispettivi campi"><figcaption><p>La scheda Structure mostra il layout costruito come struttura ad albero di gruppi e campi.</p></figcaption></figure>
 
@@ -50,7 +53,8 @@ Seleziona un elemento o un gruppo nell'area del layout. **Properties** a destra 
 * **Behaviour** – sola lettura, nascosto e indice di tabulazione.
 * **Values & lists** – i valori offerti per l'elemento.
 * **Automation** – regole che compilano o modificano l'elemento.
-* **Borders & spacing** – l'aspetto dell'elemento.
+* **Borders & spacing** – i bordi di un gruppo e lo spazio attorno a un separatore orizzontale.
+* **Table** – le impostazioni degli elementi tabella.
 
 Per la larghezza scegli uno dei valori preimpostati (25, 33, 50, 66, 75 o 100 per cento) invece di digitare un valore; controlla il risultato nell'area del layout. Le sezioni e le opzioni visualizzate dipendono dall'elemento selezionato. Per maggiori dettagli, vedi [Configuring Field Properties](../../settings/global-settings/document-types/layout-manager/configuring-field-properties.md).
 
@@ -73,8 +77,4 @@ Un pulsante del tipo **Save and go back to Dashboard** memorizza i valori del do
 
 ## Rivedere e salvare
 
-Organizza i gruppi e i campi, controlla il layout nell'area del layout e, quando il risultato è corretto, usa **Save** nell'intestazione. Per i layout specifici di un'origine, vedi [Origin Layouts](origin-layouts.md).
-
-{% hint style="info" %}
-Le schermate mostrano impostazioni sintetiche nell'organizzazione di test di DocBits con l'inglese selezionato nell'applicazione. Durante la loro acquisizione non è stato salvato né sostituito alcun layout.
-{% endhint %}
+Organizza i gruppi e i campi, controlla il layout nell'area del layout e, quando il risultato è corretto, usa **Save** nell'intestazione. Un layout salvato si applica a ogni documento che le regole di selezione gli assegnano, compresi i documenti elaborati in precedenza, non appena vengono riaperti. Per i layout specifici di un'origine, vedi [Origin Layouts](origin-layouts.md).

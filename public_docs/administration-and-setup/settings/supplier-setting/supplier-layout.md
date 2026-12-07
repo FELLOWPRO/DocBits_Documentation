@@ -4,6 +4,13 @@
 
 I layout fornitori definiscono moduli esterni e per il personale interno. Non modificano la fattura stampata né addestrano l'estrazione. Servono diritti amministrativi e requisiti concordati per ciascun pubblico.
 
+In breve: usa il layout fornitori per decidere quali campi il fornitore compila durante la registrazione e quali campi vede il tuo personale nell'anagrafica fornitore, e per contrassegnare ogni campo come **Obbligatorio**, **Sola lettura** o **Nascosto**.
+
+Due esempi:
+
+* **Rendere obbligatorio un campo.** Per far sì che ogni nuovo fornitore indichi un codice fiscale, apri il campo in **Campi fornitori**, attiva **Obbligatorio** e inseriscilo nel layout per **Utente fornitore**.
+* **Tenere interno un campo.** Per memorizzare un valore che solo il tuo personale deve vedere, come un'annotazione interna, aggiungi il campo al layout **Gestione fornitori** e omettilo dal layout **Utente fornitore**, oppure contrassegnalo lì come **Nascosto**.
+
 ## Scegliere il pubblico
 
 1. Aprire **Impostazioni → Impostazioni fornitori → Layout fornitori**.

@@ -27,7 +27,7 @@ Se un documento non soddisfa il livello di qualità definito, DocBits consente t
 * **Interruzione con errore**\
   L'elaborazione del documento verrà interrotta completamente e verrà visualizzato un messaggio di errore che indica che il documento non ha raggiunto la soglia di qualità richiesta.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-it.png" alt="Soglia minima di qualità OCR e comportamento per i documenti sotto soglia."><figcaption>Soglia minima di qualità OCR e comportamento per i documenti sotto soglia.</figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-it.png" alt="Soglia minima di qualità OCR e comportamento per i documenti sotto soglia."><figcaption>Soglia minima di qualità OCR e comportamento per i documenti sotto soglia.</figcaption></figure>
 
 ## Impostazioni OCR generali
 
@@ -52,7 +52,7 @@ Se un documento non soddisfa il livello di qualità definito, DocBits consente t
 * **Utilizzare i dati AI per le tabelle, se disponibili**\
   Quando abilitato, DocBits utilizzerà i dati OCR per le tabelle invece del testo elettronico incorporato (E-Text) — anche se l'impostazione **Utilizzare il testo elettronico, se disponibile** è attivata.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-it.png" alt="Opzione OCR per utilizzare i dati AI nelle tabelle, se disponibili."><figcaption>Opzione OCR per utilizzare i dati AI nelle tabelle, se disponibili.</figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-it.png" alt="Opzione OCR per utilizzare i dati AI nelle tabelle, se disponibili."><figcaption>Opzione OCR per utilizzare i dati AI nelle tabelle, se disponibili.</figcaption></figure>
 
 ## Impostazioni OCR per i campi di intestazione
 
@@ -67,4 +67,4 @@ Se entrambe le opzioni sono abilitate, **DocBits** eseguirà l'estrazione nel se
 \
 <mark style="color:red;">**Nota**</mark>: per ottenere risultati ottimali e un comportamento coerente, abilitare entrambe le opzioni. Ciò consente a **DocBits** di utilizzare metodi basati su regole e AI in combinazione durante l'estrazione dell'intestazione.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-it.png" alt="Opzioni di estrazione dei campi di intestazione mediante regole e AI."><figcaption>Opzioni di estrazione dei campi di intestazione mediante regole e AI.</figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-it.png" alt="Opzioni di estrazione dei campi di intestazione mediante regole e AI."><figcaption>Opzioni di estrazione dei campi di intestazione mediante regole e AI.</figcaption></figure>

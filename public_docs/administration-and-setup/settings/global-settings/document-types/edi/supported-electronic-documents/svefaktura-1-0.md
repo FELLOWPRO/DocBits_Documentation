@@ -4,8 +4,10 @@ description: SVEFAKTURA 1.0 electronic document support in DocBits
 
 # 🇸🇪 SVEFAKTURA 1.0
 
+Use this page when Swedish suppliers still send Svefaktura 1.0 files. DocBits reads the UBL XML and uses it for the preview and the invoice fields.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Sweden](sweden.md). Keep this legacy family distinct from Peppol BIS Billing 3.0. Check which profile the recipient expects.
+Svefaktura 1.0 is a legacy format. Keep it separate from [Peppol BIS Billing 3.0](peppol-bis-3-0.md) and check which profile the recipient expects.
 {% endhint %}
 
 | Property             | Value          |
@@ -17,13 +19,9 @@ Check the country guide for version limits, effective configuration and the coun
 
 Svefaktura 1.0 is the Swedish e-invoicing format based on UBL, maintained by the Swedish Association of Local Authorities and Regions (SFTI). While newer Swedish e-invoicing has moved to Peppol BIS, Svefaktura 1.0 remains in use and supported for processing legacy documents.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `SVEFAKTURA 1.0`). For invoices, classification, transformation, preview and extraction paths are available. The [Sweden guide](sweden.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
 
 ## Default Preview
 
@@ -32,3 +30,5 @@ Svefaktura 1.0 is the Swedish e-invoicing format based on UBL, maintained by the
 ## Related
 
 * [Supported Electronic Documents](./)
+* [Sweden guide](sweden.md)
+* [Peppol BIS 3.0](peppol-bis-3-0.md)

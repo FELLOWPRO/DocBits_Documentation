@@ -5,7 +5,7 @@ description: BRAZIL NFC-E electronic document support in DocBits
 # 🇧🇷 BRAZIL NFC-E
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Brazil](brazil.md). These are different document families. A configured NFS-e version does not certify every municipal schema or every national service-invoice layout.
+**Before you rely on this format.** Brazil has several document families with different schemas: NF-e (goods, model 55), NFC-e (retail, model 65), CT-e (transport, model 57) and NFS-e (services). Choose the page that matches the model code or namespace of your file. Country overview: [Brazil](brazil.md).
 {% endhint %}
 
 | Property             | Value                                                   |
@@ -18,7 +18,11 @@ Check the country guide for version limits, effective configuration and the coun
 
 NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) is the Brazilian electronic invoice for retail sales to end consumers. It shares the NF-e XML schema (`nfeProc` namespace) but uses model code 65. NFC-e documents typically carry a CPF (individual tax ID) for the buyer instead of a CNPJ, and do not include PIS/COFINS per line for simple retail transactions.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -26,11 +30,15 @@ NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) is the Brazilian 
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Brazil NFC-e preview in DocBits"><figcaption><p>Default DocBits preview for a BRAZIL NFC-E document</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Example preview of a Brazilian NF-e in DocBits"><figcaption><p>Example preview of a Brazilian NF-e. NFC-e shares the NF-e XML schema, so DocBits renders it with the same kind of layout.</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

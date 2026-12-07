@@ -1,5 +1,9 @@
 # Swiss QR Bill
 
+{% hint style="info" %}
+This page is a reference for the extracted field names, which are returned in the document API response. It is mainly useful for integration partners and for mapping fields in exports and validation.
+{% endhint %}
+
 ## Overview
 
 The **Swiss QR Bill** is the national payment-slip standard that has replaced the orange and red Swiss payment slips since 30 June 2020. Every domestic Swiss invoice — whether from a utility, an insurer, or a business partner — now carries a Swiss QR Bill QR code. DocBits decodes these codes automatically and makes every payment field available through the API response.
@@ -8,13 +12,7 @@ The **Swiss QR Bill** is the national payment-slip standard that has replaced th
 
 Swiss QR Bills follow the **ISO 20022** payment standard and are issued in two versions: **v1.0** (early roll-out) and **v2.0** (current). The DocBits extractor supports both. Recognised payloads decode into a full set of payment fields — creditor, debtor, IBAN / QR-IBAN, amount, currency, reference type (QRR, SCOR or NON), structured and unstructured messages, and alternative payment schemes.
 
-<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="QR Code Extraction Example"><figcaption></figcaption></figure>
-
-#### Key Benefits
-
-* **Zero manual entry** for Swiss invoices: IBAN, amount, reference and creditor flow directly into the document.
-* **Both versions covered**: v1.0 and v2.0 are detected automatically.
-* **Reference types preserved**: QRR, SCOR and NON are retained exactly as printed, which keeps downstream reconciliation working.
+<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="A Swiss QR Bill payment slip with the QR code that DocBits decodes"><figcaption><p>Example of a QR code that DocBits decodes into payment fields.</p></figcaption></figure>
 
 ***
 
@@ -64,19 +62,6 @@ All fields use the `swissqr_` prefix:
 }
 ```
 
-***
+### How to enable
 
-### How to Enable
-
-Swiss QR Bill parsing is covered by the general **Bar-Code / QR Code Extraction** module toggle — no standard-specific configuration is required.
-
-1. **Navigate to Settings**:
-   * From the Dashboard, go to **Settings**.
-   * Select **Document Processing** and then choose **Module**.
-2. **Enable the Feature**:
-   * Scroll down to locate the **Bar-Code / QR Code Extraction** option.
-   * Toggle the slider to enable it.
-
-<figure><img src="../../../../../.gitbook/assets/image (435).png" alt="Barcode and QR Code Extraction Toggle"><figcaption></figcaption></figure>
-
-For a full list of Payment QR Code standards, see the [Overview](./) page.
+No standard-specific configuration is required. Parsing is covered by the general **Bar-Code / QR Code Extraction** module switch. See [How to enable Bar-Code / QR Code Extraction](README.md#how-to-enable-bar-code--qr-code-extraction) for the steps and the [overview of all Payment QR Code standards](README.md#payment-qr-code-standards).

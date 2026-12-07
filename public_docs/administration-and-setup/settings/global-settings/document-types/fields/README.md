@@ -6,7 +6,7 @@ The **Field Settings** page of a document type lists every field DocBits extract
 
 ## Overview
 
-Each field can be adjusted to optimize the accuracy and efficiency of data capture and validation. A change on this page applies to the document type only; other document types keep their own field settings.
+Each field can be adjusted to optimize the accuracy and efficiency of data capture and validation. A change on this page applies to the document type only; other document types keep their own field settings. For when and why to change field settings, see [Purpose and Use](purpose-and-use.md).
 
 ## What the page controls
 
@@ -40,3 +40,11 @@ To move fields to another group, tick them in the first column and choose **Reas
 {% hint style="info" %}
 Adding a field, including a field that carries a charge, is described step by step on [New Fields with Charges](new-fields-with-charges.md). The dialog itself is covered on [Adding and Editing Fields](adding-and-editing-fields.md).
 {% endhint %}
+
+## Recommendations
+
+* Mark only fields as **Required** that you really need downstream, for example for the export. Every required field blocks validation while it is empty.
+* Use **Force Validation** for critical values only, such as amounts. Each forced field adds a manual check for every document.
+* Keep the OCR and MATCH SCORE sliders at the shipped values until you see a pattern of unnecessary or missed warnings, then change thresholds for the affected fields only.
+* Test every change with a few real documents of the document type before you rely on it. In a customer environment, make the change in a test organization first.
+* If something does not behave as expected, see [Troubleshooting](troubleshooting-2.md).

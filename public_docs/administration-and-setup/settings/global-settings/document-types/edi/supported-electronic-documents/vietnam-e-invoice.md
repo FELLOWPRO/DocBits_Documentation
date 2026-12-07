@@ -5,7 +5,7 @@ description: VIETNAM E-INVOICE electronic document support in DocBits
 # 🇻🇳 VIETNAM E-INVOICE
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Vietnam](vietnam.md). The label does not name a release. Check the source namespace and schema instead of assuming that all tax-platform exports have the same structure.
+Vietnamese e-invoices come from different invoicing providers and tax platforms, and their XML structure can differ. The label does not name a release, so check the namespace and schema of the file you receive. For configuration checks see the country guide: [Vietnam](vietnam.md).
 {% endhint %}
 
 | Property             | Value                                                 |
@@ -13,9 +13,9 @@ Check the country guide for version limits, effective configuration and the coun
 | **Country / Region** | Vietnam                                               |
 | **Document Types**   | Invoice                                               |
 | **Format**           | XML                                                   |
-| **Standard**         | Vietnamese E-Invoice (General Department of Taxation) |
+| **Standard**         | Vietnamese E-Invoice (Decree 123/2020, Circular 78/2021) |
 
-Vietnam E-Invoice is the electronic invoicing standard mandated by the General Department of Taxation under Decree 123/2020 and Circular 78/2021. All businesses in Vietnam must use e-invoices, which are transmitted to and validated by the tax authority's system. Each invoice includes a unique verification code.
+Vietnam E-Invoice is the electronic invoicing standard mandated by the General Department of Taxation under Decree 123/2020 and Circular 78/2021. Businesses in Vietnam issue e-invoices that are transmitted to and validated by the tax authority's system, and each invoice carries a unique verification code. Use this entry for XML e-invoices received from Vietnamese suppliers. DocBits reads the invoice data from the XML file.
 
 ## Support Status
 
@@ -31,4 +31,5 @@ Vietnam E-Invoice is the electronic invoicing standard mandated by the General D
 
 ## Related
 
+* [Vietnam country guide](vietnam.md)
 * [Supported Electronic Documents](./)

@@ -1,21 +1,22 @@
 # Using Actions
 
-Here is a guide on how to properly use the "Copy" and "Delete" actions for efficient sub-type management:
+The **Actions** menu of a sub type also offers **Copy** and **Delete**. Open it from **Settings → Document Processing → Document Types → Document Sub Types**, in the row of the sub type. The other entries (**Fields**, **Layout Builder**, **Scripts**) are described in [Configure subtypes](configure-subtypes.md).
 
-## **Copying a sub-type:**
+## Copy a sub type
 
-* Navigate to the sub-type management settings in your document management system.
-* Select the sub-type you want to copy, click "Copy" and enter a new name for the copied sub-type if necessary.
-* Confirm the action and the system will create a copy of the selected sub-type with all existing settings, fields, layouts and scripts.
+Use **Copy** when a new sub type should start from an existing one, for example a second supplier variant with small differences.
 
-<figure><img src="../../../../.gitbook/assets/image (194).png" alt="Clone Sub Document Type dialog duplicating KOSTENRECHNUNG as KOSTENRECHNUNG_copy with Cancel and Save buttons"><figcaption></figcaption></figure>
+1. In the row of the sub type, open **Actions** and select **Copy**.
+2. In the **Clone Sub Document Type** dialog, keep the suggested name (it ends in `_copy`) or enter a clearer one.
+3. Select **Save** to create the copy, or **Cancel** to leave without creating it.
 
-## Deleting a sub-type:
+The copy starts with the settings of the original, including its fields, layouts and scripts. Changes to the copy do not change the original.
 
-* Navigate to the sub-type management settings and select the sub-type you want to delete.
-* Click the trash can icon on the right of the action menu.
-* Confirm the deletion action by accepting a confirmation message if prompted.
-* Note that deleting a sub-type can irreversibly remove all documents and data associated with it. Make sure you take all necessary security precautions and check that the sub-type is no longer needed before deleting it.
+## Delete a sub type
 
-Proper use of these actions allows you to streamline sub-type management. Copying allows you to leverage existing configurations for new sub-types, while deleting allows for efficient cleanup of sub-types that are no longer needed. However, it is important to be careful when deleting to avoid data loss.\
-\\
+1. In the row of the sub type, open **Actions** and select **Delete**.
+2. Confirm the confirmation message.
+
+{% hint style="warning" %}
+Delete a sub type only when it is no longer needed, and check beforehand whether documents or suppliers still use it. Treat deleting as permanent; if you only want to try something, use **Copy** and work on the copy.
+{% endhint %}

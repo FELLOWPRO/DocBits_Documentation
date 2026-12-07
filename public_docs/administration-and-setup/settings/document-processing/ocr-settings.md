@@ -50,7 +50,7 @@ Se um documento não atingir a qualidade definida, o DocBits oferece três opç�
 * **Apresentar erro**\
   O processamento é interrompido e é apresentada uma mensagem de erro a indicar que o documento não atingiu a qualidade mínima exigida.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-pt.png" alt="Qualidade OCR: limite mínimo de qualidade e opção de processamento quando o documento não atinge esse limite."><figcaption><p>Qualidade OCR: limite mínimo de qualidade e opção de processamento quando o documento não atinge esse limite.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-pt.png" alt="Qualidade OCR: limite mínimo de qualidade e opção de processamento quando o documento não atinge esse limite."><figcaption><p>Qualidade OCR: limite mínimo de qualidade e opção de processamento quando o documento não atinge esse limite.</p></figcaption></figure>
 
 ## Configurações gerais de OCR
 
@@ -75,7 +75,7 @@ Se um documento não atingir a qualidade definida, o DocBits oferece três opç�
 * **Utilizar dados de IA para tabelas, se disponíveis**\
   Quando esta opção está ativa, o DocBits utiliza os dados OCR nas tabelas em vez do texto eletrónico incorporado, mesmo que **Utilizar texto eletrónico, se disponível** esteja ativa.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-pt.png" alt="Configurações de OCR para tabelas: opção de utilização de dados de IA quando disponíveis."><figcaption><p>Configurações de OCR para tabelas: opção de utilização de dados de IA quando disponíveis.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-pt.png" alt="Configurações de OCR para tabelas: opção de utilização de dados de IA quando disponíveis."><figcaption><p>Configurações de OCR para tabelas: opção de utilização de dados de IA quando disponíveis.</p></figcaption></figure>
 
 ## Configurações OCR para campos de cabeçalho
 
@@ -90,4 +90,4 @@ Se ambas as opções estiverem ativas, o **DocBits** executa a extração nesta 
 \
 <mark style="color:red;">**Nota**</mark>: para obter os melhores resultados e um comportamento consistente, ative ambas as opções. Isto permite ao **DocBits** combinar a extração por regras e por IA nos campos de cabeçalho.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-pt.png" alt="Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada."><figcaption><p>Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-pt.png" alt="Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada."><figcaption><p>Configurações de OCR para campos de cabeçalho: extração por regras e por IA, com a ordem de execução indicada.</p></figcaption></figure>

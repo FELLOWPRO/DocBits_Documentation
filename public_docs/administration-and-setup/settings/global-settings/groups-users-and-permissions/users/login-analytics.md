@@ -1,46 +1,33 @@
-# Analisi degli accessi
+# Accessi (Attività e audit)
 
-## Video tutorial: Società, abbonamento e controllo
+La scheda **Accessi** mostra agli amministratori quando le persone hanno effettuato l'accesso a DocBits, come lo hanno fatto e quali tentativi sono falliti. Sostituisce la precedente pagina Analisi degli accessi; il vecchio indirizzo `/settings/login-analytics` apre questa scheda.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/it.mp4" %}
-Informazioni sulla società, piano di abbonamento e registri di controllo in DocBits
-{% endembed %}
+> **Accesso:** apri **Impostazioni → Sistema e amministrazione → Attività e audit** con un account amministratore e scegli la scheda **Accessi**. Per l'ultimo accesso di un singolo utente è sufficiente la pagina [Utenti](README.md).
 
-Il video mostra le informazioni e le preferenze della società, il piano di abbonamento, l'attività di accesso e i registri di controllo.
+## Trovare gli accessi
 
-**Analisi degli accessi** offre agli amministratori una visione di sola lettura, estesa a tutta l'organizzazione, di *quando* e *con quale frequenza* le persone accedono a DocBits. Risponde a domande come "gli accessi sono in crescita?", "quanti utenti distinti sono stati attivi questo mese?" e "quando si verificano i picchi di utilizzo?" — senza esporre le credenziali o i dati personali dei singoli utenti.
+| Controllo | Che cosa fa |
+|---|---|
+| **Cerca** | Trova gli accessi di una persona. Inserisci almeno due caratteri. |
+| **Periodo** | Limita l'elenco agli ultimi 7, 30 o 90 giorni (predefinito: 30). Periodi più lunghi sono offerti solo se l'ambiente conserva uno storico così ampio. |
+| **Risultato** | Mostra solo gli accessi **Riusciti** o solo quelli **Falliti**; senza una scelta vengono mostrati entrambi. |
+| **Aggiorna** | Ricarica l'elenco. |
 
-> **Accesso:** Apri **Impostazioni → Organizzazione e Accessi → Utenti** e fai clic sul pulsante **Analisi degli accessi** nell'angolo in alto a destra (`/settings/login-analytics`).
+## Grafico e riepilogo
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-it.png" alt="Panoramica dell’analisi degli accessi."><figcaption><p>Panoramica dell’analisi degli accessi.</p></figcaption></figure>
+Sopra la tabella un grafico mostra gli accessi riusciti e falliti nel periodo selezionato, con una frase che riassume il periodo (numero di accessi e di persone distinte). Se esistono tentativi falliti, la frase rimanda a essi, così puoi filtrare l'elenco con un clic.
 
-## Intervallo temporale
+## Tabella
 
-Scegli il periodo da analizzare con il selettore in alto a destra: **7D**, **30D**, **90D**, **180D**, **Anno** o **Personalizzato** per un intervallo di date libero. Tutto ciò che è presente nella pagina — il grafico e le schede di riepilogo — viene ricalcolato per il periodo scelto.
+| Colonna | Significato |
+|---|---|
+| **Utente** | La persona che ha effettuato l'accesso. |
+| **Quando** | Data e ora del tentativo. |
+| **Metodo** | Come la persona ha effettuato l'accesso: password, SAML, Microsoft, Google o altro. |
+| **Risultato** | **Riuscito** o **Fallito**. Più tentativi falliti consecutivi vengono mostrati come un'unica voce con il loro numero. |
+| **Motivo** | Per i tentativi falliti il motivo, per esempio una password errata. |
+| **Browser · Dispositivo** | Il browser e il tipo di dispositivo (desktop, tablet o mobile). |
 
-Il banner **Informazioni sui dati** riepiloga la finestra temporale esatta visualizzata (ad es. *Visualizzazione dei dati dal 19.05.2026 al 18.06.2026*), così è sempre chiaro a quali date si riferiscono i numeri.
+Utente, Quando, Metodo e Risultato si possono ordinare facendo clic sull'intestazione. La tabella mostra 10, 25 o 50 voci per pagina.
 
-## Grafico dell'attività di accesso
-
-Il grafico traccia due serie nel periodo selezionato:
-
-| Serie | Significato |
-|--------|-------------|
-| **Accessi totali** | Il numero di accessi al giorno, inclusi gli accessi ripetuti dalla stessa persona. |
-| **Utenti unici** | Quanti utenti *distinti* hanno effettuato l'accesso quel giorno. |
-
-Passa il mouse su un qualsiasi punto per leggere il valore esatto di quel giorno. I picchi mostrano i giorni con maggiore attività; una linea **Utenti unici** piatta sotto una linea **Accessi totali** frastagliata indica che poche persone hanno effettuato l'accesso molte volte.
-
-## Schede di riepilogo
-
-Sotto il grafico, tre schede riepilogano l'intero periodo selezionato:
-
-| Scheda | Significato |
-|------|-------------|
-| **Accessi totali** | Tutti gli accessi nel periodo. |
-| **Utenti unici** | Utenti distinti che hanno effettuato l'accesso almeno una volta. |
-| **Media/Giorno** | Numero medio di accessi al giorno nel periodo. |
-
-## Privacy
-
-L'Analisi degli accessi riporta esclusivamente numeri **aggregati** — conteggi e tendenze per l'organizzazione nel suo complesso. Non elenca i singoli utenti, gli indirizzi email o gli indirizzi IP. Per visualizzare o modificare l'account di una persona specifica, utilizza invece la pagina [Utenti](README.md).
+Gli account e i relativi diritti si modificano nella pagina [Utenti](README.md). Per sapere chi ha creato, modificato o eliminato risorse, vedi [Audit degli accessi](../../../log-settings/access-audit.md).

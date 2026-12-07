@@ -4,7 +4,7 @@
 
 Questa documentazione aiuta gli amministratori a comprendere i messaggi di errore di WatchDog e a risolvere i problemi.
 
-**Posizione nell’interfaccia:** Impostazioni → WatchDog.
+**Posizione nell’interfaccia:** Impostazioni → Sistema e amministrazione → Watchdog.
 
 ## 1. Viste per la diagnosi
 
@@ -132,7 +132,7 @@ WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla 
 ### Problema: WatchDog non importa i file
 
 1. Controlla se il servizio è in esecuzione: `services.msc` → WatchDog
-2. Controlla i log: Impostazioni → WatchDog → scheda Registri
+2. Controlla i log: Impostazioni → Sistema e amministrazione → Watchdog → scheda Registri
 3. Controlla i permessi delle cartelle per l'account di servizio di WatchDog
 4. Testa la connessione API: `WatchDog.exe debug` nel CMD
 5. Verifica che il tipo di file sia PDF

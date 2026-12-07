@@ -44,7 +44,7 @@ La scheda di workflow "Assigned Group Condition" è essenziale per gestire i wor
 
 **Quando usarlo:** Applicare la stessa regola a due team di revisione.
 
-**Configurazione:** Selezionare is-one-of e i gruppi configurati `Demo Finance` e `Demo Procurement`.
+**Configurazione:** Selezionare **IS** e i gruppi configurati `Demo Finance` e `Demo Procurement`.
 
 **Risultato atteso e controesempio:** Un documento assegnato a uno dei gruppi selezionati passa. Un documento assegnato solo a `Demo Support` fallisce.
 

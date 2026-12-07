@@ -106,7 +106,7 @@ L’ordine di esecuzione conta quando più workflow elaborano lo stesso document
 
 **Standard Workflow**
 
-Per una regola lineare scelgo Standard Workflow. Quando definisce l’evento iniziale, E aggiunge condizioni, quindi Allora esegue le azioni. La libreria contiene le schede disponibili.
+Per una regola lineare scelgo Standard Workflow. **Quando** definisce l’evento iniziale, **E** aggiunge condizioni, quindi **Allora** esegue le azioni. La libreria contiene le schede disponibili.
 
 **Advanced Workflow**
 

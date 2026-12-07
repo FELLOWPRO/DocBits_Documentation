@@ -1,45 +1,44 @@
-# Modifica dei Dettagli Utente
+# Modifica dei dati utente
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-it.png" alt="Amministrazione degli utenti con i dati personali nascosti."><figcaption><p>Amministrazione degli utenti con i dati personali nascosti.</p></figcaption></figure>
+Usa questa pagina per modificare i dati o i diritti di un utente, per disattivare un account quando qualcuno lascia l'azienda o per rimuovere definitivamente un utente. Servono i diritti di amministratore. Apri **Impostazioni → Organizzazione e accesso → Utenti**.
 
-* **Accesso come amministratore:** Accedi con i tuoi privilegi di amministratore.
-* **Accesso alla gestione utenti:** Naviga nelle impostazioni utente dove puoi modificare gli utenti esistenti.
-* **Selezione degli utenti:** Trova e seleziona l'utente i cui dettagli desideri modificare. Questo può essere fatto cliccando sul nome utente o su un pulsante di modifica accanto all'utente.
+<figure><img src="../../../../../.gitbook/assets/prior-u001-it.png" alt="Elenco utenti nelle Impostazioni con le colonne Nome, Posta elettronica, Ultimo accesso, Admin, Amministratore di sistema e Attivo"><figcaption><p>Impostazioni → Organizzazione e accesso → Utenti. Fai clic su una riga per aprire l'utente oppure usa il menu Azioni della riga.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="Elenco di selezione degli utenti"><figcaption></figcaption></figure>
+## Modificare un utente
 
-*   **Modifica dei dettagli utente:** Apparirà un modulo contenente i dettagli attuali dell'utente. Modifica i campi richiesti secondo le modifiche che desideri apportare. I dettagli tipici da modificare includono:
+1. Apri **Impostazioni → Organizzazione e accesso → Utenti**.
+2. Trova l'utente (se l'elenco è lungo, usa la barra **Ricerca**, che cerca per nome e indirizzo e-mail) e scegli **Modifica** nel menu della riga, oppure fai clic sulla riga e usa **Modifica** nella pagina di dettaglio.
+3. Modifica i campi nella finestra **Modifica utente**:
 
-    * Nome e cognome
-    * Indirizzo email
-    * Ruolo utente o livello di autorizzazione
+   | Campo | Che cosa fa |
+   |---|---|
+   | **Nome**, **Cognome** | Il nome dell'utente come mostrato in DocBits. Il cognome è obbligatorio. |
+   | **Posta elettronica** | Di sola lettura. L'indirizzo e-mail non può essere modificato. |
+   | **Password** e **Conferma password** | Facoltative. Compilale solo se vuoi impostare una nuova password per l'utente. La password richiede almeno 8 caratteri con una lettera minuscola, una maiuscola, una cifra e un carattere speciale; la finestra mostra quali regole sono soddisfatte e avvisa se le due voci non coincidono. Una nuova password impostata qui termina le sessioni attuali dell'utente. |
+   | **Account attivo** | Disattivalo per impedire all'utente di accedere senza eliminare l'account. |
+   | **Admin** | Concede i diritti di amministratore: accesso a tutte le impostazioni e alla gestione degli utenti. Selezionando **Amministratore di sistema** viene impostato automaticamente. |
+   | **Amministratore di sistema** | L'unico account che DocBits usa per le azioni automatiche. Se l'organizzazione ne ha già uno, DocBits rifiuta un secondo account. Non puoi modificarlo per il tuo account. Vedi [Privilegi di amministratore](admin-privileges.md#amministratore-e-amministratore-di-sistema). |
 
-    <figure><img src="../../../../../.gitbook/assets/prior-u002-it.png" alt="Modulo di modifica di un utente; i valori sono nascosti."><figcaption><p>Modulo di modifica di un utente; i valori sono nascosti.</p></figcaption></figure>
-* **Salvataggio delle Modifiche:** Rivedi eventuali modifiche apportate e clicca su Save per salvare i nuovi dettagli dell'utente.
+   <figure><img src="../../../../../.gitbook/assets/prior-u002-it.png" alt="Finestra Modifica utente con nome, e-mail, password, Account attivo e campi dei ruoli"><figcaption><p>La finestra Modifica utente.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="Pulsante per salvare le modifiche all'utente"><figcaption></figcaption></figure>
+4. Fai clic su **Salva**.
 
-* **Rivedi l'impatto delle modifiche di ruolo:** Se hai cambiato il ruolo utente, rivedi l'impatto di quella modifica sui livelli di accesso alla sicurezza. Assicurati che dopo il cambiamento di ruolo, l'utente abbia le autorizzazioni necessarie per continuare a svolgere i propri compiti.
-* **Invia notifica (opzionale):** Puoi inviare una notifica all'utente per informarlo delle modifiche apportate.
+Una modifica del ruolo ha effetto su ciò che l'utente può fare nelle Impostazioni. Se concedi o togli i diritti di **Admin**, verifica poi che l'utente possa ancora svolgere il suo lavoro. I documenti che l'utente vede sono controllati separatamente da [Gruppi e autorizzazioni](../groups-and-permissions/README.md).
 
-Dopo aver completato questi passaggi, i dettagli dell'utente sono stati aggiornati con successo e l'utente ha le nuove informazioni e autorizzazioni secondo le modifiche apportate.
+## La pagina di dettaglio dell'utente
 
-## Rimozione degli Utenti:
+Fai clic su una riga per aprire la pagina di dettaglio. Mostra il nome, un badge **Attivo** o **Inattivo**, l'indirizzo e-mail e l'ultimo accesso, e offre i pulsanti **Reinvia l'e-mail per impostare la password**, **Modifica** ed **Elimina utente**. Sotto, alcune schede mostrano le informazioni dell'account (data di creazione, azienda, ruolo, se l'utente è Admin o System Admin), i gruppi e le sotto-organizzazioni a cui l'utente appartiene e l'attività recente (ultimo accesso, chi ha modificato per ultimo l'account, cronologia degli accessi).
 
-* **Selezione degli Utenti:** Trova e seleziona l'utente di cui desideri rimuovere l'accesso. Questo può essere fatto cliccando sul nome utente o su un pulsante di modifica accanto all'utente.
+**Reinvia l'e-mail per impostare la password** invia un nuovo link dopo una conferma. Il link è valido per 24 ore; un link precedente resta valido. DocBits consente un'e-mail per utente e per minuto e non la invia per gli account disattivati.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="Selezione dell'utente da eliminare"><figcaption></figcaption></figure>
+## Disattivare un utente invece di eliminarlo
 
-* **Rimozione dell'Accesso:** Clicca su "delete" per rimuovere l'utente.
+Quando qualcuno lascia l'azienda o è assente per un periodo lungo, disattiva **Account attivo**. L'utente non può più accedere e l'account resta nell'elenco (mostrato con la casella **Attivo** deselezionata), così potrai riattivarlo in seguito. Le appartenenze alle sotto-organizzazioni vengono mantenute. Preferisci questa soluzione all'eliminazione.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="Pulsante per eliminare l'utente"><figcaption></figcaption></figure>
+## Eliminare un utente
 
-* **Conferma:** Ti verrà chiesto di confermare la rimozione dell'utente.
+L'eliminazione è definitiva e rimuove l'utente dalla tua organizzazione e da tutte le sue sotto-organizzazioni. Non puoi eliminare il tuo stesso account. DocBits ti avvisa: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="Finestra di conferma dell'eliminazione dell'utente"><figcaption></figcaption></figure>
-
-* **Notifica Opzionale:** Puoi inviare opzionalmente una notifica all'utente per informarlo della rimozione del suo accesso.
-* **Rivedi Compiti e Documenti:** Prima di rimuovere l'utente, rivedi quali compiti o documenti sono assegnati all'utente. Sposta o trasferisci la responsabilità per quei compiti o documenti a un altro utente per assicurarti che nulla venga perso o lasciato incompleto.
-* **Salva Modifiche:** Conferma la rimozione dell'utente e salva le modifiche.
-
-Seguendo questi passaggi, puoi assicurarti che l'accesso dell'utente venga rimosso in modo sicuro mentre gestisci correttamente tutti i compiti e documenti pertinenti.
+1. Prima di eliminare, controlla quali attività o documenti sono assegnati all'utente e affidali a un collega, così che nulla resti incompiuto.
+2. Scegli **Elimina** nel menu della riga dell'utente (oppure **Elimina utente** nella pagina di dettaglio).
+3. Conferma con **Elimina utente**.

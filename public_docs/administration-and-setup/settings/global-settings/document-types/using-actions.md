@@ -1,23 +1,22 @@
 # Utilizzo delle azioni
 
-Ecco una guida su come utilizzare correttamente le azioni "Copia" ed "Elimina" per una gestione efficiente dei sottotipi:
+Il menu **Azioni** di un sottotipo offre anche **Copia** ed **Elimina**. Aprilo da **Impostazioni → Elaborazione documenti → Tipi di documento → Sottotipi di documento**, nella riga del sottotipo. Le altre voci (**Campi**, **Layout Builder**, **Script**) sono descritte in [Configurare i sottotipi](configure-subtypes.md).
 
-## **Copia di un sottotipo:**  &#x20;
+## Copiare un sottotipo
 
-* Vai alle impostazioni di gestione dei sottotipi nel tuo sistema di gestione dei documenti.
-* Seleziona il sottotipo che desideri copiare, fai clic su "Copia" e, se necessario, inserisci un nuovo nome per il sottotipo copiato.
-* Conferma l'azione e il sistema creerà una copia del sottotipo selezionato con tutte le impostazioni, i campi, i layout e gli script esistenti.
+Usa **Copia** quando un nuovo sottotipo deve partire da uno esistente, per esempio una seconda variante di fornitore con piccole differenze.
 
-<figure><img src="../../../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
+1. Nella riga del sottotipo apri **Azioni** e seleziona **Copia**.
+2. Nella finestra **Clone Sub Document Type** mantieni il nome proposto (termina con `_copy`) oppure inseriscine uno più chiaro.
+3. Seleziona **Salva** per creare la copia, oppure **Annulla** per uscire senza crearla.
 
-## Eliminazione di un sottotipo:
+La copia parte con i campi, le impostazioni dei campi e i layout dell'originale. Gli script **non** vengono copiati; collegali di nuovo alla copia in **Script**. Il titolo della copia è inizialmente uguale al suo nome, perciò cambialo in **Modifica** se vuoi un nome visualizzato diverso. Le modifiche alla copia non modificano l'originale.
 
-* Vai alle impostazioni di gestione dei sottotipi e seleziona il sottotipo che desideri eliminare.
-* Fai clic sull'icona del cestino a destra nel menu delle azioni.
-* Conferma l'azione di eliminazione accettando il messaggio di conferma, se richiesto.
-* Tieni presente che l'eliminazione di un sottotipo può rimuovere in modo irreversibile tutti i documenti e i dati ad esso associati. Assicurati di adottare tutte le precauzioni di sicurezza necessarie e di verificare che il sottotipo non sia più necessario prima di eliminarlo.
+## Eliminare un sottotipo
 
-L'uso corretto di queste azioni ti consente di semplificare la gestione dei sottotipi. La copia ti permette di sfruttare le configurazioni esistenti per nuovi sottotipi, mentre l'eliminazione consente una pulizia efficiente dei sottotipi non più necessari. Tuttavia, è importante prestare attenzione durante l'eliminazione per evitare la perdita di dati.\
-\
+1. Nella riga del sottotipo apri **Azioni** e seleziona **Elimina**.
+2. Conferma il messaggio **Sei sicuro?** con **Elimina**.
 
-
+{% hint style="warning" %}
+L'eliminazione rimuove solo il sottotipo stesso; il tipo di documento principale e i suoi documenti non vengono eliminati. Elimina un sottotipo solo quando non serve più e controlla prima se documenti o fornitori lo usano ancora. Nell'interfaccia non c'è alcun annullamento; se vuoi solo fare una prova, usa **Copia** e lavora sulla copia.
+{% endhint %}

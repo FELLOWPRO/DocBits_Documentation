@@ -9,7 +9,7 @@
 * Windows Server o Windows 10/11
 * Accesso come amministratore
 * Connettività di rete verso l'API di DocBits
-* Chiave API di DocBits (disponibile in Impostazioni → WatchDog → Generale)
+* Chiave API di DocBits (disponibile in Impostazioni → Sistema e amministrazione → Watchdog → Generale)
 
 ## Passaggi di Installazione
 
@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Scarica `WatchDog.exe` dall'applicazione DocBits:
 
-**Impostazioni → Elaborazione documenti → WatchDog → Scheda Generale → Download**
+**Impostazioni → Sistema e amministrazione → Watchdog → Scheda Generale → Download**
 
 Inserisci il file `WatchDog.exe` scaricato in `C:\WatchDog\`.
 
@@ -47,7 +47,7 @@ Il comando configura il collegamento all’organizzazione. Verifica autenticazio
 
 ### 4. Crea le Configurazioni in DocBits
 
-Vai a **Impostazioni → Elaborazione documenti → WatchDog → Scheda Configurazioni** in DocBits:
+Vai a **Impostazioni → Sistema e amministrazione → Watchdog → Scheda Configurazioni** in DocBits:
 
 * Clicca su il comando per una nuova configurazione di importazione per impostare le cartelle da monitorare
 * Clicca su il comando per una nuova configurazione di esportazione per impostare le destinazioni di esportazione
@@ -79,7 +79,7 @@ WatchDog.exe start
 
 Dopo l'installazione, controlla lo stato di WatchDog in DocBits:
 
-**Impostazioni → WatchDog → Scheda Generale**
+**Impostazioni → Sistema e amministrazione → Watchdog → Scheda Generale**
 
 <figure><img src="../../../.gitbook/assets/native-watchdog-general-safe-it-20261023.png" alt="Scheda Generale di WatchDog nello stato esistente FUORI LINEA. Chiave API, comandi specifici dell’account e percorso di installazione sono nascosti. La versione proposta per il download non dimostra la versione installata o in esecuzione. Nessun comando o servizio è stato avviato."><figcaption><p>Scheda Generale di WatchDog nello stato esistente FUORI LINEA. Chiave API, comandi specifici dell’account e percorso di installazione sono nascosti. La versione proposta per il download non dimostra la versione installata o in esecuzione. Nessun comando o servizio è stato avviato.</p></figcaption></figure>
 
@@ -114,7 +114,7 @@ Il seguente metodo di configurazione V1 con file di configurazione locali è **o
 ### Configurazione di WatchDog in DocBits (V1)
 
 1. **Accedi alle impostazioni di WatchDog**
-   * Vai a **Impostazioni → Elaborazione documenti → WatchDog**
+   * Vai a **Impostazioni → Sistema e amministrazione → Watchdog**
 2. **Impostazioni delle cartelle**
    * Definisci i percorsi: `C:/WatchDog/Read` e `C:/WatchDog/Processed`
 

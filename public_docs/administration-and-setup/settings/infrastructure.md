@@ -1,32 +1,58 @@
 # Infrastruttura
 
-La pagina **Infrastructure** offre agli amministratori una panoramica aggiornata di dove viene eseguita ogni parte della piattaforma (EU o US) e se l'elaborazione è in salute. È di sola lettura, quindi qui non si configura nulla.
+La pagina **Infrastructure** offre agli amministratori una vista di sola lettura di dove viene eseguita ogni parte della piattaforma (EU o US), di come un documento attraversa DocBits e se l'elaborazione è in salute. Nulla in questa pagina si configura qui; le uniche azioni sono i collegamenti alle pagine in cui si modifica qualcosa (**Activate**, **Edit**) e i pulsanti **Refresh** o **Retry**.
 
 > **Access:** Infrastructure è una pagina riservata agli amministratori. Aprire **Settings → Organization & Access → Infrastructure**.
 
-La pagina ha tre schede. Ognuna carica i propri dati alla prima apertura, quindi passare da una all'altra non richiede di recuperare tutto di nuovo.
+La pagina ha sei schede. **Document flow** si apre per impostazione predefinita. Ogni scheda può essere aperta direttamente tramite un collegamento, così altre pagine delle impostazioni possono indirizzarti nel punto giusto.
 
 | Tab | Answers |
 |-----|---------|
-| **Topology** | Dove viene eseguito ogni componente e come viaggia un documento attraverso DocBits? |
+| **Document flow** | Come viaggia un documento attraverso DocBits e quali passaggi opzionali sono attivi per la tua organizzazione? |
+| **Import channels** | Quali cartelle FTP e caselle e-mail alimentano di documenti la tua organizzazione? |
+| **Search index** | L'indice di ricerca è attivo e quanti dei tuoi documenti sono indicizzati? |
+| **Architecture** | Dove viene eseguito ogni componente e quelli critici sono in salute? (In precedenza chiamata **Topology**.) |
 | **Processing** | Le fasi di elaborazione dei documenti sono in esecuzione e il lavoro si sta accumulando? |
 | **Scheduled Tasks** | Le attività in background ricorrenti vengono avviate secondo la pianificazione? |
 
-## Topology
+## Document flow
 
-**Topology** si apre per impostazione predefinita. Mostra la piattaforma in due viste: **Architecture** e **Process**. Con l'interruttore sopra il diagramma si passa dall'una all'altra; l'indicatore accanto mostra **live** finché la vista trasmette il proprio stato.
+La scheda **Document flow** mostra un diagramma statico del percorso che un documento compie. Non è animato.
+
+* **Ingresso:** **Email inbox**, **FTP folder** e **Web upload**. Email e FTP mostrano un contatore come "2 of 3 active" oppure "not set up", più un badge di regione; facendo clic su di essi si apre **Import channels**. Web upload è sempre attivo.
+* **Fasi:** API, OCR, Extraction, PO Matching, Auto Accounting ed Export.
+* **Archivi dati:** una barra sottostante mostra **Database** e **File storage**.
+
+PO Matching e Auto Accounting sono opzionali. Ciascuna porta un chip **Active** o **Inactive**. Una fase inattiva è in grigio e offre un collegamento **Activate**: per PO Matching porta a **Document Types**, per Auto Accounting alle impostazioni del modulo **Order & Finance**.
+
+## Import channels
+
+La scheda **Import channels** elenca le sorgenti che alimentano la tua organizzazione. Usa l'interruttore in alto per mostrare **FTP folder** oppure **Email inbox**. Il pulsante **Edit** apre le impostazioni di importazione, dove le modifichi.
+
+* **FTP folder:** un banner di regione mostra se la destinazione FTP viene eseguita nella regione della tua organizzazione e ne indica l'host. Sotto, ogni sorgente mostra il tipo e l'URL del server, un chip **Active** o **Inactive**, la directory di importazione, la directory di archivio, se le sottocartelle sono incluse e un'eventuale regione forzata, se impostata. Le credenziali non vengono mai mostrate.
+* **Email inbox:** ogni casella mostra il proprio indirizzo, il protocollo, la cartella, se si tratta di una casella condivisa e un chip **Active** o **Inactive**.
+
+Se non è configurato nulla, la scheda lo indica. Se il caricamento non riesce, usa **Retry**.
+
+## Search index
+
+La scheda **Search index** mostra fino a che punto i tuoi documenti sono indicizzati per la ricerca.
+
+* Se il modulo di ricerca full-text è disattivato, un banner indica che non è attivo e offre **Activate**, che porta alle impostazioni del modulo **Dashboards & Analytics**.
+* Altrimenti la scheda mostra il percorso dal database all'indice di ricerca con i badge di regione e tre barre di copertura: **slim**, **text** e **vector**. Ogni barra confronta i documenti indicizzati con i documenti nel database e mostra una percentuale. La barra vector riporta **off** quando la ricerca vettoriale non è abilitata per la tua organizzazione.
+* Compare un suggerimento quando database e indice di ricerca vengono eseguiti in regioni diverse. Usa **Retry** se il caricamento non riesce.
+
+## Architecture
+
+La scheda **Architecture** rappresenta la piattaforma come corsie di schede dei componenti: Edge / Web, Core API, Import, Background Services, Modules, Data e Authentication. Le frecce mostrano le connessioni tra le schede. Non c'è un interruttore di vista né un comando live o di riproduzione; il diagramma è un'istantanea acquisita quando apri la scheda.
 
 Un banner sopra il diagramma riassume il controllo delle regioni:
 
-* **Green**: tutti i componenti vengono eseguiti nella regione della propria organizzazione e il banner ne indica il nome (per esempio **EU**).
-* **Red**: un componente contrassegnato come critico viene eseguito fuori dalla regione della propria organizzazione.
-* **Amber**: l'avviso indica componenti che si trovano in un'altra regione anche se il controllo complessivo è superato. Si tratta di una differenza di regione, non di un guasto.
+* **Green**: tutti i componenti vengono eseguiti nella regione della propria organizzazione e il banner ne indica il nome (per esempio **EU**). Non viene mostrato finché è presente un avviso.
+* **Red**: un componente critico viene eseguito fuori dalla regione della propria organizzazione ("A component is in the WRONG region").
+* **Amber**: **Cross-region (non-blocking)** indica componenti non critici che si trovano in un'altra regione. Si tratta di una differenza di regione, non di un guasto.
 
-### Vista dell'architettura
-
-La vista dell'architettura rappresenta la piattaforma come corsie di schede dei componenti, per esempio Edge / Web, Core API, Import, Background Services e Modules. Le frecce mostrano le connessioni tra le schede.
-
-Ogni scheda mostra il nome del componente, un badge di regione e, per i componenti critici, un punto di stato che diventa verde quando il componente risponde e mostra la latenza in millisecondi quando viene segnalato un valore.
+Ogni scheda mostra il nome del componente e un badge di regione, con l'host in un tooltip. I componenti critici (Database, Cache/Queue e Search Store) mostrano anche un punto di stato: verde con la latenza in millisecondi quando il componente risponde, rosso quando non risponde.
 
 | Badge | Meaning |
 |-------|---------|
@@ -34,50 +60,42 @@ Ogni scheda mostra il nome del componente, un badge di regione e, per i componen
 | **SHARED** | Un componente globale come la CDN, senza una singola regione. È previsto. |
 | **EU ⓘ** / **US ⓘ** | Il componente viene eseguito in un'altra regione ed è segnalato come avviso. |
 | **EU ⚠** / **US ⚠** | Il componente viene eseguito in un'altra regione ed è segnalato come errore. Segnalarlo al supporto. |
-| Badge grigio, senza contrassegno | La regione di questo componente non è nota. |
-
-### Vista del processo
-
-La vista del processo anima un singolo documento attraverso la pipeline: le sorgenti di ingresso **Email**, **FTP** e **Web** convergono su **API**, poi attraversano **OCR**, **Extraction**, **PO matching**, **Auto Accounting** e **Export**. Ogni fase è collegata a una barra degli archivi dati con **Postgres** e l'archiviazione file. Una didascalia indica la fase in animazione e il pulsante di riproduzione mette in pausa o riprende l'animazione.
-
-PO matching e Auto Accounting sono opzionali. Quando uno dei due è disattivato per la propria organizzazione, la relativa fase è in grigio e l'animazione la salta.
+| **N/A** | La regione di questo componente non è nota. |
 
 ### Moduli opzionali
 
-I moduli opzionali (Full-Text Search, DocFlow, Auto-Accounting, DocNet e PO Matching) riportano sulla scheda un badge **active** o **inactive**. Un modulo disattivato offre un pulsante **Activate** che porta alla pagina in cui attivarlo: le impostazioni Modules per la maggior parte dei moduli, oppure **Document Types** per PO Matching, che viene attivato per tipo di documento.
+Le schede di Full-Text Search, DocFlow, Auto-Accounting e DocNet riportano un chip **Active** o **Inactive**. Un modulo inattivo offre **Activate**, che porta alle impostazioni del modulo: **Dashboards & Analytics** per Full-Text Search, **Document Integration** per DocFlow e DocNet e **Order & Finance** per Auto-Accounting. PO Matching compare solo nella scheda **Document flow**.
 
 ## Processing
 
-La scheda **Processing** elenca le fasi di elaborazione dei documenti della propria organizzazione e indica se il lavoro scorre o si accumula.
+La scheda **Processing** mostra quando è stata eseguita l'ultima volta ciascuna fase di elaborazione dei documenti della propria organizzazione. **Refresh** ricarica i valori.
 
 | Column | Description |
 |--------|-------------|
-| **Process** | La fase di elaborazione: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction e PO Match. |
-| **Last run** | Quanto tempo è passato dall'ultima esecuzione della fase. Passare il mouse sopra per il timestamp esatto. **Never run** significa che nessun documento ha ancora raggiunto questa fase. |
+| **Process** | La fase di elaborazione: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction e PO Match. Una fase è elencata solo quando ha dati. |
+| **Last run** | Quanto tempo è passato dall'ultima esecuzione della fase. Passare il mouse sopra per il timestamp esatto. **Never run yet** significa che nessun documento ha ancora raggiunto questa fase. |
 | **Status** | Uno o più badge (vedere sotto). |
 
-I badge di stato sono segnali indipendenti:
+I badge di stato sono segnali indipendenti e i numeri contano attività:
 
-* Badge rosso **Errors (N)**: `N` documenti non sono riusciti di recente in questa fase.
-* Badge ambra con un conteggio: `N` documenti sono in elaborazione in questa fase in questo momento.
-* Badge verde **OK**: nessun errore recente e nulla in attesa.
+* Badge rosso **Errors (N)**: `N` attività non sono riuscite in questa fase nelle ultime 24 ore.
+* Badge ambra **In progress (N)**: `N` attività sono aperte (in attesa o avviate), indipendentemente dall'età. Sono incluse le attività bloccate da molto tempo, perciò un numero persistentemente alto merita un'analisi.
+* Badge verde **OK**: nessun errore nelle ultime 24 ore e nessuna attività aperta.
 
-Poiché errori e lavoro in corso vengono contati separatamente, una fase può mostrare entrambi contemporaneamente: un guasto resta quindi visibile mentre altri documenti sono ancora in esecuzione.
+Poiché errori e attività aperte vengono contati separatamente, una fase può mostrare entrambi i badge contemporaneamente.
 
 ## Scheduled Tasks
 
-La scheda **Scheduled Tasks** elenca le attività in background ricorrenti che mantengono DocBits in funzione, per esempio aggiornamenti della cache, avvisi di stato, timeout dei documenti e sincronizzazioni in uscita. Ogni riga indica se l'attività viene avviata puntualmente.
+La scheda **Scheduled Tasks** elenca le attività in background ricorrenti che mantengono DocBits in funzione, per esempio aggiornamenti della cache, avvisi di stato, timeout dei documenti e sincronizzazioni in uscita. Questi job appartengono all'intera istanza di DocBits, non alla tua organizzazione, perciò l'elenco è lo stesso per ogni organizzazione su di essa. **Refresh** ricarica i valori.
 
 | Column | Description |
 |--------|-------------|
 | **Task** | Il nome dell'attività pianificata, con i separatori sostituiti da spazi. |
-| **Last run** | Quanto tempo è passato dall'ultima esecuzione. Passare il mouse sopra per il timestamp esatto. **Never run** significa che non è ancora stata avviata. |
+| **Last run** | Quanto tempo è passato dall'ultima esecuzione. Passare il mouse sopra per il timestamp esatto. **Never run yet** significa che non è ancora stata avviata. |
 | **Status** | Salute della pianificazione (vedere sotto). |
 
 | Status | Meaning |
 |--------|---------|
 | **On schedule** (verde) | L'attività viene eseguita all'intervallo previsto. |
-| **Delayed** (rosso) | L'attività non è stata eseguita al momento previsto. Analizzarla o segnalarla al supporto. |
+| **Delayed** (rosso) | La prossima esecuzione è in ritardo. Analizzarla o segnalarla al supporto. |
 | **Unknown** (grigio) | Non è stato possibile determinare lo stato della pianificazione. |
-
-Entrambe le tabelle hanno un pulsante **Refresh** che ricarica i valori attuali su richiesta.

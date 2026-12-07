@@ -18,7 +18,7 @@
 
 ### 1. Scarica WatchDog
 
-Scarica `WatchDog.exe` da **Impostazioni → WatchDog → Generale** nell'applicazione DocBits.
+Scarica `WatchDog.exe` da **Impostazioni → Sistema e amministrazione → Watchdog → Generale** nell'applicazione DocBits.
 
 ### 2. Configura tramite API Key
 
@@ -34,7 +34,7 @@ WatchDog.exe -api YOUR_API_KEY
 
 Tutte le configurazioni di importazione ed esportazione vengono create direttamente nell'**applicazione DocBits**:
 
-**Impostazioni → Elaborazione documenti → WatchDog → Scheda Configurazioni**
+**Impostazioni → Sistema e amministrazione → Watchdog → Scheda Configurazioni**
 
 * **Configurazioni di importazione** — definiscono le cartelle da monitorare e i tipi di documento
 * **Configurazioni di esportazione** — definiscono le destinazioni di esportazione, i template XSLT e i metodi di esportazione

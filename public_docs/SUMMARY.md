@@ -114,6 +114,7 @@
   * [Kurs](end-user-and-partner-section/end-user-section/course/README.md)
     * [Einführung](end-user-and-partner-section/end-user-section/course/introduction.md)
     * [Dashboard](end-user-and-partner-section/end-user-section/course/dashboard.md)
+    * [Advanced-Search-Videokurs](end-user-and-partner-section/end-user-section/course/advanced-search-video-series.md)
     * [Validierte Dokumente](end-user-and-partner-section/end-user-section/course/validated-documents.md)
     * [KI-Tabelle](end-user-and-partner-section/end-user-section/course/ai-table.md)
     * [Bestellabgleich mit DocBits meistern](end-user-and-partner-section/end-user-section/course/master-po-matching-with-docbits.md)

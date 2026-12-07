@@ -10,13 +10,13 @@ Open the page under **Settings → Document Processing → Document Types** and 
 
 * A value is regularly missing or wrong and users must not be able to complete a document without it: mark the field **Required**.
 * A value must always be checked by a person, for example an amount that is paid out: use **Force Validation**.
-* A value is only shown for information or is calculated by a script or formula: use **Read Only** or **Hidden**.
+* A value is only shown for information or is filled by a script: use **Read Only** or **Hidden**.
 * Too many fields are flagged with a low-confidence or low-match warning, or too few: adjust the **OCR** and **Match Score** thresholds.
 
 ## What to keep in mind
 
 * A change applies to the selected document type only. Other document types keep their own settings.
-* Nothing is applied until you click **Save Settings**.
+* Changes in the field rows are applied when you click **Save Settings**. **Restore defaults**, **Create field** and **Create new group** act immediately.
 * Settings such as **Required** and **Force Validation** change what users must do before a document can be validated. Check a few real documents after every change, ideally in a test organization first.
 
 Details of every column are described in [Fields](README.md) and [Configuring Field Properties](configuring-field-properties-1.md).

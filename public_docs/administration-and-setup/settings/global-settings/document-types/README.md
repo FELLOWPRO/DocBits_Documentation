@@ -2,7 +2,7 @@
 
 A document type tells DocBits what kind of document it is processing (for example an invoice or an order confirmation) and how: which fields and table columns are extracted, how values are corrected and checked, which layout the reviewer sees and which scripts run. Each document type is configured separately.
 
-**Where:** Settings → Document Processing → Document Types. You need administrator access.
+**Where:** Settings → Document Processing → Document Types (sidebar group **Document Processing**). You need administrator access.
 
 {% embed url="https://youtu.be/pFz_6tvNlU4" %}
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
@@ -14,8 +14,8 @@ DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 
 The Document Types page lists all document types recognized and processed by DocBits. It is divided into two sections:
 
-* **Default Document Types**: Pre-configured types provided by DocBits (Invoice, Credit Note, Delivery Note, Order Confirmation, Contract, ZUGFeRD, etc.). These cannot be deleted.
-* **Custom Document Types**: Types you create for your specific business needs. These can be edited and deleted.
+* **Default Document Types**: Pre-configured types provided by DocBits (for example Invoice, Credit Note, Delivery Note, Order Confirmation, Purchase Order and Contract; the exact list depends on your organization). Each card carries a **Standard** badge. These types cannot be deleted. Types that are not available to your user group are not shown.
+* **Custom Document Types**: Types you create for your specific business needs. A custom card additionally shows a trash icon to delete the type. A custom type cannot be renamed after it is created.
 
 ## Controls per Document Type
 
@@ -24,12 +24,13 @@ Each document type card shows:
 | Control | Description |
 |---------|-------------|
 | **Activate** | Switch that enables or disables this document type for processing. See [Activate or deactivate a document type](activation.md). |
-| **Extraction** | Switch that selects the extraction mode, **Flex** or **Fix**. It does not switch extraction on or off. |
+| **Extraction** | Switch that selects the extraction mode, **Flex** or **Fix**. It does not switch extraction on or off. The mode can only be changed for custom document types; for default types the change is rejected with an error message. |
 | **Settings** (gear icon) | Opens [More Settings](more-settings/README.md) for this document type, for example Custom Validation Rules, Transformation Rules and Duplicate Detection. |
+| **Delete** (trash icon, custom types only) | Deletes the custom document type after a confirmation. See [Delete a custom document type](#delete-a-custom-document-type). |
 
 ## Configuration Links
 
-Under the Activate and Extraction switches, each card carries links to the configuration areas of that document type. A link appears only when the matching feature is switched on for the type, so a card can show fewer links than the list below.
+Under the Activate and Extraction switches, each card carries links to the configuration areas of that document type. **Layouts**, **Fields**, **Tables**, **Model Training** and **Document Sub Types** are always shown. **Validation Rules**, **Transformation Rules**, **Scripts**, **E-Doc** and **Logs** appear only when the matching feature is switched on for the type or the organization, so a card can show fewer links than the list below.
 
 | Link | What you configure | Guide |
 |------|--------------------|-------|
@@ -77,10 +78,20 @@ Before you use a changed configuration in production, test it with representativ
 
 1. Scroll down to the **Custom Document Types** section.
 2. Click **+ New**.
-3. Enter a clear name for the new document type.
+3. Enter a clear name for the new document type. The name may contain letters, digits, spaces, hyphens and underscores. DocBits converts spaces to underscores and the name to upper case, and it must not match an existing default or custom type. The name cannot be changed later.
 4. Complete the offered setup steps for the intended extraction mode, fields, groups and any tables.
+5. After you finish, switch on **Activate** on the new card. **A new document type is inactive by default** and processes no documents until you activate it.
 
 Model training and extraction configuration are separate from merely saving a required-field flag.
+
+## Delete a custom document type
+
+Only custom document types can be deleted. Default types have no trash icon.
+
+1. On the card of the custom type, click the trash icon.
+2. Confirm the dialog **Are you sure?** with **Delete**. There is no undo in the interface.
+
+Deleting removes the type together with its field groups, fields, field validation rules, tables and table columns. It does not check whether documents of this type exist, and existing documents are not changed or removed. Deactivate the type instead of deleting it if you only want to stop processing, because deactivating keeps all configuration (see [Activate or deactivate a document type](activation.md)).
 
 {% hint style="info" %}
 See [Setup Document Type](../../../setup/document-types/) for detailed setup instructions.

@@ -6,9 +6,9 @@ Use a document subtype when invoices of the same document type need different fi
 
 ## Fields
 
-Select **Fields** to decide what information users see and enter for this subtype. You can create a field in a group, mark an existing field as required, read only, or hidden, and adjust recognition options. Select **Save Settings** after making changes. Use [Adding and Editing Fields](fields/adding-and-editing-fields.md) for the steps, [Configuring Field Properties](fields/configuring-field-properties-1.md) for the column options, and [Master Data Settings](fields/master-data-settings.md) when a field should use lookup data.
+Select **Fields** to decide what information users see and enter for this subtype. You can create a field in a group, mark an existing field as required, read only, or hidden, and adjust recognition options. Select **Save Settings** after making changes. The page has a second tab named after the parent document type and ending in **Fields (ReadOnly)**, that shows the fields inherited from the parent document type. Use [Adding and Editing Fields](fields/adding-and-editing-fields.md) for the steps, [Configuring Field Properties](fields/configuring-field-properties-1.md) for the column options, and [Master Data Settings](fields/master-data-settings.md) when a field should use lookup data.
 
-<figure><img src="../../../../.gitbook/assets/subtype-fields-en.png" alt="English field settings for an invoice subtype, including field groups, property columns, and Save Settings"><figcaption><p>Field settings in the documentation test organization. No customer data is shown.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtype-fields-en.png" alt="English field settings for an invoice subtype, including field groups, property columns, and Save Settings"><figcaption><p>Field settings of an invoice subtype.</p></figcaption></figure>
 
 ## Layout Builder
 

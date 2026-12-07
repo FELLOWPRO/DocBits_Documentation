@@ -15,24 +15,30 @@ Open **Settings → Document Processing → Document Types** and select **Fields
 | Control | What to use it for |
 | --- | --- |
 | **Required** | Mark information that must be present for validation. Check the document's validation result after changing this setting. |
-| **Read Only** | Show a field without allowing users to edit its value. |
-| **Hidden** | Keep the field out of the normal document view. |
+| **Read Only** | Show a field without allowing users to edit its value. It does not lock the other checkboxes of the row. |
+| **Hidden** | Keep the field out of the normal document view. Switching it on also switches **Required** and **Force Validation** off and locks both checkboxes. |
 | **Force Validation** | Requires an explicit check of the field. It does not create a comparison rule or regular expression; configure custom validation rules separately. |
-| **Use AI** | **Default** follows the setting of your organisation, **Yes** requests AI extraction for this field and **No** switches it off, so the field is not filled by the AI. The row displays whether extraction is requested. |
-| **OCR** | Enter the field's OCR confidence threshold. This is a number, not an on/off switch or a language setting. |
-| **Match Score** | Enter the field's matching threshold. This is a number, not an on/off switch. |
+| **Counts as correction** | When switched off, a change of this field's value is not counted as a manual correction in the touchless rate. |
+| **Use AI** | **Default** keeps the built-in behaviour of the field, **Yes** requests AI extraction for this field and **No** switches it off, so the field is not filled by the AI. The row displays whether extraction is requested. |
+| **OCR** | Enter the field's OCR confidence threshold. This is a number, not an on/off switch or a language setting. A new row starts at 50. |
+| **Match Score** | Enter the field's matching threshold. This is a number, not an on/off switch. A new row starts at 50. |
 
-The **OCR** and **Match Score** sliders under **Recognition Settings** apply values across the field list. The checkboxes directly below the column titles apply **Required**, **Read Only**, **Hidden**, or **Force Validation** across the list. Review the affected rows before selecting **Save Settings**. **Restore Defaults** resets the field configuration; use it only when you intend to replace your changes.
+The **OCR** and **Match Score** sliders under **Recognition Settings** write their value into every row of the field list, replacing any per-field value. The checkboxes directly below the column titles apply **Required**, **Read Only**, **Hidden**, or **Force Validation** across the list. Review the affected rows before selecting **Save Settings**.
+
+{% hint style="warning" %}
+**Restore Defaults** resets all field settings of the document type (Required, Read Only, Hidden, Force Validation, thresholds, display names, Use AI and Counts as correction) immediately, without a confirmation and without **Save Settings**. Fields and groups you created are kept. Use it only when you intend to replace all your changes.
+{% endhint %}
 
 ## Combining properties
 
-A field that is **Required** must contain a value even if it is **Hidden** or **Read Only**. Make sure such a field is filled by the extraction, a formula or a script, otherwise users cannot complete the document. Hidden and read-only fields are not checked for **Force Validation** or the OCR and Match Score thresholds.
+**Hidden** and **Required** exclude each other: switching **Hidden** on switches **Required** and **Force Validation** off for the row. **Read Only** can be combined with **Required**; make sure such a field is filled by the extraction or a script, otherwise users cannot complete the document.
 
 ## Other controls in this view
 
 - **Create new group** and **Create field** add a group or a field. See [Adding and Editing Fields](adding-and-editing-fields.md).
 - **Master Data Settings** opens the [master data configuration](master-data-settings.md).
 - The leftmost checkboxes select fields. The adjacent menu offers **Reassign Field Group** for selected fields.
-- The **FORMULA** plus button opens the formula editor for that field. The **info** icon shows field information. The delete icon is unavailable for standard fields.
+- The **info** icon shows field information. The trash icon deletes a field you created after a confirmation and is locked for standard fields. The translation icon opens **Update translation key** for the field label.
+- For a sub type, the page has a second tab named after the parent document type and ending in **Fields (ReadOnly)**, which shows the fields of the parent document type.
 
 For more on validation and matching, see [Setting Validation and Match Score](setting-validation-and-match-score.md).

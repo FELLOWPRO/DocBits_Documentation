@@ -1,20 +1,20 @@
 # Impostazioni Globali
 
-Utilizza le **Impostazioni** per gestire l'organizzazione e il modo in cui vengono elaborati i documenti. L'app attuale raggruppa le impostazioni per scopo nel menu a sinistra; non mostra più una schermata separata chiamata «Impostazioni Globali».
+Le pagine di questa sezione descrivono le impostazioni valide per l'intera organizzazione che un amministratore gestisce in **Impostazioni**: dati dell'azienda, utenti e autorizzazioni, piano di abbonamento, tipi di documento, notifiche, cruscotto e integrazioni. L'app stessa non mostra una schermata chiamata «Impostazioni Globali». Raggiungi ciascuna pagina tramite l'icona a ingranaggio (**Impostazioni**) e il gruppo nel menu a sinistra indicato nella tabella seguente. La panoramica di tutti i gruppi si trova nella pagina [Impostazioni](../README.md).
 
-1. Seleziona l'icona a ingranaggio per aprire le **Impostazioni**.
-2. In **Organizzazione e accesso**, scegli l'area che ti serve, ad esempio **Informazioni sulla società** o **Utenti**.
-3. In **Elaborazione documenti**, scegli **Tipi di Documento** per configurare un determinato tipo di documento.
+<figure><img src="../../../.gitbook/assets/dbdc230-global-settings-it.png" alt="Panoramica delle impostazioni con il menu di navigazione e i collegamenti rapidi a Informazioni sulla società, Utenti, Tipi di Documento, Importazione, Esportazione e Integrazione e SSO"><figcaption><p>La panoramica delle impostazioni con il menu di navigazione e i collegamenti rapidi.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc230-global-settings-it.png" alt="Panoramica delle impostazioni in italiano con navigazione e collegamenti rapidi"><figcaption>Panoramica delle impostazioni in italiano con il menu di navigazione e i collegamenti rapidi a Informazioni sulla società, Utenti, Tipi di Documento, Importazione, Esportazione e Integrazione e SSO. Non è stata modificata alcuna impostazione.</figcaption></figure>
+| Cosa devo fare... | Apri Impostazioni → | Guida |
+|---|---|---|
+| Gestire nome, indirizzo e identificativi legali dell'azienda, oppure attivare l'autenticazione a due fattori | Organizzazione e accesso → Informazioni sulla società | [Informazioni sulla società](company-information/README.md) |
+| Aggiungere utenti, assegnare ruoli, creare sotto-organizzazioni o gruppi, controllare l'accesso | Organizzazione e accesso → Utenti, Sotto-organizzazioni, Gruppi e autorizzazioni | [Gruppi, Utenti e Autorizzazioni](groups-users-and-permissions/README.md) |
+| Vedere il mio piano, le app incluse e l'utilizzo | Organizzazione e accesso → Piano di abbonamento | [Piano di abbonamento](subscription-plan/README.md) |
+| Definire quali tipi di documenti DocBits elabora, con i relativi campi e tabelle | Elaborazione dei documenti → Tipi di Documento | [Tipi di Documento](document-types/README.md) |
+| Decidere chi riceve gli avvisi e-mail sulle modifiche di stato dei documenti | Comunicazione e notifiche → Notifica via e-mail | [Notifica via e-mail](email-notification/README.md) |
+| Modificare le e-mail inviate da DocBits | Comunicazione e notifiche → Modelli di e-mail | [Modelli di e-mail](e-mail-templates.md) |
+| Personalizzare filtri, esportazione e azioni nel cruscotto | Sistema e amministrazione → Cruscotto | [Cruscotto](dashboard/README.md) |
+| Creare chiavi API o configurare il single sign-on | Sistema e amministrazione → Integrazione e SSO | [Integrazione](integration/README.md) |
 
-Inizia dalla guida che corrisponde alla tua attività:
+Importazione, Esportazione, Modulo e le altre pagine di Elaborazione dei documenti sono descritte nelle sezioni dedicate a tali pagine; i collegamenti si trovano nella pagina [Impostazioni](../README.md).
 
-* [Informazioni sulla società](company-information/README.md) per i dati e le preferenze dell'azienda.
-* [Gruppi, Utenti e Autorizzazioni](groups-users-and-permissions/README.md) per sapere chi può lavorare nell'organizzazione.
-* [Piano di abbonamento](subscription-plan/README.md) per le informazioni sul piano.
-* [Integrazione](integration/README.md) per le connessioni e le chiavi API.
-* [Tipi di Documento](document-types/README.md) per la configurazione specifica di ciascun tipo di documento.
-* [Notifica via e-mail](email-notification/README.md) e [Modelli di e-mail](e-mail-templates.md) per i messaggi inviati da DocBits.
-
-Le impostazioni possono influire sui documenti in corso e sugli altri utenti. Leggi la guida corrispondente e verifica le modifiche in un'organizzazione di prova prima di salvarle in produzione.
+Le impostazioni possono influire sui documenti in corso e sugli altri utenti. Leggi prima la guida corrispondente e verifica le modifiche più ampie in un'organizzazione di prova prima di salvarle in produzione.

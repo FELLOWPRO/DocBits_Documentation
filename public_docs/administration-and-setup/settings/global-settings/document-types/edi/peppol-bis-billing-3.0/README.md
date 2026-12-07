@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Panoramica
+Peppol BIS Billing 3.0 è il formato europeo di fatturazione elettronica utilizzato sulla rete Peppol. È una fattura XML UBL che segue la norma europea EN 16931. DocBits legge direttamente una tale fattura dal suo XML, estrae i dati della fattura nei campi di DocBits e genera un'anteprima PDF leggibile, così non è necessario digitare i dati né riconoscerli da una scansione.
 
-Questa sezione descrive il piano di implementazione per l'importazione e la mappatura dei dati da file XML utilizzando lo schema Peppol BIS Billing 3.0. Peppol BIS Billing 3.0 è stato sviluppato per standardizzare i processi di fatturazione elettronica e garantire la conformità agli standard europei.
+Usa questa pagina per vedere quali elementi Peppol DocBits legge e dove puoi adattarli.
 
-### Obiettivi
+{% hint style="info" %}
+DocBits elabora il **file** della fattura Peppol. La ricezione di file dalla rete Peppol richiede un access point o un altro modo per consegnare l'XML a DocBits (ad esempio e-mail o caricamento); si tratta di un'integrazione separata. Vedi la [guida Internazionale](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Garantire la piena conformità alle specifiche Peppol BIS Billing 3.0.
-* Integrazione perfetta dei dati delle fatture elettroniche nel nostro sistema di contabilità fornitori utilizzando DocBits.
-* Migliorare la qualità dei dati e l'efficienza dell'elaborazione.
+## Dove trovarlo
 
-### Ambito
+**Impostazioni → Elaborazione dei documenti → Tipi di Documento → Fattura → E-Doc**, quindi apri il formato **PEPPOL BIS 3.0** (elencato sotto International). Il formato ha i tre passaggi **Transformation**, **Extraction Paths** e **Preview**; per come interagiscono vedi [Documenti elettronici e configurazione EDI](../README.md).
 
-L'ambito di questo progetto è mappare gli elementi chiave dello schema Peppol BIS Billing 3.0 alle nostre strutture dati interne. In particolare, la mappatura coprirà le seguenti aree:
+* La Transformation di questo formato e la sua mappatura XML sono documentate in [File di trasformazione e Mappatura](transformation-file-and-mapping.md), incluso il download del file Transformation standard.
+* Per modificare un passaggio, crea una bozza con l'icona della matita, testala con un documento rappresentativo e attivala con il segno di spunta.
 
-* Dettagli del Venditore e dell'Acquirente
-* Dettagli della fattura
-* Righe della fattura
-* Istruzioni di pagamento
-* Informazioni fiscali e legali
+## Cosa legge DocBits
 
-### Elementi chiave e mappatura
+La configurazione standard copre queste aree della fattura Peppol:
 
-**Informazioni sul fornitore:**
+| Area | Elemento UBL | Contenuto |
+| --- | --- | --- |
+| Fornitore | `cac:AccountingSupplierParty` | Indirizzo elettronico (`cbc:EndpointID`), nome, numero di registrazione legale (`cbc:CompanyID`), via, città e codice postale |
+| Acquirente | `cac:AccountingCustomerParty` | Indirizzo elettronico, nome, numero di registrazione legale, via, città e codice postale |
+| Dettagli della fattura | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Numero fattura, data di emissione, data di scadenza e tipo di fattura |
+| Righe della fattura | `cac:InvoiceLine` | Numero di riga, quantità fatturata, importo di riga, descrizione, nome articolo, numero articolo del fornitore, prezzo unitario e quantità base |
+| Istruzioni di pagamento | `cac:PaymentMeans` | Codice del metodo di pagamento (`cbc:PaymentMeansCode`) e identificativo di pagamento (`cbc:PaymentID`) |
+| Imposta | `cac:TaxTotal` | Importo totale dell'imposta e dettagli per ogni subtotale d'imposta (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: Indirizzo elettronico del fornitore
-  * cbc:Name: Nome commerciale del fornitore
-  * cbc:CompanyID: Numero di registrazione legale del fornitore
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Dettagli dell'indirizzo del fornitore
+La Transformation mappa ciascuno di questi elementi su un albero XML strutturato, che gli Extraction Paths assegnano poi ai campi e alle colonne di tabella di DocBits. L'elenco completo degli elementi è in [File di trasformazione e Mappatura](transformation-file-and-mapping.md).
 
-**Informazioni sull'acquirente:**
+## Preview
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: Indirizzo elettronico dell'acquirente
-  * cbc:Name: Nome commerciale dell'acquirente
-  * cbc:CompanyID: Numero di registrazione legale dell'acquirente
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Dettagli dell'indirizzo dell'acquirente
-
-**Dettagli della fattura:**
-
-* cbc:ID: Numero fattura
-* cbc:IssueDate: Data di emissione della fattura
-* cbc:DueDate: Data di scadenza della fattura
-* cbc:InvoiceTypeCode: Tipo di fattura
-
-**Righe della fattura:**
-
-* cac:InvoiceLine
-  * cbc:ID: Numero riga fattura
-  * cbc:InvoicedQuantity: Quantità fatturata
-  * cbc:LineExtensionAmount: Importo estensione riga
-  * cbc:Description: Descrizione della posizione di fatturazione
-  * cac:Item
-    * cbc:Name: Nome dell'articolo
-    * cbc:SellerItemIdentification/cbc:ID: Numero articolo del fornitore
-  * cac:Price
-    * cbc:PriceAmount: Prezzo per unità
-    * cbc:BaseQuantity: Quantità di base per il prezzo
-
-**Istruzioni di pagamento:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: Codice per identificare il metodo di pagamento
-  * cbc:PaymentID: Identificatore di pagamento
-
-**Informazioni fiscali:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: Importo totale dell'imposta
-  * cac:TaxSubtotal: Dettagli per ogni importo d'imposta intermedio
-
-### Anteprima PDF per fattura elettronica
-
-Viene generato un documento PDF secondo un layout standard con i campi importati per fornire all'utente un'anteprima a scopo di riferimento. È possibile un'ulteriore personalizzazione del layout dell'anteprima PDF, ma richiede uno sforzo aggiuntivo.
+DocBits genera un PDF dai campi importati con un layout standard, così gli utenti dispongono di un documento leggibile come riferimento. Il layout è definito nel passaggio **Preview** del formato e può essere adattato lì.

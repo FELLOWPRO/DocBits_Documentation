@@ -7,7 +7,7 @@ description: Supporto dei documenti elettronici ARGENTINA AFIP in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Argentina](argentina.md). La voce di classificazione delle note di credito non ha un insieme di componenti di estrazione dedicato nello stato esaminato. Verificate la mappatura effettivamente utilizzata e provate un campione reale di nota di credito.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Argentina](argentina.md). Esiste una voce di classificazione delle note di credito, ma non ha un insieme di componenti di estrazione dedicato. Verifica la mappatura effettiva e testa con un campione reale di nota di credito.
 {% endhint %}
 
 | Proprietà               | Valore                                                                     |
@@ -18,7 +18,7 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 | **Standard**            | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Impostazioni locali** | `es_AR`                                                                    |
 
-Lo standard ARGENTINA AFIP è il formato di fattura elettronica dell'autorità fiscale federale argentina (AFIP). I documenti vengono identificati tramite `<tipoComprobante>`, ad esempio il tipo `001` = Factura A. Ogni fattura contiene un numero CAE (Código de Autorización Electrónica) e un codice a barre per la convalida AFIP.
+Lo standard ARGENTINA AFIP è il formato di fattura elettronica dell'autorità fiscale federale argentina (AFIP). I documenti vengono identificati tramite `<tipoComprobante>`, ad esempio il tipo `001` = Factura A. Ogni fattura contiene un numero CAE (Código de Autorización Electrónica) e un codice a barre per la convalida AFIP. Questa pagina tratta solo il tipo `001` (Factura A); tutti gli altri tipi di comprobante sono trattati da [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Stato del supporto
 

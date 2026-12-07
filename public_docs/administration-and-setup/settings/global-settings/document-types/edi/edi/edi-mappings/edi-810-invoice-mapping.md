@@ -1,6 +1,6 @@
 # Mappatura EDI 810 (Fattura)
 
-Questi sono riferimenti esemplificativi ai campi sorgente X12 004010, non una mappatura DocBits attiva verificata. Prima di configurare l’estrazione, verificare la guida del partner, i cicli dei segmenti, i qualificatori, lo stato, la valuta, le unità e la base del prezzo. Gli importi N2 hanno due decimali impliciti. Moltiplicare quantità e prezzo unitario non aggiunge imposte; applicare separatamente le regole concordate per imposte e sconti.
+Questi sono riferimenti esemplificativi ai campi sorgente X12 004010, non una mappatura DocBits attiva verificata. Verificali con la guida all'implementazione del tuo partner e testa con un file rappresentativo prima di farvi affidamento. Gli importi N2 hanno due decimali impliciti.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

@@ -1,41 +1,32 @@
-# Definire il Colore dell'App nelle Impostazioni della Società
+# Definire l'App-Color
 
 ## Panoramica
 
-L'impostazione **App Color** consente agli amministratori di definire la combinazione di colori dell'interfaccia dell'applicazione. Questa funzionalità è particolarmente utile per distinguere tra diversi ambienti come testing, sandbox e produzione. Assegnando colori distinti a ciascun ambiente, gli utenti possono facilmente identificare in quale ambiente stanno lavorando, riducendo il rischio di eseguire azioni critiche nell'ambiente sbagliato.
+L'impostazione **App-Color** consente a un amministratore di definire il colore principale dell'interfaccia di DocBits per l'organizzazione. Serve soprattutto a distinguere gli ambienti, ad esempio un ambiente di test, sandbox e produzione: se ognuno ha un aspetto diverso, gli utenti si accorgono subito in quale ambiente stanno lavorando e hanno meno probabilità di eseguire un'azione critica in quello sbagliato.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-it.png" alt="Sezione Colore dell'app nelle impostazioni aziendali con il campo Colore e i pulsanti Reimposta e Salva"><figcaption><p>Colore dell'app in Impostazioni → Impostazioni aziendali</p></figcaption></figure>
+App-Color è una scheda della pagina **Appearance**. Appearance controlla anche il tema colore completo, il raggio degli angoli, la densità, l'ombra e il carattere; vedi [Appearance](../../appearance.md). Questa pagina descrive solo la scheda App-Color. Non fa più parte della pagina Informazioni sulla società.
 
-## Accesso all'Impostazione del Colore dell'App
+## Dove si trova
 
-1. **Navigare nelle Impostazioni della Società**:
-   * Vai su **Impostazioni** → **Impostazioni aziendali**.
-2. **Individuare la Sezione Colore dell'App**:
-   * Espandi la sezione **Colore dell'app** (*Personalizza i colori e il marchio dell'app per diversi ambienti*).
+Apri **Impostazioni → Organizzazione e accesso → Appearance** (solo per gli amministratori dell'organizzazione) e individua la scheda **App-Color** (*Personalizza i colori e il marchio dell'app per diversi ambienti*). La scheda si trova sotto **Templates** e sopra **General**.
 
-## Impostare il Colore dell'App
+## Impostare l'App-Color
 
-1. **Scegliere un Colore**:
-   * Fai clic sull'icona del contagocce a destra del campo **Colore**. Si apre il selettore dei colori.
-   * Scegli il colore desiderato. Il campo **Colore** mostra il valore esadecimale del colore selezionato.
-2. **Salvare il Colore**:
-   * Una volta selezionato il colore, fai clic sul pulsante **Salva** per applicare la modifica.
-   * L'interfaccia dell'applicazione passa subito al nuovo colore.
-3. **Ripristina il Predefinito**:
-   * Fai clic su **Reimposta** per tornare al colore predefinito, **#2388AE**. Il valore predefinito viene salvato subito, non serve altro.
+1. Fai clic sull'icona del contagocce a destra del campo **Color**. Si apre il selettore dei colori. In alternativa, digita un valore esadecimale nel campo: tre o sei cifre, con o senza il `#` iniziale (ad esempio `#2388AE` o `2388ae`); maiuscole e minuscole sono entrambe accettate.
+2. Scegli il colore. Il campo **Color** mostra il valore esadecimale del colore selezionato. Mentre digiti o scegli, DocBits applica il colore dal vivo all'applicazione nella tua sessione del browser, così puoi valutarlo subito. Gli altri utenti non vedono ancora nulla. Se lasci la pagina senza salvare, viene ripristinato il colore precedente.
+3. Fai clic sul pulsante **Salva** nella barra di intestazione della pagina Appearance. Non esiste un salvataggio separato per l'App-Color: lo stesso pulsante salva anche le eventuali modifiche al tema. Dopo il salvataggio, l'interfaccia utilizza il nuovo colore.
 
-## Migliori Pratiche per i Colori degli Ambienti
+Per tornare al colore predefinito **#2388AE**, fai clic su **Reset** nella scheda App-Color. Questo inserisce solo il valore predefinito nel campo (il pulsante è disabilitato se il valore predefinito è già impostato); la modifica ha effetto dopo aver fatto clic su **Salva**. Il pulsante **Reset theme** nell'intestazione della pagina non modifica l'App-Color; vedi [Appearance](../../appearance.md#save-and-reset).
 
-Per evitare confusione, si raccomanda di stabilire uno schema di colori standard per ciascun ambiente:
+Se nella pagina Appearance viene mostrato l'avviso «Organisation themes are not available for this organisation», è bloccata solo la parte relativa al tema. L'App-Color può comunque essere modificato e salvato.
 
-* **Produzione**: Usa un colore neutro o predefinito, come **#FFFFFF** (bianco) o **#f0f0f0** (grigio chiaro), per indicare l'ambiente live.
-* **Testing**: Usa un colore brillante o di avviso, come **#ffcc00** (giallo) o **#ffa500** (arancione), per indicare un ambiente di testing.
-* **Sandbox**: Usa un colore distintivo, come **#007bff** (blu) o **#6c757d** (grigio), per indicare un ambiente sandbox o di sviluppo.
+## Scegliere colori che distinguano gli ambienti
 
-## Abbonamento
+* Assegna a ogni ambiente un colore chiaramente diverso, ad esempio un colore caldo come giallo o arancione per un ambiente di test, blu per una sandbox e il colore predefinito per la produzione.
+* Scegli colori con un contrasto sufficiente rispetto al testo bianco e agli sfondi bianchi. Un colore molto chiaro (bianco o grigio chiaro) può rendere difficili da leggere pulsanti e testo.
+* Concorda lo schema dei colori con il tuo team e mettilo per iscritto, in modo che ogni nuovo ambiente lo rispetti.
 
-I dati dell'abbonamento si trovano in una pagina dedicata nelle impostazioni; non fanno parte di questa sezione.
+## Pagine correlate
 
-## Importanza del Colore dell'App
-
-L'impostazione del Colore dell'App è uno strumento semplice ma efficace per aiutare gli utenti a riconoscere rapidamente l'ambiente in cui stanno lavorando. Selezionando e gestendo attentamente questi colori, le organizzazioni possono ridurre al minimo gli errori e migliorare l'efficienza del flusso di lavoro.
+* [Appearance](../../appearance.md)
+* [Informazioni sulla società](README.md)

@@ -1,6 +1,6 @@
 # eSLOG 1.6 e 2.0
 
-**eSLOG 1.6** e **eSLOG 2.0** compaiono come formati di fattura elettronica separati in DocBits. Scegli la versione utilizzata dalle fatture slovene in arrivo. Gli screenshot mostrano l'interfaccia italiana in un'organizzazione di documentazione di prova. I nomi, le versioni, le date e gli autori esistenti sono mascherati; le immagini non dimostrano che una fattura di una delle due versioni sia stata elaborata con successo.
+**eSLOG 1.6** e **eSLOG 2.0** compaiono come formati di fattura elettronica separati in DocBits. Scegli la versione utilizzata dalle fatture slovene in arrivo. Per i formati supportati vedi la [guida alla Slovenia](supported-electronic-documents/slovenia.md). Gli screenshot mostrano l'interfaccia italiana; nomi, versioni e date sono mascherati.
 
 ## Trovare le configurazioni
 

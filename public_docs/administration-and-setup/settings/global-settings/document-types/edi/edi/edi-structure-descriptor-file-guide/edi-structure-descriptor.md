@@ -1,8 +1,8 @@
 # Descrittore della struttura EDI
 
-L'obiettivo principale del descrittore della struttura è quello di delineare gli elementi di un messaggio EDI in modo logico e organizzato, così che i dati siano più facili da gestire e analizzare. Riflette la gerarchia del messaggio.
+Questa pagina spiega un descrittore della struttura per un messaggio X12 di tipo ordine di acquisto, come utilizzato negli esempi. L'obiettivo principale del descrittore della struttura è quello di delineare gli elementi di un messaggio EDI in modo logico e organizzato, così che i dati siano più facili da gestire e analizzare. Riflette la gerarchia del messaggio.
 
-### Elementi del descrittore della struttura
+## Elementi del descrittore della struttura
 
 **N1** – Contiene i seguenti campi:
 
@@ -34,9 +34,11 @@ L'obiettivo principale del descrittore della struttura è quello di delineare gl
 * **SAC** – Informazioni su servizi, promozioni, sconti o oneri (può essere utilizzato indipendentemente o all'interno del ciclo IT1 per rappresentare oneri/sconti aggiuntivi).
 * **TXI** – Informazioni fiscali relative a SAC (ad esempio, tasse su oneri o sconti).
 
-### Ecco l'esempio completo di un descrittore della struttura in formato JSON:
+## Esempio completo (JSON)
 
-```
+Ogni chiave di primo livello è un gruppo di segmenti. `fields` elenca i segmenti che appartengono al gruppo; `loops` elenca i sottogruppi ripetuti al suo interno (ad esempio il segmento di sconto/onere `SAC` all'interno di una riga `IT1`).
+
+```json
 {
     "N1": {
         "fields": [

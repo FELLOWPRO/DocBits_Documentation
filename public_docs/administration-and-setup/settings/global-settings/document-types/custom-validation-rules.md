@@ -16,6 +16,8 @@ Quando il controllo fallisce, DocBits contrassegna il campo o la cella nella **s
 
 Le regole sono definite per **tipo di documento** e vengono eseguite su ogni documento di quel tipo: durante l'elaborazione e a ogni salvataggio del documento.
 
+Chiunque possa aprire le impostazioni può leggere le regole e testarle. Creare, modificare, attivare, importare ed eliminare le regole richiede un **amministratore dell'organizzazione**; gli altri utenti ricevono l'errore «organization administrator required».
+
 ### Problemi che risolvono
 
 | Requisito aziendale | Senza regole personalizzate | Con una regola personalizzata |
@@ -44,7 +46,7 @@ Da questo momento la scheda del tipo di documento mostra anche un link **Validat
 <figure><img src="../../../../.gitbook/assets/validation-cvr-card-links.png" alt="La scheda del tipo di documento con il link Validation Rules"><figcaption><p>I link sulla scheda del tipo di documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**L'interruttore sostituisce i controlli integrati sugli importi.** Finché le regole di convalida personalizzate sono attive per un tipo di documento, i controlli fissi "importo totale = importo netto + imposta" e i controlli su importo di riga / sconto **non** vengono eseguiti per quel tipo; al loro posto subentrano le regole configurabili. Ricrea come regole i controlli di cui hai bisogno (vedi gli [esempi pratici](#esempi-pratici)) prima di attivare l'interruttore. Disattivandolo, i controlli integrati vengono ripristinati. Tutte le altre convalide dei campi (campi obbligatori, formati, dati anagrafici) continuano a essere eseguite.
+**L'interruttore cambia il modo in cui vengono eseguiti i controlli sugli importi.** Finché le regole di convalida personalizzate sono attive per un tipo di documento, i controlli sugli importi vengono eseguiti da regole: il controllo dei totali («importo totale = importo netto + imposta») torna come **regola predefinita di sistema attiva** (`totals_sum_check_us` / `totals_sum_check_eu`), quindi non devi ricrearlo. I controlli su importo di riga / sconto (`line_total_math*`) sono regole predefinite di sistema **inattive** per impostazione predefinita; attiva quella adatta ai tuoi documenti se ne hai bisogno. Vedi [Regole predefinite di sistema](custom-validation-rules.md#catalogo-delle-regole-predefinite-di-sistema). Tutte le altre convalide dei campi (campi obbligatori, formati, dati anagrafici) continuano a essere eseguite.
 {% endhint %}
 
 ## L'elenco delle regole
@@ -53,7 +55,9 @@ Da questo momento la scheda del tipo di documento mostra anche un link **Validat
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-it.png" alt="Gestione delle regole di convalida con i nomi configurati nascosti. Le date relative restano in tedesco nel prodotto."><figcaption><p>Gestione delle regole di convalida con i nomi configurati nascosti. Le date relative restano in tedesco nel prodotto.</p></figcaption></figure>
 
-Ogni scheda mostra il nome e la descrizione della regola e i badge del suo **livello** (Header / Line / Table), della **gravità** (Error / Warning), del **campo** a cui è associato l'errore e della sua **origine**. Usa l'interruttore a destra per attivare o disattivare una regola e il menu **⋮** per modificarla, duplicarla o eliminarla. Filtra l'elenco per livello (**All / Header / Line / Table**) e per stato (**All / Active / Inactive**), oppure cercalo.
+Ogni scheda mostra il nome e la descrizione della regola e i badge del suo **livello** (Header / Line / Table / Field group), della **gravità** (Error / Warning), del **campo** a cui è associato l'errore e della sua **origine**. Usa l'interruttore a destra per attivare o disattivare una regola e il menu **⋮** per modificarla, duplicarla, esportarla o eliminarla. Filtra l'elenco per livello (**All / Header / Line / Table / Field group**) e per stato (**All / Active / Inactive**), oppure cercalo. Ogni scheda mostra anche chi ha modificato per ultimo la regola e quando. L'interruttore viene salvato immediatamente.
+
+La barra degli strumenti contiene i pulsanti **Import** ed **Export**. Export scrive le regole del tipo di documento in un file; Import legge un file di questo tipo nello stesso o in un altro tipo di documento o organizzazione. Il menu **⋮** di una regola offre anche **Export** per quella singola regola. Controlla le regole importate con **Test rule** prima di farvi affidamento.
 
 ### Regole System default, Customized e Custom
 
@@ -65,9 +69,22 @@ Ogni scheda mostra il nome e la descrizione della regola e i badge del suo **liv
 
 Le modifiche alle regole predefinite di sistema non influiscono mai sulle altre organizzazioni.
 
+### Catalogo delle regole predefinite di sistema
+
+DocBits fornisce queste regole predefinite di sistema per il tipo di documento Invoice (molte sono disponibili anche per altri tipi di documento, come le note di credito). Attiva quelle che ti servono; Attiva significa che la regola viene eseguita senza alcuna azione da parte tua.
+
+| Chiave della regola | Controlla | Stato predefinito |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Importo totale = importo netto + imposta (tolleranza 0,05 / 0,10; ignorato per i documenti elettronici) | **Attiva** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Totale di riga = quantità × prezzo unitario, con le varianti di sconto | Inattiva |
+| `lines_sum_matches_net` | Le righe sommano all'importo netto (Warning) | Inattiva |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Formato della partita IVA tedesca, formato IBAN SEPA, aliquote fiscali tedesche consentite | Inattiva |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Plausibilità delle date | Inattiva |
+| `line_quantity_positive` | Quantità maggiore di zero sulle righe | Inattiva |
+
 ## Creare una regola
 
-Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save** si trovano in alto a destra.
+Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save** si trovano in alto a destra. **Save** memorizza la regola e la attiva subito; disattivala nell'elenco se non deve ancora essere eseguita.
 
 ### Passaggio 1 — Name & scope
 
@@ -77,11 +94,12 @@ Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save
 | --- | --- |
 | **Livello di regola** | Cosa guarda la regola e dove viene mostrato l'errore: vedi [Livelli delle regole](#livelli-delle-regole). |
 | **Gravità** | **Errore** contrassegna il campo come non valido e blocca la convalida finché il valore non viene corretto. **Avvertimento** trattiene anch'esso il documento, ma l'utente può sbloccarlo con **Riconoscere** nella schermata di convalida senza modificare il valore. |
-| **Rule Name** | Mostrato nell'elenco e agli amministratori. Scegli un nome che descriva la regola ("Partita IVA del fornitore obbligatoria per le fatture tedesche"). |
+| **Rule Name** | Mostrato nell'elenco, nei log e agli amministratori. Scegli un nome che descriva la regola ("Partita IVA del fornitore obbligatoria per le fatture tedesche"). |
 | **Rule key** | Una chiave tecnica generata dal nome. Resta invariata se in seguito rinomini la regola. Clicca sulla matita per scegliere una chiave tua prima del primo salvataggio; dopo non è più modificabile. |
 | **Descrizione** | Spiegazione facoltativa per gli altri amministratori. |
 | **Nome della tabella** | *Solo per Table line.* La tabella di cui vengono controllate le righe, ad esempio `INVOICE_TABLE`. |
 | **Attach error to field / column** | Il campo (o, per le righe di tabella, la colonna) che mostra l'errore nella schermata di convalida. |
+| **Log execution** | Scrive una voce di log per ogni valutazione, compreso il motivo per cui la regola è stata applicata o meno. Vedi [Log di esecuzione delle regole](rule-execution-logs.md). |
 
 #### Livelli delle regole
 
@@ -90,6 +108,9 @@ Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save
 | **Campo di intestazione** | una volta per documento | un campo di testata | `header.*`, `doc.*` | "La partita IVA del fornitore è obbligatoria per le fatture tedesche" |
 | **Riga della tabella** | una volta per ogni riga della tabella selezionata | la cella della riga che non supera il controllo | `row.*` (la riga corrente), `header.*`, `doc.*` | "La quantità deve essere maggiore di zero" |
 | **Intera tabella** | una volta per documento, considerando tutte le righe insieme | un campo di testata | totali sulle righe (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "Gli importi netti di riga devono tornare con l'importo netto" |
+| **Field group** | una volta per ogni istanza di un gruppo di campi | l'istanza del gruppo di campi | i campi del gruppo (`group.*`), `header.*`, `doc.*` | un controllo che si applica a ogni istanza di un gruppo di campi ripetuto |
+
+Le regole **Intera tabella** offrono solo il controllo **Formula**; gli altri controlli non sono disponibili a questo livello. Per una regola **Field group**, il passaggio 1 mostra un selettore **Field group** (la regola compare nell'elenco con il badge *Field group · nome*).
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Passaggio 1 per una regola su riga di tabella"><figcaption><p>Una regola su riga di tabella: la tabella e la colonna che mostra l'errore</p></figcaption></figure>
 
@@ -103,7 +124,7 @@ Per le regole su riga di tabella, la condizione può usare anche le colonne dell
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-row-condition.png" alt="Una condizione di riga"><figcaption><p>Vengono controllate solo le righe articolo (righe con un numero articolo)</p></figcaption></figure>
 
-Le condizioni sono spiegate in dettaglio, con ogni campo, operatore e regola di confronto e molti esempi, nella pagina [Condizioni delle regole (Applies when)](rule-conditions-applies-when.md).
+Le condizioni sono spiegate in dettaglio, con ogni campo, operatore e regola di confronto e molti esempi, nella pagina [Condizioni delle regole (Applies when)](rule-conditions-applies-when.md). Una condizione sull'intestazione o sull'intera tabella può anche considerare il testo del documento stesso (campi **Document text** come _Document Content_ e _First Page Content_, contrassegnati come **Slower**): vedi [Attributi del documento](rule-conditions-applies-when.md#attributi-del-documento-doc).
 
 ### Passaggio 3 — Check: cosa deve essere vero
 
@@ -197,6 +218,12 @@ Ad eccezione di **Required**, ogni controllo **viene superato quando il valore �
 * **Messaggio di errore visualizzato all'utente che effettua l'elaborazione.** — il testo mostrato nella schermata di convalida. Indica cosa non va **e** cosa fare: "La partita IVA del fornitore manca. Le fatture tedesche superiori a 250 EUR devono riportarla."
 * **Codice di errore** — un breve codice tecnico, ad esempio `REQUIRED_CONDITIONAL`, `FORMAT_MISMATCH`, `OUT_OF_RANGE`, `DATE_ORDER`, `LINES_HEADER_MISMATCH`, `VALUE_NOT_ALLOWED`. Compare nelle esportazioni e permette di raggruppare gli errori.
 
+#### Quando un salvataggio salta un campo
+
+Una regola di convalida ha bisogno di una posizione nella pagina del documento. Se un campo contiene un valore ma non ha alcuna posizione nella pagina, non è possibile associargli alcuna regola: il salvataggio non segnala quindi un semplice successo, ma DocBits indica ogni campo saltato e comunica che per esso la regola non è stata salvata.
+
+Assegna al campo una posizione nel modello o nella mappatura, quindi salva di nuovo la regola.
+
 ## Testare la regola
 
 Clicca su **Regola di prova** per eseguire la versione corrente della regola, salvata o meno, su un documento. Inserisci un **ID documento** oppure passa a **Tramite documento JSON** e incolla i dati estratti. **Non viene salvato nulla** e il documento non viene modificato.
@@ -222,7 +249,7 @@ Testa ogni nuova regola su almeno un documento che dovrebbe fallire, uno che dov
 * **Durante l'elaborazione**, insieme alle altre convalide, dopo le regole di estrazione e trasformazione.
 * **A ogni salvataggio** del documento nella schermata di convalida.
 * **Dopo una modifica a una regola**, i documenti esistenti **non** vengono ricontrollati tutti in una volta. Ogni documento viene ricontrollato con le nuove regole al successivo salvataggio o rielaborazione. I documenti già esportati non vengono interessati.
-* Le regole vengono eseguite in ordine di priorità (poi per chiave). Un campo mostra **un solo** errore: se due regole falliscono sullo stesso campo, vince la prima; le regole successive non la sovrascrivono.
+* Le regole con gravità Error vengono eseguite prima di quelle con gravità Warning; all'interno di ciascun gruppo l'ordine è determinato dalla chiave della regola. Non esiste un'impostazione di priorità. Un campo mostra **un solo** errore: se due regole falliscono sullo stesso campo, vince la prima; le regole successive non la sovrascrivono.
 * Gli avvisi vengono raccolti separatamente e non nascondono mai un errore: un campo che non supera anche una regola bloccante mostra solo l'errore, e lì non c'è nulla da riconoscere.
 * Se una regola non può essere valutata, ad esempio per una divisione per zero in una formula, viene saltata. Una regola difettosa non contrassegna mai un documento come non valido per errore.
 
@@ -240,15 +267,9 @@ Il pulsante **Riconoscere** è disponibile per i campi di testata.
 
 ## Log <a id="logs"></a>
 
-Ogni regola può registrare le proprie valutazioni. Aprire la pagina **Log di esecuzione delle regole** del tipo di documento: l'intestazione riporta il tipo di documento e l'icona di aggiornamento ricarica l'elenco.
+Attiva **Log execution** in una regola per registrarne le valutazioni. L'opzione è disattivata per impostazione predefinita. Ogni valutazione compare quindi in **Document Types → (tipo di documento) → Logs**, con l'esito (**passed**, **failed** o **skipped**), il documento e la traccia della condizione che ne spiega il motivo. La stessa pagina mostra anche i log delle regole di trasformazione e di selezione del layout.
 
-**Trova per** stabilisce cosa cercare (il valore predefinito è **Rule key**) e il valore va inserito nel campo accanto. Quando si cerca per documento, **Tipo di regola** è obbligatorio. Restringere il risultato con **Risultato**, **Eseguito**, **Da Data** e **Ad oggi**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-it.png" alt="I log di esecuzione delle regole"><figcaption><p>La pagina dei log di esecuzione: i filtri in alto, una riga per valutazione sotto. Finché non si cerca, la tabella indica cosa inserire.</p></figcaption></figure>
-
-Aprire una voce per vederne il dettaglio, compresa la **traccia della condizione**: ogni riga di *Applies when* con il valore atteso, il valore effettivo del documento e l'esito. Vedi [Leggere la traccia della condizione nei log](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
-
-La stessa pagina mostra anche i log delle regole di trasformazione e di selezione del layout.
+Cerca per chiave della regola, ID della regola o documento e restringi l'elenco per tipo di regola, esito, esecuzione o meno della regola e intervallo di date. Vedi [Log di esecuzione delle regole](rule-execution-logs.md) per i filtri, le colonne, il dettaglio delle voci e le note sulla crescita della tabella. Disattiva di nuovo **Log execution** quando hai finito di analizzare la regola.
 
 ## Esempi pratici
 
@@ -257,10 +278,10 @@ Copia queste regole come punto di partenza. Le chiavi di campi e colonne sono qu
 **1. Partita IVA del fornitore per le fatture tedesche superiori a 250 EUR**
 Header field · Error · associa a *Supplier Tax ID* · Applies when **Tutti**: *Document Origin* is *Deutsch*, *Total Amount* greater than *250* · Check **Required** · Messaggio "La partita IVA del fornitore manca. Le fatture tedesche superiori a 250 EUR devono riportarla." · Codice `REQUIRED_CONDITIONAL`.
 
-**2. I totali di testata tornano** (sostituisce il controllo integrato)
+**2. I totali di testata tornano** (una variante più rigorosa della regola predefinita di sistema attiva `totals_sum_check_*`)
 Header field · Error · associa a *Total Amount* · sempre · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolleranza `0.01` · Messaggio "Il totale {actual} non corrisponde a netto più imposta ({expected})."
 
-**3. Le righe tornano con l'importo netto** (sostituisce il controllo integrato)
+**3. Le righe tornano con l'importo netto** (simile alla regola predefinita di sistema inattiva `lines_sum_matches_net`)
 Whole table · Error · associa a *Total Net Amount* · sempre · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolleranza `0.05` · Messaggio "Gli importi netti di riga danno {actual}, ma l'importo netto della fattura è {expected}." · Codice `LINES_HEADER_MISMATCH`.
 
 **4. La quantità deve essere positiva sulle righe articolo**
@@ -286,7 +307,7 @@ Campo intestazione · Errore · *Ordine d'acquisto* · Si applica quando *Import
 
 ## Buone pratiche
 
-* **Inizia con un avviso.** Salva una nuova regola con la gravità **Avvertimento**, osservala per qualche giorno (Test rule) e poi portala a **Errore**. Gli utenti non sono obbligati a correggere il valore, ma vengono fermati finché non confermano ogni occorrenza.
+* **Inizia con un avviso.** Poiché il salvataggio attiva subito una regola, scegli la gravità **Avvertimento** per una nuova regola, osservala per qualche giorno (Test rule) e poi portala a **Errore**. Gli utenti non sono obbligati a correggere il valore, ma vengono fermati finché non confermano ogni occorrenza.
 * **Una regola, un messaggio.** Diverse regole piccole con messaggi chiari sono più facili da capire di un'unica formula grande.
 * **Usa Applies when invece delle copie.** Una regola con una condizione è meglio di cinque copie per cinque fornitori.
 * **Sii tollerante con gli importi.** Assegna sempre una tolleranza alle formule sugli importi.
@@ -298,10 +319,10 @@ Campo intestazione · Errore · *Ordine d'acquisto* · Si applica quando *Import
 | --- | --- |
 | La regola non genera mai un errore | La funzione è attivata per il tipo di documento e la regola è **Active**? Esegui **Regola di prova** sul documento: "skipped" significa che *Applies when* era falsa. |
 | Un campo vuoto non viene segnalato | Solo **Required** segnala i valori vuoti. Aggiungi una regola Required. |
-| I controlli integrati sui totali sono scomparsi | È previsto finché le regole personalizzate sono attive. Ricreali come regole Formula (esempi 2 e 3). |
+| I controlli sugli importi di riga non vengono eseguiti | Le regole predefinite di sistema `line_total_math*` sono inattive per impostazione predefinita. Attiva quella adatta oppure crea una regola Formula (esempio 5). Il controllo dei totali è una regola predefinita di sistema attiva. |
 | Una regola modificata non ha effetto su un documento | I documenti vengono ricontrollati al successivo salvataggio. Salva o rielabora il documento. |
 | Un Pattern corrisponde a valori che non dovrebbe | I pattern cercano all'interno del valore. Ancorali con `^` e `$`. |
-| Su un campo viene mostrato solo uno dei due errori | Un campo mostra solo la prima regola che fallisce. Modifica le priorità o associa una delle regole a un altro campo. |
+| Su un campo viene mostrato solo uno dei due errori | Un campo mostra solo la prima regola che fallisce (prima gli errori, poi gli avvisi). Associa una delle regole a un altro campo oppure unisci le due regole in una sola. |
 | Le colonne della tabella mancano in *Applies when* | Sono disponibili solo al livello **Riga della tabella**. |
 | La regola predefinita di sistema non può essere modificata | Clicca su **Personalizzazione** per creare una tua copia. |
 

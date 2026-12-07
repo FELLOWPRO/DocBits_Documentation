@@ -7,7 +7,7 @@ description: Supporto in DocBits per il documento elettronico BRAZIL CT-E
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Brasile](brazil.md). Sono famiglie di documenti diverse. Una versione NFS-e configurata non certifica ogni schema comunale né ogni tracciato nazionale di fattura per servizi.
+**Prima di affidarti a questo formato.** Il Brasile ha diverse famiglie di documenti con schemi diversi: NF-e (merci, modello 55), NFC-e (vendita al dettaglio, modello 65), CT-e (trasporto, modello 57) e NFS-e (servizi). Scegli la pagina che corrisponde al codice modello o al namespace del tuo file. Panoramica del paese: [Brasile](brazil.md).
 {% endhint %}
 
 | Proprietà            | Valore                                                    |
@@ -20,7 +20,11 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 
 Il CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) è il documento di trasporto elettronico brasiliano emesso da aziende di logistica e spedizioni. Documenta il servizio di trasporto, il valore del carico, i comuni di origine e destinazione (`cMunIni` / `cMunFim`) e il prezzo del nolo (`vTPrest`). A differenza della NF-e, il CT-e utilizza `cteProc` come elemento radice e fa riferimento ai documenti NF-e collegati.
 
-## Stato del supporto
+## Dove trovarlo
+
+Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento**, seleziona il tipo di documento e apri **E-Doc**. Lì vedi i tre passaggi che DocBits esegue per questo formato (Transformation, Extraction paths, Preview). Vedi [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa fornisce DocBits
 
 | Componente             | Stato        |
 | ---------------------- | ------------ |
@@ -28,11 +32,15 @@ Il CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) è il document
 | Estrazione dei campi   | ✅ Supportato |
 | Trasformazione         | ✅ Supportato |
 
+Questi sono i passaggi che DocBits fornisce per questo formato. Non certificano una firma digitale né l\'accettazione da parte di un\'autorità fiscale o di una rete. Testa file rappresentativi dei tuoi partner commerciali prima dell\'avvio in produzione.
+
 ## Anteprima predefinita
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Anteprima del CT-e brasiliano in DocBits"><figcaption><p>Anteprima predefinita di DocBits per un documento BRAZIL CT-E</p></figcaption></figure>
 
 ## Mappatura dei campi
+
+Le tabelle mostrano dove DocBits legge ciascun valore nel file XML (colonna XPath). Nella maggior parte dei casi servono solo la prima e l'ultima colonna: il campo DocBits e la sua nota.
 
 ### Campi di testata
 

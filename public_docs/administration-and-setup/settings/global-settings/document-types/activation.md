@@ -6,7 +6,7 @@ Administrators can choose which document types are available to their organizati
 2. Find the document type, for example **Invoice**, under **Default Document Types** or **Custom Document Types**.
 3. Use the switch labelled **Activate** on that type's card. A colored switch means the type is active; a gray switch means it is inactive. Wait for the confirmation message before leaving the page. There is no separate Save button for this switch.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-en.png" alt="Document type cards with the Activate switch next to the document type name"><figcaption><p>The Activate switch on each document type card.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207.png" alt="The Document Types page: the Activate switch of each document type card, switched on for Invoice and off for Credit Note, Delivery Note, Order Confirmation, Contract and Total Withholding Tax"><figcaption><p>The Activate switch on each document type card. A colored switch is active, a gray switch is inactive.</p></figcaption></figure>
 
 The **Extraction** switch beside **Activate** is a different setting. It selects the extraction mode (Flex or Fix) and can be changed for custom types only; it does not activate or deactivate the document type. The gear icon opens more settings for that type. The links below the type name open its layouts, fields, tables, scripts, and other available configuration areas.
 

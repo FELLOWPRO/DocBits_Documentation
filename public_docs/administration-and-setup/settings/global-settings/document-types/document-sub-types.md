@@ -19,7 +19,7 @@ Document sub types are specialized versions of a document type. Under the main d
 
 The page lists the sub types of that document type with their **Name** and the **Actions** available for each one.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="Document Sub Types page with the New button and the columns Name and Actions"><figcaption>The sub types of the selected document type; a document type without sub types shows an empty list.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207.png" alt="Document Sub Types page of the Invoice document type with the New button and the columns Name and Actions; the list is empty and shows No Record Found"><figcaption><p>The sub types of the selected document type; a document type without sub types shows an empty list.</p></figcaption></figure>
 
 ## Actions on a sub type
 
@@ -41,6 +41,6 @@ Create a sub type only when the variation needs its own fields, layout or script
 3. Enter a **Title** for the sub type. Both fields are required.
 4. Select **Save** to create the sub type, or **Cancel** to leave without creating it.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Create New Sub Document Type dialog with the fields Name and Title and the buttons Cancel and Save"><figcaption>A new sub type is created in the Create New Sub Document Type dialog.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207.png" alt="Create New Sub Document Type dialog with the fields Name and Title, a hint that the name can only contain characters and underscore, and the buttons Cancel and Save"><figcaption><p>A new sub type is created in the Create New Sub Document Type dialog.</p></figcaption></figure>
 
 After saving, the new sub type appears in the list. Its fields, layout and scripts are not set in the **New** dialog; open the **Actions** menu of the row and follow [Configure subtypes](configure-subtypes.md). To copy or delete a sub type, see [Using Actions](using-actions.md).

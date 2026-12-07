@@ -2,7 +2,7 @@
 
 Three settings at the end of the **Purchase Order** card decide who sees the PO matching shortcuts and which documents may export on their own after a match. They apply to one document type at a time.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="The Purchase Order card of the document type settings with all PO options"><figcaption><p>The Purchase Order card. The three options below are the last three rows.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207.png" alt="The opened Purchase Order card with all PO options; the last three rows are Allow Auto Export For Non Matchable PO Lines, Auto Match &#x26; Export visible to and Use Lines Net Amount for Matched Total visible to"><figcaption><p>The Purchase Order card. The three options below are the last three rows.</p></figcaption></figure>
 
 ## Allow Auto Export For Non Matchable PO Lines
 

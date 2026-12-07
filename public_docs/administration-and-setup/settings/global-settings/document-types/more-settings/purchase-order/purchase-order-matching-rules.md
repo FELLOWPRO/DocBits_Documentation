@@ -28,7 +28,7 @@ This configuration page is used to define and manage the rules that determine _h
 2. In the **Purchase Order** card switch **PO match server side** on.
 3. Click **Configure PO Matching Rules** next to the switch.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="The Purchase Order card with PO match server side and Configure PO Matching Rules"><figcaption><p>The Purchase Order card. <strong>Configure PO Matching Rules</strong> sits next to <strong>PO match server side</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207.png" alt="The opened Purchase Order card with PO match server side and Configure PO Matching Rules"><figcaption><p>The Purchase Order card. Configure PO Matching Rules sits next to the PO match server side switch.</p></figcaption></figure>
 
 ## The page at a glance
 

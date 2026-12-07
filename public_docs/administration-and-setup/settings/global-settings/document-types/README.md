@@ -8,7 +8,7 @@ A document type tells DocBits what kind of document it is processing (for exampl
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-page-en-20261014.png" alt="The Document Types page in DocBits settings: default document types (Invoice, Credit Note, Delivery Note, Order Confirmation, Purchase Order, Contract) and custom document types, each card with Activate and Extraction switches, a settings gear, and links to Layouts, Fields, Tables, Validation Rules, Transformation Rules, Scripts, Model Training, E-Doc, Document Sub Types and Logs"><figcaption><p>The Document Types page. Each card carries the Activate and Extraction switches, the settings gear, and the configuration links described below.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207.png" alt="The Document Types page with the Default Document Types section: the Invoice, Credit Note, Delivery Note, Order Confirmation, Contract and Total Withholding Tax cards, each with a Standard badge, the Activate and Extraction switches, a settings gear and the configuration links such as Layouts, Fields, Tables and Document Sub Types"><figcaption><p>The Document Types page. Each card carries the Activate and Extraction switches, the settings gear and the configuration links described below.</p></figcaption></figure>
 
 ## Overview
 
@@ -16,6 +16,8 @@ The Document Types page lists all document types recognized and processed by Doc
 
 * **Default Document Types**: Pre-configured types provided by DocBits (for example Invoice, Credit Note, Delivery Note, Order Confirmation, Purchase Order and Contract; the exact list depends on your organization). Each card carries a **Standard** badge. These types cannot be deleted. Types that are not available to your user group are not shown.
 * **Custom Document Types**: Types you create for your specific business needs. A custom card additionally shows a trash icon to delete the type. A custom type cannot be renamed after it is created.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207.png" alt="The Custom Document Types section of the Document Types page with the New button; each custom card shows the Activate and Extraction switches, the settings gear and a trash icon"><figcaption><p>The Custom Document Types section. In contrast to the default types, each custom card has a trash icon.</p></figcaption></figure>
 
 ## Controls per Document Type
 
@@ -90,6 +92,8 @@ Only custom document types can be deleted. Default types have no trash icon.
 
 1. On the card of the custom type, click the trash icon.
 2. Confirm the dialog **Are you sure?** with **Delete**. There is no undo in the interface.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207.png" alt="The confirmation dialog Are you sure? Confirm your selection! with the buttons Cancel and Delete over the Document Types page"><figcaption><p>Deleting a custom type asks for a confirmation. Cancel leaves the type unchanged.</p></figcaption></figure>
 
 Deleting removes the type together with its field groups, fields, field validation rules, tables and table columns. It does not check whether documents of this type exist, and existing documents are not changed or removed. Deactivate the type instead of deleting it if you only want to stop processing, because deactivating keeps all configuration (see [Activate or deactivate a document type](activation.md)).
 

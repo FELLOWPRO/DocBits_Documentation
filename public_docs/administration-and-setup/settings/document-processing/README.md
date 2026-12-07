@@ -9,7 +9,7 @@ Los ajustes de **Procesamiento de documentos** determinan cómo DocBits lee, enr
 
 Por ejemplo, abra **Configuración de OCR** para revisar **Configuración general del OCR**. El ajuste **Utilice E-Text si está disponible** utiliza el texto electrónico incrustado. El ajuste **Utilizar DESKEW si está disponible** endereza las páginas escaneadas. El ajuste **Versión AI OCR** selecciona la versión del motor de reconocimiento. Consulte [Configuración de OCR](ocr-settings.md) para conocer los controles en detalle.
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-es-20261031.png" alt="Ajustes generales de OCR en la interfaz española de DocBits con los controles de E-Text, DESKEW y versión de AI OCR"><figcaption><p>Los ajustes generales de OCR son un área del procesamiento de documentos. Los valores seleccionados dependen de su organización.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-es.png" alt="Ajustes generales de OCR en la interfaz española de DocBits con los controles de E-Text, DESKEW y versión de AI OCR"><figcaption><p>Los ajustes generales de OCR son un área del procesamiento de documentos. Los valores seleccionados dependen de su organización.</p></figcaption></figure>
 
 Otras áreas de esta sección son [Importar](import/README.md), [Clasificación y extracción](classification-and-extraction/README.md), [Gestión de reglas](rule-manager/README.md), [Listas de valores](list-of-values.md) y [Módulo](module/README.md).
 

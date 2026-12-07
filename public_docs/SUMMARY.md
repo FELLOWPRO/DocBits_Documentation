@@ -371,11 +371,7 @@
       * [Niestandardowe reguły walidacji](administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md)
       * [Logi wykonania reguł](administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
       * [Zasady transformacji](administration-and-setup/settings/global-settings/document-types/transformation-rules/README.md)
-<<<<<<< HEAD
         * [Zasady transformacji: przykłady praktyczne](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
-=======
-        * [Reguły transformacji: przykłady praktyczne](administration-and-setup/settings/global-settings/document-types/transformation-rules/complete-practical-guide.md)
->>>>>>> origin/pl
         * [Poprawianie błędu OCR w numerze zamówienia](administration-and-setup/settings/global-settings/document-types/transformation-rules/correct-po-number-ocr-error.md)
       * [Więcej ustawień](administration-and-setup/settings/global-settings/document-types/more-settings/README.md)
         * [Wykrywanie duplikatów](administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md)

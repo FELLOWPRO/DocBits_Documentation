@@ -7,7 +7,7 @@ description: Suporte para documentos eletrônicos PERU CPE no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Peru](countries/peru.md). Selecione a versão UBL e a estrutura de documento reais. Processar um ficheiro não comprova a aceitação pela SUNAT.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Peru](peru.md). Selecione a versão UBL e a estrutura de documento reais. Processar um ficheiro não comprova a aceitação pela SUNAT.
 {% endhint %}
 
 | Propriedade          | Valor                                   |
@@ -34,5 +34,5 @@ O CPE (Comprobante de Pago Electrónico) é o padrão peruano de comprovante de 
 ## Veja também
 
 * [Documentos eletrônicos suportados](./)
-* [Peru CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [Peru CPE UBL 2.1](peru-cpe-ubl-2-1.md)
+* [Peru CPE UBL 2.0](peru-cpe.md)
+* [Peru CPE UBL 2.1](peru-cpe.md)

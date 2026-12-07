@@ -30,11 +30,11 @@ O separador **Selection rules** de cada ecrã contém as regras que escolhem o l
 
 #### Páginas relacionadas
 
-* [Objetivo e utilização](purpose-and-use.md)
+* [Objetivo e utilização](README.md)
 * [Navegar no Layout Builder](navigating-the-layout-manager.md)
 * [Configurar propriedades de campos](configuring-field-properties.md)
 * [Utilizar a pré-visualização do modelo](using-the-template-preview.md)
 * [Guardar e aplicar alterações](save-and-apply-changes.md)
 * [Regras de seleção de layout](layout-selection-rules.md)
-* [Boas práticas](best-practices.md)
+* [Boas práticas](README.md)
 * [Resolução de problemas](troubleshooting.md)

@@ -7,7 +7,7 @@ description: Suporte para documentos eletrônicos TEAPPSXML no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Finlândia](countries/finland.md). Verifique a versão de origem antes de escolher um mapeamento. A designação TEAPPSXML não indica uma edição.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Finlândia](finland.md). Verifique a versão de origem antes de escolher um mapeamento. A designação TEAPPSXML não indica uma edição.
 {% endhint %}
 
 | Propriedade          | Valor                   |

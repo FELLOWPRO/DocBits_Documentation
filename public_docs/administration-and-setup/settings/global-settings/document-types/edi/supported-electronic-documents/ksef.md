@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico KSEF no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Polónia](countries/poland.md). FA2 e FA3 utilizam estruturas diferentes. Confirme o esquema de origem e teste o mapeamento adequado; analisar um ficheiro não submete uma fatura ao KSeF.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Polónia](poland.md). FA2 e FA3 utilizam estruturas diferentes. Confirme o esquema de origem e teste o mapeamento adequado; analisar um ficheiro não submete uma fatura ao KSeF.
 {% endhint %}
 
 | Propriedade          | Valor                                    |
@@ -34,5 +34,5 @@ O KSeF é o Sistema Nacional de Faturação Eletrônica polaco, operado pelo Min
 ## Relacionados
 
 * [Documentos eletrônicos suportados](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* [KSeF FA2](ksef.md)
+* [KSeF FA3](ksef.md)

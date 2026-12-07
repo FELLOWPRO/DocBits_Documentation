@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico INVOICENOW no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Singapura](countries/singapore.md). Verifique os identificadores do perfil de Singapura. Um perfil nacional e Peppol BIS genérico podem partilhar a sintaxe UBL sem partilhar todas as regras de negócio.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Singapura](singapore.md). Verifique os identificadores do perfil de Singapura. Um perfil nacional e Peppol BIS genérico podem partilhar a sintaxe UBL sem partilhar todas as regras de negócio.
 {% endhint %}
 
 | Propriedade          | Valor                |
@@ -34,5 +34,5 @@ O InvoiceNow é a iniciativa nacional de faturação eletrônica de Singapura, c
 ## Relacionados
 
 * [Documentos eletrônicos suportados](./)
-* [InvoiceNow SG](invoicenow-sg.md)
+* [InvoiceNow SG](invoicenow.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

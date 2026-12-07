@@ -1,6 +1,6 @@
 # Configurar subtipos
 
-Use um subtipo de documento quando faturas do mesmo tipo de documento precisam de campos diferentes, um layout de validação diferente ou scripts de processamento próprios. Comece por [criar um subtipo](creating-a-new-sub-type.md), depois abra **Configurações → Tipos De Documentos**, escolha o tipo de documento e abra **Subtipos De Documentos**. Na linha do subtipo, abra **Actions** (os três pontos). O menu oferece **Campos**, **Construtor de layout** e **Roteiros**; também contém [Cópia, Editar e Excluir](using-actions.md).
+Use um subtipo de documento quando faturas do mesmo tipo de documento precisam de campos diferentes, um layout de validação diferente ou scripts de processamento próprios. Comece por [criar um subtipo](document-sub-types.md), depois abra **Configurações → Tipos De Documentos**, escolha o tipo de documento e abra **Subtipos De Documentos**. Na linha do subtipo, abra **Actions** (os três pontos). O menu oferece **Campos**, **Construtor de layout** e **Roteiros**; também contém [Cópia, Editar e Excluir](using-actions.md).
 
 <figure><img src="../../../../.gitbook/assets/subtype-actions-menu-pt-20261011.png" alt="Menu Actions de um subtipo de documento mostrando Campos, Construtor de layout, Roteiros, Cópia, Editar e Excluir"><figcaption><p>Escolha a parte do subtipo que deseja configurar.</p></figcaption></figure>
 

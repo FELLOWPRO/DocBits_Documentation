@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos China Fapiao (FAPIAO, E-FAPIAO, F
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [China](countries/china.md). O adaptador documentado utiliza o espaço de nomes XML urn:china:tax:fapiao:1.0. Não pressuponha que todos os ficheiros OFD ou PDF nativos, ou todas as exportações de plataformas fiscais, seguem esse contrato de dados.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [China](china.md). O adaptador documentado utiliza o espaço de nomes XML urn:china:tax:fapiao:1.0. Não pressuponha que todos os ficheiros OFD ou PDF nativos, ou todas as exportações de plataformas fiscais, seguem esse contrato de dados.
 {% endhint %}
 
 | Propriedade | Valor |
@@ -89,5 +89,5 @@ O elemento raiz é `<fapiao>` com o namespace `urn:china:tax:fapiao:1.0`. A clas
 
 ## Relacionado
 
-- [Padrões de e-fatura atualmente suportados](../currently-supported-e-invoice-standards/README.md)
+- [Padrões de e-fatura atualmente suportados](README.md)
 - [Documentos eletrônicos suportados](./)

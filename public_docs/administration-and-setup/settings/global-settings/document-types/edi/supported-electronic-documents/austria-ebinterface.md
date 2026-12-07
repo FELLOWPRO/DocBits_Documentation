@@ -7,7 +7,7 @@ description: Suporte para documento eletrônico AUSTRIA EBINTERFACE no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Áustria](countries/austria.md). Faça corresponder o espaço de nomes XML à versão configurada. Um espaço de nomes diferente pode exigir outro mapeamento.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Áustria](austria.md). Faça corresponder o espaço de nomes XML à versão configurada. Um espaço de nomes diferente pode exigir outro mapeamento.
 {% endhint %}
 
 | Propriedade | Valor |
@@ -95,6 +95,6 @@ Todas as versões compartilham o elemento raiz `<eb:Invoice>` com o respetivo UR
 
 ## Relacionados
 
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+- [Austria ebInterface 6.0](austria-ebinterface.md)
+- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Documentos eletrônicos suportados](./)

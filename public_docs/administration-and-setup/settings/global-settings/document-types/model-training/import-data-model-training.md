@@ -43,4 +43,4 @@ Para verificar a classificação, selecione **Classificação do teste** e, em s
 
 <figure><img src="../../../../../.gitbook/assets/dbdc652-test-dialog-pt-20261011.png" alt="Caixa de diálogo Classificação do teste com área de arrastar e soltar e campo Carregar"><figcaption><p>Use a Classificação do teste para verificar o modelo com outro documento.</p></figcaption></figure>
 
-Para interpretar o resultado, consulte [Testando o modelo](testing-the-model.md). Se o resultado for ruim, revise os [dados de treinamento](manage-training-data.md) e o [guia de solução de problemas](troubleshooting.md) antes de adicionar mais amostras.
+Para interpretar o resultado, consulte [Testando o modelo](testing-the-model.md). Se o resultado for ruim, revise os [dados de treinamento](manage-training-data.md) e o [guia de solução de problemas](README.md) antes de adicionar mais amostras.

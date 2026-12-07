@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico JP PINT no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Japão](countries/japan.md). A autofaturação é uma variante do processo de negócio, não uma escolha de idioma. Verifique o identificador de personalização e a variante configurada.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Japão](japan.md). A autofaturação é uma variante do processo de negócio, não uma escolha de idioma. Verifique o identificador de personalização e a variante configurada.
 {% endhint %}
 
 | Propriedade          | Valor                                          |
@@ -34,4 +34,4 @@ O JP PINT é a implementação japonesa do modelo de fatura Peppol International
 ## Relacionados
 
 * [Documentos eletrônicos suportados](./)
-* [JP PINT Self-Billing](jp-pint-self-billing.md)
+* [JP PINT Self-Billing](jp-pint.md)

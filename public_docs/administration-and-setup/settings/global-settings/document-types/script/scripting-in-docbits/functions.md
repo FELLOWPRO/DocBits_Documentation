@@ -22,7 +22,7 @@ Built-ins do Python, operações com strings, matemática, regex, data/hora e es
 
 ### [Funções de Pesquisa Fulltext e Vetorial](fulltext-search-functions.md)
 
-Pesquisar arquivos de documentos, encontrar documentos semelhantes e consultar dados mestre do ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Disponível a partir da versão 11.48.0**, requer licença `OPENSEARCH_ENABLED`.
+Pesquisar arquivos de documentos, encontrar documentos semelhantes e consultar dados mestre do ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Requer que a pesquisa de texto completo esteja ativada para a sua organização.
 
 ## Referência Rápida
 

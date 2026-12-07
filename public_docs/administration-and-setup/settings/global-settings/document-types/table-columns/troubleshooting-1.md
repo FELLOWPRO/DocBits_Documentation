@@ -3,7 +3,7 @@
 ## A nova coluna não aparece na tela de validação
 
 * O documento foi processado antes de a coluna ser adicionada. As alterações se aplicam a documentos enviados ou reiniciados depois; **reinicie o documento** (Dashboard → menu do documento → Restart).
-* A coluna está **Hidden**. Verifique o indicador na lista de Table Columns.
+* A coluna está **Hidden**. Verifique o indicador na lista de Table columns.
 * A coluna foi adicionada a uma **tabela diferente** da exibida. A tela de validação mostra as tabelas do tipo de documento; compare a coluna *Table name*.
 * O documento não é do tipo de documento que você configurou.
 
@@ -14,7 +14,9 @@
 
 ## "Column name already exists"
 
-Já existe na tabela uma coluna com o mesmo nome técnico. Se ela não estiver na lista, trata-se de uma coluna padrão oculta: a mensagem diz *Please activate it in Table Column settings*. Desative *Hidden* nessa coluna em vez de criar uma nova.
+Já existe na tabela uma coluna com o mesmo nome técnico. Pode ser uma coluna padrão oculta que você não vê na tela de validação, mas que continua na lista de Table columns. Desative *Hidden* nessa coluna em vez de criar uma nova.
+
+A mensagem mais longa *Column name already exists – Please activate it in Table Column settings* é mostrada sempre que a criação de uma coluna falha, mesmo por outros motivos. Se não existir nenhuma coluna com esse nome, verifique o título e o tipo e tente novamente.
 
 ## A aprovação está bloqueada por uma coluna obrigatória
 

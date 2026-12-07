@@ -1,8 +1,8 @@
 # Funções Utilitárias
 
-Funções integradas para processamento de strings, matemática, operações com datas, regex e tipos de dados.
+Use estas funções para limpar valores, comparar nomes, extrair valores do texto do documento com uma expressão regular e trabalhar com datas. A maioria comporta-se como a função Python com o mesmo nome; é útil ter conhecimentos básicos de Python. Para o comportamento geral do Python, consulte a documentação do Python.
 
-**Fonte:** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Os scripts são criados em **Configurações → Tipos de documentos** (grupo **Processamento de documentos**), selecionando **Roteiros** num tipo de documento; consulte [Ativar e gerir scripts](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Comum com clientes alemães:** Datas de entrega são frequentemente especificadas como "KW 12". Padrão:
+**Semanas do calendário:** As datas de entrega são frequentemente escritas como semana do calendário, por exemplo "KW 12" em documentos alemães. Padrão:
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Saída de depuração (apenas para testes)
 ```
 
 {% hint style="warning" %}
-`print()` está disponível apenas para fins de depuração. A saída vai para o log do servidor, não para o utilizador.
+`print()` está disponível apenas para fins de depuração. A saída vai para o log do servidor, não para o utilizador, pelo que os administradores não a veem. Para tornar visível um resultado intermédio, mostre-o como mensagem de validação com `set_field_as_invalid()` ou `set_field_as_valid()` e remova a mensagem depois do teste.
 {% endhint %}

@@ -1,18 +1,39 @@
 # Verificação automática de atualizações de PO
 
-#### Onde Encontrá-lo
+As ordens de compra mudam no seu ERP depois de o DocBits as ter carregado: são adicionadas linhas, quantidades ou preços são ajustados, ou outras faturas consomem parte da ordem. A opção **Verificação automática de atualizações de PO** garante que quem faz a correspondência de uma fatura trabalha com os dados atuais da ordem de compra e não com uma cópia desatualizada.
 
-Vá para **Configurações** → **Configurações Gerais** → **Tipos de Documentos** → **Mais Configurações** → **Seção de Pedido de Compra** → **Verificação Automática de Atualizações de PO** Ative o botão para habilitar esta configuração.
+## Onde encontrar
 
-![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2FqGHdOQkEajJQgR1hKvQS%2Fimage.png?alt=media\&token=42d65488-bc66-4c54-859e-8d11cc2e6ec3)
+**Configurações → Processamento de documentos → Tipos de documentos**, selecione o ícone de engrenagem (**Mais configurações**) no cartão do tipo de documento, abra a secção **Ordem de compra** e ative **Verificação automática de atualizações de PO**.
 
-#### Como Funciona
+<div align="center" data-full-width="false"><figure><img src="../../../../../../.gitbook/assets/image (411).png" alt="Interruptor Verificação automática de atualizações de PO ativado, com uma seta a apontar para ele"><figcaption><p>O interruptor <strong>Verificação automática de atualizações de PO</strong> na secção Ordem de compra.</p></figcaption></figure></div>
 
-Quando ativada, o sistema fornece um **indicador visual** na tela de **Correspondência de Pedido de Compra** sempre que um pedido de compra foi atualizado. Este ícone indica que o pedido de compra deve ser atualizado para garantir que os usuários estejam trabalhando com as informações mais **atualizadas** antes de tomar decisões.
+## O que acontece quando está ativada
 
-<div align="left"><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2FF8XWBZv8qYmgX4AlJCTw%2Fimage.png?alt=media&#x26;token=c298b346-b1bc-4513-8bb7-520384fe0b1b" alt=""></div>
+Sempre que um utilizador abre o ecrã **Correspondência de Pedido de Compra** de um documento, o DocBits compara os dados da ordem de compra guardados no documento com os dados atuais da ordem de compra. Uma ordem de compra conta como **atualizada** quando:
 
-Para atualizar o pedido de compra, clique no **ícone de atualizar** ao lado do número do pedido de compra (veja a imagem abaixo).
+* o número de linhas é diferente, ou
+* uma linha foi alterada desde que foi carregada, ou o seu preço unitário calculado é diferente.
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/docbits_purchase_order_export_9.png" alt="DocBits Compra Pedido Exportar 9"><figcaption></figcaption></figure></div>
+A quantidade consumida das linhas (quanto de cada linha já está correspondido por outros documentos) é atualizada em silêncio e não conta como atualização.
 
+Para uma ordem de compra atualizada, aparece um **ícone de informação** junto ao ícone de atualizar, ao lado do número da ordem de compra. O ícone indica ao utilizador que a ordem de compra deve ser atualizada antes de serem tomadas decisões.
+
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (414).png" alt="Número da ordem de compra com uma seta a apontar para o ícone de informação junto ao ícone de atualizar"><figcaption><p>O ícone de informação junto ao ícone de atualizar assinala uma ordem de compra atualizada.</p></figcaption></figure></div>
+
+Para carregar os dados atuais, clique no **ícone de atualizar** junto ao número da ordem de compra.
+
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (415).png" alt="Número da ordem de compra com uma seta a apontar para o ícone de atualizar"><figcaption><p>Clique no ícone de atualizar para carregar os dados atuais da ordem de compra.</p></figcaption></figure></div>
+
+## Atualizar automaticamente
+
+Quando **Verificação automática de atualizações de PO** está ativada, aparece por baixo dela um segundo interruptor, **Atualização automática dos dados de PO**. Com **Atualização automática dos dados de PO** ativada, o DocBits atualiza por si só as ordens de compra atualizadas e executa de novo a correspondência automática de ordens de compra, de modo que os utilizadores não precisam de clicar no ícone de atualizar. Enquanto uma ordem de compra aguarda atualização, a exportação automática do documento fica retida.
+
+## Quando utilizar
+
+* Ative-a se as ordens de compra do seu ERP mudam com frequência entre a receção da fatura e a correspondência.
+* Deixe-a desativada se as ordens de compra são estáveis. A verificação acrescenta uma consulta dos dados atuais da ordem de compra sempre que o ecrã de correspondência é aberto.
+
+{% hint style="warning" %}
+Uma atualização substitui os dados da ordem de compra no documento pelos dados atuais do ERP. Verifique o resultado da correspondência depois de uma atualização, especialmente quando **Atualização automática dos dados de PO** está ativada.
+{% endhint %}

@@ -2,18 +2,18 @@
 
 ## **Visão geral**
 
-Você pode optar por calcular automaticamente o **preço unitário** de cada linha do pedido de compra a partir do **valor** e da **quantidade** da linha, em vez de usar o preço unitário que veio com o pedido de compra. Isso é particularmente útil quando o preço unitário no pedido de compra (no Infor ERP / SAP) difere do preço no documento. Tais discrepâncias podem ocorrer se um desconto for aplicado ao preço unitário no pedido de compra, enquanto o documento aplica o desconto apenas ao valor líquido.
+Normalmente, o DocBits compara o preço da fatura com o preço unitário que vem com a ordem de compra. Com esta configuração, o DocBits calcula em vez disso o preço unitário de cada linha da ordem de compra a partir do valor líquido e da quantidade da linha. Isto é útil quando o preço unitário na ordem de compra (no Infor ERP / SAP) difere do preço na fatura, por exemplo porque um desconto é aplicado ao preço unitário na ordem de compra enquanto a fatura aplica o desconto ao valor líquido.
 
 ## **Passos para ativação**
 
-1.  Navegue até **Settings** -> **Document Processing** -> **Document Types**.
+1.  Navegue até **Settings → Document Processing → Document Types**.
 
 2.  Selecione o tipo de documento desejado e clique em **More Settings**.
 
     <figure><img src="../../../../../../.gitbook/assets/prior-u044-pt.png" alt="Acesso às definições adicionais do tipo de documento Fatura."><figcaption><p>Acesso às definições adicionais do tipo de documento Fatura.</p></figcaption></figure>
 3.  Na seção **Purchase Order**, ative a opção **Calculate PO Unit Price**.
 
-    <figure><img src="../../../../../../.gitbook/assets/prior-u045-pt.png" alt="Definições das linhas de pedido de compra já utilizadas."><figcaption><p>Definições das linhas de pedido de compra já utilizadas.</p></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/prior-u045-pt.png" alt="Secção Purchase Order de More Settings com a opção Calculate PO Unit Price"><figcaption><p>A opção <strong>Calculate PO Unit Price</strong> na secção Purchase Order.</p></figcaption></figure>
 
 ## Como o preço é calculado
 
@@ -25,21 +25,23 @@ onde o **valor da linha** é escolhido da seguinte forma:
 
 | A linha do pedido de compra contém                                                             | Valor da linha usado                   |
 | ----------------------------------------------------------------------------------------------- | -------------------------------------- |
-| um **valor líquido** (`extended_amount`) maior que 0 e não acima do total da linha              | o valor líquido                        |
-| nenhum valor líquido, ou um valor líquido acima do total da linha                               | o **total** da linha (`total_amount`)  |
+| um **valor líquido** maior que 0 e não acima do total da linha              | o valor líquido                        |
+| nenhum valor líquido, ou um valor líquido acima do total da linha                               | o **total** da linha                   |
 | nenhum valor positivo, ou nenhuma quantidade positiva                                           | nada é calculado, o preço do PO permanece |
 
-Por que o valor líquido vem primeiro: os feeds de ERP (Infor BODs) enviam o valor líquido da linha como `extended_amount` e levam **impostos e encargos por cima** em `total_amount`. Dividir um total com impostos pela quantidade resulta em um preço unitário bruto, e toda fatura com preço líquido aparece então como _preço unitário subestimado_, embora esteja correta. Exemplo de uma linha real de pedido de compra: quantidade 9, valor líquido 879,84, total 954,63 (8,5% de imposto) — o preço baseado no líquido é 97,76 e corresponde à fatura; o preço baseado no total seria 106,07.
+Por que o valor líquido vem primeiro: o ERP envia o valor líquido da linha e leva **impostos e encargos por cima** no total da linha. Dividir um total com impostos pela quantidade resulta num preço unitário bruto, e toda fatura com preço líquido apareceria então como _preço unitário subestimado_, embora esteja correta. O exemplo prático abaixo mostra a diferença.
 
-Um valor líquido **maior** que o total da linha não pode ser um valor líquido, portanto nesse caso o total é usado. Um `Unit Price Per` de 0 ou vazio conta como 1.
+Um valor líquido **maior** que o total da linha não pode ser um valor líquido, portanto nesse caso o total é usado.
+
+**Unit Price Per** é a quantidade a que o preço se refere, por exemplo 100 quando um preço é indicado por 100 unidades. Um valor 0 ou vazio conta como 1.
 
 {% hint style="info" %}
-O preço calculado é gravado no snapshot do pedido de compra armazenado no documento e é **recalculado a cada conciliação do documento** (Auto PO Match, conciliação manual, conciliação ao salvar). Um documento conciliado antes da alteração da configuração assume o novo preço na próxima conciliação — não é necessário recarregar o pedido de compra.
+O preço calculado é guardado com os dados da ordem de compra no documento e é **recalculado a cada conciliação do documento** (Auto PO Match, conciliação manual, conciliação ao salvar). Um documento conciliado antes da alteração da configuração assume o novo preço na próxima conciliação — não é necessário recarregar o pedido de compra.
 {% endhint %}
 
 ## Exemplo prático
 
-Para uma quantidade de 9 e Unit Price Per = 1:
+Uma linha de ordem de compra com quantidade 9, valor líquido 879,84 e total da linha 954,63 (incluindo 8,5% de imposto), com Unit Price Per = 1:
 
 | Base do valor | Cálculo | Preço unitário |
 | --- | --- | --- |

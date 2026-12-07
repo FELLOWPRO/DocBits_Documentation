@@ -1,8 +1,12 @@
 # Funções de Tabela
 
-Funções para ler, escrever e manipular tabelas e linhas de tabelas.
+Use estas funções quando um script tem de trabalhar com as linhas de um documento: ler uma coluna, calcular o total de uma linha, acrescentar uma coluna ou remover linhas que não devem ser exportadas. Um caso típico é verificar se a soma de todos os totais das linhas é igual ao valor líquido.
 
-**Fonte:** `module/script/helper/document_table_script_functions.py`
+Os scripts são criados em **Configurações → Tipos de documentos** (grupo **Processamento de documentos**), selecionando **Roteiros** num tipo de documento; consulte [Ativar e gerir scripts](../script-activation-and-management.md). As variáveis usadas abaixo (`document_data`, `tables_dict`, `org_id`, `user`) são fornecidas automaticamente; consulte [Variáveis de Contexto](context-variables.md).
+
+{% hint style="warning" %}
+**Contagem de linhas:** `remove_rows_from_table()` conta a partir de 0 (a primeira linha tem o índice 0), enquanto `remove_all_rows_except_one_from_table()` conta a partir de 1 (a primeira linha é a linha 1). Verifique a contagem num documento de teste antes de confiar num script.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Número de linhas a remover |
 | `start` | `int` | Índice inicial (baseado em 0) |
 
-**Lança:** `ValueError` se `start` ou `count` estiver fora do intervalo
+**Lança:** `ValueError` se `start` ou `count` estiver fora do intervalo. A ordem dos parâmetros é `count` primeiro e depois `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` remove 2 linhas a começar na primeira linha.
 
 **Exemplo — Remover linhas de cabeçalho ou última linha:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Efeitos colaterais:**
 - Guarda as tabelas em `last_deleted_table`
-- Remove `po_items`, `po_multi_matched`, `po_match_status`
+- Remove `po_items`, `po_multi_matched`, `po_match_status`, pelo que um resultado anterior de correspondência de PO se perde
 
 **Exemplo:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Restaura tabelas previamente eliminadas com `delete_tables()`.
+Restaura tabelas previamente eliminadas com `delete_tables()`. Não aceita outros parâmetros e só tem efeito se as tabelas tiverem sido eliminadas antes por `delete_tables()`; o resultado da correspondência de PO removido por `delete_tables()` não faz parte da cópia de segurança.
 
 ```python
 restore_tables(document_data)

@@ -1,71 +1,73 @@
 # Configurações de tolerância de pedido de compra / Tolerância adicional de pedido de compra
 
-## Configurar regras de correspondência e tolerâncias
+As tolerâncias decidem quanto uma fatura pode diferir da ordem de compra antes de o DocBits sinalizar uma divergência. Pequenas diferenças, por exemplo um arredondamento no preço unitário ou um custo de frete ligeiramente superior, podem assim ser aceites sem trabalho manual. Esta página trata das tolerâncias que define nas configurações do tipo de documento: **PO Tolerance Setting** (quantidade e preço unitário) e **Additional PO Tolerance Setting** (frete, encargos e imposto).
 
-O percurso abre o tipo de documento fatura, verifica a versão publicada das regras e cria um rascunho inativo. Explica os tipos de regra, a prioridade dentro da fase de correspondência, as colunas, a base de quantidade, os modos e os cálculos de tolerância. Apenas o rascunho do tutorial é guardado; a versão ativa e as tolerâncias globais mantêm-se. O cálculo com cinco por cento é ilustrativo e não altera a tolerância ativa.
+## Quando estas tolerâncias se aplicam
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/pt.mp4" %}
+Estes valores são usados quando o interruptor **PO Tolerance Setting** está ativado. Nesse caso, as tolerâncias de preço unitário e de quantidade vêm das configurações do tipo de documento desta página e não do conjunto de regras. Caso contrário, aplica-se a tolerância das regras de correspondência. Consulte [Regras de Correspondência de Pedido de Compra](purchase-order-matching-rules.md), que mostra também uma nota no diagrama de regras quando as configurações do tipo de documento estão em uso.
 
-[Ver o vídeo com legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/pt.html)
+## **Configuração das tolerâncias de pedido de compra**
 
-### **Configuração para configurar Tolerâncias de Pedido de Compra**
+Vá a **Settings → Document Processing → Document Types**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a secção **Purchase Order** e localize **PO Tolerance Setting**.
 
-Vá para **Configurações → Configurações Gerais → Tipos de Documentos → Mais Configurações → Seção de Pedido de Compra → Configuração de Tolerância de PO**
+### **Como funciona**
 
-#### **Como Funciona**
+Quando ativada, esta definição permite-lhe definir tolerâncias para **Quantidade** e/ou **Preço unitário**. Estas tolerâncias podem ser definidas como percentagem ou como valor fixo. Isto significa que uma fatura pode desviar-se da ordem de compra (PO) dentro do intervalo de tolerância especificado sem ser sinalizada como divergência, o que dá flexibilidade e assegura um processamento fluido.
 
-Quando ativada, esta configuração permite que você defina tolerâncias para **Quantidade** e/ou **Preço Unitário**. Essas tolerâncias podem ser definidas como uma porcentagem ou como um valor fixo. Isso significa que uma fatura pode desviar do pedido de compra (PO) dentro da faixa de tolerância especificada sem ser sinalizada como uma discrepância, proporcionando flexibilidade enquanto garante um processamento contínuo.
+{% hint style="info" %}
+As tolerâncias funcionam nos dois sentidos: o valor da fatura pode ser superior ou inferior ao valor da PO dentro do intervalo permitido.
+{% endhint %}
 
-<mark style="color:red;">**NOTA**</mark>: As tolerâncias funcionam em ambas as direções; ou seja, o valor da fatura pode ser maior ou menor que o valor do PO dentro da faixa permitida.
+### **Configurar**
 
-#### **Configurando**
+1. **Ativar a definição:**
+   * Ative **PO Tolerance Setting** com o interruptor.
+2. **Configurar as tolerâncias:**
+   * Aparecem dois campos:
+     * Um campo para o **Quantity Tolerance Amount**.
+     * Um campo para o **Unit Price Tolerance Amount**.
+   * Atrás de cada campo há um menu suspenso onde pode selecionar o tipo de tolerância:
+     * **Percent:** uma percentagem do valor da ordem de compra. A página aceita uma percentagem de 1 a 100 e mostra um erro fora desse intervalo.
+     * **Value:** um valor fixo pelo qual o valor pode diferir. Para a quantidade, é um número de unidades; para o preço unitário, um montante na moeda da ordem de compra.
 
-* **Ativar a Configuração:**
-  * Ative a Configuração de Tolerância de PO usando o botão de alternância.
-* **Configurar Tolerâncias:**
-  * Quatro campos aparecerão:
-    * Um campo para o **Valor de Tolerância de Quantidade**.
-    * Um campo para o **Valor de Tolerância de Preço Unitário**.
-  * Atrás de cada campo, há um menu suspenso onde você pode selecionar o tipo de tolerância:
-    * **Porcentagem:** Indica uma tolerância percentual.
-    * **Valor:** Indica um valor fixo pelo qual o valor pode diferir.
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="O bloco PO Tolerance Setting com tolerância de quantidade e de preço unitário"><figcaption><p>Tolerância de quantidade e de preço unitário, cada uma com um montante e um tipo (Percent ou Value).</p></figcaption></figure>
 
-![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2Fs661pgIKUsLzwhxU4kes%2Fimage.png?alt=media\&token=6d152cde-14d8-4caf-bcc8-acf1a1fe497c)
+### **Cenário de exemplo:**
 
-#### **Cenário de Exemplo:**
-
-* Suponha que a **Tolerância de Preço Unitário** esteja definida como **5%**.
-* O pedido de compra inclui duas linhas:
-  * **Linha 1:** Preço Unitário = **$5.00**
-  * **Linha 2:** Preço Unitário = **$2.00**
+* Suponha que a **tolerância do preço unitário** está definida como **5%**.
+* A ordem de compra inclui duas linhas:
+  * **Linha 1:** preço unitário = **5.00**
+  * **Linha 2:** preço unitário = **2.00**
 * Na fatura:
-  * **Linha 1:** O preço unitário é ajustado para **$4.80** (**dentro** da tolerância de 5%).
-  * **Linha 2:** O preço unitário é ajustado para **$2.20** (**fora** da tolerância de 5%).
+  * **Linha 1:** o preço unitário é ajustado para **4.80** (**dentro** da tolerância de 5%).
+  * **Linha 2:** o preço unitário é ajustado para **2.20** (**fora** da tolerância de 5%).
 * **Resultado:**
-  * A Linha 1 **não é sinalizada** como uma discrepância porque $4.80 está dentro de 5% de $5.00.
-  * A Linha 2 **é sinalizada** como uma discrepância porque $2.20 excede a variação permitida de 5% de $2.00. O usuário agora é obrigado a tomar medidas para resolver a discrepância antes que a fatura possa ser processada.
+  * A linha 1 **não é sinalizada** como divergência, porque 4.80 está dentro de 5% de 5.00.
+  * A linha 2 **é sinalizada** como divergência, porque 2.20 excede o desvio permitido de 5% em relação a 2.00. O utilizador tem agora de agir para resolver a divergência antes de a fatura poder ser processada.
 
-![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2Fn5ki5044GfbGekHWyjhs%2Fimage.png?alt=media\&token=6e1e641b-4d6d-4236-a375-72edcfc98529)
+<figure><img src="../../../../../../.gitbook/assets/image (408).png" alt="Tabela de linhas que compara quantidades e preços unitários da PO e da fatura, com a segunda linha (2.00 contra 2.20) realçada"><figcaption><p>A segunda linha está realçada porque 2.20 excede a tolerância.</p></figcaption></figure>
 
-### Configuração para configurar Configurações Adicionais de Tolerância de Pedido de Compra
+## Configuração da tolerância adicional de pedido de compra
 
-Vá para **Configurações → Configurações Gerais → Tipos de Documentos → Mais Configurações → Seção de Pedido de Compra → Configuração Adicional de Tolerância de PO**
+Vá a **Settings → Document Processing → Document Types**, selecione o ícone de engrenagem (**More Settings**) no cartão do tipo de documento, abra a secção **Purchase Order** e localize **Additional PO Tolerance Setting**.
 
-#### **Como Funciona**
+### **Como funciona**
 
-Quando ativada, esta configuração permite que você defina tolerâncias para **Frete**, **Taxas**, e/ou **Imposto**. Essas tolerâncias podem ser definidas como uma porcentagem ou como um valor fixo, permitindo que as faturas variem ligeiramente dos valores do PO sem serem sinalizadas como discrepâncias. Isso proporciona flexibilidade adicional e garante que pequenas diferenças não interrompam o fluxo de trabalho.
+Quando ativada, esta definição permite-lhe definir tolerâncias para **Frete**, **Encargos** e/ou **Imposto**. Estas tolerâncias podem ser definidas como percentagem ou como valor fixo, o que permite que as faturas variem ligeiramente em relação aos valores da PO sem serem sinalizadas como divergências. Com uma tolerância de frete de 5 %, por exemplo, um frete de 10.40 na fatura é aceite face a 10.00 na ordem de compra, ao passo que 10.60 é sinalizado.
 
-<mark style="color:red;">**NOTA**</mark>: Assim como as configurações de tolerância padrão, essas tolerâncias se aplicam em ambas as direções—permitindo aumentos ou diminuições dentro dos limites estabelecidos.
+{% hint style="info" %}
+Tal como as definições de tolerância normais, estas tolerâncias aplicam-se nos dois sentidos.
+{% endhint %}
 
-#### **Configurando**
+### **Configurar**
 
-* **Ativar a Configuração:**
-  * Ative a Configuração Adicional de Tolerância de PO usando o botão de alternância.
-* **Configurar Tolerâncias:**
-  * Seis campos se tornarão visíveis:
-    * Um campo para cada um dos valores de tolerância para **Frete**, **Taxas**, e **Imposto**.
-  * Cada campo tem um menu suspenso correspondente onde você pode escolher o tipo de tolerância:
-    * **Porcentagem:** A tolerância é definida como uma porcentagem.
-    * **Valor:** A tolerância é definida como um valor fixo.
+1. **Ativar a definição:**
+   * Ative **Additional PO Tolerance Setting** com o interruptor.
+2. **Configurar as tolerâncias:**
+   * Ficam visíveis três campos:
+     * Um campo para cada montante de tolerância de **Frete**, **Encargos** e **Imposto**.
+   * Cada campo tem um menu suspenso onde pode escolher o tipo de tolerância:
+     * **Percent:** a tolerância é definida como percentagem.
+     * **Value:** a tolerância é definida como valor fixo.
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_docbits_image_5.png" alt="DocBits DocBits Imagem 5"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (409).png" alt="Additional PO Tolerance Setting ativada, com a tolerância de frete, encargos e imposto definida em 5 por cento"><figcaption><p>Tolerância de frete, encargos e imposto, cada uma definida em 5 por cento.</p></figcaption></figure>

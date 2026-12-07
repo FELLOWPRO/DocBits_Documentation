@@ -6,7 +6,7 @@ Calcula a data de vencimento do pagamento com base na data da fatura adicionando
 
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 

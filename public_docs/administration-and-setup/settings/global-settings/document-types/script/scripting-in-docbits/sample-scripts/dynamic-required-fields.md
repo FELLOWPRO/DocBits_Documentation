@@ -6,7 +6,7 @@ Define dinamicamente os requisitos de campos com base no conteúdo do documento.
 
 ## Trigger
 
-`ON_FIELD_CHANGE` no tipo de documento **INVOICE**
+`ON_FIELD_CHANGE` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers). A moeda `EUR` representa a sua moeda local; substitua-a pela moeda em que a sua organização contabiliza.
 
 ## Script Completo
 

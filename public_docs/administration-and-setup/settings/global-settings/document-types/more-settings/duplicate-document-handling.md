@@ -4,23 +4,20 @@
 
 <figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-02-dubletten-pt-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-02-dubletten-pt-light-20261029.png" alt="Detecte duplicatas e tome uma decisão informada"></picture><figcaption><p>Detecte duplicatas e tome uma decisão informada</p></figcaption></figure>
 
-DocBits compara os campos configurados dentro da janela de tempo selecionada. Quando uma correspondência for encontrada, abra o aviso de duplicata e compare os documentos antes de continuar ou arquivar. O bloqueio de exportações duplicadas é uma configuração separada; uma correspondência não arquiva automaticamente um documento.
-
-
-Use a **Detecção de duplicatas** para marcar documentos que coincidem com outro documento em campos selecionados dentro de um período escolhido. As opções pertencem a cada tipo de documento.
+A detecção de duplicatas protege-o de pagar ou lançar duas vezes o mesmo documento, por exemplo quando um fornecedor envia uma fatura por e-mail e novamente pelo correio. O DocBits compara os campos que escolher com outros documentos do mesmo tipo de documento dentro de uma janela de tempo e marca as correspondências. Um documento marcado não é arquivado nem bloqueado automaticamente: um utilizador compara os documentos e decide. O bloqueio da exportação de duplicatas é um interruptor separado.
 
 ## Abrir as configurações
 
-1. Abra **Configurações → Tipos de documentos**.
-2. No tipo de documento que deseja configurar, selecione **Configurações**.
-3. Em **Mais configurações**, abra **Detecção de duplicatas**.
+1. Abra **Configurações → Processamento de documentos → Tipos de documentos**.
+2. No cartão do tipo de documento que deseja configurar, selecione o **ícone de engrenagem** para abrir **Mais configurações**.
+3. Expanda **Detecção de duplicatas**.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc666-duplicate-settings-off-pt-20261011.png" alt="Mais configurações da fatura com a secção Detecção de duplicatas aberta e as opções de deteção desativadas"><figcaption><p>As configurações da fatura apresentam quatro interruptores separados. Os seletores de campos e de intervalo aparecem quando a deteção está ativada.</p></figcaption></figure>
 
 ## Escolher o que conta como duplicata
 
 1. Ative **Detecção de documentos duplicados**. Os seletores **Campos de deteção duplicados** e **Intervalo de deteção de duplicatas** aparecem.
-2. Selecione os campos que devem coincidir. Para uma fatura, pode escolher **ID do fornecedor** e **Número da fatura**. Escolha os campos que distinguem os documentos no seu próprio processo.
+2. Selecione os campos que devem coincidir. Para uma fatura, pode escolher **ID do fornecedor** e **Número da fatura**. Escolha os campos que identificam o mesmo documento no seu próprio processo. Poucos campos (por exemplo apenas **ID do fornecedor**) marcam como duplicatas muitos documentos legítimos; campos em excesso (por exemplo incluindo a data) deixam passar duplicatas reais quando um valor é lido de forma diferente.
 3. Escolha um intervalo: **1 mês**, **3 meses (recomendado)**, **6 meses** ou **1 ano**. Um intervalo mais longo verifica um período maior e pode demorar mais a carregar.
 
 Cada alteração é guardada ao fazê-la; não existe um botão Guardar separado nesta secção. Se desativar a deteção, os seletores de campos e de intervalo ficam ocultos.
@@ -29,7 +26,15 @@ Cada alteração é guardada ao fazê-la; não existe um botão Guardar separado
 
 <figure><img src="../../../../../.gitbook/assets/dbdc666-duplicate-interval-options-pt-20261011.png" alt="Menu do intervalo de deteção de duplicatas com um mês, três meses, seis meses e um ano"><figcaption><p>O intervalo de três meses está assinalado como recomendado no menu.</p></figcaption></figure>
 
-Para **Fatura**, esta secção oferece também **Detecção de faturas duplicadas**, **Exportação de documentos duplicados em bloco** e **Ignorar linha livre de impostos**. São interruptores separados; ative apenas o comportamento de que o seu processo de faturas necessita. Os interruptores adicionais não aparecem para os outros tipos de documento.
+## Interruptores adicionais para faturas
+
+Para **Fatura**, a secção oferece também três interruptores separados, cada um assinalado como **Recomendado**. Não aparecem para os outros tipos de documento. Ative apenas o comportamento de que o seu processo de faturas necessita.
+
+| Interruptor | O que acontece | Quando utilizar |
+| --- | --- | --- |
+| **Detecção de faturas duplicadas** | Para faturas que ainda estão em curso (prontas para validação, a aguardar aprovação ou a aguardar exportação), são procuradas faturas relacionadas do mesmo fornecedor, que ficam disponíveis para comparação. | Quando os utilizadores devem ver faturas anteriores do mesmo fornecedor enquanto verificam uma fatura nova. |
+| **Exportação de documentos duplicados em bloco** | Um documento marcado como duplicata não pode ser exportado. Apenas o documento mais recente é bloqueado, não o anterior. A exportação falha com a mensagem de que o documento está marcado como duplicata e de que as configurações da organização não permitem exportar duplicatas. | Quando um lançamento duplicado no ERP seria dispendioso. Os utilizadores têm então de resolver a duplicata (por exemplo, arquivá-la) antes da exportação, pelo que um documento marcado por engano fica retido até alguém decidir. |
+| **Ignorar linha livre de impostos** (ativado por predefinição) | As linhas de fatura isentas de imposto são omitidas na construção das linhas de imposto para a exportação. | Quando o seu ERP espera linhas de imposto apenas para os montantes tributados. Verifique uma exportação de teste, pois uma linha de imposto em falta altera o que é lançado. |
 
 ## Rever um documento marcado
 

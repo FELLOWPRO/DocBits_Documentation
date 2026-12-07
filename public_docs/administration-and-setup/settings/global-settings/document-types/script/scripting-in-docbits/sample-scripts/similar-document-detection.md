@@ -1,16 +1,20 @@
 # Detecção de Documentos Semelhantes (Pesquisa Vetorial)
 
 {% hint style="info" %}
-**Disponível a partir da versão 11.48.0** — Requer licença `OPENSEARCH_ENABLED`.
+**Pré-requisito:** A pesquisa fulltext tem de estar ativada para a sua organização (preferência `OPENSEARCH_ENABLED`); consulte [Funções de Pesquisa Fulltext e Vetorial](../fulltext-search-functions.md).
 {% endhint %}
 
 ## O que faz este script?
 
-Utiliza pesquisa de semelhança baseada em vetores para encontrar documentos semanticamente semelhantes ao atual. Se um documento com mais de 95% de semelhança for encontrado, o número da fatura é sinalizado como potencialmente fraudulento ou duplicado.
+Procura documentos cujo conteúdo é quase idêntico ao do documento atual e mostra um **aviso** no número da fatura. O aviso ajuda uma pessoa a decidir se o documento é uma cópia reenviada de uma fatura que já foi processada.
 
-## Gatilho
+{% hint style="warning" %}
+**Por que é apenas um aviso:** As faturas do mesmo fornecedor costumam usar o mesmo layout e formulações semelhantes, pelo que até faturas diferentes podem ser muito parecidas. Uma semelhança elevada, por si só, não é prova de duplicado nem de fraude. Use um limiar alto (por exemplo 98 % ou mais) e deixe uma pessoa decidir no passo de revisão. Para uma verificação exata de duplicados, use [Detecção de Faturas Duplicadas](duplicate-invoice-detection.md).
+{% endhint %}
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+## Trigger
+
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 
@@ -19,31 +23,26 @@ doc_id = document_json["doc_id"]
 similar = vector_search(doc_id, k=5)
 
 for doc in similar:
-    if doc["similarity_percent"] > 95:
+    if doc["similarity_percent"] >= 98:
         set_field_as_invalid(
             document_data, "invoice_id",
-            f"95%+ similar to: {doc['name']} (Score: {doc['similarity_percent']}%)"
+            f"Very similar to: {doc['name']} ({doc['similarity_percent']}%) - please check for a duplicate"
         )
         break
 ```
 
 ## Explicação Passo a Passo
 
-1. **Obter o ID do documento atual** de `document_json`
-2. **Encontrar documentos semelhantes** com `vector_search()` retornando os 5 vizinhos mais próximos
-3. **Verificar limiar de semelhança**: Se algum documento exceder 95% de semelhança, sinalizá-lo
-4. **Marcar como inválido** com o nome do documento semelhante e a pontuação de semelhança
+1. **Obter o ID do documento atual** de `document_json`.
+2. **Encontrar documentos semelhantes** com `vector_search()`, que devolve os 5 documentos mais próximos.
+3. **Aplicar um limiar alto**: apenas um documento com semelhança de 98 % ou mais dispara o aviso.
+4. **Mostrar o aviso** no número da fatura com o nome do documento semelhante, para que o revisor o possa abrir e comparar.
 
-## Como Funciona a Pesquisa Vetorial
+## Como funciona a pesquisa vetorial
 
-O texto OCR de cada documento é convertido num embedding vetorial de 384 dimensões quando indexado. `vector_search()` encontra os vizinhos mais próximos neste espaço vetorial usando k-NN (k-Nearest Neighbors), retornando documentos cujo conteúdo é semanticamente semelhante — mesmo que as palavras exatas sejam diferentes.
-
-**Casos de uso:**
-- Detecção de fraude (faturas quase idênticas de diferentes "fornecedores")
-- Detecção de duplicados que vai além da correspondência exata de texto
-- Encontrar documentos relacionados em diferentes formatos ou idiomas
+Quando um documento é indexado, o seu texto é convertido numa impressão digital numérica. `vector_search()` devolve os documentos cuja impressão digital é mais próxima, ou seja, documentos com conteúdo semelhante mesmo que as palavras exatas difiram. A semelhança é mostrada em percentagem.
 
 ## Funções Utilizadas
 
 - [vector\_search()](../fulltext-search-functions.md#vector\_search) — Encontrar documentos semanticamente semelhantes
-- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Mostrar erro de validação
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Mostrar uma mensagem de validação

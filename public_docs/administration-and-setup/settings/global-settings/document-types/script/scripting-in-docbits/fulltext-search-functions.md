@@ -1,18 +1,18 @@
 # Funções de Pesquisa Fulltext e Vetorial
 
 {% hint style="info" %}
-**Disponível a partir da versão 11.48.0**
-
-Estas funções requerem que a licença/preferência **OPENSEARCH\_ENABLED** esteja ativada para a sua organização. Sem ela, todas as funções lançam um `RuntimeError("Fulltext search license is missing")`.
+**Pré-requisito:** Estas funções precisam de que a pesquisa fulltext esteja ativada para a sua organização (a preferência da organização `OPENSEARCH_ENABLED`). Sem ela, todas as funções geram `RuntimeError("Fulltext search license is missing")`. Pergunte ao seu contacto no DocBits se não tiver a certeza de que está ativada.
 {% endhint %}
+
+Use estas funções quando um script tem de olhar para além do documento atual, por exemplo para encontrar uma fatura anterior com o mesmo número, para encontrar documentos semelhantes ou para verificar um fornecedor face aos dados mestre do ERP.
+
+Os scripts são criados em **Configurações → Tipos de documentos** (grupo **Processamento de documentos**), selecionando **Roteiros** num tipo de documento; consulte [Ativar e gerir scripts](../script-activation-and-management.md).
 
 Funções para pesquisar arquivos de documentos, encontrar documentos semelhantes e consultar dados mestre do ERP. Estas pesquisam em **todos os documentos** da organização — ao contrário de `get_document_content()` que apenas lê o texto do documento atual.
 
 {% hint style="success" %}
-**Segurança:** O `org_id` é injetado automaticamente pelo ambiente isolado de execução de scripts. Não precisa de o passar como parâmetro: os seus scripts operam sempre nos dados da sua própria organização.
+**Segurança:** As funções de pesquisa desta página não têm parâmetro `org_id`. O DocBits pesquisa sempre nos dados da sua própria organização.
 {% endhint %}
-
-**Fonte:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -77,6 +77,10 @@ results = fulltext_search("Rechn", search_type="prefix",
 
 {% hint style="warning" %}
 **Consulta vazia:** Passar uma string vazia retorna `[]` imediatamente sem fazer uma chamada HTTP.
+{% endhint %}
+
+{% hint style="warning" %}
+**Falsos positivos:** A pesquisa analisa o texto completo de todos os documentos. Um valor como um número de fatura pode também aparecer noutro documento, por exemplo como referência. Verifique o `vendor_name`, o `doc_type` ou o `total_amount` devolvidos antes de agir sobre um resultado e não marque um documento como inválido apenas com base numa correspondência fraca.
 {% endhint %}
 
 {% hint style="info" %}

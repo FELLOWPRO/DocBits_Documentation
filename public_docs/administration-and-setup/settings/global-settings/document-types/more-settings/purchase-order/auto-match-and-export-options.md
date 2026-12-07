@@ -26,7 +26,7 @@ Os administradores sempre veem a ação. A configuração não ativa o recurso. 
 
 ## Use o valor líquido das linhas para o total correspondente visível para
 
-A tela de correspondência de PO pode calcular o **Total correspondido** a partir do **Valor líquido** das linhas de fatura correspondidas, em vez de computá-lo. Esta configuração controla quem pode ativar esse cálculo:
+A tela de correspondência de PO pode calcular o **Total correspondido** a partir do **Valor líquido** das linhas de fatura correspondidas, em vez de a partir dos registos de correspondência de PO. Esta configuração controla quem pode ativar esse cálculo:
 
 | Valor | Quem vê o interruptor |
 | ----- | --------------------- |

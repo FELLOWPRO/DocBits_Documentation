@@ -2,11 +2,15 @@
 
 ## O que faz este script?
 
-Valida que a soma de todos os totais de linha na tabela de fatura corresponde ao valor líquido do documento. Se houver uma discrepância superior a 0.01, a soma calculada substitui o valor líquido extraído — garantindo consistência entre os itens de linha e os campos de cabeçalho.
+Verifica se a soma de todos os totais de linha na tabela de fatura corresponde ao valor líquido do documento. Se a diferença for superior a 0.01, o primeiro script abaixo substitui o valor líquido extraído pela soma calculada.
+
+{% hint style="warning" %}
+**Risco:** Substituir o valor líquido esconde erros de extração, porque o valor do cabeçalho passa a concordar sempre com as linhas. Se quiser que uma pessoa analise as diferenças, use em vez disso a variação "Marcar como inválido em vez de substituir" abaixo.
+{% endhint %}
 
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 

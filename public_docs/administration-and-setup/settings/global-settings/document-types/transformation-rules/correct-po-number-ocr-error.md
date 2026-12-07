@@ -2,9 +2,19 @@
 
 O terceiro caráter de `06O123` é a **letra O**. Se a extração produzir `060123`, utilize uma transformação condicional de prefixo para corrigir este padrão conhecido sem um script personalizado.
 
+## Vídeo explicativo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.mp4" %}
+O vídeo (em inglês) demonstra a correção do prefixo, cinco casos de pré-visualização e o resultado guardado no documento.
+{% endembed %}
+
+[Ver com legendas, capítulos e transcrição em inglês](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.html).
+
+O vídeo usa uma fatura sintética com um erro de extração preparado de propósito. As esperas de processamento foram encurtadas.
+
 ## Configurar a correção do prefixo
 
-1. Abra **Definições → Tipos de documento → roda dentada → Regras de transformação → Gerir regras de transformação**. Um administrador da organização tem de ativar a função para o tipo selecionado.
+1. Abra **Definições → Processamento de documentos → Tipos de documento → roda dentada → Regras de transformação → Gerir regras de transformação**. Um administrador da organização tem de ativar a função para o tipo selecionado.
 2. Crie uma regra de **campo de cabeçalho** com **Número de encomenda (`Purchase Order`)** como destino. Leia do **próprio campo**.
 3. Na execução condicional, selecione o número de encomenda, **começa por** e `060`.
 4. Remova o passo inicial de remoção de espaços. Adicione **Afixo → Remover prefixo → `060`**, seguido de **Afixo → Adicionar prefixo → `06O`**. Introduza a letra O maiúscula no segundo passo. A condição limita ambos os passos ao prefixo afetado; os restantes caracteres mantêm-se.

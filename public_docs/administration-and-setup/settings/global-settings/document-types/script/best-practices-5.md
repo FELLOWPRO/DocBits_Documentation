@@ -5,7 +5,7 @@ Recommendations for scripts that run in DocBits document processing. For the mec
 ## Keep each script small and single-purpose
 
 * One script per task, for example "calculate due date" or "check supplier". Small scripts are easier to test, switch off and explain.
-* Several scripts on a document type run one after the other. Set the **Execution order** when one script depends on the result of another (lower numbers run first).
+* Several scripts on a document type run one after the other. Set the **Execution order** when one script depends on the result of another script with the same trigger (lower numbers run first). Scripts with different triggers run in the order of the processing steps.
 * Give each script a name that says what it does.
 
 ## Choose the trigger deliberately

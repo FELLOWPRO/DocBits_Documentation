@@ -9,7 +9,7 @@ A transformation changes existing data; it does not perform OCR again. It reads 
 **Example:** A table cell contains `STK`. A value mapping that applies to the supplier writes `PCE`. Downstream PO matching then uses the normalized unit code. Also test a value that is already normalized and a value to which the rule should not apply.
 
 1. **Trigger:** Rules run after extraction and again whenever the document is saved with changed extraction data. The option **Also run after master data lookup** adds a further pass after the master data lookup and before PO matching.
-2. **Order:** Within a run, the scopes are processed in this order: **Header field → Routing → Table rows → Table column**. Within each scope, priority and key determine the order.
+2. **Order:** Within a run, the scopes are processed in this order: **Header field** and **Field group** rules together (by priority) → **Routing** → **Table rows** → **Table column**. Within a scope, priority and rule key determine the order. All matching rules run, one after the other; there is no "first match wins" (see [When several rules write the same target](#when-several-rules-write-the-same-target)).
 3. **Effect:** A table rule can change or remove line items. This can change the row count and the prerequisites for purchase order matching. Replacing rows that have already been matched can remove an existing assignment.
 4. **Control:** Compare input, preview and saved result. When execution logging is enabled, the condition trace shows why a rule was applied or skipped.
 
@@ -26,6 +26,7 @@ A transformation changes existing data; it does not perform OCR again. It reads 
 **Scope:** A rule applies to one of the following:
 
 * a **header field** (invoice number, currency, supplier tax ID …),
+* a **field group**: a field inside a repeatable group of the layout, processed once per copy of the group,
 * a **column** in every row of a table (unit, item number, price basis …),
 * the **rows** of a table (clear them, add a row),
 * an **attribute of the document** — today the sub-organisation it belongs to (**Routing**).
@@ -51,11 +52,11 @@ Transformation rules replace most of the small scripts organisations used to wri
 
 ## Enable transformation rules
 
-Transformation rules are switched on **per document type** by an **organisation administrator**.
+Transformation rules are switched on **per document type** by an **organisation administrator**. The switch is **off by default**: as long as it is off for a document type, none of its rules run, even if rules exist.
 
 1. Go to **Settings → Document Processing → Document Types**.
 2. Click the **settings** (gear) icon on the document type card.
-3. Open **Transformation Rules** and turn the toggle on. Click **Manage transformation rules** to open the list.
+3. Open **Transformation Rules** and turn the toggle on (it is off until you do). Click **Manage transformation rules** to open the list.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>The Transformation Rules toggle in the additional settings of a document type</p></figcaption></figure>
 
@@ -63,15 +64,41 @@ The card of the document type now shows a **Transformation Rules** link, and a *
 
 ## The rule list
 
-The list shows all rules of the document type in the order they run, each with a one-sentence summary ("When invoice\_id is abcd, take invoice\_id, make it UPPERCASE, and save it back."), its scope (**Header**, **Table**, **Column**, **Routing**), the number of steps, its source and whether **Log execution** is on. Filter by scope and by **Active / Inactive**, search, and use the **⋮** menu to duplicate or delete a rule.
+The list shows all rules of the document type, sorted by **priority** and then by name. This is **not** the order in which the rules run: when a document is processed, the scope comes first (see [When rules run](#when-rules-run)); the priority only decides the order inside a scope.
 
-Rules come from three sources, as for validation rules: **System default** rules shipped with DocBits (click **Customize** to get an editable copy), **Customized** system rules (**Reset to Default** restores the original) and **Custom** rules you created.
+### What a rule card shows
+
+* **Rank number and drag handle** on the left (see [Change the order](#change-the-order)).
+* The rule **name** and the one-sentence summary of what it does.
+* **Chips**: the scope (**Header**, **Table rows**, **Table column**, **Field group**, **Routing**), the number of steps, **once per doc** (Run only once per document), **after lookup** (Also run after master data lookup), the source of the rule (see below), **created via assistant/MCP** (the rule was created by the Settings assistant or through the MCP interface, not in the builder) and **Log execution** when logging is on.
+* Who changed the rule and when.
+* An **Active** toggle. Switching a rule off keeps it but stops it from running. Switching a **System default** rule on or off creates your own copy of it.
+* A **⋮** menu with **Customize** (system default rules), **Duplicate**, **Reset to default** (customized system rules) and **Delete**.
+
+Above the list you can search, filter by scope (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) and by **Active / Inactive**, and use **Export**, **Import** and **New rule**.
+
+Rules come from three sources, as for validation rules, shown as three colours with a legend: **System default** rules shipped with DocBits (use **Customize** to get an editable copy), **Customized** system rules (**Reset to default** restores the original) and **Custom** rules you created.
+
+### Change the order
+
+Drag a rule card by its handle to a new position. DocBits saves the new order as the rules' **priority** (0, 1, 2 …); rules with a lower number run earlier within their scope. Only rules whose position changed are saved. Dragging is available only while no search or filter is active. If you move a **System default** rule, DocBits first creates your own copy of it.
+
+Use the order deliberately when two rules write the same target (see below).
+
+### Export and import rules
+
+**Export** opens a picker in which you choose the rules to export; DocBits downloads them as one JSON file (`transformation_rules_<document type>_<date>.json`). **Import** takes such a file by drag and drop or file selection. If a rule with the same key already exists, you choose how to handle the conflict:
+
+* **Skip**: keep the existing rule and ignore the imported one.
+* **Rename**: import the rule under a new key next to the existing one.
+
+When the import is finished, a result list shows for each rule whether it was **created**, **revived**, **renamed**, **skipped** or **failed**. Use export and import to move rules between document types or environments. Check the imported rules in the live preview before you rely on them.
 
 ## Create a rule
 
 Click **New rule**. The builder has three steps on the left and a **Live preview** on the right. At the top it summarises the rule in one sentence while you build it.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>Transformation scopes: header field, table rows, table column and routing.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="The scope cards of the rule builder (header field, table rows, table column and routing; the Field group card is not shown in this older screenshot)."><figcaption><p>The scope cards of the rule builder. In the current version a fifth card, <strong>Field group</strong>, follows after <strong>Table column</strong>.</p></figcaption></figure>
 
 ### Step 1 — What & where
 
@@ -82,9 +109,10 @@ Click **New rule**. The builder has three steps on the left and a **Live preview
 | **Header field** | one value per document                                    | a header field, e.g. _Invoice Number_               | once per document |
 | **Table rows**   | whole line-item rows — clear them or add rows             | a table, e.g. `INVOICE_TABLE`                       | once per document |
 | **Table column** | a value in every line-item row                            | a table and a column, e.g. `INVOICE_TABLE` / `UNIT` | once per row      |
+| **Field group**  | a field inside a repeatable group of the layout (sub-group) | a field group and the field in it; the source can be another field of the same group | once per copy of the group |
 | **Routing**      | an attribute of the document — today the sub-organisation | _sub-organisation_                                  | once per document |
 
-Then enter the **Rule Name** (the **Rule key** is generated from it), pick the **Target field** / **Table name** / **Target column**, and optionally a **Description**. **Log execution** writes one log entry per application — useful while you tune a rule.
+With **Field group**, you also pick the group under **Field group**; the picker is empty when no layout of the document type has a repeatable group. Then enter the **Rule Name** (the **Rule key** is generated from it), pick the **Target field** / **Table name** / **Target column**, and optionally a **Description**. **Log execution** writes one log entry per application — useful while you tune a rule.
 
 ### Step 2 — When it runs
 
@@ -226,7 +254,16 @@ A **Routing** rule does not change a field. It stamps an attribute on the docume
 
 * **During processing**, after extraction, with an additional pass after the master data lookup for rules that have **Also run after master data lookup** switched on. A run-once rule with that option is held back during the after-extraction pass; if lookup is skipped, a later pass can still apply it. The relative order of scripts depends on their trigger.
 * On **every save** of the document in which the extracted data changed. Rules without **Run only once per document** are applied again each time.
-* Within one pass, rules run scope by scope in this order: **Header → Routing → Table rows → Table column**. A column rule therefore also applies to rows that a table rule has just added. Within a scope, rules run by priority, then by key.
+* Within one pass, rules run in this order: **Header** and **Field group** rules together (by priority) → **Routing** → **Table rows** → **Table column**. A column rule therefore also applies to rows that a table rule has just added. Within a scope, rules run by priority, then by rule key. The order of the list on the settings page (priority across all scopes) is therefore not the run order across scopes.
+
+### When several rules write the same target
+
+DocBits does not stop at the first matching rule. **Every rule whose condition matches runs**, one after the other, and each one writes its target. If two rules write the same field, the one that runs later overwrites the result of the earlier one. Prefer one rule per target, or set the priority (drag and drop) so that the rule that should win runs last.
+
+### Errors
+
+* If the condition of a rule cannot be evaluated, the rule counts as **not matching** and is skipped; the error is written to the logs.
+* If a regular expression in an **Extract** or **Find & replace** step takes too long, DocBits stops it and leaves the value **unchanged**.
 
 ### Run once and idempotency
 
@@ -274,6 +311,7 @@ With **Log execution** on, every application of the rule is written to **Documen
 | The purchase order match is lost after saving                           | A table rule replaced the matched lines. The reason on the document names the rule; make the rule reproduce the same lines, or set it to run once.                                                                                   |
 | A matching rule never runs after the transformation                     | The rule changed the number of lines; adjust the activation condition of the matching rule.                                                                                                                                          |
 | The rule needs a value from supplier master data, but it is still empty | Switch on **Also run after master data lookup**.                                                                                                                                                                         |
+| A field has a different value than the rule should write | Another rule may write the same target later. Check the order in the list (rank number) and the run order by scope; the later rule wins. |
 | A date is not reformatted                                               | Reformat date expects `YYYY-MM-DD` as input.                                                                                                                                                                                         |
 
 ## Related

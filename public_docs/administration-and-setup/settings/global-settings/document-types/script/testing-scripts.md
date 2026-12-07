@@ -2,6 +2,8 @@
 
 A script changes document data automatically. A faulty script can write wrong values into every document of a document type, so test every script before it runs on real documents. This is especially important in customer environments such as sandbox, demo and production.
 
+The script editor has no **Test** button. You test a script by processing real or test documents, as described below.
+
 ## How to test a script
 
 1. **Work in a test organization or a development environment first.** Do not try out a new script in production.
@@ -14,7 +16,7 @@ A script changes document data automatically. A faulty script can write wrong va
 
 ## Typical mistakes
 
-* A wrong **Trigger On** or **Execution order**: the script runs too early or too late, or after another script that overwrites its result.
+* A wrong **Trigger On** or **Execution order**: the script runs too early or too late, or after another script that overwrites its result. The execution order only sorts scripts with the same trigger.
 * A misspelled field name: `get_field_value` then returns the default value, and `set_field_value` creates a new field instead of filling the existing one. Check the technical field names on the [Fields](../fields/README.md) page.
 * A script that works on one document but fails on documents with an empty value: always test with empty values.
 

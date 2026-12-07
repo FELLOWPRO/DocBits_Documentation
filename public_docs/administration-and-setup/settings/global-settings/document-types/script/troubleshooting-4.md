@@ -10,7 +10,7 @@ Common reasons why a script does not do what you expect, and what to check. The 
 | Is the right version active? | Saving a draft does not activate it. In **Version History**, the version marked **ACTIVE** is the one that runs. |
 | Is it assigned to the right document type? | A script runs only for documents of the document type selected in the script. |
 | Is the trigger correct? | A script with `AFTER_FORMATTING` runs once per processing run and does not react to later edits by a user; for that, `ON_FIELD_CHANGE` is the trigger. See [Sample Scripts](scripting-in-docbits/sample-scripts/README.md#triggers). |
-| Does another script overwrite the result? | Scripts run in execution order. A script with a higher number can change a value again. Check the **Execution order** chips on the cards. |
+| Does another script overwrite the result? | Scripts with the same trigger run in execution order, and a script with a higher number can change a value again. Scripts with different triggers run in the order of the processing steps (for example **After Extraction** before **Before Validation**), whatever their numbers; **All** runs last. Check the trigger and **Execution order** chips on the cards. |
 
 ## The script runs, but the result is wrong or missing
 

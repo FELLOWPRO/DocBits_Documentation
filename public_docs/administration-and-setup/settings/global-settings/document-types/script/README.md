@@ -1,6 +1,6 @@
 # Skripte
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-de.png" alt="Skriptliste eines Dokumenttyps mit den Skriptkarten, Such- und Filterelementen und der Schaltfläche Neu"><figcaption><p>Die Skriptliste eines Dokumenttyps.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-de.png" alt="Skriptliste eines Dokumenttyps mit Skriptkarten (Ausführungsreihenfolge, Auslöser, Version, Schalter Aktiv), den Such-, Filter- und Sortierelementen und der Schaltfläche Neu"><figcaption><p>Die Skriptliste eines Dokumenttyps.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits-Dokumentskripte: individuelle Logik im Dokumenten-Workflow automatisieren

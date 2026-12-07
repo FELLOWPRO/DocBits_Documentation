@@ -39,7 +39,7 @@ Benutzerdefinierte Validierungsregeln werden **pro Dokumenttyp** eingeschaltet. 
 3. Öffnen Sie den Abschnitt **Benutzerdefinierte Validierungsregeln** und schalten Sie den Schalter ein.
 4. Klicken Sie auf **Validierungsregeln verwalten**, um die Regelliste zu öffnen.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-settings-rule-toggles-de.png" alt="Die Regelschalter in den zusätzlichen Einstellungen eines Dokumenttyps"><figcaption><p>Die Schalter für Manage Layouts, Custom Validation Rules und Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-de.png" alt="Die Regelschalter in den weiteren Einstellungen eines Dokumenttyps: Layouts verwalten, Benutzerdefinierte Validierungsregeln und Transformationsregeln"><figcaption><p>Die Schalter für Layouts verwalten, Benutzerdefinierte Validierungsregeln und Transformationsregeln</p></figcaption></figure>
 
 Ab sofort zeigt die Karte des Dokumenttyps zusätzlich einen Link **Validation Rules**.
 
@@ -53,11 +53,11 @@ Ab sofort zeigt die Karte des Dokumenttyps zusätzlich einen Link **Validation R
 
 **Document Types → (Dokumenttyp) → Validation Rules** listet jede Regel des Dokumenttyps auf.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-de.png" alt="Verwaltung benutzerdefinierter Validierungsregeln mit ausgeblendeten Konfigurationsnamen."><figcaption><p>Verwaltung benutzerdefinierter Validierungsregeln mit ausgeblendeten Konfigurationsnamen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-de.png" alt="Die Liste der benutzerdefinierten Validierungsregeln mit dem Filter Feldgruppe, den Schaltflächen Exportieren und Importieren und dem geöffneten Zeilenmenü einer Regel"><figcaption><p>Die Regelliste: Filter nach Ebene und Status, Exportieren und Importieren in der Werkzeugleiste und das Zeilenmenü einer Regel</p></figcaption></figure>
 
 Jede Karte zeigt Namen und Beschreibung der Regel sowie die Badges für ihre **Ebene** (Header / Line / Table / Field group), **Schwere** (Error / Warning), das **Feld**, an dem der Fehler angezeigt wird, und ihre **Quelle**. Mit dem Schalter rechts aktivieren oder deaktivieren Sie eine Regel, über das Menü **⋮** bearbeiten, duplizieren, exportieren oder löschen Sie sie. Filtern Sie die Liste nach Ebene (**All / Header / Line / Table / Field group**) und Status (**All / Active / Inactive**) oder durchsuchen Sie sie. Jede Karte zeigt außerdem, wer die Regel zuletzt und wann geändert hat. Der Schalter wird sofort gespeichert.
 
-Die Werkzeugleiste hat die Schaltflächen **Import** und **Export**. Export schreibt die Regeln des Dokumenttyps in eine Datei; Import liest eine solche Datei in denselben oder einen anderen Dokumenttyp bzw. eine andere Organisation ein. Das Menü **⋮** einer Regel bietet zudem **Export** für diese einzelne Regel. Prüfen Sie importierte Regeln mit **Test rule**, bevor Sie sich auf sie verlassen.
+Die Werkzeugleiste hat die Schaltflächen **Importieren** und **Exportieren**. Export schreibt die Regeln des Dokumenttyps in eine Datei; Import liest eine solche Datei in denselben oder einen anderen Dokumenttyp bzw. eine andere Organisation ein. Das Menü **⋮** einer Regel bietet zudem **Exportieren** für diese einzelne Regel. Prüfen Sie importierte Regeln mit **Testregel**, bevor Sie sich auf sie verlassen.
 
 ### System-Standardregeln, angepasste und benutzerdefinierte Regeln
 
@@ -84,22 +84,22 @@ DocBits liefert diese System-Standardregeln für den Dokumenttyp Rechnung mit (m
 
 ## Eine Regel erstellen
 
-Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rule** und **Save** befinden sich oben rechts. **Save** speichert die Regel und aktiviert sie sofort; schalten Sie sie in der Liste aus, wenn sie noch nicht laufen soll.
+Klicken Sie auf **Neue Regel**. Der Builder besteht aus drei Schritten. **Testregel** und **Speichern** befinden sich oben rechts. **Speichern** speichert die Regel und aktiviert sie sofort; schalten Sie sie in der Liste aus, wenn sie noch nicht laufen soll.
 
 ### Schritt 1: Name & Geltungsbereich
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1.png" alt="Schritt 1 des Validierungsregel-Builders für eine Kopffeld-Regel"><figcaption><p>Schritt 1 für eine Kopffeld-Regel</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-de.png" alt="Schritt 1 des Validierungsregel-Builders mit den vier Regelebenen Kopffeld, Tabellenzeile, Gesamte Tabelle und Feldgruppe"><figcaption><p>Schritt 1 für eine Kopffeld-Regel. Die vier Schaltflächen der Regelebene bestimmen, was die Regel sehen kann und wo der Fehler angezeigt wird.</p></figcaption></figure>
 
 | Einstellung | Was sie bewirkt |
 | --- | --- |
 | **Regelebene** | Worauf die Regel schaut und wo der Fehler angezeigt wird, siehe [Regelebenen](#regelebenen). |
 | **Schwere** | **FEHLER** markiert das Feld als ungültig und blockiert die Validierung, bis der Wert korrigiert ist. **Warnung** hält das Dokument ebenfalls an, der Benutzer kann die Warnung jedoch mit **Zur Kenntnis genommen** auf dem Validierungsbildschirm aufheben, ohne den Wert zu ändern. |
-| **Rule Name** | Wird in der Liste und für Administratoren angezeigt. Beschreiben Sie darin die Regel („Steuernummer des Lieferanten für deutsche Rechnungen erforderlich“). |
-| **Rule key** | Ein technischer Schlüssel, der aus dem Namen erzeugt wird. Er bleibt gleich, wenn Sie die Regel später umbenennen. Klicken Sie auf den Stift, um vor dem ersten Speichern einen eigenen Schlüssel zu wählen; danach ist er fest. |
+| **Regelname** | Wird in der Liste und für Administratoren angezeigt. Beschreiben Sie darin die Regel („Steuernummer des Lieferanten für deutsche Rechnungen erforderlich“). |
+| **Regelschlüssel** | Ein technischer Schlüssel, der aus dem Namen erzeugt wird. Er bleibt gleich, wenn Sie die Regel später umbenennen. Klicken Sie auf den Stift, um vor dem ersten Speichern einen eigenen Schlüssel zu wählen; danach ist er fest. |
 | **Beschreibung** | Optionale Erläuterung für andere Administratoren. |
 | **Name der Tabelle** | *Nur Tabellenzeile.* Die Tabelle, deren Zeilen geprüft werden, zum Beispiel `INVOICE_TABLE`. |
 | **Attach error to field / column** | Das Feld (bei Tabellenzeilen die Spalte), das den Fehler auf dem Validierungsbildschirm anzeigt. |
-| **Log execution** | Schreibt pro Auswertung einen Protokolleintrag, einschließlich der Begründung, warum die Regel galt oder nicht. Siehe [Regelausführungsprotokolle](rule-execution-logs.md). |
+| **Ausführung protokollieren** | Schreibt pro Auswertung einen Protokolleintrag, einschließlich der Begründung, warum die Regel galt oder nicht. Siehe [Regelausführungsprotokolle](rule-execution-logs.md). |
 
 #### Regelebenen
 
@@ -112,7 +112,9 @@ Klicken Sie auf **New rule**. Der Builder besteht aus drei Schritten. **Test rul
 
 **Gesamte Tabelle**-Regeln bieten nur die Prüfung **Formula**; die anderen Prüfungen sind auf dieser Ebene nicht verfügbar. Bei einer **Feldgruppen**-Regel zeigt Schritt 1 eine Auswahl **Field group** (die Regel wird mit dem Badge *Field group · Name* aufgelistet).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Schritt 1 für eine Tabellenzeilen-Regel"><figcaption><p>Eine Tabellenzeilen-Regel: die Tabelle und die Spalte, die den Fehler anzeigt</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-de.png" alt="Schritt 1 einer Feldgruppen-Regel mit der Auswahl Feldgruppe neben Regelname und Regelschlüssel"><figcaption><p>Schritt 1 einer Feldgruppen-Regel: Die Auswahl Feldgruppe ersetzt das Zielfeld. Sie ist leer, solange kein Layout des Dokumenttyps eine wiederholbare Feldgruppe hat.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-de.png" alt="Schritt 1 für eine Tabellenzeilen-Regel mit Tabellenname und der Spalte, die den Fehler anzeigt"><figcaption><p>Eine Tabellenzeilen-Regel: die Tabelle und die Spalte, die den Fehler anzeigt</p></figcaption></figure>
 
 ### Schritt 2: Applies when
 
@@ -130,7 +132,7 @@ Bedingungen werden ausführlich, mit jedem Feld, jedem Operator und jeder Vergle
 
 Wählen Sie eine Prüfung. Die Einstellungen unterhalb der Karten ändern sich je nach gewählter Prüfung.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-required.png" alt="Schritt 3 mit ausgewählter Prüfung Required"><figcaption><p>Die sieben Prüfungen. Required benötigt keine weiteren Einstellungen</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-de.png" alt="Schritt 3 des Regel-Builders mit den sieben Prüfungen Erforderlich, Formel, Muster, Reichweite, Vergleichsfelder, Zulässige Werte und Werteliste"><figcaption><p>Die sieben Prüfungen. Required (Erforderlich) benötigt keine weiteren Einstellungen</p></figcaption></figure>
 
 #### Required: Feld muss einen Wert haben
 
@@ -146,7 +148,7 @@ Verwenden Sie die Prüfung zusammen mit **Gilt, wenn**, um ein Feld **bedingt** 
 
 Ein arithmetischer Vergleich. Der Ausdruck enthält genau **einen** Vergleich (`==`, `!=`, `>`, `>=`, `<`, `<=`); beide Seiten können `+ - * /`, Zahlen, Klammern und Feldverweise verwenden.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula.png" alt="Eine Formula-Prüfung"><figcaption><p>Eine Formel über die ganze Tabelle mit Toleranz und Platzhaltern in der Meldung</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-de.png" alt="Eine Regel der Ebene Gesamte Tabelle mit der Prüfung Formel, einer Toleranz und Platzhaltern in der Fehlermeldung"><figcaption><p>Eine Formel über die ganze Tabelle mit Toleranz und Platzhaltern in der Meldung. Regeln der Ebene Gesamte Tabelle bieten nur die Prüfung Formula.</p></figcaption></figure>
 
 * Klicken Sie auf die Chips unter dem Ausdruck, um Funktionen und Feldpräfixe einzufügen: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Während Sie einen Feldnamen eingeben, öffnet sich eine Liste passender Felder.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` arbeiten über alle Zeilen und stehen nur auf der Ebene **Gesamte Tabelle** zur Verfügung. `count()` zählt die Zeilen, in denen die Spalte gefüllt ist.
@@ -185,7 +187,7 @@ Der Wert muss eine Zahl zwischen **Minimum** und **Maximum** sein (beide eingesc
 
 Die Grenzen selbst werden als einfache Zahlen eingegeben: ein optionales Vorzeichen und Ziffern, wobei ein Komma als Dezimaltrennzeichen akzeptiert wird (`0,5`). Tausendertrennzeichen, Exponenten und Wörter werden beim Speichern abgelehnt, mit dem Hinweis, dass die Grenze keine Zahl ist. Tragen Sie mindestens eine Grenze ein, denn ein Bereich ohne Minimum und Maximum wird nicht gespeichert, und halten Sie das Minimum gleich oder kleiner als das Maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-check-range.png" alt="Eine Range-Prüfung"><figcaption><p>Range nur mit Minimum: Mengen müssen mindestens 0.01 betragen</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-de.png" alt="Eine Tabellenzeilen-Regel mit der Prüfung Reichweite und einem Minimum von 0,01"><figcaption><p>Reichweite nur mit Minimum: Mengen müssen mindestens 0,01 betragen</p></figcaption></figure>
 
 #### Compare fields: z. B. Fälligkeitsdatum ≥ Rechnungsdatum
 
@@ -220,7 +222,7 @@ Mit Ausnahme von **Required** **bestehen** alle Prüfungen, **wenn der Wert leer
 
 ## Regel testen
 
-Klicken Sie auf **Test rule**, um die aktuelle Version der Regel, ob gespeichert oder nicht, an einem Dokument auszuführen. Geben Sie eine **Dokument-ID** ein oder wechseln Sie zu **Nach Dokument-JSON** und fügen Sie extrahierte Daten ein. **Es wird nichts gespeichert**, und das Dokument wird nicht verändert.
+Klicken Sie auf **Testregel**, um die aktuelle Version der Regel, ob gespeichert oder nicht, an einem Dokument auszuführen. Geben Sie eine **Dokument-ID** ein oder wechseln Sie zu **Nach Dokument-JSON** und fügen Sie extrahierte Daten ein. **Es wird nichts gespeichert**, und das Dokument wird nicht verändert.
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-test-dialog.png" alt="Der Test-rule-Dialog"><figcaption><p>Test rule: die Regel an einem echten Dokument oder an eingefügten JSON-Daten prüfen</p></figcaption></figure>
 
@@ -232,9 +234,9 @@ Das Ergebnis ist eines von drei Resultaten:
 | **Regelung verabschiedet** | Die Bedingung traf zu und die Prüfung wurde bestanden. Tabellenzeilen-Regeln zeigen das Ergebnis pro Zeile („4 of 4 checked rows passed“). |
 | **Regel übersprungen – Geltungsbereich nicht erfüllt** | Die Bedingung *Applies when* war für dieses Dokument falsch, daher wurde nichts geprüft und kein Fehler ausgelöst. |
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-result.png" alt="Test rule: Regel fehlgeschlagen"><figcaption><p>Die deutsche Rechnung hat keine Steuernummer des Lieferanten: Die Regel schlägt mit der konfigurierten Meldung fehl</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-de.png" alt="Der Dialog Testregel mit dem Ergebnis Regel fehlgeschlagen und der konfigurierten Fehlermeldung"><figcaption><p>Das Testdokument hat keine Bestellnummer: Die Regel schlägt fehl und zeigt die konfigurierte Meldung.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: Regel übersprungen"><figcaption><p>Dieselbe Regel mit auf 1000 erhöhtem Schwellenwert: Die Rechnung (469.18) liegt nicht im Geltungsbereich, daher wird die Regel übersprungen</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-de.png" alt="Der Dialog Testregel mit dem Ergebnis Regel übersprungen, Geltungsbereich nicht erfüllt"><figcaption><p>Die Bedingung Gilt, wenn trifft auf das Testdokument nicht zu: Die Regel wird übersprungen und es wird kein Fehler ausgelöst.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: Ergebnisse pro Zeile"><figcaption><p>Eine Tabellenzeilen-Regel meldet jede geprüfte Zeile</p></figcaption></figure>
 
@@ -263,9 +265,9 @@ Die Schaltfläche **Zur Kenntnis genommen** steht für Kopffelder zur Verfügung
 
 ## Protokolle <a id="logs"></a>
 
-Schalten Sie **Log execution** in einer Regel ein, um ihre Auswertungen aufzuzeichnen. Die Option ist standardmäßig aus. Jede Auswertung erscheint dann unter **Document Types → (Dokumenttyp) → Logs**, mit dem Ergebnis (**passed**, **failed** oder **skipped**), dem Dokument und der Bedingungsverfolgung, die erklärt, warum. Dieselbe Seite zeigt auch die Protokolle der Transformations- und Layout-Auswahlregeln.
+Schalten Sie **Ausführung protokollieren** in einer Regel ein, um ihre Auswertungen aufzuzeichnen. Die Option ist standardmäßig aus. Jede Auswertung erscheint dann unter **Document Types → (Dokumenttyp) → Logs**, mit dem Ergebnis (**passed**, **failed** oder **skipped**), dem Dokument und der Bedingungsverfolgung, die erklärt, warum. Dieselbe Seite zeigt auch die Protokolle der Transformations- und Layout-Auswahlregeln.
 
-Suchen Sie nach Regelschlüssel, Regel-ID oder Dokument und grenzen Sie die Liste nach Regeltyp, Ergebnis, Ausführung und Datumsbereich ein. Die Filter, die Spalten, die Eintragsdetails und die Hinweise zum Tabellenwachstum finden Sie unter [Regelausführungsprotokolle](rule-execution-logs.md). Schalten Sie **Log execution** wieder aus, wenn Sie die Analyse der Regel abgeschlossen haben.
+Suchen Sie nach Regelschlüssel, Regel-ID oder Dokument und grenzen Sie die Liste nach Regeltyp, Ergebnis, Ausführung und Datumsbereich ein. Die Filter, die Spalten, die Eintragsdetails und die Hinweise zum Tabellenwachstum finden Sie unter [Regelausführungsprotokolle](rule-execution-logs.md). Schalten Sie **Ausführung protokollieren** wieder aus, wenn Sie die Analyse der Regel abgeschlossen haben.
 
 ## Rezepte
 
@@ -313,7 +315,7 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 
 | Symptom | Was zu prüfen ist |
 | --- | --- |
-| Die Regel löst nie einen Fehler aus | Ist die Funktion für den Dokumenttyp aktiviert und die Regel **aktiv**? Führen Sie **Test rule** am Dokument aus: „skipped“ bedeutet, dass *Applies when* falsch war. |
+| Die Regel löst nie einen Fehler aus | Ist die Funktion für den Dokumenttyp aktiviert und die Regel **aktiv**? Führen Sie **Testregel** am Dokument aus: „skipped“ bedeutet, dass *Applies when* falsch war. |
 | Ein leeres Feld wird nicht gemeldet | Nur **Required** meldet leere Werte. Fügen Sie eine Required-Regel hinzu. |
 | Die Zeilenbetragsprüfungen laufen nicht | Die System-Standardregeln `line_total_math*` sind standardmäßig inaktiv. Aktivieren Sie die passende oder legen Sie eine Formula-Regel an (Rezept 5). Die Summenprüfung ist eine aktive System-Standardregel. |
 | Eine geänderte Regel hat keine Wirkung auf ein Dokument | Dokumente werden beim nächsten Speichern erneut geprüft. Speichern Sie das Dokument oder verarbeiten Sie es erneut. |

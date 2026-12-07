@@ -25,11 +25,13 @@ Der Link **Logs** erscheint auf der Karte nur, wenn für den Dokumenttyp mindest
 
 Administratoren haben einen zweiten Zugang vom **Dashboard** aus. Die Zeilenaktion **Regelausführungsprotokolle** eines Dokuments öffnet dieselbe Liste in einem Vollbilddialog. Dokument und Dokumenttyp sind bereits ausgefüllt, die Suche ist auf **Document** und der Regeltyp auf **Validation** gestellt; ändern Sie den Regeltyp, um die anderen Regeln für dasselbe Dokument zu sehen. Die Aktion wird nur angezeigt, wenn für den Dokumenttyp eine der Regelfunktionen aktiv ist.
 
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207-de.png" alt="Der Dialog Regelausführungsprotokolle, aus einem Dokument im Dashboard geöffnet, mit ausgefüllten Filtern"><figcaption><p>Dieselbe Liste als Vollbilddialog, geöffnet über die Zeilenaktion Regelausführungsprotokolle im Dashboard.</p></figcaption></figure>
+
 Die Seite ist schreibgeschützt. Sie erlaubt weder, Einträge zu exportieren, noch sie zu ändern oder zu löschen.
 
 ## Suchen und filtern
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-de.png" alt="Die Seite Regelausführungsprotokolle mit den Suchfiltern Finden durch, Regeltyp, Ergebnis, Ausgeführt, Von Datum und Miteinander ausgehen über der Tabelle der Protokolleinträge"><figcaption><p>Die Seite Regelausführungsprotokolle: oben die Filter, darunter eine Zeile pro Auswertung. Solange nicht gesucht wurde, nennt die Tabelle, was einzugeben ist.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-de.png" alt="Die Seite Regelausführungsprotokolle mit den Suchfiltern Finden durch, Regeltyp, Ergebnis, Ausgeführt, Von Datum und Miteinander ausgehen über der Tabelle der Protokolleinträge"><figcaption><p>Die Seite Regelausführungsprotokolle: oben die Filter, darunter eine Zeile pro Auswertung. Solange nicht gesucht wurde, nennt die Tabelle, was einzugeben ist.</p></figcaption></figure>
 
 Der Kopf zeigt den Titel, den Dokumenttyp und nach einer gültigen Suche die Anzahl der Protokolleinträge. Die Aktualisieren-Schaltfläche lädt die Liste neu.
 

@@ -58,13 +58,15 @@ Transformationsregeln werden **pro Dokumenttyp** von einem **Organisationsadmini
 2. Klicken Sie auf der Karte des Dokumentstyps auf das **settings**-Symbol (Zahnrad).
 3. Öffnen Sie **Transformation Rules** und aktivieren Sie den Schalter (er ist aus, bis Sie ihn einschalten). Klicken Sie auf **Manage transformation rules**, um die Liste zu öffnen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>Der Schalter Transformation Rules in den zusätzlichen Einstellungen eines Dokumentstyps</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-de.png" alt="Die Regelschalter in den weiteren Einstellungen eines Dokumenttyps, darunter Transformationsregeln"><figcaption><p>Der Schalter Transformationsregeln in den weiteren Einstellungen eines Dokumenttyps</p></figcaption></figure>
 
 Die Karte des Dokumentstyps zeigt nun einen Link **Transformation Rules** und einen Link **Logs** für die Ausführungsprotokolle.
 
 ## Die Regelliste
 
 Die Liste zeigt alle Regeln des Dokumenttyps, sortiert nach **Priorität** und danach nach Name. Das ist **nicht** die Reihenfolge, in der die Regeln laufen: Bei der Verarbeitung eines Dokuments kommt zuerst der Geltungsbereich (siehe [Wann Regeln laufen](#wann-regeln-laufen)); die Priorität entscheidet nur über die Reihenfolge innerhalb eines Geltungsbereichs.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-de.png" alt="Die Liste der Transformationsregeln mit Rangnummern, Geltungsbereich-Filtern, den Schaltflächen Exportieren und Importieren und dem geöffneten Zeilenmenü einer Regel"><figcaption><p>Die Regelliste: Rang, Geltungsbereich-Chips und Filter oben, Exportieren und Importieren in der Werkzeugleiste und das Zeilenmenü einer Regel.</p></figcaption></figure>
 
 ### Was eine Regelkarte zeigt
 
@@ -75,7 +77,7 @@ Die Liste zeigt alle Regeln des Dokumenttyps, sortiert nach **Priorität** und d
 * Einen Schalter **Active**. Das Ausschalten einer Regel behält sie, verhindert aber, dass sie läuft. Wenn Sie eine **System default**-Regel ein- oder ausschalten, entsteht Ihre eigene Kopie davon.
 * Ein Menü **⋮** mit **Customize** (System-default-Regeln), **Duplicate**, **Reset to default** (angepasste Systemregeln) und **Delete**.
 
-Über der Liste können Sie suchen, nach Geltungsbereich (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) und nach **Active / Inactive** filtern sowie **Export**, **Import** und **New rule** verwenden.
+Über der Liste können Sie suchen, nach Geltungsbereich (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) und nach **Active / Inactive** filtern sowie **Exportieren**, **Importieren** und **Neue Regel** verwenden.
 
 Regeln stammen wie bei den Validation Rules aus drei Quellen, die in drei Farben mit einer Legende dargestellt werden: **System default**-Regeln, die mit DocBits ausgeliefert werden (verwenden Sie **Customize**, um eine bearbeitbare Kopie zu erhalten), **Customized** Systemregeln (**Reset to default** stellt das Original wieder her) und **Custom** Regeln, die Sie selbst erstellt haben.
 
@@ -87,18 +89,20 @@ Nutzen Sie die Reihenfolge bewusst, wenn zwei Regeln dasselbe Ziel schreiben (si
 
 ### Regeln exportieren und importieren
 
-**Export** öffnet eine Auswahl, in der Sie die zu exportierenden Regeln wählen; DocBits lädt sie als eine JSON-Datei herunter (`transformation_rules_<Dokumenttyp>_<Datum>.json`). **Import** nimmt eine solche Datei per Drag-and-drop oder Dateiauswahl entgegen. Existiert bereits eine Regel mit demselben Key, wählen Sie, wie der Konflikt behandelt wird:
+**Exportieren** öffnet eine Auswahl, in der Sie die zu exportierenden Regeln wählen; DocBits lädt sie als eine JSON-Datei herunter (`transformation_rules_<Dokumenttyp>_<Datum>.json`). **Importieren** nimmt eine solche Datei per Drag-and-drop oder Dateiauswahl entgegen. Existiert bereits eine Regel mit demselben Key, wählen Sie, wie der Konflikt behandelt wird:
 
 * **Skip**: Die vorhandene Regel bleibt, die importierte wird ignoriert.
 * **Rename**: Die Regel wird unter einem neuen Key neben der vorhandenen importiert.
 
 Nach dem Import zeigt eine Ergebnisliste für jede Regel, ob sie **created**, **revived**, **renamed**, **skipped** oder **failed** ist. Mit Export und Import verschieben Sie Regeln zwischen Dokumenttypen oder Umgebungen. Prüfen Sie importierte Regeln in der Live-Vorschau, bevor Sie sich auf sie verlassen.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-de.png" alt="Die Exportauswahl der Transformationsregeln zum Auswählen der zu exportierenden Regeln"><figcaption><p>Die Exportauswahl: Wählen Sie die Regeln, die in die JSON-Datei kommen.</p></figcaption></figure>
+
 ## Eine Regel erstellen
 
-Klicken Sie auf **New rule**. Der Editor hat links drei Schritte und rechts eine **Live preview**. Oben fasst er die Regel während des Erstellens in einem Satz zusammen.
+Klicken Sie auf **Neue Regel**. Der Editor hat links drei Schritte und rechts eine **Live preview**. Oben fasst er die Regel während des Erstellens in einem Satz zusammen.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Die Karten für den Geltungsbereich im Regeleditor (Header field, Table rows, Table column und Routing; die Karte Field group ist in diesem älteren Screenshot nicht zu sehen)."><figcaption><p>Die Karten für den Geltungsbereich im Regeleditor. In der aktuellen Version folgt nach <strong>Table column</strong> eine fünfte Karte, <strong>Field group</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-de.png" alt="Die Karten für den Geltungsbereich im Regeleditor: Kopffeld, Tabellenzeilen, Tabellenspalte, Feldgruppe und Routing"><figcaption><p>Die fünf Karten für den Geltungsbereich im Regeleditor: Header field, Table rows, Table column, Field group und Routing.</p></figcaption></figure>
 
 ### Schritt 1 — Was & wo
 
@@ -112,7 +116,9 @@ Klicken Sie auf **New rule**. Der Editor hat links drei Schritte und rechts eine
 | **Field group**  | ein Feld innerhalb einer wiederholbaren Gruppe des Layouts (Untergruppe) | eine Field group und das Feld darin; die Quelle kann ein anderes Feld derselben Gruppe sein | einmal je Kopie der Gruppe |
 | **Routing**      | ein Attribut des Dokuments — derzeit die Unterorganisation | _sub-organisation_                                  | einmal pro Dokument |
 
-Bei **Field group** wählen Sie außerdem die Gruppe unter **Field group**; die Auswahl ist leer, wenn kein Layout des Dokumenttyps eine wiederholbare Gruppe hat. Geben Sie dann den **Rule Name** ein (der **Rule key** wird daraus erzeugt), wählen Sie **Target field** / **Table name** / **Target column** und optional eine **Description**. **Log execution** schreibt einen Protokolleintrag pro Anwendung — nützlich, solange Sie eine Regel abstimmen.
+Bei **Field group** wählen Sie außerdem die Gruppe unter **Field group**; die Auswahl ist leer, wenn kein Layout des Dokumenttyps eine wiederholbare Gruppe hat. Geben Sie dann den **Regelname** ein (der **Regelschlüssel** wird daraus erzeugt), wählen Sie **Target field** / **Table name** / **Target column** und optional eine **Description**. **Log execution** schreibt einen Protokolleintrag pro Anwendung — nützlich, solange Sie eine Regel abstimmen.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-de.png" alt="Schritt 1 einer Transformationsregel mit gewähltem Geltungsbereich Feldgruppe und der Auswahl Feldgruppe"><figcaption><p>Schritt 1 mit dem Geltungsbereich Feldgruppe: erst die Gruppe wählen, dann das Zielfeld darin.</p></figcaption></figure>
 
 ### Schritt 2 — Wann sie läuft
 
@@ -138,7 +144,7 @@ Zwei Optionen steuern, wie oft die Regel angewendet wird:
 
 In den folgenden Beispielen markiert `·` ein Leerzeichen, damit führende, abschließende und wiederholte Leerzeichen sichtbar bleiben. Geben Sie in DocBits ein echtes Leerzeichen ein, nicht das Symbol `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Alle Schritte, nach Zweck gruppiert</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-de.png" alt="Das Schrittmenü des Regel-Builders mit allen Schritten, nach Zweck gruppiert"><figcaption><p>Alle Schritte, nach Zweck gruppiert</p></figcaption></figure>
 
 | Schritt            | Einstellungen                                                                             | Beispiel Eingabe → Ausgabe                                                                 |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -187,7 +193,7 @@ Die Live-Vorschau führt die Regel während des Erstellens auf einem Beispiel au
 
 Trim entfernt Leerraum an den Enden; Leerzeichen zwischen Wörtern werden nicht zusammengefasst. Geben Sie bei Find & replace in **Replace with** ein tatsächliches Leerzeichen ein.
 
-Während Sie die Vorschau verwenden, wird nichts gespeichert. Klicken Sie auf **Save**, um die Regel zu speichern.
+Während Sie die Vorschau verwenden, wird nichts gespeichert. Klicken Sie auf **Speichern**, um die Regel zu speichern.
 
 ## Beispiele
 

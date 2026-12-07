@@ -40,7 +40,7 @@ The page has three buttons at the top:
 * **Save Rules** saves your changes to the draft you are editing.
 * **Configure Versioning** opens the version history. See [Versions and drafts](purchase-order-matching-rules.md#versions-and-drafts).
 
-Below the buttons a **Read Only** notice appears when you look at a published version: _This is a published version and cannot be edited. Clone as draft to make changes._ Below that come the **Global Settings (Base Rules)** card and the **Rules List**. Select a rule in the list to configure it in the **Rule Configuration** area under the list.
+Below the buttons a **Read Only** notice appears when you look at a published version: _This is a published version and cannot be edited. Clone as draft to make changes._ Below that come the **Global Settings (Base Rules)** card and the **Rules List**. Select a rule in the list to configure it in the **Rule Configuration** area under the list. Each rule row has an **Active** switch and a row menu with **Duplicate** and **Delete**. The close buttons above the side panels (**Hide Images**, **Hide Comparison Images**) hide the sample document images next to the rule configuration, so that the configuration gets the full width.
 
 ***
 
@@ -132,7 +132,8 @@ This is the core definition of the rule's logic, specifying which fields must al
    * **Extracted Table Columns:** The corresponding field extracted or parsed from the incoming document (Invoice/Order Confirmation) (e.g., `POSITION`).
 2. **Comparison Type:** Defines the nature of the required match (a text comparison requires an exact character-for-character match; a numerical comparison compares numbers and can use a tolerance).
 3. **Allow Tolerance:** For numerical fields (quantity, price), activating this option instructs the system to apply the Global Standard Tolerance defined earlier. If this is _not_ enabled for a numerical field, the values must match exactly.
-4. **Ignore in Manual Match:** If checked, this criterion is relaxed during manual intervention. This is useful for fields like descriptions or internal references that may vary slightly, allowing the user to override minor non-critical mismatches.
+4. **Allow Mismatch:** A switch per column row, with an information icon that explains it in the product. It relaxes the comparison for this column. It cannot be switched on for item identifier columns or for the aggregate match strategies (**aggregate** and **aggregate within tolerance**), because those define which lines belong together.
+5. **Ignore in Manual Match:** If checked, this criterion is relaxed during manual intervention. This is useful for fields like descriptions or internal references that may vary slightly, allowing the user to override minor non-critical mismatches.
 
 **Which columns can be compared**
 
@@ -244,4 +245,4 @@ The matching rules are versioned. You can only edit a **draft**, and a published
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history.png" alt="The version history with draft, approved and active versions"><figcaption><p>The Version History with all versions of the rule set.</p></figcaption></figure>
 
-Each version shows its number, the date and time and its status, for example **Draft** or **Approved**. The menu on a version offers the actions for it. To change the default rule set, clone it first: open **Configure Versioning** and choose **Clone as draft** from the card options of the version. Edit the draft, click **Apply** on each rule you changed and **Save Rules**. The changed rules take effect when the version is activated.
+Each version shows its number, the date and time and its status, for example **Draft** or **Approved**. The menu on a version offers **Approve**, **Activate** or **Deactivate**, **Clone as draft**, **Reset to Default** and, where allowed, **Delete**. To change the default rule set, clone it first: open **Configure Versioning** and choose **Clone as draft** from the card options of the version. Edit the draft, click **Apply** on each rule you changed and **Save Rules**. The changed rules take effect when the version is activated.

@@ -4,7 +4,7 @@ Tolerances decide how far an invoice may differ from the purchase order before D
 
 ## When these tolerances apply
 
-These values are used when the document type attribute `CUSTOM_RANGE_FOR_PO_TOLERANCE` is on. In that case the unit price and quantity tolerances come from the document type settings on this page and not from the rule set. Otherwise the tolerance of the matching rules applies. See [Purchase Order Matching Rules](purchase-order-matching-rules.md), which also shows a note on the rule diagram when the document type settings are in use.
+These values are used when the switch **PO Tolerance Setting** is on. In that case the unit price and quantity tolerances come from the document type settings on this page and not from the rule set. Otherwise the tolerance of the matching rules applies. See [Purchase Order Matching Rules](purchase-order-matching-rules.md), which also shows a note on the rule diagram when the document type settings are in use.
 
 ## **Setting to configure Purchase Order Tolerances**
 
@@ -27,7 +27,7 @@ Tolerances work in both directions: the invoice value may be higher or lower tha
      * One field for the **Quantity Tolerance Amount**.
      * One field for the **Unit Price Tolerance Amount**.
    * Behind each field, there is a dropdown menu where you can select the tolerance type:
-     * **Percent:** a percentage of the purchase order value.
+     * **Percent:** a percentage of the purchase order value. The page accepts a percentage from 1 to 100 and shows an error outside that range.
      * **Value:** a fixed amount by which the value can differ. For the quantity this is a number of units, for the unit price an amount in the currency of the purchase order.
 
 <figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Quantity and unit price tolerance, each with an amount and a type (Percent or Value).</p></figcaption></figure>

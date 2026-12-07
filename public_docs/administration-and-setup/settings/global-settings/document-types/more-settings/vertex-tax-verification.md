@@ -51,7 +51,7 @@ Then add an export configuration of type **Vertex** for the document type (**Set
 
 The fields that users see on the verification screen are designed per document type.
 
-1. Open **Settings** → **Document Types**, select the document type and click **More Settings**.
+1. Open **Settings** → **Document Processing** → **Document Types**, select the document type and click the gear icon (**More Settings**).
 2. Open the **Vertex Tax Verification** card and click **Design Vertex Tax Verification**.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-805-vertex-tax-verification-en-20261101.png" alt="The Vertex Tax Verification card in the document type settings"><figcaption><p>Current English Invoice More Settings card with Design Vertex Tax Verification.</p></figcaption></figure>

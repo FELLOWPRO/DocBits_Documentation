@@ -290,7 +290,7 @@ Table rules and column rules change what the PO matcher sees:
 
 ## Logs
 
-With **Log execution** on, every application of the rule is written to **Document Types → (document type) → Logs**, with the outcome (applied, no change, skipped), the document and — for skipped rules — the condition trace that explains why. See [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+With **Log execution** on, every application of the rule is written to **Document Types → (document type) → Logs**, with the outcome (applied, no change, skipped), the document and — for skipped rules — the condition trace that explains why. See [Rule Execution Logs](../rule-execution-logs.md) and [Read the condition trace](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
 
 ## Best practices
 

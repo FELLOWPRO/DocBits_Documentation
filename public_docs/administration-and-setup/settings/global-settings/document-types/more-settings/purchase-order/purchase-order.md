@@ -31,6 +31,10 @@ Which quantity from the purchase order the match compares against depends on **P
 * **PO match server side off** — a **Match quantity** dropdown sits next to the **Purchase Order** switch. Choose **Quantity**, **Received Quantity** or **Received Delivery Open Quantity**. DocBits matches with its built-in matcher and compares the selected quantity.
 * **PO match server side on** — the matching runs with the rule set of the document type, and **Match quantity** is part of those rules. The header row of the section then shows the **Configure PO matching rules** link, which opens the rules. See [Purchase Order Matching Rules](purchase-order-matching-rules.md).
 
+### Matchable PO lines only
+
+The switch **Matchable PO lines only** loads only the purchase order lines that can still be matched. Users can show all lines on the PO matching screen. It appears when **Purchase Order** and **PO match server side** are on. It has no effect while **Export non-matched PO lines** or **Allow pre-payment before goods receipt** is on, because those need every purchase order line; the settings page shows a note in that case.
+
 ### Pre-payment before goods receipt
 
 Some invoices arrive before the goods. To match such an invoice against the ordered quantity instead of the received one, switch on **Allow pre-payment before goods receipt** in the same section.

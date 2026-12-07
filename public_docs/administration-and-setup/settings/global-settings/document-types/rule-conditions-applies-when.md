@@ -237,11 +237,11 @@ Each feature lets you try a condition before relying on it:
 
 ### Read the condition trace in the logs
 
-Switch on **Log execution** in a rule. Every evaluation is then written to **Document Types → (document type) → Logs**. Open an entry: under **Log details** each condition line is listed with the value the rule expected, the value the document actually had and whether the line passed.
+Switch on **Log execution** in a rule. Every evaluation is then written to **Document Types → (document type) → Logs**, see [Rule Execution Logs](rule-execution-logs.md). Open an entry: **Log Details** shows the record as JSON. In the `conditions` list each condition line has its operator, the field, the value the rule expected, the value the document actually had and whether the line passed.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="A log entry with the condition trace"><figcaption><p>The log entry explains why the rule was skipped: the rule expected <code>abcd</code>, the document had <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="The details of a log entry of a skipped transformation rule, with the condition trace in the Log Details"><figcaption><p>The log entry explains why the rule was skipped: the rule expected <code>abcd</code>, the document had <code>911892112</code></p></figcaption></figure>
 
-The logs can be searched by **Rule key**, **Rule ID** or **Document**, and filtered by rule type, outcome and date. Switch **Log execution** off again when you are done — it writes one entry per evaluation, and rules run on every save.
+The logs can be searched by **Rule key**, **Rule ID** or **Document**, and filtered by rule type, outcome and date. Switch **Log execution** off again when you are done — it writes one entry per evaluation (for rules that run per table row, possibly one per row), and the log table keeps growing.
 
 ## Common mistakes
 

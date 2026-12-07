@@ -163,7 +163,7 @@
       * [Users](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/README.md)
         * [Modifying User Details](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/modifying-user-details.md)
         * [Admin Privileges](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)
-        * [Login Analytics](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/login-analytics.md)
+        * [Sign-ins (Activity & Audit)](administration-and-setup/settings/global-settings/groups-users-and-permissions/users/login-analytics.md)
       * [Sub-Organizations](administration-and-setup/settings/global-settings/groups-users-and-permissions/sub-organizations/README.md)
       * [Groups and Permissions](administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/README.md)
         * [Activating Permissions](administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/activating-permissions.md)

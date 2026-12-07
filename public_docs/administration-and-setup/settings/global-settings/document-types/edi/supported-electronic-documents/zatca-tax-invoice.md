@@ -4,33 +4,33 @@ description: Prise en charge du document électronique ZATCA TAX INVOICE dans Do
 
 # 🇸🇦 ZATCA TAX INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Arabie saoudite](saudi-arabia.md). Ces libellés décrivent des processus et variantes de facture différents. L’analyse du fichier ne prouve ni la signature, ni la validation fiscale, ni la déclaration via ZATCA.
+La ZATCA est l’autorité fiscale de l’Arabie saoudite (Zakat, Tax and Customs Authority). DocBits lit, affiche en aperçu et fait correspondre les fichiers XML UBL 2.1 de la ZATCA. Il ne signe pas les factures, ne les fait pas valider par la ZATCA et ne les lui déclare pas ; ces étapes restent du ressort du système de l’émetteur. Pour les quatre libellés ZATCA et la vérification de la configuration, consultez le guide du pays : [Arabie saoudite](saudi-arabia.md).
 {% endhint %}
 
-| Propriété              | Valeur                     |
-| ---------------------- | -------------------------- |
-| **Pays / Région**      | Saudi Arabia               |
-| **Types de documents** | Standard Tax Invoice       |
-| **Format**             | UBL 2.1 XML                |
-| **Norme**              | ZATCA Standard Tax Invoice |
+| Propriété | Valeur |
+| --- | --- |
+| **Pays / Région** | Arabie saoudite |
+| **Types de documents** | Facture fiscale standard |
+| **Format** | UBL 2.1 XML |
+| **Norme** | ZATCA Standard Tax Invoice |
 
-ZATCA Tax Invoice est le format de facture fiscale B2B standard du système saoudien de facturation électronique. Il exige l'identification complète de l'acheteur et du vendeur (y compris les numéros d'immatriculation à la TVA), des lignes de détail avec calcul de la TVA, et doit être validé (cleared) par la plateforme ZATCA avant d'être transmis à l'acheteur.
+ZATCA Tax Invoice est la facture fiscale standard interentreprises (B2B) du système saoudien de facturation électronique. Elle exige l’identification complète de l’acheteur et du vendeur (y compris les numéros d’immatriculation à la TVA) ainsi que des lignes détaillées avec le calcul de la TVA. L’émetteur doit la faire valider par la plateforme de la ZATCA avant de la communiquer à l’acheteur.
+
+Les factures simplifiées aux particuliers utilisent à la place [ZATCA SIMPLIFIED](zatca-simplified.md).
 
 ## Statut de prise en charge
 
-| Composant             | Statut      |
-| --------------------- | ----------- |
-| Aperçu                | ✅ Supported |
-| Extraction des champs | ✅ Supported |
-| Transformation        | ✅ Supported |
+| Composant | Statut |
+| --- | --- |
+| Aperçu | ✅ Pris en charge |
+| Extraction des champs | ✅ Pris en charge |
+| Transformation | ✅ Pris en charge |
 
-## Aperçu par défaut
+## Voir aussi
 
-<figure><img src="../../../../../../.gitbook/assets/zatca-tax-invoice-preview.png" alt="Aperçu de la facture ZATCA Tax Invoice dans DocBits"><figcaption><p>Aperçu DocBits par défaut pour une facture ZATCA Tax Invoice d'Arabie saoudite</p></figcaption></figure>
-
-## Pages liées
-
+* [ZATCA FATOORAH](zatca-fatoorah.md)
+* [ZATCA REPORTING](zatca-reporting.md)
+* [ZATCA SIMPLIFIED](zatca-simplified.md)
+* [Guide du pays Arabie saoudite](saudi-arabia.md)
 * [Documents électroniques pris en charge](./)

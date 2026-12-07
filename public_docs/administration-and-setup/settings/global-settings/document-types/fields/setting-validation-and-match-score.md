@@ -1,25 +1,34 @@
 # Paramétrage de la validation et du score de correspondance
 
-Dans **Champs**, vous pouvez définir les seuils de validation et de reconnaissance d'un type de document. Cette page utilise **Facture** dans une organisation de test de la documentation. Elle explique la case à cocher **VALIDATION DE LA FORCE** et les contrôles **SCORE DU MATCH** actuels.
+**Validation forcée**, **OCR** et **Score de correspondance** déterminent quand la valeur d’un champ nécessite l’attention d’une personne. Ce sont des paramètres distincts, définissables pour chaque champ d’un type de document.
 
-## Ouvrir les paramètres des champs
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez **Champs** sur la carte du type de document et utilisez **Recherche par nom** pour trouver un champ, par exemple `invoice_id` (affiché comme **Numéro de facture**). Cliquez sur **Enregistrer les paramètres** après chaque modification.
 
-1. Allez dans **Paramètres → Types De Documents → Facture → Champs**.
-2. Utilisez **Recherche par nom** pour trouver un champ, par exemple `invoice_number` (affiché comme **Numéro de la facture**).
-3. Vérifiez la ligne du champ avant de modifier un paramètre. **REQUIS**, **Lecture Seule**, **Masqué** et **VALIDATION DE LA FORCE** sont des cases à cocher indépendantes.
+<figure><img src="../../../../../.gitbook/assets/dbdc-676-fields-overview-fr-20261011.png" alt="Paramètres de champs avec des colonnes distinctes pour la validation forcée, l’OCR et le score de correspondance."><figcaption><p>La validation forcée, l’OCR et le score de correspondance sont des colonnes distinctes dans la ligne du champ.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-676-fields-overview-fr-20261011.png" alt="Page Champs de la Sandbox en français montrant les PARAMÈTRES DE RECONNAISSANCE, les contrôles OCR et SCORE DU MATCH, les colonnes de champs et Enregistrer les paramètres"><figcaption><p>Les contrôles de reconnaissance apparaissent au-dessus de la liste des champs.</p></figcaption></figure>
+## Validation forcée
 
-## VALIDATION DE LA FORCE (Force Validation)
+Lorsque la **Validation forcée** est activée, un utilisateur doit confirmer la valeur du champ dans l’écran de validation. Jusque-là, le champ est signalé comme « requiert une validation » et le document n’est pas prêt. Utilisez-la pour les valeurs dont une erreur coûte cher, comme les montants ou les coordonnées bancaires.
 
-Cochez **VALIDATION DE LA FORCE** dans la ligne du champ pour appliquer une validation plus stricte à ce champ. La case à cocher est indépendante de **REQUIS** : marquer un champ comme requis ne coche pas VALIDATION DE LA FORCE automatiquement. La case à cocher peut être indisponible lorsque un champ est masqué ou en lecture seule. Cliquez sur **Enregistrer les paramètres** après avoir modifié la configuration du champ.
+* Elle est distincte de **Obligatoire**. **Obligatoire** vérifie uniquement que le champ a une valeur ; marquer un champ comme obligatoire n’active pas la validation forcée.
+* La case à cocher est verrouillée pour les champs **Masqués** ; activer **Masqué** désactive aussi la validation forcée.
+* Elle ne crée ni règle de comparaison ni expression régulière. Les contrôles personnalisés se configurent séparément, voir [Règles de validation personnalisées](../custom-validation-rules.md).
 
-Les anciennes instructions suggéraient de saisir ici des limites numériques ou des expressions régulières. La table des Champs actuelle n'affiche pas d'éditeur de règles dans la cellule VALIDATION DE LA FORCE. Pour les règles spécifiques à un champ, consultez [Configuration des propriétés de champ](configuring-field-properties-1.md).
+## Seuil OCR
 
-## SCORE DU MATCH (Match Score)
+La valeur **OCR** est la confiance de reconnaissance minimale (0 à 100) qu’une valeur doit atteindre. Si la confiance d’une valeur extraite est inférieure et que personne n’a encore confirmé le champ, DocBits signale le champ par un message de « faible confiance » afin qu’un utilisateur le vérifie.
 
-**SCORE DU MATCH** est un seuil numérique, pas une valeur de référence fixe. Le curseur **SCORE DU MATCH** dans **PARAMÈTRES DE RECONNAISSANCE** applique sa valeur aux lignes de champs du type de document ; utilisez le champ **SCORE DU MATCH** d'une ligne pour une valeur individuelle. Dans l'organisation de test, le curseur affiche **80** et la ligne `invoice_number` affiche **60**. Vérifiez les champs concernés, puis cliquez sur **Enregistrer les paramètres**.
+## Seuil du score de correspondance
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-676-invoice-id-settings-fr-20261011.png" alt="Ligne du champ invoice_number dans la Sandbox en français avec VALIDATION DE LA FORCE cochée et SCORE DU MATCH 60"><figcaption><p>Recherchez un champ pour vérifier sa case VALIDATION DE LA FORCE et sa valeur de SCORE DU MATCH.</p></figcaption></figure>
+La valeur **Score de correspondance** est le score de correspondance minimal (0 à 100) qu’une valeur doit atteindre. Si le score d’une valeur extraite est inférieur et que personne n’a encore confirmé le champ, DocBits signale le champ par un message de « faible score de correspondance ».
 
-**OCR** est un seuil de reconnaissance distinct situé à côté du SCORE DU MATCH. **RESTAURER LES VALEURS PAR DÉFAUT** réinitialise les paramètres ; utilisez-le uniquement lorsque vous souhaitez abandonner vos seuils personnalisés. Pour les autres options de champs, consultez la [présentation des Champs](README.md).
+## Valeurs par défaut et valeurs par champ
+
+* Chaque ligne de champ porte ses propres valeurs **OCR** et **Score de correspondance**, 50 sauf modification. Les curseurs du haut inscrivent leur valeur dans toutes les lignes à la fois et remplacent les valeurs propres aux champs.
+* Une valeur dans une ligne de champ s’applique à ce champ uniquement ; il n’y a pas d’héritage depuis les curseurs.
+* Un seuil plus élevé produit plus d’avertissements et plus de contrôles manuels ; un seuil plus bas en produit moins. Commencez par les valeurs par défaut et ne modifiez un seuil que pour les champs qui provoquent régulièrement des valeurs erronées ou des avertissements inutiles.
+* **Restaurer les valeurs par défaut** réinitialise tous les paramètres de champs du type de document (et pas seulement les seuils), immédiatement et sans confirmation. N’y recourez que si vous souhaitez abandonner tous vos paramètres personnalisés.
+
+Un champ est contrôlé dans cet ordre : **Obligatoire** (valeur manquante), puis **Validation forcée**, puis les seuils OCR et Score de correspondance.
+
+Pour les autres colonnes, voir [Champs](README.md) et [Configuration des propriétés de champ](configuring-field-properties-1.md).

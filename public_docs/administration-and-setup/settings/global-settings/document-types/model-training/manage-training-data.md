@@ -1,39 +1,20 @@
-# Gérer les données d'entraînement
+# Gérer les données d’entraînement
 
-## Gérez les données d'entraînement existantes, notamment l'ajout, la modification ou la suppression d'enregistrements.
+La liste d’entraînement de la page [Entraînement du modèle](README.md) affiche, par nom de fichier, les exemples de documents importés pour le type de document. Les exemples d’entraînement que DocBits collecte automatiquement à partir des documents traités n’y figurent pas ; ils sont seulement comptés dans **Exported** et **Company Σ**. Vous pouvez ajouter des documents et les retirer de nouveau.
 
+## Ajouter des documents
 
+Utilisez **Import** pour ajouter des documents PDF, voir [Importer des exemples de documents pour l’entraînement du modèle](import-data-model-training.md). Un document déjà présent dans la liste ne peut pas être ajouté deux fois.
 
-**Pour gérer efficacement les données d'entraînement, vous pouvez suivre les étapes suivantes :**&#x20;
+## Retirer des documents
 
-**Ajout de nouveaux enregistrements :**&#x20;
+1. Ouvrez **Paramètres → Traitement des documents → Types de documents** et sélectionnez **Model Training** sur la carte du type de document.
+2. Dans la ligne du document, ouvrez le menu à trois points sous **Actions** et choisissez **Delete**.
 
-* Collectez de nouveaux documents qui serviront de données d'entraînement pour votre modèle.&#x20;
-* Assurez-vous que ces documents constituent un échantillon représentatif des différents types de données que le modèle est conçu pour traiter.&#x20;
-* Téléversez les nouveaux enregistrements dans votre référentiel de données d'entraînement.&#x20;
+Retirez les documents qui ne sont pas représentatifs, qui appartiennent à un autre type de document ou qui ont été importés par erreur. **Delete** prend effet immédiatement, ne demande aucune confirmation et ne peut pas être annulé.
 
-**Modification des enregistrements existants :**&#x20;
+Il n’est pas possible de modifier un document d’entraînement, ses étiquettes ou ses métadonnées. Pour corriger un exemple, supprimez-le et importez le fichier corrigé.
 
-* Examinez régulièrement vos données d'entraînement existantes et mettez-les à jour si nécessaire. Cela peut inclure la modification des métadonnées des documents, l'ajout de libellés supplémentaires ou la suppression d'enregistrements erronés ou non représentatifs.&#x20;
+## Après les modifications
 
-**Suppression d'enregistrements :**&#x20;
-
-* Identifiez les enregistrements obsolètes, inexacts ou qui ne sont plus pertinents et supprimez-les de votre jeu de données d'entraînement.&#x20;
-* Assurez-vous de disposer d'un processus clair pour décider quels enregistrements supprimer et documentez ce processus.&#x20;
-
-**Gestion des versions des données d'entraînement :**&#x20;
-
-* Mettez en place un système de gestion de versions pour vos données d'entraînement afin de suivre les modifications et de conserver un historique clair des changements du jeu de données. Cela vous permet de restaurer d'anciennes versions des données d'entraînement en cas de besoin et de suivre les modifications.&#x20;
-
-**Sécurité des données d'entraînement :**&#x20;
-
-* Veillez à ce que vos données d'entraînement soient protégées de manière appropriée, en particulier si elles contiennent des informations sensibles ou confidentielles. Mettez en place des contrôles d'accès afin que seuls les utilisateurs autorisés puissent accéder aux données d'entraînement, et chiffrez les données pendant le transfert et le stockage.&#x20;
-
-**Documentation et suivi :**&#x20;
-
-* Documentez toutes les modifications apportées à vos données d'entraînement, y compris l'ajout, la modification et la suppression de jeux de données. Cela vous permet de suivre l'historique de vos données d'entraînement et de disposer de données actuelles et pertinentes pour entraîner votre modèle.&#x20;
-
-En gérant et en mettant à jour régulièrement vos données d'entraînement, vous vous assurez que votre modèle est entraîné avec des données actuelles et représentatives et atteint des performances optimales.
-
-
-
+Cliquez de nouveau sur **Train model** pour que le modèle utilise la liste modifiée, puis vérifiez le résultat avec le [Test de classification](testing-the-model.md).

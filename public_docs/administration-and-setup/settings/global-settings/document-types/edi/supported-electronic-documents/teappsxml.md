@@ -4,28 +4,28 @@ description: Prise en charge du document électronique TEAPPSXML dans DocBits
 
 # 🇫🇮 TEAPPSXML
 
-<!-- edocs-country-scope -->
+Utilisez cette page lorsque des fournisseurs finlandais envoient des factures au format TEAPPSXML. DocBits lit le XML et l’utilise pour l’aperçu et les champs de la facture.
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Finlande](finland.md). Vérifiez la version source avant de choisir une correspondance. Le libellé TEAPPSXML ne précise pas de version.
+L’entrée TEAPPSXML n’indique pas de version. Vérifiez la version du fichier source avant de vous appuyer sur la correspondance.
 {% endhint %}
 
-| Propriété              | Valeur                  |
-| ---------------------- | ----------------------- |
-| **Pays / Région**      | Finlande                |
-| **Types de documents** | Facture, Note de crédit |
-| **Format**             | XML                     |
-| **Norme**              | TEAPPSXML 3.0           |
+| Propriété | Valeur |
+| --- | --- |
+| **Pays / Région** | Finlande |
+| **Types de documents** | Facture, avoir |
+| **Format** | XML |
+| **Norme** | TEAPPSXML |
 
-TEAPPSXML est un format finlandais de facturation électronique utilisé par Tieto (aujourd'hui TietoEVRY) pour l'échange de factures. Il est couramment employé aux côtés de Finvoice sur le marché finlandais, en particulier par les organisations qui utilisent des systèmes ERP et financiers basés sur Tieto.
+TEAPPSXML est un format de facture XML finlandais. Il figure à côté des versions 1.3, 2.0, 2.01 et 3.0 de Finvoice, qui ont leurs propres entrées ; voir le guide Finlande.
 
-## Statut de prise en charge
+## Comment DocBits le traite
 
-| Composant             | Statut            |
-| --------------------- | ----------------- |
-| Aperçu                | ✅ Pris en charge |
-| Extraction des champs | ✅ Pris en charge |
-| Transformation        | ✅ Pris en charge |
+DocBits dispose d’une entrée de format dédiée pour cette norme (libellé exact : `TEAPPSXML`). Pour les factures, la classification, la transformation, l’aperçu et les chemins d’extraction sont disponibles. Le [guide Finlande](finland.md) répertorie les composants de configuration exacts. Vous pouvez vérifier ou remplacer la correspondance sous **Paramètres → Traitement des documents → Types de documents → E-Doc** ; les paramètres de votre organisation priment sur les valeurs par défaut.
+
+## Limites
+
+* Avoirs : la liste de règles ne comporte pas d’entrée d’avoir distincte pour ce format. Une transformation peut classer un avoir au moyen de la correspondance Facture ; testez donc un avoir représentatif avant de vous y fier.
 
 ## Aperçu par défaut
 
@@ -34,3 +34,4 @@ TEAPPSXML est un format finlandais de facturation électronique utilisé par Tie
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
+* [Guide Finlande](finland.md)

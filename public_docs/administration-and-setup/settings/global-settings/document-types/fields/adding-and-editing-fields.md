@@ -1,86 +1,38 @@
-# Ajout et Édition de Champs
+# Ajouter et modifier des champs
 
-## Voici les étapes pour ajouter un nouveau champ ou modifier des champs existants dans DocBits, y compris des détails sur la façon d'accéder aux options de configuration avancées :
+Ajoutez un champ lorsqu’un type de document a besoin d’une valeur que DocBits n’extrait pas par défaut, par exemple une référence propre au client ou des frais. Un nouveau champ apparaît dans la liste des champs du type de document, où vous définissez ses propriétés. Le champ est créé dès que vous enregistrez la boîte de dialogue.
 
-#### Ajouter un nouveau champ
+## Ajouter un champ
 
-* Connectez-vous et accédez à la Gestion des Documents :
+1. Ouvrez **Paramètres → Traitement des documents → Types de documents** et sélectionnez **Champs** sur la carte du type de document.
+2. Dans le groupe auquel appartient le champ (par exemple *Détails de la facture*), cliquez sur **Créer un champ**. La boîte de dialogue **Détails du champ de document** s’ouvre.
+3. Remplissez la boîte de dialogue :
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fx3R65rHE45OlNCmUWrws%252FBildschirmfoto%25202024-05-23%2520um%252013.35.39.png%3Falt%3Dmedia%26token%3D5955c7bc-60f1-462c-9a39-964a94a82a9e\&width=768\&dpr=4\&quality=100\&sign=d8b8226e\&sv=2)
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_add_field_with_charges_1-fr.png" alt="Boîte de dialogue de détails du champ avec le nom, le titre et le type de champ" width="375"><figcaption><p>La boîte de dialogue de détails du champ.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FaYWPJkffG6wnCbqyZPXj%252FBildschirmfoto%25202024-05-23%2520um%252013.38.53.png%3Falt%3Dmedia%26token%3Dcaa0a6ab-ca23-4602-83f2-e96956c25c00\&width=768\&dpr=4\&quality=100\&sign=942dc499\&sv=2)
+| Entrée | Signification |
+| --- | --- |
+| **Nom** | Nom technique du champ. Il doit commencer par une lettre et ne contenir que des lettres, des chiffres et des tirets bas (ni espaces ni autres caractères spéciaux), 64 caractères au maximum, et il doit être unique. **Il ne peut plus être modifié une fois le champ créé.** |
+| **Titre** | Le nom que voient les utilisateurs dans l’interface. |
+| **Sélectionner le type de champ** | Le type de données, par exemple String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown ou Group dropdown. **Il ne peut plus être modifié une fois le champ créé.** |
+| **Sélectionner la liste de valeurs** | Obligatoire pour le type **Dropdown** : la liste qui fournit les choix. |
+| **Barcode** et **Barcode Pattern** | Pour le type **Barcode** : le type de code-barres et le motif à lire. Le motif est obligatoire. |
+| **Activer l’élément de frais** | Facultatif. Associe le champ à un élément de coût afin que le montant soit transmis comme frais. Lorsque l’option est cochée, la **sélection de la correspondance des coûts** est obligatoire. Voir [Créer des champs avec des frais supplémentaires](new-fields-with-charges.md). |
 
-**Ajouter un nouveau champ :**
+Les types **User dropdown** et **Group dropdown** sont enregistrés comme champs de texte qui proposent à la sélection des utilisateurs ou des groupes d’utilisateurs.
 
-* Cliquez sur l'option "Créer un Champ".
+4. Cliquez sur **Enregistrer**. Le champ est créé immédiatement et apparaît dans son groupe ; vous n’avez pas besoin de **Enregistrer les paramètres** pour la création elle-même. **Retour** ferme la boîte de dialogue sans créer le champ. Si le champ ne peut pas être créé, la boîte de dialogue indique que le nom du champ existe déjà ; vérifiez les règles de nommage ci-dessus.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FWT32A6D02SxrepzTsBb2%252FBildschirmfoto%25202024-05-23%2520um%252013.41.38.png%3Falt%3Dmedia%26token%3De12b24d3-6f21-421c-ba46-d597c5ded908\&width=768\&dpr=4\&quality=100\&sign=b9c92149\&sv=2)
+## Définir les propriétés d’un champ
 
-**Configuration de Base :**
+Les propriétés d’un champ, telles que **Obligatoire**, **Lecture seule**, **Masqué**, **Validation forcée**, **Utiliser l’IA** et les seuils **OCR** et **Score de correspondance**, ne font pas partie de la boîte de dialogue. Vous les définissez dans la ligne du champ, dans la liste des champs. Voir [Configuration des propriétés de champ](configuring-field-properties-1.md) et [Validation et Match Score](setting-validation-and-match-score.md).
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FVZmZsa7k7aaxNRLBmF5B%252Fimage.png%3Falt%3Dmedia%26token%3Db86d33a6-aeec-4336-926d-ad3a742af004\&width=768\&dpr=4\&quality=100\&sign=565e929b\&sv=2)
+## Modifier un champ
 
-* **Nom**
-  * Choisissez un nom significatif et descriptif.
-  * Le nom doit être unique.
-  * <mark style="color:red;">**Remarque:**</mark> **Une fois créé, le nom ne peut pas être modifié.**
-* **Titre**
-  * C'est le nom affiché du champ.
-  * Il définit comment le champ apparaît dans l'interface utilisateur.
-  * <mark style="color:red;">**Remarque:**</mark> **Le titre peut être modifié ultérieurement si nécessaire.**
-*   **Sélectionner le Type de Champ**
+Il n’existe pas de boîte de dialogue de modification pour un champ existant. Le nom que voient les utilisateurs est un champ de saisie dans la cellule **Champs** de la ligne ; modifiez-le là et cliquez sur **Enregistrer les paramètres**. Le nom technique et le type de données ne peuvent pas être modifiés. Si un champ a un mauvais nom ou un mauvais type, créez un nouveau champ et cessez d’utiliser l’ancien ; les champs que vous avez créés peuvent être supprimés avec l’icône de corbeille de la ligne après confirmation de **Êtes-vous sûr ?** (les champs par défaut sont verrouillés). Vérifiez les mises en page et les règles qui utilisent un champ avant de le supprimer.
 
-    * Choisissez le type de champ dans une liste déroulante.
-    * Les types de champs disponibles incluent diverses options pour répondre à différents besoins de saisie de données.
-    * <mark style="color:red;">**Remarque:**</mark> **Une fois créé, le Type ne peut pas être modifié.**
+## Groupes
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGdj3E8rrETfMp5fcEV2v%252Fimage.png%3Falt%3Dmedia%26token%3D7c0e6903-2204-447e-9d9b-c645f5a39067\&width=768\&dpr=4\&quality=100\&sign=3dd6efa8\&sv=2)
-* **Optionnel : Activer l'Élément de Charges**
-  * Une case à cocher intitulée **Activer l'Élément de Charges** peut être sélectionnée.
-  * Si cochée, vous devez sélectionner un élément de charge dans une liste déroulante.
-  * **Important :** Les éléments de charge doivent être configurés au préalable.
-    * [Configuration des Éléments de Charges](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+**Créer un nouveau groupe** dans l’en-tête de la page demande un **Nom** (sans espaces) et un **Titre** et crée le groupe immédiatement. Un groupe que vous avez créé peut être supprimé avec l’icône de corbeille de son en-tête ; les groupes par défaut ne le peuvent pas. Pour déplacer des champs entre des groupes, cochez-les dans la première colonne et choisissez **Réaffecter le groupe de champ**.
 
-**Configuration Avancée :**
-
-* Ici, vous pouvez définir d'autres propriétés telles que les règles de validation, les valeurs de correspondance, le mode lecture seule, le masquage et les paramètres OCR.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FMxWT88mJzJ9aXmDED7Q4%252Fimage.png%3Falt%3Dmedia%26token%3D08c8867f-b560-44b3-8c23-e58bc6a31edd\&width=768\&dpr=4\&quality=100\&sign=635dad12\&sv=2)
-
-**Sauvegarder :**
-
-* Après avoir effectué toutes les configurations nécessaires, cliquez sur "Sauvegarder" ou un bouton similaire pour créer le nouveau champ.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FN1fp3VvCI0z7Yfe9ab6Y%252Fimage.png%3Falt%3Dmedia%26token%3D6e465e61-7f18-4302-aa9d-1e7c7619d574\&width=768\&dpr=4\&quality=100\&sign=94a50871\&sv=2)
-
-#### Éditer un champ existant
-
-**Accéder à l'édition du champ:**
-
-* Naviguez vers la liste des champs existants et trouvez le champ que vous souhaitez éditer.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2PJ9r9cBuD1K9MILmfGg%252Fimage.png%3Falt%3Dmedia%26token%3D7228e55e-b499-4aa4-b93d-217461371e26\&width=768\&dpr=4\&quality=100\&sign=54b4ab44\&sv=2)
-
-**Sélectionner un champ:**
-
-* Cliquez sur le champ approprié pour accéder aux options d'édition.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F5EYT3k6jASAJz4RDgf2k%252Fimage.png%3Falt%3Dmedia%26token%3D4133db05-50cc-45e4-9c47-2ab9039e91ae\&width=768\&dpr=4\&quality=100\&sign=eac7a82f\&sv=2)
-
-**Modifier la configuration:**
-
-* Modifiez les propriétés du champ selon vos besoins. Cela peut inclure le changement du nom, du type de champ, l'ajout ou la suppression de règles de validation, la définition de valeurs de correspondance ou l'ajustement d'autres paramètres avancés.
-
-<mark style="color:red;">**Remarque:**</mark> Si vous changez le **Titre** d'un champ, vous devez supprimer et réajouter le champ dans le constructeur de mise en page pour que les modifications prennent effet.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FChH8vw1tSklCKJQRZTwn%252Fimage.png%3Falt%3Dmedia%26token%3D01f468df-aca1-464f-9609-9a460cc36735\&width=768\&dpr=4\&quality=100\&sign=6b4bd2da\&sv=2)
-
-**Sauvegarder :**
-
-* Cliquez sur "Sauvegarder" pour enregistrer les modifications que vous avez apportées au champ.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FOm9YrCnnYI3JWDj0RPjT%252Fimage.png%3Falt%3Dmedia%26token%3Dc4b0e2d7-8402-4acc-9cfb-11c360ca1aaf\&width=768\&dpr=4\&quality=100\&sign=9fbc3f36\&sv=2)
-
-Sauvegarder les Paramètres
-
-En fournissant des étapes pour ajouter de nouveaux champs et éditer des champs existants, ainsi qu'un accès aux options de configuration avancées, vous pouvez maximiser la flexibilité et l'adaptabilité de votre système de traitement de documents. Cela vous permet de structurer et de traiter vos données exactement comme vous en avez besoin.
+Pour en savoir plus sur la liste des champs et la recherche, voir [Champs](README.md).

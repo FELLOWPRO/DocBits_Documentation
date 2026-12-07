@@ -8,10 +8,10 @@
 
 ## Comment accéder
 
-1. Naviguez vers **Paramètres** → **Paramètres globaux** → **Types de documents**.
-2. Sélectionnez le type de document et cliquez sur **Plus de paramètres**.
+1. Naviguez vers **Paramètres** → **Traitement des documents** → **Types de documents**.
+2. Sur la carte du type de document, sélectionnez l'**icône d'engrenage** (**Plus de paramètres**).
 
-Le fil d'Ariane en haut de la page affiche **Paramètres / Types de documents / Plus de paramètres**. L'assistant de paramètres, à droite de la page, explique les paramètres de la carte ouverte.
+Le fil d'Ariane en haut de la page affiche le chemin vers **Plus de paramètres**. Les cartes affichées dépendent du type de document : **Vérification fiscale Vertex** et **Validation des factures électroniques** n'apparaissent que pour la facture, **Validation du montant total** pour la facture, la confirmation de commande, l'avoir et les commandes clients, et les interrupteurs supplémentaires de **Détection des doublons** uniquement pour la facture. Les liens **Gérer les règles de validation** et **Gérer les règles de transformation** n'apparaissent que lorsque l'interrupteur correspondant est activé. L'assistant de paramètres, à droite de la page, explique les paramètres de la carte ouverte.
 
 | Carte | Ce que vous y définissez |
 | ----- | ------------------------ |
@@ -23,7 +23,8 @@ Le fil d'Ariane en haut de la page affiche **Paramètres / Types de documents / 
 | [Vérification fiscale Vertex](vertex-tax-verification.md) | Concevoir le formulaire de la vérification fiscale Vertex |
 | Validation des factures électroniques | Validation des factures XRechnung, ZUGFeRD et Factur-X |
 | Extraction de table | Ignorer la validation des tableaux extraits |
-| Paramètres d'exportation | Exportation multiple, format PDF, exportation alternative |
+| [Validation du montant total](total-amount-validation.md) | Tolérance pour le contrôle du montant total |
+| Paramètres d'exportation | Plusieurs configurations d'exportation, format PDF, exportation alternative |
 | Détection des doublons | Détecter et bloquer les documents en double |
 
 ## Bon de commande
@@ -39,6 +40,9 @@ La carte **Bon de commande** (**Appariement et validation des bons de commande**
 * **Mise à jour automatique des données de la commande** : Met automatiquement à jour les données de la commande lorsque de nouvelles données sont disponibles. Cet interrupteur appartient à **Vérification automatique des mises à jour de l'OP**.
 * [**Statut de la ligne de commande consommée**](purchase-order/consumed-po-line-status.md) : Applique un code couleur aux lignes de bon de commande dans l'écran de correspondance.
 * [**Calculer le prix unitaire de la commande**](purchase-order/calculate-po-unit-price.md) : Calcule le prix unitaire de la commande en utilisant le montant net et la quantité, au lieu de l'extraire.
+* [**Seulement les lignes de commande appariables**](purchase-order/purchase-order.md) : Ne charge que les lignes de bon de commande qui peuvent encore être appariées. Les utilisateurs peuvent afficher toutes les lignes dans l'écran de correspondance des BC. L'interrupteur apparaît lorsque **Bon de commande** et **Correspondance des commandes côté serveur** sont activés, et il n'a aucun effet tant que **Exporter les lignes de bon de commande non assorties** ou **Autoriser le paiement anticipé avant la réception des marchandises** est activé, car ceux-ci nécessitent toutes les lignes de bon de commande.
+* [**Autoriser le paiement anticipé avant la réception des marchandises**](purchase-order/purchase-order.md#pre-payment-before-goods-receipt) : Apparie une facture à la quantité commandée au lieu de la quantité reçue. Il n'apparaît que pour la facture, avec **Bon de commande** activé et la quantité appariée **Quantité reçue**.
+* [**Exporter la quantité dans l'unité de mesure de base**](purchase-order/export-quantity-in-base-unit-of-measure.md) : Convertit la quantité exportée et le prix unitaire des lignes appariées dans l'unité de mesure de base de la ligne de bon de commande.
 * [**Exporter les lignes de bon de commande non assorties**](purchase-order/export-not-matched-po-lines.md) : Lorsqu'il est désactivé, seules les lignes appariées sont exportées. Lorsqu'il est activé, toutes les lignes de bon de commande sont exportées, même si elles ne sont pas appariées.
 * **Ignorer les lignes déjà appariées** : Ignore les lignes qui ont déjà été appariées lors d'un nouveau processus de correspondance.
 * [**Mettre à jour le statut du bon de commande du document**](purchase-order/update-document-purchase-order-status.md) : Met à jour la colonne État de la commande sur le tableau de bord chaque fois que le statut du bon de commande change.
@@ -46,34 +50,16 @@ La carte **Bon de commande** (**Appariement et validation des bons de commande**
 
 ### Voir les règles de correspondance sous forme de diagramme
 
-Les règles de correspondance des BC sont plus qu'une liste. DocBits peut dessiner l'ensemble de règles actif sous forme d'organigramme. Vous voyez dans quel ordre les règles sont essayées et où la correspondance s'arrête.
-
-1. Dans la carte **Bon de commande**, activez **Correspondance des commandes côté serveur** et cliquez sur **Configurer les règles de correspondance des commandes d'achat**.
-2. Cliquez sur **Ensemble de règles sous forme de diagramme** en haut de la page. Le diagramme s'ouvre dans un panneau à côté des règles.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-fr.png" alt="Le diagramme de l'ensemble de règles avec cinq phases, de Single match validation à Fallback logic"><figcaption><p>L'ensemble de règles sous forme de diagramme. Cinq phases, de haut en bas.</p></figcaption></figure>
-
-Lisez le diagramme de haut en bas. DocBits essaie les phases dans cet ordre : **Single match validation**, **Multi match validation**, **Total match validation**, **Single mismatch validation** et **Fallback logic**. Chaque phase comporte jusqu'à trois passages : **Exact match for all rules**, **Tolerance-based match** et **Package criteria**. Une flèche verte signifie qu'une correspondance a été trouvée et que le traitement s'arrête. Une flèche rouge signifie qu'il n'y a pas de correspondance, donc DocBits poursuit avec l'étape suivante. À la fin, le résultat est **Correspondance trouvée** ou **Aucun résultat trouvé**.
-
-Sous le diagramme, le panneau répertorie les **Règles par ordre de priorité, par étape**. Pour chaque règle, vous voyez les colonnes comparées, la tolérance et les options **Correspondance automatique**, **Correspondance manuelle** et **Retomber**.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-fr.png" alt="La liste des règles par ordre de priorité et par phase, avec les colonnes comparées, la tolérance et les options de la règle"><figcaption><p>Sous le diagramme : les règles de chaque phase avec les colonnes qu'elles comparent.</p></figcaption></figure>
-
-**Exemple.** Une ligne de facture a le numéro d'article 4711, la quantité 10 et le prix unitaire 10.40. La ligne du bon de commande a le numéro d'article 4711, la quantité 10 et le prix unitaire 10.00. La tolérance pour le prix unitaire est de 5 %.
-
-* Le passage **1.1 Exact match for all rules** échoue, car 10.40 n'est pas 10.00. La flèche rouge mène au passage suivant.
-* Le passage **1.2 Tolerance-based match** réussit. L'écart est de 4 %, ce qui est dans la limite de 5 %. La flèche verte mène à **Correspondance trouvée**, et le traitement s'arrête.
-
-Dans le diagramme, c'est le chemin 1.1, puis 1.2, puis **Correspondance trouvée**. Pour le chemin suivi par un seul document, voir [Touchless Intelligence : Diagnostic du rapprochement avec le BC](../../../../touchless-po-matching-diagnosis.md). Pour tous les détails de la page des règles, voir [Règles de Correspondance des Bons de Commande](purchase-order/purchase-order-matching-rules.md).
+DocBits peut dessiner l'ensemble de règles de correspondance des BC actif sous forme d'organigramme, afin que vous voyiez dans quel ordre les règles sont essayées et où la correspondance s'arrête. Activez **Correspondance des commandes côté serveur**, cliquez sur **Configurer les règles de correspondance des commandes d'achat**, puis sur **Ensemble de règles sous forme de diagramme**. Le diagramme, ses phases et un exemple détaillé sont décrits sur la page [Règles de Correspondance des Bons de Commande](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Pour le chemin suivi par un seul document, voir [Touchless Intelligence : Diagnostic du rapprochement avec le BC](../../../../touchless-po-matching-diagnosis.md).
 
 ### Paramètre de tolérance PO
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance-fr.png" alt="Le bloc Paramètre de tolérance PO avec la tolérance de quantité et de prix unitaire"><figcaption><p>Tolérance pour la quantité et le prix unitaire.</p></figcaption></figure>
 
-Le [**Paramètre de tolérance PO**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) vous permet de définir des niveaux de tolérance pour la quantité et le prix unitaire, afin que de petites divergences ne soient pas signalées comme des incohérences. Pour chaque valeur, vous choisissez le montant et l'unité : soit une **Valeur** absolue, soit un pourcentage (**%**). Le bloc contient aussi le [**Paramètre de tolérance PO supplémentaire**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#parametre-pour-configurer-les-parametres-de-tolerance-de-commande-dachat-supplementaires) pour le fret, les charges et les taxes, ainsi que les [**PO désactiver statuts**](purchase-order/purchase-order-disable-statuses.md).
+Le [**Paramètre de tolérance PO**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) est un interrupteur. Lorsqu'il est activé, vous pouvez définir des niveaux de tolérance pour la quantité et le prix unitaire, afin que de petites divergences ne soient pas signalées comme des incohérences. Pour chaque valeur, vous choisissez le montant et l'unité : soit une **Valeur** absolue, soit un pourcentage (**%**). Un pourcentage doit être compris entre 1 et 100. Le bloc contient aussi le [**Paramètre de tolérance PO supplémentaire**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#parametre-pour-configurer-les-parametres-de-tolerance-de-commande-dachat-supplementaires) pour le fret, les charges et les taxes, ainsi que les [**PO désactiver statuts**](purchase-order/purchase-order-disable-statuses.md).
 
 {% hint style="info" %}
-Lorsque l'attribut de type de document `CUSTOM_RANGE_FOR_PO_TOLERANCE` est activé, les tolérances de prix unitaire et de quantité proviennent de ces paramètres du type de document et non de l'ensemble de règles. Le diagramme des règles sur la [page des règles de correspondance des BC](purchase-order/purchase-order-matching-rules.md) affiche une remarque dans ce cas.
+Lorsque l'interrupteur **Paramètre de tolérance PO** est activé, les tolérances de prix unitaire et de quantité proviennent de ces paramètres du type de document et non de l'ensemble de règles. Le diagramme des règles sur la [page des règles de correspondance des BC](purchase-order/purchase-order-matching-rules.md) affiche une remarque dans ce cas.
 {% endhint %}
 
 ### Carte des numéros d'articles des fournisseurs
@@ -98,8 +84,8 @@ La carte **Approbation et rejet** contient le flux d'approbation et les formulai
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-fr.png" alt="La carte Approbation et rejet"><figcaption><p>La carte Approbation et rejet.</p></figcaption></figure>
 
-* **Approuver avant l'exportation** : Les documents doivent être approuvés avant de pouvoir être exportés. **Formulaire d'approbation de conception** ouvre le **Module de création de mise en page** pour l'écran d'approbation.
-* **Approuver avant l'exportation V2** : Active l'Approbation V2, qui prend en charge l'utilisation de champs dynamiques à la place de champs statiques.
+* **Approuver avant l'exportation** : Les documents doivent être approuvés avant de pouvoir être exportés ; d'ici là, ils attendent un réviseur. **Formulaire d'approbation de conception** ouvre le **Module de création de mise en page** pour l'écran d'approbation. Assurez-vous que les réviseurs et les autorisations existent avant de l'activer.
+* **Approuver avant l'exportation V2** : Active l'Approbation V2, qui prend en charge l'utilisation de champs dynamiques à la place de champs statiques. Il n'apparaît que lorsque **Approuver avant l'exportation** est activé.
 * **Deuxième approbation** : Ajoute une couche d'approbation supplémentaire.
 * [**Cachet d'approbation**](approval/approval-stamp.md) : Ajoute un cachet au document lorsqu'il est approuvé.
 * [**Historique de l'approbation**](approval/approval-history.md) : Affiche l'historique des approbations dans l'écran d'approbation et dans la validation des champs.
@@ -114,19 +100,23 @@ La carte **Vérification fiscale Vertex** contient **Vérification fiscale du so
 
 ## Validation des factures électroniques
 
-La carte **Validation des factures électroniques** active la validation des factures électroniques entrantes et vous permet de décider si le fournisseur est informé lorsqu'une facture est rejetée. Voir [Validation des factures électroniques](../../../document-processing/e-documents/validation-rules.md).
+La carte **Validation des factures électroniques** active la validation des factures électroniques entrantes et vous permet de décider si le fournisseur est informé lorsqu'une facture est rejetée. Utilisez-la lorsque vous recevez des factures électroniques et souhaitez que les factures invalides soient interceptées dès leur arrivée ; l'information du fournisseur est facultative, vérifiez donc que vos fournisseurs doivent recevoir de tels messages avant de l'activer. Voir [Validation des factures électroniques](../../../document-processing/e-documents/validation-rules/README.md).
 
 ## Extraction de table
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-table-extraction-fr.png" alt="La carte Extraction de table"><figcaption><p>La carte Extraction de table.</p></figcaption></figure>
 
-* **Ignorer la validation du tableau** : Contourne la validation standard des données de tableau. Utilisez cette option lorsqu'une gestion flexible des données est requise ou lorsque certaines étapes de validation peuvent être ignorées pour améliorer les performances.
+* **Ignorer la validation du tableau** : Contourne la validation standard des données de tableau. Lorsque l'interrupteur est activé, le tableau est toujours contrôlé, mais le résultat est toujours considéré comme valide ; les lignes de tableau extraites ne sont donc jamais signalées comme invalides. DocBits n'en devient pas plus rapide. Ignorer la validation réduit la protection contre les lignes mal extraites ; utilisez cette option uniquement pour les types de documents dont le contenu du tableau est contrôlé ailleurs.
+
+## Validation du montant total
+
+La carte **Validation du montant total** définit la rigueur avec laquelle le montant total calculé d'un document est comparé au montant extrait : une correspondance exacte, ou une tolérance sous forme de montant ou de pourcentage. La carte est affichée pour la facture, la confirmation de commande, l'avoir et les commandes clients. Voir [Validation du montant total](total-amount-validation.md).
 
 ## Paramètres d'exportation
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-fr.png" alt="La carte Paramètres d'exportation"><figcaption><p>La carte Paramètres d'exportation.</p></figcaption></figure>
 
-* **Exportation multiple** : Permet d'exporter un document plus d'une fois.
+* **Exportation multiple** : Autorise plus d'une configuration d'exportation pour le type de document. Désactivé par défaut ; sans lui, une seconde configuration d'exportation pour le même type de document est refusée. Utilisez-le à bon escient : plusieurs configurations qui exportent vers le même ERP peuvent créer des doubles écritures.
 * **Exporter au format PDF** : **Format du fichier d'exportation** définit le format PDF utilisé lors de l'exportation des documents, par exemple **Document original**.
 * [**Exportation alternative**](purchase-order/alternate-export.md) : Configure une exportation alternative pour un statut de document choisi. Sélectionnez le **Statut** et la **Configuration d'exportation** qui s'exécute pour ce statut, puis activez le paramètre.
 
@@ -134,4 +124,4 @@ La carte **Validation des factures électroniques** active la validation des fac
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-duplicate-detection-fr.png" alt="La carte Détection des doublons"><figcaption><p>La carte Détection des doublons.</p></figcaption></figure>
 
-La carte contient **Détection des documents en double** avec les champs qui déterminent ce qui compte comme un doublon et l'intervalle dans lequel les documents sont comparés, ainsi que les options **Détection des factures en double**, **Bloquer l'exportation de documents en double** et **Ignorer la file d'attente hors taxes**. Les trois portent une étiquette **Recommandé**. Voir [Détection des doublons](duplicate-document-handling.md) pour savoir comment un document signalé est traité.
+La carte contient **Détection des documents en double** avec les champs qui déterminent ce qui compte comme un doublon et l'intervalle dans lequel les documents sont comparés, ainsi que les options **Détection des factures en double**, **Bloquer l'exportation de documents en double** et **Ignorer la file d'attente hors taxes**. Les trois portent une étiquette **Recommandé**. **Ignorer la file d'attente hors taxes** est activé par défaut. Voir [Détection des doublons](duplicate-document-handling.md) pour savoir comment un document signalé est traité.

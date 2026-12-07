@@ -1,23 +1,34 @@
 # Aperçu de ZUGFeRD
 
-## Introduction
+ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) est une norme allemande de facturation électronique. Une facture ZUGFeRD est un fichier PDF/A-3 qui transporte ses données de facture sous forme de XML structuré (UN/CEFACT Cross Industry Invoice, CII) à l’intérieur du PDF. Factur-X en est l’équivalent français et utilise le même vocabulaire CII.
 
-ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) est une norme allemande de facturation électronique basée sur la Cross Industry Invoice (CII) de l'UN/CEFACT et la norme ISO 19005-3 (PDF/A-3). Elle combine des données de facture structurées avec un fichier PDF.
+DocBits lit le XML intégré au lieu d’interpréter la page imprimée. Il extrait les champs, génère un aperçu lisible et aligne les champs sur votre export ERP (pour Infor ERP / SAP via les Business Object Documents OAGIS, BOD). Utilisez cette page pour savoir quels éléments XML aboutissent dans quel champ DocBits, ou lorsque vous devez ajuster le mappage.
 
-DocBits extrait les champs des documents ZUGFeRD et les rapproche des systèmes ERP Infor (M3, LN) à l'aide des normes OAGIS BOD.
+**Où le trouver :** **Paramètres → Traitement des documents → Types de documents → Facture → E-Doc**, puis ouvrez le format ZUGFeRD ou Factur-X / ZUGFeRD sous **Allemagne** (voir [Documents électroniques et configuration EDI](../README.md)). La manière de modifier la Transformation, la Preview et les Extraction Paths est décrite dans [Configuration ZUGFeRD](configuration.md).
 
-## Versions ZUGFeRD prises en charge
+## Versions de ZUGFeRD prises en charge
 
-DocBits prend en charge plusieurs versions de la norme ZUGFeRD :
+L’administration E-Doc liste ces formats ZUGFeRD sous Allemagne. Chaque format a ses propres Transformation, Preview et Extraction Paths. Pour la liste exacte, y compris tous les profils (MINIMUM, BASIC WL, BASIC, EN16931 et EXTENDED), voir le [guide Allemagne](../supported-electronic-documents/germany.md).
 
-* ZUGFeRD 1.0
-* ZUGFeRD 2.0
-* ZUGFeRD 2.1 (Factur-X 1.0)
-* ZUGFeRD 2.2
-* ZUGFeRD 2.3
-* ZUGFeRD 2.3.2
+| Version | Ce qui diffère | Où les chemins diffèrent |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Version d’origine avec l’ancien vocabulaire CII. | Élément racine `CrossIndustryDocument`. Le type de document est lu dans `HeaderExchangedDocument/TypeCode` et la référence de commande dans `ApplicableSupplyChainTradeAgreement`. Les tableaux 2.x ci-dessous ne s’appliquent pas à l’identique. |
+| ZUGFeRD 2.0 | Première version alignée sur EN 16931 ; utilise la structure UN/CEFACT CII D16B. | Élément racine `CrossIndustryInvoice` ; les chemins des tableaux ci-dessous s’appliquent. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Autres publications de la ligne 2.x, disponibles avec les profils MINIMUM, BASIC WL, BASIC, EN16931 et EXTENDED. | Même logique de type et de sous-type de document que 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Listé comme format à part entière, avec les mêmes profils. | Vérifiez les Extraction Paths du format dans E-Doc. |
+| ZUGFeRD 2.5 CII et 2.5 UBL | Deux formats distincts : la variante CII et une variante UBL. | Les tableaux ci-dessous décrivent les chemins CII. La variante UBL a ses propres Extraction Paths. |
 
-## Mappage complet des champs d'en-tête
+{% hint style="info" %}
+Factur-X et ZUGFeRD partagent le vocabulaire CII, mais un numéro de publication Factur-X n’est pas un numéro de version ZUGFeRD. Le [guide France](../supported-electronic-documents/france.md) liste séparément les publications Factur-X. Voir aussi [Factur-X / ZUGFeRD : ne pas inventer de version de publication](../supported-electronic-documents/README.md#factur-x--zugferd--ne-pas-inventer-de-version-de-publication).
+{% endhint %}
+
+## Référence des champs
+
+Les deux sections de référence ci-dessous listent les chemins CII que DocBits lit, le champ DocBits qui reçoit la valeur et le champ BOD Infor correspondant. La colonne **Infor BOD Field** n’a d’importance que si vous exportez vers Infor ERP / SAP. Ouvrez une section pour afficher le tableau.
+
+<details>
+
+<summary>Champs d’en-tête (numéro de facture, dates, fournisseur, acheteur, paiement, montants, taxes)</summary>
 
 ### Identification de la facture
 
@@ -28,9 +39,9 @@ DocBits prend en charge plusieurs versions de la norme ZUGFeRD :
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE` | `DocumentDateTime` | DATE | Date d'émission de la facture |
 | `ExchangedDocument/IncludedNote` | `INVOICE_NOTE` | `Note` | STRING | Invoice notes |
 
-### Type et sous-type de document (piloté par TRA)
+### Type et sous-type de document
 
-> La même logique s'applique à **Factur-X** — Factur-X 1.x utilise le même vocabulaire CII que ZUGFeRD 2.x, donc le bloc dynamique ci-dessous est émis pour les deux.
+La même logique s’applique à **Factur-X** : Factur-X 1.x utilise le même vocabulaire CII que ZUGFeRD 2.x.
 
 En plus du `INVOICE_TYPE_CODE` brut, la XSLT TRANSFORMATION par défaut émet un arbre `<INVOICE>` canonique avec deux champs dérivés :
 
@@ -132,7 +143,11 @@ La XSLT TRANSFORMATION par défaut distribue les blocs `ApplicableTradeTax` sur 
 | `ApplicableTradeTax/BasisAmount` (tranche 3) | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Montant net au taux zéro |
 | `ApplicableTradeTax/CalculatedAmount` (tranche 3) | `TAX_AMOUNT_3` | `TaxAmount3` | AMOUNT | Montant de taxe au taux zéro |
 
-## Mappage complet des lignes d'articles (tableau)
+</details>
+
+<details>
+
+<summary>Lignes (colonnes du tableau) et remises et frais au niveau de la ligne</summary>
 
 ### Identification de la ligne
 
@@ -200,6 +215,8 @@ La XSLT TRANSFORMATION par défaut distribue les blocs `ApplicableTradeTax` sur 
 | `SpecifiedTradeProduct/OriginTradeCountry/ID` | `COUNTRY_OF_ORIGIN` | `CountryOfOrigin` | STRING | Pays d'origine |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Product characteristic |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime` | `DELIVERY_DATE` | `ActualDeliveryDate` | DATE | Date de livraison de la ligne |
+
+</details>
 
 ## Règles effectivement utilisées et activation
 

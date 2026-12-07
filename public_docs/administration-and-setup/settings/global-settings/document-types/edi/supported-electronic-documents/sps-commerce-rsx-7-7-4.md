@@ -4,29 +4,26 @@ description: Prise en charge du document électronique SPS COMMERCE RSX 7.7.4 da
 
 # SPS COMMERCE RSX 7.7.4
 
-<!-- edocs-country-scope -->
+Utilisez cette page lorsque des partenaires commerciaux envoient des transactions de distribution sous forme de fichiers SPS Commerce RSX (Retail Standard XML). DocBits lit le XML et l’utilise pour l’aperçu et les champs du document.
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [International](international.md). Les correspondances de facture, de commande, de réponse et d’expédition sont distinctes. Le traitement des fichiers ne fournit pas, à lui seul, de point d’accès Peppol ni de connexion aux partenaires commerciaux.
+SPS Commerce RSX est un format XML de la distribution, et non un format Peppol. Le traitement du fichier ne fournit pas à lui seul la connectivité avec les partenaires commerciaux.
 {% endhint %}
 
 | Propriété | Valeur |
-|----------|-------|
-| **Pays / Région** | International (principalement Amérique du Nord) |
-| **Types de documents** | Facture (810), Bon de commande (850), ASN (856) |
+| --- | --- |
+| **Pays / Région** | International (principalement l’Amérique du Nord) |
+| **Types de documents** | Facture (810), commande (850), ASN (856) |
 | **Format** | XML |
 | **Norme** | SPS Commerce RSX 7.7.4 (Retail Standard XML) |
 
-SPS Commerce RSX (Retail Standard XML) 7.7.4 est une norme de traduction EDI vers XML utilisée dans la chaîne d'approvisionnement du commerce de détail. Elle fournit des représentations XML des transactions EDI courantes, notamment les factures (810), les bons de commande (850) et les avis d'expédition anticipés (856). SPS Commerce est un fournisseur EDI de premier plan qui met en relation les détaillants et leurs fournisseurs.
+SPS Commerce RSX (Retail Standard XML) 7.7.4 est une norme de conversion EDI vers XML utilisée dans la chaîne logistique de la distribution. Elle fournit des représentations XML des transactions EDI courantes, notamment les factures (810), les commandes (850) et les avis d’expédition anticipés (856).
 
-## Statut de prise en charge
+## Comment DocBits le traite
 
-| Composant | Statut |
-|-----------|--------|
-| Aperçu | ✅ Pris en charge |
-| Extraction des champs | ✅ Pris en charge |
-| Transformation | ✅ Pris en charge |
+DocBits dispose d’une entrée de format dédiée pour cette norme (libellé exact : `SPS COMMERCE RSX 7.7.4`). La facture, la commande, l’avis d’expédition anticipé, l’accusé de réception de commande et la modification de commande ont chacun leur propre entrée de règle avec classification, transformation, aperçu et chemins d’extraction. Le [guide International](international.md) répertorie les composants de configuration exacts. Vous pouvez vérifier ou remplacer la correspondance sous **Paramètres → Traitement des documents → Types de documents → E-Doc** ; les paramètres de votre organisation priment sur les valeurs par défaut.
 
 ## Voir aussi
 
-- [Documents électroniques pris en charge](./)
+* [Documents électroniques pris en charge](./)
+* [Guide International](international.md)

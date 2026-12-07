@@ -9,7 +9,7 @@
 * Windows Server lub Windows 10/11
 * Dostęp administratora
 * Łączność sieciowa z API DocBits
-* Klucz API DocBits (dostępny w Settings → WatchDog → karta General)
+* Klucz API DocBits (dostępny w Settings → System & Administration → Watchdog → karta General)
 
 ## Kroki instalacji
 
@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Pobierz `WatchDog.exe` z aplikacji DocBits:
 
-**Ustawienia → Przetwarzanie dokumentu → WatchDog → karta Ogólne → Pobierz**
+**Settings → System & Administration → Watchdog → General Tab → Download**
 
 Umieść pobrany plik `WatchDog.exe` w `C:\WatchDog\`.
 
@@ -59,7 +59,7 @@ WatchDog.exe start
 
 ### 6. Utwórz konfiguracje w DocBits
 
-Przejdź w DocBits do **Settings → Document Processing → WatchDog → karta Configurations**:
+Przejdź w DocBits do **Settings → System & Administration → Watchdog → karta Configurations**:
 
 * Kliknij **New Import Configuration**, aby ustawić foldery nadzorowane
 * Kliknij **New Export Configuration**, aby ustawić miejsca docelowe eksportu
@@ -78,9 +78,9 @@ Przejdź w DocBits do **Settings → Document Processing → WatchDog → karta 
 
 Po instalacji sprawdź stan WatchDog w DocBits:
 
-**Settings → WatchDog → karta General**
+**Settings → System & Administration → Watchdog → karta General**
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Karta General WatchDog — stan usługi"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Karta General WatchDog — stan usługi"><figcaption></figcaption></figure>
 
 * ✅ **Online** — WatchDog jest połączony i wysyła heartbeat
 * Powinny być widoczne wersja, czas ostatniego restartu i informacje o systemie
@@ -112,7 +112,7 @@ Poniższa metoda konfiguracji V1 z lokalnymi plikami konfiguracyjnymi jest **prz
 ### Konfigurowanie WatchDog w DocBits (V1)
 
 1. **Dostęp do ustawień WatchDog**
-   * Przejdź do **Settings → Document Processing → WatchDog**
+   * Przejdź do **Settings → System & Administration → Watchdog**
 2. **Ustawienia folderów**
    * Zdefiniuj ścieżki: `C:/WatchDog/Read` i `C:/WatchDog/Processed`
 

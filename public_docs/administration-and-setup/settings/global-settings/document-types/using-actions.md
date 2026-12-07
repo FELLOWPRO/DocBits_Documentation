@@ -1,21 +1,22 @@
 # Korzystanie z akcji
 
-Oto przewodnik wyjaśniający, jak prawidłowo korzystać z akcji „Kopiuj" i „Usuń" w celu efektywnego zarządzania podtypami:
+Menu **Actions** podtypu oferuje także **Copy** i **Delete**. Otwórz je w **Settings → Document Processing → Document Types → Document Sub Types**, w wierszu podtypu. Pozostałe pozycje (**Fields**, **Layout Builder**, **Scripts**) opisano w [Konfigurowanie podtypów](configure-subtypes.md).
 
-## **Kopiowanie podtypu:**  &#x20;
+## Kopiowanie podtypu
 
-* Przejdź do ustawień zarządzania podtypami w swoim systemie zarządzania dokumentami.
-* Wybierz podtyp, który chcesz skopiować, kliknij „Kopiuj" i w razie potrzeby wprowadź nową nazwę dla skopiowanego podtypu.
-* Potwierdź akcję, a system utworzy kopię wybranego podtypu ze wszystkimi istniejącymi ustawieniami, polami, układami i skryptami.
+Użyj **Copy**, gdy nowy podtyp ma wyjść od istniejącego, na przykład jako drugi wariant dostawcy z niewielkimi różnicami.
 
-<figure><img src="../../../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
+1. W wierszu podtypu otwórz **Actions** i wybierz **Copy**.
+2. W oknie **Clone Sub Document Type** zachowaj proponowaną nazwę (kończy się na `_copy`) albo wpisz bardziej czytelną.
+3. Wybierz **Save**, aby utworzyć kopię, lub **Cancel**, aby wyjść bez tworzenia.
 
-## Usuwanie podtypu:
+Kopia zaczyna z polami, ustawieniami pól i układami oryginału. Skrypty **nie** są kopiowane; dołącz je do kopii ponownie w **Scripts**. Tytuł kopii jest początkowo taki sam jak jej nazwa, więc jeśli chcesz inną nazwę wyświetlaną, zmień ją w **Edit**. Zmiany w kopii nie zmieniają oryginału.
 
-* Przejdź do ustawień zarządzania podtypami i wybierz podtyp, który chcesz usunąć.
-* Kliknij ikonę kosza po prawej stronie menu akcji.
-* Potwierdź akcję usunięcia, akceptując komunikat potwierdzający, jeśli się pojawi.
-* Pamiętaj, że usunięcie podtypu może nieodwracalnie usunąć wszystkie powiązane z nim dokumenty i dane. Upewnij się, że podjąłeś wszystkie niezbędne środki ostrożności i sprawdź, czy podtyp nie jest już potrzebny, zanim go usuniesz.
+## Usuwanie podtypu
 
-Prawidłowe korzystanie z tych akcji pozwala usprawnić zarządzanie podtypami. Kopiowanie pozwala wykorzystać istniejące konfiguracje dla nowych podtypów, natomiast usuwanie umożliwia efektywne porządkowanie podtypów, które nie są już potrzebne. Należy jednak zachować ostrożność podczas usuwania, aby uniknąć utraty danych.\
-\
+1. W wierszu podtypu otwórz **Actions** i wybierz **Delete**.
+2. Potwierdź komunikat **Are you sure?** przyciskiem **Delete**.
+
+{% hint style="warning" %}
+Usunięcie usuwa tylko sam podtyp; nadrzędny typ dokumentu i jego dokumenty nie są usuwane. Usuwaj podtyp tylko wtedy, gdy nie jest już potrzebny, i sprawdź wcześniej, czy nadal korzystają z niego dokumenty lub dostawcy. W interfejsie nie ma cofania; jeśli chcesz tylko coś wypróbować, użyj **Copy** i pracuj na kopii.
+{% endhint %}

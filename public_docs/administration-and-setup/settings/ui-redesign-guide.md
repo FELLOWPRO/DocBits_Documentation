@@ -1,52 +1,47 @@
-# Poruszanie się po Nowym Układzie
+# Poruszanie się po DocBits
 
-Ta strona to krótka orientacja w bieżącym układzie DocBits — gdzie znaleźć rzeczy, jak działa nawigacja i jak korzystać z nowych ułatwień. Używaj jej jako odniesienia, jeśli ekran wygląda inaczej, niż pamiętasz, lub jeśli nie możesz od razu znaleźć ustawienia.
+Ta strona to krótka orientacja w nawigacji DocBits: jak działa pasek boczny, gdzie znajduje się każdy rodzaj ustawień i jak przejść z ekranu do jego dokumentacji. Użyj jej, jeśli nie możesz od razu znaleźć ustawienia. Pełna lista stron Settings znajduje się na stronie [Settings](README.md).
 
 ## Pasek boczny
 
 Główny pasek boczny wymienia każdą sekcję DocBits, do której masz uprawnienia. Dwa sposoby sterowania nim:
 
-* **Tryb mini** — kliknij przełącznik u góry paska bocznego, aby ograniczyć go tylko do ikon. Najedź kursorem na dowolną ikonę, aby przeczytać etykietę. Pasek pamięta, czy ostatnio był rozwinięty czy zwinięty.
-* **Customize** — na dole rozwiniętego paska bocznego jest wpis **Customize**. Użyj go, aby uporządkować menu, ukryć wpisy, których nie używasz, lub przypiąć na górze te, które otwierasz najczęściej.
+* **Mini mode** — kliknij przełącznik u góry paska bocznego, aby ograniczyć go tylko do ikon. Najedź kursorem na dowolną ikonę, aby przeczytać etykietę. Pasek pamięta, czy ostatnio był rozwinięty, czy zwinięty.
+* **Customize** — na dole rozwiniętego paska bocznego jest wpis **Customize**. Użyj go, aby zmienić kolejność menu, ukryć wpisy, których nie używasz, lub przypiąć te, które otwierasz najczęściej.
 
-Pełny przewodnik po porządkowaniu, ukrywaniu i przypinaniu znajdziesz w [Konfigurowalnym Pasku Bocznym](../../end-user-and-partner-section/end-user-section/customizable-sidebar.md).
+Pełny przewodnik po zmianie kolejności, ukrywaniu i przypinaniu znajdziesz w [Konfigurowalny pasek boczny](../../end-user-and-partner-section/end-user-section/customizable-sidebar.md).
 
 ## Gdzie teraz są ustawienia
 
-Menu Ustawienia jest pogrupowane według zamiaru, a nie modelu danych. Jeśli pamiętasz ustawienie, ale nie potrafisz go znaleźć, spróbuj odpowiedniej grupy poniżej:
+Menu Settings ma pięć grup: Organization & Access, Document Processing, Communication & Notifications, System & Administration i Supplier Settings. Jeśli pamiętasz ustawienie, ale nie możesz go znaleźć, spróbuj odpowiedniego wpisu poniżej:
 
 | Szukasz… | Otwórz Settings → |
 |---|---|
-| Nazwa firmy, logo, strefa czasowa, kolor aplikacji | Firma i Użytkownicy → Informacje o Firmie |
-| Użytkownicy, grupy, uprawnienia | Firma i Użytkownicy → Grupy, Użytkownicy i Uprawnienia |
-| Klucze API, połączenia ERP, konfiguracje eksportu | Integracja |
-| Typy dokumentów, pola, skrypty, EDI, trenowanie modelu | Typy Dokumentów |
-| Ustawienia OCR, drzewa decyzyjne, listy wartości, menedżer reguł | Przetwarzanie Dokumentów |
-| Audyt dostępu, analityka, indeks pełnotekstowy, dziennik zdarzeń | Dzienniki i Wyszukiwanie |
-| Portal dostawców, Watchdog | Konfiguracja |
-
-W każdej grupie najczęściej używane strony są umieszczone na górze.
-
-## Długie strony ustawień — nawigacja kotwicowa
-
-Strony ustawień z wieloma sekcjami (takie jak przegląd ustawień lub konfiguracja Typu Dokumentu) pokazują teraz w nagłówku listę linków kotwicowych. Kliknij kotwicę, aby przeskoczyć do tej sekcji. Adres URL aktualizuje się podczas przewijania, dzięki czemu link do konkretnej sekcji można udostępnić lub dodać do zakładek.
+| Nazwa firmy, adres i identyfikatory prawne | Organization & Access → Company Information |
+| Kolor aplikacji i motyw | Organization & Access → Appearance |
+| Użytkownicy, suborganizacje, grupy, uprawnienia | Organization & Access → Users, Sub-Organizations, Groups and Permissions |
+| Typy dokumentów, pola, skrypty, trenowanie modelu | Document Processing → Document Types |
+| E-dokumenty (EDI) | Document Processing → E-Documents |
+| Ustawienia OCR, drzewa decyzyjne | Document Processing → OCR Settings, Decision Trees |
+| Listy wartości, menedżer reguł | Document Processing → Lookup Master Data → List of Values, Rule Management |
+| Konfiguracje eksportu | Document Processing → Export |
+| Klucze API, jednokrotne logowanie | System & Administration → Integration & SSO |
+| Integracje z zewnętrznymi systemami (ERP), Watchdog | System & Administration → Third-party integrations, Watchdog |
+| Audyt dostępu i dziennik zdarzeń | System & Administration → Activity & Audit |
+| Portal dostawców | Supplier Settings |
 
 ## Znajdowanie dokumentacji podczas pracy — ikony pomocy
 
-Większość stron ustawień, okien dialogowych i ekranów narzędzi pokazuje teraz małą ikonę **?** w nagłówku.
+Wiele stron ustawień, okien dialogowych i ekranów narzędzi pokazuje w nagłówku małą ikonę **?**.
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-pl.png" alt="Ikona pomocy w nagłówku strony"><figcaption><p>Ikona pomocy otwiera odpowiednią stronę dokumentacji w nowej karcie.</p></figcaption></figure>
 
-Kliknięcie otwiera odpowiednią stronę na `docs.docbits.com` w nowej karcie — bez konieczności wyszukiwania właściwej strony w dokumentacji. Ikona uwzględnia twój język interfejsu i otwiera przetłumaczoną dokumentację, jeśli istnieje; w przeciwnym razie przechodzi na angielski.
-
-## Logowanie
-
-Ekran logowania, resetowanie hasła i punkty wejścia SSO (Microsoft 365, Google, Infor OS) mają ten sam układ co reszta DocBits. Błędy pojawiają się bezpośrednio pod polem, które je wywołało; resetowanie hasła i link pomocy znajdują się u dołu formularza. Przepływ jest taki sam jak wcześniej — zmieniono tylko wygląd.
+Kliknięcie ikony otwiera odpowiednią stronę na `docs.docbits.com` w nowej karcie — bez konieczności szukania właściwej strony w dokumentacji. Ikona uwzględnia wybrany język interfejsu i otwiera przetłumaczoną dokumentację, jeśli została opublikowana; w przeciwnym razie przechodzi na angielski.
 
 ## Jeśli czegoś brakuje
 
-Jeśli strona lub ustawienie wydaje się przeniesione i nie potrafisz go znaleźć:
+Jeśli strona lub ustawienie wydaje się przeniesione i nie możesz go znaleźć:
 
-1. Otwórz [Globalne Szybkie Wyszukiwanie](../../end-user-and-partner-section/end-user-section/global-quick-search.md) za pomocą <kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd> i wpisz nazwę funkcji — Szybkie Wyszukiwanie indeksuje każdą stronę aplikacji.
-2. Otwórz [Mapę Witryny](../../end-user-and-partner-section/end-user-section/sitemap.md) pod adresem `/sitemap`, aby zobaczyć pełny, filtrowalny katalog.
-3. Skorzystaj z ikony pomocy na najbliższym ekranie, aby od razu trafić do dokumentacji.
+1. Otwórz [Globalne szybkie wyszukiwanie](../../end-user-and-partner-section/end-user-section/global-quick-search.md) za pomocą <kbd>Cmd</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd> i wpisz nazwę funkcji — szybkie wyszukiwanie indeksuje każdą stronę w aplikacji.
+2. Otwórz [Mapę witryny](../../end-user-and-partner-section/end-user-section/sitemap.md) pod adresem `/sitemap`, aby zobaczyć pełny, filtrowalny katalog.
+3. Użyj ikony pomocy na najbliższym ekranie, aby przejść do dokumentacji.

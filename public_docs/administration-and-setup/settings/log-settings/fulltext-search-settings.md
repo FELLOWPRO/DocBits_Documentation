@@ -6,13 +6,13 @@ Ustawienia Wyszukiwania Pełnotekstowego określają, co DocBits indeksuje i jak
 
 ## Wymagania wstępne
 
-Moduł Wyszukiwania Pełnotekstowego musi być aktywowany w **Settings → Module → Dashboards & Analytics → Full text search**. Jeśli moduł nie jest włączony, okno oferuje trzy działania:
+Moduł Wyszukiwania Pełnotekstowego musi być aktywowany w **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. Jeśli moduł nie jest włączony, okno oferuje trzy działania:
 
 * **Help (?)** — otwiera dokumentację Wyszukiwania Pełnotekstowego w nowej karcie, zanim zmienisz jakiekolwiek ustawienie.
 * **Go to Modules** — otwiera ustawienia modułu Dashboards & Analytics, aby przejrzeć konfigurację.
 * **Enable Now** — otwiera okno subskrypcji. Przejrzyj i potwierdź to okno, zanim moduł zostanie włączony; samo kliknięcie tego przycisku nie włącza modułu.
 
-Strona ustawień sama staje się dostępna, gdy moduł jest aktywny.
+Sama strona ustawień staje się dostępna, gdy moduł jest aktywny. Znajdziesz ją w **Settings → System & Administration** jako **Fulltext Search Settings**, poniżej **System Licenses**.
 
 ## Układ strony
 
@@ -27,7 +27,7 @@ Karta Documents obejmuje wszystko, co dotyczy indeksowania przetworzonych dokume
 * **Reindex actions** — uruchamiają pełną lub przyrostową reindeksację. Podczas trwania reindeksacji widoczny jest postęp na żywo (dokumenty na minutę, ETA), bieżący stan strumienia oraz ostatni błąd (jeśli wystąpił).
 * **Sync diagnostics** — diagnostyka na żądanie w przypadkach, gdy indeks wydaje się niespójny z bazą dokumentów.
 
-<mark>Reindeksacja nie powoduje utraty danych — istniejące wyszukiwanie działa dalej, podczas gdy nowy indeks jest odbudowywany.</mark>
+Reindeksacja nie powoduje utraty danych: istniejące wyszukiwanie działa dalej, podczas gdy nowy indeks jest odbudowywany.
 
 ### Karta ERP
 

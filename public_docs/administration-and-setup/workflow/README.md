@@ -106,7 +106,7 @@ Kolejność wykonania ma znaczenie, gdy kilka workflow przetwarza ten sam dokume
 
 **Standard Workflow**
 
-Dla reguły liniowej wybieram Standard Workflow. Kiedy określa wyzwalacz, I dodaje warunki, a Wtedy wykonuje działania. Biblioteka zawiera dostępne karty.
+Dla reguły liniowej wybieram Standard Workflow. **Kiedy** określa wyzwalacz, **I** dodaje warunki, a **Wtedy** wykonuje działania. Biblioteka zawiera dostępne karty.
 
 **Advanced Workflow**
 
@@ -130,7 +130,7 @@ Card SDK służy do własnych rozszerzeń. Programiści mogą użyć szablonu, p
 
 **Sprawdzenie przygotowania**
 
-Przed budową potwierdzam organizację, dostęp, potrzebną licencję, pola dokumentu i oczekiwany wynik. Decyduję, czy wystarczy reguła liniowa. W następnym filmie tworzymy Standard Workflow krok po kroku.
+Przed budową potwierdzam organizację, dostęp, potrzebną licencję, pola dokumentu i oczekiwany wynik. Decyduję, czy wystarczy reguła liniowa. W następnej lekcji pokazuję, jak zbudować Standard Workflow krok po kroku.
 
 </details>
 

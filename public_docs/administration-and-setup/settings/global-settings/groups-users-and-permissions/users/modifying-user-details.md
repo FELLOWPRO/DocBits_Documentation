@@ -1,45 +1,44 @@
 # Modyfikowanie szczegółów użytkownika
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-pl.png" alt="Zarządzanie użytkownikami z ukrytymi danymi osobowymi."><figcaption><p>Zarządzanie użytkownikami z ukrytymi danymi osobowymi.</p></figcaption></figure>
+Ta strona służy do zmiany danych lub praw użytkownika, wyłączenia konta, gdy ktoś odchodzi, oraz trwałego usunięcia użytkownika. Potrzebujesz praw administratora. Otwórz **Settings → Organization & Access → Users**.
 
-* **Logowanie jako administrator:** Zaloguj się z uprawnieniami administratora.
-* **Dostęp do zarządzania użytkownikami:** Przejdź do ustawień użytkowników, gdzie możesz edytować istniejących użytkowników.
-* **Wybieranie użytkowników:** Znajdź i wybierz użytkownika, którego szczegóły chcesz zmienić. Można to zrobić, klikając nazwę użytkownika lub przycisk edycji obok użytkownika.
+<figure><img src="../../../../../.gitbook/assets/prior-u001-pl.png" alt="Lista użytkowników w Settings z kolumnami Name, E-Mail, Last Login, Admin, System Admin i Active"><figcaption><p>Settings → Organization & Access → Users. Kliknij wiersz, aby otworzyć użytkownika, albo użyj menu Actions wiersza.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="Lista wyboru użytkowników"><figcaption></figcaption></figure>
+## Edycja użytkownika
 
-*   **Edycja szczegółów użytkownika:** Pojawi się formularz zawierający aktualne szczegóły użytkownika. Edytuj wymagane pola zgodnie z wprowadzanymi zmianami. Typowe szczegóły do edytowania to:
+1. Otwórz **Settings → Organization & Access → Users**.
+2. Znajdź użytkownika (jeśli lista jest długa, użyj paska **Search**, który przeszukuje nazwę i adres e-mail) i wybierz **Edit** w menu wiersza albo kliknij wiersz i użyj **Edit** na stronie szczegółów.
+3. Zmień pola w oknie **Edit User**:
 
-    * Imię i nazwisko
-    * Adres e-mail
-    * Rola użytkownika lub poziom uprawnień
+   | Pole | Co robi |
+   |---|---|
+   | **First Name**, **Last Name** | Imię i nazwisko użytkownika wyświetlane w DocBits. Nazwisko jest wymagane. |
+   | **E-Mail** | Tylko do odczytu. Adresu e-mail nie można zmienić. |
+   | **Password** i **Confirm Password** | Opcjonalne. Wypełnij je tylko wtedy, gdy chcesz ustawić użytkownikowi nowe hasło. Hasło musi mieć co najmniej 8 znaków, w tym małą literę, wielką literę, cyfrę i znak specjalny; okno pokazuje, które zasady są spełnione, i ostrzega, gdy oba wpisy się nie zgadzają. Nowe hasło ustawione tutaj kończy bieżące sesje użytkownika. |
+   | **Account Active** | Wyłącz, aby zablokować użytkownikowi logowanie bez usuwania konta. |
+   | **Admin** | Nadaje prawa administratora: dostęp do wszystkich ustawień i zarządzania użytkownikami. Zaznaczenie **System Admin** ustawia je automatycznie. |
+   | **System Admin** | Jedyne konto, którego DocBits używa do automatycznych działań. Jeśli organizacja ma już takie konto, DocBits odmawia drugiego. Nie możesz tego zmienić dla własnego konta. Zobacz [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin). |
 
-    <figure><img src="../../../../../.gitbook/assets/prior-u002-pl.png" alt="Formularz edycji użytkownika z ukrytymi wartościami."><figcaption><p>Formularz edycji użytkownika z ukrytymi wartościami.</p></figcaption></figure>
-* **Zapisywanie zmian:** Przejrzyj wprowadzone zmiany i kliknij Save, aby zapisać nowe szczegóły użytkownika.
+   <figure><img src="../../../../../.gitbook/assets/prior-u002-pl.png" alt="Okno Edit User z polami nazwy, e-maila, hasła, Account Active i ról"><figcaption><p>Okno Edit User.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="Przycisk zapisywania zmian użytkownika"><figcaption></figcaption></figure>
+4. Kliknij **Save**.
 
-* **Przejrzyj wpływ zmian roli:** Jeśli zmieniono rolę użytkownika, przejrzyj wpływ tej zmiany na poziomy dostępu. Upewnij się, że po zmianie roli użytkownik ma uprawnienia wymagane do dalszego wykonywania swoich obowiązków.
-* **Wyślij powiadomienie (opcjonalnie):** Możesz wysłać użytkownikowi powiadomienie, aby poinformować go o wprowadzonych zmianach.
+Zmiana roli wpływa na to, co użytkownik może robić w Settings. Jeśli nadajesz lub odbierasz prawa **Admin**, sprawdź potem, czy użytkownik nadal może wykonywać swoją pracę. To, które dokumenty użytkownik widzi, jest kontrolowane osobno przez [Grupy i uprawnienia](../groups-and-permissions/README.md).
 
-Po zakończeniu tych kroków szczegóły użytkownika zostaną pomyślnie zaktualizowane, a użytkownik będzie miał nowe informacje i uprawnienia zgodnie z wprowadzonymi zmianami.
+## Strona szczegółów użytkownika
 
-## Usuwanie użytkowników:
+Kliknij wiersz, aby otworzyć stronę szczegółów. Pokazuje ona nazwę, plakietkę **Active** lub **Inactive**, adres e-mail i ostatnie logowanie oraz oferuje przyciski **Resend set-password email**, **Edit** i **Delete User**. Poniżej karty pokazują informacje o koncie (data utworzenia, firma, rola, czy użytkownik jest Admin lub System Admin), grupy i suborganizacje, do których użytkownik należy, oraz ostatnią aktywność (ostatnie logowanie, kto ostatnio edytował konto, historia logowań).
 
-* **Wybieranie użytkowników:** Znajdź i wybierz użytkownika, którego dostęp chcesz usunąć. Można to zrobić, klikając nazwę użytkownika lub przycisk edycji obok użytkownika.
+**Resend set-password email** wysyła nowy link po potwierdzeniu. Link jest ważny 24 godziny; wcześniejszy link pozostaje ważny. DocBits pozwala na jeden e-mail na użytkownika i minutę i nie wysyła go dla dezaktywowanych kont.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="Wybór użytkownika do usunięcia"><figcaption></figcaption></figure>
+## Dezaktywuj użytkownika zamiast usuwać
 
-* **Usuwanie dostępu:** Kliknij „delete”, aby usunąć użytkownika.
+Gdy ktoś odchodzi z firmy lub jest nieobecny przez dłuższy czas, wyłącz **Account Active**. Użytkownik nie może się już logować, a konto pozostaje na liście (z odznaczonym polem **Active**), więc możesz je później włączyć ponownie. Przynależność do suborganizacji jest zachowywana. Preferuj to zamiast usuwania.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="Przycisk usuwania użytkownika"><figcaption></figcaption></figure>
+## Usuwanie użytkownika
 
-* **Potwierdzenie:** Zostaniesz poproszony o potwierdzenie usunięcia użytkownika.
+Usunięcie jest trwałe i usuwa użytkownika z Twojej organizacji oraz ze wszystkich jej suborganizacji. Nie możesz usunąć własnego konta. DocBits ostrzega: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="Okno potwierdzenia usunięcia użytkownika"><figcaption></figcaption></figure>
-
-* **Opcjonalne powiadomienie:** Możesz opcjonalnie wysłać użytkownikowi powiadomienie, aby poinformować go o usunięciu jego dostępu.
-* **Przejrzyj zadania i dokumenty:** Przed usunięciem użytkownika przejrzyj, jakie zadania lub dokumenty są mu przypisane. Przenieś lub przekaż odpowiedzialność za te zadania lub dokumenty innemu użytkownikowi, aby upewnić się, że nic nie zostanie zgubione ani niedokończone.
-* **Zapisz zmiany:** Potwierdź usunięcie użytkownika i zapisz zmiany.
-
-Postępując zgodnie z tymi krokami, możesz zapewnić, że dostęp użytkownika zostanie bezpiecznie usunięty, jednocześnie właściwie zarządzając wszystkimi istotnymi zadaniami i dokumentami.
+1. Przed usunięciem sprawdź, jakie zadania lub dokumenty są przypisane do użytkownika, i przekaż je koledze, aby nic nie zostało niedokończone.
+2. Wybierz **Delete** w menu wiersza użytkownika (lub **Delete User** na stronie szczegółów).
+3. Potwierdź przyciskiem **Delete User**.

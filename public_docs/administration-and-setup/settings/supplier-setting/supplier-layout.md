@@ -1,29 +1,36 @@
-# Konfigurowanie formularzy dostawców
+# Układ dostawcy
 
-<figure><img src="../../../.gitbook/assets/supplier-layout-type-pl.png" alt="Wybierz odbiorcę zewnętrznego lub wewnętrznego przed zapisaniem układu."><figcaption><p>Wybierz odbiorcę zewnętrznego lub wewnętrznego przed zapisaniem układu.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/supplier-layout-type-pl.png" alt="Wybierz odbiorcę zewnętrznego lub wewnętrznego przed zapisaniem nowego układu."><figcaption><p>Wybierz odbiorcę zewnętrznego lub wewnętrznego przed zapisaniem nowego układu.</p></figcaption></figure>
 
-Układy dostawców określają formularze zewnętrzne i formularze pracowników. Nie zmieniają wydruku faktury ani nie trenują ekstrakcji. Potrzebujesz praw administratora i uzgodnionych wymagań dla każdej grupy.
+Układy dostawców definiują formularze dla dostawców i dla wewnętrznych pracowników zarządzających dostawcami. Nie definiują wydruku faktury ani nie trenują ekstrakcji faktur. Potrzebujesz dostępu administratora i uzgodnionych wymagań informacyjnych dla każdej grupy odbiorców.
 
-## Wybór odbiorcy
+W skrócie: użyj układu dostawcy, aby zdecydować, które pola dostawca wypełnia podczas rejestracji i które pola widzą Twoi pracownicy w rekordzie dostawcy, oraz aby oznaczyć każde pole jako **Required**, **Read Only** lub **Hidden**.
 
-1. Otwórz **Ustawienia → Ustawienia dostawców → Układ dostawcy**.
-2. Sprawdź istniejące układy i otwórz właściwy przed utworzeniem następnego.
-3. Dla nowego wybierz **Nowy**, czytelny tytuł i typ dokumentu: użytkownik dostawcy dla widoku zewnętrznego lub zarządzanie dostawcami dla wewnętrznego.
-4. Zapisz definicję, otwórz układ z listy i sprawdź odbiorcę.
+Dwa przykłady:
 
-## Pola i struktura
+* **Uczynienie pola obowiązkowym.** Aby każdy nowy dostawca podał numer podatkowy, otwórz pole w **Supplier Fields**, włącz **Required** i umieść je w układzie dla **Supplier User**.
+* **Zachowanie pola wewnętrznym.** Aby przechowywać wartość, którą powinni widzieć tylko Twoi pracownicy, na przykład uwagę wewnętrzną, dodaj pole do układu **Supplier Management** i pomiń je w układzie **Supplier User** albo oznacz je tam jako **Hidden**.
 
-1. Otwórz pola dostawców. Sprawdź tytuł, nazwę pola ERP, listę wartości oraz wymagane, tylko do odczytu i ukryte.
-2. Utwórz pole z nazwą, tytułem i typem. Wybór/wyszukiwanie/opcje potrzebują właściwej listy wartości. Pliki wymagają typu dokumentu; w innych polach sprawdź nazwę ERP.
-3. Zapisz poprawne ustawienia. Definicja i rozmieszczenie to odrębne etapy.
-4. Rozmieść grupy i pola przez **Elementy** i **Pola** we właściwym układzie. Wybierz element i sprawdź dostępne właściwości.
-5. Nadaj grupom poprawne nazwy i tytuły. Nie ukrywaj/blokuj wymaganego pola bez odpowiedniej wartości lub procesu.
-6. Zapisz i otwórz układ ponownie. **Anuluj** opuszcza edytor. Szablon domyślny może zastąpić układ; używaj go świadomie.
+## Wybierz odbiorcę
 
-## Test obu widoków
+1. Otwórz **Settings → Supplier Settings → Supplier Layout**.
+2. Przejrzyj istniejące układy; przed utworzeniem kolejnego otwórz właściwy.
+3. Dla nowego układu wybierz **New**, wpisz rozpoznawalny **Title** i wybierz **Document Name**: **Supplier User** dla dostawców lub **Supplier Management** dla pracowników wewnętrznych.
+4. Zapisz definicję, otwórz jej układ z listy i sprawdź odbiorcę.
 
-Z fikcyjnym dostawcą i kontem testowym osobno sprawdź rejestrację i szczegóły wewnętrzne: komunikaty wymaganych pól, opcje, pliki i ukrycie/tylko odczyt. Zapis w edytorze nie dowodzi rejestracji, zatwierdzenia ani eksportu.
+## Skonfiguruj pola i formularz
 
-Przy brakujących polach sprawdź definicję, widoczność, układ i odbiorcę. Przy brakujących wartościach ERP sprawdź też mapowanie eksportu.
+1. Otwórz **Supplier Fields**. Sprawdź tytuł, **ERP Field Name**, listę wartości oraz ustawienia **Required**, **Read Only** i **Hidden**.
+2. Wybierz **Create Field** dla nowej definicji. Podaj nazwę, tytuł i typ. Pola wyboru/wyszukiwania/radio wymagają odpowiedniej listy wartości. Pola plików wymagają swojego typu dokumentu; w innych polach sprawdź nazwę pola ERP.
+3. Zapisz poprawne ustawienia pól. Definicje i rozmieszczenie w układzie to odrębne kroki.
+4. We właściwym układzie użyj **Elements** i **Fields**, aby rozmieścić grupy i pola. Wybierz element i sprawdź jego dostępne **Properties**.
+5. Podaj poprawne nazwy i tytuły grup. Nie zostawiaj wymaganego pola ukrytego lub tylko do odczytu bez odpowiedniej istniejącej wartości lub procesu.
+6. Zapisz i ponownie otwórz układ, aby sprawdzić zapisane rozmieszczenie. **Cancel** opuszcza edytor. **Use default template** może zastąpić bieżące rozmieszczenie; używaj go świadomie.
 
-Zobacz [Portal dostawców](../../setup/supplier-portal/README.md), [Ustawienia ogólne](supplier-general-settings.md) i [Uprawnienia](supplier-permissions.md).
+## Przetestuj obu odbiorców
+
+Na fikcyjnym dostawcy i testowym koncie dostawcy sprawdź osobno rejestrację dostawcy i wewnętrzne Supplier Details. Zweryfikuj komunikaty o wymaganych polach, wybieralne wartości, przesyłanie plików oraz zachowanie pól ukrytych i tylko do odczytu. Zapis w edytorze nie dowodzi udanej rejestracji, zatwierdzenia ani eksportu do ERP.
+
+W przypadku brakujących pól sprawdź definicję, ustawienie ukrycia, układ i odbiorcę. W przypadku brakujących wartości ERP sprawdź także mapowanie eksportu dostawcy.
+
+Zobacz [Portal dostawców](../../setup/supplier-portal/README.md), [Ogólne ustawienia dostawcy](supplier-general-settings.md) i [Uprawnienia dostawcy](supplier-permissions.md).

@@ -42,7 +42,7 @@ Użyj **Stan**, aby sprawdzić, czy dokument ma wybrany status lub czy jego stat
 
 ## Tabela
 
-Karty te sprawdzają wiersze tabeli dokumentów. Widoczne opcje obejmują sprawdzanie dat, wzorce tekstu, okres przydatności do spożycia i porównania między kolumnami. Wybierz **Nazwa tabeli** i **Nazwa kolumny** przed wybraniem operatora lub wzorca. Zobacz [Tabela](table).
+Karty te sprawdzają wiersze tabeli dokumentów. Widoczne opcje obejmują sprawdzanie dat, wzorce tekstu, okres przydatności do spożycia i porównania między kolumnami. Wybierz nazwę tabeli i nazwę kolumny przed wybraniem operatora lub wzorca. Zobacz [Tabela](table).
 
 <figure><img src="../../../.gitbook/assets/prior-u041-pl.png" alt="Warunki tabel danych. Niektóre fragmenty kart pozostają angielskie. Kategoria Mandatariusz dotyczy przypisanej osoby lub grupy; Sklep na karcie oznacza zapis zwróconych danych."><figcaption><p>Warunki tabel danych. Niektóre fragmenty kart pozostają angielskie. Kategoria Mandatariusz dotyczy przypisanej osoby lub grupy; Sklep na karcie oznacza zapis zwróconych danych.</p></figcaption></figure>
 

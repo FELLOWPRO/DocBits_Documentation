@@ -28,6 +28,6 @@ When **Use E-Text if available** is enabled, DocBits can use text already embedd
 
 An administrator can open **Settings → Document Processing → OCR Settings → General OCR settings** and turn off **Use E-Text if available** for the organization. This changes the default for later processing; check and reprocess already affected documents separately. See [OCR Settings](../../../../administration-and-setup/settings/document-processing/ocr-settings.md) for the other OCR controls.
 
-<figure><img src="../../../../.gitbook/assets/dbdc159-org-ocr-settings-en.png" alt="General OCR settings with the organization-wide Use E-Text if available switch"><figcaption><p>Use the organization setting when the issue affects documents from multiple suppliers.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207.png" alt="General OCR settings with the organization-wide Use E-Text if available switch"><figcaption><p>Use the organization setting when the issue affects documents from multiple suppliers.</p></figcaption></figure>
 
 If the text is still absent after reprocessing, review the scan quality and contact your DocBits administrator or support with the document ID and the page number. Do not send a sensitive document in a public support request.

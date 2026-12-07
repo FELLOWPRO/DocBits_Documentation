@@ -1,78 +1,34 @@
-# EDI Transformatiebestand Gids
+# Gids voor het EDI Transformation-bestand
 
-## 1. Overzicht
+De configuratie **TRANSFORMATION** zet de EDI-invoer om naar de gestructureerde XML die DocBits gebruikt. Het is een **XSLT**-stylesheet. Deze gids is bedoeld voor mensen die een formaat voor elektronische documenten onderhouden; u hebt een representatief EDI-document nodig om een wijziging te controleren.
 
-Het **Transformatiebestand** bepaalt hoe de gestructureerde XML—gemaakt met behulp van het **Structuur Descriptor Bestand**—wordt omgezet in een aangepast XML-formaat dat overeenkomt met de specifieke documenttype- of formuliereisen van uw organisatie.
+## De transformation openen
 
-Deze transformatie wordt uitgevoerd met behulp van **XSLT (Extensible Stylesheet Language Transformations)**, die kunnen worden gemaakt en onderhouden via de **XSLT Editor** in de DocBits-interface.
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen** en open **E-Doc** bij het documenttype dat u wilt configureren.
+2. Klap het formaat **EDI** uit. De stappen worden getoond als pijplijnkaarten. Selecteer de kaart **Transformation** (type XSLT). De schermafbeeldingen tonen het documenttype **Inkooporder**; de stappen zijn voor andere documenttypen hetzelfde.
 
-## 2. Doel en Functie
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-list-en.png" alt="Oudere weergave van de lijst met EDI-formaten met TRANSFORMATION XSLT boven PREVIEW en EXTRACTION PATHS"><figcaption>Kies de stap Transformation van het EDI-formaat (oudere weergave, Engelstalige interface).</figcaption></figure>
 
-* Transformeert de **tussenliggende XML** (output van de Structuur Descriptor) naar een **definitieve XML** die overeenkomt met uw documentenschema.
-* Maakt flexibiliteit mogelijk om verschillende EDI-partnerformaten en interne systeemvereisten aan te passen.
-* Opgebouwd met **XSLT-regels**, waarmee u mappings, waardeopmaak, voorwaardelijke logica en structuur kunt definiëren.
+## Het stylesheet en de versie lezen
 
-## 3. Toegang & Basisbewerking
+De kop toont het formaat en een dropdown met de versies; **Active** markeert de versie die momenteel in gebruik is. Het stylesheet staat in de editor. Het getoonde voorbeeld gebruikt `xsl:value-of` om waarden zoals het ordernummer (`//BEG/BEG03`) en de orderdatum uit de EDI-invoer te kopiëren naar een XML-structuur `PURCHASE_ORDER`, met één `ORDER_LINE` per regelitem `PO1`. Een factuurtransformatie werkt op dezelfde manier, maar levert een factuurstructuur op. Uw document kan andere EDI-paden gebruiken. **Format** rangschikt de bron om te lezen; het activeert geen versie. Als u een Default-stap bewerkt, maakt DocBits eerst een eigen kopie voor uw organisatie.
 
-#### Toegang tot het Bestand
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-detail-en.png" alt="XSLT-editor van TRANSFORMATION met de actieve versie en de mapping van de inkooporder"><figcaption>De actieve EDI-transformatie van een inkooporder (Engelstalige interface).</figcaption></figure>
 
-1.  Ga naar **Instellingen → Documenttype** → \[Uw Document (bijv., _Inkooporder_)] → **E-Doc.**
+**Bewerken** (of het potlood in de versie-dropdown) maakt een **concept** voor wijzigingen. Controleer en test het concept voordat u het activeert met het vinkje in de dropdown. Een geactiveerde versie vervangt de eerder actieve versie. Het prullenbakpictogram verwijdert een ongewenst concept; het wordt alleen aangeboden voor inactieve concepten wanneer er meer dan één versie bestaat.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F1yCRagLzRFmy2hPRDDc1%252Fimage.png%3Falt%3Dmedia%26token%3D020874a9-1eae-4965-9dd2-c23461fc5884\&width=768\&dpr=4\&quality=100\&sign=5e53a730\&sv=2)
-2. Onder het tabblad **E-Doc** selecteert u uw formaat (bijv., **EDI**).
-3.  Klik op **Transformatie** om te bekijken of te bewerken.
+## Testen vóór activering
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FZtaE4dZT9E1exWMZ5FCI%252Fimage.png%3Falt%3Dmedia%26token%3D787868b4-47b4-455e-9a26-112f692b91f3\&width=768\&dpr=4\&quality=100\&sign=460124f1\&sv=2)
+Selecteer een **Voorbeelddocument**, een van de nieuwste documenten van dit formaat of een geplakt document-ID of een URL, en klik op **Alle stappen uitvoeren**. Controleer de geretourneerde uitvoer aan de hand van het oorspronkelijke document en de verwachte XML-velden.
 
-#### Conceptbeheer
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-panel-en.png" alt="Oudere weergave van het testpaneel van de transformatie met een invoerveld Document ID en de knop Test"><figcaption>Test de geselecteerde transformatie met een representatief EDI-document (oudere weergave, Engelstalige interface).</figcaption></figure>
 
-* **Maak een Concept**: Klik op het ✏️ potloodpictogram.
-* **Concepten Verwijderen**: Gebruik het 🗑️ prullenbakpictogram om ongebruikte concepten te verwijderen.
-* **Wijzigingen Activeren**: Klik op het ✅ vinkje om een versie te publiceren.
-  * **Opmerking**: Het activeren van een nieuwe versie zal de vorige versie **automatisch deactiveren**.
+Na de transformatie gebruikt DocBits [Extraction Paths](edi-extraction-paths-file-guide.md) om XML-waarden aan velden te koppelen. Het [Preview-bestand](edi-preview-file-guide.md) bepaalt de leesbare weergave. Zie de [EDI-videogids](edi-videos.md) voor een walkthrough.
 
-## 4. XSLT Editor
+## Documenttype en activering
 
-Het Transformatiebestand wordt bewerkt met behulp van een ingebedde **XSLT Editor** die syntaxmarkering en validatie ondersteunt.
+* Een organisatiespecifiek (Custom) bestand heeft voorrang op de Default voor het gedetecteerde formaat van het elektronische document.
+* Controleer welk knooppunt van de getransformeerde XML het documenttype levert (`invoice_type`); het pad hangt af van het formaat. Een weergegeven Preview bewijst niet welk documenttype is opgeslagen.
+* **Opslaan** slaat een concept op; activeer het na het testen met het vinkje. Opslaan is uitgeschakeld zolang de XSLT geen goedgevormde XML is.
 
-* Voeg sjablonen toe om specifieke paden van de invoer-XML naar de gewenste structuur te mappen.
-* Gebruik voorwaardelijke logica (bijv., `<xsl:if>`, `<xsl:choose>`) om optionele of variabele gegevensformaten te verwerken.
-* Pas opmaakfuncties toe indien nodig (bijv., stringmanipulatie, datumopmaak).
-
-## 5. Voorbeeldfunctie (Voorbeeld Getransformeerde XML)
-
-De **Voorbeeldfunctie** stelt u in staat om te testen en te bekijken hoe een geüpload EDI-bestand wordt verwerkt met behulp van het huidige **Transformatiebestand**.
-
-#### Gebruik
-
-* Upload een EDI-bestand via de standaard uploadstroom.
-* Kopieer de **Document-ID** van het geüploade bestand.
-* Navigeer naar de interface van het **Transformatiebestand**.
-*   Open de **Voorbeeldfunctie**.\
-
-
-    <div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=36ce2b93&#x26;sv=2" alt="" width="375"></div>
-* Voer de **Document-ID** in het veld in en druk op **Test**.
-* De resulterende **getransformeerde XML-uitvoer** wordt weergegeven.
-
-Dit is vooral handig voor het debuggen van XSLT-mappings en om ervoor te zorgen dat de uiteindelijke XML-structuur voldoet aan uw opmaakeisen.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FWbwwmXgp6nRPIb1zBpgj%252Fimage.png%3Falt%3Dmedia%26token%3Dab5766f1-45bf-484e-9aa4-ab3059705591\&width=768\&dpr=4\&quality=100\&sign=46905864\&sv=2)
-
-## 6. Video Doorloop
-
-Een videogids voor dit bestandstype is beschikbaar op de [Videopagina.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Gebruik het om de installatie, bewerking en voorbeeldweergave te volgen.
-
-## Effectieve regels en activering
-
-Organisatiespecifieke regels hebben voorrang op de standaardregels voor het gedetecteerde eDoc-formaat. Controleer de actieve TRANSFORMATION en controleer welke node invoice_type levert in de getransformeerde XML; het pad hangt af van het formaat. Save slaat een concept op; gebruik na het testen het vinkje om het te activeren. Een weergegeven Preview bewijst niet wat het opgeslagen documenttype is. Raadpleeg de [handleiding voor het oplossen van classificatieproblemen](../credit-note-recognized-as-invoice.md) voor codes 381/261, latere scripts en voorzorgsmaatregelen bij opnieuw verwerken.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Bestaand EDI-formaat met de vier geconfigureerde attributen."><figcaption><p>Bestaand EDI-formaat met de vier geconfigureerde attributen.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-nl.png" alt="Actief attribuut TRANSFORMATION: XSLT-broncode voor het transformeren van de tussenliggende XML."><figcaption><p>Actief attribuut TRANSFORMATION: XSLT-broncode voor het transformeren van de tussenliggende XML.</p></figcaption></figure>
-
-
-De weergaven tonen een bestaande configuratie en versie. De instellingen verschillen per documenttype en formaat. Valideer wijzigingen in een concept voordat u ze activeert.
-
-De afbeeldingen tonen de Nederlandstalige proceskaarten en de actieve, alleen-lezen configuratieversie. De tabnaam Builder, technische attribuutnamen en configuratiecode zijn overgenomen uit de geïllustreerde productversie.
+Voor creditnota's die als factuur worden getoond (typecodes 381/261), zie de [handleiding voor het oplossen van classificatieproblemen](../credit-note-recognized-as-invoice.md).

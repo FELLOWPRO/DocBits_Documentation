@@ -4,38 +4,15 @@ hidden: true
 
 # Problemen oplossen
 
-## Tips voor het oplossen van veelvoorkomende problemen
+DocBits ontvangt en leest EDI-berichten; het verstuurt ze niet. Problemen komen dus voort uit een van de vier configuratiebestanden van de [EDI-instellingen](README.md) of uit het bericht zelf. Test met **Voorbeelddocument** en **Alle stappen uitvoeren** met het betreffende document.
 
-**Fouten in gegevensopmaak:**
+| Symptoom | Waarschijnlijke oorzaak | Wat u controleert |
+| :--- | :--- | :--- |
+| Samenhangende segmenten (bijvoorbeeld naam- en adresregels) worden niet gegroepeerd | De [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) noemt het segment of de lus niet | Open de Structure Descriptor, selecteer het betreffende document als **Voorbeelddocument** en klik op **Alle stappen uitvoeren**. |
+| De getransformeerde XML is leeg of mist een waarde | De [Transformation](edi-transformation-file-guide.md) selecteert niet het segment dat de waarde bevat | Vergelijk de XSLT-expressies `select` met de segmenten van uw bericht. |
+| Een DocBits-veld of tabel is leeg hoewel de XML de waarde bevat | De XPath in de [Extraction Paths](edi-extraction-paths-file-guide.md) komt niet overeen met de XML-structuur | Kopieer het pad uit de getransformeerde XML van uw eigen document. |
+| De leesbare weergave ziet er verkeerd uit, maar de veldwaarden kloppen | Het stylesheet van de [Preview](edi-preview-file-guide.md) | Corrigeer het PREVIEW-bestand. Een correcte preview bewijst niet welk documenttype is opgeslagen. |
+| Een wijziging heeft geen effect | De wijziging is nog een concept, of een Custom-versie heeft voorrang op de Default | Controleer welke versie als **Active** is gemarkeerd en de status ervan (Default of Custom). |
+| Een creditnota wordt als factuur getoond | De typecode is niet aan het type creditnota gekoppeld | Zie [Elektronische creditnota wordt als factuur herkend](../credit-note-recognized-as-invoice.md). |
 
-* Controleer de EDI-structuur en het berichtformaat zorgvuldig op overeenstemming met de normen en specificaties.
-* Valideer de syntaxis en opmaak van velden volgens afgesproken normen zoals ANSI X12 of EDIFACT.
-* Controleer of transformaties en sjablonen juist zijn ingesteld om gegevens correct op te maken en te interpreteren.
-
-**Compatibiliteitsproblemen met partners:**
-
-* Controleer of de configuraties en specificaties van uw zakenpartner overeenkomen met die van uzelf.
-* Bespreek verschillen en incompatibiliteiten met uw partner en zoek samen oplossingen.
-* Pas EDI-configuraties zo nodig aan om de compatibiliteit te verbeteren.
-
-**Verzendfouten afhandelen:**
-
-* Controleer EDI-overdrachten regelmatig om fouten en uitval vroeg te herkennen.
-* Richt foutdetectie en herstel in, bijvoorbeeld automatische meldingen bij verzendfouten en nieuwe pogingen bij mislukte overdrachten.
-* Test overdrachtsprocessen regelmatig om de betrouwbaarheid en correcte werking te controleren.
-
-**Fouten documenteren en vastleggen:**
-
-* Leg fouten en problemen bij EDI-transacties gedetailleerd vast, inclusief oorzaken en genomen maatregelen.
-* Documenteer oplossingen voor terugkerende problemen om toekomstige fouten sneller op te lossen en te voorkomen.
-
-**Deskundigen betrekken:**
-
-* Schakel zo nodig deskundigen of EDI-adviseurs in voor complexe problemen en specifieke uitdagingen.
-* Gebruik fora, trainingen en ondersteuning van EDI-leveranciers voor extra hulp bij probleemoplossing.
-
-Door deze tips systematisch toe te passen, kunt u problemen met EDI-transacties oplossen en de betrouwbaarheid van elektronische zakelijke communicatie verbeteren.
-
-## Effectieve regels en activering
-
-Als een elektronische creditnota als Invoice verschijnt, volg dan de [handleiding voor het oplossen van classificatieproblemen](../credit-note-recognized-as-invoice.md). Deze behandelt de effectieve aangepaste of standaardbron, typecodes, Extraction Paths en veilige activering.
+Als een veld in de [EDI-mappings](edi-mappings/README.md) als "not mapped yet" is vermeld, heeft de referentie er geen bronelement voor; voeg er een toe in de Transformation en Extraction Paths als uw partner het verstuurt.

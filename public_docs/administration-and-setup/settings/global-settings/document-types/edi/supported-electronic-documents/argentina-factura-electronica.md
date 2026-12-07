@@ -7,7 +7,7 @@ description: Ondersteuning voor het elektronische document ARGENTINA FACTURA ELE
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Argentinië](argentina.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en test een echt creditnotavoorbeeld.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Argentinië](argentina.md). Er bestaat een classificatievermelding voor creditnota’s, maar die heeft geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en test met een echt creditnotavoorbeeld.
 {% endhint %}
 
 | Eigenschap           | Waarde                                                                  |
@@ -18,7 +18,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard**        | Argentina Factura Electrónica (AFIP-comprobante-types buiten Factura A) |
 | **Locale**           | `es_AR`                                                                 |
 
-ARGENTINA FACTURA ELECTRONICA omvat de bredere set Argentijnse elektronische AFIP-documenten naast Factura A (type 001). Hieronder vallen andere comprobante-types zoals Factura B (type 006), Factura C (type 011), Nota de Crédito (type 003) en andere varianten. DocBits herkent het documenttype automatisch aan `<tipoComprobante>` en past de bijbehorende extractie toe.
+ARGENTINA FACTURA ELECTRONICA omvat de bredere set Argentijnse elektronische AFIP-documenten naast Factura A (type 001), dat door [ARGENTINA AFIP](argentina-afip.md) wordt afgehandeld. Hieronder vallen andere comprobante-types zoals Factura B (type 006), Factura C (type 011), Nota de Crédito (type 003) en andere varianten. DocBits herkent het documenttype automatisch aan `<tipoComprobante>` en past de bijbehorende extractie toe.
 
 ## Ondersteuningsstatus
 

@@ -6,10 +6,10 @@ Deze historische voorbeelden tonen de factuur in de externe doelsystemen. Gebrui
 
 <figure><img src="../../../../../../.gitbook/assets/image (15) (1).png" alt="Historisch IDM-voorbeeld met een voorbeeldfactuur en bijbehorende attributen. De externe IDM-interface gebruikt Duits en Engels."><figcaption><p>Historisch IDM-voorbeeld met een voorbeeldfactuur en bijbehorende attributen. De externe IDM-interface gebruikt Duits en Engels.</p></figcaption></figure>
 
-## Export naar Infor ERP (LN)
+## Export naar Infor ERP / SAP
 
-<figure><img src="../../../../../../.gitbook/assets/image (359).png" alt="Historisch voorbeeld van de ontvangen factuur in Infor ERP (LN). De externe ERP-interface gebruikt Engels; de namen van documentvelden blijven ongewijzigd."><figcaption><p>Historisch voorbeeld van de ontvangen factuur in Infor ERP (LN). De externe ERP-interface gebruikt Engels; de namen van documentvelden blijven ongewijzigd.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (359).png" alt="Historisch voorbeeld van de ontvangen factuur in Infor ERP / SAP. De externe ERP-interface gebruikt Engels; de namen van documentvelden blijven ongewijzigd."><figcaption><p>Historisch voorbeeld van de ontvangen factuur in Infor ERP / SAP. De externe ERP-interface gebruikt Engels; de namen van documentvelden blijven ongewijzigd.</p></figcaption></figure>
 
-## Export naar Infor ERP (M3)
+## Export naar Infor M3
 
-<figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor ERP (M3). De externe ERP-interface gebruikt Engels."><figcaption><p>Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor ERP (M3). De externe ERP-interface gebruikt Engels.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (352).png" alt="Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor M3. De externe ERP-interface gebruikt Engels."><figcaption><p>Historisch voorbeeld van de ontvangen leveranciersfactuur in Infor M3. De externe ERP-interface gebruikt Engels.</p></figcaption></figure>

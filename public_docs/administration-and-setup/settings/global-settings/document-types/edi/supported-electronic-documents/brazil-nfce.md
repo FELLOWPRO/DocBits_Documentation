@@ -7,7 +7,7 @@ description: BRAZIL NFC-E ondersteuning voor elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Brazilië](brazil.md). Dit zijn verschillende documentfamilies. Een geconfigureerde NFS-e-versie certificeert niet elk gemeentelijk schema of elke nationale indeling voor dienstenfacturen.
+**Voordat u op dit formaat vertrouwt.** Brazilië heeft meerdere documentfamilies met verschillende schema's: NF-e (goederen, model 55), NFC-e (retail, model 65), CT-e (transport, model 57) en NFS-e (diensten). Kies de pagina die past bij de modelcode of de naamruimte van uw bestand. Landenoverzicht: [Brazilië](brazil.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -20,7 +20,11 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) is de Braziliaanse elektronische factuur voor retailverkopen aan eindconsumenten. Het deelt het NF-e XML-schema (naamruimte `nfeProc`) maar gebruikt modelcode 65. NFC-e documenten bevatten doorgaans een CPF (persoonlijk belastingnummer) voor de koper in plaats van een CNPJ, en bevatten geen PIS/COFINS per regel voor eenvoudige retailtransacties.
 
-## Ondersteuningsstatus
+## Waar vindt u het
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
 |-----------|--------|
@@ -28,11 +32,15 @@ NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) is de Braziliaans
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
 
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening of acceptatie door een belastingautoriteit of netwerk. Test representatieve bestanden van uw eigen handelspartners vóór de ingebruikname.
+
 ## Standaard Voorbeeld
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfce-preview.png" alt="Brazil NFC-e voorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een BRAZIL NFC-E document</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Voorbeeld van een Braziliaanse NF-e in DocBits"><figcaption><p>Voorbeeld van een Braziliaanse NF-e. NFC-e gebruikt hetzelfde XML-schema als NF-e, dus DocBits rendert het met dezelfde soort lay-out.</p></figcaption></figure>
 
 ## Veldmapping
+
+De tabellen tonen waar DocBits elke waarde in het XML-bestand leest (de kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de opmerking.
 
 ### Kopvelden
 

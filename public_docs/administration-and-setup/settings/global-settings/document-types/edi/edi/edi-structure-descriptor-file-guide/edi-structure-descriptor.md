@@ -1,8 +1,8 @@
 # EDI Structuur beschrijving
 
-Het primaire doel van de structuurbeschrijving is om de elementen van een EDI-bericht op een logische en georganiseerde manier te schetsen, zodat de gegevens gemakkelijker te beheren en te parseren zijn. Het geeft de hiërarchie van het bericht weer.
+Deze pagina legt een structuurbeschrijving uit voor een bericht in X12-stijl voor een inkooporder, zoals gebruikt in de voorbeelden. Het primaire doel van de structuurbeschrijving is om de elementen van een EDI-bericht op een logische en georganiseerde manier te schetsen, zodat de gegevens gemakkelijker te beheren en te parseren zijn. Het geeft de hiërarchie van het bericht weer.
 
-### Elementen van de structuur beschrijving
+## Elementen van de structuurbeschrijving
 
 **N1** – Bevat de volgende velden:
 
@@ -34,9 +34,11 @@ Het primaire doel van de structuurbeschrijving is om de elementen van een EDI-be
 * **SAC** – Service, promotie, toelage of kosteninformatie (kan onafhankelijk worden gebruikt of binnen de IT1-loop om extra kosten/kortingen te vertegenwoordigen).
 * **TXI** – Belastinginformatie met betrekking tot SAC (bijv., belastingen op kosten of toelagen).
 
-### Hier is het volledige voorbeeld van een structuur beschrijving in een JSON-formaat:
+## Volledig voorbeeld (JSON)
 
-```
+Elke sleutel op het hoogste niveau is een segmentgroep. `fields` noemt de segmenten die bij de groep horen; `loops` noemt herhalende subgroepen binnen de groep (bijvoorbeeld het segment voor toeslagen en kosten `SAC` binnen een `IT1`-regelitem).
+
+```json
 {
     "N1": {
         "fields": [

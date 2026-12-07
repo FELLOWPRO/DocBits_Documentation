@@ -1,6 +1,8 @@
 # Geval 7: hoeveelheid binnen tolerantie, eenheidsprijs buiten tolerantie (positieve afwijking afgewezen)
 
-Het volgende scenario is een voorbeeld van een geconfigureerde mapping en geen aantoonbaar uitgerold standaardsjabloon. De werkelijke uitvoer, bedragen, tekens en documenttypen hangen af van de actieve regels en expressies voor `conflict_resolution`, de exportmapping en de goedkeuringsbesluiten. Elke hieronder beschreven debet- of creditnota is afhankelijk van die configuratie; het voorbeeld garandeert geen automatische uitgifte of wettelijke naleving.
+{% hint style="info" %}
+Dit is een illustratief voorbeeld van een geconfigureerde mapping, geen standaardgedrag. De werkelijke resultaten hangen af van uw actieve regels, de exportmapping en de goedkeuringsbesluiten. Zie het [overzicht](README.md).
+{% endhint %}
 
 ## Scenario:
 
@@ -8,7 +10,7 @@ De hoeveelheid valt binnen de tolerantie, maar de eenheidsprijs overschrijdt het
 
 ## Actie:
 
-Het systeem wijst de eenheidsprijs van de factuur af, past deze aan zodat deze overeenkomt met de inkooporder, en kan een debetnota genereren om het te veel gefactureerde bedrag te verwerken.
+De voorbeeldmapping wijst de eenheidsprijs van de factuur af, past deze aan zodat deze overeenkomt met de inkooporder en koppelt, als de exportmapping dit voorziet, het te veel gefactureerde bedrag aan een debet- of creditnota.
 
 ## Voorbeeld:
 
@@ -24,18 +26,15 @@ Het systeem wijst de eenheidsprijs van de factuur af, past deze aan zodat deze o
   * Quantity Tolerance: ±2%
   * Unit Price Tolerance: ±1%
 
-Omdat de hoeveelheid (198 eenheden) binnen het aanvaardbare tolerantiebereik valt, maar de eenheidsprijs ($17.00) de aanvaardbare tolerantie overschrijdt en niet is goedgekeurd, zal het systeem:
+Omdat de hoeveelheid (198 eenheden) binnen het aanvaardbare tolerantiebereik valt, maar de eenheidsprijs ($17.00) de aanvaardbare tolerantie overschrijdt en niet is goedgekeurd, doet de voorbeeldmapping het volgende:
 
-1. **De gefactureerde eenheidsprijs afwijzen:** Het systeem accepteert de gefactureerde eenheidsprijs van $17.00 niet.
-2. **De eenheidsprijs aanpassen:** Het systeem past de eenheidsprijs aan zodat deze overeenkomt met de oorspronkelijke eenheidsprijs van de inkooporder.
+1. **De gefactureerde eenheidsprijs afwijzen:** De voorbeeldmapping accepteert de gefactureerde eenheidsprijs van $17.00 niet.
+2. **De eenheidsprijs aanpassen:** De voorbeeldmapping past de eenheidsprijs aan zodat deze overeenkomt met de oorspronkelijke eenheidsprijs van de inkooporder.
    * Adjusted Unit Price = $15.00 (from PO)
-3. **Het gecorrigeerde totaalbedrag berekenen:** Met de aangepaste eenheidsprijs berekent het systeem het totaalbedrag opnieuw.
+3. **Het gecorrigeerde totaalbedrag berekenen:** Met de aangepaste eenheidsprijs berekent de voorbeeldmapping het totaalbedrag opnieuw.
    * **Corrected Total Amount = Quantity × Adjusted Unit Price**
    * **Corrected Total Amount = 198 units × $15.00 per unit = $2,970.00**
-4. **Een debetnota genereren:** Het systeem genereert een debetnota om het verschil als gevolg van de te hoge facturering te verwerken.
-   * **Debit Note Amount = Original Invoice Total - Corrected Total Amount**
-   * **Debit Note Amount = $3,366.00 - $2,970.00 = $396.00**
-   * Deze debetnota vertegenwoordigt het bedrag dat de leverancier te veel in rekening heeft gebracht.
-5. **De factuur verwerken:** Het systeem verwerkt de factuur met het gecorrigeerde totaalbedrag van $2,970.00 en geeft een debetnota van $396.00 uit om de te hoge facturering te compenseren.
-
-Deze aanpak zorgt ervoor dat eventuele te hoge facturering wordt gecorrigeerd, zodat de transactie aansluit bij de voorwaarden van de inkooporder en de financiële belangen van het bedrijf worden beschermd.
+4. **Het verschil mappen:** Als de exportmapping dit voorziet, kan het te veel gefactureerde bedrag aan een debet- of creditnota worden gekoppeld.
+   * **Overcharged Amount = Original Invoice Total - Corrected Total Amount**
+   * **Overcharged Amount = $3,366.00 - $2,970.00 = $396.00**
+5. **De factuur verwerken:** De voorbeeldmapping verwerkt de factuur met het gecorrigeerde totaalbedrag van $2,970.00 en behandelt, waar dit is gemapt, de te veel gefactureerde $396.00 als debet- of creditnota.

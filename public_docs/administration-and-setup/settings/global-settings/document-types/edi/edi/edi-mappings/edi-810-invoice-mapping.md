@@ -1,6 +1,6 @@
 # EDI 810-factuurmapping
 
-Dit zijn voorbeeldverwijzingen naar bronvelden voor X12 004010, geen geverifieerde actieve DocBits-koppeling. Controleer vóór de extractieconfiguratie de partnerhandleiding, segmentlussen, kwalificatiecodes, status, valuta, eenheden en prijsbasis. N2-bedragen hebben twee impliciete decimalen. Hoeveelheid maal eenheidsprijs voegt geen belasting toe; pas afgesproken belasting- en kortingsregels afzonderlijk toe.
+Dit zijn illustratieve verwijzingen naar bronvelden voor X12 004010, geen geverifieerde actieve DocBits-mapping. Controleer ze aan de hand van de implementatiegids van uw partner en test met een representatief bestand voordat u erop vertrouwt. N2-bedragen hebben twee impliciete decimalen.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

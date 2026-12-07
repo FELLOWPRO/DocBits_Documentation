@@ -39,5 +39,3 @@ Keep the original XML (or the PDF with its embedded XML) and read the declared v
 ## Related format reference
 
 * [🇵🇱 KSEF](ksef.md)
-* [🇵🇱 KSEF FA2](ksef-fa2.md)
-* [🇵🇱 KSEF FA3](ksef-fa3.md)

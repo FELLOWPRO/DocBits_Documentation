@@ -52,6 +52,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 4. Test representative source files for each syntax, version and business document you need. Verify key fields, amounts, tax, invoice/credit-note classification and the ERP export.
 5. Confirm validation policy and transport separately. Preserve custom mappings and check approvals and export history before restarting existing documents.
 
-## Related format reference
-
-* [🇨🇷 COSTA RICA](costa-rica-1.md)

@@ -14,7 +14,9 @@ Welcome to the DocBits scripting guide! Here, you'll learn how to use scripts to
 
 ### Getting Started
 
-Scripts in DocBits are written in Python. They interact with document fields and metadata to perform a wide range of operations, from simple data formatting to complex logic.
+Scripts in DocBits are written in Python. They interact with document fields and metadata to perform a wide range of operations, from simple data formatting to complex logic. A script runs at the point of processing set in its **Trigger On** option (for example **After Extraction** or **Before Validation**); see [Script](../README.md) for the full list and [Creating and Editing Scripts](../creating-and-editing-scripts.md) for the editor.
+
+The variables that every script receives, such as `document_data`, are listed under [Context Variables](context-variables.md). The functions are grouped in [Functions](functions.md).
 
 #### Key Functions
 
@@ -50,4 +52,4 @@ if currency_value:
     set_field_value(document_data, "currency", currency_value)
 ```
 
-
+More examples for lookups, PO matching, tasks, due dates, tax codes and duplicate detection are in the [Sample Scripts](sample-scripts/README.md). Test every script before you switch it on, see [Testing Scripts](../testing-scripts.md).

@@ -5,17 +5,19 @@ description: ZATCA TAX INVOICE electronic document support in DocBits
 # 🇸🇦 ZATCA TAX INVOICE
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Saudi Arabia](saudi-arabia.md). These labels describe different processes and invoice variants. Parsing does not prove signing, clearance or reporting through ZATCA.
+ZATCA is Saudi Arabia's tax authority (Zakat, Tax and Customs Authority). DocBits reads, previews and maps ZATCA UBL 2.1 XML files. It does not sign invoices, clear them with ZATCA or report them to ZATCA; those steps stay with the issuer's system. For the four ZATCA labels and the configuration check see the country guide: [Saudi Arabia](saudi-arabia.md).
 {% endhint %}
 
-| Property             | Value                      |
-| -------------------- | -------------------------- |
-| **Country / Region** | Saudi Arabia               |
-| **Document Types**   | Standard Tax Invoice       |
-| **Format**           | UBL 2.1 XML                |
+| Property             | Value |
+| -------------------- | ----- |
+| **Country / Region** | Saudi Arabia |
+| **Document Types**   | Standard Tax Invoice |
+| **Format**           | UBL 2.1 XML |
 | **Standard**         | ZATCA Standard Tax Invoice |
 
-ZATCA Tax Invoice is the standard B2B tax invoice format in the Saudi Arabian e-invoicing system. It requires complete buyer and seller identification (including VAT registration numbers), detailed line items with VAT calculations, and must be cleared through the ZATCA platform before being shared with the buyer.
+ZATCA Tax Invoice is the standard business-to-business (B2B) tax invoice in the Saudi Arabian e-invoicing system. It requires complete buyer and seller identification (including VAT registration numbers) and detailed line items with VAT calculations. The issuer must clear it through the ZATCA platform before sharing it with the buyer.
+
+Simplified business-to-consumer invoices use [ZATCA SIMPLIFIED](zatca-simplified.md) instead.
 
 ## Support Status
 
@@ -25,10 +27,10 @@ ZATCA Tax Invoice is the standard B2B tax invoice format in the Saudi Arabian e-
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
-## Default Preview
-
-<figure><img src="../../../../../../.gitbook/assets/zatca-reporting-preview.png" alt="ZATCA Tax Invoice preview in DocBits"><figcaption><p>Default DocBits preview for a Saudi Arabia ZATCA Tax Invoice</p></figcaption></figure>
-
 ## Related
 
+* [ZATCA FATOORAH](zatca-fatoorah.md)
+* [ZATCA REPORTING](zatca-reporting.md)
+* [ZATCA SIMPLIFIED](zatca-simplified.md)
+* [Saudi Arabia country guide](saudi-arabia.md)
 * [Supported Electronic Documents](./)

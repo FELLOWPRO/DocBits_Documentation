@@ -1,29 +1,30 @@
 # Testing the model
 
-## Evaluate with independent test documents
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-en-light-20261029.png" alt=""></picture><figcaption><p>Evaluate with independent test documents</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-en-light-20261029.png" alt="Evaluate with independent test documents"></picture><figcaption><p>Evaluate with independent test documents</p></figcaption></figure>
+**Test classification** checks which document type and origin DocBits assigns to a document. Use it after every training to see whether the model recognises your documents correctly.
 
-Training data and test documents serve different purposes. For independent test documents, define the expected document types and field values, then compare them with the predictions. Record the model version, sample, discrepancies and technical failures. Make targeted improvements and repeat the test with the same evaluation protocol. The values shown are an example, not an accuracy measurement.
+Test with documents that were **not** used for training, otherwise the result says little about new documents.
 
+## Run a test
 
-Test with representative documents that were not used for training. Prepare the expected answers for each document: its type and, when evaluating extraction, its field values.
+1. Open **Settings → Document Processing → Document Types** and select **Model Training** on the card of the document type you want to test.
+2. Click **Test classification**. The button is disabled while the training list holds fewer than 10 documents (when a training limit applies).
+3. Drag a PDF into the dialog or select it with the upload field.
+4. Wait for the result.
 
-## Run the test
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Model Training page with the Import, Train model and Test classification buttons above the training document list"><figcaption><p>The Test classification button is next to Train model.</p></figcaption></figure>
 
-1. Open model training for the document type to evaluate.
-2. Select the classification test if your version provides it.
-3. Select the sample and start evaluation with the available options.
-4. Wait for completion and record results and errors. A technical failure or incomplete test does not count as a correct classification.
+## Read the result
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Model-training overview: available data and actions; no training or import was started."><figcaption><p>Model-training overview: available data and actions; no training or import was started.</p></figcaption></figure>
+| Result | Meaning |
+| --- | --- |
+| **Status** | **Success** if the document type found equals the document type you are testing, otherwise **Failed**. |
+| **Doc Type** and **Doc Type Score** | The document type DocBits found and how confident it is, in percent. |
+| **Doc Locale** and **Doc Locale Score** | The origin (country or language) DocBits found and how confident it is, in percent. |
 
-## Interpret results
+A single successful test does not guarantee the same result for every future document. Test several documents, including different suppliers and layouts, and note which ones fail.
 
-Compare predictions with expected answers and analyze errors by type and format. If you calculate accuracy, precision, recall or F1 score, also report sample size and evaluated categories. Do not attribute metrics to the product that your version does not display; you can calculate them separately from exported or recorded results.
+## If tests fail
 
-Classification and extraction rules are separate settings from model training. Check their effect when they participate in processing. Do not change a rule solely to hide an error in the test sample.
-
-## Improve and repeat
-
-Correct training data, labels or settings actually available in your installation, then retrain if needed. Repeat the test with the same protocol and retain an independent sample. Document the version, data, results and regressions. A good sample result does not guarantee the same performance on all future documents.
+Import more and more varied samples of the failed document type, train again and repeat the test with the same documents. See [Best practices](best-practices.md).

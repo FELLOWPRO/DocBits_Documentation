@@ -1,6 +1,6 @@
 # Configuring Field Properties
 
-Open **Settings → Document Types → Fields** and select the document type. The images show Invoice fields in the English interface; technical identifiers such as `invoice_id` remain unchanged.
+Open **Settings → Document Processing → Document Types** and select **Fields** on the card of the document type. The images show Invoice fields in the English interface; technical identifiers such as `invoice_id` remain unchanged. A change applies to this document type only.
 
 <figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview.png" alt="English field settings for required, read-only, hidden and force-validation properties."><figcaption><p>English field settings for required, read-only, hidden and force-validation properties.</p></figcaption></figure>
 
@@ -18,11 +18,15 @@ Open **Settings → Document Types → Fields** and select the document type. Th
 | **Read Only** | Show a field without allowing users to edit its value. |
 | **Hidden** | Keep the field out of the normal document view. |
 | **Force Validation** | Requires an explicit check of the field. It does not create a comparison rule or regular expression; configure custom validation rules separately. |
-| **Use AI** | Request or stop AI extraction for this field. The row displays whether extraction is requested. |
+| **Use AI** | **Default** follows the setting of your organisation, **Yes** requests AI extraction for this field and **No** switches it off, so the field is not filled by the AI. The row displays whether extraction is requested. |
 | **OCR** | Enter the field's OCR confidence threshold. This is a number, not an on/off switch or a language setting. |
 | **Match Score** | Enter the field's matching threshold. This is a number, not an on/off switch. |
 
 The **OCR** and **Match Score** sliders under **Recognition Settings** apply values across the field list. The checkboxes directly below the column titles apply **Required**, **Read Only**, **Hidden**, or **Force Validation** across the list. Review the affected rows before selecting **Save Settings**. **Restore Defaults** resets the field configuration; use it only when you intend to replace your changes.
+
+## Combining properties
+
+A field that is **Required** must contain a value even if it is **Hidden** or **Read Only**. Make sure such a field is filled by the extraction, a formula or a script, otherwise users cannot complete the document. Hidden and read-only fields are not checked for **Force Validation** or the OCR and Match Score thresholds.
 
 ## Other controls in this view
 

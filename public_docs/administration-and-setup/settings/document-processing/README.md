@@ -1,19 +1,26 @@
 # Document Processing
 
-The **Document Processing** settings control how DocBits reads, enriches and exports documents. Open **Settings** and choose the area you need under **Document Processing**.
+The **Document Processing** settings control how DocBits reads, classifies, enriches, validates and exports documents, and how long it keeps them. You find them in **Settings** under the group **Document Processing**.
 
-* [OCR Settings](ocr-settings.md): how text is read from documents.
-* [Master Data Lookup](master-data-lookup.md): how extracted values are looked up against your master data.
-* [Due Date Calculation](due-date-calculation.md): how due dates are derived.
-* [Export](export/README.md): where and how processed documents are exported.
+Most areas change the behavior for **every new document** of the organization. Check a change with a test document first, and change one area at a time so that you can tell which change had which effect.
 
-For example, open **OCR Settings** to review **General OCR settings**. **Use E-Text if available** uses embedded electronic text, **Use DESKEW if available** straightens scanned pages, and **AI OCR Version** selects the recognition engine version. See [OCR Settings](ocr-settings.md#general-ocr-settings) for the detailed controls.
+| Area | What it is for | When to change it |
+| --- | --- | --- |
+| [Document Types](../global-settings/document-types/README.md) | Fields, tables and options per document type. | When a document type needs other fields or behavior. |
+| [Import](import/README.md) | Automatic import by FTP/SFTP and email. | When documents should arrive automatically. |
+| [OCR Settings](ocr-settings.md) | How text is read from documents. | When text is missing or read incorrectly. |
+| [Classification And Extraction](classification-and-extraction/README.md) | How the document type is recognized and values are extracted. | When documents are assigned to the wrong type or values are missing. |
+| [Master Data Lookup](master-data-lookup.md) | Compares extracted values with your master data. | When values should be completed or checked against reference data. |
+| [List Of Values](list-of-values.md) | Lists of permitted values for fields. | When a field should only accept defined values. |
+| [Rule Manager](rule-manager/README.md) | Rules for resolving differences between invoice and purchase order data. | When PO matching or export needs your own resolution rules. |
+| [Decision Trees](decision-trees/README.md) | Rule-based routing and decisions. | When documents should be routed or priced by conditions. |
+| [E-Documents](e-documents/README.md) | Validation of electronic invoices (for example XRechnung, ZUGFeRD). | When incoming electronic invoices should be checked against standards. |
+| [Due Date Calculation](due-date-calculation.md) | How due dates and discount dates are derived from payment terms. | When due dates differ from your payment terms. |
+| [Export](export/README.md) | Where and how processed documents are exported. | When documents should leave DocBits in another way. |
+| [Module](module/README.md) | Switches for optional modules, for example order and finance. | When a module should be enabled or disabled. |
+| [Documents Expiry](documents-expiry.md) | How long documents are kept before they are deleted. | When retention rules change. |
 
-<figure><img src="../../../.gitbook/assets/ocr-general-20261207.png" alt="General OCR settings in the English DocBits interface with Use E-Text if available, Use DESKEW if available, and AI OCR Version controls"><figcaption><p>General OCR settings are one area of Document Processing. The selected values depend on your organisation.</p></figcaption></figure>
-
-Further areas in this section include [Import](import/README.md), [Classification And Extraction](classification-and-extraction/README.md), [Rule Manager](rule-manager/README.md), [List Of Values](list-of-values.md) and [Module](module/README.md).
-
-If you are troubleshooting, start with the step where you see the problem instead of changing several settings at once:
+## Where to start when something is wrong
 
 | What you want to check | Guide |
 | --- | --- |
@@ -22,5 +29,3 @@ If you are troubleshooting, start with the step where you see the problem instea
 | A due date is unexpected | [Due Date Calculation](due-date-calculation.md) |
 | A document should leave DocBits | [Export](export/README.md) |
 | A rule should route or change a document | [Decision Trees](decision-trees/README.md) |
-
-If a setting does not behave as expected, check it with a test document first. A change here can affect every new document of the organisation.

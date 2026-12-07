@@ -24,23 +24,33 @@ Every format in the table has all four components (recognition, Transformation, 
 
 ### XRechnung
 
-Invoice formats by version. For versions 3.0, 3.0.1 and 3.0.2 the CII format also has a separate credit-note entry.
+XRechnung is the German standard for electronic invoices to public bodies and their suppliers. It is based on EN 16931 and is available in two syntaxes, **CII** and **UBL**. DocBits has a format label for every version below in both syntaxes (26 labels). For versions 3.0, 3.0.1 and 3.0.2 the CII format also has a separate credit-note entry.
 
-| Version | CII | UBL | CII credit note |
-| --- | --- | --- | --- |
-| 1.0 | Yes | Yes | - |
-| 1.1 | Yes | Yes | - |
-| 1.2 | Yes | Yes | - |
-| 1.2.1 | Yes | Yes | - |
-| 1.2.2 | Yes | Yes | - |
-| 2.0 | Yes | Yes | - |
-| 2.0.1 | Yes | Yes | - |
-| 2.1 | Yes | Yes | - |
-| 2.2 | Yes | Yes | - |
-| 2.3 | Yes | Yes | - |
-| 3.0 | Yes | Yes | Yes |
-| 3.0.1 | Yes | Yes | Yes |
-| 3.0.2 | Yes | Yes | Yes |
+| Version | What it is | CII | UBL | CII credit note | Practical note |
+| --- | --- | --- | --- | --- | --- |
+| 1.0 | Early release | Yes | Yes | - | Kept for legacy documents. |
+| 1.1 | Early release | Yes | Yes | - | Kept for legacy documents. |
+| 1.2 | Early release | Yes | Yes | - | Kept for legacy documents. |
+| 1.2.1 | Early release | Yes | Yes | - | Kept for legacy documents. |
+| 1.2.2 | Early release | Yes | Yes | - | Kept for legacy documents. |
+| 2.0 | Major restructuring with updated validation rules | Yes | Yes | - | Previous generation. |
+| 2.0.1 | Bug-fix release for 2.0 | Yes | Yes | - | Previous generation. |
+| 2.1 | Enhanced Schematron validation rules | Yes | Yes | - | Previous generation. |
+| 2.2 | Additional business rules | Yes | Yes | - | Previous generation. |
+| 2.3 | Peppol alignment | Yes | Yes | - | Previous generation. |
+| 3.0 | Current generation, aligned with the latest EN 16931 updates | Yes | Yes | Yes | Use for new documents unless your supplier sends an earlier version. |
+| 3.0.1 | Maintenance release of 3.0 (corrections, updated business rules and Schematron validation) | Yes | Yes | Yes | Same family as 3.0. |
+| 3.0.2 | Maintenance release of 3.0 (corrections, updated business rules and Schematron validation) | Yes | Yes | Yes | Same family as 3.0. |
+
+The version a supplier used is declared inside the XML (customization identifier). Use the version in the file, not the one you expect, when you look for the matching format label. The format label you search for in Settings has the form `XRECHNUNG <version> <CII or UBL>`, for example `XRECHNUNG 3.0.2 UBL`.
+
+Field mapping and configuration are described in the [XRechnung overview](../xrechnung/README.md) and [XRechnung Field Mapping](../xrechnung/mapping-xrechnung-in-docbits/README.md).
+
+#### Default previews
+
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-cii-preview.png" alt="Default DocBits preview of an XRechnung invoice in CII syntax"><figcaption><p>Default DocBits preview of an XRechnung CII invoice (the preview layout is the same for all versions).</p></figcaption></figure>
+
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-ubl-preview.png" alt="Default DocBits preview of an XRechnung invoice in UBL syntax"><figcaption><p>Default DocBits preview of an XRechnung UBL invoice (the preview layout is the same for all versions).</p></figcaption></figure>
 
 ### XRechnung order documents
 
@@ -127,36 +137,9 @@ Keep the original XML (or the PDF with its embedded XML) and read the declared v
 
 <summary>Detail pages for each format</summary>
 
-* [🇩🇪 XRECHNUNG 1.0 CII](xrechnung-1-0-cii.md)
-* [🇩🇪 XRECHNUNG 1.0 UBL](xrechnung-1-0-ubl.md)
-* [🇩🇪 XRECHNUNG 1.1 CII](xrechnung-1-1-cii.md)
-* [🇩🇪 XRECHNUNG 1.1 UBL](xrechnung-1-1-ubl.md)
-* [🇩🇪 XRECHNUNG 1.2 CII](xrechnung-1-2-cii.md)
-* [🇩🇪 XRECHNUNG 1.2 UBL](xrechnung-1-2-ubl.md)
-* [🇩🇪 XRECHNUNG 1.2.1 CII](xrechnung-1-2-1-cii.md)
-* [🇩🇪 XRECHNUNG 1.2.1 UBL](xrechnung-1-2-1-ubl.md)
-* [🇩🇪 XRECHNUNG 1.2.2 CII](xrechnung-1-2-2-cii.md)
-* [🇩🇪 XRECHNUNG 1.2.2 UBL](xrechnung-1-2-2-ubl.md)
-* [🇩🇪 XRECHNUNG 2.0 CII](xrechnung-2-0-cii.md)
-* [🇩🇪 XRECHNUNG 2.0 UBL](xrechnung-2-0-ubl.md)
-* [🇩🇪 XRECHNUNG 2.0.1 CII](xrechnung-2-0-1-cii.md)
-* [🇩🇪 XRECHNUNG 2.0.1 UBL](xrechnung-2-0-1-ubl.md)
-* [🇩🇪 XRECHNUNG 2.1 CII](xrechnung-2-1-cii.md)
-* [🇩🇪 XRECHNUNG 2.1 UBL](xrechnung-2-1-ubl.md)
-* [🇩🇪 XRECHNUNG 2.2 CII](xrechnung-2-2-cii.md)
-* [🇩🇪 XRECHNUNG 2.2 UBL](xrechnung-2-2-ubl.md)
-* [🇩🇪 XRECHNUNG 2.3 CII](xrechnung-2-3-cii.md)
-* [🇩🇪 XRECHNUNG 2.3 UBL](xrechnung-2-3-ubl.md)
-* [🇩🇪 XRECHNUNG 3.0 CII](xrechnung-3-0-cii.md)
-* [🇩🇪 XRECHNUNG 3.0 UBL](xrechnung-3-0-ubl.md)
-* [🇩🇪 XRECHNUNG 3.0.1 CII](xrechnung-3-0-1-cii.md)
-* [🇩🇪 XRECHNUNG 3.0.1 UBL](xrechnung-3-0-1-ubl.md)
-* [🇩🇪 XRECHNUNG 3.0.2 CII](xrechnung-3-0-2-cii.md)
-* [🇩🇪 XRECHNUNG 3.0.2 UBL](xrechnung-3-0-2-ubl.md)
+* [🇩🇪 XRECHNUNG, all versions 1.0 to 3.0.2 (CII and UBL)](germany.md#xrechnung)
+* [ZUGFeRD overview and configuration](../zugferd/README.md)
 * [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
-* [🇩🇪 ZUGFERD 1.0 BASIC](zugferd-1-0-basic.md)
-* [🇩🇪 ZUGFERD 1.0 COMFORT](zugferd-1-0-comfort.md)
-* [🇩🇪 ZUGFERD 1.0 EXTENDED](zugferd-1-0-extended.md)
 * [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
 * [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
 * [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)

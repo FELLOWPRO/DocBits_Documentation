@@ -6,9 +6,19 @@ The **Barcode Assignment** setting adds a barcode tool to the **document validat
 
 This setting is **disabled by default**.
 
+### How to Enable
+
+1. Go to **Settings**.
+2. Select **Document Processing** (sidebar group **Document Processing**).
+3. Select **Module**.
+4. Open the **Document Type** section.
+5. Find **Barcode Assignment** and switch the toggle on.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Barcode Assignment toggle"><figcaption><p>The Barcode Assignment toggle in Settings → Document Processing → Module.</p></figcaption></figure>
+
 ### What You Get When You Enable It
 
-Once the setting is on, a new **barcode button** (a QR-code icon) appears in the toolbar on the right-hand side of the **validation screen** (`/field_validation_v1/…`). This is the entry point to the whole feature — without the setting, the icon is hidden.
+Once the setting is on, a new **barcode button** (a QR-code icon) appears in the toolbar on the right-hand side of the **validation screen**. This is the entry point to the whole feature — without the setting, the icon is hidden.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="The barcode (QR-code) icon in the validation toolbar"><figcaption><p>When the setting is enabled, the barcode icon appears in the validation toolbar.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits detects the barcodes during document processing and offers their decoded
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Demo invoice carrying several barcode types"><figcaption><p>Example DocBits demo invoice carrying three barcode types (QR code → purchase order, Code 128 → invoice number, EAN-13 → supplier GLN), each encoding a value you can map to a field.</p></figcaption></figure>
 
 {% hint style="info" %}
-Which barcode types are detected is controlled by the **Bar-Code / QR Code Extraction** setting (`Barcode Extraction Types`). If the dialog shows *“no barcodes extracted found”*, make sure barcode extraction is enabled and that the expected types (e.g. `QRCODE`, `CODE128`, `EAN13`) are selected. See [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Which barcode types are detected is controlled by the **Bar-Code / QR Code Extraction** setting . If the dialog shows *“no barcodes extracted found”*, make sure barcode extraction is enabled and that the expected types (for example QR code, Code 128, EAN-13) are selected. See [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Using the Barcode Assignment Dialog
@@ -41,16 +51,6 @@ Which barcode types are detected is controlled by the **Bar-Code / QR Code Extra
 5. As soon as you select a field, that field is filled with the barcode’s value.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped.png" alt="Unsaved barcode mapping to the Purchase Order field."><figcaption><p>Unsaved barcode mapping to the Purchase Order field.</p></figcaption></figure>
-
-### How to Enable
-
-1. Go to **Settings**.
-2. Select **Document Processing**.
-3. Select **Module**.
-4. Open the **Document Type** section.
-5. Find **Barcode Assignment** and switch the toggle on.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Barcode Assignment toggle"><figcaption><p>The Barcode Assignment toggle in Settings → Document Processing → Module.</p></figcaption></figure>
 
 ### Benefits
 

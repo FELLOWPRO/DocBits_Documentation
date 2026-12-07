@@ -108,18 +108,19 @@ AI search and Vector search are not interchangeable: Vector matches similar cont
 * OpenSearch infrastructure runs in the background to power the index.
 * The first time the module is enabled, all existing documents are reindexed. Indexing time scales with the number of documents in the organisation.
 * Only organisation admins can toggle modules.
+* The full-text module and the required permissions must be available to use full-text search. If a module-required notice appears, ask your administrator to check availability and access.
 
 ## How to enable
 
-1. Go to **Settings → Document Processing → Module**.
-2. Under the **Dashboards** group, enable **Full text search**.
+1. Go to **Settings → Document Processing → Module** (sidebar group **Document Processing**).
+2. Under the **Dashboards** group, enable **Full text search** (the module is called Fulltext Search in this guide).
 3. Confirm the subscription dialog when it appears.
 4. Wait for the initial reindex to finish before relying on Fulltext queries.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-en.png" alt="Availability of the full-text search module."><figcaption><p>Availability of the full-text search module.</p></figcaption></figure>
 
 {% hint style="info" %}
-Pricing for the Fulltext Search module is handled through your DocBits sales contact. The subscription confirmation appears the first time the module is activated.
+Pricing for the Fulltext Search module is handled through your DocBits sales contact. The subscription confirmation appears the first time the module is activated. Enabling the module for the first time reindexes all existing documents, so search results for older documents become available only after the reindex finishes.
 {% endhint %}
 
 ## See also
@@ -127,6 +128,3 @@ Pricing for the Fulltext Search module is handled through your DocBits sales con
 * [Fulltext Search Settings](../../log-settings/fulltext-search-settings.md) — index management and the Vector Index toggle.
 * [Fulltext Search Functions](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — scripting API for `fulltext_search()` and `vector_search()`.
 * [Modules overview](README.md) — full list of optional DocBits modules.
-
-
-The full-text module and the required permissions must be available to use full-text search. If a module-required notice appears, ask your administrator to check availability and access.

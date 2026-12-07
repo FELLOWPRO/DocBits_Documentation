@@ -1,19 +1,31 @@
 # Approval History
 
-Approval History helps users inspect decisions in a document's approval workflow. The previous version of this page linked an old **General Settings** path and showed three images from an older interface without explaining the controls. Use the current document-type settings to enable the option, then verify the result with a synthetic approval in your own organisation.
+Approval History shows how a document passed through the [approval workflow](README.md): who approved or rejected it, when, and with which note. It answers the audit question "who released this document?" directly in the document, without searching logs.
 
-## Enable the option for a document type
+## What users see
 
-1.  With an administrator account, open **Settings → Document Types**. Find the document type, such as **Invoice**, and select its **gear icon** to open **More Settings**. The **Layouts** and **Fields** links on the card lead to different editors.
+With the option on, the approval screen and field validation offer the approval history of the document. It is a timeline with one entry per decision:
 
-    <figure><img src="../../../../../../.gitbook/assets/dbdc163-document-types-en.png" alt="English DocBits Document Types page with an Invoice card and gear icon for More Settings"><figcaption><p>Open More Settings on the document type whose approval workflow you want to inspect.</p></figcaption></figure>
-2.  Expand **Approval & Rejection** and locate **Approval History**. This switch is separate from **Approve before export**, **Second Approval** and **Approval Stamp**. The English Sandbox screenshot shows the synthetic **DocBits Documentation Test A** organisation with all four switches **off**. No setting was changed for this guide.
+* the reviewer's name, with the group the document was assigned to,
+* the date and time of the decision,
+* an **Approved** or **Rejected** label (rejections are shown in red),
+* the note the reviewer entered, if any.
 
-    <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-en.png" alt="English Invoice More Settings page with Approval and Rejection expanded and Approval History switched off"><figcaption><p>Check the Approval History switch for the selected document type.</p></figcaption></figure>
-3. Enable Approval History only after confirming the intended approval workflow and who may see its decisions. Record the previous setting so a test can be compared with it.
+For a workflow with more than one approver, the entries show the sequence of decisions. A document without any decision shows **No approval history available**.
 
-## Verify with a test document
+## Switch the history on
 
-Use a synthetic document of the configured type that actually enters the approval workflow. Have an authorised test user approve or reject it, then open that document's approval view and inspect the available history. Confirm the decision, user, time and any entered comment against the action you performed. For a workflow with more than one approver, check the sequence after each decision. If no history is visible, check the document type, workflow state, switch and viewing permissions before treating it as a documentation or product error.
+1. Open **Settings → Document Processing → Document Types**.
+2. On the card of the document type, for example **Invoice**, select the **gear icon** to open **More Settings**.
 
-The old screenshots' colours and top-left navigation are not presented as current behaviour because no approved or rejected document was available in Test A. The two new images verify the current settings path and switch only; the history view still needs a synthetic document with approval activity.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc163-document-types-en.png" alt="Document Types page with an Invoice card and the gear icon for More Settings"><figcaption><p>Open More Settings on the document type whose approval workflow you want to inspect.</p></figcaption></figure>
+
+3. Expand **Approval & Rejection** and switch **Approval History** on. The switch is separate from **Approve before export**, **Second Approval** and **Approval Stamp**, so you can show the history without a stamp and the other way round.
+
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-en.png" alt="Approval and Rejection card with the Approval History switch next to the other approval options"><figcaption><p>The Approval History switch in the Approval &#x26; Rejection card (switched off here).</p></figcaption></figure>
+
+The setting applies to one document type. Decide who may see the decisions before you switch it on, because the history is visible to users who can open the approval view of the document.
+
+## Check the result
+
+Approve or reject a test document of this type, open its approval view and compare the history with what you did: reviewer, time and note. If no history is visible, check the document type, the state of the workflow, the switch and the viewing permissions.

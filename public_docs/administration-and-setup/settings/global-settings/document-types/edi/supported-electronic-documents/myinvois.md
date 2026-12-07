@@ -4,8 +4,10 @@ description: MYINVOIS electronic document support in DocBits
 
 # 🇲🇾 MYINVOIS
 
+Use this page when Malaysian suppliers send MyInvois documents as UBL 2.1 XML. DocBits reads the XML and fills the invoice fields from it.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Malaysia](malaysia.md). The inspected extraction path is XML based. The national platform also accepts JSON, but that does not establish JSON import support in this DocBits mapping.
+DocBits reads the XML path of this format. The national platform also accepts JSON, but this does not mean that JSON import is available in this DocBits mapping. Reading a file does not submit anything to LHDN, and a successfully read file is not proof that LHDN has accepted it.
 {% endhint %}
 
 | Property             | Value                                                 |
@@ -15,15 +17,11 @@ Check the country guide for version limits, effective configuration and the coun
 | **Format**           | UBL 2.1 XML                                           |
 | **Standard**         | MyInvois (LHDN - Lembaga Hasil Dalam Negeri)          |
 
-MyInvois is Malaysia's e-invoicing system operated by the Inland Revenue Board (LHDN). Effective August 2024 for large enterprises, it requires all invoices to be submitted to the MyInvois portal for validation and receive a unique identifier. The system uses UBL 2.1 and supports both XML and JSON submission formats.
+MyInvois is Malaysia's e-invoicing system operated by the Inland Revenue Board (LHDN). It requires invoices to be submitted to the MyInvois portal for validation, where they receive a unique identifier. The system uses UBL 2.1; check the LHDN announcements for the current rollout dates for your company size.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `MYINVOIS`). Invoices and credit notes each have their own rule entry with classification, transformation, preview and extraction paths. The [Malaysia guide](malaysia.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
 
 ## Default Preview
 
@@ -32,3 +30,4 @@ MyInvois is Malaysia's e-invoicing system operated by the Inland Revenue Board (
 ## Related
 
 * [Supported Electronic Documents](./)
+* [Malaysia guide](malaysia.md)

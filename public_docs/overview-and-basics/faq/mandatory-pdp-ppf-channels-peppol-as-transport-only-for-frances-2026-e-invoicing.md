@@ -13,6 +13,8 @@
 
 PEPPOL 可为互联的系统和平台提供传输及互操作能力。使用 PEPPOL 并不能替代法国强制制度下通过 PA 交换发票的要求。仅建立 PEPPOL 连接，并不足以证明已履行法国的发票交换和数据报告义务。
 
+有关 DocBits 格式目录，请参阅[eDocs 格式、版本和国家指南](../../administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md)。
+
 ## 历史技术背景
 
 以下六张图及 API 说明来自早期 PPF/PDP 资料，保留用于历史技术背景参考。其术语和架构已属旧版，不表示当前可以通过 PPF 交换强制制度下的 B2B 发票。实施集成前，请核对 PA 及公共服务的现行规范。

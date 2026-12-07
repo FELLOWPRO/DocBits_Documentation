@@ -55,7 +55,7 @@
 
 ## 管理员示例视频
 
-何时使用此卡片、在哪里找到它，以及如何识别发票号码缺失。管理员、办公室和配音均为合成内容；操作演示使用测试账号中的真实 DocBits 界面。示例展示预期结果。
+视频展示在工作流构建器中哪里可以找到此卡片，以及它如何识别缺少发票号码的文档。管理员、办公室和配音均为合成内容；操作演示使用测试账号中的真实 DocBits 界面。示例展示预期结果。
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/zh.mp4" %}
 

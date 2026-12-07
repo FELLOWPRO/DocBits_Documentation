@@ -60,7 +60,31 @@ jobs:
         with:
           fetch-depth: 0
 
+      # The regression tests run on a push only when it adds or changes one of
+      # their test files (Daniel, 2026-12-07). A failing diff fails the job;
+      # a push without a previous commit runs them.
+      - name: Select changed test files
+        id: tests
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+          case "$BEFORE" in
+            ''|0000000000000000000000000000000000000000)
+              echo "run=true" >> "$GITHUB_OUTPUT"
+              exit 0 ;;
+          esac
+          CHANGED=$(git -c core.quotepath=false diff --name-only --diff-filter=ACMR "$BEFORE..$AFTER" -- .github/scripts)
+          if printf '%s\n' "$CHANGED" | grep -qE '^\.github/scripts/test_docs_search_sync[^/]*\.py$'; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::No changed search sync test file: regression tests skipped."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Check search sync regressions
+        if: steps.tests.outputs.run == 'true'
         run: python3 -m unittest discover -s .github/scripts -p 'test_docs_search_sync*.py'
 
       - name: Sync changed pages

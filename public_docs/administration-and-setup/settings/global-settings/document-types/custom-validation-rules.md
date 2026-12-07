@@ -42,7 +42,7 @@ Las reglas de validación personalizadas se activan **por tipo de documento**. N
 3. Abra la sección **Reglas de validación personalizadas** y active el interruptor.
 4. Haga clic en **Gestionar reglas de validación** para abrir la lista de reglas.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="Los interruptores de reglas en los ajustes adicionales de un tipo de documento"><figcaption><p>Los interruptores de Manage Layouts, Custom Validation Rules y Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-es.png" alt="Los interruptores de reglas en los ajustes adicionales de un tipo de documento: Gestionar diseños, Reglas de validación personalizadas y Reglas de transformación"><figcaption><p>Los interruptores de Gestionar diseños, Reglas de validación personalizadas y Reglas de transformación</p></figcaption></figure>
 
 A partir de ese momento, la tarjeta del tipo de documento también muestra un enlace **Validation Rules** y un enlace **Registros** para los registros de ejecución.
 
@@ -56,7 +56,7 @@ A partir de ese momento, la tarjeta del tipo de documento también muestra un en
 
 **Document Types → (tipo de documento) → Validation Rules** muestra todas las reglas del tipo de documento.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-es.png" alt="Reglas de validación personalizadas con los nombres ocultos."><figcaption><p>Reglas de validación personalizadas con los nombres ocultos.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-es.png" alt="La lista de reglas de validación personalizadas con el filtro por nivel Grupo de campo, los botones Importar y Exportar y el menú abierto de una regla"><figcaption><p>La lista de reglas: filtro por nivel y estado, Importar y Exportar en la barra de herramientas, y el menú de la fila con Editar, Duplicar, Exportar y Borrar.</p></figcaption></figure>
 
 Cada tarjeta muestra el nombre y la descripción de la regla, y las insignias de su **nivel** (Header / Line / Table / Field group), **gravedad** (Error / Warning), el **campo** al que se asocia el error y su **origen**. Utilice el interruptor de la derecha para activar o desactivar una regla, y el menú **⋮** para editarla, duplicarla, exportarla o eliminarla. Filtre la lista por nivel (**All / Header / Line / Table / Field group**) y por estado (**All / Active / Inactive**), o búsquela. Cada tarjeta muestra también quién modificó la regla por última vez y cuándo. El interruptor se guarda de inmediato.
 
@@ -91,7 +91,7 @@ Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sa
 
 ### Paso 1 — Name & scope
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Paso 1 del constructor de reglas de validación para una regla de campo de cabecera"><figcaption><p>Paso 1 para una regla de campo de cabecera</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-es.png" alt="Paso 1 del constructor de reglas de validación con los cuatro niveles Campo de encabezado, Línea de la tabla, Tabla entera y Grupo de campo"><figcaption><p>Paso 1 para una regla de campo de encabezado. Los cuatro botones de nivel deciden qué puede ver la regla y dónde se produce el error.</p></figcaption></figure>
 
 | Ajuste | Qué hace |
 | --- | --- |
@@ -115,7 +115,9 @@ Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sa
 
 Las reglas de **tabla entera** solo ofrecen la comprobación **Fórmula**; las demás comprobaciones no están disponibles en este nivel. En una regla de **Field group**, el paso 1 muestra un selector **Field group** (la regla aparece en la lista con la insignia *Field group · nombre*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Paso 1 para una regla de línea de tabla"><figcaption><p>Una regla de línea de tabla: la tabla y la columna que muestra el error</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-es.png" alt="Paso 1 de una regla de Grupo de campo con el selector de grupo de campo junto al nombre y la clave de la regla"><figcaption><p>Paso 1 de una regla de Grupo de campo: el selector de grupo sustituye al campo de destino.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-es.png" alt="Paso 1 de una regla de línea de la tabla con el nombre de la tabla y la columna que muestra el error"><figcaption><p>Una regla de línea de la tabla: la tabla y la columna que muestra el error</p></figcaption></figure>
 
 ### Paso 2 — Applies when
 

@@ -29,7 +29,7 @@ La página es de solo lectura. No permite exportar, modificar ni eliminar entrad
 
 ## Buscar y filtrar
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-es.png" alt="La página Rule Execution Logs con los filtros de búsqueda Find by, Rule Type, Outcome, Executed, From Date y To Date sobre la tabla de entradas de registro"><figcaption><p>La página Rule Execution Logs: filtros arriba y una fila por evaluación debajo. Hasta que realice una búsqueda, la tabla indica qué debe introducir.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-es.png" alt="La página Rule Execution Logs con los filtros de búsqueda sobre la tabla de entradas de registro"><figcaption><p>La página Rule Execution Logs: filtros arriba y una fila por evaluación debajo. Hasta que realice una búsqueda, la tabla indica qué debe introducir.</p></figcaption></figure>
 
 La cabecera muestra el título, el tipo de documento y, tras una búsqueda válida, el número de entradas de registro. El botón de actualizar vuelve a cargar la lista.
 

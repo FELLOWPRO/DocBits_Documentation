@@ -16,13 +16,13 @@ Enabling or disabling the permission system using the switch has various effects
 
 ## **Enabling the permission system:**
 
-<figure><img src="../../../../../.gitbook/assets/image (274).png" alt="Groups And Permissions page with the activation toggle switched on and a list of groups"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/groups-and-permissions-toggle-on-20261207.png" alt="Groups And Permissions page with the activation toggle switched on and the list of groups"><figcaption></figcaption></figure>
 
 * When the permission system is enabled, the access permissions for users and groups are applied.
 * Users are only granted access to the resources they are explicitly authorized to access based on the permissions assigned.
 * Administrators can manage the permissions for individual users and groups and ensure that only authorized people can view or edit the data.
 
-<figure><img src="../../../../../.gitbook/assets/image (276).png" alt="Group permission dialog with View, Update, Delete and approval checkboxes per document type"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/group-permission-matrix-20261207.png" alt="Access Control page of a group with Access, List, View, Edit, Delete, Mass Update and approval levels per document type"><figcaption></figcaption></figure>
 
 ## Only Assigned Documents
 

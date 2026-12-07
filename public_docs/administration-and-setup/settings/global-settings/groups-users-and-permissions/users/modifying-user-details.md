@@ -2,7 +2,7 @@
 
 Utilice esta página para cambiar los datos o los derechos de un usuario, desactivar una cuenta cuando alguien se va o eliminar un usuario de forma definitiva. Necesita derechos de administrador. Abra **Ajustes → Organización y acceso → Usuarios**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-es.png" alt="Lista de usuarios en Ajustes con las columnas Nombre, Correo electrónico, Última conexión, Admin, System Admin y Activo"><figcaption><p>Ajustes → Organización y acceso → Usuarios. Haga clic en una fila para abrir el usuario o use el menú Acciones de la fila.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-es.png" alt="Lista de usuarios con el menú Acciones de una fila abierto, con Editar y Borrar"><figcaption><p>Ajustes → Organización y acceso → Usuarios. Haga clic en una fila para abrir el usuario o use el menú Acciones de la fila con Editar y Borrar.</p></figcaption></figure>
 
 ## Editar un usuario
 
@@ -29,6 +29,8 @@ Un cambio de rol afecta a lo que el usuario puede hacer en Ajustes. Si concede o
 
 Haga clic en una fila para abrir la página de detalle. Muestra el nombre, una insignia **Activo** o **Inactivo**, la dirección de correo electrónico y el último inicio de sesión, y ofrece los botones **Reenviar correo electrónico para establecer la contraseña**, **Editar** y **Eliminar usuario**. Debajo, unas tarjetas muestran la información de la cuenta (fecha de creación, empresa, rol, si el usuario es Admin o System Admin), los grupos y suborganizaciones a los que pertenece el usuario y la actividad reciente (último inicio de sesión, quién editó la cuenta por última vez, historial de inicios de sesión).
 
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-es.png" alt="Página de detalle del usuario con los botones Reenviar correo electrónico para establecer la contraseña, Editar y Eliminar usuario y las tarjetas Información de la cuenta, Acceso y membresía y Actividad reciente; el nombre y la dirección de correo son marcadores de posición"><figcaption><p>La página de detalle del usuario. El nombre y la dirección de correo son marcadores de posición.</p></figcaption></figure>
+
 **Reenviar correo electrónico para establecer la contraseña** envía un nuevo enlace tras una confirmación. El enlace es válido durante 24 horas; un enlace anterior sigue siendo válido. DocBits permite un correo por usuario y minuto y no lo envía para cuentas desactivadas.
 
 ## Desactivar un usuario en lugar de eliminarlo
@@ -40,5 +42,7 @@ Cuando alguien deja la empresa o está ausente durante un tiempo prolongado, des
 La eliminación es permanente y quita al usuario de su organización y de todas sus suborganizaciones. No puede eliminar su propia cuenta. DocBits le avisa: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
 1. Antes de eliminar, compruebe qué tareas o documentos están asignados al usuario y transfiéralos a un compañero, para que no quede nada sin terminar.
-2. Elija **Eliminar** en el menú de fila del usuario (o **Eliminar usuario** en la página de detalle).
-3. Confirme con **Eliminar usuario**.
+2. Elija **Borrar** en el menú de fila del usuario (o **Eliminar usuario** en la página de detalle).
+3. Confirme con **Delete User** (el diálogo de confirmación aparece en inglés en la interfaz).
+
+<figure><img src="../../../../../.gitbook/assets/users-delete-dialog-20261207-es.png" alt="Diálogo de confirmación Delete User con la advertencia de que el usuario y todos los permisos asignados se eliminan de forma permanente, y los botones Cancelar y Delete User"><figcaption><p>El diálogo de confirmación. Use **Cancelar** si no está seguro.</p></figcaption></figure>

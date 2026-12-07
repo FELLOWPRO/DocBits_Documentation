@@ -1,31 +1,22 @@
 # Purpose and Use
 
-## Proper configuration of fields in DocBits is critical to ensure that data can be captured, processed and stored correctly.
+**Field Settings** control, per document type, how every field is treated during processing and validation: whether it must be filled, whether users may see or edit it, whether a person has to confirm it, and how confident the recognition must be before a value is accepted without a warning.
 
-<figure><img src="../../../../../.gitbook/assets/image (225).png" alt="Field Settings with OCR and match score sliders and a field table with Required, Read only, Hidden, Force validation, OCR and Match score columns"><figcaption></figcaption></figure>
+Open the page under **Settings → Document Processing → Document Types** and select **Fields** on the card of the document type.
 
-**Here are some reasons why this is important:**
+<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Field Settings page of the Invoice document type with the recognition sliders at the top and the Invoice details field group below"><figcaption><p>Field Settings of the Invoice document type: recognition sliders at the top, one row per field below.</p></figcaption></figure>
 
-**Data Integrity:**
+## When to change field settings
 
-* Proper configuration of fields ensures that the data entered into the system is correct and meets the required standards.
-* This helps to avoid errors and inaccuracies that could lead to incorrect analysis or decisions.
+* A value is regularly missing or wrong and users must not be able to complete a document without it: mark the field **Required**.
+* A value must always be checked by a person, for example an amount that is paid out: use **Force Validation**.
+* A value is only shown for information or is calculated by a script or formula: use **Read Only** or **Hidden**.
+* Too many fields are flagged with a low-confidence or low-match warning, or too few: adjust the **OCR** and **Match Score** thresholds.
 
-**Data Consistency:**
+## What to keep in mind
 
-* Consistent field configuration ensures that data is captured in a uniform manner, making it easier to compare and analyze.
-* For example, if a field for date inputs is incorrectly configured to allow different date formats, this can lead to confusion and inconsistencies.
+* A change applies to the selected document type only. Other document types keep their own settings.
+* Nothing is applied until you click **Save Settings**.
+* Settings such as **Required** and **Force Validation** change what users must do before a document can be validated. Check a few real documents after every change, ideally in a test organization first.
 
-**Data Validation:**
-
-* Configuring fields allows validation rules to be set to ensure that only valid data can be entered. This helps to detect errors early and improve data quality.
-
-**Data processing efficiency:**
-
-* Accurate configuration of fields enables efficient data processing as systems are better able to understand and process the data. This improves efficiency in data extraction, transformation, and loading (ETL).
-
-**Data security:**
-
-* Proper configuration of fields can also help ensure the security of data, for example by encrypting or masking sensitive information.
-
-Overall, accurate configuration of fields in DocBits is critical to ensure data quality, consistency, integrity, and security. It helps organizations make informed decisions by accessing reliable and accurate data.
+Details of every column are described in [Fields](README.md) and [Configuring Field Properties](configuring-field-properties-1.md).

@@ -22,7 +22,7 @@ Python built-ins, string operations, math, regex, date/time, and data structures
 
 ### [Fulltext & Vector Search Functions](fulltext-search-functions.md)
 
-Search document archives, find similar documents, and query ERP master data — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Available from version 11.48.0**, requires `OPENSEARCH_ENABLED` license.
+Search document archives, find similar documents, and query ERP master data — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Requires full-text search to be enabled for your organization.
 
 ## Quick Reference
 

@@ -1,31 +1,16 @@
 # Troubleshooting
 
-## Fix common problems
+Typical problems with fields and how to find the setting behind them. All settings are on the **Field Settings** page: **Settings → Document Processing → Document Types**, then **Fields** on the card of the document type.
 
-Here is advice for troubleshooting common problems in a document processing system, including fields not capturing data correctly, OCR errors, and validation rule issues:
+| Symptom | What to check |
+| --- | --- |
+| A field stays empty after extraction | In the field row, check **Use AI**. **No** means the AI extraction does not fill the field; **Default** follows the setting of your organisation. |
+| A document cannot be validated and a field is marked as required | The field is **Required** and has no value. Fill the field, or switch **Required** off for the document type if the value is not always present. |
+| A field shows "requires validation" | **Force Validation** is on for the field. A user has to confirm the value on the validation screen. Switch it off only if the value does not need a manual check. |
+| A field shows a low-confidence or low-match-score message | The recognition confidence is below the **OCR** threshold, or the match is below the **Match Score** threshold of the field (or of the default sliders at the top). Check the value; lower the threshold only if the warnings are not useful. |
+| A field cannot be edited | **Read Only** is on for the field. |
+| A field is not shown | **Hidden** is on for the field. Hidden and read-only fields are not checked for low confidence or match score. |
+| A change has no effect | **Save Settings** was not clicked, or you changed another document type. Settings are saved per document type. |
+| Many fields changed at once | The checkbox in a column header switches that column on or off for every field of the document type. Review the rows before saving, or use **Restore defaults** to return the recognition sliders to the shipped values. |
 
-### Fields not capturing data correctly:
-
-* Check the configuration of the field in question to ensure the correct field type is being used and that all required properties are set correctly.
-* Make sure users have the correct instructions to enter data correctly into the field, and provide training or guidelines if necessary.
-* If the problem persists, run tests to verify whether the problem is systemic or only occurs with certain inputs. This can help you more accurately determine the cause of the problem.
-
-### OCR errors:
-
-* Check the quality of the scanned documents, including the readability of the text and any distortion or blurring.
-* Adjust the OCR settings, including the language, text recognition algorithm, and other parameters, to improve accuracy. Perform OCR preview or test runs to check the performance of the OCR system and identify potential sources of errors.&#x20;
-* If OCR errors persist, you may want to consider implementing an advanced OCR system or looking into external OCR services.
-
-### Validation rule issues:
-
-* Review the configuration of validation rules to make sure they are set up correctly and meet the desired criteria.
-* Make sure validation rules are not too restrictive and that they carefully consider the actual data.
-* Run tests to make sure validation rules work as expected and check that they respond appropriately to unexpected data or edge cases.
-* Provide users with guidance and error messages to alert them to any validation errors and help them enter the correct data.
-
-
-
-By systematically reviewing and troubleshooting these common issues, you can improve the performance and accuracy of your document processing system and ensure that it runs smoothly and efficiently.
-
-
-
+For the meaning of each column see [Fields](README.md) and [Setting Validation and Match Score](setting-validation-and-match-score.md).

@@ -1,6 +1,6 @@
-# 配置和测试发票审批
+# 审批与拒绝
 
-此视频展示了审批的配置和测试。
+当文档在导出之前必须由负责人检查并放行时，请使用审批，例如需要预算负责人签字的发票。开启审批后，已验证的文档不会直接进入导出，而是等待审批决定。审核人可以批准它、附理由拒绝它，或者在设置了第二审批阶段时，将其转交给第二位独立审核人。
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-approval-admin/v2/zh.mp4" %}
 配置和测试发票审批
@@ -8,39 +8,71 @@
 
 [观看带字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-approval-admin/v2/zh.html)
 
-显示的是实际应用程序；选项的措辞可能取决于部署的版本。
+## 开始之前
 
-为您的流程使用的文档类型配置审批。确定指定的审核人员，并决定是否需要第二次独立审核。视频使用单独的文档类型和临时的普通审核账号。
+* 确定哪种文档类型需要审批。所有审批设置一次只适用于一种文档类型。
+* 确定由谁审批。仅靠一个开关并不会指派人员：审核人需要属于拥有其所处阶段审批权限的组，并且文档必须已分配给他们。请参阅[组、用户和权限](../../../groups-users-and-permissions/README.md)。
+* 确定是否需要第二次独立审核。
 
-## 配置文档类型
+## 开启审批
 
-打开 **设置 → 文档类型**，选择相应的类型并打开 **更多设置 → 批准与拒绝**。选择您的流程所需的设置，然后重新加载页面以检查保存的内容。
+打开 **Settings → Document Processing → Document Types**，选择文档类型卡片上的齿轮图标以打开 **More Settings**，然后展开 **Approval & Rejection**。更改开关时设置即被保存；请重新加载页面以检查所存储的内容。
 
-| 设置 | 目的 |
+| 设置 | 作用 |
 | --- | --- |
-| 导出前审批 | 在文档继续导出之前需要审批决定。 |
-| 第二次批准 | 在配置的流程中添加第二个审批阶段。 |
-| 批准历史 | 保持记录的决定可供审核。 |
-| 批准印章 | 在批准的文档上配置标记；请参阅单独的印章指南。 |
+| Approve before export | 在文档继续导出之前需要审批决定。 |
+| Approve before export V2 | 使用较新的审批屏幕。开启 V2 后，**Ready for approval** 屏幕会显示重新构建的审批表单，可为审批人限制字段。若保持 V2 关闭，则沿用之前的审批屏幕。文档在哪里等待审批，请参阅[文档状态](../../../../../../end-user-and-partner-section/end-user-section/dashboard/document-status.md)。 |
+| Second Approval | 在配置的流程中添加第二个审批阶段。 |
+| [Approval History](approval-history.md) | 在审批屏幕和字段验证中显示谁批准或拒绝了文档、何时以及附有什么备注。 |
+| [Approval Stamp](approval-stamp.md) | 文档被批准时，在文档上盖上带有审批人姓名和日期的印章。 |
 
-额外的V2选项和表单设计器是单独的设置。本教程使用准备好的标准审批表单。
+审核人看到的表单在同一张卡片中设计；请参阅下面的[设计审批表单](#设计审批表单)。
 
-## 使用指定角色进行测试
+{% hint style="warning" %}
+开启审批会改变此类型每份新文档的流转路径。在获准的审核人采取行动之前，文档会一直等待决定，因此请先确认审核人和权限。仅有审批历史并不能证明文档已到达 ERP。
+{% endhint %}
 
-1. 将两位审核人员加入不同的用户组，并授予各自访问已分配文档所需的权限。在此示例中，第一个帐户具有第一阶段审批权限，第二个帐户具有第二阶段权限。仅靠开关不能分配人员或授予该权限。
-2. 使用第一个普通帐户检查分配的、已验证的发票，添加说明并给予首次批准。验证保存的文档是否仍在等待二次审批。还要确认权限不允许的账号无法进行第二次审批。
-3. 将等待的发票分配给另一位授权审核员。使用第二个普通帐户检查它并使用单独的说明给予二次批准。
-4. 重新打开历史记录并验证两位不同的审核员、时间和说明。还要以特定原因拒绝单独的测试发票，并在重新加载后验证该决定。
+<figure><img src="../../../../../../.gitbook/assets/admin-options-zh-921235b73129.png" alt="文档类型的“审批与拒绝”卡片中已保存的审批设置"><figcaption><p>文档类型的审批设置。</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-zh-921235b73129.png" alt="已为专用测试文档类型保存的审批设置。"><figcaption><p>已为专用测试文档类型保存的审批设置。</p></figcaption></figure>
+## 用测试文档检查流程
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-zh-921235b73129.png" alt="两位不同审核人员及各自保存的备注。"><figcaption><p>两位不同审核人员及各自保存的备注。</p></figcaption></figure>
+在对正式文档使用该流程之前，请让一份测试文档走完每个阶段：
 
-## 验证结果
+1. 为第一位和第二位审核人分别设置拥有其阶段权限的组，并将文档分配给他们。
+2. 作为第一位审核人，检查文档、添加备注并批准。文档应仍在等待第二次审批，并且该账号不应能执行第二阶段。
+3. 将等待中的文档分配给第二位审核人，检查后附单独的备注予以批准。
+4. 打开审批历史，核对两位审核人、时间和备注。
+5. 附理由拒绝另一份测试文档，并在重新加载后核对该决定。首次批准、仍待第二次审批和拒绝是不同的结果，并且每次决定之后发票的值都必须保持不变。
 
-将首次批准、等待第二次审批和拒绝作为不同的结果。确认发票数据在每次决定后均保持不变。本测试通道等待数据被读取，不会向外部 ERP 系统传输数据。当显示技术状态 `pending_data_fetch` 时，表示等待数据读取。仅凭审批历史记录不能证明ERP传输。
+<figure><img src="../../../../../../.gitbook/assets/admin-second-zh-921235b73129.png" alt="审批历史，显示两位不同的审核人及其审核备注"><figcaption><p>两位不同的审核人及其已保存的审核备注。</p></figcaption></figure>
 
-在将流程应用于正式业务单据之前，测试配置的角色、分配和完整的决定路径。
+## 设计审批表单
+
+每个审批步骤都会向审核人显示自己的表单。请在开启该步骤之前设计好表单，这样审核人才能按正确的顺序看到正确的字段。
+
+开启 **Approve before export** 后，面板会在每个审批步骤旁显示一个链接。选择该链接即可打开相应表单的表单构建器：
+
+| 面板中的链接 | 位于 | 审核人看到的表单 |
+| --- | --- | --- |
+| **DESIGN APPROVAL FORM** | **Approve before export** | 等待审批的文档所用的标准审批表单。 |
+| **DESIGN APPROVAL FORM V2** | **Approve before export V2** | 较新审批屏幕的审批表单。 |
+| **DESIGN SECOND APPROVAL FORM** | **Second Approval** | 第二个审批步骤的表单。 |
+| **DESIGN IN REVIEW FORM** | 单独一行，**Approve before export** 开启时显示 | 审核人检查处于审核中的文档时使用的表单。 |
+| **DESIGN REJECT FORM** | 单独一行 | 审核人拒绝文档时使用的表单，用于记录理由。 |
+
+只有在相应步骤开启时才会出现对应的链接。只要 **Approve before export** 开启，就会显示 **Design In Review Form** 一行；**Design Reject Form** 一行在面板中始终可用。上面示例中的面板已开启 **Approve before export**，因此已经显示 **DESIGN APPROVAL FORM** 链接以及 **Design In Review Form** 和 **Design Reject Form** 两行：
+
+<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Approval and Rejection 面板，显示 DESIGN APPROVAL FORM 链接以及 Design In Review Form 和 Design Reject Form 两行"><figcaption>各审批步骤及其 Design 链接。每个链接都会打开该步骤的表单构建器。</figcaption></figure>
+
+选择链接会打开该表单的**表单构建器**。它与用于文档布局的构建器相同：顶部栏以语言-来源选择器（这里是 **DEFAULT**）开头，后面是一个彩色徽章，标明您正在编辑的表单：**Approval**、**Review** 或 **Reject**。左侧面板有三个选项卡：
+
+- **Settings**（齿轮图标）：控制表单的行为：用于 Tab 顺序的 **Show Tab Index** 和 **Auto generate tab index**、**Disable Extraction**，以及 **Validation time spent counter**。
+- **Elements**：展开 **GROUPS**、**FIELDS** 和 **FORM ELEMENTS**，并将所需内容拖到画布上。**Fields** 包含文档字段；**Form Elements** 包含您放置在表单上的控件，例如 **Text**、**Label**、**Check Box**、**Horizontal Separator**、**Notes** 和 **Button**，以及审批人控件 **Document Approver** 和 **Second Approver**。
+- **Properties**：在画布上选择某项，即可更改其标签、大小、颜色和其他设置。
+
+顶部栏还提供用于放弃更改的 **Use default template**、用于直接处理表单定义的 **Edit JSON**，以及 **Save**。保存只会存储该步骤和文档类型的表单，因此审批表单、审核中表单和拒绝表单是分开保存的，并且它们都不会改变文档布局。
+
+面板的介绍请参阅[导航 Layout Builder](../../layout-manager/navigating-the-layout-manager.md)，保存的作用请参阅[保存和应用更改](../../layout-manager/save-and-apply-changes.md)。
 
 ## 相关页面
 

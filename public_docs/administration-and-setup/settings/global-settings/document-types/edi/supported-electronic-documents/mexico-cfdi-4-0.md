@@ -4,8 +4,10 @@ description: MEXICO CFDI 4.0 electronic document support in DocBits
 
 # 🇲🇽 MEXICO CFDI 4.0
 
+Use this page for Mexican CFDI files of version 4.0, the current version of the standard. Older files use [CFDI 3.3](mexico-cfdi-3-3.md).
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Mexico](mexico.md). Check the namespace, version and TipoDeComprobante. A credit-note document is not identified by a negative amount alone; parsing does not certify SAT clearance.
+Check the namespace, the version and the `TipoDeComprobante` attribute of the file to see which document type and version you have. A credit note is not recognised by a negative amount alone. Reading a file does not submit anything to SAT, and a successfully read file is not proof that SAT has accepted it.
 {% endhint %}
 
 | Property             | Value                                              |
@@ -15,15 +17,15 @@ Check the country guide for version limits, effective configuration and the coun
 | **Format**           | XML                                                |
 | **Standard**         | CFDI 4.0 (Comprobante Fiscal Digital por Internet) |
 
-CFDI 4.0 is the current version of the Mexican digital tax receipt standard, mandatory since January 2023. It requires the receiver's name and tax regime (régimen fiscal), adds the export field, and includes the updated digital seal and SAT certificate chain.
+CFDI 4.0 is the current version of the Mexican digital tax receipt standard. Compared with [CFDI 3.3](mexico-cfdi-3-3.md), it requires the receiver's name and tax regime (régimen fiscal), adds the export field, and includes the updated digital seal and SAT certificate chain.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `MEXICO CFDI 4.0`). For invoices, classification, transformation, preview and extraction paths are available. The [Mexico guide](mexico.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
+
+## Limits
+
+* Credit notes: the rule list has no separate credit-note entry for this format. A transformation can classify a credit note through the invoice mapping, so test a representative credit note before relying on it.
 
 ## Default Preview
 
@@ -32,3 +34,4 @@ CFDI 4.0 is the current version of the Mexican digital tax receipt standard, man
 ## Related
 
 * [Supported Electronic Documents](./)
+* [Mexico guide](mexico.md)

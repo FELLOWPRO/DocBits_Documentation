@@ -1,11 +1,13 @@
 ---
-description: KSEF electronic document support in DocBits
+description: KSEF electronic document support in DocBits (generic, FA2 and FA3)
 ---
 
 # 🇵🇱 KSEF
 
+Use this page when Polish suppliers send invoices as KSeF XML. DocBits reads the XML and uses it for the preview and the invoice fields. This page covers the generic KSeF entry and the schema versions FA(2) and FA(3).
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Poland](poland.md). FA2 and FA3 use different structures. Confirm the source schema and test the appropriate mapping; parsing does not submit an invoice to KSeF.
+FA(2) and FA(3) use different structures, so check which schema your file uses and test the matching entry. Reading a file does not submit an invoice to KSeF, and a successfully read file is not proof that KSeF has accepted it.
 {% endhint %}
 
 | Property             | Value                                    |
@@ -15,22 +17,29 @@ Check the country guide for version limits, effective configuration and the coun
 | **Format**           | XML                                      |
 | **Standard**         | KSeF (Krajowy System e-Faktur)           |
 
-KSeF is the Polish National e-Invoice System operated by the Ministry of Finance. It will become mandatory for all Polish VAT-registered businesses. DocBits supports the KSeF FA2 and FA3 schema versions for invoice processing.
+KSeF is the Polish National e-Invoice System operated by the Ministry of Finance, used by Polish VAT-registered businesses.
 
-## Support Status
+## Entries and versions
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+| Exact format label | Schema                                                                                                                                                                       | Document types                           |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| `KSEF`             | Generic entry                                                                                                                                                                | Invoice, Credit Note, Corrective Invoice |
+| `KSEF FA2`         | FA(2), the second schema version. Defines the XML structure for structured invoices (faktury): seller and buyer data, line items, VAT rates and payment terms.               | Invoice, Corrective Invoice              |
+| `KSEF FA3`         | FA(3), the latest schema version. Adds additional document types, improved handling of corrective invoices and updated validation rules aligned with Polish VAT regulations. | Invoice, Corrective Invoice              |
+
+## How DocBits handles it
+
+Each entry in the table has its own rule with classification, transformation, preview and extraction paths for invoices. The [Poland guide](poland.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
+
+## Limits
+
+* Test representative corrective invoices for the schema you receive (FA(2) or FA(3)).
 
 ## Default Preview
 
-<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="KSeF invoice preview in DocBits"><figcaption><p>Default DocBits preview for a Poland KSeF invoice</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="KSeF FA(3) invoice preview in DocBits"><figcaption><p>Default DocBits preview of a Polish KSeF FA(3) invoice</p></figcaption></figure>
 
 ## Related
 
 * [Supported Electronic Documents](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* [Poland guide](poland.md)

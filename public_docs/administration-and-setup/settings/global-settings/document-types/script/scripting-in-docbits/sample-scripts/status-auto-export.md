@@ -1,12 +1,16 @@
 # Auto-Export nach Bedingungen
 
+{% hint style="danger" %}
+**Risiko:** Dieses Skript bringt Dokumente ohne manuelle Prüfung in Richtung Export. Schalten Sie es erst ein, nachdem Sie es in einer Testorganisation getestet haben, halten Sie die Bedingungen streng und prüfen Sie die ersten Live-Ergebnisse. Der Statusname `ready_for_export` muss in Ihrem Verarbeitungsablauf existieren; siehe [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update\_document\_status\_with\_doc\_id).
+{% endhint %}
+
 ## Was macht dieses Skript?
 
 Setzt den Dokumentstatus automatisch auf "bereit zum Export", wenn bestimmte Bedingungen erfüllt sind: Der Lieferant ist ein bekannter/vertrauenswürdiger Anbieter UND der Rechnungsbetrag liegt unter einem Schwellwert. Dadurch wird die manuelle Validierung für risikoarme Rechnungen übersprungen.
 
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 
@@ -21,7 +25,7 @@ except ValueError:
     net_float = 0
 
 # Vertrauenswürdige Lieferanten für Auto-Export definieren
-auto_export_suppliers = ["OFFICEDEPOT", "STAPLES", "AMAZON"]
+auto_export_suppliers = ["SUPPLIER_A", "SUPPLIER_B", "SUPPLIER_C"]  # durch Ihre freigegebenen Lieferanten ersetzen, in Großbuchstaben ohne Leerzeichen
 
 # Auto-Export für bekannte Lieferanten mit kleinen Beträgen
 if any(s in supplier for s in auto_export_suppliers) and net_float < 500:

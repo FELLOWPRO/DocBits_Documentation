@@ -1,16 +1,22 @@
 # ERP-Lieferanten-Validierung
 
 {% hint style="info" %}
-**Verfügbar ab Version 11.48.0** — Erfordert die Lizenz `OPENSEARCH_ENABLED`.
+**Voraussetzung:** Die Volltextsuche muss für Ihre Organisation aktiviert sein (Einstellung `OPENSEARCH_ENABLED`); siehe [Volltext- und Vektorsuch-Funktionen](../fulltext-search-functions.md).
 {% endhint %}
+
+Die ERP-Stammdaten (Lieferanten, Bestellungen, Kunden, Materialien) müssen für Ihre Organisation indexiert sein. Fragen Sie Ihren DocBits-Ansprechpartner, ob das eingerichtet ist.
 
 ## Was macht dieses Skript?
 
 Prüft, ob der Lieferant auf der Rechnung in den ERP-Stammdaten existiert, die in OpenSearch indiziert sind. Wird der Lieferant im ERP nicht gefunden, wird das Feld als ungültig markiert. Dies ergänzt die bestehende Funktion `is_supplier_valid()`, indem der ERP-Index statt der Lookup-Tabelle durchsucht wird.
 
+{% hint style="warning" %}
+**Die Namenssuche ist ungefähr:** Eine Suche nach dem Lieferantennamen kann auch ähnliche Lieferanten zurückgeben, sodass ein Name, der einem echten Lieferanten nur nahekommt, als gültig durchgehen kann. Hat das Dokument eine Lieferantennummer, bevorzugen Sie die Variante „Mit Lieferantennummer validieren“ unten.
+{% endhint %}
+
 ## Auslöser
 
-`AFTER_FORMATTING` auf Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

@@ -17,7 +17,7 @@ Eine Tabellenspalte ist ein Feld der Positionstabelle. Alles, was DocBits mit ei
 ## Geltungsbereich
 
 * Tabellenspalten werden **pro Tabelle** konfiguriert, und eine Tabelle gehört zu einem **Dokumenttyp**. Rechnungsspalten wirken sich nicht auf Lieferscheine aus.
-* Die Konfiguration gilt **pro Organisation**. Unterorganisationen erben sie.
+* Die Konfiguration gilt **pro Organisation**.
 * Welche Spalten für einen bestimmten Lieferanten *gefüllt* werden, entscheidet das Training dieses Lieferanten oder die KI; die Spaltenkonfiguration legt nur fest, welche Spalten existieren.
 
 ## Typische Gründe, die Konfiguration zu ändern

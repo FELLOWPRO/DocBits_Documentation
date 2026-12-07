@@ -5,12 +5,12 @@ Fügen Sie eine Spalte hinzu, wenn pro Position ein Wert erfasst werden muss, de
 ## Bevor Sie beginnen
 
 * Entscheiden Sie, zu welcher **Tabelle** die Spalte gehört. Die meisten Dokumenttypen haben eine Tabelle (zum Beispiel `INVOICE_TABLE`). Ist die Liste leer, klicken Sie zuerst auf **Create new table**; der Dialog fragt nur nach einem Tabellennamen.
-* Entscheiden Sie den **Typ**: `AMOUNT` für Geldbeträge, `NUMBER` für Mengen, `DATE`, `BOOLEAN` für Ja/Nein, `CURRENCY` für einen ISO-Währungscode, `STRING` für alles andere. Der Typ kann nach dem Speichern nicht mehr geändert werden.
+* Entscheiden Sie den **Typ**: **Amount** für Geldbeträge, **Number** für Mengen, **Date**, **BOOLEAN** für Ja/Nein, **STRING** für alles andere. Das Auswahlmenü zeigt genau diese Bezeichnungen. Der Typ kann nach dem Speichern nicht mehr geändert werden.
 * Prüfen Sie, ob bereits eine **Standardspalte** mit derselben Bedeutung existiert, aber ausgeblendet ist. Ausgeblendete Spalten stehen mit gesetztem Flag *Hidden* in der Liste; blenden Sie sie wieder ein, statt ein Duplikat anzulegen.
 
 ## Schritte
 
-1. Öffnen Sie **Settings → Document Processing → Document Types → Table Columns**.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und klicken Sie dann auf den Link **Tabellen** in der Fußzeile der Karte des Dokumenttyps. Die Seite heißt *Table columns* und steht nur Administratoren zur Verfügung.
 2. Klicken Sie auf **Add new table column**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog-de.png" alt="Dialog Add new table column mit Title, Is column required, Select column type und Select Table"><figcaption><p>Dialog zum Hinzufügen einer neuen Tabellenspalte</p></figcaption></figure>
@@ -19,12 +19,12 @@ Fügen Sie eine Spalte hinzu, wenn pro Position ein Wert erfasst werden muss, de
 
 | Feld | Was Sie eingeben |
 |---|---|
-| **Title** | Bezeichnung, die der Benutzer in der Validierungsmaske sieht, zum Beispiel `Cost Centre`. Nur Buchstaben und Zahlen. DocBits leitet daraus den technischen *Column name* ab (`COST_CENTRE`). |
+| **Title** | Bezeichnung, die der Benutzer in der Validierungsmaske sieht, zum Beispiel `Cost Centre`. Verwenden Sie nur Buchstaben und Zahlen (der Hinweis im Dialog lautet *Only use Words and numbers*). Leerzeichen werden zu Unterstrichen; Umlaute und Bindestriche werden abgelehnt. DocBits leitet daraus den technischen *Column name* ab (`COST_CENTRE`). |
 | **Is column required?** | Aktivieren, wenn das Dokument nicht freigegeben werden darf, solange die Spalte in einer beliebigen Zeile leer ist. |
 | **Select column type** | Siehe die Typenliste oben. |
-| **Select Table** | Die Tabelle, die die Spalte erhält. |
+| **Select Table** | Die Tabelle, die die Spalte erhält. Vorausgewählt, wenn der Dokumenttyp eine oder zwei Tabellen hat. |
 
-4. Klicken Sie auf **Weiter**. Ein Bestätigungsdialog weist darauf hin, dass die neue Spalte für **alle zukünftigen Rechnungen aller Lieferanten** gilt, nicht nur für das gerade geöffnete Dokument.
+4. Klicken Sie auf **Proceed**. Ein Bestätigungsdialog weist darauf hin, dass die neue Spalte für **alle zukünftigen Dokumente aller Lieferanten** gilt, nicht nur für das gerade geöffnete Dokument.
 
 <figure><img src="../../../../../.gitbook/assets/mef178-column-create-confirm-de.png" alt="Bestätigungsdialog „Neue Tabellenspalte anlegen?“ mit den Schaltflächen Abbrechen und Spalte anlegen"><figcaption><p>Bestätigung, bevor die Spalte für alle Lieferanten angelegt wird.</p></figcaption></figure>
 
@@ -41,8 +41,9 @@ Fügen Sie eine Spalte hinzu, wenn pro Position ein Wert erfasst werden muss, de
 
 | Meldung | Bedeutung |
 |---|---|
-| *Column name already exists* | Eine Spalte mit diesem technischen Namen ist bereits in der Tabelle vorhanden. Wählen Sie einen anderen Titel. |
-| *Column name already exists – Please activate it in Table Column settings* | Eine ausgeblendete Standardspalte hat diesen Namen. Entfernen Sie deren Flag *Hidden*, statt eine neue Spalte anzulegen. |
+| *Column name already exists* | Eine Spalte mit diesem technischen Namen ist bereits in der Tabelle vorhanden, möglicherweise eine ausgeblendete Standardspalte. Wählen Sie einen anderen Titel oder entfernen Sie das Flag *Hidden* bei der vorhandenen Spalte. |
+| *Another column with this name already exists.* | Der Server hat beim Speichern eine Spalte mit diesem Namen gefunden. Wählen Sie einen anderen Titel. |
+| *Column name already exists – Please activate it in Table Column settings* | Eine allgemeine Meldung, die erscheint, wenn das Anlegen der Spalte fehlschlägt. Ist der Name nicht vergeben, prüfen Sie Titel und Typ und versuchen Sie es erneut; schlägt es weiter fehl, wenden Sie sich an den Support. |
 | *No table exists. Please create table before creating columns.* | Der Dokumenttyp hat noch keine Tabelle: Klicken Sie zuerst auf **Create new table**. |
 
-[Structured Output für Tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Wie die KI die Spalten verwendet, steht unter [Structured Output für Tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

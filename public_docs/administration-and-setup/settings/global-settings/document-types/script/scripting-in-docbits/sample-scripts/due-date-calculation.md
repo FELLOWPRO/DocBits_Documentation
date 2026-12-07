@@ -6,7 +6,7 @@ Berechnet das Zahlungsfälligkeitsdatum basierend auf dem Rechnungsdatum, indem 
 
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

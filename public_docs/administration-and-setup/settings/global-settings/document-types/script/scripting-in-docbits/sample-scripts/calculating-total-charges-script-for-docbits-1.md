@@ -1,43 +1,42 @@
-# Berechnung der Gesamtkosten - Skript für DocBits
+# Berechnung der Gesamtkosten
 
-Das Skript "Berechnung der Gesamtkosten" automatisiert den Prozess der Summierung verschiedener Gebühren und zusätzlicher Beträge innerhalb von Rechnungsdokumenten. Diese Anleitung führt durch die Skripteinrichtung, Logik und Anwendung, um genaue Gesamtkostenberechnungen in Dokumenten sicherzustellen.
+## Was macht dieses Skript?
 
-### Zweck
+Addiert zusätzliche Kosten, hier Fracht und Verpackung, und schreibt die Summe in das Feld `total_charges`. Verwenden Sie es, wenn Ihre Dokumente die Kosten in getrennten Feldern führen und der Export eine Gesamtsumme braucht.
 
-Dieses Skript bietet eine dynamische Möglichkeit, die Gesamtkosten einer Rechnung zu berechnen, indem verschiedene Gebührenarten wie Basisgebühren, Fracht und Verpackung addiert werden. Es aktualisiert dann das Feld für die Gesamtkosten der Rechnung mit der berechneten Summe und stellt so genaue Rechnungsinformationen sicher.
+## Vor der Verwendung
 
-### Skriptübersicht
+Die Feldnamen `additional_amount_2` (Fracht) und `additional_amount` (Verpackung) sowie das Zielfeld `total_charges` sind Beispiele. Ersetzen Sie sie durch die Felder Ihres Dokumenttyps.
 
-Das Skript ruft Werte aus angegebenen Feldern ab, konvertiert sie in Gleitkommazahlen, summiert sie und aktualisiert dann das Feld `total_charges` mit dem Ergebnis. Falls das Feld `total_charges` nicht existiert, erstellt das Skript dieses Feld und setzt seinen Wert entsprechend.
+## Auslöser
 
-#### Code-Ausschnitt
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
+
+## Vollständiges Skript
 
 ```python
-total_charges = get_field_value(fields_dict, 'total_charges', None)
-fracht = get_field_value(fields_dict, 'additional_amount_2', None)
-verpackung = get_field_value(fields_dict, 'additional_amount', None)
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Summe auf 0 initialisieren
-total = 0
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # Werte ignorieren, die keine einfachen Zahlen sind
 
-# Fracht zur Summe addieren, falls vorhanden
-if fracht:
-    fracht = float(fracht)
-    total += fracht
-
-# Verpackung zur Summe addieren, falls vorhanden
-if verpackung:
-    verpackung = float(verpackung)
-    total += verpackung
-
-# Summe auf zwei Dezimalstellen formatieren
-formatted_total = "{0:.2f}".format(total)
-
-# Prüfen ob das Feld total_charges existiert und entsprechend aktualisieren oder erstellen
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', formatted_total)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', formatted_total)
+# set_field_value legt das Feld an, wenn es nicht existiert
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## Schritt-für-Schritt-Erklärung
+
+1. **Fracht- und Verpackungsbetrag lesen** mit `get_field_value()`.
+2. **Die Werte addieren, die Zahlen sind.** Leere Felder zählen als 0, und ein Wert, der keine einfache Zahl ist, wird übersprungen, statt das Skript anzuhalten.
+3. **Die Summe** mit zwei Nachkommastellen in `total_charges` schreiben. Das Feld wird automatisch angelegt, wenn es nicht existiert.
+
+## Verwendete Funktionen
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Feldwert lesen
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Feldwert schreiben, legt das Feld bei Bedarf an

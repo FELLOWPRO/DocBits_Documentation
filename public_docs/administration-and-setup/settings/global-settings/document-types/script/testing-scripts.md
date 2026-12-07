@@ -1,34 +1,23 @@
 # Testen von Skripten
 
-## Das gründliche Testen von Skripten in einer kontrollierten Umgebung ist entscheidend, bevor sie in einen produktiven Workflow zur Belegverarbeitung übernommen werden. Hier sind einige Gründe, warum dies wichtig ist.
+Ein Skript ändert Dokumentdaten automatisch. Ein fehlerhaftes Skript kann falsche Werte in jedes Dokument eines Dokumenttyps schreiben; testen Sie daher jedes Skript, bevor es mit echten Dokumenten läuft. Das ist in Kundenumgebungen wie Sandbox, Demo und Produktion besonders wichtig.
 
-### Fehlervermeidung:
+Der Skript-Editor hat keine Schaltfläche **Test**. Sie testen ein Skript, indem Sie echte oder Testdokumente verarbeiten, wie unten beschrieben.
 
-* Skripte können Fehler enthalten, sei es durch Syntaxfehler, Logikfehler oder unvorhergesehene Randfälle.
-* Das Testen in einer kontrollierten Umgebung ermöglicht es, diese Fehler zu identifizieren und zu beheben, bevor das Skript in einem Live-Workflow eingesetzt wird.
-* Dies hilft, potenzielle Probleme und Ausfallzeiten zu vermeiden.
+## So testen Sie ein Skript
 
-### Datensicherheit:
+1. **Arbeiten Sie zuerst in einer Testorganisation oder einer Entwicklungsumgebung.** Probieren Sie ein neues Skript nicht in der Produktion aus.
+2. **Halten Sie das Skript während des Tests inaktiv.** Legen Sie das Skript oder einen Entwurf der geänderten Version an und lassen Sie es inaktiv oder schalten Sie es aus. Siehe [Skriptaktivierung und -verwaltung](script-activation-and-management.md): Eine veröffentlichte Version ist schreibgeschützt, Änderungen erfolgen daher in einem Entwurf, der erst aktiv wird, wenn er bereit ist.
+3. **Wählen Sie repräsentative Dokumente.** Nehmen Sie ein normales Dokument, Dokumente mit fehlenden Werten und ein Dokument mit ungewöhnlichen Werten wie anderen Währungen oder Daten.
+4. **Schalten Sie das Skript ein und verarbeiten Sie die Dokumente.** Laden Sie sie hoch oder starten Sie vorhandene Testdokumente neu, damit das Skript an seinem Auslöser läuft.
+5. **Prüfen Sie das Ergebnis.** Vergleichen Sie die Feldwerte mit Ihren Erwartungen. Im Validierungsbildschirm eines Dokuments listet das Skriptprotokoll die gelaufenen Skripte (Name, Auslöser, Status, letzte Ausführung und Zeitaufwand), sodass Sie sehen, ob Ihr Skript gelaufen und ob es fehlgeschlagen ist.
+6. **Korrigieren und wiederholen.** Bearbeiten Sie den Entwurf, speichern Sie ihn und führen Sie dieselben Dokumente erneut aus, bis das Ergebnis stimmt.
+7. **Ausrollen.** Machen Sie die getestete Version in der Zielumgebung aktiv und prüfen Sie die ersten echten Dokumente.
 
-* In einem Live-Workflow kann die Verwendung fehlerhafter Skripte zu Datenverlust oder Datenbeschädigung führen, was schwerwiegende Sicherheitsprobleme nach sich ziehen kann.
-* Durch das Testen in einer kontrollierten Umgebung können potenzielle Sicherheitslücken identifiziert und behoben werden, bevor sensible Daten betroffen sind.
+## Typische Fehler
 
-### Sicherstellung der Funktionalität:
+* Ein falscher **Auslöser Ein** oder eine falsche **Execution order**: Das Skript läuft zu früh oder zu spät oder nach einem anderen Skript, das sein Ergebnis überschreibt. Die Ausführungsreihenfolge sortiert nur Skripte mit demselben Auslöser.
+* Ein falsch geschriebener Feldname: `get_field_value` liefert dann den Standardwert, und `set_field_value` legt ein neues Feld an, statt das vorhandene zu füllen. Prüfen Sie die technischen Feldnamen auf der Seite [Felder](../fields/README.md).
+* Ein Skript, das bei einem Dokument funktioniert, aber bei Dokumenten mit einem leeren Wert fehlschlägt: Testen Sie immer auch mit leeren Werten.
 
-* Skripte sind darauf ausgelegt, bestimmte Aufgaben zu automatisieren oder Prozesse zu verbessern.
-* Durch gründliches Testen stellen Sie sicher, dass das Skript die gewünschten Funktionen ordnungsgemäß ausführt und die beabsichtigten Ergebnisse liefert.
-* Dies trägt zur Steigerung der Effizienz und Qualität der Belegverarbeitung bei.
-
-### Anpassung an verschiedene Umgebungen:
-
-* Eine kontrollierte Testumgebung ermöglicht es Ihnen, das Skript unter verschiedenen Bedingungen zu testen und sicherzustellen, dass es in unterschiedlichen Umgebungen stabil funktioniert.
-* Dies ist besonders wichtig, wenn das Skript in verschiedenen Systemkonfigurationen oder mit unterschiedlichen Datensätzen eingesetzt wird.
-
-### Benutzerfreundlichkeit:
-
-* Das Testen in einer kontrollierten Umgebung ermöglicht es Ihnen auch, die Benutzerfreundlichkeit des Skripts zu überprüfen und sicherzustellen, dass es einfach zu verwenden und zu verstehen ist.
-* Das Feedback aus dem Testprozess ermöglicht es Ihnen, das Skript bei Bedarf anzupassen, um die Benutzererfahrung zu verbessern.
-
-
-
-Insgesamt trägt das gründliche Testen von Skripten in einer kontrollierten Umgebung dazu bei, die Zuverlässigkeit, Sicherheit und Effektivität der Belegverarbeitung zu gewährleisten. Es ist ein unverzichtbarer Schritt, um potenzielle Probleme zu identifizieren und sicherzustellen, dass das Skript optimal funktioniert, bevor es in einem Live-Workflow eingesetzt wird.
+Schlägt das Skript fehl oder zeigt es keine Wirkung, prüfen Sie zuerst den Status im Skriptprotokoll, dann den Code. Der [KI-Assistent](script-ai-assistant.md) kann helfen, einen Fehler zu erklären.

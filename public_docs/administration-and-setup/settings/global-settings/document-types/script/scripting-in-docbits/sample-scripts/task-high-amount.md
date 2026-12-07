@@ -4,9 +4,14 @@
 
 Erstellt eine Genehmigungsaufgabe, wenn die Rechnungssumme einen Schwellwert überschreitet (z.B. 100.000). Die Aufgabe wird der Gruppe "Finance Approval" zugewiesen und löst eine E-Mail-Benachrichtigung aus, um eine rechtzeitige Prüfung sicherzustellen.
 
+## Vor der Verwendung
+
+* Eine Benutzergruppe namens „Finance Approval“ muss existieren (siehe `get_group_by_name()`). Existiert sie nicht, wird die Aufgabe ohne Bearbeiter angelegt.
+* Der Schwellenwert 100.000 ist im Skript fest eingetragen, und die Währung wird nicht geprüft. Passen Sie die Zahl an oder vergleichen Sie zusätzlich das Währungsfeld, wenn Sie mehrere Währungen verarbeiten.
+
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

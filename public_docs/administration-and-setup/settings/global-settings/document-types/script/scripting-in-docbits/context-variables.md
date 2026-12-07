@@ -1,5 +1,7 @@
 # Kontextvariablen
 
+Diese Seite ist eine Referenz für Personen, die Skripte schreiben. Wenn Sie nur vorhandene Skripte verwenden, brauchen Sie sie nicht. Eine Einführung in Skripte finden Sie unter [Skripterstellung in DocBits](README.md).
+
 Jedes Skript erhält automatisch die folgenden Variablen in seinem Ausführungskontext. Diese müssen **nicht** importiert werden — sie stehen einfach zur Verfügung.
 
 ---
@@ -176,6 +178,7 @@ if table:
     for row in table["rows"]:
         desc = get_column_value(row, "DESCRIPTION", "")
         qty = get_column_value(row, "QUANTITY", "0")
+        price = get_column_value(row, "UNIT_PRICE", "0")
         set_column_value(row, "TOTAL", str(float(qty) * float(price)))
 ```
 

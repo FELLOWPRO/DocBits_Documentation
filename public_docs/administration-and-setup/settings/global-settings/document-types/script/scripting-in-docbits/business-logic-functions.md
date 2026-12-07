@@ -1,8 +1,8 @@
 # Geschäftslogik-Funktionen
 
-Funktionen für Lookups, PO-Matching, Aufgaben, Benutzer-/Gruppenverwaltung und Statusänderungen.
+Verwenden Sie diese Funktionen, wenn ein Skript über das Dokument selbst hinausgehen muss: einen Lieferanten gegen Stammdaten prüfen, das PO-Matching starten, eine Genehmigungsaufgabe für eine Benutzergruppe anlegen, eine Unterorganisation zuweisen oder den Dokumentstatus ändern.
 
-**Quelle:** `module/script/helper/document_script_functions.py`
+Skripte erstellen Sie unter **Einstellungen → Dokumenttypen** (Gruppe **Dokumentenverarbeitung**), indem Sie bei einem Dokumenttyp **Skripte** wählen; siehe [Skriptaktivierung und -verwaltung](../script-activation-and-management.md). Die unten verwendeten Variablen (`document_data`, `tables_dict`, `org_id`, `user`) werden automatisch bereitgestellt; siehe [Kontextvariablen](context-variables.md). `org_id` ist die Organisation des Dokuments, `user` der Benutzer, für den das Skript läuft, und `document_json` das Dokument selbst.
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | Benutzerkontext |
 | `title` | `str` | Aufgabentitel |
 | `description` | `str` | Beschreibung |
-| `priority` | `str/int` | Priorität |
+| `priority` | `str/int` | Priorität, zum Beispiel `"HIGH"` oder `"MEDIUM"`, wie in den Beispielen auf dieser Seite |
 | `assigned_to_user_id` | `str/None` | Zugewiesener Benutzer |
 | `assigned_to_group_id` | `str/None` | Zugewiesene Gruppe |
 | `send_email` | `bool` | E-Mail-Benachrichtigung senden |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Rechnungsbetrag: {amount} überschreitet Schwellwert von 50.000",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # die Gruppe muss existieren
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | Name | Typ | Beschreibung |
 | ---- | --- | ------------ |
 | `doc_id` | `str` | Dokument-UUID |
-| `status` | `str` | Neuer Status (z.B. `"error"`, `"ready_for_validation"`) |
+| `status` | `str` | Neuer Status, als interner Statusname geschrieben (z.B. `"error"`, `"ready_for_validation"`, `"ready_for_export"`). Verwenden Sie nur Statusnamen, die in Ihrem Dashboard vorkommen. |
 | `message` | `str/None` | Statusmeldung |
 | `doc_classification_class` | `str/None` | Für `CLASSIFIED`-Status: neuer Dokumenttyp |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**Vorsicht:** Statusänderungen lösen nachgelagerte Aktionen aus (DocFlow-Workflows, Status-Change-Hooks). Nur bei Bedarf verwenden.
+**Vorsicht:** Statusänderungen lösen nachgelagerte Aktionen aus (DocFlow-Workflows, Status-Change-Hooks) und können einen Export starten. Nur bei Bedarf verwenden und zuerst in einer Testorganisation testen.
 {% endhint %}
 
 ---
@@ -315,8 +315,56 @@ if match:
 ```
 
 {% hint style="info" %}
-Das Ergebnis wird für 60 Sekunden zwischengespeichert (TTL-Cache mit max. 128 Einträgen).
+Der Text wird kurzzeitig (60 Sekunden) zwischengespeichert. Ein Skript, das direkt nach einer Textänderung erneut läuft, kann noch den vorherigen Text sehen.
 {% endhint %}
+
+---
+
+## get\_electronic\_document\_content()
+
+Gibt den Quelltext eines elektronischen Dokuments zurück (zum Beispiel das XML einer E-Rechnung). Sie ist das Gegenstück zu `get_document_content()`: Diese Funktion liefert den OCR-Text, jene die Datei, die der Lieferant gesendet hat. Verwenden Sie sie, um nach Daten zu suchen, die nur die Datei enthält, etwa einen Steuerkategoriecode oder einen Hinweis.
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**Gibt zurück:** `str` – den Quelltext, oder einen leeren String, wenn das Dokument kein elektronisches Dokument ist, seine Datei kein XML enthält oder es nicht zu Ihrer Organisation gehört. Sie übergeben die Organisation nicht; DocBits verwendet die, in der das Skript läuft.
+
+**Beispiel – Einen Hinweis aus einer E-Rechnung lesen:**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+Weist das Dokument einem Benutzer oder, wenn der Wert keine Benutzer-ID ist, einer Gruppe zu.
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**Parameter:**
+
+| Name | Typ | Beschreibung |
+| ---- | --- | ------------ |
+| `user_or_group_id` | `int/str` | Eine ganze Zahl (oder numerischer Text) wird als **Benutzer-ID** gelesen; ein Wert in UUID-Form als **Gruppen-ID**. |
+
+**Gibt zurück:** `bool` – `True`, wenn der Wert als Benutzer- oder Gruppen-ID verwendet werden konnte, `False`, wenn er keines von beiden ist (die Zuweisung bleibt dann unverändert).
+
+**Nebenwirkungen:** Die Funktion ändert nur die Dokumentdaten des Skriptlaufs (`assigned_to` und `assigned_to_group_id`); die Zuweisung wird gespeichert, wenn das Dokument gespeichert wird. Sie prüft nicht, ob der Benutzer oder die Gruppe existiert oder das Dokument erhalten darf, und sendet keine Benachrichtigung. Die Zuweisung an einen Benutzer löscht die Gruppe und umgekehrt.
+
+**Beispiel – Große Rechnungen einer Gruppe zuweisen:**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # durch die ID Ihrer Gruppe ersetzen
+```
 
 ---
 

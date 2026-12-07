@@ -1,92 +1,68 @@
-# Leere Zeilen löschen
+# Leere Zeilen löschen und den Nettobetrag prüfen
 
-#### Teil 1: Zeilen mit leerer Menge und Betrag löschen
+## Was macht dieses Skript?
 
-Dieser Abschnitt des Skripts verarbeitet eine Rechnungstabelle, um alle Zeilen zu entfernen, in denen sowohl die Menge als auch der Gesamtbetrag null oder nicht angegeben sind.
+Zwei Schritte in einem Skript für Rechnungen mit einer Positionstabelle:
 
-* **Prüfung auf INVOICE\_TABLE:** Es beginnt mit der Prüfung, ob der Schlüssel `INVOICE_TABLE` im Dictionary `tables_dict` existiert.
-* **Iteration über Zeilen:** Für jede Zeile in der Tabelle initialisiert das Skript Flags und Variablen, um festzustellen, ob die Spalten `TOTAL_AMOUNT` und `QUANTITY` existieren und deren Werte zu erfassen.
-* **Prüfung der Spaltennamen:** Bei der Iteration durch jede Spalte einer Zeile sucht es nach Spalten mit den Namen `TOTAL_AMOUNT` und `QUANTITY`.
-  * Wenn `TOTAL_AMOUNT` gefunden wird, erfasst es den Wert. Wenn dieser Wert ungleich null ist, wird er in eine Gleitkommazahl konvertiert.
-  * Ebenso für `QUANTITY`, wobei der Wert erfasst und konvertiert wird, wenn er ungleich null ist.
-* **Zeile zum Löschen markieren:** Nach der Prüfung beider Spalten in einer Zeile wird, wenn sowohl der Gesamtbetrag als auch die Menge effektiv null sind (entweder durch den Wert null oder durch Nichtexistenz), die Zeile zum Löschen markiert, indem `row['is_deleted']` auf `True` gesetzt wird.
+1. **Leere Zeilen entfernen.** Zeilen, bei denen Menge und Zeilenbetrag beide leer oder null sind, werden als gelöscht markiert. Solche Zeilen sind oft Seitenfüße oder leere Zeilen, die fälschlich als Tabellenzeilen gelesen wurden und sonst exportiert würden.
+2. **Die Summen prüfen.** Die Zeilenbeträge werden addiert und mit dem Nettobetrag des Dokuments verglichen. Weichen sie um mehr als 0,05 ab, wird der Nettobetrag als ungültig markiert, damit eine Person ihn prüft.
 
-#### Teil 2: Zeilensumme gegen Rechnungssumme validieren
+## Vor der Verwendung
 
-Dieser Abschnitt berechnet den Gesamtbetrag aus allen Zeilen einer Rechnung und vergleicht ihn mit der gemeldeten Rechnungssumme, um deren Konsistenz zu überprüfen.
+* Die Tabelle `INVOICE_TABLE`, die Spalten `TOTAL_AMOUNT` und `QUANTITY` und das Feld `net_amount` sind Beispiele; verwenden Sie die Namen Ihres Dokumenttyps.
+* Das Skript markiert Zeilen mit `is_deleted`; es verwendet nicht `remove_rows_from_table()`. Testen Sie es an Beispieldokumenten und prüfen Sie die Positionen im Validierungsbildschirm, bevor Sie sich darauf verlassen. Um Zeilen stattdessen nach Position zu entfernen, siehe [Tabellen-Funktionen](../table-functions.md#remove\_rows\_from\_table).
+* Die Toleranz 0,05 ist ein Beispiel. [Tabellensummen-Validierung](table-sum-validation.md) verwendet 0,01; wählen Sie einen Wert für alle Ihre Skripte.
 
-* **Initialisierung der Zeilensumme:** Beginnt mit dem Setzen einer Variable `lines_total` auf 0.0, um den Gesamtbetrag aus allen Zeilen zu akkumulieren.
-* **Summierung der Zeilenbeträge:** Iteriert über jede Zeile in der `INVOICE_TABLE`, extrahiert den `TOTAL_AMOUNT` aus jeder und addiert ihn zu `lines_total`.
-* **Abruf und Konvertierung der Rechnungssumme:** Ruft die Gesamtrechnungssumme mit der Hilfsfunktion `get_field_value` ab und konvertiert sie in eine Gleitkommazahl.
-* **Vergleich der Summen:** Schließlich prüft es, ob die absolute Differenz zwischen der berechneten Zeilensumme (`lines_total`) und der gemeldeten Rechnungssumme (`total_amount`) einen Schwellenwert von 0,05 überschreitet. Falls ja, markiert es das Rechnungssummenfeld als ungültig mit der Hilfsfunktion `set_field_as_invalid` und gibt eine Abweichung an.
+## Auslöser
+
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
+
+## Vollständiges Skript
 
 ```python
-##################################################
-# Zeilen mit leerer Menge und Betrag löschen
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
 
+if table:
+    # Schritt 1: Zeilen mit leerer Menge und leerem Betrag als gelöscht markieren
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # Zeilen mit nicht numerischen Werten unverändert lassen
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
+    # Schritt 2: Summe der verbleibenden Zeilen mit dem Nettobetrag vergleichen
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-##################################################
-# Ende: Zeilen mit leerer Menge und Betrag löschen
-##################################################
-
-##################################################
-# Zeilensumme gegen Rechnungssumme validieren
-##################################################
-lines_total = 0.0
-# Zeilensumme ermitteln
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Rechnungssumme abrufen
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Zeilensumme mit Rechnungssumme vergleichen
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# Ende: Zeilensumme gegen Rechnungssumme validieren
-##################################################
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### Zusammenfassung
+## Schritt-für-Schritt-Erklärung
 
-Das Skript gewährleistet effektiv die Datenintegrität durch:
+1. **Die Tabelle lesen** `INVOICE_TABLE`. Es passiert nichts, wenn das Dokument keine solche Tabelle hat.
+2. **Leere Zeilen markieren**: Eine Zeile wird als gelöscht markiert, wenn Menge und Zeilenbetrag beide null oder leer sind.
+3. **Die verbleibenden Zeilen addieren** (gelöschte Zeilen werden übersprungen).
+4. **Vergleichen** der Summe mit dem Nettobetrag. Beträgt die Differenz mehr als 0,05, wird der Nettobetrag mit dem Code `AMOUNTS_MISMATCH` und der Meldung „Invoice total mismatches lines total“ als ungültig markiert.
 
-1. Entfernen von Datenzeilen, die aufgrund fehlender Mengen oder Beträge nicht zur finanziellen Summe der Rechnung beitragen.
-2. Validierung der Konsistenz zwischen der Summe der einzelnen Zeilenbeträge und der Gesamtrechnungssumme, wobei Abweichungen für weitere Maßnahmen hervorgehoben werden.
+Das hilft, die Daten für ein ERP-System konsistent zu halten, das exakte Beträge erwartet.
 
-Diese Automatisierung hilft, genaue Finanzaufzeichnungen zu führen und kann für Systeme wie ERP, die präzise Daten für Buchhaltung und Finanzberichterstattung benötigen, entscheidend sein.
+## Verwendete Funktionen
+
+- [get\_column\_value()](../table-functions.md#get\_column\_value) — Spaltenwerte aus Zeilen lesen
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Den Nettobetrag lesen
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Eine Validierungsmeldung anzeigen

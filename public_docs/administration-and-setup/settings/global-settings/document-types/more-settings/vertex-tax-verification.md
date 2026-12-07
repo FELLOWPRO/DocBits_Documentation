@@ -51,7 +51,7 @@ Fügen Sie dann für den Dokumenttyp eine Exportkonfiguration vom Typ **Vertex**
 
 Die Felder, die Benutzer im Verifizierungsbildschirm sehen, werden pro Dokumenttyp gestaltet.
 
-1. Öffnen Sie **Einstellungen** → **Globale Einstellungen** → **Dokumenttypen**, wählen Sie den Dokumenttyp aus und klicken Sie auf **Weitere Einstellungen**.
+1. Öffnen Sie **Einstellungen** → **Dokumentenverarbeitung** → **Dokumenttypen**, wählen Sie den Dokumenttyp aus und klicken Sie auf das Zahnradsymbol (**Weitere Einstellungen**).
 2. Öffnen Sie die Karte **Vertex Tax Verifizierung** und klicken Sie auf **Steuerprüfung für Design Vertex**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-de.png" alt="Die Karte Vertex Tax Verifizierung in den Dokumenttyp-Einstellungen"><figcaption><p>Die Karte Vertex Tax Verifizierung.</p></figcaption></figure>

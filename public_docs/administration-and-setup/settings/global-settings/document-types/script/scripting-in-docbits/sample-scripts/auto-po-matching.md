@@ -4,9 +4,13 @@
 
 Löst automatisch das PO-Matching (Bestellabgleich) aus, wenn eine Bestellnummer auf der Rechnung vorhanden ist. Der po-match-service Microservice vergleicht Rechnungspositionen mit der Bestellung und füllt die Abgleichergebnisse.
 
+## Vor der Verwendung
+
+Das Skript entfernt ein führendes „PO“ von der Bestellnummer, egal was folgt. Beginnen Ihre echten Bestellnummern mit den Buchstaben PO (zum Beispiel „POLE-5“), entfernen Sie den Bereinigungsblock, sonst sucht der Abgleich nach der falschen Nummer. Bereits verifizierte Bestellnummern werden im Dokument gemerkt und nicht ein zweites Mal abgeglichen.
+
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

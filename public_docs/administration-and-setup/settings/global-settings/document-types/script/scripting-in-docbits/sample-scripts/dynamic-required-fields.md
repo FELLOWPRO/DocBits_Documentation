@@ -6,7 +6,7 @@ Setzt Feldanforderungen dynamisch basierend auf dem Dokumentinhalt. In diesem Be
 
 ## Auslöser
 
-`ON_FIELD_CHANGE` für Dokumenttyp **INVOICE**
+`ON_FIELD_CHANGE` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers). Die Währung `EUR` steht für Ihre Heimatwährung; ersetzen Sie sie durch die Währung, in der Ihre Organisation bucht.
 
 ## Vollständiges Skript
 

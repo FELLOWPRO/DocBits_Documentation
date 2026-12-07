@@ -12,11 +12,11 @@ OCR-Fehler in einer Bestellnummer korrigieren – deutsches Hilfevideo (1:16 Min
 
 ## Präfixkorrektur einrichten
 
-1. Öffnen Sie **Einstellungen → Dokumenttypen → Zahnrad → Transformationsregeln → Transformationsregeln verwalten**. Ein Organisationsadministrator muss die Funktion für den ausgewählten Dokumenttyp aktivieren.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Zahnrad → Transformationsregeln → Transformationsregeln verwalten**. Ein Organisationsadministrator muss die Funktion für den ausgewählten Dokumenttyp aktivieren.
 2. Erstellen Sie eine **Kopffeld**-Regel mit **Bestellung (`Purchase Order`)** als Ziel. Lesen Sie aus **dem Feld selbst**.
 3. Wählen Sie unter **Nur wenn…** das Bestellfeld, **beginnt mit** und `060`.
 4. Entfernen Sie den anfänglichen Trim-Schritt. Fügen Sie **Affix → Präfix entfernen → `060`** und danach **Affix → Präfix hinzufügen → `06O`** hinzu. Geben Sie im zweiten Schritt den Großbuchstaben O ein. Die Bedingung begrenzt beide Schritte auf das betroffene Präfix; die restlichen Zeichen bleiben erhalten.
-5. Prüfen Sie die Live-Vorschau, speichern Sie die Regel und öffnen Sie sie erneut. Testen Sie die Regel an einem neuen oder tatsächlich geänderten Testdokument. Speichern Sie es und laden Sie es neu, um die gespeicherte Bestellnummer zu kontrollieren. Ein unverändertes, bereits gespeichertes Dokument löst durch erneutes Speichern allein keine neue Transformation aus.
+5. Prüfen Sie die Live-Vorschau, speichern Sie die Regel und öffnen Sie sie erneut. Testen Sie ein Dokument, speichern Sie es und laden Sie es neu, um die gespeicherte Bestellnummer zu kontrollieren.
 
 ## Ergebnis prüfen
 
@@ -32,6 +32,4 @@ Dieses Beispiel korrigiert ein bekanntes Extraktionsmuster. Es beweist weder die
 
 ## Warum zwei Affix-Schritte?
 
-Der aktuelle Editor verlangt für positionsabhängige Schritte wie **Suchen und Ersetzen** ein separates Quellfeld, auch wenn **Nur einmal pro Dokument ausführen** aktiviert ist. Die beiden Präfix-Schritte funktionieren auf demselben Feld. Nach der Korrektur beginnt der Wert nicht mehr mit `060`; bei weiteren Speichervorgängen greift die Bedingung daher nicht mehr.
-
-In der aufgenommenen Produktoberfläche erscheint **Präfix entfernen** als **Streifenpräfix**. Gemeint ist das Entfernen des angegebenen Anfangs, nicht das Entfernen aller gleichlautenden Zeichenfolgen.
+Der aktuelle Editor verlangt für positionsabhängige Schritte wie **Find & replace** ein separates Quellfeld, auch wenn **Nur einmal pro Dokument ausführen** aktiviert ist. Die beiden Präfix-Schritte funktionieren auf demselben Feld. Nach der Korrektur beginnt der Wert nicht mehr mit `060`; bei weiteren Speichervorgängen greift die Bedingung daher nicht mehr.

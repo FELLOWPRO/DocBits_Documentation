@@ -2,12 +2,13 @@
 
 ## Overview
 
-You can configure an alternate export option to appear in the export dropdown within the purchase order section when a document is in a specific status.\
-The setting lives in the **Export Settings** section of the document type. This page explains how to set up this option.
+An **alternate export** adds a second export option to the export dropdown of the purchase order matching screen. The option appears only while the document is in a status you choose, and it exports with an export configuration you choose. Use it when documents in a given status need a different export than the standard one, for example a different target or a different field mapping for documents that are approved and waiting for export.
+
+The setting lives in the **Export Settings** section of the document type, not in the Purchase Order section. This page explains how to set it up.
 
 ## Activation Steps
 
-1. Go to **Settings → Document Types**.
+1. Go to **Settings → Document Processing → Document Types**.
 2. Find the card of the document type and click its gear icon (**More Settings**).
 3. Open the **Export Settings** section and switch on **Alternate Export**.
 
@@ -20,9 +21,9 @@ Once the setting is enabled, you can choose a document status and assign a prede
 * **Status** — the document status in which the extra export option is offered.
 * **Export Configuration** — the export configuration the option uses.
 
-More information on setting up export configurations can be found [here](../../../../document-processing/export/).
+To create or change export configurations, see [Export](../../../../document-processing/export/README.md).
 
-You can choose between the following statuses:
+Choose one of the following statuses. Statuses such as **Validated, pending export** or **Approved pending export** are typical choices, because the document is ready to leave DocBits in them:
 
 * Classified
 * Pending confirmation
@@ -38,4 +39,4 @@ You can choose between the following statuses:
 * Error
 * In Review
 
-After setup, an additional export option will appear in the purchase order matching export options. This option uses the specified export configuration when the document matches the defined status.
+After setup, the additional export option appears in the export options of the purchase order matching screen. It uses the specified export configuration and is offered only while the document is in the defined status.

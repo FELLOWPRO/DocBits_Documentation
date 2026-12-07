@@ -1,122 +1,14 @@
 # Troubleshooting
 
-## Troubleshooting document type configuration in DocBits can be complex because various factors can affect data recognition and extraction.&#x20;
+Common situations when configuring document types. The settings pages named in the table explain each area in detail.
 
-### Here are some general troubleshooting tips that can help identify and resolve common issues:
-
-### Check layout configuration&#x20;
-
-**Check consistency:**&#x20;
-
-* Make sure all documents of the type have a consistent layout. Variations in layout can affect recognition.
-
-**Check zones and areas:**&#x20;
-
-* Check that the defined zones and areas are positioned correctly and cover the relevant information.
-
-**Update templates:**&#x20;
-
-* If the layout of the documents changes, update the templates accordingly.
-
-### Check field definitions and metadata&#x20;
-
-**Field names and data types:**&#x20;
-
-* Make sure field names are correct and data types are properly defined.
-
-**Formatting guidelines:**&#x20;
-
-* Check that the formatting guidelines for the fields are correct and match the actual data.
-
-**Check required fields:**&#x20;
-
-* Make sure all required fields are correctly recognized and filled in.
-
-### Adjust regex patterns and extraction rules&#x20;
-
-**Test regex patterns:**&#x20;
-
-* Use a regex tool to test the patterns and make sure they capture the desired data correctly.
-
-**Increase specificity:**&#x20;
-
-* Adjust the regex patterns to be more specific and avoid misinterpretation.
-
-**Check anchor points:**&#x20;
-
-* Make sure the anchor points for data extraction are set correctly. If the pattern is not working correctly, check if special characters or different formats need to be considered.
-
-### Adjust validation rules&#x20;
-
-**Analyze error messages:**&#x20;
-
-* Examine the error messages and log files for evidence of incorrect validations.
-
-**Refine rules:**&#x20;
-
-* Adjust the validation rules to make them more flexible or stricter if necessary.
-
-**Multi-step validation:**&#x20;
-
-* Implement additional validation steps to improve data quality.
-
-### Improve training data and models&#x20;
-
-**Collect representative data:**&#x20;
-
-* Make sure the training data covers a wide range of examples that reflect all possible variations.
-
-**Retrain models:**&#x20;
-
-* Retrain the models regularly, especially when new document variants are added.
-
-**Feedback loops:**&#x20;
-
-* Use feedback loops to continuously improve the models.
-
-### Review automation workflows &#x20;
-
-**Review workflow steps:**&#x20;
-
-* Review each step in the workflow to ensure that the data is processed and routed correctly.
-
-**Analyze logs:**&#x20;
-
-* Analyze the workflow logs to identify and resolve sources of errors.
-
-**Collect user feedback:**&#x20;
-
-* Ask users about their experiences and issues with the workflows to identify potential weak points.
-
-### Review user rights and access control&#x20;
-
-**Review access rights:**&#x20;
-
-* Make sure the right users have access to the relevant document types and fields.
-
-**Track changes:**&#x20;
-
-* Check whether recent changes in access rights may have affected document processing.
-
-**Regular review:**&#x20;
-
-* Perform regular access rights reviews to ensure everything is configured correctly.
-
-### General troubleshooting tips&#x20;
-
-**Consult documentation:**&#x20;
-
-* Use DocBits system documentation and support resources to find solutions to problems.
-
-**Provide training:**&#x20;
-
-* Make sure all users are adequately trained to avoid common errors.
-
-**Updates and patches:**&#x20;
-
-* Keep the system up to date by regularly applying updates and patches that contain bug fixes and improvements.
-
-
-
-Troubleshooting document type configuration requires a systematic approach and careful review of all aspects of the configuration. By applying the tips above, you can identify and fix common problems to improve the accuracy and efficiency of document processing in DocBits.
-
+| Symptom | What to check |
+| --- | --- |
+| A document type does not process documents. | Open **Settings → Document Processing → Document Types** and check that the **Activate** switch on its card is on. The **Extraction** switch only selects the extraction mode (Flex or Fix); it does not switch the type on or off. See [Activate or deactivate a document type](activation.md). |
+| A link such as Validation Rules, Transformation Rules, Scripts or E-Doc is missing on the card. | The links appear only when the matching feature is switched on for the type and the organisation. Custom validation rules are switched on per document type under the settings gear. See [Document Types](README.md). |
+| A field is not extracted or extracted wrongly. | Check the field in **Fields** (group, technical name, OCR and Match Score thresholds). If the field is captured wrongly on the sample document, the cause is the field settings or the trained model, not the layout. See [Fields](fields/README.md) and [Model Training](model-training/README.md). |
+| A field or column is missing on the validation screen. | Check that the field is placed in the layout (Layout Builder, **Fields** tab, filter **Unused**) and that it is not set to Hidden. See [Layout Manager troubleshooting](layout-manager/troubleshooting.md). |
+| A new or changed table column does not appear on existing documents. | Column changes apply to documents that are uploaded or restarted after the change. Restart the document. See [Table Columns](table-columns/README.md). |
+| Documents are blocked by validation or the built-in amount checks disappeared. | While custom validation rules are switched on for a type, the built-in amount checks are replaced by your rules. Recreate the checks you rely on, or review the rule logs. See [Custom Validation Rules](custom-validation-rules.md). |
+| A value is wrong after extraction. | Transformation rules correct values after extraction and before validation. Check the rule order and the rule logs. See [Transformation Rules](transformation-rules/README.md). |
+| A test type appeared in the list. | **Next** in the creation dialog saves the new type immediately. Avoid test names in a production organisation; a custom type can be deleted, default types cannot. See [Adding/Editing Document Types](adding-editing-document-types.md). |

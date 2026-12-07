@@ -17,21 +17,30 @@ Turning the toggle on does not just flip a switch — it starts a **DocFlow subs
 **Workflow Builder is the master switch that turns DocFlow on or off for the whole organization.** Because it manages a subscription, enabling it opens a plan-selection dialog, and disabling it cancels the active DocFlow subscription.
 {% endhint %}
 
-### Benefits
+### Standard and Advanced
 
-* **Automation**: Replace manual handovers with automated steps (routing, approvals, conditions).
-* **Consistency**: Every document follows the same defined process.
-* **Visibility**: Workflows are designed and managed in one place.
+DocFlow offers two workflow types, which are licensed separately (the plan dialog lists the available subscriptions):
+
+| Plan | Workflow type | Suited for |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard Workflow: a linear rule of **When** (trigger), **And** (conditions) and **Then** (actions). | Straightforward automations such as routing or notifying. |
+| **DocFlow Advanced** | Advanced Workflow: explicit connections, so success, a false condition and an error can follow different routes. | Processes with alternative paths. |
+
+See [Workflow](../../../workflow/README.md) for the designers. For the price and the contract terms of a plan, check the plan dialog and your subscription terms.
 
 ### How to Use
 
 1. Go to **Settings**.
 2. Select **Document Processing**.
-3. Select **Module**.
+3. Select **Module** and open **Document Integration**.
 4. Open the **Document Type** section.
 5. Find **Workflow Builder** and switch the toggle on.
 6. In the dialog, choose your DocFlow plan (Standard, optionally Advanced) and confirm. DocFlow is activated once the subscription is created.
 7. Afterwards, design your document workflows in DocFlow — see the [Workflow](../../../workflow/README.md) section for how to build them.
+
+### Before you switch it off
+
+Switching the toggle off cancels the DocFlow subscription and stops workflows for the whole organization. Documents that are currently waiting for a workflow step (for example an approval) are no longer handled by that workflow, so clear or reassign them first. Check which workflows are active before you switch it off, and agree on the change with the people who rely on them.
 
 ### When to Use This Feature
 

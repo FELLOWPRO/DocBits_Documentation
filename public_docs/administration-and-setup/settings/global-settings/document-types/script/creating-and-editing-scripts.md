@@ -4,61 +4,48 @@
 DocBits Document Scripts Explained: Automate Custom Logic in Your Document Workflow
 {% endembed %}
 
-## To create a new script in DocBits, follow these detailed instructions:
+Create a script when you want DocBits to apply your own rule to every document of a document type. Scripts are written in Python. This page explains the editor and shows a first working example. Switching scripts on and off, versions and execution order are covered in [Script Activation and Management](script-activation-and-management.md).
 
-**Choose the scripting language:**
+## Create a script
 
-Choose a script type and language actually offered by the editor and runtime in your DocBits installation. Available types and execution contexts depend on the deployed version.
+1. Open **Settings → Document Processing → Document Types** and select **Scripts** on the card of the document type.
+2. Click **New**. The script editor opens.
+3. Fill in the fields at the top of the editor:
 
-**Open the script development environment:**
+| Field | Meaning |
+| --- | --- |
+| **Name** | A meaningful name that describes the purpose of the script. |
+| **Document Type** | The document type the script applies to. |
+| **Sub Document Type** | Optional. Limits the script to a sub document type. |
+| **Trigger On** | When the script runs, for example **After Extraction** or **Before Validation**. See the list in [Script](README.md). |
+| **Execution order** | A whole number from 0 upwards. Scripts with a lower number run first. |
 
-Log in to DocBits and navigate to the script development environment. This is in the administration area.
+4. Write the code. Every script receives the document as `document_data`; the available functions are described under [Scripting in DocBits](scripting-in-docbits/README.md). The toolbar of the editor offers **Format**, **Undo Unsaved Changes**, **Save**, the AI chat ([AI Assistant in the Script Editor](script-ai-assistant.md)) and **Show Version History**.
+5. Click **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25.png" alt="Script list with names, dates and organization data hidden."><figcaption><p>Script list with names, dates and organization data hidden.</p></figcaption></figure>
+## A first example
 
-**Create a new script:**
-
-Click the "+ New" button to open a new script editor.
-
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37.png" alt="New script editor with its supplied starter template; this is separate from the standalone Python example below."><figcaption><p>New script editor with its supplied starter template; this is separate from the standalone Python example below.</p></figcaption></figure>
-
-**Write the code:**
-
-Use the editor to write the code for your script. Start with the basic syntax of your chosen scripting language.
-
-For example, if you are using Python, your script might look like this:
-
-## 1. Example script in Python
-
-## Function to clean patient names
-
-This standalone Python example demonstrates syntax. It is not a verified DocBits lifecycle hook; adapt it to the documented script context before using it.
+This script maps currency symbols and words to ISO codes. Set **Trigger On** to **After Extraction** and the document type to **Invoice**.
 
 ```python
-def clean_patient_name(name):
-    cleaned_name = name.strip().title()
-    return cleaned_name
-
-if __name__ == "__main__":
-    patient_name = " john doe "
-    cleaned_name = clean_patient_name(patient_name)
-    print("Cleaned patient name:", cleaned_name)
+currency_map = {
+    "€": "EUR",
+    "EURO": "EUR",
+    "$": "USD",
+    "£": "GBP"
+}
+currency_value = get_field_value(document_data, "currency", None)
+if currency_value:
+    currency_value = currency_value.upper()
+    if currency_value in currency_map:
+        currency_value = currency_map[currency_value]
+    set_field_value(document_data, "currency", currency_value)
 ```
 
-**Test the script:**
+More examples are in the [sample scripts](scripting-in-docbits/sample-scripts/README.md).
 
-Check the code for errors and test it in a test environment. Make sure the script produces the expected results and works correctly.
+## Before you rely on a script
 
-**Save the script:**
+A saved script can be active immediately and then runs on every new document of the document type. After saving, check the **Active/Inactive** status, test the script with representative documents and keep it inactive until the result is correct. See [Testing Scripts](testing-scripts.md).
 
-Save the script in DocBits and give it a meaningful name that describes the purpose of the script.
-
-**Mapping the script to document types:**
-
-An important step is mapping the script to the appropriate document types. This determines when and how the script is applied. This can usually be done through a configuration interface in DocBits, where you can assign the script to a specific document type and specify under which conditions it should be applied.
-
-**Review and publish:**
-
-After you have created, tested and mapped the script, check it again for errors and inconsistencies. If everything is OK, you can publish the script to the DocBits production environment.
-
-Before deployment, verify the script against the documented execution context and representative test documents. Retain the tested version and check its effect on processing.
+To change a script that is already published, create a draft from its version history; see [Script Activation and Management](script-activation-and-management.md).

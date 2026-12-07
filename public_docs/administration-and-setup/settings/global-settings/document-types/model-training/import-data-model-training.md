@@ -1,28 +1,27 @@
 # Import sample documents for model training
 
-## Prepare, import and check sample documents
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-en-light-20261029.png" alt=""></picture><figcaption><p>Prepare, import and check sample documents</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-en-light-20261029.png" alt="Prepare, import and check sample documents"></picture><figcaption><p>Prepare, import and check sample documents</p></figcaption></figure>
+Importing adds sample documents to the training list of a document type. Only imported samples can be used by **Train model**.
 
-Choose representative sample documents, prepare the available import options and check the import status. Only successfully imported samples are ready for subsequent training. Resolve import errors before the next step and keep independent test documents separate from the training dataset.
+## Prepare the documents
 
+* Use PDF files. Other file types are rejected with the message that only PDF files can be uploaded.
+* Choose documents that represent the layouts, languages and suppliers you process. Several different examples are better than many copies of the same layout.
+* Remove duplicates. A document that is already in the list is rejected as "already uploaded".
+* Keep documents for testing separate from the training documents. See [Testing the model](testing-the-model.md).
 
-Prepare documents that represent the formats, languages and document types your organization processes. Use only file formats accepted by your installation. Remove duplicates and keep training documents separate from documents reserved for evaluation.
+## Import the documents
 
-## Open the import
-
-Open model training in the relevant document type's settings and select the import function.
-
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Model-training overview: available data and actions; no training or import was started."><figcaption><p>Model-training overview: available data and actions; no training or import was started.</p></figcaption></figure>
-
-## Select formats and files
-
-Choose the number and date formats that match the files, then select the documents to import. For example, `1.234,56` and `1,234.56` use different separators. A date such as `05/06/2026` must also be interpreted according to the selected format.
+1. Open **Settings → Document Processing → Document Types** and select **Model Training** on the card of the document type.
+2. Click **Import**. The **Document Uploader** dialog opens.
+3. Choose the **Amount & Date Format** that matches the files. For example, `1.234,56` and `1,234.56` use different separators, and `05/06/2026` is read according to the selected format.
+4. Drag the PDF files into the dialog or select them with the upload field.
 
 <figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-en.png" alt="Document Uploader dialog opened from Train Model with the Amount &#x26; Date Format selector, the Drag and Drop file(s) here area and the Upload field; no files selected"><figcaption><p>The <strong>Document Uploader</strong> dialog: choose the amount and date format, then select the files.</p></figcaption></figure>
 
-Check the selection before starting the import. Wait for processing to finish and review errors and assigned document types. Correct classification and extraction errors before using the examples for training.
+After the upload, the documents appear in the training list. If the upload is rejected, the message names the reason (wrong file type or already uploaded).
 
-## Train and evaluate
+## Next step
 
-Train the model using the functions and permissions available in your version. Then evaluate it on a separate sample. Adding documents does not itself guarantee higher accuracy. See [Testing the model](testing-the-model.md).
+When enough documents are in the list, click **Train model** on the [Model Training](README.md) page. At least 10 documents are required when a training limit applies.

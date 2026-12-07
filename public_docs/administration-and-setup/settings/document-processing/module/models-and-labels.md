@@ -4,6 +4,8 @@
 
 The **Models & Labels** setting unlocks the **AI Models** area in DocBits. When it is enabled, an extra **AI Models** tab appears on the **Classify & Extract** settings page, where you can manage the custom AI models used to recognize and extract data from your documents.
 
+A **model** here is a custom AI model that your organization uses to recognize and extract data from its own document types, in addition to the built-in models. For the other extraction settings, see [Classification and Extraction](../classification-and-extraction/README.md) and [AI Model](../classification-and-extraction/ai-model.md).
+
 This setting is **disabled by default**.
 
 ### What Does It Do?
@@ -15,20 +17,16 @@ This setting is **disabled by default**.
 This setting controls access to **custom AI model management**. It is meant for organizations that train or maintain their own extraction models.
 {% endhint %}
 
-### Benefits
-
-* **Custom extraction**: Manage AI models tailored to your own document types.
-* **Better recognition over time**: Maintain the models that drive field detection.
-* **Kept out of the way**: The AI Models tab only appears for organizations that need it.
-
 ### How to Use
 
 1. Go to **Settings**.
 2. Select **Document Processing**.
-3. Select **Module**.
+3. Select **Module** and open **Document Integration**.
 4. Open the **Document Type** section.
 5. Find **Models & Labels** and switch the toggle on.
-6. The **AI Models** tab then appears on the **Classify & Extract** page, where you can manage your custom models.
+6. The **AI Models** tab then appears on the **Classify & Extract** page (**Settings → Document Processing → Classify & Extract**), where you can manage your custom models.
+
+Only administrators can change module settings.
 
 ### When to Use This Feature
 

@@ -28,13 +28,18 @@ On the **Layouts** tab every layout of the selected screen is a card. A card sho
 
 The **Selection rules** tab of each screen holds the rules that pick the layout, and the **FALLBACK** row is the default layout used when no rule matches. See [Layout Selection Rules](layout-selection-rules.md).
 
+#### Good practice
+
+* Group related fields and put the fields people need first at the top of each group.
+* Clone the standard layout and adjust the copy instead of starting from scratch, so that all layouts keep the same basic structure. The system default can only be viewed.
+* Required, validation and OCR settings belong to the field, not to the layout; a layout only decides what is shown and where.
+* After a change, open a real document of the type and check the result. Layouts for the validation, approval, reject and review screens are separate.
+
 #### Related pages
 
-* [Purpose and Use](purpose-and-use.md)
 * [Navigating the Layout Builder](navigating-the-layout-manager.md)
 * [Configuring Field Properties](configuring-field-properties.md)
 * [Using the Template Preview](using-the-template-preview.md)
 * [Save and Apply Changes](save-and-apply-changes.md)
 * [Layout Selection Rules](layout-selection-rules.md)
-* [Best practices](best-practices.md)
 * [Troubleshooting](troubleshooting.md)

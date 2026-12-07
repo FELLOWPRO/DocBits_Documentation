@@ -1,29 +1,10 @@
 # Classification and Extraction
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## Which setting works at which process step?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-en-20261028.png" alt="From file to recognized data: View document type, data source and extraction path separately."><figcaption><p>View document type, data source and extraction path separately. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>
-
-Classification answers the question **“What kind of document is this?”**. Extraction answers **“What values does it contain?”**. The settings on this page affect different points of processing and should not be understood as a single AI switch.
-
-1. **Prepare input:** For PDFs, existing text or OCR can be used; supported electronic documents can provide structured values. An activated split can separate an incoming document based on the configured barcode or QR criteria.
-2. **Determine document type:** Classification rules and models assign documents to a type and, if necessary, a subtype. This assignment is to be distinguished from the later field and table extraction.
-3. **Extract values:** Tables can follow different paths depending on the configuration and applicable saved rules. Header fields have their own source indicators. The selected AI model alone therefore does not explain every row or field value.
-4. **Trace the result:** In the validation screen, check which table tab contains the rows and which source indicator a header field has. If a processing step is missing, read the document logs before changing settings.
-
-### Distinguish between rule path and AI path
-
-Appropriate saved table rules can determine the table extraction for the relevant template or supplier. Without suitable rules, the AI path can be used when AI table extraction is activated. Individual columns can have their own AI options. An AI source for a header field does not mean that the entire table comes from the AI.
-
-The [Which extraction path was used?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) diagnostic guide explains tabs, source identifiers and protocols. The page [AI model](ai-model.md) explains the organization standard and template-related overrides.
-
-<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction with General, Classification Rules and AI Models, plus Document Splitting and Document Processing"><figcaption><p>General contains processing settings. AI Models is visible here because the module is enabled; its custom classification models are separate from the extraction-tier selector. The stored barcode pattern is obscured.</p></figcaption></figure>
-
 ## Overview
 
-In the **Classification and Extraction** settings, you can:
+**Classification and Extraction** controls how DocBits recognizes what kind of document it received (classification) and how it reads the values and tables from it (extraction). It is used by administrators to tune splitting, table extraction, amount comparison and automatic document-type assignment for the whole organization. Changes affect documents processed afterwards.
+
+In these settings, you can:
 
 * Control how uploaded documents are **split** and how many pages are processed
 * Configure **amount formatting** for amount comparison
@@ -42,9 +23,32 @@ The page has **General** and **Classification Rules**, plus **AI Models** when t
 
 ## Accessing Classification and Extraction Settings
 
-Go to **Settings → Document Types → Classification and Extraction**.
+Go to **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## Which setting works at which process step?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-en-20261028.png" alt="Process from file to recognized data: input, document type, extracted values and result"><figcaption><p>Classification and extraction at each process step. The diagram is schematic; the active settings of your organization determine the actual behavior.</p></figcaption></figure>
+
+Classification answers the question **“What kind of document is this?”**. Extraction answers **“What values does it contain?”**. The settings on this page affect different points of processing and should not be understood as a single AI switch.
+
+1. **Prepare input:** For PDFs, existing text or OCR can be used; supported electronic documents can provide structured values. An activated split can separate an incoming document based on the configured barcode or QR criteria.
+2. **Determine document type:** Classification rules and models assign documents to a type and, if necessary, a subtype. This assignment is to be distinguished from the later field and table extraction.
+3. **Extract values:** Tables can follow different paths depending on the configuration and applicable saved rules. Header fields have their own source indicators. The selected AI model alone therefore does not explain every row or field value.
+4. **Trace the result:** In the validation screen, check which table tab contains the rows and which source indicator a header field has. If a processing step is missing, read the document logs before changing settings.
+
+### Distinguish between rule path and AI path
+
+Appropriate saved table rules can determine the table extraction for the relevant template or supplier. Without suitable rules, the AI path can be used when AI table extraction is activated. Individual columns can have their own AI options. A header field that was filled by AI does not mean the table was extracted by AI as well; header fields and tables are decided separately.
+
+The [Which extraction path was used?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) diagnostic guide explains tabs, source identifiers and protocols. The page [AI model](ai-model.md) explains the organization standard and template-related overrides.
+
+<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction with General, Classification Rules and AI Models, plus Document Splitting and Document Processing"><figcaption><p>General contains processing settings. AI Models is visible here because the module is enabled; its custom classification models are separate from the extraction-tier selector.</p></figcaption></figure>
 
 ## General
+
+{% hint style="warning" %}
+Settings here apply to the whole organization and to documents processed afterwards. Restart a document to re-extract it with a changed setting.
+{% endhint %}
 
 The **General** tab groups settings into collapsible sections. Most controls save when their value changes. A changed nonempty **Barcode Pattern** uses its validation/**Save** action, and a table-extraction version change requires confirmation. Review the organization and intended behavior before editing a control.
 
@@ -55,7 +59,7 @@ The **General** tab groups settings into collapsible sections. Most controls sav
 * **Do not split uploaded documents** – the default; the document is processed as one file.
 * **Split by Barcode/QR-Code** – the document is split at every detected barcode.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting with barcode and QR-code splitting, selected barcode types and the obscured Barcode Pattern field"><figcaption><p>Review the split method and barcode types before changing them. The organization-specific pattern is obscured; no value has been changed.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting with barcode and QR-code splitting, selected barcode types and the obscured Barcode Pattern field"><figcaption><p>Review the split method and barcode types before changing them.</p></figcaption></figure>
 
 When **Split by Barcode/QR-Code** is selected, two more fields appear:
 
@@ -81,10 +85,13 @@ Two switches control how amounts are compared against master data and purchase o
 
 <figure><img src="../../../../.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting with Allow Rounding During Amount Comparison and Require Exact Match for Amount Comparison"><figcaption><p>The two amount-comparison switches are shown off in this example. Inspect the intended policy before changing either switch.</p></figcaption></figure>
 
-* **Allow Rounding During Amount Comparison** – when enabled, a tolerance of ±0.5 is allowed. When disabled, ±0.05 applies.
-* **Require Exact Match for Amount Comparison** – when enabled, amounts must match exactly, with zero tolerance. When disabled, ±0.05 applies.
+| Allow Rounding | Require Exact Match | Allowed difference when comparing amounts |
+| --- | --- | --- |
+| off | off | ±0.05 (default behavior) |
+| on | off | ±0.5 |
+| off | on | none, amounts must match exactly |
 
-Only one of the two switches can be active at a time; enabling one disables the other.
+Only one of the two switches can be active at a time; enabling one disables the other. Choose the exact match only if your master data and purchase orders carry the same amounts to the cent.
 
 ### Table Extraction
 
@@ -99,7 +106,7 @@ Only one of the two switches can be active at a time; enabling one disables the 
 
 You can extract tables from documents by enabling either **Table Extraction** or **AI Table Extraction**. A trained table (whether AI-based or manual) is always linked to a specific supplier.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraction controls for rule and AI table extraction, vision mode, structured extraction, hidden fields and the AI model selector"><figcaption><p>The extraction-tier selector is inside General → Extraction. The supplier-override table header is shown below; existing row data is obscured and no setting has been changed.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraction controls for rule and AI table extraction, vision mode, structured extraction, hidden fields and the AI model selector"><figcaption><p>The extraction-tier selector is inside General → Extraction.</p></figcaption></figure>
 
 **Table Extraction:** Activates rule-based table extraction. Tables are trained per supplier on the validation screen (*Go to table extraction view*).\
 Learn more about training [here](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
@@ -113,9 +120,11 @@ Learn more about training [here](../../../setup/document-training/training-line-
 * **Hybrid (text and images)** – Text layer and page image are combined in the same request.
 * **Auto (decided per document)** – DocBits chooses text only or hybrid input for each document.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Current English Vision dropdown showing Off (text only), Images only, Hybrid (text and images) and Auto (decided per document)"><figcaption><p>The four input modes in the current English Dev menu. The menu was opened and closed without selecting a different mode; no extraction was run.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Current English Vision dropdown showing Off (text only), Images only, Hybrid (text and images) and Auto (decided per document)"><figcaption><p>The four input modes </p></figcaption></figure>
 
 **Use Structured Extraction (AI):** The switch sets the organization's structured-output default. The requested columns depend on the three-state Use AI selection; template overrides and supplier training also matter. Read the complete [configuration, preview and example guide](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) for Structured Output for Tables.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-en-20261104.png" alt="Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown."><figcaption><p>Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** When enabled, DocBits can extract costing elements from tables at the line level and classify them accordingly.\
 Detailed explanation available [here](table-extraction-for-costing-element.md).
@@ -166,7 +175,7 @@ Every toggle in this section is stored as an organization preference. Use the ke
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | tier name: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (set through the AI Model selector; the stored technical values are managed by DocBits) |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | version string |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -193,7 +202,7 @@ The **Classification Rules** tab lists the rules that assign a document type aut
 
 Switch to the tab by clicking **Classification Rules** at the top of the page.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules with Search by column, Add and the rule-table headings"><figcaption><p>Search existing rules or choose Add to prepare a rule. Existing rule rows are obscured; this is not an empty-list example.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules with Search by column, Add and the rule-table headings"><figcaption><p>Search existing rules or choose Add to prepare a rule.</p></figcaption></figure>
 
 The table has one row per rule with these columns:
 
@@ -210,7 +219,7 @@ The search field above the table filters all columns, including the display labe
 
 1.  Click **Add** above the table.
 
-    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Blank Configure classification Rule dialog with Pattern, Show help, Type, organization, document type, Cancel and Save"><figcaption><p>Add opens this blank rule form. Check the pattern and target type before Save; Cancel closes it without creating a rule.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Blank Configure classification Rule dialog with Pattern, Show help, Type, organization, document type, Cancel and Save"><figcaption><p>Add opens this blank rule form.</p></figcaption></figure>
 2. Fill in the fields:
    * **Pattern** (required) – the regex the rule looks for.
    * **Type** (required) – **Barcode** or **E-Mail**. This decides which source name the pattern is matched against.
@@ -291,9 +300,10 @@ Click the pen icon on a label row to open the edit dialog. It offers **Next mode
 
 ## Related pages
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – the six extraction tiers and how a supplier gets its own model
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
 
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-en-20261104.png" alt="Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown. No extraction setting was changed."><figcaption><p>Current Extraction controls. Structured Output is off in this existing configuration, so no schema preview is shown. No extraction setting was changed.</p></figcaption></figure>

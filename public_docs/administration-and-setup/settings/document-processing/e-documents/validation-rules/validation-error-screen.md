@@ -1,5 +1,7 @@
 # The error screen for a rejected e-invoice
 
+This page is for everyone who processes invoices; administrators use it to see what their users see when a check fails. It belongs here because its content depends on the validation settings of the document type.
+
 When you upload an e-invoice that is wrong, DocBits does not lose it. The document gets the status **Error**, and the error screen tells you what is wrong, where, and what to do next. This page shows two examples: an XML file that is not well-formed, and an invoice that breaks a business rule.
 
 > An invoice gets the status **Error** only when validation is **on** and **blocking** for its document type. See [Validation for each document type](validation-per-document-type.md).
@@ -10,7 +12,7 @@ An e-invoice that the validator rejected carries its own e-invoice validation st
 
 A supplier sends an XML file in which a closing tag does not match its opening tag. The file cannot be read, so DocBits stops at the first check, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>The error screen for a damaged XML file. The faulty line is marked in the XML.</p></figcaption></figure>
 
 The screen has two sides:
 
@@ -25,7 +27,7 @@ The report names the exact position (here line 5, column 4081) and gives the tec
 
 ## Example 2: the invoice breaks a business rule
 
-The XML is fine, but a required field is missing. For example, the seller cannot be identified because no seller identifier, registration identifier or VAT identifier is present (rule `BR-CO-26`).
+The XML is fine, but a required field is missing. For example, the seller cannot be identified because the invoice contains no seller identifier, no registration identifier and no VAT number (rule `BR-CO-26`). The fix is to ask the supplier for an invoice that includes at least one of them.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step</p></figcaption></figure>
 
@@ -43,28 +45,18 @@ This is a technical failure, not a verdict about the invoice:
 
 ## The next step box and the buttons
 
-For an invalid e-invoice the page leads with a **Next step** box. It carries the action that helps in this case:
+For an invalid e-invoice the page leads with a **Next step** box with the action that helps in this case. **Reject**, the downloads and the printout are described on [Next step and reject a document](validation-next-step-and-reject.md).
 
-| Action | What it does |
+Below the box are these buttons:
+
+| Button | What it does |
 | --- | --- |
-| **Reject** | Rejects the document. The dialog names the file, the seller and the invoice number, tells you that the document gets the status **Rejected** with a note in its history and that the supplier is not told, and it explains how to undo the rejection. It asks for a reason and confirms with **Reject now**. If something fails, the message appears inside the dialog and you can try again. |
-| **Download invoice XML** | Downloads the file as it was received, for example to check it outside DocBits or to send it back to the supplier. |
-| **Print report** | Prints the [validation report](validation-report.md). |
-
-The card also names the check in plain words, with the rule code as a small reference.
-
-**Restart Processing** runs the processing of the document again, for example after you changed a setting; the check uses the current settings. It sits below the next step box because a restart of an unchanged file fails in the same way. The other buttons stay next to it:
-
-| Button                 | What it does                                                                                                             |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Restart Processing** | Runs the processing of the document again, for example after you changed a setting. The check uses the current settings. |
-| **View DocFlow**       | Shows the workflow of the document.                                                                                      |
-| **Copy Details**       | Copies the error details, for example for a message to your administrator.                                               |
-| **Create ticket**      | Opens a support ticket with the error details.                                                                           |
+| **Restart Processing** | Runs the processing of the document again, for example after you changed a setting; the check uses the current settings. A restart of an unchanged file fails in the same way. |
+| **View DocFlow** | Shows the workflow of the document. |
+| **Copy Details** | Copies the error details, for example for a message to your administrator. |
+| **Create ticket** | Opens a support ticket with the error details. |
 
 Select **Show technical details** on the card for the raw technical information.
-
-While the reason loads, the page shows a placeholder instead of a half-written card. If the reason cannot be loaded, the page offers to reload it, and a step whose name is unknown is labelled as such instead of showing an empty field. On a narrow screen the XML and the explanation stack above each other instead of standing side by side.
 
 ## What to do next
 

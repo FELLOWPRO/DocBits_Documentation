@@ -5,7 +5,7 @@ description: FACTURX 1.09 - ZUGFERD 2.5 electronic document support in DocBits
 # 🇫🇷 FACTURX 1.09 - ZUGFERD 2.5
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [France](france.md). The XML marker 1p0 and Factur-X XMP Version 1.0 do not identify a publication release. Keep the generic label when the release is unknown.
+**Before you rely on this format.** The XML marker 1p0 and Factur-X XMP Version 1.0 do not identify a publication release. Keep the generic label when the release is unknown. Country overview: [France](france.md).
 {% endhint %}
 
 | Property             | Value                                               |
@@ -20,13 +20,17 @@ ZUGFeRD 2.5 and Factur-X 1.09 are equivalent releases. The hybrid format embeds 
 
 The standard defines MINIMUM, BASIC WL, BASIC, EN16931 and EXTENDED profiles. A profile name in the catalogue does not establish automatic detection or complete field coverage. MINIMUM and BASIC WL can omit line-item information needed by your integration.
 
-This page describes the June 2026 release. The later [Factur-X 1.09.2 / ZUGFeRD 2.5.2 release](https://fnfe-mpe.org/factur-x/factur-x_en/) must be identified separately; a family identifier such as `1p0` alone is insufficient.
+A later [Factur-X 1.09.2 / ZUGFeRD 2.5.2 release](https://fnfe-mpe.org/factur-x/factur-x_en/) exists and must be identified separately; a family identifier such as `1p0` alone is insufficient.
 
-## Support Status
+## Where to find it
 
-The read-only development catalogue check on 31 October 2026 found `FACTURX 1.09 - ZUGFERD 2.5` for `INVOICE`.
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
 
-| Component        | Configuration observed    |
+## What DocBits provides
+
+DocBits has a configuration for `FACTURX 1.09 - ZUGFERD 2.5` for invoices:
+
+| Component        | Configuration              |
 | ---------------- | ------------------------- |
 | Preview          | `PREVIEW` (XSLT)          |
 | Field extraction | `EXTRACTION_PATHS` (JSON) |

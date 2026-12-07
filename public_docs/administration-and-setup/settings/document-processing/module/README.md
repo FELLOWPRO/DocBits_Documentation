@@ -1,20 +1,14 @@
 # Module
 
-## Video tutorial: Settings hub and modules
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/settings-hub-modules-admin/v1/en.mp4" %}
-Settings Overview and Modules in DocBits
-{% endembed %}
-
-The video shows the five groups of the Settings Overview, the search and Quick Links, and what the three Module pages control.
-
 <figure><img src="../../../../.gitbook/assets/site-extra-modules-order-finance-en.png" alt="Order and finance modules in their existing configuration."><figcaption><p>Order and finance modules in their existing configuration.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-en.png" alt="Document-integration modules: scripts, document scanning, barcode extraction and custom master data."><figcaption><p>Document-integration modules: scripts, document scanning, barcode extraction and custom master data.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/module-dashboards-card-en-20261109.png" alt="The Dashboards card of Settings → Module → Dashboards &amp; Analytics: the Advance Shipment Dashboard, Invoice Dashboard with its Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log and Touchless Intelligence switches, and below the last switch the four Touchless report fields."><figcaption><p>The Dashboards card with the switches and the Touchless report fields.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/module-dashboards-card-en-20261109.png" alt="The Dashboards card of Settings → Document Processing → Module → Dashboards &amp; Analytics: the Advance Shipment Dashboard, Invoice Dashboard with its Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log and Touchless Intelligence switches, and below the last switch the four Touchless report fields."><figcaption><p>The Dashboards card with the switches and the Touchless report fields.</p></figcaption></figure>
 
-The Module page lets you enable or disable optional features in DocBits. Each section groups related modules that can be toggled on or off.
+Modules are optional features that you switch on or off for your organization. Switching a module on makes its function available to users; some modules also need further setup or an additional subscription, as noted below.
+
+Open them under **Settings → Document Processing → Module** (sidebar group **Document Processing**). The modules are spread over three pages: **Order & Finance**, **Dashboards & Analytics** and **Document Integration**. Where a module has its own guide, it is linked in the tables.
 
 ## Purchase Order
 
@@ -22,16 +16,16 @@ PO Matching & Validation settings.
 
 | Setting | Description |
 |---------|-------------|
-| **Auto Export if PO matched 100%** | Automatically exports the document when PO matching reaches 100%. |
+| **Auto Export if PO matched 100%** | Automatically exports the document when PO matching reaches 100%. See [Auto Export if PO matched 100%](auto-export-if-po-matched-100.md). |
 | **PO Dashboard** | Enables the Purchase Order dashboard. Includes a **PO Date Limit** field to restrict PO data by date. |
-| **PO Shipment Order** | Enables shipment order processing linked to purchase orders. |
+| **PO Shipment Order** | Enables shipment order processing linked to purchase orders. See [PO Shipment Order](po-shipment-order-setting.md). |
 | **Shipment Order Dashboard** | Enables a dedicated dashboard for shipment orders. |
 
 ## Auto Accounting
 
 | Setting | Description |
 |---------|-------------|
-| **Auto Accounting** | Enables automatic accounting for documents. Select the ERP type (e.g., LN, M3). |
+| **Auto Accounting** | Enables automatic accounting for documents. Select the ERP type (for example Infor ERP / SAP or M3). |
 
 ## Dashboards
 
@@ -39,7 +33,7 @@ PO Matching & Validation settings.
 |---------|-------------|
 | **Advance Shipment Dashboard** | Dashboard for monitoring advanced shipment activities. |
 | **Invoice Dashboard** | Dashboard for invoice monitoring and analytics. With the switch on, **Invoice Date Limit** limits the invoices the dashboard loads to those from that date onwards. |
-| **Full Text Search** | Enables full-text search across documents. |
+| **Full Text Search** | Enables full-text search across documents. See [Fulltext Search](fulltext-search.md). |
 | **Analytics Dashboard** | Enables the analytics overview dashboard and its Touchless Intelligence report. |
 | **Change log** | Enables the Change Log. |
 | **Touchless Intelligence** | Enables the Touchless Intelligence report. The target and cost values of the report are set in the fields below the switch. |
@@ -65,11 +59,11 @@ The report and its calculation are described in the [Touchless Intelligence guid
 
 | Setting | Description |
 |---------|-------------|
-| **DB Access** | Enables direct database access for the organization. |
+| **DB Access** | Enables direct database access for the organization. See [Direct database access](how-to-create-database-access-for-a-specific-organization-user/README.md). |
 
 ## AI Dashboard
 
-These toggles are grouped under the **AI Dashboard** section on the **Settings → Module → Dashboards & Analytics** page. **AI Document Warehouse** requires a Clickhouse subscription; **Clickhouse Direct Access** and **Supplier Statistics** only appear after **AI Document Warehouse** is turned on.
+These toggles are grouped under the **AI Dashboard** section on the **Settings → Document Processing → Module → Dashboards & Analytics** page. **AI Document Warehouse** requires a Clickhouse subscription; **Clickhouse Direct Access** and **Supplier Statistics** only appear after **AI Document Warehouse** is turned on.
 
 | Setting | Description |
 |---------|-------------|
@@ -88,20 +82,20 @@ These toggles are grouped under the **AI Dashboard** section on the **Settings �
 | Setting | Description |
 |---------|-------------|
 | **Workflow Builder** | Build and customize document processing workflows. |
-| **Annotation Mode** | Allows users to annotate documents in the validation view. |
+| **Annotation Mode** | Allows users to annotate documents in the validation view. See [Annotation Mode](annotation-mode.md). |
 | **Show Report** | Enables report generation for documents. |
-| **Inbound Emails** | Enables inbound email handling per document type. |
+| **Inbound Emails** | Enables inbound email handling per document type. See [Inbound Emails](inbound-emails.md). |
 | **Models & Labels** | Manage AI models and labels for document recognition. |
 | **Document Script** | Enables custom scripting for document processing. |
-| **Document Scan** | Enables document scanning functionality. |
-| **Bar-Code/QR Code Extraction** | Extracts barcode/QR code data from documents. Select supported code types. |
+| **Document Scan** | Enables document scanning functionality. See [Doc Scan](doc-scan.md). |
+| **Bar-Code/QR Code Extraction** | Extracts barcode/QR code data from documents. Select supported code types. See [Bar-Code/QR Code Extraction](bar-code-qr-code-extraction/README.md). |
 | **Custom Master Data** | Enables custom master data fields. |
-| **Tasks & Notifications** | Enables task management and notification features. Includes **Dashboard Tasks Count** toggle. |
+| **Tasks & Notifications** | Enables task management and notification features. Includes **Dashboard Tasks Count** toggle. See [Tasks & Notifications](tasks-and-notifications.md). |
 | **DocBits Operator** | Enables the DocBits Operator browser automation feature. |
 | **DocNet** | Enables DocNet document networking. |
-| **IDM ACL Updater** | Updates Infor Document Management access control lists. Upload an ION-Mapping file and configure Infor-Doctype to ACL mappings. |
-| **Barcode Assignment** | Enables barcode assignment to documents. |
-| **Set Negative Sign For Credit Notes** | Automatically applies negative signs to credit note amounts. |
+| **IDM ACL Updater** | Updates Infor Document Management access control lists. Upload an ION-Mapping file and configure Infor-Doctype to ACL mappings. See [IDM ACL Updater](idm-acl-updater.md). |
+| **Barcode Assignment** | Enables barcode assignment to documents. See [Barcode Assignment](barcode-assignment.md). |
+| **Set Negative Sign For Credit Notes** | Automatically applies negative signs to credit note amounts. See [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 
 ## BOD Connection Stream
 
@@ -120,3 +114,11 @@ These toggles are grouped under the **AI Dashboard** section on the **Settings �
 | Setting | Description |
 |---------|-------------|
 | **Vertex Tax Integration** | Enables Vertex tax calculation. Configure **Base URL**, **Client ID**, and **Client Secret**. Use **Test Connection** to verify. |
+
+## Video tutorial: Settings hub and modules
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/settings-hub-modules-admin/v1/en.mp4" %}
+Settings Overview and Modules in DocBits
+{% endembed %}
+
+The video shows the five groups of the Settings Overview, the search and Quick Links, and what the three Module pages control.

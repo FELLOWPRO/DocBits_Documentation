@@ -4,8 +4,10 @@ description: TEAPPSXML electronic document support in DocBits
 
 # 🇫🇮 TEAPPSXML
 
+Use this page when Finnish suppliers send invoices as TEAPPSXML. DocBits reads the XML and uses it for the preview and the invoice fields.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Finland](finland.md). Check the source version before choosing a mapping. The TEAPPSXML label does not state a release.
+The TEAPPSXML entry does not state a release. Check the version of the source file before relying on the mapping.
 {% endhint %}
 
 | Property             | Value                |
@@ -13,17 +15,17 @@ Check the country guide for version limits, effective configuration and the coun
 | **Country / Region** | Finland              |
 | **Document Types**   | Invoice, Credit Note |
 | **Format**           | XML                  |
-| **Standard**         | TEAPPSXML 3.0        |
+| **Standard**         | TEAPPSXML            |
 
-TEAPPSXML is a Finnish e-invoicing format used by Tieto (now TietoEVRY) for invoice exchange. It is commonly used alongside Finvoice in the Finnish market, particularly by organizations using Tieto-based ERP and financial systems.
+TEAPPSXML is a Finnish XML invoice format. It is listed next to the Finvoice versions 1.3, 2.0, 2.01 and 3.0, which have their own entries; see the Finland guide.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `TEAPPSXML`). For invoices, classification, transformation, preview and extraction paths are available. The [Finland guide](finland.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
+
+## Limits
+
+* Credit notes: the rule list has no separate credit-note entry for this format. A transformation can classify a credit note through the invoice mapping, so test a representative credit note before relying on it.
 
 ## Default Preview
 
@@ -32,3 +34,4 @@ TEAPPSXML is a Finnish e-invoicing format used by Tieto (now TietoEVRY) for invo
 ## Related
 
 * [Supported Electronic Documents](./)
+* [Finland guide](finland.md)

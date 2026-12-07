@@ -5,7 +5,7 @@ description: BRAZIL NFS-E electronic document support in DocBits
 # 🇧🇷 BRAZIL NFS-E
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Brazil](brazil.md). These are different document families. A configured NFS-e version does not certify every municipal schema or every national service-invoice layout.
+**Before you rely on this format.** These are different document families. A configured NFS-e version does not certify every municipal schema or every national service-invoice layout. Country overview: [Brazil](brazil.md).
 {% endhint %}
 
 | Property             | Value                                                                |
@@ -18,7 +18,11 @@ Check the country guide for version limits, effective configuration and the coun
 
 NFS-e (Nota Fiscal de Serviços Eletrônica) is the Brazilian electronic invoice for services, issued at the municipal level. DocBits supports the ABRASF (Associação Brasileira das Secretarias de Finanças das Capitais) standard schema. NFS-e documents use a different XML structure than NF-e: the main tax is ISS (Imposto Sobre Serviços) rather than ICMS, and supplier/buyer are called `PrestadorServico` / `TomadorServico`. The `Discriminacao` element contains the free-text service description.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -26,11 +30,15 @@ NFS-e (Nota Fiscal de Serviços Eletrônica) is the Brazilian electronic invoice
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-nfse-preview.png" alt="Brazil NFS-e preview in DocBits"><figcaption><p>Default DocBits preview for a BRAZIL NFS-E document</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

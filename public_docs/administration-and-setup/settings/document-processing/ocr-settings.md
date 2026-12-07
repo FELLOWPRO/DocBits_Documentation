@@ -45,7 +45,7 @@ Als een document niet voldoet aan het gedefinieerde kwaliteitsniveau, biedt DocB
 
     Je kunt ook van versie wisselen als je niet de verwachte resultaten krijgt of de OCR-kwaliteit onderzoekt. Houd de muisaanwijzer boven het help-pictogram naast **AI OCR-versie** voor een korte uitleg in de applicatie.
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-nl.png" alt="Algemene OCR-instellingen voor E-tekst, het rechtzetten van scans en de OCR-versie."><figcaption><p>Algemene OCR-instellingen voor E-tekst, het rechtzetten van scans en de OCR-versie.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-nl.png" alt="Algemene OCR-instellingen met de lijst van de AI OCR-versie geopend: 1_2, 2_0, 2_1, Nexus en Nexus Classic"><figcaption><p>Algemene OCR-instellingen met de lijst van de AI OCR-versie geopend: 1_2, 2_0, 2_1, Nexus en Nexus Classic</p></figcaption></figure>
 
 ## OCR-instellingen voor tabellen
 

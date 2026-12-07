@@ -32,7 +32,7 @@ Rule-based layouts are switched on **per document type** by an **organisation ad
 
 <figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="The Manage Layouts section in the additional settings of a document type, subtitled Enable Layout Management, with the Manage Layouts toggle switched on."><figcaption><p>The Manage Layouts toggle in the additional settings of a document type</p></figcaption></figure>
 
-The **Layouts** link on the document type card now opens **Layouts & Selection Rules**.
+The **Layouts** link on the document type card always opens **Layouts & Selection Rules**. What the toggle changes is how the layout is chosen and how it opens: with **Manage Layouts** on, [selection rules](#how-a-layout-is-chosen) pick the layout and the layouts open in the rule-based builder; with it off, the page shows only the layouts, they open in the origin-based builder ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)), and the origin of the document picks the layout. The **Selection rules** tab stays visible in both cases.
 
 ### What happens when you switch it on
 
@@ -45,7 +45,7 @@ DocBits converts your existing origin-based layouts into rules — once, for thi
 
 Nothing is deleted or changed in the layouts themselves. Right after activation every document therefore gets exactly the layout it got before. Only when you add or change rules does the behaviour change.
 
-**Switching it off** returns the document type to origin-based selection immediately. The rules are kept but not used, and they take effect again when you switch the toggle back on.
+**Switching it off** returns the document type to origin-based selection immediately. The rules are kept but not used, and they take effect again when you switch the toggle back on. Only an organisation administrator can switch the toggle.
 
 ## The Layouts & Selection Rules screen
 
@@ -53,7 +53,7 @@ Nothing is deleted or changed in the layouts themselves. Right after activation 
 
 * **Layouts / Selection rules** (in the page header) switch between the list of layouts and the list of rules. The numbers show how many there are.
 * **Field Validation / Approval / Reject / Review** switch the **screen**. Every screen has its own layouts, its own rules and its own default layout — an Approval rule never changes the validation screen.
-* On the **Layouts** tab you can create, edit, clone and delete layouts. Each card shows whether a rule uses the layout ("Not targeted by rules" when none does). Filter with **All / My layouts / System**; system layouts are shipped with DocBits and can be viewed and cloned, but not changed.
+* On the **Layouts** tab you can create, edit, clone and delete layouts. Each card shows whether a rule uses the layout ("Not targeted by rules" when none does). Filter with **All / My layouts / System**; system layouts are shipped with DocBits and can be viewed and cloned, but not changed or deleted. A clone is suggested as the layout name followed by **(Clone)**, with a number if the name is taken. A layout that a rule still points to cannot be deleted.
 
 {% hint style="info" %}
 First and second approval share the **Approval** layouts and rules. To give the second approval stage its own screen, add an Approval rule with the condition _Document Status is Pending second approval_ — see the [example](layout-selection-rules.md#different-screens-for-first-and-second-approval).
@@ -107,8 +107,14 @@ Each row shows the **priority** (the first row is marked **FIRST**), the **rule 
 | Edit a rule         | Click the row                                                                      |
 | Change the order    | Drag the grip on the left of a row up or down. The new order is saved immediately. |
 | Switch a rule off   | **Active** switch. Inactive rules are ignored.                                     |
-| Duplicate or delete | **⋮** menu of the row                                                              |
+| Edit the target layout | **Edit layout** on the row, or in the **⋮** menu                                |
+| Duplicate, export or delete | **⋮** menu of the row (system rules cannot be exported)                     |
+| Export or import rules | **Export** and **Import** above the table, see below                            |
 | Find a rule         | **Search rules…**                                                                  |
+
+### Export and import rules
+
+**Export** lets you pick the rules to export and downloads them as a JSON file named after the document type (for example `layout_selection_rules_INVOICE_20261111.json`). System rules are not offered. **Import** reads such a file, for example to move rules to another organisation or environment, and shows a preview with the rules that would be imported, skipped or fail before anything is written. If a rule of the same name already exists you choose how to handle it: **skip** it (the default) or import it under a new name. After an import, open each new rule and check that its target layout is the layout you intend.
 
 The **source** badge tells you where a rule comes from: **System** rules are shipped with DocBits. Editing one creates a copy for your organisation, shown as **Customized**; the original stays intact and can be restored. Rules you create are **Custom**.
 

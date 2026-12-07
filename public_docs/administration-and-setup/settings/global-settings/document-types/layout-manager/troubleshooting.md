@@ -24,6 +24,11 @@
 * Validation rules are not part of the layout. Check them in the document type's **Validation Rules** settings and in the **Fields** settings of the affected field.
 * In the layout, **Readonly**, **Hidden** and a **Label** only change what the user sees; they cannot make a value valid or invalid.
 
+### The layout cannot be saved:
+
+* A dialog lists what is wrong: the layout has no name, a field is used twice, a group is empty, or a field no longer exists in the document type's Fields settings. Select an entry to jump to the element and fix it. For missing fields, **Remove missing fields (and save)** removes the affected elements and saves; then place the field again under its new name. See [Save and Apply Changes](save-and-apply-changes.md).
+* **Save** is greyed out as long as nothing has changed. A **System default** layout has no **Save** button at all — clone it first.
+
 ### A layout change does not reach the documents:
 
 * Select **Save** in the header of the Layout Builder — a layout is only stored when you save it.

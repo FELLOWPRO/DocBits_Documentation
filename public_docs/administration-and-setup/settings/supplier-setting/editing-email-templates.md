@@ -17,14 +17,14 @@ De `{{magic_link}}` is een tijdelijke aanduiding die bij het verzenden van de e-
 #### Toegang tot de sjablooneditor
 
 1. **Ga naar E-mailsjablonen**:
-   * Ga vanuit het hoofdmenu naar het gedeelte **E-mailsjablonen**.
+   * Open **Instellingen → Communicatie & meldingen → E-mailsjablonen**.
 2. **Selecteer een sjabloon om te bewerken**:
    * Kies het e-mailsjabloon dat u wilt bewerken door op de sjabloonnaam te klikken (bijv. "Supplier Invitation Email").
 3. **Bewerk het sjabloon**:
    * In de editor kunt u zowel de HTML-code als het visuele ontwerp van de e-mail aanpassen.
    * U kunt met de beschikbare tabbladen schakelen tussen visueel bewerken en codebewerking.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-nl.png" alt="De editor van een e-mailsjabloon met de velden Naam, Documenttype en Onderwerp, de optie Document als bijlage toevoegen en de werkbalk van de editor"><figcaption></figcaption></figure>
 
 #### `{{magic_link}}` als link definiëren
 

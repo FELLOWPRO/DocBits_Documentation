@@ -49,16 +49,16 @@ Bovenaan verschijnt een melding wanneer een workflow op dit document zijn uitvoe
 Om toegang te krijgen tot de workflowlogboeken:
 
 1. Navigeer naar het **Dashboard**.
-2. Klik op het **Actions menu** (pictogram met drie stippen) naast het gewenste document.
-3. Selecteer **Workflow Logs** in het menu.
-   * <mark style="color:red;">**Note**</mark>: De functie Workflow moet zijn ingeschakeld om deze optie te kunnen gebruiken.
-4.  Er opent een **side panel** met een samenvatting van de uitgevoerde workflows.\\
+2. Klik op het **menu Acties** (pictogram met drie stippen) naast het gewenste document.
+3. Selecteer **Workflowlogboeken** in het menu.
+   * <mark style="color:red;">**Opmerking**</mark>: De functie Workflow moet zijn ingeschakeld om deze optie te kunnen gebruiken.
+4.  Er opent een **zijpaneel** met een samenvatting van de uitgevoerde workflows.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard met het zijpaneel met workflowlogboeken, met samenvattende tellers en een tabel met uitgevoerde workflows en resultaatpictogrammen" width="563"><figcaption></figcaption></figure></div>
 
 ## **Een logboek als eigen pagina openen**
 
-Het side panel bedekt de documentenlijst. Voor een document waarvan u de workflow langere tijd onderzoekt, opent u hetzelfde logboek als volledige pagina: selecteer het pictogram voor een nieuw venster in de kop van het paneel. De pagina heeft het adres `/workflows/logs/<document id>`, zodat u haar in een tweede browservenster kunt openhouden of het adres naar een collega kunt sturen die toegang heeft tot het document.
+Het zijpaneel bedekt de documentenlijst. Voor een document waarvan u de workflow langere tijd onderzoekt, opent u hetzelfde logboek als volledige pagina: selecteer het pictogram voor een nieuw venster in de kop van het paneel. De pagina heeft het adres `/workflows/logs/<document id>`, zodat u haar in een tweede browservenster kunt openhouden of het adres naar een collega kunt sturen die toegang heeft tot het document.
 
 De pagina toont dezelfde samenvattingstellers, dezelfde tabel met uitgevoerde workflows en dezelfde detailweergave als het paneel.
 
@@ -91,7 +91,7 @@ Elke rij in de tabel staat voor één workflowuitvoering en bevat:
 
 Als u op de **pijl** links van een rij klikt, wordt de **workflowdetailweergave** uitgevouwen.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-nl.png" alt="Uitgeklapte logboekregel van een workflow met de kaart Wanneer… met een groen vinkje, een grijze kaart Dan… die niet is uitgevoerd en de kaartlogboeken" width="563"><figcaption></figcaption></figure></div>
 
 ### **Workflowdetailweergave**
 

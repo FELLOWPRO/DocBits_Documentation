@@ -163,7 +163,7 @@ Als u alle toeslagen als een negatieve korting in de kortingskolom wilt opnemen,
 
 Nadat u de toeslagen heeft berekend, wilt u mogelijk een specifieke gebruiker informeren om de orderbevestiging te autoriseren. Hiervoor kunt u de meldingskaart gebruiken.
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Workflow Notification Card"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-nl.png" alt="De kaart Taak in het gedeelte Dan… van een niet-opgeslagen workflowconcept"><figcaption></figcaption></figure>
 
 Afhankelijk van de instellingen krijgt de gebruiker een nieuwe taak in DocBits toegewezen en optioneel een e-mail om hen op de hoogte te stellen van hun nieuwe taak.
 

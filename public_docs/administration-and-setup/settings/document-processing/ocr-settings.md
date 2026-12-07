@@ -18,7 +18,7 @@ DocBits OCR 与电子文本说明：设置、质量与表头提取
 
 ## OCR 质量
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-zh.png" alt="OCR 质量：最低文档质量阈值，以及文档质量未达阈值时的处理选项。"><figcaption><p>OCR 质量：最低文档质量阈值，以及文档质量未达阈值时的处理选项。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-zh.png" alt="OCR 质量：最低文档质量阈值，以及文档质量未达阈值时的处理选项。"><figcaption><p>OCR 质量：最低文档质量阈值，以及文档质量未达阈值时的处理选项。</p></figcaption></figure>
 
 在此部分，您可以通过调整质量滑块设置 OCR 处理所需的最低文档质量。向左或向右移动滑块可分别降低或提高质量阈值。
 
@@ -55,14 +55,14 @@ DocBits OCR 与电子文本说明：设置、质量与表头提取
 
 ## 表格 OCR 设置
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-zh.png" alt="表格 OCR 设置：使用 AI 数据进行表格提取的选项。"><figcaption><p>表格 OCR 设置：使用 AI 数据进行表格提取的选项。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-zh.png" alt="表格 OCR 设置：使用 AI 数据进行表格提取的选项。"><figcaption><p>表格 OCR 设置：使用 AI 数据进行表格提取的选项。</p></figcaption></figure>
 
 * **如果可用，则对表格使用 AI 数据**\
   启用后，DocBits 将对表格使用 OCR 数据，而不是嵌入的电子文本（E-Text），即使已启用 **如果可用，则使用电子文本** 设置也是如此。
 
 ## 表头字段 OCR 设置
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-zh.png" alt="表头字段 OCR 设置：规则提取和 AI 提取选项。"><figcaption><p>表头字段 OCR 设置：规则提取和 AI 提取选项。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-zh.png" alt="表头字段 OCR 设置：规则提取和 AI 提取选项。"><figcaption><p>表头字段 OCR 设置：规则提取和 AI 提取选项。</p></figcaption></figure>
 
 * **使用规则提取**\
   DocBits 将应用预定义的提取规则来识别表头字段。

@@ -1,11 +1,19 @@
 # Cache Management
 
-Open **Settings → Cache Management** to access the current cache-maintenance action.
+DocBits keeps some data temporarily in a cache so that pages load faster. **Cache Management** lets an administrator clear that cache for the organization. Use it when a page keeps showing outdated information after the underlying data or settings have changed, or when DocBits support asks you to.
 
-<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Current English Cache Management view with Clear Cache. No per-object TTL controls are shown; no cache was cleared."><figcaption><p>Current English Cache Management view with Clear Cache. No per-object TTL controls are shown; no cache was cleared.</p></figcaption></figure>
+Open **Settings → System & Administration → System Licenses → Cache Management**. The page is available to administrators.
+
+<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Cache Management page with the Clear Cache button"><figcaption><p>Cache Management with the Clear Cache button.</p></figcaption></figure>
 
 ## Clear Cache
 
-Use **Clear Cache** when you intend to invalidate cached data. Data may need to be loaded again afterward. Check the relevant view after the action to confirm the expected result.
+1. Select **Clear Cache** at the top right of the **Cache Management** panel.
+2. Wait for the confirmation message **Cache cleared successfully**. If the clearing fails, an error message is shown instead.
+3. Reload the view that showed outdated data and check that it now displays the expected values.
 
-The illustrated version provides this global action; it does not show a table of individual cache objects, per-object switches or editable TTL values. No cache was cleared for this illustration.
+Clearing the cache does not delete any documents or settings. Data that was cached has to be loaded again afterward, so the first views after clearing can be slightly slower.
+
+{% hint style="info" %}
+**Clear Cache** is the only action on this page. There are no switches or time limits for individual caches.
+{% endhint %}

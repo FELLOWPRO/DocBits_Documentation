@@ -4,8 +4,6 @@
 
 > **Access:** Appearance is an admin-only page. Open **Settings → Organization & Access → Appearance**.
 
-<!-- screenshot: /settings/appearance light -->
-
 ## Who can change it
 
 Only organisation admins can open **Settings → Appearance** and save or reset a theme. Everyone else in the organisation only sees the result.
@@ -47,8 +45,6 @@ One override per line, `--token: value`. An invalid line — an unknown token, a
 ## Preview
 
 Everything you change updates the **Preview** panel on the right immediately, without affecting what anyone else sees — it never touches the live app or the saved theme. The preview has its own tabs: an overview with both light and dark side by side, then dedicated pages of buttons, form fields, surfaces and status indicators so you can check contrast and legibility across the parts of the UI most sensitive to colour.
-
-<!-- screenshot: /settings/appearance dark -->
 
 If a change makes the theme invalid (see below), the preview keeps showing the last valid version instead of breaking.
 

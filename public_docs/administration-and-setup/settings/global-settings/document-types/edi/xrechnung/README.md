@@ -1,38 +1,37 @@
-# XRechnung Overview
+# XRechnung overview
 
 ## Introduction
 
-XRechnung is a German electronic invoicing standard designed for public administration. It is based on the European standard EN 16931 and exists in two technical formats: **UBL** (Universal Business Language) and **CII** (Cross Industry Invoice).
+XRechnung is a German electronic invoicing standard for public administration. It is based on the European standard EN 16931 and exists in two technical syntaxes: **UBL** (Universal Business Language) and **CII** (Cross Industry Invoice). DocBits reads XRechnung invoices, extracts their structured data into DocBits fields and can export the result to Infor systems. The exact versions and limits per country are listed in the country guides below.
 
-DocBits provides full support for XRechnung, allowing for the extraction of structured data and seamless export to Infor ERP systems.
+## XRechnung versions in this documentation
 
-## Supported XRechnung Versions (CII)
+| Version | Syntax | Field mapping | Example export |
+| :--- | :--- | :--- | :--- |
+| 1.2 | CII | [CII field mapping](xrechnung-3-0.md) | [UBL example](../e-invoice-examples/xrechnung-1.2.md) |
+| 2.0 | UBL | not documented separately | [Example](../e-invoice-examples/xrechnung-2.0.md) |
+| 2.1 | CII | [CII field mapping](xrechnung-3-0.md) | [Examples](../e-invoice-examples/README.md) |
+| 2.2, 2.3 | UBL | not documented separately | [Examples](../e-invoice-examples/README.md) |
+| 3.0, 3.0.1, 3.0.2 | CII | [CII field mapping](xrechnung-3-0.md) | [Examples](../e-invoice-examples/README.md) |
 
-DocBits supports the following XRechnung CII versions:
+The field mapping page covers the CII syntax for versions 1.2, 2.1, 3.0, 3.0.1 and 3.0.2. The example files on the [E-invoice examples](../e-invoice-examples/README.md) page are UBL (plus one Cross Industry Invoice example).
 
-* [XRechnung 1.2](xrechnung-1-2.md)
-* [XRechnung 2.1](xrechnung-2-1.md)
-* [XRechnung 3.0](xrechnung-3-0.md)
-* [XRechnung 3.0.1](xrechnung-3-0-1.md)
-* [XRechnung 3.0.2](xrechnung-3-0-2.md)
+## Data flow
 
-## Data Flow
-
-The data flow from an XRechnung document to your ERP system follows these steps:
-
-1. **Extraction**: DocBits parses the XML data based on the XRechnung version and format (CII or UBL).
-2. **DocBits Field Mapping**: Extracted data is mapped to standard DocBits fields.
-3. **ERP Alignment**: DocBits fields are mapped to Infor BOD (Business Object Document) fields, typically using the `SyncSupplierInvoice` BOD.
+1. **Extraction**: DocBits parses the XML according to the XRechnung version and syntax (CII or UBL).
+2. **Field mapping**: The extracted values are mapped to standard DocBits fields.
+3. **ERP alignment**: DocBits fields are mapped to the fields of the Infor supplier invoice message (the `SyncSupplierInvoice` BOD, an XML business document defined by Infor).
 4. **Export**: The mapped data is exported to the Infor system.
 
-## Mapping Standards
+## Standards behind the mapping
 
-The mapping is based on the following standards:
+* **UN/CEFACT CII**: the base of the XRechnung CII XML structure.
+* **OAGIS**: the standard on which Infor BODs are based.
+* **EN 16931**: the European standard for e-invoicing.
 
-* **UN/CEFACT CII**: The base for XRechnung CII XML structure.
-* **OAGIS/OASIS**: The standard for Infor BODs.
-* **EN 16931**: The European standard for e-invoicing.
+## Related pages
 
-## Country guides
-
-See the country guides for exact format labels, syntax, version limits and the inspected configuration state. [eDocs formats, versions and country guides](../supported-electronic-documents/README.md).
+* [Configure XRechnung](configuration.md): the files an administrator maintains.
+* [Standard Preview](standard-preview.md): the readable display of an XRechnung.
+* [E-invoice examples](../e-invoice-examples/README.md).
+* [eDocs formats, versions and country guides](../supported-electronic-documents/README.md).

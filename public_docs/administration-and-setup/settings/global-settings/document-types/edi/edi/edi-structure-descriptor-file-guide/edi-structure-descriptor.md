@@ -1,16 +1,15 @@
 # EDI Structure descriptor
 
-The primary goal of the structure descriptor is to outline the elements of an EDI message in a logical and organized manner, so that the data is easier to manage and parse. It reflects the hierarchy of the message.
+This page explains a structure descriptor for an X12 purchase-order style message, as used in the examples. The primary goal of the structure descriptor is to outline the elements of an EDI message in a logical and organized manner, so that the data is easier to manage and parse. It reflects the hierarchy of the message.
 
-### Elements of the structure descriptor
+## Elements of the structure descriptor
 
 **N1** – Contains the following fields:
 
 * **N1** – Name or Identifier of the entity (e.g., party, organization).
 * **N2** – Additional name information (usually a secondary name for the entity).
 * **N3** – Address information (typically the street address).
-* **N4** – Geographic location (city, state, ZIP code, country).\
-
+* **N4** – Geographic location (city, state, ZIP code, country).
 
 **N9** – Contains the following field:
 
@@ -35,9 +34,11 @@ The primary goal of the structure descriptor is to outline the elements of an ED
 * **SAC** – Service, promotion, allowance, or charge information (can be used independently or within the IT1 loop to represent additional charges/discounts).
 * **TXI** – Tax information related to SAC (e.g., taxes on charges or allowances).
 
-### Here is the full example of a structure descriptor in a JSON format:
+## Full example (JSON)
 
-```
+Each top-level key is a segment group. `fields` lists the segments that belong to the group; `loops` lists repeating sub-groups inside it (for example the allowance/charge segment `SAC` inside an `IT1` line item).
+
+```json
 {
     "N1": {
         "fields": [
@@ -83,4 +84,3 @@ The primary goal of the structure descriptor is to outline the elements of an ED
     }
 }
 ```
-

@@ -2,12 +2,10 @@
 
 The Layout Builder shows your layout on a canvas and can display the **sample document** the layout was built on next to it. The sample document is the template's test page: it lets you check where each field and group sits on a real page before you save anything.
 
-The examples below use the **Invoice** document type and one of its **Field Validation** layouts.
+The examples use the **Invoice** document type and one of its **Field Validation** layouts. To get to the builder, see [Navigating the Layout Builder](navigating-the-layout-manager.md); in short:
 
-## Open the Layout Builder
-
-1. Go to **Settings → Document Types**.
-2. Find **Invoice** and select **Layouts** on its card. This opens **Layouts & Selection Rules**; see [Navigating the Layout Manager](navigating-the-layout-manager.md) if you are not sure how to get there.
+1. Go to **Settings → Document Processing → Document Types**.
+2. Find **Invoice** and select **Layouts** on its card. This opens **Layouts & Selection Rules**.
 3. Select **Edit** on the layout you want to check. To look at a **System** layout, clone it first — system layouts open read-only.
 
 The builder has three areas: the panel on the left with the **Structure**, **Fields** and **Elements** tabs, the canvas in the middle, and the **Properties** panel on the right. The header shows the layout name together with the **Document Type** and **Layout type** selectors.
@@ -55,5 +53,3 @@ Keep a typical document of the type you are configuring as the sample, so what y
 ## Save your changes
 
 The canvas and the sample document show the current state of the layout — they do not store anything by themselves. Select **Save** in the top bar when the arrangement looks right; until then your changes only live in the builder. What saving does, and how a layout reaches the documents that use it, is described in [Save and Apply Changes](save-and-apply-changes.md).
-
-The examples show an existing layout. They do not demonstrate a newly saved layout or its application to other origins.

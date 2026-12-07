@@ -96,7 +96,7 @@ With **Default behaviour**, open tasks stay open when a document is sent back, a
 ### How to Use
 
 1. Go to **Settings**.
-2. Select **Document Processing**.
+2. Select **Document Processing** (sidebar group **Document Processing**).
 3. Select **Module**.
 4. Open the **Document Type** section.
 5. Switch **Tasks & Notifications** on.

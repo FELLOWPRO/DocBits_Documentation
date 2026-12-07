@@ -62,6 +62,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇪🇸 FACTURAE](facturae.md)
-* [🇪🇸 FACTURAE 3.2](facturae-3-2.md)
-* [🇪🇸 FACTURAE 3.2.1](facturae-3-2-1.md)
-* [🇪🇸 FACTURAE 3.2.2](facturae-3-2-2.md)

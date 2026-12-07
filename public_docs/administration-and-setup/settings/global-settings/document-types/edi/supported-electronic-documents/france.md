@@ -107,6 +107,4 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇫🇷 FACTURX](facturx.md)
-* [🇫🇷 FACTURX 1.0.05 - ZUGFERD 2.1](facturx-1-0-05-zugferd-2-1.md)
-* [🇫🇷 FACTURX 1.0.07.2 - ZUGFERD 2.3.2](facturx-1-0-07-2-zugferd-2-3-2.md)
 * [🇫🇷 FACTURX 1.09 - ZUGFERD 2.5](facturx-1-09-zugferd-2-5.md)

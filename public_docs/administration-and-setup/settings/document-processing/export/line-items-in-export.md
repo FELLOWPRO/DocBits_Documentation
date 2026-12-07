@@ -4,6 +4,8 @@ What happens to the line-item table when a document is approved and exported dep
 
 ## Two kinds of export
 
+The export method names in the table are the technical identifiers of the export types you configure under [Export](./). JSON/XML methods (webhook, SFTP) send the table as it is. The Infor methods send what DocBits derives from it for the ERP.
+
 | Export method                                                                                                                                       | What is sent for the table                                                                                                                                                                                                                                |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **webhook**, **watcher**, **sftp**, **infor\_sftp** (JSON / XML)                                                                                    | The table as it is on the validation screen: every non-hidden [table column](../../global-settings/document-types/table-columns/) of every row, with value, formatted value and confidence.                                                               |
@@ -27,7 +29,7 @@ For PO matching to work, the table must have the default columns **item number, 
 
 Before a document can be approved, DocBits checks the table:
 
-1. Every column marked **Is Required** (Settings → Document Types → Table Columns) must have a value in every row.
+1. Every column marked **Is Required** (**Settings → Document Types → Table Columns**) must have a value in every row.
 2. Every row must pass the **line-total check**: `total = quantity × unit price + charges − discount` within 0.02. Failing rows are marked; the message names the expected and the actual value.
 3. The **sum of the line totals** is compared with the net amount in the header. A difference is a warning and does not block approval.
 
@@ -43,7 +45,9 @@ Details of the messages: [Table Extraction Troubleshoot](../../../../overview-an
 
 ## Checking before you approve
 
-Partners and support with API or MCP access can request the export payload for a document before it is sent: the MCP tool `get_export_preview(doc_id)` returns exactly what the export will send, `receipt_lines`, `cost_lines` and `tax_lines` for Infor exports, `tables` for JSON exports. Use it when the ERP reports missing lines: if `receipt_lines` is empty, the invoice was not PO-matched; if `cost_lines` is empty, no accounting record exists.
+If the ERP reports missing lines, ask support or your DocBits partner to check the export payload for the document before it is sent. It shows exactly what the export sends: `receipt_lines`, `cost_lines` and `tax_lines` for Infor exports, `tables` for JSON exports. If `receipt_lines` is empty, the invoice was not PO-matched; if `cost_lines` is empty, no accounting record exists.
+
+_For partners with API or MCP access: the MCP tool `get_export_preview(doc_id)` returns this payload._
 
 ## Related pages
 

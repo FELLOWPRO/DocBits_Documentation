@@ -12,14 +12,14 @@ Document sub types are specialized versions of a document type. Under the main d
 
 ## Open the sub types of a document type
 
-1. Go to **Settings → Document Types**.
+1. Go to **Settings → Document Processing → Document Types**.
 2. On the card of the document type, select **Document Sub Types**.
 
-<figure><img src="../../../../.gitbook/assets/document-types-list-en.png" alt="Document Types settings page with the Invoice card and its action row containing Layouts, Fields, Tables, Validation Rules, Transformation Rules, Scripts, Model Training, E-Doc, Document Sub Types and Logs"><figcaption>**Document Sub Types** is one of the actions on each document type card.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/document-types-list-en.png" alt="Document Types settings page with the Invoice card and its action row containing Layouts, Fields, Tables, Validation Rules, Transformation Rules, Scripts, Model Training, E-Doc, Document Sub Types and Logs"><figcaption>Document Sub Types is one of the actions on each document type card.</figcaption></figure>
 
 The page lists the sub types of that document type with their **Name** and the **Actions** available for each one.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="Document Sub Types page with the New button, the columns Name and Actions and the empty state No Record Found"><figcaption>The sub types of the selected document type.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="Document Sub Types page with the New button and the columns Name and Actions"><figcaption>The sub types of the selected document type; a document type without sub types shows an empty list.</figcaption></figure>
 
 ## Actions on a sub type
 
@@ -34,11 +34,13 @@ Each row offers the following actions:
 
 ## Add a sub type
 
+Create a sub type only when the variation needs its own fields, layout or scripts. If the differences are small, one document type is simpler to maintain. Use clear, consistent names so that other administrators can tell the sub types apart.
+
 1. Select **New** above the table.
 2. Enter a **Name**. It may contain letters and underscores only.
-3. Enter a **Title** for the sub type.
-4. Select **Save**.
+3. Enter a **Title** for the sub type. Both fields are required.
+4. Select **Save** to create the sub type, or **Cancel** to leave without creating it.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Create New Sub Document Type dialog with the fields Name and Title and the buttons Cancel and Save"><figcaption>A new sub type is created in the **Create New Sub Document Type** dialog.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Create New Sub Document Type dialog with the fields Name and Title and the buttons Cancel and Save"><figcaption>A new sub type is created in the Create New Sub Document Type dialog.</figcaption></figure>
 
-After a sub type exists, it is available wherever a document of that type is processed, for example in the fields and layouts of the document type.
+After saving, the new sub type appears in the list. Its fields, layout and scripts are not set in the **New** dialog; open the **Actions** menu of the row and follow [Configure subtypes](configure-subtypes.md). To copy or delete a sub type, see [Using Actions](using-actions.md).

@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ documents mapping examples for financial documents such as invoices, debit notes and credit notes. Rule Manager can use configured `conflict_resolution` rules and expressions to determine processing actions. This documentation does not establish that a predefined template is deployed in your environment.
 
-Field mappings, transaction types and workflow decisions must be configured for the relevant Infor M3/LN integration. These examples can help explain that configuration; they do not guarantee accurate results, seamless integration or compliance with global financial standards.
+Field mappings, transaction types and workflow decisions must be configured for the relevant Infor ERP / SAP integration. These examples can help explain that configuration; they do not guarantee accurate results, seamless integration or compliance with global financial standards.
 
 ### Configuration Areas
 
 * **Mapping:** Define source and target fields for each transaction type and verify the resulting data.
 * **Customization:** Configure the rules for the business workflow and approval process.
 * **Automation:** Automate only the decisions explicitly covered by the active rules and expressions.
-* **Integration:** Check the export mapping and requirements of the target Infor M3/LN system.
+* **Integration:** Check the export mapping and requirements of the target Infor ERP / SAP system.
 * **Compliance:** Review accounting and tax requirements separately; configuration alone is no guarantee of legal compliance.
 
 ## Illustrative Conflict Resolution Cases
 
-The following scenario is an illustrative configured mapping, not a verified deployed default template. Actual output, amounts, signs and document types depend on the active `conflict_resolution` rules and expressions, export mapping and approval decisions. Any debit or credit note described below is conditional on that configuration; the example does not guarantee automatic issuance or legal compliance.
+The following cases are illustrative configured mappings, not a verified deployed default template. The individual case pages only repeat the short note and refer back to this page. Cases that approve a variance can map it differently, for example by keeping the PO price and booking the difference as a line charge (Cases 4, 5) or by taking over the approved invoice values (Cases 8b, 9b); which one applies depends on your rules. Actual output, amounts, signs and document types depend on the active `conflict_resolution` rules and expressions, export mapping and approval decisions. Any debit or credit note described below is conditional on that configuration; the example does not guarantee automatic issuance or legal compliance.
 
 ### [Cases 1, 2, 3: Quantity and Unit Price Within Tolerance](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ The following scenario is an illustrative configured mapping, not a verified dep
 
 **Illustrative action:** The illustrative mapping uses the PO or approved header charge. Any separate note depends on the configured handling.
 
-### [Tax Lines](tax-lines.md "mention")
+### [Tax Lines](tax-lines.md)
 
 **Scenario:** Tax amounts on the invoice and PO differ.
 

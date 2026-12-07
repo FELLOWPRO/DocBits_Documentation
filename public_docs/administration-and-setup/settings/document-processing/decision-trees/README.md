@@ -6,7 +6,11 @@ How to Create a Decision Tree in DocBits (Conditions, Policies, Testing & Export
 
 ## Overview
 
-Decision Trees are a powerful feature that allows for the automated routing and decision-making process based on predefined rules. This feature is especially useful in complex environments where various conditions need to be evaluated to determine the correct course of action, such as assigning prices, determining quantities, or routing documents.
+A Decision Tree is a rule table: you describe conditions on document fields (for example *Total Amount <= 1000*) and what should come back when the conditions are true (for example a user or a group). DocBits evaluates the rules for a document and returns the result, so you can automate routing and assignment decisions without scripting. A common use is choosing the approval group for an invoice based on its amount.
+
+Decision Trees are used from workflows: a workflow card can ask a decision tree for a user or group, for example to assign a task. See [Workflow](../../../workflow/README.md).
+
+Open the page from **Settings → Document Processing → Decision Trees**. Only administrators can see it.
 
 #### Key Components
 
@@ -17,7 +21,7 @@ Decision Trees are a powerful feature that allows for the automated routing and 
 
 #### Decision Tree List
 
-The Decision Tree list displays all the configured decision trees. Open it from **Settings → Document Processing → Decision Trees**.
+The Decision Tree list displays all the configured decision trees.
 
 <figure><img src="../../../../.gitbook/assets/site-extra-decision-trees-en.png" alt="Decision-tree list with organization names and values hidden. Masked rows do not indicate an empty list."><figcaption><p>Decision-tree list with organization names and values hidden. Masked rows do not indicate an empty list.</p></figcaption></figure>
 
@@ -47,27 +51,55 @@ The Decision Tree Designer allows you to configure rules that govern how decisio
 
 ### **Components of the Decision Tree Designer**
 
-* **Rules**: Each rule consists of conditions and actions.
+* **Select Decision Tree Policy**: Chooses how several matching rules are combined into one result. This is required; a tree cannot be saved without a policy. See [Decision Tree Policy](#decision-tree-policy).
+* **Rules**: Each rule is one row. It consists of conditions and a result.
 * **Select Source**: This dropdown allows you to specify the source field to evaluate.
 * **Select Operator**: Defines the logic operator (e.g., `<=`, `>=`, `=`, `!=`) to be applied to the source field.
-* **Result**: Defines the outcome or action that should be taken when the conditions are met.
+* **Result**: Defines the outcome that is returned when all conditions of the row are met. For each result column you choose a **Return Type**:
+
+| Return Type | What the rule returns |
+| --- | --- |
+| **Return Value** | A fixed value that you type in. |
+| **Return User** | A user. If several users are returned, only the first one is assigned. |
+| **Return Group** | A group. |
+| **Priority** | A priority number, used by the Priority policy. |
+| **Return Document Field** | The value of a selected document field. |
+| **Set Document Field** | Writes a value into a selected document field. |
+
 * **Add New Row**: Allows you to add additional rules to the decision tree.
 
 ### Example of a Decision Tree Configuration
 
 This decision tree evaluates the **Total Amount** field and assigns it to different groups based on predefined conditions. Each rule compares the total amount against a specific value, and based on which condition is true, the corresponding **Group** is returned.
 
-<figure><img src="../../../../.gitbook/assets/image (118).png" alt="Decision Tree Example Total Amount"><figcaption></figcaption></figure>
+| Rule | Condition | Return Group |
+| ---- | --------- | ------------ |
+| 1 | Total Amount <= 1000 | GROUP_1 |
+| 2 | Total Amount <= 5000 | GROUP_2 |
+| 3 | Total Amount <= 20000 | GROUP_3 |
 
 This decision tree evaluates two key conditions to determine which group should be assigned: **Total Amount** and **Warehouse Status**. The tree uses thresholds based on the total amount to define which group is returned, with the additional distinction of whether the warehouse is designated as "Warehouse Main," "Warehouse Sub," or "Not Warehouse Main."
 
 <figure><img src="../../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Decision Tree Example Warehouse Status"><figcaption></figcaption></figure>
 
-Each rule is evaluated sequentially.
+How several matching rules are combined depends on the policy you choose (see below). Note that with the example above, an amount of 800 matches all three rules, so the policy decides which group is returned.
 
 ## Decision Tree Policy
 
-The Decision Tree Policy defines how multiple rules within a decision tree are processed. You can choose from several policies:
+The Decision Tree Policy defines how multiple rules within a decision tree are processed. Choose the policy in **Select Decision Tree Policy** at the top of the designer.
+
+| If you want to... | Use |
+| --- | --- |
+| Make sure that exactly one rule can match, and treat anything else as an error | [Unique](unique-policy.md) |
+| Take the first matching rule from the top | [First](first-policy.md) |
+| Let each rule carry a priority and take the best one | [Priority](priority-policy.md) |
+| Add up values of all matching rules | [Collect (sum)](collect-sum-policy.md) |
+| Get the smallest or largest value, or the number of matching rules | [Collect (min/max/count)](collect-min-max-count-policy.md) |
+| Get the results of all matching rules as a list, in rule order | [Rule Order](rule-order-policy.md) |
+| Accept several matching rules only if they all return the same result | [Any](any-policy.md) |
+| Find a chain of two approvers through the requisitioner | [First & Adjacent](first-and-adjacent-policy.md) |
+
+You can choose from these policies:
 
 * [Unique Policy](unique-policy.md)
 * [First Policy](first-policy.md)
@@ -77,6 +109,7 @@ The Decision Tree Policy defines how multiple rules within a decision tree are p
 * [Rule Order Policy](rule-order-policy.md)
 * [Any Policy](any-policy.md)
 * [First & Adjacent Policy](first-and-adjacent-policy.md)
+* **First & Next**: returns the result of the first matching rule and the result of the rule directly below it.
 
 ## **Testing the Decision Tree**
 

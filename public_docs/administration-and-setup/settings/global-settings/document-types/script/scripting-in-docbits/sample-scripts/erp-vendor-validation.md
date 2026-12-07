@@ -1,16 +1,22 @@
 # ERP Vendor Validation
 
 {% hint style="info" %}
-**Available from version 11.48.0** — Requires `OPENSEARCH_ENABLED` license.
+**Prerequisite:** Fulltext search must be enabled for your organization (preference `OPENSEARCH_ENABLED`); see [Fulltext & Vector Search Functions](../fulltext-search-functions.md).
 {% endhint %}
+
+The ERP master data (vendors, purchase orders, customers, materials) must be indexed for your organization. Ask your DocBits contact whether this is set up.
 
 ## What does this script do?
 
 Validates whether the vendor on the invoice exists in the ERP master data indexed in OpenSearch. If the vendor is not found in ERP, the field is marked as invalid. This complements the existing `is_supplier_valid()` function by searching the ERP index rather than the lookup table.
 
+{% hint style="warning" %}
+**Name search is approximate:** A search by vendor name can also return similar vendors, so a name that is only close to a real vendor can pass as valid. Where the document has a supplier number, prefer the variant "Validate with Vendor Number" below.
+{% endhint %}
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

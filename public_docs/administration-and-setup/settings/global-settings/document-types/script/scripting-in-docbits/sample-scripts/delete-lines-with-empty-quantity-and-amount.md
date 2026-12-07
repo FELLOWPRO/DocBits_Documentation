@@ -1,101 +1,68 @@
-# Delete lines with empty quantity and amount
+# Delete Empty Lines and Check the Net Amount
 
-#### Part 1: Delete Lines with Empty Quantity and Amount
+## What does this script do?
 
-This section of the script processes an invoice table to remove any lines where both the quantity and the total amount are zero or not provided.
+Two steps in one script for invoices with a line item table:
 
-* **Check for INVOICE\_TABLE:** It starts by checking if the `INVOICE_TABLE` key exists in the `tables_dict` dictionary.
-* **Iterate Over Rows:** For each row in the table, the script initializes flags and variables to determine if the `TOTAL_AMOUNT` and `QUANTITY` columns exist and to capture their values.
-* **Check Column Names:** As it iterates through each column in a row, it looks for columns named `TOTAL_AMOUNT` and `QUANTITY`.
-  * If `TOTAL_AMOUNT` is found, it captures the value. If this value is non-zero, it converts it to a float.
-  * Similarly for `QUANTITY`, capturing and converting the value if it is non-zero.
-* **Mark Row for Deletion:** After checking both columns in a row, if both the total amount and quantity are effectively zero (either by being zero or not existing), the row is marked for deletion by setting `row['is_deleted']` to `True`.
+1. **Remove empty lines.** Lines where both the quantity and the line amount are empty or zero are marked as deleted. Such lines are often page footers or blank rows that were read as table lines by mistake, and they would otherwise be exported.
+2. **Check the totals.** The line amounts are added up and compared with the net amount of the document. If they differ by more than 0.05, the net amount is marked as invalid so that a person checks it.
 
-#### Part 2: Validate Line Total Against Invoice Total
+## Before you use it
 
-This section calculates the total amount from all lines in an invoice and compares it to the invoice’s reported total to validate their consistency.
+* The table `INVOICE_TABLE`, the columns `TOTAL_AMOUNT` and `QUANTITY` and the field `net_amount` are examples; use the names of your document type.
+* The script marks lines with `is_deleted`; it does not use `remove_rows_from_table()`. Test it on sample documents and check the line items on the validation screen before you rely on it. To remove rows by position instead, see [Table Functions](../table-functions.md#remove\_rows\_from\_table).
+* The tolerance 0.05 is an example. [Table Sum Validation](table-sum-validation.md) uses 0.01; choose one value for all your scripts.
 
-* **Initialize Line Total:** Starts by setting a variable `lines_total` to 0.0 to accumulate the total amount from all lines.
-* **Sum Line Amounts:** Iterates over each row in the `INVOICE_TABLE`, extracting the `TOTAL_AMOUNT` from each and adding it to `lines_total`.
-* **Retrieve and Convert Invoice Total:** Fetches the total invoice amount using a helper function `get_field_value` and converts it to a float.
-* **Compare Totals:** Finally, it checks if the absolute difference between the calculated line total (`lines_total`) and the reported invoice total (`total_amount`) exceeds a threshold of 0.05. If so, it marks the invoice total field as invalid using another helper function `set_field_as_invalid`, citing a mismatch.
+## Trigger
+
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
+
+## Full Script
 
 ```python
-##################################################
-# Delete lines with empty quantity and amount 
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
 
+if table:
+    # Step 1: mark lines with empty quantity and amount as deleted
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # leave lines with non-numeric values untouched
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
-        
-##################################################
-# End: Delete lines with empty quantity and amount 
-##################################################
+    # Step 2: compare the sum of the remaining lines with the net amount
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-##################################################
-# Validating Line total against invoice total
-##################################################
-lines_total = 0.0
-# Getting Lines Total
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Getting Invoice total
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Comparing lines total with invoice total    
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# End: Validating Line total against invoice total
-##################################################
-
-
-
-
-
-
-    
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### Summary
+## Step-by-Step Explanation
 
-The script effectively ensures data integrity by:
+1. **Read the table** `INVOICE_TABLE`. Nothing happens if the document has no such table.
+2. **Mark empty lines**: a line is marked as deleted when quantity and line amount are both zero or empty.
+3. **Add up the remaining lines** (deleted lines are skipped).
+4. **Compare** the sum with the net amount. If the difference is more than 0.05, the net amount is marked invalid with the code `AMOUNTS_MISMATCH` and the message "Invoice total mismatches lines total".
 
-1. Removing data rows that do not contribute to the invoice’s financial total due to lacking quantities or amounts.
-2. Validating the consistency between the sum of individual line amounts and the overall invoice total, highlighting discrepancies for further action.
+This helps to keep the data consistent for an ERP system that expects exact amounts.
 
-This automation helps maintain accurate financial records and can be crucial for systems like ERP that require precise data for accounting and financial reporting.
+## Functions Used
 
-
+- [get\_column\_value()](../table-functions.md#get\_column\_value) — Read column values from rows
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Read the net amount
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Show a validation message

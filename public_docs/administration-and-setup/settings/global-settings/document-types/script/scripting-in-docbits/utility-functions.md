@@ -1,8 +1,8 @@
 # Utility Functions
 
-Built-in functions for string processing, math, date operations, regex, and data types.
+Use these functions to clean up values, compare names, pick values out of the document text with a regular expression, and work with dates. Most of them behave like the Python function of the same name; a basic knowledge of Python is helpful. For general Python behavior, see the Python documentation.
 
-**Source:** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Scripts are created under **Settings → Document Types** (group **Document Processing**) by selecting **Scripts** on a document type; see [Script Activation and Management](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Common with German customers:** Delivery dates are often specified as "KW 12". Pattern:
+**Calendar weeks:** Delivery dates are often written as a calendar week, for example "KW 12" in German documents. Pattern:
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Debug output (for testing only)
 ```
 
 {% hint style="warning" %}
-`print()` is only available for debugging purposes. Output goes to the server log, not to the user.
+`print()` is only available for debugging purposes. Output goes to the server log, not to the user, so administrators do not see it. To make an intermediate result visible, show it as a validation message with `set_field_as_invalid()` or `set_field_as_valid()`, and remove the message after the test.
 {% endhint %}

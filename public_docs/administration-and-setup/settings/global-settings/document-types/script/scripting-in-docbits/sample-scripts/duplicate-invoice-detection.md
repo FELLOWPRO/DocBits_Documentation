@@ -1,16 +1,20 @@
 # Duplicate Invoice Detection
 
 {% hint style="info" %}
-**Available from version 11.48.0** — Requires `OPENSEARCH_ENABLED` license.
+**Prerequisite:** Fulltext search must be enabled for your organization (preference `OPENSEARCH_ENABLED`); see [Fulltext & Vector Search Functions](../fulltext-search-functions.md).
 {% endhint %}
 
 ## What does this script do?
 
 Searches the document archive for existing invoices with the same invoice number from the same vendor. If a potential duplicate is found, the invoice number field is marked as invalid with a warning showing the duplicate document name and status.
 
+{% hint style="warning" %}
+**Possible false hits:** The search looks in the complete text of all documents. An invoice number can also appear in another document of the same supplier, for example as a reference in a credit note, and then count as a duplicate. The script therefore only shows a warning for a person to check, and it ignores the current document. Only documents with the statuses `ready_for_validation` and `exported` are compared; rejected or deleted documents are not counted. Adjust the list in `status=` to your processing flow.
+{% endhint %}
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 
@@ -29,7 +33,11 @@ if inv_id and vendor:
 
     # Exclude the current document from results
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # ignore credit notes and other documents that mention the number
+    ]
 
     if duplicates:
         dup = duplicates[0]

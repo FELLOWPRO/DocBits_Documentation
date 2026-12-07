@@ -4,9 +4,14 @@
 
 Validates the supplier number from the invoice against master data in the lookup table. If the supplier is found, their name and payment terms are automatically filled in. If not found, the field is marked as invalid so the user can correct it.
 
+## Before you use it
+
+* A lookup table named `supplier` with the columns `VENDOR_ID`, `NAME` and `PAYMENT_TERMS` must exist in your organization. Rename the table and columns in the script to match your master data.
+* The document type needs the fields `supplier_id`, `supplier_name` and `payment_terms`.
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

@@ -1,8 +1,12 @@
 # Table Functions
 
-Functions for reading, writing, and manipulating tables and table rows.
+Use these functions when a script has to work with the line items of a document: read a column, calculate a line total, add a column, or remove rows that should not be exported. A typical case is checking that the sum of all line totals equals the net amount.
 
-**Source:** `module/script/helper/document_table_script_functions.py`
+Scripts are created under **Settings → Document Types** (group **Document Processing**) by selecting **Scripts** on a document type; see [Script Activation and Management](../script-activation-and-management.md). The variables used below (`document_data`, `tables_dict`, `org_id`, `user`) are supplied automatically; see [Context Variables](context-variables.md).
+
+{% hint style="warning" %}
+**Counting rows:** `remove_rows_from_table()` counts from 0 (the first row has the index 0), while `remove_all_rows_except_one_from_table()` counts from 1 (the first row is line 1). Check the count in a test document before you rely on a script.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Number of rows to remove |
 | `start` | `int` | Start index (0-based) |
 
-**Raises:** `ValueError` if `start` or `count` is out of range
+**Raises:** `ValueError` if `start` or `count` is out of range. The parameter order is `count` first, then `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` removes 2 rows beginning at the first row.
 
 **Example — Remove header rows or last row:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Side effects:**
 - Saves tables under `last_deleted_table`
-- Removes `po_items`, `po_multi_matched`, `po_match_status`
+- Removes `po_items`, `po_multi_matched`, `po_match_status`, so an earlier PO match result is lost
 
 **Example:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Restores tables previously deleted with `delete_tables()`.
+Restores tables previously deleted with `delete_tables()`. It takes no other parameters and has an effect only if the tables were deleted earlier by `delete_tables()`; the PO match result removed by `delete_tables()` is not part of the backup.
 
 ```python
 restore_tables(document_data)

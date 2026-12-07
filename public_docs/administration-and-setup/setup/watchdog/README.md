@@ -20,7 +20,7 @@
 
 ### 1. 下载 WatchDog
 
-在 DocBits 应用的 **设置 → 文档处理 → WatchDog → 常规选项卡** 中下载 `WatchDog.exe`。
+在 DocBits 应用的 **设置 → System & Administration → Watchdog → 常规选项卡** 中下载 `WatchDog.exe`。
 
 ### 2. 使用 API 密钥进行配置
 
@@ -43,7 +43,7 @@ WatchDog.exe start
 
 所有导入和导出配置都直接在 **DocBits 应用** 中创建：
 
-**设置 → 文档处理 → WatchDog → 配置选项卡**
+**设置 → System & Administration → Watchdog → 配置选项卡**
 
 * **导入配置** — 定义监控文件夹和文档类型
 * **导出配置** — 从“新建导出配置”进入通用导出向导，选择文档类型、导出方式及其所需的目标和模板。

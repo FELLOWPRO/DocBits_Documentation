@@ -1,92 +1,29 @@
 ---
-description: 使用 Microsoft 登录 DocBits，无需单独设置密码
+description: 通过 SAML 单点登录，使用 Microsoft Entra ID 登录 DocBits。
 ---
 
-# Azure 单点登录
+# Microsoft Entra SSO
 
-### 在 Azure AD 中创建 SAML SSO
+如果您的组织希望用户通过 Microsoft Entra ID 登录 DocBits，请使用本指南。您需要 DocBits 和 Microsoft Entra 租户两端的管理员。在为所有人更改登录方式之前，请先用一位已分配的用户进行测试。
 
-按照以下步骤在 Azure AD 中添加 SAML SSO：
+## 1. 获取 DocBits 服务提供商详细信息
 
-*   在 Azure 中，前往 \`Azure Active Directory\` 控制台
+在 DocBits 中，打开 **设置 → 系统与管理 → 集成和单点登录**。在 **SSO Service Provider Settings** 下，选择 **Download Metadata** 以获取服务提供商元数据 XML。其中包含 Entra 配置所需的 Entity ID、断言使用者服务（ACS）URL 和单点注销 URL。如果您的身份提供商要求提供 DocBits 证书，**Download Certificate** 会提供该证书。请使用来自您自己组织和环境的文件；图片中已隐藏组织特定的值。
 
-    ![Azure 门户主页，左侧导航的收藏夹中包含 Azure Active Directory](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_1.png)
-* 在左侧面板中，点击 \`Enterprise applications\`
+**Entity ID**、**SSO Url** 和 **SLO Url** 旁边的复制按钮会复制所显示的值。使用之前，请将每个完整地址与下载的 XML 进行比较。如果某个值不同，请使用元数据中的对应值并报告该差异。请保留完整的协议、主机和路径，包括任何路径前缀。
 
-![Azure Active Directory 的左侧导航，包含管理分组和企业应用程序条目](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_2.png)
+<figure><img src="../../../../../../.gitbook/assets/site-extra-sso-settings-zh.png" alt="SSO 服务提供方设置；已隐藏组织信息，未保存任何配置。"><figcaption><p>DocBits SSO 设置：在上方查看服务提供商的值，或下载其元数据和证书；在下方选择身份提供商 XML 并进行配置。组织特定的值已隐藏。</p></figcaption></figure>
 
-* 点击 \`+ New application
+## 2. 创建 Microsoft Entra 应用程序
 
-<figure><img src="../../../../../../.gitbook/assets/image (311).png" alt="Azure Active Directory 的企业应用程序页面，包含所有应用程序列表和新建应用程序按钮"><figcaption></figcaption></figure>
+在 [Microsoft Entra 管理中心](https://entra.microsoft.com/)中，使用 **New application → Create your own application** 和非库选项创建一个 **Enterprise application**。打开 **Single sign-on → SAML**。在 **Basic SAML Configuration** 中，将 DocBits 元数据中的 Entity ID（`EntityDescriptor` → `entityID`）用作 Microsoft 的 **Identifier (Entity ID)**。将 ACS 地址（`AssertionConsumerService` → `Location`）用作 **Reply URL (ACS URL)**。如果您的配置需要，请按 `SingleLogoutService` → `Location` 设置注销 URL。请与您的身份管理员确认任何额外的登录 URL 和声明要求。
 
-* 点击 \`+ Create your own application\`
+在 **Users and groups** 下分配一个测试用户或组。Microsoft 的[当前 SAML 设置和用户分配指南](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso)展示了 Entra 门户的步骤并解释了这些字段。Entra 门户的屏幕截图由 Microsoft 维护。
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (312).png" alt="浏览 Azure AD 库对话框，包含创建你自己的应用程序和请求新的库应用程序按钮以及搜索应用程序字段"><figcaption></figcaption></figure></div>
+## 3. 将 Microsoft 元数据导入 DocBits
 
-* 输入应用名称。其余选项保留默认设置。
+在 Entra 应用程序的 SAML 设置中，下载 **Federation Metadata XML**。Microsoft 在其[联合元数据指南](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso-rpsts#download-metadata-and-certificates-from-microsoft-entra)中记录了该文件。返回 DocBits 中的 **设置 → 系统与管理 → 集成和单点登录 → Identity Service Provider Settings**。输入 Microsoft **Tenant ID**。在 **Upload file** 行中，使用 **Import** 选择 Federation Metadata XML 文件，然后选择 **Configure** 上传并保存。请先选择 XML 文件，再选择 **Configure**；仅有 Tenant ID 是不够的。测试 SSO 期间，请保持一个可用的管理员登录方式。
 
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_5.png" alt="创建你自己的应用程序对话框，名称为 MyApplication，选中选项为集成你在库中找不到的任何其他应用程序"><figcaption></figcaption></figure>
+## 4. 测试登录
 
-* 点击 \`Create\`
-
-### 将用户分配到 SSO 配置
-
-接下来，将用户或组分配到 SSO 配置。
-
-**重要提示**：你应已在 Azure AD 中创建用户和组。如果还没有用户或组，请先创建，然后再继续。
-
-* 在 \`Getting Started\` 下，点击 \`Assign Users and Groups\`。
-* 点击 \`+ Add user\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_6.png" alt="应用程序 MyApplication 的用户和组页面，包含添加用户、编辑、删除和更新按钮以及未找到任何应用程序分配的消息" width="563"><figcaption></figcaption></figure>
-
-* 选择要分配到此 SSO 配置的用户和组。这些用户将能够通过 SSO 在 DocBits 中进行身份验证。
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_7.png" alt="用户选择面板，列出多个用户，并显示已选择部分"><figcaption></figcaption></figure>
-
-* 点击 \`Select\`
-* 确认选择无误后，点击 \`Assign\`
-
-![租户 chimdustries 的添加分配对话框，显示已选择 2 个用户和 2 个组](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_8.png)
-
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (313).png" alt="Azure Active Directory 分配对话框中带有绿色边框的分配按钮"><figcaption></figcaption></figure></div>
-
-* 前往 \`Groups\` 视图列表，找到已分配的组。
-
-### 在 Azure 中设置 SSO
-
-接下来，需要在 Azure 中完成单点登录设置。\\
-
-* 在左侧面板中，点击 \`Single sign-on\`
-
-![企业应用程序 MyApplication 的左侧导航，包含单一登录条目](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_10.png)
-
-* 点击 \`SAML\`
-
-![单一登录页面，显示 SAML 图块以及通过 SAML 协议为应用程序提供安全可靠身份验证的说明文字](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_11.png)
-
-* 点击 \`Upload metadata file\`
-
-![基于 SAML 的登录页面，包含上传元数据文件和设置单一登录链接](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_12.png)
-
-* 上传 DocBits **metadata.xml**。你可以在 DocBits 账户的“设置”菜单中，前往 **Integration** 下的 **SSO Service Provider Settings** 找到该文件。
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_Metadata-1024x216.png" alt="DocBits 中的 SSO 服务提供商设置，包含实体 ID、SLO URI 和 SSO URI 以及证书下载和下载元数据按钮"><figcaption></figcaption></figure>
-
-* 编辑 \`Basic SAML Configuration\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.png" alt="使用 SAML 设置单一登录页面，包含基本 SAML 配置部分以及标识符实体 ID、回复 URL、登录 URL、中继状态和注销 URL 字段"><figcaption></figcaption></figure>
-
-* 检查 \`Entity ID\`、\`ACS URL\`、\`Sign on URL\` 和 \`Logout URL\` 是否已正确填入。
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.1.png" alt="Azure 中的基本 SAML 配置，包含说明文字、设为租户 SAML 元数据 URL 的标识符实体 ID 以及作为断言消费者服务 URL 的回复 URL"><figcaption></figcaption></figure>
-
-* 下载新生成的 **Federation Metadata XML**。
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_14.png" alt="SAML 签名证书部分，包含状态为活动、指纹、到期日期、通知电子邮件以及原始证书和联合身份验证元数据 XML 下载链接"><figcaption></figcaption></figure>
-
-* 将 FederationMetadata.xml 上传到 DocBits 账户的 **Identity Service Provider Settings**。你可以在“设置”菜单的 **Integration** 下找到该设置。
-
-\\
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_15-1024x204.png" alt="DocBits 中的身份服务提供商设置，包含租户 ID、上传文件和导入按钮以及现有文件的条目"><figcaption></figcaption></figure>
+请已分配的测试用户开始一个新的浏览器会话，并通过已配置的 Microsoft 账户登录。检查该用户是否进入了预期的 DocBits 组织并拥有预期的访问权限。如果登录失败，请在更改配置之前，先比较两个系统中的 Entity ID、ACS URL、租户、分配、声明和元数据。

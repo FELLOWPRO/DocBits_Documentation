@@ -1,6 +1,6 @@
-# 熟悉新版布局
+# 熟悉 DocBits
 
-本页可帮助你快速了解当前的 DocBits 布局——在哪里查找内容、导航如何运作，以及如何使用新的帮助功能。如果某个屏幕看起来和你记忆中的不同，或者你一时找不到某项设置，可以参考本页。
+本页简要介绍 DocBits 的导航：侧边栏如何运作、各类设置位于何处，以及如何从屏幕直接跳转到其文档。如果你一时找不到某项设置，可以参考本页。完整的“设置”页面列表见[设置](README.md)页面。
 
 ## 侧边栏
 
@@ -13,35 +13,30 @@
 
 ## 设置现在位于何处
 
-“设置”菜单按用途分组，而不是按数据模型分组。如果你记得某项设置但找不到，可以尝试查看以下对应分组：
+“设置”菜单有五个分组：Organization & Access、Document Processing、Communication & Notifications、System & Administration 和 Supplier Settings。如果你记得某项设置但找不到，可以尝试查看以下对应条目：
 
 | 要查找的内容… | 打开“Settings”→ |
 |---|---|
-| 公司名称、徽标、时区、应用颜色 | 公司与用户 → Company Information |
-| 用户、组、权限 | 公司与用户 → 组、用户和权限 |
-| API 密钥、ERP 连接、导出配置 | 集成 |
-| 文档类型、字段、脚本、EDI、模型训练 | 文档类型 |
-| OCR 设置、决策树、值列表、规则管理器 | 文档处理 |
-| 访问审计、分析、全文索引、事件日志 | 日志与搜索 |
-| 供应商门户、Watchdog | 设置 |
-
-每个分组内的页面按使用频率排列，最常用的页面位于顶部附近。
-
-## 较长的设置页面 — 锚点导航
-
-包含多个区块的设置页面（例如“设置概览”或“文档类型”配置）会在页面标题区域显示锚点链接列表。点击锚点即可跳转到对应区块。滚动时，URL 会随之更新，因此可以复制或收藏指向特定区块的链接。
+| 公司名称、地址和法律标识 | Organization & Access → Company Information |
+| 应用颜色和主题 | Organization & Access → Appearance |
+| 用户、子组织、组、权限 | Organization & Access → Users、Sub-Organizations、Groups and Permissions |
+| 文档类型、字段、脚本、模型训练 | Document Processing → Document Types |
+| 电子文档（EDI） | Document Processing → E-Documents |
+| OCR 设置、决策树 | Document Processing → OCR Settings、Decision Trees |
+| 值列表、规则管理器 | Document Processing → Lookup Master Data → List of Values、Rule Management |
+| 导出配置 | Document Processing → Export |
+| API 密钥、单点登录 | System & Administration → Integration & SSO |
+| 第三方（ERP）集成、Watchdog | System & Administration → Third-party integrations、Watchdog |
+| 访问审计和事件日志 | System & Administration → Activity & Audit |
+| 供应商门户 | Supplier Settings |
 
 ## 工作时查找文档 — 帮助图标
 
-现在，大多数设置页面、对话框和工具界面的标题区域都会显示一个小小的 **?** 图标。
+许多设置页面、对话框和工具界面的标题区域都会显示一个小小的 **?** 图标。
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-zh.png" alt="页面标题区域中的帮助图标"><figcaption><p>帮助图标会在新标签页中打开对应的文档页面。</p></figcaption></figure>
 
 点击该图标会在新标签页中打开 `docs.docbits.com` 上对应的页面，无需在文档中搜索合适的页面。该图标会根据你选择的界面语言打开相应的本地化文档；如果尚未发布该语言的文档，则会回退到英文版。
-
-## 登录
-
-登录屏幕、密码重置和 SSO 入口（Microsoft 365、Google、Infor OS）与 DocBits 的其他页面采用相同的布局。错误会直接显示在触发错误的字段下方；密码重置和帮助链接位于表单底部。操作流程与之前相同，只有布局发生了变化。
 
 ## 如果发现内容似乎缺失
 

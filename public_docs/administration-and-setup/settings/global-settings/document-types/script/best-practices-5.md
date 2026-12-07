@@ -1,42 +1,33 @@
 # Boas práticas
 
-## Aqui estão algumas boas práticas para o desenvolvimento de scripts no DocBits, como manter os scripts modulares, tratar erros adequadamente e documentar o objetivo e a função de cada script.
+Recomendações para scripts executados no processamento de documentos do DocBits. Para a mecânica, consulte [Ativar e gerir scripts](script-activation-and-management.md) e [Scripting no DocBits](scripting-in-docbits/README.md).
 
-### Desenvolvimento Modular:
+## Mantenha cada script pequeno e com um único propósito
 
-* Mantenha seus scripts modulares e bem estruturados.
-* Divida tarefas complexas em módulos menores e mais gerenciáveis.
-* Isso não apenas torna seus scripts mais fáceis de manter e atualizar, mas também permite reutilizar código e melhorar a legibilidade.
+* Um script por tarefa, por exemplo "calcular data de vencimento" ou "verificar fornecedor". Scripts pequenos são mais fáceis de testar, desativar e explicar.
+* Vários scripts num tipo de documento são executados um após o outro. Defina a **Execution order** quando um script depende do resultado de outro script com o mesmo gatilho (os números mais baixos são executados primeiro). Os scripts com gatilhos diferentes são executados pela ordem dos passos de processamento.
+* Dê a cada script um nome que diga o que ele faz.
 
-### Tratamento de Erros:
+## Escolha o gatilho com critério
 
-* Implemente um tratamento de erros robusto em seus scripts.
-* Certifique-se de que seu código detecte casos de erro e responda adequadamente, seja capturando e registrando erros, emitindo mensagens de erro úteis ou tomando medidas para recuperação.
+* Use `AFTER_FORMATTING` para verificações e cálculos em documentos acabados de processar; é executado uma vez por execução de processamento.
+* Use `ON_FIELD_CHANGE` apenas para regras que têm de reagir enquanto uma pessoa edita um documento, como "obrigatório se". É executado sempre que um campo muda, por isso mantenha estes scripts curtos.
+* A lista de gatilhos está em [Scripts de Exemplo](scripting-in-docbits/sample-scripts/README.md#triggers).
 
-### Documentação:
+## Use as funções que o DocBits fornece
 
-* Documente detalhadamente o objetivo, as funções e o uso de cada script.
-* Descreva quais tarefas o script executa, quais entradas espera, quais saídas gera e como ele se integra ao fluxo de trabalho de processamento de documentos.
-* Uma documentação clara facilita para outros desenvolvedores entenderem e manterem seus scripts.
+* Leia e escreva valores com `get_field_value()` e `set_field_value()` e verifique o resultado com `set_field_as_invalid()` e `set_field_as_valid()`, para que os utilizadores vejam uma mensagem clara no campo.
+* Proteja os cálculos: um campo pode estar vazio e `float("abc")` gera um erro. Envolva as conversões em `try` / `except ValueError` e use valores predefinidos.
+* Não conte com `print()`; a sua saída vai para o log do servidor e não é visível no editor.
 
-### Comentários:
+## Teste antes de ativar
 
-* Comente seu código minuciosamente para explicar sua funcionalidade e lógica.
-* Use comentários significativos para explicar etapas importantes ou partes complexas do código.
-* Isso não apenas torna o código mais fácil para os outros entenderem, mas também para você mesmo ao fazer alterações ou atualizações futuras.
+* Teste cada script novo ou alterado numa organização de teste com documentos representativos, incluindo documentos com campos vazios e com valores invulgares.
+* Uma versão publicada é só de leitura. Altere-a criando um rascunho a partir do **Histórico de versões**, teste o rascunho e depois torne-o a versão ativa. Mantenha a versão anterior disponível para poder voltar atrás.
+* Os scripts que alteram status, criam tarefas ou exportam documentos têm efeitos a jusante. Teste-os com especial cuidado.
 
-### Versionamento:
+## Mantenha os scripts seguros e rastreáveis
 
-* Implemente um sistema eficaz de controle de versão para seus scripts.
-* Isso permite acompanhar as alterações, gerenciar diferentes versões e reverter para versões anteriores quando necessário.
-* Isso é especialmente útil quando vários desenvolvedores estão trabalhando nos mesmos scripts ou quando você deseja testar diferentes iterações.
-
-### Segurança:
-
-* Certifique-se de que seus scripts sejam seguros e livres de possíveis vulnerabilidades de segurança.
-* Por exemplo, evite práticas inseguras, como executar diretamente a entrada do usuário ou armazenar informações confidenciais em texto simples.
-* Em vez disso, implemente as melhores práticas de segurança e audite regularmente seu código em busca de vulnerabilidades de segurança.
-
-
-
-Ao seguir estas boas práticas para o desenvolvimento de scripts no DocBits, você pode criar scripts eficientes, confiáveis e bem documentados que melhoram a funcionalidade e a segurança de seu fluxo de trabalho de processamento de documentos.
+* Não coloque palavras-passe, tokens ou outros segredos num script.
+* Desative um script de que já não precisa (**Inativo**) em vez de o deixar ativo com um propósito pouco claro.
+* Acrescente comentários curtos que expliquem a razão de negócio ("O fornecedor X envia sempre o valor líquido sem frete"), e não apenas o que o código faz.

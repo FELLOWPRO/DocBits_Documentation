@@ -4,9 +4,14 @@
 
 Cria uma tarefa de aprovação quando o total da fatura excede um limiar (ex.: 100.000). A tarefa é atribuída ao grupo "Finance Approval" e aciona uma notificação por email para garantir uma revisão atempada.
 
+## Antes de usar
+
+* Tem de existir um grupo de utilizadores com o nome "Finance Approval" (consulte `get_group_by_name()`). Se não existir, a tarefa é criada sem responsável.
+* O limiar de 100.000 está fixo no script e a moeda não é verificada. Ajuste o número, ou compare também o campo da moeda, se processar várias moedas.
+
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 

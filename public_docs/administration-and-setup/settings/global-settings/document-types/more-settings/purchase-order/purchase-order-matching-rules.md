@@ -2,7 +2,9 @@
 
 ## Configurar regras de correspondência e tolerâncias
 
-O percurso abre o tipo de documento fatura, verifica a versão publicada das regras e cria um rascunho inativo. Explica os tipos de regra, a prioridade dentro da fase de correspondência, as colunas, a base de quantidade, os modos e os cálculos de tolerância. Apenas o rascunho do tutorial é guardado; a versão ativa e as tolerâncias globais mantêm-se. O cálculo com cinco por cento é ilustrativo e não altera a tolerância ativa.
+As regras de correspondência de PO decidem como as linhas da fatura são emparelhadas com as linhas da ordem de compra e quanto os valores podem divergir antes de uma linha contar como divergente. Regras bem ajustadas aumentam a percentagem de documentos correspondidos automaticamente; regras demasiado permissivas podem emparelhar linhas erradas. As alterações são feitas num rascunho e só entram em vigor quando ativa a nova versão, pelo que pode prepará-las e revê-las sem afetar os documentos em curso.
+
+O vídeo percorre a página de regras e um cálculo de tolerância. O cálculo com cinco por cento é apenas uma ilustração.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/pt.mp4" %}
 
@@ -15,7 +17,7 @@ A Correspondência de Pedido de Compra (PO) é um processo crítico para garanti
 Esta página de configuração é usada para definir e gerenciar as regras que determinam _como_ os itens das linhas do PO são correspondidos ao documento de entrada correspondente (Fatura, Confirmação de Pedido).
 
 {% hint style="info" %}
-**Pré-requisito:** as regras de correspondência são usadas apenas quando **PO corresponde ao lado do servidor** está ativado para o tipo de documento (Settings → Document Types → More Settings → Ordem de compra). Com o interruptor desligado, o DocBits faz a correspondência com seu mecanismo interno (quantidade, preço unitário, número do item, número do pedido de compra) e ignora o conjunto de regras.
+**Pré-requisito:** as regras de correspondência são usadas apenas quando **PO corresponde ao lado do servidor** está ativado para o tipo de documento (Settings → Document Processing → Document Types → More Settings → Ordem de compra). Com o interruptor desligado, o DocBits faz a correspondência com seu mecanismo interno (quantidade, preço unitário, número do item, número do pedido de compra) e ignora o conjunto de regras.
 {% endhint %}
 
 ***
@@ -38,7 +40,7 @@ A página tem três botões no topo:
 * **Salvar regras** salva suas alterações no rascunho que você está editando.
 * **Configurar versionamento** abre o histórico de versões. Veja Versões e rascunhos.
 
-Abaixo dos botões, um aviso **Read Only** aparece quando você visualiza uma versão publicada: *Esta é uma versão publicada e não pode ser editada. Clone como rascunho para fazer alterações.* Abaixo dele vêm o cartão **Configurações globais (Regras básicas)** e a **Lista de regras**. Selecione uma regra na lista para configurá-la na área **Configuração de regras** abaixo da lista.
+Abaixo dos botões, um aviso **Read Only** aparece quando você visualiza uma versão publicada: *Esta é uma versão publicada e não pode ser editada. Clone como rascunho para fazer alterações.* Abaixo dele vêm o cartão **Configurações globais (Regras básicas)** e a **Lista de regras**. Selecione uma regra na lista para configurá-la na área **Configuração de regras** abaixo da lista. Cada linha de regra tem um interruptor **Ativa** e um menu da linha com **Duplicar** e **Eliminar**. Os botões de fecho acima dos painéis laterais (**Hide Images**, **Hide Comparison Images**) ocultam as imagens de documento de exemplo ao lado da configuração da regra, para que a configuração ocupe toda a largura.
 
 ***
 
@@ -54,7 +56,7 @@ Estas configurações estabelecem a estrutura que se aplica a todas as regras de
   * **Dependência:** Determina a base para todas as regras de correspondência que incluem quantidade em seus critérios de comparação.
 * **Configuração:** Tolerância padrão
   * **Objetivo:** Define o quanto um valor numérico no documento pode se desviar do valor do pedido de compra e ainda ser considerado uma correspondência. Compensa diferenças de arredondamento. Aplica-se a **todas as colunas numéricas** com "Tolerância permitida" ativada — quantidade e preço unitário.
-  * **Valor Válido:** Um número decimal. Se é interpretado como um **valor absoluto** (0.005 = uma variação de até 0.005 na quantidade ou preço comparado) ou como uma **percentagem** (0.5 = 0,5 % do valor comparado) é definido pelo **tipo de tolerância** do conjunto de regras (`value` ou `percent`; novos conjuntos de regras usam `value`). Tolerâncias por item (veja [Configurações de Tolerância](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) substituem a tolerância padrão para aquele item.
+  * **Valor Válido:** Um número decimal. Se é interpretado como um **valor absoluto** (0.005 = uma variação de até 0.005 na quantidade ou preço comparado) ou como uma **percentagem** (0.5 = 0,5 % do valor comparado) é definido pelo **tipo de tolerância** do conjunto de regras (valor absoluto ou percentagem; novos conjuntos de regras usam valor absoluto). Tolerâncias por item (veja [Configurações de Tolerância](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) substituem a tolerância padrão para aquele item.
   * **Dependência:** Aplica-se a regras que usam campos numéricos para correspondência e têm a opção "Tolerância permitida" ativada.
 * **Configuração:** Ativar correspondência única de fallback
   * **Objetivo:** Quando ativada, a última linha do pedido de compra ainda não correspondida é correspondida automaticamente, mesmo que o número do comprovante de embalagem seja diferente. A correspondência é sinalizada como incompatibilidade para a sua revisão.
@@ -86,7 +88,7 @@ Esta área detalhada de configuração define a lógica e os critérios específ
 
 #### Parâmetros Base
 
-* **Tipo de regra:** Especifica a cardinalidade da correspondência.
+* **Tipo de regra:** Especifica quantas linhas são correspondidas entre si: uma para uma, várias para uma ou o total completo.
 
 | Tipo de regra | O que faz | Uso típico |
 | ------------- | --------- | ---------- |
@@ -128,9 +130,10 @@ Esta é a definição central da lógica da regra, especificando quais campos de
 1. Definindo as Colunas a Comparar:
    * **Colunas do PO:** O campo extraído dos dados do Pedido de Compra (ex.: número da linha).
    * **Colunas da Tabela Extraída:** O campo correspondente extraído ou analisado do documento de entrada (Fatura/Confirmação de Pedido) (ex.: `POSITION`).
-2. **Tipo de Comparação:** Define a natureza da correspondência exigida (ex.: Tt para comparação de Texto/String, exigindo correspondência exata caractere por caractere; # para comparação Numérica).
+2. **Tipo de Comparação:** Define a natureza da correspondência exigida (uma comparação de texto exige correspondência exata caractere por caractere; uma comparação numérica compara números e pode usar uma tolerância).
 3. **Tolerância permitida:** Para campos numéricos (quantidade, preço), ativar esta opção instrui o sistema a aplicar a Tolerância padrão global definida anteriormente. Se _não_ estiver ativada para um campo numérico, os valores devem corresponder exatamente.
-4. **Ignore para correspondência manual:** Se marcado, este critério é relaxado durante a intervenção manual. Isso é útil para campos como descrições ou referências internas que podem variar ligeiramente, permitindo que o usuário ignore pequenas discrepâncias não críticas.
+4. **Permitir divergência:** Um interruptor por linha de coluna, com um ícone de informação que o explica no produto. Relaxa a comparação para esta coluna. Não pode ser ativado para colunas de identificador de item nem para as estratégias de correspondência agregada (**agregada** e **agregada dentro da tolerância**), porque estas definem que linhas pertencem em conjunto.
+5. **Ignore para correspondência manual:** Se marcado, este critério é relaxado durante a intervenção manual. Isso é útil para campos como descrições ou referências internas que podem variar ligeiramente, permitindo que o usuário ignore pequenas discrepâncias não críticas.
 
 **Quais colunas podem ser comparadas**
 
@@ -178,7 +181,7 @@ O DocBits percorre cinco estágios, de cima para baixo. Cada estágio tem até t
 | 4. Single mismatch validation | Aplica novamente as regras de partida única, ignorando o preço unitário. |
 | 5. Fallback logic | Emparelha a última linha do pedido de compra com a última linha da tabela quando resta exatamente uma linha em cada lado. |
 
-Sob o gráfico, o painel lista as regras de cada estágio por prioridade, com as colunas que cada regra compara. Uma nota no topo informa de onde vêm as tolerâncias: do conjunto de regras ou, quando `CUSTOM_RANGE_FOR_PO_TOLERANCE` está ativado, das [configurações do tipo de documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Sob o gráfico, o painel lista as regras de cada estágio por prioridade, com as colunas que cada regra compara. Uma nota no topo informa de onde vêm as tolerâncias: do conjunto de regras ou, quando o atributo do tipo de documento `CUSTOM_RANGE_FOR_PO_TOLERANCE` está ativado (uma definição de administrador que faz as tolerâncias de preço unitário e de quantidade virem do tipo de documento), das [configurações do tipo de documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-pt.png" alt="A lista de regras por prioridade e por etapa com as colunas comparadas, a tolerância e as opções da regra"><figcaption><p>Sob o gráfico: as regras de cada estágio com as colunas que elas comparam, a tolerância e as opções Correspondência automática, Combinação manual e Cair pra trás.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ As regras de correspondência são versionadas. Você só pode editar um **rascu
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-pt.png" alt="O histórico de versões com versões em rascunho, aprovadas e ativas"><figcaption><p>O Histórico de versões com todas as versões do conjunto de regras.</p></figcaption></figure>
 
-Cada versão mostra seu número, a data e a hora e seu status, por exemplo **Rascunho** ou **Aprovado**. O menu de uma versão oferece as ações disponíveis para ela. Para alterar o conjunto de regras padrão, clone-o primeiro: abra **Configurar versionamento** e escolha **Clonar como rascunho** nas opções do cartão da versão. Edite o rascunho, clique em **Aplicar** em cada regra alterada e em **Salvar regras**. As regras alteradas entram em vigor quando a versão é ativada.
+Cada versão mostra seu número, a data e a hora e seu status, por exemplo **Rascunho** ou **Aprovado**. O menu de uma versão oferece **Aprovar**, **Ativar** ou **Desativar**, **Clonar como rascunho**, **Repor predefinição** e, quando permitido, **Eliminar**. Para alterar o conjunto de regras padrão, clone-o primeiro: abra **Configurar versionamento** e escolha **Clonar como rascunho** nas opções do cartão da versão. Edite o rascunho, clique em **Aplicar** em cada regra alterada e em **Salvar regras**. As regras alteradas entram em vigor quando a versão é ativada.

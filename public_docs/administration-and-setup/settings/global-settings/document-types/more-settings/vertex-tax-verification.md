@@ -20,8 +20,15 @@ A mensagem de resultado cita os valores, por exemplo: *Rejected: vendor tax $380
 
 Os usuários abrem o resultado pelo ícone da Vertex na linha do documento no painel. A tela **Verificação de impostos Vertex** mostra um banner (**Verificação falhou** com a mensagem, ou **Verificação concluída com sucesso**), os campos do layout que você desenhou e as tabelas Vertex com o imposto por linha.
 
+A tela também trata dos dois botões de layout que continuam ou devolvem o documento:
+
+* Um botão **Aprovar** inicia a liberação normal: o documento segue para aprovação quando a aprovação está ativada para o tipo de documento; caso contrário, é exportado.
+* Um botão **Reiniciar fluxo de trabalho** devolve o documento à validação. As tarefas de aprovação em aberto do documento são rejeitadas e a tela de validação de campos é aberta, para que um usuário possa corrigir a fatura antes de ela ser verificada novamente.
+
+Qual dos dois botões um usuário vê depende do layout que você desenhou para o tipo de documento.
+
 {% hint style="info" %}
-A verificação só é executada para tipos de documento que têm uma configuração de exportação do tipo **Vértice**. Sem ela, o documento continua sem verificação.
+A verificação só é executada para tipos de documento que têm uma configuração de exportação do tipo **Vertex**. Sem ela, o documento continua sem verificação.
 {% endhint %}
 
 ## Configurar a integração
@@ -38,13 +45,13 @@ Abra **Configurações** → **Módulo** → **Ordem e Finanças** e vá ao cart
    * **Limiar de Variância:** O desvio que ainda é aceito. O padrão é um valor fixo de 25. No modo percentual, informe o valor como decimal, por exemplo 0.05 para 5 %.
    * **Gatilho de verificação:** **Antes da exportação** ou **Antes da aprovação**. Com **Antes da aprovação**, a verificação é executada enquanto o documento é processado, antes de ele seguir para a aprovação. Se a própria verificação falhar, o documento recebe o status **Erro de exportação**.
 
-Em seguida, adicione uma configuração de exportação do tipo **Vértice** para o tipo de documento (**Configurações** → **Exportar**). Ela usa um arquivo de mapeamento TOML.
+Em seguida, adicione uma configuração de exportação do tipo **Vertex** para o tipo de documento (**Configurações** → **Exportar**). Ela usa um arquivo de mapeamento TOML.
 
 ## Desenhar o formulário de verificação
 
 Os campos que os usuários veem na tela de verificação são desenhados por tipo de documento.
 
-1. Abra **Configurações** → **Configurações globais** → **Tipos de documentos**, selecione o tipo de documento e clique em **Mais configurações**.
+1. Abra **Configurações** → **Processamento de documentos** → **Tipos de documentos**, selecione o tipo de documento e clique no ícone de engrenagem (**Mais configurações**).
 2. Abra o cartão **Verificação de impostos Vertex** e clique em **Verificação de impostos do Design Vertex**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-pt.png" alt="O cartão Verificação de impostos Vertex nas configurações do tipo de documento"><figcaption><p>O cartão Verificação de impostos Vertex.</p></figcaption></figure>

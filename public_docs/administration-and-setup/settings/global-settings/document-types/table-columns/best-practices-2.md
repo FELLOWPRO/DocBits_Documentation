@@ -6,7 +6,7 @@ As verificações de itens de linha (*quantidade × preço unitário = total da 
 
 ## Oculte, não exclua
 
-As colunas padrão de que você não precisa são ocultadas, não excluídas; de qualquer forma, elas não podem ser excluídas. Para as suas próprias colunas, ocultar também é a escolha mais segura enquanto você não tiver certeza de que um script ou um mapeamento de exportação ainda referencia a coluna.
+As colunas padrão de que você não precisa são ocultadas, não excluídas; de qualquer forma, elas não podem ser excluídas. Para as suas próprias colunas, ocultar também é a escolha mais segura, porque excluir não tem caixa de diálogo de confirmação. Oculte a coluna enquanto você não tiver certeza de que um script ou um mapeamento de exportação ainda a referencia.
 
 ## Marque como obrigatório somente o que bloqueia a exportação
 

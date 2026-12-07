@@ -4,9 +4,14 @@
 
 Valida o número do fornecedor da fatura contra os dados mestre na tabela de lookup. Se o fornecedor for encontrado, o seu nome e condições de pagamento são preenchidos automaticamente. Se não for encontrado, o campo é marcado como inválido para que o utilizador possa corrigi-lo.
 
+## Antes de usar
+
+* Tem de existir na sua organização uma tabela de lookup com o nome `supplier` e as colunas `VENDOR_ID`, `NAME` e `PAYMENT_TERMS`. Altere o nome da tabela e das colunas no script para corresponderem aos seus dados mestre.
+* O tipo de documento precisa dos campos `supplier_id`, `supplier_name` e `payment_terms`.
+
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 

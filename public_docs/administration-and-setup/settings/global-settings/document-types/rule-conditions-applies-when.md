@@ -169,7 +169,7 @@ Conhecer estas regras evita a maioria das surpresas:
 2. **Todo o resto é comparado como texto, após a remoção dos espaços no início e no fim.** `" EUR "` é `EUR`.
 3. **Maiúsculas e minúsculas importam**, a menos que **Aa** (ignorar maiúsculas/minúsculas) esteja ativado.
 4. **O vazio é especial.** Um campo ausente ou em branco:
-   * é verdadeiro para **is empty** e **is not**,
+   * é verdadeiro para **is empty** e para qualquer comparação negada, como **is not**,
    * é falso para **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** e todas as comparações numéricas.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Cada recurso permite testar uma condição antes de depender dela:
 
 ### Ler o rastreamento da condição nos logs
 
-Ative **Log execution** em uma regra. Cada avaliação passa então a ser gravada em **Document Types → (tipo de documento) → Logs**. Abra uma entrada: em **Log details**, cada linha de condição é listada com o valor que a regra esperava, o valor que o documento realmente tinha e se a linha passou.
+Ative **Log execution** em uma regra. Cada avaliação passa então a ser gravada em **Document Types → (tipo de documento) → Logs**, veja [Registos de Execução de Regras](rule-execution-logs.md). Abra uma entrada: **Log Details** mostra o registo como JSON. Na lista `conditions`, cada linha de condição tem o seu operador, o campo, o valor que a regra esperava, o valor que o documento realmente tinha e se a linha passou.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Uma entrada de log com o rastreamento da condição"><figcaption><p>A entrada de log explica por que a regra foi ignorada: a regra esperava <code>abcd</code>, o documento tinha <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Os detalhes de uma entrada de log de uma regra de transformação ignorada, com o rastreamento da condição em Log Details"><figcaption><p>A entrada de log explica por que a regra foi ignorada: a regra esperava <code>abcd</code>, o documento tinha <code>911892112</code></p></figcaption></figure>
 
-Os logs podem ser pesquisados por **Rule key**, **Rule ID** ou **Document**, e filtrados por tipo de regra, resultado e data. Desative **Log execution** novamente quando terminar — ele grava uma entrada por avaliação, e as regras são executadas a cada salvamento.
+Os logs podem ser pesquisados por **Rule key**, **Rule ID** ou **Document**, e filtrados por tipo de regra, resultado e data. Desative **Log execution** novamente quando terminar — ele grava uma entrada por avaliação (nas regras executadas por linha de tabela, possivelmente uma por linha), e a tabela de logs continua a crescer.
 
 ## Erros comuns
 

@@ -17,7 +17,7 @@ Uma coluna de tabela é um campo da tabela de itens de linha. Tudo o que o DocBi
 ## Escopo
 
 * As colunas de tabela são configuradas **por tabela**, e uma tabela pertence a um **tipo de documento**. As colunas de fatura não afetam as notas de entrega.
-* A configuração é **por organização**. As suborganizações a herdam.
+* A configuração é **por organização**.
 * Quais colunas são *preenchidas* para um determinado fornecedor é decidido pelo treinamento desse fornecedor ou pela IA; a configuração de colunas apenas define quais colunas existem.
 
 ## Motivos típicos para alterar a configuração

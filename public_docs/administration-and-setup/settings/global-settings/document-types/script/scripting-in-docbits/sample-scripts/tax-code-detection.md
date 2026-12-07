@@ -4,9 +4,13 @@
 
 Determina automaticamente o código fiscal correto com base no conteúdo de texto completo do documento e nos valores de imposto/líquido. Deteta cenários de reverse charge, faturas isentas de imposto e calcula a taxa de imposto para atribuir o código apropriado (ex.: S1 para 19%, S2 para 7%).
 
+## Antes de usar
+
+Os códigos fiscais `RC`, `Z0`, `S1`, `S2` e `S3` e as taxas de 19 % e 7 % são exemplos (as taxas são a taxa normal e a taxa reduzida alemãs). Substitua-os pelos códigos fiscais do seu sistema ERP e pelas taxas do seu país. A taxa calculada é arredondada para uma percentagem inteira, pelo que uma taxa como 18,6 % é tratada como 19 %.
+
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Regra 3: Calcular taxa de imposto a partir dos valores
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # percentagem inteira
+    if tax_rate == 19:   # exemplo: taxa normal alemã
         set_field_value(document_data, "tax_code", "S1")    # Taxa normal
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Taxa reduzida

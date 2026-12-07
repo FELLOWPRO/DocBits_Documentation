@@ -5,12 +5,12 @@ Adicione uma coluna quando um valor precisar ser capturado por item de linha e a
 ## Antes de começar
 
 * Decida a qual **tabela** a coluna pertence. A maioria dos tipos de documento tem uma tabela (por exemplo, `INVOICE_TABLE`). Se a lista estiver vazia, clique primeiro em **Create new table**; a caixa de diálogo pede apenas um nome de tabela.
-* Decida o **tipo**: `AMOUNT` para valores monetários, `NUMBER` para quantidades, `DATE`, `BOOLEAN` para sim/não, `CURRENCY` para um código de moeda ISO e `STRING` para todo o resto. O tipo não pode ser alterado depois de salvar.
+* Decida o **tipo**: **Amount** para valores monetários, **Number** para quantidades, **Date**, **BOOLEAN** para sim/não, **STRING** para todo o resto. A lista mostra exatamente estes rótulos. O tipo não pode ser alterado depois de salvar.
 * Verifique se já existe uma **coluna padrão** com o mesmo significado, mas oculta. As colunas ocultas aparecem na lista com o indicador *Hidden* ativado; reexiba-a em vez de criar uma duplicata.
 
 ## Etapas
 
-1. Abra **Settings → Document Processing → Document Types → Table Columns**.
+1. Abra **Settings → Document Processing → Document Types** e clique na ligação **Tables** no rodapé do cartão do tipo de documento. A página chama-se *Table columns* e está disponível apenas para administradores.
 2. Clique em **Add new table column**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Caixa de diálogo Add new table column com Title, Is column required, Select column type e Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
@@ -19,16 +19,16 @@ Adicione uma coluna quando um valor precisar ser capturado por item de linha e a
 
 | Campo | O que informar |
 |---|---|
-| **Title** | Rótulo que o usuário vê na tela de validação, por exemplo `Cost Centre`. Somente letras e números. O DocBits deriva dele o *Column name* técnico (`COST_CENTRE`). |
+| **Title** | Rótulo que o usuário vê na tela de validação, por exemplo `Cost Centre`. Use apenas letras e números (a dica da caixa de diálogo diz *Only use Words and numbers*). Os espaços tornam-se sublinhados; trémas e hífenes são rejeitados. O DocBits deriva dele o *Column name* técnico em maiúsculas (`COST_CENTRE`). |
 | **Is column required?** | Marque quando o documento não puder ser aprovado enquanto a coluna estiver vazia em qualquer linha. |
 | **Select column type** | Consulte a lista de tipos acima. |
-| **Select Table** | A tabela que receberá a coluna. |
+| **Select Table** | A tabela que receberá a coluna. Pré-selecionada quando o tipo de documento tem uma ou duas tabelas. |
 
-4. Clique em **Prosseguir**. Uma caixa de confirmação lembra que a nova coluna vale para **todas as faturas futuras de todos os fornecedores**, não apenas para o documento aberto.
+4. Clique em **Prosseguir**. Uma caixa de confirmação lembra que a nova coluna vale para **todos os documentos futuros de todos os fornecedores**, não apenas para o documento aberto.
 
 <figure><img src="../../../../../.gitbook/assets/mef178-column-create-confirm-pt.png" alt="Caixa de confirmação «Criar uma nova coluna na tabela?» com os botões Cancelar e Criar coluna"><figcaption><p>Confirme antes de a coluna ser criada para todos os fornecedores.</p></figcaption></figure>
 
-5. Após criar a coluna, confira as configurações na lista. Somente leitura e Oculta começam desativadas. Use AI começa em Padrão; uma coluna própria normalmente não é solicitada assim. Escolha Sim para solicitá-la na extração estruturada.
+5. Após criar a coluna, confira as configurações na lista. Read Only e Hidden começam desativadas. Use AI começa em Padrão; uma coluna própria normalmente não é solicitada assim. Escolha Sim para solicitá-la na extração estruturada por IA.
 
 ## Depois de adicionar
 
@@ -41,8 +41,9 @@ Adicione uma coluna quando um valor precisar ser capturado por item de linha e a
 
 | Mensagem | Significado |
 |---|---|
-| *Column name already exists* | Já existe na tabela uma coluna com este nome técnico. Escolha outro título. |
-| *Column name already exists – Please activate it in Table Column settings* | Uma coluna padrão oculta tem este nome. Desative o indicador *Hidden* dela em vez de criar uma nova. |
+| *Column name already exists* | Já existe na tabela uma coluna com este nome técnico, possivelmente uma coluna padrão oculta. Escolha outro título ou desative o indicador *Hidden* da coluna existente. |
+| *Another column with this name already exists.* | O servidor encontrou uma coluna com este nome ao guardar. Escolha outro título. |
+| *Column name already exists – Please activate it in Table Column settings* | Uma mensagem geral mostrada quando a criação da coluna falha. Se o nome não estiver ocupado, verifique o título e o tipo e tente de novo; se continuar a falhar, contacte o suporte. |
 | *No table exists. Please create table before creating columns.* | O tipo de documento ainda não tem tabela: clique primeiro em **Create new table**. |
 
-[Structured Output para tabelas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Para saber como a IA usa as colunas, consulte [Structured Output para tabelas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

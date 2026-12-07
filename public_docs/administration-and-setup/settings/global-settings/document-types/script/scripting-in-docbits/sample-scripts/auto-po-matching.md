@@ -4,9 +4,13 @@
 
 Aciona automaticamente a correspondência de OC (Ordem de Compra) quando um número de OC está presente na fatura. O microserviço po-match-service compara os itens de linha da fatura com a OC e preenche os resultados da correspondência.
 
+## Antes de usar
+
+O script remove um "PO" inicial do número da ordem de compra, seja o que for que se siga. Se os seus números de encomenda reais começarem com as letras PO (por exemplo "POLE-5"), remova o bloco de limpeza, ou a correspondência procurará o número errado. Os números de PO já verificados são memorizados no documento e não são correspondidos uma segunda vez.
+
 ## Trigger
 
-`AFTER_FORMATTING` no tipo de documento **INVOICE**
+`AFTER_FORMATTING` no tipo de documento **INVOICE**. O gatilho é selecionado quando cria o script; consulte [Scripts de Exemplo](README.md#triggers).
 
 ## Script Completo
 

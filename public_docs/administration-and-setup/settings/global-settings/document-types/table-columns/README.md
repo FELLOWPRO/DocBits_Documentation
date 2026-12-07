@@ -2,9 +2,9 @@
 
 As colunas de tabela definem quais colunas a tabela de itens de linha de um tipo de documento possui: o que o DocBits extrai para cada coluna, o que o usuário vê na tela de validação e o que é enviado ao ERP na exportação.
 
-**Onde:** Settings → Document Processing → Document Types → Table Columns
+**Onde:** Settings → Document Processing → Document Types → cartão do tipo de documento → ligação **Tables** (a página chama-se *Table columns*). Só os administradores a podem abrir. Esta página configura as colunas da tabela de itens de linha, não as colunas do painel.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-pt-20261104.png" alt="Lista Use AI atual com Padrão, Sim e Não. Nenhuma opção foi alterada. As células de título estão ocultas para proteger dados."><figcaption><p>Lista Use AI atual com Padrão, Sim e Não. Nenhuma opção foi alterada. As células de título estão ocultas para proteger dados.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-pt-20261104.png" alt="A lista Table columns de um tipo de documento com a lista Use AI de uma coluna"><figcaption><p>A lista Table columns. A lista Use AI de uma coluna oferece Padrão, Sim e Não.</p></figcaption></figure>
 
 ## O que você vê
 
@@ -13,18 +13,18 @@ Cada linha é uma coluna de uma tabela. A lista mostra:
 | Coluna | Significado |
 |---|---|
 | **Column name** | Nome técnico, gerado a partir do título (maiúsculas, sublinhados). Usado em scripts, mapeamentos de exportação e na API. Não pode ser alterado depois. |
-| **Title** | Rótulo exibido na tela de validação. Altere-o com o ícone de tradução na coluna *Actions* (*Update translation key*). |
-| **Column Type** | `AMOUNT`, `STRING`, `DATE`, `NUMBER`, `BOOLEAN` ou `CURRENCY`. Determina a validação e a formatação. |
+| **Title** | Rótulo exibido na tela de validação. Clique no título para o editar diretamente, ou use o ícone de tradução na coluna *Actions* (*Update translation key*). |
+| **Column Type** | Amount, STRING, Date, Number ou BOOLEAN. Determina a validação e a formatação. |
 | **Table name** | A tabela à qual a coluna pertence, por exemplo `INVOICE_TABLE`. |
 | **Is Required** | O documento não pode ser aprovado enquanto esta coluna estiver vazia em qualquer linha. |
 | **Read Only** | Os usuários veem o valor, mas não podem editá-lo. |
 | **Hidden** | A coluna não é exibida nem exportada. Usado para desativar colunas padrão de que você não precisa. |
-| **Use AI** | Escolha de três estados: Padrão herda a seleção de IA do tipo de documento, Sim solicita a coluna explicitamente e Não a exclui do esquema base. É independente de Obrigatória, Somente leitura e Oculta. |
-| **Actions** | Ícone de tradução: renomeia o título. Ícone de informações: de onde vem o rótulo exibido (sua tradução, o padrão, a chave). Menu de três pontos: *Delete*, somente para colunas criadas pela sua organização; as colunas padrão só podem ser ocultadas. |
+| **Use AI** | Escolha de três estados para a IA: Padrão herda a seleção de IA do tipo de documento, Sim solicita a coluna explicitamente e Não a exclui do esquema base. É independente de Required, Read Only e Hidden. Consulte [Use AI: Padrão, Sim ou Não](editing-and-deleting-columns.md#use-ai-default-yes-or-no). |
+| **Actions** | Ícone de tradução: abre a caixa de diálogo *Update translation key*. Ícone de informações: de onde vem o rótulo exibido (sua tradução, o padrão, a chave). Menu de três pontos: *Delete*, somente para colunas criadas pela sua organização; as colunas padrão só podem ser ocultadas. |
 
-Dois botões acima da lista:
+Acima da lista, um **campo de pesquisa** filtra as linhas (pesquisa em todas as células). As colunas da lista podem ser reordenadas arrastando; esta ordem é guardada apenas no seu navegador. Dois botões:
 
-* **Create new table**: uma segunda tabela de itens de linha para o tipo de documento (por exemplo, uma tabela de encargos ao lado da tabela de itens).
+* **Create new table**: uma segunda tabela de itens de linha para o tipo de documento (por exemplo, uma tabela de encargos ao lado da tabela de itens). A caixa de diálogo pede um *Table name*: é guardado em maiúsculas, pode conter letras, números, hífen e sublinhado (sem espaços) e tem de ser único.
 * **Add new table column**: abre a caixa de diálogo descrita em [Adicionando uma nova coluna](adding-a-new-column.md).
 
 ## Colunas padrão e colunas próprias
@@ -42,21 +42,6 @@ Todo tipo de documento acompanha um conjunto de colunas padrão (para faturas: n
 * [Editando e excluindo colunas](editing-and-deleting-columns.md)
 * [Melhores práticas](best-practices-2.md)
 * [Solução de problemas](troubleshooting-1.md)
+* [Structured Output para tabelas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md): como a IA usa as colunas
 * [Training Line Fields / Table Training](../../../../setup/document-training/training-line-fields-table-training/README.md): ensine ao DocBits onde fica a tabela de um fornecedor
 * [AI Table](../../../../../end-user-and-partner-section/end-user-section/ai-table/README.md): o que o usuário vê na tela de validação
-
-## Use AI: Padrão, Sim ou Não
-
-Abra [Colunas de tabela](README.md) para o tipo de documento e a tabela corretos. **Usar IA (Use AI)** é uma lista de três estados, não uma caixa de seleção. A alteração é salva imediatamente.
-
-| Opção atual | Efeito no esquema base |
-| --- | --- |
-| **Default · solicitado** ou **Default · não solicitado** | Usa a seleção DocBits para esse tipo e nome de coluna. Padrão não significa sempre ativado nem sempre desativado. |
-| **Yes · solicitado** | Solicita explicitamente essa coluna configurada à IA. |
-| **Não · não solicitado** | Exclui a coluna do esquema base, mesmo que normalmente seja solicitada. |
-
-Voltar a **Default** remove a escolha explícita. Uma coluna própria recém-criada normalmente não pertence à seleção padrão de IA: escolha **Yes** para solicitá-la. As colunas padrão de IA não são todas as colunas fornecidas. Verifique o efeito indicado e a prévia.
-
-**Required**, **Read Only** e **Hidden** controlam completude, edição e visibilidade; não substituem a escolha de IA. **Não** não exclui a coluna nem apaga valores, e não impede que regras, scripts ou outras fontes a preencham. Treinamento do fornecedor e tags de IA podem ampliar a solicitação efetiva: resolva também ali as contradições. O interruptor não substitui automaticamente um resultado obtido apenas por regras.
-
-[Structured Output para tabelas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

@@ -34,7 +34,7 @@ Dynamische Felder werden beim Versand der E-Mail durch Dokumentdaten ersetzt. F�
 
 ## **Eine Test-E-Mail senden**
 
-Klicken Sie im Editor auf **Send Test**, geben Sie eine **Receiver Email**-Adresse ein und klicken Sie auf **Send**. DocBits sendet eine Vorschau der Vorlage, sodass Sie vor dem Speichern das Layout prüfen und kontrollieren können, ob die dynamischen Felder korrekt aufgelöst werden.
+Klicken Sie im Editor auf **Send Test**, geben Sie eine **Receiver Email**-Adresse ein und klicken Sie auf **Send**. DocBits sendet eine Vorschau der Vorlage, sodass Sie, bevor Sie sie an Empfänger senden, das Layout prüfen und kontrollieren können, ob die dynamischen Felder korrekt aufgelöst werden.
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-de.png" alt="Dialog Send Test"><figcaption><p>Der Dialog Send Test</p></figcaption></figure>
 

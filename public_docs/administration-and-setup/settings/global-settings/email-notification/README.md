@@ -4,28 +4,22 @@
 DocBits-Anleitung zu Aufgaben und Benachrichtigungen: Arbeit zuweisen, Status verfolgen und Workflow-Aufgaben bearbeiten
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Kopfbereich der E-Mail-Benachrichtigungen in DocBits"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Kopfbereich der E-Mail-Benachrichtigungen in DocBits"><figcaption><p>Die Seite „E-Mail-Benachrichtigung“ listet alle Benachrichtigungsregeln der Organisation auf.</p></figcaption></figure>
 
-E-Mail-Benachrichtigungen in DocBits informieren Benutzer über dokumentbezogene Ereignisse, beispielsweise abgeschlossene Verarbeitung, Import- oder Exportfehler und erforderliche Benutzereingriffe. Eine passende Konfiguration unterstützt die Kommunikation und den kontinuierlichen Betrieb der Dokumentenverarbeitung.
+E-Mail-Benachrichtigungen informieren Personen, wenn ein Dokument einen bestimmten Status erreicht hat und dort bleibt, zum Beispiel wenn ein Dokument bereit zur Validierung ist und niemand es übernommen hat. Jede Benachrichtigung ist eine **Regel**, die einen Dokumenttyp und einen Dokumentstatus mit einer E-Mail-Vorlage und einem Empfänger verbindet.
 
-**Kommunikation in Echtzeit:**
+Sie finden die Seite unter **Einstellungen → Kommunikation & Benachrichtigungen → E-Mail-Benachrichtigung**.
 
-* E-Mail-Hinweise informieren die beteiligten Benutzer unmittelbar über wichtige Ereignisse und Änderungen im Dokumentenmanagement.
+## So funktioniert es
 
-**Transparenz und Nachvollziehbarkeit:**
+1. Erstellen Sie eine [E-Mail-Vorlage](../e-mail-templates.md) für den Dokumenttyp. Die Vorlage liefert Betreff und Nachricht.
+2. [Konfigurieren Sie eine Benachrichtigungsregel](configuring-notifications.md): Wählen Sie Dokumenttyp, Vorlage, Status, Verzögerung und Empfänger.
+3. [Verwalten Sie die Regel](managing-notifications.md): Aktivieren, bearbeiten, deaktivieren oder löschen Sie sie oder öffnen Sie ihre Logs.
 
-* Benachrichtigungen helfen, den Status von Verarbeitungsvorgängen zu verfolgen und zu überwachen.
+Die E-Mail wird nach der gewählten Verzögerung gesendet, wenn sich der Dokumentstatus in der Zwischenzeit nicht geändert hat. Die Mindestverzögerung beträgt fünf Minuten.
 
-**Rechtzeitige Reaktionen:**
+## In diesem Abschnitt
 
-* Automatische Hinweise auf Dokumentfreigaben, Kommentare oder Genehmigungen ermöglichen eine schnelle Reaktion auf Anfragen und Aktualisierungen. Das erhöht Effizienz und Produktivität.
-
-**Automatisierte Workflows:**
-
-* E-Mail-Benachrichtigungen lassen sich in Workflows einbinden, um bei bestimmten Aktionen automatisch die zuständigen Benutzer zu informieren.
-
-**Erinnerungen und Fristen:**
-
-* Die Konfiguration kann Benutzer an bevorstehende Fristen oder offene Aufgaben erinnern und so deren rechtzeitige Erledigung unterstützen.
-
-Automatische Benachrichtigungen verbessern die Kommunikation und helfen, Dokumentvorgänge rechtzeitig zu bearbeiten. Wichtige Informationen erreichen die zuständigen Personen und unterstützen schnelle Entscheidungen sowie eine effiziente Verwaltung der Dokumenten-Workflows.
+* [Benachrichtigungen konfigurieren](configuring-notifications.md): die Felder einer Regel mit Tipps für gute Regeln.
+* [Benachrichtigungen verwalten](managing-notifications.md): ein Beispiel und wie Sie Regeln bearbeiten, aktivieren und prüfen.
+* [Fehlerbehebung](troubleshooting.md): was Sie prüfen, wenn eine E-Mail nicht ankommt.

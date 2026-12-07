@@ -16,11 +16,11 @@
 
 ## Schnellstart
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Registerkarte „General“ von WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Registerkarte „General“ von WatchDog"><figcaption></figcaption></figure>
 
 ### 1. WatchDog herunterladen
 
-Laden Sie `WatchDog.exe` in der DocBits-Anwendung unter **Settings → Document Processing → WatchDog → General Tab** herunter.
+Laden Sie `WatchDog.exe` in der DocBits-Anwendung unter **Settings → System & Administration → Watchdog → General Tab** herunter.
 
 ### 2. Über den API-Schlüssel konfigurieren
 
@@ -43,7 +43,7 @@ WatchDog.exe start
 
 Alle Import- und Export-Konfigurationen werden direkt in der **DocBits-Anwendung** erstellt:
 
-**Settings → Document Processing → WatchDog → Configurations Tab**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
 * **Import Configurations** — definieren Überwachungsordner und Dokumenttypen
 * **Export Configurations** — definieren Exportziele, XSLT-Vorlagen und Exportmethoden

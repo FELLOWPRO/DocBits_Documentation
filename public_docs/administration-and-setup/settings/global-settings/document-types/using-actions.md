@@ -1,20 +1,22 @@
 # Aktionen verwenden
 
-Hier ist eine Anleitung, wie Sie die Aktionen "Kopieren" und "Löschen" für eine effiziente Subtyp-Verwaltung richtig verwenden:
+Das Menü **Aktionen** eines Untertyps bietet außerdem **Kopieren** und **Löschen**. Sie öffnen es unter **Settings → Document Processing → Document Types → Dokument-Untertypen** in der Zeile des Untertyps. Die übrigen Einträge (**Felder**, **Layout Builder**, **Skripte**) sind unter [Untertypen konfigurieren](configure-subtypes.md) beschrieben.
 
-## **Kopieren eines Subtyps:**
+## Einen Untertyp kopieren
 
-* Navigieren Sie zu den Subtyp-Verwaltungseinstellungen in Ihrem Dokumentenmanagementsystem.
-* Wählen Sie den Subtyp aus, den Sie kopieren möchten, klicken Sie auf "Kopieren" und geben Sie bei Bedarf einen neuen Namen für den kopierten Subtyp ein.
-* Bestätigen Sie die Aktion, und das System erstellt eine Kopie des ausgewählten Subtyps mit allen vorhandenen Einstellungen, Feldern, Layouts und Skripten.
+Verwenden Sie **Kopieren**, wenn ein neuer Untertyp von einem vorhandenen ausgehen soll, zum Beispiel eine zweite Lieferantenvariante mit kleinen Unterschieden.
 
-<figure><img src="../../../../.gitbook/assets/docbits_subtype_copy_action.png" alt="Aktion zum Kopieren eines Untertyps in DocBits"><figcaption></figcaption></figure>
+1. Öffnen Sie in der Zeile des Untertyps **Aktionen** und wählen Sie **Kopieren**.
+2. Behalten Sie im Dialog **Unterdokumenttyp klonen** den vorgeschlagenen Namen (er endet auf `_copy`) oder geben Sie einen aussagekräftigeren ein.
+3. Wählen Sie **Speichern**, um die Kopie anzulegen, oder **Abbrechen**, um den Dialog ohne Kopie zu verlassen.
 
-## Löschen eines Subtyps:
+Die Kopie übernimmt Felder, Feldeinstellungen und Layouts des Originals. Skripte werden **nicht** kopiert; hängen Sie sie unter **Skripte** erneut an die Kopie an. Der Titel der Kopie ist zunächst identisch mit ihrem Namen; ändern Sie ihn unter **Bearbeiten**, wenn Sie einen anderen Anzeigenamen möchten. Änderungen an der Kopie ändern das Original nicht.
 
-* Navigieren Sie zu den Subtyp-Verwaltungseinstellungen und wählen Sie den Subtyp aus, den Sie löschen möchten.
-* Klicken Sie auf das Mülleimer-Symbol rechts im Aktionsmenü.
-* Bestätigen Sie die Löschaktion, indem Sie eine Bestätigungsnachricht akzeptieren, falls Sie dazu aufgefordert werden.
-* Beachten Sie, dass das Löschen eines Subtyps unwiderruflich alle damit verbundenen Dokumente und Daten entfernen kann. Stellen Sie sicher, dass Sie alle notwendigen Sicherheitsvorkehrungen treffen und prüfen Sie, ob der Subtyp nicht mehr benötigt wird, bevor Sie ihn löschen.
+## Einen Untertyp löschen
 
-Durch die ordnungsgemäße Verwendung dieser Aktionen können Sie die Verwaltung von Subtypen optimieren. Das Kopieren ermöglicht es Ihnen, vorhandene Konfigurationen für neue Subtypen zu nutzen, während das Löschen eine effiziente Bereinigung nicht mehr benötigter Subtypen ermöglicht. Es ist jedoch wichtig, beim Löschen vorsichtig zu sein, um Datenverlust zu vermeiden.
+1. Öffnen Sie in der Zeile des Untertyps **Aktionen** und wählen Sie **Löschen**.
+2. Bestätigen Sie die Rückfrage mit **Löschen**.
+
+{% hint style="warning" %}
+Das Löschen entfernt nur den Untertyp selbst; der übergeordnete Dokumenttyp und seine Dokumente werden nicht gelöscht. Löschen Sie einen Untertyp nur, wenn er nicht mehr benötigt wird, und prüfen Sie vorher, ob Dokumente oder Lieferanten ihn noch verwenden. Die Oberfläche bietet kein Rückgängigmachen; wenn Sie nur etwas ausprobieren möchten, verwenden Sie **Kopieren** und arbeiten Sie an der Kopie.
+{% endhint %}

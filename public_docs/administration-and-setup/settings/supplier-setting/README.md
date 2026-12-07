@@ -1,11 +1,15 @@
-# Lieferanten Einstellungen
+# Lieferanteneinstellungen
 
-**Lieferantenberechtigungen:** Diese Einstellung definiert, welche Aktionen ein Lieferant im System ausführen darf oder nicht. Sie können beispielsweise steuern, ob Lieferanten nur ihre eigenen Transaktionen einsehen, Rechnungen einreichen, Zahlungshistorien abrufen oder ihre Informationen aktualisieren können. Das Festlegen dieser Berechtigungen hilft, die Systemsicherheit aufrechtzuerhalten und sicherzustellen, dass Lieferanten nur auf die für ihre Interaktionen mit Ihrem Unternehmen erforderlichen Daten zugreifen.
+Die Gruppe **Lieferanteneinstellungen** in den **Einstellungen** konfiguriert das Lieferantenportal: wie sich Lieferanten registrieren, was sie sehen, welche E-Mails sie erhalten, wie ihre Daten Ihr ERP-System erreichen und welche Ihrer Mitarbeiter welche Lieferanten verwalten. Die Gruppe steht Administratoren zur Verfügung, sobald das Lieferantenportal genutzt wird; den Gesamtprozess beschreibt das [Lieferantenportal](../../setup/supplier-portal/README.md).
 
-**Lieferantengruppe:** Lieferanten können anhand von Kriterien wie der Art der gelieferten Produkte, ihrem geografischen Standort oder ihrer Rolle in der Lieferkette in verschiedene Gruppen eingeteilt werden. Das Gruppieren von Lieferanten ermöglicht eine effizientere Verwaltung und erleichtert die Anwendung spezifischer Workflows oder Regeln auf eine Gruppe von Lieferanten, anstatt sie einzeln zu behandeln.
+Öffnen Sie sie unter **Einstellungen → Lieferanteneinstellungen**.
 
-**Zuordnung von Benutzern und Lieferantengruppen:** Diese Einstellung bezieht sich auf die Verknüpfung von Benutzern in Ihrem Unternehmen mit einer oder mehreren Lieferantengruppen. Dies ist entscheidend, um zu verwalten, welche Mitarbeiter Zugriff auf Informationen und Interaktionsmöglichkeiten mit bestimmten Lieferantengruppen haben. Beispielsweise benötigt ein Einkaufsmanager möglicherweise Zugang zu allen Lieferantengruppen, während ein Projektmanager nur auf Lieferanten zugreifen muss, die mit seinen Projekten in Verbindung stehen.
+| Seite | Was Sie konfigurieren |
+| --- | --- |
+| [Allgemeine Lieferanteneinstellungen](supplier-general-settings.md) | Zusätzliche Felder für die Lieferanteneinladung, den Workflow der Registrierungsstatus und wer jeden Status genehmigt, die Gruppierung von Lieferanten-IDs, das Portal-Logo, die Richtlinien- und Datenschutzerklärung und Referenzdokumente für die Registrierung. |
+| [E-Mail-Vorlagen](editing-email-templates.md) | Wortlaut und Layout der E-Mails, die das Lieferantenportal an Lieferanten sendet. |
+| [Lieferantenlayout](supplier-layout.md) | Die Formulare, die Lieferanten und Ihre internen Lieferantenmanager sehen: welche Felder erscheinen und welche erforderlich, schreibgeschützt oder ausgeblendet sind. |
+| [Exportkonfiguration](export-configuration-for-supplier-portal-for-m3.md) | Wie Lieferantendaten aus dem Portal in Ihr ERP-System geschrieben werden. |
+| [Lieferantenberechtigungen](supplier-permissions.md) | Lieferantengruppen und welche Ihrer Benutzer welchen Lieferantengruppen zugeordnet sind. |
 
-**Richtlinien- und Datenschutzerklärung:** Es ist wichtig, klare Richtlinien und Datenschutzerklärungen für Lieferanten bereitzustellen, die den Umgang mit ihren Daten regeln. Mit dieser Einstellung können Sie diese Dokumente für Lieferanten verwalten und bereitstellen, um die Einhaltung gesetzlicher Vorschriften sicherzustellen und Vertrauen bei den Lieferanten aufzubauen, indem Sie transparent darstellen, wie ihre Informationen verarbeitet werden.
-
-4o
+Typische Reihenfolge bei einer Neueinrichtung: Lieferantengruppen und Benutzerzuordnung festlegen, Layout und allgemeine Einstellungen anpassen, die E-Mail-Vorlagen anpassen und zuletzt die Exportkonfiguration mit einem Testlieferanten prüfen.

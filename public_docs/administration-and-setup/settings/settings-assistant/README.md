@@ -1,30 +1,66 @@
-# Dokumentation mit dem Settings Assistant finden
+# Einstellungs-Assistent
 
-Der Settings Assistant hilft Ihnen, die richtige DocBits-Hilfeseite zu finden, während Sie in **Settings** arbeiten. Sie können nach der Seite fragen, die Sie gerade sehen, oder nach einer anderen Einstellung. Seine Antworten können Links auf die passende Dokumentation enthalten, damit Sie die vollständigen Anweisungen selbst prüfen können.
+Der **Settings Assistant** (Einstellungs-Assistent) ist ein Chat-Panel im Bereich Einstellungen. Sie stellen eine Frage in normaler Sprache, er liest die Konfiguration Ihrer Organisation, antwortet und führt Sie direkt zur richtigen Einstellung. Er kann Sie auch warnen, wenn etwas in Ihrer Konfiguration nicht mehr funktioniert, und mit Ihrer Bestätigung eine Einstellung für Sie ändern. Außerdem findet er die passende Hilfeseite auf docs.docbits.com.
 
-{% hint style="info" %}
-Der Assistent erscheint nur, wenn er für Ihre Organisation aktiviert wurde. Wenn Sie ihn nicht sehen, fragen Sie Ihren DocBits-Administrator.
+Am meisten hilft er, wenn Sie wissen, **was** Sie wollen („Dokumente nicht mehr nach Barcodes trennen“), aber nicht, **wo** die Einstellung liegt, oder wenn Sie sich fragen, **warum** etwas nicht passiert („Warum ist der Bestellabgleich nicht aktiv?“).
+
+<figure><img src="../../../.gitbook/assets/settings-assistant-panel-open-de.png" alt="Das Panel des Einstellungs-Assistenten auf der rechten Seite des Einstellungsbereichs mit einer Begrüßung für die aktuelle Seite, drei Beispielfragen und dem Fragefeld"><figcaption><p>Der Einstellungs-Assistent auf der Seite Unternehmensinformationen: eine Begrüßung für die aktuelle Seite, drei Beispielfragen und das Fragefeld.</p></figcaption></figure>
+
+Was Sie fragen können und was er ändern kann, beschreibt [Einstellungs-Assistent: Was der Chat kann](settings-assistant-chat.md).
+
+## Wer ihn nutzen kann
+
+* Der **Organisations-Administrator** schaltet den Assistenten für die gesamte Organisation ein oder aus. Er ist **standardmäßig ausgeschaltet**.
+* Ist er eingeschaltet, kann jeder Administrator, der **Einstellungen** öffnen kann, das Panel für sich ein- oder ausblenden.
+* Änderungen (eine Empfehlung anwenden, eine Importverbindung ausschalten oder löschen, eine Regel anlegen) sind **Organisations-Administratoren** vorbehalten. Andere Benutzer erhalten die Meldung _Nur für Administratoren verfügbar._
+
+## Einschalten
+
+1. Gehen Sie zu **Einstellungen → Organisation & Zugriff → Unternehmensinformationen**.
+2. Öffnen Sie den Abschnitt **Assistenten**.
+3. Schalten Sie **Einstellungs-Assistenten aktivieren** ein.
+
+<figure><img src="../../../.gitbook/assets/settings-assistant-org-switch-de.png" alt="Der Abschnitt Assistenten in den Unternehmensinformationen mit den Schaltern für den Einstellungs-Assistenten, den Validierungs-Assistenten und die Erklärstimme"><figcaption><p>Der Abschnitt Assistenten. Der Einstellungs-Assistent hat einen eigenen Schalter; der Validierungs-Assistent und die Erklärstimme sind eigene Funktionen.</p></figcaption></figure>
+
+Eine kurze Meldung bestätigt **Einstellungs-Assistent aktiviert**. Solange der Schalter aus ist, erscheinen das Panel und seine Schaltfläche nirgends.
+
+{% hint style="warning" %}
+Der **Validierungs-Assistent** im selben Abschnitt ist eine andere Funktion. Er erklärt blockierende Felder in einem Dokument und kann keine Einstellung ändern. Das Umschalten des einen wirkt sich nicht auf den anderen aus.
 {% endhint %}
 
-## Nach einer Einstellung fragen
+## Das Panel öffnen und schließen
 
-1. Öffnen Sie **Settings** und gehen Sie in den Bereich, für den Sie Hilfe brauchen.
-2. Ist der Assistent ausgeblendet, wählen Sie **Show Assistant** in der Seitenleiste der Einstellungen.
-3. Wählen Sie eine der vorgeschlagenen Fragen für die aktuelle Seite oder schreiben Sie Ihre eigene Frage in das Nachrichtenfeld und senden Sie sie. Zum Beispiel: „Wo kann ich die Validierungsregeln für Rechnungen ändern?“
-4. Lesen Sie die Antwort und öffnen Sie ihren Dokumentationslink für das vollständige Vorgehen. Eine verlinkte Seite kann Screenshots und weitere Schritte enthalten.
+Auf jeder Seite des Einstellungsbereichs blendet eine kleine **Wunderlampen-Schaltfläche** neben dem Suchfeld der Einstellungen den Assistenten ein oder aus.
 
-Wenn Sie bereits chatten, fragt **Help with this page** nach der aktuell geöffneten Einstellungsseite. Sie können zu einer anderen Einstellungsseite wechseln und die Funktion erneut nutzen, ohne eine neue Unterhaltung zu beginnen. Schließen Sie das Panel mit seiner Schließen-Schaltfläche oder <kbd>Esc</kbd>, wenn Sie mehr Platz brauchen.
+<figure><img src="../../../.gitbook/assets/settings-assistant-in-company-settings-de.png" alt="Die Seite Unternehmensinformationen in den Einstellungen mit der Einstellungsnavigation links, der Seite in der Mitte und dem Panel des Einstellungs-Assistenten rechts"><figcaption><p>Der Assistent sitzt auf der rechten Seite jeder Einstellungsseite. Die Schaltfläche zum Ein- und Ausblenden ist das Lampensymbol neben <strong>Einstellungen durchsuchen</strong> oben in der Navigation.</p></figcaption></figure>
 
-## Eine hilfreiche Antwort bekommen
+* Das Panel merkt sich Ihre Wahl pro Benutzer.
+* Auf einem breiten Bildschirm (ab 1280 Pixel) steht es neben der Seite, und Sie können seinen Rand ziehen, um die Breite zu ändern. Auf einem schmalen Bildschirm öffnet es sich als Überlagerung; **Esc** oder ein Klick außerhalb schließt es.
+* **Neuer Chat** (das Sprechblasensymbol in der Kopfzeile) leert die Unterhaltung. Die Unterhaltung übersteht ein Neuladen der Seite, aber kein geschlossenes Browser-Tab.
 
-Nennen Sie die Einstellung oder die Aufgabe, die Sie abschließen möchten. Zum Beispiel:
+## Die erste Frage stellen
 
-* „Wie füge ich dieser Organisation einen Benutzer hinzu?“
-* „Wo konfiguriere ich den E-Mail-Import für Rechnungen?“
-* „Was ändert diese Dokumenttyp-Einstellung?“
+1. Öffnen Sie **Einstellungen** und gehen Sie in den Bereich, für den Sie Hilfe brauchen. Ist das Panel ausgeblendet, wählen Sie die Lampen-Schaltfläche.
+2. Klicken Sie auf eine der drei vorgeschlagenen Fragen für die aktuelle Seite oder schreiben Sie Ihre eigene Frage und drücken Sie **Enter**. Zum Beispiel: „Wo kann ich die Validierungsregeln für Rechnungen ändern?“
+3. Lesen Sie die Antwort. Mit **Open setting** springen Sie zur Einstellung, über den Dokumentationslink erreichen Sie das vollständige Vorgehen.
 
-Hat eine Antwort keine brauchbare Quelle, versuchen Sie eine genauere Frage oder suchen Sie direkt in der [DocBits Documentation](https://docs.docbits.com). Für Hilfe mit der Konfiguration Ihrer Organisation wenden Sie sich an Ihren Administrator oder an den DocBits-Support.
+Nennen Sie die Einstellung oder die Aufgabe, die Sie abschließen möchten. Hat eine Antwort keine brauchbare Quelle, formulieren Sie die Frage genauer oder suchen Sie direkt in der [DocBits Documentation](https://docs.docbits.com).
 
-Der Assistent durchsucht **öffentliche DocBits-Hilfeseiten**. Er durchsucht nicht die in Ihrer Organisation hochgeladenen Rechnungen oder andere Geschäftsdokumente. Für deren Suche siehe [Fulltext Search](../document-processing/module/fulltext-search.md).
+## Was der Assistent weiß
 
-Mehr dazu, [wie die Dokumentationssuche aktuell bleibt](README.md).
+* **Ihre Konfiguration.** Er liest die Einstellungen Ihrer Organisation, um Fragen wie „Ist der E-Mail-Import für uns aktiv?“ zu beantworten. Er liest nicht den Inhalt Ihrer hochgeladenen Rechnungen oder anderer Geschäftsdokumente. Um diese zu durchsuchen, verwenden Sie die [Volltextsuche](../document-processing/module/fulltext-search.md).
+* **Die öffentlichen Hilfeseiten.** Dokumentationslinks verweisen auf docs.docbits.com. Die Dokumentationssuche nutzt die **englischen** und **deutschen** Hilfeseiten; verwendet Ihre DocBits-Oberfläche eine andere Sprache, greift der Assistent auf englische Ergebnisse zurück, und die verlinkte Seite zeigt ihre eigene Sprache. Eine neu veröffentlichte Seite kann kurze Zeit brauchen, bis sie im Assistenten erscheint.
+
+## Fehlerbehebung
+
+| Problem | Ursache und Lösung |
+|---|---|
+| Im Einstellungsbereich gibt es keine Lampen-Schaltfläche | Der Schalter der Organisation ist aus. Ein Organisations-Administrator schaltet ihn unter **Unternehmensinformationen → Assistenten** ein. |
+| Der Abschnitt **Assistenten** fehlt in den Unternehmensinformationen | Nur Organisations-Administratoren sehen ihn. |
+| Das Panel meldet **Der Assistent wird gerade eingerichtet** | Die Funktion ist in Ihrer Umgebung noch nicht verfügbar. |
+| Das Panel ist da, aber Antworten lauten _Nur für Administratoren verfügbar._ | Ihr Konto ist kein Organisations-Administrator. |
+
+## Verwandte Seiten
+
+* [Einstellungs-Assistent: Was der Chat kann](settings-assistant-chat.md)
+* [Unternehmensinformationen](../global-settings/company-information/README.md)

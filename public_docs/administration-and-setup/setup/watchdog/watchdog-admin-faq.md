@@ -4,7 +4,7 @@
 
 Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen und Probleme zu beheben.
 
-**Ort in der Oberfläche:** Settings → Document Processing → WatchDog
+**Ort in der Oberfläche:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -12,7 +12,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 
 ### 1.1 Registerkarte „General“
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Registerkarte „General“ von WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Registerkarte „General“ von WatchDog"><figcaption></figcaption></figure>
 
 * **Download:** Die neueste WatchDog.exe herunterladen
 * **API Key:** Den Konfigurationsbefehl kopieren
@@ -38,7 +38,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 
 ### 1.4 Registerkarte „Logs“
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog-Protokolle"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="WatchDog-Protokolle"><figcaption></figcaption></figure>
 
 * Zeigt alle WatchDog-Ereignisse aus OpenSearch an
 * Filterbar nach Ereignistyp, Zeitraum usw.
@@ -56,7 +56,7 @@ Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen
 
 ### 1.5 Registerkarte „XSLT Templates“
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="Liste der XSLT-Vorlagen"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Liste der XSLT-Vorlagen"><figcaption></figcaption></figure>
 
 * XSLT-Transformationsvorlagen hochladen und verwalten
 * Live-Validierung mit Feldanalyse

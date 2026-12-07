@@ -1,49 +1,44 @@
 # Benutzerdetails bearbeiten
 
-<figure><img src="../../../../../.gitbook/assets/s50-user_settings_menu_overview-de.png" alt="Deutsche Benutzerübersicht mit Suche und Benutzer hinzufügen. Personenbezogene Tabellenwerte sind ausgeblendet."><figcaption><p>Deutsche Benutzerübersicht mit Suche und Benutzer hinzufügen. Personenbezogene Tabellenwerte sind ausgeblendet.</p></figcaption></figure>
+Auf dieser Seite ändern Sie Daten oder Rechte eines Benutzers, schalten ein Konto ab, wenn jemand ausscheidet, oder entfernen einen Benutzer endgültig. Sie benötigen Administratorrechte. Öffnen Sie **Einstellungen → Organisation & Zugriff → Benutzer**.
 
-* **Als Administrator anmelden:** Melden Sie sich mit Ihren Administratorrechten an.
-* **Auf die Benutzerverwaltung zugreifen:** Navigieren Sie zu den Benutzereinstellungen, in denen Sie bestehende Benutzer bearbeiten können.
-* **Benutzer auswählen:** Suchen Sie den Benutzer, dessen Details Sie ändern möchten, und wählen Sie ihn aus. Das geht durch Klicken auf den Benutzernamen oder auf eine Schaltfläche „Bearbeiten“ neben dem Benutzer.
+<figure><img src="../../../../../.gitbook/assets/s50-user_settings_menu_overview-de.png" alt="Deutsche Benutzerübersicht mit Suche und Benutzer hinzufügen. Personenbezogene Tabellenwerte sind ausgeblendet."><figcaption><p>Einstellungen → Organisation & Zugriff → Benutzer. Klicken Sie auf eine Zeile, um den Benutzer zu öffnen, oder verwenden Sie das Menü Aktionen der Zeile.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="Liste zur Benutzerauswahl"><figcaption></figcaption></figure>
+## Einen Benutzer bearbeiten
 
-*   **Benutzerdetails bearbeiten:** Es erscheint ein Formular mit den aktuellen Details des Benutzers. Bearbeiten Sie die erforderlichen Felder entsprechend den gewünschten Änderungen. Typische Details, die bearbeitet werden, sind:
+1. Öffnen Sie **Einstellungen → Organisation & Zugriff → Benutzer**.
+2. Suchen Sie den Benutzer (verwenden Sie bei einer langen Liste die **Suchleiste**, die Name und E-Mail-Adresse durchsucht) und wählen Sie im Zeilenmenü **Bearbeiten**, oder klicken Sie auf die Zeile und verwenden Sie **Bearbeiten** auf der Detailseite.
+3. Ändern Sie die Felder im Dialog **Benutzer bearbeiten**:
 
-    * Vor- und Nachname
-    * E-Mail-Adresse
-    * Benutzerrolle oder Berechtigungsstufe
+   | Feld | Was es bewirkt |
+   |---|---|
+   | **Vorname**, **Nachname** | Der Name des Benutzers, wie er in DocBits angezeigt wird. Der Nachname ist erforderlich. |
+   | **E-Mail** | Nur lesbar. Die E-Mail-Adresse lässt sich nicht ändern. |
+   | **Passwort** und **Passwort bestätigen** | Optional. Füllen Sie sie nur aus, wenn Sie ein neues Passwort für den Benutzer setzen möchten. Das Passwort benötigt mindestens 8 Zeichen mit einem Kleinbuchstaben, einem Großbuchstaben, einer Ziffer und einem Sonderzeichen; der Dialog zeigt, welche Regeln erfüllt sind, und warnt, wenn beide Eingaben nicht übereinstimmen. Ein hier gesetztes neues Passwort beendet die aktuellen Sitzungen des Benutzers. |
+   | **Konto aktiv** | Schalten Sie es aus, um dem Benutzer die Anmeldung zu verwehren, ohne das Konto zu löschen. |
+   | **Administrator** | Erteilt Administratorrechte: Zugriff auf alle Einstellungen und die Benutzerverwaltung. Mit **System-Administrator** wird es automatisch gesetzt. |
+   | **System-Administrator** | Das einzige Konto, das DocBits für automatische Aktionen nutzt. Hat die Organisation bereits eines, lehnt DocBits ein zweites ab. Für das eigene Konto lässt sich dies nicht ändern. Siehe [Admin-Privilegien](admin-privileges.md#admin-vs-system-admin). |
 
+   <figure><img src="../../../../../.gitbook/assets/s50-user_edit_details_form-de.png" alt="Benutzer bearbeiten mit Vorname, Nachname, Passwort und Kontostatus. Bestehende Eingabewerte sind ausgeblendet." width="300"><figcaption><p>Der Dialog Benutzer bearbeiten. Bestehende Eingabewerte sind ausgeblendet.</p></figcaption></figure>
 
+4. Klicken Sie auf **Speichern**.
 
-    <figure><img src="../../../../../.gitbook/assets/s50-user_edit_details_form-de.png" alt="Benutzer bearbeiten mit Vorname, Nachname, Passwort und Kontostatus. Bestehende Eingabewerte sind ausgeblendet." width="300"><figcaption><p>Benutzer bearbeiten mit Vorname, Nachname, Passwort und Kontostatus. Bestehende Eingabewerte sind ausgeblendet.</p></figcaption></figure>
-* **Änderungen speichern:** Prüfen Sie Ihre Änderungen und klicken Sie auf **Speichern**, um die neuen Benutzerdetails zu speichern.
+Eine Rollenänderung wirkt sich darauf aus, was der Benutzer in den Einstellungen tun darf. Wenn Sie **Administrator**-Rechte erteilen oder entziehen, prüfen Sie anschließend, ob der Benutzer weiterhin seine Arbeit erledigen kann. Welche Dokumente der Benutzer sieht, wird getrennt über [Gruppen und Berechtigungen](../groups-and-permissions/README.md) gesteuert.
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="Schaltfläche Änderungen am Benutzer speichern"><figcaption></figcaption></figure>
+## Die Detailseite des Benutzers
 
-* **Auswirkungen von Rollenänderungen prüfen:** Wenn Sie die Benutzerrolle des Benutzers geändert haben, prüfen Sie die Auswirkungen dieser Änderung auf die Sicherheits-Zugriffsebenen. Stellen Sie sicher, dass der Benutzer nach der Rollenänderung die Berechtigungen hat, die er benötigt, um seine Aufgaben weiterhin wahrzunehmen.
-* **Benachrichtigung senden (optional):** Sie können dem Benutzer eine Benachrichtigung senden, um ihn über die vorgenommenen Änderungen zu informieren.
+Ein Klick auf eine Zeile öffnet die Detailseite. Sie zeigt den Namen, ein Kennzeichen **Aktiv** oder **Inaktiv**, die E-Mail-Adresse und die letzte Anmeldung und bietet die Schaltflächen **Set-Password-Mail erneut senden**, **Bearbeiten** und **Benutzer löschen**. Darunter zeigen Karten die Kontoinformationen (Erstellungsdatum, Firma, Rolle, ob der Benutzer Admin oder System Admin ist), die Gruppen und Unterorganisationen, denen der Benutzer angehört, und die letzte Aktivität (letzte Anmeldung, wer das Konto zuletzt bearbeitet hat, Anmeldeverlauf).
 
-Nach Abschluss dieser Schritte sind die Benutzerdetails erfolgreich aktualisiert, und der Benutzer verfügt über die neuen Informationen und Berechtigungen entsprechend den vorgenommenen Änderungen.
+**Set-Password-Mail erneut senden** verschickt nach einer Bestätigung einen neuen Link. Der Link ist 24 Stunden gültig; ein früherer Link bleibt gültig. DocBits erlaubt eine E-Mail pro Benutzer und Minute und sendet sie nicht für deaktivierte Konten.
 
+## Einen Benutzer deaktivieren statt löschen
 
+Wenn jemand das Unternehmen verlässt oder längere Zeit abwesend ist, schalten Sie **Konto aktiv** aus. Der Benutzer kann sich dann nicht mehr anmelden, und das Konto bleibt in der Liste (mit deaktiviertem Kontrollkästchen **Aktiv**), sodass Sie es später wieder einschalten können. Zugehörigkeiten zu Unterorganisationen bleiben erhalten. Bevorzugen Sie dies gegenüber dem Löschen.
 
-## Benutzer entfernen:
+## Einen Benutzer löschen
 
-* **Benutzer auswählen:** Suchen Sie den Benutzer, dessen Zugriff Sie entfernen möchten, und wählen Sie ihn aus. Das geht durch Klicken auf den Benutzernamen oder auf eine Schaltfläche „Bearbeiten“ neben dem Benutzer.
+Das Löschen ist endgültig und entfernt den Benutzer aus Ihrer Organisation und allen ihren Unterorganisationen. Sie können Ihr eigenes Konto nicht löschen. DocBits warnt Sie, dass der Benutzer und alle zugewiesenen Berechtigungen dauerhaft entfernt werden und die Aktion nicht rückgängig gemacht werden kann.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="Auswahl des zu löschenden Benutzers"><figcaption></figcaption></figure>
-
-* **Zugriff entfernen:** Klicken Sie auf „delete“, um den Benutzer zu entfernen.
-
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="Schaltfläche Benutzer löschen"><figcaption></figcaption></figure>
-
-* **Bestätigung:** Sie werden aufgefordert, das Entfernen des Benutzers zu bestätigen.
-
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="Bestätigungsdialog zum Löschen des Benutzers"><figcaption></figcaption></figure>
-
-* **Optionale Benachrichtigung:** Sie können dem Benutzer optional eine Benachrichtigung senden, um ihn über das Entfernen seines Zugriffs zu informieren.
-* **Aufgaben und Dokumente prüfen:** Prüfen Sie vor dem Entfernen des Benutzers, welche Aufgaben oder Dokumente ihm zugewiesen sind. Übertragen Sie die Verantwortung für diese Aufgaben oder Dokumente auf einen anderen Benutzer, damit nichts verloren geht oder unerledigt bleibt.
-* **Änderungen speichern:** Bestätigen Sie das Entfernen des Benutzers und speichern Sie die Änderungen.
-
-Wenn Sie diese Schritte befolgen, stellen Sie sicher, dass der Zugriff des Benutzers sicher entfernt wird und alle relevanten Aufgaben und Dokumente ordnungsgemäß verwaltet werden.
+1. Prüfen Sie vor dem Löschen, welche Aufgaben oder Dokumente dem Benutzer zugewiesen sind, und übergeben Sie sie einem Kollegen, damit nichts unerledigt bleibt.
+2. Wählen Sie im Zeilenmenü des Benutzers **Löschen** (oder **Benutzer löschen** auf der Detailseite).
+3. Bestätigen Sie mit **Benutzer löschen**.

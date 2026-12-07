@@ -1,34 +1,46 @@
 # Single Sign-On (SSO) konfigurieren
 
-Richten Sie DocBits als SAML-Service-Provider (SP) ein und verbinden Sie Ihren Identitätsanbieter (IdP). Sie benötigen Administratorzugriff auf die entsprechenden Einstellungen beider Systeme.
+Mit Single Sign-On melden sich Ihre Benutzer mit ihrem Firmenlogin bei DocBits an, statt mit einem eigenen DocBits-Passwort. DocBits fungiert als SAML-Service-Provider (SP); Ihr Identitätsanbieter (IdP) bürgt für den Benutzer. Sie konfigurieren beide Seiten: Sie geben Ihrem IdP die DocBits-Werte, und Sie geben DocBits die Metadaten Ihres IdP.
+
+Sie benötigen Administratorzugriff auf DocBits und auf Ihren Identitätsanbieter. Nur DocBits-Administratoren sehen die SSO-Abschnitte.
+
+{% hint style="warning" %}
+Halten Sie eine vorhandene Administrator-Anmeldung bereit, bis ein Testbenutzer sich erfolgreich über SSO angemeldet hat. Eine falsche Konfiguration kann verhindern, dass sich Benutzer anmelden.
+{% endhint %}
+
+## Ihren Identitätsanbieter wählen
+
+| Ihr Identitätsanbieter | Anleitung |
+|---|---|
+| Microsoft Entra ID | [Microsoft Entra SSO](sso-configuration/azure-sso.md) |
+| Infor Ming.le Portal V1 (mit Infor ERP / SAP oder einer älteren M3-Schnittstelle) | [Infor Ming.le Portal V1](sso-configuration/v1.md) |
+| Infor OS Portal V2 (das neuere Infor-Portal) | [Infor OS Portal V2](sso-configuration/v2.md) |
+| Ein anderer SAML-2.0-Identitätsanbieter | Folgen Sie den allgemeinen Schritten unten und der [Konfiguration des Identitätsdienstanbieters](../identity-service-provider-configuration.md) |
+
+Wenn Sie nicht sicher sind, ob Ihr Infor-Mandant Ming.le Portal V1 oder das neuere Infor OS Portal V2 verwendet, fragen Sie vor dem Start Ihren Infor-Administrator.
 
 ## SSO-Einstellungen öffnen
 
-Melden Sie sich als Administrator bei DocBits an und öffnen Sie Single Sign-On in den Integrationseinstellungen.
+Melden Sie sich als Administrator bei DocBits an und öffnen Sie **Einstellungen → System & Administration → Integration und SSO**. Die Seite hat zwei SSO-Abschnitte: **SSO-Dienstanbieter-Einstellungen** (die DocBits-Werte für Ihren IdP) und **Einstellungen des Identitätsdienstanbieters** (hier laden Sie die Metadaten Ihres IdP hoch).
 
-<figure><img src="../../../../../.gitbook/assets/s50-dbdc-182-infor-v2-sso-settings-de.png" alt="SSO-Einstellungen mit Zertifikat und Metadaten in der deutschen Oberfläche. Organisationskennungen und Eingabewerte sind ausgeblendet."><figcaption><p>SSO-Einstellungen mit Zertifikat und Metadaten in der deutschen Oberfläche. Organisationskennungen und Eingabewerte sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s50-dbdc-182-infor-v2-sso-settings-de.png" alt="SSO-Dienstanbieter-Einstellungen mit den schreibgeschützten Feldern Entitäts-ID, SLO URL und SSO URL, je einer Kopierschaltfläche pro Feld und den Schaltflächen Zertifikat herunterladen und Metadaten herunterladen"><figcaption><p>SSO-Dienstanbieter-Einstellungen in der deutschen Oberfläche. Organisationskennungen und Eingabewerte sind ausgeblendet. Verwenden Sie die Werte Ihrer eigenen Organisation.</p></figcaption></figure>
 
-## Werte des DocBits-Service-Providers ablesen
+## Allgemeine Schritte
 
+1. **Lesen Sie die Werte des DocBits-Service-Providers ab.** DocBits zeigt **Entitäts-ID**, **SSO URL** und **SLO URL** als schreibgeschützte Werte an. Kopieren Sie sie oder verwenden Sie die SP-Metadaten, wenn Sie die DocBits-Anwendung bei Ihrem IdP einrichten. Tragen Sie in diesen DocBits-Feldern keine Ersatzwerte ein. Die **Entitäts-ID** identifiziert den Service-Provider; die **SSO URL** ist der Endpunkt, der die SAML-Antwort empfängt (die Reply- oder ACS-URL); die **SLO URL** ist der Endpunkt für Single Logout. Verwechseln Sie SSO- und SLO-URL nicht.
+2. **Laden Sie Zertifikat und Metadaten herunter, wenn Ihr IdP sie benötigt.** **Zertifikat herunterladen** und **Metadaten herunterladen** beschreiben DocBits als Service-Provider. Sie sind von den IdP-Metadaten zu unterscheiden, die Sie in Schritt 4 in DocBits hochladen.
+3. **Konfigurieren Sie den IdP.** Richten Sie DocBits bei Ihrem IdP mit den Werten aus Schritt 1 oder den heruntergeladenen SP-Metadaten ein. Verwenden Sie die DocBits-Mandanten-ID, falls Ihr Anbieter sie benötigt.
+4. **Laden Sie Ihre IdP-Metadaten in DocBits hoch.** Exportieren Sie die SAML-XML-Metadaten der eingerichteten Anwendung aus Ihrem IdP. Tragen Sie unter **Einstellungen des Identitätsdienstanbieters** die **Mandanten-ID** ein, wählen Sie die XML-Datei unter **Datei hochladen** aus und klicken Sie auf **Konfigurieren Sie**. Laden Sie dafür nicht die heruntergeladenen DocBits-SP-Metadaten hoch.
+5. **Testen Sie.** Prüfen Sie, ob sich ein Testbenutzer über den IdP bei DocBits anmelden kann. Testen Sie Single Logout nur, wenn sowohl Ihr IdP als auch DocBits es unterstützen und es auf beiden Seiten eingerichtet ist. Eine Abmeldung von DocBits meldet den Benutzer allein nicht von allen anderen verbundenen Anwendungen ab.
 
+## Empfehlungen
 
-DocBits zeigt Entity ID, SSO URL und SLO URL schreibgeschützt an. Kopieren Sie diese Werte oder verwenden Sie die SP-Metadaten, um die DocBits-Anwendung beim IdP einzurichten. Tragen Sie in diesen DocBits-Feldern keine Ersatzwerte ein. Die Entity ID identifiziert den Service-Provider. Verwenden Sie die angezeigten Endpunkte entsprechend den SAML-Anforderungen Ihres IdP.
+* **Halten Sie eine funktionierende Administrator-Anmeldung bereit**, während Sie SSO konfigurieren und testen, und testen Sie mit einem zugewiesenen Benutzer, bevor Sie alle umstellen.
+* **Beachten Sie den Ablauf von Zertifikat und Metadaten** bei Ihrem Identitätsanbieter. Wird das Zertifikat erneuert, exportieren Sie die neuen Metadaten und importieren Sie sie erneut unter „Einstellungen des Identitätsdienstanbieters“.
+* **Behandeln Sie Zertifikate und Metadaten vertraulich** und bewahren Sie sie dort auf, wo nur Administratoren sie erreichen.
+* **Dokumentieren Sie Änderungen** an den SSO-Einstellungen (wer, wann, welche Metadatendatei), damit Sie bei Bedarf zur vorherigen Konfiguration zurückkehren können.
 
-## SP-Zertifikat und Metadaten herunterladen
+## Verwandte Seiten
 
-
-
-Verwenden Sie Download Certificate und den Metadaten-Download in den Service-Provider-Einstellungen von DocBits. Diese Downloads beschreiben DocBits als SP. Stellen Sie dem IdP die SP-Metadaten und bei Bedarf das heruntergeladene SP-Zertifikat bereit. Dieses Zertifikat ist von den IdP-Metadaten zu unterscheiden, die Sie später in DocBits hochladen.
-
-## Identitätsanbieter konfigurieren
-
-
-
-1. Konfigurieren Sie DocBits beim IdP anhand der in DocBits angezeigten SP-Werte oder der heruntergeladenen SP-Metadaten.
-2. Verwenden Sie die DocBits Tenant ID, falls Ihr Anbieter sie benötigt. Prüfen Sie den Mandanten- und Anbieterkontext in den Identitätsanbieter-Einstellungen von DocBits.
-3. Beziehen Sie die SAML-XML-Metadaten der eingerichteten Anwendung vom IdP und laden Sie diese IdP-XML-Datei in DocBits hoch. Verwenden Sie dafür nicht die zuvor heruntergeladenen DocBits-SP-Metadaten.
-4. Speichern Sie die Konfiguration über die Aktion Configure/Save in den Identitätsanbieter-Einstellungen von DocBits.
-
-## Anmeldung und unterstützte Abmeldung testen
-
-Prüfen Sie, ob sich ein Benutzer über den eingerichteten IdP bei DocBits anmelden kann. Testen Sie Single Log-Out nur, wenn DocBits und der IdP es unterstützen und es auf beiden Seiten eingerichtet ist. Eine Abmeldung von DocBits garantiert allein keine Abmeldung von allen anderen verbundenen Anwendungen.
+* [Konfiguration des Identitätsdienstanbieters](../identity-service-provider-configuration.md)
+* [Häufige Probleme beheben](../troubleshooting-common-issues.md)

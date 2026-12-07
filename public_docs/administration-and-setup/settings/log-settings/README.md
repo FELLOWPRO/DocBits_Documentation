@@ -2,7 +2,19 @@
 
 <figure><img src="../../../.gitbook/assets/activity_logging-de.png" alt="Deutsche Protokollfilter für Zeitbereich, Schweregrad und Service"><figcaption><p>Deutsche Filter der Protokollansicht. Die technischen Schweregrade Debug, Info, Warning und Error bleiben unverändert.</p></figcaption></figure>
 
-Die Aktivitätsprotokollierung bietet eine Echtzeitsicht auf Systemereignisse über alle DocBits-Dienste hinweg. Verwenden Sie es, um die Verarbeitungsaktivität zu überwachen, Fehler zu beheben und das Systemverhalten zu prüfen.
+Die Aktivitätsprotokollierung bietet eine Echtzeitsicht auf Systemereignisse über alle DocBits-Dienste hinweg. Verwenden Sie sie, um die Verarbeitungsaktivität zu überwachen, Fehler zu beheben und das Systemverhalten zu prüfen. Typische Fragen, die sie beantwortet: Warum ist der Import oder Export eines Dokuments fehlgeschlagen? Welcher Dienst hat wann einen Fehler gemeldet?
+
+Öffnen Sie sie unter **Einstellungen → System & Administration → Aktivitätsprotokollierung**. Die Seite steht Administratoren zur Verfügung.
+
+## Verwandte Seiten
+
+| Seite | Was sie zeigt |
+|------|---------------|
+| [Analytics](analytics.md) | Diagramme und Kennzahlen zum System, erreichbar über das Banner auf dieser Seite. |
+| [Access Audit](access-audit.md) | Wer wann auf was zugegriffen hat. |
+| [Aufgabenverwaltung](task-management.md) | Geplante Hintergrundaufgaben und ihre Laufzeiten. |
+| [Datensynchronisation](data-synchronization.md) | Wann Stammdaten zuletzt synchronisiert wurden. |
+| [Volltextsuche-Einstellungen](fulltext-search-settings.md) | Was DocBits für die Suche indexiert. |
 
 ## Analysebanner
 
@@ -23,7 +35,7 @@ Oben auf der Seite verlinkt ein Banner auf das **Analyse-Dashboard** mit Diagram
 |--------|-------------|
 | **Zeitstempel** | Datum und Uhrzeit des Ereignisses. Sortierbar. |
 | **Schweregrad** | Farbig codiertes Badge: Info (blau), Warning (gelb), Error (rot), Debug (grau). |
-| **Service** | Der Dienst oder das Modul, das das Protokoll erzeugt hat (z. B. api, auth, api-service). |
+| **Service** | Der Dienst, der das Protokoll erzeugt hat (z. B. api, auth, ocr, export). |
 | **Nachricht** | Die vollständige Protokollmeldung mit Ereignisdetails. |
 
 Die Ergebnisse sind seitenweise aufgeteilt — navigieren Sie mit den Steuerelementen am unteren Rand durch die Seiten.
@@ -42,5 +54,5 @@ Wählen Sie das Kopiersymbol unten rechts in **Protokolldetails**, um den vollst
 |--------|-------------|
 | **Auto-refresh** | Schalter, um die Protokollansicht in regelmäßigen Abständen automatisch zu aktualisieren. |
 | **Refresh Now** | Die Protokolldaten manuell aktualisieren. |
-| **Export JSON** | Die aktuell gefilterten Protokolle als JSON-Datei exportieren. |
-| **Download Logs** | Die vollständigen Protokolldaten herunterladen. |
+| **Export JSON** | Die aktuell gefilterten Protokolle als JSON-Datei exportieren. Setzen Sie zuerst die Filter, um nur zu exportieren, was Sie benötigen. |
+| **Download Logs** | Die vollständigen Protokolldaten unabhängig von den Filtern herunterladen. |

@@ -12,7 +12,7 @@ Weil jede Integration ihren eigenen Key haben kann, können Sie einen abschalten
 
 ## Die API-Key-Verwaltung öffnen
 
-Gehen Sie zu **Einstellungen** und wählen Sie **Integration und SSO** unter **System & Verwaltung**.
+Gehen Sie zu **Einstellungen → System & Administration → Integration und SSO**.
 
 <figure><img src="../../../../.gitbook/assets/api-key-settings-overview-de.png" alt="Deutscher Abschnitt API-Schlüssel mit Schaltfläche API-Schlüssel erstellen"><figcaption><p>Deutscher Abschnitt API-Schlüssel mit Schaltfläche API-Schlüssel erstellen</p></figcaption></figure>
 
@@ -26,17 +26,17 @@ Der Abschnitt **API-Schlüssel** oben auf der Seite listet jeden Key auf, den Ih
 
 | Spalte | Was sie Ihnen sagt |
 | --- | --- |
-| **Schlüssel** | Die ersten Zeichen des Keys, gefolgt von `****`. Der Rest wird nach dem Erstellen nie wieder angezeigt — siehe [Einen API Key erstellen](#einen-api-key-erstellen). |
+| **Schlüssel** | Die ersten Zeichen des Keys, gefolgt von `****`. Das Kopiersymbol daneben kopiert dieses sichtbare Präfix, nicht den vollständigen Key. Der Rest wird nach dem Erstellen nie wieder angezeigt — siehe [Einen API Key erstellen](#einen-api-key-erstellen). |
 | **Name** | Der Name, den Sie dem Key gegeben haben, mit seiner Beschreibung darunter. |
-| **Läuft Ab** | Das Datum, an dem der Key aufhört zu funktionieren, oder **Nie**, wenn Sie keines gesetzt haben. |
-| **Zuletzt Verwendet** | Wann zuletzt eine Anfrage mit diesem Key eingegangen ist. **Nie verwendet** bedeutet, dass ihn noch kein System verwendet hat — nützlich, um Keys zu erkennen, die Sie gefahrlos entfernen können. |
+| **Läuft ab** | Das Datum, an dem der Key aufhört zu funktionieren, oder **Nie**, wenn Sie keines gesetzt haben. |
+| **Zuletzt verwendet** | Wann zuletzt eine Anfrage mit diesem Key eingegangen ist. **Nie verwendet** bedeutet, dass ihn noch kein System verwendet hat — nützlich, um Keys zu erkennen, die Sie gefahrlos entfernen können. |
 | **Status** | **aktiv** bedeutet, dass der Key funktioniert. Ein widerrufener Key ist dauerhaft abgeschaltet. |
-| **Aktionen** | Das Drei-Punkte-Menü, über das Sie den Key widerrufen können. |
+| **Aktionen** | Das Drei-Punkte-Menü: **Bearbeiten** ändert Name und Beschreibung, **Widerrufen** schaltet den Key dauerhaft ab, und **Löschen** entfernt einen bereits widerrufenen Key. |
 
 Wenn Sie mehr Keys haben, als auf eine Seite passen, verwenden Sie die Blätterelemente unten in der Liste.
 
 {% hint style="info" %}
-**Zuletzt Verwendet** ist der schnellste Weg, Keys zu finden, die niemand mehr braucht. Ein Key, der nie verwendet wurde oder seit Monaten nicht mehr, ist ein guter Kandidat zum Widerrufen.
+**Zuletzt verwendet** ist der schnellste Weg, Keys zu finden, die niemand mehr braucht. Ein Key, der nie verwendet wurde oder seit Monaten nicht mehr, ist ein guter Kandidat zum Widerrufen.
 {% endhint %}
 
 ## Einen API Key erstellen
@@ -52,10 +52,9 @@ Wenn Sie mehr Keys haben, als auf eine Seite passen, verwenden Sie die Blättere
 | **Beschreibung** | Optional. Platz für eine Notiz, wofür der Key da ist oder wer ihn eingerichtet hat. |
 | **Ablauf** | Wählen Sie ein Ablaufdatum oder belassen Sie es auf **Läuft nie ab**. Ein Ablaufdatum ist die sicherere Wahl: Der Key verabschiedet sich von selbst, falls die Integration einmal vergessen wird. |
 
-3. Klicken Sie auf **Erstellen**. Der vollständige neue Schlüssel wird einmalig angezeigt.
-
+3. Klicken Sie auf **Erstellen**. DocBits zeigt Ihnen den neuen Key einmalig in einem Dialog mit einem Kopiersymbol.
 4. Kopieren Sie den Key über das Kopiersymbol und fügen Sie ihn direkt in das System ein, das ihn verwenden wird, oder in Ihren Passwortmanager.
-5. Bestätigen Sie, dass Sie den Schlüssel kopiert und sicher gespeichert haben, und schließen Sie den Dialog.
+5. Aktivieren Sie **Ich habe diesen Schlüssel kopiert und gespeichert** und klicken Sie auf **Fertig**.
 
 {% hint style="danger" %}
 **Der vollständige Key wird nur ein einziges Mal angezeigt.** DocBits speichert einen Einweg-Hash des Schlüssels und ein kurzes Präfix zur Identifizierung. Weder Ihre Administratoren noch der DocBits-Support können den ursprünglichen vollständigen Schlüssel aus diesem Hash abrufen. Wenn Sie ihn verlieren, widerrufen Sie ihn und erstellen Sie einen neuen.
@@ -63,4 +62,10 @@ Wenn Sie mehr Keys haben, als auf eine Seite passen, verwenden Sie die Blättere
 
 Behandeln Sie den Key wie ein Passwort. Wer ihn hat, kann mit den Dokumenten und Daten Ihrer Organisation arbeiten.
 
-Siehe [Sichere Speicherung von Zugangsdaten](../../../../security/secure-storage-of-credentials.md).
+Informationen zu Passwort-Hashing, TLS, Sichtbarkeit für Anbieter und zum Unterschied zwischen DocBits-Keys und Zugangsdaten für angebundene Systeme finden Sie unter [Sichere Speicherung von Zugangsdaten](../../../../security/secure-storage-of-credentials.md).
+
+## Einen Key widerrufen oder löschen
+
+* **Widerrufen** Sie einen Key, sobald er offengelegt wurde oder die Integration eingestellt wird. DocBits bittet um Bestätigung und warnt, dass *diese Aktion nicht rückgängig gemacht werden kann*; der Key funktioniert sofort nicht mehr.
+* **Löschen** ist nur für Keys möglich, die bereits widerrufen wurden. Es entfernt den Key dauerhaft aus der Liste und lässt sich nicht rückgängig machen.
+* Erstellen Sie nach dem Widerrufen eines Keys einen neuen und aktualisieren Sie die Integration, die ihn verwendet hat. Verwenden Sie einen Key pro System und ersetzen Sie Keys regelmäßig, indem Sie zuerst den neuen Key erstellen und danach den alten widerrufen.

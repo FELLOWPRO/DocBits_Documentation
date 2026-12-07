@@ -4,6 +4,10 @@
 DocBits-Herkunftseinstellung: länderspezifische Standards für Datums- und Zahlenformate
 {% endembed %}
 
+{% hint style="info" %}
+Diese Seite beschreibt den herkunftsbasierten Builder. Er wird für Dokumenttypen verwendet, bei denen **Layouts verwalten** ausgeschaltet ist: Der Link **Layouts** auf der Karte des Dokumenttyps öffnet **Layouts & Selection Rules**, und die Layouts öffnen sich in diesem Builder mit einer Herkunftsauswahl oben links. Ist **Layouts verwalten** eingeschaltet, wählen Auswahlregeln das Layout, und die Herkunft ist nur eine Bedingung unter vielen; siehe [Layout-Auswahlregeln](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 DocBits passt Dokumentlayouts hervorragend an ihre geografische Herkunft an und standardisiert gleichzeitig Elemente wie Währungsformate anhand der Browser-Einstellungen des Benutzers. Sehen wir uns an, wie Sie mit dem Layout Builder Layouts für unterschiedliche Herkunftsländer anpassen können, zum Beispiel für die USA und Deutschland.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-de.png" alt="Layout-Builder mit deutschen Bedienelementen."><figcaption><p>Layout-Builder mit deutschen Bedienelementen.</p></figcaption></figure>
@@ -20,7 +24,7 @@ DocBits passt Dokumentlayouts hervorragend an ihre geografische Herkunft an und 
 
 ## **Den Layout Builder verwenden**
 
-* Origin Layout auswählen: Wählen Sie im Layout Builder das Basislayout, das der Herkunft des Dokuments entspricht.
+* Origin Layout auswählen: Wählen Sie im Layout Builder die Herkunft in der Auswahl oben links. Damit wird das Layout dieser Herkunft geladen; gibt es noch keines, legt DocBits es an. Haben Sie ungespeicherte Änderungen, fragt DocBits zuerst nach.
 * Felder anpassen: Passen Sie das Layout an, indem Sie Felder hinzufügen oder entfernen. Nehmen Sie zum Beispiel für ein US-Layout das Feld „City Tax“ auf.
 * Anwenden und testen: Wenden Sie das angepasste Layout auf Ihre Dokumente an und testen Sie es, um die Korrektheit sicherzustellen.
 
@@ -34,7 +38,7 @@ DocBits passt Dokumentlayouts hervorragend an ihre geografische Herkunft an und 
 
 ## Standardlayout auf mehrere Herkunftsländer anwenden
 
-Wenn Sie das Standardlayout auf mehrere Herkunftsländer anwenden möchten, klicken Sie auf **Standardlayout auf die Herkunft anwenden**.
+Wenn Sie das Standardlayout auf mehrere Herkunftsländer anwenden möchten, wählen Sie in der Kopfzeile des Builders das Symbol **Standardlayout auf die Herkunft anwenden**.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-de.png" alt="Herkunftsauswahl im Layout-Builder; Herkunftscodes bleiben unverändert."><figcaption><p>Herkunftsauswahl im Layout-Builder; Herkunftscodes bleiben unverändert.</p></figcaption></figure>
 

@@ -5,9 +5,7 @@ Mit einer API-Anfrage kann ein anderes Programm Informationen in DocBits lesen o
 ## Bevor Sie eine Anfrage senden
 
 1. Bitten Sie einen Organisationsadministrator um Zugriff und [erstellen Sie einen API-Schlüssel](api-key-management.md) für die Integration. Bewahren Sie den Schlüssel in einem Secret Store auf; legen Sie ihn nicht in einem Screenshot, Dokument oder einer Quelldatei ab.
-2. Öffnen Sie die [aktuelle API-Referenz der Sandbox](https://sandbox.api.docbits.com/docs). Sie listet die verfügbaren Operationen, erforderlichen Werte und Beispielantworten für diese Umgebung auf. Verwenden Sie die Referenz Ihrer eigenen Umgebung, wenn Sie die Sandbox verlassen.
-
-<figure><img src="../../../../.gitbook/assets/dbdc-20-api-key-context-de-20261031-readable.png" alt="Deutscher DocBits-Bereich API-Schlüssel mit der Schaltfläche API-Schlüssel erstellen; keine Schlüsselwerte sichtbar"><figcaption><p>Aktuelle deutsche Dev-Ansicht des API-Schlüsselbereichs. Das Bild enthält keine Schlüsselwerte.</p></figcaption></figure>
+2. Öffnen Sie die [aktuelle API-Referenz der Sandbox](https://sandbox.api.docbits.com/docs). Sie listet die verfügbaren Operationen, erforderlichen Werte und Beispielantworten für diese Umgebung auf. Ihre eigene Umgebung hat eine eigene API-Adresse und Referenz. Fragen Sie Ihren DocBits-Administrator oder den Support nach der Adresse Ihrer Umgebung (zum Beispiel für Produktion oder die US-Region), bevor Sie die Sandbox verlassen.
 
 ## Beispiel: Dokumenttypen lesen
 
@@ -21,10 +19,8 @@ curl --fail-with-body \
   "https://sandbox.api.docbits.com/sandbox-api/document_type/get_document_types"
 ```
 
-Eine erfolgreiche Antwort enthält `success: true` und eine `data`-Liste mit Dokumenttypen. Eine Antwort `401` bedeutet, dass die Anfrage nicht authentifiziert war; prüfen Sie den Schlüssel und die Umgebung, bevor Sie es erneut versuchen. Die obige URL gilt nur für die Sandbox.
+Eine erfolgreiche Antwort enthält `success: true` und eine `data`-Liste mit Dokumenttypen, zum Beispiel `{"success": true, "data": [ ... ]}`. Eine Antwort `401` bedeutet, dass die Anfrage nicht authentifiziert war; prüfen Sie den Schlüssel und die Umgebung, bevor Sie es erneut versuchen. Die obige URL gilt nur für die Sandbox.
 
 ## Die nächste Operation finden
 
-Suchen Sie in der API-Referenz nach dem, was Sie tun möchten, lesen Sie die Beschreibung und die erforderlichen Felder der Operation und prüfen Sie, ob sie `GET`, `POST` oder eine andere Methode verwendet. Verwenden Sie die Beispielantwort der Referenz, um das Ergebnis zu bestätigen. Eine Anleitung für Postman finden Sie unter [Postman für DocBits](../../../../advanced-functions-and-tools/postman-for-docbits/README.md); prüfen Sie die dortigen älteren Beispiel-URLs anhand der aktuellen API-Referenz, bevor Sie eine Anfrage senden.
-
-Die vier älteren Bilder auf dieser Seite beschrieben allgemeine APIs für OCR, NLP, Dateikonvertierung und Dokumentenmanagement, ohne verifizierte DocBits-Endpunkte zu zeigen. Sie wurden entfernt; als ausführbares Beispiel wird nur die oben dokumentierte DocBits-Operation gezeigt.
+Suchen Sie in der API-Referenz nach dem, was Sie tun möchten, lesen Sie die Beschreibung und die erforderlichen Felder der Operation und prüfen Sie, ob sie `GET`, `POST` oder eine andere Methode verwendet. Verwenden Sie die Beispielantwort der Referenz, um das Ergebnis zu bestätigen. Eine Anleitung für Postman finden Sie unter [Postman für DocBits](../../../../advanced-functions-and-tools/postman-for-docbits/README.md).

@@ -43,7 +43,7 @@ Die Workflow-Karte "Assigned User Condition" ist ein wichtiges Werkzeug für die
 
 **Verwendungszweck:** Fahren Sie nur fort, wenn ein Dokument einem zugelassenen Prüfer zugewiesen wird.
 
-**Konfiguration:** Wählen Sie einen der konfigurierten Demo-Benutzer `Demo Reviewer A` und `Demo Reviewer B` aus.
+**Konfiguration:** Wählen Sie den Operator **IS** und die konfigurierten Demo-Benutzer `Demo Reviewer A` und `Demo Reviewer B`.
 
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein Dokument, das `Demo Reviewer B` zugewiesen ist, besteht; ein einem anderen Benutzer zugewiesener Fehler schlägt fehl.
 

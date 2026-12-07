@@ -118,7 +118,7 @@ Die Ausführungsreihenfolge ist wichtig, wenn mehrere Workflows dasselbe Dokumen
 
 **Standard Workflow**
 
-Für eine lineare Regel verwende ich Standard Workflow. Wenn legt den Auslöser fest, Und ergänzt Bedingungen, Dann führt Aktionen aus. Die Kartenbibliothek enthält die verfügbaren Bausteine.
+Für eine lineare Regel verwende ich Standard Workflow. **Wenn** legt den Auslöser fest, **Und** ergänzt Bedingungen, **Dann** führt Aktionen aus. Die Kartenbibliothek enthält die verfügbaren Bausteine.
 
 **Advanced Workflow**
 

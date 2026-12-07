@@ -1,92 +1,29 @@
 ---
-description: DocBits mit Ihrem Microsoft-Login nutzen, ohne ein (separates) Passwort zu verwenden
+description: Melden Sie sich über SAML-Single-Sign-On mit Microsoft Entra ID bei DocBits an.
 ---
 
-# Azure SSO
+# Microsoft Entra SSO
 
-### SAML SSO in Azure AD erstellen
+Verwenden Sie diese Anleitung, wenn sich Benutzer Ihrer Organisation über Microsoft Entra ID bei DocBits anmelden sollen. Sie benötigen einen Administrator sowohl für DocBits als auch für den Microsoft-Entra-Mandanten. Testen Sie mit einem zugewiesenen Benutzer, bevor Sie die Anmeldung für alle ändern.
 
-Führen Sie die folgenden Schritte aus, um SAML SSO in Azure AD hinzuzufügen:
+## 1. Die Service-Provider-Angaben von DocBits abrufen
 
-*   Wechseln Sie in Azure zu Ihrer \`Azure Active Directory\`-Konsole
+Öffnen Sie in DocBits **Einstellungen → System & Administration → Integration und SSO**. Wählen Sie unter **SSO-Dienstanbieter-Einstellungen** **Metadaten herunterladen**, um die XML-Metadaten des Service-Providers zu erhalten. Sie enthalten die Entitäts-ID, die URL des Assertion Consumer Service (ACS) und die URL für Single Logout, die für die Entra-Konfiguration benötigt werden. **Zertifikat herunterladen** liefert das DocBits-Zertifikat, falls Ihr Identitätsanbieter danach fragt. Verwenden Sie die Datei aus Ihrer eigenen Organisation und Umgebung; das Bild blendet organisationsspezifische Werte aus.
 
-    ![Startseite des Azure-Portals mit Azure Active Directory in den Favoriten der linken Navigation](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_1.png)
-* Klicken Sie im linken Bereich auf \`Enterprise applications\`
+Die Kopierschaltflächen neben **Entitäts-ID**, **SSO URL** und **SLO URL** kopieren die angezeigten Werte. Vergleichen Sie vor der Verwendung jede vollständige Adresse mit der heruntergeladenen XML. Weicht ein Wert ab, verwenden Sie den entsprechenden Metadatenwert und melden Sie die Abweichung. Behalten Sie Schema, Host und Pfad vollständig bei, einschließlich eines etwaigen Pfadpräfixes.
 
-![Linke Navigation von Azure Active Directory mit der Gruppe Verwalten und dem Eintrag Unternehmensanwendungen](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_2.png)
+<figure><img src="../../../../../../.gitbook/assets/s50-dbdc-182-infor-v2-sso-settings-de.png" alt="DocBits-Einstellungen Integration und SSO mit Entitäts-ID, SSO- und SLO-URLs, Metadaten-Download, Mandanten-ID, Dateiimport und Konfigurieren"><figcaption><p>DocBits-SSO-Einstellungen in der deutschen Oberfläche: Prüfen Sie oben die Werte des Service-Providers oder laden Sie seine Metadaten und sein Zertifikat herunter; wählen Sie unten die XML des Identitätsanbieters aus und konfigurieren Sie sie. Organisationsspezifische Werte sind ausgeblendet.</p></figcaption></figure>
 
-* Klicken Sie auf \`+ New application
+## 2. Die Microsoft-Entra-Anwendung erstellen
 
-<figure><img src="../../../../../../.gitbook/assets/image (213).png" alt="Seite Unternehmensanwendungen in Azure Active Directory mit der Liste Alle Anwendungen und der Schaltfläche Neue Anwendung"><figcaption></figcaption></figure>
+Erstellen Sie im [Microsoft Entra Admin Center](https://entra.microsoft.com/) eine **Unternehmensanwendung** über **Neue Anwendung → Eigene Anwendung erstellen** und die Option für Anwendungen außerhalb des Katalogs. Öffnen Sie **Einmaliges Anmelden → SAML**. Verwenden Sie in der **Grundlegenden SAML-Konfiguration** die Entitäts-ID aus den DocBits-Metadaten (`EntityDescriptor` → `entityID`) als Microsoft-**Bezeichner (Entitäts-ID)**. Verwenden Sie die ACS-Adresse (`AssertionConsumerService` → `Location`) als **Antwort-URL (ACS-URL)**. Setzen Sie die Abmelde-URL aus `SingleLogoutService` → `Location`, falls Ihre Konfiguration sie erfordert. Klären Sie eine zusätzliche Anmelde-URL und Anforderungen an Claims mit Ihrem Identitätsadministrator.
 
-* Klicken Sie auf \`+ Create your own application\`
+Weisen Sie unter **Benutzer und Gruppen** einen Testbenutzer oder eine Testgruppe zu. Die [aktuelle Microsoft-Anleitung zur SAML-Einrichtung und Benutzerzuweisung](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso) zeigt die Schritte im Entra-Portal und erklärt diese Felder. Die Screenshots des Entra-Portals pflegt Microsoft.
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (215).png" alt="Dialog Azure AD-Katalog durchsuchen mit den Schaltflächen Eigene Anwendung erstellen und Neue Kataloganwendung anfordern sowie dem Suchfeld Anwendung suchen"><figcaption></figcaption></figure></div>
+## 3. Microsoft-Metadaten in DocBits importieren
 
-* Geben Sie einen Namen für Ihre Anwendung ein. Behalten Sie die übrigen Standardauswahlen bei.
+Laden Sie in der SAML-Einrichtung der Entra-Anwendung die **Verbundmetadaten-XML (Federation Metadata XML)** herunter. Microsoft dokumentiert diese Datei in seiner [Anleitung zu Verbundmetadaten](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso-rpsts#download-metadata-and-certificates-from-microsoft-entra). Kehren Sie in DocBits zu **Einstellungen → System & Administration → Integration und SSO → Einstellungen des Identitätsdienstanbieters** zurück. Tragen Sie die Microsoft-**Mandanten-ID** ein. Wählen Sie in der Zeile **Datei hochladen** mit **Import** die Federation-Metadata-XML-Datei aus und wählen Sie dann **Konfigurieren Sie**, um sie hochzuladen und zu speichern. Wählen Sie die XML-Datei aus, bevor Sie **Konfigurieren Sie** wählen; eine Mandanten-ID allein genügt nicht. Halten Sie beim Testen von SSO eine funktionierende Administrator-Anmeldung bereit.
 
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_5.png" alt="Dialog Eigene Anwendung erstellen mit dem Namen MyApplication und der gewählten Option Eine andere Anwendung integrieren, die Sie nicht im Katalog finden"><figcaption></figcaption></figure>
+## 4. Die Anmeldung testen
 
-* Klicken Sie auf \`Create\`
-
-### Benutzer der SSO-Konfiguration zuweisen
-
-Weisen Sie als Nächstes der SSO-Konfiguration Benutzer oder Gruppen zu.
-
-**Wichtig**: Sie sollten bereits Benutzer und Gruppen in Azure AD erstellt haben. Falls Sie noch keine Benutzer oder Gruppen haben, erstellen Sie diese jetzt, bevor Sie fortfahren.
-
-* Klicken Sie unter \`Getting Started\` auf \`Assign Users and Groups\`.
-* Klicken Sie auf \`+ Add user\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_6.png" alt="Seite Benutzer und Gruppen der Anwendung MyApplication mit den Schaltflächen Benutzer hinzufügen, Bearbeiten, Entfernen und Aktualisieren und der Meldung Keine Anwendungszuweisungen gefunden" width="563"><figcaption></figcaption></figure>
-
-* Wählen Sie die Benutzer und Gruppen aus, die Sie dieser SSO-Konfiguration zuweisen möchten. Diese Benutzer können sich in DocBits (mit SSO) authentifizieren.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_7.png" alt="Auswahlbereich für Benutzer mit mehreren aufgelisteten Benutzern und dem Abschnitt Ausgewählt"><figcaption></figcaption></figure>
-
-* Klicken Sie auf \`Select\`
-* Wenn Sie mit Ihrer Auswahl zufrieden sind, klicken Sie auf \`Assign\`
-
-![Dialog Zuweisung hinzufügen des Mandanten chimdustries mit der Meldung 2 Benutzer ausgewählt und 2 Gruppen ausgewählt](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_8.png)
-
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (216).png" alt="Schaltfläche Zuweisen mit grünem Rahmen im Zuweisungsdialog von Azure Active Directory"><figcaption></figcaption></figure></div>
-
-* Wechseln Sie zur Listenansicht \`Groups\` und suchen Sie die zugewiesenen Gruppen.
-
-### SSO in Azure einrichten
-
-Als Nächstes müssen Sie die Einrichtung von Single Sign-On in Azure abschließen.\\
-
-* Klicken Sie im linken Bereich auf \`Single sign-on\`
-
-![Linke Navigation der Unternehmensanwendung MyApplication mit dem Eintrag Einmaliges Anmelden](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_10.png)
-
-* Klicken Sie auf \`SAML\`
-
-![Seite Einmaliges Anmelden mit der Kachel SAML und dem Text Sichere und zuverlässige Authentifizierung für Anwendungen über das SAML-Protokoll](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_11.png)
-
-* Klicken Sie auf \`Upload metadata file\`
-
-![Seite SAML-basierte Anmeldung mit den Links Metadatendatei hochladen und Einmaliges Anmelden einrichten](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_12.png)
-
-* Laden Sie die DocBits-Datei **metadata.xml** hoch. Sie finden sie im Menü Settings unter **Integration** im Bereich **SSO Service Provider Settings** Ihres DocBits-Kontos.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_Metadata-1024x216.png" alt="SSO-Dienstanbietereinstellungen in DocBits mit der Entitäts-ID, der SLO-URI und der SSO-URI sowie den Schaltflächen Zertifikat herunterladen und Metadaten herunterladen"><figcaption></figcaption></figure>
-
-* Bearbeiten Sie die \`Basic SAML Configuration\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.png" alt="Seite Einmaliges Anmelden mit SAML einrichten mit dem Abschnitt Grundlegende SAML-Konfiguration und den Feldern Bezeichner Entitäts-ID, Antwort-URL, Anmelde-URL, Relay-Status und Abmelde-URL"><figcaption></figcaption></figure>
-
-* Prüfen Sie, ob \`Entity ID\`, \`ACS URL\`, \`Sign on URL\` und \`Logout URL\` richtig befüllt sind.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.1.png" alt="Grundlegende SAML-Konfiguration in Azure mit den Beschreibungstexten, dem Bezeichner Entitäts-ID auf die SAML-Metadaten-URL des Mandanten und der Antwort-URL als Assertion Consumer Service URL"><figcaption></figcaption></figure>
-
-* Laden Sie die neu erzeugte **Federation Metadata XML** herunter.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_14.png" alt="Abschnitt SAML-Signaturzertifikat mit dem Status Aktiv, dem Fingerabdruck, dem Ablaufdatum, der Benachrichtigungs-E-Mail und den Download-Links Zertifikat Rohdaten und Verbundmetadaten-XML"><figcaption></figcaption></figure>
-
-* Laden Sie die Datei FederationMetadata.xml in den **Identity Service Provider Settings** Ihres DocBits-Kontos hoch, die Sie im Menü Settings unter **Integration** finden.
-
-\\
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_15-1024x204.png" alt="Einstellungen des Identitätsdienstanbieters in DocBits mit der Mandanten-ID, den Schaltflächen Datei hochladen und Importieren und dem Eintrag für die vorhandene Datei"><figcaption></figcaption></figure>
+Bitten Sie den zugewiesenen Testbenutzer, eine neue Browsersitzung zu starten und sich über das konfigurierte Microsoft-Konto anzumelden. Prüfen Sie, ob der Benutzer in der vorgesehenen DocBits-Organisation landet und den erwarteten Zugriff hat. Schlägt die Anmeldung fehl, vergleichen Sie Entitäts-ID, ACS-URL, Mandant, Zuweisungen, Claims und Metadaten in beiden Systemen, bevor Sie die Konfiguration ändern.

@@ -1,60 +1,23 @@
 # Integration und SSO
 
-<figure><img src="../../../../.gitbook/assets/integration_sso-de.png" alt="Integration & SSO"><figcaption><p>SSO-Einstellungen in der deutschen Oberfläche. Organisationskennungen und Eingabewerte sind ausgeblendet.</p></figcaption></figure>
+Auf der Seite **Integration und SSO** lassen Administratoren andere Systeme und Identitätsanbieter mit DocBits verbinden: **API-Schlüssel** geben Skripten, Ihrem ERP oder Partneranwendungen Zugriff, ohne dass sich ein Benutzer anmeldet, und **Single Sign-On (SSO)** lässt Ihre Benutzer sich mit dem Firmenlogin anmelden. Sie öffnen sie unter **Einstellungen → System & Administration → Integration und SSO**.
 
-Auf der Seite Integration & SSO verwalten Sie API-Schlüssel für den programmatischen Zugriff, Organisations-IDs und die Konfiguration von Single Sign-On (SSO).
+<figure><img src="../../../../.gitbook/assets/integration_sso-de.png" alt="Seite Integration und SSO mit den Abschnitten API-Schlüssel, ID, SSO-Dienstanbieter-Einstellungen und Einstellungen des Identitätsdienstanbieters"><figcaption><p>SSO-Einstellungen in der deutschen Oberfläche. Organisationskennungen und Eingabewerte sind ausgeblendet.</p></figcaption></figure>
 
-## API-Schlüssel
-
-Verwalten Sie API-Schlüssel, die für den programmatischen Zugriff auf DocBits verwendet werden.
-
-| Spalte | Beschreibung |
-|--------|-------------|
-| **Schlüssel** | Der maskierte Wert des API-Schlüssels. Klicken Sie auf das Kopiersymbol, um den vollständigen Schlüssel zu kopieren. |
-| **Name** | Ein aussagekräftiger Name für den Schlüssel. |
-| **Läuft Ab** | Ablaufdatum (oder „Never“). |
-| **Zuletzt Verwendet** | Wann der Schlüssel zuletzt verwendet wurde. |
-| **Status** | Active oder Inactive. |
-| **Aktionen** | Drei-Punkte-Menü zum Widerrufen oder Löschen. |
-
-Klicken Sie auf **+ API-Schlüssel erstellen**, um einen neuen Schlüssel zu erzeugen.
+| Abschnitt auf der Seite | Wofür er dient | Details |
+|---|---|---|
+| **API-Schlüssel** | Die Schlüssel erstellen, benennen, bearbeiten, widerrufen und löschen, mit denen andere Systeme die DocBits-API aufrufen | [API-Schlüssel verwalten](api-key-management.md), [API-Aufrufe und Beispiele](api-calls-and-examples.md) |
+| **ID** | Zeigt Ihre **Org-ID** und die **Unterorganisations-ID** der Unterorganisation, in der Sie arbeiten. Sie benötigen sie, wenn Sie den Support kontaktieren oder wenn eine Integration nach Ihrer Organisation fragt | siehe unten |
+| **SSO-Dienstanbieter-Einstellungen** | Die DocBits-Werte (Entitäts-ID, SSO URL, SLO URL, Zertifikat, Metadaten), die Sie Ihrem Identitätsanbieter geben. Für Administratoren sichtbar | [Single Sign-On (SSO) konfigurieren](configuring-single-sign-on-sso/README.md) |
+| **Einstellungen des Identitätsdienstanbieters** | Hier tragen Sie die Mandanten-ID ein und laden die Metadaten-XML Ihres Identitätsanbieters hoch. Für Administratoren sichtbar | [Konfiguration des Identitätsdienstanbieters](identity-service-provider-configuration.md) |
 
 ## ID
-
-Zeigt die Kennungen Ihrer Organisation:
 
 | Feld | Beschreibung |
 |-------|-------------|
 | **Org-ID** | Die eindeutige Kennung Ihrer Organisation. |
-| **Unterorganisations-ID** | Die ID der aktuell ausgewählten Unterorganisation. |
+| **Unterorganisations-ID** | Die ID der aktuell ausgewählten Unterorganisation. Sie ändert sich, wenn Sie die Unterorganisation wechseln. |
 
-## SSO-Dienstanbieter-Einstellungen
+## Eine Integration planen
 
-DocBits-SSO-Konfigurationswerte, die Sie beim Einrichten Ihres Identity Providers benötigen:
-
-| Feld | Beschreibung |
-|-------|-------------|
-| **Entitäts-ID** | Die SAML-Metadaten-URL für DocBits. |
-| **SLO URL** | URL für Single Logout. |
-| **SSO URL** | URL des Assertion Consumer Service. |
-
-Außerdem können Sie für Ihre IdP-Konfiguration **Zertifikat herunterladen** und **Metadaten herunterladen** verwenden.
-
-## Einstellungen des Identitätsdienstanbieters
-
-Konfigurieren Sie Ihren externen Identity Provider (IdP):
-
-| Feld | Beschreibung |
-|-------|-------------|
-| **Mandanten-ID** | Die Mandantenkennung Ihres IdP. |
-| **Datei hochladen** | Laden Sie die Metadaten-XML-Datei Ihres IdP hoch. |
-
-Klicken Sie auf **Konfigurieren Sie**, um Ihre IdP-Einstellungen zu speichern.
-
-* **Höhere Effizienz:** Die Integration mit anderen Tools und Diensten kann Arbeitsabläufe straffen und die Effizienz steigern. Beispielsweise können Dokumente automatisch zwischen Docbits und einem CRM-System ausgetauscht werden, was manuelle Eingaben reduziert und die Produktivität erhöht
-* **Datenkonsistenz:** Die Integration ermöglicht den nahtlosen Datenaustausch zwischen verschiedenen Systemen und verbessert so Konsistenz und Genauigkeit der Daten. Das vermeidet Inkonsistenzen oder doppelte Dateneingaben, die zu Fehlern führen könnten.
-* **Aktualisierungen in Echtzeit**: Die Integration ermöglicht Aktualisierungen in Echtzeit zwischen verschiedenen Plattformen, sodass Benutzer stets die neuesten Informationen haben. Das ist besonders wichtig für kritische Geschäftsprozesse, die Informationen in Echtzeit erfordern.
-* **Automatisierung von Aufgaben:** Die Integration ermöglicht es, Routineaufgaben zu automatisieren und so Zeit und Ressourcen zu sparen. Beispielsweise können Benachrichtigungen automatisch ausgelöst werden, wenn in einem anderen System ein bestimmtes Ereignis eintritt, ohne dass ein manueller Eingriff nötig ist.
-* **Verbesserte Benutzererfahrung:** Eine gut konfigurierte Integration sorgt für eine nahtlose Benutzererfahrung, da Benutzer nicht zwischen verschiedenen Systemen wechseln müssen, um auf relevante Informationen zuzugreifen. Das steigert die Zufriedenheit der Benutzer und trägt zur Effizienz bei.
-
-Legen Sie vor der Einrichtung fest, welche Systeme Daten austauschen sollen und welche Abläufe Sie automatisieren möchten. Planen, konfigurieren und überwachen Sie die Integration anhand dieser Anforderungen.
+Bevor Sie eine Integration konfigurieren, legen Sie fest, welche Systeme Daten austauschen sollen und welche Abläufe Sie automatisieren möchten. Verwenden Sie einen API-Schlüssel pro System, damit Sie einen abschalten können, ohne die anderen zu stören. Siehe [Häufige Probleme beheben](troubleshooting-common-issues.md).

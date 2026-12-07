@@ -40,7 +40,7 @@ Les valeurs et les options affichées dans les captures illustrent la configurat
 
     Vous pouvez aussi changer de version si les résultats ne correspondent pas à vos attentes ou pendant l’analyse de la qualité de l’OCR. Survolez l’icône d’aide à côté de **Version AI OCR** pour afficher une courte explication dans l’application.
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-fr.png" alt="Paramètres généraux de l’OCR : E-Texte, redressement DESKEW et version du moteur AI OCR."><figcaption><p>Paramètres généraux de l’OCR : E-Texte, redressement DESKEW et version du moteur AI OCR.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-fr.png" alt="Paramètres généraux de l’OCR avec la liste de la version AI OCR ouverte : 1_2, 2_0, 2_1, Nexus et Nexus Classic"><figcaption><p>Paramètres généraux de l’OCR avec la liste de la version AI OCR ouverte : 1_2, 2_0, 2_1, Nexus et Nexus Classic</p></figcaption></figure>
 
 ## Paramètres OCR pour les tableaux
 

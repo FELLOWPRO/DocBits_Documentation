@@ -2,13 +2,13 @@
 
 The checkbox flags control required values, editability and visibility. Use AI is configured separately in its three-state dropdown below.
 
-Everything except the title is changed directly in the list; there is no edit dialog.
+Flags and Use AI are changed directly in the list. The title is edited in place or in the *Update translation key* dialog (see below).
 
-**Where:** Settings → Document Processing → Document Types → Table Columns
+**Where:** Settings → Document Processing → Document Types → card of the document type → **Tables** link (administrators only)
 
 ## Switching a flag
 
-Tick or untick the checkbox in the row. The change is saved immediately (*Successfully saved*).
+Tick or untick the checkbox in the row. The change is saved immediately; no confirmation message appears.
 
 | Flag | On | Off |
 |---|---|---|
@@ -23,7 +23,12 @@ Flags take effect on documents uploaded or restarted **after** the change. Open 
 
 ## Renaming the title
 
-Click the translate icon in the *Actions* column (*Update translation key*), enter the new label and confirm. The info icon next to it shows which label is currently in effect and where it comes from. Only the label changes; the technical *Column name* stays the same, so scripts, export mappings and trained rules keep working.
+There are two ways:
+
+* Click the title in the list, change the text in the *Update title* popup and press Enter.
+* Click the translate icon in the *Actions* column to open the *Update translation key* dialog. It shows the *Column name* (read-only), the *Title* and the *Translation Key* (read-only, with an **Auto-Generate** button), and the buttons **Back** and **Update**. A confirmation message appears after **Update**.
+
+The info icon next to it shows which label is currently in effect and where it comes from. Only the label changes; the technical *Column name* stays the same, so scripts, export mappings and trained rules keep working.
 
 ## Changing the type or the table
 
@@ -34,7 +39,7 @@ Not possible. Hide the column (or delete it if it is your own) and add a new one
 The delete action is only offered for columns your organization created. Default columns cannot be deleted; hide them instead.
 
 1. Open the three-dot menu in the *Actions* column and choose **Delete**. The entry is missing for default columns.
-2. Confirm.
+2. The column is deleted immediately. There is no confirmation dialog, so check the row before you click.
 
 What happens:
 
@@ -45,11 +50,11 @@ What happens:
 
 ## Undoing a deletion
 
-A deleted column cannot be restored from the list. Add it again with the same title: the technical name is derived from the title, so a column created with the same title gets the same *Column name* and existing mappings match again.
+A deleted column cannot be restored from the list. You can add it again with the same title: the technical name is derived from the title, so the new column gets the same *Column name*. Check afterwards that mappings and scripts work as expected.
 
 ## Use AI: Default, Yes or No
 
-Open [Table Columns](README.md) for the correct document type and table. **Use AI** is a three-state dropdown, not a checkbox. Changes save immediately.
+Open [Table columns](README.md) for the correct document type and table. **Use AI** is a three-state dropdown, not a checkbox. Changes save immediately.
 
 | Choice in the current menu | Meaning for the base schema |
 | --- | --- |

@@ -6,7 +6,7 @@ The line-item checks (*quantity × unit price = line total*) and PO matching loo
 
 ## Hide, don't delete
 
-Default columns you do not need are hidden, not deleted; they cannot be deleted anyway. For your own columns, hiding is also the safer choice while you are not sure whether a script or an export mapping still references the column.
+Default columns you do not need are hidden, not deleted; they cannot be deleted anyway. For your own columns, hiding is also the safer choice, because deleting has no confirmation dialog. Hide the column while you are not sure whether a script or an export mapping still references it.
 
 ## Mark as required only what blocks export
 

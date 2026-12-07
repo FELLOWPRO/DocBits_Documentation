@@ -16,6 +16,8 @@ When the check fails, DocBits marks the field or cell on the **validation screen
 
 Rules are defined per **document type** and run on every document of that type: during processing and every time the document is saved.
 
+Everyone who can open the settings can read the rules and test them. Creating, editing, activating, importing and deleting rules requires an **organization administrator**; other users get an "organization administrator required" error.
+
 ### Problems they solve
 
 | Business requirement                                         | Without custom rules                   | With a custom rule                                                                                |
@@ -44,7 +46,7 @@ From now on the card of the document type also shows a **Validation Rules** link
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>The links on the document type card</p></figcaption></figure>
 
 {% hint style="warning" %}
-**The toggle replaces the built-in amount checks.** While custom validation rules are on for a document type, the hard-coded checks "total amount = net amount + tax amount" and the line amount / discount checks are **not** run for it; the configurable rules take their place. Recreate the checks you rely on as rules (see the [recipes](custom-validation-rules.md#recipes)) before you switch it on. Turning the toggle off restores the built-in checks. All other field validations (required fields, formats, master data) keep running.
+**The toggle changes how the amount checks run.** While custom validation rules are on for a document type, the amount checks are carried out by rules: the totals check ("total amount = net amount + tax amount") comes back as an **active system default rule** (`totals_sum_check_us` / `totals_sum_check_eu`), so you do not need to recreate it. The line amount / discount checks (`line_total_math*`) are system defaults that are **inactive** by default; activate the one that fits your documents if you rely on it. See [System default rules](custom-validation-rules.md#system-default-rules-catalog). All other field validations (required fields, formats, master data) keep running.
 {% endhint %}
 
 ## The rule list
@@ -53,7 +55,9 @@ From now on the card of the document type also shows a **Validation Rules** link
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list.png" alt="Custom validation rule management with configuration names hidden."><figcaption><p>Custom validation rule management with configuration names hidden.</p></figcaption></figure>
 
-Each card shows the rule's name and description, and the badges for its **level** (Header / Line / Table), **severity** (Error / Warning), the **field** the error is attached to and its **source**. Use the switch on the right to activate or deactivate a rule, and the **⋮** menu to edit, duplicate or delete it. Filter the list by level (**All / Header / Line / Table**) and by state (**All / Active / Inactive**), or search it.
+Each card shows the rule's name and description, and the badges for its **level** (Header / Line / Table / Field group), **severity** (Error / Warning), the **field** the error is attached to and its **source**. Use the switch on the right to activate or deactivate a rule, and the **⋮** menu to edit, duplicate, export or delete it. Filter the list by level (**All / Header / Line / Table / Field group**) and by state (**All / Active / Inactive**), or search it. Each card also shows who changed the rule last and when. The switch is saved immediately.
+
+The toolbar has **Import** and **Export** buttons. Export writes the rules of the document type to a file; Import reads such a file into the same or another document type or organization. The **⋮** menu of a rule also offers **Export** for that single rule. Check imported rules with **Test rule** before you rely on them.
 
 ### System default, Customized and Custom rules
 
@@ -65,9 +69,22 @@ Each card shows the rule's name and description, and the badges for its **level*
 
 Changes to system defaults never affect other organisations.
 
+### System default rules catalog
+
+DocBits ships these system default rules for the document type Invoice (several are also provided for other document types such as credit notes). Switch on the ones you need; Active means the rule runs without any action from you.
+
+| Rule key | Checks | Default state |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Total amount = net amount + tax amount (tolerance 0.05 / 0.10; skipped for electronic documents) | **Active** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Line total = quantity × unit price, with the discount variants | Inactive |
+| `lines_sum_matches_net` | Lines add up to the net amount (Warning) | Inactive |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | German VAT ID format, SEPA IBAN format, allowed German tax rates | Inactive |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Date plausibility | Inactive |
+| `line_quantity_positive` | Quantity above zero on lines | Inactive |
+
 ## Create a rule
 
-Click **New rule**. The builder has three steps. **Test rule** and **Save** are at the top right.
+Click **New rule**. The builder has three steps. **Test rule** and **Save** are at the top right. **Save** stores the rule and activates it at once; switch it off in the list if it should not run yet.
 
 ### Step 1 — Name & scope
 
@@ -91,6 +108,9 @@ Click **New rule**. The builder has three steps. **Test rule** and **Save** are 
 | **Header field** | once per document                               | a header field              | `header.*`, `doc.*`                                                              | "Supplier tax ID is required for German invoices"    |
 | **Table line**   | once for every row of the selected table        | the cell of the failing row | `row.*` (the current row), `header.*`, `doc.*`                                   | "Quantity must be greater than zero"                 |
 | **Whole table**  | once per document, looking at all rows together | a header field              | totals over the rows (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "The line net amounts must add up to the net amount" |
+| **Field group**  | once for every instance of a field group       | the field group instance    | the fields of the group (`group.*`), `header.*`, `doc.*`                         | a check that applies to every instance of a repeated field group |
+
+**Whole table** rules only offer the **Formula** check; the other checks are not available at this level. For a **Field group** rule, step 1 shows a **Field group** picker (the rule is listed with the badge *Field group · name*).
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Step 1 for a table line rule"><figcaption><p>A table line rule: the table and the column that shows the error</p></figcaption></figure>
 
@@ -219,7 +239,7 @@ Test every new rule on at least one document that should fail, one that should p
 * **During processing**, together with the other validations, after extraction and transformation rules.
 * **On every save** of the document on the validation screen.
 * **After a rule change**, existing documents are **not** re-checked all at once. Each document is re-checked with the new rules the next time it is saved or reprocessed. Documents that are already exported are not affected.
-* Rules run in order of priority (then by key). A field shows **one** error: if two rules fail on the same field, the first one wins; later rules do not overwrite it.
+* Rules with the severity Error run before rules with the severity Warning; within each group the order is fixed by the rule key. There is no priority setting. A field shows **one** error: if two rules fail on the same field, the first one wins; later rules do not overwrite it.
 * Warnings are collected separately and never hide an error: a field that also fails a hard rule shows only the error, and there is nothing to acknowledge there.
 * If a rule cannot be evaluated — for example a division by zero in a formula — it is skipped. A broken rule never marks a document invalid by mistake.
 
@@ -253,9 +273,9 @@ Copy these rules as a starting point. Field and column keys are those of the sta
 
 **1. Supplier tax ID for German invoices above 250 EUR** Header field · Error · attach to _Supplier Tax ID_ · Applies when **All**: _Document Origin_ is _Deutsch_, _Total Amount_ greater than _250_ · Check **Required** · Message "Supplier tax ID is missing. German invoices over 250 EUR must show it." · Code `REQUIRED_CONDITIONAL`.
 
-**2. Header totals add up** (replaces the built-in check) Header field · Error · attach to _Total Amount_ · always · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerance `0.01` · Message "Total {actual} does not equal net plus tax ({expected})."
+**2. Header totals add up** (a stricter variant of the active system default `totals_sum_check_*`) Header field · Error · attach to _Total Amount_ · always · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerance `0.01` · Message "Total {actual} does not equal net plus tax ({expected})."
 
-**3. Lines add up to the net amount** (replaces the built-in check) Whole table · Error · attach to _Total Net Amount_ · always · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerance `0.05` · Message "Line net amounts add up to {actual}, but the invoice net amount is {expected}." · Code `LINES_HEADER_MISMATCH`.
+**3. Lines add up to the net amount** (similar to the inactive system default `lines_sum_matches_net`) Whole table · Error · attach to _Total Net Amount_ · always · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerance `0.05` · Message "Line net amounts add up to {actual}, but the invoice net amount is {expected}." · Code `LINES_HEADER_MISMATCH`.
 
 **4. Quantity must be positive on article lines** Table line · Error · table `INVOICE_TABLE`, column `QUANTITY` · Applies when _row.ITEM\_NUMBER_ is not empty · **Range** minimum `0.01` · Code `OUT_OF_RANGE`.
 
@@ -273,7 +293,7 @@ Copy these rules as a starting point. Field and column keys are those of the sta
 
 ## Best practices
 
-* **Start as a warning.** Save a new rule with the severity **Warning**, watch it for a few days (Test rule, logs), then switch it to **Error**. Users are not forced to correct the value, but they are stopped until they acknowledge each hit.
+* **Start as a warning.** Because saving activates a rule immediately, choose the severity **Warning** for a new rule, watch it for a few days (Test rule, logs), then switch it to **Error**. Users are not forced to correct the value, but they are stopped until they acknowledge each hit.
 * **One rule, one message.** Several small rules with clear messages are easier to understand than one big formula.
 * **Use Applies when instead of copies.** One rule with a condition is better than five copies for five suppliers.
 * **Be tolerant with money.** Always give amount formulas a tolerance.
@@ -286,10 +306,10 @@ Copy these rules as a starting point. Field and column keys are those of the sta
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | The rule never raises an error              | Is the feature enabled for the document type and the rule **Active**? Run **Test rule** on the document: "skipped" means _Applies when_ was false. |
 | An empty field is not reported              | Only **Required** reports empty values. Add a Required rule.                                                                                       |
-| The built-in total checks disappeared       | Expected while custom rules are on. Recreate them as Formula rules (recipes 2 and 3).                                                              |
+| The line amount checks are not running      | The system defaults `line_total_math*` are inactive by default. Activate the one that fits, or create a Formula rule (recipe 5). The totals check is an active system default.                                                              |
 | A changed rule has no effect on a document  | Documents are re-checked on their next save. Save or reprocess the document.                                                                       |
 | A Pattern matches values it should not      | Patterns search inside the value. Anchor with `^` and `$`.                                                                                         |
-| Only one of two errors is shown on a field  | A field shows the first failing rule only. Adjust the priorities or attach one of the rules to another field.                                      |
+| Only one of two errors is shown on a field  | A field shows the first failing rule only (errors before warnings). Attach one of the rules to another field, or merge them into one rule.                                      |
 | Table columns are missing in _Applies when_ | They are only available at the level **Table line**.                                                                                               |
 | The system default rule cannot be changed   | Click **Customize** to create your own copy.                                                                                                       |
 

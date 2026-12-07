@@ -3,7 +3,7 @@
 ## The new column does not appear on the validation screen
 
 * The document was processed before the column was added. Changes apply to documents uploaded or restarted afterwards, **restart the document** (Dashboard → document menu → Restart).
-* The column is **Hidden**. Check the flag in the Table Columns list.
+* The column is **Hidden**. Check the flag in the Table columns list.
 * The column was added to a **different table** than the one shown. The validation screen shows the tables of the document type; compare the *Table name* column.
 * The document is not of the document type you configured.
 
@@ -14,7 +14,9 @@
 
 ## "Column name already exists"
 
-A column with the same technical name is already in the table. If it is not in the list, it is a hidden default column: the message says *Please activate it in Table Column settings*. Unset *Hidden* on that column instead of creating a new one.
+A column with the same technical name is already in the table. It can be a hidden default column that you do not see in the validation screen but that is still in the Table columns list. Unset *Hidden* on that column instead of creating a new one.
+
+The longer message *Column name already exists – Please activate it in Table Column settings* is shown whenever creating a column fails, even for other reasons. If no column with that name exists, check the title and the type and try again.
 
 ## Approval is blocked by a required column
 

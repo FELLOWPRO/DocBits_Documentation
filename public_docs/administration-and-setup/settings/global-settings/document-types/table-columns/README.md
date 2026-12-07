@@ -1,10 +1,10 @@
-# Table Columns
+# Table columns
 
 Table columns define which columns the line-item table of a document type has: what DocBits extracts into each column, what the user sees on the validation screen, and what is sent to the ERP on export.
 
-**Where:** Settings → Document Processing → Document Types → Table Columns
+**Where:** Settings → Document Processing → Document Types → card of the document type → **Tables** link (the page is titled *Table columns*). Only administrators can open it. This page configures the columns of the line-item table, not the columns of the dashboard.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-en-20261104.png" alt="The Use AI dropdown of a table column with the choices Default, Yes and No"><figcaption><p>The Use AI dropdown of a table column offers Default, Yes and No.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-en-20261104.png" alt="The Table columns list of a document type with the Use AI dropdown of a column"><figcaption><p>The Table columns list. The Use AI dropdown of a column offers Default, Yes and No.</p></figcaption></figure>
 
 ## What you see
 
@@ -13,18 +13,18 @@ Each row is one column of one table. The list shows:
 | Column | Meaning |
 |---|---|
 | **Column name** | Technical name, generated from the title (upper case, underscores). Used in scripts, export mappings and the API. Cannot be changed later. |
-| **Title** | Label shown on the validation screen. Change it with the translate icon in the *Actions* column (*Update translation key*). |
-| **Column Type** | `AMOUNT`, `STRING`, `DATE`, `NUMBER`, `BOOLEAN` or `CURRENCY`. Determines validation and formatting. |
+| **Title** | Label shown on the validation screen. Click the title to edit it in place, or use the translate icon in the *Actions* column (*Update translation key*). |
+| **Column Type** | Amount, STRING, Date, Number or BOOLEAN. Determines validation and formatting. |
 | **Table name** | The table the column belongs to, for example `INVOICE_TABLE`. |
 | **Is Required** | The document cannot be approved while this column is empty in any row. |
 | **Read Only** | Users see the value but cannot edit it. |
 | **Hidden** | The column is neither shown nor exported. Used to switch off default columns you do not need. |
 | **Use AI** | Three-state AI selection: Default inherits the document-type AI default, Yes explicitly requests the column, and No excludes it from the base schema. This is separate from Required, Read Only and Hidden. See [Use AI: Default, Yes or No](editing-and-deleting-columns.md#use-ai-default-yes-or-no). |
-| **Actions** | Translate icon: rename the title. Info icon: where the shown label comes from (your translation, the default, the key). Three-dot menu: *Delete*, only for columns your organization created; default columns can only be hidden. |
+| **Actions** | Translate icon: open the *Update translation key* dialog. Info icon: where the shown label comes from (your translation, the default, the key). Three-dot menu: *Delete*, only for columns your organization created; default columns can only be hidden. |
 
-Two buttons above the list:
+Above the list, a **search field** filters the rows (it searches all cells). The columns of the list can be reordered by drag and drop; this order is stored only in your browser. Two buttons:
 
-* **Create new table**: a second line-item table for the document type (for example a charges table next to the item table).
+* **Create new table**: a second line-item table for the document type (for example a charges table next to the item table). The dialog asks for a *Table name*: it is stored in upper case, may contain letters, numbers, hyphen and underscore (no spaces) and must be unique.
 * **Add new table column**: opens the dialog described in [Adding a new column](adding-a-new-column.md).
 
 ## Default columns and your own columns

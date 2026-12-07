@@ -1,29 +1,32 @@
 # Probando el modelo
 
-## Evalúe con documentos de prueba independientes
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-en-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-en-light-20261029.png" alt="Diagrama de la prueba: subir un documento de prueba independiente y leer el resultado"></picture><figcaption><p>Evalúe con documentos de prueba independientes</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-es-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-es-light-20261029.png" alt="Evalúe con documentos de prueba independientes"></picture><figcaption><p>Evalúe con documentos de prueba independientes</p></figcaption></figure>
+**Clasificación de prueba** comprueba qué tipo de documento y qué origen asigna DocBits a un documento. Utilícela después de cada entrenamiento para ver si el modelo reconoce correctamente sus documentos.
 
-Los datos de entrenamiento y los documentos de prueba sirven para diferentes propósitos. Para documentos de prueba independientes, defina los tipos de documentos y valores de campo esperados y luego compárelos con las predicciones. Registre la versión del modelo, muestra, discrepancias y fallas técnicas. Realice mejoras específicas y repita la prueba con el mismo protocolo de evaluación. Los valores mostrados son un ejemplo, no una medida de precisión.
+Pruebe con documentos que **no** se hayan utilizado para el entrenamiento; de lo contrario, el resultado dice poco sobre los documentos nuevos.
 
+## Ejecutar una prueba
 
-Realiza la prueba con documentos representativos que no se hayan utilizado para entrenar el modelo. Prepara las respuestas esperadas para cada documento: su tipo y, para evaluar la extracción, los valores de los campos.
+1. Abra **Configuración → Procesamiento de Documentos → Tipos de Documento** y seleccione **Entrenamiento modelo** en la tarjeta del tipo de documento que quiere probar.
+2. Haga clic en **Clasificación de prueba**.
+3. Arrastre un PDF al cuadro de diálogo o selecciónelo con el campo de carga.
+4. Espere el resultado.
 
-## Ejecutar la prueba
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Página Train Model con los botones Import, Train model y Test classification sobre la lista de documentos de entrenamiento"><figcaption><p>El botón Clasificación de prueba está junto a Modelo de tren.</p></figcaption></figure>
 
-1. Abre el entrenamiento del modelo para el tipo de documento que vas a evaluar.
-2. Selecciona la prueba de clasificación, si tu versión ofrece esta función.
-3. Selecciona la muestra e inicia la evaluación con las opciones disponibles.
-4. Espera a que termine y registra los resultados y los errores. Un fallo técnico o una prueba incompleta no equivale a una clasificación correcta.
+## Leer el resultado
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-es.png" alt="Vista general del entrenamiento del modelo: datos y acciones disponibles; no se inició ningún entrenamiento ni importación."><figcaption><p>Vista general del entrenamiento del modelo: datos y acciones disponibles; no se inició ningún entrenamiento ni importación.</p></figcaption></figure>
+| Resultado | Significado |
+| --- | --- |
+| **Status** | **Success** si el tipo de documento encontrado es igual al tipo de documento que se prueba; en caso contrario, **Failed**. |
+| **Doc Type** y **Doc Type Score** | El tipo de documento que encontró DocBits y su grado de confianza, en porcentaje. Solo se muestra con **Success**. |
+| **Doc Locale** y **Doc Locale Score** | El origen (país o idioma) que encontró DocBits y su grado de confianza, en porcentaje. Solo se muestra con **Success**. |
 
-## Interpretar los resultados
+Con **Failed**, DocBits solo muestra la insignia. No muestra qué tipo de documento se encontró ni ninguna puntuación. La prueba utiliza la clasificación actual de su organización, incluidas sus reglas de clasificación, y no solo el modelo entrenado.
 
-Compara las predicciones con las respuestas esperadas y analiza los errores por tipo y formato. Si calculas exactitud, precisión, exhaustividad o puntuación F1, indica también el tamaño de la muestra y las categorías evaluadas. No atribuyas al producto métricas que tu versión no muestra; puedes calcularlas por separado a partir de los resultados exportados o registrados.
+Una única prueba correcta no garantiza el mismo resultado para todos los documentos futuros. Pruebe varios documentos, incluidos distintos proveedores y diseños, y anote cuáles fallan.
 
-Las reglas de clasificación y extracción son configuraciones distintas del entrenamiento. Comprueba su efecto cuando intervengan en el procesamiento. No cambies una regla únicamente para ocultar un error de la muestra de prueba.
+## Si las pruebas fallan
 
-## Corregir y repetir
-
-Corrige los datos de entrenamiento, las etiquetas o las configuraciones realmente disponibles en tu instalación y vuelve a entrenar el modelo si es necesario. Repite la prueba con el mismo protocolo y conserva una muestra independiente. Documenta la versión, los datos, los resultados y las regresiones. Un buen resultado en la muestra no garantiza el mismo rendimiento con todos los documentos futuros.
+Importe más muestras, y más variadas, del tipo de documento que falla, entrene de nuevo y repita la prueba con los mismos documentos. Consulte [Mejores prácticas](best-practices.md).

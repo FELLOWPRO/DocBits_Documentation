@@ -4,21 +4,15 @@ description: "UAE VAT Invoice es la etiqueta configurada."
 
 # Emiratos Árabes Unidos
 
-Utilice esta guía para identificar la familia configurada y el alcance de versiones antes de probar un archivo de origen.
+Esta página enumera los formatos de documento electrónico de Emiratos Árabes Unidos que DocBits tiene configurados, las etiquetas de formato exactas que debe buscar en Configuración y los componentes de configuración disponibles para cada uno. En la [descripción general](README.md#compruebe-un-formato-en-su-organización) se explica cómo comprobar y probar un formato.
 
 [Todos los países y alcance de la compatibilidad](README.md)
 
 ## Vídeo explicativo del país
 
-La narración y los subtítulos WebVTT en el idioma correspondiente explican la selección del formato, la configuración y las pruebas de aceptación.
-
-Este recorrido de solo lectura muestra la configuración existente del país en DocBits. Compruebe la fuente utilizada y la versión activa y valide facturas, notas de crédito y exportaciones representativas en su organización.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_united_arab_emirates/v2/es.mp4" %}
 
-[Emiratos Árabes Unidos — Vídeo explicativo del país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_united_arab_emirates/v2/es.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_united_arab_emirates/v2/es.vtt)
+[Subtítulos (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_united_arab_emirates/v2/es.vtt)
 
 ## Variantes y límites de versión
 
@@ -28,37 +22,23 @@ UAE VAT Invoice es la etiqueta configurada.
 
 Una asignación de facturas con IVA no demuestra la compatibilidad con todas las publicaciones Peppol o PINT de los EAU. Confirme el contrato del contenido y la integración de entrega necesaria.
 
-Las tablas recogen una comprobación del catálogo de desarrollo realizada el 17 de octubre de 2026 y del código de procesamiento correspondiente. Describen las reglas y los componentes de configuración disponibles; no certifican todos los archivos, los requisitos legales ni el despliegue en producción. Su organización puede sobrescribir los valores predeterminados.
+Las tablas reflejan una comprobación de la configuración realizada en octubre de 2026. Enumeran las reglas y los componentes de configuración disponibles; no certifican todos los archivos, los requisitos legales ni el despliegue en producción. Consulte [cómo interpretar la matriz de componentes](README.md#cómo-interpretar-la-matriz-de-componentes-en-las-páginas-de-país).
 
 ## Matriz de reglas y componentes inspeccionados
 
-| Etiqueta de formato exacta | Clave de documento de la regla | Componentes disponibles |
+| Etiqueta de formato exacta | Tipo de documento | Componentes disponibles (C / T / P / E) |
 | --- | --- | --- |
 | `UAE VAT INVOICE` | `INVOICE` | C / T / P / E |
 
-C = clasificación, T = Transformation, P = Preview, E = Extraction Paths. La clave de documento se utiliza para buscar la regla o configuración; no garantiza el valor final almacenado de invoice_type. Una transformación puede clasificar una nota de crédito mediante una asignación INVOICE.
-
-Un guion indica que la comprobación de estado no informó de un componente dedicado para esa combinación exacta de formato y clave de documento. No descarta una asignación compartida o alternativa. Verifique la lógica de resolución que se está utilizando y un archivo representativo antes de depender de esa ruta.
+C = clasificación, T = Transformation, P = Preview, E = Extraction Paths. Un guion indica que no se informó de ningún componente dedicado para este formato y tipo de documento. Detalles: [interpretar la matriz de componentes](README.md#cómo-interpretar-la-matriz-de-componentes-en-las-páginas-de-país).
 
 ## Encuentre la asignación en DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-united-arab-emirates-es.png" alt="Emiratos Árabes Unidos: UAE VAT INVOICE"><figcaption><p>Interfaz real de desarrollo: el formato representativo y sus componentes de configuración disponibles. Las demás versiones figuran en la matriz.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-united-arab-emirates-es.png" alt="Lista E-Doc en Configuración con UAE VAT INVOICE y sus componentes de configuración"><figcaption><p>El formato representativo en la lista E-Doc con sus componentes de configuración. Las demás versiones figuran en la matriz.</p></figcaption></figure>
 
-## Pruebas de aceptación
+## Pruebas antes del despliegue
 
-Una comprobación de componentes confirma que existe una configuración. No es una prueba de procesamiento de principio a fin para todas las versiones. Pruebe el contenido exacto y la ruta de factura o nota de crédito que necesite su integración.
-
-## Compruebe un formato en su organización
-
-1. Conserve el XML original o el PDF con su XML incrustado. Consulte el espacio de nombres, el identificador de esquema o de personalización y la versión y el perfil declarados.
-
-2. Abra Configuración → Tipos de documento → E-Doc para el documento de negocio correspondiente. Busque el formato de documento electrónico exacto que aparece en la guía.
-
-3. Compruebe el origen Default o Custom que se está utilizando y su versión de configuración activa. Revise Transformation, Preview y Extraction Paths. Guardar un borrador no lo activa.
-
-4. Pruebe archivos de origen representativos de cada sintaxis, versión y documento de negocio que necesite. Verifique los campos clave, los importes, los impuestos, la clasificación como factura o nota de crédito y la exportación al ERP.
-
-5. Confirme por separado la política de validación y el transporte. Conserve las asignaciones personalizadas y compruebe las aprobaciones y el historial de exportación antes de reiniciar documentos existentes.
+Pruebe un archivo de origen representativo antes de confiar en un formato, tal como se describe en [Compruebe un formato en su organización](README.md#compruebe-un-formato-en-su-organización) y en [Pruebas de aceptación](../credit-note-recognized-as-invoice.md).
 
 ## Referencia de formato relacionada
 

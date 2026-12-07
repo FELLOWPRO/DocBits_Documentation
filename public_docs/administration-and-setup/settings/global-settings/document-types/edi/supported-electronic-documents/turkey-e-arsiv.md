@@ -6,8 +6,10 @@ description: Soporte de documentos electrónicos TURKEY E-ARSIV en DocBits
 
 <!-- edocs-country-scope -->
 
+Utilice esta página cuando reciba facturas e-Arşiv de Turquía. DocBits lee el XML UBL-TR y lo utiliza para la vista previa y los campos de la factura.
+
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Turquía](turkey.md). Compruebe el perfil de origen y la estructura del documento. La etiqueta de familia no identifica todas las publicaciones de UBL-TR ni demuestra la entrega a través de la plataforma fiscal.
+La entrada no identifica una publicación concreta de UBL-TR, por lo que debe comprobar el perfil y la estructura del documento de su archivo. Leer un archivo no envía nada a la GİB, y un archivo leído correctamente no es prueba de que la GİB lo haya aceptado.
 {% endhint %}
 
 | Propiedad            | Valor                                         |
@@ -16,16 +18,13 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 | **Tipos de documento** | Factura de archivo                          |
 | **Formato**          | XML UBL-TR                                    |
 | **Estándar**         | e-Arşiv Fatura (GİB - Administración Tributaria) |
+| **Destinatario**     | No registrado en el sistema e-Fatura          |
 
-Turkey e-Arşiv (e-Archive) es el formato de factura electrónica utilizado para las facturas emitidas a destinatarios que no están registrados en el sistema turco e-Fatura. Las facturas e-Arşiv se almacenan en la plataforma de la GİB (Gelir İdaresi Başkanlığı) y pueden entregarse a los destinatarios en PDF o en papel. DocBits procesa el formato XML UBL-TR.
+Turkey e-Arşiv (e-Archive) se utiliza para las facturas emitidas a destinatarios que no están registrados en el sistema turco e-Fatura. Las facturas e-Arşiv se almacenan en la plataforma de la GİB (Gelir İdaresi Başkanlığı) y pueden entregarse a los destinatarios en PDF o en papel. DocBits procesa el formato XML UBL-TR.
 
-## Estado de soporte
+## Cómo lo gestiona DocBits
 
-| Componente           | Estado        |
-| -------------------- | ------------- |
-| Vista previa         | ✅ Compatible |
-| Extracción de campos | ✅ Compatible |
-| Transformación       | ✅ Compatible |
+DocBits tiene una entrada de formato propia para este estándar (etiqueta exacta: `TURKEY E-ARSIV`). Para facturas están disponibles la clasificación, la transformación, la vista previa y las rutas de extracción. La [guía de Turquía](turkey.md) enumera los componentes de configuración exactos. Puede comprobar o sobrescribir la asignación en **Configuración → Procesamiento de Documentos → Tipos de documento → E-Doc**; la configuración de su organización tiene prioridad sobre los valores predeterminados.
 
 ## Vista previa predeterminada
 
@@ -34,4 +33,5 @@ Turkey e-Arşiv (e-Archive) es el formato de factura electrónica utilizado para
 ## Relacionados
 
 * [Documentos electrónicos compatibles](./)
+* [Guía de Turquía](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

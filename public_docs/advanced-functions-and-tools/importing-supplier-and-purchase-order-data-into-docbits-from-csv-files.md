@@ -143,10 +143,10 @@ Um Daten zu importieren, befolgen Sie diese Schritte:
     <figure><img src="../.gitbook/assets/import_csv_1.png" alt=""><figcaption></figcaption></figure>
 3.  Geben Sie den API-Schlüssel ein und klicken Sie auf **"Authorize"**
 
-    * Der API-Schlüssel kann in DocBits unter Einstellungen -> Globale Einstellungen -> Integration gefunden werden.
+    * Der API-Schlüssel kann in DocBits unter Einstellungen → System & Administration → Integration & SSO gefunden werden.
     * **Hinweis:** Der in Ihrer Anfrage angegebene API-Schlüssel bestimmt die Zielorganisation und den Benutzerkontext, unter dem die Daten importiert werden.
 
-    <figure><img src="../.gitbook/assets/import_csv_api_de.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/integration-sso-menu-20261207-de.png" alt="Das Menü System &#x26; Administration mit dem Eintrag Integration &#x26; SSO" width="270"><figcaption></figcaption></figure>
 
     <figure><img src="../.gitbook/assets/import_csv_2.png" alt="" width="563"><figcaption></figcaption></figure>
 4. Drücken Sie **CTRL + F** (oder **CMD + F** auf Mac), um die Suchfunktion zu öffnen, und suchen Sie nach `/master_data_lookup/import_data`.

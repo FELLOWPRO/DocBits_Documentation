@@ -49,12 +49,12 @@ Oben erscheint ein Hinweis, wenn ein Workflow auf diesem Dokument sein Ausführu
 So greifen Sie auf die Workflow Logs zu:
 
 1. Navigieren Sie zum **Dashboard**.
-2. Klicken Sie auf das **Actions menu** (Drei-Punkte-Symbol) neben dem gewünschten Dokument.
-3. Wählen Sie **Workflow Logs** aus dem Menü.
+2. Klicken Sie auf das **Aktionen-Menü** (Drei-Punkte-Symbol) neben dem gewünschten Dokument.
+3. Wählen Sie **Workflow-Logs** aus dem Menü.
    * <mark style="color:red;">**Note**</mark>: Die Workflow-Funktion muss aktiviert sein, um diese Option zu erreichen.
-4.  Ein **side panel** öffnet sich und zeigt eine Zusammenfassung der ausgeführten Workflows.\
+4.  Ein **Seitenpanel** öffnet sich und zeigt eine Zusammenfassung der ausgeführten Workflows.\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207-de.png" alt="Seitenpanel mit den Workflow-Logs: Zähler für die Ergebnisse und Tabelle der ausgeführten Workflows mit Ergebnis-Symbolen" width="563"><figcaption></figcaption></figure></div>
 
 ## **Ein Log als eigene Seite öffnen**
 
@@ -91,7 +91,7 @@ Jede Zeile in der Tabelle repräsentiert eine Workflow-Ausführung und enthält:
 
 Durch Klicken auf den **Pfeil** links von jeder Zeile wird die **Detailansicht des Workflows** erweitert.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-de.png" alt="Aufgeklappte Workflow-Zeile mit der Wenn-Karte mit grünem Haken, einer ausgegrauten Dann-Karte, die nicht ausgeführt wurde, und den Karten-Logs" width="563"><figcaption></figcaption></figure></div>
 
 ### **Detailansicht des Workflows**
 

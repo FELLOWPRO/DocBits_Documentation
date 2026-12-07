@@ -17,14 +17,14 @@ Der `{{magic_link}}` ist ein Platzhalter, der beim Versand der E-Mail dynamisch 
 #### Auf den E-Mail-Vorlagen-Editor zugreifen
 
 1. **Zu den E-Mail-Vorlagen navigieren**:
-   * Gehen Sie im Hauptmenü zum Abschnitt **E-Mail-Vorlagen**.
+   * Öffnen Sie **Einstellungen → Lieferanteneinstellungen → E-Mail-Vorlagen**.
 2. **Eine Vorlage zur Bearbeitung auswählen**:
    * Wählen Sie die E-Mail-Vorlage, die Sie bearbeiten möchten, indem Sie auf den Vorlagennamen klicken (z. B. „Supplier Invitation Email“).
 3. **Die Vorlage bearbeiten**:
    * Mit dem Editor können Sie sowohl den HTML-Code als auch das visuelle Design der E-Mail ändern.
    * Über die bereitgestellten Registerkarten können Sie zwischen visueller Bearbeitung und Code-Bearbeitung wechseln.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/supplier-email-template-editor-20261207-de.png" alt="Der Editor einer Lieferanten-E-Mail-Vorlage mit den Feldern Name, Thema, E-Mail-Vorlage auswählen und CC sowie der Editor-Symbolleiste"><figcaption></figcaption></figure>
 
 #### `{{magic_link}}` als Link definieren
 

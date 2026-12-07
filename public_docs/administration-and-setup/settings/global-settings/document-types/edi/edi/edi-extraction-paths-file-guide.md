@@ -8,7 +8,7 @@ The **Extraction Paths** configuration tells DocBits where to find the document 
 2. Open **E-Doc** for the document type you want to configure. The screenshots below show a **Purchase Order**; the steps are the same for other document types.
 3. Expand the **EDI** format and select the **Extraction paths** card (type JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-format-en.png" alt="Older view of the EDI list with Extraction Paths marked JSON"><figcaption>EDI has separate Transformation, Preview and Extraction Paths steps (older view).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207.png" alt="The EDI format expanded in the E-Doc administration with the cards Transformation, Extraction paths and Preview connected by arrows and the Structure descriptor below, each with Default and its type"><figcaption><p>The three steps of the EDI format and the Structure descriptor.</p></figcaption></figure>
 
 If you need to change another EDI component, use the corresponding [Transformation](edi-transformation-file-guide.md) or [Preview](edi-preview-file-guide.md) guide.
 
@@ -16,7 +16,7 @@ If you need to change another EDI component, use the corresponding [Transformati
 
 The header of the detail page shows the format and a version dropdown; the **Active** badge identifies the version currently in use. The JSON mapping is in the editor. **Format** arranges the JSON for reading; it does not activate a version.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-path-detail-en.png" alt="Extraction Paths detail showing Active version, JSON editor and Format button"><figcaption>The active EDI mapping of a purchase order.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207.png" alt="Extraction paths step of the EDI format in the Code tab with the version dropdown showing v3 Active, the Edit button, the Sample document field and the JSON mapping"><figcaption><p>The active EDI mapping of a purchase order.</p></figcaption></figure>
 
 The JSON has two main parts:
 
@@ -31,7 +31,6 @@ For example, the purchase order mapping shown includes `"order_number": "//PURCH
 
 Select a **Sample document** and click **Run all steps**. Compare the returned values with the source document.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Older view of the Extraction Paths test panel with a Document ID input and Test button"><figcaption>Test the selected mapping with a real EDI sample document before activating a draft (older view).</figcaption></figure>
 
 Your own document is not in the sample list? Paste its document ID or URL into **Sample document**; open the uploaded document in DocBits to copy its ID. For background on these files, see the [EDI settings](README.md) and the [EDI video guide](edi-videos.md).
 

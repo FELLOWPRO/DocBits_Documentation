@@ -18,7 +18,7 @@ Importing adds sample documents to the training list of a document type. Importe
 3. Choose the **Amount & Date Format** that matches the files. It is stored as the origin of the sample, which is what DocBits learns for the origin of your documents. For example, `1.234,56` and `1,234.56` use different separators, and `05/06/2026` is read according to the selected format.
 4. Drag the PDF files into the dialog or select them with the upload field.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-en.png" alt="Document Uploader dialog opened from Train Model with the Amount &#x26; Date Format selector, the Drag and Drop file(s) here area and the Upload field; no files selected"><figcaption><p>The <strong>Document Uploader</strong> dialog: choose the amount and date format, then select the files.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207.png" alt="Document Uploader dialog opened from Train Model with United States selected in the Amount &#x26; Date Format field, the Drag and Drop file(s) here area and the Upload field; no files selected"><figcaption><p>The <strong>Document Uploader</strong> dialog with a format chosen: select the amount and date format first, then the files.</p></figcaption></figure>
 
 After the upload, the documents appear in the training list. If the upload is rejected, the message names the reason (wrong file type or already uploaded).
 

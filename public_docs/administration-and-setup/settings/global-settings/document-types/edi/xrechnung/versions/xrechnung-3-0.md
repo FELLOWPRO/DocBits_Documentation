@@ -1,8 +1,18 @@
-# XRechnung 3.0 mapowanie pól CII
+# Mapowanie pól XRechnung CII
 
 ## Przegląd
 
-W tym dokumencie opisano pełny proces mapowania pól dla formatu XRechnung 3.0 CII (faktura międzybranżowa).
+Ta strona opisuje przepływ mapowania pól dla XRechnung w składni CII (Cross Industry Invoice): od XML CII do pól DocBits oraz od pól DocBits do eksportu faktury dostawcy do Infor (`SyncSupplierInvoice` BOD, standardowy komunikat biznesowy Infor). Mapowanie jest takie samo dla wszystkich poniższych wersji; różni się tylko URN klasyfikacji.
+
+| Wersja XRechnung | URN klasyfikacji |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+Nazwy w sekcji 2 (na przykład `supplier_vat`) to nazwy pól ekstrakcji; nazwy w sekcji 3 (na przykład `VENDOR_ID`) należą do eksportu. To dwa różne zestawy nazw dla dwóch kroków.
 
 ## 1. Struktura XML CII
 
@@ -14,8 +24,6 @@ XRechnung CII wykorzystuje format faktury międzybranżowej UN/CEFACT z następu
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | Business entities |
 | `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Qualified types |
 | `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Unqualified types |
-
-**Classification URN**: `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0`
 
 ## 2. XML CII → wyodrębnianie pól DocBits
 

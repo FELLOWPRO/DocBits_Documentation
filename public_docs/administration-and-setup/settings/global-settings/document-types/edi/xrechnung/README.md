@@ -2,36 +2,36 @@
 
 ## Wprowadzenie
 
-XRechnung to niemiecki standard fakturowania elektronicznego opracowany dla administracji publicznej. Opiera się on na europejskiej normie EN 16931 i występuje w dwóch formatach technicznych: **UBL** (Universal Business Language) i **CII** (Cross Industry Invoice).
+XRechnung to niemiecki standard fakturowania elektronicznego dla administracji publicznej. Opiera się na europejskiej normie EN 16931 i występuje w dwóch składniach technicznych: **UBL** (Universal Business Language) i **CII** (Cross Industry Invoice). DocBits odczytuje faktury XRechnung, wyodrębnia ich ustrukturyzowane dane do pól DocBits i może wyeksportować wynik do systemów Infor. Dokładne wersje i ograniczenia dla poszczególnych krajów podano w przewodnikach krajowych poniżej.
 
-DocBits zapewnia pełne wsparcie dla XRechnung, umożliwiając ekstrakcję ustrukturyzowanych danych i płynny eksport do systemów ERP Infor.
+## Wersje XRechnung w tej dokumentacji
 
-## Obsługiwane wersje XRechnung (CII)
+| Wersja | Składnia | Mapowanie pól | Przykładowy eksport |
+| :--- | :--- | :--- | :--- |
+| 1.2 | CII | [Mapowanie pól CII](versions/xrechnung-3-0.md) | [Przykład UBL](../e-invoice-examples/xrechnung-1.2.md) |
+| 2.0 | UBL | nie jest opisane osobno | [Przykład](../e-invoice-examples/xrechnung-2.0.md) |
+| 2.1 | CII | [Mapowanie pól CII](versions/xrechnung-3-0.md) | [Przykłady](../e-invoice-examples/README.md) |
+| 2.2, 2.3 | UBL | nie jest opisane osobno | [Przykłady](../e-invoice-examples/README.md) |
+| 3.0, 3.0.1, 3.0.2 | CII | [Mapowanie pól CII](versions/xrechnung-3-0.md) | [Przykłady](../e-invoice-examples/README.md) |
 
-DocBits obsługuje następujące wersje XRechnung CII:
-
-* [XRechnung 1.2](versions/xrechnung-3-0.md)
-* [XRechnung 2.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.2](versions/xrechnung-3-0.md)
+Strona z mapowaniem pól obejmuje składnię CII dla wersji 1.2, 2.1, 3.0, 3.0.1 i 3.0.2. Pliki przykładowe na stronie [Przykłady e-faktur](../e-invoice-examples/README.md) są w formacie UBL (plus jeden przykład Cross Industry Invoice).
 
 ## Przepływ danych
 
-Przepływ danych z dokumentu XRechnung do systemu ERP przebiega według następujących kroków:
+1. **Wyodrębnianie**: DocBits analizuje XML zgodnie z wersją i składnią XRechnung (CII lub UBL).
+2. **Mapowanie pól**: Wyodrębnione wartości są mapowane na standardowe pola DocBits.
+3. **Dopasowanie do ERP**: Pola DocBits są mapowane na pola komunikatu faktury dostawcy Infor (`SyncSupplierInvoice` BOD, dokument biznesowy XML zdefiniowany przez Infor).
+4. **Eksport**: Zmapowane dane są eksportowane do systemu Infor.
 
-1. **Wyodrębnianie**: DocBits analizuje dane XML w oparciu o wersję i format XRechnung (CII lub UBL).
-2. **DocBits Mapowanie pól**: Wyodrębnione dane są mapowane na standardowe pola DocBits.
-3. **Mapowanie do ERP**: Pola DocBits są mapowane na pola Infor BOD (Dokument obiektu biznesowego), zazwyczaj przy użyciu `SyncSupplierInvoice` BOD.
-4. **Export**: Zmapowane dane są eksportowane do systemu Infor.
+## Standardy stojące za mapowaniem
 
-## Standardy mapowania
+* **UN/CEFACT CII**: podstawa struktury XML XRechnung CII.
+* **OAGIS**: standard, na którym opierają się BOD Infor.
+* **EN 16931**: europejski standard e-fakturowania.
 
-Mapowanie odbywa się w oparciu o następujące standardy:
-* **UN/CEFACT CII**: Podstawa konstrukcji XRechnung CII XML.
-* **OAGIS/OASIS**: Standard dla Infor BZT.
-* **EN 16931**: Europejski standard e-fakturowania.
+## Powiązane strony
 
-## Przewodniki krajowe
-
-Przewodniki krajowe zawierają dokładne oznaczenia formatów, składnię, ograniczenia wersji i sprawdzony stan konfiguracji. [Formaty eDocs, wersje i przewodniki krajowe](../supported-electronic-documents/README.md).
+* [Konfiguracja XRechnung](configuration.md): pliki, którymi zarządza administrator.
+* [Podgląd standardowy](standard-preview.md): czytelny widok XRechnung.
+* [Przykłady e-faktur](../e-invoice-examples/README.md).
+* [Formaty eDocs, wersje i przewodniki krajowe](../supported-electronic-documents/README.md).

@@ -4,28 +4,22 @@ description: Obsługa dokumentu elektronicznego URUGUAY E-NOTA CREDITO w DocBits
 
 # 🇺🇾 URUGUAY E-NOTA CREDITO
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Urugwaj](uruguay.md). Wpisy not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Potwierdź wersję CFE i faktycznie używane mapowanie faktur lub not kredytowych.
+Użyj tego wpisu dla not kredytowych wystawianych w systemie CFE w Urugwaju. Pełną listę formatów Urugwaju, wersji i kontroli konfiguracji znajdziesz w przewodniku krajowym: [Urugwaj](uruguay.md).
 {% endhint %}
 
-| Właściwość | Wartość |
-| ---------- | ------- |
-| **Kraj/Region** | Urugwaj |
+| Właściwość          | Wartość                            |
+| ------------------- | ---------------------------------- |
+| **Kraj/Region**     | Urugwaj                            |
 | **Typy dokumentów** | Nota kredytowa (e-Nota de Crédito) |
-| **Format** | XML |
-| **Standard** | e-Nota de Crédito (CFE Type 112) |
+| **Format**          | XML                                |
+| **Standard**        | e-Nota de Crédito (CFE Type 112)   |
 
-Uruguay e-Nota de Crédito to typ elektronicznej noty kredytowej w systemie CFE, identyfikowany kodem typu 112. Służy do korygowania lub anulowania wcześniej wystawionych e-Factur i musi odwoływać się do dokumentu pierwotnego.
+Uruguay e-Nota de Crédito to elektroniczna nota kredytowa w systemie CFE, identyfikowana kodem typu 112. Służy do korygowania lub anulowania wcześniej wystawionych e-Factur i musi odwoływać się do dokumentu pierwotnego.
 
-## Stan wsparcia
+## Co DocBits z tym robi
 
-| Komponent | Status |
-| --------- | ------ |
-| Podgląd | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja | ✅ Obsługiwane |
+DocBits rozpoznaje dokument jako notę kredytową (dedykowana klasyfikacja). Ekstrakcja pól, transformacja i podgląd korzystają ze współdzielonych ścieżek faktur; dla tego oznaczenia nie ma osobnego pakietu noty kredytowej. Zanim na tym polegasz, sprawdź na reprezentatywnym pliku, czy obowiązujące w Twojej organizacji mapowanie faktury lub noty kredytowej daje właściwe wartości (kwoty, podatek, odwołanie do pierwotnej e-Factury). Sama faktura jest opisana we wpisie [URUGUAY CFE](uruguay-cfe.md).
 
 ## Domyślny podgląd
 
@@ -33,4 +27,6 @@ Uruguay e-Nota de Crédito to typ elektronicznej noty kredytowej w systemie CFE,
 
 ## Powiązane
 
+* [Przewodnik krajowy: Urugwaj](uruguay.md)
+* [URUGUAY CFE](uruguay-cfe.md)
 * [Obsługiwane dokumenty elektroniczne](./)

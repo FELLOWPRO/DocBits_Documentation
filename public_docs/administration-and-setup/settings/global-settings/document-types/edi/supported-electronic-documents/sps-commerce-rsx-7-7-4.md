@@ -4,29 +4,26 @@ description: Obsługa dokumentu elektronicznego SPS COMMERCE RSX 7.7.4 w DocBits
 
 # SPS COMMERCE RSX 7.7.4
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony, gdy partnerzy handlowi przesyłają transakcje handlu detalicznego jako pliki SPS Commerce RSX (Retail Standard XML). DocBits odczytuje XML i wykorzystuje go do podglądu oraz pól dokumentu.
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Międzynarodowe](international.md). Mapowania faktur, zamówień, odpowiedzi i awiz wysyłki są odrębne. Samo przetwarzanie plików nie zapewnia punktu dostępowego Peppol ani łączności z partnerami handlowymi.
+SPS Commerce RSX to format XML dla handlu detalicznego, a nie format Peppol. Samo przetwarzanie plików nie zapewnia łączności z partnerami handlowymi.
 {% endhint %}
 
-| Właściwość | Wartość |
-|----------|-------|
-| **Kraj/Region** | Międzynarodowo (głównie Ameryka Północna) |
+| Właściwość          | Wartość                                           |
+| ------------------- | ------------------------------------------------- |
+| **Kraj/Region**     | Międzynarodowo (głównie Ameryka Północna)         |
 | **Typy dokumentów** | Faktura (810), Zamówienie zakupu (850), ASN (856) |
-| **Format** | XML |
-| **Standard** | SPS Commerce RSX 7.7.4 (Retail Standard XML) |
+| **Format**          | XML                                               |
+| **Standard**        | SPS Commerce RSX 7.7.4 (Retail Standard XML)      |
 
-SPS Commerce RSX (Retail Standard XML) 7.7.4 to standard tłumaczenia EDI na XML stosowany w łańcuchu dostaw handlu detalicznego. Zapewnia reprezentacje XML typowych transakcji EDI, w tym faktur (810), zamówień zakupu (850) i awizo dostawy (856, Advance Ship Notice). SPS Commerce jest wiodącym dostawcą EDI łączącym sieci handlowe z dostawcami.
+SPS Commerce RSX (Retail Standard XML) 7.7.4 to standard tłumaczenia EDI na XML stosowany w łańcuchu dostaw handlu detalicznego. Zapewnia reprezentacje XML typowych transakcji EDI, w tym faktur (810), zamówień zakupu (850) i awiz dostawy (856, Advance Ship Notice).
 
-## Stan wsparcia
+## Jak DocBits to obsługuje
 
-| Komponent | Status |
-|-----------|--------|
-| Podgląd | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja | ✅ Obsługiwane |
+DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `SPS COMMERCE RSX 7.7.4`). Faktura, zamówienie zakupu, awizo dostawy (advance ship notice), potwierdzenie zamówienia zakupu i zmiana zamówienia zakupu mają każde osobny wpis reguły z klasyfikacją, transformacją, podglądem i ścieżkami ekstrakcji. [Przewodnik: Międzynarodowe](international.md) wymienia dokładne komponenty konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed domyślnymi.
 
 ## Powiązane
 
-- [Obsługiwane dokumenty elektroniczne](./)
+* [Obsługiwane dokumenty elektroniczne](./)
+* [Przewodnik: Międzynarodowe](international.md)

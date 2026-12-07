@@ -4,28 +4,28 @@ description: Obsługa dokumentu elektronicznego TEAPPSXML w DocBits
 
 # 🇫🇮 TEAPPSXML
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony, gdy fińscy dostawcy wysyłają faktury jako TEAPPSXML. DocBits odczytuje XML i wykorzystuje go do podglądu oraz pól faktury.
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Finlandia](finland.md). Sprawdź wersję źródłową przed wybraniem mapowania. Oznaczenie TEAPPSXML nie podaje wydania.
+Wpis TEAPPSXML nie podaje wydania. Przed poleganiem na mapowaniu sprawdź wersję pliku źródłowego.
 {% endhint %}
 
-| Właściwość | Wartość |
-| ---------- | ------- |
-| **Kraj/Region** | Finlandia |
+| Właściwość          | Wartość                 |
+| ------------------- | ----------------------- |
+| **Kraj/Region**     | Finlandia               |
 | **Typy dokumentów** | Faktura, Nota kredytowa |
-| **Format** | XML |
-| **Standard** | TEAPPSXML 3.0 |
+| **Format**          | XML                     |
+| **Standard**        | TEAPPSXML               |
 
-TEAPPSXML to fiński format e-fakturowania używany przez firmę Tieto (obecnie TietoEVRY) do wymiany faktur. Na fińskim rynku jest powszechnie stosowany obok Finvoice, zwłaszcza przez organizacje korzystające z systemów ERP i finansowych opartych na rozwiązaniach Tieto.
+TEAPPSXML to fiński format faktur XML. Jest wymieniony obok wersji Finvoice 1.3, 2.0, 2.01 i 3.0, które mają własne wpisy; zob. przewodnik: Finlandia.
 
-## Stan wsparcia
+## Jak DocBits to obsługuje
 
-| Komponent | Status |
-| --------- | ------ |
-| Podgląd | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja | ✅ Obsługiwane |
+DocBits ma dedykowany wpis formatu dla tego standardu (dokładne oznaczenie: `TEAPPSXML`). Dla faktur dostępne są klasyfikacja, transformacja, podgląd i ścieżki ekstrakcji. [Przewodnik: Finlandia](finland.md) wymienia dokładne komponenty konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed domyślnymi.
+
+## Ograniczenia
+
+* Noty kredytowe: lista reguł nie zawiera osobnego wpisu noty kredytowej dla tego formatu. Transformacja może sklasyfikować notę kredytową za pomocą mapowania faktury, dlatego przed poleganiem na tym przetestuj reprezentatywną notę kredytową.
 
 ## Domyślny podgląd
 
@@ -34,3 +34,4 @@ TEAPPSXML to fiński format e-fakturowania używany przez firmę Tieto (obecnie 
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
+* [Przewodnik: Finlandia](finland.md)

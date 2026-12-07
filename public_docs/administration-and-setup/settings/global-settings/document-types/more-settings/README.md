@@ -4,14 +4,14 @@
 
 Unter **Weitere Einstellungen** finden Sie die Optionen, die zu einem einzelnen Dokumenttyp gehören, zum Beispiel zur Rechnung. Eine Einstellung, die Sie hier aktivieren, gilt nur für diesen Dokumenttyp. Die Seite besteht aus einklappbaren Karten, eine pro Thema. Öffnen Sie eine Karte, um ihre Einstellungen zu sehen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-de.png" alt="Die Karten der Seite Weitere Einstellungen für den Dokumenttyp Rechnung"><figcaption><p>Die Karten der Seite Weitere Einstellungen, alle eingeklappt.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-de.png" alt="Die Seite Weitere Einstellungen des Dokumenttyps Rechnung mit zehn eingeklappten Karten, von Bestellung bis Duplikaterkennung"><figcaption><p>Die Karten der Seite Weitere Einstellungen, alle eingeklappt.</p></figcaption></figure>
 
 ## Zugriff
 
-1. Navigieren Sie zu **Einstellungen** → **Globale Einstellungen** → **Dokumenttypen**.
-2. Wählen Sie den Dokumenttyp aus und klicken Sie auf **Weitere Einstellungen**.
+1. Navigieren Sie zu **Einstellungen** → **Dokumentenverarbeitung** → **Dokumenttypen**.
+2. Wählen Sie auf der Karte des Dokumenttyps das **Zahnrad-Symbol** (**Weitere Einstellungen**).
 
-Die Brotkrümelnavigation oben auf der Seite zeigt **Einstellungen / Dokumenttypen / Weitere Einstellungen**. Der Einstellungs-Assistent rechts auf der Seite erklärt die Einstellungen der geöffneten Karte.
+Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstellungen**. Welche Karten Sie sehen, hängt vom Dokumenttyp ab: **Vertex Tax Verifizierung** und **E-Rechnung Validierung** erscheinen nur für die Rechnung, **Total Amount Validation** für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge, und die zusätzlichen Schalter der **Duplikaterkennung** nur für die Rechnung. Die Links **Manage Validation Rules** und **Manage Transformation Rules** erscheinen nur, solange der jeweilige Schalter eingeschaltet ist. Der Einstellungs-Assistent rechts auf der Seite erklärt die Einstellungen der geöffneten Karte.
 
 | Karte | Was Sie dort einstellen |
 | ----- | ----------------------- |
@@ -23,7 +23,8 @@ Die Brotkrümelnavigation oben auf der Seite zeigt **Einstellungen / Dokumenttyp
 | [Vertex Tax Verifizierung](vertex-tax-verification.md) | Das Formular für die Vertex-Steuerprüfung gestalten |
 | E-Rechnung Validierung | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
 | Tabelle Extraktion | Validierung extrahierter Tabellen überspringen |
-| Einstellungen exportieren | Mehrfachexport, PDF-Format, alternativer Export |
+| [Total Amount Validation](total-amount-validation.md) | Toleranz für die Prüfung des Gesamtbetrags |
+| Einstellungen exportieren | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
 | Duplikaterkennung | Doppelte Dokumente erkennen und blockieren |
 
 ## Bestellung
@@ -43,37 +44,22 @@ Die Karte **Bestellung** (**PO-Abgleich & Validierung**) steuert, wie Dokumente 
 * **Bereits übereinstimmende Zeilen ignorieren**: Überspringt Positionen, die bereits abgeglichen wurden, bei einem neuen Abgleichprozess.
 * [**Dokumentstatus für Einkaufsbestellung aktualisieren**](purchase-order/update-document-purchase-order-status.md): Aktualisiert die Spalte "PO-Status" auf dem Dashboard, sobald sich der Status der Bestellung ändert.
 * [**Automatischen Export für nicht abgleichbare Bestellpositionen zulassen**, **Automatische Zuordnung & Export sichtbar für** und **Verwenden Sie den Nettobetrag der Zeilen für den angezeigten Gesamtbetrag.**](purchase-order/auto-match-and-export-options.md): Legen fest, wer die Verknüpfungen für Auto Match & Export sieht und welche Dokumente automatisch exportiert werden dürfen.
+* [**Matchable PO lines only**](purchase-order/purchase-order.md): Lädt nur die Bestellpositionen, die noch abgeglichen werden können. Benutzer können im Bildschirm für den Bestellabgleich alle Positionen anzeigen. Der Schalter erscheint, wenn **Bestellung** und **PO-Match serverseitig** eingeschaltet sind, und er hat keine Wirkung, solange **Nicht übereinstimmende PO-Zeilen exportieren** oder **Allow pre-payment before goods receipt** eingeschaltet ist, weil diese alle Bestellpositionen brauchen.
+* [**Allow pre-payment before goods receipt**](purchase-order/purchase-order.md#pre-payment-before-goods-receipt): Gleicht eine Rechnung mit der bestellten statt mit der gelieferten Menge ab. Er erscheint nur für die Rechnung, bei eingeschalteter **Bestellung** und der abgeglichenen Menge **Received Quantity**.
+* [**Export quantity in base unit of measure**](purchase-order/export-quantity-in-base-unit-of-measure.md): Rechnet die exportierte Menge und den Einzelpreis abgeglichener Positionen in die Basismengeneinheit der Bestellposition um.
 
 ### Die Abgleichsregeln als Diagramm ansehen
 
-Die PO-Abgleichsregeln sind mehr als eine Liste. DocBits kann das aktive Regelwerk als Flussdiagramm zeichnen. Sie sehen, in welcher Reihenfolge die Regeln versucht werden und wo der Abgleich endet.
-
-1. Schalten Sie in der Karte **Bestellung** **PO-Match serverseitig** ein und klicken Sie auf **PO-Abgleichsregeln konfigurieren**.
-2. Klicken Sie oben auf der Seite auf **Regelwerk als Diagramm**. Das Diagramm öffnet sich in einem Panel neben den Regeln.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-de.png" alt="Das Regelwerk-Diagramm mit fünf Stufen vom Einzelabgleich bis zur Rückfall-Logik"><figcaption><p>Das Regelwerk als Diagramm. Fünf Stufen, von oben nach unten.</p></figcaption></figure>
-
-Lesen Sie das Diagramm von oben nach unten. DocBits versucht die Stufen in dieser Reihenfolge: **Einzelabgleich**, **Mehrfachabgleich**, **Summenabgleich**, **Abweichungsabgleich** und **Rückfall-Logik**. Jede Stufe hat bis zu drei Durchläufe: **Exakter Abgleich aller Regeln**, **Abgleich mit Toleranz** und **Abgleich mit Gebindegrößen**. Ein grüner Pfeil bedeutet, dass eine Übereinstimmung gefunden wurde und die Verarbeitung endet. Ein roter Pfeil bedeutet, dass es keine Übereinstimmung gibt, sodass DocBits mit dem nächsten Schritt weitermacht. Am Ende steht das Ergebnis **Match gefunden** oder **Kein Match gefunden**.
-
-Unter dem Diagramm listet das Panel **Regeln nach Priorität, je Stufe** auf. Zu jeder Regel sehen Sie die Spalten, die sie vergleicht, die Toleranz und die Optionen **Automatische Übereinstimmung**, **Manuelle Übereinstimmung** und **Rückfall**.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-de.png" alt="Die Liste der Regeln nach Priorität je Stufe mit den verglichenen Spalten, der Toleranz und den Regeloptionen"><figcaption><p>Unter dem Diagramm: die Regeln jeder Stufe mit den Spalten, die sie vergleichen.</p></figcaption></figure>
-
-**Beispiel.** Eine Rechnungsposition hat die Artikelnummer 4711, die Menge 10 und den Stückpreis 10.40. Die Bestellposition hat die Artikelnummer 4711, die Menge 10 und den Stückpreis 10.00. Die Toleranz für den Stückpreis beträgt 5 %.
-
-* Der Durchlauf **1.1 Exakter Abgleich aller Regeln** schlägt fehl, weil 10.40 nicht 10.00 ist. Der rote Pfeil führt zum nächsten Durchlauf.
-* Der Durchlauf **1.2 Abgleich mit Toleranz** ist erfolgreich. Die Abweichung beträgt 4 %, das liegt innerhalb von 5 %. Der grüne Pfeil führt zu **Match gefunden**, und die Verarbeitung endet.
-
-Im Diagramm ist das der Pfad 1.1, dann 1.2, dann **Match gefunden**. Den Pfad, den ein einzelnes Dokument genommen hat, finden Sie unter [Touchless Intelligence: Bestellabgleich-Diagnose](../../../../touchless-po-matching-diagnosis.md). Alle Details zur Regelseite finden Sie unter [Regeln für die Übereinstimmung von Bestellungen](purchase-order/purchase-order-matching-rules.md).
+DocBits kann das aktive PO-Abgleichsregelwerk als Flussdiagramm zeichnen, sodass Sie sehen, in welcher Reihenfolge die Regeln versucht werden und wo der Abgleich endet. Schalten Sie **PO-Match serverseitig** ein, klicken Sie auf **PO-Abgleichsregeln konfigurieren** und dann auf **Regelwerk als Diagramm**. Das Diagramm, seine Stufen und ein durchgerechnetes Beispiel beschreibt die Seite [Regeln für die Übereinstimmung von Bestellungen](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Den Pfad, den ein einzelnes Dokument genommen hat, finden Sie unter [Touchless Intelligence: Bestellabgleich-Diagnose](../../../../touchless-po-matching-diagnosis.md).
 
 ### PO-Toleranzeinstellung
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance-de.png" alt="Der Block PO-Toleranzeinstellung mit Mengen- und Einzelpreistoleranz"><figcaption><p>Toleranz für Menge und Einzelpreis.</p></figcaption></figure>
 
-Mit der [**PO-Toleranzeinstellung**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) legen Sie Toleranzstufen für Menge und Einzelpreis fest, damit geringfügige Abweichungen nicht als Nichtübereinstimmung markiert werden. Für jeden Wert wählen Sie den Betrag und die Einheit, entweder einen absoluten **Wert** oder einen Prozentsatz (**%**). Der Block enthält außerdem die [**Zusätzliche PO-Toleranzeinstellung**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#einstellung-zur-konfiguration-zusatzlicher-bestelltoleranzeinstellungen) für Fracht, Gebühren und Steuern sowie den [**PO-Deaktivierungsstatus**](purchase-order/purchase-order-disable-statuses.md).
+Die [**PO-Toleranzeinstellung**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) ist ein Schalter. Ist er eingeschaltet, legen Sie Toleranzstufen für Menge und Einzelpreis fest, damit geringfügige Abweichungen nicht als Nichtübereinstimmung markiert werden. Für jeden Wert wählen Sie den Betrag und die Einheit, entweder einen absoluten **Wert** oder einen Prozentsatz (**%**). Ein Prozentsatz muss zwischen 1 und 100 liegen. Der Block enthält außerdem die [**Zusätzliche PO-Toleranzeinstellung**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#einstellung-zur-konfiguration-zusatzlicher-bestelltoleranzeinstellungen) für Fracht, Gebühren und Steuern sowie den [**PO-Deaktivierungsstatus**](purchase-order/purchase-order-disable-statuses.md).
 
 {% hint style="info" %}
-Wenn das Dokumenttyp-Attribut `CUSTOM_RANGE_FOR_PO_TOLERANCE` aktiviert ist, stammen die Toleranzen für Einzelpreis und Menge aus diesen Dokumenttyp-Einstellungen und nicht aus dem Regelwerk. Das Regeldiagramm auf der [Seite zu den PO-Abgleichsregeln](purchase-order/purchase-order-matching-rules.md) zeigt in diesem Fall einen Hinweis an.
+Wenn der Schalter **PO-Toleranzeinstellung** eingeschaltet ist, stammen die Toleranzen für Einzelpreis und Menge aus diesen Dokumenttyp-Einstellungen und nicht aus dem Regelwerk. Das Regeldiagramm auf der [Seite zu den PO-Abgleichsregeln](purchase-order/purchase-order-matching-rules.md) zeigt in diesem Fall einen Hinweis an.
 {% endhint %}
 
 ### Lieferantenartikelnummernkarte
@@ -98,8 +84,8 @@ Die Karte **Genehmigung & Ablehnung** enthält den Genehmigungsworkflow und die 
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-de.png" alt="Die Karte Genehmigung und Ablehnung"><figcaption><p>Die Karte Genehmigung &#x26; Ablehnung.</p></figcaption></figure>
 
-* **Erste Genehmigung**: Dokumente müssen genehmigt werden, bevor sie exportiert werden können. **Design-Genehmigungsformular** öffnet den **Layout Builder** für den Genehmigungsbildschirm.
-* **Vor dem Export genehmigen V2**: Aktiviert Approval V2, das dynamische Felder anstelle statischer Felder unterstützt.
+* **Erste Genehmigung**: Dokumente müssen genehmigt werden, bevor sie exportiert werden können. bis dahin warten sie auf einen Prüfer. **Design-Genehmigungsformular** öffnet den **Layout Builder** für den Genehmigungsbildschirm. Stellen Sie sicher, dass Prüfer und Berechtigungen vorhanden sind, bevor Sie die Option einschalten.
+* **Vor dem Export genehmigen V2**: Aktiviert Approval V2, das dynamische Felder anstelle statischer Felder unterstützt. Er erscheint nur, solange **Erste Genehmigung** eingeschaltet ist.
 * **Zweite Genehmigung**: Fügt eine zusätzliche Genehmigungsebene hinzu.
 * [**Genehmigungsstempel**](approval/approval-stamp.md): Fügt dem Dokument einen Stempel hinzu, wenn es genehmigt wird.
 * [**Genehmigungsverlauf**](approval/approval-history.md): Zeigt den Genehmigungsverlauf im Genehmigungsbildschirm und in der Feldvalidierung an.
@@ -114,19 +100,23 @@ Die Karte **Vertex Tax Verifizierung** enthält **Steuerprüfung für Design Ver
 
 ## E-Rechnung Validierung
 
-Die Karte **E-Rechnung Validierung** schaltet die Validierung eingehender E-Rechnungen ein und legt fest, ob der Lieferant benachrichtigt wird, wenn eine Rechnung abgelehnt wird. Siehe [E-Rechnung Validierung](../../../document-processing/e-documents/validation-rules.md).
+Die Karte **E-Rechnung Validierung** schaltet die Validierung eingehender E-Rechnungen ein und legt fest, ob der Lieferant benachrichtigt wird, wenn eine Rechnung abgelehnt wird. Verwenden Sie sie, wenn Sie E-Rechnungen erhalten und ungültige bei Eingang abfangen möchten; die Benachrichtigung des Lieferanten ist optional, prüfen Sie daher, ob Ihre Lieferanten solche Nachrichten erhalten sollen, bevor Sie sie einschalten. Siehe [E-Rechnung Validierung](../../../document-processing/e-documents/validation-rules/README.md).
 
 ## Tabelle Extraktion
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-table-extraction-de.png" alt="Die Karte Tabelle Extraktion"><figcaption><p>Die Karte Tabelle Extraktion.</p></figcaption></figure>
 
-* **Tabellenvalidierung überspringen**: Umgeht die Standardvalidierung von Tabellendaten. Verwenden Sie diese Option, wenn eine flexible Datenhandhabung erforderlich ist oder wenn bestimmte Validierungsschritte übersprungen werden können, um die Leistung zu verbessern.
+* **Tabellenvalidierung überspringen**: Umgeht die Standardvalidierung von Tabellendaten. Bei eingeschaltetem Schalter wird die Tabelle weiterhin geprüft, das Ergebnis gilt aber immer als gültig, sodass extrahierte Tabellenzeilen nie als ungültig gemeldet werden. DocBits wird dadurch nicht schneller. Das Überspringen der Validierung senkt den Schutz vor falsch extrahierten Zeilen; verwenden Sie es daher nur für Dokumenttypen, bei denen der Tabelleninhalt anderweitig geprüft wird.
+
+## Total Amount Validation
+
+Die Karte **Total Amount Validation** legt fest, wie streng der berechnete Gesamtbetrag eines Dokuments mit dem extrahierten verglichen wird: eine exakte Übereinstimmung oder eine Toleranz als Betrag oder Prozentsatz. Die Karte wird für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge angezeigt. Siehe [Total Amount Validation](total-amount-validation.md).
 
 ## Einstellungen exportieren
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-de.png" alt="Die Karte Einstellungen exportieren"><figcaption><p>Die Karte Einstellungen exportieren.</p></figcaption></figure>
 
-* **Mehrfachexport**: Erlaubt es, ein Dokument mehr als einmal zu exportieren.
+* **Mehrfachexport**: Erlaubt mehr als eine Exportkonfiguration für den Dokumenttyp. Er ist standardmäßig ausgeschaltet; ohne ihn wird eine zweite Exportkonfiguration für denselben Dokumenttyp abgelehnt. Verwenden Sie ihn bewusst: Mehrere Konfigurationen, die in dasselbe ERP exportieren, können zu Doppelbuchungen führen.
 * **PDF-Format exportieren**: **Dateiformat exportieren** legt das PDF-Format fest, das beim Export von Dokumenten verwendet wird, zum Beispiel **Originaldokument**.
 * [**Alternativer Export**](purchase-order/alternate-export.md): Richtet einen alternativen Export für einen ausgewählten Dokumentstatus ein. Wählen Sie den **Status** und die **Exportkonfiguration**, die dafür ausgeführt wird, und schalten Sie die Einstellung dann ein.
 
@@ -134,4 +124,4 @@ Die Karte **E-Rechnung Validierung** schaltet die Validierung eingehender E-Rech
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-duplicate-detection-de.png" alt="Die Karte Duplikaterkennung"><figcaption><p>Die Karte Duplikaterkennung.</p></figcaption></figure>
 
-Die Karte enthält **Erkennung von doppelten Dokumenten** mit den Feldern, die festlegen, was als Duplikat gilt, und dem Intervall, in dem Dokumente verglichen werden, sowie die Optionen **Erkennung doppelter Rechnungen**, **Export doppelter Dokumente blockieren** und **Steuerfreie Zeile ignorieren**. Alle drei tragen die Kennzeichnung **Empfohlen**. Siehe [Erkennung doppelter Belege](duplicate-document-handling.md), wie ein markiertes Dokument behandelt wird.
+Die Karte enthält **Erkennung von doppelten Dokumenten** mit den Feldern, die festlegen, was als Duplikat gilt, und dem Intervall, in dem Dokumente verglichen werden, sowie die Optionen **Erkennung doppelter Rechnungen**, **Export doppelter Dokumente blockieren** und **Steuerfreie Zeile ignorieren**. Alle drei tragen die Kennzeichnung **Empfohlen**. **Steuerfreie Zeile ignorieren** ist standardmäßig eingeschaltet. Siehe [Erkennung doppelter Belege](duplicate-document-handling.md), wie ein markiertes Dokument behandelt wird.

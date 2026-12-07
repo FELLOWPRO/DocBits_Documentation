@@ -16,7 +16,7 @@ Die Herkunft steht weiterhin zur Verfügung – als eine Bedingung unter vielen.
 
 | Anforderung | Klassische herkunftsbasierte Layouts | Mit Auswahlregeln |
 | --- | --- | --- |
-| Die Rechnungen eines Lieferanten brauchen zusätzliche Felder (Projekt, Zollnummer) | ohne neue Herkunft nicht möglich | Regel *Supplier ID is 20723* → Layout „Rechnung mit Projektfeldern“ |
+| Die Rechnungen eines Lieferanten brauchen zusätzliche Felder (Projekt, Zollnummer) | ohne neue Herkunft nicht möglich | Regel *Supplier ID is 10020* → Layout „Rechnung mit Projektfeldern“ |
 | DE-, AT- und CH-Dokumente sollen gleich aussehen | drei Kopien desselben Layouts, die gepflegt werden müssen | ein Layout, eine Regel pro Herkunft (oder eine ANY-Gruppe), die darauf verweist |
 | E-Rechnungen brauchen einen einfacheren Bildschirm als gescannte PDFs | nicht möglich | Regel *Extraction Method is ELECTRONIC\_DOCUMENT_ → Layout „E-Rechnung“ |
 | Rechnungen mit hohem Wert brauchen mehr Felder auf dem Genehmigungsbildschirm | nicht möglich | Approval-Regel *Total Amount greater than 10000* → Layout „Genehmigung hoher Beträge“ |
@@ -33,7 +33,7 @@ Regelbasierte Layouts werden **pro Dokumenttyp** von einem **Organisationsadmini
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Der Abschnitt Manage Layouts in den zusätzlichen Einstellungen eines Dokumenttyps, mit dem Untertitel Enable Layout Management und dem eingeschalteten Schalter Manage Layouts."><figcaption><p>Der Schalter Manage Layouts in den zusätzlichen Einstellungen eines Dokumenttyps</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
-Der Link **Layouts** auf der Karte des Dokumenttyps öffnet nun **Layouts & Selection Rules**.
+Der Link **Layouts** auf der Karte des Dokumenttyps öffnet immer **Layouts & Selection Rules**. Der Schalter ändert, wie das Layout gewählt wird und wie es sich öffnet: Mit eingeschaltetem **Manage Layouts** wählen [Auswahlregeln](#so-wird-ein-layout-ausgewahlt) das Layout, und die Layouts öffnen sich im regelbasierten Builder; ist der Schalter aus, zeigt die Seite nur die Layouts, sie öffnen sich im herkunftsbasierten Builder ([Origin-Layouts](../../../../setup/document-types/origin-layouts.md)), und die Origin des Dokuments wählt das Layout. Der Tab **Selection rules** bleibt in beiden Fällen sichtbar.
 
 ### Was beim Einschalten passiert
 
@@ -47,7 +47,7 @@ DocBits wandelt Ihre vorhandenen herkunftsbasierten Layouts einmalig in Regeln u
 
 Es wird nichts gelöscht oder an den Layouts selbst geändert. Unmittelbar nach der Aktivierung erhält daher jedes Dokument genau das Layout, das es auch vorher erhalten hat. Erst wenn Sie Regeln hinzufügen oder ändern, ändert sich das Verhalten.
 
-**Beim Ausschalten** kehrt der Dokumenttyp sofort zur herkunftsbasierten Auswahl zurück. Die Regeln bleiben erhalten, werden aber nicht verwendet, und sie wirken wieder, sobald Sie den Schalter erneut einschalten.
+**Beim Ausschalten** kehrt der Dokumenttyp sofort zur herkunftsbasierten Auswahl zurück. Die Regeln bleiben erhalten, werden aber nicht verwendet, und sie wirken wieder, sobald Sie den Schalter erneut einschalten. Nur ein Organisationsadministrator kann den Schalter umlegen.
 
 ## Der Bildschirm „Layouts & Selection Rules“
 
@@ -56,7 +56,7 @@ Es wird nichts gelöscht oder an den Layouts selbst geändert. Unmittelbar nach 
 
 * **Layouts / Selection rules** (in der Kopfzeile der Seite) wechseln zwischen der Liste der Layouts und der Liste der Regeln. Die Zahlen zeigen, wie viele es jeweils gibt.
 * **Field Validation / Approval / Reject / Review** wechseln den **Bildschirm**. Jeder Bildschirm hat eigene Layouts, eigene Regeln und ein eigenes Standardlayout – eine Approval-Regel ändert niemals den Validierungsbildschirm.
-* Auf dem Tab **Layouts** können Sie Layouts erstellen, bearbeiten, klonen und löschen. Jede Karte zeigt, ob eine Regel das Layout verwendet („Not targeted by rules“, wenn keine es tut). Filtern Sie mit **All / My layouts / System**; Systemlayouts werden mit DocBits ausgeliefert und können angezeigt und geklont, aber nicht geändert werden.
+* Auf dem Tab **Layouts** können Sie Layouts erstellen, bearbeiten, klonen und löschen. Jede Karte zeigt, ob eine Regel das Layout verwendet („Not targeted by rules“, wenn keine es tut). Filtern Sie mit **All / My layouts / System**; Systemlayouts werden mit DocBits ausgeliefert und können angezeigt und geklont, aber nicht geändert oder gelöscht werden. Als Name eines Klons wird der Layoutname gefolgt von **(Clone)** vorgeschlagen, bei vergebenem Namen mit einer Nummer. Ein Layout, auf das noch eine Regel verweist, lässt sich nicht löschen.
 
 {% hint style="info" %}
 Erste und zweite Genehmigung teilen sich die Layouts und Regeln von **Approval**. Damit die zweite Genehmigungsstufe einen eigenen Bildschirm erhält, fügen Sie eine Approval-Regel mit der Bedingung *Document Status is Pending second approval* hinzu – siehe das [Beispiel](layout-selection-rules.md#different-screens-for-first-and-second-approval).
@@ -78,7 +78,7 @@ Regeln des Bildschirms **Field Validation**:
 
 | Priorität | Regel | Bedingung | Layout |
 | --- | --- | --- | --- |
-| 5 | Behaelterbau invoices | *Supplier ID is HP0000278* | Rechnung mit Projektfeldern |
+| 5 | Project invoices | *Supplier ID is 10020* | Rechnung mit Projektfeldern |
 | 10 | E-Rechnungen | *Extraction Method is ELECTRONIC\_DOCUMENT_ | E-Rechnung |
 | 2020 | Layout for DE | *Document Origin is DE* | Field Validation Layout (DE) |
 | — | Standardlayout | — | Field Validation Layout (Base) |
@@ -87,7 +87,7 @@ Welches Layout jedes Dokument erhält:
 
 | Dokument | Lieferant | Extraktion | Herkunft | Layout | Begründung |
 | --- | --- | --- | --- | --- | --- |
-| 1 | HP0000278 | E-Rechnung | DE | Rechnung mit Projektfeldern | Priorität 5 passt zuerst; spätere Regeln werden nicht geprüft |
+| 1 | 10020 | E-Rechnung | DE | Rechnung mit Projektfeldern | Priorität 5 passt zuerst; spätere Regeln werden nicht geprüft |
 | 2 | 10040 | E-Rechnung | DE | E-Rechnung | Priorität 5 passt nicht, 10 schon |
 | 3 | 10040 | gescanntes PDF | DE | Field Validation Layout (DE) | nur die Herkunftsregel passt |
 | 4 | 10040 | gescanntes PDF | US | Field Validation Layout (Base) | keine Regel passt → Standardlayout |
@@ -111,10 +111,16 @@ Jede Zeile zeigt die **Priorität** (die erste Zeile ist mit **FIRST** markiert)
 | Eine Regel bearbeiten | Auf die Zeile klicken |
 | Die Reihenfolge ändern | Den Griff links in der Zeile nach oben oder unten ziehen. Die neue Reihenfolge wird sofort gespeichert. |
 | Eine Regel ausschalten | Schalter **Active**. Inaktive Regeln werden ignoriert. |
-| Duplizieren oder löschen | Menü **⋮** der Zeile |
+| Das Ziellayout bearbeiten | **Edit layout** in der Zeile oder im Menü **⋮** |
+| Duplizieren, exportieren oder löschen | Menü **⋮** der Zeile (Systemregeln lassen sich nicht exportieren) |
+| Regeln exportieren oder importieren | **Export** und **Import** über der Tabelle, siehe unten |
 | Eine Regel suchen | **Search rules…** |
 
 Das Badge **Source** zeigt, woher eine Regel stammt: **System**-Regeln werden mit DocBits ausgeliefert. Wenn Sie eine bearbeiten, wird eine Kopie für Ihre Organisation erstellt und als **Customized** angezeigt; das Original bleibt unverändert und kann wiederhergestellt werden. Von Ihnen erstellte Regeln sind **Custom**.
+
+### Regeln exportieren und importieren
+
+**Export** lässt Sie die zu exportierenden Regeln auswählen und lädt sie als JSON-Datei herunter, die nach dem Dokumenttyp benannt ist (zum Beispiel `layout_selection_rules_INVOICE_20261111.json`). Systemregeln werden nicht angeboten. **Import** liest eine solche Datei, zum Beispiel um Regeln in eine andere Organisation oder Umgebung zu übernehmen, und zeigt eine Vorschau mit den Regeln, die importiert, übersprungen würden oder fehlschlagen, bevor etwas geschrieben wird. Existiert bereits eine Regel mit demselben Namen, wählen Sie, wie damit umgegangen wird: **skip** (Standard) oder Import unter einem neuen Namen. Öffnen Sie nach einem Import jede neue Regel und prüfen Sie, ob ihr Ziellayout das beabsichtigte Layout ist.
 
 ### Das Standardlayout
 
@@ -137,11 +143,11 @@ Der Satz oben fasst die Regel zusammen, während Sie sie aufbauen: „When doc.d
 
 | Einstellung | Wirkung |
 | --- | --- |
-| **Rule Name** | Wird in der Regelliste angezeigt. Beschreiben Sie den Geschäftsfall: „Behaelterbau invoices“, „E-Rechnungen“, „Genehmigung hoher Beträge“. |
+| **Rule Name** | Wird in der Regelliste angezeigt. Beschreiben Sie den Geschäftsfall: „Project invoices“, „E-Rechnungen“, „Genehmigung hoher Beträge“. |
 | **Rule key** | Wird aus dem Namen erzeugt und bleibt gleich, wenn Sie die Regel umbenennen. |
 | **Document Type** / **Layout type** | Der Dokumenttyp und der Bildschirm, für den die Regel gilt. Wird von der Stelle übernommen, an der Sie **New rule** angeklickt haben. |
 | **Priority** | Niedrigere Zahlen werden zuerst geprüft. Lassen Sie Lücken (5, 10, 20 …), damit Sie später Regeln einfügen können. |
-| **Log execution** | Zeichnet jede Auswertung der Regel auf, damit Sie später nachvollziehen können, warum ein Dokument gepasst hat oder nicht. Lassen Sie es aus, bis Sie diese Spur brauchen. |
+| **Log execution** | Zeichnet jede Auswertung der Regel auf, damit Sie später nachvollziehen können, warum ein Dokument gepasst hat oder nicht. Lassen Sie es aus, bis Sie diese Spur brauchen. Siehe [Regelausführungsprotokolle](../rule-execution-logs.md). |
 
 ### Schritt 2 – Applies when
 
@@ -159,14 +165,14 @@ Lassen Sie den Schritt leer, damit die Regel bei dieser Priorität auf jedes Dok
 
 Klicken Sie auf das Layout, das das Dokument erhalten soll. Die Liste zeigt Ihre eigenen Layouts und die Systemlayouts des ausgewählten Bildschirms. Ein Layout kann nicht gelöscht werden, solange eine Regel darauf verweist.
 
-### Live-Vorschau · /resolve
+### Live-Vorschau
 
 Der Bereich rechts zeigt, was die Regel für ein Beispieldokument bewirkt, das die Werte Ihrer Bedingungen hat:
 
 | Zeile | Bedeutung |
 | --- | --- |
 | **Sample document** | Die für die Vorschau verwendeten Werte, entnommen aus Ihren Bedingungen |
-| **matched\_by** | `rule`, wenn eine Regel gepasst hat, andernfalls das Standardlayout |
+| **matched\_by** | Ob eine Regel gepasst hat (`rule`) oder das Standardlayout verwendet wird |
 | **Resolved layout** | Das Layout, das das Beispieldokument erhalten würde |
 | **Priority hit** | Die Priorität der Regel, die gepasst hat |
 | **watched\_fields** | Die Felder, von denen die Layoutauswahl abhängt. Ändert ein Benutzer eines davon, wird das Layout erneut gewählt. |
@@ -177,7 +183,7 @@ Klicken Sie auf **Create Rule** (beim Bearbeiten auf **Save rule**), um zu speic
 
 ### Zusätzliche Felder für einen Lieferanten
 
-Bildschirm **Field Validation** · Priorität **5** · *Supplier ID is HP0000278* · Ziel *Rechnung mit Projektfeldern* (ein Klon Ihres Standardlayouts mit den zusätzlichen Feldern für Projekt und Kostenstelle).
+Bildschirm **Field Validation** · Priorität **5** · *Supplier ID is 10020* · Ziel *Rechnung mit Projektfeldern* (ein Klon Ihres Standardlayouts mit den zusätzlichen Feldern für Projekt und Kostenstelle).
 
 ### Ein Layout für mehrere Länder
 

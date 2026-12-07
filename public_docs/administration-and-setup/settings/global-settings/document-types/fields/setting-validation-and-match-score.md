@@ -1,25 +1,34 @@
 # Festlegen von Validierung und Match Score
 
-In **Felder** können Sie Validierung und Erkennungsschwellenwerte für einen Dokumenttyp festlegen. Diese Seite verwendet **Rechnung** in einer Dokumentationstestorganisation. Sie erläutert das aktuelle Kontrollkästchen **ÜBERPRÜFUNG ERFORDERLICH** und die **Match Score**-Steuerung.
+**Validierung erzwingen**, **OCR** und **Abgleichswert** (Match Score) entscheiden, wann ein Feldwert die Aufmerksamkeit einer Person braucht. Es sind getrennte Einstellungen, die Sie für jedes Feld eines Dokumenttyps festlegen können.
 
-## Felder-Einstellungen öffnen
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie auf der Karte des Dokumenttyps **Felder** und suchen Sie mit **Suche nach Name** ein Feld, zum Beispiel `invoice_id` (angezeigt als **Rechnungsnummer**). Klicken Sie nach jeder Änderung auf **Einstellungen speichern**.
 
-1. Gehen Sie zu **Einstellungen → Dokumenttypen → Rechnung → Felder**.
-2. Verwenden Sie **Suche nach Name**, um ein Feld zu finden, zum Beispiel `invoice_number` (angezeigt als **Rechnungsnummer**).
-3. Prüfen Sie die Feldzeile, bevor Sie eine Einstellung ändern. **ERFORDERLICH**, **Schreibgeschützt**, **Versteckt** und **ÜBERPRÜFUNG ERFORDERLICH** sind getrennte Kontrollkästchen.
+<figure><img src="../../../../../.gitbook/assets/dbdc-143-fields-overview-de-20261011.png" alt="Deutsche Feldeinstellungen mit getrennten Spalten für Validierung erzwingen, OCR und Abgleichswert."><figcaption><p>Validierung erzwingen, OCR und Abgleichswert sind getrennte Spalten in der Feldzeile.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-143-fields-overview-de-20261011.png" alt="Deutsche Sandbox-Seite Felder mit Erkennungseinstellungen, OCR- und Match-Score-Reglern, Feldspalten und Einstellungen speichern"><figcaption>Die Erkennungssteuerungen stehen über der Feldliste.</figcaption></figure>
+## Validierung erzwingen
 
-## ÜBERPRÜFUNG ERFORDERLICH (Force Validation)
+Ist **Validierung erzwingen** eingeschaltet, muss ein Benutzer den Wert des Feldes in der Validierungsmaske bestätigen. Bis dahin wird das Feld als „erfordert Validierung“ gemeldet und das Dokument ist nicht bereit. Verwenden Sie die Option für Werte, bei denen ein Fehler teuer ist, etwa Beträge oder Bankdaten.
 
-Aktivieren Sie **ÜBERPRÜFUNG ERFORDERLICH** in der Feldzeile, um für dieses Feld eine strengere Validierung anzuwenden. Das Kontrollkästchen ist von **ERFORDERLICH** getrennt: Ein Feld als erforderlich zu markieren wählt ÜBERPRÜFUNG ERFORDERLICH nicht automatisch mit aus. Das Kontrollkästchen kann nicht verfügbar sein, wenn ein Feld ausgeblendet oder schreibgeschützt ist. Klicken Sie nach dem Ändern der Feldkonfiguration auf **Einstellungen speichern**.
+* Sie ist von **Erforderlich** getrennt. **Erforderlich** prüft nur, dass das Feld einen Wert hat; ein Feld als erforderlich zu markieren schaltet Validierung erzwingen nicht ein.
+* Das Kontrollkästchen ist für **Versteckt**e Felder gesperrt; wenn Sie **Versteckt** einschalten, wird auch Validierung erzwingen ausgeschaltet.
+* Es erstellt keine Vergleichsregel und keinen regulären Ausdruck. Eigene Prüfungen werden gesondert eingerichtet, siehe [Benutzerdefinierte Validierungsregeln](../custom-validation-rules.md).
 
-Die alten Anweisungen schlugen vor, hier numerische Grenzwerte oder reguläre Ausdrücke einzugeben. Die aktuelle Felder-Tabelle zeigt in der Zelle ÜBERPRÜFUNG ERFORDERLICH keinen Regeleditor. Für feldspezifische Regeln siehe [Konfigurieren von Feldeigenschaften](configuring-field-properties-1.md).
+## OCR-Schwellenwert
 
-## Match Score
+Der Wert **OCR** ist die minimale Erkennungskonfidenz (0 bis 100), die ein Wert benötigt. Ist die Konfidenz eines extrahierten Wertes niedriger und hat noch niemand das Feld bestätigt, markiert DocBits das Feld mit der Meldung „niedrige Konfidenz“, damit ein Benutzer es prüft.
 
-**Match Score** ist ein numerischer Schwellenwert, kein fester Referenzwert. Die Regler **OCR** und **MATCH SCORE** unter **ERKENNUNGSEINSTELLUNGEN** wenden ihren Wert auf die Feldzeilen des Dokumenttyps an; verwenden Sie das **MATCH SCORE**-Eingabefeld einer Feldzeile für einen einzelnen Wert. In der Testorganisation zeigen beide Regler **80**, die Zeile `invoice_number` zeigt **60**. Prüfen Sie die betroffenen Felder und klicken Sie dann auf **Einstellungen speichern**.
+## Match-Score-Schwellenwert
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-143-invoice-id-settings-de-20261011.png" alt="Deutsche Sandbox-Feldzeile invoice_number mit aktivierter ÜBERPRÜFUNG ERFORDERLICH und Match Score 60"><figcaption>Suchen Sie nach einem Feld, um sein Kontrollkästchen ÜBERPRÜFUNG ERFORDERLICH und seinen Match-Score-Wert zu prüfen.</figcaption></figure>
+Der Wert **Abgleichswert** ist der minimale Abgleichswert (0 bis 100), den ein Wert benötigt. Ist der Wert eines extrahierten Wertes niedriger und hat noch niemand das Feld bestätigt, markiert DocBits das Feld mit der Meldung „niedriger Match Score“.
 
-**OCR** ist ein separater Erkennungsschwellenwert neben dem Match Score. **STANDARDEINSTELLUNGEN WIEDERHERSTELLEN** setzt die Einstellungen zurück; verwenden Sie es nur, wenn Sie Ihre eigenen Schwellenwerte verwerfen möchten. Weitere Feldoptionen finden Sie in der [Felder-Übersicht](README.md).
+## Standardwerte und feldspezifische Werte
+
+* Jede Feldzeile trägt ihren eigenen Wert für **OCR** und **Abgleichswert**, 50, sofern nicht geändert. Die Regler oben schreiben ihren Wert auf einmal in alle Zeilen und ersetzen feldspezifische Werte.
+* Ein Wert in einer Feldzeile gilt nur für dieses Feld; es gibt keine Vererbung von den Reglern.
+* Ein höherer Schwellenwert erzeugt mehr Warnungen und mehr manuelle Prüfungen, ein niedrigerer weniger. Beginnen Sie mit den Standardwerten und ändern Sie einen Schwellenwert nur für Felder, die regelmäßig falsche Werte oder unnötige Warnungen verursachen.
+* **Standardwerte wiederherstellen** setzt alle Feldeinstellungen des Dokumenttyps zurück (nicht nur die Schwellenwerte), sofort und ohne Bestätigung. Verwenden Sie es nur, wenn Sie alle Ihre eigenen Einstellungen verwerfen möchten.
+
+Ein Feld wird in dieser Reihenfolge geprüft: **Erforderlich** (Wert fehlt), dann **Validierung erzwingen**, dann die Schwellenwerte für OCR und Abgleichswert.
+
+Zu den anderen Spalten siehe [Felder](README.md) und [Feldeigenschaften konfigurieren](configuring-field-properties-1.md).

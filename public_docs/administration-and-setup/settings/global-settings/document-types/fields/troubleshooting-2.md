@@ -1,28 +1,16 @@
 # Fehlerbehebung
 
-## Behebung häufiger Probleme
+Typische Probleme mit Feldern und wie Sie die zugehörige Einstellung finden. Alle Einstellungen stehen auf der Seite **Feldeinstellungen**: **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, dann **Felder** auf der Karte des Dokumenttyps.
 
-Hier finden Sie Ratschläge zur Behebung häufiger Probleme in einem Belegverarbeitungssystem, einschließlich Feldern, die Daten nicht korrekt erfassen, OCR-Fehlern und Problemen mit Validierungsregeln:
+| Symptom | Was Sie prüfen sollten |
+| --- | --- |
+| Ein Feld bleibt nach der Extraktion leer | Prüfen Sie in der Feldzeile **KI nutzen**. **No** bedeutet, dass die KI-Extraktion das Feld nicht füllt; **Default** behält das eingebaute Verhalten des Feldes bei. |
+| Ein Dokument lässt sich nicht validieren und ein Feld ist als erforderlich markiert | Das Feld ist **Erforderlich** und hat keinen Wert. Füllen Sie das Feld oder schalten Sie **Erforderlich** für den Dokumenttyp aus, wenn der Wert nicht immer vorhanden ist. |
+| Ein Feld zeigt „erfordert Validierung“ | **Validierung erzwingen** ist für das Feld eingeschaltet. Ein Benutzer muss den Wert in der Validierungsmaske bestätigen. Schalten Sie die Option nur aus, wenn der Wert keine manuelle Prüfung braucht. |
+| Ein Feld zeigt eine Meldung zu niedriger Konfidenz oder niedrigem Match Score | Die Erkennungskonfidenz liegt unter dem Schwellenwert **OCR** oder der Abgleich unter dem Schwellenwert **Abgleichswert** des Feldes (oder der Standardregler oben). Prüfen Sie den Wert; senken Sie den Schwellenwert nur, wenn die Warnungen nicht hilfreich sind. |
+| Ein Feld lässt sich nicht bearbeiten | **Schreibgeschützt** ist für das Feld eingeschaltet. |
+| Ein Feld wird nicht angezeigt | **Versteckt** ist für das Feld eingeschaltet. Das Einschalten von Versteckt schaltet auch Erforderlich und Validierung erzwingen aus. |
+| Eine Änderung hat keine Wirkung | **Einstellungen speichern** wurde nicht angeklickt, oder Sie haben einen anderen Dokumenttyp geändert. Einstellungen werden je Dokumenttyp gespeichert. |
+| Viele Felder haben sich gleichzeitig geändert | Das Kontrollkästchen in einer Spaltenüberschrift schaltet diese Spalte für alle Felder des Dokumenttyps ein oder aus. Prüfen Sie die Zeilen vor dem Speichern, und beachten Sie, dass **Standardwerte wiederherstellen** alle Feldeinstellungen des Dokumenttyps sofort und ohne Bestätigung zurücksetzt. Die Regler für OCR und Abgleichswert überschreiben den Wert jeder Zeile. |
 
-### Felder erfassen Daten nicht korrekt:
-
-* Überprüfen Sie die Konfiguration des betreffenden Feldes, um sicherzustellen, dass der richtige Feldtyp verwendet wird und alle erforderlichen Eigenschaften korrekt festgelegt sind.
-* Stellen Sie sicher, dass die Benutzer die richtigen Anweisungen haben, um Daten korrekt in das Feld einzugeben, und stellen Sie bei Bedarf Schulungen oder Richtlinien bereit.
-* Wenn das Problem weiterhin besteht, führen Sie Tests durch, um festzustellen, ob das Problem systembedingt ist oder nur bei bestimmten Eingaben auftritt. Dies kann Ihnen helfen, die Ursache des Problems genauer zu bestimmen.
-
-### OCR-Fehler:
-
-* Überprüfen Sie die Qualität der gescannten Belege, einschließlich der Lesbarkeit des Textes und etwaiger Verzerrungen oder Unschärfen.
-* Passen Sie die OCR-Einstellungen an, einschließlich der Sprache, des Texterkennungsalgorithmus und anderer Parameter, um die Genauigkeit zu verbessern. Führen Sie eine OCR-Vorschau oder Testläufe durch, um die Leistung des OCR-Systems zu überprüfen und potenzielle Fehlerquellen zu identifizieren.&#x20;
-* Wenn OCR-Fehler weiterhin bestehen, sollten Sie die Implementierung eines fortschrittlichen OCR-Systems oder die Nutzung externer OCR-Dienste in Betracht ziehen.
-
-### Probleme mit Validierungsregeln:
-
-* Überprüfen Sie die Konfiguration der Validierungsregeln, um sicherzustellen, dass sie korrekt eingerichtet sind und die gewünschten Kriterien erfüllen.
-* Stellen Sie sicher, dass Validierungsregeln nicht zu restriktiv sind und die tatsächlichen Daten sorgfältig berücksichtigen.
-* Führen Sie Tests durch, um sicherzustellen, dass Validierungsregeln wie erwartet funktionieren, und prüfen Sie, ob sie angemessen auf unerwartete Daten oder Randfälle reagieren.
-* Stellen Sie den Benutzern Anleitungen und Fehlermeldungen zur Verfügung, um sie auf etwaige Validierungsfehler aufmerksam zu machen und ihnen bei der Eingabe der korrekten Daten zu helfen.
-
-
-
-Durch die systematische Überprüfung und Behebung dieser häufigen Probleme können Sie die Leistung und Genauigkeit Ihres Belegverarbeitungssystems verbessern und sicherstellen, dass es reibungslos und effizient funktioniert.
+Die Bedeutung jeder Spalte steht unter [Felder](README.md) und [Validierung und Match Score festlegen](setting-validation-and-match-score.md).

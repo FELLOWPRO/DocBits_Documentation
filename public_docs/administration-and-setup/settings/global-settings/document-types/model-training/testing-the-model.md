@@ -1,29 +1,32 @@
-# Testen des Modells
+# Das Modell testen
 
-## Mit unabhängigen Testbelegen prüfen
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-de-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-de-light-20261029.png" alt="Diagramm des Tests: ein unabhängiges Testdokument hochladen und das Ergebnis lesen"></picture><figcaption><p>Mit unabhängigen Testdokumenten auswerten</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-de-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-de-light-20261029.png" alt="Mit unabhängigen Testbelegen prüfen"></picture><figcaption><p>Mit unabhängigen Testbelegen prüfen</p></figcaption></figure>
+Die **Test-Klassifizierung** prüft, welchen Dokumenttyp und welche Origin DocBits einem Dokument zuordnet. Verwenden Sie sie nach jedem Training, um zu sehen, ob das Modell Ihre Dokumente richtig erkennt.
 
-Trainingsdaten und Testbelege erfüllen unterschiedliche Aufgaben. Legen Sie für unabhängige Testbelege die erwarteten Dokumenttypen und Feldwerte fest und vergleichen Sie diese mit den Vorhersagen. Dokumentieren Sie Modellversion, Stichprobe, Abweichungen und technische Fehler. Verbessern Sie gezielt und wiederholen Sie den Test mit demselben Prüfprotokoll. Die dargestellten Werte sind ein Beispiel und keine Genauigkeitsmessung.
+Testen Sie mit Dokumenten, die **nicht** für das Training verwendet wurden, sonst sagt das Ergebnis wenig über neue Dokumente aus.
 
+## Einen Test durchführen
 
-Teste mit repräsentativen Dokumenten, die nicht für das Training verwendet wurden. Halte für jedes Dokument die erwarteten Antworten fest: den Dokumenttyp und bei einer Bewertung der Extraktion auch die Feldwerte.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps, den Sie testen möchten, **Model Training**.
+2. Klicken Sie auf **Test-Klassifizierung**.
+3. Ziehen Sie ein PDF in den Dialog oder wählen Sie es über das Upload-Feld aus.
+4. Warten Sie auf das Ergebnis.
 
-## Test durchführen
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-de.png" alt="Seite Modell trainieren mit den Schaltflächen Import, Modell trainieren und Test-Klassifizierung über der Liste der Trainingsdokumente"><figcaption><p>Die Schaltfläche Test-Klassifizierung steht neben Modell trainieren.</p></figcaption></figure>
 
-1. Öffne das Modelltraining des zu prüfenden Dokumenttyps.
-2. Wähle den Klassifikationstest, sofern deine Version diese Funktion bietet.
-3. Wähle die Stichprobe und starte die Bewertung mit den verfügbaren Optionen.
-4. Warte den Abschluss ab und dokumentiere Ergebnisse und Fehler. Ein technischer Fehler oder ein unvollständiger Test gilt nicht als korrekte Klassifikation.
+## Das Ergebnis lesen
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-de.png" alt="Deutsche Modelltrainingsansicht mit ausgeblendeten Einträgen. Die Aktion ist in dieser Version fehlerhaft mit „Trainingsmodel“ beschriftet. Es wurde kein Training oder Klassifizierungstest gestartet."><figcaption><p>Deutsche Modelltrainingsansicht mit ausgeblendeten Einträgen. Die Aktion ist in dieser Version fehlerhaft mit „Trainingsmodel“ beschriftet. Es wurde kein Training oder Klassifizierungstest gestartet.</p></figcaption></figure>
+| Ergebnis | Bedeutung |
+| --- | --- |
+| **Status** | **Success**, wenn der gefundene Dokumenttyp dem getesteten Dokumenttyp entspricht, sonst **Failed**. |
+| **Doc Type** und **Doc Type Score** | Der Dokumenttyp, den DocBits gefunden hat, und wie sicher es sich ist, in Prozent. Wird nur bei **Success** angezeigt. |
+| **Doc Locale** und **Doc Locale Score** | Die Origin (Land oder Sprache), die DocBits gefunden hat, und wie sicher es sich ist, in Prozent. Wird nur bei **Success** angezeigt. |
 
-## Ergebnisse bewerten
+Bei **Failed** zeigt DocBits nur das Badge. Es zeigt weder, welcher Dokumenttyp gefunden wurde, noch einen Wert. Der Test verwendet die aktuelle Klassifizierung Ihrer Organisation einschließlich ihrer Klassifizierungsregeln, nicht nur das trainierte Modell.
 
-Vergleiche Vorhersagen mit den erwarteten Antworten und untersuche Fehler nach Typ und Format. Wenn du Genauigkeit, Präzision, Recall oder F1-Wert berechnest, nenne auch Stichprobengröße und bewertete Kategorien. Schreibe dem Produkt keine Kennzahlen zu, die deine Version nicht anzeigt. Du kannst sie getrennt aus exportierten oder protokollierten Ergebnissen berechnen.
+Ein einzelner erfolgreicher Test garantiert nicht dasselbe Ergebnis für jedes künftige Dokument. Testen Sie mehrere Dokumente, auch verschiedener Lieferanten und Layouts, und notieren Sie, welche fehlschlagen.
 
-Klassifikations- und Extraktionsregeln sind vom Modelltraining getrennte Einstellungen. Prüfe ihren Einfluss, wenn sie an der Verarbeitung beteiligt sind. Ändere eine Regel nicht allein, um einen Fehler in der Teststichprobe zu verdecken.
+## Wenn Tests fehlschlagen
 
-## Verbessern und erneut testen
-
-Korrigiere Trainingsdaten, Kennzeichnungen oder tatsächlich verfügbare Einstellungen und trainiere das Modell bei Bedarf erneut. Wiederhole den Test nach demselben Verfahren und behalte eine unabhängige Stichprobe. Dokumentiere Version, Daten, Ergebnisse und Regressionen. Ein gutes Stichprobenergebnis garantiert keine identische Leistung bei allen zukünftigen Dokumenten.
+Importieren Sie mehr und vielfältigere Muster des fehlgeschlagenen Dokumenttyps, trainieren Sie erneut und wiederholen Sie den Test mit denselben Dokumenten. Siehe [Bewährte Vorgehensweisen](best-practices.md).

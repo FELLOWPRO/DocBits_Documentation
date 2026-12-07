@@ -1,41 +1,22 @@
 # Zweck und Verwendung
 
-## Eine ordnungsgemäße Konfiguration der Felder in DocBits ist entscheidend, um sicherzustellen, dass Daten korrekt erfasst, verarbeitet und gespeichert werden können.&#x20;
+Die **Feldeinstellungen** steuern je Dokumenttyp, wie jedes Feld bei der Verarbeitung und Validierung behandelt wird: ob es gefüllt sein muss, ob Benutzer es sehen oder bearbeiten dürfen, ob eine Person es bestätigen muss und wie sicher die Erkennung sein muss, bevor ein Wert ohne Warnung akzeptiert wird.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_train_model_action.png" alt="Aktion zum Trainieren eines Modells in DocBits"><figcaption></figcaption></figure>
+Öffnen Sie die Seite unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps **Felder**.
 
-**Hier sind einige Gründe, warum dies wichtig ist:**
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-de.png" alt="Seite Feldeinstellungen des Dokumenttyps Rechnung mit den Erkennungsreglern oben und der Feldgruppe Rechnungsdetails darunter"><figcaption><p>Feldeinstellungen des Dokumenttyps Rechnung: oben die Erkennungsregler, darunter eine Zeile je Feld.</p></figcaption></figure>
 
-**Datenintegrität:**
+## Wann Sie Feldeinstellungen ändern
 
-* Die ordnungsgemäße Konfiguration der Felder stellt sicher, dass die in das System eingegebenen Daten korrekt sind und den erforderlichen Standards entsprechen.&#x20;
-* Dies hilft, Fehler und Ungenauigkeiten zu vermeiden, die zu falschen Analysen oder Entscheidungen führen könnten.
+* Ein Wert fehlt regelmäßig oder ist falsch und Benutzer dürfen ein Dokument nicht ohne ihn abschließen können: Markieren Sie das Feld als **Erforderlich**.
+* Ein Wert muss immer von einer Person geprüft werden, zum Beispiel ein Betrag, der ausgezahlt wird: Verwenden Sie **Validierung erzwingen**.
+* Ein Wert wird nur zur Information angezeigt oder von einem Skript gefüllt: Verwenden Sie **Schreibgeschützt** oder **Versteckt**.
+* Zu viele oder zu wenige Felder werden mit einer Warnung wegen niedriger Konfidenz oder niedrigem Abgleich markiert: Passen Sie die Schwellenwerte für **OCR** und **Abgleichswert** an.
 
+## Was Sie beachten sollten
 
+* Eine Änderung gilt nur für den ausgewählten Dokumenttyp. Andere Dokumenttypen behalten ihre eigenen Einstellungen.
+* Änderungen in den Feldzeilen werden angewendet, wenn Sie auf **Einstellungen speichern** klicken. **Standardwerte wiederherstellen**, **Feld erstellen** und **Neue Gruppe erstellen** wirken sofort.
+* Einstellungen wie **Erforderlich** und **Validierung erzwingen** ändern, was Benutzer tun müssen, bevor ein Dokument validiert werden kann. Prüfen Sie nach jeder Änderung einige echte Dokumente, idealerweise zuerst in einer Testorganisation.
 
-**Datenkonsistenz:**
-
-* Eine konsistente Feldkonfiguration stellt sicher, dass Daten in einheitlicher Weise erfasst werden, was den Vergleich und die Analyse erleichtert.&#x20;
-* Wenn beispielsweise ein Feld für Datumseingaben falsch konfiguriert ist, um verschiedene Datumsformate zuzulassen, kann dies zu Verwirrung und Inkonsistenzen führen.
-
-
-
-**Datenvalidierung:**
-
-* Durch das Konfigurieren von Feldern können Validierungsregeln festgelegt werden, um sicherzustellen, dass nur gültige Daten eingegeben werden können. Dies hilft, Fehler frühzeitig zu erkennen und die Datenqualität zu verbessern.
-
-
-
-**Effizienz der Datenverarbeitung:**
-
-* Eine genaue Konfiguration der Felder ermöglicht eine effiziente Datenverarbeitung, da Systeme die Daten besser verstehen und verarbeiten können. Dies verbessert die Effizienz bei der Datenextraktion, -transformation und beim Laden (ETL).
-
-
-
-**Datensicherheit:**
-
-* Die ordnungsgemäße Konfiguration der Felder kann auch dazu beitragen, die Sicherheit der Daten zu gewährleisten, beispielsweise durch Verschlüsselung oder Maskierung sensibler Informationen.
-
-
-
-Insgesamt ist die genaue Konfiguration der Felder in DocBits entscheidend, um Datenqualität, Konsistenz, Integrität und Sicherheit zu gewährleisten. Sie hilft Unternehmen, fundierte Entscheidungen zu treffen, indem sie auf zuverlässige und genaue Daten zugreifen.
+Die Einzelheiten jeder Spalte beschreiben [Felder](README.md) und [Feldeigenschaften konfigurieren](configuring-field-properties-1.md).

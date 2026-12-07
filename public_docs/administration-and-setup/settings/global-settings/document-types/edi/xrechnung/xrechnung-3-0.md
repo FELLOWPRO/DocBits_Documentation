@@ -1,8 +1,18 @@
-# XRechnung 3.0 CII – Feldzuordnung
+# XRechnung CII-Feldzuordnung
 
 ## Überblick
 
-Dieses Dokument beschreibt den vollständigen Ablauf der Feldzuordnung für XRechnung 3.0 im CII-Format (Cross-Industry Invoice).
+Diese Seite beschreibt den Ablauf der Feldzuordnung für XRechnung in der CII-Syntax (Cross Industry Invoice): vom CII-XML zu den DocBits-Feldern und von den DocBits-Feldern zum Export der Infor-Lieferantenrechnung (dem `SyncSupplierInvoice`-BOD, einer standardisierten Infor-Geschäftsnachricht). Die Zuordnung ist für alle folgenden Versionen identisch; nur die Klassifizierungs-URN unterscheidet sich.
+
+| XRechnung-Version | Klassifizierungs-URN |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+Die Namen in Abschnitt 2 (zum Beispiel `supplier_vat`) sind die Namen der Extraktionsfelder; die Namen in Abschnitt 3 (zum Beispiel `VENDOR_ID`) gehören zum Export. Es sind unterschiedliche Namensmengen für die beiden Schritte.
 
 ## 1. CII-XML-Struktur
 
@@ -14,8 +24,6 @@ XRechnung CII verwendet das Cross-Industry-Invoice-Format von UN/CEFACT mit folg
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | Geschäftsobjekte |
 | `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Qualifizierte Datentypen |
 | `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Unqualifizierte Datentypen |
-
-**Klassifizierungs-URN**: `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0`
 
 ## 2. CII-XML → Feldextraktion in DocBits
 

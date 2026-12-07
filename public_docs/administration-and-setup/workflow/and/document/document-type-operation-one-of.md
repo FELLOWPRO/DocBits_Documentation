@@ -32,7 +32,7 @@ Diese Karte ist darauf ausgelegt, Aktionen an Dokumenten abhängig von ihrem Typ
 
 ## Fazit:
 
-Die Workflow-Karte "Document Type Condition" spielt eine entscheidende Rolle bei der präzisen und flexiblen Steuerung dokumentbasierter Vorgänge. Durch die Verwendung einer einfachen bedingten Logik hilft sie sicherzustellen, dass Dokumente angemessen verarbeitet werden, und steigert so die Effizienz und Compliance. Eine klare Dokumentation dieser Karte hilft Benutzern zu verstehen, wie sie sie effektiv einsetzen und nutzen können, und macht sie zu einem wertvollen Bestandteil der Dokumentation Ihres ERP-Systems.
+Die Workflow-Karte **Document Type Operation one of** leitet ein Dokument anhand seines Dokumenttyps weiter oder blockiert es. Fügen Sie für jede Liste von Dokumenttypen, die denselben Weg nehmen sollen, eine eigene Karte hinzu.
 
 <!-- workflow-card-practical-example-20261021 -->
 

@@ -1,1 +1,0 @@
-# Scadenza del documento

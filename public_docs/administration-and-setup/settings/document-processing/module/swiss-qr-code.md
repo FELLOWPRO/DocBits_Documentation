@@ -1,1 +1,0 @@
-# Codice QR svizzero

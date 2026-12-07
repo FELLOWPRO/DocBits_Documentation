@@ -59,11 +59,14 @@ Se um documento não atingir a qualidade definida, o DocBits oferece três opç�
 * **Utilizar DESKEW, se disponível**\
   Esta opção corrige automaticamente a orientação dos documentos digitalizados. Endireitar imagens inclinadas ajuda a melhorar a precisão do OCR.
 *   **Versão OCR de IA**\
-    Permite selecionar uma versão específica do motor OCR baseado em IA.\
-    Isto pode ser útil se:
+    Define qual a versão do reconhecimento de texto com IA do DocBits que lê os seus documentos. Além das versões numeradas (**1\_2**, **2\_0**, **2\_1**), pode escolher **Nexus** ou **Nexus Classic**.
 
-    * Não estiver a obter os resultados pretendidos com a versão selecionada.
-    * Estiver a investigar problemas de desempenho ou precisão do OCR.
+    * **Nexus** é a nova versão de OCR. Lê o texto tal como está impresso. Um número de documento como `D-64372` é reconhecido como um único elemento.
+    * **Nexus Classic** lê os mesmos documentos, mas trata a pontuação, como os hífenes, como elementos separados, pelo que `D-64372` passa a `D - 64372`.
+
+    **Qual devo escolher?** Utilize **Nexus** em novas configurações. Se já tem regras de extração criadas com uma versão de OCR anterior, selecione **Nexus Classic**. As suas regras existentes continuam a funcionar exatamente como antes e não precisa de as recriar.
+
+    Também pode mudar de versão se não obtiver os resultados esperados ou enquanto analisa a qualidade do OCR. Passe o cursor sobre o ícone de ajuda junto a **Versão OCR de IA** para ver uma breve explicação na aplicação.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-pt.png" alt="Configurações gerais de OCR: utilização de E-Text, correção de inclinação com DESKEW e seleção da versão OCR de IA."><figcaption><p>Configurações gerais de OCR: utilização de E-Text, correção de inclinação com DESKEW e seleção da versão OCR de IA.</p></figcaption></figure>
 

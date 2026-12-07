@@ -8,7 +8,7 @@ Ein Dokumenttyp sagt DocBits, welche Art von Dokument verarbeitet wird (zum Beis
 Dokumenttypen in DocBits erklärt: Verarbeitungseinstellungen anlegen, konfigurieren und zuweisen
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-page-en-20261014.png" alt="Die Seite Dokumenttypen in den DocBits-Einstellungen: Standard-Dokumenttypen (Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Bestellung, Vertrag) und benutzerdefinierte Dokumenttypen, jede Karte mit den Schaltern Aktivieren und Extraktion, einem Einstellungs-Zahnrad und Links zu Layouts, Feldern, Tabellen, Validierungsregeln, Transformationsregeln, Skripten, Modelltraining, E-Doc, Dokument-Untertypen und Protokollen (englische Oberfläche)"><figcaption><p>Die Seite Dokumenttypen. Jede Karte enthält die Schalter Aktivieren und Extraktion, das Einstellungs-Zahnrad und die unten beschriebenen Konfigurationslinks.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-de.png" alt="Die Seite Dokumenttypen mit dem Bereich Standard-Dokumenttypen: die Karten Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Vertrag und QUELLENSTEUER INSGESAMT, jede mit dem Badge Standard, den Schaltern Aktivieren und Extraktion, einem Einstellungs-Zahnrad und Konfigurationslinks wie Layouts, Felder, Tabellen und Untertypen von Dokumenten"><figcaption><p>Die Seite Dokumenttypen. Jede Karte enthält die Schalter Aktivieren und Extraktion, das Einstellungs-Zahnrad und die unten beschriebenen Konfigurationslinks.</p></figcaption></figure>
 
 ## Übersicht
 
@@ -16,6 +16,8 @@ Die Seite Dokumenttypen listet alle Dokumenttypen auf, die DocBits erkennt und v
 
 * **Standard-Dokumenttypen**: Vorkonfigurierte Typen von DocBits (zum Beispiel Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Bestellung und Vertrag; die genaue Liste hängt von Ihrer Organisation ab). Jede Karte trägt ein Badge **Standard**. Diese Typen können nicht gelöscht werden. Typen, die für Ihre Benutzergruppe nicht verfügbar sind, werden nicht angezeigt.
 * **Benutzerdefinierte Dokumenttypen**: Typen, die Sie für Ihre spezifischen geschäftlichen Anforderungen anlegen. Eine benutzerdefinierte Karte zeigt zusätzlich ein Papierkorb-Symbol zum Löschen des Typs. Ein benutzerdefinierter Typ kann nach dem Anlegen nicht umbenannt werden.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-de.png" alt="Der Bereich Benutzerdefinierte Dokumenttypen der Seite Dokumenttypen mit der Schaltfläche Neu; jede benutzerdefinierte Karte zeigt die Schalter Aktivieren und Extraktion, das Einstellungs-Zahnrad und ein Papierkorb-Symbol"><figcaption><p>Der Bereich Benutzerdefinierte Dokumenttypen. Im Gegensatz zu den Standardtypen hat jede benutzerdefinierte Karte ein Papierkorb-Symbol.</p></figcaption></figure>
 
 ## Steuerelemente je Dokumenttyp
 
@@ -90,6 +92,8 @@ Nur benutzerdefinierte Dokumenttypen können gelöscht werden. Standardtypen hab
 
 1. Klicken Sie auf der Karte des benutzerdefinierten Typs auf das Papierkorb-Symbol.
 2. Bestätigen Sie den Dialog **Sind Sie sicher?** mit **Löschen**. In der Oberfläche gibt es kein Rückgängigmachen.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-de.png" alt="Der Bestätigungsdialog Sind Sie sicher? Bestätigen Sie Ihre Auswahl! mit den Schaltflächen Abbrechen und Löschen über der Seite Dokumenttypen"><figcaption><p>Das Löschen eines benutzerdefinierten Typs verlangt eine Bestätigung. Abbrechen lässt den Typ unverändert.</p></figcaption></figure>
 
 Das Löschen entfernt den Typ zusammen mit seinen Feldgruppen, Feldern, Feldvalidierungsregeln, Tabellen und Tabellenspalten. Es wird nicht geprüft, ob Dokumente dieses Typs existieren, und vorhandene Dokumente werden weder geändert noch entfernt. Deaktivieren Sie den Typ, statt ihn zu löschen, wenn Sie nur die Verarbeitung beenden möchten, denn beim Deaktivieren bleibt die gesamte Konfiguration erhalten (siehe [Dokumenttyp aktivieren oder deaktivieren](activation.md)).
 

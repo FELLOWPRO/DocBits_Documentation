@@ -22,7 +22,7 @@ Administratoren können einen benutzerdefinierten Dokumenttyp anlegen oder die E
 
 <figure><img src="../../../../.gitbook/assets/dbdc611-doctypes-custom-new-de.png" alt="Bereich Benutzerdefinierte Dokumenttypen mit der Schaltfläche Neu"><figcaption><p>Die Schaltfläche Neu startet den Assistenten für den benutzerdefinierten Dokumenttyp.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc611-doctypes-create-form-de.png" alt="Formular Neue Dokumentart erstellen mit Name, Tabelle verfügbar, Beschreibung, Automatisch, Regex und Weiter"><figcaption><p>Wählen Sie Typ und Erkennungsmethode, bevor Sie Weiter auswählen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-create-wizard-20261207-de.png" alt="Schritt „erstellen.“ des Assistenten Neue Dokumentart erstellen mit den Feldern Name und Beschreibung, dem Kontrollkästchen Tabelle verfügbar, den Schaltflächen Automatisch und Regex und der Schaltfläche Weiter"><figcaption><p>Wählen Sie Typ und Erkennungsmethode, bevor Sie Weiter auswählen.</p></figcaption></figure>
 
 ## Einen bestehenden Dokumenttyp bearbeiten
 

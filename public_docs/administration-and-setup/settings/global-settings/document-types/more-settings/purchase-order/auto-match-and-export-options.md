@@ -2,7 +2,7 @@
 
 Drei Einstellungen am Ende der Karte **Bestellung** legen fest, wer die Verknüpfungen für den PO-Abgleich sieht und welche Dokumente nach einem Abgleich selbstständig exportiert werden dürfen. Sie gelten jeweils für einen Dokumenttyp.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-de.png" alt="Die Karte Bestellung der Dokumenttyp-Einstellungen mit allen PO-Optionen"><figcaption><p>Die Karte Bestellung. Die drei folgenden Optionen sind die letzten drei Zeilen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-de.png" alt="Die Karte Bestellung der Dokumenttyp-Einstellungen mit allen PO-Optionen"><figcaption><p>Die Karte Bestellung. Die drei folgenden Optionen sind die letzten drei Zeilen.</p></figcaption></figure>
 
 ## Automatischen Export für nicht abgleichbare Bestellpositionen zulassen
 

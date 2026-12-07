@@ -6,7 +6,7 @@ Administratoren können festlegen, welche Dokumenttypen ihrer Organisation zur V
 2. Suchen Sie den Dokumenttyp, z. B. **Rechnung**, unter **Standard-Dokumenttypen** oder **Benutzerdefinierte Dokumenttypen**.
 3. Verwenden Sie den Schalter **Aktivieren** auf der Karte dieses Typs. Ein farbiger Schalter bedeutet, dass der Typ aktiv ist; ein grauer Schalter bedeutet, dass er inaktiv ist. Warten Sie auf die Bestätigungsmeldung, bevor Sie die Seite verlassen. Für diesen Schalter gibt es keine separate Schaltfläche „Speichern“.
 
-<figure><img src="../../../../.gitbook/assets/document-type-activation-de.png" alt="Deutsche Standard-Dokumenttypen mit Aktivieren-Schaltern bei Rechnung und Gutschrift"><figcaption><p>Jeder Dokumenttyp hat auf der rechten Seite seiner Karte einen eigenen Schalter „Aktivieren“.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-de.png" alt="Die Standard-Dokumenttypen Rechnung, Gutschrift, Lieferschein, Auftragsbestätigung, Vertrag und QUELLENSTEUER INSGESAMT mit je einem Schalter Aktivieren; bei der Rechnung ist er eingeschaltet"><figcaption><p>Jeder Dokumenttyp hat auf der rechten Seite seiner Karte einen eigenen Schalter „Aktivieren“.</p></figcaption></figure>
 
 Der Schalter **Extraktion** neben **Aktivieren** ist eine andere Einstellung. Er wählt den Extraktionsmodus (Flex oder Fix) und kann nur bei benutzerdefinierten Typen geändert werden; er aktiviert oder deaktiviert den Dokumenttyp nicht. Das Zahnradsymbol öffnet weitere Einstellungen für diesen Typ. Die Links unter dem Typnamen öffnen die Layouts, Felder, Tabellen, Skripte und weitere verfügbare Konfigurationsbereiche.
 

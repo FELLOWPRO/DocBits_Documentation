@@ -1,23 +1,34 @@
 # ZUGFeRD-overzicht
 
-## Inleiding
+ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) is een Duitse e-factureringsstandaard. Een ZUGFeRD-factuur is een PDF/A-3-bestand dat zijn factuurgegevens als gestructureerde XML (UN/CEFACT Cross Industry Invoice, CII) in de PDF meedraagt. Factur-X is de Franse tegenhanger en gebruikt hetzelfde CII-vocabulaire.
 
-ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) is een Duitse e-invoicingstandaard die is gebaseerd op de UN/CEFACT Cross Industry Invoice (CII) en ISO 19005-3 (PDF/A-3). Ze combineert gestructureerde factuurgegevens met een PDF-bestand.
+DocBits leest de ingesloten XML in plaats van de gedrukte pagina te interpreteren. Het haalt de velden eruit, toont een leesbare voorvertoning en stemt de velden af op uw ERP-export (voor Infor ERP / SAP via OAGIS Business Object Documents, BOD). Gebruik deze pagina als u wilt weten welke XML-elementen in welk DocBits-veld terechtkomen, of als u de mapping moet aanpassen.
 
-DocBits extraheert velden uit ZUGFeRD-documenten en stemt ze af met Infor ERP-systemen (M3, LN) met behulp van OAGIS BOD-standaarden.
+**Waar vindt u het:** **Instellingen → Documentverwerking → Documenttypen → Invoice → E-Doc**, open daarna het formaat ZUGFeRD of Factur-X / ZUGFeRD onder **Duitsland** (zie [Elektronische documenten en EDI-configuratie](../README.md)). Hoe u de Transformation, Preview en Extraction Paths wijzigt, staat in [ZUGFeRD-configuratie](configuration.md).
 
 ## Ondersteunde ZUGFeRD-versies
 
-DocBits ondersteunt meerdere versies van de ZUGFeRD-standaard:
+Het E-Doc-beheer toont deze ZUGFeRD-formaten onder Duitsland. Elk formaat heeft zijn eigen Transformation, Preview en Extraction Paths. Voor de exacte lijst inclusief alle profielen (MINIMUM, BASIC WL, BASIC, EN16931 en EXTENDED) zie de [gids voor Duitsland](../supported-electronic-documents/germany.md).
 
-* [ZUGFeRD 1.0](versions/zugferd-1-0.md)
-* [ZUGFeRD 2.0](versions/zugferd-2-0.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](versions/zugferd-2-1.md)
-* [ZUGFeRD 2.2](versions/zugferd-2-2.md)
-* [ZUGFeRD 2.3](versions/zugferd-2-3.md)
-* [ZUGFeRD 2.3.2](versions/zugferd-2-3-2.md)
+| Versie | Wat verschilt | Waar de paden verschillen |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Oorspronkelijke versie met het oudere CII-vocabulaire. | Rootelement `CrossIndustryDocument`. Het documenttype wordt gelezen uit `HeaderExchangedDocument/TypeCode` en de verwijzing naar de inkooporder uit `ApplicableSupplyChainTradeAgreement`. De 2.x-tabellen hieronder zijn niet één op één van toepassing. |
+| ZUGFeRD 2.0 | Eerste versie die op EN 16931 is afgestemd; gebruikt de UN/CEFACT CII D16B-structuur. | Rootelement `CrossIndustryInvoice`; de paden in de tabellen hieronder zijn van toepassing. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Verdere releases van de 2.x-lijn, beschikbaar met de profielen MINIMUM, BASIC WL, BASIC, EN16931 en EXTENDED. | Dezelfde logica voor documenttype en subtype als 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Staat als eigen formaat vermeld met dezelfde profielen. | Controleer de extractiepaden van het formaat in E-Doc. |
+| ZUGFeRD 2.5 CII en 2.5 UBL | Twee aparte formaten: de CII-variant en een UBL-variant. | De tabellen hieronder beschrijven CII-paden. De UBL-variant heeft eigen Extraction Paths. |
 
-## Volledige toewijzing van header-velden
+{% hint style="info" %}
+Factur-X en ZUGFeRD delen het CII-vocabulaire, maar een Factur-X-publicatienummer is geen ZUGFeRD-versienummer. De [gids voor Frankrijk](../supported-electronic-documents/france.md) toont de Factur-X-releases apart. Zie ook [Factur-X / ZUGFeRD: verzin geen publicatieversie](../supported-electronic-documents/README.md#factur-x--zugferd-verzin-geen-publicatieversie).
+{% endhint %}
+
+## Veldreferentie
+
+De twee referentiesecties hieronder tonen de CII-paden die DocBits leest, het DocBits-veld dat de waarde ontvangt en het bijbehorende Infor BOD-veld. De kolom **Infor BOD Field** is alleen relevant als u naar Infor ERP / SAP exporteert. Open een sectie om de tabel te zien.
+
+<details>
+
+<summary>Kopvelden (factuurnummer, datums, leverancier, koper, betaling, bedragen, belasting)</summary>
 
 ### Factuuridentificatie
 
@@ -28,9 +39,9 @@ DocBits ondersteunt meerdere versies van de ZUGFeRD-standaard:
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE` | `DocumentDateTime` | DATE | Datum van uitgifte van de factuur |
 | `ExchangedDocument/IncludedNote` | `INVOICE_NOTE` | `Note` | STRING | Invoice notes |
 
-### Documenttype en subtype (TRA-gestuurd)
+### Documenttype en subtype
 
-> Dezelfde logica geldt voor **Factur-X** — Factur-X 1.x gebruikt dezelfde CII-vocabulaire als ZUGFeRD 2.x, dus het dynamische blok hieronder wordt voor beide uitgegeven.
+Dezelfde logica geldt voor **Factur-X**: Factur-X 1.x gebruikt hetzelfde CII-vocabulaire als ZUGFeRD 2.x.
 
 Naast de ruwe `INVOICE_TYPE_CODE` geeft de standaard TRANSFORMATION-XSLT een canonieke `<INVOICE>`-boom uit met twee afgeleide velden:
 
@@ -132,7 +143,11 @@ De standaard TRANSFORMATION-XSLT verdeelt `ApplicableTradeTax`-blokken over drie
 | `ApplicableTradeTax/BasisAmount` (tier 3) | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Nettobedrag tegen nultarief |
 | `ApplicableTradeTax/CalculatedAmount` (tier 3) | `TAX_AMOUNT_3` | `TaxAmount3` | AMOUNT | Belastingbedrag tegen nultarief |
 
-## Volledige Regelitemmapping (tabel)
+</details>
+
+<details>
+
+<summary>Factuurregels (tabelkolommen) en toeslagen en kortingen op regelniveau</summary>
 
 ### Regelidentificatie
 
@@ -200,6 +215,8 @@ De standaard TRANSFORMATION-XSLT verdeelt `ApplicableTradeTax`-blokken over drie
 | `SpecifiedTradeProduct/OriginTradeCountry/ID` | `COUNTRY_OF_ORIGIN` | `CountryOfOrigin` | STRING | Land van herkomst |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Product characteristic |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime` | `DELIVERY_DATE` | `ActualDeliveryDate` | DATE | Leveringsdatum van de lijn |
+
+</details>
 
 ## Effectieve regels en activering
 

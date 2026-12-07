@@ -1,36 +1,20 @@
 # Trainingsgegevens beheren
 
-**Toepassing van deze richtlijnen:** dit zijn algemene aanbevelingen voor machinelearning. Beschikbare trainingsopties hangen af van de gebruikte DocBits-versie, configuratie en ondersteunde API of editor. Verwijzingen naar hyperparameters, modelarchitectuur, versleuteling of automatisering betekenen niet dat hiervoor in elke installatie een instelbare gebruikersinterface bestaat.
+De trainingslijst op de pagina [Modeltraining](README.md) toont de voorbeelddocumenten die voor het documenttype zijn geïmporteerd, op bestandsnaam. Trainingsvoorbeelden die DocBits automatisch uit verwerkte documenten verzamelt, staan hier niet; ze worden alleen geteld in **Exported** en **Company Σ**. U kunt documenten toevoegen en weer verwijderen.
 
-## Bestaande trainingsgegevens toevoegen, bewerken en verwijderen
+## Documenten toevoegen
 
-**Stappen om trainingsgegevens effectief te beheren:**
+Gebruik **Import** om PDF-documenten toe te voegen, zie [Voorbeelddocumenten voor modeltraining importeren](import-data-model-training.md). Een document dat al in de lijst staat, kan niet tweemaal worden toegevoegd.
 
-**Nieuwe records toevoegen:**
+## Documenten verwijderen
 
-* Verzamel nieuwe documenten als trainingsgegevens voor uw model.
-* Zorg dat deze documenten een representatieve steekproef vormen van de verschillende gegevens die het model moet verwerken.
-* Upload de nieuwe records naar uw opslag voor trainingsgegevens.
+1. Open **Instellingen → Documentverwerking → Documenttypen** en selecteer **Model Training** op de kaart van het documenttype.
+2. Open in de rij van het document het driepuntsmenu onder **Actions** en kies **Delete**.
 
-**Bestaande records bewerken**:
+Verwijder documenten die niet representatief zijn, bij een ander documenttype horen of per vergissing zijn geïmporteerd. **Delete** werkt onmiddellijk, vraagt om geen bevestiging en kan niet ongedaan worden gemaakt.
 
-* Controleer bestaande trainingsgegevens regelmatig en werk ze zo nodig bij. Bewerk bijvoorbeeld documentmetadata, voeg labels toe of verwijder onjuiste of niet-representatieve records.
+Een trainingsdocument, de labels of de metadata ervan bewerken is niet mogelijk. Om een voorbeeld te corrigeren, verwijdert u het en importeert u het gecorrigeerde bestand.
 
-**Records verwijderen:**
+## Na wijzigingen
 
-* Verwijder verouderde, onjuiste of niet meer relevante records uit de trainingsgegevens.
-* Leg duidelijk vast hoe u bepaalt welke records moeten worden verwijderd.
-
-**Versiebeheer van trainingsgegevens:**
-
-* Gebruik versiebeheer om wijzigingen in de trainingsgegevens bij te houden en een duidelijke wijzigingsgeschiedenis te bewaren. Zo kunt u eerdere versies herstellen en wijzigingen volgen.
-
-**Beveiliging van trainingsgegevens:**
-
-* Bescherm trainingsgegevens adequaat, vooral wanneer deze gevoelige of vertrouwelijke informatie bevatten. Beperk de toegang tot bevoegde gebruikers en versleutel de gegevens tijdens overdracht en opslag.
-
-**Documenteren en volgen:**
-
-* Documenteer alle wijzigingen in trainingsgegevens, waaronder het toevoegen, bewerken en verwijderen van datasets. Zo kunt u de geschiedenis volgen en actuele en relevante gegevens voor modeltraining behouden.
-
-Door trainingsgegevens regelmatig te beheren en bij te werken, traint u het model met actuele en representatieve gegevens en ondersteunt u optimale prestaties.
+Klik opnieuw op **Train model** zodat het model de gewijzigde lijst gebruikt, en controleer het resultaat daarna met [Test classification](testing-the-model.md).

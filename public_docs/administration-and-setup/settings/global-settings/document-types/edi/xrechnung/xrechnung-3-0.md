@@ -1,8 +1,18 @@
-# XRechnung 3.0.2 CII-veldmapping
+# XRechnung CII-veldmapping
 
 ## Overzicht
 
-Dit document beschrijft de volledige veldtoewijzingsstroom voor het XRechnung 3.0.2 CII (Cross-Industry Invoice) formaat.
+Deze pagina beschrijft de veldmappingstroom voor XRechnung in de CII-syntaxis (Cross Industry Invoice): van de CII-XML naar DocBits-velden en van DocBits-velden naar de Infor-export van inkoopfacturen (de `SyncSupplierInvoice` BOD, een standaard zakelijk bericht van Infor). De mapping is identiek voor alle onderstaande versies; alleen de classificatie-URN verschilt.
+
+| XRechnung-versie | Classificatie-URN |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+De namen in sectie 2 (bijvoorbeeld `supplier_vat`) zijn de namen van de extractievelden; de namen in sectie 3 (bijvoorbeeld `VENDOR_ID`) horen bij de export. Het zijn verschillende naamsets voor de twee stappen.
 
 ## 1. CII-XML-structuur
 
@@ -14,8 +24,6 @@ XRechnung CII gebruikt het UN/CEFACT Cross-Industry Factuurformaat met deze naam
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | Business entities |
 | `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Qualified types |
 | `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Unqualified types |
-
-**Classification URN**: `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2`
 
 ## 2. CII-XML → DocBits-veldextractie
 

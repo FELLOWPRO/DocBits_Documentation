@@ -4,10 +4,10 @@ description: Ondersteuning voor TURKEY E-ARSIV elektronisch document in DocBits
 
 # 🇹🇷 TURKEY E-ARSIV
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer u e-Arşiv-facturen uit Turkije ontvangt. DocBits leest de UBL-TR-XML en gebruikt die voor de voorvertoning en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Turkije](turkey.md). Controleer het bronprofiel en de documentstructuur. Het familielabel identificeert niet elke UBL-TR-versie en bevestigt geen aflevering via het belastingplatform.
+De vermelding identificeert geen specifieke UBL-TR-versie; controleer daarom het profiel en de documentstructuur van uw bestand. Het lezen van een bestand dient niets in bij de GİB, en een succesvol gelezen bestand is geen bewijs dat de GİB het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -16,16 +16,13 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Documenttypen** | Archieffactuur |
 | **Formaat** | UBL-TR XML |
 | **Standaard** | e-Arşiv Fatura (GİB - Belastingdienst) |
+| **Ontvanger** | Niet geregistreerd in het e-Fatura-systeem |
 
-Turkey e-Arşiv (e-Archive) is het elektronische factuurformaat voor facturen die worden uitgegeven aan ontvangers die niet zijn geregistreerd in het Turkse e-Fatura-systeem. e-Arşiv-facturen worden opgeslagen op het platform van de GİB (Gelir İdaresi Başkanlığı) en kunnen als PDF of op papier aan ontvangers worden geleverd. DocBits verwerkt het UBL-TR XML-formaat.
+Turkey e-Arşiv (e-Archive) wordt gebruikt voor facturen die worden uitgegeven aan ontvangers die niet zijn geregistreerd in het Turkse e-Fatura-systeem. e-Arşiv-facturen worden opgeslagen op het platform van de GİB (Gelir İdaresi Başkanlığı) en kunnen als PDF of op papier aan ontvangers worden geleverd. DocBits verwerkt het UBL-TR XML-formaat.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TURKEY E-ARSIV`). Voor facturen zijn classificatie, transformatie, voorvertoning en extractiepaden beschikbaar. De [Turkije-gids](turkey.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
 
 ## Standaard voorvertoning
 
@@ -34,4 +31,5 @@ Turkey e-Arşiv (e-Archive) is het elektronische factuurformaat voor facturen di
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Turkije-gids](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

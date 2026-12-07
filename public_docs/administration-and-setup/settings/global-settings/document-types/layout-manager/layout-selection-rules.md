@@ -16,7 +16,7 @@ De herkomst blijft beschikbaar — als één voorwaarde van vele. Een regel kan 
 
 | Vereiste                                                            | Klassieke layouts op basis van herkomst    | Met selectieregels                                                                  |
 | ------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Facturen van één leverancier hebben extra velden nodig (project, douanenummer) | onmogelijk zonder nieuwe herkomst           | regel _Supplier ID is 20723_ → layout "Factuur met projectvelden"                    |
+| Facturen van één leverancier hebben extra velden nodig (project, douanenummer) | onmogelijk zonder nieuwe herkomst           | regel _Supplier ID is 10020_ → layout "Factuur met projectvelden"                    |
 | DE-, AT- en CH-documenten moeten er hetzelfde uitzien               | drie kopieën van dezelfde layout om te onderhouden | één layout, één regel per herkomst (of een ANY-groep) die ernaar verwijst            |
 | E-facturen hebben een eenvoudiger scherm nodig dan gescande pdf's   | niet mogelijk                                | regel _Extraction Method is ELECTRONIC\_DOCUMENT_ → layout "E-factuur"                 |
 | Facturen met een hoge waarde hebben meer velden nodig op het goedkeuringsscherm | niet mogelijk                                | Approval-regel _Total Amount greater than 10000_ → layout "Goedkeuring hoge waarde"        |
@@ -33,7 +33,7 @@ Op regels gebaseerde layouts worden **per documenttype** ingeschakeld door een *
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="De sectie Manage Layouts in de aanvullende instellingen van een documenttype, met de ondertitel Enable Layout Management en de schakelaar Manage Layouts aan"><figcaption><p>De schakelaar Manage Layouts in de aanvullende instellingen van een documenttype</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
-De link **Layouts** op de kaart van het documenttype opent nu **Layouts & Selection Rules**.
+De link **Layouts** op de kaart van het documenttype opent altijd **Layouts & Selection Rules**. Wat de schakelaar wijzigt, is hoe de layout wordt gekozen en hoe hij opent: met **Manage Layouts** ingeschakeld kiezen [selectieregels](#hoe-een-layout-wordt-gekozen) de layout en openen de layouts in de op regels gebaseerde builder; uitgeschakeld toont de pagina alleen de layouts, openen ze in de op herkomst gebaseerde builder ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)) en kiest de herkomst van het document de layout. Het tabblad **Selection rules** blijft in beide gevallen zichtbaar.
 
 ### Wat er gebeurt als je het inschakelt
 
@@ -47,7 +47,7 @@ DocBits zet je bestaande layouts op basis van herkomst eenmalig om in regels —
 
 Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activering krijgt elk document daarom precies de layout die het ervoor ook kreeg. Pas wanneer je regels toevoegt of wijzigt, verandert het gedrag.
 
-**Uitschakelen** brengt het documenttype onmiddellijk terug naar selectie op basis van herkomst. De regels blijven bewaard maar worden niet gebruikt, en ze werken weer zodra je de schakelaar opnieuw aanzet.
+**Uitschakelen** brengt het documenttype onmiddellijk terug naar selectie op basis van herkomst. De regels blijven bewaard maar worden niet gebruikt, en ze werken weer zodra je de schakelaar opnieuw aanzet. Alleen een organisatiebeheerder kan de schakelaar omzetten.
 
 ## Het scherm Layouts & Selection Rules
 
@@ -56,10 +56,10 @@ Er wordt niets verwijderd of gewijzigd aan de layouts zelf. Direct na de activer
 
 * **Layouts / Selection rules** (in de paginakop) schakelen tussen de lijst met layouts en de lijst met regels. De getallen tonen hoeveel er zijn.
 * **Field Validation / Approval / Reject / Review** schakelen het **scherm** om. Elk scherm heeft zijn eigen layouts, eigen regels en eigen default layout — een Approval-regel wijzigt het validatiescherm nooit.
-* Op het tabblad **Layouts** kun je layouts aanmaken, bewerken, klonen en verwijderen. Elke kaart toont of een regel de layout gebruikt ("Not targeted by rules" wanneer geen enkele regel dat doet). Filter met **All / My layouts / System**; systeemlayouts worden met DocBits meegeleverd en kunnen worden bekeken en gekloond, maar niet gewijzigd.
+* Op het tabblad **Layouts** kun je layouts aanmaken, bewerken, klonen en verwijderen. Elke kaart toont of een regel de layout gebruikt ("Not targeted by rules" wanneer geen enkele regel dat doet). Filter met **All / My layouts / System**; systeemlayouts worden met DocBits meegeleverd en kunnen worden bekeken en gekloond, maar niet gewijzigd of verwijderd. Een kloon wordt voorgesteld als de layoutnaam gevolgd door **(Clone)**, met een nummer als de naam al bestaat. Een layout waarnaar een regel nog verwijst, kan niet worden verwijderd.
 
 {% hint style="info" %}
-Eerste en tweede goedkeuring delen de **Approval**-layouts en -regels. Om de tweede goedkeuringsfase een eigen scherm te geven, voeg je een Approval-regel toe met de voorwaarde _Document Status is Pending second approval_ — zie het [voorbeeld](layout-selection-rules.md#different-screens-for-first-and-second-approval).
+Eerste en tweede goedkeuring delen de **Approval**-layouts en -regels. Om de tweede goedkeuringsfase een eigen scherm te geven, voeg je een Approval-regel toe met de voorwaarde _Document Status is Pending second approval_ — zie het [voorbeeld](layout-selection-rules.md#verschillende-schermen-voor-eerste-en-tweede-goedkeuring).
 {% endhint %}
 
 ## Hoe een layout wordt gekozen
@@ -78,7 +78,7 @@ Regels van het scherm **Field Validation**:
 
 | Prioriteit | Regel                  | Voorwaarde                                   | Layout                         |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
-| 5        | Behaelterbau invoices | _Supplier ID is HP0000278_                  | Invoice with project fields    |
+| 5        | Project invoices | _Supplier ID is 10020_                  | Invoice with project fields    |
 | 10       | E-invoices            | _Extraction Method is ELECTRONIC\_DOCUMENT_ | E-invoice                      |
 | 2020     | Layout for DE         | _Document Origin is DE_                     | Field Validation Layout (DE)   |
 | —        | Default layout        | —                                           | Field Validation Layout (Base) |
@@ -87,7 +87,7 @@ Welke layout elk document krijgt:
 
 | Document | Leverancier  | Extractie  | Herkomst | Layout                         | Omdat                                               |
 | -------- | --------- | ----------- | ------ | ------------------------------ | ----------------------------------------------------- |
-| 1        | HP0000278 | e-invoice   | DE     | Invoice with project fields    | prioriteit 5 komt als eerste overeen; latere regels worden niet gecontroleerd |
+| 1        | 10020 | e-invoice   | DE     | Invoice with project fields    | prioriteit 5 komt als eerste overeen; latere regels worden niet gecontroleerd |
 | 2        | 10040     | e-invoice   | DE     | E-invoice                      | prioriteit 5 komt niet overeen, 10 wel                |
 | 3        | 10040     | scanned PDF | DE     | Field Validation Layout (DE)   | alleen de herkomstregel komt overeen                  |
 | 4        | 10040     | scanned PDF | US     | Field Validation Layout (Base) | geen enkele regel komt overeen → default              |
@@ -111,10 +111,16 @@ Elke rij toont de **prioriteit** (de eerste rij is gemarkeerd met **FIRST**), de
 | Een regel bewerken | Klik op de rij                                                                      |
 | De volgorde wijzigen | Sleep de greep links van een rij omhoog of omlaag. De nieuwe volgorde wordt direct opgeslagen. |
 | Een regel uitschakelen | Schakelaar **Active**. Inactieve regels worden genegeerd.                          |
-| Dupliceren of verwijderen | Menu **⋮** van de rij                                                              |
+| De target layout bewerken | **Edit layout** op de rij, of in het menu **⋮** |
+| Dupliceren, exporteren of verwijderen | Menu **⋮** van de rij (systeemregels kunnen niet worden geëxporteerd) |
+| Regels exporteren of importeren | **Export** en **Import** boven de tabel, zie hieronder |
 | Een regel zoeken | **Search rules…**                                                                  |
 
 De **source**-badge geeft aan waar een regel vandaan komt: **System**-regels worden met DocBits meegeleverd. Een systeemregel bewerken maakt een kopie voor je organisatie, getoond als **Customized**; het origineel blijft intact en kan worden hersteld. Regels die je zelf aanmaakt zijn **Custom**.
+
+### Regels exporteren en importeren
+
+Met **Export** kies je de regels die je wilt exporteren en download je ze als JSON-bestand dat naar het documenttype is genoemd (bijvoorbeeld `layout_selection_rules_INVOICE_20261111.json`). Systeemregels worden niet aangeboden. **Import** leest zo'n bestand, bijvoorbeeld om regels naar een andere organisatie of omgeving te verplaatsen, en toont een voorvertoning met de regels die zouden worden geïmporteerd, overgeslagen of mislukken voordat er iets wordt weggeschreven. Bestaat er al een regel met dezelfde naam, dan kies je hoe je ermee omgaat: **overslaan** (de standaardkeuze) of importeren onder een nieuwe naam. Open na een import elke nieuwe regel en controleer of de target layout de bedoelde layout is.
 
 ### De default layout
 
@@ -137,11 +143,11 @@ De zin bovenaan vat de regel samen terwijl je hem opbouwt — "When doc.doc_orig
 
 | Instelling                          | Wat het doet                                                                                                      |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Rule Name**                       | Wordt getoond in de regellijst. Beschrijf de zakelijke aanleiding: "Behaelterbau invoices", "E-invoices", "High value approval". |
+| **Rule Name**                       | Wordt getoond in de regellijst. Beschrijf de zakelijke aanleiding: "Project invoices", "E-invoices", "High value approval". |
 | **Rule key**                        | Gegenereerd uit de naam; blijft gelijk wanneer je de regel hernoemt.                                              |
 | **Document Type** / **Layout type** | Het documenttype en het scherm waarvoor de regel geldt. Overgenomen van waar je op **New rule** klikte.           |
 | **Priority**                        | Lagere nummers worden eerst gecontroleerd. Laat tussenruimte (5, 10, 20 …) zodat je later regels kunt invoegen.   |
-| **Log execution**                   | Legt elke beoordeling van de regel vast, zodat je later kunt nagaan waarom een document wel of niet overeenkwam. Laat het uit totdat je die trace nodig hebt. |
+| **Log execution**                   | Legt elke beoordeling van de regel vast, zodat je later kunt nagaan waarom een document wel of niet overeenkwam. Laat het uit totdat je die trace nodig hebt. Zie [Rule Execution Logs](../rule-execution-logs.md). |
 
 ### Step 2 — Applies when
 
@@ -159,14 +165,14 @@ Laat de stap leeg om met elk document op deze prioriteit overeen te komen. Hoe v
 
 Klik op de layout die het document moet krijgen. De lijst toont je eigen layouts en de systeemlayouts van het geselecteerde scherm. Een layout kan niet worden verwijderd zolang een regel er nog naar verwijst.
 
-### Live voorvertoning · /resolve
+### Live voorvertoning
 
 Het paneel rechts toont wat de regel doet voor een voorbeelddocument met de waarden van je voorwaarden:
 
 | Regel               | Betekenis                                                                                             |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Sample document** | De waarden die voor de voorvertoning worden gebruikt, overgenomen uit je voorwaarden                   |
-| **matched\_by**     | `rule` als een regel overeenkwam, anders de default                                                    |
+| **matched\_by**     | Of een regel overeenkwam (`rule`) of de default layout wordt gebruikt                                  |
 | **Resolved layout** | De layout die het voorbeelddocument zou krijgen                                                       |
 | **Priority hit**    | De prioriteit van de regel die overeenkwam                                                             |
 | **watched\_fields** | De velden waarvan de layoutkeuze afhangt. Wijzigt een gebruiker er één, dan wordt de layout opnieuw gekozen. |
@@ -177,7 +183,7 @@ Klik op **Create Rule** (of **Save rule** bij het bewerken) om op te slaan. **Ca
 
 ### Extra velden voor één leverancier
 
-Scherm **Field Validation** · prioriteit **5** · _Supplier ID is HP0000278_ · target _Invoice with project fields_ (een kloon van je standaardlayout met de extra velden voor project en kostenplaats).
+Scherm **Field Validation** · prioriteit **5** · _Supplier ID is 10020_ · target _Invoice with project fields_ (een kloon van je standaardlayout met de extra velden voor project en kostenplaats).
 
 ### Eén layout voor meerdere landen
 

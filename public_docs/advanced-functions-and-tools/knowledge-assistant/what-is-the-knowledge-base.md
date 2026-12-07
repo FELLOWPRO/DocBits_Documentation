@@ -51,4 +51,4 @@ Techniquement, la base de connaissances repose sur la Retrieval-Augmented Genera
 
 ## Étapes suivantes
 
-[Company Brain](README.md)
+[Company Brain](README.md) · [Tâches et où les trouver](tasks-and-where-to-find-them.md) · [Ce qu'il peut et ne peut pas faire](what-it-can-and-cannot-do.md)

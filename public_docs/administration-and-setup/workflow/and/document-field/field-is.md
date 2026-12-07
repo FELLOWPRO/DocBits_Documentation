@@ -55,7 +55,7 @@ Ces exemples présentent les résultats attendus. Pour vérifier la validité du
 
 ## Vidéo d’exemple avec un administrateur
 
-Quand j’utilise cette carte, où la trouver et comment repérer les numéros de facture manquants. Les exemples présentent les résultats attendus.
+La vidéo montre où trouver la carte dans le Workflow Builder et comment elle identifie les documents dont le numéro de facture est manquant. Les exemples présentent les résultats attendus.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/fr.mp4" %}
 

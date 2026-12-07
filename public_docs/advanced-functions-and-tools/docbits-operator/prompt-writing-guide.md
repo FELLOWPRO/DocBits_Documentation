@@ -35,7 +35,7 @@ Pour ouvrir le popup des variables de prompt, cliquez sur l'icône **roue denté
 
 ## Mise en Page et Contrôles du Popup
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FftlMKp0ql0miqBTdCtt3%252Fimage.png%3Falt%3Dmedia%26token%3D979b7c8e-0728-4a10-bb8a-3275203c4c3d\&width=768\&dpr=4\&quality=100\&sign=b07844a9\&sv=2)
+<div align="left"><figure><img src="../../.gitbook/assets/prompt-variables-popup-20261207.png" alt="Interface du popup des variables de prompt" width="375"><figcaption></figcaption></figure></div>
 
 * **Champ de Saisie de Clé :** Saisissez le nom de la variable ici (sans les crochets).
 * **Champ de Saisie de Valeur :** Saisissez la valeur à utiliser pour cette variable lorsque le prompt s'exécute.

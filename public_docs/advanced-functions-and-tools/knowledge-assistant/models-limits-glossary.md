@@ -41,5 +41,5 @@ Les connexions du graphe de connaissances sont stockées dans le même système 
 | **Type de connexion** | La nature d'une connexion, par exemple « émet » |
 | **Approuvé, rejeté** | Votre décision sur un type de connexion proposé. Les types rejetés sont masqués et ne sont plus proposés |
 | **Source** | Où une connexion a été trouvée : document, document DocBits, tableau ou wiki |
-| **Sous-organisation** | Une partie de votre organisation dans DocBits. Les bases de connaissances et les documents appartiennent à des sous-organisations. Voir [Ce qu'il peut et ne peut pas faire](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Sous-organisation** | Une partie de votre organisation dans DocBits. Les bases de connaissances et les documents appartiennent à des sous-organisations. Voir [Ce qu'il peut et ne peut pas faire](what-it-can-and-cannot-do.md) |
 | **CROSS** | La vue sur toutes les sous-organisations. Elle est en lecture seule et les chats restent privés. Pour créer une base de connaissances ou déposer des documents, choisissez d'abord une sous-organisation |

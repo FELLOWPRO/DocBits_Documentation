@@ -1,20 +1,13 @@
 # Primero y adyacentes
 
-Elige el resultado de la regla que es adyacente a la primera regla que es verdadera.
+Esta política está pensada para cadenas de aprobación basadas en un centro de coste y un solicitante. Devuelve dos resultados: el resultado de la primera regla cuyas condiciones son verdaderas y el resultado de una segunda regla vinculada a la primera a través del **solicitante** (**requisitioner**).
 
-**Ejemplo:**
+Cómo funciona:
 
-| Regla | Condición            | Grupo devuelto |
-| ---- | -------------------- | ------------ |
-| 1    | Total Amount <= 1000 | GROUP_1     |
-| 2    | Total Amount <= 2000 | GROUP_2     |
-| 3    | Total Amount <= 3000 | GROUP_3     |
-| 4    | Total Amount <= 4000 | GROUP_4     |
-| 5    | Total Amount <= 5000 | GROUP_5     |
+1. Las reglas se comprueban de arriba abajo. La primera regla cuyas condiciones son todas verdaderas proporciona el primer resultado, normalmente un usuario.
+2. DocBits busca entonces una regla que tenga una condición sobre el campo **requisitioner** cuyo valor sea el usuario devuelto por la primera regla y cuyas demás condiciones también sean verdaderas. Su resultado pasa a ser el segundo resultado, por ejemplo el siguiente aprobador de la cadena.
+3. Si en el paso 1 no coincide ninguna regla, el árbol de decisión informa de que no se han encontrado condiciones coincidentes para el centro de coste y el usuario.
 
-Si el importe total es **1500**, las reglas evaluadas serán:
+Como la política depende de los campos **requisitioner** y de centro de coste, úsela solo para árboles de cadenas de aprobadores de este tipo. Para cualquier otra decisión, use [En primer lugar](first-policy.md), [Regla Orden](rule-order-policy.md) u otra política.
 
-* **Regla 1**: Total Amount <= 1000 (no coincide)
-* **Regla 2**: Total Amount <= 2000 (coincide)
-
-Dado que la **Regla 2** es la primera regla que coincide, **Primero y adyacentes** aplicaría el resultado de la **Regla 3**: **GROUP_3**.
+Para obtener la primera coincidencia y, simplemente, la regla situada directamente debajo, use en su lugar la política **First & Next**.

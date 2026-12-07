@@ -1,14 +1,14 @@
 # Extracción de tablas para el elemento de coste
 
-Los elementos de coste son cargos u otros importes representados como líneas de la tabla de la factura. Si esta función está activada y el documento tiene líneas extraídas, DocBits puede clasificar esas líneas según los elementos de coste configurados para la organización. Un revisor puede corregir la clasificación de una línea en la tabla del documento.
+Los elementos de coste son cargos u otros importes que aparecen como líneas independientes en la tabla de una factura, por ejemplo el transporte o un recargo de embalaje, y que desea contabilizar de forma distinta a los artículos ordinarios. Si esta función está activada y el documento tiene líneas extraídas, DocBits puede clasificar esas líneas según los elementos de coste configurados para la organización. Un revisor puede corregir la clasificación de una línea en la tabla del documento.
 
 ## Activar el ajuste
 
-1. Abra **Settings → Document Types** y seleccione **Classification and Extraction** debajo de la entrada **Document Types**.
+1. Abra **Settings → Document Processing → Classification and Extraction** (grupo **Document Processing** de la barra lateral).
 2. Permanezca en **General** y despliegue **Extraction**.
 3. Busque **Table extraction for costing element** debajo de los campos solicitados para la extracción de tablas. Un administrador puede activar este interruptor para la organización.
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p>El interruptor <strong>Table extraction for costing element</strong> está entre <strong>Use Structured Extraction (AI)</strong> y <strong>Auto extract tax code</strong>. En la organización utilizada para esta guía está desactivado.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p>El interruptor <strong>Table extraction for costing element</strong> está entre <strong>Use Structured Extraction (AI)</strong> y <strong>Auto extract tax code</strong>.</p></figcaption></figure>
 
 {% hint style="info" %}
 El interruptor por sí solo no crea elementos de coste ni líneas de factura. Configure primero los elementos e importe los datos necesarios. La [guía de configuración de elementos de coste](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md) vinculada explica el ejemplo de M3. Consulte [Classification and Extraction](README.md) para ver los demás controles de extracción.

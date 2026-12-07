@@ -27,7 +27,7 @@ Als een document niet voldoet aan het gedefinieerde kwaliteitsniveau, biedt DocB
 * **Stoppen met een foutmelding**\
   De documentverwerking stopt volledig en er wordt een foutmelding weergegeven, waarin staat dat het document niet voldeed aan de vereiste kwaliteitsdrempel.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-nl.png" alt="Minimale OCR-kwaliteit en de verwerking van documenten onder de ingestelde drempel."><figcaption><p>Minimale OCR-kwaliteit en de verwerking van documenten onder de ingestelde drempel.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-nl.png" alt="Minimale OCR-kwaliteit en de verwerking van documenten onder de ingestelde drempel."><figcaption><p>Minimale OCR-kwaliteit en de verwerking van documenten onder de ingestelde drempel.</p></figcaption></figure>
 
 ## Algemene OCR-instellingen
 
@@ -52,7 +52,7 @@ Als een document niet voldoet aan het gedefinieerde kwaliteitsniveau, biedt DocB
 * **Gebruik AI-gegevens voor tabellen indien beschikbaar**\
   Wanneer ingeschakeld, zal DocBits OCR-gegevens voor tabellen gebruiken in plaats van ingebedde elektronische tekst (E-tekst) — zelfs als de instelling **Gebruik E-tekst indien beschikbaar** is ingeschakeld.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-nl.png" alt="OCR-instellingen voor het gebruik van AI-gegevens bij tabellen."><figcaption><p>OCR-instellingen voor het gebruik van AI-gegevens bij tabellen.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-nl.png" alt="OCR-instellingen voor het gebruik van AI-gegevens bij tabellen."><figcaption><p>OCR-instellingen voor het gebruik van AI-gegevens bij tabellen.</p></figcaption></figure>
 
 ## OCR-instellingen voor headervelden
 
@@ -61,7 +61,7 @@ Als een document niet voldoet aan het gedefinieerde kwaliteitsniveau, biedt DocB
 * **Gebruik AI-extractie**\
   DocBits zal AI gebruiken om headervelden automatisch te detecteren en te extraheren.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-nl.png" alt="OCR-instellingen voor regelgebaseerde extractie en AI-extractie van headervelden."><figcaption><p>OCR-instellingen voor regelgebaseerde extractie en AI-extractie van headervelden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-nl.png" alt="OCR-instellingen voor regelgebaseerde extractie en AI-extractie van headervelden."><figcaption><p>OCR-instellingen voor regelgebaseerde extractie en AI-extractie van headervelden.</p></figcaption></figure>
 
 **Uitvoeringsvolgorde:**\
 Als beide opties zijn ingeschakeld, zal **DocBits** extractie uitvoeren in de volgende volgorde:\

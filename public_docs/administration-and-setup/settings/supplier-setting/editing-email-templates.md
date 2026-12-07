@@ -17,14 +17,14 @@
 #### 访问电子邮件模板编辑器
 
 1. **导航至电子邮件模板**：
-   * 从主菜单进入 **电子邮件模板**（电子邮件模板）部分。
+   * 打开 **设置 → 通讯与通知 → 电子邮件模板**。
 2. **选择要编辑的模板**：
    * 点击模板名称，选择要编辑的电子邮件模板（例如，“Supplier Invitation Email”（供应商邀请电子邮件））。
 3. **编辑模板**：
    * 编辑器允许您修改电子邮件的 HTML 代码和视觉设计。
    * 您可以使用提供的选项卡，在可视化编辑和代码编辑之间切换。
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-zh.png" alt="电子邮件模板编辑器，含名称、文档类型、主题字段，“将文档作为附件”开关及编辑器工具栏"><figcaption></figcaption></figure>
 
 #### 将 `{{magic_link}}` 设置为链接
 

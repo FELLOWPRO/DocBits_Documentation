@@ -143,10 +143,12 @@ YYYY-MM-DD HH:MM:SS
     <figure><img src="../.gitbook/assets/import_csv_1.png" alt="英文 Swagger/OpenAPI 技术界面的历史示例，箭头指向 Authorize（授权）。它不是中文 DocBits 设置页；实际 API 地址和版本以目标环境为准。"><figcaption><p>英文 Swagger/OpenAPI 技术界面的历史示例，箭头指向 Authorize（授权）。它不是中文 DocBits 设置页；实际 API 地址和版本以目标环境为准。</p></figcaption></figure>
 3. 输入 API-Key，然后点击 **“Authorize”**
 
-    * 在 DocBits **设置 → 全局设置 → 集成**中管理 API 密钥。完整密钥仅在创建时显示一次；使用已安全保存的完整值，列表前缀或遮蔽值不能用于认证。
+    * 在 DocBits **设置 → 系统与管理 → 集成和单点登录**中管理 API 密钥。完整密钥仅在创建时显示一次；使用已安全保存的完整值，列表前缀或遮蔽值不能用于认证。
     * **注意：** 请求中提供的 API key 决定目标组织，以及导入数据时使用的用户上下文。
 
 
+
+    <figure><img src="../.gitbook/assets/integration-sso-menu-20261207-zh.png" alt="“系统与管理”菜单，含“集成和单点登录”条目" width="270"><figcaption></figcaption></figure>
 
     <figure><img src="../.gitbook/assets/site-complete-api-key-context-zh.png" alt="当前中文 API 密钥管理入口；密钥、前缀及账户数据已隐藏。完整密钥仅在创建时显示一次，应使用安全保存的完整密钥；列表中被遮蔽的值或前缀不是可用凭据。本次未创建或复制密钥。"><figcaption><p>当前中文 API 密钥管理入口；密钥、前缀及账户数据已隐藏。完整密钥仅在创建时显示一次，应使用安全保存的完整密钥；列表中被遮蔽的值或前缀不是可用凭据。本次未创建或复制密钥。</p></figcaption></figure>
 

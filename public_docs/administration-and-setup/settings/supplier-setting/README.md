@@ -1,9 +1,15 @@
 # Supplier Setting
 
-1. **Supplier Permissions**: This setting defines what actions a supplier can or cannot take within the system. For instance, you can control whether suppliers can view only their transactions, submit invoices, access payment histories, or update their information. Setting these permissions helps maintain system security and ensures suppliers only access the data necessary for their interactions with your business.
-2. **Supplier Group**: Suppliers can be categorized into different groups based on criteria such as the type of products they provide, their geographic location, or their role within the supply chain. Grouping suppliers allows for more streamlined management and can facilitate the application of specific workflows or rules to a collection of suppliers rather than individually.
-3. **User and Supplier Group Mapping**: This setting involves linking users within your organization to one or more supplier groups. This is crucial for managing which employees have access to information and interaction capabilities with specific supplier groups. For example, a procurement manager in your company may need access to all supplier groups, while a project manager may only need access to suppliers related to their projects.
-4. **Policy and Privacy Statement**: It's essential to have clear policies and privacy statements accessible to suppliers regarding how their data will be used and protected. This setting allows you to manage and communicate these documents to suppliers, ensuring compliance with legal standards and building trust with your suppliers by transparently showing how their information is handled.
+The **Supplier Settings** group in **Settings** configures the supplier portal: how suppliers register, what they see, which e-mails they receive, how their data reaches your ERP system, and which of your employees manage which suppliers. The group is available to administrators once the supplier portal is in use; see [Supplier Portal](../../setup/supplier-portal/README.md) for the overall process.
 
+Open it from **Settings → Supplier Settings**.
 
+| Page | What you configure |
+| --- | --- |
+| [Supplier General Settings](supplier-general-settings.md) | Additional fields for the supplier invitation, the registration status workflow and who approves each status, vendor ID grouping, the portal logo, the policy and privacy statement, and reference documents for registration. |
+| [E-mail Templates](editing-email-templates.md) | The wording and layout of the e-mails the supplier portal sends to suppliers. |
+| [Supplier Layout](supplier-layout.md) | The forms that suppliers and your internal supplier-management staff see: which fields appear and which are required, read-only or hidden. |
+| [Export Configuration](export-configuration-for-supplier-portal-for-m3.md) | How supplier data from the portal is written to your ERP system. |
+| [Supplier Permissions](supplier-permissions.md) | Supplier groups, and which of your users are mapped to which supplier groups. |
 
+Typical order for a new setup: define the supplier groups and the user mapping, adapt the layout and general settings, adjust the e-mail templates, and finally check the export configuration with a test supplier.

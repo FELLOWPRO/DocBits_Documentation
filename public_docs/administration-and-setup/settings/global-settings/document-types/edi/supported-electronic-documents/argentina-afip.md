@@ -7,7 +7,7 @@ description: Ondersteuning voor het elektronische document ARGENTINA AFIP in Doc
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Argentinië](argentina.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en test een echt creditnotavoorbeeld.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Argentinië](argentina.md). Er bestaat een classificatievermelding voor creditnota’s, maar die heeft geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en test met een echt creditnotavoorbeeld.
 {% endhint %}
 
 | Eigenschap           | Waarde                                                                     |
@@ -18,7 +18,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard**        | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Locale**           | `es_AR`                                                                    |
 
-De standaard ARGENTINA AFIP is het elektronische factuurformaat van de Argentijnse federale belastingdienst (AFIP). Documenten worden herkend aan `<tipoComprobante>`, bijvoorbeeld type `001` = Factura A. Elke factuur bevat een CAE-nummer (Código de Autorización Electrónica) en een barcode voor AFIP-validatie.
+De standaard ARGENTINA AFIP is het elektronische factuurformaat van de Argentijnse federale belastingdienst (AFIP). Documenten worden herkend aan `<tipoComprobante>`, bijvoorbeeld type `001` = Factura A. Elke factuur bevat een CAE-nummer (Código de Autorización Electrónica) en een barcode voor AFIP-validatie. Deze pagina behandelt alleen type `001` (Factura A); alle andere comprobante-types worden behandeld door [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Ondersteuningsstatus
 

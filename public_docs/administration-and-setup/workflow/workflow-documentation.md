@@ -163,7 +163,7 @@ Jeśli chcesz dodać wszystkie dopłaty jako ujemny rabat do kolumny rabatu, mo�
 
 Po obliczeniu dopłat możesz chcieć powiadomić konkretnego użytkownika, aby autoryzował potwierdzenie zamówienia. W tym celu możesz użyć karty powiadomień
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Workflow Notification Card"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-pl.png" alt="Karta Zadanie w sekcji Następnie… niezapisanego projektu przepływu pracy"><figcaption></figcaption></figure>
 
 W zależności od ustawień użytkownikowi zostaje przypisane nowe zadanie w DocBits oraz opcjonalnie wiadomość e-mail powiadamiająca go o nowym zadaniu.
 

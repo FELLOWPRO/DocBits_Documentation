@@ -17,13 +17,18 @@ The Settings menu is grouped by intent rather than by data model. If you remembe
 
 | Looking for… | Open Settings → |
 |---|---|
-| Your company name, logo, time zone, app colour | Company & Users → Company Information |
-| Users, groups, permissions | Company & Users → Groups, Users and Permissions |
-| API keys, ERP connections, export configurations | Integration |
-| Document types, fields, scripts, EDI, model training | Document Types |
-| OCR settings, decision trees, list of values, rule manager | Document Processing |
-| Access audit, analytics, full-text index, event log | Logging & Search |
-| Supplier portal, Watchdog | Setup |
+| Your company name, logo, time zone | Organization & Access → Company Information |
+| App colour and theme | Organization & Access → Appearance |
+| Users, groups, permissions | Organization & Access → Users, Groups and Permissions |
+| Document types, fields, scripts, model training | Document Processing → Document Types |
+| E-documents (EDI) | Document Processing → E-Documents |
+| OCR settings, decision trees | Document Processing → OCR Settings, Decision Trees |
+| List of values, rule manager | Document Processing → Lookup Master Data → List of Values, Rule Management |
+| Export configurations | Document Processing → Export |
+| API keys, single sign-on | System & Administration → Integration & SSO |
+| Third-party (ERP) integrations, Watchdog | System & Administration → Third-party integrations, Watchdog |
+| Access audit and event log | System & Administration → Activity & Audit |
+| Supplier portal | Supplier Settings |
 
 Page positions inside each group are arranged with the most-used pages near the top.
 
@@ -35,7 +40,7 @@ Settings pages that contain many sections (for example the settings overview or 
 
 Most settings pages, dialogs, and tooling screens now show a small **?** icon in the header.
 
-<figure><img src="../../.gitbook/assets/ui-redesign-help-icon.png" alt="Help icon in a page header"><figcaption><p>The help icon opens the matching documentation page in a new tab.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ui-redesign-help-icon-20261207.png" alt="Help icon in a page header"><figcaption><p>The help icon opens the matching documentation page in a new tab.</p></figcaption></figure>
 
 Clicking the icon opens the matching page on `docs.docbits.com` in a new tab — no need to search the docs for the right page. The icon respects your selected UI language and opens the localised documentation when one is published; otherwise it falls back to English.
 

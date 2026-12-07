@@ -18,6 +18,8 @@ Ouvrez **Paramètres → Organisation et accès → Apparence** (réservé aux a
 
 Pour revenir à la couleur par défaut **#2388AE**, cliquez sur **Réinitialiser** sur la carte Couleur de l’application. Cela place seulement la valeur par défaut dans le champ (le bouton est désactivé lorsque la valeur par défaut est déjà définie) ; la modification prend effet lorsque vous cliquez sur **Enregistrer**. Le bouton **Réinitialiser le thème** de l’en-tête de page n’affecte pas la couleur de l’application ; voir [Apparence](../../appearance.md).
 
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207-fr.png" alt="Carte Couleur de l’application sur la page Apparence avec le sélecteur de couleur ouvert"><figcaption><p>La carte Couleur de l’application avec le sélecteur de couleur ouvert par l’icône pipette.</p></figcaption></figure>
+
 Si l’avis « Les thèmes d’organisation ne sont pas disponibles pour cette organisation » s’affiche sur la page Apparence, seule la partie thème est verrouillée. La couleur de l’application peut toujours être modifiée et enregistrée.
 
 ## Choisir des couleurs qui distinguent les environnements

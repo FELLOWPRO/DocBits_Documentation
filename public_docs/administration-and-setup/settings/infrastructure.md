@@ -1,25 +1,27 @@
 # Infrastructure
 
-La page **Infrastructure** donne aux administrateurs une vue en lecture seule de l'endroit où s'exécute chaque partie de la plateforme (EU ou US), du parcours d'un document dans DocBits et de la bonne santé du traitement. Rien ne se configure sur cette page ; les seules actions sont des liens vers les pages où vous modifiez quelque chose (**Activate**, **Edit**) et des boutons **Refresh** ou **Retry**.
+La page **Infrastructure** donne aux administrateurs une vue en lecture seule de l'endroit où s'exécute chaque partie de la plateforme (EU ou US), du parcours d'un document dans DocBits et de la bonne santé du traitement. Rien ne se configure sur cette page ; les seules actions sont des liens vers les pages où vous modifiez quelque chose (**Activate**, **Edit**) et des boutons **Rafraîchir** ou **Retry**.
 
-> **Accès :** Infrastructure est une page réservée aux administrateurs. Ouvrez **Settings → Organization & Access → Infrastructure**.
+> **Accès :** Infrastructure est une page réservée aux administrateurs. Ouvrez **Paramètres → Organisation et accès → Infrastructure**.
 
-La page comporte six onglets. **Document flow** s'ouvre par défaut. Chaque onglet peut être ouvert directement par un lien, de sorte que d'autres pages de paramètres peuvent vous envoyer au bon endroit.
+La page comporte six onglets. **Flux de documents** s'ouvre par défaut. Chaque onglet peut être ouvert directement par un lien, de sorte que d'autres pages de paramètres peuvent vous envoyer au bon endroit.
 
 | Onglet | Répond à |
 |-----|---------|
-| **Document flow** | Comment un document traverse-t-il DocBits, et quelles étapes facultatives sont actives pour votre organisation ? |
-| **Import channels** | Quels dossiers FTP et quelles boîtes e-mail alimentent votre organisation en documents ? |
-| **Search index** | L'index de recherche est-il actif, et combien de vos documents sont indexés ? |
+| **Flux de documents** | Comment un document traverse-t-il DocBits, et quelles étapes facultatives sont actives pour votre organisation ? |
+| **Chaînes d'importation** | Quels dossiers FTP et quelles boîtes e-mail alimentent votre organisation en documents ? |
+| **Index de recherche** | L'index de recherche est-il actif, et combien de vos documents sont indexés ? |
 | **Architecture** | Où s'exécute chaque composant, et les composants critiques sont-ils sains ? (Anciennement appelé **Topology**.) |
-| **Processing** | Les étapes du traitement des documents s'exécutent-elles, et le travail s'accumule-t-il ? |
-| **Scheduled Tasks** | Les tâches de fond récurrentes se déclenchent-elles comme prévu ? |
+| **Traitement** | Les étapes du traitement des documents s'exécutent-elles, et le travail s'accumule-t-il ? |
+| **Tâches planifiées** | Les tâches de fond récurrentes se déclenchent-elles comme prévu ? |
 
 ## Document flow
 
-L'onglet **Document flow** montre un schéma statique du chemin que suit un document. Il n'est pas animé.
+L'onglet **Flux de documents** montre un schéma statique du chemin que suit un document. Il n'est pas animé.
 
-* **Entrée :** **Email inbox**, **FTP folder** et **Web upload**. E-mail et FTP affichent un compteur tel que « 2 of 3 active », ou « not set up », ainsi qu'un badge de région ; un clic ouvre **Import channels**. Web upload est toujours actif.
+<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-fr.png" alt="Schéma du flux de documents de la boîte e-mail, du dossier FTP et du téléversement Web jusqu'à l'API, l'OCR, l'extraction, le PO Matching, l'Auto Accounting et l'export, avec la barre des stockages de données"><figcaption><p>L'onglet Flux de documents.</p></figcaption></figure>
+
+* **Entrée :** **boîte de réception**, **Dossier FTP** et **Téléchargement W…** (Web upload). E-mail et FTP affichent un compteur tel que « 2 of 3 active », ou « not set up », ainsi qu'un badge de région ; un clic ouvre **Chaînes d'importation**. Web upload est toujours actif.
 * **Étapes :** API, OCR, Extraction, PO Matching, Auto Accounting et Export.
 * **Stockages de données :** une barre en dessous affiche **Database** et **File storage**.
 
@@ -27,7 +29,9 @@ PO Matching et Auto Accounting sont facultatifs. Chacun porte une pastille **Act
 
 ## Import channels
 
-L'onglet **Import channels** liste les sources qui alimentent votre organisation. Utilisez le commutateur en haut pour afficher **FTP folder** ou **Email inbox**. Le bouton **Edit** ouvre les paramètres d'import, où vous les modifiez.
+L'onglet **Chaînes d'importation** liste les sources qui alimentent votre organisation. Utilisez le commutateur en haut pour afficher **FTP folder** ou **Email inbox**. Le bouton **Edit** ouvre les paramètres d'import, où vous les modifiez.
+
+<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-fr.png" alt="Onglet Chaînes d'importation avec le commutateur Dossier FTP, la bannière de région et une source inactive"><figcaption><p>L'onglet Chaînes d'importation avec les dossiers FTP.</p></figcaption></figure>
 
 * **FTP folder :** une bannière de région indique si la cible FTP s'exécute dans la région de votre organisation et nomme l'hôte cible. En dessous, chaque source affiche son type et l'URL du serveur, une pastille **Active** ou **Inactive**, le répertoire d'import, le répertoire d'archive, l'inclusion éventuelle des sous-dossiers et une région forcée si elle est définie. Les identifiants ne sont jamais affichés.
 * **Email inbox :** chaque boîte aux lettres affiche son adresse, son protocole, son dossier, s'il s'agit d'une boîte partagée, et une pastille **Active** ou **Inactive**.
@@ -36,7 +40,7 @@ Si rien n'est configuré, l'onglet l'indique. Si le chargement échoue, utilisez
 
 ## Search index
 
-L'onglet **Search index** montre dans quelle mesure vos documents sont indexés pour la recherche.
+L'onglet **Index de recherche** montre dans quelle mesure vos documents sont indexés pour la recherche.
 
 * Si le module de recherche en texte intégral est désactivé, une bannière indique qu'il n'est pas actif et propose **Activate**, qui mène aux réglages du module **Dashboards & Analytics**.
 * Sinon, l'onglet affiche le chemin de la base de données vers l'index de recherche avec des badges de région, et trois barres de couverture : **slim**, **text** et **vector**. Chaque barre compare les documents indexés aux documents de la base de données et affiche un pourcentage. La barre vector indique **off** lorsque la recherche vectorielle n'est pas activée pour votre organisation.
@@ -45,6 +49,8 @@ L'onglet **Search index** montre dans quelle mesure vos documents sont indexés 
 ## Architecture
 
 L'onglet **Architecture** représente la plateforme sous forme de voies de cartes de composants : Edge / Web, Core API, Import, Background Services, Modules, Data et Authentication. Des flèches montrent les connexions entre les cartes. Il n'y a ni commutateur de vue ni commande live ou lecture ; le schéma est un instantané pris à l'ouverture de l'onglet.
+
+<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-fr.png" alt="Onglet Architecture avec les voies de composants, les badges de région et les pastilles d'état"><figcaption><p>L'onglet Architecture.</p></figcaption></figure>
 
 Une bannière au-dessus du schéma résume le contrôle des régions :
 
@@ -64,11 +70,13 @@ Chaque carte affiche le nom du composant et un badge de région, l'hôte figuran
 
 ### Modules facultatifs
 
-Les cartes de Full-Text Search, DocFlow, Auto-Accounting et DocNet portent une pastille **Active** ou **Inactive**. Un module inactif propose **Activate**, qui mène aux réglages du module : **Dashboards & Analytics** pour Full-Text Search, **Document Integration** pour DocFlow et DocNet, et **Order & Finance** pour Auto-Accounting. PO Matching n'apparaît que dans l'onglet **Document flow**.
+Les cartes de Full-Text Search, DocFlow, Auto-Accounting et DocNet portent une pastille **Active** ou **Inactive**. Un module inactif propose **Activate**, qui mène aux réglages du module : **Dashboards & Analytics** pour Full-Text Search, **Document Integration** pour DocFlow et DocNet, et **Order & Finance** pour Auto-Accounting. PO Matching n'apparaît que dans l'onglet **Flux de documents**.
 
 ## Processing
 
-L'onglet **Processing** montre quand chaque étape du traitement des documents s'est exécutée pour la dernière fois pour votre organisation. **Refresh** recharge les chiffres.
+L'onglet **Traitement** montre quand chaque étape du traitement des documents s'est exécutée pour la dernière fois pour votre organisation. **Rafraîchir** recharge les chiffres.
+
+<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-fr.png" alt="Onglet Traitement avec les étapes de traitement, les heures de dernière exécution et les badges d'état"><figcaption><p>L'onglet Traitement.</p></figcaption></figure>
 
 | Colonne | Description |
 |--------|-------------|
@@ -86,7 +94,9 @@ Comme les erreurs et les tâches ouvertes sont comptées séparément, une étap
 
 ## Scheduled Tasks
 
-L'onglet **Scheduled Tasks** liste les tâches de fond récurrentes qui maintiennent DocBits en fonctionnement, par exemple les rafraîchissements de cache, les alertes d'état, les délais d'expiration des documents et les synchronisations sortantes. Ces tâches appartiennent à l'ensemble de l'instance DocBits, pas à votre organisation ; la liste est donc la même pour toutes les organisations de l'instance. **Refresh** recharge les chiffres.
+L'onglet **Tâches planifiées** liste les tâches de fond récurrentes qui maintiennent DocBits en fonctionnement, par exemple les rafraîchissements de cache, les alertes d'état, les délais d'expiration des documents et les synchronisations sortantes. Ces tâches appartiennent à l'ensemble de l'instance DocBits, pas à votre organisation ; la liste est donc la même pour toutes les organisations de l'instance. **Rafraîchir** recharge les chiffres.
+
+<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-fr.png" alt="Onglet Tâches planifiées listant les tâches de fond avec la dernière exécution et le statut"><figcaption><p>L'onglet Tâches planifiées.</p></figcaption></figure>
 
 | Colonne | Description |
 |--------|-------------|

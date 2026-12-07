@@ -8,7 +8,7 @@ Informations sur l'entreprise, formule d'abonnement et journaux d'audit dans Doc
 
 La vidéo présente les informations et les préférences de l'entreprise, la formule d'abonnement, l'activité de connexion et les journaux d'audit.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-fr.png" alt="Informations sur l’entreprise avec les valeurs de l’organisation masquées."><figcaption><p>Informations sur l’entreprise avec les valeurs de l’organisation masquées.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-fr.png" alt="Page Informations sur l’entreprise avec les sections Informations sur l’entreprise, Préférences de l’entreprise, Domaines de messagerie, Canal de diffusion, Authentification à deux facteurs et Assistants"><figcaption><p>Paramètres → Organisation et accès → Informations sur l’entreprise. Seule la première section est ouverte au chargement de la page.</p></figcaption></figure>
 
 **Informations sur l’entreprise** regroupe les données de base de votre organisation et quelques commutateurs valables pour toute l’organisation : la manière dont DocBits vous est livré, l’obligation d’un second facteur de connexion et la disponibilité des assistants. Ouvrez la page sous **Paramètres → Organisation et accès → Informations sur l’entreprise**. Sélectionnez le titre d’une section pour la développer ou la réduire ; seule la première section est ouverte au chargement de la page, et une icône de lien vers la documentation dans l’en-tête de chaque section renvoie à cette page. Les deux premières sections sont accessibles à toute personne pouvant ouvrir la page ; les sections Domaines de messagerie, Canal de diffusion, Authentification à deux facteurs et Assistants ne sont affichées qu’aux administrateurs de l’organisation. Les sections avec formulaire (Informations sur l’entreprise, Préférences de l’entreprise, Canal de diffusion, Authentification à deux facteurs) ont leur propre bouton **Enregistrer** ; les sections Domaines de messagerie et Assistants enregistrent chaque action immédiatement.
 
@@ -67,6 +67,8 @@ Avant d'ajouter un domaine, vérifiez quelle organisation doit recevoir les nouv
 
 La section **Canal de diffusion** (réservée aux administrateurs de l’organisation) détermine comment cette organisation reçoit les mises à jour de DocBits. En haut, elle indique la version actuellement exécutée par votre organisation (« Cette organisation exécute actuellement une API v… ») ainsi que le badge de son canal.
 
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-fr.png" alt="Section Canal de diffusion ouverte avec la bannière de la version actuelle et les options Vesta et Nova"><figcaption><p>La section Canal de diffusion avec la bannière de version. Vesta ne fournit que des correctifs, Nova fournit de nouvelles fonctionnalités après chaque version.</p></figcaption></figure>
+
 | Canal | Vous recevez | Choisissez-le lorsque |
 |---|---|---|
 | **Vesta** | Correctifs uniquement | L’organisation doit rester sur une version éprouvée pour une stabilité maximale |
@@ -95,6 +97,8 @@ La section **Assistants** (réservée aux administrateurs de l’organisation) c
 | **Voix off des vidéos explicatives** (*Lire la voix off des vidéos explicatives*) | Permet aux explications de l’assistant de validation de lire une narration parlée. Lorsqu’il est désactivé, les explications s’affichent en silence avec des sous-titres. | Activé, mais le commutateur ne peut être modifié que si l’assistant de validation est activé (« Activez l’assistant de validation pour modifier ce réglage. ») |
 
 Voir [Assistant de configuration](../../settings-assistant/README.md).
+
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-fr.png" alt="Section Assistants ouverte avec les commutateurs Assistant de configuration, Assistant de validation et Voix off des vidéos explicatives"><figcaption><p>La section Assistants avec ses trois commutateurs.</p></figcaption></figure>
 
 ## Paramètres associés
 

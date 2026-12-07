@@ -20,7 +20,7 @@ Ce paramètre se trouve dans **Paramètres → Organisation et accès → Inform
 2. Ouvrez la section **Authentification à deux facteurs**.
 3. Activez **Exiger l'authentification à deux facteurs pour tous les membres** et cliquez sur **Enregistrer**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-fr.png" alt="Exigence d’authentification à deux facteurs pour l’organisation."><figcaption><p>Exigence d’authentification à deux facteurs pour l’organisation.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-fr.png" alt="Section Authentification à deux facteurs ouverte avec le commutateur d’obligation et le panneau d’adoption de l’authentification multifacteur"><figcaption><p>La section Authentification à deux facteurs : le commutateur d’obligation et le panneau d’adoption.</p></figcaption></figure>
 
 Une fois enregistrée, l’exigence s’applique à chaque connexion par mot de passe. À partir de ce moment :
 

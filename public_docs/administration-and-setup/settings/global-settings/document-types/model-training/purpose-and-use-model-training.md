@@ -1,37 +1,20 @@
 # Scopo e utilizzo: addestramento del modello
 
-L'addestramento regolare del modello è fondamentale per garantire che un sistema di elaborazione dei documenti continui a funzionare in modo efficace e accurato man mano che i formati e i contenuti dei documenti cambiano.&#x20;
+L’addestramento del modello migliora il modo in cui DocBits riconosce i tuoi documenti. Fornisci documenti PDF di esempio di un tipo di documento, avvii l’addestramento e DocBits li usa per decidere, per i nuovi documenti, a quale tipo di documento e a quale origine appartengono.
 
-**Ecco alcuni motivi chiave per cui è importante un addestramento regolare del modello:**&#x20;
+## Quando addestrare
 
+* Nuovi fornitori o layout vengono classificati con il tipo di documento sbagliato.
+* Hai aggiunto un tipo di documento e vuoi che DocBits lo riconosca automaticamente.
+* Molti documenti di un tipo richiedono la correzione manuale del tipo.
 
+L’addestramento non serve per ogni modifica. Valori di campo mancanti o errati si risolvono con le [impostazioni dei campi](../fields/README.md), gli [script](../script/README.md) o la configurazione di tabelle ed estrazione, non con l’addestramento del modello.
 
-**Adattamento ai nuovi formati:**&#x20;
+## Che cosa cambia e a che cosa fare attenzione
 
-* I documenti vengono spesso creati in formati diversi, che si tratti di PDF, Word, Excel o altri.&#x20;
-* Le nuove versioni di questi formati possono avere funzionalità aggiuntive o modifiche di formattazione che il sistema di elaborazione potrebbe non riconoscere se non viene aggiornato di conseguenza.
-* Addestrando regolarmente il modello, il sistema può adattarsi a questi nuovi formati e garantire un'elaborazione senza intoppi.
+* DocBits riaddestra automaticamente anche ogni ora, anche a partire da documenti esportati e corretti manualmente. Selezionare **Addestra il modello** fa solo entrare in vigore una modifica prima.
+* L’addestramento cambia il modello dell’intera organizzazione, non solo di un tipo di documento, e vale solo per i nuovi documenti. I documenti già classificati non vengono modificati. Non esistono ripristino né cronologia delle versioni del modello.
+* Dopo l’addestramento, i nuovi documenti vengono classificati con il modello aggiornato. Verifica poi alcuni documenti dei tuoi tipi di documento principali, perché un modello modificato può cambiare anche il riconoscimento di altri documenti.
+* In un ambiente cliente, esegui e prova le modifiche in un’organizzazione di test prima di addestrare in produzione.
 
-**Adattamento ai contenuti che cambiano:**&#x20;
-
-* Il contenuto dei documenti può cambiare nel tempo, a causa di aggiornamenti dei processi aziendali, modifiche delle policy o nuovi standard di settore.&#x20;
-* L'addestramento regolare consente al sistema di elaborazione di adattarsi a questi cambiamenti e di continuare a fornire risultati accurati.
-
-**Ottimizzazione dell'accuratezza:**
-
-* Addestrando il modello con nuovi dati, gli algoritmi e i modelli possono essere migliorati continuamente per aumentare l'accuratezza dell'elaborazione dei documenti.
-* Questo è particolarmente importante negli ambiti in cui precisione e affidabilità sono fondamentali, come l'elaborazione di documenti finanziari o cartelle cliniche.&#x20;
-
-**Gestione delle eccezioni:**&#x20;
-
-* L'addestramento regolare del modello consente al sistema di individuare e gestire meglio le eccezioni e i casi limite.&#x20;
-* Questo può contribuire a ridurre gli errori e a migliorare le prestazioni complessive del sistema.&#x20;
-
-**Garanzia di conformità:**  &#x20;
-
-* Nei settori con requisiti di conformità rigorosi è importante che il sistema di elaborazione dei documenti sia sempre aggiornato per soddisfare i requisiti di legge.
-* L'addestramento e l'aggiornamento regolari del modello possono contribuire a garantire che il sistema sia conforme agli standard attuali.
-
-Nel complesso, l'addestramento regolare del modello è un componente essenziale per l'efficacia e l'affidabilità di un sistema di elaborazione dei documenti. Consente al sistema di adattarsi continuamente ai requisiti che cambiano e di fornire risultati accurati, il che a sua volta migliora l'efficienza e la produttività.
-
-
+Passi successivi: [Importare documenti di esempio](import-data-model-training.md), [Gestire i dati di addestramento](manage-training-data.md), [Testare il modello](testing-the-model.md).

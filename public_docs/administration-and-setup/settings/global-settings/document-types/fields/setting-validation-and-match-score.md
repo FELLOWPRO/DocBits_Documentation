@@ -1,25 +1,34 @@
 # Impostazioni di Convalida e Punteggio della Partita
 
-In **Campi** puoi impostare le soglie di convalida e di riconoscimento di un tipo di documento. Questa pagina usa **Fattura** in un'organizzazione di prova della documentazione. Spiega l'attuale casella **CONVALIDA DELLA FORZA** e i controlli **PUNTEGGIO DELLA PARTITA**.
+**Convalida forzata**, **OCR** e **Punteggio di corrispondenza** stabiliscono quando il valore di un campo richiede l’attenzione di una persona. Sono impostazioni separate e possono essere definite per ogni campo di un tipo di documento.
 
-## Aprire le impostazioni dei campi
+Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento**, seleziona **Campi** sulla scheda del tipo di documento e usa **Ricerca per nome** per trovare un campo, ad esempio `invoice_id` (mostrato come **Numero di fattura**). Fai clic su **Salva le impostazioni** dopo ogni modifica.
 
-1. Vai a **Impostazioni → Tipi di Documento → Fattura → Campi**.
-2. Usa **Ricerca per nome** per trovare un campo, ad esempio `invoice_number` (mostrato come **Numero fattura**).
-3. Controlla la riga del campo prima di modificare un'impostazione. **OBBLIGATORIO**, **Solo Lettura**, **Nascosto** e **CONVALIDA DELLA FORZA** sono caselle di controllo separate.
+<figure><img src="../../../../../.gitbook/assets/dbdc-677-invoice-id-settings-it.png" alt="Riga di un campo con le colonne separate Convalida forzata, OCR e Punteggio di corrispondenza."><figcaption><p>Convalida forzata, OCR e Punteggio di corrispondenza sono colonne separate nella riga del campo.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-677-fields-overview-it.png" alt="Pagina Campi della Sandbox in italiano con Impostazioni di riconoscimento, i controlli OCR e PUNTEGGIO DELLA PARTITA, le colonne dei campi e il pulsante Salva le impostazioni"><figcaption><p>I controlli di riconoscimento compaiono sopra l'elenco dei campi.</p></figcaption></figure>
+## Convalida forzata
 
-## CONVALIDA DELLA FORZA
+Quando **Convalida forzata** è attiva, un utente deve confermare il valore del campo nella schermata di validazione. Fino ad allora il campo viene segnalato come «richiede validazione» e il documento non è pronto. Usala per valori in cui un errore costa caro, come importi o coordinate bancarie.
 
-Seleziona **CONVALIDA DELLA FORZA** nella riga del campo per applicare a quel campo una convalida più rigorosa. La casella è separata da **OBBLIGATORIO**: contrassegnare un campo come obbligatorio non seleziona automaticamente CONVALIDA DELLA FORZA. La casella può non essere disponibile quando un campo è nascosto o di sola lettura. Dopo aver modificato la configurazione del campo, fai clic su **Salva le impostazioni**.
+* È distinta da **Obbligatorio**. **Obbligatorio** verifica soltanto che il campo abbia un valore; contrassegnare un campo come obbligatorio non attiva la Convalida forzata.
+* La casella è bloccata per i campi **Nascosti**; attivando **Nascosto** si disattiva anche la Convalida forzata.
+* Non crea una regola di confronto né un’espressione regolare. I controlli personalizzati si configurano separatamente, vedi [Regole di validazione personalizzate](../custom-validation-rules.md).
 
-Le istruzioni precedenti suggerivano di inserire qui limiti numerici o espressioni regolari. L'attuale tabella Campi non mostra un editor di regole nella cella CONVALIDA DELLA FORZA. Per le regole specifiche di un campo, consulta [Configurazione delle Proprietà del Campo](configuring-field-properties-1.md).
+## Soglia OCR
 
-## PUNTEGGIO DELLA PARTITA
+Il valore **OCR** è l’affidabilità minima di riconoscimento (da 0 a 100) richiesta a un valore. Se l’affidabilità di un valore estratto è inferiore e nessuno ha ancora confermato il campo, DocBits segna il campo con un messaggio di «bassa affidabilità», in modo che un utente lo controlli.
 
-**PUNTEGGIO DELLA PARTITA** è una soglia numerica, non un valore di riferimento fisso. I cursori **OCR** e **PUNTEGGIO DELLA PARTITA** in **IMPOSTAZIONI DI RICONOSCIMENTO** applicano il proprio valore alle righe dei campi del tipo di documento; per valori individuali usa gli input **OCR** e **PUNTEGGIO DELLA PARTITA** della singola riga di campo. Nell'esempio illustrato, la riga `invoice_number` mostra **60** in entrambi gli input. Verifica i campi interessati, poi fai clic su **Salva le impostazioni**.
+## Soglia del punteggio di corrispondenza
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-677-invoice-id-settings-it.png" alt="Riga del campo invoice_number nella Sandbox in italiano con CONVALIDA DELLA FORZA selezionata, OCR 60 e PUNTEGGIO DELLA PARTITA 60"><figcaption><p>Cerca un campo per verificarne la casella CONVALIDA DELLA FORZA e il valore PUNTEGGIO DELLA PARTITA.</p></figcaption></figure>
+Il valore **Punteggio di corrispondenza** è il punteggio minimo di corrispondenza (da 0 a 100) richiesto a un valore. Se il punteggio di un valore estratto è inferiore e nessuno ha ancora confermato il campo, DocBits segna il campo con un messaggio di «punteggio di corrispondenza basso».
 
-**OCR** è una soglia di riconoscimento separata, accanto a PUNTEGGIO DELLA PARTITA. **RIPRISTINARE LE IMPOSTAZIONI PREDEFINITE** reimposta le configurazioni; usalo solo se intendi scartare le tue soglie personalizzate. Per le altre opzioni dei campi, consulta la panoramica di [Campi](README.md).
+## Valori predefiniti e valori per campo
+
+* Ogni riga di campo ha propri valori **OCR** e **PUNTEGGIO DI CORRISPONDENZA**, 50 se non modificati. I cursori in alto scrivono il loro valore in tutte le righe contemporaneamente e sostituiscono i valori per campo.
+* Un valore in una riga di campo vale solo per quel campo; non esiste ereditarietà dai cursori.
+* Una soglia più alta produce più avvisi e più controlli manuali; una soglia più bassa ne produce meno. Parti dai valori predefiniti e modifica una soglia solo per i campi che causano regolarmente valori errati o avvisi superflui.
+* **Ripristinare le impostazioni predefinite** reimposta tutte le impostazioni dei campi del tipo di documento (non solo le soglie), subito e senza conferma. Usalo solo se vuoi scartare tutte le tue impostazioni.
+
+Un campo viene controllato in quest’ordine: **Obbligatorio** (valore mancante), poi **Convalida forzata**, poi le soglie OCR e Punteggio di corrispondenza.
+
+Per le altre colonne vedi [Campi](README.md) e [Configurazione delle proprietà dei campi](configuring-field-properties-1.md).

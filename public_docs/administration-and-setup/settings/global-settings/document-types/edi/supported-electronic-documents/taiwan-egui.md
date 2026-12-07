@@ -4,10 +4,10 @@ description: Supporto documenti elettronici TAIWAN EGUI in DocBits
 
 # 🇹🇼 TAIWAN EGUI
 
-<!-- edocs-country-scope -->
+Usa questa pagina quando ricevi fatture uniformi governative di Taiwan (eGUI) in formato XML. DocBits legge l’XML e lo utilizza per l’anteprima e per i campi della fattura.
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Taiwan](taiwan.md). L’etichetta della famiglia non certifica ogni versione MIG. Verificate lo schema XML effettivo e provate fatture elettroniche rappresentative.
+La voce copre eGUI come famiglia unica, senza numero di versione. Controlla lo schema XML effettivo del tuo file e prova fatture elettroniche rappresentative.
 {% endhint %}
 
 | Proprietà             | Valore                                       |
@@ -19,13 +19,13 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 
 Taiwan eGUI è il sistema elettronico della fattura uniforme governativa (Government Uniform Invoice) gestito dal Ministero delle Finanze. È uno standard di fatturazione elettronica obbligatorio per tutte le transazioni commerciali a Taiwan, con fatture archiviate sulla piattaforma governativa e identificate da un formato di numero fattura univoco.
 
-## Stato del supporto
+## Come DocBits gestisce il formato
 
-| Componente       | Stato        |
-| ---------------- | ------------ |
-| Anteprima        | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione   | ✅ Supportato |
+DocBits dispone di una voce di formato dedicata per questo standard (etichetta esatta: `TAIWAN EGUI`). Per le fatture sono disponibili classificazione, transformation, preview ed extraction paths. La [guida Taiwan](taiwan.md) elenca i componenti di configurazione esatti. Puoi verificare o sostituire la mappatura in **Impostazioni → Elaborazione dei documenti → Tipi di Documento → E-Doc**; le impostazioni della tua organizzazione hanno la precedenza su quelle predefinite.
+
+## Limiti
+
+* Note di credito: l’elenco delle regole non contiene una voce separata per le note di credito per questo formato. Una transformation può classificare una nota di credito tramite la mappatura delle fatture: prova quindi una nota di credito rappresentativa prima di fare affidamento su di essa.
 
 ## Anteprima predefinita
 
@@ -34,3 +34,4 @@ Taiwan eGUI è il sistema elettronico della fattura uniforme governativa (Govern
 ## Correlati
 
 * [Documenti elettronici supportati](./)
+* [Guida Taiwan](taiwan.md)

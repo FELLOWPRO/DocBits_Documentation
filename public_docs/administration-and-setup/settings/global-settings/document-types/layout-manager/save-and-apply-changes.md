@@ -1,46 +1,76 @@
-# Salvare e Applicare le Modifiche
+# Salvare e applicare le modifiche
 
-Le modifiche apportate nel Layout Builder non hanno effetto finché non vengono salvate. Il salvataggio associa il layout al tipo di documento, in modo che i nuovi documenti lo utilizzino.
+Le modifiche apportate nel Layout Builder non hanno effetto finché non vengono salvate. Il salvataggio memorizza il layout per il tipo di documento, in modo che i nuovi documenti lo utilizzino.
 
 ## Salvare le modifiche
 
-Dopo aver modificato il layout, selezionare **Salva** in alto a destra nell'intestazione.
+Dopo aver modificato il layout, seleziona **Salva** nell’intestazione in alto a destra, oppure premi **Ctrl+S** (**Cmd+S** su Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-it.png" alt="Intestazione del Layout Builder con i selettori del layout a sinistra e il pulsante Salva e il menu a tre puntini a destra"><figcaption>Il pulsante **Salva** si trova in alto a destra nel Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-it.png" alt="Intestazione del Layout Builder con il nome del layout e i selettori a sinistra e le icone delle azioni sul layout e il pulsante Salva a destra"><figcaption>Il pulsante <strong>Salva</strong> si trova in alto a destra nel Layout Builder.</figcaption></figure>
 
-Mentre si lavora, l'intestazione mostra lo stato delle modifiche:
+Mentre lavori, l’intestazione mostra lo stato delle modifiche:
 
-- Un pulsante **Salva** senza alcun messaggio accanto indica che il layout non è stato modificato.
-- **Modifiche non salvate** compare non appena si modifica il layout. Selezionare **Salva** per conservarle.
+- **Salva** è disattivato (grigio) finché il layout non è stato modificato: non c’è nulla da memorizzare.
+- **Modifiche non salvate** compare non appena modifichi il layout, anche solo rinominandolo. **Salva** è allora disponibile.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-it.png" alt="Intestazione del Layout Builder con l'indicazione Modifiche non salvate accanto al pulsante Salva"><figcaption>L'indicazione **Modifiche non salvate** compare finché il layout non è stato salvato.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-it.png" alt="Intestazione del Layout Builder con l’indicazione Modifiche non salvate accanto al pulsante Salva"><figcaption>L’indicazione <strong>Modifiche non salvate</strong> compare finché il layout non è stato salvato.</figcaption></figure>
 
-Dopo un salvataggio riuscito, l'indicazione viene sostituita dall'orario dell'ultimo salvataggio. Selezionare di nuovo **Salva** non comporta rischi: se dall'ultimo salvataggio non è cambiato nulla, non viene scritto nulla.
+Dopo un salvataggio riuscito, l’indicazione viene sostituita dall’orario dell’ultimo salvataggio.
 
-Se si esce dal Layout Builder con modifiche non salvate, DocBits chiede **Scartare le modifiche?**. Selezionare **Annulla** per restare e salvare, oppure **OK** per uscire senza salvare.
+Un layout **System default** non può essere modificato. La sua intestazione mostra «This is a system default layout and cannot be edited.» e non ha il pulsante **Salva**. [Clona](README.md) il layout nella scheda **Layouts** e modifica la copia.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-it.png" alt="Finestra di dialogo che chiede di confermare l'uscita dal Layout Builder con modifiche non salvate"><figcaption>Conferma mostrata quando si esce con modifiche non salvate.</figcaption></figure>
+### La verifica prima del salvataggio
 
-## Altre azioni dell'intestazione
+Prima che un layout venga memorizzato, DocBits lo verifica. Se qualcosa non va, una finestra di dialogo elenca ogni problema e, selezionando una voce, si passa all’elemento nell’area di lavoro:
 
-Il menu a tre puntini accanto a **Salva** raccoglie le restanti azioni sul layout:
+- il layout **non ha un nome** (ogni layout ne ha bisogno: rinominalo con la matita accanto al nome),
+- un **campo è usato due volte** nel layout,
+- un **gruppo è vuoto**,
+- un campo del layout **non esiste più** nelle [impostazioni dei campi](../fields/configuring-field-properties-1.md) del tipo di documento, ad esempio perché è stato rinominato.
 
-- **Generazione automatica del modello**: crea un layout automaticamente a partire dai campi del tipo di documento.
-- **Modifica JSON**: modifica direttamente la definizione del layout in formato JSON.
+Per l’ultimo caso la finestra offre **Remove missing fields** e **Remove missing fields (and save)**. Entrambe tolgono dal layout gli elementi interessati; puoi poi inserire di nuovo il campo con il suo nuovo nome. Correggi gli altri problemi nell’area di lavoro e seleziona di nuovo **Salva**. Anche i layout con un nome di campo usato due volte vengono rifiutati, con un messaggio che indica il campo.
+
+### Uscire con modifiche non salvate
+
+Se esci dal Layout Builder con modifiche non salvate, DocBits chiede **Scartare le modifiche?**. Seleziona **Annulla** per restare e salvare, oppure **OK** per uscire senza salvare. La stessa domanda compare quando cambi il tipo di documento, il tipo di layout o, nel builder basato sull’origine, l’origine. Se chiudi la scheda del browser, ti avvisa il browser stesso.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-it.png" alt="Finestra di dialogo che chiede di confermare l’uscita dal Layout Builder con modifiche non salvate"><figcaption>Conferma mostrata quando si esce con modifiche non salvate.</figcaption></figure>
+
+## Altre azioni dell’intestazione
+
+Le altre azioni sul layout sono pulsanti a icona separati accanto a **Salva**; passa il mouse su un’icona per vederne il nome:
+
+- **Disfare** e **Rifare**: tornano indietro e avanti tra le tue modifiche nel builder. **Ctrl+Z** disfa, **Ctrl+Shift+Z** (oppure **Ctrl+Y**) rifà; su Mac usa **Cmd** al posto di **Ctrl**. All’interno di un campo di testo vale l’annullamento del browser.
+- **Modifica JSON** (su un layout in sola lettura: **View JSON**): mostra o modifica la definizione grezza del layout in formato JSON. Usala solo se conosci il formato del layout.
 - **Copiare JSON**: copia la definizione del layout negli appunti.
-- **Impostazioni di layout**: apre le impostazioni generali del layout.
+- **Impostazioni di layout**: apre le impostazioni generali del layout, vedi sotto.
+- **Generazione automatica del modello**: crea un layout automaticamente a partire dai campi del tipo di documento. Disponibile solo nei layout Field Validation.
+- **Apply Default layout to Origins** e **Use default template**: compaiono solo quando **Manage Layouts** è disattivato per il tipo di documento (il builder basato sull’origine, vedi [Layout per origine](../../../../setup/document-types/origin-layouts.md)). **Apply Default layout to Origins** copia il layout predefinito nei layout delle origini che selezioni; **Use default template** riporta il layout corrente a quello predefinito dopo la tua conferma. Entrambe sostituiscono la disposizione che vedi: controlla prima il tipo di documento e il layout, oppure clona prima il layout.
 
-**Generazione automatica del modello** sostituisce il layout esistente: verificare quindi prima quale layout è aperto. **Modifica JSON** è destinata agli utenti esperti e andrebbe usata solo conoscendo il formato del modello.
+{% hint style="warning" %}
+**Generazione automatica del modello** e **Use default template** sostituiscono la disposizione nel builder. Controlla il risultato prima di selezionare **Salva**.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-it.png" alt="Menu a tre puntini del Layout Builder con le voci Generazione automatica del modello, Modifica JSON, Copiare JSON e Impostazioni di layout"><figcaption>Le azioni disponibili nel menu a tre puntini.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-it.png" alt="Intestazione del Layout Builder con le icone delle azioni sul layout accanto al pulsante Salva"><figcaption>Le azioni sul layout nell’intestazione.</figcaption></figure>
+
+### Impostazioni di layout
+
+**Impostazioni di layout** apre una piccola finestra con caselle di controllo per l’intero layout:
+
+- **Mostra indice schede**: mostra il numero dell’indice di tabulazione sui campi nel builder, così puoi controllare l’ordine di tabulazione. È un aiuto visivo per la modifica.
+- **Genera automaticamente l’indice delle schede**: gli indici di tabulazione vengono assegnati automaticamente ai campi di input, in ordine sequenziale.
+- **Disattivare l’estrazione**: nasconde il riquadro grigio di conferma dell’estrazione nella schermata di convalida dei campi.
+- **Tempo di convalida del contatore**: mostra un contatore del tempo impiegato nella vista di convalida.
+
+Ricorda di selezionare **Salva** dopo aver cambiato un’impostazione.
 
 ## Applicare le modifiche
 
-Una volta salvato, il layout viene utilizzato dal flusso di lavoro di elaborazione dei documenti per quel tipo di documento:
+Un layout non viene copiato su un documento. DocBits sceglie il layout di un documento ogni volta che il documento viene aperto, e di nuovo dopo il salvataggio, verificando le [regole di selezione](layout-selection-rules.md) rispetto ai valori correnti del documento:
 
-- I nuovi documenti elaborati con questo tipo di documento utilizzano il layout aggiornato.
-- I documenti già elaborati mantengono il layout con cui sono stati acquisiti.
+- Una volta salvato, il layout aggiornato viene usato da ogni documento a cui le regole lo assegnano, sia nuovo sia già elaborato.
+- Per cambiare quale layout riceve un documento, modifica le regole di selezione, non il layout.
 
 ## Testare le modifiche
 
-Dopo il salvataggio, aprire un documento di quel tipo di documento e verificare che i campi e i gruppi compaiano come previsto. Se manca qualcosa, tornare nel Layout Builder, correggere il layout e salvare di nuovo.
+Dopo il salvataggio, apri un documento di quel tipo di documento e verifica che i campi e i gruppi compaiano come previsto. Se manca qualcosa, torna nel Layout Builder, correggi il layout e salva di nuovo.

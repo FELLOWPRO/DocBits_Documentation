@@ -4,14 +4,14 @@
 
 **Altre impostazioni** contiene le opzioni che appartengono a un singolo tipo di documento, ad esempio la fattura. Un'impostazione che attivi qui si applica solo a quel tipo di documento. La pagina è composta da schede comprimibili, una per ogni argomento. Apri una scheda per vedere le sue impostazioni.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-it.png" alt="Le schede della pagina Altre impostazioni per il tipo di documento Fattura"><figcaption><p>Le schede della pagina Altre impostazioni, tutte compresse.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-it.png" alt="La pagina Altre impostazioni del tipo di documento Invoice con dieci schede compresse, da Ordine di acquisto a Rilevamento dei duplicati"><figcaption><p>Le schede della pagina Altre impostazioni, tutte compresse.</p></figcaption></figure>
 
 ## Come accedere
 
-1. Naviga su **Impostazioni** → **Impostazioni globali** → **Tipi di Documento**.
-2. Seleziona il tipo di documento e fai clic su **Altre impostazioni**.
+1. Naviga su **Impostazioni** → **Document Processing** → **Tipi di Documento**.
+2. Sulla scheda del tipo di documento, seleziona l’**icona a ingranaggio** (**Altre impostazioni**).
 
-La breadcrumb in cima alla pagina mostra **Impostazioni / Tipi di Documento / Altre impostazioni**. L'Assistente Impostazioni sul lato destro della pagina spiega le impostazioni della scheda aperta.
+La breadcrumb in cima alla pagina mostra il percorso verso **Altre impostazioni**. Le schede che vedi dipendono dal tipo di documento: **Verifica fiscale Vertex** e **Validazione della fattura elettronica** compaiono solo per la fattura (Invoice), **Convalida dell’importo totale** per Invoice, Order Confirmation, Credit Note e Customer Orders, e gli interruttori aggiuntivi di **Rilevamento dei duplicati** solo per la fattura. I collegamenti **Gestisci le regole di convalida** e **Gestire le regole di trasformazione** compaiono solo quando il rispettivo interruttore è attivo. L'Assistente Impostazioni sul lato destro della pagina spiega le impostazioni della scheda aperta.
 
 | Scheda | Cosa imposti qui |
 | ------ | ---------------- |
@@ -23,7 +23,8 @@ La breadcrumb in cima alla pagina mostra **Impostazioni / Tipi di Documento / Al
 | [Verifica fiscale Vertex](vertex-tax-verification.md) | Progetta il modulo per la verifica fiscale Vertex |
 | Validazione della fattura elettronica | Convalida delle fatture XRechnung, ZUGFeRD e Factur-X |
 | Estrazione della tabella | Salta la convalida delle tabelle estratte |
-| Impostazioni di esportazione | Esportazione multipla, formato PDF, esportazione alternativa |
+| [Convalida dell’importo totale](total-amount-validation.md) | Tolleranza per il controllo dell’importo totale |
+| Impostazioni di esportazione | Più configurazioni di esportazione, formato PDF, esportazione alternativa |
 | Rilevamento dei duplicati | Rileva e blocca i documenti duplicati |
 
 ## Ordine di acquisto
@@ -39,6 +40,9 @@ La scheda **Ordine di acquisto** (**Corrispondenza e convalida degli ordini di a
 * **Aggiornamento automatico dei dati PO**: Aggiorna automaticamente i dati PO quando sono disponibili nuovi dati. Questo interruttore appartiene a **Controllo automatico degli aggiornamenti dell'OP**.
 * [**Stato della linea PO consumata**](purchase-order/consumed-po-line-status.md): Applica un codice colore alle righe degli ordini di acquisto nello schermo di corrispondenza.
 * [**Calcolo del prezzo unitario dell'OP**](purchase-order/calculate-po-unit-price.md): Calcola il prezzo unitario dell'OP utilizzando l'importo netto e la quantità, invece di estrarlo.
+* [**Solo righe PO abbinabili**](purchase-order/purchase-order.md): Carica solo le righe dell’ordine di acquisto che possono ancora essere abbinate. Gli utenti possono mostrare tutte le righe nella schermata di corrispondenza PO. L’interruttore compare quando **Ordine di acquisto** e **Lato server di corrispondenza PO** sono attivi e non ha effetto mentre **Esportazione di righe PO non corrispondenti** o **Consenti il pagamento anticipato prima del ricevimento merci** è attivo, perché queste richiedono tutte le righe dell’ordine di acquisto.
+* [**Consenti il pagamento anticipato prima del ricevimento merci**](purchase-order/purchase-order.md#pagamento-anticipato-prima-del-ricevimento-merci): Abbina una fattura alla quantità ordinata invece che a quella ricevuta. Compare solo per la fattura, con **Ordine di acquisto** attivo e la quantità abbinata **Quantità ricevuta**.
+* [**Esporta la quantità nell’unità di misura di base**](purchase-order/export-quantity-in-base-unit-of-measure.md): Converte la quantità esportata e il prezzo unitario delle righe abbinate nell’unità di misura di base della riga dell’ordine di acquisto.
 * [**Esportazione di righe PO non corrispondenti**](purchase-order/export-not-matched-po-lines.md): Quando disabilitata, vengono esportate solo le righe abbinate. Quando abilitata, tutte le righe degli ordini di acquisto vengono esportate, anche se non sono abbinate.
 * **Ignorare le linee già abbinate**: Salta le righe che sono già state abbinate durante un nuovo processo di corrispondenza.
 * [**Aggiorna lo stato dell'ordine di acquisto del documento**](purchase-order/update-document-purchase-order-status.md): Aggiorna la colonna Stato PO sulla dashboard ogni volta che lo stato dell'ordine di acquisto cambia.
@@ -46,34 +50,16 @@ La scheda **Ordine di acquisto** (**Corrispondenza e convalida degli ordini di a
 
 ### Vedere le regole di corrispondenza come diagramma
 
-Le regole di corrispondenza degli ordini di acquisto sono più di un elenco. DocBits può disegnare l'insieme di regole attivo come diagramma di flusso. Vedi in quale ordine le regole vengono tentate e dove si interrompe la corrispondenza.
-
-1. Nella scheda **Ordine di acquisto** attiva **Lato server di corrispondenza PO** e fai clic su **Configurare le regole di corrispondenza degli ordini di acquisto**.
-2. Fai clic su **Insieme di regole rappresentato come un diagramma** nella parte superiore della pagina. Il diagramma si apre in un pannello accanto alle regole.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-it.png" alt="Il diagramma dell’insieme di regole con cinque stadi, dalla Single match validation alla Fallback logic"><figcaption><p>L’insieme di regole rappresentato come un diagramma. Cinque stadi, dall’alto verso il basso.</p></figcaption></figure>
-
-Leggi il diagramma dall'alto verso il basso. DocBits tenta gli stadi in questo ordine: **Single match validation**, **Multi match validation**, **Total match validation**, **Single mismatch validation** e **Fallback logic**. Ogni stadio ha fino a tre passaggi: **Exact match for all rules**, **Tolerance-based match** e **Package criteria**. Una freccia verde significa che è stata trovata una corrispondenza e l'elaborazione si interrompe. Una freccia rossa significa nessuna corrispondenza, quindi DocBits prosegue con il passaggio successivo. Alla fine il risultato è **Corrispondenza trovata** oppure **Nessuna corrispondenza trovata**.
-
-Sotto il diagramma il pannello elenca **Regole per priorità, per fase**. Per ogni regola vedi le colonne che confronta, la tolleranza e le opzioni **Corrispondenza automatica**, **Abbinamento manuale** e **Ricaderci**.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-it.png" alt="L’elenco delle regole per priorità e per stadio con le colonne confrontate, la tolleranza e le opzioni delle regole"><figcaption><p>Sotto il diagramma: le regole di ogni stadio con le colonne che confrontano.</p></figcaption></figure>
-
-**Esempio.** Una riga della fattura ha numero articolo 4711, quantità 10 e prezzo unitario 10.40. La riga dell'ordine di acquisto ha numero articolo 4711, quantità 10 e prezzo unitario 10.00. La tolleranza per il prezzo unitario è 5 %.
-
-* Il passaggio **1.1 Exact match for all rules** non riesce, perché 10.40 non è 10.00. La freccia rossa porta al passaggio successivo.
-* Il passaggio **1.2 Tolerance-based match** riesce. La differenza è 4 %, quindi rientra nel 5 %. La freccia verde porta a **Corrispondenza trovata** e l'elaborazione si interrompe.
-
-Nel diagramma questo è il percorso 1.1, poi 1.2, poi **Corrispondenza trovata**. Per il percorso seguito da un singolo documento vedi [Touchless Intelligence: Diagnosi dell'abbinamento ordini](../../../../touchless-po-matching-diagnosis.md). Per tutti i dettagli della pagina delle regole vedi [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order/purchase-order-matching-rules.md).
+DocBits può disegnare come diagramma di flusso l’insieme di regole di corrispondenza PO attivo, così puoi vedere in quale ordine le regole vengono tentate e dove si interrompe la corrispondenza. Attiva **Lato server di corrispondenza PO**, fai clic su **Configurare le regole di corrispondenza degli ordini di acquisto** e poi su **Insieme di regole rappresentato come un diagramma**. Il diagramma, i suoi stadi e un esempio svolto sono descritti nella pagina [Regole di Corrispondenza degli Ordini di Acquisto](purchase-order/purchase-order-matching-rules.md#insieme-di-regole-rappresentato-come-un-diagramma). Per il percorso seguito da un singolo documento vedi [Diagnosi dell’abbinamento ordini](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### Impostazione della tolleranza PO
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance-it.png" alt="Il blocco Impostazione della tolleranza PO con la tolleranza per quantità e prezzo unitario"><figcaption><p>Tolleranza per quantità e prezzo unitario.</p></figcaption></figure>
 
-L'[**Impostazione della tolleranza PO**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) ti consente di impostare livelli di tolleranza per quantità e prezzo unitario, in modo che piccole discrepanze non vengano segnalate come non corrispondenti. Per ogni valore scegli l'importo e l'unità, ovvero un **Valore** assoluto oppure una percentuale (**%**). Il blocco contiene anche l'[**Impostazione della tolleranza PO aggiuntiva**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#impostazione-per-configurare-le-ulteriori-impostazioni-di-tolleranza-per-gli-ordini-di-acquisto) per spedizione, spese e tasse, e gli [**Stati di disabilitazione dell'OP**](purchase-order/purchase-order-disable-statuses.md).
+L'[**Impostazione della tolleranza PO**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) è un interruttore. Quando è attivo, puoi impostare livelli di tolleranza per quantità e prezzo unitario, in modo che piccole discrepanze non vengano segnalate come non corrispondenti. Per ogni valore scegli l'importo e l'unità, ovvero un **Valore** assoluto oppure una percentuale (**%**). Una percentuale deve essere compresa tra 1 e 100. Il blocco contiene anche l'[**Impostazione della tolleranza PO aggiuntiva**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#impostazione-per-configurare-le-ulteriori-impostazioni-di-tolleranza-per-gli-ordini-di-acquisto) per spedizione, spese e tasse, e gli [**Stati di disabilitazione dell'OP**](purchase-order/purchase-order-disable-statuses.md).
 
 {% hint style="info" %}
-Quando l'attributo del tipo di documento `CUSTOM_RANGE_FOR_PO_TOLERANCE` è attivo, le tolleranze di prezzo unitario e quantità provengono da queste impostazioni del tipo di documento e non dal set di regole. Il diagramma delle regole nella [pagina delle regole di corrispondenza PO](purchase-order/purchase-order-matching-rules.md) mostra una nota quando questo accade.
+Quando l’interruttore **Impostazione della tolleranza PO** è attivo, le tolleranze di prezzo unitario e quantità provengono da queste impostazioni del tipo di documento e non dal set di regole. Il diagramma delle regole nella [pagina delle regole di corrispondenza PO](purchase-order/purchase-order-matching-rules.md) mostra una nota quando questo accade.
 {% endhint %}
 
 ### Numero di articolo del fornitore Mappa
@@ -98,8 +84,8 @@ La scheda **Approvazione e rifiuto** contiene il flusso di approvazione e i modu
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-it.png" alt="La scheda Approvazione e rifiuto"><figcaption><p>La scheda Approvazione e rifiuto.</p></figcaption></figure>
 
-* **Approvare prima dell'esportazione**: I documenti devono essere approvati prima di poter essere esportati. **Modulo di approvazione del progetto** apre il **Costruttore di layout** per la schermata di approvazione.
-* **Approvare prima dell'esportazione V2**: Attiva l'Approvazione V2, che supporta l'uso di campi dinamici al posto di quelli statici.
+* **Approvare prima dell'esportazione**: I documenti devono essere approvati prima di poter essere esportati; fino ad allora attendono un revisore. **Modulo di approvazione del progetto** apre il **Costruttore di layout** per la schermata di approvazione. Assicurati che esistano revisori e permessi prima di attivarlo.
+* **Approvare prima dell'esportazione V2**: Attiva l'Approvazione V2, che supporta l'uso di campi dinamici al posto di quelli statici. Compare solo mentre **Approvare prima dell'esportazione** è attivo.
 * **Seconda approvazione**: Aggiunge un ulteriore livello di approvazione.
 * [**Timbro di approvazione**](approval/approval-stamp.md): Aggiunge un timbro al documento quando viene approvato.
 * [**Storia dell'approvazione**](approval/approval-history.md): Mostra la storia dell'approvazione nella schermata di approvazione e nella convalida dei campi.
@@ -114,19 +100,23 @@ La scheda **Verifica fiscale Vertex** contiene **Verifica fiscale del vertice di
 
 ## Validazione della fattura elettronica
 
-La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules.md).
+La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Usala quando ricevi fatture elettroniche e vuoi intercettare subito quelle non valide; informare il fornitore è facoltativo, quindi verifica che i tuoi fornitori debbano ricevere tali messaggi prima di attivarlo. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules.md).
 
 ## Estrazione della tabella
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-table-extraction-it.png" alt="La scheda Estrazione della tabella"><figcaption><p>La scheda Estrazione della tabella.</p></figcaption></figure>
 
-* **Saltare la convalida della tabella**: Salta la convalida standard dei dati della tabella. Usala quando è richiesta una gestione flessibile dei dati o quando alcuni passaggi di convalida possono essere saltati per migliorare le prestazioni.
+* **Saltare la convalida della tabella**: Salta la convalida standard dei dati della tabella. Con l’interruttore attivo la tabella viene comunque controllata, ma il risultato è sempre considerato valido, quindi le righe di tabella estratte non vengono mai segnalate come non valide. DocBits non diventa più veloce per questo motivo. Saltare la convalida riduce la protezione contro righe estratte in modo errato: usala solo per tipi di documento il cui contenuto tabellare viene controllato altrove.
+
+## Convalida dell’importo totale
+
+La scheda **Convalida dell’importo totale** stabilisce con quale rigore l’importo totale calcolato di un documento viene confrontato con quello estratto: una corrispondenza esatta oppure una tolleranza come importo o percentuale. La scheda è mostrata per Invoice, Order Confirmation, Credit Note e Customer Orders. Vedi [Convalida dell’importo totale](total-amount-validation.md).
 
 ## Impostazioni di esportazione
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-it.png" alt="La scheda Impostazioni di esportazione"><figcaption><p>La scheda Impostazioni di esportazione.</p></figcaption></figure>
 
-* **Esportazione multipla**: Consente di esportare un documento più di una volta.
+* **Esportazione multipla**: Consente più di una configurazione di esportazione per il tipo di documento. È disattivata per impostazione predefinita; senza di essa, una seconda configurazione di esportazione per lo stesso tipo di documento viene rifiutata. Usala con cautela: più configurazioni che esportano verso lo stesso ERP possono causare registrazioni doppie.
 * **Esporta formato PDF**: **Formato del file di esportazione** imposta il formato PDF utilizzato quando si esportano i documenti, ad esempio **Documento originale**.
 * [**Esportazione alternativa**](purchase-order/alternate-export.md): Imposta un'esportazione alternativa per uno stato del documento scelto. Scegli lo **Stato** e la **Configurazione dell'esportazione** che viene eseguita per quello stato, quindi attiva l'impostazione.
 
@@ -134,4 +124,4 @@ La scheda **Validazione della fattura elettronica** attiva la convalida delle fa
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-duplicate-detection-it.png" alt="La scheda Rilevamento dei duplicati"><figcaption><p>La scheda Rilevamento dei duplicati.</p></figcaption></figure>
 
-La scheda contiene **Rilevamento di documenti doppi** con i campi che decidono cosa conta come duplicato e l'intervallo in cui i documenti vengono confrontati, oltre alle opzioni **Rilevamento di fatture doppie**, **Blocca l'esportazione di documenti duplicati** e **Ignora la linea Tax Free**. Tutte e tre portano l'etichetta **Raccomandato**. Vedi [Rilevamento dei duplicati](duplicate-document-handling.md) per sapere come viene gestito un documento segnalato.
+La scheda contiene **Rilevamento di documenti doppi** con i campi che decidono cosa conta come duplicato e l'intervallo in cui i documenti vengono confrontati, oltre alle opzioni **Rilevamento di fatture doppie**, **Blocca l'esportazione di documenti duplicati** e **Ignora la linea Tax Free**. Tutte e tre portano l'etichetta **Raccomandato**. **Ignora la linea Tax Free** è attiva per impostazione predefinita. Vedi [Rilevamento dei duplicati](duplicate-document-handling.md) per sapere come viene gestito un documento segnalato.

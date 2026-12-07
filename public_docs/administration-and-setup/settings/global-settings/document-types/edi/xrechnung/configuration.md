@@ -1,103 +1,29 @@
-# XRechnung
+# Configurazione di XRechnung
 
 {% embed url="https://youtu.be/AxrHNEmmXtg" %}
 DocBits Tutorial sulla fattura elettronica: elaborare XRechnung / ZUGFeRD (Factur-X), convalidare dati e automatizzare i flussi di lavoro
 {% endembed %}
 
-## Panoramica
+XRechnung si configura come gli altri formati di documento elettronico. Modifica questi file solo se gestisci i formati di documento elettronico della tua organizzazione; è necessario l’accesso come amministratore.
 
-Nel pannello di amministrazione XRechnung, incontrerai i seguenti componenti chiave:
+## Dove si trova
 
-## 1. Trasformazione
+**Impostazioni → Elaborazione dei documenti → Tipi di Documento**, apri **E-Doc** sul tipo di documento (di solito Fattura) ed espandi il formato XRechnung. Il formato elenca i propri file di configurazione con stato (Default o Custom), tipo, versione e data dell’ultima modifica. Il modo di aprire, modificare e provare i file è lo stesso di EDI; vedi le [impostazioni EDI](../edi/README.md).
 
-### Scopo
+## I tre file
 
-Il processo di trasformazione è essenziale per convertire i dati grezzi, solitamente in formato XML, in un formato strutturato che soddisfi requisiti specifici, come generare una fattura. In XRechnung, ciò si ottiene principalmente utilizzando XSLT (Extensible Stylesheet Language Transformations). XSLT è un linguaggio progettato per trasformare documenti XML in altri tipi di documenti, come un altro XML, HTML o testo semplice.
+| File | Tipo | Funzione |
+| :--- | :--- | :--- |
+| Transformation | XSLT | Converte l’XML della XRechnung in arrivo nell’XML strutturato con cui lavora DocBits. Legge i valori con espressioni come `<xsl:value-of select="//INVOICE/INVOICE_ID/text()" />`. Vedi la [guida alla Transformation](../edi/edi-transformation-file-guide.md). |
+| Extraction Paths | JSON | Espressioni XPath che associano i valori di quell’XML ai campi e alle colonne di tabella di DocBits, ad esempio `"invoice_id": "//INVOICE/INVOICE_ID/text()"`. Per aggiungere un campo, aggiungi un percorso per esso. Vedi la [guida agli Extraction Paths](../edi/edi-extraction-paths-file-guide.md). |
+| Preview | XSLT | Controlla la visualizzazione leggibile del documento. Vedi la [guida alla Preview](../edi/edi-preview-file-guide.md) e l’[Anteprima standard](standard-preview.md). |
 
-### Come funziona
+Un valore deve prima essere fornito dalla Transformation, affinché un Extraction Path possa rilevarlo: per estrarre un valore aggiuntivo, ad esempio un riferimento cliente, aggiungilo nella Transformation e poi aggiungi il suo percorso negli Extraction Paths.
 
-• Modello XSLT: il file XSLT definisce come vengono elaborati i dati XML e come dovrebbe apparire l'output finale. Applica regole e modelli per estrarre, manipolare e produrre dati dal documento XML.
+## Modifica e prova
 
-• Elementi e attributi: il file XSLT contiene elementi e attributi specifici che controllano il processo di trasformazione. Ad esempio, \<xsl:value-of> viene utilizzato per estrarre il valore di un nodo specifico dal documento XML.
+Le versioni attive non possono essere modificate direttamente. Crea una bozza con l’icona della matita, modificala, provala con **Sample document** e **Run all steps** usando una XRechnung caricata, quindi attivala con il segno di spunta. L’attivazione di una versione sostituisce quella attiva in precedenza; le versioni precedenti restano nell’elenco delle versioni.
 
-### Funzioni di amministrazione
+## Tipo di documento e note di credito
 
-• Modifying the XSLT:
-
-• Modifica modelli esistenti: un amministratore può modificare i modelli XSLT esistenti per cambiare il modo in cui vengono trasformati i dati di input XML. Ad esempio, se è necessario estrarre informazioni aggiuntive dal documento XML, un amministratore potrebbe aggiungere nuove regole nel file XSLT.
-
-• Crea nuove versioni: se sono necessarie modifiche, un amministratore può creare una nuova versione del modello XSLT. Ciò garantisce che le versioni precedenti rimangano intatte per riferimento storico o rollback, se necessario.
-
-### Esempio:
-
-Supponiamo che il modello XSLT estragga l’ID della fattura utilizzando:
-
-```xml
-<xsl:value-of select="//INVOICE/INVOICE_ID/text()" />
-```
-
-Se è necessario estrarre un nuovo campo, ad esempio un numero di riferimento del cliente, un amministratore potrebbe aggiungere:
-
-```xml
-<xsl:value-of select="//INVOICE/CUSTOMER_REFERENCE_NUMBER/text()" />
-```
-
-## 2. Anteprima
-
-### Scopo
-
-La funzione Anteprima consente agli amministratori di visualizzare l'output generato dalla trasformazione XSLT prima di finalizzarla. Questo passaggio è fondamentale per garantire che le regole di trasformazione funzionino correttamente e che l’output soddisfi gli standard richiesti.
-
-### Come funziona
-
-• Convalida in tempo reale: la funzionalità di anteprima fornisce un rendering in tempo reale di come appariranno i dati trasformati una volta applicati a un documento reale (come una fattura). Ciò aiuta a individuare tempestivamente errori o problemi di formattazione.
-
-• Aggiustamenti: se l'anteprima mostra discrepanze o errori, è possibile apportare modifiche direttamente nel file di trasformazione (XSLT).
-
-### Funzioni di amministrazione
-
-• Personalizzazione dell'anteprima:
-
-• Modifica impostazioni di anteprima: un amministratore può regolare quali parti della trasformazione visualizzare in anteprima. Ad esempio, potrebbero concentrarsi su sezioni specifiche del documento o testare nuove regole aggiunte al modello XSLT.
-
-• Salva e ripeti: dopo aver apportato le modifiche, è possibile aggiornare l'anteprima per visualizzare le modifiche. Questo processo iterativo consente la messa a punto fino al raggiungimento dell'output desiderato.
-
-### Esempio:
-
-Se un amministratore nota che il formato della data nell'anteprima non è corretto (ad esempio, mostrando YYYY-MM-DD invece di DD-MM-YYYY), può modificare XSLT per formattare correttamente la data e vedere immediatamente il risultato nell'anteprima.
-
-## 3. Percorsi di estrazione
-
-### Scopo
-
-I percorsi di estrazione definiscono i percorsi specifici all'interno di una struttura XML o JSON da cui i dati devono essere estratti. Questo processo è essenziale per isolare le informazioni chiave all'interno del documento che verranno utilizzate nella trasformazione o per altre attività di elaborazione.
-
-### Come funziona
-
-• XPath e JSONPath: i percorsi di estrazione utilizzano linguaggi come XPath (per XML) o JSONPath (per JSON) per specificare la posizione dei dati all'interno del documento. Questi percorsi sono cruciali per indicare al sistema esattamente dove trovare e come estrarre le informazioni richieste.
-
-### Funzioni di amministrazione
-
-• Definizione e modifica dei percorsi:
-
-• Modifica percorsi esistenti: un amministratore può modificare i percorsi di estrazione se la struttura dei dati cambia o se è necessario estrarre dati aggiuntivi. Ciò potrebbe comportare la modifica delle espressioni XPath o JSONPath.
-
-• Aggiungi nuovi percorsi: per nuovi campi o punti dati, un amministratore può definire nuovi percorsi di estrazione. Ciò comporterebbe la specifica del percorso corretto nel documento XML o JSON.
-
-### Esempio:
-
-In un documento fattura XML, se il percorso dell’ID della fattura è definito come:
-
-```json
-"invoice_id": "//INVOICE/INVOICE_ID/text()"
-```
-
-Inoltre, è necessario aggiungere un nuovo campo, ad esempio un indirizzo di spedizione, un amministratore potrebbe aggiungere:
-
-```json
-"shipping_address": "//INVOICE/SHIPPING/ADDRESS/text()"
-```
-
-## Regole effettivamente utilizzate e attivazione
-
-Le regole specifiche dell’organizzazione hanno la precedenza su quelle predefinite per il formato eDoc rilevato. Verificate la TRANSFORMATION attiva e verificate quale nodo fornisce invoice_type nell’XML trasformato; il percorso dipende dal formato. Save salva una bozza; usate il segno di spunta per attivarla dopo i test. Il rendering di Preview non dimostra il tipo di documento memorizzato. Consultate la [guida alla diagnosi della classificazione](../credit-note-recognized-as-invoice.md) per i codici 381/261, gli script successivi e le precauzioni prima della rielaborazione.
+Un file specifico dell’organizzazione (Custom) ha la precedenza sul Default per il formato rilevato. Controlla quale nodo dell’XML trasformato fornisce il tipo di documento (`invoice_type`). Per le note di credito (codici 381/261) mostrate come fatture, vedi [La nota di credito elettronica viene riconosciuta come fattura](../credit-note-recognized-as-invoice.md). La mappatura dei campi è descritta nella pagina [Mappatura dei campi CII](xrechnung-3-0.md).

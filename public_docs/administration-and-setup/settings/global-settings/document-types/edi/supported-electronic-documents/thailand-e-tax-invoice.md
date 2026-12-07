@@ -4,10 +4,10 @@ description: Supporto documenti elettronici THAILAND E-TAX INVOICE in DocBits
 
 # 🇹🇭 THAILAND E-TAX INVOICE
 
-<!-- edocs-country-scope -->
+Usa questa pagina quando fornitori thailandesi inviano e-Tax Invoice. DocBits legge l’XML strutturato, che può anche essere incorporato in un file PDF/A-3, e lo utilizza per l’anteprima e per i campi della fattura.
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Thailandia](thailand.md). L’etichetta non indica una versione. Confermate la struttura XML sorgente; la verifica delle firme e la consegna alla piattaforma fiscale richiedono controlli separati.
+DocBits legge i dati XML. La verifica della firma digitale e la consegna al Revenue Department non fanno parte della lettura del file e richiedono controlli separati. Conserva l’XML originale o il PDF con il relativo XML incorporato.
 {% endhint %}
 
 | Proprietà             | Valore                                         |
@@ -19,13 +19,13 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 
 Thailand e-Tax Invoice è lo standard di fattura fiscale e ricevuta elettronica regolamentato dal Revenue Department. Utilizza un formato ibrido simile a ZUGFeRD, che incorpora dati XML strutturati in un documento PDF/A-3. Il sistema richiede la firma digitale con un certificato rilasciato da una CA thailandese.
 
-## Stato del supporto
+## Come DocBits gestisce il formato
 
-| Componente       | Stato        |
-| ---------------- | ------------ |
-| Anteprima        | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione   | ✅ Supportato |
+DocBits dispone di una voce di formato dedicata per questo standard (etichetta esatta: `THAILAND E-TAX INVOICE`). Per le fatture sono disponibili classificazione, transformation, preview ed extraction paths. La [guida Thailandia](thailand.md) elenca i componenti di configurazione esatti. Puoi verificare o sostituire la mappatura in **Impostazioni → Elaborazione dei documenti → Tipi di Documento → E-Doc**; le impostazioni della tua organizzazione hanno la precedenza su quelle predefinite.
+
+## Limiti
+
+* Note di credito: l’elenco delle regole non contiene una voce separata per le note di credito per questo formato. Una transformation può classificare una nota di credito tramite la mappatura delle fatture: prova quindi una nota di credito rappresentativa prima di fare affidamento su di essa.
 
 ## Anteprima predefinita
 
@@ -34,3 +34,4 @@ Thailand e-Tax Invoice è lo standard di fattura fiscale e ricevuta elettronica 
 ## Correlati
 
 * [Documenti elettronici supportati](./)
+* [Guida Thailandia](thailand.md)

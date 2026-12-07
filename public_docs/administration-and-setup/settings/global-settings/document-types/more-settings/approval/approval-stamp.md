@@ -1,31 +1,28 @@
 # Timbro di approvazione
 
-Un timbro di approvazione è un'annotazione nel flusso di approvazione quando l'opzione è attivata per quel tipo di documento. Aiuta il revisore a verificare chi ha approvato un documento e quando. Verificare l'annotazione e il risultato PDF con una fattura di prova nel flusso di lavoro effettivamente utilizzato dall'organizzazione.
+Il timbro di approvazione contrassegna un documento come approvato. Quando l’opzione è attiva e un revisore approva un documento, DocBits applica alla pagina del documento un timbro con il nome dell’approvatore e la data e l’ora dell’approvazione. Chiunque apra il documento, o il PDF del documento prodotto dal tuo flusso di lavoro, può vedere chi lo ha rilasciato e quando senza aprire la storia delle approvazioni.
 
-## Trovare l'opzione
+Il timbro viene aggiunto una sola volta per documento: se il documento ha già un timbro di approvazione, un’ulteriore approvazione non ne aggiunge un secondo. È un’aggiunta facoltativa del [flusso di approvazione](README.md) ed è separato da **Seconda approvazione** e dalla [Storia dell’approvazione](approval-history.md); attivarne una non attiva le altre.
 
-1. Con un account amministratore, aprire **Tipi di Documento** nelle impostazioni di amministrazione. Trovare il tipo di documento da configurare, ad esempio **Fattura**, e selezionare l'**icona dell'ingranaggio** sulla relativa scheda. L'ingranaggio apre **Altre impostazioni** per quel tipo di documento.
+## Attivare il timbro
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-it-20261031.png" alt="Scheda Fattura dell'interfaccia italiana attuale con Attivare, Estrazione e l'ingranaggio di Altre impostazioni"><figcaption><p>Scheda Fattura reale in Dev in italiano. L'ingranaggio apre Altre impostazioni; nessun controllo è stato modificato.</p></figcaption></figure>
+1. Apri **Impostazioni → Document Processing → Tipi di documento**.
+2. Sulla scheda del tipo di documento, ad esempio **Invoice**, seleziona l’**icona a ingranaggio** per aprire **Altre impostazioni**.
 
-   **Attivare** controlla la disponibilità del tipo di documento e **Estrazione** la modalità di estrazione. I collegamenti in fondo alla scheda aprono aree distinte: **Layout**, **Campi**, **Tabelle**, **Regole di convalida**, **Regole di trasformazione**, **Script**, **Modello di formazione**, **E-Doc**, **Sottotipi di documento** e **Registri**. I collegamenti disponibili dipendono dai moduli e dalle impostazioni del tipo. Per trovare il timbro, utilizzare l'ingranaggio.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-it-20261031.png" alt="Scheda del tipo di documento Invoice con l’icona a ingranaggio che apre Altre impostazioni"><figcaption><p>L’icona a ingranaggio sulla scheda del tipo di documento apre Altre impostazioni.</p></figcaption></figure>
 
-2. In **Altre impostazioni**, espandere **Approvazione e rifiuto**. Individuare **Timbro di approvazione** accanto ad **Approvare prima dell'esportazione**, **Seconda approvazione** e **Storia dell'approvazione**. L'immagine mostra l'impostazione esistente del timbro **disattivata**; nella propria organizzazione lo stato può essere diverso. Non mostra un documento approvato.
+3. Espandi **Approvazione e rifiuto** e attiva **Timbro di approvazione**. L’interruttore si trova accanto a **Approvare prima dell’esportazione**, **Seconda approvazione** e **Storia dell’approvazione**. L’impostazione viene salvata non appena cambi l’interruttore e vale solo per questo tipo di documento.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-it-20261031.png" alt="Sezione italiana attuale Approvazione e rifiuto della Fattura con Timbro di approvazione disattivato e le altre opzioni del flusso"><figcaption><p>Vista reale di Approvazione e rifiuto in Dev in italiano. Gli stati dei controlli sono stati soltanto letti.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-it-20261031.png" alt="Scheda Approvazione e rifiuto con l’interruttore Timbro di approvazione accanto alle altre opzioni di approvazione"><figcaption><p>La scheda Approvazione e rifiuto. Timbro di approvazione è mostrato qui disattivato.</p></figcaption></figure>
 
-   **Approvare prima dell'esportazione**, **Approvare prima dell'esportazione V2**, **Seconda approvazione** e **Storia dell'approvazione** sono impostazioni del flusso separate dal timbro. I collegamenti di progettazione aprono gli editor dei rispettivi moduli di approvazione, revisione o rifiuto. Non è necessario aprire questi editor per consultare l'impostazione del timbro.
+Il timbro viene applicato quando un documento viene approvato, quindi compare solo per i documenti che attraversano una fase di approvazione.
 
-3. Modificare **Timbro di approvazione** solo dopo aver concordato nell'organizzazione come funzionano le approvazioni e le esportazioni. **La modifica dell'interruttore salva immediatamente l'impostazione.** Conservare una registrazione dello stato precedente per poter verificare l'effetto su una fattura di prova.
+## Cosa controllare
 
-## Verificare un'approvazione
+* Approva un documento di prova di questo tipo con un account autorizzato, riaprilo e controlla che il timbro mostri il nome e la data previsti.
+* Se il tuo processo scarica o esporta il documento come PDF, controlla anche quel file, perché è il PDF usato dal tuo flusso di lavoro a stabilire se il timbro vi è visibile.
+* Se il timbro manca, controlla il tipo di documento, lo stato di approvazione del documento e l’interruttore.
 
-Inviare una fattura sintetica di questo tipo di documento attraverso il flusso di approvazione configurato. Nel passaggio di approvazione di quel flusso, approvarla con un account di test autorizzato. Riaprire il documento approvato e verificare che l'annotazione contenga il nome e la data previsti. Esaminare anche il PDF scaricato che il proprio flusso di lavoro utilizza effettivamente. Se il timbro è assente, controllare il tipo di documento, lo stato di approvazione, l'impostazione e la configurazione di esportazione.
-
-Un timbro di approvazione è separato da **Seconda approvazione** e **Storia dell'approvazione**. L'attivazione di una di queste opzioni non dimostra che le altre siano configurate. Le azioni di download disponibili nel cruscotto e il formato di esportazione IDM dipendono dall'ambiente e non sono stati verificati per questa pagina; questa guida quindi non promette etichette specifiche nel menu di download né un output IDM automatico.
-
-Le due acquisizioni mostrano viste reali di Dev in italiano. Nessun interruttore è stato modificato e nessun documento è stato approvato o esportato durante questa verifica. Il risultato finale con timbro richiede una fattura sintetica approvata dedicata alla prova.
-
-## Risultati della traduzione dell'applicazione
-
-Nella vista italiana attuale il controllo sulla scheda si chiama **Estrazione**. Le etichette della sezione sono **Approvazione e rifiuto**, **Timbro di approvazione** e **Storia dell'approvazione**, come nelle immagini. Il collegamento **MODULO DI APPROVAZIONE DEL PROGETTO** apre l'editor del modulo di approvazione: non è l'interruttore del timbro. I collegamenti **MODULO DI REVISIONE DEL PROGETTO** e **PROGETTA IL MODULO DI RIFIUTO** aprono gli altri editor. Le etichette sono riportate come compaiono nell'interfaccia, così da poter individuare il controllo corretto.
+{% hint style="info" %}
+Il timbro contiene il nome dell’utente che approva. Tienine conto prima di condividere documenti approvati con soggetti esterni.
+{% endhint %}

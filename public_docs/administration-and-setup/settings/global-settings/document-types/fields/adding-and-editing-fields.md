@@ -1,30 +1,38 @@
 # Aggiungere e modificare i campi
 
-## Aprire i campi del tipo di documento
+Aggiungi un campo quando un tipo di documento richiede un valore che DocBits non estrae per impostazione predefinita, ad esempio un riferimento specifico del cliente o un costo aggiuntivo. Un nuovo campo compare nell’elenco dei campi del tipo di documento, dove ne imposti le proprietà. Il campo viene creato non appena salvi la finestra di dialogo.
 
-Apri **Impostazioni → Tipi di documenti** e scegli **Campi** per il tipo interessato. Non modificare un tipo diverso soltanto perché compare nell’immagine.
+## Aggiungere un campo
 
-<figure><img src="../../../../../.gitbook/assets/native-document-types-it-20261023.png" alt="Tipi di documento con ingranaggi e accesso a Campi. Contrarre è la traduzione errata del tipo Contratto nella versione illustrata. Nessun interruttore è stato modificato."><figcaption><p>Tipi di documento con ingranaggi e accesso a Campi. Contrarre è la traduzione errata del tipo Contratto nella versione illustrata. Nessun interruttore è stato modificato.</p></figcaption></figure>
+1. Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e seleziona **Campi** sulla scheda del tipo di documento.
+2. Nel gruppo a cui appartiene il campo (ad esempio *Dettagli della fattura*), fai clic su **Creare un campo**. Si apre la finestra **Dettagli del campo del documento**.
+3. Compila la finestra di dialogo:
 
-## Creare un campo
+<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207.png" alt="Finestra Dettagli del campo del documento con Nome, Titolo e Selezionare il tipo di campo" width="375"><figcaption><p>La finestra Dettagli del campo del documento.</p></figcaption></figure>
 
-Usa il comando di creazione disponibile nell’elenco dei campi e prepara:
+| Voce | Significato |
+| --- | --- |
+| **Nome** | Nome tecnico del campo. Deve iniziare con una lettera e può contenere solo lettere, cifre e trattini bassi (nessuno spazio né altro carattere speciale), al massimo 64 caratteri, e deve essere univoco. **Non può essere modificato dopo la creazione del campo.** |
+| **Titolo** | Il nome che gli utenti vedono nell’interfaccia. |
+| **Selezionare il tipo di campo** | Il tipo di dati, ad esempio String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown o Group dropdown. **Non può essere modificato dopo la creazione del campo.** |
+| **Select List of Values** | Obbligatorio per il tipo **Dropdown**: l’elenco che fornisce le scelte. |
+| **Barcode** e **Barcode Pattern** | Per il tipo **Barcode**: il tipo di codice a barre e il modello da leggere. Il modello è obbligatorio. |
+| **Abilitazione dell’elemento di carica** | Facoltativo. Associa il campo a un elemento di costo, in modo che l’importo venga trasmesso come costo aggiuntivo. Se la casella è selezionata, **Selezionare la mappatura dei costi** è obbligatorio. Vedi [Creare campi con costi aggiuntivi](new-fields-with-charges.md). |
 
-* un **nome tecnico** univoco e significativo;
-* un **titolo visualizzato** comprensibile agli utenti;
-* il **tipo di campo** adatto ai valori da acquisire;
-* le eventuali proprietà di convalida, corrispondenza, sola lettura, visibilità e OCR previste dalla tua versione.
+I tipi **User dropdown** e **Group dropdown** vengono memorizzati come campi di testo che offrono agli utenti la selezione di utenti o gruppi di utenti.
 
-Scegli con attenzione nome tecnico e tipo alla creazione: non presumere che possano essere cambiati dopo il salvataggio. Per un elemento di costo, verifica prima la [configurazione degli elementi di costo](../../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md).
+4. Fai clic su **Salva**. Il campo viene creato subito e compare nel suo gruppo; per la creazione non serve **Salva le impostazioni**. **Indietro** chiude la finestra senza creare il campo. Se il campo non può essere creato, la finestra segnala che il nome del campo esiste già; controlla le regole sui nomi indicate sopra.
 
-Controlla campi obbligatori, riferimenti nei layout, script e regole prima di salvare. La schermata dei tipi di documento non mostra né dimostra la compilazione del modulo di creazione.
+## Impostare le proprietà di un campo
 
-## Modificare un campo esistente
+Le proprietà di un campo, come **Obbligatorio**, **Solo lettura**, **Nascosto**, **Convalida forzata**, **Utilizzare l’IA** e le soglie **OCR** e **Punteggio di corrispondenza**, non fanno parte della finestra di dialogo. Le imposti nella riga del campo nell’elenco dei campi. Vedi [Configurazione delle proprietà dei campi](configuring-field-properties-1.md) e [Impostazioni di convalida e punteggio di corrispondenza](setting-validation-and-match-score.md).
 
-Apri il campo corretto dall’elenco e modifica soltanto le proprietà effettivamente disponibili. Un cambio di titolo visualizzato è distinto da un cambio del nome tecnico. Non considerare nome tecnico e tipo liberamente modificabili sulla base di una vecchia illustrazione.
+## Modificare un campo
 
-Se un layout mantiene il vecchio titolo, controlla il riferimento al campo nel layout e l’eventuale necessità di aggiornarlo. Prima di rimuovere e reinserire il campo in un layout, verifica l’effetto sulle sue proprietà e conserva la configurazione necessaria.
+Per un campo esistente non esiste una finestra di modifica. Il nome che gli utenti vedono è un campo di input nella cella **Campi** della riga: modificalo lì e fai clic su **Salva le impostazioni**. Il nome tecnico e il tipo di dati non possono essere modificati. Se un campo ha il nome o il tipo sbagliato, crea un nuovo campo e smetti di usare quello vecchio; i campi creati da te possono essere eliminati con l’icona del cestino nella riga dopo aver confermato la richiesta di conferma (i campi predefiniti sono bloccati). Prima di eliminare un campo controlla i layout e le regole che lo utilizzano.
 
-## Verifica successiva
+## Gruppi
 
-Dopo un salvataggio autorizzato, controlla il campo su un documento di prova, il layout e le regole che lo usano. Durante questa revisione non sono stati creati campi, modificati layout o salvate proprietà. Le vecchie immagini di moduli non riprodotti sono state rimosse; l’immagine nativa documenta soltanto il punto di accesso.
+**Creare un nuovo gruppo** nell’intestazione della pagina richiede un **Nome** (senza spazi) e un **Titolo** e crea subito il gruppo. Un gruppo creato da te può essere eliminato con l’icona del cestino nella sua intestazione; i gruppi predefiniti no. Per spostare campi tra gruppi, selezionali nella prima colonna e scegli **Riassegnare il gruppo di campo**.
+
+Maggiori informazioni sull’elenco dei campi e sulla ricerca sono in [Campi](README.md).

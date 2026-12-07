@@ -1,30 +1,27 @@
-# Importazione dei dati: addestramento del modello
+# Importare documenti di esempio per l’addestramento del modello
 
-## Preparare, importare e controllare documenti campione
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-it-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-it-light-20261029.png" alt="Schema dei passaggi di importazione: preparare i documenti PDF, scegliere il formato, importarli nell’elenco di addestramento"></picture><figcaption><p>Preparare, importare e controllare i documenti di esempio</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-it-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-it-light-20261029.png" alt="Preparare, importare e controllare documenti campione"></picture><figcaption><p>Preparare, importare e controllare documenti campione</p></figcaption></figure>
+L’importazione aggiunge documenti di esempio all’elenco di addestramento di un tipo di documento. I campioni importati vengono usati da **Addestra il modello** insieme agli esempi di addestramento che DocBits raccoglie automaticamente dai tuoi documenti elaborati.
 
-Scegli documenti campione rappresentativi, prepara le opzioni di importazione disponibili e controlla lo stato dell'importazione. Solo i campioni importati con successo sono pronti per il successivo addestramento. Risolvi gli errori di importazione prima del passaggio successivo e mantieni i documenti di test indipendenti separati dal set di dati di training.
+## Preparare i documenti
 
+* Usa file PDF. Gli altri tipi di file vengono rifiutati con il messaggio che si possono caricare solo file PDF.
+* Scegli documenti che rappresentino i layout, le lingue e i fornitori che elabori. Diversi esempi variati sono meglio di molte copie dello stesso layout.
+* Rimuovi i duplicati. Un documento già presente nell’elenco viene rifiutato come «already uploaded».
+* Tieni separati i documenti per il test da quelli di addestramento. Vedi [Testare il modello](testing-the-model.md).
 
-Prepara documenti rappresentativi dei formati, delle lingue e dei tipi che l’organizzazione deve elaborare. Usa soltanto i formati accettati dalla tua installazione. Evita i duplicati e separa i documenti di addestramento da quelli riservati alla valutazione.
+## Importare i documenti
 
-## Accedere all’importazione
+1. Apri **Impostazioni → Document Processing → Tipi di documento** e seleziona **Model Training** sulla scheda del tipo di documento.
+2. Fai clic su **Importazione**. Si apre la finestra **Caricatore di documenti**.
+3. Scegli l’**Importo e formato della data** che corrisponde ai file. Viene memorizzato come origine del campione, cioè ciò che DocBits impara per l’origine dei tuoi documenti. Ad esempio, `1.234,56` e `1,234.56` usano separatori diversi, e `05/06/2026` viene letto secondo il formato selezionato.
+4. Trascina i file PDF nella finestra oppure selezionali con il campo di caricamento.
 
-Nelle impostazioni del tipo di documento interessato, apri l’addestramento del modello e la funzione di importazione.
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-it.png" alt="Finestra Caricatore di documenti aperta da Train Model con il selettore Importo e formato della data, l’area Trascina e rilascia i file qui e il campo di caricamento; nessun file selezionato"><figcaption><p>La finestra <strong>Caricatore di documenti</strong>: scegli il formato di importi e date, poi seleziona i file.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-it.png" alt="Comandi di importazione, addestramento e test del modello. Non è stato eseguito alcun addestramento o test: questa vista non mostra un risultato di accuratezza. La colonna Name resta in inglese nella versione illustrata."><figcaption><p>Comandi di importazione, addestramento e test del modello. Non è stato eseguito alcun addestramento o test: questa vista non mostra un risultato di accuratezza. La colonna Name resta in inglese nella versione illustrata.</p></figcaption></figure>
+Dopo il caricamento, i documenti compaiono nell’elenco di addestramento. Se il caricamento viene rifiutato, il messaggio indica il motivo (tipo di file errato o già caricato).
 
-## Scegliere formato e file
+## Passo successivo
 
-Seleziona il formato degli importi e delle date corrispondente ai file, poi scegli i documenti da importare. Per esempio, `1.234,56` e `1,234.56` usano separatori diversi; una data come `05/06/2026` deve essere interpretata secondo il formato selezionato.
-
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-it.png" alt="Modulo di importazione vuoto con formato degli importi e delle date. Il titolo della finestra è Caricatore di documenti. Nessun file è stato selezionato o caricato e nessun addestramento è stato avviato."><figcaption><p>Modulo di importazione vuoto con formato degli importi e delle date. Il titolo della finestra è Caricatore di documenti. Nessun file è stato selezionato o caricato e nessun addestramento è stato avviato.</p></figcaption></figure>
-
-Controlla la selezione prima di avviare l’importazione. Attendi la fine dell’elaborazione e verifica gli errori e il tipo di documento assegnato. Correggi gli esempi classificati o estratti in modo errato prima di usarli per l’addestramento.
-
-## Addestrare e valutare
-
-Dopo aver controllato i dati, usa **Addestra il modello** secondo le funzioni e i permessi della tua versione. Valuta poi il risultato su un campione separato: aggiungere documenti non garantisce di per sé una maggiore accuratezza. Vedi [Testare il modello](testing-the-model.md).
-
-Le immagini mostrano i comandi disponibili e un modulo vuoto: non è stato caricato alcun file, non è stato avviato alcun addestramento e non sono state misurate prestazioni durante questa verifica.
+Quando l’elenco contiene abbastanza documenti vari, fai clic su **Addestra il modello** nella pagina [Addestramento del modello](README.md). Non esiste un numero minimo fisso di documenti. L’addestramento vale per l’intera organizzazione, non solo per questo tipo di documento.

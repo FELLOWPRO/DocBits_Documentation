@@ -1,41 +1,22 @@
 # Scopo e Utilizzo
 
-## Una corretta configurazione dei campi in DocBits è fondamentale per garantire che i dati possano essere acquisiti, elaborati e archiviati correttamente.&#x20;
+Le **Impostazioni del campo** controllano, per ogni tipo di documento, come viene trattato ciascun campo durante l’elaborazione e la validazione: se deve essere compilato, se gli utenti possono vederlo o modificarlo, se una persona deve confermarlo e quanta affidabilità deve avere il riconoscimento prima che un valore venga accettato senza avviso.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_train_model_action.png" alt="Docbits Train Model Action"><figcaption></figcaption></figure>
+Apri la pagina in **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e seleziona **Campi** sulla scheda del tipo di documento.
 
-**Ecco alcuni motivi per cui questo è importante:**
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura con i cursori di riconoscimento in alto e il gruppo di campi dei dettagli della fattura sotto. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata."><figcaption><p>Impostazioni del campo del tipo di documento Fattura: cursori di riconoscimento in alto, una riga per ogni campo sotto.</p></figcaption></figure>
 
-**Integrità dei dati:**
+## Quando modificare le impostazioni dei campi
 
-* Una corretta configurazione dei campi garantisce che i dati inseriti nel sistema siano corretti e soddisfino gli standard richiesti.&#x20;
-* Ciò aiuta a evitare errori e inesattezze che potrebbero portare ad analisi o decisioni errate.
+* Un valore manca o è errato con regolarità e gli utenti non devono poter completare un documento senza di esso: contrassegna il campo come **Obbligatorio**.
+* Un valore deve essere sempre controllato da una persona, ad esempio un importo che viene pagato: usa **Convalida forzata**.
+* Un valore viene mostrato solo a scopo informativo o viene compilato da uno script: usa **Solo lettura** o **Nascosto**.
+* Troppi campi vengono segnalati con un avviso di bassa affidabilità o di bassa corrispondenza, oppure troppo pochi: regola le soglie **OCR** e **Punteggio di corrispondenza**.
 
+## Che cosa tenere presente
 
+* Una modifica vale solo per il tipo di documento selezionato. Gli altri tipi di documento mantengono le proprie impostazioni.
+* Le modifiche nelle righe dei campi vengono applicate quando fai clic su **Salva le impostazioni**. **Ripristinare le impostazioni predefinite**, **Creare un campo** e **Creare un nuovo gruppo** agiscono subito.
+* Impostazioni come **Obbligatorio** e **Convalida forzata** cambiano ciò che gli utenti devono fare prima che un documento possa essere validato. Dopo ogni modifica controlla alcuni documenti reali, possibilmente prima in un’organizzazione di test.
 
-**Coerenza dei dati:**
-
-* Una configurazione coerente dei campi garantisce che i dati vengano acquisiti in modo uniforme, facilitando il confronto e l'analisi.&#x20;
-* Ad esempio, se un campo per l'inserimento delle date è configurato in modo errato per consentire formati di data diversi, ciò può portare a confusione e incoerenze.
-
-
-
-**Convalida dei dati:**
-
-* La configurazione dei campi consente di impostare regole di convalida per garantire che possano essere inseriti solo dati validi. Ciò aiuta a rilevare tempestivamente gli errori e a migliorare la qualità dei dati.
-
-
-
-**Efficienza dell'elaborazione dei dati:**
-
-* Un'accurata configurazione dei campi consente un'elaborazione efficiente dei dati poiché i sistemi sono in grado di comprendere ed elaborare meglio i dati. Ciò migliora l'efficienza nell'estrazione, trasformazione e caricamento (ETL) dei dati.
-
-
-
-**Sicurezza dei dati:**
-
-* Una corretta configurazione dei campi può anche aiutare a garantire la sicurezza dei dati, ad esempio crittografando o mascherando le informazioni sensibili.
-
-
-
-Complessivamente, un'accurata configurazione dei campi in DocBits è fondamentale per garantire la qualità, la coerenza, l'integrità e la sicurezza dei dati. Aiuta le organizzazioni a prendere decisioni informate accedendo a dati affidabili e accurati.
+I dettagli di ogni colonna sono descritti in [Campi](README.md) e in [Configurazione delle proprietà dei campi](configuring-field-properties-1.md).

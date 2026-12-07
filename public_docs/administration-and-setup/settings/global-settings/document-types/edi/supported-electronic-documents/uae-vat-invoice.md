@@ -4,28 +4,29 @@ description: Supporto documenti elettronici UAE VAT INVOICE in DocBits
 
 # 🇦🇪 UAE VAT INVOICE
 
-<!-- edocs-country-scope -->
+Usa questa pagina quando fornitori degli Emirati Arabi Uniti inviano fatture IVA strutturate. DocBits legge l’XML e lo utilizza per l’anteprima e per i campi della fattura.
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Emirati Arabi Uniti](united-arab-emirates.md). Una mappatura per fatture IVA non dimostra il supporto per ogni versione Peppol o PINT degli Emirati Arabi Uniti. Confermate il contratto del contenuto e l’integrazione di consegna richiesta.
+Una mappatura per fatture IVA non significa che ogni versione Peppol o PINT degli Emirati Arabi Uniti sia supportata. Conferma il contenuto con il tuo fornitore; le integrazioni di consegna sono separate.
 {% endhint %}
 
-| Proprietà             | Valore                                       |
-| --------------------- | -------------------------------------------- |
-| **Paese / Regione**   | Emirati Arabi Uniti                          |
+| Proprietà             | Valore                                        |
+| --------------------- | --------------------------------------------- |
+| **Paese / Regione**   | Emirati Arabi Uniti                           |
 | **Tipi di documento** | Fattura fiscale, Fattura fiscale semplificata |
-| **Formato**           | XML/JSON                                     |
-| **Standard**          | FTA VAT Invoice (Federal Tax Authority)      |
+| **Formato**           | XML                                           |
+| **Standard**          | FTA VAT Invoice (Federal Tax Authority)       |
 
-UAE VAT Invoice è il formato di fattura elettronica allineato ai requisiti della Federal Tax Authority (FTA). Sebbene gli Emirati Arabi Uniti non abbiano ancora imposto un formato specifico di fatturazione elettronica, DocBits supporta l'elaborazione di documenti di fattura IVA strutturati conformi alle normative IVA della FTA, inclusa l'identificazione tramite TRN (Tax Registration Number) e i calcoli IVA al 5%.
+UAE VAT Invoice è il formato di fattura allineato ai requisiti della Federal Tax Authority (FTA). DocBits elabora documenti di fattura IVA strutturati che seguono le regole IVA della FTA, inclusa l’identificazione tramite TRN (Tax Registration Number) e il calcolo dell’IVA (ad esempio all’aliquota ordinaria del 5 %).
 
-## Stato del supporto
+## Come DocBits gestisce il formato
 
-| Componente       | Stato        |
-| ---------------- | ------------ |
-| Anteprima        | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione   | ✅ Supportato |
+DocBits dispone di una voce di formato dedicata per questo standard (etichetta esatta: `UAE VAT INVOICE`). Per le fatture sono disponibili classificazione, transformation, preview ed extraction paths. La [guida Emirati Arabi Uniti](united-arab-emirates.md) elenca i componenti di configurazione esatti. Puoi verificare o sostituire la mappatura in **Impostazioni → Elaborazione dei documenti → Tipi di Documento → E-Doc**; le impostazioni della tua organizzazione hanno la precedenza su quelle predefinite.
+
+## Limiti
+
+* Note di credito: l’elenco delle regole non contiene una voce separata per le note di credito per questo formato. Una transformation può classificare una nota di credito tramite la mappatura delle fatture: prova quindi una nota di credito rappresentativa prima di fare affidamento su di essa.
+* Per questa voce è documentato solo il percorso XML. I payload JSON non sono descritti come supportati.
 
 ## Anteprima predefinita
 
@@ -34,3 +35,4 @@ UAE VAT Invoice è il formato di fattura elettronica allineato ai requisiti dell
 ## Correlati
 
 * [Documenti elettronici supportati](./)
+* [Guida Emirati Arabi Uniti](united-arab-emirates.md)

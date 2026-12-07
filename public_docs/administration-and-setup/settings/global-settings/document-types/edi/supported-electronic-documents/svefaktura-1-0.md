@@ -4,10 +4,10 @@ description: Supporto documenti elettronici SVEFAKTURA 1.0 in DocBits
 
 # 🇸🇪 SVEFAKTURA 1.0
 
-<!-- edocs-country-scope -->
+Usa questa pagina quando fornitori svedesi inviano ancora file Svefaktura 1.0. DocBits legge l’XML UBL e lo utilizza per l’anteprima e per i campi della fattura.
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Svezia](sweden.md). Distinguete questa famiglia precedente da Peppol BIS Billing 3.0. Verificate quale profilo si aspetta il destinatario.
+Svefaktura 1.0 è un formato legacy. Tienilo distinto da [Peppol BIS Billing 3.0](peppol-bis-3-0.md) e verifica quale profilo si aspetta il destinatario.
 {% endhint %}
 
 | Proprietà             | Valore         |
@@ -17,15 +17,11 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 | **Formato**           | UBL XML        |
 | **Standard**          | Svefaktura 1.0 |
 
-Svefaktura 1.0 è il formato svedese di fatturazione elettronica basato su UBL, gestito dall'Associazione svedese delle autorità locali e delle regioni (SFTI). Sebbene la più recente fatturazione elettronica svedese sia passata a Peppol BIS, Svefaktura 1.0 rimane in uso ed è supportato per l'elaborazione di documenti legacy.
+Svefaktura 1.0 è il formato svedese di fatturazione elettronica basato su UBL, gestito dall’Associazione svedese delle autorità locali e delle regioni (SFTI). Sebbene la più recente fatturazione elettronica svedese sia passata a Peppol BIS, Svefaktura 1.0 rimane in uso ed è supportato per l’elaborazione di documenti legacy.
 
-## Stato del supporto
+## Come DocBits gestisce il formato
 
-| Componente       | Stato        |
-| ---------------- | ------------ |
-| Anteprima        | ✅ Supportato |
-| Estrazione campi | ✅ Supportato |
-| Trasformazione   | ✅ Supportato |
+DocBits dispone di una voce di formato dedicata per questo standard (etichetta esatta: `SVEFAKTURA 1.0`). Per le fatture sono disponibili classificazione, transformation, preview ed extraction paths. La [guida Svezia](sweden.md) elenca i componenti di configurazione esatti. Puoi verificare o sostituire la mappatura in **Impostazioni → Elaborazione dei documenti → Tipi di Documento → E-Doc**; le impostazioni della tua organizzazione hanno la precedenza su quelle predefinite.
 
 ## Anteprima predefinita
 
@@ -34,3 +30,5 @@ Svefaktura 1.0 è il formato svedese di fatturazione elettronica basato su UBL, 
 ## Correlati
 
 * [Documenti elettronici supportati](./)
+* [Guida Svezia](sweden.md)
+* [Peppol BIS 3.0](peppol-bis-3-0.md)

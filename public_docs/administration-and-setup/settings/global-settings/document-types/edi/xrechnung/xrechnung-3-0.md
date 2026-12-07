@@ -1,8 +1,18 @@
-# XRechnung 3.0 mappatura dei campi CII
+# Mappatura dei campi XRechnung CII
 
 ## Panoramica
 
-Questo documento descrive il flusso completo di mappatura dei campi per il formato XRechnung 3.0 CII (fattura intersettoriale).
+Questa pagina descrive il flusso di mappatura dei campi per XRechnung nella sintassi CII (Cross Industry Invoice): dall’XML CII ai campi DocBits e dai campi DocBits all’esportazione delle fatture fornitore verso Infor (il BOD `SyncSupplierInvoice`, un messaggio di business standard di Infor). La mappatura è identica per tutte le versioni riportate di seguito; cambia solo l’URN di classificazione.
+
+| Versione XRechnung | URN di classificazione |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+I nomi nella sezione 2 (ad esempio `supplier_vat`) sono i nomi dei campi di estrazione; i nomi nella sezione 3 (ad esempio `VENDOR_ID`) appartengono all’esportazione. Sono due insiemi di nomi diversi per i due passaggi.
 
 ## 1. Struttura XML CII
 
@@ -14,8 +24,6 @@ XRechnung CII utilizza il formato di fattura intersettoriale UN/CEFACT con quest
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | Business entities |
 | `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Qualified types |
 | `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Unqualified types |
-
-**Classification URN**: `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0`
 
 ## 2. XML CII → estrazione dei campi DocBits
 

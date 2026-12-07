@@ -7,7 +7,7 @@ description: Ondersteuning voor MEXICO CFDI 4.0 elektronische documenten in DocB
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Mexico](countries/mexico.md). Controleer de naamruimte, versie en TipoDeComprobante. Een creditnota wordt niet alleen door een negatief bedrag geïdentificeerd; het parseren certificeert geen SAT-goedkeuring.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Mexico](mexico.md). Controleer de naamruimte, versie en TipoDeComprobante. Een creditnota wordt niet alleen door een negatief bedrag geïdentificeerd; het parseren certificeert geen SAT-goedkeuring.
 {% endhint %}
 
 | Eigenschap           | Waarde                                             |

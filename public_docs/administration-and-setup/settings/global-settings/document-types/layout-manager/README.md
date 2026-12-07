@@ -30,11 +30,9 @@ Het tabblad **Selection rules** van elk scherm bevat de regels die de lay-out ki
 
 #### Gerelateerde pagina's
 
-* [Doel en gebruik](purpose-and-use.md)
 * [Navigeren in de Layout Builder](navigating-the-layout-manager.md)
 * [Veldeigenschappen configureren](configuring-field-properties.md)
 * [De sjabloonvoorvertoning gebruiken](using-the-template-preview.md)
 * [Wijzigingen opslaan en toepassen](save-and-apply-changes.md)
 * [Lay-outselectieregels](layout-selection-rules.md)
-* [Best practices](best-practices.md)
 * [Probleemoplossing](troubleshooting.md)

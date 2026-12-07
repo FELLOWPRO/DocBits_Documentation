@@ -7,7 +7,7 @@ description: Ondersteuning voor AUSTRIA EBINTERFACE elektronisch document in Doc
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Oostenrijk](countries/austria.md). Stem de XML-naamruimte af op de geconfigureerde versie. Een andere naamruimte kan een andere toewijzing vereisen.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Oostenrijk](austria.md). Stem de XML-naamruimte af op de geconfigureerde versie. Een andere naamruimte kan een andere toewijzing vereisen.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -93,8 +93,15 @@ DocBits detecteert de ebInterface-versie door de XML-naamruimte te vergelijken:
 
 Alle versies delen het hoofdelement `<eb:Invoice>` met de bijbehorende naamruimte-URI.
 
+## Versieverschillen
+
+De veldtoewijzing hierboven geldt voor ebInterface 6.0 en 6.1. Die verschillen alleen in hun namespace en in de wijzigingen die de standaard heeft doorgevoerd:
+
+| Versie | Namespace | Opmerkingen |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Introduceerde afstemming op de Europese norm EN 16931 met behoud van achterwaartse compatibiliteit met Oostenrijkse specifieke eisen. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Bijgewerkte validatieregels, betere ondersteuning voor creditnota's en verbeterde compatibiliteit met het Peppol-netwerk voor grensoverschrijdende facturen. |
+
 ## Gerelateerd
 
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
 - [Ondersteunde elektronische documenten](./)

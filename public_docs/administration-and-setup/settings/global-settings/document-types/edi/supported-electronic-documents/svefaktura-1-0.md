@@ -7,7 +7,7 @@ description: Ondersteuning voor SVEFAKTURA 1.0 elektronisch document in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zweden](countries/sweden.md). Houd deze oudere familie gescheiden van Peppol BIS Billing 3.0. Controleer welk profiel de ontvanger verwacht.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zweden](sweden.md). Houd deze oudere familie gescheiden van Peppol BIS Billing 3.0. Controleer welk profiel de ontvanger verwacht.
 {% endhint %}
 
 | Eigenschap | Waarde |

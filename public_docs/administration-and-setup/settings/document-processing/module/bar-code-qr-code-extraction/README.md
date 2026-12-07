@@ -53,7 +53,3 @@ Naast de generieke QR-decodering herkent DocBits **zeven afzonderlijke betalings
 | 7 | [ZATCA Fatoora](zatca-fatoora.md) | Saoedi-Arabië | `zatca_*` | Verplicht op elke KSA-factuur |
 
 **Detectie is automatisch.** Elke gedecodeerde QR-string wordt gecontroleerd op zijn magische prefix (bijv. `SPC\n0200` voor Zwitserse QR Bill v2.0 of `PAGOPA|002|` voor PagoPA); alleen herkende standaarden worden omgezet in gestructureerde velden.
-
-### **Gerelateerde Pagina's**
-
-[Details Barcode Extractie](bar-code-extractions.md)

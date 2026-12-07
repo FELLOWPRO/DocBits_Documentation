@@ -70,15 +70,6 @@ De gecontroleerde editor biedt 14 waardestappen voor kop/kolom, twee stappen voo
 
 ## Negen uitgebreide praktijkreeksen
 
-- [01 · Basisbeginselen, geldigheidsbereiken en veilige tests](01-foundations.md)
-- [02 · Tekst opschonen: schrijfwijze, trimmen en tekens](02-text-cleaning.md)
-- [03 · Nummers vormen: aanvullen, inkorten, prefix en suffix](03-numbers-and-affixes.md)
-- [04 · Deelstukken en patronen: knippen, extraheren, vervangen](04-substrings-and-patterns.md)
-- [05 · Waardetoewijzingen en regels per tabelrij](05-value-mapping.md)
-- [06 · Datum en getallen correct formatteren](06-dates-and-numbers.md)
-- [07 · Velden overnemen, vaste waarden, leegmaken en standaardwaarden](07-field-copy-and-defaults.md)
-- [08 · Tabelrijen opnieuw opbouwen](08-table-rows.md)
-- [09 · Routing, volgorde, stamgegevens en herhalingen](09-routing-and-execution.md)
 
 | Reeks | Inhoud | Concreet controlepunt |
 | --- | --- | --- |

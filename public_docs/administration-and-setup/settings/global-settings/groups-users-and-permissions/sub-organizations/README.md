@@ -4,14 +4,21 @@
 
 <figure><img src="../../../../../.gitbook/assets/sub_organizations.png" alt="Suborganisaties"><figcaption><p>Pagina Suborganisaties</p></figcaption></figure>
 
-Met suborganisaties kunt u een hiërarchische structuur in DocBits opzetten om documenten, gebruikers en workflows over verschillende afdelingen, teams of entiteiten te beheren.
+Met suborganisaties verdeelt u één DocBits-organisatie in delen, bijvoorbeeld per afdeling, locatie of bedrijfsonderdeel, zodat gebruikers en documenten gescheiden blijven. Gebruik ze voor opstellingen met meerdere entiteiten waarin elke eenheid alleen met de eigen documenten moet werken. U opent ze onder **Settings → Organization & Access → Sub-Organizations**. De pagina is alleen beschikbaar voor beheerders.
+
+## Suborganisaties of groepen?
+
+| Gebruik... | Wanneer u wilt... |
+|---|---|
+| **Suborganisaties** | Personen en documenten scheiden per bedrijfsonderdeel. Een gebruiker werkt telkens in één suborganisatie en ziet de documenten van die eenheid. |
+| **[Groepen en machtigingen](../groups-and-permissions/README.md)** | Bepalen wat gebruikers binnen de organisatie mogen doen (bekijken, bewerken, goedkeuren, verwijderen) en tot welke documenten ze toegang hebben. |
+
+Beide kunnen worden gecombineerd. Maak geen suborganisatie alleen om te beperken wat een rol mag doen; gebruik daarvoor een groep.
 
 ## Belangrijkste voordelen
 
 * **Gestructureerde organisatie**: groepeer gebruikers en documenten per afdeling, locatie of bedrijfsonderdeel.
-* **Gedetailleerde rechten**: bepaal welke gebruikers toegang hebben tot de documenten van elke suborganisatie.
-* **Aparte workflows**: elke suborganisatie kan eigen regels en configuraties voor documentverwerking hebben.
-* **Rapportage**: genereer rapporten en analyses per suborganisatie.
+* **Duidelijke toewijzing**: een gebruiker ziet de documenten van de suborganisatie waaraan hij is toegewezen. Suborganisaties hebben geen eigen rechten; wat een gebruiker mag doen, stelt u in met [Groepen en machtigingen](../groups-and-permissions/README.md).
 
 ## Lijst met suborganisaties
 
@@ -20,27 +27,55 @@ De tabel toont alle bestaande suborganisaties met:
 | Kolom | Beschrijving |
 |--------|-------------|
 | **Naam** | De naam van de suborganisatie. |
-| **Beschrijving** | Een korte beschrijving van het doel van de suborganisatie. |
-| **Acties** | Menu met opties om gebruikers te beheren, de suborganisatie te bewerken of te verwijderen. |
+| **Beschrijving** | Een korte beschrijving van het doel van de suborganisatie; "-" als die leeg is. |
+| **Acties** | Rijmenu met **Gebruikers beheren**, **Bewerken** en **Verwijderen**. |
 
-Gebruik de **zoekbalk** om snel suborganisaties op naam te vinden.
+Gebruik de balk **Search Sub-Organization** om suborganisaties te vinden; de lijst filtert tijdens het typen. De kolommen zijn te sorteren en door slepen te herschikken; DocBits onthoudt uw sorteervolgorde.
 
-## Een nieuwe suborganisatie aanmaken
+## Een suborganisatie aanmaken
 
-1. Klik op de knop **+ Nieuw** rechtsboven.
-2. Voer een **Naam** en optioneel een **Beschrijving** in.
-3. Klik op **Opslaan** om de suborganisatie aan te maken.
+1. Klik rechtsboven op de knop **+ Nieuw**.
+2. Voer de **Field Name** (de naam van de suborganisatie, verplicht) en een optionele **Beschrijving** in.
+3. Klik op **Opslaan**.
+
+Regels voor de naam:
+
+* DocBits slaat de naam in **hoofdletters** op, ongeacht wat u typt ("noord" wordt NOORD).
+* Het formulier accepteert letters, cijfers, onderstrepingstekens en spaties; andere tekens, zoals een koppelteken, worden geweigerd.
+* De naam moet uniek zijn binnen uw organisatie; anders meldt DocBits dat er al een andere suborganisatie met deze naam bestaat.
+* De naam mag maximaal 80 tekens bevatten en de beschrijving maximaal 255.
+
+Bij het aanmaken van een suborganisatie worden alleen de naam en de beschrijving toegevoegd; er worden geen instellingen of documenten van een andere eenheid gekopieerd.
+
+<figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-nl.png" alt="Venster om een suborganisatie te maken, met de velden Naam en Beschrijving."><figcaption><p>Het venster om een suborganisatie te maken.</p></figcaption></figure>
+
+## Gebruikers van een suborganisatie beheren
+
+Kies **Gebruikers beheren** in het menu **Acties** van de rij om de gebruikers van de suborganisatie te zien. Het venster heeft een zoekveld voor de gebruikersnaam en een knop **Add User**.
+
+<figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization.png" alt="Gebruikers beheren in een suborganisatie" width="375"><figcaption><p>De gebruikers van een suborganisatie.</p></figcaption></figure>
+
+Selecteer om een gebruiker toe te voegen de gebruiker in het venster **Add user**. De optie **Remove From Other Sub-Organizations** bepaalt of de gebruiker tegelijkertijd uit zijn andere suborganisaties wordt verwijderd; laat die uit als de gebruiker in meerdere eenheden moet werken.
+
+<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Een gebruiker aan een suborganisatie toevoegen" width="375"><figcaption><p>Een gebruiker aan een suborganisatie toevoegen.</p></figcaption></figure>
+
+Om een gebruiker uit de suborganisatie te halen, opent u in het venster het rijmenu van de gebruiker en kiest u **Verwijderen**. Daarmee verdwijnt alleen de toewijzing; het gebruikersaccount blijft bestaan. De gebruikersaccounts zelf (naam, rechten, actieve status) bewerkt u op de pagina [Gebruikers](../users/README.md).
+
+## Een suborganisatie bewerken of verwijderen
+
+* **Bewerken** in het menu **Acties** van de rij wijzigt de **Naam** en de **Beschrijving**.
+* **Verwijderen** vraagt om bevestiging voordat de suborganisatie wordt verwijderd. De suborganisatie wordt als verwijderd gemarkeerd en verdwijnt uit de lijst, maar er wordt niets mee verplaatst of verwijderd: gebruikerstoewijzingen, documenten en configuratie worden niet gemigreerd. Een gebruiker die op dat moment in de verwijderde suborganisatie werkt, wordt teruggezet naar de hoofdorganisatie. U kunt de verwijdering op deze pagina niet ongedaan maken; controleer dus welke gebruikers en documenten bij de eenheid horen voordat u verwijdert.
 
 ## Optie "Cross-organisatie weergeven" (Cross)
 
-Wanneer deze optie is ingeschakeld (via de schakelaar boven aan de pagina), kunnen gebruikers documenten uit alle suborganisaties in één gecombineerde weergave bekijken, in plaats van beperkt te zijn tot documenten van slechts één suborganisatie.
+Deze instelling is een schakelaar boven aan de pagina Suborganisaties. Ze geldt voor de hele organisatie en wordt direct opgeslagen. Is ze ingeschakeld, dan kunt u **CROSS** selecteren in de organisatieschakelaar (die verschijnt zodra er suborganisaties bestaan) en toont het dashboard documenten uit alle suborganisaties in één gecombineerde weergave in plaats van slechts één.
 
-### Cross-suborganisaties gebruiken
+### Cross gebruiken
 
 1. Ga naar het **dashboard**.
-2. Selecteer rechtsboven, waar tussen suborganisaties kan worden gewisseld, **Cross**.
+2. Selecteer rechtsboven, waar tussen suborganisaties kan worden gewisseld, **CROSS**.
 3. De pagina wordt opnieuw geladen en toont documenten uit alle suborganisaties.
-4. Om terug te keren naar de weergave van één suborganisatie, schakelt u de optie **Cross** uit.
+4. Om terug te keren naar één suborganisatie, selecteert u één suborganisatie in de schakelaar.
 
 <figure><img src="../../../../../.gitbook/assets/cross_org_switcher.png" alt="Cross-suborganisaties-schakelaar"><figcaption><p>Cross selecteren in de organisatieschakelaar rechtsboven</p></figcaption></figure>
 

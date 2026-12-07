@@ -7,7 +7,7 @@ description: Ondersteuning voor JP PINT elektronisch document in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Japan](countries/japan.md). Selfbilling is een variant van een bedrijfsproces, geen taalkeuze. Controleer de aanpassingsidentificatie en de geconfigureerde variant.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Japan](japan.md). Selfbilling is een variant van een bedrijfsproces, geen taalkeuze. Controleer de aanpassingsidentificatie en de geconfigureerde variant.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -18,6 +18,10 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard** | JP PINT (Peppol International Model for Japan) |
 
 JP PINT is de Japanse implementatie van het Peppol International (PINT) factuurmodel. Het past de wereldwijde Peppol-standaard aan op de Japanse zakelijke vereisten, waaronder ondersteuning voor het Qualified Invoice System (適格請求書) dat is ingevoerd onder de herziene Consumption Tax Act.
+
+## Self-billing
+
+DocBits heeft ook een vermelding **JP PINT Self-Billing** voor de self-billingvariant. Bij self-billing stelt de koper de factuur op namens de leverancier, zoals onder bepaalde voorwaarden in de Japanse belastingwetgeving is toegestaan. Ze volgt dezelfde JP PINT-structuur met omgekeerde partijrollen en wordt in DocBits getoond als zelf opgestelde factuur (Self-Billed Invoice). Self-billing is een bedrijfsprocesvariant en geen taalkeuze: controleer de customization-id en de geconfigureerde variant.
 
 ## Ondersteuningsstatus
 
@@ -33,5 +37,4 @@ JP PINT is de Japanse implementatie van het Peppol International (PINT) factuurm
 
 ## Gerelateerd
 
-* [JP PINT Self-Billing](jp-pint-self-billing.md)
 * [Ondersteunde elektronische documenten](./)

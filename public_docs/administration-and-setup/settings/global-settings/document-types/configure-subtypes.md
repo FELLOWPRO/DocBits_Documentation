@@ -4,7 +4,7 @@ description: Configureer subtypes om velden, de lay-out en scripts per documents
 
 # Subtypes configureren
 
-Gebruik een documentsubtype wanneer facturen van hetzelfde documenttype andere velden, een andere validatielay-out of eigen verwerkingsscripts nodig hebben. Maak eerst een [subtype aan](creating-a-new-sub-type.md), open daarna **Instellingen → Documenttypen**, kies het documenttype en open **Document-Subtypen**. Open in de subtyperij het menu **Actions** (de drie puntjes). Het menu biedt **Velden**, **Lay-outbouwer** en **Scripts**; het bevat ook [Kopiëren, Bewerking en Verwijderen](using-actions.md).
+Gebruik een documentsubtype wanneer facturen van hetzelfde documenttype andere velden, een andere validatielay-out of eigen verwerkingsscripts nodig hebben. Maak eerst een [subtype aan](document-sub-types.md), open daarna **Instellingen → Documenttypen**, kies het documenttype en open **Document-Subtypen**. Open in de subtyperij het menu **Actions** (de drie puntjes). Het menu biedt **Velden**, **Lay-outbouwer** en **Scripts**; het bevat ook [Kopiëren, Bewerking en Verwijderen](using-actions.md).
 
 <figure><img src="../../../../.gitbook/assets/dbdc685-subtype-actions-menu-nl-20261011.png" alt="Actiemenu van een documentsubtype met Velden, Lay-outbouwer, Scripts, Kopiëren, Bewerking en Verwijderen"><figcaption><p>Kies het deel van het subtype dat u wilt configureren.</p></figcaption></figure>
 

@@ -7,7 +7,7 @@ description: Ondersteuning voor Colombiaanse DIAN elektronische documenten in Do
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Colombia](countries/colombia.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Bevestig de daadwerkelijk gebruikte toewijzing in plaats van ondersteuning af te leiden uit de factuurvermelding.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Colombia](colombia.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Bevestig de daadwerkelijk gebruikte toewijzing in plaats van ondersteuning af te leiden uit de factuurvermelding.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -85,5 +85,5 @@ Het hoofdelement is `<Invoice>` (UBL 2.1) voor facturen, `<CreditNote>` voor cre
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](../currently-supported-e-invoice-standards/README.md)
+- [Momenteel ondersteunde e-factuurstandaarden](README.md)
 - [Ondersteunde elektronische documenten](./)

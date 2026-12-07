@@ -7,7 +7,7 @@ description: Ondersteuning voor China Fapiao (FAPIAO, E-FAPIAO, Algemene BTW-fac
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [China](countries/china.md). De gedocumenteerde adapter gebruikt de XML-naamruimte urn:china:tax:fapiao:1.0. Ga er niet van uit dat elk oorspronkelijk OFD-, PDF- of belastingplatformexportbestand deze gegevensspecificatie gebruikt.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [China](china.md). De gedocumenteerde adapter gebruikt de XML-naamruimte urn:china:tax:fapiao:1.0. Ga er niet van uit dat elk oorspronkelijk OFD-, PDF- of belastingplatformexportbestand deze gegevensspecificatie gebruikt.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -89,5 +89,5 @@ Het rootelement is `<fapiao>` met naamruimte `urn:china:tax:fapiao:1.0`. Classif
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](../currently-supported-e-invoice-standards/README.md)
+- [Momenteel ondersteunde e-factuurstandaarden](README.md)
 - [Ondersteunde elektronische documenten](./)

@@ -1,84 +1,38 @@
 # 添加和编辑字段
 
-## 以下是如何在 DocBits 中添加新字段或修改现有字段的步骤，包括如何访问高级配置选项：
+当文档类型需要 DocBits 默认不提取的值时（例如客户专用的参考号或附加费用），请添加字段。新字段会出现在文档类型的字段列表中，您可以在那里设置其属性。保存对话框后，字段会立即创建。
 
-### 添加新字段
+## 添加字段
 
-* 登录并访问文档管理：
+1. 打开 **Settings → Document Processing → Document Types**，在文档类型的卡片上选择 **Fields**。
+2. 在该字段所属的组（例如 *Invoice details*）中，点击 **Create field**。**Document field details** 对话框随即打开。
+3. 填写对话框：
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-settings-overview-zh.png" alt="中文公司信息页面；名称、地址及组织数据已隐藏。所示界面将导入导航误译为“进口”，联系信息区段误译为“接触”，分别指数据导入和联系方式。"><figcaption><p>中文公司信息页面；名称、地址及组织数据已隐藏。所示界面将导入导航误译为“进口”，联系信息区段误译为“接触”，分别指数据导入和联系方式。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207.png" alt="Document field details 对话框，包含 Name、Title 和 Select field type" width="375"><figcaption><p>Document field details 对话框。</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/settings_document_types_step2.png" alt="设置文档类型步骤 2"><figcaption><p>设置文档类型</p></figcaption></figure>
+| 输入项 | 含义 |
+| --- | --- |
+| **Name** | 字段的技术名称。必须以字母开头，只能包含字母、数字和下划线（不含空格或其他特殊字符），最多 64 个字符，并且必须唯一。**字段创建后无法更改。** |
+| **Title** | 用户在界面中看到的名称。 |
+| **Select field type** | 数据类型，例如 String、Number、Amount、Date、Boolean、Currency、Dropdown、LOV、Barcode、User dropdown 或 Group dropdown。**字段创建后无法更改。** |
+| **Select List of Values** | 类型为 **Dropdown** 时必填：提供选项的列表。 |
+| **Barcode** 和 **Barcode Pattern** | 用于类型 **Barcode**：条码类型和要读取的模式。模式为必填。 |
+| **Enable charges element** | 可选。将字段映射到成本元素，使金额作为附加费用传递。勾选后，**Please select costing mapping** 为必填。请参阅[创建含附加费用的字段](new-fields-with-charges.md)。 |
 
-**添加新字段：**
+**User dropdown** 和 **Group dropdown** 类型以文本字段形式存储，向用户提供用户或用户组供选择。
 
-* 点击“Create Field”选项。
+4. 点击 **Save**。字段会立即创建并出现在其所属的组中；创建本身不需要 **Save Settings**。**Back** 会关闭对话框而不创建字段。如果无法创建字段，对话框会提示字段名称已存在；请检查上述名称规则。
 
-<figure><img src="../../../../../.gitbook/assets/create_field_button.png" alt="创建字段按钮"><figcaption></figcaption></figure>
+## 设置字段的属性
 
-**基本配置：**
+字段的属性（例如 **Required**、**Read Only**、**Hidden**、**Force Validation**、**Use AI** 以及 **OCR** 和 **Match Score** 阈值）不属于该对话框。您需要在字段列表中该字段所在的行中设置它们。请参阅[配置字段属性](configuring-field-properties-1.md)和[设置验证和匹配分数](setting-validation-and-match-score.md)。
 
-<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form.png" alt="字段基本配置表单" width="375"><figcaption></figcaption></figure>
+## 编辑字段
 
-* **名称**
-  * 选择一个有意义且能清楚描述字段的名称。
-  * 名称必须唯一。
-  * <mark style="color:red;">**注意：**</mark> **创建后，名称无法更改。**
-* **标题**
-  * 这是字段显示的名称。
-  * 它定义了字段在用户界面中的显示方式。
-  * <mark style="color:red;">**注意：**</mark> **之后可以根据需要更改标题。**
-*   **选择字段类型**
+现有字段没有编辑对话框。用户看到的名称是行的 **Fields** 单元格中的输入框；请在那里更改，然后点击 **Save Settings**。技术名称和数据类型不能更改。如果字段的名称或类型有误，请创建新字段并停止使用旧字段；您自己创建的字段可以在确认 **Are you sure?** 后用行中的垃圾桶图标删除（默认字段被锁定）。删除字段之前，请检查使用该字段的布局和规则。
 
-    * 从下拉列表中选择字段类型。
-    * 可用的字段类型包括多种选项，可满足不同的数据录入需求。
-    * <mark style="color:red;">**注意：**</mark> **创建后，类型无法更改。**
+## 组
 
-    <figure><img src="../../../../../.gitbook/assets/field_type_selection.png" alt="字段类型选择" width="375"><figcaption></figcaption></figure>
-* **可选：启用费用元素**
-  * 可以勾选标记为 **Enable Charges Element** 的复选框。
-  * 勾选后，必须从下拉列表中选择一个费用元素。
-  * **重要：**必须事先配置费用元素。
-    * [费用元素配置](../../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)
+页面标题中的 **Create new group** 会要求输入 **Name**（不含空格）和 **Title**，并立即创建该组。您创建的组可以用其标题中的垃圾桶图标删除；默认组不能删除。若要在组之间移动字段，请勾选第一列中的字段并选择 **Reassign Field Group**。
 
-**高级配置：**
-
-* 在此可以设置验证规则、匹配值、只读模式、隐藏选项和 OCR 设置等其他属性。
-
-<figure><img src="../../../../../.gitbook/assets/field_advanced_configuration_tab.png" alt="字段高级配置选项卡"><figcaption></figcaption></figure>
-
-**保存：**
-
-* 完成所有必要配置后，点击“Save”或类似按钮以创建新字段。
-
-<figure><img src="../../../../../.gitbook/assets/field_save_button_small.png" alt="字段保存按钮" width="75"><figcaption></figcaption></figure>
-
-### 编辑现有字段
-
-**访问字段编辑：**
-
-* 前往现有字段列表，找到要编辑的字段。
-
-<figure><img src="../../../../../.gitbook/assets/field_list_view.png" alt="字段列表视图"><figcaption></figcaption></figure>
-
-**选择字段：**
-
-* 点击相应字段以访问编辑选项。
-
-<figure><img src="../../../../../.gitbook/assets/field_edit_selection.png" alt="字段编辑选择"><figcaption></figcaption></figure>
-
-**更改配置：**
-
-* 根据需要更改字段属性。这可能包括更改标题、添加或移除验证规则、设置匹配值，或调整其他高级设置。
-
-<mark style="color:red;">**注意：**</mark> 如果更改字段的 **Title**，必须在布局构建器中删除并重新添加该字段，所做更改才会生效。
-
-<figure><img src="../../../../../.gitbook/assets/field_edit_configuration_form.png" alt="字段编辑配置表单"><figcaption></figcaption></figure>
-
-**保存：**
-
-* 点击“Save”以保存对字段所做的更改。
-
-<figure><img src="../../../../../.gitbook/assets/field_save_settings_button.png" alt="字段保存设置按钮" width="260"><figcaption><p>保存设置</p></figcaption></figure>
-
-按照这些步骤添加新字段和编辑现有字段，并使用高级配置选项，可以最大限度地提高文档处理系统的灵活性和适应性。这样，您就可以根据需要组织和处理数据。
+有关字段列表和搜索的更多信息，请参阅[字段](README.md)。

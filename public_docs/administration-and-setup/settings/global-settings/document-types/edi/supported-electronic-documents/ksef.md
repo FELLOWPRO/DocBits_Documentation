@@ -1,13 +1,13 @@
 ---
-description: DocBits 中的 KSEF 电子文档支持
+description: "DocBits 对 KSEF 电子文档的支持（通用、FA2 和 FA3）"
 ---
 
 # 🇵🇱 KSEF
 
-<!-- edocs-country-scope -->
+当波兰供应商以 KSeF XML 发送发票时，请使用本页。DocBits 读取 XML，并将其用于预览和发票字段。本页涵盖通用 KSeF 条目以及架构版本 FA(2) 和 FA(3)。
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [波兰](poland.md). FA2 与 FA3 使用不同的结构。请确认原始架构并测试适当的映射；解析文件不会将发票提交到 KSeF。
+FA(2) 和 FA(3) 使用不同的结构，因此请检查您的文件使用哪种架构，并测试匹配的条目。读取文件不会将发票提交到 KSeF，成功读取文件也不能证明 KSeF 已接受该发票。
 {% endhint %}
 
 | 属性                 | 值                                       |
@@ -17,22 +17,29 @@ description: DocBits 中的 KSEF 电子文档支持
 | **格式**             | XML                                      |
 | **标准**             | KSeF（Krajowy System e-Faktur）          |
 
-KSeF 是由波兰财政部运营的波兰国家电子发票系统。该系统将成为所有在波兰注册增值税的企业的强制要求。DocBits 支持 KSeF FA2 和 FA3 架构版本的发票处理。
+KSeF 是由波兰财政部运营的波兰国家电子发票系统，由在波兰注册增值税的企业使用。
 
-## 支持状态
+## 条目和版本
 
-| 组件             | 状态        |
-| ---------------- | ----------- |
-| 预览             | ✅ 支持      |
-| 字段提取         | ✅ 支持      |
-| 转换             | ✅ 支持      |
+| 准确格式名称 | 架构 | 文档类型 |
+| --- | --- | --- |
+| `KSEF` | 通用条目 | 发票、贷项通知单、更正发票 |
+| `KSEF FA2` | FA(2)，第二个架构版本。定义结构化发票（faktury）的 XML 结构：卖方和买方数据、行项目、增值税税率和付款条件。 | 发票、更正发票 |
+| `KSEF FA3` | FA(3)，最新的架构版本。新增了更多文档类型，改进了对更正发票的处理，并更新了与波兰增值税法规一致的验证规则。 | 发票、更正发票 |
+
+## DocBits 如何处理
+
+表中的每个条目都有各自的规则，包含发票的分类、转换、预览和提取路径。[波兰指南](poland.md)列出了准确的配置组件。您可以在 **设置 → 文档处理 → 文档类型 → 电子文档** 下检查或覆盖映射；您组织的设置优先于默认设置。
+
+## 限制
+
+* 请针对您收到的架构（FA(2) 或 FA(3)）测试有代表性的更正发票。
 
 ## 默认预览
 
-<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="DocBits 中的 KSeF 发票预览"><figcaption><p>DocBits 中波兰 KSeF 发票的默认预览</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="DocBits 中的 KSeF FA(3) 发票预览"><figcaption><p>DocBits 中波兰 KSeF FA(3) 发票的默认预览</p></figcaption></figure>
 
 ## 相关内容
 
 * [支持的电子文档](./)
-* [KSeF FA2](ksef.md)
-* [KSeF FA3](ksef.md)
+* [波兰指南](poland.md)

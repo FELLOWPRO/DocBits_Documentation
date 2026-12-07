@@ -5,10 +5,8 @@ description: >-
 
 # 🇨🇴 哥伦比亚 DIAN
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [哥伦比亚](colombia.md). 在所检查的状态中，贷项通知单分类条目没有专用提取组件包。请确认实际生效的映射，不要根据发票条目推断支持情况。
+**使用此格式前请注意。** 在所检查的状态中，贷项通知单分类条目没有专用提取组件包。请确认实际生效的映射，不要根据发票条目推断支持情况。国家概览：[哥伦比亚](colombia.md)。
 {% endhint %}
 
 | 属性                   | 值                                                                            |
@@ -31,7 +29,11 @@ description: >-
 
 DIAN 标识符（**NIT** — Número de Identificación Tributaria）在 UBL `CompanyID` 元素中使用 `schemeID="31"`。
 
-## 支持状态
+## 在哪里找到
+
+打开 **设置 → 文档处理 → 文档类型**，选择文档类型并打开 **电子文档**。在那里可以看到 DocBits 为此格式执行的三个步骤（转换、提取路径、预览）。请参阅[电子文档和 EDI 配置](../README.md)。
+
+## DocBits 提供的内容
 
 | 组件       | 状态       |
 | ---------- | ---------- |
@@ -39,11 +41,15 @@ DIAN 标识符（**NIT** — Número de Identificación Tributaria）在 UBL `Co
 | 字段提取   | ✅ 支持     |
 | 转换       | ✅ 支持     |
 
+以上是 DocBits 为此格式提供的步骤。它们不认证数字签名，也不代表已被税务机关或网络接受。上线前请使用您自己贸易伙伴的有代表性文件进行测试。
+
 ## 默认预览
 
 <figure><img src="../../../../../../.gitbook/assets/colombia-dian-preview.png" alt="DocBits 中的哥伦比亚 DIAN Factura Electrónica 预览"><figcaption><p>COLOMBIA FACTURA ELECTRONICA（CustomizationID 10）的 DocBits 默认预览</p></figcaption></figure>
 
 ## 字段映射
+
+表格显示 DocBits 从 XML 文件的哪个位置读取各个值（XPath 列）。大多数读者只需要查看第一列和最后一列：DocBits 字段及其说明。
 
 ### 页眉字段
 
@@ -86,5 +92,5 @@ DocBits 根据 DIAN 命名空间字符串识别哥伦比亚 DIAN 文档：
 
 ## 相关内容
 
-* [当前支持的电子发票标准](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs 格式、版本和国家指南](README.md)
 * [支持的电子文档](./)

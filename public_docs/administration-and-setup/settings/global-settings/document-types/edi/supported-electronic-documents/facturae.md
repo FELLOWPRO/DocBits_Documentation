@@ -4,10 +4,8 @@ description: DocBits 对 FACTURAE 电子文档的支持
 
 # 🇪🇸 FACTURAE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [西班牙](spain.md). 请检查命名空间和架构版本。从已签名的 XML 文件中提取数据，本身不会验证其签名，也不能证明已被 FACe 接受。
+**使用此格式前请注意。** 请检查命名空间和架构版本。从已签名的 XML 文件中提取数据，本身不会验证其签名，也不能证明已被 FACe 接受。 国家概览：[西班牙](spain.md)。
 {% endhint %}
 
 | 属性 | 值 |
@@ -17,9 +15,23 @@ description: DocBits 对 FACTURAE 电子文档的支持
 | **格式** | XML |
 | **标准** | Facturae |
 
-Facturae 是西班牙的电子发票标准，通过 FACe 门户（Punto General de Entrada de Facturas Electrónicas）处理的 B2G 交易必须遵循该标准。DocBits 支持此标准的 3.2、3.2.1 和 3.2.2 版本。
+Facturae 是西班牙的电子发票标准，通过 FACe 门户（Punto General de Entrada de Facturas Electrónicas）处理的企业对政府交易必须遵循该标准。DocBits 支持 3.2、3.2.1 和 3.2.2 版本。这三个版本共用一个预览和同一组组件，因此在本页一并说明。
 
-## 支持状态
+## 版本
+
+| 版本 | 说明 | 文档类型 |
+| --- | --- | --- |
+| Facturae 3.2 | 该标准的一个广泛使用的版本。它定义了发票的 XML 结构，包括卖方和买方识别、行项目、IVA 税务详情以及数字签名要求。 | 发票、贷项通知单、更正发票 |
+| Facturae 3.2.1 | 维护更新，修正了 XML 架构，改进了验证规则，并新增了西班牙税务法规要求的税种。 | 发票、贷项通知单、更正发票 |
+| Facturae 3.2.2 | 更新了税务处理，以兼容 SII（Suministro Inmediato de Información），并改进了对更正发票的支持。 | 发票、贷项通知单、更正发票 |
+
+请检查文件的命名空间和架构版本，以确定其使用的版本。
+
+## 在哪里找到
+
+打开 **设置 → 文档处理 → 文档类型**，选择文档类型并打开 **电子文档**。在那里可以看到 DocBits 为此格式执行的三个步骤（转换、提取路径、预览）。请参阅[电子文档和 EDI 配置](../README.md)。
+
+## DocBits 提供的内容
 
 | 组件 | 状态 |
 | ---------------- | ----------- |
@@ -27,13 +39,13 @@ Facturae 是西班牙的电子发票标准，通过 FACe 门户（Punto General 
 | 字段提取 | ✅ 支持 |
 | 转换 | ✅ 支持 |
 
+以上是 DocBits 为此格式提供的步骤。它们不认证数字签名，也不代表已被税务机关或网络接受。上线前请使用您自己贸易伙伴的有代表性文件进行测试。
+
 ## 默认预览
 
 <figure><img src="../../../../../../.gitbook/assets/spain-facturae-preview.png" alt="DocBits 中的 Facturae 发票预览"><figcaption><p>西班牙 Facturae 发票的默认 DocBits 预览</p></figcaption></figure>
 
 ## 相关内容
 
+* [西班牙](spain.md)
 * [支持的电子文档](./)
-* [Facturae 3.2](facturae.md)
-* [Facturae 3.2.1](facturae.md)
-* [Facturae 3.2.2](facturae.md)

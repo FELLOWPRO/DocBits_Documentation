@@ -10,11 +10,11 @@ DocBits ofrece soporte completo para XRechnung, lo que permite la extracción de
 
 DocBits admite las siguientes versiones XRechnung CII:
 
-* [XRechnung 1.2](versions/xrechnung-1-2.md)
-* [XRechnung 2.1](versions/xrechnung-2-1.md)
+* [XRechnung 1.2](versions/xrechnung-3-0.md)
+* [XRechnung 2.1](versions/xrechnung-3-0.md)
 * [XRechnung 3.0](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.1](versions/xrechnung-3-0-1.md)
-* [XRechnung 3.0.2](versions/xrechnung-3-0-2.md)
+* [XRechnung 3.0.1](versions/xrechnung-3-0.md)
+* [XRechnung 3.0.2](versions/xrechnung-3-0.md)
 
 ## Flujo de datos
 

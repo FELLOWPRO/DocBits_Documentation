@@ -7,7 +7,7 @@ description: FACTURX 1.09 - ZUGFERD 2.5 — Compatibilidad con documentos electr
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Francia](countries/france.md). El marcador XML 1p0 y Factur-X XMP Version 1.0 no identifican una versión de publicación. Mantenga la etiqueta genérica cuando se desconozca la publicación.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Francia](france.md). El marcador XML 1p0 y Factur-X XMP Version 1.0 no identifican una versión de publicación. Mantenga la etiqueta genérica cuando se desconozca la publicación.
 {% endhint %}
 
 | Propiedad | Valor |

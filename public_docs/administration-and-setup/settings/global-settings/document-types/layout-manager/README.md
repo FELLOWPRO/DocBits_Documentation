@@ -30,11 +30,11 @@ La pestaña **Selection rules** de cada pantalla contiene las reglas que eligen 
 
 #### Páginas relacionadas
 
-* [Propósito y uso](purpose-and-use.md)
+* [Propósito y uso](README.md)
 * [Navegación por el Layout Builder](navigating-the-layout-manager.md)
 * [Configurar propiedades de campo](configuring-field-properties.md)
 * [Uso de la vista previa de la plantilla](using-the-template-preview.md)
 * [Guardar y aplicar cambios](save-and-apply-changes.md)
 * [Reglas de selección de diseño](layout-selection-rules.md)
-* [Prácticas recomendadas](best-practices.md)
+* [Prácticas recomendadas](README.md)
 * [Solución de problemas](troubleshooting.md)

@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico TEAPPSXML
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Finlandia](countries/finland.md). Compruebe la versión del archivo de origen antes de elegir una asignación. La etiqueta TEAPPSXML no indica una versión de publicación.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Finlandia](finland.md). Compruebe la versión del archivo de origen antes de elegir una asignación. La etiqueta TEAPPSXML no indica una versión de publicación.
 {% endhint %}
 
 | Propiedad              | Valor                    |

@@ -7,7 +7,7 @@ description: Soporte de documentos electrónicos CHILE DTE en DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Chile](countries/chile.md). Seleccione el tipo de documento de negocio antes de comprobar los campos. Las facturas, las notas de crédito y la información de entrega utilizan asignaciones diferentes.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Chile](chile.md). Seleccione el tipo de documento de negocio antes de comprobar los campos. Las facturas, las notas de crédito y la información de entrega utilizan asignaciones diferentes.
 {% endhint %}
 
 | Propiedad | Valor |
@@ -94,5 +94,5 @@ El elemento envolvente es `<EnvioDTE>` y cada DTE está envuelto en `<DTE><Docum
 
 ## Véase también
 
-- [Estándares de e-factura actualmente soportados](../currently-supported-e-invoice-standards/README.md)
+- [Estándares de e-factura actualmente soportados](README.md)
 - [Documentos electrónicos soportados](./)

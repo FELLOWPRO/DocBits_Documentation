@@ -70,15 +70,15 @@ El editor verificado ofrece 14 pasos de valor para cabecera/columna, dos pasos p
 
 ## Nueve secuencias prácticas detalladas
 
-- [01 · Fundamentos, ámbitos de aplicación y pruebas seguras](01-foundations.md)
-- [02 · Limpiar texto: escritura, recorte y caracteres](02-text-cleaning.md)
-- [03 · Dar forma a números: rellenar, acortar, prefijo y sufijo](03-numbers-and-affixes.md)
-- [04 · Fragmentos y patrones: cortar, extraer, reemplazar](04-substrings-and-patterns.md)
-- [05 · Asignaciones de valor y reglas por fila de tabla](05-value-mapping.md)
-- [06 · Formatear fechas y números correctamente](06-dates-and-numbers.md)
-- [07 · Adoptar campos, valores fijos, vaciar y valores por defecto](07-field-copy-and-defaults.md)
-- [08 · Reconstruir filas de tabla](08-table-rows.md)
-- [09 · Routing, orden, datos maestros y repeticiones](09-routing-and-execution.md)
+- [01 · Fundamentos, ámbitos de aplicación y pruebas seguras](complete-practical-guide.md)
+- [02 · Limpiar texto: escritura, recorte y caracteres](complete-practical-guide.md)
+- [03 · Dar forma a números: rellenar, acortar, prefijo y sufijo](complete-practical-guide.md)
+- [04 · Fragmentos y patrones: cortar, extraer, reemplazar](complete-practical-guide.md)
+- [05 · Asignaciones de valor y reglas por fila de tabla](complete-practical-guide.md)
+- [06 · Formatear fechas y números correctamente](complete-practical-guide.md)
+- [07 · Adoptar campos, valores fijos, vaciar y valores por defecto](complete-practical-guide.md)
+- [08 · Reconstruir filas de tabla](complete-practical-guide.md)
+- [09 · Routing, orden, datos maestros y repeticiones](complete-practical-guide.md)
 
 | Secuencia | Contenido | Punto de verificación concreto |
 | --- | --- | --- |

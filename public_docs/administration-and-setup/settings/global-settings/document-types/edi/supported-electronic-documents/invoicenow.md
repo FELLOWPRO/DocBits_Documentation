@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico INVOICENOW
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Singapur](countries/singapore.md). Compruebe los identificadores de perfil de Singapur. Un perfil nacional y Peppol BIS genérico pueden compartir sintaxis UBL sin compartir todas las reglas de negocio.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Singapur](singapore.md). Compruebe los identificadores de perfil de Singapur. Un perfil nacional y Peppol BIS genérico pueden compartir sintaxis UBL sin compartir todas las reglas de negocio.
 {% endhint %}
 
 | Propiedad              | Valor                    |
@@ -34,5 +34,5 @@ InvoiceNow es la iniciativa nacional de facturación electrónica de Singapur, c
 ## Relacionado
 
 * [Documentos electrónicos compatibles](./)
-* [InvoiceNow SG](invoicenow-sg.md)
+* [InvoiceNow SG](invoicenow.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

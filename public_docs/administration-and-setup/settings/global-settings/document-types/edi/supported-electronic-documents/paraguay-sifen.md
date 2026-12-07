@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico PARAGUAY SI
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Paraguay](countries/paraguay.md). Las entradas de clasificación de notas de crédito carecen de paquetes de extracción dedicados en el estado inspeccionado. Verifique la asignación utilizada y no trate las etiquetas como intercambiables.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Paraguay](paraguay.md). Las entradas de clasificación de notas de crédito carecen de paquetes de extracción dedicados en el estado inspeccionado. Verifique la asignación utilizada y no trate las etiquetas como intercambiables.
 {% endhint %}
 
 | Propiedad              | Valor                                                         |
@@ -34,4 +34,4 @@ SIFEN es el sistema nacional integrado de facturación electrónica de Paraguay,
 ## Relacionado
 
 * [Documentos electrónicos compatibles](./)
-* [Paraguay SIFEN 150](paraguay-sifen-150.md)
+* [Paraguay SIFEN 150](paraguay-sifen.md)

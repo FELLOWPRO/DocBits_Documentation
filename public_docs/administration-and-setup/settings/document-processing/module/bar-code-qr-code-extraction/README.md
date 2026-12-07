@@ -57,4 +57,4 @@ Además de la decodificación genérica de QR, DocBits reconoce **siete estánda
 
 ### **Páginas relacionadas**
 
-[Detalles de Extracción de Códigos de Barras](bar-code-extractions.md)
+[Detalles de Extracción de Códigos de Barras](README.md)

@@ -101,7 +101,7 @@ y [Configurar DocBits con Claude o Codex](../../../../advanced-functions-and-too
 
 Su automatización de pruebas inicia una entrada con una única llamada a la API y después lee su registro. Necesita:
 
-* un token de un administrador de la organización (consulte [Clave de API](../../../settings/global-settings/integration/api-key.md));
+* un token de un administrador de la organización (consulte [Clave de API](../../../settings/global-settings/integration/api-key-management.md));
 * el ID de la entrada;
 * el ID de sesión de una pestaña del navegador con **Permitir inicios desde fuera** activado.
 

@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico PERU CPE
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Perú](countries/peru.md). Seleccione la versión UBL y la estructura de documento reales. Procesar un archivo no demuestra su aceptación por SUNAT.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Perú](peru.md). Seleccione la versión UBL y la estructura de documento reales. Procesar un archivo no demuestra su aceptación por SUNAT.
 {% endhint %}
 
 | Propiedad              | Valor                                    |
@@ -34,5 +34,5 @@ CPE (Comprobante de Pago Electrónico) es el estándar peruano de comprobante de
 ## Relacionado
 
 * [Documentos electrónicos compatibles](./)
-* [Peru CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [Peru CPE UBL 2.1](peru-cpe-ubl-2-1.md)
+* [Peru CPE UBL 2.0](peru-cpe.md)
+* [Peru CPE UBL 2.1](peru-cpe.md)

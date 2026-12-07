@@ -1,28 +1,16 @@
 # Resolución de problemas
 
-## Solucionar problemas comunes
+Problemas habituales con los campos y cómo encontrar el ajuste que los causa. Todos los ajustes se encuentran en la página **Configuración de campo**: **Configuración → Procesamiento de Documentos → Tipos de Documento** y, a continuación, **Campos** en la tarjeta del tipo de documento.
 
-Aquí hay consejos para solucionar problemas comunes en un sistema de procesamiento de documentos, incluidos los campos que no capturan los datos correctamente, errores de OCR y problemas con las reglas de validación:
+| Síntoma | Qué comprobar |
+| --- | --- |
+| Un campo queda vacío tras la extracción | En la fila del campo, compruebe **Utilizar IA**. **No** significa que la extracción por IA no rellena el campo; **Predeterminado** mantiene el comportamiento integrado del campo. |
+| Un documento no se puede validar y un campo está marcado como requerido | El campo es **Requerido** y no tiene valor. Rellene el campo o desactive **Requerido** para el tipo de documento si el valor no siempre está presente. |
+| Un campo muestra «requiere validación» | **Forzar la validación** está activado para el campo. Un usuario tiene que confirmar el valor en la pantalla de validación. Desactívelo solo si el valor no necesita una comprobación manual. |
+| Un campo muestra un mensaje de baja confianza o de baja puntuación de coincidencia | La confianza del reconocimiento está por debajo del umbral de **OCR**, o la coincidencia está por debajo del umbral de **Puntuación de coincidencia** del campo (o de los controles deslizantes predeterminados de la parte superior). Compruebe el valor; reduzca el umbral solo si las advertencias no son útiles. |
+| Un campo no se puede editar | **Solo lectura** está activado para el campo. |
+| Un campo no se muestra | **Oculto** está activado para el campo. Al activar Oculto también se desactivan Requerido y Forzar la validación. |
+| Un cambio no tiene efecto | No se hizo clic en **Guardar ajustes**, o se cambió otro tipo de documento. Los ajustes se guardan por tipo de documento. |
+| Muchos campos han cambiado a la vez | La casilla de la cabecera de una columna activa o desactiva esa columna para todos los campos del tipo de documento. Revise las filas antes de guardar, o tenga en cuenta que **Restaurar los valores predeterminados** restablece toda la configuración de campos del tipo de documento de inmediato, sin confirmación. Los controles deslizantes de OCR y Puntuación de coincidencia sobrescriben el valor de todas las filas. |
 
-### Los campos no capturan los datos correctamente:
-
-* Verifique la configuración del campo en cuestión para asegurarse de que se esté utilizando el tipo de campo correcto y que todas las propiedades requeridas estén configuradas correctamente.
-* Asegúrese de que los usuarios tengan las instrucciones correctas para ingresar datos correctamente en el campo y proporcione capacitación o pautas si es necesario.
-* Si el problema persiste, realice pruebas para verificar si el problema es sistémico o solo ocurre con ciertas entradas. Esto puede ayudarlo a determinar con mayor precisión la causa del problema.
-
-### Errores de OCR:
-
-* Verifique la calidad de los documentos escaneados, incluida la legibilidad del texto y cualquier distorsión o desenfoque.
-* Ajuste la configuración de OCR, incluido el idioma, el algoritmo de reconocimiento de texto y otros parámetros, para mejorar la precisión. Realice una vista previa de OCR o ejecuciones de prueba para verificar el rendimiento del sistema de OCR e identificar posibles fuentes de errores.
-* Si los errores de OCR persisten, es posible que desee considerar la implementación de un sistema de OCR avanzado o buscar servicios de OCR externos.
-
-### Problemas con las reglas de validación:
-
-* Revise la configuración de las reglas de validación para asegurarse de que estén configuradas correctamente y cumplan con los criterios deseados.
-* Asegúrese de que las reglas de validación no sean demasiado restrictivas y que consideren cuidadosamente los datos reales.
-* Realice pruebas para asegurarse de que las reglas de validación funcionen como se espera y verifique que respondan adecuadamente a datos inesperados o casos extremos.
-* Proporcione a los usuarios orientación y mensajes de error para alertarlos sobre cualquier error de validación y ayudarlos a ingresar los datos correctos.
-
-
-
-Al revisar y solucionar sistemáticamente estos problemas comunes, puede mejorar el rendimiento y la precisión de su sistema de procesamiento de documentos y asegurarse de que funcione de manera fluida y eficiente.
+Para el significado de cada columna, consulte [Campos](README.md) y [Validación y puntuación de coincidencia](setting-validation-and-match-score.md).

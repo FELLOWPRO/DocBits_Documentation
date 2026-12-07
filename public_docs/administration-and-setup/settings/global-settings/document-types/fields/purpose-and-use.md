@@ -1,41 +1,22 @@
 # Propósito y Uso
 
-## La configuración adecuada de los campos en DocBits es fundamental para asegurar que los datos se puedan capturar, procesar y almacenar correctamente.&#x20;
+La **Configuración de campo** controla, por tipo de documento, cómo se trata cada campo durante el procesamiento y la validación: si debe estar rellenado, si los usuarios pueden verlo o editarlo, si una persona tiene que confirmarlo y qué grado de confianza debe tener el reconocimiento para que un valor se acepte sin advertencia.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_train_model_action.png" alt="Docbits Train Model Action"><figcaption></figcaption></figure>
+Abra la página en **Configuración → Procesamiento de Documentos → Tipos de Documento** y seleccione **Campos** en la tarjeta del tipo de documento.
 
-**Aquí hay algunas razones por las que esto es importante:**
+<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Página de configuración de campo del tipo de documento Factura con los controles deslizantes de reconocimiento en la parte superior y el grupo de campos Detalles de la factura debajo"><figcaption><p>Configuración de campo del tipo de documento Factura: controles deslizantes de reconocimiento en la parte superior y una fila por campo debajo.</p></figcaption></figure>
 
-**Integridad de Datos:**
+## Cuándo cambiar la configuración de los campos
 
-* La configuración adecuada de los campos asegura que los datos introducidos en el sistema sean correctos y cumplan con los estándares requeridos.&#x20;
-* Esto ayuda a evitar errores e inexactitudes que podrían llevar a análisis o decisiones incorrectas.
+* Un valor falta o es erróneo con regularidad y los usuarios no deben poder completar un documento sin él: marque el campo como **Requerido**.
+* Un valor debe ser comprobado siempre por una persona, por ejemplo un importe que se paga: utilice **Forzar la validación**.
+* Un valor solo se muestra a título informativo o lo rellena un script: utilice **Solo lectura** u **Oculto**.
+* Se marcan demasiados campos, o demasiado pocos, con una advertencia de baja confianza o de baja coincidencia: ajuste los umbrales de **OCR** y **Puntuación de coincidencia**.
 
+## Qué debe tener en cuenta
 
+* Un cambio se aplica solo al tipo de documento seleccionado. Los demás tipos de documento conservan su propia configuración.
+* Los cambios en las filas de campos se aplican al hacer clic en **Guardar ajustes**. **Restaurar los valores predeterminados**, **Crear campo** y **Crear un nuevo grupo** actúan de inmediato.
+* Ajustes como **Requerido** y **Forzar la validación** cambian lo que los usuarios deben hacer antes de que un documento pueda validarse. Compruebe unos cuantos documentos reales después de cada cambio, idealmente primero en una organización de prueba.
 
-**Consistencia de Datos:**
-
-* Una configuración de campos consistente asegura que los datos se capturen de manera uniforme, lo que facilita su comparación y análisis.&#x20;
-* Por ejemplo, si un campo para entradas de fecha está configurado incorrectamente para permitir diferentes formatos de fecha, esto puede llevar a confusión e inconsistencias.
-
-
-
-**Validación de Datos:**
-
-* La configuración de campos permite establecer reglas de validación para asegurar que solo se puedan introducir datos válidos. Esto ayuda a detectar errores tempranamente y mejorar la calidad de los datos.
-
-
-
-**Eficiencia en el procesamiento de datos:**
-
-* Una configuración precisa de los campos permite un procesamiento de datos eficiente, ya que los sistemas pueden entender y procesar mejor los datos. Esto mejora la eficiencia en la extracción, transformación y carga de datos (ETL).
-
-
-
-**Seguridad de datos:**
-
-* La configuración adecuada de los campos también puede ayudar a asegurar la seguridad de los datos, por ejemplo, cifrando o enmascarando información sensible.
-
-
-
-En general, la configuración precisa de los campos en DocBits es fundamental para asegurar la calidad, consistencia, integridad y seguridad de los datos. Ayuda a las organizaciones a tomar decisiones informadas al acceder a datos fiables y precisos.
+Los detalles de cada columna se describen en [Campos](README.md) y [Configuración de Propiedades de Campo](configuring-field-properties-1.md).

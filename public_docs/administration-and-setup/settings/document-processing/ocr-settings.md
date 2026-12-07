@@ -36,11 +36,14 @@ Als een document niet voldoet aan het gedefinieerde kwaliteitsniveau, biedt DocB
 * **Gebruik DESKEW indien beschikbaar**\
   Deze optie corrigeert automatisch de uitlijning van gescande documenten. Het rechtzetten van scheve afbeeldingen helpt de OCR-nauwkeurigheid te verbeteren.
 *   **AI OCR-versie**\
-    Hiermee kun je een specifieke versie van de AI-gebaseerde OCR-engine selecteren.\
-    Dit kan nuttig zijn als:
+    Bepaalt welke versie van de AI-tekstherkenning van DocBits je documenten leest. Naast de genummerde versies (**1\_2**, **2\_0**, **2\_1**) kun je **Nexus** of **Nexus Classic** kiezen.
 
-    * Je de gewenste resultaten niet behaalt met de momenteel geselecteerde versie.
-    * Je problemen oplost die verband houden met de OCR-prestaties of nauwkeurigheid.
+    * **Nexus** is de nieuwe OCR-versie. Die leest tekst zoals die gedrukt staat. Een documentnummer zoals `D-64372` wordt herkend als één enkel item.
+    * **Nexus Classic** leest dezelfde documenten, maar behandelt leestekens zoals koppeltekens als aparte items, zodat `D-64372` dan `D - 64372` wordt.
+
+    **Welke versie kies ik?** Gebruik **Nexus** voor nieuwe configuraties. Heb je al extractieregels die met een eerdere OCR-versie zijn ingesteld, kies dan **Nexus Classic**. Je bestaande regels blijven dan precies zo werken als voorheen en je hoeft ze niet opnieuw op te bouwen.
+
+    Je kunt ook van versie wisselen als je niet de verwachte resultaten krijgt of de OCR-kwaliteit onderzoekt. Houd de muisaanwijzer boven het help-pictogram naast **AI OCR-versie** voor een korte uitleg in de applicatie.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-nl.png" alt="Algemene OCR-instellingen voor E-tekst, het rechtzetten van scans en de OCR-versie."><figcaption><p>Algemene OCR-instellingen voor E-tekst, het rechtzetten van scans en de OCR-versie.</p></figcaption></figure>
 

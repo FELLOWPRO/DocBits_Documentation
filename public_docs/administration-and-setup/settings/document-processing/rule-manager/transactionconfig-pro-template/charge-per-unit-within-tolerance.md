@@ -1,6 +1,8 @@
-# 容差范围内的单位费用
+# 案例 12、13：费用行——单位费用在容差范围内
 
-以下场景用于说明一种已配置的映射，并不代表已核实部署的默认模板。实际输出、金额、正负号和文档类型取决于当前生效的 `conflict_resolution` 规则与表达式、导出映射及审批决定。下文提到的借项通知单或贷项通知单均以这些配置为前提；示例不保证自动开具，也不保证符合法律要求。
+{% hint style="info" %}
+这是一个已配置映射的说明性示例，并非默认行为。实际结果取决于您当前生效的规则、导出映射和审批决定。请参阅[概述](README.md)。
+{% endhint %}
 
 ## 场景：
 
@@ -8,7 +10,7 @@
 
 ## 操作：
 
-系统接受发票上的 Charge Per Unit，并且不做调整，直接处理该交易。
+示例映射接受发票上的 Charge Per Unit，并且不做调整，直接处理该交易。
 
 ## 示例：
 
@@ -23,12 +25,10 @@
 * **Tolerance Levels:**
   * Charge Per Unit Tolerance: ±3%
 
-由于 Charge Per Unit（$5.10）与采购订单相比处于 3% 的可接受容差范围内，系统将：
+由于 Charge Per Unit（$5.10）与采购订单相比处于 3% 的可接受容差范围内，示例映射执行以下操作：
 
-1. **Accept the Charge Per Unit:**系统接受发票上的 Charge Per Unit $5.10，因为它处于定义的容差限值内。
-2. **Process the Transaction:**系统根据发票上的 Charge Per Unit 和 Quantity，按 Total Charge Amount 处理发票：
+1. **Accept the Charge Per Unit:**示例映射接受发票上的 Charge Per Unit $5.10，因为它处于定义的容差限值内。
+2. **Process the Transaction:**示例映射根据发票上的 Charge Per Unit 和 Quantity，按 Total Charge Amount 处理发票：
    * **Total Charge Amount = Quantity × Charge Per Unit**
    * **Total Charge Amount = 500 units × $5.10 = $2,550.00**
-3. **Finalize the Invoice:**系统不做任何调整，直接处理该交易并接受发票内容。
-
-这种方式使系统能够处理费用中的小幅可接受差异，确保交易处理顺畅高效，避免不必要的拒绝或延迟。
+3. **Finalize the Invoice:**示例映射不做任何调整，直接处理该交易并接受发票内容。

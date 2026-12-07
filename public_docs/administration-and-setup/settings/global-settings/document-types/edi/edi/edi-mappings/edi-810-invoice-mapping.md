@@ -1,6 +1,6 @@
 # EDI 810（发票）映射
 
-以下为 X12 004010 源字段的示例参考，并非已验证的 DocBits 当前启用映射。配置提取前，请核对交易伙伴的实施指南、报文循环、限定符、状态、币种、计量单位及价格基准。N2 金额包含两位隐含小数。数量乘以单价本身不会增加税额；应另行应用约定的税费和折让规则。
+以下为 X12 004010 源字段的示例参考，并非已验证的 DocBits 当前启用映射。在依赖它们之前，请对照合作伙伴的实施指南进行检查，并使用有代表性的文件进行测试。N2 金额包含两位隐含小数。
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

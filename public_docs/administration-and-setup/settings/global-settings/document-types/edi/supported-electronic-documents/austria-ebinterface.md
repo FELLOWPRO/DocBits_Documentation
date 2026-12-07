@@ -30,7 +30,7 @@ ebInterface 是奥地利电子发票标准，由奥地利联邦经济商会（WK
 
 ## 默认预览
 
-<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="DocBits 中的奥地利 ebInterface 发票预览"><figcaption><p>AUSTRIA EBINTERFACE 发票的 DocBits 默认预览</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="奥地利 ebInterface 发票的 DocBits 默认预览"><figcaption><p>AUSTRIA EBINTERFACE 发票的 DocBits 默认预览</p></figcaption></figure>
 
 ## 字段映射
 
@@ -93,8 +93,15 @@ DocBits 通过匹配 XML 命名空间检测 ebInterface 版本：
 
 所有版本的根元素均为 `<eb:Invoice>`，并使用各自对应的命名空间 URI。
 
+## 版本差异
+
+上述字段映射适用于 ebInterface 6.0 和 6.1，二者仅在命名空间以及标准引入的变更方面有所不同：
+
+| 版本 | 命名空间 | 备注 |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | 引入了与欧洲标准 EN 16931 的对齐，同时保持对奥地利特定要求的向后兼容。 |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | 更新了验证规则，改进了对贷项通知单的支持，并增强了与 Peppol 网络在跨境发票方面的兼容性。 |
+
 ## 相关内容
 
-* [奥地利 ebInterface 6.0](austria-ebinterface.md)
-* [奥地利 ebInterface 6.1](austria-ebinterface.md)
 * [支持的电子文档](./)

@@ -6,10 +6,10 @@
 
 <figure><img src="../../../../../../.gitbook/assets/image (160).png" alt="历史 IDM 示例，展示示例发票及其属性。外部 IDM 界面使用德语和英语。"><figcaption><p>历史 IDM 示例，展示示例发票及其属性。外部 IDM 界面使用德语和英语。</p></figcaption></figure>
 
-## 导出到 Infor ERP（LN）
+## 导出到 Infor ERP / SAP
 
-<figure><img src="../../../../../../.gitbook/assets/image (184).png" alt="历史 Infor ERP（LN）示例，展示已接收的发票。外部 ERP 界面使用英语；文档字段的技术标识符保持不变。"><figcaption><p>历史 Infor ERP（LN）示例，展示已接收的发票。外部 ERP 界面使用英语；文档字段的技术标识符保持不变。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (184).png" alt="Infor ERP / SAP 中已接收发票的历史示例。外部 ERP 界面使用英语；文档字段的技术标识符保持不变。"><figcaption><p>Infor ERP / SAP 中已接收发票的历史示例。外部 ERP 界面使用英语；文档字段的技术标识符保持不变。</p></figcaption></figure>
 
-## 导出到 Infor ERP（M3）
+## 导出到 Infor M3
 
-<figure><img src="../../../../../../.gitbook/assets/image (177).png" alt="历史 Infor ERP（M3）示例，展示已接收的供应商发票。外部 ERP 界面使用英语。"><figcaption><p>历史 Infor ERP（M3）示例，展示已接收的供应商发票。外部 ERP 界面使用英语。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (177).png" alt="Infor M3 中已接收供应商发票的历史示例。外部 ERP 界面使用英语。"><figcaption><p>Infor M3 中已接收供应商发票的历史示例。外部 ERP 界面使用英语。</p></figcaption></figure>

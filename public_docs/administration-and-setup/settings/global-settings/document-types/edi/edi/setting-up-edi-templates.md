@@ -2,40 +2,25 @@
 hidden: true
 ---
 
-# 设置 EDI 模板
+# 配置 EDI 属性
 
-## 以下是设置 EDI 模板的分步说明：
+DocBits 中的 EDI 模板由某个文档类型的一种电子文档格式的最多四个文件组成。您可以在 **设置 → 文档处理 → 文档类型 → 电子文档** 下管理所有这些文件：打开格式分组（例如 **EDI**），每个文件显示为一张卡片，带有 **默认** 或 **自定义** 标记、其类型（JSON 或 XSLT）、版本和日期。
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="EDI 配置中的转换、提取路径、预览及结构描述入口。"><figcaption><p>EDI 配置中的转换、提取路径、预览及结构描述入口。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="电子文档设置页面，列出采购订单文档类型的四个 EDI 模板文件：结构描述、转换、预览和提取路径"><figcaption><p>电子文档设置页面上某个文档类型的 EDI 模板文件。</p></figcaption></figure>
 
-**定义结构描述符：**
+点击卡片即可打开其编辑器。详情页面在页眉中显示 **版本** 下拉菜单（正在使用的版本标记为 **Active**）、**示例文档** 选择器、**运行所有步骤**、编辑器和 **保存**。在代码视图中，您可以使用 **格式** 重新缩进代码。编辑默认文件时，会先以草稿形式创建贵组织自己的副本；通过版本下拉菜单激活某个版本，使其生效。
 
-* 确定您正在处理的 EDI 消息类型，例如 ANSI X12、EDIFACT 或自定义格式。
-* 确定 EDI 结构中的段、元素和子元素。
-* 创建能够准确反映 EDI 消息层级和组织方式的结构描述符。您可以使用 XML 或 JSON 等特殊语法创建。
+| 文件 | 类型 | 用途 | 详情 |
+| :--- | :--- | :--- | :--- |
+| 结构描述 | JSON | 将重复的 EDI 段分组；DocBits 随后生成中间 XML。 | [指南](edi-structure-descriptor-file-guide/README.md) |
+| 转换 | XSLT | 将中间 XML 映射到 DocBits 使用的结构化 XML。它不是直接的 JSON 到 XML 操作。 | [指南](edi-transformation-file-guide.md) |
+| 提取路径 | JSON | 将所得 XML 映射到 DocBits 字段和表格列的 XPath 表达式。 | [指南](edi-extraction-paths-file-guide.md) |
+| 预览 | XSLT | 文档的可读显示；单独配置。 | [指南](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-detail-zh.png" alt="已生效的结构描述版本：只读编辑器中显示 JSON 配置。"><figcaption><p>已生效的结构描述版本：只读编辑器中显示 JSON 配置。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-zh.png" alt="采购订单文档类型的 EDI 格式的转换模板编辑器，显示带有 Active 标记的版本列表、XSLT 代码编辑器以及格式和保存按钮"><figcaption><p>转换（XSLT）编辑器，左侧为版本列表。</p></figcaption></figure>
 
-**设置转换：**
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-zh.png" alt="采购订单文档类型的 EDI 格式的提取路径模板编辑器，显示包含字段和表格提取路径的 JSON 文件"><figcaption><p>提取路径（JSON）编辑器，包含字段和表格路径。</p></figcaption></figure>
 
-* 使用支持 EDI 转换的合适工具或软件，例如 EDI 转换器。
-* 定义将 EDI 消息转换为系统内部格式以及反向转换的规则。
-* 配置转换规则，根据系统要求解析和处理段、元素和子元素。彻底测试转换，确保数据得到正确解析和格式化。
+## 激活前测试
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-zh.png" alt="已生效的转换版本：将电子文档转换为 DocBits XML 的 XSLT 源代码。"><figcaption><p>已生效的转换版本：将电子文档转换为 DocBits XML 的 XSLT 源代码。</p></figcaption></figure>
-
-**配置提取路径，以优化数据提取和格式化：**
-
-* 确定要提取并传输到内部系统的数据字段。
-* 定义提取路径或规则，从 EDI 消息中提取相关数据字段。
-* 考虑传入 EDI 消息中可能出现的不同变体和格式，并确保提取路径具有足够的灵活性，能够适应这些情况。
-* 验证提取结果，确保提取的数据字段正确且格式正确。
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-zh.png" alt="已生效的提取路径版本：包含 XPath 表达式的 JSON 配置。"><figcaption><p>已生效的提取路径版本：包含 XPath 表达式的 JSON 配置。</p></figcaption></figure>
-
-通过谨慎定义结构描述符、设置转换并配置提取路径，您可以确保 EDI 模板中的数据提取和格式化达到最佳效果。这有助于提高电子商务通信的效率和准确性。
-
-
-这些视图显示现有配置及其版本。设置因文档类型和格式而异。请在草稿中验证更改后再激活。
-
-图片展示中文流程卡片和只读配置。在所示版本中，Active 状态误译为“积极的”，实际表示已生效。技术编辑器标题、属性标识符及配置代码保留原文。
+打开您要检查的模板，选择一个 **示例文档** 并点击 **运行所有步骤**。结果会显示所选版本的输出，以便您使用有代表性的消息进行验证。请使用真实示例测试字段、行和金额，并在激活之前验证草稿。完整概览请参阅 [EDI 设置概述](README.md)。

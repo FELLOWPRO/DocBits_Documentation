@@ -4,16 +4,16 @@
 
 ## **了解结构描述文件**
 
-&#x20;本视频介绍 DocBits 用于解析 EDI 文档的结构描述文件的用途。
+本视频介绍 DocBits 用于解析 EDI 文档的结构描述文件的用途。
 
 {% embed url="https://youtu.be/_U6yyYFMo84" %}
 
 **相关指南**:\
-如需查看详细的操作步骤和编辑说明，请参阅[**结构描述文件指南**](edi-structure-descriptor-file-guide/)
+如需查看详细的操作步骤和编辑说明，请参阅[**结构描述文件指南**](edi-structure-descriptor-file-guide/README.md)
 
 ## **使用转换文件**
 
-&#x20;本视频演示转换文件如何定义规则，以便在 DocBits 中将 EDI 数据转换为所需的输出格式。
+本视频演示转换文件如何定义规则，以便在 DocBits 中将 EDI 数据转换为所需的输出格式。
 
 {% embed url="https://www.youtube.com/watch?v=x7ZNkx13D5I" %}
 
@@ -22,7 +22,7 @@
 
 ## **探索预览功能**
 
-&#x20;本视频展示 DocBits 中的预览功能如何帮助您查看已处理的 EDI 数据。
+本视频展示 DocBits 中的预览功能如何帮助您查看已处理的 EDI 数据。
 
 {% embed url="https://youtu.be/9ioes44TAWs" %}
 
@@ -31,7 +31,7 @@
 
 ## **将信息映射到抬头字段**
 
-&#x20;本视频详细介绍如何将 EDI 文档中的特定数据元素映射到 DocBits 中对应的抬头字段。
+本视频详细介绍如何将 EDI 文档中的特定数据元素映射到 DocBits 中对应的抬头字段。
 
 {% embed url="https://youtu.be/9xcXZY73GmE" %}
 

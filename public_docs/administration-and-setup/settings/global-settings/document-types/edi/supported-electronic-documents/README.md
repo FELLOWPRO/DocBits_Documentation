@@ -75,7 +75,7 @@ The table links to the guide of each country or region and to one international 
 | [Brazil](brazil.md)                             | Brazil has NF-e, NFC-e, CT-e, NFS-e and SPED NFS-e entries. NFS-e includes versions 1.00 and 2.00 to 2.04; SPED includes 1.00.02 and 1.01. |
 | [Chile](chile.md)                               | Chile DTE has invoice, credit-note and despatch-guide entries. |
 | [Colombia](colombia.md)                         | Colombia Factura Electronica and Documento Soporte have separate entries. |
-| [Costa Rica](costa-rica.md)                     | No Costa Rica-specific format entry is configured at present. |
+| Costa Rica                                      | No Costa Rica-specific format entry is configured at present. Current built-in processing is not confirmed: ask support to verify the deployed mapping and test a representative source file before rollout. |
 | [Ecuador](ecuador.md)                           | Ecuador SRI has generic, 1.0.0, 1.1.0, 2.0.0 and 2.1.0 entries. Withholding is a separate document type. |
 | [Mexico](mexico.md)                             | Mexico CFDI 3.3 and 4.0 have separate entries. |
 | [Paraguay](paraguay.md)                         | Paraguay DTE, SIFEN and SIFEN 150 are configured labels. |
@@ -92,6 +92,14 @@ The table links to the guide of each country or region and to one international 
 A harmonized CII Guideline ID can identify a family and profile while sharing the same 1p0 marker across several releases. Factur-X XMP Version 1.0 is a schema marker, not a publication such as 1.08 or 1.09. ZUGFeRD XMP can declare its version. When authoritative metadata is absent, keep the generic family result and confirm the original file with the sender.
 
 MINIMUM and BASIC WL can omit line-item information needed downstream. BASIC, EN16931/COMFORT and EXTENDED offer different data coverage. A more extensive profile can carry fields that your extraction mapping does not use. Check required fields with actual examples.
+
+## Read the component matrix on country pages
+
+Each country guide lists exact format labels, the document type they apply to, and which configuration components exist:
+
+* **C** = classification (recognizes the file as this format), **T** = Transformation, **P** = Preview, **E** = Extraction Paths.
+* A dash means the check did not report a dedicated component for this exact format and document type. It does not rule out a shared or fallback mapping. Verify the effective mapping with a representative file before relying on it.
+* The document type is the lookup key for the rule (for example `INVOICE` or `CREDIT_NOTE`). It does not guarantee the final stored invoice type: a transformation can classify a credit note through an `INVOICE` mapping.
 
 ## Check a format in your organization
 

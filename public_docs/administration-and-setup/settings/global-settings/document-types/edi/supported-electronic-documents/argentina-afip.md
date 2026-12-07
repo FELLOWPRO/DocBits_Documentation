@@ -5,7 +5,7 @@ description: ARGENTINA AFIP electronic document support in DocBits
 # 🇦🇷 ARGENTINA AFIP
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Argentina](argentina.md). The credit-note classification entry has no dedicated extraction bundle in the inspected status. Verify the effective mapping and test a real credit-note sample.
+Check the country guide for version limits, effective configuration and the country explainer. [Argentina](argentina.md). A credit-note classification entry exists, but it has no dedicated extraction bundle. Verify the effective mapping and test with a real credit-note sample.
 {% endhint %}
 
 | Property             | Value                                                                      |
@@ -16,7 +16,7 @@ Check the country guide for version limits, effective configuration and the coun
 | **Standard**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Locale**           | `es_AR`                                                                    |
 
-The ARGENTINA AFIP standard is the Argentine federal tax authority's (AFIP) electronic invoice format. Documents are identified by `<tipoComprobante>` — e.g. type `001` = Factura A. Each invoice includes a CAE (Código de Autorización Electrónica) number and barcode for AFIP validation.
+The ARGENTINA AFIP standard is the Argentine federal tax authority's (AFIP) electronic invoice format. Documents are identified by `<tipoComprobante>` — e.g. type `001` = Factura A. Each invoice includes a CAE (Código de Autorización Electrónica) number and barcode for AFIP validation. This page covers only type `001` (Factura A); all other comprobante types are covered by [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Support Status
 

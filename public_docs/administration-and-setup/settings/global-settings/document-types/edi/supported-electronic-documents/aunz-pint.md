@@ -20,6 +20,8 @@ AUNZ PINT is the Australian/New Zealand implementation of the Peppol Internation
 
 ## Support Status
 
+Status as of the October 2026 configuration check.
+
 | Component        | Status      |
 | ---------------- | ----------- |
 | Preview          | ✅ Supported |

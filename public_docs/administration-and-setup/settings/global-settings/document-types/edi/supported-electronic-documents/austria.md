@@ -40,5 +40,3 @@ Keep the original XML (or the PDF with its embedded XML) and read the declared v
 ## Related format reference
 
 * [🇦🇹 AUSTRIA EBINTERFACE](austria-ebinterface.md)
-* [🇦🇹 AUSTRIA EBINTERFACE 6.0](austria-ebinterface-6-0.md)
-* [🇦🇹 AUSTRIA EBINTERFACE 6.1](austria-ebinterface-6-1.md)

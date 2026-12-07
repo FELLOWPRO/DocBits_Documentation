@@ -16,7 +16,7 @@ Check the country guide for version limits, effective configuration and the coun
 | **Standard**         | PINT A-NZ Self-Billing  |
 | **Locale**           | `en_AU`                 |
 
-AUNZ PINT Self-Billing is the self-billing variant of the A-NZ Peppol International invoice model. In self-billing scenarios, the buyer creates the invoice on behalf of the supplier. This document type follows the same PINT A-NZ structure but with reversed party roles — the `AccountingCustomerParty` becomes the invoicing party and the `AccountingSupplierParty` is the party being billed.
+Use this format when the buyer issues the invoice on behalf of the supplier. AUNZ PINT Self-Billing is the self-billing variant of the A-NZ Peppol International invoice model. In self-billing scenarios, the buyer creates the invoice on behalf of the supplier. This document type follows the same PINT A-NZ structure but with reversed party roles — the `AccountingCustomerParty` becomes the invoicing party and the `AccountingSupplierParty` is the party being billed.
 
 ## Support Status
 
@@ -28,7 +28,7 @@ AUNZ PINT Self-Billing is the self-billing variant of the A-NZ Peppol Internatio
 
 ## Default Preview
 
-<figure><img src="../../../../../../.gitbook/assets/aunz-pint-preview.png" alt="AUNZ PINT Self-Billing invoice preview in DocBits"><figcaption><p>Default DocBits preview for an AUNZ PINT Self-Billing invoice</p></figcaption></figure>
+The preview layout is the same as for [AUNZ PINT](aunz-pint.md#default-preview); only the party roles differ.
 
 ## Field Mapping
 

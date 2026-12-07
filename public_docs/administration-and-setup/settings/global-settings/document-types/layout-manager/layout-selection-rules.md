@@ -16,7 +16,7 @@ Pochodzenie nadal jest dostępne — jako jeden z wielu warunków. Reguła może
 
 | Wymaganie                                                           | Klasyczne układy oparte na pochodzeniu      | Z regułami wyboru                                                                     |
 | ------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Faktury jednego dostawcy wymagają dodatkowych pól (projekt, numer celny) | niemożliwe bez nowego pochodzenia       | reguła *Supplier ID is 20723* → układ „Faktura z polami projektu”                     |
+| Faktury jednego dostawcy wymagają dodatkowych pól (projekt, numer celny) | niemożliwe bez nowego pochodzenia       | reguła *Supplier ID is 10020* → układ „Faktura z polami projektu”                     |
 | Dokumenty DE, AT i CH powinny wyglądać tak samo                     | trzy kopie tego samego układu do utrzymania | jeden układ, jedna reguła na pochodzenie (lub grupa ANY) wskazująca na niego          |
 | E-faktury wymagają prostszego ekranu niż skanowane pliki PDF         | niemożliwe                                  | reguła *Extraction Method is ELECTRONIC\_DOCUMENT* → układ „E-faktura”                |
 | Faktury o wysokiej wartości wymagają więcej pól na ekranie Approval  | niemożliwe                                  | reguła Approval *Total Amount greater than 10000* → układ „Akceptacja wysokich kwot”  |
@@ -33,7 +33,7 @@ Układy oparte na regułach włącza się **dla każdego typu dokumentu** osobno
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="Sekcja Manage Layouts w dodatkowych ustawieniach typu dokumentu, z podtytułem Enable Layout Management, z włączonym przełącznikiem Manage Layouts."><figcaption><p>Przełącznik Manage Layouts w dodatkowych ustawieniach typu dokumentu</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
-Link **Layouts** na karcie typu dokumentu otwiera teraz **Layouts & Selection Rules**.
+Link **Layouts** na karcie typu dokumentu zawsze otwiera **Layouts & Selection Rules**. Przełącznik zmienia to, jak wybierany jest układ i jak się otwiera: przy włączonym **Manage Layouts** [reguły wyboru](#jak-wybierany-jest-uklad) wybierają układ, a układy otwierają się w kreatorze opartym na regułach; przy wyłączonym strona pokazuje tylko układy, otwierają się one w kreatorze opartym na pochodzeniu ([Układy według pochodzenia](../../../../setup/document-types/origin-layouts.md)), a układ wybiera pochodzenie dokumentu. Zakładka **Selection rules** pozostaje widoczna w obu przypadkach.
 
 ### Co się dzieje po włączeniu
 
@@ -47,7 +47,7 @@ DocBits przekształca istniejące układy oparte na pochodzeniu w reguły — je
 
 Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy dokument otrzymuje więc dokładnie ten układ, który otrzymywał wcześniej. Zachowanie zmienia się dopiero wtedy, gdy dodasz lub zmienisz reguły.
 
-**Wyłączenie** funkcji natychmiast przywraca dla typu dokumentu wybór oparty na pochodzeniu. Reguły są zachowane, ale nieużywane, i zaczynają działać ponownie po ponownym włączeniu przełącznika.
+**Wyłączenie** funkcji natychmiast przywraca dla typu dokumentu wybór oparty na pochodzeniu. Reguły są zachowane, ale nieużywane, i zaczynają działać ponownie po ponownym włączeniu przełącznika. Przełącznik może zmienić tylko administrator organizacji.
 
 ## Ekran Layouts & Selection Rules
 
@@ -56,7 +56,7 @@ Nic nie jest usuwane ani zmieniane w samych układach. Zaraz po aktywacji każdy
 
 * **Layouts / Selection rules** (w nagłówku strony) przełączają między listą układów a listą reguł. Liczby pokazują, ile ich jest.
 * **Field Validation / Approval / Reject / Review** przełączają **ekran**. Każdy ekran ma własne układy, własne reguły i własny układ domyślny — reguła Approval nigdy nie zmienia ekranu Field Validation.
-* Na zakładce **Layouts** możesz tworzyć, edytować, klonować i usuwać układy. Każda karta pokazuje, czy jakaś reguła używa układu („Not targeted by rules”, gdy żadna go nie używa). Filtruj za pomocą **All / My layouts / System**; układy systemowe są dostarczane z DocBits i można je przeglądać oraz klonować, ale nie zmieniać.
+* Na zakładce **Layouts** możesz tworzyć, edytować, klonować i usuwać układy. Każda karta pokazuje, czy jakaś reguła używa układu („Not targeted by rules”, gdy żadna go nie używa). Filtruj za pomocą **All / My layouts / System**; układy systemowe są dostarczane z DocBits i można je przeglądać oraz klonować, ale nie zmieniać ani usuwać. Klon otrzymuje sugerowaną nazwę układu z dopiskiem **(Clone)**, z numerem, jeśli nazwa jest zajęta. Układu, na który nadal wskazuje reguła, nie można usunąć.
 
 {% hint style="info" %}
 Pierwsza i druga akceptacja współdzielą układy i reguły **Approval**. Aby nadać drugiemu etapowi akceptacji własny ekran, dodaj regułę Approval z warunkiem *Document Status is Pending second approval* — zobacz [przykład](layout-selection-rules.md#different-screens-for-first-and-second-approval).
@@ -78,7 +78,7 @@ Reguły ekranu **Field Validation**:
 
 | Priorytet | Reguła                | Warunek                                     | Układ                          |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
-| 5        | Faktury Behaelterbau  | *Supplier ID is HP0000278*                  | Faktura z polami projektu      |
+| 5        | Faktury projektowe     | *Supplier ID is 10020*                  | Faktura z polami projektu      |
 | 10       | E-faktury             | *Extraction Method is ELECTRONIC\_DOCUMENT* | E-faktura                      |
 | 2020     | Layout for DE         | *Document Origin is DE*                     | Field Validation Layout (DE)   |
 | —        | Układ domyślny        | —                                           | Field Validation Layout (Base) |
@@ -87,7 +87,7 @@ Jaki układ otrzymuje każdy dokument:
 
 | Dokument | Dostawca  | Ekstrakcja  | Pochodzenie | Układ                          | Dlaczego                                              |
 | -------- | --------- | ----------- | ----------- | ------------------------------ | ----------------------------------------------------- |
-| 1        | HP0000278 | e-faktura   | DE          | Faktura z polami projektu      | najpierw pasuje priorytet 5; kolejne reguły nie są sprawdzane |
+| 1        | 10020 | e-faktura   | DE          | Faktura z polami projektu      | najpierw pasuje priorytet 5; kolejne reguły nie są sprawdzane |
 | 2        | 10040     | e-faktura   | DE          | E-faktura                      | priorytet 5 nie pasuje, 10 pasuje                      |
 | 3        | 10040     | skanowany PDF | DE        | Field Validation Layout (DE)   | pasuje tylko reguła pochodzenia                       |
 | 4        | 10040     | skanowany PDF | US        | Field Validation Layout (Base) | żadna reguła nie pasuje → układ domyślny              |
@@ -111,8 +111,14 @@ Każdy wiersz pokazuje **priorytet** (pierwszy wiersz jest oznaczony **FIRST**),
 | Edycja reguły       | Kliknij wiersz                                                                      |
 | Zmiana kolejności    | Przeciągnij uchwyt po lewej stronie wiersza w górę lub w dół. Nowa kolejność jest zapisywana natychmiast. |
 | Wyłączenie reguły   | Przełącznik **Active**. Nieaktywne reguły są ignorowane.                                     |
-| Duplikowanie lub usuwanie | Menu **⋮** wiersza                                                              |
+| Edycja układu docelowego | **Edit layout** w wierszu lub w menu **⋮**                                     |
+| Duplikowanie, eksport lub usuwanie | Menu **⋮** wiersza (reguł systemowych nie można eksportować)            |
+| Eksport lub import reguł | **Export** i **Import** nad tabelą, zob. niżej                                 |
 | Wyszukiwanie reguły | **Search rules…**                                                                  |
+
+### Eksport i import reguł
+
+**Export** pozwala wybrać reguły do wyeksportowania i pobiera je jako plik JSON nazwany od typu dokumentu (na przykład `layout_selection_rules_INVOICE_20261111.json`). Reguły systemowe nie są oferowane. **Import** odczytuje taki plik, na przykład aby przenieść reguły do innej organizacji lub środowiska, i przed zapisaniem czegokolwiek pokazuje podgląd z regułami, które zostaną zaimportowane, pominięte lub zakończą się błędem. Jeśli reguła o tej samej nazwie już istnieje, wybierasz, jak ją potraktować: **skip** (pominąć, domyślnie) albo zaimportować pod nową nazwą. Po imporcie otwórz każdą nową regułę i sprawdź, czy jej układ docelowy jest tym, którego oczekujesz.
 
 Plakietka **źródła** informuje, skąd pochodzi reguła: reguły **System** są dostarczane z DocBits. Edycja takiej reguły tworzy kopię dla Twojej organizacji, oznaczoną jako **Customized**; oryginał pozostaje nienaruszony i można go przywrócić. Reguły, które tworzysz, mają źródło **Custom**.
 
@@ -137,7 +143,7 @@ Zdanie u góry podsumowuje regułę w trakcie jej budowania — „When doc.doc_
 
 | Ustawienie                          | Co robi                                                                                                           |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Rule Name**                       | Wyświetlana na liście reguł. Opisz przypadek biznesowy: „Behaelterbau invoices”, „E-invoices”, „High value approval”. |
+| **Rule Name**                       | Wyświetlana na liście reguł. Opisz przypadek biznesowy: „Project invoices”, „E-invoices”, „High value approval”. |
 | **Rule key**                        | Generowany z nazwy; pozostaje taki sam po zmianie nazwy reguły.                                                   |
 | **Document Type** / **Layout type** | Typ dokumentu i ekran, dla którego jest reguła. Przejmowane z miejsca, w którym kliknięto **New rule**.            |
 | **Priority**                        | Niższe numery są sprawdzane jako pierwsze. Zostawiaj odstępy (5, 10, 20 …), aby móc później wstawiać reguły.       |
@@ -159,14 +165,14 @@ Pozostaw krok pusty, aby dopasować każdy dokument przy tym priorytecie. Sposó
 
 Kliknij układ, który ma otrzymać dokument. Lista pokazuje Twoje własne układy oraz układy systemowe wybranego ekranu. Układu nie można usunąć, dopóki jakaś reguła nadal na niego wskazuje.
 
-### Podgląd na żywo · /resolve
+### Podgląd na żywo
 
 Panel po prawej stronie pokazuje, co reguła robi dla przykładowego dokumentu o wartościach z Twoich warunków:
 
 | Wiersz              | Znaczenie                                                                                             |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Sample document** | Wartości użyte w podglądzie, pobrane z Twoich warunków                                                |
-| **matched\_by**     | `rule`, jeśli dopasowała się reguła, w przeciwnym razie układ domyślny                                |
+| **matched\_by**     | Czy dopasowała się reguła (`rule`), czy używany jest układ domyślny                                  |
 | **Resolved layout** | Układ, który otrzymałby przykładowy dokument                                                          |
 | **Priority hit**    | Priorytet reguły, która się dopasowała                                                                |
 | **watched\_fields** | Pola, od których zależy wybór układu. Gdy użytkownik zmieni któreś z nich, układ jest wybierany ponownie. |
@@ -177,7 +183,7 @@ Kliknij **Create Rule** (lub **Save rule** podczas edycji), aby zapisać. **Canc
 
 ### Dodatkowe pola dla jednego dostawcy
 
-Ekran **Field Validation** · priorytet **5** · *Supplier ID is HP0000278* · cel *Faktura z polami projektu* (klon standardowego układu z dodatkowymi polami projektu i miejsca powstawania kosztów).
+Ekran **Field Validation** · priorytet **5** · *Supplier ID is 10020* · cel *Faktura z polami projektu* (klon standardowego układu z dodatkowymi polami projektu i miejsca powstawania kosztów).
 
 ### Jeden układ dla kilku krajów
 

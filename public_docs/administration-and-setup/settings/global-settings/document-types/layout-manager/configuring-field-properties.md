@@ -1,11 +1,59 @@
 # Konfigurowanie właściwości pól
 
-Otwórz istniejący układ w kreatorze i wybierz pole w podglądzie. Panel właściwości pokazuje opcje wybranego elementu.
+**Layout Builder** steruje tym, jak pole wygląda w układzie dokumentu: jego etykietą, szerokością i zachowaniem podczas edycji dokumentu. Jest oddzielny od [ustawień pól](../fields/configuring-field-properties-1.md) typu dokumentu, w których konfiguruje się wartości wymagane, walidację, OCR i dopasowanie.
 
-<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Właściwości pola w kreatorze układów."><figcaption><p>Właściwości pola w kreatorze układów.</p></figcaption></figure>
+Panel **Properties** po prawej stronie kreatora jest zawsze otwarty i podąża za tym, co zaznaczysz, więc możesz przechodzić przez układ i dostosowywać pole po polu, nie opuszczając ekranu.
 
-Sprawdź etykietę, nazwę techniczną, szerokość procentową i kolejność przechodzenia klawiszem Tab. Zależnie od elementu dostępne są również ustawienia tylko do odczytu, widoczności, położenia etykiety, wielu wierszy tekstu oraz uruchamiania przepływu lub skryptu przy zmianie wartości.
+## Wybierz pole, które chcesz zmienić
 
-W razie potrzeby wybierz model AI lub listę wartości. Długość i zabronione słowa dodają ograniczenia. Nazwy techniczne i skonfigurowane nazwy pochodzeń nie zmieniają się wraz z językiem interfejsu.
+1. Przejdź do **Ustawienia → Typy dokumentów** i wybierz **Layouts** na karcie typu dokumentu.
+2. Wybierz **Edit** przy układzie, który chcesz zmienić. Layout Builder otworzy się na karcie **Fields**.
+3. Zaznacz pole na obszarze roboczym albo wiersz na karcie **Structure** lub **Fields**. Pole zostanie podświetlone na obszarze roboczym, a panel **Properties** je pokaże: etykietę, a bezpośrednio pod nagłówkiem nazwę techniczną pola z ikoną kopiowania.
 
-Sprawdź podgląd po każdej zmianie. Zapisz zamierzone zmiany i przetestuj walidację na reprezentatywnych dokumentach. Reguły walidacji i progi rozpoznawania typu dokumentu ustawia się oddzielnie.
+<figure><img src="../../../../../.gitbook/assets/s150-image-146-pl.png" alt="Właściwości pola w kreatorze układów."><figcaption><p>Panel Properties pokazuje wybrane pole wraz z jego nazwą techniczną.</p></figcaption></figure>
+
+Przeczytaj nazwę techniczną pola, zanim zmienisz opcję. Dwa pola mogą mieć tę samą etykietę, na przykład dwa pola o nazwie **Delivery date**, i odróżnia je tylko nazwa techniczna.
+
+## Sekcje panelu Properties
+
+Panel grupuje opcje w zwijane sekcje. Wyświetlane są tylko sekcje, które dotyczą zaznaczonego elementu — element tekstowy nie ma na przykład sekcji **Behaviour**. Wybierz nagłówek sekcji, aby ją otworzyć lub zamknąć.
+
+| Sekcja | Opcje | Co zmienia |
+| --- | --- | --- |
+| **Display** | **Label**, **Field Name**, **Display Label On Left**, **Element Width in Percentage**, **Is Textarea** | Tekst wyświetlany dla pola, nazwę, pod jaką aplikacja je zapisuje, położenie etykiety, szerokość w wierszu oraz to, czy pole wejściowe przyjmuje wiele wierszy. |
+| **Behaviour** | **Readonly**, **Hidden**, **Tab index** | Czy pole można edytować, czy jest ukryte w tym układzie oraz jego pozycję przy poruszaniu się po formularzu klawiszem Tab. |
+| **Values & lists** | **Select AI modeltype**, **Select list of values**, **Field length**, **Banned keywords** | Z jakiego modelu AI i jakiej listy wartości może korzystać pole, maksymalną liczbę znaków oraz słowa, których pole nie może przyjmować. |
+| **Automation** | **Run workflow on change**, **Run script on Change** | Uruchamiają workflow lub skrypt, gdy tylko zmieni się wartość pola. Najpierw skonfiguruj workflow lub skrypt. |
+
+**Element Width in Percentage** przyjmuje liczbę; ustawienia wstępne **25**, **33**, **50**, **66**, **75** i **100** obok niej ustawiają ją jednym kliknięciem. Pole o wartości **50** wypełnia połowę swojego wiersza; dwa pola o wartości **50** mieszczą się obok siebie.
+
+**Banned keywords** przyjmuje listę rozdzieloną przecinkami, na przykład `_, *`. **Field length** ogranicza liczbę znaków, które przyjmuje pole.
+
+### Opcje zależne od elementu
+
+Niektóre opcje pojawiają się tylko dla określonych elementów:
+
+| Element | Opcja | Co robi |
+| --- | --- | --- |
+| Pole z włączoną opcją **Display Label On Left** | **Label Width in Percentage** | Część wiersza zajmowana przez etykietę, od 3 do 100. |
+| Pole tekstowe | **Enforce list of values** (po wybraniu listy wartości) | Akceptowane są tylko wartości z wybranej listy. |
+| Check Box | **Field group**, **Field threshold** | Grupa i próg, do których należy pole wyboru. |
+| Button | **Select Button Type** | Co robi przycisk. Przyciski w układach zatwierdzania mają też **Select Button Appearance**. |
+| Przycisk Save and go back to Dashboard | **Enforce validation** | Waliduje dokument, zanim przycisk go zapisze. |
+| Horizontal Separator | **Color**, **Size** | Kolor i grubość (od 1 do 10) linii. |
+| Extracted Tables | **Column Header Prefix** | Tekst umieszczany przed nagłówkami kolumn. |
+| Group | **Is Sticky Group**, **Is Hidden Group**, skrót grupy | Grupa przyklejona jest oznaczana jako przyklejony obszar ekranu walidacji. Grupa ukryta jest pomijana w układzie. Skrótem definiujesz kombinację klawiszy dla grupy; jeśli jest już używana, kreator to zgłosi, a **Shift+K** pokazuje istniejące skróty. |
+| Group | **Borders & spacing**: **Active Right Border**, **Active Bottom Border** | Które obramowania grupy są rysowane. |
+| Horizontal Separator | **Borders & spacing**: **Space From Top**, **Space From Bottom** | Odstęp nad linią i pod nią. |
+| Table Of Checkboxes, Extracted Table | Sekcja **Table** | Ustawienia wybranej tabeli, wiersza lub kolumny. |
+| Button | **Translation Key** | Tłumaczenie etykiety, zob. [Layout Builder](../../../../setup/document-types/layout-builder.md). |
+
+Jeśli pole jest oznaczone jako ukryte w [ustawieniach pól](../fields/configuring-field-properties-1.md), użytkownicy go nie widzą, nawet gdy jest częścią układu; panel **Properties** informuje o tym i oferuje przycisk **Make visible**.
+
+## Zapisz zmianę
+
+Każda zmiana jest od razu widoczna na obszarze roboczym i pozostaje niezapisana, dopóki nie wybierzesz **Save** w nagłówku kreatora. Pozostałe akcje nagłówka, w tym generowanie szablonów i szablony domyślne, opisuje [Zapisywanie i stosowanie zmian](save-and-apply-changes.md).
+
+Walidacja, OCR, dopasowanie i wartości wymagane nie są częścią tego panelu. Skonfiguruj je w ustawieniach pól typu dokumentu, opisanych w [Konfigurowanie właściwości pól](../fields/configuring-field-properties-1.md). Przegląd całego ekranu znajdziesz w [Poruszanie się po Layout Builderze](navigating-the-layout-manager.md).
+
+Nazwy techniczne pól i skonfigurowane nazwy pochodzeń nie są tłumaczone automatycznie. Zapisz tylko zamierzone zmiany i przetestuj powstały ekran walidacji na reprezentatywnych dokumentach. Informacje o progach walidacji i rozpoznawania typu dokumentu znajdziesz w [Ustawianie walidacji i wyniku dopasowania](../fields/setting-validation-and-match-score.md).

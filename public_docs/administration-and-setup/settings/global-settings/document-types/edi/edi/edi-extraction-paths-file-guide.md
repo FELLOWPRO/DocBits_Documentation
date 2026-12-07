@@ -8,7 +8,7 @@ La configuración **Extraction Paths** indica a DocBits dónde encontrar los val
 2. Abra **E-Doc** del tipo de documento que desea configurar. Las capturas siguientes muestran una **Orden de compra**; los pasos son los mismos para otros tipos de documento.
 3. Expanda el formato **EDI** y seleccione la tarjeta **Extraction paths** (tipo JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-format-en.png" alt="Vista anterior de la lista EDI con Extraction Paths marcado como JSON"><figcaption>EDI tiene pasos independientes de Transformation, Preview y Extraction Paths (vista anterior).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-es.png" alt="El formato EDI expandido en la administración de E-Doc con las tarjetas Transformación, Rutas de extracción y Vista previa unidas por flechas y el Descriptor de estructura debajo, cada una con Defecto y su tipo"><figcaption><p>Los tres pasos del formato EDI y el descriptor de estructura.</p></figcaption></figure>
 
 Si necesita cambiar otro componente EDI, utilice la guía correspondiente de [Transformation](edi-transformation-file-guide.md) o de [Preview](edi-preview-file-guide.md).
 
@@ -16,7 +16,7 @@ Si necesita cambiar otro componente EDI, utilice la guía correspondiente de [Tr
 
 La cabecera de la página de detalle muestra el formato y un desplegable de versiones; la insignia **Active** identifica la versión que está en uso. La asignación JSON está en el editor. **Format** ordena el JSON para facilitar su lectura; no activa ninguna versión.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-path-detail-en.png" alt="Detalle de Extraction Paths con la versión Active, el editor JSON y el botón Format"><figcaption>La asignación EDI activa de una orden de compra.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-es.png" alt="El paso Rutas de extracción del formato EDI en la pestaña Código, con el desplegable de versiones (v3 Activo), el botón Editar, el campo Documento de ejemplo y la asignación JSON"><figcaption><p>La asignación EDI activa de una orden de compra.</p></figcaption></figure>
 
 El JSON tiene dos partes principales:
 
@@ -31,7 +31,6 @@ Por ejemplo, la asignación de orden de compra mostrada incluye `"order_number":
 
 Seleccione un **Sample document** y haga clic en **Run all steps**. Compare los valores devueltos con el documento de origen.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Vista anterior del panel de prueba de Extraction Paths con un campo de ID de documento y el botón Test"><figcaption>Pruebe la asignación seleccionada con un documento EDI de ejemplo real antes de activar un borrador (vista anterior).</figcaption></figure>
 
 ¿Su propio documento no está en la lista de ejemplos? Pegue su ID o URL de documento en **Sample document**; abra el documento cargado en DocBits para copiar su ID. Para más información sobre estos archivos, consulte los [ajustes de EDI](README.md) y la [guía de vídeos EDI](edi-videos.md).
 

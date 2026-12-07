@@ -7,13 +7,13 @@ La configuración **TRANSFORMATION** convierte la entrada EDI en el XML estructu
 1. Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos** y abra **E-Doc** del tipo de documento que desea configurar.
 2. Expanda el formato **EDI**. Sus pasos se muestran como tarjetas de pipeline. Seleccione la tarjeta **Transformation** (tipo XSLT). Las capturas muestran un tipo de documento **Orden de compra**; los pasos son los mismos para otros tipos de documento.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-list-en.png" alt="Vista anterior de la lista de formatos EDI con TRANSFORMATION XSLT encima de PREVIEW y EXTRACTION PATHS"><figcaption>Elija el paso Transformation del formato EDI (vista anterior).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-es.png" alt="El formato EDI expandido en la administración de E-Doc con las tarjetas Transformación, Rutas de extracción y Vista previa unidas por flechas y el Descriptor de estructura debajo, cada una con Defecto y su tipo"><figcaption><p>Los tres pasos del formato EDI y el descriptor de estructura.</p></figcaption></figure>
 
 ## Leer la hoja de estilos y la versión
 
 La cabecera muestra el formato y un desplegable con sus versiones; **Active** marca la versión que está en uso. La hoja de estilos aparece en el editor. El ejemplo mostrado utiliza `xsl:value-of` para copiar valores como el número de pedido (`//BEG/BEG03`) y la fecha del pedido de la entrada EDI a una estructura XML `PURCHASE_ORDER`, con un `ORDER_LINE` por cada línea `PO1`. Una transformación de factura funciona igual, pero produce una estructura de factura. Su documento puede utilizar otras rutas EDI. **Format** ordena el código fuente para facilitar su lectura; no activa ninguna versión. Si edita un paso Default, DocBits crea primero la copia propia de su organización.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-detail-en.png" alt="Editor TRANSFORMATION XSLT con la versión activa y la asignación de la orden de compra"><figcaption>La transformación EDI activa de una orden de compra.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-transformation-code-20261207-es.png" alt="El paso Transformación del formato EDI en la pestaña Código, con el desplegable de versiones (v4 Activo), el botón Editar, el campo Documento de ejemplo y la hoja de estilos XSLT"><figcaption><p>La transformación EDI activa de una orden de compra en la pestaña Código.</p></figcaption></figure>
 
 **Edit** (o el lápiz del desplegable de versiones) crea un **borrador** para los cambios. Revise y pruebe el borrador antes de activarlo con su marca de verificación en el desplegable. Una versión activada sustituye a la versión que estaba activa. El icono de la papelera elimina un borrador no deseado; solo se ofrece para borradores inactivos cuando existe más de una versión.
 
@@ -21,7 +21,6 @@ La cabecera muestra el formato y un desplegable con sus versiones; **Active** ma
 
 Seleccione un **Sample document**, uno de los documentos más recientes de este formato o un ID o URL de documento pegado, y haga clic en **Run all steps**. Compruebe la salida devuelta con el documento original y los campos XML esperados.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-panel-en.png" alt="Vista anterior del panel de prueba de la transformación con un campo de ID de documento y el botón Test"><figcaption>Pruebe la transformación seleccionada con un documento EDI representativo (vista anterior).</figcaption></figure>
 
 Tras la transformación, DocBits utiliza las [Extraction Paths](edi-extraction-paths-file-guide.md) para asignar los valores del XML a los campos. El [archivo Preview](edi-preview-file-guide.md) controla la presentación legible. Consulte la [guía de vídeos EDI](edi-videos.md) para ver un recorrido.
 

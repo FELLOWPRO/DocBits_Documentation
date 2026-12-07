@@ -1,35 +1,20 @@
 # Doel en gebruik: modeltraining
 
-**Toepassing van deze richtlijnen:** dit zijn algemene aanbevelingen voor machinelearning. Beschikbare trainingsopties hangen af van de gebruikte DocBits-versie, configuratie en ondersteunde API of editor. Verwijzingen naar hyperparameters, modelarchitectuur, versleuteling of automatisering betekenen niet dat hiervoor in elke installatie een instelbare gebruikersinterface bestaat.
+Modeltraining verbetert hoe DocBits uw documenten herkent. U levert voorbeeld-PDF-documenten van een documenttype aan, start de training, en DocBits gebruikt ze om voor nieuwe documenten te bepalen bij welk documenttype en welke herkomst ze horen.
 
-Regelmatige modeltraining helpt een documentverwerkingssysteem effectief en nauwkeurig te blijven werken wanneer documentformaten en inhoud veranderen.
+## Wanneer trainen
 
-**Belangrijke redenen voor regelmatige modeltraining:**
+* Nieuwe leveranciers of lay-outs worden als het verkeerde documenttype geclassificeerd.
+* U hebt een documenttype toegevoegd en wilt dat DocBits het automatisch herkent.
+* Bij veel documenten van één documenttype moet het type handmatig worden gecorrigeerd.
 
-**Aanpassen aan nieuwe formaten:**
+Training is niet voor elke wijziging nodig. Ontbrekende of onjuiste veldwaarden worden afgehandeld door [veldinstellingen](../fields/README.md), [scripts](../script/README.md) of de configuratie van tabellen en extractie, niet door modeltraining.
 
-* Documenten worden in uiteenlopende formaten gemaakt, zoals PDF, Word en Excel.
-* Nieuwe versies van deze formaten kunnen extra functies of opmaakwijzigingen bevatten die het verwerkingssysteem zonder een bijbehorende update mogelijk niet herkent.
-* Regelmatige modeltraining kan het systeem helpen zich aan nieuwe formaten aan te passen voor een soepele verwerking.
+## Wat het wijzigt en waarop u moet letten
 
-**Aanpassen aan veranderende inhoud:**
+* DocBits traint ook elk uur automatisch opnieuw, onder meer met geëxporteerde en handmatig gecorrigeerde documenten. Met een klik op **Train model** werkt een wijziging alleen eerder.
+* Training wijzigt het model van uw hele organisatie, niet alleen van één documenttype, en geldt alleen voor nieuwe documenten. Al geclassificeerde documenten veranderen niet. Er is geen terugdraaien of geschiedenis van modelversies.
+* Na de training worden nieuwe documenten met het bijgewerkte model geclassificeerd. Controleer daarna enkele documenten van uw belangrijkste documenttypen, want een gewijzigd model kan ook beïnvloeden hoe andere documenten worden herkend.
+* Maak en test wijzigingen in een klantomgeving eerst in een testorganisatie voordat u in productie traint.
 
-* De inhoud van documenten kan veranderen door aangepaste bedrijfsprocessen, gewijzigd beleid of nieuwe sectornormen.
-* Regelmatige training helpt het systeem zich hieraan aan te passen en nauwkeurige resultaten te blijven leveren.
-
-**Nauwkeurigheid verbeteren:**
-
-* Door met nieuwe gegevens te trainen, kunnen algoritmen en modellen voortdurend worden verbeterd voor nauwkeurigere documentverwerking.
-* Dit is vooral belangrijk wanneer precisie en betrouwbaarheid essentieel zijn, bijvoorbeeld bij financiële documenten of medische dossiers.
-
-**Uitzonderingen verwerken:**
-
-* Regelmatige modeltraining helpt het systeem uitzonderingen en grensgevallen beter te herkennen en te verwerken.
-* Dit kan fouten verminderen en de algehele systeemprestaties verbeteren.
-
-**Naleving ondersteunen:**
-
-* In sectoren met strenge nalevingsvereisten moet het documentverwerkingssysteem actueel blijven om aan wettelijke eisen te voldoen.
-* Regelmatige training en modelupdates kunnen helpen het systeem op de actuele normen af te stemmen.
-
-Regelmatige modeltraining is een belangrijk onderdeel van een effectief en betrouwbaar documentverwerkingssysteem. Het helpt het systeem zich aan veranderende vereisten aan te passen en nauwkeurige resultaten te leveren, wat de efficiëntie en productiviteit verbetert.
+Volgende stappen: [Voorbeelddocumenten importeren](import-data-model-training.md), [Trainingsgegevens beheren](manage-training-data.md), [Het model testen](testing-the-model.md).

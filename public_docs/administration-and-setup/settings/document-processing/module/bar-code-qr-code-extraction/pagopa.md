@@ -1,24 +1,23 @@
 # PagoPA
 
+{% hint style="info" %}
+Deze pagina is een naslag van de geëxtraheerde veldnamen, die in de API-respons van het document worden teruggegeven. Ze is vooral nuttig voor integratiepartners en voor het koppelen van velden in exports en validatie.
+{% endhint %}
+
 ## Overzicht
 
 **PagoPA** is de QR-betalingsstandaard van de Italiaanse overheid. Elke factuur uitgegeven door een Italiaans PA-orgaan (gemeenten, universiteiten, gezondheidszorg, belastingautoriteiten) draagt een PagoPA QR-code. DocBits decodeert de payload en retourneert de vier verplichte betalingsvelden in de API-respons van het document.
 
 ### Functieoverzicht
 
-PagoPA-payloads zijn compact en strikt gestructureerd: precies **vijf door pipes gescheiden velden** op één regel. Bedragen worden gecodeerd in **centen** (integer) en automatisch door de extractor geconverteerd naar euro-decimalen. De voorloopnullen van de `codice_avviso` (18-cijferig betalingsbericht) blijven bewaard — deze mag nooit als integer worden geparseerd, omdat het een identificatie met vaste breedte is.
-
-#### Belangrijkste Voordelen
-
-* **Verplichte dekking** voor Italiaanse PA-facturen: `codice_avviso` en het fiscale code van de crediteur worden in benoemde velden geëxtraheerd.
-* **Veilige numerieke afhandeling**: de 18-cijferige `codice_avviso` behoudt de voorloopnullen; het bedrag in centen wordt ook als euro-float blootgesteld.
+PagoPA-payloads zijn compact en strikt gestructureerd: precies **zes door pipes gescheiden segmenten** op één regel (de twee prefixsegmenten `PAGOPA|002` gevolgd door vier gegevensvelden). Bedragen worden gecodeerd in **centen** (integer) en automatisch door de extractor geconverteerd naar euro-decimalen. De voorloopnullen van de `codice_avviso` (18-cijferig betalingsbericht) blijven bewaard — deze mag nooit als integer worden geparseerd, omdat het een identificatie met vaste breedte is.
 
 ***
 
 ### Detectie
 
 - Magische prefix: `PAGOPA|002|`
-- Precies **5 door pipes gescheiden velden** na de prefix: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
+- Precies **vier gegevensvelden** na de prefix `PAGOPA|002|`: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
 - **Alleen EUR** — geen andere valuta is geldig volgens de specificatie
 
 ### Geëxtraheerde Velden
@@ -44,17 +43,6 @@ Alle velden gebruiken de prefix `pagopa_`:
 }
 ```
 
-***
+### Activeren
 
-### Hoe de Functie In te Schakelen
-
-Parsing van PagoPA wordt afgedekt door de algemene **Barcode / QR-Code Extractie** schakelaar — er is geen standaardspecifieke configuratie nodig.
-
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   * Gebruik de schuifregelaar om deze in te schakelen.
-
-Voor de volledige lijst van Betalings-QR-code standaarden, zie de [Overzichtspagina](./README.md).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).

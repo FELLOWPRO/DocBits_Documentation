@@ -1,23 +1,44 @@
 # Transformatiebestand en mapping
 
-## 1. **Doel**
+## Doel
 
-Dit bestand haalt gegevens uit een PEPPOL BIS Billing 3.0-XML-bestand, verwerkt ze en slaat relevante informatie in een opgegeven formaat op. Het extraheert belangrijke velden voor verdere verwerking of integratie in DocBits.
+De Transformation leest een XML-bestand van PEPPOL BIS Billing 3.0, haalt de factuurgegevens, leveranciersinformatie, bedragen en datums eruit en slaat ze op in een gestructureerde XML-boom. De Extraction Paths en de Preview gebruiken deze boom daarna. Deze pagina toont welk bronelement waar terechtkomt en hoe u het Transformation-bestand herstelt of wijzigt.
 
-## 2. **Overzicht**
+## Overzicht
 
-* **Bronbestand**: de invoer is een PEPPOL-XML-bestand volgens de norm PEPPOL BIS Billing 3.0.
-* **Extractieproces**: het bestand leest en ontleedt de invoer en extraheert belangrijke elementen, zoals factuurgegevens, leveranciersinformatie, bedragen en datums.
-* **Uitvoer**: de geëxtraheerde gegevens worden gestructureerd opgeslagen in een ander XML-bestand.
+* **Bronbestand:** de invoer is een PEPPOL-XML-bestand volgens de norm PEPPOL BIS Billing 3.0.
+* **Extractieproces:** de Transformation voert een reeks stappen uit om belangrijke elementen te lezen, te ontleden en te extraheren, zoals factuurgegevens, leveranciersinformatie, bedragen en datums.
+* **Uitvoer:** de geëxtraheerde gegevens worden gestructureerd opgeslagen in een ander XML-bestand.
 
-## **3. Het PEPPOL-XML-transformatiebestand downloaden**
+## Wanneer wijzigen
 
-* Voorbeeld: _dit bestand bevat de PEPPOL-XML-transformatielogica om gegevens te extraheren en in een ander XML-bestand op te slaan._
-* Download deze reserveversie als uw huidige bestand problemen veroorzaakt of onbruikbaar is geworden, om de transformatiefunctie te herstellen.
+De standaard Transformation dekt de gebruikelijke Peppol-factuur. Wijzig hem alleen als een waarde die u nodig hebt niet wordt geëxtraheerd, of uit het verkeerde element wordt gehaald. Zonder wijziging hoeft u op deze pagina niets te doen.
+
+## De Transformation openen
+
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen → Invoice → E-Doc**.
+2. Open het formaat **PEPPOL BIS 3.0** en selecteer **Transformation**.
+
+## De Transformation wijzigen of herstellen
+
+1. Maak een concept met het **potloodpictogram** bij de actieve versie. De actieve versie blijft ongewijzigd.
+2. Bewerk het concept, of vervang de inhoud ervan door het standaardbestand uit de onderstaande download.
+3. Test het concept met het testpaneel **Preview** en een representatieve Peppol-factuur. Controleer de belangrijkste velden (factuurnummer, bedragen, belasting, leverancier).
+4. Activeer het concept met het **vinkje**.
+
+{% hint style="warning" %}
+Na activering geldt de Transformation voor alle toekomstige Peppol-facturen van uw organisatie. Als u elementen in de Transformation hernoemt of toevoegt, werk dan ook de Extraction Paths en de Preview bij naar de nieuwe elementnamen, anders blijven velden leeg.
+{% endhint %}
+
+## Het standaard Transformation-bestand downloaden
+
+Dit bestand bevat de PEPPOL-XML-transformatielogica om de gegevens te extraheren en in een ander XML-bestand op te slaan. Als uw huidige bestand problemen veroorzaakt of onbruikbaar wordt, download dan deze reserveversie en gebruik die als inhoud van een nieuw concept (zie hierboven) om het standaardgedrag te herstellen.
 
 {% file src="../../../../../../.gitbook/assets/Transformation.xslt" %}
 
-#### De mapping:
+## Mapping
+
+De onderstaande lijsten tonen per bronelement het doel in de gestructureerde XML en of het element meermaals kan voorkomen.
 
 <details>
 

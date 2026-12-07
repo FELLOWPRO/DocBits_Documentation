@@ -1,46 +1,48 @@
 # Verloop van documenten
 
-## Twee bewaarregels in plaats van een algemene verwijderingstermijn
+**Verloop van documenten** (Documents Expiry) bepaalt hoe lang DocBits uw documenten bewaart. Na de periode die u kiest, verwijdert DocBits de documenten automatisch. De instellingen gelden voor de hele organisatie en alleen beheerders kunnen ze wijzigen. Gebruik ze om aan uw eigen bewaarregels en eisen voor gegevensbescherming te voldoen en om de hoeveelheid opgeslagen gegevens beheersbaar te houden.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-nl-20261028.png" alt="Verlopen en verwijderen van documenten: Bekijk twee bewaarinstellingen afzonderlijk."><figcaption><p>Bekijk twee bewaarinstellingen afzonderlijk. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het daadwerkelijke gedrag.</p></figcaption></figure>
+{% hint style="warning" %}
+Het verwijderen gebeurt automatisch en geldt voor elk document dat ouder is dan de gekozen periode. Het geldt ook **met terugwerkende kracht**: wanneer u een periode opslaat, worden documenten die al ouder zijn dan die periode verwijderd bij de volgende run van de opschoning, die binnen enkele minuten volgt en geen voorafgaande waarschuwing geeft. Bij **Delete document after** geldt dit ook voor documenten die nog in behandeling zijn, bijvoorbeeld in controle, in goedkeuring of in afwachting van export.
 
-Bij het verlopen van documenten wordt onderscheid gemaakt tussen de algemene bewaring van documenten en de bewaring van voltooide documenten. Controleer beide instellingen samen met de vereisten van uw proces en het beoogde doelarchief.
+De verwijderde documenten worden als verwijderd gemarkeerd (soft delete). De applicatie biedt geen mogelijkheid om ze te herstellen. Stem de periodes af met de afdelingen die de documenten nodig hebben en zorg ervoor dat de geëxporteerde kopie in uw ERP of archief volledig is voordat documenten verlopen.
+{% endhint %}
 
-| Instelling | Wat u moet verduidelijken |
+## Waar vindt u het
+
+**Settings → Document Processing → Documents Expiry**. De pagina heet **General Document Settings** en bevat één inklapbare kaart, **Documents Expiry**, die standaard geopend is. De pagina is alleen beschikbaar voor beheerders.
+
+Er is geen knop **Save**. Wanneer u een vervolgkeuzelijst wijzigt, wordt de waarde direct opgeslagen en verschijnt de melding *Saved Successfully!*.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Instellingen voor het verlopen van documenten"><figcaption><p>De twee bewaarinstellingen van Verloop van documenten.</p></figcaption></figure>
+
+## De twee instellingen
+
+| Instelling | Geldt voor |
 | --- | --- |
-| **Delete document after** | Welke documentretentiewaarde is daadwerkelijk effectief in uw organisatie? |
-| **Delete finished document after** | Welke waarde geldt voor voltooide, volledig verwerkte en geëxporteerde documenten. |
-| **Default** | Welke systeemstandaard is opgeslagen in uw implementatie. De naam alleen geeft niet de duur aan. |
+| **Delete document after** | Documenten in het algemeen, in elke status. |
+| **Delete finished document after** | Documenten die klaar zijn: die met de status geclassificeerd, fout, exportfout, e-factuurvalidatie mislukt of voltooid. Documenten met de status **geëxporteerd** vallen **niet** onder deze instelling. |
 
-Het diagram is **geen tijdlijn op schaal**. Er wordt niet gespecificeerd wat de technische start van de bewaartermijn is, noch welke instelling voorrang heeft. Met een dropdown-waarde alleen wordt geen verwijderingstijd tot op de seconde nauwkeurig vastgesteld. Voor een betrouwbare planning moet u ook bevestigen hoe vaak de opschoning wordt uitgevoerd.
+Beide periodes lopen vanaf het **uploaden** van het document, niet vanaf de laatste wijziging of de voltooiing. De twee instellingen zijn onafhankelijk van elkaar: als beide zijn ingesteld, wordt een voltooid document verwijderd zodra het ouder is dan de kortste van de twee periodes.
 
-### Afzonderlijke export, retentie en back-ups
+Gebruik de tweede instelling als voltooide documenten eerder moeten worden verwijderd dan documenten die nog in behandeling zijn. Kies voor elke instelling een periode in de vervolgkeuzelijst:
 
-Een succesvolle export bewijst niet dat de DocBits-kopie al is verwijderd. Omgekeerd verwijdert het verwijderen van een document in DocBits niet een onafhankelijk opgeslagen ERP of archiefkopie. Voor back-ups kunnen afzonderlijke bewaarregels gelden; het verwijderen van een document uit het livesysteem bewijst niet dat elke back-upkopie tegelijkertijd is verwijderd.
-
-Controleer de deadlines voordat u wijzigingen doorvoert en maak afspraken over het doelarchief en de afhandeling van back-ups. In het [Gegevensopslag, retentie en verwijdering](../../../security/data-storage-and-retention.md)-overzicht worden de verschillen uitgelegd tussen documenten, OCR tussenbestanden, logs en back-ups.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Instellingen voor het verlopen van documenten"><figcaption><p>Instellingen voor het verlopen van documenten</p></figcaption></figure>
-
-Onder Documentverwerking → Documenten verlopen, configureert u het bewaren van documenten. Controleer de effectieve instellingen, het doelarchief en het verwijderingsbereik voor uw organisatie voordat u deze wijzigt.
-
-Twee instellingen bepalen de automatische verwijdering:
-
-| Instelling | Wat het bepaalt |
-|------------|-----------------|
-| **Document verwijderen na** | Hoe lang een verwerkt document wordt bewaard voordat het automatisch wordt verwijderd. |
-| **Voltooid document verwijderen na** | Hoe lang een voltooid (volledig verwerkt en geëxporteerd) document wordt bewaard voordat het automatisch wordt verwijderd. |
-
-Voor elke instelling kiest u een periode in de vervolgkeuzelijst:
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Beschikbare bewaarperiodes"><figcaption><p>Beschikbare bewaarperiodes</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opties voor het verlopen van documenten"><figcaption><p>De beschikbare bewaarperiodes.</p></figcaption></figure>
 
 | Optie | Betekenis |
-|-------|-----------|
-| **Standaard** | De standaard bewaarperiode van het systeem gebruiken (geen aangepaste overschrijving). |
-| **48 uur** | Expliciete retentiewaarde van 48 uur; bevestig de start van de periode en het opruimschema afzonderlijk. |
-| **1 week** | Expliciete retentiewaarde van één week. |
-| **2 weken** | Expliciete retentiewaarde van twee weken. |
-| **4 weken** | Expliciete retentiewaarde van vier weken. |
+| --- | --- |
+| *(leeg)* | Geen automatische verwijdering door deze instelling. |
+| **Standaard** | Geen automatische verwijdering door deze instelling. |
+| **48 uur** | Documenten worden na 48 uur verwijderd. |
+| **1 week** | Documenten worden na één week verwijderd. |
+| **2 weken** | Documenten worden na twee weken verwijderd. |
+| **4 weken** | Documenten worden na vier weken verwijderd. |
 
-Deze instellingen ondersteunen het gepland bewaren van documenten. Ze vervangen niet het bevestigen van de effectieve bewaartermijnen, het doelarchief en de behandeling van back-ups voor uw organisatie.
+## Waar u rekening mee moet houden
+
+* **Export is geen bewaring.** Een geslaagde export betekent niet dat het document in DocBits al is verwijderd. Het verwijderen van een document in DocBits verwijdert de kopie in uw ERP of archief niet.
+* **Back-ups hebben hun eigen schema.** Het verwijderen van een document in DocBits verwijdert back-upkopieën niet op hetzelfde moment. Ze verlopen wanneer de bewaartermijn van de betreffende back-up eindigt.
+* **Andere gegevens volgen andere regels.** Tijdelijke OCR-bestanden, logs en back-ups worden niet door deze instelling beheerd. De pagina [Gegevensopslag, retentie en verwijdering](../../../security/data-storage-and-retention.md) legt de verschillen uit.
+* **De kortste periode is 48 uur.** De vervolgkeuzelijst biedt geen kortere periode.
+* **Controleer de effectieve waarden.** **Standaard** en de lege optie verwijderen zelf niets. Kies een van de periodes als documenten moeten worden verwijderd.
+* **Test eerst.** Kies eerst een lange periode en verkort die pas wanneer u zeker weet dat niemand de documenten nog nodig heeft.

@@ -18,7 +18,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard** | PINT A-NZ Self-Billing |
 | **Locale** | `en_AU` |
 
-AUNZ PINT Self-Billing is de self-billing-variant van het A-NZ Peppol International factuurmodel. Bij self-billing-scenario's maakt de koper de factuur namens de leverancier. Dit documenttype volgt dezelfde PINT A-NZ-structuur maar met omgekeerde partijrollen — de `AccountingCustomerParty` wordt de facturerende partij en de `AccountingSupplierParty` is de gefactureerde partij.
+Gebruik dit formaat wanneer de koper de factuur namens de leverancier uitgeeft. AUNZ PINT Self-Billing is de self-billing-variant van het A-NZ Peppol International factuurmodel. Bij self-billing-scenario's maakt de koper de factuur namens de leverancier. Dit documenttype volgt dezelfde PINT A-NZ-structuur maar met omgekeerde partijrollen — de `AccountingCustomerParty` wordt de facturerende partij en de `AccountingSupplierParty` is de gefactureerde partij.
 
 ## Ondersteuningsstatus
 
@@ -30,7 +30,7 @@ AUNZ PINT Self-Billing is de self-billing-variant van het A-NZ Peppol Internatio
 
 ## Standaard voorbeeld
 
-<figure><img src="../../../../../../.gitbook/assets/aunz-pint-preview.png" alt="AUNZ PINT Self-Billing factuur voorbeeld in DocBits"><figcaption><p>Standaard DocBits voorbeeld voor een AUNZ PINT Self-Billing factuur</p></figcaption></figure>
+De voorbeeldlay-out is dezelfde als bij [AUNZ PINT](aunz-pint.md#standaard-voorbeeld); alleen de partijrollen verschillen.
 
 ## Veldtoewijzing
 

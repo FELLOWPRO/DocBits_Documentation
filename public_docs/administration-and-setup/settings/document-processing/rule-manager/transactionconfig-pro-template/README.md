@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ beschrijft voorbeeldmappings voor facturen, debetnota’s en creditnota’s. Regelbeheer kan geconfigureerde `conflict_resolution`-regels en -expressies gebruiken om verwerkingsacties te bepalen. Deze documentatie toont niet aan dat een vooraf gedefinieerd sjabloon in uw omgeving is uitgerold.
 
-Veldmappings, transactietypen en procesbesluiten moeten voor de betreffende Infor M3/LN-integratie worden geconfigureerd. De voorbeelden lichten die configuratie toe; ze garanderen geen juiste resultaten, integratie zonder aanpassingen of naleving van internationale financiële normen.
+Veldmappings, transactietypen en procesbesluiten moeten voor de betreffende Infor ERP / SAP-integratie worden geconfigureerd. De voorbeelden lichten die configuratie toe; ze garanderen geen juiste resultaten, integratie zonder aanpassingen of naleving van internationale financiële normen.
 
 ### Configuratiegebieden
 
 * **Mapping:** Definieer bron- en doelvelden per transactietype en controleer de resulterende gegevens.
 * **Aanpassing:** Configureer de regels voor het bedrijfsproces en de goedkeuringen.
 * **Automatisering:** Automatiseer alleen besluiten die expliciet door actieve regels en expressies worden gedekt.
-* **Integratie:** Controleer de exportmapping en de vereisten van het Infor M3/LN-doelsysteem.
+* **Integratie:** Controleer de exportmapping en de vereisten van het Infor ERP / SAP-doelsysteem.
 * **Naleving:** Beoordeel boekhoudkundige en fiscale vereisten afzonderlijk; configuratie alleen garandeert geen wettelijke naleving.
 
 ## Voorbeelden van conflictoplossing
 
-Het volgende scenario is een voorbeeld van een geconfigureerde mapping en geen aantoonbaar uitgerold standaardsjabloon. De werkelijke uitvoer, bedragen, tekens en documenttypen hangen af van de actieve `conflict_resolution`-regels en -expressies, de exportmapping en de goedkeuringsbesluiten. Elke hieronder beschreven debet- of creditnota is afhankelijk van die configuratie; het voorbeeld garandeert geen automatische uitgifte of wettelijke naleving.
+De volgende gevallen zijn illustratieve geconfigureerde mappings en geen aantoonbaar uitgerold standaardsjabloon. De afzonderlijke casepagina's herhalen alleen de korte opmerking en verwijzen terug naar deze pagina. Gevallen die een afwijking goedkeuren, kunnen die anders mappen, bijvoorbeeld door de PO-prijs te behouden en het verschil als regelkosten te boeken (Gevallen 4, 5) of door de goedgekeurde factuurwaarden over te nemen (Gevallen 8b, 9b); welke van toepassing is, hangt van uw regels af. De werkelijke uitvoer, bedragen, tekens en documenttypen hangen af van de actieve `conflict_resolution`-regels en -expressies, de exportmapping en de goedkeuringsbesluiten. Elke hieronder beschreven debet- of creditnota is afhankelijk van die configuratie; het voorbeeld garandeert geen automatische uitgifte of wettelijke naleving.
 
 ### [Gevallen 1, 2, 3: Hoeveelheid en eenheidsprijs binnen tolerantie](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ Het volgende scenario is een voorbeeld van een geconfigureerde mapping en geen a
 
 **Voorbeeldactie:** De voorbeeldmapping gebruikt PO-kosten op kopniveau of goedgekeurde waarden. Een eventuele afzonderlijke nota hangt af van de geconfigureerde verwerking.
 
-### [Belastingregels](tax-lines.md "mention")
+### [Belastingregels](tax-lines.md)
 
 **Scenario:** De belastingbedragen op de factuur en PO verschillen.
 

@@ -28,9 +28,9 @@ Finvoice is de Finse standaard voor elektronisch factureren, beheerd door Financ
 
 Controleer de versie die in uw bestand is vermeld voordat u een toewijzing kiest.
 
-## Waar vindt u het
+## Waar u het vindt
 
-Open **Settings → Document Processing → Document Types**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformatie, Extractiepaden, Voorvertoning). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
 
 ## Wat DocBits biedt
 
@@ -48,5 +48,5 @@ Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen dig
 
 ## Gerelateerd
 
-* [Finland](finland.md)
-* [Ondersteunde elektronische documenten](./)
+- [Finland](finland.md)
+- [Ondersteunde elektronische documenten](./)

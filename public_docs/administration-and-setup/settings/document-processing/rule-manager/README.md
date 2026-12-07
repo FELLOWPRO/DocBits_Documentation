@@ -1,195 +1,59 @@
 # Regelbeheer
 
-<figure><img src="../../../../.gitbook/assets/s150-rule_management-nl.png" alt="Regelbeheer met afgeschermde geconfigureerde namen."><figcaption><p>Regelbeheer met afgeschermde geconfigureerde namen.</p></figcaption></figure>
+Regelbeheer bepaalt wat DocBits doet wanneer een factuur niet overeenkomt met de bijbehorende inkooporder (PO): bijvoorbeeld wanneer hoeveelheid, eenheidsprijs, extra kosten of belasting afwijken. Een regelset beschrijft per soort afwijking of de factuurwaarden worden geaccepteerd, of in plaats daarvan de PO-waarden worden gebruikt, en hoe een resterend verschil in de export wordt doorgegeven (bijvoorbeeld als regelkosten of als debet-/creditnota).
 
-Met Regelbeheer maakt en beheert u op TOML gebaseerde regels voor conflictoplossing die worden gebruikt tijdens PO-matching en documentexport. Elke regelset definieert hoe DocBits omgaat met discrepanties tussen factuurgegevens en inkoopordergegevens.
+Gebruik het wanneer u naar een ERP exporteert en uw proces een gedefinieerde afhandeling van PO-afwijkingen vereist. Regelsets worden bewerkt door beheerders, meestal samen met degene die verantwoordelijk is voor de mapping van de ERP-export.
 
-## Regellijst
+## Waar vindt u het
 
-De hoofdtabel toont alle regelconfiguraties:
+**Settings** → **Document Processing** → **Lookup Master Data** → **Rule Management**. Als het item niet zichtbaar is, kan een beheerder onder **Settings** → **Module** controleren of de module Rule Management is ingeschakeld.
 
-| Kolom | Beschrijving |
-|--------|-------------|
-| **Naam** | De naam van de regelset. Items met het label **standaard** zijn door het systeem geleverde sjablonen. |
-| **Beschrijving** | Een samenvatting van wat de regelset afhandelt. |
-| **Laatst gewijzigd door** | De gebruiker die deze regelset het laatst heeft bewerkt. |
-| **Laatst gewijzigd op** | Tijdstempel van de laatste wijziging. |
-| **Acties** | Menu met drie puntjes om te bewerken, te kopiëren of te verwijderen. |
+<figure><img src="../../../../.gitbook/assets/s150-rule_management-nl.png" alt="Lijst van Rule Management met de knop New; namen van regelsets zijn afgeschermd"><figcaption><p>Lijst van Rule Management. Geconfigureerde namen zijn in dit voorbeeld afgeschermd.</p></figcaption></figure>
 
-Klik op **+ New** om een nieuwe regelset aan te maken, of klik op een bestaande naam om de regeleditor te openen.
+## De lijst met regelsets
 
----
+| Kolom | Betekenis |
+| --- | --- |
+| **Name** | Naam van de regelset. Items met het label **default** zijn sjablonen die met DocBits worden meegeleverd. |
+| **Description** | Korte samenvatting van wat de regelset afhandelt. |
+| **Last Modified By** | Gebruiker die de regelset het laatst heeft gewijzigd. |
+| **Last Modified At** | Tijdstip van de laatste wijziging. |
+| **Actions** | Een regelset bewerken, dupliceren of verwijderen. |
 
-## Naslag regelstructuur
+Klik op **New** om een regelset aan te maken. Een nieuwe regelset begint met het standaardsjabloon wanneer dat beschikbaar is. Klik op een naam (of kies bewerken) om de editor te openen.
 
-Dit onderdeel geeft een diepgaande uitleg van de regels voor conflictoplossing die in het DocBits-factureringssysteem worden gebruikt. Deze regels zijn ontworpen om automatisch om te gaan met discrepanties tussen factuurgegevens en inkoopordergegevens (PO), zodat een nauwkeurige financiële afstemming is gewaarborgd. Het systeem past deze regels toe om factuurregels, kosten en belastingen te verwerken en genereert indien nodig passende aanpassingen of notities.
+{% hint style="info" %}
+**default**-sjablonen zijn alleen-lezen: u kunt er geen wijzigingen in opslaan en ze niet verwijderen. Om er een aan te passen, dupliceert u het. De kopie krijgt het achtervoegsel "(Copy)" en kan vrij worden bewerkt.
+{% endhint %}
 
-## Structuur van de regels
+## De editor
 
-### 1. Metadata
+<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-nl.png" alt="Regeleditor met de velden Name en Description, een rij Add Rule met een keuzelijst Section, de regeltabel met de kolommen Active, Name en Section en het TOML-bestand rechts"><figcaption><p>Regeleditor: de regels links, het onderliggende TOML-bestand rechts.</p></figcaption></figure>
 
-• version: Identificeert de versie van het mappingbestand.
+* **Name** en **Description** identificeren de regelset in de lijst.
+* **Add Rule**: voer een regelnaam in, kies de **Section** waarop de regel van toepassing is (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** of **Header Charges**) en klik op **Add Rule**.
+* De regeltabel toont elke regel met de schakelaar **Active**, de **Name** en de **Section**. Regels die niet actief zijn, worden niet toegepast.
+* Het paneel **TOML-File** toont de volledige configuratie van de regelset als tekst. Regels die u toevoegt, worden erin geschreven; gevorderde gebruikers kunnen het bestand rechtstreeks bewerken.
+* **Save** slaat de regelset op.
+* **Test Export Json** opent een testpaneel: voer een **Document id** in en klik op **Test** om het exportresultaat voor dat document met de huidige regelset te zien.
 
-• revision: Revisienummer voor het bijhouden van wijzigingen.
+Test met een document dat de afwijking vertegenwoordigt die u configureert voordat u in productie op een gewijzigde regelset vertrouwt.
 
-• author: Geeft de maker van het mappingbestand aan.
+## Hoe regels zijn opgebouwd
 
-• description: Een korte beschrijving van het doel van het bestand.
+Elke regel bestaat uit voorwaarden en acties.
 
-• created_at & updated_at: Tijdstempels van het aanmaken en de laatste wijziging van het bestand.
+* **Voorwaarden** vergelijken de factuurwaarde met de verwachte PO-waarde met een operator (gelijk aan, groter dan, groter dan of gelijk aan, kleiner dan, kleiner dan of gelijk aan, binnen tolerantie, buiten tolerantie) en een goedkeuringsstatus (**approved**, **rejected** of **any**).
+* **Acties** geven aan wat er gebeurt wanneer aan de voorwaarden is voldaan: de ontvangstregel, kostenregel, headerkosten, regelkosten of belastingregel gebruiken, of de overeenkomstige debetnota- of creditnotaregel aanmaken (ontvangstregel, kostenregel, headerkosten, regelkosten; bij een creditnota ook de belastingregel).
 
-### 2. Exportconfiguratie
+Het TOML-bestand bevat ook een metadatablok (versie, revisie, auteur, beschrijving, aanmaak- en wijzigingstijd) en een exportconfiguratie die DocBits-velden koppelt aan de velden van de export (header, belastingregels, orderheaderkosten, ontvangstregels, orderregelkosten, kostenregels, debetnota en creditnota). Wijzig de exportconfiguratie alleen samen met de mensen die de ERP-export beheren.
 
-Het onderdeel exportconfiguratie definieert de mapping tussen de gegevensvelden in het systeem en de overeenkomstige velden in de exportbestanden.
+## Voorbeelden
 
-• Header: Definieert de headervelden voor de geëxporteerde factuurgegevens.
+De [TransactionConfig Pro Template](transactionconfig-pro-template/README.md) doorloopt 18 illustratieve gevallen (hoeveelheid, eenheidsprijs, kosten en belasting, telkens binnen of buiten tolerantie, goedgekeurd of afgewezen) met uitgewerkte cijfers.
 
-• Tax Lines: Specificeert de velden voor belastingregels in de export.
+## Risico's
 
-• Order Header Charges: Koppelt velden voor extra kosten op het niveau van de orderheader.
-
-• Receipt Lines: Koppelt velden voor individuele regels in een ontvangst.
-
-• Order Line Charges: Definieert de velden voor kosten die bij specifieke orderregels horen.
-
-• Cost Lines: Specificeert velden voor kostenallocatieregels.
-
-• Debit Note & Credit Note: Definieert velden voor het genereren van debet- en creditnota's bij discrepanties.
-
-### 3. Regels voor conflictoplossing
-
-Deze regels handelen discrepanties af tussen factuurgegevens en de bijbehorende PO-gegevens. Elke regel bestaat uit meerdere componenten:
-
-• Name: De beschrijvende naam van de regel, die aangeeft welk type discrepantie ermee wordt afgehandeld.
-
-• Section: Geeft aan op welk deel van de factuur (bijv. receipt_lines, line_charges) de regel van toepassing is.
-
-• Active: Booleaanse waarde (true of false) die aangeeft of de regel momenteel actief is.
-
-• Match Criteria: Voorwaarden die de regel activeren op basis van vergelijkingen tussen de werkelijke factuurgegevens en de verwachte PO-gegevens.
-
-• Actions: Definieert wat het systeem moet doen wanneer de regel wordt geactiveerd, zoals het aanpassen van waarden, het toepassen van kosten of het genereren van credit-/debetnota's.
-
-## Veelvoorkomende elementen in de regels
-
-### Vergelijkingsoperatoren
-
-Deze operatoren bepalen hoe de werkelijke factuurwaarden worden vergeleken met de verwachte PO-waarden:
-
-• equal (gelijk aan)
-
-• greater than (groter dan)
-
-• greater than or equal to (groter dan of gelijk aan)
-
-• less than (kleiner dan)
-
-• less than or equal to (kleiner dan of gelijk aan)
-
-• binnen tolerantie (binnen tolerantie)
-
-• outside tolerance (buiten tolerantie)
-
-### Goedkeuringsstatus
-
-Geeft aan of een discrepantie al dan niet is goedgekeurd:
-
-• approved (goedgekeurd)
-
-• rejected (afgewezen)
-
-• any (elke)
-
-### Actietypen
-
-Definieert specifieke acties die worden uitgevoerd wanneer een discrepantie wordt gedetecteerd:
-
-• receipt line
-
-• cost line
-
-• header charge
-
-• line charge
-
-• tax line
-
-• debetnota-ontvangstregel
-
-• kostenregel voor debetnota's
-
-• kosten voor de kop van de debetnota's
-
-• kosten voor debetnotaregels
-
-• Creditnota-ontvangstregel
-
-• Creditnotakostenregel
-
-• Creditnotakoptekst
-
-• Creditnotaregelkosten
-
-• Creditnotabelastingregel
-
-### Regelvoorbeelden
-
-#### [Geval 1, 2, 3: Hoeveelheid en eenheidsprijs binnen tolerantie](transactionconfig-pro-template/case-1-2-3-quantity-and-unit-price-within-tolerance.md)
-
-• Doel: Behandelt scenario's waarin zowel de hoeveelheid als de eenheidsprijs op de factuur binnen de toegestane tolerantiegrenzen ten opzichte van de PO liggen.
-
-• Actie: Het systeem accepteert de factuurwaarden en berekent het totaalbedrag.
-
-#### [Geval 4, 5: Hoeveelheid binnen tolerantie, eenheidsprijs buiten tolerantie (goedgekeurd)](./#case-4-5-quantity-within-tolerance-unit-price-outside-tolerance-approved)
-
-• Doel: Is van toepassing wanneer de hoeveelheid binnen de tolerantie ligt, maar de eenheidsprijs buiten de tolerantie valt en is goedgekeurd.
-
-• Actie: Het systeem past de eenheidsprijs aan zodat deze overeenkomt met de PO en past eventueel noodzakelijke regelkosten toe.
-
-#### [Geval 6: Hoeveelheid binnen tolerantie, eenheidsprijs buiten negatieve tolerantie (afgewezen)](transactionconfig-pro-template/case-6-quantity-within-tolerance-unit-price-outside-negative-tolerance-rejected.md)
-
-• Doel: Behandelt gevallen waarin de eenheidsprijs lager is dan verwacht en buiten het tolerantiebereik valt, wat tot afwijzing leidt.
-
-• Actie: Het systeem past de eenheidsprijs aan zodat deze overeenkomt met de PO, genereert een creditnota voor het verschil en past indien nodig headerkosten toe.
-
-### Omgaan met kosten en belastingen
-
-### Tolerantie voor kosten per eenheid
-
-• Regels in deze categorie handelen discrepanties in kosten per eenheid af, met specifieke acties afhankelijk van of de kosten binnen of buiten de tolerantie vallen en of ze zijn goedgekeurd of afgewezen.
-
-### Aanpassingen van belastingregels
-
-• Deze regels beheren belastingdiscrepanties door de belastingregels aan te passen of bijbehorende credit- of debetnota's te genereren op basis van de verschillen tussen de belastinggegevens van de factuur en de PO.
-
-### Enums en opties
-
-• Enums: Vooraf gedefinieerde lijsten met waarden die zorgen voor consistentie binnen de regels (bijv. vergelijkingsoperatoren, goedkeuringstypen).
-
-• Opties: Vooraf gedefinieerde keuzes voor het omgaan met hoeveelheden of eenheidsprijzen, die flexibiliteit bieden bij het definiëren van regels.
-
-## Toelichting bij de schermafbeeldingen
-
-### Schermafbeelding 1: Interface van Regelbeheer
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_management_interface-nl.png" alt="Overzicht van regelbeheer en beschikbare acties."><figcaption><p>Overzicht van regelbeheer en beschikbare acties.</p></figcaption></figure>
-
-Deze schermafbeelding toont de interface van Regelbeheer waar beheerders alle regels voor conflictoplossing kunnen bekijken en beheren. Belangrijke elementen zijn:
-
-• Add Rule-knop: Hiermee voegt u nieuwe regels toe.
-
-• Lijst met regels: Toont alle actieve regels met details zoals naam, sectie en actieve status.
-
-• Keuzelijst Section: Filtert de regels op basis van de sectie waarop ze van toepassing zijn (bijv. Receipt Lines, Line Charges).
-
-### Schermafbeelding 2: Gedetailleerd bewerken van een regel
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-nl.png" alt="TOML-regeleditor met een technisch configuratievoorbeeld."><figcaption><p>TOML-regeleditor met een technisch configuratievoorbeeld.</p></figcaption></figure>
-
-Deze schermafbeelding toont de detailweergave van een specifieke regel die wordt bewerkt. Belangrijke elementen zijn:
-
-• Criteria-sectie: Definieert de voorwaarden waaronder de regel wordt geactiveerd. De criteria kunnen bijvoorbeeld bepalen dat de regel moet worden toegepast als de hoeveelheid en de eenheidsprijs afwijken van de PO maar binnen de tolerantie liggen.
-
-• Actions-sectie: Specificeert welke acties worden uitgevoerd wanneer aan de criteria is voldaan. Dit kan het aanpassen van factuurregels, het genereren van credit- of debetnota's of het toepassen van extra kosten omvatten.
-
-• Document Type en Costing Elements: Hiermee kan de beheerder specifieke acties koppelen aan documenttypes en kostenelementen, wat flexibiliteit biedt bij het afhandelen van verschillende scenario's.
+* Regelsets beïnvloeden de resultaten van PO-matching en wat naar het ERP wordt geëxporteerd. Een onjuiste regel kan leiden tot verkeerde bedragen of documenten in het doelsysteem.
+* Of een verschil een debetnota, creditnota, regelkosten of niets wordt, hangt af van de regelset en de exportmapping. Bevestig de beoogde boekhoudkundige verwerking met uw financiële afdeling.
+* Het verwijderen van een regelset verwijdert haar configuratie. Dupliceer ze eerst als u ze mogelijk opnieuw nodig hebt.

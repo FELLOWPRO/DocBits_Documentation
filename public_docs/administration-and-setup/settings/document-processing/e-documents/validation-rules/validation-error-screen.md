@@ -2,6 +2,8 @@
 
 > Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.
 
+Deze pagina is voor iedereen die facturen verwerkt; beheerders gebruiken haar om te zien wat hun gebruikers zien wanneer een controle mislukt. Ze staat hier omdat de inhoud afhangt van de validatie-instellingen van het documenttype.
+
 Wanneer u een onjuiste e-factuur uploadt, raakt DocBits die niet kwijt. Het document krijgt de status **Error** en het foutscherm vertelt u wat er mis is, waar en wat u daarna kunt doen. Deze pagina toont twee voorbeelden: een XML-bestand dat niet goed gevormd is en een factuur die een bedrijfsregel schendt.
 
 > Een factuur krijgt alleen de status **Error** wanneer validatie **on** staat en **blocking** is voor het documenttype. Zie [Validatie voor elk documenttype](validation-per-document-type.md).
@@ -12,7 +14,7 @@ Een e-invoice die de validator heeft afgewezen, draagt zijn eigen e-invoice-vali
 
 Een leverancier stuurt een XML-bestand waarin een sluittag niet overeenkomt met de openingstag. Het bestand kan niet worden gelezen, dus DocBits stopt bij de eerste controle, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-nl.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>Foutscherm van een fictief XML-bestand met een bewust beschadigde sluittag. Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-nl.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Foutscherm van een fictief XML-bestand met een bewust beschadigde sluittag. Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.</p></figcaption></figure>
 
 Het scherm heeft twee kanten:
 
@@ -27,7 +29,7 @@ Het rapport noemt de exacte positie (hier regel 5, kolom 4081) en geeft het tech
 
 ## Voorbeeld 2: de factuur schendt een bedrijfsregel
 
-De XML is in orde, maar een verplicht veld ontbreekt. De verkoper kan bijvoorbeeld niet worden geïdentificeerd omdat er geen verkopersidentificatie, registratie-identificatie of btw-identificatie aanwezig is (regel `BR-CO-26`).
+De XML is in orde, maar een verplicht veld ontbreekt. De verkoper kan bijvoorbeeld niet worden geïdentificeerd omdat de factuur geen verkopersidentificatie, geen registratie-identificatie en geen btw-nummer bevat (regel `BR-CO-26`). De oplossing is de leverancier om een factuur te vragen die minstens een van deze gegevens bevat.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-nl.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Foutscherm van een volledig fictieve voorbeeldfactuur: de laag L3 · Business Rules, de regelcode en een volgende stap</p></figcaption></figure>
 
@@ -45,28 +47,18 @@ Dit is een technische fout, geen oordeel over de factuur:
 
 ## Het vak Next step en de knoppen
 
-Bij een ongeldige e-factuur begint de pagina met een vak **Next step**. Het draagt de actie die in dit geval helpt:
+Bij een ongeldige e-factuur begint de pagina met een vak **Next step** met de actie die in dit geval helpt. **Reject**, de downloads en het afdrukken worden beschreven op [Volgende stap en een document afwijzen](validation-next-step-and-reject.md).
 
-| Actie | Wat die doet |
-| --- | --- |
-| **Reject** | Wijst het document af. De dialoog noemt het bestand, de verkoper en het factuurnummer, vertelt u dat het document de status **Rejected** krijgt met een notitie in de historie en dat de leverancier niet wordt geïnformeerd, en legt uit hoe u de afwijzing ongedaan maakt. Hij vraagt om een reden en bevestigt met **Reject now**. Mislukt er iets, dan verschijnt de melding in de dialoog en kunt u het opnieuw proberen. |
-| **Download invoice XML** | Downloadt het bestand zoals het is ontvangen, bijvoorbeeld om het buiten DocBits te controleren of naar de leverancier terug te sturen. |
-| **Print report** | Drukt het [validatierapport](validation-report.md) af. |
-
-De kaart noemt de controle ook in begrijpelijke woorden, met de regelcode als kleine verwijzing.
-
-**Restart Processing** voert de verwerking van het document opnieuw uit, bijvoorbeeld nadat u een instelling hebt gewijzigd; de controle gebruikt de huidige instellingen. De knop staat onder het vak Next step, omdat een herstart van een ongewijzigd bestand op dezelfde manier mislukt. De overige knoppen staan ernaast:
+Onder het vak staan deze knoppen:
 
 | Knop | Wat hij doet |
 | --- | --- |
-| **Restart Processing** | Voert de verwerking van het document opnieuw uit, bijvoorbeeld nadat u een instelling hebt gewijzigd. De controle gebruikt de huidige instellingen. |
+| **Restart Processing** | Voert de verwerking van het document opnieuw uit, bijvoorbeeld nadat u een instelling hebt gewijzigd; de controle gebruikt de huidige instellingen. Een herstart van een ongewijzigd bestand mislukt op dezelfde manier. |
 | **View DocFlow** | Toont de workflow van het document. |
 | **Copy Details** | Kopieert de foutgegevens, bijvoorbeeld voor een bericht aan uw beheerder. |
 | **Create ticket** | Opent een supportticket met de foutgegevens. |
 
 Selecteer **Show technical details** op de kaart voor de ruwe technische informatie.
-
-Terwijl de reden laadt, toont de pagina een plaatshouder in plaats van een half geschreven kaart. Kan de reden niet worden geladen, dan biedt de pagina aan om die opnieuw te laden, en een stap met een onbekende naam wordt als zodanig aangeduid in plaats van een leeg veld te tonen. Op een smal scherm staan XML en uitleg boven elkaar in plaats van naast elkaar.
 
 ## Wat u daarna doet
 

@@ -2,40 +2,25 @@
 hidden: true
 ---
 
-# EDI-sjablonen instellen
+# EDI-attributen configureren
 
-## EDI-sjablonen stap voor stap instellen
+Een EDI-sjabloon in DocBits bestaat uit maximaal vier bestanden voor één E-Doc-formaat van een documenttype. U beheert ze allemaal onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**: open de formaatgroep (bijvoorbeeld **EDI**) en elk bestand wordt getoond als kaart met de chips **Default** of **Custom**, het type (JSON of XSLT), de versie en de datum.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Bestaand EDI-formaat met de vier geconfigureerde attributen."><figcaption><p>Bestaand EDI-formaat met de vier geconfigureerde attributen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Oudere weergave van de E-Doc-instellingenpagina met de vier EDI-sjabloonbestanden voor het documenttype PURCHASE_ORDER: Structure Descriptor, Transformation, Preview en Extraction Paths"><figcaption><p>De EDI-sjabloonbestanden van een documenttype op de E-Doc-instellingenpagina (Engelstalige interface).</p></figcaption></figure>
 
-**De structuur beschrijven:**
+Klik op een kaart om de editor te openen. De detailpagina toont een dropdown **Version** in de kop (de gebruikte versie is gemarkeerd als **Active**), de kiezer **Voorbeelddocument**, **Alle stappen uitvoeren**, de editor en **Opslaan**. In de codeweergave kunt u de code opnieuw laten inspringen met **Format**. Het bewerken van een Default-bestand maakt eerst een eigen kopie voor uw organisatie als concept; activeer een versie via de versie-dropdown om die live te zetten.
 
-* Bepaal het type EDI-bericht waarmee u werkt, bijvoorbeeld ANSI X12, EDIFACT of een eigen formaat.
-* Bepaal de segmenten, elementen en subelementen binnen de EDI-structuur.
-* Maak een structuurbeschrijving die de hiërarchie en ordening van het EDI-bericht nauwkeurig weergeeft, bijvoorbeeld met XML- of JSON-syntaxis.
+| Bestand | Type | Doel | Details |
+| :--- | :--- | :--- | :--- |
+| Structure Descriptor | JSON | Groepeert herhalende EDI-segmenten; DocBits maakt daarna tussenliggende XML. | [Gids](edi-structure-descriptor-file-guide/README.md) |
+| Transformation | XSLT | Zet de tussenliggende XML om naar de gestructureerde XML die DocBits gebruikt. Het is geen directe JSON-naar-XML-bewerking. | [Gids](edi-transformation-file-guide.md) |
+| Extraction Paths | JSON | XPath-expressies die de resulterende XML aan DocBits-velden en tabelkolommen koppelen. | [Gids](edi-extraction-paths-file-guide.md) |
+| Preview | XSLT | Leesbare weergave van het document; apart geconfigureerd. | [Gids](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-detail-nl.png" alt="Actief attribuut STRUCTUREDESCRIPTOR: JSON-structuurbeschrijving in de alleen-lezen editor."><figcaption><p>Actief attribuut STRUCTUREDESCRIPTOR: JSON-structuurbeschrijving in de alleen-lezen editor.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="De sjablooneditor Transformation voor het EDI-formaat van het documenttype PURCHASE_ORDER, met de versielijst met een badge Active, de XSLT-code-editor en de knoppen Format en Save"><figcaption><p>De editor Transformation (XSLT) met de versielijst links (Engelstalige interface).</p></figcaption></figure>
 
-**Transformaties instellen:**
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="De sjablooneditor Extraction Paths voor het EDI-formaat van het documenttype PURCHASE_ORDER, met het JSON-bestand met veld- en tabelpaden"><figcaption><p>De editor Extraction Paths (JSON) met veld- en tabelpaden (Engelstalige interface).</p></figcaption></figure>
 
-* Gebruik een geschikt hulpmiddel dat EDI-transformaties ondersteunt, zoals een EDI-vertaler.
-* Definieer de regels om het EDI-bericht naar het interne formaat van uw systeem om te zetten en omgekeerd.
-* Stel de transformaties zo in dat segmenten, elementen en subelementen volgens de systeemvereisten worden geïnterpreteerd en verwerkt. Test grondig of de gegevens correct worden geïnterpreteerd en opgemaakt.
+## Testen vóór activering
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-nl.png" alt="Actief attribuut TRANSFORMATION: XSLT-broncode voor het transformeren van de tussenliggende XML."><figcaption><p>Actief attribuut TRANSFORMATION: XSLT-broncode voor het transformeren van de tussenliggende XML.</p></figcaption></figure>
-
-**Extractiepaden instellen voor optimale gegevensextractie en opmaak:**
-
-* Bepaal welke velden naar uw interne systeem moeten worden geëxtraheerd en overgedragen.
-* Definieer paden of regels om de relevante velden uit de EDI-berichten te halen.
-* Houd rekening met variaties en formaten in inkomende EDI-berichten en zorg dat de extractiepaden flexibel genoeg zijn om deze te verwerken.
-* Valideer de extractieresultaten om te controleren of de juiste velden correct worden geëxtraheerd en opgemaakt.
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-nl.png" alt="Actief attribuut EXTRACTIONPATHS: JSON-configuratie met XPath-expressies voor extractie."><figcaption><p>Actief attribuut EXTRACTIONPATHS: JSON-configuratie met XPath-expressies voor extractie.</p></figcaption></figure>
-
-Door de structuur zorgvuldig te beschrijven en transformaties en extractiepaden goed in te stellen, kunt u de gegevensextractie en opmaak in uw EDI-sjablonen optimaliseren. Dit verbetert de efficiëntie en nauwkeurigheid van elektronische zakelijke communicatie.
-
-
-De weergaven tonen een bestaande configuratie en versie. De instellingen verschillen per documenttype en formaat. Valideer wijzigingen in een concept voordat u ze activeert.
-
-De afbeeldingen tonen de Nederlandstalige proceskaarten en de actieve, alleen-lezen configuratieversie. De tabnaam Builder, technische attribuutnamen en configuratiecode zijn overgenomen uit de geïllustreerde productversie.
+Open het sjabloon dat u wilt controleren, kies een **Voorbeelddocument** en klik op **Alle stappen uitvoeren**. Het resultaat toont de uitvoer van de geselecteerde versie, zodat u die met een representatief bericht kunt controleren. Test velden, rijen en bedragen met echte voorbeelden en valideer een concept vóór activering. Zie het [overzicht van de EDI-instellingen](README.md) voor het volledige beeld.

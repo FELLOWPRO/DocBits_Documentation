@@ -4,10 +4,8 @@ description: Ondersteuning voor VIETNAM E-INVOICE elektronisch document in DocBi
 
 # 🇻🇳 VIETNAM E-INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Vietnam](vietnam.md). Het label noemt geen versie. Controleer de naamruimte en het schema van de bron in plaats van aan te nemen dat alle belastingplatformexports dezelfde structuur hebben.
+Vietnamese e-facturen komen van verschillende factureringsaanbieders en belastingplatforms, en hun XML-structuur kan verschillen. Het label noemt geen versie; controleer daarom de naamruimte en het schema van het bestand dat u ontvangt. Voor configuratiecontroles, zie de landengids: [Vietnam](vietnam.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -15,9 +13,9 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Land / Regio** | Vietnam |
 | **Documenttypen** | Factuur |
 | **Formaat** | XML |
-| **Standaard** | Vietnamese E-Invoice (General Department of Taxation) |
+| **Standaard** | Vietnamese E-Invoice (Decree 123/2020, Circular 78/2021) |
 
-Vietnam E-Invoice is de elektronische factuurstandaard die door het General Department of Taxation verplicht is gesteld op grond van Decree 123/2020 en Circular 78/2021. Alle bedrijven in Vietnam moeten e-facturen gebruiken, die worden verzonden naar en gevalideerd door het systeem van de belastingautoriteit. Elke factuur bevat een unieke verificatiecode.
+Vietnam E-Invoice is de elektronische factuurstandaard die door het General Department of Taxation verplicht is gesteld op grond van Decree 123/2020 en Circular 78/2021. Bedrijven in Vietnam geven e-facturen uit die worden verzonden naar en gevalideerd door het systeem van de belastingautoriteit, en elke factuur draagt een unieke verificatiecode. Gebruik deze vermelding voor XML-e-facturen die u van Vietnamese leveranciers ontvangt. DocBits leest de factuurgegevens uit het XML-bestand.
 
 ## Ondersteuningsstatus
 
@@ -33,4 +31,5 @@ Vietnam E-Invoice is de elektronische factuurstandaard die door het General Depa
 
 ## Gerelateerd
 
+* [Vietnam-landengids](vietnam.md)
 * [Ondersteunde elektronische documenten](./)

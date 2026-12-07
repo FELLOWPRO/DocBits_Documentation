@@ -2,6 +2,14 @@
 
 Touchless Intelligence beantwoordt twee afzonderlijke vragen: **Heeft DocBits de factuur correct uitgelezen?** En: **Is het hele proces zonder verwerkingsingreep afgerond?** Correct uitlezen kan toch nabewerking vragen wanneer Infor-gegevens afwijken. AP betekent het menselijke team crediteurenadministratie.
 
+## Video: overzicht van het Touchless-rapport
+
+Deze geïllustreerde inleiding legt uit hoe DocBits documenten omzet in touchless verwerkingsresultaten, hoe u het Touchless-percentage en de trend leest en hoe Document Trace u helpt terugkerende blokkades te vinden en weg te nemen. De video is beschikbaar in het Engels en het Duits.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4" %}
+
+[Duitse versie bekijken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4)
+
 ## Video: functies van het Touchless-rapport
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence-preview-admin/v2/nl.mp4" %}

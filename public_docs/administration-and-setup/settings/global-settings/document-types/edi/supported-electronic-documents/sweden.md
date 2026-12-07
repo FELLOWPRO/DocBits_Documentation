@@ -4,21 +4,9 @@ description: "Svefaktura 1.0 is de vermelde Zweedse variant."
 
 # Zweden
 
-Gebruik deze gids om de geconfigureerde familie en de versieomvang vast te stellen voordat u een bronbestand test.
+Gebruik deze gids om te zien welke e-factuurformaten DocBits voor Zweden heeft geconfigureerd, welke versies en syntaxis de vermeldingen omvatten en waar u ze in de instellingen vindt. De gids vertelt u wat u moet controleren voordat u een binnenkomende e-factuur uit Zweden test.
 
 [Alle landen en ondersteuningsomvang](README.md)
-
-## Uitlegvideo per land
-
-Gesproken uitleg en WebVTT-ondertitels in de gekozen taal leggen formaatselectie, configuratie en acceptatiecontroles uit.
-
-Deze rondleiding zonder wijzigingen toont de bestaande DocBits-configuratie voor het land. Controleer de gebruikte bron en actieve versie en test representatieve facturen, creditnota’s en exports in uw eigen organisatie.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/nl.mp4" %}
-
-[Zweden — Uitlegvideo per land](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/nl.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/nl.vtt)
 
 ## Varianten en versiebeperkingen
 
@@ -28,37 +16,23 @@ Svefaktura 1.0 is de vermelde Zweedse variant.
 
 Houd deze oudere familie gescheiden van Peppol BIS Billing 3.0. Controleer welk profiel de ontvanger verwacht.
 
-De tabellen beschrijven een controle van de ontwikkelcatalogus op 17 oktober 2026 en de bijbehorende verwerkingscode. Ze tonen de beschikbare regels en configuratiecomponenten; ze vormen geen certificering van elk bestand, elke wettelijke vereiste of een productie-uitrol. Uw organisatie kan de standaardinstellingen overschrijven.
+## Formaten en componenten
 
-## Onderzochte regels en componenten
+Elk formaat in de tabel heeft alle vier de componenten (herkenning, Transformation, Preview en Extraction Paths) geconfigureerd. Het documenttype is het type waaronder de configuratie wordt opgezocht. Een Transformation kan een creditnota nog steeds classificeren via een factuurtoewijzing; test daarom een creditnota en controleer het opgeslagen documenttype.
 
-| Exact formaatlabel | Documentsleutel van de regel | Beschikbare componenten |
-| --- | --- | --- |
-| `SVEFAKTURA 1.0` | `INVOICE` | C / T / P / E |
+| Formaat | Documenttype |
+| --- | --- |
+| `SVEFAKTURA 1.0` | Factuur |
 
-C = classificatie, T = Transformation, P = Preview, E = Extraction Paths. De documentsleutel is de opzoeksleutel voor regels en configuratie; deze garandeert niet de uiteindelijk opgeslagen invoice_type. Een transformatie kan een creditnota classificeren via een INVOICE-toewijzing.
+## Videorondleiding
 
-Een streepje betekent dat de statuscontrole geen eigen component voor deze exacte combinatie van formaat en documentsleutel heeft gemeld. Dit sluit een gedeelde of terugvaltoewijzing niet uit. Controleer de daadwerkelijk gebruikte resolver en een representatief bestand voordat u op die route vertrouwt.
+Deze korte video loopt door de formaatselectie en de configuratie voor Zweden.
 
-## Zoek de toewijzing in DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-sweden-nl.png" alt="Zweden: SVEFAKTURA 1.0"><figcaption><p>Werkelijke ontwikkelinterface: het representatieve formaat en de beschikbare configuratiecomponenten. Andere versies staan in de matrix.</p></figcaption></figure>
-
-## Acceptatiecontroles
-
-Een componentcontrole bevestigt dat er configuratie aanwezig is. Het is geen test van de volledige verwerking voor elke versie. Test de exacte gegevensinhoud en de factuur- of creditnotaroute die uw integratie nodig heeft.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/nl.mp4" %}
 
 ## Controleer een formaat in uw organisatie
 
-1. Bewaar de oorspronkelijke XML of de PDF met ingesloten XML. Lees de naamruimte, het schema of de aanpassingsidentificatie en de gedeclareerde versie of het profiel.
-
-2. Open Instellingen → Documenttypen → E-Doc voor het betreffende bedrijfsdocument. Zoek het exacte elektronische documentformaat dat in de gids staat.
-
-3. Controleer de daadwerkelijk gebruikte bron, Default of Custom, en de actieve configuratieversie. Bekijk Transformation, Preview en Extraction Paths. Het opslaan van een concept activeert het niet.
-
-4. Test representatieve bronbestanden voor elke syntaxis, versie en elk bedrijfsdocument dat u nodig hebt. Controleer de belangrijkste velden, bedragen, belastingen, de classificatie als factuur of creditnota en de ERP-export.
-
-5. Bevestig het validatiebeleid en het transport afzonderlijk. Behoud aangepaste toewijzingen en controleer goedkeuringen en de exportgeschiedenis voordat u bestaande documenten opnieuw start.
+Bewaar de oorspronkelijke XML (of de PDF met ingesloten XML) en lees daarin de gedeclareerde versie of het profiel. Open daarna **Instellingen → Documentverwerking → Documenttypen → Invoice → E-Doc** en zoek naar het exacte formaatlabel uit de tabel hierboven. De algemene werkwijze, inclusief testen en veilig activeren, staat onder [Een formaat in uw organisatie controleren](README.md#een-formaat-in-uw-organisatie-controleren). Wat de componenten betekenen, wordt uitgelegd onder [De ondersteuningsmatrix correct lezen](README.md#de-ondersteuningsmatrix-correct-lezen).
 
 ## Gerelateerde formaatreferentie
 

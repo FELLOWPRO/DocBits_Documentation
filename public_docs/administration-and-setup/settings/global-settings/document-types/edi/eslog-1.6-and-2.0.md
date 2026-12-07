@@ -1,10 +1,10 @@
 # eSLOG 1.6 en 2.0
 
-**eSLOG 1.6** en **eSLOG 2.0** verschijnen in DocBits als aparte elektronische factuurformaten. Kies de versie die uw inkomende Sloveense facturen gebruiken. De afbeeldingen tonen de Nederlandse interface in een documentatietestorganisatie. Bestaande namen, versies en tijdstippen zijn afgeschermd; de afbeeldingen bewijzen niet dat een factuur van een van beide versies succesvol is verwerkt.
+**eSLOG 1.6** en **eSLOG 2.0** verschijnen in DocBits als aparte elektronische factuurformaten. Kies de versie die uw inkomende Sloveense facturen gebruiken. Zie de [gids voor Slovenië](supported-electronic-documents/slovenia.md) voor de ondersteunde formaten. De onderstaande afbeeldingen tonen de Nederlandse interface; namen, versies en tijdstippen zijn afgeschermd.
 
 ## De configuraties vinden
 
-1. Ga naar **Instellingen → Documenttypen → Factuur → E-Doc**.
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen → Factuur → E-Doc**.
 2. Vouw **E-SLOG 1.6** of **E-SLOG 2.0** open. Elk formaat heeft zijn eigen drie items.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-106-eslog-16-native-nl-20261101.png" alt="Nederlandse E-Doc-lijst voor E-SLOG 1.6 met drie configuratierijen; bestaande namen, versies en tijdstippen afgeschermd"><figcaption>E-SLOG 1.6: van boven naar beneden Transformatie, Voorbeeld en Extractiepaden. Deze testweergave bevat twee rijen Standaard en één bestaande rij Aangepast. Namen, versies en tijdstippen zijn afgeschermd.</figcaption></figure>

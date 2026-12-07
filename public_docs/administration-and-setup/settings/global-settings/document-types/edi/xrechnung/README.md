@@ -1,37 +1,37 @@
-# XRechnung Overzicht
+# XRechnung-overzicht
 
 ## Inleiding
 
-XRechnung is een Duitse e-facturatiestandaard ontworpen voor het openbaar bestuur. Het is gebaseerd op de Europese standaard EN 16931 en bestaat in twee technische formaten: **UBL** (Universal Business Language) en **CII** (Cross Industry Invoice).
+XRechnung is een Duitse e-factureringsstandaard voor het openbaar bestuur. De standaard is gebaseerd op de Europese norm EN 16931 en bestaat in twee technische syntaxissen: **UBL** (Universal Business Language) en **CII** (Cross Industry Invoice). DocBits leest XRechnung-facturen, haalt de gestructureerde gegevens eruit naar DocBits-velden en kan het resultaat exporteren naar Infor-systemen. De exacte versies en beperkingen per land staan in de landengidsen hieronder.
 
-DocBits biedt volledige ondersteuning voor XRechnung, waardoor gestructureerde gegevens kunnen worden geëxtraheerd en naadloos kunnen worden geëxporteerd naar Infor ERP-systemen.
+## XRechnung-versies in deze documentatie
 
-## Ondersteunde XRechnung-versies (CII)
+| Versie | Syntaxis | Veldmapping | Voorbeeldexport |
+| :--- | :--- | :--- | :--- |
+| 1.2 | CII | [CII-veldmapping](xrechnung-3-0.md) | [UBL-voorbeeld](../e-invoice-examples/xrechnung-1.2.md) |
+| 2.0 | UBL | niet apart gedocumenteerd | [Voorbeeld](../e-invoice-examples/xrechnung-2.0.md) |
+| 2.1 | CII | [CII-veldmapping](xrechnung-3-0.md) | [Voorbeelden](../e-invoice-examples/README.md) |
+| 2.2, 2.3 | UBL | niet apart gedocumenteerd | [Voorbeelden](../e-invoice-examples/README.md) |
+| 3.0, 3.0.1, 3.0.2 | CII | [CII-veldmapping](xrechnung-3-0.md) | [Voorbeelden](../e-invoice-examples/README.md) |
 
-DocBits ondersteunt de volgende XRechnung CII versies:
-
-* [XRechnung 1.2](versions/xrechnung-1-2.md)
-* [XRechnung 2.1](versions/xrechnung-2-1.md)
-* [XRechnung 3.0](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.1](versions/xrechnung-3-0-1.md)
-* [XRechnung 3.0.2](versions/xrechnung-3-0-2.md)
+De pagina met de veldmapping behandelt de CII-syntaxis voor de versies 1.2, 2.1, 3.0, 3.0.1 en 3.0.2. De voorbeeldbestanden op de pagina [Voorbeelden van e-facturen](../e-invoice-examples/README.md) zijn UBL (plus één Cross Industry Invoice-voorbeeld).
 
 ## Gegevensstroom
 
-De gegevensstroom van een XRechnung-document naar uw ERP-systeem volgt deze stappen:
-
-1. **Extractie**: DocBits parseert de XML-gegevens op basis van de XRechnung-versie en -indeling (CII of UBL).
-2. **DocBits Veldtoewijzing**: geëxtraheerde gegevens worden toegewezen aan standaard DocBits-velden.
-3. **Afstemming op het ERP**: DocBits-velden worden toegewezen aan Infor BOD (Business Object Document)-velden, meestal met behulp van de `SyncSupplierInvoice` BOD.
+1. **Extractie**: DocBits parseert de XML volgens de XRechnung-versie en -syntaxis (CII of UBL).
+2. **Veldmapping**: de geëxtraheerde waarden worden toegewezen aan standaard DocBits-velden.
+3. **Afstemming op het ERP**: DocBits-velden worden toegewezen aan de velden van het Infor-bericht voor inkoopfacturen (de `SyncSupplierInvoice` BOD, een door Infor gedefinieerd XML-bedrijfsdocument).
 4. **Exporteren**: de toegewezen gegevens worden geëxporteerd naar het Infor-systeem.
 
-## Mapping-standaarden
+## Standaarden achter de mapping
 
-De mapping is gebaseerd op de volgende standaarden:
-* **UN/CEFACT CII**: De basis voor de XRechnung CII XML structuur.
-* **OAGIS/OASIS**: De standaard voor Infor BOD's.
-* **EN 16931**: De Europese standaard voor e-facturatie.
+* **UN/CEFACT CII**: de basis van de XRechnung CII-XML-structuur.
+* **OAGIS**: de standaard waarop Infor BOD's zijn gebaseerd.
+* **EN 16931**: de Europese standaard voor e-facturering.
 
-## Landengidsen
+## Gerelateerde pagina's
 
-Raadpleeg de landengidsen voor exacte formaatlabels, syntaxis, versiebeperkingen en de onderzochte configuratiestatus. [eDocs-formaten, versies en landengidsen](../supported-electronic-documents/README.md).
+* [XRechnung configureren](configuration.md): de bestanden die een beheerder onderhoudt.
+* [Standaardvoorbeeld](standard-preview.md): de leesbare weergave van een XRechnung.
+* [Voorbeelden van e-facturen](../e-invoice-examples/README.md).
+* [eDocs-formaten, versies en landengidsen](../supported-electronic-documents/README.md).

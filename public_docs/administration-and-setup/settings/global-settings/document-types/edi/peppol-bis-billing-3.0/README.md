@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Overzicht
+Peppol BIS Billing 3.0 is het Europese e-factuurformaat dat op het Peppol-netwerk wordt gebruikt. Het is een UBL-XML-factuur die de Europese norm EN 16931 volgt. DocBits leest zo'n factuur rechtstreeks uit de XML, extraheert de factuurgegevens naar de DocBits-velden en genereert een leesbare PDF-preview, zodat er niets hoeft te worden ingetypt of uit een scan herkend.
 
-Deze sectie beschrijft het implementatieplan voor het importeren en koppelen van XML-gegevens volgens Peppol BIS Billing 3.0. Deze specificatie is ontwikkeld om elektronische facturatie te standaardiseren en aansluiting op Europese normen te ondersteunen.
+Gebruik deze pagina om te zien welke Peppol-elementen DocBits leest en waar u ze kunt aanpassen.
 
-### Doelstellingen&#x20;
+{% hint style="info" %}
+DocBits verwerkt het **bestand** van de Peppol-factuur. Voor het ontvangen van bestanden uit het Peppol-netwerk is een access point of een andere manier nodig om de XML aan DocBits te leveren (bijvoorbeeld via e-mail of upload); dit is een aparte integratie. Zie de [internationale gids](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Volledig voldoen aan de specificaties van Peppol BIS Billing 3.0.
-* Elektronische factuurgegevens met DocBits in de crediteurenadministratie integreren.
-* De gegevenskwaliteit en verwerkingsefficiëntie verbeteren.
+## Waar vindt u het
 
-### Reikwijdte&#x20;
+**Instellingen → Documentverwerking → Documenttypen → Invoice → E-Doc**, open daarna het formaat **PEPPOL BIS 3.0** (vermeld onder International). Het formaat heeft de drie stappen **Transformation**, **Extraction Paths** en **Preview**; zie [Elektronische documenten en EDI-configuratie](../README.md) voor hoe ze samenwerken.
 
-Dit project koppelt belangrijke elementen van Peppol BIS Billing 3.0 aan onze interne gegevensstructuren. De mapping omvat vooral de volgende gebieden:
+* De Transformation van dit formaat en de XML-mapping ervan staan beschreven in [Transformatiebestand en mapping](transformation-file-and-mapping.md), inclusief een download van het standaard Transformation-bestand.
+* Om een stap te wijzigen maakt u een concept met het potloodpictogram, test u het met een representatief document en activeert u het met het vinkje.
 
-* Gegevens van leverancier en koper
-* Factuurgegevens&#x20;
-* Factuurregels
-* Betalingsinstructies
-* Fiscale en juridische informatie
+## Wat DocBits leest
 
-### Belangrijke elementen en mapping
+De standaardconfiguratie dekt deze onderdelen van de Peppol-factuur:
 
-**Leveranciersgegevens:**
+| Onderdeel | UBL-element | Inhoud |
+| --- | --- | --- |
+| Leverancier | `cac:AccountingSupplierParty` | Elektronisch adres (`cbc:EndpointID`), naam, wettelijk registratienummer (`cbc:CompanyID`), straat, plaats en postcode |
+| Koper | `cac:AccountingCustomerParty` | Elektronisch adres, naam, wettelijk registratienummer, straat, plaats en postcode |
+| Factuurgegevens | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Factuurnummer, factuurdatum, vervaldatum en factuurtype |
+| Factuurregels | `cac:InvoiceLine` | Regelnummer, gefactureerde hoeveelheid, regelbedrag, omschrijving, artikelnaam, artikelnummer van de leverancier, prijs per eenheid en basishoeveelheid |
+| Betalingsinstructies | `cac:PaymentMeans` | Code voor de betaalmethode (`cbc:PaymentMeansCode`) en betalingskenmerk (`cbc:PaymentID`) |
+| Belasting | `cac:TaxTotal` | Totaal belastingbedrag en de details per belastingsubtotaal (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: elektronisch adres van de leverancier
-  * cbc:Name: handelsnaam van de leverancier
-  * cbc:CompanyID: wettelijk registratienummer van de leverancier
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: adresgegevens van de leverancier
+De Transformation koppelt elk van deze elementen aan een gestructureerde XML-boom, die de Extraction Paths vervolgens aan DocBits-velden en tabelkolommen toewijzen. De volledige elementenlijst staat in [Transformatiebestand en mapping](transformation-file-and-mapping.md).
 
-**Kopersgegevens:**
+## Preview
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: elektronisch adres van de koper
-  * cbc:Name: handelsnaam van de koper
-  * cbc:CompanyID: wettelijk registratienummer van de koper
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: adresgegevens van de koper
-
-**Factuurgegevens:**
-
-* cbc:ID: factuurnummer
-* cbc:IssueDate: uitgiftedatum van de factuur
-* cbc:DueDate: vervaldatum van de factuur
-* cbc:InvoiceTypeCode: factuurtype
-
-**Factuurregels:**
-
-* cac:InvoiceLine
-  * cbc:ID: factuurregelnummer
-  * cbc:InvoicedQuantity: gefactureerde hoeveelheid
-  * cbc:LineExtensionAmount: regelbedrag
-  * cbc:Description: omschrijving van de factuurregel
-  * cac:Item
-    * cbc:Name: artikelnaam
-    * cbc:SellerItemIdentification/cbc:ID: artikelnummer van de leverancier
-  * cac:Price
-    * cbc:PriceAmount: prijs per eenheid
-    * cbc:BaseQuantity: basishoeveelheid voor de prijs
-
-**Betalingsinstructies:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: code van de betaalmethode
-  * cbc:PaymentID: betalingsidentificatie
-
-**Belastinggegevens:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: totaal belastingbedrag
-  * cac:TaxSubtotal: uitsplitsing per belastingdeelbedrag
-
-### PDF-voorbeeld van de elektronische factuur
-
-Voor de gebruiker wordt ter referentie een PDF met een standaardlay-out en de geïmporteerde velden gegenereerd. Verdere aanpassing van deze PDF-lay-out is mogelijk, maar vereist extra werk.
+DocBits genereert uit de geïmporteerde velden een PDF met een standaardlay-out, zodat gebruikers een leesbaar document ter referentie hebben. De lay-out wordt bepaald in de stap **Preview** van het formaat en kan daar worden aangepast.

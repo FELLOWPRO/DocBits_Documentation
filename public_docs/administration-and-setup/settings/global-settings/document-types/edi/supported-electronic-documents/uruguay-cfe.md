@@ -1,13 +1,13 @@
 ---
-description: Ondersteuning voor URUGUAY CFE elektronisch document in DocBits
+description: Ondersteuning voor URUGUAY CFE elektronisch document in DocBits (generiek, CFE 24, CFE 25 en e-Factura)
 ---
 
 # 🇺🇾 URUGUAY CFE
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer Uruguayaanse leveranciers elektronische belastingdocumenten (CFE) als XML versturen. DocBits leest de XML en gebruikt die voor de voorvertoning en de factuurvelden. Deze pagina behandelt de generieke CFE-vermelding, de schemaversies 24 en 25 en e-Factura.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Uruguay](uruguay.md). Creditnotavermeldingen hebben in de onderzochte status geen eigen extractiebundels. Bevestig de CFE-versie en de daadwerkelijk gebruikte toewijzing voor facturen of creditnota’s.
+Bevestig de CFE-schemaversie van uw bestand en gebruik de bijbehorende vermelding. Het lezen van een bestand dient niets in bij de DGI, en een succesvol gelezen bestand is geen bewijs dat de DGI het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -17,7 +17,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Formaat** | XML |
 | **Standaard** | CFE (Comprobante Fiscal Electrónico) |
 
-CFE (Comprobante Fiscal Electrónico) is de Uruguayaanse standaard voor elektronische belastingdocumenten, gereguleerd door de DGI (Dirección General Impositiva). De standaard omvat meerdere documenttypen, waaronder e-Factura (111), e-Ticket (101) en de bijbehorende credit- en debetnotavarianten.
+Het documenttype creditnota heeft een eigen pagina: [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md).
 
 ## Vermeldingen en versies
 
@@ -28,20 +28,20 @@ CFE (Comprobante Fiscal Electrónico) is de Uruguayaanse standaard voor elektron
 | `URUGUAY CFE 25` | Schemaversie 25, met bijgewerkte validatieregels en veldeisen voor documenten die bij de DGI worden ingediend. | e-Factuur, Creditnota |
 | `URUGUAY E-FACTURA` | Het documenttype elektronische factuur binnen CFE (type 111), gebruikt voor formele B2B-transacties tussen bij het RUT geregistreerde entiteiten. | e-Factuur |
 
-Bevestig de CFE-schemaversie van uw bestand en gebruik de bijbehorende vermelding. Het inlezen van een bestand dient niets in bij de DGI en een met succes ingelezen bestand is geen bewijs dat de DGI het heeft geaccepteerd. Voor creditnota's bevat de regellijst van `URUGUAY E-FACTURA` en `URUGUAY E-NOTA CREDITO` alleen een classificatievermelding; er is geen eigen transformatie-, voorvertonings- of extractiecomponent gemeld. Test een representatieve creditnota voordat u erop vertrouwt.
+## Hoe DocBits dit verwerkt
 
-## Ondersteuningsstatus
+Voor facturen heeft elke vermelding classificatie, transformatie, voorvertoning en extractiepaden. De [Uruguay-gids](uruguay.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+## Beperkingen
+
+* Creditnota's: voor `URUGUAY E-FACTURA` en `URUGUAY E-NOTA CREDITO` bevat de regellijst voor creditnota's alleen een classificatievermelding. Voor creditnota's is geen eigen transformatie-, voorvertonings- of extractiecomponent gemeld. Een gedeelde of terugvaltoewijzing kan van toepassing zijn; test daarom een representatieve creditnota voordat u erop vertrouwt.
 
 ## Standaard voorvertoning
 
-<figure><img src="../../../../../../.gitbook/assets/uruguay-cfe-preview.png" alt="Voorvertoning van een Uruguayaanse CFE-factuur in DocBits"><figcaption><p>Standaard DocBits-voorvertoning voor een Uruguayaanse CFE-factuur</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/uruguay-cfe-preview.png" alt="Voorvertoning van een Uruguayaanse CFE-factuur in DocBits"><figcaption><p>Standaard DocBits-voorvertoning van een Uruguayaanse CFE-factuur</p></figcaption></figure>
 
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Uruguay-gids](uruguay.md)
+* [Uruguay e-Nota Crédito](uruguay-e-nota-credito.md)

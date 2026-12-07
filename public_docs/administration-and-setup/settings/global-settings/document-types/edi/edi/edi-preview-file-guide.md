@@ -1,79 +1,25 @@
-# EDI Voorbeeldbestand Gids
+# Gids voor het EDI Preview-bestand
 
-## 1. Overzicht
+Het **PREVIEW**-bestand bepaalt hoe een gestructureerd EDI-document voor een persoon leesbaar wordt weergegeven. In DocBits is het een **XSLT**-configuratie, los van de JSON-mapping **EXTRACTION PATHS**. Gebruik deze gids als u formaten voor elektronische documenten voor uw organisatie onderhoudt.
 
-Het **Voorbeeldbestand** bepaalt hoe gestructureerde XML-gegevens worden weergegeven in een menselijk leesbaar, op PDF lijkend formaat. Het combineert **HTML en CSS** voor visuele presentatie en gebruikt **XSLT** `**select**` **statements** om dynamisch gegevens in te voegen vanuit de aangepaste XML. Dit voorbeeld wordt weergegeven tijdens **veldvalidatie** en wordt ook opgenomen wanneer documenten worden geëxporteerd naar **IDM**.
+## Het Preview-bestand vinden
 
-## 2. Doel en Functie
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen** en open **E-Doc** bij het betreffende documenttype.
+2. Klap het elektronische formaat uit, zoals **EDI**.
+3. Selecteer de kaart **Preview** (type XSLT). Deze kaart is het stylesheetbestand; om het te testen gebruikt u **Voorbeelddocument** en **Alle stappen uitvoeren** op de detailpagina (zie hieronder).
 
-* Converteert machineleesbare aangepaste XML naar een visueel opgemaakt voorbeeld (PDF).
-* Maakt mensvriendelijke beoordeling en validatie van geëxtraheerde gegevens mogelijk.
-* Zorgt voor consistente weergave van belangrijke documentvelden zoals koppen, tabellen, totalen, enz.
-* Gebouwd met behulp van **HTML + CSS** voor lay-out en ontwerp, en **XSLT** voor het binden van gegevens aan de lay-out.
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Oudere weergave van de EDI-lijst met de afzonderlijke rijen PREVIEW XSLT en EXTRACTION PATHS JSON"><figcaption>Kies de stap Preview (XSLT) van het EDI-formaat (oudere weergave).</figcaption></figure>
 
-## 3. Toegang & Basisbewerking
+## De editor en de versies begrijpen
 
-#### **Toegang tot het bestand:**
+De kop van de detailpagina toont het formaat en een versie-dropdown. **Active** markeert de versie die momenteel in gebruik is. De editor bevat een XSLT-stylesheet. De HTML en CSS ervan bepalen lay-out en uiterlijk; XSLT voegt waarden uit het gestructureerde document in. **Format** rangschikt de bron om te lezen en activeert geen versie.
 
-1.  Ga naar **Instellingen** → **Documenttype** → _\[Uw Document (bijv. Inkooporder)]_ → **E-Doc**.
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-nl.png" alt="Detail van PREVIEW XSLT met de actieve versie, het stylesheet en de knop Format"><figcaption>Het PREVIEW-stylesheet en de versies ervan.</figcaption></figure>
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff6zyL0AvmqSvrogZdnox%252Fimage.png%3Falt%3Dmedia%26token%3D6bc9ab55-6ee9-43d1-b576-4c5833c208cf\&width=768\&dpr=4\&quality=100\&sign=a23de442\&sv=2)
-2. Onder het tabblad **E-Doc**, selecteer uw formaat (bijv. **EDI**).
-3.  Klik op **Voorbeeld** om het bestand te bekijken of te bewerken.
+**Bewerken** (of het potlood in de versie-dropdown) maakt een **concept** om te bewerken. Activeer het concept na het controleren van uw wijzigingen met het vinkje in de dropdown. Een geactiveerde versie vervangt de eerder actieve versie. Verwijder alleen een ongewenst concept met het prullenbakpictogram. **Opslaan** is uitgeschakeld zolang het stylesheet geen goedgevormde XML is.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fdo1R389GeSqFuZKLD0OP%252Fimage.png%3Falt%3Dmedia%26token%3D930903d4-44af-4188-b015-c60c2dd9d9ab\&width=768\&dpr=4\&quality=100\&sign=77bbb2ce\&sv=2)
+## Een preview testen
 
-#### **Conceptbeheer:**
+Selecteer een **Voorbeelddocument** en klik op **Alle stappen uitvoeren**. Controleer in het weergegeven document of labels, waarden en tabelrijen leesbaar zijn.
 
-* **Maak een Concept:** Klik op het ✏️ potloodpictogram.
-* **Verwijder Concepten:** Gebruik het 🗑️ prullenbakpictogram om ongebruikte concepten te verwijderen.
-* **Wijzigingen Activeren:** Klik op het ✅ vinkje om een versie te publiceren.
-  * **Opmerking**: Het activeren van een nieuwe versie zal de vorige versie **automatisch deactiveren**.
-
-## 4. HTML/XSLT/CSS Editor
-
-Het **Voorbeeldbestand** wordt bewerkt in een speciale editor die HTML, XSLT en CSS ondersteunt.
-
-* **HTML** definieert de structuur van het uitvoerdocument (bijv. tabellen, divs, lay-out).
-* **CSS** controleert de opmaak (bijv. lettertypen, afstand, kleuren, uitlijning).
-*   **XSLT** `**select**` **statements** worden gebruikt om velden dynamisch in te vullen vanuit de aangepaste XML, zoals:
-
-    Copy
-
-    ```
-    <xsl:value-of select="/PURCHASE_ORDER/PURCHASE_ORDER_NUMBER/text()" />
-    ```
-* U kunt ook **XSLT-logica** gebruiken (`<xsl:if>`, `<xsl:for-each>`, enz.) om conditionele weergave te behandelen of over regelitems te itereren.
-
-## 5. Voorbeeldfunctie (Uitvoer Renderen)
-
-De Voorbeeldfunctie stelt u in staat te testen en te verifiëren hoe een EDI-document wordt weergegeven met het huidige Voorbeeldbestand.
-
-#### **Gebruik:**
-
-* Upload een EDI-bestand via het standaard uploadproces.
-* Kopieer de **Document-ID** van het geüploade bestand.
-* Navigeer naar de **Voorbeeld** interface.
-* Open de **Voorbeeldfunctie**.\
-  \
-  &#x20;![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a\&width=300\&dpr=4\&quality=100\&sign=36ce2b93\&sv=2)
-* Voer de Document-ID in en klik op **Test**.
-* Het weergegeven PDF-stijl voorbeeld zal worden getoond met behulp van de HTML/CSS/XSLT-configuratie.
-
-Deze functie is cruciaal voor het debuggen van gegevensbindings, het verfijnen van de lay-out en het zorgen dat het document zowel nauwkeurig als visueel duidelijk is voor gebruikers en downstream systemen zoals **IDM**.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJH103tnbqZjuimpOniVg%252Fimage.png%3Falt%3Dmedia%26token%3D4e63cc09-b0de-488f-bdd0-ee5a9246a371\&width=768\&dpr=4\&quality=100\&sign=bfff5bba\&sv=2)
-
-## 6. Video Walkthrough
-
-Een videogids voor dit bestandstype is beschikbaar op de [Videopagina.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Gebruik het om stap voor stap de installatie, bewerking en voorbeeldweergave te volgen.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Bestaand EDI-formaat met de vier geconfigureerde attributen."><figcaption><p>Bestaand EDI-formaat met de vier geconfigureerde attributen.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-nl.png" alt="Actief attribuut PREVIEW: XSLT-broncode in de editor; deze weergave toont geen gerenderd documentvoorbeeld."><figcaption><p>Actief attribuut PREVIEW: XSLT-broncode in de editor; deze weergave toont geen gerenderd documentvoorbeeld.</p></figcaption></figure>
-
-
-De weergaven tonen een bestaande configuratie en versie. De instellingen verschillen per documenttype en formaat. Valideer wijzigingen in een concept voordat u ze activeert.
-
-De afbeeldingen tonen de Nederlandstalige proceskaarten en de actieve, alleen-lezen configuratieversie. De tabnaam Builder, technische attribuutnamen en configuratiecode zijn overgenomen uit de geïllustreerde productversie.
+Voor de koppeling van velden aan XML gebruikt u de [gids voor Extraction Paths](edi-extraction-paths-file-guide.md). Voor de stap waarin de bron wordt omgezet, zie de [gids voor Transformation](edi-transformation-file-guide.md). De [EDI-videogids](edi-videos.md) biedt een walkthrough.

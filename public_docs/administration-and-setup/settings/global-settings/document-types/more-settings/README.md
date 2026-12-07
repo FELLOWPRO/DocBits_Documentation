@@ -8,10 +8,10 @@
 
 ## Toegang
 
-1. Navigeer naar **Instellingen** → **Globale instellingen** → **Documenttypen**.
-2. Selecteer het documenttype en klik op **Meer instellingen**.
+1. Navigeer naar **Instellingen** → **Documentverwerking** → **Documenttypen**.
+2. Selecteer op de kaart van het documenttype het **tandwielpictogram** (**Meer instellingen**).
 
-De broodkruimel boven aan de pagina toont **Instellingen / Documenttypen / Meer instellingen**. De Settings Assistant rechts op de pagina legt de instellingen van de geopende kaart uit.
+De broodkruimel boven aan de pagina toont het pad naar **Meer instellingen**. Welke kaarten je ziet, hangt af van het documenttype: **Vertex belastingverificatie** en **Validatie van elektronische facturen** verschijnen alleen voor de factuur, **Total Amount Validation** voor factuur, orderbevestiging, creditnota en klantorders, en de extra schakelaars van **Duplicaatdetectie** alleen voor de factuur. De koppelingen **Manage Validation Rules** en **Manage Transformation Rules** verschijnen alleen zolang de bijbehorende schakelaar aan staat. De Settings Assistant rechts op de pagina legt de instellingen van de geopende kaart uit.
 
 | Kaart | Wat je daar instelt |
 | ----- | ------------------- |
@@ -23,7 +23,8 @@ De broodkruimel boven aan de pagina toont **Instellingen / Documenttypen / Meer 
 | [Vertex belastingverificatie](vertex-tax-verification.md) | Het formulier voor de Vertex-belastingverificatie ontwerpen |
 | Validatie van elektronische facturen | Validatie van XRechnung-, ZUGFeRD- en Factur-X-facturen |
 | Tabel extractie | De validatie van geëxtraheerde tabellen overslaan |
-| Exportinstellingen | Meerdere exporten, PDF-formaat, alternatieve export |
+| [Total Amount Validation](total-amount-validation.md) | Tolerantie voor de controle van het totaalbedrag |
+| Exportinstellingen | Meerdere exportconfiguraties, PDF-formaat, alternatieve export |
 | Duplicaatdetectie | Dubbele documenten detecteren en blokkeren |
 
 ## Inkooporder
@@ -44,36 +45,22 @@ De kaart **Inkooporder** (**Afstemming en validatie van inkooporders**) bepaalt 
 * [**Status van documentinkooporder bijwerken**](purchase-order/update-document-purchase-order-status.md): Werkt de kolom **PO-status** op het dashboard bij wanneer de status van de inkooporder verandert.
 * [**Automatische export toestaan voor niet-overeenkomende inkooporderregels**, **Automatische matching en export zichtbaar voor** en **Gebruik de regels 'Nettobedrag' voor het overeenkomende totaal dat zichtbaar is voor**](purchase-order/auto-match-and-export-options.md): Bepalen wie de snelkoppelingen Auto Match & Export ziet en welke documenten automatisch mogen exporteren.
 
+* [**Matchable PO lines only**](purchase-order/purchase-order.md): Laadt alleen de inkooporderregels die nog kunnen worden gematcht. Gebruikers kunnen alle regels op het scherm voor PO-matching tonen. De schakelaar verschijnt wanneer **Inkooporder** en **PO-match serverzijde** aan staan, en heeft geen effect zolang **Exporteer niet-overeenkomende inkooporderregels** of **Allow pre-payment before goods receipt** aan staat, omdat die elke inkooporderregel nodig hebben.
+* [**Allow pre-payment before goods receipt**](purchase-order/purchase-order.md#vooruitbetaling-vóór-goederenontvangst): Matcht een factuur met de bestelde hoeveelheid in plaats van de ontvangen hoeveelheid. Verschijnt alleen voor de factuur, met **Inkooporder** aan en als gematchte hoeveelheid **Ontvangen hoeveelheid**.
+* [**Export quantity in base unit of measure**](purchase-order/export-quantity-in-base-unit-of-measure.md): Rekent de geëxporteerde hoeveelheid en eenheidsprijs van gematchte regels om naar de basiseenheid van de inkooporderregel.
+
 ### De matchingregels als diagram bekijken
 
-De PO-matchingregels zijn meer dan een lijst. DocBits kan de actieve regelset als stroomdiagram tekenen. Je ziet in welke volgorde de regels worden geprobeerd en waar de matching stopt.
-
-1. Schakel in de kaart **Inkooporder** **PO-match serverzijde** in en klik op **PO-matchingregels configureren**.
-2. Klik bovenaan de pagina op **Regels weergegeven als diagram**. Het diagram opent in een paneel naast de regels.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-nl.png" alt="Het regelsetdiagram met vijf fasen van single match validation tot fallback logic"><figcaption><p>De regelset als diagram. Vijf fasen, van boven naar beneden.</p></figcaption></figure>
-
-Lees het diagram van boven naar beneden. DocBits probeert de fasen in deze volgorde: **Single match validation**, **Multi match validation**, **Total match validation**, **Single mismatch validation** en **Fallback logic**. Elke fase probeert maximaal drie passes: **Exact match for all rules**, **Tolerance-based match** en **Package criteria**. Een groene pijl betekent dat er een match is gevonden en de verwerking stopt. Een rode pijl betekent dat er geen match is, dus gaat DocBits verder met de volgende stap. Aan het einde is het resultaat **Overeenkomst gevonden** of **Geen overeenkomst gevonden**.
-
-Onder het diagram toont het paneel **Regels op basis van prioriteit, per fase**. Bij elke regel zie je de kolommen die worden vergeleken, de tolerantie en de opties **Automatische match**, **Handmatige match** en **Terugvaloptie**.
-
-<figure><img src="../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-nl.png" alt="De lijst met regels op prioriteit per fase met de vergeleken kolommen, de tolerantie en de regelopties"><figcaption><p>Onder het diagram: de regels van elke fase met de kolommen die ze vergelijken.</p></figcaption></figure>
-
-**Voorbeeld.** Een factuurregel heeft artikelnummer 4711, hoeveelheid 10 en eenheidsprijs 10.40. De inkooporderregel heeft artikelnummer 4711, hoeveelheid 10 en eenheidsprijs 10.00. De tolerantie voor de eenheidsprijs is 5 %.
-
-* Pass **1.1 Exact match for all rules** mislukt, omdat 10.40 niet gelijk is aan 10.00. De rode pijl leidt naar de volgende pass.
-* Pass **1.2 Tolerance-based match** slaagt. Het verschil is 4 %, wat binnen 5 % valt. De groene pijl leidt naar **Overeenkomst gevonden** en de verwerking stopt.
-
-In het diagram is dit het pad 1.1, dan 1.2, dan **Overeenkomst gevonden**. Voor het pad dat een enkel document heeft afgelegd, zie [Touchless Intelligence: PO-matchingdiagnose](../../../../touchless-po-matching-diagnosis.md). Voor alle details van de regelpagina zie [Regels voor het matchen van inkooporders](purchase-order/purchase-order-matching-rules.md).
+DocBits kan de actieve regelset voor PO-matching als stroomdiagram tekenen, zodat je ziet in welke volgorde de regels worden geprobeerd en waar de matching stopt. Schakel **PO-match serverzijde** in, klik op **PO-matchingregels configureren** en daarna op **Regels weergegeven als diagram**. Het diagram, de fasen ervan en een uitgewerkt voorbeeld worden beschreven op de pagina [Regels voor het matchen van inkooporders](purchase-order/purchase-order-matching-rules.md#regelset-als-diagram). Voor het pad dat een enkel document heeft afgelegd, zie [Touchless Intelligence: PO-matchingdiagnose](../../../../touchless-po-matching-diagnosis.md).
 
 ### PO-tolerantie-instelling
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance-nl.png" alt="Het blok PO-tolerantie-instelling met tolerantie voor hoeveelheid en eenheidsprijs"><figcaption><p>Tolerantie voor hoeveelheid en eenheidsprijs.</p></figcaption></figure>
 
-Met de [**PO-tolerantie-instelling**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) stel je tolerantieniveaus in voor hoeveelheid en eenheidsprijs, zodat kleine afwijkingen niet als mismatches worden gemarkeerd. Voor elke waarde kies je de hoeveelheid en de eenheid, een absolute **Waarde** of een percentage (**%**). Het blok bevat ook de [**Extra PO-tolerantie-instelling**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#instelling-om-extra-aankooporder-tolerantie-instellingen-te-configureren) voor vracht, kosten en belastingen, en de [**PO-uitschakelstatussen**](purchase-order/purchase-order-disable-statuses.md).
+De [**PO-tolerantie-instelling**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) is een schakelaar. Wanneer die aan staat, kun je tolerantieniveaus instellen voor hoeveelheid en eenheidsprijs, zodat kleine afwijkingen niet als mismatches worden gemarkeerd. Voor elke waarde kies je de hoeveelheid en de eenheid, een absolute **Waarde** of een percentage (**%**). Een percentage moet tussen 1 en 100 liggen. Het blok bevat ook de [**Extra PO-tolerantie-instelling**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#instelling-om-extra-aankooporder-tolerantie-instellingen-te-configureren) voor vracht, kosten en belastingen, en de [**PO-uitschakelstatussen**](purchase-order/purchase-order-disable-statuses.md).
 
 {% hint style="info" %}
-Wanneer het attribuut `CUSTOM_RANGE_FOR_PO_TOLERANCE` van het documenttype is ingeschakeld, komen de toleranties voor eenheidsprijs en hoeveelheid uit deze instellingen van het documenttype en niet uit de regelset. Het regeldiagram op de [pagina met PO-matchregels](purchase-order/purchase-order-matching-rules.md) toont in dat geval een opmerking.
+Wanneer de schakelaar **PO-tolerantie-instelling** aan staat, komen de toleranties voor eenheidsprijs en hoeveelheid uit deze instellingen van het documenttype en niet uit de regelset. Het regeldiagram op de [pagina met PO-matchregels](purchase-order/purchase-order-matching-rules.md) toont in dat geval een opmerking.
 {% endhint %}
 
 ### Leveranciersartikelnummerkaart
@@ -98,8 +85,8 @@ De kaart **Goedkeuring en afwijzing** bevat de goedkeuringsworkflow en de formul
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-nl.png" alt="De kaart Goedkeuring en afwijzing"><figcaption><p>De kaart Goedkeuring en afwijzing.</p></figcaption></figure>
 
-* **Goedkeuren vóór export**: Documenten moeten worden goedgekeurd voordat ze kunnen worden geëxporteerd. **Ontwerpgoedkeuringsformulier** opent de **Lay-outbouwer** voor het goedkeuringsscherm.
-* **Goedkeuren voor export V2**: Activeert Goedkeuring V2, die dynamische velden ondersteunt in plaats van statische.
+* **Goedkeuren vóór export**: Documenten moeten worden goedgekeurd voordat ze kunnen worden geëxporteerd; tot dan wachten ze op een beoordelaar. **Ontwerpgoedkeuringsformulier** opent de **Lay-outbouwer** voor het goedkeuringsscherm. Zorg dat beoordelaars en rechten bestaan voordat je de schakelaar inschakelt.
+* **Goedkeuren voor export V2**: Activeert Goedkeuring V2, die dynamische velden ondersteunt in plaats van statische. Verschijnt alleen zolang **Goedkeuren vóór export** aan staat.
 * **Tweede goedkeuring**: Voegt een extra laag van goedkeuring toe.
 * [**Goedkeuringsstempel**](approval/approval-stamp.md): Voegt een stempel toe aan het document wanneer het is goedgekeurd.
 * [**Goedkeuringsgeschiedenis**](approval/approval-history.md): Toont de goedkeuringsgeschiedenis in het goedkeuringsscherm en in de veldvalidatie.
@@ -114,19 +101,23 @@ De kaart **Vertex belastingverificatie** bevat **Ontwerp Vertex Belastingverific
 
 ## Validatie van elektronische facturen
 
-De kaart **Validatie van elektronische facturen** schakelt de validatie van binnenkomende e-facturen in en laat je bepalen of de leverancier een bericht krijgt wanneer een factuur wordt afgewezen. Zie [Validatie van elektronische facturen](../../../document-processing/e-documents/validation-rules.md).
+De kaart **Validatie van elektronische facturen** schakelt de validatie van binnenkomende e-facturen in en laat je bepalen of de leverancier een bericht krijgt wanneer een factuur wordt afgewezen. Gebruik de kaart wanneer je e-facturen ontvangt en ongeldige facturen bij binnenkomst wilt afvangen; de leverancier informeren is optioneel, dus controleer of je leveranciers zulke berichten moeten ontvangen voordat je de schakelaar inschakelt. Zie [Validatie van elektronische facturen](../../../document-processing/e-documents/validation-rules/README.md).
 
 ## Tabel extractie
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-table-extraction-nl.png" alt="De kaart Tabel extractie"><figcaption><p>De kaart Tabel extractie.</p></figcaption></figure>
 
-* **Tabelvalidatie overslaan**: Omzeilt de standaardvalidatie van tabelgegevens. Gebruik deze optie wanneer flexibele gegevensverwerking nodig is of wanneer bepaalde validatiestappen kunnen worden overgeslagen om de prestaties te verbeteren.
+* **Tabelvalidatie overslaan**: Omzeilt de standaardvalidatie van tabelgegevens. Met de schakelaar aan wordt de tabel nog steeds gecontroleerd, maar het resultaat wordt altijd als geldig behandeld, zodat geëxtraheerde tabelregels nooit als ongeldig worden gemeld. DocBits wordt er niet sneller door. Validatie overslaan verlaagt de bescherming tegen verkeerd geëxtraheerde regels, dus gebruik het alleen voor documenttypen waarvan de tabelinhoud elders wordt gecontroleerd.
+
+## Controle van het totaalbedrag
+
+De kaart **Total Amount Validation** bepaalt hoe strikt het berekende totaalbedrag van een document wordt vergeleken met het geëxtraheerde: een exacte overeenkomst, of een tolerantie als bedrag of percentage. De kaart wordt getoond voor factuur, orderbevestiging, creditnota en klantorders. Zie [Total Amount Validation](total-amount-validation.md).
 
 ## Exportinstellingen
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-nl.png" alt="De kaart Exportinstellingen"><figcaption><p>De kaart Exportinstellingen.</p></figcaption></figure>
 
-* **Meerdere exporten**: Staat toe dat een document meer dan één keer wordt geëxporteerd.
+* **Meerdere exporten**: Staat meer dan één exportconfiguratie voor het documenttype toe. Standaard staat de schakelaar uit; zonder wordt een tweede exportconfiguratie voor hetzelfde documenttype geweigerd. Gebruik hem bewust: meerdere configuraties die naar hetzelfde ERP exporteren, kunnen dubbele boekingen veroorzaken.
 * **Exporteer naar PDF-formaat**: **Exportbestandsformaat** stelt het PDF-formaat in dat wordt gebruikt bij het exporteren van documenten, bijvoorbeeld **Origineel document**.
 * [**Alternatieve export**](purchase-order/alternate-export.md): Stelt een alternatieve export in voor een gekozen documentstatus. Kies de **Status** en de **Exportconfiguratie** die ervoor wordt uitgevoerd en schakel de instelling daarna in.
 
@@ -134,4 +125,4 @@ De kaart **Validatie van elektronische facturen** schakelt de validatie van binn
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-duplicate-detection-nl.png" alt="De kaart Duplicaatdetectie"><figcaption><p>De kaart Duplicaatdetectie.</p></figcaption></figure>
 
-De kaart bevat **Detectie van dubbele documenten** met de velden die bepalen wat als duplicaat telt en het interval waarin documenten worden vergeleken, plus de opties **Detectie van dubbele facturen**, **Dubbele documentexport blokkeren** en **Negeer de belastingvrije lijn**. Alle drie dragen het label **Aanbevolen**. Zie [Duplicaatdetectie](duplicate-document-handling.md) voor hoe een gemarkeerd document wordt afgehandeld.
+De kaart bevat **Detectie van dubbele documenten** met de velden die bepalen wat als duplicaat telt en het interval waarin documenten worden vergeleken, plus de opties **Detectie van dubbele facturen**, **Dubbele documentexport blokkeren** en **Negeer de belastingvrije lijn**. Alle drie dragen het label **Aanbevolen**. **Negeer de belastingvrije lijn** staat standaard aan. Zie [Duplicaatdetectie](duplicate-document-handling.md) voor hoe een gemarkeerd document wordt afgehandeld.

@@ -1,5 +1,9 @@
 # EMVCo MPM (Door Handelaar Gepresenteerde QR)
 
+{% hint style="info" %}
+Deze pagina is een naslag van de geëxtraheerde veldnamen, die in de API-respons van het document worden teruggegeven. Ze is vooral nuttig voor integratiepartners en voor het koppelen van velden in exports en validatie.
+{% endhint %}
+
 ## Overzicht
 
 **EMVCo MPM** (Merchant-Presented Mode) is de wereldwijde QR-codespecificatie onderhouden door EMVCo — hetzelfde orgaan achter chipkaart- en contactloze betalingsstandaarden. Eén enkele TLV-envelop (Tag-Length-Value) wordt gedeeld door meer dan een dozijn nationale instant-betalingssystemen, zodat één parser **Pix** (Brazilië), **UPI** (India), **PayNow** (Singapore), **PromptPay** (Thailand), **QRIS** (Indonesië), **QR Ph** (Filippijnen), **VietQR** (Vietnam), **FPS** (Hongkong), **DuitNow** (Maleisië), **NETS** (Singapore) en meer ontsluit.
@@ -8,12 +12,7 @@
 
 Elke EMVCo MPM-payload deelt dezelfde envelop: hij begint met `000201` (Payload Format Indicator = 01) en eindigt met `6304<CRC>` waar `<CRC>` een 4-hex CRC16-CCITT-FALSE-checksum is. Binnenin dragen TLV-gecodeerde tags 26–51 **Merchant Account Info**-templates geïdentificeerd door een **GUI-subtag** — die GUI-tag is hoe DocBits detecteert tot welk nationaal schema de QR behoort. De CRC wordt gevalideerd en het resultaat blootgesteld als een boolean, zodat handelaren gemanipuleerde QR-codes kunnen detecteren.
 
-#### Belangrijkste Voordelen
-
-* **Eén extractor, veel schema's**: één generieke TLV-parser behandelt de gehele EMVCo MPM-familie.
-* **Nationale schema's geïdentificeerd**: de output bevat een benoemd schema (bijv. `pix`, `upi`, `paynow`), zodat downstream logica schoon kan vertakken.
-* **CRC-geldigheid blootgesteld**: `emvmpm_crc16_valid` onthult gemanipuleerde of corrupte QR-codes.
-* **Valuta-normalisatie**: numerieke ISO 4217-valutacodes worden automatisch gemapt naar alpha-3 (20+ valuta; niet-gemapt numeriek blijft onveranderd).
+Deze codes zijn alleen relevant als uw documenten ze daadwerkelijk bevatten; ze worden automatisch herkend en anders genegeerd.
 
 ***
 
@@ -71,17 +70,6 @@ Alle velden gebruiken de prefix `emvmpm_`:
 }
 ```
 
-***
+### Activeren
 
-### Hoe de Functie In te Schakelen
-
-Parsing van EMVCo MPM wordt afgedekt door de algemene **Barcode / QR-Code Extractie** schakelaar — er is geen standaardspecifieke configuratie nodig.
-
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   * Gebruik de schuifregelaar om deze in te schakelen.
-
-Voor de volledige lijst van Betalings-QR-code standaarden, zie de [Overzichtspagina](./README.md).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).

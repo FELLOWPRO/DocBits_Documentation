@@ -6,9 +6,19 @@ De instelling **Barcodetoewijzing** (Barcode Assignment) voegt een barcodehulpmi
 
 Deze instelling is **standaard uitgeschakeld**.
 
+### Hoe in te schakelen
+
+1. Ga naar **Settings**.
+2. Selecteer **Document Processing** (zijbalkgroep **Documentverwerking**).
+3. Selecteer **Module**.
+4. Open de sectie **Document Type**.
+5. Zoek **Barcode Assignment** en zet de schakelaar aan.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schakelaar Barcodetoewijzing"><figcaption><p>De schakelaar Barcodetoewijzing in Settings → Document Processing → Module.</p></figcaption></figure>
+
 ### Wat u krijgt als u het inschakelt
 
-Zodra de instelling is ingeschakeld, verschijnt er een nieuwe **barcodeknop** (een QR-code-pictogram) in de werkbalk aan de rechterkant van het **validatiescherm** (`/field_validation_v1/…`). Deze knop is het startpunt van de hele functie — zonder de instelling blijft het pictogram verborgen.
+Zodra de instelling is ingeschakeld, verschijnt er een nieuwe **barcodeknop** (een QR-code-pictogram) in de werkbalk aan de rechterkant van het **validatiescherm**. Deze knop is het startpunt van de hele functie — zonder de instelling blijft het pictogram verborgen.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="Het barcodepictogram (QR-code) in de validatiewerkbalk"><figcaption><p>Wanneer de instelling is ingeschakeld, verschijnt het barcodepictogram in de validatiewerkbalk.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits detecteert de barcodes tijdens de documentverwerking en biedt hun gedeco
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Demofactuur met meerdere barcodetypes"><figcaption><p>Voorbeeld van een DocBits-demofactuur met drie barcodetypes (QR-code → ordernummer, Code 128 → factuurnummer, EAN-13 → leveranciers-GLN), die elk een waarde coderen die u aan een veld kunt toewijzen.</p></figcaption></figure>
 
 {% hint style="info" %}
-Welke barcodetypes worden gedetecteerd, wordt bepaald door de instelling **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Als het dialoogvenster *“no barcodes extracted found”* toont, zorg er dan voor dat barcode-extractie is ingeschakeld en dat de verwachte types (bijv. `QRCODE`, `CODE128`, `EAN13`) zijn geselecteerd. Zie [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Welke barcodetypes worden gedetecteerd, wordt bepaald door de instelling **Bar-Code / QR Code Extraction**. Als het dialoogvenster *“no barcodes extracted found”* toont, zorg er dan voor dat barcode-extractie is ingeschakeld en dat de verwachte types (bijvoorbeeld QR-code, Code 128, EAN-13) zijn geselecteerd. Zie [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Het dialoogvenster Barcodetoewijzing gebruiken
@@ -41,16 +51,6 @@ Welke barcodetypes worden gedetecteerd, wordt bepaald door de instelling **Bar-C
 5. Zodra u een veld selecteert, wordt dat veld gevuld met de waarde van de barcode.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-nl.png" alt="Niet-opgeslagen koppeling met het inkooporderveld."><figcaption><p>Niet-opgeslagen koppeling met het inkooporderveld.</p></figcaption></figure>
-
-### Hoe in te schakelen
-
-1. Ga naar **Instellingen**.
-2. Selecteer **Documentverwerking**.
-3. Selecteer **Module**.
-4. Open de sectie **Documenttype**.
-5. Zoek **Barcodetoewijzing** en zet de schakelaar aan.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schakelaar Barcodetoewijzing"><figcaption><p>De schakelaar Barcodetoewijzing in Instellingen → Documentverwerking → Module.</p></figcaption></figure>
 
 ### Voordelen
 

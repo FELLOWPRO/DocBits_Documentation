@@ -1,26 +1,16 @@
-# Problemen oplossen
+# Probleemoplossing
 
-## Veelvoorkomende problemen oplossen
+Typische problemen met velden en hoe u de instelling erachter vindt. Alle instellingen staan op de pagina **Field Settings**: **Instellingen → Documentverwerking → Documenttypen**, en kies daarna **Fields** op de kaart van het documenttype.
 
-Hieronder vindt u tips voor veelvoorkomende problemen in een documentverwerkingssysteem, zoals onjuiste gegevensinvoer in velden, OCR-fouten en problemen met validatieregels:
+| Symptoom | Wat u controleert |
+| --- | --- |
+| Een veld blijft na extractie leeg | Controleer in de veldrij **Use AI**. **No** betekent dat de AI-extractie het veld niet vult; **Default** behoudt het ingebouwde gedrag van het veld. |
+| Een document kan niet worden gevalideerd en een veld is als verplicht gemarkeerd | Het veld is **Required** en heeft geen waarde. Vul het veld in, of schakel **Required** voor het documenttype uit als de waarde niet altijd aanwezig is. |
+| Een veld toont "requires validation" | **Force Validation** is ingeschakeld voor het veld. Een gebruiker moet de waarde in het validatiescherm bevestigen. Schakel het alleen uit als de waarde geen handmatige controle nodig heeft. |
+| Een veld toont een melding voor lage zekerheid of lage matchscore | De herkenningszekerheid ligt onder de drempel **OCR**, of de match ligt onder de drempel **Match Score** van het veld (of van de standaardschuifregelaars bovenaan). Controleer de waarde; verlaag de drempel alleen als de waarschuwingen niet nuttig zijn. |
+| Een veld kan niet worden bewerkt | **Read Only** is ingeschakeld voor het veld. |
+| Een veld wordt niet getoond | **Hidden** is ingeschakeld voor het veld. Het inschakelen van Hidden schakelt ook Required en Force Validation uit. |
+| Een wijziging heeft geen effect | Er is niet op **Save Settings** geklikt, of u hebt een ander documenttype gewijzigd. Instellingen worden per documenttype opgeslagen. |
+| Veel velden zijn tegelijk gewijzigd | Het selectievakje in een kolomkop schakelt die kolom in één keer in of uit voor elk veld van het documenttype. Controleer de rijen vóór het opslaan, of let erop dat **Restore defaults** alle veldinstellingen van het documenttype onmiddellijk en zonder bevestiging terugzet. De schuifregelaars voor OCR en Match Score overschrijven de waarde van elke rij. |
 
-### Velden leggen gegevens niet correct vast:
-
-* Controleer of het betrokken veld het juiste veldtype heeft en alle vereiste eigenschappen correct zijn ingesteld.
-* Geef gebruikers duidelijke instructies voor het invullen van het veld en bied zo nodig training of richtlijnen.
-* Blijft het probleem bestaan, test dan of het systematisch optreedt of alleen bij bepaalde invoer. Dit helpt de oorzaak nauwkeuriger te bepalen.
-
-### OCR-fouten:
-
-* Controleer de kwaliteit van de gescande documenten, waaronder de leesbaarheid van de tekst en eventuele vervorming of onscherpte.
-* Pas OCR-instellingen, zoals taal, tekstherkenningsalgoritme en andere parameters, aan om de nauwkeurigheid te verbeteren. Gebruik een OCR-voorbeeldweergave of testverwerking om de prestaties te controleren en mogelijke foutbronnen te vinden.
-* Als OCR-fouten blijven optreden, kunt u een geavanceerder OCR-systeem of externe OCR-diensten overwegen.
-
-### Problemen met validatieregels:
-
-* Controleer of validatieregels correct zijn ingesteld en aan de gewenste criteria voldoen.
-* Zorg dat validatieregels niet te beperkend zijn en goed aansluiten op de werkelijke gegevens.
-* Test of validatieregels naar verwachting werken en juist reageren op onverwachte gegevens en grensgevallen.
-* Geef gebruikers instructies en foutmeldingen die validatiefouten uitleggen en helpen de juiste gegevens in te voeren.
-
-Door deze problemen systematisch te onderzoeken en op te lossen, kunt u de prestaties en nauwkeurigheid van uw documentverwerkingssysteem verbeteren en de werking soepel en efficiënt houden.
+Voor de betekenis van elke kolom zie [Velden](README.md) en [Validatie en Match Score instellen](setting-validation-and-match-score.md).

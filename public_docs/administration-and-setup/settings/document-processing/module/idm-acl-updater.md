@@ -2,17 +2,16 @@
 
 ## Overzicht
 
-De ACL-Updater module is verantwoordelijk voor het bijwerken en beheren van Access Control Lists (ACL's) binnen DocBits. Dit zorgt ervoor dat de juiste machtigingen en beveiligingsmaatregelen aanwezig zijn voor documenttoegang en -verwerking.
+Een ACL (Access Control List) in Infor IDM bepaalt wie een document mag zien of ermee mag werken. De module IDM ACL Updater beheert de ACL's van documenten die DocBits naar Infor IDM exporteert. Ze bewaart een koppeling van een Infor-documenttype en de oude ACL-status naar de nieuwe ACL-status, zodat het geëxporteerde document de juiste toegangsrechten krijgt.
+
+Een koppeling kan bijvoorbeeld bepalen dat documenten van een IDM-documenttype met de ACL-status "A" na de export de status "B" krijgen (de waarden zijn illustratief; gebruik de ACL-namen die in uw IDM zijn gedefinieerd).
 
 ## Activatie-instructies
 
 Om de ACL-Updater module te activeren, volg je deze stappen:
 
-1. Navigeer naar **Instellingen**.
-2. Selecteer **Documentverwerking**.
-3. Selecteer **Module**.
-4. Ga naar **Documenttype**.
-5. Activeer de **IDM ACL-Updater** door de bijbehorende schuifregelaar in te schakelen.
+1. Ga naar **Settings → Document Processing → Module → Document Integration** (zijbalkgroep **Documentverwerking**).
+2. Activeer de **IDM ACL Updater** door de bijbehorende schuifregelaar in te schakelen.
 
 Zodra de module is geactiveerd, kun je een **ION Mapping File** selecteren om te gebruiken.
 
@@ -27,3 +26,7 @@ Om ACL-informatie toe te voegen, klik je op de **Toevoegen** knop. Je kunt vervo
 * **New IDM ACL status**
 
 <figure><img src="../../../../.gitbook/assets/IDM-ACL-UPDATER2.png" alt="" width="563"><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+Een onjuiste koppeling geeft geëxporteerde documenten de verkeerde toegangsrechten in Infor IDM. Test een koppeling eerst met een niet-kritiek documenttype.
+{% endhint %}

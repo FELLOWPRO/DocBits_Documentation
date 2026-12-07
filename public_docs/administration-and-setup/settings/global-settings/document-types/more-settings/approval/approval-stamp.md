@@ -1,31 +1,28 @@
 # Goedkeuringsstempel
 
-Een goedkeuringsstempel is een annotatie in het goedkeuringsproces wanneer de optie voor dat documenttype is ingeschakeld. Hiermee kan een controleur nagaan wie een document heeft goedgekeurd en wanneer. Controleer de annotatie en het PDF-resultaat met een testfactuur in het werkproces dat je organisatie daadwerkelijk gebruikt.
+De goedkeuringsstempel markeert een document als goedgekeurd. Is de optie aan en keurt een beoordelaar een document goed, dan plaatst DocBits een stempel op de documentpagina met de naam van de goedkeurder en de datum en tijd van de goedkeuring. Wie het document opent, of de document-PDF die uw workflow produceert, ziet wie het heeft vrijgegeven en wanneer, zonder de goedkeuringsgeschiedenis te openen.
 
-## De optie vinden
+De stempel wordt één keer per document toegevoegd: draagt het document al een goedkeuringsstempel, dan voegt een volgende goedkeuring geen tweede toe. Het is een optionele aanvulling op de [goedkeuringsworkflow](README.md) en staat los van **Tweede goedkeuring** en de [goedkeuringsgeschiedenis](approval-history.md); het inschakelen van de ene schakelt de andere niet in.
 
-1. Open met een beheerdersaccount **Documenttypen** in de beheerinstellingen. Zoek het type dat je wilt configureren, bijvoorbeeld **Factuur**, en selecteer het **tandwielpictogram** op die kaart. Het tandwiel opent **Meer instellingen** voor dat documenttype.
+## De stempel inschakelen
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-nl-20261031.png" alt="Actuele Nederlandse kaart Factuur met Activeren, Extractie en het tandwiel voor Meer instellingen"><figcaption><p>Echte kaart Factuur in de Nederlandse Dev-interface. Het tandwiel opent Meer instellingen; er is geen instelling gewijzigd.</p></figcaption></figure>
+1. Open **Instellingen → Documentverwerking → Documenttypen**.
+2. Selecteer op de kaart van het documenttype, bijvoorbeeld **Factuur**, het **tandwielpictogram** om **Meer instellingen** te openen.
 
-   **Activeren** bepaalt de beschikbaarheid van het documenttype en **Extractie** de extractiemodus. De koppelingen onderaan de kaart openen afzonderlijke onderdelen: **Indelingen**, **Velden**, **Tabellen**, **Validatieregels**, **Transformatieregels**, **Scripts**, **Modeltraining**, **E-Doc**, **Document-subtypen** en **Logboeken**. Welke koppelingen beschikbaar zijn, hangt af van de modules en instellingen van het type. Gebruik het tandwiel om de stempelinstelling te vinden.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-nl-20261031.png" alt="Kaart van het documenttype Factuur met het tandwielpictogram dat Meer instellingen opent"><figcaption><p>Het tandwielpictogram op de kaart van het documenttype opent Meer instellingen.</p></figcaption></figure>
 
-2. Vouw in **Meer instellingen** de sectie **Goedkeuring en afwijzing** uit. Zoek **Goedkeuringsstempel** naast **Goedkeuren vóór export**, **Tweede goedkeuring** en **Goedkeuringsgeschiedenis**. De afbeelding toont de bestaande stempelinstelling **uitgeschakeld**; in je eigen organisatie kan de toestand anders zijn. Er is geen goedgekeurd document te zien.
+3. Klap **Goedkeuring en afwijzing** uit en schakel **Goedkeuringsstempel** in. De schakelaar staat naast **Goedkeuren vóór export**, **Tweede goedkeuring** en **Goedkeuringsgeschiedenis**. De instelling wordt opgeslagen zodra u de schakelaar omzet en geldt alleen voor dit documenttype.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-nl-20261031.png" alt="Actuele Nederlandse sectie Goedkeuring en afwijzing van Factuur met Goedkeuringsstempel uitgeschakeld en de andere workflowopties"><figcaption><p>Echte Nederlandse Dev-weergave van Goedkeuring en afwijzing. De schakelaarstanden zijn alleen gelezen.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-nl-20261031.png" alt="Kaart Goedkeuring en afwijzing met de schakelaar Goedkeuringsstempel naast de andere goedkeuringsopties"><figcaption><p>De kaart Goedkeuring en afwijzing. Goedkeuringsstempel is hier uitgeschakeld.</p></figcaption></figure>
 
-   **Goedkeuren vóór export**, **Goedkeuren voor export V2**, **Tweede goedkeuring** en **Goedkeuringsgeschiedenis** zijn afzonderlijke workflowinstellingen. De ontwerpkoppelingen openen de editors voor de goedkeurings-, beoordelings- of afwijzingsformulieren. Je hoeft deze editors niet te openen om de stempelinstelling te bekijken.
+De stempel wordt geplaatst wanneer een document wordt goedgekeurd en verschijnt dus alleen bij documenten die een goedkeuringsstap doorlopen.
 
-3. Wijzig **Goedkeuringsstempel** pas nadat je binnen de organisatie hebt afgesproken hoe goedkeuringen en exports werken. **Een wijziging van de schakelaar slaat de instelling onmiddellijk op.** Leg de vorige stand vast, zodat je het effect op een testfactuur kunt verifiëren.
+## Wat te controleren
 
-## Een goedkeuring verifiëren
+* Keur een testdocument van dit type goed met een bevoegd account, open het opnieuw en controleer of de stempel de verwachte naam en datum toont.
+* Downloadt of exporteert uw proces het document als PDF, controleer dan ook dat bestand, omdat de PDF die uw workflow gebruikt bepaalt of de stempel daar zichtbaar is.
+* Ontbreekt de stempel, controleer dan het documenttype, de goedkeuringsstatus van het document en de schakelaar.
 
-Stuur een synthetische factuur van dit documenttype door de ingestelde goedkeuringsworkflow. Keur deze in de goedkeuringsstap van die workflow goed met een gemachtigd testaccount. Open het goedgekeurde document opnieuw en controleer of de annotatie de verwachte naam en datum bevat. Bekijk ook de gedownloade PDF die je werkproces daadwerkelijk gebruikt. Ontbreekt de stempel, controleer dan het documenttype, de goedkeuringsstatus, de instelling en de exportconfiguratie.
-
-De goedkeuringsstempel staat los van **Tweede goedkeuring** en **Goedkeuringsgeschiedenis**. Het inschakelen van de ene optie bewijst niet dat de andere zijn geconfigureerd. De beschikbare downloadacties op het dashboard en het exportformaat naar IDM zijn afhankelijk van de omgeving en zijn voor deze pagina niet geverifieerd; daarom belooft deze handleiding geen specifieke labels in het downloadmenu en geen automatische IDM-uitvoer.
-
-De twee opnamen tonen echte Nederlandse Dev-weergaven. Er is tijdens deze controle geen schakelaar gewijzigd en geen document goedgekeurd of geëxporteerd. Voor de gestempelde eindtoestand is een afzonderlijke synthetische goedgekeurde testfactuur nodig.
-
-## Bevindingen over de app-vertaling
-
-De huidige Nederlandse kaart toont **Standaard**, **Activeren** en **Extractie**. De sectie heet **Goedkeuring en afwijzing** en bevat **Goedkeuringsstempel** en **Goedkeuringsgeschiedenis**, zoals in de afbeeldingen. **ONTWERPGOEDKEURINGSFORMULIER** opent de editor van het goedkeuringsformulier; dit is niet de stempelschakelaar. **ONTWERP IN BEOORDELINGSFORMULIER** en **ONTWERP AFWIJZINGSFORMULIER** openen de andere formuliereditors. De labels zijn overgenomen zoals ze in de interface staan, zodat je het juiste bedieningselement kunt herkennen.
+{% hint style="info" %}
+De stempel bevat de naam van de goedkeurende gebruiker. Houd hier rekening mee voordat u goedgekeurde documenten met externe partijen deelt.
+{% endhint %}

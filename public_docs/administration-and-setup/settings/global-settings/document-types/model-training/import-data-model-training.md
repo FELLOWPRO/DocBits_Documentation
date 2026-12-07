@@ -1,28 +1,27 @@
-# Gegevens importeren voor modeltraining
+# Voorbeelddocumenten voor modeltraining importeren
 
-## Opstellen, importeren en controleren van voorbeelddocumenten
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-nl-light-20261029.png" alt="Schema van de importstappen: PDF-documenten voorbereiden, het formaat kiezen, ze in de trainingslijst importeren"></picture><figcaption><p>Voorbeelddocumenten voorbereiden, importeren en controleren</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-nl-light-20261029.png" alt="Opstellen, importeren en controleren van voorbeelddocumenten"></picture><figcaption><p>Opstellen, importeren en controleren van voorbeelddocumenten</p></figcaption></figure>
+Importeren voegt voorbeelddocumenten toe aan de trainingslijst van een documenttype. Geïmporteerde voorbeelden worden door **Train model** gebruikt samen met de trainingsvoorbeelden die DocBits automatisch uit uw verwerkte documenten verzamelt.
 
-Kies representatieve voorbeelddocumenten, bereid de beschikbare importopties voor en controleer de importstatus. Alleen succesvol geïmporteerde voorbeelden zijn klaar voor verdere training. Los importfouten op vóór de volgende stap en houd onafhankelijke testdocumenten gescheiden van de trainingsdataset.
+## De documenten voorbereiden
 
+* Gebruik PDF-bestanden. Andere bestandstypen worden geweigerd met de melding dat alleen PDF-bestanden kunnen worden geüpload.
+* Kies documenten die de lay-outs, talen en leveranciers vertegenwoordigen die u verwerkt. Meerdere verschillende voorbeelden zijn beter dan veel kopieën van dezelfde lay-out.
+* Verwijder duplicaten. Een document dat al in de lijst staat, wordt geweigerd als "already uploaded".
+* Houd documenten voor het testen gescheiden van de trainingsdocumenten. Zie [Het model testen](testing-the-model.md).
 
-Bereid documenten voor die representatief zijn voor de formaten, talen en documenttypen van de organisatie. Gebruik alleen bestandsformaten die je installatie accepteert. Vermijd duplicaten en houd trainingsdocumenten gescheiden van de documenten voor de evaluatie.
+## De documenten importeren
 
-## Import openen
+1. Open **Instellingen → Documentverwerking → Documenttypen** en selecteer **Model Training** op de kaart van het documenttype.
+2. Klik op **Import**. Het dialoogvenster **Document Uploader** opent.
+3. Kies de **Amount & Date Format** die bij de bestanden past. Die wordt opgeslagen als herkomst van het voorbeeld, en dat is wat DocBits leert voor de herkomst van uw documenten. `1.234,56` en `1,234.56` gebruiken bijvoorbeeld verschillende scheidingstekens, en `05/06/2026` wordt gelezen volgens het gekozen formaat.
+4. Sleep de PDF-bestanden naar het dialoogvenster of selecteer ze met het uploadveld.
 
-Open de modeltraining bij het gewenste documenttype en kies de importfunctie.
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-nl.png" alt="Dialoogvenster Document Uploader geopend vanuit Train Model met de keuzelijst voor bedrag- en datumnotatie, het gebied voor slepen en neerzetten en het uploadveld; geen bestanden geselecteerd"><figcaption><p>Het dialoogvenster <strong>Document Uploader</strong>: kies het bedrag- en datumformaat en selecteer dan de bestanden.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-nl.png" alt="Bediening voor importeren, modeltraining en classificatietests. Deze opname toont geen uitgevoerd trainings- of nauwkeurigheidsresultaat."><figcaption><p>Bediening voor importeren, modeltraining en classificatietests. Deze opname toont geen uitgevoerd trainings- of nauwkeurigheidsresultaat.</p></figcaption></figure>
+Na het uploaden verschijnen de documenten in de trainingslijst. Wordt de upload geweigerd, dan noemt de melding de reden (verkeerd bestandstype of al geüpload).
 
-## Formaat en bestanden kiezen
+## Volgende stap
 
-Kies het getal- en datumformaat dat bij de bestanden past en selecteer vervolgens de documenten. `1.234,56` en `1,234.56` gebruiken bijvoorbeeld verschillende scheidingstekens. Ook een datum zoals `05/06/2026` moet volgens het gekozen formaat worden geïnterpreteerd.
-
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-nl.png" alt="Documentimport met de keuze voor bedrag- en datumnotatie; er is geen bestand geüpload."><figcaption><p>Documentimport met de keuze voor bedrag- en datumnotatie; er is geen bestand geüpload.</p></figcaption></figure>
-
-Controleer de selectie voordat je de import start. Wacht tot de verwerking klaar is en controleer fouten en het toegewezen documenttype. Corrigeer onjuiste classificaties en extracties voordat je de voorbeelden voor training gebruikt.
-
-## Trainen en evalueren
-
-Train het model met de functies en rechten die je versie biedt. Evalueer het resultaat vervolgens met een afzonderlijke steekproef. Meer trainingsdocumenten garanderen op zichzelf geen betere nauwkeurigheid. Zie [Het model testen](testing-the-model.md).
+Als de lijst genoeg gevarieerde documenten bevat, klikt u op de pagina [Modeltraining](README.md) op **Train model**. Er is geen vast minimumaantal documenten. De training geldt voor uw hele organisatie, niet alleen voor dit documenttype.

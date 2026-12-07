@@ -7,7 +7,7 @@ description: BRAZIL CT-E ondersteuning voor elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Brazilië](brazil.md). Dit zijn verschillende documentfamilies. Een geconfigureerde NFS-e-versie certificeert niet elk gemeentelijk schema of elke nationale indeling voor dienstenfacturen.
+**Voordat u op dit formaat vertrouwt.** Brazilië heeft meerdere documentfamilies met verschillende schema's: NF-e (goederen, model 55), NFC-e (retail, model 65), CT-e (transport, model 57) en NFS-e (diensten). Kies de pagina die past bij de modelcode of de naamruimte van uw bestand. Landenoverzicht: [Brazilië](brazil.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -20,7 +20,11 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) is het Braziliaanse elektronische transportdocument dat wordt uitgegeven door logistieke bedrijven en vrachtvervoerders. Het documenteert de transportdienst, de vrachtkostenwaarde, herkomst- en bestemmingsgemeenten (`cMunIni` / `cMunFim`), en de vrachtprijs (`vTPrest`). In tegenstelling tot NF-e gebruikt CT-e `cteProc` als rootelement en verwijst het naar gekoppelde NF-e-documenten.
 
-## Ondersteuningsstatus
+## Waar vindt u het
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
 |-----------|--------|
@@ -28,11 +32,15 @@ CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) is het Braziliaan
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
 
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening of acceptatie door een belastingautoriteit of netwerk. Test representatieve bestanden van uw eigen handelspartners vóór de ingebruikname.
+
 ## Standaard Voorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Brazil CT-e voorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een BRAZIL CT-E document</p></figcaption></figure>
 
 ## Veldmapping
+
+De tabellen tonen waar DocBits elke waarde in het XML-bestand leest (de kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de opmerking.
 
 ### Kopvelden
 

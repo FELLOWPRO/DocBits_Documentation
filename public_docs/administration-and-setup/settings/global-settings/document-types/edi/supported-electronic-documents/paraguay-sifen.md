@@ -1,13 +1,13 @@
 ---
-description: Ondersteuning voor PARAGUAY SIFEN elektronische documenten in DocBits
+description: PARAGUAY SIFEN ondersteuning voor elektronische documenten in DocBits (DTE, SIFEN en SIFEN 150)
 ---
 
 # 🇵🇾 PARAGUAY SIFEN
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer Paraguayaanse leveranciers elektronische facturen als XML sturen. DocBits leest de XML en gebruikt die voor het voorbeeld en de factuurvelden. Deze pagina behandelt de vermeldingen DTE, SIFEN en SIFEN 150.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Paraguay](paraguay.md). Classificatievermeldingen voor creditnota’s hebben in de onderzochte status geen eigen extractiebundels. Controleer de daadwerkelijk gebruikte toewijzing en beschouw de labels niet als onderling uitwisselbaar.
+De drie vermeldingen zijn niet uitwisselbaar; controleer dus welke bij uw bestand past. Het inlezen van een bestand dient niets in bij SIFEN en een met succes ingelezen bestand is geen bewijs dat SIFEN het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap           | Waarde                                                        |
@@ -15,9 +15,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Land / Regio**     | Paraguay                                                      |
 | **Documenttypen**    | Factuur, Creditnota, Debetnota, Bronheffing                   |
 | **Formaat**          | XML                                                           |
-| **Standaard**        | SIFEN (Sistema Integrado de Facturación Electrónica Nacional) |
-
-SIFEN is het nationale geïntegreerde e-factureringssysteem van Paraguay, beheerd door de SET. Alle elektronische documenten moeten ter validatie bij SIFEN worden ingediend en ontvangen een unieke CDC-identificatie (Código de Control Digital).
+| **Standaard**        | SIFEN (Sistema Integrado de Facturación Electrónica Nacional) / DTE (Documento Tributario Electrónico) |
 
 ## Vermeldingen en versies
 
@@ -27,15 +25,13 @@ SIFEN is het nationale geïntegreerde e-factureringssysteem van Paraguay, beheer
 | `PARAGUAY SIFEN` | SIFEN is het nationale geïntegreerde systeem voor elektronisch factureren, beheerd door SET. Elektronische documenten worden ter validatie bij SIFEN ingediend en krijgen een unieke controlecode (CDC). | Factuur, Creditnota, Debetnota, Inhouding |
 | `PARAGUAY SIFEN 150` | Schemaversie 150 van SIFEN, met bijgewerkte validatieregels en veldeisen. | Factuur, Creditnota |
 
-De drie vermeldingen zijn niet uitwisselbaar. Controleer daarom welke bij uw bestand past. Het inlezen van een bestand dient niets in bij SIFEN en een met succes ingelezen bestand is geen bewijs dat SIFEN het heeft geaccepteerd. Voor creditnota's bevat de regellijst van `PARAGUAY DTE` en `PARAGUAY SIFEN` alleen een classificatievermelding en `PARAGUAY SIFEN 150` geen enkele; er is geen eigen transformatie-, voorvertonings- of extractiecomponent gemeld. Een gedeelde of terugvaltoewijzing kan van toepassing zijn, dus test een representatieve creditnota voordat u erop vertrouwt.
+## Hoe DocBits dit verwerkt
 
-## Ondersteuningsstatus
+Voor facturen heeft elke vermelding classificatie, Transformation, Preview en Extraction Paths. De [gids voor Paraguay](paraguay.md) vermeldt de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+## Beperkingen
+
+* Creditnota’s: voor `PARAGUAY DTE` en `PARAGUAY SIFEN` bevat de regellijst alleen een classificatievermelding voor creditnota’s en `PARAGUAY SIFEN 150` heeft er geen. Er is geen eigen Transformation-, Preview- of Extraction-component voor creditnota’s gemeld. Een gedeelde of terugvaltoewijzing kan van toepassing zijn; test dus een representatieve creditnota voordat u erop vertrouwt.
 
 ## Standaardvoorbeeld
 
@@ -43,4 +39,5 @@ De drie vermeldingen zijn niet uitwisselbaar. Controleer daarom welke bij uw bes
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor Paraguay](paraguay.md)

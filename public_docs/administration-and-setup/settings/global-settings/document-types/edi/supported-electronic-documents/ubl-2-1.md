@@ -4,10 +4,10 @@ description: Ondersteuning voor UBL 2.1 elektronisch document in DocBits
 
 # UBL 2.1
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina voor generieke UBL 2.1-bestanden die niet bij een landspecifieke standaard horen. DocBits leest de UBL-XML en gebruikt die voor de voorvertoning en de documentvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Internationaal](international.md). Toewijzingen voor facturen, orders, antwoorden en verzendberichten staan los van elkaar. Bestandsverwerking biedt op zichzelf geen Peppol-toegangspunt of verbinding met handelspartners.
+UBL 2.1 is een syntaxis, geen nationaal profiel. Bevat uw bestand een nationale of Peppol-profielidentificatie, gebruik dan de bijpassende vermelding, zoals [Peppol BIS 3.0](peppol-bis-3-0.md), [OIOUBL 2.1](oioubl-2-1.md) of [SI-UBL 2.0](si-ubl-2-0.md). Het lezen van een bestand verbindt u niet met het Peppol-netwerk; een toegangspunt is een aparte verbinding.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +19,19 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 UBL 2.1 (Universal Business Language) is de open OASIS-standaard voor zakelijke documenten. Het vormt de basis voor veel nationale e-factuurstandaarden, waaronder Peppol BIS, XRechnung (UBL-variant), OIOUBL en SI-UBL. DocBits verwerkt generieke UBL 2.1-facturen die niet overeenkomen met een landspecifieke standaard.
 
-## Ondersteuningsstatus
+Voor UBL 2.1 bestaan de volgende vermeldingen:
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+| Exact formaatlabel | Documenttype |
+| --- | --- |
+| `UBL 2.1` | Factuur |
+| `UBL 2.1 CREDITNOTE` | Creditnota |
+| `UBL 2.1 ORDER` | Inkooporder |
+| `UBL 2.1 ORDER RESPONSE` | Orderbevestiging |
+| `UBL 2.1 DESPATCH ADVICE` | Verzendbericht (leveringsbon) |
+
+## Hoe DocBits dit verwerkt
+
+DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `UBL 2.1`). Voor elk UBL-documenttype bestaan aparte vermeldingen (zie de tabel hierboven). De [Internationale gids](international.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
 
 ## Standaard voorvertoning
 
@@ -34,3 +40,4 @@ UBL 2.1 (Universal Business Language) is de open OASIS-standaard voor zakelijke 
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Internationale gids](international.md)

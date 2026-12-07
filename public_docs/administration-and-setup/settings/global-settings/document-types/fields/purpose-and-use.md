@@ -1,31 +1,22 @@
 # Doel en gebruik
 
-## Velden correct instellen voor gegevensinvoer, verwerking en opslag
+**Field Settings** bepalen per documenttype hoe elk veld tijdens verwerking en validatie wordt behandeld: of het moet worden ingevuld, of gebruikers het mogen zien of bewerken, of een persoon het moet bevestigen en hoe zeker de herkenning moet zijn voordat een waarde zonder waarschuwing wordt geaccepteerd.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_script_python_example.png" alt="Voorbeeld van een Python-script in DocBits"><figcaption></figcaption></figure>
+Open de pagina onder **Instellingen → Documentverwerking → Documenttypen** en kies **Fields** op de kaart van het documenttype.
 
-**Waarom dit belangrijk is:**
+<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Pagina Field Settings van het documenttype Invoice met de herkenningsschuifregelaars bovenaan en daaronder de veldgroep Invoice details"><figcaption><p>Field Settings van het documenttype Invoice: bovenaan de herkenningsschuifregelaars, daaronder één rij per veld.</p></figcaption></figure>
 
-**Gegevensintegriteit:**
+## Wanneer wijzigt u veldinstellingen
 
-* Een correcte veldconfiguratie helpt te zorgen dat ingevoerde gegevens juist zijn en aan de vereiste normen voldoen.
-* Dit voorkomt fouten en onnauwkeurigheden die tot onjuiste analyses of beslissingen kunnen leiden.
+* Een waarde ontbreekt regelmatig of is onjuist en gebruikers mogen een document niet zonder die waarde kunnen afronden: markeer het veld als **Required**.
+* Een waarde moet altijd door een persoon worden gecontroleerd, bijvoorbeeld een bedrag dat wordt uitbetaald: gebruik **Force Validation**.
+* Een waarde wordt alleen ter informatie getoond of door een script gevuld: gebruik **Read Only** of **Hidden**.
+* Te veel velden krijgen een waarschuwing voor lage zekerheid of lage matchscore, of te weinig: pas de drempels **OCR** en **Match Score** aan.
 
-**Gegevensconsistentie:**
+## Waarmee u rekening moet houden
 
-* Met een consistente veldconfiguratie worden gegevens op uniforme wijze vastgelegd, zodat ze eenvoudiger te vergelijken en analyseren zijn.
-* Als een datumveld bijvoorbeeld ten onrechte verschillende datumformaten toestaat, kan dit tot verwarring en inconsistenties leiden.
+* Een wijziging geldt alleen voor het geselecteerde documenttype. Andere documenttypen behouden hun eigen instellingen.
+* Wijzigingen in de veldrijen worden toegepast wanneer u op **Save Settings** klikt. **Restore defaults**, **Create field** en **Create new group** werken onmiddellijk.
+* Instellingen zoals **Required** en **Force Validation** veranderen wat gebruikers moeten doen voordat een document kan worden gevalideerd. Controleer na elke wijziging enkele echte documenten, bij voorkeur eerst in een testorganisatie.
 
-**Gegevensvalidatie:**
-
-* In de veldconfiguratie kunt u validatieregels instellen om alleen geldige gegevens toe te staan. Dit helpt fouten vroeg te herkennen en de gegevenskwaliteit te verbeteren.
-
-**Efficiënte gegevensverwerking:**
-
-* Een nauwkeurige veldconfiguratie helpt systemen gegevens beter te begrijpen en verwerken. Dit verhoogt de efficiëntie van het extraheren, transformeren en laden van gegevens (ETL).
-
-**Gegevensbeveiliging:**
-
-* Een correcte veldconfiguratie kan ook bijdragen aan de beveiliging van gegevens, bijvoorbeeld door gevoelige informatie te versleutelen of te maskeren.
-
-Een nauwkeurige veldconfiguratie in DocBits ondersteunt gegevenskwaliteit, consistentie, integriteit en beveiliging. Betrouwbare en juiste gegevens helpen organisaties weloverwogen beslissingen te nemen.
+Details over elke kolom staan in [Velden](README.md) en [Veldeigenschappen configureren](configuring-field-properties-1.md).

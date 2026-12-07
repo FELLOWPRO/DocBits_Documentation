@@ -2,14 +2,21 @@
 
 ## Overzicht
 
-Bij het verwerken van PDF-facturen die zowel ZUGFeRD XML-gegevens als een Swiss QR Code bevatten, haalt DocBits gegevens uit beide bronnen en voegt deze intelligent samen.
+Veel Zwitserse facturen zijn PDF's die zowel ZUGFeRD-XML-gegevens als een Swiss QR Code bevatten. DocBits leest beide bronnen en voegt ze samen, zodat betalingsgegevens zoals de IBAN, het bedrag en de betalingsreferentie compleet zijn, ook als de XML een veld leeg laat. De waarden uit de XML worden nooit overschreven.
+
+Gebruik deze pagina om te begrijpen welke bron welk veld vult en wat u moet controleren als een betalingsveld ontbreekt of uit een onverwachte bron komt.
+
+## Voorwaarden
+
+* Schakel **Instellingen → Documentverwerking → Module → Bar-Code / QR Code Extraction** in. Zonder deze instelling leest DocBits de QR-code niet en wordt alleen de ZUGFeRD-XML gebruikt. Zie [Bar-Code / QR Code Extraction](../../../document-processing/module/bar-code-qr-code-extraction/README.md).
+* De factuur moet een PDF zijn met ingesloten ZUGFeRD-XML en een Zwitserse QR-rekening (Swiss QR Bill). Voor de QR-code zelf zie [Swiss QR Bill](../../../document-processing/module/bar-code-qr-code-extraction/swiss-qr-code.md).
 
 ## Hoe het werkt
 
-1. **ZUGFeRD XML-extractie** - DocBits haalt eerst velden uit de ingesloten ZUGFeRD XML
-2. **Swiss QR Code-detectie** - De barcode detecteert en parseert Swiss QR Codes
-3. **Smart Merge** - Lege velden worden gevuld met Swiss QR-gegevens (velden met waarden blijven behouden)
-4. **Audit Trail** - Volledige QR-codegegevens worden opgeslagen in `qr_code_data` voor verificatie
+1. **ZUGFeRD-XML-extractie:** DocBits haalt eerst de velden uit de ingesloten ZUGFeRD-XML.
+2. **Swiss QR Code-detectie:** de barcodeservice detecteert en parseert de Swiss QR-code.
+3. **Samenvoegen:** lege velden worden gevuld met de Swiss QR-gegevens. Velden die al een waarde hebben, blijven behouden.
+4. **Traceerbaarheid:** de volledige QR-codegegevens worden bij het document opgeslagen in `qr_code_data`, zodat u kunt nagaan waar een waarde vandaan komt.
 
 ## Veldtoewijzingstabel
 
@@ -31,13 +38,17 @@ Bij het verwerken van PDF-facturen die zowel ZUGFeRD XML-gegevens als een Swiss 
 | Debtor.PostalCode | `company_plz` | Postcode ontvanger |
 | Debtor.City | `company_city` | Plaats ontvanger |
 
-## Voorbeeld: Verwerking van voorbeeldfactuur
+## Voorbeeld: voorbeeldfactuur
 
 ### Invoerdocument
 
-*   **PDF**: Factuur met ingesloten ZUGFeRD 1.0 XML + Swiss QR Code barcode
+*   **PDF**: factuur met ingesloten ZUGFeRD 1.0-XML + Swiss QR Code-barcode
 
 ### Geëxtraheerde Swiss QR Code-gegevens
+
+<details>
+
+<summary>Toon de geëxtraheerde QR-gegevens (technisch)</summary>
 
 ```json
 {
@@ -64,7 +75,11 @@ Bij het verwerken van PDF-facturen die zowel ZUGFeRD XML-gegevens als een Swiss 
 }
 ```
 
+</details>
+
 ### Veldextractieresultaten
+
+De kolom **Methode** toont hoe elke waarde is verkregen (zie de codes hieronder).
 
 | Veld | Waarde | Bron | Methode |
 | :--- | :--- | :--- | :--- |
@@ -77,37 +92,26 @@ Bij het verwerken van PDF-facturen die zowel ZUGFeRD XML-gegevens als een Swiss 
 | `supplier_plz` | 8000 | Swiss QR | SWISS_QR |
 | `supplier_city` | Zürich | Swiss QR | SWISS_QR |
 
-## Extractiemethoden
+## Extractiemethodecodes
+
+Voor elk geëxtraheerd veld wordt vastgelegd hoe de waarde is verkregen:
 
 | Methodecode | Beschrijving |
 | :--- | :--- |
-| **ED** | Elektronisch Document (ZUGFeRD/XRechnung/PEPPOL XML) |
-| **SWISS_QR** | Swiss QR Code barcode-extractie |
-| **OCR** | Optische Tekenherkenning |
-| **ML** | Machine Learning extractie |
+| **ED** | Elektronisch document: de waarde komt uit de gestructureerde XML (ZUGFeRD, XRechnung, Peppol). |
+| **SWISS_QR** | De waarde komt uit de Swiss QR-code. |
+| **OCR** | De waarde is met tekenherkenning van de gedrukte pagina gelezen. |
+| **ML** | De waarde is gevonden door de extractie met machine learning. |
 
-## Samenvoegingsprioriteit (Merge Priority)
+## Samenvoegingsprioriteit
 
-1.  **ZUGFeRD XML** heeft de hoogste prioriteit (gestructureerde, betrouwbare gegevens)
+1.  **ZUGFeRD-XML** heeft de hoogste prioriteit (gestructureerde, betrouwbare gegevens)
 2.  **Swiss QR Code** vult lege velden (gegarandeerd nauwkeurig voor betalingsgegevens)
-3.  **OCR/ML** gebruikt voor velden die niet in elektronische bronnen staan
+3.  **OCR/ML** wordt gebruikt voor velden die niet in elektronische bronnen staan
 
-## Ondersteunde Swiss QR Code-versies
+## Ondersteunde Swiss QR Code-varianten
 
 *   Swiss QR Bill-formaat (ISO 20022)
 *   QR-IBAN-formaat (begint met 30, 31)
 *   Standaard IBAN-formaat
 *   Met/zonder gestructureerde referentie (QRR, SCOR)
-
-## Versievereiste
-
-Deze functie vereist **api versie 10.95.6** en **barcode versie 1.0.5** of hoger.
-
-### Componentversies (Dev-omgeving)
-
-| Component | Versie | Beschrijving |
-| :--- | :--- | :--- |
-| `api` | 10.95.6 | Core API met ZUGFeRD 1.0 extractie-ondersteuning |
-| `barcode` | 1.0.5 | Swiss QR Code detectie en parsing |
-| `Auth` | 1.48.8 | Authenticatieservice |
-

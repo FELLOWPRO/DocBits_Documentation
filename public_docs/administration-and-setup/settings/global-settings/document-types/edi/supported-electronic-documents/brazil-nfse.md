@@ -4,10 +4,8 @@ description: BRAZIL NFS-E ondersteuning voor elektronische documenten in DocBits
 
 # 🇧🇷 BRAZIL NFS-E
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Brazilië](brazil.md). Dit zijn verschillende documentfamilies. Een geconfigureerde NFS-e-versie certificeert niet elk gemeentelijk schema of elke nationale indeling voor dienstenfacturen.
+**Controleer dit voordat u op dit formaat vertrouwt.** Dit zijn verschillende documentfamilies. Een geconfigureerde NFS-e-versie certificeert niet elk gemeentelijk schema of elke nationale indeling voor dienstenfacturen. Landenoverzicht: [Brazilië](brazil.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -20,19 +18,27 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 NFS-e (Nota Fiscal de Serviços Eletrônica) is de Braziliaanse elektronische factuur voor diensten, uitgegeven op gemeentelijk niveau. DocBits ondersteunt het ABRASF (Associação Brasileira das Secretarias de Finanças das Capitais) standaardschema. NFS-e documenten gebruiken een andere XML-structuur dan NF-e: de voornaamste belasting is ISS (Imposto Sobre Serviços) in plaats van ICMS, en leverancier/koper worden aangeduid als `PrestadorServico` / `TomadorServico`. Het element `Discriminacao` bevat de vrije-tekst dienstomschrijving.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorbeeld | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard Voorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-nfse-preview.png" alt="Brazil NFS-e voorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een BRAZIL NFS-E document</p></figcaption></figure>
 
 ## Veldmapping
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Kopvelden
 

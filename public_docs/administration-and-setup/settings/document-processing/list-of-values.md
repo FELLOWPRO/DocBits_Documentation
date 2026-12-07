@@ -1,22 +1,14 @@
 # Waardenlijsten
 
-## Videotutorial: Stamgegevens en waardelijsten
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/nl.mp4" %}
-Bronnen voor stamgegevens, waardelijsten en mastergegevensinstellingen in DocBits
-{% endembed %}
-
-De video toont de bronnen voor stamgegevens, de waardelijsten en de mastergegevensinstellingen van een documenttype.
-
 Waardenlijsten bevatten vooraf ingestelde opties voor documentvelden. Een veld kan een lijst gebruiken om opties tijdens validatie te tonen. Labels kunnen worden vertaald; de technische waarde blijft in alle talen gelijk.
 
 ## Lijsten openen
 
-Open in de instellingen de stamgegevens en selecteer de waardenlijsten. Met het veld **Zoeklijsten** links vindt u een lijst. Selecteer de naam om de waarden rechts te openen. Een map met een ster geeft een systeemlijst aan; het getal naast de naam is het aantal geladen waarden.
+Open **Settings → Document Processing** (zijbalkgroep **Documentverwerking**), vouw **Lookup Master Data** uit en selecteer **List of Values**. Met het veld **Zoeklijsten** links vindt u een lijst. Selecteer de naam om de waarden rechts te openen. Een map met een ster geeft een systeemlijst aan; het getal naast de naam is het aantal geladen waarden.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-nl.png" alt="Waardenlijsten met afgeschermde geconfigureerde namen."><figcaption><p>Waardenlijsten met afgeschermde geconfigureerde namen.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-nl-20261031.png" alt="De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier. Waarden en eigen namen zijn afgeschermd; systeemlijstnamen zoals ISO Currency zijn bestaande gegevens."><figcaption><p>De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier. Waarden en eigen namen zijn afgeschermd; systeemlijstnamen zoals ISO Currency zijn bestaande gegevens.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-nl-20261031.png" alt="De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier."><figcaption><p>De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier.</p></figcaption></figure>
 
 ## Een lijst maken
 
@@ -42,12 +34,16 @@ Selecteer een rij of de bewerkoptie onder **Acties** om een waarde te wijzigen. 
 
 De dupliceeroptie in het rijmenu maakt een andere waarde. Voor meerdere waarden selecteert u de selectievakjes en gebruikt u de kopieerknop boven de tabel. Verwijderen is beschikbaar voor waarden van uw organisatie en verwijdert de geselecteerde waarde; systeemwaarden hebben deze actie niet. Een systeemlijst kan zowel beveiligde waarden als waarden van uw organisatie bevatten.
 
-## Importeren uit CSV
-
-Deze interface biedt de vroegere CSV-import via het menu **Acties** niet aan. De oude stappen voor het uploaden van een CSV-bestand gelden niet voor dit scherm; gebruik **Rij toevoegen** om hier waarden in te voeren.
-
 ## Vertalingen toevoegen
 
 Selecteer in het formulier van de waarde de **Taal** en voer het **Label** in. Gebruik **Vertaling toevoegen** voor een andere taal en het bijbehorende label. Vul extra lege vertaalregels in of verwijder ze voordat u opslaat. Als een vertaalregel kan worden verwijderd, haalt de prullenbak deze eerst uit het formulier; sla op om de wijziging toe te passen.
 
 De weergegeven tekst kan per taal verschillen, maar de technische waarde blijft gelijk. Zonder label voor de actieve taal verschijnt de technische waarde. Systeemwaarden en overgenomen vertalingen kunnen beveiligde velden hebben; wijzig alleen gegevens van uw organisatie waarvan de velden bewerkbaar zijn.
+
+## Videotutorial: Stamgegevens en waardenlijsten
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/nl.mp4" %}
+Bronnen voor stamgegevens, waardelijsten en mastergegevensinstellingen in DocBits
+{% endembed %}
+
+De video toont de bronnen voor stamgegevens, de waardelijsten en de mastergegevensinstellingen van een documenttype.

@@ -4,10 +4,8 @@ description: Ondersteuning voor elektronisch document ZATCA SIMPLIFIED in DocBit
 
 # 🇸🇦 ZATCA SIMPLIFIED
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Saoedi-Arabië](saudi-arabia.md). Deze labels beschrijven verschillende processen en factuurvarianten. Het parseren bewijst geen ondertekening, fiscale goedkeuring of rapportage via ZATCA.
+ZATCA is de belastingautoriteit van Saoedi-Arabië (Zakat, Tax and Customs Authority). DocBits leest ZATCA UBL 2.1-XML-bestanden, toont er een voorvertoning van en wijst de velden toe. DocBits ondertekent facturen niet, laat ze niet door ZATCA goedkeuren en rapporteert ze niet aan ZATCA; die stappen blijven bij het systeem van de uitgever. Voor de vier ZATCA-labels en de configuratiecontrole, zie de landengids: [Saoedi-Arabië](saudi-arabia.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -17,7 +15,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Formaat** | UBL 2.1 XML |
 | **Standaard** | ZATCA Simplified Tax Invoice |
 
-ZATCA Simplified Tax Invoice wordt gebruikt voor B2C-transacties in Saudi-Arabië waarbij het totaalbedrag (inclusief btw) niet hoger is dan SAR 1.000. In tegenstelling tot standaard btw-facturen vereisen vereenvoudigde facturen geen identificatie van de koper, maar moeten ze een QR-code bevatten met de TLV-gecodeerde verkopersgegevens, het btw-bedrag en het tijdstempel.
+ZATCA Simplified Tax Invoice wordt gebruikt voor B2C-transacties in Saudi-Arabië waarbij het totaalbedrag (inclusief btw) niet hoger is dan SAR 1.000. In tegenstelling tot standaard btw-facturen vereisen vereenvoudigde facturen geen identificatie van de koper, maar moeten ze een QR-code bevatten met de TLV-gecodeerde verkopersgegevens, het btw-bedrag en het tijdstempel. Vereenvoudigde facturen worden na uitgifte binnen 24 uur aan ZATCA gerapporteerd; standaardfacturen worden goedgekeurd voordat ze worden gedeeld (zie [ZATCA TAX INVOICE](zatca-tax-invoice.md)).
 
 ## Ondersteuningsstatus
 
@@ -33,4 +31,7 @@ ZATCA Simplified Tax Invoice wordt gebruikt voor B2C-transacties in Saudi-Arabi�
 
 ## Gerelateerd
 
+* [ZATCA TAX INVOICE](zatca-tax-invoice.md)
+* [ZATCA REPORTING](zatca-reporting.md)
+* [Landengids Saoedi-Arabië](saudi-arabia.md)
 * [Ondersteunde elektronische documenten](./)

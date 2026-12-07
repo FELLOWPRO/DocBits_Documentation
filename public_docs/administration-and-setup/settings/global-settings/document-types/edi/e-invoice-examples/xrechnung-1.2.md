@@ -1,14 +1,17 @@
 # XRechnung 1.2
 
-Exporteren naar het documentbeheersysteem (IDM):
+Deze pagina laat zien hoe een XRechnung 1.2-factuur eruitziet nadat DocBits haar heeft geëxporteerd. Het bronbestand is het [voorbeeldbestand XRechnung UBL 1.2](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 is een oude versie; controleer welke versies uw ontvanger en installatie ondersteunen. De schermafbeeldingen zijn historische voorbeelden uit externe systemen. De taal en lay-out van die systemen staan los van de DocBits-interface.
 
-<figure><img src="../../../../../../.gitbook/assets/image (168).png" alt="Infor document attributes for invoice TOSL11223 showing the values extracted by DocBits"><figcaption></figcaption></figure>
+## Export naar het documentbeheersysteem (IDM)
 
-Exported to Infor ERP / SAP:
+De documentattributen tonen de waarden die DocBits uit het bestand heeft geëxtraheerd, zoals factuurnummer, data en bedragen.
 
-<figure><img src="../../../../../../.gitbook/assets/image (185).png" alt="Infor Received Purchase Invoice 000000370 with invoice data, amounts and a tax line"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (168).png" alt="Infor-documentattributen voor een factuur met de door DocBits geëxtraheerde waarden"><figcaption><p>Documentattributen in het documentbeheersysteem (IDM).</p></figcaption></figure>
 
-Exported to Infor M3:
+## Export naar Infor ERP / SAP
 
-<figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor grid row for supplier invoice TOSL222 with amount, supplier name and correlation ID"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (185).png" alt="Ontvangen inkoopfactuur in Infor met factuurgegevens, bedragen en een belastingregel"><figcaption><p>De factuur als ontvangen inkoopfactuur, met bedragen en belastingregel.</p></figcaption></figure>
 
+## Export naar Infor M3
+
+<figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Rij in het Infor-raster voor een leveranciersfactuur met bedrag, leveranciersnaam en correlatie-ID"><figcaption><p>De factuur als leveranciersfactuurrij in Infor M3.</p></figcaption></figure>

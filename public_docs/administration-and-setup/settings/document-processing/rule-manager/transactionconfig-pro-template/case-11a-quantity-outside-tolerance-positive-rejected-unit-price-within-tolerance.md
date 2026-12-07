@@ -1,6 +1,8 @@
 # Geval 11a: Hoeveelheidsoverschot afgewezen, eenheidsprijs binnen tolerantie
 
-Het volgende scenario is een voorbeeld van een geconfigureerde mapping en geen aantoonbaar uitgerold standaardsjabloon. De werkelijke uitvoer, bedragen, tekens en documenttypen hangen af van de actieve `conflict_resolution`-regels en -expressies, de exportmapping en de goedkeuringsbesluiten. Elke hieronder beschreven debet- of creditnota is afhankelijk van die configuratie; het voorbeeld garandeert geen automatische uitgifte of wettelijke naleving.
+{% hint style="info" %}
+Dit is een illustratief voorbeeld van een geconfigureerde mapping, geen standaardgedrag. De werkelijke resultaten hangen af van uw actieve regels, exportmapping en goedkeuringsbesluiten. Zie het [overzicht](README.md).
+{% endhint %}
 
 ## Scenario:
 
@@ -8,7 +10,7 @@ Het aantal op de factuur overschrijdt het aanvaardbare bereik (positief) en word
 
 ## Actie:
 
-Het systeem past de hoeveelheid aan tot het goedgekeurde niveau, handhaaft de eenheidsprijs en verwerkt de transactie. Elke overtollige hoeveelheid wordt afgewezen en niet gefactureerd.
+De voorbeeldmapping past de hoeveelheid aan tot het goedgekeurde niveau, handhaaft de eenheidsprijs en verwerkt de transactie. Elke overtollige hoeveelheid wordt afgewezen en niet gefactureerd.
 
 ## Voorbeeld:
 
@@ -24,15 +26,13 @@ Het systeem past de hoeveelheid aan tot het goedgekeurde niveau, handhaaft de ee
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Aangezien de hoeveelheid (110 eenheden) de aanvaardbare tolerantielimiet overschrijdt (positieve variantie van 10%) en niet is goedgekeurd, maar de eenheidsprijs ($8.00) binnen de tolerantie valt, zal het systeem:
+Aangezien de hoeveelheid (110 eenheden) de aanvaardbare tolerantielimiet overschrijdt (positieve variantie van 10%) en niet is goedgekeurd, maar de eenheidsprijs ($8.00) binnen de tolerantie valt, doet de voorbeeldmapping het volgende:
 
-1. **De overtollige hoeveelheid afwijzen:** Het systeem wijst de hoeveelheid af die het goedgekeurde tolerantieniveau overschrijdt.
-2. **De hoeveelheid aanpassen:** Het systeem past de hoeveelheid aan zodat deze overeenkomt met het goedgekeurde niveau dat is opgegeven in de inkooporder.
+1. **De overtollige hoeveelheid afwijzen:** De voorbeeldmapping wijst de hoeveelheid af die het goedgekeurde tolerantieniveau overschrijdt.
+2. **De hoeveelheid aanpassen:** De voorbeeldmapping past de hoeveelheid aan zodat deze overeenkomt met het goedgekeurde niveau dat is opgegeven in de inkooporder.
    * Approved Quantity = 100 units (from PO)
 3. **Handhaaf de eenheidsprijs:** De eenheidsprijs van $8.00 per eenheid valt binnen de tolerantie en blijft ongewijzigd.
-4. **Het totale bedrag opnieuw berekenen:** Het systeem berekent het totale bedrag met behulp van de goedgekeurde hoeveelheid en de geaccepteerde eenheidsprijs:
+4. **Het totale bedrag opnieuw berekenen:** De voorbeeldmapping berekent het totale bedrag met behulp van de goedgekeurde hoeveelheid en de geaccepteerde eenheidsprijs:
    * **Total Amount = Approved Quantity × Unit Price**
    * **Total Amount = 100 units × $8.00 per unit = $800.00**
-5. **De factuur verwerken:** Het systeem verwerkt de factuur met het aangepaste totaalbedrag van $800.00, waarbij alleen de goedgekeurde hoeveelheid en eenheidsprijs worden weergegeven. De overtollige hoeveelheid van 10 eenheden wordt afgewezen en niet gefactureerd.
-
-Deze aanpak zorgt ervoor dat het gefactureerde bedrag in overeenstemming is met de overeengekomen voorwaarden in de inkooporder, zelfs wanneer de leverancier probeert een overtollige hoeveelheid te factureren.
+5. **De factuur verwerken:** De voorbeeldmapping verwerkt de factuur met het aangepaste totaalbedrag van $800.00, waarbij alleen de goedgekeurde hoeveelheid en eenheidsprijs worden weergegeven. De overtollige hoeveelheid van 10 eenheden wordt afgewezen en niet gefactureerd.

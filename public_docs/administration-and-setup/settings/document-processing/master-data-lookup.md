@@ -1,17 +1,6 @@
 # Stamgegevens opzoeken
 
-## Videotutorial: Stamgegevens en waardelijsten
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/nl.mp4" %}
-Bronnen voor stamgegevens, waardelijsten en mastergegevensinstellingen in DocBits
-{% endembed %}
-
-De video toont de bronnen voor stamgegevens, de waardelijsten en de mastergegevensinstellingen van een documenttype.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-Met **Stamgegevens opzoeken** (zijbalk: **Lookup Master Data**) kunt u de stamgegevens bekijken en beheren die DocBits gebruikt om uit documenten geëxtraheerde gegevens te valideren tegen uw ERP-systeem. Dit is essentieel voor nauwkeurige PO matching, leveranciersvalidatie en het automatisch invullen van velden. Open de pagina via **Instellingen → Documentverwerking → Lookup Master Data**.
+Met **Stamgegevens opzoeken** (zijbalkonderdeel: **Lookup Master Data**) kunt u de stamgegevens bekijken en beheren die DocBits gebruikt om uit documenten geëxtraheerde gegevens te valideren tegen uw ERP-systeem. Dit is essentieel voor nauwkeurige PO matching, leveranciersvalidatie en het automatisch invullen van velden. Open de pagina via **Settings → Document Processing → Lookup Master Data** (zijbalkgroep **Documentverwerking**).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-nl.png" alt="Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden."><figcaption><p>Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Klik linksonder in het gegevensbronnenpaneel op **Settings** (tandwielpictogram)
 
 **Delete Purchase Order After** – kies wanneer afgesloten inkooporders moeten worden verwijderd. Na de geselecteerde periode worden de records automatisch verwijderd.
 
+{% hint style="warning" %}
+Verwijderde inkooporders zijn niet meer beschikbaar voor PO-matching. Kies een periode die langer is dan de tijd waarin voor deze orders nog facturen kunnen binnenkomen.
+{% endhint %}
+
 {% hint style="info" %}
 Lees hoe u stamgegevens in DocBits laadt onder [Stamgegevens importeren](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Videotutorials
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/nl.mp4" %}
+Bronnen voor stamgegevens, waardelijsten en mastergegevensinstellingen in DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

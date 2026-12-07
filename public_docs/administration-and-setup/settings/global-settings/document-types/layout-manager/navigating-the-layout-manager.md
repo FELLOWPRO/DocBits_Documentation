@@ -1,10 +1,10 @@
 # Navigating the Layout Builder
 
-Use the **Layout Builder** to arrange the groups and fields that people see on a document. This guide uses the English **Invoice** layout in a sandbox organization.
+Use the **Layout Builder** to arrange the groups and fields that people see on a document. The examples use the **Invoice** document type.
 
 ## Open the Invoice layout
 
-1. Go to **Settings → Document Types**.
+1. Go to **Settings → Document Processing → Document Types**.
 2. Find **Invoice** and select **Layouts** in the row of links under its name.
 3. In the list of layouts, select **Edit** on the layout you want to work on. The Layout Builder opens for that document type.
 

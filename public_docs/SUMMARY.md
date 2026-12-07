@@ -574,7 +574,7 @@
       * [Rule Order Policy](administration-and-setup/settings/document-processing/decision-trees/rule-order-policy.md)
       * [Any Policy](administration-and-setup/settings/document-processing/decision-trees/any-policy.md)
       * [First & Adjacent Policy](administration-and-setup/settings/document-processing/decision-trees/first-and-adjacent-policy.md)
-  * [Log Settings](administration-and-setup/settings/log-settings/README.md)
+  * [Activity Logging](administration-and-setup/settings/log-settings/README.md)
     * [Task Management](administration-and-setup/settings/log-settings/task-management.md)
     * [Data Synchronization](administration-and-setup/settings/log-settings/data-synchronization.md)
     * [Fulltext Search Settings](administration-and-setup/settings/log-settings/fulltext-search-settings.md)

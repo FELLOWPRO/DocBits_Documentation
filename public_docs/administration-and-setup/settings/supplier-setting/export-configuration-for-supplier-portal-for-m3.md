@@ -4,46 +4,50 @@
 
 ## Overview
 
-The export configuration file is a crucial component in the supplier portal, defining how data is mapped between the supplier portal and the ERP system. This configuration ensures that data is accurately transferred and synchronized across systems, enabling smooth and efficient operations.
+When a supplier registers or changes their data in the supplier portal, DocBits can create or update the supplier in your ERP system. The **export configuration** defines how: which ERP program is called, which portal field goes into which ERP field, and which fixed or calculated values are added. The configuration is a JSON file, so it is usually prepared by an integration consultant or a DocBits administrator who knows both the portal fields and the ERP fields. The examples on this page use the interfaces of Infor ERP (program `CRS620MI`).
 
-## Structure of the Configuration File
+Open it in **Settings → Supplier Settings → Export Configuration**. The page is available to administrators.
 
-The export configuration file is structured as a JSON object that contains multiple mappings. Each mapping is associated with a specific program in the ERP system and defines the actions to be performed, the fields to be mapped, and any conditions to be applied.
+## Upload or change the configuration
 
-## Key Components
+1. Open **Export Configuration**.
+2. In the left panel, the sections **ION-Mapping File**, **IDM Mapping File** and **Supplier Details Mapping** each have a **URL** field. The first two also let you upload a mapping file. If a file was uploaded before, a **Download** button lets you retrieve it.
+3. The JSON configuration itself is shown in the editor on the right. Edit it there, or replace it with the default template.
+4. Select **Save** to apply the configuration.
 
-### 1. Program
+Further buttons in the editor:
 
-* **Definition**: Specifies the ERP program that the mapping applies to.
-* **Example**: `"program": "CRS620MI"`
+* **Use Default Template** replaces the current content with the default configuration template provided by DocBits. Use it deliberately, because your own changes in the editor are replaced.
+* **Format** reformats the JSON so that it is easier to read.
 
-### 2. Actions
+{% hint style="warning" %}
+The configuration controls what is written to your ERP system. Test changes with a test supplier in a non-production environment first, and keep a copy of the working configuration before you change it.
+{% endhint %}
 
-* **Definition**: Defines the actions that can be performed, such as adding or updating records.
-*   **Example**:
+## Structure of the configuration file
 
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
+The file is a JSON list. Each entry is a mapping for one ERP program and defines the actions to run, the fields to map and any conditions.
 
-### 3. Mapping
+| Key | Meaning | Example |
+| --- | --- | --- |
+| `program` | The ERP program the mapping applies to. | `"program": "CRS620MI"` |
+| `actions` | The ERP actions used to add and to update a record. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | The list of field mappings. | See below. |
+| `loop_on` | Repeats the mapping for every item of a list in the portal data, for example every address or contact reference. | `"loop_on": "address_details"` |
 
-• Definition: Specifies the mapping between fields in the ERP system and fields in the supplier portal.
+### Field mapping entries
 
-• Components:
+| Key | Meaning |
+| --- | --- |
+| `erp_field_name` | The field name in the ERP system. |
+| `value_field_name` | The matching field name in the supplier portal. |
+| `main_value_field` | A field of the main supplier record, used inside a loop. |
+| `value` | A fixed value, used when there is no portal field. |
+| `if_conditions` | Optional conditions that change the value depending on a portal field. |
+| `value_field_calculated` | A value calculated at run time, for example `now()` for the current date. |
+| `mapping_field_name` and `mapping_list` | Translate a portal value into an ERP value using a list. |
 
-• erp\_field\_name: The field name in the ERP system.
-
-• value\_field\_name: The corresponding field name in the supplier portal.
-
-• value: A static value to be used if no corresponding field exists in the supplier portal.
-
-• if\_conditions: Optional conditions that determine the value based on certain criteria.
-
-• Example:
+Examples:
 
 ```json
 {
@@ -52,19 +56,7 @@ The export configuration file is structured as a JSON object that contains multi
 }
 ```
 
-### 4. Conditional Logic (if\_conditions)
-
-• Definition: Specifies conditions that must be met for a particular value to be used.
-
-• Components:
-
-• field\_name: The field name in the supplier portal that is evaluated.
-
-• field\_value: The value that triggers the condition.
-
-• then\_value: The value to use if the condition is met.
-
-• Example:
+A fixed value that changes depending on the supplier group (`SUTY` is `0`, but `5` for the group `FRT`):
 
 ```json
 {
@@ -78,21 +70,7 @@ The export configuration file is structured as a JSON object that contains multi
 }
 ```
 
-### 5. Loops (loop\_on)
-
-• Definition: Defines the sections where the configuration should iterate over a list of items, such as address or reference details.
-
-• Example:
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Calculated Fields (value\_field\_calculated)
-
-• Definition: Specifies fields that should be calculated at runtime, such as generating the current date.
-
-• Example:
+A calculated value:
 
 ```json
 {
@@ -101,17 +79,7 @@ The export configuration file is structured as a JSON object that contains multi
 }
 ```
 
-### 7. Field Mappings with Lists (mapping\_field\_name and mapping\_list)
-
-• Definition: Maps specific values from the supplier portal to corresponding values in the ERP system based on a predefined list.
-
-• Components:
-
-• mapping\_field\_name: The field that determines the mapping.
-
-• mapping\_list: A dictionary that translates values from the supplier portal to the ERP system.
-
-• Example:
+A value translated through a list:
 
 ```json
 {
@@ -128,97 +96,15 @@ The export configuration file is structured as a JSON object that contains multi
 }
 ```
 
-## Example Configuration Breakdown
+## What the full example below does
 
-### Supplier Addition and Update (CRS620MI)
+| Mapping | ERP actions | Portal data used |
+| --- | --- | --- |
+| Supplier | `AddSupplier`, `UpdSupplier` | Supplier number (`SUNO`), name (`SUNM`), country (`CSCD`), tax ID (`TINO`), plus fixed and conditional values. |
+| Addresses (`loop_on: address_details`) | `AddAddress` for add and update | Supplier number, address (`ADR1`), city (`TOWN`), postal code (`PONO`); the start date is calculated with `now()`. |
+| References (`loop_on: reference_details`) | `AddSupplierRef` for add and update | Supplier number, reference type, name, telephone and e-mail; the reference type is translated through a list. |
 
-• Program: CRS620MI
-
-• Actions:
-
-• Add Supplier: AddSupplier
-
-• Update Supplier: UpdSupplier
-
-• Mapping Fields:
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• Additional fields include static values and conditional mappings.
-
-### Address Details (CRS620MI)
-
-• Loop On: _**address\_details**_
-
-• Actions:
-
-• Add Address: AddAddress
-
-• Update Address: AddAddress
-
-• Mapping Fields:
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• Additional fields include calculated fields like now() for the current date.
-
-### Reference Details (CRS620MI)
-
-• Loop On: _**reference\_details**_
-
-• Actions:
-
-• Add Supplier Reference: AddSupplierRef
-
-• Update Supplier Reference: AddSupplierRef
-
-• Mapping Fields:
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID is mapped using a list to translate types like “PURCHASING”, “QA”, and “FINANCE”.
-
-## Using the Export Configuration
-
-### 1. Uploading the Configuration File
-
-#### 1. Navigate to Export Configuration:
-
-• Go to the Export Configuration section from the main menu.
-
-#### 2. Upload the Configuration File:
-
-• Click on the ION-Mapping File or IDM Mapping File sections to upload the respective configuration file.
-
-#### 3. Save the Configuration:
-
-• After uploading, click the Save button to apply the configuration.
-
-### 2. Using Default Templates
-
-• Click on the Use Default Template button if you wish to revert to the default configuration template provided by the system.
-
-### 3. Formatting the JSON
-
-• Use the Format button to automatically format the JSON code for better readability.
-
-## Conclusion
-
-This configuration file is essential for ensuring that data between the supplier portal and the ERP system is correctly mapped and synchronized. By understanding the structure and key components, administrators can effectively manage and customize the export process to meet their specific business requirements.
-
-## Full Example&#x20;
+## Full example
 
 ```json
 [{
@@ -279,7 +165,7 @@ This configuration file is essential for ensuring that data between the supplier
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

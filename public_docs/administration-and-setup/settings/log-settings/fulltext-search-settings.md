@@ -6,13 +6,13 @@ Fulltext Search Settings configures what DocBits indexes and how it makes that c
 
 ## Prerequisites
 
-The Fulltext Search module must be activated in **Settings → Module → Dashboards & Analytics → Full text search**. If the module is not enabled, the dialog offers three actions:
+The Fulltext Search module must be activated in **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. If the module is not enabled, the dialog offers three actions:
 
 * **Help (?)** — Open the Fulltext Search documentation in a new tab before changing any setting.
 * **Go to Modules** — Open the Dashboards & Analytics module settings to review the configuration.
 * **Enable Now** — Open the subscription dialog. Review and confirm that dialog before the module is enabled; clicking this button alone does not enable it.
 
-The settings page itself becomes available once the module is active.
+The settings page itself becomes available once the module is active. You find it under **Settings → System & Administration**, as **Fulltext Search Settings** below **System Licenses**.
 
 ## Page layout
 
@@ -27,7 +27,7 @@ The Documents tab covers everything related to indexing processed documents:
 * **Reindex actions** — start a full or incremental reindex. While a reindex runs, you see live progress (documents per minute, ETA), the current stream status, and the last failure (if any).
 * **Sync diagnostics** — on-demand diagnostics for cases when the index appears out of sync with the underlying document store.
 
-<mark>Reindexing is non-destructive — existing search continues to work while the new index is being rebuilt.</mark>
+Reindexing is non-destructive: existing search continues to work while the new index is being rebuilt.
 
 ### ERP tab
 

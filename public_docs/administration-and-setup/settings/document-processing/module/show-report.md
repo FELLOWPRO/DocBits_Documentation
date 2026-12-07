@@ -2,7 +2,7 @@
 
 ### Overview
 
-The **Show Report** setting adds a **Report** entry to the main navigation menu. It gives your team one-click access to the reporting page, where you can review reporting on your document processing.
+The **Show Report** setting adds a **Report** entry to the main navigation menu. It gives your team one-click access to the [Report Page](../../../report-page.md), which summarizes how documents moved through DocBits in a period: how many arrived, how long processing took, which fields were corrected by hand and which statuses the documents ended up in.
 
 This setting is **disabled by default**.
 
@@ -11,20 +11,16 @@ This setting is **disabled by default**.
 * **Enabled** — A **Report** item appears in the side menu, linking to the reporting page. Users can open it to view the report.
 * **Disabled** — The Report item is removed from the menu.
 
-### Benefits
-
-* **Insight**: Reach reporting on your document processing directly from the menu.
-* **Quick access**: The report is one click away when it is needed.
-* **Tidy interface**: Keep the menu focused by hiding the report for teams that don’t use it.
-
 ### How to Use
 
 1. Go to **Settings**.
 2. Select **Document Processing**.
-3. Select **Module**.
+3. Select **Module** and open **Document Integration**.
 4. Open the **Document Type** section.
 5. Find **Show Report** and switch the toggle on.
 6. A **Report** entry then appears in the navigation menu for the organization.
+
+Only administrators can change module settings.
 
 ### When to Use This Feature
 

@@ -20,7 +20,7 @@ This setting lives in **Settings → Organization & Access → Company Informati
 2. Open the **Two-factor authentication** section.
 3. Turn on **Require two-factor authentication for all members** and click **Save**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-en.png" alt="Organization requirement for two-factor authentication."><figcaption><p>Organization requirement for two-factor authentication.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207.png" alt="Expanded Two-factor authentication section with the requirement switch and the MFA adoption panel"><figcaption><p>The Two-factor authentication section: the requirement switch and the adoption panel.</p></figcaption></figure>
 
 Once saved, the requirement applies to every password login. From then on:
 

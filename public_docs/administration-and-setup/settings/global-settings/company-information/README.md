@@ -8,7 +8,7 @@ Company information, subscription plan and audit logs in DocBits
 
 The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-en.png" alt="Company Information page with the company identity, address, legal information and contact fields"><figcaption><p>Settings → Organization & Access → Company Information.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207.png" alt="Company Information page with the sections Company Information, Company Preferences, E-mail domains, Release Channel, Two-factor authentication and Assistants"><figcaption><p>Settings → Organization & Access → Company Information. Only the first section is open when the page loads.</p></figcaption></figure>
 
 **Company Information** holds the master data of your organisation and a few organisation-wide switches: how DocBits is delivered to you, whether a second sign-in factor is required, and whether the assistants are available. Open it under **Settings → Organization & Access → Company Information**. Select a section heading to expand or collapse it; only the first section is open when the page loads, and a documentation link icon in each section header leads to this page. The first two sections are available to everyone who can open the page; E-mail domains, Release Channel, Two-factor authentication and Assistants are shown to organisation administrators only. Sections with a form (Company Information, Company Preferences, Release Channel, Two-factor authentication) have their own **Save** button; E-mail domains and Assistants save each action immediately.
 
@@ -67,7 +67,7 @@ Before adding a domain, check which organization should receive new sign-ins. To
 
 The **Release Channel** section (organisation administrators only) controls how this organisation receives DocBits updates. At the top it shows the version your organisation currently runs ("This organisation currently runs API v…") together with its channel badge.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Expanded Release Channel section with the Vesta and Nova options"><figcaption><p>The Release Channel section. Vesta delivers hotfixes only, Nova delivers new features after every release.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207.png" alt="Expanded Release Channel section with the current version banner and the Vesta and Nova options"><figcaption><p>The Release Channel section with the version banner. Vesta delivers hotfixes only, Nova delivers new features after every release.</p></figcaption></figure>
 
 | Channel | You receive | Choose it when |
 |---|---|---|
@@ -98,7 +98,7 @@ The **Assistants** section (organisation administrators only) has three switches
 
 See [Settings Assistant](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Expanded Assistants section with the assistant switches"><figcaption><p>The Assistants section with its switches.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207.png" alt="Expanded Assistants section with the Settings assistant, Validation assistant and Explainer voice-over switches"><figcaption><p>The Assistants section with its three switches.</p></figcaption></figure>
 
 ## Related settings
 

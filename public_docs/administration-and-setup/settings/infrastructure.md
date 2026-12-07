@@ -19,6 +19,8 @@ The page has six tabs. **Document flow** opens by default. Each tab can be opene
 
 The **Document flow** tab shows a static diagram of the path a document takes. It is not animated.
 
+<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207.png" alt="Document flow diagram from Email inbox, FTP folder and Web upload through API, OCR, Extraction, PO Matching, Auto Accounting and Export, with the Datastores bar"><figcaption><p>The Document flow tab.</p></figcaption></figure>
+
 * **Entry:** **Email inbox**, **FTP folder** and **Web upload**. Email and FTP show a counter such as "2 of 3 active", or "not set up", plus a region badge; clicking them opens **Import channels**. Web upload is always on.
 * **Stages:** API, OCR, Extraction, PO Matching, Auto Accounting and Export.
 * **Datastores:** a bar underneath shows **Database** and **File storage**.
@@ -29,6 +31,8 @@ PO Matching and Auto Accounting are optional. Each carries an **Active** or **In
 
 The **Import channels** tab lists the sources that feed your organization. Use the switch at the top to show **FTP folder** or **Email inbox**. The **Edit** button opens the import settings, where you change them.
 
+<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207.png" alt="Import channels tab with the FTP folder switch, the region banner and one inactive source"><figcaption><p>The Import channels tab showing FTP folders.</p></figcaption></figure>
+
 * **FTP folder:** a region banner shows whether the FTP target runs in your organization's region and names the target host. Below it, each source shows its type and server URL, an **Active** or **Inactive** chip, the import directory, the archive directory, whether subfolders are included, and a region override if one is set. Credentials are never shown.
 * **Email inbox:** each mailbox shows its address, protocol, folder, whether it is a shared mailbox, and an **Active** or **Inactive** chip.
 
@@ -38,6 +42,8 @@ If nothing is configured, the tab says so. If loading fails, use **Retry**.
 
 The **Search index** tab shows how far your documents are indexed for search.
 
+<figure><img src="../.gitbook/assets/infrastructure-search-index-20261207.png" alt="Search index tab with Postgres and Spaces feeding the OpenSearch index and the slim, text and vector coverage bars"><figcaption><p>The Search index tab with its coverage bars.</p></figcaption></figure>
+
 * If the full-text search module is switched off, a banner says it is not active and offers **Activate**, which leads to the **Dashboards & Analytics** module settings.
 * Otherwise the tab shows the path from the database to the search index with region badges, and three coverage bars: **slim**, **text** and **vector**. Each bar compares the indexed documents with the documents in the database and shows a percentage. The vector bar reads **off** when vector search is not enabled for your organization.
 * A hint appears when database and search index run in different regions. Use **Retry** if loading fails.
@@ -45,6 +51,8 @@ The **Search index** tab shows how far your documents are indexed for search.
 ## Architecture
 
 The **Architecture** tab draws the platform as lanes of component cards: Edge / Web, Core API, Import, Background Services, Modules, Data and Authentication. Arrows show the connections between the cards. There is no view toggle and no live or play control; the diagram is a snapshot taken when you open the tab.
+
+<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207.png" alt="Architecture tab with the component lanes, region badges and health dots"><figcaption><p>The Architecture tab.</p></figcaption></figure>
 
 A banner above the diagram summarizes the region check:
 
@@ -70,6 +78,8 @@ The cards of Full-Text Search, DocFlow, Auto-Accounting and DocNet carry an **Ac
 
 The **Processing** tab shows when each document-processing step last ran for your organization. **Refresh** reloads the numbers.
 
+<figure><img src="../.gitbook/assets/infrastructure-processing-20261207.png" alt="Processing tab with the processing steps, last run times and status badges"><figcaption><p>The Processing tab.</p></figcaption></figure>
+
 | Column | Description |
 |--------|-------------|
 | **Process** | The processing step: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction and PO Match. A step is listed only once it has data. |
@@ -87,6 +97,8 @@ Because errors and open tasks are counted separately, a step can show both badge
 ## Scheduled Tasks
 
 The **Scheduled Tasks** tab lists the recurring background jobs that keep DocBits running, for example cache refreshes, status alerts, document timeouts and outbound syncs. These jobs belong to the whole DocBits instance, not to your organization, so the list is the same for every organization on it. **Refresh** reloads the numbers.
+
+<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207.png" alt="Scheduled Tasks tab listing the background jobs with last run and status"><figcaption><p>The Scheduled Tasks tab.</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|

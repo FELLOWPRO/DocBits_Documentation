@@ -53,6 +53,8 @@ The **Choose your plan** dialog shows one card per available plan with its name 
 
 > **Warning:** **Confirm** in this dialog creates or changes a real subscription for your organization. Do not use it to explore the page.
 
+<figure><img src="../../../.gitbook/assets/subscriptions-actions-menu-20261207.png" alt="Feature Subscriptions with the Actions menu of an app opened"><figcaption><p>The Actions menu of an app. Do not use Confirm in the plan dialog just to explore.</p></figcaption></figure>
+
 A cancelling subscription stays active until its end date. Check the end date before you cancel an app that your processes depend on.
 
 ## Usage analytics
@@ -84,6 +86,8 @@ If no subscription carries a token allowance, the card shows **No active subscri
 
 The **Subscription Usage** section (subtitle: Monitor your token and workflow usage) starts collapsed. Open it to see what your organization consumed in a period.
 
+<figure><img src="../../../.gitbook/assets/subscriptions-usage-20261207.png" alt="Subscription Usage section opened with the usage table per type, period and tokens"><figcaption><p>The opened Subscription Usage section.</p></figcaption></figure>
+
 | Column | Description |
 | --- | --- |
 | **Type** | The usage category. **Document** is always listed. **Workflow**, **Advanced Workflow** and **DocNet** are listed only when the respective function is switched on for your organization. |
@@ -92,3 +96,5 @@ The **Subscription Usage** section (subtitle: Monitor your token and workflow us
 | **Remaining tokens** | The remaining credit of your active subscription. This value does not depend on the selected period and can be negative when more tokens were used than were included. |
 
 By default the table covers the current calendar month. Use **Select** to open a calendar and choose another range, then confirm with **OK** (or leave with **Close**). Selecting a single day reports that day only. To sort, click the small up or down arrow beside the label of **Type**, **From**, **To** or **Remaining tokens**; clicking the label itself does not sort.
+
+<figure><img src="../../../.gitbook/assets/subscriptions-usage-calendar-20261207.png" alt="Subscription Usage table with the Select calendar open"><figcaption><p>The Select calendar for choosing another period.</p></figcaption></figure>

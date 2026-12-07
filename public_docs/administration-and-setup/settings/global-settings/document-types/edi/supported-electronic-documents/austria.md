@@ -62,5 +62,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇦🇹 AUSTRIA EBINTERFACE](austria-ebinterface.md)
-* [🇦🇹 AUSTRIA EBINTERFACE 6.0](austria-ebinterface-6-0.md)
-* [🇦🇹 AUSTRIA EBINTERFACE 6.1](austria-ebinterface-6-1.md)

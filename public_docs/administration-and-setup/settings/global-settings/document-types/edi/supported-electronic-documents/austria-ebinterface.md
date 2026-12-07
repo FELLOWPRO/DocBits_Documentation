@@ -28,7 +28,7 @@ ebInterface is the Austrian e-invoicing standard maintained by the Austrian Fede
 
 ## Default Preview
 
-<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Austria ebInterface invoice preview in DocBits"><figcaption><p>Default DocBits preview for an AUSTRIA EBINTERFACE invoice</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Default DocBits preview of an Austria ebInterface invoice"><figcaption><p>Default DocBits preview for an AUSTRIA EBINTERFACE invoice</p></figcaption></figure>
 
 ## Field Mapping
 
@@ -91,8 +91,14 @@ DocBits detects the ebInterface version by matching the XML namespace:
 
 All versions share the root element `<eb:Invoice>` with the respective namespace URI.
 
-## Related
+## Version differences
 
-* [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-* [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+The field mapping above applies to ebInterface 6.0 and 6.1, which differ only in their namespace and in the changes introduced by the standard:
+
+| Version         | Namespace                               | Notes                                                                                                                  |
+| --------------- | --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Introduced alignment with the European standard EN 16931 while maintaining backward compatibility with Austrian-specific requirements. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Updated validation rules, improved support for credit notes and enhanced compatibility with the Peppol network for cross-border invoicing. |
+
+## Related
 * [Supported Electronic Documents](./)

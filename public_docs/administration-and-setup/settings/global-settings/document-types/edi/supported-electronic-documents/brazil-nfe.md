@@ -5,7 +5,7 @@ description: BRAZIL NF-E electronic document support in DocBits
 # 🇧🇷 BRAZIL NF-E
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Brazil](brazil.md). These are different document families. A configured NFS-e version does not certify every municipal schema or every national service-invoice layout.
+Check the country guide for version limits, effective configuration and the country explainer. [Brazil](brazil.md). NF-e covers goods and interstate commerce; service invoices are a different family (see [BRAZIL NFS-E](brazil-nfse.md)). A configured version does not certify every possible layout.
 {% endhint %}
 
 | Property             | Value                                                           |

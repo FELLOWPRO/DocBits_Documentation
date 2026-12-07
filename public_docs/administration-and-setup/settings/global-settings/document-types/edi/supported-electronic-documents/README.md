@@ -9,7 +9,7 @@ description: >-
 Start with the source document and the matching country guide. A country name alone does not identify a file format. A version label, XML syntax and a business profile describe different things.
 
 {% hint style="info" %}
-The tables record a development-catalogue check on 17 October 2026 and the corresponding processing code. They describe available rules and configuration components, not a certification of every file, legal requirement or production rollout. Your organization can override the defaults.
+The tables reflect a configuration check from October 2026. They describe available rules and configuration components, not a certification of every file, legal requirement or production rollout.
 {% endhint %}
 
 ## Read the support matrix correctly
@@ -23,7 +23,7 @@ The tables record a development-catalogue check on 17 October 2026 and the corre
 
 ## Country guides
 
-The overview links to 39 country guides and one international guide. Each guide lists exact format labels and configuration components, followed by available DocBits screenshots, videos and acceptance checks.
+The overview links to 38 country guides and one international guide. Each guide lists exact format labels and configuration components, followed by an explainer video and a screenshot. How to read the matrix and how to test a format are described once on this page.
 
 | Country / region                                | Families and version scope                                                                                                                        | Catalogue result |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
@@ -56,7 +56,7 @@ The overview links to 39 country guides and one international guide. Each guide 
 | [Brazil](brazil.md)                             | Brazil has NF-e, NFC-e, CT-e, NFS-e and SPED NFS-e entries. NFS-e includes versions 1.00 and 2.00 to 2.04; SPED includes 1.00.02 and 1.01.        | Entries found    |
 | [Chile](chile.md)                               | Chile DTE has invoice, credit-note and despatch-guide entries.                                                                                    | Entries found    |
 | [Colombia](colombia.md)                         | Colombia Factura Electronica and Documento Soporte have separate entries.                                                                         | Entries found    |
-| [Costa Rica](costa-rica.md)                     | The older documentation names Costa Rica, but no matching classification or configuration entry was found in the inspected development catalogue. | Not confirmed    |
+| Costa Rica                                      | The older documentation names Costa Rica, but no matching classification or configuration entry was found. Current built-in processing is not confirmed: ask support to verify the deployed mapping and test a representative source file before rollout. | Not confirmed    |
 | [Ecuador](ecuador.md)                           | Ecuador SRI has generic, 1.0.0, 1.1.0, 2.0.0 and 2.1.0 entries. Withholding is a separate document type.                                          | Entries found    |
 | [Mexico](mexico.md)                             | Mexico CFDI 3.3 and 4.0 have separate entries.                                                                                                    | Entries found    |
 | [Paraguay](paraguay.md)                         | Paraguay DTE, SIFEN and SIFEN 150 are configured labels.                                                                                          | Entries found    |
@@ -74,14 +74,24 @@ A harmonized CII Guideline ID can identify a family and profile while sharing th
 
 MINIMUM and BASIC WL can omit line-item information needed downstream. BASIC, EN16931/COMFORT and EXTENDED offer different data coverage. A more extensive profile can carry fields that your extraction mapping does not use. Check required fields with actual examples.
 
+## Read the component matrix on country pages
+
+Each country guide lists exact format labels, the document type they apply to, and which configuration components exist:
+
+* **C** = classification (recognizes the file as this format), **T** = Transformation, **P** = Preview, **E** = Extraction Paths.
+* A dash means the check did not report a dedicated component for this exact format and document type. It does not rule out a shared or fallback mapping. Verify the effective mapping with a representative file before relying on it.
+* The document type is the lookup key for the rule (for example `INVOICE` or `CREDIT_NOTE`). It does not guarantee the final stored invoice type: a transformation can classify a credit note through an `INVOICE` mapping.
+
 ## Check a format in your organization
 
 1. Keep the original XML or the PDF with its embedded XML. Read the namespace, schema or customization identifier and the declared version/profile.
-2. Open Settings → Document Types → E-Doc for the applicable business document. Search for the exact electronic-document format shown in the guide.
+2. Open Settings → Document Processing → Document Types → E-Doc (administrator access required) for the applicable business document. Search for the exact electronic-document format shown in the guide.
 3. Check the effective Default or Custom source and its active configuration version. Inspect Transformation, Preview and Extraction Paths. Saving a draft does not activate it.
 4. Test representative source files for each syntax, version and business document you need. Verify key fields, amounts, tax, invoice/credit-note classification and the ERP export.
 5. Confirm validation policy and transport separately. Preserve custom mappings and check approvals and export history before restarting existing documents.
 
-[Acceptance checks](../credit-note-recognized-as-invoice.md)
+## Acceptance checks
+
+A component check confirms that configuration exists. It is not an end-to-end processing test for every version. Test the exact payload and the invoice or credit-note path your integration requires. See also [credit notes recognized as invoices](../credit-note-recognized-as-invoice.md).
 
 [Configure DocBits with Claude or Codex](../../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md): connection, copyable prompts, previews, versioned changes, checks and rollback.

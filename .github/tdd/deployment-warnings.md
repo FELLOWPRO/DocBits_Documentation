@@ -1,9 +1,10 @@
 # Documentation deployment warnings: verification
 
-Journeys derived from the deployment warning report and the requirement to use
-local k9s runners.
+Journeys derived from the deployment warning report. CI runs only on the
+Mac-mini runners; the former k9s cluster runners are retired (the evidence
+below predates that).
 
-- Every active documentation job must execute on the dedicated k9s group.
+- Every active self-hosted documentation job must execute on the Mac-mini pool.
 - A published screenshot must survive ingestion through the existing allowed
   hosts, including signed GitBook proxies for external source images.
 - Literal image examples in code must remain unchanged; angle-bracketed,
@@ -28,7 +29,7 @@ Production script statement coverage was **83%** for docs_search_sync.py and
 ```sh
 python -m coverage run --source=.github/scripts -m pytest -q .github/scripts
 python -m coverage report --include='*/docs_search_sync.py,*/language_bridge.py'
-actionlint -ignore 'label "k9s" is unknown' .github/workflows/*.yml
+actionlint .github/workflows/*.yml
 git diff --check
 ```
 

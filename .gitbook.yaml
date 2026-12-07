@@ -23,6 +23,14 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/global-settings/integration/best-practices: administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md
+    administration-and-setup/settings/global-settings/document-types/purpose-and-scope: administration-and-setup/settings/global-settings/document-types/README.md
+    administration-and-setup/settings/global-settings/document-types/customization-options: administration-and-setup/settings/global-settings/document-types/README.md
+    administration-and-setup/settings/global-settings/document-types/best-practice: administration-and-setup/settings/global-settings/document-types/README.md
+    administration-and-setup/settings/global-settings/document-types/best-practices-1: administration-and-setup/settings/global-settings/document-types/document-sub-types.md
+    administration-and-setup/settings/global-settings/document-types/layout-manager/purpose-and-use: administration-and-setup/settings/global-settings/document-types/layout-manager/README.md
+    administration-and-setup/settings/global-settings/document-types/layout-manager/best-practices: administration-and-setup/settings/global-settings/document-types/layout-manager/README.md
+    administration-and-setup/settings/global-settings/document-types/creating-a-new-sub-type: administration-and-setup/settings/global-settings/document-types/document-sub-types.md
     administration-and-setup/settings/document-processing/module/doc-script: administration-and-setup/settings/document-processing/module/README.md
     administration-and-setup/settings/document-processing/module/bar-code-qr-code-extraction/bar-code-extractions: administration-and-setup/settings/document-processing/module/bar-code-qr-code-extraction/README.md
     administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/sql-example: administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/README.md

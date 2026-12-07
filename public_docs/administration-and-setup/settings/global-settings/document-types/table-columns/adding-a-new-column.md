@@ -45,4 +45,4 @@ Add a column when a value has to be captured per line item that the default colu
 | *Column name already exists – Please activate it in Table Column settings* | A hidden default column has this name. Unset its *Hidden* flag instead of creating a new one. |
 | *No table exists. Please create table before creating columns.* | The document type has no table yet: click **Create new table** first. |
 
-[Structured Output for Tables](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+For how the AI uses the columns, see [Structured Output for Tables](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

@@ -47,7 +47,11 @@ Cada fila de la matriz es un tipo de documento (Invoice, Credit Note, Purchase O
 
 La columna **Acceso** muestra una insignia, **ENABLED** o **Disabled**, en la que se hace clic para cambiarla. Si la deshabilita, el grupo no podrá usar ese tipo de documento en absoluto — desaparece de su panel y la fila se muestra atenuada. Si la habilita, las siete columnas de acción se vuelven editables. Los tipos de documento nuevos o aún no configurados empiezan como Disabled con **No Access**. Cada encabezado de columna tiene un tooltip (i) que explica la acción.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-es.png" alt="Matriz de Control de Acceso con el cuadro informativo del encabezado de la columna Editar abierto"><figcaption><p>Pase el cursor sobre la (i) junto al encabezado de una columna para leer qué controla la acción.</p></figcaption></figure>
+
 La última fila, **Sin clasificar**, abarca los documentos que todavía no tienen tipo de documento. Siempre está habilitada, ofrece solo **Everyone** y **Owner** (por defecto **Owner**) y no tiene columnas de aprobación.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-es.png" alt="Final de la matriz de Control de Acceso con la fila Sin clasificar, habilitada y con el ámbito Dueño en cinco columnas"><figcaption><p>La fila **Sin clasificar** al final de la matriz.</p></figcaption></figure>
 
 | Acción | Determina si el grupo puede… |
 |--------|------------------------------|

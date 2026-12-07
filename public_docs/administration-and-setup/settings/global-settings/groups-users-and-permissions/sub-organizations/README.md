@@ -26,7 +26,9 @@ Ambos se pueden combinar. No cree una suborganización solo para restringir lo q
 |--------|-------------|
 | **Nombre** | El nombre de la suborganización. |
 | **Descripción** | Una breve descripción del propósito de la suborganización; se muestra como «-» si está vacía. |
-| **Acciones** | Menú de fila con **Administrar usuarios**, **Editar** y **Eliminar**. |
+| **Acciones** | Menú de fila con **Administrar usuarios**, **Editar** y **Borrar**. |
+
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-es.png" alt="Lista de suborganizaciones con el menú Acciones de una fila abierto, con Administrar usuarios, Editar y Borrar"><figcaption><p>El menú **Acciones** de la fila con **Administrar usuarios**, **Editar** y **Borrar**. Algunos nombres y descripciones son marcadores de posición.</p></figcaption></figure>
 
 Utilice la barra **Buscar suborganización** para encontrar suborganizaciones por su nombre; la lista se filtra mientras escribe. Las columnas se pueden ordenar y reordenar arrastrando; DocBits recuerda su orden.
 
@@ -43,6 +45,8 @@ Reglas para el nombre:
 * El nombre debe ser único dentro de su organización; de lo contrario, DocBits informa de que ya existe otra suborganización con ese nombre.
 * El nombre puede tener hasta 80 caracteres y la descripción hasta 255.
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-es.png" alt="Diálogo Crear nueva suborganización con un guion en el nombre y el mensaje de validación El campo solo puede contener caracteres"><figcaption><p>Un nombre con un carácter no permitido, aquí un guion, se rechaza con un mensaje bajo el campo.</p></figcaption></figure>
+
 Crear una suborganización solo añade el nombre y la descripción; no copia ajustes ni documentos de otra unidad.
 
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-es.png" alt="Diálogo para crear una suborganización con los campos Nombre y Descripción"><figcaption><p>El diálogo para crear una suborganización.</p></figcaption></figure>
@@ -55,14 +59,14 @@ Elija **Administrar usuarios** en el menú **Acciones** de la fila para ver los 
 
 Para añadir un usuario, selecciónelo en el diálogo **Agregar usuario**. La opción **Eliminar de otras suborganizaciones** decide si el usuario se saca al mismo tiempo de sus otras suborganizaciones; déjela desactivada si el usuario debe trabajar en varias unidades.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Diálogo para añadir un usuario a una suborganización con la opción de quitarlo de otras suborganizaciones"><figcaption><p>Añadir un usuario a una suborganización.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-es.png" alt="Diálogo Agregar usuario sobre la lista de usuarios de una suborganización, con el campo Seleccionar usuario y la casilla Eliminar de otras suborganizaciones"><figcaption><p>Añadir un usuario a una suborganización. Los nombres de la lista de fondo son marcadores de posición.</p></figcaption></figure>
 
 Para sacar a un usuario de la suborganización, abra el menú de fila del usuario en el diálogo y elija **Eliminar**. Esto solo quita la asignación; la cuenta de usuario permanece. Las propias cuentas de usuario (nombre, derechos, estado activo) se editan en la página [Usuarios](../users/README.md).
 
 ## Editar o eliminar una suborganización
 
 * **Editar** en el menú **Acciones** de la fila cambia el **Nombre** y la **Descripción**.
-* **Eliminar** pide confirmación antes de quitar la suborganización. La suborganización se marca como eliminada y desaparece de la lista, pero no se mueve ni se elimina nada con ella: las asignaciones de usuarios, los documentos y la configuración no se migran. Un usuario que trabaja actualmente en la suborganización eliminada vuelve a la organización principal. No puede deshacer la eliminación en esta página, así que compruebe qué usuarios y documentos pertenecen a la unidad antes de eliminarla.
+* **Borrar** pide confirmación antes de quitar la suborganización. La suborganización se marca como eliminada y desaparece de la lista, pero no se mueve ni se elimina nada con ella: las asignaciones de usuarios, los documentos y la configuración no se migran. Un usuario que trabaja actualmente en la suborganización eliminada vuelve a la organización principal. No puede deshacer la eliminación en esta página, así que compruebe qué usuarios y documentos pertenecen a la unidad antes de eliminarla.
 
 ## Opción «Mostrar organización cruzada» (Cross)
 

@@ -1,32 +1,34 @@
 # Caso 4, 5: Quantidade dentro da tolerância, Preço unitário fora da tolerância (Aprovado)
 
-> **Nota sobre o exemplo:** Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
+{% hint style="info" %}
+Este é um exemplo ilustrativo de um mapeamento configurado, não um comportamento predefinido. Os resultados reais dependem das regras ativas, do mapeamento de exportação e das decisões de aprovação. Consulte a [visão geral](README.md).
+{% endhint %}
 
 ## Cenário:
 
-A quantidade da fatura está dentro da tolerância, mas o preço unitário está fora do intervalo aceite. No entanto, o desvio de preço foi revisto e aprovado pelos responsáveis.
+A quantidade da fatura está dentro da tolerância, mas o preço unitário está fora do intervalo de tolerância aceite. No entanto, este desvio no preço unitário foi revisto e aprovado pelos responsáveis competentes.
 
 ## Ação:
 
-O sistema ajusta o preço unitário ao pedido de compra e aplica os encargos de linha necessários para refletir a diferença.
+O mapeamento de exemplo ajusta o preço unitário ao do pedido de compra e aplica os encargos de linha necessários para refletir a diferença.
 
 ## Exemplo:
 
 **Pedido de compra (PO):**
 
-Quantidade: <mark style="color:green;">100</mark> unidades
+Quantidade: 100 unidades
 
 Preço unitário: $10.00 por unidade
 
-Valor total: <mark style="color:purple;">$1,000.00</mark>
+Valor total: $1,000.00
 
 **Fatura recebida:**
 
-Quantidade: <mark style="color:green;">100</mark> unidades (dentro da tolerância)
+Quantidade: 100 unidades (dentro da tolerância)
 
-Preço unitário: <mark style="color:red;">$11.00</mark> por unidade (fora da tolerância de ±5%)
+Preço unitário: $11.00 por unidade (fora da tolerância de ±5%)
 
-Valor total: <mark style="color:red;">$1,100.00</mark>
+Valor total: $1,100.00
 
 **Níveis de tolerância:**
 
@@ -36,28 +38,26 @@ Tolerância do preço unitário: ±5% (intervalo esperado: $9.50 a $10.50)
 
 **Aprovação:**
 
-• O preço unitário de $11.00 está fora da tolerância, mas foi aprovado manualmente pelo departamento responsável.
+* O preço unitário de $11.00 está fora do intervalo de tolerância, mas foi aprovado manualmente pelo departamento responsável.
 
-Como a quantidade está dentro da tolerância e o desvio do preço unitário foi aprovado, o sistema irá:
+Como a quantidade está dentro da tolerância, mas o preço unitário está fora da tolerância (embora aprovado), o mapeamento de exemplo faz o seguinte:
 
-1\. **Ajustar o preço unitário**: o sistema repõe o preço unitário do pedido de compra, uma vez que o desvio foi aprovado:
+1. **Ajustar o preço unitário**: o mapeamento de exemplo repõe o preço unitário do pedido de compra, uma vez que o desvio foi aprovado:
 
-• **Preço unitário ajustado = $10.00 por unidade**
+* **Preço unitário ajustado = $10.00 por unidade**
 
-• **Valor total ajustado = 100 unidades × $10.00 por unidade = $1,000.00**
+* **Valor total ajustado = 100 unidades × $10.00 por unidade = $1,000.00**
 
-2\. **Aplicar um encargo de linha para a diferença**: como o preço aprovado de $11.00 é superior ao preço de $10.00 do pedido de compra, o sistema aplica um encargo de linha para refletir a diferença:
+2. **Aplicar um encargo de linha pela diferença**: como o preço unitário aprovado de $11.00 é superior ao preço unitário de $10.00 do pedido de compra, o mapeamento de exemplo aplica um encargo de linha para refletir esta diferença:
 
-• **Valor do encargo da linha = (Preço unitário aprovado da fatura - Preço unitário do pedido de compra) × Quantidade**
+* **Valor do encargo de linha = (Preço unitário aprovado da fatura - Preço unitário do pedido de compra) × Quantidade**
 
-• **Valor do encargo da linha = ($11.00 - $10.00) × 100 unidades = $100.00**
+* **Valor do encargo de linha = ($11.00 - $10.00) × 100 unidades = $100.00**
 
-3\. **Processar a fatura**: o sistema processa a fatura com:
+3. **Processar a fatura**: o mapeamento de exemplo processa a fatura com:
 
-• **Valor base:** $1,000.00
+* **Valor base:** $1,000.00
 
-• **Encargo da linha:** $100.00
+* **Encargo de linha:** $100.00
 
-• **Valor total processado:** $1,100.00
-
-Os valores base do pedido de compra são mantidos, enquanto o desvio aprovado do preço unitário é refletido num encargo adicional de linha, preservando os registos financeiros da transação.
+* **Valor total processado:** $1,100.00

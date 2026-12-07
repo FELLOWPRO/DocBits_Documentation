@@ -2,40 +2,17 @@
 hidden: true
 ---
 
-# Solução de Problemas
+# Solução de problemas
 
-## Aqui estão alguns conselhos sobre a solução de problemas comuns:
+O DocBits recebe e lê mensagens EDI; ele não as envia. Os problemas, portanto, vêm de um dos quatro arquivos de configuração das [configurações de EDI](README.md) ou da própria mensagem. Teste com **Documento de exemplo** e **Executar todas as etapas** usando o documento afetado.
 
-**Erros de formatação de dados:**
+| Sintoma | Causa provável | O que verificar |
+| :--- | :--- | :--- |
+| Segmentos relacionados (por exemplo, linhas de nome e endereço) não são agrupados | O [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) não lista o segmento ou o loop | Abra o Structure Descriptor, selecione o documento afetado como **Documento de exemplo** e clique em **Executar todas as etapas**. |
+| O XML transformado está vazio ou falta um valor | A [Transformação](edi-transformation-file-guide.md) não seleciona o segmento que contém o valor | Compare as expressões `select` do XSLT com os segmentos da sua mensagem. |
+| Um campo ou uma tabela do DocBits está vazio, embora o XML contenha o valor | O XPath nos [Caminhos de extração](edi-extraction-paths-file-guide.md) não corresponde à estrutura do XML | Copie o caminho do XML transformado do seu próprio documento. |
+| A visualização legível parece errada, mas os valores dos campos estão corretos | A folha de estilos da [Pré-visualização](edi-preview-file-guide.md) | Corrija o arquivo PRÉ-VISUALIZAÇÃO. Uma pré-visualização correta não comprova o tipo de documento armazenado. |
+| Uma alteração não tem efeito | A alteração ainda é um rascunho, ou uma versão personalizada (Custom) tem precedência sobre a padrão (Default) | Verifique qual versão está marcada como **Ativo** e o seu Status (Default ou Custom). |
+| Uma nota de crédito é exibida como fatura | O código de tipo não está mapeado para o tipo nota de crédito | Consulte [Nota de crédito eletrônica reconhecida como fatura](../credit-note-recognized-as-invoice.md). |
 
-* Revise cuidadosamente a estrutura EDI e o formato de suas mensagens para garantir que estejam em conformidade com os padrões e especificações.
-* Valide os campos de data para sintaxe e formatação corretas de acordo com os padrões acordados, como ANSI X12 ou EDIFACT.
-* Certifique-se de que as transformações e modelos usados estejam configurados corretamente para formatar e interpretar os dados adequadamente.
-
-**Problemas de compatibilidade com parceiros:**
-
-* Revise as configurações e especificações do seu parceiro de negócios para garantir que correspondam às suas.
-* Comunique-se com seu parceiro para identificar quaisquer discrepâncias ou incompatibilidades e trabalhem juntos para encontrar soluções.
-* Implemente ajustes em suas configurações EDI, se necessário, para melhorar a compatibilidade com seu parceiro.
-
-**Lidando com erros de transmissão:**
-
-* Monitore suas transmissões EDI regularmente para identificar possíveis erros ou falhas precocemente.
-* Implemente mecanismos para detecção e correção de erros, como notificações automáticas de erros de transmissão ou configuração de mecanismos de repetição para transmissões com falha.
-* Realize testes regulares de seus processos de transmissão para garantir que funcionem de forma confiável e sem erros.
-
-**Documentação e registro de erros:**
-
-* Mantenha um registro detalhado de todos os erros e problemas nas transações EDI, incluindo causas e ações tomadas.
-* Documente as soluções para problemas recorrentes para resolver e evitar erros futuros mais rapidamente.
-
-**Envolva especialistas no assunto:**
-
-* Quando necessário, traga especialistas no assunto ou consultores de EDI para resolver problemas complexos ou enfrentar desafios específicos.
-* Use recursos como fóruns, treinamento ou suporte de provedores de EDI para assistência adicional na solução de problemas.
-
-Ao aplicar sistematicamente essas dicas, você pode solucionar problemas de transações EDI de forma eficaz e garantir a confiabilidade de suas comunicações comerciais eletrônicas.
-
-## Regras efetivas e ativação
-
-Se uma nota de crédito eletrónica aparecer como Invoice, siga o [guia de resolução de problemas de classificação](../credit-note-recognized-as-invoice.md). Este explica como verificar a origem personalizada ou predefinida efetivamente utilizada, os códigos de tipo, os Extraction Paths e a ativação segura.
+Se um campo estiver listado como "ainda não mapeado" nos [mapeamentos EDI](edi-mappings/README.md), a referência não tem um elemento de origem para ele; adicione um na Transformação e nos Caminhos de extração se o seu parceiro o enviar.

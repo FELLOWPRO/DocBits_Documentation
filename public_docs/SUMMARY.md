@@ -396,6 +396,7 @@
       * [Solução de Problemas](administration-and-setup/settings/global-settings/email-notification/troubleshooting.md)
     * [Modelos de e-mail](administration-and-setup/settings/global-settings/e-mail-templates.md)
     * [Painel](administration-and-setup/settings/global-settings/dashboard/README.md)
+      * [Filtro de status do painel](administration-and-setup/settings/global-settings/dashboard/status-filter.md)
   * [Processamento de Documentos](administration-and-setup/settings/document-processing/README.md)
     * [Cálculo da data de vencimento](administration-and-setup/settings/document-processing/due-date-calculation.md)
     * [Validade dos documentos](administration-and-setup/settings/document-processing/documents-expiry.md)

@@ -22,6 +22,8 @@ AUNZ PINT é a implementação australiana/neozelandesa do modelo de faturação
 
 ## Estado do suporte
 
+Estado à data da verificação da configuração de outubro de 2026.
+
 | Componente | Estado |
 |-----------|--------|
 | Pré-visualização | ✅ Suportado |

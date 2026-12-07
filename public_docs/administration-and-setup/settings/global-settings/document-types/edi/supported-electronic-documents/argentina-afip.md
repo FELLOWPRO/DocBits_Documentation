@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos ARGENTINA AFIP no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Argentina](argentina.md). A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Verifique o mapeamento efetivo e teste uma amostra real de nota de crédito.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Argentina](argentina.md). Existe uma entrada de classificação de notas de crédito, mas ela não tem um conjunto de extração dedicado. Verifique o mapeamento efetivo e teste com uma amostra real de nota de crédito.
 {% endhint %}
 
 | Propriedade          | Valor                                                                      |
@@ -18,7 +18,7 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Padrão**           | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Localidade**       | `es_AR`                                                                    |
 
-O padrão ARGENTINA AFIP é o formato de fatura eletrônica da autoridade tributária federal argentina (AFIP). Os documentos são identificados por `<tipoComprobante>`, por exemplo, o tipo `001` = Factura A. Cada fatura inclui um número CAE (Código de Autorización Electrónica) e um código de barras para a validação da AFIP.
+O padrão ARGENTINA AFIP é o formato de fatura eletrônica da autoridade tributária federal argentina (AFIP). Os documentos são identificados por `<tipoComprobante>`, por exemplo, o tipo `001` = Factura A. Cada fatura inclui um número CAE (Código de Autorización Electrónica) e um código de barras para a validação da AFIP. Esta página cobre apenas o tipo `001` (Factura A); todos os outros tipos de comprobante são cobertos por [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Status de suporte
 

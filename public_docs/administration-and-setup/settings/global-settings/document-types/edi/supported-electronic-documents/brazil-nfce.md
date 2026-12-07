@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos BRAZIL NFC-E no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Brasil](brazil.md). São famílias de documentos diferentes. Uma versão NFS-e configurada não certifica todos os esquemas municipais nem todos os formatos nacionais de faturas de serviços.
+**Antes de confiar neste formato.** O Brasil tem várias famílias de documentos com esquemas diferentes: NF-e (mercadorias, modelo 55), NFC-e (varejo, modelo 65), CT-e (transporte, modelo 57) e NFS-e (serviços). Escolha a página que corresponde ao código do modelo ou ao namespace do seu arquivo. Visão geral do país: [Brasil](brazil.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -20,7 +20,11 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 A NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) é a nota fiscal eletrônica brasileira para vendas no varejo a consumidores finais. Ela compartilha o esquema XML da NF-e (namespace `nfeProc`), mas usa o código de modelo 65. Os documentos NFC-e normalmente trazem um CPF (identificação fiscal de pessoa física) para o comprador em vez de um CNPJ e não incluem PIS/COFINS por linha em transações simples de varejo.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Configurações → Processamento de documentos → Tipos de documentos**, selecione o tipo de documento e abra **E-Doc**. Ali você vê as três etapas que o DocBits executa para este formato (Transformação, Caminhos de extração, Pré-visualização). Consulte [Documentos eletrônicos e configuração de EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente | Status |
 | --- | --- |
@@ -28,11 +32,16 @@ A NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) é a nota fisca
 | Extração de campos | ✅ Suportado |
 | Transformação | ✅ Suportado |
 
+Estas são as etapas que o DocBits oferece para este formato. Elas não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou rede. Teste arquivos representativos dos seus próprios parceiros comerciais antes de entrar em produção.
+
 ## Visualização padrão
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfce-preview.png" alt="Visualização de NFC-e do Brasil no DocBits"><figcaption><p>Visualização padrão do DocBits para um documento BRAZIL NFC-E</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Pré-visualização de exemplo de uma NF-e brasileira no DocBits"><figcaption><p>Pré-visualização de exemplo de uma NF-e brasileira. A NFC-e compartilha o esquema XML da NF-e, por isso o DocBits a exibe com o mesmo tipo de layout.</p></figcaption></figure>
 
 ## Mapeamento de campos
+
+As tabelas mostram onde o DocBits lê cada valor no arquivo XML (coluna XPath). A maioria dos leitores só precisa da primeira e da última coluna: o campo do DocBits e a sua observação.
+
 
 ### Campos de cabeçalho
 

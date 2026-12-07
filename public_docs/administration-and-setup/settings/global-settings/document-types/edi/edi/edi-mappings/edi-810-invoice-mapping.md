@@ -1,6 +1,6 @@
 # Mapeamento EDI 810 (Fatura)
 
-Estas são referências exemplificativas a campos de origem X12 004010, não um mapeamento ativo do DocBits verificado. Antes de configurar a extração, verifique o guia do parceiro, os ciclos de segmentos, qualificadores, estado, moeda, unidades e base do preço. Os montantes N2 têm duas casas decimais implícitas. Multiplicar quantidade pelo preço unitário não adiciona impostos; aplique separadamente as regras acordadas de impostos e descontos.
+Estas são referências exemplificativas a campos de origem X12 004010, não um mapeamento ativo do DocBits verificado. Confira-as com o guia de implementação do seu parceiro e teste com um arquivo representativo antes de confiar nelas. Os valores N2 têm duas casas decimais implícitas.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

@@ -1,6 +1,6 @@
 # eSLOG 1.6 e 2.0
 
-**eSLOG 1.6** e **eSLOG 2.0** aparecem como formatos de fatura eletrônica separados no DocBits. Escolha a versão usada pela sua fatura eslovena recebida. As capturas de tela abaixo mostram a interface real do DocBits em português em uma visualização de teste; elas não comprovam que uma fatura de qualquer uma das versões foi processada com sucesso.
+**eSLOG 1.6** e **eSLOG 2.0** aparecem como formatos de fatura eletrônica separados no DocBits. Escolha a versão usada pela sua fatura eslovena recebida. Consulte o [guia da Eslovênia](supported-electronic-documents/slovenia.md) para ver os formatos compatíveis. As capturas de tela abaixo mostram a interface em português; nomes das linhas, versões e datas estão ocultos.
 
 ## Encontre as configurações
 

@@ -6,17 +6,23 @@ Como administrador de uma organização, você pode **exigir que cada membro use
 
 Os logins com Single Sign-On (SSO) — Google, Microsoft, SAML — estão **isentos**: o provedor de identidade deles já aplica o próprio MFA, portanto a exigência afeta apenas os logins com senha.
 
-Essa configuração fica em **Settings → Organization & Access → Company Information → Autenticação de dois fatores** e está disponível apenas para administradores da organização.
+Essa configuração fica em **Configurações → Organização e Acesso → Informações da empresa → Autenticação de dois fatores** e está disponível apenas para administradores da organização. Os membros que entram com senha são afetados; os que entram por SSO não são.
+
+## Antes de ativar
+
+* Abra o painel **adoção do MFA** (abaixo) e veja quantos membros já têm um segundo fator. Quanto menos membros tiverem um, mais pessoas precisarão se cadastrar no próximo login.
+* Informe a sua equipe com antecedência sobre os métodos que podem escolher (aplicativo autenticador, código por e-mail ou chave de acesso) e sobre quando a alteração entra em vigor.
+* Certifique-se de que os administradores que gerenciam a exigência saibam como cadastrar o próprio segundo fator.
 
 ## Exigir MFA para a sua organização
 
-1. Vá para **Settings → Organization & Access → Company Information**.
+1. Vá para **Configurações → Organização e Acesso → Informações da empresa**.
 2. Abra a seção **Autenticação de dois fatores**.
-3. Ative **Exigir autenticação de dois fatores para todos os membros** e clique em **Save**.
+3. Ative **Exigir autenticação de dois fatores para todos os membros** e clique em **Salvar**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t001-pt.png" alt="Requisito de autenticação de dois fatores na organização."><figcaption><p>Requisito de autenticação de dois fatores na organização.</p></figcaption></figure>
 
-Após salvar, a alteração entra em vigor em até um minuto. A partir de então:
+Depois de salvar, a exigência se aplica a todos os logins com senha. A partir de então:
 
 * Um membro **com** um segundo fator terá esse fator solicitado após a senha, como de costume.
 * Um membro **sem** um segundo fator deverá cadastrar um antes de receber uma sessão.
@@ -34,7 +40,7 @@ Abaixo do botão de alternância, o painel de **adoção do MFA** mostra o quant
 * quantos dos seus membros têm a 2FA ativada (por exemplo, *0 de 74 membros*),
 * um detalhamento por fator — **Autenticador**, **E-mail** e **Chave de acesso**.
 
-<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="The MFA adoption report"><figcaption><p>O relatório de adoção do MFA: porcentagem geral, membros cadastrados e um detalhamento por fator.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="O relatório de adoção do MFA"><figcaption><p>O relatório de adoção do MFA: porcentagem geral, membros cadastrados e um detalhamento por fator.</p></figcaption></figure>
 
 Use-o para avaliar a prontidão: aumente a adoção primeiro e, em seguida, ative a exigência com menos membros bloqueados na etapa de cadastro.
 
@@ -44,4 +50,4 @@ Um membro que precisa se cadastrar é direcionado para a configuração de 2FA n
 
 ## Controles de segurança relacionados
 
-A exigência de MFA para toda a organização complementa as proteções integradas que sempre se aplicam quando um usuário tem a 2FA ativada: códigos de login de uso único, uma proteção contra repetição de TOTP, limites de tentativas por desafio e por conta (uma conta é temporariamente bloqueada após muitas tentativas malsucedidas) e revogação automática dos dispositivos confiáveis quando um membro altera a sua senha.
+A exigência complementa as proteções que sempre se aplicam quando um usuário tem a 2FA ativada, como códigos de login de uso único, limites de tentativas malsucedidas (uma conta é temporariamente bloqueada após muitas falhas) e remoção automática dos dispositivos confiáveis quando um membro altera a senha.

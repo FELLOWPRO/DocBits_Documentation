@@ -30,7 +30,7 @@ ebInterface é o padrão austríaco de faturação eletrônica mantido pela Câm
 
 ## Pré-visualização padrão
 
-<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Pré-visualização da fatura Austria ebInterface no DocBits"><figcaption><p>Pré-visualização padrão do DocBits para uma fatura AUSTRIA EBINTERFACE</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Pré-visualização padrão do DocBits de uma fatura Austria ebInterface"><figcaption><p>Pré-visualização padrão do DocBits para uma fatura AUSTRIA EBINTERFACE</p></figcaption></figure>
 
 ## Mapeamento de campos
 
@@ -93,8 +93,15 @@ O DocBits detecta a versão do ebInterface através da correspondência do names
 
 Todas as versões compartilham o elemento raiz `<eb:Invoice>` com o respetivo URI de namespace.
 
+## Diferenças entre versões
+
+O mapeamento de campos acima aplica-se ao ebInterface 6.0 e 6.1, que diferem apenas no namespace e nas alterações introduzidas pela norma:
+
+| Versão | Namespace | Notas |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Introduziu o alinhamento com a norma europeia EN 16931, mantendo a retrocompatibilidade com os requisitos específicos austríacos. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Regras de validação atualizadas, melhor suporte para notas de crédito e maior compatibilidade com a rede Peppol para faturação transfronteiriça. |
+
 ## Relacionados
 
-- [Austria ebInterface 6.0](austria-ebinterface.md)
-- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Documentos eletrônicos suportados](./)

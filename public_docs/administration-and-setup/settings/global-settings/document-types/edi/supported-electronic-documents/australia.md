@@ -4,21 +4,9 @@ description: "PINT A-NZ tem entradas de regras para faturas e notas de crédito 
 
 # Austrália
 
-Utilize este guia para identificar a família configurada e o âmbito das versões antes de testar um ficheiro de origem.
+Utilize este guia para ver que formatos de fatura eletrónica o DocBits configurou para a Austrália, que versões e sintaxes as entradas cobrem e onde encontrá-los nas definições. Ele indica o que verificar antes de testar uma fatura eletrónica recebida de a Austrália.
 
 [Todos os países e âmbito do suporte](README.md)
-
-## Vídeo explicativo do país
-
-A narração e as legendas WebVTT traduzidas explicam a seleção do formato, a configuração e as verificações de aceitação.
-
-Este percurso apenas de leitura mostra a configuração existente do país no DocBits. Verifique a fonte utilizada e a versão ativa e teste faturas, notas de crédito e exportações representativas na sua organização.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pt.mp4" %}
-
-[Austrália — Vídeo explicativo do país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pt.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pt.vtt)
 
 ## Variantes e limites das versões
 
@@ -28,38 +16,24 @@ PINT A-NZ tem entradas de regras para faturas e notas de crédito partilhadas co
 
 A designação da família ativa não tem um número fixo de edição PINT. Verifique os identificadores de personalização e de perfil; a entrega através da rede exige uma integração separada.
 
-As tabelas registam uma verificação do catálogo de desenvolvimento realizada em 17 de outubro de 2026 e o código de processamento correspondente. Descrevem as regras e os componentes de configuração disponíveis; não certificam todos os ficheiros, requisitos legais ou implementações em produção. A sua organização pode sobrepor-se às predefinições.
+## Formatos e componentes
 
-## Matriz de regras e componentes examinados
+Todos os formatos da tabela têm os quatro componentes (reconhecimento, Transformação, Pré-visualização e Caminhos de extração) configurados. O tipo de documento é o tipo sob o qual a configuração é procurada. Uma Transformação pode, ainda assim, classificar uma nota de crédito através de um mapeamento de fatura; por isso, teste uma nota de crédito e verifique o tipo de documento armazenado.
 
-| Designação exata do formato | Chave do documento na regra | Componentes disponíveis |
-| --- | --- | --- |
-| `PINT A-NZ` | `CREDIT_NOTE` | C / T / P / E |
-| `PINT A-NZ` | `INVOICE` | C / T / P / E |
+| Formato | Tipo de documento |
+| --- | --- |
+| `PINT A-NZ` | Nota de crédito |
+| `PINT A-NZ` | Fatura |
 
-C = classificação, T = Transformation, P = Preview, E = Extraction Paths. A chave do documento é a chave de consulta da regra ou da configuração; não garante o valor final guardado em invoice_type. Uma transformação pode classificar uma nota de crédito através de um mapeamento INVOICE.
+## Vídeo explicativo
 
-Um travessão significa que a verificação de estado não indicou um componente dedicado para esta combinação exata de formato e chave do documento. Isso não exclui a utilização de um mapeamento partilhado ou de recurso. Verifique o mecanismo de resolução efetivo e um ficheiro representativo antes de depender desse caminho.
+Este vídeo curto percorre a seleção do formato e a configuração para a Austrália.
 
-## Encontrar o mapeamento no DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-australia-pt.png" alt="Austrália"><figcaption><p>Interface real de desenvolvimento: o formato representativo e os respetivos componentes de configuração disponíveis. As outras versões estão indicadas na matriz.</p></figcaption></figure>
-
-## Verificações de aceitação
-
-Uma verificação de componentes confirma a presença da configuração. Não é um teste de processamento de ponta a ponta de todas as versões. Teste o conteúdo exato e o caminho de fatura ou nota de crédito exigido pela sua integração.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pt.mp4" %}
 
 ## Verificar um formato na sua organização
 
-1. Conserve o XML original ou o PDF com o XML incorporado. Consulte o espaço de nomes, o esquema ou o identificador de personalização e a versão ou o perfil declarados.
-
-2. Abra Definições → Tipos de documento → E-Doc para o documento de negócio aplicável. Procure o formato de documento eletrónico exato indicado no guia.
-
-3. Verifique a origem efetiva, Default ou Custom, e a respetiva versão de configuração ativa. Examine Transformation, Preview e Extraction Paths. Guardar um rascunho não o ativa.
-
-4. Teste ficheiros de origem representativos de cada sintaxe, versão e documento de negócio de que necessita. Verifique os campos principais, os montantes, os impostos, a classificação como fatura ou nota de crédito e a exportação para o ERP.
-
-5. Confirme separadamente a política de validação e a transmissão. Preserve os mapeamentos personalizados e verifique as aprovações e o histórico de exportação antes de reiniciar documentos existentes.
+Conserve o XML original (ou o PDF com o XML incorporado) e leia dele a versão ou o perfil declarados. Depois, abra **Definições → Processamento de documentos → Tipos de documentos → Fatura → E-Doc** e procure a designação exata do formato na tabela acima. O procedimento geral, incluindo o teste e a ativação segura, está descrito em [Verificar um formato na sua organização](README.md#verificar-um-formato-na-sua-organizacao). O significado dos componentes é explicado em [Interpretar corretamente a matriz de suporte](README.md#interpretar-corretamente-a-matriz-de-suporte).
 
 ## Referência de formato relacionada
 

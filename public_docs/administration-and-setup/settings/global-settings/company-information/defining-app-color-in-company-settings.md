@@ -1,41 +1,32 @@
-# Definindo a Cor do App nas Configurações da Empresa
+# Definindo a cor do app (App-Color)
 
-## Visão Geral
+## Visão geral
 
-A configuração de **App-Color** permite que os administradores definam o esquema de cores da interface do aplicativo. Este recurso é particularmente útil para distinguir entre diferentes ambientes, como teste, sandbox e produção. Ao atribuir cores distintas a cada ambiente, os usuários podem identificar facilmente em qual ambiente estão trabalhando, reduzindo o risco de realizar ações críticas no ambiente errado.
+A configuração **App-Color** permite que um administrador defina a cor primária da interface do DocBits para a organização. Seu principal uso é distinguir ambientes, por exemplo um ambiente de teste, de sandbox e de produção: quando cada um tem uma aparência diferente, os usuários percebem imediatamente em qual ambiente estão trabalhando e têm menos probabilidade de executar uma ação crítica no ambiente errado.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-pt.png" alt="Seção Cor do aplicativo nas configurações da empresa com o campo Cor e os botões Reiniciar e Salvar"><figcaption><p>Cor do aplicativo em Configurações → Configurações da empresa</p></figcaption></figure>
+A App-Color é um cartão da página **Aparência**. A Aparência também controla o tema de cores completo, o raio dos cantos, a densidade, a sombra e a fonte; consulte [Aparência](../../appearance.md). Esta página descreve apenas o cartão App-Color. Ele não faz mais parte da página Informações da empresa.
 
-## Acessando a Configuração de App-Color
+## Onde encontrar
 
-1. **Navegue até as Configurações da Empresa**:
-   * Vá para **Configurações** → **Configurações da empresa**.
-2. **Localize a Seção de App-Color**:
-   * Expanda a seção **Cor do aplicativo** (*Personalize as cores e a identidade visual do aplicativo para diferentes ambientes*).
+Abra **Configurações → Organização e Acesso → Aparência** (somente para administradores da organização) e localize o cartão **App-Color** (*Personalize as cores e a identidade visual do aplicativo para diferentes ambientes*). O cartão fica abaixo de **Modelos** e acima de **Geral**.
 
-## Definindo a Cor do App
+## Definir a App-Color
 
-1. **Escolha uma Cor**:
-   * Clique no ícone de conta-gotas à direita do campo **Cor**. O seletor de cores é aberto.
-   * Escolha a cor desejada. O campo **Cor** mostra o valor hexadecimal da cor selecionada.
-2. **Salve a Cor**:
-   * Depois de selecionar a cor, clique no botão **Salvar** para aplicar a alteração.
-   * A interface do aplicativo passa para a nova cor imediatamente.
-3. **Redefinir para o Padrão**:
-   * Clique em **Reiniciar** para voltar à cor padrão, **#2388AE**. A cor padrão é salva na hora, não é preciso mais nada.
+1. Clique no ícone de conta-gotas à direita do campo **Cor**. Um seletor de cores é aberto. Como alternativa, digite um valor hexadecimal no campo: três ou seis dígitos, com ou sem o `#` inicial (por exemplo `#2388AE` ou `2388ae`); maiúsculas e minúsculas funcionam.
+2. Escolha a cor. O campo **Cor** mostra o valor hexadecimal da cor selecionada. Enquanto você digita ou escolhe, o DocBits aplica a cor ao vivo ao aplicativo na sua própria sessão do navegador, para que você possa avaliá-la na hora. Os outros usuários ainda não veem nada. Se você sair da página sem salvar, a cor anterior é restaurada.
+3. Clique no botão **Salvar** na barra de cabeçalho da página Aparência. Não existe um botão separado para salvar a App-Color: o mesmo botão também salva as alterações de tema que você fez. Depois de salvar, a interface usa a nova cor.
 
-## Melhores Práticas para Cores de Ambiente
+Para voltar à cor padrão **#2388AE**, clique em **Reiniciar** no cartão App-Color. Isso apenas coloca o valor padrão no campo (o botão fica desativado enquanto o valor padrão já estiver definido); a alteração só entra em vigor quando você clicar em **Salvar**. O botão **Reiniciar tema** no cabeçalho da página não altera a App-Color; consulte [Aparência](../../appearance.md).
 
-Para evitar confusões, é recomendável estabelecer um esquema de cores padrão para cada ambiente:
+Se o aviso "Os temas da organização não estão disponíveis para esta organização" for exibido na página Aparência, apenas a parte do tema está bloqueada. A App-Color ainda pode ser alterada e salva.
 
-* **Produção**: Use uma cor neutra ou padrão, como **#FFFFFF** (branco) ou **#f0f0f0** (cinza claro), para indicar o ambiente ao vivo.
-* **Teste**: Use uma cor brilhante ou de alerta, como **#ffcc00** (amarelo) ou **#ffa500** (laranja), para indicar um ambiente de teste.
-* **Sandbox**: Use uma cor distinta, como **#007bff** (azul) ou **#6c757d** (cinza), para indicar um ambiente de sandbox ou desenvolvimento.
+## Escolher cores que distingam os ambientes
 
-## Assinatura
+* Dê a cada ambiente uma cor própria e claramente diferente, por exemplo uma cor quente como amarelo ou laranja para um ambiente de teste, azul para um sandbox e a cor padrão para produção.
+* Escolha cores com contraste suficiente em relação ao texto branco e aos fundos brancos. Uma cor muito clara (branco ou cinza claro) pode dificultar a leitura de botões e textos.
+* Combine o esquema de cores com a sua equipe e registre-o por escrito, para que todo novo ambiente o siga.
 
-Os dados da assinatura ficam em uma página própria nas configurações; não fazem parte desta seção.
+## Páginas relacionadas
 
-## Importância do App-Color
-
-A configuração de App-Color é uma ferramenta simples, mas eficaz, para ajudar os usuários a reconhecer rapidamente o ambiente em que estão trabalhando. Ao selecionar e gerenciar cuidadosamente essas cores, as organizações podem minimizar erros e melhorar a eficiência do fluxo de trabalho.
+* [Aparência](../../appearance.md)
+* [Informações da empresa](README.md)

@@ -14,6 +14,8 @@ Quando a verificação falha, o DocBits marca o campo ou a célula na **tela de 
 
 As regras são definidas por **tipo de documento** e são executadas em todos os documentos desse tipo: durante o processamento e sempre que o documento é salvo.
 
+Todos que podem abrir as configurações podem ler as regras e testá-las. Criar, editar, ativar, importar e excluir regras exige um **administrador da organização**; os demais usuários recebem o erro "administrador da organização necessário".
+
 ### Problemas que elas resolvem
 
 | Requisito de negócio | Sem regras personalizadas | Com uma regra personalizada |
@@ -30,7 +32,7 @@ As regras são definidas por **tipo de documento** e são executadas em todos os
 
 As regras de validação personalizadas são ativadas **por tipo de documento**. Não existe uma chave geral para toda a organização.
 
-1. Acesse **Definições → Definições gerais → Document Types**.
+1. Acesse **Configurações → Processamento de documentos → Tipos de documentos**.
 2. No cartão do tipo de documento, clique no ícone de **configurações** (engrenagem).
 3. Abra a seção **Regras de Validação Personalizadas** e ative o alternador.
 4. Clique em **Gerenciar regras de validação** para abrir a lista de regras.
@@ -42,16 +44,18 @@ A partir de agora, o cartão do tipo de documento também mostra um link **Regra
 <figure><img src="../../../../.gitbook/assets/validation-cvr-card-links.png" alt="O cartão do tipo de documento com o link Validation Rules"><figcaption><p>Os links no cartão do tipo de documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**O alternador substitui as verificações de valores nativas.** Enquanto as regras de validação personalizadas estiverem ativadas para um tipo de documento, as verificações fixas "valor total = valor líquido + valor do imposto" e as verificações de valor de linha / desconto **não** são executadas para ele; as regras configuráveis tomam o lugar delas. Recrie como regras as verificações nas quais você confia (veja as [receitas](#receitas)) antes de ativá-lo. Desativar o alternador restaura as verificações nativas. Todas as outras validações de campo (campos obrigatórios, formatos, dados mestres) continuam sendo executadas.
+**O alternador altera a forma como as verificações de valores são executadas.** Enquanto as regras de validação personalizadas estiverem ativadas para um tipo de documento, as verificações de valores são realizadas por regras: a verificação dos totais ("valor total = valor líquido + valor do imposto") volta como uma **regra padrão do sistema ativa** (`totals_sum_check_us` / `totals_sum_check_eu`), portanto você não precisa recriá-la. As verificações de valor de linha / desconto (`line_total_math*`) são regras padrão do sistema **inativas** por padrão; ative a que se ajusta aos seus documentos se você depende dela. Consulte [Regras padrão do sistema](custom-validation-rules.md#system-default-rules-catalog). Todas as outras validações de campo (campos obrigatórios, formatos, dados mestres) continuam sendo executadas.
 {% endhint %}
 
 ## A lista de regras
 
-**Document Types → (tipo de documento) → Validation Rules** lista todas as regras do tipo de documento.
+**Tipos de documentos → (tipo de documento) → Regras de Validação** lista todas as regras do tipo de documento.
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-pt.png" alt="Gestão de regras de validação com nomes configurados ocultos. Algumas datas relativas continuam em alemão; Mesa significa aqui tabela de dados."><figcaption><p>Gestão de regras de validação com nomes configurados ocultos. Algumas datas relativas continuam em alemão; Mesa significa aqui tabela de dados.</p></figcaption></figure>
 
-Cada cartão mostra o nome e a descrição da regra, além dos selos de seu **nível** (Header / Line / Table), **severidade** (Error / Warning), do **campo** ao qual o erro está associado e de sua **origem**. Use o interruptor à direita para ativar ou desativar uma regra e o menu **⋮** para editá-la, duplicá-la ou excluí-la. Filtre a lista por nível (**All / Header / Line / Table**) e por estado (**All / Active / Inactive**), ou pesquise nela.
+Cada cartão mostra o nome e a descrição da regra, além dos selos de seu **nível** (Header / Line / Table / Field group), **severidade** (Error / Warning), do **campo** ao qual o erro está associado e de sua **origem**. Use o interruptor à direita para ativar ou desativar uma regra e o menu **⋮** para editá-la, duplicá-la, exportá-la ou excluí-la. Filtre a lista por nível (**All / Header / Line / Table / Field group**) e por estado (**All / Active / Inactive**), ou pesquise nela. Cada cartão também mostra quem alterou a regra por último e quando. O interruptor é salvo imediatamente.
+
+A barra de ferramentas tem os botões **Importar** e **Exportar**. Exportar grava as regras do tipo de documento em um arquivo; Importar lê esse arquivo para o mesmo tipo de documento ou para outro tipo de documento ou organização. O menu **⋮** de uma regra também oferece **Exportar** para essa regra individual. Verifique as regras importadas com **Test rule** antes de depender delas.
 
 ### Regras System default, Customized e Custom
 
@@ -63,9 +67,22 @@ Cada cartão mostra o nome e a descrição da regra, além dos selos de seu **n�
 
 As alterações nas regras padrão do sistema nunca afetam outras organizações.
 
+### Catálogo de regras padrão do sistema <a id="system-default-rules-catalog"></a>
+
+O DocBits fornece estas regras padrão do sistema para o tipo de documento Fatura (várias também são fornecidas para outros tipos de documento, como notas de crédito). Ative as de que você precisa; Ativa significa que a regra é executada sem nenhuma ação sua.
+
+| Chave da regra | Verifica | Estado padrão |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Valor total = valor líquido + valor do imposto (tolerância 0,05 / 0,10; ignorada para documentos eletrônicos) | **Ativa** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Total da linha = quantidade × preço unitário, com as variantes de desconto | Inativa |
+| `lines_sum_matches_net` | As linhas somam o valor líquido (Aviso) | Inativa |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Formato do número de identificação fiscal alemão (IVA), formato do IBAN SEPA, taxas de imposto alemãs permitidas | Inativa |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Plausibilidade das datas | Inativa |
+| `line_quantity_positive` | Quantidade acima de zero nas linhas | Inativa |
+
 ## Criar uma regra
 
-Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** ficam no canto superior direito.
+Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** ficam no canto superior direito. **Save** salva a regra e a ativa imediatamente; desative-a na lista se ela ainda não deve ser executada.
 
 ### Etapa 1 — Nome e escopo
 
@@ -80,6 +97,7 @@ Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** 
 | **Descrição** | Explicação opcional para outros administradores. |
 | **Nome da tabela** | *Somente para linha de tabela.* A tabela cujas linhas são verificadas, por exemplo `INVOICE_TABLE`. |
 | **Attach error to field / column** | O campo (ou, para linhas de tabela, a coluna) que exibe o erro na tela de validação. |
+| **Log execution** | Grava uma entrada de registro por avaliação, incluindo por que a regra se aplicou ou não. Consulte [Registros de execução de regras](rule-execution-logs.md). |
 
 #### Níveis de regra
 
@@ -88,6 +106,9 @@ Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** 
 | **Campo do cabeçalho** | uma vez por documento | um campo de cabeçalho | `header.*`, `doc.*` | "O número de identificação fiscal do fornecedor é obrigatório para faturas alemãs" |
 | **Linha da tabela** | uma vez para cada linha da tabela selecionada | a célula da linha com falha | `row.*` (a linha atual), `header.*`, `doc.*` | "A quantidade deve ser maior que zero" |
 | **Tabela completa** | uma vez por documento, analisando todas as linhas em conjunto | um campo de cabeçalho | totais sobre as linhas (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "Os valores líquidos das linhas devem somar o valor líquido" |
+| **Grupo de campos** | uma vez para cada instância de um grupo de campos | a instância do grupo de campos | os campos do grupo (`group.*`), `header.*`, `doc.*` | uma verificação que se aplica a cada instância de um grupo de campos repetido |
+
+As regras de **Tabela completa** oferecem apenas a verificação **Fórmula**; as demais verificações não estão disponíveis nesse nível. Para uma regra de **Grupo de campos**, a etapa 1 mostra um seletor **Field group** (a regra é listada com o selo *Field group · nome*).
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Etapa 1 para uma regra de linha de tabela"><figcaption><p>Uma regra de linha de tabela: a tabela e a coluna que exibe o erro</p></figcaption></figure>
 
@@ -220,7 +241,7 @@ Teste cada nova regra em pelo menos um documento que deva falhar, um que deva se
 * **Durante o processamento**, junto com as outras validações, após a extração e as regras de transformação.
 * **A cada salvamento** do documento na tela de validação.
 * **Após uma alteração de regra**, os documentos existentes **não** são reverificados de uma só vez. Cada documento é reverificado com as novas regras na próxima vez em que for salvo ou reprocessado. Documentos que já foram exportados não são afetados.
-* As regras são executadas por ordem de prioridade (depois pela chave). Um campo exibe **um** erro: se duas regras falharem no mesmo campo, a primeira prevalece; as regras seguintes não a sobrescrevem.
+* As regras com a severidade Erro são executadas antes das regras com a severidade Aviso; dentro de cada grupo, a ordem é definida pela chave da regra. Não existe configuração de prioridade. Um campo exibe **um** erro: se duas regras falharem no mesmo campo, a primeira prevalece; as regras seguintes não a sobrescrevem.
 * Os avisos são coletados separadamente e nunca ocultam um erro: um campo que também falha numa regra bloqueante mostra apenas o erro, e não há nada para reconhecer aí.
 * Se uma regra não puder ser avaliada — por exemplo, uma divisão por zero em uma fórmula — ela é ignorada. Uma regra com defeito nunca marca um documento como inválido por engano.
 
@@ -238,15 +259,9 @@ O botão **Reconhecer** é oferecido para campos de cabeçalho.
 
 ## Registros <a id="logs"></a>
 
-Cada regra pode registar as suas avaliações. Para isso abra a página **Registros de execução de regras** do tipo de documento: o cabeçalho indica o tipo de documento e o ícone de atualização recarrega a lista.
+Ative **Log execution** em uma regra para registrar as suas avaliações. A opção vem desativada por padrão. Cada avaliação aparece então em **Tipos de documentos → (tipo de documento) → Registros**, com o resultado (**passed**, **failed** ou **skipped**), o documento e o rastreamento da condição que explica o motivo. A mesma página mostra os registros das regras de transformação e de seleção de layout.
 
-**Encontre por** define o que é pesquisado (por omissão **Rule key**) e o valor escreve-se no campo ao lado. Ao pesquisar por documento, **Tipo de regra** é obrigatório. Restrinja o resultado com **Resultado**, **Executado**, **A partir da data** e **A data**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-pt.png" alt="Os registos de execução de regras"><figcaption><p>A página dos registos de execução: os filtros em cima e uma linha por avaliação abaixo. Enquanto não houver pesquisa, a tabela indica o que introduzir.</p></figcaption></figure>
-
-Abra uma entrada para ver o detalhe, incluindo o **rastreamento da condição**: cada linha de *Applies when* com o valor esperado, o valor real do documento e se foi cumprida. Ver [Ler o rastreamento da condição nos logs](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
-
-A mesma página mostra também os registos das regras de transformação e de seleção de layout.
+Pesquise por chave da regra, ID da regra ou documento e restrinja a lista por tipo de regra, resultado, se a regra foi executada e um intervalo de datas. Consulte [Registros de execução de regras](rule-execution-logs.md) para ver os filtros, as colunas, os detalhes das entradas e as observações sobre o crescimento da tabela. Desative **Log execution** novamente quando terminar de analisar a regra.
 
 ## Receitas
 
@@ -255,10 +270,10 @@ Copie estas regras como ponto de partida. As chaves de campos e colunas são as 
 **1. Número de identificação fiscal do fornecedor para faturas alemãs acima de 250 EUR**
 Header field · Error · associar a *Supplier Tax ID* · Applies when **Todos**: *Document Origin* is *Deutsch*, *Total Amount* greater than *250* · Verificação **Required** · Mensagem "Supplier tax ID is missing. German invoices over 250 EUR must show it." · Código `REQUIRED_CONDITIONAL`.
 
-**2. Os totais do cabeçalho fecham a soma** (substitui a verificação nativa)
+**2. Os totais do cabeçalho fecham a soma** (uma variante mais rigorosa da regra padrão do sistema ativa `totals_sum_check_*`)
 Header field · Error · associar a *Total Amount* · sempre · **Fórmula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerância `0.01` · Mensagem "Total {actual} does not equal net plus tax ({expected})."
 
-**3. As linhas somam o valor líquido** (substitui a verificação nativa)
+**3. As linhas somam o valor líquido** (semelhante à regra padrão do sistema inativa `lines_sum_matches_net`)
 Whole table · Error · associar a *Total Net Amount* · sempre · **Fórmula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerância `0.05` · Mensagem "Line net amounts add up to {actual}, but the invoice net amount is {expected}." · Código `LINES_HEADER_MISMATCH`.
 
 **4. A quantidade deve ser positiva nas linhas de artigo**
@@ -284,7 +299,7 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 
 ## Boas práticas
 
-* **Comece como aviso.** Salve uma nova regra com a severidade **Aviso**, acompanhe-a por alguns dias (Test rule) e depois mude-a para **Erro**. Os utilizadores não têm de corrigir o valor, mas ficam retidos até confirmarem cada ocorrência.
+* **Comece como aviso.** Como salvar ativa a regra imediatamente, escolha a severidade **Aviso** para uma nova regra, acompanhe-a por alguns dias (Test rule, registros) e depois mude-a para **Erro**. Os usuários não precisam corrigir o valor, mas ficam retidos até confirmarem cada ocorrência.
 * **Uma regra, uma mensagem.** Várias regras pequenas com mensagens claras são mais fáceis de entender do que uma fórmula grande.
 * **Use Applies when em vez de cópias.** Uma regra com uma condição é melhor do que cinco cópias para cinco fornecedores.
 * **Seja tolerante com valores monetários.** Sempre defina uma tolerância nas fórmulas de valores.
@@ -296,10 +311,10 @@ Header field · Error · *Purchase Order* · Applies when *Total Amount* greater
 | --- | --- |
 | A regra nunca gera um erro | O recurso está ativado para o tipo de documento e a regra está **Active**? Execute **Test rule** no documento: "skipped" significa que *Applies when* era falso. |
 | Um campo vazio não é reportado | Somente **Required** reporta valores vazios. Adicione uma regra Required. |
-| As verificações de total nativas desapareceram | Esperado enquanto as regras personalizadas estão ativadas. Recrie-as como regras Formula (receitas 2 e 3). |
+| As verificações de valor das linhas não estão sendo executadas | As regras padrão do sistema `line_total_math*` vêm inativas por padrão. Ative a que se ajusta ou crie uma regra Formula (receita 5). A verificação dos totais é uma regra padrão do sistema ativa. |
 | Uma regra alterada não tem efeito em um documento | Os documentos são reverificados no próximo salvamento. Salve ou reprocesse o documento. |
 | Um Pattern corresponde a valores que não deveria | Os padrões procuram dentro do valor. Ancore com `^` e `$`. |
-| Apenas um de dois erros é exibido em um campo | Um campo exibe somente a primeira regra com falha. Ajuste as prioridades ou associe uma das regras a outro campo. |
+| Apenas um de dois erros é exibido em um campo | Um campo exibe somente a primeira regra com falha (erros antes de avisos). Associe uma das regras a outro campo ou una-as em uma única regra. |
 | Colunas de tabela ausentes em *Applies when* | Elas só estão disponíveis no nível **Linha da tabela**. |
 | A regra padrão do sistema não pode ser alterada | Clique em **Customize** para criar sua própria cópia. |
 

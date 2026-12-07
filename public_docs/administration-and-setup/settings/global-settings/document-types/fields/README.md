@@ -2,7 +2,7 @@
 
 The **Field Settings** page of a document type lists every field DocBits extracts or stores for that type. Here you decide which fields validation needs, and how much recognition confidence each one requires. Open the page from the card of the document type: **Settings → Document Processing → Document Types**, then **Fields** on the card.
 
-<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Field Settings page of the Invoice document type with the recognition sliders at the top and the Invoice details field group below"><figcaption>The <strong>Field Settings</strong> page of the Invoice document type. The switches and thresholds in a row apply to that one field.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207.png" alt="Field Settings page of the Invoice document type: OCR and Match Score sliders and the Restore defaults button at the top, then the Invoice details group with one row per field and the columns Required, Read Only, Hidden, Force Validation, Counts As Correction, Use AI, OCR, Match Score and Formula"><figcaption><p>The <strong>Field Settings</strong> page of the Invoice document type. The switches and thresholds in a row apply to that one field.</p></figcaption></figure>
 
 ## Overview
 
@@ -36,6 +36,14 @@ The checkbox in the header of the **REQUIRED**, **Read Only**, **Hidden** and **
 There is no edit dialog for an existing field. Change the display name in the **Fields** cell of the row, change the switches and thresholds in the same row, and click **Save Settings**. The name and the data type of an existing field cannot be changed; to get another name or type, create a new field.
 
 To move fields to another group, tick them in the first column and choose **Reassign Field Group** from the menu in the table header, then pick the target group.
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207.png" alt="Field Settings with the Use AI dropdown of the Invoice number row open, listing Default requested, Yes requested and No not requested"><figcaption><p>The <strong>Use AI</strong> dropdown of a field row offers <strong>Default</strong>, <strong>Yes</strong> and <strong>No</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207.png" alt="Update translation key dialog for the field invoice_id with Field Name, Title and Translation Key and the buttons Back and Update"><figcaption><p>The translate icon at the end of a row opens <strong>Update translation key</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-reassign-group-20261207.png" alt="Reassign Fields Group dialog with a Select Group dropdown and the buttons Back and Save"><figcaption><p><strong>Reassign Field Group</strong> moves the ticked fields to another group.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207.png" alt="Document type details dialog for a new field group with Name, Title, Cancel and Save"><figcaption><p><strong>Create new group</strong> asks for a name without spaces and a title.</p></figcaption></figure>
 
 ## Document types with sub types
 

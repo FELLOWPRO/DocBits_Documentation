@@ -6,14 +6,14 @@ Changes made in the Layout Builder are not live until you save them. Saving stor
 
 After you edit the layout, select **Save** in the header at the top right, or press **Ctrl+S** (**Cmd+S** on a Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-en.png" alt="Layout Builder header with the layout name and selectors on the left and the layout action icons and the Save button on the right"><figcaption>The Save button sits at the top right of the Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207.png" alt="Layout Builder with the layout name, Document Type and Layout type on the left and the icon buttons Auto generate template, Undo, Redo, Edit JSON, Copy JSON, Layout settings and the greyed-out Save button on the right"><figcaption><p>The header of the Layout Builder with nothing changed: <strong>Save</strong> is greyed out.</p></figcaption></figure>
 
 While you work, the header shows the state of your changes:
 
 - **Save** is greyed out as long as the layout is unchanged — there is nothing to store.
 - **Unsaved changes** appears as soon as you modify the layout, including renaming it. **Save** is then available.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-en.png" alt="Layout Builder header showing the Unsaved changes indicator next to the Save button"><figcaption>The Unsaved changes indicator appears while the layout has not been saved yet.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207.png" alt="Layout Builder header showing the Unsaved changes indicator next to the icon buttons, with Undo available and Save active"><figcaption><p>The Unsaved changes indicator appears while the layout has not been saved yet.</p></figcaption></figure>
 
 After a successful save, the indicator is replaced by the time the layout was last saved.
 
@@ -51,7 +51,6 @@ The other layout actions are separate icon buttons next to **Save**; hover over 
 **Auto generate template** and **Use default template** replace the arrangement in the builder. Check the result before you select **Save**.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-en.png" alt="Layout Builder header with the layout action icons next to the Save button"><figcaption>The layout actions in the header.</figcaption></figure>
 
 ### Layout settings
 
@@ -61,6 +60,8 @@ The other layout actions are separate icon buttons next to **Save**; hover over 
 - **Auto generate tab index** — tab indexes are assigned to the input fields automatically, in sequential order.
 - **Disable Extraction** — hides the grey extraction confirmation box on the field validation screen.
 - **Validation time spent counter** — shows a time-spent counter on the validation view.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207.png" alt="Layout settings dialog with the four check boxes Show Tab Index, Auto generate tab index, Disable Extraction and Validation time spent counter"><figcaption><p>The <strong>Layout settings</strong> dialog.</p></figcaption></figure>
 
 Remember to select **Save** after you change a setting.
 

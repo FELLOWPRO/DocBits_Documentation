@@ -38,11 +38,18 @@ If a document does not meet the defined quality level, DocBits provides three op
 * **Use DESKEW if Available**\
   This option automatically corrects the alignment of scanned documents. Straightening skewed images helps improve OCR accuracy.
 *   **AI OCR Version**\
-    Allows you to select a specific version of the AI-based OCR engine.\
+    Allows you to select a specific version of the AI-based OCR engine. Besides the numbered versions (for example **1\_2**, **2\_0** and **2\_1**), the list contains two newer entries, **Nexus** and **Nexus Classic**.\
     This can be useful if:
 
     * You are not achieving the desired results with the currently selected version.
     * You are troubleshooting issues related to OCR performance or accuracy.
+    * You want to use the new OCR version, **Nexus**.
+
+    **Nexus** is the new OCR version. It keeps words exactly as they are printed on the document, so a value such as `D-64372` is read as one word.
+
+    **Nexus Classic** uses the same engine, but splits punctuation into separate words, so the same value is read as `D - 64372`. Choose **Nexus Classic** if your extraction rules were created with an earlier OCR version. Those rules rely on the split words and keep working unchanged.
+
+    Hover over the help icon next to **AI OCR Version** to see this explanation in the app.
 
     <figure><img src="../../../.gitbook/assets/ocr_settings_2.png" alt="General OCR settings with the AI OCR Version dropdown listing versions 1.2, 2.0 and 2.1"><figcaption></figcaption></figure>
 

@@ -4,28 +4,26 @@ description: Prise en charge du document électronique VIETNAM E-INVOICE dans Do
 
 # 🇻🇳 VIETNAM E-INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Viêt Nam](vietnam.md). Le libellé ne précise pas de version. Vérifiez l’espace de noms et le schéma source au lieu de supposer que tous les exports de la plateforme fiscale ont la même structure.
+Les factures électroniques vietnamiennes proviennent de différents prestataires de facturation et plateformes fiscales, et leur structure XML peut varier. Le libellé n’indique pas de version : vérifiez donc l’espace de noms et le schéma du fichier reçu. Pour les vérifications de configuration, consultez le guide du pays : [Viêt Nam](vietnam.md).
 {% endhint %}
 
-| Propriété              | Valeur                                                |
-| ---------------------- | ----------------------------------------------------- |
-| **Pays / Région**      | Viêt Nam                                              |
-| **Types de documents** | Facture                                               |
-| **Format**             | XML                                                   |
-| **Norme**              | Vietnamese E-Invoice (General Department of Taxation) |
+| Propriété | Valeur |
+| --- | --- |
+| **Pays / Région** | Viêt Nam |
+| **Types de documents** | Facture |
+| **Format** | XML |
+| **Norme** | Facture électronique vietnamienne (décret 123/2020, circulaire 78/2021) |
 
-Vietnam E-Invoice est la norme de facturation électronique imposée par la General Department of Taxation (direction générale des impôts) en vertu du décret 123/2020 et de la circulaire 78/2021. Toutes les entreprises du Viêt Nam doivent utiliser des factures électroniques, qui sont transmises au système de l'administration fiscale et validées par celui-ci. Chaque facture comporte un code de vérification unique.
+Vietnam E-Invoice est la norme de facturation électronique imposée par la direction générale des impôts en vertu du décret 123/2020 et de la circulaire 78/2021. Les entreprises vietnamiennes émettent des factures électroniques qui sont transmises au système de l’administration fiscale et validées par celui-ci, et chaque facture porte un code de vérification unique. Utilisez cette entrée pour les factures électroniques XML reçues de fournisseurs vietnamiens. DocBits lit les données de la facture dans le fichier XML.
 
 ## Statut de prise en charge
 
-| Composant             | Statut            |
-| --------------------- | ----------------- |
-| Aperçu                | ✅ Pris en charge |
+| Composant | Statut |
+| --- | --- |
+| Aperçu | ✅ Pris en charge |
 | Extraction des champs | ✅ Pris en charge |
-| Transformation        | ✅ Pris en charge |
+| Transformation | ✅ Pris en charge |
 
 ## Aperçu par défaut
 
@@ -33,4 +31,5 @@ Vietnam E-Invoice est la norme de facturation électronique imposée par la Gene
 
 ## Voir aussi
 
+* [Guide du pays Viêt Nam](vietnam.md)
 * [Documents électroniques pris en charge](./)

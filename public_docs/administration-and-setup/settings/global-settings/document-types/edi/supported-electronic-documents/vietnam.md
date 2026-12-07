@@ -4,21 +4,15 @@ description: "Vietnam E-Invoice est la famille configurée."
 
 # Viêt Nam
 
-Utilisez ce guide pour identifier la famille configurée et le périmètre des versions avant de tester un fichier source.
+Cette page répertorie les formats de documents électroniques du Viêt Nam que DocBits a configurés, les libellés exacts à rechercher dans les paramètres et les composants de configuration disponibles pour chacun. La manière de vérifier et de tester un format est décrite dans la [vue d’ensemble](README.md#verifier-un-format-dans-votre-organisation).
 
 [Tous les pays et périmètre de prise en charge](README.md)
 
 ## Vidéo explicative du pays
 
-La narration localisée et les sous-titres WebVTT expliquent le choix du format, la configuration et les vérifications d’acceptation.
-
-Cette visite en lecture seule montre la configuration existante du pays dans DocBits. Vérifiez la source utilisée et la version active, puis testez des factures, des avoirs et des exports représentatifs dans votre organisation.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_vietnam/v2/fr.mp4" %}
 
-[Viêt Nam — Vidéo explicative du pays](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_vietnam/v2/fr.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_vietnam/v2/fr.vtt)
+[Sous-titres (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_vietnam/v2/fr.vtt)
 
 ## Variantes et limites de version
 
@@ -28,37 +22,23 @@ Vietnam E-Invoice est la famille configurée.
 
 Le libellé ne précise pas de version. Vérifiez l’espace de noms et le schéma source au lieu de supposer que tous les exports de la plateforme fiscale ont la même structure.
 
-Les tableaux consignent une vérification du catalogue de développement effectuée le 17 octobre 2026 et du code de traitement correspondant. Ils décrivent les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Votre organisation peut remplacer les valeurs par défaut.
+Les tableaux reflètent une vérification de la configuration d’octobre 2026. Ils répertorient les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Voir [comment lire la matrice des composants](README.md).
 
 ## Matrice des règles et composants examinés
 
-| Libellé exact du format | Clé de document de la règle | Composants disponibles |
+| Libellé exact du format | Type de document | Composants disponibles (C / T / P / E) |
 | --- | --- | --- |
 | `VIETNAM E-INVOICE` | `INVOICE` | C / T / P / E |
 
-C = classification, T = Transformation, P = Preview, E = Extraction Paths. La clé de document sert à rechercher la règle ou la configuration ; elle ne garantit pas la valeur finale enregistrée de invoice_type. Une transformation peut classifier un avoir au moyen d’une correspondance INVOICE.
-
-Un tiret signifie que la vérification de l’état n’a pas signalé de composant dédié pour cette combinaison exacte de format et de clé de document. Cela n’exclut pas une correspondance partagée ou de repli. Vérifiez le mécanisme de résolution effectivement utilisé et un fichier représentatif avant de vous appuyer sur ce chemin.
+C = classification, T = Transformation, P = Preview, E = Extraction Paths. Un tiret signifie qu’aucun composant dédié n’a été signalé pour ce format et ce type de document. Détails : [lire la matrice des composants](README.md).
 
 ## Trouver la correspondance dans DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-vietnam-fr.png" alt="Viêt Nam: VIETNAM E-INVOICE"><figcaption><p>Interface réelle de développement : le format représentatif et ses composants de configuration disponibles. Les autres versions figurent dans la matrice.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-vietnam-fr.png" alt="Liste E-Doc dans les paramètres affichant VIETNAM E-INVOICE et ses composants de configuration"><figcaption><p>Le format représentatif dans la liste E-Doc avec ses composants de configuration. Les autres versions figurent dans la matrice.</p></figcaption></figure>
 
-## Vérifications d’acceptation
+## Tester avant le déploiement
 
-La vérification d’un composant confirme la présence d’une configuration. Ce n’est pas un test de traitement de bout en bout pour chaque version. Testez le contenu exact et le chemin de traitement de facture ou d’avoir requis par votre intégration.
-
-## Vérifier un format dans votre organisation
-
-1. Conservez le XML d’origine ou le PDF avec son XML intégré. Relevez l’espace de noms, le schéma ou l’identifiant de personnalisation, ainsi que la version et le profil déclarés.
-
-2. Ouvrez Paramètres → Types de documents → E-Doc pour le document métier concerné. Recherchez le format exact de document électronique indiqué dans le guide.
-
-3. Vérifiez la source Default ou Custom effectivement utilisée et sa version de configuration active. Examinez Transformation, Preview et Extraction Paths. Enregistrer un brouillon ne l’active pas.
-
-4. Testez des fichiers source représentatifs pour chaque syntaxe, version et document métier dont vous avez besoin. Vérifiez les champs clés, les montants, les taxes, la classification facture/avoir et l’export ERP.
-
-5. Confirmez séparément la politique de validation et le transport. Préservez les correspondances personnalisées et vérifiez les approbations ainsi que l’historique des exports avant de relancer des documents existants.
+Testez un fichier source représentatif avant de vous appuyer sur un format, comme décrit dans [Vérifier un format dans votre organisation](README.md#verifier-un-format-dans-votre-organisation) et dans les [vérifications d’acceptation](README.md).
 
 ## Référence de format associée
 

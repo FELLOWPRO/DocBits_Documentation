@@ -1,28 +1,16 @@
 # Dépannage
 
-## Résoudre les problèmes courants
+Problèmes typiques liés aux champs et manière de trouver le paramètre concerné. Tous les paramètres se trouvent sur la page de **configuration de champ** : **Paramètres → Traitement des documents → Types de documents**, puis **Champs** sur la carte du type de document.
 
-Voici des conseils pour le dépannage des problèmes courants dans un système de traitement de documents, notamment les champs qui ne capturent pas les données correctement, les erreurs OCR et les problèmes de règles de validation :
+| Symptôme | À vérifier |
+| --- | --- |
+| Un champ reste vide après l’extraction | Dans la ligne du champ, vérifiez **Utiliser l’IA**. **Non** signifie que l’extraction par IA ne renseigne pas le champ ; **Par défaut** conserve le comportement intégré du champ. |
+| Un document ne peut pas être validé et un champ est marqué comme obligatoire | Le champ est **Obligatoire** et n’a pas de valeur. Renseignez le champ, ou désactivez **Obligatoire** pour le type de document si la valeur n’est pas toujours présente. |
+| Un champ affiche « requiert une validation » | La **Validation forcée** est activée pour le champ. Un utilisateur doit confirmer la valeur dans l’écran de validation. Ne la désactivez que si la valeur n’a pas besoin d’un contrôle manuel. |
+| Un champ affiche un message de faible confiance ou de faible score de correspondance | La confiance de reconnaissance est inférieure au seuil **OCR**, ou la correspondance est inférieure au seuil **Score de correspondance** du champ (ou des curseurs par défaut du haut). Vérifiez la valeur ; ne baissez le seuil que si les avertissements ne sont pas utiles. |
+| Un champ ne peut pas être modifié | **Lecture seule** est activé pour le champ. |
+| Un champ n’est pas affiché | **Masqué** est activé pour le champ. Activer Masqué désactive aussi Obligatoire et Validation forcée. |
+| Une modification n’a aucun effet | **Enregistrer les paramètres** n’a pas été cliqué, ou vous avez modifié un autre type de document. Les paramètres sont enregistrés par type de document. |
+| De nombreux champs ont changé d’un coup | La case à cocher d’un en-tête de colonne active ou désactive cette colonne pour tous les champs du type de document. Vérifiez les lignes avant d’enregistrer, ou notez que **Restaurer les valeurs par défaut** réinitialise immédiatement tous les paramètres de champs du type de document, sans confirmation. Les curseurs OCR et Score de correspondance écrasent la valeur de chaque ligne. |
 
-### Les champs ne capturent pas les données correctement :
-
-* Vérifiez la configuration du champ en question pour vous assurer que le type de champ correct est utilisé et que toutes les propriétés requises sont correctement définies.
-* Assurez-vous que les utilisateurs disposent des instructions appropriées pour saisir correctement les données dans le champ, et fournissez une formation ou des directives si nécessaire.
-* Si le problème persiste, effectuez des tests pour vérifier si le problème est systémique ou s'il ne survient qu'avec certaines saisies. Cela peut vous aider à déterminer plus précisément la cause du problème.
-
-### Erreurs OCR :
-
-* Vérifiez la qualité des documents numérisés, y compris la lisibilité du texte et toute distorsion ou flou.
-* Ajustez les paramètres OCR, y compris la langue, l'algorithme de reconnaissance de texte et d'autres paramètres, pour améliorer la précision. Effectuez un aperçu OCR ou des essais pour vérifier les performances du système OCR et identifier les sources potentielles d'erreurs.&#x20;
-* Si les erreurs OCR persistent, vous pourriez envisager de mettre en œuvre un système OCR avancé ou de vous tourner vers des services OCR externes.
-
-### Problèmes de règles de validation :
-
-* Examinez la configuration des règles de validation pour vous assurer qu'elles sont correctement configurées et répondent aux critères souhaités.
-* Assurez-vous que les règles de validation ne sont pas trop restrictives et qu'elles tiennent compte attentivement des données réelles.
-* Effectuez des tests pour vous assurer que les règles de validation fonctionnent comme prévu et vérifiez qu'elles répondent de manière appropriée aux données inattendues ou aux cas limites.
-* Fournissez aux utilisateurs des conseils et des messages d'erreur pour les alerter de toute erreur de validation et les aider à saisir les données correctes.
-
-
-
-En examinant et en dépannant systématiquement ces problèmes courants, vous pouvez améliorer les performances et la précision de votre système de traitement de documents et vous assurer qu'il fonctionne de manière fluide et efficace.
+Pour la signification de chaque colonne, voir [Champs](README.md) et [Paramétrage de la validation et du score de correspondance](setting-validation-and-match-score.md).

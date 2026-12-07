@@ -4,36 +4,35 @@ description: Prise en charge du document électronique ZATCA FATOORAH dans DocBi
 
 # 🇸🇦 ZATCA FATOORAH
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Arabie saoudite](saudi-arabia.md). Ces libellés décrivent des processus et variantes de facture différents. L’analyse du fichier ne prouve ni la signature, ni la validation fiscale, ni la déclaration via ZATCA.
+La ZATCA est l’autorité fiscale de l’Arabie saoudite (Zakat, Tax and Customs Authority). DocBits lit, affiche en aperçu et fait correspondre les fichiers XML UBL 2.1 de la ZATCA. Il ne signe pas les factures, ne les fait pas valider par la ZATCA et ne les lui déclare pas ; ces étapes restent du ressort du système de l’émetteur. Pour les quatre libellés ZATCA et la vérification de la configuration, consultez le guide du pays : [Arabie saoudite](saudi-arabia.md).
 {% endhint %}
 
-| Propriété              | Valeur                                                    |
-| ---------------------- | --------------------------------------------------------- |
-| **Pays / Région**      | Saudi Arabia                                              |
-| **Types de documents** | Invoice (Fatoorah)                                        |
-| **Format**             | UBL 2.1 XML                                               |
-| **Norme**              | ZATCA FATOORAH (ZATCA - Zakat, Tax and Customs Authority) |
+| Propriété | Valeur |
+| --- | --- |
+| **Pays / Région** | Arabie saoudite |
+| **Types de documents** | Facture (Fatoorah) |
+| **Format** | UBL 2.1 XML |
+| **Norme** | ZATCA FATOORAH (Zakat, Tax and Customs Authority) |
 
-ZATCA Fatoorah est la norme saoudienne de facturation électronique, exploitée par la Zakat, Tax and Customs Authority. La phase 1 (génération) est obligatoire depuis décembre 2022, et la phase 2 (intégration) exige une déclaration en temps réel à la plateforme ZATCA. Fatoorah est le format de facture fiscale standard utilisé pour les transactions B2B supérieures à 1 000 SAR.
+« Fatoorah » est le nom de la plateforme et du programme de facturation électronique de la ZATCA en Arabie saoudite, et non un type de facture distinct. La phase 1 (génération des factures électroniques) est obligatoire depuis décembre 2022 ; la phase 2 (intégration) exige une déclaration en temps réel à la plateforme de la ZATCA.
+
+## Quand utiliser cette entrée
+
+Utilisez `ZATCA FATOORAH` pour les factures UBL 2.1 de fournisseurs saoudiens que DocBits reconnaît sous ce libellé. Le type de facture dépend de la variante : utilisez [ZATCA TAX INVOICE](zatca-tax-invoice.md) pour les factures standard (interentreprises), [ZATCA SIMPLIFIED](zatca-simplified.md) pour les factures simplifiées (aux particuliers) et [ZATCA REPORTING](zatca-reporting.md) pour la variante de facture déclarée. Si vous ne savez pas quel libellé s’applique à vos fichiers, testez un fichier représentatif et vérifiez le résultat sous Paramètres → Types de documents → E-Doc.
 
 ## Statut de prise en charge
 
-| Composant             | Statut      |
-| --------------------- | ----------- |
-| Aperçu                | ✅ Supported |
-| Extraction des champs | ✅ Supported |
-| Transformation        | ✅ Supported |
+| Composant | Statut |
+| --- | --- |
+| Aperçu | ✅ Pris en charge |
+| Extraction des champs | ✅ Pris en charge |
+| Transformation | ✅ Pris en charge |
 
-## Aperçu par défaut
+## Voir aussi
 
-<figure><img src="../../../../../../.gitbook/assets/zatca-fatoorah-preview.png" alt="Aperçu de la facture ZATCA Fatoorah dans DocBits"><figcaption><p>Aperçu DocBits par défaut pour une facture ZATCA Fatoorah</p></figcaption></figure>
-
-## Pages liées
-
-* [Documents électroniques pris en charge](./)
 * [ZATCA REPORTING](zatca-reporting.md)
 * [ZATCA SIMPLIFIED](zatca-simplified.md)
 * [ZATCA TAX INVOICE](zatca-tax-invoice.md)
+* [Guide du pays Arabie saoudite](saudi-arabia.md)
+* [Documents électroniques pris en charge](./)

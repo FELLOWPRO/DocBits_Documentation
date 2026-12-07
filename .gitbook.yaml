@@ -13,3 +13,6 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/document-processing/module/doc-script: administration-and-setup/settings/document-processing/module/README.md
+    administration-and-setup/settings/document-processing/module/bar-code-qr-code-extraction/bar-code-extractions: administration-and-setup/settings/document-processing/module/bar-code-qr-code-extraction/README.md
+    administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/sql-example: administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/README.md

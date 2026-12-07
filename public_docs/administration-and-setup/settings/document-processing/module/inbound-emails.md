@@ -82,4 +82,6 @@ Click **Save** to apply your changes.
 
 {% hint style="info" %}
 Restricting senders (Method 2) and choosing the right **Document Routing** target (Method 1) are the two most common ways to keep an inbound pipeline clean — only the documents you expect, sent where you want them.
+
+Without the sender restriction, the import address accepts documents from any sender who knows it. Enable **Import Document only from predefined E‑Mail(s)** if the address could be shared outside your organization. Also enable the failure reply so that failed imports are noticed.
 {% endhint %}

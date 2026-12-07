@@ -1,47 +1,60 @@
-# Navigare il Layout Manager
+# Navigare nel Layout Builder
 
-Usa il **Layout Manager** per disporre i gruppi e i campi che gli utenti vedono in un documento. Le schermate di questa pagina mostrano l'interfaccia in italiano.
+Usa il **Layout Builder** per disporre i gruppi e i campi che gli utenti vedono in un documento. Gli esempi usano il tipo di documento **Invoice**. Le schermate di questa pagina mostrano l’interfaccia in italiano.
 
 ## Aprire il layout della fattura
 
 1. Vai su **Impostazioni → Tipi di documento**.
-2. Trova **Fattura** e seleziona **Layout** sotto il suo nome. Il Layout Manager si apre per quel tipo di documento.
-3. L'intestazione mostra il nome del layout (modificabile con la matita), il **Tipo di documento** e il **Tipo di layout**. Usa **Tipo di layout** per passare a un altro layout dello stesso tipo di documento.
+2. Trova **Invoice** e seleziona **Layout** nella riga di collegamenti sotto il suo nome.
+3. Nell’elenco dei layout seleziona **Edit** sul layout su cui vuoi lavorare. Il Layout Builder si apre per quel tipo di documento. Un layout **System default** mostra **View** al posto di **Edit** e si apre in sola lettura.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-it.png" alt="Elenco dei tipi di documento con la scheda Fattura e il collegamento Layout"><figcaption><p>Apri <strong>Layout</strong> dalla scheda Fattura.</p></figcaption></figure>
+Il collegamento **Layouts** apre sempre **Layouts & Selection Rules**. Se **Manage Layouts** è disattivato per il tipo di documento, i layout si aprono invece nel builder basato sull’origine; vedi [Layout per origine](../../../../setup/document-types/origin-layouts.md). Se apri l’indirizzo di un builder senza un layout, DocBits ti riporta all’elenco: un layout viene creato solo quando selezioni **New layout**.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-it.png" alt="Pagina Tipi di documento predefiniti con la scheda Invoice, il badge Standard, gli interruttori Attiva ed Estrazione e i collegamenti Layout, Campi, Tabelle, Regole di convalida, Regole di trasformazione, Script, Addestramento del modello, E-Doc, Sottotipi di documento e Log"><figcaption><p>Seleziona <strong>Layout</strong> sulla scheda Invoice.</p></figcaption></figure>
+
+L’intestazione del builder mostra il nome del layout con l’icona di una matita per rinominarlo (un layout ha bisogno di un nome per essere salvato), il **Tipo di documento** e il **Tipo di layout** del layout.
+
+Scegli un altro **Tipo di documento** o **Tipo di layout** per passare a un layout di quel tipo. Se la tua organizzazione ha esattamente un layout del tipo di destinazione, questo si apre. Se ne ha diversi, DocBits ti chiede di sceglierne uno (**Choose a layout**). Se non ne ha ancora nessuno, ti viene chiesto se crearlo: **Copy default** copia il layout predefinito del sistema, **Create empty** parte da un layout vuoto. Il nuovo layout prende il nome dal tipo di documento e dal tipo di layout. Le modifiche non salvate vengono controllate prima, vedi [Salvare e applicare le modifiche](save-and-apply-changes.md).
 
 ## Lavorare con le tre schede del pannello
 
-Il pannello a sinistra ha tre schede: **Struttura**, **Campi** ed **Elementi**. All'apertura il Layout Manager mostra **Campi**.
+Il pannello a sinistra ha tre schede: **Struttura**, **Campi** ed **Elementi**. Il builder si apre su **Campi**.
 
-**Struttura** presenta il layout come un albero, nello stesso ordine in cui i gruppi e i campi compaiono nel documento. Espandi un gruppo con la freccetta per vedere i campi che contiene; il nome tecnico del campo compare nel pannello **Proprietà**. La casella **Ricerca** filtra l'albero e, selezionando una riga, viene selezionato lo stesso elemento nell'area di lavoro.
+**Struttura** presenta il layout come un albero, nello stesso ordine in cui i gruppi e i campi compaiono nel documento. Espandi un gruppo con la freccetta per vedere i campi che contiene. La casella di ricerca filtra l’albero e, selezionando una riga, viene selezionato lo stesso elemento nell’area di lavoro.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-structure-tab-it.png" alt="Layout Manager con la scheda Struttura aperta: l'albero dei gruppi espanso su Delivery Details con un campo selezionato, il layout della fattura nell'area di lavoro e il pannello Proprietà a destra."><figcaption><p>L'albero della struttura, l'area di lavoro e il pannello <strong>Proprietà</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-structure-tab-it.png" alt="Layout Builder con la scheda Struttura aperta: l’albero con INVOICE DETAIL e il gruppo Delivery Details espanso, che elenca Supplier ID, Supplier Name, Supplier VAT, Supplier IBAN, Bank Id e Address, il layout della fattura nell’area di lavoro e il pannello Proprietà a destra"><figcaption>L’albero della struttura accanto all’area di lavoro.</figcaption></figure>
 
-**Campi** elenca tutti i campi disponibili per il tipo di documento, raggruppati per gruppo di appartenenza. Il contatore accanto al nome di un gruppo indica quanti dei suoi campi sono già inseriti nel layout, per esempio **4/14**. I tre pulsanti sotto la casella di ricerca sono solo icone e filtrano l'elenco: mostrano tutti i campi, soltanto quelli non ancora utilizzati oppure soltanto quelli nascosti. Ogni riga riporta l'etichetta del campo; un segno di spunta verde a destra contrassegna i campi già presenti nel layout, che appaiono in grigio.
+**Campi** elenca tutti i campi che il tipo di documento offre, raggruppati per gruppo. Il contatore accanto al nome di un gruppo indica quanti dei suoi campi sono già inseriti, per esempio **4/14**. Ogni campo già presente nel layout ha un segno di spunta verde. I tre pulsanti sotto la casella di ricerca filtrano l’elenco: l’icona a elenco mostra tutti i campi, l’icona a cerchio solo quelli non ancora presenti nel layout e l’icona a occhio solo quelli nascosti.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-fields-tab-it.png" alt="Scheda Campi del Layout Manager con la casella di ricerca, i tre pulsanti di filtro, il gruppo INVOICE DETAIL aperto con il contatore 4/14 e i campi già inseriti, in grigio e con segno di spunta."><figcaption><p>Filtra i campi e riconosci quelli già inseriti dal segno di spunta.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-fields-tab-it.png" alt="Layout Builder sulla scheda Campi: la casella di ricerca, le icone di filtro Tutti, Inutilizzato e Nascosto, il gruppo Invoice details espanso con il contatore 4/14 e i suoi campi, ciascuno con un segno di spunta verde, e il pannello Proprietà del campo Supplier ID selezionato"><figcaption>Filtra i campi e trascina nell’area di lavoro quelli che ti servono.</figcaption></figure>
 
-**Elementi** contiene i blocchi da trascinare nell'area di lavoro: **Gruppi**, con i gruppi di questo layout, ed **Elementi di forma**, con Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes, Button, Extracted Tables, Invoice Buttons, Vertex Panel, QR Code Fields e Sub Group. I nomi degli elementi di forma restano in inglese nel prodotto.
+Accanto a ogni etichetta l’elenco mostra in grigio il nome tecnico del campo (abbreviato se lungo; passa il mouse sul campo per vederlo per intero). Lo mostra anche il pannello **Proprietà**, e puoi configurare il campo stesso nelle [impostazioni dei campi](../fields/configuring-field-properties-1.md).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-elements-tab-it.png" alt="Scheda Elementi del Layout Manager con la sezione Gruppi che elenca i gruppi della fattura e la sezione Elementi di forma che elenca i dodici elementi disponibili."><figcaption><p>Le sezioni <strong>Gruppi</strong> ed <strong>Elementi di forma</strong>.</p></figcaption></figure>
+**Elementi** contiene i blocchi da trascinare nell’area di lavoro: **Gruppi**, con i gruppi di questo layout, ed **Elementi di forma**. Gli elementi di forma dipendono dalla schermata:
+
+- Layout **Field Validation**: Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes, Button, Extracted Tables, Invoice Buttons, Vertex Panel, QR Code Fields e Sub Group.
+- Layout **Approval**, **Reject** e **Review**: una tavolozza diversa con PO Tables, Quote Compare Lines, Auto Accounting, Document Approver, Second Approver, Notes e Button.
+
+I nomi degli elementi di forma restano in inglese nel prodotto.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-elements-tab-it.png" alt="Layout Builder sulla scheda Elementi con la sezione Gruppi che elenca gli otto gruppi della fattura e la sezione Elementi di forma che elenca dodici elementi da Text a Sub Group"><figcaption>Le tavolozze <strong>Gruppi</strong> ed <strong>Elementi di forma</strong>.</figcaption></figure>
 
 ## Inserire e disporre gli elementi
 
 - Trascina un campo da **Campi**, oppure un elemento da **Elementi**, nel gruppo in cui deve comparire. I campi già inseriti hanno un segno di spunta nella scheda **Campi**.
-- Trascina un campo all'interno di un gruppo o da un gruppo all'altro per riordinarlo.
-- Il **+** sopra l'area di lavoro aggiunge un gruppo vuoto; l'icona JSON accanto crea un gruppo a partire da una definizione JSON.
-- Nell'intestazione di un gruppo puoi rinominarlo in **Titolo del gruppo**, copiarne il JSON, spostarlo in alto o in basso oppure eliminarlo. Usa la maniglia di trascinamento a destra dell'intestazione per spostare il gruppo.
-- Seleziona un campo nell'area di lavoro per aprirne le proprietà a destra. La piccola barra degli strumenti che compare sotto il campo selezionato lo rimuove dal layout.
+- Trascina un campo all’interno di un gruppo o da un gruppo all’altro per riordinarlo.
+- Il pulsante **+** sopra l’area di lavoro crea un gruppo vuoto; il pulsante JSON accanto crea un gruppo a partire da una definizione JSON.
+- Nell’intestazione di un gruppo puoi rinominarlo in **Titolo del gruppo**, copiarne il JSON, spostarlo in basso o in alto oppure eliminarlo. Usa la maniglia a destra dell’intestazione per trascinare il gruppo.
+- Seleziona un campo nell’area di lavoro per aprirlo nel pannello **Proprietà** a destra. La piccola barra degli strumenti che compare sotto il campo selezionato lo rimuove dal layout.
 
 ## Il pannello Proprietà
 
-Il pannello a destra è sempre aperto e segue l'elemento selezionato. Le sue impostazioni sono raccolte in **Visualizzazione**, **Comportamento**, **Valori ed elenchi** e **Automazione**. **Visualizzazione** contiene l'etichetta, il tipo di campo e la **Larghezza dell'elemento in percentuale**, che scegli tra i valori predefiniti 25, 33, 50, 66, 75 e 100 percento. Per le singole opzioni, vedi [Configurazione delle proprietà dei campi](configuring-field-properties.md).
+Il pannello a destra è sempre aperto e segue l’elemento selezionato. Le sue impostazioni sono raggruppate in **Visualizzazione**, **Comportamento**, **Valori ed elenchi** e **Automazione**, più **Bordi e spaziatura** per gruppi e separatori orizzontali e **Tabella** per gli elementi di tabella; vengono mostrate solo le sezioni che si applicano all’elemento selezionato. **Visualizzazione** contiene l’etichetta, il nome del campo e la **Larghezza dell’elemento in percentuale**, che imposti con i valori predefiniti 25, 33, 50, 66, 75 e 100. Per le singole opzioni vedi [Configurare le proprietà di un campo](configuring-field-properties.md).
 
 Le impostazioni di convalida, OCR e corrispondenza appartengono al campo stesso, non al layout: configurale nelle [impostazioni dei campi](../fields/configuring-field-properties-1.md) separate.
 
 ## Anteprima e salvataggio
 
-L'area di lavoro mostra il layout come apparirà nel documento. Usa le schede **Layout principale** e **Tabella** per passare dalla pagina alla tabella delle voci, e **Documento** per aprire il documento di esempio accanto all'area di lavoro. Vedi [Usare l'anteprima del template](using-the-template-preview.md).
+L’area di lavoro mostra il layout come apparirà nel documento. Usa le schede **Layout principale** e **Tabella** per passare dalla pagina a una tabella delle righe; **Documento** apre il documento di esempio accanto all’area di lavoro. Vedi [Usare l’anteprima del modello](using-the-template-preview.md).
 
-Al termine, seleziona **Salva** nell'intestazione. Per le altre azioni dell'intestazione, comprese la generazione dei template, i template predefiniti e l'applicazione di un layout alle origini, vedi [Salvare e applicare le modifiche](save-and-apply-changes.md).
+Quando hai finito, seleziona **Salva** nell’intestazione (oppure premi **Ctrl+S**). Per la verifica prima del salvataggio, annulla e ripristina, i pulsanti JSON, le impostazioni del layout e, per il builder basato sull’origine, i modelli predefiniti e l’applicazione di un layout alle origini, vedi [Salvare e applicare le modifiche](save-and-apply-changes.md).

@@ -13,12 +13,12 @@ Der Import fügt der Trainingsliste eines Dokumenttyps Beispieldokumente hinzu. 
 
 ## Die Dokumente importieren
 
-1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps **Model Training**.
-2. Klicken Sie auf **Import**. Der Dialog **Document Uploader** öffnet sich.
-3. Wählen Sie das **Amount & Date Format**, das zu den Dateien passt. Es wird als Origin des Musters gespeichert, und das ist es, was DocBits für die Origin Ihrer Dokumente lernt. `1.234,56` und `1,234.56` verwenden zum Beispiel unterschiedliche Trennzeichen, und `05/06/2026` wird gemäß dem gewählten Format gelesen.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps **Modell Training**.
+2. Klicken Sie auf **Import**. Der Dialog **Dokument-Uploader** öffnet sich.
+3. Wählen Sie das **Betrag und Datumsformat**, das zu den Dateien passt. Es wird als Origin des Musters gespeichert, und das ist es, was DocBits für die Origin Ihrer Dokumente lernt. `1.234,56` und `1,234.56` verwenden zum Beispiel unterschiedliche Trennzeichen, und `05/06/2026` wird gemäß dem gewählten Format gelesen.
 4. Ziehen Sie die PDF-Dateien in den Dialog oder wählen Sie sie über das Upload-Feld aus.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-de.png" alt="Dialog Document Uploader der Seite Modell trainieren mit der Auswahl Amount &#x26; Date Format, dem Bereich zum Ablegen von Dateien und dem Upload-Feld; keine Dateien ausgewählt"><figcaption><p>Der Dialog <strong>Document Uploader</strong>: Wählen Sie das Betrags- und Datumsformat und dann die Dateien.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207-de.png" alt="Dialog Dokument-Uploader der Seite Modell trainieren mit Deutsch im Feld Betrag und Datumsformat, dem Bereich zum Ablegen von Dateien und dem Upload-Feld; keine Dateien ausgewählt"><figcaption><p>Der Dialog <strong>Dokument-Uploader</strong> mit gewähltem Format: Wählen Sie zuerst das Betrags- und Datumsformat und dann die Dateien.</p></figcaption></figure>
 
 Nach dem Upload erscheinen die Dokumente in der Trainingsliste. Wird der Upload abgelehnt, nennt die Meldung den Grund (falscher Dateityp oder bereits hochgeladen).
 

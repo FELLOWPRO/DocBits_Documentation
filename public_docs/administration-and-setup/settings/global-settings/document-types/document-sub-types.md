@@ -19,7 +19,7 @@ Los subtipos de documento son versiones especializadas de un tipo de documento. 
 
 La página enumera los subtipos de ese tipo de documento con su **Nombre** y las **Acciones** disponibles para cada uno.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="Página Subtipos de documentos con el botón Nuevo y las columnas Nombre y Acciones"><figcaption>Los subtipos del tipo de documento seleccionado; un tipo de documento sin subtipos muestra una lista vacía.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-es.png" alt="Página Subtubos de documentos de un tipo de documento personalizado con el botón Nuevo y las columnas Nombre y Acciones"><figcaption>Los subtipos del tipo de documento seleccionado; un tipo de documento sin subtipos muestra una lista vacía.</figcaption></figure>
 
 ## Acciones de un subtipo
 
@@ -41,6 +41,6 @@ Cree un subtipo solo cuando la variante necesite sus propios campos, diseño o s
 3. Introduzca un **Título** para el subtipo. Ambos campos son obligatorios.
 4. Seleccione **Guardar** para crear el subtipo, o **Cancelar** para salir sin crearlo.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Cuadro de diálogo Crear nuevo subtipo de documento con los campos Nombre y Título y los botones Cancelar y Guardar"><figcaption>Un subtipo nuevo se crea en el cuadro de diálogo Crear nuevo subtipo de documento.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-es.png" alt="Cuadro de diálogo Crear un nuevo tipo de documento de la página Subtubos de documentos con los campos Nombre y Título y los botones Cancelar y Guardar"><figcaption>Un subtipo nuevo se crea en el cuadro de diálogo Crear un nuevo tipo de documento.</figcaption></figure>
 
 Tras guardar, el nuevo subtipo aparece en la lista. Sus campos, diseño y scripts no se definen en el cuadro de diálogo **Nuevo**; abra el menú **Acciones** de la fila y siga [Configurar subtipos](configure-subtypes.md). Para copiar o eliminar un subtipo, consulte [Usar acciones](using-actions.md).

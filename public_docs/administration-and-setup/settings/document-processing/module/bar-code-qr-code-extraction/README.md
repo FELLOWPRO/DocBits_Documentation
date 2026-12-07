@@ -2,7 +2,7 @@
 
 ## **Overview**
 
-This feature enables automatic extraction of information from **both barcodes and QR codes** embedded in documents. It is an all-or-nothing setting — enabling it activates extraction for both types.
+This module extracts information from **barcodes and QR codes** embedded in documents during processing. One switch activates extraction for both kinds of code. The extracted values can be used for matching, validation and export, for assigning a value to a field, and for splitting multi-page scans into separate documents.
 
 {% hint style="info" %}
 **Related:** To manually read a barcode/QR value while validating a document and assign it to a field, see [Barcode Assignment](../barcode-assignment.md).
@@ -14,7 +14,7 @@ To enable the Bar-Code / QR Code Extraction feature, follow these steps:
 
 1. **Navigate to Settings**:
    * From the Dashboard, go to **Settings**.
-   * Select **Document Processing** and then choose **Module**.
+   * Select **Document Processing** (sidebar group **Document Processing**) and then choose **Module**.
 2. **Enable the Feature**:
    * Scroll down to locate the **Bar-Code / QR Code Extraction** option.
    * Toggle the slider to enable Bar-Code / QR Code Extraction.
@@ -37,7 +37,7 @@ DocBits supports extraction of the following code types:
 
 ## Payment QR Code Standards
 
-Beyond generic QR decoding, DocBits recognises **seven distinct Payment QR Code standards** and auto-extracts their payment fields into the document API response. Customers no longer need to decode these QR strings manually — every standard comes with its own field prefix (e.g. `swissqr_*`, `girocode_*`) so values flow straight into matching, validation, and export.
+Beyond generic QR decoding, DocBits recognises **seven distinct Payment QR Code standards** and auto-extracts their payment fields into the document API response. Every standard comes with its own field prefix (for example `swissqr_*`, `girocode_*`), so the values are available for matching, validation and export without manual decoding.
 
 | # | Standard | Region | Field prefix | Typical use |
 |---|----------|--------|--------------|-------------|
@@ -51,6 +51,18 @@ Beyond generic QR decoding, DocBits recognises **seven distinct Payment QR Code 
 
 **Detection is automatic.** Each decoded QR string is inspected for its magic prefix (e.g. `SPC\n0200` for Swiss QR Bill v2.0, `PAGOPA|002|` for PagoPA) and only recognised standards are parsed into structured fields.
 
-### **Related Pages**
+## Barcode Assignment
 
-[Barcode Extraction Details](bar-code-extractions.md)
+Barcode Assignment lets validators assign an extracted barcode value to a document field, such as PO Number or Invoice Number, during field validation. It has its own switch under **Settings → Document Processing → Module**. See [Barcode Assignment](../barcode-assignment.md).
+
+## Split documents by barcode / QR code
+
+You can split a multi-page document into separate documents whenever a page carries a matching barcode.
+
+1. Go to **Settings → Document Processing → Classification and Extraction**.
+2. Locate the **Document Splitting** option.
+3. For **Split**, select **Split by Barcode / QR Code**.
+4. For **Barcode Type**, choose one or more of the supported code types listed above.
+5. For **Barcode Pattern**, define the pattern that triggers a split. This can be a fixed string or a regular expression, for example `^INV\d{6}$` to match barcodes such as `INV123456`.
+
+During processing, each page that contains a matching barcode starts a **new document**.

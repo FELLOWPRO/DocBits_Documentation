@@ -1,5 +1,9 @@
 # SPAYD / Short Payment Descriptor (Czech)
 
+{% hint style="info" %}
+This page is a reference for the extracted field names, which are returned in the document API response. It is mainly useful for integration partners and for mapping fields in exports and validation.
+{% endhint %}
+
 ## Overview
 
 **SPAYD** (Short Payment Descriptor), also known as **SPD**, is the standard payment QR code defined by the Czech Banking Association. It is printed on virtually every Czech business invoice and is also used in part of Slovakia. DocBits decodes SPAYD payloads and returns the complete payment instruction — including Czech-specific symbols (variable, specific, constant) — in the document API response.
@@ -7,12 +11,6 @@
 ### Feature Overview
 
 A SPAYD payload is a star-separated list of key:value pairs. Values are percent-encoded, so UTF-8 recipient names and messages are preserved. DocBits supports the common `ACC` variant (IBAN plus optional BIC, plus-separated), `ALT-ACC` (alternative IBANs, comma-separated), and preserves any unknown vendor-specific keys in a dedicated `spayd_raw_pairs` field so downstream consumers never lose data.
-
-#### Key Benefits
-
-* **Full Czech payment coverage**: IBAN/BIC plus VS/SS/KS symbols are extracted into named fields.
-* **Unicode-safe**: percent-encoded UTF-8 recipient names and messages round-trip cleanly.
-* **Forward-compatible**: unknown keys are preserved in `spayd_raw_pairs`.
 
 ***
 
@@ -57,17 +55,6 @@ All fields use the `spayd_` prefix:
 }
 ```
 
-***
+### How to enable
 
-### How to Enable
-
-SPAYD parsing is covered by the general **Bar-Code / QR Code Extraction** module toggle — no standard-specific configuration is required.
-
-1. **Navigate to Settings**:
-   * From the Dashboard, go to **Settings**.
-   * Select **Document Processing** and then choose **Module**.
-2. **Enable the Feature**:
-   * Scroll down to locate the **Bar-Code / QR Code Extraction** option.
-   * Toggle the slider to enable it.
-
-For a full list of Payment QR Code standards, see the [Overview](./README.md) page.
+No standard-specific configuration is required. Parsing is covered by the general **Bar-Code / QR Code Extraction** module switch. See [How to enable Bar-Code / QR Code Extraction](README.md#how-to-enable-bar-code--qr-code-extraction) for the steps and the [overview of all Payment QR Code standards](README.md#payment-qr-code-standards).

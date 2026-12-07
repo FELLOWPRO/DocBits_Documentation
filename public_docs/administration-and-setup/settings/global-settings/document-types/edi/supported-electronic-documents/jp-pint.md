@@ -7,7 +7,7 @@ description: Supporto per documenti elettronici JP PINT in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Giappone](countries/japan.md). La fatturazione da parte del cliente è una variante del processo aziendale, non una scelta di lingua. Verificate l’identificatore di personalizzazione e la variante configurata.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Giappone](japan.md). La fatturazione da parte del cliente è una variante del processo aziendale, non una scelta di lingua. Verificate l’identificatore di personalizzazione e la variante configurata.
 {% endhint %}
 
 | Proprietà             | Valore                                         |
@@ -34,4 +34,4 @@ JP PINT è l'implementazione giapponese del modello di fattura Peppol Internatio
 ## Correlati
 
 * [Documenti elettronici supportati](./)
-* [JP PINT Self-Billing](jp-pint-self-billing.md)
+* [JP PINT Self-Billing](jp-pint.md)

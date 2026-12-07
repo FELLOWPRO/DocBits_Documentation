@@ -28,6 +28,6 @@ Scripts de ejemplo listos para producción para casos de uso comunes de automati
 ### Ejemplos Legacy
 - [Cálculo de Cargos Totales](calculating-total-charges-script-for-docbits-1.md) — Sumar montos de flete y embalaje
 - [Eliminar Líneas Vacías](delete-lines-with-empty-quantity-and-amount.md) — Eliminar filas con cantidad/monto cero
-- [Números de Certificado de Exportación](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Rellenar números de referencia con ceros a la izquierda
-- [Números de Factura Extendidos](generating-extended-invoice-numbers-script-for-docbits-1.md) — Concatenar ID de factura y número de OC
+- [Números de Certificado de Exportación](more-examples.md) — Rellenar números de referencia con ceros a la izquierda
+- [Números de Factura Extendidos](more-examples.md) — Concatenar ID de factura y número de OC
 - [USD como Moneda Predeterminada](usd-as-default-currency.md) — Establecer USD como moneda predeterminada

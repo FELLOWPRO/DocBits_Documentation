@@ -7,7 +7,7 @@ description: Supporto per documenti elettronici MEXICO CFDI 4.0 in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Messico](countries/mexico.md). Verificate lo spazio dei nomi, la versione e TipoDeComprobante. Un importo negativo non basta a identificare una nota di credito; l’analisi del file non certifica l’autorizzazione del SAT.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Messico](mexico.md). Verificate lo spazio dei nomi, la versione e TipoDeComprobante. Un importo negativo non basta a identificare una nota di credito; l’analisi del file non certifica l’autorizzazione del SAT.
 {% endhint %}
 
 | Proprietà             | Valore                                             |

@@ -7,7 +7,7 @@ description: Supporto documenti elettronici PHILIPPINES EIS in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Filippine](countries/philippines.md). L’etichetta non indica una versione. Verificate lo schema del contenuto e il tipo di documento pertinente prima di fare affidamento su un’etichetta EIS generica.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Filippine](philippines.md). L’etichetta non indica una versione. Verificate lo schema del contenuto e il tipo di documento pertinente prima di fare affidamento su un’etichetta EIS generica.
 {% endhint %}
 
 | Proprietà             | Valore                                  |

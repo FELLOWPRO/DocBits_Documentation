@@ -57,4 +57,4 @@ Oltre alla decodifica generica, DocBits riconosce **sette standard distinti di Q
 
 ### **Pagine correlate**
 
-[Dettagli estrazione codici a barre](bar-code-extractions.md)
+[Dettagli estrazione codici a barre](README.md)

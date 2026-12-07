@@ -96,7 +96,7 @@ La dashboard esistente di [Touchless Intelligence](../../administration-and-setu
 
 ## Assistente impostazioni: azioni aggiuntive e spiegazioni delle pagine
 
-L'[Assistente impostazioni](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), inclusi gli avvisi proattivi di salute email/FTP, è già stato rilasciato in VESTA. NOVA aggiunge azioni e contesto a quell'esperienza esistente:
+L'[Assistente impostazioni](../../administration-and-setup/settings/settings-assistant/README.md), inclusi gli avvisi proattivi di salute email/FTP, è già stato rilasciato in VESTA. NOVA aggiunge azioni e contesto a quell'esperienza esistente:
 
 * **Azioni di connessione da un avviso di salute.** Apri la connessione interessata, rivedi l'azione disponibile e confermala dall'assistente. Gli avvisi di salute possono anche essere ignorati. Le schede di avviso di base per canale e le relative informazioni su errore/ripetizione esistono già in VESTA.
 * **Cronologia di disattivazione visibile.** Dove registrata, un'importazione disabilitata mostra quando è stata spenta e da chi.
@@ -137,7 +137,7 @@ Vedere [Regole di convalida dei documenti elettronici](../../administration-and-
 * **Supporto per e-mail firmate.** I messaggi S/MIME con firma opaca contenenti fatture possono essere estratti anziché ignorati.
 * **Cronologia e stato della configurazione delle e-mail.** Le impostazioni di importazione mostrano chi ha salvato o attivato l'ultima volta una configurazione. L'interruttore per le e-mail in ingresso riflette lo stato attivo memorizzato, inclusa una configurazione appena salvata.
 
-Vedere [Importazione FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e [Testare una connessione di importazione FTP](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Vedere [Importazione FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e [Testare una connessione di importazione FTP](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Elaborazione ed estrazione dei documenti
 

@@ -7,7 +7,7 @@ description: Supporto in DocBits per il documento elettronico FACTURAE
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Spagna](countries/spain.md). Verificate lo spazio dei nomi e la versione dello schema. L’estrazione di un file XML firmato non verifica, di per sé, la firma o l’accettazione da parte di FACe.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Spagna](spain.md). Verificate lo spazio dei nomi e la versione dello schema. L’estrazione di un file XML firmato non verifica, di per sé, la firma o l’accettazione da parte di FACe.
 {% endhint %}
 
 | Proprietà             | Valore                                   |
@@ -34,6 +34,6 @@ Facturae è lo standard spagnolo di fatturazione elettronica obbligatorio per le
 ## Correlati
 
 * [Documenti elettronici supportati](./)
-* [Facturae 3.2](facturae-3-2.md)
-* [Facturae 3.2.1](facturae-3-2-1.md)
-* [Facturae 3.2.2](facturae-3-2-2.md)
+* [Facturae 3.2](facturae.md)
+* [Facturae 3.2.1](facturae.md)
+* [Facturae 3.2.2](facturae.md)

@@ -7,7 +7,7 @@ description: Supporto per documenti elettronici KOREA NTS in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Corea del Sud](countries/korea.md). Le etichette non indicano una versione. Abbinate la struttura XML effettiva e non considerate l’estrazione una prova dell’accettazione da parte della piattaforma fiscale.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Corea del Sud](korea.md). Le etichette non indicano una versione. Abbinate la struttura XML effettiva e non considerate l’estrazione una prova dell’accettazione da parte della piattaforma fiscale.
 {% endhint %}
 
 | Proprietà             | Valore                     |

@@ -4,10 +4,8 @@ description: Ondersteuning voor Ecuador SRI (Factura Electrónica, SRI 1.0.0 –
 
 # 🇪🇨 Ecuador SRI
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Ecuador](ecuador.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en het type brondocument.
+**Controleer dit voordat u op dit formaat vertrouwt.** De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en het type brondocument. Landenoverzicht: [Ecuador](ecuador.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -29,19 +27,27 @@ De Ecuador SRI elektronische factuurstandaard wordt uitgegeven onder het gezag v
 
 Het factuurnummer is samengesteld uit drie velden: `estab-ptoEmi-secuencial` (bijv. `001-001-000000001`). De `claveAcceso` is een toegangssleutel van 49 cijfers die door de SRI wordt uitgegeven voor documentauthenticatie. Ecuador gebruikt de **Amerikaanse Dollar (USD)** als officiële valuta.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorbeeld | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Ecuador SRI Factura voorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een Ecuador SRI Factura Electrónica (versie 2.1.0)</p></figcaption></figure>
 
 ## Veldkoppeling
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Kopvelden
 
@@ -93,5 +99,5 @@ Het hoofdelement is `<factura>` met `id="comprobante"`. Het `version`-attribuut 
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](README.md)
+- [eDocs-formaten, versies en landengidsen](README.md)
 - [Ondersteunde elektronische documenten](./)

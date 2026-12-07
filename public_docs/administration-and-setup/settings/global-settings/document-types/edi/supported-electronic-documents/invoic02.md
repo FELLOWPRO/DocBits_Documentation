@@ -4,10 +4,8 @@ description: Ondersteuning voor INVOIC02 elektronisch document in DocBits
 
 # INVOIC02
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Internationaal](international.md). Toewijzingen voor facturen, orders, antwoorden en verzendberichten staan los van elkaar. Bestandsverwerking biedt op zichzelf geen Peppol-toegangspunt of verbinding met handelspartners.
+**Controleer dit voordat u op dit formaat vertrouwt.** Deze pagina behandelt alleen het bericht INVOIC (factuur). Order-, antwoord- en verzendberichten gebruiken andere toewijzingen. DocBits leest het bestand; het biedt geen Peppol-toegangspunt of verbinding met handelspartners. Landenoverzicht: [Internationaal](international.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +17,19 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 INVOIC02 is een UN/EDIFACT-factuurbericht op basis van de directoryversie D.02B. EDIFACT (Electronic Data Interchange for Administration, Commerce and Transport) is een veelgebruikte EDI-standaard in logistiek, retail en productie. DocBits parseert de EDIFACT-segmentstructuur en extraheert header-, factuurregel- en samenvattingsvelden.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorvertoning | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorvertoning
 
@@ -33,4 +37,4 @@ INVOIC02 is een UN/EDIFACT-factuurbericht op basis van de directoryversie D.02B.
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)

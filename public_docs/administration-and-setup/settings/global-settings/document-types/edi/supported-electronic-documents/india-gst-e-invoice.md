@@ -4,10 +4,8 @@ description: Ondersteuning voor de Indiase GST e-factuur in DocBits
 
 # 🇮🇳 India GST E-Invoice
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [India](india.md). De gedocumenteerde adapter verwerkt SignedInvoice XML. Ga er niet van uit dat ruwe IRP JSON, een QR-afbeelding of een PDF-scan dezelfde extractieroute volgt.
+**Controleer dit voordat u op dit formaat vertrouwt.** De gedocumenteerde adapter verwerkt SignedInvoice XML. Ga er niet van uit dat ruwe IRP JSON, een QR-afbeelding of een PDF-scan dezelfde extractieroute volgt. Landenoverzicht: [India](india.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -30,19 +28,27 @@ DocBits detecteert GST E-Invoice-documenten door de aanwezigheid van `<SignedInv
 
 De belastingplichtige identificator is het **GSTIN** (Goods and Services Tax Identification Number), een alfanumerieke code van 15 tekens in het formaat `29AABCU9603R1ZM` (2-cijferige staatscode + 10-cijferig PAN + entiteitsnummer + controlecijfer). Datums gebruiken het formaat `DD/MM/JJJJ`.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorbeeld | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="India GST E-Invoice preview in DocBits"><figcaption><p>Standaard DocBits voorbeeld voor een Indiase GST e-factuur</p></figcaption></figure>
 
 ## Veldtoewijzing
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Kopvelden
 
@@ -102,5 +108,5 @@ DocBits detecteert India GST E-Invoice-documenten door het rootelement te vergel
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](README.md)
+- [eDocs-formaten, versies en landengidsen](README.md)
 - [Ondersteunde elektronische documenten](./)

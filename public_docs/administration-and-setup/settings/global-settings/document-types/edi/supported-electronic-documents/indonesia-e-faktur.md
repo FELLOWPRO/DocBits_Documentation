@@ -4,10 +4,8 @@ description: Ondersteuning voor INDONESIA E-FAKTUR elektronisch document in DocB
 
 # 🇮🇩 INDONESIA E-FAKTUR
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Indonesië](indonesia.md). De vermelding geeft geen versienummer aan. Controleer de werkelijke XML-inhoud; een afgedrukte factuur of QR-afbeelding bevestigt geen XML-ondersteuning.
+**Controleer dit voordat u op dit formaat vertrouwt.** De vermelding geeft geen versienummer aan. Controleer de werkelijke XML-inhoud; een afgedrukte factuur of QR-afbeelding bevestigt geen XML-ondersteuning. Landenoverzicht: [Indonesië](indonesia.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +17,19 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 e-Faktur is het Indonesische elektronische belastingfactuursysteem van de belastingdienst (Directorate General of Taxes, DJP). Het is verplicht voor alle PKP-belastingplichtigen (Pengusaha Kena Pajak) en bevat het serienummer NSFP (Nomor Seri Faktur Pajak), NPWP-belastingnummers en PPN-berekeningen (btw).
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorvertoning | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorvertoning
 
@@ -33,4 +37,4 @@ e-Faktur is het Indonesische elektronische belastingfactuursysteem van de belast
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)

@@ -7,7 +7,7 @@ description: BRAZIL NF-E ondersteuning voor elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Brazilië](brazil.md). Dit zijn verschillende documentfamilies. Een geconfigureerde NFS-e-versie certificeert niet elk gemeentelijk schema of elke nationale indeling voor dienstenfacturen.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Brazilië](brazil.md). NF-e omvat goederen en interstatelijke handel; dienstenfacturen vormen een andere familie (zie [BRAZIL NFS-E](brazil-nfse.md)). Een geconfigureerde versie certificeert niet elke mogelijke indeling.
 {% endhint %}
 
 | Eigenschap | Waarde |

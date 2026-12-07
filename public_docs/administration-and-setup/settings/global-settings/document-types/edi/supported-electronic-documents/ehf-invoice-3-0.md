@@ -4,10 +4,8 @@ description: Ondersteuning voor EHF INVOICE 3.0 elektronisch document in DocBits
 
 # 🇳🇴 EHF INVOICE 3.0
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Noorwegen](norway.md). Kies de toewijzing voor het werkelijke bedrijfsdocument. Een order of verzendbericht is geen factuur.
+**Controleer dit voordat u op dit formaat vertrouwt.** Kies de toewijzing voor het werkelijke bedrijfsdocument. Een order of verzendbericht is geen factuur. Landenoverzicht: [Noorwegen](norway.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +17,19 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 EHF (Elektronisk Handelsformat) Invoice 3.0 is de Noorse e-factureringsstandaard, beheerd door het Agency for Public Management and eGovernment (Difi). Versie 3.0 is afgestemd op Peppol BIS Billing 3.0, waardoor Noorse e-facturen interoperabel zijn binnen het Europese Peppol-netwerk.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorvertoning | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorvertoning
 
@@ -33,5 +37,5 @@ EHF (Elektronisk Handelsformat) Invoice 3.0 is de Noorse e-factureringsstandaard
 
 ## Gerelateerd
 
-* [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)
+- [Peppol BIS 3.0](peppol-bis-3-0.md)

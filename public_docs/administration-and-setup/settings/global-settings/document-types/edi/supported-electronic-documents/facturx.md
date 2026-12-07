@@ -4,10 +4,8 @@ description: Ondersteuning voor FACTURX elektronisch document in DocBits
 
 # 🇫🇷 FACTURX
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Frankrijk](france.md). De XML-markering 1p0 en Factur-X XMP Version 1.0 identificeren geen publicatieversie. Behoud het algemene label als de versie onbekend is.
+**Controleer dit voordat u op dit formaat vertrouwt.** De XML-markering 1p0 en Factur-X XMP Version 1.0 identificeren geen publicatieversie. Behoud het algemene label als de versie onbekend is. Landenoverzicht: [Frankrijk](france.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -18,7 +16,7 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard** | Factur-X |
 | **Gebaseerd op** | EN 16931 |
 
-Een geharmoniseerde CII Guideline ID kan een familie en profiel identificeren, terwijl meerdere versies dezelfde 1p0-markering gebruiken. Factur-X XMP Version 1.0 is een schemamarkering, geen publicatie zoals 1.08 of 1.09. ZUGFeRD XMP kan zijn versie declareren. Behoud het algemene familieresultaat wanneer gezaghebbende metadata ontbreekt en verifieer het oorspronkelijke bestand bij de afzender.
+Factur-X is het Franse hybride e-factuurformaat, gelijkwaardig aan het Duitse ZUGFeRD: een PDF/A-3-bestand met de factuurgegevens ingesloten als CII-XML. Een geharmoniseerde CII Guideline ID kan een familie en profiel identificeren, terwijl meerdere versies dezelfde 1p0-markering gebruiken. Factur-X XMP Version 1.0 is een schemamarkering, geen publicatie zoals 1.08 of 1.09. ZUGFeRD XMP kan zijn versie declareren. Behoud het algemene familieresultaat wanneer gezaghebbende metadata ontbreekt en verifieer het oorspronkelijke bestand bij de afzender.
 
 ## Versies
 
@@ -29,13 +27,19 @@ Een geharmoniseerde CII Guideline ID kan een familie en profiel identificeren, t
 | Factur-X 1.0.07.2 / ZUGFeRD 2.3.2 | Gelijkwaardige releases, gepubliceerd in november 2024. Correcties en updates van bedrijfsregels, verbeterde Schematron-validatie en afstemming op de CII D22B-specificatie. |
 | [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md) | Gelijkwaardige releases. Heeft een eigen pagina met de profiellijst en testaanwijzingen. |
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorvertoning | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorvertoning
 
@@ -43,6 +47,7 @@ Een geharmoniseerde CII Guideline ID kan een familie en profiel identificeren, t
 
 ## Gerelateerd
 
-* [ZUGFeRD-configuratie](../zugferd/)
-* [ZUGFeRD-veldtoewijzing](../zugferd/README.md)
-* [Ondersteunde elektronische documenten](./)
+- [Frankrijk](france.md)
+- [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md)
+- [ZUGFeRD-configuratie](../zugferd/)
+- [Ondersteunde elektronische documenten](./)

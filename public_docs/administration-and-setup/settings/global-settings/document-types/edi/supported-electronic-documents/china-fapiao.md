@@ -4,10 +4,8 @@ description: Ondersteuning voor China Fapiao (FAPIAO, E-FAPIAO, Algemene BTW-fac
 
 # 🇨🇳 China Fapiao
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [China](china.md). De gedocumenteerde adapter gebruikt de XML-naamruimte urn:china:tax:fapiao:1.0. Ga er niet van uit dat elk oorspronkelijk OFD-, PDF- of belastingplatformexportbestand deze gegevensspecificatie gebruikt.
+**Controleer dit voordat u op dit formaat vertrouwt.** De gedocumenteerde adapter gebruikt de XML-naamruimte urn:china:tax:fapiao:1.0. Ga er niet van uit dat elk oorspronkelijk OFD-, PDF- of belastingplatformexportbestand deze gegevensspecificatie gebruikt. Landenoverzicht: [China](china.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -26,19 +24,27 @@ De catalogus bevat Fapiao, E-Fapiao, General VAT Invoice en Special VAT Invoice.
 | 专用发票 | Bijzondere BTW-factuur (SPECIAL VAT INVOICE) |
 | 电子发票 | E-Fapiao (E-FAPIAO) |
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorvertoning | ✅ Supported |
 | Veldextractie | ✅ Supported |
 | Transformatie | ✅ Supported |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaardvoorvertoning
 
 <figure><img src="../../../../../../.gitbook/assets/china-fapiao-preview.png" alt="Voorvertoning China Fapiao Algemene BTW-factuur in DocBits"><figcaption><p>Standaard DocBits-voorvertoning voor een China Fapiao Algemene BTW-factuur (普通发票)</p></figcaption></figure>
 
 ## Veldkoppeling
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Headervelden
 
@@ -89,5 +95,5 @@ Het rootelement is `<fapiao>` met naamruimte `urn:china:tax:fapiao:1.0`. Classif
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](README.md)
+- [eDocs-formaten, versies en landengidsen](README.md)
 - [Ondersteunde elektronische documenten](./)

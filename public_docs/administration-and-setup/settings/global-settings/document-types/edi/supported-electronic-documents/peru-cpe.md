@@ -1,23 +1,21 @@
 ---
-description: Ondersteuning voor PERU CPE elektronische documenten in DocBits
+description: PERU CPE ondersteuning voor elektronische documenten in DocBits (UBL 2.0, UBL 2.1 en Factura Electrónica)
 ---
 
 # 🇵🇪 PERU CPE
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer Peruaanse leveranciers elektronische betalingsbewijzen (CPE) als UBL-XML sturen. DocBits leest de XML en gebruikt die voor het voorbeeld en de factuurvelden. Deze pagina behandelt de vermeldingen CPE, CPE UBL 2.0, CPE UBL 2.1 en Factura Electrónica.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Peru](peru.md). Selecteer de werkelijke UBL-versie en documentstructuur. Het verwerken van een bestand bewijst geen acceptatie door SUNAT.
+Controleer welke UBL-versie en documentstructuur uw bestand aangeeft en vergelijk die met de onderstaande vermeldingen. Het inlezen van een bestand dient niets in bij de SUNAT en een met succes ingelezen bestand is geen bewijs dat de SUNAT het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap           | Waarde                                |
 | -------------------- | ------------------------------------- |
 | **Land / Regio**     | Peru                                  |
 | **Documenttypen**    | Factuur, Creditnota, Debetnota        |
-| **Formaat**          | UBL XML                               |
+| **Formaat**          | UBL XML (2.0 en 2.1)                  |
 | **Standaard**        | CPE (Comprobante de Pago Electrónico) |
-
-CPE (Comprobante de Pago Electrónico) is de Peruaanse standaard voor elektronische betalingsbewijzen, gereguleerd door de SUNAT. DocBits ondersteunt zowel de UBL 2.0- als de UBL 2.1-versie die voor elektronische facturering in Peru worden gebruikt.
 
 ## Vermeldingen en versies
 
@@ -28,15 +26,13 @@ CPE (Comprobante de Pago Electrónico) is de Peruaanse standaard voor elektronis
 | `PERU CPE UBL 2.1` | Het huidige formaat. Gebruikt OASIS UBL 2.1 met Peruaanse uitbreidingen voor RUC-identificatie, IGV-berekening (btw) en inhouding (detracción/retención). | Factuur, Creditnota, Debetnota |
 | `PERU FACTURA ELECTRONICA` | Het documenttype elektronische factuur binnen het SUNAT-CPE-systeem (documenttypecode 01, Factura), met serie, correlatief nummer en elektronische handtekening. | Factuur |
 
-Lees de namespace, het schema of de customization identifier en de aangegeven versie in het bestand om te bepalen welke vermelding van toepassing is. Het inlezen van een bestand dient niets in bij SUNAT. Creditnota's en debetnota's staan als documenttypen bij de CPE-vermeldingen, maar de regellijst bevat alleen factuurvermeldingen; test dus representatieve creditnota's en debetnota's voordat u erop vertrouwt.
+## Hoe DocBits dit verwerkt
 
-## Ondersteuningsstatus
+Voor facturen heeft elke vermelding classificatie, Transformation, Preview en Extraction Paths. De [gids voor Peru](peru.md) vermeldt de exacte configuratiecomponenten. Om te bepalen welke vermelding van toepassing is, leest u de naamruimte, het schema of de customization identifier en de aangegeven versie in het bestand. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+## Beperkingen
+
+* Creditnota’s en debetnota’s staan als documenttypen bij de CPE-vermeldingen. De regellijst bevat alleen factuurvermeldingen; test dus representatieve creditnota’s en debetnota’s voordat u erop vertrouwt.
 
 ## Standaardvoorbeeld
 
@@ -44,4 +40,5 @@ Lees de namespace, het schema of de customization identifier en de aangegeven ve
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor Peru](peru.md)

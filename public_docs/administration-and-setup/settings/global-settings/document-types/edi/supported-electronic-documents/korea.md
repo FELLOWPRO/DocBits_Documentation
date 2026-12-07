@@ -4,21 +4,15 @@ description: "Korea E-Tax Invoice en Korea NTS zijn geconfigureerde families."
 
 # Zuid-Korea
 
-Gebruik deze gids om de geconfigureerde familie en de versieomvang vast te stellen voordat u een bronbestand test.
+Deze pagina toont de e-documentformaten van Zuid-Korea die DocBits heeft geconfigureerd, de exacte formaatlabels waarop u in de instellingen kunt zoeken en welke configuratiecomponenten er voor elk formaat bestaan. Hoe u een formaat controleert en test, staat beschreven in het [overzicht](README.md#een-formaat-in-uw-organisatie-controleren).
 
 [Alle landen en ondersteuningsomvang](README.md)
 
 ## Uitlegvideo per land
 
-Gesproken uitleg en WebVTT-ondertitels in de gekozen taal leggen formaatselectie, configuratie en acceptatiecontroles uit.
-
-Deze rondleiding zonder wijzigingen toont de bestaande DocBits-configuratie voor het land. Controleer de gebruikte bron en actieve versie en test representatieve facturen, creditnota’s en exports in uw eigen organisatie.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_korea/v2/nl.mp4" %}
 
-[Zuid-Korea — Uitlegvideo per land](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_korea/v2/nl.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_korea/v2/nl.vtt)
+[Ondertitels (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_korea/v2/nl.vtt)
 
 ## Varianten en versiebeperkingen
 
@@ -28,38 +22,24 @@ Korea E-Tax Invoice en Korea NTS zijn geconfigureerde families.
 
 De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform.
 
-De tabellen beschrijven een controle van de ontwikkelcatalogus op 17 oktober 2026 en de bijbehorende verwerkingscode. Ze tonen de beschikbare regels en configuratiecomponenten; ze vormen geen certificering van elk bestand, elke wettelijke vereiste of een productie-uitrol. Uw organisatie kan de standaardinstellingen overschrijven.
+De tabellen weerspiegelen een configuratiecontrole van oktober 2026. Ze tonen de beschikbare regels en configuratiecomponenten; ze vormen geen certificering van elk bestand, elke wettelijke vereiste of een productie-uitrol. Zie [hoe u de componentenmatrix leest](README.md#de-componentenmatrix-in-de-landengidsen-lezen).
 
 ## Onderzochte regels en componenten
 
-| Exact formaatlabel | Documentsleutel van de regel | Beschikbare componenten |
+| Exact formaatlabel | Documenttype | Beschikbare componenten (C / T / P / E) |
 | --- | --- | --- |
 | `KOREA E-TAX INVOICE` | `INVOICE` | C / T / P / E |
 | `KOREA NTS` | `INVOICE` | C / T / P / E |
 
-C = classificatie, T = Transformation, P = Preview, E = Extraction Paths. De documentsleutel is de opzoeksleutel voor regels en configuratie; deze garandeert niet de uiteindelijk opgeslagen invoice_type. Een transformatie kan een creditnota classificeren via een INVOICE-toewijzing.
-
-Een streepje betekent dat de statuscontrole geen eigen component voor deze exacte combinatie van formaat en documentsleutel heeft gemeld. Dit sluit een gedeelde of terugvaltoewijzing niet uit. Controleer de daadwerkelijk gebruikte resolver en een representatief bestand voordat u op die route vertrouwt.
+C = classificatie, T = Transformation, P = Preview, E = Extraction Paths. Een streepje betekent dat voor dit formaat en documenttype geen eigen component is gemeld. Details: [de componentenmatrix lezen](README.md#de-componentenmatrix-in-de-landengidsen-lezen).
 
 ## Zoek de toewijzing in DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-korea-nl.png" alt="Zuid-Korea: KOREA E-TAX INVOICE"><figcaption><p>Werkelijke ontwikkelinterface: het representatieve formaat en de beschikbare configuratiecomponenten. Andere versies staan in de matrix.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-korea-nl.png" alt="E-Doc-lijst in Instellingen met KOREA E-TAX INVOICE en de bijbehorende configuratiecomponenten"><figcaption><p>Het representatieve formaat in de E-Doc-lijst met de bijbehorende configuratiecomponenten. Andere versies staan in de matrix.</p></figcaption></figure>
 
-## Acceptatiecontroles
+## Test vóór de uitrol
 
-Een componentcontrole bevestigt dat er configuratie aanwezig is. Het is geen test van de volledige verwerking voor elke versie. Test de exacte gegevensinhoud en de factuur- of creditnotaroute die uw integratie nodig heeft.
-
-## Controleer een formaat in uw organisatie
-
-1. Bewaar de oorspronkelijke XML of de PDF met ingesloten XML. Lees de naamruimte, het schema of de aanpassingsidentificatie en de gedeclareerde versie of het profiel.
-
-2. Open Instellingen → Documenttypen → E-Doc voor het betreffende bedrijfsdocument. Zoek het exacte elektronische documentformaat dat in de gids staat.
-
-3. Controleer de daadwerkelijk gebruikte bron, Default of Custom, en de actieve configuratieversie. Bekijk Transformation, Preview en Extraction Paths. Het opslaan van een concept activeert het niet.
-
-4. Test representatieve bronbestanden voor elke syntaxis, versie en elk bedrijfsdocument dat u nodig hebt. Controleer de belangrijkste velden, bedragen, belastingen, de classificatie als factuur of creditnota en de ERP-export.
-
-5. Bevestig het validatiebeleid en het transport afzonderlijk. Behoud aangepaste toewijzingen en controleer goedkeuringen en de exportgeschiedenis voordat u bestaande documenten opnieuw start.
+Test een representatief bronbestand voordat u op een formaat vertrouwt, zoals beschreven in [Een formaat in uw organisatie controleren](README.md#een-formaat-in-uw-organisatie-controleren).
 
 ## Gerelateerde formaatreferentie
 

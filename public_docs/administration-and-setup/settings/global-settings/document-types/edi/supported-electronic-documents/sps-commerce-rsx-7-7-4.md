@@ -6,8 +6,10 @@ description: DocBits 对 SPS COMMERCE RSX 7.7.4 电子文档的支持
 
 <!-- edocs-country-scope -->
 
+当贸易伙伴以 SPS Commerce RSX（Retail Standard XML）文件发送零售交易时，请使用本页。DocBits 读取该 XML，并将其用于预览和文档字段。
+
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [国际](international.md). 发票、订单、响应和发货映射相互独立。文件处理本身不提供 Peppol 接入点，也不提供与贸易伙伴的连接。
+SPS Commerce RSX 是零售 XML 格式，不是 Peppol 格式。文件处理本身不提供与贸易伙伴的连接。
 {% endhint %}
 
 | 属性 | 值 |
@@ -17,16 +19,13 @@ description: DocBits 对 SPS COMMERCE RSX 7.7.4 电子文档的支持
 | **格式** | XML |
 | **标准** | SPS Commerce RSX 7.7.4（零售标准 XML） |
 
-SPS Commerce RSX（零售标准 XML）7.7.4 是零售供应链中使用的 EDI 到 XML 转换标准。它为常见的 EDI 事务提供 XML 表示形式，包括发票 (810)、采购订单 (850) 和预先发货通知 (856)。SPS Commerce 是领先的 EDI 服务提供商，负责连接零售商与供应商。
+SPS Commerce RSX（零售标准 XML）7.7.4 是零售供应链中使用的 EDI 到 XML 转换标准。它为常见的 EDI 事务提供 XML 表示形式，包括发票 (810)、采购订单 (850) 和预先发货通知 (856)。
 
-## 支持状态
+## DocBits 如何处理
 
-| 组件 | 状态 |
-|-----------|--------|
-| 预览 | ✅ 支持 |
-| 字段提取 | ✅ 支持 |
-| 转换 | ✅ 支持 |
+DocBits 为该标准提供了专用格式条目（准确名称：`SPS COMMERCE RSX 7.7.4`）。发票、采购订单、预先发货通知、采购订单确认和采购订单变更各有独立的规则条目，均包含分类、Transformation、Preview 和 Extraction Paths。[国际指南](international.md) 列出了准确的配置组件。您可以在 **Settings → Document Processing → Document Types → E-Doc** 下检查或覆盖映射；组织设置优先于默认设置。
 
 ## 相关内容
 
 - [支持的电子文档](./)
+- [国际指南](international.md)

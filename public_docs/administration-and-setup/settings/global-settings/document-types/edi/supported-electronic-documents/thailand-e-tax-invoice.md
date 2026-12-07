@@ -6,8 +6,10 @@ description: "DocBits 中的泰国电子税务发票电子文档支持"
 
 <!-- edocs-country-scope -->
 
+当泰国供应商发送电子税务发票（e-Tax Invoice）时，请使用本页。DocBits 读取结构化 XML（也可内嵌于 PDF/A-3 文件中），并将其用于预览和发票字段。
+
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [泰国](thailand.md). 该名称未指明发布版本。请确认原始 XML 结构；签名验证和向税务平台送达需要单独检查。
+DocBits 读取 XML 数据。验证数字签名以及向税务局送达不属于读取文件的范围，需要单独检查。请保留原始 XML 或内嵌 XML 的 PDF。
 {% endhint %}
 
 | 属性                 | 值                                           |
@@ -19,13 +21,13 @@ description: "DocBits 中的泰国电子税务发票电子文档支持"
 
 泰国电子税务发票是由税务局监管的电子税务发票和收据标准。它采用类似 ZUGFeRD 的混合格式，将结构化 XML 数据嵌入 PDF/A-3 文档中。该系统要求使用泰国认证机构 (CA) 签发的证书进行数字签名。
 
-## 支持状态
+## DocBits 如何处理
 
-| 组件         | 状态       |
-| ------------ | ---------- |
-| 预览         | ✅ 支持    |
-| 字段提取     | ✅ 支持    |
-| 转换         | ✅ 支持    |
+DocBits 为该标准提供了专用格式条目（准确名称：`THAILAND E-TAX INVOICE`）。对于发票，分类、Transformation、Preview 和 Extraction Paths 均可用。[泰国指南](thailand.md) 列出了准确的配置组件。您可以在 **Settings → Document Processing → Document Types → E-Doc** 下检查或覆盖映射；组织设置优先于默认设置。
+
+## 限制
+
+* 贷项通知单：规则列表中没有针对此格式的单独贷项通知单条目。转换可以通过发票映射将文档分类为贷项通知单，因此在依赖之前请测试一份有代表性的贷项通知单。
 
 ## 默认预览
 
@@ -34,3 +36,4 @@ description: "DocBits 中的泰国电子税务发票电子文档支持"
 ## 相关
 
 * [支持的电子文档](./)
+* [泰国指南](thailand.md)

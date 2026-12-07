@@ -2,22 +2,26 @@
 
 ## Visão geral
 
-É necessária uma conta de administrador para criar uma ligação. Utilize **Import** para configurar a importação automática de documentos a partir de um servidor FTP/SFTP, de uma caixa de correio ligada ou do endereço de e-mail de entrada do DocBits. Verifique a organização e o ambiente atuais antes de introduzir os dados da ligação.
+Utilize **Import** para configurar como os documentos chegam automaticamente ao DocBits, sem carregamento manual: a partir de um servidor FTP/SFTP, de uma caixa de correio ligada ou por e-mail para o endereço de entrada do DocBits. É necessária uma conta de administrador para criar uma ligação. Verifique a organização e o ambiente atuais antes de introduzir os dados da ligação.
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-pt-20261109.png" alt="Página de definições de Import com o diagrama Import Pipeline, a lista FTP Import com um botão New e a lista Email Import com um botão New"><figcaption><p>A página Import: o diagrama Import Pipeline só de leitura, a lista FTP Import e a lista Email Import, cada uma com o seu próprio botão <strong>New</strong>.</p></figcaption></figure>
+
+| Se os seus documentos... | Use |
+| --- | --- |
+| são colocados como ficheiros num servidor FTP, FTPS ou SFTP | [FTP Import](#ftp-import) |
+| chegam a uma caixa de correio sua (IMAP ou Microsoft 365) | [Email Import](#email-import) |
+| podem simplesmente ser enviados para um endereço DocBits por remetentes aprovados | [Inbound Emails](#inbound-emails) |
 
 ## Como aceder
 
 1. Navegue até **Settings** → **Document Processing** → **Import**.
 2. Expanda a secção necessária. **FTP Import** e **Email Import** têm cada uma o seu próprio botão **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-A atual página Import contém **Import Pipeline**, **FTP Import**, **Email Import** e, quando ativado, **Inbound Emails**. O limite de páginas, as condições de pagamento predefinidas e os campos de padrão de data não são controlos nesta vista Import.
+**Import Pipeline** é um diagrama só de leitura da topologia de encaminhamento FTP/SFTP, incluindo as regiões de origem e de destino. Verifique qualquer aviso apresentado antes de alterar uma ligação. O separador **Email** do pipeline apresenta atualmente uma mensagem de funcionalidade futura.
 
-**Import Pipeline** mostra a topologia de encaminhamento FTP/SFTP, incluindo as regiões de origem e de destino. Verifique qualquer aviso apresentado antes de alterar uma ligação. O separador **Email** do pipeline apresenta atualmente uma mensagem de funcionalidade futura; não mostra um diagrama de processamento de e-mail.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabela FTP Import com o botão New e colunas para tipo, servidor, nome de utilizador, porta, suborganização e diretório"><figcaption><p>Utilize New em FTP Import para adicionar uma ligação a um servidor. As linhas de ligações existentes estão ocultadas neste exemplo.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ O menu **Actions** da ligação guardada disponibiliza:
 
 Testar, ativar, editar e eliminar afetam uma ligação real. Verifique a linha e a organização selecionadas antes de as utilizar.
 
-## **Email Import**
+## Email Import
 
 Uma caixa de correio ligada é independente do endereço de e-mail de entrada do DocBits descrito no tutorial abaixo. Escolha o método que se adequa ao seu processo.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabela Email Import com New, o ícone do registo de importação e colunas de configuração da caixa de correio"><figcaption><p>Utilize New para uma ligação de caixa de correio ou o ícone de registo para rever as importações. As linhas de ligações existentes e a ligação informativa estão ocultadas.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Apenas serão importados documentos com os seguintes tipos de ficheiro:
+{% hint style="warning" %}
+**Note**: Apenas serão importados documentos com os seguintes tipos de ficheiro.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -151,20 +157,13 @@ Caixa de entrada de e-mail e resolução de erros
 
 Alguns rótulos nativos do produto podem permanecer noutro idioma. Os IDs técnicos dos campos são preservados.
 
-Em definições e importação, utilizo o endereço de entrada do DocBits neste exemplo. Uma caixa de correio ligada diretamente é um método de importação distinto. Para esta formação, trabalho numa organização de demonstração dedicada com faturas sintéticas. As notificações permanecem desativadas.
+O vídeo mostra o endereço de entrada do DocBits (distinto de uma caixa de correio ligada) numa organização de demonstração. Pontos principais:
 
-Primeiro, verifico o endereço de receção apresentado e o âmbito. O endereço pertence exatamente a esta organização e ao seu ambiente. Para outra empresa ou um ambiente de produção, utilizo sempre o endereço efetivamente apresentado nesse local.
-
-Aqui restringo a caixa de entrada ao nosso remetente de teste aprovado. Só seleciono a atribuição a uma suborganização se esta fizer parte do processo pretendido. Guardo a definição e volto a abri-la. O remetente permitido foi mantido; os e-mails de resposta automática continuam desativados nesta formação.
+* Verifique o endereço de receção apresentado. Pertence exatamente a esta organização e ao seu ambiente; use o endereço aí apresentado.
+* Restrinja a caixa de entrada a remetentes aprovados, guarde e volte a abrir a definição para confirmar que a lista de remetentes foi mantida.
+* No registo, verifique o assunto, o remetente e o anexo; depois abra o documento criado e compare o nome do ficheiro, o número da fatura, o fornecedor e o valor. Uma importação bem-sucedida não diz nada sobre uma aprovação ou um registo no ERP.
+* Para uma mensagem rejeitada, pesquise no registo de entrada com o filtro de erros. Os detalhes indicam a causa (por exemplo, um remetente não aprovado). Verifique a lista de remetentes e, em caso de erros técnicos, entregue o ID de rastreio e a mensagem de erro ao suporte em vez de acionar a importação repetidamente.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Remetente permitido guardado com as notificações desativadas"><figcaption><p>Remetente permitido guardado com as notificações desativadas</p></figcaption></figure>
-
-Para esta formação, foi submetida uma mensagem de teste diretamente ao processamento de e-mails recebidos do DocBits. Este teste não confirma a entrega de e-mail externo. No registo, verifico o assunto, o remetente e o anexo importado correspondentes. Depois, verifico o documento que foi efetivamente criado.
-
-Abro o documento correspondente e comparo o anexo PDF com a fatura no DocBits. O nome do ficheiro, o número da fatura, o fornecedor e o valor têm de corresponder. Uma importação bem-sucedida não diz nada sobre uma aprovação ou um registo no ERP.
-
-Um segundo teste controlado provém de um remetente não aprovado. No registo, procuro especificamente esta entrada e ativo o filtro de erros. Os detalhes indicam o remetente rejeitado. Verifico a causa através do assunto e do ID de rastreio, em vez de acionar a importação várias vezes.
-
-Num caso real, esclareço primeiro se este remetente está sequer autorizado. Uma alteração aprovada à lista de remetentes é guardada e verificada novamente. Depois, verifico uma nova entrada de teste única até ao documento criado. Para erros técnicos, entrego o ID de rastreio e a mensagem de erro concreta.
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Importação falhada com anexo, motivo e rastreio"><figcaption><p>Importação falhada com anexo, motivo e rastreio</p></figcaption></figure>

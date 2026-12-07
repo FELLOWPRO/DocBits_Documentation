@@ -17,21 +17,30 @@ Ligar o botão não apenas altera uma configuração — ele inicia uma **assina
 **O Workflow Builder é o interruptor principal que liga ou desliga o DocFlow para toda a organização.** Como ele gerencia uma assinatura, ativá-lo abre uma caixa de seleção de plano e desativá-lo cancela a assinatura ativa do DocFlow.
 {% endhint %}
 
-### Benefícios
+### Standard e Advanced
 
-* **Automação**: Substitua as transferências manuais por etapas automatizadas (roteamento, aprovações, condições).
-* **Consistência**: Cada documento segue o mesmo processo definido.
-* **Visibilidade**: Os fluxos de trabalho são projetados e gerenciados em um só lugar.
+O DocFlow oferece dois tipos de fluxo de trabalho, licenciados separadamente (a caixa de diálogo do plano lista as assinaturas disponíveis):
+
+| Plano | Tipo de fluxo de trabalho | Adequado para |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard Workflow: uma regra linear de **When** (gatilho), **And** (condições) e **Then** (ações). | Automações simples, como roteamento ou notificação. |
+| **DocFlow Advanced** | Advanced Workflow: conexões explícitas, de modo que o sucesso, uma condição falsa e um erro podem seguir rotas diferentes. | Processos com caminhos alternativos. |
+
+Consulte [Workflow](../../../workflow/README.md) para os designers. Para o preço e as condições contratuais de um plano, consulte a caixa de diálogo do plano e os termos da sua assinatura.
 
 ### Como usar
 
 1. Vá para **Configurações**.
 2. Selecione **Processamento de Documentos**.
-3. Selecione **Módulo**.
+3. Selecione **Módulo** e abra **Integração de documentos**.
 4. Abra a seção **Tipo de Documento**.
 5. Encontre **Workflow Builder** e ligue o botão.
 6. Na caixa de diálogo, escolha o seu plano DocFlow (Standard, opcionalmente Advanced) e confirme. O DocFlow é ativado assim que a assinatura é criada.
 7. Depois, projete os seus fluxos de trabalho de documentos no DocFlow — consulte a seção [Workflow](../../../workflow/README.md) para saber como criá-los.
+
+### Antes de desligar
+
+Desligar o interruptor cancela a assinatura do DocFlow e interrompe os fluxos de trabalho de toda a organização. Os documentos que estão à espera de uma etapa de fluxo de trabalho (por exemplo, uma aprovação) deixam de ser tratados por esse fluxo, por isso resolva-os ou reatribua-os primeiro. Verifique quais fluxos de trabalho estão ativos antes de desligar e combine a alteração com as pessoas que dependem deles.
 
 ### Quando usar este recurso
 

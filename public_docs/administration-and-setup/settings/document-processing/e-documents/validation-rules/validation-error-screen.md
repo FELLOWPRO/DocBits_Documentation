@@ -2,6 +2,8 @@
 
 > Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.
 
+Esta página destina-se a todos os que processam faturas; os administradores usam-na para ver o que os seus utilizadores veem quando uma verificação falha. Pertence a este local porque o seu conteúdo depende das definições de validação do tipo de documento.
+
 Quando carrega uma fatura eletrónica incorreta, o DocBits não a perde. O documento fica com o estado **Error** e o ecrã de erro diz-lhe o que está errado, onde, e o que fazer a seguir. Esta página mostra dois exemplos: um ficheiro XML que não está bem formado e uma fatura que viola uma regra de negócio.
 
 > Uma fatura só fica com o estado **Error** quando a validação está **on** e **blocking** para o seu tipo de documento. Ver [Validação para cada tipo de documento](validation-per-document-type.md).
@@ -12,7 +14,7 @@ Uma e-invoice rejeitada pelo validador tem o seu próprio estado de validação 
 
 Um fornecedor envia um ficheiro XML em que uma etiqueta de fecho não corresponde à etiqueta de abertura. O ficheiro não pode ser lido, por isso o DocBits para na primeira verificação, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pt.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>Ecrã de erro de um XML fictício com uma etiqueta de fecho danificada intencionalmente. Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pt.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Ecrã de erro de um XML fictício com uma etiqueta de fecho danificada intencionalmente. Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.</p></figcaption></figure>
 
 O ecrã tem dois lados:
 
@@ -27,7 +29,7 @@ O relatório indica a posição exata (aqui a linha 5, a coluna 4081) e dá a me
 
 ## Exemplo 2: a fatura viola uma regra de negócio
 
-O XML está correto, mas falta um campo obrigatório. Por exemplo, o vendedor não pode ser identificado porque não existe identificador do vendedor, identificador de registo nem identificador de IVA (regra `BR-CO-26`).
+O XML está correto, mas falta um campo obrigatório. Por exemplo, o vendedor não pode ser identificado porque a fatura não contém identificador do vendedor, identificador de registo nem número de IVA (regra `BR-CO-26`). A correção é pedir ao fornecedor uma fatura que inclua pelo menos um deles.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pt.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Ecrã de erro de uma fatura de exemplo inteiramente fictícia: a camada L3 · Business Rules, o código da regra e um passo seguinte</p></figcaption></figure>
 
@@ -45,28 +47,18 @@ Trata-se de uma falha técnica, não de um veredicto sobre a fatura:
 
 ## A caixa Next step e os botões
 
-Numa fatura eletrónica inválida a página começa com uma caixa **Next step**. Contém a ação que ajuda neste caso:
+Numa fatura eletrónica inválida a página começa com uma caixa **Next step** com a ação que ajuda neste caso. **Reject**, as transferências e a impressão estão descritos em [Próximo passo e rejeitar um documento](validation-next-step-and-reject.md).
 
-| Ação | O que faz |
-| --- | --- |
-| **Reject** | Rejeita o documento. A caixa de diálogo indica o ficheiro, o fornecedor e o número da fatura, avisa que o documento recebe o estado **Rejected** com uma nota no seu histórico e que o fornecedor não é informado, e explica como anular a rejeição. Pede um motivo e confirma com **Reject now**. Se algo falhar, a mensagem aparece dentro da caixa de diálogo e pode tentar de novo. |
-| **Download invoice XML** | Transfere o ficheiro tal como foi recebido, por exemplo para o verificar fora do DocBits ou para o devolver ao fornecedor. |
-| **Print report** | Imprime o [relatório de validação](validation-report.md). |
-
-O cartão também nomeia a verificação em palavras compreensíveis, com o código da regra como pequena referência.
-
-**Restart Processing** executa de novo o processamento do documento, por exemplo depois de alterar uma definição; a verificação usa as definições atuais. Fica abaixo da caixa Next step porque um reinício de um ficheiro inalterado falha da mesma forma. Os outros botões ficam ao lado:
+Por baixo da caixa estão estes botões:
 
 | Botão | O que faz |
 | --- | --- |
-| **Restart Processing** | Executa de novo o processamento do documento, por exemplo depois de alterar uma definição. A verificação usa as definições atuais. |
+| **Restart Processing** | Executa de novo o processamento do documento, por exemplo depois de alterar uma definição; a verificação usa as definições atuais. Um reinício de um ficheiro inalterado falha da mesma forma. |
 | **View DocFlow** | Mostra o fluxo de trabalho do documento. |
 | **Copy Details** | Copia os detalhes do erro, por exemplo para uma mensagem ao seu administrador. |
 | **Create ticket** | Abre um pedido de suporte com os detalhes do erro. |
 
 Selecione **Show technical details** no cartão para ver a informação técnica em bruto.
-
-Enquanto o motivo carrega, a página mostra um marcador de posição em vez de um cartão meio escrito. Se o motivo não puder ser carregado, a página propõe recarregá-lo, e um passo cujo nome é desconhecido é assinalado como tal em vez de mostrar um campo vazio. Num ecrã estreito, o XML e a explicação ficam empilhados em vez de lado a lado.
 
 ## O que fazer a seguir
 

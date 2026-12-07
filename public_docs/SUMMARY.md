@@ -455,7 +455,7 @@
       * [Atualização das ACL do IDM](administration-and-setup/settings/document-processing/module/idm-acl-updater.md)
       * [Exportar automaticamente com correspondência de PO a 100%](administration-and-setup/settings/document-processing/module/auto-export-if-po-matched-100.md)
       * [Exportar dados do painel](administration-and-setup/settings/document-processing/module/export-dashboard-data.md)
-      * [Como Criar Acesso ao Banco de Dados para um Usuário Específico da Organização](administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/README.md)
+      * [Acesso direto à base de dados (DB Access)](administration-and-setup/settings/document-processing/module/how-to-create-database-access-for-a-specific-organization-user/README.md)
       * [Configuração do Pedido de Envio de PO](administration-and-setup/settings/document-processing/module/po-shipment-order-setting.md)
       * [Pesquisa de texto completo](administration-and-setup/settings/document-processing/module/fulltext-search.md)
       * [Ignorar a extração de XML de PDFs híbridos](administration-and-setup/settings/document-processing/module/skip-hybrid-pdf-xml-extraction.md)

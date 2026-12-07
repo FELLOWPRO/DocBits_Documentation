@@ -1,20 +1,13 @@
 # Primeiro e Adjacente
 
-Escolhe o resultado da regra que é adjacente à primeira regra que é verdadeira.
+Esta política destina-se a cadeias de aprovação baseadas num centro de custo e num requisitante. Devolve dois resultados: o resultado da primeira regra cujas condições são verdadeiras e o resultado de uma segunda regra que está ligada à primeira através do **requisitante** (requisitioner).
 
-**Exemplo:**
+Como funciona:
 
-| Regra | Condição             | Grupo Devolvido |
-| ---- | -------------------- | ------------ |
-| 1    | Total Amount <= 1000 | GROUP_1     |
-| 2    | Total Amount <= 2000 | GROUP_2     |
-| 3    | Total Amount <= 3000 | GROUP_3     |
-| 4    | Total Amount <= 4000 | GROUP_4     |
-| 5    | Total Amount <= 5000 | GROUP_5     |
+1. As regras são verificadas de cima para baixo. A primeira regra cujas condições são todas verdadeiras fornece o primeiro resultado, normalmente um utilizador.
+2. O DocBits procura então uma regra que tenha uma condição sobre o campo **requisitioner** cujo valor seja o utilizador devolvido pela primeira regra e cujas restantes condições também sejam verdadeiras. O seu resultado passa a ser o segundo resultado, por exemplo o aprovador seguinte na cadeia.
+3. Se nenhuma regra corresponder no passo 1, a árvore de decisão indica que não foram encontradas condições correspondentes para o centro de custo e o utilizador.
 
-Se o montante total for **1500**, as regras avaliadas serão:
+Como a política depende dos campos **requisitioner** e de centro de custo, use-a apenas para árvores deste tipo, de cadeias de aprovadores. Para todas as outras decisões, use [Primeiro](first-policy.md), [Ordem das Regras](rule-order-policy.md) ou outra política.
 
-* **Regra 1**: Total Amount <= 1000 (não corresponde)
-* **Regra 2**: Total Amount <= 2000 (corresponde)
-
-Uma vez que a **Regra 2** é a primeira regra que corresponde, a política **Primeiro e Adjacente** aplicaria o resultado da **Regra 3**: **GROUP_3**.
+Para obter a primeira correspondência e simplesmente a regra imediatamente abaixo, use antes a política **First & Next**.

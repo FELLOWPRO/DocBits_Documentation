@@ -6,9 +6,19 @@ A configuração **Atribuição por código de barras** (Barcode Assignment) adi
 
 Esta configuração está **desativada por padrão**.
 
+### Como ativar
+
+1. Vá para **Configurações**.
+2. Selecione **Processamento de Documentos** (grupo **Processamento de Documentos** da barra lateral).
+3. Selecione **Módulo**.
+4. Abra a seção **Tipo de Documento**.
+5. Encontre **Atribuição por código de barras** e ligue o botão.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Botão de Atribuição por código de barras"><figcaption><p>O botão de Atribuição por código de barras em Configurações → Processamento de Documentos → Módulo.</p></figcaption></figure>
+
 ### O que você obtém ao ativá-la
 
-Assim que a configuração está ativada, um novo **botão de código de barras** (um ícone de código QR) aparece na barra de ferramentas do lado direito da **tela de validação** (`/field_validation_v1/…`). Este botão é o ponto de entrada de todo o recurso — sem a configuração, o ícone permanece oculto.
+Assim que a configuração está ativada, um novo **botão de código de barras** (um ícone de código QR) aparece na barra de ferramentas do lado direito da **tela de validação**. Este botão é o ponto de entrada de todo o recurso — sem a configuração, o ícone permanece oculto.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="O ícone de código de barras (código QR) na barra de ferramentas de validação"><figcaption><p>Com a configuração ativada, o ícone de código de barras aparece na barra de ferramentas de validação.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ O DocBits detecta os códigos de barras durante o processamento do documento e o
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Fatura de demonstração contendo vários tipos de código de barras"><figcaption><p>Exemplo de fatura de demonstração do DocBits contendo três tipos de código de barras (código QR → número de pedido, Code 128 → número de fatura, EAN-13 → GLN do fornecedor), cada um codificando um valor que você pode atribuir a um campo.</p></figcaption></figure>
 
 {% hint style="info" %}
-Quais tipos de código de barras são detectados é controlado pela configuração **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Se a caixa de diálogo exibir *“no barcodes extracted found”*, verifique se a extração de códigos de barras está ativada e se os tipos esperados (por exemplo, `QRCODE`, `CODE128`, `EAN13`) estão selecionados. Consulte [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Quais tipos de código de barras são detectados é controlado pela configuração **Bar-Code / QR Code Extraction**  . Se a caixa de diálogo exibir *“no barcodes extracted found”*, verifique se a extração de códigos de barras está ativada e se os tipos esperados (por exemplo, código QR, Code 128, EAN-13) estão selecionados. Consulte [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Usando a caixa de diálogo de Atribuição por código de barras
@@ -41,16 +51,6 @@ Quais tipos de código de barras são detectados é controlado pela configuraç�
 5. Assim que você seleciona um campo, ele é preenchido com o valor do código de barras.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-pt.png" alt="Associação ao campo da ordem de compra sem guardar."><figcaption><p>Associação ao campo da ordem de compra sem guardar.</p></figcaption></figure>
-
-### Como ativar
-
-1. Vá para **Configurações**.
-2. Selecione **Processamento de Documentos**.
-3. Selecione **Módulo**.
-4. Abra a seção **Tipo de Documento**.
-5. Encontre **Atribuição por código de barras** e ligue o botão.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Botão de Atribuição por código de barras"><figcaption><p>O botão de Atribuição por código de barras em Configurações → Processamento de Documentos → Módulo.</p></figcaption></figure>
 
 ### Benefícios
 

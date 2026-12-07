@@ -32,3 +32,7 @@ Os botões no fim do relatório:
 Selecione **Cancel** para deixar o documento como está.
 
 > Só os utilizadores com permissão para editar documentos veem **Reject document**. O botão fica oculto quando o documento já está rejeitado ou concluído.
+
+## Rejeitar a partir do ecrã de erro
+
+O [ecrã de erro](validation-error-screen.md) oferece a mesma ação como **Reject** na sua caixa **Next step**. A caixa de diálogo indica o ficheiro, o fornecedor e o número da fatura, e avisa que o documento recebe o estado **Rejected** com uma nota no seu histórico e que o fornecedor não é informado. Pede um motivo e confirma com **Reject now**. Se algo falhar, a mensagem aparece dentro da caixa de diálogo e pode tentar de novo. A caixa também oferece **Download invoice XML** (o ficheiro tal como foi recebido, por exemplo para o devolver ao fornecedor) e **Print report**.

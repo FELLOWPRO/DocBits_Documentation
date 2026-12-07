@@ -2,7 +2,11 @@
 
 <figure><img src="../../../../.gitbook/assets/einvoice-notification-routing-pt.png" alt="Rotas de notificação"><figcaption><p>Associação dos resultados de validação a agentes</p></figcaption></figure>
 
-A página **Encaminhamento de notificações** (**Documentos eletrónicos → Ações**) associa os resultados de validação aos **agentes do AI Workforce**. Cada resultado bloqueante aciona exatamente um agente — aquele cujo prefixo de código corresponde por mais tempo. Tudo o que não corresponde recai no agente de notificação ao fornecedor predefinido.
+Quando uma fatura eletrónica recebida falha na validação, o DocBits pode notificar o fornecedor sobre o problema. O **Encaminhamento de notificações** permite-lhe decidir que agente de notificação (um agente do AI Workforce que prepara a mensagem) trata cada tipo de resultado, para que, por exemplo, os problemas de dados bancários e os problemas de NIF/IVA recebam cada um uma mensagem adequada.
+
+Abra-o em **Settings** → **Document Processing** → **E-Documents** → **Notification Routing**. Só tem efeito quando **Validate incoming e-invoices** está ativado nas [definições de Documentos eletrónicos](README.md).
+
+Cada resultado bloqueante aciona exatamente um agente: aquele cujo prefixo do código de resultado corresponde de forma mais específica (o prefixo correspondente mais longo). Por exemplo, um código de resultado que começa por um prefixo de regra de negócio alemã é tratado pela rota das **regras de negócio alemãs**. Um resultado que não corresponde a nenhuma rota vai para o agente de notificação ao fornecedor predefinido.
 
 ## Rotas de notificação
 
@@ -16,7 +20,11 @@ Escolha quem trata cada tipo de problema de fatura. Tudo o que não estiver list
 | **Verificações de NIF/IVA** | Resultados sobre o formato do NIF/IVA. |
 | **Tudo o resto** | O recurso predefinido para tudo o que não corresponde acima. |
 
-Para cada rota, escolha o agente responsável no menu pendente. **Avançado (regras de código personalizadas)** permite encaminhar por um código de resultado exato quando precisa de um controlo mais fino.
+Para cada rota, escolha o agente responsável no menu pendente. **Avançado (regras de código personalizadas)** permite encaminhar por um código de resultado exato quando precisa de um controlo mais fino do que as rotas acima.
+
+{% hint style="warning" %}
+Verifique a atribuição antes de a alterar: se uma rota apontar para o agente errado, os fornecedores recebem uma mensagem que não se adequa ao problema.
+{% endhint %}
 
 ## Agentes disponíveis
 
@@ -29,6 +37,6 @@ A secção **Agentes disponíveis** é um registo só de leitura dos agentes do 
 | **Notificação ao fornecedor predefinida** | E-mail genérico de notificação ao fornecedor; o agente abrangente quando nenhum agente mais específico corresponde. |
 | **Banking Bot** | Modelo especializado para resultados de dados de pagamento (correções de IBAN/BIC). |
 | **Tax Bot** | Notificação ao fornecedor específica para NIF/IVA. |
-| **Compliance Bot** | Trata os resultados de conformidade. |
+| **Compliance Bot** | Agente de notificação para resultados relacionados com conformidade. |
 
-Cada agente mostra a respetiva tarefa Celery e os prefixos de código de resultado que trata por predefinição.
+Cada agente mostra também os prefixos de código de resultado que trata por predefinição.

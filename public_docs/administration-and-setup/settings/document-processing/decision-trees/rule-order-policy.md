@@ -1,6 +1,8 @@
 # Ordem das Regras
 
-Esta política aplica as regras pela ordem em que aparecem na árvore de decisão e devolve o resultado da regra que corresponde em primeiro lugar.
+Esta política verifica todas as regras e devolve os resultados de **todas** as regras que correspondem, como lista, pela ordem em que as regras aparecem na árvore de decisão. Ao contrário da [política Primeiro](first-policy.md), não pára na primeira correspondência.
+
+Use-a quando um documento pode legitimamente qualificar-se para vários resultados em simultâneo, por exemplo quando quer reunir todos os grupos aplicáveis e deixar que um passo seguinte decida como usar a lista.
 
 **Exemplo:**
 
@@ -20,10 +22,12 @@ Dado que o valor de entrada é **Total Amount = 2500**, a avaliação das regras
 * **Regra 4**: Total Amount <= 4000 (corresponde)
 * **Regra 5**: Total Amount <= 5000 (corresponde)
 
-Sob a política **Ordem das Regras**, a árvore processará as regras pela ordem em que estão listadas. Assim, as regras correspondentes serão:
+Sob a política **Ordem das Regras**, todas as regras que correspondem são devolvidas pela ordem em que estão listadas:
 
 * **Regra 3**: GROUP_3
 * **Regra 4**: GROUP_4
 * **Regra 5**: GROUP_5
 
 **Resultado**: **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+Se nenhuma regra corresponder, não é devolvido nenhum resultado.

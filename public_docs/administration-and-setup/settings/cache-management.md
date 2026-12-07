@@ -1,25 +1,19 @@
 # Gerenciamento de Cache
 
-<figure><img src="../../.gitbook/assets/cache_management.png" alt="Gerenciamento de Cache"><figcaption><p>Página Gerenciamento de Cache</p></figcaption></figure>
+O DocBits guarda alguns dados temporariamente numa cache para que as páginas carreguem mais depressa. O **Gerenciamento de Cache** permite a um administrador limpar essa cache da organização. Use-o quando uma página continuar a mostrar informações desatualizadas depois de os dados ou as configurações subjacentes terem mudado, ou quando o suporte do DocBits lho pedir.
 
-O Gerenciamento de Cache controla a limpeza automática do cache de dados acessados com frequência. Ativar o cache melhora o desempenho, pois reduz chamadas repetidas à API.
+Abra **Configurações → Sistema e Administração → Licenças do Sistema → Gerenciamento de Cache**. A página está disponível para administradores.
 
-## Limpar Cache
+<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Página Gerenciamento de Cache com o botão Clear Cache"><figcaption><p>Gerenciamento de Cache com o botão Clear Cache.</p></figcaption></figure>
 
-Clique no botão **Clear Cache** (canto superior direito) para invalidar imediatamente todos os dados em cache manualmente.
+## Limpar a cache
 
-## Tabela de Cache
+1. Selecione **Clear Cache**, no canto superior direito do painel **Gerenciamento de Cache**.
+2. Aguarde a mensagem de confirmação **Cache cleared successfully**. Se a limpeza falhar, é apresentada uma mensagem de erro.
+3. Recarregue a vista que mostrava dados desatualizados e verifique se agora apresenta os valores esperados.
 
-| Coluna | Descrição |
-|--------|-------------|
-| **Object** | O tipo de dados em cache (por exemplo, Receive Delivery Cache, Purchase Order Cache). |
-| **Status** | Alternador para ativar ou desativar o cache para este objeto. |
-| **TTL** | Time to Live (tempo de vida) em minutos — por quanto tempo os dados em cache permanecem válidos antes de serem atualizados automaticamente. Defina como `0` para desativar a expiração automática. |
+Limpar a cache não elimina documentos nem configurações. Os dados que estavam em cache têm de ser carregados de novo, por isso as primeiras vistas depois da limpeza podem ser um pouco mais lentas.
 
-## Caches Disponíveis
-
-| Cache | Descrição |
-|-------|-------------|
-| **Receive Delivery Cache** | Armazena em cache os dados de recebimento de mercadorias usados na correspondência de PO. |
-| **Purchase Order Cache** | Armazena em cache os dados de pedidos de compra para uma consulta mais rápida durante o processamento de documentos. |
-| **Task and Notification Cache** | Armazena em cache a contagem de tarefas e os dados de notificações exibidos no painel. |
+{% hint style="info" %}
+**Clear Cache** é a única ação desta página. Não há interruptores nem limites de tempo para caches individuais.
+{% endhint %}

@@ -82,4 +82,6 @@ Clique em **Salvar** para aplicar suas alterações.
 
 {% hint style="info" %}
 Restringir os remetentes (Método 2) e escolher o destino correto do **Roteamento de documentos** (Método 1) são as duas formas mais comuns de manter um fluxo de entrada limpo — apenas os documentos que você espera, direcionados para onde você quer.
+
+Sem a restrição de remetentes, o endereço de importação aceita documentos de qualquer remetente que o conheça. Ative **Import Document only from predefined E‑Mail(s)** se o endereço puder ser partilhado fora da sua organização. Ative também a resposta de falha, para que as importações falhadas sejam notadas.
 {% endhint %}

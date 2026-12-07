@@ -1,30 +1,10 @@
 # Classificação e extração
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## Qual configuração atua em cada etapa do processo?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-pt-20261028.png" alt="Do ficheiro aos dados reconhecidos: veja o tipo de documento, a fonte de dados e o caminho de extração separadamente."><figcaption><p>Veja o tipo de documento, a fonte de dados e o caminho de extração separadamente. O diagrama é esquemático; as configurações ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
-
-A classificação responde à pergunta **“Que tipo de documento é este?”**. A extração responde **“Que valores contém?”**. As configurações nesta página afetam pontos diferentes do processamento e não devem ser entendidas como um único interruptor de IA.
-
-1. **Preparar a entrada:** Nos PDFs pode usar-se o texto existente ou o OCR; os documentos eletrónicos suportados podem fornecer valores estruturados. Uma divisão ativada pode separar um documento recebido com base nos critérios de código de barras ou QR configurados.
-2. **Determinar o tipo de documento:** As regras e os modelos de classificação atribuem documentos a um tipo e, se necessário, a um subtipo. Esta atribuição deve distinguir-se da extração posterior de campos e tabelas.
-3. **Extrair valores:** As tabelas podem seguir caminhos diferentes consoante a configuração e as regras guardadas aplicáveis. Os campos de cabeçalho têm os seus próprios indicadores de origem. O modelo de IA selecionado, por si só, não explica portanto cada linha ou valor de campo.
-4. **Seguir o resultado:** No ecrã de validação, verifique que separador de tabela contém as linhas e que indicador de origem tem um campo de cabeçalho. Se faltar uma etapa de processamento, leia os registos do documento antes de alterar configurações.
-
-### Distinguir entre o caminho das regras e o caminho da IA
-
-As regras de tabela guardadas adequadas podem determinar a extração da tabela para o modelo ou fornecedor em causa. Sem regras adequadas, pode usar-se o caminho da IA quando a extração de tabelas por IA está ativada. Colunas individuais podem ter as suas próprias opções de IA. Uma origem de IA para um campo de cabeçalho não significa que toda a tabela venha da IA.
-
-O guia de diagnóstico [Que caminho de extração foi usado?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explica separadores, identificadores de origem e protocolos. A página [Modelo de IA](ai-model.md) explica o padrão da organização e as substituições associadas ao modelo.
-
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificação e extração com General, Classification Rules e AI Models, além de Document Splitting e Document Processing"><figcaption><p>General contém configurações de processamento. AI Models está visível aqui porque o módulo está ativado; os seus modelos de classificação personalizados são separados do seletor de nível de extração. O padrão de código de barras guardado está oculto.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
-
 ## Visão geral
 
-Nas configurações de **Classification and Extraction**, pode:
+**Classification and Extraction** controla como o DocBits reconhece que tipo de documento recebeu (classificação) e como lê os valores e as tabelas desse documento (extração). É usada pelos administradores para ajustar a divisão, a extração de tabelas, a comparação de montantes e a atribuição automática do tipo de documento em toda a organização. As alterações afetam os documentos processados a seguir.
+
+Nestas configurações, pode:
 
 * Controlar como os documentos carregados são **divididos** e quantas páginas são processadas
 * Configurar a **formatação de valores** para a comparação de montantes
@@ -43,9 +23,33 @@ A página tem **General** e **Classification Rules** e, além disso, **AI Models
 
 ## Aceder às configurações de classificação e extração
 
-Aceda a **Settings → Document Types → Classification and Extraction**.
+Aceda a **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## Qual configuração atua em cada etapa do processo?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-pt-20261028.png" alt="Processo do ficheiro aos dados reconhecidos: entrada, tipo de documento, valores extraídos e resultado"><figcaption><p>Classificação e extração em cada etapa do processo. O diagrama é esquemático; as configurações ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
+
+A classificação responde à pergunta **“Que tipo de documento é este?”**. A extração responde **“Que valores contém?”**. As configurações nesta página afetam pontos diferentes do processamento e não devem ser entendidas como um único interruptor de IA.
+
+1. **Preparar a entrada:** Nos PDFs pode usar-se o texto existente ou o OCR; os documentos eletrónicos suportados podem fornecer valores estruturados. Uma divisão ativada pode separar um documento recebido com base nos critérios de código de barras ou QR configurados.
+2. **Determinar o tipo de documento:** As regras e os modelos de classificação atribuem documentos a um tipo e, se necessário, a um subtipo. Esta atribuição deve distinguir-se da extração posterior de campos e tabelas.
+3. **Extrair valores:** As tabelas podem seguir caminhos diferentes consoante a configuração e as regras guardadas aplicáveis. Os campos de cabeçalho têm os seus próprios indicadores de origem. O modelo de IA selecionado, por si só, não explica portanto cada linha ou valor de campo.
+4. **Seguir o resultado:** No ecrã de validação, verifique que separador de tabela contém as linhas e que indicador de origem tem um campo de cabeçalho. Se faltar uma etapa de processamento, leia os registos do documento antes de alterar configurações.
+
+### Distinguir entre o caminho das regras e o caminho da IA
+
+As regras de tabela guardadas adequadas podem determinar a extração da tabela para o modelo ou fornecedor em causa. Sem regras adequadas, pode usar-se o caminho da IA quando a extração de tabelas por IA está ativada. Colunas individuais podem ter as suas próprias opções de IA. Um campo de cabeçalho preenchido pela IA não significa que a tabela também tenha sido extraída pela IA; os campos de cabeçalho e as tabelas são decididos em separado.
+
+O guia de diagnóstico [Que caminho de extração foi usado?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explica separadores, identificadores de origem e protocolos. A página [Modelo de IA](ai-model.md) explica o padrão da organização e as substituições associadas ao modelo.
+
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificação e extração com General, Classification Rules e AI Models, além de Document Splitting e Document Processing"><figcaption><p>General contém configurações de processamento. AI Models está visível aqui porque o módulo está ativado; os seus modelos de classificação personalizados são separados do seletor de nível de extração.</p></figcaption></figure>
+<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
 
 ## General
+
+{% hint style="warning" %}
+As configurações aqui aplicam-se a toda a organização e aos documentos processados a seguir. Reinicie um documento para o extrair novamente com uma configuração alterada.
+{% endhint %}
 
 O separador **General** agrupa as configurações em secções recolhíveis. A maioria dos controlos guarda quando o valor muda. Um **Barcode Pattern** não vazio e alterado usa a sua ação de validação/**Save**, e uma alteração de versão da extração de tabelas exige confirmação. Reveja a organização e o comportamento pretendido antes de editar um controlo.
 
@@ -56,7 +60,7 @@ O separador **General** agrupa as configurações em secções recolhíveis. A m
 * **Do not split uploaded documents** – a predefinição; o documento é processado como um único ficheiro.
 * **Split by Barcode/QR-Code** – o documento é dividido em cada código de barras detetado.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting com divisão por código de barras e código QR, tipos de código de barras selecionados e o campo Barcode Pattern oculto"><figcaption><p>Reveja o método de divisão e os tipos de código de barras antes de os alterar. O padrão específico da organização está oculto; nenhum valor foi alterado.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting com divisão por código de barras e código QR, tipos de código de barras selecionados e o campo Barcode Pattern oculto"><figcaption><p>Reveja o método de divisão e os tipos de código de barras antes de os alterar. </p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Quando **Split by Barcode/QR-Code** está selecionado, aparecem mais dois campos:
@@ -85,10 +89,13 @@ Dois interruptores controlam como os montantes são comparados com os dados mest
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting com Allow Rounding During Amount Comparison e Require Exact Match for Amount Comparison"><figcaption><p>Os dois interruptores de comparação de montantes estão desligados neste exemplo. Inspecione a política pretendida antes de alterar qualquer um deles.</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
-* **Allow Rounding During Amount Comparison** – quando ativado, é permitida uma tolerância de ±0.5. Quando desativado, aplica-se ±0.05.
-* **Require Exact Match for Amount Comparison** – quando ativado, os montantes têm de coincidir exatamente, com tolerância zero. Quando desativado, aplica-se ±0.05.
+| Allow Rounding | Require Exact Match | Diferença permitida na comparação de montantes |
+| --- | --- | --- |
+| desligado | desligado | ±0.05 (comportamento predefinido) |
+| ligado | desligado | ±0.5 |
+| desligado | ligado | nenhuma, os montantes têm de coincidir exatamente |
 
-Apenas um dos dois interruptores pode estar ativo de cada vez; ativar um desativa o outro.
+Apenas um dos dois interruptores pode estar ativo de cada vez; ativar um desativa o outro. Escolha a correspondência exata apenas se os seus dados mestres e as encomendas tiverem os mesmos montantes ao cêntimo.
 
 ### Table Extraction
 
@@ -103,7 +110,7 @@ Apenas um dos dois interruptores pode estar ativo de cada vez; ativar um desativ
 
 Pode extrair tabelas de documentos ativando **Table Extraction** ou **AI Table Extraction**. Uma tabela treinada (com base em IA ou manual) está sempre associada a um fornecedor específico.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlos de extração para extração de tabelas por regras e por IA, modo vision, extração estruturada, campos ocultos e o seletor de modelo de IA"><figcaption><p>O seletor de nível de extração está em General → Extraction. O cabeçalho da tabela de substituições por fornecedor é mostrado abaixo; os dados das linhas existentes estão ocultos e nenhuma configuração foi alterada.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlos de extração para extração de tabelas por regras e por IA, modo vision, extração estruturada, campos ocultos e o seletor de modelo de IA"><figcaption><p>O seletor de nível de extração está em General → Extraction. </p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** Ativa a extração de tabelas baseada em regras. As tabelas são treinadas por fornecedor no ecrã de validação (*Go to table extraction view*).\
@@ -118,10 +125,12 @@ Saiba mais sobre o treino [aqui](../../../setup/document-training/training-line-
 * **Hybrid (text and images)** – A camada de texto e a imagem da página são combinadas no mesmo pedido.
 * **Auto (decided per document)** – O DocBits escolhe, por documento, entre entrada só de texto ou híbrida.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Lista pendente Vision em inglês atual com Off (text only), Images only, Hybrid (text and images) e Auto (decided per document)"><figcaption><p>Os quatro modos de entrada no menu Dev em inglês atual. O menu foi aberto e fechado sem selecionar outro modo; não foi executada nenhuma extração.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Lista pendente Vision em inglês atual com Off (text only), Images only, Hybrid (text and images) e Auto (decided per document)"><figcaption><p>Os quatro modos de entrada no menu atual.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** O interruptor define o padrão de saída estruturada da organização. As colunas pedidas dependem da seleção tri-estado Use AI; as substituições de modelo e o treino por fornecedor também contam. Leia o [guia completo de configuração, pré-visualização e exemplo](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) para a Structured Output para tabelas.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-pt-20261104.png" alt="Controlos de extração atuais. Structured Output está desativado nesta configuração existente, por isso não é apresentada nenhuma pré-visualização do esquema."><figcaption><p>Controlos de extração atuais. Structured Output está desativado nesta configuração existente, por isso não é apresentada nenhuma pré-visualização do esquema.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** Quando ativada, o DocBits pode extrair elementos de custo das tabelas ao nível da linha e classificá-los em conformidade.\
 Explicação detalhada disponível [aqui](table-extraction-for-costing-element.md).
@@ -172,7 +181,7 @@ Cada interruptor desta secção é guardado como uma preferência da organizaç�
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | nome do nível: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (definido através do seletor AI Model; os valores técnicos guardados são geridos pelo DocBits) |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | cadeia de versão |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -200,7 +209,7 @@ O separador **Classification Rules** lista as regras que atribuem automaticament
 
 Mude para o separador clicando em **Classification Rules** no topo da página.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules com Search by column, Add e os cabeçalhos da tabela de regras"><figcaption><p>Pesquise regras existentes ou escolha Add para preparar uma regra. As linhas de regras existentes estão ocultas; este não é um exemplo de lista vazia.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules com Search by column, Add e os cabeçalhos da tabela de regras"><figcaption><p>Pesquise regras existentes ou escolha Add para preparar uma regra.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 A tabela tem uma linha por regra, com estas colunas:
@@ -218,7 +227,7 @@ O campo de pesquisa acima da tabela filtra todas as colunas, incluindo as etique
 
 1.  Clique em **Add** acima da tabela.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Caixa de diálogo Configure classification Rule em branco com Pattern, Show help, Type, organização, tipo de documento, Cancel e Save"><figcaption><p>Add abre este formulário de regra em branco. Verifique o padrão e o tipo de destino antes de Save; Cancel fecha-o sem criar uma regra.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Caixa de diálogo Configure classification Rule em branco com Pattern, Show help, Type, organização, tipo de documento, Cancel e Save"><figcaption><p>Add abre este formulário de regra em branco.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Preencha os campos:
    * **Pattern** (obrigatório) – a regex que a regra procura.
@@ -302,9 +311,9 @@ Clique no ícone de caneta numa linha de etiqueta para abrir a caixa de diálogo
 
 ## Páginas relacionadas
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – os seis níveis de extração e como um fornecedor obtém o seu próprio modelo
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-pt-20261104.png" alt="Controlos de extração atuais. Structured Output está desativado nesta configuração existente, por isso não é apresentada nenhuma pré-visualização do esquema. Nenhuma configuração de extração foi alterada."><figcaption><p>Controlos de extração atuais. Structured Output está desativado nesta configuração existente, por isso não é apresentada nenhuma pré-visualização do esquema. Nenhuma configuração de extração foi alterada.</p></figcaption></figure>

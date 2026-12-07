@@ -1,46 +1,48 @@
 # Validade dos documentos
 
-## Duas regras de retenção em vez de um período de exclusão geral
+**Documents Expiry** controla durante quanto tempo o DocBits mantém os seus documentos. Depois do período escolhido, o DocBits exclui os documentos automaticamente. As configurações aplicam-se à organização inteira e apenas administradores podem alterá-las. Use-as para cumprir as suas regras de retenção e os requisitos de proteção de dados, e para manter sob controle a quantidade de dados armazenados.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-pt-20261028.png" alt="Expiração e exclusão de documentos: Veja duas configurações de retenção separadamente."><figcaption><p>Veja duas configurações de retenção separadamente. O diagrama é esquemático; as configurações ativas da sua organização determinam o comportamento real.</p></figcaption></figure>
+{% hint style="warning" %}
+A exclusão acontece automaticamente e vale para todo documento mais antigo que o período escolhido. Vale também **retroativamente**: ao salvar um período, os documentos que já são mais antigos do que ele são excluídos na próxima execução da limpeza, que ocorre em poucos minutos e não dá nenhum aviso prévio. Com **Delete document after**, isso inclui documentos que ainda estão em processamento, por exemplo em revisão, em aprovação ou à espera de exportação.
 
-A expiração do documento distingue a retenção geral de documentos da retenção completa de documentos. Verifique ambas as configurações juntamente com os requisitos do seu processo e o arquivo de destino pretendido.
+Os documentos excluídos são marcados como excluídos (soft delete). A aplicação não oferece nenhuma forma de restaurá-los. Combine os períodos com os departamentos que precisam dos documentos e certifique-se de que a cópia exportada no seu ERP ou arquivo esteja completa antes de os documentos expirarem.
+{% endhint %}
 
-| Configuração | O que você deve esclarecer |
+## Onde encontrar
+
+**Settings → Document Processing → Documents Expiry**. A página tem o título **General Document Settings** e contém um cartão recolhível, **Documents Expiry**, que está aberto por padrão. Está disponível apenas para administradores.
+
+Não há botão **Save**. Alterar uma lista suspensa salva o valor imediatamente e mostra a mensagem *Saved Successfully!*.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Configurações de Documents Expiry"><figcaption><p>As duas configurações de retenção de Documents Expiry.</p></figcaption></figure>
+
+## As duas configurações
+
+| Configuração | Aplica-se a |
 | --- | --- |
-| **Delete document after** | Qual valor de retenção de documentos é realmente eficaz em sua organização. |
-| **Delete finished document after** | Qual valor se aplica a documentos concluídos, totalmente processados e exportados. |
-| **Default** | Qual padrão de sistema está armazenado em sua implantação. O nome por si só não indica duração. |
+| **Delete document after** | Documentos em geral, em qualquer status. |
+| **Delete finished document after** | Documentos concluídos: os que têm o status classificado, erro, erro de exportação, validação da fatura eletrônica falhou ou concluído. Os documentos com o status **exportado** **não** são abrangidos por esta configuração. |
 
-O diagrama **não é uma linha do tempo desenhada em escala**. Não especifica o início técnico do período de retenção nem qual configuração tem precedência. Um valor suspenso por si só não estabelece um tempo de exclusão com precisão de segundos. Para um planejamento confiável, confirme também com que frequência a limpeza é executada.
+Os dois períodos contam a partir do **upload** do documento, não da sua última alteração nem da sua conclusão. As duas configurações são independentes entre si: se ambas estiverem definidas, um documento concluído é excluído assim que for mais antigo que o menor dos dois períodos.
 
-### Exportação, retenção e backups separados
+Use a segunda configuração se os documentos concluídos devem ser removidos mais cedo do que os documentos ainda em processamento. Para cada configuração, escolha um período na lista suspensa:
 
-Uma exportação bem-sucedida não prova que a cópia DocBits já foi excluída. Por outro lado, excluir um documento em DocBits não remove um ERP armazenado de forma independente ou uma cópia de arquivo. Os backups podem ter regras de retenção separadas; excluir um documento do sistema ativo não prova que todas as cópias de backup foram removidas ao mesmo tempo.
-
-Verifique os prazos antes de fazer alterações e chegue a acordo sobre o arquivo alvo e o tratamento dos backups. A visão geral do [Armazenamento, retenção e exclusão de dados](../../../security/data-storage-and-retention.md) explica as diferenças entre documentos, arquivos intermediários do OCR, logs e backups.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Configurações de Documents Expiry"><figcaption><p>Configurações de Documents Expiry</p></figcaption></figure>
-
-Em Processamento de documentos → Expiração de documentos, configure a retenção de documentos. Verifique as configurações efetivas, o arquivo de destino e o escopo de exclusão da sua organização antes de alterá-los.
-
-Duas configurações controlam a exclusão automática:
-
-| Configuração | O que ela controla |
-|---------|------------------|
-| **Delete document after** | Por quanto tempo qualquer documento processado é mantido antes de ser excluído automaticamente. |
-| **Delete finished document after** | Por quanto tempo um documento concluído (totalmente processado e exportado) é mantido antes de ser excluído automaticamente. |
-
-Para cada configuração, você escolhe um período na lista suspensa:
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opções de Documents Expiry"><figcaption><p>Períodos de retenção disponíveis</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opções de Documents Expiry"><figcaption><p>Os períodos de retenção disponíveis.</p></figcaption></figure>
 
 | Opção | Significado |
-|--------|---------|
-| **Default** | Usa o período de retenção padrão do sistema (sem substituição personalizada). |
-| **48 Hours** | Valor de retenção explícito de 48 horas; confirme o início do período e o cronograma de limpeza separadamente. |
-| **1 Week** | Valor de retenção explícito de uma semana. |
-| **2 Weeks** | Valor de retenção explícito de duas semanas. |
-| **4 Weeks** | Valor de retenção explícito de quatro semanas. |
+| --- | --- |
+| *(vazio)* | Nenhuma exclusão automática por esta configuração. |
+| **Default** | Nenhuma exclusão automática por esta configuração. |
+| **48 Hours** | Os documentos são excluídos após 48 horas. |
+| **1 Week** | Os documentos são excluídos após uma semana. |
+| **2 Weeks** | Os documentos são excluídos após duas semanas. |
+| **4 Weeks** | Os documentos são excluídos após quatro semanas. |
 
-Essas configurações suportam a retenção planejada de documentos. Eles não substituem a confirmação dos períodos de retenção efetivos, arquivamento de destino e tratamento de backups para sua organização.
+## O que considerar
+
+* **Exportação não é retenção.** Uma exportação bem-sucedida não significa que o documento já foi excluído no DocBits. Excluir um documento no DocBits não remove a cópia no seu ERP ou arquivo.
+* **Os backups têm o seu próprio cronograma.** Excluir um documento no DocBits não remove as cópias de backup no mesmo momento. Elas expiram quando termina o período de retenção do respectivo backup.
+* **Outros dados seguem outras regras.** Arquivos temporários do OCR, logs e backups não são controlados por esta configuração. A página [Armazenamento, retenção e exclusão de dados](../../../security/data-storage-and-retention.md) explica as diferenças.
+* **O menor período é de 48 horas.** A lista suspensa não oferece um período mais curto.
+* **Verifique os valores efetivos.** **Default** e a opção vazia não excluem nada por si só. Escolha um dos períodos se os documentos devem ser excluídos.
+* **Teste primeiro.** Escolha primeiro um período longo e encurte-o somente quando tiver certeza de que ninguém precisa mais dos documentos.

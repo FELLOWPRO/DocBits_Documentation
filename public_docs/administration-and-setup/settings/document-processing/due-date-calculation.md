@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-pt.png" alt="Definições do cálculo da data de vencimento"><figcaption><p>Definições do cálculo da data de vencimento</p></figcaption></figure>
 
-A página **Cálculo da data de vencimento** (**Processamento de documentos → Cálculo da data de vencimento**) controla a forma como o DocBits calcula as datas de vencimento das faturas, as datas de vencimento do desconto (Skonto) e as condições de pagamento a partir dos códigos de condições de pagamento encontrados nas faturas.
+A página **Cálculo da data de vencimento** (**Settings → Document Processing → Due Date Calculation**) controla a forma como o DocBits calcula as datas de vencimento das faturas, as datas de vencimento do desconto (Skonto) e as condições de pagamento a partir dos códigos de condições de pagamento encontrados nas faturas. Por exemplo, o código `N30` significa líquido a 30 dias; a definição de fim de semana abaixo decide então o que acontece se a data resultante for um sábado ou um domingo. A data de vencimento do desconto segue a mesma lógica a partir das condições de desconto (um desconto, ou *Skonto*, é uma redução de preço por pagamento antecipado).
 
 O cartão **Invoice Due Date Calculation** reúne as definições gerais. Use **Guardar** no seu cabeçalho para guardar as alterações. Mais abaixo estão as tabelas das condições de desconto e de pagamento e uma referência dos formatos suportados.
 
@@ -26,19 +26,17 @@ Escolha o **Tratamento de fins de semana** para controlar como uma data de venci
 
 ### Código de atribuição de AP
 
-Associe as condições de pagamento do fornecedor a códigos de atribuição de AP para o encaminhamento automatizado de faturas selecionando o **campo do código de atribuição de AP**.
+Selecione o **campo do código de atribuição de AP** para preencher o código de atribuição de AP da fatura a partir das condições de pagamento do fornecedor. O código pode depois ser usado para encaminhar as faturas automaticamente, por exemplo para diferentes aprovadores ou grupos de contas a pagar, consoante as condições de pagamento.
 
 ## Substituições das condições de desconto
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-pt.png" alt="Substituições das condições de desconto"><figcaption><p>Substituições das condições de desconto</p></figcaption></figure>
-
-Use as **Substituições das condições de desconto** para associar um prefixo específico a uma percentagem de desconto e a um número de dias. Clique em **Adicionar associação** para acrescentar uma linha com **Prefixo**, **Percentagem** e **Dias**. Para alterar ou remover uma associação existente, use o menu (⋮) no fim da linha.
+Use as **Substituições das condições de desconto** para definir o seu próprio significado para um código de desconto. Um **Prefixo** é o início do código tal como aparece na fatura. A associação atribui a este prefixo uma percentagem de desconto e um número de dias, em vez da leitura padrão do código (ver Formatos suportados). Clique em **Adicionar associação** para acrescentar uma linha com **Prefixo**, **Percentagem** e **Dias**. Para alterar ou remover uma associação existente, use o menu (⋮) no fim da linha.
 
 ## Substituições de condições de pagamento
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-pt.png" alt="Substituições de condições de pagamento"><figcaption><p>Substituições de condições de pagamento</p></figcaption></figure>
 
-Use as **Substituições de condições de pagamento** para associar um código de condições de pagamento a um tipo de prazo, a um número de dias e a uma descrição. Clique em **Adicionar associação** para acrescentar uma linha e use o menu (⋮) no fim da linha para a alterar ou remover.
+Use as **Substituições de condições de pagamento** para definir o seu próprio significado para um código de condições de pagamento, por exemplo um código específico de um fornecedor. Uma linha atribui ao código um tipo de prazo, um número de dias e uma descrição. Clique em **Adicionar associação** para acrescentar uma linha e use o menu (⋮) no fim da linha para a alterar ou remover.
 
 ## Formatos suportados
 

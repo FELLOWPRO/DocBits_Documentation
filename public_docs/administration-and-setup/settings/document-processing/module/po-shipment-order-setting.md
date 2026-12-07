@@ -2,17 +2,17 @@
 
 ## **Visão Geral**
 
-A seção **Pedido de Envio de PO** fornece uma análise do status de entrega e faturamento dos itens do Pedido de Compra correspondentes. Esta seção aparece dentro da tela de **Correspondência de Pedido de Compra** quando o recurso está habilitado.
+A seção **Pedido de Envio de PO** fornece uma análise do status de entrega e faturamento dos itens do Pedido de Compra correspondentes. Ajuda quando um pedido de compra é entregue e faturado em várias partes: você vê, por item, quanto foi enviado, quanto foi faturado e quanto ainda está em aberto para faturamento. Esta seção aparece dentro da tela de **Correspondência de Pedido de Compra** quando o recurso está habilitado.
 
 ## **Como Habilitar**
 
 Para ativar este recurso:
 
-1. Vá para **Configurações** → **Módulo**.
+1. Vá para **Configurações** → **Processamento de documentos** → **Módulo** (grupo **Processamento de documentos** da barra lateral).
 2. Abra a seção **Ordem de compra** (*Conciliação e Validação de Pedidos de Compra*).
 3.  Ative a opção **Ordem de Remessa de PO**.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pt.png" alt="Seção Ordem de compra em Configurações → Módulo com o interruptor Ordem de Remessa de PO" width="563"><figcaption><p>Configurações → Módulo → Ordem de compra</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pt.png" alt="Seção Ordem de compra em Configurações → Processamento de documentos → Módulo com o interruptor Ordem de Remessa de PO" width="563"><figcaption><p>Configurações → Processamento de documentos → Módulo → Ordem de compra</p></figcaption></figure></div>
 
 A mesma seção contém mais dois interruptores: **Painel de PO** adiciona à navegação um painel de pedidos de compra, e **Painel de Pedidos de Remessa** adiciona um painel de pedidos de remessa que lista as entregas recebidas por item do pedido de compra.
 

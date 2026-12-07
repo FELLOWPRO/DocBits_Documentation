@@ -2,7 +2,7 @@
 
 Abra **Configuración → Procesamiento de Documentos → Tipos de Documento** y seleccione **Campos** en la tarjeta del tipo de documento. Las imágenes muestran campos de Factura en la interfaz española; los identificadores técnicos como `invoice_id` no se traducen. Un cambio se aplica solo a este tipo de documento.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-es.png" alt="Propiedades de los campos: obligatorio, solo lectura, oculto y validación."><figcaption><p>Propiedades de los campos: obligatorio, solo lectura, oculto y validación.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-es.png" alt="Propiedades de los campos: requerido, solo lectura, oculto y validación en la página Configuración de campo"><figcaption><p>Propiedades de los campos: requerido, solo lectura, oculto y validación.</p></figcaption></figure>
 
 ## Buscar un campo y cambiar sus propiedades
 
@@ -10,7 +10,7 @@ Abra **Configuración → Procesamiento de Documentos → Tipos de Documento** y
 2. Localice la fila del campo. Por ejemplo, **Número de factura** tiene el nombre técnico `invoice_id`.
 3. Ajuste los controles de esa fila y, a continuación, seleccione **Guardar ajustes**. El mismo botón de guardado está disponible encima y debajo de la tabla.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-es.png" alt="Campos filtrados por invoice_id con OCR y Match Score visibles."><figcaption><p>Campos filtrados por invoice_id con OCR y Match Score visibles.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-es.png" alt="Campos filtrados por invoice_id con las columnas OCR y Puntuación de coincidencia visibles"><figcaption><p>Campos filtrados por <code>invoice_id</code> con OCR y Puntuación de coincidencia visibles.</p></figcaption></figure>
 
 | Control | Para qué se utiliza |
 | --- | --- |

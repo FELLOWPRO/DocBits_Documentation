@@ -8,7 +8,7 @@ Añada un campo cuando un tipo de documento necesite un valor que DocBits no ext
 2. En el grupo al que pertenece el campo (por ejemplo, *Detalles de la factura*), haga clic en **Crear campo**. Se abre el cuadro de diálogo **Detalles del campo de documentos**.
 3. Rellene el cuadro de diálogo:
 
-<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207.png" alt="Cuadro de diálogo Detalles del campo de documentos con Nombre, Título y Seleccionar tipo de campo" width="375"><figcaption><p>El cuadro de diálogo Detalles del campo de documentos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207-es.png" alt="Cuadro de diálogo Detalles del campo de documentos con Nombre, Título y Seleccionar tipo de campo" width="375"><figcaption><p>El cuadro de diálogo Detalles del campo de documentos.</p></figcaption></figure>
 
 | Entrada | Significado |
 | --- | --- |
@@ -20,6 +20,12 @@ Añada un campo cuando un tipo de documento necesite un valor que DocBits no ext
 | **Habilitar elemento de cargas** | Opcional. Asigna el campo a un elemento de costes para que el importe se transmita como un cargo. Cuando está marcado, **Seleccione el mapa de costes** es obligatorio. Consulte [Crear campos con gastos adicionales](new-fields-with-charges.md). |
 
 Los tipos **User dropdown** y **Group dropdown** se almacenan como campos de texto que ofrecen usuarios o grupos de usuarios para su selección.
+
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-es.png" alt="Cuadro de diálogo Detalles del campo de documentos con la lista de tipos de campo desplegada"><figcaption><p>La lista <strong>Seleccionar tipo de campo</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-dropdown-20261207-es.png" alt="Cuadro de diálogo Detalles del campo de documentos con el tipo Dropdown y la lista de valores"><figcaption><p>Con el tipo <strong>Dropdown</strong> hay que elegir una lista de valores.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-es.png" alt="Cuadro de diálogo Detalles del campo de documentos con el tipo Barcode, el tipo de código de barras y el patrón"><figcaption><p>Con el tipo <strong>Barcode</strong> se indican el tipo de código de barras y el patrón.</p></figcaption></figure>
 
 4. Haga clic en **Guardar**. El campo se crea de inmediato y aparece en su grupo; no necesita **Guardar ajustes** para la creación en sí. **Atrás** cierra el cuadro de diálogo sin crear el campo. Si no se puede crear el campo, el cuadro de diálogo informa de que el nombre del campo ya existe; compruebe las reglas de nombres indicadas arriba.
 

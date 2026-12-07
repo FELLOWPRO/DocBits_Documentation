@@ -6,14 +6,14 @@ Los cambios realizados en el Creador de diseño no surten efecto hasta que los g
 
 Después de editar el diseño, seleccione **Guardar** en la parte superior derecha de la cabecera o pulse **Ctrl+S** (**Cmd+S** en un Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-en.png" alt="Cabecera del Creador de diseño con el nombre del diseño y los selectores a la izquierda, y los iconos de acciones del diseño y el botón Guardar a la derecha"><figcaption>El botón Guardar se encuentra en la parte superior derecha del Creador de diseño.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-es.png" alt="Cabecera del Creador de diseño con el nombre del diseño, el Tipo de Documento y el Tipo de diseño a la izquierda y los iconos de acciones con el botón Guardar atenuado a la derecha"><figcaption><p>La cabecera del Creador de diseño sin cambios: <strong>Guardar</strong> aparece atenuado.</p></figcaption></figure>
 
 Mientras trabaja, la cabecera muestra el estado de sus cambios:
 
 - **Guardar** aparece atenuado mientras el diseño no ha cambiado: no hay nada que almacenar.
 - **Cambios no guardados** aparece en cuanto modifica el diseño, incluido cambiarle el nombre. Entonces **Guardar** está disponible.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-es.png" alt="Cabecera del Layout Builder con el indicador Cambios no guardados junto al botón Guardar"><figcaption>El indicador <strong>Cambios no guardados</strong> aparece mientras el diseño todavía no se ha guardado.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-es.png" alt="Cabecera del Creador de diseño con el indicador Cambios no guardados, Deshacer disponible y Guardar activo"><figcaption><p>El indicador <strong>Cambios no guardados</strong> aparece mientras el diseño todavía no se ha guardado.</p></figcaption></figure>
 
 Tras guardar correctamente, el indicador se sustituye por la hora del último guardado.
 
@@ -51,16 +51,16 @@ Las demás acciones del diseño son botones de icono independientes junto a **Gu
 **Autogenerar plantilla** y **Use default template** sustituyen la disposición del creador. Compruebe el resultado antes de seleccionar **Guardar**.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-en.png" alt="Cabecera del Creador de diseño con los iconos de acciones del diseño junto al botón Guardar"><figcaption>Las acciones del diseño en la cabecera.</figcaption></figure>
-
 ### Configuración de diseño
 
 **Configuración de diseño** abre un pequeño cuadro de diálogo con casillas para todo el diseño:
 
 - **Show Tab Index**: muestra el número del índice de pestañas en los campos del creador, para que pueda comprobar el orden de tabulación. Es una ayuda de visualización para la edición.
-- **Auto generate tab index**: los índices de pestañas se asignan automáticamente a los campos de entrada, en orden secuencial.
+- **Generar automáticamente el índice de pestañas**: los índices de pestañas se asignan automáticamente a los campos de entrada, en orden secuencial.
 - **Disable Extraction**: oculta el cuadro gris de confirmación de la extracción en la pantalla de validación de campos.
-- **Validation time spent counter**: muestra un contador del tiempo empleado en la vista de validación.
+- **Tiempo de validación gastado contador**: muestra un contador del tiempo empleado en la vista de validación.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-es.png" alt="Cuadro de diálogo Configuración de diseño con cuatro casillas"><figcaption><p>El cuadro de diálogo <strong>Configuración de diseño</strong>.</p></figcaption></figure>
 
 Recuerde seleccionar **Guardar** después de cambiar un ajuste.
 

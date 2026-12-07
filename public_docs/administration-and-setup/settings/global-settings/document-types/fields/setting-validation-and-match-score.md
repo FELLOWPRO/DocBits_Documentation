@@ -4,7 +4,7 @@
 
 Abra **Configuración → Procesamiento de Documentos → Tipos de Documento**, seleccione **Campos** en la tarjeta del tipo de documento y utilice **Buscar por nombre** para encontrar un campo, por ejemplo `invoice_id` (que se muestra como **Número de factura**). Haga clic en **Guardar ajustes** después de cada cambio.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_choose_column_type.png" alt="Configuración de campos con las columnas independientes Forzar la validación, OCR y Puntuación de coincidencia."><figcaption><p>Forzar la validación, OCR y Puntuación de coincidencia son columnas independientes en la fila del campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-es.png" alt="Configuración de campos filtrada por invoice_id con las columnas independientes Forzar la validación, OCR y Puntuación de coincidencia"><figcaption><p>Forzar la validación, OCR y Puntuación de coincidencia son columnas independientes en la fila del campo.</p></figcaption></figure>
 
 ## Forzar la validación
 

@@ -42,10 +42,10 @@ Para resolver esse problema, desative o recurso E-Text—seja para o [fornecedor
 
 1.  Vá para **Configurações → Processamento de documentos → Configurações de OCR**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-pt.png" alt="Definições de OCR na interface em português."><figcaption><p>Definições de OCR na interface em português.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-pt.png" alt="Definições de OCR na interface em português."><figcaption><p>Definições de OCR na interface em português.</p></figcaption></figure>
 
 2.  Na seção **Configurações gerais de OCR**, desmarque a opção **Use E-Text se disponível**.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-pt.png" alt="Definições gerais de OCR com opção de texto eletrónico."><figcaption><p>Definições gerais de OCR com opção de texto eletrónico.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-pt.png" alt="Definições gerais de OCR com opção de texto eletrónico."><figcaption><p>Definições gerais de OCR com opção de texto eletrónico.</p></figcaption></figure>
 
 As imagens utilizam uma fatura fictícia com texto OCR disponível. Mostram controlos da interface, não um incidente reproduzido de texto em falta.

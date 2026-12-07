@@ -20,7 +20,7 @@
 
 This documentation helps administrators understand WatchDog error messages and troubleshoot issues.
 
-**UI Location:** Settings → Document Processing → WatchDog
+**UI Location:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -28,7 +28,7 @@ This documentation helps administrators understand WatchDog error messages and t
 
 ### 1.1 General Tab
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
 
 * **Download:** Get the latest WatchDog.exe
 * **API Key:** Copy the configuration command
@@ -54,7 +54,7 @@ This documentation helps administrators understand WatchDog error messages and t
 
 ### 1.4 Logs Tab
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
 
 * Shows all WatchDog events from OpenSearch
 * Filterable by event type, time period, etc.
@@ -72,7 +72,7 @@ This documentation helps administrators understand WatchDog error messages and t
 
 ### 1.5 XSLT Templates Tab
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
 
 * Upload and manage XSLT transformation templates
 * Live validation with field analysis

@@ -16,7 +16,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part4/v1/en.mp4" %}
 
-This guide explains how to configure the WatchDog service within the DocBits application. All configurations are managed directly in **Settings → Document Processing → WatchDog**.
+This guide explains how to configure the WatchDog service within the DocBits application. All configurations are managed directly in **Settings → System & Administration → Watchdog**.
 
 <figure><img src="../../../.gitbook/assets/watchdog-v2-config-infographic.svg" alt="WatchDog Configuration Overview"><figcaption></figcaption></figure>
 
@@ -38,7 +38,7 @@ This guide explains how to configure the WatchDog service within the DocBits app
 
 The General tab provides setup instructions, download links, and update settings.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
 
 ### 1.1 Download & Setup
 
@@ -205,7 +205,7 @@ Monitor WatchDog service health and activity.
 
 View all WatchDog events stored in OpenSearch.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
 
 * Filter by date, event type, or keywords
 * Event types: `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED`, `SERVICE_RESTART_COMPLETED`
@@ -228,7 +228,7 @@ View all WatchDog events stored in OpenSearch.
 
 Manage XSLT transformation templates used for XML exports.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="XSLT Templates List"><figcaption></figcaption></figure>
 
 * Upload and edit XSLT templates
 * **Live validation** — test templates against sample XML with field analysis

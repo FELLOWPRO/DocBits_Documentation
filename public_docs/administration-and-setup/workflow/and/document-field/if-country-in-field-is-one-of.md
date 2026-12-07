@@ -29,7 +29,7 @@ I nomi dei paesi mostrati come codice sono valori di input fissi per questo esem
 
 ## Limiti e verifiche
 
-`false` non inverte il confronto. Con questa impostazione, nemmeno un paese corrispondente produce una condizione positiva. Per verificare la condizione opposta, selezionare `isnot` con `true`.
+`false` non inverte il confronto. Con questa impostazione, nemmeno un paese corrispondente produce una condizione positiva. Per verificare la condizione opposta, selezionare **Non è** con `true`.
 
 Gestire separatamente i campi mancanti e i valori di paese vuoti: possono restituire un risultato di dati mancanti anziché una normale mancata corrispondenza.
 

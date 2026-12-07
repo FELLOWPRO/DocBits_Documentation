@@ -32,7 +32,7 @@ Questa scheda di workflow è progettata per valutare se un documento corrisponde
 
 ## Conclusione:
 
-La scheda di workflow "Document Type Comparison" è essenziale per garantire che i workflow procedano in base al tipo di documento in elaborazione. Confrontando il tipo di documento, aiuta le organizzazioni ad automatizzare le attività di instradamento ed elaborazione dei documenti, garantendo che i documenti vengano gestiti in modo appropriato in base al loro tipo.
+La scheda di workflow **Tipo di documento** consente a un workflow di proseguire solo per i tipi di documento indicati. Confrontando il tipo di documento, aiuta le organizzazioni ad automatizzare le attività di instradamento ed elaborazione dei documenti, garantendo che i documenti vengano gestiti in modo appropriato in base al loro tipo.
 
 <!-- workflow-card-practical-example-20261021 -->
 

@@ -107,18 +107,19 @@ AI-zoekopdracht en vectorzoeken zijn niet uitwisselbaar: vectorzoeken vindt verg
 * De OpenSearch-infrastructuur draait op de achtergrond om de index te voeden.
 * Bij de eerste activering worden alle bestaande documenten opnieuw geïndexeerd. De duur schaalt met het aantal documenten in de organisatie.
 * Alleen organisatiebeheerders kunnen modules in- of uitschakelen.
+* De module voor volledige tekstzoekopdrachten en de vereiste rechten moeten beschikbaar zijn om te kunnen zoeken. Verschijnt er een melding over een vereiste module, vraag dan uw beheerder om beschikbaarheid en toegang te controleren.
 
 ## De module inschakelen
 
-1. Ga naar **Instellingen → Documentverwerking → Module**.
-2. Schakel onder de groep **Dashboards** de optie **Volledige tekst zoeken** in.
+1. Ga naar **Settings → Document Processing → Module** (zijbalkgroep **Documentverwerking**).
+2. Schakel onder de groep **Dashboards** de optie **Full text search** in (de module heet in deze handleiding Fulltext Search).
 3. Bevestig het abonnementsvenster indien dit verschijnt.
 4. Wacht totdat de eerste herindexering is voltooid voordat u op volledige-tekstquery's vertrouwt.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-nl.png" alt="Beschikbaarheid van de module voor volledige-tekstzoeken."><figcaption><p>Beschikbaarheid van de module voor volledige-tekstzoeken.</p></figcaption></figure>
 
 {% hint style="info" %}
-De prijsstelling van de module voor volledige tekstzoekopdrachten loopt via uw DocBits-verkoopcontact. De abonnementsbevestiging verschijnt bij de eerste activering van de module.
+De prijsstelling van de module voor volledige tekstzoekopdrachten loopt via uw DocBits-verkoopcontact. De abonnementsbevestiging verschijnt bij de eerste activering van de module. Bij de eerste keer inschakelen van de module worden alle bestaande documenten opnieuw geïndexeerd, dus zoekresultaten voor oudere documenten zijn pas beschikbaar nadat de herindexering is voltooid.
 {% endhint %}
 
 ## Zie ook
@@ -126,5 +127,3 @@ De prijsstelling van de module voor volledige tekstzoekopdrachten loopt via uw D
 * [Instellingen volledige tekstzoekopdracht](../../log-settings/fulltext-search-settings.md) — indexbeheer en schakelaar voor de vectorindex.
 * [Fulltext- en Vector Search-functies](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — scripting-API voor `fulltext_search()` en `vector_search()`.
 * [Overzicht modules](README.md) — volledige lijst met optionele DocBits-modules.
-
-Voor volledige-tekstzoeken zijn de juiste module en rechten nodig. Verschijnt er een melding over een vereiste module, vraag dan de beheerder om beschikbaarheid en toegang te controleren.

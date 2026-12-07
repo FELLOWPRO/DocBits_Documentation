@@ -83,3 +83,5 @@ Klik op **Opslaan** om uw wijzigingen toe te passen.
 {% hint style="info" %}
 Het beperken van afzenders (Methode 2) en het kiezen van de juiste bestemming voor **Documentroutering** (Methode 1) zijn de twee meest gebruikelijke manieren om een inkomende pijplijn schoon te houden — alleen de documenten die u verwacht, gestuurd naar waar u ze wilt hebben.
 {% endhint %}
+
+Zonder de afzenderbeperking accepteert het importadres documenten van elke afzender die het kent. Schakel **Import Document only from predefined E‑Mail(s)** in als het adres buiten uw organisatie gedeeld kan worden. Schakel ook het foutantwoord in, zodat mislukte imports worden opgemerkt.

@@ -2,7 +2,13 @@
 
 ## Overzicht
 
-U hebt een beheerdersaccount nodig om een verbinding te maken. Gebruik **Import** om geautomatiseerde documentimport te configureren vanaf een FTP/SFTP-server, een gekoppeld postvak of het inkomende DocBits-e-mailadres. Controleer de huidige organisatie en omgeving voordat u verbindingsgegevens invoert.
+Gebruik **Import** om in te stellen hoe documenten automatisch, zonder handmatige upload, in DocBits terechtkomen: vanaf een FTP/SFTP-server, vanuit een gekoppeld postvak of per e-mail naar het inkomende DocBits-adres. U hebt een beheerdersaccount nodig om een verbinding te maken. Controleer de huidige organisatie en omgeving voordat u verbindingsgegevens invoert.
+
+| Als uw documenten... | Gebruik |
+| --- | --- |
+| als bestanden op een FTP-, FTPS- of SFTP-server worden geplaatst | [FTP Import](#ftp-import) |
+| aankomen in een postvak dat u beheert (IMAP of Microsoft 365) | [Email Import](#email-import) |
+| eenvoudig naar een DocBits-adres kunnen worden gestuurd door goedgekeurde afzenders | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-nl-20261109.png" alt="Pagina Import-instellingen met het diagram Import Pipeline, de lijst FTP Import met een knop New en de lijst Email Import met een knop New"><figcaption><p>De pagina Import: het alleen-lezen diagram Import Pipeline, de lijst FTP Import en de lijst Email Import, elk met een eigen knop <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ U hebt een beheerdersaccount nodig om een verbinding te maken. Gebruik **Import*
 1. Navigeer naar **Settings** → **Document Processing** → **Import**.
 2. Vouw de gewenste sectie uit. **FTP Import** en **Email Import** hebben elk een eigen knop **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-De huidige pagina Import bevat **Import Pipeline**, **FTP Import**, **Email Import** en, indien ingeschakeld, **Inbound Emails**. Paginabeperking, standaard betalingsvoorwaarden en datumpatroonvelden zijn geen bedieningselementen in deze Import-weergave.
+**Import Pipeline** is een alleen-lezen diagram van de FTP/SFTP-routeringstopologie, inclusief de bron- en doelregio's. Controleer elk weergegeven advies voordat u een verbinding wijzigt. Het tabblad **Email** van de pipeline toont momenteel een bericht dat de functie binnenkort beschikbaar komt.
 
-**Import Pipeline** toont de FTP/SFTP-routeringstopologie, inclusief de bron- en doelregio's. Controleer elk weergegeven advies voordat u een verbinding wijzigt. Het tabblad **Email** van de pipeline toont momenteel een bericht dat de functie binnenkort beschikbaar komt; er wordt geen diagram voor e-mailverwerking weergegeven.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabel FTP Import met de knop New en kolommen voor type, server, gebruikersnaam, poort, suborganisatie en map"><figcaption><p>Gebruik New in FTP Import om een serververbinding toe te voegen. Bestaande verbindingsregels zijn in dit voorbeeld afgeschermd.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ Het menu **Actions** van de opgeslagen verbinding biedt:
 
 Testen, activeren, bewerken en verwijderen hebben invloed op een echte verbinding. Controleer de geselecteerde rij en organisatie voordat u deze gebruikt.
 
-## **Email Import**
+## Email Import
 
 Een gekoppeld postvak staat los van het inkomende DocBits-e-mailadres dat in de onderstaande handleiding wordt beschreven. Kies de methode die bij uw proces past.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabel Email Import met New, het pictogram voor het importlogboek en kolommen voor de mailboxconfiguratie"><figcaption><p>Gebruik New voor een postvakverbinding of het logboekpictogram om imports te bekijken. Bestaande verbindingsregels en de informatieve link zijn afgeschermd.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Alleen documenten met de volgende bestandstypen worden geïmporteerd:
+{% hint style="warning" %}
+**Note**: Alleen documenten met de volgende bestandstypen worden geïmporteerd.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,22 +155,13 @@ E-mailinbox en foutopsporing
 
 [Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/nl.html)
 
-Sommige oorspronkelijke productlabels kunnen in een andere taal staan. Technische veld-ID's blijven behouden.
+De video toont het inkomende DocBits-adres (los van een gekoppeld postvak) in een demo-organisatie. Belangrijkste punten:
 
-Bij instellingen en import gebruik ik in dit voorbeeld het inkomende DocBits-adres. Een direct gekoppelde mailbox is een aparte importmethode. Voor deze training werk ik in een eigen demo-organisatie met synthetische facturen. Meldingen blijven uitgeschakeld.
-
-Eerst controleer ik het weergegeven ontvangstadres en de reikwijdte. Het adres hoort precies bij deze organisatie en bij de bijbehorende omgeving. Voor een ander bedrijf of een productieomgeving gebruik ik altijd het adres dat daar daadwerkelijk wordt weergegeven.
-
-Hier beperk ik de inbox tot onze goedgekeurde testafzender. Ik selecteer de toewijzing aan een suborganisatie alleen als deze bij het bedoelde proces hoort. Ik sla de instelling op en open deze opnieuw. De toegestane afzender is behouden; automatische antwoordmails blijven in deze training uitgeschakeld.
+* Controleer het weergegeven ontvangstadres. Het hoort bij precies deze organisatie en omgeving; gebruik het adres dat daar wordt weergegeven.
+* Beperk de inbox tot goedgekeurde afzenders, sla op en open de instelling opnieuw om te bevestigen dat de afzenderlijst is behouden.
+* Controleer in het logboek onderwerp, afzender en bijlage, open daarna het aangemaakte document en vergelijk bestandsnaam, factuurnummer, leverancier en bedrag. Een geslaagde import zegt niets over een goedkeuring of een ERP-boeking.
+* Zoek bij een geweigerd bericht in het inkomende logboek met het foutenfilter. De details noemen de oorzaak (bijvoorbeeld een niet-goedgekeurde afzender). Controleer de afzenderlijst en geef bij technische fouten de trace-ID en de foutmelding door aan support, in plaats van de import herhaaldelijk te starten.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Toegestane afzender opgeslagen met meldingen uitgeschakeld"><figcaption><p>Toegestane afzender opgeslagen met meldingen uitgeschakeld</p></figcaption></figure>
-
-Voor deze training is een testbericht rechtstreeks aan de verwerking van inkomende e-mail in DocBits aangeboden. Deze test bevestigt geen externe e-mailbezorging. In het logboek controleer ik het bijbehorende onderwerp, de afzender en de geïmporteerde bijlage. Daarna controleer ik het document dat daadwerkelijk is aangemaakt.
-
-Ik open het bijbehorende document en vergelijk de PDF-bijlage met de factuur in DocBits. Bestandsnaam, factuurnummer, leverancier en bedrag moeten overeenkomen. Een geslaagde import zegt niets over een goedkeuring of een ERP-boeking.
-
-Een tweede gecontroleerde test komt van een niet-goedgekeurde afzender. In het logboek zoek ik gericht naar deze inkomende e-mail en activeer ik het foutenfilter. De details noemen de afgewezen afzender. Ik controleer de oorzaak aan de hand van het onderwerp en de trace-ID, in plaats van de import meerdere keren te starten.
-
-In een echt geval zoek ik eerst uit of deze afzender überhaupt bevoegd is. Een goedgekeurde wijziging van de afzenderlijst wordt opgeslagen en opnieuw gecontroleerd. Daarna verifieer ik een nieuwe, unieke testinvoer tot aan het aangemaakte document. Voor technische fouten geef ik de trace-ID en de concrete foutmelding door.
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Mislukte import met bijlage, reden en trace"><figcaption><p>Mislukte import met bijlage, reden en trace</p></figcaption></figure>

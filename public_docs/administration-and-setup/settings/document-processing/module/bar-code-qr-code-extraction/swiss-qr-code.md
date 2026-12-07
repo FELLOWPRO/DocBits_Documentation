@@ -1,5 +1,9 @@
 # Zwitserse QR Bill
 
+{% hint style="info" %}
+Deze pagina is een naslag van de geëxtraheerde veldnamen, die in de API-respons van het document worden teruggegeven. Ze is vooral nuttig voor integratiepartners en voor het koppelen van velden in exports en validatie.
+{% endhint %}
+
 ## Overzicht
 
 De **Zwitserse QR Bill** is de nationale betalingsstandaard die sinds 30 juni 2020 de oranje en rode Zwitserse stortingsformulieren heeft vervangen. Elke binnenlandse Zwitserse factuur — of deze nu van een nutsbedrijf, verzekeraar of zakenpartner afkomstig is — draagt vandaag een Zwitserse QR Bill-code. DocBits decodeert deze codes automatisch en stelt elk betalingsveld beschikbaar via de API-respons.
@@ -8,13 +12,7 @@ De **Zwitserse QR Bill** is de nationale betalingsstandaard die sinds 30 juni 20
 
 Zwitserse QR Bills volgen de betalingsstandaard **ISO 20022** en worden in twee versies uitgegeven: **v1.0** (eerste uitrol) en **v2.0** (huidig). De DocBits-extractor ondersteunt beide. Herkende payloads worden gedecodeerd in een volledige set velden — crediteur, debiteur, IBAN / QR-IBAN, bedrag, valuta, referentietype (QRR, SCOR of NON), gestructureerde en vrije berichten, en alternatieve betalingsschema's.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-#### Belangrijkste Voordelen
-
-* **Nul handmatige invoer** voor Zwitserse facturen: IBAN, bedrag, referentie en crediteur stromen rechtstreeks het document in.
-* **Beide versies gedekt**: v1.0 en v2.0 worden automatisch gedetecteerd.
-* **Referentietypen behouden**: QRR, SCOR en NON blijven exact zoals afgedrukt, wat de downstream reconciliatie werkend houdt.
+<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt="Een Zwitserse QR Bill-betaalslip met de QR-code die DocBits decodeert"><figcaption><p>Voorbeeld van een QR-code die DocBits omzet in betalingsvelden.</p></figcaption></figure>
 
 ***
 
@@ -64,19 +62,6 @@ Alle velden gebruiken de prefix `swissqr_`:
 }
 ```
 
-***
+### Activeren
 
-### Hoe de Functie In te Schakelen
-
-Parsing van Zwitserse QR Bill wordt afgedekt door de algemene **Barcode / QR-Code Extractie** schakelaar — er is geen standaardspecifieke configuratie nodig.
-
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   * Gebruik de schuifregelaar om deze in te schakelen.
-
-<figure><img src="../../../../../.gitbook/assets/image (443) (1).png" alt=""><figcaption></figcaption></figure>
-
-Voor de volledige lijst van Betalings-QR-code standaarden, zie de [Overzichtspagina](./README.md).
+Er is geen standaardspecifieke configuratie nodig. Parsing wordt afgedekt door de algemene schakelaar **Barcode / QR-Code Extractie** van de module. Zie [Hoe Barcode / QR-Code Extractie in te schakelen](README.md#hoe-barcode--qr-code-extractie-in-te-schakelen) voor de stappen en het [overzicht van alle betalings-QR-codestandaarden](README.md#betalings-qr-code-standaarden).

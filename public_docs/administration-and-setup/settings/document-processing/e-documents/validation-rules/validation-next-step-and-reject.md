@@ -32,3 +32,7 @@ De knoppen aan het einde van het rapport:
 Selecteer **Cancel** om het document ongewijzigd te laten.
 
 > Alleen gebruikers die documenten mogen bewerken, zien **Reject document**. De knop is verborgen wanneer het document al is afgewezen of voltooid.
+
+## Afwijzen vanaf het foutscherm
+
+Het [foutscherm](validation-error-screen.md) biedt dezelfde actie als **Reject** in het vak **Next step**. Het dialoogvenster noemt het bestand, de verkoper en het factuurnummer en vertelt u dat het document de status **Rejected** krijgt met een notitie in de geschiedenis en dat de leverancier niet wordt ingelicht. Het vraagt om een reden en bevestigt met **Reject now**. Als er iets misgaat, verschijnt de melding in het dialoogvenster en kunt u het opnieuw proberen. Het vak biedt ook **Download invoice XML** (het bestand zoals ontvangen, bijvoorbeeld om het naar de leverancier terug te sturen) en **Print report**.

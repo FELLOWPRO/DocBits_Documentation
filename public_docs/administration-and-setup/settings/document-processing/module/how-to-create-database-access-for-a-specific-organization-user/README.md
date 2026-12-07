@@ -1,47 +1,51 @@
-# Databasetoegang aanmaken voor een specifieke organisatiegebruiker
+# Directe databasetoegang (DB Access)
 
-### **1. Log in bij DocBits** <a href="#id-1.-login-to-the-docbits" id="id-1.-login-to-the-docbits"></a>
+Met DB Access krijgt uw organisatie leestoegang tot haar DocBits-gegevens via een databaseverbinding, zodat u ze met een databaseclient zoals DBeaver kunt opvragen. De inloggegevens worden per organisatie aangemaakt; ze zijn niet aan een individuele gebruiker gekoppeld.
 
-1. Ga naar de aanmeldpagina van uw applicatie.
-2. Voer uw inloggegevens (gebruikersnaam en wachtwoord) in om u aan te melden.
+## Vereisten
 
-### **2. Open de Instellingen** <a href="#id-2.-access-the-settings" id="id-2.-access-the-settings"></a>
+* De module **AI Document Warehouse** vereist een Clickhouse-abonnement (zie [Module](../README.md)). Neem contact op met uw DocBits-contactpersoon als ze in uw organisatie niet beschikbaar is.
+* U hebt toegang nodig tot **Settings → Document Processing → Module** (zijbalkgroep **Documentverwerking**).
 
-1. Zoek na het aanmelden het pictogram **Settings** (tandwiel ⚙️) in de zijbalk links.
-2. Klik op **Settings** om het systeemconfiguratiepaneel te openen.
+## DB Access inschakelen en de inloggegevens ophalen
 
-### **3. Open de module Documentverwerking** <a href="#id-3.-open-the-document-processing-module" id="id-3.-open-the-document-processing-module"></a>
+1. Ga naar **Settings → Document Processing → Module**.
+2. Schakel met de schakelaars de functies in die u nodig hebt:
+   * **AI Document Warehouse**: schakelt de AI-gerelateerde warehousefuncties in.
+   * **DB Access**: schakelt de databasetoegang voor de organisatie in.
+3. De pagina toont vervolgens de verbindingsgegevens:
+   * **Username**: een unieke gebruikersnaam.
+   * **Password**: bewaar het veilig. Kopieer het meteen en houd het buiten gedeelde documenten.
+   * **Database**: de naam van de database.
+   * **Host**: de hostnaam.
+   * **Port**: de poort van de databaseserver.
+   * **SSL Mode**: de verbinding vereist `sslmode=require`.
+4. Gebruik het kopieerpictogram naast elk veld om de waarde naar uw databaseclient te kopiëren.
 
-1. Zoek in de **Settings** het onderdeel **Document Processing**.
-2. Zoek onder **Document Processing** de optie **Module** en klik erop.
-   * Hiermee opent u de bijbehorende modulepagina waar u verder kunt gaan met het aanmaken van een gebruiker voor de database.
+## Verbinden met DBeaver
 
-### 4. Stappen om de AI Document- en databasegebruiker in te schakelen en te openen: <a href="#id-4.-steps-to-enable-and-access-the-ai-document-and-database-user" id="id-4.-steps-to-enable-and-access-the-ai-document-and-database-user"></a>
+### Verbinden via host
 
-1. **Functies in-/uitschakelen**:
-   * Gebruik de schakelaars aan de rechterkant om specifieke functies in of uit te schakelen:
-     * **AI Document Warehouse**: Schakel dit in om toegang tot AI-gerelateerde functies te krijgen.
-     * **DB Access**: Schakel dit in om de gebruiker databasetoegang te geven.
-2. **Databasegegevens**:
-   * Het dashboard toont de volgende databaseverbindingsgegevens:
-     * **Username**: Er wordt een unieke gebruikersnaam weergegeven
-     * **Password**: Zorg ervoor dat het wachtwoord veilig wordt opgeslagen of gekopieerd.
-     * **Database**: De naam van de database
-     * **Host**: De hostnaam
-     * **Port**: De poort van de databaseserver
-     * **SSL Mode:** De verbinding vereist `sslmode=require` voor beveiligde communicatie.
-3. **Gegevens kopiëren**:
-   * Gebruik de kopieerpictogrammen naast elk veld om de gegevens snel te kopiëren voor gebruik in uw databaseclient of applicatie.
-4. **Verbinding via DBeaver**:
-   * Verbinden via Host
-     * kies PostgreSQL
-     * Vul de vereiste gegevens in
-     * ga naar het tabblad SSL en vink Use SSL aan. Ga omlaag naar SSL mode en selecteer require
-   * Verbinden via URL
-     * Vul de vereiste gegevens in:\n - vervang Host door de verstrekte hostgegevens\n - vervang Port door de verstrekte poortgegevens\n - vervang Database door de verstrekte databasegegevens\n - selecteer voor Username de verstrekte gebruikersnaam\n - selecteer voor Password het verstrekte wachtwoord
-5. **Test de verbinding**:
-   * Klik op de knop **"Test Connection"** om te controleren of de gegevens en verbindingsdetails correct zijn.
-   * Als de test slaagt, gaat u verder met verbinden.
-6. **Verken de database**:
-   * Navigeer na het verbinden in uw databaseclient naar het gedeelte **schema** of **tables**.
-   * Controleer de beschikbare tabellen.
+1. Kies **PostgreSQL** als verbindingstype.
+2. Vul host, poort, database, gebruikersnaam en wachtwoord in.
+3. Selecteer op het tabblad **SSL** de optie **Use SSL** en stel **SSL mode** in op **require**.
+
+### Verbinden via URL
+
+Vul de URL-velden in met de waarden van de pagina Module:
+
+* Vervang Host door de verstrekte host.
+* Vervang Port door de verstrekte poort.
+* Vervang Database door de verstrekte databasenaam.
+* Gebruik de verstrekte gebruikersnaam en het verstrekte wachtwoord.
+
+### Testen en verkennen
+
+1. Selecteer **Test Connection** om de inloggegevens en verbindingsdetails te controleren. Als de test slaagt, maakt u verbinding.
+2. Open in uw databaseclient het gedeelte **schema** of **tables** en controleer de beschikbare tabellen.
+
+## Rechten en risico's
+
+* Iedereen die over de inloggegevens beschikt, kan de gegevens van de organisatie via de databaseverbinding opvragen. Deel ze alleen met mensen die deze gegevens mogen zien.
+* De toegangsrechten van de databasegebruiker (bijvoorbeeld of deze alleen-lezen is) worden op deze pagina niet beschreven. Bevestig ze bij DocBits-support voordat u de inloggegevens aan anderen geeft.
+* Bewaar het wachtwoord niet op onbeveiligde plaatsen. Neem contact op met support als het wachtwoord bij onbevoegden bekend raakt.

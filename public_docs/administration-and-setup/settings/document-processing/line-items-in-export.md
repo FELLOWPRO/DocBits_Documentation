@@ -4,6 +4,8 @@ Wat er met de regelitemtabel gebeurt wanneer een document wordt goedgekeurd en g
 
 ## Twee soorten export
 
+De exportmethoden in de tabel zijn de technische identificaties van de exporttypen die u onder [Exporteren](export.md) configureert. JSON/XML-methoden (webhook, SFTP) sturen de tabel zoals die is. De Infor-methoden sturen wat DocBits daaruit voor het ERP afleidt.
+
 | Exportmethode | Wat er voor de tabel wordt verzonden |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | De tabel zoals die op het validatiescherm staat: elke niet-verborgen [tabelkolom](../global-settings/document-types/table-columns/README.md) van elke rij, met waarde, opgemaakte waarde en betrouwbaarheid. |
@@ -27,7 +29,7 @@ Om PO-matching te laten werken, moet de tabel de standaardkolommen **artikelnumm
 
 Voordat een document kan worden goedgekeurd, controleert DocBits de tabel:
 
-1. Elke kolom met de markering **Verplicht** (Instellingen → Documenttypen → Tabelkolommen) moet in elke rij een waarde hebben.
+1. Elke kolom met de markering **Verplicht** (**Settings → Document Types → Table Columns**) moet in elke rij een waarde hebben.
 2. Elke rij moet de **regeltotaalcontrole** doorstaan: `totaal = hoeveelheid × eenheidsprijs + kosten − korting` binnen 0,02. Rijen die niet slagen, worden gemarkeerd; de melding noemt de verwachte en de werkelijke waarde.
 3. De **som van de regeltotalen** wordt vergeleken met het nettobedrag in de koptekst. Een verschil is een waarschuwing en blokkeert de goedkeuring niet.
 
@@ -43,7 +45,9 @@ Details van de meldingen: [Tabel Extractie Probleemoplossing](../../../overview-
 
 ## Controleren voordat u goedkeurt
 
-Partners en support met API- of MCP-toegang kunnen de exportpayload voor een document opvragen voordat deze wordt verzonden: de MCP-tool `get_export_preview(doc_id)` geeft precies terug wat de export zal verzenden, `receipt_lines`, `cost_lines` en `tax_lines` voor Infor-exports, `tables` voor JSON-exports. Gebruik dit wanneer het ERP ontbrekende regels meldt: als `receipt_lines` leeg is, is de factuur niet PO-gematcht; als `cost_lines` leeg is, bestaat er geen boekingsrecord.
+Meldt het ERP ontbrekende regels, vraag dan support of uw DocBits-partner de exportpayload van het document te controleren voordat deze wordt verzonden. Die toont precies wat de export verzendt: `receipt_lines`, `cost_lines` en `tax_lines` voor Infor-exports, `tables` voor JSON-exports. Als `receipt_lines` leeg is, is de factuur niet PO-gematcht; als `cost_lines` leeg is, bestaat er geen boekingsrecord.
+
+_Voor partners met API- of MCP-toegang: de MCP-tool `get_export_preview(doc_id)` geeft deze payload terug._
 
 ## Gerelateerde pagina's
 

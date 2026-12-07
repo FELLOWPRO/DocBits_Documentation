@@ -1,6 +1,8 @@
 # Regelvolgorde
 
-Dit beleid past regels toe in de volgorde waarin ze in de beslissingsboom verschijnen en retourneert het resultaat van de regel die als eerste overeenkomt.
+Dit beleid controleert elke regel en geeft de resultaten van **alle** overeenkomende regels terug als lijst, in de volgorde waarin de regels in de beslissingsboom staan. In tegenstelling tot het beleid [Eerst](first-policy.md) stopt het niet bij de eerste overeenkomst.
+
+Gebruik het wanneer een document terecht voor meerdere resultaten tegelijk in aanmerking kan komen, bijvoorbeeld wanneer u elke toepasselijke groep wilt verzamelen en een vervolgstap wilt laten bepalen hoe de lijst wordt gebruikt.
 
 **Voorbeeld:**
 
@@ -20,10 +22,12 @@ Gegeven dat de invoerwaarde **Total Amount = 2500** is, zou de evaluatie van de 
 * **Regel 4**: Total Amount <= 4000 (komt overeen)
 * **Regel 5**: Total Amount <= 5000 (komt overeen)
 
-Onder **Regelvolgorde** verwerkt de boom de regels in de volgorde waarin ze worden vermeld. De overeenkomende regels zijn dus:
+Onder **Regelvolgorde** worden alle overeenkomende regels teruggegeven in de volgorde waarin ze zijn vermeld:
 
 * **Regel 3**: GROUP_3
 * **Regel 4**: GROUP_4
 * **Regel 5**: GROUP_5
 
 **Resultaat**: **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+Als er geen regel overeenkomt, wordt er geen resultaat teruggegeven.

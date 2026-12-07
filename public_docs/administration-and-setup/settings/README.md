@@ -1,6 +1,6 @@
 # Instellingen
 
-Hulp nodig bij een instelling? Zie [Documentatie vinden met de Settings Assistant](settings-assistant/README.md).
+Hulp nodig bij een instelling? Vraag het de [Settings Assistant](settings-assistant/README.md).
 
 ## Videotutorial: Instellingenoverzicht en modules
 
@@ -10,66 +10,87 @@ Instellingenoverzicht en modules in DocBits
 
 De video toont de vijf groepen van het Instellingenoverzicht, de zoekfunctie en snelkoppelingen en wat de drie modulepagina's regelen.
 
-<figure><img src="../../.gitbook/assets/site-extra-settings-overview-nl.png" alt="Organisatie-instellingen met afgeschermde identificatiegegevens. Het getoonde land is een ingestelde waarde."><figcaption><p>Organisatie-instellingen met afgeschermde identificatiegegevens. Het getoonde land is een ingestelde waarde.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-settings-overview-nl.png" alt="Instellingenoverzicht met de vijf groepen, het zoekveld en de snelkoppelingen"><figcaption><p>Het instellingenoverzicht met de vijf groepen en snelkoppelingen.</p></figcaption></figure>
 
-Het gedeelte **Settings** is uw centrale punt voor het configureren van DocBits. Het is ingedeeld in vijf hoofdonderdelen:
+**Settings** is waar beheerders DocBits voor hun organisatie configureren: wie erin mag werken, hoe documenten worden geïmporteerd, verwerkt en geëxporteerd, welke berichten worden verzonden en hoe DocBits verbinding maakt met andere systemen. Settings is bedoeld voor beheerders. Een wijziging werkt direct door op actieve documenten en andere gebruikers zodra ze is opgeslagen; probeer nieuwe configuraties daarom eerst uit in een testorganisatie.
+
+## Waar begin ik?
+
+| Ik wil... | Open Settings → | Pagina |
+|---|---|---|
+| De bedrijfsnaam, het adres of juridische identificatiegegevens wijzigen | Organization & Access → Company Information | [Company Information](global-settings/company-information/README.md) |
+| Een gebruiker toevoegen of een rol wijzigen | Organization & Access → Users | [Users](global-settings/groups-users-and-permissions/users/README.md) |
+| Beperken wie welke documenten ziet | Organization & Access → Groups and Permissions | [Groups and Permissions](global-settings/groups-users-and-permissions/groups-and-permissions/README.md) |
+| De app de kleuren van mijn bedrijf geven | Organization & Access → Appearance | [Appearance](appearance.md) |
+| Een nieuw type document instellen (velden, tabellen, scripts) | Document Processing → Document Types | [Document Types](global-settings/document-types/README.md) |
+| Documenten ontvangen via e-mail, FTP of upload | Document Processing → Import | [Import](document-processing/import/README.md) |
+| Verwerkte documenten naar het ERP sturen | Document Processing → Export | [Export](document-processing/export.md) |
+| Een API-sleutel krijgen of single sign-on instellen | System & Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Wijzigen wie e-mailmeldingen ontvangt | Communication & Notifications → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
+
+Gebruik het zoekveld bovenaan het instellingenoverzicht om elke pagina op naam te vinden; de snelkoppelingen (Quick Links) springen naar de meest gebruikte pagina's.
+
+## De vijf groepen
+
+Het linkermenu en het overzicht groeperen de pagina's op doel. Sommige pagina's hebben subpagina's; Document Types bevat bijvoorbeeld Classification and Extraction en OCR Settings.
 
 ## 1. Organisatie & Toegang
 
 Beheer het profiel van uw bedrijf en bepaal wie waartoe toegang heeft.
 
-* **Company Information**: Voer de bedrijfsnaam, het adres, het btw-nummer en andere juridische identificatiegegevens in.
-* **Users**: Voeg gebruikersaccounts toe, bewerk of deactiveer ze en wijs rollen toe (Admin, System Admin).
-* **Sub-Organizations**: Maak en beheer suborganisaties voor opstellingen met meerdere entiteiten.
-* **Groups and Permissions**: Definieer gebruikersgroepen en stel fijnmazige machtigingen per groep in.
+* **Company Information**: bedrijfsnaam, adres, btw-nummer en andere juridische identificatiegegevens. Zie [Company Information](global-settings/company-information/README.md).
+* **Users**: gebruikersaccounts toevoegen, bewerken of deactiveren en rollen toewijzen (Admin, System Admin). Zie [Users](global-settings/groups-users-and-permissions/users/README.md).
+* **Sub-Organizations**: suborganisaties maken en beheren voor opstellingen met meerdere entiteiten. Zie [Sub-Organizations](global-settings/groups-users-and-permissions/sub-organizations/README.md).
+* **Groups and Permissions**: gebruikersgroepen definiëren en fijnmazige machtigingen per groep instellen. Zie [Groups and Permissions](global-settings/groups-users-and-permissions/groups-and-permissions/README.md).
+* **Subscription Plan**: uw abonnement, de apps die erbij horen en uw verbruik. Zie [Subscription Plan](global-settings/subscription-plan/README.md).
+* **Infrastructure**: de DocBits-componenten en de regio waarin uw organisatie draait. Zie [Infrastructure](infrastructure.md).
+* **Appearance**: de kleuren, hoekradius, dichtheid en het lettertype van de organisatie; de hele app volgt dit thema in lichte en donkere modus. Zie [Appearance](appearance.md).
 
 ## 2. Documentverwerking
 
 Stel in hoe documenten worden geïmporteerd, verwerkt en geëxporteerd.
 
-* **Documents Expiry**: Stel regels in voor het automatisch verwijderen van documenten (bijv. verwijderen na 48 uur, 1 week, enz.).
-* **Document Types**: Definieer en configureer de documenttypen die DocBits verwerkt (Invoices, Orders, Delivery Notes, enz.), inclusief velden, tabelkolommen, scripts en meer.
-* **Import**: Stel in hoe documenten in DocBits komen — via e-mail (IMAP/Office 365), FTP of bestandsupload. Configureer bestandstypen en paginalimieten.
-* **Rule Management**: Definieer regels voor conflictoplossing bij het afstemmen van facturen op bestelorders, inclusief tolerantie-instellingen en goedkeuringsworkflows.
-* **OCR Settings**: Configureer kwaliteitsdrempels voor optische tekenherkenning, gebruik van E-Text, de AI-OCR-versie en het gedrag van tabelextractie.
-* **Classification and Extraction**: Stel documentsplitsing, bedragnotatie, methoden voor tabelextractie, classificatieregels en AI-modellen in.
-* **Lookup Master Data**: Stel in hoe geëxtraheerde gegevens worden gevalideerd tegen stamgegevens uit uw ERP-systeem (bijv. leveranciersrekeningen, bestelorders).
-* **List of Values**: Maak en beheer vooraf gedefinieerde waardelijsten voor dropdowns en gegevensvalidatie.
-* **Export**: Stel in hoe en waar verwerkte documenten worden naartoe gestuurd — via Webhook, SFTP, SMB of Infor-integraties (IDM, ION, M3, LN).
-* **Module**: Schakel optionele functies in of uit, zoals PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder, QR-Code Extraction en meer.
-* **Decision Trees**: Bouw regelgebaseerde beslissingslogica met een visuele designer. Ondersteunt meerdere policies (Unique, First, Priority, Collect, enz.).
-* **Agent Setup**: Maak en beheer automatiseringsagenten en communicatiekanalen voor geautomatiseerde documentverwerkingsworkflows.
+* **Documents Expiry**: regels voor het automatisch verwijderen van documenten (bijvoorbeeld verwijderen na 48 uur of 1 week). Zie [Documents Expiry](document-processing/documents-expiry.md).
+* **Document Types**: de documenttypen die DocBits verwerkt (Invoices, Orders, Delivery Notes enzovoort) definiëren en configureren, inclusief velden, tabelkolommen en scripts. Zie [Document Types](global-settings/document-types/README.md).
+  * **Classification and Extraction**: documentsplitsing, bedragnotatie, methoden voor tabelextractie, classificatieregels en AI-modellen. Zie [Classification and Extraction](document-processing/classification-and-extraction/README.md).
+  * **OCR Settings**: kwaliteitsdrempels voor OCR, gebruik van E-Text, de AI-OCR-versie en het gedrag van tabelextractie. Zie [OCR Settings](document-processing/ocr-settings.md).
+* **Import**: hoe documenten in DocBits komen, via e-mail (IMAP/Office 365), FTP of bestandsupload, inclusief bestandstypen en paginalimieten. Zie [Import](document-processing/import/README.md).
+* **Lookup Master Data**: hoe geëxtraheerde gegevens worden gevalideerd tegen stamgegevens uit uw ERP-systeem (bijvoorbeeld leveranciersrekeningen en bestelorders). Zie [Master Data Lookup](document-processing/master-data-lookup.md).
+  * **List of Values**: vooraf gedefinieerde waardelijsten voor dropdowns en gegevensvalidatie. Zie [List of Values](document-processing/list-of-values.md).
+  * **Rule Management**: regels voor conflictoplossing bij het afstemmen van facturen op bestelorders, inclusief tolerantie-instellingen en goedkeuringsworkflows. Zie [Rule Manager](document-processing/rule-manager/README.md).
+* **E-Documents**: validatieregels, meldingsroutering en btw-codetoewijzing voor elektronische facturen. Zie [E-Documents](document-processing/e-documents/README.md).
+* **Export**: hoe en waarheen verwerkte documenten worden gestuurd, via Webhook, SFTP, SMB of de Infor-integraties (IDM, ION, M3). Infor ERP / SAP-doelen worden hier geconfigureerd. Zie [Export](document-processing/export.md).
+* **Due Date Calculation**: hoe vervaldatums van facturen en kortingen worden berekend. Zie [Due Date Calculation](document-processing/due-date-calculation.md).
+* **Module**: optionele functies in- of uitschakelen, zoals PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder en QR-Code Extraction. Zie [Module](document-processing/module/README.md).
+* **Decision Trees**: regelgebaseerde beslissingslogica die in een visuele designer wordt opgebouwd, met meerdere policies (Unique, First, Priority, Collect en andere). Zie [Decision Trees](document-processing/decision-trees.md).
 
 ## 3. Communicatie & Meldingen
 
-Bepaal hoe DocBits met gebruikers communiceert en inkomende e-mail verwerkt.
+Bepaal hoe DocBits met gebruikers communiceert.
 
-* **Email Notification**: Configureer e-mailmeldingen voor gebeurtenissen in de documentverwerking en statuswijzigingen.
-* **Email Templates**: Maak en beheer herbruikbare e-mailsjablonen voor meldingen, geordend per documenttype.
-* **Email Ingestion**: Stel in hoe inkomende e-mail automatisch wordt geclassificeerd en omgezet in documenten. Bevat regels voor classificatie, veldextractie, verwerking, afzenderbeheer en training — geordend per documenttype (Orders, Invoices, Quotes, Delivery Notes, COA, PO Confirm).
+* **Email Notification**: e-mailmeldingen voor gebeurtenissen in de documentverwerking en statuswijzigingen. Zie [Email Notification](global-settings/email-notification/README.md).
+* **Email Templates**: herbruikbare e-mailsjablonen voor meldingen, geordend per documenttype. Zie [E-Mail templates](global-settings/e-mail-templates.md).
 
 ## 4. Systeem & Beheer
 
-Bewaak de systeemstatus, beheer integraties en houd de beveiliging op orde.
+Beheer integraties, bewaak systeemactiviteit en houd de beveiliging op orde.
 
-* **Integration & SSO**: Configureer API-sleutels voor externe integraties en stel Single Sign-On (SSO) met identiteitsproviders in.
-* **Watchdog**: Stel de Watchdog-service in voor automatische documentimport uit lokale mappen.
-* **Dashboard**: Pas het gedrag van het dashboard aan — filters, exportinstellingen, actiemachtigingen en opties voor statusweergave.
-* **Activity Logging**: Bekijk realtime systeemgebeurtenislogboeken, gefilterd op ernst (Debug, Info, Warning, Error), tijdsbereik en service.
-* **Analytics**: Open gedetailleerde analysedashboards, waaronder Logs Analytics, Auth Security-bewaking en API Metrics met Real User Monitoring (RUM).
-* **Access Audit**: Schakel audit trails in en beoordeel ze; ze volgen alle Create-, Update- en Delete-acties in uw organisatie voor compliance en beveiliging.
-* **System Licenses**: Bekijk en beheer informatie over API-licenties en het gebruik ervan.
-* **Cache Management**: Stel automatische intervallen (TTL) in voor het leegmaken van de caches voor Received Delivery, Purchase Order en Task/Notification.
-* **Fulltext Search Settings**: Configureer volledige-tekstzoekfuncties over uw documenten en gegevens (vereist dat de module Fulltext Search is ingeschakeld).
-* **Appearance**: Pas de kleuren, hoekradius, dichtheid en het lettertype van de organisatie aan — de hele app volgt dit thema in lichte en donkere modus.
+* **Integration & SSO**: API-sleutels voor externe integraties en Single Sign-On met identiteitsproviders. Zie [Integration](global-settings/integration/README.md).
+* **Third-party integrations**: verbindingen met externe systemen.
+* **Watchdog**: automatische documentimport uit lokale mappen. Zie [Watchdog](../setup/watchdog/README.md).
+* **Dashboard**: dashboardgedrag zoals filters, exportinstellingen, actiemachtigingen en statusweergave. Zie [Dashboard](global-settings/dashboard/README.md).
+* **Activity & Audit**: systeemgebeurtenissen en audit trails van aanmeldingen en wijzigingen in uw organisatie. Zie [Access Audit](log-settings/access-audit.md) en [Analytics](log-settings/analytics.md).
+* **System Licenses**: informatie over API-licenties en gebruik. Zie [System Licenses](api-licenses.md).
+  * **Cache Management**: de cache van de organisatie wissen. Zie [Cache Management](cache-management.md).
+  * **Fulltext Search Settings**: volledige-tekstzoekfunctie over uw documenten en gegevens (vereist de module Fulltext Search). Zie [Fulltext Search Settings](log-settings/fulltext-search-settings.md).
 
 ## 5. Leveranciersinstellingen
 
-Configureer het Supplier Portal en beheer leveranciersgerelateerde workflows.
+Configureer het Supplier Portal en leveranciersgerelateerde workflows. Zie [Supplier Settings](supplier-setting/README.md).
 
-* **Supplier General Settings**: Stel de uitnodigingsvelden van het leveranciersportaal in, configureer workflowstatussen (Not Invited, Open, Pending Registration, Approved, Rejected) en beheer de goedkeuringsinstellingen.
-* **Email Templates**: Maak en beheer e-mailsjablonen speciaal voor communicatie met leveranciers.
-* **Supplier Layout**: Pas de lay-out en weergave van het Supplier Portal aan.
-* **Export Configuration**: Stel in hoe leveranciersgegevens naar externe systemen worden geëxporteerd.
-* **Supplier Group**: Maak en beheer leveranciersgroepen om uw leveranciers te categoriseren en te ordenen.
-* **User and Supplier Group Mapping**: Koppel interne gebruikers aan specifieke leveranciersgroepen om zichtbaarheid en toegang te sturen.
+* **Supplier General Settings**: uitnodigingsvelden, workflowstatussen (Not Invited, Open, Pending Registration, Approved, Rejected) en goedkeuringsinstellingen.
+* **Email Templates**: e-mailsjablonen voor communicatie met leveranciers.
+* **Supplier Layout**: lay-out en weergave van het Supplier Portal.
+* **Export Configuration**: hoe leveranciersgegevens naar externe systemen worden geëxporteerd.
+* **Supplier Group**: groepen waarmee u uw leveranciers categoriseert.
+* **User and Supplier Group Mapping**: koppel interne gebruikers aan leveranciersgroepen om zichtbaarheid en toegang te sturen.

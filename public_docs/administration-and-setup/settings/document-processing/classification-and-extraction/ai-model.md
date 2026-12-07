@@ -3,31 +3,31 @@
 ## Overzicht
 
 Met de instelling **AI Model** bepaalt u welk AI-model standaard wordt gebruikt voor **veldextractie** en **tabelextractie** tijdens de documentverwerking.\
-Gebruik de huidige modelkiezer en de tabel met sjabloonvoorkeuren om de organisatie-instelling en de overrides te beoordelen. Raadpleeg voor kosten de informatie in uw omgeving en uw abonnementsvoorwaarden.
+De modelkeuze beïnvloedt de extractiekwaliteit, de verwerkingstijd en de tokenkosten. De kosten hangen af van uw abonnementsvoorwaarden.
 
 ## Zo opent u het
 
-1.  Ga naar **Settings** → **Document Types** → **Classification and Extraction** → **General**
+1.  Ga naar **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Huidige extractie-instellingen en het menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto en Auto Nexus. Waarden van de privétabel zijn afgeschermd; er is geen model geselecteerd en geen voorkeur verwijderd."><figcaption><p>Huidige extractie-instellingen en het menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto en Auto Nexus. Waarden van de privétabel zijn afgeschermd; er is geen model geselecteerd en geen voorkeur verwijderd.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Het gedeelte Extraction van de instellingen voor Classification and Extraction met het geopende menu AI Model"><figcaption><p>Het menu <strong>AI Model</strong> in de extractie-instellingen.</p></figcaption></figure>
 2.  Vouw **Extraction** uit en zoek de instelling **AI Model**.
 
 
 
 ## AI-modelopties
 
-Het huidige menu biedt **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** en **Auto Nexus**. Dit zijn namen van productniveaus. Beschikbare opties, onderliggende modellen en tokenkosten kunnen veranderen; controleer de informatie in uw huidige omgeving en uw abonnementsvoorwaarden in plaats van te vertrouwen op een historische naam van een providermodel of een vaste prijs.
+Het huidige menu biedt **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** en **Auto Nexus**. Dit zijn namen van productniveaus, geen namen van providermodellen. Beschikbare opties, onderliggende modellen en tokenkosten kunnen veranderen; raadpleeg uw abonnementsvoorwaarden voor de actuele kosten.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-six-model-options-en-20261031.png" alt="Huidige dropdown AI Model met Full, Fast, Nexus, Nexus Flash, Auto en Auto Nexus"><figcaption><p>Detail van de zes extractieniveaus in het huidige ontwikkelmenu. Openen en sluiten van het menu liet de bestaande selectie ongewijzigd.</p></figcaption></figure>
-
-| Optie | Wat u met representatieve documenten controleert |
+| Optie | Wanneer te gebruiken |
 | --- | --- |
-| **Full** | Extractieresultaten bij complexe lay-outs, verwerkingstijd en kosten. |
-| **Fast** | Resultaten en verwerkingstijd bij dagelijkse documenten; de naam is geen garantie voor elk document. |
-| **Nexus** | Vergelijk deze alternatieve optie met dezelfde documentselectie. |
-| **Nexus Flash** | Controleer zowel kwaliteit als latentie op uw werkelijke lay-outs. |
-| **Auto** | Controleer de resultaten en kosten van automatische selectie. |
-| **Auto Nexus** | Controleer de resultaten en kosten van de automatische selectie van Nexus. |
+| **Full** | Complexe lay-outs waarbij de extractiekwaliteit het zwaarst weegt; controleer verwerkingstijd en kosten. |
+| **Fast** | Dagelijkse documenten waarbij snelheid telt; de naam is geen garantie voor elk document. |
+| **Nexus** | Alternatief niveau; vergelijk het met dezelfde documentselectie voordat u wisselt. |
+| **Nexus Flash** | Snellere variant van het Nexus-niveau; controleer zowel kwaliteit als latentie op uw lay-outs. |
+| **Auto** | DocBits kiest automatisch een niveau; controleer de resultaten en kosten. |
+| **Auto Nexus** | Automatische keuze binnen de Nexus-niveaus; controleer de resultaten en kosten. |
+
+De exacte selectieregels van de automatische opties worden hier niet beschreven. Laat vóór een modelwissel dezelfde steekproef van representatieve documenten met elke kandidaat verwerken.
 
 Als het huidige extractiesjabloon geen override heeft, valt de modelinstelling terug op de configuratie van de organisatie. Een niet-ingestelde leveranciersspecifieke waarde betekent niet automatisch Fast. Vergelijk een vaste steekproef voordat u van model wisselt; een modelwissel alleen garandeert geen veldvalidatie, PO-afstemming, goedkeuring of succesvolle export.
 
@@ -61,8 +61,8 @@ Voordat een beheerder een item verwijdert, moet hij het bijbehorende extractiesj
 
 
 
-Na het verwijderen leest de verdere verwerking de geldende organisatieconfiguratie en terugvalwaarden voor dit sjabloon. Andere sjablonen van dezelfde leverancier kunnen eigen overrides behouden. Verwijderen verwerkt historische documenten niet automatisch opnieuw. Voor deze handleiding is geen item verwijderd en is geen daaruit volgende extractie uitgevoerd.
+Na het verwijderen leest de verdere verwerking de geldende organisatieconfiguratie en terugvalwaarden voor dit sjabloon. Andere sjablonen van dezelfde leverancier kunnen eigen overrides behouden. Verwijderen verwerkt historische documenten niet automatisch opnieuw.
 
 ## Instellingen en overrides
 
-Structured Output heeft een eigen organisatie-/sjablooninstelling, los van het modelniveau. Wijzig die onder More options bij het document; bevestiging slaat de override op en start dat document opnieuw. De indicatoren in de instellingenlijst zijn alleen-lezen. Het verwijderen van een voorkeursitem kan meerdere overrides tegelijk weghalen. [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Structured Output is een aparte instelling, los van het modelniveau. Wijzig die onder **More options** bij het document; bevestigen slaat de override op en start dat document opnieuw. De indicatoren in de instellingenlijst zijn alleen-lezen. Het verwijderen van een voorkeursitem kan meerdere overrides tegelijk weghalen. Zie [Structured Output voor tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

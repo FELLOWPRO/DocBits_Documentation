@@ -1,6 +1,6 @@
 # Script
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25.png" alt="Scripts list of a document type with the script cards, their search and filter controls and the New button"><figcaption><p>The Scripts list of a document type.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207.png" alt="Scripts list of a document type with the script cards showing execution order, trigger, version and the Active switch, plus the search, filter and sort controls and the New button"><figcaption><p>The Scripts list of a document type.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits Document Scripts Explained: Automate Custom Logic in Your Document Workflow

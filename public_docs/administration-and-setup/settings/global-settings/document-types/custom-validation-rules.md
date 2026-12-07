@@ -39,7 +39,7 @@ Custom validation rules are switched on **per document type**. There is no organ
 3. Open the **Custom Validation Rules** section and turn the toggle on.
 4. Click **Manage validation rules** to open the rule list.
 
-<figure><img src="../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The rule toggles in the additional settings of a document type"><figcaption><p>The toggles for Manage Layouts, Custom Validation Rules and Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type: Manage Layouts, Custom Validation Rules and Transformation Rules"><figcaption><p>The toggles for Manage Layouts, Custom Validation Rules and Transformation Rules</p></figcaption></figure>
 
 From now on the card of the document type also shows a **Validation Rules** link, and a **Logs** link for the execution logs.
 
@@ -53,7 +53,7 @@ From now on the card of the document type also shows a **Validation Rules** link
 
 **Document Types → (document type) → Validation Rules** lists every rule of the document type.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list.png" alt="Custom validation rule management with configuration names hidden."><figcaption><p>Custom validation rule management with configuration names hidden.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207.png" alt="The Custom Validation Rules list with the Field group level filter, the Import and Export buttons and the open row menu of a rule"><figcaption><p>The rule list: filter by level and state, Import and Export in the toolbar, and the row menu with Edit, Duplicate, Export and Delete.</p></figcaption></figure>
 
 Each card shows the rule's name and description, and the badges for its **level** (Header / Line / Table / Field group), **severity** (Error / Warning), the **field** the error is attached to and its **source**. Use the switch on the right to activate or deactivate a rule, and the **⋮** menu to edit, duplicate, export or delete it. Filter the list by level (**All / Header / Line / Table / Field group**) and by state (**All / Active / Inactive**), or search it. Each card also shows who changed the rule last and when. The switch is saved immediately.
 
@@ -88,7 +88,7 @@ Click **New rule**. The builder has three steps. **Test rule** and **Save** are 
 
 ### Step 1 — Name & scope
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1.png" alt="Step 1 of the validation rule builder for a header field rule"><figcaption><p>Step 1 for a header field rule</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207.png" alt="Step 1 of the validation rule builder with the four rule levels Header field, Table line, Whole table and Field group"><figcaption><p>Step 1 for a header field rule. The four level buttons decide what the rule can see and where the error lands.</p></figcaption></figure>
 
 | Setting                            | What it does                                                                                                                                                                      |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,7 +112,9 @@ Click **New rule**. The builder has three steps. **Test rule** and **Save** are 
 
 **Whole table** rules only offer the **Formula** check; the other checks are not available at this level. For a **Field group** rule, step 1 shows a **Field group** picker (the rule is listed with the badge *Field group · name*).
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Step 1 for a table line rule"><figcaption><p>A table line rule: the table and the column that shows the error</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207.png" alt="Step 1 of a Field group rule with the Field group picker next to the rule name and key"><figcaption><p>Step 1 of a Field group rule: the Field group picker replaces the target field. The picker is empty when no layout has a repeatable group.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207.png" alt="Step 1 for a table line rule with the table name and the column that shows the error"><figcaption><p>A table line rule: the table and the column that shows the error</p></figcaption></figure>
 
 ### Step 2 — Applies when
 
@@ -130,7 +132,7 @@ Conditions are explained in detail — every field, operator and comparison rule
 
 Pick one check. The settings below the cards change with the check you pick.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-required.png" alt="Step 3 with the Required check selected"><figcaption><p>The seven checks. Required needs no further settings</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207.png" alt="Step 3 of the rule builder with the seven checks Required, Formula, Pattern, Range, Compare fields, Allowed values and List of Values"><figcaption><p>The seven checks. Required needs no further settings.</p></figcaption></figure>
 
 #### Required — field must have a value
 
@@ -144,7 +146,7 @@ Use it together with **Applies when** to make a field **conditionally** required
 
 An arithmetic comparison. The expression contains exactly **one** comparison (`==`, `!=`, `>`, `>=`, `<`, `<=`); both sides can use `+ - * /`, numbers, brackets and field references.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula.png" alt="A Formula check"><figcaption><p>A whole-table formula with a tolerance and placeholders in the message</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207.png" alt="A Whole table rule with the Formula check, a tolerance and placeholders in the error message"><figcaption><p>A whole-table formula with a tolerance and placeholders in the message. Whole table rules offer only the Formula check.</p></figcaption></figure>
 
 * Click the chips under the expression to insert functions and field prefixes: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. While you type a field name, a list of matching fields opens.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` work over all rows and are only available at the level **Whole table**. `count()` counts the rows in which the column is filled.
@@ -181,7 +183,7 @@ The value must be a number between **Minimum** and **Maximum** (both included). 
 
 The bounds themselves are typed as plain numbers: an optional sign and digits, with a comma accepted as the decimal separator (`0,5`). Thousands separators, exponents and words are refused when you save, with a hint that the bound is not a number. Fill in at least one bound, because a range without a minimum and a maximum is not saved, and keep the minimum at or below the maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range.png" alt="A Range check"><figcaption><p>Range with a minimum only: quantities must be at least 0.01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207.png" alt="A table line rule with the Range check and a minimum of 0.01"><figcaption><p>Range with a minimum only: quantities must be at least 0.01</p></figcaption></figure>
 
 #### Compare fields — e.g. due date ≥ invoice date
 
@@ -226,9 +228,9 @@ The result is one of three outcomes:
 | **Rule passed**                      | The condition matched and the check passed. Table line rules show the result per row ("4 of 4 checked rows passed"). |
 | **Rule skipped — scope not matched** | The _Applies when_ condition was false for this document, so nothing was checked and no error was raised.            |
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-result.png" alt="Test rule: rule failed"><figcaption><p>The German invoice has no supplier tax ID: the rule fails with the configured message</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207.png" alt="Test rule dialog showing Rule failed with the configured error message"><figcaption><p>The test document has no purchase order number: the rule fails and shows the configured message.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: rule skipped"><figcaption><p>The same rule with the threshold raised to 1000: the invoice (469.18) is not in scope, so the rule is skipped</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207.png" alt="Test rule dialog showing Rule skipped, scope not matched"><figcaption><p>The Applies when condition does not match the test document, so the rule is skipped and no error is raised.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: per-row results"><figcaption><p>A table line rule reports every checked row</p></figcaption></figure>
 

@@ -58,13 +58,15 @@ Transformation rules are switched on **per document type** by an **organisation 
 2. Click the **settings** (gear) icon on the document type card.
 3. Open **Transformation Rules** and turn the toggle on (it is off until you do). Click **Manage transformation rules** to open the list.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>The Transformation Rules toggle in the additional settings of a document type</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207.png" alt="The rule toggles in the additional settings of a document type, including Transformation Rules"><figcaption><p>The Transformation Rules toggle in the additional settings of a document type</p></figcaption></figure>
 
 The card of the document type now shows a **Transformation Rules** link, and a **Logs** link for the execution logs.
 
 ## The rule list
 
 The list shows all rules of the document type, sorted by **priority** and then by name. This is **not** the order in which the rules run: when a document is processed, the scope comes first (see [When rules run](#when-rules-run)); the priority only decides the order inside a scope.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207.png" alt="The Transformation Rules list with rank numbers, scope filters, Export and Import buttons and the open row menu of a rule"><figcaption><p>The rule list: rank, scope chips and filters on top, Export and Import in the toolbar, and the row menu of a rule.</p></figcaption></figure>
 
 ### What a rule card shows
 
@@ -94,11 +96,13 @@ Use the order deliberately when two rules write the same target (see below).
 
 When the import is finished, a result list shows for each rule whether it was **created**, **revived**, **renamed**, **skipped** or **failed**. Use export and import to move rules between document types or environments. Check the imported rules in the live preview before you rely on them.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207.png" alt="The export picker of the Transformation Rules list for choosing the rules to export"><figcaption><p>The export picker: choose the rules that go into the JSON file.</p></figcaption></figure>
+
 ## Create a rule
 
 Click **New rule**. The builder has three steps on the left and a **Live preview** on the right. At the top it summarises the rule in one sentence while you build it.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="The scope cards of the rule builder (header field, table rows, table column and routing; the Field group card is not shown in this older screenshot)."><figcaption><p>The scope cards of the rule builder. In the current version a fifth card, <strong>Field group</strong>, follows after <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207.png" alt="The scope cards of the rule builder: Header field, Table rows, Table column, Field group and Routing"><figcaption><p>The five scope cards of the rule builder: Header field, Table rows, Table column, Field group and Routing.</p></figcaption></figure>
 
 ### Step 1 — What & where
 
@@ -113,6 +117,8 @@ Click **New rule**. The builder has three steps on the left and a **Live preview
 | **Routing**      | an attribute of the document — today the sub-organisation | _sub-organisation_                                  | once per document |
 
 With **Field group**, you also pick the group under **Field group**; the picker is empty when no layout of the document type has a repeatable group. Then enter the **Rule Name** (the **Rule key** is generated from it), pick the **Target field** / **Table name** / **Target column**, and optionally a **Description**. **Log execution** writes one log entry per application — useful while you tune a rule.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207.png" alt="Step 1 of a transformation rule with the Field group scope selected and the Field group picker"><figcaption><p>Step 1 with the Field group scope: pick the group, then the target field inside it.</p></figcaption></figure>
 
 ### Step 2 — When it runs
 
@@ -138,7 +144,7 @@ Two options control how often the rule applies:
 
 In the examples below, `·` marks one space so that leading, trailing and repeated spaces remain visible. Enter a real space in DocBits, not the `·` symbol.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>All steps, grouped by purpose</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207.png" alt="The step menu of the rule builder with all steps grouped by purpose"><figcaption><p>All steps, grouped by purpose</p></figcaption></figure>
 
 | Step               | Settings                                                                                  | Example input → output                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |

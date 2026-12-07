@@ -2,9 +2,9 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/es.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u046-es.png" alt="Resumen de usuarios con nombres y cuentas ocultos."><figcaption><p>Resumen de usuarios con nombres y cuentas ocultos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u046-es.png" alt="Lista de usuarios con nombres y cuentas ocultos."><figcaption><p>Lista de usuarios con nombres y cuentas ocultos.</p></figcaption></figure>
 
-La página de Usuarios permite a los administradores gestionar todas las cuentas de usuario de su organización en DocBits. Aquí puede agregar nuevos usuarios, asignar roles y controlar el acceso.
+La página Usuarios es donde los administradores gestionan a las personas que trabajan en su organización de DocBits: añadir un usuario, conceder o retirar derechos de administrador y desactivar cuentas cuando alguien se va. Ábrala en **Ajustes → Organización y acceso → Usuarios**. Qué documentos puede ver cada persona no se decide aquí, sino con [Grupos y permisos](../groups-and-permissions/README.md).
 
 ## Lista de usuarios
 
@@ -14,27 +14,33 @@ La tabla de usuarios muestra las siguientes columnas:
 |--------|-------------|
 | **Nombre** | El nombre completo del usuario. |
 | **Correo electrónico** | La dirección de correo electrónico del usuario, que se utiliza como identificador de inicio de sesión. |
-| **Último inicio de sesión** | Fecha y hora del inicio de sesión más reciente del usuario. |
-| **ADMINISTRACIÓN** | Casilla que indica si el usuario tiene privilegios de administrador. Los Admin pueden acceder a todos los ajustes y gestionar a otros usuarios. |
-| **Administrador del sistema** | Casilla que indica el único System Admin de la organización: la cuenta que DocBits utiliza para acciones automáticas que ocurren en segundo plano (como las importaciones y exportaciones automatizadas). Un System Admin siempre tiene también privilegios de Admin. Consulte [Privilegios de administrador](admin-privileges.md#admin-vs-system-admin) para conocer la diferencia entre Admin y System Admin. |
-| **Activo** | Casilla que muestra si la cuenta de usuario está actualmente activa. Los usuarios inactivos no pueden iniciar sesión. |
-| **Acciones** | Menú con opciones como editar los datos del usuario, restablecer contraseñas o desactivar la cuenta. |
+| **Última conexión** | Fecha y hora del inicio de sesión más reciente del usuario. La columna no se puede ordenar. |
+| **Admin** | Casilla de los privilegios de administrador. Los Admin pueden acceder a todos los ajustes y gestionar a otros usuarios. Puede marcarla o desmarcarla directamente en la lista; el cambio se guarda **de inmediato**, sin pregunta de confirmación (un mensaje breve lo confirma). |
+| **System Admin** | Casilla que indica el único System Admin de la organización: la cuenta que DocBits utiliza para acciones automáticas en segundo plano (como las importaciones y exportaciones automatizadas). Un System Admin siempre tiene también privilegios de Admin. Solo lectura en la lista. Consulte [Privilegios de administrador](admin-privileges.md#administrador-y-administrador-del-sistema) para conocer la diferencia entre Admin y System Admin. |
+| **Activo** | Muestra si la cuenta de usuario está actualmente activa (solo lectura en la lista). Los usuarios inactivos no pueden iniciar sesión. Cámbielo con **Cuenta activa** en el diálogo de edición. |
+| **Acciones** | Menú de fila con **Editar** y **Eliminar**. Al hacer clic en una fila se abre la página de detalle del usuario, que también ofrece **Reenviar correo electrónico para establecer la contraseña**. Consulte [Modificar los detalles del usuario](modifying-user-details.md). |
 
-Utilice la barra de **Búsqueda** en la parte superior para encontrar rápidamente usuarios por nombre o ID.
+Utilice la barra de **Buscar** en la parte superior para encontrar usuarios por nombre, apellido o dirección de correo electrónico (no por ID). La lista se actualiza tras una breve pausa al escribir, o de inmediato al pulsar Intro. Las demás columnas se pueden ordenar haciendo clic en el encabezado y reordenar arrastrando; DocBits recuerda el orden en su navegador. La lista no tiene paginación.
 
-## Análisis de inicios de sesión
+## Historial de inicios de sesión
 
-Haga clic en **Análisis de inicios de sesión** para ver los datos de actividad de inicio de sesión de toda su organización, incluidos la frecuencia y los patrones de inicio de sesión. Consulte [Análisis de inicios de sesión](login-analytics.md) para ver el desglose completo.
+La propia página Usuarios solo muestra la fecha del último inicio de sesión. Para ver el historial completo de inicios de sesión correctos y fallidos, abra **Ajustes → Sistema y administración → Activity & Audit** y elija la pestaña **Sign-ins**. Consulte [Inicios de sesión (Activity & Audit)](login-analytics.md).
 
 ## Agregar un nuevo usuario
 
 1. Haga clic en el botón **Agregar usuario** en la esquina superior derecha.
-2. Complete la información requerida:
-   * **Nombre de usuario**: Un nombre único para el usuario.
-   * **Nombre** y **Apellidos**: El nombre completo del usuario.
-   * **Dirección de correo electrónico**: Se utiliza para iniciar sesión y recibir notificaciones.
-   * **Contraseña**: Debe cumplir con las políticas de seguridad de su organización.
-   * **Rol de usuario**: Asigne el rol adecuado (Standard User, Admin o System Admin).
-3. Haga clic en **Guardar** para crear la cuenta de usuario. El nuevo usuario recibirá una notificación por correo electrónico con sus datos de inicio de sesión y un enlace para establecer su primera contraseña en la página Establecer contraseña. Consulte [Obtener acceso e iniciar sesión](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#primera-contrasena-para-cuentas-creadas-por-el-administrador).
+2. Complete el diálogo:
+   * **Nombre** y **Apellido**: el nombre completo del usuario. El apellido es obligatorio.
+   * **Correo electrónico**: se utiliza como identificador de inicio de sesión y para las notificaciones. Debe ser una dirección de correo válida y no se puede cambiar después. Si la dirección ya está en uso, DocBits muestra un error.
+   * **Admin** y **System Admin**: marque **Admin** para conceder derechos de administrador. Deje ambas casillas sin marcar para un usuario estándar. Al marcar **System Admin** también se conceden derechos de Admin.
+3. Haga clic en **Guardar** para crear la cuenta de usuario. El nuevo usuario recibe un correo electrónico con un enlace para establecer la primera contraseña en la página Establecer contraseña. Si el correo no llega, abra el usuario y use **Reenviar correo electrónico para establecer la contraseña**. Consulte [Obtener acceso e iniciar sesión](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#primera-contrasena-para-cuentas-creadas-por-el-administrador).
 
-> **Nota:** El rol de **Administrador del sistema** solo se puede elegir al crear un usuario; no se puede agregar ni quitar más adelante. Cada organización puede tener un único System Admin, y al elegirlo se otorgan automáticamente también los derechos de Admin. Consulte [Privilegios de administrador](admin-privileges.md#admin-vs-system-admin) para saber cuándo conviene usarlo.
+No hay un campo para el nombre de usuario ni para la contraseña: el usuario inicia sesión con la dirección de correo electrónico y establece la contraseña mediante el enlace del correo.
+
+> **Nota:** Cada organización puede tener un único System Admin, y al elegirlo se conceden automáticamente también los derechos de Admin. También puede establecerlo o quitarlo más adelante en el diálogo **Editar usuario**, pero no para su propia cuenta. Consulte [Privilegios de administrador](admin-privileges.md#administrador-y-administrador-del-sistema) para saber cuándo conviene usarlo.
+
+## Próximos pasos
+
+* Cambiar o eliminar un usuario: [Modificar los detalles del usuario](modifying-user-details.md).
+* Decidir qué puede ver y hacer el usuario: [Grupos y permisos](../groups-and-permissions/README.md).
+* Entender los roles: [Privilegios de administrador](admin-privileges.md).

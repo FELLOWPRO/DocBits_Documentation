@@ -4,6 +4,13 @@
 
 Los diseños de proveedores definen formularios para proveedores y personal interno. No modifican la factura impresa ni entrenan su extracción. Necesita acceso de administrador y requisitos acordados para cada destinatario.
 
+En resumen: use el diseño de proveedores para decidir qué campos rellena un proveedor durante el registro y qué campos ve su propio personal en el registro del proveedor, y para marcar cada campo como **Obligatorio**, **Solo lectura** u **Oculto**.
+
+Dos ejemplos:
+
+* **Hacer obligatorio un campo.** Para que cada proveedor nuevo indique un número de identificación fiscal, abra el campo en **Campos de proveedores**, active **Obligatorio** y colóquelo en el diseño de **Usuario proveedor**.
+* **Mantener un campo interno.** Para guardar un valor que solo debe ver su personal, como una observación interna, añada el campo al diseño de **Gestión de proveedores** y no lo incluya en el diseño de **Usuario proveedor**, o márquelo como **Oculto** allí.
+
 ## Elegir el destinatario
 
 1. Abra **Configuración → Configuración de proveedores → Diseño de proveedores**.

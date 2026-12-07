@@ -6,13 +6,13 @@ La Configuración de Búsqueda de Texto Completo define qué indexa DocBits y c�
 
 ## Requisitos previos
 
-El módulo Fulltext Search debe estar activado en **Settings → Module → Dashboards & Analytics → Full text search**. Si el módulo no está habilitado, el diálogo ofrece tres acciones:
+El módulo Fulltext Search debe estar activado en **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. Si el módulo no está habilitado, el diálogo ofrece tres acciones:
 
 * **Help (?)** — Abre la documentación de Fulltext Search en una pestaña nueva antes de cambiar cualquier ajuste.
 * **Go to Modules** — Abre los ajustes del módulo Dashboards & Analytics para revisar la configuración.
 * **Enable Now** — Abre el diálogo de suscripción. Revise y confirme ese diálogo antes de que el módulo se habilite; hacer clic solo en este botón no lo habilita.
 
-La propia página de configuración está disponible una vez que el módulo está activo.
+La propia página de configuración está disponible una vez que el módulo está activo. La encontrará en **Ajustes → Sistema y administración**, como **Fulltext Search Settings**, debajo de **System Licenses**.
 
 ## Disposición de la página
 
@@ -27,7 +27,7 @@ La pestaña Documents cubre todo lo relacionado con la indexación de documentos
 * **Reindex actions** — inicie una reindexación completa o incremental. Mientras se ejecuta una reindexación, verá el progreso en vivo (documentos por minuto, tiempo estimado), el estado actual del flujo y el último fallo (si lo hay).
 * **Sync diagnostics** — diagnóstico a petición para los casos en que el índice parece estar desincronizado con el almacén de documentos subyacente.
 
-<mark>La reindexación no es destructiva: la búsqueda existente sigue funcionando mientras se reconstruye el nuevo índice.</mark>
+La reindexación no es destructiva: la búsqueda existente sigue funcionando mientras se reconstruye el nuevo índice.
 
 ### Pestaña ERP
 

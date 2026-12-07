@@ -34,7 +34,7 @@ Los campos dinámicos se sustituyen por los datos del documento cuando se envía
 
 ## **Enviar un correo electrónico de prueba**
 
-Haga clic en **Send Test** en el editor, introduzca una dirección en **Receiver Email** y haga clic en **Send**. DocBits envía una vista previa de la plantilla para que pueda comprobar el diseño y verificar que los campos dinámicos se resuelven correctamente antes de guardar.
+Haga clic en **Send Test** en el editor, introduzca una dirección en **Receiver Email** y haga clic en **Send**. DocBits envía una vista previa de la plantilla para que pueda comprobar el diseño y verificar que los campos dinámicos se resuelven correctamente antes de enviarla a los destinatarios.
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-es.png" alt="Cuadro de diálogo Send Test"><figcaption><p>El cuadro de diálogo Send Test</p></figcaption></figure>
 

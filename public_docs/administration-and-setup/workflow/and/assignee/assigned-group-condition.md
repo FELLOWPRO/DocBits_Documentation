@@ -44,7 +44,7 @@ La tarjeta de flujo de trabajo "Assigned Group Condition" es esencial para gesti
 
 **Cuándo utilizar:** Aplique la misma regla a dos equipos de revisión.
 
-**Configuración:** Seleccione uno de los grupos configurados `Demo Finance` y `Demo Procurement`.
+**Configuración:** Seleccione **IS** y los grupos configurados `Demo Finance` y `Demo Procurement`.
 
 **Resultado esperado y contraejemplo:** Se aprueba un documento asignado a cualquiera de los grupos seleccionados. Un documento asignado únicamente a `Demo Support` falla.
 

@@ -1,8 +1,21 @@
 # Registro de actividad
 
-<figure><img src="../../../.gitbook/assets/prior-t011-es.png" alt="Filtros del registro de actividad; los registros están ocultos."><figcaption><p>Filtros del registro de actividad; los registros están ocultos.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-815-activity-logs-service-es-20261031.png" alt="Registro de actividad en la interfaz española: las columnas son Marca de tiempo, Gravedad, Servicio y Mensaje. Servicio identifica el servicio que genera el registro y coincide con el filtro Servicio. Las entradas y los metadatos de exportación quedan fuera de esta vista."><figcaption><p>Registro de actividad en la interfaz española: las columnas son Marca de tiempo, Gravedad, Servicio y Mensaje. Servicio identifica el servicio que genera el registro y coincide con el filtro Servicio. Las entradas y los metadatos de exportación quedan fuera de esta vista.</p></figcaption></figure>
 
 El registro de actividad ofrece una vista en tiempo real de los eventos del sistema en todos los servicios de DocBits. Utilícelo para supervisar la actividad de procesamiento, solucionar errores y auditar el comportamiento del sistema.
+Preguntas típicas a las que responde: ¿por qué falló la importación o exportación de un documento? ¿Qué servicio informó de un error y cuándo?
+
+Ábralo desde **Ajustes → Sistema y administración → Registro de actividad**. La página está disponible para los administradores.
+
+## Páginas relacionadas
+
+| Página | Qué muestra |
+|------|---------------|
+| [Analytics](analytics.md) | Gráficos y métricas del sistema, a los que se llega desde el banner de esta página. |
+| [Access Audit](access-audit.md) | Quién accedió a qué y cuándo. |
+| [Gestión de Tareas](task-management.md) | Tareas programadas en segundo plano y sus horas de ejecución. |
+| [Sincronización de datos](data-synchronization.md) | Cuándo se sincronizaron por última vez los datos maestros. |
+| [Fulltext Search Settings](fulltext-search-settings.md) | Qué indexa DocBits para la búsqueda. |
 
 ## Banner de análisis
 
@@ -18,8 +31,6 @@ En la parte superior de la página, un banner enlaza con el **Panel de análisis
 | **Search logs** | Búsqueda de texto libre en los mensajes de registro. |
 
 ## Tabla de registros
-
-<figure><img src="../../../.gitbook/assets/dbdc-815-activity-logs-service-es-20261031.png" alt="Registro de actividad en la interfaz española: las columnas son Marca de tiempo, Gravedad, Servicio y Mensaje. Servicio identifica el servicio que genera el registro y coincide con el filtro Servicio. Las entradas y los metadatos de exportación quedan fuera de esta vista."><figcaption><p>Registro de actividad en la interfaz española: las columnas son Marca de tiempo, Gravedad, Servicio y Mensaje. Servicio identifica el servicio que genera el registro y coincide con el filtro Servicio. Las entradas y los metadatos de exportación quedan fuera de esta vista.</p></figcaption></figure>
 
 | Columna | Descripción |
 |--------|-------------|
@@ -44,5 +55,5 @@ Seleccione el icono de copiar en la esquina inferior derecha de **Detalles del r
 |--------|-------------|
 | **Auto-refresh** | Actívelo para actualizar automáticamente la vista de registros a intervalos regulares. |
 | **Refresh Now** | Actualiza manualmente los datos de registro. |
-| **Export JSON** | Exporta los registros filtrados actuales como archivo JSON. |
-| **Download Logs** | Descarga los datos de registro completos. |
+| **Export JSON** | Exporta los registros filtrados actuales como archivo JSON. Establezca primero los filtros para exportar solo lo que necesita. |
+| **Download Logs** | Descarga los datos de registro completos, independientemente de los filtros. |

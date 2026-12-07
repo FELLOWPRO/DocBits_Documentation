@@ -7,7 +7,7 @@ Utilice esta vista cuando falte un proveedor, pedido u otro registro maestro. Mu
 ## Paso a paso
 
 1. Confirme organización, suborganización pertinente y empresa de origen del ERP.
-2. Abra **Configuración → Registro de actividad → Sincronización de datos**. Las versiones anteriores la sitúan en la configuración de registros.
+2. Abra la página **Sincronización de datos** (`/settings/data-sync-settings`). Está disponible para los administradores.
 3. Localice el tipo en **Data Type** y lea **Last Synchronization Time** con su formato de fecha. Las actualizaciones más recientes aparecen primero.
 4. Compare la fecha con el cambio esperado en origen. Una actualización reciente de proveedores no demuestra que los pedidos estén actualizados.
 5. Busque el identificador que falta en los datos maestros o pedidos. Compare empresa, número de proveedor/pedido e identificadores de línea con el origen.

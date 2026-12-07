@@ -1,13 +1,14 @@
 # Solución de problemas habituales
 
-Estos son los pasos de resolución de problemas para los incidentes habituales al integrar DocBits con un Identity Service Provider (IdP) u otros servicios:
+| Síntoma | Causa probable y qué hacer |
+| --- | --- |
+| **Configurar** no guarda el proveedor de identidad. | No se seleccionó ningún archivo de metadatos. Seleccione primero el XML del proveedor de identidad con **Importar**; un ID de inquilino por sí solo no basta. |
+| La configuración se acepta pero el inicio de sesión falla. | Puede que haya cargado los metadatos del proveedor de servicios de DocBits en lugar de los del proveedor de identidad. Exporte el XML de su proveedor de identidad e importe ese archivo. |
+| El proveedor de identidad rechaza la solicitud. | Compare el ID de entidad, la URL SSO (URL del assertion consumer) y la URL SLO del proveedor de identidad con los valores de **Configuración del proveedor de servicios SSO**. Cada dirección debe estar completa, con esquema, host y ruta. |
+| El inicio de sesión funciona, pero el usuario acaba en la organización equivocada o tiene un acceso incorrecto. | Compruebe que el correo electrónico del usuario en el proveedor de identidad coincide con el usuario de DocBits y compruebe la asignación del usuario en el proveedor de identidad. |
+| El SSO funcionaba y dejó de funcionar. | Puede que el certificado o los metadatos del proveedor de identidad hayan caducado o se hayan renovado. Exporte los metadatos actuales e impórtelos de nuevo. |
+| El cierre de sesión no finaliza la sesión en otras aplicaciones. | El cierre de sesión único (Single Log-Out) solo funciona cuando el proveedor de identidad y DocBits lo admiten y lo han configurado. |
 
-* **Verifique la configuración:** asegúrese de que los ajustes de integración en DocBits estén configurados correctamente y coincidan con los requisitos de su Identity Service Provider. En particular, compruebe la SSO URL, el Entity ID y los certificados.
-* **Supervise los registros:** supervise los registros tanto en DocBits como en el Identity Service Provider para identificar mensajes de error o advertencias. Estos registros pueden dar pistas sobre dónde se encuentra el problema.
-* **Verifique las conexiones de red:** asegúrese de que no haya problemas de red que puedan afectar a la comunicación entre DocBits y su Identity Service Provider. Compruebe la configuración del firewall, las configuraciones de DNS y las reglas de acceso a la red.
-* **Pruebe los procesos de SSO:** realice inicios de sesión de prueba mediante Single Sign-On (SSO) para asegurarse de que los usuarios se autentican correctamente y son redirigidos a DocBits. Anote cualquier mensaje de error o problema de redirección.
-* **Compruebe los permisos:** asegúrese de que los usuarios de DocBits tengan los permisos necesarios para acceder a las funciones o recursos correspondientes. Revise la asignación de grupos y roles.
-* **Actualice los certificados:** asegúrese de que los certificados SAML y los metadatos estén actualizados en ambos lados. Si un certificado ha caducado, debe actualizarlo y volver a probar la integración.
-* **Póngase en contacto con el soporte:** si no puede identificar la causa del problema, póngase en contacto con el soporte de DocBits o con su proveedor de identidad. Pueden ayudarle a resolver el problema y ofrecerle orientación específica para su configuración.
+Si no encuentra la causa, mantenga su sesión de administrador, anote la hora del inicio de sesión fallido y el usuario, y póngase en contacto con el soporte de DocBits o con el administrador de su proveedor de identidad.
 
-Si sigue estos pasos de resolución de problemas, podrá identificar y resolver rápidamente los problemas más comunes durante la integración entre DocBits y su identity service provider.
+Consulte [Configurar el inicio de sesión único (SSO)](configuring-single-sign-on-sso/README.md) para las guías de configuración.

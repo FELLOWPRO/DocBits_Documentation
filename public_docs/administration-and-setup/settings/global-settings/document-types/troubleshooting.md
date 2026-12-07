@@ -4,122 +4,15 @@
 Tutorial de tickets de soporte de DocBits: informa errores, adjunta archivos y obtén ayuda más rápido
 {% endembed %}
 
-## La solución de problemas de la configuración de los tipos de documento en DocBits puede resultar compleja, ya que diversos factores pueden afectar al reconocimiento y la extracción de datos.&#x20;
+Situaciones habituales al configurar tipos de documento. Las páginas de ajustes mencionadas en la tabla explican cada área en detalle.
 
-### A continuación se ofrecen algunos consejos generales de solución de problemas que pueden ayudar a identificar y resolver incidencias habituales:
-
-### Comprobar la configuración del diseño&#x20;
-
-**Comprobar la coherencia:**&#x20;
-
-* Asegúrate de que todos los documentos del tipo tengan un diseño coherente. Las variaciones en el diseño pueden afectar al reconocimiento.
-
-**Comprobar zonas y áreas:**&#x20;
-
-* Comprueba que las zonas y áreas definidas estén posicionadas correctamente y cubran la información relevante.
-
-**Actualizar las plantillas:**&#x20;
-
-* Si el diseño de los documentos cambia, actualiza las plantillas en consecuencia.
-
-### Comprobar las definiciones de los campos y los metadatos&#x20;
-
-**Nombres de campo y tipos de datos:**&#x20;
-
-* Asegúrate de que los nombres de los campos sean correctos y de que los tipos de datos estén definidos adecuadamente.
-
-**Pautas de formato:**&#x20;
-
-* Comprueba que las pautas de formato de los campos sean correctas y coincidan con los datos reales.
-
-**Comprobar los campos obligatorios:**&#x20;
-
-* Asegúrate de que todos los campos obligatorios se reconozcan y se rellenen correctamente.
-
-### Ajustar los patrones de regex y las reglas de extracción&#x20;
-
-**Probar los patrones de regex:**&#x20;
-
-* Utiliza una herramienta de regex para probar los patrones y asegurarte de que capturen correctamente los datos deseados.
-
-**Aumentar la especificidad:**&#x20;
-
-* Ajusta los patrones de regex para que sean más específicos y evitar interpretaciones erróneas.
-
-**Comprobar los puntos de anclaje:**&#x20;
-
-* Asegúrate de que los puntos de anclaje para la extracción de datos estén configurados correctamente. Si el patrón no funciona correctamente, comprueba si es necesario tener en cuenta caracteres especiales o formatos diferentes.
-
-### Ajustar las reglas de validación&#x20;
-
-**Analizar los mensajes de error:**&#x20;
-
-* Examina los mensajes de error y los archivos de registro en busca de indicios de validaciones incorrectas.
-
-**Refinar las reglas:**&#x20;
-
-* Ajusta las reglas de validación para hacerlas más flexibles o más estrictas si es necesario.
-
-**Validación de varios pasos:**&#x20;
-
-* Implementa pasos de validación adicionales para mejorar la calidad de los datos.
-
-### Mejorar los datos de entrenamiento y los modelos&#x20;
-
-**Recopilar datos representativos:**&#x20;
-
-* Asegúrate de que los datos de entrenamiento abarquen una amplia variedad de ejemplos que reflejen todas las variaciones posibles.
-
-**Reentrenar los modelos:**&#x20;
-
-* Reentrena los modelos con regularidad, especialmente cuando se añadan nuevas variantes de documentos.
-
-**Bucles de retroalimentación:**&#x20;
-
-* Utiliza bucles de retroalimentación para mejorar continuamente los modelos.
-
-### Revisar los flujos de trabajo de automatización &#x20;
-
-**Revisar los pasos del flujo de trabajo:**&#x20;
-
-* Revisa cada paso del flujo de trabajo para asegurarte de que los datos se procesen y se enruten correctamente.
-
-**Analizar los registros:**&#x20;
-
-* Analiza los registros del flujo de trabajo para identificar y resolver las fuentes de error.
-
-**Recopilar comentarios de los usuarios:**&#x20;
-
-* Pregunta a los usuarios sobre sus experiencias e incidencias con los flujos de trabajo para identificar posibles puntos débiles.
-
-### Revisar los derechos de los usuarios y el control de acceso&#x20;
-
-**Revisar los derechos de acceso:**&#x20;
-
-* Asegúrate de que los usuarios adecuados tengan acceso a los tipos de documento y campos relevantes.
-
-**Realizar un seguimiento de los cambios:**&#x20;
-
-* Comprueba si cambios recientes en los derechos de acceso pueden haber afectado al procesamiento de documentos.
-
-**Revisión periódica:**&#x20;
-
-* Realiza revisiones periódicas de los derechos de acceso para asegurarte de que todo esté configurado correctamente.
-
-### Consejos generales de solución de problemas&#x20;
-
-**Consultar la documentación:**&#x20;
-
-* Utiliza la documentación del sistema DocBits y los recursos de soporte para encontrar soluciones a los problemas.
-
-**Proporcionar formación:**&#x20;
-
-* Asegúrate de que todos los usuarios estén adecuadamente formados para evitar errores habituales.
-
-**Actualizaciones y parches:**&#x20;
-
-* Mantén el sistema actualizado aplicando con regularidad actualizaciones y parches que contengan correcciones de errores y mejoras.
-
-
-
-La solución de problemas de la configuración de los tipos de documento requiere un enfoque sistemático y una revisión cuidadosa de todos los aspectos de la configuración. Aplicando los consejos anteriores, puedes identificar y corregir problemas habituales para mejorar la precisión y la eficiencia del procesamiento de documentos en DocBits.
+| Síntoma | Qué comprobar |
+| --- | --- |
+| Un tipo de documento no procesa documentos. | Abra **Ajustes → Procesamiento de documentos → Tipos de documento** y compruebe que el interruptor **Activar** de su tarjeta esté activado. Un tipo personalizado recién creado permanece inactivo hasta que lo active. El interruptor **Extracción** solo selecciona el modo de extracción (Flex o Fix); no activa ni desactiva el tipo. Consulte [Activar o desactivar un tipo de documento](activation.md). |
+| Falta un enlace como Reglas de validación, Reglas de transformación, Scripts o E-Doc en la tarjeta. | **Diseños**, **Campos**, **Tablas**, **Entrenamiento de modelos** y **Subtipos de documento** siempre se muestran. Reglas de validación, Reglas de transformación, Scripts, E-Doc y Registros solo aparecen cuando la función correspondiente está activada para el tipo o para la organización. Las reglas de validación personalizadas se activan por tipo de documento bajo el icono de engranaje. Consulte [Tipos de documento](README.md). |
+| Un campo no se extrae o se extrae de forma incorrecta. | Compruebe el campo en **Campos** (grupo, nombre técnico, umbrales de OCR y de Match Score). Si el campo se captura mal en el documento de muestra, la causa está en los ajustes del campo o en el modelo entrenado, no en el diseño. Consulte [Campos](fields/README.md) y [Entrenamiento de modelos](model-training/README.md). |
+| Falta un campo o una columna en la pantalla de validación. | Compruebe que el campo esté colocado en el diseño (Layout Builder, pestaña **Campos**, filtro **No usado**) y que no esté configurado como oculto. Consulte la [solución de problemas del Layout Manager](layout-manager/troubleshooting.md). |
+| Una columna de tabla nueva o modificada no aparece en los documentos existentes. | Los cambios de columnas se aplican a los documentos que se cargan o se reinician después del cambio. Reinicie el documento. Consulte [Columnas de tabla](table-columns/README.md). |
+| Los documentos se bloquean por la validación o desaparecieron las comprobaciones de importe integradas. | Mientras las reglas de validación personalizadas estén activadas para un tipo, las comprobaciones de importe integradas se sustituyen por sus reglas. Vuelva a crear las comprobaciones que necesite o revise los registros de reglas. Consulte [Reglas de validación personalizadas](custom-validation-rules.md). |
+| Un valor es incorrecto tras la extracción. | Las reglas de transformación corrigen los valores después de la extracción y antes de la validación. Compruebe el orden de las reglas y los registros de reglas. Consulte [Reglas de transformación](transformation-rules/README.md). |
+| Apareció un tipo de prueba en la lista. | **Siguiente** en el diálogo de creación guarda el nuevo tipo de inmediato. Evite nombres de prueba en una organización de producción; un tipo personalizado se puede eliminar con el icono de la papelera de su tarjeta (se eliminan sus campos, grupos, tablas y reglas, pero no los documentos existentes); los tipos predeterminados no se pueden eliminar. Consulte [Añadir y editar tipos de documento](adding-editing-document-types.md). |

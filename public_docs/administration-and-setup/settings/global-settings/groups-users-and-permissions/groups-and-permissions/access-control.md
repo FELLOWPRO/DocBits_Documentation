@@ -4,10 +4,10 @@
 
 El Control de Acceso define, para un único **grupo** (rol), exactamente qué pueden hacer sus miembros — tanto a **nivel de tipo de documento** (qué tipos de documento ven y qué acciones pueden realizar) como a **nivel de campo** (qué campos individuales pueden leer o editar).
 
-Los permisos siempre se evalúan **por grupo**. Un usuario hereda los permisos de cada grupo al que pertenece.
+Los permisos siempre se evalúan **por grupo**. Un usuario hereda los permisos de cada grupo al que pertenece; si varios grupos establecen niveles distintos para la misma acción, se aplica el permiso **más alto**.
 
 {% hint style="info" %}
-El Control de Acceso solo se aplica cuando el sistema de **Grupos y Permisos** está activado (consulte [Activar Permisos](activating-permissions.md)). **Los administradores siempre omiten el Control de Acceso** y pueden ver y hacer todo, independientemente de la configuración de esta página.
+El Control de Acceso solo se aplica cuando el sistema de **Grupos y Permisos** está activado (consulte [Activar Permisos](activating-permissions.md)). **Los administradores siempre omiten el Control de Acceso** y pueden ver y hacer todo, independientemente de la configuración de esta página. Si un usuario no puede ver o hacer algo que debería, consulte [Solución de problemas](troubleshooting.md).
 {% endhint %}
 
 Cada grupo puede configurarse para:
@@ -18,19 +18,13 @@ Cada grupo puede configurarse para:
 
 ## Activación
 
-1. Vaya a **Settings**.
-2. Seleccione **Document Processing**.
-3. Seleccione **Módulo.**
-4. Active el **Control de Acceso** habilitando el control deslizante.
-
-<figure><img src="../../../../../.gitbook/assets/Access-Control3_es.png" alt=""><figcaption></figcaption></figure>
+El Control de Acceso forma parte del sistema de Grupos y Permisos. Actívelo con el interruptor **Activar/desactivar grupos y permisos** situado en la parte superior de **Ajustes → Organización y acceso → Grupos y Permisos**. No existe un segundo interruptor para ello. Consulte [Activar permisos](activating-permissions.md).
 
 ## Abrir el Control de Acceso de un grupo
 
-1. Vaya a **Settings**.
-2. En **Organization & Access**, seleccione **Grupos y Permisos**.
-3. Para gestionar los permisos de un grupo (por ejemplo, PROCUREMENT\_DIRECTOR), haga clic en los tres puntos del lado derecho.
-4. Seleccione **Gestionar Control de Acceso**.
+1. Abra **Ajustes → Organización y acceso → Grupos y Permisos**.
+2. En el navegador de grupos, abra el menú **⋮** del grupo que desea configurar, por ejemplo PROCUREMENT\_DIRECTOR.
+3. Seleccione **Gestionar Control de Acceso**.
 
 <figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Abrir el menú de fila de un grupo y elegir Gestionar Control de Acceso"><figcaption><p>En la página «Grupos y Permisos», abra el menú <strong>⋮</strong> de un grupo y elija <strong>Gestionar Control de Acceso</strong>.</p></figcaption></figure>
 
@@ -43,11 +37,17 @@ Cuando un usuario intenta hacer algo con un documento, DocBits comprueba, en ord
 3. **¿Qué ámbito de acceso está establecido para la acción?** (por ejemplo, *Editar = Owner*). El ámbito se compara con la relación del usuario con *este documento concreto*: ¿es el propietario, el asignado, ambos o ninguno?
 4. **¿Qué permiso de campo se aplica?** Incluso cuando un usuario puede abrir un documento, ciertos campos pueden seguir ocultos o bloqueados.
 
+## La página Control de Acceso
+
+La página muestra el nombre del grupo como encabezado, una flecha de vuelta a **Grupos y Permisos** y un botón **Guardar** para la matriz.
+
 ## Permisos a nivel de tipo de documento
 
 Cada fila de la matriz es un tipo de documento (Invoice, Credit Note, Purchase Order, …).
 
-La primera columna es un interruptor **Habilitado / Deshabilitado**. Deshabilítelo y el grupo no podrá usar ese tipo de documento en absoluto — desaparece de su panel. Habilítelo y las siete columnas de acción se vuelven editables.
+La columna **Acceso** muestra una insignia, **ENABLED** o **Disabled**, en la que se hace clic para cambiarla. Si la deshabilita, el grupo no podrá usar ese tipo de documento en absoluto — desaparece de su panel y la fila se muestra atenuada. Si la habilita, las siete columnas de acción se vuelven editables. Los tipos de documento nuevos o aún no configurados empiezan como Disabled con **No Access**. Cada encabezado de columna tiene un tooltip (i) que explica la acción.
+
+La última fila, **Sin clasificar**, abarca los documentos que todavía no tienen tipo de documento. Siempre está habilitada, ofrece solo **Everyone** y **Owner** (por defecto **Owner**) y no tiene columnas de aprobación.
 
 | Acción | Determina si el grupo puede… |
 |--------|------------------------------|
@@ -83,7 +83,7 @@ Cada columna de acción es un desplegable. El valor que elija responde a la preg
 
 Aprobar un documento desencadena **dos acciones** internamente: DocBits primero **guarda** el documento y luego lo pasa al estado aprobado. El paso de guardado necesita el permiso **Edit**, por lo que ambos permisos están vinculados.
 
-Un usuario al que solo se le concede **Primera Aprobación** o **Segunda Aprobación** — pero *no* **Edit** — se encuentra con un error de permisos en el paso de guardado y no puede aprobar el documento.
+Un usuario al que solo se le concede **Primera Aprobación** o **Segunda Aprobación** — pero *no* **Edit** — puede encontrarse con un error de permisos en el paso de guardado y no poder aprobar el documento.
 
 {% hint style="warning" %}
 Siempre que conceda **Primera Aprobación** o **Segunda Aprobación**, conceda también **Edit** (y **View**) para el mismo tipo de documento. Un permiso de aprobación por sí solo no es suficiente.
@@ -91,13 +91,13 @@ Siempre que conceda **Primera Aprobación** o **Segunda Aprobación**, conceda t
 
 ## Permisos a nivel de campo
 
-Haga clic en una fila de tipo de documento para abrir el panel **Permisos de Campo** debajo. Los campos están organizados en pestañas (por ejemplo, *Table Columns*, *Detalles de la factura*, *Detalles de pago*, *Tasas e importes*). Cada campo tiene su propio nivel de acceso:
+Haga clic en el nombre de un tipo de documento habilitado para abrir el panel **Permisos de Campo** debajo. El panel tiene su propio botón **Guardar** y un botón **Cerrar**; el **Guardar** de la parte superior de la página guarda solo la matriz de arriba, así que guarde ambos si ha cambiado ambos. Los campos tienen por defecto **Lectura/Escritura**. Los campos están organizados en pestañas (por ejemplo, *Table Columns*, *Detalles de la factura*, *Detalles de pago*, *Tasas e importes*). Cada campo tiene su propio nivel de acceso:
 
 | Nivel | Efecto en el campo |
 |-------|--------------------|
 | **Lectura/Escritura** | El campo es visible **y** editable. |
 | **Read Only** | El campo es visible pero **no se puede editar** (atenuado). |
-| **Aprobación** | El campo puede editarse, pero el cambio debe pasar por un **flujo de aprobación** antes de aplicarse. |
+| **Aprobación** | El campo está marcado como sujeto a aprobación. |
 | **Sin acceso** | El campo está **completamente oculto** — el usuario nunca lo ve. |
 
 {% hint style="info" %}
@@ -114,7 +114,7 @@ Suponga que crea un grupo **AP_CLERK** para sus administrativos de cuentas por p
 
 | Acción | Ámbito |
 |--------|--------|
-| Habilitado | ✅ Sí |
+| Habilitado | Sí |
 | Listar | Everyone |
 | Ver | Everyone |
 | Editar | Owner & Assignee |
@@ -135,21 +135,21 @@ Ahora siga un documento concreto — la factura **INV-4711**, que **Maria cargó
 
 **Maria (propietaria *y* asignada de INV-4711):**
 
-* ✅ Ve INV-4711 en la lista del panel *(Listar = Everyone)*.
-* ✅ La abre *(Ver = Everyone)*.
-* ✅ Edita el nombre del proveedor y las líneas *(Editar = Owner & Assignee — es la propietaria)*.
-* 🔒 Ve `TOTAL_AMOUNT`, pero el campo está atenuado y no puede cambiarlo *(Solo lectura)*.
-* 🚫 Nunca ve el campo `CUSTOMER_DISCOUNT` *(Sin acceso)*.
-* 🚫 El botón **Delete** está oculto *(Eliminar = No Access — nadie en el grupo puede eliminar)*.
-* ✅ Puede otorgar la **primera aprobación** *(Primera Aprobación = Assignee — es la asignada)*.
+* Ve INV-4711 en la lista del panel *(Listar = Everyone)*.
+* La abre *(Ver = Everyone)*.
+* Edita el nombre del proveedor y las líneas *(Editar = Owner & Assignee — es la propietaria)*.
+* Ve `TOTAL_AMOUNT`, pero el campo está atenuado y no puede cambiarlo *(Solo lectura)*.
+* Nunca ve el campo `CUSTOMER_DISCOUNT` *(Sin acceso)*.
+* El botón **Delete** está oculto *(Eliminar = No Access — nadie en el grupo puede eliminar)*.
+* Puede otorgar la **primera aprobación** *(Primera Aprobación = Assignee — es la asignada)*.
 
 **Tom (mismo grupo, pero *no* cargó INV-4711 y *no* le está asignada):**
 
-* ✅ La ve en la lista y ✅ la abre *(Listar y Ver = Everyone)*.
-* 🚫 No puede editar nada — el documento se abre en **solo lectura** *(Editar = Owner & Assignee — Tom no es ninguno)*.
-* 🔒 / 🚫 Ve exactamente la misma visibilidad de campos que Maria: `TOTAL_AMOUNT` bloqueado, `CUSTOMER_DISCOUNT` oculto *(las reglas de campo se aplican a todo el grupo)*.
-* 🚫 No puede otorgar la primera aprobación *(Primera Aprobación = Assignee — no es Tom)*.
-* 🚫 No puede eliminar *(No Access)*.
+* La ve en la lista y la abre *(Listar y Ver = Everyone)*.
+* No puede editar nada — el documento se abre en **solo lectura** *(Editar = Owner & Assignee — Tom no es ninguno)*.
+* Ve exactamente la misma visibilidad de campos que Maria: `TOTAL_AMOUNT` bloqueado, `CUSTOMER_DISCOUNT` oculto *(las reglas de campo se aplican a todo el grupo)*.
+* No puede otorgar la primera aprobación *(Primera Aprobación = Assignee — no es Tom)*.
+* No puede eliminar *(No Access)*.
 
 **Lo que muestra este ejemplo**
 

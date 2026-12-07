@@ -4,7 +4,7 @@
 
 Esta documentación ayuda a los administradores a entender los mensajes de error de WatchDog y a resolver problemas.
 
-**Ubicación en la interfaz:** Ajustes → Procesamiento de documentos → WatchDog
+**Ubicación en la interfaz:** Ajustes → Sistema y administración → Watchdog
 
 ---
 
@@ -150,7 +150,7 @@ WatchDog comunica su estado a DocBits mediante latidos (heartbeats). Según la v
 ### Problema: WatchDog no importa archivos
 
 1. Compruebe si el servicio se está ejecutando: `services.msc` → WatchDog
-2. Revisar los registros: Ajustes → Procesamiento de documentos → WatchDog → Registros
+2. Revisar los registros: Ajustes → Sistema y administración → Watchdog → Registros
 3. Revise los permisos de carpeta de la cuenta de servicio de WatchDog
 4. Pruebe la conexión con la API: `WatchDog.exe debug` en CMD
 5. Verifique que el tipo de archivo sea PDF

@@ -1,7 +1,28 @@
 # Gestión de Tareas
 
-En la configuración de "Gestión de Tareas" en la sección "Configuración de Registro", se te dará una visión general de todas las tareas de celery, sus intervalos, cuándo se ejecutó la tarea por última vez y cuándo se ejecutará nuevamente. Además, también tendrás la opción de ejecutar una tarea nuevamente. Si estás buscando una tarea específica, puedes usar la barra de búsqueda para ello.
+**Gestión de Tareas** enumera las tareas programadas en segundo plano que DocBits ejecuta automáticamente, por ejemplo importaciones recurrentes, limpiezas y sincronizaciones. Para cada tarea ve cuándo se ejecutó por última vez, con qué frecuencia se ejecuta y cuándo se ejecutará de nuevo. También puede iniciar una tarea de inmediato. Use la página cuando necesite comprobar que un trabajo recurrente se ejecuta según lo programado, o para ejecutarlo de nuevo fuera de su programación habitual.
 
-Tienes la opción de ordenar la lista utilizando las pequeñas flechas junto al nombre de la columna.
+La página está disponible para los administradores en `/settings/log-settings`. No aparece en el menú de Ajustes, así que ábrala con esa dirección o desde un enlace proporcionado por el soporte de DocBits.
 
-Las columnas se pueden reorganizar manteniendo presionado el botón izquierdo del mouse y arrastrándolas a su lugar.
+## La lista de tareas
+
+| Columna | Significado |
+| --- | --- |
+| **Task** | El nombre de la tarea en segundo plano. |
+| **Ran for the last time** | Fecha y hora de la última ejecución, en el formato de fecha configurado. |
+| **Interval** | Con qué frecuencia se ejecuta la tarea, por ejemplo cada día a una hora fija. |
+| **Run next time** | Cuándo está programada la siguiente ejecución de la tarea. |
+| **Start now** | El botón de actualizar ejecuta la tarea de nuevo de inmediato. |
+
+* **Buscar**: escriba en el campo **Search Task** para encontrar una tarea por su nombre.
+* **Ordenar**: use las pequeñas flechas junto al encabezado de una columna para ordenar la lista.
+* **Reorganizar**: arrastre el encabezado de una columna para moverla.
+* **Paginación**: elija **Tasks per Page** (10, 15, 20 o 25) en la parte inferior y use los controles de página para recorrer la lista.
+
+## Iniciar una tarea manualmente
+
+Seleccione el botón de actualizar de la columna **Start now**. DocBits confirma con el mensaje de que la tarea se ha vuelto a activar, o con un mensaje de error si no se pudo iniciar. La programación habitual no cambia.
+
+{% hint style="warning" %}
+Una tarea iniciada manualmente se ejecuta para toda su organización, además de su programación normal. Inicie una tarea solo si sabe lo que hace y no inicie la misma tarea repetidamente mientras sigue en ejecución. Si no está seguro de qué tarea ejecutar, consulte primero al soporte de DocBits.
+{% endhint %}

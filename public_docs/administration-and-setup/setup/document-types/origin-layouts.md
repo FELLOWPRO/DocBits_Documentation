@@ -4,6 +4,10 @@
 Configuración de Origin en DocBits explicada: Estándares de país para formatos de fecha y número
 {% endembed %}
 
+{% hint style="info" %}
+Esta página describe el builder basado en origen. Se usa para los tipos de documento en los que **Manage Layouts** está desactivado: el enlace **Layouts** de la tarjeta del tipo de documento abre **Layouts & Selection Rules** y los diseños se abren en este builder, con un selector de origen en la parte superior izquierda. Si **Manage Layouts** está activado, las reglas de selección eligen el diseño y el origen es solo una condición entre muchas; consulte [Reglas de selección de diseños](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 DocBits se destaca en adaptar diseños de documentos según sus orígenes geográficos mientras estandariza elementos como formatos de moneda basándose en la configuración del navegador del usuario. Exploremos cómo puede aprovechar el Layout Builder para personalizar diseños para diferentes orígenes, como EE.UU. y Alemania.
 
 
@@ -22,7 +26,7 @@ DocBits se destaca en adaptar diseños de documentos según sus orígenes geogr�
 
 ## **Usando el Layout Builder**
 
-* Seleccionar Origin Layout: En el Layout Builder, elija el diseño base correspondiente al origen del documento.
+* Seleccionar Origin Layout: En el Layout Builder, elija el origen en el selector de la parte superior izquierda. Se carga el diseño de ese origen; si todavía no existe, DocBits lo crea. DocBits pregunta primero si tiene cambios sin guardar.
 * Personalizar campos: Adapte el diseño agregando o eliminando campos. Por ejemplo, incluya 'City Tax' para un diseño de EE.UU.
 * Aplicar y probar: Una vez personalizado, aplique el diseño a sus documentos y pruebe para asegurar la precisión.
 
@@ -36,7 +40,7 @@ DocBits se destaca en adaptar diseños de documentos según sus orígenes geogr�
 
 ## Aplicar diseño predeterminado a múltiples Origins
 
-Cuando desee aplicar el diseño predeterminado a múltiples orígenes, presione **Aplicar diseño predeterminado a Origins**.
+Cuando desee aplicar el diseño predeterminado a múltiples orígenes, seleccione el icono **Apply Default layout to Origins** en la cabecera del builder.
 
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-es.png" alt="Selección de origen; los nombres configurados se mantienen."><figcaption><p>Selección de origen; los nombres configurados se mantienen.</p></figcaption></figure>

@@ -43,7 +43,7 @@ La tarjeta de flujo de trabajo "Assigned User Condition" es una herramienta fund
 
 **Cuándo utilizar:** Continuar solo cuando un documento se asigna a un revisor aprobado.
 
-**Configuración:** Seleccione uno de los usuarios de demostración configurados `Demo Reviewer A` y `Demo Reviewer B`.
+**Configuración:** Seleccione el operador **IS** y los usuarios de demostración configurados `Demo Reviewer A` y `Demo Reviewer B`.
 
 **Resultado esperado y contraejemplo:** Se aprueba un documento asignado a `Demo Reviewer B`; uno asignado a un usuario diferente falla.
 

@@ -101,7 +101,7 @@ e [Configurare DocBits con Claude o Codex](../../../../advanced-functions-and-to
 
 L'automazione dei test avvia un input con una sola chiamata API e poi ne legge il log. Occorrono:
 
-* un token di un amministratore dell'organizzazione (vedere [Chiave API](../../../settings/global-settings/integration/api-key.md));
+* un token di un amministratore dell'organizzazione (vedere [Chiave API](../../../settings/global-settings/integration/api-key-management.md));
 * l'ID dell'input;
 * l'ID di sessione di una scheda del browser con **Consenti avvii dall'esterno** attivato.
 

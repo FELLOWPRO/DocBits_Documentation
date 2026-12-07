@@ -70,15 +70,15 @@ L'editor verificato offre 14 passaggi valore per intestazione/colonna, due passa
 
 ## Nove sequenze pratiche dettagliate
 
-- [01 · Fondamenti, ambiti di applicazione e test sicuri](01-foundations.md)
-- [02 · Pulizia testo: scrittura, trim e caratteri](02-text-cleaning.md)
-- [03 · Modellare numeri: riempimento, troncamento, prefisso e suffisso](03-numbers-and-affixes.md)
-- [04 · Sottostringhe e pattern: taglio, estrazione, sostituzione](04-substrings-and-patterns.md)
-- [05 · Mappature valori e regole per riga tabella](05-value-mapping.md)
-- [06 · Formattare correttamente date e numeri](06-dates-and-numbers.md)
-- [07 · Riprendere campi, valori fissi, svuotare e valori predefiniti](07-field-copy-and-defaults.md)
-- [08 · Ricostruire righe tabella](08-table-rows.md)
-- [09 · Routing, sequenza, dati anagrafici e ripetizioni](09-routing-and-execution.md)
+- [01 · Fondamenti, ambiti di applicazione e test sicuri](complete-practical-guide.md)
+- [02 · Pulizia testo: scrittura, trim e caratteri](complete-practical-guide.md)
+- [03 · Modellare numeri: riempimento, troncamento, prefisso e suffisso](complete-practical-guide.md)
+- [04 · Sottostringhe e pattern: taglio, estrazione, sostituzione](complete-practical-guide.md)
+- [05 · Mappature valori e regole per riga tabella](complete-practical-guide.md)
+- [06 · Formattare correttamente date e numeri](complete-practical-guide.md)
+- [07 · Riprendere campi, valori fissi, svuotare e valori predefiniti](complete-practical-guide.md)
+- [08 · Ricostruire righe tabella](complete-practical-guide.md)
+- [09 · Routing, sequenza, dati anagrafici e ripetizioni](complete-practical-guide.md)
 
 | Sequenza | Contenuto | Punto di verifica concreto |
 | --- | --- | --- |

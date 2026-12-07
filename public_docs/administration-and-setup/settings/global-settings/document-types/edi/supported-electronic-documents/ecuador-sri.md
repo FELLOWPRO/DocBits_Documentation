@@ -7,7 +7,7 @@ description: Supporto al documento elettronico Ecuador SRI (Factura Electrónica
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Ecuador](countries/ecuador.md). La voce di classificazione delle note di credito non ha un insieme di componenti di estrazione dedicato nello stato esaminato. Verificate la mappatura effettivamente utilizzata e il tipo di documento sorgente.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Ecuador](ecuador.md). La voce di classificazione delle note di credito non ha un insieme di componenti di estrazione dedicato nello stato esaminato. Verificate la mappatura effettivamente utilizzata e il tipo di documento sorgente.
 {% endhint %}
 
 | Proprietà | Valore |
@@ -93,5 +93,5 @@ L'elemento radice è `<factura>` con `id="comprobante"`. L'attributo `version` d
 
 ## Correlati
 
-- [Standard di Fattura Elettronica Attualmente Supportati](../currently-supported-e-invoice-standards/README.md)
+- [Standard di Fattura Elettronica Attualmente Supportati](README.md)
 - [Documenti Elettronici Supportati](./)

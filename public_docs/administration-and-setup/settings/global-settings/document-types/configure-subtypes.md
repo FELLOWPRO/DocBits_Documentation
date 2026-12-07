@@ -1,6 +1,6 @@
 # Configurare sottotipi
 
-Usare un sottotipo di documento quando fatture dello stesso tipo di documento richiedono campi diversi, un layout di convalida diverso o propri script di elaborazione. Prima [creare un sottotipo](creating-a-new-sub-type.md), poi aprire **Impostazioni → Tipi di Documento**, scegliere il tipo di documento e aprire **Sottotipi di Documento**. Nella riga del sottotipo, aprire **Azioni** (i tre puntini). Il menu offre **Campi**, **Costruttore di layout** e **Script**; contiene anche [Copia, Modifica ed Elimina](using-actions.md).
+Usare un sottotipo di documento quando fatture dello stesso tipo di documento richiedono campi diversi, un layout di convalida diverso o propri script di elaborazione. Prima [creare un sottotipo](document-sub-types.md), poi aprire **Impostazioni → Tipi di Documento**, scegliere il tipo di documento e aprire **Sottotipi di Documento**. Nella riga del sottotipo, aprire **Azioni** (i tre puntini). Il menu offre **Campi**, **Costruttore di layout** e **Script**; contiene anche [Copia, Modifica ed Elimina](using-actions.md).
 
 <figure><img src="../../../../.gitbook/assets/subtype-actions-menu-it.png" alt="Menu Azioni di un sottotipo di documento che mostra Campi, Costruttore di layout, Script, Copia, Modifica ed Elimina"><figcaption><p>Scegliere la parte del sottotipo che si desidera configurare.</p></figcaption></figure>
 

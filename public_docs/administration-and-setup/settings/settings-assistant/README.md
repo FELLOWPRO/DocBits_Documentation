@@ -27,4 +27,4 @@ Se una risposta non ha una fonte utile, prova una domanda più specifica o cerca
 
 L'assistente cerca nelle **pagine di aiuto pubbliche di DocBits**. Non cerca nelle fatture o in altri documenti aziendali caricati dalla tua organizzazione. Per cercare in quelli, vedi [Fulltext Search](../document-processing/module/fulltext-search.md).
 
-Scopri di più su [come la ricerca nella documentazione resta aggiornata](documentation-search.md).
+Scopri di più su [come la ricerca nella documentazione resta aggiornata](README.md).

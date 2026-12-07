@@ -7,7 +7,7 @@ description: Supporto documenti elettronici SVEFAKTURA 1.0 in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Svezia](countries/sweden.md). Distinguete questa famiglia precedente da Peppol BIS Billing 3.0. Verificate quale profilo si aspetta il destinatario.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Svezia](sweden.md). Distinguete questa famiglia precedente da Peppol BIS Billing 3.0. Verificate quale profilo si aspetta il destinatario.
 {% endhint %}
 
 | Proprietà             | Valore         |

@@ -30,11 +30,11 @@ La scheda **Selection rules** di ogni schermata contiene le regole che scelgono 
 
 #### Pagine correlate
 
-* [Scopo e utilizzo](purpose-and-use.md)
+* [Scopo e utilizzo](README.md)
 * [Navigare nel Layout Builder](navigating-the-layout-manager.md)
 * [Configurare le proprietà dei campi](configuring-field-properties.md)
 * [Usare l’anteprima del modello](using-the-template-preview.md)
 * [Salvare e applicare le modifiche](save-and-apply-changes.md)
 * [Regole di selezione del layout](layout-selection-rules.md)
-* [Buone pratiche](best-practices.md)
+* [Buone pratiche](README.md)
 * [Risoluzione dei problemi](troubleshooting.md)

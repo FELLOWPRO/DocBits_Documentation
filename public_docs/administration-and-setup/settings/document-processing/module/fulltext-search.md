@@ -107,18 +107,19 @@ Ricerca IA e ricerca vettoriale non sono intercambiabili: la vettoriale trova co
 * L'infrastruttura OpenSearch è attiva in background per alimentare l'indice.
 * Alla prima attivazione tutti i documenti esistenti vengono reindicizzati. La durata dipende dal numero di documenti dell'organizzazione.
 * Solo gli amministratori dell'organizzazione possono attivare o disattivare i moduli.
+* Per usare la ricerca a testo completo devono essere disponibili il modulo a testo completo e le autorizzazioni necessarie. Se compare un avviso di modulo richiesto, chiedi al tuo amministratore di verificarne disponibilità e accesso.
 
 ## Come attivare il modulo
 
-1. Aprire **Impostazioni → Elaborazione documenti → Modulo**.
-2. Nel gruppo **Cruscotti**, attivare **Ricerca testo completo**.
+1. Aprire **Impostazioni → Elaborazione documenti → Modulo** (gruppo **Elaborazione documenti** della barra laterale).
+2. Nel gruppo **Cruscotti**, attivare **Ricerca testo completo** (in questa guida il modulo è chiamato Fulltext Search).
 3. Confermare la finestra di sottoscrizione, se compare.
 4. Attendere il completamento della prima reindicizzazione prima di affidarsi alle query a testo completo.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-it.png" alt="Disponibilità del modulo di ricerca nel testo completo."><figcaption><p>Disponibilità del modulo di ricerca nel testo completo.</p></figcaption></figure>
 
 {% hint style="info" %}
-La tariffazione del modulo di ricerca a testo completo è gestita dal vostro contatto commerciale DocBits. La conferma dell'abbonamento appare alla prima attivazione del modulo.
+La tariffazione del modulo di ricerca a testo completo è gestita dal vostro contatto commerciale DocBits. La conferma dell'abbonamento appare alla prima attivazione del modulo. Attivare il modulo per la prima volta reindicizza tutti i documenti esistenti, quindi i risultati di ricerca per i documenti più vecchi diventano disponibili solo al termine della reindicizzazione.
 {% endhint %}
 
 ## Vedi anche
@@ -126,5 +127,3 @@ La tariffazione del modulo di ricerca a testo completo è gestita dal vostro con
 * [Impostazioni ricerca a testo completo](../../log-settings/fulltext-search-settings.md) — gestione dell'indice e interruttore dell'indice vettoriale.
 * [Funzioni Fulltext e Vector Search](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — API di scripting per `fulltext_search()` e `vector_search()`.
 * [Panoramica dei moduli](README.md) — elenco completo dei moduli opzionali di DocBits.
-
-La ricerca nel testo completo richiede il modulo e le autorizzazioni corrispondenti. Se appare un avviso di modulo richiesto, chiedere all’amministratore di verificarne disponibilità e accesso.

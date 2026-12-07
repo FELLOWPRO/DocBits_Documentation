@@ -6,9 +6,9 @@ Gli amministratori decidono, per ogni tipo di documento, se DocBits convalida le
 
 ## La tabella
 
-Vai a **Settings → E-Documents → E-Invoice Validation**. La scheda **Rules and policy** inizia con la tabella **Validation for each document type**.
+Vai a **Settings → Document Processing → E-Documents → E-Invoice Validation**. La scheda **Rules and policy** inizia con la tabella **Validation for each document type**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-it-20261104.png" alt="Validazione e blocco per tipo di documento. I nomi configurati sono nascosti. Esempio su Dev."><figcaption><p>Validazione e blocco per tipo di documento. I nomi configurati sono nascosti. Esempio su Dev.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-it-20261104.png" alt="Validazione e blocco per tipo di documento"><figcaption><p>La tabella con gli interruttori Enabled e Blocking.</p></figcaption></figure>
 
 | Interruttore | Cosa fa |
 | --- | --- |
@@ -20,7 +20,7 @@ Se un tipo di documento ha sovrascritture per sottotipi, la tabella mostra una n
 ## Cambiare un'impostazione
 
 1. Seleziona l'interruttore che vuoi cambiare.
-2. DocBits mostra **Confirm validation change** con il tipo di documento e la modifica, ad esempio *QUOTE: Abilitato → Attivo*.
+2. DocBits mostra **Confirm validation change** con il tipo di documento e la modifica, ad esempio *Invoice: Blocking → On*.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-it.png" alt="Conferma di una modifica delle impostazioni. La modifica è stata annullata per questa schermata."><figcaption><p>Conferma di una modifica delle impostazioni. La modifica è stata annullata per questa schermata.</p></figcaption></figure>
 

@@ -1,38 +1,54 @@
 # Appearance
 
-**Appearance** consente a un amministratore di dare alla copia di DocBits dell'organizzazione un aspetto proprio: colori, raggio degli angoli, densità e carattere. Tutti i membri dell'organizzazione vedono il risultato — in modalità chiara e scura — dopo il successivo ricaricamento. Non cambia mai il layout né ciò che fa una funzione, solo come viene disegnata.
+**Appearance** consente a un amministratore di dare alla copia di DocBits dell'organizzazione un aspetto proprio: il colore principale dell'app, un tema di colori per la modalità chiara e scura, raggio degli angoli, densità, ombre e carattere. Tutti i membri dell'organizzazione vedono il risultato dopo il successivo caricamento della pagina. Non cambia mai il layout né ciò che fa una funzione, solo come viene disegnata.
 
 > **Accesso:** Appearance è una pagina riservata agli amministratori. Apri **Settings → Organization & Access → Appearance**.
 
-<!-- screenshot: /settings/appearance light -->
-
 ## Chi può modificarlo
 
-Solo gli amministratori dell'organizzazione possono aprire **Settings → Appearance** e salvare o reimpostare un tema. Tutti gli altri membri dell'organizzazione vedono solo il risultato.
+Solo gli amministratori dell'organizzazione possono aprire la pagina e salvare o reimpostare un tema. Tutti gli altri membri dell'organizzazione vedono solo il risultato.
 
-## Cosa c'è nella pagina
+## Struttura della pagina
 
-La pagina è divisa in un editor a sinistra e un'anteprima dal vivo a destra.
+La barra superiore in alto a destra contiene quattro pulsanti che valgono per l'intera pagina:
 
-| Area | Cosa contiene |
+| Pulsante | Cosa fa |
 |---|---|
-| **General** | Il nome del tema, il carattere, il raggio degli angoli e la densità. |
-| **Colors** | Le schede Light e Dark, un selettore di colore più un campo esadecimale per ogni colore, raggruppati in Surfaces, Brand, Neutrals, Status e Charts. Un pannello «Derived colours» in sola lettura sotto mostra i colori che DocBits calcola per te (stati hover, anelli di focus e simili) a partire dai colori sopra. |
-| **Advanced overrides** | Una riga `--token: value` per voce, per il caso raro in cui i controlli di colore, raggio, densità e carattere qui sopra non bastino — vedi [Advanced overrides](#advanced-overrides). |
+| **Import JSON** | Carica un file di tema (`.json`) nell'editor. Nulla viene salvato finché non fai clic su **Save**. |
+| **Export** | Scarica come file `.json` il tema attualmente mostrato nell'editor. Disattivato finché il tema contiene un errore (per esempio una riga di override non valida). |
+| **Reset theme** | Dopo una conferma, rimuove il tema salvato dell'organizzazione. Disattivato finché per l'organizzazione non è stato salvato alcun tema. |
+| **Save** | Salva la pagina: l'App-Color e il tema in un unico passaggio. Disattivato finché non è cambiato qualcosa. |
+
+Sotto la barra la pagina mostra queste schede, dall'alto in basso. Sugli schermi larghi (1280 px e oltre) sono in una colonna a sinistra e la **Preview** resta visibile a destra; sugli schermi più stretti l'anteprima passa sotto le schede.
+
+| Scheda | Cosa contiene |
+|---|---|
+| **Templates** | Tre temi di partenza già pronti (DocBits Default, Christmas, Purple Glossy). **Apply** ne carica uno nell'editor (non ancora salvato); **Download** salva il suo file `.json`. |
+| **App-Color** | Il colore principale dell'interfaccia, usato per esempio per distinguere gli ambienti di test, sandbox e produzione. Vedi [Definire l'App-Color](global-settings/company-information/defining-app-color-in-company-settings.md). |
+| **General** | Nome del tema (fino a 64 caratteri), **Font**, **Corner radius**, **Density** e **Shadow**. |
+| **Colours** | Schede **Light** e **Dark** con un campo colore per ogni colore, raggruppati in Surfaces, Brand, Neutrals, Status, Charts e, se presente, Other. Un elenco **Derived colours** ripiegato e in sola lettura mostra i colori che DocBits calcola a partire dai precedenti (stati hover, anelli di focus e simili). |
+| **Advanced overrides** | Una riga `--token: value` per voce, per il caso raro in cui i controlli qui sopra non bastino. |
+
+Un solo **Save** copre tutte le schede. Non esiste un salvataggio separato per l'App-Color.
+
+{% hint style="warning" %}
+**Organisation themes are not available for this organisation.** Se la pagina mostra questo avviso, il servizio dei temi non risponde per la tua organizzazione, cosa che accade quando l'organizzazione non è sul canale di rilascio Nova (vedi [Company Information](global-settings/company-information/README.md)). Applicare i template, salvare e reimpostare il tema sono quindi disattivati e resta attivo il tema predefinito di DocBits. La scheda App-Color continua a funzionare e può ancora essere salvata.
+{% endhint %}
 
 ### Modificare i colori
 
-Ogni colore ha un campione (cliccalo per aprire il selettore di colore del browser) e accanto un campo esadecimale in cui puoi digitare o incollare. Lascia un colore vuoto per mantenere il valore predefinito di DocBits per quel token — il campione mostra allora un bordo tratteggiato. Passa tra le schede **Light** / **Dark** sopra l'elenco dei colori per impostare l'altra modalità; un colore che non imposti in modalità scura mantiene il proprio valore predefinito DocBits per lo scuro e non copia il valore chiaro.
+Ogni colore ha un campione (cliccalo per aprire il selettore di colore del browser) e accanto un campo esadecimale in cui puoi digitare o incollare. Lascia un colore vuoto per mantenere il valore predefinito di DocBits per quel colore: il campo mostra il valore predefinito come segnaposto e il campione ha un bordo tratteggiato finché è vuoto. Il pulsante di cancellazione accanto a un campo lo svuota di nuovo. Passa tra le schede **Light** / **Dark** per impostare l'altra modalità; un colore che non imposti per la modalità scura mantiene il proprio valore predefinito DocBits per lo scuro e non copia il valore chiaro.
 
 {% hint style="info" %}
-I colori si inseriscono in esadecimale (`#2388ae` oppure `#2388aeaa` con alfa). Non esiste un input per nomi di colore o `rgb()`.
+I colori si inseriscono in esadecimale: `#rrggbb` oppure `#rrggbbaa` (con alfa). Nomi di colore e valori `rgb()` non sono accettati, anche se il messaggio di errore del campo cita `rgb()`.
 {% endhint %}
 
-### Raggio degli angoli, densità e carattere
+### Raggio degli angoli, densità, ombra e carattere
 
-* **Corner radius** — `None`, `Small`, `Medium` (predefinito), `Large` o `Extra large`. Controlla quanto sono arrotondati schede, pulsanti, campi di input e finestre di dialogo, in tutta l'app.
-* **Density** — `Compact`, `Comfortable` (predefinito) o `Spacious`. Controlla l'altezza di pulsanti, campi di input e righe di tabella e la dimensione di testo di base.
-* **Font** — un breve elenco di caratteri inclusi (Geist è quello predefinito di DocBits; anche Inter, Roboto, IBM Plex Sans, Source Sans 3, Nunito Sans, Manrope, Kanit o il carattere di sistema del visitatore). Ogni carattere è già incluso, non c'è nulla da caricare.
+* **Corner radius**: `None`, `Small`, `Medium` (predefinito), `Large` o `Extra large`. Controlla quanto sono arrotondati schede, pulsanti, campi di input e finestre di dialogo, in tutta l'app.
+* **Density**: `Compact`, `Comfortable` (predefinito) o `Spacious`. Controlla l'altezza di pulsanti, campi di input e righe di tabella e la dimensione di testo di base.
+* **Shadow**: `None`, `Subtle`, `Default` o `Strong`. Controlla quanto sono marcate le ombre degli elementi in rilievo.
+* **Font**: un breve elenco di caratteri inclusi (Geist è quello predefinito di DocBits; anche Inter, Roboto, IBM Plex Sans, Source Sans 3, Nunito Sans, Manrope, Kanit oppure **System**, il carattere di sistema del visitatore). Ogni carattere è già incluso, non c'è nulla da caricare.
 
 ### Advanced overrides
 
@@ -42,40 +58,36 @@ Per un design token che i controlli qui sopra non espongono direttamente (ad ese
 --table-row-h: 30px
 ```
 
-Un override per riga, `--token: value`. Una riga non valida — un token sconosciuto, un token che non può essere personalizzato o un valore che non corrisponde a ciò che il token si aspetta — viene elencata come errore sotto il riquadro e non viene applicata; tutto il resto della pagina viene comunque salvato normalmente.
+Un override per riga, `--token: value`, al massimo 100 righe, ogni valore fino a 64 caratteri. Una riga non valida (sintassi errata, token duplicato, token sconosciuto, token che non può essere personalizzato, valore vietato o troppo lungo, oppure valore che non corrisponde a ciò che il token si aspetta) viene elencata come errore sotto il riquadro. **Finché una riga è non valida, il tema non può essere salvato né esportato**: correggi o elimina prima la riga. Un'App-Color modificata può comunque essere salvata nel frattempo.
 
 ## Anteprima
 
-Ogni modifica aggiorna subito il pannello **Preview** a destra, senza influire su ciò che vedono gli altri — non tocca mai l'app in uso né il tema salvato. L'anteprima ha schede proprie: una panoramica con chiaro e scuro affiancati, poi pagine dedicate a pulsanti, campi di form, superfici e indicatori di stato, così puoi controllare contrasto e leggibilità nelle parti dell'interfaccia più sensibili al colore.
+Le modifiche al tema aggiornano subito il pannello **Preview**, senza influire su ciò che vedono gli altri. L'anteprima ha schede proprie (Overview, Buttons, Forms, Surfaces, Indicators), così puoi controllare contrasto e leggibilità nelle parti dell'interfaccia più sensibili al colore. Se una modifica rende il tema non valido, l'anteprima continua a mostrare l'ultima versione valida.
 
-<!-- screenshot: /settings/appearance dark -->
-
-Se una modifica rende il tema non valido (vedi sotto), l'anteprima continua a mostrare l'ultima versione valida invece di rompersi.
+L'unica eccezione è l'**App-Color**: mentre digiti o scegli un colore, DocBits lo applica dal vivo all'applicazione reale nella tua sessione del browser (intestazione, pulsanti, schede), non solo all'anteprima. Gli altri utenti non vedono nulla finché non fai clic su **Save**. Se lasci la pagina senza salvare, viene ripristinato il colore precedente.
 
 ## Salvare e reimpostare
 
-* **Save** scrive il tema per tutta l'organizzazione. È disattivato finché qualcosa non è realmente cambiato e il tema non è valido.
-* **Reset** chiede conferma, poi rimuove completamente il tema dell'organizzazione e riporta tutti al tema predefinito di DocBits. Non è possibile annullarlo dalla pagina — i colori vanno reinseriti a mano (o reimportati, vedi sotto) se l'organizzazione li vuole di nuovo.
-* Un salvataggio o una reimpostazione che fallisce (per esempio per un problema di validazione) elenca il problema sopra l'editor e lascia la pagina com'era; non viene applicato nulla.
+* **Save** scrive l'App-Color e il tema per tutta l'organizzazione. È disattivato finché non è cambiato qualcosa. La parte del tema viene salvata solo se è valida e i temi dell'organizzazione sono disponibili. Dopo un salvataggio riuscito, tutti vedono la modifica dopo il successivo caricamento della pagina.
+* **Reset theme** chiede conferma («Remove the organisation theme and return to the default look?»), poi rimuove il tema salvato dell'organizzazione e riporta tutti al tema predefinito di DocBits. **Non** cambia l'App-Color; per quella usa il pulsante **Reset** della scheda App-Color. Una reimpostazione non può essere annullata dalla pagina: i colori vanno reinseriti o reimportati.
+* Un salvataggio o una reimpostazione che fallisce elenca il problema sopra l'editor e lascia la pagina com'era.
 
-Non ci sono controlli di contrasto prima del salvataggio — vedi [Suggerimenti](#suggerimenti) sotto.
+Non ci sono controlli di contrasto prima del salvataggio; vedi [Suggerimenti](#suggerimenti).
 
 ## Esportare e importare
 
-* **Export** scarica il tema attualmente mostrato nell'editor (salvato o no) come file `.json`, con il nome del tema.
-* **Import** legge un file di tema `.json` e lo carica nell'editor. Deve comunque essere rivisto e salvato per avere effetto — il solo import non cambia ciò che vede qualcuno. Un file non valido o troppo grande (oltre 32 KB) viene rifiutato con un errore e nulla cambia.
+* **Export** scarica il tema attualmente mostrato nell'editor (salvato o no) come file `.json` con il nome del tema. Il file contiene solo i colori che hai impostato più raggio, densità, carattere e, se modificati, ombra e override. **Non** è una palette completa. Per ottenere un file o uno stato dell'editor con la palette completa, applica prima il template **DocBits Default**.
+* **Import JSON** legge un file di tema `.json` e lo carica nell'editor. Deve comunque essere rivisto e salvato per avere effetto. Un file non valido, o più grande di 32 KB, viene rifiutato con un errore e nulla cambia. L'App-Color non fa parte del file del tema.
 
 L'export è un modo comodo per salvare un tema prima di sperimentare, o per copiare l'aspetto di un'organizzazione in un'altra.
 
 ## Cosa vedono gli utenti
 
-Una volta salvato, il tema si applica all'intera applicazione — ogni pagina, in modalità chiara e scura — per ogni membro dell'organizzazione, dopo il successivo ricaricamento (non subito per le altre sessioni aperte). Un utente che non ha mai caricato l'organizzazione vede il valore predefinito di DocBits finché le impostazioni dell'organizzazione non sono state caricate una volta; poi il tema prende il sopravvento.
-
-La reimpostazione riporta tutti all'aspetto predefinito di DocBits al successivo ricaricamento, esattamente come se non fosse mai stato impostato un tema dell'organizzazione.
+Una volta salvato, il tema si applica all'intera applicazione, ogni pagina in modalità chiara e scura, per ogni membro dell'organizzazione dopo il successivo caricamento della pagina (non subito per le sessioni già aperte). Le sub-organizzazioni e gli account fornitore ereditano il tema dell'organizzazione principale. La reimpostazione riporta tutti all'aspetto predefinito di DocBits al successivo caricamento della pagina, come se non fosse mai stato impostato un tema dell'organizzazione.
 
 ## Suggerimenti
 
-* **Controlla il contrasto in entrambe le modalità.** L'editor non avvisa delle combinazioni a basso contrasto (per esempio un colore di brand chiaro con testo chiaro). Usa i pannelli chiaro e scuro dell'anteprima per verificare che il testo resti leggibile prima di salvare.
-* **Non toccare i colori di stato se non hai un motivo per cambiarli.** Destructive (errori), success, warning e info mantengono il loro significato in tutta l'app — cambiarli può far sembrare un errore un successo a prima vista. Cambia il colore di brand e lascia i colori di stato ai valori predefiniti, a meno che l'organizzazione non abbia bisogno di più del consueto rosso/verde/ambra/blu.
-* **Parti da una palette completa.** Esportare il tema attuale o partire dal valore predefinito di DocBits dà a ogni colore di base un valore da cui modificare, invece di indovinare quali token esistono.
-* **Un cambio di tema riguarda ogni utente dell'organizzazione al successivo ricaricamento.** Non esiste un passaggio di anteprima riservato a un sottoinsieme di utenti; prova tu stesso il risultato in chiaro e scuro prima di dire al team che è pronto.
+* **Controlla il contrasto in entrambe le modalità.** L'editor non avvisa delle combinazioni a basso contrasto (per esempio un colore di brand chiaro con testo chiaro). Usa le schede Light e Dark dell'anteprima per verificare che il testo resti leggibile prima di salvare.
+* **Non toccare i colori di stato se non hai un motivo per cambiarli.** I colori di errore, successo, avviso e informazione mantengono il loro significato in tutta l'applicazione; cambiarli può far sembrare un errore un successo a prima vista.
+* **Parti da una palette completa.** Applica il template **DocBits Default** per avere un valore da cui modificare per ogni colore di base, invece di indovinare quali colori esistono.
+* **Un cambio di tema riguarda ogni utente dell'organizzazione al successivo caricamento della pagina.** Non esiste un'anteprima per un sottoinsieme di utenti; prova tu stesso il risultato in modalità chiara e scura prima di dire al team che è pronto.

@@ -6,7 +6,11 @@ Come creare un albero decisionale in DocBits (condizioni, criteri, test ed espor
 
 ## Panoramica
 
-Gli alberi decisionali sono una funzionalità potente che consente di automatizzare l'instradamento e il processo decisionale in base a regole predefinite. Questa funzionalità è particolarmente utile in ambienti complessi in cui è necessario valutare diverse condizioni per determinare il corretto corso d'azione, come l'assegnazione dei prezzi, la determinazione delle quantità o l'instradamento dei documenti.
+Un albero decisionale è una tabella di regole: descrivi condizioni sui campi del documento (ad esempio *Total Amount <= 1000*) e cosa deve essere restituito quando le condizioni sono vere (ad esempio un utente o un gruppo). DocBits valuta le regole per un documento e restituisce il risultato, così puoi automatizzare decisioni di instradamento e assegnazione senza scripting. Un uso frequente è la scelta del gruppo di approvazione per una fattura in base al suo importo.
+
+Gli alberi decisionali vengono usati dai workflow: una scheda del workflow può chiedere a un albero decisionale un utente o un gruppo, ad esempio per assegnare un'attività. Vedi [Workflow](../../workflow/README.md).
+
+Apri la pagina da **Settings → Document Processing → Decision Trees**. Solo gli amministratori possono vederla.
 
 #### Componenti chiave
 
@@ -17,7 +21,7 @@ Gli alberi decisionali sono una funzionalità potente che consente di automatizz
 
 #### Elenco degli alberi decisionali
 
-L'elenco degli alberi decisionali mostra tutti gli alberi decisionali configurati. Aprilo da **Settings → Document Processing → Decision Trees**.
+L'elenco degli alberi decisionali mostra tutti gli alberi decisionali configurati.
 
 <figure><img src="../../../.gitbook/assets/site-extra-decision-trees-it.png" alt="Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto."><figcaption><p>Elenco degli alberi decisionali con nomi e dati dell’organizzazione nascosti. Le righe mascherate non indicano un elenco vuoto.</p></figcaption></figure>
 
@@ -47,27 +51,55 @@ Il Designer dell'albero decisionale consente di configurare le regole che govern
 
 ### **Componenti del Designer dell'albero decisionale**
 
-* **Regole**: ogni regola è composta da condizioni e azioni.
+* **Select Decision Tree Policy**: sceglie come più regole corrispondenti vengono combinate in un unico risultato. È obbligatorio; un albero non può essere salvato senza criterio. Vedi [Criterio dell'albero decisionale](#criterio-dellalbero-decisionale).
+* **Regole**: ogni regola è una riga. È composta da condizioni e da un risultato.
 * **Select Source**: questo menu a discesa consente di specificare il campo di origine da valutare.
 * **Select Operator**: definisce l'operatore logico (ad es. `<=`, `>=`, `=`, `!=`) da applicare al campo di origine.
-* **Result**: definisce l'esito o l'azione da intraprendere quando le condizioni sono soddisfatte.
+* **Result**: definisce l'esito restituito quando tutte le condizioni della riga sono soddisfatte. Per ogni colonna di risultato scegli un **Return Type**:
+
+| Return Type | Cosa restituisce la regola |
+| --- | --- |
+| **Return Value** | Un valore fisso che digiti. |
+| **Return User** | Un utente. Se vengono restituiti più utenti, viene assegnato solo il primo. |
+| **Return Group** | Un gruppo. |
+| **Priority** | Un numero di priorità, usato dal criterio Priorità. |
+| **Return Document Field** | Il valore di un campo del documento selezionato. |
+| **Set Document Field** | Scrive un valore in un campo del documento selezionato. |
+
 * **Add New Row**: consente di aggiungere ulteriori regole all'albero decisionale.
 
 ### Esempio di configurazione di un albero decisionale
 
 Questo albero decisionale valuta il campo **Total Amount** e lo assegna a gruppi diversi in base a condizioni predefinite. Ogni regola confronta l'importo totale con un valore specifico e, in base a quale condizione è vera, viene restituito il corrispondente **Group**.
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_total_amount.png" alt="Esempio di albero decisionale Total Amount"><figcaption></figcaption></figure>
+| Regola | Condizione | Return Group |
+| ---- | --------- | ------------ |
+| 1 | Total Amount <= 1000 | GROUP_1 |
+| 2 | Total Amount <= 5000 | GROUP_2 |
+| 3 | Total Amount <= 20000 | GROUP_3 |
 
 Questo albero decisionale valuta due condizioni chiave per determinare quale gruppo deve essere assegnato: **Total Amount** e **Warehouse Status**. L'albero utilizza soglie basate sull'importo totale per definire quale gruppo viene restituito, con l'ulteriore distinzione del fatto che il magazzino sia designato come "Warehouse Main", "Warehouse Sub" o "Not Warehouse Main".
 
 <figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Esempio di albero decisionale Warehouse Status"><figcaption></figcaption></figure>
 
-Ogni regola viene valutata in sequenza.
+Il modo in cui più regole corrispondenti vengono combinate dipende dal criterio scelto (vedi sotto). Nota che con l'esempio precedente un importo di 800 corrisponde a tutte e tre le regole, quindi è il criterio a decidere quale gruppo viene restituito.
 
 ## Criterio dell'albero decisionale
 
-Il criterio dell'albero decisionale definisce come vengono elaborate più regole all'interno di un albero decisionale. È possibile scegliere tra diversi criteri:
+Il criterio dell'albero decisionale definisce come vengono elaborate più regole all'interno di un albero decisionale. Scegli il criterio in **Select Decision Tree Policy** nella parte alta del designer.
+
+| Se vuoi... | Usa |
+| --- | --- |
+| Garantire che possa corrispondere esattamente una regola e trattare qualsiasi altro caso come errore | [Unico](decision-trees/unique-policy.md) |
+| Prendere la prima regola corrispondente dall'alto | [Primo](decision-trees/first-policy.md) |
+| Far portare a ogni regola una priorità e prendere la migliore | [Priorità](decision-trees/priority-policy.md) |
+| Sommare i valori di tutte le regole corrispondenti | [Raccogliere (somma)](decision-trees/collect-sum-policy.md) |
+| Ottenere il valore minimo o massimo, oppure il numero di regole corrispondenti | [Raccogliere (Min/max/conteggio)](decision-trees/collect-min-max-count-policy.md) |
+| Ottenere i risultati di tutte le regole corrispondenti come elenco, nell'ordine delle regole | [Ordine della regola](decision-trees/rule-order-policy.md) |
+| Accettare più regole corrispondenti solo se restituiscono tutte lo stesso risultato | [Qualsiasi](decision-trees/any-policy.md) |
+| Trovare una catena di due approvatori tramite il richiedente | [Primo e adiacente](decision-trees/first-and-adjacent-policy.md) |
+
+Puoi scegliere tra questi criteri:
 
 * [Unico](decision-trees/unique-policy.md)
 * [Primo](decision-trees/first-policy.md)
@@ -77,6 +109,7 @@ Il criterio dell'albero decisionale definisce come vengono elaborate più regole
 * [Ordine della regola](decision-trees/rule-order-policy.md)
 * [Qualsiasi](decision-trees/any-policy.md)
 * [Primo e adiacente](decision-trees/first-and-adjacent-policy.md)
+* **First & Next**: restituisce il risultato della prima regola corrispondente e il risultato della regola direttamente sotto di essa.
 
 ## **Test dell'albero decisionale**
 

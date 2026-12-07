@@ -1,5 +1,9 @@
 # Swiss QR Bill
 
+{% hint style="info" %}
+Questa pagina è un riferimento per i nomi dei campi estratti, che vengono restituiti nella risposta API del documento. È utile soprattutto per i partner di integrazione e per la mappatura dei campi nelle esportazioni e nella validazione.
+{% endhint %}
+
 ## Panoramica
 
 La **Swiss QR Bill** è lo standard nazionale di bollettino di pagamento che dal 30 giugno 2020 ha sostituito i tradizionali bollettini arancioni e rossi svizzeri. Ogni fattura nazionale svizzera — da fornitori di utenze, assicurazioni o partner commerciali — riporta oggi un codice Swiss QR Bill. DocBits decodifica questi codici automaticamente e rende disponibile ogni campo di pagamento tramite la risposta API.
@@ -8,13 +12,7 @@ La **Swiss QR Bill** è lo standard nazionale di bollettino di pagamento che dal
 
 Le Swiss QR Bill seguono lo standard di pagamento **ISO 20022** e vengono emesse in due versioni: **v1.0** (primo rollout) e **v2.0** (attuale). L'estrattore DocBits supporta entrambe. I payload riconosciuti vengono decodificati in un insieme completo di campi — creditore, debitore, IBAN / QR-IBAN, importo, valuta, tipo di riferimento (QRR, SCOR o NON), messaggi strutturati e liberi, e schemi di pagamento alternativi.
 
-<figure><img src="../../../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-#### Vantaggi principali
-
-* **Nessun inserimento manuale** per le fatture svizzere: IBAN, importo, riferimento e creditore fluiscono direttamente nel documento.
-* **Entrambe le versioni coperte**: v1.0 e v2.0 vengono rilevate automaticamente.
-* **Tipi di riferimento preservati**: QRR, SCOR e NON vengono mantenuti esattamente come stampati, mantenendo funzionante la riconciliazione a valle.
+<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="Una polizza di pagamento Swiss QR Bill con il QR code che DocBits decodifica"><figcaption><p>Esempio di QR code che DocBits decodifica in campi di pagamento.</p></figcaption></figure>
 
 ***
 
@@ -64,19 +62,6 @@ Tutti i campi utilizzano il prefisso `swissqr_`:
 }
 ```
 
-***
-
 ### Come abilitare la funzione
 
-Il parsing Swiss QR Bill è coperto dall'interruttore generale **Estrazione di codici a barre / QR** — non è richiesta alcuna configurazione specifica dello standard.
-
-1. **Aprire Impostazioni**:
-   * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** e poi **Modulo**.
-2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   * Spostare il cursore per abilitarla.
-
-<figure><img src="../../../../../.gitbook/assets/image (444).png" alt=""><figcaption></figcaption></figure>
-
-Per l'elenco completo degli standard di QR code di pagamento, consultare la [pagina di Panoramica](./README.md).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).

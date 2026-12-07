@@ -1,23 +1,25 @@
 # Esportazione automatica con corrispondenza PO al 100%
 
-### Panoramica
+## Panoramica
 
 L’opzione **Auto Export if PO matched 100%**, nel modulo degli ordini di acquisto (PO), consente a una corrispondenza completa con il PO di autorizzare l’avanzamento della fattura o del documento corrente verso l’esportazione automatica. L’ordine di acquisto è il riferimento di confronto; questa opzione non esporta l’ordine stesso.
 
-### Funzionamento
+## Funzionamento
 
-Quando è attiva, viene verificato il risultato dell’abbinamento del documento corrente al PO. Una corrispondenza del 100% soddisfa questa condizione, ma non garantisce un’esportazione immediata. La convalida del documento, il flusso di esportazione configurato, le approvazioni necessarie e le attività in sospeso possono ancora bloccare o ritardare l’esportazione. Una corrispondenza incompleta blocca l’esportazione automatica in base a questa condizione.
+Quando è attiva, viene verificato il risultato dell’abbinamento del documento corrente al PO. Una corrispondenza del 100% soddisfa questa condizione, ma non garantisce un’esportazione immediata. La convalida del documento, il flusso di esportazione configurato, le approvazioni necessarie e le attività in sospeso possono ancora bloccare o ritardare l’esportazione. Una corrispondenza incompleta blocca normalmente l’esportazione automatica in base a questa condizione. Un attributo separato del tipo di documento, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, può consentire lo stato `NO_MATCHABLE_PO_LINES`; non fa parte della pagina Modulo e non autorizza in generale gli altri stati di abbinamento incompleto.
 
-### Vantaggi
+{% hint style="warning" %}
+Quando questa opzione è attiva, le fatture che soddisfano le condizioni vengono esportate senza un ulteriore controllo manuale dell’abbinamento al PO. Assicurati che i tuoi criteri di abbinamento siano affidabili prima di attivarla. L’opzione è disattivata finché non la attivi.
+{% endhint %}
 
-* **Efficienza:** Può ridurre gli interventi manuali per le fatture completamente abbinate al PO che soddisfano anche gli altri requisiti.
-* **Controllo:** Aggiunge il risultato dell’abbinamento al PO come condizione di esportazione.
-* **Tempi:** Può accelerare l’elaborazione delle fatture idonee; il momento dell’esportazione dipende dalle altre condizioni del flusso.
+## Vantaggi
 
-### Utilizzo
+Meno passaggi manuali per le fatture completamente abbinate al PO che soddisfano anche gli altri requisiti. I tempi dipendono dalle altre condizioni del flusso.
+
+## Utilizzo
 
 1. **Attivare la funzione:**
-   * Aprire **Impostazioni** → **Elaborazione documenti** → **Modulo** → **Ordine di acquisto**.
+   * Aprire **Impostazioni** → **Elaborazione documenti** → **Modulo** → **Ordine di acquisto** (gruppo **Elaborazione documenti** della barra laterale).
    * Attivare il selettore **Auto Export if PO matched 100%**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
@@ -29,10 +31,6 @@ Quando è attiva, viene verificato il risultato dell’abbinamento del documento
    * Assicurarsi che i criteri di abbinamento e le impostazioni di esportazione corrispondano al flusso previsto.
    * Esaminare regolarmente le fatture esportate e le eccezioni.
 
-### Quando utilizzarla
+## Quando utilizzarla
 
-* **Volumi elevati di fatture:** Quando molte fatture possono essere abbinate in modo affidabile agli ordini di acquisto.
-* **Acquisti ricorrenti:** Quando quantità, prezzi e altri criteri sono stabili.
-* **Elaborazione urgente:** Quando le fatture idonee devono avanzare automaticamente dopo il soddisfacimento di tutte le condizioni.
-
-Quando l’abbinamento agli ordini è attivo per il tipo di documento, l’opzione separata `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES` consente anche lo stato `NO_MATCHABLE_PO_LINES`. Non autorizza in generale gli altri stati di abbinamento incompleto.
+Usala per volumi elevati di acquisti ricorrenti con quantità e prezzi coerenti, ad esempio consegne periodiche degli stessi fornitori, e quando le fatture idonee devono avanzare automaticamente dopo il soddisfacimento di tutte le condizioni richieste.

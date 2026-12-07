@@ -93,7 +93,7 @@ Con **Comportamento predefinito**, le attività aperte restano aperte quando un 
 ### Come usarla
 
 1. Vai su **Impostazioni**.
-2. Seleziona **Elaborazione dei documenti**.
+2. Seleziona **Elaborazione dei documenti** (gruppo **Elaborazione dei documenti** della barra laterale).
 3. Seleziona **Modulo**.
 4. Apri la sezione **Tipo di documento**.
 5. Attiva **Attività e notifiche**.

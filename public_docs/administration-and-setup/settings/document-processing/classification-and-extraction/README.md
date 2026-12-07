@@ -1,30 +1,10 @@
 # Classificazione ed estrazione
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output per le tabelle](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## Quale impostazione funziona in quale fase del processo?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-it-20261028.png" alt="Dal file ai dati riconosciuti: visualizza separatamente il tipo di documento, l'origine dei dati e il percorso di estrazione."><figcaption><p>Visualizza separatamente il tipo di documento, l'origine dei dati e il percorso di estrazione. Il diagramma è schematico; le impostazioni attive della tua organizzazione determinano il comportamento effettivo.</p></figcaption></figure>
-
-La classificazione risponde alla domanda **"Che tipo di documento è questo?"**. L'estrazione risponde **"Che valori contiene?"**. Le impostazioni di questa pagina influiscono su punti diversi dell'elaborazione e non vanno intese come un unico interruttore AI.
-
-1. **Preparare l'input:** per i PDF si può usare il testo esistente o l'OCR; i documenti elettronici supportati possono fornire valori strutturati. Una suddivisione attivata può separare un documento in arrivo in base ai criteri configurati di codice a barre o codice QR.
-2. **Determinare il tipo di documento:** regole di classificazione e modelli assegnano i documenti a un tipo e, se necessario, a un sottotipo. Questa assegnazione va distinta dalla successiva estrazione di campi e tabelle.
-3. **Estrarre i valori:** le tabelle possono seguire percorsi diversi a seconda della configurazione e delle regole salvate applicabili. I campi di intestazione hanno propri indicatori di origine. Il solo modello AI selezionato quindi non spiega ogni valore di riga o di campo.
-4. **Tracciare il risultato:** nella schermata di convalida controlla quale scheda della tabella contiene le righe e quale indicatore di origine ha un campo di intestazione. Se manca una fase di elaborazione, leggi i log del documento prima di modificare le impostazioni.
-
-### Distinguere tra percorso delle regole e percorso AI
-
-Regole di tabella salvate e adeguate possono determinare l'estrazione della tabella per il template o il fornitore pertinente. Senza regole adatte si può usare il percorso AI, quando l'estrazione delle tabelle con AI è attivata. Singole colonne possono avere proprie opzioni AI. Un'origine AI per un campo di intestazione non significa che l'intera tabella provenga dall'AI.
-
-La guida diagnostica [Quale percorso di estrazione è stato usato?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) spiega schede, identificatori di origine e protocolli. La pagina [Modello AI](ai-model.md) spiega lo standard dell'organizzazione e le sostituzioni legate al template.
-
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificazione ed estrazione con General, Classification Rules e AI Models, più Document Splitting e Document Processing"><figcaption><p>General contiene le impostazioni di elaborazione. AI Models è visibile qui perché il modulo è abilitato; i suoi modelli di classificazione personalizzati sono separati dal selettore del livello di estrazione. Il pattern del codice a barre memorizzato è oscurato.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
-
 ## Panoramica
 
-Nelle impostazioni **Classification and Extraction** puoi:
+**Classification and Extraction** controlla come DocBits riconosce di che tipo è il documento ricevuto (classificazione) e come ne legge i valori e le tabelle (estrazione). Serve agli amministratori per regolare suddivisione, estrazione delle tabelle, confronto degli importi e assegnazione automatica del tipo di documento per l'intera organizzazione. Le modifiche riguardano i documenti elaborati successivamente.
+
+In queste impostazioni puoi:
 
 * Controllare come vengono **suddivisi** i documenti caricati e quante pagine vengono elaborate
 * Configurare la **formattazione degli importi** per il confronto degli importi
@@ -43,9 +23,33 @@ La pagina ha **General** e **Classification Rules**, più **AI Models** quando i
 
 ## Accedere alle impostazioni di Classification and Extraction
 
-Vai su **Settings → Document Types → Classification and Extraction**.
+Vai su **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## Quale impostazione funziona in quale fase del processo?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-it-20261028.png" alt="Processo dal file ai dati riconosciuti: input, tipo di documento, valori estratti e risultato"><figcaption><p>Classificazione ed estrazione in ogni fase del processo. Il diagramma è schematico; le impostazioni attive della tua organizzazione determinano il comportamento effettivo.</p></figcaption></figure>
+
+La classificazione risponde alla domanda **"Che tipo di documento è questo?"**. L'estrazione risponde **"Che valori contiene?"**. Le impostazioni di questa pagina influiscono su punti diversi dell'elaborazione e non vanno intese come un unico interruttore AI.
+
+1. **Preparare l'input:** per i PDF si può usare il testo esistente o l'OCR; i documenti elettronici supportati possono fornire valori strutturati. Una suddivisione attivata può separare un documento in arrivo in base ai criteri configurati di codice a barre o codice QR.
+2. **Determinare il tipo di documento:** regole di classificazione e modelli assegnano i documenti a un tipo e, se necessario, a un sottotipo. Questa assegnazione va distinta dalla successiva estrazione di campi e tabelle.
+3. **Estrarre i valori:** le tabelle possono seguire percorsi diversi a seconda della configurazione e delle regole salvate applicabili. I campi di intestazione hanno propri indicatori di origine. Il solo modello AI selezionato quindi non spiega ogni valore di riga o di campo.
+4. **Tracciare il risultato:** nella schermata di convalida controlla quale scheda della tabella contiene le righe e quale indicatore di origine ha un campo di intestazione. Se manca una fase di elaborazione, leggi i log del documento prima di modificare le impostazioni.
+
+### Distinguere tra percorso delle regole e percorso AI
+
+Regole di tabella salvate e adeguate possono determinare l'estrazione della tabella per il template o il fornitore pertinente. Senza regole adatte si può usare il percorso AI, quando l'estrazione delle tabelle con AI è attivata. Singole colonne possono avere proprie opzioni AI. Un campo di intestazione compilato dall'AI non significa che anche la tabella sia stata estratta dall'AI: campi di intestazione e tabelle vengono decisi separatamente.
+
+La guida diagnostica [Quale percorso di estrazione è stato usato?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) spiega schede, identificatori di origine e protocolli. La pagina [Modello AI](ai-model.md) spiega lo standard dell'organizzazione e le sostituzioni legate al template.
+
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classificazione ed estrazione con General, Classification Rules e AI Models, più Document Splitting e Document Processing"><figcaption><p>General contiene le impostazioni di elaborazione. AI Models è visibile qui perché il modulo è abilitato; i suoi modelli di classificazione personalizzati sono separati dal selettore del livello di estrazione.</p></figcaption></figure>
+<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
 
 ## General
+
+{% hint style="warning" %}
+Le impostazioni qui valgono per l'intera organizzazione e per i documenti elaborati successivamente. Riavvia un documento per estrarlo di nuovo con un'impostazione modificata.
+{% endhint %}
 
 La scheda **General** raggruppa le impostazioni in sezioni comprimibili. La maggior parte dei controlli salva quando il valore cambia. Un **Barcode Pattern** non vuoto e modificato usa la sua azione di validazione/**Save**, e una modifica della versione di estrazione delle tabelle richiede conferma. Verifica l'organizzazione e il comportamento previsto prima di modificare un controllo.
 
@@ -56,7 +60,7 @@ La scheda **General** raggruppa le impostazioni in sezioni comprimibili. La magg
 * **Do not split uploaded documents** – l'impostazione predefinita; il documento viene elaborato come un unico file.
 * **Split by Barcode/QR-Code** – il documento viene suddiviso a ogni codice a barre rilevato.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la suddivisione per codice a barre e codice QR, i tipi di codice a barre selezionati e il campo Barcode Pattern oscurato"><figcaption><p>Controlla il metodo di suddivisione e i tipi di codice a barre prima di modificarli. Il pattern specifico dell'organizzazione è oscurato; nessun valore è stato modificato.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la suddivisione per codice a barre e codice QR, i tipi di codice a barre selezionati e il campo Barcode Pattern oscurato"><figcaption><p>Controlla il metodo di suddivisione e i tipi di codice a barre prima di modificarli.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Quando è selezionato **Split by Barcode/QR-Code**, compaiono altri due campi:
@@ -85,10 +89,13 @@ Due interruttori controllano come gli importi vengono confrontati con i dati ana
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting con Allow Rounding During Amount Comparison e Require Exact Match for Amount Comparison"><figcaption><p>I due interruttori del confronto importi sono mostrati disattivati in questo esempio. Verifica la politica prevista prima di modificare uno dei due interruttori.</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
-* **Allow Rounding During Amount Comparison** – se abilitato, è ammessa una tolleranza di ±0.5. Se disabilitato, si applica ±0.05.
-* **Require Exact Match for Amount Comparison** – se abilitato, gli importi devono corrispondere esattamente, senza tolleranza. Se disabilitato, si applica ±0.05.
+| Allow Rounding | Require Exact Match | Differenza ammessa nel confronto degli importi |
+| --- | --- | --- |
+| off | off | ±0.05 (comportamento predefinito) |
+| on | off | ±0.5 |
+| off | on | nessuna, gli importi devono corrispondere esattamente |
 
-Solo uno dei due interruttori può essere attivo alla volta; abilitarne uno disabilita l'altro.
+Solo uno dei due interruttori può essere attivo alla volta; abilitarne uno disabilita l'altro. Scegli la corrispondenza esatta solo se i tuoi dati anagrafici e gli ordini di acquisto riportano gli stessi importi al centesimo.
 
 ### Table Extraction
 
@@ -103,7 +110,7 @@ Solo uno dei due interruttori può essere attivo alla volta; abilitarne uno disa
 
 Puoi estrarre tabelle dai documenti abilitando **Table Extraction** oppure **AI Table Extraction**. Una tabella addestrata (basata sull'AI o manuale) è sempre collegata a un fornitore specifico.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlli di estrazione per l'estrazione delle tabelle con regole e con AI, vision mode, estrazione strutturata, campi nascosti e selettore del modello AI"><figcaption><p>Il selettore del livello di estrazione si trova in General → Extraction. Sotto è mostrata l'intestazione della tabella delle sostituzioni per fornitore; i dati delle righe esistenti sono oscurati e nessuna impostazione è stata modificata.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controlli di estrazione per l'estrazione delle tabelle con regole e con AI, vision mode, estrazione strutturata, campi nascosti e selettore del modello AI"><figcaption><p>Il selettore del livello di estrazione si trova in General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** attiva l'estrazione delle tabelle basata su regole. Le tabelle vengono addestrate per fornitore nella schermata di convalida (*Go to table extraction view*).\
@@ -118,10 +125,12 @@ Maggiori informazioni sull'addestramento [qui](../../../setup/document-training/
 * **Hybrid (text and images)** – livello di testo e immagine della pagina vengono combinati nella stessa richiesta.
 * **Auto (decided per document)** – DocBits sceglie per ogni documento l'input solo testo oppure ibrido.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Menu Vision inglese attuale con Off (text only), Images only, Hybrid (text and images) e Auto (decided per document)"><figcaption><p>Le quattro modalità di input nel menu Dev inglese attuale. Il menu è stato aperto e chiuso senza selezionare un'altra modalità; nessuna estrazione è stata eseguita.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Menu Vision inglese attuale con Off (text only), Images only, Hybrid (text and images) e Auto (decided per document)"><figcaption><p>Le quattro modalità di input.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** l'interruttore imposta il valore predefinito dell'output strutturato per l'organizzazione. Le colonne richieste dipendono dalla selezione Use AI a tre stati; contano anche le sostituzioni del template e l'addestramento del fornitore. Leggi la guida completa su [configurazione, anteprima ed esempio](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) per Structured Output per le tabelle.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-it-20261104.png" alt="Controlli di estrazione attuali. Structured Output è disattivato in questa configurazione esistente, quindi non viene mostrata alcuna anteprima dello schema."><figcaption><p>Controlli di estrazione attuali. Structured Output è disattivato in questa configurazione esistente, quindi non viene mostrata alcuna anteprima dello schema.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** se abilitata, DocBits può estrarre gli elementi di costo dalle tabelle a livello di riga e classificarli di conseguenza.\
 Spiegazione dettagliata disponibile [qui](table-extraction-for-costing-element.md).
@@ -172,7 +181,7 @@ Ogni interruttore di questa sezione viene memorizzato come preferenza dell'organ
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | nome del livello: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (si imposta con il selettore AI Model; i valori tecnici memorizzati sono gestiti da DocBits) |
 | Table extraction version (confirmation dialog) | `TBL_EXT_VERSION` | stringa di versione |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -200,7 +209,7 @@ La scheda **Classification Rules** elenca le regole che assegnano automaticament
 
 Passa alla scheda facendo clic su **Classification Rules** in cima alla pagina.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add e le intestazioni della tabella delle regole"><figcaption><p>Cerca regole esistenti oppure scegli Add per preparare una regola. Le righe delle regole esistenti sono oscurate; non è un esempio di elenco vuoto.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add e le intestazioni della tabella delle regole"><figcaption><p>Cerca regole esistenti oppure scegli Add per preparare una regola.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 La tabella ha una riga per regola con queste colonne:
@@ -218,7 +227,7 @@ Il campo di ricerca sopra la tabella filtra tutte le colonne, comprese le etiche
 
 1.  Fai clic su **Add** sopra la tabella.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Finestra Configure classification Rule vuota con Pattern, Show help, Type, organizzazione, tipo di documento, Cancel e Save"><figcaption><p>Add apre questo modulo di regola vuoto. Controlla pattern e tipo di destinazione prima di Save; Cancel lo chiude senza creare una regola.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Finestra Configure classification Rule vuota con Pattern, Show help, Type, organizzazione, tipo di documento, Cancel e Save"><figcaption><p>Add apre questo modulo di regola vuoto.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Compila i campi:
    * **Pattern** (obbligatorio) – la regex che la regola cerca.
@@ -302,9 +311,9 @@ Fai clic sull'icona a forma di penna su una riga di etichetta per aprire la fine
 
 ## Pagine correlate
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output per le tabelle](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – i sei livelli di estrazione e come un fornitore ottiene un proprio modello
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-it-20261104.png" alt="Controlli di estrazione attuali. Structured Output è disattivato in questa configurazione esistente, quindi non viene mostrata alcuna anteprima dello schema. Nessuna impostazione di estrazione è stata modificata."><figcaption><p>Controlli di estrazione attuali. Structured Output è disattivato in questa configurazione esistente, quindi non viene mostrata alcuna anteprima dello schema. Nessuna impostazione di estrazione è stata modificata.</p></figcaption></figure>

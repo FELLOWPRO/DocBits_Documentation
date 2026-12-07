@@ -2,7 +2,13 @@
 
 ## Panoramica
 
-Per creare una connessione è necessario un account amministratore. Usa **Import** per configurare l'importazione automatica dei documenti da un server FTP/SFTP, da una casella di posta collegata o dall'indirizzo e-mail in entrata di DocBits. Verifica l'organizzazione e l'ambiente correnti prima di inserire i dettagli della connessione.
+Usa **Import** per configurare come i documenti arrivano automaticamente in DocBits, senza caricamento manuale: da un server FTP/SFTP, da una casella di posta collegata o tramite e-mail all'indirizzo in entrata di DocBits. Per creare una connessione è necessario un account amministratore. Verifica l'organizzazione e l'ambiente correnti prima di inserire i dettagli della connessione.
+
+| Se i tuoi documenti... | Usa |
+| --- | --- |
+| vengono depositati come file su un server FTP, FTPS o SFTP | [FTP Import](#ftp-import) |
+| arrivano in una casella di posta di tua proprietà (IMAP o Microsoft 365) | [Email Import](#email-import) |
+| possono essere semplicemente inviati a un indirizzo DocBits da mittenti approvati | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-it-20261109.png" alt="Pagina delle impostazioni di importazione con il diagramma Import Pipeline, l'elenco FTP Import con un pulsante New e l'elenco Email Import con un pulsante New"><figcaption><p>La pagina Import: il diagramma Import Pipeline in sola lettura, l'elenco FTP Import e l'elenco Email Import, ciascuno con il proprio pulsante <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ Per creare una connessione è necessario un account amministratore. Usa **Import
 1. Vai a **Settings** → **Document Processing** → **Import**.
 2. Espandi la sezione richiesta. **FTP Import** e **Email Import** hanno ciascuna il proprio pulsante **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-La pagina Import corrente contiene **Import Pipeline**, **FTP Import**, **Email Import** e, se attivata, **Inbound Emails**. I campi per il ritaglio delle pagine, per i termini di pagamento predefiniti e per i modelli di data non sono controlli in questa vista Import.
+**Import Pipeline** è un diagramma in sola lettura della topologia di instradamento FTP/SFTP, comprese le regioni di origine e di destinazione. Controlla qualsiasi avviso visualizzato prima di modificare una connessione. La scheda della pipeline **Email** mostra attualmente un messaggio di prossima disponibilità.
 
-**Import Pipeline** mostra la topologia di instradamento FTP/SFTP, comprese le regioni di origine e di destinazione. Controlla qualsiasi avviso visualizzato prima di modificare una connessione. La scheda della pipeline **Email** mostra attualmente un messaggio di prossima disponibilità; non visualizza alcun diagramma di elaborazione delle e-mail.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabella FTP Import con il pulsante New e le colonne per tipo, server, nome utente, porta, sotto-organizzazione e directory"><figcaption><p>Usa New in FTP Import per aggiungere una connessione a un server. In questo esempio le righe delle connessioni esistenti sono oscurate.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ Il menu **Actions** della connessione salvata offre:
 
 Il test, l'attivazione, la modifica e l'eliminazione agiscono su una connessione reale. Verifica la riga e l'organizzazione selezionate prima di usarli.
 
-## **Email Import**
+## Email Import
 
 Una casella di posta collegata è distinta dall'indirizzo e-mail in entrata di DocBits descritto nel tutorial seguente. Scegli il metodo adatto al tuo processo.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabella Email Import con New, l'icona del registro di importazione e le colonne di configurazione della casella"><figcaption><p>Usa New per una connessione a una casella di posta oppure l'icona del registro per esaminare le importazioni. Le righe delle connessioni esistenti e il link informativo sono oscurati.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: vengono importati solo i documenti con i seguenti tipi di file:
+{% hint style="warning" %}
+**Note**: vengono importati solo i documenti con i seguenti tipi di file.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,22 +155,13 @@ Casella di posta e ricerca errori
 
 [Guarda con sottotitoli e capitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/it.html)
 
-Alcune etichette native del prodotto possono rimanere in un'altra lingua. Gli ID tecnici dei campi sono conservati.
+Il video mostra l'indirizzo in entrata di DocBits (distinto da una casella di posta collegata) in un'organizzazione demo. Punti principali:
 
-In impostazioni e importazione, in questo esempio utilizzo l'indirizzo in entrata di DocBits. Una casella di posta collegata direttamente è un metodo di importazione separato. Per questa formazione lavoro in un'organizzazione demo dedicata con fatture sintetiche. Le notifiche restano disattivate.
-
-Per prima cosa controllo l'indirizzo di ricezione visualizzato e l'ambito. L'indirizzo appartiene esattamente a questa organizzazione e al suo ambiente. Per un'altra azienda o un ambiente di produzione, uso sempre l'indirizzo effettivamente visualizzato lì.
-
-Qui limito la casella al nostro mittente di test approvato. Seleziono l'assegnazione a una sotto-organizzazione solo se appartiene al processo previsto. Salvo l'impostazione e la riapro. Il mittente consentito è stato mantenuto; le e-mail di risposta automatica restano disattivate in questa formazione.
+* Controlla l'indirizzo di ricezione visualizzato. Appartiene esattamente a questa organizzazione e a questo ambiente; usa l'indirizzo mostrato lì.
+* Limita la casella ai mittenti approvati, salva e riapri l'impostazione per verificare che l'elenco dei mittenti sia stato mantenuto.
+* Nel registro controlla oggetto, mittente e allegato, poi apri il documento creato e confronta nome del file, numero di fattura, fornitore e importo. Un'importazione riuscita non dice nulla su un'approvazione o su una registrazione ERP.
+* Per un messaggio rifiutato, cerca nel registro in entrata con il filtro degli errori. I dettagli indicano la causa (ad esempio un mittente non approvato). Controlla l'elenco dei mittenti e, per gli errori tecnici, consegna al supporto l'ID di tracciamento e il messaggio di errore invece di avviare più volte l'importazione.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Mittente consentito salvato con le notifiche disattivate"><figcaption><p>Mittente consentito salvato con le notifiche disattivate</p></figcaption></figure>
-
-Per questa formazione, un messaggio di test è stato inviato direttamente all'elaborazione in entrata di DocBits. Questo test non conferma la consegna di e-mail esterne. Nel registro controllo oggetto, mittente e allegato importato corrispondenti. Poi controllo il documento effettivamente creato.
-
-Apro il documento corrispondente e confronto l'allegato PDF con la fattura in DocBits. Nome del file, numero di fattura, fornitore e importo devono corrispondere. Un'importazione riuscita non dice nulla su un'approvazione o su una registrazione ERP.
-
-Un secondo test controllato proviene da un mittente non approvato. Nel registro cerco specificamente questo ingresso in entrata e attivo il filtro degli errori. I dettagli indicano il mittente rifiutato. Controllo la causa usando l'oggetto e l'ID di tracciamento, invece di avviare più volte l'importazione.
-
-In un caso reale, chiarisco prima se questo mittente è persino autorizzato. Una modifica approvata all'elenco dei mittenti viene salvata e controllata di nuovo. Successivamente verifico un nuovo ingresso di test univoco fino al documento creato. Per gli errori tecnici, consegno l'ID di tracciamento e il messaggio di errore concreto.
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Importazione non riuscita con allegato, motivo e traccia"><figcaption><p>Importazione non riuscita con allegato, motivo e traccia</p></figcaption></figure>

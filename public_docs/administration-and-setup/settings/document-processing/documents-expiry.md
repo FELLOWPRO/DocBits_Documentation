@@ -1,46 +1,48 @@
 # Scadenza dei documenti
 
-## Due regole di conservazione invece di un periodo di cancellazione generale
+**Scadenza dei documenti** (Documents Expiry) controlla per quanto tempo DocBits conserva i tuoi documenti. Trascorso il periodo scelto, DocBits elimina automaticamente i documenti. Le impostazioni valgono per l'intera organizzazione e solo gli amministratori possono modificarle. Usale per rispettare le tue regole di conservazione e i requisiti di protezione dei dati e per tenere sotto controllo la quantità di dati archiviati.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-it-20261028.png" alt="Scadenza e cancellazione dei documenti: Visualizza due impostazioni di conservazione separatamente."><figcaption><p>Visualizza due impostazioni di conservazione separatamente. Il diagramma è schematico; le impostazioni attive della tua organizzazione determinano il comportamento effettivo.</p></figcaption></figure>
+{% hint style="warning" %}
+L'eliminazione avviene automaticamente e riguarda ogni documento più vecchio del periodo scelto. Vale anche **retroattivamente**: quando salvi un periodo, i documenti già più vecchi di quel periodo vengono eliminati alla successiva esecuzione della pulizia, che segue entro pochi minuti e non dà alcun preavviso. Con **Delete document after** questo include i documenti ancora in elaborazione, ad esempio in revisione, in approvazione o in attesa di esportazione.
 
-La scadenza dei documenti distingue la conservazione generale dei documenti dalla conservazione dei documenti completata. Controlla entrambe le impostazioni insieme ai requisiti del tuo processo e all'archivio di destinazione previsto.
+I documenti eliminati vengono contrassegnati come eliminati (soft delete). L'applicazione non offre alcun modo per ripristinarli. Concorda i periodi con i reparti che hanno bisogno dei documenti e assicurati che la copia esportata nel tuo ERP o archivio sia completa prima che i documenti scadano.
+{% endhint %}
 
-| Impostazione | Cosa dovresti chiarire |
+## Dove trovarla
+
+**Settings → Document Processing → Documents Expiry**. La pagina ha il titolo **General Document Settings** e contiene una scheda comprimibile, **Documents Expiry**, aperta per impostazione predefinita. È disponibile solo per gli amministratori.
+
+Non c'è alcun pulsante **Save**. Modificando un menu a discesa il valore viene salvato subito e compare il messaggio *Saved Successfully!*.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Impostazioni di Documents Expiry"><figcaption><p>Le due impostazioni di conservazione di Documents Expiry.</p></figcaption></figure>
+
+## Le due impostazioni
+
+| Impostazione | Si applica a |
 | --- | --- |
-| **Delete document after** | Quale valore di conservazione dei documenti è effettivamente efficace nella tua organizzazione. |
-| **Delete finished document after** | Quale valore si applica ai documenti completati, completamente elaborati ed esportati. |
-| **Default** | Quale standard di sistema è archiviato nella distribuzione. Il solo nome non indica la durata. |
+| **Delete document after** | Documenti in generale, in qualsiasi stato. |
+| **Delete finished document after** | Documenti conclusi: quelli con stato classified, error, export error, e-invoice validation failed o finished. I documenti con stato **exported** **non** sono coperti da questa impostazione. |
 
-Il diagramma **non è una linea temporale in scala**. Non specifica né l'inizio tecnico del periodo di conservazione né quale impostazione abbia la precedenza. Un valore a discesa da solo non stabilisce un tempo di eliminazione preciso al secondo. Per una pianificazione affidabile, verificare anche la frequenza con cui viene eseguita la pulizia.
+Entrambi i periodi decorrono dal **caricamento** del documento, non dalla sua ultima modifica né dal suo completamento. Le due impostazioni sono indipendenti: se sono impostate entrambe, un documento concluso viene eliminato non appena è più vecchio del più breve dei due periodi.
 
-### Esportazione, conservazione e backup separati
+Usa la seconda impostazione se i documenti conclusi devono essere rimossi prima di quelli ancora in elaborazione. Per ogni impostazione scegli un periodo dal menu a discesa:
 
-Un'esportazione riuscita non dimostra che la copia DocBits sia già stata eliminata. Al contrario, l'eliminazione di un documento in DocBits non rimuove un ERP memorizzato in modo indipendente o una copia di archivio. I backup possono avere regole di conservazione separate; l'eliminazione di un documento dal sistema live non dimostra che tutte le copie di backup siano state rimosse contemporaneamente.
-
-Controlla le scadenze prima di apportare modifiche e concorda l'archivio di destinazione e la gestione dei backup. La panoramica [Archiviazione, conservazione e cancellazione dei dati](../../../security/data-storage-and-retention.md) spiega le differenze tra documenti, file intermedi OCR, registri e backup.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Impostazioni di Documents Expiry"><figcaption><p>Impostazioni di Documents Expiry</p></figcaption></figure>
-
-In Elaborazione documenti → Scadenza documenti, configurare la conservazione dei documenti. Controlla le impostazioni effettive, l'archivio di destinazione e l'ambito di eliminazione per la tua organizzazione prima di modificarli.
-
-Due impostazioni controllano l'eliminazione automatica:
-
-| Impostazione | Cosa controlla |
-|---------|------------------|
-| **Delete document after** | Per quanto tempo viene conservato un qualsiasi documento elaborato prima di essere eliminato automaticamente. |
-| **Elimina documento finito dopo** | Per quanto tempo viene conservato un documento concluso (completamente elaborato ed esportato) prima di essere eliminato automaticamente. |
-
-Per ciascuna impostazione scegli un intervallo di tempo dal menu a discesa:
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opzioni di Documents Expiry"><figcaption><p>Periodi di conservazione disponibili</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opzioni di Documents Expiry"><figcaption><p>I periodi di conservazione disponibili.</p></figcaption></figure>
 
 | Opzione | Significato |
-|--------|---------|
-| **Default** | Usa il periodo di conservazione predefinito del sistema (nessuna personalizzazione). |
-| **48 Hours** | Valore di ritenzione esplicito di 48 ore; confermare l'inizio del periodo e il programma di pulizia separatamente. |
-| **1 Week** | Valore di conservazione esplicito di una settimana. |
-| **2 Weeks** | Valore di conservazione esplicito di due settimane. |
-| **4 Weeks** | Valore di conservazione esplicito di quattro settimane. |
+| --- | --- |
+| *(vuoto)* | Nessuna eliminazione automatica da parte di questa impostazione. |
+| **Default** | Nessuna eliminazione automatica da parte di questa impostazione. |
+| **48 Hours** | I documenti vengono eliminati dopo 48 ore. |
+| **1 Week** | I documenti vengono eliminati dopo una settimana. |
+| **2 Weeks** | I documenti vengono eliminati dopo due settimane. |
+| **4 Weeks** | I documenti vengono eliminati dopo quattro settimane. |
 
-Queste impostazioni supportano la conservazione pianificata dei documenti. Non sostituiscono la conferma dei periodi di conservazione effettivi, dell'archivio di destinazione e del trattamento dei backup per la propria organizzazione.
+## Cosa considerare
+
+* **L'esportazione non è conservazione.** Un'esportazione riuscita non significa che il documento sia già stato eliminato in DocBits. L'eliminazione di un documento in DocBits non rimuove la copia nel tuo ERP o archivio.
+* **I backup hanno una pianificazione propria.** L'eliminazione di un documento in DocBits non rimuove nello stesso momento le copie di backup. Scadono quando termina il periodo di conservazione del rispettivo backup.
+* **Altri dati seguono altre regole.** File OCR temporanei, log e backup non sono controllati da questa impostazione. La pagina [Archiviazione, conservazione e cancellazione dei dati](../../../security/data-storage-and-retention.md) spiega le differenze.
+* **Il periodo più breve è 48 ore.** Il menu a discesa non offre periodi più brevi.
+* **Controlla i valori effettivi.** **Default** e l'opzione vuota non eliminano nulla da soli. Scegli uno dei periodi se i documenti devono essere eliminati.
+* **Prova prima.** Scegli prima un periodo lungo e accorcialo solo quando sei sicuro che nessuno abbia più bisogno dei documenti.

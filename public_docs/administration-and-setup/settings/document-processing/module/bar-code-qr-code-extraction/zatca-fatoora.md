@@ -1,5 +1,9 @@
 # ZATCA Fatoora (Arabia Saudita)
 
+{% hint style="info" %}
+Questa pagina è un riferimento per i nomi dei campi estratti, che vengono restituiti nella risposta API del documento. È utile soprattutto per i partner di integrazione e per la mappatura dei campi nelle esportazioni e nella validazione.
+{% endhint %}
+
 ## Panoramica
 
 **ZATCA Fatoora** è il QR code di fatturazione elettronica imposto dall'Autorità Zakat, Fiscale e Doganale dell'Arabia Saudita. Da **dicembre 2021 (Fase 1)** ogni fattura B2C emessa nel Regno deve riportare un QR Fatoora con i cinque campi principali della fattura; da **gennaio 2023 (Fase 2)** il QR contiene inoltre un involucro di firma crittografica. DocBits decodifica entrambe le fasi e restituisce ogni campo di pagamento della Fase 1 come proprietà dedicata nella risposta API del documento.
@@ -7,13 +11,6 @@
 ### Panoramica della funzione
 
 ZATCA Fatoora utilizza un formato **TLV binario** (1 byte per l'ID tag, 1 byte per la lunghezza, valore) racchiuso in **Base64**. Tutto il testo è UTF-8, quindi i nomi di venditori in arabo vengono decodificati correttamente. L'estrattore espone i tag 1–5 della Fase 1 come campi strutturati e — quando presenti — i tag 6–9 della Fase 2 come stringhe Base64 per strumenti di compliance a valle. **La verifica di firma e hash è deliberatamente fuori dall'ambito**; spetta agli stack dedicati di compliance di fatturazione elettronica.
-
-#### Vantaggi principali
-
-* **Copertura obbligatoria di compliance**: ogni fattura B2C saudita viene analizzata.
-* **Supporto arabo**: i nomi di venditori UTF-8 viaggiano senza re-encoding.
-* **Fase 1 e Fase 2**: entrambe le fasi vengono rilevate; la fase è esposta nell'output.
-* **Involucro Fase 2 preservato**: hash, firma, chiave pubblica e firma del certificato sono mantenuti come stringhe Base64 per gli strumenti di compliance.
 
 ***
 
@@ -53,7 +50,7 @@ Tutti i campi utilizzano il prefisso `zatca_`:
 | `zatca_public_key` | Chiave pubblica — solo Fase 2, Base64 |
 | `zatca_certificate_signature` | Firma del certificato — solo Fase 2, Base64 |
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Fuori dall'ambito**: DocBits non verifica né la firma crittografica, né l'hash, né la catena di certificati. Questa verifica è una responsabilità di compliance dedicata e deve essere gestita da uno stack di fatturazione elettronica certificato ZATCA.
 {% endhint %}
 
@@ -70,17 +67,6 @@ Tutti i campi utilizzano il prefisso `zatca_`:
 }
 ```
 
-***
-
 ### Come abilitare la funzione
 
-Il parsing ZATCA Fatoora è coperto dall'interruttore generale **Estrazione di codici a barre / QR** — non è richiesta alcuna configurazione specifica dello standard.
-
-1. **Aprire Impostazioni**:
-   * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** e poi **Modulo**.
-2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   * Spostare il cursore per abilitarla.
-
-Per l'elenco completo degli standard di QR code di pagamento, consultare la [pagina di Panoramica](./README.md).
+Non è richiesta alcuna configurazione specifica dello standard. Il parsing è coperto dall'interruttore generale **Estrazione di codici a barre / QR** del modulo. Vedi [Come abilitare l'Estrazione di codici a barre / QR](README.md#come-abilitare-lestrazione-di-codici-a-barre--qr) per i passaggi e la [panoramica di tutti gli standard di QR code di pagamento](README.md#standard-di-qr-code-di-pagamento).

@@ -1,18 +1,39 @@
 # Estrarre automaticamente il codice d’imposta
 
-## **Dove attivarla**
+Quando questa impostazione è attiva, DocBits compila automaticamente il campo del codice d’imposta nella schermata di convalida, così chi controlla non deve sceglierlo per ogni fattura. Il codice deriva dal tipo di documento (fattura di costo o fattura d’ordine), dal fatto che la fattura riporti o meno un importo dell’imposta, dall’aliquota e dal paese del fornitore rispetto al paese della tua azienda.
 
-1. Vai su **Settings → Document Processing → Classification and Extraction**.
-2. Abilita **Auto extract tax code**.
+## Prerequisiti
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="English automatic tax-code extraction settings."><figcaption><p>Impostazioni per l’estrazione automatica del codice d’imposta in inglese.</p></figcaption></figure>
+* Per il tipo di documento è configurato un **campo per il codice d’imposta**. Senza di esso non c’è nulla da compilare.
+* I codici d’imposta nel tuo ERP corrispondono ai codici della tabella sottostante. La tabella mostra i codici usati dalla logica automatica; verificali con la tua configurazione prima di fare affidamento sul risultato.
 
-## **Che cosa fa?**
+## Dove attivarla
 
-* Se abilitata, il sistema **compila automaticamente il campo del codice d’imposta** nella **Validation Screen**, a condizione che sia configurato un **campo per il codice d’imposta**.
+1. Vai su **Settings → Document Processing → Classification and Extraction** (gruppo **Document Processing** della barra laterale).
+2. Espandi **Extraction** nella scheda **General** e attiva **Auto extract tax code**.
 
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="La sezione Extraction delle impostazioni Classification and Extraction con l’interruttore Auto extract tax code"><figcaption><p>L’interruttore <strong>Auto extract tax code</strong> nelle impostazioni di estrazione.</p></figcaption></figure>
 
+## Come viene determinato il codice d’imposta
 
-* La logica usata per determinare il codice d’imposta è descritta nella tabella sottostante.
+* **Fattura di costo** (Cost invoice) indica una fattura senza numero PO. **Fattura d’ordine** (Order invoice) indica una fattura con numero PO.
+* Il paese del fornitore deriva dai primi due caratteri della partita IVA o dal paese dell’indirizzo del fornitore.
+* «Paese dell’azienda» è il paese della tua azienda; «paese UE» e «paese non UE» vengono verificati rispetto alla tabella dei paesi dell’ERP.
+* Il valore di testo («LD», «ED», «ID», «IG») viene combinato con l’aliquota, arrotondata all’importo assoluto più alto della fattura.
 
-<table data-full-width="true"><thead><tr><th>Tipo di documento della fattura</th><th></th><th>Codice d’imposta</th><th>Oppure nel campo di testo</th><th>Numero PO</th><th>Paese del fornitore</th><th>Regola</th></tr></thead><tbody><tr><td>Cost Invoice</td><td>Con importo dell’imposta</td><td>NAGDH</td><td>LD + % (arrotondato all’importo assoluto più alto)</td><td>vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese corrisponde a quello dell’azienda</td></tr><tr><td>Cost Invoice</td><td>Senza importo dell’imposta</td><td>NAGD0</td><td>LD + % (arrotondato all’importo assoluto più alto)</td><td>vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese corrisponde a quello dell’azienda</td></tr><tr><td>Cost Invoice</td><td>Senza importo dell’imposta</td><td>EUDH</td><td>ED 0 %</td><td>vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese è diverso da quello dell’azienda ed è un paese UE nella tabella dei paesi (tcmcs010)</td></tr><tr><td>Order invoice</td><td>Con importo dell’imposta</td><td>NAHGH</td><td>IG + % (arrotondato all’importo assoluto più alto)</td><td>Non vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese corrisponde a quello dell’azienda</td></tr><tr><td>Order invoice</td><td>Senza importo dell’imposta</td><td>NAHG0</td><td>IG + % (arrotondato all’importo assoluto più alto)</td><td>Non vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese corrisponde a quello dell’azienda</td></tr><tr><td>Order invoice</td><td>Con importo dell’imposta</td><td>EUGH</td><td>ED 0 %</td><td>Non vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese è diverso da quello dell’azienda ed è un paese UE nella tabella dei paesi (tcmcs010)</td></tr><tr><td>Cost Invoice</td><td>Senza importo dell’imposta</td><td>IMGD</td><td>ID 0 %</td><td>vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese è diverso da quello dell’azienda e non è membro dell’UE nella tabella dei paesi (tcmcs010)</td></tr><tr><td>Order invoice</td><td>Con importo dell’imposta</td><td>IMHG</td><td>IG 0 %</td><td>Non vuoto</td><td>Possono essere le prime 2 cifre del Tax ID <br>oppure il paese dell’indirizzo del fornitore tccom120.cadr  -->  tccom130.cadr campo tccom130.ccty</td><td>Quando il paese è diverso da quello dell’azienda e non è membro dell’UE nella tabella dei paesi (tcmcs010)</td></tr></tbody></table>
+| Tipo di fattura | Importo dell’imposta in fattura | Paese del fornitore | Codice d’imposta | Valore di testo |
+| --- | --- | --- | --- | --- |
+| Cost invoice | Sì | Paese dell’azienda | NAGDH | LD + % |
+| Cost invoice | No | Paese dell’azienda | NAGD0 | LD + % |
+| Cost invoice | No | Altro paese UE | EUDH | ED 0 % |
+| Cost invoice | No | Paese non UE | IMGD | ID 0 % |
+| Order invoice | Sì | Paese dell’azienda | NAHGH | IG + % |
+| Order invoice | No | Paese dell’azienda | NAHG0 | IG + % |
+| Order invoice | Sì | Altro paese UE | EUGH | ED 0 % |
+| Order invoice | Sì | Paese non UE | IMHG | IG 0 % |
+
+{% hint style="info" %}
+I codici sopra sono quelli usati dalla logica automatica. Se possano essere modificati per singola organizzazione non è descritto qui; contatta il supporto se il tuo ERP usa codici d’imposta diversi.
+{% endhint %}
+
+Chi controlla può comunque modificare il codice d’imposta nella schermata di convalida prima di approvare un documento.

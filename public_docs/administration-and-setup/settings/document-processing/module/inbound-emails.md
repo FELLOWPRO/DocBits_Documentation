@@ -82,4 +82,6 @@ Fai clic su **Salva** per applicare le modifiche.
 
 {% hint style="info" %}
 Limitare i mittenti (Metodo 2) e scegliere la destinazione corretta dell'**Instradamento documenti** (Metodo 1) sono i due modi più comuni per mantenere pulita una pipeline in entrata — solo i documenti che ti aspetti, indirizzati dove desideri.
+
+Senza la restrizione dei mittenti, l'indirizzo di importazione accetta documenti da qualsiasi mittente che lo conosca. Attiva **Import Document only from predefined E‑Mail(s)** se l'indirizzo potrebbe essere condiviso al di fuori della tua organizzazione. Attiva anche la risposta in caso di errore, in modo che le importazioni non riuscite vengano notate.
 {% endhint %}

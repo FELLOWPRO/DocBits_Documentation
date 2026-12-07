@@ -1,31 +1,32 @@
-# Test del modello
+# Testare il modello
 
-## Valutare con documenti di test indipendenti
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-it-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-it-light-20261029.png" alt="Schema del test: caricare un documento di test indipendente e leggere il risultato"></picture><figcaption><p>Valutare con documenti di test indipendenti</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-it-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-it-light-20261029.png" alt="Valutare con documenti di test indipendenti"></picture><figcaption><p>Valutare con documenti di test indipendenti</p></figcaption></figure>
+**Classificazione del test** verifica quale tipo di documento e quale origine DocBits assegna a un documento. Usala dopo ogni addestramento per vedere se il modello riconosce correttamente i tuoi documenti.
 
-I dati di addestramento e i documenti di test hanno scopi diversi. Per i documenti di test indipendenti, definire i tipi di documenti e i valori dei campi previsti, quindi confrontarli con le previsioni. Registrare la versione del modello, il campione, le discrepanze e i guasti tecnici. Apporta miglioramenti mirati e ripeti il test con lo stesso protocollo di valutazione. I valori mostrati sono un esempio, non una misurazione di precisione.
+Testa con documenti che **non** sono stati usati per l’addestramento, altrimenti il risultato dice poco sui nuovi documenti.
 
+## Eseguire un test
 
-Il test deve misurare i risultati su documenti rappresentativi non usati per l’addestramento. Prepara le risposte attese per ciascuno: tipo di documento e, per valutare l’estrazione, valori dei campi.
+1. Apri **Impostazioni → Document Processing → Tipi di documento** e seleziona **Model Training** sulla scheda del tipo di documento che vuoi testare.
+2. Fai clic su **Classificazione del test**.
+3. Trascina un PDF nella finestra oppure selezionalo con il campo di caricamento.
+4. Attendi il risultato.
 
-## Eseguire il test
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-it.png" alt="Pagina Train Model con i pulsanti Importazione, Addestra il modello e Classificazione del test sopra l’elenco dei documenti di addestramento"><figcaption><p>Il pulsante Classificazione del test si trova accanto ad Addestra il modello.</p></figcaption></figure>
 
-1. Apri l’addestramento del tipo di documento da valutare.
-2. Scegli il test di classificazione, se disponibile nella tua versione.
-3. Seleziona il campione e avvia la valutazione con le opzioni offerte.
-4. Attendi il completamento e registra risultati ed errori. Un errore tecnico o un test incompleto non equivale a una classificazione corretta.
+## Leggere il risultato
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-it.png" alt="Comandi di importazione, addestramento e test del modello. Non è stato eseguito alcun addestramento o test: questa vista non mostra un risultato di accuratezza. La colonna Name resta in inglese nella versione illustrata."><figcaption><p>Comandi di importazione, addestramento e test del modello. Non è stato eseguito alcun addestramento o test: questa vista non mostra un risultato di accuratezza. La colonna Name resta in inglese nella versione illustrata.</p></figcaption></figure>
+| Risultato | Significato |
+| --- | --- |
+| **Status** | **Success** se il tipo di documento trovato coincide con il tipo di documento che stai testando, altrimenti **Failed**. |
+| **Doc Type** e **Doc Type Score** | Il tipo di documento trovato da DocBits e il suo grado di affidabilità in percentuale. Mostrati solo per **Success**. |
+| **Doc Locale** e **Doc Locale Score** | L’origine (paese o lingua) trovata da DocBits e il suo grado di affidabilità in percentuale. Mostrati solo per **Success**. |
 
-## Interpretare i risultati
+Per **Failed**, DocBits mostra solo il badge. Non mostra quale tipo di documento è stato trovato né alcun punteggio. Il test usa la classificazione corrente della tua organizzazione, comprese le sue regole di classificazione, non solo il modello addestrato.
 
-Confronta le previsioni con le risposte attese e analizza gli errori per tipo e formato. Se calcoli accuratezza, precisione, richiamo o punteggio F1, indica anche la dimensione del campione e le categorie valutate. Non attribuire al prodotto metriche che la tua versione non visualizza: puoi calcolarle separatamente dai risultati esportati o rilevati.
+Un singolo test riuscito non garantisce lo stesso risultato per ogni documento futuro. Testa più documenti, anche di fornitori e layout diversi, e annota quali falliscono.
 
-Le regole di classificazione e di estrazione sono impostazioni distinte dall’addestramento. Verificane l’effetto se intervengono nell’elaborazione; non modificare una regola soltanto per nascondere un errore nel campione di test.
+## Se i test falliscono
 
-## Correggere e ripetere
-
-Correggi i dati di addestramento, le relative etichette o le impostazioni effettivamente disponibili nella tua installazione, poi addestra nuovamente il modello se necessario. Ripeti il test con lo stesso protocollo e mantieni un campione indipendente. Documenta versione, dati, risultati e regressioni. Un buon risultato sul campione non garantisce le stesse prestazioni su tutti i documenti futuri.
-
-Non è stato eseguito alcun test di prestazioni per le immagini di questa pagina.
+Importa più campioni e più vari del tipo di documento che ha fallito, addestra di nuovo e ripeti il test con gli stessi documenti. Vedi [Buone pratiche](best-practices.md).

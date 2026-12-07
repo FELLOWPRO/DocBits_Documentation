@@ -96,7 +96,7 @@ Das bestehende [Touchless Intelligence](../../administration-and-setup/touchless
 
 ## Einstellungs-Assistent: zusätzliche Aktionen und Seitenerklärungen
 
-Der [Einstellungs-Assistent](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), einschließlich proaktiver Warnungen zum Zustand von E-Mail- und FTP-Importen, wurde bereits in VESTA ausgeliefert. NOVA ergänzt diese Funktionen um weitere Aktionen und Kontextinformationen:
+Der [Einstellungs-Assistent](../../administration-and-setup/settings/settings-assistant/README.md), einschließlich proaktiver Warnungen zum Zustand von E-Mail- und FTP-Importen, wurde bereits in VESTA ausgeliefert. NOVA ergänzt diese Funktionen um weitere Aktionen und Kontextinformationen:
 
 * **Verbindungsaktionen aus einer Statuswarnung.** Öffnen Sie die betroffene Verbindung, prüfen Sie die angebotene Aktion und bestätigen Sie diese im Assistenten. Statuswarnungen lassen sich auch ausblenden. Die grundlegenden Warnkarten pro Importkanal sowie ihre Fehler- und Wiederholungsinformationen sind bereits in VESTA vorhanden.
 * **Sichtbare Deaktivierungshistorie.** Wo aufgezeichnet, zeigt ein deaktivierter Import an, wann er deaktiviert wurde und von wem.
@@ -137,7 +137,7 @@ Siehe [E-Dokumenten-Validierungsregeln](../../administration-and-setup/settings/
 * **Unterstützung für signierte E-Mails.** Opaque signierte S/MIME-Nachrichten mit Rechnungen können entpackt statt übersprungen werden.
 * **E-Mail-Konfigurationshistorie und -status.** Importeinstellungen zeigen an, wer eine Konfiguration zuletzt gespeichert oder aktiviert hat. Der E-Mail-Eingangsschalter spiegelt den gespeicherten aktiven Status wider, einschließlich einer neu gespeicherten Konfiguration.
 
-Siehe [FTP-Import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) und [FTP-Importverbindung testen](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Siehe [FTP-Import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) und [FTP-Importverbindung testen](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Dokumentenverarbeitung und Extraktion
 

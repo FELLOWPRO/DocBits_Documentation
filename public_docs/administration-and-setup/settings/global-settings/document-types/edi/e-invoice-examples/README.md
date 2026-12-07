@@ -35,7 +35,7 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="xrechnung-2.1.md" %}
-[XRechnung 2.1](xrechnung-2.1.md)
+[XRechnung 2.1](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 2.2:**
@@ -47,7 +47,7 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="xrechnung-2.2.md" %}
-[XRechnung 2.2](xrechnung-2.2.md)
+[XRechnung 2.2](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 2.3:**
@@ -59,7 +59,7 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="xrechnung-2.3.md" %}
-[XRechnung 2.3](xrechnung-2.3.md)
+[XRechnung 2.3](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 3.0:**
@@ -71,7 +71,7 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="xrechnung-3.0.md" %}
-[XRechnung 3.0](xrechnung-3.0.md)
+[XRechnung 3.0](README.md)
 {% endcontent-ref %}
 
 **XRechnung Cross Industry Invoice:**
@@ -83,7 +83,7 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="xrechnung-cross-industry-invoice.md" %}
-[XRechnung Cross Industry Invoice](xrechnung-cross-industry-invoice.md)
+[XRechnung Cross Industry Invoice](README.md)
 {% endcontent-ref %}
 
 **FacturX:**
@@ -100,5 +100,5 @@ Wie die Datei exportiert wird:
 Wie die Datei exportiert wird:
 
 {% content-ref url="facturx.md" %}
-[FacturX](facturx.md)
+[FacturX](README.md)
 {% endcontent-ref %}

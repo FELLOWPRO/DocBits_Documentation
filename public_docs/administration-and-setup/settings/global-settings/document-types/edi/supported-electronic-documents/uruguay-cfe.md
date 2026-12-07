@@ -7,7 +7,7 @@ description: Unterstützung für das elektronische Dokument URUGUAY CFE in DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Uruguay](countries/uruguay.md). Für Gutschrifteinträge sind im geprüften Status keine eigenen Extraktionspakete ausgewiesen. Bestätigen Sie die CFE-Version und die tatsächlich verwendete Rechnungs- oder Gutschriftzuordnung.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Uruguay](uruguay.md). Für Gutschrifteinträge sind im geprüften Status keine eigenen Extraktionspakete ausgewiesen. Bestätigen Sie die CFE-Version und die tatsächlich verwendete Rechnungs- oder Gutschriftzuordnung.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -34,5 +34,5 @@ CFE (Comprobante Fiscal Electrónico) ist der uruguayische Standard für elektro
 ## Verwandte Themen
 
 * [Unterstützte elektronische Dokumente](./)
-* [Uruguay CFE 24](uruguay-cfe-24.md)
-* [Uruguay CFE 25](uruguay-cfe-25.md)
+* [Uruguay CFE 24](uruguay-cfe.md)
+* [Uruguay CFE 25](uruguay-cfe.md)

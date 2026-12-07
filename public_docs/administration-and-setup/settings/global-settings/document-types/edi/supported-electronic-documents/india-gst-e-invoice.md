@@ -7,7 +7,7 @@ description: India GST E-Rechnung – Unterstützung elektronischer Dokumente in
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Indien](countries/india.md). Der dokumentierte Adapter verarbeitet SignedInvoice-XML. Setzen Sie nicht voraus, dass unbearbeitetes IRP-JSON, ein QR-Bild oder ein PDF-Scan denselben Extraktionspfad verwendet.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Indien](india.md). Der dokumentierte Adapter verarbeitet SignedInvoice-XML. Setzen Sie nicht voraus, dass unbearbeitetes IRP-JSON, ein QR-Bild oder ein PDF-Scan denselben Extraktionspfad verwendet.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -102,5 +102,5 @@ DocBits erkennt Indien GST E-Rechnungsdokumente anhand des Wurzelelements:
 
 ## Verwandte Themen
 
-- [Derzeit unterstützte E-Invoice-Standards](../currently-supported-e-invoice-standards/README.md)
+- [Derzeit unterstützte E-Invoice-Standards](README.md)
 - [Unterstützte elektronische Dokumente](./)

@@ -30,11 +30,11 @@ Der Tab **Selection rules** jedes Bildschirms enthält die Regeln, die das Layou
 
 #### Verwandte Seiten
 
-* [Zweck und Verwendung](purpose-and-use.md)
+* [Zweck und Verwendung](README.md)
 * [Navigieren im Layout Builder](navigating-the-layout-manager.md)
 * [Konfigurieren von Feldeigenschaften](configuring-field-properties.md)
 * [Verwendung der Vorlagenvorschau](using-the-template-preview.md)
 * [Änderungen speichern und anwenden](save-and-apply-changes.md)
 * [Layout-Auswahlregeln](layout-selection-rules.md)
-* [Bewährte Vorgehensweisen](best-practices.md)
+* [Bewährte Vorgehensweisen](README.md)
 * [Fehlerbehebung](troubleshooting.md)

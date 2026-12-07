@@ -7,7 +7,7 @@ description: KSEF elektronische Dokumentenunterstützung in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Polen](countries/poland.md). FA2 und FA3 verwenden unterschiedliche Strukturen. Bestätigen Sie das Quellschema und testen Sie die passende Zuordnung. Das Einlesen übermittelt keine Rechnung an KSeF.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Polen](poland.md). FA2 und FA3 verwenden unterschiedliche Strukturen. Bestätigen Sie das Quellschema und testen Sie die passende Zuordnung. Das Einlesen übermittelt keine Rechnung an KSeF.
 {% endhint %}
 
 | Eigenschaft          | Wert                                     |
@@ -34,5 +34,5 @@ KSeF ist das polnische nationale E-Rechnungssystem, das vom Finanzministerium be
 ## Verwandte Seiten
 
 * [Unterstützte elektronische Dokumente](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* [KSeF FA2](ksef.md)
+* [KSeF FA3](ksef.md)

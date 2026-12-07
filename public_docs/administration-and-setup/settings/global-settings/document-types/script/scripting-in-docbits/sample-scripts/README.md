@@ -28,6 +28,6 @@ Produktionsreife Skriptbeispiele für häufige DocBits-Automatisierungsanwendung
 ### Legacy-Beispiele
 - [Berechnung der Gesamtkosten](calculating-total-charges-script-for-docbits-1.md) — Fracht- und Verpackungsbeträge summieren
 - [Leere Zeilen löschen](delete-lines-with-empty-quantity-and-amount.md) — Zeilen mit Menge/Betrag null entfernen
-- [Exportzertifikat-Referenznummern](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Referenznummern mit führenden Nullen auffüllen
-- [Erweiterte Rechnungsnummern](generating-extended-invoice-numbers-script-for-docbits-1.md) — Rechnungs-ID und Bestellnummer verketten
+- [Exportzertifikat-Referenznummern](more-examples.md) — Referenznummern mit führenden Nullen auffüllen
+- [Erweiterte Rechnungsnummern](more-examples.md) — Rechnungs-ID und Bestellnummer verketten
 - [USD als Standardwährung](usd-as-default-currency.md) — USD als Standardwährung festlegen

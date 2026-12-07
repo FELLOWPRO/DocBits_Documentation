@@ -7,7 +7,7 @@ description: Ecuador SRI (Factura Electrónica, SRI 1.0.0 – 2.1.0) Unterstütz
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Ecuador](countries/ecuador.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und den Typ des Quelldokuments.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Ecuador](ecuador.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und den Typ des Quelldokuments.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -93,5 +93,5 @@ Das Wurzelelement ist `<factura>` mit `id="comprobante"`. Das `version`-Attribut
 
 ## Verwandte Themen
 
-- [Aktuell unterstützte E-Rechnungsstandards](../currently-supported-e-invoice-standards/README.md)
+- [Aktuell unterstützte E-Rechnungsstandards](README.md)
 - [Unterstützte elektronische Dokumente](./)

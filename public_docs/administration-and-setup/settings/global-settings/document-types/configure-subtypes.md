@@ -1,6 +1,6 @@
 # Untertypen konfigurieren
 
-Verwenden Sie einen Untertyp, wenn Rechnungen desselben Dokumenttyps unterschiedliche Felder, ein anderes Validierungslayout oder eigene Verarbeitungsskripte benötigen. Erstellen Sie zuerst einen [Untertyp](creating-a-new-sub-type.md), öffnen Sie dann **Einstellungen → Dokumenttypen**, wählen Sie den Dokumenttyp und öffnen Sie **Untertypen Von Dokumenten**. Öffnen Sie in der Zeile des Untertyps **Aktionen** (die drei Punkte). Das Menü bietet **Felder**, **Layout Builder** und **Skripte**; es enthält außerdem [Kopieren, Bearbeiten und Löschen](using-actions.md).
+Verwenden Sie einen Untertyp, wenn Rechnungen desselben Dokumenttyps unterschiedliche Felder, ein anderes Validierungslayout oder eigene Verarbeitungsskripte benötigen. Erstellen Sie zuerst einen [Untertyp](document-sub-types.md), öffnen Sie dann **Einstellungen → Dokumenttypen**, wählen Sie den Dokumenttyp und öffnen Sie **Untertypen Von Dokumenten**. Öffnen Sie in der Zeile des Untertyps **Aktionen** (die drei Punkte). Das Menü bietet **Felder**, **Layout Builder** und **Skripte**; es enthält außerdem [Kopieren, Bearbeiten und Löschen](using-actions.md).
 
 <figure><img src="../../../../.gitbook/assets/subtype-actions-menu-de-20261011.png" alt="Aktionen-Menü eines Dokument-Untertyps mit Felder, Layout Builder, Skripte, Kopieren, Bearbeiten und Löschen"><figcaption><p>Wählen Sie den Teil des Untertyps, den Sie konfigurieren möchten.</p></figcaption></figure>
 

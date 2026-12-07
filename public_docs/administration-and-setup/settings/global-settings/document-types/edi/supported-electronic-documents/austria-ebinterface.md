@@ -7,7 +7,7 @@ description: Unterstützung für das elektronische Dokument AUSTRIA EBINTERFACE 
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Österreich](countries/austria.md). Gleichen Sie den XML-Namespace mit der konfigurierten Version ab. Ein anderer Namespace kann eine andere Zuordnung erfordern.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Österreich](austria.md). Gleichen Sie den XML-Namespace mit der konfigurierten Version ab. Ein anderer Namespace kann eine andere Zuordnung erfordern.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -95,6 +95,6 @@ Alle Versionen verwenden das Wurzelelement `<eb:Invoice>` mit dem jeweiligen Nam
 
 ## Verwandte
 
-- [Austria ebInterface 6.0](austria-ebinterface-6-0.md)
-- [Austria ebInterface 6.1](austria-ebinterface-6-1.md)
+- [Austria ebInterface 6.0](austria-ebinterface.md)
+- [Austria ebInterface 6.1](austria-ebinterface.md)
 - [Unterstützte elektronische Dokumente](./)

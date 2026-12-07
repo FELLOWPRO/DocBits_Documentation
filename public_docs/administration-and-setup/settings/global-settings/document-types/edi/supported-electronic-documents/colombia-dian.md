@@ -7,7 +7,7 @@ description: Unterstützung für elektronische Dokumente aus Kolumbien (DIAN) in
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Kolumbien](countries/colombia.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Bestätigen Sie die tatsächlich verwendete Zuordnung, statt die Unterstützung aus dem Rechnungseintrag abzuleiten.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Kolumbien](colombia.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Bestätigen Sie die tatsächlich verwendete Zuordnung, statt die Unterstützung aus dem Rechnungseintrag abzuleiten.
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -85,5 +85,5 @@ Das Wurzelelement ist `<Invoice>` (UBL 2.1) für Rechnungen und `<CreditNote>` f
 
 ## Verwandte Themen
 
-- [Aktuell unterstützte E-Rechnungsstandards](../currently-supported-e-invoice-standards/README.md)
+- [Aktuell unterstützte E-Rechnungsstandards](README.md)
 - [Unterstützte elektronische Dokumente](./)

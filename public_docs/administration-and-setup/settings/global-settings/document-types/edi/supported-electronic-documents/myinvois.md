@@ -7,7 +7,7 @@ description: MYINVOIS elektronische Dokumentenunterstützung in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Malaysia](countries/malaysia.md). Der geprüfte Extraktionspfad ist XML-basiert. Die nationale Plattform akzeptiert auch JSON. Das belegt jedoch keine JSON-Importunterstützung in dieser DocBits-Zuordnung.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Malaysia](malaysia.md). Der geprüfte Extraktionspfad ist XML-basiert. Die nationale Plattform akzeptiert auch JSON. Das belegt jedoch keine JSON-Importunterstützung in dieser DocBits-Zuordnung.
 {% endhint %}
 
 | Eigenschaft          | Wert                                                              |

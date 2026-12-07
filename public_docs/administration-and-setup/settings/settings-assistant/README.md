@@ -27,4 +27,4 @@ Hat eine Antwort keine brauchbare Quelle, versuchen Sie eine genauere Frage oder
 
 Der Assistent durchsucht **öffentliche DocBits-Hilfeseiten**. Er durchsucht nicht die in Ihrer Organisation hochgeladenen Rechnungen oder andere Geschäftsdokumente. Für deren Suche siehe [Fulltext Search](../document-processing/module/fulltext-search.md).
 
-Mehr dazu, [wie die Dokumentationssuche aktuell bleibt](documentation-search.md).
+Mehr dazu, [wie die Dokumentationssuche aktuell bleibt](README.md).

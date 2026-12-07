@@ -7,7 +7,7 @@ description: PARAGUAY SIFEN elektronische Dokumentenunterstützung in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Paraguay](countries/paraguay.md). Für die Gutschrift-Klassifizierungseinträge sind im geprüften Status keine eigenen Extraktionspakete ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und betrachten Sie die Bezeichnungen nicht als austauschbar.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Paraguay](paraguay.md). Für die Gutschrift-Klassifizierungseinträge sind im geprüften Status keine eigenen Extraktionspakete ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und betrachten Sie die Bezeichnungen nicht als austauschbar.
 {% endhint %}
 
 | Eigenschaft          | Wert                                                          |
@@ -34,4 +34,4 @@ SIFEN ist Paraguays nationales integriertes E-Rechnungssystem, das von der SET b
 ## Verwandte Seiten
 
 * [Unterstützte elektronische Dokumente](./)
-* [Paraguay SIFEN 150](paraguay-sifen-150.md)
+* [Paraguay SIFEN 150](paraguay-sifen.md)

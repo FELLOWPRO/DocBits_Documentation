@@ -1,6 +1,8 @@
 # Case 15: Charge Line - Charge Per Unit Outside Tolerance (Rejected)
 
-The following scenario is an illustrative configured mapping, not a verified deployed default template. Actual output, amounts, signs and document types depend on the active `conflict_resolution` rules and expressions, export mapping and approval decisions. Any debit or credit note described below is conditional on that configuration; the example does not guarantee automatic issuance or legal compliance.
+{% hint style="info" %}
+This is an illustrative example of a configured mapping, not a default behavior. Actual results depend on your active rules, export mapping and approval decisions. See the [overview](README.md).
+{% endhint %}
 
 ## Scenario
 

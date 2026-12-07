@@ -13,3 +13,8 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/document-processing/import/test-multi-email-import-and-handling-tests: administration-and-setup/settings/document-processing/import/README.md
+    administration-and-setup/settings/document-processing/import/test-email-import-and-handling-tests: administration-and-setup/settings/document-processing/import/README.md
+    administration-and-setup/settings/document-processing/import/test-ftp-import-connection: administration-and-setup/settings/document-processing/import/README.md
+    administration-and-setup/settings/document-processing/import/test-file-import-1: administration-and-setup/settings/document-processing/import/README.md
+    administration-and-setup/settings/document-processing/rule-manager/transactionconfig-pro-template/charge-per-unit-outside-tolerance-rejected-1: administration-and-setup/settings/document-processing/rule-manager/transactionconfig-pro-template/charge-per-unit-outside-tolerance-rejected.md

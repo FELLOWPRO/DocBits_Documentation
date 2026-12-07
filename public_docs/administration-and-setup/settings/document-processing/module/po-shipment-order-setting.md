@@ -2,17 +2,17 @@
 
 ## **Przegląd**
 
-Sekcja **Zamówienie wysyłki PO** zawiera szczegółowe informacje dotyczące statusu dostawy i faktur dla dopasowanych pozycji zamówienia zakupu. Ta sekcja pojawia się w ramach ekranu **Dopasowanie zamówienia zakupu**, gdy funkcja jest włączona.
+Sekcja **Zamówienie wysyłki PO** zawiera szczegółowe informacje dotyczące statusu dostawy i faktur dla dopasowanych pozycji zamówienia zakupu. Pomaga, gdy zamówienie zakupu jest dostarczane i fakturowane w kilku częściach: widzisz dla każdej pozycji, ile zostało wysłane, ile zafakturowane i ile pozostaje jeszcze do zafakturowania. Ta sekcja pojawia się w ramach ekranu **Dopasowanie zamówienia zakupu**, gdy funkcja jest włączona.
 
 ## **Jak włączyć**
 
 Aby aktywować tę funkcję:
 
-1. Przejdź do **Ustawienia** → **Moduł**.
+1. Przejdź do **Ustawienia** → **Przetwarzanie dokumentów** → **Moduł** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
 2. Otwórz sekcję **Zamówienie zakupu** (*Dopasowanie i walidacja zamówień*).
 3.  Włącz opcję **Zamówienie wysyłki PO**.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pl.png" alt="Sekcja Zamówienie zakupu w Ustawienia → Moduł z przełącznikiem Zamówienie wysyłki PO" width="563"><figcaption><p>Ustawienia → Moduł → Zamówienie zakupu</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pl.png" alt="Sekcja Zamówienie zakupu w Ustawienia → Przetwarzanie dokumentów → Moduł z przełącznikiem Zamówienie wysyłki PO" width="563"><figcaption><p>Ustawienia → Przetwarzanie dokumentów → Moduł → Zamówienie zakupu</p></figcaption></figure></div>
 
 Ta sama sekcja zawiera jeszcze dwa przełączniki: **Panel PO** dodaje do nawigacji panel zamówień zakupu, a **Panel zamówień wysyłkowych** dodaje panel zamówień wysyłkowych, który wyświetla przychodzące dostawy dla każdej pozycji zamówienia zakupu.
 

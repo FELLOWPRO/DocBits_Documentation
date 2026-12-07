@@ -1,24 +1,23 @@
 # PagoPA
 
+{% hint style="info" %}
+Ta strona jest odniesieniem do nazw wyodrębnianych pól, które są zwracane w odpowiedzi API dokumentu. Przydaje się głównie partnerom integracyjnym oraz przy mapowaniu pól w eksportach i walidacji.
+{% endhint %}
+
 ## Przegląd
 
 **PagoPA** to standard płatniczego kodu QR włoskiej administracji publicznej. Każda faktura wystawiona przez organ PA we Włoszech (gminy, uniwersytety, ochrona zdrowia, organy podatkowe) zawiera kod QR PagoPA. DocBits dekoduje payload i zwraca cztery wymagane pola płatności w odpowiedzi API dokumentu.
 
+Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawierają; są rozpoznawane automatycznie, a w przeciwnym razie ignorowane.
+
 ### Przegląd funkcji
 
-Payloady PagoPA są zwarte i ściśle strukturalne: dokładnie **pięć pól oddzielonych pionową kreską** w jednej linii. Kwoty są kodowane w **centach** (liczba całkowita) i automatycznie konwertowane przez ekstraktor na dziesiętne euro. Wiodące zera w `codice_avviso` (18-cyfrowe powiadomienie płatności) są zachowywane — nie wolno go nigdy interpretować jako liczby całkowitej, ponieważ jest to identyfikator o stałej szerokości.
-
-#### Kluczowe korzyści
-
-* **Obowiązkowe pokrycie** dla faktur PA we Włoszech: `codice_avviso` i kod fiskalny wierzyciela wyodrębniane do nazwanych pól.
-* **Bezpieczna obsługa numeryczna**: 18-cyfrowy `codice_avviso` zachowuje wiodące zera; kwota w centach jest również udostępniana jako float euro.
-
-***
+Payloady PagoPA są zwarte i ściśle strukturalne: dokładnie **sześć segmentów oddzielonych pionową kreską** w jednej linii (dwa segmenty prefiksu `PAGOPA|002`, po których następują cztery pola danych). Kwoty są kodowane w **centach** (liczba całkowita) i automatycznie konwertowane przez ekstraktor na dziesiętne euro. Wiodące zera w `codice_avviso` (18-cyfrowe powiadomienie płatności) są zachowywane — nie wolno go nigdy interpretować jako liczby całkowitej, ponieważ jest to identyfikator o stałej szerokości.
 
 ### Wykrywanie
 
 - Magiczny prefiks: `PAGOPA|002|`
-- Dokładnie **5 pól oddzielonych pionową kreską** po prefiksie: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
+- Dokładnie **cztery pola danych** po prefiksie `PAGOPA|002|`: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
 - **Tylko EUR** — żadna inna waluta nie jest zgodna ze specyfikacją
 
 ### Wyodrębnione pola
@@ -44,17 +43,6 @@ Wszystkie pola używają prefiksu `pagopa_`:
 }
 ```
 
-***
+### Jak włączyć
 
-### Jak włączyć funkcję
-
-Parsowanie PagoPA jest objęte ogólnym przełącznikiem **Ekstrakcja kodów kreskowych / QR** — nie jest wymagana konfiguracja specyficzna dla standardu.
-
-1. **Otwórz Ustawienia**:
-   * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
-2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   * Ustaw przełącznik na włączony.
-
-Pełną listę standardów płatniczych kodów QR znajdziesz na stronie [Przegląd](./README.md).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).

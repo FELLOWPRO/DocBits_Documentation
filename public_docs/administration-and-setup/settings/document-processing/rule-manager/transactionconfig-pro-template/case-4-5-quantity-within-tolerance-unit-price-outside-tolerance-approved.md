@@ -1,63 +1,63 @@
-# Przypadek 4, 5: Ilość w tolerancji; cena poza tolerancją — zatwierdzenie
+# Przypadki 4, 5: Ilość w granicach tolerancji, cena jednostkowa poza tolerancją (zatwierdzona)
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne działanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
-Ilość na fakturze mieści się w tolerancji, ale cena jednostkowa wykracza poza dopuszczalny zakres tolerancji. Jednakże ta różnica w cenie jednostkowej została sprawdzona i zatwierdzona przez uprawnione osoby.
+Ilość na fakturze mieści się w tolerancji, ale cena jednostkowa wykracza poza dopuszczalny zakres tolerancji. Odchylenie ceny jednostkowej zostało jednak sprawdzone i zatwierdzone przez uprawnione osoby.
 
 ## Działanie:
 
-System dostosowuje cenę jednostkową do zamówienia i stosuje wszelkie niezbędne opłaty za pozycje w celu uwzględnienia różnicy.
+Przykładowe mapowanie dostosowuje cenę jednostkową do zamówienia i stosuje niezbędne opłaty pozycyjne w celu uwzględnienia różnicy.
 
 ## Przykład:
 
 **Purchase Order (PO):**
 
-Quantity: <mark style="color:green;">100</mark> units
+Quantity: 100 units
 
-Cena jednostkowa: $10.00 za sztukę
+Unit Price: $10.00 per unit
 
-Total Amount: <mark style="color:purple;">$1,000.00</mark>
+Total Amount: $1,000.00
 
 **Invoice Received:**
 
-Ilość: <mark style="color:green;">100</mark> jednostek (w granicach tolerancji)
+Quantity: 100 units (w granicach tolerancji)
 
-Cena jednostkowa: <mark style="color:red;">$11.00</mark> za sztukę (tolerancja zewnętrzna ±5%)
+Unit Price: $11.00 per unit (poza tolerancją ±5%)
 
-Total Amount: <mark style="color:red;">$1,100.00</mark>
+Total Amount: $1,100.00
 
 **Tolerance Levels:**
 
 Quantity Tolerance: ±2%
 
-Tolerancja ceny jednostkowej: ±5% (oczekiwany zakres: $9.50–$10.50)
+Unit Price Tolerance: ±5% (oczekiwany zakres: $9.50 do $10.50)
 
 **Approval:**
 
-• Cena jednostkowa $11.00 wykracza poza zakres tolerancji, ale została ręcznie zatwierdzona przez odpowiedni dział.
+* Cena jednostkowa $11.00 wykracza poza zakres tolerancji, ale została ręcznie zatwierdzona przez odpowiedni dział.
 
-Ponieważ ilość mieści się w tolerancji, ale cena jednostkowa wykracza poza tolerancję (mimo to zatwierdzona), system:
+Ponieważ ilość mieści się w tolerancji, a cena jednostkowa wykracza poza tolerancję (choć została zatwierdzona), przykładowe mapowanie wykonuje następujące kroki:
 
-1\. **Dostosuj cenę jednostkową**: System dostosowuje cenę jednostkową z powrotem do ceny jednostkowej PO, ponieważ rozbieżność została zatwierdzona:
+1. **Dostosuj cenę jednostkową**: Przykładowe mapowanie przywraca cenę jednostkową z PO, ponieważ odchylenie zostało zatwierdzone:
 
-• **skorygowana cena jednostkowa = $10.00 za jednostkę**
+* **Adjusted Unit Price = $10.00 per unit**
 
-• **Skorygowana kwota całkowita = 100 jednostek × $10.00 za jednostkę = $1,000.00**
+* **Adjusted Total Amount = 100 units × $10.00 per unit = $1,000.00**
 
-2\. **Zastosuj opłatę za pozycję za różnicę**: Ponieważ zatwierdzona cena jednostkowa wynosząca $11.00 jest wyższa niż cena jednostkowa PO wynosząca $10.00, system nalicza opłatę za pozycję w celu uwzględnienia tej różnicy:
+2. **Zastosuj opłatę pozycyjną za różnicę**: Ponieważ zatwierdzona cena jednostkowa $11.00 jest wyższa niż cena jednostkowa z PO wynosząca $10.00, przykładowe mapowanie stosuje opłatę pozycyjną w celu uwzględnienia tej różnicy:
 
-• **Kwota opłaty za pozycjej = (Zatwierdzona cena jednostkowa na fakturze - PO Cena jednostkowa) × Ilość**
+* **Line Charge Amount = (Approved Invoice Unit Price - PO Unit Price) × Quantity**
 
-• **Kwota opłaty za linię = ($11.00 - $10.00) × 100 jednostek = $100.00**
+* **Line Charge Amount = ($11.00 - $10.00) × 100 units = $100.00**
 
-3\. **Przetwórz fakturę**: System przetwarza fakturę za pomocą:
+3. **Przetwórz fakturę**: Przykładowe mapowanie przetwarza fakturę z następującymi wartościami:
 
-• **Base Amount:** $1,000.00
+* **Base Amount:** $1,000.00
 
-• **Line Charge:** $100.00
+* **Line Charge:** $100.00
 
-• **Całkowita przetworzona kwota:** $1,100.00
-
-Zapewnia to, że chociaż podstawowe wartości PO zostaną zachowane w celu zapewnienia spójności, zatwierdzona różnica w cenie jednostkowej zostanie uwzględniona w dodatkowej opłacie za pozycję, co skutkuje dokładnym przetwarzaniem finansowym i prowadzeniem rejestrów.
+* **Total Processed Amount:** $1,100.00

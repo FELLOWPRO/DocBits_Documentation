@@ -4,21 +4,9 @@ description: "Svefaktura 1.0 jest wymienionym szwedzkim wariantem."
 
 # Szwecja
 
-Skorzystaj z tego przewodnika, aby ustalić skonfigurowaną rodzinę i zakres wersji przed testowaniem pliku źródłowego.
+Ten przewodnik pokazuje, jakie formaty e-faktur DocBits ma skonfigurowane dla Szwecji, jakie wersje i składnie obejmują wpisy oraz gdzie znaleźć je w ustawieniach. Wskazuje, co sprawdzić przed testowaniem przychodzącej e-faktury z tego kraju.
 
 [Wszystkie kraje i zakres obsługi](README.md)
-
-## Film objaśniający dla kraju
-
-Narracja i napisy WebVTT w wybranym języku wyjaśniają wybór formatu, konfigurację i kontrole akceptacyjne.
-
-Ten przegląd bez wprowadzania zmian pokazuje istniejącą konfigurację kraju w DocBits. Sprawdź używane źródło i aktywną wersję, a następnie przetestuj reprezentatywne faktury, noty kredytowe i eksporty we własnej organizacji.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/pl.mp4" %}
-
-[Szwecja — Film objaśniający dla kraju](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/pl.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/pl.vtt)
 
 ## Warianty i ograniczenia wersji
 
@@ -28,38 +16,24 @@ Svefaktura 1.0 jest wymienionym szwedzkim wariantem.
 
 Odróżniaj tę starszą rodzinę od Peppol BIS Billing 3.0. Sprawdź, którego profilu oczekuje odbiorca.
 
-Tabele przedstawiają wyniki kontroli katalogu środowiska deweloperskiego z 17 października 2026 i odpowiadającego mu kodu przetwarzania. Opisują dostępne reguły i komponenty konfiguracji, a nie certyfikację każdego pliku, wymogu prawnego czy wdrożenia produkcyjnego. Twoja organizacja może nadpisać ustawienia domyślne.
+## Formaty i komponenty
 
-## Macierz sprawdzonych reguł i komponentów
+Każdy format z tabeli ma skonfigurowane wszystkie cztery komponenty (rozpoznawanie, Transformation, Preview i Extraction Paths). Typ dokumentu to typ, pod którym wyszukiwana jest konfiguracja. Transformacja może mimo to sklasyfikować notę kredytową za pomocą mapowania faktury, dlatego przetestuj notę kredytową i sprawdź zapisany typ dokumentu.
 
-| Dokładne oznaczenie formatu | Klucz dokumentu reguły | Dostępne komponenty |
-| --- | --- | --- |
-| `SVEFAKTURA 1.0` | `INVOICE` | C / T / P / E |
+| Format           | Typ dokumentu |
+| ---------------- | ------------- |
+| `SVEFAKTURA 1.0` | Faktura       |
 
-C = klasyfikacja, T = Transformation, P = Preview, E = Extraction Paths. Klucz dokumentu służy do wyszukiwania reguł i konfiguracji; nie gwarantuje ostatecznej zapisanej wartości invoice_type. Transformacja może sklasyfikować notę kredytową za pomocą mapowania INVOICE.
+## Film objaśniający
 
-Myślnik oznacza, że kontrola statusu nie wykazała dedykowanego komponentu dla tej dokładnej pary formatu i klucza dokumentu. Nie wyklucza to mapowania współdzielonego lub rezerwowego. Zanim oprzesz się na tej ścieżce, sprawdź faktycznie używany mechanizm wyboru mapowania i reprezentatywny plik.
+Ten krótki film pokazuje wybór formatu i konfigurację dla kraju: Szwecja.
 
-## Znajdź mapowanie w DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-sweden-pl.png" alt="Szwecja"><figcaption><p>Rzeczywisty interfejs środowiska deweloperskiego: przykładowy format i dostępne komponenty konfiguracji. Pozostałe wersje wymieniono w macierzy.</p></figcaption></figure>
-
-## Kontrole akceptacyjne
-
-Kontrola komponentów potwierdza obecność konfiguracji. Nie jest testem pełnego przetwarzania każdej wersji. Przetestuj dokładną zawartość danych oraz ścieżkę faktury lub noty kredytowej wymaganą przez integrację.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_sweden/v2/pl.mp4" %}
 
 ## Sprawdź format w swojej organizacji
 
-1. Zachowaj oryginalny plik XML lub PDF z osadzonym XML. Odczytaj przestrzeń nazw, schemat lub identyfikator dostosowania oraz zadeklarowaną wersję lub profil.
-
-2. Otwórz Ustawienia → Typy dokumentów → E-Doc dla odpowiedniego dokumentu biznesowego. Wyszukaj dokładny format dokumentu elektronicznego podany w przewodniku.
-
-3. Sprawdź faktycznie używane źródło Default lub Custom oraz aktywną wersję konfiguracji. Sprawdź Transformation, Preview i Extraction Paths. Zapisanie wersji roboczej nie powoduje jej aktywowania.
-
-4. Przetestuj reprezentatywne pliki źródłowe dla każdej wymaganej składni, wersji i rodzaju dokumentu biznesowego. Sprawdź kluczowe pola, kwoty, podatek, klasyfikację faktury lub noty kredytowej i eksport do ERP.
-
-5. Osobno potwierdź zasady walidacji i transport. Zachowaj mapowania niestandardowe oraz sprawdź zatwierdzenia i historię eksportu przed ponownym uruchomieniem istniejących dokumentów.
+Zachowaj oryginalny plik XML (lub PDF z osadzonym XML) i odczytaj z niego zadeklarowaną wersję lub profil. Następnie otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Faktura → E-Doc** i wyszukaj dokładne oznaczenie formatu z powyższej tabeli. Ogólną procedurę, w tym testowanie i bezpieczną aktywację, opisano w sekcji [Sprawdź format w swojej organizacji](README.md#sprawdz-format-w-swojej-organizacji). Co oznaczają komponenty, wyjaśniono w sekcji [Jak prawidłowo odczytywać macierz obsługi](README.md#jak-prawidlowo-odczytywac-macierz-obslugi).
 
 ## Powiązana dokumentacja formatu
 
-- [🇸🇪 SVEFAKTURA 1.0](svefaktura-1-0.md)
+* [🇸🇪 SVEFAKTURA 1.0](svefaktura-1-0.md)

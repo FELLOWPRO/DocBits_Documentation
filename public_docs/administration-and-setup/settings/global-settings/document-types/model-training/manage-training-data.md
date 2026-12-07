@@ -1,39 +1,20 @@
 # Zarządzanie danymi treningowymi
 
-## Zarządzaj istniejącymi danymi treningowymi, w tym dodawaniem, edytowaniem lub usuwaniem rekordów.
+Lista treningowa na stronie [Trenowanie modelu](README.md) pokazuje według nazwy pliku dokumenty przykładowe zaimportowane dla typu dokumentu. Przykładów treningowych, które DocBits zbiera automatycznie z przetworzonych dokumentów, tu nie ma; są jedynie liczone w **Eksportowano** i **Company Σ**. Możesz dodawać dokumenty i ponownie je usuwać.
 
+## Dodawanie dokumentów
 
+Użyj **Import**, aby dodać dokumenty PDF, zob. [Import przykładowych dokumentów do trenowania modelu](import-data-model-training.md). Dokumentu, który już jest na liście, nie można dodać dwa razy.
 
-**Aby skutecznie zarządzać danymi treningowymi, możesz wykonać następujące kroki:**&#x20;
+## Usuwanie dokumentów
 
-**Dodawanie nowych rekordów:**&#x20;
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Szkolenie modelowe** na karcie typu dokumentu.
+2. W wierszu dokumentu otwórz menu z trzema kropkami w kolumnie **Actions** i wybierz **Delete**.
 
-* Zbierz nowe dokumenty, które posłużą jako dane treningowe dla Twojego modelu.&#x20;
-* Upewnij się, że dokumenty te stanowią reprezentatywną próbkę różnych typów danych, które model ma przetwarzać.&#x20;
-* Prześlij nowe rekordy do swojego repozytorium danych treningowych.&#x20;
+Usuwaj dokumenty, które nie są reprezentatywne, należą do innego typu dokumentu lub zostały zaimportowane przez pomyłkę. **Delete** działa natychmiast, nie prosi o potwierdzenie i nie można go cofnąć.
 
-**Edytowanie istniejących rekordów**:&#x20;
+Edycja dokumentu treningowego, jego etykiet lub metadanych nie jest możliwa. Aby poprawić próbkę, usuń ją i zaimportuj poprawiony plik.
 
-* Regularnie przeglądaj istniejące dane treningowe i aktualizuj je w razie potrzeby. Może to obejmować edytowanie metadanych dokumentów, dodawanie dodatkowych etykiet albo usuwanie błędnych lub niereprezentatywnych rekordów.&#x20;
+## Po zmianach
 
-**Usuwanie rekordów:**&#x20;
-
-* Zidentyfikuj rekordy przestarzałe, niedokładne lub niemające już znaczenia i usuń je ze zbioru danych treningowych.&#x20;
-* Upewnij się, że masz jasno określony proces decydowania o tym, które rekordy usunąć, i udokumentuj ten proces.&#x20;
-
-**Wersjonowanie danych treningowych:**&#x20;
-
-* Wdróż system kontroli wersji dla danych treningowych, aby śledzić zmiany i prowadzić przejrzystą historię zmian zbioru danych. Dzięki temu w razie potrzeby możesz przywracać starsze wersje danych treningowych i śledzić zmiany.&#x20;
-
-**Bezpieczeństwo danych treningowych:**&#x20;
-
-* Zadbaj o odpowiednią ochronę danych treningowych, zwłaszcza jeśli zawierają informacje wrażliwe lub poufne. Wdróż kontrolę dostępu, aby tylko upoważnieni użytkownicy mieli dostęp do danych treningowych, oraz szyfruj dane podczas przesyłania i przechowywania.&#x20;
-
-**Dokumentacja i śledzenie:**&#x20;
-
-* Dokumentuj wszystkie zmiany w danych treningowych, w tym dodawanie, edytowanie i usuwanie zbiorów danych. Dzięki temu możesz śledzić historię danych treningowych i mieć pewność, że dysponujesz aktualnymi i istotnymi danymi do trenowania modelu.&#x20;
-
-Regularnie zarządzając danymi treningowymi i je aktualizując, możesz zapewnić, że Twój model jest trenowany na aktualnych i reprezentatywnych danych oraz osiąga optymalną wydajność.
-
-
-
+Kliknij ponownie **Trenuj model**, aby model użył zmienionej listy, a następnie sprawdź wynik za pomocą [Test klasyfikacji](testing-the-model.md).

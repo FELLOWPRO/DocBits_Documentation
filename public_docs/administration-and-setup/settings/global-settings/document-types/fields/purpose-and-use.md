@@ -1,41 +1,22 @@
-# Cel i Zastosowanie
+# Cel i zastosowanie
 
-## Właściwa konfiguracja pól w DocBits ma kluczowe znaczenie dla zapewnienia poprawnego przechwytywania, przetwarzania i przechowywania danych.&#x20;
+**Ustawienia pola** określają dla każdego typu dokumentu, jak traktowane jest każde pole podczas przetwarzania i walidacji: czy musi być wypełnione, czy użytkownicy mogą je widzieć lub edytować, czy człowiek musi je potwierdzić oraz jak pewne musi być rozpoznanie, zanim wartość zostanie zaakceptowana bez ostrzeżenia.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_train_model_action.png" alt="Docbits Train Model Action"><figcaption></figcaption></figure>
+Otwórz stronę w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Pola** na karcie typu dokumentu.
 
-**Oto kilka powodów, dla których jest to ważne:**
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pl.png" alt="Strona Ustawienia pola typu dokumentu Faktura z suwakami rozpoznawania u góry i poniżej grupą pól"><figcaption><p>Ustawienia pola typu dokumentu Faktura: suwaki rozpoznawania u góry, poniżej po jednym wierszu na pole.</p></figcaption></figure>
 
-**Integralność Danych:**
+## Kiedy zmieniać ustawienia pól
 
-* Właściwa konfiguracja pól zapewnia, że dane wprowadzane do systemu są poprawne i spełniają wymagane standardy.&#x20;
-* Pomaga to uniknąć błędów i nieścisłości, które mogłyby prowadzić do nieprawidłowych analiz lub decyzji.
+* Wartość regularnie brakuje lub jest błędna, a użytkownicy nie mogą ukończyć dokumentu bez niej: oznacz pole jako **Wymagany**.
+* Wartość musi być zawsze sprawdzona przez człowieka, na przykład kwota, która jest wypłacana: użyj **Wymuszenia walidacji**.
+* Wartość jest tylko wyświetlana informacyjnie lub wypełniana przez skrypt: użyj **Tylko do czytania** lub **Ukryty**.
+* Zbyt wiele pól jest oznaczanych ostrzeżeniem o niskiej pewności lub niskim dopasowaniu, albo zbyt mało: dostosuj progi **OCR** i **Wynik dopasowania**.
 
+## O czym pamiętać
 
+* Zmiana dotyczy tylko wybranego typu dokumentu. Inne typy dokumentów zachowują własne ustawienia.
+* Zmiany w wierszach pól są stosowane po kliknięciu **Zapisz ustawienia**. **Przywróć ustawienia domyślne**, **Utwórz pole** i **Utwórz nową grupę** działają natychmiast.
+* Ustawienia takie jak **Wymagany** i **Wymuszenie walidacji** zmieniają to, co użytkownicy muszą zrobić, zanim dokument będzie mógł zostać zwalidowany. Po każdej zmianie sprawdź kilka prawdziwych dokumentów, najlepiej najpierw w organizacji testowej.
 
-**Spójność Danych:**
-
-* Spójna konfiguracja pól zapewnia, że dane są przechwytywane w jednolity sposób, co ułatwia porównywanie i analizę.&#x20;
-* Na przykład, jeśli pole do wprowadzania dat jest nieprawidłowo skonfigurowane i pozwala na różne formaty dat, może to prowadzić do nieporozumień i niespójności.
-
-
-
-**Walidacja Danych:**
-
-* Konfiguracja pól pozwala na ustawienie reguł walidacji w celu zapewnienia, że można wprowadzić tylko prawidłowe dane. Pomaga to wcześnie wykrywać błędy i poprawiać jakość danych.
-
-
-
-**Efektywność przetwarzania danych:**
-
-* Dokładna konfiguracja pól umożliwia wydajne przetwarzanie danych, ponieważ systemy są w stanie lepiej zrozumieć i przetworzyć dane. Poprawia to wydajność ekstrakcji, transformacji i ładowania danych (ETL).
-
-
-
-**Bezpieczeństwo danych:**
-
-* Właściwa konfiguracja pól może również pomóc w zapewnieniu bezpieczeństwa danych, na przykład poprzez szyfrowanie lub maskowanie wrażliwych informacji.
-
-
-
-Ogólnie rzecz biorąc, dokładna konfiguracja pól w DocBits ma kluczowe znaczenie dla zapewnienia jakości, spójności, integralności i bezpieczeństwa danych. Pomaga organizacjom podejmować świadome decyzje dzięki dostępowi do wiarygodnych i dokładnych danych.
+Szczegóły każdej kolumny opisano w [Pola](README.md) i [Konfigurowanie właściwości pól](configuring-field-properties-1.md).

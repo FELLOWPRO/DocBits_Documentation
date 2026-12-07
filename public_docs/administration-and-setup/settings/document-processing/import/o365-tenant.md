@@ -1,110 +1,46 @@
-# O365 Tenant
+# Połączenie skrzynki Microsoft 365 z własną aplikacją Entra (Tenant)
 
-## Zarejestruj aplikację w Azure AD
+Skorzystaj z tego przewodnika, aby połączyć należącą do organizacji skrzynkę Microsoft 365 za pomocą aplikacji Microsoft Entra, którą sam rejestrujesz i kontrolujesz (**OAuth Office365 - Tenant**). Różni się to od standardowej opcji **OAuth Office365**, w której użytkownik loguje się kodem urządzenia i nie potrzebuje własnej aplikacji Entra; zobacz [Import](README.md#dodawanie-nowego-połączenia-oauth-office365). Administrator potrzebuje dostępu do właściwego tenanta Entra i odpowiedniej organizacji DocBits. Przed włączeniem importu uzgodnij skrzynkę, miejsce docelowe dokumentów i właściciela poświadczeń.
 
-<mark style="color:red;">**Uwaga**</mark>: Uprawnienia mogą wymagać autoryzacji od administratora.
+## 1. Przygotuj aplikację Entra <a href="#register-app-on-azure-a-d" id="register-app-on-azure-a-d"></a>
 
-1. Zaloguj się do [Portalu Azure](https://portal.azure.com/) używając swoich danych uwierzytelniających.
-2. Z usług Azure znajdź i otwórz Azure Active Directory (znany również jako Azure AD).
+W [centrum administracyjnym Microsoft Entra](https://entra.microsoft.com/) otwórz w odpowiednim tenancie **Identity → Applications → App registrations → New registration**. Wybierz rozpoznawalną nazwę i typ konta zatwierdzony przez administratora tożsamości. Aplikacja używana tylko w Twojej organizacji zwykle korzysta z opcji konta jednego tenanta (single-tenant). Zapisz jej **Directory (tenant) ID** i **Application (client) ID**. Kroki w portalu wykonaj według [aktualnej instrukcji rejestracji Microsoft](https://learn.microsoft.com/en-us/graph/auth-register-app-v2).
 
-![Pozycja Azure Active Directory w wyszukiwaniu i liście usług portalu Azure](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_1.png)
+Formularz tenanta w DocBits wymaga klucza tajnego klienta (client secret). W sekcji **Certificates & secrets** utwórz klucz zgodnie z zatwierdzoną polityką wygasania i zapisz jego **Value**, dopóki jest dostępna. Przechowuj ją bezpiecznie i przypisz odpowiedzialność za rotację przed wygaśnięciem. Wpisz tę wartość w polu **Client App Value** w DocBits. Nie umieszczaj kluczy tajnych na zrzutach ekranu, w zgłoszeniach ani w dokumentacji.
 
-3. W sekcji **Manage** wybierz **App registrations**.
+Dla tej konfiguracji opartej na kluczu tajnym pozostaw przepływy klienta publicznego (public-client) wyłączone, chyba że administrator tożsamości ustalił odrębny wymóg. [Wskazówki Microsoft dotyczące typów klientów](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications) wyjaśniają, dlaczego aplikacje klienta publicznego nie mogą bezpiecznie przechowywać kluczy tajnych aplikacji.
 
-![Strona przeglądu Azure Active Directory z sekcją Manage i pozycją App registrations w lewym menu](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_2.png)
+## 2. Zatwierdź uprawnienie i zakres skrzynek
 
-4. Na ekranie App registrations kliknij **+ New registration**.
+Poproś administratora Microsoft 365 o zatwierdzenie operacji pocztowych i zakresu skrzynek dla tej aplikacji. **Uprawnienie aplikacji Mail.ReadWrite** w Microsoft Graph pozwala na dostęp do poczty i jej zmiany bez zalogowanego użytkownika i wymaga zgody administratora. Mail.ReadWrite nie daje uprawnienia do wysyłania poczty; funkcje wysyłania wymagają odrębnego przeglądu uprawnień.
 
-![Strona App registrations z przyciskiem + New registration na pasku narzędzi](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_3.png)
+{% hint style="warning" %}
+Nieograniczone uprawnienie aplikacji Mail.ReadWrite obejmuje skrzynki w całej organizacji. Ogranicz je do właściwej skrzynki, zanim włączysz źródło.
+{% endhint %}
 
-5. Wyświetli się ekran **Register an application**. Wprowadź nazwę wyświetlaną aplikacji skierowaną do użytkownika w polu **Name**.
+Zobacz [dokumentację uprawnień Microsoft Graph](https://learn.microsoft.com/en-us/graph/permissions-reference#mailreadwrite).
 
-![Formularz Register an application z polem Name i tekstem pomocy dla nazwy wyświetlanej](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_4.png)
+Ograniczony dostęp do skrzynek przejrzyj z administratorem Exchange, korzystając z [RBAC for Applications](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac). Uprawnienia Entra i uprawnienia Exchange RBAC łączą się: samo dodanie ograniczonego uprawnienia RBAC nie zawęża istniejącego uprawnienia Entra dla całego tenanta. Poproś administratora o potwierdzenie faktycznego dostępu do właściwej skrzynki przed włączeniem źródła.
 
-6. Wybierz jeden z następujących typów kont w zależności od swoich potrzeb:
+## 3. Skonfiguruj połączenie tenanta w DocBits
 
-* **Konta w dowolnym katalogu organizacyjnym (dowolny katalog Azure AD Multitenant) i osobiste konta Microsoft (np. Skype, Xbox)**
-* **Konta w dowolnym katalogu organizacyjnym (dowolny katalog AD platformy Azure dla wielu dzierżawców)**
+Otwórz **Settings** → **Document Processing** → **Import** → **Email Import** w odpowiedniej organizacji DocBits i wybierz **New**.
 
-![Lista Supported account types z opcjami dla jednej dzierżawy, wielu dzierżaw i osobistych kont Microsoft](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_5.png)
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Sekcja Email Import z przyciskiem New, kontrolką dziennika importu i nagłówkami tabeli; dane tabeli i wygenerowany adres przychodzący są zasłonięte."><figcaption><p>New otwiera kreator konfiguracji poczty. Istniejące dane tabeli i wygenerowany adres przychodzący są zasłonięte na tym obrazie dokumentacji.</p></figcaption></figure>
 
-7. Pozostaw opcję **Redirect URI (optional)** bez zmian.
+Wybierz **OAuth Office365 - Tenant** w polu **Protocol** i wybierz **Document Routing** dla zamierzonego miejsca docelowego. Wypełnij pola tenanta otrzymane od administratora:
 
-![Formularz Register an application z obsługiwanymi typami kont i wybraną opcją wielu dzierżaw](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_6.png)
+| Pole DocBits | Wpisz |
+| --- | --- |
+| Tenant ID | Directory (tenant) ID właściwego tenanta Entra. |
+| Client App ID | Application (client) ID zarejestrowanej aplikacji. |
+| Client App Value | Wartość (Value) klucza tajnego klienta z tej rejestracji. |
+| Tenant Type | Środowisko chmurowe tenanta, na przykład Commercial lub GCC High. Wybierz wartość odpowiadającą Twojej chmurze Microsoft 365; lista rozwijana w DocBits zawiera dostępne typy. |
 
-8. Kliknij **Register**, aby zakończyć rejestrację aplikacji. Spowoduje to powrót do ekranu nowej aplikacji.
-9. Na ekranie aplikacji znajdź **Application (client) ID**. Skopiuj je, aby użyć podczas konfigurowania importu e-maili dla **DocBits**.
+<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Kreator z opcjami OAuth Office365 - Tenant, routing DocBits, trzy puste pola poświadczeń, typ tenanta Commercial, Test connection i Save."><figcaption><p>Wariant Tenant ma własny formularz poświadczeń. Ten przykład używa trasy DocBits i typu tenanta Commercial; wszystkie trzy pola poświadczeń są puste.</p></figcaption></figure>
 
-![Sekcja Redirect URI (optional) formularza rejestracji i przycisk Register pod nią](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_7.png)
+Użyj **Test connection** z autoryzowanymi poświadczeniami tenanta przed **Save**. Test kontaktuje się ze skonfigurowaną usługą; Save zapisuje konfigurację tenanta. Pomyślny test połączenia nie dowodzi, że wiadomość lub dokument został zaimportowany. Jeśli tylko przeglądasz formularz, użyj **Cancel** lub kontrolki zamykania.
 
-10. Z lewego panelu wybierz **Certificates & secrets**:
+## 4. Zweryfikuj zapisane źródło
 
-![Strona przeglądu zarejestrowanej aplikacji z Display name, Application (client) ID oraz przyciskami Delete i Endpoints](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_8.png)
-
-11. Na ekranie **Certificates & secrets** kliknij przycisk **+ New client secret** w sekcji **Client secrets**:
-
-![Pozycja Certificates & secrets w lewym menu zarejestrowanej aplikacji](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_9.png)
-
-12. W oknie dialogowym **Add a client secret** kliknij przycisk **Add**:
-
-![Sekcja Client secrets z opisem i informacją, że nie utworzono jeszcze żadnego klucza klienta](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_10.png)
-
-Zaleca się wypełnienie opisu, aby zidentyfikować ten sekret wśród wielu (obecnie limit wynosi 2 sekrety na aplikację).
-
-![Okno Add a client secret z polem Description i opcjami wygaśnięcia 1 rok, 2 lata i nigdy](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_11.png)
-
-<mark style="color:red;">**Uwaga**</mark>: Wybierz tę datę wygaśnięcia zgodnie z polityką firmy. Po wygaśnięciu należy utworzyć nowy client secret i określić go dla każdej konfiguracji e-mail, w której był wcześniej używany.
-
-13. Nowo wygenerowany client secret będzie widoczny. Skopiuj ten client secret, aby użyć go podczas konfigurowania importu e-maili dla DocBits.
-
-![Tabela Client secrets z utworzonym kluczem, datą wygaśnięcia i ikoną kopiowania obok wartości](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_12.png)
-
-**Ważne:** Upewnij się, że skopiowałeś client secret, ponieważ client secret nie będzie wyświetlany ponownie po zamknięciu.
-
-14. Wybierz **Authentication** w lewym panelu. Spowoduje to wyświetlenie ekranu **Authentication** po prawej stronie.
-
-![Pozycja Authentication w lewym menu zarejestrowanej aplikacji](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_13.png)
-
-15. W sekcji **Advanced settings** kliknij **Yes** dla **Default client type**.
-
-![Strona Authentication, sekcja Advanced settings, z Default client type ustawionym na Yes dla klienta publicznego](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_14.png)
-
-16. Kliknij **Save**, aby potwierdzić zmiany.
-
-![Strona Authentication z przyciskami Save i Discard na pasku narzędzi](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_15.png)
-
-17. Wybierz **API permissions** w lewym panelu. Spowoduje to wyświetlenie ekranu uprawnień API.
-
-![Pozycja API permissions w lewym menu zarejestrowanej aplikacji](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_16.png)
-
-18. Domyślnie obecne jest uprawnienie **User.Read** z **Microsoft Graph**, pozostaw je bez zmian.
-
-![Tabela API permissions z delegowanym uprawnieniem User.Read programu Microsoft Graph](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_17.png)
-
-<mark style="color:red;">**Uwaga**</mark>: Jest to wymagane uprawnienie. Jeśli to uprawnienie nie jest dostępne, dodaj uprawnienie wykonując poniższe kroki dla uprawnienia **Mail.ReadWrite**.
-
-19. Kliknij **+ Add a permission**. Spowoduje to otwarcie panelu **Request API permissions**.
-
-![Panel Configured permissions z przyciskiem + Add a permission i pustą listą uprawnień](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_18.png)
-
-20. Kliknij **Microsoft Graph**.
-
-![Panel Request API permissions z pozycją Microsoft Graph wśród najczęściej używanych interfejsów API firmy Microsoft](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_19.png)
-
-21. Z dwóch podkategorii wybierz **App Permissions**.
-
-![Panel uprawnień Microsoft Graph z wyborem między Delegated permissions i Application permissions](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_20.png)
-
-22. Wpisz **Mail.ReadWrite** w polu wyszukiwania. Zaznacz pole wyboru **Mail.ReadWrite** dla uprawnienia.
-
-![Panel Request API permissions z Mail.ReadWrite w wyszukiwaniu uprawnień i pasującym uprawnieniem Mail](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_21.png)
-
-23. Spowoduje to aktywowanie przycisku **Add permissions** na dole panelu. Kliknij **Add permissions**.
-
-![Panel Request API permissions z zaznaczonym polem Mail.ReadWrite i aktywnym przyciskiem Add permissions](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_22.png)
-
-24. Spowoduje to dodanie uprawnienia **Mail.ReadWrite** do listy **Configured permissions** dla aplikacji.
-
-<mark style="color:red;">**Uwaga**</mark>: Mogą być wymagane uprawnienia administratora. Administrator będzie musiał autoryzować aplikację do używania tych uprawnień. Po autoryzacji przyznany status zostanie wskazany w następujący sposób:
-
-![Panel Configured permissions z uprawnieniem Mail.ReadWrite i przyciskiem Grant admin consent dla dzierżawy](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/o365_tenant_23.png)
+W autoryzowanym wdrożeniu użyj wyznaczonej skrzynki testowej i nieszkodliwego załącznika. Po zapisaniu źródła wyślij wiadomość testową na tę skrzynkę, sprawdź listę Email Import i logi importu oraz potwierdź, że dokument trafia do wybranego miejsca docelowego. W razie potrzeby przejrzyj z administratorem opcje skrzynek współdzielonych i przenoszenia wiadomości. Zapisz trasę, skrzynkę i właściciela wygasania klucza tajnego w wewnętrznej instrukcji bez samego klucza.

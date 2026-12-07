@@ -1,14 +1,16 @@
-# Opłata za jednostkę w granicach tolerancji
+# Przypadki 12, 13: Opłata nagłówkowa - opłata za jednostkę w granicach tolerancji
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne działanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
-Opłata za nagłówek za jednostkę mieści się w dopuszczalnym zakresie tolerancji w porównaniu do zamówienia.
+Opłata nagłówkowa za jednostkę mieści się w dopuszczalnym zakresie tolerancji w porównaniu z zamówieniem.
 
 ## Działanie:
 
-System przetwarza opłatę nagłówkową zgodnie z fakturą, stosując ją bez korekt.
+Przykładowe mapowanie przetwarza opłatę nagłówkową zgodnie z fakturą, stosując ją bez korekt.
 
 ## Przykład:
 
@@ -17,18 +19,16 @@ System przetwarza opłatę nagłówkową zgodnie z fakturą, stosując ją bez k
   * Quantity: 1,200 units
   * Total Header Charge Amount: $4,200.00
 * **Invoice Received:**
-  * Header Charge Per Unit: $3.55 — 1.43% above the PO value, within the configured ±2% tolerance.
+  * Header Charge Per Unit: $3.55 — 1.43% powyżej wartości z PO, w granicach skonfigurowanej tolerancji ±2%.
   * Quantity: 1,200 units
   * Total Header Charge Amount: $4,260.00
 * **Tolerance Levels:**
   * Header Charge Per Unit Tolerance: ±2%
 
-Ponieważ Header Charge Per Unit ($3.55) mieści się w dopuszczalnym zakresie tolerancji wynoszącym 2% w porównaniu z zamówieniem, system:
+Ponieważ opłata nagłówkowa za jednostkę ($3.55) mieści się w dopuszczalnym zakresie tolerancji wynoszącym 2% w porównaniu z zamówieniem, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Zaakceptuj opłatę za nagłówek za jednostkę:** System akceptuje zafakturowaną opłatę za jednostkę w wysokości $3.55, ponieważ mieści się ona w zdefiniowanym limicie tolerancji.
-2. **Przetwórz opłatę nagłówkową:** System przetwarza fakturę z całkowitą kwotą opłaty nagłówkowej w oparciu o zafakturowaną opłatę jednostkową i ilość:
+1. **Zaakceptuj opłatę nagłówkową za jednostkę:** Przykładowe mapowanie akceptuje zafakturowaną opłatę nagłówkową za jednostkę w wysokości $3.55, ponieważ mieści się ona w zdefiniowanym limicie tolerancji.
+2. **Przetwórz opłatę nagłówkową:** Przykładowe mapowanie przetwarza fakturę z łączną kwotą opłaty nagłówkowej obliczoną na podstawie zafakturowanej opłaty jednostkowej i ilości:
    * **Total Header Charge Amount = Quantity × Header Charge Per Unit**
    * **Total Header Charge Amount = 1,200 units × $3.55 = $4,260.00**
-3. **Sfinalizuj fakturę:** System przetwarza transakcję bez żadnych korekt, akceptując fakturę taką, jaka jest.
-
-Takie podejście zapewnia płynne i wydajne przetwarzanie transakcji, gdy opłaty nagłówkowe mieszczą się w akceptowalnym przedziale tolerancji, unikając niepotrzebnych odrzuceń i opóźnień.
+3. **Sfinalizuj fakturę:** Przykładowe mapowanie przetwarza transakcję bez żadnych korekt, akceptując fakturę taką, jaka jest.

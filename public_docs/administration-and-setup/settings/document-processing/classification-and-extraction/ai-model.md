@@ -3,31 +3,31 @@
 ## Przegląd
 
 Ustawienie **AI Model** pozwala zdefiniować, który model AI jest domyślnie używany do **ekstrakcji pól** i **ekstrakcji tabel** podczas przetwarzania dokumentów.\
-Użyj bieżącego selektora modelu i tabeli preferencji szablonu, aby przejrzeć ustawienie organizacji i nadpisania. W kwestii kosztów zapoznaj się z informacjami dostępnymi w Twoim środowisku i warunkami subskrypcji.
+Wybór modelu wpływa na jakość ekstrakcji, czas przetwarzania i koszt tokenów. Opłaty zależą od warunków Twojej subskrypcji.
 
 ## Jak uzyskać dostęp
 
-1.  Przejdź do **Settings** → **Document Types** → **Classification and Extraction** → **General**
+1.  Przejdź do **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Bieżące ustawienia ekstrakcji i menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto i Auto Nexus. Prywatne wartości tabeli są ukryte; nie wybrano modelu ani nie usunięto preferencji."><figcaption><p>Bieżące ustawienia ekstrakcji i menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto i Auto Nexus. Prywatne wartości tabeli są ukryte; nie wybrano modelu ani nie usunięto preferencji.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Sekcja Extraction w ustawieniach Classification and Extraction z otwartym menu AI Model"><figcaption><p>Menu <strong>AI Model</strong> w ustawieniach Extraction.</p></figcaption></figure>
 2.  Rozwiń **Extraction** i znajdź ustawienie **AI Model**.
 
 
 
 ## Opcje modelu AI
 
-Bieżące menu oferuje **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** i **Auto Nexus**. To nazwy poziomów produktu. Dostępne opcje, modele bazowe i koszty tokenów mogą się zmieniać; sprawdzaj informacje w bieżącym środowisku i warunki subskrypcji, zamiast opierać się na historycznej nazwie modelu dostawcy lub stałej cenie.
+Bieżące menu oferuje **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** i **Auto Nexus**. To nazwy poziomów produktu, a nie nazwy modeli dostawców. Dostępne opcje, modele bazowe i koszty tokenów mogą się zmieniać, dlatego aktualne opłaty sprawdzaj w warunkach subskrypcji.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-six-model-options-en-20261031.png" alt="Bieżące menu rozwijane AI Model z opcjami Full, Fast, Nexus, Nexus Flash, Auto i Auto Nexus"><figcaption><p>Szczegół sześciu poziomów ekstrakcji w bieżącym menu środowiska deweloperskiego. Otwarcie i zamknięcie menu pozostawiło istniejący wybór bez zmian.</p></figcaption></figure>
-
-| Opcja | Co sprawdzić na reprezentatywnych dokumentach |
+| Opcja | Kiedy jej użyć |
 | --- | --- |
-| **Full** | Wyniki ekstrakcji dla złożonych układów, czas przetwarzania i koszt. |
-| **Fast** | Wyniki i czas przetwarzania dla codziennych dokumentów; nazwa nie jest gwarancją dla każdego dokumentu. |
-| **Nexus** | Porównaj tę alternatywną opcję na tej samej próbce dokumentów. |
-| **Nexus Flash** | Sprawdź zarówno jakość, jak i opóźnienie na rzeczywistych układach. |
-| **Auto** | Sprawdź wyniki i koszty automatycznego wyboru. |
-| **Auto Nexus** | Sprawdź wyniki i koszty opcji automatycznego wyboru Nexus. |
+| **Full** | Złożone układy, w których najważniejsza jest jakość ekstrakcji; sprawdź czas przetwarzania i koszt. |
+| **Fast** | Codzienne dokumenty, w których liczy się szybkość; nazwa nie jest gwarancją dla każdego dokumentu. |
+| **Nexus** | Poziom alternatywny; przed przełączeniem porównaj go na tej samej próbce dokumentów. |
+| **Nexus Flash** | Szybszy wariant poziomu Nexus; sprawdź zarówno jakość, jak i opóźnienie na swoich układach. |
+| **Auto** | DocBits wybiera poziom automatycznie; sprawdź wyniki i koszty. |
+| **Auto Nexus** | Automatyczny wybór w ramach poziomów Nexus; sprawdź wyniki i koszty. |
+
+Dokładne reguły wyboru opcji automatycznych nie są tu opisane. Przed zmianą modelu uruchom tę samą próbkę reprezentatywnych dokumentów dla każdego kandydata.
 
 Gdy bieżący szablon ekstrakcji nie ma nadpisania, jego ustawienie modelu przechodzi na konfigurację organizacji. Nieustawiona wartość specyficzna dla dostawcy nie oznacza powszechnie Fast. Porównaj stałą próbkę przed zmianą modelu; sama zmiana modelu nie gwarantuje walidacji pól, uzgodnienia z zamówieniem, zatwierdzenia ani udanego eksportu.
 
@@ -61,8 +61,8 @@ Zanim administrator usunie wpis, musi ustalić jego szablon ekstrakcji i wszystk
 
 
 
-Po usunięciu dalsze przetwarzanie odczytuje obowiązującą konfigurację organizacji i wartości zapasowe dla tego szablonu. Inne szablony powiązane z tym samym dostawcą mogą zachować własne nadpisania. Usunięcie nie przetwarza automatycznie dokumentów historycznych. W tym przewodniku nie usunięto żadnego wpisu ani nie wykonano wynikającej z tego ekstrakcji.
+Po usunięciu dalsze przetwarzanie odczytuje obowiązującą konfigurację organizacji i wartości zapasowe dla tego szablonu. Inne szablony powiązane z tym samym dostawcą mogą zachować własne nadpisania. Usunięcie nie przetwarza automatycznie dokumentów historycznych.
 
 ## Ustawienia i nadpisania
 
-Structured Output ma osobne ustawienie organizacji/szablonu, niezależne od poziomu modelu. Zmień je w More options na dokumencie; potwierdzenie zapisuje nadpisanie i ponownie uruchamia ten dokument. Wskaźniki na liście ustawień są tylko do odczytu. Usunięcie wpisu preferencji może usunąć kilka nadpisań jednocześnie. [Structured Output dla tabel](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Structured Output to ustawienie niezależne od poziomu modelu. Zmień je w **More options** na dokumencie; potwierdzenie zapisuje nadpisanie i ponownie uruchamia ten dokument. Wskaźniki na liście ustawień są tylko do odczytu. Usunięcie wpisu preferencji może usunąć kilka nadpisań jednocześnie. Zobacz [Structured Output dla tabel](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

@@ -1,23 +1,34 @@
-# Przegląd mapowania pól ZUGFeRD
+# Przegląd ZUGFeRD
 
-## Wprowadzenie {#einfuhrung}
+ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) to niemiecki standard fakturowania elektronicznego. Faktura ZUGFeRD to plik PDF/A-3, który przenosi dane faktury jako ustrukturyzowany XML (UN/CEFACT Cross Industry Invoice, CII) wewnątrz pliku PDF. Factur-X to francuski odpowiednik, który korzysta z tego samego słownika CII.
 
-ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) to niemiecki standard fakturowania elektronicznego oparty na UN/CEFACT Cross Industry Invoice (CII) oraz normie ISO 19005-3 (PDF/A-3). Umożliwia wymianę uporządkowanych danych faktur w pliku PDF.
+DocBits odczytuje osadzony XML zamiast interpretować wydrukowaną stronę. Wyodrębnia pola, generuje czytelny podgląd i dopasowuje pola do eksportu do ERP (dla Infor ERP / SAP za pomocą dokumentów biznesowych OAGIS, BOD). Skorzystaj z tej strony, gdy chcesz wiedzieć, które elementy XML trafiają do których pól DocBits, lub gdy musisz dostosować mapowanie.
 
-DocBits wyodrębnia pola z dokumentów ZUGFeRD i porównuje je z systemami ERP Infor (M3, LN), korzystając ze standardów OAGIS BOD.
+**Gdzie to znaleźć:** **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Faktura → E-Doc**, a następnie otwórz format ZUGFeRD lub Factur-X / ZUGFeRD w sekcji **Niemcy** (zob. [Dokumenty elektroniczne i konfiguracja EDI](../README.md)). Jak zmienić Transformation, Preview i Extraction Paths, opisuje [Konfiguracja ZUGFeRD](configuration.md).
 
-## Obsługiwane wersje ZUGFeRD {#unterstutzte-zugferd-versionen}
+## Obsługiwane wersje ZUGFeRD
 
-DocBits obsługuje wiele wersji standardu ZUGFeRD:
+Administracja E-Doc wymienia te formaty ZUGFeRD w sekcji Niemcy. Każdy format ma własne Transformation, Preview i Extraction Paths. Dokładną listę wraz ze wszystkimi profilami (MINIMUM, BASIC WL, BASIC, EN16931 i EXTENDED) znajdziesz w [przewodniku: Niemcy](../supported-electronic-documents/germany.md).
 
-* [ZUGFeRD 1.0](README.md)
-* [ZUGFeRD 2.0](README.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
-* [ZUGFeRD 2.2](README.md)
-* [ZUGFeRD 2.3](README.md)
-* [ZUGFeRD 2.3.2](README.md)
+| Wersja | Czym się różni | Gdzie różnią się ścieżki |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Oryginalna wersja ze starszym słownikiem CII. | Element główny `CrossIndustryDocument`. Typ dokumentu jest odczytywany z `HeaderExchangedDocument/TypeCode`, a odwołanie do zamówienia zakupu z `ApplicableSupplyChainTradeAgreement`. Poniższe tabele dla 2.x nie mają zastosowania jeden do jednego. |
+| ZUGFeRD 2.0 | Pierwsza wersja dostosowana do EN 16931; używa struktury UN/CEFACT CII D16B. | Element główny `CrossIndustryInvoice`; obowiązują ścieżki z poniższych tabel. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Kolejne wydania linii 2.x, dostępne z profilami MINIMUM, BASIC WL, BASIC, EN16931 i EXTENDED. | Ta sama logika typu i podtypu dokumentu co w 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Wymieniony jako osobny format z tymi samymi profilami. | Sprawdź ścieżki ekstrakcji formatu w E-Doc. |
+| ZUGFeRD 2.5 CII i 2.5 UBL | Dwa osobne formaty: wariant CII i wariant UBL. | Poniższe tabele opisują ścieżki CII. Wariant UBL ma własne Extraction Paths. |
 
-## Pełne mapowanie pól nagłówka {#vollstandige-header-feldzuordnung}
+{% hint style="info" %}
+Factur-X i ZUGFeRD korzystają ze wspólnego słownika CII, ale numer publikacji Factur-X nie jest numerem wersji ZUGFeRD. [Przewodnik: Francja](../supported-electronic-documents/france.md) wymienia wydania Factur-X osobno. Zob. także [Factur-X / ZUGFeRD: nie zakładaj wersji publikacji](../supported-electronic-documents/README.md#factur-x--zugferd-nie-zakladaj-wersji-publikacji).
+{% endhint %}
+
+## Opis pól
+
+Dwie poniższe sekcje wymieniają ścieżki CII, które odczytuje DocBits, pole DocBits, które otrzymuje wartość, oraz odpowiadające pole Infor BOD. Kolumna **Infor BOD Field** ma znaczenie tylko wtedy, gdy eksportujesz do Infor ERP / SAP. Otwórz sekcję, aby zobaczyć tabelę.
+
+<details>
+
+<summary>Pola nagłówka (numer faktury, daty, dostawca, nabywca, płatność, kwoty, podatek)</summary>
 
 ### Identyfikacja faktury
 
@@ -28,9 +39,9 @@ DocBits obsługuje wiele wersji standardu ZUGFeRD:
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE` | `DocumentDateTime` | DATE | Data wystawienia faktury |
 | `ExchangedDocument/IncludedNote` | `INVOICE_NOTE` | `Note` | STRING | Invoice notes |
 
-### Typ i podtyp dokumentu (sterowane przez TRA)
+### Typ i podtyp dokumentu
 
-> Ta sama logika obowiązuje dla **Factur-X** — Factur-X 1.x używa tej samej składni CII co ZUGFeRD 2.x, więc poniższy dynamiczny blok jest emitowany dla obu.
+Ta sama logika obowiązuje dla **Factur-X**: Factur-X 1.x używa tego samego słownika CII co ZUGFeRD 2.x.
 
 Oprócz surowego `INVOICE_TYPE_CODE` domyślny TRANSFORMATION XSLT emituje kanoniczne drzewo `<INVOICE>` z dwoma polami pochodnymi:
 
@@ -132,7 +143,11 @@ Domyślny TRANSFORMATION XSLT rozdziela bloki `ApplicableTradeTax` na trzy pozio
 | `ApplicableTradeTax/BasisAmount` (poziom 3) | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Kwota netto stawki zerowej |
 | `ApplicableTradeTax/CalculatedAmount` (poziom 3) | `TAX_AMOUNT_3` | `TaxAmount3` | AMOUNT | Kwota podatku stawki zerowej |
 
-## Pełne mapowanie pozycji liniowych (tabela)
+</details>
+
+<details>
+
+<summary>Pozycje (kolumny tabeli) oraz rabaty i opłaty na poziomie pozycji</summary>
 
 ### Identyfikacja pozycji
 
@@ -200,6 +215,8 @@ Domyślny TRANSFORMATION XSLT rozdziela bloki `ApplicableTradeTax` na trzy pozio
 | `SpecifiedTradeProduct/OriginTradeCountry/ID` | `COUNTRY_OF_ORIGIN` | `CountryOfOrigin` | STRING | Kraj pochodzenia |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Product characteristic |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime` | `DELIVERY_DATE` | `ActualDeliveryDate` | DATE | Data dostawy linii |
+
+</details>
 
 ## Faktycznie używane reguły i aktywacja
 

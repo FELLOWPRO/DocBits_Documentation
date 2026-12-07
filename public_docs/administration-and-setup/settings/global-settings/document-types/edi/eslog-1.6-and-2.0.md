@@ -1,6 +1,6 @@
 # eSLOG 1.6 i 2.0
 
-**eSLOG 1.6** i **eSLOG 2.0** są w DocBits osobnymi formatami faktur elektronicznych. Wybierz wersję używaną przez przychodzącą słoweńską fakturę. Poniższe zrzuty ekranu pokazują rzeczywisty polski interfejs DocBits w widoku testowym; nie dowodzą, że faktura w którejkolwiek z tych wersji została przetworzona pomyślnie.
+**eSLOG 1.6** i **eSLOG 2.0** są w DocBits osobnymi formatami faktur elektronicznych. Wybierz wersję używaną przez przychodzącą słoweńską fakturę. Informacje o obsługiwanych formatach znajdziesz w [przewodniku dla Słowenii](supported-electronic-documents/slovenia.md). Poniższe zrzuty ekranu pokazują polski interfejs; nazwy wierszy, wersje i znaczniki czasu są zamaskowane.
 
 ## Znajdowanie konfiguracji
 

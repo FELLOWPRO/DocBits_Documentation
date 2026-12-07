@@ -1,6 +1,8 @@
 # Przypadek 1, 2, 3: Ilość i cena jednostkowa w granicach tolerancji
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne zachowanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
@@ -8,7 +10,7 @@ Zarówno ilość, jak i cena jednostkowa na fakturze mieszczą się w akceptowal
 
 ## Działanie:
 
-System akceptuje wartości faktur i oblicza łączną kwotę na podstawie podanej ilości i ceny jednostkowej.
+Przykładowe mapowanie akceptuje wartości faktur i oblicza łączną kwotę na podstawie podanej ilości i ceny jednostkowej.
 
 ## Przykład:
 
@@ -35,17 +37,15 @@ Quantity Tolerance: ±2%
 Unit Price Tolerance: ±1%
 
 
-Ponieważ ilość (101 sztuk) i cena jednostkowa ($10.05) mieszczą się w dopuszczalnych poziomach tolerancji w porównaniu z zamówieniem, system:
+Ponieważ ilość (101 sztuk) i cena jednostkowa ($10.05) mieszczą się w dopuszczalnych poziomach tolerancji w porównaniu z zamówieniem, przykładowe mapowanie wykonuje następujące kroki:
 
 
-1\. **Zaakceptuj wartości z faktury:** Ilość i cena jednostkowa na fakturze są akceptowane jako ważne, ponieważ mieszczą się w zdefiniowanych granicach tolerancji.
+1. **Zaakceptuj wartości z faktury:** Ilość i cena jednostkowa na fakturze są akceptowane jako ważne, ponieważ mieszczą się w zdefiniowanych granicach tolerancji.
 
-2\. **Oblicz kwotę całkowitą:** Całkowita kwota jest obliczana przy użyciu zaakceptowanych wartości:
+2. **Oblicz kwotę całkowitą:** Całkowita kwota jest obliczana przy użyciu zaakceptowanych wartości:
 
-• Total Amount = Quantity × Unit Price
+* Total Amount = Quantity × Unit Price
 
-• Total Amount = 101 units × $10.05 per unit = $1,015.05
+* Total Amount = 101 units × $10.05 per unit = $1,015.05
 
-3\. **Przetwórz fakturę:** Faktura zostanie przetworzona na łączną kwotę $1,015.05, a zapisy finansowe zostaną odpowiednio zaktualizowane.
-
-Takie podejście gwarantuje, że drobne rozbieżności mieszczące się w akceptowalnych granicach tolerancji nie doprowadzą do odrzucenia faktury lub opóźnień w płatnościach, co usprawnia proces finansowy.
+3. **Przetwórz fakturę:** Faktura zostanie przetworzona na łączną kwotę $1,015.05, a zapisy finansowe zostaną odpowiednio zaktualizowane.

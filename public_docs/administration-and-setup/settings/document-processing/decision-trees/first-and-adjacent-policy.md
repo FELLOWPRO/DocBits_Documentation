@@ -1,20 +1,13 @@
 # Pierwszy i Sąsiedni
 
-Wybiera wynik reguły sąsiadującej z pierwszą regułą, która jest prawdziwa.
+Ta polityka jest przeznaczona do łańcuchów zatwierdzania opartych na miejscu powstawania kosztów i zamawiającym. Zwraca dwa wyniki: wynik pierwszej reguły, której warunki są prawdziwe, oraz wynik drugiej reguły, powiązanej z pierwszą poprzez **zamawiającego (requisitioner)**.
 
-**Przykład:**
+Jak to działa:
 
-| Reguła | Warunek            | Zwracana grupa |
-| ---- | -------------------- | ------------ |
-| 1    | Total Amount <= 1000 | GROUP_1     |
-| 2    | Total Amount <= 2000 | GROUP_2     |
-| 3    | Total Amount <= 3000 | GROUP_3     |
-| 4    | Total Amount <= 4000 | GROUP_4     |
-| 5    | Total Amount <= 5000 | GROUP_5     |
+1. Reguły są sprawdzane od góry do dołu. Pierwsza reguła, której wszystkie warunki są prawdziwe, daje pierwszy wynik, zazwyczaj użytkownika.
+2. DocBits szuka następnie reguły, która ma warunek na polu **requisitioner** o wartości równej użytkownikowi zwróconemu przez pierwszą regułę i której pozostałe warunki są również prawdziwe. Jej wynik staje się drugim wynikiem, na przykład kolejną osobą zatwierdzającą w łańcuchu.
+3. Jeśli w kroku 1 żadna reguła nie pasuje, drzewo decyzyjne zgłasza, że nie znaleziono pasujących warunków dla miejsca powstawania kosztów i użytkownika.
 
-Jeśli kwota całkowita wynosi **1500**, ocenione reguły będą następujące:
+Ponieważ polityka zależy od pól **requisitioner** i miejsca powstawania kosztów, używaj jej tylko dla drzew łańcuchów zatwierdzania tego rodzaju. Dla wszystkich innych decyzji użyj polityki [Pierwszy](first-policy.md), [Kolejność reguł](rule-order-policy.md) lub innej.
 
-* **Reguła 1**: Total Amount <= 1000 (brak dopasowania)
-* **Reguła 2**: Total Amount <= 2000 (dopasowanie)
-
-Ponieważ **Reguła 2** jest pierwszą regułą, która zostaje dopasowana, polityka **Pierwszy i Sąsiedni** zastosowałaby wynik **Reguły 3**: **GROUP_3**.
+Aby uzyskać pierwsze dopasowanie i po prostu regułę bezpośrednio pod nim, użyj zamiast tego polityki **First & Next**.

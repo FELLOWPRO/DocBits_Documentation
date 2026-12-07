@@ -1,11 +1,46 @@
 # Podtypy dokumentów
 
-Podtypy rozróżniają kategorie w obrębie typu dokumentu. Otwórz typy dokumentów w ustawieniach i wybierz łącze do podtypów właściwego typu.
+Podtypy dokumentów to wyspecjalizowane wersje typu dokumentu. Pod głównym typem dokumentu **Faktura** mogą na przykład istnieć podtypy takie jak *Faktura standardowa*, *Faktura pro forma* i *Faktura korygująca*, każdy z nieco innymi wymaganiami dotyczącymi danych lub zasadami przetwarzania.
 
-<figure><img src="../../../../.gitbook/assets/s150-docbits_document_sub_types_overview-pl.png" alt="Przegląd podtypów dokumentów. Nagłówek Name pozostaje w języku angielskim."><figcaption><p>Przegląd podtypów dokumentów. Nagłówek Name pozostaje w języku angielskim.</p></figcaption></figure>
+## Dlaczego podtypy są przydatne
 
-Lista pokazuje skonfigurowane podtypy. Niektóre nagłówki kolumn produktu mogą pozostać w języku angielskim.
+* **Specyficzne wymagania przetwarzania** — różne odmiany tego samego typu dokumentu często wymagają innych pól, procesów zatwierdzania lub reguł walidacji.
+* **Dopasowanie do organizacji** — podtypy pozwalają dostosować przetwarzanie dokumentów do własnych procesów zamiast polegać na ogólnej konfiguracji.
+* **Przejrzysta struktura** — użytkownicy mogą przechodzić między odmianami typu dokumentu i widzą tylko informacje należące do tej, nad którą pracują.
+* **Spójność i dokładność** — ustandaryzowane podtypy rejestrują te same informacje w tej samej strukturze dla każdego dokumentu danej odmiany.
+* **Wydajne przetwarzanie** — gotowe szablony i przepływy pracy dla podtypu zmniejszają nakład pracy ręcznej i liczbę błędów.
 
-<figure><img src="../../../../.gitbook/assets/s150-docbits_document_sub_types_list-pl.png" alt="Lista podtypów dokumentów w ustawieniach. Nagłówek Name pozostaje w języku angielskim."><figcaption><p>Lista podtypów dokumentów w ustawieniach. Nagłówek Name pozostaje w języku angielskim.</p></figcaption></figure>
+## Otwieranie podtypów typu dokumentu
 
-Przy tworzeniu podtypu sprawdź nazwę i konfigurację przed zapisaniem. Przykłady przedstawiają przegląd i listę; nie potwierdzają utworzenia podtypu ani zapisania ustawień.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
+2. Na karcie typu dokumentu wybierz **Podtypy dokumentów**.
+
+<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-pl.png" alt="Strona ustawień Typy dokumentów z kartą Faktura i jej wierszem akcji zawierającym Układy, Pola, Tabele, Zasady walidacji, Zasady transformacji, Skrypty, Szkolenie modelowe, E-dokument, Podtypy dokumentów i Dzienniki"><figcaption>Podtypy dokumentów to jedna z akcji na każdej karcie typu dokumentu.</figcaption></figure>
+
+Strona zawiera listę podtypów tego typu dokumentu wraz z ich **Nazwą** i dostępnymi dla każdego **Akcjami**.
+
+<figure><img src="../../../../.gitbook/assets/new-subtype-list-pl.png" alt="Strona Podtypy dokumentów z przyciskiem Nowy i kolumnami Name i Actions"><figcaption>Podtypy wybranego typu dokumentu; typ dokumentu bez podtypów pokazuje pustą listę. Nagłówki kolumn pozostają w języku angielskim.</figcaption></figure>
+
+## Akcje dla podtypu
+
+Każdy wiersz oferuje następujące akcje:
+
+* **Pola** — skonfiguruj, które pola danych należą do podtypu i jak się nimi zarządza.
+* **Kreator układów** — otwórz układ tego podtypu i zmień rozmieszczenie pól.
+* **Skrypty** — dołącz lub edytuj skrypty uruchamiane podczas przetwarzania dokumentu tego podtypu.
+* **Kopia** — zduplikuj podtyp jako punkt wyjścia dla nowego.
+* **Redagować** — zmień **Tytuł** podtypu. **Nazwa** jest wyświetlana, ale nie można jej zmienić.
+* **Usuwać** — usuń podtyp, gdy nie jest już potrzebny.
+
+## Dodawanie podtypu
+
+Twórz podtyp tylko wtedy, gdy odmiana wymaga własnych pól, układu lub skryptów. Jeśli różnice są niewielkie, łatwiej utrzymywać jeden typ dokumentu. Używaj jasnych, spójnych nazw, aby inni administratorzy mogli odróżnić podtypy.
+
+1. Wybierz **Nowy** nad tabelą.
+2. Wprowadź **Nazwę**. Może zawierać litery, cyfry, myślniki i podkreślenia, a DocBits zapisuje ją wielkimi literami. Musi być unikalna w obrębie typu dokumentu i nie można jej później zmienić.
+3. Wprowadź **Tytuł** podtypu. Oba pola są wymagane.
+4. Wybierz **Zapisz**, aby utworzyć podtyp, lub **Anuluj**, aby wyjść bez tworzenia.
+
+<figure><img src="../../../../.gitbook/assets/new-subtype-dialog-pl.png" alt="Okno Utwórz nowy podtyp dokumentu z polami Nazwa i Tytuł oraz przyciskami Anuluj i Zapisz"><figcaption>Nowy podtyp tworzy się w oknie dialogowym tworzenia nowego podtypu dokumentu.</figcaption></figure>
+
+Po zapisaniu nowy podtyp pojawia się na liście. Jego pola, układ i skrypty nie są ustawiane w oknie **Nowy**; otwórz menu **Actions** wiersza i postępuj zgodnie z [Konfigurowanie podtypów](configure-subtypes.md). Informacje o kopiowaniu lub usuwaniu podtypu znajdziesz w [Używanie akcji](using-actions.md).

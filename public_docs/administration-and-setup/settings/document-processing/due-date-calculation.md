@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-pl.png" alt="Ustawienia obliczania terminu płatności"><figcaption><p>Ustawienia obliczania terminu płatności</p></figcaption></figure>
 
-Strona **Obliczanie terminu płatności** (**Przetwarzanie dokumentów → Obliczanie terminu płatności**) kontroluje, w jaki sposób DocBits oblicza terminy płatności faktur, terminy płatności rabatu (Skonto) oraz warunki płatności na podstawie kodów warunków płatności znalezionych na fakturach.
+Strona **Obliczanie terminu płatności** (**Ustawienia → Przetwarzanie dokumentów → Obliczanie terminu płatności**) kontroluje, w jaki sposób DocBits oblicza terminy płatności faktur, terminy płatności rabatu (Skonto) oraz warunki płatności na podstawie kodów warunków płatności znalezionych na fakturach. Na przykład kod `N30` oznacza netto 30 dni; ustawienie weekendów opisane poniżej decyduje następnie, co się stanie, jeśli wynikowa data wypada w sobotę lub niedzielę. Termin płatności rabatu działa według tej samej logiki na podstawie warunków rabatu (rabat, czyli *Skonto*, to obniżka ceny za wcześniejszą płatność).
 
 Karta **Invoice Due Date Calculation** zawiera ustawienia ogólne. Zmiany zapisz przyciskiem **Zapisz** w jej nagłówku. Niżej znajdują się tabele nadpisań warunków rabatu i płatności oraz opis obsługiwanych formatów.
 
@@ -26,19 +26,17 @@ Wybierz **Obsługę weekendów**, aby określić, jak dostosowywany jest termin 
 
 ### Kod przypisania AP
 
-Przypisz warunki płatności dostawcy do kodów przypisania AP dla zautomatyzowanego routingu faktur, wybierając **pole kodu przypisania AP**.
+Wybierz **pole kodu przypisania AP**, aby wypełnić kod przypisania AP faktury na podstawie warunków płatności dostawcy. Kod może być następnie używany do automatycznego kierowania faktur, na przykład do różnych osób zatwierdzających lub grup rozrachunków z dostawcami, zależnie od warunków płatności.
 
 ## Nadpisania warunków rabatu
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-pl.png" alt="Nadpisania warunków rabatu"><figcaption><p>Nadpisania warunków rabatu</p></figcaption></figure>
-
-Użyj **Nadpisań warunków rabatu**, aby przypisać określony prefiks do procentu rabatu i liczby dni. Kliknij **Dodaj mapowanie**, aby dodać wiersz z polami **Prefiks**, **Procent** i **Dni**. Aby zmienić lub usunąć istniejące mapowanie, użyj menu (⋮) na końcu wiersza.
+Użyj **Nadpisań warunków rabatu**, aby zdefiniować własne znaczenie kodu rabatu. **Prefiks** to początek kodu widoczny na fakturze. Mapowanie przypisuje temu prefiksowi procent rabatu i liczbę dni zamiast standardowego odczytu kodu (zobacz Obsługiwane formaty). Kliknij **Dodaj mapowanie**, aby dodać wiersz z polami **Prefiks**, **Procent** i **Dni**. Aby zmienić lub usunąć istniejące mapowanie, użyj menu (⋮) na końcu wiersza.
 
 ## Nadpisania warunków płatności
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-pl.png" alt="Nadpisania warunków płatności"><figcaption><p>Nadpisania warunków płatności</p></figcaption></figure>
 
-Użyj **Nadpisań warunków płatności**, aby przypisać kod warunków płatności do typu terminu, liczby dni i opisu. Kliknij **Dodaj mapowanie**, aby dodać wiersz, a do zmiany lub usunięcia użyj menu (⋮) na końcu wiersza.
+Użyj **Nadpisań warunków płatności**, aby zdefiniować własne znaczenie kodu warunków płatności, na przykład kodu specyficznego dla jednego dostawcy. Wiersz przypisuje kodowi typ terminu, liczbę dni i opis. Kliknij **Dodaj mapowanie**, aby dodać wiersz, a do zmiany lub usunięcia użyj menu (⋮) na końcu wiersza.
 
 ## Obsługiwane formaty
 

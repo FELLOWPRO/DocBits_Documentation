@@ -4,10 +4,10 @@ description: Obsługa dokumentu elektronicznego MYINVOIS w DocBits
 
 # 🇲🇾 MYINVOIS
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony, gdy malezyjscy dostawcy wysyłają dokumenty MyInvois jako UBL 2.1 XML. DocBits odczytuje XML i wypełnia na jego podstawie pola faktury.
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Malezja](malaysia.md). Sprawdzona ścieżka ekstrakcji opiera się na XML. Platforma krajowa przyjmuje też JSON, ale nie potwierdza to obsługi importu JSON w tym mapowaniu DocBits.
+DocBits odczytuje ścieżkę XML tego formatu. Platforma krajowa przyjmuje także JSON, ale nie oznacza to, że import JSON jest dostępny w tym mapowaniu DocBits. Odczyt pliku nie przesyła niczego do LHDN, a pomyślnie odczytany plik nie jest dowodem, że LHDN go zaakceptował.
 {% endhint %}
 
 | Właściwość           | Wartość                                                                  |
@@ -17,15 +17,11 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 | **Format**           | UBL 2.1 XML                                                       |
 | **Standard**         | MyInvois (LHDN - Lembaga Hasil Dalam Negeri)                             |
 
-MyInvois to malezyjski system e-fakturowania prowadzony przez Urząd Skarbowy (LHDN). Obowiązuje od sierpnia 2024 roku dla dużych przedsiębiorstw i wymaga przesyłania wszystkich faktur do portalu MyInvois w celu walidacji oraz nadania unikalnego identyfikatora. System wykorzystuje UBL 2.1 i obsługuje zarówno format XML, jak i JSON.
+MyInvois to malezyjski system e-fakturowania prowadzony przez Urząd Skarbowy (LHDN). Wymaga przesyłania faktur do portalu MyInvois w celu walidacji, po której otrzymują one unikalny identyfikator. System używa UBL 2.1; aktualne terminy wdrożenia dla Twojej wielkości firmy sprawdź w komunikatach LHDN.
 
-## Status obsługi
+## Jak DocBits to obsługuje
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `MYINVOIS`). Faktury i noty kredytowe mają każda własny wpis reguły z klasyfikacją, transformacją, podglądem i ścieżkami ekstrakcji. [Przewodnik: Malezja](malaysia.md) zawiera dokładną listę komponentów konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed wartościami domyślnymi.
 
 ## Domyślny podgląd
 
@@ -34,3 +30,4 @@ MyInvois to malezyjski system e-fakturowania prowadzony przez Urząd Skarbowy (L
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
+* [Przewodnik: Malezja](malaysia.md)

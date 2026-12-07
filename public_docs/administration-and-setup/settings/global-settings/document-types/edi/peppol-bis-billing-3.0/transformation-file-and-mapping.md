@@ -1,23 +1,44 @@
 # Plik transformacji i mapowanie
 
-## 1. **Cel**
+## Cel
 
-Plik ten odpowiada za wyodrębnianie danych z pliku XML Peppol BIS Billing 3.0, ich przetwarzanie i zapisywanie odpowiednich informacji w określonym formacie. Został zaprojektowany tak, aby umożliwić wyodrębnianie kluczowych pól w celu ułatwienia dalszego przetwarzania lub integracji z DocBits.
+Transformacja odczytuje plik XML PEPPOL BIS Billing 3.0, wybiera szczegóły faktury, informacje o dostawcy, kwoty i daty oraz zapisuje je w ustrukturyzowanym drzewie XML. Ścieżki ekstrakcji i Podgląd korzystają następnie z tego drzewa. Ta strona wymienia, który element źródłowy trafia dokąd, oraz jak przywrócić lub zmienić plik Transformacji.
 
-## 2. **Przegląd**
+## Przegląd
 
-* **Plik źródłowy**: Dane wejściowe to plik XML Peppol zgodny ze standardem Peppol BIS Billing 3.0.
-* **Proces ekstrakcji**: Plik wykonuje szereg kroków w celu odczytania, przeanalizowania i wyodrębnienia kluczowych elementów, takich jak szczegóły faktury, informacje o dostawcy, kwoty i daty.
-* **Dane wyjściowe**: Wyodrębnione dane są przechowywane w ustrukturyzowanym formacie, w innym pliku XML.
+* **Plik źródłowy:** Dane wejściowe to plik XML PEPPOL zgodny ze standardem PEPPOL BIS Billing 3.0.
+* **Proces ekstrakcji:** Transformacja wykonuje szereg kroków w celu odczytania, przeanalizowania i wyodrębnienia kluczowych elementów, takich jak szczegóły faktury, informacje o dostawcy, kwoty i daty.
+* **Dane wyjściowe:** Wyodrębnione dane są przechowywane w ustrukturyzowanym formacie, w innym pliku XML.
 
-## _**3.**_**&#x20;Pobierz** **plik transformacji XML Peppol.**
+## Kiedy ją zmieniać
 
-* Przykład: _Plik ten zawiera logikę transformacji XML Peppol do wyodrębniania i zapisywania danych do innego pliku XML._
-* Jeśli wystąpią problemy z bieżącym plikiem lub stanie się on bezużyteczny, pobierz tę wersję zapasową, aby przywrócić funkcjonalność transformacji.
+Standardowa Transformacja obejmuje typową fakturę Peppol. Zmieniaj ją tylko wtedy, gdy potrzebna wartość nie jest wyodrębniana albo jest wyodrębniana z niewłaściwego elementu. Bez zmiany nie trzeba nic robić na tej stronie.
+
+## Otwieranie Transformacji
+
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Faktura → E-dokument**.
+2. Otwórz format **PEPPOL BIS 3.0** i wybierz **Transformacja**.
+
+## Zmiana lub przywracanie Transformacji
+
+1. Utwórz wersję roboczą **ikoną ołówka** przy aktywnej wersji. Aktywna wersja pozostaje nietknięta.
+2. Edytuj wersję roboczą albo zastąp jej zawartość standardowym plikiem z poniższego pobrania.
+3. Przetestuj wersję roboczą w panelu testowym **Podgląd** na reprezentatywnej fakturze Peppol. Sprawdź kluczowe pola (numer faktury, kwoty, podatek, dostawca).
+4. Aktywuj wersję roboczą **znacznikiem wyboru**.
+
+{% hint style="warning" %}
+Po aktywacji Transformacja obowiązuje dla wszystkich przyszłych faktur Peppol Twojej organizacji. Jeśli zmieniasz nazwy lub dodajesz elementy w Transformacji, zaktualizuj Ścieżki ekstrakcji i Podgląd do nowych nazw elementów, w przeciwnym razie pola pozostaną puste.
+{% endhint %}
+
+## Pobieranie standardowego pliku Transformacji
+
+Ten plik zawiera logikę transformacji XML PEPPOL do wyodrębniania danych i zapisywania ich w innym pliku XML. Jeśli bieżący plik sprawia problemy lub stał się bezużyteczny, pobierz tę wersję zapasową i użyj jej jako zawartości nowej wersji roboczej (patrz wyżej), aby przywrócić standardowe działanie.
 
 {% file src="../../../../../../.gitbook/assets/Transformation.xslt" %}
 
-#### Oto mapowanie:
+## Mapowanie
+
+Poniższe listy pokazują dla każdego elementu źródłowego cel w ustrukturyzowanym XML oraz to, czy element może występować więcej niż raz.
 
 <details>
 

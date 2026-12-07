@@ -1,14 +1,16 @@
-# Przypadek 14: Pozycja opłaty - Opłata za jednostkę poza granicami tolerancji (Zatwierdzono)
+# Przypadek 14: Pozycja opłaty - opłata za jednostkę poza tolerancją (zatwierdzona)
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne działanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
-Opłata za jednostkę wykracza poza tolerancję, ale została zatwierdzona.
+Opłata za jednostkę jest poza tolerancją, ale została zatwierdzona.
 
 ## Działanie:
 
-System akceptuje opłatę jednostkową i stosuje zatwierdzone opłaty, odpowiednio przetwarzając transakcję.
+Przykładowe mapowanie akceptuje opłatę za jednostkę i stosuje zatwierdzone opłaty, odpowiednio przetwarzając transakcję.
 
 ## Przykład:
 
@@ -17,18 +19,16 @@ System akceptuje opłatę jednostkową i stosuje zatwierdzone opłaty, odpowiedn
   * Quantity: 1,000 units
   * Total Charge Amount: $4,500.00
 * **Invoice Received:**
-  * Charge Per Unit: $5.00 — 11.11% above the PO value, outside the configured ±5% tolerance; approved.
+  * Charge Per Unit: $5.00 — 11.11% powyżej wartości z PO, poza skonfigurowaną tolerancją ±5%; zatwierdzona.
   * Quantity: 1,000 units
   * Total Charge Amount: $5,000.00
 * **Tolerance Levels:**
   * Charge Per Unit Tolerance: ±5%
 
-Ponieważ opłata jednostkowa ($5.00) wykracza poza dopuszczalny zakres tolerancji wynoszący 5%, ale została zatwierdzona, system:
+Ponieważ opłata za jednostkę ($5.00) jest poza dopuszczalnym zakresem tolerancji wynoszącym 5%, ale została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Zaakceptuj zatwierdzoną opłatę za jednostkę:** System akceptuje zafakturowaną opłatę za jednostkę w wysokości $5.00, ponieważ została zatwierdzona pomimo przekroczenia limitu tolerancji.
-2. **Przetwórz transakcję:** System przetwarza fakturę przy użyciu zatwierdzonej opłaty jednostkowej i ilości:
+1. **Zaakceptuj zatwierdzoną opłatę za jednostkę:** Przykładowe mapowanie akceptuje zafakturowaną opłatę za jednostkę $5.00, ponieważ została zatwierdzona mimo przekroczenia limitu tolerancji.
+2. **Przetwórz transakcję:** Przykładowe mapowanie przetwarza fakturę z użyciem zatwierdzonej opłaty za jednostkę i ilości:
    * **Total Charge Amount = Quantity × Approved Charge Per Unit**
    * **Total Charge Amount = 1,000 units × $5.00 = $5,000.00**
-3. **Sfinalizuj fakturę:** System przetwarza transakcję z zatwierdzonymi opłatami, odzwierciedlającymi łączną kwotę $5,000.00.
-
-Takie podejście gwarantuje, że system będzie w stanie uwzględnić zatwierdzone różnice w opłatach, zapewniając elastyczność przy jednoczesnym zachowaniu dokładnych zapisów finansowych.
+3. **Sfinalizuj fakturę:** Przykładowe mapowanie przetwarza transakcję z zatwierdzonymi opłatami, uwzględniając łączną kwotę $5,000.00.

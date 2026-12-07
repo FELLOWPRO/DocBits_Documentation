@@ -1,20 +1,20 @@
 # Ustawienia globalne
 
-Użyj **Ustawień**, aby zarządzać organizacją oraz sposobem przetwarzania dokumentów. Aktualna aplikacja grupuje ustawienia według przeznaczenia w menu po lewej stronie; nie wyświetla osobnego ekranu o nazwie „Ustawienia globalne”.
+Strony w tej sekcji opisują ustawienia całej organizacji, którymi zarządza administrator w **Ustawieniach**: dane firmy, użytkowników i uprawnienia, plan subskrypcji, typy dokumentów, powiadomienia, pulpit oraz integracje. Aplikacja nie pokazuje ekranu o nazwie „Ustawienia globalne”. Do każdej ze stron dochodzisz przez ikonę koła zębatego (**Ustawienia**) i grupę w menu po lewej stronie, której nazwa jest podana w poniższej tabeli. Przegląd wszystkich grup znajduje się na stronie [Ustawienia](../README.md).
 
-1. Wybierz ikonę koła zębatego, aby otworzyć **Ustawienia**.
-2. W sekcji **Organizacja i dostęp** wybierz potrzebną dziedzinę, na przykład **Informacje o firmie** lub **Użytkownicy**.
-3. W sekcji **Przetwarzanie dokumentów** wybierz **Typy dokumentów**, aby skonfigurować określony rodzaj dokumentu.
+<figure><img src="../../../.gitbook/assets/dbdc230-global-settings-pl.png" alt="Przegląd ustawień z menu nawigacji i szybkimi linkami do informacji o firmie, użytkowników, typów dokumentów, importu, eksportu oraz integracji i SSO"><figcaption><p>Przegląd ustawień z menu nawigacji i szybkimi linkami.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc230-global-settings-pl.png" alt="Polski przegląd ustawień z nawigacją i szybkimi linkami"><figcaption>Przegląd ustawień w języku polskim z menu nawigacji i szybkimi linkami do informacji o firmie, użytkowników, typów dokumentów, importu, eksportu oraz integracji i SSO. Nie zmieniono żadnych ustawień.</figcaption></figure>
+| Chcę... | Otwórz Ustawienia → | Przewodnik |
+|---|---|---|
+| Zarządzać nazwą firmy, adresem i identyfikatorami prawnymi lub włączyć uwierzytelnianie dwuskładnikowe | Organizacja i dostęp → Informacje o firmie | [Informacje o firmie](company-information/README.md) |
+| Dodawać użytkowników, przypisywać role, tworzyć podorganizacje lub grupy, kontrolować dostęp | Organizacja i dostęp → Użytkownicy, podorganizacje, grupy i uprawnienia | [Grupy, użytkownicy i uprawnienia](groups-users-and-permissions/README.md) |
+| Zobaczyć mój plan, dołączone aplikacje i zużycie | Organizacja i dostęp → Plan subskrypcji | [Plan subskrypcji](subscription-plan/README.md) |
+| Określić, jakie rodzaje dokumentów przetwarza DocBits, wraz z ich polami i tabelami | Przetwarzanie dokumentów → Typy dokumentów | [Typy dokumentów](document-types/README.md) |
+| Zdecydować, kto otrzymuje alerty e-mail o zmianach statusu dokumentów | Komunikacja i powiadomienia → Powiadomienia e-mail | [Powiadomienia e-mail](email-notification/README.md) |
+| Edytować wiadomości e-mail wysyłane przez DocBits | Komunikacja i powiadomienia → Szablony e-maili | [Szablony e-maili](e-mail-templates.md) |
+| Dostosować filtry, eksport i akcje na pulpicie | System & Administration → Dashboard | [Pulpit](dashboard/README.md) |
+| Tworzyć klucze API lub skonfigurować jednokrotne logowanie (SSO) | System & Administration → Integration & SSO | [Integracja](integration/README.md) |
 
-Zacznij od przewodnika, który odpowiada Twojemu zadaniu:
+Import, eksport, moduły i pozostałe strony z grupy Przetwarzanie dokumentów są opisane w sekcjach poświęconych tym stronom; linki znajdziesz na stronie [Ustawienia](../README.md).
 
-* [Informacje o firmie](company-information/README.md) — dane i preferencje firmy.
-* [Grupy, użytkownicy i uprawnienia](groups-users-and-permissions/README.md) — kto może pracować w organizacji.
-* [Plan subskrypcji](subscription-plan/README.md) — informacje o planie.
-* [Integracja](integration/README.md) — połączenia i klucze API.
-* [Typy dokumentów](document-types/README.md) — konfiguracja określonego rodzaju dokumentu.
-* [Powiadomienia e-mail](email-notification/README.md) oraz [Szablony e-maili](e-mail-templates.md) — wiadomości wysyłane przez DocBits.
-
-Ustawienia mogą wpływać na bieżące dokumenty i innych użytkowników. Przeczytaj odpowiedni przewodnik i sprawdź zmiany w organizacji testowej, zanim zapiszesz je w środowisku produkcyjnym.
+Ustawienia mogą wpływać na bieżące dokumenty i innych użytkowników. Przeczytaj odpowiedni przewodnik i sprawdź większe zmiany w organizacji testowej, zanim zapiszesz je w środowisku produkcyjnym.

@@ -2,7 +2,13 @@
 
 ## Przegląd
 
-Do utworzenia połączenia potrzebne jest konto administratora. Sekcja **Import** służy do konfigurowania automatycznego importu dokumentów z serwera FTP/SFTP, podłączonej skrzynki pocztowej lub przychodzącego adresu e-mail DocBits. Przed wprowadzeniem danych połączenia sprawdź bieżącą organizację i środowisko.
+Użyj sekcji **Import**, aby ustawić, jak dokumenty trafiają do DocBits automatycznie, bez ręcznego przesyłania: z serwera FTP/SFTP, z podłączonej skrzynki pocztowej lub e-mailem na przychodzący adres DocBits. Do utworzenia połączenia potrzebne jest konto administratora. Przed wprowadzeniem danych połączenia sprawdź bieżącą organizację i środowisko.
+
+| Jeśli Twoje dokumenty... | Użyj |
+| --- | --- |
+| są umieszczane jako pliki na serwerze FTP, FTPS lub SFTP | [FTP Import](#ftp-import) |
+| trafiają do skrzynki, którą posiadasz (IMAP lub Microsoft 365) | [Email Import](#email-import) |
+| mogą być po prostu wysyłane na adres DocBits przez zatwierdzonych nadawców | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-pl-20261109.png" alt="Strona ustawień Import z diagramem Import Pipeline, listą FTP Import z przyciskiem New oraz listą Email Import z przyciskiem New"><figcaption><p>Strona Import: diagram Import Pipeline tylko do odczytu, lista FTP Import i lista Email Import, każda z własnym przyciskiem <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ Do utworzenia połączenia potrzebne jest konto administratora. Sekcja **Import*
 1. Przejdź do **Settings** → **Document Processing** → **Import**.
 2. Rozwiń wymaganą sekcję. **FTP Import** i **Email Import** mają własne przyciski **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-Bieżąca strona Import zawiera **Import Pipeline**, **FTP Import**, **Email Import** oraz, gdy jest włączona, **Inbound Emails**. Przycinanie stron, domyślne terminy płatności i pola wzorca daty nie są kontrolkami w tym widoku Import.
+**Import Pipeline** to diagram tylko do odczytu pokazujący topologię routingu FTP/SFTP, w tym region źródłowy i docelowy. Przed zmianą połączenia sprawdź wszelkie wyświetlane wskazówki. Karta potoku **Email** wyświetla obecnie komunikat o planowanym udostępnieniu.
 
-**Import Pipeline** pokazuje topologię routingu FTP/SFTP, w tym region źródłowy i docelowy. Przed zmianą połączenia sprawdź wszelkie wyświetlane wskazówki. Karta potoku **Email** wyświetla obecnie komunikat o planowanym udostępnieniu; nie pokazuje diagramu przetwarzania wiadomości e-mail.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabela FTP Import z przyciskiem New oraz kolumnami typu, serwera, nazwy użytkownika, portu, podorganizacji i katalogu"><figcaption><p>Użyj przycisku New w FTP Import, aby dodać połączenie z serwerem. W tym przykładzie istniejące wiersze połączeń są zasłonięte.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ Menu **Actions** zapisanego połączenia udostępnia:
 
 Testowanie, aktywacja, edycja i usuwanie wpływają na rzeczywiste połączenie. Przed ich użyciem sprawdź wybrany wiersz i organizację.
 
-## **Email Import**
+## Email Import
 
 Podłączona skrzynka pocztowa jest oddzielna od przychodzącego adresu e-mail DocBits opisanego w poniższym samouczku. Wybierz metodę odpowiednią dla swojego procesu.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabela Email Import z przyciskiem New, ikoną dziennika importu i kolumnami konfiguracji skrzynki pocztowej"><figcaption><p>Użyj przycisku New dla połączenia skrzynki pocztowej lub ikony dziennika, aby przejrzeć importy. Istniejące wiersze połączeń i link informacyjny są zasłonięte.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Importowane będą tylko dokumenty o następujących typach plików:
+{% hint style="warning" %}
+**Note**: Importowane będą tylko dokumenty o następujących typach plików.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,22 +155,13 @@ Skrzynka odbiorcza i wyszukiwanie błędów
 
 [Oglądaj z napisami i rozdziałami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pl.html)
 
-Niektóre natywne etykiety produktu mogą pozostać w innym języku. Techniczne identyfikatory pól są zachowane.
+Film pokazuje przychodzący adres DocBits (oddzielny od podłączonej skrzynki pocztowej) w organizacji demonstracyjnej. Najważniejsze punkty:
 
-W ustawieniach i imporcie używam w tym przykładzie adresu przychodzącego DocBits. Bezpośrednio podłączona skrzynka pocztowa to osobna metoda importu. Na potrzeby tego szkolenia pracuję w dedykowanej organizacji demonstracyjnej z syntetycznymi fakturami. Powiadomienia pozostają wyłączone.
-
-Najpierw sprawdzam wyświetlany adres odbiorczy i zakres. Adres należy dokładnie do tej organizacji i jej środowiska. W przypadku innej firmy lub środowiska produkcyjnego zawsze używam adresu, który jest tam faktycznie wyświetlany.
-
-Tutaj ograniczam skrzynkę odbiorczą do naszego zatwierdzonego nadawcy testowego. Przypisanie do podorganizacji wybieram tylko wtedy, gdy należy do zamierzonego procesu. Zapisuję ustawienie i otwieram je ponownie. Dozwolony nadawca został zachowany; automatyczne e-maile z odpowiedziami pozostają wyłączone na tym szkoleniu.
+* Sprawdź wyświetlany adres odbiorczy. Należy dokładnie do tej organizacji i środowiska; używaj adresu, który jest tam pokazany.
+* Ogranicz skrzynkę odbiorczą do zatwierdzonych nadawców, zapisz i otwórz ustawienie ponownie, aby potwierdzić, że lista nadawców została zachowana.
+* W logu sprawdź temat, nadawcę i załącznik, a następnie otwórz utworzony dokument i porównaj nazwę pliku, numer faktury, dostawcę i kwotę. Pomyślny import nic nie mówi o zatwierdzeniu ani księgowaniu w ERP.
+* Dla odrzuconej wiadomości przeszukaj log przychodzących za pomocą filtra błędów. Szczegóły wskazują przyczynę (na przykład niezatwierdzonego nadawcę). Sprawdź listę nadawców, a w przypadku błędów technicznych przekaż wsparciu identyfikator śledzenia i komunikat o błędzie, zamiast wielokrotnie uruchamiać import.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Dozwolony nadawca zapisany przy wyłączonych powiadomieniach"><figcaption><p>Dozwolony nadawca zapisany przy wyłączonych powiadomieniach</p></figcaption></figure>
-
-Na potrzeby tego szkolenia wiadomość testowa została przesłana bezpośrednio do obsługi poczty przychodzącej w DocBits. Ten test nie potwierdza dostarczenia zewnętrznego e-maila. W logu sprawdzam temat, nadawcę i zaimportowany załącznik. Następnie sprawdzam faktycznie utworzony dokument.
-
-Otwieram odpowiedni dokument i porównuję załącznik PDF z fakturą w DocBits. Nazwa pliku, numer faktury, dostawca i kwota muszą się zgadzać. Pomyślny import nie mówi nic o zatwierdzeniu ani księgowaniu w ERP.
-
-Drugi kontrolowany test pochodzi od niezatwierdzonego nadawcy. W logu szukam konkretnie tego zgłoszenia przychodzącego i aktywuję filtr błędów. Szczegóły wymieniają odrzuconego nadawcę. Sprawdzam przyczynę za pomocą tematu i identyfikatora śledzenia, zamiast wielokrotnie uruchamiać import.
-
-W prawdziwym przypadku najpierw wyjaśniam, czy ten nadawca jest w ogóle upoważniony. Zatwierdzona zmiana na liście nadawców jest zapisywana i ponownie sprawdzana. Następnie weryfikuję nowe, unikalne zgłoszenie testowe aż do utworzonego dokumentu. W przypadku błędów technicznych przekazuję identyfikator śledzenia i konkretny komunikat o błędzie.
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Nieudany import z załącznikiem, przyczyną i identyfikatorem śledzenia"><figcaption><p>Nieudany import z załącznikiem, przyczyną i identyfikatorem śledzenia</p></figcaption></figure>

@@ -1,23 +1,25 @@
 # Automatyczny eksport przy zgodności z PO wynoszącej 100%
 
-### Przegląd
+## Przegląd
 
 Opcja **Auto Export if PO matched 100%** w module zamówień zakupu (PO) pozwala, aby pełna zgodność z PO umożliwiła dalsze przetwarzanie bieżącej faktury lub dokumentu w kierunku automatycznego eksportu. Zamówienie zakupu stanowi punkt odniesienia do porównania; ta opcja nie eksportuje samego zamówienia.
 
-### Działanie
+## Jak to działa
 
-Po włączeniu opcji sprawdzany jest wynik dopasowania bieżącego dokumentu do PO. Zgodność wynosząca 100% spełnia ten warunek dopasowania, ale nie gwarantuje natychmiastowego eksportu. Walidacja dokumentu, skonfigurowany proces eksportu, wymagane zatwierdzenia i oczekujące zadania mogą nadal blokować lub opóźniać eksport. Niepełne dopasowanie blokuje automatyczny eksport na podstawie tego warunku.
+Po włączeniu opcji sprawdzany jest wynik dopasowania bieżącego dokumentu do PO. Zgodność wynosząca 100% spełnia ten warunek dopasowania, ale nie gwarantuje natychmiastowego eksportu. Walidacja dokumentu, skonfigurowany proces eksportu, wymagane zatwierdzenia i oczekujące zadania mogą nadal blokować lub opóźniać eksport. Niepełne dopasowanie normalnie blokuje automatyczny eksport na podstawie tego warunku. Oddzielny atrybut typu dokumentu, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, może dopuścić status `NO_MATCHABLE_PO_LINES`; nie jest częścią strony Module i nie zezwala ogólnie na eksport przy innych stanach niepełnego dopasowania.
 
-### Korzyści
+{% hint style="warning" %}
+Gdy ta opcja jest włączona, faktury spełniające warunki są eksportowane bez dalszej ręcznej kontroli dopasowania do PO. Upewnij się, że kryteria dopasowania PO są wiarygodne, zanim ją włączysz. Ustawienie jest wyłączone, dopóki go nie włączysz.
+{% endhint %}
 
-* **Wydajność:** Może ograniczyć pracę ręczną przy fakturach w pełni zgodnych z PO i spełniających pozostałe wymagania.
-* **Kontrola:** Wykorzystuje wynik dopasowania do PO jako dodatkowy warunek eksportu.
-* **Czas przetwarzania:** Może przyspieszyć obsługę kwalifikujących się faktur; termin eksportu zależy od pozostałych warunków procesu.
+## Korzyści
 
-### Użycie
+Mniej kroków ręcznych przy fakturach w pełni zgodnych z PO i spełniających pozostałe wymagania przetwarzania. Termin zależy od pozostałych warunków procesu.
+
+## Użycie
 
 1. **Włączenie funkcji:**
-   * Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Moduł** → **Zamówienie zakupu**.
+   * Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Moduł** → **Zamówienie zakupu** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
    * Włącz przełącznik **Auto Export if PO matched 100%**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
@@ -29,10 +31,6 @@ Po włączeniu opcji sprawdzany jest wynik dopasowania bieżącego dokumentu do 
    * Upewnij się, że kryteria dopasowania i ustawienia eksportu odpowiadają zamierzonemu procesowi.
    * Regularnie przeglądaj wyeksportowane faktury i wyjątki.
 
-### Kiedy używać tej funkcji?
+## Kiedy używać tej funkcji?
 
-* **Duża liczba faktur:** Gdy wiele faktur można wiarygodnie dopasować do zamówień zakupu.
-* **Powtarzalne zakupy:** Gdy ilości, ceny i pozostałe kryteria dopasowania są stabilne.
-* **Pilne przetwarzanie:** Gdy kwalifikujące się faktury mają przechodzić dalej automatycznie po spełnieniu wszystkich warunków.
-
-Gdy dopasowanie do zamówienia jest aktywne dla danego typu dokumentu, oddzielna opcja `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES` dopuszcza także status `NO_MATCHABLE_PO_LINES`. Nie zezwala ogólnie na eksport przy innych stanach niepełnego dopasowania.
+Użyj jej przy dużych wolumenach rutynowych zakupów, w których ilości i ceny są spójne, na przykład przy cyklicznych dostawach od tych samych dostawców, oraz gdy kwalifikujące się faktury mają przechodzić dalej automatycznie po spełnieniu wszystkich wymaganych warunków.

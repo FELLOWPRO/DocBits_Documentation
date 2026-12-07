@@ -4,10 +4,8 @@ description: Obsługa dokumentu elektronicznego INVOICENOW w DocBits
 
 # 🇸🇬 INVOICENOW
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Singapur](singapore.md). Sprawdź singapurskie identyfikatory profilu. Profil krajowy i ogólny Peppol BIS mogą używać tej samej składni UBL, lecz różnych reguł biznesowych.
+**Zanim oprzesz się na tym formacie.** Sprawdź singapurskie identyfikatory profilu. Profil krajowy i ogólny Peppol BIS mogą używać tej samej składni UBL, lecz różnych reguł biznesowych. Przegląd kraju: [Singapur](singapore.md).
 {% endhint %}
 
 | Właściwość           | Wartość                 |
@@ -19,13 +17,23 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 
 InvoiceNow to krajowa inicjatywa e-fakturowania Singapuru, zbudowana na sieci Peppol i prowadzona przez IMDA (Infocomm Media Development Authority). Umożliwia firmom wymianę ustrukturyzowanych faktur elektronicznych za pośrednictwem punktów dostępowych Peppol w formacie UBL 2.1.
 
-## Status obsługi
+## InvoiceNow SG
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+DocBits ma także wpis **InvoiceNow SG**. Jest to singapurska lokalizacja standardu Peppol BIS Billing: rozszerza bazowy model Peppol o singapurskie reguły biznesowe, obsługę GST i wymogi identyfikacji UEN (Unique Entity Number). Oba wpisy używają UBL 2.1 XML, tego samego podglądu i tego samego zestawu komponentów, dlatego opisano je na tej stronie. Sprawdź identyfikatory profilu singapurskiego w swoim pliku, aby ustalić, który wpis ma zastosowanie.
+
+## Gdzie to znaleźć
+
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 
@@ -33,6 +41,6 @@ InvoiceNow to krajowa inicjatywa e-fakturowania Singapuru, zbudowana na sieci Pe
 
 ## Powiązane
 
-* [Obsługiwane dokumenty elektroniczne](./)
-* [InvoiceNow SG](invoicenow.md)
+* [Singapur](singapore.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
+* [Obsługiwane dokumenty elektroniczne](./)

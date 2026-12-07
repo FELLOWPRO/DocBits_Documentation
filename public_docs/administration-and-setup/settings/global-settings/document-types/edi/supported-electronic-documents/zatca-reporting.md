@@ -4,28 +4,25 @@ description: Obsługa dokumentu elektronicznego ZATCA REPORTING w DocBits
 
 # 🇸🇦 ZATCA REPORTING
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Arabia Saudyjska](saudi-arabia.md). Te oznaczenia opisują różne procesy i warianty faktur. Parsowanie nie dowodzi podpisywania, zatwierdzania ani raportowania przez ZATCA.
+ZATCA to organ podatkowy Arabii Saudyjskiej (Zakat, Tax and Customs Authority). DocBits odczytuje, wyświetla w podglądzie i mapuje pliki XML ZATCA UBL 2.1. Nie podpisuje faktur, nie zatwierdza ich (clearance) w ZATCA ani nie raportuje ich do ZATCA; te kroki pozostają po stronie systemu wystawcy. Cztery oznaczenia ZATCA i kontrolę konfiguracji opisano w przewodniku krajowym: [Arabia Saudyjska](saudi-arabia.md).
 {% endhint %}
 
-| Właściwość           | Wartość                               |
-| -------------------- | ------------------------------------- |
-| **Kraj/Region**      | Arabia Saudyjska                      |
-| **Typy dokumentów**  | Faktura raportowana                   |
-| **Format**           | UBL 2.1 XML                           |
-| **Standard**         | ZATCA Reporting (integracja fazy 2)   |
+| Właściwość          | Wartość                             |
+| ------------------- | ----------------------------------- |
+| **Kraj/Region**     | Arabia Saudyjska                    |
+| **Typy dokumentów** | Faktura raportowana                 |
+| **Format**          | UBL 2.1 XML                         |
+| **Standard**        | ZATCA Reporting (integracja fazy 2) |
 
-ZATCA Reporting to tryb integracji fazy 2, w którym standardowe faktury VAT są raportowane do platformy ZATCA w ciągu 24 godzin od wystawienia. Raportowana faktura zawiera podpis kryptograficzny, kod QR oraz identyfikator UUID nadany przez portal Fatoorah organu ZATCA.
+ZATCA Reporting to oznaczenie faktur obsługiwanych w procesie fazy 2 (integracja), w którym faktury są przesyłane do platformy ZATCA. „Faktura raportowana” opisuje status przetwarzania faktury, a nie osobny typ faktury.
 
-## Stan wsparcia
+## Czym różni się od pozostałych wariantów
 
-| Komponent        | Status        |
-| ---------------- | ------------- |
-| Podgląd          | ✅ Obsługiwany |
-| Ekstrakcja pól   | ✅ Obsługiwany |
-| Transformacja    | ✅ Obsługiwany |
+* Faktury uproszczone (business-to-consumer, zob. [ZATCA SIMPLIFIED](zatca-simplified.md)) są raportowane do ZATCA po wystawieniu, w ciągu 24 godzin.
+* Faktury standardowe (business-to-business, zob. [ZATCA TAX INVOICE](zatca-tax-invoice.md)) są zatwierdzane (clearance) przez platformę ZATCA, zanim zostaną udostępnione nabywcy.
+
+DocBits odczytuje XML raportowanej faktury i wyodrębnia jej pola. DocBits nie sprawdza, czy faktura została faktycznie zatwierdzona lub zaraportowana.
 
 ## Domyślny podgląd
 
@@ -33,4 +30,8 @@ ZATCA Reporting to tryb integracji fazy 2, w którym standardowe faktury VAT są
 
 ## Powiązane
 
+* [ZATCA FATOORAH](zatca-fatoorah.md)
+* [ZATCA SIMPLIFIED](zatca-simplified.md)
+* [ZATCA TAX INVOICE](zatca-tax-invoice.md)
+* [Przewodnik krajowy: Arabia Saudyjska](saudi-arabia.md)
 * [Obsługiwane dokumenty elektroniczne](./)

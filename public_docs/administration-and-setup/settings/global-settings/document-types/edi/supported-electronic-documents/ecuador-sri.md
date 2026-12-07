@@ -4,10 +4,8 @@ description: Soporte de documentos electrónicos Ecuador SRI (Factura Electróni
 
 # 🇪🇨 Ecuador SRI
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Ecuador](ecuador.md). La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Compruebe la asignación utilizada y el tipo del documento de origen.
+**Antes de confiar en este formato.** La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Compruebe la asignación utilizada y el tipo del documento de origen. Resumen del país: [Ecuador](ecuador.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -29,7 +27,11 @@ El estándar de factura electrónica Ecuador SRI es emitido bajo la autoridad de
 
 El número de factura es un compuesto de tres campos: `estab-ptoEmi-secuencial` (p. ej. `001-001-000000001`). La `claveAcceso` es una clave de acceso de 49 dígitos emitida por el SRI para la autenticación de documentos. Ecuador utiliza el **Dólar Estadounidense (USD)** como moneda oficial.
 
-## Estado de Soporte
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformación, Rutas de extracción, Vista previa). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
 
 | Componente | Estado |
 |------------|--------|
@@ -37,11 +39,15 @@ El número de factura es un compuesto de tres campos: `estab-ptoEmi-secuencial` 
 | Extracción de campos | ✅ Compatible |
 | Transformación | ✅ Compatible |
 
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o de una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en marcha.
+
 ## Vista Previa Predeterminada
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Vista previa de Ecuador SRI Factura en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una Factura Electrónica Ecuador SRI (versión 2.1.0)</p></figcaption></figure>
 
 ## Mapeo de Campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesita la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de Cabecera
 

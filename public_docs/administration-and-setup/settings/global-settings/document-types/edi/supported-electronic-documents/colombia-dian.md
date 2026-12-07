@@ -4,10 +4,8 @@ description: Compatibilidad con documentos electrónicos DIAN de Colombia en Doc
 
 # 🇨🇴 Colombia DIAN
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Colombia](colombia.md). La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Confirme la asignación utilizada en lugar de deducir su compatibilidad a partir de la entrada de facturas.
+**Antes de confiar en este formato.** La entrada de clasificación de notas de crédito no tiene un paquete de extracción dedicado en el estado inspeccionado. Confirme la asignación utilizada en lugar de deducir su compatibilidad a partir de la entrada de facturas. Resumen del país: [Colombia](colombia.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -30,7 +28,11 @@ El estándar colombiano de facturación electrónica está regulado por la **DIA
 
 El identificador DIAN (**NIT** — Número de Identificación Tributaria) utiliza `schemeID="31"` en el elemento UBL `CompanyID`.
 
-## Estado de compatibilidad
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformación, Rutas de extracción, Vista previa). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
 
 | Componente | Estado |
 |-----------|--------|
@@ -38,11 +40,15 @@ El identificador DIAN (**NIT** — Número de Identificación Tributaria) utiliz
 | Extracción de campos | ✅ Compatible |
 | Transformación | ✅ Compatible |
 
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o de una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en marcha.
+
 ## Vista previa predeterminada
 
 <figure><img src="../../../../../../.gitbook/assets/colombia-dian-preview.png" alt="Vista previa de Colombia DIAN Factura Electrónica en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una COLOMBIA FACTURA ELECTRONICA (CustomizationID 10)</p></figcaption></figure>
 
 ## Asignación de campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesita la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de cabecera
 

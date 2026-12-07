@@ -4,10 +4,10 @@ description: Compatibilidad de DocBits con el documento electrónico MEXICO CFDI
 
 # 🇲🇽 MEXICO CFDI 3.3
 
-<!-- edocs-country-scope -->
+Utilice esta página para los archivos CFDI mexicanos de la versión 3.3. Esta versión ha sido sustituida por [CFDI 4.0](mexico-cfdi-4-0.md); la encontrará sobre todo en facturas históricas.
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [México](mexico.md). Compruebe el espacio de nombres, la versión y TipoDeComprobante. Un importe negativo por sí solo no identifica una nota de crédito. Analizar el archivo no certifica la autorización del SAT.
+Compruebe el espacio de nombres, la versión y el atributo `TipoDeComprobante` del archivo para saber qué tipo de documento y qué versión tiene. Una nota de crédito no se reconoce solo por un importe negativo. Leer un archivo no envía nada al SAT, y un archivo leído correctamente no es una prueba de que el SAT lo haya aceptado.
 {% endhint %}
 
 | Propiedad              | Valor                                              |
@@ -19,13 +19,13 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 CFDI 3.3 es la generación anterior del estándar mexicano de comprobante fiscal digital emitido por el SAT (Servicio de Administración Tributaria). Aunque fue sustituida por CFDI 4.0, muchas facturas históricas siguen utilizando esta versión. Incluye el UUID (folio fiscal), los identificadores RFC y los cálculos de impuestos IEPS/IVA.
 
-## Estado de compatibilidad
+## Cómo lo trata DocBits
 
-| Componente             | Estado          |
-| ---------------------- | --------------- |
-| Vista previa           | ✅ Compatible    |
-| Extracción de campos   | ✅ Compatible    |
-| Transformación         | ✅ Compatible    |
+DocBits tiene una entrada de formato propia para este estándar (etiqueta exacta: `MEXICO CFDI 3.3`). Para facturas, están disponibles la clasificación, la transformación, la vista previa y las rutas de extracción. La [guía de México](mexico.md) enumera los componentes de configuración exactos. Puede comprobar o sobrescribir la asignación en **Ajustes → Procesamiento de documentos → Tipos de documentos → E-Doc**; los ajustes de su organización tienen prioridad sobre los valores predeterminados.
+
+## Límites
+
+* Notas de crédito: la lista de reglas no tiene una entrada de nota de crédito independiente para este formato. Una transformación puede clasificar una nota de crédito mediante la asignación de factura, así que pruebe una nota de crédito representativa antes de confiar en ello.
 
 ## Vista previa predeterminada
 
@@ -34,3 +34,4 @@ CFDI 3.3 es la generación anterior del estándar mexicano de comprobante fiscal
 ## Relacionado
 
 * [Documentos electrónicos compatibles](./)
+* [Guía de México](mexico.md)

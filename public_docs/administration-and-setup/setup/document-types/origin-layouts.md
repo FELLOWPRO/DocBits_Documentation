@@ -6,6 +6,10 @@ DocBits Origin Setting Explained: Country Standards for Dates & Number Formats
 
 DocBits excels in adapting document layouts according to their geographical origins while standardizing elements like currency formats based on user browser settings. Let’s explore how you can leverage the Layout Builder to customize layouts for different origins, such as the U.S. and Germany.
 
+{% hint style="info" %}
+This page describes the origin-based builder. It is used for document types where **Manage Layouts** is switched off: the **Layouts** link on the document type card opens **Layouts & Selection Rules**, and the layouts open in this builder, with an origin selector at the top left. If **Manage Layouts** is on, selection rules choose the layout and the origin is only one condition among many; see [Layout Selection Rules](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1.png" alt="Layout Builder with English controls."><figcaption><p>Layout Builder with English controls.</p></figcaption></figure>
 
 ## **Understanding Origin-Based Customization**
@@ -20,7 +24,7 @@ DocBits excels in adapting document layouts according to their geographical orig
 
 ## **Using the Layout Builder**
 
-* Select Origin Layout: In the Layout Builder, choose the base layout corresponding to the document’s origin.
+* Select Origin Layout: In the Layout Builder, choose the origin in the selector at the top left. This loads the layout of that origin; if there is none yet, DocBits creates it. DocBits asks first if you have unsaved changes.
 * Customize Fields: Adapt the layout by adding or removing fields. For instance, include ‘City Tax’ for a U.S. layout.
 * Apply and Test: Once customized, apply the layout to your documents and test to ensure accuracy.
 
@@ -34,7 +38,7 @@ DocBits excels in adapting document layouts according to their geographical orig
 
 ## Applying Default Layout to Multiple Origins
 
-When you want to apply the default layout to multiple origins, press **Apply Default To Origins**.
+When you want to apply the default layout to multiple origins, select the **Apply Default layout to Origins** icon in the header of the builder.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3.png" alt="Origin selection in Layout Builder; configured origin names remain unchanged."><figcaption><p>Origin selection in Layout Builder; configured origin names remain unchanged.</p></figcaption></figure>
 

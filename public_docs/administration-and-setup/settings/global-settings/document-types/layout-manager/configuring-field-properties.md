@@ -33,6 +33,28 @@ The panel groups its options into collapsible sections. Only the sections that a
 
 **Banned keywords** accepts a comma-separated list, for example `_, *`. **Field length** limits how many characters the field accepts.
 
+### Options that depend on the element
+
+Some options only appear for certain elements:
+
+| Element | Option | What it does |
+| --- | --- | --- |
+| Field with **Display Label On Left** on | **Label Width in Percentage** | Share of the row taken by the label, from 3 to 100. |
+| Text field | **Enforce list of values** (after you select a list of values) | Only values from the selected list are accepted. |
+| Check Box | **Field group**, **Field threshold** | Group and threshold the check box belongs to. |
+| Button | **Select Button Type** | What the button does. Buttons on approval layouts also have **Select Button Appearance**. |
+| Save and go back to Dashboard button | **Enforce validation** | Validates the document before the button saves it. |
+| Horizontal Separator | **Color**, **Size** | Colour and thickness (1 to 10) of the line. |
+| Extracted Tables | **Column Header Prefix** | Text placed in front of the column headers. |
+| Group | **Is Sticky Group**, **Is Hidden Group**, group shortcut | A sticky group is marked as a sticky area of the validation screen. A hidden group is left out, see below. With the shortcut you define a key combination for the group; if it is already in use, the builder says so and **Shift+K** shows the existing shortcuts. |
+| Group | **Borders & spacing**: **Active Right Border**, **Active Bottom Border** | Which borders of the group are drawn. |
+| Horizontal Separator | **Borders & spacing**: **Space From Top**, **Space From Bottom** | The space above and below the line. |
+| Table Of Checkboxes, Extracted Table | **Table** section | Settings of the selected table, row or column. |
+| Button | **Translation Key** | Label translation, see [Layout Builder](../../../../setup/document-types/layout-builder.md). |
+
+If a field is marked as hidden in the [Fields settings](../fields/configuring-field-properties-1.md), users do not see it even when it is part of the layout; the **Properties** panel tells you so and offers a **Make visible** button.
+
+
 ## Hide a group
 
 A whole group, for example **Invoice Details**, can be hidden on the validation screen. Select the group on the canvas or in the **Structure** tab and switch on **Is Hidden Group** in the **Properties** panel. New groups start visible.

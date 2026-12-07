@@ -38,18 +38,14 @@ If a document does not meet the defined quality level, DocBits provides three op
 * **Use DESKEW if Available**\
   This option automatically corrects the alignment of scanned documents. Straightening skewed images helps improve OCR accuracy.
 *   **AI OCR Version**\
-    Allows you to select a specific version of the AI-based OCR engine. Besides the numbered versions (for example **1\_2**, **2\_0** and **2\_1**), the list contains two newer entries, **Nexus** and **Nexus Classic**.\
-    This can be useful if:
+    Selects which version of DocBits' AI text recognition reads your documents. Besides the numbered versions (**1\_2**, **2\_0**, **2\_1**), you can choose **Nexus** or **Nexus Classic**.
 
-    * You are not achieving the desired results with the currently selected version.
-    * You are troubleshooting issues related to OCR performance or accuracy.
-    * You want to use the new OCR version, **Nexus**.
+    * **Nexus** is the new OCR version. It reads text the way it is printed. A document number such as `D-64372` is recognized as one single item.
+    * **Nexus Classic** reads the same documents, but treats punctuation such as hyphens as separate items, so `D-64372` becomes `D - 64372`.
 
-    **Nexus** is the new OCR version. It keeps words exactly as they are printed on the document, so a value such as `D-64372` is read as one word.
+    **Which one should I choose?** Use **Nexus** for new setups. If you already have extraction rules that were set up with an earlier OCR version, select **Nexus Classic**. Your existing rules then keep working exactly as before and you do not have to rebuild them.
 
-    **Nexus Classic** uses the same engine, but splits punctuation into separate words, so the same value is read as `D - 64372`. Choose **Nexus Classic** if your extraction rules were created with an earlier OCR version. Those rules rely on the split words and keep working unchanged.
-
-    Hover over the help icon next to **AI OCR Version** to see this explanation in the app.
+    You can also switch versions if you are not getting the results you expect or while you are investigating OCR quality. Hover over the help icon next to **AI OCR Version** to see a short explanation in the app.
 
     <figure><img src="../../../.gitbook/assets/ocr_settings_2.png" alt="General OCR settings with the AI OCR Version dropdown listing versions 1.2, 2.0 and 2.1"><figcaption></figcaption></figure>
 

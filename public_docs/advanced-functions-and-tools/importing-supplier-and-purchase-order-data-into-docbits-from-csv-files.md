@@ -143,10 +143,10 @@ Om gegevens te importeren, volg je deze stappen:
     <figure><img src="../.gitbook/assets/import_csv_1.png" alt=""><figcaption></figcaption></figure>
 3.  Voer de API-Key in en klik op **"Authorize"**
 
-    * De API-Key kan worden gevonden in DocBits in Instellingen -> Algemene Instellingen -> Integratie
+    * De API-Key kan worden gevonden in DocBits in Instellingen → Systeem & beheer → Integratie & SSO
     * **Opmerking:** De API-sleutel die in je verzoek is opgegeven, bepaalt de doelorganisatie en de gebruikerscontext waaronder de gegevens worden geïmporteerd.
 
-    <figure><img src="../.gitbook/assets/import_csv_api_nl.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/integration-sso-menu-20261207-nl.png" alt="Het menu Systeem &#x26; beheer met het item Integratie &#x26; SSO" width="270"><figcaption></figcaption></figure>
 
     <figure><img src="../.gitbook/assets/import_csv_2.png" alt="" width="563"><figcaption></figcaption></figure>
 4. Druk op **CTRL + F** (of **CMD + F** op Mac) om de zoekfunctie te openen en zoek naar `/master_data_lookup/import_data`.

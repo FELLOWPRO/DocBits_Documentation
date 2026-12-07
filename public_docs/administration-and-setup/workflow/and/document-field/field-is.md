@@ -26,47 +26,29 @@ Por ejemplo, una factura sin orden de compra va al aprobador de facturas sin ord
 
 </details>
 
-## **Propósito:**
+## Cuándo utilizarla
 
-Esta tarjeta de flujo de trabajo está diseñada para automatizar acciones según la presencia o el estado de un campo especificado dentro de un documento. Al evaluar si el campo está vacío, ausente o completado, permite que los flujos de trabajo manejen los documentos con precisión y exactitud.
+Utilice esta tarjeta para comprobar si un campo del documento está vacío o falta, por ejemplo cuando una factura no tiene número de factura y necesita una comprobación adicional. Es una condición; configure la acción posterior por separado.
 
-## **Componentes de la tarjeta:**
+**Dónde:** Flujo de trabajo estándar → condiciones adicionales (Y) → Campo del documento.
 
-1. **Nombre de campo**
-   * **Descripción:** Especifica el nombre del campo que se evaluará.
-   * **Detalle:** Debe coincidir con el identificador exacto utilizado en el documento para garantizar una detección precisa del campo.
-2. **Operadores**
-   * **Descripción**: Define la condición que dispara el flujo de trabajo, según la presencia o el estado del campo.
-   * **Opciones**:
-     * **Vacío/No en el documento:** El flujo de trabajo se dispara si el campo está ausente del documento o si está presente pero vacío.
-     * **En documento/no vacío:** El flujo de trabajo se dispara si el campo existe en el documento y contiene un valor.
+## Configuración: versión 2
 
-## **Funcionalidad:**
+| Ajuste | Valor de ejemplo |
+| --- | --- |
+| Campo | `invoice_id`: número de factura |
+| Estado del campo | Vacío o ausente (`field_empty`) |
 
-* **Detección de estado:** La tarjeta supervisa el campo especificado para evaluar su presencia y estado.
-* **Evaluación de la condición:**
-  * El sistema evalúa si el campo especificado está en el estado (Empty/Not in Document o In Document/Not Empty) definido por el operador seleccionado.
-*
-
-**Ejecución de la acción:**
-* **Condición Empty/Not in Document:** Si el estado del campo coincide con esta condición (es decir, el campo está ausente del documento o presente pero vacío), el sistema inicia las acciones asociadas. Estas pueden incluir generar alertas, señalar el documento para su revisión o detener el flujo de trabajo.
-* **Condición In Document/Not Empty:** Si el estado del campo coincide con esta condición (es decir, el campo existe en el documento y contiene un valor), el sistema dispara las acciones asociadas. Estas podrían implicar habilitar pasos posteriores del flujo de trabajo, actualizar registros o disparar notificaciones.
-## **Configuración:**
-
-* Los usuarios seleccionan el campo de una lista de campos disponibles del documento. El operador se elige mediante un menú desplegable, que ofrece opciones claras para "Empty/Not in Document" o "In Document/Not Empty".
-
-## **Conclusión:**
-
-La tarjeta de flujo de trabajo "Field Presence and State Validation" es una herramienta fundamental para los flujos de trabajo de procesamiento de documentos, garantizando un manejo preciso de los campos ausentes o completados. Al automatizar acciones según los estados de los campos, esta tarjeta mejora la integridad de los datos, reduce los errores y garantiza que los flujos de trabajo funcionen de forma fluida y eficiente.
+Seleccione un campo real configurado en su organización. La opción `field_not_empty` comprueba si el campo contiene un valor.
 
 <!-- workflow-card-practical-example-20261021 -->
 
 ## Ejemplo práctico
 
-**Cuándo utilizar:** Detecta facturas cuyo número de factura aún necesita revisión.
+| Valor de ejemplo | Resultado esperado para `field_empty` |
+| --- | --- |
+| Campo vacío o ausente | Condición cumplida |
+| `DEMO-001` | Condición no cumplida |
+| Número presente pero incorrecto | Condición no cumplida: el campo sigue conteniendo un valor |
 
-**Configuración:** Seleccione el campo `invoice_number` y Vacío/No en el documento.
-
-**Resultado esperado y contraejemplo:** Se pasa un campo vacío o faltante. Un valor completado como `DEMO-001` no cumple esta condición.
-
-Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+Son ejemplos de resultados esperados. Añada una condición de contenido adecuada para validar el propio número; esta tarjeta comprueba el estado del campo. En la versión 2, los espacios iniciales y finales del texto se eliminan antes de comprobar si el campo está vacío.

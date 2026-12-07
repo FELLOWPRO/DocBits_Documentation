@@ -51,4 +51,4 @@ Técnicamente, la base de conocimiento funciona con Retrieval-Augmented Generati
 
 ## Siguientes pasos
 
-[Company Brain](README.md)
+[Company Brain](README.md) · [Tareas y dónde encontrarlas](tasks-and-where-to-find-them.md) · [Qué puede y qué no puede hacer](what-it-can-and-cannot-do.md)

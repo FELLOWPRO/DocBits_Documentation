@@ -1,0 +1,54 @@
+# Company Brain para transporte, aduanas y piezas de aviación
+
+Cuando llega una reclamación por daños o una inspección, reúnes rápidamente los documentos de un envío, incluso a partir de un escaneo, y ves las diferencias entre los papeles antes de que se pierdan pruebas.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
+
+_Demostración con datos inventados · Inglés · 1:32 min · Full HD_
+
+[Vídeo en inglés con subtítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.html) · [Descargar el vídeo en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4)
+
+{% hint style="info" %}
+Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 documentos ficticios para este sector. Los nombres de empresas, los números de documento y los valores son inventados.
+{% endhint %}
+
+## Qué ofrece la plantilla
+
+Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+
+**Bases de conocimiento** (en ellas cargas tus documentos):
+
+* Frachtverträge und Schadensfälle
+* Zoll und Gefahrgut
+* Luftfahrt: Teile und Freigaben
+
+**Asistentes** (eliges uno en Chat):
+
+* Frachtschaden-Assistent CMR
+* Nachweis-Wächter
+* Teile-Herkunftsprüfer
+
+Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+
+## Preguntas de ejemplo del conjunto de demostración
+
+| Pregunta | Respuesta |
+| --- | --- |
+| ¿Qué matrícula del vehículo y qué observación de daños constan para el envío CMR-2602-1062? | Matrícula XX-NR 4471, observación de daños «pallet tipped», con la carta de porte como fuente. |
+| ¿Hay afirmaciones contradictorias sobre la masa bruta de la declaración de aduanas ZA-2609-9833? | Sí: 17.478 kg en el original y 8.194 kg en la copia. El asistente nombra ambos archivos y señala que se contradicen. |
+| ¿Sigue vigente hoy (23 de noviembre de 2026) el certificado de liberación PN-2607-5726? | El documento indica válido hasta el 8 de junio de 2025. El asistente indica la fecha, señala el conflicto con el estado y deja la decisión en tus manos. |
+
+Puedes preguntar en alemán, inglés o francés. En nuestras pruebas la respuesta siguió el idioma de la pregunta, con independencia del idioma del documento.
+
+## Qué queda en tus manos
+
+* **Comprobación:** cada respuesta indica su fuente. Ábrela y lee el pasaje antes de actuar. Si algo no está en tus documentos, el asistente dice «no está en los documentos».
+* **Control:** la plantilla está desactivada hasta que tu administrador la activa. Al desactivarla se eliminan los asistentes; tus documentos se conservan.
+* **Separación:** los documentos y las respuestas están separados por organización.
+* **Decisión:** el asistente consulta y compara. Aprobar, pagar y valorar sigue siendo cosa de tus especialistas. No ofrece asesoramiento jurídico.
+
+## No probado con el conjunto de demostración
+
+La redacción de una carta de reclamación por daños y la comparación de pedido, albarán y certificado de liberación de piezas no se probaron con el conjunto de demostración. El asistente no ofrece asesoramiento jurídico, no asume ninguna responsabilidad y no libera ninguna pieza.
+
+Cómo funciona el asistente con tus documentos, por ejemplo contratos largos, escritura a mano, sellos o copias de mala calidad, solo puede mostrarlo una prueba piloto con tus propios documentos. Consulta [Qué puede y qué no puede hacer](../what-it-can-and-cannot-do.md).

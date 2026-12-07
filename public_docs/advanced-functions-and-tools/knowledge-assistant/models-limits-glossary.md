@@ -41,5 +41,5 @@ Las conexiones del grafo de conocimiento se almacenan en el mismo sistema de bú
 | **Tipo de conexión** | La clase de una conexión, por ejemplo «emite» |
 | **Aprobado, rechazado** | Tu decisión sobre un tipo de conexión propuesto. Los tipos rechazados están ocultos y no se vuelven a proponer |
 | **Fuente** | Dónde se encontró una conexión: documento, documento de DocBits, tabla o wiki |
-| **Suborganización** | Una parte de tu organización en DocBits. Las bases de conocimiento y los documentos pertenecen a suborganizaciones. Consulta [Qué puede y qué no puede hacer](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Suborganización** | Una parte de tu organización en DocBits. Las bases de conocimiento y los documentos pertenecen a suborganizaciones. Consulta [Qué puede y qué no puede hacer](what-it-can-and-cannot-do.md) |
 | **CROSS** | La vista de todas las suborganizaciones. Es de solo lectura y los chats siguen siendo privados. Para crear una base de conocimiento o cargar documentos, elige primero una suborganización |

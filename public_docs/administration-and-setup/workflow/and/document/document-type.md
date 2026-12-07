@@ -32,7 +32,7 @@ Esta tarjeta de flujo de trabajo está diseñada para evaluar si un documento co
 
 ## Conclusión:
 
-La tarjeta de flujo de trabajo "Document Type Comparison" es esencial para garantizar que los flujos de trabajo continúen según el tipo de documento que se está procesando. Al comparar el tipo de documento, ayuda a las organizaciones a automatizar las tareas de enrutamiento y procesamiento de documentos, garantizando que los documentos se manejen de forma adecuada según su tipo.
+La tarjeta de flujo de trabajo **Document Type** permite que un flujo de trabajo continúe solo para los tipos de documento que usted indique. Al comparar el tipo de documento, ayuda a las organizaciones a automatizar las tareas de enrutamiento y procesamiento de documentos, garantizando que los documentos se manejen de forma adecuada según su tipo.
 
 <!-- workflow-card-practical-example-20261021 -->
 

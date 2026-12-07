@@ -6,14 +6,14 @@
 
 Wählen Sie nach der Bearbeitung des Layouts in der Kopfzeile oben rechts **Speichern** oder drücken Sie **Strg+S** (**Cmd+S** auf dem Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-de.png" alt="Kopfzeile des Layout Builders mit Layoutname und Auswahlfeldern links sowie den Layout-Aktionssymbolen und dem Button Speichern rechts"><figcaption>Der Button Speichern befindet sich oben rechts im Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-de.png" alt="Layout Builder mit Layoutname, Dokumenttyp und Layouttyp links sowie den Symbolen Vorlage automatisch erzeugen, Rückgängig, Wiederholen, JSON bearbeiten, JSON kopieren, Layout-Einstellungen und dem ausgegrauten Button Speichern rechts"><figcaption>Der Button Speichern befindet sich oben rechts im Layout Builder.</figcaption></figure>
 
 Während Sie arbeiten, zeigt die Kopfzeile den Stand Ihrer Änderungen:
 
 - **Speichern** ist ausgegraut, solange das Layout unverändert ist – es gibt nichts zu speichern.
 - **Nicht gespeicherte Änderungen** erscheint, sobald Sie das Layout ändern, auch durch Umbenennen. **Speichern** ist dann verfügbar.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-de.png" alt="Kopfzeile des Layout Builders mit dem Hinweis Nicht gespeicherte Änderungen neben dem Button Speichern"><figcaption>Der Hinweis auf nicht gespeicherte Änderungen erscheint, solange das Layout nicht gespeichert ist.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-de.png" alt="Kopfzeile des Layout Builders mit dem Hinweis Nicht gespeicherte Änderungen neben den Symbolen und dem aktiven Button Speichern"><figcaption>Der Hinweis auf nicht gespeicherte Änderungen erscheint, solange das Layout nicht gespeichert ist.</figcaption></figure>
 
 Nach erfolgreichem Speichern wird der Hinweis durch den Zeitpunkt ersetzt, zu dem das Layout zuletzt gespeichert wurde.
 
@@ -51,16 +51,16 @@ Die weiteren Layout-Aktionen sind separate Symbolschaltflächen neben **Speicher
 **Auto generate template** und **Use default template** ersetzen die Anordnung im Builder. Prüfen Sie das Ergebnis, bevor Sie **Speichern** wählen.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-de.png" alt="Kopfzeile des Layout Builders mit den Layout-Aktionssymbolen neben dem Button Speichern"><figcaption>Die Layout-Aktionen in der Kopfzeile.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-de.png" alt="Dialog Layout-Einstellungen mit den vier Kontrollkästchen Registerkarte Index anzeigen, Tab-Index automatisch generieren, Extraktion deaktivieren und Zeitzähler für die Validierung"><figcaption>Der Dialog <strong>Layout-Einstellungen</strong>.</figcaption></figure>
 
 ### Layout-Einstellungen
 
-**Layout settings** öffnet einen kleinen Dialog mit Kontrollkästchen für das ganze Layout:
+Das Symbol für die Layout-Einstellungen öffnet den Dialog **Layout-Einstellungen** mit Kontrollkästchen für das ganze Layout:
 
-- **Show Tab Index** – zeigt die Tab-Index-Nummer an den Feldern im Builder, damit Sie die Tabulatorreihenfolge prüfen können. Es ist eine Anzeigehilfe für die Bearbeitung.
-- **Auto generate tab index** – Tab-Indizes werden den Eingabefeldern automatisch in fortlaufender Reihenfolge zugewiesen.
-- **Disable Extraction** – blendet das graue Extraktions-Bestätigungsfeld in der Validierungsmaske aus.
-- **Validation time spent counter** – zeigt in der Validierungsansicht einen Zähler für die aufgewendete Zeit.
+- **Registerkarte Index anzeigen** – zeigt die Tab-Index-Nummer an den Feldern im Builder, damit Sie die Tabulatorreihenfolge prüfen können. Es ist eine Anzeigehilfe für die Bearbeitung.
+- **Tab-Index automatisch generieren** – Tab-Indizes werden den Eingabefeldern automatisch in fortlaufender Reihenfolge zugewiesen.
+- **Extraktion deaktivieren** – blendet das graue Extraktions-Bestätigungsfeld in der Validierungsmaske aus.
+- **Zeitzähler für die Validierung** – zeigt in der Validierungsansicht einen Zähler für die aufgewendete Zeit.
 
 Denken Sie daran, nach der Änderung einer Einstellung **Speichern** zu wählen.
 

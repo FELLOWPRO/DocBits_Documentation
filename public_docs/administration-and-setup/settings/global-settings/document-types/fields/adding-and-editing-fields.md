@@ -16,16 +16,20 @@ Fügen Sie ein Feld hinzu, wenn ein Dokumenttyp einen Wert benötigt, den DocBit
 | **Titel** | Der Name, den Benutzer in der Oberfläche sehen. |
 | **Feldtyp auswählen** | Der Datentyp, zum Beispiel String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown oder Group dropdown. **Er lässt sich nach dem Anlegen des Feldes nicht mehr ändern.** |
 | **Select List of Values** | Erforderlich für den Typ **Dropdown**: die Liste, die die Auswahlmöglichkeiten liefert. |
-| **Barcode** und **Barcode Pattern** | Für den Typ **Barcode**: der Barcode-Typ und das zu lesende Muster. Das Muster ist erforderlich. |
+| **Barcode** und **Barcode-Muster** | Für den Typ **Barcode**: der Barcode-Typ und das zu lesende Muster. Das Muster ist erforderlich. |
 | **Zusatzkosten aktivieren** | Optional. Ordnet das Feld einem Kalkulationselement zu, sodass der Betrag als Zusatzkosten weitergegeben wird. Ist die Option aktiviert, ist **Bitte wählen Sie eine Kalkulationszuordnung** erforderlich. Siehe [Neue Felder mit Zusatzkosten](new-fields-with-charges.md). |
 
 Die Typen **User dropdown** und **Group dropdown** werden als Textfelder gespeichert, die Benutzer oder Benutzergruppen zur Auswahl anbieten.
+
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-de.png" alt="Dialog Details zum Dokumentenfeld mit geöffneter Liste Feldtyp auswählen: Betrag, String, Datum, Nummer, Boolean, Währung, Dropdown, LOV, Barcode, Benutzer Dropdown und Gruppe Dropdown"><figcaption><p>Die Liste der Feldtypen.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-de.png" alt="Dialog Details zum Dokumentenfeld mit dem Typ Barcode und den zusätzlichen Feldern Barcode und Barcode-Muster"><figcaption><p>Der Typ <strong>Barcode</strong> ergänzt <strong>Barcode</strong> und <strong>Barcode-Muster</strong>.</p></figcaption></figure>
 
 4. Klicken Sie auf **Speichern**. Das Feld wird sofort angelegt und erscheint in seiner Gruppe; für das Anlegen selbst brauchen Sie **Einstellungen speichern** nicht. **Zurück** schließt den Dialog, ohne das Feld anzulegen. Kann das Feld nicht angelegt werden, meldet der Dialog, dass der Feldname bereits existiert; prüfen Sie dann die obigen Regeln für Namen.
 
 ## Die Eigenschaften eines Feldes festlegen
 
-Die Eigenschaften eines Feldes, etwa **Erforderlich**, **Schreibgeschützt**, **Versteckt**, **Validierung erzwingen**, **KI nutzen** und die Schwellenwerte für **OCR** und **Abgleichswert**, gehören nicht zum Dialog. Sie legen sie in der Zeile des Feldes in der Feldliste fest. Siehe [Feldeigenschaften konfigurieren](configuring-field-properties-1.md) und [Validierung und Match Score festlegen](setting-validation-and-match-score.md).
+Die Eigenschaften eines Feldes, etwa **Erforderlich**, **Schreibgeschützt**, **Versteckt**, **Überprüfung erforderlich**, **KI Nutzen** und die Schwellenwerte für **OCR** und **MATCH SCORE**, gehören nicht zum Dialog. Sie legen sie in der Zeile des Feldes in der Feldliste fest. Siehe [Feldeigenschaften konfigurieren](configuring-field-properties-1.md) und [Validierung und Match Score festlegen](setting-validation-and-match-score.md).
 
 ## Ein Feld bearbeiten
 

@@ -2,9 +2,9 @@
 
 Tabellenspalten legen fest, welche Spalten die Positionstabelle eines Dokumenttyps hat: was DocBits in jede Spalte extrahiert, was der Benutzer in der Validierungsmaske sieht und was beim Export an das ERP gesendet wird.
 
-**Wo:** Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Karte des Dokumenttyps → Link **Tabellen** (die Seite heißt *Table columns*). Nur Administratoren können sie öffnen. Diese Seite konfiguriert die Spalten der Positionstabelle, nicht die Spalten des Dashboards.
+**Wo:** Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Karte des Dokumenttyps → Link **Tabellen** (die Seite heißt *Tabellenspalten*). Nur Administratoren können sie öffnen. Diese Seite konfiguriert die Spalten der Positionstabelle, nicht die Spalten des Dashboards.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-de-20261104.png" alt="Die Liste Table columns eines Dokumenttyps mit der Auswahl Use AI einer Spalte"><figcaption><p>Die Liste Table columns. Die Auswahl Use AI einer Spalte bietet Standard, Ja und Nein.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-de.png" alt="Die Liste Tabellenspalten des Dokumenttyps Rechnung mit geöffnetem Dropdown KI Nutzen einer Spalte: Standard, Ja und Nein"><figcaption><p>Die Liste Tabellenspalten. Das Dropdown KI Nutzen einer Spalte bietet Standard, Ja und Nein.</p></figcaption></figure>
 
 ## Was Sie sehen
 
@@ -12,20 +12,20 @@ Jede Zeile ist eine Spalte einer Tabelle. Die Liste zeigt:
 
 | Spalte | Bedeutung |
 |---|---|
-| **Column name** | Technischer Name, aus dem Titel erzeugt (Großbuchstaben, Unterstriche). Wird in Skripten, Export-Mappings und der API verwendet. Kann später nicht geändert werden. |
-| **Title** | Bezeichnung, die in der Validierungsmaske angezeigt wird. Klicken Sie auf den Titel, um ihn direkt zu bearbeiten, oder verwenden Sie das Übersetzungs-Symbol in der Spalte *Actions* (*Update translation key*). |
-| **Column Type** | Amount, STRING, Date, Number oder BOOLEAN. Bestimmt Validierung und Formatierung. |
-| **Table name** | Die Tabelle, zu der die Spalte gehört, zum Beispiel `INVOICE_TABLE`. |
-| **Is Required** | Das Dokument kann nicht freigegeben werden, solange diese Spalte in einer beliebigen Zeile leer ist. |
-| **Read Only** | Benutzer sehen den Wert, können ihn aber nicht bearbeiten. |
-| **Hidden** | Die Spalte wird weder angezeigt noch exportiert. Damit schalten Sie Standardspalten ab, die Sie nicht benötigen. |
-| **Use AI** | Dreistufige KI-Auswahl: Standard übernimmt die KI-Vorgabe des Dokumenttyps, Ja fordert die Spalte ausdrücklich an, Nein schließt sie aus dem Basisschema aus. Dies ist von Is Required, Read Only und Hidden getrennt. Siehe [Use AI: Standard, Ja oder Nein](editing-and-deleting-columns.md#use-ai-standard-ja-oder-nein). |
-| **Actions** | Übersetzungs-Symbol: den Dialog *Update translation key* öffnen. Info-Symbol: woher die angezeigte Bezeichnung stammt (Ihre Übersetzung, der Standard, der Schlüssel). Drei-Punkte-Menü: *Delete*, nur für Spalten, die Ihre Organisation angelegt hat; Standardspalten können nur ausgeblendet werden. |
+| **Spaltenname** | Technischer Name, aus dem Titel erzeugt (Großbuchstaben, Unterstriche). Wird in Skripten, Export-Mappings und der API verwendet. Kann später nicht geändert werden. |
+| **Titel** | Bezeichnung, die in der Validierungsmaske angezeigt wird. Klicken Sie auf den Titel, um ihn direkt zu bearbeiten, oder verwenden Sie das Übersetzungs-Symbol in der Spalte *Aktionen* (*Übersetzungsschlüssel aktualisieren*). |
+| **Spaltentyp** | Amount, STRING, Date, Number oder BOOLEAN. Bestimmt Validierung und Formatierung. |
+| **Name Der Tabelle** | Die Tabelle, zu der die Spalte gehört, zum Beispiel `INVOICE_TABLE`. |
+| **Ist Erforderlich** | Das Dokument kann nicht freigegeben werden, solange diese Spalte in einer beliebigen Zeile leer ist. |
+| **Schreibgeschützt** | Benutzer sehen den Wert, können ihn aber nicht bearbeiten. |
+| **Versteckt** | Die Spalte wird weder angezeigt noch exportiert. Damit schalten Sie Standardspalten ab, die Sie nicht benötigen. |
+| **KI Nutzen** | Dreistufige KI-Auswahl: Standard übernimmt die KI-Vorgabe des Dokumenttyps, Ja fordert die Spalte ausdrücklich an, Nein schließt sie aus dem Basisschema aus. Dies ist von Ist Erforderlich, Schreibgeschützt und Versteckt getrennt. Siehe [Use AI: Standard, Ja oder Nein](editing-and-deleting-columns.md#use-ai-standard-ja-oder-nein). |
+| **Aktionen** | Übersetzungs-Symbol: den Dialog *Übersetzungsschlüssel aktualisieren* öffnen. Info-Symbol: woher die angezeigte Bezeichnung stammt (Ihre Übersetzung, der Standard, der Schlüssel). Drei-Punkte-Menü: *Löschen*, nur für Spalten, die Ihre Organisation angelegt hat; Standardspalten können nur ausgeblendet werden. |
 
 Über der Liste filtert ein **Suchfeld** die Zeilen (es durchsucht alle Zellen). Die Spalten der Liste lassen sich per Drag-and-drop umordnen; diese Reihenfolge wird nur in Ihrem Browser gespeichert. Zwei Schaltflächen:
 
-* **Create new table**: eine zweite Positionstabelle für den Dokumenttyp (zum Beispiel eine Tabelle für Nebenkosten neben der Artikeltabelle). Der Dialog fragt nach einem *Table name*: Er wird in Großbuchstaben gespeichert, darf Buchstaben, Zahlen, Bindestrich und Unterstrich enthalten (keine Leerzeichen) und muss eindeutig sein.
-* **Add new table column**: öffnet den Dialog, der unter [Neue Spalte hinzufügen](adding-a-new-column.md) beschrieben ist.
+* **Neue Tabelle erstellen**: eine zweite Positionstabelle für den Dokumenttyp (zum Beispiel eine Tabelle für Nebenkosten neben der Artikeltabelle). Der Dialog fragt nach einem *Name Der Tabelle*: Er wird in Großbuchstaben gespeichert, darf Buchstaben, Zahlen, Bindestrich und Unterstrich enthalten (keine Leerzeichen) und muss eindeutig sein.
+* **Neue Tabellenspalte hinzufügen**: öffnet den Dialog, der unter [Neue Spalte hinzufügen](adding-a-new-column.md) beschrieben ist.
 
 ## Standardspalten und eigene Spalten
 

@@ -4,19 +4,19 @@ Die **Feldeinstellungen** steuern je Dokumenttyp, wie jedes Feld bei der Verarbe
 
 Öffnen Sie die Seite unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps **Felder**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-de.png" alt="Seite Feldeinstellungen des Dokumenttyps Rechnung mit den Erkennungsreglern oben und der Feldgruppe Rechnungsdetails darunter"><figcaption><p>Feldeinstellungen des Dokumenttyps Rechnung: oben die Erkennungsregler, darunter eine Zeile je Feld.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-de.png" alt="Seite Feldeinstellungen des Dokumenttyps Rechnung mit den Erkennungsreglern oben und der Gruppe Details der Rechnung mit einer Zeile je Feld darunter"><figcaption><p>Feldeinstellungen des Dokumenttyps Rechnung: oben die Erkennungsregler, darunter eine Zeile je Feld.</p></figcaption></figure>
 
 ## Wann Sie Feldeinstellungen ändern
 
 * Ein Wert fehlt regelmäßig oder ist falsch und Benutzer dürfen ein Dokument nicht ohne ihn abschließen können: Markieren Sie das Feld als **Erforderlich**.
-* Ein Wert muss immer von einer Person geprüft werden, zum Beispiel ein Betrag, der ausgezahlt wird: Verwenden Sie **Validierung erzwingen**.
+* Ein Wert muss immer von einer Person geprüft werden, zum Beispiel ein Betrag, der ausgezahlt wird: Verwenden Sie **Überprüfung erforderlich**.
 * Ein Wert wird nur zur Information angezeigt oder von einem Skript gefüllt: Verwenden Sie **Schreibgeschützt** oder **Versteckt**.
-* Zu viele oder zu wenige Felder werden mit einer Warnung wegen niedriger Konfidenz oder niedrigem Abgleich markiert: Passen Sie die Schwellenwerte für **OCR** und **Abgleichswert** an.
+* Zu viele oder zu wenige Felder werden mit einer Warnung wegen niedriger Konfidenz oder niedrigem Abgleich markiert: Passen Sie die Schwellenwerte für **OCR** und **MATCH SCORE** an.
 
 ## Was Sie beachten sollten
 
 * Eine Änderung gilt nur für den ausgewählten Dokumenttyp. Andere Dokumenttypen behalten ihre eigenen Einstellungen.
-* Änderungen in den Feldzeilen werden angewendet, wenn Sie auf **Einstellungen speichern** klicken. **Standardwerte wiederherstellen**, **Feld erstellen** und **Neue Gruppe erstellen** wirken sofort.
-* Einstellungen wie **Erforderlich** und **Validierung erzwingen** ändern, was Benutzer tun müssen, bevor ein Dokument validiert werden kann. Prüfen Sie nach jeder Änderung einige echte Dokumente, idealerweise zuerst in einer Testorganisation.
+* Änderungen in den Feldzeilen werden angewendet, wenn Sie auf **Einstellungen speichern** klicken. **Standardeinstellungen wiederherstellen**, **Feld erstellen** und **Neue Gruppe erstellen** wirken sofort.
+* Einstellungen wie **Erforderlich** und **Überprüfung erforderlich** ändern, was Benutzer tun müssen, bevor ein Dokument validiert werden kann. Prüfen Sie nach jeder Änderung einige echte Dokumente, idealerweise zuerst in einer Testorganisation.
 
 Die Einzelheiten jeder Spalte beschreiben [Felder](README.md) und [Feldeigenschaften konfigurieren](configuring-field-properties-1.md).

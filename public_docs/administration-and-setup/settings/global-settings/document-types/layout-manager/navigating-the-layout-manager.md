@@ -6,15 +6,17 @@ Verwenden Sie den **Layout Builder**, um die Gruppen und Felder anzuordnen, die 
 
 1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
 2. Suchen Sie **Rechnung** und wählen Sie in der Link-Zeile unter dem Namen **Layouts**.
-3. Wählen Sie in der Layoutliste **Edit** beim Layout, das Sie bearbeiten möchten. Der Layout Builder öffnet sich für diesen Dokumenttyp. Ein **Systemstandard**-Layout zeigt **View** statt **Edit** und öffnet sich schreibgeschützt.
+3. Wählen Sie in der Layoutliste **Bearbeiten** beim Layout, das Sie bearbeiten möchten. Der Layout Builder öffnet sich für diesen Dokumenttyp. Ein **Systemstandard**-Layout zeigt **View** statt **Bearbeiten** und öffnet sich schreibgeschützt.
 
-Der Link **Layouts** öffnet immer **Layouts & Selection Rules**. Ist **Manage Layouts** für den Dokumenttyp ausgeschaltet, öffnen sich die Layouts stattdessen im herkunftsbasierten Builder; siehe [Origin-Layouts](../../../../setup/document-types/origin-layouts.md). Wenn Sie eine Builder-Adresse ohne Layout öffnen, bringt DocBits Sie zur Liste zurück: Ein Layout wird nur angelegt, wenn Sie **New layout** wählen.
+Der Link **Layouts** öffnet immer **Layout- und Auswahlregeln**. Ist **Manage Layouts** für den Dokumenttyp ausgeschaltet, öffnen sich die Layouts stattdessen im herkunftsbasierten Builder; siehe [Origin-Layouts](../../../../setup/document-types/origin-layouts.md). Wenn Sie eine Builder-Adresse ohne Layout öffnen, bringt DocBits Sie zur Liste zurück: Ein Layout wird nur angelegt, wenn Sie **Neues Layout** wählen.
 
 <figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-de.png" alt="Liste der Dokumenttypen mit der Karte Rechnung und ihrem Link Layouts"><figcaption><p>Öffnen Sie <strong>Layouts</strong> auf der Karte Rechnung.</p></figcaption></figure>
 
 In der Kopfzeile des Builders sehen Sie den Namen des Layouts mit einem Stift-Symbol zum Umbenennen (ein Layout braucht zum Speichern einen Namen), den **Dokumenttyp** und den **Layouttyp** des Layouts.
 
-Wählen Sie einen anderen **Dokumenttyp** oder **Layouttyp**, um zu einem Layout dieses Typs zu wechseln. Hat Ihre Organisation genau ein Layout des Zieltyps, öffnet es sich. Hat sie mehrere, bittet DocBits Sie, eines zu wählen (**Choose a layout**). Gibt es noch keines, werden Sie gefragt, ob es angelegt werden soll: **Copy default** kopiert das Systemstandard-Layout, **Create empty** beginnt mit einem leeren Layout. Das neue Layout wird nach dem Dokumenttyp und dem Layouttyp benannt. Nicht gespeicherte Änderungen werden zuvor geprüft, siehe [Änderungen speichern und anwenden](save-and-apply-changes.md).
+Wählen Sie einen anderen **Dokumenttyp** oder **Layouttyp**, um zu einem Layout dieses Typs zu wechseln. Hat Ihre Organisation genau ein Layout des Zieltyps, öffnet es sich. Hat sie mehrere, bittet DocBits Sie, eines zu wählen (**Layout auswählen**). Gibt es noch keines, werden Sie gefragt, ob es angelegt werden soll: **Copy default** kopiert das Systemstandard-Layout, **Create empty** beginnt mit einem leeren Layout. Das neue Layout wird nach dem Dokumenttyp und dem Layouttyp benannt. Nicht gespeicherte Änderungen werden zuvor geprüft, siehe [Änderungen speichern und anwenden](save-and-apply-changes.md).
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-de.png" alt="Dialog Layout auswählen für Rechnung – Genehmigung mit den vorhandenen Layouts und ihrem Datum der letzten Bearbeitung"><figcaption><p>Der Dialog <strong>Layout auswählen</strong> erscheint, wenn mehrere Layouts des Zieltyps existieren.</p></figcaption></figure>
 
 ## Mit den drei Tabs arbeiten
 

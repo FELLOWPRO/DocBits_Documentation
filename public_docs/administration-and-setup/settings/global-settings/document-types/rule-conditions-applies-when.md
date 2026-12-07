@@ -169,7 +169,7 @@ Conocer estas reglas evita la mayoría de las sorpresas:
 2. **Todo lo demás se compara como texto, tras eliminar los espacios iniciales y finales.** `" EUR "` es `EUR`.
 3. **Las mayúsculas y minúsculas importan** salvo que **Aa** (ignorar mayúsculas) esté activado.
 4. **Vacío es especial.** Un campo ausente o en blanco:
-   * es verdadero para **is empty** e **is not**,
+   * es verdadero para **is empty** y para cualquier comparación negada como **is not**,
    * es falso para **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** y todas las comparaciones numéricas.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Cada función le permite probar una condición antes de confiar en ella:
 
 ### Leer el rastro de condiciones en los registros
 
-Active **Log execution** en una regla. Cada evaluación se escribe entonces en **Document Types → (tipo de documento) → Logs**. Abra una entrada: bajo **Log details** se enumera cada línea de condición con el valor que esperaba la regla, el valor que realmente tenía el documento y si la línea se cumplió.
+Active **Log execution** en una regla. Cada evaluación se escribe entonces en **Document Types → (tipo de documento) → Logs**, consulte [Registros de ejecución de reglas](rule-execution-logs.md). Abra una entrada: **Log Details** muestra el registro como JSON. En la lista `conditions`, cada línea de condición tiene su operador, el campo, el valor que esperaba la regla, el valor que realmente tenía el documento y si la línea se cumplió.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Una entrada de registro con el rastro de condiciones"><figcaption><p>La entrada de registro explica por qué se omitió la regla: la regla esperaba <code>abcd</code> y el documento tenía <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Los detalles de una entrada de registro de una regla de transformación omitida, con el rastro de condiciones en Log Details"><figcaption><p>La entrada de registro explica por qué se omitió la regla: la regla esperaba <code>abcd</code> y el documento tenía <code>911892112</code></p></figcaption></figure>
 
-Los registros se pueden buscar por **Rule key**, **Rule ID** o **Document**, y filtrar por tipo de regla, resultado y fecha. Vuelva a desactivar **Log execution** cuando termine: escribe una entrada por evaluación y las reglas se ejecutan en cada guardado.
+Los registros se pueden buscar por **Rule key**, **Rule ID** o **Document**, y filtrar por tipo de regla, resultado y fecha. Vuelva a desactivar **Log execution** cuando termine: escribe una entrada por evaluación (en las reglas que se ejecutan por fila de tabla, posiblemente una por fila) y la tabla de registros sigue creciendo.
 
 ## Errores comunes
 

@@ -4,9 +4,13 @@
 
 Determina automaticamente el codigo fiscal correcto basado en el contenido de texto completo del documento y los montos de impuesto/neto. Detecta escenarios de inversion de sujeto pasivo (reverse charge), facturas exentas de impuestos y calcula la tasa impositiva para asignar el codigo apropiado (ej., S1 para 19%, S2 para 7%).
 
+## Antes de usarlo
+
+Los códigos fiscales `RC`, `Z0`, `S1`, `S2` y `S3` y los tipos del 19 % y del 7 % son ejemplos (los tipos son el tipo general y el reducido de Alemania). Sustitúyalos por los códigos fiscales de su ERP y los tipos de su país. El tipo calculado se redondea a un porcentaje entero, de modo que un tipo como el 18,6 % se trata como 19 %.
+
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Regla 3: Calcular tasa impositiva a partir de montos
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # whole percent
+    if tax_rate == 19:   # example: German standard rate
         set_field_value(document_data, "tax_code", "S1")    # Tasa estandar
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Tasa reducida

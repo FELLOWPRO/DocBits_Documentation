@@ -6,7 +6,7 @@ Calcula la fecha de vencimiento del pago basada en la fecha de factura agregando
 
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

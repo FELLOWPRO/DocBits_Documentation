@@ -1,18 +1,18 @@
 # Funciones de búsqueda Fulltext y vectorial
 
 {% hint style="info" %}
-**Disponible desde la versión 11.48.0**
-
-Estas funciones requieren que la licencia/preferencia **OPENSEARCH\_ENABLED** esté activada para su organización. Sin ella, todas las funciones lanzan un `RuntimeError("Fulltext search license is missing")`.
+**Requisito previo:** Estas funciones necesitan que la búsqueda de texto completo esté habilitada para su organización (la preferencia de organización `OPENSEARCH_ENABLED`). Sin ella, todas las funciones lanzan `RuntimeError("Fulltext search license is missing")`. Consulte con su contacto de DocBits si no está seguro de si está habilitada.
 {% endhint %}
+
+Use estas funciones cuando un script deba mirar más allá del documento actual, por ejemplo para encontrar una factura anterior con el mismo número, para encontrar documentos similares o para comprobar un proveedor frente a los datos maestros del ERP.
+
+Los scripts se crean en **Ajustes → Tipos de documentos** (grupo **Procesamiento de documentos**) seleccionando **Scripts** en un tipo de documento; consulte [Activación y administración de scripts](../script-activation-and-management.md).
 
 Funciones para buscar en archivos de documentos, encontrar documentos similares y consultar datos maestros de ERP. Estas buscan en **todos los documentos** de la organización, a diferencia de `get_document_content()`, que solo lee el texto del documento actual.
 
 {% hint style="success" %}
-**Seguridad:** El `org_id` lo inyecta automáticamente el sandbox de scripts. Nunca necesita pasarlo: sus scripts siempre operan dentro de los datos de su propia organización.
+**Seguridad:** Las funciones de búsqueda de esta página no tienen ningún parámetro `org_id`. DocBits siempre busca dentro de los datos de su propia organización.
 {% endhint %}
-
-**Fuente:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -74,6 +74,10 @@ results = fulltext_search("REVERSE CHARGE",
 results = fulltext_search("Rechn", search_type="prefix",
                           date_range="last_90_days")
 ```
+
+{% hint style="warning" %}
+**Falsos positivos:** La búsqueda examina el texto completo de todos los documentos. Un valor como un número de factura también puede aparecer en otro documento, por ejemplo como referencia. Compruebe los valores devueltos `vendor_name`, `doc_type` o `total_amount` antes de actuar sobre un resultado, y no marque un documento como no válido basándose solo en una coincidencia débil.
+{% endhint %}
 
 {% hint style="warning" %}
 **Consulta vacía:** Pasar una cadena vacía devuelve `[]` de inmediato, sin realizar ninguna llamada HTTP.

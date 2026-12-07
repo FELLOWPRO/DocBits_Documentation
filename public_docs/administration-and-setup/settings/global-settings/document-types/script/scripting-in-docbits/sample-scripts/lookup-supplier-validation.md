@@ -4,9 +4,14 @@
 
 Valida el numero de proveedor de la factura contra los datos maestros en la tabla de lookup. Si se encuentra el proveedor, su nombre y terminos de pago se completan automaticamente. Si no se encuentra, el campo se marca como invalido para que el usuario pueda corregirlo.
 
+## Antes de usarlo
+
+* Debe existir en su organización una tabla de búsqueda llamada `supplier` con las columnas `VENDOR_ID`, `NAME` y `PAYMENT_TERMS`. Cambie el nombre de la tabla y de las columnas en el script para que coincidan con sus datos maestros.
+* El tipo de documento necesita los campos `supplier_id`, `supplier_name` y `payment_terms`.
+
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

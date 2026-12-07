@@ -44,7 +44,7 @@ Después, agrega una configuración de exportación de tipo **Vertex** para el t
 
 Los campos que ven los usuarios en la pantalla de verificación se diseñan por tipo de documento.
 
-1. Abre **Ajustes** → **Ajustes globales** → **Tipos de documentos**, selecciona el tipo de documento y haz clic en **Más ajustes**.
+1. Abre **Ajustes** → **Procesamiento de documentos** → **Tipos de documentos**, selecciona el tipo de documento y haz clic en el icono de engranaje (**Más ajustes**).
 2. Abre la tarjeta **Verificación de impuestos de Vertex** y haz clic en **Verificación de impuestos de Design Vertex**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-es.png" alt="La tarjeta Verificación de impuestos de Vertex en los ajustes del tipo de documento"><figcaption><p>La tarjeta Verificación de impuestos de Vertex.</p></figcaption></figure>

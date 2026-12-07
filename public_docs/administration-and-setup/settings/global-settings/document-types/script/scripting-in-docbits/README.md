@@ -14,7 +14,9 @@ El vídeo muestra en el editor de scripts cómo leer un campo (`get_field_value`
 
 ### Primeros pasos
 
-Los scripts en DocBits están escritos en Python. Interactúan con los campos y los metadatos del documento para realizar una amplia gama de operaciones, desde el simple formato de datos hasta la lógica compleja.
+Los scripts en DocBits están escritos en Python. Interactúan con los campos y los metadatos del documento para realizar una amplia gama de operaciones, desde el simple formato de datos hasta la lógica compleja. Un script se ejecuta en el punto de procesamiento definido en su opción **Trigger On** (por ejemplo, **After Extraction** o **Before Validation**); consulte [Script](../README.md) para ver la lista completa y [Creación y edición de scripts](../creating-and-editing-scripts.md) para el editor.
+
+Las variables que recibe cada script, como `document_data`, se enumeran en [Variables de Contexto](context-variables.md). Las funciones están agrupadas en [Funciones](functions.md).
 
 #### Funciones clave
 
@@ -50,4 +52,4 @@ if currency_value:
     set_field_value(document_data, "currency", currency_value)
 ```
 
-
+Encontrará más ejemplos de búsquedas, conciliación de pedidos, tareas, fechas de vencimiento, códigos fiscales y detección de duplicados en los [Scripts de Ejemplo](sample-scripts/README.md). Pruebe cada script antes de activarlo, consulte [Prueba de scripts](../testing-scripts.md).

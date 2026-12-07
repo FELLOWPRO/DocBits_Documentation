@@ -1,37 +1,23 @@
 # Prueba de scripts
 
-## Probar los scripts a fondo en un entorno controlado es fundamental antes de implementarlos en un flujo de trabajo de procesamiento de documentos en producción. Estas son algunas de las razones por las que es importante.
+Un script cambia automáticamente los datos del documento. Un script defectuoso puede escribir valores erróneos en todos los documentos de un tipo de documento, así que pruebe cada script antes de que se ejecute con documentos reales. Esto es especialmente importante en entornos de cliente como sandbox, demo y producción.
 
-### Prevención de errores:
+El editor de scripts no tiene un botón **Test**. Un script se prueba procesando documentos reales o de prueba, como se describe a continuación.
 
-* Los scripts pueden contener errores, ya sea por errores de sintaxis, errores de lógica o casos límite imprevistos.&#x20;
-* Probar en un entorno controlado permite identificar y corregir estos errores antes de que el script se implemente en un flujo de trabajo en producción.&#x20;
-* Esto ayuda a evitar posibles problemas e interrupciones del servicio.
+## Cómo probar un script
 
-### Seguridad de los datos:
+1. **Trabaje primero en una organización de prueba o en un entorno de desarrollo.** No pruebe un script nuevo en producción.
+2. **Mantenga el script inactivo mientras lo prueba.** Cree el script o un borrador de la versión modificada y déjelo inactivo, o desactívelo. Consulte [Activación y administración de scripts](script-activation-and-management.md): una versión publicada es de solo lectura, así que los cambios se hacen en un borrador y solo se activan cuando están listos.
+3. **Elija documentos representativos.** Incluya un documento normal, documentos con valores ausentes y un documento con valores inusuales, como otras monedas o fechas.
+4. **Active el script y procese los documentos.** Cárguelos o reinicie documentos de prueba existentes para que el script se ejecute en su disparador.
+5. **Compruebe el resultado.** Compare los valores de los campos con lo que espera. En la pantalla de validación de un documento, el registro de scripts enumera los scripts que se ejecutaron (nombre, disparador, estado, última ejecución y tiempo empleado), de modo que puede ver si su script se ejecutó y si falló.
+6. **Corrija y repita.** Edite el borrador, guárdelo y ejecute de nuevo los mismos documentos hasta que el resultado sea correcto.
+7. **Despliegue.** Active la versión probada en el entorno de destino y compruebe los primeros documentos reales.
 
-* En un flujo de trabajo en producción, el uso de scripts defectuosos puede provocar pérdida o corrupción de datos, lo que puede derivar en graves problemas de seguridad.&#x20;
-* Probar en un entorno controlado permite identificar y corregir posibles vulnerabilidades de seguridad antes de que se vean afectados datos sensibles.
+## Errores típicos
 
-### Garantía de funcionalidad:
+* Un **Trigger On** o un **Execution order** incorrectos: el script se ejecuta demasiado pronto o demasiado tarde, o después de otro script que sobrescribe su resultado. El orden de ejecución solo ordena los scripts con el mismo disparador.
+* Un nombre de campo mal escrito: `get_field_value` devuelve entonces el valor predeterminado y `set_field_value` crea un campo nuevo en lugar de rellenar el existente. Compruebe los nombres técnicos de los campos en la página [Campos](../fields/README.md).
+* Un script que funciona con un documento pero falla con documentos que tienen un valor vacío: pruebe siempre con valores vacíos.
 
-* Los scripts están diseñados para automatizar tareas específicas o mejorar procesos.&#x20;
-* Una prueba exhaustiva le ayuda a asegurarse de que el script realiza correctamente las funciones deseadas y produce los resultados previstos.&#x20;
-* Esto contribuye a mejorar la eficiencia y la calidad del procesamiento de documentos.
-
-### Adaptación a distintos entornos:
-
-* Un entorno de pruebas controlado le permite probar el script en diferentes condiciones y asegurarse de que funcione de forma estable en distintos entornos.&#x20;
-* Esto es especialmente importante cuando el script se implementa en diferentes configuraciones de sistema o con distintos conjuntos de datos.
-
-### Usabilidad:
-
-* Probar en un entorno controlado también le permite comprobar la usabilidad del script y asegurarse de que sea fácil de usar y de entender.&#x20;
-* Los comentarios obtenidos durante el proceso de prueba le permiten ajustar el script, si es necesario, para mejorar la experiencia de usuario.
-
-
-
-En general, probar los scripts a fondo en un entorno controlado ayuda a garantizar la fiabilidad, la seguridad y la eficacia del procesamiento de documentos. Es un paso indispensable para identificar posibles problemas y asegurarse de que el script funcione de forma óptima antes de implementarlo en un flujo de trabajo en producción.
-
-
-
+Si el script falla o no tiene efecto, compruebe primero el estado en el registro de scripts y después el código. El [asistente de IA](script-ai-assistant.md) puede ayudar a explicar un error.

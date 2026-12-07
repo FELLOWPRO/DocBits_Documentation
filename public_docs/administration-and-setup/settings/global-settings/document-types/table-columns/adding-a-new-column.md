@@ -1,16 +1,16 @@
 # Añadir una nueva columna
 
-Añada una columna cuando deba capturarse por línea un valor que las columnas predeterminadas no cubren: un centro de coste, un número de proyecto, un número de artículo interno.
+Añada una columna cuando deba capturarse por línea un valor que las columnas predeterminadas no cubren, como un centro de coste, un número de proyecto o un número de artículo interno.
 
 ## Antes de empezar
 
 * Decida a qué **tabla** pertenece la columna. La mayoría de los tipos de documento tienen una tabla (por ejemplo, `INVOICE_TABLE`). Si la lista está vacía, haga clic primero en **Create new table**; el cuadro de diálogo solo pide un nombre de tabla.
-* Decida el **tipo**: `AMOUNT` para dinero, `NUMBER` para cantidades, `DATE`, `BOOLEAN` para sí/no, `CURRENCY` para un código de moneda ISO y `STRING` para todo lo demás. El tipo no se puede cambiar después de guardar.
+* Decida el **tipo**: **Amount** para dinero, **Number** para cantidades, **Date**, **BOOLEAN** para sí/no y **STRING** para todo lo demás. El desplegable muestra exactamente estas etiquetas. El tipo no se puede cambiar después de guardar.
 * Compruebe si ya existe una **columna predeterminada** con el mismo significado pero oculta. Las columnas ocultas aparecen en la lista con el indicador *Hidden* activado; muéstrela en lugar de crear un duplicado.
 
 ## Pasos
 
-1. Abra **Settings → Document Processing → Document Types → Table Columns**.
+1. Abra **Settings → Document Processing → Document Types** y haga clic en el enlace **Tables** del pie de la tarjeta del tipo de documento. La página se titula *Table columns* y solo está disponible para los administradores.
 2. Haga clic en **Add new table column**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Cuadro de diálogo Add new table column con Title, Is column required, Select column type y Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
@@ -19,10 +19,10 @@ Añada una columna cuando deba capturarse por línea un valor que las columnas p
 
 | Campo | Qué introducir |
 |---|---|
-| **Title** | Etiqueta que ve el usuario en la pantalla de validación, por ejemplo `Cost Centre`. Solo letras y números. DocBits deriva de ella el *Column name* técnico (`COST_CENTRE`). |
+| **Title** | Etiqueta que ve el usuario en la pantalla de validación, por ejemplo `Cost Centre`. Use solo letras y números (la indicación del cuadro de diálogo dice *Only use Words and numbers*). Los espacios se convierten en guiones bajos; se rechazan las diéresis y los guiones. DocBits deriva de ella el *Column name* técnico en mayúsculas (`COST_CENTRE`). |
 | **Is column required?** | Márquela cuando el documento no deba aprobarse mientras la columna esté vacía en alguna fila. |
 | **Select column type** | Consulte la lista de tipos anterior. |
-| **Select Table** | La tabla que recibe la columna. |
+| **Select Table** | La tabla que recibe la columna. Aparece preseleccionada cuando el tipo de documento tiene una o dos tablas. |
 
 4. Haga clic en **Proceder**. Un cuadro de confirmación recuerda que la nueva columna se aplica a **todas las facturas futuras de todos los proveedores**, no solo al documento abierto.
 
@@ -41,8 +41,9 @@ Añada una columna cuando deba capturarse por línea un valor que las columnas p
 
 | Mensaje | Significado |
 |---|---|
-| *Column name already exists* | Ya hay una columna con este nombre técnico en la tabla. Elija otro título. |
-| *Column name already exists – Please activate it in Table Column settings* | Una columna predeterminada oculta tiene este nombre. Desmarque su indicador *Hidden* en lugar de crear una nueva. |
+| *Column name already exists* | Ya hay una columna con este nombre técnico en la tabla, posiblemente una columna predeterminada oculta. Elija otro título o desmarque *Hidden* en la columna existente. |
+| *Another column with this name already exists.* | El servidor encontró una columna con este nombre al guardar. Elija otro título. |
+| *Column name already exists – Please activate it in Table Column settings* | Un mensaje general que aparece cuando falla la creación de la columna. Si el nombre no está ocupado, compruebe el título y el tipo e inténtelo de nuevo; si sigue fallando, contacte con el soporte. |
 | *No table exists. Please create table before creating columns.* | El tipo de documento aún no tiene tabla: haga clic primero en **Create new table**. |
 
-[Structured Output para tablas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Para saber cómo usa la IA las columnas, consulte [Structured Output para tablas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

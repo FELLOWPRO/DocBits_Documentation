@@ -4,9 +4,13 @@
 
 Activa automaticamente la coincidencia de OC (Orden de Compra) cuando hay un numero de OC presente en la factura. El microservicio po-match-service compara las partidas de la factura contra la OC y completa los resultados de coincidencia.
 
+## Antes de usarlo
+
+El script elimina un «PO» inicial del número de pedido, sea lo que sea lo que siga. Si sus números de pedido reales empiezan por las letras PO (por ejemplo «POLE-5»), elimine el bloque de limpieza, o la conciliación buscará un número equivocado. Los números de pedido ya verificados se recuerdan en el documento y no se concilian por segunda vez.
+
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

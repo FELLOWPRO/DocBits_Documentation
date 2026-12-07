@@ -17,7 +17,7 @@ Una columna de tabla es un campo de la tabla de líneas. Todo lo que DocBits hac
 ## Alcance
 
 * Las columnas de tabla se configuran **por tabla**, y una tabla pertenece a un **tipo de documento**. Las columnas de factura no afectan a los albaranes.
-* La configuración es **por organización**. Las suborganizaciones la heredan.
+* La configuración es **por organización**.
 * Qué columnas se *rellenan* para un proveedor determinado lo decide el entrenamiento de ese proveedor o la IA; la configuración de columnas solo indica qué columnas existen.
 
 ## Motivos habituales para cambiar la configuración

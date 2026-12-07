@@ -1,8 +1,12 @@
 # Funciones de Tabla
 
-Funciones para leer, escribir y manipular tablas y filas de tablas.
+Use estas funciones cuando un script deba trabajar con las líneas de un documento: leer una columna, calcular el total de una línea, añadir una columna o eliminar filas que no deben exportarse. Un caso típico es comprobar que la suma de todos los totales de línea es igual al importe neto.
 
-**Fuente:** `module/script/helper/document_table_script_functions.py`
+Los scripts se crean en **Ajustes → Tipos de documentos** (grupo **Procesamiento de documentos**) seleccionando **Scripts** en un tipo de documento; consulte [Activación y administración de scripts](../script-activation-and-management.md). Las variables que se usan a continuación (`document_data`, `tables_dict`, `org_id`, `user`) se proporcionan automáticamente; consulte [Variables de Contexto](context-variables.md).
+
+{% hint style="warning" %}
+**Recuento de filas:** `remove_rows_from_table()` cuenta desde 0 (la primera fila tiene el índice 0), mientras que `remove_all_rows_except_one_from_table()` cuenta desde 1 (la primera fila es la línea 1). Compruebe el recuento en un documento de prueba antes de confiar en un script.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Numero de filas a eliminar |
 | `start` | `int` | Indice de inicio (basado en 0) |
 
-**Lanza:** `ValueError` si `start` o `count` estan fuera de rango
+**Lanza:** `ValueError` si `start` o `count` están fuera de rango. El orden de los parámetros es primero `count` y después `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` elimina 2 filas empezando por la primera fila.
 
 **Ejemplo — Eliminar filas de encabezado o ultima fila:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Efectos secundarios:**
 - Guarda las tablas bajo `last_deleted_table`
-- Elimina `po_items`, `po_multi_matched`, `po_match_status`
+- Elimina `po_items`, `po_multi_matched`, `po_match_status`, de modo que se pierde un resultado anterior de conciliación de pedidos
 
 **Ejemplo:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Restaura las tablas previamente eliminadas con `delete_tables()`.
+Restaura las tablas previamente eliminadas con `delete_tables()`. No tiene otros parámetros y solo tiene efecto si las tablas se eliminaron antes con `delete_tables()`; el resultado de conciliación de pedidos que elimina `delete_tables()` no forma parte de la copia de seguridad.
 
 ```python
 restore_tables(document_data)

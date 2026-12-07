@@ -3,7 +3,7 @@
 ## La nueva columna no aparece en la pantalla de validación
 
 * El documento se procesó antes de añadir la columna. Los cambios se aplican a los documentos cargados o reiniciados después; **reinicie el documento** (Dashboard → menú del documento → Restart).
-* La columna está **Hidden**. Compruebe el indicador en la lista de Table Columns.
+* La columna está **Hidden**. Compruebe el indicador en la lista de Table columns.
 * La columna se añadió a una **tabla distinta** de la que se muestra. La pantalla de validación muestra las tablas del tipo de documento; compare la columna *Table name*.
 * El documento no es del tipo de documento que configuró.
 
@@ -14,7 +14,9 @@
 
 ## "Column name already exists"
 
-Ya hay una columna con el mismo nombre técnico en la tabla. Si no aparece en la lista, es una columna predeterminada oculta: el mensaje dice *Please activate it in Table Column settings*. Desmarque *Hidden* en esa columna en lugar de crear una nueva.
+Ya hay una columna con el mismo nombre técnico en la tabla. Puede ser una columna predeterminada oculta que no ve en la pantalla de validación pero que sigue estando en la lista de Table columns. Desmarque *Hidden* en esa columna en lugar de crear una nueva.
+
+El mensaje más largo *Column name already exists – Please activate it in Table Column settings* aparece siempre que falla la creación de una columna, incluso por otros motivos. Si no existe ninguna columna con ese nombre, compruebe el título y el tipo e inténtelo de nuevo.
 
 ## La aprobación está bloqueada por una columna obligatoria
 

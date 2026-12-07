@@ -3,31 +3,31 @@
 ## Visão geral
 
 A definição **AI Model** permite definir qual o modelo de IA usado por predefinição para a **extração de campos** e a **extração de tabelas** durante o processamento de documentos.\
-Use o seletor de modelo atual e a tabela de preferências de modelo para rever a definição da organização e as sobreposições. Para custos, consulte as informações disponíveis no seu ambiente e as condições da sua subscrição.
+A escolha do modelo afeta a qualidade da extração, o tempo de processamento e o custo em tokens. Os custos dependem das condições da sua subscrição.
 
 ## Como aceder
 
-1.  Navegue para **Settings** → **Document Types** → **Classification and Extraction** → **General**
+1.  Navegue para **Settings** → **Document Processing** → **Classification and Extraction** → **General**
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="Definições de extração atuais e menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto e Auto Nexus. Os valores privados da tabela estão ocultos; nenhum modelo foi selecionado nem nenhuma preferência eliminada."><figcaption><p>Definições de extração atuais e menu AI Model: Full, Fast, Nexus, Nexus Flash, Auto e Auto Nexus. Os valores privados da tabela estão ocultos; nenhum modelo foi selecionado nem nenhuma preferência eliminada.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-complete-global-ai-model-options-en.png" alt="A secção Extraction das definições de Classification and Extraction com o menu AI Model aberto"><figcaption><p>O menu <strong>AI Model</strong> nas definições de Extraction.</p></figcaption></figure>
 2.  Expanda **Extraction** e localize a definição **AI Model**.
 
 
 
 ## Opções de modelo de IA
 
-O menu atual oferece **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** e **Auto Nexus**. São nomes de níveis de produto. As opções disponíveis, os modelos subjacentes e os custos em tokens podem mudar; verifique as informações do seu ambiente atual e as condições da sua subscrição em vez de confiar num nome histórico de modelo de fornecedor ou num preço fixo.
+O menu atual oferece **Full**, **Fast**, **Nexus**, **Nexus Flash**, **Auto** e **Auto Nexus**. São nomes de níveis de produto, não nomes de modelos de fornecedores. As opções disponíveis, os modelos subjacentes e os custos em tokens podem mudar, por isso consulte as condições da sua subscrição para os custos atuais.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-six-model-options-en-20261031.png" alt="Menu pendente AI Model atual com Full, Fast, Nexus, Nexus Flash, Auto e Auto Nexus"><figcaption><p>Detalhe dos seis níveis de extração no menu atual do ambiente de desenvolvimento. Abrir e fechar o menu deixou a seleção existente inalterada.</p></figcaption></figure>
-
-| Opção | O que verificar com documentos representativos |
+| Opção | Quando usar |
 | --- | --- |
-| **Full** | Resultados de extração em layouts complexos, tempo de processamento e custo. |
-| **Fast** | Resultados e tempo de processamento em documentos do dia a dia; o nome não é garantia para todos os documentos. |
-| **Nexus** | Compare esta opção alternativa com a mesma amostra de documentos. |
-| **Nexus Flash** | Verifique a qualidade e a latência nos seus layouts reais. |
-| **Auto** | Verifique os resultados e os custos da seleção automática. |
-| **Auto Nexus** | Verifique os resultados e os custos da opção de seleção automática Nexus. |
+| **Full** | Layouts complexos em que a qualidade da extração é o mais importante; verifique o tempo de processamento e o custo. |
+| **Fast** | Documentos do dia a dia em que a rapidez conta; o nome não é garantia para todos os documentos. |
+| **Nexus** | Nível alternativo; compare-o com a mesma amostra de documentos antes de mudar. |
+| **Nexus Flash** | Variante mais rápida do nível Nexus; verifique a qualidade e a latência nos seus layouts. |
+| **Auto** | O DocBits seleciona um nível automaticamente; verifique os resultados e os custos. |
+| **Auto Nexus** | Seleção automática dentro dos níveis Nexus; verifique os resultados e os custos. |
+
+As regras exatas de seleção das opções automáticas não são descritas aqui. Antes de mudar o modelo, execute a mesma amostra de documentos representativos com cada candidato.
 
 Quando o modelo de extração atual não tem sobreposição, a sua definição de modelo recorre à configuração da organização. Um valor específico do fornecedor não definido não significa universalmente Fast. Compare uma amostra fixa antes de mudar de modelo; uma mudança de modelo por si só não garante validação de campos, conciliação com encomendas, aprovação ou exportação bem-sucedida.
 
@@ -61,8 +61,8 @@ Antes de um administrador eliminar uma entrada, deve identificar o respetivo mod
 
 
 
-Após a eliminação, o processamento seguinte lê a configuração da organização aplicável e os valores de recurso para este modelo. Outros modelos associados ao mesmo fornecedor podem manter sobreposições independentes. A eliminação não reprocessa automaticamente documentos históricos. Para este guia não foi eliminada qualquer entrada nem realizada qualquer extração resultante.
+Após a eliminação, o processamento seguinte lê a configuração da organização aplicável e os valores de recurso para este modelo. Outros modelos associados ao mesmo fornecedor podem manter sobreposições independentes. A eliminação não reprocessa automaticamente documentos históricos.
 
 ## Definições e sobreposições
 
-O Structured Output tem uma definição de organização/modelo separada do nível de modelo. Altere-a em More options no documento; a confirmação guarda a sobreposição e reinicia esse documento. Os indicadores na lista de definições são só de leitura. Eliminar uma entrada de preferência pode remover várias sobreposições de uma vez. [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+O Structured Output é uma definição separada do nível de modelo. Altere-a em **More options** no documento; a confirmação guarda a sobreposição e reinicia esse documento. Os indicadores na lista de definições são só de leitura. Eliminar uma entrada de preferência pode remover várias sobreposições de uma vez. Consulte [Structured Output para tabelas](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

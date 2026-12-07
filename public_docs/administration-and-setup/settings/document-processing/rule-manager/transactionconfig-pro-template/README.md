@@ -1,6 +1,6 @@
 # TransactionConfig Pro Template
 
-> **Nota sobre o exemplo:** Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
+> **Nota sobre o exemplo:** Os casos seguintes são mapeamentos configurados ilustrativos, não um modelo predefinido implementado e verificado. As páginas de cada caso repetem apenas a nota curta e remetem para esta página. Os casos que aprovam uma variação podem mapeá-la de forma diferente, por exemplo mantendo o preço do PO e registando a diferença como encargo de linha (casos 4, 5) ou assumindo os valores aprovados da fatura (casos 8b, 9b); o que se aplica depende das suas regras. Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
 
 ## Ferramenta de configuração para o processamento de documentos financeiros
 
@@ -14,7 +14,7 @@ O _TransactionConfig Pro Template_ é uma ferramenta de configuração para ambi
 
 • Automatização: automatiza o tratamento das transações financeiras, reduzindo erros manuais e aumentando a eficiência.
 
-• Integração: integra-se com os sistemas ERP Infor M3/LN existentes, alargando as capacidades de processamento financeiro da organização.
+• Integração: integra-se com os sistemas ERP Infor ERP / SAP existentes, alargando as capacidades de processamento financeiro da organização.
 
 • Âmbito: estas regras configuram o tratamento técnico dos dados. Os requisitos fiscais e a validade de notas de débito ou de crédito devem ser verificados separadamente.
 
@@ -120,7 +120,7 @@ O _TransactionConfig Pro Template_ inclui regras predefinidas para tratar diverg
 
 • **Ação:** o sistema ajusta o encargo de cabeçalho ao pedido de compra, processa a transação e gera as notas necessárias.
 
-### [Linhas de imposto](tax-lines.md "mention")
+### [Linhas de imposto](tax-lines.md)
 
 **Cenário:** divergências nos valores dos impostos entre a fatura e o pedido de compra.
 

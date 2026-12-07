@@ -4,6 +4,8 @@ O que acontece à tabela de itens de linha quando um documento é aprovado e exp
 
 ## Dois tipos de exportação
 
+Os nomes dos métodos de exportação na tabela são os identificadores técnicos dos tipos de exportação que configura em [Exportação](export.md). Os métodos JSON/XML (webhook, SFTP) enviam a tabela tal como está. Os métodos Infor enviam o que o DocBits deriva dela para o ERP.
+
 | Método de exportação | O que é enviado para a tabela |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | A tabela tal como está no ecrã de validação: todas as [colunas de tabela](../global-settings/document-types/table-columns/README.md) não ocultas de todas as linhas, com valor, valor formatado e confiança. |
@@ -27,7 +29,7 @@ Para que a correspondência de PO funcione, a tabela tem de ter as colunas prede
 
 Antes de um documento poder ser aprovado, o DocBits verifica a tabela:
 
-1. Todas as colunas marcadas como **Obrigatória** (Definições → Tipos de Documento → Colunas da Tabela) têm de ter um valor em todas as linhas.
+1. Todas as colunas marcadas como **Obrigatória** (**Definições → Tipos de Documento → Colunas da Tabela**) têm de ter um valor em todas as linhas.
 2. Todas as linhas têm de passar a **verificação do total da linha**: `total = quantidade × preço unitário + encargos − desconto`, com uma tolerância de 0,02. As linhas que falham são assinaladas; a mensagem indica o valor esperado e o valor real.
 3. A **soma dos totais das linhas** é comparada com o valor líquido no cabeçalho. Uma diferença é um aviso e não bloqueia a aprovação.
 
@@ -43,7 +45,9 @@ Detalhes das mensagens: [Resolução de Problemas de Extração de Tabelas](../.
 
 ## Verificar antes de aprovar
 
-Os parceiros e o suporte com acesso à API ou ao MCP podem pedir o payload de exportação de um documento antes de este ser enviado: a ferramenta MCP `get_export_preview(doc_id)` devolve exatamente o que a exportação vai enviar, `receipt_lines`, `cost_lines` e `tax_lines` para exportações Infor, `tables` para exportações JSON. Use-a quando o ERP comunicar linhas em falta: se `receipt_lines` estiver vazio, a fatura não teve correspondência de PO; se `cost_lines` estiver vazio, não existe registo contabilístico.
+Se o ERP comunicar linhas em falta, peça ao suporte ou ao seu parceiro DocBits que verifique o payload de exportação do documento antes de este ser enviado. Mostra exatamente o que a exportação envia: `receipt_lines`, `cost_lines` e `tax_lines` para exportações Infor, `tables` para exportações JSON. Se `receipt_lines` estiver vazio, a fatura não teve correspondência de PO; se `cost_lines` estiver vazio, não existe registo contabilístico.
+
+_Para parceiros com acesso à API ou ao MCP: a ferramenta MCP `get_export_preview(doc_id)` devolve este payload._
 
 ## Páginas relacionadas
 

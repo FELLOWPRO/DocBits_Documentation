@@ -1,47 +1,51 @@
-# Como criar acesso ao banco de dados para um usuário específico da organização
+# Acesso direto à base de dados (DB Access)
 
-### **1. Faça login no DocBits** <a href="#id-1.-login-to-the-docbits" id="id-1.-login-to-the-docbits"></a>
+O DB Access dá à sua organização acesso de leitura aos dados do DocBits através de uma ligação à base de dados, para que possa consultá-los com um cliente de base de dados como o DBeaver. As credenciais são criadas por organização; não estão associadas a um usuário individual.
 
-1. Acesse a página de login do seu aplicativo.
-2. Insira suas credenciais (nome de usuário e senha) para fazer login.
+## Pré-requisitos
 
-### **2. Acesse as configurações** <a href="#id-2.-access-the-settings" id="id-2.-access-the-settings"></a>
+* O módulo **AI Document Warehouse** exige uma assinatura do Clickhouse (consulte [Módulos](../README.md)). Contacte o seu contacto DocBits se não estiver disponível na sua organização.
+* Precisa de acesso a **Settings → Document Processing → Module** (grupo **Document Processing** da barra lateral).
 
-1. Depois de fazer login, localize o ícone de **Configurações** (engrenagem ⚙️) na barra lateral esquerda.
-2. Clique em **Configurações** para abrir o painel de configuração do sistema.
+## Ativar o DB Access e obter as credenciais
 
-### **3. Abra o módulo Document Processing** <a href="#id-3.-open-the-document-processing-module" id="id-3.-open-the-document-processing-module"></a>
+1. Vá para **Settings → Document Processing → Module**.
+2. Use os interruptores para ativar as funcionalidades de que precisa:
+   * **AI Document Warehouse**: ativa as funcionalidades de armazém relacionadas com IA.
+   * **DB Access**: ativa o acesso à base de dados para a organização.
+3. A página mostra então os detalhes da ligação:
+   * **Username**: um nome de usuário exclusivo.
+   * **Password**: guarde-a com segurança. Copie-a de imediato e mantenha-a fora de documentos partilhados.
+   * **Database**: o nome da base de dados.
+   * **Host**: o nome do host.
+   * **Port**: a porta do servidor de base de dados.
+   * **SSL Mode**: a ligação exige `sslmode=require`.
+4. Use o ícone de cópia ao lado de cada campo para copiar o valor para o seu cliente de base de dados.
 
-1. Em **Configurações**, localize a seção **Document Processing**.
-2. Em **Document Processing**, encontre e clique na opção **Module**.
-   * Isso abrirá a página de configuração do módulo, onde você pode prosseguir com a criação do usuário para o banco de dados.
+## Ligar com o DBeaver
 
-### 4. Passos para ativar e acessar o AI Document e o usuário do banco de dados: <a href="#id-4.-steps-to-enable-and-access-the-ai-document-and-database-user" id="id-4.-steps-to-enable-and-access-the-ai-document-and-database-user"></a>
+### Ligar através do host
 
-1. **Alterne os recursos**:
-   * Use as chaves à direita para ativar ou desativar recursos específicos:
-     * **AI Document Warehouse**: ative esta opção para habilitar o acesso aos recursos de IA.
-     * **DB Access**: ative esta opção para conceder acesso ao banco de dados ao usuário.
-2. **Credenciais do banco de dados**:
-   * O painel fornece os seguintes detalhes de conexão com o banco de dados:
-     * **Username**: um nome de usuário exclusivo é exibido
-     * **Password**: certifique-se de armazenar ou copiar a senha com segurança
-     * **Database**: o nome do banco de dados
-     * **Host**: o nome do host
-     * **Port**: a porta do servidor de banco de dados
-     * **SSL Mode:** a conexão exige `sslmode=require` para uma comunicação segura.
-3. **Copie as credenciais**:
-   * Use os ícones de cópia ao lado de cada campo para copiar rapidamente as credenciais e usá-las no seu cliente de banco de dados ou aplicativo.
-4. **Conexão via DBeaver**:
-   * Conectar via Host
-     * escolha PostgreSQL
-     * Preencha as informações necessárias
-     * mude para a guia SSL e marque Use SSL. Role até SSL mode e selecione require
-   * Conectar via URL
-     * Preencha as informações necessárias:\n - substitua Host pelas informações de host fornecidas\n - substitua Port pelas informações de porta fornecidas\n - substitua Database pelas informações de banco de dados fornecidas\n - em Username, selecione as informações de nome de usuário fornecidas\n - em Password, selecione as informações de senha fornecidas
-5. **Teste a conexão**:
-   * Clique no botão **"Test Connection"** para garantir que as credenciais e os detalhes da conexão estejam corretos.
-   * Se o teste for bem-sucedido, prossiga com a conexão.
-6. **Explore o banco de dados**:
-   * Depois de conectado, navegue até a seção de **schema** ou **tabelas** no seu cliente de banco de dados.
-   * Confira as tabelas disponíveis.
+1. Escolha **PostgreSQL** como tipo de ligação.
+2. Preencha host, porta, base de dados, nome de usuário e senha.
+3. No separador **SSL**, selecione **Use SSL** e defina **SSL mode** como **require**.
+
+### Ligar através de URL
+
+Preencha os campos do URL com os valores da página Module:
+
+* Substitua Host pelo host fornecido.
+* Substitua Port pela porta fornecida.
+* Substitua Database pelo nome da base de dados fornecido.
+* Use o nome de usuário e a senha fornecidos.
+
+### Testar e explorar
+
+1. Selecione **Test Connection** para verificar as credenciais e os detalhes da ligação. Se o teste for bem-sucedido, ligue.
+2. No seu cliente de base de dados, abra a seção **schema** ou **tabelas** e confira as tabelas disponíveis.
+
+## Permissões e riscos
+
+* Quem tiver as credenciais pode consultar os dados da organização através da ligação à base de dados. Partilhe-as apenas com pessoas autorizadas a ver estes dados.
+* Os direitos de acesso do usuário da base de dados (por exemplo, se é só de leitura) não estão descritos nesta página. Confirme-os com o suporte DocBits antes de entregar as credenciais a outras pessoas.
+* Não guarde a senha em locais desprotegidos. Se a senha ficar conhecida de pessoas não autorizadas, contacte o suporte.

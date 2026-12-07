@@ -1,6 +1,8 @@
 # Caso 10b: Quantidade abaixo da tolerância e preço unitário fora da tolerância — rejeitados
 
-> **Nota sobre o exemplo:** Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
+{% hint style="info" %}
+Este é um exemplo ilustrativo de um mapeamento configurado, não um comportamento predefinido. Os resultados reais dependem das suas regras ativas, do mapeamento da exportação e das decisões de aprovação. Consulte a [visão geral](README.md).
+{% endhint %}
 
 ## Cenário:
 
@@ -8,7 +10,7 @@ A quantidade e o preço unitário estão fora da tolerância e nenhum dos desvio
 
 ## Ação:
 
-O sistema rejeita os dados da fatura, ajusta os valores ao pedido de compra e gera as notas de débito ou crédito necessárias.
+O mapeamento de exemplo rejeita os dados da fatura, ajusta os valores ao pedido de compra e, quando o mapeamento da exportação o prevê, mapeia a diferença para uma nota de débito ou de crédito.
 
 ## Exemplo:
 
@@ -24,19 +26,17 @@ O sistema rejeita os dados da fatura, ajusta os valores ao pedido de compra e ge
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Como a quantidade (140 unidades) e o preço unitário ($33.00) estão fora dos limites de tolerância e nenhum dos desvios foi aprovado, o sistema irá:
+Como a quantidade (140 unidades) e o preço unitário ($33.00) estão fora dos limites de tolerância e nenhum dos desvios foi aprovado, o mapeamento de exemplo faz o seguinte:
 
-1. **Rejeitar os dados da fatura:** o sistema não aceita a quantidade nem o preço unitário faturados devido ao desvio dos limites de tolerância.
-2. **Ajustar a quantidade:** o sistema repõe a quantidade do pedido de compra original.
+1. **Rejeitar os dados da fatura:** o mapeamento de exemplo não aceita a quantidade nem o preço unitário faturados devido ao desvio dos limites de tolerância.
+2. **Ajustar a quantidade:** o mapeamento de exemplo repõe a quantidade do pedido de compra original.
    * Adjusted Quantity = 150 units (from PO)
-3. **Ajustar o preço unitário:** o sistema repõe o preço unitário do pedido de compra original.
+3. **Ajustar o preço unitário:** o mapeamento de exemplo repõe o preço unitário do pedido de compra original.
    * Adjusted Unit Price = $30.00 per unit (from PO)
-4. **Recalcular o valor total:** o sistema recalcula o total com a quantidade e o preço unitário ajustados:
+4. **Recalcular o valor total:** o mapeamento de exemplo recalcula o total com a quantidade e o preço unitário ajustados:
    * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
    * **Corrected Total Amount = 150 units × $30.00 per unit = $4,500.00**
-5. **Gerar uma nota de débito:** como o total original da fatura é superior ao total corrigido, o sistema gera uma nota de débito para o valor cobrado em excesso.
-   * **Debit Note Amount = Original Invoice Total - Corrected Total Amount**
-   * **Debit Note Amount = $4,620.00 - $4,500.00 = $120.00**
-6. **Processar a fatura:** o sistema processa a fatura com o total corrigido de $4,500.00 e emite uma nota de débito de $120.00 para compensar o valor cobrado em excesso.
-
-Esta abordagem corrige a transação de acordo com as condições do pedido de compra, mantendo os registos financeiros.
+5. **Mapear a diferença:** como o total original da fatura é superior ao total corrigido, o valor cobrado em excesso pode ser mapeado para uma nota de débito ou de crédito, se o mapeamento da exportação o previr.
+   * **Valor cobrado em excesso = Total original da fatura - Total corrigido**
+   * **Valor cobrado em excesso = $4,620.00 - $4,500.00 = $120.00**
+6. **Processar a fatura:** o mapeamento de exemplo processa a fatura com o total corrigido de $4,500.00 e, quando mapeado, trata o excesso de $120.00 como nota de débito ou de crédito.

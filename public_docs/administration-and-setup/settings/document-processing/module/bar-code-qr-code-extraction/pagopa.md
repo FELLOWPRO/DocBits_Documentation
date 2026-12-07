@@ -1,24 +1,23 @@
 # PagoPA
 
+{% hint style="info" %}
+Esta página é uma referência dos nomes dos campos extraídos, que são devolvidos na resposta da API do documento. É útil sobretudo para parceiros de integração e para mapear campos em exportações e na validação.
+{% endhint %}
+
 ## Visão geral
 
 **PagoPA** é o padrão de QR code de pagamento da administração pública italiana. Toda fatura emitida por um órgão da PA italiana (municípios, universidades, saúde, autoridades fiscais) traz um QR code PagoPA. O DocBits decodifica o payload e retorna os quatro campos de pagamento obrigatórios na resposta da API do documento.
 
 ### Visão geral da funcionalidade
 
-Os payloads PagoPA são compactos e rigidamente estruturados: exatamente **cinco campos separados por pipe** em uma única linha. Os valores são codificados em **centavos** (inteiro) e convertidos automaticamente pelo extrator em euros decimais. Os zeros à esquerda do `codice_avviso` (aviso de pagamento de 18 dígitos) são preservados — ele nunca deve ser interpretado como inteiro, pois é um identificador de largura fixa.
-
-#### Principais benefícios
-
-* **Cobertura obrigatória** para faturas da PA italiana: `codice_avviso` e código fiscal do credor extraídos para campos nomeados.
-* **Tratamento numérico seguro**: o `codice_avviso` de 18 dígitos mantém os zeros à esquerda; o valor em centavos também é exposto como float em euros.
+Os payloads PagoPA são compactos e rigidamente estruturados: exatamente **seis segmentos separados por pipe** em uma única linha (os dois segmentos de prefixo `PAGOPA|002` seguidos de quatro campos de dados). Os valores são codificados em **centavos** (inteiro) e convertidos automaticamente pelo extrator em euros decimais. Os zeros à esquerda do `codice_avviso` (aviso de pagamento de 18 dígitos) são preservados — ele nunca deve ser interpretado como inteiro, pois é um identificador de largura fixa.
 
 ***
 
 ### Detecção
 
 - Prefixo mágico: `PAGOPA|002|`
-- Exatamente **5 campos separados por pipe** após o prefixo: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
+- Exatamente **quatro campos de dados** após o prefixo `PAGOPA|002|`: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
 - **Apenas EUR** — nenhuma outra moeda é válida segundo a especificação
 
 ### Campos extraídos
@@ -44,17 +43,6 @@ Todos os campos usam o prefixo `pagopa_`:
 }
 ```
 
-***
+### Como habilitar
 
-### Como habilitar a funcionalidade
-
-A análise de PagoPA é coberta pelo interruptor geral **Extração de códigos de barras / QR** — nenhuma configuração específica do padrão é necessária.
-
-1. **Abra Configurações**:
-   * No painel, vá para **Configurações**.
-   * Selecione **Processamento de documentos** e depois **Módulo**.
-2. **Ative a funcionalidade**:
-   * Role até a opção **Extração de códigos de barras / QR**.
-   * Mova o interruptor para ativá-la.
-
-Para a lista completa de padrões de QR codes de pagamento, consulte a [página de Visão geral](./README.md).
+Nenhuma configuração específica do padrão é necessária. A análise é coberta pelo interruptor geral do módulo **Extração de códigos de barras / QR**. Consulte [Como habilitar a Extração de códigos de barras / QR](README.md#como-habilitar-a-extracao-de-codigos-de-barras--qr) para os passos e a [visão geral de todos os padrões de QR codes de pagamento](README.md#padroes-de-qr-codes-de-pagamento).

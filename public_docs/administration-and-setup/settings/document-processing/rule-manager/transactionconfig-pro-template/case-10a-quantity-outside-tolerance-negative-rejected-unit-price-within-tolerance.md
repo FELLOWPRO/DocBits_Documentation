@@ -1,6 +1,8 @@
 # Caso 10a: Quantidade abaixo da tolerância rejeitada; preço unitário dentro da tolerância
 
-> **Nota sobre o exemplo:** Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
+{% hint style="info" %}
+Este é um exemplo ilustrativo de um mapeamento configurado, não um comportamento predefinido. Os resultados reais dependem das suas regras ativas, do mapeamento da exportação e das decisões de aprovação. Consulte a [visão geral](README.md).
+{% endhint %}
 
 ## Cenário:
 
@@ -8,7 +10,7 @@ A quantidade está abaixo do limite inferior e o desvio não foi aprovado, embor
 
 ## Ação:
 
-O sistema ajusta a quantidade ao valor aprovado, mantém o preço unitário e processa a transação.
+O mapeamento de exemplo ajusta a quantidade ao valor aprovado, mantém o preço unitário e processa a transação.
 
 ## Exemplo:
 
@@ -24,15 +26,13 @@ O sistema ajusta a quantidade ao valor aprovado, mantém o preço unitário e pr
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Como a quantidade (140 unidades) está abaixo do limite inferior, com um desvio de -6.67% não aprovado, mas o preço unitário ($20.00) está dentro da tolerância, o sistema irá:
+Como a quantidade (140 unidades) está abaixo do limite inferior, com um desvio de -6.67% não aprovado, mas o preço unitário ($20.00) está dentro da tolerância, o mapeamento de exemplo faz o seguinte:
 
-1. **Rejeitar a quantidade inferior:** o sistema não aceita a quantidade inferior por estar fora da tolerância aprovada.
-2. **Ajustar a quantidade:** o sistema ajusta a quantidade ao valor aprovado no pedido de compra.
+1. **Rejeitar a quantidade inferior:** o mapeamento de exemplo não aceita a quantidade inferior por estar fora da tolerância aprovada.
+2. **Ajustar a quantidade:** o mapeamento de exemplo ajusta a quantidade ao valor aprovado no pedido de compra.
    * Approved Quantity = 150 units (from PO)
 3. **Manter o preço unitário:** o preço de $20.00 por unidade está dentro da tolerância e mantém-se.
-4. **Recalcular o valor total:** o sistema calcula o total com a quantidade aprovada e o preço unitário aceite:
+4. **Recalcular o valor total:** o mapeamento de exemplo calcula o total com a quantidade aprovada e o preço unitário aceite:
    * **Total Amount = Approved Quantity × Unit Price**
    * **Total Amount = 150 units × $20.00 per unit = $3,000.00**
-5. **Processar a fatura:** o sistema processa a fatura com o total ajustado de $3,000.00, refletindo a quantidade e o preço unitário aprovados. Espera-se que o fornecedor fature a quantidade aprovada na totalidade.
-
-Esta abordagem alinha a transação com as condições do pedido de compra e evita a faturação de uma quantidade inferior, mantendo os registos financeiros.
+5. **Processar a fatura:** o mapeamento de exemplo processa a fatura com o total ajustado de $3,000.00, refletindo a quantidade e o preço unitário aprovados. Espera-se que o fornecedor fature a quantidade aprovada na totalidade.

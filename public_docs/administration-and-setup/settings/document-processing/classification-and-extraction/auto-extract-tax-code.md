@@ -1,18 +1,39 @@
 # Extrair automaticamente o código de imposto
 
-## **Onde ativar**
+Quando esta definição está ativa, o DocBits preenche automaticamente o campo do código de imposto no ecrã de validação, para que os revisores não tenham de o escolher em cada fatura. O código é derivado do tipo de documento (fatura de custos ou fatura de encomenda), de a fatura mostrar ou não um montante de imposto, da percentagem de imposto e do país do fornecedor em comparação com o país da sua empresa.
 
-1. Aceda a **Settings → Document Processing → Classification and Extraction**.
-2. Ative **Auto extract tax code**.
+## Pré-requisitos
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="English automatic tax-code extraction settings."><figcaption><p>Definições de extração automática do código de imposto.</p></figcaption></figure>
+* Está configurado um **campo de código de imposto** para o tipo de documento. Sem ele, não há nada para preencher.
+* Os seus códigos de imposto no ERP correspondem aos códigos da tabela abaixo. A tabela mostra os códigos que a lógica automática usa; confirme-os com a sua própria configuração antes de confiar no resultado.
 
-## **O que faz?**
+## Onde ativar
 
-* Quando está ativado, o sistema **preenche automaticamente o campo do código de imposto** no **Validation Screen**, desde que esteja configurado um **campo de código de imposto**.
+1. Aceda a **Settings → Document Processing → Classification and Extraction** (grupo **Document Processing** da barra lateral).
+2. Expanda **Extraction** no separador **General** e ative **Auto extract tax code**.
 
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="A secção Extraction das definições de Classification and Extraction com o interruptor Auto extract tax code"><figcaption><p>O interruptor <strong>Auto extract tax code</strong> nas definições de Extraction.</p></figcaption></figure>
 
+## Como o código de imposto é determinado
 
-* A lógica utilizada para determinar o código de imposto está descrita na tabela abaixo.
+* **Fatura de custos** é uma fatura sem número de PO. **Fatura de encomenda** é uma fatura com número de PO.
+* O país do fornecedor é obtido dos dois primeiros carateres do NIF/ID fiscal ou do país da morada do fornecedor.
+* «País da empresa» é o país da sua própria empresa; «país da UE» e «país fora da UE» são verificados com a tabela de países do ERP.
+* O valor de texto («LD», «ED», «ID», «IG») é combinado com a percentagem de imposto, arredondada para o maior montante absoluto da fatura.
 
-<table data-full-width="true"><thead><tr><th>Tipo de documento de fatura</th><th></th><th>Código de imposto</th><th>Ou no campo de texto</th><th>Número de PO</th><th>País do fornecedor</th><th>Regra</th></tr></thead><tbody><tr><td>Fatura de custos</td><td>Com montante de imposto</td><td>NAGDH</td><td>LD + % (arredondado para o montante absoluto mais alto)</td><td>vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é o país da empresa</td></tr><tr><td>Fatura de custos</td><td>Sem montante de imposto</td><td>NAGD0</td><td>LD + % (arredondado para o montante absoluto mais alto)</td><td>vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é o país da empresa</td></tr><tr><td>Fatura de custos</td><td>Sem montante de imposto</td><td>EUDH</td><td>ED 0 %</td><td>vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é diferente do país da empresa e é um país da UE na tabela de países (tcmcs010)</td></tr><tr><td>Fatura de encomenda</td><td>Com montante de imposto</td><td>NAHGH</td><td>IG + % (arredondado para o montante absoluto mais alto)</td><td>não vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é o país da empresa</td></tr><tr><td>Fatura de encomenda</td><td>Sem montante de imposto</td><td>NAHG0</td><td>IG + % (arredondado para o montante absoluto mais alto)</td><td>não vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é o país da empresa</td></tr><tr><td>Fatura de encomenda</td><td>Com montante de imposto</td><td>EUGH</td><td>ED 0 %</td><td>não vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é diferente do país da empresa e é um país da UE na tabela de países (tcmcs010)</td></tr><tr><td>Fatura de custos</td><td>Sem montante de imposto</td><td>IMGD</td><td>ID 0 %</td><td>vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é diferente do país da empresa e não é membro da UE na tabela de países (tcmcs010)</td></tr><tr><td>Fatura de encomenda</td><td>Com montante de imposto</td><td>IMHG</td><td>IG 0 %</td><td>não vazio</td><td>Podem ser os 2 primeiros dígitos do Tax ID <br>ou o país do endereço do fornecedor tccom120.cadr  -->  tccom130.cadr, campo tccom130.ccty</td><td>Quando o país é diferente do país da empresa e não é membro da UE na tabela de países (tcmcs010)</td></tr></tbody></table>
+| Tipo de fatura | Montante de imposto na fatura | País do fornecedor | Código de imposto | Valor de texto |
+| --- | --- | --- | --- | --- |
+| Fatura de custos | Sim | País da empresa | NAGDH | LD + % |
+| Fatura de custos | Não | País da empresa | NAGD0 | LD + % |
+| Fatura de custos | Não | Outro país da UE | EUDH | ED 0 % |
+| Fatura de custos | Não | País fora da UE | IMGD | ID 0 % |
+| Fatura de encomenda | Sim | País da empresa | NAHGH | IG + % |
+| Fatura de encomenda | Não | País da empresa | NAHG0 | IG + % |
+| Fatura de encomenda | Sim | Outro país da UE | EUGH | ED 0 % |
+| Fatura de encomenda | Sim | País fora da UE | IMHG | IG 0 % |
+
+{% hint style="info" %}
+Os códigos acima são os que a lógica automática usa. Aqui não se descreve se podem ser alterados por organização; contacte o suporte se o seu ERP usar outros códigos de imposto.
+{% endhint %}
+
+Os revisores ainda podem alterar o código de imposto no ecrã de validação antes de aprovar um documento.

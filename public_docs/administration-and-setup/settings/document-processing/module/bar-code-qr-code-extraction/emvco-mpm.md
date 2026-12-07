@@ -1,19 +1,18 @@
 # EMVCo MPM (QR apresentado pelo comerciante)
 
+{% hint style="info" %}
+Esta página é uma referência dos nomes dos campos extraídos, que são devolvidos na resposta da API do documento. É útil sobretudo para parceiros de integração e para mapear campos em exportações e na validação.
+{% endhint %}
+
 ## Visão geral
 
 **EMVCo MPM** (Merchant-Presented Mode) é a especificação global de QR codes mantida pela EMVCo — o mesmo organismo por trás dos padrões de cartões com chip e pagamentos por aproximação. Um único envelope TLV (Tag-Length-Value) é compartilhado por mais de uma dúzia de sistemas nacionais de pagamentos instantâneos, de modo que um único parser habilita **Pix** (Brasil), **UPI** (Índia), **PayNow** (Singapura), **PromptPay** (Tailândia), **QRIS** (Indonésia), **QR Ph** (Filipinas), **VietQR** (Vietnã), **FPS** (Hong Kong), **DuitNow** (Malásia), **NETS** (Singapura) e muitos outros.
 
+Estes códigos só são relevantes se os seus documentos realmente os contiverem; são reconhecidos automaticamente e ignorados caso contrário.
+
 ### Visão geral da funcionalidade
 
 Todo payload EMVCo MPM compartilha o mesmo envelope: começa com `000201` (Payload Format Indicator = 01) e termina com `6304<CRC>`, onde `<CRC>` é um checksum CRC16-CCITT-FALSE de 4 hex. Dentro, as tags 26–51 codificadas em TLV transportam templates de **Merchant Account Info** identificados por uma **sub-tag GUI** — essa tag GUI é como o DocBits detecta a qual esquema nacional o QR pertence. O CRC é validado e o resultado exposto como booleano, para que os comerciantes possam detectar QR codes adulterados.
-
-#### Principais benefícios
-
-* **Um extrator, muitos esquemas**: um único parser TLV genérico cuida de toda a família EMVCo MPM.
-* **Esquemas nacionais identificados**: a saída inclui um esquema nomeado (p. ex. `pix`, `upi`, `paynow`), para que a lógica downstream ramifique de forma limpa.
-* **Validade do CRC exposta**: `emvmpm_crc16_valid` revela QR codes adulterados ou corrompidos.
-* **Normalização de moeda**: códigos numéricos ISO 4217 são mapeados automaticamente para alpha-3 (20+ moedas; códigos não mapeados passam inalterados).
 
 ***
 
@@ -71,17 +70,6 @@ Todos os campos usam o prefixo `emvmpm_`:
 }
 ```
 
-***
+### Como habilitar
 
-### Como habilitar a funcionalidade
-
-A análise de EMVCo MPM é coberta pelo interruptor geral **Extração de códigos de barras / QR** — nenhuma configuração específica do padrão é necessária.
-
-1. **Abra Configurações**:
-   * No painel, vá para **Configurações**.
-   * Selecione **Processamento de documentos** e depois **Módulo**.
-2. **Ative a funcionalidade**:
-   * Role até a opção **Extração de códigos de barras / QR**.
-   * Mova o interruptor para ativá-la.
-
-Para a lista completa de padrões de QR codes de pagamento, consulte a [página de Visão geral](./README.md).
+Nenhuma configuração específica do padrão é necessária. A análise é coberta pelo interruptor geral do módulo **Extração de códigos de barras / QR**. Consulte [Como habilitar a Extração de códigos de barras / QR](README.md#como-habilitar-a-extracao-de-codigos-de-barras--qr) para os passos e a [visão geral de todos os padrões de QR codes de pagamento](README.md#padroes-de-qr-codes-de-pagamento).

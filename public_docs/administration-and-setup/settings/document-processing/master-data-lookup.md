@@ -1,17 +1,6 @@
 # Pesquisa de dados mestre
 
-## Vídeo tutorial: Dados mestres e listas de valores
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pt.mp4" %}
-Fontes de dados mestres, listas de valores e configurações de dados mestre no DocBits
-{% endembed %}
-
-O vídeo mostra as fontes de dados mestres, as listas de valores e as configurações de dados mestre de um tipo de documento.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-A **Pesquisa de dados mestre** (barra lateral: **Lookup Master Data**) permite visualizar e gerir os dados mestre que o DocBits utiliza para validar os dados extraídos dos documentos relativamente ao seu sistema ERP. É essencial para um PO matching preciso, a validação de fornecedores e o preenchimento automático de campos. Abra-a a partir de **Definições → Processamento de documentos → Lookup Master Data**.
+A **Pesquisa de dados mestre** (entrada da barra lateral: **Lookup Master Data**) permite visualizar e gerir os dados mestre que o DocBits utiliza para validar os dados extraídos dos documentos relativamente ao seu sistema ERP. É essencial para um PO matching preciso, a validação de fornecedores e o preenchimento automático de campos. Abra-a a partir de **Definições → Processamento de documentos → Lookup Master Data** (grupo **Processamento de documentos** da barra lateral).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-pt.png" alt="Consulta de dados mestre: fontes e tabela de fornecedores com valores ocultos."><figcaption><p>Consulta de dados mestre: fontes e tabela de fornecedores com valores ocultos.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Clique em **Settings** (ícone de engrenagem) no canto inferior esquerdo do pain
 
 **Delete Purchase Order After** – escolha quando as ordens de compra fechadas devem ser removidas. Após o período selecionado, os registos são eliminados automaticamente.
 
+{% hint style="warning" %}
+As ordens de compra eliminadas deixam de estar disponíveis para o PO matching. Escolha um período mais longo do que aquele em que ainda podem chegar faturas para essas ordens.
+{% endhint %}
+
 {% hint style="info" %}
 Para saber como carregar dados mestre no DocBits, consulte [Importar dados mestre](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Vídeos tutoriais
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pt.mp4" %}
+Fontes de dados mestres, listas de valores e configurações de dados mestre no DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

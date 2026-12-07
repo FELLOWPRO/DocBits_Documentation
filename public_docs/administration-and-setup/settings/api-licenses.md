@@ -4,4 +4,6 @@
 
 A página **Licenças De API** apresenta todos os pacotes de software de terceiros utilizados pelo DocBits, indicando o **Nome**, a **Licença** e a **Versão** de cada pacote. Trata-se de uma página apenas de leitura, disponibilizada para efeitos de conformidade e transparência: utilize-a para verificar as licenças de código aberto utilizadas pela sua instalação do DocBits.
 
-Pode encontrá-la em **Configurações**, no grupo **SISTEMA E ADMINISTRAÇÃO**, em **Licenças do Sistema**; o título apresentado na página é **Licenças De API**.
+Pode encontrá-la em **Configurações → Sistema e Administração → Licenças do Sistema**. A entrada do menu chama-se **Licenças do Sistema**; a página que abre tem o título **Licenças De API**.
+
+Use-a, por exemplo, quando a sua equipa jurídica ou de conformidade perguntar que licenças de código aberto se aplicam ao software em que o DocBits se baseia. Apenas os administradores podem abri-la.

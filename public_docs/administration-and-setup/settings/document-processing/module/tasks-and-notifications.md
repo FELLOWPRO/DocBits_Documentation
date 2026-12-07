@@ -94,7 +94,7 @@ Com **Comportamento padrão**, as tarefas em aberto permanecem abertas quando um
 ### Como usar
 
 1. Vá para **Configurações**.
-2. Selecione **Processamento de documentos**.
+2. Selecione **Processamento de documentos** (grupo **Processamento de documentos** da barra lateral).
 3. Selecione **Módulo**.
 4. Abra a seção **Tipo de documento**.
 5. Ative **Tarefas e Notificações**.

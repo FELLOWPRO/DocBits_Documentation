@@ -1,195 +1,59 @@
 # Gestão de regras
 
-<figure><img src="../../../../.gitbook/assets/s150-rule_management-pt.png" alt="Gestão de regras com nomes configurados ocultos. Alguns cabeçalhos da aplicação permanecem em inglês."><figcaption><p>Gestão de regras com nomes configurados ocultos. Alguns cabeçalhos da aplicação permanecem em inglês.</p></figcaption></figure>
+A Gestão de regras define o que o DocBits faz quando uma fatura não corresponde ao seu pedido de compra (PO): por exemplo, quando a quantidade, o preço unitário, os encargos adicionais ou o imposto diferem. Um conjunto de regras descreve, por tipo de diferença, se os valores da fatura são aceites, se são usados os valores do PO e como uma diferença restante é transmitida na exportação (por exemplo, como encargo de linha ou como nota de débito/crédito).
 
-O Rule Management permite criar e gerenciar regras de resolução de conflitos baseadas em TOML, usadas durante o PO Matching e a exportação de documentos. Cada conjunto de regras define como o DocBits trata as divergências entre os dados da fatura e os dados do pedido de compra.
+Use-a quando exporta para um ERP e o seu processo exige um tratamento definido dos desvios do PO. Os conjuntos de regras são editados por administradores, normalmente em conjunto com quem é responsável pelo mapeamento da exportação para o ERP.
 
-## Lista de regras
+## Onde encontrar
 
-A tabela principal mostra todas as configurações de regras:
+**Settings** → **Document Processing** → **Lookup Master Data** → **Rule Management**. Se a entrada não estiver visível, um administrador pode verificar se o módulo Rule Management está ativo em **Settings** → **Module**.
 
-| Coluna | Descrição |
-|--------|-------------|
-| **Nome** | O nome do conjunto de regras. Itens marcados como **padrão** são modelos fornecidos pelo sistema. |
-| **Descrição** | Um resumo do que o conjunto de regras trata. |
-| **Última modificação por** | O usuário que editou este conjunto de regras pela última vez. |
+<figure><img src="../../../../.gitbook/assets/s150-rule_management-pt.png" alt="Lista da Gestão de regras com o botão New; os nomes dos conjuntos de regras estão ocultos. Alguns cabeçalhos da aplicação permanecem em inglês."><figcaption><p>Lista da Gestão de regras. Os nomes configurados estão ocultos neste exemplo.</p></figcaption></figure>
+
+## A lista de conjuntos de regras
+
+| Coluna | Significado |
+| --- | --- |
+| **Nome** | Nome do conjunto de regras. As entradas marcadas como **default** são modelos fornecidos com o DocBits. |
+| **Descrição** | Breve resumo do que o conjunto de regras trata. |
+| **Última modificação por** | Usuário que alterou o conjunto de regras pela última vez. |
 | **Última modificação em** | Data e hora da última alteração. |
-| **Ações** | Menu de três pontos para editar, copiar ou excluir. |
+| **Ações** | Editar, duplicar ou excluir um conjunto de regras. |
 
-Clique em **+ New** para criar um novo conjunto de regras ou clique no nome de um existente para abrir o editor de regras.
+Clique em **New** para criar um conjunto de regras. Um novo conjunto de regras parte do modelo predefinido, quando existe um. Clique num nome (ou escolha editar) para abrir o editor.
 
----
+{% hint style="info" %}
+Os modelos **default** são só de leitura: não pode guardar alterações nem excluí-los. Para adaptar um, duplique-o. A cópia recebe o sufixo "(Copy)" e pode ser editada livremente.
+{% endhint %}
 
-## Referência da estrutura das regras
+## O editor
 
-Esta seção apresenta uma explicação detalhada das regras de resolução de conflitos usadas no sistema de faturamento do DocBits. Essas regras foram criadas para tratar automaticamente as divergências entre os detalhes da fatura e os dados do pedido de compra (PO), garantindo uma conciliação financeira precisa. O sistema aplica essas regras para processar linhas de fatura, encargos e impostos e, quando necessário, gera os ajustes ou as notas apropriados.
+<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-pt.png" alt="Editor de regras com os campos Name e Description, uma linha Add Rule com uma lista Section, a tabela de regras com as colunas Active, Name e Section e o ficheiro TOML à direita"><figcaption><p>Editor de regras: as regras à esquerda, o ficheiro TOML subjacente à direita.</p></figcaption></figure>
 
-## Estrutura das regras
+* **Name** e **Description** identificam o conjunto de regras na lista.
+* **Add Rule**: introduza um nome de regra, escolha a **Section** a que se aplica (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** ou **Header Charges**) e clique em **Add Rule**.
+* A tabela de regras lista cada regra com o seu interruptor **Active**, **Name** e **Section**. As regras que não estão ativas não são aplicadas.
+* O painel **TOML-File** mostra a configuração completa do conjunto de regras em texto. As regras que adiciona são escritas nele; os usuários avançados podem editá-lo diretamente.
+* **Save** guarda o conjunto de regras.
+* **Test Export Json** abre um painel de teste: introduza um **Document id** e clique em **Test** para ver o resultado da exportação desse documento com o conjunto de regras atual.
 
-### 1. Metadados
+Teste com um documento que represente o desvio que está a configurar antes de confiar num conjunto de regras alterado em produção.
 
-• version: identifica a versão do arquivo de mapeamento.
+## Como as regras são construídas
 
-• revision: número de revisão para o controle de alterações.
+Cada regra é composta por condições e ações.
 
-• author: indica o criador do arquivo de mapeamento.
+* As **condições** comparam o valor da fatura com o valor esperado do PO através de um operador (igual a, maior que, maior ou igual a, menor que, menor ou igual a, dentro da tolerância, fora da tolerância) e de um estado de aprovação (**approved**, **rejected** ou **any**).
+* As **ações** dizem o que fazer quando as condições se verificam: usar a linha de receção, a linha de custo, o encargo de cabeçalho, o encargo de linha ou a linha de imposto, ou criar a entrada correspondente de nota de débito ou de crédito (linha de receção, linha de custo, encargo de cabeçalho, encargo de linha; na nota de crédito também a linha de imposto).
 
-• description: uma breve descrição da finalidade do arquivo.
+O ficheiro TOML contém ainda um bloco de metadados (versão, revisão, autor, descrição, data de criação e de atualização) e uma configuração de exportação que mapeia os campos do DocBits para os campos da exportação (cabeçalho, linhas de imposto, encargos de cabeçalho do pedido, linhas de receção, encargos de linha do pedido, linhas de custo, nota de débito e nota de crédito). Altere a configuração de exportação apenas em conjunto com as pessoas responsáveis pela exportação para o ERP.
 
-• created_at & updated_at: datas e horas de criação e da última atualização do arquivo.
+## Exemplos
 
-### 2. Configuração da exportação
+O [TransactionConfig Pro Template](transactionconfig-pro-template/README.md) percorre 18 casos ilustrativos (quantidade, preço unitário, encargos e imposto, cada um dentro ou fora da tolerância, aprovado ou rejeitado) com números de exemplo.
 
-A seção de configuração de exportação define o mapeamento entre os campos de dados do sistema e os campos correspondentes nos arquivos de exportação.
+## Riscos
 
-• Header: define os campos de cabeçalho dos dados de fatura exportados.
-
-• Tax Lines: especifica os campos dos itens de linha de imposto na exportação.
-
-• Order Header Charges: mapeia os campos relacionados a encargos adicionais no nível do cabeçalho do pedido.
-
-• Receipt Lines: mapeia os campos de cada item de linha de um recebimento.
-
-• Order Line Charges: define os campos de encargos relacionados a linhas de pedido específicas.
-
-• Cost Lines: especifica os campos das linhas de alocação de custos.
-
-• Debit Note & Credit Note: define os campos para gerar notas de débito e de crédito em caso de divergências.
-
-### 3. Regras de resolução de conflitos
-
-Essas regras tratam as divergências entre os dados da fatura e os dados correspondentes do pedido de compra. Cada regra é composta por vários componentes:
-
-• Name: o nome descritivo da regra, que indica o tipo de divergência tratado.
-
-• Section: indica a qual parte da fatura (por exemplo, receipt_lines, line_charges) a regra se aplica.
-
-• Active: valor booleano (true ou false) que indica se a regra está ativa no momento.
-
-• Match Criteria: condições que acionam a regra com base em comparações entre os dados reais da fatura e os dados esperados do pedido de compra.
-
-• Actions: define o que o sistema deve fazer quando a regra é acionada, incluindo ajustar valores, aplicar encargos ou gerar notas de crédito/débito.
-
-## Elementos comuns nas regras
-
-### Operadores de comparação
-
-Esses operadores definem como os valores reais da fatura são comparados com os valores esperados do pedido de compra:
-
-• igual a
-
-• maior que
-
-• maior ou igual a
-
-• menor que
-
-• menor ou igual a
-
-• dentro da tolerância
-
-• fora da tolerância
-
-### Status de aprovação
-
-Indica se uma divergência foi aprovada ou não:
-
-• aprovada
-
-• rejeitada
-
-• qualquer
-
-### Tipos de ação
-
-Define as ações específicas a executar quando uma divergência é detectada:
-
-• linha de recebimento
-
-• linha de custo
-
-• encargo de cabeçalho
-
-• encargo de linha
-
-• linha de imposto
-
-• linha de recebimento de nota de débito
-
-• linha de custo de nota de débito
-
-• encargo de cabeçalho de nota de débito
-
-• encargo de linha de nota de débito
-
-• linha de recebimento de nota de crédito
-
-• linha de custo de nota de crédito
-
-• encargo de cabeçalho de nota de crédito
-
-• encargo de linha de nota de crédito
-
-• linha de imposto de nota de crédito
-
-### Exemplos de regras
-
-#### [Casos 1, 2, 3: quantidade e preço unitário dentro da tolerância](transactionconfig-pro-template/case-1-2-3-quantity-and-unit-price-within-tolerance.md)
-
-• Finalidade: trata cenários em que a quantidade e o preço unitário da fatura estão dentro dos limites de tolerância aceitos em comparação com o pedido de compra.
-
-• Ação: o sistema aceita os valores da fatura e calcula o valor total.
-
-#### [Casos 4, 5: quantidade dentro da tolerância, preço unitário fora da tolerância (aprovado)](./#caso-4-5-quantidade-dentro-da-tolerancia-preco-unitario-fora-da-tolerancia-aprovado)
-
-• Finalidade: aplica-se quando a quantidade está dentro da tolerância, mas o preço unitário está fora da tolerância e foi aprovado.
-
-• Ação: o sistema ajusta o preço unitário para corresponder ao pedido de compra e aplica os encargos de linha necessários.
-
-#### [Caso 6: quantidade dentro da tolerância, preço unitário fora da tolerância negativa (rejeitado)](transactionconfig-pro-template/case-6-quantity-within-tolerance-unit-price-outside-negative-tolerance-rejected.md)
-
-• Finalidade: trata casos em que o preço unitário é menor que o esperado e está fora da faixa de tolerância, resultando em rejeição.
-
-• Ação: o sistema ajusta o preço unitário para corresponder ao pedido de compra, gera uma nota de crédito pela diferença e aplica encargos de cabeçalho conforme necessário.
-
-### Tratamento de encargos e impostos
-
-### Tolerância de encargo por unidade
-
-• As regras desta categoria tratam divergências nos encargos por unidade, com ações específicas conforme o encargo esteja dentro ou fora da tolerância e tenha sido aprovado ou rejeitado.
-
-### Ajustes de linhas de imposto
-
-• Essas regras gerenciam divergências de impostos, ajustando as linhas de imposto ou gerando as notas de crédito ou débito correspondentes com base nas diferenças entre os dados de imposto da fatura e do pedido de compra.
-
-### Enums e opções
-
-• Enums: listas predefinidas de valores que garantem consistência entre as regras (por exemplo, operadores de comparação, tipos de aprovação).
-
-• Opções: escolhas predefinidas para o tratamento de quantidades ou preços unitários, que oferecem flexibilidade na definição das regras.
-
-## Explicação das capturas de tela
-
-### Captura de tela 1: interface do Rule Management
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_management_interface-pt.png" alt="Resumo da gestão de regras e ações disponíveis. Alguns cabeçalhos da aplicação permanecem em inglês."><figcaption><p>Resumo da gestão de regras e ações disponíveis. Alguns cabeçalhos da aplicação permanecem em inglês.</p></figcaption></figure>
-
-Esta captura de tela mostra a interface do Rule Management, na qual os administradores podem visualizar e gerenciar todas as regras de resolução de conflitos. Os principais elementos incluem:
-
-• Botão Add Rule: permite adicionar novas regras.
-
-• Lista de regras: exibe todas as regras ativas com detalhes como nome, seção e status de ativação.
-
-• Lista suspensa Section: filtra as regras com base na seção à qual se aplicam (por exemplo, Receipt Lines, Line Charges).
-
-### Captura de tela 2: edição detalhada de regras
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-pt.png" alt="Editor de regras TOML com um exemplo técnico de configuração."><figcaption><p>Editor de regras TOML com um exemplo técnico de configuração.</p></figcaption></figure>
-
-Esta captura de tela ilustra a visualização detalhada de uma regra específica em edição. Os principais elementos incluem:
-
-• Seção Criteria: define as condições em que a regra é acionada. Por exemplo, os critérios podem especificar que, se a quantidade e o preço unitário diferirem do pedido de compra, mas estiverem dentro da tolerância, a regra deve ser aplicada.
-
-• Seção Actions: especifica as ações que devem ser executadas quando os critérios são atendidos. Isso pode incluir ajustar as linhas da fatura, gerar notas de crédito ou débito ou aplicar encargos adicionais.
-
-• Document Type e Costing Elements: permite que o administrador associe ações específicas a tipos de documento e elementos de custo, oferecendo flexibilidade para tratar diferentes cenários.
+* Os conjuntos de regras influenciam os resultados do PO Matching e o que é exportado para o ERP. Uma regra errada pode levar a montantes ou documentos errados no sistema de destino.
+* Se uma diferença se torna nota de débito, nota de crédito, encargo de linha ou nada, depende do conjunto de regras e do mapeamento da exportação. Confirme o tratamento contabilístico pretendido com a sua equipa financeira.
+* Excluir um conjunto de regras remove a sua configuração. Duplique-o primeiro se puder precisar dele novamente.

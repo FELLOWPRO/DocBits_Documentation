@@ -42,8 +42,12 @@ Chaque entrée de groupe possède un menu **⋮** (autres actions). Le volet de 
 1. Cliquez sur **+ New** dans le navigateur de groupes. Pour modifier un groupe existant, ouvrez son menu **⋮** et choisissez **Edit**.
 2. Saisissez un **Group Name** (obligatoire, 80 caractères au maximum) et, facultativement, une **Description**. Le nom ne peut contenir que des lettres, des chiffres et des tirets bas ; les espaces et les caractères spéciaux ne sont pas autorisés, utilisez donc un nom tel que ACCOUNTS_PAYABLE.
 3. Cliquez sur **Save**. Le nouveau groupe apparaît dans le navigateur.
-4. Sélectionnez le groupe, puis ajoutez ses utilisateurs dans la carte **Group Members** : choisissez **Add User**, sélectionnez l'utilisateur et cliquez sur **Save**. L'option **Remove From Other Groups** retire en même temps l'utilisateur de tous les autres groupes ; laissez-la désactivée (par défaut) si l'utilisateur doit conserver ses autres groupes. La liste des membres dispose de sa propre recherche. Pour retirer un membre, utilisez l'action de suppression dans la ligne du membre ; elle prend effet immédiatement.
+4. Sélectionnez le groupe, puis ajoutez ses utilisateurs dans la carte **Group Members** : choisissez **Add User**, sélectionnez l'utilisateur et cliquez sur **Save**. L'option **Supprimer des autres groupes** retire en même temps l'utilisateur de tous les autres groupes ; laissez-la désactivée (par défaut) si l'utilisateur doit conserver ses autres groupes. La liste des membres dispose de sa propre recherche. Pour retirer un membre, utilisez l'action de suppression dans la ligne du membre ; elle prend effet immédiatement.
 5. Ouvrez **⋮ → Manage Access Control** et définissez ce que le groupe peut faire par type de document et par champ (voir [Contrôle d'accès](access-control.md)).
+
+<figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207-fr.png" alt="Boîte de dialogue Créer un nouveau groupe avec un nom de groupe contenant un espace et un point d'exclamation et le message indiquant que les espaces et les caractères spéciaux ne sont pas autorisés"><figcaption><p>Le nom du groupe n'accepte que des lettres, des chiffres et des tirets bas. Tout autre caractère est refusé avec un message.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207-fr.png" alt="Boîte de dialogue Ajouter un utilisateur d'un groupe avec le champ Sélectionner l'utilisateur et l'option Supprimer des autres groupes"><figcaption><p>Ajout d'un utilisateur à un groupe. L'option **Supprimer des autres groupes** est réglée sur **non** par défaut.</p></figcaption></figure>
 
 Si un utilisateur ne voit pas un document ou une action qu'il devrait voir, consultez [Dépannage](troubleshooting.md).
 

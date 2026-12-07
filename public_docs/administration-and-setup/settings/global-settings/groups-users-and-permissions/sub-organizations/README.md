@@ -28,12 +28,14 @@ Les deux peuvent être combinés. Ne créez pas une sous-organisation uniquement
 | **Description** | Une brève description de l'objectif de la sous-organisation ; affichée sous la forme « - » si elle est vide. |
 | **Actions** | Menu de ligne avec **Gérer les utilisateurs**, **Modifier** et **Supprimer**. |
 
-Utilisez la barre **Search Sub-Organization** pour trouver des sous-organisations par leur nom ; la liste se filtre pendant la saisie. Les colonnes peuvent être triées et réordonnées par glisser-déposer ; DocBits mémorise votre ordre de tri.
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-fr.png" alt="Liste des sous-organisations avec le menu Actions de la ligne ouvert, avec Gérer les utilisateurs, Éditer et Supprimer"><figcaption><p>Le menu **Actions** de la ligne avec **Gérer les utilisateurs**, **Éditer** et **Supprimer**. Certains noms et descriptions sont des exemples.</p></figcaption></figure>
+
+Utilisez la barre **Sous-organisation de recherche** pour trouver des sous-organisations par leur nom ; la liste se filtre pendant la saisie. Les colonnes peuvent être triées et réordonnées par glisser-déposer ; DocBits mémorise votre ordre de tri.
 
 ## Créer une sous-organisation
 
 1. Cliquez sur le bouton **+ Nouveau** dans le coin supérieur droit.
-2. Saisissez le **Field Name** (le nom de la sous-organisation, obligatoire) et, éventuellement, une **Description**.
+2. Saisissez le **Nom du champ** (le nom de la sous-organisation, obligatoire) et, éventuellement, une **Description**.
 3. Cliquez sur **Enregistrer**.
 
 Règles pour le nom :
@@ -45,6 +47,8 @@ Règles pour le nom :
 
 La création d'une sous-organisation n'ajoute que le nom et la description ; elle ne copie ni paramètres ni documents d'une autre unité.
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-fr.png" alt="Boîte de dialogue Créer une nouvelle sous-organisation avec un trait d'union dans le nom et le message de validation Le champ ne peut contenir que des caractères"><figcaption><p>Un nom contenant un caractère non autorisé, ici un trait d'union, est refusé avec un message sous le champ.</p></figcaption></figure>
+
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Boîte de dialogue de création d'une sous-organisation avec les champs Nom et Description"><figcaption><p>La boîte de dialogue de création d'une sous-organisation.</p></figcaption></figure>
 
 ## Gérer les utilisateurs d'une sous-organisation
@@ -53,9 +57,9 @@ Choisissez **Gérer les utilisateurs** dans le menu **Actions** de la ligne pour
 
 <figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization-20261207.png" alt="Liste des utilisateurs d'une sous-organisation"><figcaption><p>Les utilisateurs d'une sous-organisation.</p></figcaption></figure>
 
-Pour ajouter un utilisateur, sélectionnez-le dans la boîte de dialogue **Ajouter un utilisateur**. L'option **Remove From Other Sub-Organizations** détermine si l'utilisateur est retiré en même temps de ses autres sous-organisations ; laissez-la désactivée si l'utilisateur doit travailler dans plusieurs unités.
+Pour ajouter un utilisateur, sélectionnez-le dans la boîte de dialogue **Ajouter un utilisateur**. L'option **Retirer des autres sous-organisations** détermine si l'utilisateur est retiré en même temps de ses autres sous-organisations ; laissez-la désactivée si l'utilisateur doit travailler dans plusieurs unités.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Boîte de dialogue d'ajout d'un utilisateur à une sous-organisation avec l'option de retirer l'utilisateur des autres sous-organisations"><figcaption><p>Ajout d'un utilisateur à une sous-organisation.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-fr.png" alt="Boîte de dialogue Ajouter un utilisateur au-dessus de la liste des utilisateurs d'une sous-organisation, avec le champ Sélectionner l'utilisateur et la case Retirer des autres sous-organisations"><figcaption><p>Ajout d'un utilisateur à une sous-organisation. Les noms de la liste en arrière-plan sont des exemples.</p></figcaption></figure>
 
 Pour retirer un utilisateur de la sous-organisation, ouvrez le menu de ligne de l'utilisateur dans la boîte de dialogue et choisissez **Supprimer**. Cela ne supprime que l'affectation ; le compte utilisateur reste. Les comptes utilisateurs eux-mêmes (nom, droits, état actif) se modifient sur la page [Utilisateurs](../users/README.md).
 

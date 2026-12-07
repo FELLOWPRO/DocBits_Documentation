@@ -1,24 +1,33 @@
-# Paramètres EDI : Aperçu & Avantages
+# Paramètres EDI
 
-## **Qu'est-ce que l'EDI?**
+L’échange de données informatisé (EDI) est l’échange automatisé de documents commerciaux tels que des commandes, des confirmations de commande, des avis d’expédition et des factures entre entreprises. Dans DocBits, les paramètres EDI déterminent comment un message EDI entrant (par exemple une facture X12 810 ou un bon de commande 850) est lu, converti en XML et mis en correspondance avec les champs DocBits, afin d’être traité comme n’importe quel autre document.
 
-L'Échange de Données Informatisé (EDI) permet l'échange automatisé et standardisé de documents commerciaux (par exemple, commandes, factures, avis d'expédition) entre entreprises sans intervention manuelle. En remplaçant les processus basés sur papier, l'EDI améliore l'efficacité, la précision et la rapidité des communications commerciales.
+## Où les trouver
 
-## **Principaux Avantages des Paramètres EDI**
+**Paramètres → Traitement des documents → Types de documents**, puis ouvrez **E-Doc** sur le type de document que vous souhaitez configurer (par exemple Facture ou Bon de commande) et développez le format **EDI**. Ces fichiers sont normalement gérés par des administrateurs. Ne modifiez ces fichiers que si vous gérez les formats de documents électroniques de votre organisation.
 
-1. **Optimisation de la Chaîne d'Approvisionnement**
-   * Facilite la communication transparente entre les fournisseurs, les fabricants, les distributeurs et les détaillants.
-   * Automatise l'échange de bons de commande, d'avis d'expédition et de factures, entraînant :
-     * Une meilleure gestion des stocks
-     * Un traitement des commandes plus rapide
-     * Une réduction des erreurs et des retards
-2. **Achats Rationalisés**
-   * Automatise les bons de commande et les confirmations de commande entre les acheteurs et les fournisseurs.
-   * Réduit le temps de traitement, minimise les erreurs manuelles et améliore le suivi des commandes.
-3. **Transactions Financières Efficaces**
-   * Permet la facturation électronique, les avis de paiement et d'autres échanges de documents financiers.
-   * Accélère les cycles de paiement, réduit la saisie manuelle des données et garantit l'exactitude des transactions.
+## Les quatre fichiers de configuration
 
-## **Conclusion**
+Un modèle EDI comprend jusqu’à quatre fichiers par type de document. DocBits les applique dans cet ordre :
 
-Les paramètres EDI sont un pilier des opérations commerciales modernes, favorisant l'efficacité, la transparence et l'automatisation à travers les chaînes d'approvisionnement, les achats et les finances. En éliminant les processus manuels, les entreprises peuvent atteindre des flux de travail plus rapides, plus fiables et rentables.
+| Étape | Fichier | Type | Ce qu’il fait | Guide |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Descripteur de structure | JSON | Regroupe les segments EDI répétitifs (par exemple `N1` à `N4`) afin que les segments associés soient lus comme une seule unité. | [Guide du descripteur de structure](edi-structure-descriptor-file-guide/README.md) |
+| 2 | Transformation | XSLT | Convertit le message EDI analysé en XML structuré utilisé par DocBits. | [Guide de la transformation](edi-transformation-file-guide.md) |
+| 3 | Chemins d’extraction | JSON | Met en correspondance des expressions XPath de ce XML avec les champs et les colonnes de tableau DocBits. | [Guide des chemins d’extraction](edi-extraction-paths-file-guide.md) |
+| 4 | Aperçu | XSLT | Contrôle l’affichage lisible du document structuré. | [Guide de l’aperçu](edi-preview-file-guide.md) |
+
+Pour les tableaux de référence au niveau des champs par type de message, voir les [mappages EDI](edi-mappings/README.md). De courtes présentations pas à pas se trouvent sur la page [Vidéos EDI](edi-videos.md). Gardez à l’esprit qu’un [avoir peut être reconnu comme une facture](../credit-note-recognized-as-invoice.md) si le code de type n’est pas correctement mappé.
+
+## Fonctionnement des versions
+
+Chaque fichier dispose d’une liste déroulante de versions dans l’en-tête de sa page de détail, avec le statut de chaque version (**Active**, **Approuvée** ou **Brouillon**). La version active ne peut pas être modifiée directement : choisissez **Modifier** pour créer un brouillon, modifiez et testez le brouillon, puis activez-le avec la coche dans la liste déroulante. L’activation d’une version remplace la version précédemment active pour les nouveaux documents ; testez donc avant d’activer.
+
+## Recommandations
+
+* Testez chaque brouillon avec **Exécuter toutes les étapes** et un document EDI représentatif choisi sous **Document d’exemple** avant de l’activer.
+* Limitez-vous si possible à une seule modification par brouillon, afin de savoir quelle modification est à l’origine d’une différence.
+* Les versions précédentes restent dans la liste déroulante des versions à titre de référence. Un fichier réinitialisé par défaut, ou supprimé, perd toutes ses versions personnalisées.
+* Consignez la raison d’une modification, par exemple dans votre propre journal des modifications.
+
+Si quelque chose ne fonctionne pas comme prévu, voir [Dépannage](troubleshooting-5.md).

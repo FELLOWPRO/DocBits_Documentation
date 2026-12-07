@@ -22,6 +22,8 @@ AUNZ PINT est l'implémentation australienne/néo-zélandaise du modèle de fact
 
 ## État de la prise en charge
 
+État au moment de la vérification de la configuration d’octobre 2026.
+
 | Composant | État |
 |-----------|--------|
 | Aperçu | ✅ Pris en charge |

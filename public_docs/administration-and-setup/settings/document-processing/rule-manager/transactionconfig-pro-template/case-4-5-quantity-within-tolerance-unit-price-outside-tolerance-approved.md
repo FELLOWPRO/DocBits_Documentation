@@ -1,63 +1,63 @@
-# Cas 4, 5: Quantité dans les tolérances, Prix unitaire hors tolérances (Approuvé)
+# Cas 4, 5 : Quantité dans la tolérance, prix unitaire hors tolérance (approuvé)
 
-Le scénario suivant illustre un mappage configuré ; il ne constitue pas un modèle par défaut dont le déploiement aurait été vérifié. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d’export et des décisions d’approbation. Toute note de débit ou de crédit décrite ci-dessous est soumise à cette configuration ; cet exemple ne garantit ni son émission automatique ni la conformité juridique.
+{% hint style="info" %}
+Il s’agit d’un exemple illustratif d’un mappage configuré, et non d’un comportement par défaut. Les résultats réels dépendent de vos règles actives, du mappage d’export et des décisions d’approbation. Voir la [vue d’ensemble](README.md).
+{% endhint %}
 
 ## Scénario :
 
-La quantité sur la facture se situe dans la tolérance, mais le prix unitaire est en dehors de la plage de tolérance acceptable. Cependant, cet écart dans le prix unitaire a été examiné et approuvé par les autorités compétentes.
+La quantité de la facture est dans la tolérance, mais le prix unitaire est en dehors de la plage de tolérance acceptable. Cet écart de prix unitaire a toutefois été examiné et approuvé par les responsables compétents.
 
 ## Action :
 
-Le système ajuste le prix unitaire en fonction du bon de commande et applique tous les frais de ligne nécessaires pour tenir compte de la différence.
+Le mappage d’exemple ajuste le prix unitaire pour qu’il corresponde au bon de commande et applique les frais de ligne nécessaires pour tenir compte de la différence.
 
 ## Exemple :
 
-**Purchase Order (PO):**
+**Bon de commande (BC) :**
 
-Quantity: <mark style="color:green;">100</mark> units
+Quantité : 100 unités
 
-Prix unitaire : $10.00 par unité
+Prix unitaire : $10.00 par unité
 
-Total Amount: <mark style="color:purple;">$1,000.00</mark>
+Montant total : $1,000.00
 
-**Invoice Received:**
+**Facture reçue :**
 
-Quantité : <mark style="color:green;">100</mark> unités (dans la limite des tolérances)
+Quantité : 100 unités (dans la tolérance)
 
-Prix unitaire : <mark style="color:red;">$11.00</mark> par unité (hors tolérance de ±5 %)
+Prix unitaire : $11.00 par unité (hors de la tolérance de ±5 %)
 
-Total Amount: <mark style="color:red;">$1,100.00</mark>
+Montant total : $1,100.00
 
-**Tolerance Levels:**
+**Niveaux de tolérance :**
 
-Quantity Tolerance: ±2%
+Tolérance de quantité : ±2 %
 
-Tolérance de prix unitaire : ±5 % (plage prévue : $9.50 à $10.50)
+Tolérance de prix unitaire : ±5 % (plage attendue : $9.50 à $10.50)
 
-**Approval:**
+**Approbation :**
 
-• Le prix unitaire de $11.00 se situe en dehors de la plage de tolérance, mais a été approuvé manuellement par le service concerné.
+* Le prix unitaire de $11.00 est hors de la plage de tolérance, mais a été approuvé manuellement par le service compétent.
 
-Puisque la quantité est dans la tolérance mais que le prix unitaire est hors tolérance (pourtant approuvé), le système :
+Puisque la quantité est dans la tolérance et que le prix unitaire est hors tolérance (mais approuvé), le mappage d’exemple procède comme suit :
 
-1\. **Ajuster le prix unitaire** : Le système ajuste le prix unitaire au prix unitaire du PO car l'écart a été approuvé :
+1. **Ajuster le prix unitaire** : le mappage d’exemple ramène le prix unitaire à celui du BC, car l’écart a été approuvé :
 
-• **Prix unitaire ajusté = $10.00 par unité**
+* **Prix unitaire ajusté = $10.00 par unité**
 
-• **Montant total ajusté = 100 unités × $10.00 par unité = $1,000.00**
+* **Montant total ajusté = 100 unités × $10.00 par unité = $1,000.00**
 
-2\. **Appliquer des frais de ligne pour la différence** : Étant donné que le prix unitaire approuvé de $11.00 est supérieur au prix unitaire PO de $10.00, le système applique des frais de ligne pour tenir compte de cette différence :
+2. **Appliquer des frais de ligne pour la différence** : le prix unitaire approuvé de $11.00 étant supérieur au prix unitaire du BC de $10.00, le mappage d’exemple applique des frais de ligne pour tenir compte de cette différence :
 
-• **Montant des frais de ligne = (Prix unitaire de la facture approuvé - PO Prix unitaire) × Quantité**
+* **Montant des frais de ligne = (Prix unitaire facturé approuvé - Prix unitaire du BC) × Quantité**
 
-• **Montant des frais de ligne = ($11.00 - $10.00) × 100 unités = $100.00**
+* **Montant des frais de ligne = ($11.00 - $10.00) × 100 unités = $100.00**
 
-3\. **Traitement de la facture** : Le système traite la facture avec :
+3. **Traiter la facture** : le mappage d’exemple traite la facture avec :
 
-• **Base Amount:** $1,000.00
+* **Montant de base :** $1,000.00
 
-• **Line Charge:** $100.00
+* **Frais de ligne :** $100.00
 
-• **Montant total traité:** $1,100.00
-
-Cela garantit que même si les valeurs de base PO sont maintenues par souci de cohérence, l'écart approuvé dans le prix unitaire est pris en compte par le biais de frais de ligne supplémentaires, ce qui entraîne un traitement financier et une tenue de registres précis.
+* **Montant total traité :** $1,100.00

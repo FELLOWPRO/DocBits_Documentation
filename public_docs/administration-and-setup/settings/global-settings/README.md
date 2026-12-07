@@ -1,20 +1,20 @@
 # Paramètres Globaux
 
-Utilisez les **Paramètres** pour gérer l'organisation et la manière dont les documents sont traités. L'application actuelle regroupe les paramètres par usage dans le menu de gauche ; elle n'affiche plus d'écran séparé nommé « Paramètres Globaux ».
-
-1. Sélectionnez l'icône en forme d'engrenage pour ouvrir les **Paramètres**.
-2. Sous **Organisation et accès**, choisissez le domaine dont vous avez besoin, par exemple **Informations sur l'entreprise** ou **Utilisateurs**.
-3. Sous **Traitement des documents**, choisissez **Types de Documents** pour configurer un type de document précis.
+Les pages de cette section décrivent les paramètres à l’échelle de l’organisation qu’un administrateur gère dans les **Paramètres** : données de l’entreprise, utilisateurs et autorisations, plan d’abonnement, types de documents, notifications, tableau de bord et intégrations. L’application elle-même n’affiche pas d’écran nommé « Paramètres Globaux ». Vous accédez à chaque page via l’icône en forme d’engrenage (**Paramètres**) et le groupe du menu de gauche indiqué dans le tableau ci-dessous. La vue d’ensemble de tous les groupes se trouve sur la page [Paramètres](../README.md).
 
 <figure><img src="../../../.gitbook/assets/dbdc230-global-settings-fr.png" alt="Aperçu des paramètres de DocBits en français, avec navigation et liens rapides"><figcaption>Aperçu des paramètres en français avec le menu de navigation et les liens rapides vers les informations sur l’entreprise, les utilisateurs, les types de documents, l’importation, l’exportation et l’intégration SSO. Aucun paramètre n’a été modifié.</figcaption></figure>
 
-Commencez par le guide qui correspond à votre tâche :
+| J’ai besoin de... | Ouvrir Paramètres → | Guide |
+|---|---|---|
+| Gérer le nom de l’entreprise, l’adresse et les identifiants légaux, ou activer l’authentification à deux facteurs | Organisation et accès → Informations sur l’entreprise | [Informations sur l’entreprise](company-information/README.md) |
+| Ajouter des utilisateurs, attribuer des rôles, créer des sous-organisations ou des groupes, contrôler les accès | Organisation et accès → Utilisateurs, sous-organisations, groupes et autorisations | [Groupes, Utilisateurs et Autorisations](groups-users-and-permissions/README.md) |
+| Consulter mon plan, les applications incluses et l’utilisation | Organisation et accès → Plan d’abonnement | [Plan d’abonnement](subscription-plan/README.md) |
+| Définir les types de documents que DocBits traite, avec leurs champs et tableaux | Traitement des documents → Types de documents | [Types de Documents](document-types/README.md) |
+| Décider qui reçoit des alertes par e-mail sur les changements de statut des documents | Communication et notifications → Notification par e-mail | [Notification par e-mail](email-notification/README.md) |
+| Modifier les e-mails envoyés par DocBits | Communication et notifications → Modèles d’e-mail | [Modèles d’e-mails](e-mail-templates.md) |
+| Personnaliser les filtres, l’export et les actions du tableau de bord | Système et administration → Tableau de bord | [Tableau de bord](dashboard/README.md) |
+| Créer des clés API ou configurer l’authentification unique (SSO) | Système et administration → Intégration et SSO | [Intégration](integration/README.md) |
 
-* [Informations sur l'entreprise](company-information/README.md) pour les données et les préférences de l'entreprise.
-* [Groupes, Utilisateurs et Autorisations](groups-users-and-permissions/README.md) pour savoir qui peut travailler dans l'organisation.
-* [Plan d'abonnement](subscription-plan/README.md) pour les informations sur votre formule.
-* [Intégration](integration/README.md) pour les connexions et les clés API.
-* [Types de Documents](document-types/README.md) pour la configuration propre à chaque type de document.
-* [Notification par e-mail](email-notification/README.md) et [Modèles d'e-mails](e-mail-templates.md) pour les messages envoyés par DocBits.
+L’import, l’export, les modules et les autres pages de Traitement des documents sont décrits dans les sections qui leur sont consacrées ; voir la page [Paramètres](../README.md) pour les liens.
 
-Les paramètres peuvent avoir un effet sur les documents en cours et sur d'autres utilisateurs. Consultez le guide correspondant et vérifiez vos modifications dans une organisation de test avant de les enregistrer en production.
+Les paramètres peuvent avoir un effet sur les documents en cours et sur d’autres utilisateurs. Consultez d’abord le guide correspondant et vérifiez les modifications importantes dans une organisation de test avant de les enregistrer en production.

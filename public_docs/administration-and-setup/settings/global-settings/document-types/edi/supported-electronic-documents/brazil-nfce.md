@@ -7,7 +7,7 @@ description: Support du document électronique BRAZIL NFC-E dans DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Brésil](brazil.md). Il s’agit de familles de documents différentes. Une version NFS-e configurée ne certifie pas chaque schéma municipal ni chaque structure nationale de facture de services.
+**Avant de vous fier à ce format.** Le Brésil compte plusieurs familles de documents aux schémas différents : NF-e (marchandises, modèle 55), NFC-e (commerce de détail, modèle 65), CT-e (transport, modèle 57) et NFS-e (services). Choisissez la page qui correspond au code de modèle ou à l’espace de noms de votre fichier. Vue d’ensemble du pays : [Brésil](brazil.md).
 {% endhint %}
 
 | Propriété | Valeur |
@@ -20,7 +20,11 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 
 La NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) est la facture électronique brésilienne pour les ventes au détail aux consommateurs finaux. Elle partage le schéma XML de la NF-e (espace de noms `nfeProc`) mais utilise le code modèle 65. Les documents NFC-e utilisent généralement un CPF (numéro fiscal individuel) pour l'acheteur à la place d'un CNPJ, et n'incluent pas de PIS/COFINS par ligne pour les transactions de vente au détail simples.
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant | Statut |
 |-----------|--------|
@@ -28,11 +32,15 @@ La NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) est la facture
 | Extraction des champs | ✅ Pris en charge |
 | Transformation | ✅ Pris en charge |
 
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en service.
+
 ## Aperçu par défaut
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfce-preview.png" alt="Aperçu Brazil NFC-e dans DocBits"><figcaption><p>Aperçu DocBits par défaut pour un document BRAZIL NFC-E</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Exemple d’aperçu d’une NF-e brésilienne dans DocBits"><figcaption><p>Exemple d’aperçu d’une NF-e brésilienne. La NFC-e partage le schéma XML de la NF-e ; DocBits l’affiche donc avec le même type de mise en page.</p></figcaption></figure>
 
 ## Correspondance des champs
+
+Les tableaux indiquent où DocBits lit chaque valeur dans le fichier XML (colonne XPath). La plupart des lecteurs n’ont besoin que de la première et de la dernière colonne : le champ DocBits et sa remarque.
 
 ### Champs d'en-tête
 

@@ -6,17 +6,23 @@ En tant qu'administrateur d'organisation, vous pouvez **exiger que chaque membre
 
 Les connexions par authentification unique (SSO) — Google, Microsoft, SAML — sont **exemptées** : leur fournisseur d'identité applique déjà sa propre MFA, de sorte que l'exigence n'affecte que les connexions par mot de passe.
 
-Ce paramètre se trouve dans **Settings → Organization & Access → Company Information → Authentification à deux facteurs** et n'est accessible qu'aux administrateurs d'organisation.
+Ce paramètre se trouve dans **Paramètres → Organisation et accès → Informations sur l’entreprise → Authentification à deux facteurs** et n'est accessible qu'aux administrateurs d'organisation. Les membres qui se connectent avec un mot de passe sont concernés ; ceux qui se connectent via SSO ne le sont pas.
+
+## Avant de l’activer
+
+* Ouvrez le panneau **Adoption de l’authentification multifacteur** (ci-dessous) et voyez combien de membres disposent déjà d’un second facteur. Moins il y a de membres équipés, plus de personnes devront s’enregistrer lors de leur prochaine connexion.
+* Indiquez à votre équipe à l’avance les méthodes proposées (application d’authentification, code par e-mail ou clé d’accès) et la date d’entrée en vigueur du changement.
+* Assurez-vous que les administrateurs qui gèrent l’exigence savent enregistrer leur propre second facteur.
 
 ## Exiger la MFA pour votre organisation
 
-1. Accédez à **Settings → Organization & Access → Company Information**.
+1. Accédez à **Paramètres → Organisation et accès → Informations sur l’entreprise**.
 2. Ouvrez la section **Authentification à deux facteurs**.
-3. Activez **Exiger l'authentification à deux facteurs pour tous les membres** et cliquez sur **Save**.
+3. Activez **Exiger l'authentification à deux facteurs pour tous les membres** et cliquez sur **Enregistrer**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t001-fr.png" alt="Exigence d’authentification à deux facteurs pour l’organisation."><figcaption><p>Exigence d’authentification à deux facteurs pour l’organisation.</p></figcaption></figure>
 
-Une fois enregistré, le changement prend effet en moins d'une minute. À partir de ce moment :
+Une fois enregistrée, l’exigence s’applique à chaque connexion par mot de passe. À partir de ce moment :
 
 * Un membre **disposant** d'un second facteur se le voit demander après son mot de passe, comme d'habitude.
 * Un membre **ne disposant pas** d'un second facteur est tenu d'en enregistrer un avant de recevoir une session.
@@ -28,11 +34,11 @@ Activer ce paramètre bloque les connexions par mot de passe pour les membres qu
 
 ## Rapport d'adoption de la MFA
 
-Sous le commutateur, le panneau **Adoption de la MFA** montre l'ampleur de l'utilisation de la 2FA dans votre organisation avant de l'imposer :
+Sous le commutateur, le panneau **Adoption de l’authentification multifacteur** montre l'ampleur de l'utilisation de la 2FA dans votre organisation avant de l'imposer :
 
 * le **pourcentage d'adoption** global et une barre de progression,
 * combien de vos membres ont la 2FA activée (par ex. *0 sur 74 membres*),
-* une répartition par facteur — **Application d'authentification**, **E-mail**, et **Clé d'accès**.
+* une répartition par facteur — **Application d'authentification**, **E-mail** et **Clé d'accès**.
 
 <figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="Le rapport d'adoption de la MFA"><figcaption><p>Le rapport d'adoption de la MFA : pourcentage global, membres enregistrés, et une répartition par facteur.</p></figcaption></figure>
 
@@ -40,8 +46,8 @@ Utilisez-le pour évaluer l'état de préparation : augmentez d'abord l'adoption
 
 ## Ce que voient les membres
 
-Un membre tenu de s'enregistrer est dirigé vers la configuration de la 2FA lors de sa prochaine connexion et choisit une méthode (application d'authentification, code par e-mail, ou clé d'accès). Les étapes destinées à l'utilisateur final sont décrites dans [Authentification à deux facteurs (2FA)](../../../../security/two-factor-authentication.md).
+Un membre tenu de s'enregistrer est dirigé vers la configuration de la 2FA lors de sa prochaine connexion et choisit une méthode (application d'authentification, code par e-mail ou clé d'accès). Les étapes destinées à l'utilisateur final sont décrites dans [Authentification à deux facteurs (2FA)](../../../../security/two-factor-authentication.md).
 
 ## Contrôles de sécurité associés
 
-L'exigence de MFA à l'échelle de l'organisation complète les protections intégrées qui s'appliquent toujours dès qu'un utilisateur a activé la 2FA : codes de connexion à usage unique, une protection contre la relecture TOTP, des limites de tentatives par défi et par compte (un compte est temporairement verrouillé après un trop grand nombre de tentatives échouées), et la révocation automatique des appareils de confiance lorsqu'un membre change son mot de passe.
+L'exigence complète les protections qui s'appliquent toujours dès qu'un utilisateur a activé la 2FA, comme les codes de connexion à usage unique, la limitation des tentatives échouées (un compte est temporairement verrouillé après un trop grand nombre d'échecs) et la suppression automatique des appareils de confiance lorsqu'un membre change son mot de passe.

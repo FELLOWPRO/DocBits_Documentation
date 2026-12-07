@@ -1,41 +1,32 @@
-# Définir la couleur de l'application dans les paramètres de l'entreprise
+# Définir la couleur de l’application
 
 ## Aperçu
 
-Le paramètre **App-couleur** permet aux administrateurs de définir le schéma de couleurs de l'interface de l'application. Cette fonctionnalité est particulièrement utile pour distinguer les différents environnements tels que le test, le bac à sable et la production. En attribuant des couleurs distinctes à chaque environnement, les utilisateurs peuvent facilement identifier dans quel environnement ils travaillent, réduisant ainsi le risque d'effectuer des actions critiques dans le mauvais environnement.
+Le paramètre **Couleur de l’application** permet à un administrateur de définir la couleur principale de l’interface DocBits pour l’organisation. Il sert surtout à distinguer les environnements, par exemple un environnement de test, de bac à sable et de production : lorsque chacun a un aspect différent, les utilisateurs voient immédiatement dans quel environnement ils travaillent et risquent moins d’effectuer une action critique dans le mauvais.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-fr.png" alt="Section Couleur de l'application dans les paramètres de l'entreprise avec le champ Couleur et les boutons Réinitialiser et Enregistrer"><figcaption><p>Couleur de l'application dans Paramètres → Paramètres de l'entreprise</p></figcaption></figure>
+La couleur de l’application est une carte de la page **Apparence**. Apparence contrôle aussi le thème de couleurs complet, le rayon des angles, la densité, l’ombre et la police ; voir [Apparence](../../appearance.md). Cette page décrit uniquement la carte Couleur de l’application. Elle ne fait plus partie de la page Informations sur l’entreprise.
 
-## Accéder au paramètre de couleur de l'application
+## Où la trouver
 
-1. **Naviguer vers les paramètres de l'entreprise** :
-   * Allez dans **Paramètres** → **Paramètres de l'entreprise**.
-2. **Localiser la section App-couleur** :
-   * Dépliez la section **Couleur de l'application** (*Personnalisez les couleurs et l'identité visuelle de l'application pour différents environnements*).
+Ouvrez **Paramètres → Organisation et accès → Apparence** (réservé aux administrateurs de l’organisation) et repérez la carte **Couleur de l’application** (*Personnalisez les couleurs et l’identité visuelle de l’application pour différents environnements*). La carte se trouve sous **Modèles** et au-dessus de **Général**.
 
-## Définir la couleur de l'application
+## Définir la couleur de l’application
 
-1. **Choisir une couleur** :
-   * Cliquez sur l'icône pipette à droite du champ **Couleur**. Le sélecteur de couleur s'ouvre.
-   * Choisissez la couleur souhaitée. Le champ **Couleur** affiche la valeur hexadécimale de la couleur actuellement sélectionnée.
-2. **Enregistrer la couleur** :
-   * Une fois que vous avez sélectionné la couleur, cliquez sur le bouton **Enregistrer** pour appliquer le changement.
-   * L'interface de l'application passe immédiatement à la nouvelle couleur.
-3. **Réinitialiser par défaut** :
-   * Cliquez sur **Réinitialiser** pour revenir à la couleur par défaut, **#2388AE**. La couleur par défaut est enregistrée immédiatement, aucune autre action n'est nécessaire.
+1. Cliquez sur l’icône pipette à droite du champ **Couleur**. Un sélecteur de couleur s’ouvre. Vous pouvez aussi saisir une valeur hexadécimale dans le champ : trois ou six chiffres, avec ou sans `#` initial (par exemple `#2388AE` ou `2388ae`) ; majuscules et minuscules fonctionnent.
+2. Choisissez la couleur. Le champ **Couleur** affiche la valeur hexadécimale de la couleur sélectionnée. Pendant que vous saisissez ou choisissez, DocBits applique la couleur en direct à l’application dans votre propre session de navigateur, afin que vous puissiez l’évaluer immédiatement. Les autres utilisateurs ne voient encore rien. Si vous quittez la page sans enregistrer, la couleur précédente est rétablie.
+3. Cliquez sur le bouton **Enregistrer** dans la barre d’en-tête de la page Apparence. Il n’y a pas d’enregistrement distinct pour la couleur de l’application : le même bouton enregistre aussi les modifications de thème que vous avez effectuées. Après l’enregistrement, l’interface utilise la nouvelle couleur.
 
-## Meilleures pratiques pour les couleurs des environnements
+Pour revenir à la couleur par défaut **#2388AE**, cliquez sur **Réinitialiser** sur la carte Couleur de l’application. Cela place seulement la valeur par défaut dans le champ (le bouton est désactivé lorsque la valeur par défaut est déjà définie) ; la modification prend effet lorsque vous cliquez sur **Enregistrer**. Le bouton **Réinitialiser le thème** de l’en-tête de page n’affecte pas la couleur de l’application ; voir [Apparence](../../appearance.md).
 
-Pour éviter toute confusion, il est recommandé d'établir un schéma de couleurs standard pour chaque environnement :
+Si l’avis « Les thèmes d’organisation ne sont pas disponibles pour cette organisation » s’affiche sur la page Apparence, seule la partie thème est verrouillée. La couleur de l’application peut toujours être modifiée et enregistrée.
 
-* **Production** : Utilisez une couleur neutre ou par défaut, telle que **#FFFFFF** (blanc) ou **#f0f0f0** (gris clair), pour indiquer l'environnement en direct.
-* **Test** : Utilisez une couleur vive ou d'alerte, telle que **#ffcc00** (jaune) ou **#ffa500** (orange), pour indiquer un environnement de test.
-* **Bac à sable** : Utilisez une couleur distincte, telle que **#007bff** (bleu) ou **#6c757d** (gris), pour indiquer un environnement de bac à sable ou de développement.
+## Choisir des couleurs qui distinguent les environnements
 
-## Abonnement
+* Donnez à chaque environnement sa propre couleur nettement différente, par exemple une couleur chaude comme le jaune ou l’orange pour un environnement de test, le bleu pour un bac à sable et la couleur par défaut pour la production.
+* Choisissez des couleurs offrant un contraste suffisant avec le texte blanc et les arrière-plans blancs. Une couleur très claire (blanc ou gris clair) peut rendre les boutons et le texte difficiles à lire.
+* Convenez du schéma de couleurs avec votre équipe et consignez-le par écrit, afin que chaque nouvel environnement le suive.
 
-Les informations d'abonnement se trouvent sur une page distincte dans les paramètres ; elles ne font pas partie de cette section.
+## Pages associées
 
-## Importance de la couleur de l'application
-
-Le paramètre de couleur de l'application est un outil simple mais efficace pour aider les utilisateurs à reconnaître rapidement l'environnement dans lequel ils travaillent. En sélectionnant et en gérant soigneusement ces couleurs, les organisations peuvent minimiser les erreurs et améliorer l'efficacité du flux de travail.
+* [Apparence](../../appearance.md)
+* [Informations sur l’entreprise](README.md)

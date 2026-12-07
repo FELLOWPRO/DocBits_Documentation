@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Aperçu
+Peppol BIS Billing 3.0 est le format de facturation électronique européen utilisé sur le réseau Peppol. Il s’agit d’une facture XML UBL conforme à la norme européenne EN 16931. DocBits lit une telle facture directement à partir de son XML, extrait les données de facture dans les champs DocBits et génère un aperçu PDF lisible, de sorte qu’aucune donnée n’a à être saisie ni reconnue à partir d’un scan.
 
-Cette section décrit le plan de mise en œuvre pour l'importation et le mappage des données à partir de fichiers XML utilisant le schéma Peppol BIS Billing 3.0. Peppol BIS Billing 3.0 a été développé pour standardiser les processus de facturation électronique et assurer la conformité aux normes européennes.
+Utilisez cette page pour voir quels éléments Peppol DocBits lit, et où vous pouvez les ajuster.
 
-### Objectifs
+{% hint style="info" %}
+DocBits traite le **fichier** de facture Peppol. La réception de fichiers depuis le réseau Peppol nécessite un point d’accès ou un autre moyen de remettre le XML à DocBits (par exemple par e-mail ou par téléversement) ; il s’agit d’une intégration distincte. Voir le [guide International](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Assurer une conformité totale avec les spécifications Peppol BIS Billing 3.0.
-* Intégration transparente des données de facture électronique dans notre système de comptes fournisseurs à l'aide de DocBits.
-* Améliorer la qualité des données et l'efficacité du traitement.
+## Où le trouver
 
-### Portée
+**Paramètres → Traitement des documents → Types de documents → Invoice → E-Doc**, puis ouvrez le format **PEPPOL BIS 3.0** (listé sous International). Le format comporte les trois étapes **Transformation**, **Chemins d’extraction** et **Aperçu** ; voir [Documents électroniques et configuration EDI](../README.md) pour comprendre comment elles fonctionnent ensemble.
 
-La portée de ce projet est de mapper les éléments clés du schéma Peppol BIS Billing 3.0 à nos structures de données internes. En particulier, le mappage couvrira les domaines suivants :
+* La transformation de ce format et son mappage XML sont documentés dans [Fichier de transformation et mappage](transformation-file-and-mapping.md), avec un téléchargement du fichier de transformation standard.
+* Pour modifier une étape, créez un brouillon avec l’icône en forme de crayon, testez-le avec un document représentatif et activez-le avec la coche.
 
-* Détails du fournisseur et de l'acheteur
-* Détails de la facture
-* Lignes de facture
-* Instructions de paiement
-* Informations fiscales et juridiques
+## Ce que DocBits lit
 
-### Éléments clés et mappage
+La configuration standard couvre les zones suivantes de la facture Peppol :
 
-**Informations sur le fournisseur :**
+| Zone | Élément UBL | Contenu |
+| --- | --- | --- |
+| Fournisseur | `cac:AccountingSupplierParty` | Adresse électronique (`cbc:EndpointID`), nom, numéro d’enregistrement légal (`cbc:CompanyID`), rue, ville et code postal |
+| Acheteur | `cac:AccountingCustomerParty` | Adresse électronique, nom, numéro d’enregistrement légal, rue, ville et code postal |
+| Détails de la facture | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Numéro de facture, date d’émission, date d’échéance et type de facture |
+| Lignes de facture | `cac:InvoiceLine` | Numéro de ligne, quantité facturée, montant de la ligne, description, nom de l’article, numéro d’article du fournisseur, prix unitaire et quantité de base |
+| Instructions de paiement | `cac:PaymentMeans` | Code du mode de paiement (`cbc:PaymentMeansCode`) et identifiant de paiement (`cbc:PaymentID`) |
+| Taxe | `cac:TaxTotal` | Montant total de la taxe et détails par sous-total de taxe (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID : Adresse électronique du fournisseur
-  * cbc:Name : Nom commercial du fournisseur
-  * cbc:CompanyID : Numéro d'enregistrement légal du fournisseur
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone : Détails de l'adresse du fournisseur
+La transformation associe chacun de ces éléments à une arborescence XML structurée, que les chemins d’extraction affectent ensuite aux champs et aux colonnes de tableau DocBits. La liste complète des éléments figure dans [Fichier de transformation et mappage](transformation-file-and-mapping.md).
 
-**Informations sur l'acheteur :**
+## Aperçu
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID : Adresse électronique de l'acheteur
-  * cbc:Name : Nom commercial de l'acheteur
-  * cbc:CompanyID : Numéro d'enregistrement légal de l'acheteur
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone : Détails de l'adresse de l'acheteur
-
-**Détails de la facture :**
-
-* cbc:ID : Numéro de facture
-* cbc:IssueDate : Date d'émission de la facture
-* cbc:DueDate : Date d'échéance de la facture
-* cbc:InvoiceTypeCode : Type de facture
-
-**Lignes de facture :**
-
-* cac:InvoiceLine
-  * cbc:ID : Numéro de ligne de facture
-  * cbc:InvoicedQuantity : Quantité facturée
-  * cbc:LineExtensionAmount : Montant de l'extension de ligne
-  * cbc:Description : Description du poste de facturation
-  * cac:Item
-    * cbc:Name : Nom de l'article
-    * cbc:SellerItemIdentification/cbc:ID : Numéro d'article du fournisseur
-  * cac:Price
-    * cbc:PriceAmount : Prix unitaire
-    * cbc:BaseQuantity : Quantité de base pour le prix
-
-**Instructions de paiement :**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode : Code pour identifier le mode de paiement
-  * cbc:PaymentID : Identifiant de paiement
-
-**Informations fiscales :**
-
-* cac:TaxTotal
-  * cbc:TaxAmount : Montant total de la taxe
-  * cac:TaxSubtotal : Détails pour chaque montant de taxe intermédiaire
-
-### Aperçu PDF pour la facture électronique
-
-Un document PDF est généré selon une mise en page standard avec les champs importés afin de fournir à l'utilisateur un aperçu à titre de référence. Une personnalisation plus poussée de la mise en page de l'aperçu PDF est possible mais nécessite un effort supplémentaire.
+DocBits génère un PDF à partir des champs importés avec une mise en page standard, afin que les utilisateurs disposent d’un document lisible à titre de référence. La mise en page est définie dans l’étape **Aperçu** du format et peut y être ajustée.

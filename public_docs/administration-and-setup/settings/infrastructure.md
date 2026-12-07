@@ -2,7 +2,7 @@
 
 Die Seite **Infrastructure** gibt Administratoren eine schreibgeschützte Übersicht darüber, wo jeder Teil der Plattform läuft (EU oder US), wie ein Dokument durch DocBits fließt und ob die Verarbeitung fehlerfrei läuft. Hier wird nichts konfiguriert; die einzigen Aktionen sind Links zu den Seiten, auf denen Sie etwas ändern (**Activate**, **Edit**), sowie die Schaltflächen **Refresh** oder **Retry**.
 
-> **Zugriff:** Infrastructure ist eine reine Administratorenseite. Öffnen Sie **Einstellungen → Organisation & Zugriff → Infrastructure**.
+> **Zugriff:** Infrastructure ist eine reine Administratorenseite. Öffnen Sie **Einstellungen → Organisation & Zugang → Infrastruktur**.
 
 Die Seite hat sechs Tabs. **Dokumentenfluss** öffnet standardmäßig. Jeder Tab lässt sich direkt über einen Link öffnen, sodass andere Einstellungsseiten Sie an die richtige Stelle schicken können.
 

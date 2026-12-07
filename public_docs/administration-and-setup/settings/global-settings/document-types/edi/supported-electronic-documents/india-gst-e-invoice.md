@@ -5,7 +5,7 @@ description: India GST E-Invoice electronic document support in DocBits
 # 🇮🇳 INDIA GST E-INVOICE
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [India](india.md). The documented adapter processes SignedInvoice XML. Do not assume that raw IRP JSON, a QR image or a PDF scan follows the same extraction path.
+**Before you rely on this format.** The documented adapter processes SignedInvoice XML. Do not assume that raw IRP JSON, a QR image or a PDF scan follows the same extraction path. Country overview: [India](india.md).
 {% endhint %}
 
 | Property             | Value                                              |
@@ -28,7 +28,11 @@ DocBits detects GST E-Invoice documents by the presence of `<SignedInvoice>` as 
 
 The taxpayer identifier is the **GSTIN** (Goods and Services Tax Identification Number), a 15-character alphanumeric code in the format `29AABCU9603R1ZM` (2-digit state code + 10-digit PAN + entity number + check digit). Dates use the `DD/MM/YYYY` format.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -36,11 +40,15 @@ The taxpayer identifier is the **GSTIN** (Goods and Services Tax Identification 
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="India GST E-Invoice preview in DocBits"><figcaption><p>Default DocBits preview for an India GST E-Invoice</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

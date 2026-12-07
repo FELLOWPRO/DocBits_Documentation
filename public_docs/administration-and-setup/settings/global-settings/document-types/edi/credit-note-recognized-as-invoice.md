@@ -4,14 +4,21 @@ description: "Zdiagnozuj i popraw typ dokumentu elektronicznych not kredytowych 
 
 # Elektroniczna nota kredytowa jest rozpoznawana jako faktura
 
-Elektroniczna nota kredytowa może być wyświetlana jako **Invoice**, mimo że jej oryginalny plik XML zawiera kod noty kredytowej. Zanim uznasz to za błąd produktu, sprawdź faktycznie używaną konfigurację. **TRANSFORMATION** specyficzna dla organizacji ma pierwszeństwo przed konfiguracją domyślną dla danego formatu eDoc. Stała taka jak `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` może więc nadpisać domyślną klasyfikację.
+Elektroniczna nota kredytowa może być wyświetlana jako **Faktura**, mimo że jej oryginalny plik XML zawiera kod noty kredytowej. Zanim uznasz to za błąd produktu, sprawdź faktycznie obowiązującą konfigurację. **TRANSFORMACJA** specyficzna dla organizacji ma pierwszeństwo przed konfiguracją domyślną dla danego formatu eDoc. Stała taka jak `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` może więc nadpisać domyślną klasyfikację.
 
+## Krótka odpowiedź
+
+1. **Przyczyna:** Kod typu w oryginalnym XML wskazuje notę kredytową (na przykład `381`), ale aktywna Transformacja Twojej organizacji zapisuje typ `Invoice` jako wartość stałą.
+2. **Gdzie:** **Ustawienia → Typy dokumentów → Faktura → E-dokument** (grupa **Przetwarzanie dokumentów**), format dotkniętego dokumentu, krok **Transformacja**.
+3. **Co zrobić:** Otwórz aktywną wersję, zmień warunek klasyfikacji w **wersji roboczej**, przetestuj ją na notze kredytowej i na fakturze, a dopiero potem aktywuj wersję roboczą. Szczegóły poniżej.
+
+Ta strona jest przeznaczona dla administratorów utrzymujących reguły E-Doc. Sekcje techniczne (kody typów, XPath, narzędzia MCP) są dla osoby edytującej reguły.
 
 ## Sprawdź klasyfikację elektronicznych not kredytowych
 
-Film pokazuje sprawdzenie w DocBits bez wprowadzania zmian, na przykładzie FACTURX 1.0.05 / ZUGFeRD 2.1. Mapowania i wersje mogą się różnić w Twojej organizacji. Zawsze sprawdzaj aktywną Transformation dla wykrytego formatu.
+Film pokazuje sprawdzenie w DocBits tylko do odczytu, na przykładzie FACTURX 1.0.05 / ZUGFeRD 2.1. Mapowania i wersje mogą się różnić w Twojej organizacji. Zawsze sprawdzaj aktywną Transformację dla wykrytego formatu. Interfejs użytkownika może wyglądać nieco inaczej niż na filmie; poniższe kroki odpowiadają aktualnej administracji E-Doc opisanej w [Dokumenty elektroniczne i konfiguracja EDI](README.md).
 
-Starszy przykład XSLT pokazany w filmie zawiera gałęzie dla kodów 381 i 389. Sprawdź w rzeczywistej Transformation, które kody zachowuje ta konkretna wersja; ogólna lista kodów nie dowodzi ich obsługi w każdym historycznym mapowaniu.
+Przykładowy arkusz stylów pokazany na filmie zawiera gałęzie dla kodów 381 i 389. Sprawdź w rzeczywistej Transformacji, które kody zachowuje Twoja wersja; ogólna lista kodów nie dowodzi ich obsługi w każdym historycznym mapowaniu.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_credit_note/v2/pl.mp4" %}
 
@@ -21,40 +28,35 @@ Starszy przykład XSLT pokazany w filmie zawiera gałęzie dla kodów 381 i 389.
 
 ## Sprawdź kod dokumentu
 
-Odczytaj kod typu w oryginalnym pliku XML, a nie tylko w pliku PDF lub tytule dokumentu. Jego położenie zależy od składni XML. CII używa `ExchangedDocument/TypeCode`; UBL używa `InvoiceTypeCode` lub `CreditNoteTypeCode`. Podczas sprawdzania wyrażenia XPath uwzględnij przestrzenie nazw XML.
+Odczytaj kod typu w oryginalnym pliku XML, a nie tylko w pliku PDF lub tytule dokumentu. Jego położenie zależy od składni XML. CII używa `ExchangedDocument/TypeCode`; UBL używa `InvoiceTypeCode` lub `CreditNoteTypeCode`. Podczas sprawdzania XPath uwzględnij przestrzenie nazw XML.
 
 | Kod | Znaczenie | Weryfikacja klasyfikacji |
 | --- | --- | --- |
-| `380` | Faktura handlowa | Invoice |
-| `381` | Nota kredytowa | Credit Note |
-| `261` | Nota kredytowa wystawiona w ramach samofakturowania | Credit Note w mapowaniu domyślnym (FACTURX/ZUGFeRD) |
-| `383` | Nota debetowa | Nie mapuj na Credit Note tylko dlatego, że dokument zmienia fakturę |
-| `384` | Faktura skorygowana | Nie mapuj na Credit Note tylko dlatego, że dokument koryguje fakturę |
+| `380` | Faktura handlowa | Faktura |
+| `381` | Nota kredytowa | Nota kredytowa |
+| `261` | Nota kredytowa wystawiona w ramach samofakturowania | Nota kredytowa w mapowaniu domyślnym (FACTURX/ZUGFeRD) |
+| `383` | Nota debetowa | Nie mapuj na Notę kredytową tylko dlatego, że dokument zmienia fakturę |
+| `384` | Faktura korygująca | Nie mapuj na Notę kredytową tylko dlatego, że dokument koryguje fakturę |
 
-Domyślne mapowanie not kredytowych FACTURX/ZUGFeRD obejmuje **381 i 261**. Wymaganie biznesowe, które wymienia tylko 381, nie oznacza, że 383 lub 384 są kodami not kredytowych. Każde planowane odstępstwo uzgodnij z osobą odpowiedzialną za integrację z systemem księgowym.
+Domyślne mapowanie not kredytowych FACTURX/ZUGFeRD obejmuje **381 i 261**. Wymaganie biznesowe, które wymienia tylko 381, nie oznacza, że 383 lub 384 są kodami not kredytowych. Każde zamierzone odstępstwo uzgodnij z osobą odpowiedzialną za integrację z systemem księgowym.
 
 ## Ustal, na którym etapie zmienia się wartość
 
-1. **Ustal faktyczny format.** Otwórz **Ustawienia → Typy dokumentów → Invoice → E-Doc**. Wybierz format wykryty dla danego dokumentu, na przykład **FACTURX**. Plik PDF ZUGFeRD może zawierać XML Factur-X; sprawdzanie reguł innego formatu nie wyjaśni sposobu przetwarzania tego dokumentu.
-2. **Sprawdź faktycznie używane źródło i wersję.** Sprawdź **TRANSFORMATION**. Lista rozróżnia **Default** i **Custom**. Otwórz regułę i zanotuj aktywną wersję oraz jej źródło. Nowsza wersja robocza nie musi być aktywna. Dla dokumentu historycznego ustal źródło i wersję użyte podczas tamtego przetwarzania; obecnie aktywna wersja może być inna. Porównaj niestandardowe źródło organizacji ze źródłem domyślnym; nie zakładaj, że używana jest konfiguracja domyślna.
+1. **Ustal faktyczny format.** Otwórz **Ustawienia → Typy dokumentów → Faktura → E-dokument**. Otwórz kraj i wybierz format wykryty dla danego dokumentu, na przykład **FACTURX** w sekcji Niemcy. Plik PDF ZUGFeRD może zawierać XML Factur-X; sprawdzanie reguł innego formatu nie wyjaśni przetwarzania tego dokumentu.
+2. **Sprawdź obowiązujące źródło i wersję.** Otwórz kartę **Transformacja**. Rozwijana lista wersji w nagłówku pokazuje wersje i ich status. Zanotuj aktywną wersję oraz jej źródło (domyślne lub specyficzne dla organizacji). Nowsza wersja robocza nie musi być aktywna. Dla dokumentu historycznego ustal źródło i wersję użyte podczas tamtego przetwarzania; obecnie aktywna wersja może być inna. Porównaj wersję organizacji z domyślną; nie zakładaj, że używana jest konfiguracja domyślna.
+3. **Sprawdź przekształcony XML.** Dla FACTURX/ZUGFeRD wyszukaj `INVOICE_TYPE` w obowiązującym XSLT. Jeśli oryginalny kod to 381, stały wynik `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` oznacza problem konfiguracji. Przetestuj proponowaną transformację i sprawdź jej wynik; oczekiwana wartość dla noty kredytowej to `Credit Note`. Zachowaj wszystkie pozostałe wymagane mapowania specyficzne dla organizacji.
+4. **Sprawdź ścieżki ekstrakcji.** Upewnij się, że pole DocBits o identyfikatorze `invoice_type` odczytuje właściwy węzeł klasyfikacji z **przekształconego XML**. FACTURX/ZUGFeRD często używa `INVOICE_TYPE`; XRechnung może zachować `TypeCode` (CII), `InvoiceTypeCode` lub `CreditNoteTypeCode` (UBL). Sprawdź obowiązujące źródło i wynik przed wyborem ścieżki. Po zmianie struktury XML ścieżki prowadzące do oryginalnego pliku mogą już być nieprawidłowe. Zapoznaj się z [przewodnikiem po ścieżkach ekstrakcji](edi/edi-extraction-paths-file-guide.md).
+5. **Sprawdź dalsze przetwarzanie.** Sprawdź skrypty, które mogą przypisywać `invoice_type`, a następnie porównaj zapisane pole, pulpit i dane eksportu. Sama poprawna transformacja nie dowodzi, że późniejszy skrypt zachowuje tę wartość. Wygenerowany **Podgląd** pokazuje prezentację; nie potwierdza zapisanej klasyfikacji.
 
-<figure><img src="../../../../../.gitbook/assets/edocs-rules-pl.png" alt="Reguły FACTURX w DocBits: Transformation, Preview i Extraction Paths ze statusem Default."><figcaption>Status wskazuje źródło każdej reguły. W tym przykładzie używane są reguły domyślne.</figcaption></figure>
-
-3. **Sprawdź przekształcony plik XML.** Dla FACTURX/ZUGFeRD wyszukaj `INVOICE_TYPE` w faktycznie używanym pliku XSLT. Jeśli oryginalny kod to 381, stały wynik `<INVOICE_TYPE>Invoice</INVOICE_TYPE>` oznacza problem konfiguracji. Przetestuj proponowaną transformację i sprawdź jej wynik; oczekiwana wartość dla noty kredytowej to `Credit Note`. Zachowaj wszystkie pozostałe wymagane mapowania specyficzne dla organizacji.
-4. **Sprawdź Extraction Paths.** Upewnij się, że pole DocBits o identyfikatorze `invoice_type` odczytuje właściwy węzeł klasyfikacji z **przekształconego pliku XML**. FACTURX/ZUGFeRD często używa `INVOICE_TYPE`; XRechnung może zachować `TypeCode` (CII), `InvoiceTypeCode` lub `CreditNoteTypeCode` (UBL). Sprawdź faktycznie używane źródło i wynik transformacji przed wyborem ścieżki. Po zmianie struktury XML ścieżki prowadzące do oryginalnego pliku mogą już być nieprawidłowe. Zapoznaj się z [przewodnikiem po Extraction Paths](edi/edi-extraction-paths-file-guide.md).
-5. **Sprawdź dalsze przetwarzanie.** Sprawdź skrypty, które mogą przypisywać wartość `invoice_type`, a następnie porównaj zapisane pole, pulpit i dane eksportu. Sama poprawna transformacja nie dowodzi, że późniejszy skrypt zachowuje tę wartość. Wygenerowany **Preview** pokazuje sposób prezentacji; nie potwierdza zapisanej klasyfikacji.
-
-<figure><img src="../../../../../.gitbook/assets/edocs-transformation-pl.png" alt="Źródło transformacji FACTURX w trybie tylko do odczytu w edytorze wersji DocBits."><figcaption>Sprawdź wybrane źródło i wersję przed utworzeniem lub aktywowaniem zmiany.</figcaption></figure>
-
-Pełna procedura MCP jest w [Konfigurowanie DocBits przez Claude lub Codex](../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md). `list_edoc_custom_attributes`, `get_edoc_attribute_source` i `list_edoc_attribute_versions` ustalają źródło i aktywną wartość. `preview_edoc_custom_xslt` testuje propozycję transformacji. `compare_edoc_extraction` porównuje tylko Extraction Paths i wymaga własnego atrybutu ścieżek ekstrakcji. `test_electronic_document` testuje aktywną konfigurację, nie nieaktywny szkic.
+**Opcjonalnie: z asystentem AI (MCP).** Jeśli Twój zespół używa DocBits z Claude lub Codex, całą kontrolę można wykonać narzędziami opisanymi w [Konfigurowanie DocBits przez Claude lub Codex](../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md). Pokazują one źródło i aktywną wersję reguły, podgląd proponowanej Transformacji oraz test aktualnie aktywnej konfiguracji (nie nieaktywnej wersji roboczej).
 
 ## Bezpiecznie popraw i aktywuj konfigurację
 
 1. Zanotuj aktualną aktywną wersję i zachowaj jej źródło, aby móc ją przywrócić.
-2. Utwórz **wersję roboczą** za pomocą ikony ołówka. Zmień warunek klasyfikacji lub ścieżkę ekstrakcji wskazaną podczas diagnozy. Nie zastępuj całej transformacji tylko po to, aby poprawić jedno pole.
-3. Wybierz wersję roboczą i zapisz ją przyciskiem **Save**. Zapisanie wersji roboczej **nie** powoduje jej aktywowania.
+2. Edytuj wersję z rozwijanej listy wersji. Edycja aktywnej lub już używanej wersji tworzy kopię **roboczą**. Zmień warunek klasyfikacji lub ścieżkę ekstrakcji wskazaną podczas diagnozy. Nie zastępuj całej transformacji tylko po to, aby poprawić jedno pole.
+3. Zapisz wersję roboczą (**Ctrl + S**). Zapisanie wersji roboczej **nie** powoduje jej aktywowania.
 4. Przetestuj wersję roboczą w organizacji deweloperskiej lub testowej na reprezentatywnych dokumentach: kody 380 i 381. Dodaj 261, 383 i 384, jeśli wykryty format i proces je obsługują. Sprawdź klasyfikację, kwoty i inne pola niestandardowe. Porównaj wyniki z aktywną wersją.
-5. Po pomyślnym zakończeniu kontroli użyj **znacznika wyboru** przy wersji roboczej, aby ją aktywować. Upewnij się, że właściwa wersja ma teraz status **Active**. W MCP aktywację wykonuje `activate_edoc_attribute_version`; jest to osobna zmiana, niezależna od próby.
+5. Po pomyślnym zakończeniu kontroli aktywuj wersję roboczą z rozwijanej listy wersji. Upewnij się, że właściwa wersja ma teraz status **Active**. Aktywacja jest osobnym krokiem, niezależnym od zapisu lub testu wersji roboczej.
 6. Przetwórz nowy dokument testowy. Sprawdź zapisane `invoice_type`, pulpit, kwoty i eksport do **Infor ERP / SAP** lub innego systemu docelowego. Zachowaj poprzednią wersję, aby w razie potrzeby móc ją przywrócić.
 
 {% hint style="warning" %}
@@ -63,8 +65,6 @@ Nie przywracaj domyślnych reguł organizacji bez porównania i zachowania wymag
 
 ## Sprawdź znak kwot oddzielnie
 
-Klasyfikacja i znak kwot wymagają powiązanych kontroli. Ustawienie [Set Negative Sign for Credit Notes](../../../document-processing/module/set-negative-sign-for-credit-notes.md) jest domyślnie włączone, ale można je wyłączyć. Gdy jest włączone, kwoty not kredytowych są zapisywane jako wartości ujemne. Sprawdź rzeczywiste ustawienie organizacji i konwencję znaków w systemie odbierającym dane; nie określaj typu dokumentu wyłącznie na podstawie znaku kwoty.
+Klasyfikacja i znak kwot to powiązane kontrole. Ustawienie [Ustaw znak ujemny dla not kredytowych](../../../document-processing/module/set-negative-sign-for-credit-notes.md) jest domyślnie włączone, ale można je wyłączyć. Gdy jest włączone, kwoty not kredytowych są zapisywane jako wartości ujemne. Sprawdź rzeczywiste ustawienie organizacji i konwencję znaków w systemie odbierającym dane; nie określaj typu dokumentu wyłącznie na podstawie znaku kwoty.
 
 Jeśli wynik pozostaje nieprawidłowy mimo zweryfikowania aktywnego źródła, zachowaj dla pomocy technicznej oryginalny plik XML, wykryty format, identyfikatory wersji, przekształcony wynik, mapowanie ekstrakcji oraz wszelkie zmiany wprowadzane przez późniejsze skrypty. Informacje te pozwolą ustalić, czy rozbieżność wynika z konfiguracji, czy wymaga dalszego zbadania produktu.
-
-<!-- Internal evidence: TRL-72. The organization-specific constant is a likely cause; later scripts/effective historical versions were not conclusively excluded. -->

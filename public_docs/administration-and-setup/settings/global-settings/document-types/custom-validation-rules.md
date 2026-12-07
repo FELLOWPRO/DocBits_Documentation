@@ -16,6 +16,8 @@ Gdy kontrola się nie powiedzie, DocBits oznacza pole lub komórkę na **ekranie
 
 Reguły są definiowane dla każdego **typu dokumentu** i działają na każdym dokumencie tego typu: podczas przetwarzania i przy każdym zapisie dokumentu.
 
+Każdy, kto może otworzyć ustawienia, może czytać reguły i je testować. Tworzenie, edytowanie, aktywowanie, importowanie i usuwanie reguł wymaga **administratora organizacji**; inni użytkownicy otrzymują błąd „organization administrator required”.
+
 ### Problemy, które rozwiązują
 
 | Wymaganie biznesowe | Bez reguł niestandardowych | Z regułą niestandardową |
@@ -44,7 +46,7 @@ Od tej chwili karta typu dokumentu pokazuje także link **Validation Rules**.
 <figure><img src="../../../../.gitbook/assets/validation-cvr-card-links.png" alt="Karta typu dokumentu z linkiem Reguły walidacji"><figcaption><p>Linki na karcie typu dokumentu</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Przełącznik zastępuje wbudowane kontrole kwot.** Gdy niestandardowe reguły walidacji są włączone dla typu dokumentu, zakodowane na stałe kontrole „kwota całkowita = kwota netto + kwota podatku” oraz kontrole kwot i rabatów pozycji **nie są** dla niego uruchamiane; ich miejsce zajmują konfigurowalne reguły. Przed włączeniem odtwórz potrzebne kontrole jako reguły (zobacz [przepisy](#przepisy)). Wyłączenie przełącznika przywraca wbudowane kontrole. Wszystkie pozostałe walidacje pól (pola wymagane, formaty, dane podstawowe) nadal działają.
+**Przełącznik zmienia sposób działania kontroli kwot.** Gdy niestandardowe reguły walidacji są włączone dla typu dokumentu, kontrole kwot są wykonywane przez reguły: kontrola sum („kwota całkowita = kwota netto + kwota podatku”) wraca jako **aktywna domyślna reguła systemowa** (`totals_sum_check_us` / `totals_sum_check_eu`), więc nie musisz jej odtwarzać. Kontrole kwot i rabatów pozycji (`line_total_math*`) są domyślnymi regułami systemowymi, które są domyślnie **nieaktywne**; jeśli na nich polegasz, aktywuj tę, która pasuje do Twoich dokumentów. Zobacz [Katalog domyślnych reguł systemowych](custom-validation-rules.md#katalog-domyslnych-regul-systemowych). Wszystkie pozostałe walidacje pól (pola wymagane, formaty, dane podstawowe) nadal działają.
 {% endhint %}
 
 ## Lista reguł
@@ -53,7 +55,9 @@ Od tej chwili karta typu dokumentu pokazuje także link **Validation Rules**.
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-pl.png" alt="Zarządzanie regułami walidacji z ukrytymi skonfigurowanymi nazwami. Błędna etykieta Chodnikowiec oznacza pole nagłówka, a Zwyczaj regułę niestandardową. Względne daty pozostają w języku niemieckim."><figcaption><p>Zarządzanie regułami walidacji z ukrytymi skonfigurowanymi nazwami. Błędna etykieta Chodnikowiec oznacza pole nagłówka, a Zwyczaj regułę niestandardową. Względne daty pozostają w języku niemieckim.</p></figcaption></figure>
 
-Każda karta pokazuje nazwę i opis reguły oraz plakietki jej **poziomu** (Header / Line / Table), **ważności** (Error / Warning), **pola**, do którego przypisany jest błąd, oraz jej **źródła**. Użyj przełącznika po prawej stronie, aby aktywować lub dezaktywować regułę, oraz menu **⋮**, aby ją edytować, zduplikować lub usunąć. Listę można filtrować według poziomu (**Wszystkie / Header / Line / Table**) i stanu (**Wszystkie / Aktywne / Nieaktywne**) lub przeszukiwać.
+Każda karta pokazuje nazwę i opis reguły oraz plakietki jej **poziomu** (Header / Line / Table / Field group), **ważności** (Error / Warning), **pola**, do którego przypisany jest błąd, oraz jej **źródła**. Użyj przełącznika po prawej stronie, aby aktywować lub dezaktywować regułę, oraz menu **⋮**, aby ją edytować, zduplikować, wyeksportować lub usunąć. Listę można filtrować według poziomu (**Wszystkie / Header / Line / Table / Field group**) i stanu (**Wszystkie / Aktywne / Nieaktywne**) lub przeszukiwać. Każda karta pokazuje też, kto ostatnio zmienił regułę i kiedy. Przełącznik zapisuje się natychmiast.
+
+Pasek narzędzi zawiera przyciski **Import** i **Export**. Eksport zapisuje reguły typu dokumentu do pliku; import wczytuje taki plik do tego samego lub innego typu dokumentu albo innej organizacji. Menu **⋮** reguły oferuje także **Export** dla tej jednej reguły. Zaimportowane reguły sprawdź przyciskiem **Test rule**, zanim na nich zaczniesz polegać.
 
 ### Reguły systemowe, dostosowane i niestandardowe
 
@@ -65,9 +69,22 @@ Każda karta pokazuje nazwę i opis reguły oraz plakietki jej **poziomu** (Head
 
 Zmiany reguł systemowych nigdy nie wpływają na inne organizacje.
 
+### Katalog domyślnych reguł systemowych
+
+DocBits dostarcza te domyślne reguły systemowe dla typu dokumentu Faktura (kilka z nich jest dostępnych także dla innych typów dokumentów, takich jak noty kredytowe). Włącz te, których potrzebujesz; Aktywna oznacza, że reguła działa bez żadnej akcji z Twojej strony.
+
+| Klucz reguły | Sprawdza | Stan domyślny |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Kwota całkowita = kwota netto + kwota podatku (tolerancja 0.05 / 0.10; pomijana dla dokumentów elektronicznych) | **Aktywna** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Suma pozycji = ilość × cena jednostkowa, z wariantami rabatu | Nieaktywna |
+| `lines_sum_matches_net` | Pozycje sumują się do kwoty netto (Ostrzeżenie) | Nieaktywna |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Format niemieckiego numeru VAT, format IBAN SEPA, dozwolone niemieckie stawki podatku | Nieaktywna |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Wiarygodność dat | Nieaktywna |
+| `line_quantity_positive` | Ilość powyżej zera w pozycjach | Nieaktywna |
+
 ## Tworzenie reguły
 
-Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdują się w prawym górnym rogu.
+Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdują się w prawym górnym rogu. **Save** zapisuje regułę i od razu ją aktywuje; jeśli nie ma jeszcze działać, wyłącz ją na liście.
 
 ### Krok 1 — Nazwa i zakres
 
@@ -82,6 +99,7 @@ Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdu
 | **Opis** | Opcjonalne wyjaśnienie dla innych administratorów. |
 | **Nazwa tabeli** | *Tylko wiersz tabeli.* Tabela, której wiersze są sprawdzane, na przykład `INVOICE_TABLE`. |
 | **Przypisz błąd do pola / kolumny** | Pole (a dla wierszy tabeli — kolumna), które pokazuje błąd na ekranie walidacji. |
+| **Log execution** | Zapisuje jeden wpis dziennika na każdą ocenę, wraz z informacją, dlaczego reguła miała zastosowanie lub nie. Zobacz [Dzienniki wykonania reguł](rule-execution-logs.md). |
 
 #### Poziomy reguł
 
@@ -90,6 +108,9 @@ Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdu
 | **Pole nagłówka** | raz na dokument | polu nagłówka | `header.*`, `doc.*` | „Numer identyfikacji podatkowej dostawcy jest wymagany dla niemieckich faktur” |
 | **Wiersz tabeli** | raz dla każdego wiersza wybranej tabeli | komórce wiersza, który nie przeszedł kontroli | `row.*` (bieżący wiersz), `header.*`, `doc.*` | „Ilość musi być większa od zera” |
 | **Cała tabela** | raz na dokument, patrząc na wszystkie wiersze razem | polu nagłówka | sumy po wierszach (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | „Kwoty netto pozycji muszą sumować się do kwoty netto” |
+| **Grupa pól** | raz dla każdej instancji grupy pól | instancji grupy pól | pola grupy (`group.*`), `header.*`, `doc.*` | kontrola, która dotyczy każdej instancji powtarzanej grupy pól |
+
+Reguły **Cała tabela** oferują wyłącznie kontrolę **Formuła**; pozostałe kontrole nie są na tym poziomie dostępne. W regule **Grupa pól** krok 1 pokazuje selektor **Field group** (reguła jest wyświetlana z plakietką *Field group · nazwa*).
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Krok 1 dla reguły wiersza tabeli"><figcaption><p>Reguła wiersza tabeli: tabela i kolumna, która pokazuje błąd</p></figcaption></figure>
 
@@ -222,7 +243,7 @@ Przetestuj każdą nową regułę na co najmniej jednym dokumencie, który powin
 * **Podczas przetwarzania**, razem z innymi walidacjami, po ekstrakcji i regułach transformacji.
 * **Przy każdym zapisie** dokumentu na ekranie walidacji.
 * **Po zmianie reguły** istniejące dokumenty **nie** są sprawdzane ponownie jednocześnie. Każdy dokument jest sprawdzany ponownie z nowymi regułami przy następnym zapisie lub ponownym przetworzeniu. Dokumenty już wyeksportowane nie są objęte zmianą.
-* Reguły są uruchamiane w kolejności priorytetu (potem według klucza). Pole pokazuje **jeden** błąd: jeśli dwie reguły nie przechodzą dla tego samego pola, wygrywa pierwsza; kolejne reguły jej nie nadpisują.
+* Reguły o ważności Error są uruchamiane przed regułami o ważności Warning; w obrębie każdej grupy kolejność wyznacza klucz reguły. Nie ma ustawienia priorytetu. Pole pokazuje **jeden** błąd: jeśli dwie reguły nie przechodzą dla tego samego pola, wygrywa pierwsza; kolejne reguły jej nie nadpisują.
 * Ostrzeżenia są zbierane osobno i nigdy nie ukrywają błędu: pole, które nie przechodzi także reguły twardej, pokazuje wyłącznie błąd i nie ma tam czego potwierdzać.
 * Jeśli reguły nie da się ocenić — na przykład z powodu dzielenia przez zero w formule — jest pomijana. Uszkodzona reguła nigdy nie oznacza dokumentu omyłkowo jako nieprawidłowego.
 
@@ -240,15 +261,9 @@ Przycisk **Uznawać** jest dostępny dla pól nagłówka.
 
 ## Dzienniki <a id="logs"></a>
 
-Każda reguła może zapisywać swoje oceny. Otwórz stronę **Rejestry wykonywania reguł** danego typu dokumentu: nagłówek podaje typ dokumentu, a ikona odświeżania ładuje listę ponownie.
+Włącz **Log execution** w regule, aby zapisywać jej oceny. Opcja jest domyślnie wyłączona. Każda ocena pojawia się wtedy w **Document Types → (typ dokumentu) → Logs**, z wynikiem (**passed**, **failed** lub **skipped**), dokumentem i śladem warunku, który wyjaśnia dlaczego. Ta sama strona pokazuje też dzienniki reguł transformacji i wyboru układu.
 
-**Znajdź według** określa, czego szukasz (domyślnie **Rule key**), a wartość wpisujesz w polu obok. Przy szukaniu po dokumencie **Typ reguły** jest wymagany. Zawęź wynik za pomocą **Wynik**, **Wykonany**, **Od daty** i **Do tej pory**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-pl.png" alt="Rejestry wykonywania reguł"><figcaption><p>Strona rejestrów wykonywania reguł: u góry filtry, poniżej jeden wiersz na ocenę. Dopóki nie wyszukasz, tabela podpowiada, co wpisać.</p></figcaption></figure>
-
-Otwórz wpis, aby zobaczyć szczegóły, w tym **ślad warunku**: każdy wiersz *Applies when* z wartością oczekiwaną, rzeczywistą wartością dokumentu i informacją, czy warunek został spełniony. Zobacz [Odczyt śladu warunku w logach](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
-
-Ta sama strona pokazuje też logi reguł transformacji i wyboru układu.
+Wyszukuj według klucza reguły, identyfikatora reguły lub dokumentu i zawężaj listę według typu reguły, wyniku, tego, czy reguła została wykonana, oraz zakresu dat. Filtry, kolumny, szczegóły wpisu i uwagi o rozroście tabeli opisuje strona [Dzienniki wykonania reguł](rule-execution-logs.md). Gdy skończysz analizować regułę, wyłącz **Log execution**.
 
 ## Przepisy
 
@@ -257,10 +272,10 @@ Skopiuj te reguły jako punkt wyjścia. Klucze pól i kolumn pochodzą ze standa
 **1. Numer identyfikacji podatkowej dostawcy dla niemieckich faktur powyżej 250 EUR**
 Header field · Error · przypisz do *Supplier Tax ID* · Dotyczy, gdy **Wszystko**: *Document Origin* is *Deutsch*, *Total Amount* greater than *250* · Kontrola **Obowiązkowe** · Komunikat „Brak numeru identyfikacji podatkowej dostawcy. Niemieckie faktury powyżej 250 EUR muszą go zawierać.” · Kod `REQUIRED_CONDITIONAL`.
 
-**2. Sumy nagłówka się zgadzają** (zastępuje wbudowaną kontrolę)
+**2. Sumy nagłówka się zgadzają** (ostrzejszy wariant aktywnej reguły systemowej `totals_sum_check_*`)
 Header field · Error · przypisz do *Total Amount* · zawsze · **Formuła** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerancja `0.01` · Komunikat „Suma {actual} nie jest równa kwocie netto plus podatek ({expected}).”
 
-**3. Pozycje sumują się do kwoty netto** (zastępuje wbudowaną kontrolę)
+**3. Pozycje sumują się do kwoty netto** (podobna do nieaktywnej reguły systemowej `lines_sum_matches_net`)
 Whole table · Error · przypisz do *Total Net Amount* · zawsze · **Formuła** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerancja `0.05` · Komunikat „Kwoty netto pozycji sumują się do {actual}, ale kwota netto faktury wynosi {expected}.” · Kod `LINES_HEADER_MISMATCH`.
 
 **4. Ilość musi być dodatnia na pozycjach towarowych**
@@ -286,7 +301,7 @@ Header field · Error · *Purchase Order* · Dotyczy, gdy *Total Amount* greater
 
 ## Dobre praktyki
 
-* **Zacznij od ostrzeżenia.** Zapisz nową regułę z ważnością **Ostrzeżenie**, obserwuj ją przez kilka dni (Test rule, logi), a następnie zmień na **Błąd**. Użytkownicy nie muszą poprawiać wartości, ale są zatrzymywani, dopóki nie potwierdzą każdego wystąpienia.
+* **Zacznij od ostrzeżenia.** Ponieważ zapis aktywuje regułę natychmiast, wybierz dla nowej reguły ważność **Ostrzeżenie**, obserwuj ją przez kilka dni (Test rule, logi), a następnie zmień na **Błąd**. Użytkownicy nie muszą poprawiać wartości, ale są zatrzymywani, dopóki nie potwierdzą każdego wystąpienia.
 * **Jedna reguła, jeden komunikat.** Kilka małych reguł z jasnymi komunikatami jest łatwiejszych do zrozumienia niż jedna duża formuła.
 * **Używaj Dotyczy, gdy zamiast kopii.** Jedna reguła z warunkiem jest lepsza niż pięć kopii dla pięciu dostawców.
 * **Bądź tolerancyjny przy kwotach.** Zawsze nadawaj formułom kwotowym tolerancję.
@@ -298,10 +313,10 @@ Header field · Error · *Purchase Order* · Dotyczy, gdy *Total Amount* greater
 | --- | --- |
 | Reguła nigdy nie zgłasza błędu | Czy funkcja jest włączona dla typu dokumentu, a reguła jest **aktywna**? Uruchom **Test rule** na dokumencie: „skipped” oznacza, że *Dotyczy, gdy* było fałszywe. |
 | Puste pole nie jest zgłaszane | Tylko **Obowiązkowe** zgłasza puste wartości. Dodaj regułę Required. |
-| Wbudowane kontrole sum zniknęły | Oczekiwane, gdy reguły niestandardowe są włączone. Odtwórz je jako reguły Formula (przepisy 2 i 3). |
+| Kontrole kwot pozycji nie działają | Reguły systemowe `line_total_math*` są domyślnie nieaktywne. Aktywuj tę, która pasuje, lub utwórz regułę Formula (przepis 5). Kontrola sum jest aktywną regułą systemową. |
 | Zmieniona reguła nie wpływa na dokument | Dokumenty są sprawdzane ponownie przy następnym zapisie. Zapisz lub przetwórz dokument ponownie. |
 | Pattern pasuje do wartości, do których nie powinien | Wzorce przeszukują wnętrze wartości. Zakotwicz za pomocą `^` i `$`. |
-| Dla pola wyświetlany jest tylko jeden z dwóch błędów | Pole pokazuje tylko pierwszą regułę, która nie przeszła. Dostosuj priorytety lub przypisz jedną z reguł do innego pola. |
+| Dla pola wyświetlany jest tylko jeden z dwóch błędów | Pole pokazuje tylko pierwszą regułę, która nie przeszła (błędy przed ostrzeżeniami). Przypisz jedną z reguł do innego pola lub połącz je w jedną regułę. |
 | Brakuje kolumn tabeli w *Dotyczy, gdy* | Są dostępne tylko na poziomie **Wiersz tabeli**. |
 | Reguły systemowej nie można zmienić | Kliknij **Customize**, aby utworzyć własną kopię. |
 

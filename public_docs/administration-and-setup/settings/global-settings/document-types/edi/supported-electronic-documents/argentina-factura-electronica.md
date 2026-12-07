@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych ARGENTINA FACTURA ELECTRONICA 
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Argentyna](argentina.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Zweryfikuj faktycznie używane mapowanie i przetestuj rzeczywisty przykład noty kredytowej.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Argentyna](argentina.md). Wpis klasyfikacji not kredytowych istnieje, ale nie ma dedykowanego pakietu ekstrakcji. Zweryfikuj obowiązujące mapowanie i przetestuj na rzeczywistym przykładzie noty kredytowej.
 {% endhint %}
 
 | Właściwość           | Wartość                                                                 |
@@ -18,7 +18,7 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 | **Standard**         | Argentina Factura Electrónica (typy comprobante AFIP inne niż Factura A) |
 | **Ustawienia regionalne** | `es_AR`                                                            |
 
-ARGENTINA FACTURA ELECTRONICA obejmuje szerszy zestaw argentyńskich dokumentów elektronicznych AFIP poza Factura A (typ 001). Należą do nich inne typy comprobante, takie jak Factura B (typ 006), Factura C (typ 011), Nota de Crédito (typ 003) i inne warianty. DocBits automatycznie rozpoznaje typ dokumentu na podstawie `<tipoComprobante>` i stosuje odpowiednią ekstrakcję.
+ARGENTINA FACTURA ELECTRONICA obejmuje szerszy zestaw argentyńskich dokumentów elektronicznych AFIP poza Factura A (typ 001), którą obsługuje [ARGENTINA AFIP](argentina-afip.md). Należą do nich inne typy comprobante, takie jak Factura B (typ 006), Factura C (typ 011), Nota de Crédito (typ 003) i inne warianty. DocBits automatycznie rozpoznaje typ dokumentu na podstawie `<tipoComprobante>` i stosuje odpowiednią ekstrakcję.
 
 ## Status obsługi
 

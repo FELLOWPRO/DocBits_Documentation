@@ -1,78 +1,34 @@
 # Przewodnik po pliku transformacji EDI
 
-## 1. Przegląd
+Konfiguracja **TRANSFORMATION** konwertuje dane wejściowe EDI na ustrukturyzowany XML używany przez DocBits. Jest to arkusz stylów **XSLT**. Ten przewodnik jest przeznaczony dla osób utrzymujących format dokumentu elektronicznego; do zweryfikowania zmiany potrzebny jest reprezentatywny dokument EDI.
 
-**Plik transformacji** definiuje, w jaki sposób strukturalny XML—utworzony za pomocą **Pliku deskryptora struktury**—jest konwertowany na niestandardowy format XML, który odpowiada wymaganiom dotyczącym konkretnego typu dokumentu lub formularza w Twojej organizacji.
+## Otwieranie transformacji
 
-Ta transformacja jest wykonywana za pomocą **XSLT (Extensible Stylesheet Language Transformations)**, które można tworzyć i utrzymywać za pomocą **Edytora XSLT** w interfejsie DocBits.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i otwórz **E-dokument** dla typu dokumentu, który chcesz skonfigurować.
+2. Rozwiń format **EDI**. Jego kroki są pokazane jako karty potoku. Wybierz kartę **Transformacja** (typ XSLT). Zrzuty ekranu pokazują typ dokumentu **Zamówienie zakupu**; kroki są takie same dla innych typów dokumentów.
 
-## 2. Cel i Funkcja
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pl.png" alt="Lista formatu EDI z TRANSFORMATION XSLT nad PREVIEW i EXTRACTION PATHS"><figcaption>Wybierz krok Transformacja formatu EDI.</figcaption></figure>
 
-* Przekształca **pośredni XML** (wyjście z deskryptora struktury) w **ostateczny XML** zgodny z schematem dokumentu.
-* Umożliwia elastyczność w dostosowywaniu się do różnych formatów partnerów EDI i wewnętrznych wymagań systemowych.
-* Tworzony za pomocą **reguł XSLT**, które pozwalają zdefiniować odwzorowania, formatowanie wartości, logikę warunkową i strukturę.
+## Odczyt arkusza stylów i wersji
 
-## 3. Dostęp i Podstawowe Edycje
+Nagłówek pokazuje format i rozwijaną listę z jego wersjami; **Active** oznacza wersję aktualnie używaną. Arkusz stylów pojawia się w edytorze. Pokazany przykład używa `xsl:value-of` do kopiowania wartości, takich jak numer zamówienia (`//BEG/BEG03`) i data zamówienia, z danych wejściowych EDI do struktury XML `PURCHASE_ORDER`, z jednym `ORDER_LINE` na każdą pozycję `PO1`. Transformacja faktury działa tak samo, ale tworzy strukturę faktury. Twój dokument może używać innych ścieżek EDI. **Format** porządkuje źródło do czytania; nie aktywuje wersji. Jeśli edytujesz krok domyślny (Default), DocBits najpierw tworzy własną kopię dla Twojej organizacji.
 
-#### Dostęp do pliku
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-pl.png" alt="Edytor TRANSFORMATION XSLT pokazujący aktywną wersję i mapowanie zamówienia zakupu"><figcaption>Aktywna transformacja EDI zamówienia zakupu.</figcaption></figure>
 
-1.  Przejdź do **Ustawienia → Typ Dokumentu** → \[Twój Dokument (np. _Zamówienie Zakupu_)] → **E-Dok.**
+**Edit** (lub ołówek na liście wersji) tworzy **wersję roboczą** do zmian. Przejrzyj i przetestuj wersję roboczą, zanim aktywujesz ją jej znacznikiem wyboru na liście. Aktywowana wersja zastępuje poprzednio aktywną. Ikona kosza usuwa niepotrzebną wersję roboczą; jest oferowana tylko dla nieaktywnych wersji roboczych, gdy istnieje więcej niż jedna wersja.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F1yCRagLzRFmy2hPRDDc1%252Fimage.png%3Falt%3Dmedia%26token%3D020874a9-1eae-4965-9dd2-c23461fc5884\&width=768\&dpr=4\&quality=100\&sign=5e53a730\&sv=2)
-2. W zakładce **E-Dok** wybierz swój format (np. **EDI**).
-3.  Kliknij **Transformacja**, aby wyświetlić lub edytować.
+## Testowanie przed aktywacją
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FZtaE4dZT9E1exWMZ5FCI%252Fimage.png%3Falt%3Dmedia%26token%3D787868b4-47b4-455e-9a26-112f692b91f3\&width=768\&dpr=4\&quality=100\&sign=460124f1\&sv=2)
+Wybierz **Dokument przykładowy**, czyli jeden z najnowszych dokumentów tego formatu albo wklejony identyfikator lub adres URL dokumentu, i kliknij **Uruchom wszystkie kroki**. Porównaj zwrócony wynik z oryginalnym dokumentem i oczekiwanymi polami XML.
 
-#### Zarządzanie Wersjami Roboczymi
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-panel-en.png" alt="Starszy widok panelu testowego transformacji z polem Document ID i przyciskiem Test"><figcaption>Przetestuj wybraną transformację na reprezentatywnym dokumencie EDI (starszy widok, zrzut ekranu w języku angielskim).</figcaption></figure>
 
-* **Utwórz Wersję Roboczą**: Kliknij ikonę ✏️ ołówka.
-* **Usuń Wersje Robocze**: Użyj ikony 🗑️ kosza, aby usunąć nieużywane wersje robocze.
-* **Aktywuj Zmiany**: Kliknij ikonę ✅ zaznaczenia, aby opublikować wersję.
-  * **Uwaga**: Aktywowanie nowej wersji spowoduje **automatyczne dezaktywowanie** poprzedniej.
+Po transformacji DocBits używa [ścieżek ekstrakcji](edi-extraction-paths-file-guide.md) do mapowania wartości XML na pola. [Plik Preview](edi-preview-file-guide.md) określa czytelny sposób wyświetlania. Omówienie krok po kroku znajdziesz w [przewodniku wideo EDI](edi-videos.md).
 
-## 4. Edytor XSLT
+## Typ dokumentu i aktywacja
 
-Plik transformacji jest edytowany za pomocą wbudowanego **Edytora XSLT**, który obsługuje podświetlanie składni i walidację.
+* Plik specyficzny dla organizacji (Custom) ma pierwszeństwo przed domyślnym (Default) dla wykrytego formatu dokumentu elektronicznego.
+* Sprawdź, który węzeł przekształconego XML dostarcza typ dokumentu (`invoice_type`); ścieżka zależy od formatu. Wygenerowany Podgląd nie dowodzi zapisanego typu dokumentu.
+* **Zapisz** zapisuje wersję roboczą; po testach aktywuj ją znacznikiem wyboru. Zapis jest wyłączony, dopóki XSLT nie jest poprawnie sformułowanym XML.
 
-* Dodaj szablony do mapowania określonych ścieżek z wejściowego XML na pożądaną strukturę.
-* Użyj logiki warunkowej (np. `<xsl:if>`, `<xsl:choose>`) do obsługi opcjonalnych lub zmiennych formatów danych.
-* Stosuj funkcje formatowania według potrzeb (np. manipulacja łańcuchami, formatowanie dat).
-
-## 5. Funkcja Podglądu (Podgląd Przekształconego XML)
-
-**Funkcja Podglądu** pozwala na testowanie i podgląd, w jaki sposób przetwarzany jest przesłany plik EDI za pomocą bieżącego **Pliku transformacji**.
-
-#### Użycie
-
-* Prześlij plik EDI za pomocą standardowego przepływu przesyłania.
-* Skopiuj **ID Dokumentu** przesłanego pliku.
-* Przejdź do interfejsu **Pliku transformacji**.
-*   Otwórz **Funkcję Podglądu**.\
-
-
-    <div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=36ce2b93&#x26;sv=2" alt="" width="375"></div>
-* Wprowadź **ID Dokumentu** do pola i naciśnij **Test**.
-* Wyświetli się przetworzony **wynikowy XML**.
-
-Jest to szczególnie przydatne do debugowania odwzorowań XSLT i zapewnienia, że ostateczna struktura XML spełnia wymagania formatu.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FWbwwmXgp6nRPIb1zBpgj%252Fimage.png%3Falt%3Dmedia%26token%3Dab5766f1-45bf-484e-9aa4-ab3059705591\&width=768\&dpr=4\&quality=100\&sign=46905864\&sv=2)
-
-## 6. Przewodnik Wideo
-
-Przewodnik wideo dla tego typu pliku jest dostępny na [Stronie z Filmami.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Użyj go, aby śledzić konfigurację, edycję i podgląd.
-
-## Faktycznie używane reguły i aktywacja
-
-Reguły specyficzne dla organizacji mają pierwszeństwo przed regułami domyślnymi dla wykrytego formatu eDoc. Sprawdź aktywną TRANSFORMATION i sprawdź, który węzeł dostarcza invoice_type w przekształconym pliku XML; ścieżka zależy od formatu. Save zapisuje wersję roboczą; po testach użyj znacznika wyboru, aby ją aktywować. Wygenerowany Preview nie potwierdza zapisanego typu dokumentu. [Przewodnik rozwiązywania problemów z klasyfikacją](../credit-note-recognized-as-invoice.md) opisuje kody 381/261, późniejsze skrypty i środki ostrożności przy ponownym przetwarzaniu.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pl.png" alt="Istniejący format EDI z czterema skonfigurowanymi atrybutami."><figcaption><p>Istniejący format EDI z czterema skonfigurowanymi atrybutami.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-pl.png" alt="Aktywny atrybut TRANSFORMATION: kod źródłowy XSLT do transformacji pośredniego XML."><figcaption><p>Aktywny atrybut TRANSFORMATION: kod źródłowy XSLT do transformacji pośredniego XML.</p></figcaption></figure>
-
-
-Widoki przedstawiają istniejącą konfigurację i wersję. Ustawienia różnią się w zależności od typu dokumentu i formatu. Sprawdź zmiany w wersji roboczej przed aktywacją.
-
-Ilustracje przedstawiają polskie karty etapów oraz aktywną wersję konfiguracji w trybie tylko do odczytu. W pokazanej wersji interfejsu przycisk podglądu ma błędny podpis „Zapowiedź”; odpowiada on funkcji podglądu, oznaczonej w karcie jako „Podgląd”. Techniczne nagłówki edytora, identyfikatory atrybutów i kod konfiguracji pozostają w oryginalnej postaci.
+Informacje o notach kredytowych wyświetlanych jako faktury (kody typów 381/261) znajdziesz w [przewodniku rozwiązywania problemów z klasyfikacją](../credit-note-recognized-as-invoice.md).

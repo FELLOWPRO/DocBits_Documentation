@@ -22,6 +22,8 @@ AUNZ PINT to australijska/nowozelandzka implementacja międzynarodowego modelu f
 
 ## Status wsparcia
 
+Stan na dzień kontroli konfiguracji z października 2026.
+
 | Komponent | Status |
 |-----------|--------|
 | Podgląd | ✅ Obsługiwany |

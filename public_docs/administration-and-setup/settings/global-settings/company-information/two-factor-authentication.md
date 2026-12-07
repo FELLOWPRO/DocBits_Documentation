@@ -6,17 +6,23 @@ Jako administrator organizacji możesz **wymagać od każdego członka używania
 
 Logowania przez pojedyncze logowanie (SSO) — Google, Microsoft, SAML — są **wyłączone**: ich dostawca tożsamości egzekwuje już własne MFA, więc wymóg dotyczy tylko logowań hasłem.
 
-To ustawienie znajduje się w **Settings → Organization & Access → Company Information → Uwierzytelnianie dwuskładnikowe** i jest dostępne tylko dla administratorów organizacji.
+To ustawienie znajduje się w **Ustawienia → Organizacja i dostęp → Informacje o firmie → Uwierzytelnianie dwuskładnikowe** i jest dostępne tylko dla administratorów organizacji. Dotyczy członków, którzy logują się hasłem; członków logujących się przez SSO nie dotyczy.
+
+## Zanim to włączysz
+
+* Otwórz panel **Wdrożenie MFA** (poniżej) i sprawdź, ilu członków ma już drugi składnik. Im mniej członków go ma, tym więcej osób będzie musiało zarejestrować go przy następnym logowaniu.
+* Poinformuj zespół z wyprzedzeniem, jakie metody mogą wybrać (aplikacja uwierzytelniająca, kod e-mail lub klucz dostępu) i kiedy zmiana zacznie obowiązywać.
+* Upewnij się, że administratorzy zarządzający tym wymogiem wiedzą, jak zarejestrować własny drugi składnik.
 
 ## Wymaganie MFA w Twojej organizacji
 
-1. Przejdź do **Settings → Organization & Access → Company Information**.
+1. Przejdź do **Ustawienia → Organizacja i dostęp → Informacje o firmie**.
 2. Otwórz sekcję **Uwierzytelnianie dwuskładnikowe**.
-3. Włącz **Wymagaj uwierzytelniania dwuskładnikowego od wszystkich członków** i kliknij **Save**.
+3. Włącz **Wymagaj uwierzytelniania dwuskładnikowego od wszystkich członków** i kliknij **Zapisz**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-pl.png" alt="Wymóg uwierzytelniania dwuskładnikowego w organizacji. Licznik Klucz uniwersalny dotyczy zarejestrowanych kluczy dostępu (passkeys)."><figcaption><p>Wymóg uwierzytelniania dwuskładnikowego w organizacji. Licznik Klucz uniwersalny dotyczy zarejestrowanych kluczy dostępu (passkeys).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t001-pl.png" alt="Wymóg uwierzytelniania dwuskładnikowego w organizacji."><figcaption><p>Wymóg uwierzytelniania dwuskładnikowego w organizacji.</p></figcaption></figure>
 
-Po zapisaniu zmiana zaczyna obowiązywać w ciągu minuty. Od tego momentu:
+Po zapisaniu wymóg obowiązuje przy każdym logowaniu hasłem. Od tego momentu:
 
 * Członek **posiadający** drugi składnik jest o niego proszony po podaniu hasła, jak zwykle.
 * Członek **nieposiadający** drugiego składnika musi go zarejestrować, zanim otrzyma sesję.
@@ -34,7 +40,7 @@ Pod przełącznikiem panel **Wdrożenie MFA** pokazuje, jak szeroko 2FA jest uż
 * ilu Twoich członków ma włączone 2FA (np. *0 z 74 członków*),
 * podział według składników — **Aplikacja uwierzytelniająca**, **E-mail** i **Klucz dostępu**.
 
-<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="The MFA adoption report"><figcaption><p>Raport wdrożenia MFA: ogólny procent, zarejestrowani członkowie i podział według składników.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="Raport wdrożenia MFA"><figcaption><p>Raport wdrożenia MFA: ogólny procent, zarejestrowani członkowie i podział według składników.</p></figcaption></figure>
 
 Użyj go do oceny gotowości: najpierw zwiększ poziom wdrożenia, a następnie włącz wymóg, gdy mniej członków zostanie zablokowanych na etapie rejestracji.
 
@@ -44,4 +50,4 @@ Członek, który musi się zarejestrować, zostaje przekierowany do konfiguracji
 
 ## Powiązane mechanizmy zabezpieczeń
 
-Wymóg MFA obejmujący całą organizację uzupełnia wbudowane zabezpieczenia, które zawsze obowiązują, gdy użytkownik ma włączone 2FA: jednorazowe kody logowania, ochronę przed powtórzeniem TOTP, limity prób na żądanie i na konto (konto zostaje tymczasowo zablokowane po zbyt wielu nieudanych próbach) oraz automatyczne odwoływanie zaufanych urządzeń po zmianie hasła przez członka.
+Wymóg uzupełnia zabezpieczenia, które zawsze obowiązują, gdy użytkownik ma włączone 2FA, takie jak jednorazowe kody logowania, limity nieudanych prób (konto zostaje tymczasowo zablokowane po zbyt wielu niepowodzeniach) oraz automatyczne usuwanie zaufanych urządzeń, gdy członek zmienia hasło.

@@ -2,40 +2,25 @@
 hidden: true
 ---
 
-# Konfiguracja Szablonów EDI
+# Konfiguracja atrybutów EDI
 
-## Oto instrukcje krok po kroku dotyczące konfigurowania szablonów EDI:
+Szablon EDI w DocBits składa się z maksymalnie czterech plików dla jednego formatu E-Doc typu dokumentu. Zarządzasz nimi wszystkimi w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-dokument**: otwórz grupę formatu (na przykład **EDI**), a każdy plik jest pokazany jako karta z plakietkami **Default** lub **Custom**, jego typem (JSON lub XSLT), wersją i datą.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pl.png" alt="Istniejący format EDI z czterema skonfigurowanymi atrybutami."><figcaption><p>Istniejący format EDI z czterema skonfigurowanymi atrybutami.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Starszy widok strony ustawień E-Doc z listą czterech plików szablonu EDI dla typu dokumentu PURCHASE_ORDER: Structure Descriptor, Transformation, Preview i Extraction Paths"><figcaption><p>Pliki szablonu EDI typu dokumentu na stronie ustawień E-Doc (zrzut ekranu w języku angielskim).</p></figcaption></figure>
 
-**Zdefiniuj deskryptor struktury:**
+Kliknij kartę, aby otworzyć jej edytor. Strona szczegółów pokazuje w nagłówku rozwijaną listę **Wersja** (używana wersja jest oznaczona **Active**), selektor **Dokument przykładowy**, **Uruchom wszystkie kroki**, edytor i **Zapisz**. W widoku kodu możesz ponownie wyrównać wcięcia przyciskiem **Format**. Edycja pliku domyślnego (Default) najpierw tworzy własną kopię Twojej organizacji jako wersję roboczą; aby wersja zaczęła działać, aktywuj ją z rozwijanej listy wersji.
 
-* Zidentyfikuj typ komunikatu EDI, z którym pracujesz, np. ANSI X12, EDIFACT lub format niestandardowy.
-* Określ segmenty, elementy i podelementy w strukturze EDI.
-* Utwórz deskryptor struktury, który dokładnie odzwierciedla hierarchię i organizację komunikatu EDI. Można to zrobić za pomocą specjalnej składni, takiej jak XML lub JSON.
+| Plik | Typ | Cel | Szczegóły |
+| :--- | :--- | :--- | :--- |
+| Structure Descriptor | JSON | Grupuje powtarzające się segmenty EDI; DocBits tworzy następnie pośredni XML. | [Przewodnik](edi-structure-descriptor-file-guide/README.md) |
+| Transformacja | XSLT | Mapuje pośredni XML na ustrukturyzowany XML używany przez DocBits. Nie jest to bezpośrednia operacja z JSON na XML. | [Przewodnik](edi-transformation-file-guide.md) |
+| Ścieżki ekstrakcji | JSON | Wyrażenia XPath mapujące wynikowy XML na pola DocBits i kolumny tabel. | [Przewodnik](edi-extraction-paths-file-guide.md) |
+| Podgląd | XSLT | Czytelne wyświetlanie dokumentu; konfigurowane osobno. | [Przewodnik](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-detail-pl.png" alt="Aktywny atrybut STRUCTUREDESCRIPTOR: deskryptor struktury JSON w edytorze tylko do odczytu."><figcaption><p>Aktywny atrybut STRUCTUREDESCRIPTOR: deskryptor struktury JSON w edytorze tylko do odczytu.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="Edytor szablonu Transformation dla formatu EDI typu dokumentu PURCHASE_ORDER z listą wersji ze znacznikiem Active, edytorem kodu XSLT oraz przyciskami Format i Save"><figcaption><p>Edytor Transformacji (XSLT) z listą wersji po lewej stronie (zrzut ekranu w języku angielskim).</p></figcaption></figure>
 
-**Skonfiguruj transformacje:**
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="Edytor szablonu Extraction Paths dla formatu EDI typu dokumentu PURCHASE_ORDER z plikiem JSON zawierającym ścieżki ekstrakcji pól i tabel"><figcaption><p>Edytor Ścieżek ekstrakcji (JSON) ze ścieżkami pól i tabel (zrzut ekranu w języku angielskim).</p></figcaption></figure>
 
-* Użyj odpowiedniego narzędzia lub oprogramowania obsługującego transformacje EDI, takiego jak translator EDI.
-* Zdefiniuj reguły konwersji komunikatu EDI na wewnętrzny format systemu i odwrotnie.
-* Skonfiguruj transformacje tak, aby interpretowały i przetwarzały segmenty, elementy i podelementy zgodnie z wymaganiami systemu. Dokładnie przetestuj transformacje, aby upewnić się, że dane są poprawnie interpretowane i formatowane.
+## Testuj przed aktywacją
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-pl.png" alt="Aktywny atrybut TRANSFORMATION: kod źródłowy XSLT do transformacji pośredniego XML."><figcaption><p>Aktywny atrybut TRANSFORMATION: kod źródłowy XSLT do transformacji pośredniego XML.</p></figcaption></figure>
-
-**Skonfiguruj ścieżki ekstrakcji dla optymalnego wyodrębniania i formatowania danych:**
-
-* Zidentyfikuj pola danych, które mają zostać wyodrębnione i przesłane do wewnętrznego systemu.
-* Zdefiniuj ścieżki ekstrakcji lub reguły wyodrębniania odpowiednich pól danych z komunikatów EDI.
-* Weź pod uwagę różne warianty i formaty, które mogą wystąpić w przychodzących komunikatach EDI, i upewnij się, że ścieżki ekstrakcji są wystarczająco elastyczne, aby je obsłużyć.
-* Zweryfikuj wyniki ekstrakcji, aby upewnić się, że wyodrębniono prawidłowe pola danych i zostały one poprawnie sformatowane.
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-pl.png" alt="Aktywny atrybut EXTRACTIONPATHS: konfiguracja JSON zawierająca wyrażenia XPath do ekstrakcji."><figcaption><p>Aktywny atrybut EXTRACTIONPATHS: konfiguracja JSON zawierająca wyrażenia XPath do ekstrakcji.</p></figcaption></figure>
-
-Starannie definiując deskryptor struktury, konfigurując transformacje i ścieżki ekstrakcji, możesz zapewnić optymalne wyodrębnianie i formatowanie danych w szablonach EDI. Pomoże to zwiększyć wydajność i dokładność Twojej elektronicznej komunikacji biznesowej.
-
-
-Widoki przedstawiają istniejącą konfigurację i wersję. Ustawienia różnią się w zależności od typu dokumentu i formatu. Sprawdź zmiany w wersji roboczej przed aktywacją.
-
-Ilustracje przedstawiają polskie karty etapów oraz aktywną wersję konfiguracji w trybie tylko do odczytu. W pokazanej wersji interfejsu przycisk podglądu ma błędny podpis „Zapowiedź”; odpowiada on funkcji podglądu, oznaczonej w karcie jako „Podgląd”. Techniczne nagłówki edytora, identyfikatory atrybutów i kod konfiguracji pozostają w oryginalnej postaci.
+Otwórz szablon, który chcesz sprawdzić, wybierz **Dokument przykładowy** i kliknij **Uruchom wszystkie kroki**. Wynik pokazuje dane wyjściowe wybranej wersji, dzięki czemu możesz zweryfikować je na reprezentatywnej wiadomości. Przetestuj pola, wiersze i kwoty na prawdziwych przykładach i zwaliduj wersję roboczą przed aktywacją. Pełny obraz znajdziesz w [przeglądzie ustawień EDI](README.md).

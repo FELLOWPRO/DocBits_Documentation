@@ -1,14 +1,16 @@
-# Przypadek 15: Opłata w nagłówku - Opłata za jednostkę poza granicami tolerancji (Odrzucono)
+# Przypadek 15: Opłata nagłówkowa - opłata za jednostkę poza tolerancją (odrzucona)
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne działanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
-Opłata za głowicę za jednostkę wykracza poza tolerancję i nie została zatwierdzona.
+Opłata nagłówkowa za jednostkę wykracza poza tolerancję i nie została zatwierdzona.
 
 ## Działanie:
 
-System dostosowuje opłatę nagłówkową do zamówienia, odpowiednio przetwarza transakcję i generuje niezbędne dokumenty korygujące.
+Przykładowe mapowanie dostosowuje opłatę nagłówkową do zamówienia, odpowiednio przetwarza transakcję i, jeśli przewiduje to mapowanie eksportu, mapuje różnicę na notę obciążeniową lub uznaniową.
 
 ## Przykład:
 
@@ -17,23 +19,21 @@ System dostosowuje opłatę nagłówkową do zamówienia, odpowiednio przetwarza
   * Quantity: 1,500 units
   * Total Header Charge Amount: $6,000.00
 * **Invoice Received:**
-  * Header Charge Per Unit: $5.00 — 25% above the PO value, outside the configured ±5% tolerance; rejected.
+  * Header Charge Per Unit: $5.00 — 25% powyżej wartości z PO, poza skonfigurowaną tolerancją ±5%; odrzucona.
   * Quantity: 1,500 units
   * Total Header Charge Amount: $7,500.00
 * **Tolerance Levels:**
   * Header Charge Per Unit Tolerance: ±5%
 
-Ponieważ Header Charge Per Unit ($5.00) przekracza dopuszczalny zakres tolerancji wynoszący 5% i nie został zatwierdzony, system:
+Ponieważ opłata nagłówkowa za jednostkę ($5.00) przekracza dopuszczalny zakres tolerancji wynoszący 5% i nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Odrzuć zafakturowaną opłatę nagłówkową za jednostkę:** System nie akceptuje zafakturowanej opłaty nagłówkowej za jednostkę w wysokości $5.00 ze względu na odchylenie przekraczające limit tolerancji.
-2. **Dostosuj opłatę za jednostkę w nagłówku:** System dostosowuje opłatę za jednostkę, aby odpowiadała pierwotnemu zamówieniu lub zatwierdzonej opłacie za jednostkę:
-   * Adjusted Header Charge Per Unit = $4.00 (from PO)
-3. **Oblicz ponownie całkowitą kwotę opłaty za nagłówek:** System ponownie oblicza całkowitą kwotę opłaty w oparciu o skorygowaną opłatę jednostkową:
+1. **Odrzuć zafakturowaną opłatę nagłówkową za jednostkę:** Przykładowe mapowanie nie akceptuje zafakturowanej opłaty nagłówkowej za jednostkę w wysokości $5.00, ponieważ odchylenie przekracza limit tolerancji.
+2. **Dostosuj opłatę nagłówkową za jednostkę:** Przykładowe mapowanie dostosowuje opłatę za jednostkę do pierwotnego zamówienia lub do zatwierdzonej opłaty za jednostkę:
+   * Adjusted Header Charge Per Unit = $4.00 (z PO)
+3. **Oblicz ponownie łączną kwotę opłaty nagłówkowej:** Przykładowe mapowanie ponownie oblicza łączną kwotę opłaty na podstawie skorygowanej opłaty jednostkowej:
    * **Corrected Total Header Charge Amount = Quantity × Adjusted Header Charge Per Unit**
    * **Corrected Total Header Charge Amount = 1,500 units × $4.00 = $6,000.00**
-4. **Wygeneruj notę kredytową:** Ponieważ pierwotna suma faktury była wyższa niż suma skorygowana, system generuje notę kredytową na zawyżoną kwotę:
-   * **Credit Note Amount = Original Invoice Total - Corrected Total Header Charge Amount**
-   * **Credit Note Amount = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Przetwórz fakturę:** System przetwarza fakturę zawierającą skorygowaną łączną kwotę obciążenia wynoszącą $6,000.00 i wystawia notę kredytową na kwotę $1,500.00 w celu rozliczenia nadmiernej kwoty.
-
-Takie podejście gwarantuje, że transakcja jest zgodna z pierwotnymi warunkami zamówienia, zachowując dokładne przetwarzanie finansowe i korygując wszelkie nadmierne obciążenia.
+4. **Zmapuj różnicę:** Ponieważ pierwotna suma faktury była wyższa niż suma skorygowana, nadwyżkę można zmapować na notę obciążeniową lub uznaniową, jeśli przewiduje to mapowanie eksportu:
+   * **Overcharged Amount = Original Invoice Total - Corrected Total Header Charge Amount**
+   * **Overcharged Amount = $7,500.00 - $6,000.00 = $1,500.00**
+5. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę ze skorygowaną łączną kwotą opłaty wynoszącą $6,000.00 i, jeśli zostało to zmapowane, obsługuje nadwyżkę $1,500.00 jako notę obciążeniową lub uznaniową.

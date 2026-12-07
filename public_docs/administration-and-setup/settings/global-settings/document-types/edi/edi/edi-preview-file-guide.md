@@ -1,79 +1,27 @@
-# Guia do Arquivo de Pré-visualização EDI
+# Guia do arquivo de pré-visualização EDI
 
-## 1. Visão Geral
+O arquivo **PRÉ-VISUALIZAÇÃO** controla como um documento EDI estruturado é exibido para leitura por uma pessoa. No DocBits, ele é uma configuração **XSLT**, separada do mapeamento JSON dos **CAMINHOS DE EXTRAÇÃO**. Use este guia se você mantém os formatos de documentos eletrônicos da sua organização.
 
-O **Arquivo de Pré-visualização** define como os dados XML estruturados são renderizados em um formato legível por humanos, semelhante a um PDF. Ele combina **HTML e CSS** para apresentação visual e usa declarações **XSLT** `**select**` para inserir dinamicamente dados do XML Personalizado. Esta pré-visualização é exibida durante a **validação de campo** e também é incluída ao exportar documentos para **IDM**.
+## Encontrar o arquivo de pré-visualização
 
-## 2. Propósito e Função
+1. Acesse **Configurações → Processamento de documentos → Tipos de documentos** e abra **E-Doc** no tipo de documento relevante.
+2. Expanda o formato eletrônico, como **EDI**.
+3. Selecione o cartão **Pré-visualização** (tipo XSLT). Esse cartão é o arquivo de folha de estilos; para testá-lo, use **Documento de exemplo** e **Executar todas as etapas** na página de detalhes (veja abaixo).
 
-* Converte o XML Personalizado legível por máquina em uma pré-visualização formatada visualmente (PDF).
-* Permite a revisão e validação amigável dos dados extraídos.
-* Garante a renderização consistente de campos de documentos-chave, como cabeçalhos, tabelas, totais, etc.
-* Construído usando **HTML + CSS** para layout e design, e **XSLT** para vincular dados ao layout.
+<figure><img src="../../../../../../.gitbook/assets/dbdc-138-edi-preview-list-en.png" alt="Visualização antiga da lista EDI mostrando as linhas separadas PRÉ-VISUALIZAÇÃO XSLT e CAMINHOS DE EXTRAÇÃO JSON"><figcaption>Escolha a etapa Pré-visualização (XSLT) do formato EDI (visualização antiga).</figcaption></figure>
 
-## 3. Acesso e Edição Básica
+## Entender o editor e as versões
 
-#### **Acessando o Arquivo:**
+O cabeçalho da página de detalhes mostra o formato e uma lista suspensa de versões. **Ativo** marca a versão em uso no momento. O editor contém uma folha de estilos XSLT. O HTML e o CSS dela controlam o layout e a aparência; o XSLT insere valores do documento estruturado. **Formatar** organiza o código-fonte para leitura e não ativa uma versão.
 
-1.  Vá para **Configurações** → **Tipo de Documento** → _\[Seu Documento (por exemplo, Ordem de Compra)]_ → **E-Doc**.
+<figure><img src="../../../../../../.gitbook/assets/dbdc-138-edi-preview-detail-en.png" alt="Detalhes da PRÉ-VISUALIZAÇÃO XSLT com a versão ativa, a folha de estilos e o botão Formatar"><figcaption>A folha de estilos da PRÉ-VISUALIZAÇÃO e as suas versões.</figcaption></figure>
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff6zyL0AvmqSvrogZdnox%252Fimage.png%3Falt%3Dmedia%26token%3D6bc9ab55-6ee9-43d1-b576-4c5833c208cf\&width=768\&dpr=4\&quality=100\&sign=a23de442\&sv=2)
-2. Na aba **E-Doc**, selecione o formato (por exemplo, **EDI**).
-3.  Clique em **Pré-visualização** para visualizar ou editar o arquivo.
+**Editar** (ou o lápis na lista suspensa de versões) cria um **rascunho** para as edições. Depois de verificar as alterações, ative o rascunho com a marca de seleção na lista suspensa. Uma versão ativada substitui a versão ativa anterior. Exclua somente um rascunho indesejado com o ícone de lixeira. **Salvar** fica desativado enquanto a folha de estilos não for um XML bem formado.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fdo1R389GeSqFuZKLD0OP%252Fimage.png%3Falt%3Dmedia%26token%3D930903d4-44af-4188-b015-c60c2dd9d9ab\&width=768\&dpr=4\&quality=100\&sign=77bbb2ce\&sv=2)
+## Testar uma pré-visualização
 
-#### **Gerenciamento de Rascunhos:**
+Selecione um **Documento de exemplo** e clique em **Executar todas as etapas**. Inspecione o documento exibido para verificar se os rótulos, os valores e as linhas da tabela estão legíveis.
 
-* **Criar um Rascunho:** Clique no ícone ✏️ lápis.
-* **Excluir Rascunhos:** Use o ícone 🗑️ lixeira para remover rascunhos não utilizados.
-* **Ativar Alterações:** Clique no ✅ marca de seleção para publicar uma versão.
-  * **Nota**: Ativar uma nova versão irá **desativar automaticamente** a anterior.
+<figure><img src="../../../../../../.gitbook/assets/dbdc-138-edi-preview-panel-en.png" alt="Visualização antiga do painel de teste da Pré-visualização XSLT com um campo ID do documento e o botão Testar"><figcaption>Teste a versão selecionada da Pré-visualização com um documento de exemplo real antes da ativação (visualização antiga).</figcaption></figure>
 
-## 4. Editor HTML/XSLT/CSS
-
-O **Arquivo de Pré-visualização** é editado em um editor dedicado que suporta HTML, XSLT e CSS.
-
-* **HTML** define a estrutura do documento de saída (por exemplo, tabelas, divs, layout).
-* **CSS** controla o estilo (por exemplo, fontes, espaçamento, cores, alinhamento).
-*   As declarações **XSLT** `**select**` são usadas para popular dinamicamente campos do XML Personalizado, como:
-
-    Copy
-
-    ```
-    <xsl:value-of select="/PURCHASE_ORDER/PURCHASE_ORDER_NUMBER/text()" />
-    ```
-* Você também pode usar **lógica XSLT** (`<xsl:if>`, `<xsl:for-each>`, etc.) para lidar com exibição condicional ou iterar sobre itens de linha.
-
-## 5. Função de Pré-visualização (Renderização de Saída)
-
-A Função de Pré-visualização permite testar e verificar como um documento EDI é renderizado com o Arquivo de Pré-visualização atual.
-
-#### **Uso:**
-
-* Faça upload de um arquivo EDI através do processo de upload padrão.
-* Copie o **ID do Documento** do arquivo enviado.
-* Navegue até a interface de **Pré-visualização**.
-* Abra a **Função de Pré-visualização**.\
-  \
-  &#x20;![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a\&width=300\&dpr=4\&quality=100\&sign=36ce2b93\&sv=2)
-* Insira o ID do Documento e clique em **Testar**.
-* A pré-visualização em estilo PDF será exibida usando a configuração HTML/CSS/XSLT.
-
-Este recurso é crucial para depurar vinculações de dados, aprimorar o layout e garantir que o documento seja preciso e visualmente claro para os usuários e sistemas downstream como **IDM**.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJH103tnbqZjuimpOniVg%252Fimage.png%3Falt%3Dmedia%26token%3D4e63cc09-b0de-488f-bdd0-ee5a9246a371\&width=768\&dpr=4\&quality=100\&sign=bfff5bba\&sv=2)
-
-## 6. Tutorial em Vídeo
-
-Um guia em vídeo para este tipo de arquivo está disponível na [página de Vídeos.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Use-o para acompanhar a configuração, edição e pré-visualização.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pt.png" alt="Formato EDI existente com os seus quatro atributos configurados."><figcaption><p>Formato EDI existente com os seus quatro atributos configurados.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-pt.png" alt="Atributo PREVIEW ativo: código-fonte XSLT no editor; esta vista não mostra a pré-visualização renderizada do documento."><figcaption><p>Atributo PREVIEW ativo: código-fonte XSLT no editor; esta vista não mostra a pré-visualização renderizada do documento.</p></figcaption></figure>
-
-
-As vistas mostram uma configuração e uma versão existentes. As definições variam consoante o tipo de documento e o formato. Valide as alterações num rascunho antes da ativação.
-
-As imagens mostram as etapas em português e a versão ativa da configuração em modo só de leitura. Os nomes técnicos dos editores, os identificadores de atributos e o código de configuração mantêm-se como na versão ilustrada.
+Para o mapeamento de campos para XML, use o [guia dos Caminhos de extração](edi-extraction-paths-file-guide.md). Para a etapa de conversão da origem, consulte o [guia da Transformação](edi-transformation-file-guide.md). O [guia em vídeo de EDI](edi-videos.md) oferece um passo a passo.

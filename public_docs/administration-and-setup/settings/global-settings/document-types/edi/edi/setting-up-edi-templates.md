@@ -2,40 +2,25 @@
 hidden: true
 ---
 
-# Configurando Modelos EDI
+# Configurar atributos EDI
 
-## Aqui estão as instruções passo a passo para configurar modelos EDI:
+Um modelo EDI no DocBits é composto por até quatro arquivos para um formato E-Doc de um tipo de documento. Você gerencia todos eles em **Configurações → Processamento de documentos → Tipos de documentos → E-Doc**: abra o grupo do formato (por exemplo, **EDI**), e cada arquivo é exibido como um cartão com as etiquetas **Default** ou **Custom**, o seu tipo (JSON ou XSLT), a sua versão e a sua data.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pt.png" alt="Formato EDI existente com os seus quatro atributos configurados."><figcaption><p>Formato EDI existente com os seus quatro atributos configurados.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Visualização antiga da página de configurações de E-Doc listando os quatro arquivos de modelo EDI do tipo de documento PURCHASE_ORDER: Structure Descriptor, Transformação, Pré-visualização e Caminhos de extração"><figcaption><p>Os arquivos de modelo EDI de um tipo de documento na página de configurações de E-Doc.</p></figcaption></figure>
 
-**Defina o descritor de estrutura:**
+Clique em um cartão para abrir o seu editor. A página de detalhes mostra uma lista suspensa **Versão** no cabeçalho (a versão em uso é marcada como **Ativo**), o seletor **Documento de exemplo**, **Executar todas as etapas**, o editor e **Salvar**. Na visualização de código, você pode reindentar o código com **Formatar**. Editar um arquivo padrão (Default) cria primeiro a cópia própria da sua organização como rascunho; ative uma versão na lista suspensa de versões para colocá-la em produção.
 
-* Identifique o tipo de mensagem EDI com o qual você está trabalhando, por exemplo, ANSI X12, EDIFACT ou um formato personalizado.
-* Determine os segmentos, elementos e subelementos dentro da estrutura EDI.
-* Crie um descritor de estrutura que reflita com precisão a hierarquia e a organização da mensagem EDI. Isso pode ser feito usando uma sintaxe especial, como XML ou JSON.
+| Arquivo | Tipo | Finalidade | Detalhes |
+| :--- | :--- | :--- | :--- |
+| Structure Descriptor | JSON | Agrupa segmentos EDI repetidos; o DocBits cria então um XML intermediário. | [Guia](edi-structure-descriptor-file-guide/README.md) |
+| Transformação | XSLT | Mapeia o XML intermediário para o XML estruturado que o DocBits usa. Não é uma operação direta de JSON para XML. | [Guia](edi-transformation-file-guide.md) |
+| Caminhos de extração | JSON | Expressões XPath que mapeiam o XML resultante para campos e colunas de tabela do DocBits. | [Guia](edi-extraction-paths-file-guide.md) |
+| Pré-visualização | XSLT | Exibição legível do documento; configurada separadamente. | [Guia](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-detail-pt.png" alt="Atributo STRUCTUREDESCRIPTOR ativo: descritor de estrutura JSON no editor só de leitura."><figcaption><p>Atributo STRUCTUREDESCRIPTOR ativo: descritor de estrutura JSON no editor só de leitura.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="O editor do modelo de Transformação para o formato EDI do tipo de documento PURCHASE_ORDER, mostrando a lista de versões com um selo Ativo, o editor de código XSLT e os botões Formatar e Salvar."><figcaption><p>O editor de Transformação (XSLT) com a lista de versões à esquerda.</p></figcaption></figure>
 
-**Configure as transformações:**
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="O editor do modelo de Caminhos de extração para o formato EDI do tipo de documento PURCHASE_ORDER, mostrando o arquivo JSON com os caminhos de extração de campos e tabelas."><figcaption><p>O editor de Caminhos de extração (JSON) com os caminhos de campos e tabelas.</p></figcaption></figure>
 
-* Use uma ferramenta ou software apropriado que suporte transformações EDI, como um tradutor EDI.
-* Defina as regras para converter a mensagem EDI para o formato interno do seu sistema e vice-versa.
-* Configure as transformações para interpretar e processar segmentos, elementos e subelementos de acordo com os requisitos do seu sistema. Teste as transformações minuciosamente para garantir que os dados sejam interpretados e formatados corretamente.
+## Teste antes de ativar
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-pt.png" alt="Atributo TRANSFORMATION ativo: código-fonte XSLT para transformar o XML intermédio."><figcaption><p>Atributo TRANSFORMATION ativo: código-fonte XSLT para transformar o XML intermédio.</p></figcaption></figure>
-
-**Configure os caminhos de extração para uma extração e formatação de dados ideais:**
-
-* Identifique os campos de dados a serem extraídos e transferidos para o seu sistema interno.
-* Defina caminhos ou regras de extração para extrair os campos de dados relevantes das mensagens EDI.
-* Considere as diferentes variações e formatos que podem ocorrer nas mensagens EDI recebidas e garanta que os caminhos de extração sejam flexíveis o suficiente para acomodá-los.
-* Valide os resultados da extração para garantir que os campos de dados corretos sejam extraídos e formatados corretamente.
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-pt.png" alt="Atributo EXTRACTIONPATHS ativo: configuração JSON que contém expressões XPath de extração."><figcaption><p>Atributo EXTRACTIONPATHS ativo: configuração JSON que contém expressões XPath de extração.</p></figcaption></figure>
-
-Ao definir cuidadosamente o descritor de estrutura, configurar as transformações e configurar os caminhos de extração, você pode garantir que a extração e a formatação de dados sejam realizadas de forma ideal em seus modelos EDI. Isso ajudará a melhorar a eficiência e a precisão de suas comunicações comerciais eletrônicas.
-
-
-As vistas mostram uma configuração e uma versão existentes. As definições variam consoante o tipo de documento e o formato. Valide as alterações num rascunho antes da ativação.
-
-As imagens mostram as etapas em português e a versão ativa da configuração em modo só de leitura. Os nomes técnicos dos editores, os identificadores de atributos e o código de configuração mantêm-se como na versão ilustrada.
+Abra o modelo que deseja verificar, escolha um **Documento de exemplo** e clique em **Executar todas as etapas**. O resultado mostra a saída da versão selecionada para que você possa verificá-la com uma mensagem representativa. Teste campos, linhas e valores com exemplos reais e valide um rascunho antes da ativação. Consulte a [visão geral das configurações de EDI](README.md) para ver o quadro completo.

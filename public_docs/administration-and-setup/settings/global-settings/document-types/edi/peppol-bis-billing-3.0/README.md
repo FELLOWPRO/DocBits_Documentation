@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Visão geral
+O Peppol BIS Billing 3.0 é o formato europeu de faturamento eletrônico usado na rede Peppol. Ele é uma fatura XML UBL que segue a norma europeia EN 16931. O DocBits lê essa fatura diretamente do XML, extrai os dados da fatura para os campos do DocBits e gera uma pré-visualização legível em PDF, de modo que nenhum dado precisa ser digitado ou reconhecido a partir de uma digitalização.
 
-Esta seção descreve o plano de implementação para importar e mapear dados de arquivos XML usando o esquema Peppol BIS Billing 3.0. O Peppol BIS Billing 3.0 foi desenvolvido para padronizar processos de faturamento eletrônico e garantir a conformidade com os padrões europeus.
+Use esta página para ver quais elementos Peppol o DocBits lê e onde você pode ajustá-los.
 
-### Objetivos
+{% hint style="info" %}
+O DocBits processa o **arquivo** da fatura Peppol. Receber arquivos da rede Peppol exige um access point ou outra forma de entregar o XML ao DocBits (por exemplo, e-mail ou upload); isso é uma integração separada. Consulte o [guia Internacional](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Garantir a conformidade total com as especificações do Peppol BIS Billing 3.0.
-* Integração perfeita de dados de faturas eletrônicas em nosso sistema de contas a pagar usando o DocBits.
-* Melhorar a qualidade dos dados e a eficiência do processamento.
+## Onde encontrar
 
-### Escopo
+**Configurações → Processamento de documentos → Tipos de documentos → Fatura → E-Doc** e depois abra o formato **PEPPOL BIS 3.0** (listado em Internacional). O formato tem as três etapas **Transformação**, **Caminhos de extração** e **Pré-visualização**; consulte [Documentos eletrônicos e configuração de EDI](../README.md) para ver como elas funcionam em conjunto.
 
-O escopo deste projeto é mapear elementos-chave do esquema Peppol BIS Billing 3.0 para nossas estruturas de dados internas. Em particular, o mapeamento cobrirá as seguintes áreas:
+* A Transformação deste formato e o seu mapeamento XML estão documentados em [Arquivo de transformação e mapeamento](transformation-file-and-mapping.md), incluindo o download do arquivo de Transformação padrão.
+* Para alterar uma etapa, crie um rascunho com o ícone de lápis, teste-o com um documento representativo e ative-o com a marca de seleção.
 
-* Detalhes do Fornecedor e do Comprador
-* Detalhes da fatura
-* Linhas de fatura
-* Instruções de pagamento
-* Informações fiscais e legais
+## O que o DocBits lê
 
-### Elementos-chave e mapeamento
+A configuração padrão cobre estas áreas da fatura Peppol:
 
-**Informações do fornecedor:**
+| Área | Elemento UBL | Conteúdo |
+| --- | --- | --- |
+| Fornecedor | `cac:AccountingSupplierParty` | Endereço eletrônico (`cbc:EndpointID`), nome, número de registro legal (`cbc:CompanyID`), rua, cidade e código postal |
+| Comprador | `cac:AccountingCustomerParty` | Endereço eletrônico, nome, número de registro legal, rua, cidade e código postal |
+| Detalhes da fatura | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Número da fatura, data de emissão, data de vencimento e tipo da fatura |
+| Linhas da fatura | `cac:InvoiceLine` | Número da linha, quantidade faturada, valor da linha, descrição, nome do item, número do item do fornecedor, preço por unidade e quantidade base |
+| Instruções de pagamento | `cac:PaymentMeans` | Código da forma de pagamento (`cbc:PaymentMeansCode`) e identificador do pagamento (`cbc:PaymentID`) |
+| Impostos | `cac:TaxTotal` | Valor total do imposto e os detalhes por subtotal de imposto (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: Endereço eletrônico do fornecedor
-  * cbc:Name: Nome comercial do fornecedor
-  * cbc:CompanyID: Número de registro legal do fornecedor
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Detalhes do endereço do fornecedor
+A Transformação mapeia cada um desses elementos para uma árvore XML estruturada, que os Caminhos de extração atribuem então aos campos e às colunas de tabela do DocBits. A lista completa de elementos está em [Arquivo de transformação e mapeamento](transformation-file-and-mapping.md).
 
-**Informações do comprador:**
+## Pré-visualização
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: Endereço eletrônico do comprador
-  * cbc:Name: Nome comercial do comprador
-  * cbc:CompanyID: Número de registro legal do comprador
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Detalhes do endereço do comprador
-
-**Detalhes da fatura:**
-
-* cbc:ID: Número da fatura
-* cbc:IssueDate: Data de emissão da fatura
-* cbc:DueDate: Data de vencimento da fatura
-* cbc:InvoiceTypeCode: Tipo de fatura
-
-**Linhas de fatura:**
-
-* cac:InvoiceLine
-  * cbc:ID: Número da linha da fatura
-  * cbc:InvoicedQuantity: Quantidade faturada
-  * cbc:LineExtensionAmount: Valor da extensão da linha
-  * cbc:Description: Descrição da posição de faturamento
-  * cac:Item
-    * cbc:Name: Nome do item
-    * cbc:SellerItemIdentification/cbc:ID: Número do item do fornecedor
-  * cac:Price
-    * cbc:PriceAmount: Preço por unidade
-    * cbc:BaseQuantity: Quantidade base para o preço
-
-**Instruções de pagamento:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: Código para identificar o método de pagamento
-  * cbc:PaymentID: Identificador de pagamento
-
-**Informações fiscais:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: Valor total do imposto
-  * cac:TaxSubtotal: Detalhes para cada valor de imposto provisório
-
-### Visualização em PDF para fatura eletrônica
-
-Um documento PDF é gerado de acordo com um layout padrão com os campos importados para fornecer ao usuário uma visualização para fins de referência. Outras personalizações do layout de visualização em PDF são possíveis, mas exigem esforço adicional.
+O DocBits gera um PDF a partir dos campos importados com um layout padrão, para que os usuários tenham um documento legível como referência. O layout é definido na etapa **Pré-visualização** do formato e pode ser ajustado ali.

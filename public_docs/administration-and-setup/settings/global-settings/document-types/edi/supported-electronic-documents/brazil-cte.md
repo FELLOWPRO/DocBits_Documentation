@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos BRAZIL CT-E no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Brasil](brazil.md). São famílias de documentos diferentes. Uma versão NFS-e configurada não certifica todos os esquemas municipais nem todos os formatos nacionais de faturas de serviços.
+**Antes de confiar neste formato.** O Brasil tem várias famílias de documentos com esquemas diferentes: NF-e (mercadorias, modelo 55), NFC-e (varejo, modelo 65), CT-e (transporte, modelo 57) e NFS-e (serviços). Escolha a página que corresponde ao código do modelo ou ao namespace do seu arquivo. Visão geral do país: [Brasil](brazil.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -20,7 +20,11 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) é o documento eletrônico de transporte brasileiro emitido por empresas de logística e de frete. Ele documenta o serviço de transporte, o valor da carga, os municípios de origem e destino (`cMunIni` / `cMunFim`) e o preço do frete (`vTPrest`). Diferentemente da NF-e, o CT-e usa `cteProc` como elemento raiz e faz referência a documentos NF-e vinculados.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Configurações → Processamento de documentos → Tipos de documentos**, selecione o tipo de documento e abra **E-Doc**. Ali você vê as três etapas que o DocBits executa para este formato (Transformação, Caminhos de extração, Pré-visualização). Consulte [Documentos eletrônicos e configuração de EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente | Status |
 | --- | --- |
@@ -28,11 +32,16 @@ O CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) é o documento 
 | Extração de campos | ✅ Suportado |
 | Transformação | ✅ Suportado |
 
+Estas são as etapas que o DocBits oferece para este formato. Elas não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou rede. Teste arquivos representativos dos seus próprios parceiros comerciais antes de entrar em produção.
+
 ## Visualização padrão
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Visualização de CT-e do Brasil no DocBits"><figcaption><p>Visualização padrão do DocBits para um documento BRAZIL CT-E</p></figcaption></figure>
 
 ## Mapeamento de campos
+
+As tabelas mostram onde o DocBits lê cada valor no arquivo XML (coluna XPath). A maioria dos leitores só precisa da primeira e da última coluna: o campo do DocBits e a sua observação.
+
 
 ### Campos de cabeçalho
 

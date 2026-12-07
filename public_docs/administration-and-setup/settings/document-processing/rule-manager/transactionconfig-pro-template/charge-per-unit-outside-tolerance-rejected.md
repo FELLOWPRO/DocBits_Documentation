@@ -1,39 +1,35 @@
-# Caso 15: Encargo da linha por unidade fora da tolerância (rejeitado)
+# Caso 15: Linha de encargo - Encargo por unidade fora da tolerância (Rejeitado)
 
-> **Nota sobre o exemplo:** Este cenário ilustra um mapeamento de exportação configurado. A saída real, os montantes, o sinal e o tipo de documento dependem do mapeamento ativo, das expressões das regras e das decisões de aprovação. A geração de dados para uma nota de débito ou de crédito não significa, por si só, a emissão de um documento fiscal válido. Verifique a configuração e o resultado no ERP; este exemplo não garante conformidade legal.
+{% hint style="info" %}
+Este é um exemplo ilustrativo de um mapeamento configurado, não um comportamento predefinido. Os resultados reais dependem das regras ativas, do mapeamento de exportação e das decisões de aprovação. Consulte a [visão geral](README.md).
+{% endhint %}
 
-## Cenário:
+## Cenário
 
-O encargo da linha por unidade está fora da tolerância e não foi aprovado.
+O encargo por unidade numa linha de encargo está fora da tolerância e o desvio não foi aprovado. Este caso diz respeito a um encargo de linha, não a um encargo de cabeçalho.
 
-## Ação:
+## Ação ilustrativa
 
-O sistema ajusta o encargo da linha ao pedido de compra, processa a transação e gera as notas necessárias.
+Um mapeamento configurado para utilizar o encargo do pedido de compra após a rejeição substituiria o encargo por unidade da fatura pelo valor do pedido de compra. Qualquer ajuste separado ou nota de débito/crédito depende do mapeamento de exportação e das decisões de aprovação.
 
-## Exemplo:
+## Exemplo
 
 * **Pedido de compra (PO):**
-  * Encargo da linha por unidade: $4.00
+  * Encargo de linha por unidade: $4.00
   * Quantidade: 1,500 unidades
-  * Valor total do encargo da linha: $6,000.00
+  * Total do encargo de linha: $6,000.00
 * **Fatura recebida:**
-  * Encargo da linha por unidade: $5.00 (fora da tolerância de 25%, rejeitado)
+  * Encargo de linha por unidade: $5.00 — 25% acima do valor do pedido de compra, fora da tolerância configurada de ±5%; rejeitado.
   * Quantidade: 1,500 unidades
-  * Valor total do encargo da linha: $7,500.00
-* **Níveis de tolerância:**
-  * Tolerância do encargo da linha por unidade: ±5%
+  * Total do encargo de linha: $7,500.00
+* **Tolerância configurada:** encargo por unidade ±5%.
 
-Como o encargo da linha por unidade ($5.00) excede a tolerância de 5% e não foi aprovado, o sistema irá:
+Neste mapeamento ilustrativo:
 
-1. **Rejeitar o encargo da linha faturado por unidade:** o sistema não aceita o valor de $5.00 porque o desvio excede o limite de tolerância.
-2. **Ajustar o encargo da linha por unidade:** o sistema ajusta o valor ao pedido de compra original ou ao encargo por unidade aprovado:
-   * Encargo da linha ajustado por unidade = $4.00 (do pedido de compra)
-3. **Recalcular o total do encargo da linha:** o sistema recalcula o total com o encargo por unidade ajustado:
-   * **Valor total corrigido do encargo da linha = Quantidade × Encargo da linha ajustado por unidade**
-   * **Valor total corrigido do encargo da linha = 1,500 unidades × $4.00 = $6,000.00**
-4. **Gerar uma nota de crédito:** como o total original da fatura é superior ao total corrigido, o sistema gera uma nota de crédito para o valor cobrado em excesso:
-   * **Valor da nota de crédito = Total original da fatura - Valor total corrigido do encargo da linha**
-   * **Valor da nota de crédito = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Processar a fatura:** o sistema processa a fatura com o total corrigido de $6,000.00 e emite uma nota de crédito de $1,500.00 para refletir o valor cobrado em excesso.
+1. Rejeita-se o encargo faturado de $5.00 por unidade, porque o desvio de 25% excede a tolerância de ±5% e não foi aprovado.
+2. Utiliza-se o encargo por unidade do pedido de compra, de $4.00.
+3. Recalcula-se o total do encargo de linha: **1,500 unidades × $4.00 = $6,000.00**.
+4. Calcula-se o excesso de encargo faturado: **$7,500.00 - $6,000.00 = $1,500.00**.
+5. Aplica-se o tratamento configurado para essa diferença. Uma nota de crédito de $1,500.00 é um possível resultado mapeado, não uma ação garantida do sistema. O seu montante, sinal, tipo de documento e emissão dependem das regras ativas, do mapeamento de exportação e das aprovações.
 
-Esta abordagem alinha a transação com as condições originais do pedido de compra, corrigindo os valores cobrados em excesso nos registos financeiros.
+Valide o mapeamento do encargo de linha e os documentos contabilísticos resultantes antes de utilizar este cenário em produção.

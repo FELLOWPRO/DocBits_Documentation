@@ -1,20 +1,20 @@
 # FatturaPA: exibir um atributo nas linhas da fatura
 
-O FatturaPA é o formato italiano de fatura eletrônica. Esta página explica onde verificar um atributo de linha, como um número de Pedido de Compra, antes de alterar seu mapeamento ou a visualização da fatura. **Não adicione uma segunda coluna `PURCHASE_ORDER` sem antes verificar o mapeamento ativo:** o mapeamento atual da Sandbox já contém uma.
+O FatturaPA é o formato italiano de fatura eletrônica (consulte o [guia da Itália](supported-electronic-documents/italy.md) para ver os formatos compatíveis). Esta página explica onde verificar um atributo de linha, como um número de pedido de compra, antes de alterar seu mapeamento ou a visualização da fatura. Use-a quando um valor do XML estiver ausente na tabela de faturas da tela de validação, ou quando ele for extraído, mas não aparecer na visualização da fatura. **Não adicione uma segunda coluna `PURCHASE_ORDER` sem antes verificar o mapeamento ativo:** o mapeamento padrão já contém uma.
 
 ## Encontrar os três arquivos FatturaPA
 
-Abra **Configurações → Tipos De Documentos → E-Doc**, selecione **Invoice** e depois expanda **FATTURAPA**. A lista atual tem três arquivos diferentes:
+Abra **Configurações → Processamento de documentos → Tipos de documentos → Fatura → E-Doc** e depois expanda **FATTURAPA**. A lista atual tem três arquivos diferentes:
 
 * **TRANSFORMATION (XSLT)** lê o XML FatturaPA de origem e produz os dados normalizados da fatura.
 * **PREVIEW (XSLT)** constrói a visualização visual da fatura (estilo HTML/PDF) a partir desses dados.
 * **EXTRACTION PATHS (JSON)** mapeia os valores normalizados para os campos do DocBits e as colunas da tabela.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-631-fatturapa-list-pt-20261010.png" alt="Configurações de E-Doc da Sandbox em português mostrando FATTURAPA com TRANSFORMATION, PREVIEW e EXTRACTION PATHS"><figcaption><p>A lista atual de arquivos FATTURAPA na Sandbox em português.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-631-fatturapa-list-pt-20261010.png" alt="Configurações de E-Doc mostrando FATTURAPA com TRANSFORMATION, PREVIEW e EXTRACTION PATHS"><figcaption><p>A lista de arquivos FATTURAPA nas configurações de E-Doc.</p></figcaption></figure>
 
 ## Verificar o valor de linha extraído
 
-Abra **EXTRACTION PATHS (JSON)**. Na versão ativa, encontre o array `tables` e suas `columns`. A versão visível na Sandbox já inclui `{"name": "PURCHASE_ORDER", "path": "PURCHASE_ORDER"}`. Verifique o valor em uma fatura de teste real antes de editá-lo. Se você precisar de outro atributo, identifique o valor dele nos dados normalizados e depois adicione um nome de coluna distinto e o caminho correspondente em uma versão de rascunho.
+Abra **EXTRACTION PATHS (JSON)**. Na versão ativa, encontre o array `tables` e suas `columns`. A versão padrão já inclui `{"name": "PURCHASE_ORDER", "path": "PURCHASE_ORDER"}`. Verifique o valor em uma fatura de teste real antes de editá-lo. Se você precisar de outro atributo, identifique o valor dele nos dados normalizados e depois adicione um nome de coluna distinto e o caminho correspondente em uma versão de rascunho.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-631-fatturapa-json-pt-20261010.png" alt="JSON de EXTRACTION PATHS do FATTURAPA com a versão ativa e uma coluna de tabela PURCHASE_ORDER existente"><figcaption><p>O mapeamento de extração JSON ativo já tem uma coluna de pedido de compra.</p></figcaption></figure>
 
@@ -26,6 +26,6 @@ Se o valor normalizado estiver ausente, inspecione **TRANSFORMATION (XSLT)** e o
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-631-fatturapa-preview-pt-20261010.png" alt="PREVIEW XSLT ativa do FATTURAPA com saída HTML e estilos da tabela da fatura"><figcaption><p>A visualização controla a saída visual da fatura.</p></figcaption></figure>
 
-Use o lápis em um cartão de versão para preparar uma alteração. Revise o rascunho e use **Visualização** com uma fatura FatturaPA representativa antes de ativá-lo. As capturas de tela mostram as versões ativas atuais; nenhum rascunho foi salvo nem teste de visualização executado nesta sessão da Sandbox.
+Use o lápis em um cartão de versão para preparar uma alteração. Revise o rascunho e use **Visualização** com uma fatura FatturaPA representativa antes de ativá-lo. Ativar um rascunho altera a saída de todas as futuras faturas FatturaPA da sua organização; portanto, teste antes.
 
-A instrução anterior de que todos os documentos eletrônicos têm a Grã-Bretanha como origem não é uma regra geral segura. Verifique o país, a moeda e o formato numérico da fatura em relação ao documento de origem e à configuração da sua organização.
+Não presuma um país de origem fixo para todos os documentos eletrônicos. Verifique o país, a moeda e o formato numérico da fatura em relação ao documento de origem e à configuração da sua organização.

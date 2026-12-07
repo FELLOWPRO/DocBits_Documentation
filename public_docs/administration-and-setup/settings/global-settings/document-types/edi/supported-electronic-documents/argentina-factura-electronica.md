@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos ARGENTINA FACTURA ELECTRONICA no 
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Argentina](argentina.md). A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Verifique o mapeamento efetivo e teste uma amostra real de nota de crédito.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Argentina](argentina.md). Existe uma entrada de classificação de notas de crédito, mas ela não tem um conjunto de extração dedicado. Verifique o mapeamento efetivo e teste com uma amostra real de nota de crédito.
 {% endhint %}
 
 | Propriedade          | Valor                                                                   |
@@ -18,7 +18,7 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Padrão**           | Argentina Factura Electrónica (tipos de comprobante da AFIP além da Factura A) |
 | **Localidade**       | `es_AR`                                                                 |
 
-O ARGENTINA FACTURA ELECTRONICA abrange o conjunto mais amplo de documentos eletrônicos da AFIP argentina além da Factura A (tipo 001). Isso inclui outros tipos de comprobante, como Factura B (tipo 006), Factura C (tipo 011), Nota de Crédito (tipo 003) e outras variantes. O DocBits detecta automaticamente o tipo de documento a partir de `<tipoComprobante>` e aplica a extração adequada.
+O ARGENTINA FACTURA ELECTRONICA abrange o conjunto mais amplo de documentos eletrônicos da AFIP argentina além da Factura A (tipo 001), que é tratada por [ARGENTINA AFIP](argentina-afip.md). Isso inclui outros tipos de comprobante, como Factura B (tipo 006), Factura C (tipo 011), Nota de Crédito (tipo 003) e outras variantes. O DocBits detecta automaticamente o tipo de documento a partir de `<tipoComprobante>` e aplica a extração adequada.
 
 ## Status de suporte
 

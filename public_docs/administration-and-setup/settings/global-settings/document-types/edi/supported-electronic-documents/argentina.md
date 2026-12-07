@@ -4,21 +4,15 @@ description: "Argentina AFIP e Factura Electronica são designações configurad
 
 # Argentina
 
-Utilize este guia para identificar a família configurada e o âmbito das versões antes de testar um ficheiro de origem.
+Esta página lista os formatos de documento eletrônico da Argentina que o DocBits configurou, as designações exatas dos formatos a procurar nas Definições e quais componentes de configuração existem para cada um. Como verificar e testar um formato está descrito na [visão geral](README.md#verificar-um-formato-na-sua-organizacao).
 
 [Todos os países e âmbito do suporte](README.md)
 
 ## Vídeo explicativo do país
 
-A narração e as legendas WebVTT traduzidas explicam a seleção do formato, a configuração e as verificações de aceitação.
-
-Este percurso apenas de leitura mostra a configuração existente do país no DocBits. Verifique a fonte utilizada e a versão ativa e teste faturas, notas de crédito e exportações representativas na sua organização.
-
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_argentina/v2/pt.mp4" %}
 
-[Argentina — Vídeo explicativo do país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_argentina/v2/pt.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_argentina/v2/pt.vtt)
+[Legendas (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_argentina/v2/pt.vtt)
 
 ## Variantes e limites das versões
 
@@ -26,41 +20,27 @@ Argentina AFIP e Factura Electronica são designações configuradas.
 
 **Sintaxe:** XML
 
-A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Verifique o mapeamento efetivo e teste uma amostra real de nota de crédito.
+Existe uma entrada de classificação de notas de crédito, mas ela não tem um conjunto de extração dedicado. Verifique o mapeamento efetivo e teste com uma amostra real de nota de crédito.
 
-As tabelas registam uma verificação do catálogo de desenvolvimento realizada em 17 de outubro de 2026 e o código de processamento correspondente. Descrevem as regras e os componentes de configuração disponíveis; não certificam todos os ficheiros, requisitos legais ou implementações em produção. A sua organização pode sobrepor-se às predefinições.
+As tabelas refletem uma verificação da configuração de outubro de 2026. Elas listam as regras e os componentes de configuração disponíveis, não uma certificação de todos os ficheiros, requisitos legais ou implementações em produção. Consulte [como ler a matriz de componentes](README.md#ler-a-matriz-de-componentes-nas-paginas-por-pais).
 
 ## Matriz de regras e componentes examinados
 
-| Designação exata do formato | Chave do documento na regra | Componentes disponíveis |
+| Designação exata do formato | Tipo de documento | Componentes disponíveis (C / T / P / E) |
 | --- | --- | --- |
 | `ARGENTINA AFIP` | `CREDIT_NOTE` | C / — / — / — |
 | `ARGENTINA AFIP` | `INVOICE` | C / T / P / E |
 | `ARGENTINA FACTURA ELECTRONICA` | `INVOICE` | C / T / P / E |
 
-C = classificação, T = Transformation, P = Preview, E = Extraction Paths. A chave do documento é a chave de consulta da regra ou da configuração; não garante o valor final guardado em invoice_type. Uma transformação pode classificar uma nota de crédito através de um mapeamento INVOICE.
-
-Um travessão significa que a verificação de estado não indicou um componente dedicado para esta combinação exata de formato e chave do documento. Isso não exclui a utilização de um mapeamento partilhado ou de recurso. Verifique o mecanismo de resolução efetivo e um ficheiro representativo antes de depender desse caminho.
+C = classificação, T = Transformação, P = Pré-visualização, E = Caminhos de extração. Um travessão significa que nenhum componente dedicado foi comunicado para este formato e tipo de documento. Detalhes: [ler a matriz de componentes](README.md#ler-a-matriz-de-componentes-nas-paginas-por-pais).
 
 ## Encontrar o mapeamento no DocBits
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-argentina-pt.png" alt="Argentina"><figcaption><p>Interface real de desenvolvimento: o formato representativo e os respetivos componentes de configuração disponíveis. As outras versões estão indicadas na matriz.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edocs-support-argentina-pt.png" alt="Lista de E-Doc nas Definições mostrando ARGENTINA AFIP e seus componentes de configuração"><figcaption><p>O formato representativo na lista de E-Doc com seus componentes de configuração. As outras versões estão indicadas na matriz.</p></figcaption></figure>
 
-## Verificações de aceitação
+## Testar antes da implementação
 
-Uma verificação de componentes confirma a presença da configuração. Não é um teste de processamento de ponta a ponta de todas as versões. Teste o conteúdo exato e o caminho de fatura ou nota de crédito exigido pela sua integração.
-
-## Verificar um formato na sua organização
-
-1. Conserve o XML original ou o PDF com o XML incorporado. Consulte o espaço de nomes, o esquema ou o identificador de personalização e a versão ou o perfil declarados.
-
-2. Abra Definições → Tipos de documento → E-Doc para o documento de negócio aplicável. Procure o formato de documento eletrónico exato indicado no guia.
-
-3. Verifique a origem efetiva, Default ou Custom, e a respetiva versão de configuração ativa. Examine Transformation, Preview e Extraction Paths. Guardar um rascunho não o ativa.
-
-4. Teste ficheiros de origem representativos de cada sintaxe, versão e documento de negócio de que necessita. Verifique os campos principais, os montantes, os impostos, a classificação como fatura ou nota de crédito e a exportação para o ERP.
-
-5. Confirme separadamente a política de validação e a transmissão. Preserve os mapeamentos personalizados e verifique as aprovações e o histórico de exportação antes de reiniciar documentos existentes.
+Teste um ficheiro de origem representativo antes de confiar em um formato, como descrito em [Verificar um formato na sua organização](README.md#verificar-um-formato-na-sua-organizacao).
 
 ## Referência de formato relacionada
 

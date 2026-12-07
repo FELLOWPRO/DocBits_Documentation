@@ -9,30 +9,30 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 ### **Schritt 1: Liste von Werten einrichten**
 
-1.  Gehen Sie zu **Settings** -> **Document Processing** -> **List of Values**.
+1.  Gehen Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Stammdaten** -> **Liste von Werten**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-de.png" alt="Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
-2.  Klicken Sie auf **New**.
+2.  Klicken Sie auf **Neu**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_2.png" alt=""><figcaption></figcaption></figure>
-3.  Erstellen Sie eine Liste mit dem Namen `Tax_Country` und klicken Sie auf **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-de.png" alt="Werteliste-Seite mit vorhandenen Listen und der Schaltfläche Neu"><figcaption></figcaption></figure>
+3.  Erstellen Sie eine Liste mit dem Namen `Tax_Country` und klicken Sie auf **Speichern**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_3.png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Country" width="563"><figcaption></figcaption></figure>
 4.  Erstellen Sie die folgenden drei zusätzlichen Listen:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_28.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_29.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_30.png" alt=""><figcaption></figcaption></figure></div>
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Free"><figcaption></figcaption></figure></div>
 5.  Klicken Sie auf eine der neu erstellten Listen, um sie zu öffnen. Drücken Sie dann die Schaltfläche **Zeile hinzufügen**, um eine neue Zeile hinzuzufügen.
 
-    <figure><img src="../../../.gitbook/assets/TaxCode_4.png" alt=""><figcaption></figcaption></figure>
-6.  Geben Sie die gewünschten jeweiligen Werte aus **LN** ein und drücken Sie **Save**, um die Änderungen zu speichern.
+    <figure><img src="../../../.gitbook/assets/taxcode-4-20261207-de.png" alt="Werteliste-Seite mit der ausgewählten Liste Tax Country und der Schaltfläche Zeile hinzufügen oben rechts"><figcaption></figcaption></figure>
+6.  Geben Sie die gewünschten jeweiligen Werte aus **LN** ein und drücken Sie **Speichern**, um die Änderungen zu speichern.
 
-    * Wenn Sie mehrere Werte haben, können Sie auf **Weitere Werte hinzufügen** klicken, um diese hinzuzufügen.
+    * Wenn Sie mehrere Werte haben, können Sie erneut auf **Zeile hinzufügen** klicken, um für jeden weiteren Wert eine Zeile hinzuzufügen.
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_5.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert."><figcaption><p>Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert.</p></figcaption></figure></div>
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-de.png" alt="Bereich Werte erstellen mit dem Wert DE im Feld Wert"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert."><figcaption><p>Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert.</p></figcaption></figure></div>
 
     * **HINWEIS:** Sie finden die Steuercodes in LN unter: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -40,21 +40,21 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 ### **Schritt 2: Felder in DocBits hinzufügen**
 
-1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
+1.  Navigieren Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Dokumenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert.</p></figcaption></figure>
-2.  Wählen Sie das Menü **Fields** für den Dokumenttyp, in dem Sie die Felder hinzufügen möchten.
+2.  Wählen Sie das Menü **Felder** für den Dokumenttyp, in dem Sie die Felder hinzufügen möchten.
 
-    <figure><img src="../../../.gitbook/assets/docbits_docbits_image_8.png" alt="DocBits Bild"><figcaption></figcaption></figure>
-3.  Unter **Mehrwertsteuer & Beträge** erstellen Sie sechs neue Felder wie folgt:
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-de.png" alt="Dokumenttypen-Seite mit dem Link Felder des Typs Rechnung hervorgehoben"><figcaption></figcaption></figure>
+3.  Unter **Steuersätze & Beträge** erstellen Sie sechs neue Felder wie folgt:
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_8.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-de.png" alt="Felder-Seite des Dokumenttyps Rechnung mit der Schaltfläche Feld erstellen in der Gruppe Steuersätze & Beträge"><figcaption></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Titel</strong></td><td><strong>Feldtyp</strong></td><td><strong>Liste von Werten</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_10.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_11.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_12.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country_2, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country_3, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_13.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_14.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_code_without_country, ein Dropdown mit der Liste Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_code_without_country_2, ein Dropdown mit der Liste Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt=""><figcaption></figcaption></figure></div>
 
 4.  Nach dem Speichern jedes Feldes klicken Sie auf **Einstellungen speichern**, um die Änderungen anzuwenden.
 
@@ -62,18 +62,18 @@ Dieser Leitfaden führt Sie durch den Einrichtungsprozess, um sicherzustellen, d
 
 ### **Schritt 3: Layout bearbeiten**
 
-1.  Gehen Sie zu **Settings** -> **Document Processing** -> **Document Types**.
+1.  Gehen Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Dokumenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert.</p></figcaption></figure>
-2.  Öffnen Sie das Menü **Layout bearbeiten** für den Dokumenttyp, den Sie bearbeiten möchten.
+2.  Öffnen Sie das Menü **Layouts** für den Dokumenttyp, den Sie bearbeiten möchten.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_19.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-de.png" alt="Dokumenttypen-Seite mit dem Link Layouts des Typs Rechnung hervorgehoben"><figcaption></figcaption></figure>
 3.  Wählen Sie die entsprechende **Dokumentenherkunft** aus, für die Sie die Steuercodes anwenden möchten.
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt=""><figcaption></figcaption></figure>
 4.  Scrollen Sie nach unten zum Abschnitt **Tax Details**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_21.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-21-20261207-de.png" alt="Layout Builder mit der Gruppe Tax Details und den Feldern für Nettobetrag, Steuerbetrag und Steuersatz"><figcaption></figcaption></figure>
 5. Erweitern Sie das Dropdown-Menü **Form-Elemente**.
 6.  Verwenden Sie im Abschnitt Tax Details den **Horizontal Separator**. Ziehen Sie ihn zwischen die Unterabschnitte in Tax Details, um diese klar zu trennen und es übersichtlich zu halten.
 
@@ -99,30 +99,30 @@ Nachdem Sie ein neues Dokument in DocBits mit den ausgewählten korrekten Dokume
 
 ### **Schritt 1: Liste von Werten einrichten**
 
-1.  Gehen Sie zu **Settings** -> **Document Processing** -> **List of Values**.
+1.  Gehen Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Stammdaten** -> **Liste von Werten**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-de.png" alt="Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet."><figcaption><p>Wertelisten in DocBits; organisationsbezogene Listennamen sind ausgeblendet.</p></figcaption></figure>
-2.  Klicken Sie auf **New**.
+2.  Klicken Sie auf **Neu**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_2.png" alt=""><figcaption></figcaption></figure>
-3.  Erstellen Sie eine Liste mit dem Namen `Tax_Country` und klicken Sie auf **Save**.
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-de.png" alt="Werteliste-Seite mit vorhandenen Listen und der Schaltfläche Neu"><figcaption></figcaption></figure>
+3.  Erstellen Sie eine Liste mit dem Namen `Tax_Country` und klicken Sie auf **Speichern**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_3.png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Country" width="563"><figcaption></figcaption></figure>
 4.  Erstellen Sie die folgenden drei zusätzlichen Listen:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_28.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_29.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_30.png" alt=""><figcaption></figcaption></figure></div>
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-de.png" alt="Dialog Neue Liste erstellen mit dem Namen Tax_Code_Free"><figcaption></figcaption></figure></div>
 5.  Klicken Sie auf eine der neu erstellten Listen, um sie zu öffnen. Drücken Sie dann die Schaltfläche **Zeile hinzufügen**, um eine neue Zeile hinzuzufügen.
 
-    <figure><img src="../../../.gitbook/assets/TaxCode_4.png" alt=""><figcaption></figcaption></figure>
-6.  Geben Sie die gewünschten jeweiligen Werte aus **LN** ein und drücken Sie **Save**, um die Änderungen zu speichern.
+    <figure><img src="../../../.gitbook/assets/taxcode-4-20261207-de.png" alt="Werteliste-Seite mit der ausgewählten Liste Tax Country und der Schaltfläche Zeile hinzufügen oben rechts"><figcaption></figcaption></figure>
+6.  Geben Sie die gewünschten jeweiligen Werte aus **LN** ein und drücken Sie **Speichern**, um die Änderungen zu speichern.
 
-    * Wenn Sie mehrere Werte haben, können Sie auf **Weitere Werte hinzufügen** klicken, um diese hinzuzufügen.
+    * Wenn Sie mehrere Werte haben, können Sie erneut auf **Zeile hinzufügen** klicken, um für jeden weiteren Wert eine Zeile hinzuzufügen.
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_5.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert."><figcaption><p>Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert.</p></figcaption></figure></div>
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-de.png" alt="Bereich Werte erstellen mit dem Wert DE im Feld Wert"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-de.png" alt="Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert."><figcaption><p>Leerer deutscher Dialog zum Anlegen eines Listenwerts. Der tatsächliche Titel „Werte schaffen“ ist missverständlich; „Englisch“ bezeichnet die ausgewählte Übersetzungssprache. Es wurde nichts gespeichert.</p></figcaption></figure></div>
 
     * **HINWEIS:** Sie finden die Steuercodes in LN unter: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -130,21 +130,21 @@ Nachdem Sie ein neues Dokument in DocBits mit den ausgewählten korrekten Dokume
 
 ### **Schritt 2: Felder in DocBits hinzufügen**
 
-1.  Navigieren Sie zu **Settings** -> **Document Processing** -> **Document Types**.
+1.  Navigieren Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Dokumenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert.</p></figcaption></figure>
-2.  Wählen Sie das Menü **Fields** für den Dokumenttyp, in dem Sie die Felder hinzufügen möchten.
+2.  Wählen Sie das Menü **Felder** für den Dokumenttyp, in dem Sie die Felder hinzufügen möchten.
 
-    <figure><img src="../../../.gitbook/assets/docbits_docbits_image_8.png" alt="DocBits Bild"><figcaption></figcaption></figure>
-3.  Unter **Mehrwertsteuer & Beträge** erstellen Sie sechs neue Felder wie folgt:
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-de.png" alt="Dokumenttypen-Seite mit dem Link Felder des Typs Rechnung hervorgehoben"><figcaption></figcaption></figure>
+3.  Unter **Steuersätze & Beträge** erstellen Sie sechs neue Felder wie folgt:
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_8.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-de.png" alt="Felder-Seite des Dokumenttyps Rechnung mit der Schaltfläche Feld erstellen in der Gruppe Steuersätze & Beträge"><figcaption></figcaption></figure>
 
 <table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><strong>Titel</strong></td><td><strong>Feldtyp</strong></td><td><strong>Liste von Werten</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_13.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_11.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_12.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country_2, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_country_3, ein Dropdown-Feld mit der Liste Tax_Country"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_10.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_14.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt=""><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_code_without_country, ein Dropdown mit der Liste Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-de.png" alt="Dialog Details zum Dokumentenfeld für tax_code_without_country_2, ein Dropdown mit der Liste Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt=""><figcaption></figcaption></figure></div>
 
 4.  Nach dem Speichern jedes Feldes klicken Sie auf **Einstellungen speichern**, um die Änderungen anzuwenden.
 
@@ -152,18 +152,18 @@ Nachdem Sie ein neues Dokument in DocBits mit den ausgewählten korrekten Dokume
 
 ### **Schritt 3: Layout bearbeiten**
 
-1.  Gehen Sie zu **Settings** -> **Document Processing** -> **Document Types**.
+1.  Gehen Sie zu **Einstellungen** -> **Dokumentenverarbeitung** -> **Dokumenttypen**.
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-de.png" alt="Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert."><figcaption><p>Dokumenttypen: Wählen Sie beim entsprechenden Typ die Felder. Es wurden keine Schalter verändert.</p></figcaption></figure>
-2.  Öffnen Sie das Menü **Layout bearbeiten** für den Dokumenttyp, den Sie bearbeiten möchten.
+2.  Öffnen Sie das Menü **Layouts** für den Dokumenttyp, den Sie bearbeiten möchten.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_19.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-de.png" alt="Dokumenttypen-Seite mit dem Link Layouts des Typs Rechnung hervorgehoben"><figcaption></figcaption></figure>
 3.  Wählen Sie die entsprechende **Dokumentenherkunft** aus, für die Sie die Steuercodes anwenden möchten.
 
     <figure><img src="../../../.gitbook/assets/TaxCodes_26.png" alt=""><figcaption></figcaption></figure>
 4.  Scrollen Sie nach unten zum Abschnitt **Tax Details**.
 
-    <figure><img src="../../../.gitbook/assets/TaxCodes_21.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-21-20261207-de.png" alt="Layout Builder mit der Gruppe Tax Details und den Feldern für Nettobetrag, Steuerbetrag und Steuersatz"><figcaption></figcaption></figure>
 5. Erweitern Sie das Dropdown-Menü **Form-Elemente**.
 6.  Verwenden Sie im Abschnitt Steuerdetails das **Sub Group** Werkzeug. Ziehen Sie es neben ein vorhandenes Feld.
 

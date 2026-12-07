@@ -4,7 +4,7 @@
 
 Access Control defines, for a single **group** (role), exactly what its members may do — both at the **document-type level** (which document types they see and which actions they may perform) and at the **field level** (which individual fields they may read or edit).
 
-Permissions are always evaluated **per group**. A user inherits the permissions of every group they belong to.
+Permissions are always evaluated **per group**. A user inherits the permissions of every group they belong to; if several groups set different levels for the same action, the **highest** permission applies.
 
 {% hint style="info" %}
 Access Control is only enforced when the **Groups & Permissions** system is switched on (see [Activating Permissions](activating-permissions.md)). **Administrators always bypass Access Control** and can see and do everything, regardless of the settings on this page. If a user cannot see or do something they should, see [Troubleshooting](troubleshooting.md).
@@ -28,6 +28,10 @@ Access Control is part of the Groups & Permissions system. Switch it on with the
 
 <figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group&#39;s row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
 
+## The Access Control page
+
+The page shows the group name as heading, an arrow back to **Groups and Permissions** and a **Save** button for the matrix.
+
 ## How a permission is evaluated
 
 When a user tries to do something with a document, DocBits checks, in order:
@@ -41,7 +45,7 @@ When a user tries to do something with a document, DocBits checks, in order:
 
 Each row in the matrix is one document type (Invoice, Credit Note, Purchase Order, …).
 
-The first column is an **Enabled / Disabled** toggle. Disable it and the group cannot use that document type at all — it disappears from their dashboard. Enable it and the seven action columns become editable.
+The **Access** column shows a badge, **ENABLED** or **Disabled**, which you click to switch. Disable it and the group cannot use that document type at all — it disappears from their dashboard, and the row is greyed out. Enable it and the seven action columns become editable. New or not yet configured document types start as Disabled with **No Access**. Each column heading has an (i) tooltip that explains the action.
 
 | Action | Controls whether the group can… |
 |--------|----------------------------------|
@@ -52,6 +56,8 @@ The first column is an **Enabled / Disabled** toggle. Disable it and the group c
 | **Mass Update** | Apply a bulk update to several documents at once. |
 | **First Approval** | Grant the first-level approval. |
 | **Second Approval** | Grant the second-level approval. |
+
+The last row, **Unclassified**, covers documents that have no document type yet. It is always enabled, offers only **Everyone** and **Owner** (default **Owner**) and has no approval columns.
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Access Control permission matrix"><figcaption><p>The document-type permission matrix. Here the <strong>Invoice</strong> type is enabled and its actions are set to different access scopes; the other types are disabled.</p></figcaption></figure>
 
@@ -77,7 +83,7 @@ Every action column is a dropdown. The value you pick answers the question *"for
 
 Approving a document triggers **two actions** behind the scenes: DocBits first **saves** the document and then moves it to the approved status. The save step needs **Edit** permission, so the two permissions are linked.
 
-A user who is given only **First Approval** or **Second Approval** — but *not* **Edit** — runs into a permission error on the save step and cannot approve the document.
+A user who is given only **First Approval** or **Second Approval** — but *not* **Edit** — may run into a permission error on the save step and not be able to approve the document.
 
 {% hint style="warning" %}
 Whenever you grant **First Approval** or **Second Approval**, also grant **Edit** (and **View**) on the same document type. An approval permission on its own is not enough.
@@ -85,13 +91,13 @@ Whenever you grant **First Approval** or **Second Approval**, also grant **Edit*
 
 ## Field-level permissions
 
-Click a document-type row to open the **Field Permissions** panel underneath. Fields are organised into tabs (for example *Table columns*, *Invoice details*, *Payment details*, *Tax rates & Amounts*). Each field has its own access level:
+Click the name of an enabled document type to open the **Field Permissions** panel underneath. The panel has its own **Save** and a **Close** button; the **Save** at the top of the page saves only the matrix above, so save both after changing both. Fields default to **Read/Write**. Fields are organised into tabs (for example *Table columns*, *Invoice details*, *Payment details*, *Tax rates & Amounts*). Each field has its own access level:
 
 | Level | Effect on the field |
 |-------|---------------------|
 | **Read/Write** | The field is visible **and** editable. |
 | **Read Only** | The field is visible but **cannot be edited** (greyed out). |
-| **Approval** | The field can be edited, but the change must go through an **approval workflow** before it is applied. |
+| **Approval** | The field is marked as subject to approval. |
 | **No Access** | The field is **hidden entirely** — the user never sees it. |
 
 {% hint style="info" %}

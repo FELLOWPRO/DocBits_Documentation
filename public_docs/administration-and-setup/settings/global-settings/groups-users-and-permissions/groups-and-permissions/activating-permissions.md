@@ -1,6 +1,6 @@
 # Activating Permissions
 
-The group-based permission system is switched on or off with one toggle, **Activate/de-activate Groups & Permissions**, at the top of **Settings → Organization & Access → Groups and Permissions**. The switch affects every user of the organization at once, so decide deliberately when to change it.
+The group-based permission system is switched on or off with one toggle, **Activate/de-activate Groups & Permissions**, at the top of **Settings → Organization & Access → Groups and Permissions**. The switch affects every user of the organization at once and is saved immediately, so decide deliberately when to change it.
 
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
 DocBits Groups & Permissions Tutorial: Set User Roles, Access Rights & Secure Your Workspace
@@ -9,7 +9,7 @@ DocBits Groups & Permissions Tutorial: Set User Roles, Access Rights & Secure Yo
 | | Switched on | Switched off |
 |---|---|---|
 | Group list on the page | Shown; you can create groups and set permissions | Not shown |
-| Access for users | Non-admin users get only what their groups allow | Group permissions are not applied; users typically have unrestricted access to all resources |
+| Access for users | Non-admin users get only what their groups allow; if a user is in several groups, the highest permission per action applies | Group permissions are not applied; all users have full access |
 | Organization administrators | Never restricted | Never restricted |
 
 ## Enabling the permission system
@@ -23,25 +23,16 @@ DocBits Groups & Permissions Tutorial: Set User Roles, Access Rights & Secure Yo
 <figure><img src="../../../../../.gitbook/assets/group-permission-matrix-20261207.png" alt="Access Control page of a group with Access, List, View, Edit, Delete, Mass Update and approval levels per document type"><figcaption><p>The permission matrix of a group (see <a href="access-control.md">Access Control</a>).</p></figcaption></figure>
 
 {% hint style="warning" %}
-Before you switch the system on in a live organization, set up the groups and their permissions first and test them with a non-admin test user. A user who belongs to no group with the needed permissions may lose access to documents and actions they use today.
+Before you switch the system on in a live organization, set up the groups and their permissions first and test them with a non-admin test user. A document type that no group has enabled is not available to non-admin users. A user who belongs to no group is limited to the documents they uploaded or that are assigned to them on the dashboard, so check that every user is in the right group.
 {% endhint %}
 
-## Only Assigned Documents
+## Limiting users to their own or assigned documents
 
-If a group offers the **Only assigned documents** option, it controls the visibility of documents for the members of that group:
-
-* **Off**: members who have the view permission can see all documents of the permitted document types, regardless of assignment.
-* **On**: members can only see documents that are assigned to them or to a group they belong to.
-
-**Example.** A user in the "Sales" group can see every invoice that the group may view while the option is off. With the option on, the user only sees invoices assigned to them or to "Sales". 
-
-{% hint style="warning" %}
-With the option on, documents that nobody has assigned to the user or their group are invisible to that user. Check your assignment process before you switch it on, otherwise users may think documents are missing.
-{% endhint %}
+There is no separate switch for this. In the group's [Access Control](access-control.md), set the scope of an action such as **List** or **View** to **Owner**, **Assignee** or **Owner & Assignee**. Members then only see or handle documents they uploaded or that are assigned to them or to one of their groups. Documents that nobody has assigned are invisible to such members, so check your assignment process before you use these scopes.
 
 ## Disabling the permission system
 
-* When the permission system is switched off, group permissions are not applied and users typically have unrestricted access to all resources.
+* When the permission system is switched off, the group settings stay stored but are not applied, and all users have full access.
 * This can be useful when open collaboration is temporarily required.
 * The risk of data leakage or unauthorized access increases, because users may be able to open sensitive information they are not authorized to see.
 

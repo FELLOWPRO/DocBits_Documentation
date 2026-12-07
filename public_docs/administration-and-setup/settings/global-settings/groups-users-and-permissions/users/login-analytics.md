@@ -1,46 +1,33 @@
-# Login Analytics
+# Sign-ins (Activity & Audit)
 
-## Video tutorial: Company, subscription and audit
+The **Sign-ins** tab shows administrators when people signed in to DocBits, how they signed in, and which attempts failed. It replaces the former Login Analytics page; the old address `/settings/login-analytics` opens this tab.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/en.mp4" %}
-Company information, subscription plan and audit logs in DocBits
-{% endembed %}
+> **Access:** Open **Settings → System & Administration → Activity & Audit** with an administrator account and choose the **Sign-ins** tab. For the last login of a single user, the [Users](README.md) page is enough.
 
-The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
+## Find sign-ins
 
-**Login Analytics** gives administrators a read-only, organization-wide view of *when* and *how often* people sign in to DocBits. It answers questions like "are logins trending up?", "how many distinct users were active this month?" and "when do the usage peaks happen?" — without exposing any individual user's credentials or personal data.
+| Control | What it does |
+|---|---|
+| **Search** | Finds sign-ins of a person. Enter at least two characters. |
+| **Period** | Limits the list to the last 7, 30 or 90 days (default: 30). Longer periods are offered only if the environment keeps that much history. |
+| **Result** | Shows only **Successful** or only **Failed** sign-ins; without a choice, both are shown. |
+| **Refresh** | Loads the list again. |
 
-> **Access:** Open **Settings → Organization & Access → Users** and click the **Login Analytics** button in the top-right corner (`/settings/login-analytics`).
+## Chart and summary
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-en.png" alt="Login analytics overview."><figcaption><p>Login analytics overview.</p></figcaption></figure>
+Above the table, a chart shows successful and failed sign-ins over the selected period, with a sentence that sums up the period (number of sign-ins and of distinct people). If failed attempts exist, the sentence links to them so you can filter the list with one click.
 
-## Time range
+## Table
 
-Pick the period to analyze with the selector in the top-right: **7D**, **30D**, **90D**, **180D**, **Year**, or **Custom** for a free date range. Everything on the page — the chart and the summary cards — recalculates for the period you choose.
+| Column | Meaning |
+|---|---|
+| **User** | The person who signed in. |
+| **When** | Date and time of the attempt. |
+| **Method** | How the person signed in: password, SAML, Microsoft, Google or other. |
+| **Result** | **Successful** or **Failed**. Repeated failed attempts in a row are shown as one entry with their number. |
+| **Reason** | For failed attempts the reason, for example a wrong password. |
+| **Browser · Device** | The browser and the kind of device (desktop, tablet or mobile). |
 
-The **Data Information** banner restates the exact window in view (e.g. *Showing data from 19.05.2026 to 18.06.2026*), so it is always clear which dates the numbers cover.
+User, When, Method and Result can be sorted by clicking the heading. The table shows 10, 25 or 50 entries per page.
 
-## Login activity chart
-
-The chart plots two series over the selected period:
-
-| Series | Meaning |
-|--------|---------|
-| **Total Logins** | The number of sign-ins per day, including repeated logins by the same person. |
-| **Unique Users** | How many *distinct* users signed in that day. |
-
-Hover over any point to read the exact value for that day. Peaks show your busiest days; a flat **Unique Users** line under a spiky **Total Logins** line means a few people logged in many times.
-
-## Summary cards
-
-Below the chart, three cards summarize the whole selected period:
-
-| Card | Meaning |
-|------|---------|
-| **Total Logins** | All sign-ins across the period. |
-| **Unique Users** | Distinct users who signed in at least once. |
-| **Avg/Day** | Average number of logins per day over the period. |
-
-## Privacy
-
-Login Analytics reports **aggregate** numbers only — counts and trends for the organization as a whole. It does not list individual users, email addresses, or IP addresses. To see or edit a specific person's account, use the [Users](README.md) page instead.
+Accounts and their rights are changed on the [Users](README.md) page. For who created, changed or deleted resources, see [Access Audit](../../../log-settings/access-audit.md).

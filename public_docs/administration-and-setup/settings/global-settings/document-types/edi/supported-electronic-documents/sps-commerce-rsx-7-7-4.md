@@ -4,8 +4,10 @@ description: SPS COMMERCE RSX 7.7.4 electronic document support in DocBits
 
 # SPS COMMERCE RSX 7.7.4
 
+Use this page when trading partners send retail transactions as SPS Commerce RSX (Retail Standard XML) files. DocBits reads the XML and uses it for the preview and the document fields.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [International](international.md). Invoice, order, response and despatch mappings are distinct. File processing does not itself provide a Peppol access point or trading-partner connectivity.
+SPS Commerce RSX is a retail XML format, not a Peppol format. File processing does not itself provide trading-partner connectivity.
 {% endhint %}
 
 | Property             | Value                                          |
@@ -15,16 +17,13 @@ Check the country guide for version limits, effective configuration and the coun
 | **Format**           | XML                                            |
 | **Standard**         | SPS Commerce RSX 7.7.4 (Retail Standard XML)   |
 
-SPS Commerce RSX (Retail Standard XML) 7.7.4 is an EDI-to-XML translation standard used in the retail supply chain. It provides XML representations of common EDI transactions including invoices (810), purchase orders (850), and advance ship notices (856). SPS Commerce is a leading EDI provider connecting retailers with suppliers.
+SPS Commerce RSX (Retail Standard XML) 7.7.4 is an EDI-to-XML translation standard used in the retail supply chain. It provides XML representations of common EDI transactions including invoices (810), purchase orders (850), and advance ship notices (856).
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `SPS COMMERCE RSX 7.7.4`). Invoice, purchase order, advance ship notice, purchase order acknowledgment and purchase order change each have their own rule entry with classification, transformation, preview and extraction paths. The [International guide](international.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
 
 ## Related
 
 * [Supported Electronic Documents](./)
+* [International guide](international.md)

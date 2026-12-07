@@ -66,6 +66,4 @@ A component check confirms configuration presence. It is not an end-to-end proce
 
 ## Related format reference
 
-- [🇵🇾 PARAGUAY DTE](../paraguay-dte.md)
 - [🇵🇾 PARAGUAY SIFEN](../paraguay-sifen.md)
-- [🇵🇾 PARAGUAY SIFEN 150](../paraguay-sifen-150.md)

@@ -65,5 +65,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 - [🇵🇱 KSEF](../ksef.md)
-- [🇵🇱 KSEF FA2](../ksef-fa2.md)
-- [🇵🇱 KSEF FA3](../ksef-fa3.md)

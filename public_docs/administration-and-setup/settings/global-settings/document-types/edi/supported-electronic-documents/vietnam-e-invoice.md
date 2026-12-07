@@ -7,7 +7,7 @@ description: Ondersteuning voor VIETNAM E-INVOICE elektronisch document in DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Vietnam](countries/vietnam.md). Het label noemt geen versie. Controleer de naamruimte en het schema van de bron in plaats van aan te nemen dat alle belastingplatformexports dezelfde structuur hebben.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Vietnam](vietnam.md). Het label noemt geen versie. Controleer de naamruimte en het schema van de bron in plaats van aan te nemen dat alle belastingplatformexports dezelfde structuur hebben.
 {% endhint %}
 
 | Eigenschap | Waarde |

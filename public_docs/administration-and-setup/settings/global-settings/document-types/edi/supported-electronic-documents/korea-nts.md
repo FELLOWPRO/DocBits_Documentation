@@ -7,7 +7,7 @@ description: Ondersteuning voor KOREA NTS elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zuid-Korea](countries/korea.md). De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zuid-Korea](korea.md). De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform.
 {% endhint %}
 
 | Eigenschap           | Waarde                          |

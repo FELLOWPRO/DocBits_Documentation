@@ -7,7 +7,7 @@ description: Ondersteuning voor KAZAKHSTAN ESF elektronische documenten in DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Kazachstan](countries/kazakhstan.md). Het label vermeldt geen versie. Controleer het werkelijke XML-schema en leid verzending naar het belastingplatform niet af uit ondersteuning voor extractie.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Kazachstan](kazakhstan.md). Het label vermeldt geen versie. Controleer het werkelijke XML-schema en leid verzending naar het belastingplatform niet af uit ondersteuning voor extractie.
 {% endhint %}
 
 | Eigenschap           | Waarde                                               |

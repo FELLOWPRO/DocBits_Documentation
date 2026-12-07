@@ -7,7 +7,7 @@ description: Ondersteuning voor INVOICENOW elektronisch document in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Singapore](countries/singapore.md). Controleer de Singaporese profielidentificaties. Een nationaal profiel en algemeen Peppol BIS kunnen dezelfde UBL-syntaxis gebruiken zonder alle bedrijfsregels te delen.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Singapore](singapore.md). Controleer de Singaporese profielidentificaties. Een nationaal profiel en algemeen Peppol BIS kunnen dezelfde UBL-syntaxis gebruiken zonder alle bedrijfsregels te delen.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -18,6 +18,10 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Standaard** | InvoiceNow (IMDA) |
 
 InvoiceNow is het nationale e-factureringsinitiatief van Singapore, gebouwd op het Peppol-netwerk en geleid door de IMDA (Infocomm Media Development Authority). Het stelt bedrijven in staat gestructureerde elektronische facturen uit te wisselen via Peppol Access Points in het UBL 2.1-formaat.
+
+## InvoiceNow SG
+
+DocBits heeft ook een vermelding **InvoiceNow SG**. Dit is de Singaporese lokalisatie van de Peppol BIS Billing-standaard: ze breidt het basismodel van Peppol uit met Singapore-specifieke bedrijfsregels, GST-verwerking en eisen voor identificatie met het UEN (Unique Entity Number). Beide vermeldingen gebruiken UBL 2.1 XML, dezelfde voorvertoning en dezelfde componenten en worden daarom op deze pagina beschreven. Controleer de Singaporese profielidentificatoren.
 
 ## Ondersteuningsstatus
 
@@ -33,6 +37,5 @@ InvoiceNow is het nationale e-factureringsinitiatief van Singapore, gebouwd op h
 
 ## Gerelateerd
 
-* [InvoiceNow SG](invoicenow-sg.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
 * [Ondersteunde elektronische documenten](./)

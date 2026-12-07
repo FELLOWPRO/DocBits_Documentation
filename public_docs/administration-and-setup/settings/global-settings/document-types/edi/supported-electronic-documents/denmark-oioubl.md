@@ -7,7 +7,7 @@ description: Ondersteuning voor Deens OIOUBL 2.1 elektronisch document in DocBit
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Denemarken](countries/denmark.md). OIOUBL en Peppol BIS zijn verschillende profielen. Alleen UBL-syntaxis identificeert het nationale profiel niet.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Denemarken](denmark.md). OIOUBL en Peppol BIS zijn verschillende profielen. Alleen UBL-syntaxis identificeert het nationale profiel niet.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -91,5 +91,5 @@ Het rootelement is `<Invoice>` (of `<CreditNote>`) in de UBL 2.1-namespace `urn:
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](../currently-supported-e-invoice-standards/README.md)
+- [Momenteel ondersteunde e-factuurstandaarden](README.md)
 - [Ondersteunde elektronische documenten](./)

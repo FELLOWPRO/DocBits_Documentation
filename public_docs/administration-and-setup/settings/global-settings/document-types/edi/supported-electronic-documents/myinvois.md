@@ -7,7 +7,7 @@ description: Ondersteuning voor MYINVOIS elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Maleisië](countries/malaysia.md). De onderzochte extractieroute is gebaseerd op XML. Het nationale platform accepteert ook JSON, maar dat bevestigt geen JSON-importondersteuning in deze DocBits-toewijzing.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Maleisië](malaysia.md). De onderzochte extractieroute is gebaseerd op XML. Het nationale platform accepteert ook JSON, maar dat bevestigt geen JSON-importondersteuning in deze DocBits-toewijzing.
 {% endhint %}
 
 | Eigenschap           | Waarde                                                          |

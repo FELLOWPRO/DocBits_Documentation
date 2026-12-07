@@ -96,7 +96,7 @@ Het bestaande [Touchless Intelligence](../../administration-and-setup/touchless-
 
 ## Instellingenassistent: aanvullende acties en pagina-uitleg
 
-De [Instellingenassistent](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), inclusief proactieve waarschuwingen voor e-mail/FTP-gezondheid, is al uitgebracht in VESTA. NOVA voegt acties en context toe aan die bestaande ervaring:
+De [Instellingenassistent](../../administration-and-setup/settings/settings-assistant/README.md), inclusief proactieve waarschuwingen voor e-mail/FTP-gezondheid, is al uitgebracht in VESTA. NOVA voegt acties en context toe aan die bestaande ervaring:
 
 * **Verbindingsacties vanuit een gezondheidswaarschuwing.** Open de betreffende verbinding, bekijk de beschikbare actie en bevestig deze vanuit de assistent. Gezondheidswaarschuwingen kunnen ook worden gesloten. De basis waarschuwingkaarten per kanaal en hun fout-/opnieuwprobeerinformatie bestaan al in VESTA.
 * **Zichtbare geschiedenis van deactivering.** Waar vastgelegd, toont een uitgeschakelde import wanneer deze is uitgeschakeld en door wie.
@@ -137,7 +137,7 @@ Zie [E-documentvalidatieregels](../../administration-and-setup/settings/document
 * **Onderssteuning voor ondertekende e-mail.** Opaque-ondertekende S/MIME-berichten met facturen kunnen worden uitgepakt in plaats van overgeslagen.
 * **Geschiedenis en status van e-mailconfiguratie.** Importinstellingen tonen wie de configuratie als laatste heeft opgeslagen of geactiveerd. De schakelaar voor inkomende e-mail weerspiegelt de opgeslagen actieve status, inclusief een nieuw opgeslagen configuratie.
 
-Zie [FTP-import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) en [Een FTP-importverbinding testen](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Zie [FTP-import](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) en [Een FTP-importverbinding testen](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Documentverwerking en extractie
 

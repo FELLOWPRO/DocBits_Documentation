@@ -7,7 +7,7 @@ description: Ondersteuning voor SI-UBL 2.0 elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Nederland](countries/netherlands.md). Een UBL-bestand is niet automatisch SI-UBL 2.0. Controleer de aanpassingsidentificatie en de bijbehorende nationale toewijzing.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Nederland](netherlands.md). Een UBL-bestand is niet automatisch SI-UBL 2.0. Controleer de aanpassingsidentificatie en de bijbehorende nationale toewijzing.
 {% endhint %}
 
 | Eigenschap           | Waarde                               |

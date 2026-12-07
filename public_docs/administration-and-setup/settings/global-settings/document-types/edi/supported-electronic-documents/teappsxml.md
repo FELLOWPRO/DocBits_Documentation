@@ -7,7 +7,7 @@ description: Ondersteuning voor TEAPPSXML elektronisch document in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Finland](countries/finland.md). Controleer de bronversie voordat u een toewijzing kiest. Het TEAPPSXML-label vermeldt geen versie.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Finland](finland.md). Controleer de bronversie voordat u een toewijzing kiest. Het TEAPPSXML-label vermeldt geen versie.
 {% endhint %}
 
 | Eigenschap | Waarde |

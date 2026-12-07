@@ -7,7 +7,7 @@ description: Ondersteuning voor Ecuador SRI (Factura Electrónica, SRI 1.0.0 –
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Ecuador](countries/ecuador.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en het type brondocument.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Ecuador](ecuador.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Controleer de daadwerkelijk gebruikte toewijzing en het type brondocument.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -93,5 +93,5 @@ Het hoofdelement is `<factura>` met `id="comprobante"`. Het `version`-attribuut 
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](../currently-supported-e-invoice-standards/README.md)
+- [Momenteel ondersteunde e-factuurstandaarden](README.md)
 - [Ondersteunde elektronische documenten](./)

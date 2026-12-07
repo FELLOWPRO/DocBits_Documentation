@@ -7,7 +7,7 @@ description: Ondersteuning voor elektronisch document ZATCA TAX INVOICE in DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Saoedi-Arabië](countries/saudi-arabia.md). Deze labels beschrijven verschillende processen en factuurvarianten. Het parseren bewijst geen ondertekening, fiscale goedkeuring of rapportage via ZATCA.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Saoedi-Arabië](saudi-arabia.md). Deze labels beschrijven verschillende processen en factuurvarianten. Het parseren bewijst geen ondertekening, fiscale goedkeuring of rapportage via ZATCA.
 {% endhint %}
 
 | Eigenschap | Waarde |

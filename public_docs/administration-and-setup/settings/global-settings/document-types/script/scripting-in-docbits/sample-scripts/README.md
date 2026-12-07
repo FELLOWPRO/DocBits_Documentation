@@ -28,6 +28,6 @@ Productieklare scriptvoorbeelden voor veelvoorkomende DocBits-automatiseringstoe
 ### Verouderde Voorbeelden
 - [Berekening Totale Kosten](calculating-total-charges-script-for-docbits-1.md) — Vracht- en verpakkingsbedragen optellen
 - [Lege Regels Verwijderen](delete-lines-with-empty-quantity-and-amount.md) — Rijen met nul hoeveelheid/bedrag verwijderen
-- [Exportcertificaat Referentienummers](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Referentienummers aanvullen met voorloopnullen
-- [Uitgebreide Factuurnummers](generating-extended-invoice-numbers-script-for-docbits-1.md) — Factuurnummer en PO-nummer samenvoegen
+- [Exportcertificaat Referentienummers](more-examples.md) — Referentienummers aanvullen met voorloopnullen
+- [Uitgebreide Factuurnummers](more-examples.md) — Factuurnummer en PO-nummer samenvoegen
 - [USD als Standaardvaluta](usd-as-default-currency.md) — USD instellen als standaardvaluta

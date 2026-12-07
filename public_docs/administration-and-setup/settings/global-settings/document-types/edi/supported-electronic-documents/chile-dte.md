@@ -7,7 +7,7 @@ description: Ondersteuning voor CHILE DTE elektronische documenten in DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Chili](countries/chile.md). Selecteer het bedrijfsdocumenttype voordat u de velden controleert. Facturen, creditnota’s en leveringsinformatie gebruiken verschillende toewijzingen.
+Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Chili](chile.md). Selecteer het bedrijfsdocumenttype voordat u de velden controleert. Facturen, creditnota’s en leveringsinformatie gebruiken verschillende toewijzingen.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -92,5 +92,5 @@ Het envelop-element is `<EnvioDTE>` en elke DTE is verpakt in `<DTE><Documento>`
 
 ## Zie ook
 
-- [Momenteel ondersteunde e-facturatiestandaarden](../currently-supported-e-invoice-standards/README.md)
+- [Momenteel ondersteunde e-facturatiestandaarden](README.md)
 - [Ondersteunde elektronische documenten](./)

@@ -16,6 +16,8 @@
 
 规则按**文档类型**定义，并作用于该类型的每个文档：在处理过程中以及每次保存文档时运行。
 
+所有能打开设置的人都可以查看并测试这些规则。创建、编辑、激活、导入和删除规则需要**组织管理员**权限；其他用户会收到“需要组织管理员”的错误。
+
 ### 它们解决的问题
 
 | 业务需求                                                     | 不使用自定义规则时                     | 使用自定义规则时                                                                                  |
@@ -44,7 +46,7 @@
 <figure><img src="../../../../.gitbook/assets/doc-types-rules-links.png" alt="The document type card with the Validation Rules link"><figcaption><p>文档类型卡片上的链接</p></figcaption></figure>
 
 {% hint style="warning" %}
-**该开关会取代内置的金额检查。** 当某个文档类型启用了自定义校验规则时，硬编码的检查“总金额 = 净额 + 税额”以及行金额 / 折扣检查**不会**为该文档类型运行；由可配置的规则取代它们。在开启之前，请将您依赖的检查重建为规则（参见 [recipes](custom-validation-rules.md#recipes)）。关闭该开关会恢复内置检查。所有其他字段校验（必填字段、格式、主数据）仍会继续运行。
+**该开关会改变金额检查的运行方式。** 当某个文档类型启用了自定义校验规则时，金额检查由规则来执行：合计检查（“总金额 = 净额 + 税额”）会以**已激活的系统默认规则**（`totals_sum_check_us` / `totals_sum_check_eu`）的形式恢复，因此您无需重新创建。行金额 / 折扣检查（`line_total_math*`）是系统默认规则，默认**未激活**；如果您依赖它，请激活适合您文档的那一条。参见[系统默认规则目录](custom-validation-rules.md#系统默认规则目录)。所有其他字段校验（必填字段、格式、主数据）仍会继续运行。
 {% endhint %}
 
 ## 规则列表
@@ -53,7 +55,9 @@
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list.png" alt="Custom validation rule management with configuration names hidden."><figcaption><p>隐藏了配置名称的自定义校验规则管理界面。</p></figcaption></figure>
 
-每张卡片显示规则的名称和描述，以及**level**（Header / Line / Table）、**severity**（Error / Warning）、错误所附加的 **field** 及其 **source** 的标记。使用右侧的开关启用或停用规则，使用 **⋮** 菜单编辑、复制或删除规则。可以按 level（**All / Header / Line / Table**）和 state（**All / Active / Inactive**）筛选列表，或对列表进行搜索。
+每张卡片显示规则的名称和描述，以及**level**（Header / Line / Table / Field group）、**severity**（Error / Warning）、错误所附加的 **field** 及其 **source** 的标记。使用右侧的开关启用或停用规则，使用 **⋮** 菜单编辑、复制、导出或删除规则。可以按 level（**All / Header / Line / Table / Field group**）和 state（**All / Active / Inactive**）筛选列表，或对列表进行搜索。每张卡片还会显示最后更改该规则的人及时间。开关会立即保存。
+
+工具栏上有 **Import** 和 **Export** 按钮。Export 会将该文档类型的规则写入文件；Import 会将此类文件读入相同或其他文档类型或组织。规则的 **⋮** 菜单还提供针对该单条规则的 **Export**。依赖导入的规则之前，请先用 **Test rule** 检查它们。
 
 ### System default、Customized 与 Custom 规则
 
@@ -65,9 +69,22 @@
 
 对系统默认规则的更改绝不会影响其他组织。
 
+### 系统默认规则目录
+
+DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条也提供给贷项通知单等其他文档类型）。请开启您需要的规则；Active 表示该规则无需您的任何操作即会运行。
+
+| 规则键 | 检查内容 | 默认状态 |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | 总金额 = 净额 + 税额（容差 0.05 / 0.10；电子文档会跳过） | **Active** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | 行总额 = 数量 × 单价，含折扣变体 | Inactive |
+| `lines_sum_matches_net` | 各行加总等于净额（Warning） | Inactive |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | 德国增值税号格式、SEPA IBAN 格式、允许的德国税率 | Inactive |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | 日期合理性 | Inactive |
+| `line_quantity_positive` | 行数量大于零 | Inactive |
+
 ## 创建规则
 
-点击 **New rule**。构建器包含三个步骤。**Test rule** 和 **Save** 位于右上角。
+点击 **New rule**。构建器包含三个步骤。**Test rule** 和 **Save** 位于右上角。**Save** 会保存规则并立即激活它；如果规则暂时不应运行，请在列表中将其关闭。
 
 ### 步骤 1 — 名称与范围
 
@@ -82,7 +99,7 @@
 | **Description**                    | 供其他管理员参考的可选说明。                                                                                                                                                      |
 | **Table name**                     | _仅用于表格行。_ 被检查行的表格，例如 `INVOICE_TABLE`。                                                                                                                           |
 | **Attach error to field / column** | 在 validation screen 上显示错误的字段（对于表格行则是列）。                                                                                                                       |
-| **Log execution**                  | 每次评估写入一条日志记录，包括规则应用或未应用的原因。参见 [Logs](custom-validation-rules.md#logs)。                                                                              |
+| **Log execution**                  | 每次评估写入一条日志记录，包括规则应用或未应用的原因。参见[规则执行日志](rule-execution-logs.md)。                                                                              |
 
 #### 规则级别
 
@@ -91,6 +108,9 @@
 | **Header field** | 每个文档运行一次                                | 一个表头字段                | `header.*`, `doc.*`                                                              | “Supplier tax ID is required for German invoices”      |
 | **Table line**   | 所选表格的每一行运行一次                        | 失败行的单元格              | `row.*`（当前行）, `header.*`, `doc.*`                                            | “Quantity must be greater than zero”                   |
 | **Whole table**  | 每个文档运行一次，同时查看所有行                | 一个表头字段                | 跨行的汇总（`sum()`, `count()`, `min()`, `max()`）, `header.*`, `doc.*`            | “The line net amounts must add up to the net amount”   |
+| **Field group**  | 字段组的每个实例各运行一次                      | 该字段组实例                | 该组的字段（`group.*`）, `header.*`, `doc.*`                                      | 适用于重复字段组每个实例的检查                          |
+
+**Whole table** 规则只提供 **Formula** 检查；该级别不提供其他检查。对于 **Field group** 规则，步骤 1 会显示 **Field group** 选择器（该规则在列表中带有标记 *Field group · name*）。
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Step 1 for a table line rule"><figcaption><p>表格行规则：被检查的表格以及显示错误的列</p></figcaption></figure>
 
@@ -219,7 +239,7 @@
 * **在处理过程中**，与其他校验一起，在提取和转换规则之后运行。
 * 在 validation screen 上**每次保存**文档时运行。
 * **规则更改之后**，现有文档**不会**一次性全部重新检查。每个文档会在下次保存或重新处理时用新规则重新检查。已经导出的文档不受影响。
-* 规则按优先级顺序运行（然后按 key）。一个字段只显示**一条**错误：如果两条规则在同一字段上失败，则以第一条为准；后续规则不会覆盖它。
+* 严重级别为 Error 的规则先于严重级别为 Warning 的规则运行；在每组内，顺序由规则键固定。没有优先级设置。一个字段只显示**一条**错误：如果两条规则在同一字段上失败，则以第一条为准；后续规则不会覆盖它。
 * 警告会被单独收集，绝不会遮盖错误：同时违反硬性规则的字段只显示该错误，此时也没有需要确认的内容。
 * 如果规则无法评估——例如公式中出现除以零——则会被跳过。有缺陷的规则绝不会错误地将文档标记为无效。
 
@@ -237,15 +257,9 @@
 
 ## Logs
 
-在规则中开启 **Log execution** 可记录每次评估。打开 **Document Types →（文档类型）→ Logs**。页面在卡片标题中显示文档类型和条目数量；刷新按钮会重新加载列表。
+在规则中开启 **Log execution** 可记录其评估。该选项默认关闭。之后每次评估都会显示在 **Document Types →（文档类型）→ Logs** 下，包含结果（**passed**、**failed** 或 **skipped**）、文档以及说明原因的条件跟踪。同一页面也会显示转换规则和布局选择规则的日志。
 
-使用 **Find by** 选择搜索方式——**Rule key**、**Rule ID** 或 **Document**——并在 **Selector** 中输入相应的值。按文档搜索时，**Rule Type** 为必填。使用 **Outcome**、**Executed** 以及 **From date** / **To date** 范围缩小结果。
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-en.png" alt="The rule execution logs"><figcaption><p>Rule Execution Logs 页面：上方是筛选条件，下方每次评估一行。在您搜索之前，表格会提示您应输入什么。</p></figcaption></figure>
-
-打开一个条目可查看其详细信息，包括 **Condition trace**：_Applies when_ 的每一行及其期望值、文档的实际值以及是否通过。参见 [Read the condition trace](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs)。
-
-同一页面也会显示转换规则和布局选择规则的日志。
+可按规则键、规则 ID 或文档搜索，并按规则类型、结果、规则是否已执行以及日期范围缩小列表。有关筛选条件、列、条目详情以及表增长的说明，请参阅[规则执行日志](rule-execution-logs.md)。分析完规则后，请再次关闭 **Log execution**。
 
 ## 配方
 
@@ -253,9 +267,9 @@
 
 **1. 金额超过 250 EUR 的德国发票需要供应商税号** Header field · Error · 附加到 _Supplier Tax ID_ · Applies when **All**：_Document Origin_ 为 _Deutsch_，_Total Amount_ 大于 _250_ · 检查 **Required** · 消息 “Supplier tax ID is missing. German invoices over 250 EUR must show it.” · 代码 `REQUIRED_CONDITIONAL`。
 
-**2. 表头合计相符**（取代内置检查）Header field · Error · 附加到 _Total Amount_ · 始终 · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`，容差 `0.01` · 消息 “Total {actual} does not equal net plus tax ({expected}).”
+**2. 表头合计相符**（已激活系统默认规则 `totals_sum_check_*` 的更严格变体）Header field · Error · 附加到 _Total Amount_ · 始终 · **Formula** `header.total_amount == header.total_net_amount + header.total_tax_amount`，容差 `0.01` · 消息 “Total {actual} does not equal net plus tax ({expected}).”
 
-**3. 各行加总等于净额**（取代内置检查）Whole table · Error · 附加到 _Total Net Amount_ · 始终 · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`，容差 `0.05` · 消息 “Line net amounts add up to {actual}, but the invoice net amount is {expected}.” · 代码 `LINES_HEADER_MISMATCH`。
+**3. 各行加总等于净额**（类似于未激活的系统默认规则 `lines_sum_matches_net`）Whole table · Error · 附加到 _Total Net Amount_ · 始终 · **Formula** `sum(row.NET_AMOUNT) == header.total_net_amount`，容差 `0.05` · 消息 “Line net amounts add up to {actual}, but the invoice net amount is {expected}.” · 代码 `LINES_HEADER_MISMATCH`。
 
 **4. 物料行的数量必须为正** Table line · Error · 表格 `INVOICE_TABLE`，列 `QUANTITY` · Applies when _row.ITEM\_NUMBER_ 不为空 · **Range** 最小值 `0.01` · 代码 `OUT_OF_RANGE`。
 
@@ -273,7 +287,7 @@
 
 ## 最佳实践
 
-* **先以警告形式开始。** 新规则先以 **Warning** 严重级别保存，观察几天（Test rule、日志），然后再切换为 **Error**。这样用户不会被强制更正该值，但在确认每一次命中之前都会被拦截。
+* **先以警告形式开始。** 由于保存会立即激活规则，请为新规则选择 **Warning** 严重级别，观察几天（Test rule、日志），然后再切换为 **Error**。这样用户不会被强制更正该值，但在确认每一次命中之前都会被拦截。
 * **一条规则，一条消息。** 几条带有清晰消息的小规则比一条大公式更容易理解。
 * **用 Applies when 取代副本。** 一条带条件的规则胜过为五个供应商分别复制五份。
 * **对金额要宽容。** 请始终为金额公式设置容差。
@@ -286,10 +300,10 @@
 | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 规则始终不报错                             | 该文档类型是否启用了此功能，规则是否为 **Active**？对该文档运行 **Test rule**：“skipped”表示 _Applies when_ 为假。                                 |
 | 空字段未被报告                             | 只有 **Required** 会报告空值。请添加一条 Required 规则。                                                                                            |
-| 内置的合计检查消失了                       | 在启用自定义规则期间这是预期行为。请将它们重建为 Formula 规则（配方 2 和 3）。                                                                     |
+| 行金额检查没有运行                         | 系统默认规则 `line_total_math*` 默认未激活。请激活适合的那一条，或创建 Formula 规则（配方 5）。合计检查是已激活的系统默认规则。                         |
 | 更改后的规则对文档没有影响                 | 文档会在下次保存时重新检查。请保存或重新处理该文档。                                                                                                |
 | Pattern 匹配了不应匹配的值                 | 模式会在值内部搜索。请用 `^` 和 `$` 锚定。                                                                                                          |
-| 字段上只显示两条错误中的一条               | 一个字段只显示第一条失败的规则。请调整优先级，或将其中一条规则附加到另一字段。                                                                       |
+| 字段上只显示两条错误中的一条               | 一个字段只显示第一条失败的规则（Error 先于 Warning）。请将其中一条规则附加到另一字段，或将它们合并为一条规则。                                                                       |
 | _Applies when_ 中缺少表格列                | 它们仅在 **Table line** 级别可用。                                                                                                                  |
 | 无法更改系统默认规则                       | 点击 **Customize** 创建您自己的副本。                                                                                                               |
 

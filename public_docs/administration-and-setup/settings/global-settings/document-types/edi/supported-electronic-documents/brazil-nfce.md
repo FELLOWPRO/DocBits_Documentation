@@ -7,7 +7,7 @@ description: DocBits 对 BRAZIL NFC-E 电子文档的支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [巴西](brazil.md). 它们属于不同的文档系列。已配置的 NFS-e 版本并不认证所有市级架构或所有国家服务发票版式。
+**依赖此格式之前。**巴西有多个文档系列，其架构各不相同：NF-e（货物，型号 55）、NFC-e（零售，型号 65）、CT-e（运输，型号 57）和 NFS-e（服务）。请选择与您文件的型号代码或命名空间相匹配的页面。国家概览：[巴西](brazil.md)。
 {% endhint %}
 
 | 属性                 | 值                                                     |
@@ -20,7 +20,11 @@ description: DocBits 对 BRAZIL NFC-E 电子文档的支持
 
 NFC-e（Nota Fiscal de Consumidor Eletrônica，`<mod>65</mod>`）是巴西面向最终消费者零售销售的电子发票。它与 NF-e XML 架构（`nfeProc` 命名空间）共用，但使用型号代码 65。NFC-e 文档通常使用买方的 CPF（个人税号），而不是 CNPJ；对于简单零售交易，每个行项目也不会包含 PIS/COFINS。
 
-## 支持状态
+## 在哪里找到
+
+打开 **设置 → 文档处理 → 文档类型**，选择文档类型并打开 **电子文档**。在那里您可以看到 DocBits 为此格式运行的三个步骤（转换、提取路径、预览）。请参阅[电子单据和 EDI 配置](../README.md)。
+
+## DocBits 提供的内容
 
 | 组件             | 状态        |
 | ---------------- | ----------- |
@@ -28,11 +32,15 @@ NFC-e（Nota Fiscal de Consumidor Eletrônica，`<mod>65</mod>`）是巴西面�
 | 字段提取         | ✅ 支持 |
 | 转换             | ✅ 支持 |
 
+这些是 DocBits 为此格式提供的步骤。它们并不认证数字签名，也不认证税务机关或网络的接受情况。上线之前，请使用您自己贸易伙伴的有代表性的文件进行测试。
+
 ## 默认预览
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="DocBits 中的巴西 NFC-e 预览"><figcaption><p>BRAZIL NFC-E 文档的 DocBits 默认预览</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="DocBits 中巴西 NF-e 的示例预览"><figcaption><p>巴西 NF-e 的示例预览。NFC-e 与 NF-e 共用 XML 架构，因此 DocBits 以同类版式呈现它。</p></figcaption></figure>
 
 ## 字段映射
+
+这些表格显示 DocBits 从 XML 文件中的何处读取每个值（XPath 列）。大多数读者只需关注第一列和最后一列：DocBits 字段及其备注。
 
 ### 发票抬头字段
 

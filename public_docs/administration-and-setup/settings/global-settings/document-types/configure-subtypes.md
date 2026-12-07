@@ -1,23 +1,23 @@
 # 配置子类型
 
-当同一文档类型的发票需要不同的字段、不同的验证布局或专属处理脚本时，请使用文档子类型。当前测试环境的列表为空；以下步骤适用于已创建的子类型，并非截图中已经完成的配置。先[创建子类型](document-sub-types.md)，然后打开 **Settings → Document Types**，选择文档类型，再打开 **Document Sub Types**（文档子类型）。在子类型行中，打开 **Actions**（三个点）。菜单提供 **Fields**、**Layout Builder** 和 **Scripts**；其中还包含[复制、编辑和删除](using-actions.md)。
+当同一文档类型的发票需要不同的字段、不同的验证布局或专属处理脚本时，请使用文档子类型。先[创建子类型](document-sub-types.md#添加子类型)，然后打开 **设置 → 文档处理 → 文档类型**，选择文档类型，再打开 **文档子类型**。在子类型行中，打开 **操作**（三个点）。菜单提供 **字段**、**布局构建器** 和 **脚本**；其中还包含[复制、编辑和删除](using-actions.md)。
 
-<figure><img src="../../../../.gitbook/assets/site-complete-subtypes-overview-zh.png" alt="当前中文发票子类型列表为空，显示“未找到记录！”。下文介绍配置已有子类型的步骤，本图没有创建子类型或展示已完成的字段、布局或脚本配置。"><figcaption><p>当前中文发票子类型列表为空，显示“未找到记录！”。下文介绍配置已有子类型的步骤，本图没有创建子类型或展示已完成的字段、布局或脚本配置。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtype-actions-menu-en.png" alt="文档子类型的操作菜单，显示字段、布局构建器、脚本、复制、编辑和删除"><figcaption><p>选择您要配置的子类型部分。</p></figcaption></figure>
 
 ## 字段
 
-选择 **Fields**，以决定用户在此子类型中看到和填写哪些信息。你可以在分组中创建字段，将现有字段设为必填、只读或隐藏，也可以调整识别选项。更改完成后，选择 **Save Settings**。有关操作步骤，请参阅[添加和编辑字段](fields/adding-and-editing-fields.md)；有关列选项，请参阅[配置字段属性](fields/configuring-field-properties-1.md)；如果字段需要使用查找数据，请参阅[主数据设置](fields/master-data-settings.md)。
+选择 **字段**，以决定用户在此子类型中看到和填写哪些信息。您可以在分组中创建字段，将现有字段设为必填、只读或隐藏，也可以调整识别选项。更改完成后，选择 **保存设置**。该页面还有第二个选项卡，以上级文档类型命名并以 **Fields (ReadOnly)** 结尾，显示从上级文档类型继承的字段。有关操作步骤，请参阅[添加和编辑字段](fields/adding-and-editing-fields.md)；有关列选项，请参阅[配置字段属性](fields/configuring-field-properties-1.md)；如果字段需要使用查找数据，请参阅[主数据设置](fields/master-data-settings.md)。
 
-<!-- Obsolete illustration retired: Retire obsolete English configured-subtype result illustration. The current test list is empty; complete field/layout/script procedures remain without fabricating a configured subtype or editing organization data. -->
+<figure><img src="../../../../.gitbook/assets/subtype-fields-en.png" alt="发票子类型的字段设置，包括字段组、属性列和保存设置"><figcaption><p>发票子类型的字段设置。</p></figcaption></figure>
 
-## 布局编辑器
+## 布局构建器
 
-选择 **Layout Builder**，以便在文档验证屏幕上排列分组和字段。左侧列出元素；右侧可上传示例文档以供预览。检查结果，布局就绪后选择 **Save**。[Layout Builder 指南](../../../setup/document-types/layout-builder.md)介绍了元素、文档预览以及如何保存布局。
+选择 **布局构建器**，以便在文档验证屏幕上排列分组和字段。左侧列出元素；右侧可上传示例文档以供预览。检查结果，布局就绪后选择 **保存**。[布局构建器指南](../../../setup/document-types/layout-builder.md)介绍了元素、文档预览以及如何保存布局。
 
-<!-- Obsolete illustration retired: Retire obsolete English configured-subtype result illustration. The current test list is empty; complete field/layout/script procedures remain without fabricating a configured subtype or editing organization data. -->
+<figure><img src="../../../../.gitbook/assets/subtype-layout-en.png" alt="发票子类型的布局构建器，显示分组、预览上传和保存"><figcaption><p>添加示例文档之前的子类型布局。</p></figcaption></figure>
 
 ## 脚本
 
-选择 **Scripts**，查看此子类型的脚本。如果列表为空，请选择 **Create Script** 或 **New** 以开始创建。搜索功能以及 **All**、**Active** 和 **Inactive** 筛选器可帮助查找现有脚本。按照[创建和编辑脚本](script/creating-and-editing-scripts.md)中的说明创建脚本；在启用脚本进行处理之前，请先阅读[脚本激活与管理](script/script-activation-and-management.md)。
+选择 **脚本**，查看此子类型的脚本。如果列表为空，请选择 **创建脚本** 或 **新建** 以开始创建。搜索功能以及 **全部**、**已启用** 和 **不活跃** 筛选器可帮助查找现有脚本。按照[创建和编辑脚本](script/creating-and-editing-scripts.md)中的说明创建脚本；在启用脚本进行处理之前，请先阅读[脚本激活与管理](script/script-activation-and-management.md)。
 
-<!-- Obsolete illustration retired: Retire obsolete English configured-subtype result illustration. The current test list is empty; complete field/layout/script procedures remain without fabricating a configured subtype or editing organization data. -->
+<figure><img src="../../../../.gitbook/assets/subtype-scripts-en.png" alt="发票子类型的空脚本列表，带有创建脚本按钮和状态筛选器"><figcaption><p>没有脚本的子类型显示空列表。</p></figcaption></figure>

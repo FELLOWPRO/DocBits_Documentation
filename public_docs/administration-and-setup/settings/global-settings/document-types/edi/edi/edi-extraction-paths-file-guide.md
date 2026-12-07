@@ -1,88 +1,40 @@
 # EDI 提取路径文件指南
 
-## 1. 概述
+**提取路径**配置告诉 DocBits 在结构化 EDI/XML 文档中的什么位置查找文档值。它将文档字段和表格列映射到 XPath 表达式。只有当您为组织管理电子文档格式时，才应更改此配置。
 
-**提取路径文件**定义如何从**结构化 XML**中提取数据，并将其填入界面中的特定文档字段和表格。\
-它将**字段 ID**映射到 **XPath 表达式**，通过计算这些表达式从 XML 中提取值，并填入相应的文档字段。\
-此文件对于确保提取的数据在字段验证和后续处理中正确显示起着关键作用。
+## 打开提取路径
 
-## 2. 用途和功能
+1. 转到 **设置 → 文档处理 → 文档类型**。
+2. 为您要配置的文档类型打开 **电子文档**。下面的截图显示的是 **采购订单**；其他文档类型的步骤相同。
+3. 展开 **EDI** 格式，然后选择 **提取路径** 卡片（类型 JSON）。
 
-* 使用 XPath 表达式，将每个文档字段和表格列映射到结构化 XML 中的特定位置。
-* 确保将正确的值填入 `order_number`、`supplier_name` 和 `total_amount` 等字段。
-* 同时支持**单个字段**（通过 `fields` 对象）和**表格**（通过包含行路径和列映射的 `tables` 数组）。
-* 精确控制如何从 XML 中检索数据，包括使用 `sum()` 等 XPath 函数。
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="EDI 列表，提取路径标记为 JSON"><figcaption>EDI 具有独立的转换、预览和提取路径步骤。</figcaption></figure>
 
-字段映射示例：
+如果需要更改其他 EDI 组件，请使用相应的[转换](edi-transformation-file-guide.md)或[预览](edi-preview-file-guide.md)指南。
 
-```json
-"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER/text()"
-```
+## 读取映射
 
-## 3. 访问和基本编辑
+详情页面的页眉显示格式和版本下拉菜单；**Active** 标记表示当前使用的版本。JSON 映射位于编辑器中。**格式** 会整理 JSON 以便阅读；它不会激活某个版本。
 
-#### **访问文件：**
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-zh.png" alt="提取路径详情，显示活动版本、JSON 编辑器和格式按钮"><figcaption>采购订单的活动 EDI 映射。</figcaption></figure>
 
-1.  转到**设置** → **文档类型** → _\[您的文档（例如，采购订单）]_ → **E-Doc**。\\
+JSON 包含两个主要部分：
 
-    <figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="EDI 配置中的转换、提取路径、预览及结构描述入口。"><figcaption><p>EDI 配置中的转换、提取路径、预览及结构描述入口。</p></figcaption></figure>
-2. 在 **E-Doc** 选项卡下，选择您的格式（例如，**EDI**）。
-3.  点击**提取路径**以查看或编辑文件。\\
+* `fields` 将 `invoice_id` 等 DocBits 字段映射到该值在 XML 中的 XPath。
+* `tables` 通过 `row_path` 标识重复的行，并用 `name` 和 `path` 映射每个表格列。
 
-    <figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-zh.png" alt="已生效的提取路径版本：包含 XPath 表达式的 JSON 配置。"><figcaption><p>已生效的提取路径版本：包含 XPath 表达式的 JSON 配置。</p></figcaption></figure>
+例如，所示的采购订单映射包含 `"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER_NUMBER/text()"`。其表格 `order_table` 使用 `"row_path": "//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE"`，每个列路径（例如 `ITEM_NUMBER/text()`）相对于某一行。您的 XML 结构和 DocBits 字段名称可能不同；请从您自己的示例文档中复制路径，而不要照搬此示例。
 
-#### **草稿管理：**
+## 创建并检查更改
 
-* **创建草稿：**点击 ✏️ 铅笔图标。
-* **删除草稿：**使用 🗑️ 垃圾桶图标删除未使用的草稿。
-* **激活更改：**点击 ✅ 勾选图标发布一个版本。
-  * <mark style="color:red;">**注意**</mark>：激活新版本会**自动停用**之前的版本。
+**编辑**（或版本下拉菜单中的铅笔）会创建**草稿**。请在该草稿中更改 JSON。JSON 无效时，**保存** 处于禁用状态。激活之前，请对照您的 XML 检查字段名称和路径。下拉菜单中草稿的勾号会激活该版本；激活新版本会替换之前的活动版本。垃圾桶图标仅用于删除不需要的草稿。
 
-## 4. 编辑器和语法
+选择 **示例文档** 并点击 **运行所有步骤**。将返回的值与源文档进行比较。
 
-提取路径文件使用 **JSON** 编写，包含两个主要部分：
+<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="提取路径测试面板，带有文档 ID 输入框和测试按钮"><figcaption>在激活草稿之前，使用真实的 EDI 示例文档测试所选映射。</figcaption></figure>
 
-* **fields**：一个字典，其中每个键都是字段 ID，每个值都是用于定义数据提取方式的 XPath 表达式。
-* **tables**：一个表格定义列表，包含：
-  * `name`：表格的 ID。
-  * `row_path`：用于标识表格每一行的 XPath。
-  * `columns`：列映射列表（`name`、`path`）。
-
-您还可以使用 XPath 函数（例如，`sum()`）和表达式，从重复元素中动态计算值。
-
-```json
-"total_net_amount": "sum(//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE/SUB_TOTAL)"
-```
-
-## 5. 预览功能（评估提取结果）
-
-**预览功能**可让您通过实际上传的文档模拟提取路径的运行情况。
-
-**使用方法：**
-
-* 通过标准上传流程上传一个 EDI 文件。
-* 复制**文档 ID**。
-* 前往**提取路径**界面。
-* 打开**预览功能**。\
-  \
-
-* 输入文档 ID，然后点击**测试**。
-* 结果将显示根据已配置的路径填入各字段和表格的内容。
-
-此功能对于验证 XPath 表达式的定义是否正确、是否能提取预期值至关重要，您可以在激活草稿之前完成检查。
-
-
-
-## 6. 视频操作指南
-
-此文件类型的视频指南可在[视频页面](edi-videos.md)查看。\
-您可以按照视频步骤完成设置、编辑和预览。
+示例列表中没有您自己的文档？请将其文档 ID 或 URL 粘贴到 **示例文档** 中；在 DocBits 中打开已上传的文档即可复制其 ID。有关这些文件的背景信息，请参阅 [EDI 设置](README.md)和 [EDI 视频指南](edi-videos.md)。
 
 ## 实际生效的规则与激活
 
-如果电子贷项通知单显示为 Invoice，请按照[分类故障排查指南](../credit-note-recognized-as-invoice.md)进行检查。该指南涵盖实际生效的自定义或默认源代码、类型代码、Extraction Paths，以及安全激活步骤。
-
-
-这些视图显示现有配置及其版本。设置因文档类型和格式而异。请在草稿中验证更改后再激活。
-
-图片展示中文流程卡片和只读配置。在所示版本中，Active 状态误译为“积极的”，实际表示已生效。技术编辑器标题、属性标识符及配置代码保留原文。
+如果电子贷项通知单显示为 Invoice，请按照[分类故障排查指南](../credit-note-recognized-as-invoice.md)进行检查。该指南涵盖实际生效的自定义或默认源代码、类型代码、提取路径以及安全激活步骤。

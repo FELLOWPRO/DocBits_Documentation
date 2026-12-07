@@ -7,7 +7,7 @@ description: "DocBits 对阿根廷电子发票（ARGENTINA FACTURA ELECTRONICA�
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [阿根廷](argentina.md). 在所检查的状态中，贷项通知单分类条目没有专用提取组件包。请验证实际生效的映射，并测试真实的贷项通知单样例。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [阿根廷](argentina.md). 贷项通知单分类条目已存在，但没有专用的提取组件包。请验证实际生效的映射，并使用真实的贷项通知单样例进行测试。
 {% endhint %}
 
 | 属性 | 值 |
@@ -18,7 +18,7 @@ description: "DocBits 对阿根廷电子发票（ARGENTINA FACTURA ELECTRONICA�
 | **标准** | 阿根廷电子发票（Argentina Factura Electrónica）（除 Factura A 之外的 AFIP 凭证类型） |
 | **区域设置** | `es_AR` |
 
-ARGENTINA FACTURA ELECTRONICA 涵盖 Factura A（类型 001）之外更广泛的阿根廷 AFIP 电子文档类型，包括 Factura B（类型 006）、Factura C（类型 011）、Nota de Crédito（类型 003）等凭证类型。DocBits 会从 `<tipoComprobante>` 自动检测文档类型，并应用相应的提取规则。
+ARGENTINA FACTURA ELECTRONICA 涵盖 Factura A（类型 001，由 [ARGENTINA AFIP](argentina-afip.md) 处理）之外更广泛的阿根廷 AFIP 电子文档类型，包括 Factura B（类型 006）、Factura C（类型 011）、Nota de Crédito（类型 003）等凭证类型。DocBits 会从 `<tipoComprobante>` 自动检测文档类型，并应用相应的提取规则。
 
 ## 支持状态
 

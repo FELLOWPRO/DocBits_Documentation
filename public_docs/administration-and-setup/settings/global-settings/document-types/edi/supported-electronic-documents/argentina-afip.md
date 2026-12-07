@@ -7,7 +7,7 @@ description: DocBits 对阿根廷 AFIP 电子文档的支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [阿根廷](argentina.md). 在所检查的状态中，贷项通知单分类条目没有专用提取组件包。请验证实际生效的映射，并测试真实的贷项通知单样例。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [阿根廷](argentina.md). 贷项通知单分类条目已存在，但没有专用的提取组件包。请验证实际生效的映射，并使用真实的贷项通知单样例进行测试。
 {% endhint %}
 
 | 属性                 | 值                                                                       |
@@ -18,7 +18,7 @@ description: DocBits 对阿根廷 AFIP 电子文档的支持
 | **标准**              | AFIP 电子凭证（阿根廷联邦公共收入管理局）                                  |
 | **区域设置**          | `es_AR`                                                                    |
 
-阿根廷 AFIP 标准是阿根廷联邦税务机关（AFIP）的电子发票格式。文档通过 `<tipoComprobante>` 进行识别，例如类型 `001` 表示 A 类发票（Factura A）。每张发票都包含用于 AFIP 验证的 CAE（Código de Autorización Electrónica，电子授权代码）编号和条形码。
+阿根廷 AFIP 标准是阿根廷联邦税务机关（AFIP）的电子发票格式。文档通过 `<tipoComprobante>` 进行识别，例如类型 `001` 表示 A 类发票（Factura A）。每张发票都包含用于 AFIP 验证的 CAE（Código de Autorización Electrónica，电子授权代码）编号和条形码。本页仅涵盖类型 `001`（Factura A）；所有其他凭证类型由 [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md) 涵盖。
 
 ## 支持状态
 

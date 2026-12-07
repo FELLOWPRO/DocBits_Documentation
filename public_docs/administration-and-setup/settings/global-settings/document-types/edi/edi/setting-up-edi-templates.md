@@ -4,11 +4,11 @@ hidden: true
 
 # Configure EDI attributes
 
-An EDI template in DocBits is made of up to four files for one E-Doc format of a document type. You manage all of them under **Settings → Document Processing → Document Types → E-Doc**: open the format group (for example **EDI**), and each file is listed as a row with its **Status** (Default or Custom), **Type** (JSON or XSLT), **Version** and **Last Modified At**.
+An EDI template in DocBits is made of up to four files for one E-Doc format of a document type. You manage all of them under **Settings → Document Processing → Document Types → E-Doc**: open the format group (for example **EDI**), and each file is shown as a card with the chips **Default** or **Custom**, its type (JSON or XSLT), its version and its date.
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="The E-Doc settings page listing the four EDI template files for the PURCHASE_ORDER document type: Structure Descriptor, Transformation, Preview and Extraction Paths, each with status, type and last modified date."><figcaption><p>The EDI template files of a document type on the E-Doc settings page.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Older view of the E-Doc settings page listing the four EDI template files for the PURCHASE_ORDER document type: Structure Descriptor, Transformation, Preview and Extraction Paths"><figcaption><p>The EDI template files of a document type on the E-Doc settings page.</p></figcaption></figure>
 
-Click a row to open its editor. The detail page shows the **Document Type** and **Electronic Document Type** fields, the **Version** list on the left (with an **Active** badge on the version in use), the code editor in the middle, and a **Preview** button at the top right. In the editor you can re-indent the code with **Format** and store your changes with **Save**. Editing a Default file creates a draft version first; activate a version from the version list to make it live.
+Click a card to open its editor. The detail page shows a **Version** dropdown in the header (the version in use is marked **Active**), the **Sample document** picker, **Run all steps**, the editor and **Save**. In the code view you can re-indent the code with **Format**. Editing a Default file creates your organization's own copy as a draft first; activate a version from the version dropdown to make it live.
 
 | File | Type | Purpose | Details |
 | :--- | :--- | :--- | :--- |
@@ -23,4 +23,4 @@ Click a row to open its editor. The detail page shows the **Document Type** and 
 
 ## Test before you activate
 
-Open the template you want to check and click **Preview** at the top right. Enter the ID of a processed document and start the test. The panel shows the output of the selected version so you can verify the result with a representative message. Test fields, rows and amounts against real examples and validate a draft before activation. See the [EDI settings overview](README.md) for the full picture.
+Open the template you want to check, choose a **Sample document** and click **Run all steps**. The result shows the output of the selected version so you can verify it with a representative message. Test fields, rows and amounts against real examples and validate a draft before activation. See the [EDI settings overview](README.md) for the full picture.

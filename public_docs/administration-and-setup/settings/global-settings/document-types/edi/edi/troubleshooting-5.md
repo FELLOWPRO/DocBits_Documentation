@@ -4,11 +4,11 @@ hidden: true
 
 # Troubleshooting
 
-DocBits receives and reads EDI messages; it does not send them. Problems therefore come from one of the four configuration files of the [EDI settings](README.md) or from the message itself. Test with the **Preview** button and the Document ID of the affected document.
+DocBits receives and reads EDI messages; it does not send them. Problems therefore come from one of the four configuration files of the [EDI settings](README.md) or from the message itself. Test with **Sample document** and **Run all steps** using the affected document.
 
 | Symptom | Likely cause | What to check |
 | :--- | :--- | :--- |
-| Related segments (for example name and address lines) are not grouped | The [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) does not list the segment or loop | Open the Structure Descriptor and test the Document ID in its Preview panel. |
+| Related segments (for example name and address lines) are not grouped | The [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) does not list the segment or loop | Open the Structure Descriptor, select the affected document as **Sample document** and click **Run all steps**. |
 | The transformed XML is empty or lacks a value | The [Transformation](edi-transformation-file-guide.md) does not select the segment that holds the value | Compare the XSLT `select` expressions with the segments of your message. |
 | A DocBits field or table is empty although the XML contains the value | The XPath in the [Extraction Paths](edi-extraction-paths-file-guide.md) does not match the XML structure | Copy the path from the transformed XML of your own document. |
 | The readable view looks wrong, but the field values are right | The [Preview](edi-preview-file-guide.md) stylesheet | Fix the PREVIEW file. A correct preview does not prove the stored document type. |

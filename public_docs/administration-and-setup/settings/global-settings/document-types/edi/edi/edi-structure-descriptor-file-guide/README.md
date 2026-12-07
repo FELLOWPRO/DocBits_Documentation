@@ -13,38 +13,38 @@ _For a full example with segment details, see_ [_Structure Descriptor Example_](
 
 #### **Accessing the File**
 
-1. Go to **Settings → Document Processing → Document Types** and open **E-Doc** for the document type you want to configure (for example _Purchase Order_). You need administrator access in your organization to edit these files.
+1. Go to **Settings → Document Processing → Document Types** and open **E-Doc** for the document type you want to configure (for example _Purchase Order_). Administrators normally maintain these files.
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="E-Doc page with the EDI format expanded and the STRUCTURE DESCRIPTOR JSON row listed above TRANSFORMATION, PREVIEW and EXTRACTION PATHS"><figcaption>Open E-Doc for your document type; the EDI format lists its configuration files.</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Older view of the E-Doc page with the EDI format expanded and the STRUCTURE DESCRIPTOR JSON row listed above TRANSFORMATION, PREVIEW and EXTRACTION PATHS"><figcaption>Open E-Doc for your document type; the EDI format lists its configuration files.</figcaption></figure>
 
-2. Expand the **EDI** format. Its configuration files are listed together: **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** and **EXTRACTION PATHS**.
-3. Click the **STRUCTURE DESCRIPTOR** row, marked **JSON**, to open it.
+2. Expand the **EDI** format. Its steps are shown as pipeline cards, and the Structure Descriptor is listed with the other attributes of the format.
+3. Select the **Structure Descriptor** (type JSON) to open it.
 
 #### **Draft Management**
 
-The left column shows the file **Version** list. The version marked **Active** is the one DocBits uses.
+The **Version** dropdown in the header lists the versions of the file. The version marked **Active** is the one DocBits uses.
 
-* **Create a Draft**: Click the ✏️ pencil icon next to the active version to begin editing. The active file itself cannot be edited directly.
-* **Delete Drafts**: Use the 🗑️ trashcan icon to remove unused drafts.
+* **Create a Draft**: Click **Edit** (or the ✏️ pencil in the dropdown) to begin editing. The active file itself cannot be edited directly.
+* **Delete Drafts**: Use the 🗑️ trashcan icon to remove unused, inactive drafts.
 * **Activate Changes**: Click the ✅ checkmark icon on a draft to approve and publish your changes.
+* **Save** is disabled while the JSON is invalid.
   * <mark style="color:red;">**Note**</mark>: Activating a new version will **automatically deactivate** the previous one.
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Structure Descriptor JSON editor with the version list on the left showing version 1 marked Active and a pencil icon to create a draft"><figcaption>The Structure Descriptor file with its version list; the pencil creates a draft you can edit.</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Older view of the Structure Descriptor JSON editor with the version list on the left showing version 1 marked Active and a pencil icon to create a draft"><figcaption>The Structure Descriptor file with its version list; the pencil creates a draft you can edit.</figcaption></figure>
 
-## 3. Preview Function (Preview Parsed Output)
+## 3. Test with a sample document (parsed output)
 
-The **Preview Function** lets you test how an uploaded EDI file is parsed with the currently shown Structure Descriptor, before activating any change.
+The **Sample document** picker and **Run all steps** let you test how an uploaded EDI file is parsed with the currently shown Structure Descriptor, before activating any change.
 
 #### Usage
 
 * Upload an EDI file via the standard upload flow.
-* Copy the **Document ID** of the uploaded file.
 * Open the **Structure Descriptor** file as described above.
-* Click **Preview** in the upper right to open the test panel.
+* Under **Sample document**, choose the uploaded file from the list of latest documents, or paste its document ID or URL.
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Structure Descriptor page with the Preview test panel open, showing the Document Id input field and the Test button" width="560"><figcaption>The test panel: enter a Document ID and press Test.</figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Older view of the Structure Descriptor page with the test panel open, showing the Document Id input field and the Test button" width="560"><figcaption>The test panel in the older view; today you choose a Sample document and click Run all steps.</figcaption></figure></div>
 
-* Enter the **Document ID** into the field and press **Test**.
+* Click **Run all steps**.
 * The resulting **structured output** is displayed next to the editor.
 
 This is especially useful for debugging mappings and validating structural groupings in real time. A representative EDI document of your own format is required; the result shown depends on the uploaded file.
@@ -54,4 +54,4 @@ This is especially useful for debugging mappings and validating structural group
 A video guide for this file type is available on the [Videos page.](../edi-videos.md)\
 Use it to follow along with setup, editing, and previewing.
 
-**Risk:** activating a draft replaces the active version immediately for new EDI documents. Validate changes in a draft with the Preview function before you activate.
+**Risk:** activating a draft replaces the active version immediately for new EDI documents. Validate changes in a draft with **Run all steps** before you activate.

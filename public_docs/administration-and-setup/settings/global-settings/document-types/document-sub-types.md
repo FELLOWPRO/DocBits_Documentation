@@ -19,7 +19,7 @@ Dokument-Untertypen sind spezialisierte Versionen eines Dokumenttyps. Unter dem 
 
 Die Seite listet die Untertypen dieses Dokumenttyps mit ihrem **Namen** und den jeweils verfügbaren **Aktionen** auf.
 
-<figure><img src="../../../../.gitbook/assets/s150-docbits_document_sub_types_list-de.png" alt="Seite Untertypen von Dokumenten mit der Schaltfläche Neu und den Spalten Name und Aktionen"><figcaption>Die Untertypen des ausgewählten Dokumenttyps; ein Dokumenttyp ohne Untertypen zeigt eine leere Liste.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-de.png" alt="Seite Untertypen von Dokumenten mit der Schaltfläche Neu, den Spalten Name und Aktionen und der Meldung Kein Datensatz gefunden!"><figcaption>Die Untertypen des ausgewählten Dokumenttyps; ein Dokumenttyp ohne Untertypen zeigt eine leere Liste.</figcaption></figure>
 
 ## Aktionen für einen Untertyp
 
@@ -41,6 +41,6 @@ Legen Sie einen Untertyp nur an, wenn die Variante eigene Felder, ein eigenes La
 3. Geben Sie einen **Titel** für den Untertyp ein. Beide Felder sind Pflichtfelder.
 4. Wählen Sie **Speichern**, um den Untertyp anzulegen, oder **Abbrechen**, um ohne Anlegen zu verlassen.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Dialog Neuen Dokument-Untertyp erstellen mit den Feldern Name und Titel sowie den Schaltflächen Abbrechen und Speichern (englische Oberfläche)"><figcaption>Ein neuer Untertyp wird im Dialog „Neuen Dokument-Untertyp erstellen“ angelegt.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-de.png" alt="Dialog Neue Unterdokumentart erstellen mit den Feldern Name und Titel sowie den Schaltflächen Abbrechen und Speichern"><figcaption>Ein neuer Untertyp wird im Dialog „Neue Unterdokumentart erstellen“ angelegt.</figcaption></figure>
 
 Nach dem Speichern erscheint der neue Untertyp in der Liste. Felder, Layout und Skripte werden nicht im Dialog **Neu** festgelegt; öffnen Sie das Menü **Aktionen** der Zeile und folgen Sie [Untertypen konfigurieren](configure-subtypes.md). Zum Kopieren oder Löschen eines Untertyps siehe [Aktionen verwenden](using-actions.md).

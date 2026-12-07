@@ -4,14 +4,14 @@
 
 Unter **Weitere Einstellungen** finden Sie die Optionen, die zu einem einzelnen Dokumenttyp gehören, zum Beispiel zur Rechnung. Eine Einstellung, die Sie hier aktivieren, gilt nur für diesen Dokumenttyp. Die Seite besteht aus einklappbaren Karten, eine pro Thema. Öffnen Sie eine Karte, um ihre Einstellungen zu sehen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-de.png" alt="Die Seite Weitere Einstellungen des Dokumenttyps Rechnung mit zehn eingeklappten Karten, von Bestellung bis Duplikaterkennung"><figcaption><p>Die Karten der Seite Weitere Einstellungen, alle eingeklappt.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-de.png" alt="Die Seite Weitere Einstellungen des Dokumenttyps Rechnung mit elf eingeklappten Karten: Bestellung, Layouts verwalten, Benutzerdefinierte Validierungsregeln, Transformationsregeln, Genehmigung & Ablehnung, Vertex Tax Verifizierung, E-Rechnung Validierung, Tabelle Extraktion, Bestätigung des Gesamtbetrags, Einstellungen exportieren und Duplikaterkennung"><figcaption><p>Die Karten der Seite Weitere Einstellungen, alle eingeklappt.</p></figcaption></figure>
 
 ## Zugriff
 
 1. Navigieren Sie zu **Einstellungen** → **Dokumentenverarbeitung** → **Dokumenttypen**.
 2. Wählen Sie auf der Karte des Dokumenttyps das **Zahnrad-Symbol** (**Weitere Einstellungen**).
 
-Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstellungen**. Welche Karten Sie sehen, hängt vom Dokumenttyp ab: **Vertex Tax Verifizierung** und **E-Rechnung Validierung** erscheinen nur für die Rechnung, **Total Amount Validation** für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge, und die zusätzlichen Schalter der **Duplikaterkennung** nur für die Rechnung. Die Links **Manage Validation Rules** und **Manage Transformation Rules** erscheinen nur, solange der jeweilige Schalter eingeschaltet ist. Der Einstellungs-Assistent rechts auf der Seite erklärt die Einstellungen der geöffneten Karte.
+Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstellungen**. Welche Karten Sie sehen, hängt vom Dokumenttyp ab: **Vertex Tax Verifizierung** und **E-Rechnung Validierung** erscheinen nur für die Rechnung, **Bestätigung des Gesamtbetrags** für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge, und die zusätzlichen Schalter der **Duplikaterkennung** nur für die Rechnung. Die Links **Manage Validation Rules** und **Manage Transformation Rules** erscheinen nur, solange der jeweilige Schalter eingeschaltet ist. Der Einstellungs-Assistent rechts auf der Seite erklärt die Einstellungen der geöffneten Karte.
 
 | Karte | Was Sie dort einstellen |
 | ----- | ----------------------- |
@@ -23,7 +23,7 @@ Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstel
 | [Vertex Tax Verifizierung](vertex-tax-verification.md) | Das Formular für die Vertex-Steuerprüfung gestalten |
 | E-Rechnung Validierung | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
 | Tabelle Extraktion | Validierung extrahierter Tabellen überspringen |
-| [Total Amount Validation](total-amount-validation.md) | Toleranz für die Prüfung des Gesamtbetrags |
+| [Bestätigung des Gesamtbetrags](total-amount-validation.md) | Toleranz für die Prüfung des Gesamtbetrags |
 | Einstellungen exportieren | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
 | Duplikaterkennung | Doppelte Dokumente erkennen und blockieren |
 
@@ -31,7 +31,7 @@ Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstel
 
 Die Karte **Bestellung** (**PO-Abgleich & Validierung**) steuert, wie Dokumente dieses Typs mit Bestellungen abgeglichen werden.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-de.png" alt="Die Karte Bestellung mit ihren Schaltern"><figcaption><p>Die Karte Bestellung mit ihren Optionen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-de.png" alt="Die geöffnete Karte Bestellung mit den Schaltern Bestellung, PO-Match serverseitig mit PO-Abgleichsregeln konfigurieren, PO-Tabelle im Layout-Builder, Automatische Prüfung auf PO-Aktualisierungen, Nur passende Bestellpositionen, Vorauszahlung vor Wareneingang ermöglichen und den Toleranzeinstellungen darunter"><figcaption><p>Die Karte Bestellung mit ihren Optionen.</p></figcaption></figure>
 
 * [**Bestellung**](purchase-order/purchase-order.md): Schaltet um, ob der Beleg im Bildschirm für den Bestellabgleich verarbeitet wird. Sie können auch angeben, auf welcher Menge der Abgleich basiert.
 * [**PO-Match serverseitig**](purchase-order/purchase-order-matching-rules.md): Gleicht mit dem konfigurierbaren Regelwerk ab. **PO-Abgleichsregeln konfigurieren** öffnet die [Regelseite](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Drei Karten befinden sich direkt unter der Karte Bestellung:
 
 Die Karte **Genehmigung & Ablehnung** enthält den Genehmigungsworkflow und die Formulare, die Benutzer sehen, wenn sie ein Dokument prüfen oder ablehnen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-de.png" alt="Die Karte Genehmigung und Ablehnung"><figcaption><p>Die Karte Genehmigung &#x26; Ablehnung.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-de.png" alt="Die geöffnete Karte Genehmigung & Ablehnung mit eingeschalteter Ersten Genehmigung und den Optionen Vor dem Export genehmigen V2, Zweite Genehmigung, Genehmigungsstempel, Genehmigungsverlauf, Entwerfen des Überprüfungsformulars und Entwerfen Sie das Ablehnungsformular"><figcaption><p>Die Karte Genehmigung &#x26; Ablehnung.</p></figcaption></figure>
 
 * **Erste Genehmigung**: Dokumente müssen genehmigt werden, bevor sie exportiert werden können. bis dahin warten sie auf einen Prüfer. **Design-Genehmigungsformular** öffnet den **Layout Builder** für den Genehmigungsbildschirm. Stellen Sie sicher, dass Prüfer und Berechtigungen vorhanden sind, bevor Sie die Option einschalten.
 * **Vor dem Export genehmigen V2**: Aktiviert Approval V2, das dynamische Felder anstelle statischer Felder unterstützt. Er erscheint nur, solange **Erste Genehmigung** eingeschaltet ist.
@@ -108,13 +108,15 @@ Die Karte **E-Rechnung Validierung** schaltet die Validierung eingehender E-Rech
 
 * **Tabellenvalidierung überspringen**: Umgeht die Standardvalidierung von Tabellendaten. Bei eingeschaltetem Schalter wird die Tabelle weiterhin geprüft, das Ergebnis gilt aber immer als gültig, sodass extrahierte Tabellenzeilen nie als ungültig gemeldet werden. DocBits wird dadurch nicht schneller. Das Überspringen der Validierung senkt den Schutz vor falsch extrahierten Zeilen; verwenden Sie es daher nur für Dokumenttypen, bei denen der Tabelleninhalt anderweitig geprüft wird.
 
-## Total Amount Validation
+## Bestätigung des Gesamtbetrags
 
-Die Karte **Total Amount Validation** legt fest, wie streng der berechnete Gesamtbetrag eines Dokuments mit dem extrahierten verglichen wird: eine exakte Übereinstimmung oder eine Toleranz als Betrag oder Prozentsatz. Die Karte wird für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge angezeigt. Siehe [Total Amount Validation](total-amount-validation.md).
+Die Karte **Bestätigung des Gesamtbetrags** legt fest, wie streng der berechnete Gesamtbetrag eines Dokuments mit dem extrahierten verglichen wird: eine exakte Übereinstimmung oder eine Toleranz als Betrag oder Prozentsatz. Die Karte wird für Rechnung, Auftragsbestätigung, Gutschrift und Kundenaufträge angezeigt. Siehe [Validierung des Gesamtbetrags](total-amount-validation.md).
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-de.png" alt="Die geöffnete Karte Bestätigung des Gesamtbetrags mit eingeschaltetem Schalter Gewähren Sie eine Toleranz für den Gesamtbetrag und den Feldern Maximale Differenz und Einheit"><figcaption><p>Die Karte Bestätigung des Gesamtbetrags mit eingeschalteter Toleranz.</p></figcaption></figure>
 
 ## Einstellungen exportieren
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-de.png" alt="Die Karte Einstellungen exportieren"><figcaption><p>Die Karte Einstellungen exportieren.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-de.png" alt="Die Karte Einstellungen exportieren"><figcaption><p>Die Karte Einstellungen exportieren.</p></figcaption></figure>
 
 * **Mehrfachexport**: Erlaubt mehr als eine Exportkonfiguration für den Dokumenttyp. Er ist standardmäßig ausgeschaltet; ohne ihn wird eine zweite Exportkonfiguration für denselben Dokumenttyp abgelehnt. Verwenden Sie ihn bewusst: Mehrere Konfigurationen, die in dasselbe ERP exportieren, können zu Doppelbuchungen führen.
 * **PDF-Format exportieren**: **Dateiformat exportieren** legt das PDF-Format fest, das beim Export von Dokumenten verwendet wird, zum Beispiel **Originaldokument**.

@@ -30,7 +30,7 @@ Diese Konfigurationsseite dient dazu, die Regeln zu definieren und zu verwalten,
 2. Aktivieren Sie in der Karte **Purchase Order** den Schalter **PO-Match serverseitig**.
 3. Klicken Sie neben dem Schalter auf **PO-Abgleichsregeln konfigurieren**.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-de.png" alt="Die Karte Bestellung mit PO-Match serverseitig und PO-Abgleichsregeln konfigurieren"><figcaption><p>Die Karte Bestellung. <strong>PO-Abgleichsregeln konfigurieren</strong> steht neben <strong>PO-Match serverseitig</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-de.png" alt="Die Karte Bestellung mit PO-Match serverseitig und PO-Abgleichsregeln konfigurieren"><figcaption><p>Die Karte Bestellung. <strong>PO-Abgleichsregeln konfigurieren</strong> steht neben <strong>PO-Match serverseitig</strong>.</p></figcaption></figure>
 
 ## Die Seite im Überblick
 

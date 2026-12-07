@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego PERU CPE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Peru](countries/peru.md). Wybierz rzeczywistą wersję UBL i strukturę dokumentu. Przetworzenie pliku nie dowodzi akceptacji przez SUNAT.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Peru](peru.md). Wybierz rzeczywistą wersję UBL i strukturę dokumentu. Przetworzenie pliku nie dowodzi akceptacji przez SUNAT.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -34,5 +34,5 @@ CPE (Comprobante de Pago Electrónico) to peruwiański standard elektronicznego 
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [Peru CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [Peru CPE UBL 2.1](peru-cpe-ubl-2-1.md)
+* [Peru CPE UBL 2.0](peru-cpe.md)
+* [Peru CPE UBL 2.1](peru-cpe.md)

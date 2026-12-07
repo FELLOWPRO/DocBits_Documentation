@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych Ecuador SRI (Factura Electrón
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Ekwador](countries/ecuador.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Sprawdź faktycznie używane mapowanie i typ dokumentu źródłowego.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Ekwador](ecuador.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Sprawdź faktycznie używane mapowanie i typ dokumentu źródłowego.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -93,5 +93,5 @@ Elementem głównym jest `<factura>` z `id="comprobante"`. Atrybut `version` okr
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy e-faktur](../currently-supported-e-invoice-standards/README.md)
+- [Aktualnie obsługiwane standardy e-faktur](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

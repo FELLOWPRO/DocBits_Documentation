@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego PARAGUAY SIFEN w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Paragwaj](countries/paraguay.md). Wpisy klasyfikacji not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Zweryfikuj faktycznie używane mapowanie i nie traktuj tych oznaczeń jako zamiennych.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Paragwaj](paraguay.md). Wpisy klasyfikacji not kredytowych nie mają dedykowanych pakietów ekstrakcji w sprawdzonym stanie. Zweryfikuj faktycznie używane mapowanie i nie traktuj tych oznaczeń jako zamiennych.
 {% endhint %}
 
 | Właściwość           | Wartość                                                       |
@@ -34,4 +34,4 @@ SIFEN to krajowy zintegrowany system e-fakturowania Paragwaju, prowadzony przez 
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [Paraguay SIFEN 150](paraguay-sifen-150.md)
+* [Paraguay SIFEN 150](paraguay-sifen.md)

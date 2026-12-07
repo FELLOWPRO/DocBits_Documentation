@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego ZATCA FATOORAH w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Arabia Saudyjska](countries/saudi-arabia.md). Te oznaczenia opisują różne procesy i warianty faktur. Parsowanie nie dowodzi podpisywania, zatwierdzania ani raportowania przez ZATCA.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Arabia Saudyjska](saudi-arabia.md). Te oznaczenia opisują różne procesy i warianty faktur. Parsowanie nie dowodzi podpisywania, zatwierdzania ani raportowania przez ZATCA.
 {% endhint %}
 
 | Właściwość           | Wartość                                                   |

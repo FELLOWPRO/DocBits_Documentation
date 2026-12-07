@@ -7,7 +7,7 @@ description: Obsługa dokumentu elektronicznego THAILAND E-TAX INVOICE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Tajlandia](countries/thailand.md). Oznaczenie nie podaje wydania. Potwierdź strukturę źródłowego XML; weryfikacja podpisu i dostarczenie do platformy podatkowej wymagają osobnych kontroli.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Tajlandia](thailand.md). Oznaczenie nie podaje wydania. Potwierdź strukturę źródłowego XML; weryfikacja podpisu i dostarczenie do platformy podatkowej wymagają osobnych kontroli.
 {% endhint %}
 
 | Właściwość | Wartość |

@@ -96,7 +96,7 @@ Istniejący pulpit [Touchless Intelligence](../../administration-and-setup/touch
 
 ## Asystent ustawień: dodatkowe akcje i wyjaśnienia stron
 
-[Asystent ustawień](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), w tym proaktywne ostrzeżenia o kondycji e-mail/FTP, został już wydany w VESTA. NOVA dodaje akcje i kontekst do tego istniejącego doświadczenia:
+[Asystent ustawień](../../administration-and-setup/settings/settings-assistant/README.md), w tym proaktywne ostrzeżenia o kondycji e-mail/FTP, został już wydany w VESTA. NOVA dodaje akcje i kontekst do tego istniejącego doświadczenia:
 
 * **Akcje dotyczące połączeń z powiadomienia o kondycji.** Otwórz dotknięte połączenie, przejrzyj dostępne działanie i potwierdź je z poziomu asystenta. Powiadomienia o kondycji mogą być również odrzucane. Podstawowe karty ostrzeżeń dla każdego kanału oraz ich informacje o błędach/ponownych próbach istnieją już w VESTA.
 * **Widoczna historia dezaktywacji.** Tam, gdzie jest rejestrowana, wyłączony import pokazuje, kiedy został wyłączony i przez kogo.
@@ -137,7 +137,7 @@ Zobacz [Reguły walidacji dokumentów elektronicznych](../../administration-and-
 * **Obsługa podpisanych e-maili.** Wiadomości S/MIME z podpisem opaque zawierające faktury mogą być rozpakowywane zamiast pomijane.
 * **Historia i stan konfiguracji e-mail.** Ustawienia importu pokazują, kto ostatnio zapisał lub aktywował konfigurację. Przełącznik przychodzących e-maili odzwierciedla zapisany stan aktywny, w tym nowo zapisaną konfigurację.
 
-Zobacz [Import FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) oraz [Testowanie połączenia importu FTP](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Zobacz [Import FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) oraz [Testowanie połączenia importu FTP](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Przetwarzanie i ekstrakcja dokumentów
 

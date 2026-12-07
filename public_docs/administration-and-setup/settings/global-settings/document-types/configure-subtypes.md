@@ -1,6 +1,6 @@
 # Konfigurowanie podtypów
 
-Użyj podtypu dokumentu, gdy faktury tego samego typu dokumentu wymagają innych pól, innego układu walidacji lub własnych skryptów przetwarzania. Najpierw [utwórz podtyp](creating-a-new-sub-type.md), następnie otwórz **Ustawienia → Typy Dokumentów**, wybierz typ dokumentu i otwórz **Podtypy Dokumentów**. W wierszu podtypu otwórz **Actions** (trzy kropki). Menu oferuje **Pola**, **Kreator układów** i **Skrypty**; zawiera także [Kopia, Redagować i Usuwać](using-actions.md).
+Użyj podtypu dokumentu, gdy faktury tego samego typu dokumentu wymagają innych pól, innego układu walidacji lub własnych skryptów przetwarzania. Najpierw [utwórz podtyp](document-sub-types.md), następnie otwórz **Ustawienia → Typy Dokumentów**, wybierz typ dokumentu i otwórz **Podtypy Dokumentów**. W wierszu podtypu otwórz **Actions** (trzy kropki). Menu oferuje **Pola**, **Kreator układów** i **Skrypty**; zawiera także [Kopia, Redagować i Usuwać](using-actions.md).
 
 <figure><img src="../../../../.gitbook/assets/document-types-configure-subtypes-subtype-actions-menu-pl-20261011.png" alt="Menu Actions podtypu dokumentu z pozycjami Pola, Kreator układów, Skrypty, Kopia, Redagować i Usuwać"><figcaption><p>Wybierz część podtypu, którą chcesz skonfigurować.</p></figcaption></figure>
 

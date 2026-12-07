@@ -7,7 +7,7 @@ description: Obsługa kolumbijskich dokumentów elektronicznych DIAN w DocBits (
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Kolumbia](countries/colombia.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Potwierdź faktycznie używane mapowanie zamiast wnioskować o obsłudze na podstawie wpisu faktury.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Kolumbia](colombia.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Potwierdź faktycznie używane mapowanie zamiast wnioskować o obsłudze na podstawie wpisu faktury.
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -85,5 +85,5 @@ Element główny to `<Invoice>` (UBL 2.1) dla faktur, `<CreditNote>` dla not kre
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy faktur elektronicznych](../currently-supported-e-invoice-standards/README.md)
+- [Aktualnie obsługiwane standardy faktur elektronicznych](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

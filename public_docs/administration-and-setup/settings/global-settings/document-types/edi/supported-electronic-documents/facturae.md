@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych FACTURAE w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Hiszpania](countries/spain.md). Sprawdź przestrzeń nazw i wersję schematu. Wyodrębnienie danych z podpisanego pliku XML samo w sobie nie weryfikuje podpisu ani akceptacji przez FACe.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Hiszpania](spain.md). Sprawdź przestrzeń nazw i wersję schematu. Wyodrębnienie danych z podpisanego pliku XML samo w sobie nie weryfikuje podpisu ani akceptacji przez FACe.
 {% endhint %}
 
 | Właściwość           | Wartość                                  |
@@ -34,6 +34,6 @@ Facturae to hiszpański standard fakturowania elektronicznego, obowiązkowy w tr
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [Facturae 3.2](facturae-3-2.md)
-* [Facturae 3.2.1](facturae-3-2-1.md)
-* [Facturae 3.2.2](facturae-3-2-2.md)
+* [Facturae 3.2](facturae.md)
+* [Facturae 3.2.1](facturae.md)
+* [Facturae 3.2.2](facturae.md)

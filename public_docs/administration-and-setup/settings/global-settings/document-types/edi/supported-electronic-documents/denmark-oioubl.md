@@ -4,10 +4,8 @@ description: "DocBits 对丹麦 OIOUBL 2.1 电子文档的支持"
 
 # 🇩🇰 丹麦 OIOUBL
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [丹麦](denmark.md). OIOUBL 与 Peppol BIS 是不同的业务规范。仅凭 UBL 语法无法确定国家业务规范。
+**使用此格式前请注意。** OIOUBL 与 Peppol BIS 是不同的业务规范。仅凭 UBL 语法无法确定国家业务规范。国家概览：[丹麦](denmark.md)。
 {% endhint %}
 
 | 属性                 | 值                                            |
@@ -20,7 +18,11 @@ description: "DocBits 对丹麦 OIOUBL 2.1 电子文档的支持"
 
 OIOUBL（Offentlig Information Online UBL）是基于 UBL 2.1 的丹麦电子发票标准。向丹麦公共部门实体开具发票时必须使用该标准，该标准也广泛用于 B2B 交易。DocBits 通过检测 `<cbc:CustomizationID>OIOUBL-2.1</cbc:CustomizationID>` 来识别 OIOUBL 2.1 文档。配置文件标识符 `urn:www.nesubl.eu:profiles:profile5:ver2.0` 表示 NES（北欧子集）发票配置文件。
 
-## 支持状态
+## 在哪里找到
+
+打开 **设置 → 文档处理 → 文档类型**，选择文档类型并打开 **电子文档**。在那里可以看到 DocBits 为此格式执行的三个步骤（转换、提取路径、预览）。请参阅[电子文档和 EDI 配置](../README.md)。
+
+## DocBits 提供的内容
 
 | 组件                 | 状态       |
 | -------------------- | ---------- |
@@ -28,11 +30,15 @@ OIOUBL（Offentlig Information Online UBL）是基于 UBL 2.1 的丹麦电子发
 | 字段提取             | ✅ 支持     |
 | 转换                 | ✅ 支持     |
 
+以上是 DocBits 为此格式提供的步骤。它们不认证数字签名，也不代表已被税务机关或网络接受。上线前请使用您自己贸易伙伴的有代表性文件进行测试。
+
 ## 默认预览
 
 <figure><img src="../../../../../../.gitbook/assets/denmark-oioubl-preview.png" alt="DocBits 中的丹麦 OIOUBL 2.1 发票预览"><figcaption><p>DocBits 中丹麦 OIOUBL 2.1 发票（Faktura）的默认预览</p></figcaption></figure>
 
 ## 字段映射
+
+表格显示 DocBits 从 XML 文件的哪个位置读取各个值（XPath 列）。大多数读者只需要查看第一列和最后一列：DocBits 字段及其说明。
 
 ### 发票头字段
 
@@ -91,5 +97,7 @@ UBL 2.1 命名空间 `urn:oasis:names:specification:ubl:schema:xsd:Invoice-2` �
 
 ## 相关内容
 
-* [当前支持的电子发票标准](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs 格式、版本和国家指南](README.md)
+* [OIOUBL 2.1](oioubl-2-1.md)
+* [Peppol BIS 3.0](peppol-bis-3-0.md)
 * [支持的电子文档](./)

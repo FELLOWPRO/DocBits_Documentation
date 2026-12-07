@@ -329,6 +329,7 @@
           * [🇫🇷 FACTURX](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/facturx.md)
           * [🇫🇷 FACTUR-X 1.09 - ZUGFeRD 2.5](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/facturx-1-09-zugferd-2-5.md)
           * [🇮🇹 FATTURAPA](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/fatturapa.md)
+          * [🇫🇮 FINVOICE](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/finvoice.md)
           * [🇮🇳 印度 GST 电子发票](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/india-gst-e-invoice.md)
           * [🇮🇩 印度尼西亚 E-FAKTUR](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/indonesia-e-faktur.md)
           * [🇨🇳 中国发票](administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/china-fapiao.md)

@@ -1,47 +1,40 @@
 # Modifying User Details
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-en.png" alt="User management with personal data hidden."><figcaption><p>User management with personal data hidden.</p></figcaption></figure>
+Use this page to change a user's data or rights, to switch an account off when someone leaves, or to remove a user for good. You need administrator rights. Open **Settings → Organization & Access → Users**.
 
-* **Logging in as an administrator:** Log in with your administrator privileges.
-* **Accessing user management:** Navigate to user settings where you can edit existing users.
-* **Selecting users:** Find and select the user whose details you want to change. This can be done by clicking on the username or an edit button next to the user.
+<figure><img src="../../../../../.gitbook/assets/prior-u001-en.png" alt="User list in Settings with the columns Name, E-Mail, Last Login, Admin, System Admin and Active"><figcaption><p>Settings → Organization & Access → Users. Click a row to open the user, or use the row's Actions menu.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="User Selection List"><figcaption></figcaption></figure>
+## Edit a user
 
-*   **Editing user details:** A form will appear containing the user’s current details. Edit the required fields according to the changes you want to make. Typical details to edit include:
+1. Open **Settings → Organization & Access → Users**.
+2. Find the user (use the **Search** bar if the list is long) and choose **Edit** in the row's **Actions** menu, or click the row and then edit the user on the detail page.
+3. Change the fields in the **Edit User** dialog:
 
-    * First and last name
-    * Email address
-    * User role or permission level
+   | Field | What it does |
+   |---|---|
+   | **First Name**, **Last Name** | The user's name as shown in DocBits. |
+   | **E-Mail** | Read-only. The e-mail address cannot be changed. |
+   | **Password** and **Confirm Password** | Optional. Fill them in only if you want to set a new password for the user; the dialog shows which password rules are met. |
+   | **Account Active** | Switch it off to block the user from logging in without deleting the account. |
+   | **Admin** | Gives administrator rights: access to all settings and user management. |
+   | **System Admin** | The single account DocBits uses for automatic actions. See [Admin Privileges](admin-privileges.md#admin-vs-system-admin). |
 
+   <figure><img src="../../../../../.gitbook/assets/prior-u002-en.png" alt="Edit User dialog with name, e-mail, password, Account Active and role fields"><figcaption><p>The Edit User dialog.</p></figcaption></figure>
 
-    <figure><img src="../../../../../.gitbook/assets/prior-u002-en.png" alt="Edit user form with field values hidden."><figcaption><p>Edit user form with field values hidden.</p></figcaption></figure>
-* **Saving Changes:** Review any changes you made and click Save to save the new user details.
+4. Click **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="User Save Changes Button"><figcaption></figcaption></figure>
+A role change takes effect for what the user may do in Settings. If you give or take away **Admin** rights, check afterwards that the user can still do their work. Which documents the user sees is controlled separately by [Groups and Permissions](../groups-and-permissions/README.md).
 
-* **Review the impact of role changes:** If you changed the user's user role, review the impact of that change on security access levels. Make sure that after the role change, the user has the permissions required to continue performing their duties.
-* **Send notification (optional):** You can send a notification to the user to inform them of the changes made.
+If a user did not receive the e-mail to set a first password, open the user and use **Resend set-password email**.
 
-After completing these steps, the user details are successfully updated and the user has the new information and permissions according to the changes made.
+## Deactivate a user instead of deleting
 
+When someone leaves the company or is away for a longer time, switch **Account Active** off. The user can no longer log in, and the account stays in the list (shown with the **Active** box cleared), so you can switch it on again later. Prefer this to deleting.
 
-## Removing Users:
+## Delete a user
 
-* **Selecting Users:** Find and select the user whose access you want to remove. This can be done by clicking the user name or an edit button next to the user.
+Deleting is permanent. DocBits warns you: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="User Delete Selection"><figcaption></figcaption></figure>
-
-* **Removing Access:** Click "delete" to remove the user.
-
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="User Delete Button"><figcaption></figcaption></figure>
-
-* **Confirmation:** You are asked to confirm the user’s removal.
-
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="User Delete Confirmation Dialog"><figcaption></figcaption></figure>
-
-* **Optional Notification:** You can optionally send a notification to the user to inform them of the removal of their access.
-* **Review Tasks and Documents:** Before removing the user, review what tasks or documents are assigned to the user. Move or transfer responsibility for those tasks or documents to another user to make sure nothing gets lost or left unfinished.
-* **Save Changes:** Confirm the user’s removal and save the changes.
-
-By following these steps, you can ensure that the user’s access is safely removed while properly managing all relevant tasks and documents.
+1. Before you delete, check which tasks or documents are assigned to the user and hand them over to a colleague, so that nothing is left unfinished.
+2. Choose **Delete** in the user's **Actions** menu (or on the detail page).
+3. Confirm with **Delete User**.

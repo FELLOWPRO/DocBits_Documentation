@@ -11,7 +11,7 @@ Because each integration can have its own key, you can switch one off without di
 
 ## Opening API key management
 
-Go to **Settings** and select **Integration & SSO** under **System & Administration**.
+Go to **Settings → System & Administration → Integration & SSO**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t020-en.png" alt="Access to API-key management."><figcaption><p>Access to API-key management.</p></figcaption></figure>
 
@@ -25,12 +25,12 @@ The **API Key** section at the top of the page lists every key your organization
 
 | Column | What it tells you |
 | --- | --- |
-| **Key** | The first few characters of the key, followed by `****`. The rest is never shown again after you create it — see [Creating an API key](#creating-an-api-key). |
+| **Key** | The first few characters of the key, followed by `****`. The copy icon next to it copies this visible prefix, not the full key. The rest is never shown again after you create it — see [Creating an API key](#creating-an-api-key). |
 | **Name** | The name you gave the key, with its description underneath. |
 | **Expires** | The date the key stops working, or **Never** if you did not set one. |
 | **Last Used** | When a request last arrived with this key. **Never used** means no system has used it yet — useful for spotting keys you can safely remove. |
 | **Status** | **Active** means the key works. A revoked key is switched off permanently. |
-| **Actions** | The three-dot menu, where you can revoke the key. |
+| **Actions** | The three-dot menu: **Edit** changes the name and description, **Revoke** switches the key off permanently, and **Delete** removes a key that has already been revoked. |
 
 If you have more keys than fit on one page, use the paging controls at the bottom of the list.
 
@@ -51,9 +51,7 @@ If you have more keys than fit on one page, use the paging controls at the botto
 | **Description** | Optional. Room for a note about what the key is for or who set it up. |
 | **Expiration** | Choose an expiry date, or leave it on **Never expires**. An expiry date is the safer choice: the key retires itself if the integration is ever forgotten. |
 
-3. Click **Create**. DocBits shows you the new key:
-
-
+3. Click **Create**. DocBits shows you the new key once, in a dialog with a copy icon.
 4. Copy the key with the copy icon and paste it straight into the system that will use it, or into your password manager.
 5. Tick **I have copied and saved this key** and click **Done**.
 
@@ -65,5 +63,8 @@ Treat the key like a password. Anyone who has it can act on your organization's 
 
 For password hashing, TLS, vendor visibility, and the distinction between DocBits keys and credentials for connected systems, see [Secure Storage of Credentials](../../../../security/secure-storage-of-credentials.md).
 
+## Revoke or delete a key
 
-The complete API key is shown only once after creation. Copy it into approved secure storage, confirm that it has been saved, and close the dialog. The key list shows its identifying information rather than revealing the complete secret again.
+* **Revoke** a key as soon as it is exposed or the integration is retired. DocBits asks for confirmation and warns that *this action cannot be undone*; the key stops working immediately.
+* **Delete** is available only for keys that have been revoked. It removes the key from the list permanently and cannot be undone.
+* After revoking a key, create a new one and update the integration that used it. Use one key per system, and replace keys regularly by creating the new key first and revoking the old one afterwards.

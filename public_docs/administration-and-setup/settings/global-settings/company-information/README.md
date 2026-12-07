@@ -8,15 +8,22 @@ Company information, subscription plan and audit logs in DocBits
 
 The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
 
-<figure><img src="../../../../.gitbook/assets/prior-i002-en.png" alt="Company email-domain configuration."><figcaption><p>Company email-domain configuration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-i001-en.png" alt="Company Information page with the company identity, address, legal information and contact fields"><figcaption><p>Settings → Organization & Access → Company Information.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-en.png" alt="Company information with organization values hidden."><figcaption><p>Company information with organization values hidden.</p></figcaption></figure>
+**Company Information** holds the master data of your organisation and a few organisation-wide switches: how DocBits is delivered to you, whether a second sign-in factor is required, and whether the assistants are available. Open it under **Settings → Organization & Access → Company Information**. Select a section heading to expand or collapse it. Most sections can be changed by organisation administrators only, and every section with a form has its own **Save** button.
 
-The Company Information page lets you manage your company profile, preferences, and subscription details. It is organized into the following sections:
+| Section | What it controls | Where it is described |
+|---|---|---|
+| Company Information | Name, address, legal identifiers, contact data | below |
+| Company Preferences | How dates and amounts are displayed | [Company Preferences](company-preferences.md) |
+| E-mail domains | Which sign-ins are assigned to this organisation automatically | below |
+| Release Channel | Hotfixes only (Vesta) or new features after every release (Nova) | below |
+| Two-factor authentication | Require a second sign-in factor for all members | [Two-Factor Authentication (Admin)](two-factor-authentication.md) |
+| Assistants | Switches for the Settings assistant, the Validation assistant and the explainer voice-over | [Settings Assistant](../../settings-assistant/README.md) |
 
-## Company Information
+## Company information
 
-This section contains your core company data, grouped into four areas:
+This section contains your core company data, grouped into four areas. Only **Name** is required.
 
 ### Company Identity
 
@@ -40,7 +47,7 @@ This section contains your core company data, grouped into four areas:
 * **Official Company Phone Number**: The primary phone number for your company.
 * **E-Mail**: The main email address used for official communications.
 
-After entering or updating any fields, click **Save** to apply your changes. The **?** icons beside the legal identifiers show extra field guidance. Select the section heading to expand or collapse the form.
+After entering or updating any fields, click **Save** to apply your changes. The **?** icons beside the legal identifiers show extra field guidance.
 
 ## E-mail domains
 
@@ -54,74 +61,29 @@ Before adding a domain, check which organization should receive new sign-ins. To
 
 ## Release Channel
 
-The **Release Channel** section controls how this organization receives DocBits updates. Select the section heading to expand it.
+The **Release Channel** section controls how this organization receives DocBits updates.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Expanded Release Channel section with the Vesta and Nova options"><figcaption><p>The English Release Channel section. Vesta delivers hotfixes only, Nova delivers new features after every release (default).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Expanded Release Channel section with the Vesta and Nova options"><figcaption><p>The Release Channel section. Vesta delivers hotfixes only, Nova delivers new features after every release (default).</p></figcaption></figure>
 
-* **Vesta**: Receives hotfixes only, for maximum stability.
-* **Nova**: Receives new features after every release. This is the default.
+| Channel | You receive | Choose it when |
+|---|---|---|
+| **Vesta** | Hotfixes only | The organization should stay on a proven version for maximum stability |
+| **Nova** (default) | New features after every release | You want new functionality with each release |
 
-Only one channel is active at a time. Choose **Vesta** when the organization should stay on a proven version and only receive fixes; choose **Nova** to get new functionality with each release.
+Only one channel is active at a time. The choice decides which updates reach the whole organization, so agree it with the people who run your DocBits processes before you change it. See [Release Notes](../../../../overview-and-basics/release-notes/README.md) for what each release contains.
 
 ## Two-factor authentication
 
-The **Two-factor authentication** section controls whether members of this organization must use multi-factor authentication (MFA) when signing in with a password. Select the section heading to expand or collapse it.
+The **Two-factor authentication** section lets an organisation administrator require every member to confirm a password sign-in with a second factor. Single sign-on (SSO) logins are exempt because the identity provider already enforces MFA. The **MFA adoption** panel shows how many members already use a second factor. Turning the requirement on blocks password logins for members without a second factor until they have enrolled one, so read [Two-Factor Authentication (Admin)](two-factor-authentication.md) first.
 
-<figure><img src="../../../../.gitbook/assets/company_mfa_requirement_en-20261010.png" alt="Expanded Two-factor authentication section with the MFA requirement toggle, blocked-enablement hint, effect hint and the MFA adoption panel"><figcaption><p>The English Two-factor authentication section. Enabling is currently blocked until MFA enrollment at login is available; the MFA adoption panel shows how many members already use a second factor.</p></figcaption></figure>
+## Assistants
 
-Turn on **Require two-factor authentication for all members** to require every member of the organization to confirm their password sign-in with a second factor. Password logins are then blocked until the member sets up a second factor. Single sign-on (SSO) logins are exempt — their identity provider already enforces MFA.
+The **Assistants** section switches the assistants on or off for the whole organisation: the **Settings assistant** (a chat panel that answers questions about your settings), the **Validation assistant** (explains blocking fields inside a document and cannot change any setting) and the **Explainer voice-over** of the validation assistant, which is available only while the validation assistant is on. See [Settings Assistant](../../settings-assistant/README.md).
 
-Enabling is currently blocked: members without an enrolled second factor — including administrators — would be locked out. The option becomes available once MFA enrollment at login is ready. Turning a requirement off stays possible, so an organization can be unlocked.
+<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Expanded Assistants section with the Enable the settings assistant switch"><figcaption><p>The Assistants section with the switch for the settings assistant.</p></figcaption></figure>
 
-The **MFA adoption** panel shows how widely a second factor is already used in the organization: the percentage and count of members with MFA enabled, broken down by authenticator app, e-mail and passkey. Select **Save** to apply a changed requirement.
+## Related settings
 
-## Settings assistant
-
-The **Settings assistant** section lets your team ask questions about the organization's settings. Select the section heading to expand it.
-
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Expanded Settings assistant section with the Enable the settings assistant switch"><figcaption><p>The English Settings assistant section. Enable the assistant so that members can ask questions about the organization's settings.</p></figcaption></figure>
-
-The settings assistant is a chat in the settings area. It reads the configuration of your organization and answers questions about its settings. Turn on **Enable the settings assistant** to make it available to your team.
-
-A change is only made after an administrator has confirmed a preview of it.
-
-## Company Preferences
-
-Configure company-wide default settings:
-
-* **Date Pattern**: Choose how dates are displayed throughout DocBits (e.g., `%m/%d/%Y`, `%d.%m.%Y`).
-* **Amount Formatting**: Select the number format for amounts (e.g., Deutsch for `1.000,00`, English for `1,000.00`).
-* **New Version Info Dialog**: Toggle whether users see a notification when a new DocBits version is released.
-
-Click **Save** after making changes.
-
-## App-Color
-
-Customize the primary color of the DocBits interface. This is useful for visually distinguishing different environments (e.g., dev vs. production).
-
-* **Color**: Enter a hex color code (e.g., `#2388AE`) or use the color picker.
-* Click **Save** to apply, or **Reset** to restore the default color.
-
-## Subscription Plan
-
-View your active subscription plans and their details:
-
-* **Plan Name**: The name of each active plan (e.g., DocBits, DocFlow Users, DocSearch).
-* **Days Left**: How many days remain until the plan expires.
-* **Start Date / End Date**: The subscription period.
-* **Users Count**: Total number of users in your organization.
-* **Sub Organizations Count**: Number of sub-organizations configured.
-* **Suppliers Count**: Number of suppliers registered.
-
-## Subscription Usage
-
-Monitor your monthly token and workflow consumption:
-
-| Column | Description |
-|--------|-------------|
-| **Type** | The usage type (Document or Workflow). |
-| **From / To** | The billing period dates. |
-| **Tokens Used** | Number of tokens consumed in the current period. |
-| **Remaining Tokens** | Tokens still available in the current period. |
-
-Use the **Select** button to filter by specific date ranges.
+* **Company Preferences** (date pattern and amount format): [Company Preferences](company-preferences.md).
+* **App-Color** (the primary colour of the interface) is part of **Settings → Organization & Access → Appearance**: [Defining App Color](defining-app-color-in-company-settings.md) and [Appearance](../../appearance.md).
+* **Subscription Plan and usage**: [Subscription Plan](../subscription-plan.md).

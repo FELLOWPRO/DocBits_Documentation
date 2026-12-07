@@ -1,37 +1,37 @@
 # Configuring Single Sign-On (SSO)
 
-Configure DocBits as a SAML service provider (SP) and connect your identity provider (IdP). You need administrator access to the relevant settings on both sides.
+With single sign-on, your users sign in to DocBits with their company login instead of a separate DocBits password. DocBits acts as a SAML service provider (SP); your identity provider (IdP) vouches for the user. You configure both sides: you give your IdP the DocBits values, and you give DocBits the metadata of your IdP.
+
+You need administrator access to DocBits and to your identity provider. Only DocBits administrators see the SSO sections.
+
+{% hint style="warning" %}
+Keep an existing administrator sign-in available until a test user has signed in through SSO successfully. A wrong configuration can prevent users from signing in.
+{% endhint %}
+
+## Choose your identity provider
+
+| Your identity provider | Guide |
+|---|---|
+| Microsoft Entra ID | [Microsoft Entra SSO](sso-configuration/azure-sso.md) |
+| Infor Ming.le Portal V1 (with Infor ERP / SAP or an older M3 interface) | [Infor Ming.le Portal V1](sso-configuration/v1.md) |
+| Infor OS Portal V2 (the newer Infor portal) | [Infor OS Portal V2](sso-configuration/v2.md) |
+| Another SAML 2.0 identity provider | Follow the general steps below and [Identity Service Provider Configuration](../identity-service-provider-configuration.md) |
+
+If you are not sure whether your Infor tenant uses Ming.le Portal V1 or the newer Infor OS Portal V2, ask your Infor administrator before you start.
 
 ## Open the SSO settings
 
-Sign in to DocBits as an administrator and open Single Sign-On in the integration settings.
+Sign in to DocBits as an administrator and open **Settings → System & Administration → Integration & SSO**. The page has two SSO sections: **SSO Service Provider Settings** (the DocBits values for your IdP) and **Identity Service Provider Settings** (where you upload your IdP's metadata).
 
-<figure><img src="../../../../../.gitbook/assets/prior-u010-en.png" alt="SSO configuration with organization data hidden."><figcaption><p>SSO configuration with organization data hidden.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-46-sso-service-provider-en-20261103.png" alt="SSO Service Provider Settings with the read-only fields Entity ID, SLO Url and SSO Url, a copy button for each field, and the buttons Download Certificate and Download Metadata"><figcaption><p>SSO Service Provider Settings. Use the values of your own organisation.</p></figcaption></figure>
 
-## Read the DocBits service provider values
+## General steps
 
-
-
-DocBits displays Entity ID, SSO URL and SLO URL as read-only values. Copy these values or use the SP metadata when configuring the DocBits application at your IdP; do not enter replacement values into these DocBits fields. Entity ID identifies the service provider. Use the displayed endpoint values according to your IdP's SAML setup requirements.
-
-## Download the SP certificate and metadata
-
-
-
-Use Download Certificate and the metadata download in the DocBits service provider settings. These downloads describe DocBits as the SP. Supply the SP metadata and, if required, the downloaded SP certificate to your IdP. This certificate download is separate from the IdP metadata that you upload to DocBits.
-
-## Configure the identity provider
-
-
-
-1. At your IdP, configure DocBits using the SP values displayed in DocBits or the downloaded SP metadata.
-2. Use the DocBits Tenant ID if your provider requires it. Check that the tenant and provider context in the DocBits identity provider settings are correct.
-3. Obtain the SAML XML metadata for the configured application from your IdP and upload that IdP XML metadata to DocBits. Do not upload the downloaded DocBits SP metadata in its place.
-4. Use the Configure/Save action in the DocBits identity provider settings to save the configuration.
-
-## Test sign-in and supported sign-out
-
-Test that a user can sign in to DocBits through the configured IdP. Test Single Log-Out only if both the IdP and DocBits support it and it is configured on both sides. Logging out of DocBits does not by itself guarantee logout from every other connected application.
+1. **Read the DocBits service provider values.** DocBits shows **Entity ID**, **SSO Url** and **SLO Url** as read-only values. Copy them, or use the SP metadata, when you configure the DocBits application at your IdP. Do not enter replacement values into these DocBits fields. The **Entity ID** identifies the service provider; the **SSO Url** is the endpoint that receives the SAML response (the Reply or ACS URL); the **SLO Url** is the single logout endpoint. Do not mix up the SSO and SLO URLs.
+2. **Download certificate and metadata if your IdP needs them.** **Download Certificate** and **Download Metadata** describe DocBits as the service provider. They are separate from the IdP metadata that you upload to DocBits in step 4.
+3. **Configure the IdP.** At your IdP, configure DocBits with the values from step 1 or the downloaded SP metadata. Use the DocBits Tenant ID if your provider requires it.
+4. **Upload your IdP metadata to DocBits.** Export the SAML XML metadata of the configured application from your IdP. In **Identity Service Provider Settings**, enter the **Tenant ID**, select the XML file under **Upload file** and click **Configure**. Do not upload the downloaded DocBits SP metadata in its place.
+5. **Test.** Check that a test user can sign in to DocBits through the IdP. Test single logout only if both your IdP and DocBits support it and it is configured on both sides. Logging out of DocBits does not by itself log the user out of every other connected application.
 
 ## Recommendations
 
@@ -39,3 +39,8 @@ Test that a user can sign in to DocBits through the configured IdP. Test Single 
 * **Watch the certificate and metadata expiry** at your identity provider. When the certificate is renewed, export the new metadata and import it again under Identity Service Provider Settings.
 * **Treat certificates and metadata as confidential** and store them where only administrators can reach them.
 * **Write down changes** to the SSO settings (who, when, which metadata file) so that you can return to the previous configuration if necessary.
+
+## Related pages
+
+* [Identity Service Provider Configuration](../identity-service-provider-configuration.md)
+* [Troubleshooting Common Issues](../troubleshooting-common-issues.md)

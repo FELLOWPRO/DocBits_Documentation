@@ -1,16 +1,13 @@
 # Company Preferences
 
-## Video tutorial: Company, subscription and audit
+Company Preferences sets the display format for dates and amounts for your whole organisation. Set it once so that everyone sees `31.12.2026` or `12/31/2026`, and `1.000,00` or `1,000.00`, the way your company is used to reading them. Open **Settings → Organization & Access → Company Information** and expand **Company Preferences**; the section has two settings.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/en.mp4" %}
-Company information, subscription plan and audit logs in DocBits
-{% endembed %}
+| Setting | What it sets | Example |
+|---|---|---|
+| **Date Pattern** | Order and separator of displayed dates | `%d.%m.%Y` shows 31.12.2026; `%m/%d/%Y` shows 12/31/2026 |
+| **Amount Formatting** | Regional number format of displayed amounts | **Deutsch** shows 1.000,00; **United States** shows 1,000.00 |
 
-The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
-
-Company Preferences controls how dates and amounts are displayed for your organisation. You can find it under **Settings → Company Information**. Expand **Company Preferences** to see the two settings.
-
-<figure><img src="../../../../.gitbook/assets/settings_company_information.png" alt="Company Information settings page with company identity, address, legal information and contact fields and a documentation side panel"><figcaption><p>The Company Information page. Company Preferences is a section further down.</p></figcaption></figure>
+The change applies to the whole organisation, so tell your team before you switch. If your documents are exported to another system, check a test export after changing these values.
 
 <figure><img src="../../../../.gitbook/assets/company-preferences-panel-en-20260928.png" alt="Expanded Company Preferences section with Date Pattern, Amount Formatting, and its own Save button"><figcaption><p>The two company preferences and their Save button.</p></figcaption></figure>
 
@@ -30,8 +27,4 @@ Click **Save** inside **Company Preferences** after making a change. This is sep
 
 ## Release Channel
 
-The old **New Version Info Dialog** switch no longer exists. DocBits now detects new versions automatically, so you do not need a popup to stay up to date.
-
-Version delivery is handled by the **Release Channel** section on the same **Company Information** page. It shows which API version your organisation currently runs and which release track applies: **Vesta** (hotfixes only, maximum stability) or **Nova** (new features after every release).
-
-<figure><img src="../../../../.gitbook/assets/company-preferences-release-channel-en-20260930.png" alt="Release Channel section showing the current API version and the Vesta and Nova release tracks"><figcaption><p>The Release Channel section with the current version and release tracks.</p></figcaption></figure>
+The **Release Channel** (Vesta or Nova) is a separate section on the same **Company Information** page. It is described in [Company Information](README.md#release-channel).

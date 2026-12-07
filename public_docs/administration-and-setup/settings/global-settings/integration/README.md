@@ -1,60 +1,23 @@
 # Integration & SSO
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO provider configuration."><figcaption><p>Integration and SSO provider configuration.</p></figcaption></figure>
+The **Integration & SSO** page is where administrators let other systems and identity providers connect to DocBits: **API keys** give scripts, your ERP or partner applications access without a user logging in, and **single sign-on (SSO)** lets your users sign in with the company login. Open it under **Settings → System & Administration → Integration & SSO**.
 
-The Integration & SSO page manages API keys for programmatic access, organization IDs, and Single Sign-On (SSO) configuration.
+<figure><img src="../../../../.gitbook/assets/prior-t010-en.png" alt="Integration and SSO page with the sections API Key, ID, SSO Service Provider Settings and Identity Service Provider Settings"><figcaption><p>The Integration & SSO page.</p></figcaption></figure>
 
-## API Key
-
-Manage API keys used for programmatic access to DocBits.
-
-| Column | Description |
-|--------|-------------|
-| **Key** | The masked API key value. Click the copy icon to copy the full key. |
-| **Name** | A descriptive name for the key. |
-| **Expires** | Expiration date (or "Never"). |
-| **Last Used** | When the key was last used. |
-| **Status** | Active or Inactive. |
-| **Actions** | Three-dot menu to revoke or delete. |
-
-Click **+ Create API Key** to generate a new key.
+| Section on the page | What it is for | Details |
+|---|---|---|
+| **API Key** | Create, name, edit, revoke and delete the keys that other systems use to call the DocBits API | [API Key Management](api-key-management.md), [API Calls and Examples](api-calls-and-examples.md) |
+| **ID** | Shows your **Org ID** and the **Sub Org ID** of the sub-organization you are working in. You need them when you contact support or when an integration asks for your organization | below |
+| **SSO Service Provider Settings** | The DocBits values (Entity ID, SSO Url, SLO Url, certificate, metadata) that you give to your identity provider. Visible to administrators | [Configuring Single Sign-On (SSO)](configuring-single-sign-on-sso/README.md) |
+| **Identity Service Provider Settings** | Where you enter the Tenant ID and upload the metadata XML of your identity provider. Visible to administrators | [Identity Service Provider Configuration](identity-service-provider-configuration.md) |
 
 ## ID
-
-Shows your organization identifiers:
 
 | Field | Description |
 |-------|-------------|
 | **Org ID** | Your organization's unique identifier. |
-| **Sub Org ID** | The currently selected sub-organization ID. |
+| **Sub Org ID** | The ID of the sub-organization that is currently selected. It changes when you switch the sub-organization. |
 
-## SSO Service Provider Settings
+## Plan an integration
 
-DocBits SSO configuration values needed when setting up your Identity Provider:
-
-| Field | Description |
-|-------|-------------|
-| **Entity ID** | The SAML metadata URL for DocBits. |
-| **SLO URL** | Single Logout URL. |
-| **SSO URL** | Assertion Consumer Service URL. |
-
-You can also **Download Certificate** and **Download Metadata** for your IdP configuration.
-
-## Identity Service Provider Settings
-
-Configure your external Identity Provider (IdP):
-
-| Field | Description |
-|-------|-------------|
-| **Tenant ID** | Your IdP tenant identifier. |
-| **Upload file** | Upload your IdP metadata XML file. |
-
-Click **Configure** to save your IdP settings.
-
-* **Increased efficiency:** Integration with other tools and services can streamline workflows and increase efficiency. For example, documents can be automatically exchanged between DocBits and a CRM system, reducing manual entry and increasing productivity
-* **Data consistency:** Integration allows data to be exchanged seamlessly between different systems, improving data consistency and accuracy. This avoids inconsistencies or duplicate data entry that could lead to errors.
-* **Real-time updates**: Integration enables real-time updates between different platforms so that users always have the latest information. This is especially important for critical business processes that require real-time information.
-* **Task automation:** Integration allows routine tasks to be automated, saving time and resources. For example, notifications can be triggered automatically when a certain event occurs in another system without the need for manual intervention.
-* **Improved user experience:** A well-configured integration ensures a seamless user experience as users do not have to switch between different systems to access relevant information. This improves user satisfaction and contributes to efficiency.
-
-Before configuring the integration, identify which systems need to exchange data and which workflows you want to automate. Plan, configure, and monitor the integration against those requirements.
+Before you configure an integration, identify which systems need to exchange data and which workflows you want to automate. Use one API key per system, so that you can switch one off without disturbing the others. See [Best practices](best-practices.md) and [Troubleshooting Common Issues](troubleshooting-common-issues.md).

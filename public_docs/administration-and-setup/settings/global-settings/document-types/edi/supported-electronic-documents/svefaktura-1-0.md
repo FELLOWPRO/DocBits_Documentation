@@ -4,10 +4,10 @@ description: Ondersteuning voor SVEFAKTURA 1.0 elektronisch document in DocBits
 
 # 🇸🇪 SVEFAKTURA 1.0
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer Zweedse leveranciers nog Svefaktura 1.0-bestanden versturen. DocBits leest de UBL-XML en gebruikt die voor de voorvertoning en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zweden](sweden.md). Houd deze oudere familie gescheiden van Peppol BIS Billing 3.0. Controleer welk profiel de ontvanger verwacht.
+Svefaktura 1.0 is een verouderd formaat. Houd het gescheiden van [Peppol BIS Billing 3.0](peppol-bis-3-0.md) en controleer welk profiel de ontvanger verwacht.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +19,9 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 Svefaktura 1.0 is het Zweedse e-factuurformaat op basis van UBL, beheerd door de Zweedse vereniging van lokale overheden en regio's (SFTI). Hoewel de Zweedse e-facturering inmiddels is overgestapt op Peppol BIS, blijft Svefaktura 1.0 in gebruik en wordt het ondersteund voor de verwerking van oudere documenten.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `SVEFAKTURA 1.0`). Voor facturen zijn classificatie, transformatie, voorvertoning en extractiepaden beschikbaar. De [Zweedse gids](sweden.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
 
 ## Standaard voorvertoning
 
@@ -34,3 +30,5 @@ Svefaktura 1.0 is het Zweedse e-factuurformaat op basis van UBL, beheerd door de
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Zweedse gids](sweden.md)
+* [Peppol BIS 3.0](peppol-bis-3-0.md)

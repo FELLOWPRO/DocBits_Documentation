@@ -4,28 +4,29 @@ description: Ondersteuning voor TURKEY E-FATURA elektronisch document in DocBits
 
 # 🇹🇷 TURKEY E-FATURA
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer u e-Fatura-facturen van geregistreerde Turkse belastingplichtigen ontvangt. DocBits leest de UBL-TR-XML en gebruikt die voor de voorvertoning en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Turkije](turkey.md). Controleer het bronprofiel en de documentstructuur. Het familielabel identificeert niet elke UBL-TR-versie en bevestigt geen aflevering via het belastingplatform.
+De vermelding identificeert geen specifieke UBL-TR-versie; controleer daarom het profiel en de documentstructuur van uw bestand. Het lezen van een bestand dient niets in bij de GİB, en een succesvol gelezen bestand is geen bewijs dat de GİB het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap | Waarde |
 | ---------- | ------ |
 | **Land / Regio** | Turkije |
 | **Documenttypen** | Factuur, Creditnota |
-| **Formaat** | UBL-TR 1.2 XML |
+| **Formaat** | UBL-TR XML |
 | **Standaard** | e-Fatura (GİB - Belastingdienst) |
+| **Ontvanger** | Geregistreerde e-Fatura-belastingplichtige |
 
 Turkey e-Fatura is de primaire elektronische factuurstandaard die door de GİB (Belastingdienst) verplicht is gesteld voor B2B-transacties tussen geregistreerde belastingplichtigen. Facturen worden uitgewisseld via geregistreerde integrators en het GİB-platform. Het formaat gebruikt UBL-TR, de gelokaliseerde Turkse versie van UBL, met Turkse specifieke velden voor TCKN/VKN-belastingidentificatie.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TURKEY E-FATURA`). Voor facturen zijn classificatie, transformatie, voorvertoning en extractiepaden beschikbaar. De [Turkije-gids](turkey.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
+
+## Beperkingen
+
+* Creditnota's: de regellijst bevat voor dit formaat geen aparte creditnotavermelding. Een transformatie kan een creditnota classificeren via de factuurtoewijzing; test daarom een representatieve creditnota voordat u erop vertrouwt.
 
 ## Standaard voorvertoning
 
@@ -34,4 +35,5 @@ Turkey e-Fatura is de primaire elektronische factuurstandaard die door de GİB (
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Turkije-gids](turkey.md)
 * [TURKEY E-ARSIV](turkey-e-arsiv.md)

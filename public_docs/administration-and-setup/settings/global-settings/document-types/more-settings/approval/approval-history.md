@@ -1,21 +1,31 @@
 # Goedkeuringsgeschiedenis
 
-Met Goedkeuringsgeschiedenis kunnen gebruikers de beslissingen in de goedkeuringsworkflow van een document bekijken. De vorige versie van deze pagina verwees naar een oud pad via **Algemene instellingen** en toonde drie afbeeldingen van een oudere interface zonder uitleg over de bediening. Gebruik de huidige instellingen van het documenttype om de optie in te schakelen en controleer het resultaat daarna met een synthetische goedkeuring in uw eigen organisatie.
+De goedkeuringsgeschiedenis toont hoe een document door de [goedkeuringsworkflow](README.md) is gegaan: wie het heeft goedgekeurd of afgewezen, wanneer en met welke notitie. Ze beantwoordt de auditvraag "wie heeft dit document vrijgegeven?" rechtstreeks in het document, zonder in logboeken te zoeken.
 
-## De optie voor een documenttype inschakelen
+## Wat gebruikers zien
 
-1. Open met een beheerdersaccount **Instellingen → Documenttypen**. Zoek het documenttype, bijvoorbeeld **Factuur**, en selecteer het **tandwielpictogram** om **Meer Instellingen** te openen. De links **Indelingen** en **Velden** op de kaart leiden naar andere editors.
+Met de optie aan bieden het goedkeuringsscherm en de veldvalidatie de goedkeuringsgeschiedenis van het document aan. Het is een tijdlijn met één vermelding per beslissing:
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-nl-20261009.png" alt="Nederlandse DocBits-pagina Documenttypen met een kaart Factuur en tandwielpictogram voor Meer Instellingen"><figcaption><p>Open Meer Instellingen op het documenttype waarvan u de goedkeuringsworkflow wilt bekijken.</p></figcaption></figure>
+* de naam van de beoordelaar, met de groep waaraan het document was toegewezen,
+* de datum en tijd van de beslissing,
+* een label **Approved** of **Rejected** (afwijzingen worden rood getoond),
+* de notitie die de beoordelaar heeft ingevoerd, indien aanwezig.
 
-2. Klap **Goedkeuring en afwijzing** open en zoek **Goedkeuringsgeschiedenis**. Deze schakelaar staat los van **Goedkeuren vóór export**, **Tweede goedkeuring** en **Goedkeuringsstempel**. De Nederlandse screenshot toont het documenttype **Factuur** met verzonnen voorbeeldgegevens; de vier schakelaars staan in dit voorbeeld **uit**. Er is voor deze handleiding geen instelling gewijzigd.
+Bij een workflow met meer dan één goedkeurder tonen de vermeldingen de volgorde van de beslissingen. Een document zonder beslissing toont **No approval history available**.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-nl-20261009.png" alt="Nederlandse pagina Meer Instellingen van het documenttype Factuur met Goedkeuring en afwijzing uitgeklapt en Goedkeuringsgeschiedenis uitgeschakeld"><figcaption><p>Controleer de schakelaar Goedkeuringsgeschiedenis voor het geselecteerde documenttype.</p></figcaption></figure>
+## De geschiedenis inschakelen
 
-3. Schakel Goedkeuringsgeschiedenis pas in nadat u de bedoelde goedkeuringsworkflow hebt bevestigd en weet wie de beslissingen mag zien. Noteer de vorige instelling zodat een test ermee kan worden vergeleken.
+1. Open **Instellingen → Documentverwerking → Documenttypen**.
+2. Selecteer op de kaart van het documenttype, bijvoorbeeld **Factuur**, het **tandwielpictogram** om **Meer instellingen** te openen.
 
-## Controleren met een testdocument
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-nl-20261009.png" alt="Pagina Documenttypen met een kaart Factuur en het tandwielpictogram voor Meer instellingen"><figcaption><p>Open Meer instellingen bij het documenttype waarvan u de goedkeuringsworkflow wilt inspecteren.</p></figcaption></figure>
 
-Gebruik een synthetisch document van het ingestelde type dat daadwerkelijk in de goedkeuringsworkflow terechtkomt. Laat een gemachtigde testgebruiker het goedkeuren of afwijzen en open daarna de goedkeuringsweergave van dat document om de beschikbare geschiedenis te bekijken. Controleer de beslissing, gebruiker, tijd en een eventueel ingevoerde opmerking tegen de actie die u hebt uitgevoerd. Controleer bij een workflow met meer dan één goedkeurder de volgorde na elke beslissing. Als er geen geschiedenis zichtbaar is, controleer dan het documenttype, de workflowstatus, de schakelaar en de weergaverechten voordat u dit als documentatie- of productfout behandelt.
+3. Klap **Goedkeuring en afwijzing** uit en schakel **Goedkeuringsgeschiedenis** in. De schakelaar staat los van **Goedkeuren vóór export**, **Tweede goedkeuring** en **Goedkeuringsstempel**, zodat u de geschiedenis zonder stempel kunt tonen en andersom.
 
-De kleuren en de navigatie linksboven in de oude screenshots worden niet als huidig gedrag gepresenteerd, omdat er in Test A geen goedgekeurd of afgewezen document beschikbaar was. De twee nieuwe afbeeldingen verifiëren alleen het huidige pad naar de instellingen en de schakelaar; de geschiedenisweergave moet nog met een synthetisch document met goedkeuringsactiviteit worden gecontroleerd.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-nl-20261009.png" alt="Kaart Goedkeuring en afwijzing met de schakelaar Goedkeuringsgeschiedenis naast de andere goedkeuringsopties"><figcaption><p>De schakelaar Goedkeuringsgeschiedenis in de kaart Goedkeuring en afwijzing (hier uitgeschakeld).</p></figcaption></figure>
+
+De instelling geldt voor één documenttype. Bepaal wie de beslissingen mag zien voordat u de schakelaar inschakelt, want de geschiedenis is zichtbaar voor gebruikers die de goedkeuringsweergave van het document kunnen openen.
+
+## Het resultaat controleren
+
+Keur een testdocument van dit type goed of wijs het af, open de goedkeuringsweergave en vergelijk de geschiedenis met wat u hebt gedaan: beoordelaar, tijd en notitie. Is er geen geschiedenis zichtbaar, controleer dan het documenttype, de status van de workflow, de schakelaar en de weergavemachtigingen.

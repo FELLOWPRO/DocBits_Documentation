@@ -1,29 +1,32 @@
 # Het model testen
 
-## Evalueer met onafhankelijke testdocumenten
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-nl-light-20261029.png" alt="Schema van het testen: een onafhankelijk testdocument uploaden en het resultaat lezen"></picture><figcaption><p>Evalueer met onafhankelijke testdocumenten</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-nl-light-20261029.png" alt="Evalueer met onafhankelijke testdocumenten"></picture><figcaption><p>Evalueer met onafhankelijke testdocumenten</p></figcaption></figure>
+**Test classification** controleert welk documenttype en welke herkomst DocBits aan een document toewijst. Gebruik het na elke training om te zien of het model uw documenten juist herkent.
 
-Trainingsgegevens en testdocumenten dienen verschillende doeleinden. Voor onafhankelijke testdocumenten definieert u de verwachte documenttypen en veldwaarden en vergelijkt u deze vervolgens met de voorspellingen. Registreer de modelversie, de steekproef, afwijkingen en technische storingen. Breng gerichte verbeteringen aan en herhaal de test met hetzelfde evaluatieprotocol. De weergegeven waarden zijn een voorbeeld en geen nauwkeurigheidsmeting.
+Test met documenten die **niet** voor de training zijn gebruikt, anders zegt het resultaat weinig over nieuwe documenten.
 
+## Een test uitvoeren
 
-Test met representatieve documenten die niet voor de training zijn gebruikt. Leg voor elk document de verwachte antwoorden vast: het documenttype en, bij een evaluatie van de extractie, de veldwaarden.
+1. Open **Instellingen → Documentverwerking → Documenttypen** en selecteer **Model Training** op de kaart van het documenttype dat u wilt testen.
+2. Klik op **Test classification**.
+3. Sleep één PDF naar het dialoogvenster of selecteer hem met het uploadveld.
+4. Wacht op het resultaat.
 
-## Test uitvoeren
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Pagina Train Model met de knoppen Import, Train model en Test classification boven de lijst met trainingsdocumenten"><figcaption><p>De knop Test classification staat naast Train model.</p></figcaption></figure>
 
-1. Open de modeltraining voor het te beoordelen documenttype.
-2. Kies de classificatietest als je versie die functie biedt.
-3. Selecteer de steekproef en start de evaluatie met de beschikbare opties.
-4. Wacht op voltooiing en registreer resultaten en fouten. Een technische fout of onvolledige test is geen correcte classificatie.
+## Het resultaat lezen
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-nl.png" alt="Bediening voor importeren, modeltraining en classificatietests. Deze opname toont geen uitgevoerd trainings- of nauwkeurigheidsresultaat."><figcaption><p>Bediening voor importeren, modeltraining en classificatietests. Deze opname toont geen uitgevoerd trainings- of nauwkeurigheidsresultaat.</p></figcaption></figure>
+| Resultaat | Betekenis |
+| --- | --- |
+| **Status** | **Success** als het gevonden documenttype gelijk is aan het documenttype dat u test, anders **Failed**. |
+| **Doc Type** en **Doc Type Score** | Het documenttype dat DocBits heeft gevonden en hoe zeker het is, in procenten. Alleen getoond bij **Success**. |
+| **Doc Locale** en **Doc Locale Score** | De herkomst (land of taal) die DocBits heeft gevonden en hoe zeker het is, in procenten. Alleen getoond bij **Success**. |
 
-## Resultaten beoordelen
+Bij **Failed** toont DocBits alleen de badge. Het toont niet welk documenttype is gevonden en ook geen score. De test gebruikt de actuele classificatie van uw organisatie, inclusief de classificatieregels, en niet alleen het getrainde model.
 
-Vergelijk de voorspellingen met de verwachte antwoorden en onderzoek fouten per type en formaat. Vermeld bij berekeningen van nauwkeurigheid, precisie, recall of F1-score ook de omvang van de steekproef en de beoordeelde categorieën. Schrijf de toepassing geen meetwaarden toe die je versie niet toont; je kunt deze afzonderlijk berekenen uit de geëxporteerde of vastgelegde resultaten.
+Eén geslaagde test garandeert niet hetzelfde resultaat voor elk toekomstig document. Test meerdere documenten, ook van verschillende leveranciers en met verschillende lay-outs, en noteer welke mislukken.
 
-Classificatie- en extractieregels zijn afzonderlijke instellingen. Controleer hun invloed op de verwerking. Pas een regel niet uitsluitend aan om een fout in de testgegevens te verbergen.
+## Als tests mislukken
 
-## Verbeteren en opnieuw testen
-
-Corrigeer de trainingsgegevens, labels of daadwerkelijk beschikbare instellingen en train het model zo nodig opnieuw. Herhaal de test met hetzelfde protocol en behoud een onafhankelijke steekproef. Documenteer versie, gegevens, resultaten en regressies. Een goed steekproefresultaat garandeert geen gelijke prestaties bij alle toekomstige documenten.
+Importeer meer en gevarieerdere voorbeelden van het mislukte documenttype, train opnieuw en herhaal de test met dezelfde documenten. Zie [Aanbevolen werkwijzen](best-practices.md).

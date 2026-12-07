@@ -1,25 +1,34 @@
-# Instelling Validatie en Wedstrijdscore
+# Validatie en Match Score instellen
 
-In **Velden** kunt u de validatie- en herkenningsdrempels voor een documenttype instellen. Deze pagina gebruikt **Factuur** in een testorganisatie van de documentatie. Ze legt het huidige selectievakje **FORCE VALIDATIE** en de besturingselementen voor de **WEDSTRIJDSCORE** uit.
+**Force Validation**, **OCR** en **Match Score** bepalen wanneer een veldwaarde de aandacht van een persoon nodig heeft. Het zijn afzonderlijke instellingen die voor elk veld van een documenttype kunnen worden ingesteld.
 
-## De veldinstellingen openen
+Open **Instellingen → Documentverwerking → Documenttypen**, kies **Fields** op de kaart van het documenttype en zoek met **Search by Name** een veld, bijvoorbeeld `invoice_id` (getoond als **Invoice number**). Klik na elke wijziging op **Save Settings**.
 
-1. Ga naar **Instellingen → Documenttypen → Factuur → Velden**.
-2. Gebruik **Zoeken op naam** om een veld te vinden, bijvoorbeeld `invoice_number` (weergegeven als **Factuurnummer**).
-3. Controleer de veldrij voordat u een instelling wijzigt. **VEREIST**, **Alleen Lezen**, **Verborgen** en **FORCE VALIDATIE** zijn afzonderlijke selectievakjes.
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_choose_column_type-nl.png" alt="Veldinstellingen met afzonderlijke kolommen Force Validation, OCR en Match Score."><figcaption><p>Force Validation, OCR en Match Score zijn afzonderlijke kolommen in de veldrij.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-143-fields-overview-nl-20261011.png" alt="Nederlandse Sandbox-pagina Velden met herkenningsinstellingen, de besturingselementen OCR en WEDSTRIJDSCORE, veldkolommen en Instellingen opslaan"><figcaption><p>De herkenningsbesturingselementen staan boven de veldenlijst.</p></figcaption></figure>
+## Force Validation
 
-## Force Validatie
+Wanneer **Force Validation** is ingeschakeld, moet een gebruiker de waarde van het veld in het validatiescherm bevestigen. Tot die tijd wordt het veld gemeld als "requires validation" en is het document niet gereed. Gebruik het voor waarden waarbij een fout duur is, zoals bedragen of bankgegevens.
 
-Vink **FORCE VALIDATIE** aan in de veldrij om voor dat veld een strengere validatie toe te passen. Het selectievakje staat los van **VEREIST**: een veld als vereist markeren vinkt Force Validatie niet automatisch aan. Het selectievakje kan niet beschikbaar zijn wanneer een veld verborgen of alleen-lezen is. Klik op **Instellingen opslaan** nadat u de veldconfiguratie hebt gewijzigd.
+* Het staat los van **Required**. **Required** controleert alleen dat het veld een waarde heeft; een veld als verplicht markeren schakelt Force Validation niet in.
+* Het selectievakje is vergrendeld voor velden die **Hidden** zijn; het inschakelen van **Hidden** schakelt Force Validation ook uit.
+* Het maakt geen vergelijkingsregel of reguliere expressie. Aangepaste controles worden afzonderlijk geconfigureerd, zie [Aangepaste validatieregels](../custom-validation-rules.md).
 
-De oude instructies stelden voor om hier numerieke grenzen of reguliere expressies in te voeren. De huidige Velden-tabel toont geen regeleditor in de cel FORCE VALIDATIE. Voor veldspecifieke regels zie [Veldeigenschappen configureren](configuring-field-properties-1.md).
+## OCR-drempel
 
-## Wedstrijdscore
+De waarde **OCR** is de minimale herkenningszekerheid (0 tot 100) die een waarde nodig heeft. Is de zekerheid van een geëxtraheerde waarde lager en heeft nog niemand het veld bevestigd, dan markeert DocBits het veld met een melding "low confidence", zodat een gebruiker het controleert.
 
-**WEDSTRIJDSCORE** is een numerieke drempelwaarde, geen vaste referentiewaarde. De schuifregelaars **OCR** en **WEDSTRIJDSCORE** onder **HERKENNINGSINSTELLINGEN** passen hun waarde toe op de veldrijen van het documenttype; gebruik de invoervelden **OCR** en **WEDSTRIJDSCORE** van een veldrij voor afzonderlijke waarden. In de testorganisatie tonen beide schuifregelaars **80**, terwijl de rij `invoice_number` **60** toont. Controleer de betrokken velden en klik vervolgens op **Instellingen opslaan**.
+## Match Score-drempel
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-143-invoice-id-settings-nl-20261011.png" alt="Nederlandse Sandbox-veldrij invoice_number met aangevinkte FORCE VALIDATIE en Wedstrijdscore 60"><figcaption><p>Zoek een veld om het selectievakje FORCE VALIDATIE en de wedstrijdscorewaarde te controleren.</p></figcaption></figure>
+De waarde **Match Score** is de minimale matchscore (0 tot 100) die een waarde nodig heeft. Is de score van een geëxtraheerde waarde lager en heeft nog niemand het veld bevestigd, dan markeert DocBits het veld met een melding "low match score".
 
-**OCR** is een afzonderlijke herkenningsdrempel naast de Wedstrijdscore. **STANDAARDINSTELLINGEN HERSTELLEN** zet de instellingen terug; gebruik het alleen wanneer u uw eigen drempelwaarden wilt verwijderen. Voor andere veldopties zie het [Velden-overzicht](README.md).
+## Standaardwaarden en waarden per veld
+
+* Elke veldrij heeft een eigen waarde voor **OCR** en **MATCH SCORE**, 50 tenzij gewijzigd. De schuifregelaars bovenaan schrijven hun waarde in één keer naar alle rijen en vervangen waarden per veld.
+* Een waarde in een veldrij geldt alleen voor dat veld; er is geen overerving vanaf de schuifregelaars.
+* Een hogere drempel geeft meer waarschuwingen en meer handmatige controles; een lagere drempel geeft er minder. Begin met de standaardwaarden en wijzig een drempel alleen voor velden die regelmatig onjuiste waarden of onnodige waarschuwingen veroorzaken.
+* **Restore defaults** zet alle veldinstellingen van het documenttype terug (niet alleen de drempels), onmiddellijk en zonder bevestiging. Gebruik het alleen als u al uw eigen instellingen wilt verwerpen.
+
+Een veld wordt in deze volgorde gecontroleerd: **Required** (waarde ontbreekt), daarna **Force Validation**, daarna de drempels voor OCR en Match Score.
+
+Voor de andere kolommen zie [Velden](README.md) en [Veldeigenschappen configureren](configuring-field-properties-1.md).

@@ -4,10 +4,10 @@ description: Ondersteuning voor TAIWAN EGUI elektronisch document in DocBits
 
 # 🇹🇼 TAIWAN EGUI
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer u Taiwanese Government Uniform Invoices (eGUI) als XML ontvangt. DocBits leest de XML en gebruikt die voor de voorvertoning en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Taiwan](taiwan.md). Het familielabel certificeert niet elke MIG-versie. Controleer het werkelijke XML-schema en test representatieve elektronische facturen.
+De vermelding dekt eGUI als één familie zonder versienummer. Controleer het werkelijke XML-schema van uw bestand en test representatieve elektronische facturen.
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -19,13 +19,13 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 Taiwan eGUI is het elektronische Government Uniform Invoice-systeem dat wordt beheerd door het ministerie van Financiën. Het is een verplichte e-factuurstandaard voor alle zakelijke transacties in Taiwan, waarbij facturen op het overheidsplatform worden opgeslagen en worden geïdentificeerd aan de hand van een uniek factuurnummerformaat.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft voor deze standaard een eigen formaatvermelding (exact label: `TAIWAN EGUI`). Voor facturen zijn classificatie, transformatie, voorvertoning en extractiepaden beschikbaar. De [Taiwan-gids](taiwan.md) toont de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan voor op de standaardwaarden.
+
+## Beperkingen
+
+* Creditnota's: de regellijst bevat voor dit formaat geen aparte creditnotavermelding. Een transformatie kan een creditnota classificeren via de factuurtoewijzing; test daarom een representatieve creditnota voordat u erop vertrouwt.
 
 ## Standaard voorvertoning
 
@@ -34,3 +34,4 @@ Taiwan eGUI is het elektronische Government Uniform Invoice-systeem dat wordt be
 ## Gerelateerd
 
 * [Ondersteunde elektronische documenten](./)
+* [Taiwan-gids](taiwan.md)

@@ -4,10 +4,8 @@ description: Ondersteuning voor URUGUAY E-NOTA CREDITO elektronisch document in 
 
 # 🇺🇾 URUGUAY E-NOTA CREDITO
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Uruguay](uruguay.md). Creditnotavermeldingen hebben in de onderzochte status geen eigen extractiebundels. Bevestig de CFE-versie en de daadwerkelijk gebruikte toewijzing voor facturen of creditnota’s.
+Gebruik deze vermelding voor creditnota's die in het CFE-systeem van Uruguay zijn uitgegeven. Voor de volledige lijst met Uruguayaanse formaten, versies en de configuratiecontrole, zie de landengids: [Uruguay](uruguay.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -17,20 +15,18 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 | **Formaat** | XML |
 | **Standaard** | e-Nota de Crédito (CFE-type 112) |
 
-Uruguay e-Nota de Crédito is het elektronische creditnotadocumenttype binnen het CFE-systeem, geïdentificeerd door typecode 112. Het wordt gebruikt om eerder uitgegeven e-Facturas te corrigeren of te annuleren en moet verwijzen naar het oorspronkelijke document.
+Uruguay e-Nota de Crédito is de elektronische creditnota binnen het CFE-systeem, geïdentificeerd door typecode 112. Het wordt gebruikt om eerder uitgegeven e-Facturas te corrigeren of te annuleren en moet verwijzen naar het oorspronkelijke document.
 
-## Ondersteuningsstatus
+## Wat DocBits ermee doet
 
-| Component | Status |
-| --------- | ------ |
-| Voorvertoning | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits herkent het document als creditnota (eigen classificatie). Veldextractie, transformatie en voorvertoning gebruiken de gedeelde factuurpaden; voor dit label bestaat geen apart creditnotapakket. Controleer voordat u erop vertrouwt met een representatief bestand of de effectief gebruikte factuur- of creditnotatoewijzing in uw organisatie de juiste waarden oplevert (bedragen, belasting, verwijzing naar de oorspronkelijke e-Factura). De gerelateerde vermelding [URUGUAY CFE](uruguay-cfe.md) behandelt de factuur zelf.
 
 ## Standaard voorvertoning
 
-<figure><img src="../../../../../../.gitbook/assets/uruguay-e-nota-credito-preview.png" alt="Voorvertoning van een Uruguayaanse E-Nota Credito-factuur in DocBits"><figcaption><p>Standaard DocBits-voorvertoning voor een Uruguayaanse E-Nota Credito-factuur</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/uruguay-e-nota-credito-preview.png" alt="Voorvertoning van een Uruguayaanse e-Nota de Crédito (creditnota) in DocBits"><figcaption><p>Standaard DocBits-voorvertoning voor een Uruguayaanse e-Nota de Crédito</p></figcaption></figure>
 
 ## Gerelateerd
 
+* [Uruguay-landengids](uruguay.md)
+* [URUGUAY CFE](uruguay-cfe.md)
 * [Ondersteunde elektronische documenten](./)

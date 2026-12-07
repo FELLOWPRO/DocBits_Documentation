@@ -4,7 +4,7 @@
 
 **Más ajustes** contiene las opciones que pertenecen a un tipo de documento, por ejemplo la factura. Un ajuste que activas aquí se aplica solo a ese tipo de documento. La página se compone de tarjetas plegables, una por tema. Abre una tarjeta para ver sus ajustes.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-es.png" alt="La página Más ajustes del tipo de documento factura con diez tarjetas plegadas, de Orden de compra a Detección de duplicados"><figcaption><p>Las tarjetas de la página Más ajustes, todas plegadas.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-es.png" alt="La página Más ajustes del tipo de documento factura con once tarjetas plegadas: Orden de compra, Gestionar diseños, Reglas de validación personalizadas, Reglas de transformación, Aprobación y rechazo, Verificación de impuestos de Vertex, Validación de facturas electrónicas, Extracción de tabla, Validación del importe total, Configuración de exportación y Detección de duplicados"><figcaption><p>Las tarjetas de la página Más ajustes, todas plegadas.</p></figcaption></figure>
 
 ## Cómo acceder
 
@@ -31,7 +31,7 @@ La ruta de navegación en la parte superior de la página muestra el camino hast
 
 La tarjeta **Orden de compra** (**Coincidencia y validación de órdenes de compra**) controla cómo se emparejan los documentos de este tipo con las órdenes de compra.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-es.png" alt="La tarjeta Orden de compra con sus interruptores"><figcaption><p>La tarjeta Orden de compra con sus opciones.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-es.png" alt="La tarjeta Orden de compra abierta con sus interruptores, la tolerancia de PO y el número de artículo del proveedor"><figcaption><p>La tarjeta Orden de compra con sus opciones.</p></figcaption></figure>
 
 * [**Orden de compra**](purchase-order/purchase-order.md): Alterna si el documento se procesa en la pantalla de coincidencia de órdenes de compra. También puedes especificar sobre qué cantidad se basa la coincidencia.
 * [**lado del servidor de coincidencia de PO**](purchase-order/purchase-order-matching-rules.md): Realiza la coincidencia con el conjunto de reglas configurable. **Configurar reglas de coincidencia de órdenes de compra** abre la [página de reglas](purchase-order/purchase-order-matching-rules.md).
@@ -83,7 +83,7 @@ Tres tarjetas se encuentran directamente debajo de la tarjeta Orden de compra:
 
 La tarjeta **Aprobación y rechazo** contiene el flujo de aprobación y los formularios que ven los usuarios cuando revisan o rechazan un documento.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-es.png" alt="La tarjeta Aprobación y rechazo"><figcaption><p>La tarjeta Aprobación &#x26; rechazo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-es.png" alt="La tarjeta Aprobación y rechazo abierta con el interruptor Aprobar antes de la exportación activado"><figcaption><p>La tarjeta Aprobación &#x26; rechazo.</p></figcaption></figure>
 
 * **Aprobar antes de la exportación**: Los documentos deben aprobarse antes de poder exportarse; hasta entonces esperan a un revisor. **Formulario de aprobación de diseño** abre el **Creador de diseño** para la pantalla de aprobación. Asegúrate de que existan revisores y permisos antes de activarlo.
 * **Aprobar antes de la exportación V2**: Activa la Aprobación V2, que admite campos dinámicos en lugar de estáticos. Aparece solo mientras **Aprobar antes de la exportación** está activado.
@@ -109,13 +109,15 @@ La tarjeta **Validación de facturas electrónicas** activa la validación de la
 
 * **Saltar validación de tabla**: Omite la validación estándar de los datos de la tabla. Con el interruptor activado, la tabla se sigue comprobando, pero el resultado se trata siempre como válido, de modo que las líneas de tabla extraídas nunca se notifican como no válidas. DocBits no se vuelve más rápido por ello. Omitir la validación reduce la protección frente a líneas extraídas incorrectamente, así que úsalo solo para tipos de documento cuyo contenido de tabla se compruebe en otro lugar.
 
-## Total Amount Validation
+## Validación del importe total
 
-La tarjeta **Total Amount Validation** define con qué rigor se compara el importe total calculado de un documento con el extraído: una coincidencia exacta o una tolerancia como importe o como porcentaje. La tarjeta se muestra para factura, confirmación de pedido, nota de crédito y pedidos de clientes. Consulta [Total Amount Validation](total-amount-validation.md).
+La tarjeta **Validación del importe total** define con qué rigor se compara el importe total calculado de un documento con el extraído: una coincidencia exacta o una tolerancia como importe o como porcentaje. La tarjeta se muestra para factura, confirmación de pedido, nota de crédito y pedidos de clientes. Consulta [Total Amount Validation](total-amount-validation.md).
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-es.png" alt="La tarjeta Validación del importe total abierta con el interruptor Permita una tolerancia para la cantidad total activado y los campos Diferencia máxima y Unidad"><figcaption><p>La tarjeta Validación del importe total con la tolerancia activada.</p></figcaption></figure>
 
 ## Configuración de exportación
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-es.png" alt="La tarjeta Configuración de exportación"><figcaption><p>La tarjeta Configuración de exportación.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-es.png" alt="La tarjeta Configuración de exportación abierta con Exportación múltiple, Exportar formato PDF con el desplegable Formato del archivo de exportación y Exportación alternativa"><figcaption><p>La tarjeta Configuración de exportación.</p></figcaption></figure>
 
 * **Exportación múltiple**: Permite más de una configuración de exportación para el tipo de documento. Está desactivado por defecto; sin él, se rechaza una segunda configuración de exportación para el mismo tipo de documento. Úsalo con intención: varias configuraciones que exportan al mismo ERP pueden crear contabilizaciones dobles.
 * **Exportar formato PDF**: **Formato del archivo de exportación** define el formato PDF que se usa al exportar documentos, por ejemplo **Documento original**.

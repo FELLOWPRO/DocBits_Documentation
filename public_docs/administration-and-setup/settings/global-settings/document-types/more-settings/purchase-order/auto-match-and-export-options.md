@@ -2,7 +2,7 @@
 
 Tres ajustes al final de la tarjeta **Orden de compra** deciden quién ve los accesos directos de la coincidencia de OC y qué documentos pueden exportarse por sí solos después de una coincidencia. Se aplican a un tipo de documento cada vez.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-es.png" alt="La tarjeta Orden de compra de los ajustes del tipo de documento con todas las opciones de OC"><figcaption><p>La tarjeta Orden de compra. Las tres opciones siguientes son las últimas tres filas.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-es.png" alt="La tarjeta Orden de compra de los ajustes del tipo de documento con todas las opciones de OC"><figcaption><p>La tarjeta Orden de compra. Las tres opciones siguientes son las últimas tres filas.</p></figcaption></figure>
 
 ## Permitir exportación automática para líneas de orden de compra no coincidentes
 

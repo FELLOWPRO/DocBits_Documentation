@@ -28,7 +28,7 @@ Esta página de configuración se utiliza para definir y gestionar las reglas qu
 2. En la tarjeta **Purchase Order**, activa **lado del servidor de coincidencia de PO**.
 3. Haz clic en **Configurar reglas de coincidencia de órdenes de compra** junto al interruptor.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-es.png" alt="La tarjeta Orden de compra con lado del servidor de coincidencia de PO y Configurar reglas de coincidencia de órdenes de compra"><figcaption><p>La tarjeta Orden de compra. <strong>Configurar reglas de coincidencia de órdenes de compra</strong> está junto a <strong>lado del servidor de coincidencia de PO</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-es.png" alt="La tarjeta Orden de compra con lado del servidor de coincidencia de PO y Configurar reglas de coincidencia de órdenes de compra"><figcaption><p>La tarjeta Orden de compra. <strong>Configurar reglas de coincidencia de órdenes de compra</strong> está junto a <strong>lado del servidor de coincidencia de PO</strong>.</p></figcaption></figure>
 
 ## La página de un vistazo
 

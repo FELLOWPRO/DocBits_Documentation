@@ -14,7 +14,7 @@ Los documentos eliminados se marcan como eliminados (eliminación lógica). La a
 
 No hay botón **Save**. Al cambiar una lista desplegable, el valor se guarda de inmediato y se muestra el mensaje *Saved Successfully!*.
 
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Configuración de Documents Expiry"><figcaption><p>Los dos ajustes de conservación de Documents Expiry.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-full-20261207-es.png" alt="La página Configuración general de documentos con la tarjeta Caducidad de documentos y sus dos ajustes Eliminar documento después de y Eliminar documento terminado después de"><figcaption><p>Los dos ajustes de conservación de Documents Expiry.</p></figcaption></figure>
 
 ## Los dos ajustes
 
@@ -27,7 +27,7 @@ Ambos períodos se cuentan desde la **carga** del documento, no desde su último
 
 Utilice el segundo ajuste si los documentos terminados deben eliminarse antes que los documentos que todavía están en proceso. Para cada ajuste, elija un período en la lista desplegable:
 
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opciones de Documents Expiry"><figcaption><p>Los períodos de conservación disponibles.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-dropdown-20261207-es.png" alt="El desplegable abierto de Eliminar documento terminado después de con las entradas Defecto, 48 horas, 1 Semana, 2 Semanas y 4 Semanas"><figcaption><p>Los períodos de conservación disponibles.</p></figcaption></figure>
 
 | Opción | Significado |
 | --- | --- |

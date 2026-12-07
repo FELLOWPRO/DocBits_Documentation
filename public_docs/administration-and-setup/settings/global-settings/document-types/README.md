@@ -8,14 +8,16 @@ Un tipo de documento indica a DocBits qué clase de documento está procesando (
 Tipos de documentos de DocBits explicados: crear, configurar y asignar ajustes de procesamiento
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-es.png" alt="La página Tipos de documentos en los ajustes de DocBits: tipos de documentos predeterminados (Factura, Nota de crédito, Albarán, Confirmación de pedido, Orden de compra, Contrato) y tipos personalizados, cada tarjeta con los interruptores Activar y Extracción, un engranaje de configuración y enlaces a Diseños, Campos, Tablas, Reglas de validación, Reglas de transformación, Scripts, Entrenamiento del modelo, E-Doc, Subtipos de documentos y Registros"><figcaption><p>La página Tipos de documentos. Cada tarjeta incluye los interruptores Activar y Extracción, el engranaje de configuración y los enlaces de configuración que se describen a continuación.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-es.png" alt="La página Tipos de documentos con la sección Tipos de documentos predeterminados: las tarjetas Factura, Nota de crédito, Nota de Entrega, Confirmación del pedido, Contrato e Impuesto total retenido, cada una con la insignia Estándar, los interruptores Activar y Extracción, un engranaje de configuración y los enlaces de configuración como Diseños, Campos, Tablas y Subtubos de documentos"><figcaption><p>La página Tipos de documentos. Cada tarjeta incluye los interruptores Activar y Extracción, el engranaje de configuración y los enlaces de configuración que se describen a continuación.</p></figcaption></figure>
 
 ## Descripción general
 
 La página Tipos de documentos enumera todos los tipos de documentos que DocBits reconoce y procesa. Se divide en dos secciones:
 
-* **Tipos de documentos predeterminados**: tipos preconfigurados que proporciona DocBits (por ejemplo Factura, Nota de crédito, Albarán, Confirmación de pedido, Orden de compra y Contrato; la lista exacta depende de su organización). Cada tarjeta lleva una insignia **Standard**. Estos tipos no se pueden eliminar. Los tipos que no están disponibles para su grupo de usuarios no se muestran.
+* **Tipos de documentos predeterminados**: tipos preconfigurados que proporciona DocBits (por ejemplo Factura, Nota de crédito, Albarán, Confirmación de pedido, Orden de compra y Contrato; la lista exacta depende de su organización). Cada tarjeta lleva una insignia **Estándar**. Estos tipos no se pueden eliminar. Los tipos que no están disponibles para su grupo de usuarios no se muestran.
 * **Tipos de documentos personalizados**: tipos que usted crea para sus necesidades empresariales específicas. Una tarjeta personalizada muestra además un icono de papelera para eliminar el tipo. Un tipo personalizado no se puede renombrar una vez creado.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-es.png" alt="La sección Tipos de documentos personalizados de la página Tipos de documentos con el botón Nuevo; cada tarjeta personalizada muestra los interruptores Activar y Extracción, el engranaje de configuración y un icono de papelera"><figcaption><p>La sección Tipos de documentos personalizados. A diferencia de los tipos predeterminados, cada tarjeta personalizada tiene un icono de papelera.</p></figcaption></figure>
 
 ## Controles por tipo de documento
 
@@ -89,7 +91,9 @@ El entrenamiento del modelo y la configuración de la extracción son independie
 Solo se pueden eliminar los tipos de documentos personalizados. Los tipos predeterminados no tienen icono de papelera.
 
 1. En la tarjeta del tipo personalizado, haga clic en el icono de papelera.
-2. Confirme el cuadro de diálogo **¿Está seguro?** con **Eliminar**. La interfaz no ofrece deshacer.
+2. Confirme el cuadro de diálogo **¿Está seguro?** con **Borrar**. La interfaz no ofrece deshacer.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-es.png" alt="El cuadro de diálogo de confirmación ¿Está seguro? ¡Confirma tu selección! con los botones Cancelar y Borrar sobre la página Tipos de documentos"><figcaption><p>Eliminar un tipo personalizado pide una confirmación. Cancelar deja el tipo sin cambios.</p></figcaption></figure>
 
 La eliminación borra el tipo junto con sus grupos de campos, campos, reglas de validación de campos, tablas y columnas de tabla. No comprueba si existen documentos de este tipo, y los documentos existentes no se modifican ni se eliminan. Si solo desea dejar de procesar, desactive el tipo en lugar de eliminarlo, porque al desactivar se conserva toda la configuración (consulte [Activar o desactivar un tipo de documento](activation.md)).
 

@@ -6,7 +6,7 @@ Los administradores pueden elegir qué tipos de documento están disponibles par
 2. Busque el tipo de documento, por ejemplo **Factura**, en **Tipos de documentos predeterminados** o en **Tipos de documentos personalizados**.
 3. Utilice el interruptor denominado **Activar** en la tarjeta de ese tipo. Un interruptor de color significa que el tipo está activo; un interruptor gris significa que está inactivo. Espere al mensaje de confirmación antes de salir de la página. Este interruptor no tiene un botón Guardar independiente.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-es.png" alt="Tarjetas de tipos de documento con el interruptor Activar junto al nombre del tipo de documento"><figcaption><p>El interruptor Activar en cada tarjeta de tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-es.png" alt="La página Tipos de documentos: el interruptor Activar de cada tarjeta de tipo de documento; un interruptor de color está activo, uno gris está desactivado"><figcaption><p>El interruptor Activar en cada tarjeta de tipo de documento.</p></figcaption></figure>
 
 El interruptor **Extracción** situado junto a **Activar** es un ajuste distinto. Selecciona el modo de extracción (Flex o Fix) y solo se puede cambiar en los tipos personalizados; no activa ni desactiva el tipo de documento. El icono de engranaje abre más ajustes de ese tipo. Los enlaces situados debajo del nombre del tipo abren sus diseños, campos, tablas, scripts y otras áreas de configuración disponibles.
 

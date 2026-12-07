@@ -44,7 +44,7 @@ O cartão de fluxo de trabalho "Assigned Group Condition" é essencial para geri
 
 **Quando usar:** Aplique a mesma regra a duas equipes de revisão.
 
-**Configuração:** Selecione is-one-of e os grupos configurados `Demo Finance` e `Demo Procurement`.
+**Configuração:** Selecione **IS** e os grupos configurados `Demo Finance` e `Demo Procurement`.
 
 **Resultado esperado e contra-exemplo:** Um documento atribuído a qualquer um dos grupos selecionados é aprovado. Um documento atribuído apenas a `Demo Support` falha.
 

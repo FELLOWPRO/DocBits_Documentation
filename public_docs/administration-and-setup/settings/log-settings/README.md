@@ -1,8 +1,20 @@
 # Registo de atividade
 
-<figure><img src="../../../.gitbook/assets/prior-t011-pt.png" alt="Filtros do registo de atividade; entradas ocultas."><figcaption><p>Filtros do registo de atividade; entradas ocultas.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-855-activity-logs-service-en-20261031.png" alt="Registo de atividade na interface em inglês: os cabeçalhos da tabela de registos são Timestamp, Severity, Service e Message. Service identifica o serviço que gerou o registo e corresponde ao filtro Service acima. As entradas de registo e os metadados de exportação não fazem parte desta vista."><figcaption><p>Registo de atividade na interface em inglês: os cabeçalhos da tabela de registos são Timestamp, Severity, Service e Message. Service identifica o serviço que gerou o registo e corresponde ao filtro Service acima. As entradas de registo e os metadados de exportação não fazem parte desta vista.</p></figcaption></figure>
 
-O Activity Logging oferece uma visão em tempo real dos eventos do sistema em todos os serviços do DocBits. Use-o para monitorar a atividade de processamento, solucionar erros e auditar o comportamento do sistema.
+O Activity Logging oferece uma visão em tempo real dos eventos do sistema em todos os serviços do DocBits. Use-o para monitorar a atividade de processamento, solucionar erros e auditar o comportamento do sistema. Perguntas típicas a que responde: por que razão falhou a importação ou a exportação de um documento? Que serviço comunicou um erro e quando?
+
+Abra-o em **Configurações → Sistema e Administração → Activity Logging**. A página está disponível para administradores.
+
+## Páginas relacionadas
+
+| Página | O que mostra |
+|------|---------------|
+| [Analytics](analytics.md) | Gráficos e métricas sobre o sistema, acessíveis a partir do banner desta página. |
+| [Auditoria de acesso](access-audit.md) | Quem acedeu a quê e quando. |
+| [Gerenciamento de Tarefas](task-management.md) | Tarefas de fundo agendadas e as suas horas de execução. |
+| [Sincronização de dados](data-synchronization.md) | Quando os dados mestre foram sincronizados pela última vez. |
+| [Configurações de pesquisa de texto completo](fulltext-search-settings.md) | O que o DocBits indexa para pesquisa. |
 
 ## Banner de Analytics
 
@@ -44,5 +56,5 @@ Selecione o ícone de cópia no canto inferior direito de **Detalhes do registo*
 |--------|-------------|
 | **Auto-refresh** | Ative para atualizar automaticamente a visualização dos logs em intervalos regulares. |
 | **Refresh Now** | Atualize manualmente os dados de log. |
-| **Export JSON** | Exporte os logs filtrados atuais como um arquivo JSON. |
-| **Download Logs** | Baixe os dados de log completos. |
+| **Export JSON** | Exporte os logs filtrados atuais como um arquivo JSON. Defina primeiro os filtros para exportar apenas o que precisa. |
+| **Download Logs** | Baixe os dados de log completos, independentemente dos filtros. |

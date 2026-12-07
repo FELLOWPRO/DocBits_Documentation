@@ -4,7 +4,7 @@
 
 <figure><img src="../../../../../.gitbook/assets/prior-u046-pt.png" alt="Vista de utilizadores com nomes e contas ocultos."><figcaption><p>Vista de utilizadores com nomes e contas ocultos.</p></figcaption></figure>
 
-A página de Usuários permite que os administradores gerenciem todas as contas de usuário da sua organização no DocBits. Aqui você pode adicionar novos usuários, atribuir funções e controlar o acesso.
+A página Usuários é onde os administradores gerenciam as pessoas que trabalham na sua organização do DocBits: adicionar um usuário, atribuir ou retirar direitos de administrador e desativar contas quando alguém sai. Abra-a em **Configurações → Organização e Acesso → Usuários**. Quem pode ver que documentos não é decidido aqui, mas por [Grupos e Permissões](../groups-and-permissions/README.md).
 
 ## Lista de Usuários
 
@@ -14,29 +14,33 @@ A tabela de usuários exibe as seguintes colunas:
 |--------|-------------|
 | **Nome** | O nome completo do usuário. |
 | **E-mail** | O endereço de e-mail do usuário, usado como identificador de login. |
-| **Último Login** | Data e hora do login mais recente do usuário. |
-| **Administrador** | Caixa de seleção que indica se o usuário tem privilégios de administrador. Os Admins podem acessar todas as configurações e gerenciar outros usuários. |
-| **Administrador do sistema** | Caixa de seleção que indica o único System Admin da organização — a conta que o DocBits utiliza para ações automáticas, realizadas em segundo plano (como importações e exportações automatizadas). Um System Admin sempre tem também privilégios de Admin. Consulte [Privilégios de Administrador](admin-privileges.md#admin-vs-system-admin) para entender a diferença entre Admin e System Admin. |
-| **Ativo** | Caixa de seleção que mostra se a conta do usuário está atualmente ativa. Usuários inativos não conseguem fazer login. |
-| **Ações** | Menu com opções como editar os dados do usuário, redefinir senhas ou desativar a conta. |
+| **Último login** | Data e hora do login mais recente do usuário. A coluna não pode ser ordenada. |
+| **Administrador** | Caixa de seleção para privilégios de administrador. Os administradores podem acessar todas as configurações e gerenciar outros usuários. Pode marcá-la ou desmarcá-la diretamente na lista; a alteração é salva **imediatamente**, sem pergunta de confirmação (uma mensagem breve confirma-a). |
+| **Administrador do sistema** | Caixa de seleção que indica o único administrador do sistema da organização — a conta que o DocBits utiliza para ações automáticas, realizadas em segundo plano (como importações e exportações automatizadas). Um administrador do sistema tem sempre também privilégios de administrador. Somente leitura na lista. Consulte [Privilégios de Administrador](admin-privileges.md#administrador-vs-administrador-do-sistema) para entender a diferença entre Administrador e Administrador do sistema. |
+| **Ativo** | Mostra se a conta do usuário está atualmente ativa (somente leitura na lista). Usuários inativos não conseguem fazer login. Altere-o com **Conta ativa** na caixa de diálogo de edição. |
+| **Ações** | Menu da linha com **Editar** e **Excluir**. Clicar numa linha abre a página de detalhes do usuário, que também oferece **Reenviar e-mail de definição de senha**. Consulte [Modificar os dados do usuário](modifying-user-details.md). |
 
-Use a barra de **Pesquisa** no topo para encontrar usuários rapidamente por nome ou ID.
+Use a barra de **Pesquisa** no topo para encontrar usuários por nome, sobrenome ou endereço de e-mail (não por ID). A lista é atualizada após uma breve pausa na digitação, ou imediatamente ao premir Enter. As outras colunas podem ser ordenadas clicando no cabeçalho e reordenadas arrastando; o DocBits memoriza a ordem no seu navegador. A lista não tem paginação.
 
-## Análise de Logins
+## Histórico de logins
 
-Clique em **Análise de Logins** para visualizar os dados de atividade de login em toda a sua organização, incluindo a frequência e os padrões de login.
+A própria página Usuários mostra apenas a data do último login. Para o histórico completo de logins bem-sucedidos e falhados, abra **Configurações → Sistema e Administração → Activity & Audit** e escolha a aba **Sign-ins**. Consulte [Sign-ins (Activity & Audit)](login-analytics.md).
 
-Consulte [Análise de Logins](login-analytics.md) para o detalhamento completo.
+## Adicionar um novo usuário
 
-## Adicionar um Novo Usuário
+1. Clique no botão **Adicionar usuário** no canto superior direito.
+2. Preencha a caixa de diálogo:
+   * **Primeiro nome** e **Sobrenome**: o nome completo do usuário. O sobrenome é obrigatório.
+   * **E-mail**: usado como identificador de login e para notificações. Tem de ser um endereço de e-mail válido e não pode ser alterado depois. Se o endereço já estiver em uso, o DocBits mostra um erro.
+   * **Administrador** e **Administrador do sistema**: marque **Administrador** para conceder direitos de administrador. Deixe ambos desmarcados para um usuário padrão. Marcar **Administrador do sistema** concede também direitos de administrador.
+3. Clique em **Salvar** para criar a conta do usuário. O novo usuário recebe um e-mail com um link para definir a primeira senha na página Definir senha. Se o e-mail não chegar, abra o usuário e use **Reenviar e-mail de definição de senha**. Consulte [Obter acesso e iniciar sessão](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#primeira-palavra-passe-para-contas-criadas-pelo-administrador).
 
-1. Clique no botão **Adicionar Usuário** no canto superior direito.
-2. Preencha as informações obrigatórias:
-   * **Nome de usuário**: Um nome exclusivo para o usuário.
-   * **Nome** e **Sobrenome**: O nome completo do usuário.
-   * **Endereço de E-mail**: Usado para login e notificações.
-   * **Senha**: Deve estar de acordo com as políticas de segurança da sua organização.
-   * **Função do Usuário**: Atribua a função adequada (Standard User, Admin ou System Admin).
-3. Clique em **Salvar** para criar a conta do usuário. O novo usuário receberá uma notificação por e-mail com seus dados de login e um link para definir a primeira senha na página Definir senha. Consulte [Obter acesso e iniciar sessão](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#primeira-palavra-passe-para-contas-criadas-pelo-administrador).
+Não existe campo para nome de usuário nem para senha: o usuário inicia sessão com o endereço de e-mail e define a senha através do link do e-mail.
 
-> **Observação:** A função de **Administrador do sistema** só pode ser escolhida ao criar um usuário — ela não pode ser adicionada ou removida depois. Cada organização pode ter apenas um System Admin, e escolher essa função concede automaticamente também os direitos de Admin. Consulte [Privilégios de Administrador](admin-privileges.md#admin-vs-system-admin) para saber quando utilizá-la.
+> **Observação:** Cada organização pode ter apenas um administrador do sistema, e escolhê-lo concede automaticamente também direitos de administrador. Também pode defini-lo ou removê-lo mais tarde na caixa de diálogo **Editar usuário**, mas não para a sua própria conta. Consulte [Privilégios de Administrador](admin-privileges.md#administrador-vs-administrador-do-sistema) para saber quando utilizá-lo.
+
+## Próximos passos
+
+* Alterar ou remover um usuário: [Modificar os dados do usuário](modifying-user-details.md).
+* Decidir o que o usuário pode ver e fazer: [Grupos e Permissões](../groups-and-permissions/README.md).
+* Compreender as funções: [Privilégios de Administrador](admin-privileges.md).

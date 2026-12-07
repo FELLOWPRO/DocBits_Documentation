@@ -43,7 +43,7 @@ O cartão de fluxo de trabalho "Assigned User Condition" é uma ferramenta cruci
 
 **Quando usar:** Continuar somente quando um documento for atribuído a um revisor aprovado.
 
-**Configuração:** Selecione is-one-of e os usuários de demonstração configurados `Demo Reviewer A` e `Demo Reviewer B`.
+**Configuração:** Selecione o operador **IS** e os usuários de demonstração configurados `Demo Reviewer A` e `Demo Reviewer B`.
 
 **Resultado esperado e contra-exemplo:** Um documento atribuído a `Demo Reviewer B` é aprovado; um atribuído a um usuário diferente falha.
 

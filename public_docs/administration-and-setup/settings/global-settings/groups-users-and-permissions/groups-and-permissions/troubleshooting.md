@@ -1,72 +1,57 @@
-# Resolução de Problemas de Controle de Acesso e Permissões
+# Resolução de problemas de controle de acesso e permissões
 
-Se os usuários estiverem enfrentando restrições de acesso inesperadas, como documentos ausentes, incapacidade de editar campos ou ações negadas, use a seguinte lista de verificação para identificar e resolver o problema com base na configuração das permissões no DocBits.
+Use esta página quando os usuários relatarem restrições inesperadas, como documentos em falta, campos que não podem ser editados ou ações negadas. Percorra primeiro a tabela rápida e depois a lista de verificação.
 
-### 1. Verificar Se o Controle de Acesso Está Habilitado
+## Tabela rápida
 
-As configurações de Controle de Acesso se aplicam apenas se o recurso estiver **habilitado**.
+| O que o usuário relata | Verificar primeiro |
+|---|---|
+| «Não vejo nenhum documento de um tipo» | O tipo de documento está **Habilitado** para um dos grupos do usuário e **Listar** e **Visualizar** não estão em **No Access** ([passo 3](#3-rever-as-permissoes-de-acesso-do-grupo)) |
+| «Vejo alguns documentos, mas não outros» | O escopo **Owner** ou **Assignee** de **Listar**/**Visualizar** e se o documento está atribuído ao usuário ([passo 5](#5-verificar-as-atribuicoes-de-documentos)) |
+| «Não consigo editar um campo» | O nível do campo é **Somente leitura** ou **Sem acesso** ([passo 4](#4-confirmar-as-permissoes-ao-nivel-do-campo)) |
+| «Não consigo aprovar» | **Primeira/Segunda Aprovação** está definida e **Editar** e **Visualizar** também foram concedidos ([Controle de Acesso](access-control.md#a-aprovacao-tambem-requer-editar)) |
+| «Nada está restringido para ninguém» | O interruptor de Grupos e Permissões está desligado, ou o usuário é administrador ([passo 1](#1-verificar-se-grupos-e-permissoes-esta-ativado)) |
 
-* Navegue até: `Configurações` > `Processamento de Documentos` > `Módulo`.
-* Certifique-se de que a chave de **Controle de Acesso** esteja ligada.
-* Se desativado, todos os usuários geralmente têm acesso irrestrito, independentemente das permissões de grupo ou campo.
+## 1. Verificar se Grupos e Permissões está ativado
 
-### 2. Verificar Atribuições de Grupo
+O Controle de Acesso só é aplicado enquanto o sistema de grupos estiver ligado.
 
-Certifique-se de que o usuário esteja corretamente atribuído ao(s) grupo(s) apropriado(s):
+* Abra **Configurações → Organização e Acesso → Grupos e Permissões**.
+* Certifique-se de que o interruptor **Ativar/desativar grupos e permissões** na parte superior está ligado.
+* Se estiver desligado, as permissões de grupo não são aplicadas. Lembre-se também de que **os administradores da organização ignoram sempre o Controle de Acesso**, por isso teste com um usuário não administrador.
 
-* Navegue até: `Configurações` > `Organização e Acesso` > `Grupos e Permissões`.
-* Selecione **Grupos e Permissões**.
-* Confirme se o usuário está listado sob o grupo esperado.
-* Se o grupo usar controle de acesso específico, a falta de atribuição de grupo bloqueará o acesso a documentos e ações.
+## 2. Verificar as atribuições de grupo
 
-### 3. Revisar Permissões de Acesso do Grupo
+* Em **Configurações → Organização e Acesso → Grupos e Permissões**, selecione o grupo no navegador.
+* Confirme que o usuário é membro do grupo esperado.
+* Um usuário que não pertence a nenhum grupo fica limitado aos documentos que carregou ou que lhe foram atribuídos. Se o usuário pertencer a vários grupos, aplica-se a permissão mais alta por ação.
 
-O acesso é concedido por tipo de documento e por ação:
+## 3. Rever as permissões de acesso do grupo
 
-* Na tela de **Controle de Acesso** do grupo, verifique o tipo de documento (por exemplo, Fatura, Ordem de Compra).
-* Valide permissões como:
-  * **Listar**, **View**, **Edit**, **Delete**, **Atualização em Massa**
-  * **Níveis de Aprovação** (1º, 2º), **Desbloquear Documento**
-* Certifique-se de que o nível de acesso não esteja limitado a **Proprietário** ou **Administrador**, a menos que seja apropriado.
+O acesso é concedido por tipo de documento e por ação.
 
-### 4. Confirmar Permissões de Nível de Campo
+* Abra o menu **⋮** do grupo e escolha **Gerenciar controle de acesso**.
+* Verifique o tipo de documento (por exemplo Invoice ou Purchase Order): o seu selo **Acesso** está **HABILITADO**? Os tipos de documento novos começam como **Desabilitado** com **No Access**.
+* Verifique as ações **Listar**, **Visualizar**, **Editar**, **Excluir**, **Atualização em Massa**, **Primeira Aprovação** e **Segunda Aprovação**.
+* Verifique o escopo de cada ação: **No Access**, **Everyone**, **Owner**, **Assignee** ou **Owner & Assignee**. Um escopo **Owner** ou **Assignee** só funciona para documentos que o usuário carregou ou que lhe foram atribuídos.
 
-O acesso também pode ser restrito no **nível de campo**, o que pode bloquear a edição ou visibilidade:
+## 4. Confirmar as permissões ao nível do campo
 
-* Na configuração de Controle de Acesso do grupo, navegue até o tipo de documento e verifique as configurações de nível de campo.
-* Confirme se os campos estão definidos como:
-  * **Ler/Escrever**, **Somente Leitura**, **Escrita do Proprietário**, **Nenhum**
-* Ajuste, se necessário, com base na função do usuário.
+* No Controle de Acesso do grupo, clique na linha do tipo de documento e abra o painel **Permissões de Campo**.
+* Verifique se o campo está em **Leitura/Escrita**, **Somente leitura**, **Aprovação** ou **Sem acesso**. Ajuste-o de acordo com a função do usuário.
 
-### 5. Verificar a Configuração "Apenas Documentos Atribuídos"
+## 5. Verificar as atribuições de documentos
 
-Essa configuração global limita a visibilidade do documento:
+Se uma ação estiver definida como **Owner**, **Assignee** ou **Owner & Assignee**, os usuários só veem ou tratam documentos que carregaram ou que lhes foram atribuídos, ou a um dos seus grupos. Abra o documento como administrador e verifique ou altere a atribuição na vista de detalhes do documento. Consulte [Ativar Permissões](activating-permissions.md#limitar-os-usuarios-aos-seus-proprios-documentos-ou-aos-atribuidos).
 
-* Navegue até: `Configurações` > `Organização e Acesso` > `Grupos e Permissões`.
-* Se **Apenas Documentos Atribuídos** estiver **habilitado**, os usuários só podem ver documentos atribuídos explicitamente a eles ou ao seu grupo.
-* Se os usuários não puderem ver os documentos esperados:
-  * Verifique as atribuições de documentos.
-  * Desative temporariamente a configuração para testar se é a causa raiz.
+## 6. Comparar com um usuário que funciona
 
-### 6. Testar com um Usuário ou Grupo com Funcionamento Conhecido
+Inicie sessão como um usuário de um grupo com acesso confirmado e compare que documentos e ações estão disponíveis. Isto mostra se o problema é específico de um usuário, de um grupo ou de toda a organização.
 
-Para isolar o problema:
+## 7. Alterar permissões com cuidado
 
-* Faça login com um usuário de um grupo que tenha acesso confirmado.
-* Compare a visibilidade do documento e as ações disponíveis.
-* Isso ajuda a determinar se o problema é específico do usuário, do grupo ou do sistema.
+Se as permissões foram alteradas recentemente ou se usuários mudaram de grupo, verifique se as configurações de Controle de Acesso ainda correspondem à nova estrutura de grupos.
 
-### 7. Revisar Atribuições de Documentos
-
-Se "Apenas Documentos Atribuídos" estiver **habilitado**, certifique-se de que:
-
-* O documento esteja **atribuído** ao usuário ou a um dos seus grupos.
-* Use os controles de atribuição na visualização detalhada do documento para fazer ou revisar as atribuições.
-
-### 8. Redefinir ou Reconfigurar Permissões
-
-Se as permissões foram alteradas recentemente ou os usuários foram movidos entre grupos:
-
-* Confirme se as configurações de Controle de Acesso refletem as novas configurações de grupo.
-* Ajuste as permissões de campo e documento conforme necessário.
-* Se estiver inseguro, crie um grupo de teste com permissões amplas e teste o comportamento de acesso antes de aplicar alterações aos grupos ativos.
+{% hint style="warning" %}
+Não experimente com permissões amplas num grupo em produção. Crie um grupo de teste e um usuário de teste para experimentar alterações, ou use uma organização de teste, porque um grupo com permissões amplas dá aos seus membros acesso a documentos reais.
+{% endhint %}

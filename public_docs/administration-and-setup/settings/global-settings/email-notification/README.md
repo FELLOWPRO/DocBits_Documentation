@@ -1,33 +1,21 @@
-# Notificações por e-mail
+# Notificação por e-mail
 
-{% embed url="https://youtu.be/MZoDMibM-7E" %}
-Tutorial de tarefas e notificações do DocBits: atribuir trabalho, acompanhar estados e gerir tarefas de fluxo de trabalho
-{% endembed %}
+<figure><img src="../../../../.gitbook/assets/email_notification.png" alt="Notificação por e-mail"><figcaption><p>A página Notificação por e-mail lista todas as regras de notificação da organização.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Docbits Email Notifications Header"><figcaption></figcaption></figure>
+As notificações por e-mail avisam as pessoas quando um documento atinge um determinado estado e nele permanece, por exemplo quando um documento está pronto para validação e ninguém o assumiu. Cada notificação é uma **regra** que liga um tipo de documento e um estado do documento a um modelo de e-mail e a um destinatário.
 
-As notificações por e-mail do DocBits podem informar os utilizadores sobre eventos dos documentos, como a conclusão do processamento, erros de importação ou exportação e pedidos de intervenção. A configuração destas notificações ajuda a manter a comunicação e a continuidade operacional no processamento de documentos:
+A página encontra-se em **Configurações → Comunicação e Notificações → Notificação por e-mail**.
 
-**Comunicação em tempo real:**
+## Como funciona
 
-* Os alertas por e-mail informam imediatamente os utilizadores sobre eventos ou alterações importantes no sistema de gestão documental, mantendo as pessoas envolvidas a par das atualizações relevantes.
+1. Crie um [modelo de e-mail](../e-mail-templates.md) para o tipo de documento. O modelo fornece o assunto e a mensagem.
+2. [Configure uma regra de notificação](configuring-notifications.md): escolha o tipo de documento, o modelo, o estado, o atraso e o destinatário.
+3. [Gira a regra](managing-notifications.md): ative, edite, desative ou elimine-a, ou abra os respetivos registos.
 
-**Transparência e rastreabilidade:**
+O e-mail é enviado após o atraso selecionado se o estado do documento não tiver mudado entretanto. O atraso mínimo é de cinco minutos.
 
-* As notificações permitem acompanhar e monitorizar o estado dos eventos de processamento de documentos, melhorando a transparência e a rastreabilidade.
+## Nesta secção
 
-**Reações atempadas:**
-
-* As notificações automáticas de libertações de documentos, comentários ou aprovações permitem responder rapidamente a pedidos e atualizações, aumentando a eficiência e a produtividade.
-
-**Automatização dos fluxos de trabalho:**
-
-* As notificações por e-mail podem ser integradas nos fluxos de trabalho para avisar automaticamente os utilizadores relevantes quando determinadas ações forem executadas.
-
-**Lembretes e prazos:**
-
-* As notificações por e-mail podem lembrar os utilizadores de prazos próximos ou tarefas pendentes, ajudando a concluir o trabalho importante dentro do prazo.
-
-A configuração das notificações melhora a comunicação e a eficiência e ajuda a gerir os eventos de processamento de documentos atempadamente. A automatização ajuda a evitar a perda de informação importante e a manter as pessoas envolvidas informadas.
-
-Esta configuração mantém as pessoas envolvidas informadas sobre o estado dos documentos importantes, apoiando a tomada de decisões e a gestão eficiente dos fluxos de trabalho.
+* [Configurar notificações](configuring-notifications.md): os campos de uma regra, com sugestões para boas regras.
+* [Gerir notificações](managing-notifications.md): um exemplo e como editar, ativar e verificar regras.
+* [Resolução de problemas](troubleshooting.md): o que verificar se um e-mail não chegar.

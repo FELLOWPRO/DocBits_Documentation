@@ -1,6 +1,15 @@
-# Configuração do Fornecedor
+# Configurações do Fornecedor
 
-1. **Permissões do Fornecedor**: Esta configuração define quais ações um fornecedor pode ou não pode realizar dentro do sistema. Por exemplo, você pode controlar se os fornecedores podem visualizar apenas suas transações, enviar faturas, acessar históricos de pagamento ou atualizar suas informações. Definir essas permissões ajuda a manter a segurança do sistema e garante que os fornecedores acessem apenas os dados necessários para suas interações com o seu negócio.
-2. **Grupo de Fornecedores**: Os fornecedores podem ser categorizados em diferentes grupos com base em critérios como o tipo de produtos que fornecem, sua localização geográfica ou seu papel dentro da cadeia de suprimentos. Agrupar fornecedores permite uma gestão mais eficiente e pode facilitar a aplicação de fluxos de trabalho ou regras específicas a um conjunto de fornecedores, em vez de individualmente.
-3. **Mapeamento de Grupo de Usuários e Fornecedores**: Esta configuração envolve vincular usuários dentro da sua organização a um ou mais grupos de fornecedores. Isso é crucial para gerenciar quais funcionários têm acesso a informações e capacidades de interação com grupos de fornecedores específicos. Por exemplo, um gerente de compras na sua empresa pode precisar de acesso a todos os grupos de fornecedores, enquanto um gerente de projeto pode precisar apenas de acesso a fornecedores relacionados aos seus projetos.
-4. **Política e Declaração de Privacidade**: É essencial ter políticas claras e declarações de privacidade acessíveis aos fornecedores sobre como seus dados serão utilizados e protegidos. Esta configuração permite que você gerencie e comunique esses documentos aos fornecedores, garantindo conformidade com os padrões legais e construindo confiança com seus fornecedores ao mostrar de forma transparente como suas informações são tratadas.
+O grupo **Configurações do fornecedor** em **Configurações** configura o portal de fornecedores: como os fornecedores se registam, o que veem, que e-mails recebem, como os seus dados chegam ao seu sistema ERP e quais dos seus colaboradores gerenciam quais fornecedores. O grupo está disponível para administradores quando o portal de fornecedores está em uso; consulte [Portal de fornecedores](../../setup/supplier-portal/README.md) para o processo geral.
+
+Abra-o em **Configurações → Configurações do fornecedor**.
+
+| Página | O que você configura |
+| --- | --- |
+| [Configurações Gerais do Fornecedor](supplier-general-settings.md) | Campos adicionais para o convite de fornecedor, o fluxo de estados do registo e quem aprova cada estado, o agrupamento de IDs de fornecedor, o logotipo do portal, a política e a declaração de privacidade e os documentos de referência para o registo. |
+| [Modelos de e-mail](editing-email-templates.md) | O texto e o layout dos e-mails que o portal de fornecedores envia aos fornecedores. |
+| [Layout do Fornecedor](supplier-layout.md) | Os formulários que os fornecedores e o seu pessoal interno de gestão de fornecedores veem: que campos aparecem e quais são obrigatórios, somente leitura ou ocultos. |
+| [Configuração de exportação](export-configuration-for-supplier-portal-for-m3.md) | Como os dados de fornecedor do portal são escritos no seu sistema ERP. |
+| [Permissões do Fornecedor](supplier-permissions.md) | Grupos de fornecedores e quais dos seus usuários estão mapeados para quais grupos de fornecedores. |
+
+Ordem típica numa nova configuração: defina os grupos de fornecedores e o mapeamento de usuários, adapte o layout e as configurações gerais, ajuste os modelos de e-mail e, por fim, verifique a configuração de exportação com um fornecedor de teste.

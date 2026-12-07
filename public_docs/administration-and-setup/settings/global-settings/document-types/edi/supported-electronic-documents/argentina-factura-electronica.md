@@ -7,7 +7,7 @@ description: Unterstützung des elektronischen Dokuments ARGENTINA FACTURA ELECT
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Argentinien](argentina.md). Für den Gutschrift-Klassifizierungseintrag ist im geprüften Status kein eigenes Extraktionspaket ausgewiesen. Prüfen Sie die tatsächlich verwendete Zuordnung und testen Sie ein echtes Gutschriftbeispiel.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Argentinien](argentina.md). Ein Gutschrift-Klassifizierungseintrag ist vorhanden, hat aber kein eigenes Extraktionspaket. Prüfen Sie die tatsächlich verwendete Zuordnung und testen Sie mit einem echten Gutschriftbeispiel.
 {% endhint %}
 
 | Eigenschaft          | Wert                                                                    |
@@ -18,7 +18,7 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 | **Standard**         | Argentina Factura Electrónica (AFIP-Comprobante-Typen jenseits von Factura A) |
 | **Locale**           | `es_AR`                                                                 |
 
-ARGENTINA FACTURA ELECTRONICA umfasst die erweiterte Menge der argentinischen elektronischen AFIP-Dokumente jenseits von Factura A (Typ 001). Dazu gehören weitere Comprobante-Typen wie Factura B (Typ 006), Factura C (Typ 011), Nota de Crédito (Typ 003) und andere Varianten. DocBits erkennt den Dokumenttyp automatisch anhand von `<tipoComprobante>` und wendet die passende Extraktion an.
+ARGENTINA FACTURA ELECTRONICA umfasst die erweiterte Menge der argentinischen elektronischen AFIP-Dokumente jenseits von Factura A (Typ 001), die [ARGENTINA AFIP](argentina-afip.md) abdeckt. Dazu gehören weitere Comprobante-Typen wie Factura B (Typ 006), Factura C (Typ 011), Nota de Crédito (Typ 003) und andere Varianten. DocBits erkennt den Dokumenttyp automatisch anhand von `<tipoComprobante>` und wendet die passende Extraktion an.
 
 ## Unterstützungsstatus
 

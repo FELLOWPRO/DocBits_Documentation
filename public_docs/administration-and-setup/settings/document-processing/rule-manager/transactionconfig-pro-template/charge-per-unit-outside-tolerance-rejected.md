@@ -1,40 +1,35 @@
 # Fall 15: Positionszuschlag – Zuschlag je Einheit außerhalb der Toleranz (abgelehnt)
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
+## Szenario
 
-## Szenario:
+Der Zuschlag je Einheit einer Zuschlagszeile liegt außerhalb der Toleranz, und die Abweichung wurde nicht genehmigt. Dieser Fall betrifft einen Positionszuschlag, keinen Kopfzuschlag.
 
-Der Zuschlag auf Positionsebene je Einheit liegt außerhalb der Toleranz und wurde nicht genehmigt.
+## Beispielhafte Aktion
 
-## Aktion:
+Eine Zuordnung, die nach der Ablehnung den Bestellzuschlag verwendet, würde den Zuschlag je Einheit der Rechnung durch den Bestellwert ersetzen. Eine eventuelle separate Anpassung oder Belastungsanzeige bzw. Gutschrift hängt von der Exportzuordnung und den Genehmigungsentscheidungen ab.
 
-Das System passt den Positionszuschlag an die Bestellung an, verarbeitet die Transaktion entsprechend und erstellt gegebenenfalls die erforderlichen Korrekturbelege.
-
-## Beispiel:
+## Beispiel
 
 * **Bestellung (PO):**
   * Positionszuschlag je Einheit: $4.00
   * Menge: 1,500 Einheiten
-  * Positionszuschlagsgesamtbetrag: $6,000.00
+  * Positionszuschlag gesamt: $6,000.00
 * **Eingegangene Rechnung:**
-  * Positionszuschlag je Einheit: $5.00 (Abweichung außerhalb der Toleranz: 25%, abgelehnt)
+  * Positionszuschlag je Einheit: $5.00 — 25% über dem Bestellwert, außerhalb der konfigurierten Toleranz von ±5%; abgelehnt.
   * Menge: 1,500 Einheiten
-  * Positionszuschlagsgesamtbetrag: $7,500.00
-* **Toleranzgrenzen:**
-  * Toleranz für Positionszuschläge je Einheit: ±5%
+  * Positionszuschlag gesamt: $7,500.00
+* **Konfigurierte Toleranz:** Zuschlag je Einheit ±5%.
 
-Der Zuschlag auf Positionsebene je Einheit ($5.00) überschreitet die zulässige Toleranz von 5% und wurde nicht genehmigt. Das System führt folgende Schritte aus:
+Für diese beispielhafte Zuordnung gilt:
 
-1. **Berechneten Positionszuschlag je Einheit ablehnen:** Das System akzeptiert den Zuschlag von $5.00 nicht, da die Abweichung die Toleranzgrenze überschreitet.
-2. **Positionszuschlag je Einheit anpassen:** Das System setzt den Zuschlag auf den ursprünglichen Bestellwert oder den genehmigten Wert:
-   * Angepasster Positionszuschlag je Einheit = $4.00 (aus der Bestellung)
-3. **Gesamten Positionszuschlag neu berechnen:** Das System berechnet den gesamten Zuschlagsbetrag anhand des angepassten Zuschlags je Einheit neu:
-   * **Korrigierter Positionszuschlagsgesamtbetrag = Menge × Angepasster Positionszuschlag je Einheit**
-   * **Korrigierter Positionszuschlagsgesamtbetrag = 1,500 Einheiten × $4.00 = $6,000.00**
-4. **Gutschrift erstellen:** Da der ursprüngliche Rechnungsbetrag höher als der korrigierte Gesamtbetrag war, erstellt das System eine Gutschrift über den zu viel berechneten Betrag:
-   * **Gutschriftsbetrag = Ursprünglicher Rechnungsbetrag - Korrigierter Positionszuschlagsgesamtbetrag**
-   * **Gutschriftsbetrag = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Rechnung verarbeiten:** Das System verarbeitet die Rechnung mit dem korrigierten Zuschlagsgesamtbetrag von $6,000.00 und erstellt eine Gutschrift über $1,500.00, um den zu viel berechneten Betrag auszugleichen.
+1. Der berechnete Zuschlag je Einheit von $5.00 wird abgelehnt, da die Abweichung von 25% die Toleranz von ±5% überschreitet und nicht genehmigt wurde.
+2. Es wird der Bestellzuschlag je Einheit von $4.00 verwendet.
+3. Der gesamte Positionszuschlag wird neu berechnet: **1,500 Einheiten × $4.00 = $6,000.00**.
+4. Der zu viel berechnete Zuschlag wird ermittelt: **$7,500.00 - $6,000.00 = $1,500.00**.
+5. Die Differenz wird gemäß der konfigurierten Behandlung verarbeitet. Eine Gutschrift über $1,500.00 ist ein mögliches zugeordnetes Ergebnis, keine garantierte Systemaktion. Betrag, Vorzeichen, Dokumenttyp und Ausstellung hängen von den aktiven Regeln, der Exportzuordnung und den Genehmigungen ab.
 
-Damit entspricht die Transaktion den ursprünglichen Bestellbedingungen. Zu hohe Beträge werden korrigiert und die Finanzdaten korrekt verarbeitet.
+Prüfen Sie die Zuordnung der Zuschlagszeile und die resultierenden Buchhaltungsbelege, bevor Sie dieses Szenario produktiv einsetzen.

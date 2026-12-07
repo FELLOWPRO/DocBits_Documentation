@@ -1,41 +1,32 @@
-# Definieren der App-Farbe in den Unternehmens-Einstellungen
+# App-Farbe festlegen
 
 ## Übersicht
 
-Die **App-Farbe**-Einstellung ermöglicht es Administratoren, das Farbschema der Benutzeroberfläche der Anwendung festzulegen. Diese Funktion ist besonders nützlich, um zwischen verschiedenen Umgebungen wie Test, Sandbox und Produktion zu unterscheiden. Durch die Zuweisung unterschiedlicher Farben zu jeder Umgebung können Benutzer leicht erkennen, in welcher Umgebung sie arbeiten, wodurch das Risiko verringert wird, kritische Aktionen in der falschen Umgebung auszuführen.
+Mit der Einstellung **App-Farbe** legt ein Administrator die Primärfarbe der DocBits-Oberfläche für die Organisation fest. Sie dient vor allem dazu, Umgebungen voneinander zu unterscheiden, zum Beispiel eine Test-, Sandbox- und Produktionsumgebung: Sieht jede Umgebung anders aus, erkennen Benutzer sofort, in welcher Umgebung sie arbeiten, und führen kritische Aktionen seltener in der falschen Umgebung aus.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-de.png" alt="Abschnitt App-Farbe in den Unternehmenseinstellungen mit dem Feld Farbe sowie den Schaltflächen Zurücksetzen und Speichern"><figcaption><p>App-Farbe unter Einstellungen → Unternehmenseinstellungen</p></figcaption></figure>
+Die App-Farbe ist eine Karte der Seite **Darstellung**. Die Darstellung steuert außerdem das vollständige Farbschema, den Eckenradius, die Dichte, den Schatten und die Schriftart; siehe [Darstellung](../../appearance.md). Diese Seite beschreibt nur die Karte App-Farbe. Sie ist nicht mehr Teil der Seite „Unternehmensinformationen“.
 
-## Zugriff auf die App-Farbe-Einstellung
+## Wo Sie die Einstellung finden
 
-1. **Navigieren zu den Unternehmens-Einstellungen**:
-   * Gehen Sie zu **Einstellungen** → **Unternehmenseinstellungen**.
-2. **Finden Sie den App-Farbe-Bereich**:
-   * Klappen Sie den Abschnitt **App-Farbe** auf (*Passen Sie App-Farben und Branding für verschiedene Umgebungen an*).
+Öffnen Sie **Einstellungen → Organisation & Zugang → Darstellung** (nur für Organisationsadministratoren) und suchen Sie die Karte **App-Farbe** (*Passen Sie App-Farben und Branding für verschiedene Umgebungen an*). Die Karte befindet sich unter **Vorlagen** und über **Allgemein**.
 
-## Festlegen der App-Farbe
+## App-Farbe festlegen
 
-1. **Wählen Sie eine Farbe**:
-   * Klicken Sie auf das Pipettensymbol rechts neben dem Feld **Farbe**. Die Farbauswahl öffnet sich.
-   * Wählen Sie die gewünschte Farbe aus. Das Feld **Farbe** zeigt den Hex-Wert der aktuell gewählten Farbe.
-2. **Farbe speichern**:
-   * Nachdem Sie die Farbe ausgewählt haben, klicken Sie auf die Schaltfläche **Speichern**, um die Änderung anzuwenden.
-   * Die Benutzeroberfläche der Anwendung wird sofort auf die neue Farbe umgestellt.
-3. **Auf Standard zurücksetzen**:
-   * Klicken Sie auf **Zurücksetzen**, um die Standardfarbe **#2388AE** wiederherzustellen. Die Standardfarbe wird sofort gespeichert, weitere Schritte sind nicht nötig.
+1. Klicken Sie auf das Pipettensymbol rechts neben dem Feld **Farbe**. Die Farbauswahl öffnet sich. Alternativ geben Sie einen Hex-Wert in das Feld ein: drei oder sechs Ziffern, mit oder ohne führendes `#` (zum Beispiel `#2388AE` oder `2388ae`); Groß- und Kleinschreibung sind beide möglich.
+2. Wählen Sie die Farbe. Das Feld **Farbe** zeigt den Hex-Wert der gewählten Farbe. Während Sie tippen oder auswählen, wendet DocBits die Farbe live auf die Anwendung in Ihrer eigenen Browsersitzung an, sodass Sie sie sofort beurteilen können. Andere Benutzer sehen noch nichts. Wenn Sie die Seite verlassen, ohne zu speichern, wird die vorherige Farbe wiederhergestellt.
+3. Klicken Sie in der Kopfleiste der Seite „Darstellung“ auf **Speichern**. Es gibt kein eigenes Speichern für die App-Farbe: Dieselbe Schaltfläche speichert auch alle Änderungen am Theme. Nach dem Speichern verwendet die Oberfläche die neue Farbe.
 
-## Best Practices für Umgebungsfarben
+Um zur Standardfarbe **#2388AE** zurückzukehren, klicken Sie auf der Karte App-Farbe auf **Zurücksetzen**. Dadurch wird nur der Standardwert in das Feld eingetragen (die Schaltfläche ist deaktiviert, solange bereits die Standardfarbe gesetzt ist); die Änderung wird erst wirksam, wenn Sie auf **Speichern** klicken. Die Schaltfläche **Theme zurücksetzen** in der Seitenkopfzeile ändert die App-Farbe nicht; siehe [Darstellung](../../appearance.md#save-and-reset).
 
-Um Verwirrung zu vermeiden, wird empfohlen, ein standardisiertes Farbschema für jede Umgebung festzulegen:
+Wenn auf der Seite „Darstellung“ der Hinweis „Organisations-Themes sind für diese Organisation nicht verfügbar“ angezeigt wird, ist nur der Theme-Teil gesperrt. Die App-Farbe kann weiterhin geändert und gespeichert werden.
 
-* **Produktion**: Verwenden Sie eine neutrale oder Standardfarbe, wie **#FFFFFF** (weiß) oder **#f0f0f0** (hellgrau), um die Live-Umgebung anzuzeigen.
-* **Test**: Verwenden Sie eine helle oder alarmierende Farbe, wie **#ffcc00** (gelb) oder **#ffa500** (orange), um eine Testumgebung anzuzeigen.
-* **Sandbox**: Verwenden Sie eine auffällige Farbe, wie **#007bff** (blau) oder **#6c757d** (grau), um eine Sandbox- oder Entwicklungsumgebung anzuzeigen.
+## Farben wählen, die Umgebungen unterscheiden
 
-## Abonnement
+* Geben Sie jeder Umgebung eine eigene, deutlich andere Farbe, zum Beispiel eine warme Farbe wie Gelb oder Orange für eine Testumgebung, Blau für eine Sandbox und die Standardfarbe für die Produktion.
+* Wählen Sie Farben mit ausreichendem Kontrast zu weißem Text und weißen Hintergründen. Eine sehr helle Farbe (Weiß oder Hellgrau) kann Schaltflächen und Text schwer lesbar machen.
+* Stimmen Sie das Farbschema mit Ihrem Team ab und halten Sie es schriftlich fest, damit jede neue Umgebung ihm folgt.
 
-Die Angaben zum Abonnement stehen auf einer eigenen Seite in den Einstellungen; sie sind nicht Teil dieses Abschnitts.
+## Verwandte Seiten
 
-## Bedeutung der App-Farbe
-
-Die App-Farbe-Einstellung ist ein einfaches, aber effektives Werkzeug, um Benutzern zu helfen, die Umgebung, in der sie arbeiten, schnell zu erkennen. Durch sorgfältige Auswahl und Verwaltung dieser Farben können Organisationen Fehler minimieren und die Effizienz des Workflows verbessern.
+* [Darstellung](../../appearance.md)
+* [Unternehmensinformationen](README.md)

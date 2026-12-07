@@ -1,23 +1,44 @@
 # Transformationsdatei und Zuordnung
 
-## 1. **Zweck**
+## Zweck
 
-Diese Datei ist dafür verantwortlich, Daten aus einer PEPPOL BIS Billing 3.0 XML-Datei zu extrahieren, zu verarbeiten und die relevanten Informationen in einem bestimmten Format zu speichern. Sie ist darauf ausgelegt, die Extraktion von Schlüsselfeldern zu ermöglichen, um die weitere Verarbeitung oder Integration in DocBits zu erleichtern.
+Die Transformation liest eine PEPPOL-BIS-Billing-3.0-XML-Datei, entnimmt ihr die Rechnungsdetails, Lieferanteninformationen, Beträge und Daten und speichert sie in einem strukturierten XML-Baum. Die Extraction Paths und die Preview verwenden anschließend diesen Baum. Diese Seite listet auf, welches Quellelement wo landet und wie Sie die Transformationsdatei wiederherstellen oder ändern.
 
-## 2. **Überblick**
+## Überblick
 
-* **Quelldatei**: Die Eingabe ist eine PEPPOL-XML-Datei, die dem PEPPOL BIS Billing 3.0-Standard entspricht.
-* **Extraktionsprozess**: Die Datei führt eine Reihe von Schritten aus, um Schlüsselelemente wie Rechnungsdetails, Lieferanteninformationen, Beträge und Daten zu lesen, zu analysieren und zu extrahieren.
-* **Ausgabe**: Die extrahierten Daten werden in einem strukturierten Format in einer anderen XML-Datei gespeichert.
+* **Quelldatei:** Die Eingabe ist eine PEPPOL-XML-Datei, die dem PEPPOL-BIS-Billing-3.0-Standard entspricht.
+* **Extraktionsprozess:** Die Transformation führt eine Reihe von Schritten aus, um Schlüsselelemente wie Rechnungsdetails, Lieferanteninformationen, Beträge und Daten zu lesen, zu analysieren und zu extrahieren.
+* **Ausgabe:** Die extrahierten Daten werden in einem strukturierten Format in einer anderen XML-Datei gespeichert.
 
-## _**3.**_**&#x20;Herunterladen** **der PEPPOL-XML-Transformationsdatei.**
+## Wann Sie sie ändern sollten
 
-* Beispiel: _Diese Datei enthält die PEPPOL-XML-Transformationslogik zum Extrahieren und Speichern von Daten in einer anderen XML-Datei._
-* Wenn Sie Probleme mit Ihrer aktuellen Datei haben oder diese unbrauchbar wird, laden Sie diese Backup-Version herunter, um die Transformationsfunktionalität wiederherzustellen.
+Die Standardtransformation deckt die übliche Peppol-Rechnung ab. Ändern Sie sie nur, wenn ein Wert, den Sie benötigen, nicht extrahiert wird oder aus dem falschen Element stammt. Ohne Änderung ist auf dieser Seite nichts zu tun.
+
+## Die Transformation öffnen
+
+1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Invoice → E-Doc**.
+2. Öffnen Sie das Format **PEPPOL BIS 3.0** und wählen Sie **Transformation**.
+
+## Die Transformation ändern oder wiederherstellen
+
+1. Erstellen Sie mit dem **Stiftsymbol** an der aktiven Version einen Entwurf. Die aktive Version bleibt unberührt.
+2. Bearbeiten Sie den Entwurf oder ersetzen Sie seinen Inhalt durch die Standarddatei aus dem Download unten.
+3. Testen Sie den Entwurf mit dem Testbereich **Preview** und einer repräsentativen Peppol-Rechnung. Prüfen Sie die wichtigsten Felder (Rechnungsnummer, Beträge, Steuer, Lieferant).
+4. Aktivieren Sie den Entwurf mit dem **Häkchen**.
+
+{% hint style="warning" %}
+Nach der Aktivierung gilt die Transformation für alle künftigen Peppol-Rechnungen Ihrer Organisation. Wenn Sie in der Transformation Elemente umbenennen oder hinzufügen, passen Sie die Extraction Paths und die Preview an die neuen Elementnamen an, sonst bleiben Felder leer.
+{% endhint %}
+
+## Die Standard-Transformationsdatei herunterladen
+
+Diese Datei enthält die PEPPOL-XML-Transformationslogik zum Extrahieren der Daten und zum Speichern in einer anderen XML-Datei. Wenn Ihre aktuelle Datei Probleme hat oder unbrauchbar wird, laden Sie diese Backup-Version herunter und verwenden Sie sie als Inhalt eines neuen Entwurfs (siehe oben), um das Standardverhalten wiederherzustellen.
 
 {% file src="../../../../../../.gitbook/assets/Transformation.xslt" %}
 
-#### Hier ist die Zuordnung:
+## Zuordnung
+
+Die folgenden Listen zeigen für jedes Quellelement das Ziel im strukturierten XML und ob das Element mehrfach vorkommen kann.
 
 <details>
 

@@ -1,15 +1,16 @@
 # Fall 15: Kopfzuschlag – Zuschlag je Einheit außerhalb der Toleranz (abgelehnt)
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
-
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
 ## Szenario:
 
-Der Header Charge Per Unit liegt außerhalb der Toleranz und wurde nicht genehmigt.
+Der Zuschlag auf Kopfebene je Einheit liegt außerhalb der Toleranz und wurde nicht genehmigt.
 
 ## Aktion:
 
-Das System passt den Kopfzuschlag an die Bestellung an, verarbeitet die Transaktion entsprechend und erstellt gegebenenfalls die erforderlichen Korrekturbelege.
+Die Beispielzuordnung passt den Kopfzuschlag an die Bestellung an, verarbeitet die Transaktion entsprechend und ordnet die Differenz, sofern die Exportzuordnung dies vorsieht, einer Belastungsanzeige oder Gutschrift zu.
 
 ## Beispiel:
 
@@ -24,17 +25,15 @@ Das System passt den Kopfzuschlag an die Bestellung an, verarbeitet die Transakt
 * **Tolerance Levels:**
   * Header Charge Per Unit Tolerance: ±5%
 
-Der Header Charge Per Unit ($5.00) überschreitet die zulässige Toleranz von 5% und wurde nicht genehmigt. Das System führt folgende Schritte aus:
+Der Zuschlag auf Kopfebene je Einheit ($5.00) überschreitet die zulässige Toleranz von 5% und wurde nicht genehmigt. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Reject the Invoiced Header Charge Per Unit:** Das System akzeptiert den Zuschlag von $5.00 nicht, da die Abweichung die Toleranzgrenze überschreitet.
-2. **Adjust the Header Charge Per Unit:** Das System setzt den Zuschlag auf den ursprünglichen Bestellwert oder den genehmigten Wert:
+1. **Reject the Invoiced Header Charge Per Unit:** Die Beispielzuordnung akzeptiert den Zuschlag von $5.00 nicht, da die Abweichung die Toleranzgrenze überschreitet.
+2. **Adjust the Header Charge Per Unit:** Die Beispielzuordnung setzt den Zuschlag auf den ursprünglichen Bestellwert oder den genehmigten Wert:
    * Adjusted Header Charge Per Unit = $4.00 (from PO)
-3. **Recalculate the Total Header Charge Amount:** Das System berechnet den gesamten Zuschlagsbetrag anhand des angepassten Zuschlags je Einheit neu:
+3. **Recalculate the Total Header Charge Amount:** Die Beispielzuordnung berechnet den gesamten Zuschlagsbetrag anhand des angepassten Zuschlags je Einheit neu:
    * **Corrected Total Header Charge Amount = Quantity × Adjusted Header Charge Per Unit**
    * **Corrected Total Header Charge Amount = 1,500 units × $4.00 = $6,000.00**
-4. **Generate a Credit Note:** Da der ursprüngliche Rechnungsbetrag höher als der korrigierte Gesamtbetrag war, erstellt das System eine Gutschrift über den zu viel berechneten Betrag:
-   * **Credit Note Amount = Original Invoice Total - Corrected Total Header Charge Amount**
-   * **Credit Note Amount = $7,500.00 - $6,000.00 = $1,500.00**
-5. **Process the Invoice:** Das System verarbeitet die Rechnung mit dem korrigierten Zuschlagsgesamtbetrag von $6,000.00 und erstellt eine Gutschrift über $1,500.00, um den zu viel berechneten Betrag auszugleichen.
-
-Damit entspricht die Transaktion den ursprünglichen Bestellbedingungen. Zu hohe Beträge werden korrigiert und die Finanzdaten korrekt verarbeitet.
+4. **Map the Difference:** Da der ursprüngliche Rechnungsbetrag höher als der korrigierte Gesamtbetrag war, kann der zu viel berechnete Betrag einer Belastungsanzeige oder Gutschrift zugeordnet werden, wenn die Exportzuordnung dies vorsieht:
+   * **Overcharged Amount = Original Invoice Total - Corrected Total Header Charge Amount**
+   * **Overcharged Amount = $7,500.00 - $6,000.00 = $1,500.00**
+5. **Process the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit dem korrigierten Zuschlagsgesamtbetrag von $6,000.00 und behandelt, sofern zugeordnet, den zu viel berechneten Betrag von $1,500.00 als Belastungsanzeige oder Gutschrift.

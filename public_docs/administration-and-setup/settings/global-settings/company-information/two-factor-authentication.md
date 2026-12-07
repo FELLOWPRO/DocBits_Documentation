@@ -6,18 +6,23 @@ Als Administrator einer Organisation können Sie **für jedes Mitglied die Nutzu
 
 Single-Sign-On-Anmeldungen (SSO) — Google, Microsoft, SAML — sind **ausgenommen**: Ihr Identitätsanbieter erzwingt bereits seine eigene MFA, sodass die Anforderung nur Passwort-Anmeldungen betrifft.
 
-Diese Einstellung finden Sie unter **Settings → Organization & Access → Company Information → Two-factor authentication** und ist nur für Administratoren der Organisation verfügbar.
+Diese Einstellung finden Sie unter **Einstellungen → Organisation & Zugang → Unternehmensinformationen → Zwei-Faktor-Authentifizierung** und ist nur für Administratoren der Organisation verfügbar. Betroffen sind Mitglieder, die sich mit einem Passwort anmelden; Mitglieder, die sich über SSO anmelden, sind es nicht.
+
+## Bevor Sie sie einschalten
+
+* Öffnen Sie das Panel **MFA-Verbreitung** (siehe unten) und prüfen Sie, wie viele Mitglieder bereits einen zweiten Faktor haben. Je weniger Mitglieder einen haben, desto mehr Personen müssen sich bei der nächsten Anmeldung registrieren.
+* Teilen Sie Ihrem Team vorab mit, welche Methoden zur Wahl stehen (Authenticator-App, E-Mail-Code oder Passkey) und wann die Änderung wirksam wird.
+* Stellen Sie sicher, dass die Administratoren, die die Anforderung verwalten, wissen, wie sie ihren eigenen zweiten Faktor einrichten.
 
 ## MFA für Ihre Organisation verlangen
 
-1. Gehen Sie zu **Settings → Organization & Access → Company Information**.
-2. Öffnen Sie den Abschnitt **Two-factor authentication**.
-3. Aktivieren Sie **Zwei-Faktor-Authentifizierung für alle Mitglieder erzwingen** und klicken Sie auf **Save**.
+1. Gehen Sie zu **Einstellungen → Organisation & Zugang → Unternehmensinformationen**.
+2. Öffnen Sie den Abschnitt **Zwei-Faktor-Authentifizierung**.
+3. Aktivieren Sie **Zwei-Faktor-Authentifizierung für alle Mitglieder erzwingen** und klicken Sie auf **Speichern**.
 
-<figure><img src="../../../../.gitbook/assets/mfa-admin-requirement-de.png" alt="Deutsche Einstellung zur organisationsweiten Zwei-Faktor-Authentifizierung"><figcaption><p>Deutschsprachiger Abschnitt zur MFA-Anforderung. Der Schalter ist in dieser Ansicht deaktiviert; Voraussetzungen und verfügbare Steuerelemente hängen vom Zustand der Organisation ab.</p></figcaption></figure>
-<!-- English source image: prior-t001-en.png -->
+<figure><img src="../../../../.gitbook/assets/prior-t001-en.png" alt="Organisationsweite Anforderung der Zwei-Faktor-Authentifizierung (englische Oberfläche)"><figcaption><p>Organisationsweite Anforderung der Zwei-Faktor-Authentifizierung.</p></figcaption></figure>
 
-Nach dem Speichern wird die Änderung innerhalb einer Minute wirksam. Ab diesem Zeitpunkt gilt:
+Nach dem Speichern gilt die Anforderung für jede Passwort-Anmeldung. Ab diesem Zeitpunkt gilt:
 
 * Ein Mitglied **mit** einem zweiten Faktor wird nach seinem Passwort wie gewohnt danach gefragt.
 * Ein Mitglied **ohne** einen zweiten Faktor muss einen einrichten, bevor es eine Sitzung erhält.
@@ -45,4 +50,4 @@ Ein Mitglied, das zur Einrichtung verpflichtet ist, wird bei seiner nächsten An
 
 ## Verwandte Sicherheitskontrollen
 
-Die organisationsweite MFA-Anforderung ergänzt die integrierten Schutzmaßnahmen, die immer gelten, sobald ein Benutzer die 2FA aktiviert hat: einmalig verwendbare Login-Codes, ein TOTP-Replay-Schutz, Versuchslimits pro Abfrage und pro Konto (ein Konto wird nach zu vielen fehlgeschlagenen Versuchen vorübergehend gesperrt) und die automatische Aufhebung vertrauenswürdiger Geräte, wenn ein Mitglied sein Passwort ändert.
+Die Anforderung ergänzt Schutzmaßnahmen, die immer gelten, sobald ein Benutzer die 2FA aktiviert hat: einmalig verwendbare Login-Codes, Begrenzungen fehlgeschlagener Versuche (ein Konto wird nach zu vielen fehlgeschlagenen Versuchen vorübergehend gesperrt) und die automatische Aufhebung vertrauenswürdiger Geräte, wenn ein Mitglied sein Passwort ändert.

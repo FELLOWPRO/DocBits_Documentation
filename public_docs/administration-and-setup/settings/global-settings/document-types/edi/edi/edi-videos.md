@@ -8,8 +8,8 @@ Diese Seite enthält eine Reihe kurzer Videoanleitungen, die erklären, wie DocB
 
 {% embed url="https://youtu.be/_U6yyYFMo84" %}
 
-**Verwandter Leitfaden**:
-Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfaden zur Strukturbeschreibungsdatei**](edi-structure-descriptor-file-guide/)
+**Verwandter Leitfaden**:\
+Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfaden zur Structure-Descriptor-Datei**](edi-structure-descriptor-file-guide/README.md)
 
 ## **Arbeiten mit der Transformationsdatei**
 
@@ -17,7 +17,7 @@ Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfa
 
 {% embed url="https://www.youtube.com/watch?v=x7ZNkx13D5I" %}
 
-**Verwandter Leitfaden**:
+**Verwandter Leitfaden**:\
 Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfaden zur Transformationsdatei**](edi-transformation-file-guide.md)
 
 ## **Erkunden der Vorschaufunktionalität**
@@ -26,7 +26,7 @@ Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfa
 
 {% embed url="https://youtu.be/9ioes44TAWs" %}
 
-**Verwandter Leitfaden**:
+**Verwandter Leitfaden**:\
 Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfaden zur Vorschaudatei**](edi-preview-file-guide.md)
 
 ## **Zuordnen von Informationen zu Header-Feldern**
@@ -35,5 +35,5 @@ Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfa
 
 {% embed url="https://youtu.be/9xcXZY73GmE" %}
 
-**Verwandter Leitfaden**:
+**Verwandter Leitfaden**:\
 Für eine detaillierte Anleitung und Bearbeitungsanweisungen siehe den [**Leitfaden zur Extraktionspfad-Datei**](edi-extraction-paths-file-guide.md)

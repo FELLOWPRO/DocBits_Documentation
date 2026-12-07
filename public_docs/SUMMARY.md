@@ -399,6 +399,7 @@
       * [Fehlerbehebung](administration-and-setup/settings/global-settings/email-notification/troubleshooting.md)
     * [E-Mail-Vorlagen](administration-and-setup/settings/global-settings/e-mail-templates.md)
     * [Dashboard](administration-and-setup/settings/global-settings/dashboard/README.md)
+      * [Dashboard-Statusfilter](administration-and-setup/settings/global-settings/dashboard/status-filter.md)
   * [Dokumentenverarbeitung](administration-and-setup/settings/document-processing/README.md)
     * [Fälligkeitsberechnung](administration-and-setup/settings/document-processing/due-date-calculation.md)
     * [Ablauf von Dokumenten](administration-and-setup/settings/document-processing/documents-expiry.md)

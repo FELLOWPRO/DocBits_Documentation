@@ -4,21 +4,9 @@ description: "Factur-X tem entradas genéricas e específicas de cada edição, 
 
 # França
 
-Utilize este guia para identificar a família configurada e o âmbito das versões antes de testar um ficheiro de origem.
+Utilize este guia para ver que formatos de e-fatura o DocBits tem configurados para França, que versões e sintaxes as entradas abrangem e onde os encontrar nas definições. Indica o que verificar antes de testar uma e-fatura recebida relativa a este país.
 
 [Todos os países e âmbito do suporte](README.md)
-
-## Vídeo explicativo do país
-
-A narração e as legendas WebVTT traduzidas explicam a seleção do formato, a configuração e as verificações de aceitação.
-
-Este percurso apenas de leitura mostra a configuração existente do país no DocBits. Verifique a fonte utilizada e a versão ativa e teste faturas, notas de crédito e exportações representativas na sua organização.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/pt.mp4" %}
-
-[França — Vídeo explicativo do país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/pt.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/pt.vtt)
 
 ## Variantes e limites das versões
 
@@ -28,87 +16,71 @@ Factur-X tem entradas genéricas e específicas de cada edição, incluindo 1.0.
 
 O marcador XML 1p0 e Factur-X XMP Version 1.0 não identificam uma edição da publicação. Mantenha a designação genérica quando a edição for desconhecida.
 
-As tabelas registam uma verificação do catálogo de desenvolvimento realizada em 17 de outubro de 2026 e o código de processamento correspondente. Descrevem as regras e os componentes de configuração disponíveis; não certificam todos os ficheiros, requisitos legais ou implementações em produção. A sua organização pode sobrepor-se às predefinições.
+## Formatos e componentes
 
-## Matriz de regras e componentes examinados
+Todos os formatos da tabela têm configurados os quatro componentes (reconhecimento, Transformation, Preview e Extraction Paths). O tipo de documento é o tipo sob o qual a configuração é consultada. Uma Transformation pode ainda assim classificar uma nota de crédito através de um mapeamento de fatura; por isso, teste uma nota de crédito e verifique o tipo de documento guardado.
 
-| Designação exata do formato | Chave do documento na regra | Componentes disponíveis |
-| --- | --- | --- |
-| `FACTURX` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.0.05 - ZUGFERD 2.1` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.0.05 BASIC` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.0.05 EN16931` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.0.05 EXTENDED` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.08 - ZUGFERD 2.4` | `INVOICE` | C / T / P / E |
-| `FACTURX 1.09 - ZUGFERD 2.5` | `INVOICE` | C / T / P / E |
-| `VRBL FR CIUS 1.0` | `INVOICE` | C / T / P / E |
+| Formato | Tipo de documento |
+| --- | --- |
+| `FACTURX` | Fatura |
+| `FACTURX 1.0.05 - ZUGFERD 2.1` | Fatura |
+| `FACTURX 1.0.05 BASIC` | Fatura |
+| `FACTURX 1.0.05 EN16931` | Fatura |
+| `FACTURX 1.0.05 EXTENDED` | Fatura |
+| `FACTURX 1.08 - ZUGFERD 2.4` | Fatura |
+| `FACTURX 1.09 - ZUGFERD 2.5` | Fatura |
+| `VRBL FR CIUS 1.0` | Fatura |
 
-C = classificação, T = Transformation, P = Preview, E = Extraction Paths. A chave do documento é a chave de consulta da regra ou da configuração; não garante o valor final guardado em invoice_type. Uma transformação pode classificar uma nota de crédito através de um mapeamento INVOICE.
+<details>
 
-Um travessão significa que a verificação de estado não indicou um componente dedicado para esta combinação exata de formato e chave do documento. Isso não exclui a utilização de um mapeamento partilhado ou de recurso. Verifique o mecanismo de resolução efetivo e um ficheiro representativo antes de depender desse caminho.
+<summary>Designações de configuração adicionais</summary>
 
-### Designações de configuração adicionais
+Estas designações têm entradas de configuração, mas não têm uma regra de reconhecimento autónoma. Uma família genérica ou um refinamento da identificação pode selecionar um caminho compatível. A sua presença, por si só, não comprova a deteção automática dessa publicação ou desse perfil.
 
-Estas designações têm entradas de configuração, mas não têm uma regra de classificação autónoma no catálogo examinado. Uma família genérica ou um refinamento da identificação pode selecionar um caminho compatível. A sua presença, por si só, não comprova a deteção automática dessa publicação ou desse perfil.
+* `FACTURX 1.0.05 BASIC WL`
+* `FACTURX 1.0.05 MINIMUM`
+* `FACTURX 1.0.06 BASIC`
+* `FACTURX 1.0.06 BASIC WL`
+* `FACTURX 1.0.06 EN16931`
+* `FACTURX 1.0.06 EXTENDED`
+* `FACTURX 1.0.06 MINIMUM`
+* `FACTURX 1.0.07 BASIC`
+* `FACTURX 1.0.07 BASIC WL`
+* `FACTURX 1.0.07 EN16931`
+* `FACTURX 1.0.07 EXTENDED`
+* `FACTURX 1.0.07 MINIMUM`
+* `FACTURX 1.0.07.2 - ZUGFERD 2.3.2`
+* `FACTURX 1.0.07.2 BASIC`
+* `FACTURX 1.0.07.2 BASIC WL`
+* `FACTURX 1.0.07.2 EN16931`
+* `FACTURX 1.0.07.2 EXTENDED`
+* `FACTURX 1.0.07.2 MINIMUM`
+* `FACTURX 1.08 BASIC`
+* `FACTURX 1.08 BASIC WL`
+* `FACTURX 1.08 EN16931`
+* `FACTURX 1.08 EXTENDED`
+* `FACTURX 1.08 MINIMUM`
+* `FACTURX 1.09 BASIC`
+* `FACTURX 1.09 BASIC WL`
+* `FACTURX 1.09 EN16931`
+* `FACTURX 1.09 EXTENDED`
+* `FACTURX 1.09 MINIMUM`
 
-- `FACTURX 1.0.05 BASIC WL`
-- `FACTURX 1.0.05 MINIMUM`
-- `FACTURX 1.0.06 BASIC`
-- `FACTURX 1.0.06 BASIC WL`
-- `FACTURX 1.0.06 EN16931`
-- `FACTURX 1.0.06 EXTENDED`
-- `FACTURX 1.0.06 MINIMUM`
-- `FACTURX 1.0.07 BASIC`
-- `FACTURX 1.0.07 BASIC WL`
-- `FACTURX 1.0.07 EN16931`
-- `FACTURX 1.0.07 EXTENDED`
-- `FACTURX 1.0.07 MINIMUM`
-- `FACTURX 1.0.07.2 - ZUGFERD 2.3.2`
-- `FACTURX 1.0.07.2 BASIC`
-- `FACTURX 1.0.07.2 BASIC WL`
-- `FACTURX 1.0.07.2 EN16931`
-- `FACTURX 1.0.07.2 EXTENDED`
-- `FACTURX 1.0.07.2 MINIMUM`
-- `FACTURX 1.08 BASIC`
-- `FACTURX 1.08 BASIC WL`
-- `FACTURX 1.08 EN16931`
-- `FACTURX 1.08 EXTENDED`
-- `FACTURX 1.08 MINIMUM`
-- `FACTURX 1.09 BASIC`
-- `FACTURX 1.09 BASIC WL`
-- `FACTURX 1.09 EN16931`
-- `FACTURX 1.09 EXTENDED`
-- `FACTURX 1.09 MINIMUM`
+</details>
 
-### Factur-X / ZUGFeRD: não inventar uma versão da publicação
+Para as regras sobre os números de versão do Factur-X e do ZUGFeRD, consulte [Factur-X / ZUGFeRD: não inventar uma versão da publicação](README.md#factur-x--zugferd-nao-inventar-uma-versao-da-publicacao).
 
-Um Guideline ID CII harmonizado pode identificar uma família e um perfil, embora várias edições partilhem o mesmo marcador 1p0. Factur-X XMP Version 1.0 é um marcador de esquema, não uma edição da publicação como 1.08 ou 1.09. O XMP do ZUGFeRD pode declarar a sua versão. Se não existirem metadados fiáveis, mantenha o resultado da família genérica e confirme o ficheiro original com o remetente.
+## Vídeo explicativo
 
-MINIMUM e BASIC WL podem omitir informações de linhas de detalhe necessárias nas etapas seguintes. BASIC, EN16931/COMFORT e EXTENDED oferecem diferentes coberturas de dados. Um perfil mais abrangente pode incluir campos que o seu mapeamento de extração não utiliza. Verifique os campos obrigatórios com exemplos reais.
+Este vídeo curto percorre a seleção do formato e a configuração para França.
 
-## Encontrar o mapeamento no DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-france-pt.png" alt="França"><figcaption><p>Interface real de desenvolvimento: o formato representativo e os respetivos componentes de configuração disponíveis. As outras versões estão indicadas na matriz.</p></figcaption></figure>
-
-## Verificações de aceitação
-
-Uma verificação de componentes confirma a presença da configuração. Não é um teste de processamento de ponta a ponta de todas as versões. Teste o conteúdo exato e o caminho de fatura ou nota de crédito exigido pela sua integração.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/pt.mp4" %}
 
 ## Verificar um formato na sua organização
 
-1. Conserve o XML original ou o PDF com o XML incorporado. Consulte o espaço de nomes, o esquema ou o identificador de personalização e a versão ou o perfil declarados.
-
-2. Abra Definições → Tipos de documento → E-Doc para o documento de negócio aplicável. Procure o formato de documento eletrónico exato indicado no guia.
-
-3. Verifique a origem efetiva, Default ou Custom, e a respetiva versão de configuração ativa. Examine Transformation, Preview e Extraction Paths. Guardar um rascunho não o ativa.
-
-4. Teste ficheiros de origem representativos de cada sintaxe, versão e documento de negócio de que necessita. Verifique os campos principais, os montantes, os impostos, a classificação como fatura ou nota de crédito e a exportação para o ERP.
-
-5. Confirme separadamente a política de validação e a transmissão. Preserve os mapeamentos personalizados e verifique as aprovações e o histórico de exportação antes de reiniciar documentos existentes.
+Conserve o XML original (ou o PDF com o XML incorporado) e leia nele a versão ou o perfil declarado. Em seguida, abra **Definições → Processamento de documentos → Tipos de documento → Fatura → E-Doc** e procure a designação exata do formato na tabela acima. O procedimento geral, incluindo testes e ativação segura, está descrito em [Verificar um formato na sua organização](README.md#verificar-um-formato-na-sua-organizacao). O significado dos componentes é explicado em [Interpretar corretamente a matriz de suporte](README.md#interpretar-corretamente-a-matriz-de-suporte).
 
 ## Referência de formato relacionada
 
-- [🇫🇷 FACTURX](facturx.md)
-- [🇫🇷 FACTURX 1.0.05 - ZUGFERD 2.1](facturx.md)
-- [🇫🇷 FACTURX 1.0.07.2 - ZUGFERD 2.3.2](facturx.md)
-- [🇫🇷 FACTURX 1.09 - ZUGFERD 2.5](facturx-1-09-zugferd-2-5.md)
+* [🇫🇷 FACTURX](facturx.md)
+* [🇫🇷 FACTURX 1.09 - ZUGFERD 2.5](facturx-1-09-zugferd-2-5.md)

@@ -6,10 +6,8 @@ description: >-
 
 # 🇪🇨 ECUADOR SRI
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Equador](ecuador.md). A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Verifique o mapeamento efetivo e o tipo do documento de origem.
+**Antes de confiar neste formato.** A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Verifique o mapeamento efetivo e o tipo do documento de origem. Visão geral do país: [Equador](ecuador.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -31,7 +29,11 @@ O padrão de fatura eletrônica Ecuador SRI é emitido sob a autoridade do Servi
 
 O número da fatura é uma composição de três campos: `estab-ptoEmi-secuencial` (por exemplo, `001-001-000000001`). A `claveAcceso` é uma chave de acesso de 49 dígitos emitida pelo SRI para a autenticação do documento. O Equador usa o **dólar americano (USD)** como moeda oficial.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Definições → Processamento de documentos → Tipos de documento**, selecione o tipo de documento e abra **E-Doc**. Aí vê os três passos que o DocBits executa para este formato (Transformation, Extraction paths, Preview). Consulte [Documentos eletrónicos e configuração EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente | Status |
 | --- | --- |
@@ -39,11 +41,15 @@ O número da fatura é uma composição de três campos: `estab-ptoEmi-secuencia
 | Extração de campos | ✅ Suportado |
 | Transformação | ✅ Suportado |
 
+Estes são os passos que o DocBits disponibiliza para este formato. Não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou por uma rede. Teste ficheiros representativos dos seus próprios parceiros comerciais antes de entrar em produção.
+
 ## Visualização padrão
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Visualização de Factura Ecuador SRI no DocBits"><figcaption><p>Visualização padrão do DocBits para uma Factura Electrónica Ecuador SRI (versão 2.1.0)</p></figcaption></figure>
 
 ## Mapeamento de campos
+
+As tabelas mostram onde o DocBits lê cada valor no ficheiro XML (coluna XPath). A maioria dos leitores só precisa da primeira e da última coluna: o campo do DocBits e a respetiva nota.
 
 ### Campos de cabeçalho
 

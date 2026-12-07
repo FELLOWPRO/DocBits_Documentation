@@ -1,82 +1,38 @@
-# Dodawanie i Edytowanie Pól
+# Dodawanie i edytowanie pól
 
-## Oto kroki, aby dodać nowe pole lub zmodyfikować istniejące pola w DocBits, w tym szczegóły dotyczące dostępu do zaawansowanych opcji konfiguracyjnych:
+Dodaj pole, gdy typ dokumentu potrzebuje wartości, której DocBits nie wyodrębnia domyślnie, na przykład odniesienia specyficznego dla klienta lub opłaty. Nowe pole pojawia się na liście pól typu dokumentu, gdzie ustawiasz jego właściwości. Pole jest tworzone w chwili zapisania okna dialogowego.
 
-#### Dodaj nowe pole
+## Dodaj pole
 
-* Zaloguj się i uzyskaj dostęp do Zarządzania Dokumentami:
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Pola** na karcie typu dokumentu.
+2. W grupie, do której należy pole (na przykład *Szczegóły faktury*), kliknij **Utwórz pole**. Otworzy się okno **Szczegóły pola dokumentu**.
+3. Wypełnij okno dialogowe:
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fx3R65rHE45OlNCmUWrws%252FBildschirmfoto%25202024-05-23%2520um%252013.35.39.png%3Falt%3Dmedia%26token%3D5955c7bc-60f1-462c-9a39-964a94a82a9e\&width=768\&dpr=4\&quality=100\&sign=d8b8226e\&sv=2)
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_add_field_with_charges_1-pl.png" alt="Okno Szczegóły pola dokumentu z polami Nazwa, Tytuł i Wybierz typ pola" width="375"><figcaption><p>Okno Szczegóły pola dokumentu.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FaYWPJkffG6wnCbqyZPXj%252FBildschirmfoto%25202024-05-23%2520um%252013.38.53.png%3Falt%3Dmedia%26token%3Dcaa0a6ab-ca23-4602-83f2-e96956c25c00\&width=768\&dpr=4\&quality=100\&sign=942dc499\&sv=2)
+| Wpis | Znaczenie |
+| --- | --- |
+| **Nazwa** | Nazwa techniczna pola. Musi zaczynać się od litery i może zawierać tylko litery, cyfry i podkreślenia (bez spacji i innych znaków specjalnych), maksymalnie 64 znaki, oraz musi być unikalna. **Nie można jej zmienić po utworzeniu pola.** |
+| **Tytuł** | Nazwa widoczna dla użytkowników w interfejsie. |
+| **Wybierz typ pola** | Typ danych, na przykład String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown lub Group dropdown. **Nie można go zmienić po utworzeniu pola.** |
+| **Wybierz listę wartości** | Wymagane dla typu **Dropdown**: lista, która dostarcza opcje wyboru. |
+| **Barcode** i **Barcode Pattern** | Dla typu **Barcode**: typ kodu kreskowego i wzorzec do odczytu. Wzorzec jest wymagany. |
+| **Włącz element opłat** | Opcjonalne. Mapuje pole na element kosztowy, aby kwota była przekazywana jako opłata. Po zaznaczeniu wymagane jest **Proszę wybrać mapowanie kosztów**. Zob. [Nowe pola z dodatkowymi opłatami](new-fields-with-charges.md). |
 
-**Dodaj nowe pole:**
+Typy **User dropdown** i **Group dropdown** są zapisywane jako pola tekstowe, które oferują użytkowników lub grupy użytkowników do wyboru.
 
-* Kliknij opcję "Utwórz Pole".
+4. Kliknij **Zapisz**. Pole jest tworzone natychmiast i pojawia się w swojej grupie; samo utworzenie nie wymaga **Zapisz ustawienia**. **Z powrotem** zamyka okno bez tworzenia pola. Jeśli pola nie można utworzyć, okno zgłasza, że nazwa pola już istnieje; sprawdź powyższe zasady dotyczące nazw.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FWT32A6D02SxrepzTsBb2%252FBildschirmfoto%25202024-05-23%2520um%252013.41.38.png%3Falt%3Dmedia%26token%3De12b24d3-6f21-421c-ba46-d597c5ded908\&width=768\&dpr=4\&quality=100\&sign=b9c92149\&sv=2)
+## Ustaw właściwości pola
 
-**Podstawowa Konfiguracja:**
+Właściwości pola, takie jak **Wymagany**, **Tylko do czytania**, **Ukryty**, **Wymuszenie walidacji**, **Użyj sztucznej inteligencji** oraz progi **OCR** i **Wynik dopasowania**, nie są częścią okna dialogowego. Ustawiasz je w wierszu pola na liście pól. Zob. [Konfigurowanie właściwości pól](configuring-field-properties-1.md) oraz [Ustawianie walidacji i wyniku dopasowania](setting-validation-and-match-score.md).
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FVZmZsa7k7aaxNRLBmF5B%252Fimage.png%3Falt%3Dmedia%26token%3Db86d33a6-aeec-4336-926d-ad3a742af004\&width=768\&dpr=4\&quality=100\&sign=565e929b\&sv=2)
+## Edytuj pole
 
-* **Nazwa**
-  * Wybierz znaczącą i opisową nazwę.
-  * Nazwa musi być unikalna.
-  * **Uwaga:** **Po utworzeniu nazwy nie można zmienić.**
-* **Tytuł**
-  * To jest wyświetlana nazwa pola.
-  * Określa, jak pole pojawia się w interfejsie użytkownika.
-  * **Uwaga:** **Tytuł można zmienić później, jeśli zajdzie taka potrzeba.**
-*   **Wybierz Typ Pola**
+Dla istniejącego pola nie ma okna edycji. Nazwa widoczna dla użytkowników jest polem wejściowym w komórce **Pola** wiersza; zmień ją tam i kliknij **Zapisz ustawienia**. Nazwy technicznej i typu danych nie można zmienić. Jeśli pole ma złą nazwę lub typ, utwórz nowe pole i przestań używać starego; pola utworzone przez Ciebie można usunąć ikoną kosza w wierszu po potwierdzeniu pytania o pewność (pola domyślne są zablokowane). Przed usunięciem pola sprawdź układy i reguły, które go używają.
 
-    * Wybierz typ pola z rozwijanej listy.
-    * Dostępne typy pól obejmują różne opcje, aby dostosować się do różnych potrzeb wprowadzania danych.
-    * **Uwaga:** **Po utworzeniu typu nie można zmienić.**
+## Grupy
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGdj3E8rrETfMp5fcEV2v%252Fimage.png%3Falt%3Dmedia%26token%3D7c0e6903-2204-447e-9d9b-c645f5a39067\&width=768\&dpr=4\&quality=100\&sign=3dd6efa8\&sv=2)
-* **Opcjonalnie: Włącz Element Opłat**
-  * Można zaznaczyć pole wyboru oznaczone **Włącz Element Opłat**.
-  * Jeśli zaznaczone, musisz wybrać element opłat z rozwijanej listy.
-  * **Ważne:** Elementy opłat muszą być skonfigurowane wcześniej.
-    * [Konfiguracja Elementów Opłat](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+**Utwórz nową grupę** w nagłówku strony prosi o **Nazwę** (bez spacji) i **Tytuł** i od razu tworzy grupę. Grupę utworzoną przez Ciebie można usunąć ikoną kosza w jej nagłówku; grup domyślnych nie można. Aby przenieść pola między grupami, zaznacz je w pierwszej kolumnie i wybierz **Przypisz ponownie grupę pól**.
 
-**Zaawansowana Konfiguracja:**
-
-* Tutaj możesz ustawić inne właściwości, takie jak zasady walidacji, wartości dopasowania, tryb tylko do odczytu, ukrywanie i ustawienia OCR.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FMxWT88mJzJ9aXmDED7Q4%252Fimage.png%3Falt%3Dmedia%26token%3D08c8867f-b560-44b3-8c23-e58bc6a31edd\&width=768\&dpr=4\&quality=100\&sign=635dad12\&sv=2)
-
-**Zapisz:**
-
-* Po dokonaniu wszystkich niezbędnych konfiguracji kliknij "Zapisz" lub podobny przycisk, aby utworzyć nowe pole.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FN1fp3VvCI0z7Yfe9ab6Y%252Fimage.png%3Falt%3Dmedia%26token%3D6e465e61-7f18-4302-aa9d-1e7c7619d574\&width=768\&dpr=4\&quality=100\&sign=94a50871\&sv=2)
-
-**Dostęp do edycji pola:**
-
-* Przejdź do listy istniejących pól i znajdź pole, które chcesz edytować.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2PJ9r9cBuD1K9MILmfGg%252Fimage.png%3Falt%3Dmedia%26token%3D7228e55e-b499-4aa4-b93d-217461371e26\&width=768\&dpr=4\&quality=100\&sign=54b4ab44\&sv=2)
-
-**Wybierz pole:**
-
-* Kliknij odpowiednie pole, aby uzyskać dostęp do opcji edycji.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F5EYT3k6jASAJz4RDgf2k%252Fimage.png%3Falt%3Dmedia%26token%3D4133db05-50cc-45e4-9c47-2ab9039e91ae\&width=768\&dpr=4\&quality=100\&sign=eac7a82f\&sv=2)
-
-**Zmień konfigurację:**
-
-* Zmień właściwości pola w razie potrzeby. Może to obejmować zmianę nazwy, typu pola, dodawanie lub usuwanie zasad walidacji, ustawianie wartości dopasowania lub dostosowywanie innych zaawansowanych ustawień.
-
-<mark style="color:red;">**Uwaga:**</mark>**&#x20;Jeśli zmienisz Tytuł pola, musisz usunąć i ponownie dodać pole w kreatorze układów, aby zmiany mogły wejść w życie.**
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FChH8vw1tSklCKJQRZTwn%252Fimage.png%3Falt%3Dmedia%26token%3D01f468df-aca1-464f-9609-9a460cc36735\&width=768\&dpr=4\&quality=100\&sign=6b4bd2da\&sv=2)
-
-**Zapisz:**
-
-* Kliknij "Zapisz", aby zapisać zmiany, które wprowadziłeś w polu.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FOm9YrCnnYI3JWDj0RPjT%252Fimage.png%3Falt%3Dmedia%26token%3Dc4b0e2d7-8402-4acc-9cfb-11c360ca1aaf\&width=768\&dpr=4\&quality=100\&sign=9fbc3f36\&sv=2)
-
-Dzięki podaniu kroków do dodawania nowych pól i edytowania istniejących pól, a także dostępu do zaawansowanych opcji konfiguracyjnych, możesz maksymalnie zwiększyć elastyczność i dostosowalność swojego systemu przetwarzania dokumentów. Pozwala to na strukturyzację i przetwarzanie danych dokładnie tak, jak potrzebujesz.
+Więcej o liście pól i wyszukiwaniu znajdziesz w [Pola](README.md).

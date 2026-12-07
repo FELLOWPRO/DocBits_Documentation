@@ -27,6 +27,8 @@ Open the page under **Settings → Document Processing → Document Types** and 
    * **Name**: file name of each imported training document.
    * **Actions** (the three-dot menu in each row): **Delete** removes that document from the list immediately, without a confirmation, and it cannot be undone. See [Manage training data](manage-training-data.md).
 
+<figure><img src="../../../../../.gitbook/assets/model-training-train-started-20261207.png" alt="Train Model page with the information message Model training started. This may take several minutes. and the Train model button in its loading state"><figcaption><p>After you click <strong>Train model</strong>, DocBits shows a message and the button stays busy while the training runs.</p></figcaption></figure>
+
 ## Requirements and limits
 
 * Only administrators can open the page.

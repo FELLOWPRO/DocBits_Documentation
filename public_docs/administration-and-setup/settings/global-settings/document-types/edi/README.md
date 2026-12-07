@@ -48,6 +48,8 @@ Select a card to open that step. The three-dot menu on a card offers these actio
 | **Reset to default** | Custom step | Removes your custom step with **all its versions**, so the default applies again. This cannot be undone. |
 | **Delete** | Administrator view | Deletes the custom step with all its versions. A default step cannot be deleted. This cannot be undone. |
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207.png" alt="Three-dot menu of the Transformation card of the EDI format with the action Customize"><figcaption><p>The three-dot menu of a default step offers <strong>Customize</strong>.</p></figcaption></figure>
+
 Above the cards, **New** adds an additional attribute for the format, and **Reset all to default** (shown only when custom steps exist) removes all custom steps of the format with all their versions. The UI shows **New**, **Reset all to default** and **Delete** only to administrators.
 
 ## Edit a step
@@ -61,7 +63,11 @@ The detail page has the same structure for all three steps:
 * **Save** (or **Ctrl + S**) saves a draft. Save is disabled while the XML (XSLT) or JSON is invalid, so errors are caught before they are stored.
 * If you leave a step with unsaved changes, DocBits asks whether to cancel, discard or save them.
 
-Editing an active or already used version does not change it: DocBits creates a draft copy and opens that. A default step is never changed: the first edit creates your organization's own copy. An unused draft is edited in place. A step that was written by hand opens in the **Builder** tab with a banner that offers to convert it into the builder; converting creates a new version, and the original stays available.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207.png" alt="Version dropdown of the EDI transformation opened in the header, listing v4 Active, v3 Approved and v2 Approved with their dates, checkmarks to activate and pencils to edit"><figcaption><p>The version dropdown lists every version with its status and offers activate and edit actions.</p></figcaption></figure>
+
+Editing an active or already used version does not change it: DocBits creates a draft copy and opens that. A default step is never changed: the first edit creates your organization's own copy. An unused draft is edited in place. A step that was written by hand is not a builder template yet: the **Builder** tab says so and offers **Create new version and convert**, and the **Code** tab shows the same offer as a banner (**Convert to builder template**). Converting creates a new version, and the original stays available.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207.png" alt="Builder tab of the EDI Preview step with the message This step is not a builder template yet and the buttons Show code and Create new version and convert"><figcaption><p>A hand-written step offers to be converted into a builder template.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail.png" alt="The detail page of a transformation with the version dropdown, Builder, Code and Flow tabs, the sample document picker and the stylesheet in the code editor"><figcaption><p>The detail page: version dropdown in the header, Builder, Code and Flow tabs, sample document and the step itself.</p></figcaption></figure>
 
@@ -70,6 +76,8 @@ Editing an active or already used version does not change it: DocBits creates a 
 The **Builder** shows the source XML on the left, the mapping in the middle and the resulting XML on the right. Select an element in the source tree and drag it onto a field, or add a fixed text value.
 
 A field can be built from several parts, and each part can have a condition: **exists**, **is missing**, **equals**, **does not equal** or a free XPath expression, joined with **all** or **any**. The three panels can be resized, and the result area has a **Fields** list and the **XML** view.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207.png" alt="Builder tab of the EDI transformation with the source XML tree on the left, the mapping with conditions in the middle and the result with the Fields and XML views on the right; no sample document is selected yet"><figcaption><p>The transformation builder: source XML, mapping with conditions and result.</p></figcaption></figure>
 
 ### Extraction paths
 
@@ -84,6 +92,8 @@ The preview builder arranges the PDF with drag-and-drop blocks and shows the res
 ### Flow
 
 **Flow** shows the whole pipeline for the chosen sample document: what the transformation produced, which values the extraction paths found and how the preview renders them. Use it to check a change end to end without leaving the page.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207.png" alt="Flow tab of the EDI transformation showing the pipeline Source XML, Transformation, DocBits XML, Extraction paths with Fields and tables, and Preview with Preview document; the details area asks to choose a sample document first"><figcaption><p>The Flow tab shows the whole pipeline. Choose a sample document to see the data at each stage.</p></figcaption></figure>
 
 ## Effective rules and activation
 

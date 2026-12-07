@@ -13,7 +13,7 @@ Test with documents that were **not** used for training, otherwise the result sa
 3. Drag one PDF into the dialog or select it with the upload field.
 4. Wait for the result.
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Train Model page with the Import, Train model and Test classification buttons above the training document list"><figcaption><p>The Test classification button is next to Train model.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-success-20261207.png" alt="Test classification dialog with the uploaded file invoice-demo.pdf and the result Status Success, Doc Type INVOICE with score 96 percent, Doc Locale de_DE with score 82 percent"><figcaption><p>A successful test shows the status, the document type and the origin with their scores.</p></figcaption></figure>
 
 ## Read the result
 
@@ -24,6 +24,8 @@ Test with documents that were **not** used for training, otherwise the result sa
 | **Doc Locale** and **Doc Locale Score** | The origin (country or language) DocBits found and how confident it is, in percent. Shown only for **Success**. |
 
 For **Failed**, DocBits shows only the badge. It does not show which document type was found or any score. The test uses the current classification of your organization, including its classification rules, not only the trained model.
+
+<figure><img src="../../../../../.gitbook/assets/model-training-test-failed-20261207.png" alt="Test classification dialog with the uploaded file recipe-demo.pdf and only the red Failed badge next to Status, without document type or scores"><figcaption><p>A failed test shows only the <strong>Failed</strong> badge.</p></figcaption></figure>
 
 A single successful test does not guarantee the same result for every future document. Test several documents, including different suppliers and layouts, and note which ones fail.
 

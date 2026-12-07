@@ -1,8 +1,18 @@
 # Journal d’activité
 
-<figure><img src="../../../.gitbook/assets/prior-t011-fr.png" alt="Filtres du journal d’activité ; les entrées sont masquées."><figcaption><p>Filtres du journal d’activité ; les entrées sont masquées.</p></figcaption></figure>
+Activity Logging offre une vue en temps réel des événements système de tous les services DocBits. Utilisez-le pour surveiller l'activité de traitement, diagnostiquer les erreurs et auditer le comportement du système. Questions typiques auxquelles il répond : pourquoi un document n'a-t-il pas pu être importé ou exporté ? Quel service a signalé une erreur, et quand ?
 
-Activity Logging offre une vue en temps réel des événements système de tous les services DocBits. Utilisez-le pour surveiller l'activité de traitement, diagnostiquer les erreurs et auditer le comportement du système.
+Ouvrez-le depuis **Paramètres → Système et administration → Journal d'activité**. La page est disponible pour les administrateurs.
+
+## Pages associées
+
+| Page | Ce qu'elle montre |
+|------|---------------|
+| [Analytics](analytics.md) | Graphiques et indicateurs sur le système, accessibles depuis la bannière de cette page. |
+| [Audit des accès](access-audit.md) | Qui a accédé à quoi et quand. |
+| [Gestion des tâches](task-management.md) | Tâches de fond planifiées et leurs heures d'exécution. |
+| [Synchronisation des données](data-synchronization.md) | Date de la dernière synchronisation des données de référence. |
+| [Paramètres de Fulltext Search](fulltext-search-settings.md) | Ce que DocBits indexe pour la recherche. |
 
 ## Bannière d’analyse
 
@@ -44,5 +54,5 @@ Sélectionnez l'icône de copie en bas à droite de **Détails du journal** pour
 |--------|-------------|
 | **Auto-refresh** | Activez cette option pour actualiser automatiquement l'affichage des journaux à intervalles réguliers. |
 | **Refresh Now** | Actualise manuellement les données des journaux. |
-| **Export JSON** | Exporte les journaux actuellement filtrés sous forme de fichier JSON. |
-| **Download Logs** | Télécharge l'ensemble des données de journal. |
+| **Export JSON** | Exporte les journaux actuellement filtrés sous forme de fichier JSON. Définissez d'abord les filtres pour n'exporter que ce dont vous avez besoin. |
+| **Download Logs** | Télécharge l'ensemble des données de journal, quels que soient les filtres. |

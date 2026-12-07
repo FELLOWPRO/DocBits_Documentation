@@ -1,46 +1,33 @@
-# Statistiques de connexion
+# Connexions (Activité et audit)
 
-## Tutoriel vidéo : entreprise, abonnement et audit
+L'onglet **Sign-ins** indique aux administrateurs quand les personnes se sont connectées à DocBits, comment elles se sont connectées et quelles tentatives ont échoué. Il remplace l'ancienne page Statistiques de connexion ; l'ancienne adresse `/settings/login-analytics` ouvre cet onglet.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/fr.mp4" %}
-Informations sur l'entreprise, formule d'abonnement et journaux d'audit dans DocBits
-{% endembed %}
+> **Accès :** ouvrez **Paramètres → Système et administration → Activité et audit** avec un compte administrateur et choisissez l'onglet **Sign-ins**. Pour la dernière connexion d'un utilisateur donné, la page [Utilisateurs](README.md) suffit.
 
-La vidéo présente les informations et les préférences de l'entreprise, la formule d'abonnement, l'activité de connexion et les journaux d'audit.
+## Rechercher des connexions
 
-Les **Statistiques de connexion** offrent aux administrateurs une vue en lecture seule, à l'échelle de toute l'organisation, indiquant *quand* et *à quelle fréquence* les utilisateurs se connectent à DocBits. Elles répondent à des questions telles que « les connexions sont-elles en hausse ? », « combien d'utilisateurs distincts ont été actifs ce mois-ci ? » et « quand surviennent les pics d'utilisation ? » — sans jamais exposer les identifiants ni les données personnelles d'un utilisateur en particulier.
+| Élément | Fonction |
+|---|---|
+| **Search** | Trouve les connexions d'une personne. Saisissez au moins deux caractères. |
+| **Period** | Limite la liste aux 7, 30 ou 90 derniers jours (par défaut : 30). Des périodes plus longues ne sont proposées que si l'environnement conserve un historique aussi long. |
+| **Result** | Affiche uniquement les connexions **Successful** ou uniquement les connexions **Failed** ; sans choix, les deux sont affichées. |
+| **Refresh** | Recharge la liste. |
 
-> **Accès :** ouvrez **Paramètres → Organisation et accès → Utilisateurs** et cliquez sur le bouton **Statistiques de connexion** dans le coin supérieur droit (`/settings/login-analytics`).
+## Graphique et synthèse
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-fr.png" alt="Vue d’ensemble de l’analyse des connexions."><figcaption><p>Vue d’ensemble de l’analyse des connexions.</p></figcaption></figure>
+Au-dessus du tableau, un graphique montre les connexions réussies et échouées sur la période sélectionnée, avec une phrase qui résume la période (nombre de connexions et de personnes distinctes). S'il existe des tentatives échouées, la phrase y renvoie afin que vous puissiez filtrer la liste d'un clic.
 
-## Plage de temps
+## Tableau
 
-Choisissez la période à analyser à l'aide du sélecteur situé en haut à droite : **7D**, **30D**, **90D**, **180D**, **Année** ou **Personnalisé** pour une plage de dates libre. Tous les éléments de la page — le graphique et les cartes de synthèse — sont recalculés en fonction de la période choisie.
+| Colonne | Signification |
+|---|---|
+| **User** | La personne qui s'est connectée. |
+| **When** | Date et heure de la tentative. |
+| **Method** | La manière dont la personne s'est connectée : mot de passe, SAML, Microsoft, Google ou autre. |
+| **Result** | **Successful** ou **Failed**. Les tentatives échouées répétées à la suite sont affichées comme une seule entrée avec leur nombre. |
+| **Reason** | Pour les tentatives échouées, la raison, par exemple un mot de passe erroné. |
+| **Browser · Device** | Le navigateur et le type d'appareil (ordinateur, tablette ou mobile). |
 
-La bannière **Informations sur les données** rappelle la fenêtre exacte affichée (par ex. *Affichage des données du 19.05.2026 au 18.06.2026*), de sorte que l'on sait toujours clairement à quelles dates correspondent les chiffres.
+User, When, Method et Result peuvent être triés en cliquant sur l'en-tête. Le tableau affiche 10, 25 ou 50 entrées par page.
 
-## Graphique d'activité de connexion
-
-Le graphique trace deux séries sur la période sélectionnée :
-
-| Série | Signification |
-|--------|-------------|
-| **Connexions totales** | Le nombre de connexions par jour, y compris les connexions répétées d'une même personne. |
-| **Utilisateurs uniques** | Le nombre d'utilisateurs *distincts* qui se sont connectés ce jour-là. |
-
-Survolez n'importe quel point pour lire la valeur exacte de ce jour. Les pics révèlent vos journées les plus chargées ; une courbe **Utilisateurs uniques** plate sous une courbe **Connexions totales** en dents de scie signifie que quelques personnes se sont connectées de nombreuses fois.
-
-## Cartes de synthèse
-
-Sous le graphique, trois cartes résument l'ensemble de la période sélectionnée :
-
-| Carte | Signification |
-|------|-------------|
-| **Connexions totales** | Toutes les connexions sur la période. |
-| **Utilisateurs uniques** | Les utilisateurs distincts qui se sont connectés au moins une fois. |
-| **Moy./jour** | Le nombre moyen de connexions par jour sur la période. |
-
-## Confidentialité
-
-Les Statistiques de connexion ne présentent que des chiffres **agrégés** — des décomptes et des tendances pour l'organisation dans son ensemble. Elles ne répertorient ni les utilisateurs individuels, ni les adresses e-mail, ni les adresses IP. Pour consulter ou modifier le compte d'une personne en particulier, utilisez plutôt la page [Utilisateurs](README.md).
+Les comptes et leurs droits se modifient sur la page [Utilisateurs](README.md). Pour savoir qui a créé, modifié ou supprimé des ressources, voir [Audit des accès](../../../log-settings/access-audit.md).

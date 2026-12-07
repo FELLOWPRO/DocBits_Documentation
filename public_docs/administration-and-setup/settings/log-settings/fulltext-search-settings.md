@@ -6,13 +6,13 @@ Les Paramètres de Fulltext Search déterminent ce que DocBits indexe et la mani
 
 ## Prérequis
 
-Le module Recherche Plein Texte doit être activé dans **Settings → Module → Dashboards & Analytics → Full text search**. Si le module n'est pas activé, la boîte de dialogue propose trois actions :
+Le module Recherche Plein Texte doit être activé dans **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. Si le module n'est pas activé, la boîte de dialogue propose trois actions :
 
 * **Help (?)** — Ouvrir la documentation de Fulltext Search dans un nouvel onglet avant de modifier un paramètre.
 * **Go to Modules** — Ouvrir les paramètres du module Dashboards & Analytics pour vérifier la configuration.
 * **Enable Now** — Ouvrir la boîte de dialogue d'abonnement. Vérifiez et confirmez cette boîte de dialogue avant l'activation du module ; un clic sur ce seul bouton ne l'active pas.
 
-La page de paramètres elle-même devient disponible une fois le module actif.
+La page de paramètres elle-même devient disponible une fois le module actif. Vous la trouvez sous **Settings → System & Administration**, sous le nom **Fulltext Search Settings**, en dessous de **System Licenses**.
 
 ## Disposition de la page
 
@@ -27,7 +27,7 @@ L'onglet Documents couvre tout ce qui concerne l'indexation des documents trait�
 * **Reindex actions**. Lancer une réindexation complète ou incrémentale. Pendant le déroulement d'une réindexation, vous voyez la progression en direct (documents par minute, temps restant estimé), l'état actuel du flux et la dernière défaillance (le cas échéant).
 * **Sync diagnostics**. Diagnostics à la demande pour les cas où l'index semble désynchronisé du magasin de documents sous-jacent.
 
-<mark>La réindexation n'est pas destructive — la recherche existante continue de fonctionner pendant la reconstruction du nouvel index.</mark>
+La réindexation n'est pas destructive : la recherche existante continue de fonctionner pendant la reconstruction du nouvel index.
 
 ### Onglet ERP
 

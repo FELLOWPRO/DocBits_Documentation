@@ -34,7 +34,7 @@ Les champs dynamiques sont remplacés par les données du document lors de l'env
 
 ## **Envoi d'un e-mail de test**
 
-Cliquez sur **Send Test** dans l'éditeur, saisissez une adresse dans **Receiver Email**, puis cliquez sur **Send**. DocBits envoie un aperçu du modèle afin que vous puissiez vérifier la mise en page et contrôler que les champs dynamiques sont correctement résolus avant d'enregistrer.
+Cliquez sur **Send Test** dans l'éditeur, saisissez une adresse dans **Receiver Email**, puis cliquez sur **Send**. DocBits envoie un aperçu du modèle afin que vous puissiez vérifier la mise en page et contrôler que les champs dynamiques sont correctement résolus avant de l'envoyer aux destinataires.
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-fr.png" alt="Boîte de dialogue Send Test"><figcaption><p>La boîte de dialogue Send Test</p></figcaption></figure>
 

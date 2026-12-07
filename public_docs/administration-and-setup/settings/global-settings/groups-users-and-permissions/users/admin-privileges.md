@@ -1,16 +1,10 @@
-# Privilèges d'administration
+# Rôles Admin et System Admin
 
-Le rôle d'un administrateur est essentiel pour gérer les systèmes informatiques, les réseaux et les plateformes numériques au sein d'une organisation. Un administrateur dispose de permissions et de responsabilités étendues qui lui permettent de contrôler différents aspects de l'infrastructure technique et de garantir qu'elle fonctionne de manière efficace et sécurisée. Voici quelques-unes des principales responsabilités d'un administrateur :
+DocBits propose deux rôles d'administrateur, définis par utilisateur sur la page [Utilisateurs](README.md) (**Paramètres → Organisation et accès → Utilisateurs**) : **Admin** et **System Admin**. Cette page explique la différence afin que vous attribuiez le bon rôle au bon compte.
 
-* **Gestion des utilisateurs :** les administrateurs gèrent les comptes utilisateurs, les droits d'accès et les permissions. Ils créent de nouveaux comptes utilisateurs, leur attribuent les permissions nécessaires et gèrent le contrôle d'accès afin de garantir que seuls les utilisateurs autorisés peuvent accéder à certaines ressources.
-* **Sécurité :** les administrateurs sont responsables de la sécurité des systèmes informatiques afin de les protéger contre la perte de données et les accès non autorisés.
-* **Dépannage et assistance :** l'administrateur est souvent le premier interlocuteur en cas de problème technique. Il aide les utilisateurs à diagnostiquer et à résoudre les problèmes et veille au bon fonctionnement du système.
+## Admin et System Admin
 
-Au-delà de ces responsabilités, les administrateurs sont également chargés de gérer des paramètres sensibles et de s'assurer que les systèmes respectent les exigences de conformité et les meilleures pratiques en matière de sécurité de l'information. Cela comprend la gestion des données sensibles, la configuration des contrôles d'accès et des permissions, ainsi que la surveillance et l'analyse des journaux système afin d'identifier et de traiter les risques de sécurité potentiels.
-
-## Administrateur et administrateur système
-
-DocBits propose deux rôles d'administrateur : **Admin** et **System Admin**. Leurs noms se ressemblent, mais ils remplissent des fonctions différentes. Voici l'essentiel, en quelques mots.
+Les noms se ressemblent, mais ils remplissent des fonctions différentes.
 
 ### Admin — une personne qui gère votre organisation
 
@@ -32,7 +26,7 @@ Un System Admin se distingue de trois manières :
 
 * **C'est toujours aussi un Admin.** Choisir System Admin accorde automatiquement à ce compte l'ensemble des droits d'Admin.
 * **Il n'y en a qu'un seul par organisation.** Une fois qu'un System Admin existe, vous ne pouvez désigner aucun autre utilisateur comme System Admin.
-* **Il se définit uniquement à la création de l'utilisateur.** Vous le décidez au moment où vous ajoutez l'utilisateur. Il **ne peut pas être activé ni désactivé par la suite**.
+* **Vous pouvez le définir à la création de l'utilisateur ou plus tard.** Cochez **System Admin** dans la boîte de dialogue **Add User** ou **Edit User**. Si l'organisation a déjà un System Admin, DocBits refuse un second ; décochez d'abord la case sur le System Admin actuel. Vous ne pouvez pas modifier le statut de System Admin de votre propre compte.
 
 > **Recommandation :** créez un compte dédié à cet usage — par exemple `system@your-company.com` — et désignez-le comme System Admin. Ainsi, toute action effectuée automatiquement par DocBits apparaît clairement comme celle du **System Admin** dans vos journaux et l'historique de vos documents, séparément de vos utilisateurs réels.
 
@@ -42,19 +36,13 @@ Un System Admin se distingue de trois manières :
 |---|---|---|
 | Accès complet à la gestion de l'organisation | Oui | Oui |
 | Nombre possible | Autant que nécessaire | Un seul |
-| Modifiable après la création de l'utilisateur | Oui, à tout moment | Non, défini uniquement à la création |
+| Modifiable après la création de l'utilisateur | Oui, à tout moment | Oui, dans la boîte de dialogue Edit User (pas pour votre propre compte) |
 | Utilisé pour les actions automatiques, en arrière-plan | Non | Oui |
 | Dispose toujours des droits d'Admin | — | Oui |
 
-## Meilleures pratiques de sécurité
+## Recommandations
 
-La sécurité est un aspect essentiel de toute organisation, en particulier lorsqu'il s'agit de gérer les comptes utilisateurs et les droits d'accès. Voici quelques meilleures pratiques pour maintenir un protocole de gestion des utilisateurs sécurisé :
-
-* **Mises à jour régulières des mots de passe :** encouragez les utilisateurs à mettre à jour régulièrement leurs mots de passe pour préserver la sécurité de leurs comptes. Établissez des règles de complexité des mots de passe et exigez l'utilisation de mots de passe forts combinant lettres, chiffres et caractères spéciaux.
-* **Surveiller les actions des administrateurs :** mettez en place des mécanismes pour surveiller les activités des administrateurs afin de détecter toute activité suspecte ou inhabituelle. Enregistrez toutes les actions des administrateurs, y compris l'accès à des données ou des paramètres sensibles, pour garantir la responsabilité et identifier les éventuelles failles de sécurité.
-* **Limiter le nombre d'administrateurs :** réduisez au minimum le nombre d'administrateurs et n'accordez de privilèges administratifs qu'à ceux qui en ont réellement besoin. En limitant le nombre d'administrateurs, vous réduisez le risque de failles de sécurité et facilitez la gestion et la surveillance des comptes utilisateurs.
-* **Authentification à deux facteurs (2FA) :** mettez en place une authentification à deux facteurs pour les comptes administrateurs afin de renforcer encore la sécurité. Cela ajoute une étape de sécurité supplémentaire qui garantit que, même en cas de compromission d'un mot de passe, un attaquant ne puisse pas obtenir d'accès non autorisé au compte.
-* **Audits de sécurité réguliers :** réalisez des contrôles et des audits de sécurité réguliers afin d'identifier et de corriger les failles ou les vulnérabilités potentielles. Vérifiez les droits d'accès et les permissions des comptes utilisateurs pour vous assurer qu'ils correspondent aux exigences actuelles et aux meilleures pratiques.
-* **Formation et sensibilisation :** formez régulièrement les employés et les administrateurs aux meilleures pratiques de sécurité et sensibilisez-les aux attaques de phishing et autres menaces informatiques. Faites-leur prendre conscience de l'importance de la sécurité et encouragez-les à signaler toute activité suspecte.
-
-En appliquant ces meilleures pratiques, les organisations peuvent renforcer la sécurité de leur protocole de gestion des utilisateurs et réduire le risque de failles de sécurité et de perte de données. Il est important de considérer la sécurité comme un processus continu et de procéder à des mises à jour et des ajustements réguliers afin de suivre l'évolution constante des menaces et des exigences de sécurité.
+* **Gardez un petit nombre d'Admins.** N'accordez les droits d'Admin qu'aux personnes qui gèrent réellement l'organisation. Les Admins peuvent ouvrir tous les paramètres ; chaque Admin supplémentaire représente donc un risque supplémentaire. Contrôlez de temps en temps la colonne **Administrateur** de la page Utilisateurs.
+* **Protégez les comptes Admin avec un second facteur.** Utilisez l'[authentification à deux facteurs](../../company-information/two-factor-authentication.md) afin qu'un mot de passe volé ne suffise pas.
+* **Utilisez un compte System Admin dédié** (par exemple `system@your-company.com`) et ne l'utilisez pas pour le travail quotidien.
+* **Contrôlez ce que les Admins ont fait.** L'[Audit des accès](../../../log-settings/access-audit.md) enregistre les actions de création, de modification et de suppression dans votre organisation ; l'onglet **Sign-ins** de [Activité et audit](login-analytics.md) indique quand les personnes se sont connectées et quelles tentatives ont échoué.

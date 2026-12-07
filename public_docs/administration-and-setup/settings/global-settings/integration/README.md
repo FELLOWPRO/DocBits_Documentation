@@ -1,60 +1,23 @@
 # Intégration et SSO
 
-<figure><img src="../../../../.gitbook/assets/prior-t010-fr.png" alt="Configuration de l’intégration et des fournisseurs SSO."><figcaption><p>Configuration de l’intégration et des fournisseurs SSO.</p></figcaption></figure>
+La page **Integration & SSO** permet aux administrateurs de laisser d'autres systèmes et des fournisseurs d'identité se connecter à DocBits : les **clés API** donnent à des scripts, à votre ERP ou à des applications partenaires un accès sans qu'un utilisateur se connecte, et l'**authentification unique (SSO)** permet à vos utilisateurs de se connecter avec l'identifiant de l'entreprise. Ouvrez-la sous **Paramètres → Système et administration → Integration & SSO**.
 
-La page Integration & SSO permet de gérer les clés d'API pour l'accès programmatique, les identifiants d'organisation et la configuration de l'authentification unique (SSO).
+<figure><img src="../../../../.gitbook/assets/prior-t010-fr.png" alt="Page Integration et SSO avec les sections Clé API, ID, Paramètres du fournisseur de services SSO et Paramètres du fournisseur de services d'identité"><figcaption><p>La page Integration & SSO.</p></figcaption></figure>
 
-## Clé API
-
-Gérez les clés d'API utilisées pour l'accès programmatique à DocBits.
-
-| Colonne | Description |
-|--------|-------------|
-| **Clé** | La valeur masquée de la clé d'API. Cliquez sur l'icône de copie pour copier la clé complète. |
-| **Nom** | Un nom descriptif pour la clé. |
-| **Expire** | Date d'expiration (ou « Never »). |
-| **Dernière utilisation** | Date de dernière utilisation de la clé. |
-| **Statut** | Active ou Inactive. |
-| **Actes** | Menu à trois points pour révoquer ou supprimer. |
-
-Cliquez sur **+ Create API Key** pour générer une nouvelle clé.
+| Section de la page | À quoi elle sert | Détails |
+|---|---|---|
+| **Clé API** | Créer, nommer, modifier, révoquer et supprimer les clés que d'autres systèmes utilisent pour appeler l'API DocBits | [Gestion des clés API](api-key-management.md), [Appels API et Exemples](api-calls-and-examples.md) |
+| **ID** | Affiche votre **Org ID** et le **Sub Org ID** de la sous-organisation dans laquelle vous travaillez. Vous en avez besoin pour contacter le support ou lorsqu'une intégration demande votre organisation | ci-dessous |
+| **Paramètres du fournisseur de services SSO** | Les valeurs DocBits (Entity ID, SSO Url, SLO Url, certificat, métadonnées) que vous remettez à votre fournisseur d'identité. Visible par les administrateurs | [Configuration de l'authentification unique (SSO)](configuring-single-sign-on-sso/README.md) |
+| **Paramètres du fournisseur de services d'identité** | L'endroit où vous saisissez le Tenant ID et téléversez le fichier XML de métadonnées de votre fournisseur d'identité. Visible par les administrateurs | [Configuration du fournisseur de services d'identité](identity-service-provider-configuration.md) |
 
 ## ID
 
-Affiche les identifiants de votre organisation :
-
 | Champ | Description |
 |-------|-------------|
-| **ID de l'organe** | L'identifiant unique de votre organisation. |
-| **ID de l'organe secondaire** | L'identifiant de la sous-organisation actuellement sélectionnée. |
+| **Org ID** | L'identifiant unique de votre organisation. |
+| **Sub Org ID** | L'identifiant de la sous-organisation actuellement sélectionnée. Il change lorsque vous changez de sous-organisation. |
 
-## Paramètres du fournisseur de services SSO
+## Planifier une intégration
 
-Valeurs de configuration SSO de DocBits nécessaires pour configurer votre fournisseur d'identité (Identity Provider) :
-
-| Champ | Description |
-|-------|-------------|
-| **ID d'entité** | L'URL des métadonnées SAML de DocBits. |
-| **SLO URL** | URL de déconnexion unique (Single Logout). |
-| **SSO URL** | URL de l'Assertion Consumer Service. |
-
-Vous pouvez également utiliser **Télécharger le certificat** et **Télécharger les métadonnées** pour la configuration de votre IdP.
-
-## Paramètres du fournisseur de services d’identité
-
-Configurez votre fournisseur d'identité (IdP) externe :
-
-| Champ | Description |
-|-------|-------------|
-| **Identifiant du locataire** | L'identifiant de tenant de votre IdP. |
-| **Téléverser un fichier** | Téléversez le fichier XML de métadonnées de votre IdP. |
-
-Cliquez sur **Configurer** pour enregistrer vos paramètres IdP.
-
-* **Efficacité accrue :** L'intégration avec d'autres outils et services peut simplifier les flux de travail et accroître l'efficacité. Par exemple, des documents peuvent être échangés automatiquement entre DocBits et un système CRM, ce qui réduit la saisie manuelle et augmente la productivité
-* **Cohérence des données :** L'intégration permet d'échanger des données sans rupture entre différents systèmes, ce qui améliore la cohérence et l'exactitude des données. Cela évite les incohérences ou les saisies en double qui pourraient entraîner des erreurs.
-* **Mises à jour en temps réel** : L'intégration permet des mises à jour en temps réel entre différentes plateformes, de sorte que les utilisateurs disposent toujours des informations les plus récentes. C'est particulièrement important pour les processus métier critiques qui nécessitent des informations en temps réel.
-* **Automatisation des tâches :** L'intégration permet d'automatiser les tâches de routine, ce qui fait gagner du temps et des ressources. Par exemple, des notifications peuvent être déclenchées automatiquement lorsqu'un événement donné se produit dans un autre système, sans intervention manuelle.
-* **Meilleure expérience utilisateur :** Une intégration bien configurée garantit une expérience utilisateur fluide, car les utilisateurs n'ont pas à passer d'un système à l'autre pour accéder aux informations pertinentes. Cela améliore la satisfaction des utilisateurs et contribue à l'efficacité.
-
-Pour configurer correctement les paramètres d'intégration, il est important de comprendre les exigences de l'organisation et de veiller à ce que l'intégration s'insère de manière fluide dans les flux de travail et processus existants. Cela exige une planification, une configuration et une surveillance rigoureuses de l'intégration afin de garantir son bon fonctionnement et la valeur attendue.
+Avant de configurer une intégration, déterminez quels systèmes doivent échanger des données et quels flux de travail vous souhaitez automatiser. Utilisez une clé API par système, afin de pouvoir en désactiver une sans perturber les autres. Voir [Résolution des problèmes courants](troubleshooting-common-issues.md).

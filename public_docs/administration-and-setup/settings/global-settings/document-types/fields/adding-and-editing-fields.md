@@ -1,6 +1,6 @@
 # Adding and Editing Fields
 
-Add a field when a document type needs a value that DocBits does not extract by default, for example a customer-specific reference or a charge. A new field appears in the field list of the document type, where you set its properties.
+Add a field when a document type needs a value that DocBits does not extract by default, for example a customer-specific reference or a charge. A new field appears in the field list of the document type, where you set its properties. The field is created as soon as you save the dialog.
 
 ## Add a field
 
@@ -12,14 +12,16 @@ Add a field when a document type needs a value that DocBits does not extract by 
 
 | Entry | Meaning |
 | --- | --- |
-| **Name** | Technical name of the field. It must be unique, must not contain spaces and must not start with a number or special character. **It cannot be changed after the field is created.** |
+| **Name** | Technical name of the field. It must start with a letter and may contain only letters, digits and underscores (no spaces or other special characters), at most 64 characters, and it must be unique. **It cannot be changed after the field is created.** |
 | **Title** | The name users see in the interface. |
 | **Select field type** | The data type, for example String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown or Group dropdown. **It cannot be changed after the field is created.** |
-| **Select List of Values** | Only for the type **Dropdown**: the list that provides the choices. |
-| **Barcode** and **Bar code pattern** | Only for the type **Barcode**: the barcode type and the pattern to read. |
-| **Enable charges element** | Optional. Maps the field to a costing element so the amount is passed on as a charge. See [New Fields with Charges](new-fields-with-charges.md). |
+| **Select List of Values** | Required for the type **Dropdown**: the list that provides the choices. |
+| **Barcode** and **Barcode Pattern** | For the type **Barcode**: the barcode type and the pattern to read. The pattern is required. |
+| **Enable charges element** | Optional. Maps the field to a costing element so the amount is passed on as a charge. When ticked, **Please select costing mapping** is required. See [New Fields with Charges](new-fields-with-charges.md). |
 
-4. Click **Save**, then **Save Settings** on the page. **Back** closes the dialog without creating the field.
+The types **User dropdown** and **Group dropdown** are stored as text fields that offer users or user groups for selection.
+
+4. Click **Save**. The field is created immediately and appears in its group; you do not need **Save Settings** for the creation itself. **Back** closes the dialog without creating the field. If the field cannot be created, the dialog reports that the field name already exists; check the name rules above.
 
 ## Set the properties of a field
 
@@ -27,4 +29,10 @@ The properties of a field, such as **Required**, **Read Only**, **Hidden**, **Fo
 
 ## Edit a field
 
-Click the name of a field in the list to open its **Document field details**. The name and the data type of an existing field cannot be changed. If a field has the wrong name or type, create a new field and stop using the old one. Changes to the row controls apply only after **Save Settings**. More about the field list, groups and search is in [Fields](README.md).
+There is no edit dialog for an existing field. The name users see is an input field in the **Fields** cell of the row; change it there and click **Save Settings**. The technical name and the data type cannot be changed. If a field has the wrong name or type, create a new field and stop using the old one; fields you created yourself can be deleted with the trash icon in the row after you confirm **Are you sure?** (default fields are locked). Check layouts and rules that use a field before you delete it.
+
+## Groups
+
+**Create new group** in the page header asks for a **Name** (no spaces) and a **Title** and creates the group immediately. A group you created can be deleted with the trash icon in its header; default groups cannot. To move fields between groups, tick them in the first column and choose **Reassign Field Group**.
+
+More about the field list and search is in [Fields](README.md).

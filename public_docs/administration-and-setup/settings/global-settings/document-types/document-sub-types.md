@@ -29,7 +29,7 @@ Each row offers the following actions:
 * **Layout Builder** — open the layout of this sub type and change how the fields are arranged.
 * **Scripts** — attach or edit the scripts that run when a document of this sub type is processed.
 * **Copy** — duplicate the sub type as the starting point for a new one.
-* **Edit** — change the name or title of the sub type.
+* **Edit** — change the **Title** of the sub type. The **Name** is shown but cannot be changed.
 * **Delete** — remove the sub type when it is no longer needed.
 
 ## Add a sub type
@@ -37,7 +37,7 @@ Each row offers the following actions:
 Create a sub type only when the variation needs its own fields, layout or scripts. If the differences are small, one document type is simpler to maintain. Use clear, consistent names so that other administrators can tell the sub types apart.
 
 1. Select **New** above the table.
-2. Enter a **Name**. It may contain letters and underscores only.
+2. Enter a **Name**. It may contain letters, digits, hyphens and underscores, and DocBits stores it in upper case. It must be unique within the document type and cannot be changed later.
 3. Enter a **Title** for the sub type. Both fields are required.
 4. Select **Save** to create the sub type, or **Cancel** to leave without creating it.
 

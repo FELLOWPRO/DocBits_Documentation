@@ -1,21 +1,31 @@
 # Historia zatwierdzeń
 
-**Historia zatwierdzeń** pozwala użytkownikom przejrzeć decyzje w przepływie zatwierdzania dokumentu. Poprzednia wersja tej strony wskazywała stary **Ustawienia ogólne** i pokazywała trzy obrazy ze starszego interfejsu bez wyjaśnienia elementów sterujących. Użyj bieżących ustawień typu dokumentu, aby włączyć opcję, a następnie sprawdź wynik za pomocą próbnego zatwierdzenia we własnej organizacji.
+**Historia zatwierdzeń** pokazuje, jak dokument przeszedł przez [proces zatwierdzania](README.md): kto go zatwierdził lub odrzucił, kiedy i z jaką notatką. Odpowiada na pytanie audytowe „kto zwolnił ten dokument?” bezpośrednio w dokumencie, bez przeszukiwania logów.
 
-## Włączanie opcji dla typu dokumentu
+## Co widzą użytkownicy
 
-1. Z kontem administratora otwórz **Ustawienia → Typy Dokumentów**. Znajdź typ dokumentu, na przykład **Faktura**, i wybierz jego **ikonę koła zębatego**, aby otworzyć **Więcej Ustawień**. Linki **Układy** i **Pola** na karcie prowadzą do innych edytorów.
+Przy włączonej opcji ekran zatwierdzania i walidacja pól oferują historię zatwierdzeń dokumentu. To oś czasu z jednym wpisem na decyzję:
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-pl-20261009.png" alt="Polska strona Typy Dokumentów w DocBits z kartą Faktura i ikoną koła zębatego dla Więcej Ustawień"><figcaption><p>Otwórz **Więcej Ustawień** w typie dokumentu, którego przepływ zatwierdzania chcesz przejrzeć.</p></figcaption></figure>
+* imię i nazwisko recenzenta wraz z grupą, do której przypisano dokument,
+* data i godzina decyzji,
+* etykieta **Approved** lub **Rejected** (odrzucenia są pokazane na czerwono),
+* notatka wpisana przez recenzenta, jeśli jest.
 
-2. Rozwiń **Zatwierdzenie i odrzucenie** i znajdź **Historia zatwierdzeń**. Ten przełącznik jest niezależny od **Zatwierdź przed eksportem**, **Drugie zatwierdzenie** i **Pieczęć zatwierdzenia**. Polski zrzut ekranu przedstawia typ dokumentu **Faktura** z wymyślonymi danymi przykładowymi. Żadne ustawienie nie zostało zmienione na potrzeby tego przewodnika.
+Przy procesie z więcej niż jednym zatwierdzającym wpisy pokazują kolejność decyzji. Dokument bez żadnej decyzji pokazuje **No approval history available**.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-pl-20261009.png" alt="Polska strona Więcej Ustawień dla typu dokumentu Faktura z rozwiniętą sekcją Zatwierdzenie i odrzucenie oraz włączonym przełącznikiem Historia zatwierdzeń"><figcaption><p>Sprawdź przełącznik **Historia zatwierdzeń** dla wybranego typu dokumentu.</p></figcaption></figure>
+## Włącz historię
 
-3. Włącz **Historię zatwierdzeń** dopiero po potwierdzeniu zamierzonego przepływu zatwierdzania i ustaleniu, kto może widzieć jego decyzje. Zapisz poprzednie ustawienie, aby móc porównać z nim wynik testu.
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
+2. Na karcie typu dokumentu, na przykład **Faktura**, wybierz **ikonę zębatki**, aby otworzyć **Więcej ustawień**.
 
-## Sprawdzenie za pomocą dokumentu testowego
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-pl-20261009.png" alt="Strona Typy dokumentów z kartą Faktura i ikoną zębatki dla Więcej ustawień"><figcaption><p>Otwórz Więcej ustawień typu dokumentu, którego proces zatwierdzania chcesz sprawdzić.</p></figcaption></figure>
 
-Użyj dokumentu testowego skonfigurowanego typu, który rzeczywiście trafi do przepływu zatwierdzania. Poproś upoważnionego użytkownika testowego o jego zatwierdzenie lub odrzucenie, a następnie otwórz widok zatwierdzania tego dokumentu i przejrzyj dostępną historię. Porównaj decyzję, użytkownika, czas oraz wpisany komentarz z wykonaną czynnością. W przepływie z więcej niż jednym zatwierdzającym sprawdź kolejność po każdej decyzji. Jeśli historia nie jest widoczna, sprawdź typ dokumentu, stan przepływu, przełącznik i uprawnienia do wyświetlania, zanim uznasz to za błąd dokumentacji lub produktu.
+3. Rozwiń **Zatwierdzenie i odrzucenie** i włącz **Historia zatwierdzeń**. Przełącznik jest niezależny od **Zatwierdź przed eksportem**, **Drugie zatwierdzenie** i **Pieczęć zatwierdzenia**, więc możesz pokazywać historię bez pieczęci i odwrotnie.
 
-Kolory i nawigacja w lewym górnym rogu starych zrzutów ekranu nie są przedstawiane jako bieżące zachowanie, ponieważ w środowisku testowym nie było dostępnego zatwierdzonego ani odrzuconego dokumentu. Dwa nowe obrazy weryfikują wyłącznie bieżącą ścieżkę ustawień i przełącznik; widok historii nadal wymaga dokumentu testowego z aktywnością zatwierdzania.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-pl-20261009.png" alt="Karta Zatwierdzenie i odrzucenie z przełącznikiem Historia zatwierdzeń obok pozostałych opcji zatwierdzania"><figcaption><p>Przełącznik Historia zatwierdzeń na karcie Zatwierdzenie i odrzucenie (tutaj wyłączony).</p></figcaption></figure>
+
+Ustawienie dotyczy jednego typu dokumentu. Zanim je włączysz, zdecyduj, kto może widzieć decyzje, ponieważ historia jest widoczna dla użytkowników, którzy mogą otworzyć widok zatwierdzania dokumentu.
+
+## Sprawdź wynik
+
+Zatwierdź lub odrzuć dokument testowy tego typu, otwórz jego widok zatwierdzania i porównaj historię z tym, co zrobiłeś: recenzent, czas i notatka. Jeśli historia nie jest widoczna, sprawdź typ dokumentu, stan procesu, przełącznik i uprawnienia do wyświetlania.

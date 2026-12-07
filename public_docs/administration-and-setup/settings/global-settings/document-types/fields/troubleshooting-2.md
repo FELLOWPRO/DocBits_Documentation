@@ -1,28 +1,16 @@
 # Rozwiązywanie problemów
 
-## Naprawianie typowych problemów
+Typowe problemy z polami i sposób znalezienia stojącego za nimi ustawienia. Wszystkie ustawienia znajdują się na stronie **Ustawienia pola**: **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, a następnie **Pola** na karcie typu dokumentu.
 
-Oto porady dotyczące rozwiązywania typowych problemów w systemie przetwarzania dokumentów, w tym nieprawidłowego przechwytywania danych przez pola, błędów OCR i problemów z regułami walidacji:
+| Objaw | Co sprawdzić |
+| --- | --- |
+| Pole pozostaje puste po ekstrakcji | W wierszu pola sprawdź **Użyj sztucznej inteligencji**. **Nie** oznacza, że ekstrakcja AI nie wypełnia pola; **Domyślne** zachowuje wbudowane zachowanie pola. |
+| Dokumentu nie można zwalidować, a pole jest oznaczone jako wymagane | Pole jest **Wymagany** i nie ma wartości. Wypełnij pole lub wyłącz **Wymagany** dla typu dokumentu, jeśli wartość nie zawsze występuje. |
+| Pole pokazuje „wymaga walidacji” | **Wymuszenie walidacji** jest włączone dla pola. Użytkownik musi potwierdzić wartość na ekranie walidacji. Wyłącz je tylko wtedy, gdy wartość nie wymaga ręcznej kontroli. |
+| Pole pokazuje komunikat o niskiej pewności lub niskim wyniku dopasowania | Pewność rozpoznania jest poniżej progu **OCR** lub dopasowanie jest poniżej progu **Wynik dopasowania** pola (albo domyślnych suwaków u góry). Sprawdź wartość; obniż próg tylko wtedy, gdy ostrzeżenia nie są przydatne. |
+| Pola nie można edytować | Dla pola włączone jest **Tylko do czytania**. |
+| Pole nie jest wyświetlane | Dla pola włączone jest **Ukryty**. Włączenie Ukryty wyłącza też Wymagany i Wymuszenie walidacji. |
+| Zmiana nie ma efektu | Nie kliknięto **Zapisz ustawienia** albo zmieniono inny typ dokumentu. Ustawienia są zapisywane dla każdego typu dokumentu. |
+| Wiele pól zmieniło się naraz | Pole wyboru w nagłówku kolumny włącza lub wyłącza tę kolumnę dla wszystkich pól typu dokumentu. Przejrzyj wiersze przed zapisem lub pamiętaj, że **Przywróć ustawienia domyślne** resetuje wszystkie ustawienia pól typu dokumentu natychmiast, bez potwierdzenia. Suwaki OCR i Wyniku dopasowania nadpisują wartość każdego wiersza. |
 
-### Pola nie przechwytują poprawnie danych:
-
-* Sprawdź konfigurację danego pola, aby upewnić się, że używany jest prawidłowy typ pola i że wszystkie wymagane właściwości są ustawione poprawnie.
-* Upewnij się, że użytkownicy mają prawidłowe instrukcje dotyczące poprawnego wprowadzania danych do pola i w razie potrzeby przeprowadź szkolenie lub przekaż wytyczne.
-* Jeśli problem nadal występuje, przeprowadź testy, aby sprawdzić, czy problem ma charakter systemowy, czy występuje tylko przy określonych danych wejściowych. Może to pomóc w dokładniejszym określeniu przyczyny problemu.
-
-### Błędy OCR:
-
-* Sprawdź jakość zeskanowanych dokumentów, w tym czytelność tekstu oraz wszelkie zniekształcenia lub rozmycia.
-* Dostosuj ustawienia OCR, w tym język, algorytm rozpoznawania tekstu i inne parametry, aby poprawić dokładność. Przeprowadź podgląd OCR lub przebiegi testowe, aby sprawdzić wydajność systemu OCR i zidentyfikować potencjalne źródła błędów.&#x20;
-* Jeśli błędy OCR nadal występują, możesz rozważyć wdrożenie zaawansowanego systemu OCR lub skorzystanie z zewnętrznych usług OCR.
-
-### Problemy z regułami walidacji:
-
-* Przejrzyj konfigurację reguł walidacji, aby upewnić się, że są one prawidłowo skonfigurowane i spełniają pożądane kryteria.
-* Upewnij się, że reguły walidacji nie są zbyt restrykcyjne i że starannie uwzględniają rzeczywiste dane.
-* Przeprowadź testy, aby upewnić się, że reguły walidacji działają zgodnie z oczekiwaniami i sprawdź, czy odpowiednio reagują na nieoczekiwane dane lub przypadki brzegowe.
-* Przekaż użytkownikom wskazówki i komunikaty o błędach, aby ostrzegać ich o wszelkich błędach walidacji i pomagać im w wprowadzaniu poprawnych danych.
-
-
-
-Systematycznie analizując i rozwiązując te typowe problemy, możesz poprawić wydajność i dokładność swojego systemu przetwarzania dokumentów oraz zapewnić jego płynne i wydajne działanie.
+Znaczenie każdej kolumny opisano w [Pola](README.md) i [Ustawianie walidacji i wyniku dopasowania](setting-validation-and-match-score.md).

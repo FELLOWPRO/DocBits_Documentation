@@ -1,29 +1,32 @@
 # Testowanie modelu
 
-## Oceń na podstawie niezależnych dokumentów testowych
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-pl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-pl-light-20261029.png" alt="Diagram testowania: prześlij niezależny dokument testowy i odczytaj wynik"></picture><figcaption><p>Oceń na podstawie niezależnych dokumentów testowych</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-pl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-pl-light-20261029.png" alt="Oceń na podstawie niezależnych dokumentów testowych"></picture><figcaption><p>Oceń na podstawie niezależnych dokumentów testowych</p></figcaption></figure>
+**Test klasyfikacji** sprawdza, jaki typ dokumentu i jakie pochodzenie DocBits przypisuje dokumentowi. Używaj go po każdym treningu, aby zobaczyć, czy model poprawnie rozpoznaje Twoje dokumenty.
 
-Dane treningowe i dokumenty testowe służą różnym celom. W przypadku niezależnych dokumentów testowych zdefiniuj oczekiwane typy dokumentów i wartości pól, a następnie porównaj je z przewidywaniami. Zapisz wersję modelu, próbkę, rozbieżności i awarie techniczne. Wprowadź ukierunkowane ulepszenia i powtórz test, stosując ten sam protokół oceny. Przedstawione wartości stanowią przykład, a nie pomiar dokładności.
+Testuj na dokumentach, które **nie** były użyte do treningu, w przeciwnym razie wynik niewiele mówi o nowych dokumentach.
 
+## Uruchom test
 
-Test powinien oceniać wyniki na reprezentatywnych dokumentach, których nie użyto do treningu. Przygotuj oczekiwane odpowiedzi dla każdego dokumentu: typ dokumentu, a przy ocenie ekstrakcji także wartości pól.
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Szkolenie modelowe** na karcie typu dokumentu, który chcesz przetestować.
+2. Kliknij **Test klasyfikacji**.
+3. Przeciągnij jeden plik PDF do okna lub wybierz go za pomocą pola przesyłania.
+4. Poczekaj na wynik.
 
-## Wykonanie testu
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-pl.png" alt="Strona Train Model z przyciskami Import, Trenuj model i Test klasyfikacji nad listą dokumentów treningowych"><figcaption><p>Przycisk Test klasyfikacji znajduje się obok Trenuj model.</p></figcaption></figure>
 
-1. Otwórz trenowanie modelu dla ocenianego typu dokumentu.
-2. Wybierz test klasyfikacji, jeśli jest dostępny w swojej wersji.
-3. Wybierz próbę i uruchom ocenę przy użyciu dostępnych opcji.
-4. Poczekaj na zakończenie i zapisz wyniki oraz błędy. Błąd techniczny lub nieukończony test nie oznacza poprawnej klasyfikacji.
+## Odczytaj wynik
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-pl.png" alt="Import, trenowanie modelu i test klasyfikacji. W przedstawionej wersji przycisk testu klasyfikacji ma błędny podpis „Klasyfikacja testów”. Nie uruchomiono treningu ani testu."><figcaption><p>Import, trenowanie modelu i test klasyfikacji. W przedstawionej wersji przycisk testu klasyfikacji ma błędny podpis „Klasyfikacja testów”. Nie uruchomiono treningu ani testu.</p></figcaption></figure>
+| Wynik | Znaczenie |
+| --- | --- |
+| **Status** | **Success**, jeśli znaleziony typ dokumentu jest równy testowanemu typowi dokumentu, w przeciwnym razie **Failed**. |
+| **Doc Type** i **Doc Type Score** | Typ dokumentu znaleziony przez DocBits i pewność tego wyniku w procentach. Wyświetlane tylko dla **Success**. |
+| **Doc Locale** i **Doc Locale Score** | Pochodzenie (kraj lub język) znalezione przez DocBits i pewność tego wyniku w procentach. Wyświetlane tylko dla **Success**. |
 
-## Interpretacja wyników
+Dla **Failed** DocBits pokazuje tylko plakietkę. Nie pokazuje, jaki typ dokumentu został znaleziony, ani żadnych ocen. Test używa bieżącej klasyfikacji Twojej organizacji, w tym jej reguł klasyfikacji, a nie tylko wytrenowanego modelu.
 
-Porównaj przewidywania z oczekiwanymi odpowiedziami i przeanalizuj błędy według typu oraz formatu. Jeśli obliczasz dokładność, precyzję, czułość lub miarę F1, podaj także wielkość próby i oceniane kategorie. Nie przypisuj produktowi wskaźników, których Twoja wersja nie wyświetla. Możesz obliczyć je osobno na podstawie wyeksportowanych lub zapisanych wyników.
+Pojedynczy udany test nie gwarantuje takiego samego wyniku dla każdego przyszłego dokumentu. Przetestuj kilka dokumentów, w tym od różnych dostawców i o różnych układach, i zanotuj, które nie przechodzą.
 
-Reguły klasyfikacji i ekstrakcji są ustawieniami odrębnymi od treningu. Sprawdź ich wpływ, jeśli uczestniczą w przetwarzaniu. Nie zmieniaj reguły wyłącznie po to, aby ukryć błąd w próbie testowej.
+## Jeśli testy się nie powodzą
 
-## Poprawianie i ponowny test
-
-Popraw dane treningowe, etykiety lub ustawienia faktycznie dostępne w swojej instalacji, a następnie w razie potrzeby ponownie wytrenuj model. Powtórz test według tego samego protokołu i zachowaj niezależną próbę. Udokumentuj wersję, dane, wyniki i regresje. Dobry wynik na próbie nie gwarantuje identycznych wyników dla wszystkich przyszłych dokumentów.
+Zaimportuj więcej i bardziej zróżnicowanych próbek niezdanego typu dokumentu, wytrenuj ponownie i powtórz test na tych samych dokumentach. Zob. [Najlepsze praktyki](best-practices.md).

@@ -1,25 +1,34 @@
 # Ustawianie walidacji i wyniku dopasowania
 
-W sekcji **Pola** można ustawić progi walidacji i rozpoznawania dla typu dokumentu. Strona używa typu **Faktura** w testowej organizacji dokumentacji. Opisuje aktualne pole wyboru **WYMUSZENIE WALIDACJI** oraz elementy sterujące **WYNIK MECZU**.
+**Wymuszenie walidacji**, **OCR** i **Wynik dopasowania** decydują, kiedy wartość pola wymaga uwagi człowieka. Są to osobne ustawienia i można je ustawić dla każdego pola typu dokumentu.
 
-## Otwieranie ustawień pól
-
-1. Przejdź do **Ustawienia → Typy dokumentów → Faktura → Pola**.
-2. Użyj pola **Szukaj według nazwy**, aby znaleźć pole, na przykład `invoice_number` (wyświetlane jako **Numer faktury**).
-3. Sprawdź wiersz pola przed zmianą ustawienia. **WYMAGANY**, **Tylko Do Odczytu**, **Ukryty** i **WYMUSZENIE WALIDACJI** to oddzielne pola wyboru.
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz **Pola** na karcie typu dokumentu i użyj **Szukaj według nazwy**, aby znaleźć pole, na przykład `invoice_id` (wyświetlane jako **Numer faktury**). Po każdej zmianie kliknij **Zapisz ustawienia**.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-679-fields-overview-pl-20261011.png" alt="Polska strona Pola w Sandbox z ustawieniami rozpoznawania, elementami OCR i WYNIK MECZU, kolumnami pól i przyciskiem Zapisz ustawienia"><figcaption>Elementy sterujące rozpoznawaniem znajdują się nad listą pól.</figcaption></figure>
 
-## WYMUSZENIE WALIDACJI (Force Validation)
+## Wymuszenie walidacji
 
-Zaznacz **WYMUSZENIE WALIDACJI** w wierszu pola, aby zastosować dla tego pola surowszą walidację. Pole wyboru jest niezależne od opcji **WYMAGANY**: oznaczenie pola jako wymagane nie zaznacza automatycznie opcji WYMUSZENIE WALIDACJI. Pole wyboru może być niedostępne, gdy pole jest ukryte lub tylko do odczytu. Po zmianie konfiguracji pól kliknij **Zapisz ustawienia**.
+Gdy **Wymuszenie walidacji** jest włączone, użytkownik musi potwierdzić wartość pola na ekranie walidacji. Do tego czasu pole jest zgłaszane jako „wymaga walidacji”, a dokument nie jest gotowy. Używaj go dla wartości, w których błąd jest kosztowny, takich jak kwoty lub dane bankowe.
 
-Stare instrukcje sugerowały wpisywanie w tym miejscu limitów liczbowych lub wyrażeń regularnych. Aktualna tabela pól nie wyświetla edytora reguł w komórce WYMUSZENIE WALIDACJI. Reguły specyficzne dla pól opisuje strona [Konfigurowanie właściwości pola](configuring-field-properties-1.md).
+* Jest niezależne od **Wymagany**. **Wymagany** sprawdza tylko, czy pole ma wartość; oznaczenie pola jako wymaganego nie włącza Wymuszenia walidacji.
+* Pole wyboru jest zablokowane dla pól **Ukryty**; włączenie **Ukryty** wyłącza też Wymuszenie walidacji.
+* Nie tworzy reguły porównania ani wyrażenia regularnego. Niestandardowe kontrole konfiguruje się osobno, zob. [Niestandardowe reguły walidacji](../custom-validation-rules.md).
 
-## WYNIK MECZU (Match Score)
+## Próg OCR
 
-**WYNIK MECZU** to próg liczbowy, a nie stała wartość referencyjna. Suwaki **OCR** i **WYNIK MECZU** w sekcji **USTAWIENIA ROZPOZNAWANIA** stosują swoją wartość do wierszy pól typu dokumentu; aby ustawić wartość dla pojedynczego pola, użyj pola **WYNIK MECZU** w danym wierszu. W testowej organizacji oba suwaki pokazują **80**, a wiersz `invoice_number` pokazuje **60**. Przejrzyj objęte pola, a następnie kliknij **Zapisz ustawienia**.
+Wartość **OCR** to minimalna pewność rozpoznania (od 0 do 100), jakiej wymaga wartość. Jeśli pewność wyodrębnionej wartości jest niższa i nikt jeszcze nie potwierdził pola, DocBits oznacza pole komunikatem o „niskiej pewności”, aby użytkownik je sprawdził.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-679-invoice-id-settings-pl-20261011.png" alt="Polski wiersz pola invoice_number w Sandbox z zaznaczonym WYMUSZENIEM WALIDACJI i WYNIKIEM MECZU 60"><figcaption>Wyszukaj pole, aby sprawdzić jego pole wyboru WYMUSZENIE WALIDACJI i wartość WYNIK MECZU.</figcaption></figure>
+## Próg wyniku dopasowania
 
-**OCR** to oddzielny próg rozpoznawania obok wyniku dopasowania. **PRZYWRÓĆ USTAWIENIA DOMYŚLNE** resetuje ustawienia; użyj tej opcji tylko wtedy, gdy chcesz odrzucić własne progi. Inne opcje pól opisuje [Przegląd pól](README.md).
+Wartość **Wynik dopasowania** to minimalny wynik dopasowania (od 0 do 100), jakiego wymaga wartość. Jeśli wynik wyodrębnionej wartości jest niższy i nikt jeszcze nie potwierdził pola, DocBits oznacza pole komunikatem o „niskim wyniku dopasowania”.
+
+## Wartości domyślne i wartości dla pojedynczych pól
+
+* Każdy wiersz pola ma własną wartość **OCR** i **WYNIK DOPASOWANIA**, 50, o ile nie zmieniono. Suwaki u góry zapisują swoją wartość we wszystkich wierszach naraz i zastępują wartości pojedynczych pól.
+* Wartość w wierszu pola dotyczy tylko tego pola; nie ma dziedziczenia z suwaków.
+* Wyższy próg powoduje więcej ostrzeżeń i więcej ręcznych kontroli; niższy próg powoduje ich mniej. Zacznij od wartości domyślnych i zmieniaj próg tylko dla pól, które regularnie powodują błędne wartości lub zbędne ostrzeżenia.
+* **Przywróć ustawienia domyślne** resetuje wszystkie ustawienia pól typu dokumentu (nie tylko progi), natychmiast i bez potwierdzenia. Używaj go tylko wtedy, gdy chcesz odrzucić wszystkie własne ustawienia.
+
+Pole jest sprawdzane w tej kolejności: **Wymagany** (brak wartości), następnie **Wymuszenie walidacji**, a potem progi OCR i Wyniku dopasowania.
+
+Informacje o pozostałych kolumnach znajdziesz w [Pola](README.md) i [Konfigurowanie właściwości pól](configuring-field-properties-1.md).

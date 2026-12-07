@@ -1,24 +1,21 @@
 # PagoPA
 
+{% hint style="info" %}
+Diese Seite ist eine Referenz der extrahierten Feldnamen, die in der Dokumenten-API-Antwort zurückgegeben werden. Sie ist vor allem für Integrationspartner und für die Zuordnung von Feldern in Export und Validierung nützlich.
+{% endhint %}
+
 ## Überblick
 
 **PagoPA** ist der Payment-QR-Standard der italienischen öffentlichen Verwaltung. Jede Rechnung einer italienischen PA-Stelle (Gemeinden, Universitäten, Gesundheitswesen, Steuerbehörden) trägt einen PagoPA-QR-Code. DocBits decodiert die Payload und liefert die Zahlungsfelder in der Dokumenten-API-Antwort.
 
 ### Funktions-Überblick
 
-PagoPA-Payloads sind kompakt und streng strukturiert: Genau **sechs durch Pipes getrennte Segmente** in einer Zeile. Beträge sind in **Cent** (Ganzzahl) codiert und werden vom Extraktor automatisch in Euro-Dezimalwerte umgerechnet. Die führenden Nullen des `codice_avviso` (18-stellige Zahlungsanzeige) bleiben erhalten — er darf nie als Integer interpretiert werden, da es sich um einen Bezeichner fester Länge handelt.
-
-#### Hauptvorteile
-
-* **Pflichtabdeckung** für italienische PA-Rechnungen: `codice_avviso` und Fiskalcode des Gläubigers werden in benannte Felder überführt.
-* **Sichere numerische Behandlung**: Der 18-stellige `codice_avviso` behält seine führenden Nullen; der Cent-Betrag wird zusätzlich als Euro-Gleitkommazahl bereitgestellt.
-
-***
+PagoPA-Payloads sind kompakt und streng strukturiert: Genau **sechs durch Pipes getrennte Segmente** in einer Zeile (die zwei Präfixsegmente `PAGOPA|002` gefolgt von vier Datenfeldern). Beträge sind in **Cent** (Ganzzahl) codiert und werden vom Extraktor automatisch in Euro-Dezimalwerte umgerechnet. Die führenden Nullen des `codice_avviso` (18-stellige Zahlungsanzeige) bleiben erhalten — er darf nie als Integer interpretiert werden, da es sich um einen Bezeichner fester Länge handelt.
 
 ### Erkennung
 
 - Magic-Präfix: `PAGOPA|002|`
-- Genau **4 durch Pipes getrennte Felder** nach dem Präfix `PAGOPA|002|`: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
+- Genau **vier Datenfelder** nach dem Präfix `PAGOPA|002|`: `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
 - **Nur EUR** — keine andere Währung ist laut Spezifikation gültig
 
 ### Extrahierte Felder
@@ -48,13 +45,4 @@ Alle Felder verwenden das Präfix `pagopa_`:
 
 ### So aktivieren Sie die Funktion
 
-Die PagoPA-Erkennung ist Teil der allgemeinen **Bar-Code / QR-Code-Extraktion** — eine standardspezifische Konfiguration ist nicht nötig.
-
-1. **Einstellungen öffnen**:
-   * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** und dann **Modul**.
-2. **Funktion aktivieren**:
-   * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
-   * Schalten Sie den Schieberegler um, um sie zu aktivieren.
-
-Eine vollständige Liste der Payment-QR-Code-Standards finden Sie auf der [Übersichtsseite](./README.md).
+Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Bar-Code / QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code--qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).

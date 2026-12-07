@@ -2,7 +2,13 @@
 
 ## Überblick
 
-Zum Erstellen einer Verbindung ist ein Administratorkonto erforderlich. Mit **Import** konfigurieren Sie den automatischen Dokumentimport von einem FTP/SFTP-Server, aus einem angebundenen Postfach oder über die eingehende DocBits-E-Mail-Adresse. Prüfen Sie die aktuelle Organisation und Umgebung, bevor Sie Verbindungsdaten eingeben.
+Mit **Import** richten Sie ein, wie Dokumente automatisch, ohne manuellen Upload, zu DocBits gelangen: von einem FTP/SFTP-Server, aus einem angebundenen Postfach oder per E-Mail an die eingehende DocBits-Adresse. Zum Erstellen einer Verbindung ist ein Administratorkonto erforderlich. Prüfen Sie die aktuelle Organisation und Umgebung, bevor Sie Verbindungsdaten eingeben.
+
+| Wenn Ihre Dokumente ... | Verwenden Sie |
+| --- | --- |
+| als Dateien auf einem FTP-, FTPS- oder SFTP-Server abgelegt werden | [FTP Import](#ftp-import) |
+| in einem Postfach eintreffen, das Ihnen gehört (IMAP oder Microsoft 365) | [Email Import](#email-import) |
+| von freigegebenen Absendern einfach an eine DocBits-Adresse gesendet werden können | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-de-20261109.png" alt="Importseite mit dem Diagramm Import Pipeline, der Liste FTP Import mit der Schaltfläche New und der Liste Email Import mit der Schaltfläche New"><figcaption><p>Die Seite Import: das schreibgeschützte Diagramm Import Pipeline, die Liste FTP Import und die Liste Email Import, jeweils mit eigener Schaltfläche <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ Zum Erstellen einer Verbindung ist ein Administratorkonto erforderlich. Mit **Im
 1. Navigieren Sie zu **Settings** → **Document Processing** → **Import**.
 2. Klappen Sie den gewünschten Bereich auf. **FTP Import** und **Email Import** haben jeweils eine eigene Schaltfläche **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-Die aktuelle Seite Import enthält **Import Pipeline**, **FTP Import**, **Email Import** und, sofern aktiviert, **Inbound Emails**. Das Kürzen von Seiten, standardmäßige Zahlungsbedingungen und Datumsmusterfelder sind in dieser Import-Ansicht keine Bedienelemente.
+**Import Pipeline** ist ein schreibgeschütztes Diagramm der FTP/SFTP-Routing-Topologie einschließlich Quell- und Zielregionen. Prüfen Sie jeden angezeigten Hinweis, bevor Sie eine Verbindung ändern. Der Pipeline-Reiter **Email** zeigt derzeit eine Meldung, dass die Funktion folgt.
 
-**Import Pipeline** zeigt die FTP/SFTP-Routing-Topologie einschließlich Quell- und Zielregionen. Prüfen Sie jeden angezeigten Hinweis, bevor Sie eine Verbindung ändern. Der Pipeline-Reiter **Email** zeigt derzeit eine Meldung, dass die Funktion folgt; ein Diagramm zur E-Mail-Verarbeitung wird nicht angezeigt.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabelle FTP Import mit der Schaltfläche New und Spalten für Typ, Server, Benutzername, Port, Unterorganisation und Verzeichnis"><figcaption><p>Mit New in FTP Import fügen Sie eine Serververbindung hinzu. Bestehende Verbindungszeilen sind in diesem Beispiel unkenntlich gemacht.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ Das Menü **Actions** der gespeicherten Verbindung bietet:
 
 Testen, Aktivieren, Bearbeiten und Löschen wirken auf eine echte Verbindung. Prüfen Sie die ausgewählte Zeile und Organisation, bevor Sie diese Aktionen verwenden.
 
-## **Email Import**
+## Email Import
 
 Ein angebundenes Postfach ist von der eingehenden DocBits-E-Mail-Adresse aus der untenstehenden Videoanleitung zu unterscheiden. Wählen Sie die Methode, die zu Ihrem Prozess passt.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabelle Email Import mit New, dem Importprotokoll-Symbol und Spalten zur Postfachkonfiguration"><figcaption><p>Mit New erstellen Sie eine Postfachverbindung, mit dem Protokollsymbol prüfen Sie Importe. Bestehende Verbindungszeilen und der Informationslink sind unkenntlich gemacht.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Es werden nur Dokumente mit den folgenden Dateitypen importiert:
+{% hint style="warning" %}
+**Hinweis**: Es werden nur Dokumente mit den folgenden Dateitypen importiert.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,13 +155,12 @@ E-Mail-Postfach und Fehlersuche
 
 [Mit Untertiteln und Kapiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/de.html)
 
-Einzelne native Produktbeschriftungen können in einer anderen Sprache verbleiben. Technische Feld-IDs bleiben erhalten.
+Das Video zeigt die eingehende DocBits-Adresse (getrennt von einem angebundenen Postfach) in einer Demoorganisation. Die wichtigsten Punkte:
 
-Unter Einstellungen und Import verwende ich in diesem Beispiel die eingehende DocBits-Adresse. Ein direkt angebundenes Postfach ist eine eigene Importmethode. Für diese Schulung arbeite ich in einer eigenen Demoorganisation mit synthetischen Rechnungen. Benachrichtigungen bleiben ausgeschaltet.
-
-Zuerst prüfe ich die angezeigte Empfangsadresse und den Geltungsbereich. Die Adresse gehört genau zu dieser Organisation und ihrer Umgebung. Für ein anderes Unternehmen oder eine Produktionsumgebung verwende ich immer die dort tatsächlich angezeigte Adresse.
-
-Hier beschränke ich den Posteingang auf unseren freigegebenen Testabsender. Die Zuordnung zu einer Unterorganisation wähle ich nur, wenn sie zum vorgesehenen Prozess gehört. Ich speichere die Einstellung und öffne sie erneut. Der zulässige Absender ist erhalten geblieben; automatische Antwort-E-Mails bleiben in dieser Schulung ausgeschaltet.
+* Prüfen Sie die angezeigte Empfangsadresse. Sie gehört genau zu dieser Organisation und Umgebung; verwenden Sie die dort angezeigte Adresse.
+* Beschränken Sie den Posteingang auf freigegebene Absender, speichern Sie und öffnen Sie die Einstellung erneut, um zu prüfen, dass die Absenderliste erhalten geblieben ist.
+* Prüfen Sie im Protokoll Betreff, Absender und Anhang, öffnen Sie dann das erstellte Dokument und vergleichen Sie Dateiname, Rechnungsnummer, Lieferant und Betrag. Ein erfolgreicher Import sagt nichts über eine Freigabe oder eine ERP-Buchung aus.
+* Suchen Sie bei einer abgelehnten Nachricht im Eingangsprotokoll mit dem Fehlerfilter. Die Details nennen die Ursache (zum Beispiel einen nicht freigegebenen Absender). Prüfen Sie die Absenderliste und geben Sie bei technischen Fehlern die Trace-ID und die Fehlermeldung an den Support weiter, statt den Import mehrfach auszulösen.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet"><figcaption><p>Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet</p></figcaption></figure>
 

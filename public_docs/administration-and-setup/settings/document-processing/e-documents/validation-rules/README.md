@@ -2,13 +2,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/de.mp4" %}
 
-Die Seite **E-Invoice Validation** (**Settings → E-Documents → E-Invoice Validation**, Pfad `/settings/einvoice-validation`; früher _Validation Rules_) steuert, wie DocBits eingehende E-Rechnungen prüft. Sie beruht auf dem offiziellen Regelsatz **KoSIT XRechnung + ZUGFeRD** sowie auf den internen Befundcodes des Validators und erlaubt es, den Schweregrad jeder Regel für Ihre Organisation zu überschreiben.
+Die Seite **E-Invoice Validation** (**Settings → Document Processing → E-Documents → E-Invoice Validation**; früher _Validation Rules_) steuert, wie DocBits eingehende E-Rechnungen prüft. Sie beruht auf dem offiziellen Regelsatz **KoSIT XRechnung + ZUGFeRD** sowie auf zusätzlichen DocBits-Prüfungen und erlaubt es, den Schweregrad jeder Regel für Ihre Organisation zu überschreiben.
 
 > Diese Seite gilt für **E-Rechnungen** (XRechnung, ZUGFeRD, Factur-X). Sie ist nicht dasselbe wie **Data Validation Rules**, die extrahierte Dokumentfelder prüfen.
 
 ## Was auf dieser Seite steht
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp. Konfigurierte Namen sind ausgeblendet. Entwicklungsbeispiel."><figcaption><p>Prüfung und Blockierung je Dokumenttyp. Konfigurierte Namen sind ausgeblendet. Entwicklungsbeispiel.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Prüfung und Blockierung je Dokumenttyp.</p></figcaption></figure>
 
 | Thema | Was es bewirkt | Für wen |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

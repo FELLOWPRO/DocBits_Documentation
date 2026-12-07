@@ -1,5 +1,9 @@
 # GiroCode (EPC069-12)
 
+{% hint style="info" %}
+Diese Seite ist eine Referenz der extrahierten Feldnamen, die in der Dokumenten-API-Antwort zurückgegeben werden. Sie ist vor allem für Integrationspartner und für die Zuordnung von Feldern in Export und Validierung nützlich.
+{% endhint %}
+
 ## Überblick
 
 Der **GiroCode** ist der vom European Payments Council in der Spezifikation **EPC069-12** definierte SEPA-Zahlungs-QR-Code. Er ist der De-facto-Standard auf Rechnungen deutscher und österreichischer Banken (Sparkasse, VR-Banken, Deutsche Bank, Commerzbank, PSA Austria) und wird auch in den Niederlanden, Belgien und Finnland ausgegeben. DocBits decodiert beide Revisionen (**v001** und **v002**) und liefert die vollständige SEPA-Zahlung in der Dokumenten-API-Antwort.
@@ -7,14 +11,6 @@ Der **GiroCode** ist der vom European Payments Council in der Spezifikation **EP
 ### Funktions-Überblick
 
 Ein GiroCode enthält alles, was für eine SEPA-Überweisung nötig ist: BIC und IBAN des Zahlungsempfängers, Empfängernamen, Betrag, Verwendungszweck sowie eine strukturierte Gläubigerreferenz oder eine unstrukturierte Verwendungszweck-Zeile. DocBits normalisiert die Payload so, dass **Beträge mit `.` oder `,` als Dezimaltrennzeichen** — eine häufige Abweichung deutscher QR-Generatoren von der Spezifikation — fehlerfrei akzeptiert werden.
-
-#### Hauptvorteile
-
-* **Breite Abdeckung in DE / AT**: Jede grosse Privatbank druckt GiroCodes auf Kundenrechnungen.
-* **Beide Revisionen unterstützt**: v001 (BIC verpflichtend) und v002 (BIC optional im EWR).
-* **Dezimaltrenner-tolerant**: `227.01` und `227,01` werden gleich behandelt.
-
-***
 
 ### Erkennung
 
@@ -40,13 +36,13 @@ Alle Felder verwenden das Präfix `girocode_`:
 
 ### Beispiel einer API-Antwort
 
-Praxisbeispiel (Rechnung Dr. Meindl u. Partner):
+Beispiel mit fiktiven Daten:
 
 ```json
 {
-  "girocode_bic": "DAAEDEDDXXX",
-  "girocode_creditor_name": "Dr. Meindl u. Partner",
-  "girocode_iban": "DE69300606010006343686",
+  "girocode_bic": "TESTDEFFXXX",
+  "girocode_creditor_name": "Example GmbH",
+  "girocode_iban": "DE89370400440532013000",
   "girocode_amount": 227.01,
   "girocode_currency": "EUR",
   "girocode_unstructured_remittance": "38710498001705 - QR",
@@ -58,13 +54,4 @@ Praxisbeispiel (Rechnung Dr. Meindl u. Partner):
 
 ### So aktivieren Sie die Funktion
 
-Die GiroCode-Erkennung ist Teil der allgemeinen **Bar-Code / QR-Code-Extraktion** — eine standardspezifische Konfiguration ist nicht nötig.
-
-1. **Einstellungen öffnen**:
-   * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** und dann **Modul**.
-2. **Funktion aktivieren**:
-   * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
-   * Schalten Sie den Schieberegler um, um sie zu aktivieren.
-
-Eine vollständige Liste der Payment-QR-Code-Standards finden Sie auf der [Übersichtsseite](./README.md).
+Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Bar-Code / QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code--qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).

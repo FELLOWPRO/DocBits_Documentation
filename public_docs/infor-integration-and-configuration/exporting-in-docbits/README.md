@@ -18,6 +18,6 @@ Beim Export übergibt DocBits Dokumente und Daten an eine eingerichtete Verbindu
 ### Weiterführende Anleitungen
 
 - [Exportmodul](export-module.md): Einstieg in die Verwaltung.
-- [Exportkonfiguration](../../administration-and-setup/settings/document-processing/export.md): Verbindungen und Geltungsbereiche.
+- [Exportkonfiguration](../../administration-and-setup/settings/document-processing/export/README.md): Verbindungen und Geltungsbereiche.
 - [Alternativer Export](alternate-export.md): gesonderter Exportweg je Dokumenttyp und Status.
 - [Export nach Infor](../exporting-to-infor/README.md): nachgelagerte Infor-Verarbeitung.

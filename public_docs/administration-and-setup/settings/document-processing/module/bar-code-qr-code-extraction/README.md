@@ -6,7 +6,7 @@
 
 ## **Überblick**
 
-Diese Funktion ermöglicht die automatische Extraktion von Informationen aus **Barcodes und QR-Codes**, die in Dokumenten eingebettet sind. Es handelt sich um eine Alles-oder-Nichts-Einstellung — das Aktivieren schaltet die Extraktion für beide Code-Typen zugleich frei.
+Dieses Modul extrahiert bei der Verarbeitung Informationen aus **Barcodes und QR-Codes**, die in Dokumenten eingebettet sind. Ein Schalter aktiviert die Extraktion für beide Code-Arten. Die extrahierten Werte können für Abgleich, Validierung und Export genutzt werden, um einem Feld einen Wert zuzuordnen und um mehrseitige Scans in einzelne Dokumente aufzuteilen.
 
 ## So aktivieren Sie die Bar-Code / QR-Code-Extraktion
 
@@ -14,7 +14,7 @@ Folgen Sie diesen Schritten, um die Funktion zu aktivieren:
 
 1. **Einstellungen öffnen**:
    * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** und dann **Modul**.
+   * Wählen Sie **Dokumentenverarbeitung** (Seitenleistengruppe **Dokumentenverarbeitung**) und dann **Modul**.
 2. **Funktion aktivieren**:
    * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
    *   Schalten Sie den Schieberegler um, um die Bar-Code / QR-Code-Extraktion zu aktivieren.\
@@ -41,7 +41,7 @@ DocBits unterstützt die Extraktion der folgenden Code-Typen:
 
 ## Payment-QR-Code-Standards
 
-Über die allgemeine QR-Decodierung hinaus erkennt DocBits **sieben eigenständige Payment-QR-Code-Standards** und extrahiert deren Zahlungsfelder automatisch in die Dokumenten-API-Antwort. Kunden müssen diese QR-Strings nicht mehr manuell dekodieren — jeder Standard liefert ein eigenes Feldpräfix (z. B. `swissqr_*`, `girocode_*`), damit die Werte direkt in Matching, Validierung und Export einfließen.
+Über die allgemeine QR-Decodierung hinaus erkennt DocBits **sieben eigenständige Payment-QR-Code-Standards** und extrahiert deren Zahlungsfelder automatisch in die Dokumenten-API-Antwort. Jeder Standard liefert ein eigenes Feldpräfix (zum Beispiel `swissqr_*`, `girocode_*`), sodass die Werte ohne manuelles Dekodieren für Abgleich, Validierung und Export zur Verfügung stehen.
 
 | # | Standard | Region | Feldpräfix | Typischer Einsatz |
 |---|----------|--------|------------|-------------------|
@@ -55,6 +55,18 @@ DocBits unterstützt die Extraktion der folgenden Code-Typen:
 
 **Die Erkennung erfolgt automatisch.** Jeder dekodierte QR-String wird auf sein Magic-Präfix geprüft (z. B. `SPC\n0200` für Swiss QR Bill v2.0 oder `PAGOPA|002|` für PagoPA); nur erkannte Standards werden in strukturierte Felder überführt.
 
-### **Verwandte Seiten**
+## Barcode-Zuordnung
 
-[Barcode-Extraktion – Details](README.md)
+Mit der Barcode-Zuordnung weisen Prüfer bei der Feldvalidierung einen extrahierten Barcode-Wert einem Dokumentfeld zu, etwa der Bestellnummer oder der Rechnungsnummer. Sie hat einen eigenen Schalter unter **Einstellungen → Dokumentenverarbeitung → Modul**. Siehe [Barcode-Zuordnung](../barcode-assignment.md).
+
+## Dokumente nach Barcode / QR-Code trennen
+
+Sie können ein mehrseitiges Dokument in einzelne Dokumente aufteilen, sobald eine Seite einen passenden Barcode trägt.
+
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Klassifizierung und Extraktion**.
+2. Suchen Sie die Option **Document Splitting**.
+3. Wählen Sie bei **Split** die Option **Split by Barcode / QR Code**.
+4. Wählen Sie bei **Barcode Type** einen oder mehrere der oben aufgeführten unterstützten Code-Typen.
+5. Legen Sie bei **Barcode Pattern** das Muster fest, das eine Trennung auslöst. Das kann eine feste Zeichenfolge oder ein regulärer Ausdruck sein, zum Beispiel `^INV\d{6}$` für Barcodes wie `INV123456`.
+
+Bei der Verarbeitung beginnt jede Seite mit einem passenden Barcode ein **neues Dokument**.

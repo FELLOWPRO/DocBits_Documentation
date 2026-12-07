@@ -1,128 +1,121 @@
 # TransactionConfig-Pro-Vorlage
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
+## Verarbeitung von Finanzdokumenten konfigurieren
 
+Die _TransactionConfig-Pro-Vorlage_ dokumentiert Zuordnungsbeispiele für Finanzdokumente wie Rechnungen, Belastungsanzeigen und Gutschriften. Der Rule Manager kann konfigurierte `conflict_resolution`-Regeln und -Ausdrücke nutzen, um Verarbeitungsaktionen zu bestimmen. Diese Dokumentation belegt nicht, dass in Ihrer Umgebung eine vordefinierte Vorlage bereitgestellt ist.
 
-## Umfassendes Konfigurationswerkzeug für die Verarbeitung von Finanzdokumenten
+Feldzuordnungen, Transaktionsarten und Workflow-Entscheidungen müssen für die jeweilige Infor-ERP-/SAP-Integration konfiguriert werden. Diese Beispiele können helfen, diese Konfiguration zu erklären; sie garantieren weder korrekte Ergebnisse noch eine nahtlose Integration oder die Einhaltung globaler Finanzstandards.
 
-_TransactionConfig Pro Template_ ist ein Konfigurationswerkzeug für die Verarbeitung von Finanzdokumenten wie Rechnungen, Belastungsanzeigen und Gutschriften in Unternehmen. Detaillierte Zuordnungen und Felddefinitionen ermöglichen es, Finanzabläufe gezielt zu automatisieren und anzupassen. Das Werkzeug integriert sich in bestehende Infor-ERP-Systeme. Welche Transaktions- und Korrekturdaten entstehen, bestimmt die konkrete Konfiguration.
+### Konfigurationsbereiche
 
-### Hauptfunktionen
+* **Zuordnung:** Legen Sie Quell- und Zielfelder für jede Transaktionsart fest und prüfen Sie die resultierenden Daten.
+* **Anpassung:** Konfigurieren Sie die Regeln für den Geschäftsprozess und den Genehmigungsablauf.
+* **Automatisierung:** Automatisieren Sie nur die Entscheidungen, die von den aktiven Regeln und Ausdrücken ausdrücklich abgedeckt werden.
+* **Integration:** Prüfen Sie die Exportzuordnung und die Anforderungen des Infor-ERP-/SAP-Zielsystems.
+* **Compliance:** Prüfen Sie buchhalterische und steuerliche Anforderungen gesondert; die Konfiguration allein garantiert keine rechtliche Konformität.
 
-• Detaillierte Zuordnung: Felder lassen sich für unterschiedliche Transaktionsarten präzise zuordnen, um konsistente und genaue Daten sicherzustellen.
+## Anschauliche Fälle zur Konfliktlösung
 
-• Anpassung: Finanzdokumenten-Workflows können an die Anforderungen des Unternehmens angepasst werden.
+Die folgenden Fälle sind anschauliche konfigurierte Zuordnungen, keine überprüfte bereitgestellte Standardvorlage. Die einzelnen Fallseiten wiederholen nur den kurzen Hinweis und verweisen auf diese Seite. Fälle, die eine Abweichung genehmigen, können sie unterschiedlich zuordnen, zum Beispiel indem der Bestellpreis beibehalten und die Differenz als Positionszuschlag verbucht wird (Fälle 4, 5) oder indem die genehmigten Rechnungswerte übernommen werden (Fälle 8b, 9b); was gilt, hängt von Ihren Regeln ab. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von den aktiven `conflict_resolution`-Regeln und -Ausdrücken, der Exportzuordnung und den Genehmigungsentscheidungen ab. Jede unten beschriebene Belastungsanzeige oder Gutschrift steht unter dem Vorbehalt dieser Konfiguration; das Beispiel garantiert weder eine automatische Ausstellung noch rechtliche Konformität.
 
-• Automatisierung: Die automatische Bearbeitung von Finanztransaktionen verringert manuelle Fehler und erhöht die Effizienz.
+### [Fälle 1, 2, 3: Menge und Stückpreis innerhalb der Toleranz](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
-• Integration: Die Anbindung an bestehende Infor-M3/LN-ERP-Systeme erweitert die Möglichkeiten der Finanzverarbeitung.
+**Szenario:** Sowohl die Rechnungsmenge als auch der Stückpreis liegen innerhalb der konfigurierten Bestelltoleranzen.
 
-• Regelpflege: Unternehmen können Zuordnungen und Verarbeitungsregeln an ihre Anforderungen anpassen. Ob die konkrete Konfiguration die einschlägigen steuerlichen und rechtlichen Vorgaben erfüllt, muss für den jeweiligen Anwendungsfall und Rechtsraum geprüft werden.
+**Anschauliche Aktion:** Die Beispielzuordnung akzeptiert die Rechnungswerte und berechnet Menge × Stückpreis.
 
+### [Fälle 4, 5: Menge innerhalb der Toleranz, Preis außerhalb der Toleranz (genehmigt)](case-4-5-quantity-within-tolerance-unit-price-outside-tolerance-approved.md)
 
+**Szenario:** Die Menge liegt innerhalb der Toleranz; die Preisabweichung liegt außerhalb der Toleranz und ist genehmigt.
 
-## Fallbeschreibungen zur Behandlung von Abweichungen
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet den Bestellstückpreis und ordnet die genehmigte Differenz, wo konfiguriert, als Positionszuschlag zu.
 
-_TransactionConfig Pro Template_ enthält vordefinierte Regeln für häufige Abweichungen zwischen Rechnungs- und Bestelldaten (Purchase Order, PO). Diese Regeln automatisieren Entscheidungen bei Abweichungen und sollen eine konsistente, genaue Finanzverarbeitung sicherstellen.
+### [Fall 6: Menge innerhalb der Toleranz, Preis unterhalb der Toleranz (abgelehnt)](case-6-quantity-within-tolerance-unit-price-outside-negative-tolerance-rejected.md)
 
-### [Fall 1, 2, 3: Menge und Stückpreis innerhalb der Toleranz](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
+**Szenario:** Die Menge liegt innerhalb der Toleranz; der Preis liegt unter dem zulässigen Bereich und wird abgelehnt.
 
-**Szenario:** Sowohl die Rechnungsmenge als auch der Stückpreis liegen im Vergleich zur Bestellung innerhalb der zulässigen Toleranz.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet den Bestellpreis. Die vorzeichenbehaftete Differenz ist nicht automatisch eine Gutschrift; Art und Vorzeichen der Anpassung hängen von der Zuordnung ab.
 
-• **Aktion:** Das System akzeptiert die Rechnungswerte und berechnet den Gesamtbetrag anhand der angegebenen Menge und des Stückpreises.
+### [Fall 7: Menge innerhalb der Toleranz, Preis oberhalb der Toleranz (abgelehnt)](case-7-quantity-within-tolerance-unit-price-outside-tolerance-positive-rejected.md)
 
-### [Fall 4, 5: Menge innerhalb der Toleranz, Stückpreis außerhalb der Toleranz (genehmigt)](case-4-5-quantity-within-tolerance-unit-price-outside-tolerance-approved.md)
+**Szenario:** Die Menge liegt innerhalb der Toleranz; die positive Preisabweichung wird abgelehnt.
 
-**Szenario:** Die Rechnungsmenge liegt innerhalb der Toleranz. Der Stückpreis liegt außerhalb der Toleranz; diese Abweichung wurde jedoch genehmigt.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet den Bestellpreis. Ob und welche Anzeige oder Anpassung für die Differenz entsteht, hängt von der Exportzuordnung ab.
 
-• **Aktion:** Das System passt den Stückpreis an die Bestellung an und berücksichtigt die Differenz gegebenenfalls über Positionszuschläge.
+### [Fälle 8a, 9a: Menge außerhalb der Toleranz (genehmigt), Preis innerhalb der Toleranz](case-8a-9a-quantity-outside-tolerance-approved-unit-price-within-tolerance.md)
 
-### [Fall 6: Menge innerhalb der Toleranz, Stückpreis unterhalb der Toleranzgrenze (abgelehnt)](case-6-quantity-within-tolerance-unit-price-outside-negative-tolerance-rejected.md)
+**Szenario:** Die Mengenabweichung ist genehmigt und der Preis bleibt innerhalb der Toleranz.
 
-**Szenario:** Die Menge liegt innerhalb der Toleranz. Der Stückpreis unterschreitet jedoch den zulässigen Bereich (negative Toleranz); die Abweichung wurde nicht genehmigt.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet die genehmigte Rechnungsmenge und den Rechnungsstückpreis.
 
-• **Aktion:** Die Beispielzuordnung setzt den Stückpreis auf den Bestellwert zurück. Ob weitere Kopfzuschläge oder Korrekturbelege entstehen, hängt von den aktiven Konfliktregeln und Exportaktionen ab.
+### [Fall 11a: Menge oberhalb der Toleranz (abgelehnt), Preis innerhalb der Toleranz](case-11a-quantity-outside-tolerance-positive-rejected-unit-price-within-tolerance.md)
 
-### [Fall 7: Menge innerhalb der Toleranz, Stückpreis oberhalb der Toleranz abgelehnt](case-7-quantity-within-tolerance-unit-price-outside-tolerance-positive-rejected.md)
+**Szenario:** Die Menge überschreitet die Toleranz und wird abgelehnt; der Preis liegt innerhalb der Toleranz.
 
-**Szenario:** Die Menge liegt innerhalb der Toleranz. Der Stückpreis überschreitet jedoch den zulässigen Bereich (positive Toleranz); die Abweichung wurde nicht genehmigt.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet die genehmigte Menge und behält den Stückpreis bei. Der Umgang mit der Mehrmenge hängt von den konfigurierten Regeln ab.
 
-• **Aktion:** Das System lehnt den Rechnungsstückpreis ab und passt ihn an die Bestellung an. Es kann eine Belastungsanzeige erstellen, um den zu viel berechneten Betrag auszugleichen.
+### [Fall 10a: Menge unterhalb der Toleranz (abgelehnt), Preis innerhalb der Toleranz](case-10a-quantity-outside-tolerance-negative-rejected-unit-price-within-tolerance.md)
 
-### [Fall 8a, 9a: Menge außerhalb der Toleranz (genehmigt), Stückpreis innerhalb der Toleranz](case-8a-9a-quantity-outside-tolerance-approved-unit-price-within-tolerance.md)
+**Szenario:** Die Menge liegt unter der Toleranz und wird abgelehnt; der Preis liegt innerhalb der Toleranz.
 
-**Szenario:** Die Rechnungsmenge liegt außerhalb der zulässigen Toleranz, wurde jedoch genehmigt. Der Stückpreis liegt innerhalb der Toleranz.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet die genehmigte Menge und behält den Stückpreis bei.
 
-• **Aktion:** Das System akzeptiert die genehmigte Menge und den Stückpreis aus der Rechnung und verarbeitet die Transaktion entsprechend.
+### [Fälle 8b, 9b: Menge und Preis außerhalb der Toleranz (genehmigt)](case-8b-9b-quantity-outside-tolerance-approved-unit-price-outside-tolerance-approved.md)
 
-### [Fall 11a: Menge oberhalb der Toleranz abgelehnt, Stückpreis innerhalb der Toleranz](case-11a-quantity-outside-tolerance-positive-rejected-unit-price-within-tolerance.md)
+**Szenario:** Sowohl die Mengen- als auch die Preisabweichung sind genehmigt.
 
-**Szenario:** Die Rechnungsmenge überschreitet den zulässigen Bereich (positive Abweichung) und wird abgelehnt. Der Stückpreis liegt innerhalb der Toleranz.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet die genehmigten Rechnungswerte und alle ausdrücklich konfigurierten Positionszuschläge oder Anpassungen.
 
-• **Aktion:** Das System setzt die Menge auf den genehmigten Wert, behält den Stückpreis bei und verarbeitet die Transaktion. Die Mehrmenge wird abgelehnt und nicht berechnet.
+### [Fall 10b: Menge unterhalb der Toleranz und Preis außerhalb der Toleranz (abgelehnt)](case-10b-quantity-outside-tolerance-negative-rejected-unit-price-outside-tolerance-rejected.md)
 
-### [Fall 10a: Menge unterhalb der Toleranz abgelehnt, Stückpreis innerhalb der Toleranz](case-10a-quantity-outside-tolerance-negative-rejected-unit-price-within-tolerance.md)
+**Szenario:** Weder die negative Mengenabweichung noch die Preisabweichung ist genehmigt.
 
-**Szenario:** Die Menge unterschreitet den zulässigen Bereich (negative Toleranz) und wurde nicht genehmigt. Der Stückpreis liegt dagegen innerhalb der Toleranz.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet Bestellwerte oder genehmigte Werte. Eine Belastungsanzeige oder Gutschrift setzt die entsprechende Zuordnung und das passende Genehmigungsergebnis voraus.
 
-• **Aktion:** Das System passt die Menge an den genehmigten Wert an und behält den Stückpreis bei. Anschließend wird die Transaktion entsprechend verarbeitet.
+### [Fall 11b: Menge oberhalb der Toleranz und Preis außerhalb der Toleranz (abgelehnt)](case-11b-quantity-outside-tolerance-positive-rejected-unit-price-outside-tolerance-rejected.md)
 
-### [Fall 8b, 9b: Menge außerhalb der Toleranz (genehmigt), Stückpreis außerhalb der Toleranz (genehmigt)](case-8b-9b-quantity-outside-tolerance-approved-unit-price-outside-tolerance-approved.md)
+**Szenario:** Die positive Mengenabweichung und die Preisabweichung werden abgelehnt.
 
-**Szenario:** Sowohl die Menge als auch der Stückpreis liegen außerhalb der Toleranz, wurden jedoch genehmigt.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet genehmigte Bestellwerte; der Umgang mit Mehrmengen hängt von der aktiven Konfiguration ab.
 
-• **Aktion:** Das System verarbeitet die Transaktion anhand der Rechnungswerte für Menge und Stückpreis und berücksichtigt gegebenenfalls erforderliche Anpassungen oder Positionszuschläge.
+### [Fälle 12, 13: Positionszuschlag – Zuschlag je Einheit innerhalb der Toleranz](charge-per-unit-within-tolerance.md)
 
-### [Fall 10b: Menge unterhalb der Toleranz abgelehnt, Stückpreisabweichung abgelehnt](case-10b-quantity-outside-tolerance-negative-rejected-unit-price-outside-tolerance-rejected.md)
+**Szenario:** Der Positionszuschlag je Einheit liegt innerhalb der konfigurierten Bestelltoleranz.
 
-**Szenario:** Sowohl die Menge als auch der Stückpreis liegen außerhalb der Toleranz; keiner der Werte wurde genehmigt.
-
-• **Aktion:** Das System lehnt die Rechnungsdaten ab, passt die Werte an die Bestellung an und erstellt die erforderlichen Belastungsanzeigen oder Gutschriften.
-
-### [Fall 11b: Menge oberhalb der Toleranz abgelehnt, Stückpreisabweichung abgelehnt](case-11b-quantity-outside-tolerance-positive-rejected-unit-price-outside-tolerance-rejected.md)
-
-**Szenario:** Die Menge überschreitet den zulässigen Bereich (positive Abweichung) und wird abgelehnt. Auch der Stückpreis liegt außerhalb der Toleranz und wird abgelehnt.
-
-• **Aktion:** Das System passt Menge und Stückpreis an die genehmigten Bestellwerte an, lehnt darüber hinausgehende Werte ab und verarbeitet die Transaktion.
-
-### [Fall 12, 13: Positionszuschlag – Zuschlag je Einheit innerhalb der Toleranz](charge-per-unit-within-tolerance.md)
-
-**Szenario:** Der Zuschlag je Einheit auf der Rechnung liegt im Vergleich zur Bestellung innerhalb der zulässigen Toleranz.
-
-• **Aktion:** Das System übernimmt den Zuschlag je Einheit aus der Rechnung und verarbeitet die Transaktion ohne Anpassungen.
+**Anschauliche Aktion:** Die Beispielzuordnung akzeptiert den berechneten Positionszuschlag ohne Anpassung.
 
 ### [Fall 14: Positionszuschlag – Zuschlag je Einheit außerhalb der Toleranz (genehmigt)](charge-per-unit-outside-tolerance-approved-1.md)
 
-**Szenario:** Der Zuschlag je Einheit liegt außerhalb der Toleranz, wurde jedoch genehmigt.
+**Szenario:** Der Positionszuschlag je Einheit liegt außerhalb der Toleranz und ist genehmigt.
 
-• **Aktion:** Das System akzeptiert den Zuschlag je Einheit, berücksichtigt die genehmigten Zuschläge und verarbeitet die Transaktion entsprechend.
+**Anschauliche Aktion:** Die Beispielzuordnung übernimmt den genehmigten Positionszuschlag.
 
 ### [Fall 15: Positionszuschlag – Zuschlag je Einheit außerhalb der Toleranz (abgelehnt)](charge-per-unit-outside-tolerance-rejected.md)
 
-**Szenario:** Der Zuschlag je Einheit liegt außerhalb der Toleranz und wurde nicht genehmigt.
+**Szenario:** Der Positionszuschlag je Einheit liegt außerhalb der Toleranz und wird abgelehnt.
 
-• **Aktion:** Das System passt den Zuschlag je Einheit an die Bestellung oder den genehmigten Wert an und erstellt gegebenenfalls die erforderlichen Belastungsanzeigen oder Gutschriften.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet den Bestellzuschlag oder den genehmigten Positionszuschlag. Eine Anzeige für die Differenz hängt von der Exportzuordnung ab.
 
-### [Fall 12, 13: Kopfzuschlag – Zuschlag je Einheit innerhalb der Toleranz](case-12-13-header-charge-charge-per-unit-within-tolerance.md)
+### [Fälle 12, 13: Kopfzuschlag – Zuschlag je Einheit innerhalb der Toleranz](case-12-13-header-charge-charge-per-unit-within-tolerance.md)
 
-**Szenario:** Der Zuschlag auf Kopfebene je Einheit liegt im Vergleich zur Bestellung innerhalb der zulässigen Toleranz.
+**Szenario:** Der Kopfzuschlag je Einheit liegt innerhalb der konfigurierten Bestelltoleranz.
 
-• **Aktion:** Das System übernimmt den Zuschlag auf Kopfebene aus der Rechnung ohne Anpassungen.
+**Anschauliche Aktion:** Die Beispielzuordnung übernimmt den berechneten Kopfzuschlag ohne Anpassung.
 
 ### [Fall 14: Kopfzuschlag – Zuschlag je Einheit außerhalb der Toleranz (genehmigt)](charge-per-unit-outside-tolerance-approved.md)
 
-**Szenario:** Der Zuschlag auf Kopfebene je Einheit liegt außerhalb der Toleranz, wurde jedoch genehmigt.
+**Szenario:** Der Kopfzuschlag je Einheit liegt außerhalb der Toleranz und ist genehmigt.
 
-• **Aktion:** Das System übernimmt den genehmigten Zuschlag je Einheit in die Transaktion.
+**Anschauliche Aktion:** Die Beispielzuordnung übernimmt den genehmigten Kopfzuschlag.
 
 ### [Fall 15: Kopfzuschlag – Zuschlag je Einheit außerhalb der Toleranz (abgelehnt)](case-15-header-charge-charge-per-unit-outside-tolerance-rejected.md)
 
-**Szenario:** Der Zuschlag auf Kopfebene je Einheit liegt außerhalb der Toleranz und wurde nicht genehmigt.
+**Szenario:** Der Kopfzuschlag je Einheit liegt außerhalb der Toleranz und wird abgelehnt.
 
-• **Aktion:** Das System passt den Kopfzuschlag an die Bestellung an, verarbeitet die Transaktion entsprechend und erstellt gegebenenfalls die erforderlichen Korrekturbelege.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet den Bestellzuschlag oder den genehmigten Kopfzuschlag. Eine gesonderte Anzeige hängt von der konfigurierten Behandlung ab.
 
-### [Steuerzeilen](tax-lines.md "mention")
+### [Steuerzeilen](tax-lines.md)
 
-**Szenario:** Behandelt Abweichungen zwischen den Steuerbeträgen der Rechnung und der Bestellung.
+**Szenario:** Steuerbeträge auf Rechnung und Bestellung weichen voneinander ab.
 
-• **Aktion:** Das System passt die Steuerzeilen an die genehmigten Steuersätze und -beträge an, um die geltenden Steuervorschriften einzuhalten.
+**Anschauliche Aktion:** Die Beispielzuordnung verwendet genehmigte Steuersätze und -beträge. Die Konfiguration muss anhand der geltenden steuerlichen Vorgaben geprüft werden; das Beispiel garantiert keine rechtliche Konformität.

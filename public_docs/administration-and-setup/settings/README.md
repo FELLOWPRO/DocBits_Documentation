@@ -1,6 +1,6 @@
 # Einstellungen
 
-Brauchen Sie Hilfe bei einer Einstellung? Siehe [Dokumentation mit dem Settings Assistant finden](settings-assistant/README.md).
+Brauchen Sie Hilfe bei einer Einstellung? Fragen Sie den [Settings Assistant](settings-assistant/README.md).
 
 ## Video-Tutorial: Einstellungsübersicht und Module
 
@@ -10,66 +10,87 @@ Einstellungsübersicht und Module in DocBits
 
 Das Video zeigt die fünf Gruppen der Einstellungsübersicht, die Suche und die Schnellzugriffe sowie was die drei Modulseiten steuern.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-extra-settings-overview-en.png" alt="Organisationseinstellungen mit ausgeblendeten identifizierenden Werten. Das angezeigte Land ist ein konfigurierter Wert."><figcaption><p>Organisationseinstellungen mit ausgeblendeten identifizierenden Werten. Das angezeigte Land ist ein konfigurierter Wert.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-extra-settings-overview-en.png" alt="Einstellungsübersicht mit den fünf Gruppen, dem Suchfeld und den Schnellzugriffen"><figcaption><p>Die Einstellungsübersicht mit ihren fünf Gruppen und den Schnellzugriffen.</p></figcaption></figure>
 
-Der Bereich **Settings** ist Ihre zentrale Anlaufstelle für die Konfiguration von DocBits. Er ist in fünf Hauptbereiche gegliedert:
+In den **Settings** konfigurieren Administratoren DocBits für ihre Organisation: wer darin arbeiten darf, wie Dokumente importiert, verarbeitet und exportiert werden, welche Nachrichten versendet werden und wie DocBits sich mit anderen Systemen verbindet. Die Einstellungen sind für Administratoren gedacht. Eine Änderung wirkt sich auf laufende Dokumente und andere Benutzer aus, sobald sie gespeichert ist. Probieren Sie neue Konfigurationen deshalb zuerst in einer Testorganisation aus.
+
+## Wo fange ich an?
+
+| Ich möchte ... | Öffnen Sie Settings → | Seite |
+|---|---|---|
+| Firmenname, Adresse oder rechtliche Kennungen ändern | Organisation & Zugriff → Company Information | [Company Information](global-settings/company-information/README.md) |
+| Einen Benutzer hinzufügen oder eine Rolle ändern | Organisation & Zugriff → Users | [Users](global-settings/groups-users-and-permissions/users/README.md) |
+| Einschränken, wer welche Dokumente sieht | Organisation & Zugriff → Groups and Permissions | [Groups and Permissions](global-settings/groups-users-and-permissions/groups-and-permissions/README.md) |
+| Der App die Farben meines Unternehmens geben | Organisation & Zugriff → Appearance | [Appearance](appearance.md) |
+| Eine neue Art von Dokument einrichten (Felder, Tabellen, Skripte) | Dokumentenverarbeitung → Document Types | [Document Types](global-settings/document-types/README.md) |
+| Dokumente per E-Mail, FTP oder Upload empfangen | Dokumentenverarbeitung → Import | [Import](document-processing/import/README.md) |
+| Verarbeitete Dokumente an das ERP senden | Dokumentenverarbeitung → Export | [Export](document-processing/export/README.md) |
+| Einen API-Schlüssel erhalten oder Single Sign-On einrichten | System und Administration → Integration & SSO | [Integration](global-settings/integration/README.md) |
+| Ändern, wer E-Mail-Benachrichtigungen erhält | Kommunikation & Benachrichtigungen → Email Notification | [Email Notification](global-settings/email-notification/README.md) |
+
+Mit dem Suchfeld oben in der Einstellungsübersicht finden Sie jede Seite über ihren Namen; die Schnellzugriffe führen direkt zu den am häufigsten genutzten Seiten.
+
+## Die fünf Gruppen
+
+Das linke Menü und die Übersicht gruppieren die Seiten nach ihrem Zweck. Einige Seiten haben Unterseiten, zum Beispiel enthält Document Types die Seiten Classification and Extraction und OCR Settings.
 
 ## 1. Organisation & Zugriff
 
 Verwalten Sie Ihr Unternehmensprofil und steuern Sie, wer worauf zugreifen darf.
 
-* **Company Information**: Geben Sie Firmenname, Adresse, Steuernummer und weitere rechtliche Kennungen ein.
-* **Users**: Fügen Sie Benutzerkonten hinzu, bearbeiten oder deaktivieren Sie sie und weisen Sie Rollen zu (Admin, System Admin).
-* **Sub-Organizations**: Erstellen und verwalten Sie Unterorganisationen für Setups mit mehreren Gesellschaften.
-* **Groups and Permissions**: Definieren Sie Benutzergruppen und konfigurieren Sie detaillierte Berechtigungen für jede Gruppe.
+* **Company Information**: Firmenname, Adresse, Steuernummer und weitere rechtliche Kennungen. Siehe [Company Information](global-settings/company-information/README.md).
+* **Users**: Benutzerkonten hinzufügen, bearbeiten oder deaktivieren und Rollen zuweisen (Admin, System Admin). Siehe [Users](global-settings/groups-users-and-permissions/users/README.md).
+* **Sub-Organizations**: Unterorganisationen für Setups mit mehreren Gesellschaften erstellen und verwalten. Siehe [Sub-Organizations](global-settings/groups-users-and-permissions/sub-organizations/README.md).
+* **Groups and Permissions**: Benutzergruppen definieren und detaillierte Berechtigungen für jede Gruppe konfigurieren. Siehe [Groups and Permissions](global-settings/groups-users-and-permissions/groups-and-permissions/README.md).
+* **Subscription Plan**: Ihr Tarif, die enthaltenen Apps und Ihre Nutzung. Siehe [Subscription Plan](global-settings/subscription-plan/README.md).
+* **Infrastructure**: die DocBits-Komponenten und die Region, in der Ihre Organisation läuft. Siehe [Infrastructure](infrastructure.md).
+* **Appearance**: Farben, Eckenradius, Dichte und Schriftart der Organisation; die gesamte App folgt diesem Theme im hellen und im dunklen Modus. Siehe [Appearance](appearance.md).
 
 ## 2. Dokumentenverarbeitung
 
 Konfigurieren Sie, wie Dokumente importiert, verarbeitet und exportiert werden.
 
-* **Documents Expiry**: Legen Sie Regeln für das automatische Löschen von Dokumenten fest (z. B. Löschung nach 48 Stunden, 1 Woche usw.).
-* **Document Types**: Definieren und konfigurieren Sie die Dokumenttypen, die DocBits verarbeitet (Invoices, Orders, Delivery Notes usw.), einschließlich Felder, Tabellenspalten, Skripte und mehr.
-* **Import**: Richten Sie ein, wie Dokumente in DocBits gelangen, per E-Mail (IMAP/Office 365), FTP oder Datei-Upload. Konfigurieren Sie Dateitypen und Seitenlimits.
-* **Rule Management**: Definieren Sie Regeln zur Konfliktlösung für den Abgleich von Rechnungen mit Bestellungen, einschließlich Toleranzeinstellungen und Genehmigungsworkflows.
-* **OCR Settings**: Konfigurieren Sie Qualitätsschwellenwerte der optischen Zeichenerkennung (OCR), die Nutzung von E-Text, die AI-OCR-Version und das Verhalten der Tabellenextraktion.
-* **Classification and Extraction**: Richten Sie Dokumenttrennung, Betragsformatierung, Methoden der Tabellenextraktion, Klassifizierungsregeln und KI-Modelle ein.
-* **Lookup Master Data**: Konfigurieren Sie, wie extrahierte Daten anhand der Stammdaten aus Ihrem ERP-System (z. B. Lieferantenkonten, Bestellungen) validiert werden.
-* **List of Values**: Erstellen und verwalten Sie vordefinierte Wertelisten für Dropdown-Felder und die Datenvalidierung.
-* **Export**: Konfigurieren Sie, wie und wohin verarbeitete Dokumente gesendet werden, per Webhook, SFTP, SMB oder Infor-Integrationen (IDM, ION, M3, Infor ERP / SAP).
-* **Module**: Aktivieren oder deaktivieren Sie optionale Funktionen wie PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder, QR-Code Extraction und mehr.
-* **Decision Trees**: Erstellen Sie regelbasierte Entscheidungslogik mit einem visuellen Designer. Unterstützt mehrere Policies (Unique, First, Priority, Collect usw.).
-* **Agent Setup**: Erstellen und verwalten Sie Automatisierungs-Agenten und Kommunikationskanäle für automatisierte Workflows der Dokumentenverarbeitung.
+* **Documents Expiry**: Regeln für das automatische Löschen von Dokumenten festlegen (zum Beispiel Löschung nach 48 Stunden oder 1 Woche). Siehe [Documents Expiry](document-processing/documents-expiry.md).
+* **Document Types**: die Dokumenttypen definieren und konfigurieren, die DocBits verarbeitet (Invoices, Orders, Delivery Notes usw.), einschließlich Felder, Tabellenspalten und Skripte. Siehe [Document Types](global-settings/document-types/README.md).
+  * **Classification and Extraction**: Dokumenttrennung, Betragsformatierung, Methoden der Tabellenextraktion, Klassifizierungsregeln und KI-Modelle. Siehe [Classification and Extraction](document-processing/classification-and-extraction/README.md).
+  * **OCR Settings**: Qualitätsschwellenwerte der OCR, Nutzung von E-Text, AI-OCR-Version und Verhalten der Tabellenextraktion. Siehe [OCR Settings](document-processing/ocr-settings.md).
+* **Import**: wie Dokumente in DocBits gelangen, per E-Mail (IMAP/Office 365), FTP oder Datei-Upload, einschließlich Dateitypen und Seitenlimits. Siehe [Import](document-processing/import/README.md).
+* **Lookup Master Data**: wie extrahierte Daten anhand der Stammdaten aus Ihrem ERP-System (zum Beispiel Lieferantenkonten und Bestellungen) validiert werden. Siehe [Master Data Lookup](document-processing/master-data-lookup.md).
+  * **List of Values**: vordefinierte Wertelisten für Dropdown-Felder und die Datenvalidierung. Siehe [List of Values](document-processing/list-of-values.md).
+  * **Rule Management**: Regeln zur Konfliktlösung für den Abgleich von Rechnungen mit Bestellungen, einschließlich Toleranzeinstellungen und Genehmigungsworkflows. Siehe [Rule Manager](document-processing/rule-manager/README.md).
+* **E-Documents**: Validierungsregeln, Benachrichtigungsrouting und Steuercode-Zuordnung für elektronische Rechnungen. Siehe [E-Documents](document-processing/e-documents/README.md).
+* **Export**: wie und wohin verarbeitete Dokumente gesendet werden, per Webhook, SFTP, SMB oder über die Infor-Integrationen (IDM, ION, M3). Ziele für Infor ERP / SAP werden hier konfiguriert. Siehe [Export](document-processing/export/README.md).
+* **Due Date Calculation**: wie Rechnungs- und Skontofälligkeiten berechnet werden. Siehe [Due Date Calculation](document-processing/due-date-calculation.md).
+* **Module**: optionale Funktionen ein- oder ausschalten, etwa PO Dashboard, Auto Accounting, Supplier Portal, Workflow Builder und QR-Code Extraction. Siehe [Module](document-processing/module/README.md).
+* **Decision Trees**: regelbasierte Entscheidungslogik mit einem visuellen Designer und mehreren Policies (Unique, First, Priority, Collect und weitere). Siehe [Decision Trees](document-processing/decision-trees/README.md).
 
 ## 3. Kommunikation & Benachrichtigungen
 
-Steuern Sie, wie DocBits mit Benutzern kommuniziert und eingehende E-Mails verarbeitet.
+Steuern Sie, wie DocBits mit Benutzern kommuniziert.
 
-* **Email Notification**: Konfigurieren Sie E-Mail-Benachrichtigungen für Ereignisse der Dokumentenverarbeitung und Statusänderungen.
-* **Email Templates**: Erstellen und verwalten Sie wiederverwendbare E-Mail-Vorlagen für Benachrichtigungen, nach Dokumenttyp organisiert.
-* **Email Ingestion**: Konfigurieren Sie, wie eingehende E-Mails automatisch klassifiziert und in Dokumente umgewandelt werden. Enthält Regeln für Klassifizierung, Feldextraktion, Verarbeitung, Absenderverwaltung und Training, organisiert nach Dokumenttyp (Orders, Invoices, Quotes, Delivery Notes, COA, PO Confirm).
+* **Email Notification**: E-Mail-Benachrichtigungen für Ereignisse der Dokumentenverarbeitung und Statusänderungen. Siehe [Email Notification](global-settings/email-notification/README.md).
+* **Email Templates**: wiederverwendbare E-Mail-Vorlagen für Benachrichtigungen, nach Dokumenttyp organisiert. Siehe [E-Mail-Vorlagen](global-settings/e-mail-templates.md).
 
 ## 4. System und Administration
 
-Überwachen Sie den Systemzustand, verwalten Sie Integrationen und sorgen Sie für Sicherheit.
+Verwalten Sie Integrationen, überwachen Sie die Systemaktivität und sorgen Sie für Sicherheit.
 
-* **Integration & SSO**: Konfigurieren Sie API-Schlüssel für externe Integrationen und richten Sie Single Sign-On (SSO) mit Identitätsanbietern ein.
-* **Watchdog**: Richten Sie den Watchdog-Dienst für den automatischen Dokumentenimport aus lokalen Verzeichnissen ein.
-* **Dashboard**: Passen Sie das Verhalten des Dashboards an, einschließlich Filter, Exporteinstellungen, Aktionsberechtigungen und Optionen zur Statusanzeige.
-* **Activity Logging**: Sehen Sie Systemereignisprotokolle in Echtzeit ein, gefiltert nach Schweregrad (Debug, Info, Warning, Error), Zeitraum und Dienst.
-* **Analytics**: Greifen Sie auf detaillierte Analyse-Dashboards zu, darunter Logs Analytics, Auth-Security-Überwachung und API Metrics mit Real User Monitoring (RUM).
-* **Access Audit**: Aktivieren und prüfen Sie Audit-Trails, die alle Aktionen zum Erstellen, Aktualisieren und Löschen in Ihrer Organisation für Compliance und Sicherheit nachverfolgen.
-* **System Licenses**: Zeigen Sie Informationen zu API-Lizenzen und deren Nutzung an und verwalten Sie sie.
-* **Cache Management**: Konfigurieren Sie automatische Intervalle (TTL) zum Leeren der Caches für Received Delivery, Purchase Order und Task/Notification.
-* **Fulltext Search Settings**: Konfigurieren Sie die Volltextsuche über Ihre Dokumente und Daten (erfordert, dass das Modul Fulltext Search aktiviert ist).
-* **Appearance**: Passen Sie Farben, Eckenradius, Dichte und Schriftart der Organisation an — die gesamte App folgt diesem Theme im hellen und im dunklen Modus.
+* **Integration & SSO**: API-Schlüssel für externe Integrationen und Single Sign-On mit Identitätsanbietern. Siehe [Integration](global-settings/integration/README.md).
+* **Third-party integrations**: Verbindungen zu externen Systemen.
+* **Watchdog**: automatischer Dokumentenimport aus lokalen Verzeichnissen. Siehe [Watchdog](../setup/watchdog/README.md).
+* **Dashboard**: Dashboard-Verhalten wie Filter, Exporteinstellungen, Aktionsberechtigungen und Statusanzeige. Siehe [Dashboard](global-settings/dashboard/README.md).
+* **Activity & Audit**: Systemereignisse und Audit-Trails zu Anmeldungen und Änderungen in Ihrer Organisation. Siehe [Access Audit](log-settings/access-audit.md) und [Analytics](log-settings/analytics.md).
+* **System Licenses**: Informationen zu API-Lizenzen und deren Nutzung. Siehe [System Licenses](api-licenses.md).
+  * **Cache Management**: automatische Intervalle (TTL) zum Leeren der Caches. Siehe [Cache Management](cache-management.md).
+  * **Fulltext Search Settings**: Volltextsuche über Ihre Dokumente und Daten (erfordert das Modul Fulltext Search). Siehe [Fulltext Search Settings](log-settings/fulltext-search-settings.md).
 
 ## 5. Lieferanteneinstellungen
 
-Konfigurieren Sie das Supplier Portal und verwalten Sie lieferantenbezogene Workflows.
+Konfigurieren Sie das Supplier Portal und lieferantenbezogene Workflows. Siehe [Supplier Settings](supplier-setting/README.md).
 
-* **Supplier General Settings**: Richten Sie die Einladungsfelder des Lieferantenportals ein, konfigurieren Sie Workflow-Status (Not Invited, Open, Pending Registration, Approved, Rejected) und verwalten Sie die Genehmigungseinstellungen.
-* **Email Templates**: Erstellen und verwalten Sie E-Mail-Vorlagen speziell für die Kommunikation mit Lieferanten.
-* **Supplier Layout**: Passen Sie Layout und Erscheinungsbild des Supplier Portal an.
-* **Export Configuration**: Konfigurieren Sie, wie Lieferantendaten in externe Systeme exportiert werden.
-* **Supplier Group**: Erstellen und verwalten Sie Lieferantengruppen, um Ihre Lieferanten zu kategorisieren und zu organisieren.
-* **User and Supplier Group Mapping**: Verknüpfen Sie interne Benutzer mit bestimmten Lieferantengruppen, um Sichtbarkeit und Zugriff zu steuern.
+* **Supplier General Settings**: Einladungsfelder, Workflow-Status (Not Invited, Open, Pending Registration, Approved, Rejected) und Genehmigungseinstellungen.
+* **Email Templates**: E-Mail-Vorlagen für die Kommunikation mit Lieferanten.
+* **Supplier Layout**: Layout und Erscheinungsbild des Supplier Portal.
+* **Export Configuration**: wie Lieferantendaten in externe Systeme exportiert werden.
+* **Supplier Group**: Gruppen, die Ihre Lieferanten kategorisieren.
+* **User and Supplier Group Mapping**: interne Benutzer mit Lieferantengruppen verknüpfen, um Sichtbarkeit und Zugriff zu steuern.

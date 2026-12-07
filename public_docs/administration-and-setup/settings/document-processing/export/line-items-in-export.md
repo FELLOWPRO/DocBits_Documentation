@@ -6,8 +6,10 @@ Was mit der Positionstabelle geschieht, wenn ein Dokument freigegeben und export
 
 | Exportmethode | Was für die Tabelle gesendet wird |
 |---|---|
-| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Die Tabelle so, wie sie im Validierungsbildschirm steht: jede nicht versteckte [Tabellenspalte](../global-settings/document-types/table-columns/README.md) jeder Zeile, mit Wert, formatiertem Wert und Konfidenz. |
-| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (Infor ERP / SAP BODs) | Nicht die Rohtabelle. DocBits bildet daraus **Wareneingangszeilen** (receipt lines) und **Kostenzeilen** (cost lines) (siehe unten) und bildet sie mit dem unter [Exportieren nach INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md) konfigurierten Mapping auf die BOD-Felder ab. |
+| **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Die Tabelle so, wie sie im Validierungsbildschirm steht: jede nicht versteckte [Tabellenspalte](../../global-settings/document-types/table-columns/README.md) jeder Zeile, mit Wert, formatiertem Wert und Konfidenz. |
+| **infor-m3-cloud**, **infor-m3-toml-cloud**, **infor-idm-***, **infor-gls840-onpremise**, **infor-m3-oc-charges-onpremise** (Infor ERP / SAP BODs) | Nicht die Rohtabelle. DocBits bildet daraus **Wareneingangszeilen** (receipt lines) und **Kostenzeilen** (cost lines) (siehe unten) und bildet sie mit dem unter [Exportieren nach INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md) konfigurierten Mapping auf die BOD-Felder ab. |
+
+Die Exportmethoden in der Tabelle sind die technischen Bezeichner der Exporttypen, die Sie unter [Export](./) konfigurieren. JSON-/XML-Methoden (Webhook, SFTP) senden die Tabelle unverändert. Die Infor-Methoden senden, was DocBits daraus für das ERP ableitet.
 
 ## Wareneingangszeilen und Kostenzeilen (Infor-Exporte)
 
@@ -27,13 +29,13 @@ Damit der Bestellabgleich funktioniert, muss die Tabelle die Standardspalten **A
 
 Bevor ein Dokument freigegeben werden kann, prüft DocBits die Tabelle:
 
-1. Jede Spalte mit **Erforderlich** (Einstellungen → Dokumenttypen → Tabellenspalten) muss in jeder Zeile einen Wert haben.
+1. Jede Spalte mit **Erforderlich** (**Einstellungen → Dokumenttypen → Tabellenspalten**) muss in jeder Zeile einen Wert haben.
 2. Jede Zeile muss die **Positionssummenprüfung** bestehen: `Summe = Menge × Einzelpreis + Zuschläge − Rabatt` innerhalb von 0,02. Fehlgeschlagene Zeilen werden markiert; die Meldung nennt den erwarteten und den tatsächlichen Wert.
 3. Die **Summe der Positionssummen** wird mit dem Nettobetrag im Kopf verglichen. Eine Abweichung ist eine Warnung und blockiert die Freigabe nicht.
 
 Der Freigabedialog listet auf, was noch fehlt. Ein Administrator kann alle Tabellenprüfungen pro Dokumenttyp mit **Tabellenvalidierung überspringen** (Dokumenttypen → Weitere Einstellungen) abschalten; Positionssummen und erforderliche Spalten werden dann nicht mehr geprüft, die Kopfprüfungen bleiben.
 
-Details zu den Meldungen: [Tabellenauszug Fehlerbehebung](../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#meldungen-an-der-tabelle).
+Details zu den Meldungen: [Tabellenauszug Fehlerbehebung](../../../../overview-and-basics/faq/document-processing/table-extraction-troubleshoot.md#meldungen-an-der-tabelle).
 
 ## Leere Tabelle
 
@@ -43,10 +45,12 @@ Details zu den Meldungen: [Tabellenauszug Fehlerbehebung](../../../overview-and-
 
 ## Vor der Freigabe prüfen
 
-Partner und Support mit API- oder MCP-Zugang können die Export-Nutzlast eines Dokuments anfordern, bevor sie gesendet wird: Das MCP-Tool `get_export_preview(doc_id)` liefert genau das, was der Export senden wird, `receipt_lines`, `cost_lines` und `tax_lines` bei Infor-Exporten, `tables` bei JSON-Exporten. Verwenden Sie es, wenn das ERP fehlende Zeilen meldet: Ist `receipt_lines` leer, wurde die Rechnung nicht mit einer Bestellung abgeglichen; ist `cost_lines` leer, existiert kein Buchungssatz.
+Meldet das ERP fehlende Zeilen, bitten Sie den Support oder Ihren DocBits-Partner, die Export-Nutzlast des Dokuments zu prüfen, bevor sie gesendet wird. Sie zeigt genau, was der Export sendet: `receipt_lines`, `cost_lines` und `tax_lines` bei Infor-Exporten, `tables` bei JSON-Exporten. Ist `receipt_lines` leer, wurde die Rechnung nicht mit einer Bestellung abgeglichen; ist `cost_lines` leer, existiert kein Buchungssatz.
+
+_Für Partner mit API- oder MCP-Zugang: Das MCP-Tool `get_export_preview(doc_id)` liefert diese Nutzlast._
 
 ## Weitere Seiten
 
-* [Export](export.md): Exportkonfigurationen und -methoden
-* [Tabellenspalten](../global-settings/document-types/table-columns/README.md)
-* [Exportieren nach INFOR](../../../infor-integration-and-configuration/exporting-to-infor/README.md): BOD-Feldzuordnungen für Wareneingangs-, Kosten- und Steuerzeilen
+* [Export](README.md): Exportkonfigurationen und -methoden
+* [Tabellenspalten](../../global-settings/document-types/table-columns/README.md)
+* [Exportieren nach INFOR](../../../../infor-integration-and-configuration/exporting-to-infor/README.md): BOD-Feldzuordnungen für Wareneingangs-, Kosten- und Steuerzeilen

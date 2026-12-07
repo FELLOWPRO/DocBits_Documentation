@@ -1,22 +1,20 @@
 # Wertelisten
 
-## Video-Tutorial: Stammdaten und Wertelisten
+## Überblick
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/de.mp4" %}
-Stammdatenquellen, Wertelisten und Stammdaten-Einstellungen in DocBits
-{% endembed %}
+Eine Werteliste liefert vordefinierte Auswahlmöglichkeiten für ein Feld, etwa Rechnungstypen oder Währungen. Jeder Eintrag hat einen gespeicherten **Wert** und kann **Synonyme** sowie übersetzte **Bezeichnungen** haben. Verwenden Sie Listen, wenn Sie Dropdowns in den [Feldern](../global-settings/document-types/fields/) und die Feldvalidierung konfigurieren.
 
-Das Video zeigt die Stammdatenquellen, die Wertelisten und die Stammdaten-Einstellungen eines Dokumenttyps.
+Listen und Einträge können auf eine Unterorganisation begrenzt werden. Übersetzungen steuern die Bezeichnung, die für eine Sprache angezeigt wird; der zugrunde liegende Wert bleibt gleich. Ist für die Sprache des Benutzers keine Bezeichnung vorhanden, dient der zugrunde liegende Wert als Rückfall.
 
-Wertelisten enthalten vordefinierte Optionen für Dokumentfelder. Ein Feld kann bei der Validierung auf eine solche Liste zugreifen. Die angezeigten Bezeichnungen können übersetzt werden; der technische Wert bleibt in allen Sprachen gleich.
+## So öffnen Sie die Listen
 
-## Listen öffnen
+Öffnen Sie **Settings → Document Processing** (Seitenleistengruppe **Dokumentenverarbeitung**), klappen Sie **Lookup Master Data** auf und wählen Sie **List of Values**.
 
-Öffnen Sie in den Einstellungen den Bereich für Stammdatenabfragen und wählen Sie die Wertelisten. Mit **Listen durchsuchen** finden Sie eine Liste im linken Bereich. Wählen Sie ihren Namen, um rechts die Einträge zu öffnen. Das Ordnersymbol mit Stern kennzeichnet eine Systemliste; die Zahl daneben zeigt die geladene Anzahl ihrer Einträge.
+Mit **Listen durchsuchen** finden Sie eine Liste im linken Bereich. Wählen Sie ihren Namen, um rechts die Einträge zu öffnen. Das Ordnersymbol mit Stern kennzeichnet eine Systemliste; die Zahl daneben zeigt die geladene Anzahl ihrer Einträge.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-de.png" alt="Deutsche Wertelistenübersicht; konfigurierte Listennamen sind ausgeblendet."><figcaption><p>Deutsche Wertelistenübersicht; konfigurierte Listennamen sind ausgeblendet.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-de-20261031.png" alt="Eine ausgewählte Systemliste öffnet die Eintragstabelle. A-Z und Z-A sortieren nach Wert; Zeile hinzufügen öffnet das Eingabeformular. Tabellenwerte und benutzerdefinierte Listennamen sind verdeckt; ISO Currency ist ein vorhandener Listenname."><figcaption><p>Eine ausgewählte Systemliste öffnet die Eintragstabelle. A-Z und Z-A sortieren nach Wert; Zeile hinzufügen öffnet das Eingabeformular. Tabellenwerte und benutzerdefinierte Listennamen sind verdeckt; ISO Currency ist ein vorhandener Listenname.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-de-20261031.png" alt="Eine ausgewählte Systemliste öffnet die Eintragstabelle; die Zeilenwerte sind ausgeblendet."><figcaption><p>Eine ausgewählte Systemliste öffnet die Eintragstabelle. A-Z und Z-A sortieren nach Wert; Zeile hinzufügen öffnet das Eingabeformular.</p></figcaption></figure>
 
 ## Liste erstellen
 
@@ -41,10 +39,6 @@ Eigene Listen können über das Dreipunktmenü neben ihrem Namen und **Löschen*
 Zum Bearbeiten wählen Sie eine Zeile oder **Bearbeiten** im Menü **Aktionen**. Geschützte Felder bleiben schreibgeschützt; der gespeicherte Wert kann nach vorhandenen Übersetzungen gesperrt sein. **Abbrechen** verwirft die ungespeicherten Änderungen.
 
 **Duplizieren** im Zeilenmenü erstellt einen weiteren Eintrag. Für mehrere Einträge wählen Sie deren Kontrollkästchen und das Kopiersymbol über der Tabelle. **Löschen** ist für eigene Einträge verfügbar und entfernt den ausgewählten Eintrag; Systemeinträge bieten diese Aktion nicht. Eine Systemliste kann sowohl geschützte als auch eigene Einträge enthalten.
-
-## CSV-Datei importieren
-
-Diese Oberfläche enthält den früheren Befehl **Aktionen → CSV hochladen** nicht. Die alten CSV-Schritte gelten hier nicht; verwenden Sie **Zeile hinzufügen**, um Werte in dieser Ansicht einzutragen.
 
 ## Übersetzungen hinzufügen
 

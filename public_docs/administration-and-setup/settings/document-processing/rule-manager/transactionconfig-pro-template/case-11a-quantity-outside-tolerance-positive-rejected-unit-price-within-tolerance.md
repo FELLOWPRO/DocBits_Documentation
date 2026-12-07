@@ -1,7 +1,8 @@
 # Fall 11a: Menge oberhalb der Toleranz abgelehnt, Stückpreis innerhalb der Toleranz
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
-
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
 ## Szenario:
 
@@ -9,7 +10,7 @@ Die Rechnungsmenge überschreitet den zulässigen Bereich (positive Abweichung) 
 
 ## Aktion:
 
-Das System setzt die Menge auf den genehmigten Wert, behält den Stückpreis bei und verarbeitet die Transaktion. Die Mehrmenge wird abgelehnt und nicht berechnet.
+Die Beispielzuordnung setzt die Menge auf den genehmigten Wert, behält den Stückpreis bei und verarbeitet die Transaktion. Die Mehrmenge wird abgelehnt und nicht berechnet.
 
 ## Beispiel:
 
@@ -25,15 +26,13 @@ Das System setzt die Menge auf den genehmigten Wert, behält den Stückpreis bei
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Die Menge (110 Einheiten) überschreitet die zulässige Toleranzgrenze (positive Abweichung von 10%) und wurde nicht genehmigt. Der Stückpreis ($8.00) liegt innerhalb der Toleranz. Das System führt folgende Schritte aus:
+Die Menge (110 Einheiten) überschreitet die zulässige Toleranzgrenze (positive Abweichung von 10%) und wurde nicht genehmigt. Der Stückpreis ($8.00) liegt innerhalb der Toleranz. Die Beispielzuordnung führt folgende Schritte aus:
 
-1. **Reject the Excess Quantity:** Das System lehnt die Menge ab, die über die genehmigte Toleranzgrenze hinausgeht.
-2. **Adjust the Quantity:** Das System setzt die Menge auf den genehmigten Wert aus der Bestellung.
+1. **Reject the Excess Quantity:** Die Beispielzuordnung lehnt die Menge ab, die über die genehmigte Toleranzgrenze hinausgeht.
+2. **Adjust the Quantity:** Die Beispielzuordnung setzt die Menge auf den genehmigten Wert aus der Bestellung.
    * Approved Quantity = 100 units (from PO)
 3. **Maintain the Unit Price:** Der Stückpreis von $8.00 je Einheit liegt innerhalb der Toleranz und bleibt unverändert.
-4. **Recalculate the Total Amount:** Das System berechnet den Gesamtbetrag anhand der genehmigten Menge und des akzeptierten Stückpreises:
+4. **Recalculate the Total Amount:** Die Beispielzuordnung berechnet den Gesamtbetrag anhand der genehmigten Menge und des akzeptierten Stückpreises:
    * **Total Amount = Approved Quantity × Unit Price**
    * **Total Amount = 100 units × $8.00 per unit = $800.00**
-5. **Process the Invoice:** Das System verarbeitet die Rechnung mit dem angepassten Gesamtbetrag von $800.00. Berücksichtigt werden nur die genehmigte Menge und der genehmigte Stückpreis. Die Mehrmenge von 10 Einheiten wird abgelehnt und nicht berechnet.
-
-Damit entspricht der Rechnungsbetrag den vereinbarten Bestellbedingungen, auch wenn der Lieferant eine höhere Menge in Rechnung stellt.
+5. **Process the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit dem angepassten Gesamtbetrag von $800.00. Berücksichtigt werden nur die genehmigte Menge und der genehmigte Stückpreis. Die Mehrmenge von 10 Einheiten wird abgelehnt und nicht berechnet.

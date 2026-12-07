@@ -1,20 +1,13 @@
 # Erste & Angrenzende
 
-Wählt das Ergebnis der Regel, die der ersten zutreffenden Regel benachbart ist.
+Diese Policy ist für Genehmigungsketten auf Basis einer Kostenstelle und eines Anforderers gedacht. Sie gibt zwei Ergebnisse zurück: das Ergebnis der ersten Regel, deren Bedingungen zutreffen, und das Ergebnis einer zweiten Regel, die über den **Anforderer (requisitioner)** mit der ersten verknüpft ist.
 
-**Beispiel:**
+So funktioniert es:
 
-| Regel | Bedingung            | Rückgabegruppe |
-| ---- | -------------------- | ------------ |
-| 1    | Total Amount <= 1000 | GROUP_1     |
-| 2    | Total Amount <= 2000 | GROUP_2     |
-| 3    | Total Amount <= 3000 | GROUP_3     |
-| 4    | Total Amount <= 4000 | GROUP_4     |
-| 5    | Total Amount <= 5000 | GROUP_5     |
+1. Die Regeln werden von oben nach unten geprüft. Die erste Regel, deren Bedingungen alle zutreffen, liefert das erste Ergebnis, typischerweise einen Benutzer.
+2. DocBits sucht dann eine Regel, die eine Bedingung auf das Feld **requisitioner** hat, deren Wert der von der ersten Regel zurückgegebene Benutzer ist und deren übrige Bedingungen ebenfalls zutreffen. Ihr Ergebnis wird das zweite Ergebnis, zum Beispiel der nächste Genehmiger in der Kette.
+3. Trifft in Schritt 1 keine Regel zu, meldet der Entscheidungsbaum, dass für Kostenstelle und Benutzer keine passenden Bedingungen gefunden wurden.
 
-Wenn der Gesamtbetrag **1500** ist, werden die Regeln wie folgt ausgewertet:
+Da die Policy von den Feldern **requisitioner** und Kostenstelle abhängt, verwenden Sie sie nur für Genehmigerketten-Bäume dieser Art. Für alle anderen Entscheidungen verwenden Sie [Erste](first-policy.md), [Regelreihenfolge](rule-order-policy.md) oder eine andere Policy.
 
-* **Regel 1**: Total Amount <= 1000 (trifft nicht zu)
-* **Regel 2**: Total Amount <= 2000 (trifft zu)
-
-Da **Regel 2** die erste zutreffende Regel ist, würde **Erste & Angrenzende** das Ergebnis von **Regel 3** anwenden: **GROUP_3**.
+Um die erste zutreffende Regel und einfach die Regel direkt darunter zu erhalten, verwenden Sie stattdessen die Policy **First & Next**.

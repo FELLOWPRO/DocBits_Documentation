@@ -20,7 +20,7 @@ Enter the details of the sub-organization you want to create, the name and descr
 
 **Manage Users:**
 
-<figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization.png" alt="Manage Users in Sub-Organization" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization-20261207.png" alt="Manage Users in Sub-Organization" width="375"><figcaption></figcaption></figure>
 
 * **Adding Users:** Administrators can create new user accounts and assign them to the appropriate sub-organization.
 * **Assigning Roles and Permissions:** Administrators can set the roles and permissions for users within a suborganization. This typically involves assigning access rights to specific documents, folders or functions in the document management system.

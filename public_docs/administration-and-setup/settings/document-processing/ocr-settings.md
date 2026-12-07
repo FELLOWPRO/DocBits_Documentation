@@ -24,7 +24,7 @@ Wenn ein Dokument die festgelegte Qualität nicht erreicht, bietet DocBits drei 
 
 ## Allgemeine OCR-Einstellungen
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-de.png" alt="Allgemeine OCR-Einstellungen mit den Optionen für eingebetteten Text, die Ausrichtung gescannter Seiten und die OCR-Version."><figcaption><p>Allgemeine OCR-Einstellungen mit den Optionen für eingebetteten Text, die Ausrichtung gescannter Seiten und die OCR-Version.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-de.png" alt="Allgemeine OCR-Einstellungen mit geöffneter Auswahl der AI OCR Version: 1_2, 2_0, 2_1, Nexus und Nexus Classic"><figcaption><p>Allgemeine OCR-Einstellungen mit geöffneter Auswahl der AI OCR Version: 1_2, 2_0, 2_1, Nexus und Nexus Classic</p></figcaption></figure>
 
 * **E-Text verwenden, falls verfügbar:** Wenn diese Option aktiviert ist, verwendet DocBits eingebetteten elektronischen Text, beispielsweise aus PDF-Dateien, anstatt eine OCR-Erkennung durchzuführen. Das kann erneute OCR vermeiden. Eingebetteter Text kann jedoch fehlen, fehlerhaft sein oder eine ungeeignete Reihenfolge haben. Prüfen Sie die Ergebnisse für Felder und Tabellen mit Ihren Dokumenten; eine höhere Genauigkeit ist nicht garantiert.
 * **DESKEW verwenden, wenn verfügbar:** Diese Option richtet schief eingescannte Dokumente aus. Das kann die OCR-Erkennung unterstützen.

@@ -14,28 +14,30 @@ The user table displays the following columns:
 |--------|-------------|
 | **Name** | The full name of the user. |
 | **E-Mail** | The user's email address, used as their login identifier. |
-| **Last Login** | Date and time of the user's most recent login. |
-| **Admin** | Checkbox for administrator privileges. Admins can access all settings and manage other users. You can tick or clear it directly in the list. |
+| **Last Login** | Date and time of the user's most recent login. The column cannot be sorted. |
+| **Admin** | Checkbox for administrator privileges. Admins can access all settings and manage other users. You can tick or clear it directly in the list; the change is saved **immediately**, without a confirmation question (a short message confirms it). |
 | **System Admin** | Checkbox indicating the organization's single System Admin — the account DocBits uses for automatic, behind-the-scenes actions (such as automated imports and exports). A System Admin always has Admin privileges too. Read-only in the list. See [Admin Privileges](admin-privileges.md#admin-vs-system-admin) for the difference between Admin and System Admin. |
 | **Active** | Shows whether the user account is currently active (read-only in the list). Inactive users cannot log in. Change it with **Account Active** in the edit dialog. |
 | **Actions** | Row menu with **Edit** and **Delete**. Clicking a row opens the user's detail page, which also offers **Resend set-password email**. See [Modifying User Details](modifying-user-details.md). |
 
-Use the **Search** bar at the top to quickly find users by name or ID.
+Use the **Search** bar at the top to find users by first name, last name or e-mail address (not by ID). The list updates after a short pause in typing, or at once when you press Enter. The other columns can be sorted by clicking the heading and reordered by dragging; DocBits remembers the order in your browser. The list has no paging.
 
-## Login Analytics
+## Sign-in history
 
-Click **Login Analytics** to view login activity data across your organization, including login frequency and patterns. See [Login Analytics](login-analytics.md) for the full breakdown.
+The Users page itself shows only the date of the last login. For the full history of successful and failed sign-ins, open **Settings → System & Administration → Activity & Audit** and choose the **Sign-ins** tab. See [Sign-ins (Activity & Audit)](login-analytics.md).
 
 ## Adding a New User
 
 1. Click the **Add User** button in the top-right corner.
 2. Fill in the dialog:
-   * **First Name** and **Last Name**: The user's full name.
-   * **E-Mail**: Used as the login identifier and for notifications. It cannot be changed later.
+   * **First Name** and **Last Name**: The user's full name. The last name is required.
+   * **E-Mail**: Used as the login identifier and for notifications. It must be a valid e-mail address and cannot be changed later. If the address is already in use, DocBits shows an error.
    * **Admin** and **System Admin**: Tick **Admin** to give administrator rights. Leave both unticked for a standard user. Ticking **System Admin** also grants Admin rights.
 3. Click **Save** to create the user account. The new user receives an e-mail with a link to set the first password on the Set Password page. If the e-mail does not arrive, open the user and use **Resend set-password email**. See [Getting Access and Signing In](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#first-password-for-admin-created-accounts).
 
-> **Note:** The **System Admin** role is meant to be chosen while creating a user. Each organization can have only one System Admin, and choosing it automatically grants Admin rights too. See [Admin Privileges](admin-privileges.md#admin-vs-system-admin) to learn when to use it.
+There is no field for a user name or a password: the user signs in with the e-mail address and sets the password through the e-mail link.
+
+> **Note:** Each organization can have only one System Admin, and choosing it automatically grants Admin rights too. You can also set or remove it later in the **Edit User** dialog, but not for your own account. See [Admin Privileges](admin-privileges.md#admin-vs-system-admin) to learn when to use it.
 
 ## Next steps
 

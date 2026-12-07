@@ -24,14 +24,14 @@ Access Control is only applied while the group system is switched on.
 
 * On **Settings → Organization & Access → Groups and Permissions**, select the group in the navigator.
 * Confirm that the user is a member of the expected group.
-* Without a group that grants access, the user cannot use the affected documents and actions.
+* A user who belongs to no group is limited to the documents they uploaded or that are assigned to them. If the user belongs to several groups, the highest permission per action applies.
 
 ## 3. Review the group's access permissions
 
 Access is granted per document type and per action.
 
 * Open the group's **⋮** menu and choose **Manage Access Control**.
-* Check the document type (for example Invoice or Purchase Order): is it **Enabled**?
+* Check the document type (for example Invoice or Purchase Order): is its **Access** badge **ENABLED**? New document types start as **Disabled** with **No Access**.
 * Check the actions **List**, **View**, **Edit**, **Delete**, **Mass Update**, **First Approval** and **Second Approval**.
 * Check the scope of each action: **No Access**, **Everyone**, **Owner**, **Assignee** or **Owner & Assignee**. A scope of **Owner** or **Assignee** only works for documents the user uploaded or that are assigned to them.
 
@@ -42,7 +42,7 @@ Access is granted per document type and per action.
 
 ## 5. Check document assignments
 
-If your group offers the **Only assigned documents** option and it is on, users only see documents that are assigned to them or to one of their groups. Open the document as an administrator and check or change the assignment in the document detail view. See [Activating Permissions](activating-permissions.md#only-assigned-documents).
+If an action is set to **Owner**, **Assignee** or **Owner & Assignee**, users only see or handle documents they uploaded or that are assigned to them or to one of their groups. Open the document as an administrator and check or change the assignment in the document detail view. See [Activating Permissions](activating-permissions.md#limiting-users-to-their-own-or-assigned-documents).
 
 ## 6. Compare with a known-working user
 

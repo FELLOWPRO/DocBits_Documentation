@@ -26,7 +26,7 @@ A System Admin is special in three ways:
 
 * **It is always an Admin too.** Choosing System Admin automatically gives that account full Admin rights as well.
 * **There is only one per organization.** Once a System Admin exists, you cannot mark another user as System Admin.
-* **It is set only when the user is created.** You decide this at the moment you add the user. It **cannot be turned on or off later**.
+* **You can set it when you add the user or later.** Tick **System Admin** in the **Add User** or **Edit User** dialog. If the organization already has a System Admin, DocBits refuses a second one; clear the box on the current System Admin first. You cannot change the System Admin status of your own account.
 
 > **Recommendation:** Create a dedicated account for this purpose — for example `system@your-company.com` — and mark it as the System Admin. That way, anything DocBits does automatically clearly shows up as the **System Admin** in your logs and document history, separate from your real users.
 
@@ -36,7 +36,7 @@ A System Admin is special in three ways:
 |---|---|---|
 | Full access to manage the organization | Yes | Yes |
 | How many you can have | As many as you need | Only one |
-| Can be changed after the user is created | Yes, anytime | No, only set at creation |
+| Can be changed after the user is created | Yes, anytime | Yes, in the Edit User dialog (not for your own account) |
 | Used for automatic, behind-the-scenes actions | No | Yes |
 | Always has Admin rights | — | Yes |
 
@@ -45,4 +45,4 @@ A System Admin is special in three ways:
 * **Keep the number of Admins small.** Give Admin rights only to people who really manage the organization. Admins can open all settings, so every additional Admin is additional risk. Review the **Admin** column on the Users page from time to time.
 * **Protect Admin accounts with a second factor.** Use [two-factor authentication](../../company-information/two-factor-authentication.md) so that a stolen password alone is not enough.
 * **Use one dedicated System Admin account** (for example `system@your-company.com`) and do not use it for daily work.
-* **Review what Admins did.** [Access Audit](../../../log-settings/access-audit.md) records Create, Update and Delete actions in your organization; [Login Analytics](login-analytics.md) shows how often people sign in.
+* **Review what Admins did.** [Access Audit](../../../log-settings/access-audit.md) records Create, Update and Delete actions in your organization; the **Sign-ins** tab of [Activity & Audit](login-analytics.md) shows when people signed in and which attempts failed.

@@ -1,6 +1,6 @@
 # Sub-Organizations
 
-Sub-organizations let you divide one DocBits organization into parts, for example by department, location or business unit, so that users and documents can be kept apart. Use them for multi-entity setups in which each unit should only work with its own documents. Open them under **Settings → Organization & Access → Sub-Organizations**.
+Sub-organizations let you divide one DocBits organization into parts, for example by department, location or business unit, so that users and documents can be kept apart. Use them for multi-entity setups in which each unit should only work with its own documents. Open them under **Settings → Organization & Access → Sub-Organizations**. The page is available to administrators only.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/sub_organizations/v1/en.mp4" %}
 
@@ -18,29 +18,38 @@ The two can be combined. Do not create a sub-organization only to restrict what 
 ## Key benefits
 
 * **Structured organization**: Group users and documents by department, location, or business unit.
-* **Granular permissions**: Control which users can access documents in each sub-organization.
+* **Clear assignment**: A user sees the documents of the sub-organization they are assigned to. Sub-organizations do not carry their own rights; what a user may do is set with [Groups and Permissions](../groups-and-permissions/README.md).
 
 ## Sub-organization list
 
 | Column | Description |
 |--------|-------------|
 | **Name** | The name of the sub-organization. |
-| **Description** | A brief description of the sub-organization's purpose. |
-| **Actions** | Row menu with **Manage Users**, **Edit** and **Delete**. |
+| **Description** | A brief description of the sub-organization's purpose; shown as "-" if empty. |
+| **Actions** | Row menu with **Manage users**, **Edit** and **Delete**. |
 
-Use the **Search** bar to find sub-organizations by name.
+Use the **Search Sub-Organization** bar to find sub-organizations by name; the list filters while you type. The columns can be sorted and reordered by dragging; DocBits remembers your sort order.
 
 ## Create a sub-organization
 
 1. Click the **+ New** button in the top-right corner.
-2. Enter a **Name** and an optional **Description**.
-3. Click **Save**. The new sub-organization appears at the bottom of the list.
+2. Enter the **Field Name** (the name of the sub-organization, required) and an optional **Description**.
+3. Click **Save**.
+
+Rules for the name:
+
+* DocBits stores the name in **capital letters**, whatever you type ("north" becomes NORTH).
+* The form accepts letters, digits, underscores and spaces; other characters such as a hyphen are rejected.
+* The name must be unique within your organization; otherwise DocBits reports that another sub-organization with this name already exists.
+* The name can have up to 80 characters and the description up to 255.
+
+Creating a sub-organization only adds the name and description; it does not copy settings or documents from another unit.
 
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Dialog for creating a sub-organization with the fields Name and Description"><figcaption><p>The dialog for creating a sub-organization.</p></figcaption></figure>
 
 ## Manage users of a sub-organization
 
-Choose **Manage Users** in the row's **Actions** menu to see the users of the sub-organization.
+Choose **Manage users** in the row's **Actions** menu to see the users of the sub-organization. The dialog has a search field for the user name and an **Add User** button.
 
 <figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization-20261207.png" alt="List of the users of a sub-organization"><figcaption><p>The users of a sub-organization.</p></figcaption></figure>
 
@@ -48,23 +57,23 @@ To add a user, select the user in the **Add user** dialog. The option **Remove F
 
 <figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Dialog for adding a user to a sub-organization with the option to remove the user from other sub-organizations"><figcaption><p>Adding a user to a sub-organization.</p></figcaption></figure>
 
-User accounts themselves (name, rights, active state) are edited on the [Users](../users/README.md) page.
+To take a user out of the sub-organization, open the row menu of the user in the dialog and choose **Delete**. This only removes the assignment; the user account stays. User accounts themselves (name, rights, active state) are edited on the [Users](../users/README.md) page.
 
 ## Edit or delete a sub-organization
 
 * **Edit** in the row's **Actions** menu changes the **Name** and **Description**.
-* **Delete** asks for confirmation before it removes the sub-organization. Before you delete one, check which users and documents belong to it and move them as needed, so that nothing is left without an owner.
+* **Delete** asks for confirmation before it removes the sub-organization. The sub-organization is marked as deleted and disappears from the list, but nothing is moved or deleted with it: user assignments, documents and configuration are not migrated. A user who currently works in the deleted sub-organization is switched back to the main organization. You cannot undo the deletion on this page, so check which users and documents belong to the unit before you delete it.
 
-## Show Cross Organization Option
+## Show Cross Organisation Option
 
-This setting is a toggle at the top of the Sub-Organizations page. When it is on, **Cross** can be selected in the organization switcher, and the dashboard then shows documents from all sub-organizations in one combined view instead of only one.
+This setting is a toggle at the top of the Sub-Organizations page. It applies to the whole organization and is saved immediately. When it is on, **CROSS** can be selected in the organization switcher (which is shown once sub-organizations exist), and the dashboard then shows documents from all sub-organizations in one combined view instead of only one.
 
 ### How to use Cross
 
 1. Navigate to the **Dashboard**.
-2. In the top-right corner, where sub-organizations can be switched, select **Cross**.
+2. In the top-right corner, where sub-organizations can be switched, select **CROSS**.
 3. The page reloads, showing documents from all sub-organizations.
-4. To return to a single sub-organization view, deselect the **Cross** option.
+4. To return to a single sub-organization view, select one sub-organization in the switcher.
 
 <figure><img src="../../../../../.gitbook/assets/cross_org_switcher.png" alt="Cross sub-organisations switcher"><figcaption><p>Selecting Cross in the top-right organisation switcher</p></figcaption></figure>
 

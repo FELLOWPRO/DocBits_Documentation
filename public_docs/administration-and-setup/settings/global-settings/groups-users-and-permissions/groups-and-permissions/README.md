@@ -1,6 +1,6 @@
 # Groups and Permissions
 
-Groups and Permissions decide what users may do in DocBits and which documents they may see. You collect users in **groups** (for example *Accounts Payable* or *Procurement*) and give each group its own rights per document type and field. A user inherits the rights of every group they belong to, and organization administrators are never restricted by groups.
+Groups and Permissions decide what users may do in DocBits and which documents they may see. You collect users in **groups** (for example ACCOUNTS_PAYABLE or PROCUREMENT) and give each group its own rights per document type and field. A user inherits the rights of every group they belong to; if several groups grant different levels for the same action, the highest one applies. Organization administrators are never restricted by groups.
 
 Typical use: the Accounts Payable team should see and edit invoices but not delete them, and the purchasing team should only see purchase orders. You create one group per team, add the users and set the permissions once, instead of configuring every person separately.
 
@@ -14,7 +14,7 @@ DocBits Groups & Permissions Tutorial: Set User Roles, Access Rights & Secure Yo
 
 ## Switch the system on or off
 
-The toggle **Activate/de-activate Groups & Permissions** at the top of the page switches the whole group-based system on or off. While it is off, the group list is not shown and DocBits uses a simpler access model without group-based restrictions. What changes, and the risks of switching it off, are described in [Activating Permissions](activating-permissions.md).
+The toggle **Activate/de-activate Groups & Permissions** at the top of the page switches the whole group-based system on or off. The toggle saves immediately; there is no **Save** button. While it is off, the group list is not shown, the group settings stay stored but are not applied, and all users get full access. What changes, and the risks of switching it off, are described in [Activating Permissions](activating-permissions.md).
 
 ## The group navigator
 
@@ -22,11 +22,12 @@ The page is split into two panes. The left pane is the group navigator:
 
 | Element | Description |
 |---------|-------------|
-| **Search** | Filters the list of groups by name as you type. |
+| **Search Group** | Filters the list of groups by name and description as you type. |
 | **+ New** | Creates a new group. See [Create or edit a group](#create-or-edit-a-group). |
 | **Group entry** | Selects the group and opens its details in the right pane. Until a group is selected, the right pane shows *Select a group to view details*. |
 
-Each group entry has a **⋮** (more actions) menu:
+Each group entry has a **⋮** (more actions) menu. The details pane on the right offers the same actions as icon buttons (edit, manage access control, delete) and a close button.
+
 
 | Action | Description |
 |--------|-------------|
@@ -37,19 +38,20 @@ Each group entry has a **⋮** (more actions) menu:
 ## Create or edit a group
 
 1. Click **+ New** in the group navigator. To change an existing group, open its **⋮** menu and choose **Edit**.
-2. Enter a **Group Name** (required, up to 80 characters) and an optional **Description**.
+2. Enter a **Group Name** (required, up to 80 characters) and an optional **Description**. The name may contain only letters, digits and underscores; spaces and special characters are not allowed, so use a name such as ACCOUNTS_PAYABLE.
 3. Click **Save**. The new group appears in the navigator.
-4. Select the group, then add its users: choose **Add User**, select the user and click **Save**. The option **Remove From Other Groups** takes the user out of all other groups at the same time; leave it off if the user should keep their other groups.
+4. Select the group, then add its users in the **Group Members** card: choose **Add User**, select the user and click **Save**. The option **Remove From Other Groups** takes the user out of all other groups at the same time; leave it off (default) if the user should keep their other groups. The member list has its own search. To remove a member, use the delete action in the member's row; it takes effect immediately.
 5. Open **⋮ → Manage Access Control** and set what the group may do per document type and field (see [Access Control](access-control.md)).
 
 If a user cannot see a document or action they should, see [Troubleshooting](troubleshooting.md).
 
 ## Menu Tab Access
 
-The group details pane contains a **Menu tabs** section. It defines, for this group, which menu tabs the group's members may see:
+Administrators see a **Menu tabs** section in the group details pane. It defines, for this group, which menu tabs the group's members may see:
 
 * Tick a tab to grant it to this group.
 * Clear a tab to take it away from this group.
+* Each click is saved immediately; a short message confirms it.
 
 Every group is configured on its own, so two groups can see different menu tabs. The list only contains tabs that an administrator may hand to a group, currently the **Analytics dashboard**.
 

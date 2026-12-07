@@ -22,7 +22,7 @@ Uruguay CFE ha voci generiche, 24 e 25. Sono elencate anche E-Factura ed E-Nota 
 
 Le voci per le note di credito non hanno insiemi di componenti di estrazione dedicati nello stato esaminato. Conferma la versione CFE e la mappatura effettivamente utilizzata per fatture o note di credito.
 
-Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili; non certificano ogni file, requisito legale o distribuzione in produzione. Vedi [come leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
+Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili; non certificano ogni file, requisito legale o distribuzione in produzione. Vedi [come leggere la matrice dei componenti](README.md#leggere-correttamente-la-matrice-di-supporto).
 
 ## Matrice delle regole e dei componenti esaminati
 
@@ -35,7 +35,7 @@ Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencan
 | `URUGUAY CFE 25` | `INVOICE` | C / T / P / E |
 | `URUGUAY E-FACTURA` | `INVOICE` | C / T / P / E |
 
-C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un trattino indica che per questo formato e questo tipo di documento non è stato riportato alcun componente dedicato. Dettagli: [leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
+C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un trattino indica che per questo formato e questo tipo di documento non è stato riportato alcun componente dedicato. Dettagli: [leggere la matrice dei componenti](README.md#leggere-correttamente-la-matrice-di-supporto).
 
 ## Trovare la mappatura in DocBits
 
@@ -43,7 +43,7 @@ C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un t
 
 ## Prova prima della messa in produzione
 
-Prova un file sorgente rappresentativo prima di fare affidamento su un formato, come descritto in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione) e nelle [Verifiche di accettazione](README.md#verifiche-di-accettazione).
+Prova un file sorgente rappresentativo prima di fare affidamento su un formato, come descritto in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione) e nelle [Verifiche di accettazione](README.md#verificare-un-formato-nellorganizzazione).
 
 ## Riferimento al formato correlato
 

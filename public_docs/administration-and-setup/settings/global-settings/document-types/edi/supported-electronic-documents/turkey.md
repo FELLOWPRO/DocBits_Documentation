@@ -22,7 +22,7 @@ Turkey E-Fatura ed E-Arsiv sono famiglie configurate separate.
 
 Controlla il profilo sorgente e la struttura del documento. L’etichetta della famiglia non identifica ogni versione UBL-TR né dimostra la consegna tramite la piattaforma fiscale.
 
-Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili; non certificano ogni file, requisito legale o distribuzione in produzione. Vedi [come leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
+Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencano le regole e i componenti di configurazione disponibili; non certificano ogni file, requisito legale o distribuzione in produzione. Vedi [come leggere la matrice dei componenti](README.md#leggere-correttamente-la-matrice-di-supporto).
 
 ## Matrice delle regole e dei componenti esaminati
 
@@ -31,7 +31,7 @@ Le tabelle riflettono una verifica della configurazione di ottobre 2026. Elencan
 | `TURKEY E-ARSIV` | `INVOICE` | C / T / P / E |
 | `TURKEY E-FATURA` | `INVOICE` | C / T / P / E |
 
-C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un trattino indica che per questo formato e questo tipo di documento non è stato riportato alcun componente dedicato. Dettagli: [leggere la matrice dei componenti](README.md#leggere-la-matrice-dei-componenti-nelle-pagine-dei-paesi).
+C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un trattino indica che per questo formato e questo tipo di documento non è stato riportato alcun componente dedicato. Dettagli: [leggere la matrice dei componenti](README.md#leggere-correttamente-la-matrice-di-supporto).
 
 ## Trovare la mappatura in DocBits
 
@@ -39,7 +39,7 @@ C = classificazione, T = Transformation, P = Preview, E = Extraction Paths. Un t
 
 ## Prova prima della messa in produzione
 
-Prova un file sorgente rappresentativo prima di fare affidamento su un formato, come descritto in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione) e nelle [Verifiche di accettazione](README.md#verifiche-di-accettazione).
+Prova un file sorgente rappresentativo prima di fare affidamento su un formato, come descritto in [Verificare un formato nell’organizzazione](README.md#verificare-un-formato-nellorganizzazione) e nelle [Verifiche di accettazione](README.md#verificare-un-formato-nellorganizzazione).
 
 ## Riferimento al formato correlato
 

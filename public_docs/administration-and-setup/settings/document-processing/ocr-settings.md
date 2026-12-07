@@ -28,7 +28,15 @@ Wenn ein Dokument die festgelegte Qualität nicht erreicht, bietet DocBits drei 
 
 * **E-Text verwenden, falls verfügbar:** Wenn diese Option aktiviert ist, verwendet DocBits eingebetteten elektronischen Text, beispielsweise aus PDF-Dateien, anstatt eine OCR-Erkennung durchzuführen. Das kann erneute OCR vermeiden. Eingebetteter Text kann jedoch fehlen, fehlerhaft sein oder eine ungeeignete Reihenfolge haben. Prüfen Sie die Ergebnisse für Felder und Tabellen mit Ihren Dokumenten; eine höhere Genauigkeit ist nicht garantiert.
 * **DESKEW verwenden, wenn verfügbar:** Diese Option richtet schief eingescannte Dokumente aus. Das kann die OCR-Erkennung unterstützen.
-* **AI OCR Version:** Hier wählen Sie eine bestimmte Version der KI-basierten OCR-Engine aus. Das kann hilfreich sein, wenn die ausgewählte Version nicht die gewünschten Ergebnisse liefert oder Sie Probleme mit der OCR-Leistung oder -Genauigkeit untersuchen.
+*   **AI OCR Version**\
+    Legt fest, welche Version der KI-Texterkennung von DocBits Ihre Dokumente liest. Neben den nummerierten Versionen (**1\_2**, **2\_0**, **2\_1**) können Sie **Nexus** oder **Nexus Classic** wählen.
+
+    * **Nexus** ist die neue OCR-Version. Sie liest Text so, wie er gedruckt ist. Eine Dokumentnummer wie `D-64372` wird als ein einzelnes Element erkannt.
+    * **Nexus Classic** liest dieselben Dokumente, behandelt Satzzeichen wie Bindestriche aber als eigene Elemente, sodass aus `D-64372` dann `D - 64372` wird.
+
+    **Welche Version soll ich wählen?** Verwenden Sie für neue Einrichtungen **Nexus**. Wenn Sie bereits Extraktionsregeln haben, die mit einer früheren OCR-Version eingerichtet wurden, wählen Sie **Nexus Classic**. Ihre bestehenden Regeln funktionieren dann genau wie bisher, und Sie müssen sie nicht neu aufbauen.
+
+    Sie können die Version auch wechseln, wenn die Ergebnisse nicht Ihren Erwartungen entsprechen oder Sie die OCR-Qualität untersuchen. Bewegen Sie den Mauszeiger über das Hilfesymbol neben **AI OCR Version**, um im Programm eine kurze Erklärung zu sehen.
 
 ## OCR-Einstellungen für Tabellen
 

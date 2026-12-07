@@ -9,30 +9,30 @@ Ten przewodnik przeprowadzi Cię przez proces konfiguracji, aby upewnić się, �
 
 ### **Krok 1: Ustaw Listę Wartości**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Lista Wartości**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Wyszukaj dane główne** -> **Lista wartości**.
 
     ![Otwarte menu Ustawienia z grupą Przetwarzanie Dokumentów i pozycją Lista Wartości](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FsOvkQi6jHPOqhlU2lCRO%252FTaxCodes_1.png%3Falt%3Dmedia%26token%3Dbf6cb4a5-9d82-40d0-8222-68788d44bf16\&width=768\&dpr=4\&quality=100\&sign=5145579e\&sv=2)
-2.  Kliknij **New**.
+2.  Kliknij **Nowy**.
 
-    ![Strona Lista Wartości z istniejącymi listami i przyciskiem Nowy](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fnnoys71KFjrJz97lPu2F%252FTaxCodes_2.png%3Falt%3Dmedia%26token%3D26c8ba44-7e3f-437e-abd6-d09993231f2a\&width=768\&dpr=4\&quality=100\&sign=20bede4e\&sv=2)
-3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Save**.
+    ![Strona Lista Wartości z istniejącymi listami i przyciskiem Nowy](../../../.gitbook/assets/taxcodes-2-20261207-pl.png)
+3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Zapisz**.
 
-    ![Okno Nowa lista z nazwą Tax_Country](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FVH48FUS9K0rT7PoTNqnw%252FTaxCodes_3.png%3Falt%3Dmedia%26token%3Daf31c7a7-28d5-48cd-98b0-40a7a4370168\&width=768\&dpr=4\&quality=100\&sign=7627670e\&sv=2)
+    ![Okno Utwórz nową listę z nazwą Tax_Country](../../../.gitbook/assets/taxcodes-3-20261207-pl.png)
 4.  Utwórz trzy dodatkowe listy:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_28.png" alt="Okno Nowa lista z nazwą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_29.png" alt="Okno Nowa lista z nazwą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_30.png" alt="Okno Nowa lista z nazwą Tax_Code_Free"><figcaption></figcaption></figure></div>
-5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Dodaj Wiersz**, aby dodać nowy wiersz.
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Free"><figcaption></figcaption></figure></div>
+5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Dodaj wiersz**, aby dodać nowy wiersz.
 
-    ![Strona Lista Wartości z przyciskiem Dodaj Wiersz pod otwartą listą](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FIQ9cEPZ9lnn2SP00Y63z%252FTaxCode_4.png%3Falt%3Dmedia%26token%3D52497d98-a1d9-4bbb-a097-36d065b5bbe6\&width=768\&dpr=4\&quality=100\&sign=c85a13ef\&sv=2)
-6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Save**, aby zapisać zmiany.
+    ![Strona Lista Wartości z przyciskiem Dodaj Wiersz pod otwartą listą](../../../.gitbook/assets/taxcode-4-20261207-pl.png)
+6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Zapisz**, aby zapisać zmiany.
 
-    * Jeśli masz wiele wartości, możesz kliknąć **Dodaj Więcej Wartości**, aby je dodać.
+    * Przy wielu kodach dodaj i zapisz jeden wiersz na każdą wartość na odpowiedniej liście.
 
-    <div><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2lnyo3G6vlowfPiN0Nb5%252FTaxCodes_5.png%3Falt%3Dmedia%26token%3D52280de9-dd51-4bee-baf8-2b77a2209675&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=fb8c44b8&#x26;sv=2" alt="Okno Utwórz wartości z kodem podatkowym LN w polu Nazwa"> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
+    <div><img src="../../../.gitbook/assets/taxcodes-5-20261207-pl.png" alt="Panel Utwórz wartości z wartością DE w polu Wartość"> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
 
     * **UWAGA:** Możesz znaleźć Kody Podatkowe w LN pod: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -40,40 +40,40 @@ Ten przewodnik przeprowadzi Cię przez proces konfiguracji, aby upewnić się, �
 
 ### **Krok 2: Dodaj Pola w DocBits**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Typy dokumentów**.
 
     ![Otwarte menu Ustawienia Globalne z pozycją Typy Dokumentów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJFsiV4Pzbj8vIhqJfDaJ%252FTaxCodes_6.png%3Falt%3Dmedia%26token%3D203ddd31-195e-4cc3-87f7-d1b12fc3013c\&width=768\&dpr=4\&quality=100\&sign=a64ef7b9\&sv=2)
-2.  Wybierz menu **Fields** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
+2.  Wybierz menu **Pola** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
 
-    ![Strona Typy Dokumentów z menu Pola pod każdym typem dokumentu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff653FGmIYXrNbhOzfSP8%252FTaxCodes_7.png%3Falt%3Dmedia%26token%3D1bd1abe5-8921-4e36-8e92-581c30c4bfbf\&width=768\&dpr=4\&quality=100\&sign=2b6009a0\&sv=2)
-3.  W sekcji **VAT & Kwoty** utwórz sześć nowych pól w następujący sposób:
+    ![Strona Typy Dokumentów z menu Pola pod każdym typem dokumentu](../../../.gitbook/assets/taxcodes-7-20261207-pl.png)
+3.  W grupie **Stawki i kwoty podatku** utwórz sześć nowych pól w następujący sposób:
 
-    ![Karta Pola z grupą VAT i Kwoty oraz przyciskiem Utwórz Nowy](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fl3HFRkxlZabhjj5loD6H%252FTaxCodes_8.png%3Falt%3Dmedia%26token%3D2c3f1ed1-4be7-4708-baa6-d7afe2b4b39a\&width=768\&dpr=4\&quality=100\&sign=5ffbe154\&sv=2)
+    ![Karta Pola z grupą Stawki i kwoty podatku oraz przyciskiem Utwórz pole](../../../.gitbook/assets/taxcodes-8-20261207-pl.png)
 
-<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Nazwa</strong></td><td><strong>Tytuł</strong></td><td><strong>Typ Pola</strong></td><td><strong>Lista Wartości</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Nazwa</strong></td><td><strong>Tytuł</strong></td><td><strong>Typ Pola</strong></td><td><strong>Lista Wartości</strong></td></tr><tr><td><code>tax_country</code></td><td>Kraj podatku</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Kraj podatku obniżony</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Kraj podatku zwolniony</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Kod podatkowy</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Kod podatkowy obniżony</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Kod podatkowy zwolniony</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_10.png" alt="Okno Szczegóły pola dokumentu dla tax_country z typem Dropdown i listą Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_11.png" alt="Okno Szczegóły pola dokumentu dla tax_country_2 z tytułem Tax Country Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_12.png" alt="Okno Szczegóły pola dokumentu dla tax_country_3 z tytułem Tax Country Free"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country z typem Dropdown i listą Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country_2 z tytułem Kraj podatku obniżony"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country_3 z tytułem Kraj podatku zwolniony"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_13.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country z listą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_14.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_2 z listą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_3 z listą Tax_Code_Free"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country z listą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_2 z listą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_3 z listą Tax_Code_Free"><figcaption></figcaption></figure></div>
 
-4.  Po zapisaniu każdego pola, kliknij na **Zapisz Ustawienia**, aby zastosować zmiany.
+4.  Po zapisaniu każdego pola, kliknij na **Zapisz ustawienia**, aby zastosować zmiany.
 
-    ![Karta Pola z przyciskiem Zapisz Ustawienia nad listą pól](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGFJtph4tpOZIWglbHxrf%252FTaxCodes_20.png%3Falt%3Dmedia%26token%3Db2f950b0-5198-4b6c-ae28-aa1cdf2dad57\&width=768\&dpr=4\&quality=100\&sign=bf4f16b7\&sv=2)
+    ![Karta Pola z przyciskiem Zapisz ustawienia nad listą pól](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGFJtph4tpOZIWglbHxrf%252FTaxCodes_20.png%3Falt%3Dmedia%26token%3Db2f950b0-5198-4b6c-ae28-aa1cdf2dad57\&width=768\&dpr=4\&quality=100\&sign=bf4f16b7\&sv=2)
 
 ### **Krok 3: Edytuj Układ**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Typy dokumentów**.
 
     ![Otwarte menu Ustawienia Globalne z pozycją Typy Dokumentów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJFsiV4Pzbj8vIhqJfDaJ%252FTaxCodes_6.png%3Falt%3Dmedia%26token%3D203ddd31-195e-4cc3-87f7-d1b12fc3013c\&width=768\&dpr=4\&quality=100\&sign=a64ef7b9\&sv=2)
-2.  Otwórz menu **Edytuj Układ** dla Typu Dokumentu, który chcesz edytować.
+2.  Otwórz menu **Układy** dla Typu Dokumentu, który chcesz edytować.
 
-    ![Strona Typy Dokumentów z odnośnikiem Edytuj układ pod każdym typem dokumentu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FnxkuI9bosmKKLPq0gIxC%252FTaxCodes_19.png%3Falt%3Dmedia%26token%3Db7163eab-5a37-4395-b433-537525d7b461\&width=768\&dpr=4\&quality=100\&sign=c04ece2f\&sv=2)
+    ![Strona Typy Dokumentów z odnośnikiem Układy pod każdym typem dokumentu](../../../.gitbook/assets/taxcodes-19-20261207-pl.png)
 3.  Wybierz odpowiedni **Pochodzenie Dokumentu**, dla którego chcesz zastosować Kody Podatkowe.
 
     ![Layout Builder z wyborem pochodzenia dokumentu i paskiem narzędzi szablonu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FbkrJ56Qw3WawokWz2gnb%252FTaxCodes_26.png%3Falt%3Dmedia%26token%3Dc588a68a-6a33-4128-9f56-9912b544f85b\&width=768\&dpr=4\&quality=100\&sign=4a4bc036\&sv=2)
 4.  Przewiń w dół do sekcji **Tax Details**.
 
-    ![Layout Builder z grupą Szczegóły Podatku i jej polami w drzewie elementów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FyzQhwyhrp9i4V9pb85lq%252FTaxCodes_21.png%3Falt%3Dmedia%26token%3D20ee020b-20a5-4d55-b8a6-960bda821625\&width=768\&dpr=4\&quality=100\&sign=d88578ee\&sv=2)
+    ![Layout Builder z grupą Szczegóły Podatku i jej polami w drzewie elementów](../../../.gitbook/assets/taxcodes-21-20261207-pl.png)
 5. Rozwiń menu rozwijane **Elementy Formularza**.
 6.  W sekcji **Tax Details** użyj narzędzia **Horizontal Separator**. Przeciągnij i upuść je między podsekcjami w sekcji podatkowej, aby wyraźnie je oddzielić i zredukować zamieszanie.
 
@@ -99,30 +99,30 @@ Po przesłaniu nowego dokumentu do DocBits z wybranymi odpowiednimi ustawieniami
 
 ### **Krok 1: Ustaw Listę Wartości**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Lista Wartości**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Wyszukaj dane główne** -> **Lista wartości**.
 
     ![Otwarte menu Ustawienia z grupą Przetwarzanie Dokumentów i pozycją Lista Wartości](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FsOvkQi6jHPOqhlU2lCRO%252FTaxCodes_1.png%3Falt%3Dmedia%26token%3Dbf6cb4a5-9d82-40d0-8222-68788d44bf16\&width=768\&dpr=4\&quality=100\&sign=5145579e\&sv=2)
-2.  Kliknij **New**.
+2.  Kliknij **Nowy**.
 
-    ![Strona Lista Wartości z istniejącymi listami i przyciskiem Nowy](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fnnoys71KFjrJz97lPu2F%252FTaxCodes_2.png%3Falt%3Dmedia%26token%3D26c8ba44-7e3f-437e-abd6-d09993231f2a\&width=768\&dpr=4\&quality=100\&sign=20bede4e\&sv=2)
-3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Save**.
+    ![Strona Lista Wartości z istniejącymi listami i przyciskiem Nowy](../../../.gitbook/assets/taxcodes-2-20261207-pl.png)
+3.  Utwórz listę o nazwie `Tax_Country` i kliknij **Zapisz**.
 
-    ![Okno Nowa lista z nazwą Tax_Country](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FVH48FUS9K0rT7PoTNqnw%252FTaxCodes_3.png%3Falt%3Dmedia%26token%3Daf31c7a7-28d5-48cd-98b0-40a7a4370168\&width=768\&dpr=4\&quality=100\&sign=7627670e\&sv=2)
+    ![Okno Utwórz nową listę z nazwą Tax_Country](../../../.gitbook/assets/taxcodes-3-20261207-pl.png)
 4.  Utwórz trzy dodatkowe listy:
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div><figure><img src="../../../.gitbook/assets/TaxCodes_28.png" alt="Okno Nowa lista z nazwą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_29.png" alt="Okno Nowa lista z nazwą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_30.png" alt="Okno Nowa lista z nazwą Tax_Code_Free"><figcaption></figcaption></figure></div>
-5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Dodaj Wiersz**, aby dodać nowy wiersz.
+    <div><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-pl.png" alt="Okno Utwórz nową listę z nazwą Tax_Code_Free"><figcaption></figcaption></figure></div>
+5.  Kliknij na jedną z nowo utworzonych list, aby ją otworzyć. Następnie naciśnij przycisk **Dodaj wiersz**, aby dodać nowy wiersz.
 
-    ![Strona Lista Wartości z przyciskiem Dodaj Wiersz pod otwartą listą](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FIQ9cEPZ9lnn2SP00Y63z%252FTaxCode_4.png%3Falt%3Dmedia%26token%3D52497d98-a1d9-4bbb-a097-36d065b5bbe6\&width=768\&dpr=4\&quality=100\&sign=c85a13ef\&sv=2)
-6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Save**, aby zapisać zmiany.
+    ![Strona Lista Wartości z przyciskiem Dodaj Wiersz pod otwartą listą](../../../.gitbook/assets/taxcode-4-20261207-pl.png)
+6.  Wprowadź odpowiednie wartości z **LN** i naciśnij **Zapisz**, aby zapisać zmiany.
 
-    * Jeśli masz wiele wartości, możesz kliknąć **Dodaj Więcej Wartości**, aby je dodać.
+    * Przy wielu kodach dodaj i zapisz jeden wiersz na każdą wartość na odpowiedniej liście.
 
-    <div><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2lnyo3G6vlowfPiN0Nb5%252FTaxCodes_5.png%3Falt%3Dmedia%26token%3D52280de9-dd51-4bee-baf8-2b77a2209675&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=fb8c44b8&#x26;sv=2" alt="Okno Utwórz wartości z kodem podatkowym LN w polu Nazwa"> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
+    <div><img src="../../../.gitbook/assets/taxcodes-5-20261207-pl.png" alt="Panel Utwórz wartości z wartością DE w polu Wartość"> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-pl.png" alt="Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości."><figcaption><p>Formularz nowej wartości: podorganizacja, synonimy i tłumaczenia. Nie wpisano ani nie zapisano wartości; wybór języka dotyczy tłumaczenia wartości.</p></figcaption></figure></div>
 
     * **UWAGA:** Możesz znaleźć Kody Podatkowe w LN pod: **Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -130,40 +130,40 @@ Po przesłaniu nowego dokumentu do DocBits z wybranymi odpowiednimi ustawieniami
 
 ### **Krok 2: Dodaj Pola w DocBits**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Typy dokumentów**.
 
     ![Otwarte menu Ustawienia Globalne z pozycją Typy Dokumentów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJFsiV4Pzbj8vIhqJfDaJ%252FTaxCodes_6.png%3Falt%3Dmedia%26token%3D203ddd31-195e-4cc3-87f7-d1b12fc3013c\&width=768\&dpr=4\&quality=100\&sign=a64ef7b9\&sv=2)
-2.  Wybierz menu **Fields** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
+2.  Wybierz menu **Pola** odpowiadające Typowi Dokumentu, w którym chcesz dodać pola.
 
-    ![Strona Typy Dokumentów z menu Pola pod każdym typem dokumentu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff653FGmIYXrNbhOzfSP8%252FTaxCodes_7.png%3Falt%3Dmedia%26token%3D1bd1abe5-8921-4e36-8e92-581c30c4bfbf\&width=768\&dpr=4\&quality=100\&sign=2b6009a0\&sv=2)
-3.  W sekcji **VAT & Kwoty** utwórz sześć nowych pól w następujący sposób:
+    ![Strona Typy Dokumentów z menu Pola pod każdym typem dokumentu](../../../.gitbook/assets/taxcodes-7-20261207-pl.png)
+3.  W grupie **Stawki i kwoty podatku** utwórz sześć nowych pól w następujący sposób:
 
-    ![Karta Pola z grupą VAT i Kwoty oraz przyciskiem Utwórz Nowy](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Fl3HFRkxlZabhjj5loD6H%252FTaxCodes_8.png%3Falt%3Dmedia%26token%3D2c3f1ed1-4be7-4708-baa6-d7afe2b4b39a\&width=768\&dpr=4\&quality=100\&sign=5ffbe154\&sv=2)
+    ![Karta Pola z grupą Stawki i kwoty podatku oraz przyciskiem Utwórz pole](../../../.gitbook/assets/taxcodes-8-20261207-pl.png)
 
-<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Nazwa</strong></td><td><strong>Tytuł</strong></td><td><strong>Typ Pola</strong></td><td><strong>Lista Wartości</strong></td></tr><tr><td><code>tax_country</code></td><td>Tax Country</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Tax Country Reduced</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Tax Country Free</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Tax Code</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Tax Code Reduced</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Tax Code Free</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>Nazwa</strong></td><td><strong>Tytuł</strong></td><td><strong>Typ Pola</strong></td><td><strong>Lista Wartości</strong></td></tr><tr><td><code>tax_country</code></td><td>Kraj podatku</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>Kraj podatku obniżony</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>Kraj podatku zwolniony</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>Kod podatkowy</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>Kod podatkowy obniżony</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>Kod podatkowy zwolniony</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_10.png" alt="Okno Szczegóły pola dokumentu dla tax_country z typem Dropdown i listą Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_11.png" alt="Okno Szczegóły pola dokumentu dla tax_country_2 z tytułem Tax Country Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_12.png" alt="Okno Szczegóły pola dokumentu dla tax_country_3 z tytułem Tax Country Free"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country z typem Dropdown i listą Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country_2 z tytułem Kraj podatku obniżony"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_country_3 z tytułem Kraj podatku zwolniony"><figcaption></figcaption></figure></div>
 
-<div><figure><img src="../../../.gitbook/assets/TaxCodes_13.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country z listą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_14.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_2 z listą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_3 z listą Tax_Code_Free"><figcaption></figcaption></figure></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country z listą Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-pl.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_2 z listą Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/TaxCodes_15.png" alt="Okno Szczegóły pola dokumentu dla tax_code_without_country_3 z listą Tax_Code_Free"><figcaption></figcaption></figure></div>
 
-4.  Po zapisaniu każdego pola, kliknij na **Zapisz Ustawienia**, aby zastosować zmiany.
+4.  Po zapisaniu każdego pola, kliknij na **Zapisz ustawienia**, aby zastosować zmiany.
 
-    ![Karta Pola z przyciskiem Zapisz Ustawienia nad listą pól](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGFJtph4tpOZIWglbHxrf%252FTaxCodes_20.png%3Falt%3Dmedia%26token%3Db2f950b0-5198-4b6c-ae28-aa1cdf2dad57\&width=768\&dpr=4\&quality=100\&sign=bf4f16b7\&sv=2)
+    ![Karta Pola z przyciskiem Zapisz ustawienia nad listą pól](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FGFJtph4tpOZIWglbHxrf%252FTaxCodes_20.png%3Falt%3Dmedia%26token%3Db2f950b0-5198-4b6c-ae28-aa1cdf2dad57\&width=768\&dpr=4\&quality=100\&sign=bf4f16b7\&sv=2)
 
 ### **Krok 3: Edytuj Układ**
 
-1.  Przejdź do **Settings** -> **Document Processing** -> **Document Types**.
+1.  Przejdź do **Ustawienia** -> **Przetwarzanie dokumentów** -> **Typy dokumentów**.
 
     ![Otwarte menu Ustawienia Globalne z pozycją Typy Dokumentów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FJFsiV4Pzbj8vIhqJfDaJ%252FTaxCodes_6.png%3Falt%3Dmedia%26token%3D203ddd31-195e-4cc3-87f7-d1b12fc3013c\&width=768\&dpr=4\&quality=100\&sign=a64ef7b9\&sv=2)
-2.  Otwórz menu **Edytuj Układ** dla Typu Dokumentu, który chcesz edytować.
+2.  Otwórz menu **Układy** dla Typu Dokumentu, który chcesz edytować.
 
-    ![Strona Typy Dokumentów z odnośnikiem Edytuj układ pod każdym typem dokumentu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FnxkuI9bosmKKLPq0gIxC%252FTaxCodes_19.png%3Falt%3Dmedia%26token%3Db7163eab-5a37-4395-b433-537525d7b461\&width=768\&dpr=4\&quality=100\&sign=c04ece2f\&sv=2)
+    ![Strona Typy Dokumentów z odnośnikiem Układy pod każdym typem dokumentu](../../../.gitbook/assets/taxcodes-19-20261207-pl.png)
 3.  Wybierz odpowiedni **Pochodzenie Dokumentu**, dla którego chcesz zastosować Kody Podatkowe.
 
     ![Layout Builder z wyborem pochodzenia dokumentu i paskiem narzędzi szablonu](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FbkrJ56Qw3WawokWz2gnb%252FTaxCodes_26.png%3Falt%3Dmedia%26token%3Dc588a68a-6a33-4128-9f56-9912b544f85b\&width=768\&dpr=4\&quality=100\&sign=4a4bc036\&sv=2)
 4.  Przewiń w dół do sekcji **Tax Details**.
 
-    ![Layout Builder z grupą Szczegóły Podatku i jej polami w drzewie elementów](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FyzQhwyhrp9i4V9pb85lq%252FTaxCodes_21.png%3Falt%3Dmedia%26token%3D20ee020b-20a5-4d55-b8a6-960bda821625\&width=768\&dpr=4\&quality=100\&sign=d88578ee\&sv=2)
+    ![Layout Builder z grupą Szczegóły Podatku i jej polami w drzewie elementów](../../../.gitbook/assets/taxcodes-21-20261207-pl.png)
 5. Rozwiń menu rozwijane **Elementy Formularza**.
 6.  W sekcji Tax Details użyj narzędzia **Sub Group**. Przeciągnij i upuść je obok istniejącego pola.
 

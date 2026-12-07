@@ -43,7 +43,7 @@ Jeżeli dokument nie spełnia określonego poziomu jakości, DocBits udostępnia
 
     Wersję możesz też zmienić, jeśli wyniki nie spełniają oczekiwań lub gdy badasz jakość OCR. Najedź kursorem na ikonę pomocy obok **Wersja AI OCR**, aby zobaczyć krótkie wyjaśnienie w aplikacji.
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-pl.png" alt="Ogólne ustawienia OCR: korzystanie z osadzonego tekstu, prostowanie obrazu i wybór wersji OCR."><figcaption><p>Ogólne ustawienia OCR: korzystanie z osadzonego tekstu, prostowanie obrazu i wybór wersji OCR.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-pl.png" alt="Ogólne ustawienia OCR z otwartą listą wersji AI OCR: 1_2, 2_0, 2_1, Nexus i Nexus Classic"><figcaption><p>Ogólne ustawienia OCR z otwartą listą wersji AI OCR: 1_2, 2_0, 2_1, Nexus i Nexus Classic</p></figcaption></figure>
 
 ## Ustawienia OCR dla tabel
 

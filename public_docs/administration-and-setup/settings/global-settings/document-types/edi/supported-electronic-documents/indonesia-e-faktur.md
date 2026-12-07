@@ -1,31 +1,35 @@
 ---
-description: Supporto per documenti elettronici INDONESIA E-FAKTUR in DocBits
+description: "Supporto per documenti elettronici INDONESIA E-FAKTUR in DocBits"
 ---
 
 # 🇮🇩 INDONESIA E-FAKTUR
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Indonesia](indonesia.md). La voce non indica un numero di versione. Confermate il contenuto XML effettivo; una fattura stampata o un’immagine QR non dimostrano il supporto XML.
+**Prima di fare affidamento su questo formato.** La voce non indica un numero di versione. Confermate il contenuto XML effettivo; una fattura stampata o un’immagine QR non dimostrano il supporto XML. Panoramica del paese: [Indonesia](indonesia.md).
 {% endhint %}
 
-| Proprietà             | Valore                                     |
-| --------------------- | ------------------------------------------ |
-| **Paese / Regione**   | Indonesia                                  |
-| **Tipi di documento** | Tax Invoice (Faktur Pajak)                 |
-| **Formato**           | XML/CSV                                    |
-| **Standard**          | e-Faktur (DJP - Direktorat Jenderal Pajak) |
+| Proprietà | Valore |
+| --- | --- |
+| **Paese / Regione** | Indonesia |
+| **Tipi di documento** | Fattura fiscale (Faktur Pajak) |
+| **Formato** | XML/CSV |
+| **Standard** | e-Faktur (DJP - Direktorat Jenderal Pajak) |
 
 e-Faktur è il sistema indonesiano di fattura fiscale elettronica gestito dalla Direzione generale delle imposte (DJP). È obbligatorio per tutti i contribuenti PKP (Pengusaha Kena Pajak) e include il numero di serie NSFP (Nomor Seri Faktur Pajak), gli identificativi fiscali NPWP e i calcoli del PPN (IVA).
 
-## Stato del supporto
+## Dove trovarlo
 
-| Componente         | Stato       |
-| ------------------ | ----------- |
-| Anteprima          | ✅ Supported |
-| Estrazione campi   | ✅ Supported |
-| Trasformazione     | ✅ Supported |
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 

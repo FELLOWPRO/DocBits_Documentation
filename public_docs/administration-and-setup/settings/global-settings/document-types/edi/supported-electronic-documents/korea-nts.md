@@ -1,31 +1,31 @@
 ---
-description: Supporto per documenti elettronici KOREA NTS in DocBits
+description: "Supporto per documenti elettronici KOREA NTS in DocBits"
 ---
 
 # 🇰🇷 KOREA NTS
 
-<!-- edocs-country-scope -->
+Usate questa pagina quando ricevete documenti fiscali coreani nella struttura XML del National Tax Service (NTS). DocBits legge l’XML come dati strutturati e lo usa per l’anteprima e per i campi della fattura.
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Corea del Sud](korea.md). Le etichette non indicano una versione. Abbinate la struttura XML effettiva e non considerate l’estrazione una prova dell’accettazione da parte della piattaforma fiscale.
+DocBits legge il file, lo mostra nell’anteprima e compila i campi della fattura. Non invia nulla alla piattaforma fiscale coreana e un file letto correttamente non dimostra che la piattaforma fiscale coreana lo abbia accettato. Korea NTS e [Korea E-Tax Invoice](korea-e-tax-invoice.md) sono voci separate senza numero di pubblicazione: confrontate quindi la struttura XML del file con la voce.
 {% endhint %}
 
-| Proprietà             | Valore                     |
-| --------------------- | -------------------------- |
-| **Paese / Regione**   | Corea del Sud              |
-| **Tipi di documento** | Tax Invoice, Cash Receipt  |
-| **Formato**           | XML                        |
-| **Standard**          | NTS (National Tax Service) |
+| Proprietà | Valore |
+| --- | --- |
+| **Paese / Regione** | Corea del Sud |
+| **Tipi di documento** | Fattura fiscale, ricevuta di cassa |
+| **Formato** | XML |
+| **Standard** | NTS (National Tax Service) |
 
 Korea NTS indica il più ampio sistema di documenti elettronici del National Tax Service, che comprende fatture fiscali, ricevute di cassa e altri documenti di natura fiscale. DocBits elabora i documenti NTS ed estrae tutti i campi standard, inclusi i numeri di registrazione aziendale, i valori di fornitura e gli importi delle imposte.
 
-## Stato del supporto
+## Come lo gestisce DocBits
 
-| Componente         | Stato       |
-| ------------------ | ----------- |
-| Anteprima          | ✅ Supported |
-| Estrazione campi   | ✅ Supported |
-| Trasformazione     | ✅ Supported |
+DocBits dispone di una voce di formato dedicata a questo standard (etichetta esatta: `KOREA NTS`). Per le fatture sono disponibili classificazione, trasformazione, anteprima e percorsi di estrazione. I componenti di configurazione esatti sono elencati nella [guida Corea del Sud](korea.md). Potete verificare o sostituire la mappatura in **Impostazioni → Elaborazione Documenti → Tipi di documento → E-Doc**; le impostazioni della vostra organizzazione hanno la precedenza su quelle predefinite.
+
+## Limiti
+
+* La voce non ha un numero di pubblicazione. Confrontate la struttura XML effettiva del file e provate documenti rappresentativi.
 
 ## Anteprima predefinita
 
@@ -34,4 +34,5 @@ Korea NTS indica il più ampio sistema di documenti elettronici del National Tax
 ## Correlati
 
 * [Documenti elettronici supportati](./)
+* [Guida Corea del Sud](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

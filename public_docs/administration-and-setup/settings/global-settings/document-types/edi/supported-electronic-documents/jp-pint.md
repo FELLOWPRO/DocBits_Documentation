@@ -1,31 +1,39 @@
 ---
-description: Supporto per documenti elettronici JP PINT in DocBits
+description: "Supporto per documenti elettronici JP PINT in DocBits"
 ---
 
 # 🇯🇵 JP PINT
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Giappone](japan.md). La fatturazione da parte del cliente è una variante del processo aziendale, non una scelta di lingua. Verificate l’identificatore di personalizzazione e la variante configurata.
+**Prima di fare affidamento su questo formato.** La fatturazione da parte del cliente è una variante del processo aziendale, non una scelta di lingua. Verificate l’identificatore di personalizzazione e la variante configurata. Panoramica del paese: [Giappone](japan.md).
 {% endhint %}
 
-| Proprietà             | Valore                                         |
-| --------------------- | ---------------------------------------------- |
-| **Paese / Regione**   | Giappone                                       |
-| **Tipi di documento** | Invoice                                        |
-| **Formato**           | UBL 2.1 XML                                    |
-| **Standard**          | JP PINT (Peppol International Model for Japan) |
+| Proprietà | Valore |
+| --- | --- |
+| **Paese / Regione** | Giappone |
+| **Tipi di documento** | Fattura |
+| **Formato** | UBL 2.1 XML |
+| **Standard** | JP PINT (Peppol International Model for Japan) |
 
 JP PINT è l'implementazione giapponese del modello di fattura Peppol International (PINT). Adatta lo standard Peppol globale alle esigenze commerciali giapponesi, incluso il supporto per il sistema delle fatture qualificate (適格請求書) introdotto con la revisione della legge sull'imposta sui consumi.
 
-## Stato del supporto
+## Autofatturazione
 
-| Componente         | Stato       |
-| ------------------ | ----------- |
-| Anteprima          | ✅ Supported |
-| Estrazione campi   | ✅ Supported |
-| Trasformazione     | ✅ Supported |
+DocBits dispone anche di una voce **JP PINT Self-Billing** per la variante di autofatturazione. Nell’autofatturazione la fattura viene emessa dall’acquirente per conto del fornitore, come consentito a condizioni specifiche dalla normativa fiscale giapponese. Segue la stessa struttura JP PINT con i ruoli delle parti invertiti e in DocBits viene mostrata come fattura di autofatturazione (Self-Billed Invoice). L’autofatturazione è una variante del processo aziendale, non una scelta di lingua: verificate l’identificatore di personalizzazione nel file per capire quale variante si applica.
+
+## Dove trovarlo
+
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 
@@ -33,5 +41,5 @@ JP PINT è l'implementazione giapponese del modello di fattura Peppol Internatio
 
 ## Correlati
 
+* [Giappone](japan.md)
 * [Documenti elettronici supportati](./)
-* [JP PINT Self-Billing](jp-pint.md)

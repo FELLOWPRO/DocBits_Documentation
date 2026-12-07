@@ -1,19 +1,17 @@
 ---
-description: Supporto per i documenti elettronici China Fapiao (FAPIAO, E-FAPIAO, Fattura IVA generale, Fattura IVA speciale) in DocBits
+description: "Supporto per i documenti elettronici China Fapiao (FAPIAO, E-FAPIAO, Fattura IVA generale, Fattura IVA speciale) in DocBits"
 ---
 
 # 🇨🇳 China Fapiao
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Cina](china.md). L’adattatore documentato usa lo spazio dei nomi XML urn:china:tax:fapiao:1.0. Non date per scontato che ogni file OFD nativo, PDF o esportazione della piattaforma fiscale rispetti quel contratto.
+**Prima di fare affidamento su questo formato.** L’adattatore documentato usa lo spazio dei nomi XML urn:china:tax:fapiao:1.0. Non date per scontato che ogni file OFD nativo, PDF o esportazione della piattaforma fiscale rispetti quel contratto. Panoramica del paese: [Cina](china.md).
 {% endhint %}
 
 | Proprietà | Valore |
-|----------|-------|
-| **Paese / Regione** | China |
-| **Tipi di documento** | General VAT Invoice (普通发票), Special VAT Invoice (专用发票), E-Fapiao |
+| --- | --- |
+| **Paese / Regione** | Cina |
+| **Tipi di documento** | Fattura IVA generale (普通发票), fattura IVA speciale (专用发票), E-Fapiao |
 | **Formato** | XML |
 | **Standard** | Fapiao (发票), State Taxation Administration |
 | **Locale** | `zh_CN` |
@@ -21,18 +19,24 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 Il catalogo comprende Fapiao, E-Fapiao, General VAT Invoice e Special VAT Invoice.
 
 | Valore fapiao_type | Tipo di documento |
-|-------------------|--------------|
+| --- | --- |
 | 普通发票 | General VAT Invoice (FAPIAO / GENERAL VAT INVOICE) |
 | 专用发票 | Special VAT Invoice (SPECIAL VAT INVOICE) |
 | 电子发票 | E-Fapiao (E-FAPIAO) |
 
-## Stato del supporto
+## Dove trovarlo
 
-| Componente | Stato |
-|-----------|--------|
-| Anteprima | ✅ Supported |
-| Estrazione campi | ✅ Supported |
-| Trasformazione | ✅ Supported |
+Aprite **Impostazioni → Elaborazione Documenti → Tipi di documento**, selezionate il tipo di documento e aprite **E-Doc**. Qui vedete i tre passaggi che DocBits esegue per questo formato (Trasformazione, Percorsi di estrazione, Anteprima). Vedere [Documenti elettronici e configurazione EDI](../README.md).
+
+## Cosa offre DocBits
+
+| Componente           | Stato         |
+| -------------------- | ------------- |
+| Anteprima            | ✅ Supportato |
+| Estrazione dei campi | ✅ Supportato |
+| Trasformazione       | ✅ Supportato |
+
+Questi sono i passaggi che DocBits offre per questo formato. Non certificano una firma digitale né l’accettazione da parte di un’autorità fiscale o di una rete. Prima della messa in produzione, provate file rappresentativi dei vostri partner commerciali.
 
 ## Anteprima predefinita
 
@@ -40,10 +44,12 @@ Il catalogo comprende Fapiao, E-Fapiao, General VAT Invoice e Special VAT Invoic
 
 ## Mappatura dei campi
 
-### Campi di intestazione
+Le tabelle mostrano dove DocBits legge ogni valore nel file XML (colonna XPath). Per la maggior parte dei lettori bastano la prima e l’ultima colonna: il campo DocBits e la relativa nota.
+
+### Campi di testata
 
 | Campo DocBits | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `invoice_id` | `fapiao_head/fapiao_number` | Numero Fapiao — 8 cifre (发票号码) |
 | `invoice_date` | `fapiao_head/issue_date` | Data di emissione (ISO 8601) |
 | `currency` | Fisso: `CNY` | Sempre yuan renminbi cinese |
@@ -60,12 +66,12 @@ Il catalogo comprende Fapiao, E-Fapiao, General VAT Invoice e Special VAT Invoic
 | `buyer_address` | `buyer/address` | Indirizzo dell'acquirente |
 | `buyer_country` | Fisso: `CN` | Sempre Cina |
 
-### Tabella delle righe (`INVOICE_TABLE`)
+### Tabella delle righe articolo (`INVOICE_TABLE`)
 
 Percorso della riga: `items/item`
 
 | Colonna | Elemento XML sorgente | Note |
-|---|---|---|
+| --- | --- | --- |
 | `POSITION` | `seq` | Numero di sequenza della riga |
 | `DESCRIPTION` | `name` + `spec` | Descrizione e specifica dell'articolo (concatenate) |
 | `QUANTITY` | `quantity` | Quantità |
@@ -80,14 +86,14 @@ Percorso della riga: `items/item`
 DocBits rileva i documenti China Fapiao confrontando il namespace XML e il `fapiao_type`:
 
 | Tipo di documento elettronico | Modello |
-|--------------------------|---------|
+| --- | --- |
 | CHINA GENERAL VAT INVOICE | `urn:china:tax:fapiao:1.0` + `<fapiao_type>普通发票</fapiao_type>` |
 | CHINA SPECIAL VAT INVOICE | `urn:china:tax:fapiao:1.0` + `<fapiao_type>专用发票</fapiao_type>` |
 | CHINA E-FAPIAO | `urn:china:tax:fapiao:1.0` + `<fapiao_type>电子发票</fapiao_type>` |
 
 L'elemento radice è `<fapiao>` con il namespace `urn:china:tax:fapiao:1.0`. La classificazione usa il principio **primo risultato vincente**, ordinato per lunghezza del modello (il più lungo prima).
 
-## Vedi anche
+## Correlati
 
-- [Standard di e-fatturazione attualmente supportati](README.md)
-- [Documenti elettronici supportati](./)
+* [Formati eDocs, versioni e guide per paese](README.md)
+* [Documenti elettronici supportati](./)

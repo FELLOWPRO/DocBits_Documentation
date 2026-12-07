@@ -50,11 +50,11 @@ Este cartão de fluxo de trabalho avalia se um documento faz parte de uma sub-or
 
 ## Configuração:
 
-* Os utilizadores configuram o cartão selecionando o campo do documento que contém o documento e especificando a sub-organização a verificar. O operador é depois escolhido a partir de uma lista pendente para definir se o documento tem de fazer parte ou não da sub-organização especificada. Por fim, os utilizadores definem a condição de continuação (verdadeira ou falsa), que determina o passo seguinte no fluxo de trabalho.
+* Os utilizadores configuram o cartão selecionando o campo do documento que contém a suborganização e indicando a suborganização a verificar. O operador é depois escolhido a partir de uma lista pendente para definir se o documento tem de fazer parte ou não dessa suborganização. Por fim, os utilizadores definem a condição de continuação (verdadeira ou falsa), que determina o passo seguinte no fluxo de trabalho.
 
 ## Conclusão:
 
-O cartão de fluxo de trabalho "Document in Sub-organization" é uma ferramenta útil para automatizar ações com base no facto de um documento pertencer a uma sub-organização específica. Ao assegurar que os documentos são processados de acordo com regras específicas da sub-organização, este cartão melhora a eficiência do fluxo de trabalho e garante que as ações são executadas no contexto organizacional correto.
+O cartão de fluxo de trabalho **Operador de documentos para suborganizações** executa ações apenas para documentos que pertencem a uma suborganização específica. As regras que diferem por fábrica ou por entidade jurídica podem assim ficar num único fluxo de trabalho.
 
 <!-- workflow-card-practical-example-20261021 -->
 

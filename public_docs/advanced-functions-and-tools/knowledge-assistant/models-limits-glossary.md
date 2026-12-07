@@ -41,5 +41,5 @@ As ligações do grafo de conhecimento são guardadas no mesmo sistema de pesqui
 | **Tipo de ligação** | O género de uma ligação, por exemplo «emite» |
 | **Aprovado, rejeitado** | A sua decisão sobre um tipo de ligação proposto. Os tipos rejeitados ficam ocultos e não voltam a ser propostos |
 | **Fonte** | Onde uma ligação foi encontrada: documento, documento DocBits, tabela ou wiki |
-| **Suborganização** | Uma parte da sua organização no DocBits. As bases de conhecimento e os documentos pertencem a suborganizações. Veja [O que pode e não pode fazer](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Suborganização** | Uma parte da sua organização no DocBits. As bases de conhecimento e os documentos pertencem a suborganizações. Veja [O que pode e não pode fazer](what-it-can-and-cannot-do.md) |
 | **CROSS** | A vista sobre todas as suborganizações. É só de leitura e os chats continuam privados. Para criar uma base de conhecimento ou carregar documentos, escolha primeiro uma suborganização |

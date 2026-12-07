@@ -32,7 +32,7 @@ Este cartão foi concebido para gerir ações sobre documentos em função do se
 
 ## Conclusão:
 
-O cartão de fluxo de trabalho "Document Type Condition" desempenha um papel crucial na gestão de operações baseadas em documentos com precisão e flexibilidade. Ao utilizar uma lógica condicional simples, ajuda a assegurar que os documentos são processados de forma adequada, melhorando a eficiência e a conformidade. Documentar este cartão com clareza ajudará os utilizadores a compreender como implementá-lo e utilizá-lo eficazmente, tornando-o uma parte valiosa da documentação do seu sistema ERP.
+O cartão de fluxo de trabalho **Tipo de documento Operação um dos** encaminha ou bloqueia um documento com base no seu tipo de documento. Adicione um cartão para cada lista de tipos de documento que deva seguir o mesmo caminho.
 
 <!-- workflow-card-practical-example-20261021 -->
 

@@ -55,7 +55,7 @@ Estes exemplos mostram os resultados esperados. Para validar o próprio número,
 
 ## Vídeo de exemplo com um administrador
 
-Quando uso esta carta, onde a encontro e como deteto números de fatura em falta. Os exemplos mostram os resultados esperados.
+O vídeo mostra onde encontrar o cartão no Workflow Builder e como identifica documentos sem número de fatura. Os exemplos mostram os resultados esperados.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/pt.mp4" %}
 

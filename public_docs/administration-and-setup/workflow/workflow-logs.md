@@ -54,7 +54,7 @@ Para aceder aos registos do Workflow:
    * <mark style="color:red;">**Note**</mark>: O recurso Workflow tem de estar ativado para aceder a esta opção.
 4.  Um **side panel** abre-se a mostrar um resumo dos Workflows executados.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Painel lateral dos registos do fluxo de trabalho com contadores resumidos e uma tabela de fluxos de trabalho executados com ícones de resultado" width="563"><figcaption></figcaption></figure></div>
 
 ## **Abrir um registo como página própria**
 

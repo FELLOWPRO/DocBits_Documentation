@@ -16,15 +16,15 @@ Le `{{magic_link}}` est un espace réservé qui est remplacé dynamiquement par 
 
 #### Accès à l'éditeur de modèles d'e-mails
 
-1. **Accédez à Email Templates** :
-   * Allez dans la section **Modèles d'e-mails** depuis le menu principal.
+1. **Accédez aux modèles d'e-mails** :
+   * Ouvrez **Paramètres → Communication et notifications → Modèles d'e-mails**.
 2. **Sélectionnez un modèle à modifier** :
    * Choisissez le modèle d'e-mail que vous souhaitez modifier en cliquant sur son nom (par exemple « Supplier Invitation Email »).
 3. **Modifiez le modèle** :
    * L'éditeur vous permet de modifier à la fois le code HTML et la conception visuelle de l'e-mail.
    * Vous pouvez passer de l'édition visuelle à l'édition du code grâce aux onglets prévus à cet effet.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-fr.png" alt="L'éditeur d'un modèle d'e-mail avec les champs Nom, Type de document et objet, l'option Inclure le document en pièce jointe et la barre d'outils de l'éditeur"><figcaption></figcaption></figure>
 
 #### Définir `{{magic_link}}` comme lien
 

@@ -48,13 +48,13 @@ Une note apparaît en haut lorsqu'un Workflow a atteint sa limite d'exécution s
 
 Pour accéder aux Workflow Logs :
 
-1. Naviguez jusqu'au **Dashboard**.
-2. Cliquez sur le **Actions menu** (icône à trois points) à côté du document souhaité.
-3. Sélectionnez **Workflow Logs** dans le menu.
+1. Naviguez jusqu'au **Tableau de bord**.
+2. Cliquez sur le **menu Actions** (icône à trois points) à côté du document souhaité.
+3. Sélectionnez **Journaux de flux de travail** dans le menu.
    * <mark style="color:red;">**Note**</mark> : la fonctionnalité Workflow doit être activée pour accéder à cette option.
-4.  Un **side panel** s'ouvre et présente un résumé des Workflows exécutés.\\
+4.  Un **panneau latéral** s'ouvre et présente un résumé des Workflows exécutés.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Tableau de bord avec le panneau latéral des journaux de flux de travail, avec des compteurs récapitulatifs et un tableau des flux de travail exécutés avec leurs icônes de résultat" width="563"><figcaption></figcaption></figure></div>
 
 ## **Ouvrir un journal sur sa propre page**
 
@@ -91,7 +91,7 @@ Chaque ligne du tableau représente une exécution de Workflow et comprend :
 
 Cliquer sur la **flèche** à gauche de chaque ligne développe la **vue détaillée du Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-fr.png" alt="Ligne de journal de flux de travail développée avec la carte Quand… marquée d'une coche verte, une carte Dans ce cas… grisée qui n'a pas été exécutée et le journal des cartes" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vue détaillée du Workflow**
 

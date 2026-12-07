@@ -50,11 +50,11 @@ Cette carte de workflow évalue si un document fait partie d'une sous-organisati
 
 ## Mise en place et configuration :
 
-* Les utilisateurs configurent la carte en sélectionnant le champ de document contenant le document et en spécifiant la sous-organisation à vérifier. L'opérateur est ensuite choisi dans une liste déroulante pour définir si le document doit ou non faire partie de la sous-organisation spécifiée. Enfin, les utilisateurs définissent la condition de poursuite (vraie ou fausse), qui dicte l'étape suivante du workflow.
+* Les utilisateurs configurent la carte en sélectionnant le champ de document qui contient la sous-organisation et en indiquant la sous-organisation à vérifier. L'opérateur est ensuite choisi dans une liste déroulante pour définir si le document doit ou non faire partie de cette sous-organisation. Enfin, les utilisateurs définissent la condition de poursuite (vraie ou fausse), qui dicte l'étape suivante du workflow.
 
 ## Conclusion :
 
-La carte de workflow « Document in Sub-organization » est un outil utile pour automatiser des actions selon qu'un document appartient ou non à une sous-organisation particulière. En garantissant que les documents sont traités selon des règles propres à la sous-organisation, cette carte améliore l'efficacité du workflow et garantit que les actions sont exécutées dans le bon contexte organisationnel.
+La carte de workflow **Opérateur de documents pour les sous-organisations** n'exécute des actions que pour les documents qui appartiennent à une sous-organisation donnée. Des règles différentes selon le site ou l'entité juridique peuvent ainsi coexister dans un seul workflow.
 
 <!-- workflow-card-practical-example-20261021 -->
 

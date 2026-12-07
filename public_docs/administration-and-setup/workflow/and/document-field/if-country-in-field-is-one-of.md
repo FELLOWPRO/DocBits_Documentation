@@ -29,7 +29,7 @@ Les noms de pays affichés en code sont les valeurs de saisie fixes de cet exemp
 
 ## Limites et vérifications
 
-`false` n’inverse pas la comparaison. Avec ce réglage, même un pays correspondant ne produit pas de condition positive. Pour vérifier la condition opposée, sélectionnez `isnot` avec `true`.
+`false` n’inverse pas la comparaison. Avec ce réglage, même un pays correspondant ne produit pas de condition positive. Pour vérifier la condition opposée, sélectionnez **N'est pas** avec `true`.
 
 Traitez séparément les champs absents et les valeurs de pays vides ; ils peuvent produire un résultat de données manquantes plutôt qu’une absence normale de correspondance.
 

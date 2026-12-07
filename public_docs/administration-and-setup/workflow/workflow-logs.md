@@ -54,7 +54,7 @@ Pour accéder aux Workflow Logs :
    * <mark style="color:red;">**Note**</mark> : la fonctionnalité Workflow doit être activée pour accéder à cette option.
 4.  Un **panneau latéral** s'ouvre et présente un résumé des Workflows exécutés.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Tableau de bord avec le panneau latéral des journaux de flux de travail, avec des compteurs récapitulatifs et un tableau des flux de travail exécutés avec leurs icônes de résultat" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Panneau latéral des journaux de flux de travail avec des compteurs récapitulatifs et un tableau des flux de travail exécutés avec leurs icônes de résultat" width="563"><figcaption></figcaption></figure></div>
 
 ## **Ouvrir un journal sur sa propre page**
 

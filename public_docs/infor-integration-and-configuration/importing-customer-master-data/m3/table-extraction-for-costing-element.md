@@ -1,51 +1,52 @@
-# Extraction de tableaux pour le calcul des coûts
+# Importer les éléments de coût M3 pour l'extraction de tableaux
 
-<figure><img src="../../../.gitbook/assets/docbits_m3_costing_element_table_fr.jpg" alt="Docbits M3 Costing Element Table Fr"><figcaption></figcaption></figure>
+Si DocBits signale **« Costing elements are not properly configured »** à l'ouverture d'un document, demandez à un administrateur de vérifier à la fois les données importées des éléments de coût et le paramètre d'extraction de tableaux. Ce guide montre où préparer les données et où les vérifier dans DocBits.
 
-Pour activer l'extraction de tableau pour l'élément de coût, vous devrez importer le tableau m3costingelement dans DocBits.
+## 1. Préparer l'export M3
 
-Depuis la page d'accueil de M3, tapez Commande + r et recherchez l'invite “PPS280”.
+1. Dans votre environnement M3, ouvrez **PPS280** et sélectionnez les lignes d'éléments de coût dont votre organisation a besoin. Les menus et les lignes disponibles dépendent de votre tenant M3 et de vos autorisations.
+2. Si votre écran M3 propose **Tools → Export to Excel**, exportez les lignes sélectionnées ou toutes les lignes nécessaires. Vérifiez la portée avant d'exporter : la boîte de dialogue historique présentée ci-dessous a un nombre maximal de lignes.
+3. Conservez l'export d'origine. Travaillez sur une copie afin de pouvoir vérifier chaque colonne mappée par rapport à sa source M3.
 
-Sélectionnez l'une des lignes qui vous sont affichées. Dans le menu suivant, sélectionnez OUTILS et “Exporter vers Excel”.
+<figure><img src="../../../.gitbook/assets/image (431).png" alt="Exemple historique de M3 PPS280 avec le menu Tools ouvert pour un export Excel"><figcaption><p>Exemple M3 historique : repérez l'action d'export dans votre propre tenant.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FI8SYWm-JwpyYRHFUp2obGtXcsa7m_blJ_lTrnhczztRIXIN5gfxCt3eRw6ZI42fH6AwnsKyv4ux5-rhaT505PsyDFFI_anUNvmACFyx_ssgxaqWq25vLt_E5s310HNoiPPLf35qJlYtstjpj5Cc4aB4\&width=768\&dpr=4\&quality=100\&sign=5aa04ccf\&sv=2)
+<figure><img src="../../../.gitbook/assets/image (432).png" alt="Boîte de dialogue historique M3 Export to Excel avec les options lignes sélectionnées, toutes les lignes et format des données"><figcaption><p>Exemple M3 historique : choisissez délibérément les lignes et le format.</p></figcaption></figure>
 
-Sélectionnez “Exporter toutes les lignes” puis appuyez sur EXPORTER.
+## 2. Préparer un CSV pour DocBits
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FwtjHI9L4YUhf-yJFjcPGu218Vis_zELtCIfpmkIUKgasfrdfNW-dr_J1DqXlfD-SBrnVduDrMLAIAQh6UTlzBqEP_JPXP48elGMyGj0ByZbX7TpqlnIfRZ4ZoD0pyCo-AKigeKjlHN6cFcdpeClZ9L4\&width=768\&dpr=4\&quality=100\&sign=7cf7a274\&sv=2)
+Mappez l'export sur ces noms de colonnes avant de l'enregistrer en CSV. Vérifiez avec votre administrateur M3 la signification de chaque colonne source ; les positions des lettres dans un export Excel ne constituent pas une interface stable.
 
-Une fois téléchargé, vous devrez modifier le fichier Excel avant de le convertir en fichier CSV.
+| Colonne DocBits | Valeur à vérifier dans l'export M3 |
+| --- | --- |
+| `costing_element` | Code de l'élément de coût |
+| `description` | Nom lisible de l'élément |
+| `charge_operator` | Opérateur de frais |
+| `charge_type` | Type de frais |
+| `distribution_method` | Méthode de répartition |
+| `distribution_type` | Type de répartition |
+| `charge_sequence_number` | Numéro de séquence, lorsque votre configuration le fournit |
 
-Vous devrez ouvrir le fichier Excel, il ressemblera à ce qui est montré ci-dessous.
+Supprimez de la copie CSV les colonnes sans rapport. Contrôlez quelques lignes, y compris les caractères spéciaux et les valeurs vides, avant l'import. La capture ci-dessous est un **ancien exemple de feuille de calcul M3**, pas un modèle d'import DocBits.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FmR6GtTDYMGf48yc3GCau%252Fimage.png%3Falt%3Dmedia%26token%3Daf52d75f-bdb9-4b18-a4b0-572b76e14309\&width=768\&dpr=4\&quality=100\&sign=57660254\&sv=2)
+<figure><img src="../../../.gitbook/assets/image (106).png" alt="Feuille de calcul M3 historique avec des codes d'éléments de coût, des noms et des colonnes sources supplémentaires avant le mappage"><figcaption><p>Utilisez la feuille de calcul uniquement pour identifier les données sources ; mappez ses colonnes selon leur signification.</p></figcaption></figure>
 
-À partir de cette feuille Excel, vous avez besoin des colonnes A, B, H, J, K et I, modifiez la feuille Excel de sorte que le résultat final ressemble à ce qui suit.
+## 3. Importer dans DocBits
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FajTC0UO55QZRMDyhBxm1%252Fimage.png%3Falt%3Dmedia%26token%3D5b29b038-8156-4e67-8536-e0bcb65c35ff\&width=768\&dpr=4\&quality=100\&sign=5e46e6c2\&sv=2)
+1. Ouvrez **Settings → Document Processing → Lookup Master Data**.
+2. Dans **Imported**, sélectionnez le bouton **plus**. Cela ouvre **Upload CSV**.
+3. Saisissez `costing_element` comme **Data Type** et sélectionnez votre CSV sous **File**.
+4. Réglez **Delimiter** sur le séparateur utilisé par votre fichier. La boîte de dialogue actuelle peut afficher `;` au départ ; ne supposez pas que le fichier utilise une virgule.
+5. Vérifiez **On Conflict**, **Replace All** et **Auto Generate Id** avec votre administrateur avant le téléversement. Ces choix peuvent modifier des données importées existantes. **Cancel** ferme la boîte de dialogue sans importer ; **Upload** lance l'import une fois le CSV et les options vérifiés.
+6. Après l'import, ouvrez la nouvelle entrée sous **Imported** et vérifiez que les codes et descriptions d'éléments de coût attendus sont visibles.
 
-Une fois cela fait, enregistrez le fichier au format CSV.
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Écran anglais actuel de DocBits Lookup Master Data avec le groupe Imported et son bouton plus"><figcaption><p>Le bouton plus à côté de Imported ouvre la boîte de dialogue de téléversement CSV.</p></figcaption></figure>
 
-Une fois que vous avez votre fichier CSV, allez sur la page web suivante. Cela dépend de l'environnement que vous utilisez :
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Boîte de dialogue anglaise actuelle Upload CSV avec Data Type, File, Delimiter, On Conflict, Replace All et Auto Generate Id"><figcaption><p>Faites correspondre le séparateur à votre fichier et vérifiez les options de remplacement avant le téléversement.</p></figcaption></figure>
 
-* Prod : http://api.docbits.com/
-* Sandbox : http://sandbox.api.docbits.com/
-* Stage : http://stage.api.docbits.com/
-* Démo : http://demo.api.docbits.com/
-* Dev : http://dev.api.docbits.com/
+## 4. Vérifier le paramètre d'extraction
 
-Ici, vous téléchargerez manuellement le tableau CostingElement via une API. Cliquez sur le bouton Autoriser.
+Ouvrez **Settings → Document Processing → Classification and Extraction → Extraction** et trouvez **Table extraction for costing element**. Vérifiez que le paramètre est configuré pour le type de document que vous testez. Rouvrez ensuite un document approprié et confirmez que l'erreur de configuration d'origine a disparu. Si elle persiste, communiquez à votre administrateur le type de document, le code de l'élément de coût et le texte exact de l'erreur.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FtyzOq3BR2QqTguQFKicxo0dE5j5hGsP-BhfVbS81O_mxN5bSVp40jYfgsVJcE_rBLFMDJNvbPkPIdjPqaqoNbHBBM-9hx0i-U4VAH9ISBYhpwKgqQeUEd67VV1E4izwNyxbAwwrhCmrAo1uIKhLherY\&width=768\&dpr=4\&quality=100\&sign=188f5712\&sv=2)
+<figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Écran actuel de DocBits Classification and Extraction, section Extraction, avec le paramètre Table extraction for costing element"><figcaption><p>Le paramètre se trouve dans la section Extraction de Classification and Extraction.</p></figcaption></figure>
 
-Ici, vous devrez insérer la clé API de votre environnement DocBits. Cela se trouve dans les Paramètres sous Intégration.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2F4ADnevq6kq_vbxUJpyPbHNcGvRvpO-l9Gwd8ZaYf_vO4uWhSl1jmKNpddmHGc9ZHMMbXCgLOElLDYbNwB3INmBDETecPrDnpI601IUOZQlT7tc7OLSPXwkooOJFNwML2i_gvBPuE8CvfwRpX-ZIlb_g\&width=768\&dpr=4\&quality=100\&sign=dedfcaaf\&sv=2)
-
-Une fois terminé, recherchez l'API appelée master\_data\_lookup/import\_data et remplissez les informations requises. Une fois terminé, cliquez sur EXÉCUTER pour déclencher l'API.
-
-### data\_type doit être costing\_element
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2F8UD4FhFv2dRB4cMjCDL4G9ndjH7laVMKWqdeMaJGgEo48-UVvucB1uOydzNdfFy0yPM5bb66mZB4k9uJR7TTiEREGFaV2EqW01gxJpTyuUfGNh5QmBjySkyhZ56gWV8sYs8WI5RnHcENtXgjTU0vg0Q\&width=768\&dpr=4\&quality=100\&sign=7c9f4dbb\&sv=2)
-
-Si cela est fait correctement, le tableau M3CostingElement devrait maintenant être dans votre environnement DocBits. L'extraction de tableau pour les éléments de coût a maintenant été configurée pour votre environnement.
+Les captures d'écran de la Sandbox des boîtes de dialogue Lookup Master Data et Upload CSV montrent les commandes actuelles dans l'organisation synthétique **DocBits Documentation Test A**. Aucun export M3 ni CSV n'a été téléversé lors de la préparation de ce guide ; le résultat de l'import doit donc être vérifié dans votre propre environnement.

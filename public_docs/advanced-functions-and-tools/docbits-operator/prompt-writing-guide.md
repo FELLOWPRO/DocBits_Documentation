@@ -31,7 +31,7 @@ Dit maakt prompts herbruikbaar en aanpasbaar voor verschillende workflows of dat
 
 Om de Prompt Variabelen pop-up te openen, klik je op het **tandwielicoon** naast het invoerveld voor de prompt.
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FvEC6vmU6CCsAa36OK9V6%252Fimage.png%3Falt%3Dmedia%26token%3Dfd26ce70-0de4-4bdb-adf4-85d0052f9d53&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=fc29eaa3&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><figure><img src="../../.gitbook/assets/prompt-variables-popup-20261207.png" alt="Pop-up Prompt Variabelen" width="375"><figcaption></figcaption></figure></div>
 
 ## Pop-up Lay-out en Bedieningselementen
 

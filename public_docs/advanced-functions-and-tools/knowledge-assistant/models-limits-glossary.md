@@ -41,5 +41,5 @@ De verbindingen van de kennisgrafiek worden opgeslagen in hetzelfde zoeksysteem 
 | **Verbindingstype** | De soort van een verbinding, bijvoorbeeld "stelt uit" |
 | **Goedgekeurd, afgewezen** | Uw beslissing over een voorgesteld verbindingstype. Afgewezen typen zijn verborgen en worden niet opnieuw voorgesteld |
 | **Bron** | Waar een verbinding is gevonden: document, DocBits-document, tabel of wiki |
-| **Suborganisatie** | Een deel van uw organisatie in DocBits. Kennisbanken en documenten horen bij suborganisaties. Zie [Wat het wel en niet kan](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Suborganisatie** | Een deel van uw organisatie in DocBits. Kennisbanken en documenten horen bij suborganisaties. Zie [Wat het wel en niet kan](what-it-can-and-cannot-do.md) |
 | **CROSS** | De weergave over alle suborganisaties. Ze is alleen-lezen en chats blijven privé. Om een kennisbank aan te maken of documenten te uploaden, kiest u eerst een suborganisatie |

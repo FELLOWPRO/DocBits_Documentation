@@ -54,7 +54,7 @@ Om toegang te krijgen tot de workflowlogboeken:
    * <mark style="color:red;">**Opmerking**</mark>: De functie Workflow moet zijn ingeschakeld om deze optie te kunnen gebruiken.
 4.  Er opent een **zijpaneel** met een samenvatting van de uitgevoerde workflows.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard met het zijpaneel met workflowlogboeken, met samenvattende tellers en een tabel met uitgevoerde workflows en resultaatpictogrammen" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Zijpaneel met workflowlogboeken, met samenvattende tellers en een tabel met uitgevoerde workflows en resultaatpictogrammen" width="563"><figcaption></figcaption></figure></div>
 
 ## **Een logboek als eigen pagina openen**
 

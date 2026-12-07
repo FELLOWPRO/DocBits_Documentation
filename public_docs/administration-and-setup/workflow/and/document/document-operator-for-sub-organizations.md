@@ -50,11 +50,11 @@ Deze workflow-kaart evalueert of een document deel uitmaakt van een specifieke s
 
 ## Opzet en configuratie:
 
-* Gebruikers configureren de kaart door het documentveld met het document te selecteren en de suborganisatie op te geven waarmee wordt vergeleken. De operator wordt vervolgens uit een dropdownlijst gekozen om te definiëren of het document wel of niet deel moet uitmaken van de opgegeven suborganisatie. Ten slotte stellen gebruikers de doorgaan-voorwaarde (true of false) in, die de volgende stap in de workflow bepaalt.
+* Gebruikers configureren de kaart door het documentveld te selecteren dat de suborganisatie bevat en de suborganisatie op te geven waarmee wordt vergeleken. De operator wordt vervolgens uit een dropdownlijst gekozen om te definiëren of het document wel of niet deel moet uitmaken van die suborganisatie. Ten slotte stellen gebruikers de doorgaan-voorwaarde (true of false) in, die de volgende stap in de workflow bepaalt.
 
 ## Conclusie:
 
-De workflow-kaart "Document in Sub-organization" is een handig hulpmiddel voor het automatiseren van acties op basis van de vraag of een document tot een bepaalde suborganisatie behoort. Door ervoor te zorgen dat documenten volgens suborganisatiespecifieke regels worden verwerkt, verbetert deze kaart de workflow-efficiëntie en zorgt hij ervoor dat acties binnen de juiste organisatorische context worden uitgevoerd.
+De workflow-kaart **Documentoperator voor suborganisaties** voert acties alleen uit voor documenten die bij een bepaalde suborganisatie horen. Regels die per vestiging of per rechtspersoon verschillen, kunnen zo in één workflow worden ondergebracht.
 
 <!-- workflow-card-practical-example-20261021 -->
 

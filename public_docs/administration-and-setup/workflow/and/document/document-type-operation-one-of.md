@@ -32,7 +32,7 @@ Deze kaart is ontworpen om acties op documenten te beheren afhankelijk van hun t
 
 ## Conclusie:
 
-De workflow-kaart "Document Type Condition" speelt een cruciale rol bij het beheren van documentgebaseerde bewerkingen met precisie en flexibiliteit. Door eenvoudige voorwaardelijke logica te gebruiken, helpt hij ervoor te zorgen dat documenten op de juiste manier worden verwerkt, wat de efficiëntie en naleving verbetert. Het duidelijk documenteren van deze kaart helpt gebruikers te begrijpen hoe ze deze effectief kunnen implementeren en benutten, waardoor het een waardevol onderdeel van de documentatie van uw ERP-systeem wordt.
+De workflow-kaart **Documenttype Bewerking één van** leidt een document door of blokkeert het op basis van het documenttype. Voeg één kaart toe voor elke lijst met documenttypen die hetzelfde pad moet volgen.
 
 <!-- workflow-card-practical-example-20261021 -->
 

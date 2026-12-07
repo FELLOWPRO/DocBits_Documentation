@@ -140,6 +140,7 @@
 * [Ustawienia](administration-and-setup/settings/README.md)
   * [Poruszanie się po Nowym Układzie](administration-and-setup/settings/ui-redesign-guide.md)
   * [Asystent ustawień](administration-and-setup/settings/settings-assistant/README.md)
+    * [Settings Assistant: co potrafi czat](administration-and-setup/settings/settings-assistant/settings-assistant-chat.md)
   * [Ustawienia globalne](administration-and-setup/settings/global-settings/README.md)
     * [Informacje o firmie](administration-and-setup/settings/global-settings/company-information/README.md)
       * [Preferencje firmy](administration-and-setup/settings/global-settings/company-information/company-preferences.md)

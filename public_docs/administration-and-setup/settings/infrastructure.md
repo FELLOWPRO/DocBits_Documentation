@@ -1,83 +1,101 @@
 # Infrastruktura
 
-Strona **Infrastructure** daje administratorom aktualny obraz tego, gdzie działa każda część platformy (EU lub US) i czy przetwarzanie jest w dobrym stanie. Jest tylko do odczytu, więc niczego tu nie konfiguruje się.
+Strona **Infrastructure** daje administratorom widok tylko do odczytu na to, gdzie działa każda część platformy (EU lub US), jak dokument przepływa przez DocBits i czy przetwarzanie jest w dobrym stanie. Niczego tu nie konfiguruje się; jedyne akcje to linki do stron, na których coś zmieniasz (**Activate**, **Edit**), oraz przyciski **Refresh** i **Retry**.
 
-> **Access:** Infrastructure to strona wyłącznie dla administratorów. Otwórz **Settings → Organization & Access → Infrastructure**.
+> **Dostęp:** Infrastructure to strona wyłącznie dla administratorów. Otwórz **Settings → Organization & Access → Infrastructure**.
 
-Strona ma trzy karty. Każda ładuje swoje dane przy pierwszym otwarciu, więc przełączanie między nimi nie pobiera wszystkiego od nowa.
+Strona ma sześć kart. **Document flow** otwiera się domyślnie. Każdą kartę można otworzyć bezpośrednio przez link, więc inne strony ustawień mogą kierować Cię we właściwe miejsce.
 
-| Tab | Answers |
+| Karta | Odpowiada na pytanie |
 |-----|---------|
-| **Topology** | Gdzie działa każdy komponent i jak dokument przechodzi przez DocBits? |
+| **Document flow** | Jak dokument przepływa przez DocBits i które opcjonalne kroki są aktywne dla Twojej organizacji? |
+| **Import channels** | Które foldery FTP i skrzynki e-mail dostarczają dokumenty do Twojej organizacji? |
+| **Search index** | Czy indeks wyszukiwania jest aktywny i ile Twoich dokumentów jest zaindeksowanych? |
+| **Architecture** | Gdzie działa każdy komponent i czy te krytyczne są w dobrym stanie? (Dawniej **Topology**.) |
 | **Processing** | Czy etapy przetwarzania dokumentów działają i czy praca się kumuluje? |
 | **Scheduled Tasks** | Czy cykliczne zadania w tle uruchamiają się zgodnie z harmonogramem? |
 
-## Topology
+## Document flow
 
-**Topology** otwiera się domyślnie. Widok pokazuje platformę w dwóch odsłonach: **Architecture** i **Process**. Przełącznik nad diagramem pozwala przechodzić między nimi; wskaźnik obok pokazuje **live**, dopóki widok transmituje swój stan.
+Karta **Document flow** pokazuje statyczny diagram ścieżki, którą przechodzi dokument. Nie jest animowany.
+
+* **Wejście:** **Email inbox**, **FTP folder** i **Web upload**. Email i FTP pokazują licznik, taki jak „2 of 3 active" lub „not set up", oraz plakietkę regionu; kliknięcie ich otwiera **Import channels**. Web upload jest zawsze włączony.
+* **Etapy:** API, OCR, Extraction, PO Matching, Auto Accounting i Export.
+* **Magazyny danych:** pasek poniżej pokazuje **Database** i **File storage**.
+
+PO Matching i Auto Accounting są opcjonalne. Każdy ma plakietkę **Active** lub **Inactive**. Nieaktywny etap jest wyszarzony i oferuje link **Activate**: dla PO Matching prowadzi do **Document Types**, dla Auto Accounting do ustawień modułu **Order & Finance**.
+
+## Import channels
+
+Karta **Import channels** wymienia źródła, które zasilają Twoją organizację. Użyj przełącznika u góry, aby pokazać **FTP folder** lub **Email inbox**. Przycisk **Edit** otwiera ustawienia importu, w których je zmieniasz.
+
+* **FTP folder:** baner regionu pokazuje, czy cel FTP działa w regionie Twojej organizacji, i podaje nazwę hosta celu. Poniżej każde źródło pokazuje swój typ i adres URL serwera, plakietkę **Active** lub **Inactive**, katalog importu, katalog archiwum, informację, czy uwzględniane są podfoldery, oraz nadpisanie regionu, jeśli jest ustawione. Dane uwierzytelniające nigdy nie są pokazywane.
+* **Email inbox:** każda skrzynka pokazuje swój adres, protokół, folder, informację, czy jest skrzynką współdzieloną, oraz plakietkę **Active** lub **Inactive**.
+
+Jeśli nic nie jest skonfigurowane, karta to zaznacza. Jeśli ładowanie się nie powiedzie, użyj **Retry**.
+
+## Search index
+
+Karta **Search index** pokazuje, w jakim stopniu Twoje dokumenty są zaindeksowane na potrzeby wyszukiwania.
+
+* Jeśli moduł wyszukiwania pełnotekstowego jest wyłączony, baner informuje, że nie jest aktywny, i oferuje **Activate**, co prowadzi do ustawień modułu **Dashboards & Analytics**.
+* W przeciwnym razie karta pokazuje ścieżkę od bazy danych do indeksu wyszukiwania z plakietkami regionów oraz trzy paski pokrycia: **slim**, **text** i **vector**. Każdy pasek porównuje zaindeksowane dokumenty z dokumentami w bazie danych i pokazuje wartość procentową. Pasek vector pokazuje **off**, gdy wyszukiwanie wektorowe nie jest włączone dla Twojej organizacji.
+* Wskazówka pojawia się, gdy baza danych i indeks wyszukiwania działają w różnych regionach. Użyj **Retry**, jeśli ładowanie się nie powiedzie.
+
+## Architecture
+
+Karta **Architecture** rysuje platformę jako pasy kart komponentów: Edge / Web, Core API, Import, Background Services, Modules, Data i Authentication. Strzałki pokazują połączenia między kartami. Nie ma przełącznika widoku ani kontrolki live lub odtwarzania; diagram jest migawką wykonaną w chwili otwarcia karty.
 
 Baner nad diagramem podsumowuje kontrolę regionów:
 
-* **Green**: wszystkie komponenty działają w regionie Twojej organizacji, a baner podaje nazwę tego regionu (na przykład **EU**).
-* **Red**: komponent oznaczony jako krytyczny działa poza regionem Twojej organizacji.
-* **Amber**: komunikat wskazuje komponenty znajdujące się w innym regionie, mimo że ogólna kontrola jest zaliczona. To różnica regionów, a nie awaria.
+* **Zielony**: wszystkie komponenty działają w regionie Twojej organizacji, a baner podaje nazwę tego regionu (na przykład **EU**). Nie jest wyświetlany, gdy występuje uwaga (advisory).
+* **Czerwony**: krytyczny komponent działa poza regionem Twojej organizacji („A component is in the WRONG region").
+* **Bursztynowy**: **Cross-region (non-blocking)** wskazuje niekrytyczne komponenty, które znajdują się w innym regionie. To różnica regionów, a nie awaria.
 
-### Widok architektury
+Każda karta pokazuje nazwę komponentu i plakietkę regionu, a host w podpowiedzi. Komponenty krytyczne (Database, Cache/Queue i Search Store) pokazują także kropkę stanu: zieloną z opóźnieniem w milisekundach, gdy komponent odpowiada, czerwoną, gdy nie odpowiada.
 
-Widok architektury przedstawia platformę jako pasy kart komponentów, na przykład Edge / Web, Core API, Import, Background Services i Modules. Strzałki pokazują połączenia między kartami.
-
-Każda karta pokazuje nazwę komponentu, oznaczenie regionu oraz, w przypadku komponentów krytycznych, kropkę stanu, która zmienia kolor na zielony, gdy komponent odpowiada, i pokazuje jego opóźnienie w milisekundach, gdy zgłaszana jest wartość.
-
-| Badge | Meaning |
+| Plakietka | Znaczenie |
 |-------|---------|
 | **EU ✓** / **US ✓** | Komponent działa w regionie Twojej organizacji. |
 | **SHARED** | Komponent globalny, taki jak CDN, bez jednego regionu. To jest oczekiwane. |
 | **EU ⓘ** / **US ⓘ** | Komponent działa w innym regionie i jest zgłaszany jako uwaga. |
 | **EU ⚠** / **US ⚠** | Komponent działa w innym regionie i jest zgłaszany jako błąd. Zgłoś to do pomocy technicznej. |
-| Szare oznaczenie, bez znaku | Region tego komponentu nie jest znany. |
-
-### Widok procesu
-
-Widok procesu animuje pojedynczy dokument w potoku: źródła wejściowe **Email**, **FTP** i **Web** zbiegają się w **API**, a następnie przechodzą przez **OCR**, **Extraction**, **PO matching**, **Auto Accounting** i **Export**. Każdy etap łączy się z paskiem magazynów danych z **Postgres** i magazynem plików. Podpis wskazuje etap aktualnie animowany, a przycisk odtwarzania wstrzymuje animację lub ją wznawia.
-
-PO matching i Auto Accounting są opcjonalne. Gdy jedno z nich jest wyłączone dla Twojej organizacji, jego etap jest wyszarzony, a animacja go pomija.
+| **N/A** | Region tego komponentu nie jest znany. |
 
 ### Moduły opcjonalne
 
-Moduły opcjonalne (Full-Text Search, DocFlow, Auto-Accounting, DocNet i PO Matching) mają na swojej karcie oznaczenie **active** lub **inactive**. Wyłączony moduł oferuje przycisk **Activate**, który prowadzi do strony, na której można go włączyć: ustawienia Modules dla większości modułów albo **Document Types** dla PO Matching, który włącza się dla każdego typu dokumentu.
+Karty Full-Text Search, DocFlow, Auto-Accounting i DocNet mają plakietkę **Active** lub **Inactive**. Nieaktywny moduł oferuje **Activate**, co prowadzi do ustawień modułu: **Dashboards & Analytics** dla Full-Text Search, **Document Integration** dla DocFlow i DocNet oraz **Order & Finance** dla Auto-Accounting. PO Matching pojawia się tylko na karcie **Document flow**.
 
 ## Processing
 
-Karta **Processing** wylicza etapy przetwarzania dokumentów dla Twojej organizacji i informuje, czy praca płynie, czy się kumuluje.
+Karta **Processing** pokazuje, kiedy każdy etap przetwarzania dokumentów był ostatnio uruchamiany dla Twojej organizacji. **Refresh** ponownie ładuje liczby.
 
-| Column | Description |
+| Kolumna | Opis |
 |--------|-------------|
-| **Process** | Etap przetwarzania: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction i PO Match. |
-| **Last run** | Jak dawno temu etap był ostatnio uruchamiany. Najedź kursorem, aby zobaczyć dokładny znacznik czasu. **Never run** oznacza, że żaden dokument nie dotarł jeszcze do tego etapu. |
-| **Status** | Jedno lub więcej oznaczeń (patrz poniżej). |
+| **Process** | Etap przetwarzania: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction i PO Match. Etap jest wymieniony dopiero, gdy ma dane. |
+| **Last run** | Jak dawno temu etap był ostatnio uruchamiany. Najedź kursorem, aby zobaczyć dokładny znacznik czasu. **Never run yet** oznacza, że żaden dokument nie dotarł jeszcze do tego etapu. |
+| **Status** | Jedna lub więcej plakietek (patrz poniżej). |
 
-Oznaczenia stanu są niezależnymi sygnałami:
+Plakietki statusu są niezależnymi sygnałami, a liczby dotyczą zadań:
 
-* Czerwone oznaczenie **Errors (N)**: `N` dokumentów niedawno nie powiodło się na tym etapie.
-* Bursztynowe oznaczenie z liczbą: `N` dokumentów jest teraz przetwarzanych przez ten etap.
-* Zielone oznaczenie **OK**: brak niedawnych błędów i nic nie czeka.
+* Czerwona **Errors (N)**: `N` zadań zakończyło się niepowodzeniem na tym etapie w ciągu ostatnich 24 godzin.
+* Bursztynowa **In progress (N)**: `N` zadań jest otwartych (oczekujących lub rozpoczętych), niezależnie od wieku. Zadania zablokowane od dawna są wliczane, więc stale wysoka liczba zasługuje na zbadanie.
+* Zielona **OK**: brak błędów w ciągu ostatnich 24 godzin i brak otwartych zadań.
 
-Ponieważ błędy i trwająca praca są liczone osobno, etap może pokazywać oba jednocześnie, więc awaria pozostaje widoczna, podczas gdy inne dokumenty są nadal przetwarzane.
+Ponieważ błędy i otwarte zadania są liczone osobno, etap może jednocześnie pokazywać obie plakietki.
 
 ## Scheduled Tasks
 
-Karta **Scheduled Tasks** wylicza cykliczne zadania w tle, które utrzymują DocBits w działaniu, na przykład odświeżanie pamięci podręcznej, alerty stanu, limity czasu dokumentów i synchronizacje wychodzące. Każdy wiersz pokazuje, czy zadanie uruchamia się na czas.
+Karta **Scheduled Tasks** wymienia cykliczne zadania w tle, które utrzymują DocBits w działaniu, na przykład odświeżanie pamięci podręcznej, alerty stanu, limity czasu dokumentów i synchronizacje wychodzące. Zadania te należą do całej instancji DocBits, a nie do Twojej organizacji, więc lista jest taka sama dla każdej organizacji w niej działającej. **Refresh** ponownie ładuje liczby.
 
-| Column | Description |
+| Kolumna | Opis |
 |--------|-------------|
 | **Task** | Nazwa zadania zaplanowanego, w której separatory zastąpiono spacjami. |
-| **Last run** | Jak dawno temu zadanie zostało uruchomione. Najedź kursorem, aby zobaczyć dokładny znacznik czasu. **Never run** oznacza, że nie zostało jeszcze uruchomione. |
+| **Last run** | Jak dawno temu zadanie było uruchamiane. Najedź kursorem, aby zobaczyć dokładny znacznik czasu. **Never run yet** oznacza, że jeszcze się nie uruchomiło. |
 | **Status** | Stan harmonogramu (patrz poniżej). |
 
-| Status | Meaning |
+| Status | Znaczenie |
 |--------|---------|
-| **On schedule** (zielone) | Zadanie działa w oczekiwanym interwale. |
-| **Delayed** (czerwone) | Zadanie nie zostało uruchomione w oczekiwanym czasie. Zbadaj to lub zgłoś do pomocy technicznej. |
-| **Unknown** (szare) | Nie udało się ustalić stanu harmonogramu. |
-
-Obie tabele mają przycisk **Refresh**, który na żądanie ponownie ładuje aktualne wartości.
+| **On schedule** (zielony) | Zadanie działa w oczekiwanym interwale. |
+| **Delayed** (czerwony) | Następne uruchomienie jest opóźnione. Zbadaj to lub zgłoś do pomocy technicznej. |
+| **Unknown** (szary) | Nie udało się ustalić stanu harmonogramu. |

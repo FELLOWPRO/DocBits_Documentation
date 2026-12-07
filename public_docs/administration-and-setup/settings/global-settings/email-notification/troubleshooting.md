@@ -1,35 +1,17 @@
 # Rozwiązywanie problemów
 
-Te wskazówki i dodatkowe kroki rozwiązywania problemów pomagają wyeliminować opóźnienia w dostarczaniu powiadomień:
+Jeśli oczekiwany e-mail nie dociera, przejdź przez poniższą tabelę. Najpierw sprawdź regułę, potem dokument, a na końcu odbiorcę.
 
-## Opóźnione powiadomienia:
+| Objaw | Prawdopodobna przyczyna | Co zrobić |
+| --- | --- | --- |
+| Brak jakiegokolwiek e-maila | Reguła nie jest aktywna. | W **Settings → Communication & Notifications → Email Notification** otwórz menu **Actions** reguły i wybierz **Activate**. |
+| Brak e-maila dla dokumentu | Dokument nigdy nie osiągnął statusu reguły albo jego typ różni się od typu reguły. | Porównaj status i typ dokumentu z regułą. |
+| E-mail dociera później, niż oczekiwano | Opóźnienie reguły jeszcze nie minęło. Minimalne opóźnienie wynosi pięć minut. | Sprawdź **Time Unit** i **Delay** reguły. |
+| Brak e-maila mimo upływu opóźnienia | Status dokumentu zmienił się przed końcem opóźnienia. E-mail jest wysyłany tylko wtedy, gdy po opóźnieniu status pozostaje niezmieniony. | Otwórz **Logs** reguły, aby zobaczyć, które powiadomienia zostały wyzwolone. |
+| Nie można wybrać szablonu w regule | Brak szablonu e-mail dla typu dokumentu. | Utwórz szablon dla typu dokumentu w **Settings → Communication & Notifications → Email Templates**, a następnie wróć do reguły. Zobacz [Szablony e-maili](../e-mail-templates.md). |
+| Odbiorca nie dostaje e-maila | **Send Email to Assigned User/Group** jest włączone, ale nikt nie jest przypisany do dokumentu, albo stały adres e-mail jest błędny. | Sprawdź przypisanie dokumentu lub **Email Address** reguły. Poproś też odbiorcę o sprawdzenie folderu spamu. |
+| Zbyt wiele e-maili | **Repeat** jest włączone przy krótkim opóźnieniu. | Przełącz na **Do not Repeat** lub wydłuż opóźnienie. |
 
-* **Sprawdź opóźnienia sieciowe**:&#x20;
-* Upewnij się, że sieć, przez którą wysyłane są powiadomienia, nie jest przeciążona ani zakłócona. Problemy sieciowe, takie jak utrata pakietów lub opóźnienia, mogą wpływać na dostarczanie wiadomości e-mail.
+## Sprawdź dzienniki
 
-
-
-* **Monitorowanie kolejki wiadomości e-mail:**&#x20;
-* Sprawdź kolejkę serwera poczty, aby ustalić, czy powiadomienia są poprawnie kolejkowane i wysyłane. Duża liczba wiadomości e-mail w kolejce może wskazywać na problemy z serwerem poczty.
-
-
-
-* **Weryfikacja konfiguracji SMTP:**
-* &#x20;Sprawdź, czy konfiguracja SMTP jest poprawna i czy serwer poczty jest prawidłowo skonfigurowany do wysyłania wiadomości wychodzących. Zweryfikuj ustawienia uwierzytelniania oraz adres serwera, aby upewnić się, że są poprawne.
-
-
-
-* **Sprawdź zapory sieciowe i ustawienia zabezpieczeń:**&#x20;
-* Sprawdź ustawienia zapory sieciowej oraz inne ustawienia zabezpieczeń, aby upewnić się, że serwer poczty jest prawidłowo skonfigurowany do wysyłania wiadomości wychodzących i że żadne porty wykorzystywane do obsługi poczty nie są zablokowane. Jest to wymagane do wysyłania.
-
-
-
-* **Sprawdzenie obciążenia serwera:**&#x20;
-* Sprawdź obciążenie serwera, na którym działa system zarządzania dokumentami, aby upewnić się, że nie występują wąskie gardła zasobów, które mogłyby wpływać na dostarczanie powiadomień.
-
-
-
-Wykonując te dodatkowe kontrole, możesz zidentyfikować potencjalne przyczyny opóźnionych powiadomień i podjąć odpowiednie działania, aby zoptymalizować ich dostarczanie oraz zapewnić użytkownikom terminowe informowanie.
-
-\
-
+Otwórz menu **Actions** reguły i wybierz **Logs**. Dziennik pokazuje nazwę dokumentu, czas wyzwolenia, odbiorcę i status każdego powiadomienia. Jeśli dokumentu nie ma w dzienniku, reguła nie została dla niego wyzwolona. Jeśli jest, e-mail został wyzwolony, a kolejnym krokiem jest sprawdzenie adresu odbiorcy i folderu spamu.

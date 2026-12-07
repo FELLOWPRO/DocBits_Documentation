@@ -18,7 +18,7 @@
 
 ### 1. Pobierz WatchDog
 
-Pobierz `WatchDog.exe` z **Ustawienia → Przetwarzanie dokumentów → WatchDog → Zakładka Ogólne** w aplikacji DocBits.
+Pobierz `WatchDog.exe` z **Settings → System & Administration → Watchdog → General Tab** w aplikacji DocBits.
 
 ### 2. Skonfiguruj za pomocą klawisza API
 
@@ -41,7 +41,7 @@ WatchDog.exe start
 
 Wszystkie konfiguracje importu i eksportu tworzone są bezpośrednio w aplikacji **DocBits**:
 
-**Ustawienia → Przetwarzanie dokumentu → WatchDog → Zakładka Konfiguracje**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
 * **Importuj konfiguracje** — zdefiniuj foldery obserwowane i typy dokumentów
 * **Konfiguracje eksportu** — zdefiniuj miejsca docelowe eksportu, szablony XSLT i metody eksportu

@@ -1,33 +1,21 @@
 # Powiadomienie e-mail
 
-{% embed url="https://youtu.be/MZoDMibM-7E" %}
-DocBits Samouczek dotyczący zadań i powiadomień: przydzielaj pracę, śledź status i obsługuj zadania przepływu pracy
-{% endembed %}
+<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Powiadomienie e-mail"><figcaption><p>Strona Email Notification zawiera listę wszystkich reguł powiadomień organizacji.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Docbits Email Notifications Header"><figcaption></figcaption></figure>
+Powiadomienia e-mail informują osoby, że dokument osiągnął określony status i w nim pozostaje, na przykład gdy dokument jest gotowy do walidacji, a nikt go jeszcze nie podjął. Każde powiadomienie to **reguła**, która łączy typ dokumentu i status dokumentu z szablonem e-mail i odbiorcą.
 
-Konfiguracja powiadomień e-mailowych ma kluczowe znaczenie. Powiadomienia e-mail w DocBits można skonfigurować tak, aby powiadamiały użytkowników o różnych zdarzeniach związanych z dokumentami, takich jak: zakończenie przetwarzania, błędy importu lub eksportu lub prośby o interwencję użytkownika. Narzędzie to jest niezbędne do utrzymania skutecznej komunikacji i ciągłości operacyjnej w środowiskach przetwarzania dokumentów. Oto kilka powodów, dla których jest to ważne:
+Stronę znajdziesz w **Settings → Communication & Notifications → Email Notification**.
 
-**Komunikacja w czasie rzeczywistym:**
+## Jak to działa
 
-* Alerty e-mailowe umożliwiają natychmiastowe powiadamianie użytkowników o ważnych zdarzeniach lub zmianach w ich systemie zarządzania dokumentami. Dzięki temu wszystkie zainteresowane strony zostaną natychmiast poinformowane o ważnych aktualizacjach.
+1. Utwórz [szablon e-mail](../e-mail-templates.md) dla typu dokumentu. Szablon zawiera temat i treść wiadomości.
+2. [Skonfiguruj regułę powiadomienia](configuring-notifications.md): wybierz typ dokumentu, szablon, status, opóźnienie i odbiorcę.
+3. [Zarządzaj regułą](managing-notifications.md): aktywuj, edytuj, dezaktywuj, usuń ją lub otwórz jej dzienniki.
 
-**Przejrzystość i identyfikowalność:**
+E-mail jest wysyłany po wybranym opóźnieniu, jeśli w międzyczasie status dokumentu się nie zmienił. Minimalne opóźnienie wynosi pięć minut.
 
-* Konfigurując powiadomienia e-mail, użytkownicy mogą śledzić i monitorować status zdarzeń związanych z przetwarzaniem dokumentów. Poprawia to przejrzystość i identyfikowalność w systemie zarządzania dokumentami.
+## W tej sekcji
 
-**Timely reactions:**
-
-* Automatyczne powiadamianie o zdarzeniach, takich jak udostępnienie dokumentów, komentarze lub zatwierdzenia, pozwala użytkownikom szybko reagować na prośby lub aktualizacje. Pomaga to zwiększyć wydajność i produktywność.
-
-**Automatyzacja przepływów pracy:**
-
-* Powiadomienia e-mail można zintegrować z przepływami pracy, aby automatycznie wysyłać powiadomienia do odpowiednich użytkowników po podjęciu określonych działań. Umożliwia to bezproblemową automatyzację procesów biznesowych.
-
-**Przypomnienia i terminy:**
-
-* Konfiguracja powiadomień e-mail może służyć do przypominania użytkownikom o nadchodzących terminach lub zaległych zadaniach. Pomaga to zapewnić terminową realizację ważnych zadań.
-
-Ogólnie rzecz biorąc, konfiguracja powiadomień e-mail odgrywa ważną rolę w poprawie komunikacji, zwiększeniu wydajności i zapewnieniu terminowego i skutecznego zarządzania zdarzeniami związanymi z przetwarzaniem dokumentów. Automatyzując powiadomienia, organizacje mogą mieć pewność, że ważne informacje nie zostaną utracone i że wszystkie zainteresowane strony będą zawsze aktualne.
-
-To ustawienie ma kluczowe znaczenie dla zapewnienia, że zainteresowane strony będą na bieżąco informowane o statusie przetwarzania ważnych dokumentów, co pomaga w szybkim podejmowaniu decyzji i efektywnym zarządzaniu obiegiem dokumentów.
+* [Konfigurowanie powiadomień](configuring-notifications.md): pola reguły wraz ze wskazówkami dla dobrych reguł.
+* [Zarządzanie powiadomieniami](managing-notifications.md): przykład oraz sposób edycji, aktywacji i sprawdzania reguł.
+* [Rozwiązywanie problemów](troubleshooting.md): co sprawdzić, jeśli e-mail nie dociera.

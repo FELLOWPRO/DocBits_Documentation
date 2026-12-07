@@ -2,9 +2,9 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/pl.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u046-pl.png" alt="Widok użytkowników z ukrytymi nazwami i kontami."><figcaption><p>Widok użytkowników z ukrytymi nazwami i kontami.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u046-pl.png" alt="Lista użytkowników z ukrytymi nazwami i kontami."><figcaption><p>Lista użytkowników z ukrytymi nazwami i kontami.</p></figcaption></figure>
 
-Strona Użytkownicy pozwala administratorom zarządzać wszystkimi kontami użytkowników w Twojej organizacji DocBits. Tutaj możesz dodawać nowych użytkowników, przypisywać role i kontrolować dostęp.
+Strona Users to miejsce, w którym administratorzy zarządzają osobami pracującymi w Twojej organizacji DocBits: dodają użytkownika, nadają lub odbierają prawa administratora i wyłączają konta, gdy ktoś odchodzi. Otwórz ją w **Settings → Organization & Access → Users**. To, kto widzi które dokumenty, nie jest tu ustalane, lecz w [Grupy i uprawnienia](../groups-and-permissions/README.md).
 
 ## Lista użytkowników
 
@@ -12,31 +12,35 @@ Tabela użytkowników zawiera następujące kolumny:
 
 | Kolumna | Opis |
 |--------|-------------|
-| **Imię i nazwisko** | Pełne imię i nazwisko użytkownika. |
-| **E-mail** | Adres e-mail użytkownika, używany jako identyfikator logowania. |
-| **Ostatnie logowanie** | Data i godzina ostatniego logowania użytkownika. |
-| **Administracja** | Pole wyboru wskazujące, czy użytkownik ma uprawnienia administratora. Administratorzy mają dostęp do wszystkich ustawień i mogą zarządzać innymi użytkownikami. |
-| **Administrator systemu** | Pole wyboru oznaczające jedynego w organizacji użytkownika System Admin — konto, którego DocBits używa do automatycznych działań wykonywanych w tle (takich jak automatyczne importy i eksporty). System Admin zawsze posiada również uprawnienia Admin. Zobacz [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin), aby poznać różnicę między rolami Admin i System Admin. |
-| **Aktywny** | Pole wyboru pokazujące, czy konto użytkownika jest obecnie aktywne. Nieaktywni użytkownicy nie mogą się zalogować. |
-| **Działania** | Menu z opcjami takimi jak edycja danych użytkownika, resetowanie haseł lub dezaktywacja konta. |
+| **Name** | Pełne imię i nazwisko użytkownika. |
+| **E-Mail** | Adres e-mail użytkownika, używany jako identyfikator logowania. |
+| **Last Login** | Data i godzina ostatniego logowania użytkownika. Kolumny nie można sortować. |
+| **Admin** | Pole wyboru dla praw administratora. Administratorzy mają dostęp do wszystkich ustawień i mogą zarządzać innymi użytkownikami. Możesz je zaznaczać i odznaczać bezpośrednio na liście; zmiana jest zapisywana **natychmiast**, bez pytania o potwierdzenie (krótki komunikat ją potwierdza). |
+| **System Admin** | Pole wyboru wskazujące jedynego System Admin organizacji — konto, którego DocBits używa do automatycznych działań w tle (takich jak zautomatyzowane importy i eksporty). System Admin ma zawsze także prawa Admin. Na liście tylko do odczytu. Różnicę między Admin a System Admin opisuje [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin). |
+| **Active** | Pokazuje, czy konto użytkownika jest obecnie aktywne (na liście tylko do odczytu). Nieaktywni użytkownicy nie mogą się logować. Zmień to za pomocą **Account Active** w oknie edycji. |
+| **Actions** | Menu wiersza z pozycjami **Edit** i **Delete**. Kliknięcie wiersza otwiera stronę szczegółów użytkownika, która oferuje także **Resend set-password email**. Zobacz [Modyfikowanie danych użytkownika](modifying-user-details.md). |
 
-Użyj paska **Szukaj** u góry, aby szybko znaleźć użytkowników po imieniu, nazwisku lub identyfikatorze.
+Użyj paska **Search** u góry, aby znaleźć użytkowników według imienia, nazwiska lub adresu e-mail (nie według ID). Lista aktualizuje się po krótkiej przerwie w pisaniu albo od razu po naciśnięciu Enter. Pozostałe kolumny można sortować, klikając nagłówek, i zmieniać ich kolejność przeciąganiem; DocBits zapamiętuje kolejność w Twojej przeglądarce. Lista nie ma stronicowania.
 
-## Analiza logowań
+## Historia logowań
 
-Kliknij **Analiza logowań**, aby wyświetlić dane o aktywności logowania w całej organizacji, w tym częstotliwość i wzorce logowania.
-
-Zobacz [Analiza logowań](login-analytics.md), aby poznać pełne szczegóły.
+Sama strona Users pokazuje tylko datę ostatniego logowania. Pełną historię udanych i nieudanych logowań znajdziesz w **Settings → System & Administration → Activity & Audit** na karcie **Sign-ins**. Zobacz [Logowania (Activity & Audit)](login-analytics.md).
 
 ## Dodawanie nowego użytkownika
 
-1. Kliknij przycisk **Dodaj użytkownika** w prawym górnym rogu.
-2. Wypełnij wymagane informacje:
-   * **Nazwa użytkownika**: Unikalna nazwa dla użytkownika.
-   * **Imię** i **Nazwisko**: Pełne imię i nazwisko użytkownika.
-   * **Adres e-mail**: Używany do logowania i powiadomień.
-   * **Hasło**: Musi być zgodne z zasadami bezpieczeństwa Twojej organizacji.
-   * **Rola użytkownika**: Przypisz odpowiednią rolę (Standard User, Admin lub System Admin).
-3. Kliknij **Zapisz**, aby utworzyć konto użytkownika. Nowy użytkownik otrzyma powiadomienie e-mail z danymi do logowania oraz linkiem do ustawienia pierwszego hasła na stronie Ustaw hasło. Zobacz [Uzyskiwanie dostępu i logowanie](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#pierwsze-haslo-dla-kont-utworzonych-przez-administratora).
+1. Kliknij przycisk **Add User** w prawym górnym rogu.
+2. Wypełnij okno:
+   * **First Name** i **Last Name**: pełne imię i nazwisko użytkownika. Nazwisko jest wymagane.
+   * **E-Mail**: używany jako identyfikator logowania i do powiadomień. Musi to być prawidłowy adres e-mail i nie można go później zmienić. Jeśli adres jest już używany, DocBits pokazuje błąd.
+   * **Admin** i **System Admin**: zaznacz **Admin**, aby nadać prawa administratora. Pozostaw oba pola niezaznaczone dla standardowego użytkownika. Zaznaczenie **System Admin** nadaje także prawa Admin.
+3. Kliknij **Save**, aby utworzyć konto użytkownika. Nowy użytkownik otrzymuje e-mail z linkiem do ustawienia pierwszego hasła na stronie Set Password. Jeśli e-mail nie dotrze, otwórz użytkownika i użyj **Resend set-password email**. Zobacz [Uzyskiwanie dostępu i logowanie](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#first-password-for-admin-created-accounts).
 
-> **Uwaga:** Rolę **Administrator systemu** można wybrać wyłącznie podczas tworzenia użytkownika — nie da się jej dodać ani usunąć później. Każda organizacja może mieć tylko jednego System Admina, a jego wybór automatycznie nadaje również uprawnienia Admin. Zobacz [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin), aby dowiedzieć się, kiedy z niej korzystać.
+Nie ma pola na nazwę użytkownika ani hasło: użytkownik loguje się adresem e-mail i ustawia hasło przez link z e-maila.
+
+> **Uwaga:** Każda organizacja może mieć tylko jednego System Admin, a jego wybór automatycznie nadaje także prawa Admin. Możesz go też ustawić lub usunąć później w oknie **Edit User**, ale nie dla własnego konta. Zobacz [Uprawnienia administratora](admin-privileges.md#admin-vs-system-admin), aby dowiedzieć się, kiedy go użyć.
+
+## Następne kroki
+
+* Zmień lub usuń użytkownika: [Modyfikowanie danych użytkownika](modifying-user-details.md).
+* Zdecyduj, co użytkownik może widzieć i robić: [Grupy i uprawnienia](../groups-and-permissions/README.md).
+* Poznaj role: [Uprawnienia administratora](admin-privileges.md).

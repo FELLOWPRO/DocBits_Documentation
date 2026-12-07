@@ -1,49 +1,44 @@
 # Aktywacja uprawnień
 
+System uprawnień oparty na grupach włącza się i wyłącza jednym przełącznikiem, **Activate/de-activate Groups & Permissions**, u góry strony **Settings → Organization & Access → Groups and Permissions**. Przełącznik wpływa jednocześnie na wszystkich użytkowników organizacji i zapisuje się natychmiast, więc zmieniaj go świadomie.
+
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
 DocBits Poradnik dotyczący grup i uprawnień: ustawianie ról użytkowników, praw dostępu i zabezpieczanie przestrzeni roboczej
 {% endembed %}
 
-Włączenie lub wyłączenie systemu uprawnień za pomocą przełącznika ma różne skutki dla funkcjonalności w DocBits.
+| | Włączony | Wyłączony |
+|---|---|---|
+| Lista grup na stronie | Wyświetlana; możesz tworzyć grupy i ustawiać uprawnienia | Niewyświetlana |
+| Dostęp użytkowników | Użytkownicy niebędący administratorami dostają tylko to, na co pozwalają ich grupy; jeśli użytkownik należy do kilku grup, obowiązuje najwyższe uprawnienie dla danej akcji | Uprawnienia grup nie są stosowane; wszyscy użytkownicy mają pełny dostęp |
+| Administratorzy organizacji | Nigdy nie są ograniczani | Nigdy nie są ograniczani |
 
-## **Włączenie systemu uprawnień:**
+## Włączanie systemu uprawnień
 
-<figure><img src="../../../../../.gitbook/assets/prior-u007-pl.png" alt="Wybór grupy do sprawdzenia uprawnień."><figcaption><p>Wybór grupy do sprawdzenia uprawnień.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/groups-and-permissions-toggle-on-20261207.png" alt="Strona Groups And Permissions z włączonym przełącznikiem aktywacji i listą grup"><figcaption><p>Przełącznik aktywacji u góry strony jest włączony; poniżej wyświetlane są grupy.</p></figcaption></figure>
 
-* Gdy system uprawnień jest włączony, stosowane są uprawnienia dostępu dla użytkowników i grup.
-* Użytkownicy mają dostęp tylko do zasobów, do których mają wyraźne uprawnienia na podstawie przypisanych uprawnień.
-* Administratorzy mogą zarządzać uprawnieniami dla poszczególnych użytkowników i grup oraz zapewnić, że tylko uprawnione osoby mogą przeglądać lub edytować dane.
+* Gdy system uprawnień jest włączony, stosowane są prawa dostępu użytkowników i grup.
+* Użytkownicy dostają dostęp tylko do tego, na co wyraźnie pozwalają uprawnienia ich grup.
+* Administratorzy zarządzają uprawnieniami dla poszczególnych grup i dbają o to, aby dane mogły przeglądać lub edytować tylko osoby uprawnione.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u004-pl.png" alt="Macierz uprawnień według typu dokumentu i działania. Poziomy Owner, Everyone i No Access pozostają w języku angielskim."><figcaption><p>Macierz uprawnień według typu dokumentu i działania. Poziomy Owner, Everyone i No Access pozostają w języku angielskim.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/group-permission-matrix-20261207.png" alt="Strona Access Control grupy z kolumnami Access, List, View, Edit, Delete, Mass Update i poziomami zatwierdzania dla każdego typu dokumentu"><figcaption><p>Macierz uprawnień grupy (zobacz <a href="access-control.md">Kontrola Dostępu</a>).</p></figcaption></figure>
 
-## Tylko przypisane dokumenty
+{% hint style="warning" %}
+Zanim włączysz system w działającej organizacji, najpierw skonfiguruj grupy i ich uprawnienia i przetestuj je na użytkowniku testowym bez uprawnień administratora. Typ dokumentu, którego żadna grupa nie włączyła, nie jest dostępny dla użytkowników niebędących administratorami. Użytkownik niewchodzący do żadnej grupy ma na pulpicie dostęp tylko do dokumentów, które sam przesłał lub które są mu przypisane, więc sprawdź, czy każdy użytkownik należy do właściwej grupy.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u008-pl.png" alt="Poziomy dostępu dla działań w macierzy uprawnień. Poziomy Owner, Everyone i No Access pozostają w języku angielskim."><figcaption><p>Poziomy dostępu dla działań w macierzy uprawnień. Poziomy Owner, Everyone i No Access pozostają w języku angielskim.</p></figcaption></figure>
+## Ograniczanie użytkowników do własnych lub przypisanych dokumentów
 
-Przełącznik **Tylko przypisane dokumenty** kontroluje widoczność dokumentów dla użytkowników na podstawie przypisań do grup. Gdy jest włączony, użytkownicy widzą tylko dokumenty przypisane bezpośrednio do nich lub do grupy, do której należą. Gdy jest wyłączony, użytkownicy z odpowiednim uprawnieniem do przeglądania widzą wszystkie dokumenty, niezależnie od przypisania.
+Nie ma na to osobnego przełącznika. W [Kontroli Dostępu](access-control.md) grupy ustaw zakres akcji, takiej jak **List** lub **View**, na **Owner**, **Assignee** lub **Owner & Assignee**. Członkowie widzą wtedy lub obsługują tylko dokumenty, które sami przesłali albo które są przypisane do nich lub do jednej z ich grup. Dokumenty, których nikt nie przypisał, są dla takich członków niewidoczne, więc sprawdź swój proces przypisywania, zanim użyjesz tych zakresów.
 
-#### Działanie
+## Wyłączanie systemu uprawnień
 
-* **Stan wyłączony (domyślny)**:
-  * Gdy przełącznik jest wyłączony, użytkownicy należący do grupy mogą przeglądać wszystkie dokumenty, jeśli mają odpowiednie uprawnienie do przeglądania. Przypisanie dokumentu nie wpływa na widoczność.
-* **Stan włączony**:
-  * Gdy przełącznik jest włączony, użytkownicy widzą tylko dokumenty przypisane wprost do nich lub do grupy, do której należą. Wymusza to ściślejszą widoczność dokumentów opartą na przypisaniach do grup.
+* Gdy system uprawnień jest wyłączony, ustawienia grup pozostają zapisane, ale nie są stosowane, a wszyscy użytkownicy mają pełny dostęp.
+* Może to być przydatne, gdy tymczasowo wymagana jest otwarta współpraca.
+* Rośnie ryzyko wycieku danych lub nieuprawnionego dostępu, ponieważ użytkownicy mogą otwierać wrażliwe informacje, do których nie są uprawnieni.
 
-#### Przykładowy scenariusz
+Włączenie lub wyłączenie systemu uprawnień to ważna decyzja oparta na wymaganiach bezpieczeństwa i sposobie pracy organizacji. Tam, gdzie prywatność i kontrola dostępu są kluczowe, pozostaw system włączony. Wyłączaj go tylko tymczasowo i ostrożnie.
 
-1. **Domyślnie (stan wyłączony)**:
-   * Użytkownik należący do grupy „Sales” widzi wszystkie dokumenty w systemie, do których ma uprawnienie do przeglądania, nawet jeśli nie są mu przypisane.
-2. **Włączone (stan włączony)**:
-   * Użytkownik z grupy „Sales” widzi tylko dokumenty przypisane do niego lub do grupy „Sales”, co ogranicza dostęp do dokumentów spoza jego przypisań.
+## Powiązane strony
 
-## Wyłączenie systemu uprawnień:
-
-<figure><img src="../../../../../.gitbook/assets/prior-u009-pl.png" alt="Opcja aktywacji zarządzania uprawnieniami."><figcaption><p>Opcja aktywacji zarządzania uprawnieniami.</p></figcaption></figure>
-
-* Gdy system uprawnień jest wyłączony, wszystkie uprawnienia dostępu są usuwane, a użytkownicy zazwyczaj mają nieograniczony dostęp do wszystkich zasobów.
-* Może to być przydatne, gdy tymczasowo wymagana jest otwarta współpraca bez ograniczeń kontroli dostępu.
-* Jednak może wystąpić zwiększone ryzyko wycieku danych lub nieautoryzowanego dostępu, ponieważ użytkownicy mogą mieć dostęp do wrażliwych informacji, do których nie są uprawnieni.
-
-Włączenie lub wyłączenie systemu uprawnień to ważna decyzja oparta na wymaganiach bezpieczeństwa i sposobie działania organizacji. W środowiskach, w których prywatność i kontrola dostępu są kluczowe, powszechnie pozostawia się system uprawnień włączony, aby zapewnić integralność i poufność danych. W innych przypadkach wyłączenie systemu uprawnień może być tymczasowo konieczne w celu ułatwienia współpracy, ale powinno być stosowane ostrożnie, aby zminimalizować potencjalne ryzyko bezpieczeństwa.
-
-Aktualny interfejs używa macierzy uprawnień według typu dokumentu i działania. Niektóre poziomy dostępu mogą pozostać angielskie. Instrukcje dawnego przełącznika Only Assigned Documents dotyczą wyłącznie wersji, które go udostępniają.
+* [Kontrola Dostępu](access-control.md) — macierz uprawnień.
+* [Rozwiązywanie problemów](troubleshooting.md) — gdy użytkownicy nie widzą dokumentów lub akcji.

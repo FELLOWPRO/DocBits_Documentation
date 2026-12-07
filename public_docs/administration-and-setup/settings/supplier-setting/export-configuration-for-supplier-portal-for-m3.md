@@ -1,49 +1,53 @@
-# Eksport konfiguracji dla Portalu Dostawcy
+# Konfiguracja eksportu dla portalu dostawców
 
 <figure><img src="../../../.gitbook/assets/prior-t014-pl.png" alt="Konfiguracja eksportu portalu dostawców."><figcaption><p>Konfiguracja eksportu portalu dostawców.</p></figcaption></figure>
 
 ## Przegląd
 
-Plik konfiguracji eksportu jest kluczowym elementem w portalu dostawcy, definiującym, w jaki sposób dane są mapowane między portalem dostawcy a systemem ERP. Ta konfiguracja zapewnia, że dane są dokładnie przesyłane i synchronizowane między systemami, co umożliwia płynne i efektywne operacje.
+Gdy dostawca rejestruje się lub zmienia swoje dane w portalu dostawców, DocBits może utworzyć lub zaktualizować dostawcę w Twoim systemie ERP. **Konfiguracja eksportu** określa, jak to się dzieje: który program ERP jest wywoływany, które pole portalu trafia do którego pola ERP oraz jakie stałe lub obliczane wartości są dodawane. Konfiguracja jest plikiem JSON, więc zwykle przygotowuje ją konsultant integracji lub administrator DocBits, który zna zarówno pola portalu, jak i pola ERP. Przykłady na tej stronie używają interfejsów Infor ERP (program `CRS620MI`).
+
+Otwórz ją w **Settings → Supplier Settings → Export Configuration**. Strona jest dostępna dla administratorów.
+
+## Przesyłanie lub zmiana konfiguracji
+
+1. Otwórz **Export Configuration**.
+2. W lewym panelu sekcje **ION-Mapping File**, **IDM Mapping File** i **Supplier Details Mapping** mają każda pole **URL**. Dwie pierwsze pozwalają także przesłać plik mapowania. Jeśli plik został przesłany wcześniej, przycisk **Download** umożliwia jego pobranie.
+3. Sama konfiguracja JSON jest pokazana w edytorze po prawej. Edytuj ją tam albo zastąp szablonem domyślnym.
+4. Wybierz **Save**, aby zastosować konfigurację.
+
+Dalsze przyciski w edytorze:
+
+* **Use Default Template** zastępuje bieżącą treść domyślnym szablonem konfiguracji dostarczonym przez DocBits. Używaj go świadomie, ponieważ Twoje zmiany w edytorze zostaną zastąpione.
+* **Format** formatuje JSON tak, aby był łatwiejszy do czytania.
+
+{% hint style="warning" %}
+Konfiguracja kontroluje, co jest zapisywane w Twoim systemie ERP. Najpierw przetestuj zmiany na testowym dostawcy w środowisku nieprodukcyjnym i zachowaj kopię działającej konfiguracji, zanim ją zmienisz.
+{% endhint %}
 
 ## Struktura pliku konfiguracyjnego
 
-Plik konfiguracji eksportu jest zorganizowany jako obiekt JSON, który zawiera wiele mapowań. Każde mapowanie jest powiązane z określonym programem w systemie ERP i definiuje działania do wykonania, pola do zmapowania oraz wszelkie warunki do zastosowania.
+Plik jest listą JSON. Każdy wpis to mapowanie dla jednego programu ERP i definiuje akcje do wykonania, pola do zmapowania oraz ewentualne warunki.
 
-## Kluczowe komponenty
+| Klucz | Znaczenie | Przykład |
+| --- | --- | --- |
+| `program` | Program ERP, którego dotyczy mapowanie. | `"program": "CRS620MI"` |
+| `actions` | Akcje ERP używane do dodawania i aktualizacji rekordu. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | Lista mapowań pól. | Zobacz poniżej. |
+| `loop_on` | Powtarza mapowanie dla każdego elementu listy w danych portalu, na przykład dla każdego adresu lub osoby kontaktowej. | `"loop_on": "address_details"` |
 
-### 1. Program
+### Wpisy mapowania pól
 
-* **Definicja**: Określa program ERP, do którego odnosi się mapowanie.
-* **Przykład**: `"program": "CRS620MI"`
+| Klucz | Znaczenie |
+| --- | --- |
+| `erp_field_name` | Nazwa pola w systemie ERP. |
+| `value_field_name` | Odpowiadająca nazwa pola w portalu dostawców. |
+| `main_value_field` | Pole głównego rekordu dostawcy, używane wewnątrz pętli. |
+| `value` | Stała wartość, używana, gdy nie ma pola portalu. |
+| `if_conditions` | Opcjonalne warunki zmieniające wartość w zależności od pola portalu. |
+| `value_field_calculated` | Wartość obliczana w czasie działania, na przykład `now()` dla bieżącej daty. |
+| `mapping_field_name` i `mapping_list` | Tłumaczą wartość z portalu na wartość ERP za pomocą listy. |
 
-### 2. Actions
-
-* **Definicja**: Definiuje działania, które można wykonać, takie jak dodawanie lub aktualizowanie rekordów.
-*   **Przykład**:
-
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
-
-### 3. Mapowanie
-
-• Definicja: Określa mapowanie między polami w systemie ERP a polami w portalu dostawcy.
-
-• Komponenty:
-
-• erp\_field\_name: Nazwa pola w systemie ERP.
-
-• value\_field\_name: Odpowiadająca nazwa pola w portalu dostawcy.
-
-• value: Wartość statyczna używana, gdy w portalu dostawcy nie istnieje odpowiadające pole.
-
-• if\_conditions: Opcjonalne warunki, które określają wartość na podstawie określonych kryteriów.
-
-• Przykład:
+Przykłady:
 
 ```json
 {
@@ -52,19 +56,7 @@ Plik konfiguracji eksportu jest zorganizowany jako obiekt JSON, który zawiera w
 }
 ```
 
-### 4. Logika warunkowa (if\_conditions)
-
-• Definicja: Określa warunki, które muszą zostać spełnione, aby została użyta dana wartość.
-
-• Komponenty:
-
-• field\_name: Nazwa pola w portalu dostawcy, które jest oceniane.
-
-• field\_value: Wartość, która uruchamia warunek.
-
-• then\_value: Wartość użyta, gdy warunek jest spełniony.
-
-• Przykład:
+Stała wartość, która zmienia się w zależności od grupy dostawców (`SUTY` wynosi `0`, ale `5` dla grupy `FRT`):
 
 ```json
 {
@@ -78,21 +70,7 @@ Plik konfiguracji eksportu jest zorganizowany jako obiekt JSON, który zawiera w
 }
 ```
 
-### 5. Pętle (loop\_on)
-
-• Definicja: Określa sekcje, w których konfiguracja ma iterować po liście elementów, takich jak szczegóły adresu lub referencji.
-
-• Przykład:
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Pola obliczane (value\_field\_calculated)
-
-• Definicja: Określa pola, które mają być obliczane w czasie wykonania, na przykład generowanie bieżącej daty.
-
-• Przykład:
+Wartość obliczana:
 
 ```json
 {
@@ -101,17 +79,7 @@ Plik konfiguracji eksportu jest zorganizowany jako obiekt JSON, który zawiera w
 }
 ```
 
-### 7. Mapowania pól z listami (mapping\_field\_name i mapping\_list)
-
-• Definicja: Mapuje określone wartości z portalu dostawcy na odpowiadające wartości w systemie ERP na podstawie predefiniowanej listy.
-
-• Komponenty:
-
-• mapping\_field\_name: Pole, które określa mapowanie.
-
-• mapping\_list: Słownik, który tłumaczy wartości z portalu dostawcy na system ERP.
-
-• Przykład:
+Wartość tłumaczona przez listę:
 
 ```json
 {
@@ -128,97 +96,15 @@ Plik konfiguracji eksportu jest zorganizowany jako obiekt JSON, który zawiera w
 }
 ```
 
-## Analiza przykładowej konfiguracji
+## Co robi pełny przykład poniżej
 
-### Dodawanie i aktualizacja dostawcy (CRS620MI)
+| Mapowanie | Akcje ERP | Wykorzystane dane portalu |
+| --- | --- | --- |
+| Dostawca | `AddSupplier`, `UpdSupplier` | Numer dostawcy (`SUNO`), nazwa (`SUNM`), kraj (`CSCD`), numer podatkowy (`TINO`) oraz wartości stałe i warunkowe. |
+| Adresy (`loop_on: address_details`) | `AddAddress` dla dodawania i aktualizacji | Numer dostawcy, adres (`ADR1`), miasto (`TOWN`), kod pocztowy (`PONO`); data początkowa jest obliczana za pomocą `now()`. |
+| Referencje (`loop_on: reference_details`) | `AddSupplierRef` dla dodawania i aktualizacji | Numer dostawcy, typ referencji, nazwa, telefon i e-mail; typ referencji jest tłumaczony przez listę. |
 
-• Program: CRS620MI
-
-• Actions:
-
-• Add Supplier: AddSupplier
-
-• Update Supplier: UpdSupplier
-
-• Pola mapowania:
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• Dodatkowe pola obejmują wartości statyczne i mapowania warunkowe.
-
-### Szczegóły adresu (CRS620MI)
-
-• Loop On: _**address\_details**_
-
-• Actions:
-
-• Add Address: AddAddress
-
-• Update Address: AddAddress
-
-• Pola mapowania:
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• Dodatkowe pola obejmują pola obliczane, takie jak now() dla bieżącej daty.
-
-### Szczegóły referencji (CRS620MI)
-
-• Loop On: _**reference\_details**_
-
-• Actions:
-
-• Dodaj numer referencyjny dostawcy: AddSupplierRef
-
-• Zaktualizuj numer referencyjny dostawcy: AddSupplierRef
-
-• Pola mapowania:
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID jest mapowane za pomocą listy, aby przetłumaczyć typy takie jak „PURCHASING”, „QA” i „FINANCE”.
-
-## Korzystanie z konfiguracji eksportu
-
-### 1. Przesyłanie pliku konfiguracyjnego
-
-#### 1. Przejdź do Konfiguracja eksportu:
-
-• Przejdź z menu głównego do sekcji Export Configuration.
-
-#### 2. Prześlij plik konfiguracyjny:
-
-• Kliknij sekcje ION-Mapping File lub IDM Mapping File, aby przesłać odpowiedni plik konfiguracyjny.
-
-#### 3. Zapisz konfigurację:
-
-• Po przesłaniu kliknij przycisk Save, aby zastosować konfigurację.
-
-### 2. Korzystanie z szablonów domyślnych
-
-• Kliknij przycisk Use Default Template, jeśli chcesz wrócić do domyślnego szablonu konfiguracji dostarczanego przez system.
-
-### 3. Formatowanie JSON
-
-• Użyj przycisku Format, aby automatycznie sformatować kod JSON w celu lepszej czytelności.
-
-## Podsumowanie
-
-Ten plik konfiguracyjny jest niezbędny, aby dane między portalem dostawcy a systemem ERP były poprawnie mapowane i synchronizowane. Dzięki zrozumieniu struktury i kluczowych komponentów administratorzy mogą skutecznie zarządzać procesem eksportu i dostosowywać go do swoich specyficznych wymagań biznesowych.
-
-## Pełny przykład&#x20;
+## Pełny przykład
 
 ```json
 [{
@@ -279,7 +165,7 @@ Ten plik konfiguracyjny jest niezbędny, aby dane między portalem dostawcy a sy
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

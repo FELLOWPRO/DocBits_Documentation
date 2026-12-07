@@ -4,7 +4,7 @@
 
 Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDog i rozwiązywać problemy.
 
-**Lokalizacja w interfejsie:** Settings → Document Processing → WatchDog
+**Lokalizacja w interfejsie:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -12,7 +12,7 @@ Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDo
 
 ### 1.1 Karta General
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Karta General WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Karta General WatchDog"><figcaption></figcaption></figure>
 
 * **Download:** Pobierz najnowszy plik WatchDog.exe
 * **API Key:** Skopiuj polecenie konfiguracyjne
@@ -38,7 +38,7 @@ Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDo
 
 ### 1.4 Karta Logs
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="Logi WatchDog"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="Logi WatchDog"><figcaption></figcaption></figure>
 
 * Pokazuje wszystkie zdarzenia WatchDog z OpenSearch
 * Można filtrować według typu zdarzenia, okresu itp.
@@ -56,7 +56,7 @@ Ta dokumentacja pomaga administratorom zrozumieć komunikaty o błędach WatchDo
 
 ### 1.5 Karta XSLT Templates
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="Lista szablonów XSLT"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="Lista szablonów XSLT"><figcaption></figcaption></figure>
 
 * Przesyłaj szablony transformacji XSLT i zarządzaj nimi
 * Walidacja na żywo z analizą pól
@@ -180,7 +180,7 @@ WatchDog wysyła do DocBits sygnał heartbeat mniej więcej co 10 sekund wraz z 
 ### Problem: WatchDog nie importuje plików
 
 1. Sprawdź, czy usługa jest uruchomiona: `services.msc` → WatchDog
-2. Sprawdź logi: Settings → WatchDog → karta Logs
+2. Sprawdź logi: Settings → System & Administration → Watchdog → karta Logs
 3. Sprawdź uprawnienia do folderów dla konta usługi WatchDog
 4. Przetestuj połączenie z API: `WatchDog.exe debug` w CMD
 5. Sprawdź, czy typ pliku to PDF

@@ -44,7 +44,7 @@ Karta przepływu pracy "Assigned Group Condition" jest niezbędna do zarządzani
 
 **Kiedy używać:** Zastosuj tę samą zasadę do dwóch zespołów recenzujących.
 
-**Konfiguracja:** Wybierz jest-jedną z i skonfigurowane grupy `Demo Finance` i `Demo Procurement`.
+**Konfiguracja:** Wybierz **IS** i skonfigurowane grupy `Demo Finance` i `Demo Procurement`.
 
 **Oczekiwany wynik i kontrprzykład:** Dokument przypisany do którejkolwiek z wybranych grup przechodzi pomyślnie. Dokument przypisany tylko do `Demo Support` kończy się niepowodzeniem.
 

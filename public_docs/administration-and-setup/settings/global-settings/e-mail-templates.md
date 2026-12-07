@@ -34,7 +34,7 @@ Pola dynamiczne są zastępowane danymi dokumentu podczas wysyłania e-maila. Ws
 
 ## **Wysyłanie testowego e-maila**
 
-Kliknij **Send Test** w edytorze, wpisz adres e-mail w polu **Receiver Email** i kliknij **Send**. DocBits wysyła podgląd szablonu, abyś przed zapisaniem mógł sprawdzić układ i upewnić się, że pola dynamiczne są poprawnie rozwiązywane.
+Kliknij **Send Test** w edytorze, wpisz adres e-mail w polu **Receiver Email** i kliknij **Send**. DocBits wysyła podgląd szablonu, abyś przed wysłaniem do odbiorców mógł sprawdzić układ i upewnić się, że pola dynamiczne są poprawnie rozwiązywane.
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-pl.png" alt="Okno Send Test"><figcaption><p>Okno Send Test</p></figcaption></figure>
 

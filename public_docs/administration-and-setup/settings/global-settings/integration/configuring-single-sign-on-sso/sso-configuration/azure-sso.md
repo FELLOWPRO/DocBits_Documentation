@@ -1,92 +1,29 @@
 ---
-description: Korzystanie z DocBits przy użyciu logowania Microsoft bez (oddzielnego) hasła
+description: Logowanie do DocBits przez Microsoft Entra ID z jednokrotnym logowaniem SAML.
 ---
 
-# SSO w Azure
+# SSO Microsoft Entra
 
-### Utwórz SAML SSO w Azure AD
+Skorzystaj z tego przewodnika, jeśli Twoja organizacja chce, aby użytkownicy logowali się do DocBits przez Microsoft Entra ID. Potrzebujesz administratora zarówno DocBits, jak i tenanta Microsoft Entra. Przed zmianą logowania dla wszystkich przetestuj je na jednym przypisanym użytkowniku.
 
-Wykonaj następujące kroki, aby dodać SAML SSO w Azure AD:
+## 1. Pobierz dane dostawcy usług DocBits
 
-*   W Azure przejdź do konsoli \`Azure Active Directory\`
+W DocBits otwórz **Settings → System & Administration → Integration & SSO**. W **SSO Service Provider Settings** wybierz **Download Metadata**, aby pobrać plik XML z metadanymi dostawcy usług. Zawiera on Entity ID, adres Assertion Consumer Service (ACS) i adres jednokrotnego wylogowania potrzebne do konfiguracji w Entra. **Download Certificate** udostępnia certyfikat DocBits, jeśli Twój dostawca tożsamości o niego prosi. Użyj pliku z własnej organizacji i środowiska; obraz ukrywa wartości specyficzne dla organizacji.
 
-    ![Strona główna portalu Azure z Azure Active Directory w ulubionych lewej nawigacji](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_1.png)
-* W panelu po lewej stronie kliknij \`Enterprise applications\`
+Przyciski kopiowania obok **Entity ID**, **SSO Url** i **SLO Url** kopiują wyświetlane wartości. Zanim ich użyjesz, porównaj każdy pełny adres z pobranym plikiem XML. Jeśli wartość się różni, użyj odpowiedniej wartości z metadanych i zgłoś rozbieżność. Zachowaj pełny schemat, host i ścieżkę, w tym ewentualny prefiks ścieżki.
 
-![Lewa nawigacja Azure Active Directory z grupą Zarządzaj i pozycją Aplikacje dla przedsiębiorstw](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_2.png)
+<figure><img src="../../../../../../.gitbook/assets/dbdc-340-infor-v2-sso-settings-pl.png" alt="Ustawienia SSO w DocBits z Entity ID, adresami SSO i SLO oraz przyciskami pobierania metadanych i certyfikatu"><figcaption><p>Ustawienia SSO w DocBits: sprawdź wartości dostawcy usług albo pobierz jego metadane i certyfikat; plik XML dostawcy tożsamości wybierasz i konfigurujesz w sekcji Identity Service Provider Settings poniżej. Wartości specyficzne dla organizacji są ukryte.</p></figcaption></figure>
 
-* Kliknij \`+ New application
+## 2. Utwórz aplikację Microsoft Entra
 
-<figure><img src="../../../../../../.gitbook/assets/image (213).png" alt="Strona Aplikacje dla przedsiębiorstw w Azure Active Directory z listą Wszystkie aplikacje i przyciskiem Nowa aplikacja"><figcaption></figcaption></figure>
+W [centrum administracyjnym Microsoft Entra](https://entra.microsoft.com/) utwórz **Enterprise application**, używając **New application → Create your own application** i opcji spoza galerii. Otwórz **Single sign-on → SAML**. W **Basic SAML Configuration** użyj Entity ID z metadanych DocBits (`EntityDescriptor` → `entityID`) jako **Identifier (Entity ID)** w Microsoft. Użyj adresu ACS (`AssertionConsumerService` → `Location`) jako **Reply URL (ACS URL)**. Ustaw adres wylogowania z `SingleLogoutService` → `Location`, jeśli wymaga tego Twoja konfiguracja. Ewentualny dodatkowy adres logowania i wymagania dotyczące oświadczeń (claims) uzgodnij z administratorem tożsamości.
 
-* Kliknij \`+ Create your own application\`
+Przypisz użytkownika testowego lub grupę w **Users and groups**. [Aktualny przewodnik Microsoft po konfiguracji SAML i przypisywaniu użytkowników](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso) pokazuje kroki w portalu Entra i wyjaśnia te pola. Zrzuty ekranu portalu Entra utrzymuje Microsoft.
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (215).png" alt="Okno Przeglądaj galerię Azure AD z przyciskami Utwórz własną aplikację i Poproś o nową aplikację z galerii oraz polem wyszukiwania Szukaj aplikacji"><figcaption></figcaption></figure></div>
+## 3. Zaimportuj metadane Microsoft do DocBits
 
-* Wprowadź nazwę swojej aplikacji. Pozostaw pozostałe ustawienia domyślne.
+W konfiguracji SAML aplikacji Entra pobierz **Federation Metadata XML**. Microsoft opisuje ten plik w [przewodniku po metadanych federacji](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/add-application-portal-setup-sso-rpsts#download-metadata-and-certificates-from-microsoft-entra). Wróć w DocBits do **Settings → System & Administration → Integration & SSO → Identity Service Provider Settings**. Wpisz **Tenant ID** Microsoft. W wierszu **Upload file** użyj **Import**, aby wybrać plik Federation Metadata XML, a następnie wybierz **Configure**, aby go przesłać i zapisać. Wybierz plik XML przed kliknięciem **Configure**; samo Tenant ID nie wystarcza. Podczas testowania SSO zachowaj dostępne działające logowanie administratora.
 
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_5.png" alt="Okno Utwórz własną aplikację z nazwą MyApplication i wybraną opcją Zintegruj dowolną inną aplikację, której nie ma w galerii"><figcaption></figcaption></figure>
+## 4. Przetestuj logowanie
 
-* Kliknij \`Create\`
-
-### Przypisz użytkowników do konfiguracji SSO
-
-Następnie przypisz użytkowników lub grupy do konfiguracji SSO.
-
-**Ważne**: Powinieneś mieć już utworzonych użytkowników i grupy w Azure AD. Jeśli nie masz żadnych użytkowników ani grup, utwórz je teraz, zanim przejdziesz dalej.
-
-* W sekcji \`Getting Started\` kliknij \`Assign Users and Groups\`.
-* Kliknij \`+ Add user\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_6.png" alt="Strona Użytkownicy i grupy aplikacji MyApplication z przyciskami Dodaj użytkownika, Edytuj, Usuń i Aktualizuj oraz komunikatem Nie znaleziono przypisań aplikacji" width="563"><figcaption></figcaption></figure>
-
-* Wybierz użytkowników i grupy, które chcesz przypisać do tej konfiguracji SSO. Ci użytkownicy będą mogli uwierzytelniać się w DocBits (za pomocą SSO).
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_7.png" alt="Panel wyboru użytkowników z listą kilku użytkowników i sekcją Wybrane"><figcaption></figcaption></figure>
-
-* Kliknij \`Select\`
-* Gdy będziesz zadowolony ze swojego wyboru, kliknij \`Assign\`
-
-![Okno Dodaj przypisanie dzierżawy chimdustries z komunikatem Wybrano 2 użytkowników i 2 grupy](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_8.png)
-
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (216) (1).png" alt="Przycisk Przypisz wyróżniony zieloną ramką w oknie przypisywania Azure Active Directory"><figcaption></figcaption></figure></div>
-
-* Przejdź do listy widoku \`Groups\` i odszukaj przypisane grupy.
-
-### Skonfiguruj SSO w Azure
-
-Następnie musisz dokończyć konfigurowanie logowania jednokrotnego w Azure.\\
-
-* W panelu po lewej stronie kliknij \`Single sign-on\`
-
-![Lewa nawigacja aplikacji dla przedsiębiorstw MyApplication z pozycją Logowanie jednokrotne](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_10.png)
-
-* Kliknij \`SAML\`
-
-![Strona Logowanie jednokrotne z kaflem SAML i tekstem Bezpieczne i niezawodne uwierzytelnianie aplikacji za pomocą protokołu SAML](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_11.png)
-
-* Kliknij \`Upload metadata file\`
-
-![Strona Logowanie oparte na SAML z linkami Prześlij plik metadanych i Skonfiguruj logowanie jednokrotne](https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_12.png)
-
-* Prześlij plik **metadata.xml** DocBits, który znajdziesz w menu Ustawienia **Integracja** w sekcji **SSO Service Provider Settings** swojego konta DocBits.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_Metadata-1024x216.png" alt="Ustawienia dostawcy usług SSO w DocBits z Entity ID, adresem SLO URI i SSO URI oraz przyciskami Pobierz certyfikat i Pobierz metadane"><figcaption></figcaption></figure>
-
-* Edytuj \`Basic SAML Configuration\`
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.png" alt="Strona Skonfiguruj logowanie jednokrotne z SAML z sekcją Podstawowa konfiguracja SAML i polami Identyfikator Entity ID, Adres URL odpowiedzi, Adres URL logowania, Stan przekaźnika i Adres URL wylogowania"><figcaption></figcaption></figure>
-
-* Sprawdź, czy pola \`Entity ID\`, \`ACS URL\`, \`Sign on URL\` oraz \`Logout URL\` zostały poprawnie wypełnione.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_13.1.png" alt="Podstawowa konfiguracja SAML w Azure z tekstami opisowymi, Identyfikatorem Entity ID ustawionym na adres URL metadanych SAML dzierżawy i Adresem URL odpowiedzi jako Assertion Consumer Service URL"><figcaption></figcaption></figure>
-
-* Pobierz nowo wygenerowany plik **Federation Metadata XML**.
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_14.png" alt="Sekcja Certyfikat podpisywania SAML ze stanem Aktywny, odciskiem palca, datą wygaśnięcia, adresem e-mail powiadomień i linkami pobierania Certyfikat nieprzetworzony i XML metadanych federacji"><figcaption></figcaption></figure>
-
-* Prześlij plik FederationMetadata.xml do sekcji **Identity Service Provider Settings** swojego konta DocBits, którą znajdziesz w menu Ustawienia **Integracja**.
-
-\\
-
-<figure><img src="https://docbits.com/wp-content/uploads/2023/09/DocBits_Azure_15-1024x204.png" alt="Ustawienia dostawcy usług tożsamości w DocBits z identyfikatorem dzierżawy, przyciskami Prześlij plik i Importuj oraz pozycją istniejącego pliku"><figcaption></figcaption></figure>
+Poproś przypisanego użytkownika testowego o rozpoczęcie nowej sesji przeglądarki i zalogowanie się przez skonfigurowane konto Microsoft. Sprawdź, czy użytkownik trafia do właściwej organizacji DocBits i ma oczekiwany dostęp. Jeśli logowanie się nie powiedzie, porównaj w obu systemach Entity ID, adres ACS, tenanta, przypisania, oświadczenia i metadane, zanim zmienisz konfigurację.

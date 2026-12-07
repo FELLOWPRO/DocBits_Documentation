@@ -1,65 +1,94 @@
 # Plan subskrypcji
 
-## Samouczek wideo: Firma, subskrypcja i audyt
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/pl.mp4" %}
-Informacje o firmie, plan subskrypcji i dzienniki audytu w DocBits
-{% endembed %}
-
-Film pokazuje informacje i preferencje firmy, plan subskrypcji, aktywność logowania oraz dzienniki audytu.
-
 <figure><img src="../../../../.gitbook/assets/subscriptions_overview.png" alt="Plan subskrypcji"><figcaption><p>Strona Plan subskrypcji</p></figcaption></figure>
 
-Strona **Plan subskrypcji** zapewnia pełny przegląd Twojej subskrypcji DocBits w jednym miejscu: sam plan, subskrypcje aplikacji i funkcji włączone dla Twojej organizacji oraz zużycie tokenów. Otwórz ją z **Ustawienia → Organizacja i dostęp → Plan subskrypcji**.
+Strona **Subscription Plan** zapewnia administratorom pełny przegląd subskrypcji DocBits w jednym miejscu: sam plan, subskrypcje aplikacji i funkcji włączone dla Twojej organizacji oraz zużycie tokenów. Otwórz ją w **Settings → Organization & Access → Subscription Plan**.
 
-## Plan subskrypcji
+> **Dostęp:** Strona jest dostępna tylko dla administratorów.
 
-Pierwsza karta przedstawia Twoją subskrypcję DocBits — liczbę pozostałych dni oraz daty rozpoczęcia i zakończenia — wraz z bieżącymi licznikami dla Twojej organizacji:
+Strona ma cztery zwijane sekcje. **Feature Subscriptions** i **Usage analytics** są rozwinięte po wejściu; **Subscription Plan** i **Subscription Usage** są początkowo zwinięte. Dwie sekcje pokazują zużycie: **Usage analytics** porównuje Twoje zużycie z wliczonym limitem i ostrzega, zanim się wyczerpie, a **Subscription Usage** szczegółowo wymienia zużycie w poszczególnych okresach.
+
+## Subscription Plan
+
+Ta sekcja jest początkowo zwinięta. Pokazuje jedną kartę na każdą subskrypcję podstawową. Nagłówek karty to nazwa planu subskrypcji (na przykład **DocBits**) wraz z liczbą pozostałych dni oraz datą rozpoczęcia i zakończenia. Bez subskrypcji karta pokazuje **No Subscription**. Poniżej znajdują się trzy karty z bieżącymi liczbami dla Twojej organizacji, każda z wierszem **Count**:
 
 | Karta | Opis |
-|------|-------------|
-| **DocBits** | Pozostałe dni oraz data rozpoczęcia i zakończenia subskrypcji. |
-| **Użytkownicy** | Liczba użytkowników w Twojej organizacji. |
-| **Suborganizacja** | Liczba suborganizacji. |
-| **Dostawcy** | Liczba dostawców. |
+| ----- | ---- |
+| **Users** | Liczba użytkowników w Twojej organizacji. |
+| **Sub Organization** | Liczba suborganizacji. |
+| **Suppliers** | Liczba dostawców (organizacji dostawców udostępnionych Tobie). |
 
-## Subskrypcje funkcji
+## Feature Subscriptions
 
-<figure><img src="../../../../.gitbook/assets/subscriptions_feature_subscriptions.png" alt="Subskrypcje funkcji"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subscriptions_feature_subscriptions.png" alt="Feature Subscriptions"><figcaption></figcaption></figure>
 
-Ta sekcja wymienia każdą aplikację i funkcję DocBits oraz wskazuje, czy jest włączona dla Twojej organizacji.
-
-| Kolumna | Opis |
-|--------|-------------|
-| **Aplikacja** | Aplikacja lub funkcja DocBits (np. AI Workforce, Operator, DocFlow, AI Search, BOD Ingestion, SQL BI Connector). |
-| **Subskrypcja** | Wykupiony plan dla danej aplikacji. |
-| **Status** | **Aktywna**, **Anulowanie** (aktywna do daty zakończenia, potem kończy się) lub **Brak**, gdy aplikacja nie jest subskrybowana. |
-| **Początek / Koniec** | Okres subskrypcji. |
-| **Pozostałe dni** | Dni do daty zakończenia. |
-| **Akcje** | Menu akcji dla danej aplikacji. |
-
-## Wykorzystanie subskrypcji
-
-<figure><img src="../../../../.gitbook/assets/subscriptions_usage.png" alt="Wykorzystanie subskrypcji"><figcaption></figcaption></figure>
-
-Monitoruj wykorzystanie tokenów i przepływów pracy w wybranym okresie. Użyj przycisku **Wybierz**, aby wybrać zakres dat.
+Ta sekcja jest domyślnie rozwinięta. Wymienia stały zestaw 11 aplikacji i funkcji DocBits i pokazuje, czy każda z nich jest subskrybowana dla Twojej organizacji: AI Workforce, Operator, DocFlow, DocFlow Advanced, AI Search, AI Warehouse, BOD Ingestion, Integration 3rd Party, Supplier Portal, SQL BI Connector i DocScan.
 
 | Kolumna | Opis |
-|--------|-------------|
-| **Typ** | Kategoria wykorzystania — Dokument, Przepływ pracy, Zaawansowany przepływ pracy lub DocNet. |
-| **Od / Do** | Okres, którego dotyczy raportowane wykorzystanie. |
-| **Wykorzystane tokeny** | Tokeny zużyte w okresie. |
-| **Pozostałe tokeny** | Tokeny dostępne w okresie. |
+| ------- | ---- |
+| **App** | Aplikacja lub funkcja DocBits. |
+| **Subscription** | Subskrybowany plan dla tej aplikacji albo **Not subscribed**. |
+| **Status** | Zobacz tabelę statusów poniżej. |
+| **Start Date / End Date** | Okres subskrypcji (dwie kolumny). |
+| **Days Left** | Dni pozostałe do daty zakończenia. |
+| **Actions** | Menu wiersza (trzy kropki). Pozycje zależą od statusu aplikacji, zobacz poniżej. |
 
-## Usage
+| Status | Znaczenie |
+| ------ | --------- |
+| **Active** | Subskrypcja trwa i odnawia się automatycznie. |
+| **Cancelling** | Subskrypcja jest nadal aktywna, ale automatyczne odnawianie jest wyłączone, więc kończy się w dniu zakończenia. |
+| **Expired** | Subskrypcja nie jest już aktywna. |
+| **None** | Aplikacja nigdy nie była subskrybowana. |
 
-Panel **Usage** pod kartą jest domyślnie zwinięty. Otwórz go, aby zobaczyć, ile Twoja organizacja zużyła w danym okresie.
+### Akcje dla każdej aplikacji
+
+| Akcja | Wyświetlana, gdy | Co robi |
+|---|---|---|
+| **Subscribe** | Status to **None** lub **Expired** | Otwiera okno **Choose your plan**. |
+| **Manage** | Status to **Active** | Otwiera to samo okno, aby zmienić plan tej aplikacji. |
+| **Resume subscription** | Status to **Cancelling** | Natychmiast reaktywuje subskrypcję, tak aby trwała dalej zamiast się kończyć. |
+| **Change contract start** | Aplikacja ma subskrypcję, i tylko dla globalnych administratorów DocBits | Zmienia datę, od której pozostałe tokeny są liczone dla roku umowy. |
+
+Okno **Choose your plan** pokazuje jedną kartę na każdy dostępny plan wraz z jego nazwą i okresem w dniach. Plakietka oznacza plan, który jest obecnie **Active**, oraz plan **Recommended**. Użyj **Cancel**, aby wyjść bez zmian.
+
+> **Ostrzeżenie:** **Confirm** w tym oknie tworzy lub zmienia rzeczywistą subskrypcję Twojej organizacji. Nie używaj go do zapoznawania się ze stroną.
+
+Anulowana subskrypcja pozostaje aktywna do daty zakończenia. Sprawdź datę zakończenia, zanim anulujesz aplikację, od której zależą Twoje procesy.
+
+## Usage analytics
+
+<figure><img src="../../../../.gitbook/assets/subscriptions_usage_analytics.png" alt="Usage analytics"><figcaption><p>Karta Usage analytics</p></figcaption></figure>
+
+Ta sekcja jest domyślnie rozwinięta. Pokazuje, jaką część wliczonego limitu tokenów Twoje subskrybowane aplikacje zużyły w bieżącym okresie rozliczeniowym. Wiersz nagłówka podaje ten okres, na przykład `Current billing period: Jan 1, 2026 – Dec 31, 2026`. Okres to Twój rok umowy: biegnie od jednej rocznicy rozpoczęcia subskrypcji do następnej, więc jest rokiem kalendarzowym tylko wtedy, gdy umowa zaczyna się 1 stycznia. Uwzględniane są tylko własne subskrypcje Twojej organizacji, które nie wygasły.
+
+Każda aplikacja z limitem tokenów ma jeden wiersz:
+
+| Element | Opis |
+| ------- | ---- |
+| **App** i plan | Aplikacja i subskrypcja, do której należy limit (np. AI Workforce, DocNet). |
+| Pasek postępu | Udział już zużytych wliczonych tokenów. |
+| Tekst zużycia | Zużyte tokeny z wliczonej ilości wraz z procentem, np. `5,040,000 of 12,000,000 tokens used (42%)`. |
+| Status | **Within limit**, **Approaching limit** od 80% wliczonej ilości lub **Over limit** od 100%. |
+
+Gdy wiersz przekracza limit, dodaje linię **Over the included amount by N tokens**. Jeśli zużycie nie zostało jeszcze obliczone dla subskrypcji, wiersz pokazuje **Usage is not available yet for this subscription**, a jeśli ładowanie się nie powiedzie, karta pokazuje **Usage data could not be loaded. Please try again later.** Przypis karty podaje progi: ostrzeżenie od 80% wliczonej ilości, przekroczenie od 100%.
+
+Strona raportuje tylko status. Ta dokumentacja nie wypowiada się na temat tego, co dzieje się z przetwarzaniem po przekroczeniu limitu; zapytaj swój kontakt w DocBits, jeśli umowa określa konsekwencje.
+
+### Zużycie w ostatnich sześciu miesiącach
+
+Wykres pod wierszami pokazuje miesięczne zużycie tokenów jednej aplikacji dla bieżącego miesiąca i pięciu poprzednich. Wybierz aplikację na liście **App** nad wykresem.
+
+Jeśli żadna subskrypcja nie ma limitu tokenów, karta pokazuje **No active subscription with a token allowance**, a wykres **No usage recorded in the last six months**.
+
+## Subscription Usage
+
+Sekcja **Subscription Usage** (podtytuł: Monitor your token and workflow usage) jest początkowo zwinięta. Otwórz ją, aby zobaczyć, ile Twoja organizacja zużyła w danym okresie.
 
 | Kolumna | Opis |
 | --- | --- |
-| **Type** | Kategoria użycia: Document, Workflow, Advanced Workflow lub DocNet. |
-| **From / To** | Okres, którego dotyczy użycie. |
-| **Tokens used** | Tokeny zużyte w okresie. |
-| **Remaining tokens** | Tokeny pozostałe w okresie. |
+| **Type** | Kategoria zużycia. **Document** jest zawsze wymieniony. **Workflow**, **Advanced Workflow** i **DocNet** są wymienione tylko wtedy, gdy odpowiednia funkcja jest włączona dla Twojej organizacji. |
+| **From / To** | Okres, którego dotyczy raportowane zużycie. |
+| **Tokens Used** | Tokeny zużyte w okresie. |
+| **Remaining tokens** | Pozostały kredyt Twojej aktywnej subskrypcji. Ta wartość nie zależy od wybranego okresu i może być ujemna, gdy zużyto więcej tokenów, niż było wliczonych. |
 
-Użyj **Select**, aby wybrać zakres dat objęty tabelą, i kliknij nagłówek kolumny, aby posortować wiersze według tej kolumny.
+Domyślnie tabela obejmuje bieżący miesiąc kalendarzowy. Użyj **Select**, aby otworzyć kalendarz i wybrać inny zakres, a następnie potwierdź przyciskiem **OK** (lub wyjdź przyciskiem **Close**). Wybranie jednego dnia raportuje tylko ten dzień. Aby posortować, kliknij małą strzałkę w górę lub w dół obok etykiety **Type**, **From**, **To** lub **Remaining tokens**; kliknięcie samej etykiety nie sortuje.

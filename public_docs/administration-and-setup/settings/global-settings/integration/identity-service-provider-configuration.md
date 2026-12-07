@@ -1,35 +1,30 @@
-# Konfiguracja dostawcy tożsamości (Identity Service Provider)
+# Konfiguracja dostawcy usług tożsamości (Identity Service Provider)
 
-Skonfigurowanie dostawcy tożsamości (IdP) pod kątem integracji z DocBits wymaga kilku konkretnych kroków. Oto przewodnik:
+Ustawienia **Identity Service Provider Settings** informują DocBits, który dostawca tożsamości (IdP) loguje Twoich użytkowników. Skonfiguruj je po zarejestrowaniu DocBits u swojego IdP, ponieważ plik metadanych IdP potrzebny tutaj jest dostępny dopiero wtedy. Sekcja dotyczy każdego dostawcy SAML, na przykład Microsoft Entra ID lub Infor OS Portal.
 
-<figure><img src="../../../../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
+**Gdzie:** Settings → System & Administration → Integration & SSO → Identity Service Provider Settings. Potrzebujesz dostępu administratora.
 
-**Dostęp do interfejsu konfiguracji IdP**
+<figure><img src="../../../../.gitbook/assets/image (199).png" alt="Identity Service Provider Settings z polem Tenant ID, wierszem Upload file z przyciskiem Import i przyciskiem Configure"><figcaption><p>Identity Service Provider Settings: Tenant ID, plik metadanych i Configure.</p></figcaption></figure>
 
-* Zaloguj się do swojego dostawcy tożsamości (IdP) jako administrator.
-* Przejdź do ustawień lub interfejsu konfiguracji przeznaczonego do zarządzania integracjami SAML.
+## Pola
 
-**Wprowadzanie Tenant ID:**
+| Pole | Co wpisać |
+| --- | --- |
+| **Tenant ID** | Identyfikator tenanta Twojego dostawcy tożsamości, na przykład Microsoft tenant ID lub tenant ID Infor. |
+| **Upload file** | Metadane SAML XML wyeksportowane z Twojego dostawcy tożsamości. Użyj **Import**, aby wybrać plik. |
+| **Configure** | Przesyła plik razem z Tenant ID i zapisuje konfigurację. |
 
-* Znajdź sekcję umożliwiającą konfigurację nowych integracji SAML.
-* Wprowadź identyfikator tenanta DocBits. Ten identyfikator wskazuje Twoje konto DocBits w IdP i umożliwia bezpieczną komunikację między obydwoma systemami.
+## Kroki
 
-**Importowanie wymaganych plików:**
+1. Zarejestruj DocBits u swojego dostawcy tożsamości za pomocą wartości z **SSO Service Provider Settings** (Entity ID, SSO Url, SLO Url lub pobrane metadane dostawcy usług).
+2. Wyeksportuj metadane SAML XML dostawcy tożsamości.
+3. W DocBits wpisz **Tenant ID**, wybierz plik XML przyciskiem **Import** i wybierz **Configure**. Samo Tenant ID nie wystarcza; wybierz plik, zanim klikniesz **Configure**.
+4. Przetestuj logowanie na jednym przypisanym użytkowniku.
 
-* DocBits zazwyczaj wymaga pobrania metadanych lub dodania określonych szczegółów konfiguracji. Sprawdź w dokumentacji swojego IdP, jakie kroki są wymagane.
-* Pobierz plik metadanych DocBits lub zaimportuj go w menu konfiguracji swojego IdP. Możesz też ręcznie wprowadzić wymagane szczegóły konfiguracji, zależnie od tego, co obsługuje Twój IdP.
+Nie przesyłaj tutaj metadanych dostawcy usług DocBits. Opisują one DocBits, a nie Twojego dostawcę tożsamości.
 
-**Konfiguracja ustawień integracji:**
+{% hint style="warning" %}
+Błędny Tenant ID lub plik metadanych może uniemożliwić użytkownikom logowanie przez SSO. Zachowaj otwartą sesję administratora podczas konfigurowania i testowania oraz przetestuj na jednym użytkowniku, zanim poinformujesz wszystkich.
+{% endhint %}
 
-* Upewnij się, że ustawienia integracji, takie jak SSO URL, Entity ID i certyfikat SAML, są poprawne.
-* Sprawdź, czy adres URL Single Log-Out (SLO) oraz inne wymagane parametry są skonfigurowane prawidłowo. Mają one kluczowe znaczenie dla sprawnego uwierzytelniania i wylogowywania przez SAML.
-
-**Weryfikacja konfiguracji:**
-
-* Poświęć czas, aby upewnić się, że wszystkie wprowadzone informacje są poprawne i nie ma literówek ani błędów konfiguracji.
-* Przeprowadź testy, aby upewnić się, że użytkownicy mogą pomyślnie logować się do DocBits przez SAML oraz że Single Log-Out działa prawidłowo.
-
-**Względy bezpieczeństwa:**
-
-* Upewnij się, że wszystkie przesyłane pliki i szczegóły konfiguracji są obsługiwane w sposób bezpieczny, aby uniknąć wycieków danych lub nieautoryzowanego dostępu.
-* Chroń poufne informacje, takie jak certyfikaty SAML i dane uwierzytelniające, przed nieautoryzowanym dostępem i przechowuj je w bezpiecznym miejscu.
+Pełne procedury znajdziesz w [SSO Microsoft Entra](configuring-single-sign-on-sso/sso-configuration/azure-sso.md) i [Infor OS Portal V2](configuring-single-sign-on-sso/sso-configuration/v2.md). Uwagi ogólne są w [Konfigurowanie jednokrotnego logowania (SSO)](configuring-single-sign-on-sso/README.md) i [Rozwiązywanie typowych problemów](troubleshooting-common-issues.md).

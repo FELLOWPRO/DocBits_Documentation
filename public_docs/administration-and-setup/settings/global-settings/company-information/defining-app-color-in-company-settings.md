@@ -18,6 +18,8 @@ Abra **Ajustes → Organización y Acceso → Appearance** (solo para administra
 
 Para volver al color predeterminado **#2388AE**, haga clic en **Restablecer** en la tarjeta del color de la aplicación. Esto solo introduce el valor predeterminado en el campo (el botón está desactivado mientras ya esté establecido el valor predeterminado); el cambio surte efecto cuando haga clic en **Guardar**. El botón **Reset theme** del encabezado de la página no modifica el color de la aplicación; consulte [Appearance](../../appearance.md#guardar-y-restablecer).
 
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207-es.png" alt="Tarjeta Color de la aplicación de la página Apariencia con el selector de color abierto"><figcaption><p>La tarjeta Color de la aplicación con el selector de color abierto mediante el icono del cuentagotas.</p></figcaption></figure>
+
 Si en la página Appearance aparece el aviso «Organisation themes are not available for this organisation», solo está bloqueada la parte del tema. El color de la aplicación se puede seguir cambiando y guardando.
 
 ## Elegir colores que distingan los entornos

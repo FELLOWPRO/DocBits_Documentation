@@ -8,7 +8,7 @@ Información de la empresa, plan de suscripción y registros de auditoría en Do
 
 El vídeo muestra la información y las preferencias de la empresa, el plan de suscripción, la actividad de inicio de sesión y los registros de auditoría.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-es.png" alt="Página Información de la empresa con la identidad de la empresa, la dirección, la información legal y los campos de contacto"><figcaption><p>Ajustes → Organización y Acceso → Información de la empresa.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-es.png" alt="Página Información de la empresa con las secciones Información de la empresa, Preferencias de la empresa, Dominios de correo electrónico, Canal de lanzamiento, Autenticación de dos factores y Asistentes"><figcaption><p>Ajustes → Organización y Acceso → Información de la empresa. Al cargar la página solo está abierta la primera sección.</p></figcaption></figure>
 
 **Información de la empresa** contiene los datos maestros de su organización y algunos interruptores válidos para toda la organización: cómo se le entrega DocBits, si se exige un segundo factor de inicio de sesión y si los asistentes están disponibles. Ábrala en **Ajustes → Organización y Acceso → Información de la empresa**. Seleccione el encabezado de una sección para expandirla o contraerla; al cargar la página solo está abierta la primera sección, y un icono de enlace a la documentación en el encabezado de cada sección lleva a esta página. Las dos primeras secciones están disponibles para todas las personas que pueden abrir la página; Dominios de correo electrónico, Canal de lanzamiento, Autenticación de dos factores y Asistentes solo se muestran a los administradores de la organización. Las secciones con formulario (Información de la empresa, Preferencias de la empresa, Canal de lanzamiento, Autenticación de dos factores) tienen su propio botón **Guardar**; Dominios de correo electrónico y Asistentes guardan cada acción de inmediato.
 
@@ -65,9 +65,9 @@ Antes de añadir un dominio, compruebe qué organización debe recibir los nuevo
 
 ## Canal de lanzamiento
 
-La sección **Canal de lanzamiento** (solo para administradores de la organización) controla cómo recibe esta organización las actualizaciones de DocBits. En la parte superior muestra la versión que ejecuta actualmente su organización («This organisation currently runs API v…») junto con la insignia de su canal.
+La sección **Canal de lanzamiento** (solo para administradores de la organización) controla cómo recibe esta organización las actualizaciones de DocBits. En la parte superior muestra la versión que ejecuta actualmente su organización («Esta organización actualmente gestiona API v…») junto con la insignia de su canal.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Sección Canal de lanzamiento expandida con las opciones Vesta y Nova"><figcaption><p>La sección Canal de lanzamiento. Vesta entrega solo parches; Nova entrega nuevas funciones tras cada versión.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-es.png" alt="Sección Canal de lanzamiento expandida con el aviso de versión actual y las opciones Vesta y Nova"><figcaption><p>La sección Canal de lanzamiento con el aviso de versión. Vesta entrega solo parches; Nova entrega nuevas funciones tras cada versión.</p></figcaption></figure>
 
 | Canal | Usted recibe | Elíjalo cuando |
 |---|---|---|
@@ -92,13 +92,13 @@ La sección **Asistentes** (solo para administradores de la organización) tiene
 
 | Interruptor | Qué hace | Valor predeterminado |
 |---|---|---|
-| **Asistente de configuración** (*Enable the settings assistant*) | Un chat en el área de ajustes que lee la configuración de su organización y responde preguntas sobre ella. Solo se realiza un cambio después de que un administrador haya confirmado una vista previa. | Desactivado |
-| **Asistente de validación** (*Enable the validation assistant*) | Un chat en la validación de documentos que explica qué campos bloquean el documento abierto y por qué. Lo puede usar cualquier persona que pueda abrir un documento; no puede cambiar ajustes ni valores. | Desactivado |
-| **Narración de los vídeos explicativos** (*Voice-over for explainer videos*) | Permite que las explicaciones del asistente de validación reproduzcan una narración hablada. Si está desactivado, las explicaciones se reproducen en silencio con subtítulos. | Activado, pero el interruptor solo se puede cambiar mientras el asistente de validación está activado («Enable the validation assistant to change this preference.») |
+| **Asistente de configuración** (*Habilitar el asistente de configuración*) | Un chat en el área de ajustes que lee la configuración de su organización y responde preguntas sobre ella. Solo se realiza un cambio después de que un administrador haya confirmado una vista previa. | Desactivado |
+| **Asistente de validación** (*Activar el asistente de validación*) | Un chat en la validación de documentos que explica qué campos bloquean el documento abierto y por qué. Lo puede usar cualquier persona que pueda abrir un documento; no puede cambiar ajustes ni valores. | Desactivado |
+| **Narración de los vídeos explicativos** (*Reproducir la narración de los vídeos explicativos*) | Permite que las explicaciones del asistente de validación reproduzcan una narración hablada. Si está desactivado, las explicaciones se reproducen en silencio con subtítulos. | Activado, pero el interruptor solo se puede cambiar mientras el asistente de validación está activado («Enable the validation assistant to change this preference.») |
 
 Consulte [Asistente de configuración](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Sección Asistentes expandida con los interruptores de los asistentes"><figcaption><p>La sección Asistentes con sus interruptores.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-es.png" alt="Sección Asistentes expandida con los interruptores Asistente de configuración, Asistente de validación y Narración de los vídeos explicativos"><figcaption><p>La sección Asistentes con sus tres interruptores.</p></figcaption></figure>
 
 ## Ajustes relacionados
 

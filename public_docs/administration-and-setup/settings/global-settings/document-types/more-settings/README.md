@@ -4,14 +4,14 @@
 
 **More Settings** holds the options that belong to one document type, for example the Invoice. A setting that you switch on here applies only to that document type. The page is made of collapsible cards, one per topic. Open a card to see its settings.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview.png" alt="The cards of the More Settings page for the Invoice document type"><figcaption><p>The cards of the More Settings page, all collapsed.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview.png" alt="The More Settings page of the Invoice document type with ten collapsed cards, from Purchase Order to Duplicate Detection"><figcaption><p>The cards of the More Settings page, all collapsed.</p></figcaption></figure>
 
 ## How to Access
 
 1. Navigate to **Settings** → **Document Processing** → **Document Types**.
-2. Select the document type and click **More Settings**.
+2. On the card of the document type, select the **gear icon** (**More Settings**).
 
-The breadcrumb at the top of the page shows the path to **More Settings**. The Settings Assistant on the right of the page explains the settings of the open card.
+The breadcrumb at the top of the page shows the path to **More Settings**. Which cards you see depends on the document type: **Vertex Tax Verification** and **E-Invoice Validation** appear for the Invoice only, **Total Amount Validation** for Invoice, Order Confirmation, Credit Note and Customer Orders, and the extra switches of **Duplicate Detection** for the Invoice only. The links **Manage Validation Rules** and **Manage Transformation Rules** appear only while the respective switch is on. The Settings Assistant on the right of the page explains the settings of the open card.
 
 | Card                                                                                          | What you set there                                                 |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
@@ -23,7 +23,8 @@ The breadcrumb at the top of the page shows the path to **More Settings**. The S
 | [Vertex Tax Verification](vertex-tax-verification.md)                                         | Design the form for the Vertex tax verification                    |
 | [E-Invoice Validation](./#e-invoice-validation)                                               | Validation of XRechnung, ZUGFeRD and Factur-X invoices             |
 | [Table Extraction](./#table-extraction)                                                       | Skip the validation of extracted tables                            |
-| [Export Settings](./#export-settings)                                                         | Multiple export, PDF format, alternate export                      |
+| [Total Amount Validation](total-amount-validation.md)                                         | Tolerance for the check of the total amount                        |
+| [Export Settings](./#export-settings)                                                         | Several export configurations, PDF format, alternate export        |
 | [Duplicate Detection](./#duplicate-detection)                                                 | Detect and block duplicate documents                               |
 
 ## Purchase Order
@@ -39,6 +40,9 @@ The **Purchase Order** card (**PO Matching & Validation**) controls how document
 * **Auto update PO data**: Updates the PO data automatically when new data is available. This switch belongs to **Auto check for PO updates**.
 * [**Consumed PO line status**](purchase-order/consumed-po-line-status.md): Applies color coding to purchase order lines in the matching screen.
 * [**Calculate PO unit price**](purchase-order/calculate-po-unit-price.md): Calculates the PO unit price using the net amount and quantity, instead of extracting it.
+* [**Matchable PO lines only**](purchase-order/purchase-order.md): Loads only the purchase order lines that can still be matched. Users can show all lines on the PO matching screen. The switch appears when **Purchase Order** and **PO match server side** are on, and it has no effect while **Export non-matched PO lines** or **Allow pre-payment before goods receipt** is on, because those need every purchase order line.
+* [**Allow pre-payment before goods receipt**](purchase-order/purchase-order.md#pre-payment-before-goods-receipt): Matches an invoice against the ordered quantity instead of the received quantity. It appears only for the Invoice, with **Purchase Order** on and the matched quantity **Received Quantity**.
+* [**Export quantity in base unit of measure**](purchase-order/export-quantity-in-base-unit-of-measure.md): Converts the exported quantity and unit price of matched lines to the base unit of measure of the purchase order line.
 * [**Export not matched PO lines**](purchase-order/export-not-matched-po-lines.md): When off, only matched lines are exported. When on, all purchase order lines are exported, even if they are not matched.
 * **Ignore Already Matched Lines**: Skips lines that have already been matched during a new matching process.
 * [**Update Document Purchase Order Status**](purchase-order/update-document-purchase-order-status.md): Updates the PO Status column on the dashboard whenever the status of the purchase order changes.
@@ -52,10 +56,10 @@ DocBits can draw the active PO matching rule set as a flow chart, so you can see
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-tolerance.png" alt="The PO Tolerance Setting block with quantity and unit price tolerance"><figcaption><p>Tolerance for quantity and unit price.</p></figcaption></figure>
 
-[**PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) lets you set tolerance levels for quantity and unit price, so that minor discrepancies are not flagged as mismatches. For each value you choose the amount and the unit, either an absolute **Value** or a percentage (**%**). The block also contains [**Additional PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#setting-to-configure-additional-purchase-order-tolerance-settings) for freight, charges and taxes, and [**PO disable statuses**](purchase-order/purchase-order-disable-statuses.md).
+[**PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) is a switch. When it is on, you can set tolerance levels for quantity and unit price, so that minor discrepancies are not flagged as mismatches. For each value you choose the amount and the unit, either an absolute **Value** or a percentage (**%**). A percentage must be between 1 and 100. The block also contains [**Additional PO Tolerance Setting**](purchase-order/purchase-order-tolerance-settings-additional-purchase-order-tolerance.md#setting-to-configure-additional-purchase-order-tolerance-settings) for freight, charges and taxes, and [**PO disable statuses**](purchase-order/purchase-order-disable-statuses.md).
 
 {% hint style="info" %}
-When the document type attribute `CUSTOM_RANGE_FOR_PO_TOLERANCE` is on, the unit price and quantity tolerances come from these document type settings and not from the rule set. The rule diagram on the [PO matching rules page](purchase-order/purchase-order-matching-rules.md) shows a note when this is the case.
+When the switch **PO Tolerance Setting** is on, the unit price and quantity tolerances come from these document type settings and not from the rule set. The rule diagram on the [PO matching rules page](purchase-order/purchase-order-matching-rules.md) shows a note when this is the case.
 {% endhint %}
 
 ### Supplier Item Number Map
@@ -81,7 +85,7 @@ The **Approval & Rejection** card holds the approval workflow and the forms that
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval.png" alt="The Approval and Rejection card"><figcaption><p>The Approval &#x26; Rejection card.</p></figcaption></figure>
 
 * **Approve before export**: Documents must be approved before they can be exported; until then they wait for a reviewer. **Design Approval Form** opens the **Layout Builder** for the approval screen. Make sure reviewers and permissions exist before you switch it on.
-* **Approve before export V2**: Activates Approval V2, which supports dynamic fields in place of static ones.
+* **Approve before export V2**: Activates Approval V2, which supports dynamic fields in place of static ones. It appears only while **Approve before export** is on.
 * **Second Approval**: Adds an additional layer of approval.
 * [**Approval Stamp**](approval/approval-stamp.md): Adds a stamp to the document when it is approved.
 * [**Approval History**](approval/approval-history.md): Shows the approval history in the approval screen and in field validation.
@@ -106,13 +110,17 @@ The **E-Invoice Validation** card switches the validation of incoming e-invoices
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-table-extraction.png" alt="The Table Extraction card"><figcaption><p>The Table Extraction card.</p></figcaption></figure>
 
-* **Skip table validation**: Bypasses the standard validation of table data. Use it when flexible data handling is required or when certain validation steps can be skipped to improve performance. Skipping validation lowers the protection against wrongly extracted lines, so use it only for document types where the table content is checked elsewhere.
+* **Skip table validation**: Bypasses the standard validation of table data. With the switch on, the table is still checked, but the result is always treated as valid, so extracted table lines are never reported as invalid. DocBits does not become faster because of it. Skipping validation lowers the protection against wrongly extracted lines, so use it only for document types where the table content is checked elsewhere.
+
+## Total Amount Validation
+
+The **Total Amount Validation** card sets how strictly the calculated total amount of a document is compared with the extracted one: an exact match, or a tolerance as an amount or a percentage. The card is shown for the Invoice, Order Confirmation, Credit Note and Customer Orders. See [Total Amount Validation](total-amount-validation.md).
 
 ## Export Settings
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings.png" alt="The Export Settings card"><figcaption><p>The Export Settings card.</p></figcaption></figure>
 
-* **Multiple Export**: Allows a document to be exported more than once, for example with more than one export configuration. Use it deliberately: exporting the same document again to the same ERP can create double postings.
+* **Multiple Export**: Allows more than one export configuration for the document type. It is off by default; without it, a second export configuration for the same document type is refused. Use it deliberately: several configurations that export to the same ERP can create double postings.
 * **Export PDF Format**: **Export File Format** sets the PDF format that is used when documents are exported, for example **Original Document**.
 * [**Alternate Export**](purchase-order/alternate-export.md): Sets up an alternative export for a chosen document status. Pick the **Status** and the **Export Configuration** that runs for it, then switch the setting on.
 
@@ -120,4 +128,4 @@ The **E-Invoice Validation** card switches the validation of incoming e-invoices
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-duplicate-detection.png" alt="The Duplicate Detection card"><figcaption><p>The Duplicate Detection card.</p></figcaption></figure>
 
-The card contains **Duplicate Document Detection** with the fields that decide what counts as a duplicate and the interval in which documents are compared, plus the options **Duplicate Invoice Detection**, **Block Duplicate Document Export** and **Ignore Tax Free Line**. All three carry a **Recommended** label. See [Duplicate Detection](duplicate-document-handling.md) for how a flagged document is handled.
+The card contains **Duplicate Document Detection** with the fields that decide what counts as a duplicate and the interval in which documents are compared, plus the options **Duplicate Invoice Detection**, **Block Duplicate Document Export** and **Ignore Tax Free Line**. All three carry a **Recommended** label. **Ignore Tax Free Line** is on by default. See [Duplicate Detection](duplicate-document-handling.md) for how a flagged document is handled.

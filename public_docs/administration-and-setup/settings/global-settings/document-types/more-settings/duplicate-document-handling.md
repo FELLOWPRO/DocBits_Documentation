@@ -35,8 +35,8 @@ For **Invoice**, the section also offers three separate switches, each marked **
 | Switch | What happens | When to use it |
 | --- | --- | --- |
 | **Duplicate Invoice Detection** | For invoices that are still in progress (ready for validation, waiting for approval or waiting for export), related invoices of the same supplier are looked up and made available for comparison. | When users should see earlier invoices of the same supplier while they check a new one. |
-| **Block Duplicate Document Export** | A document that is marked as a duplicate cannot be exported. The export fails with the message that the document is marked as a duplicate and the organization settings do not allow exporting duplicates. | When a double posting in the ERP would be costly. Users then have to resolve the duplicate (for example archive it) before export, so a wrongly flagged document is held back until someone decides. |
-| **Ignore Tax Free Line** | Tax-free invoice lines are left out when the tax lines for the export are built. | When your ERP expects tax lines only for taxed amounts. Check a test export, because a missing tax line changes what is posted. |
+| **Block Duplicate Document Export** | A document that is marked as a duplicate cannot be exported. Only the later document is blocked, not the earlier one. The export fails with the message that the document is marked as a duplicate and the organization settings do not allow exporting duplicates. | When a double posting in the ERP would be costly. Users then have to resolve the duplicate (for example archive it) before export, so a wrongly flagged document is held back until someone decides. |
+| **Ignore Tax Free Line** (on by default) | Tax-free invoice lines are left out when the tax lines for the export are built. | When your ERP expects tax lines only for taxed amounts. Check a test export, because a missing tax line changes what is posted. |
 
 ## Review a flagged document
 

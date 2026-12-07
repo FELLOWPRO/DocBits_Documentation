@@ -42,7 +42,7 @@ Find the type's card under **Default Document Types** or **Custom Document Types
 | **Model Training**     | Opens training data and model options.                                                                                                                           |
 | **E-Doc**              | Opens electronic document settings when available. See [E-Doc settings](edi/).                                                                                   |
 | **Document Sub Types** | Opens subtype settings; see [Document Sub Types](document-sub-types.md).                                                                                         |
-| **Logs**               | Opens the rule execution logs of this document type, one row per evaluated rule; see [Custom Validation Rules](custom-validation-rules.md).                     |
+| **Logs**               | Opens the [Rule Execution Logs](rule-execution-logs.md) of this document type, one row per evaluated rule. Shown when Manage Layouts, Custom Validation Rules or Transformation Rules is switched on. |
 
 **Layouts**, **Fields**, **Tables**, **Model Training** and **Document Sub Types** are always shown; the other links depend on the organization's enabled features. Open the relevant section, make the intended change there, and check a sample document in the validation view before using the updated type in regular processing.
 

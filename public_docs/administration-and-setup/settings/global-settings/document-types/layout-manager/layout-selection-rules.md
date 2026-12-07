@@ -142,7 +142,7 @@ The sentence at the top summarises the rule as you build it — "When doc.doc_or
 | **Rule key**                        | Generated from the name; stays the same when you rename the rule.                                                 |
 | **Document Type** / **Layout type** | The document type and the screen the rule is for. Taken from where you clicked **New rule**.                      |
 | **Priority**                        | Lower numbers are checked first. Leave gaps (5, 10, 20 …) so you can insert rules later.                          |
-| **Log execution**                   | Records each evaluation of the rule so you can follow later why a document did or did not match. Leave it off until you need that trace. |
+| **Log execution**                   | Records each evaluation of the rule so you can follow later why a document did or did not match. Leave it off until you need that trace. See [Rule Execution Logs](../rule-execution-logs.md). |
 
 ### Step 2 — Applies when
 

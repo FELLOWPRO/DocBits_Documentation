@@ -99,7 +99,7 @@ Click **New rule**. The builder has three steps. **Test rule** and **Save** are 
 | **Description**                    | Optional explanation for other administrators.                                                                                                                                    |
 | **Table name**                     | _Table line only._ The table whose rows are checked, for example `INVOICE_TABLE`.                                                                                                 |
 | **Attach error to field / column** | The field (or, for table lines, the column) that shows the error on the validation screen.                                                                                        |
-| **Log execution**                  | Writes one log entry per evaluation, including why the rule applied or not. See [Logs](custom-validation-rules.md#logs).                                                          |
+| **Log execution**                  | Writes one log entry per evaluation, including why the rule applied or not. See [Rule Execution Logs](rule-execution-logs.md).                                                          |
 
 #### Rule levels
 
@@ -257,15 +257,9 @@ The **Acknowledge** button is offered for header fields.
 
 ## Logs
 
-Switch on **Log execution** in a rule to record every evaluation. Open **Document Types → (document type) → Logs**. The page shows the document type and the number of entries in the card header; the refresh button reloads the list.
+Switch on **Log execution** in a rule to record its evaluations. The option is off by default. Every evaluation then appears under **Document Types → (document type) → Logs**, with the outcome (**passed**, **failed** or **skipped**), the document and the condition trace that explains why. The same page shows the logs of transformation and layout selection rules.
 
-Choose how to search with **Find by** — **Rule key**, **Rule ID** or **Document** — and enter the value in **Selector**. When you search by document, **Rule Type** is required. Narrow the result with **Outcome**, **Executed** and the **From date** / **To date** range.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-en.png" alt="The rule execution logs"><figcaption><p>The Rule Execution Logs page: the filters on top, one row per evaluation below. Until you search, the table tells you what to enter.</p></figcaption></figure>
-
-Open an entry to see its details, including the **condition trace**: each line of _Applies when_ with the expected value, the actual value of the document and whether it passed. See [Read the condition trace](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
-
-The same page shows the logs of transformation and layout selection rules.
+Search by rule key, rule ID or document, and narrow the list by rule type, outcome, whether the rule was executed and a date range. See [Rule Execution Logs](rule-execution-logs.md) for the filters, the columns, the entry details and the notes on table growth. Switch **Log execution** off again when you have finished analysing the rule.
 
 ## Recipes
 

@@ -31,4 +31,4 @@ Esta tarjeta de flujo de trabajo está diseñada para comparar la información d
 
 ## **Conclusión:**
 
-La tarjeta de flujo de trabajo "Supplier Comparison" garantiza que el proveedor correcto esté facturando la orden de compra, ayudando a evitar discrepancias y errores en el proceso de compras. Al verificar automáticamente la información del proveedor, las organizaciones pueden agilizar su proceso de aprobación de facturas y reducir el riesgo de fraude o errores en la facturación de proveedores.
+La tarjeta de flujo de trabajo **Supplier on Invoice** garantiza que el proveedor correcto esté facturando la orden de compra, ayudando a evitar discrepancias y errores en el proceso de compras. Al verificar automáticamente la información del proveedor, las organizaciones pueden agilizar su proceso de aprobación de facturas y reducir el riesgo de fraude o errores en la facturación de proveedores.

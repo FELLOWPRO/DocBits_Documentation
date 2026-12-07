@@ -29,7 +29,7 @@ Los nombres de países mostrados como código son valores de entrada fijos para 
 
 ## Límites y comprobaciones
 
-`false` no invierte la comparación. Con ese ajuste, ni siquiera un país coincidente produce una condición positiva. Para comprobar la condición contraria, seleccione `isnot` con `true`.
+`false` no invierte la comparación. Con ese ajuste, ni siquiera un país coincidente produce una condición positiva. Para comprobar la condición contraria, seleccione **Is Not** con `true`.
 
 Gestione por separado los campos ausentes y los valores de país vacíos; pueden devolver un resultado de datos faltantes en lugar de una falta de coincidencia normal.
 

@@ -1,6 +1,6 @@
 # Registros de flujos de trabajo
 
-Para ver explicaciones narradas de la vista avanzada de registros, consulta [Encontrar la ejecución relevante](advanced-workflow-builder/videos.md#find-the-relevant-execution) y [Seguir nodos y diagnosticar](advanced-workflow-builder/videos.md#trace-nodes-and-diagnose). Ambos capítulos están disponibles en inglés y alemán, con archivos de subtítulos y transcripciones.
+Para ver explicaciones narradas de la vista avanzada de registros, consulta [Encontrar la ejecución relevante](advanced-workflow-videos.md#find-the-relevant-execution) y [Seguir nodos y diagnosticar](advanced-workflow-videos.md#trace-nodes-and-diagnose). Ambos capítulos están disponibles en inglés y alemán, con archivos de subtítulos y transcripciones.
 
 ## **Resumen**
 
@@ -54,7 +54,7 @@ Para acceder a los registros de flujos de trabajo:
    * <mark style="color:red;">**Note**</mark>: La función Workflow debe estar habilitada para acceder a esta opción.
 4.  Se abre un **panel lateral** que muestra un resumen de los Workflows ejecutados.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Panel lateral de registros de flujo de trabajo con contadores resumen y una tabla de flujos de trabajo ejecutados con iconos de resultado" width="563"><figcaption></figcaption></figure></div>
 
 ## **Abrir un registro como página propia**
 

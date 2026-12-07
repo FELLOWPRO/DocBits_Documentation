@@ -32,7 +32,7 @@ Esta tarjeta está diseñada para gestionar acciones sobre los documentos en fun
 
 ## Conclusión:
 
-La tarjeta de flujo de trabajo "Document Type Condition" desempeña un papel crucial en la gestión de operaciones basadas en documentos con precisión y flexibilidad. Al usar lógica condicional simple, ayuda a garantizar que los documentos se procesen de forma adecuada, mejorando la eficiencia y el cumplimiento. Documentar claramente esta tarjeta ayudará a los usuarios a comprender cómo implementarla y utilizarla de forma eficaz, convirtiéndola en una parte valiosa de la documentación de su sistema ERP.
+La tarjeta de flujo de trabajo **Document Type Operation one of** dirige o bloquea un documento según su tipo de documento. Añada una tarjeta por cada lista de tipos de documento que deba seguir el mismo camino.
 
 <!-- workflow-card-practical-example-20261021 -->
 

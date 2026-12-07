@@ -13,7 +13,8 @@ Pruebe con documentos que **no** se hayan utilizado para el entrenamiento; de lo
 3. Arrastre un PDF al cuadro de diálogo o selecciónelo con el campo de carga.
 4. Espere el resultado.
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-en.png" alt="Página Train Model con los botones Import, Train model y Test classification sobre la lista de documentos de entrenamiento"><figcaption><p>El botón Clasificación de prueba está junto a Modelo de tren.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-success-20261207-es.png" alt="El cuadro de diálogo Clasificación de prueba con el archivo invoice-demo.pdf y el resultado Status Success, Doc Type INVOICE y Doc Locale de_DE, cada uno con su puntuación"><figcaption><p>Una prueba correcta muestra el estado, el tipo de documento y el origen con sus puntuaciones (el cuadro de diálogo muestra estas etiquetas en inglés).</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-failed-20261207-es.png" alt="El cuadro de diálogo Clasificación de prueba con el archivo recipe-demo.pdf y solo la insignia roja Failed junto a Status, sin tipo de documento ni puntuaciones"><figcaption><p>Una prueba fallida muestra solo la insignia <strong>Failed</strong>.</p></figcaption></figure>
 
 ## Leer el resultado
 

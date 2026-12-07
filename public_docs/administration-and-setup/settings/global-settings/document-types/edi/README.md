@@ -41,6 +41,7 @@ Los demás atributos del formato, por ejemplo el Structure Descriptor de los for
 
 Seleccione una tarjeta para abrir ese paso. El menú de tres puntos de una tarjeta ofrece estas acciones:
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-es.png" alt="El menú de tres puntos de la tarjeta Transformación del formato EDI con la acción Personalizar"><figcaption><p>El menú de tres puntos de un paso predeterminado ofrece <strong>Personalizar</strong> (la acción <strong>Customize</strong> de la tabla).</p></figcaption></figure>
 | Acción | Cuándo | Qué hace |
 | --- | --- | --- |
 | **Customize** | Paso predeterminado | Crea la copia propia de su organización (versión 1 de su paso personalizado) y la abre. El valor predeterminado no cambia. |
@@ -61,7 +62,11 @@ La página de detalle tiene la misma estructura para los tres pasos:
 * **Guardar** (o **Ctrl + S**) guarda un borrador. Guardar está desactivado mientras el XML (XSLT) o el JSON no sean válidos, de modo que los errores se detectan antes de almacenarse.
 * Si abandona un paso con cambios sin guardar, DocBits le pregunta si desea cancelar, descartarlos o guardarlos.
 
-Editar una versión activa o ya usada no la cambia: DocBits crea una copia borrador y abre esa. Un paso predeterminado nunca se modifica: la primera edición crea la copia propia de su organización. Un borrador sin usar se edita directamente. Un paso escrito a mano se abre en la pestaña **Editor** con un aviso que ofrece convertirlo al editor visual; la conversión crea una versión nueva y el original sigue disponible.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-es.png" alt="El desplegable de versiones de la transformación EDI abierto en la cabecera, con v4 Activo, v3 Aprobado y v2 Aprobado con sus fechas, marcas de verificación para activar y lápices para editar"><figcaption><p>El desplegable de versiones muestra cada versión con su estado y ofrece las acciones activar y editar.</p></figcaption></figure>
+
+Editar una versión activa o ya usada no la cambia: DocBits crea una copia borrador y abre esa. Un paso predeterminado nunca se modifica: la primera edición crea la copia propia de su organización. Un borrador sin usar se edita directamente. Un paso escrito a mano todavía no es una plantilla del editor: la pestaña **Editor** lo indica y ofrece **Crear nueva versión y convertir**, y la pestaña **Código** muestra la misma oferta como un aviso (**Convertir en plantilla del editor**). La conversión crea una versión nueva y el original sigue disponible.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-es.png" alt="La pestaña Editor del paso Vista previa del formato EDI con el mensaje Este paso aún no es una plantilla del editor y los botones Mostrar código y Crear nueva versión y convertir"><figcaption><p>Un paso escrito a mano ofrece convertirse en plantilla del editor.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-es.png" alt="La página de detalle de una transformación con el desplegable de versiones, las pestañas Editor, Código y Flujo, el selector de documento de ejemplo y la hoja de estilos en el editor de código"><figcaption><p>La página de detalle: desplegable de versiones en la cabecera, pestañas Editor, Código y Flujo, documento de ejemplo y el paso en sí.</p></figcaption></figure>
 
@@ -70,6 +75,8 @@ Editar una versión activa o ya usada no la cambia: DocBits crea una copia borra
 El **Editor** muestra el XML de origen a la izquierda, el mapeo en el centro y el XML resultante a la derecha. Seleccione un elemento del árbol de origen y arrástrelo a un campo, o añada un valor de texto fijo.
 
 Un campo puede construirse a partir de varias partes, y cada parte puede tener una condición: **existe**, **falta**, **es igual a**, **no es igual a** o una expresión XPath libre, unidas con **todos** o **cualquiera**. Los tres paneles pueden redimensionarse, y el área de resultado tiene una lista **Campos** y la vista **XML**.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-es.png" alt="La pestaña Editor de la transformación EDI con el XML de origen a la izquierda, el mapeo con condiciones en el centro y el resultado con las vistas Campos y XML a la derecha; todavía no hay documento de ejemplo seleccionado"><figcaption><p>El editor de transformación: XML de origen, mapeo con condiciones y resultado.</p></figcaption></figure>
 
 ### Rutas de extracción
 
@@ -84,6 +91,8 @@ El editor de vista previa organiza el PDF con bloques de arrastrar y soltar y mu
 ### Flujo
 
 **Flujo** muestra todo el pipeline para el documento de ejemplo elegido: lo que produjo la transformación, los valores que encontraron las rutas de extracción y cómo los presenta la vista previa. Úselo para comprobar un cambio de principio a fin sin salir de la página.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-es.png" alt="La pestaña Flujo de la transformación EDI con el pipeline XML de origen, Transformación, XML de DocBits, Rutas de extracción con Campos y tablas, y Vista previa con Documento de vista previa; el área de detalle pide elegir primero un documento de ejemplo"><figcaption><p>La pestaña Flujo muestra todo el pipeline. Elija un documento de ejemplo para ver los datos de cada etapa.</p></figcaption></figure>
 
 Su organización puede tener su propia versión de una regla, que tiene prioridad sobre la predeterminada para ese formato. Una versión nueva o modificada es un **borrador** hasta que la active desde el desplegable de versiones de la cabecera; solo se ejecuta la versión activa. Para volver a una versión personalizada anterior, actívela de nuevo. Para volver a la regla estándar, utilice **Reset to default**, que también elimina sus versiones personalizadas.
 

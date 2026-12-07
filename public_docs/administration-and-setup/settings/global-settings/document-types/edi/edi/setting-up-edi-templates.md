@@ -6,7 +6,7 @@ hidden: true
 
 Una plantilla EDI en DocBits consta de hasta cuatro archivos para un formato E-Doc de un tipo de documento. Todos se gestionan en **Ajustes → Procesamiento de documentos → Tipos de documentos → E-Doc**: abra el grupo de formato (por ejemplo **EDI**) y cada archivo se muestra como una tarjeta con las etiquetas **Default** o **Custom**, su tipo (JSON o XSLT), su versión y su fecha.
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Vista anterior de la página de ajustes de E-Doc con los cuatro archivos de plantilla EDI del tipo de documento PURCHASE_ORDER: Structure Descriptor, Transformation, Preview y Extraction Paths"><figcaption><p>Los archivos de plantilla EDI de un tipo de documento en la página de ajustes de E-Doc.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-es.png" alt="El formato EDI expandido en la administración de E-Doc con las tarjetas Transformación, Rutas de extracción y Vista previa unidas por flechas y el Descriptor de estructura debajo, cada una con Defecto y su tipo"><figcaption><p>Los tres pasos del formato EDI y el descriptor de estructura en la página de ajustes de E-Doc.</p></figcaption></figure>
 
 Haga clic en una tarjeta para abrir su editor. La página de detalle muestra un desplegable **Version** en la cabecera (la versión en uso está marcada como **Active**), el selector **Sample document**, **Run all steps**, el editor y **Save**. En la vista de código puede volver a aplicar la sangría con **Format**. Al editar un archivo Default se crea primero, como borrador, una copia propia de su organización; active una versión desde el desplegable de versiones para ponerla en producción.
 
@@ -17,9 +17,9 @@ Haga clic en una tarjeta para abrir su editor. La página de detalle muestra un 
 | Extraction Paths | JSON | Expresiones XPath que asignan el XML resultante a campos y columnas de tabla de DocBits. | [Guía](edi-extraction-paths-file-guide.md) |
 | Preview | XSLT | Presentación legible del documento; se configura por separado. | [Guía](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="El editor de plantilla Transformation para el formato EDI del tipo de documento PURCHASE_ORDER, con la lista de versiones con una insignia Active, el editor de código XSLT y los botones Format y Save."><figcaption><p>El editor de Transformation (XSLT) con la lista de versiones a la izquierda.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-transformation-code-20261207-es.png" alt="El paso Transformación del formato EDI en la pestaña Código, con el desplegable de versiones (v4 Activo), el botón Editar y la hoja de estilos XSLT"><figcaption><p>El editor de Transformación (XSLT) con el desplegable de versiones en la cabecera.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="El editor de plantilla Extraction Paths para el formato EDI del tipo de documento PURCHASE_ORDER, con el archivo JSON con rutas de extracción de campos y tablas."><figcaption><p>El editor de Extraction Paths (JSON) con rutas de campos y tablas.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-es.png" alt="El paso Rutas de extracción del formato EDI en la pestaña Código, con la asignación JSON de campos y tablas"><figcaption><p>El editor de Rutas de extracción (JSON) con rutas de campos y tablas.</p></figcaption></figure>
 
 ## Pruebe antes de activar
 

@@ -20,6 +20,8 @@ Administratoren verwalten mit **Skripte** die Verarbeitungsregeln eines Dokument
 4. Öffnen Sie das **Filter**-Popover, um nach **Dokumenttyp**, **Auslöseereignis** und einem Zeitraum **Geändert von / bis** zu filtern. **Anwenden** wendet den Filter an, **Zurücksetzen** setzt ihn zurück.
 5. Wählen Sie die Sortierung mit den Sortierschaltflächen: **Execution order** (Standard), **A-Z**, **Z-A**, zuletzt geändert zuerst oder zuletzt.
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-de.png" alt="Das geöffnete Filter-Popover der Skriptliste mit Auslösendes Ereignis, Geändert von und Geändert zu, Filter Löschen und Anwenden"><figcaption><p>Das Filter-Popover: Auslösendes Ereignis und ein Änderungszeitraum. Anwenden filtert die Liste, Filter Löschen setzt sie zurück.</p></figcaption></figure>
+
 Jede Karte zeigt den Skriptnamen, die Ausführungsreihenfolge als nummerierten Chip, den Auslöser, die Version, wer das Skript erstellt und zuletzt geändert hat, und den Status. Ein Abzeichen **Standard** kennzeichnet ein von DocBits bereitgestelltes Standardskript: Es ist schreibgeschützt und kann nicht gelöscht werden. Der Stift öffnet den Editor; das Kopieren-Symbol dupliziert das Skript (der Dialog schlägt den Namen „<Name> (Copy)“ vor); das Papierkorb-Symbol löscht das Skript nach einer Bestätigung. **Neu** öffnet den Editor für ein neues Skript. Gibt es noch kein Skript, zeigt die Seite **Noch keine Skripte** mit einer Schaltfläche zum Erstellen.
 
 ### Mehrere Skripte gleichzeitig bearbeiten
@@ -70,5 +72,7 @@ Verwenden Sie den Schalter **Aktiv/Inaktiv** auf der Skriptkarte. Die Änderung 
 * **Entwurf löschen**: entfernt einen Entwurf. Er wird nur für Entwürfe angeboten, und nur solange das Skript mehr als eine Version hat.
 
 Wenn Sie eine andere Version aktiv machen, warnt DocBits, dass nicht gespeicherte Änderungen verloren gehen. **Undo Unsaved Changes** in der Symbolleiste verwirft Ihre nicht gespeicherten Änderungen.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-de.png" alt="Der Skript-Editor mit Name, Dokumenttyp, Auslöser und Execution order, dem Code und dem geöffneten Versionsverlauf mit der aktiven Version 2 und der genehmigten Version 1"><figcaption><p>Der Editor eines veröffentlichten Skripts mit dem Versionsverlauf: aktive Version 2 und genehmigte Version 1.</p></figcaption></figure>
 
 Beispielskripte und verfügbare Funktionen finden Sie unter [Skripterstellung in DocBits](scripting-in-docbits/README.md).

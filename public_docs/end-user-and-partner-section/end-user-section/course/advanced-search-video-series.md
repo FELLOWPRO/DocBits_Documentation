@@ -15,87 +15,87 @@ captions and transcript.
 
 ### 00 · What is Advanced Search?
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/00-what-is-advanced-search/v2-preview/en.mp4)
 
 ### 01 · With or Without Advanced Search
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/01-with-or-without-advanced-search/v2-preview/en.mp4)
 
 ### 02 · The Dashboard Tour
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/02-the-dashboard-tour/v2-preview/en.mp4)
 
 ## Level 2 — Basic searches
 
 ### 03 · Keyword Search
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/03-keyword-search/v2-preview/en.mp4)
 
 ### 04 · Searching One Field (: vs =, Quotes)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/04-one-field/v2-preview/en.mp4)
 
 ### 05 · Numbers & Dates (>, <, Ranges)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/05-numbers-and-dates/v2-preview/en.mp4)
 
 ### 06 · Excluding & Empty Values (!=)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/06-excluding-and-empty/v2-preview/en.mp4)
 
 ## Level 3 — Combine
 
 ### 07 · AND / OR
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/07-and-or/v2-preview/en.mp4)
 
 ### 08 · Brackets ( )
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/08-brackets/v2-preview/en.mp4)
 
 ### 09 · Search + Columns, Sort & Export
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/09-columns-sort-export/v2-preview/en.mp4)
 
 ## Level 4 — Real work
 
 ### 10 · Everyday Recipes (5 Ready-Made Searches)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/10-everyday-recipes/v2-preview/en.mp4)
 
 ### 11 · When It Finds Nothing (Check the Licence First)
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/11-when-it-finds-nothing/v2-preview/en.mp4)
 
 ### 12 · Capstone: Turn a Colleague's Question into a Query
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v1-preview/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v2-preview/en.mp4" %}
 
-[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v1-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v1-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v1-preview/en.mp4)
+[Open the film with captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v2-preview/en.html) · [Captions (WebVTT)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v2-preview/en.vtt) · [MP4](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/advanced-search/12-capstone/v2-preview/en.mp4)
 
 
 ## Related pages

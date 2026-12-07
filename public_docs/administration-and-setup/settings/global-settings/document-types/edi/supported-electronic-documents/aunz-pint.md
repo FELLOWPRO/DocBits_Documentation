@@ -22,6 +22,8 @@ AUNZ PINT ist die australische/neuseeländische Implementierung des Peppol Inter
 
 ## Unterstützungsstatus
 
+Stand der Konfigurationsprüfung vom Oktober 2026.
+
 | Komponente | Status |
 |-----------|--------|
 | Vorschau | ✅ Unterstützt |

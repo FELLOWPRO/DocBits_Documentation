@@ -1,41 +1,37 @@
-# Fall 6: Menge innerhalb der Toleranz, Stückpreis unterhalb der Toleranzgrenze (abgelehnt)
+# Fall 6: Menge innerhalb der Toleranz, Stückpreis unterhalb der Toleranz (abgelehnt)
 
-> **Hinweis zu den Beispielen:** Die folgenden Abläufe veranschaulichen eine konfigurierte Exportzuordnung. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von der aktiven Exportzuordnung, ihren Konfliktregeln und den Genehmigungsentscheidungen ab. Die Beispiele beschreiben keine bedingungslose automatische Ausstellung rechtlich wirksamer Belastungsanzeigen oder Gutschriften.
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
+## Szenario
 
-## Szenario:
+Die Menge liegt innerhalb der Toleranz, der Rechnungsstückpreis liegt jedoch unterhalb des zulässigen Bereichs, und die Preisabweichung wurde nicht genehmigt.
 
-Die Menge liegt innerhalb der Toleranz. Der Stückpreis unterschreitet jedoch den zulässigen Bereich (negative Toleranz); die Abweichung wurde nicht genehmigt.
+## Beispielhafte Aktion
 
-## Aktion:
+Eine Zuordnung, die nach der Ablehnung den Bestellpreis verwendet, würde die Menge beibehalten und den Rechnungsstückpreis durch den Bestellstückpreis ersetzen. Ob die entstehende Differenz eine Anpassung, eine Belastungsanzeige, eine Gutschrift oder gar kein separates Dokument ergibt, hängt von der aktiven Zuordnung und den Genehmigungsentscheidungen ab. Zusätzliche Kopfzuschläge fallen nur an, wenn sie ausdrücklich konfiguriert sind.
 
-Die Beispielzuordnung setzt den Stückpreis auf den Bestellwert zurück. Ob weitere Kopfzuschläge oder Korrekturbelege entstehen, hängt von den aktiven Konfliktregeln und Exportaktionen ab.
-
-## Beispiel:
+## Beispiel
 
 * **Bestellung (PO):**
   * Menge: 100 Einheiten
   * Stückpreis: $10.00 je Einheit
   * Gesamtbetrag: $1,000.00
 * **Eingegangene Rechnung:**
-  * Menge: 100 Einheiten (Abweichung innerhalb der Toleranz: 0%)
-  * Stückpreis: $9.00 je Einheit (negative Abweichung außerhalb der Toleranz: -10%)
+  * Menge: 100 Einheiten — tatsächliche Mengenabweichung 0%, innerhalb der konfigurierten Toleranz von ±2%.
+  * Stückpreis: $9.00 — tatsächliche Preisabweichung -10%, außerhalb der konfigurierten Toleranz von ±1%; abgelehnt.
   * Gesamtbetrag: $900.00
-* **Toleranzgrenzen:**
-  * Mengentoleranz: ±2%
-  * Stückpreistoleranz: ±1%
+* **Konfigurierte Toleranzgrenzen:**
+  * Menge: ±2%
+  * Stückpreis: ±1%
 
-Die Menge (100 Einheiten) liegt innerhalb der zulässigen Toleranz. Der Stückpreis ($9.00) unterschreitet dagegen die Toleranzgrenze und wurde nicht genehmigt. Das System führt folgende Schritte aus:
+Für diese beispielhafte Zuordnung gilt:
 
-1. **Stückpreis ablehnen:** Das System akzeptiert den berechneten Stückpreis von $9.00 nicht.
-2. **Stückpreis anpassen:** Das System setzt den Stückpreis auf den ursprünglichen Wert aus der Bestellung.
-   * Angepasster Stückpreis = $10.00 (aus der Bestellung)
-3. **Korrigierten Gesamtbetrag berechnen:** Das System berechnet den Gesamtbetrag mit dem angepassten Stückpreis neu.
-   * **Korrigierter Gesamtbetrag = Menge × Angepasster Stückpreis**
-   * **Korrigierter Gesamtbetrag = 100 Einheiten × $10.00 je Einheit = $1,000.00**
-4. **Vorzeichenbehaftete Abweichung berechnen:** Die Differenz zwischen dem ursprünglichen Rechnungsbetrag und dem korrigierten Betrag ist ein Rechenwert. Ob daraus ein Korrekturbeleg entsteht und welchen Typ sowie welches Vorzeichen er erhält, bestimmt die aktive Exportzuordnung.
-   * **Vorzeichenbehaftete Abweichung = Ursprünglicher Rechnungsbetrag - Korrigierter Gesamtbetrag**
-   * **Vorzeichenbehaftete Abweichung = $900.00 - $1,000.00 = -$100.00**
-5. **Dokument gemäß Zuordnung verarbeiten:** Der angepasste Gesamtbetrag beträgt $1,000.00; der Betrag der Abweichung beträgt $100.00. Die konkrete Korrekturbelegart und ihre Verarbeitung richten sich nach der aktiven Zuordnung.
+1. Der Rechnungsstückpreis von $9.00 wird abgelehnt, da die Preisabweichung außerhalb der Toleranz liegt und nicht genehmigt wurde.
+2. Es wird der Bestellstückpreis von $10.00 verwendet.
+3. Der Beispielgesamtbetrag wird neu berechnet: **100 Einheiten × $10.00 = $1,000.00**.
+4. Die vorzeichenbehaftete Abweichung wird als Rechnungsgesamtbetrag minus neu berechnetem Gesamtbetrag ermittelt: **$900.00 - $1,000.00 = -$100.00**.
+5. Anschließend greifen die konfigurierte Exportzuordnung und das Genehmigungsergebnis. Der Wert -$100.00 ist eine vorzeichenbehaftete Abweichung und keine unbedingte Anweisung, eine Gutschrift auszustellen. Betrag, Vorzeichen und Dokumenttyp einer Anpassung legt die Zuordnung fest.
 
-Damit wird der Preis an die Bestellbedingungen angepasst, auch wenn fälschlicherweise ein niedrigerer Preis berechnet wurde.
+Verstehen Sie dieses Beispiel nicht so, dass eine Gutschrift eine zu niedrige Berechnung automatisch rückgängig macht. Prüfen Sie die vorgesehene buchhalterische Behandlung in der aktiven Exportzuordnung, bevor Sie die Regel einsetzen.

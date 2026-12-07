@@ -1,15 +1,16 @@
-# Zuschlag je Einheit innerhalb der Toleranz
+# Fälle 12, 13: Positionszuschlag – Zuschlag je Einheit innerhalb der Toleranz
 
-> **Hinweis zu den Beispielen:** Das folgende Szenario ist eine beispielhafte konfigurierte Zuordnung, keine geprüfte, ausgelieferte Standardvorlage. Die tatsächliche Ausgabe, Beträge, Vorzeichen und Dokumenttypen hängen von den aktiven `conflict_resolution`-Regeln und -Ausdrücken, der Exportzuordnung und den Genehmigungsentscheidungen ab. Eine unten beschriebene Belastungsanzeige oder Gutschrift ist von dieser Konfiguration abhängig; das Beispiel garantiert weder eine automatische Ausstellung noch rechtliche Konformität.
-
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
 ## Szenario:
 
-Der Charge Per Unit auf der Rechnung liegt im Vergleich zur Bestellung innerhalb der zulässigen Toleranz.
+Der Zuschlag je Einheit auf der Rechnung liegt im Vergleich zur Bestellung innerhalb der zulässigen Toleranz.
 
 ## Aktion:
 
-Das System übernimmt den Charge Per Unit aus der Rechnung und verarbeitet die Transaktion ohne Anpassungen.
+Die Beispielzuordnung übernimmt den Zuschlag je Einheit aus der Rechnung und verarbeitet die Transaktion ohne Anpassungen.
 
 ## Beispiel:
 
@@ -24,12 +25,10 @@ Das System übernimmt den Charge Per Unit aus der Rechnung und verarbeitet die T
 * **Tolerance Levels:**
   * Charge Per Unit Tolerance: ±3%
 
-Da der Charge Per Unit ($5.10) im Vergleich zur Bestellung innerhalb der zulässigen Toleranz von 3% liegt, führt das System folgende Schritte aus:
+Da der Zuschlag je Einheit ($5.10) im Vergleich zur Bestellung innerhalb der zulässigen Toleranz von 3% liegt, führt die Beispielzuordnung folgende Schritte aus:
 
-1. **Accept the Charge Per Unit:** Das System akzeptiert den fakturierten Charge Per Unit von $5.10, da er innerhalb der festgelegten Toleranzgrenze liegt.
-2. **Process the Transaction:** Das System verarbeitet die Rechnung mit dem Total Charge Amount, der sich aus Charge Per Unit und Quantity der Rechnung ergibt:
+1. **Accept the Charge Per Unit:** Die Beispielzuordnung akzeptiert den berechneten Zuschlag je Einheit von $5.10, da er innerhalb der festgelegten Toleranzgrenze liegt.
+2. **Process the Transaction:** Die Beispielzuordnung verarbeitet die Rechnung mit dem Gesamtzuschlag, der sich aus Zuschlag je Einheit und Menge der Rechnung ergibt:
    * **Total Charge Amount = Quantity × Charge Per Unit**
    * **Total Charge Amount = 500 units × $5.10 = $2,550.00**
-3. **Finalize the Invoice:** Das System verarbeitet die Transaktion ohne Anpassungen und übernimmt die Rechnung unverändert.
-
-Damit kann das System kleine zulässige Abweichungen bei Charge Per Unit ohne unnötige Ablehnungen oder Verzögerungen verarbeiten.
+3. **Finalize the Invoice:** Die Beispielzuordnung verarbeitet die Transaktion ohne Anpassungen und übernimmt die Rechnung unverändert.

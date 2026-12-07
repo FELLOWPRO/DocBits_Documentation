@@ -1,94 +1,40 @@
-# EDI Extraktionspfad-Datei-Leitfaden
+# EDI-Extraktionspfade: Dateileitfaden
 
-## 1. Überblick
+Die Konfiguration **Extraction Paths** teilt DocBits mit, wo die Dokumentwerte in einem strukturierten EDI-/XML-Dokument zu finden sind. Sie ordnet Dokumentfelder und Tabellenspalten XPath-Ausdrücken zu. Ändern Sie diese Konfiguration nur, wenn Sie die Formate elektronischer Dokumente für Ihre Organisation pflegen.
 
-Die **Extraktionspfad-Datei** definiert, wie Daten aus dem **strukturierten XML** in spezifische Dokumentfelder und Tabellen innerhalb der Benutzeroberfläche extrahiert werden. Sie ordnet **Feld-IDs** den **XPath-Ausdrücken** zu, die ausgewertet werden, um Werte aus dem XML in die entsprechenden Dokumentfelder zu ziehen. Diese Datei spielt eine entscheidende Rolle dafür, dass extrahierte Daten während der Feldvalidierung und der nachgelagerten Verarbeitung korrekt erscheinen.
+## Die Extraktionspfade öffnen
 
-## 2. Zweck und Funktion
+1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
+2. Öffnen Sie **E-Doc** beim Dokumenttyp, den Sie konfigurieren möchten. Die Screenshots unten zeigen eine **Bestellung**; die Schritte sind für andere Dokumenttypen dieselben.
+3. Klappen Sie das Format **EDI** auf und wählen Sie die Karte **Extraction paths** (Typ JSON).
 
-* Ordnet jedes Dokumentfeld und jede Tabellenspalte einem bestimmten Ort im strukturierten XML mithilfe von XPath-Ausdrücken zu.
-* Stellt sicher, dass die richtigen Werte in Felder wie `order_number`, `supplier_name` und `total_amount` eingetragen werden.
-* Unterstützt sowohl **einfache Felder** (über ein `fields`-Objekt) als auch **Tabellen** (über ein `tables`-Array mit Zeilenpfaden und Spaltenzuordnungen).
-* Ermöglicht eine präzise Kontrolle darüber, wie Daten aus dem XML abgerufen werden, einschließlich der Verwendung von XPath-Funktionen wie `sum()`.
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-de.png" alt="Vorhandenes EDI-Format mit seinen vier konfigurierten Attributen, darunter Extraction Paths (JSON)"><figcaption>EDI hat getrennte Schritte Transformation, Preview und Extraction Paths.</figcaption></figure>
 
-Beispiel für Feldzuordnung:
+Wenn Sie eine andere EDI-Komponente ändern müssen, verwenden Sie die entsprechende Anleitung zur [Transformation](edi-transformation-file-guide.md) oder zur [Vorschau](edi-preview-file-guide.md).
 
-Copy
+## Die Zuordnung lesen
 
-```
-"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER/text()"
-```
+Die Kopfzeile der Detailseite zeigt das Format und ein Versions-Dropdown; das Badge **Aktiv** kennzeichnet die aktuell verwendete Version. Die JSON-Zuordnung steht im Editor. **Formatieren** ordnet das JSON zur besseren Lesbarkeit an; es aktiviert keine Version.
 
-## 3. Zugriff und grundlegende Bearbeitung
+<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-de.png" alt="Aktives Attribut Extraction Paths: JSON-Konfiguration mit XPath-Ausdrücken für die Extraktion"><figcaption>Die aktive EDI-Zuordnung einer Bestellung.</figcaption></figure>
 
-#### **Dateizugriff:**
+Das JSON hat zwei Hauptteile:
 
-1.  Gehe zu **Einstellungen** → **Dokumenttyp** → _\[Ihr Dokument (z. B. Bestellung)]_ → **E-Dok**.
+* `fields` ordnet ein DocBits-Feld wie `invoice_id` dem XPath des Werts im XML zu.
+* `tables` kennzeichnet mit `row_path` eine wiederkehrende Zeile und ordnet jede Tabellenspalte mit ihrem `name` und `path` zu.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff6zyL0AvmqSvrogZdnox%252Fimage.png%3Falt%3Dmedia%26token%3D6bc9ab55-6ee9-43d1-b576-4c5833c208cf\&width=768\&dpr=4\&quality=100\&sign=a23de442\&sv=2)
-2. Wähle unter dem **E-Dok**-Tab dein Format aus (z. B. **EDI**).
-3.  Klicke auf **Extraktionspfade**, um die Datei anzuzeigen oder zu bearbeiten.
+Die gezeigte Bestellungszuordnung enthält zum Beispiel `"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER_NUMBER/text()"`. Ihre Tabelle `order_table` verwendet `"row_path": "//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE"`, und jeder Spaltenpfad (zum Beispiel `ITEM_NUMBER/text()`) ist relativ zu einer Zeile. Ihre XML-Struktur und die DocBits-Feldnamen können abweichen; kopieren Sie Pfade aus Ihrem eigenen Beispieldokument und nicht aus diesem Beispiel.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FawwG5QnErp1yy1eYHrlX%252Fimage.png%3Falt%3Dmedia%26token%3D46a6d8b3-52d2-4c13-bc72-1a74955efd9f\&width=768\&dpr=4\&quality=100\&sign=e612882b\&sv=2)
+## Eine Änderung erstellen und prüfen
 
-#### **Entwurfsverwaltung:**
+**Bearbeiten** (oder der Stift im Versions-Dropdown) erstellt einen **Entwurf**. Nehmen Sie Ihre JSON-Änderungen in diesem Entwurf vor. **Speichern** ist deaktiviert, solange das JSON ungültig ist. Prüfen Sie Feldnamen und Pfade anhand Ihres XML, bevor Sie den Entwurf aktivieren. Das Häkchen des Entwurfs im Dropdown aktiviert diese Version; das Aktivieren einer neuen Version ersetzt die bisher aktive. Verwenden Sie das Papierkorb-Symbol nur, um einen nicht benötigten Entwurf zu löschen.
 
-* **Entwurf erstellen:** Klicke auf das ✏️ Stiftsymbol.
-* **Entwürfe löschen:** Verwende das 🗑️ Papierkorb-Symbol, um ungenutzte Entwürfe zu entfernen.
-* **Änderungen aktivieren:** Klicke auf das ✅ Häkchen, um eine Version zu veröffentlichen.
-  * **Hinweis**: Das Aktivieren einer neuen Version wird die vorherige **automatisch deaktivieren**.
+Wählen Sie ein **Beispieldokument** und klicken Sie auf **Alle Schritte ausführen**. Vergleichen Sie die zurückgegebenen Werte mit dem Quelldokument.
 
-## 4. Editor & Syntax
+<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Testbereich der Extraction Paths mit einem Feld für die Dokument-ID und der Schaltfläche Test (ältere Ansicht, englische Oberfläche)"><figcaption>Testen Sie die ausgewählte Zuordnung mit einem echten EDI-Beispieldokument, bevor Sie einen Entwurf aktivieren (ältere Ansicht).</figcaption></figure>
 
-Die Extraktionspfad-Datei ist in **JSON** geschrieben und enthält zwei Hauptkomponenten:
+Ihr eigenes Dokument steht nicht in der Beispielliste? Fügen Sie seine Dokument-ID oder URL in **Beispieldokument** ein; öffnen Sie das hochgeladene Dokument in DocBits, um seine ID zu kopieren. Hintergrundinformationen zu diesen Dateien finden Sie unter [EDI-Einstellungen](README.md) und im [EDI-Videoleitfaden](edi-videos.md).
 
-* **fields**: Ein Wörterbuch, in dem jeder Schlüssel eine Feld-ID und jeder Wert ein XPath-Ausdruck ist, der definiert, wie die Daten extrahiert werden sollen.
-* **tables**: Eine Liste von Tabellendefinitionen, die Folgendes enthalten:
-  * `name`: Die ID der Tabelle.
-  * `row_path`: Ein XPath, der jede Zeile der Tabelle identifiziert.
-  * `columns`: Eine Liste von Spaltenzuordnungen (`name`, `path`).
+## Wirksame Regeln und Aktivierung
 
-Sie können auch XPath-Funktionen (z. B. `sum()`) und Ausdrücke verwenden, um Werte dynamisch aus wiederholten Elementen zu berechnen.
-
-Copy
-
-```json
-"total_net_amount": "sum(//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE/SUB_TOTAL)"
-```
-
-## 5. Vorschaufunktion (Extraktion auswerten)
-
-Die **Vorschaufunktion** ermöglicht es Ihnen, zu simulieren, wie sich die Extraktionspfade bei einem tatsächlich hochgeladenen Dokument verhalten werden.
-
-**Verwendung:**
-
-* Laden Sie eine EDI-Datei über den Standard-Upload-Prozess hoch.
-* Kopieren Sie die **Dokumenten-ID**.
-* Gehen Sie zur **Extraktionspfade**-Benutzeroberfläche.
-* Öffnen Sie die **Vorschaufunktion**.\
-  \
-  &#x20;![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a\&width=300\&dpr=4\&quality=100\&sign=36ce2b93\&sv=2)
-* Geben Sie die Dokumenten-ID ein und klicken Sie auf **Test**.
-* Das Ergebnis zeigt, wie jedes Feld und jede Tabelle basierend auf den konfigurierten Pfaden befüllt wird.
-
-Diese Funktion ist entscheidend, um zu überprüfen, ob Ihre XPath-Ausdrücke korrekt definiert sind und die erwarteten Werte abrufen, bevor der Entwurf aktiviert wird.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F81uvH6FFVBJsSZucanWY%252Fimage.png%3Falt%3Dmedia%26token%3Dde3ba545-1ee3-44b2-a629-9660d80174f2\&width=768\&dpr=4\&quality=100\&sign=43c8b507\&sv=2)
-
-## 6. Videoanleitung
-
-Eine Videoanleitung für diesen Dateityp finden Sie auf der [Videos-Seite.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Verwenden Sie sie, um die Einrichtung, Bearbeitung und Vorschau zu verfolgen.
-
-## Verwendete Regeln und Aktivierung
-
-Wenn eine elektronische Gutschrift als Invoice erscheint, folgen Sie der [Anleitung zur Fehlerbehebung bei der Klassifizierung](../credit-note-recognized-as-invoice.md). Sie erläutert die verwendete angepasste oder standardmäßige Quelle, die Typcodes, Extraction Paths und die sichere Aktivierung.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-de.png" alt="Vorhandenes EDI-Format mit seinen vier konfigurierten Attributen."><figcaption><p>Vorhandenes EDI-Format mit seinen vier konfigurierten Attributen.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-de.png" alt="Aktives Attribut EXTRACTIONPATHS: JSON-Konfiguration mit XPath-Ausdrücken für die Extraktion."><figcaption><p>Aktives Attribut EXTRACTIONPATHS: JSON-Konfiguration mit XPath-Ausdrücken für die Extraktion.</p></figcaption></figure>
-
-
-Die Ansichten zeigen eine vorhandene Konfiguration und Version. Die Einstellungen unterscheiden sich je nach Dokumenttyp und Format. Prüfen Sie Änderungen in einem Entwurf vor der Aktivierung.
-
-Einzelne Bezeichnungen wie Custom, Default und Electronice im Feldnamen entsprechen der derzeitigen Produktoberfläche. Die technischen Attributnamen und der Konfigurationscode bleiben unverändert.
+Wenn eine elektronische Gutschrift als Rechnung erscheint, folgen Sie der [Anleitung zur Fehlerbehebung bei der Klassifizierung](../credit-note-recognized-as-invoice.md). Sie behandelt die wirksame benutzerdefinierte bzw. Standardquelle, Typcodes, Extraction Paths und sicheres Aktivieren.

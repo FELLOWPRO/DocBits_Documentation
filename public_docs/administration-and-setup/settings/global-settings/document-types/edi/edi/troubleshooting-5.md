@@ -4,38 +4,15 @@ hidden: true
 
 # Fehlerbehebung
 
-## Hier sind einige Ratschläge zur Behebung häufiger Probleme:
+DocBits empfängt und liest EDI-Nachrichten; es versendet sie nicht. Probleme stammen daher aus einer der vier Konfigurationsdateien der [EDI-Einstellungen](README.md) oder aus der Nachricht selbst. Testen Sie mit **Beispieldokument** und **Alle Schritte ausführen** anhand des betroffenen Dokuments.
 
-**Datenformatierungsfehler:**
+| Symptom | Wahrscheinliche Ursache | Was zu prüfen ist |
+| :--- | :--- | :--- |
+| Zusammengehörige Segmente (zum Beispiel Namens- und Adresszeilen) werden nicht gruppiert | Der [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) führt das Segment oder die Schleife nicht auf | Öffnen Sie den Structure Descriptor, wählen Sie das betroffene Dokument als **Beispieldokument** und klicken Sie auf **Alle Schritte ausführen**. |
+| Das transformierte XML ist leer oder es fehlt ein Wert | Die [Transformation](edi-transformation-file-guide.md) wählt das Segment, das den Wert enthält, nicht aus | Vergleichen Sie die XSLT-`select`-Ausdrücke mit den Segmenten Ihrer Nachricht. |
+| Ein DocBits-Feld oder eine Tabelle ist leer, obwohl das XML den Wert enthält | Der XPath in den [Extraction Paths](edi-extraction-paths-file-guide.md) passt nicht zur XML-Struktur | Kopieren Sie den Pfad aus dem transformierten XML Ihres eigenen Dokuments. |
+| Die lesbare Ansicht sieht falsch aus, aber die Feldwerte stimmen | Das [Preview](edi-preview-file-guide.md)-Stylesheet | Korrigieren Sie die Datei PREVIEW. Eine korrekte Vorschau belegt nicht den gespeicherten Dokumenttyp. |
+| Eine Änderung hat keine Wirkung | Die Änderung ist noch ein Entwurf, oder eine benutzerdefinierte Version hat Vorrang vor dem Standard | Prüfen Sie, welche Version als **Aktiv** gekennzeichnet ist, und ihren Status (Standard oder Benutzerdefiniert). |
+| Eine Gutschrift wird als Rechnung angezeigt | Der Typcode ist dem Gutschriftstyp nicht zugeordnet | Siehe [Elektronische Gutschrift wird als Rechnung erkannt](../credit-note-recognized-as-invoice.md). |
 
-* Überprüfen Sie sorgfältig die EDI-Struktur und das Format Ihrer Nachrichten, um sicherzustellen, dass sie den Standards und Spezifikationen entsprechen.
-* Validieren Sie Datenfelder auf korrekte Syntax und Formatierung gemäß vereinbarten Standards wie ANSI X12 oder EDIFACT.
-* Stellen Sie sicher, dass die verwendeten Transformationen und Vorlagen korrekt konfiguriert sind, um die Daten richtig zu formatieren und zu interpretieren.
-
-**Partnerkompatibilitätsprobleme:**
-
-* Überprüfen Sie die Konfigurationen und Spezifikationen Ihres Geschäftspartners, um sicherzustellen, dass sie mit Ihren eigenen übereinstimmen.
-* Kommunizieren Sie mit Ihrem Partner, um eventuelle Diskrepanzen oder Inkompatibilitäten zu identifizieren, und arbeiten Sie zusammen, um Lösungen zu finden.
-* Implementieren Sie bei Bedarf Anpassungen in Ihren EDI-Konfigurationen, um die Kompatibilität mit Ihrem Partner zu verbessern.
-
-**Umgang mit Übertragungsfehlern:**
-
-* Überwachen Sie Ihre EDI-Übertragungen regelmäßig, um potenzielle Fehler oder Ausfälle frühzeitig zu erkennen.
-* Implementieren Sie Mechanismen zur Fehlererkennung und -behebung, wie z. B. automatisierte Benachrichtigungen über Übertragungsfehler oder das Einrichten von Wiederholungsmechanismen für fehlgeschlagene Übertragungen.
-* Führen Sie regelmäßige Tests Ihrer Übertragungsprozesse durch, um sicherzustellen, dass sie zuverlässig und fehlerfrei funktionieren.
-
-**Dokumentation und Protokollierung von Fehlern:**
-
-* Führen Sie eine detaillierte Protokollierung aller Fehler und Probleme bei EDI-Transaktionen, einschließlich der Ursachen und der ergriffenen Maßnahmen.
-* Dokumentieren Sie Lösungen für wiederkehrende Probleme, um zukünftige Fehler schneller zu beheben und zu vermeiden.
-
-**Einbeziehung von Fachexperten:**
-
-* Ziehen Sie bei Bedarf Fachexperten oder EDI-Berater hinzu, um komplexe Probleme zu lösen oder spezifische Herausforderungen anzugehen.
-* Nutzen Sie Ressourcen wie Foren, Schulungen oder Support von EDI-Anbietern für zusätzliche Unterstützung bei der Fehlerbehebung.
-
-Durch die systematische Anwendung dieser Tipps können Sie EDI-Transaktionen effektiv Fehler beheben und die Zuverlässigkeit Ihrer elektronischen Geschäftskommunikation sicherstellen.
-
-## Verwendete Regeln und Aktivierung
-
-Wenn eine elektronische Gutschrift als Invoice erscheint, folgen Sie der [Anleitung zur Fehlerbehebung bei der Klassifizierung](../credit-note-recognized-as-invoice.md). Sie erläutert die verwendete angepasste oder standardmäßige Quelle, die Typcodes, Extraction Paths und die sichere Aktivierung.
+Wenn ein Feld in den [EDI-Zuordnungen](edi-mappings/README.md) als „noch nicht zugeordnet“ aufgeführt ist, hat die Referenz dafür kein Quellelement; ergänzen Sie eines in der Transformation und in den Extraction Paths, wenn Ihr Partner es sendet.

@@ -1,6 +1,8 @@
 # Fall 7: Menge innerhalb der Toleranz, Stückpreis außerhalb der Toleranz (positiv abgelehnt)
 
-Das folgende Szenario ist eine beispielhafte konfigurierte Zuordnung, keine geprüfte Standardvorlage im Einsatz. Tatsächliche Ausgaben, Beträge, Vorzeichen und Dokumenttypen hängen von den aktiven Regeln und Ausdrücken in `conflict_resolution`, der Exportzuordnung und den Genehmigungsentscheidungen ab. Jede unten beschriebene Belastungsanzeige oder Gutschrift ist von dieser Konfiguration abhängig; das Beispiel garantiert weder eine automatische Ausstellung noch rechtliche Konformität.
+{% hint style="info" %}
+Dies ist ein anschauliches Beispiel für eine konfigurierte Zuordnung, kein Standardverhalten. Die tatsächlichen Ergebnisse hängen von Ihren aktiven Regeln, der Exportzuordnung und den Genehmigungsentscheidungen ab. Siehe die [Übersicht](README.md).
+{% endhint %}
 
 ## Szenario:
 
@@ -8,7 +10,7 @@ Die Menge liegt innerhalb der Toleranz, der Stückpreis überschreitet jedoch de
 
 ## Aktion:
 
-Das System lehnt den Rechnungsstückpreis ab, passt ihn an die Bestellung an und kann eine Belastungsanzeige für den zu viel berechneten Betrag erstellen.
+Die Beispielzuordnung lehnt den Rechnungsstückpreis ab, passt ihn an die Bestellung an und ordnet den zu viel berechneten Betrag, sofern die Exportzuordnung dies vorsieht, einer Belastungsanzeige oder Gutschrift zu.
 
 ## Beispiel:
 
@@ -24,18 +26,15 @@ Das System lehnt den Rechnungsstückpreis ab, passt ihn an die Bestellung an und
   * Quantity Tolerance: ±2%
   * Unit Price Tolerance: ±1%
 
-Da die Menge (198 Einheiten) innerhalb des zulässigen Toleranzbereichs liegt, der Stückpreis ($17.00) jedoch die zulässige Toleranz überschreitet und nicht genehmigt ist, führt das System Folgendes aus:
+Da die Menge (198 Einheiten) innerhalb des zulässigen Toleranzbereichs liegt, der Stückpreis ($17.00) jedoch die zulässige Toleranz überschreitet und nicht genehmigt ist, führt die Beispielzuordnung Folgendes aus:
 
-1. **Reject the Invoice Unit Price:** Das System akzeptiert den berechneten Stückpreis von $17.00 nicht.
-2. **Adjust the Unit Price:** Das System passt den Stückpreis an den ursprünglichen Stückpreis der Bestellung an.
+1. **Reject the Invoice Unit Price:** Die Beispielzuordnung akzeptiert den berechneten Stückpreis von $17.00 nicht.
+2. **Adjust the Unit Price:** Die Beispielzuordnung passt den Stückpreis an den ursprünglichen Stückpreis der Bestellung an.
    * Adjusted Unit Price = $15.00 (from PO)
-3. **Calculate the Corrected Total Amount:** Mit dem angepassten Stückpreis berechnet das System den Gesamtbetrag neu.
+3. **Calculate the Corrected Total Amount:** Mit dem angepassten Stückpreis berechnet die Beispielzuordnung den Gesamtbetrag neu.
    * **Corrected Total Amount = Quantity × Adjusted Unit Price**
    * **Corrected Total Amount = 198 units × $15.00 per unit = $2,970.00**
-4. **Generate a Debit Note:** Das System erstellt eine Belastungsanzeige für die Differenz aus der zu hohen Berechnung.
-   * **Debit Note Amount = Original Invoice Total - Corrected Total Amount**
-   * **Debit Note Amount = $3,366.00 - $2,970.00 = $396.00**
-   * Diese Belastungsanzeige entspricht dem vom Lieferanten zu viel berechneten Betrag.
-5. **Process the Invoice:** Das System verarbeitet die Rechnung mit dem korrigierten Gesamtbetrag von $2,970.00 und erstellt eine Belastungsanzeige über $396.00, um die zu hohe Berechnung auszugleichen.
-
-So werden zu hohe Berechnungen korrigiert, die Transaktion an die Bedingungen der Bestellung angeglichen und die finanziellen Interessen des Unternehmens geschützt.
+4. **Map the Difference:** Wenn die Exportzuordnung dies vorsieht, kann der zu viel berechnete Betrag einer Belastungsanzeige oder Gutschrift zugeordnet werden.
+   * **Overcharged Amount = Original Invoice Total - Corrected Total Amount**
+   * **Overcharged Amount = $3,366.00 - $2,970.00 = $396.00**
+5. **Process the Invoice:** Die Beispielzuordnung verarbeitet die Rechnung mit dem korrigierten Gesamtbetrag von $2,970.00 und behandelt, sofern zugeordnet, den zu viel berechneten Betrag von $396.00 als Belastungsanzeige oder Gutschrift.

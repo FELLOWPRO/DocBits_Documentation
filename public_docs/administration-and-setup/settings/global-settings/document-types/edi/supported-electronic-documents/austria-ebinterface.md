@@ -30,7 +30,7 @@ ebInterface ist der österreichische E-Rechnungsstandard, der von der Wirtschaft
 
 ## Standard-Vorschau
 
-<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Austria ebInterface Rechnungsvorschau in DocBits"><figcaption><p>Standardvorschau in DocBits für eine AUSTRIA EBINTERFACE-Rechnung</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/austria-ebinterface-preview.png" alt="Standardvorschau einer Austria-ebInterface-Rechnung in DocBits"><figcaption><p>Standardvorschau in DocBits für eine AUSTRIA EBINTERFACE-Rechnung</p></figcaption></figure>
 
 ## Feldzuordnung
 
@@ -93,8 +93,14 @@ DocBits erkennt die ebInterface-Version anhand des XML-Namespace:
 
 Alle Versionen verwenden das Wurzelelement `<eb:Invoice>` mit dem jeweiligen Namespace-URI.
 
-## Verwandte
+## Versionsunterschiede
 
-- [Austria ebInterface 6.0](austria-ebinterface.md)
-- [Austria ebInterface 6.1](austria-ebinterface.md)
+Die obige Feldzuordnung gilt für ebInterface 6.0 und 6.1, die sich nur durch ihren Namespace und durch die Änderungen des Standards unterscheiden:
+
+| Version | Namespace | Hinweise |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Führte die Angleichung an die europäische Norm EN 16931 ein und behielt die Abwärtskompatibilität mit österreichischen Besonderheiten bei. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Aktualisierte Validierungsregeln, verbesserte Unterstützung von Gutschriften und bessere Kompatibilität mit dem Peppol-Netzwerk für grenzüberschreitende Rechnungen. |
+
+## Verwandte
 - [Unterstützte elektronische Dokumente](./)

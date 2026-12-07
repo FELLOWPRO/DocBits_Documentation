@@ -1,10 +1,10 @@
 # eSLOG 1.6 und 2.0
 
-**eSLOG 1.6** und **eSLOG 2.0** erscheinen in DocBits als getrennte Formate für elektronische Rechnungen. Wählen Sie die Version, die Ihre eingehende slowenische Rechnung verwendet. Die Screenshots unten zeigen eine echte deutsche DocBits-Testansicht; sie belegen nicht, dass eine Rechnung der jeweiligen Version erfolgreich verarbeitet wurde.
+**eSLOG 1.6** und **eSLOG 2.0** erscheinen in DocBits als getrennte Formate für elektronische Rechnungen. Wählen Sie die Version, die Ihre eingehende slowenische Rechnung verwendet. Die unterstützten Formate finden Sie in der [Slowenien-Anleitung](supported-electronic-documents/slovenia.md). Die Screenshots unten zeigen die deutsche Oberfläche; Zeilennamen, Versionen und Zeitangaben sind maskiert.
 
 ## Die Konfigurationen finden
 
-1. Gehen Sie zu **Einstellungen → Dokumenttypen → Rechnung → E-Doc**.
+1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Rechnung → E-Doc**.
 2. Klappen Sie **E-SLOG 1.6** oder **E-SLOG 2.0** auf. Jedes Format hat seine eigenen drei Einträge.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-371-eslog-16-native-de-20261101.png" alt="Deutsche E-Doc-Liste E-SLOG 1.6 mit drei Konfigurationszeilen; vorhandene Namen, Versionen und Zeitangaben sind maskiert"><figcaption>E-SLOG 1.6: von oben nach unten Transformation, Vorschau und Extraktionspfade. Die Testansicht enthält zwei Standardzeilen und eine vorhandene benutzerdefinierte Zeile. Namen, Versionen und Zeitangaben sind maskiert.</figcaption></figure>

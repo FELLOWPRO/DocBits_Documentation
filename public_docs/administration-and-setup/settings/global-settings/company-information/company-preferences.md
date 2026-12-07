@@ -1,48 +1,30 @@
 # Unternehmenspräferenzen
 
-## Video-Tutorial: Unternehmen, Abonnement und Audit
+Die Unternehmenspräferenzen legen das Anzeigeformat für Datums- und Betragsangaben für Ihre gesamte Organisation fest. Stellen Sie es einmal ein, damit alle `31.12.2026` oder `12/31/2026` sowie `1.000,00` oder `1,000.00` so sehen, wie es in Ihrem Unternehmen üblich ist. Öffnen Sie **Einstellungen → Organisation & Zugang → Unternehmensinformationen** und klappen Sie **Unternehmenspräferenzen** auf; der Abschnitt hat zwei Einstellungen.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/de.mp4" %}
-Unternehmensinformationen, Abonnement-Plan und Audit-Protokoll in DocBits
-{% endembed %}
-
-Das Video zeigt die Unternehmensinformationen und -präferenzen, den Abonnement-Plan, die Anmeldeaktivität und das Audit-Protokoll.
-
-{% embed url="https://youtu.be/TLmAHw3EXs4" %}
-
-## Übersicht
-
-Unter **Einstellungen → Unternehmensinformationen** öffnen Sie den Abschnitt **Unternehmenspräferenzen**. Hier legen Sie das Datumsformat und die Betragsformatierung für Ihre Organisation fest.
-
-<figure><img src="../../../../.gitbook/assets/company_preferences-de.png" alt="Deutsche Unternehmenspräferenzen mit Datum Muster, Betragsformatierung und Speichern"><figcaption><p>Die Unternehmenspräferenzen in der deutschen DocBits-Oberfläche.</p></figcaption></figure>
-
-## Datum Muster
-
-Öffnen Sie die Auswahl **Datum Muster** und wählen Sie das gewünschte Datumsformat.
-
-<figure><img src="../../../../.gitbook/assets/company_date_pattern-de.png" alt="Geöffnete Auswahl Datum Muster mit den verfügbaren Datumsformaten"><figcaption><p>Die Auswahl zeigt die unterstützten Datumsformate.</p></figcaption></figure>
-
-Die Platzhalter bedeuten:
-
-| Platzhalter | Bedeutung | Beispiel |
+| Einstellung | Was sie festlegt | Beispiel |
 |---|---|---|
-| `%d` | Tag | `07` |
-| `%m` | Monat | `07` |
-| `%Y` | Jahr mit vier Stellen | `2025` |
-| `%y` | Jahr mit zwei Stellen | `25` |
+| **Datum Muster** | Reihenfolge und Trennzeichen angezeigter Datumsangaben | Eine Option zeigt 31.12.2026 (Tag, Monat, Jahr mit Punkten); eine andere zeigt 12/31/2026 (Monat zuerst, Schrägstriche) |
+| **Betragsformatierung** | Regionales Zahlenformat angezeigter Beträge | Das deutsche Format zeigt 1.000,00; das Format der Vereinigten Staaten zeigt 1,000.00 |
 
-Beispielsweise ergibt `%d.%m.%Y` die Anzeige `07.07.2025`; `%m/%d/%y` ergibt `07/07/25`.
+Die Änderung gilt für die gesamte Organisation. Informieren Sie daher Ihr Team, bevor Sie umstellen. Wenn Ihre Dokumente in ein anderes System exportiert werden, prüfen Sie nach einer Änderung dieser Werte einen Testexport.
 
-## Betragsformatierung
+<figure><img src="../../../../.gitbook/assets/company_preferences-de.png" alt="Aufgeklappter Abschnitt „Unternehmenspräferenzen“ mit Datum Muster, Betragsformatierung und eigener Schaltfläche „Speichern“"><figcaption><p>Die beiden Unternehmenspräferenzen und ihre Schaltfläche „Speichern“.</p></figcaption></figure>
 
-Öffnen Sie die Auswahl **Betragsformatierung**. Sie bestimmt unter anderem Dezimaltrennzeichen und Zifferngruppierung für die Anzeige von Beträgen, beispielsweise `1.000,00` im deutschen und `1,000.00` im englischen Format.
+## Datumsmuster auswählen
 
-> **Hinweis:** Die Betragsformatierung im Validierungsbildschirm wird durch die Herkunftseinstellung des Dokuments bestimmt.
+Öffnen Sie **Datum Muster** und wählen Sie die Reihenfolge und das Trennzeichen, die Sie für angezeigte Datumsangaben möchten. Eine Option zeigt beispielsweise Tag, Monat und vierstelliges Jahr mit Punkten; eine andere stellt den Monat voran und verwendet Schrägstriche. Die Liste in DocBits zeigt alle verfügbaren Muster, und die Bezeichnungen stammen von DocBits.
 
-## Änderungen speichern
+<figure><img src="../../../../.gitbook/assets/company_date_pattern-de.png" alt="Auswahl „Datum Muster“ mit den verfügbaren Datumsmustern"><figcaption><p>Wählen Sie ein Datumsmuster, das zu Ihrer Organisation passt.</p></figcaption></figure>
 
-Wählen Sie nach Ihren Änderungen **Speichern** im Abschnitt **Unternehmenspräferenzen**. Wenn Sie keine Änderung übernehmen möchten, verlassen Sie die Seite ohne zu speichern.
+## Betragsformatierung auswählen
 
-## Neuer Versionsinfo-Dialog
+Öffnen Sie **Betragsformatierung** und wählen Sie das regionale Format, das Ihre Organisation verwendet. Die Liste bietet die verfügbaren regionalen Formate an, zum Beispiel für Deutschland, die Vereinigten Staaten, Großbritannien oder Frankreich; die genauen Bezeichnungen stammen von DocBits.
 
-Die gezeigte Oberfläche enthält in diesem Abschnitt die Datums- und Betragsformatierung. Informationen zu verfügbaren Versionen und Release-Kanälen finden Sie unter [Release-Lebenszyklus](../../../../overview-and-basics/docbits-release-lifecycle-strategy.md).
+<figure><img src="../../../../.gitbook/assets/company-preferences-amount-options-en-20260928.png" alt="Auswahl „Betragsformatierung“ mit regionalen Formatoptionen (englische Oberfläche)"><figcaption><p>Wählen Sie ein regionales Betragsformat.</p></figcaption></figure>
+
+Klicken Sie nach einer Änderung im Abschnitt **Unternehmenspräferenzen** auf **Speichern**. Diese Schaltfläche ist unabhängig von der Schaltfläche „Speichern“ im darüberliegenden Abschnitt **Unternehmensinformationen**.
+
+## Release-Kanal
+
+Der **Release-Kanal** (Vesta oder Nova) ist ein eigener Abschnitt auf derselben Seite **Unternehmensinformationen** (nur für Organisationsadministratoren). Er ist unter [Unternehmensinformationen](README.md#release-kanal) beschrieben.

@@ -4,10 +4,10 @@ description: Obsługa dokumentu elektronicznego KOREA NTS w DocBits
 
 # 🇰🇷 KOREA NTS
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony, gdy otrzymujesz koreańskie dokumenty podatkowe w strukturze XML Krajowej Służby Podatkowej (NTS). DocBits odczytuje XML jako dane ustrukturyzowane i używa go do podglądu oraz pól faktury.
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Korea Południowa](korea.md). Oznaczenia nie podają wydania. Dopasuj rzeczywistą strukturę XML i nie traktuj ekstrakcji jako dowodu akceptacji przez platformę podatkową.
+DocBits odczytuje plik, pokazuje go w podglądzie i wypełnia pola faktury. Nie przesyła niczego do koreańskiej platformy podatkowej, a pomyślnie odczytany plik nie jest dowodem, że koreańska platforma podatkowa go zaakceptowała. Korea NTS i [Korea E-Tax Invoice](korea-e-tax-invoice.md) to osobne wpisy bez numeru wydania, dlatego porównaj strukturę XML swojego pliku z wpisem.
 {% endhint %}
 
 | Właściwość           | Wartość                                   |
@@ -19,13 +19,13 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 
 Korea NTS oznacza szerszy system dokumentów elektronicznych Krajowej Służby Podatkowej, obejmujący faktury podatkowe, paragony gotówkowe i inne dokumenty podatkowe. DocBits przetwarza dokumenty NTS i wyodrębnia wszystkie standardowe pola, w tym numery rejestracyjne przedsiębiorstw, wartości dostaw i kwoty podatku.
 
-## Status obsługi
+## Jak DocBits to obsługuje
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `KOREA NTS`). Dla faktur dostępne są klasyfikacja, transformacja, podgląd i ścieżki ekstrakcji. [Przewodnik: Korea Południowa](korea.md) zawiera dokładną listę komponentów konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed wartościami domyślnymi.
+
+## Ograniczenia
+
+* Wpis nie ma numeru wydania. Dopasuj rzeczywistą strukturę XML swojego pliku i przetestuj reprezentatywne dokumenty.
 
 ## Domyślny podgląd
 
@@ -34,4 +34,5 @@ Korea NTS oznacza szerszy system dokumentów elektronicznych Krajowej Służby P
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
+* [Przewodnik: Korea Południowa](korea.md)
 * [Korea E-Tax Invoice](korea-e-tax-invoice.md)

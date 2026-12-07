@@ -4,10 +4,10 @@ description: Obsługa dokumentu elektronicznego MEXICO CFDI 4.0 w DocBits
 
 # 🇲🇽 MEXICO CFDI 4.0
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony dla meksykańskich plików CFDI w wersji 4.0, czyli obecnej wersji standardu. Starsze pliki używają [CFDI 3.3](mexico-cfdi-3-3.md).
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Meksyk](mexico.md). Sprawdź przestrzeń nazw, wersję i TipoDeComprobante. Sama ujemna kwota nie identyfikuje noty kredytowej; parsowanie nie certyfikuje zatwierdzenia SAT.
+Sprawdź przestrzeń nazw, wersję i atrybut `TipoDeComprobante` w pliku, aby ustalić, jaki typ dokumentu i jaką wersję masz. Nota kredytowa nie jest rozpoznawana wyłącznie po ujemnej kwocie. Odczyt pliku nie przesyła niczego do SAT, a pomyślnie odczytany plik nie jest dowodem, że SAT go zaakceptował.
 {% endhint %}
 
 | Właściwość           | Wartość                                            |
@@ -17,15 +17,15 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 | **Format**           | XML                                                |
 | **Standard**         | CFDI 4.0 (Comprobante Fiscal Digital por Internet) |
 
-CFDI 4.0 to aktualna wersja meksykańskiego standardu cyfrowego dowodu podatkowego, obowiązkowa od stycznia 2023 roku. Wymaga podania nazwy odbiorcy i jego reżimu podatkowego (régimen fiscal), dodaje pole eksportu oraz zawiera zaktualizowaną pieczęć cyfrową i łańcuch certyfikatów SAT.
+CFDI 4.0 to obecna wersja meksykańskiego standardu cyfrowego dokumentu podatkowego. W porównaniu z [CFDI 3.3](mexico-cfdi-3-3.md) wymaga nazwy odbiorcy i jego reżimu podatkowego (régimen fiscal), dodaje pole eksportu oraz zawiera zaktualizowaną pieczęć cyfrową i łańcuch certyfikatów SAT.
 
-## Status obsługi
+## Jak DocBits to obsługuje
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+DocBits ma dla tego standardu dedykowany wpis formatu (dokładne oznaczenie: `MEXICO CFDI 4.0`). Dla faktur dostępne są klasyfikacja, transformacja, podgląd i ścieżki ekstrakcji. [Przewodnik: Meksyk](mexico.md) zawiera dokładną listę komponentów konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed wartościami domyślnymi.
+
+## Ograniczenia
+
+* Noty kredytowe: lista reguł nie zawiera osobnego wpisu noty kredytowej dla tego formatu. Transformacja może sklasyfikować notę kredytową za pomocą mapowania faktury, dlatego przed poleganiem na niej przetestuj reprezentatywną notę kredytową.
 
 ## Domyślny podgląd
 
@@ -34,3 +34,4 @@ CFDI 4.0 to aktualna wersja meksykańskiego standardu cyfrowego dowodu podatkowe
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
+* [Przewodnik: Meksyk](mexico.md)

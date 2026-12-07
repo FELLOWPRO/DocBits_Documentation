@@ -4,10 +4,8 @@ description: Obsługa indyjskiej faktury elektronicznej GST w DocBits
 
 # 🇮🇳 India GST E-Invoice
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Indie](india.md). Udokumentowany adapter przetwarza SignedInvoice XML. Nie zakładaj, że surowy IRP JSON, obraz kodu QR lub skan PDF korzystają z tej samej ścieżki ekstrakcji.
+**Zanim oprzesz się na tym formacie.** Udokumentowany adapter przetwarza SignedInvoice XML. Nie zakładaj, że surowy IRP JSON, obraz kodu QR lub skan PDF korzystają z tej samej ścieżki ekstrakcji. Przegląd kraju: [Indie](india.md).
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -30,19 +28,27 @@ DocBits wykrywa dokumenty GST E-Invoice przez obecność `<SignedInvoice>` jako 
 
 Identyfikatorem podatnika jest **GSTIN** (Goods and Services Tax Identification Number), 15-znakowy kod alfanumeryczny w formacie `29AABCU9603R1ZM` (2-cyfrowy kod stanu + 10-cyfrowy PAN + numer podmiotu + cyfra kontrolna). Daty używają formatu `DD/MM/RRRR`.
 
-## Status wsparcia
+## Gdzie to znaleźć
 
-| Komponent | Status |
-|-----------|--------|
-| Podgląd | ✅ Obsługiwany |
-| Ekstrakcja pól | ✅ Obsługiwany |
-| Transformacja | ✅ Obsługiwany |
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="India GST E-Invoice preview in DocBits"><figcaption><p>Domyślny podgląd DocBits dla indyjskiej faktury elektronicznej GST</p></figcaption></figure>
 
 ## Mapowanie pól
+
+Tabele pokazują, skąd DocBits odczytuje każdą wartość w pliku XML (kolumna XPath). Większość czytelników potrzebuje tylko pierwszej i ostatniej kolumny: pola DocBits i jego uwagi.
 
 ### Pola nagłówka
 
@@ -102,5 +108,5 @@ DocBits wykrywa dokumenty India GST E-Invoice przez dopasowanie elementu główn
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy e-faktur](README.md)
+* [Formaty eDocs, wersje i przewodniki krajowe](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

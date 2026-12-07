@@ -4,10 +4,8 @@ description: Obsługa chińskich dokumentów elektronicznych China Fapiao (FAPIA
 
 # 🇨🇳 China Fapiao
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Chiny](china.md). Udokumentowany adapter używa przestrzeni nazw XML urn:china:tax:fapiao:1.0. Nie zakładaj, że każdy natywny plik OFD, PDF lub eksport z platformy podatkowej jest zgodny z tym kontraktem danych.
+**Zanim oprzesz się na tym formacie.** Udokumentowany adapter używa przestrzeni nazw XML urn:china:tax:fapiao:1.0. Nie zakładaj, że każdy natywny plik OFD, PDF lub eksport z platformy podatkowej jest zgodny z tym kontraktem danych. Przegląd kraju: [Chiny](china.md).
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -26,19 +24,27 @@ Katalog obejmuje Fapiao, E-Fapiao, General VAT Invoice i Special VAT Invoice.
 | 专用发票 | Specjalna faktura VAT (SPECIAL VAT INVOICE) |
 | 电子发票 | E-Fapiao (E-FAPIAO) |
 
-## Status obsługi
+## Gdzie to znaleźć
 
-| Komponent | Status |
-|-----------|--------|
-| Podgląd | ✅ Supported |
-| Ekstrakcja pól | ✅ Supported |
-| Transformacja | ✅ Supported |
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 
 <figure><img src="../../../../../../.gitbook/assets/china-fapiao-preview.png" alt="Podgląd chińskiej ogólnej faktury VAT Fapiao w DocBits"><figcaption><p>Domyślny podgląd DocBits dla chińskiej ogólnej faktury VAT Fapiao (普通发票)</p></figcaption></figure>
 
 ## Mapowanie pól
+
+Tabele pokazują, skąd DocBits odczytuje każdą wartość w pliku XML (kolumna XPath). Większość czytelników potrzebuje tylko pierwszej i ostatniej kolumny: pola DocBits i jego uwagi.
 
 ### Pola nagłówka
 
@@ -89,5 +95,5 @@ Elementem głównym jest `<fapiao>` z przestrzenią nazw `urn:china:tax:fapiao:1
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy e-faktur](README.md)
+* [Formaty eDocs, wersje i przewodniki krajowe](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

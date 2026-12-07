@@ -4,10 +4,8 @@ description: Obsługa dokumentów elektronicznych Ecuador SRI (Factura Electrón
 
 # 🇪🇨 Ecuador SRI
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Ekwador](ecuador.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Sprawdź faktycznie używane mapowanie i typ dokumentu źródłowego.
+**Zanim oprzesz się na tym formacie.** Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Sprawdź faktycznie używane mapowanie i typ dokumentu źródłowego. Przegląd kraju: [Ekwador](ecuador.md).
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -29,19 +27,27 @@ Standard faktury elektronicznej Ecuador SRI jest wydawany pod nadzorem Servicio 
 
 Numer faktury jest złożeniem trzech pól: `estab-ptoEmi-secuencial` (np. `001-001-000000001`). `claveAcceso` to 49-cyfrowy klucz dostępu wydawany przez SRI do uwierzytelniania dokumentów. Ekwador używa **Dolara Amerykańskiego (USD)** jako oficjalnej waluty.
 
-## Status obsługi
+## Gdzie to znaleźć
 
-| Komponent | Status |
-|-----------|--------|
-| Podgląd | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja | ✅ Obsługiwane |
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Podgląd Ecuador SRI Factura w DocBits"><figcaption><p>Domyślny podgląd DocBits dla Factura Electrónica Ecuador SRI (wersja 2.1.0)</p></figcaption></figure>
 
 ## Mapowanie pól
+
+Tabele pokazują, skąd DocBits odczytuje każdą wartość w pliku XML (kolumna XPath). Większość czytelników potrzebuje tylko pierwszej i ostatniej kolumny: pola DocBits i jego uwagi.
 
 ### Pola nagłówka
 
@@ -93,5 +99,5 @@ Elementem głównym jest `<factura>` z `id="comprobante"`. Atrybut `version` okr
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy e-faktur](README.md)
+* [Formaty eDocs, wersje i przewodniki krajowe](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

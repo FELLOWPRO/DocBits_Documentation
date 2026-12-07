@@ -4,10 +4,8 @@ description: Obsługa dokumentów elektronicznych EHF INVOICE 3.0 w DocBits
 
 # 🇳🇴 EHF INVOICE 3.0
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Norwegia](norway.md). Wybierz mapowanie dla rzeczywistego dokumentu biznesowego. Zamówienie ani awizo wysyłki nie są fakturą.
+**Zanim oprzesz się na tym formacie.** Wybierz mapowanie dla rzeczywistego dokumentu biznesowego. Zamówienie ani awizo wysyłki nie są fakturą. Przegląd kraju: [Norwegia](norway.md).
 {% endhint %}
 
 | Właściwość           | Wartość                                           |
@@ -19,13 +17,19 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 
 EHF (Elektronisk Handelsformat) Invoice 3.0 to norweski standard e-fakturowania, utrzymywany przez Agencję ds. Zarządzania Publicznego i e-Administracji (Difi). Wersja 3.0 jest zgodna z Peppol BIS Billing 3.0, dzięki czemu norweskie e-faktury są interoperacyjne w europejskiej sieci Peppol.
 
-## Status obsługi
+## Gdzie to znaleźć
+
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
 
 | Komponent        | Status         |
 | ---------------- | -------------- |
 | Podgląd          | ✅ Obsługiwane |
 | Ekstrakcja pól   | ✅ Obsługiwane |
 | Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 

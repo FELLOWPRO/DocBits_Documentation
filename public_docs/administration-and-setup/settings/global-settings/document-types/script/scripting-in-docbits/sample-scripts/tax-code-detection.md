@@ -4,9 +4,13 @@
 
 根据文档全文内容以及税额/净额，自动确定正确的税码。检测反向征税情形和免税发票，并计算税率以分配相应的税码（例如，19% 对应 S1，7% 对应 S2）。
 
+## 使用前须知
+
+税码 `RC`、`Z0`、`S1`、`S2` 和 `S3` 以及 19% 和 7% 的税率只是示例（这些税率是德国的标准税率和低税率）。请将它们替换为您的 ERP 系统的税码和您所在国家的税率。计算出的税率会四舍五入到整数百分比，因此 18.6% 这样的税率会被视为 19%。
+
 ## 触发条件
 
-文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`
+文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Rule 3: Calculate tax rate from amounts
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # whole percent
+    if tax_rate == 19:   # example: German standard rate
         set_field_value(document_data, "tax_code", "S1")    # Standard rate
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Reduced rate

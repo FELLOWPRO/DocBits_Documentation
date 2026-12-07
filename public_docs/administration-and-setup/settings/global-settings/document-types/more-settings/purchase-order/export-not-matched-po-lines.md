@@ -1,25 +1,23 @@
 # 导出未匹配的采购订单行
 
-## 通过三个采购订单行了解导出范围
+默认情况下，只会导出与文档的某一行匹配的采购订单行。当导出需要包含采购订单的**所有**行时，包括供应商未确认或未开票的行，请开启 **Export Not Matched PO Lines**。该选项不会创建额外的匹配。开启后，未匹配的行也会被发送到 Infor ERP / SAP 导出，因此在启用之前请检查接收流程。
 
-<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-light-20261029.png" alt="通过三个采购订单行了解导出范围"></picture><figcaption><p>通过三个采购订单行了解导出范围</p></figcaption></figure>
+## 在哪里可以找到
 
-本例中，采购订单有三行，只有一行与订单确认单的某一行匹配。关闭“Export Not Matched PO Lines”时，仅导出已匹配行。开启该选项时，还会包含另外两个未匹配行。该设置不会创建新的匹配关系。
+前往 **设置 → 文档处理 → 文档类型**，在文档类型卡片上选择齿轮图标（**更多设置**），打开 **采购订单**部分，然后开启 **导出未匹配的采购订单行**。
 
+<figure><img src="../../../../../../.gitbook/assets/image (39).png" alt="“导出未匹配的采购订单行”设置显示为关闭状态的开关，箭头指向该开关"><figcaption><p><strong>导出未匹配的采购订单行</strong>开关（显示为关闭）。</p></figcaption></figure>
 
-## **在哪里可以找到**
+## 工作原理
 
-前往 **设置 → 常规设置 → 文档类型 → 更多设置 → 采购订单部分 → 导出未匹配的采购订单行**。\
-切换按钮以启用此设置。
+* **禁用时**，只会导出与文档的某一行匹配的采购订单行。
+* **启用时**，会导出所有采购订单行，即使它们未匹配。
 
-<figure><img src="../../../../../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure>
+## 示例
 
-## **工作原理**
+一个采购订单有三行，但供应商发送的订单确认只有一行，您将该行与一条采购订单行匹配。其余两条采购订单行将：
 
-* **禁用时**，系统只会导出与订单确认行匹配的采购订单行。未匹配的采购订单行不会包含在导出内容中。
-* **启用时**，系统会导出所有采购订单行，即使它们未与订单确认行匹配。
-
-例如，如果采购订单有 **三行**，但供应商发送的**订单确认只有一行**，您将该行与一条采购订单行匹配。其余两条未匹配的采购订单行将：
-
-* 如果禁用此设置，**不会包含在导出内容中**。
+* 如果禁用此设置，**不会包含在导出内容中**；
 * 如果启用此设置，**会包含在导出内容中**。
+
+<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-zh-light-20261029.png" alt="通过三个采购订单行了解导出范围"></picture><figcaption><p>三个采购订单行（其中一行已匹配）的导出范围。</p></figcaption></figure>

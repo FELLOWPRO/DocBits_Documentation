@@ -1,12 +1,16 @@
 # 基于条件自动导出
 
+{% hint style="danger" %}
+**风险：**此脚本会在没有人工检查的情况下将文档推向导出。请仅在测试组织中测试后再启用，保持条件严格，并检查最初的实际结果。状态名称 `ready_for_export` 必须存在于您的处理流程中；请参阅 [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update\_document\_status\_with\_doc\_id)。
+{% endhint %}
+
 ## 此脚本的作用是什么？
 
 当满足特定条件时，自动将文档状态设为“ready for export”：供应商是已知/可信的供应商，且发票金额低于阈值。这样可以跳过低风险发票的手动验证。
 
 ## 触发器
 
-文档类型 **INVOICE** 上的 `AFTER_FORMATTING`
+文档类型 **INVOICE** 上的 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 
@@ -21,7 +25,7 @@ except ValueError:
     net_float = 0
 
 # Define trusted suppliers for auto-export
-auto_export_suppliers = ["OFFICEDEPOT", "STAPLES", "AMAZON"]
+auto_export_suppliers = ["SUPPLIER_A", "SUPPLIER_B", "SUPPLIER_C"]  # replace with your approved suppliers, written in capital letters without spaces
 
 # Auto-export for known suppliers with small amounts
 if any(s in supplier for s in auto_export_suppliers) and net_float < 500:

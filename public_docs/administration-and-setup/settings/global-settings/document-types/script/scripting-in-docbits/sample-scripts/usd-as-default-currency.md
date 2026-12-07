@@ -1,37 +1,52 @@
 ---
-description: "用于将 USD 设置为默认货币并检查其是否有效的脚本"
+description: 将 USD 设为默认币种，并检查该币种是否为可接受代码之一的脚本
 ---
 
-# 将 USD 设为默认货币
+# 将 USD 设为默认币种
 
-### 概述
+## 此脚本的作用是什么？
 
-此脚本旨在将 USD（美元）设为应用程序或系统的默认货币，确保所有金额均以 USD 显示和处理，除非另有指定。
+将空的币种字段填为 `USD`，将美元的两种常见长写法转换为代码 `USD`，并且如果最终的值不是可接受的币种代码之一，则将该字段标记为无效。它只更改文档的 `currency` 字段；不会转换任何金额。
 
-### 目标
+## 使用前须知
 
-此脚本的主要目标是自动将货币字段填入 USD，并检查其是否有效。
+列表中的可接受代码（`USD`、`EUR`、`GBP`、`CAD`、`AUD`、`CHF`）只是示例。请将它们替换为您实际处理的币种。
 
-### 脚本实现
+## 触发条件
 
-#### 代码片段
+文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
-```
-// currency = get_field_value(document_data, 'currency', None)
+## 完整脚本
 
+```python
+currency = get_field_value(document_data, "currency", "")
+
+# 1. Normalize
 if not currency:
-    if 'currency' not in fields_dict:
-        new_field = create_new_field('currency','')
-        fields_dict['currency'] = new_field
-        document_json['fields'].append(new_field)
-    set_field_value(document_data, "currency", "USD")
-    
-elif currency == "USD US Dollar" or currency == "U.S. Dollars":
-    set_field_value(document_data, "currency", "USD")
-    
-if currency != "USD" and currency != "EUR" and currency != "GBP" and currency != "CAD" and currency != "AUD" and currency != "CHF":
+    currency = "USD"                       # default for an empty field
+elif currency in ("USD US Dollar", "U.S. Dollars"):
+    currency = "USD"
+
+set_field_value(document_data, "currency", currency)
+
+# 2. Check against the accepted codes
+accepted = ["USD", "EUR", "GBP", "CAD", "AUD", "CHF"]
+if currency not in accepted:
     set_field_as_invalid(document_data, "currency", "Currency is not valid")
 else:
-    set_field_attribute(document_data, "currency", "is_valid", True)
-    set_field_attribute(document_data, "currency", "validation_message","")
+    set_field_as_valid(document_data, "currency", "")
 ```
+
+## 分步说明
+
+1. **读取**文档的**币种**。
+2. **规范化**：空值变为 `USD`，写法“USD US Dollar”和“U.S. Dollars”变为 `USD`。
+3. **写回该值**，并将其保存在变量 `currency` 中，这样下面的检查看到的是最终的值。
+4. **对照**可接受币种列表**检查代码**，如果不在列表中，则显示验证消息。
+
+## 使用的函数
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — 读取字段值
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — 写入字段值
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — 显示验证消息
+- [set\_field\_as\_valid()](../field-functions.md#set\_field\_as\_valid) — 清除验证消息

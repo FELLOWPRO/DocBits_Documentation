@@ -4,9 +4,14 @@
 
 将发票中的供应商编号与查询表中的主数据进行验证。如果找到该供应商，系统会自动填入其名称和付款条款。如果未找到，则会将该字段标记为无效，以便用户更正。
 
+## 使用前须知
+
+* 您的组织中必须存在名为 `supplier` 的查询表，其中包含列 `VENDOR_ID`、`NAME` 和 `PAYMENT_TERMS`。请将脚本中的表名和列名改为与您的主数据一致。
+* 文档类型需要字段 `supplier_id`、`supplier_name` 和 `payment_terms`。
+
 ## 触发条件
 
-文档类型 **INVOICE** 上的 `AFTER_FORMATTING`
+文档类型 **INVOICE** 上的 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 

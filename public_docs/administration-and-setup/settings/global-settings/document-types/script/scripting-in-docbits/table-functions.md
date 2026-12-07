@@ -1,8 +1,12 @@
 # 表格函数
 
-用于读取、写入和处理表格及表格行的函数。
+当脚本需要处理文档的行项目时，请使用这些函数：读取某一列、计算行合计、添加列，或删除不应导出的行。典型场景是检查所有行合计之和是否等于净额。
 
-**来源：** `module/script/helper/document_table_script_functions.py`
+脚本在 **设置 → 文档类型**（**文档处理**组）下创建：在文档类型上选择 **Scripts**；请参阅[启用和管理脚本](../script-activation-and-management.md)。下面使用的变量（`document_data`、`tables_dict`、`org_id`、`user`）会自动提供；请参阅[上下文变量](context-variables.md)。
+
+{% hint style="warning" %}
+**行的计数：**`remove_rows_from_table()` 从 0 开始计数（第一行的索引为 0），而 `remove_all_rows_except_one_from_table()` 从 1 开始计数（第一行是第 1 行）。在依赖脚本之前，请先用测试文档核对行的计数。
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | 要移除的行数 |
 | `start` | `int` | 起始索引（从 0 开始） |
 
-**抛出异常：** 如果 `start` 或 `count` 超出范围，则抛出 `ValueError`
+**抛出异常：** 如果 `start` 或 `count` 超出范围，则抛出 `ValueError`。参数顺序是先 `count`，后 `start`：`remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` 会从第一行开始删除 2 行。
 
 **示例 — 移除表头行或最后一行：**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **副作用：**
 - 将表格保存在 `last_deleted_table` 下
-- 移除 `po_items`、`po_multi_matched`、`po_match_status`
+- 移除 `po_items`、`po_multi_matched`、`po_match_status`，因此之前的采购订单匹配结果会丢失
 
 **示例：**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-恢复先前通过 `delete_tables()` 删除的表格。
+恢复先前通过 `delete_tables()` 删除的表格。它不带其他参数，并且只有在此前已通过 `delete_tables()` 删除表格时才会生效；`delete_tables()` 移除的采购订单匹配结果不属于备份内容。
 
 ```python
 restore_tables(document_data)

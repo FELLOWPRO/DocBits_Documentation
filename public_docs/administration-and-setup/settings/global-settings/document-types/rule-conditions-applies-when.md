@@ -169,7 +169,7 @@ DocBits 掌握的文档自身信息，与提取字段无关：
 2. **其他所有值都按文本比较，并移除首尾空格。** `" EUR "` 等于 `EUR`。
 3. **大小写会影响比较结果**，除非启用了 **Aa**（忽略大小写）。
 4. **空值有特殊规则。** 字段缺失或为空时：
-   * 对 **is empty** 和 **is not**，条件为真；
+   * 对 **is empty** 以及 **is not** 等任何否定比较，条件为真；
    * 对 **is**、**is one of**、**contains**、**starts with**、**ends with**、**matches** 和所有数字比较，条件为假。
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ DocBits 掌握的文档自身信息，与提取字段无关：
 
 ### 查看日志中的条件跟踪 <a id="read-the-condition-trace-in-the-logs"></a>
 
-在规则中启用 **Log execution**。系统随后会将每次评估写入 **Document Types → (document type) → Logs**。打开一个条目，在 **Log details** 下可以查看每一行条件、规则预期的值、文档实际具有的值，以及该条件行是否通过。
+在规则中启用 **Log execution**。系统随后会将每次评估写入 **Document Types → (document type) → Logs**，请参阅[规则执行日志](rule-execution-logs.md)。打开一个条目：**Log Details** 以 JSON 形式显示该记录。在 `conditions` 列表中，每一行条件都有其运算符、字段、规则预期的值、文档实际具有的值，以及该条件行是否通过。
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="包含条件跟踪的日志条目"><figcaption><p>该日志条目说明规则为何被跳过：规则预期值为 <code>abcd</code>，文档中的值为 <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="已跳过的转换规则日志条目的详情，Log Details 中包含条件跟踪"><figcaption><p>该日志条目说明规则为何被跳过：规则预期值为 <code>abcd</code>，文档中的值为 <code>911892112</code></p></figcaption></figure>
 
-可以按 **Rule key**、**Rule ID** 或 **Document** 搜索日志，也可以按规则类型、结果和日期筛选。完成后请再次关闭 **Log execution**——每次评估都会写入一个条目，而规则会在每次保存时运行。
+可以按 **Rule key**、**Rule ID** 或 **Document** 搜索日志，也可以按规则类型、结果和日期筛选。完成后请再次关闭 **Log execution**——每次评估都会写入一个条目（对于按表格行运行的规则，可能每行一个），日志表会不断增长。
 
 ## 常见错误
 

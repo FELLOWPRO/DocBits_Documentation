@@ -125,6 +125,7 @@
   * [Course](end-user-and-partner-section/end-user-section/course/README.md)
     * [Introduction](end-user-and-partner-section/end-user-section/course/introduction.md)
     * [Dashboard](end-user-and-partner-section/end-user-section/course/dashboard.md)
+    * [Advanced Search video course](end-user-and-partner-section/end-user-section/course/advanced-search-video-series.md)
     * [Validated Documents](end-user-and-partner-section/end-user-section/course/validated-documents.md)
     * [AI Table](end-user-and-partner-section/end-user-section/course/ai-table.md)
     * [Master PO Matching with DocBits](end-user-and-partner-section/end-user-section/course/master-po-matching-with-docbits.md)

@@ -3,12 +3,9 @@ name: English Publication Source
 on:
   pull_request:
     branches: [main]
+    # Pull requests start this check only when they touch its test file
+    # (Daniel, 2026-12-07: PR checks run only for added or changed tests).
     paths:
-      - "readme/**"
-      - "public_docs/**"
-      - ".gitbook.yaml"
-      - "gitbook-docs.yaml"
-      - ".github/scripts/english_source_contract.py"
       - ".github/scripts/test_english_source_contract.py"
       - ".github/workflows/english-publication-source.yml"
   workflow_dispatch:

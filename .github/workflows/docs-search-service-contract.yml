@@ -3,8 +3,9 @@ name: Docs Search Service Contract
 on:
   pull_request:
     branches: [main]
+    # Pull requests start this check only when they touch its test files
+    # (Daniel, 2026-12-07: PR checks run only for added or changed tests).
     paths:
-      - ".github/scripts/docs_search_sync.py"
       - ".github/scripts/test_docs_search_sync*.py"
       - ".github/workflows/docs-search-service-contract.yml"
   workflow_dispatch:

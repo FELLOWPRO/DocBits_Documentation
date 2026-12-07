@@ -2,7 +2,7 @@
 
 Auf dieser Seite ändern Sie Daten oder Rechte eines Benutzers, schalten ein Konto ab, wenn jemand ausscheidet, oder entfernen einen Benutzer endgültig. Sie benötigen Administratorrechte. Öffnen Sie **Einstellungen → Organisation & Zugriff → Benutzer**.
 
-<figure><img src="../../../../../.gitbook/assets/s50-user_settings_menu_overview-de.png" alt="Deutsche Benutzerübersicht mit Suche und Benutzer hinzufügen. Personenbezogene Tabellenwerte sind ausgeblendet."><figcaption><p>Einstellungen → Organisation & Zugriff → Benutzer. Klicken Sie auf eine Zeile, um den Benutzer zu öffnen, oder verwenden Sie das Menü Aktionen der Zeile.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-de.png" alt="Benutzerliste mit geöffnetem Zeilenmenü Aktionen, das Bearbeiten und Löschen anbietet"><figcaption><p>Einstellungen → Organisation &#x26; Zugang → Benutzer. Klicken Sie auf eine Zeile, um den Benutzer zu öffnen, oder verwenden Sie das Menü Aktionen der Zeile mit Bearbeiten und Löschen.</p></figcaption></figure>
 
 ## Einen Benutzer bearbeiten
 
@@ -28,6 +28,8 @@ Eine Rollenänderung wirkt sich darauf aus, was der Benutzer in den Einstellunge
 ## Die Detailseite des Benutzers
 
 Ein Klick auf eine Zeile öffnet die Detailseite. Sie zeigt den Namen, ein Kennzeichen **Aktiv** oder **Inaktiv**, die E-Mail-Adresse und die letzte Anmeldung und bietet die Schaltflächen **Set-Password-Mail erneut senden**, **Bearbeiten** und **Benutzer löschen**. Darunter zeigen Karten die Kontoinformationen (Erstellungsdatum, Firma, Rolle, ob der Benutzer Admin oder System Admin ist), die Gruppen und Unterorganisationen, denen der Benutzer angehört, und die letzte Aktivität (letzte Anmeldung, wer das Konto zuletzt bearbeitet hat, Anmeldeverlauf).
+
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-de.png" alt="Detailseite eines Benutzers mit den Schaltflächen Set-Password-Mail erneut senden, Bearbeiten und Benutzer löschen sowie den Karten Kontoinformationen, Zugang &#x26; Mitgliedschaft und Letzte Aktivität; Name, E-Mail-Adresse und IP-Adresse sind Platzhalter"><figcaption><p>Die Detailseite eines Benutzers. Name, E-Mail-Adresse und IP-Adresse sind Platzhalter.</p></figcaption></figure>
 
 **Set-Password-Mail erneut senden** verschickt nach einer Bestätigung einen neuen Link. Der Link ist 24 Stunden gültig; ein früherer Link bleibt gültig. DocBits erlaubt eine E-Mail pro Benutzer und Minute und sendet sie nicht für deaktivierte Konten.
 

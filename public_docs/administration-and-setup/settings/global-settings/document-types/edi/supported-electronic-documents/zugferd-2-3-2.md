@@ -4,10 +4,8 @@ description: Suporte para documento eletrônico ZUGFERD 2.3.2 no DocBits
 
 # 🇩🇪 ZUGFERD 2.3.2
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Alemanha](germany.md). A sintaxe, a versão da publicação e o perfil são escolhas diferentes. Não deduza uma edição Factur-X a partir do marcador partilhado 1p0.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo: [Alemanha](germany.md). A sintaxe, a versão da publicação e o perfil são escolhas diferentes; uma entrada do catálogo, por si só, não comprova que todos os arquivos ou perfis sejam processados.
 {% endhint %}
 
 | Propriedade | Valor |
@@ -20,20 +18,13 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O ZUGFeRD 2.3.2, lançado em novembro de 2024, é equivalente ao Factur-X 1.0.07.2. Esta versão de manutenção inclui correções nas regras Schematron, listas de códigos atualizadas e validações de regras de negócio refinadas.
 
-## Estado do suporte
+## Configuração
 
-| Componente | Estado |
-| --- | --- |
-| Pré-visualização | ✅ Suportado |
-| Extração de campos | ✅ Suportado |
-| Transformação | ✅ Suportado |
-
-## Pré-visualização padrão
-
-<figure><img src="../../../../../../.gitbook/assets/zugferd-preview.png" alt="Pré-visualização da fatura ZUGFeRD 2.3.2 no DocBits"><figcaption><p>Pré-visualização padrão do DocBits para uma fatura ZUGFeRD 2.3.2 da Alemanha</p></figcaption></figure>
+O DocBits fornece entradas de Preview, Field Extraction e Transformation para o ZUGFeRD 2.3.2 em **Configurações → Processamento de documentos → Tipos de documentos → Fatura → E-Doc**. Consulte [Configuração do ZUGFeRD](../zugferd/configuration.md) para saber como revisá-las ou alterá-las. Essas entradas confirmam a configuração disponível, não o processamento bem-sucedido de todos os arquivos ou perfis. Teste faturas e notas de crédito representativas, os campos obrigatórios e a exportação para o ERP antes do uso produtivo.
 
 ## Relacionados
 
-* [Configuração do ZUGFeRD](../zugferd/)
-* [Mapeamento de campos do ZUGFeRD](../zugferd/README.md)
+* [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
+* [Mapeamento de campos do ZUGFeRD 2.3.2](../zugferd/README.md)
+* [Configuração do ZUGFeRD](../zugferd/configuration.md)
 * [Documentos eletrônicos suportados](./)

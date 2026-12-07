@@ -4,10 +4,8 @@ description: Suporte para documentos eletrônicos VIETNAM E-INVOICE no DocBits
 
 # 🇻🇳 VIETNAM E-INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Vietname](vietnam.md). A designação não indica uma edição. Verifique o espaço de nomes e o esquema de origem, em vez de pressupor que todas as exportações da plataforma fiscal têm a mesma estrutura.
+As e-faturas vietnamitas vêm de diferentes provedores de faturamento e plataformas fiscais, e a sua estrutura XML pode variar. A designação não indica uma versão; por isso, verifique o espaço de nomes e o esquema do arquivo que você recebe. Para as verificações de configuração, consulte o guia do país: [Vietnã](vietnam.md).
 {% endhint %}
 
 | Propriedade          | Valor                                                 |
@@ -15,9 +13,9 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **País / Região**    | Vietnã                                                |
 | **Tipos de documento** | Fatura                                              |
 | **Formato**          | XML                                                   |
-| **Padrão**           | Vietnamese E-Invoice (General Department of Taxation) |
+| **Padrão**           | Vietnamese E-Invoice (Decree 123/2020, Circular 78/2021) |
 
-O Vietnam E-Invoice é o padrão de faturamento eletrônico exigido pelo General Department of Taxation, conforme o Decreto 123/2020 e a Circular 78/2021. Todas as empresas do Vietnã devem usar faturas eletrônicas, que são transmitidas ao sistema da autoridade tributária e validadas por ele. Cada fatura inclui um código de verificação exclusivo.
+O Vietnam E-Invoice é o padrão de faturamento eletrônico exigido pelo General Department of Taxation, conforme o Decreto 123/2020 e a Circular 78/2021. As empresas do Vietnã emitem e-faturas que são transmitidas ao sistema da autoridade tributária e validadas por ele, e cada fatura traz um código de verificação exclusivo. Use esta entrada para e-faturas XML recebidas de fornecedores vietnamitas. O DocBits lê os dados da fatura a partir do arquivo XML.
 
 ## Status de suporte
 
@@ -34,3 +32,4 @@ O Vietnam E-Invoice é o padrão de faturamento eletrônico exigido pelo General
 ## Veja também
 
 * [Documentos eletrônicos suportados](./)
+* [Guia do país Vietnã](vietnam.md)

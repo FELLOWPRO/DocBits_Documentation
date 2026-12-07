@@ -1,8 +1,18 @@
-# Mapeamento de campos XRechnung 3.0 CII
+# Mapeamento de campos CII do XRechnung
 
 ## Visão geral
 
-Este documento descreve o fluxo completo de mapeamento de campos do formato XRechnung 3.0 CII (Cross-Industry Invoice).
+Esta página descreve o fluxo de mapeamento de campos do XRechnung na sintaxe CII (Cross Industry Invoice): do XML CII para os campos do DocBits e dos campos do DocBits para a exportação de fatura de fornecedor da Infor (o BOD `SyncSupplierInvoice`, uma mensagem de negócio padrão da Infor). O mapeamento é idêntico para todas as versões abaixo; apenas a URN de classificação difere.
+
+| Versão do XRechnung | URN de classificação |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+Os nomes na seção 2 (por exemplo, `supplier_vat`) são os nomes dos campos de extração; os nomes na seção 3 (por exemplo, `VENDOR_ID`) pertencem à exportação. São conjuntos de nomes diferentes para as duas etapas.
 
 ## 1. Estrutura XML CII
 
@@ -10,12 +20,10 @@ O XRechnung CII utiliza o formato UN/CEFACT Cross-Industry Invoice com os seguin
 
 | Prefixo | Espaço de nomes | Finalidade |
 | :--- | :--- | :--- |
-| `rsm` | `urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100` | Root container |
+| `rsm` | `urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100` | Contêiner raiz |
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | Entidades de negócio |
-| `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Qualified types |
-| `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Unqualified types |
-
-**Classification URN**: `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0`
+| `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | Tipos qualificados |
+| `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | Tipos não qualificados |
 
 ## 2. XML CII → Extração de campos do DocBits
 

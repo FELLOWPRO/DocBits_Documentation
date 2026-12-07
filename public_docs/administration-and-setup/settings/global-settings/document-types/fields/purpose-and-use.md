@@ -1,41 +1,22 @@
-# Propósito e Uso
+# Propósito e uso
 
-## A configuração adequada dos campos no DocBits é fundamental para garantir que os dados possam ser capturados, processados e armazenados corretamente.&#x20;
+As **Configurações de campos** controlam, por tipo de documento, como cada campo é tratado durante o processamento e a validação: se deve ser preenchido, se os usuários podem vê-lo ou editá-lo, se uma pessoa precisa confirmá-lo e qual a confiança que o reconhecimento deve ter para que um valor seja aceito sem aviso.
 
-<figure><img src="../../../../../.gitbook/assets/docbits_train_model_action.png" alt="Docbits Train Model Action"><figcaption></figcaption></figure>
+Abra a página em **Configurações → Processamento de documentos → Tipos de documentos** e selecione **Campos** no cartão do tipo de documento.
 
-**Aqui estão algumas razões pelas quais isso é importante:**
+<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pt.png" alt="Página de configurações de campos do tipo de documento Fatura"><figcaption><p>Configurações de campos do tipo de documento Fatura: uma linha por campo.</p></figcaption></figure>
 
-**Integridade dos Dados:**
+## Quando alterar as configurações de campos
 
-* A configuração adequada dos campos garante que os dados inseridos no sistema estejam corretos e atendam aos padrões exigidos.&#x20;
-* Isso ajuda a evitar erros e imprecisões que poderiam levar a análises ou decisões incorretas.
+* Um valor está regularmente ausente ou errado e os usuários não podem concluir um documento sem ele: marque o campo como **Obrigatório**.
+* Um valor deve sempre ser verificado por uma pessoa, por exemplo um montante que será pago: use **Forçar validação**.
+* Um valor é exibido apenas para informação ou é preenchido por um script: use **Somente leitura** ou **Escondido**.
+* Campos demais são sinalizados com aviso de baixa confiança ou baixa correspondência, ou campos de menos: ajuste os limites de **OCR** e **PONTUAÇÃO DE CORRESPONDÊNCIA**.
 
+## O que ter em mente
 
+* Uma alteração vale apenas para o tipo de documento selecionado. Os outros tipos de documentos mantêm as suas próprias configurações.
+* As alterações nas linhas de campos são aplicadas quando você clica em **Salvar configurações**. **Restaurar padrões**, **Criar campo** e **Criar novo grupo** agem imediatamente.
+* Configurações como **Obrigatório** e **Forçar validação** mudam o que os usuários precisam fazer antes que um documento possa ser validado. Verifique alguns documentos reais após cada alteração, de preferência antes em uma organização de teste.
 
-**Consistência dos Dados:**
-
-* Uma configuração de campo consistente garante que os dados sejam capturados de maneira uniforme, facilitando a comparação e a análise.&#x20;
-* Por exemplo, se um campo para entradas de data estiver configurado incorretamente para permitir diferentes formatos de data, isso pode levar a confusão e inconsistências.
-
-
-
-**Validação de Dados:**
-
-* A configuração dos campos permite que regras de validação sejam definidas para garantir que apenas dados válidos possam ser inseridos. Isso ajuda a detectar erros precocemente e a melhorar a qualidade dos dados.
-
-
-
-**Eficiência no processamento de dados:**
-
-* A configuração precisa dos campos permite um processamento de dados eficiente, pois os sistemas são mais capazes de entender e processar os dados. Isso melhora a eficiência na extração, transformação e carregamento de dados (ETL).
-
-
-
-**Segurança dos dados:**
-
-* A configuração adequada dos campos também pode ajudar a garantir a segurança dos dados, por exemplo, criptografando ou mascarando informações confidenciais.
-
-
-
-No geral, a configuração precisa dos campos no DocBits é essencial para garantir a qualidade, consistência, integridade e segurança dos dados. Ela ajuda as organizações a tomar decisões informadas ao acessar dados confiáveis e precisos.
+Os detalhes de cada coluna estão descritos em [Campos](README.md) e [Configurar as propriedades dos campos](configuring-field-properties-1.md).

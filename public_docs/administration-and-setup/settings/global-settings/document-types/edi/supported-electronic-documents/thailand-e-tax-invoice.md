@@ -4,10 +4,10 @@ description: Suporte para documentos eletrônicos THAILAND E-TAX INVOICE no DocB
 
 # 🇹🇭 THAILAND E-TAX INVOICE
 
-<!-- edocs-country-scope -->
+Use esta página quando fornecedores tailandeses enviarem faturas e-Tax. O DocBits lê o XML estruturado, que também pode estar incorporado em um arquivo PDF/A-3, e o utiliza para a visualização e para os campos da fatura.
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Tailândia](thailand.md). A designação não indica uma edição. Confirme a estrutura XML de origem; a verificação de assinaturas e a entrega à plataforma fiscal exigem verificações separadas.
+O DocBits lê os dados XML. A verificação da assinatura digital e a entrega ao Revenue Department não fazem parte da leitura do arquivo e exigem verificações separadas. Guarde o XML original ou o PDF com o XML incorporado.
 {% endhint %}
 
 | Propriedade          | Valor                                          |
@@ -19,13 +19,13 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O Thailand e-Tax Invoice é o padrão de fatura fiscal e recibo eletrônicos regulamentado pelo Revenue Department. Usa um formato híbrido semelhante ao ZUGFeRD, incorporando dados XML estruturados em um documento PDF/A-3. O sistema exige assinatura digital com um certificado emitido por uma autoridade certificadora (CA) tailandesa.
 
-## Status de suporte
+## Como o DocBits trata este formato
 
-| Componente          | Status       |
-| ------------------- | ------------ |
-| Visualização        | ✅ Suportado |
-| Extração de campos  | ✅ Suportado |
-| Transformação       | ✅ Suportado |
+O DocBits tem uma entrada de formato própria para este padrão (designação exata: `THAILAND E-TAX INVOICE`). Para faturas, estão disponíveis classificação, transformação, visualização e caminhos de extração. O [guia da Tailândia](thailand.md) lista os componentes de configuração exatos. Você pode verificar ou substituir o mapeamento em **Configurações → Processamento de documentos → Tipos de documentos → E-Doc**; as configurações da sua organização têm prioridade sobre os padrões.
+
+## Limites
+
+* Notas de crédito: a lista de regras não tem uma entrada separada de nota de crédito para este formato. Uma transformação pode classificar uma nota de crédito por meio do mapeamento de fatura; por isso, teste uma nota de crédito representativa antes de depender disso.
 
 ## Visualização padrão
 
@@ -34,3 +34,4 @@ O Thailand e-Tax Invoice é o padrão de fatura fiscal e recibo eletrônicos reg
 ## Veja também
 
 * [Documentos eletrônicos suportados](./)
+* [Guia da Tailândia](thailand.md)

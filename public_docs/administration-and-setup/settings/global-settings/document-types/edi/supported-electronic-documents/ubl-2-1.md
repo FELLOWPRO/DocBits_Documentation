@@ -4,10 +4,10 @@ description: Suporte para documentos eletrônicos UBL 2.1 no DocBits
 
 # UBL 2.1
 
-<!-- edocs-country-scope -->
+Use esta página para arquivos UBL 2.1 genéricos que não pertencem a um padrão específico de um país. O DocBits lê o XML UBL e o utiliza para a visualização e para os campos do documento.
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Internacional](international.md). Os mapeamentos de faturas, encomendas, respostas e expedições são distintos. O processamento de ficheiros, por si só, não disponibiliza um ponto de acesso Peppol nem conectividade com parceiros comerciais.
+O UBL 2.1 é uma sintaxe, não um perfil nacional. Se o seu arquivo trouxer um identificador de perfil nacional ou Peppol, use a entrada correspondente, como [Peppol BIS 3.0](peppol-bis-3-0.md), [OIOUBL 2.1](oioubl-2-1.md) ou [SI-UBL 2.0](si-ubl-2-0.md). Ler um arquivo não conecta você à rede Peppol; um ponto de acesso é uma conexão separada.
 {% endhint %}
 
 | Propriedade          | Valor                                                    |
@@ -19,13 +19,19 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O UBL 2.1 (Universal Business Language) é o padrão aberto da OASIS para documentos comerciais. Serve de base para muitos padrões nacionais de faturamento eletrônico, incluindo Peppol BIS, XRechnung (variante UBL), OIOUBL e SI-UBL. O DocBits processa faturas UBL 2.1 genéricas que não correspondem a nenhum padrão específico de um país.
 
-## Status de suporte
+Existem as seguintes entradas para o UBL 2.1:
 
-| Componente          | Status       |
-| ------------------- | ------------ |
-| Visualização        | ✅ Suportado |
-| Extração de campos  | ✅ Suportado |
-| Transformação       | ✅ Suportado |
+| Designação exata do formato | Tipo de documento                 |
+| --------------------------- | --------------------------------- |
+| `UBL 2.1`                   | Fatura                            |
+| `UBL 2.1 CREDITNOTE`        | Nota de crédito                   |
+| `UBL 2.1 ORDER`             | Pedido de compra                  |
+| `UBL 2.1 ORDER RESPONSE`    | Resposta ao pedido                |
+| `UBL 2.1 DESPATCH ADVICE`   | Aviso de expedição (guia de remessa) |
+
+## Como o DocBits trata este formato
+
+O DocBits tem uma entrada de formato própria para este padrão (designação exata: `UBL 2.1`). Existem entradas separadas para cada tipo de documento UBL (veja a tabela acima). O [guia Internacional](international.md) lista os componentes de configuração exatos. Você pode verificar ou substituir o mapeamento em **Configurações → Processamento de documentos → Tipos de documentos → E-Doc**; as configurações da sua organização têm prioridade sobre os padrões.
 
 ## Visualização padrão
 
@@ -34,3 +40,4 @@ O UBL 2.1 (Universal Business Language) é o padrão aberto da OASIS para docume
 ## Veja também
 
 * [Documentos eletrônicos suportados](./)
+* [Guia Internacional](international.md)

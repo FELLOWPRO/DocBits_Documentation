@@ -1,78 +1,61 @@
 # Configuração do ZUGFeRD
 
 {% embed url="https://youtu.be/AxrHNEmmXtg" %}
-Tutorial de e-fatura do DocBits: processar XRechnung / ZUGFeRD (Factur-X), validar dados e automatizar workflows
+Tutorial de e-fatura do DocBits: processar XRechnung / ZUGFeRD (Factur-X), validar dados e automatizar fluxos de trabalho
 {% endembed %}
 
-## **Versões compatíveis do ZUGFeRD**
+As faturas ZUGFeRD funcionam de imediato: a configuração padrão está sempre ativa. Altere-a somente se os arquivos dos seus fornecedores trouxerem valores em locais que o padrão não lê ou se você precisar de um campo adicional na tela de validação. Esta página explica onde alterar as três etapas de configuração de um formato ZUGFeRD e como colocar uma alteração em produção com segurança. Para a lista de campos que o DocBits lê por padrão, veja a [visão geral do ZUGFeRD](README.md).
 
-O DocBits oferece suporte a todas as principais versões do ZUGFeRD, incluindo:
+## Versões suportadas
 
-* **1.0**
-* **2.0**
-* **2.1** (em conformidade com FACTUR-X 1.0.05)
-* **2.2**
-* **2.3** (em conformidade com FACTUR-X 1.07.2)
-* **2.3.2**
+O DocBits suporta as versões 1.0, 2.0, 2.1, 2.2, 2.3, 2.3.2, 2.4 e 2.5 do ZUGFeRD (CII e UBL), cada uma com as suas próprias entradas de E-Doc. Veja a [tabela de versões](README.md#versões-suportadas-do-zugferd) e o [guia da Alemanha](../supported-electronic-documents/germany.md) para detalhes.
 
-#### Ativação e modificação do padrão
+## Abrir a configuração
 
-O padrão ZUGFeRD está sempre ativo por padrão, mas você pode modificá-lo se necessário.
+1. Acesse **Configurações → Processamento de documentos → Tipos de documentos → Fatura**.
+2. Clique em **E-Doc**. A lista mostra todos os formatos de documentos eletrônicos disponíveis, agrupados por país.
+3. Abra a versão do ZUGFeRD que você quer alterar. Cada versão tem as três etapas **Transformation**, **Preview** e **Extraction Paths**.
 
-### **Passos para modificar as configurações do ZUGFeRD:**
+## Qual etapa devo alterar?
 
-1. Acesse **Settings → Document Processing → Document Types → Invoice**.
-2. Clique em **E-Doc**.\\
-3. Uma lista de todos os e-docs disponíveis será exibida.
-4. Localize a versão do **ZUGFeRD** que você deseja modificar.\\
+| Etapa | O que faz | Altere quando |
+| --- | --- | --- |
+| **Transformation** | Lê o XML dentro do PDF e salva os valores em uma estrutura XML nova e mais simples. | Um valor está em um local que o padrão não lê, ou você quer derivar um valor. |
+| **Preview** | Produz uma visualização legível do documento. | Somente para o **Factur-X**. Os documentos ZUGFeRD usam o PDF original como visualização. |
+| **Extraction Paths** | Preenche os campos do DocBits na tela de validação, por exemplo a tabela da fatura. | Você quer outro valor XML em um campo do DocBits existente ou que um novo campo seja preenchido. |
 
-## **Configuração de transformação e de caminhos XML:**
+## Alterar uma etapa com segurança
 
-Nas **configurações de transformação**, você pode definir o caminho para localizar informações específicas no arquivo XML e salvá-las em uma nova estrutura, o que facilita o acesso aos dados.\
-<mark style="color:red;">**Observação**</mark>: se você usar essa funcionalidade, deverá usar os caminhos XML recém-criados, e não os caminhos XML originais, em **Preview** e **Extraction Path**.
+As três etapas seguem o mesmo padrão. Um rascunho nunca afeta documentos em produção até que você o ative.
 
-### **Passos para modificar o arquivo de transformação:**
+1. Abra a etapa (**Transformation**, **Preview** ou **Extraction Paths**).
+2. Crie um novo rascunho com o **ícone de lápis** e selecione o rascunho.
+3. Crie um novo campo ou modifique um existente (veja as observações específicas de cada etapa abaixo).
+4. Clique em **Salvar**. Salvar armazena apenas um rascunho.
+5. Teste o rascunho com o painel de teste do **Preview** e um documento representativo enviado.
+6. Ative o rascunho com a **marca de verificação**.
 
-1. Abra **Transformation**.
-2. Crie um novo rascunho clicando no **ícone de lápis**.
-3. Selecione o rascunho recém-criado.
-4. Crie um novo campo ou modifique um existente.
-5. Defina o caminho desejado para a extração de dados.
-6. Clique em **Save**.
+{% hint style="warning" %}
+Após a ativação, a nova versão é usada para todos os futuros documentos ZUGFeRD deste formato na sua organização. Teste antes com uma fatura e uma nota de crédito representativas.
+{% endhint %}
 
-### Observações importantes:
+### Transformation
 
-* O **arquivo de preview** é usado somente para **FACTUR-X** e não para **ZUGFeRD**. O ZUGFeRD usará o **PDF** original.
+Na transformação, você define o caminho que localiza um valor no arquivo XML e o salva em uma nova estrutura, o que facilita o acesso posterior aos dados.
 
-## Configuração do Preview PDF
+Se você adicionar ou renomear valores aqui, deverá usar os **caminhos XML recém-criados**, e não os originais, no **Preview** e nos **Extraction Paths**.
 
-A **configuração do Preview PDF** é usada para gerar uma versão do documento legível pelo usuário. Você pode personalizá-la com HTML de acordo com suas necessidades.
+### Preview
 
-### **Passos para modificar o arquivo de preview:**
+O preview é usado somente para o **Factur-X** e não para o ZUGFeRD; o ZUGFeRD usa o PDF original. Para o Factur-X, ele gera uma versão legível do documento que você pode personalizar com HTML. Se você alterou a Transformation, referencie os novos caminhos XML no layout do preview.
 
-1. Abra **Preview**.
-2. Crie um novo rascunho clicando no **ícone de lápis**.
-3. Selecione o rascunho recém-criado.
-4. Crie um novo campo ou modifique um existente.
-5. Defina o caminho desejado para a extração de dados.
-6. Clique em **Save**.
+### Extraction Paths
 
-## Configuração dos Extraction Paths
+Os Extraction Paths preenchem a tela de validação, como a tabela da fatura ou os campos configurados no layout da fatura.
 
-A **configuração dos Extraction Paths** é usada para extrair dados e preencher campos na **tela de validação**, como a tabela de itens da fatura ou os campos configurados no layout da fatura.
-
-### **Passos para modificar os** **Extraction Paths**:
-
-1. Abra **Extraction Paths**.
-2. Crie um novo rascunho clicando no **ícone de lápis**.
-3. Selecione o rascunho recém-criado.
-4. Crie um novo campo ou modifique um existente.
-5. O lado esquerdo representa o **ID do campo do DocBits**, que pode ser encontrado em **Settings → Document Processing → Document Types → Invoice → Fields**.\\
-6. O lado direito representa o **caminho para o campo** criado na Transformation.
-7. Clique em **Save**.
-
-Seguindo esses passos, você garante a extração e a validação precisas de dados em faturas ZUGFeRD.
+* O lado esquerdo é o **ID do campo do DocBits**. Você encontra os IDs em **Configurações → Processamento de documentos → Tipos de documentos → Fatura → Campos**.
+* O lado direito é o **caminho para o valor** criado na Transformation.
 
 ## Regras efetivas e ativação
 
-As regras específicas da organização têm prioridade sobre as predefinições do formato eDoc detetado. Verifique a TRANSFORMATION ativa e verifique qual o nó que fornece invoice_type no XML transformado; o caminho depende do formato. Save guarda um rascunho; utilize a marca de verificação para o ativar após os testes. Uma Preview renderizada não comprova o tipo de documento guardado. Consulte o [guia de resolução de problemas de classificação](../credit-note-recognized-as-invoice.md) para obter informações sobre os códigos 381/261, os scripts posteriores e as precauções de reprocessamento.
+As regras específicas da organização têm prioridade sobre os padrões do formato eDoc detectado. Verifique a Transformation ativa e qual nó fornece `invoice_type` no XML transformado; o caminho depende do formato. Um Preview renderizado não comprova o tipo de documento armazenado. Veja o [guia de resolução de problemas de classificação](../credit-note-recognized-as-invoice.md) para os códigos 381/261, scripts posteriores e salvaguardas de reprocessamento.

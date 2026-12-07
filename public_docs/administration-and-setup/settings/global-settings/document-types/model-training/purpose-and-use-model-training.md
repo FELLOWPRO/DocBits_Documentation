@@ -1,35 +1,20 @@
-# Objetivo e Uso: Treinamento do Modelo
+# Objetivo e uso: treinamento de modelo
 
-O treinamento regular do modelo é fundamental para garantir que um sistema de processamento de documentos continue funcionando de forma eficaz e precisa à medida que os formatos e o conteúdo dos documentos mudam.
+O treinamento de modelo melhora a forma como o DocBits reconhece os seus documentos. Você fornece documentos PDF de exemplo de um tipo de documento, inicia o treinamento e o DocBits usa-os para decidir, nos novos documentos, a que tipo de documento e origem pertencem.
 
-**Aqui estão alguns motivos principais para o treinamento regular do modelo:**
+## Quando treinar
 
+* Novos fornecedores ou layouts são classificados com o tipo de documento errado.
+* Você adicionou um tipo de documento e quer que o DocBits o reconheça automaticamente.
+* Muitos documentos de um tipo de documento precisam de correção manual do tipo.
 
+Nem toda alteração exige treinamento. Valores de campo em falta ou errados são tratados pelas [configurações de campos](../fields/README.md), pelos [scripts](../script/README.md) ou pela configuração de tabelas e de extração, não pelo treinamento de modelo.
 
-**Adaptação a novos formatos:**
+## O que muda e a que prestar atenção
 
-* Os documentos são frequentemente criados em formatos diferentes, seja PDF, Word, Excel ou outros.
-* Novas versões desses formatos podem ter recursos adicionais ou mudanças na formatação que o sistema de processamento pode não reconhecer, a menos que seja atualizado adequadamente.
-* Ao treinar o modelo regularmente, o sistema pode se adaptar a esses novos formatos para garantir um processamento tranquilo.
+* O DocBits também treina novamente de hora em hora, inclusive a partir de documentos exportados e corrigidos manualmente. Clicar em **Treinar modelo** apenas faz uma alteração entrar em vigor mais cedo.
+* O treinamento altera o modelo de toda a sua organização, não só de um tipo de documento, e aplica-se apenas a documentos novos. Os documentos já classificados não são alterados. Não há reversão nem histórico de versões do modelo.
+* Após o treinamento, os novos documentos são classificados com o modelo atualizado. Verifique depois alguns documentos dos seus principais tipos de documentos, porque um modelo alterado também pode mudar a forma como outros documentos são reconhecidos.
+* Num ambiente de cliente, faça e teste as alterações numa organização de teste antes de treinar em produção.
 
-**Adaptação a conteúdos em mudança:**
-
-* O conteúdo dos documentos pode mudar com o tempo, seja devido a atualizações nos processos de negócios, mudanças nas políticas ou novos padrões do setor.
-* O treinamento regular permite que o sistema de processamento se adapte a essas mudanças e continue a fornecer resultados precisos.
-
-**Otimização da precisão:**
-
-* Ao treinar o modelo com novos dados, algoritmos e modelos podem ser continuamente aprimorados para aumentar a precisão do processamento de documentos.
-* Isso é especialmente importante em áreas onde a precisão e a confiabilidade são críticas, como o processamento de documentos financeiros ou registros médicos.
-
-**Tratamento de exceções:**
-
-* O treinamento regular do modelo permite que o sistema identifique e trate melhor as exceções e condições de contorno.
-* Isso pode ajudar a reduzir erros e melhorar o desempenho geral do sistema.
-
-**Garantia de conformidade:**
-
-* Em setores com requisitos de conformidade rigorosos, é importante que o sistema de processamento de documentos esteja sempre atualizado para atender aos requisitos legais.
-* O treinamento e a atualização regulares do modelo podem ajudar a garantir que o sistema esteja em conformidade com os padrões atuais.
-
-No geral, o treinamento regular do modelo é um componente essencial para a eficácia e confiabilidade de um sistema de processamento de documentos. Ele permite que o sistema se adapte continuamente aos requisitos em mudança e forneça resultados precisos, o que, por sua vez, melhora a eficiência e a produtividade.
+Próximos passos: [Importar documentos de exemplo](import-data-model-training.md), [Gerenciar dados de treinamento](manage-training-data.md), [Testando o modelo](testing-the-model.md).

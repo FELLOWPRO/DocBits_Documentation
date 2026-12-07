@@ -4,10 +4,8 @@ description: Suporte para documentos eletrônicos URUGUAY E-NOTA CREDITO no DocB
 
 # 🇺🇾 URUGUAY E-NOTA CREDITO
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Uruguai](uruguay.md). As entradas de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Confirme a versão CFE e o mapeamento efetivo de fatura ou nota de crédito.
+Use esta entrada para notas de crédito emitidas no sistema CFE do Uruguai. Para a lista completa de formatos, versões e a verificação da configuração do Uruguai, consulte o guia do país: [Uruguai](uruguay.md).
 {% endhint %}
 
 | Propriedade          | Valor                              |
@@ -17,20 +15,18 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Formato**          | XML                                |
 | **Padrão**           | e-Nota de Crédito (CFE tipo 112)   |
 
-A Uruguay e-Nota de Crédito é o tipo de documento de nota de crédito eletrônica dentro do sistema CFE, identificado pelo código de tipo 112. É usada para ajustar ou cancelar e-Facturas emitidas anteriormente e deve fazer referência ao documento original.
+A Uruguay e-Nota de Crédito é a nota de crédito eletrônica dentro do sistema CFE, identificada pelo código de tipo 112. É usada para ajustar ou cancelar e-Facturas emitidas anteriormente e deve fazer referência ao documento original.
 
-## Status de suporte
+## O que o DocBits faz com ele
 
-| Componente          | Status       |
-| ------------------- | ------------ |
-| Visualização        | ✅ Suportado |
-| Extração de campos  | ✅ Suportado |
-| Transformação       | ✅ Suportado |
+O DocBits reconhece o documento como nota de crédito (classificação dedicada). A extração de campos, a transformação e a visualização usam os caminhos compartilhados de fatura; não há um conjunto separado de nota de crédito para esta designação. Antes de depender disso, verifique com um arquivo representativo se o mapeamento efetivo de fatura ou nota de crédito na sua organização produz os valores corretos (montantes, impostos, referência à e-Factura original). A entrada relacionada [URUGUAY CFE](uruguay-cfe.md) cobre a própria fatura.
 
 ## Visualização padrão
 
-<figure><img src="../../../../../../.gitbook/assets/uruguay-e-nota-credito-preview.png" alt="Visualização de documento Uruguay E-Nota Credito no DocBits"><figcaption><p>Visualização padrão do DocBits para um documento Uruguay E-Nota Credito</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/uruguay-e-nota-credito-preview.png" alt="Visualização da e-Nota de Crédito do Uruguai (nota de crédito) no DocBits"><figcaption><p>Visualização padrão do DocBits para uma e-Nota de Crédito do Uruguai</p></figcaption></figure>
 
 ## Veja também
 
+* [Guia do Uruguai](uruguay.md)
+* [URUGUAY CFE](uruguay-cfe.md)
 * [Documentos eletrônicos suportados](./)

@@ -4,10 +4,8 @@ description: Suporte para documento eletrônico ZATCA SIMPLIFIED no DocBits
 
 # 🇸🇦 ZATCA SIMPLIFIED
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Arábia Saudita](saudi-arabia.md). Estas designações descrevem processos e variantes de fatura diferentes. Analisar um ficheiro não comprova a assinatura, a aprovação fiscal nem a comunicação através da ZATCA.
+A ZATCA é a autoridade fiscal da Arábia Saudita (Zakat, Tax and Customs Authority). O DocBits lê, pré-visualiza e mapeia arquivos XML UBL 2.1 da ZATCA. Não assina faturas, não as submete a autorização (clearance) na ZATCA nem as comunica à ZATCA; essas etapas permanecem no sistema do emitente. Para as quatro designações ZATCA e a verificação da configuração, consulte o guia do país: [Arábia Saudita](saudi-arabia.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -17,7 +15,7 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Formato** | XML UBL 2.1 |
 | **Padrão** | Fatura fiscal simplificada ZATCA |
 
-A fatura fiscal simplificada ZATCA é utilizada em transações B2C na Arábia Saudita em que o valor total (incluindo IVA) não excede 1.000 SAR. Ao contrário das faturas fiscais padrão, as faturas simplificadas não exigem a identificação do comprador, mas devem incluir um código QR com as informações do vendedor codificadas em TLV, o valor do IVA e o carimbo de data/hora.
+A fatura fiscal simplificada ZATCA é utilizada em transações B2C na Arábia Saudita em que o valor total (incluindo IVA) não excede 1.000 SAR. Ao contrário das faturas fiscais padrão, as faturas simplificadas não exigem a identificação do comprador, mas devem incluir um código QR com as informações do vendedor codificadas em TLV, o valor do IVA e o carimbo de data/hora. As faturas simplificadas são comunicadas à ZATCA após a emissão, no prazo de 24 horas; as faturas padrão passam por autorização antes de serem compartilhadas (veja [ZATCA TAX INVOICE](zatca-tax-invoice.md)).
 
 ## Estado do suporte
 
@@ -33,4 +31,7 @@ A fatura fiscal simplificada ZATCA é utilizada em transações B2C na Arábia S
 
 ## Relacionados
 
+* [ZATCA TAX INVOICE](zatca-tax-invoice.md)
+* [ZATCA REPORTING](zatca-reporting.md)
+* [Guia da Arábia Saudita](saudi-arabia.md)
 * [Documentos eletrônicos suportados](./)

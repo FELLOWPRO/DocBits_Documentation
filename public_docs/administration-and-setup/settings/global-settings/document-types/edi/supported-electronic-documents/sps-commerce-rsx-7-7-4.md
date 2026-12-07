@@ -4,10 +4,10 @@ description: Suporte para documentos eletrônicos SPS COMMERCE RSX 7.7.4 no DocB
 
 # SPS COMMERCE RSX 7.7.4
 
-<!-- edocs-country-scope -->
+Use esta página quando parceiros comerciais enviarem transações de varejo como arquivos SPS Commerce RSX (Retail Standard XML). O DocBits lê o XML e o utiliza para a visualização e para os campos do documento.
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Internacional](international.md). Os mapeamentos de faturas, encomendas, respostas e expedições são distintos. O processamento de ficheiros, por si só, não disponibiliza um ponto de acesso Peppol nem conectividade com parceiros comerciais.
+O SPS Commerce RSX é um formato XML de varejo, não um formato Peppol. O processamento de arquivos, por si só, não oferece conectividade com parceiros comerciais.
 {% endhint %}
 
 | Propriedade | Valor |
@@ -17,16 +17,13 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Formato** | XML |
 | **Padrão** | SPS Commerce RSX 7.7.4 (Retail Standard XML) |
 
-O SPS Commerce RSX (Retail Standard XML) 7.7.4 é um padrão de tradução de EDI para XML usado na cadeia de suprimentos do varejo. Ele fornece representações em XML de transações EDI comuns, incluindo faturas (810), pedidos de compra (850) e avisos antecipados de expedição (856). A SPS Commerce é uma das principais provedoras de EDI, conectando varejistas e fornecedores.
+O SPS Commerce RSX (Retail Standard XML) 7.7.4 é um padrão de tradução de EDI para XML usado na cadeia de suprimentos do varejo. Ele fornece representações em XML de transações EDI comuns, incluindo faturas (810), pedidos de compra (850) e avisos antecipados de expedição (856).
 
-## Status de suporte
+## Como o DocBits trata este formato
 
-| Componente | Status |
-|-----------|--------|
-| Visualização | ✅ Suportado |
-| Extração de campos | ✅ Suportado |
-| Transformação | ✅ Suportado |
+O DocBits tem uma entrada de formato própria para este padrão (designação exata: `SPS COMMERCE RSX 7.7.4`). Fatura, pedido de compra, aviso antecipado de expedição, confirmação de pedido de compra e alteração de pedido de compra têm, cada um, a sua própria entrada de regra com classificação, transformação, visualização e caminhos de extração. O [guia Internacional](international.md) lista os componentes de configuração exatos. Você pode verificar ou substituir o mapeamento em **Configurações → Processamento de documentos → Tipos de documentos → E-Doc**; as configurações da sua organização têm prioridade sobre os padrões.
 
 ## Veja também
 
-- [Documentos eletrônicos suportados](./)
+* [Documentos eletrônicos suportados](./)
+* [Guia Internacional](international.md)

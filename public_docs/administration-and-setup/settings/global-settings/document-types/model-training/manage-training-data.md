@@ -1,36 +1,20 @@
 # Gerenciar dados de treinamento
 
-## Gerencie os dados de treinamento existentes, incluindo a adição, edição ou remoção de registros.
+A lista de treinamento na página [Treinamento de modelo](README.md) mostra, pelo nome do arquivo, os documentos de exemplo que foram importados para o tipo de documento. Os exemplos de treinamento que o DocBits coleta automaticamente dos documentos processados não são listados aqui; são apenas contados em **Exportado** e **Company Σ**. Você pode adicionar documentos e removê-los novamente.
 
+## Adicionar documentos
 
+Use **Importar** para adicionar documentos PDF, veja [Importar documentos de exemplo para o treinamento do modelo](import-data-model-training.md). Um documento que já está na lista não pode ser adicionado duas vezes.
 
-**Para gerenciar efetivamente os dados de treinamento, você pode seguir estas etapas:**
+## Remover documentos
 
-**Adicionando novos registros:**
+1. Abra **Configurações → Processamento de documentos → Tipos de documentos** e selecione **Treinamento de modelo** no cartão do tipo de documento.
+2. Na linha do documento, abra o menu de três pontos em **Ações** e escolha **Excluir**.
 
-* Colete novos documentos para servirem como dados de treinamento para seu modelo.
-* Certifique-se de que esses documentos sejam uma amostra representativa dos diferentes tipos de dados que o modelo foi projetado para processar.
-* Carregue os novos registros para o seu repositório de dados de treinamento.
+Remova os documentos que não são representativos, que pertencem a outro tipo de documento ou que foram importados por engano. **Excluir** entra em vigor imediatamente, não pede confirmação e não pode ser desfeito.
 
-**Editando registros existentes:**
+Não é possível editar um documento de treinamento, os seus rótulos ou os seus metadados. Para corrigir uma amostra, exclua-a e importe o arquivo corrigido.
 
-* Revise regularmente seus dados de treinamento existentes e atualize-os conforme necessário. Isso pode incluir a edição de metadados de documentos, a adição de rótulos adicionais ou a remoção de registros errôneos ou não representativos.
+## Depois das alterações
 
-**Removendo registros:**
-
-* Identifique registros desatualizados, imprecisos ou que não são mais relevantes e remova-os do seu conjunto de dados de treinamento.
-* Certifique-se de ter um processo claro para decidir quais registros remover e documente esse processo.
-
-**Versionamento de dados de treinamento:**
-
-* Implemente um sistema de controle de versão para seus dados de treinamento para acompanhar as mudanças e manter um histórico claro das alterações no conjunto de dados. Isso permite restaurar versões anteriores dos dados de treinamento quando necessário e acompanhar as mudanças.
-
-**Segurança dos dados de treinamento:**
-
-* Garanta que seus dados de treinamento estejam adequadamente protegidos, especialmente se contiverem informações confidenciais ou sensíveis. Implemente controles de acesso para garantir que apenas usuários autorizados possam acessar os dados de treinamento e criptografe os dados durante a transferência e o armazenamento.
-
-**Documentação e acompanhamento:**
-
-* Documente todas as alterações em seus dados de treinamento, incluindo a adição, edição e remoção de conjuntos de dados. Isso permite que você acompanhe o histórico de seus dados de treinamento e garanta que tenha dados atuais e relevantes para treinar seu modelo.
-
-Ao gerenciar e atualizar regularmente seus dados de treinamento, você pode garantir que seu modelo seja treinado com dados atuais e representativos e alcance o desempenho ideal.
+Clique novamente em **Treinar modelo** para que o modelo use a lista alterada e verifique o resultado com [Testar classificação](testing-the-model.md).

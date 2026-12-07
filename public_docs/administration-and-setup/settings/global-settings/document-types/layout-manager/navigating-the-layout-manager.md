@@ -16,6 +16,9 @@ The header of the builder shows the name of the layout with a pencil icon to ren
 
 Choose another **Document Type** or **Layout type** to switch to a layout of that type. If your organisation has exactly one layout of the target type, it opens. If it has several, DocBits asks you to choose one (**Choose a layout**). If it has none yet, you are asked whether to create it: **Copy default** copies the system default layout, **Create empty** starts with an empty layout. The new layout is named after the document type and the layout type. Unsaved changes are checked first, see [Save and Apply Changes](save-and-apply-changes.md).
 
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207.png" alt="Choose a layout dialog for Invoice Approval listing the existing layouts with their last edit dates"><figcaption><p>The <strong>Choose a layout</strong> dialog appears when several layouts of the target type exist.</p></figcaption></figure>
+
+
 ## Work with the three panel tabs
 
 The panel on the left has three tabs: **Structure**, **Fields** and **Elements**. The builder opens on **Fields**.

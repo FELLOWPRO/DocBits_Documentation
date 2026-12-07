@@ -4,7 +4,7 @@
 
 Open **Settings → Document Processing → Document Types**, select **Fields** on the card of the document type, and use **Search by Name** to find a field, for example `invoice_id` (shown as **Invoice number**). Click **Save Settings** after every change.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_choose_column_type.png" alt="Field settings with separate Force validation, OCR and Match Score columns."><figcaption><p>Force Validation, OCR and Match Score are separate columns in the field row.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207.png" alt="Field row of invoice_id with the separate columns Force Validation, OCR and Match Score"><figcaption><p>Force Validation, OCR and Match Score are separate columns in the field row.</p></figcaption></figure>
 
 ## Force Validation
 

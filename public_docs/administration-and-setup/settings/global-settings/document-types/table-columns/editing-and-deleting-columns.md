@@ -28,6 +28,8 @@ There are two ways:
 * Click the title in the list, change the text in the *Update title* popup and press Enter.
 * Click the translate icon in the *Actions* column to open the *Update translation key* dialog. It shows the *Column name* (read-only), the *Title* and the *Translation Key* (read-only, with an **Auto-Generate** button), and the buttons **Back** and **Update**. A confirmation message appears after **Update**.
 
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207.png" alt="Update translation key dialog for the column ITEM_NUMBER with Column name, Title and Translation Key and the buttons Back and Update"><figcaption><p>The <strong>Update translation key</strong> dialog.</p></figcaption></figure>
+
 The info icon next to it shows which label is currently in effect and where it comes from. Only the label changes; the technical *Column name* stays the same, so scripts, export mappings and trained rules keep working.
 
 ## Changing the type or the table
@@ -40,6 +42,9 @@ The delete action is only offered for columns your organization created. Default
 
 1. Open the three-dot menu in the *Actions* column and choose **Delete**. The entry is missing for default columns.
 2. The column is deleted immediately. There is no confirmation dialog, so check the row before you click.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207.png" alt="Table columns list with the three-dot menu of a row open, showing the entry Delete"><figcaption><p>The three-dot menu of a column offers <strong>Delete</strong>.</p></figcaption></figure>
+
 
 What happens:
 

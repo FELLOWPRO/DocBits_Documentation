@@ -4,7 +4,7 @@ Table columns define which columns the line-item table of a document type has: w
 
 **Where:** Settings → Document Processing → Document Types → card of the document type → **Tables** link (the page is titled *Table columns*). Only administrators can open it. This page configures the columns of the line-item table, not the columns of the dashboard.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-en-20261104.png" alt="The Table columns list of a document type with the Use AI dropdown of a column"><figcaption><p>The Table columns list. The Use AI dropdown of a column offers Default, Yes and No.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207.png" alt="The Table columns list of the Invoice document type with the Use AI dropdown of a column open, offering Default, Yes and No"><figcaption><p>The Table columns list. The Use AI dropdown of a column offers Default, Yes and No.</p></figcaption></figure>
 
 ## What you see
 

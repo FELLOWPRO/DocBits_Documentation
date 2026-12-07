@@ -19,6 +19,12 @@ Add a field when a document type needs a value that DocBits does not extract by 
 | **Barcode** and **Barcode Pattern** | For the type **Barcode**: the barcode type and the pattern to read. The pattern is required. |
 | **Enable charges element** | Optional. Maps the field to a costing element so the amount is passed on as a charge. When ticked, **Please select costing mapping** is required. See [New Fields with Charges](new-fields-with-charges.md). |
 
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207.png" alt="Document field details dialog with the Select field type list open: Amount, String, Date, Number, Boolean, Currency, Dropdown, LOV, Barcode, User Dropdown and Group Dropdown"><figcaption><p>The list of field types.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-dropdown-20261207.png" alt="Document field details dialog with the type Dropdown and the additional Select List of Values field"><figcaption><p>The type <strong>Dropdown</strong> adds <strong>Select List of Values</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207.png" alt="Document field details dialog with the type Barcode and the additional fields Barcode and Barcode Pattern"><figcaption><p>The type <strong>Barcode</strong> adds <strong>Barcode</strong> and <strong>Barcode Pattern</strong>.</p></figcaption></figure>
+
 The types **User dropdown** and **Group dropdown** are stored as text fields that offer users or user groups for selection.
 
 4. Click **Save**. The field is created immediately and appears in its group; you do not need **Save Settings** for the creation itself. **Back** closes the dialog without creating the field. If the field cannot be created, the dialog reports that the field name already exists; check the name rules above.

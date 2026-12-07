@@ -2,7 +2,7 @@
 
 Open **Settings → Document Processing → Document Types** and select **Fields** on the card of the document type. The images show Invoice fields in the English interface; technical identifiers such as `invoice_id` remain unchanged. A change applies to this document type only.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview.png" alt="English field settings for required, read-only, hidden and force-validation properties."><figcaption><p>English field settings for required, read-only, hidden and force-validation properties.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207.png" alt="Field Settings of the Invoice document type with the columns Required, Read Only, Hidden, Force Validation, Counts As Correction, Use AI, OCR and Match Score"><figcaption><p>The field settings: Required, Read Only, Hidden, Force Validation and the other controls are columns of the field row.</p></figcaption></figure>
 
 ## Find a field and change its properties
 
@@ -10,7 +10,7 @@ Open **Settings → Document Processing → Document Types** and select **Fields
 2. Find the field row. For example, **Invoice number** has the technical name `invoice_id`.
 3. Adjust the controls in that row, then select **Save Settings**. The same save button is available above and below the table.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered.png" alt="Field settings filtered by invoice_id, with OCR and Match Score visible."><figcaption><p>Field settings filtered by invoice_id, with OCR and Match Score visible.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207.png" alt="Field Settings filtered by invoice_id: only the Invoice number row is left, with Use AI, OCR and Match Score visible"><figcaption><p>Field settings filtered by invoice_id, with OCR and Match Score visible.</p></figcaption></figure>
 
 | Control | What to use it for |
 | --- | --- |

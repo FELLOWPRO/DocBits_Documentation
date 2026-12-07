@@ -4,7 +4,7 @@
 
 Open the page under **Settings → Document Processing → Document Types** and select **Fields** on the card of the document type.
 
-<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="Field Settings page of the Invoice document type with the recognition sliders at the top and the Invoice details field group below"><figcaption><p>Field Settings of the Invoice document type: recognition sliders at the top, one row per field below.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207.png" alt="Field Settings page of the Invoice document type with the recognition sliders at the top and the Invoice details field group with one row per field below"><figcaption><p>Field Settings of the Invoice document type: recognition sliders at the top, one row per field below.</p></figcaption></figure>
 
 ## When to change field settings
 

@@ -13,7 +13,7 @@ Add a column when a value has to be captured per line item that the default colu
 1. Open **Settings → Document Processing → Document Types**, then click the **Tables** link in the footer of the document type's card. The page is titled *Table columns* and is available to administrators only.
 2. Click **Add new table column**.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Add new table column dialog with Title, Is column required, Select column type and Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207.png" alt="Add new table column dialog with Title, Is column required, Select column type and Select Table and the buttons Cancel and Proceed"><figcaption><p>Add new table column</p></figcaption></figure>
 
 3. Fill in the dialog:
 

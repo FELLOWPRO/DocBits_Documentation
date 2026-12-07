@@ -47,7 +47,7 @@ If a document does not meet the defined quality level, DocBits provides three op
 
     You can also switch versions if you are not getting the results you expect or while you are investigating OCR quality. Hover over the help icon next to **AI OCR Version** to see a short explanation in the app.
 
-    <figure><img src="../../../.gitbook/assets/ocr_settings_2.png" alt="General OCR settings with the AI OCR Version dropdown listing versions 1.2, 2.0 and 2.1"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/ocr-version-nexus.png" alt="General OCR settings with the AI OCR Version dropdown open, listing 1_2, 2_0, 2_1, Nexus and Nexus Classic"><figcaption><p>General OCR settings with the AI OCR Version dropdown open, listing 1_2, 2_0, 2_1, Nexus and Nexus Classic</p></figcaption></figure>
 
 ## OCR Settings for Tables
 

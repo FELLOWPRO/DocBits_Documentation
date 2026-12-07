@@ -30,7 +30,15 @@ El umbral mostrado es un ejemplo; compruebe los resultados de extracción con do
 
 * **Utilice E-Text si está disponible**: si esta opción está activada y el documento contiene texto electrónico incrustado, DocBits utiliza ese texto en lugar de realizar OCR. Compruebe que el texto incrustado y los campos extraídos contienen los datos esperados; la disponibilidad de texto electrónico no garantiza una mayor precisión en todos los documentos.
 * **Utilizar DESKEW si está disponible**: corrige la inclinación de los documentos escaneados. Compruebe su efecto en el reconocimiento con documentos representativos.
-* **Versión AI OCR**: permite seleccionar una versión del motor OCR basado en IA. Puede resultar útil revisar esta selección si no está logrando los resultados deseados o si está investigando problemas de rendimiento o precisión. Compare los resultados antes de cambiar la versión utilizada en su proceso.
+*   **Versión AI OCR**\
+    Define qué versión del reconocimiento de texto con IA de DocBits lee sus documentos. Además de las versiones numeradas (**1\_2**, **2\_0**, **2\_1**), puede elegir **Nexus** o **Nexus Classic**.
+
+    * **Nexus** es la nueva versión de OCR. Lee el texto tal como está impreso. Un número de documento como `D-64372` se reconoce como un único elemento.
+    * **Nexus Classic** lee los mismos documentos, pero trata los signos de puntuación, como los guiones, como elementos independientes, de modo que `D-64372` pasa a ser `D - 64372`.
+
+    **¿Cuál debo elegir?** Utilice **Nexus** para las configuraciones nuevas. Si ya tiene reglas de extracción creadas con una versión anterior de OCR, seleccione **Nexus Classic**. Así, sus reglas existentes siguen funcionando exactamente como antes y no tiene que volver a crearlas.
+
+    También puede cambiar de versión si no obtiene los resultados esperados o mientras investiga la calidad del OCR. Pase el cursor por el icono de ayuda situado junto a **Versión AI OCR** para ver una breve explicación en la aplicación.
 
 <figure><img src="../../../.gitbook/assets/ocr-general-current-es.png" alt="Configuración general del OCR: opciones de E-Text y DESKEW y versión del motor OCR. Los estados mostrados son ejemplos de configuración."><figcaption><p>Configuración general del OCR: opciones de E-Text y DESKEW y versión del motor OCR. Los estados mostrados son ejemplos de configuración.</p></figcaption></figure>
 

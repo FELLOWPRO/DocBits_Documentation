@@ -7,7 +7,7 @@ description: DocBits 中的 KSEF 电子文档支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [波兰](countries/poland.md). FA2 与 FA3 使用不同的结构。请确认原始架构并测试适当的映射；解析文件不会将发票提交到 KSeF。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [波兰](poland.md). FA2 与 FA3 使用不同的结构。请确认原始架构并测试适当的映射；解析文件不会将发票提交到 KSeF。
 {% endhint %}
 
 | 属性                 | 值                                       |
@@ -34,5 +34,5 @@ KSeF 是由波兰财政部运营的波兰国家电子发票系统。该系统将
 ## 相关内容
 
 * [支持的电子文档](./)
-* [KSeF FA2](ksef-fa2.md)
-* [KSeF FA3](ksef-fa3.md)
+* [KSeF FA2](ksef.md)
+* [KSeF FA3](ksef.md)

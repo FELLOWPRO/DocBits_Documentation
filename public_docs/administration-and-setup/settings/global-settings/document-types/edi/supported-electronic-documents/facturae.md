@@ -7,7 +7,7 @@ description: DocBits 对 FACTURAE 电子文档的支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [西班牙](countries/spain.md). 请检查命名空间和架构版本。从已签名的 XML 文件中提取数据，本身不会验证其签名，也不能证明已被 FACe 接受。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [西班牙](spain.md). 请检查命名空间和架构版本。从已签名的 XML 文件中提取数据，本身不会验证其签名，也不能证明已被 FACe 接受。
 {% endhint %}
 
 | 属性 | 值 |
@@ -34,6 +34,6 @@ Facturae 是西班牙的电子发票标准，通过 FACe 门户（Punto General 
 ## 相关内容
 
 * [支持的电子文档](./)
-* [Facturae 3.2](facturae-3-2.md)
-* [Facturae 3.2.1](facturae-3-2-1.md)
-* [Facturae 3.2.2](facturae-3-2-2.md)
+* [Facturae 3.2](facturae.md)
+* [Facturae 3.2.1](facturae.md)
+* [Facturae 3.2.2](facturae.md)

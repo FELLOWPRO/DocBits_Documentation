@@ -7,7 +7,7 @@ description: DocBits 支持的秘鲁 CPE 电子文档
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [秘鲁](countries/peru.md). 请选择实际的 UBL 版本和文档结构。成功处理文件不代表已被 SUNAT 接受。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [秘鲁](peru.md). 请选择实际的 UBL 版本和文档结构。成功处理文件不代表已被 SUNAT 接受。
 {% endhint %}
 
 | 属性                 | 值                                   |
@@ -34,5 +34,5 @@ CPE（Comprobante de Pago Electrónico）是秘鲁的电子支付凭证标准，
 ## 相关内容
 
 * [支持的电子文档](./)
-* [秘鲁 CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [秘鲁 CPE UBL 2.1](peru-cpe-ubl-2-1.md)
+* [秘鲁 CPE UBL 2.0](peru-cpe.md)
+* [秘鲁 CPE UBL 2.1](peru-cpe.md)

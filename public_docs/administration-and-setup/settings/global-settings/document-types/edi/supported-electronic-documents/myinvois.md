@@ -7,7 +7,7 @@ description: "DocBits 对 MYINVOIS 电子文档的支持"
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [马来西亚](countries/malaysia.md). 已检查的提取路径基于 XML。国家平台也接受 JSON，但这并不能证明此 DocBits 映射支持 JSON 导入。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [马来西亚](malaysia.md). 已检查的提取路径基于 XML。国家平台也接受 JSON，但这并不能证明此 DocBits 映射支持 JSON 导入。
 {% endhint %}
 
 | 属性                 | 值                                                   |

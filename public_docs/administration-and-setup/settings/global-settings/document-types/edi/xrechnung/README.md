@@ -10,11 +10,11 @@ DocBits 全面支持 XRechnung，可提取结构化数据并将其无缝导出�
 
 DocBits 支持以下 XRechnung CII 版本：
 
-* [XRechnung 1.2](xrechnung-1-2.md)
-* [XRechnung 2.1](xrechnung-2-1.md)
+* [XRechnung 1.2](xrechnung-3-0.md)
+* [XRechnung 2.1](xrechnung-3-0.md)
 * [XRechnung 3.0](xrechnung-3-0.md)
-* [XRechnung 3.0.1](xrechnung-3-0-1.md)
-* [XRechnung 3.0.2](xrechnung-3-0-2.md)
+* [XRechnung 3.0.1](xrechnung-3-0.md)
+* [XRechnung 3.0.2](xrechnung-3-0.md)
 
 ## 数据流
 

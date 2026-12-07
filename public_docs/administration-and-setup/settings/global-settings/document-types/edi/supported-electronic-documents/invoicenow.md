@@ -7,7 +7,7 @@ description: DocBits 对 INVOICENOW 电子文档的支持情况
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [新加坡](countries/singapore.md). 请检查新加坡业务规范标识。国家业务规范与通用 Peppol BIS 可以共用 UBL 语法，但业务规则未必完全相同。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [新加坡](singapore.md). 请检查新加坡业务规范标识。国家业务规范与通用 Peppol BIS 可以共用 UBL 语法，但业务规则未必完全相同。
 {% endhint %}
 
 | 属性                 | 值                     |
@@ -34,5 +34,5 @@ InvoiceNow 是新加坡基于 Peppol 网络构建的国家级电子发票计划�
 ## 相关内容
 
 * [支持的电子文档](./)
-* [InvoiceNow SG](invoicenow-sg.md)
+* [InvoiceNow SG](invoicenow.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)

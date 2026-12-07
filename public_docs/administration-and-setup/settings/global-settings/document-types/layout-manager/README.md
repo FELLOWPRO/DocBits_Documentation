@@ -30,11 +30,11 @@
 
 #### 相关页面
 
-* [Purpose and Use](purpose-and-use.md)
+* [Purpose and Use](README.md)
 * [Navigating the Layout Builder](navigating-the-layout-manager.md)
 * [Configuring Field Properties](configuring-field-properties.md)
 * [Using the Template Preview](using-the-template-preview.md)
 * [Save and Apply Changes](save-and-apply-changes.md)
 * [Layout Selection Rules](layout-selection-rules.md)
-* [Best practices](best-practices.md)
+* [Best practices](README.md)
 * [Troubleshooting](troubleshooting.md)

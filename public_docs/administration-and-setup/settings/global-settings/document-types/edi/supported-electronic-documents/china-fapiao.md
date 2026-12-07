@@ -8,7 +8,7 @@ description: >-
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [中国](countries/china.md). 文档所述的适配器使用 XML 命名空间 urn:china:tax:fapiao:1.0。不要假定所有原生 OFD、PDF 或税务平台导出文件都遵循这一数据约定。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [中国](china.md). 文档所述的适配器使用 XML 命名空间 urn:china:tax:fapiao:1.0。不要假定所有原生 OFD、PDF 或税务平台导出文件都遵循这一数据约定。
 {% endhint %}
 
 | 属性             | 值                                                               |

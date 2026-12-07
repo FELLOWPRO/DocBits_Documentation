@@ -96,7 +96,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 
 ## 设置助手：更多操作和页面说明
 
-[设置助手](../../administration-and-setup/settings/global-settings/company-information/settings-assistant/README.md)，包括主动的邮件/FTP 健康警告，已在 VESTA 中发布。NOVA 在该现有体验中增加了操作和上下文信息：
+[设置助手](../../administration-and-setup/settings/settings-assistant/README.md)，包括主动的邮件/FTP 健康警告，已在 VESTA 中发布。NOVA 在该现有体验中增加了操作和上下文信息：
 
 * **从健康通知执行连接操作。** 打开受影响的连接，查看可用操作并在助手中确认。健康通知也可以被忽略。基本的按通道警告卡片及其错误/重试信息已在 VESTA 中存在。
 * **可见的停用历史。** 在有记录的情况下，已禁用的导入会显示其关闭时间和操作人。
@@ -137,7 +137,7 @@ NOVA 将之前在 VESTA 中作为测试版提供的所有功能纳入常规功�
 * **签名电子邮件支持。** 包含发票的不透明签名 S/MIME 消息可被解包而非跳过。
 * **电子邮件配置历史和状态。** 导入设置显示最后保存或激活配置的人员。入站邮件开关反映存储的激活状态，包括新保存的配置。
 
-请参阅 [FTP 导入](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) 和 [测试 FTP 导入连接](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md)。
+请参阅 [FTP 导入](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) 和 [测试 FTP 导入连接](../../administration-and-setup/settings/document-processing/import/README.md)。
 
 ## 文档处理与提取
 

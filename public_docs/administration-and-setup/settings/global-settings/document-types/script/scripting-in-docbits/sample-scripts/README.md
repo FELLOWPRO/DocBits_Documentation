@@ -33,6 +33,6 @@
 
 - [计算费用总额](calculating-total-charges-script-for-docbits-1.md) — 汇总运费和包装费金额
 - [删除空行](delete-lines-with-empty-quantity-and-amount.md) — 删除数量或金额为零的行
-- [导出证书编号](formatting-export-certificate-reference-numbers-script-for-docbits.md) — 在参考编号前补零
-- [扩展发票编号](generating-extended-invoice-numbers-script-for-docbits-1.md) — 拼接发票 ID 和采购订单编号
+- [导出证书编号](more-examples.md) — 在参考编号前补零
+- [扩展发票编号](more-examples.md) — 拼接发票 ID 和采购订单编号
 - [USD 默认货币](usd-as-default-currency.md) — 将 USD 设为默认货币

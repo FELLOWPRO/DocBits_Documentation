@@ -7,7 +7,7 @@ description: "DocBits 对菲律宾 EIS 电子文档的支持"
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [菲律宾](countries/philippines.md). 该名称未指明发布版本。在依赖通用 EIS 名称之前，请检查数据载荷架构和适用的文档类型。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [菲律宾](philippines.md). 该名称未指明发布版本。在依赖通用 EIS 名称之前，请检查数据载荷架构和适用的文档类型。
 {% endhint %}
 
 | 属性                 | 值                                      |

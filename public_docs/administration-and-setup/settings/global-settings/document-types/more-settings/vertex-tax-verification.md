@@ -44,7 +44,7 @@ Vertex 税务验证会将供应商在发票上收取的税额与 Vertex 对相�
 
 验证屏幕上向用户显示的字段是按文档类型设计的。
 
-1. 打开**设置** → **全局设置** → **文档类型**，选择文档类型，然后点击**更多设置**。
+1. 打开**设置** → **文档处理** → **文档类型**，选择文档类型，然后点击齿轮图标（**更多设置**）。
 2. 打开 **Vertex 税务验证**卡片，然后点击**设计 Vertex 税务验证**。
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification.png" alt="文档类型设置中的 Vertex 税务验证卡片"><figcaption><p>Vertex 税务验证卡片。</p></figcaption></figure>

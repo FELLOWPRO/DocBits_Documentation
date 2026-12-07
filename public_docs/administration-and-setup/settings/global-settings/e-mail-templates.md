@@ -34,7 +34,7 @@
 
 ## **发送测试电子邮件**
 
-在编辑器中点击 **Send Test**，输入 **Receiver Email** 地址，然后点击 **Send**。DocBits 会发送模板预览，以便您在保存前检查布局并确认动态字段能正确解析。
+在编辑器中点击 **Send Test**，输入 **Receiver Email** 地址，然后点击 **Send**。DocBits 会发送模板预览，以便您在将其发送给收件人之前检查布局并确认动态字段能正确解析。
 
 <figure><img src="../../../.gitbook/assets/test_email_configuration_dialog-zh.png" alt="Send Test 对话框"><figcaption><p>Send Test 对话框</p></figcaption></figure>
 

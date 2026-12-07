@@ -8,9 +8,9 @@
 
 ## 表格
 
-前往 **Settings → E-Documents → E-Invoice Validation**。**Rules and policy**选项卡首先显示 **Validation for each document type**表格。
+前往**设置 → 文档处理 → 电子文档 → 电子发票验证**。**Rules and policy**选项卡首先显示 **Validation for each document type**表格。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-zh-20261104.png" alt="按文档类型设置验证与阻止处理。已隐藏自定义名称。Dev 示例。"><figcaption><p>按文档类型设置验证与阻止处理。已隐藏自定义名称。Dev 示例。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-zh-20261104.png" alt="按文档类型设置验证与阻止处理"><figcaption><p>带有 Enabled 和 Blocking 开关的表格。</p></figcaption></figure>
 
 | 开关         | 功能                                                                                                                                                                                                         |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -22,7 +22,7 @@
 ## 更改设置
 
 1. 选择要更改的开关。
-2. DocBits 会显示 **Confirm validation change**，其中包含文档类型和更改内容，例如 _报价：已启用 → 开启_。
+2. DocBits 会显示 **Confirm validation change**，其中包含文档类型和更改内容，例如 _发票：Blocking → 开启_。
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-zh.png" alt="确认设置更改。本次截图后已取消更改。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。"><figcaption><p>确认设置更改。本次截图后已取消更改。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
 

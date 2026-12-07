@@ -1,29 +1,32 @@
 # 测试模型
 
-## 使用独立测试单据评估模型
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-zh-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-zh-light-20261029.png" alt="测试示意图：上传一份独立的测试文档并读取结果"></picture><figcaption><p>使用独立测试单据评估模型</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-05-modelltest-zh-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-05-modelltest-zh-light-20261029.png" alt="使用独立测试单据评估模型"></picture><figcaption><p>使用独立测试单据评估模型</p></figcaption></figure>
+**Test classification** 检查 DocBits 为文档分配了哪种文档类型和来源。每次训练之后使用它，查看模型是否正确识别您的文档。
 
-训练数据与测试单据承担不同任务。请为独立测试单据设定预期的单据类型和字段值，并与模型预测进行比较。记录模型版本、样本、偏差和技术错误。针对问题改进后，使用相同的评估方法重新测试。图中数值仅为示例，并非准确率测量结果。
+请使用**未**用于训练的文档进行测试，否则结果无法说明新文档的情况。
 
+## 运行测试
 
-使用未参与训练的代表性文档测试模型。为每个文档准备预期答案：文档类型；如需评估数据提取，还应准备各字段的正确值。
+1. 打开 **Settings → Document Processing → Document Types**，在要测试的文档类型的卡片上选择 **Model Training**。
+2. 点击 **Test classification**。
+3. 将一份 PDF 拖入对话框，或使用上传字段选择它。
+4. 等待结果。
 
-## 执行测试
+<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-zh.png" alt="Train Model 页面：训练文档列表上方有 Import、Train model 和 Test classification 按钮"><figcaption><p>Test classification 按钮位于 Train model 旁边。</p></figcaption></figure>
 
-1. 打开待评估文档类型的模型训练页面。
-2. 如果当前版本提供分类测试功能，选择该功能。
-3. 选择测试样本，使用可用选项启动评估。
-4. 等待测试完成，记录结果和错误。技术故障或未完成的测试不代表分类正确。
+## 读取结果
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-zh.png" alt="中文模型训练页面；所示版本将导入按钮误译为“进口”，此处指导入训练数据。未执行导入或训练。"><figcaption><p>中文模型训练页面；所示版本将导入按钮误译为“进口”，此处指导入训练数据。未执行导入或训练。</p></figcaption></figure>
+| 结果 | 含义 |
+| --- | --- |
+| **Status** | 如果找到的文档类型与您所测试的文档类型相同，则为 **Success**，否则为 **Failed**。 |
+| **Doc Type** 和 **Doc Type Score** | DocBits 找到的文档类型及其置信度（百分比）。仅在 **Success** 时显示。 |
+| **Doc Locale** 和 **Doc Locale Score** | DocBits 找到的来源（国家或语言）及其置信度（百分比）。仅在 **Success** 时显示。 |
 
-## 解读结果
+对于 **Failed**，DocBits 只显示徽章，不显示找到了哪种文档类型，也不显示任何分数。测试使用的是您组织当前的分类，包括其分类规则，而不仅是训练过的模型。
 
-将预测结果与预期答案进行比较，并按类型和格式分析错误。如果计算准确率、精确率、召回率或 F1 分数，也应说明样本量和评估的类别。不要声称产品显示了当前版本并未提供的指标。可以根据导出或记录的结果单独计算这些指标。
+一次成功的测试并不能保证之后每份文档都有相同的结果。请测试多份文档，包括不同的供应商和布局，并记下哪些失败。
 
-分类规则和提取规则与模型训练是不同的设置。如果处理流程使用了这些规则，应检查其影响。不要仅为掩盖测试样本中的错误而修改规则。
+## 测试失败时
 
-## 改进并重新测试
-
-纠正训练数据、标签或当前安装版本实际提供的设置，必要时重新训练模型。按同一测试方案重复评估，并保留独立样本。记录版本、数据、结果和回归问题。样本中的良好结果不能保证对所有未来文档都有相同性能。
+请导入更多、更多样的失败文档类型的示例，重新训练，并用相同的文档重复测试。请参阅[最佳实践](best-practices.md)。

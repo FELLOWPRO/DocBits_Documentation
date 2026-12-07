@@ -6,7 +6,7 @@
 
 ## 触发条件
 
-在文档类型 **INVOICE** 上使用 `ON_FIELD_CHANGE`
+在文档类型 **INVOICE** 上使用 `ON_FIELD_CHANGE`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。货币 `EUR` 代表您的本国货币；请替换为您的组织记账所用的币种。
 
 ## 完整脚本
 

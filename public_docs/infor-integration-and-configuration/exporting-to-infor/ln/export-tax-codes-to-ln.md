@@ -9,30 +9,30 @@
 
 ### **步骤 1：设置值列表**
 
-1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
+1.  前往 **设置** -> **文档处理** -> **查找主数据** -> **值列表**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 值列表，已隐藏组织自定义列表的名称。"><figcaption><p>DocBits 值列表，已隐藏组织自定义列表的名称。</p></figcaption></figure>
-2.  点击 **New**。
+2.  点击 **新的**。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-3.  创建名为 `Tax_Country` 的列表，然后点击 **Save**。
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-zh.png" alt="值列表页面，左侧为现有列表，上方为新的按钮"><figcaption></figcaption></figure>
+3.  创建名为 `Tax_Country` 的列表，然后点击 **保存**。
 
-    <figure><img src="../../../.gitbook/assets/site-complete-list-new-dialog-zh.png" alt="中文创建值列表空白表单；请按步骤使用 Tax_Country 等技术名称，并检查子组织范围。本图未创建税务列表。"><figcaption><p>中文创建值列表空白表单；请按步骤使用 Tax_Country 等技术名称，并检查子组织范围。本图未创建税务列表。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Country，另有子组织字段和保存按钮" width="375"><figcaption></figcaption></figure>
 4.  再创建以下三个列表：
 
     * `Tax_Code_Full`
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --></div>
-5.  点击其中一个新建的列表以打开它。然后点击 **Add Row** 按钮添加新行。
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Free"><figcaption></figcaption></figure></div>
+5.  点击其中一个新建的列表以打开它。然后点击 **添加行** 按钮添加新行。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-6.  输入 LN 中相应的所需值，然后点击 **Save** 保存更改。
+    <figure><img src="../../../.gitbook/assets/taxcode-4-20261207-zh.png" alt="值列表页面，已选中 Tax Country 列表，右上角为添加行按钮"><figcaption></figcaption></figure>
+6.  输入 LN 中相应的所需值，然后点击 **保存** 保存更改。
 
-    * 如果有多个值，可以点击 **Add More Values** 添加。
+    * 如果有多个代码，请在相应列表中为每个值添加一行并保存。
 
-    <div align="left"><!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。"><figcaption><p>新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-zh.png" alt="创建值面板，值字段中输入 DE"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。"><figcaption><p>新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。</p></figcaption></figure></div>
 
     * **注意：**您可以在 LN 中通过以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -40,38 +40,42 @@
 
 ### **步骤 2：在 DocBits 中添加字段**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置** -> **文档处理** -> **文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。"><figcaption><p>中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。</p></figcaption></figure>
-2.  在要添加字段的文档类型对应的菜单中选择 **Fields**。
+2.  在要添加字段的文档类型对应的菜单中选择 **字段**。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-3.  在相应税额字段组（示例名称为 **VAT & Amounts**）中，按下表配置六个字段。技术名称和值列表标识必须保持一致：
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-zh.png" alt="文档类型页面，发票类型的字段链接已高亮"><figcaption></figcaption></figure>
+3.  在相应税额字段组（界面中的名称为 **税率及税额**）中，按下表配置六个字段。技术名称和值列表标识必须保持一致：
 
-    <figure><img src="../../../.gitbook/assets/site-complete-tax-fields-zh.png" alt="当前中文发票字段设置，按 tax 筛选后显示已有标准税额、税率和税码字段标识；此图是字段设置入口，不是下表六个自定义字段已创建的证明。"><figcaption><p>当前中文发票字段设置，按 tax 筛选后显示已有标准税额、税率和税码字段标识；此图是字段设置入口，不是下表六个自定义字段已创建的证明。</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-zh.png" alt="发票的字段页面，税率及税额组中的创建字段按钮已高亮"><figcaption></figcaption></figure>
 
-<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>名称</strong></td><td><strong>标题</strong></td><td><strong>字段类型</strong></td><td><strong>值列表</strong></td></tr><tr><td><code>tax_country</code></td><td>税务国家/地区</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>税务国家/地区（减免）</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>免税国家/地区</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>税码</td><td>下拉列表</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>减免税码</td><td>下拉列表</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>免税税码</td><td>下拉列表</td><td>Tax_Code_Free</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>名称</strong></td><td><strong>标题</strong></td><td><strong>字段类型</strong></td><td><strong>值列表</strong></td></tr><tr><td><code>tax_country</code></td><td>税务国家/地区</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>税务国家/地区（减免）</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>免税国家/地区</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>税码</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>减免税码</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>免税税码</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-zh.png" alt="文档字段详细信息窗口：tax_country，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-zh.png" alt="文档字段详细信息窗口：tax_country_2，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-zh.png" alt="文档字段详细信息窗口：tax_country_3，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure></div>
 
-<div><!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-zh.png" alt="文档字段详细信息窗口：tax_code_without_country，类型 Dropdown，值列表 Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-zh.png" alt="文档字段详细信息窗口：tax_code_without_country_2，类型 Dropdown，值列表 Tax_Code_Reduced"><figcaption></figcaption></figure></div>
 
-4.  保存每个字段后，点击 **Save Settings** 应用更改。
+4.  保存每个字段后，点击 **保存设置** 应用更改。
 
 
 
 ### **步骤 3：编辑布局**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置** -> **文档处理** -> **文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。"><figcaption><p>中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。</p></figcaption></figure>
-2.  打开要编辑的文档类型对应的 **Edit Layout** 菜单。
+2.  打开要编辑的文档类型对应的 **布局** 菜单。
+
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-zh.png" alt="文档类型页面，发票类型的布局链接已高亮"><figcaption></figcaption></figure>
 
     <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-zh.png" alt="中文布局编辑器示例，用于说明分组、字段和布局编辑入口。已有测试布局名称保留原文；本图没有配置本指南的 Tax_Country 字段、重复税务分组或 LN 导出结果。"><figcaption><p>中文布局编辑器示例，用于说明分组、字段和布局编辑入口。已有测试布局名称保留原文；本图没有配置本指南的 Tax_Country 字段、重复税务分组或 LN 导出结果。</p></figcaption></figure>
 3.  选择要应用税码的 **Document Origin**。
 
 
 4.  向下滚动到 **Tax Details** 部分。
+
+    <figure><img src="../../../.gitbook/assets/taxcodes-21-20261207-zh.png" alt="布局构建器中的 Tax Details 组及其字段"><figcaption></figcaption></figure>
 
 
 5. 展开 **Form Elements** 下拉菜单。
@@ -99,14 +103,15 @@
 
 ### **步骤 1：设置值列表**
 
-1.  前往 **Settings** -> **Document Processing** -> **List of Values**。
+1.  前往 **设置** -> **文档处理** -> **查找主数据** -> **值列表**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-list-of-values-zh.png" alt="DocBits 值列表，已隐藏组织自定义列表的名称。"><figcaption><p>DocBits 值列表，已隐藏组织自定义列表的名称。</p></figcaption></figure>
-2.  点击 **New**。
+2.  点击 **新的**。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-3.  创建名为 `Tax_Country` 的列表，然后点击 **Save**。
+    <figure><img src="../../../.gitbook/assets/taxcodes-2-20261207-zh.png" alt="值列表页面，左侧为现有列表，上方为新的按钮"><figcaption></figcaption></figure>
+3.  创建名为 `Tax_Country` 的列表，然后点击 **保存**。
 
+    <figure><img src="../../../.gitbook/assets/taxcodes-3-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Country，另有子组织字段和保存按钮" width="375"><figcaption></figcaption></figure>
 
 4.  再创建以下三个列表：
 
@@ -114,15 +119,15 @@
     * `Tax_Code_Reduced`
     * `Tax_Code_Free`
 
-    <div align="left"><!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --></div>
-5.  点击其中一个新建的列表以打开它。然后点击 **Add Row** 按钮添加新行。
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-28-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-29-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Reduced"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-30-20261207-zh.png" alt="创建新列表窗口，名称为 Tax_Code_Free"><figcaption></figcaption></figure></div>
+5.  点击其中一个新建的列表以打开它。然后点击 **添加行** 按钮添加新行。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-6.  输入 LN 中相应的所需值，然后点击 **Save** 保存更改。
+    <figure><img src="../../../.gitbook/assets/taxcode-4-20261207-zh.png" alt="值列表页面，已选中 Tax Country 列表，右上角为添加行按钮"><figcaption></figcaption></figure>
+6.  输入 LN 中相应的所需值，然后点击 **保存** 保存更改。
 
-    * 如果有多个值，可以点击 **Add More Values** 添加。
+    * 如果有多个代码，请在相应列表中为每个值添加一行并保存。
 
-    <div align="left"><!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. --> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。"><figcaption><p>新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../.gitbook/assets/taxcodes-5-20261207-zh.png" alt="创建值面板，值字段中输入 DE"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/site-extra-list-value-new-zh.png" alt="新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。"><figcaption><p>新建值的表单，包含子组织、同义词和翻译；未输入或保存数据。语言选项用于该值的翻译。</p></figcaption></figure></div>
 
     * **注意：**您可以在 LN 中通过以下路径找到税码：**Common** → **Taxation** → **Master Data** → **Tax Codes** → **Tax Codes by Country**
 
@@ -130,38 +135,44 @@
 
 ### **步骤 2：在 DocBits 中添加字段**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置** -> **文档处理** -> **文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。"><figcaption><p>中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。</p></figcaption></figure>
-2.  在要添加字段的文档类型对应的菜单中选择 **Fields**。
+2.  在要添加字段的文档类型对应的菜单中选择 **字段**。
 
-    <!-- Obsolete illustration retired: Retire redundant obsolete English navigation/list/value illustration. Actual Chinese LOV, new-list, new-value and document-type views are already shown; complete list names, values and save steps remain. -->
-3.  在相应税额字段组（示例名称为 **VAT & Amounts**）中，按下表配置六个字段。技术名称和值列表标识必须保持一致：
+    <figure><img src="../../../.gitbook/assets/taxcodes-7-20261207-zh.png" alt="文档类型页面，发票类型的字段链接已高亮"><figcaption></figcaption></figure>
+3.  在相应税额字段组（界面中的名称为 **税率及税额**）中，按下表配置六个字段。技术名称和值列表标识必须保持一致：
+
+    <figure><img src="../../../.gitbook/assets/taxcodes-8-20261207-zh.png" alt="发票的字段页面，税率及税额组中的创建字段按钮已高亮"><figcaption></figcaption></figure>
 
 
 
-<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>名称</strong></td><td><strong>标题</strong></td><td><strong>字段类型</strong></td><td><strong>值</strong></td></tr><tr><td><code>tax_country</code></td><td>税务国家/地区</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>税务国家/地区（减免）</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>免税国家/地区</td><td>下拉列表</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>税码</td><td>下拉列表</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>减免税码</td><td>下拉列表</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>免税税码</td><td>下拉列表</td><td>Tax_Code_Free</td></tr></tbody></table>
+<table data-header-hidden><thead><tr><th width="306"></th><th width="139"></th><th width="119"></th><th></th></tr></thead><tbody><tr><td><strong>名称</strong></td><td><strong>标题</strong></td><td><strong>字段类型</strong></td><td><strong>值</strong></td></tr><tr><td><code>tax_country</code></td><td>税务国家/地区</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_2</code></td><td>税务国家/地区（减免）</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_country_3</code></td><td>免税国家/地区</td><td>Dropdown</td><td>Tax_Country</td></tr><tr><td><code>tax_code_without_country</code></td><td>税码</td><td>Dropdown</td><td>Tax_Code_Full</td></tr><tr><td><code>tax_code_without_country_2</code></td><td>减免税码</td><td>Dropdown</td><td>Tax_Code_Reduced</td></tr><tr><td><code>tax_code_without_country_3</code></td><td>免税税码</td><td>Dropdown</td><td>Tax_Code_Free</td></tr></tbody></table>
 
-<div><!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-10-20261207-zh.png" alt="文档字段详细信息窗口：tax_country，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-11-20261207-zh.png" alt="文档字段详细信息窗口：tax_country_2，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-12-20261207-zh.png" alt="文档字段详细信息窗口：tax_country_3，类型 Dropdown，值列表 Tax_Country"><figcaption></figcaption></figure></div>
 
-<div><!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --> <!-- Obsolete illustration retired: Retire repeated obsolete English field-detail form. Both complete tables preserve all six exact field IDs, Chinese titles, dropdown types and LOV identifiers; native field-settings context is shown separately. --></div>
+<div><figure><img src="../../../.gitbook/assets/taxcodes-13-20261207-zh.png" alt="文档字段详细信息窗口：tax_code_without_country，类型 Dropdown，值列表 Tax_Code_Full"><figcaption></figcaption></figure> <figure><img src="../../../.gitbook/assets/taxcodes-14-20261207-zh.png" alt="文档字段详细信息窗口：tax_code_without_country_2，类型 Dropdown，值列表 Tax_Code_Reduced"><figcaption></figcaption></figure></div>
 
-4.  保存每个字段后，点击 **Save Settings** 应用更改。
+4.  保存每个字段后，点击 **保存设置** 应用更改。
 
 
 
 ### **步骤 3：编辑布局**
 
-1.  前往 **Settings** -> **Document Processing** -> **Document Types**。
+1.  前往 **设置** -> **文档处理** -> **文档类型**。
 
     <figure><img src="../../../.gitbook/assets/site-extra-document-types-zh.png" alt="中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。"><figcaption><p>中文文档类型页面；Standard 和 Extraction 仍为英文。文档类型激活与提取模式属于独立配置。</p></figcaption></figure>
-2.  打开要编辑的文档类型对应的 **Edit Layout** 菜单。
+2.  打开要编辑的文档类型对应的 **布局** 菜单。
+
+    <figure><img src="../../../.gitbook/assets/taxcodes-19-20261207-zh.png" alt="文档类型页面，发票类型的布局链接已高亮"><figcaption></figcaption></figure>
 
 
 3.  选择要应用税码的 **Document Origin**。
 
 
 4.  向下滚动到 **Tax Details** 部分。
+
+    <figure><img src="../../../.gitbook/assets/taxcodes-21-20261207-zh.png" alt="布局构建器中的 Tax Details 组及其字段"><figcaption></figcaption></figure>
 
 
 5. 展开 **Form Elements** 下拉菜单。

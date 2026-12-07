@@ -1,16 +1,20 @@
 # 重复发票检测
 
 {% hint style="info" %}
-**自版本 11.48.0 起提供** — 需要 `OPENSEARCH_ENABLED` 许可证。
+**前提条件：**必须为您的组织启用全文搜索（偏好设置 `OPENSEARCH_ENABLED`）；请参阅[全文搜索与向量搜索函数](../fulltext-search-functions.md)。
 {% endhint %}
 
 ## 此脚本的作用
 
 在文档档案中搜索同一供应商开具的、发票编号相同的现有发票。如果发现可能的重复项，则将发票编号字段标记为无效，并显示一条警告，其中包含重复文档的名称和状态。
 
+{% hint style="warning" %}
+**可能的误报：**搜索针对所有文档的完整文本进行。同一供应商的另一份文档（例如贷项通知单中的参考编号）中也可能出现该发票号码，并因此被视为重复。因此，该脚本只会显示警告供人员检查，并且会忽略当前文档。只比较状态为 `ready_for_validation` 和 `exported` 的文档；已拒绝或已删除的文档不计算在内。请根据您的处理流程调整 `status=` 中的列表。
+{% endhint %}
+
 ## 触发器
 
-文档类型 **INVOICE** 的 `AFTER_FORMATTING`
+文档类型 **INVOICE** 的 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 
@@ -29,7 +33,11 @@ if inv_id and vendor:
 
     # Exclude the current document from results
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # ignore credit notes and other documents that mention the number
+    ]
 
     if duplicates:
         dup = duplicates[0]

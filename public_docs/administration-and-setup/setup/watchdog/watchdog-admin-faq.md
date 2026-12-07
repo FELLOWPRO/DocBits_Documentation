@@ -4,7 +4,7 @@
 
 本文档帮助管理员了解 WatchDog 错误消息并排查问题。
 
-**UI 位置：** 设置 → 文档处理 → WatchDog
+**UI 位置：** 设置 → System & Administration → Watchdog
 
 ---
 

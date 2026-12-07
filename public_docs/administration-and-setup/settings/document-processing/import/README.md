@@ -2,7 +2,13 @@
 
 ## 概述
 
-创建连接需要管理员账户。使用 **Import** 配置从 FTP/SFTP 服务器、已连接的邮箱或 DocBits 入站电子邮件地址自动导入文档。在输入连接详细信息之前，请先检查当前组织和环境。
+使用 **Import** 设置文档如何自动到达 DocBits，而无需手动上传：来自 FTP/SFTP 服务器、来自已连接的邮箱，或通过电子邮件发送到 DocBits 入站地址。创建连接需要管理员账户。在输入连接详细信息之前，请先检查当前组织和环境。
+
+| 如果您的文档…… | 使用 |
+| --- | --- |
+| 作为文件放置在 FTP、FTPS 或 SFTP 服务器上 | [FTP Import](#ftp-import) |
+| 到达您拥有的邮箱（IMAP 或 Microsoft 365） | [Email Import](#email-import) |
+| 可由获批的发件人直接发送到 DocBits 地址 | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-zh-20261109.png" alt="导入设置页面，包含 Import Pipeline 示意图、带 New 按钮的 FTP Import 列表以及带 New 按钮的 Email Import 列表"><figcaption><p>导入页面: 只读的 Import Pipeline 示意图、FTP Import 列表和 Email Import 列表，各自带有自己的 <strong>New</strong> 按钮。</p></figcaption></figure>
 
@@ -11,13 +17,11 @@
 1. 依次转到 **Settings** → **Document Processing** → **Import**。
 2. 展开所需的部分。**FTP Import** 和 **Email Import** 各自带有自己的 **New** 按钮。
 
-## **Document Settings**
+## Import Pipeline
 
-当前的导入页面包含 **Import Pipeline**、**FTP Import**、**Email Import**，以及在启用时的 **Inbound Emails**。页面裁剪、默认付款条件和日期格式字段不是此导入视图中的控件。
+**Import Pipeline** 是 FTP/SFTP 路由拓扑的只读示意图，包括源区域和目标区域。更改任何连接之前，请先检查显示的所有提示信息。**Email** 管道选项卡目前显示即将推出的消息。
 
-**Import Pipeline** 显示 FTP/SFTP 路由拓扑，包括源区域和目标区域。更改任何连接之前，请先检查显示的所有提示信息。**Email** 管道选项卡目前显示即将推出的消息；它不显示电子邮件处理示意图。
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="FTP Import 表格，带有 New 按钮以及类型、服务器、用户名、端口、子组织和目录列"><figcaption><p>在 FTP Import 中使用 New 添加服务器连接。此示例中现有连接行已被遮盖。</p></figcaption></figure>
 
@@ -58,13 +62,15 @@
 
 测试、激活、编辑和删除会影响真实连接。使用这些操作之前，请确认所选行和组织。
 
-## **Email Import**
+## Email Import
 
 已连接的邮箱与下文教程中描述的 DocBits 入站电子邮件地址是分开的。请选择适合您流程的方法。
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Email Import 表格，带有 New、导入日志图标和邮箱配置列"><figcaption><p>使用 New 创建邮箱连接，或使用日志图标查看导入。此示例中现有连接行和信息链接已被遮盖。</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: 仅导入以下文件类型的文档:
+{% hint style="warning" %}
+**Note**: 仅导入以下文件类型的文档。
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,22 +155,13 @@
 
 [观看带字幕和章节导航的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/zh.html)
 
-部分产品原生标签可能仍为其他语言。技术字段 ID 保持不变。
+视频在一个演示组织中展示了 DocBits 入站地址（与已连接的邮箱不同）。要点：
 
-在设置和导入下，本示例中我使用 DocBits 的入站地址。直接连接的邮箱是一种独立的导入方法。本次培训中，我在一个使用合成发票的专用演示组织中操作。通知保持关闭。
-
-首先，我检查显示的接收地址及其范围。该地址完全属于此组织及其环境。对于其他公司或生产环境，我始终使用那里实际显示的地址。
-
-在这里，我将收件箱限制为我们批准的测试发件人。只有当分配给子组织属于预期流程时，我才选择该分配。我保存设置并再次打开它。允许的发件人已被保留；本次培训中自动回复邮件仍保持关闭。
+* 检查显示的接收地址。它完全属于此组织及其环境；请使用那里显示的地址。
+* 将收件箱限制为获批的发件人，保存，并重新打开该设置，确认发件人列表已被保留。
+* 在日志中检查主题、发件人和附件，然后打开创建的文档，核对文件名、发票编号、供应商和金额。成功导入并不能说明已审批或已在 ERP 中记账。
+* 对于被拒绝的邮件，请使用错误筛选在入站日志中搜索。详细信息会指明原因（例如未获批准的发件人）。请检查发件人列表；对于技术错误，请将追踪 ID 和错误消息转交给支持团队，而不是反复触发导入。
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="允许的发件人已保存，通知已关闭"><figcaption><p>允许的发件人已保存，通知已关闭</p></figcaption></figure>
-
-本次培训将一封测试邮件直接提交给 DocBits 入站处理。此测试并不能确认外部电子邮件送达。在日志中，我检查匹配的主题、发件人和已导入的附件。然后我检查实际创建的文档。
-
-我打开相应的文档，并将 PDF 附件与 DocBits 中的发票进行比较。文件名、发票编号、供应商和金额必须一致。成功导入并不能说明已审批或已在 ERP 中记账。
-
-第二个受控测试来自未获批准的发件人。在日志中，我专门查找此入站并激活错误筛选。详细信息会指明被拒绝的发件人。我使用主题和追踪 ID 检查原因，而不是多次触发导入。
-
-在实际案例中，我首先确认该发件人是否已获授权。对发件人列表的已批准更改会被保存并再次检查。之后，我验证一个新的唯一测试入站，一直到创建的文档。对于技术错误，我移交追踪 ID 和具体的错误消息。
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="导入失败，包含附件、原因和追踪"><figcaption><p>导入失败，包含附件、原因和追踪</p></figcaption></figure>

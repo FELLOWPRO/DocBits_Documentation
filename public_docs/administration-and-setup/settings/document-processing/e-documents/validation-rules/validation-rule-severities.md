@@ -6,6 +6,12 @@
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-rule-table-zh.png" alt="规则表，显示实际界面标签。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。"><figcaption><p>规则表，显示实际界面标签。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
 
-规则表列出了所有验证规则（总计超过 1,600 条）。您可以按 **Layer**、**Profile** 或 **Version** 筛选，也可以按代码或字段搜索。对于每条规则，您都可以通过下拉菜单覆盖 **Severity**，使其符合组织的政策——例如，将规则从 `ERROR` 调低为 `WARNING`，这样该规则就不会再拒绝文档。
+规则表列出了所有验证规则。您可以按 **Layer**（规则所属的检查组）、**Profile**（电子发票规范配置）或 **Version** 筛选，也可以按代码或字段搜索。对于每条规则，您都可以通过下拉菜单覆盖 **Severity**，使其符合组织的政策。例如，将规则从 `ERROR` 调低为 `WARNING`，意味着该规则的问题不再使文档停止处理；它只会出现在验证报告中。
 
 **FATAL**、**ERROR**、**WARNING** 和 **INFO** 的含义请参阅[验证设置和接受的版本](validation-setup.md#accepted-profiles-and-severity-model)。更改后的严重级别也会显示在[验证报告](validation-report.md)的 **Your organisation** 列中。
+
+{% hint style="warning" %}
+只有在确定该问题对您的流程无害时，才调低规则的严重级别。这些规则源自官方标准。如果降低某条规则的严重级别，违反标准的发票也会被接受，当发票必须具有法律效力（例如用于税务目的）时，这一点可能很重要。
+{% endhint %}
+
+标准所定义的严重级别是默认值。您设置的覆盖仅适用于您的组织，并且每次更改都会记录在[变更日志](validation-change-log.md)中。

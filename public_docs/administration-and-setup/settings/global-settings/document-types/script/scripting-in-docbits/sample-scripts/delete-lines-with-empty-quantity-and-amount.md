@@ -1,99 +1,68 @@
-# 删除数量和金额为空的行
+# 删除空行并检查净额
 
-#### 第 1 部分：删除数量和金额为空的行
+## 此脚本的作用是什么？
 
-脚本的这一部分会处理发票表格，删除数量和总金额均为零或未提供的行。
+针对带有行项目表格的发票，一个脚本完成两个步骤：
 
-* **检查 INVOICE\_TABLE：** 首先检查 `tables_dict` 字典中是否存在 `INVOICE_TABLE` 键。
-* **遍历行：** 对表格中的每一行，脚本都会初始化标志和变量，用于确定是否存在 `TOTAL_AMOUNT` 和 `QUANTITY` 列，并获取相应的值。
-* **检查列名：** 遍历行中的每一列时，查找名为 `TOTAL_AMOUNT` 和 `QUANTITY` 的列。
-  * 如果找到 `TOTAL_AMOUNT`，则获取其值。如果该值非零，则将其转换为浮点数。
-  * 对 `QUANTITY` 列执行相同的操作：获取其值，并在非零时将其转换为浮点数。
-* **标记要删除的行：** 检查完一行中的两列后，如果总金额和数量都为零（包括值为零或列不存在的情况），则将 `row['is_deleted']` 设置为 `True`，标记该行以供删除。
+1. **删除空行。**数量和行金额均为空或为零的行会被标记为已删除。这类行通常是页脚或被误读为表格行的空白行，否则它们会被导出。
+2. **检查合计。**将各行金额相加，并与文档的净额进行比较。如果两者相差超过 0.05，则将净额标记为无效，以便由人员检查。
 
-#### 第 2 部分：验证行项目总额与发票总额
+## 使用前须知
 
-此部分会计算发票中所有行项目的金额总和，并与发票报告的总额进行比较，以验证两者是否一致。
+* 表格 `INVOICE_TABLE`、列 `TOTAL_AMOUNT` 和 `QUANTITY` 以及字段 `net_amount` 只是示例；请使用您的文档类型的名称。
+* 该脚本用 `is_deleted` 标记行；它不使用 `remove_rows_from_table()`。在依赖它之前，请先在示例文档上测试，并在验证界面上检查行项目。如果要按位置删除行，请参阅[表格函数](../table-functions.md#remove\_rows\_from\_table)。
+* 容差 0.05 只是示例。[表格金额总和验证](table-sum-validation.md)使用 0.01；请为您的所有脚本选择同一个值。
 
-* **初始化行项目总额：** 将变量 `lines_total` 设为 0.0，用于累计所有行项目的金额。
-* **汇总行项目金额：** 遍历 `INVOICE_TABLE` 中的每一行，提取其中的 `TOTAL_AMOUNT` 并将其加到 `lines_total`。
-* **获取并转换发票总额：** 使用辅助函数 `get_field_value` 获取发票总金额，并将其转换为浮点数。
-* **比较总额：** 最后，检查计算出的行项目总额（`lines_total`）与发票报告的总额（`total_amount`）之间的绝对差值是否超过 0.05。如果超过，则使用另一个辅助函数 `set_field_as_invalid` 将发票总额字段标记为无效，并说明两者不匹配。
+## 触发条件
+
+文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
+
+## 完整脚本
 
 ```python
-##################################################
-# Delete lines with empty quantity and amount 
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
 
+if table:
+    # Step 1: mark lines with empty quantity and amount as deleted
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # leave lines with non-numeric values untouched
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
-        
-##################################################
-# End: Delete lines with empty quantity and amount 
-##################################################
+    # Step 2: compare the sum of the remaining lines with the net amount
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-##################################################
-# Validating Line total againg invoice total
-##################################################
-lines_total = 0.0
-# Getting Lines Total
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Getting Invoice total
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Comparing lines total with invoice total    
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# End: Validating Line total againg invoice total
-##################################################
-
-
-
-
-
-
-    
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### 总结
+## 分步说明
 
-该脚本通过以下方式有效确保数据完整性：
+1. **读取表格** `INVOICE_TABLE`。如果文档没有这样的表格，则什么都不会发生。
+2. **标记空行**：当数量和行金额均为零或为空时，该行被标记为已删除。
+3. **将其余各行相加**（已删除的行会被跳过）。
+4. **将总和与净额进行比较**。如果差额超过 0.05，则净额会被标记为无效，代码为 `AMOUNTS_MISMATCH`，消息为“Invoice total mismatches lines total”。
 
-1. 删除因缺少数量或金额而无法计入发票财务总额的数据行。
-2. 验证各行金额之和与发票总额是否一致，并标出差异以便后续处理。
+这有助于为要求精确金额的 ERP 系统保持数据一致。
 
-此自动化有助于保持财务记录准确，对于 ERP 等要求会计和财务报告数据精确的系统尤为重要。
+## 使用的函数
+
+- [get\_column\_value()](../table-functions.md#get\_column\_value) — 从行中读取列值
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — 读取净额
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — 显示验证消息

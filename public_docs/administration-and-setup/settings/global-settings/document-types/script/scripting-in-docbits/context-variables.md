@@ -1,5 +1,7 @@
 # 上下文变量
 
+本页是写脚本的人员使用的参考。如果您只使用现有脚本，则不需要它。有关脚本的入门介绍，请参阅 [DocBits 中的脚本编写](README.md)。
+
 每个脚本都会在其执行上下文中自动获得以下变量。无需导入这些变量，它们可以直接使用。
 
 ---
@@ -176,6 +178,7 @@ if table:
     for row in table["rows"]:
         desc = get_column_value(row, "DESCRIPTION", "")
         qty = get_column_value(row, "QUANTITY", "0")
+        price = get_column_value(row, "UNIT_PRICE", "0")
         set_column_value(row, "TOTAL", str(float(qty) * float(price)))
 ```
 

@@ -1,6 +1,6 @@
 # 布局构建器
 
-使用布局构建器来排列用户在验证或审批文档时看到的字段和控件。每个布局都属于一个文档类型、一个来源和一个布局类型，因此保存前请先在页面顶部确认这三项。
+使用布局构建器来排列用户在验证或审批文档时看到的字段和控件。每个布局都属于一个文档类型和一个布局类型（Field Validation、Approval、Reject 或 Review），因此保存前请先在页面顶部确认这两项。文档使用哪个布局由[选择规则](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md)决定；只有当该文档类型的 **Manage Layouts** 关闭时，才由文档的来源决定，参见[来源布局](origin-layouts.md)。
 
 {% embed url="https://youtu.be/-m45XGiIeig" %}
 DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Cleaner Validation
@@ -8,19 +8,22 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 
 ## 打开布局
 
-1. 打开 **Settings → Document Types**。
-2. 选择要编辑的文档类型并打开 **Layout Builder**。对于文档子类型，请打开该子类型的 Layout Builder 操作。
-3. 检查页眉。左侧选择器是 **origin**（例如 **Default**），其后依次是 **Document Type**（例如 **Invoice**）和 **Layout type**（例如 **Field Validation**）。每个选择器都会打开一个列表；选择其他条目即可加载该布局。如果无法使用 Layout Builder，可能需要管理员为您的组织启用该模块。
+1. 打开 **Settings → Document Processing → Document Types**。
+2. 找到该文档类型并选择其卡片上的 **Layouts**。这将打开 **Layouts & Selection Rules**，即布局列表。对于文档子类型，请从该子类型打开布局。
+3. 在某个布局上选择 **Edit**，或选择 **New layout** 开始新建。**System default** 布局以只读方式打开（**View**）。
+4. 检查页眉。它显示布局名称（带有用于重命名的铅笔图标），其后依次是 **Document Type**（例如 **Invoice**）和 **Layout type**（例如 **Field Validation**）。每个选择器都会打开一个列表；选择其他条目会加载该类型的布局，或提示创建一个。当 **Manage Layouts** 关闭时，左侧选择器是 **origin**，而不是布局名称，参见[来源布局](origin-layouts.md)。如果无法使用 Layout Builder，可能需要管理员为您的组织启用该模块。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="DocBits 中一张发票的 Layout Builder，包含 origin、文档类型和布局类型选择器，Structure、Fields 和 Elements 选项卡，布局区域以及右侧的 Properties 面板"><figcaption><p>Layout Builder：页眉中的选择器、左侧的元素列表、中间的布局区域以及右侧的 Properties 面板。</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-overview.png" alt="DocBits 中一张发票的 Layout Builder，包含页眉选择器，Structure、Fields 和 Elements 选项卡，布局区域以及右侧的 Properties 面板"><figcaption><p>Layout Builder：页眉、左侧的元素列表、中间的布局区域以及右侧的 Properties 面板。</p></figcaption></figure>
 
 ## 使用页眉
 
-* **Document Type** 和 **Layout type** 用于切换布局。页面会重新加载您选择的布局。
-* 在 **Save** 旁边，DocBits 显示该布局是否有**未保存的更改**。保存后，它会显示布局上次保存的时间。
-* **Save** 保存所选文档类型、来源和布局类型的布局。
-* **More** 菜单（三个点）包含 **Auto Generate template**、**Apply Default layout to Origins**、**Use default template**、**Edit JSON**、**Copy JSON** 和 **Layout settings**。**Auto Generate template** 和 **Use default template** 会替换自定义布局，因此请先确认所选的文档类型和布局。**Edit JSON** 用于高级配置，仅在您了解模板格式时才应使用。
-* 如果在存在未保存更改的情况下离开页面，DocBits 会询问是保存还是放弃这些更改。
+* **Document Type** 和 **Layout type** 用于切换布局。如果目标类型有多个您的布局，您可以选择其一；如果没有，您可以 **Copy default** 或 **Create empty**。
+* 在 **Save** 旁边，DocBits 显示 **Unsaved changes**，或布局上次保存的时间。没有任何更改时，**Save** 为灰色；**Ctrl+S**（Mac 上为 **Cmd+S**）同样可以保存。保存之前，DocBits 会检查布局并列出问题，例如缺少名称、字段被使用两次或分组为空。
+* **Save** 旁边的图标按钮：**Undo** 和 **Redo**、**Edit JSON**（只读布局上为 **View JSON**）、**Copy JSON** 和 **Layout settings**。**Auto generate template** 出现在 Field Validation 布局上，并会替换现有排布，因此请在保存之前检查结果。**Edit JSON** 用于高级配置，仅在您了解模板格式时才应使用。
+* 当 **Manage Layouts** 关闭时，还会显示 **Apply Default layout to Origins** 和 **Use default template**。它们会替换布局，因此请先确认所选的文档类型和布局。
+* 如果在存在未保存更改的情况下离开页面，DocBits 会询问 **Discard changes?**。
+
+所有页眉操作都在[保存并应用更改](../../settings/global-settings/document-types/layout-manager/save-and-apply-changes.md)中说明。
 
 ## 认识编辑器的各个区域
 
@@ -29,8 +32,8 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 | 选项卡 | 用途 |
 | --- | --- |
 | **Structure** | 以树状结构查看布局。分组及其字段按其在布局区域中出现的顺序列出，并显示已放置和可用的字段数量。 |
-| **Fields** | 为该文档类型配置的所有字段，按字段组分组并默认折叠。筛选器可在 **All**、**Unused** 和 **Hidden** 字段之间切换，字段标签下方显示技术字段名称。 |
-| **Elements** | 呈现和交互控件，例如 Text、Label、Check Box、分隔符、表格、按钮和子分组。 |
+| **Fields** | 为该文档类型配置的所有字段，按字段组分组并默认折叠。筛选器可在 **All**、**Unused** 和 **Hidden** 字段之间切换，技术字段名称以灰色显示在字段标签旁边。 |
+| **Elements** | 呈现和交互控件，例如 Text、Label、Check Box、分隔符、表格、按钮和子分组。Approval、Reject 和 Review 布局有各自的一组控件，例如 Document Approver、Second Approver 和 Notes。 |
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/layout-builder-structure.png" alt="Layout Builder 的 Structure 选项卡，显示展开为字段的分组 Invoice details、Payment details、Purchase Order 和 Delivery Details"><figcaption><p>Structure 选项卡以分组和字段的树状结构显示已构建的布局。</p></figcaption></figure>
 
@@ -50,7 +53,8 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 * **Behaviour** – 只读、隐藏和 Tab 键顺序。
 * **Values & lists** – 为该元素提供的值。
 * **Automation** – 填充或更改该元素的规则。
-* **Borders & spacing** – 元素的外观。
+* **Borders & spacing** – 分组的边框以及水平分隔符周围的间距。
+* **Table** – 表格元素的设置。
 
 宽度请选择预设值（25、33、50、66、75 或 100 百分比），而不要手动输入数值；然后在布局区域检查效果。显示哪些区块和选项取决于所选元素。更多详情请参阅[配置字段属性](../../settings/global-settings/document-types/layout-manager/configuring-field-properties.md)。
 
@@ -73,8 +77,4 @@ DocBits Layout Builder Tutorial: Create Custom Document Layouts for Faster, Clea
 
 ## 检查并保存
 
-排列好分组和字段，在布局区域检查布局，结果正确后使用页眉中的 **Save**。有关特定来源的布局，请参阅[来源布局](origin-layouts.md)。
-
-{% hint style="info" %}
-截图显示的是 DocBits 测试组织中的合成设置，应用界面语言为英文。采集截图期间没有保存或替换任何布局。
-{% endhint %}
+排列好分组和字段，在布局区域检查布局，结果正确后使用页眉中的 **Save**。已保存的布局会应用于选择规则分配给它的每个文档，包括之前已处理的文档，只要它们再次被打开。有关特定来源的布局，请参阅[来源布局](origin-layouts.md)。

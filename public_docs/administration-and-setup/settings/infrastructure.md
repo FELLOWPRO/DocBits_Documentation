@@ -1,32 +1,58 @@
 # 基础设施
 
-通过 **Infrastructure** 页面，管理员可以随时查看平台各部分运行在哪里（EU 或 US），以及处理是否正常。该页面为只读，因此这里不进行任何配置。
+**Infrastructure** 页面向管理员提供一个只读视图，显示平台各部分运行在哪里（EU 或 US）、文档如何流经 DocBits，以及处理是否正常。此页面上不进行任何配置；仅有的操作是指向您可更改内容的页面的链接（**Activate**、**Edit**）以及 **Refresh** 或 **Retry** 按钮。
 
 > **Access:** Infrastructure 是仅管理员可见的页面。打开 **Settings → Organization & Access → Infrastructure**。
 
-页面有三个选项卡。每个选项卡在首次打开时加载数据，因此来回切换不会重新获取全部内容。
+页面有六个选项卡。**Document flow** 默认打开。每个选项卡都可以通过链接直接打开，因此其他设置页面可以把您带到正确的位置。
 
 | Tab | Answers |
 |-----|---------|
-| **Topology** | 每个组件运行在哪里，文档如何流经 DocBits？ |
+| **Document flow** | 文档如何流经 DocBits，哪些可选步骤已为您的组织启用？ |
+| **Import channels** | 哪些 FTP 文件夹和电子邮件收件箱向您的组织导入文档？ |
+| **Search index** | 搜索索引是否处于启用状态，您有多少文档已建立索引？ |
+| **Architecture** | 每个组件运行在哪里，关键组件是否正常？（以前称为 **Topology**。） |
 | **Processing** | 文档处理步骤是否在运行，工作是否在积压？ |
 | **Scheduled Tasks** | 周期性后台任务是否按计划触发？ |
 
-## Topology
+## Document flow
 
-**Topology** 默认打开。该视图以两种方式展示平台：**Architecture** 和 **Process**。使用图表上方的切换按钮在两者之间切换；旁边的指示器显示 **live** 时，表示视图正在流式传输其状态。
+**Document flow** 选项卡显示文档所经路径的静态图。它没有动画。
+
+* **入口：** **Email inbox**、**FTP folder** 和 **Web upload**。Email 和 FTP 显示诸如“2 of 3 active”或“not set up”的计数器以及区域标记；点击它们会打开 **Import channels**。Web upload 始终开启。
+* **阶段：** API、OCR、Extraction、PO Matching、Auto Accounting 和 Export。
+* **数据存储：** 下方的条显示 **Database** 和 **File storage**。
+
+PO Matching 和 Auto Accounting 是可选的。每个都带有 **Active** 或 **Inactive** 标签。未启用的阶段显示为灰色，并提供 **Activate** 链接：PO Matching 的链接指向 **Document Types**，Auto Accounting 的链接指向 **Order & Finance** 模块设置。
+
+## Import channels
+
+**Import channels** 选项卡列出向您的组织导入文档的来源。使用顶部的开关显示 **FTP folder** 或 **Email inbox**。**Edit** 按钮会打开导入设置，您可以在那里进行更改。
+
+* **FTP folder：** 区域横幅显示 FTP 目标是否运行在您组织的区域内，并给出目标主机名。其下每个来源显示其类型和服务器 URL、**Active** 或 **Inactive** 标签、导入目录、归档目录、是否包含子文件夹，以及（如已设置）区域覆盖。凭据从不显示。
+* **Email inbox：** 每个邮箱显示其地址、协议、文件夹、是否为共享邮箱，以及 **Active** 或 **Inactive** 标签。
+
+如果没有配置任何内容，选项卡会说明这一点。如果加载失败，请使用 **Retry**。
+
+## Search index
+
+**Search index** 选项卡显示您的文档在多大程度上已建立搜索索引。
+
+* 如果全文搜索模块已关闭，横幅会说明它未启用，并提供 **Activate**，指向 **Dashboards & Analytics** 模块设置。
+* 否则，选项卡会显示从数据库到搜索索引的路径（带区域标记）以及三个覆盖率条：**slim**、**text** 和 **vector**。每个条将已建立索引的文档与数据库中的文档进行比较，并显示百分比。如果您的组织未启用向量搜索，则 vector 条显示 **off**。
+* 当数据库和搜索索引运行在不同区域时会出现提示。如果加载失败，请使用 **Retry**。
+
+## Architecture
+
+**Architecture** 选项卡把平台绘制成由组件卡片组成的泳道：Edge / Web、Core API、Import、Background Services、Modules、Data 和 Authentication。箭头表示卡片之间的连接。没有视图切换，也没有实时或播放控件；该图是您打开选项卡时的快照。
 
 图表上方的横幅汇总区域检查结果：
 
-* **Green**：所有组件都在您组织的区域内运行，横幅会指明该区域（例如 **EU**）。
-* **Red**：标记为关键的组件在您组织的区域之外运行。
-* **Amber**：提示会列出位于其他区域的组件，尽管整体检查通过。这属于区域差异，不是故障。
+* **Green**：所有组件都在您组织的区域内运行，横幅会指明该区域（例如 **EU**）。出现提示时不显示。
+* **Red**：关键组件在您组织的区域之外运行（“A component is in the WRONG region”）。
+* **Amber**：**Cross-region (non-blocking)** 列出位于其他区域的非关键组件。这属于区域差异，不是故障。
 
-### Architecture view
-
-架构视图把平台绘制成由组件卡片组成的泳道，例如 Edge / Web、Core API、Import、Background Services 和 Modules。箭头表示卡片之间的连接。
-
-每张卡片显示组件名称、区域标记；对于关键组件，还会显示一个状态点，组件有响应时该点变为绿色，并在上报数值时显示以毫秒为单位的延迟。
+每张卡片显示组件名称和区域标记，主机名显示在提示框中。关键组件（Database、Cache/Queue 和 Search Store）还显示一个状态点：组件有响应时为绿色并显示以毫秒为单位的延迟，无响应时为红色。
 
 | Badge | Meaning |
 |-------|---------|
@@ -34,50 +60,42 @@
 | **SHARED** | 诸如 CDN 之类的全局组件，没有单一区域。这属于正常情况。 |
 | **EU ⓘ** / **US ⓘ** | 组件在其他区域运行，并作为提示上报。 |
 | **EU ⚠** / **US ⚠** | 组件在其他区域运行，并作为错误上报。请向支持团队反映。 |
-| 灰色标记、无符号 | 该组件的区域未知。 |
-
-### Process view
-
-流程视图会为一个文档在流水线中的流转制作动画：入口来源 **Email**、**FTP** 和 **Web** 汇聚到 **API**，然后经过 **OCR**、**Extraction**、**PO matching**、**Auto Accounting** 和 **Export**。每个阶段都连接到包含 **Postgres** 和文件存储的数据库条。说明文字标明当前正在动画展示的步骤，播放按钮可以暂停或继续动画。
-
-PO matching 和 Auto Accounting 是可选的。当其中之一对您组织关闭时，相应阶段显示为灰色，动画会跳过它。
+| **N/A** | 该组件的区域未知。 |
 
 ### Optional modules
 
-可选模块（Full-Text Search、DocFlow、Auto-Accounting、DocNet 和 PO Matching）在其卡片上带有 **active** 或 **inactive** 标记。已停用的模块会提供一个 **Activate** 按钮，带您前往启用它的页面：大多数模块是 Modules 设置，PO Matching 则是 **Document Types**，因为它按文档类型启用。
+Full-Text Search、DocFlow、Auto-Accounting 和 DocNet 的卡片带有 **Active** 或 **Inactive** 标签。未启用的模块会提供 **Activate**，指向相应的模块设置：Full-Text Search 对应 **Dashboards & Analytics**，DocFlow 和 DocNet 对应 **Document Integration**，Auto-Accounting 对应 **Order & Finance**。PO Matching 只出现在 **Document flow** 选项卡上。
 
 ## Processing
 
-**Processing** 选项卡列出您组织的文档处理步骤，并说明工作是顺畅流转还是在积压。
+**Processing** 选项卡显示每个文档处理步骤针对您的组织上次运行的时间。**Refresh** 会重新加载数字。
 
 | Column | Description |
 |--------|-------------|
-| **Process** | 处理步骤：Document Processing、OCR、TR-OCR、Barcode Split、Barcode Extraction、Extraction 和 PO Match。 |
-| **Last run** | 该步骤上次运行距今多久。将鼠标悬停可查看确切时间戳。**Never run** 表示尚无文档到达该步骤。 |
+| **Process** | 处理步骤：Document Processing、OCR、TR-OCR、Barcode Split、Barcode Extraction、Extraction 和 PO Match。步骤只有在有数据后才会列出。 |
+| **Last run** | 该步骤上次运行距今多久。将鼠标悬停可查看确切时间戳。**Never run yet** 表示尚无文档到达该步骤。 |
 | **Status** | 一个或多个标记（见下文）。 |
 
-状态标记是彼此独立的信号：
+状态标记是彼此独立的信号，数字统计的是任务：
 
-* 红色标记 **Errors (N)**：最近有 `N` 个文档在该步骤失败。
-* 带计数的琥珀色标记：当前有 `N` 个文档正由该步骤处理。
-* 绿色标记 **OK**：没有近期错误，也没有待处理的工作。
+* 红色 **Errors (N)**：最近 24 小时内有 `N` 个任务在该步骤失败。
+* 琥珀色 **In progress (N)**：有 `N` 个任务处于未完成状态（待处理或已开始），不论存在时间。长时间卡住的任务也包括在内，因此持续偏高的数字值得排查。
+* 绿色 **OK**：最近 24 小时内没有错误，也没有未完成的任务。
 
-由于错误和进行中的工作分开计数，一个步骤可以同时显示两者，因此当其他文档仍在运行时，故障依然可见。
+由于错误和未完成的任务分开计数，一个步骤可以同时显示两个标记。
 
 ## Scheduled Tasks
 
-**Scheduled Tasks** 选项卡列出维持 DocBits 运行的周期性后台任务，例如缓存刷新、状态告警、文档超时和出站同步。每一行显示该任务是否按时触发。
+**Scheduled Tasks** 选项卡列出维持 DocBits 运行的周期性后台任务，例如缓存刷新、状态告警、文档超时和出站同步。这些任务属于整个 DocBits 实例，而不属于您的组织，因此该实例上每个组织看到的列表都相同。**Refresh** 会重新加载数字。
 
 | Column | Description |
 |--------|-------------|
 | **Task** | 计划任务的名称，其中分隔符已替换为空格。 |
-| **Last run** | 上次运行距今多久。将鼠标悬停可查看确切时间戳。**Never run** 表示尚未触发。 |
+| **Last run** | 上次运行距今多久。将鼠标悬停可查看确切时间戳。**Never run yet** 表示尚未触发。 |
 | **Status** | 计划状态（见下文）。 |
 
 | Status | Meaning |
 |--------|---------|
 | **On schedule**（绿色） | 任务按预期间隔运行。 |
-| **Delayed**（红色） | 任务未在预期时间运行。请排查或向支持团队反映。 |
+| **Delayed**（红色） | 下一次运行已逾期。请排查或向支持团队反映。 |
 | **Unknown**（灰色） | 无法确定计划状态。 |
-
-两个表格都有 **Refresh** 按钮，可按需重新加载当前数值。

@@ -6,7 +6,7 @@
 
 ## 触发条件
 
-文档类型 **INVOICE** 上的 `AFTER_FORMATTING`
+文档类型 **INVOICE** 上的 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 

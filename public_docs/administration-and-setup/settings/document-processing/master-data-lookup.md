@@ -1,17 +1,6 @@
 # 主数据查询
 
-## 视频教程：主数据与值列表
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/zh.mp4" %}
-DocBits 中的主数据来源、值列表与主数据设置
-{% endembed %}
-
-视频演示了主数据来源、值列表以及文档类型的主数据设置。
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-**主数据查询**（侧边栏：**Lookup Master Data**）可让您查看和管理 DocBits 用于将提取的文档数据与 ERP 系统进行验证的主数据。它对于准确匹配采购订单、验证供应商以及自动补全字段至关重要。请从 **Settings → Document Processing → Lookup Master Data** 打开此页面。
+**主数据查询**（侧边栏条目：**Lookup Master Data**）可让您查看和管理 DocBits 用于将提取的文档数据与 ERP 系统进行验证的主数据。它对于准确匹配采购订单、验证供应商以及自动补全字段至关重要。请从 **Settings → Document Processing → Lookup Master Data**（侧边栏分组 **Document Processing**）打开此页面。
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-zh.png" alt="中文主数据页面；已隐藏供应商及组织数据，所示配置的英语列标题保留原文。"><figcaption><p>中文主数据页面；已隐藏供应商及组织数据，所示配置的英语列标题保留原文。</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ DocBits 中的主数据来源、值列表与主数据设置
 
 **删除采购订单的时间** — 选择何时删除已关闭的采购订单。所选时间段结束后，记录将自动删除。
 
+{% hint style="warning" %}
+已删除的采购订单将无法再用于采购订单匹配。请选择比这些订单的发票仍可能到达的时间段更长的时间跨度。
+{% endhint %}
+
 {% hint style="info" %}
 要了解如何将主数据加载到 DocBits，请参阅[导入主数据](../../../infor-integration-and-configuration/importing-customer-master-data/)。
 {% endhint %}
+
+## 视频教程
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/zh.mp4" %}
+DocBits 中的主数据来源、值列表与主数据设置
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

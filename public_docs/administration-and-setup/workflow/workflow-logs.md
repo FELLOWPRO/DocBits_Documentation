@@ -91,7 +91,7 @@ side panel 会遮挡文档列表。对于需要查看较长时间的文档 Workf
 
 点击每行左侧的**箭头**可展开 **Workflow** 详细信息视图。
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-zh.png" alt="展开的 Workflow 日志行：带绿色对勾的“什么时候…”卡片、未执行的灰色“然后…”卡片以及卡片日志" width="563"><figcaption></figcaption></figure></div>
 
 ### **工作流详细信息视图**
 

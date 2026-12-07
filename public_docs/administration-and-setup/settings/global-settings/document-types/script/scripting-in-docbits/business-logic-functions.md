@@ -1,8 +1,8 @@
 # 业务逻辑函数
 
-用于查找、采购订单匹配、任务、用户/组管理和状态更改的函数。
+当脚本需要超出文档本身时，请使用这些函数：将供应商与主数据核对、启动采购订单匹配、为用户组创建审批任务、分配子组织，或更改文档状态。
 
-**来源：** `module/script/helper/document_script_functions.py`
+脚本在 **设置 → 文档类型**（**文档处理**组）下创建：在文档类型上选择 **Scripts**；请参阅[启用和管理脚本](../script-activation-and-management.md)。下面使用的变量（`document_data`、`tables_dict`、`org_id`、`user`）会自动提供；请参阅[上下文变量](context-variables.md)。`org_id` 是文档所属的组织，`user` 是脚本为其运行的用户，`document_json` 是文档本身。
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | 用户上下文 |
 | `title` | `str` | 任务标题 |
 | `description` | `str` | 描述 |
-| `priority` | `str/int` | 优先级 |
+| `priority` | `str/int` | 优先级，例如本页示例中使用的 `"HIGH"` 或 `"MEDIUM"` |
 | `assigned_to_user_id` | `str/None` | 指定用户 |
 | `assigned_to_group_id` | `str/None` | 指定组 |
 | `send_email` | `bool` | 发送电子邮件通知 |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Invoice amount: {amount} exceeds 50,000 threshold",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # 该组必须存在
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | 名称 | 类型 | 描述 |
 | ---- | ---- | ----------- |
 | `doc_id` | `str` | 文档 UUID |
-| `status` | `str` | 新状态（例如 `"error"`、`"ready_for_validation"`） |
+| `status` | `str` | 新状态，以内部状态名称书写（例如 `"error"`、`"ready_for_validation"`、`"ready_for_export"`）。仅使用您的仪表板上出现的状态名称。 |
 | `message` | `str/None` | 状态消息 |
 | `doc_classification_class` | `str/None` | 用于 `CLASSIFIED` 状态：新的文档类型 |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**注意：** 状态更改会触发下游操作（DocFlow 工作流、状态更改钩子）。仅在必要时使用。
+**注意：** 状态更改会触发下游操作（DocFlow 工作流、状态更改钩子），并可能启动导出。仅在必要时使用，并先在测试组织中测试。
 {% endhint %}
 
 ---
@@ -315,8 +315,56 @@ if match:
 ```
 
 {% hint style="info" %}
-结果会缓存 60 秒（TTL 缓存，最多 128 个条目）。
+文本会被短暂缓存（60 秒）。在文本刚刚更改后立即再次运行的脚本，仍可能看到之前的文本。
 {% endhint %}
+
+---
+
+## get\_electronic\_document\_content()
+
+返回电子文档的源文本（例如电子发票的 XML）。它是 `get_document_content()` 的对应函数：后者返回 OCR 文本，而本函数返回供应商发送的文件。可用它搜索只有文件中才包含的数据，例如税类代码或备注。
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**返回：**`str`——源文本；如果该文档不是电子文档、其文件不包含 XML，或不属于您的组织，则返回空字符串。您无需传入组织；DocBits 会使用脚本所运行的组织。
+
+**示例——从电子发票中读取备注：**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+将文档分配给用户；如果该值不是用户 ID，则分配给组。
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**参数：**
+
+| 名称 | 类型 | 说明 |
+| ---- | ---- | ---- |
+| `user_or_group_id` | `int/str` | 整数（或数字文本）被视为**用户 ID**；UUID 形式的值被视为**组 ID**。 |
+
+**返回：**`bool`——如果该值可用作用户或组 ID，则为 `True`；如果两者都不是，则为 `False`（此时分配保持不变）。
+
+**副作用：**该函数只更改本次脚本运行的文档数据（`assigned_to` 和 `assigned_to_group_id`）；分配会在文档保存时存储。它不会检查该用户或组是否存在，也不会检查其是否可以接收该文档，并且不会发送通知。分配给用户会清除组，反之亦然。
+
+**示例——将大额发票分配给某个组：**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # 替换为您的组的 ID
+```
 
 ---
 

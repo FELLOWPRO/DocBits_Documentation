@@ -4,46 +4,50 @@
 
 ## 概述
 
-导出配置文件是供应商门户中的关键组件，用于定义供应商门户与 ERP 系统之间的数据映射方式。此配置可确保数据在各系统间准确传输和同步，从而支持顺畅、高效的运营。
+当供应商在供应商门户中注册或更改其数据时，DocBits 可以在您的 ERP 系统中创建或更新该供应商。**导出配置**定义具体方式：调用哪个 ERP 程序、哪个门户字段写入哪个 ERP 字段，以及添加哪些固定值或计算值。该配置是一个 JSON 文件，因此通常由既了解门户字段又了解 ERP 字段的集成顾问或 DocBits 管理员准备。本页的示例使用 Infor ERP 的接口（程序 `CRS620MI`）。
+
+请在 **设置 → Supplier Settings → Export Configuration** 中打开。该页面对管理员可用。
+
+## 上传或更改配置
+
+1. 打开 **Export Configuration**。
+2. 在左侧面板中，**ION-Mapping File**、**IDM Mapping File** 和 **Supplier Details Mapping** 各部分都有一个 **URL** 字段。前两个还允许您上传映射文件。如果之前上传过文件，**Download** 按钮可让您取回它。
+3. JSON 配置本身显示在右侧的编辑器中。请在那里编辑，或将其替换为默认模板。
+4. 选择 **Save** 应用配置。
+
+编辑器中的其他按钮：
+
+* **Use Default Template** 将当前内容替换为 DocBits 提供的默认配置模板。请谨慎使用，因为您在编辑器中所做的更改会被替换。
+* **Format** 重新格式化 JSON，使其更易阅读。
+
+{% hint style="warning" %}
+该配置控制写入您 ERP 系统的内容。请先在非生产环境中使用测试供应商测试更改，并在更改之前保留一份可正常工作的配置副本。
+{% endhint %}
 
 ## 配置文件结构
 
-导出配置文件采用 JSON 对象结构，其中包含多个映射。每个映射都关联到 ERP 系统中的一个特定程序，并定义要执行的操作、要映射的字段以及要应用的条件。
+该文件是一个 JSON 列表。每个条目是针对一个 ERP 程序的映射，并定义要运行的操作、要映射的字段以及任何条件。
 
-## 主要组成部分
+| 键 | 含义 | 示例 |
+| --- | --- | --- |
+| `program` | 此映射适用的 ERP 程序。 | `"program": "CRS620MI"` |
+| `actions` | 用于添加和更新记录的 ERP 操作。 | `"add": "AddSupplier"`、`"update": "UpdSupplier"` |
+| `mapping` | 字段映射列表。 | 见下文。 |
+| `loop_on` | 针对门户数据中列表的每个项目重复该映射，例如每个地址或联系人参考。 | `"loop_on": "address_details"` |
 
-### 1. 程序
+### 字段映射条目
 
-* **定义**：指定此映射适用的 ERP 程序。
-* **示例**：`"program": "CRS620MI"`
+| 键 | 含义 |
+| --- | --- |
+| `erp_field_name` | ERP 系统中的字段名称。 |
+| `value_field_name` | 供应商门户中对应的字段名称。 |
+| `main_value_field` | 主供应商记录的字段，在循环内使用。 |
+| `value` | 固定值，在没有门户字段时使用。 |
+| `if_conditions` | 可选条件，根据某个门户字段改变值。 |
+| `value_field_calculated` | 运行时计算的值，例如 `now()` 表示当前日期。 |
+| `mapping_field_name` 和 `mapping_list` | 使用列表将门户值转换为 ERP 值。 |
 
-### 2. 操作
-
-* **定义**：定义可以执行的操作，例如添加或更新记录。
-*   **示例**：
-
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
-
-### 3. 映射
-
-• 定义：指定 ERP 系统中的字段与供应商门户中的字段之间的映射。
-
-• 组成部分：
-
-• erp\_field\_name：ERP 系统中的字段名称。
-
-• value\_field\_name：供应商门户中对应的字段名称。
-
-• value：如果供应商门户中没有对应字段，则使用此静态值。
-
-• if\_conditions：可选条件，用于根据特定条件确定值。
-
-• 示例：
+示例：
 
 ```json
 {
@@ -52,19 +56,7 @@
 }
 ```
 
-### 4. 条件逻辑 (if\_conditions)
-
-• 定义：指定使用某个值必须满足的条件。
-
-• 组成部分：
-
-• field\_name：要进行评估的供应商门户字段名称。
-
-• field\_value：触发条件的值。
-
-• then\_value：满足条件时要使用的值。
-
-• 示例：
+随供应商组变化的固定值（`SUTY` 为 `0`，但对于组 `FRT` 则为 `5`）：
 
 ```json
 {
@@ -78,21 +70,7 @@
 }
 ```
 
-### 5. 循环 (loop\_on)
-
-• 定义：指定配置应遍历项目列表的部分，例如地址或参考信息。
-
-• 示例：
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. 计算字段 (value\_field\_calculated)
-
-• 定义：指定应在运行时计算的字段，例如生成当前日期。
-
-• 示例：
+计算值：
 
 ```json
 {
@@ -101,17 +79,7 @@
 }
 ```
 
-### 7. 包含列表的字段映射 (mapping\_field\_name and mapping\_list)
-
-• 定义：根据预定义列表，将供应商门户中的特定值映射为 ERP 系统中的对应值。
-
-• 组成部分：
-
-• mapping\_field\_name：用于确定映射关系的字段。
-
-• mapping\_list：将供应商门户中的值转换为 ERP 系统中的值的字典。
-
-• 示例：
+通过列表转换的值：
 
 ```json
 {
@@ -128,97 +96,15 @@
 }
 ```
 
-## 配置示例解析
+## 下面的完整示例做了什么
 
-### 添加和更新供应商 (CRS620MI)
+| 映射 | ERP 操作 | 使用的门户数据 |
+| --- | --- | --- |
+| 供应商 | `AddSupplier`、`UpdSupplier` | 供应商编号（`SUNO`）、名称（`SUNM`）、国家/地区（`CSCD`）、税号（`TINO`），以及固定值和条件值。 |
+| 地址（`loop_on: address_details`） | 添加和更新均使用 `AddAddress` | 供应商编号、地址（`ADR1`）、城市（`TOWN`）、邮政编码（`PONO`）；起始日期使用 `now()` 计算。 |
+| 参考信息（`loop_on: reference_details`） | 添加和更新均使用 `AddSupplierRef` | 供应商编号、参考类型、名称、电话和电子邮件；参考类型通过列表转换。 |
 
-• 程序：CRS620MI
-
-• 操作：
-
-• 添加供应商：AddSupplier
-
-• 更新供应商：UpdSupplier
-
-• 映射字段：
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• 其他字段包括静态值和条件映射。
-
-### 地址详情 (CRS620MI)
-
-• 循环对象：_**address\_details**_
-
-• 操作：
-
-• 添加地址：AddAddress
-
-• 更新地址：AddAddress
-
-• 映射字段：
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• 其他字段包括计算字段，例如用于获取当前日期的 now()。
-
-### 参考信息 (CRS620MI)
-
-• 循环对象：_**reference\_details**_
-
-• 操作：
-
-• 添加供应商参考信息：AddSupplierRef
-
-• 更新供应商参考信息：AddSupplierRef
-
-• 映射字段：
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID 使用列表进行映射，用于转换 “PURCHASING”、“QA” 和 “FINANCE” 等类型。
-
-## 使用导出配置
-
-### 1. 上传配置文件
-
-#### 1. 前往导出配置：
-
-• 从主菜单进入“导出配置”部分。
-
-#### 2. 上传配置文件：
-
-• 点击 ION-Mapping File 或 IDM Mapping File 部分，上传相应的配置文件。
-
-#### 3. 保存配置：
-
-• 上传完成后，点击 Save 按钮以应用配置。
-
-### 2. 使用默认模板
-
-• 如果要恢复为系统提供的默认配置模板，请点击 Use Default Template 按钮。
-
-### 3. 格式化 JSON
-
-• 使用 Format 按钮自动格式化 JSON 代码，以提高可读性。
-
-## 结论
-
-此配置文件对于确保供应商门户与 ERP 系统之间的数据正确映射和同步至关重要。了解其结构和主要组成部分后，管理员即可有效管理和自定义导出流程，以满足具体的业务需求。
-
-## 完整示例&#x20;
+## 完整示例
 
 ```json
 [{
@@ -279,7 +165,7 @@
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

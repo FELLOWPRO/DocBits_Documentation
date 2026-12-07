@@ -4,10 +4,10 @@ description: DocBits 对 PINT A-NZ 电子文档的支持
 
 # 🇦🇺 PINT A-NZ
 
-<!-- edocs-country-scope -->
+当来自澳大利亚或新西兰的供应商发送 PINT A-NZ 电子发票时，请使用本页。DocBits 读取 UBL XML 并据此填充发票字段。本页是包含完整字段映射的技术参考页；概览页请参阅 [AUNZ PINT](aunz-pint.md) 和 [AUNZ PINT Self-Billing](aunz-pint-self-billing.md)。
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [澳大利亚](australia.md). 活动的格式系列名称没有固定的 PINT 发布版本号。请检查自定义标识和业务规范标识；网络送达需要单独的集成。
+该条目没有固定的 PINT 发布版本号，因此请检查文件中的自定义标识和业务规范标识（见下文的分类规则）。通过 Peppol 网络送达是单独的集成，不属于读取文件的范围。配置组件请参阅[澳大利亚指南](australia.md)。
 {% endhint %}
 
 | 属性                 | 值                                                               |
@@ -18,15 +18,7 @@ description: DocBits 对 PINT A-NZ 电子文档的支持
 | **标准**             | PINT A-NZ（澳大利亚-新西兰 Peppol 国际模型）                      |
 | **区域设置**         | `en_AU`                                                          |
 
-PINT A-NZ（澳大利亚-新西兰 Peppol 国际模型）是针对澳大利亚和新西兰地区本地化的 Peppol 发票规范。它在全球 PINT 模型的基础上扩展了 A-NZ 特定业务规则、税务类别（GST）和标识符方案（ABN、NZBN）。本页是技术参考，提供完整的字段映射。
-
-## 支持状态
-
-| 组件             | 状态        |
-| ---------------- | ----------- |
-| 预览             | ✅ 支持      |
-| 字段提取         | ✅ 支持      |
-| 转换             | ✅ 支持      |
+PINT A-NZ（澳大利亚-新西兰 Peppol 国际模型）是针对澳大利亚和新西兰地区本地化的 Peppol 发票规范。它在全球 PINT 模型的基础上扩展了 A-NZ 特定业务规则、税务类别（GST）和标识符方案（ABN、NZBN）。
 
 ## 默认预览
 
@@ -81,15 +73,10 @@ PINT A-NZ（澳大利亚-新西兰 Peppol 国际模型）是针对澳大利亚�
 
 DocBits 通过匹配 `CustomizationID` 元素来检测 PINT A-NZ 文档：
 
-```
-urn:peppol.org:pint:billing-1@aunz
-```
-
-对于自开票文档，匹配模式为：
-
-```
-urn:peppol.org:pint:selfbilling-1@aunz
-```
+| 文档 | `CustomizationID` |
+| --- | --- |
+| 标准发票 | `urn:peppol.org:pint:billing-1@aunz` |
+| 自开票文档 | `urn:peppol.org:pint:selfbilling-1@aunz` |
 
 两者都会归类为 `PINT A-NZ` 电子文档类型。
 
@@ -97,4 +84,4 @@ urn:peppol.org:pint:selfbilling-1@aunz
 
 * [AUNZ PINT](aunz-pint.md) — 概览和 A-NZ 特定功能
 * [AUNZ PINT Self-Billing](aunz-pint-self-billing.md) — 自开票变体
-* [Supported Electronic Documents](./)
+* [支持的电子文档](./)

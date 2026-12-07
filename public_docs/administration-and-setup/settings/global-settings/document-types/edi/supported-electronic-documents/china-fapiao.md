@@ -5,10 +5,8 @@ description: >-
 
 # 🇨🇳 中国发票
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [中国](china.md). 文档所述的适配器使用 XML 命名空间 urn:china:tax:fapiao:1.0。不要假定所有原生 OFD、PDF 或税务平台导出文件都遵循这一数据约定。
+**使用此格式前请注意。** 文档所述的适配器使用 XML 命名空间 urn:china:tax:fapiao:1.0。不要假定所有原生 OFD、PDF 或税务平台导出文件都遵循这一数据约定。国家概览：[中国](china.md)。
 {% endhint %}
 
 | 属性             | 值                                                               |
@@ -27,7 +25,11 @@ description: >-
 | 专用发票               | 增值税专用发票（SPECIAL VAT INVOICE）          |
 | 电子发票               | 电子发票（E-FAPIAO）                                |
 
-## 支持状态
+## 在哪里找到
+
+打开 **设置 → 文档处理 → 文档类型**，选择文档类型并打开 **电子文档**。在那里可以看到 DocBits 为此格式执行的三个步骤（转换、提取路径、预览）。请参阅[电子文档和 EDI 配置](../README.md)。
+
+## DocBits 提供的内容
 
 | 组件             | 状态       |
 | ---------------- | ---------- |
@@ -35,11 +37,15 @@ description: >-
 | 字段提取         | ✅ 支持 |
 | 转换             | ✅ 支持 |
 
+以上是 DocBits 为此格式提供的步骤。它们不认证数字签名，也不代表已被税务机关或网络接受。上线前请使用您自己贸易伙伴的有代表性文件进行测试。
+
 ## 默认预览
 
 <figure><img src="../../../../../../.gitbook/assets/china-fapiao-preview.png" alt="DocBits 中中国增值税普通发票预览"><figcaption><p>DocBits 中中国增值税普通发票（普通发票）的默认预览</p></figcaption></figure>
 
 ## 字段映射
+
+表格显示 DocBits 从 XML 文件的哪个位置读取各个值（XPath 列）。大多数读者只需要查看第一列和最后一列：DocBits 字段及其说明。
 
 ### 抬头字段
 
@@ -90,5 +96,5 @@ DocBits 通过匹配 XML 命名空间和 `fapiao_type` 来检测中国发票：
 
 ## 相关内容
 
-* [当前支持的电子发票标准](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs 格式、版本和国家指南](README.md)
 * [支持的电子文档](./)

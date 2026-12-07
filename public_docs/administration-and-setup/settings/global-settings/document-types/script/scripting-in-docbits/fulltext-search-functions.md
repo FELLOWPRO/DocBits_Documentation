@@ -1,18 +1,18 @@
 # 全文搜索与向量搜索函数
 
 {% hint style="info" %}
-**自版本 11.48.0 起可用**
-
-这些函数要求为您的组织启用 **OPENSEARCH\_ENABLED** 许可证/偏好设置。若未启用，所有函数都会抛出 `RuntimeError("Fulltext search license is missing")`。
+**前提条件：**这些函数要求为您的组织启用全文搜索（组织偏好设置 `OPENSEARCH_ENABLED`）。若未启用，每个函数都会引发 `RuntimeError("Fulltext search license is missing")`。如果不确定是否已启用，请咨询您的 DocBits 联系人。
 {% endhint %}
+
+当脚本需要超出当前文档进行查找时，请使用这些函数，例如查找编号相同的更早的发票、查找相似文档，或将供应商与 ERP 主数据进行核对。
+
+脚本在 **设置 → 文档类型**（**文档处理**组）下创建：在文档类型上选择 **Scripts**；请参阅[启用和管理脚本](../script-activation-and-management.md)。
 
 用于搜索文档归档、查找相似文档以及查询 ERP 主数据的函数。这些函数会搜索组织中的**所有文档**，而 `get_document_content()` 只读取当前文档的文本。
 
 {% hint style="success" %}
-**安全性：**脚本沙箱会自动注入 `org_id`。您无需传入该参数，脚本始终只会访问您自己组织的数据。
+**安全性：**本页的搜索函数不带 `org_id` 参数。DocBits 始终只在您自己组织的数据范围内搜索。
 {% endhint %}
-
-**来源：** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -77,6 +77,10 @@ results = fulltext_search("Rechn", search_type="prefix",
 
 {% hint style="warning" %}
 **空查询：**传入空字符串会立即返回 `[]`，不会发起 HTTP 调用。
+{% endhint %}
+
+{% hint style="warning" %}
+**误报：**搜索针对所有文档的完整文本进行。发票号码等值也可能出现在另一份文档中，例如作为参考编号。在依据命中结果采取行动之前，请先核对返回的 `vendor_name`、`doc_type` 或 `total_amount`，并且不要仅凭较弱的匹配就将文档标记为无效。
 {% endhint %}
 
 {% hint style="info" %}

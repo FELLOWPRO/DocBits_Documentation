@@ -1,5 +1,9 @@
 # GiroCode（EPC069-12）
 
+{% hint style="info" %}
+此页面是提取字段名称的参考，这些字段在文档 API 响应中返回。它主要对集成合作伙伴以及在导出和验证中映射字段有用。
+{% endhint %}
+
 ## 概述
 
 **GiroCode** 是欧洲支付委员会在规范 **EPC069-12** 中定义的 SEPA 支付二维码。它是德国和奥地利银行（Sparkasse、VR-Banken、Deutsche Bank、Commerzbank、PSA Austria）发票上的事实标准，也在荷兰、比利时和芬兰发行。DocBits 可解码两个版本（**v001** 和 **v002**），并在文档 API 响应中返回完整的 SEPA 支付载荷。
@@ -8,11 +12,6 @@
 
 GiroCode 包含发起 SEPA 信用转账所需的全部信息：收款方 BIC 和 IBAN、收款方名称、金额、用途，以及结构化债权人参考信息或非结构化汇款文本。DocBits 会对载荷进行标准化，因此**小数分隔符使用 `.` 或 `,` 的金额**——这是德国二维码生成器常见的规范偏差——都能被正确接受。
 
-#### 主要优势
-
-* **广泛覆盖德国和奥地利**：所有主要零售银行都会在客户发票上打印 GiroCode。
-* **支持两个版本**：v001（BIC 必填）和 v002（EEA 付款可不填 BIC）。
-* **兼容不同小数分隔符**：`227.01` 和 `227,01` 均可接受。
 
 ***
 
@@ -40,13 +39,13 @@ GiroCode 包含发起 SEPA 信用转账所需的全部信息：收款方 BIC 和
 
 ### API 响应示例
 
-真实示例（Dr. Meindl u. Partner 发票）：
+虚构数据示例：
 
 ```json
 {
-  "girocode_bic": "DAAEDEDDXXX",
-  "girocode_creditor_name": "Dr. Meindl u. Partner",
-  "girocode_iban": "DE69300606010006343686",
+  "girocode_bic": "TESTDEFFXXX",
+  "girocode_creditor_name": "Example GmbH",
+  "girocode_iban": "DE89370400440532013000",
   "girocode_amount": 227.01,
   "girocode_currency": "EUR",
   "girocode_unstructured_remittance": "38710498001705 - QR",
@@ -54,17 +53,6 @@ GiroCode 包含发起 SEPA 信用转账所需的全部信息：收款方 BIC 和
 }
 ```
 
-***
-
 ### 如何启用
 
-GiroCode 解析由通用的 **Bar-Code / QR Code Extraction** 模块开关控制，无需针对特定标准进行配置。
-
-1. **前往设置**：
-   * 在仪表板中，进入 **Settings**。
-   * 选择 **Document Processing**，然后选择 **Module**。
-2. **启用功能**：
-   * 向下滚动，找到 **Bar-Code / QR Code Extraction** 选项。
-   * 切换滑块以启用该功能。
-
-如需查看支付二维码标准的完整列表，请参阅[概览](./README.md)页面。
+无需针对特定标准进行配置。解析由通用的 **Bar-Code / QR Code Extraction** 模块开关控制。步骤请参阅[如何启用条形码 / QR 码提取](README.md#how-to-enable-bar-code--qr-code-extraction)，所有付款 QR 码标准请参阅[概览](README.md#payment-qr-code-standards)。

@@ -9,7 +9,7 @@
 * Windows Server 或 Windows 10/11
 * 管理员权限
 * 可连接到 DocBits API 的网络
-* DocBits API 密钥（可在“设置 → 文档处理 → WatchDog → 常规”选项卡中获取）
+* DocBits API 密钥（可在“设置 → System & Administration → Watchdog → 常规”选项卡中获取）
 
 ## 安装步骤
 
@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 从 DocBits 应用中下载 `WatchDog.exe`：
 
-**设置 → 文档处理 → WatchDog → 常规选项卡 → 下载**
+**设置 → System & Administration → Watchdog → 常规选项卡 → 下载**
 
 将下载的 `WatchDog.exe` 文件放在 `C:\WatchDog\` 中。
 
@@ -59,7 +59,7 @@ WatchDog.exe start
 
 ### 6. 在 DocBits 中创建配置
 
-在 DocBits 中导航至**设置 → 文档处理 → WatchDog → 配置**选项卡：
+在 DocBits 中导航至**设置 → System & Administration → Watchdog → 配置**选项卡：
 
 * 点击**新建导入配置**以设置监视文件夹
 * 点击**新建导出配置**进入通用导出向导，选择文档类型和导出类型，再设置对应目标。
@@ -112,7 +112,7 @@ WatchDog.exe start
 ### 在 DocBits 中配置 WatchDog（V1）
 
 1. **访问 WatchDog 设置**
-   * 导航至**设置 → 文档处理 → WatchDog**
+   * 导航至**设置 → System & Administration → Watchdog**
 2. **文件夹设置**
    * 定义路径：`C:/WatchDog/Read` 和 `C:/WatchDog/Processed`
 

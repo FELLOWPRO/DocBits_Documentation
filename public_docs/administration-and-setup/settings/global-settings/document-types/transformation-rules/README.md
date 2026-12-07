@@ -8,8 +8,8 @@
 
 **示例：** 一个数据表单元格包含 `STK`。一条适用于该供应商的值映射写入 `PCE`。下游的 PO matching 随后使用规范化后的单位代码。同时还要测试一个已经规范化的值，以及一个该规则不应适用的值。
 
-1. **触发：** 在处理过程中，规则可在提取之后运行。在较新版本中，**Run after lookup population (before PO match)** 会在 lookup 之后增加一轮执行。使用该选项的一次性规则会在提取后的那一轮中被暂缓。保存更改后的提取数据也可能再次运行规则。
-2. **顺序：** 在一次运行中，各作用域按以下顺序处理：**Header field → Routing → Table rows → Table column**。在每个作用域内，优先级和 key 决定顺序。
+1. **触发：** 规则在提取之后运行，并且每当文档在提取数据发生更改的情况下被保存时再次运行。选项 **Also run after master data lookup** 会在主数据查找之后、采购订单匹配之前增加一轮执行。
+2. **顺序：** 在一次运行中，各作用域按以下顺序处理：**Header field** 和 **Field group** 规则一起（按优先级）→ **Routing** → **Table rows** → **Table column**。在一个作用域内，优先级和规则 key 决定顺序。所有匹配的规则都会依次运行；不存在“第一个匹配者胜出”（请参阅[当多条规则写入同一目标时](#when-several-rules-write-the-same-target)）。
 3. **影响：** 数据表规则可以更改或删除行项目。这会改变行数以及采购订单匹配的前提条件。替换已经匹配的行可能会移除现有分配。
 4. **控制：** 比较输入、预览和已保存的结果。启用执行日志后，条件跟踪会显示规则为何被应用或被跳过。
 
@@ -26,11 +26,12 @@
 **Scope：** 一条规则适用于以下之一：
 
 * 一个 **header field**（发票编号、币种、供应商税号……），
+* 一个 **field group**：布局中可重复分组内的一个字段，每份分组副本处理一次，
 * 数据表中每一行里的一个 **column**（单位、物料编号、价格基准……），
 * 数据表的 **rows**（清空它们、添加一行），
 * **文档的一个属性** —— 目前是它所属的子组织（**Routing**）。
 
-每条规则都会**读取**一个值，将其送入由步骤组成的简短**管道**，并把结果**写回**。执行取决于所配置的阶段。在依赖相对于 lookup、校验或脚本的顺序之前，请检查规则配置和执行跟踪。after-lookup 选项及其一次性行为将在下文说明。
+每条规则都会**读取**一个值，将其送入由步骤组成的简短**管道**，并把结果**写回**。规则在采购订单匹配之前运行；具体的各轮执行请参阅[规则何时运行](#when-rules-run)。如果某条规则必须相对于校验或脚本按固定顺序运行，请先检查执行日志。
 
 转换规则取代了组织过去为“总是裁剪这个字段”“映射这个供应商的单位代码”“添加我们 ERP 期望的前缀”或“把这个供应商的多行合并为一行合计”而编写的大多数小脚本 —— 用表单、实时预览，且无需代码。
 
@@ -51,11 +52,11 @@
 
 ## 启用转换规则
 
-转换规则由**组织管理员**按**文档类型**启用。
+转换规则由**组织管理员**按**文档类型**启用。该开关**默认关闭**：只要某个文档类型的开关处于关闭状态，即使存在规则，其规则也不会运行。
 
 1. 转到 **Settings → Document Processing → Document Types**。
 2. 点击文档类型卡片上的 **settings**（齿轮）图标。
-3. 打开 **Transformation Rules** 并打开开关。点击 **Manage transformation rules** 打开列表。
+3. 打开 **Transformation Rules** 并打开开关（在您打开之前它是关闭的）。点击 **Manage transformation rules** 打开列表。
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>文档类型的附加设置中的 Transformation Rules 开关</p></figcaption></figure>
 
@@ -63,15 +64,41 @@
 
 ## 规则列表
 
-该列表按运行顺序显示文档类型的所有规则，每条规则都有一句话摘要（“当 invoice\_id 为 abcd 时，取 invoice\_id，将其转为 UPPERCASE，再写回。”）、它的作用域（**Header**、**Table**、**Column**、**Routing**）、步骤数、来源，以及 **Log execution** 是否开启。可按作用域和 **Active / Inactive** 进行筛选、搜索，并使用 **⋮** 菜单复制或删除规则。
+该列表显示文档类型的所有规则，先按**优先级**、再按名称排序。这**不是**规则的运行顺序：处理文档时，先按作用域（请参阅[规则何时运行](#when-rules-run)）；优先级只决定一个作用域内部的顺序。
 
-与校验规则一样，规则来自三个来源：随 DocBits 提供的 **System default** 规则（点击 **Customize** 获取可编辑的副本）、**Customized** 系统规则（**Reset to Default** 恢复原始版本），以及您创建的 **Custom** 规则。
+### 规则卡片显示的内容
+
+* 左侧的**排名编号和拖动手柄**（请参阅[更改顺序](#change-the-order)）。
+* 规则**名称**以及说明其作用的一句话摘要。
+* **标签**：作用域（**Header**、**Table rows**、**Table column**、**Field group**、**Routing**）、步骤数、**once per doc**（Run only once per document）、**after lookup**（Also run after master data lookup）、规则的来源（见下文）、**created via assistant/MCP**（该规则由设置助手或通过 MCP 接口创建，而不是在构建器中创建），以及在记录日志时显示的 **Log execution**。
+* 谁在何时更改了该规则。
+* 一个 **Active** 开关。关闭规则会保留它，但使其不再运行。打开或关闭 **System default** 规则会为您创建它的专属副本。
+* 一个 **⋮** 菜单，包含 **Customize**（系统默认规则）、**Duplicate**、**Reset to default**（已自定义的系统规则）和 **Delete**。
+
+列表上方可以搜索、按作用域（**All**、**Header**、**Table**、**Column**、**Group**、**Routing**）以及 **Active / Inactive** 进行筛选，并使用 **Export**、**Import** 和 **New rule**。
+
+与校验规则一样，规则来自三个来源，以三种颜色和图例显示：随 DocBits 提供的 **System default** 规则（使用 **Customize** 获取可编辑的副本）、**Customized** 系统规则（**Reset to default** 恢复原始版本），以及您创建的 **Custom** 规则。
+
+### 更改顺序 <a id="change-the-order"></a>
+
+通过手柄将规则卡片拖到新位置。DocBits 会将新顺序保存为规则的**优先级**（0、1、2……）；编号较小的规则在其作用域内更早运行。只保存位置发生变化的规则。仅当没有启用搜索或筛选时才能拖动。如果您移动 **System default** 规则，DocBits 会先为您创建它的专属副本。
+
+当两条规则写入同一目标时，请有意识地使用该顺序（见下文）。
+
+### 导出和导入规则
+
+**Export** 会打开一个选择器，您在其中选择要导出的规则；DocBits 会将它们下载为一个 JSON 文件（`transformation_rules_<文档类型>_<日期>.json`）。**Import** 通过拖放或文件选择接收这样的文件。如果已存在具有相同 key 的规则，您可以选择如何处理冲突：
+
+* **Skip**：保留现有规则，忽略导入的规则。
+* **Rename**：以新的 key 导入该规则，与现有规则并存。
+
+导入完成后，结果列表会显示每条规则是 **created**、**revived**、**renamed**、**skipped** 还是 **failed**。可使用导出和导入在不同文档类型或环境之间迁移规则。在依赖导入的规则之前，请先在实时预览中检查它们。
 
 ## 创建规则
 
 点击 **New rule**。构建器左侧有三个步骤，右侧是 **Live preview**。在顶部，它会在您构建过程中用一句话概括该规则。
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>转换作用域：header field、table rows、table column 和 routing。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="规则构建器的作用域卡片（header field、table rows、table column 和 routing；此旧截图中未显示 Field group 卡片）。"><figcaption><p>规则构建器的作用域卡片。在当前版本中，<strong>Table column</strong> 之后还有第五张卡片 <strong>Field group</strong>。</p></figcaption></figure>
 
 ### 第 1 步 —— 更改什么以及在哪里
 
@@ -82,9 +109,10 @@
 | **Header field** | 每个文档一个值 | 一个 header field，例如 _Invoice Number_ | 每个文档一次 |
 | **Table rows** | 整条行项目行 —— 清空它们或添加行 | 一个数据表，例如 `INVOICE_TABLE` | 每个文档一次 |
 | **Table column** | 每个行项目行中的一个值 | 一个数据表和一个 column，例如 `INVOICE_TABLE` / `UNIT` | 每行一次 |
+| **Field group** | 布局中可重复分组（子分组）内的一个字段 | 一个 field group 以及其中的字段；来源可以是同一分组的另一个字段 | 每份分组副本一次 |
 | **Routing** | 文档的一个属性 —— 目前是子组织 | _sub-organisation_ | 每个文档一次 |
 
-然后输入 **Rule Name**（**Rule key** 由此生成），选择 **Target field** / **Table name** / **Target column**，并可选填 **Description**。**Log execution** 会为每次应用写入一条日志条目 —— 在调整规则时很有用。
+选择 **Field group** 时，还需要在 **Field group** 下选取该分组；如果文档类型的任何布局都没有可重复分组，该选择器为空。然后输入 **Rule Name**（**Rule key** 由此生成），选择 **Target field** / **Table name** / **Target column**，并可选填 **Description**。**Log execution** 会为每次应用写入一条日志条目 —— 在调整规则时很有用。
 
 ### 第 2 步 —— 何时运行
 
@@ -96,7 +124,7 @@
 | 选项 | 效果 |
 | --- | --- |
 | **Run only once per document** | 通常规则在每次保存时都会再次运行。启用此选项后，规则对某个文档**至多适用一次**，之后即完成。条件不匹配的那一轮不计入，因此规则仍可能在之后的某次保存中适用。对于每次保存都会再次更改值的步骤（见[幂等性](./#run-once-and-idempotency)），以及不应再次重建行的数据表规则，需要此选项。 |
-| **Run after lookup population (before PO match)** | _（较新版本）_ 在 lookup 数据（例如供应商主数据）填充之后、采购订单匹配之前，于额外的一轮中运行该规则。当规则需要某个由 lookup 提供的值时使用它。规则仍会在通常的各阶段运行。启用此选项的一次性规则会在提取后的那一轮中被暂缓；如果 lookup 被跳过，后续的某一轮仍可能应用它。 |
+| **Also run after master data lookup** | 在 lookup 数据（例如供应商主数据）填充之后、采购订单匹配之前，于额外的一轮中运行该规则。当规则需要某个由 lookup 提供的值时使用它。规则仍会在通常的各阶段运行。启用此选项的一次性规则会在提取后的那一轮中被暂缓；如果 lookup 被跳过，后续的某一轮仍可能应用它。 |
 
 ### 第 3 步 —— 管道
 
@@ -185,9 +213,9 @@ Table rows **INVOICE\_TABLE** · 仅在 _Supplier ID is HP0000278_ 时 · Clear 
 
 Header field **Purchase Order** · 仅在 _Purchase Order is empty_ 时 · **Read from** _Invoice Number_ → Trim → Change case UPPERCASE。
 
-<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>规则及其实时预览：<code>po-4711</code> 在 <code>purchase_order</code> 中变为 <code>PO-4711</code>。在测试文档类型上的示例规则。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>规则及其实时预览：<code>po-4711</code> 在 <code>purchase_order</code> 中变为 <code>PO-4711</code>。带有示例值的示例规则。</p></figcaption></figure>
 
-有些供应商把订单号印在提取功能期望发票编号的位置。此时 **Invoice Number** 中存放的是 PO 编号，而 **Purchase Order** 为空，采购订单匹配器找不到可匹配的内容。该规则在匹配开始之前复制该值。在开发系统上的一次测试中，一个正好存在此问题的文档在使用该规则保存后，从 _not matched_ 变为 _fully matched_（2 of 2 lines）。该规则仅在 **Purchase Order** 为空时运行，因此它绝不会覆盖已正确提取的编号。
+有些供应商把订单号印在提取功能期望发票编号的位置。此时 **Invoice Number** 中存放的是 PO 编号，而 **Purchase Order** 为空，采购订单匹配器找不到可匹配的内容。该规则在匹配开始之前复制该值。一个正好存在此问题的文档在使用该规则保存后，可以从 _not matched_ 变为 _fully matched_。该规则仅在 **Purchase Order** 为空时运行，因此它绝不会覆盖已正确提取的编号。
 
 ### 让物料编号可与采购订单匹配
 
@@ -222,17 +250,26 @@ Table column **INVOICE\_TABLE / ITEM\_NUMBER** · 始终 · Affix：去除前缀
 
 **Routing** 规则不会更改字段。当它的条件匹配时，它会在文档上标记一个属性 —— 目前是**子组织**。选择 **Assign a fixed sub-organisation** 并从列表中选取，或使用 **Map from a field** 将已提取字段的值映射到子组织。该文档随即属于该子组织，并带有其用户、权限和设置。不是有效子组织的值绝不会被写入。
 
-## 规则何时运行
+## 规则何时运行 <a id="when-rules-run"></a>
 
-* **在处理过程中**，即提取之后，并且在较新版本中对于配置为使用它的规则还会有一轮额外的 after-lookup 执行。启用该选项的一次性规则会在提取后的那一轮中被暂缓；如果 lookup 被跳过，后续的某一轮仍可能应用它。脚本的相对顺序取决于其触发器。
+* **在处理过程中**，即提取之后，对于已开启 **Also run after master data lookup** 的规则，还会在主数据查找之后有一轮额外的执行。启用该选项的一次性规则会在提取后的那一轮中被暂缓；如果 lookup 被跳过，后续的某一轮仍可能应用它。脚本的相对顺序取决于其触发器。
 * 在提取数据发生更改的文档的**每次保存**时。未启用 **Run only once per document** 的规则每次都会再次应用。
-* 在一轮之内，规则按作用域依次运行，顺序为：**Header → Routing → Table rows → Table column**。因此，column 规则也会应用于数据表规则刚刚添加的行。在同一作用域内，规则先按优先级、再按 key 运行。
+* 在一轮之内，规则按以下顺序运行：**Header** 和 **Field group** 规则一起（按优先级）→ **Routing** → **Table rows** → **Table column**。因此，column 规则也会应用于数据表规则刚刚添加的行。在同一作用域内，规则先按优先级、再按规则 key 运行。因此，设置页面上列表的顺序（跨所有作用域的优先级）并不是跨作用域的运行顺序。
+
+### 当多条规则写入同一目标时 <a id="when-several-rules-write-the-same-target"></a>
+
+DocBits 不会在第一条匹配的规则处停止。**每一条条件匹配的规则都会运行**，依次写入各自的目标。如果两条规则写入同一个字段，后运行的规则会覆盖先运行的规则的结果。请优先为每个目标只设一条规则，或者通过优先级（拖放）设置，使应当胜出的规则最后运行。
+
+### 错误
+
+* 如果无法评估某条规则的条件，该规则视为**不匹配**并被跳过；错误会写入日志。
+* 如果 **Extract** 或 **Find & replace** 步骤中的正则表达式耗时过长，DocBits 会终止它，并使该值**保持不变**。
 
 ### 仅运行一次与幂等性
 
 大多数步骤在其自身的输出上运行时结果相同 —— 裁剪一个已裁剪的值、再次映射 `PCE`、添加一个已存在的前缀。这些规则可以安全地在每次保存时运行。
 
-当前编辑器将 **Take a slice**、**Extract** 和 **Find & replace** 视为位置相关的步骤，并要求 **Read from another field**，因此它们的输入与目标保持分离。**Run only once per document** 不会消除此限制。如果需求是有条件地替换前缀，请使用 [PO 前缀教程中的两个 Affix 步骤](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix)。
+当前编辑器将 **Take a slice**、**Extract** 和 **Find & replace** 视为位置相关的步骤，并要求 **Read from another field**，因此它们的输入与目标保持分离。**Run only once per document** 不会消除此限制。如果需求是有条件地替换前缀，请使用 [PO 前缀示例中的两个 Affix 步骤](correct-po-number-ocr-error.md)。
 
 ## 转换规则与采购订单匹配
 
@@ -253,7 +290,7 @@ Table column **INVOICE\_TABLE / ITEM\_NUMBER** · 始终 · Affix：去除前缀
 
 ## 日志
 
-启用 **Log execution** 后，规则的每次应用都会写入 **Document Types → (document type) → Logs**，并带有结果（已应用、无更改、已跳过）、文档，以及（对于被跳过的规则）说明原因的条件跟踪。见[读取条件跟踪](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs)。
+启用 **Log execution** 后，规则的每次应用都会写入 **Document Types → (document type) → Logs**，并带有结果（已应用、无更改、已跳过）、文档，以及（对于被跳过的规则）说明原因的条件跟踪。请参阅[规则执行日志](../rule-execution-logs.md)和[读取条件跟踪](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs)。
 
 ## 最佳实践
 
@@ -273,7 +310,8 @@ Table column **INVOICE\_TABLE / ITEM\_NUMBER** · 始终 · Affix：去除前缀
 | 数据表在每次保存时都会多出一行 | 一个 **Add a row** 步骤前面没有 **Clear all rows**。请先添加清空步骤，或启用 run once。 |
 | 保存后采购订单匹配丢失 | 某条数据表规则替换了已匹配的行。文档上的原因会指明该规则；让规则重现相同的行，或将其设置为仅运行一次。 |
 | 转换之后匹配规则从不运行 | 规则更改了行数；调整匹配规则的激活条件。 |
-| 规则需要供应商主数据中的值，但该值仍为空 | 启用 **Run after lookup population (before PO match)**。 |
+| 规则需要供应商主数据中的值，但该值仍为空 | 启用 **Also run after master data lookup**。 |
+| 某个字段的值与规则应写入的不同 | 可能是另一条规则稍后写入了同一目标。检查列表中的顺序（排名编号）和按作用域的运行顺序；后运行的规则胜出。 |
 | 日期未被重新格式化 | Reformat date 期望输入为 `YYYY-MM-DD`。 |
 
 ## 相关
@@ -285,4 +323,4 @@ Table column **INVOICE\_TABLE / ITEM\_NUMBER** · 始终 · Affix：去除前缀
 
 ## 详细的实操培训
 
-[完整的实操概览和九个管理员教程](complete-practical-guide.md) 涵盖所有已审核的转换操作、经过测试的示例、反例以及当前预览的限制。
+[转换规则：实操示例](complete-practical-guide.md) 汇集了每个步骤经过测试的输入和结果、反例、预览的限制，以及九个简短的视频教程。

@@ -1,16 +1,22 @@
 # ERP 供应商验证
 
 {% hint style="info" %}
-**从版本 11.48.0 起可用** — 需要 `OPENSEARCH_ENABLED` 许可证。
+**前提条件：**必须为您的组织启用全文搜索（偏好设置 `OPENSEARCH_ENABLED`）；请参阅[全文搜索与向量搜索函数](../fulltext-search-functions.md)。
 {% endhint %}
+
+您的组织必须已为 ERP 主数据（供应商、采购订单、客户、物料）建立索引。请咨询您的 DocBits 联系人是否已设置。
 
 ## 此脚本的作用
 
 验证发票上的供应商是否存在于已编入 OpenSearch 索引的 ERP 主数据中。如果在 ERP 中找不到该供应商，则会将该字段标记为无效。此脚本通过搜索 ERP 索引而非查找表，补充现有的 `is_supplier_valid()` 函数。
 
+{% hint style="warning" %}
+**名称搜索是近似搜索：**按供应商名称搜索也可能返回相似的供应商，因此与真实供应商仅相近的名称也可能被判定为有效。如果文档带有供应商编号，请优先使用下面的“使用供应商编号进行验证”变体。
+{% endhint %}
+
 ## 触发条件
 
-文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`
+文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
 
 ## 完整脚本
 

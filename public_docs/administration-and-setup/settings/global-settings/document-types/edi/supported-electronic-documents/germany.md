@@ -4,21 +4,9 @@ description: "XRechnung 从 1.0 到 3.0.2 共有十三个版本名称，每个�
 
 # 德国
 
-在测试原始文件之前，使用本指南确定已配置的格式系列和版本范围。
+本指南说明 DocBits 为德国配置了哪些电子发票格式、这些条目涵盖哪些版本和语法，以及它们在设置中的位置。同时说明在测试收到的德国电子发票之前需要检查什么。
 
 [所有国家和支持范围](README.md)
-
-## 国家说明视频
-
-本地化旁白和 WebVTT 字幕说明格式选择、配置和验收检查。
-
-此只读演示展示该国家或地区在 DocBits 中的现有配置。请检查实际使用的来源和活动版本，并在您自己的组织中测试有代表性的发票、贷项通知单和导出。
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/zh.mp4" %}
-
-[德国 — 国家说明视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/zh.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/zh.vtt)
 
 ## 变体与版本限制
 
@@ -28,158 +16,131 @@ XRechnung 从 1.0 到 3.0.2 共有十三个版本名称，每个版本均有 CII
 
 语法、发布版本和业务规范是不同的选择。不要根据共用的 1p0 标记推断 Factur-X 发布版本。
 
-这些表格记录了 2026 年 10 月 17 日对开发环境目录及相应处理代码的检查结果。它们说明有哪些规则和配置组件可用，并不代表对所有文件、法律要求或生产部署的认证。组织配置可以覆盖默认规则。
+## 格式和组件
 
-## 已检查的规则和组件矩阵
+该表中的每种格式都配置了全部四个组件（识别、转换、预览和提取路径）。文档类型是查找配置时所用的类型。转换仍可通过发票映射将文档分类为贷项通知单，因此请测试一份贷项通知单并检查保存的文档类型。
 
-| 准确格式名称 | 规则文档键 | 可用组件 |
-| --- | --- | --- |
-| `EDNA UTILITY CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.3 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.3 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG ORDER` | `PURCHASE_ORDER` | C / T / P / E |
-| `XRECHNUNG ORDER RESPONSE` | `ORDER_CONFIRMATION` | C / T / P / E |
-| `ZUGFERD 1.0 BASIC` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 1.0 COMFORT` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 1.0 EXTENDED` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.2` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.3.2` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.4` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.5 CII` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.5 UBL` | `INVOICE` | C / T / P / E |
+### XRechnung
 
-C = 分类，T = Transformation，P = Preview，E = Extraction Paths。文档键用于查找规则或配置，不能保证最终保存的 invoice_type 值。转换可以通过 INVOICE 映射将文档分类为贷项通知单。
+XRechnung 是德国面向公共机构及其供应商的电子发票标准。它以 EN 16931 为基础，提供 **CII** 和 **UBL** 两种语法。DocBits 为下列每个版本的两种语法都提供了格式名称（共 26 个）。对于 3.0、3.0.1 和 3.0.2 版本，CII 格式还有单独的贷项通知单条目。
 
-短横线表示状态检查未报告该准确格式与文档键组合的专用组件。这不排除使用共享或回退映射的可能性。在依赖此处理路径之前，请验证实际生效的映射选择逻辑，并测试有代表性的文件。
+| 版本 | 说明 | CII | UBL | CII 贷项通知单 | 实用说明 |
+| --- | --- | --- | --- | --- | --- |
+| 1.0 | 早期版本 | 是 | 是 | - | 为历史文档保留。 |
+| 1.1 | 早期版本 | 是 | 是 | - | 为历史文档保留。 |
+| 1.2 | 早期版本 | 是 | 是 | - | 为历史文档保留。 |
+| 1.2.1 | 早期版本 | 是 | 是 | - | 为历史文档保留。 |
+| 1.2.2 | 早期版本 | 是 | 是 | - | 为历史文档保留。 |
+| 2.0 | 重大重构，更新了验证规则 | 是 | 是 | - | 上一代。 |
+| 2.0.1 | 2.0 的错误修复版本 | 是 | 是 | - | 上一代。 |
+| 2.1 | 增强的 Schematron 验证规则 | 是 | 是 | - | 上一代。 |
+| 2.2 | 新增业务规则 | 是 | 是 | - | 上一代。 |
+| 2.3 | 与 Peppol 对齐 | 是 | 是 | - | 上一代。 |
+| 3.0 | 当前一代，与最新的 EN 16931 更新保持一致 | 是 | 是 | 是 | 新文档请使用此版本，除非您的供应商发送的是更早的版本。 |
+| 3.0.1 | 3.0 的维护版本（修正、更新的业务规则和 Schematron 验证） | 是 | 是 | 是 | 与 3.0 属于同一系列。 |
+| 3.0.2 | 3.0 的维护版本（修正、更新的业务规则和 Schematron 验证） | 是 | 是 | 是 | 与 3.0 属于同一系列。 |
 
-### 其他配置名称
+供应商使用的版本在 XML 内部声明（自定义标识）。查找匹配的格式名称时，请使用文件中的版本，而不是您预期的版本。您在设置中搜索的格式名称形式为 `XRECHNUNG <版本> <CII 或 UBL>`，例如 `XRECHNUNG 3.0.2 UBL`。
 
-这些名称在所检查的目录中有配置条目，但没有独立的分类规则。通用格式系列或更细化的格式识别可能会选中兼容的处理路径。仅有这些条目，并不能证明系统能够自动检测相应发布版本或业务规范。
+字段映射和配置请参阅 [XRechnung 概览](../xrechnung/README.md)和 [XRechnung 字段映射](../xrechnung/mapping-xrechnung-in-docbits/README.md)。
 
-- `ZUGFERD 1.0`
-- `ZUGFERD 2.1 BASIC`
-- `ZUGFERD 2.1 BASIC WL`
-- `ZUGFERD 2.1 EN16931`
-- `ZUGFERD 2.1 EXTENDED`
-- `ZUGFERD 2.1 MINIMUM`
-- `ZUGFERD 2.2 BASIC`
-- `ZUGFERD 2.2 BASIC WL`
-- `ZUGFERD 2.2 EN16931`
-- `ZUGFERD 2.2 EXTENDED`
-- `ZUGFERD 2.2 MINIMUM`
-- `ZUGFERD 2.3`
-- `ZUGFERD 2.3 BASIC`
-- `ZUGFERD 2.3 BASIC WL`
-- `ZUGFERD 2.3 EN16931`
-- `ZUGFERD 2.3 EXTENDED`
-- `ZUGFERD 2.3 MINIMUM`
-- `ZUGFERD 2.3.2 BASIC`
-- `ZUGFERD 2.3.2 BASIC WL`
-- `ZUGFERD 2.3.2 EN16931`
-- `ZUGFERD 2.3.2 EXTENDED`
-- `ZUGFERD 2.3.2 MINIMUM`
-- `ZUGFERD 2.4 BASIC`
-- `ZUGFERD 2.4 BASIC WL`
-- `ZUGFERD 2.4 EN16931`
-- `ZUGFERD 2.4 EXTENDED`
-- `ZUGFERD 2.4 MINIMUM`
-- `ZUGFERD 2.5 CII BASIC`
-- `ZUGFERD 2.5 CII BASIC WL`
-- `ZUGFERD 2.5 CII EN16931`
-- `ZUGFERD 2.5 CII EXTENDED`
-- `ZUGFERD 2.5 CII MINIMUM`
-- `ZUGFERD 2.5 UBL BASIC`
-- `ZUGFERD 2.5 UBL BASIC WL`
-- `ZUGFERD 2.5 UBL EN16931`
-- `ZUGFERD 2.5 UBL EXTENDED`
-- `ZUGFERD 2.5 UBL MINIMUM`
+#### 默认预览
 
-### Factur-X / ZUGFeRD：不要臆测发布版本
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-cii-preview.png" alt="CII 语法 XRechnung 发票的 DocBits 默认预览"><figcaption><p>XRechnung CII 发票的 DocBits 默认预览（所有版本的预览布局相同）。</p></figcaption></figure>
 
-协调统一的 CII Guideline ID 可以标识格式系列和业务规范，但多个发布版本可能使用相同的 1p0 标记。Factur-X XMP Version 1.0 是架构标记，并非 1.08 或 1.09 这样的发布版本。ZUGFeRD XMP 可以声明其版本。如果缺少权威元数据，请保留通用格式系列的识别结果，并向发送方确认原始文件。
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-ubl-preview.png" alt="UBL 语法 XRechnung 发票的 DocBits 默认预览"><figcaption><p>XRechnung UBL 发票的 DocBits 默认预览（所有版本的预览布局相同）。</p></figcaption></figure>
 
-MINIMUM 和 BASIC WL 可能不包含后续处理所需的行项目信息。BASIC、EN16931/COMFORT 和 EXTENDED 涵盖的数据范围各不相同。数据更全面的业务规范可能包含提取映射未使用的字段。请用真实样例检查必需字段。
+### XRechnung 订单文档
 
-## 在 DocBits 中查找映射
+| 格式 | 文档类型 |
+| --- | --- |
+| `XRECHNUNG ORDER` | 采购订单 |
+| `XRECHNUNG ORDER RESPONSE` | 订单确认 |
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-germany-zh.png" alt="德国"><figcaption><p>真实开发界面：具有代表性的格式及其可用配置组件。其他版本列于矩阵中。</p></figcaption></figure>
+### ZUGFeRD 及其他
 
-## 验收检查
+| 格式 | 文档类型 |
+| --- | --- |
+| `EDNA UTILITY CII` | 发票 |
+| `ZUGFERD 1.0 BASIC` | 发票 |
+| `ZUGFERD 1.0 COMFORT` | 发票 |
+| `ZUGFERD 1.0 EXTENDED` | 发票 |
+| `ZUGFERD 2.2` | 发票 |
+| `ZUGFERD 2.3.2` | 发票 |
+| `ZUGFERD 2.4` | 发票 |
+| `ZUGFERD 2.5 CII` | 发票 |
+| `ZUGFERD 2.5 UBL` | 发票 |
 
-组件检查只能确认配置存在，并非针对所有版本的端到端处理测试。请测试准确的数据载荷，以及集成所需的发票或贷项通知单处理路径。
+<details>
+
+<summary>其他配置名称</summary>
+
+这些名称有配置条目，但没有独立的识别规则。通用格式系列或更细化的格式识别可能会选中兼容的处理路径。仅有这些条目，并不能证明系统能够自动检测相应发布版本或业务规范。
+
+* `ZUGFERD 1.0`
+* `ZUGFERD 2.1 BASIC`
+* `ZUGFERD 2.1 BASIC WL`
+* `ZUGFERD 2.1 EN16931`
+* `ZUGFERD 2.1 EXTENDED`
+* `ZUGFERD 2.1 MINIMUM`
+* `ZUGFERD 2.2 BASIC`
+* `ZUGFERD 2.2 BASIC WL`
+* `ZUGFERD 2.2 EN16931`
+* `ZUGFERD 2.2 EXTENDED`
+* `ZUGFERD 2.2 MINIMUM`
+* `ZUGFERD 2.3`
+* `ZUGFERD 2.3 BASIC`
+* `ZUGFERD 2.3 BASIC WL`
+* `ZUGFERD 2.3 EN16931`
+* `ZUGFERD 2.3 EXTENDED`
+* `ZUGFERD 2.3 MINIMUM`
+* `ZUGFERD 2.3.2 BASIC`
+* `ZUGFERD 2.3.2 BASIC WL`
+* `ZUGFERD 2.3.2 EN16931`
+* `ZUGFERD 2.3.2 EXTENDED`
+* `ZUGFERD 2.3.2 MINIMUM`
+* `ZUGFERD 2.4 BASIC`
+* `ZUGFERD 2.4 BASIC WL`
+* `ZUGFERD 2.4 EN16931`
+* `ZUGFERD 2.4 EXTENDED`
+* `ZUGFERD 2.4 MINIMUM`
+* `ZUGFERD 2.5 CII BASIC`
+* `ZUGFERD 2.5 CII BASIC WL`
+* `ZUGFERD 2.5 CII EN16931`
+* `ZUGFERD 2.5 CII EXTENDED`
+* `ZUGFERD 2.5 CII MINIMUM`
+* `ZUGFERD 2.5 UBL BASIC`
+* `ZUGFERD 2.5 UBL BASIC WL`
+* `ZUGFERD 2.5 UBL EN16931`
+* `ZUGFERD 2.5 UBL EXTENDED`
+* `ZUGFERD 2.5 UBL MINIMUM`
+
+</details>
+
+有关 Factur-X 和 ZUGFeRD 版本号的规则，请参阅 [Factur-X / ZUGFeRD：不要臆测发布版本](README.md#factur-x--zugferd不要臆测发布版本)。
+
+## 视频演示
+
+本短视频介绍德国的格式选择和配置。
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/zh.mp4" %}
 
 ## 检查组织中的格式
 
-1. 保留原始 XML 或内嵌 XML 的 PDF。查看命名空间、架构或自定义标识，以及声明的版本和业务规范。
-
-2. 针对适用的业务文档，打开设置 → 文档类型 → E-Doc。搜索指南中所列的准确电子文档格式名称。
-
-3. 检查实际生效的 Default 或 Custom 来源及其活动配置版本。查看 Transformation、Preview 和 Extraction Paths。保存草稿不会将其激活。
-
-4. 针对所需的每一种语法、版本和业务文档，测试有代表性的原始文件。验证关键字段、金额、税额、发票或贷项通知单分类，以及 ERP 导出结果。
-
-5. 单独确认验证策略和传输方式。保留自定义映射，并在重新启动现有文档之前检查审批和导出历史。
+请保留原始 XML（或内嵌 XML 的 PDF），并从中读取声明的版本或业务规范。然后打开 **设置 → 文档处理 → 文档类型 → 发票 → 电子文档**，搜索上表中的准确格式名称。通用流程（包括测试和安全激活）请参阅[检查组织中的格式](README.md#检查组织中的格式)。各组件的含义请参阅[正确理解支持矩阵](README.md#正确理解支持矩阵)。
 
 ## 相关格式参考
 
-- [🇩🇪 XRECHNUNG 1.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.0.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.0.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.3 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.3 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.2 UBL](germany.md)
-- [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 BASIC](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 COMFORT](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 EXTENDED](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
-- [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
-- [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)
-- [🇩🇪 ZUGFERD 2.5](zugferd-2-5.md)
+<details>
+
+<summary>各格式详细页面</summary>
+
+* [🇩🇪 XRECHNUNG，所有版本 1.0 至 3.0.2（CII 和 UBL）](germany.md#xrechnung)
+* [ZUGFeRD 概览与配置](../zugferd/README.md)
+* [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
+* [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
+* [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
+* [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)
+* [🇩🇪 ZUGFERD 2.5](zugferd-2-5.md)
+
+</details>

@@ -161,6 +161,6 @@ Then: **Assign document to:** Approval owner
 
 在计算出附加费之后，您可能想通知特定用户来批准订单确认。为此可以使用通知卡片。
 
-<figure><img src="../../../.gitbook/assets/workflow_notification_card_overview.png" alt="Workflow Notification Card"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/workflow-notification-card-20261207-zh.png" alt="未保存的 Workflow 草稿“然后…”部分中的“任务”卡片"><figcaption></figcaption></figure>
 
 根据设置，该用户会在 DocBits 中获得一个新任务，并可选地收到一封邮件，通知其有新任务。

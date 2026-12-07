@@ -1,8 +1,8 @@
 # 实用函数
 
-用于字符串处理、数学运算、日期操作、正则表达式和数据类型的内置函数。
+这些函数用于清理值、比较名称、用正则表达式从文档文本中提取值，以及处理日期。其中大多数函数的行为与同名的 Python 函数相同；具备基本的 Python 知识会有帮助。有关 Python 的一般行为，请参阅 Python 文档。
 
-**来源：** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+脚本在 **设置 → 文档类型**（**文档处理**组）下创建：在文档类型上选择 **Scripts**；请参阅[启用和管理脚本](../script-activation-and-management.md)。
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**德国客户的常见情况：** 交货日期通常以“KW 12”的形式表示。模式：
+**日历周：**交货日期通常写成日历周，例如德语文档中的“KW 12”。模式：
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Debug output (for testing only)
 ```
 
 {% hint style="warning" %}
-`print()` 仅用于调试。输出会写入服务器日志，不会显示给用户。
+`print()` 仅用于调试。输出会写入服务器日志，不会显示给用户，管理员也看不到。如需让中间结果可见，请用 `set_field_as_invalid()` 或 `set_field_as_valid()` 将其显示为验证消息，并在测试后移除该消息。
 {% endhint %}

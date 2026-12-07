@@ -1,43 +1,42 @@
-# Docbits 总费用计算脚本
+# 计算费用总额
 
-“计算总费用”脚本可自动汇总发票文档中的各种费用和额外金额。本指南将介绍脚本的设置、逻辑和应用，帮助你准确计算文档中的总费用。
+## 此脚本的作用是什么？
 
-### 用途
+将附加费用（此处为运费和包装费）相加，并将总和写入字段 `total_charges`。当您的文档将费用放在不同的字段中，而导出需要一个总额时，请使用它。
 
-此脚本旨在动态计算发票总费用，方法是累加不同类型的费用，例如基本费用、运费（Fracht）和包装费（Verpackung）。随后，脚本会将计算结果更新到发票的总费用字段中，确保账单信息准确无误。
+## 使用前须知
 
-### 脚本概览
+字段名 `additional_amount_2`（运费）和 `additional_amount`（包装费）以及目标字段 `total_charges` 只是示例。请将它们替换为您的文档类型的字段。
 
-脚本会从指定字段中获取值，将其转换为浮点数并求和，然后使用结果更新 `total_charges` 字段。如果 `total_charges` 字段不存在，脚本会创建该字段并设置相应的值。
+## 触发条件
 
-#### 代码片段
+文档类型为 **INVOICE** 时触发 `AFTER_FORMATTING`。触发方式在创建脚本时选择；请参阅[示例脚本](README.md#triggers)。
+
+## 完整脚本
 
 ```python
-total_charges = get_field_value(fields_dict, 'total_charges', None)
-fracht = get_field_value(fields_dict, 'additional_amount_2', None)
-verpackung = get_field_value(fields_dict, 'additional_amount', None)
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Initialize total to 0
-total = 0
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # ignore values that are not plain numbers
 
-# Add fracht to total if it exists
-if fracht:
-    fracht = float(fracht)
-    total += fracht
-
-# Add verpackung to total if it exists
-if verpackung:
-    verpackung = float(verpackung)
-    total += verpackung
-
-# Formatting the total to two decimal places
-formatted_total = "{0:.2f}".format(total)
-
-# Checking if the total_charges field exists and updating or creating accordingly
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', formatted_total)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', formatted_total)
+# set_field_value creates the field if it does not exist
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## 分步说明
+
+1. 用 `get_field_value()` **读取运费和包装费金额**。
+2. **累加为数字的值**。空字段按 0 计算，不是纯数字的值会被跳过，而不会使脚本中断。
+3. 将**总和**保留两位小数写入 `total_charges`。如果该字段不存在，会自动创建。
+
+## 使用的函数
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — 读取字段值
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — 写入字段值，必要时创建该字段

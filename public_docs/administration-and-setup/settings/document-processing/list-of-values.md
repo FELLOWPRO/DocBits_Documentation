@@ -1,22 +1,14 @@
 # 值列表
 
-## 视频教程：主数据与值列表
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/zh.mp4" %}
-DocBits 中的主数据来源、值列表与主数据设置
-{% endembed %}
-
-视频演示了主数据来源、值列表以及文档类型的主数据设置。
-
 值列表为文档字段提供预定义选项。字段可以使用列表在验证时显示选项。标签可以有翻译，技术值在各语言中保持一致。
 
 ## 打开列表
 
-在设置中打开主数据及值列表。使用左侧的 **搜索列表** 查找列表，再点击名称，在右侧打开其条目。带星号的文件夹表示系统列表；名称旁的数字表示已加载的条目数量。
+打开**设置 → 文档处理**（侧边栏分组**文档处理**），展开 **Lookup Master Data**，然后选择 **List of Values**。使用左侧的 **搜索列表** 查找列表，再点击名称，在右侧打开其条目。带星号的文件夹表示系统列表；名称旁的数字表示已加载的条目数量。
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-zh.png" alt="值列表；已配置的名称已隐藏。"><figcaption><p>值列表；已配置的名称已隐藏。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-zh-20261031.png" alt="选中的系统列表在右侧打开条目表格。A-Z 和 Z-A 对值排序；添加行打开表单。条目值和自定义名称已隐藏；ISO Currency 等系统列表名称是已有配置数据。"><figcaption><p>选中的系统列表在右侧打开条目表格。A-Z 和 Z-A 对值排序；添加行打开表单。条目值和自定义名称已隐藏；ISO Currency 等系统列表名称是已有配置数据。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-zh-20261031.png" alt="选中的系统列表在右侧打开条目表格。A-Z 和 Z-A 对值排序；添加行打开表单。"><figcaption><p>选中的系统列表在右侧打开条目表格。A-Z 和 Z-A 对值排序；添加行打开表单。</p></figcaption></figure>
 
 ## 创建列表
 
@@ -44,12 +36,16 @@ DocBits 中的主数据来源、值列表与主数据设置
 
 在条目表单中选择 **语言** 并填写 **标签**。点击 **添加翻译**，加入另一种语言及其标签。保存前，填写完整或移除额外的空翻译行。可以移除的翻译行旁有垃圾桶；点击后先从表单中移除该行，再保存以应用修改。系统条目或继承的翻译可能有受保护字段，只修改本组织可编辑的数据。
 
-## 导入和导出
-
-当前列表界面不提供批量导入或导出命令，也没有从 **行动** 菜单导入 CSV 的入口。请使用 **添加行** 逐条录入值，并在保存前核对技术值、语言和标签。
-
 ## 关联字段并测试
 
 在文档类型的字段配置中选择相应列表，保存预期配置。用代表性文档检查显示选项、实际保存的值、验证和 ERP 映射。
 
 列表中的标签翻译不改变技术值。没有当前语言的标签时，会显示技术值。本页图片展示列表浏览和未保存的空白表单，不表示已经创建、删除、导入条目或验证了保存后的配置及 ERP 映射结果。
+
+## 视频教程：主数据与值列表
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/zh.mp4" %}
+DocBits 中的主数据来源、值列表与主数据设置
+{% endembed %}
+
+视频演示了主数据来源、值列表以及文档类型的主数据设置。

@@ -1,32 +1,58 @@
 # Infrastructure
 
-The **Infrastructure** page gives administrators a live view of where every part of the platform runs (EU or US) and whether processing is healthy. It is read-only, so nothing here is configured.
+The **Infrastructure** page gives administrators a read-only view of where every part of the platform runs (EU or US), how a document flows through DocBits, and whether processing is healthy. Nothing on this page is configured here; the only actions are links to the pages where you change something (**Activate**, **Edit**) and **Refresh** or **Retry** buttons.
 
 > **Access:** Infrastructure is an admin-only page. Open **Settings → Organization & Access → Infrastructure**.
 
-The page has three tabs. Each one loads its data the first time you open it, so switching back and forth does not re-fetch everything.
+The page has six tabs. **Document flow** opens by default. Each tab can be opened directly through a link, so other settings pages can send you to the right place.
 
 | Tab | Answers |
 |-----|---------|
-| **Topology** | Where does each component run, and how does a document travel through DocBits? |
+| **Document flow** | How does a document travel through DocBits, and which optional steps are active for your organization? |
+| **Import channels** | Which FTP folders and email inboxes feed documents into your organization? |
+| **Search index** | Is the search index active, and how many of your documents are indexed? |
+| **Architecture** | Where does each component run, and are the critical ones healthy? (Formerly called **Topology**.) |
 | **Processing** | Are the document-processing steps running, and is work backing up? |
 | **Scheduled Tasks** | Are the recurring background jobs firing on schedule? |
 
-## Topology
+## Document flow
 
-**Topology** opens by default. It shows the platform in two views: **Architecture** and **Process**. Use the toggle above the diagram to switch between them; the indicator beside it reads **live** while the view is streaming its state.
+The **Document flow** tab shows a static diagram of the path a document takes. It is not animated.
+
+* **Entry:** **Email inbox**, **FTP folder** and **Web upload**. Email and FTP show a counter such as "2 of 3 active", or "not set up", plus a region badge; clicking them opens **Import channels**. Web upload is always on.
+* **Stages:** API, OCR, Extraction, PO Matching, Auto Accounting and Export.
+* **Datastores:** a bar underneath shows **Database** and **File storage**.
+
+PO Matching and Auto Accounting are optional. Each carries an **Active** or **Inactive** chip. An inactive stage is greyed out and offers an **Activate** link: for PO Matching it leads to **Document Types**, for Auto Accounting to the **Order & Finance** module settings.
+
+## Import channels
+
+The **Import channels** tab lists the sources that feed your organization. Use the switch at the top to show **FTP folder** or **Email inbox**. The **Edit** button opens the import settings, where you change them.
+
+* **FTP folder:** a region banner shows whether the FTP target runs in your organization's region and names the target host. Below it, each source shows its type and server URL, an **Active** or **Inactive** chip, the import directory, the archive directory, whether subfolders are included, and a region override if one is set. Credentials are never shown.
+* **Email inbox:** each mailbox shows its address, protocol, folder, whether it is a shared mailbox, and an **Active** or **Inactive** chip.
+
+If nothing is configured, the tab says so. If loading fails, use **Retry**.
+
+## Search index
+
+The **Search index** tab shows how far your documents are indexed for search.
+
+* If the full-text search module is switched off, a banner says it is not active and offers **Activate**, which leads to the **Dashboards & Analytics** module settings.
+* Otherwise the tab shows the path from the database to the search index with region badges, and three coverage bars: **slim**, **text** and **vector**. Each bar compares the indexed documents with the documents in the database and shows a percentage. The vector bar reads **off** when vector search is not enabled for your organization.
+* A hint appears when database and search index run in different regions. Use **Retry** if loading fails.
+
+## Architecture
+
+The **Architecture** tab draws the platform as lanes of component cards: Edge / Web, Core API, Import, Background Services, Modules, Data and Authentication. Arrows show the connections between the cards. There is no view toggle and no live or play control; the diagram is a snapshot taken when you open the tab.
 
 A banner above the diagram summarizes the region check:
 
-* **Green**: all components run in your organization's region, and the banner names that region (for example **EU**).
-* **Red**: a component that is marked as critical runs outside your organization's region.
-* **Amber**: the advisory notice names components that sit in another region even though the overall check passes. That is a region difference, not a failure.
+* **Green**: all components run in your organization's region, and the banner names that region (for example **EU**). It is not shown while an advisory is present.
+* **Red**: a critical component runs outside your organization's region ("A component is in the WRONG region").
+* **Amber**: **Cross-region (non-blocking)** names non-critical components that sit in another region. That is a region difference, not a failure.
 
-### Architecture view
-
-The architecture view draws the platform as lanes of component cards, for example Edge / Web, Core API, Import, Background Services and Modules. Arrows show the connections between the cards.
-
-Each card shows the component name, a region badge and, for critical components, a health dot that turns green when the component answers and shows its latency in milliseconds when a value is reported.
+Each card shows the component name and a region badge, with the host in a tooltip. Critical components (Database, Cache/Queue and Search Store) also show a health dot: green with the latency in milliseconds when the component answers, red when it does not.
 
 | Badge | Meaning |
 |-------|---------|
@@ -34,50 +60,42 @@ Each card shows the component name, a region badge and, for critical components,
 | **SHARED** | A global component such as the CDN that has no single region. This is expected. |
 | **EU ⓘ** / **US ⓘ** | The component runs in another region and is reported as an advisory. |
 | **EU ⚠** / **US ⚠** | The component runs in another region and is reported as an error. Raise it with support. |
-| Grey badge, no mark | The region of this component is not known. |
-
-### Process view
-
-The process view animates a single document through the pipeline: the **Email**, **FTP** and **Web** entry sources converge on **API**, then pass **OCR**, **Extraction**, **PO matching**, **Auto Accounting** and **Export**. Every stage connects down to a datastore bar with **Postgres** and file storage. A caption names the step currently being animated, and the play button pauses or resumes the animation.
-
-PO matching and Auto Accounting are optional. When one of them is switched off for your organization, its stage is greyed out and the animation skips it.
+| **N/A** | The region of this component is not known. |
 
 ### Optional modules
 
-Optional modules (Full-Text Search, DocFlow, Auto-Accounting, DocNet and PO Matching) carry an **active** or **inactive** badge on their card. A deactivated module offers an **Activate** button that takes you to the page where you switch it on: the Modules settings for most modules, or **Document Types** for PO Matching, which is enabled per document type.
+The cards of Full-Text Search, DocFlow, Auto-Accounting and DocNet carry an **Active** or **Inactive** chip. An inactive module offers **Activate**, which leads to the module settings: **Dashboards & Analytics** for Full-Text Search, **Document Integration** for DocFlow and DocNet, and **Order & Finance** for Auto-Accounting. PO Matching appears only on the **Document flow** tab.
 
 ## Processing
 
-The **Processing** tab lists the document-processing steps for your organization and tells you whether work is flowing or backing up.
+The **Processing** tab shows when each document-processing step last ran for your organization. **Refresh** reloads the numbers.
 
 | Column | Description |
 |--------|-------------|
-| **Process** | The processing step: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction and PO Match. |
-| **Last run** | How long ago the step last ran. Hover for the exact timestamp. **Never run** means no document has reached this step yet. |
+| **Process** | The processing step: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction and PO Match. A step is listed only once it has data. |
+| **Last run** | How long ago the step last ran. Hover for the exact timestamp. **Never run yet** means no document has reached this step. |
 | **Status** | One or more badges (see below). |
 
-The status badges are independent signals:
+The status badges are independent signals, and the numbers count tasks:
 
-* Red **Errors (N)**: `N` documents recently failed at this step.
-* Amber badge with a count: `N` documents are being processed by this step right now.
-* Green **OK**: no recent errors and nothing waiting.
+* Red **Errors (N)**: `N` tasks failed at this step within the last 24 hours.
+* Amber **In progress (N)**: `N` tasks are open (pending or started), regardless of age. Tasks that have been stuck for a long time are included, so a persistently high number is worth investigating.
+* Green **OK**: no errors in the last 24 hours and no open tasks.
 
-Because errors and work in progress are counted separately, a step can show both at once, so a failure stays visible while other documents are still running.
+Because errors and open tasks are counted separately, a step can show both badges at once.
 
 ## Scheduled Tasks
 
-The **Scheduled Tasks** tab lists the recurring background jobs that keep DocBits running, for example cache refreshes, status alerts, document timeouts and outbound syncs. Each row shows whether the job fires on time.
+The **Scheduled Tasks** tab lists the recurring background jobs that keep DocBits running, for example cache refreshes, status alerts, document timeouts and outbound syncs. These jobs belong to the whole DocBits instance, not to your organization, so the list is the same for every organization on it. **Refresh** reloads the numbers.
 
 | Column | Description |
 |--------|-------------|
 | **Task** | The name of the scheduled job, with separators replaced by spaces. |
-| **Last run** | How long ago it last ran. Hover for the exact timestamp. **Never run** means it has not fired yet. |
+| **Last run** | How long ago it last ran. Hover for the exact timestamp. **Never run yet** means it has not fired. |
 | **Status** | Schedule health (see below). |
 
 | Status | Meaning |
 |--------|---------|
 | **On schedule** (green) | The task runs at its expected interval. |
-| **Delayed** (red) | The task has not run when expected. Investigate or raise it with support. |
+| **Delayed** (red) | The next run is overdue. Investigate or raise it with support. |
 | **Unknown** (grey) | The schedule status could not be determined. |
-
-Both tables have a **Refresh** button that reloads the current numbers on demand.

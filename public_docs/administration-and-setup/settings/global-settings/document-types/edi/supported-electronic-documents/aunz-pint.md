@@ -20,6 +20,8 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 AUNZ PINT es la implementación australiana/neozelandesa del modelo de facturación Peppol International (PINT). Define un formato de factura basado en UBL 2.1 adaptado a los requisitos regulatorios de A-NZ, incluyendo la identificación ABN/NZBN, el manejo del GST y el cumplimiento de las especificaciones de la A-NZ Peppol Authority. DocBits admite tanto los tipos de documento estándar Factura como Nota de crédito bajo el tipo de documento electrónico `PINT A-NZ`, así como la variante de autofacturación.
 
+Estado a fecha de la comprobación de configuración de octubre de 2026.
+
 ## Estado de soporte
 
 | Componente | Estado |

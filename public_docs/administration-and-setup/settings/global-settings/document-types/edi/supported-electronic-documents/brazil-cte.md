@@ -7,7 +7,7 @@ description: Soporte del documento electrónico BRAZIL CT-E en DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Brasil](brazil.md). Son familias de documentos diferentes. Una versión NFS-e configurada no certifica todos los esquemas municipales ni todos los diseños nacionales de facturas de servicios.
+**Antes de confiar en este formato.** Brasil tiene varias familias de documentos con esquemas distintos: NF-e (mercancías, modelo 55), NFC-e (comercio minorista, modelo 65), CT-e (transporte, modelo 57) y NFS-e (servicios). Elija la página que coincida con el código de modelo o el espacio de nombres de su archivo. Resumen del país: [Brasil](brazil.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -20,7 +20,13 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) es el documento electrónico de transporte brasileño emitido por empresas de logística y carga. Documenta el servicio de transporte, el valor de la carga, los municipios de origen y destino (`cMunIni` / `cMunFim`) y el precio del flete (`vTPrest`). A diferencia de la NF-e, el CT-e utiliza `cteProc` como elemento raíz y referencia documentos NF-e asociados.
 
-## Estado de soporte
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformation, Extraction Paths, Preview). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
+
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en producción.
 
 | Componente | Estado |
 |------------|--------|
@@ -33,6 +39,8 @@ CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) es el documento e
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Vista previa de Brazil CT-e en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para un documento BRAZIL CT-E</p></figcaption></figure>
 
 ## Mapeo de campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesitan la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de cabecera
 

@@ -1,23 +1,45 @@
 # Archivo de Transformación y Mapeo
 
-## 1. **Propósito**
+## Propósito
 
-Este archivo es responsable de extraer datos de un archivo XML Peppol BIS Billing 3.0, procesarlos y guardar la información relevante en un formato especificado. Está diseñado para permitir la extracción de campos clave para facilitar un procesamiento posterior o la integración en DocBits.
+La Transformation lee un archivo XML Peppol BIS Billing 3.0, selecciona los detalles de la factura, la información del proveedor, los importes y las fechas, y los guarda en un árbol XML estructurado. Las Extraction Paths y la Preview utilizan después este árbol. Esta página enumera qué elemento de origen termina dónde y cómo restaurar o modificar el archivo de Transformation.
 
-## 2. **Descripción general**
+## Descripción general
 
-* **Archivo fuente**: La entrada es un archivo XML Peppol que sigue el estándar Peppol BIS Billing 3.0.
-* **Proceso de extracción**: El archivo realiza una serie de pasos para leer, analizar y extraer elementos clave como detalles de la factura, información del proveedor, importes y fechas.
-* **Salida**: Los datos extraídos se almacenan en un formato estructurado, en otro archivo XML.
+* **Archivo fuente:** la entrada es un archivo XML Peppol que sigue el estándar Peppol BIS Billing 3.0.
+* **Proceso de extracción:** la Transformation realiza una serie de pasos para leer, analizar y extraer elementos clave como los detalles de la factura, la información del proveedor, los importes y las fechas.
+* **Salida:** los datos extraídos se almacenan en un formato estructurado, en otro archivo XML.
 
-## _**3.**_**&#x20;Descargar** **el Archivo de Transformación XML Peppol.**
+## Cuándo modificarla
 
-* Ejemplo: _Este archivo contiene la lógica de transformación XML Peppol para extraer y guardar datos en otro archivo XML._
-* Si tiene problemas con su archivo actual o se vuelve inutilizable, descargue esta versión de respaldo para restaurar la funcionalidad de transformación.
+La Transformation estándar cubre la factura Peppol habitual. Modifíquela solo si un valor que necesita no se extrae, o se extrae de un elemento equivocado. Sin ningún cambio, no hay nada que hacer en esta página.
+
+## Abrir la Transformation
+
+1. Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos → Invoice → E-Doc**.
+2. Abra el formato **PEPPOL BIS 3.0** y seleccione **Transformation**.
+
+## Modificar o restaurar la Transformation
+
+1. Cree un borrador con el **icono de lápiz** de la versión activa. La versión activa permanece intacta.
+2. Edite el borrador, o sustituya su contenido por el archivo estándar de la descarga que figura más abajo.
+3. Pruebe el borrador con el panel de prueba de **Preview** y una factura Peppol representativa. Compruebe los campos clave (número de factura, importes, impuestos, proveedor).
+4. Active el borrador con la **marca de verificación**.
+
+{% hint style="warning" %}
+Tras la activación, la Transformation se aplica a todas las futuras facturas Peppol de su organización. Si cambia el nombre de elementos de la Transformation o añade nuevos, actualice las Extraction Paths y la Preview con los nuevos nombres de elemento; de lo contrario, los campos quedarán vacíos.
+{% endhint %}
+
+## Descargar el archivo de Transformation estándar
+
+Este archivo contiene la lógica de transformación XML Peppol para extraer los datos y guardarlos en otro archivo XML. Si su archivo actual tiene problemas o se vuelve inutilizable, descargue esta versión de respaldo y utilícela como contenido de un nuevo borrador (véase más arriba) para restaurar el comportamiento estándar.
 
 {% file src="../../../../../../.gitbook/assets/Transformation.xslt" %}
 
-#### Aquí está el Mapeo:
+## Mapeo
+
+Las listas siguientes muestran, para cada elemento de origen, el destino en el XML estructurado y si el elemento puede aparecer más de una vez.
+
 
 <details>
 

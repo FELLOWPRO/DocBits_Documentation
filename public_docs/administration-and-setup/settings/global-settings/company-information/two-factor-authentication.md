@@ -6,17 +6,23 @@ Como administrador de la organización, puedes **exigir que todos los miembros u
 
 Los inicios de sesión con inicio de sesión único (SSO) — Google, Microsoft, SAML — están **exentos**: su proveedor de identidad ya aplica su propia MFA, por lo que el requisito solo afecta a los inicios de sesión con contraseña.
 
-Esta configuración se encuentra en **Settings → Organization & Access → Company Information → Autenticación de dos factores** y está disponible únicamente para los administradores de la organización.
+Esta configuración se encuentra en **Ajustes → Organización y Acceso → Información de la empresa → Autenticación de dos factores** y está disponible únicamente para los administradores de la organización. Los miembros que inician sesión con contraseña se ven afectados; los que inician sesión mediante SSO, no.
+
+## Antes de activarlo
+
+* Abre el panel de **adopción de MFA** (más abajo) y comprueba cuántos miembros ya tienen un segundo factor. Cuantos menos miembros lo tengan, más personas tendrán que registrarse en su próximo inicio de sesión.
+* Comunica de antemano a tu equipo qué métodos pueden elegir (aplicación de autenticación, código por correo electrónico o clave de acceso) y cuándo surte efecto el cambio.
+* Asegúrate de que los administradores que gestionan el requisito saben cómo registrar su propio segundo factor.
 
 ## Exige la MFA para tu organización
 
-1. Ve a **Settings → Organization & Access → Company Information**.
+1. Ve a **Ajustes → Organización y Acceso → Información de la empresa**.
 2. Abre la sección **Autenticación de dos factores**.
-3. Activa **Requerir autenticación de dos factores para todos los miembros** y haz clic en **Save**.
+3. Activa **Requerir autenticación de dos factores para todos los miembros** y haz clic en **Guardar**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t001-es.png" alt="Requisito de autenticación de dos factores para la organización."><figcaption><p>Requisito de autenticación de dos factores para la organización.</p></figcaption></figure>
 
-Una vez guardado, el cambio surte efecto en menos de un minuto. A partir de entonces:
+Una vez guardado, el requisito se aplica a todos los inicios de sesión con contraseña. A partir de entonces:
 
 * A un miembro **con** un segundo factor se le solicita después de su contraseña, como de costumbre.
 * A un miembro **sin** un segundo factor se le exige registrar uno antes de recibir una sesión.
@@ -44,4 +50,4 @@ A un miembro al que se le exige registrarse se le envía a la configuración de 
 
 ## Controles de seguridad relacionados
 
-El requisito de MFA de toda la organización complementa las protecciones integradas que siempre se aplican una vez que un usuario tiene la 2FA activada: códigos de inicio de sesión de un solo uso, una protección contra reintentos de TOTP, límites de intentos por desafío y por cuenta (una cuenta se bloquea temporalmente tras demasiados intentos fallidos), y la revocación automática de los dispositivos de confianza cuando un miembro cambia su contraseña.
+El requisito complementa las protecciones que siempre se aplican una vez que un usuario tiene la 2FA activada, como los códigos de inicio de sesión de un solo uso, los límites de intentos fallidos (una cuenta se bloquea temporalmente tras demasiados fallos) y la eliminación automática de los dispositivos de confianza cuando un miembro cambia su contraseña.

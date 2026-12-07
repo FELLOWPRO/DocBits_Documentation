@@ -1,23 +1,28 @@
 # Preferencias de la empresa
 
-## Tutorial en vídeo: Empresa, suscripción y auditoría
+Las preferencias de la empresa establecen el formato de visualización de fechas e importes para toda la organización. Configúrelo una vez para que todos vean `31.12.2026` o `12/31/2026`, y `1.000,00` o `1,000.00`, tal como su empresa está acostumbrada a leerlos. Abra **Ajustes → Organización y Acceso → Información de la empresa** y expanda **Preferencias de la empresa**; la sección tiene dos ajustes.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/es.mp4" %}
-Información de la empresa, plan de suscripción y registros de auditoría en DocBits
-{% endembed %}
+| Ajuste | Qué define | Ejemplo |
+|---|---|---|
+| **Patrón de fecha** | Orden y separador de las fechas mostradas | Una opción muestra 31.12.2026 (día, mes y año con puntos); otra muestra 12/31/2026 (primero el mes, con barras) |
+| **Formato de cantidad** | Formato numérico regional de los importes mostrados | El formato alemán muestra 1.000,00; el formato de Estados Unidos muestra 1,000.00 |
 
-El vídeo muestra la información y las preferencias de la empresa, el plan de suscripción, la actividad de inicio de sesión y los registros de auditoría.
+El cambio se aplica a toda la organización, así que avise a su equipo antes de modificarlo. Si sus documentos se exportan a otro sistema, compruebe una exportación de prueba después de cambiar estos valores.
 
-Abra **Ajustes → Información de la empresa** y expanda **Preferencias de la empresa**. Configure el patrón de fecha y el formato de importe previstos para su organización.
+<figure><img src="../../../../.gitbook/assets/prior-i003-es.png" alt="Sección Preferencias de la empresa expandida con Patrón de fecha, Formato de cantidad y su propio botón Guardar"><figcaption><p>Las dos preferencias de la empresa y su botón Guardar.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/prior-i003-es.png" alt="Preferencias de la empresa y formato de importes y fechas."><figcaption><p>Preferencias de la empresa y formato de importes y fechas.</p></figcaption></figure>
+## Elegir un patrón de fecha
 
-## Patrón de fecha
+Abra **Patrón de fecha** y seleccione el orden y el separador que desea para las fechas mostradas. Por ejemplo, una opción muestra día, mes y año de cuatro cifras con puntos; otra pone el mes primero y usa barras. La lista de DocBits muestra todos los patrones disponibles, y las etiquetas proceden de DocBits.
 
-Seleccione un patrón compatible con sus documentos. Los símbolos como `%d`, `%m` y `%Y` son códigos técnicos del formato.
+<figure><img src="../../../../.gitbook/assets/prior-i004-es.png" alt="Lista desplegable Patrón de fecha con los patrones de fecha disponibles"><figcaption><p>Seleccione un patrón de fecha adecuado para su organización.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/prior-i004-es.png" alt="Selección del patrón de fecha en las preferencias de la empresa."><figcaption><p>Selección del patrón de fecha en las preferencias de la empresa.</p></figcaption></figure>
+## Elegir el formato de cantidad
 
-El formato de importe es una configuración independiente; el valor configurado puede conservar su nombre original. Revise ambos formatos antes de guardar. El antiguo diálogo de notificación de versión no forma parte de esta vista actual. No se modificó ninguna preferencia para obtener estas imágenes.
+Abra **Formato de cantidad** y seleccione el formato regional que utiliza su organización. La lista ofrece los formatos regionales disponibles, por ejemplo para Alemania, Estados Unidos, Gran Bretaña o Francia; las etiquetas exactas proceden de DocBits.
 
-{% embed url="https://youtu.be/TLmAHw3EXs4" %}
+Haga clic en **Guardar** dentro de **Preferencias de la empresa** después de realizar un cambio. Este botón es independiente del botón Guardar de **Información de la empresa**, situado encima.
+
+## Canal de lanzamiento
+
+El **Canal de lanzamiento** (Vesta o Nova) es una sección independiente de la misma página **Información de la empresa** (solo para administradores de la organización). Se describe en [Información de la empresa](README.md#canal-de-lanzamiento).

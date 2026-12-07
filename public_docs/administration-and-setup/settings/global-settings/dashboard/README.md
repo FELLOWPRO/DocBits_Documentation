@@ -1,69 +1,65 @@
 # Panel
 
-## Resumen
+## Descripción general
 
-Los ajustes del Panel están diseñados para ayudar a los administradores a controlar la presentación de datos y la interacción dentro del panel de DocBits. Estos ajustes determinan qué información está disponible de inmediato al iniciar sesión, asegurando que los usuarios tengan acceso rápido a los datos más relevantes para sus tareas.
+Los ajustes del Panel permiten a los administradores controlar cómo se comporta el panel de DocBits para la organización: cuándo se borran los filtros, quién puede asignar o reiniciar documentos, qué filtros de estado se ofrecen y durante cuánto tiempo siguen visibles los pedidos entregados. Los cambios afectan a todos los usuarios de la organización, así que acuérdelos con las personas que trabajan a diario con el panel.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dashboard_settings_1.png)
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-general-history-action-en-20261101.png" alt="Controles generales del Panel para restablecer filtros, actualización automática y exportación del panel, seguidos de los permisos de acción y los controles de documentos"><figcaption><p>Las secciones General y Acción de los ajustes del Panel.</p></figcaption></figure>
 
-## Accediendo a los Ajustes del Panel
+## Acceso a los ajustes del Panel
 
-Para acceder a los ajustes del panel, navega a:\
-**Ajustes → Ajustes globales → Panel**
+Para acceder a los ajustes del panel, navegue a:\
+**Ajustes → Sistema y Administración → Panel**
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_dashboard.png)
+Expanda una sección para revisar sus controles. Los ajustes se guardan al cambiar un interruptor, una selección o un valor numérico; **Aplicar** guarda la selección de estados personalizada.
 
 ## **General**
 
-* **Restablecer filtros**: Permite la configuración de cuándo deben restablecerse los filtros del panel, como después de la carga de documentos, reinicio de documentos o exportación de documentos. Esto ayuda a mantener un lienzo limpio para la visualización de datos según las etapas específicas del flujo de trabajo.
-* **Datos del tablero**:
-  * **Cargar automáticamente el tablero de instrumentos**: Controla si el panel debe cargar automáticamente los datos al acceder el usuario, lo que puede ayudar a reducir los tiempos de carga y mejorar la experiencia del usuario al cargar datos solo cuando sea necesario.
-  *   **Exportar datos del cuadro de mandos**: Esta función añade un nuevo botón de **Exportar** a la barra de herramientas del panel, permitiéndote exportar la vista actual del panel como un archivo **.csv** o **.xlsx**.
-
-      ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dashboard_settings_3.png)
+* **Restablecer filtros**: tres interruptores (**Después de la carga del documento**, **Después del reinicio del documento**, **Después de la exportación de documentos**) deciden cuándo se borran los filtros que un usuario ha establecido en el panel. Los tres están desactivados de forma predeterminada, por lo que los filtros permanecen como los dejó el usuario. Active uno si los usuarios deben volver a ver la lista completa después de ese paso.
+* **Datos del panel**:
+  * **Actualización automática del panel de control al actualizar los documentos**: un interruptor que controla si el panel recarga automáticamente sus datos cuando se actualizan los documentos. Cuando está activado, los cambios en los documentos —por ejemplo, un cambio de estado realizado por otro usuario— se recogen automáticamente, de modo que la lista siempre muestra el estado actual sin necesidad de actualizar manualmente.
+  * **Exportar datos del cuadro de mandos**: esta función añade un nuevo botón **Exportar** a la barra de herramientas del panel, que permite exportar la vista actual del panel como archivo **.csv** o **.xlsx**. Para una guía paso a paso, consulte [Exportar datos del panel](../../document-processing/module/export-dashboard-data.md).
 
 ## **Historial de exportaciones**
 
-En el **Historial de exportaciones**, verás una tabla que lista todas las exportaciones pasadas junto con información clave sobre cada solicitud.
+En el **Historial de exportaciones** verá una tabla con todas las exportaciones anteriores junto con información clave de cada solicitud.
 
-![Historial de exportaciones con filas compactas y chips de filtro en una sola línea; direcciones de correo e identificadores de organización enmascarados](../../../../.gitbook/assets/core-6845-export-history-compact-es.png)
+<figure><img src="../../../../.gitbook/assets/core-6845-export-history-compact-es.png" alt="Tabla del historial de exportaciones con chips de filtro en una sola línea"><figcaption><p>Filas del historial de exportaciones con chips de filtro y contadores +N para los filtros adicionales. Las direcciones de los destinatarios están ocultas.</p></figcaption></figure>
 
-Los siguientes detalles están incluidos:
+Se incluyen los siguientes detalles:
 
-* **Correo electrónico**: La dirección de correo electrónico desde la cual se solicitó la exportación.
-* **Estado**: El estado actual de la exportación (Pendiente, Completado o Fallido).
-* **Solicitado en**: La fecha y hora en que se inició la exportación.
-* **Completado en**: La fecha y hora en que se completó la exportación.
-* **Formato**: El formato de archivo utilizado para la exportación (CSV, XLSX).
-* **Filtros utilizados**: Hasta tres filtros activos aparecen como chips en una sola línea. Si se aplicaron más filtros, un chip **+N** indica cuántos más hay. Pase el puntero sobre la celda de filtros para ver la lista completa en una información emergente. Se omiten los filtros con el valor **None**.
+* **Correo electrónico**: la dirección de correo electrónico del destinatario registrada para la exportación.
+* **Estado**: el estado actual de la exportación (Pendiente, Completado o Fallido).
+* **Solicitado en**: la fecha y hora en que se inició la exportación.
+* **Completado en**: la fecha y hora en que se completó la exportación.
+* **Formato**: el formato de archivo utilizado para la exportación (CSV, XLSX).
+* **Filtros utilizados**: hasta tres filtros activos aparecen como chips en una sola línea. Si se aplicaron más filtros, un chip **+N** indica cuántos más hay. Pase el puntero sobre la celda de filtros para ver la lista completa en una información emergente. Se omiten los filtros con el valor **None**.
 
-<mark style="color:red;">**Nota**</mark>: Para exportar tablas, la opción Exportar datos del cuadro de mandos en la sección [General](./#general) debe estar activa.
+{% hint style="info" %}
+Para exportar los datos del panel, la opción **Exportar datos del cuadro de mandos** de la sección [General](./#general) debe estar activa.
+{% endhint %}
 
 ## **Acción**
 
-* **Asignar a**: Esta función permite a los usuarios definir permisos para la asignación de documentos.
-  * **Solo para Admin**: Solo los usuarios administradores pueden asignar documentos, independientemente de los permisos otorgados a los usuarios no administradores.
-  * **Todos los Usuarios**: Todos los usuarios que han recibido los [permisos](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necesarios pueden asignar documentos.
-* **Reanudar**: Esta función permite a los usuarios definir permisos para reiniciar documentos.
-  * **Solo para Admin**: Solo los usuarios con privilegios de Admin pueden reiniciar documentos, independientemente de los permisos otorgados a los usuarios no administradores.
-  * **Solo Admin y Asignado**: Solo los usuarios con privilegios de Admin y el usuario asignado pueden reiniciar el documento.
-  * **Todos los Usuarios**: Todos los usuarios que han recibido los [permisos](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necesarios pueden reiniciar documentos.
+* **Asignar a**: define quién puede asignar documentos. El valor predeterminado es **Solo para Admin**.
+  * **Solo para Admin**: solo los usuarios administradores pueden asignar documentos, independientemente de los permisos otorgados a los usuarios no administradores.
+  * **Todos los usuarios**: todos los usuarios que han recibido los [permisos](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necesarios pueden asignar documentos.
+* **Reiniciar**: define quién puede reiniciar documentos. El valor predeterminado es **Solo Admin y Asignado**.
+  * **Solo para Admin**: solo los usuarios con privilegios de administrador pueden reiniciar documentos, independientemente de los permisos otorgados a los usuarios no administradores.
+  * **Solo Admin y Asignado**: solo los usuarios con privilegios de administrador y el usuario asignado pueden reiniciar el documento.
+  * **Todos los usuarios**: todos los usuarios que han recibido los [permisos](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necesarios pueden reiniciar documentos.
 
 * **Acceso de entrada pendiente (días)**: define cuántos días puede abrir el documento en modo de solo lectura la persona a la que se le pidió una entrada en el flujo de actividad; después, el enlace deja de funcionar. El valor predeterminado es 14 días y el acceso también termina en cuanto el documento avanza. Consulte [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
-
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dashboard_settings_2.png)
+* **Regresar a Validación (Documentos Exportados)**: un interruptor que permite devolver a validación los documentos exportados, por ejemplo para corregir un valor después de la exportación. Está desactivado de forma predeterminada.
+* **Bloquear documentos terminados**: el texto de ayuda explica que, una vez bloqueados, los documentos terminados solo se pueden archivar o pasar a un estado de error. Los flujos de trabajo que deben continuar tras la exportación utilizan el estado **Exportado**.
+* **Mantener las exportaciones fallidas como error hasta que se repitan** (*Keep failed exports as error until repeated*): para una configuración de exportación inactiva iniciada por un flujo de trabajo, mantiene el **error de exportación** hasta que esa configuración vuelva a exportar correctamente. Reiniciar la exportación por sí solo no elimina el fallo, como explica el texto de ayuda del control.
 
 ## **Filtros**
 
-* **Estilo de filtro de estado**: Determina el estilo de presentación de los filtros de estado, que se puede establecer como predeterminado o personalizado según el enfoque operativo de los usuarios.
-* **Filtro de estado personalizado**: Permite la creación y aplicación de filtros personalizados que pueden dirigirse a estados de documentos específicos como "Nuevo", "Validando" o "Exportando". Esto permite a los usuarios acceder rápidamente a documentos en etapas específicas de procesamiento.
+**Estilo de filtro de estado** controla qué filtros de estado ofrece el panel: **Todos**, **Estático** (una lista predefinida más corta) o **A medida** (los estados que usted elige y guarda con **Aplicar**). Los pasos se describen en [Filtro de estado del panel](status-filter.md).
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dashboard_settings_5.png)
+<figure><img src="../../../../.gitbook/assets/dbdc-121-dashboard-filters-advance-shipment-en-20261101.png" alt="Filtros del Panel con el estilo personalizado, la selección de estados y Aplicar, seguidos de la visibilidad de los pedidos entregados"><figcaption><p>La sección Filtros y el ajuste del cuadro de mandos de envíos anticipados.</p></figcaption></figure>
 
 ## Cuadro de mandos de envíos anticipados
 
-* **Visibilidad de pedidos entregados**: Esta función permite al usuario especificar la duración durante la cual los pedidos entregados serán visibles.
-
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dashboard_settings_6.png)
-
-Estos ajustes del panel son cruciales para garantizar que la plataforma DocBits sea lo más receptiva y útil posible, proporcionando a los usuarios una herramienta poderosa para monitorear y gestionar actividades de procesamiento de documentos directamente desde el panel.
+* **Visibilidad de los pedidos entregados**: el número de días que los pedidos entregados permanecen visibles en el cuadro de mandos de envíos anticipados. Introduzca un número entero de días. Este ajuste solo es relevante si su organización utiliza el cuadro de mandos de envíos anticipados.

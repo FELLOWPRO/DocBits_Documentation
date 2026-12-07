@@ -18,6 +18,8 @@ Cuando la comprobación falla, DocBits marca el campo o la celda en la **pantall
 
 Las reglas se definen por **tipo de documento** y se ejecutan en cada documento de ese tipo: durante el procesamiento y cada vez que se guarda el documento.
 
+Cualquier persona que pueda abrir los ajustes puede leer las reglas y probarlas. Crear, editar, activar, importar y eliminar reglas requiere un **administrador de la organización**; los demás usuarios reciben un error «organization administrator required».
+
 ### Problemas que resuelven
 
 | Requisito de negocio | Sin reglas personalizadas | Con una regla personalizada |
@@ -47,7 +49,7 @@ A partir de ese momento, la tarjeta del tipo de documento también muestra un en
 <figure><img src="../../../../.gitbook/assets/validation-cvr-card-links.png" alt="La tarjeta del tipo de documento con el enlace Validation Rules"><figcaption><p>Los enlaces de la tarjeta del tipo de documento</p></figcaption></figure>
 
 {% hint style="warning" %}
-**El interruptor sustituye las comprobaciones de importes integradas.** Mientras las reglas de validación personalizadas estén activadas para un tipo de documento, las comprobaciones fijas “importe total = importe neto + importe de impuestos” y las comprobaciones de importe de línea / descuento **no** se ejecutan para él; las reglas configurables ocupan su lugar. Recree como reglas las comprobaciones en las que confía (consulte las [recetas](#recetas)) antes de activarlo. Al desactivar el interruptor se restablecen las comprobaciones integradas. El resto de las validaciones de campos (campos obligatorios, formatos, datos maestros) siguen ejecutándose.
+**El interruptor cambia la forma en que se ejecutan las comprobaciones de importes.** Mientras las reglas de validación personalizadas estén activadas para un tipo de documento, las comprobaciones de importes las realizan reglas: la comprobación de totales («importe total = importe neto + importe de impuestos») vuelve como una **regla predeterminada del sistema activa** (`totals_sum_check_us` / `totals_sum_check_eu`), por lo que no necesita recrearla. Las comprobaciones de importe de línea / descuento (`line_total_math*`) son reglas predeterminadas del sistema que están **inactivas** de forma predeterminada; active la que se ajuste a sus documentos si depende de ella. Consulte [Reglas predeterminadas del sistema](#catalogo-de-reglas-predeterminadas-del-sistema). El resto de las validaciones de campos (campos obligatorios, formatos, datos maestros) siguen ejecutándose.
 {% endhint %}
 
 ## La lista de reglas
@@ -56,7 +58,9 @@ A partir de ese momento, la tarjeta del tipo de documento también muestra un en
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-es.png" alt="Reglas de validación personalizadas con los nombres ocultos."><figcaption><p>Reglas de validación personalizadas con los nombres ocultos.</p></figcaption></figure>
 
-Cada tarjeta muestra el nombre y la descripción de la regla, y las insignias de su **nivel** (Header / Line / Table), **gravedad** (Error / Warning), el **campo** al que se asocia el error y su **origen**. Utilice el interruptor de la derecha para activar o desactivar una regla, y el menú **⋮** para editarla, duplicarla o eliminarla. Filtre la lista por nivel (**All / Header / Line / Table**) y por estado (**All / Active / Inactive**), o búsquela.
+Cada tarjeta muestra el nombre y la descripción de la regla, y las insignias de su **nivel** (Header / Line / Table / Field group), **gravedad** (Error / Warning), el **campo** al que se asocia el error y su **origen**. Utilice el interruptor de la derecha para activar o desactivar una regla, y el menú **⋮** para editarla, duplicarla, exportarla o eliminarla. Filtre la lista por nivel (**All / Header / Line / Table / Field group**) y por estado (**All / Active / Inactive**), o búsquela. Cada tarjeta muestra también quién modificó la regla por última vez y cuándo. El interruptor se guarda de inmediato.
+
+La barra de herramientas tiene los botones **Import** y **Export**. Export escribe las reglas del tipo de documento en un archivo; Import lee ese archivo en el mismo tipo de documento o en otro, o en otra organización. El menú **⋮** de una regla ofrece también **Export** para esa regla individual. Compruebe las reglas importadas con **Test rule** antes de confiar en ellas.
 
 ### Sistema de Reglas por defecto, Personalizadas y Personalizadas
 
@@ -68,9 +72,22 @@ Cada tarjeta muestra el nombre y la descripción de la regla, y las insignias de
 
 Los cambios en las reglas System default nunca afectan a otras organizaciones.
 
+### Catálogo de reglas predeterminadas del sistema
+
+DocBits incluye estas reglas predeterminadas del sistema para el tipo de documento Invoice (varias se proporcionan también para otros tipos de documento, como las notas de crédito). Active las que necesite; Activa significa que la regla se ejecuta sin ninguna acción por su parte.
+
+| Clave de la regla | Comprueba | Estado predeterminado |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Importe total = importe neto + importe de impuestos (tolerancia 0,05 / 0,10; se omite en documentos electrónicos) | **Activa** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Total de línea = cantidad × precio unitario, con las variantes de descuento | Inactiva |
+| `lines_sum_matches_net` | Las líneas suman el importe neto (Advertencia) | Inactiva |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Formato del NIF-IVA alemán, formato IBAN SEPA, tipos impositivos alemanes permitidos | Inactiva |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Verosimilitud de las fechas | Inactiva |
+| `line_quantity_positive` | Cantidad superior a cero en las líneas | Inactiva |
+
 ## Crear una regla
 
-Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Save** están en la parte superior derecha.
+Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Save** están en la parte superior derecha. **Save** guarda la regla y la activa de inmediato; desactívela en la lista si todavía no debe ejecutarse.
 
 ### Paso 1 — Name & scope
 
@@ -85,6 +102,7 @@ Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sa
 | **Descripción** | Explicación opcional para otros administradores. |
 | **Nombre de la tabla** | *Solo Table line.* La tabla cuyas filas se comprueban, por ejemplo `INVOICE_TABLE`. |
 | **Attach error to field / column** | El campo (o, en las líneas de tabla, la columna) que muestra el error en la pantalla de validación. |
+| **Log execution** | Escribe una entrada de registro por cada evaluación, incluido el motivo por el que la regla se aplicó o no. Consulte [Registros de ejecución de reglas](rule-execution-logs.md). |
 
 #### Niveles de regla
 
@@ -93,6 +111,9 @@ Haga clic en **New rule**. El constructor tiene tres pasos. **Test rule** y **Sa
 | **Campo de encabezado** | una vez por documento | un campo de cabecera | `header.*`, `doc.*` | “Supplier tax ID is required for German invoices” |
 | **Línea de la tabla** | una vez por cada fila de la tabla seleccionada | la celda de la fila que falla | `row.*` (la fila actual), `header.*`, `doc.*` | “Quantity must be greater than zero” |
 | **Tabla entera** | una vez por documento, considerando todas las filas conjuntamente | un campo de cabecera | totales de las filas (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | “The line net amounts must add up to the net amount” |
+| **Field group** | una vez por cada instancia de un grupo de campos | la instancia del grupo de campos | los campos del grupo (`group.*`), `header.*`, `doc.*` | una comprobación que se aplica a cada instancia de un grupo de campos repetido |
+
+Las reglas de **tabla entera** solo ofrecen la comprobación **Fórmula**; las demás comprobaciones no están disponibles en este nivel. En una regla de **Field group**, el paso 1 muestra un selector **Field group** (la regla aparece en la lista con la insignia *Field group · nombre*).
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Paso 1 para una regla de línea de tabla"><figcaption><p>Una regla de línea de tabla: la tabla y la columna que muestra el error</p></figcaption></figure>
 
@@ -225,7 +246,7 @@ Pruebe cada regla nueva al menos con un documento que deba fallar, uno que deba 
 * **Durante el procesamiento**, junto con las demás validaciones, después de las reglas de extracción y transformación.
 * **En cada guardado** del documento en la pantalla de validación.
 * **Tras un cambio de regla**, los documentos existentes **no** se vuelven a comprobar todos a la vez. Cada documento se vuelve a comprobar con las nuevas reglas la próxima vez que se guarde o se reprocese. Los documentos ya exportados no se ven afectados.
-* Las reglas se ejecutan por orden de prioridad (y después por clave). Un campo muestra **un** error: si dos reglas fallan en el mismo campo, gana la primera; las reglas posteriores no lo sobrescriben.
+* Las reglas con gravedad Error se ejecutan antes que las reglas con gravedad Advertencia; dentro de cada grupo, el orden lo determina la clave de la regla. No existe un ajuste de prioridad. Un campo muestra **un** error: si dos reglas fallan en el mismo campo, gana la primera; las reglas posteriores no lo sobrescriben.
 * Las advertencias se recopilan por separado y nunca ocultan un error: un campo que también incumple una regla estricta muestra solo el error y no hay nada que confirmar en él.
 * Si una regla no se puede evaluar (por ejemplo, una división por cero en una fórmula), se omite. Una regla defectuosa nunca marca un documento como no válido por error.
 
@@ -244,15 +265,9 @@ El botón **Reconocer** se ofrece para los campos de cabecera.
 
 ## Registros <a id="logs"></a>
 
-Cada regla puede registrar sus evaluaciones. Para ello abra la página **Registros de ejecución de reglas** del tipo de documento: la cabecera indica el tipo de documento y el icono de actualizar recarga la lista.
+Active **Log execution** en una regla para registrar sus evaluaciones. La opción está desactivada de forma predeterminada. Cada evaluación aparece entonces en **Tipos de documentos → (tipo de documento) → Registros**, con el resultado (**passed**, **failed** o **skipped**), el documento y la traza de la condición que explica el motivo. La misma página muestra también los registros de las reglas de transformación y de selección de diseño.
 
-**Encontrar por** decide qué se busca (por defecto **Rule key**) y el valor se escribe en el campo de al lado. Al buscar por documento, **Tipo de regla** es obligatorio. Acote el resultado con **Resultado**, **Ejecutado**, **Desde Fecha** y **Hasta la fecha**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-es.png" alt="Los registros de ejecución de reglas"><figcaption><p>La página de registros de ejecución: los filtros arriba y una fila por evaluación debajo. Mientras no se busque, la tabla indica qué introducir.</p></figcaption></figure>
-
-Abra una entrada para ver su detalle, incluida la **traza de la condición**: cada línea de *Applies when* con el valor esperado, el valor real del documento y si se cumplió. Véase [Condiciones en detalle](rule-conditions-applies-when.md).
-
-La misma página muestra también los registros de las reglas de transformación y de selección de diseño.
+Busque por clave de la regla, ID de la regla o documento, y acote la lista por tipo de regla, resultado, si la regla se ejecutó y un intervalo de fechas. Consulte [Registros de ejecución de reglas](rule-execution-logs.md) para ver los filtros, las columnas, el detalle de las entradas y las notas sobre el crecimiento de la tabla. Desactive de nuevo **Log execution** cuando haya terminado de analizar la regla.
 
 ## Recetas
 
@@ -261,10 +276,10 @@ Copie estas reglas como punto de partida. Las claves de campos y columnas son la
 **1. Número de identificación fiscal del proveedor en facturas alemanas de más de 250 EUR**
 Header field · Error · asociar a *Supplier Tax ID* · Applies when **Todos**: *Document Origin* is *Deutsch*, *Total Amount* greater than *250* · Check **Required** · Mensaje “Supplier tax ID is missing. German invoices over 250 EUR must show it.” · Código `REQUIRED_CONDITIONAL`.
 
-**2. Los totales de cabecera cuadran** (sustituye la comprobación integrada)
+**2. Los totales de cabecera cuadran** (una variante más estricta de la regla predeterminada del sistema activa `totals_sum_check_*`)
 Header field · Error · asociar a *Total Amount* · siempre · **Fórmula** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolerancia `0.01` · Mensaje “Total {actual} does not equal net plus tax ({expected}).”
 
-**3. Las líneas suman el importe neto** (sustituye la comprobación integrada)
+**3. Las líneas suman el importe neto** (similar a la regla predeterminada del sistema inactiva `lines_sum_matches_net`)
 Whole table · Error · asociar a *Total Net Amount* · siempre · **Fórmula** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolerancia `0.05` · Mensaje “Line net amounts add up to {actual}, but the invoice net amount is {expected}.” · Código `LINES_HEADER_MISMATCH`.
 
 **4. La cantidad debe ser positiva en las líneas de artículo**
@@ -290,7 +305,7 @@ Campo de encabezado · Error · *Orden de Compra* · Aplica cuando *Monto Total*
 
 ## Buenas prácticas
 
-* **Empiece como advertencia.** Guarde una regla nueva con la gravedad **Advertencia**, obsérvela durante unos días (Test rule) y después cámbiela a **Error**. Los usuarios no tienen que corregir el valor, pero se les detiene hasta que confirmen cada coincidencia.
+* **Empiece como advertencia.** Como al guardar se activa la regla de inmediato, elija la gravedad **Advertencia** para una regla nueva, obsérvela durante unos días (Test rule) y después cámbiela a **Error**. Los usuarios no tienen que corregir el valor, pero se les detiene hasta que confirmen cada coincidencia.
 * **Una regla, un mensaje.** Varias reglas pequeñas con mensajes claros son más fáciles de entender que una fórmula grande.
 * **Utilice Applies when en lugar de copias.** Una regla con una condición es mejor que cinco copias para cinco proveedores.
 * **Sea tolerante con el dinero.** Dé siempre una tolerancia a las fórmulas de importes.
@@ -302,10 +317,10 @@ Campo de encabezado · Error · *Orden de Compra* · Aplica cuando *Monto Total*
 | --- | --- |
 | La regla nunca genera un error | ¿Está activada la función para el tipo de documento y la regla está **Active**? Ejecute **Test rule** en el documento: “skipped” significa que *Applies when* era falso. |
 | No se informa de un campo vacío | Solo **Required** informa de valores vacíos. Añada una regla Required. |
-| Las comprobaciones de totales integradas han desaparecido | Es lo esperado mientras las reglas personalizadas están activadas. Recréelas como reglas Formula (recetas 2 y 3). |
+| Las comprobaciones de importe de línea no se ejecutan | Las reglas predeterminadas del sistema `line_total_math*` están inactivas de forma predeterminada. Active la que corresponda o cree una regla Formula (receta 5). La comprobación de totales es una regla predeterminada del sistema activa. |
 | Una regla modificada no tiene efecto en un documento | Los documentos se vuelven a comprobar en su siguiente guardado. Guarde o reprocese el documento. |
 | Un Pattern coincide con valores que no debería | Los patrones buscan dentro del valor. Ancle con `^` y `$`. |
-| Solo se muestra uno de dos errores en un campo | Un campo solo muestra la primera regla que falla. Ajuste las prioridades o asocie una de las reglas a otro campo. |
+| Solo se muestra uno de dos errores en un campo | Un campo solo muestra la primera regla que falla (los errores antes que las advertencias). Asocie una de las reglas a otro campo o fusiónelas en una sola regla. |
 | Faltan columnas de tabla en *Applies when* | Solo están disponibles en el nivel **Línea de la tabla**. |
 | La regla System default no se puede cambiar | Haga clic en **Customize** para crear su propia copia. |
 

@@ -1,6 +1,8 @@
-# Recargo por unidad dentro de la tolerancia
+# Casos 12, 13: Recargo de cabecera - Recargo por unidad dentro de la tolerancia
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+{% hint style="info" %}
+Este es un ejemplo ilustrativo de una asignación configurada, no un comportamiento predeterminado. Los resultados reales dependen de las reglas activas, de la asignación de exportación y de las decisiones de aprobación. Consulte la [descripción general](README.md).
+{% endhint %}
 
 ## Escenario:
 
@@ -8,27 +10,25 @@ El recargo de cabecera por unidad está dentro del rango de tolerancia aceptable
 
 ## Acción:
 
-El sistema procesa el cargo de cabecera tal como facturado, aplicándolo sin ajustes.
+La asignación de ejemplo procesa el recargo de cabecera tal como se facturó, aplicándolo sin ajustes.
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $3.50
-  * Quantity: 1,200 units
-  * Total Header Charge Amount: $4,200.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $3.55 — 1.43% above the PO value, within the configured ±2% tolerance.
-  * Quantity: 1,200 units
-  * Total Header Charge Amount: $4,260.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±2%
+* **Orden de compra (PO):**
+  * Recargo de cabecera por unidad: $3.50
+  * Cantidad: 1,200 unidades
+  * Importe total del recargo de cabecera: $4,200.00
+* **Factura recibida:**
+  * Recargo de cabecera por unidad: $3.55 — 1,43 % por encima del valor de la PO, dentro de la tolerancia configurada de ±2 %.
+  * Cantidad: 1,200 unidades
+  * Importe total del recargo de cabecera: $4,260.00
+* **Niveles de tolerancia:**
+  * Tolerancia del recargo de cabecera por unidad: ±2 %
 
-Dado que el recargo de cabecera por unidad ($3.55) está dentro del rango de tolerancia aceptable del 2% en comparación con la orden de compra, el sistema:
+Dado que el recargo de cabecera por unidad ($3.55) está dentro del rango de tolerancia aceptable del 2 % en comparación con la orden de compra, la asignación de ejemplo hace lo siguiente:
 
-1. **Aceptar el recargo de cabecera por unidad:** El sistema acepta el recargo de cabecera facturado por unidad de $3.55 ya que se encuentra dentro del límite de tolerancia definido.
-2. **Procesar el recargo de cabecera:** El sistema procesa la factura con el monto total del recargo de cabecera según el cargo facturado por unidad y cantidad:
-   * **Total Header Charge Amount = Quantity × Header Charge Per Unit**
-   * **Total Header Charge Amount = 1,200 units × $3.55 = $4,260.00**
-3. **Finalizar Factura:** El sistema procesa la transacción sin ningún ajuste, aceptando la factura tal como está.
-
-Este enfoque garantiza un procesamiento fluido y eficiente de las transacciones cuando los cargos del encabezado se encuentran dentro del rango de tolerancia aceptable, evitando rechazos o demoras innecesarias.
+1. **Aceptar el recargo de cabecera por unidad:** La asignación de ejemplo acepta el recargo de cabecera facturado por unidad de $3.55, ya que se encuentra dentro del límite de tolerancia definido.
+2. **Procesar el recargo de cabecera:** La asignación de ejemplo procesa la factura con el importe total del recargo de cabecera calculado a partir del recargo facturado por unidad y la cantidad:
+   * **Importe total del recargo de cabecera = Cantidad × Recargo de cabecera por unidad**
+   * **Importe total del recargo de cabecera = 1,200 unidades × $3.55 = $4,260.00**
+3. **Finalizar la factura:** La asignación de ejemplo procesa la transacción sin ningún ajuste y acepta la factura tal como está.

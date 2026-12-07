@@ -7,7 +7,7 @@ description: Soporte del documento electrónico BRAZIL NFC-E en DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Brasil](brazil.md). Son familias de documentos diferentes. Una versión NFS-e configurada no certifica todos los esquemas municipales ni todos los diseños nacionales de facturas de servicios.
+**Antes de confiar en este formato.** Brasil tiene varias familias de documentos con esquemas distintos: NF-e (mercancías, modelo 55), NFC-e (comercio minorista, modelo 65), CT-e (transporte, modelo 57) y NFS-e (servicios). Elija la página que coincida con el código de modelo o el espacio de nombres de su archivo. Resumen del país: [Brasil](brazil.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -20,7 +20,13 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) es la factura electrónica brasileña para ventas minoristas al consumidor final. Utiliza el mismo namespace que NF-e (`http://www.portalfiscal.inf.br/nfe`), pero con el código de modelo 65. El comprador en una NFC-e normalmente tiene un número CPF (identificador fiscal individual) en lugar de CNPJ. En transacciones minoristas simples, las líneas no incluyen impuestos PIS/COFINS.
 
-## Estado de soporte
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformation, Extraction Paths, Preview). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
+
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en producción.
 
 | Componente | Estado |
 |------------|--------|
@@ -30,9 +36,11 @@ NFC-e (Nota Fiscal de Consumidor Eletrônica, `<mod>65</mod>`) es la factura ele
 
 ## Vista previa predeterminada
 
-<figure><img src="../../../../../../.gitbook/assets/brazil-nfce-preview.png" alt="Vista previa de Brazil NFC-e en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para un documento BRAZIL NFC-E</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/brazil-nfe-preview.png" alt="Vista previa de ejemplo de una NF-e brasileña en DocBits"><figcaption><p>Vista previa de ejemplo de una NF-e brasileña. NFC-e comparte el esquema XML de la NF-e, por lo que DocBits la representa con el mismo tipo de diseño.</p></figcaption></figure>
 
 ## Mapeo de campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesitan la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de cabecera
 

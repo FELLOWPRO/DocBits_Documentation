@@ -8,15 +8,24 @@ Información de la empresa, plan de suscripción y registros de auditoría en Do
 
 El vídeo muestra la información y las preferencias de la empresa, el plan de suscripción, la actividad de inicio de sesión y los registros de auditoría.
 
+<figure><img src="../../../../.gitbook/assets/prior-i001-es.png" alt="Página Información de la empresa con la identidad de la empresa, la dirección, la información legal y los campos de contacto"><figcaption><p>Ajustes → Organización y Acceso → Información de la empresa.</p></figcaption></figure>
 
+**Información de la empresa** contiene los datos maestros de su organización y algunos interruptores válidos para toda la organización: cómo se le entrega DocBits, si se exige un segundo factor de inicio de sesión y si los asistentes están disponibles. Ábrala en **Ajustes → Organización y Acceso → Información de la empresa**. Seleccione el encabezado de una sección para expandirla o contraerla; al cargar la página solo está abierta la primera sección, y un icono de enlace a la documentación en el encabezado de cada sección lleva a esta página. Las dos primeras secciones están disponibles para todas las personas que pueden abrir la página; Dominios de correo electrónico, Canal de lanzamiento, Autenticación de dos factores y Asistentes solo se muestran a los administradores de la organización. Las secciones con formulario (Información de la empresa, Preferencias de la empresa, Canal de lanzamiento, Autenticación de dos factores) tienen su propio botón **Guardar**; Dominios de correo electrónico y Asistentes guardan cada acción de inmediato.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-es.png" alt="Información de la empresa con los valores de la organización ocultos."><figcaption><p>Información de la empresa con los valores de la organización ocultos.</p></figcaption></figure>
+El color de la interfaz (color de la aplicación) y el plan de suscripción **ya no** forman parte de esta página: consulte [Ajustes relacionados](#ajustes-relacionados).
 
-La página Company Information le permite gestionar el perfil de su empresa, las preferencias y los detalles de la suscripción. Está organizada en las siguientes secciones:
+| Sección | Qué controla | Dónde se describe |
+|---|---|---|
+| Información de la empresa | Nombre, dirección, identificadores legales, datos de contacto | más abajo |
+| Preferencias de la empresa | Cómo se muestran las fechas y los importes | [Preferencias de la empresa](company-preferences.md) |
+| Dominios de correo electrónico | Qué inicios de sesión se asignan automáticamente a esta organización | más abajo |
+| Canal de lanzamiento | Solo parches (Vesta) o nuevas funciones tras cada versión (Nova) | más abajo |
+| Autenticación de dos factores | Exigir un segundo factor de inicio de sesión a todos los miembros | [Autenticación de dos factores (Admin)](two-factor-authentication.md) |
+| Asistentes | Interruptores del asistente de configuración, del asistente de validación y de la narración de los vídeos explicativos | [Asistente de configuración](../../settings-assistant/README.md) |
 
 ## Información de la empresa
 
-Esta sección contiene los datos principales de su empresa, agrupados en cuatro áreas:
+Esta sección contiene los datos principales de su empresa, agrupados en cuatro áreas. Solo **Nombre** es obligatorio; si se deja vacío aparece «This field is required».
 
 ### Identificación de la empresa
 
@@ -29,66 +38,70 @@ Esta sección contiene los datos principales de su empresa, agrupados en cuatro 
 * **Ciudad**: nombre de la ciudad.
 * **País**: seleccione su país en la lista desplegable.
 
+Si selecciona **United States**, los campos de dirección cambian a **City**, **State** y **Zip Code** en lugar de **Código postal** y **Ciudad**.
+
 ### Información legal
 
-* **ID de la compañía**: un identificador único de su empresa, utilizado para integraciones y como referencia interna.
-* **Impuesto ID**: su número de identificación fiscal para la elaboración de informes financieros.
-* **ID de registro comercial**: su número de registro mercantil para la documentación legal.
+* **ID de la compañía**: un identificador interno de su empresa (la información emergente del icono **?** indica «Internal company identifier»).
+* **Impuesto ID**: su número de identificación fiscal.
+* **ID de registro comercial**: su número de registro mercantil.
 
 ### Contacto
 
 * **Teléfono oficial de la empresa**: el número de teléfono principal de su empresa.
-* **Correo electrónico**: la dirección de correo electrónico principal utilizada para las comunicaciones oficiales.
+* **Correo electrónico**: la dirección de correo electrónico principal utilizada para las comunicaciones oficiales. DocBits comprueba el formato y muestra «Email is invalid» si no parece una dirección de correo electrónico.
 
-Después de introducir o actualizar cualquier campo, haga clic en **Guardar** para aplicar los cambios. Los iconos **?** junto a los identificadores legales muestran orientación adicional sobre el campo. Seleccione el encabezado de la sección para expandir o contraer el formulario.
+Después de introducir o actualizar cualquier campo, haga clic en **Guardar** para aplicar los cambios. Un mensaje confirma «Company information updated successfully». Los iconos **?** junto a los identificadores legales muestran una breve orientación sobre el campo.
 
 ## Dominios de correo electrónico
 
-Los administradores de la organización pueden abrir **Ajustes → Información de la empresa → Dominios de correo electrónico** para gestionar los dominios utilizados para la asignación automática de organización. Cuando una persona inicia sesión con Microsoft o Google y todavía no es miembro de una organización, DocBits puede asignarla a esta organización si su dirección de correo electrónico utiliza uno de los dominios indicados. Un dominio solo puede pertenecer a una organización.
+Los administradores de la organización pueden abrir **Ajustes → Organización y Acceso → Información de la empresa → Dominios de correo electrónico** para gestionar los dominios utilizados para la asignación automática de organización. Cuando una persona inicia sesión con Microsoft o Google y todavía no es miembro de una organización, DocBits puede asignarla a esta organización si su dirección de correo electrónico utiliza uno de los dominios indicados. Un dominio solo puede pertenecer a una organización.
 
-<figure><img src="../../../../.gitbook/assets/prior-i002-es.png" alt="Configuración de dominios de correo de la empresa."><figcaption><p>Configuración de dominios de correo de la empresa.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company_email_domains_en.png" alt="Sección Dominios de correo electrónico expandida con una lista de dominios vacía, el campo de entrada y el botón Agregar dominio"><figcaption><p>La sección Dominios de correo electrónico antes de añadir un dominio. Introduzca un dominio de la empresa y seleccione Agregar dominio.</p></figcaption></figure>
 
-Introduzca únicamente el dominio, por ejemplo `example.com`, en el campo de entrada y seleccione **Agregar dominio** o pulse Intro. El primer dominio se convierte en el dominio principal. Si hay más dominios en la lista, utilice **Hacer primario** en otra fila para cambiarlo, o el icono de la papelera para eliminar un dominio. Los errores, como un dominio no válido, un proveedor de correo electrónico personal o un dominio ya asignado a otra organización, aparecen debajo del campo de entrada. **Todavía no hay dominios asignados** significa que esta organización no tiene ninguna regla de dominio.
+Introduzca únicamente el dominio, por ejemplo `example.com`, en el campo de entrada y seleccione **Agregar dominio** o pulse Intro. El primer dominio que añada se convierte en el dominio principal (marcado con una insignia **Primario**). Si hay más dominios en la lista, utilice **Hacer primario** en otra fila para cambiarlo, o el icono de la papelera (**Eliminar dominio**) para eliminar un dominio. No hay botón Guardar: cada alta, cambio y baja surte efecto de inmediato. Los errores aparecen debajo del campo de entrada: «This is not a valid domain.», «Public e-mail domains (e.g. gmail.com) cannot be assigned.» y «This domain is already assigned to an organisation.». **Todavía no hay dominios asignados** significa que esta organización no tiene ninguna regla de dominio.
 
-Antes de añadir un dominio, compruebe qué organización debe recibir los nuevos inicios de sesión. Para gestionar las pertenencias existentes, continúe con [Users](../groups-users-and-permissions/users/README.md).
+Antes de añadir un dominio, compruebe qué organización debe recibir los nuevos inicios de sesión. Para gestionar las pertenencias existentes, continúe con [Usuarios](../groups-users-and-permissions/users/README.md).
 
-## Preferencias de la empresa
+## Canal de lanzamiento
 
-Configure los ajustes predeterminados de toda la empresa:
+La sección **Canal de lanzamiento** (solo para administradores de la organización) controla cómo recibe esta organización las actualizaciones de DocBits. En la parte superior muestra la versión que ejecuta actualmente su organización («This organisation currently runs API v…») junto con la insignia de su canal.
 
-* **Patrón de fecha**: elija cómo se muestran las fechas en todo DocBits (por ejemplo, `%m/%d/%Y`, `%d.%m.%Y`).
-* **Formato de cantidad**: seleccione el formato numérico de los importes (por ejemplo, Deutsch para `1.000,00`, English para `1,000.00`).
-* **Nuevo cuadro de diálogo de información sobre la versión**: active o desactive si los usuarios ven una notificación cuando se publica una nueva versión de DocBits.
+<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Sección Canal de lanzamiento expandida con las opciones Vesta y Nova"><figcaption><p>La sección Canal de lanzamiento. Vesta entrega solo parches; Nova entrega nuevas funciones tras cada versión.</p></figcaption></figure>
 
-Haga clic en **Guardar** después de realizar los cambios.
+| Canal | Usted recibe | Elíjalo cuando |
+|---|---|---|
+| **Vesta** | Solo parches (hotfixes) | La organización debe permanecer en una versión probada para obtener la máxima estabilidad |
+| **Nova** | Nuevas funciones tras cada versión | Desea disponer de nuevas funcionalidades con cada versión |
 
-## Color de la aplicación
+Seleccione un canal y haga clic en **Guardar**. El cambio surte efecto en un minuto, y DocBits recarga la aplicación (incluidas sus otras pestañas abiertas) para que utilice el nuevo canal. La elección se aplica a toda la organización, así que acuérdela con las personas que gestionan sus procesos de DocBits antes de cambiarla. Consulte las [Notas de la versión](../../../../overview-and-basics/release-notes/README.md) para ver qué contiene cada versión.
 
-Personalice el color principal de la interfaz de DocBits. Resulta útil para distinguir visualmente entornos diferentes (por ejemplo, dev frente a producción).
+{% hint style="warning" %}
+En algunos entornos el canal está bloqueado. Ambas opciones aparecen entonces en gris, **Guardar** está desactivado y la sección muestra «El canal de versiones está bloqueado en este entorno por ahora. Contacta con soporte si necesitas cambiarlo.» En ese caso, póngase en contacto con el soporte de DocBits.
+{% endhint %}
 
-* **Color**: introduzca un código de color hexadecimal (por ejemplo, `#2388AE`) o utilice el selector de color.
-* Haga clic en **Guardar** para aplicarlo o en **Restablecer** para restaurar el color predeterminado.
+Algunas funciones de Appearance (temas de la organización) solo están disponibles en el canal Nova; consulte [Appearance](../../appearance.md).
 
-## Plan de suscripción
+## Autenticación de dos factores
 
-Consulte sus planes de suscripción activos y sus detalles:
+La sección **Autenticación de dos factores** permite a un administrador de la organización exigir a cada miembro que confirme un inicio de sesión con contraseña mediante un segundo factor. Los inicios de sesión con inicio de sesión único (SSO) están exentos porque el proveedor de identidad ya aplica la MFA. El panel **Adopción de MFA** muestra cuántos miembros ya utilizan un segundo factor. Activar el requisito bloquea los inicios de sesión con contraseña de los miembros sin segundo factor hasta que lo hayan configurado; se les guía por el registro en su próximo inicio de sesión. Lea primero [Autenticación de dos factores (Admin)](two-factor-authentication.md).
 
-* **Nombre del plan**: el nombre de cada plan activo (por ejemplo, DocBits, DocFlow Users, DocSearch).
-* **días restantes**: cuántos días quedan hasta que caduque el plan.
-* **Start Date / End Date**: el período de la suscripción.
-* **Número de usuarios**: número total de usuarios de su organización.
-* **Número de suborganizaciones**: número de suborganizaciones configuradas.
-* **Número de proveedores**: número de proveedores registrados.
+## Asistentes
 
-## Uso de la suscripción
+La sección **Asistentes** (solo para administradores de la organización) tiene tres interruptores. Cada interruptor guarda de inmediato al cambiarlo y muestra un mensaje de confirmación; no hay botón Guardar.
 
-Supervise su consumo mensual de tokens y de flujos de trabajo:
+| Interruptor | Qué hace | Valor predeterminado |
+|---|---|---|
+| **Asistente de configuración** (*Enable the settings assistant*) | Un chat en el área de ajustes que lee la configuración de su organización y responde preguntas sobre ella. Solo se realiza un cambio después de que un administrador haya confirmado una vista previa. | Desactivado |
+| **Asistente de validación** (*Enable the validation assistant*) | Un chat en la validación de documentos que explica qué campos bloquean el documento abierto y por qué. Lo puede usar cualquier persona que pueda abrir un documento; no puede cambiar ajustes ni valores. | Desactivado |
+| **Narración de los vídeos explicativos** (*Voice-over for explainer videos*) | Permite que las explicaciones del asistente de validación reproduzcan una narración hablada. Si está desactivado, las explicaciones se reproducen en silencio con subtítulos. | Activado, pero el interruptor solo se puede cambiar mientras el asistente de validación está activado («Enable the validation assistant to change this preference.») |
 
-| Columna | Descripción |
-|--------|-------------|
-| **Tipo** | El tipo de uso (Document o Workflow). |
-| **From / To** | Las fechas del período de facturación. |
-| **Tokens utilizados** | Número de tokens consumidos en el período actual. |
-| **Tokens restantes** | Tokens que aún están disponibles en el período actual. |
+Consulte [Asistente de configuración](../../settings-assistant/README.md).
 
-Utilice el botón **Seleccionar** para filtrar por intervalos de fechas específicos.
+<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Sección Asistentes expandida con los interruptores de los asistentes"><figcaption><p>La sección Asistentes con sus interruptores.</p></figcaption></figure>
+
+## Ajustes relacionados
+
+* **Preferencias de la empresa** (patrón de fecha y formato de cantidad): [Preferencias de la empresa](company-preferences.md).
+* El **color de la aplicación** (el color principal de la interfaz) forma parte de **Ajustes → Organización y Acceso → Appearance**: [Definir el color de la aplicación](defining-app-color-in-company-settings.md) y [Appearance](../../appearance.md).
+* El **plan de suscripción y el uso** tienen su propia página en **Ajustes → Plan de suscripción** (`/settings/subscriptions`): [Plan de suscripción](../subscription-plan/README.md).

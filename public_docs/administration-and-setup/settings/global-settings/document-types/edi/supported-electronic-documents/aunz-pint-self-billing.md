@@ -18,7 +18,7 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 | **Estándar** | PINT A-NZ Self-Billing |
 | **Configuración regional** | `en_AU` |
 
-AUNZ PINT Self-Billing es la variante de autofacturación del modelo de facturación Peppol International de A-NZ. En escenarios de autofacturación, el comprador crea la factura en nombre del proveedor. Este tipo de documento sigue la misma estructura PINT A-NZ pero con roles de partes invertidos — la `AccountingCustomerParty` se convierte en la parte emisora de la factura y la `AccountingSupplierParty` es la parte facturada.
+Utilice este formato cuando el comprador emite la factura en nombre del proveedor. AUNZ PINT Self-Billing es la variante de autofacturación del modelo de facturación Peppol International de A-NZ. En escenarios de autofacturación, el comprador crea la factura en nombre del proveedor. Este tipo de documento sigue la misma estructura PINT A-NZ pero con roles de partes invertidos — la `AccountingCustomerParty` se convierte en la parte emisora de la factura y la `AccountingSupplierParty` es la parte facturada.
 
 ## Estado de soporte
 
@@ -30,7 +30,7 @@ AUNZ PINT Self-Billing es la variante de autofacturación del modelo de facturac
 
 ## Vista previa predeterminada
 
-<figure><img src="../../../../../../.gitbook/assets/aunz-pint-preview.png" alt="Vista previa de factura AUNZ PINT Self-Billing en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una factura AUNZ PINT Self-Billing</p></figcaption></figure>
+El diseño de la vista previa es el mismo que en [AUNZ PINT](aunz-pint.md#vista-previa-predeterminada); solo difieren los roles de las partes.
 
 ## Asignación de campos
 

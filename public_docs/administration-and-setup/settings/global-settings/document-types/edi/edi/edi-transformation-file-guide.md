@@ -1,78 +1,34 @@
-# Guía de Archivo de Transformación EDI
+# Guía del archivo de transformación EDI
 
-## 1. Visión general
+La configuración **TRANSFORMATION** convierte la entrada EDI en el XML estructurado que utiliza DocBits. Es una hoja de estilos **XSLT**. Esta guía es para las personas que mantienen un formato de documento electrónico; necesita un documento EDI representativo para verificar un cambio.
 
-El **Archivo de Transformación** define cómo el XML estructurado, creado utilizando el **Archivo de Descriptores de Estructura**, se convierte en un formato XML personalizado que coincide con los requisitos específicos de documentos de su organización.
+## Abrir la transformación
 
-Esta transformación se realiza utilizando **XSLT (Transformaciones de Lenguaje de Hojas de Estilo Extensible)**, que se puede crear y mantener a través del **Editor XSLT** en la interfaz de DocBits.
+1. Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos** y abra **E-Doc** del tipo de documento que desea configurar.
+2. Expanda el formato **EDI**. Sus pasos se muestran como tarjetas de pipeline. Seleccione la tarjeta **Transformation** (tipo XSLT). Las capturas muestran un tipo de documento **Orden de compra**; los pasos son los mismos para otros tipos de documento.
 
-## 2. Propósito y Función
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-list-en.png" alt="Vista anterior de la lista de formatos EDI con TRANSFORMATION XSLT encima de PREVIEW y EXTRACTION PATHS"><figcaption>Elija el paso Transformation del formato EDI (vista anterior).</figcaption></figure>
 
-* Transforma el **XML intermedio** (salida del Descriptor de Estructura) en un **XML final** alineado con el esquema de su documento.
-* Permite flexibilidad para adaptarse a los formatos de socios EDI y los requisitos del sistema interno.
-* Se construye utilizando **reglas XSLT**, que le permiten definir asignaciones, formato de valores, lógica condicional y estructura.
+## Leer la hoja de estilos y la versión
 
-## 3. Acceso y Edición Básica
+La cabecera muestra el formato y un desplegable con sus versiones; **Active** marca la versión que está en uso. La hoja de estilos aparece en el editor. El ejemplo mostrado utiliza `xsl:value-of` para copiar valores como el número de pedido (`//BEG/BEG03`) y la fecha del pedido de la entrada EDI a una estructura XML `PURCHASE_ORDER`, con un `ORDER_LINE` por cada línea `PO1`. Una transformación de factura funciona igual, pero produce una estructura de factura. Su documento puede utilizar otras rutas EDI. **Format** ordena el código fuente para facilitar su lectura; no activa ninguna versión. Si edita un paso Default, DocBits crea primero la copia propia de su organización.
 
-#### Acceder al Archivo
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-detail-en.png" alt="Editor TRANSFORMATION XSLT con la versión activa y la asignación de la orden de compra"><figcaption>La transformación EDI activa de una orden de compra.</figcaption></figure>
 
-1.  Ir a **Configuración → Tipo de Documento** → \[Su Documento (por ejemplo, _Orden de Compra_)] → **E-Doc.**
+**Edit** (o el lápiz del desplegable de versiones) crea un **borrador** para los cambios. Revise y pruebe el borrador antes de activarlo con su marca de verificación en el desplegable. Una versión activada sustituye a la versión que estaba activa. El icono de la papelera elimina un borrador no deseado; solo se ofrece para borradores inactivos cuando existe más de una versión.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F1yCRagLzRFmy2hPRDDc1%252Fimage.png%3Falt%3Dmedia%26token%3D020874a9-1eae-4965-9dd2-c23461fc5884\&width=768\&dpr=4\&quality=100\&sign=5e53a730\&sv=2)
-2. En la pestaña **E-Doc**, seleccione su formato (por ejemplo, **EDI**).
-3.  Haga clic en **Transformación** para ver o editar.
+## Probar antes de activar
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FZtaE4dZT9E1exWMZ5FCI%252Fimage.png%3Falt%3Dmedia%26token%3D787868b4-47b4-455e-9a26-112f692b91f3\&width=768\&dpr=4\&quality=100\&sign=460124f1\&sv=2)
+Seleccione un **Sample document**, uno de los documentos más recientes de este formato o un ID o URL de documento pegado, y haga clic en **Run all steps**. Compruebe la salida devuelta con el documento original y los campos XML esperados.
 
-#### Gestión de Borradores
+<figure><img src="../../../../../../.gitbook/assets/dbdc-139-edi-transformation-panel-en.png" alt="Vista anterior del panel de prueba de la transformación con un campo de ID de documento y el botón Test"><figcaption>Pruebe la transformación seleccionada con un documento EDI representativo (vista anterior).</figcaption></figure>
 
-* **Crear un Borrador**: Haga clic en el icono de lápiz ✏️.
-* **Eliminar Borradores**: Utilice el icono de papelera 🗑️ para eliminar borradores no utilizados.
-* **Activar Cambios**: Haga clic en la marca de verificación ✅ para publicar una versión.
-  * **Nota**: Activar una nueva versión **desactivará automáticamente** la anterior.
+Tras la transformación, DocBits utiliza las [Extraction Paths](edi-extraction-paths-file-guide.md) para asignar los valores del XML a los campos. El [archivo Preview](edi-preview-file-guide.md) controla la presentación legible. Consulte la [guía de vídeos EDI](edi-videos.md) para ver un recorrido.
 
-## 4. Editor XSLT
+## Tipo de documento y activación
 
-El Archivo de Transformación se edita utilizando un **Editor XSLT** integrado que admite resaltado de sintaxis y validación.
+* Un archivo específico de la organización (Custom) tiene prioridad sobre el Default para el formato de documento electrónico detectado.
+* Compruebe qué nodo del XML transformado proporciona el tipo de documento (`invoice_type`); la ruta depende del formato. Una Preview renderizada no demuestra el tipo de documento almacenado.
+* **Save** guarda un borrador; actívelo con la marca de verificación después de probarlo. Save está desactivado mientras el XSLT no sea un XML bien formado.
 
-* Agregue plantillas para mapear rutas específicas desde el XML de entrada a la estructura deseada.
-* Utilice lógica condicional (por ejemplo, `<xsl:if>`, `<xsl:choose>`) para manejar formatos de datos opcionales o variables.
-* Aplique funciones de formato según sea necesario (por ejemplo, manipulación de cadenas, formato de fechas).
-
-## 5. Función de Vista Previa (Vista Previa del XML Transformado)
-
-La **Función de Vista Previa** le permite probar y previsualizar cómo se procesa un archivo EDI cargado utilizando el **Archivo de Transformación** actual.
-
-#### Uso
-
-* Cargue un archivo EDI a través del flujo de carga estándar.
-* Copie el **ID del Documento** del archivo cargado.
-* Navegue hasta la interfaz del **Archivo de Transformación**.
-*   Abra la **Función de Vista Previa**.\
-
-
-    <div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=36ce2b93&#x26;sv=2" alt="" width="375"></div>
-* Ingrese el **ID del Documento** en el campo y presione **Probar**.
-* Se mostrará la **salida XML transformada** resultante.
-
-Esto es especialmente útil para depurar mapeos XSLT y asegurarse de que la estructura XML final cumpla con sus requisitos de formato.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FWbwwmXgp6nRPIb1zBpgj%252Fimage.png%3Falt%3Dmedia%26token%3Dab5766f1-45bf-484e-9aa4-ab3059705591\&width=768\&dpr=4\&quality=100\&sign=46905864\&sv=2)
-
-## 6. Video Tutorial
-
-Una guía en video para este tipo de archivo está disponible en la [página de Videos.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Úsela para seguir la configuración, edición y previsualización.
-
-## Reglas utilizadas y activación
-
-Las reglas específicas de la organización tienen prioridad sobre las predeterminadas para el formato eDoc detectado. Compruebe la TRANSFORMATION activa y compruebe qué nodo proporciona invoice_type en el XML transformado; la ruta depende del formato. Guardar conserva un borrador; utilice la marca de verificación para activarlo después de las pruebas. Una Preview renderizada no demuestra el tipo de documento almacenado. Consulte la [guía de resolución de problemas de clasificación](../credit-note-recognized-as-invoice.md) para conocer los códigos 381/261, los scripts posteriores y las precauciones para volver a procesar documentos.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-es.png" alt="Formato EDI existente con sus cuatro atributos configurados."><figcaption><p>Formato EDI existente con sus cuatro atributos configurados.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-transformation-es.png" alt="Atributo TRANSFORMATION activo: código XSLT para transformar el XML intermedio."><figcaption><p>Atributo TRANSFORMATION activo: código XSLT para transformar el XML intermedio.</p></figcaption></figure>
-
-
-Las vistas muestran una configuración y una versión existentes. Los ajustes varían según el tipo de documento y el formato. Valide los cambios en un borrador antes de activarlos.
-
-Algunas etiquetas, como Custom, Default, Version y Last Modified At, siguen apareciendo en inglés en la interfaz actual del producto. Los identificadores técnicos de atributos y el código de configuración se conservan sin cambios.
+Para las notas de crédito mostradas como facturas (códigos de tipo 381/261), consulte la [guía de resolución de problemas de clasificación](../credit-note-recognized-as-invoice.md).

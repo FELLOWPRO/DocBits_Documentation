@@ -1,34 +1,34 @@
 # Caso 14: Línea de recargo - Recargo por unidad fuera de la tolerancia (Aprobado)
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+{% hint style="info" %}
+Este es un ejemplo ilustrativo de una asignación configurada, no un comportamiento predeterminado. Los resultados reales dependen de las reglas activas, de la asignación de exportación y de las decisiones de aprobación. Consulte la [descripción general](README.md).
+{% endhint %}
 
 ## Escenario:
 
-El cargo por unidad está fuera de tolerancia pero ha sido aprobado.
+El recargo por unidad está fuera de la tolerancia, pero ha sido aprobado.
 
 ## Acción:
 
-El sistema acepta el cargo por unidad y aplica los cargos aprobados, procesando la transacción en consecuencia.
+La asignación de ejemplo acepta el recargo por unidad y aplica los cargos aprobados, procesando la transacción en consecuencia.
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Charge Per Unit: $4.50
-  * Quantity: 1,000 units
-  * Total Charge Amount: $4,500.00
-* **Invoice Received:**
-  * Charge Per Unit: $5.00 — 11.11% above the PO value, outside the configured ±5% tolerance; approved.
-  * Quantity: 1,000 units
-  * Total Charge Amount: $5,000.00
-* **Tolerance Levels:**
-  * Charge Per Unit Tolerance: ±5%
+* **Orden de compra (PO):**
+  * Recargo por unidad: $4.50
+  * Cantidad: 1,000 unidades
+  * Importe total del recargo: $4,500.00
+* **Factura recibida:**
+  * Recargo por unidad: $5.00 — 11,11 % por encima del valor de la PO, fuera de la tolerancia configurada de ±5 %; aprobado.
+  * Cantidad: 1,000 unidades
+  * Importe total del recargo: $5,000.00
+* **Niveles de tolerancia:**
+  * Tolerancia del recargo por unidad: ±5 %
 
-Dado que el Charge Per Unit ($5.00) está fuera del rango de tolerancia aceptable del 5 % pero ha sido aprobado, el sistema:
+Dado que el recargo por unidad ($5.00) está fuera del rango de tolerancia aceptable del 5 % pero ha sido aprobado, la asignación de ejemplo hace lo siguiente:
 
-1. **Aceptar el cargo aprobado por unidad:** El sistema acepta el cargo facturado por unidad de $5.00 ya que ha sido aprobado a pesar de exceder el límite de tolerancia.
-2. **Procesar la Transacción:** El sistema procesa la factura utilizando el cargo aprobado por unidad y la cantidad:
-   * **Total Charge Amount = Quantity × Approved Charge Per Unit**
-   * **Total Charge Amount = 1,000 units × $5.00 = $5,000.00**
-3. **Finalizar Factura:** El sistema procesa la transacción con los cargos aprobados, reflejando el monto total de $5,000.00.
-
-Este enfoque garantiza que el sistema pueda adaptarse a las variaciones aprobadas en los cargos, lo que permite flexibilidad y al mismo tiempo mantiene registros financieros precisos.
+1. **Aceptar el recargo por unidad aprobado:** La asignación de ejemplo acepta el recargo facturado por unidad de $5.00, ya que ha sido aprobado a pesar de superar el límite de tolerancia.
+2. **Procesar la transacción:** La asignación de ejemplo procesa la factura con el recargo por unidad aprobado y la cantidad:
+   * **Importe total del recargo = Cantidad × Recargo por unidad aprobado**
+   * **Importe total del recargo = 1,000 unidades × $5.00 = $5,000.00**
+3. **Finalizar la factura:** La asignación de ejemplo procesa la transacción con los cargos aprobados, que reflejan el importe total de $5,000.00.

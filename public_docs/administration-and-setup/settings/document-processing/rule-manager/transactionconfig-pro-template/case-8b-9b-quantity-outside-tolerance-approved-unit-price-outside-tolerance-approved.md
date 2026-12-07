@@ -1,37 +1,37 @@
-# Casos 8b y 9b: cantidad y precio fuera de tolerancia, aprobados
+# Casos 8b, 9b: Cantidad fuera de la tolerancia (aprobada), precio unitario fuera de la tolerancia (aprobado)
 
-El siguiente escenario es un ejemplo de asignación configurada, no una plantilla predeterminada cuyo despliegue se haya verificado. La salida real, los importes, los signos y los tipos de documento dependen de las reglas y expresiones `conflict_resolution` activas, de la asignación de exportación y de las decisiones de aprobación. Cualquier nota de débito o crédito descrita está condicionada a esa configuración; el ejemplo no garantiza su emisión automática ni el cumplimiento legal.
+{% hint style="info" %}
+Este es un ejemplo ilustrativo de una asignación configurada, no un comportamiento predeterminado. Los resultados reales dependen de las reglas activas, de la asignación de exportación y de las decisiones de aprobación. Consulte la [descripción general](README.md).
+{% endhint %}
 
 ## Escenario:
 
-Tanto la cantidad como el precio unitario están fuera del rango de tolerancia pero han sido aprobados.
+Tanto la cantidad como el precio unitario están fuera del rango de tolerancia, pero han sido aprobados.
 
 ## Acción:
 
-El sistema procesa la transacción utilizando los valores de la factura tanto para la cantidad como para el precio unitario, aplicando los ajustes o cargos de línea necesarios.
+La asignación de ejemplo procesa la transacción con los valores de la factura para la cantidad y el precio unitario, aplicando los ajustes o cargos de línea necesarios.
 
 ## Ejemplo:
 
-* **Purchase Order (PO):**
-  * Quantity: 200 units
-  * Unit Price: $25.00 per unit
-  * Total Amount: $5,000.00
-* **Invoice Received:**
-  * Quantity: 220 units — 10% above the PO value, outside the configured ±5% tolerance; approved.
-  * Unit Price: $27.00 per unit — 8% above the PO value, outside the configured ±2% tolerance; approved.
-  * Total Amount: $5,940.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Orden de compra (PO):**
+  * Cantidad: 200 unidades
+  * Precio unitario: $25.00 por unidad
+  * Importe total: $5,000.00
+* **Factura recibida:**
+  * Cantidad: 220 unidades — 10 % por encima del valor de la PO, fuera de la tolerancia configurada de ±5 %; aprobada.
+  * Precio unitario: $27.00 por unidad — 8 % por encima del valor de la PO, fuera de la tolerancia configurada de ±2 %; aprobado.
+  * Importe total: $5,940.00
+* **Niveles de tolerancia:**
+  * Tolerancia de cantidad: ±5 %
+  * Tolerancia de precio unitario: ±2 %
 
-Dado que tanto la cantidad (220 unidades) como el precio unitario ($27.00) están fuera de los límites de tolerancia aceptables pero han sido aprobados, el sistema:
+Dado que tanto la cantidad (220 unidades) como el precio unitario ($27.00) están fuera de los límites de tolerancia aceptables pero han sido aprobados, la asignación de ejemplo hace lo siguiente:
 
-1. **Aceptar la Cantidad Aprobada:** El sistema acepta la cantidad facturada de 220 unidades ya que ha sido aprobada a pesar de estar fuera del rango de tolerancia.
-2. **Aceptar el precio unitario aprobado:** El sistema acepta el precio unitario facturado de $27.00 por unidad ya que ha sido aprobado a pesar de estar fuera del rango de tolerancia.
-3. **Calcular el monto total:** El sistema calcula el monto total en función de los valores de factura aprobados:
-   * **Total Amount = Quantity × Unit Price**
-   * **Total Amount = 220 units × $27.00 per unit = $5,940.00**
-4. **Aplicar ajustes o cargos de línea necesarios:** Si corresponde, el sistema puede aplicar cualquier cargo o ajuste de línea adicional según las políticas de la organización para el manejo de las variaciones aprobadas.
-5. **Procesar la factura:** El sistema procesa la factura utilizando los valores aprobados tanto para cantidad como para precio unitario, finalizando la transacción por un monto total de $5,940.00.
-
-Este enfoque garantiza que la transacción se procese de acuerdo con las variaciones aprobadas, lo que permite flexibilidad y al mismo tiempo mantiene registros financieros precisos.
+1. **Aceptar la cantidad aprobada:** La asignación de ejemplo acepta la cantidad facturada de 220 unidades, ya que ha sido aprobada a pesar de estar fuera del rango de tolerancia.
+2. **Aceptar el precio unitario aprobado:** La asignación de ejemplo acepta el precio unitario facturado de $27.00 por unidad, ya que ha sido aprobado a pesar de estar fuera del rango de tolerancia.
+3. **Calcular el importe total:** La asignación de ejemplo calcula el importe total a partir de los valores aprobados de la factura:
+   * **Importe total = Cantidad × Precio unitario**
+   * **Importe total = 220 unidades × $27.00 por unidad = $5,940.00**
+4. **Aplicar los ajustes o cargos de línea necesarios:** Si procede, la asignación de ejemplo puede aplicar cargos de línea o ajustes adicionales según las políticas de la organización para tratar las desviaciones aprobadas.
+5. **Procesar la factura:** La asignación de ejemplo procesa la factura con los valores aprobados de cantidad y precio unitario y cierra la transacción con un importe total de $5,940.00.

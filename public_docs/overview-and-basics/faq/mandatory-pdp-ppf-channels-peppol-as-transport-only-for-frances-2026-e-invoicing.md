@@ -13,7 +13,7 @@ The applicable obligation depends on the transaction's scope and the business ca
 
 PEPPOL can provide transport and interoperability between connected systems and platforms. Using PEPPOL does not replace the requirement to use a PA for invoice exchanges within the French mandate. Do not treat a PEPPOL connection alone as evidence that French exchange and reporting obligations are fulfilled.
 
-For the DocBits format catalogue, see [E-invoice standards overview](../../administration-and-setup/settings/global-settings/document-types/edi/currently-supported-e-invoice-standards/README.md).
+For the DocBits format catalogue, see [eDocs formats, versions and country guides](../../administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md).
 
 ## Historical Technical Context
 

@@ -4,9 +4,13 @@
 
 Automatically determines the correct tax code based on the document's fulltext content and tax/net amounts. Detects reverse charge scenarios, tax-free invoices, and calculates the tax rate to assign the appropriate code (e.g., S1 for 19%, S2 for 7%).
 
+## Before you use it
+
+The tax codes `RC`, `Z0`, `S1`, `S2` and `S3` and the rates 19 % and 7 % are examples (the rates are the German standard and reduced rates). Replace them with the tax codes of your ERP system and the rates of your country. The calculated rate is rounded to a whole percent, so a rate such as 18.6 % is treated as 19 %.
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Rule 3: Calculate tax rate from amounts
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # whole percent
+    if tax_rate == 19:   # example: German standard rate
         set_field_value(document_data, "tax_code", "S1")    # Standard rate
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Reduced rate

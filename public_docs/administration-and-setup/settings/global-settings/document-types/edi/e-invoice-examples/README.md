@@ -1,5 +1,7 @@
 # E-Invoice examples
 
+Use these examples to see how an electronic invoice looks as a source file and what DocBits exports from it. For each XRechnung version and for Factur-X, download the example file where one is provided, upload it to DocBits in a test organization, and compare the extracted values with the export shown on the linked page. The export screenshots are historical examples from external systems.
+
 {% embed url="https://youtu.be/li8KjWO18eU" %}
 DocBits E-Invoice Tutorial: Process XRechnung & ZUGFeRD/Factur-X, Validate Data & Automate Workflows
 {% endembed %}
@@ -30,7 +32,7 @@ How the file gets exported:
 
 **XRechnung UBL 2.1:**
 
-* Example file:
+No example file is provided for this version.
 
 How the file gets exported:
 
@@ -88,7 +90,7 @@ How the file gets exported:
 
 **FacturX:**
 
-* Example file:
+* Example files:
 * Extended:
 
 {% file src="../../../../../../.gitbook/assets/extended.xml" %}

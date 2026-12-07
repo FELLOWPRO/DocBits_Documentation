@@ -1,13 +1,17 @@
 # XRechnung 1.2
 
-Exports to the document management system (IDM):
+This page shows what an XRechnung 1.2 invoice looks like after DocBits has exported it. The source file is the [XRechnung UBL 1.2 example file](../../../../../../.gitbook/assets/Xrechung_1-2_example.xml). XRechnung 1.2 is an old version; check the versions supported by your recipient and installation. The screenshots are historical examples from external systems. The language and layout of those systems are separate from the DocBits interface.
 
-<figure><img src="../../../../../../.gitbook/assets/image (168).png" alt="Infor document attributes for invoice TOSL11223 showing the values extracted by DocBits"><figcaption></figcaption></figure>
+## Export to the document management system (IDM)
 
-Exported to Infor ERP / SAP:
+The document attributes show the values that DocBits extracted from the file, such as invoice number, dates and amounts.
 
-<figure><img src="../../../../../../.gitbook/assets/image (185).png" alt="Infor Received Purchase Invoice 000000370 with invoice data, amounts and a tax line"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (168).png" alt="Infor document attributes for an invoice, showing the values extracted by DocBits"><figcaption><p>Document attributes in the document management system (IDM).</p></figcaption></figure>
 
-Exported to Infor M3:
+## Export to Infor ERP / SAP
 
-<figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor grid row for supplier invoice TOSL222 with amount, supplier name and correlation ID"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/image (185).png" alt="Infor received purchase invoice with invoice data, amounts and a tax line"><figcaption><p>The invoice as a received purchase invoice, with amounts and tax line.</p></figcaption></figure>
+
+## Export to Infor M3
+
+<figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Infor grid row for a supplier invoice with amount, supplier name and correlation ID"><figcaption><p>The invoice as a supplier invoice row in Infor M3.</p></figcaption></figure>

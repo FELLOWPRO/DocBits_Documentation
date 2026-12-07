@@ -6,6 +6,12 @@ DocBits E-Invoice Tutorial: Process XRechnung / ZUGFeRD (Factur-X), Validate Dat
 
 Electronic documents such as XRechnung, ZUGFeRD/Factur-X, CFDI or FatturaPA arrive as XML or as a hybrid PDF. DocBits reads the file, extracts the invoice data and renders a readable PDF from it. The **E-Doc** settings hold the rules for every format your organization uses.
 
+**When do you need this page?** In most cases the default rules are enough and you do not have to change anything. Open the E-Doc administration when a field is read from the wrong place, a document type such as credit note is not recognized, or your customer needs a layout change in the readable PDF. Changing rules is a task for administrators who know the XML format involved.
+
+{% hint style="warning" %}
+**Effect on live documents:** The active version of a rule applies to all new electronic documents of that format in your organization. Test changes on a draft with a sample document first and activate the draft only when the result is correct. Documents that were already processed are not changed by activating a new version.
+{% endhint %}
+
 ## Open the E-Doc administration
 
 1. Open **Settings → Document Types**.
@@ -71,11 +77,13 @@ The preview builder arranges the PDF with drag-and-drop blocks and shows the res
 
 ## Effective rules and activation
 
-If an electronic credit note appears as Invoice, follow the [classification troubleshooting guide](credit-note-recognized-as-invoice.md). It covers the effective custom/default source, type codes, Extraction Paths and safe activation.
+Your organization can have its own version of a rule, which then takes precedence over the default for that format. A new or changed version is a **draft** until you activate it from the version dropdown in the header; only the active version runs. To go back, activate the previous version again.
+
+If an electronic credit note appears as Invoice, follow the [classification troubleshooting guide](credit-note-recognized-as-invoice.md). It covers the default or organization-specific source, type codes, Extraction Paths and safe activation.
 
 ## Country guides
 
-See the country guides for exact format labels, syntax, version limits and the inspected configuration state: [eDocs formats, versions and country guides](supported-electronic-documents/README.md).
+For each country, the country guides list the exact format labels, XML syntax, versions and the available rule components: [eDocs formats, versions and country guides](supported-electronic-documents/README.md). Example files and export screenshots are in [E-Invoice examples](e-invoice-examples/README.md).
 
 ## Related pages
 

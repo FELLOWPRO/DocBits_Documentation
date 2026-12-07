@@ -6,6 +6,17 @@
 DocBits Document Scripts Explained: Automate Custom Logic in Your Document Workflow
 {% endembed %}
 
+#### What scripts are for
+
+Scripts automate rules that are specific to your organization, so people do not have to apply them by hand in the validation screen. Typical uses in DocBits:
+
+* **Clean and standardize values**, for example convert currency symbols to ISO codes or pad reference numbers (see [Format and Combine Fields](scripting-in-docbits/sample-scripts/more-examples.md)).
+* **Apply business rules**, for example require a PO number only for purchase invoices or create an approval task for large amounts (see [Task for High Amount](scripting-in-docbits/sample-scripts/task-high-amount.md) and [Dynamic Required Fields](scripting-in-docbits/sample-scripts/dynamic-required-fields.md)).
+* **Check data against other data**, for example a supplier against master data or the line totals against the net amount (see [Supplier Lookup Validation](scripting-in-docbits/sample-scripts/lookup-supplier-validation.md) and [Table Sum Validation](scripting-in-docbits/sample-scripts/table-sum-validation.md)).
+* **Automate repeated steps**, for example start PO matching or calculate a due date (see [Auto PO Matching](scripting-in-docbits/sample-scripts/auto-po-matching.md) and [Due Date Calculation](scripting-in-docbits/sample-scripts/due-date-calculation.md)).
+
+Scripts are managed under **Settings → Document Types** (group **Document Processing**): select **Scripts** on a document type. Start with [Script Activation and Management](script-activation-and-management.md).
+
 #### Overview
 
 Scripts in DocBits are typically written in a scripting language supported by the system Python. They are triggered during the document processing workflow to apply complex business logic or to ensure data integrity and accuracy before the data is further processed or stored.

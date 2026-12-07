@@ -1,23 +1,25 @@
 # Exportación automática con coincidencia del PO del 100%
 
-### Descripción
+## Descripción general
 
 La opción **Auto Export if PO matched 100%**, en el módulo de pedidos de compra (PO), permite que una coincidencia completa con el PO habilite el avance de la factura o documento actual hacia la exportación automática. El pedido de compra es la referencia de comparación; esta opción no exporta el propio pedido.
 
-### Funcionamiento
+## Qué hace
 
-Al activarla, se comprueba el resultado de la conciliación del documento actual con el PO. Una coincidencia del 100% cumple esta condición de conciliación, pero no garantiza una exportación inmediata. La validación del documento, el flujo de exportación configurado, las aprobaciones necesarias y las tareas pendientes aún pueden bloquear o retrasar la exportación. Si la coincidencia es incompleta, esta condición bloquea la exportación automática.
+Al activarla, se comprueba el resultado de la conciliación del documento actual con el PO. Una coincidencia del 100% cumple esta condición de conciliación, pero no garantiza una exportación inmediata. La validación del documento, el flujo de exportación configurado, las aprobaciones necesarias y las tareas pendientes aún pueden bloquear o retrasar la exportación. Si la coincidencia es incompleta, esta condición normalmente bloquea la exportación automática. Un atributo independiente del tipo de documento, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, puede permitir el estado `NO_MATCHABLE_PO_LINES`; no forma parte de la página Módulo y no autoriza de forma general otros estados de conciliación incompleta.
 
-### Ventajas
+{% hint style="warning" %}
+Con esta opción activada, las facturas que cumplen las condiciones se exportan sin una comprobación manual adicional de la coincidencia con el PO. Asegúrese de que sus criterios de conciliación con pedidos sean fiables antes de activarla. El ajuste está desactivado mientras no lo active.
+{% endhint %}
 
-* **Eficiencia:** Puede reducir la intervención manual en facturas que coincidan completamente con su PO y cumplan los demás requisitos.
-* **Control:** Añade el resultado de la conciliación con el PO como condición de exportación.
-* **Tiempo de procesamiento:** Puede agilizar las facturas aptas; el momento de exportación depende del resto del flujo.
+## Ventajas
 
-### Uso
+Menos pasos manuales para las facturas que coinciden completamente con su PO y cumplen los demás requisitos de procesamiento. El momento de exportación depende del resto de condiciones del flujo.
+
+## Uso
 
 1. **Activar la función:**
-   * Vaya a **Configuración** → **Procesamiento de documentos** → **Módulo** → **Pedido de compra**.
+   * Vaya a **Configuración** → **Procesamiento de documentos** → **Módulo** → **Pedido de compra** (grupo **Procesamiento de documentos** de la barra lateral).
    * Active el control **Auto Export if PO matched 100%**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
@@ -29,10 +31,6 @@ Al activarla, se comprueba el resultado de la conciliación del documento actual
    * Compruebe que los criterios de conciliación y exportación reflejen el flujo previsto.
    * Revise periódicamente las facturas exportadas y las excepciones.
 
-### Cuándo utilizarla
+## Cuándo utilizarla
 
-* **Grandes volúmenes de facturas:** Cuando muchas facturas puedan conciliarse de forma fiable con pedidos de compra.
-* **Compras habituales:** Cuando las cantidades, los precios y los demás criterios sean estables.
-* **Procesos urgentes:** Cuando las facturas aptas deban avanzar automáticamente una vez cumplidas todas las condiciones.
-
-Cuando la conciliación con pedidos está activa para el tipo de documento, la opción independiente `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES` también permite el estado `NO_MATCHABLE_PO_LINES`. No autoriza de forma general otros estados de conciliación incompleta.
+Úsela para grandes volúmenes de compras habituales con cantidades y precios estables, por ejemplo entregas recurrentes de los mismos proveedores, y cuando las facturas aptas deban avanzar automáticamente una vez cumplidas todas las condiciones necesarias.

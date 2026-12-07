@@ -1,6 +1,8 @@
-# Caso 7: Quantità entro tolleranza, prezzo unitario fuori tolleranza (rifiuto in positivo)
+# Caso 7: Quantità entro la tolleranza, prezzo unitario fuori tolleranza (positivo, rifiutato)
 
-Lo scenario seguente è una mappatura configurata a scopo illustrativo, non un modello predefinito distribuito e verificato. L'output effettivo, gli importi, i segni e i tipi di documento dipendono dalle regole e dalle espressioni `conflict_resolution` attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Qualsiasi nota di addebito o di credito descritta di seguito è subordinata a tale configurazione; l'esempio non garantisce l'emissione automatica né la conformità legale.
+{% hint style="info" %}
+Questo è un esempio illustrativo di una mappatura configurata, non un comportamento predefinito. I risultati effettivi dipendono dalle regole attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Vedere la [panoramica](README.md).
+{% endhint %}
 
 ## Scenario:
 
@@ -8,34 +10,31 @@ La quantità rientra nella tolleranza, ma il prezzo unitario supera l'intervallo
 
 ## Azione:
 
-Il sistema rifiuta il prezzo unitario della fattura, lo rettifica per allinearlo all'ordine di acquisto e può generare una nota di addebito per tenere conto dell'importo addebitato in eccesso.
+La mappatura di esempio rifiuta il prezzo unitario della fattura, lo rettifica in modo che corrisponda all'ordine di acquisto e, se la mappatura di esportazione lo prevede, mappa l'importo addebitato in eccesso su una nota di debito o di credito.
 
 ## Esempio:
 
-* **Purchase Order (PO):**
-  * Quantity: 200 units
-  * Unit Price: $15.00 per unit
-  * Total Amount: $3,000.00
-* **Invoice Received:**
-  * Quantity: 198 units — 1% below the PO value, within the configured ±2% tolerance.
-  * Unit Price: $17.00 per unit — 13.33% above the PO value, outside the configured ±1% tolerance; rejected.
-  * Total Amount: $3,366.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±2%
-  * Unit Price Tolerance: ±1%
+* **Ordine di acquisto (PO):**
+  * Quantità: 200 unità
+  * Prezzo unitario: $15.00 per unità
+  * Importo totale: $3,000.00
+* **Fattura ricevuta:**
+  * Quantità: 198 unità — 1% sotto il valore del PO, entro la tolleranza configurata di ±2%.
+  * Prezzo unitario: $17.00 per unità — 13,33% sopra il valore del PO, fuori dalla tolleranza configurata di ±1%; rifiutato.
+  * Importo totale: $3,366.00
+* **Livelli di tolleranza:**
+  * Tolleranza della quantità: ±2%
+  * Tolleranza del prezzo unitario: ±1%
 
-Poiché la quantità (198 unità) rientra nell'intervallo di tolleranza accettabile ma il prezzo unitario ($17.00) supera la tolleranza accettabile e non è approvato, il sistema:
+Poiché la quantità (198 unità) rientra nell'intervallo di tolleranza accettabile, ma il prezzo unitario ($17.00) supera la tolleranza accettabile e non è approvato, la mappatura di esempio esegue le operazioni seguenti:
 
-1. **Rifiuta il prezzo unitario della fattura:** il sistema non accetta il prezzo unitario fatturato di $17.00.
-2. **Rettifica il prezzo unitario:** il sistema rettifica il prezzo unitario per allinearlo al prezzo unitario dell'ordine di acquisto originale.
-   * Adjusted Unit Price = $15.00 (from PO)
-3. **Calcola l'importo totale corretto:** usando il prezzo unitario rettificato, il sistema ricalcola l'importo totale.
-   * **Corrected Total Amount = Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 198 units × $15.00 per unit = $2,970.00**
-4. **Genera una nota di addebito:** il sistema genera una nota di addebito per tenere conto della differenza dovuta all'addebito in eccesso.
-   * **Debit Note Amount = Original Invoice Total - Corrected Total Amount**
-   * **Debit Note Amount = $3,366.00 - $2,970.00 = $396.00**
-   * Questa nota di addebito rappresenta l'importo addebitato in eccesso dal fornitore.
-5. **Elabora la fattura:** il sistema elabora la fattura con l'importo totale corretto di $2,970.00 ed emette una nota di addebito di $396.00 per compensare l'addebito in eccesso.
-
-Questo approccio garantisce che qualsiasi addebito in eccesso venga corretto, allineando la transazione ai termini dell'ordine di acquisto e tutelando gli interessi finanziari dell'azienda.
+1. **Rifiutare il prezzo unitario della fattura:** la mappatura di esempio non accetta il prezzo unitario fatturato di $17.00.
+2. **Rettificare il prezzo unitario:** la mappatura di esempio rettifica il prezzo unitario in modo che corrisponda al prezzo unitario dell'ordine di acquisto originale.
+   * Prezzo unitario rettificato = $15.00 (dal PO)
+3. **Calcolare l'importo totale corretto:** usando il prezzo unitario rettificato, la mappatura di esempio ricalcola l'importo totale.
+   * **Importo totale corretto = Quantità × Prezzo unitario rettificato**
+   * **Importo totale corretto = 198 unità × $15.00 per unità = $2,970.00**
+4. **Mappare la differenza:** se la mappatura di esportazione lo prevede, l'importo addebitato in eccesso può essere mappato su una nota di debito o di credito.
+   * **Importo addebitato in eccesso = Totale della fattura originale - Importo totale corretto**
+   * **Importo addebitato in eccesso = $3,366.00 - $2,970.00 = $396.00**
+5. **Elaborare la fattura:** la mappatura di esempio elabora la fattura con l'importo totale corretto di $2,970.00 e, se mappato, tratta l'addebito in eccesso di $396.00 come nota di debito o di credito.

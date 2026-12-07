@@ -6,17 +6,23 @@ In qualità di amministratore dell'organizzazione puoi **richiedere a ogni membr
 
 Gli accessi tramite single sign-on (SSO) — Google, Microsoft, SAML — sono **esenti**: il loro provider di identità applica già la propria MFA, quindi il requisito riguarda solo gli accessi con password.
 
-Questa impostazione si trova in **Settings → Organization & Access → Company Information → Autenticazione a due fattori** ed è disponibile solo per gli amministratori dell'organizzazione.
+Questa impostazione si trova in **Impostazioni → Organizzazione e accesso → Informazioni sulla società → Autenticazione a due fattori** ed è disponibile solo per gli amministratori dell'organizzazione. Sono interessati i membri che accedono con una password; i membri che accedono tramite SSO non lo sono.
+
+## Prima di attivarla
+
+* Apri il pannello **Adozione del MFA** (vedi sotto) e controlla quanti membri dispongono già di un secondo fattore. Meno membri ne hanno uno, più persone dovranno registrarsi al successivo accesso.
+* Comunica in anticipo al tuo team quali metodi può scegliere (app di autenticazione, codice via e-mail o passkey) e quando la modifica avrà effetto.
+* Assicurati che gli amministratori che gestiscono il requisito sappiano come registrare il proprio secondo fattore.
 
 ## Richiedere la MFA per la tua organizzazione
 
-1. Vai su **Settings → Organization & Access → Company Information**.
+1. Vai su **Impostazioni → Organizzazione e accesso → Informazioni sulla società**.
 2. Apri la sezione **Autenticazione a due fattori**.
-3. Attiva **Richiedi l'autenticazione a due fattori per tutti i membri** e fai clic su **Save**.
+3. Attiva **Richiedere l'autenticazione a due fattori per tutti i membri** e fai clic su **Salva**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t001-it.png" alt="Requisito di autenticazione a due fattori per l’organizzazione."><figcaption><p>Requisito di autenticazione a due fattori per l’organizzazione.</p></figcaption></figure>
 
-Una volta salvato, la modifica ha effetto entro un minuto. Da quel momento in poi:
+Una volta salvato, il requisito si applica a ogni accesso con password. Da quel momento in poi:
 
 * A un membro **con** un secondo fattore viene richiesto di fornirlo dopo la password, come al solito.
 * Un membro **senza** un secondo fattore deve registrarne uno prima di ricevere una sessione.
@@ -34,7 +40,7 @@ Sotto l'interruttore, il pannello **Adozione della MFA** mostra quanto è diffus
 * quanti dei tuoi membri hanno la 2FA abilitata (ad es. *0 di 74 membri*),
 * una suddivisione per fattore — **Autenticatore**, **Email** e **Passkey**.
 
-<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="The MFA adoption report"><figcaption><p>Il rapporto sull'adozione della MFA: percentuale complessiva, membri registrati e una suddivisione per fattore.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/mfa-adoption-report.png" alt="Il rapporto sull'adozione della MFA"><figcaption><p>Il rapporto sull'adozione della MFA: percentuale complessiva, membri registrati e una suddivisione per fattore.</p></figcaption></figure>
 
 Usalo per valutare la prontezza: aumenta prima l'adozione, poi attiva il requisito con meno membri bloccati al passaggio di registrazione.
 
@@ -44,4 +50,4 @@ Un membro a cui è richiesta la registrazione viene indirizzato alla configurazi
 
 ## Controlli di sicurezza correlati
 
-Il requisito MFA a livello di organizzazione integra le protezioni integrate che si applicano sempre una volta che un utente ha attivato la 2FA: codici di accesso monouso, una protezione contro il replay TOTP, limiti di tentativi per sfida e per account (un account viene temporaneamente bloccato dopo troppi tentativi falliti) e la revoca automatica dei dispositivi attendibili quando un membro cambia la password.
+Il requisito integra le protezioni che si applicano sempre una volta che un utente ha attivato la 2FA, come i codici di accesso monouso, i limiti sui tentativi falliti (un account viene temporaneamente bloccato dopo troppi errori) e la rimozione automatica dei dispositivi attendibili quando un membro cambia la password.

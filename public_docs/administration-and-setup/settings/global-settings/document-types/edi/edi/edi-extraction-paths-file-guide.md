@@ -1,94 +1,40 @@
-# Guida al File dei Percorsi di Estrazione EDI
+# Guida al file Extraction Paths EDI
 
-## 1. Panoramica
+La configurazione **Extraction Paths** indica a DocBits dove trovare i valori del documento in un documento EDI/XML strutturato. Mappa i campi del documento e le colonne di tabella su espressioni XPath. Modifica questa configurazione solo se gestisci i formati dei documenti elettronici della tua organizzazione.
 
-Il **File dei Percorsi di Estrazione** definisce come i dati vengono estratti dal **XML strutturato** nei campi e tabelle specifiche all'interno dell'interfaccia. Mappa gli **ID dei campi** alle **espressioni XPath**, che vengono valutate per estrarre i valori dall'XML nei campi del documento corrispondenti. Questo file svolge un ruolo critico nell'assicurare che i dati estratti appaiano correttamente durante la convalida dei campi e l'elaborazione successiva.
+## Aprire gli Extraction Paths
 
-## 2. Scopo e Funzione
+1. Vai su **Impostazioni → Elaborazione dei documenti → Tipi di Documento**.
+2. Apri **E-Doc** per il tipo di documento che vuoi configurare. Le schermate seguenti mostrano un **Purchase Order**; i passaggi sono gli stessi per gli altri tipi di documento.
+3. Espandi il formato **EDI** e seleziona la scheda **Extraction paths** (tipo JSON).
 
-* Mappa ogni campo del documento e colonna della tabella in una posizione specifica nell'XML strutturato utilizzando espressioni XPath.
-* Assicura che i valori corretti siano popolati nei campi come `order_number`, `supplier_name` e `total_amount`.
-* Supporta sia **singoli campi** (tramite un oggetto `fields`) che **tabelle** (tramite un array `tables` con percorsi delle righe e mappature delle colonne).
-* Consente un controllo preciso su come i dati vengono recuperati dall'XML, inclusa l'uso di funzioni XPath come `sum()`.
+<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-format-en.png" alt="Vista precedente dell'elenco EDI con Extraction Paths contrassegnato come JSON"><figcaption>EDI ha passaggi separati Transformation, Preview ed Extraction Paths (vista precedente).</figcaption></figure>
 
-Esempio di mappatura del campo:
+Se devi modificare un altro componente EDI, usa la guida corrispondente: [Transformation](edi-transformation-file-guide.md) o [Preview](edi-preview-file-guide.md).
 
-Copy
+## Leggere la mappatura
 
-```
-"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER/text()"
-```
+L'intestazione della pagina di dettaglio mostra il formato e un menu a tendina delle versioni; il badge **Active** identifica la versione attualmente in uso. La mappatura JSON si trova nell'editor. **Format** dispone il JSON per facilitarne la lettura; non attiva una versione.
 
-## 3. Accesso e Modifica di Base
+<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-path-detail-en.png" alt="Dettaglio di Extraction Paths con versione Active, editor JSON e pulsante Format"><figcaption>La mappatura EDI attiva di un ordine di acquisto.</figcaption></figure>
 
-#### **Accesso al File:**
+Il JSON ha due parti principali:
 
-1.  Vai su **Impostazioni** → **Tipo di Documento** → _\[Il Tuo Documento (es. Ordine di Acquisto)]_ → **E-Doc**.
+* `fields` mappa un campo DocBits come `invoice_id` sull'XPath del valore nell'XML.
+* `tables` identifica una riga ripetuta con `row_path` e mappa ogni colonna della tabella con il suo `name` e `path`.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252Ff6zyL0AvmqSvrogZdnox%252Fimage.png%3Falt%3Dmedia%26token%3D6bc9ab55-6ee9-43d1-b576-4c5833c208cf\&width=768\&dpr=4\&quality=100\&sign=a23de442\&sv=2)
-2. Sotto la scheda **E-Doc**, seleziona il tuo formato (es. **EDI**).
-3.  Clicca su **Percorsi di Estrazione** per visualizzare o modificare il file.
+Ad esempio, la mappatura dell'ordine di acquisto mostrata comprende `"order_number": "//PURCHASE_ORDER/PURCHASE_ORDER_NUMBER/text()"`. La sua tabella `order_table` usa `"row_path": "//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE"` e il percorso di ogni colonna (ad esempio `ITEM_NUMBER/text()`) è relativo a una riga. La struttura XML e i nomi dei campi DocBits possono differire; copia i percorsi dal tuo documento di esempio anziché da questo esempio.
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FawwG5QnErp1yy1eYHrlX%252Fimage.png%3Falt%3Dmedia%26token%3D46a6d8b3-52d2-4c13-bc72-1a74955efd9f\&width=768\&dpr=4\&quality=100\&sign=e612882b\&sv=2)
+## Creare e verificare una modifica
 
-#### **Gestione delle Bozze:**
+**Edit** (oppure la matita nel menu a tendina delle versioni) crea una **bozza**. Apporta le modifiche al JSON in quella bozza. **Save** è disattivato finché il JSON non è valido. Verifica i nomi dei campi e i percorsi rispetto al tuo XML prima di attivarla. Il segno di spunta della bozza nel menu a tendina attiva quella versione; l'attivazione di una nuova versione sostituisce quella precedentemente attiva. Usa l'icona del cestino solo per eliminare una bozza non desiderata.
 
-* **Crea una Bozza:** Clicca sull'icona della ✏️ matita.
-* **Elimina le Bozze:** Usa l'icona del 🗑️ cestino per rimuovere le bozze non utilizzate.
-* **Attiva le Modifiche:** Clicca sul segno di spunta ✅ per pubblicare una versione.
-  * **Nota**: Attivare una nuova versione disattiverà **automaticamente** quella precedente.
+Seleziona un **Sample document** e fai clic su **Run all steps**. Confronta i valori restituiti con il documento di origine.
 
-## 4. Editor & Sintassi
+<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Vista precedente del pannello di test di Extraction Paths con un campo Document ID e il pulsante Test"><figcaption>Testa la mappatura selezionata con un documento EDI di esempio reale prima di attivare una bozza (vista precedente).</figcaption></figure>
 
-Il File dei Percorsi di Estrazione è scritto in **JSON** e contiene due componenti principali:
+Il tuo documento non è nell'elenco di esempio? Incolla il suo ID o URL in **Sample document**; apri il documento caricato in DocBits per copiarne l'ID. Per informazioni di contesto su questi file, vedi le [impostazioni EDI](README.md) e la [guida video EDI](edi-videos.md).
 
-* **fields**: Un dizionario in cui ogni chiave è un ID di campo e ogni valore è un'espressione XPath che definisce come estrarre i dati.
-* **tables**: Un elenco di definizioni di tabelle che includono:
-  * `name`: L'ID della tabella.
-  * `row_path`: Un XPath che identifica ogni riga della tabella.
-  * `columns`: Un elenco di mappature delle colonne (`name`, `path`).
+## Regole effettive e attivazione
 
-Puoi anche utilizzare funzioni XPath (es. `sum()`) ed espressioni per calcolare valori dinamicamente da elementi ripetuti.
-
-Copy
-
-```json
-"total_net_amount": "sum(//PURCHASE_ORDER/ORDER_LINES/ORDER_LINE/SUB_TOTAL)"
-```
-
-## 5. Funzione Anteprima (Valutazione Estrazione)
-
-La **Funzione Anteprima** ti permette di simulare come si comporteranno i percorsi di estrazione con un documento caricato effettivo.
-
-**Utilizzo:**
-
-* Carica un file EDI tramite il normale processo di caricamento.
-* Copia l'**ID del Documento**.
-* Vai all'interfaccia dei **Percorsi di Estrazione**.
-* Apri la **Funzione Anteprima**.\
-  \
-  &#x20;![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F9lddYJl2G4tzpdr9RD5F%252Fimage.png%3Falt%3Dmedia%26token%3Df7663f70-ef10-4e64-bbdc-41048ed8352a\&width=300\&dpr=4\&quality=100\&sign=36ce2b93\&sv=2)
-* Inserisci l'ID del Documento e clicca su **Test**.
-* Il risultato mostrerà come ogni campo e tabella è popolato in base ai percorsi configurati.
-
-Questa funzionalità è essenziale per verificare che le tue espressioni XPath siano correttamente definite e che i valori attesi vengano estratti prima di attivare la bozza.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F81uvH6FFVBJsSZucanWY%252Fimage.png%3Falt%3Dmedia%26token%3Dde3ba545-1ee3-44b2-a629-9660d80174f2\&width=768\&dpr=4\&quality=100\&sign=43c8b507\&sv=2)
-
-## 6. Video Guida
-
-Una guida video per questo tipo di file è disponibile sulla [pagina dei Video.](https://docs.docbits.com/administration-and-setup/settings/global-settings/document-types/edi/edi/edi-videos) Usala per seguire la configurazione, la modifica e l'anteprima.
-
-## Regole effettivamente utilizzate e attivazione
-
-Se una nota di credito elettronica appare come Invoice, seguite la [guida alla diagnosi della classificazione](../credit-note-recognized-as-invoice.md). Descrive la sorgente personalizzata o predefinita effettivamente utilizzata, i codici del tipo, Extraction Paths e l’attivazione in sicurezza.
-
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-it.png" alt="Formato EDI esistente con i quattro attributi configurati."><figcaption><p>Formato EDI esistente con i quattro attributi configurati.</p></figcaption></figure>
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-it.png" alt="Attributo EXTRACTIONPATHS attivo: configurazione JSON contenente espressioni XPath di estrazione."><figcaption><p>Attributo EXTRACTIONPATHS attivo: configurazione JSON contenente espressioni XPath di estrazione.</p></figcaption></figure>
-
-
-Le viste mostrano una configurazione e una versione esistenti. Le impostazioni variano in base al tipo di documento e al formato. Convalidare le modifiche in una bozza prima dell’attivazione.
-
-Nella versione dell’interfaccia illustrata, l’intestazione Version del pannello delle versioni resta in inglese. Gli identificatori tecnici degli attributi e il codice di configurazione restano invariati.
+Se una nota di credito elettronica compare come fattura, segui la [guida alla risoluzione dei problemi di classificazione](../credit-note-recognized-as-invoice.md). Tratta l'origine personalizzata o predefinita effettiva, i codici di tipo, gli Extraction Paths e l'attivazione sicura.

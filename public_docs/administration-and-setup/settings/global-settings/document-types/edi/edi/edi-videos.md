@@ -1,6 +1,6 @@
 # Video EDI
 
-Questa pagina contiene una serie di brevi guide video che spiegano come DocBits elabora i documenti EDI. I seguenti video illustrano diversi aspetti del processo, incluso un esempio utilizzando un EDI 850 (Ordine di Acquisto).
+Questa pagina contiene una serie di brevi guide video che spiegano come DocBits elabora i documenti EDI. I seguenti video illustrano diversi aspetti del processo, incluso un esempio utilizzando un EDI 850 (Purchase Order).
 
 ## **Comprendere il File Descrittore della Struttura**
 
@@ -9,7 +9,7 @@ Questa pagina contiene una serie di brevi guide video che spiegano come DocBits 
 {% embed url="https://youtu.be/_U6yyYFMo84" %}
 
 **Guida Correlata**:
-Per una panoramica dettagliata e istruzioni di modifica, vedere la [**Guida al File Descrittore della Struttura**](edi-structure-descriptor-file-guide/)
+Per una panoramica dettagliata e istruzioni di modifica, vedere la [**Guida al File Descrittore della Struttura**](edi-structure-descriptor-file-guide/README.md)
 
 ## **Lavorare con il File di Trasformazione**
 

@@ -1,34 +1,34 @@
-# Caso 14: Addebito di intestazione - Addebito per unità fuori tolleranza (Approvato)
+# Caso 14: Addebito di testata - Addebito per unità fuori tolleranza (approvato)
 
-Lo scenario seguente illustra una mappatura configurata, non un modello predefinito di cui sia stata verificata la distribuzione. L’output effettivo, gli importi, i segni e i tipi di documento dipendono dalle regole e dalle espressioni `conflict_resolution` attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Qualsiasi nota di debito o di credito descritta è subordinata a tale configurazione; l’esempio non ne garantisce l’emissione automatica né la conformità legale.
+{% hint style="info" %}
+Questo è un esempio illustrativo di una mappatura configurata, non un comportamento predefinito. I risultati effettivi dipendono dalle regole attive, dalla mappatura di esportazione e dalle decisioni di approvazione. Vedere la [panoramica](README.md).
+{% endhint %}
 
 ## Scenario:
 
-L'addebito dell'intestazione per unità è fuori tolleranza ma è stato approvato.
+L'addebito di testata per unità è fuori tolleranza ma è stato approvato.
 
 ## Azione:
 
-Il sistema elabora l'addebito unitario approvato, applicandolo alla transazione.
+La mappatura di esempio elabora l'addebito per unità approvato, applicandolo alla transazione.
 
 ## Esempio:
 
-* **Purchase Order (PO):**
-  * Header Charge Per Unit: $2.50
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $5,000.00
-* **Invoice Received:**
-  * Header Charge Per Unit: $3.00 — 20% above the PO value, outside the configured ±5% tolerance; approved.
-  * Quantity: 2,000 units
-  * Total Header Charge Amount: $6,000.00
-* **Tolerance Levels:**
-  * Header Charge Per Unit Tolerance: ±5%
+* **Ordine di acquisto (PO):**
+  * Addebito di testata per unità: $2.50
+  * Quantità: 2,000 unità
+  * Importo totale dell'addebito di testata: $5,000.00
+* **Fattura ricevuta:**
+  * Addebito di testata per unità: $3.00 — 20% sopra il valore del PO, fuori dalla tolleranza configurata di ±5%; approvato.
+  * Quantità: 2,000 unità
+  * Importo totale dell'addebito di testata: $6,000.00
+* **Livelli di tolleranza:**
+  * Tolleranza dell'addebito di testata per unità: ±5%
 
-Poiché l'addebito dell'intestazione per unità ($3.00) supera l'intervallo di tolleranza accettabile del 5% ma è stato approvato, il sistema:
+Poiché l'addebito di testata per unità ($3.00) supera l'intervallo di tolleranza accettabile del 5% ma è stato approvato, la mappatura di esempio esegue le operazioni seguenti:
 
-1. **Accetta l'addebito dell'intestazione approvata per unità:** Il sistema accetta l'addebito dell'intestazione fatturata per unità di $3.00 poiché è stato approvato nonostante il superamento del limite di tolleranza.
-2. **Elabora l'addebito di testata:** Il sistema elabora la fattura utilizzando l'addebito unitario approvato e la quantità:
-   * **Total Header Charge Amount = Quantity × Approved Header Charge Per Unit**
-   * **Total Header Charge Amount = 2,000 units × $3.00 = $6,000.00**
-3. **Finalizza la fattura:** Il sistema elabora la transazione con le spese approvate, riflettendo l'importo totale di $6,000.00.
-
-Questo approccio consente al sistema di accogliere le variazioni approvate nelle spese di intestazione, garantendo che la transazione venga elaborata in base all'approvazione mantenendo allo stesso tempo registri finanziari accurati.
+1. **Accettare l'addebito di testata per unità approvato:** la mappatura di esempio accetta l'addebito di testata fatturato per unità di $3.00, perché è stato approvato nonostante superi il limite di tolleranza.
+2. **Elaborare l'addebito di testata:** la mappatura di esempio elabora la fattura utilizzando l'addebito per unità approvato e la quantità:
+   * **Importo totale dell'addebito di testata = Quantità × Addebito di testata per unità approvato**
+   * **Importo totale dell'addebito di testata = 2,000 unità × $3.00 = $6,000.00**
+3. **Finalizzare la fattura:** la mappatura di esempio elabora la transazione con gli addebiti approvati, che riflettono l'importo totale di $6,000.00.

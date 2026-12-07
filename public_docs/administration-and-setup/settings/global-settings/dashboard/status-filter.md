@@ -1,17 +1,35 @@
-# Personalizzare i Filtri
+# Filtro di stato della dashboard
 
-La dashboard offre filtri di ricerca per trovare documenti. Le impostazioni amministrative dei filtri di stato configurano invece la presentazione dei relativi controlli: sono operazioni distinte.
+Il **filtro di stato** della dashboard offre scorciatoie verso i documenti in un determinato stato, ad esempio **Nuovo** o **In convalida**. Questa impostazione decide quali stati vengono offerti. È separata dai controlli di ricerca e di filtro che ogni utente applica all'elenco dei documenti; per questi, vedi [Filtrare i documenti](../../../../end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md).
 
-## Filtrare i documenti nella dashboard
+## Stile del filtro di stato
 
-Apri il menu dei filtri accanto alla ricerca e scegli i criteri disponibili nella tua versione, ad esempio tipo di documento, persona assegnata o intervallo di date. Controlla i criteri attivi e i risultati; rimuovi il singolo criterio o azzera la selezione quando serve. Non presumere un operatore logico universale tra tutti i filtri: verifica il risultato della combinazione usata.
+Apri **Impostazioni → Sistema e amministrazione → Cruscotto**, espandi **Filtri** e scegli uno **Stile del filtro di stato**:
 
-<figure><img src="../../../../.gitbook/assets/native-dashboard-smart-filters-it-20261023.png" alt="Menu dei filtri della dashboard con opzioni di abbinamento degli ordini e campi standard. In base alla corrispondenza PO è un’etichetta ambigua del caso di scostamento inferiore; il testo non chiarisce quale grandezza venga confrontata. Nessun filtro è stato applicato."><figcaption><p>Menu dei filtri della dashboard con opzioni di abbinamento degli ordini e campi standard. In base alla corrispondenza PO è un’etichetta ambigua del caso di scostamento inferiore; il testo non chiarisce quale grandezza venga confrontata. Nessun filtro è stato applicato.</p></figcaption></figure>
+* **All** mostra l'elenco completo degli stati.
+* **Static** mostra un elenco predefinito più breve.
+* **Custom** consente di scegliere gli stati necessari alla tua organizzazione.
 
-## Configurare i filtri di stato
+<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Elenco a discesa Stile del filtro di stato con le opzioni All, Static e Custom"><figcaption><p>I tre stili del filtro di stato.</p></figcaption></figure>
 
-Apri **Impostazioni → Dashboard → Filtri**. Controlla **Stile del filtro di stato** e **Filtro di stato personalizzato**. Il valore **Custom** resta in inglese nella versione illustrata. Se devi modificare questa preferenza, scegli la configurazione desiderata e usa il comando di applicazione previsto dalla schermata.
+La modifica dello stile viene salvata non appena lo selezioni.
 
-<figure><img src="../../../../.gitbook/assets/native-dashboard-status-filters-it-20261023.png" alt="Impostazioni dei filtri di stato della dashboard. Stile del filtro di stato e Filtro di stato personalizzato sono visibili; Custom resta in inglese. Il valore di stato selezionato è troncato. Nessuna preferenza è stata modificata."><figcaption><p>Impostazioni dei filtri di stato della dashboard. Stile del filtro di stato e Filtro di stato personalizzato sono visibili; Custom resta in inglese. Il valore di stato selezionato è troncato. Nessuna preferenza è stata modificata.</p></figcaption></figure>
+## Chi è interessato dall'impostazione
 
-Il salvataggio della preferenza amministrativa non dimostra che una ricerca specifica restituisca documenti corretti. La verifica delle immagini non ha eseguito query funzionali sui filtri intelligenti.
+Gli amministratori dell'organizzazione impostano il valore predefinito per l'organizzazione. Dove altri utenti hanno accesso a questi controlli, la loro selezione viene salvata come preferenza personale, che ha la precedenza sul valore predefinito dell'organizzazione.
+
+## Scegliere gli stati
+
+1. Apri **Impostazioni → Sistema e amministrazione → Cruscotto** ed espandi **Filtri**.
+2. Imposta **Stile del filtro di stato** su **Custom**. Sotto di esso compare il selettore **Filtro di stato personalizzato**.
+3. Apri il selettore degli stati e scegli gli stati dei documenti di cui il tuo team ha bisogno.
+4. Seleziona **Applica** per salvare la selezione. Una selezione vuota ripristina **All**.
+5. Torna alla dashboard per utilizzare le scelte di stato configurate.
+
+<figure><img src="../../../../.gitbook/assets/prior-u015-it.png" alt="Impostazioni del filtro di stato della dashboard con Custom selezionato, il selettore degli stati e il pulsante Applica."><figcaption><p>Custom selezionato, con il selettore degli stati e il pulsante Applica.</p></figcaption></figure>
+
+## Ripristinare le scelte standard
+
+Reimposta **Stile del filtro di stato** su **All**. Il selettore degli stati personalizzato e il relativo pulsante **Applica** scompaiono. In questo modo si ripristinano le scelte di stato standard; i documenti stessi non vengono modificati.
+
+Per il ripristino dei filtri, le esportazioni e le autorizzazioni delle azioni, vedi [Impostazioni della dashboard](README.md).

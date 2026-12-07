@@ -7,7 +7,7 @@ description: Supporto dei documenti elettronici ARGENTINA FACTURA ELECTRONICA in
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Argentina](argentina.md). La voce di classificazione delle note di credito non ha un insieme di componenti di estrazione dedicato nello stato esaminato. Verificate la mappatura effettivamente utilizzata e provate un campione reale di nota di credito.
+Consultate la guida del paese per i limiti delle versioni, la configurazione effettivamente utilizzata e il video esplicativo del paese. [Argentina](argentina.md). Esiste una voce di classificazione delle note di credito, ma non ha un insieme di componenti di estrazione dedicato. Verifica la mappatura effettiva e testa con un campione reale di nota di credito.
 {% endhint %}
 
 | Proprietà               | Valore                                                                      |
@@ -18,7 +18,7 @@ Consultate la guida del paese per i limiti delle versioni, la configurazione eff
 | **Standard**            | Argentina Factura Electrónica (tipi di comprobante AFIP diversi dalla Factura A) |
 | **Impostazioni locali** | `es_AR`                                                                     |
 
-ARGENTINA FACTURA ELECTRONICA copre l'insieme più ampio di documenti elettronici argentini AFIP oltre alla Factura A (tipo 001). Comprende altri tipi di comprobante come Factura B (tipo 006), Factura C (tipo 011), Nota de Crédito (tipo 003) e altre varianti. DocBits riconosce automaticamente il tipo di documento da `<tipoComprobante>` e applica l'estrazione appropriata.
+ARGENTINA FACTURA ELECTRONICA copre l'insieme più ampio di documenti elettronici argentini AFIP oltre alla Factura A (tipo 001), gestita da [ARGENTINA AFIP](argentina-afip.md). Comprende altri tipi di comprobante come Factura B (tipo 006), Factura C (tipo 011), Nota de Crédito (tipo 003) e altre varianti. DocBits riconosce automaticamente il tipo di documento da `<tipoComprobante>` e applica l'estrazione appropriata.
 
 ## Stato del supporto
 

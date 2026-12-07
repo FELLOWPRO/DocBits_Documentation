@@ -4,10 +4,8 @@ description: Suporte para documentos eletrônicos CHILE DTE no DocBits
 
 # 🇨🇱 CHILE DTE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Chile](chile.md). Selecione o tipo de documento de negócio antes de verificar os campos. Faturas, notas de crédito e informações de entrega utilizam mapeamentos diferentes.
+**Antes de confiar neste formato.** Selecione o tipo de documento de negócio antes de verificar os campos. Faturas, notas de crédito e informações de entrega utilizam mapeamentos diferentes. Visão geral do país: [Chile](chile.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -28,7 +26,11 @@ DTE (Documento Tributario Electrónico) é o padrão chileno de documentos fisca
 | 56 | Nota de Débito (Nota de débito) |
 | 61 | Nota de Crédito (Nota de crédito) |
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Definições → Processamento de documentos → Tipos de documento**, selecione o tipo de documento e abra **E-Doc**. Aí vê os três passos que o DocBits executa para este formato (Transformation, Extraction paths, Preview). Consulte [Documentos eletrónicos e configuração EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente | Status |
 |-----------|--------|
@@ -36,11 +38,15 @@ DTE (Documento Tributario Electrónico) é o padrão chileno de documentos fisca
 | Extração de campos | ✅ Suportado |
 | Transformação | ✅ Suportado |
 
+Estes são os passos que o DocBits disponibiliza para este formato. Não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou por uma rede. Teste ficheiros representativos dos seus próprios parceiros comerciais antes de entrar em produção.
+
 ## Visualização padrão
 
 <figure><img src="../../../../../../.gitbook/assets/chile-dte-preview.png" alt="Visualização de fatura Chile DTE no DocBits"><figcaption><p>Visualização padrão do DocBits para uma CHILE DTE FACTURA (tipo 33)</p></figcaption></figure>
 
 ## Mapeamento de campos
+
+As tabelas mostram onde o DocBits lê cada valor no ficheiro XML (coluna XPath). A maioria dos leitores só precisa da primeira e da última coluna: o campo do DocBits e a respetiva nota.
 
 ### Campos de cabeçalho
 
@@ -94,5 +100,5 @@ O elemento envelope é `<EnvioDTE>` e cada DTE é encapsulado em `<DTE><Document
 
 ## Veja também
 
-- [Padrões de e-faturação atualmente suportados](README.md)
+* [Formatos, versões e guias por país para eDocs](README.md)
 - [Documentos eletrônicos suportados](./)

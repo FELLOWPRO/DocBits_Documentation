@@ -4,10 +4,8 @@ description: Suporte a documentos eletrônicos BRAZIL NF-E no DocBits
 
 # 🇧🇷 BRAZIL NF-E
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Brasil](brazil.md). São famílias de documentos diferentes. Uma versão NFS-e configurada não certifica todos os esquemas municipais nem todos os formatos nacionais de faturas de serviços.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Brasil](brazil.md). A NF-e abrange mercadorias e o comércio interestadual; as faturas de serviços são outra família (consulte [BRAZIL NFS-E](brazil-nfse.md)). Uma versão configurada não certifica todos os formatos possíveis.
 {% endhint %}
 
 | Propriedade | Valor |

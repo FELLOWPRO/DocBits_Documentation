@@ -4,10 +4,8 @@ description: Suporte para o documento eletrônico KAZAKHSTAN ESF no DocBits
 
 # 🇰🇿 KAZAKHSTAN ESF
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Cazaquistão](kazakhstan.md). A designação não indica uma edição. Confirme o esquema XML real e não deduza a transmissão à plataforma fiscal a partir do suporte de extração.
+**Antes de confiar neste formato.** A designação não indica uma edição. Confirme o esquema XML real e não deduza a transmissão à plataforma fiscal a partir do suporte de extração. Visão geral do país: [Cazaquistão](kazakhstan.md).
 {% endhint %}
 
 | Propriedade          | Valor                                                |
@@ -19,13 +17,19 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O Kazakhstan ESF (Электронные счета-фактуры) é o sistema de faturas eletrônicas operado pelo Comité de Receitas do Estado. Todas as empresas registadas para efeitos de IVA têm de emitir faturas eletrônicas através do sistema de informação ESF. Os documentos incluem a identificação fiscal BIN/IIN, os cálculos de IVA e são assinados digitalmente.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Definições → Processamento de documentos → Tipos de documento**, selecione o tipo de documento e abra **E-Doc**. Aí vê os três passos que o DocBits executa para este formato (Transformation, Extraction paths, Preview). Consulte [Documentos eletrónicos e configuração EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente          | Status       |
 | ------------------- | ------------ |
 | Pré-visualização    | ✅ Suportado |
 | Extração de campos  | ✅ Suportado |
 | Transformação       | ✅ Suportado |
+
+Estes são os passos que o DocBits disponibiliza para este formato. Não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou por uma rede. Teste ficheiros representativos dos seus próprios parceiros comerciais antes de entrar em produção.
 
 ## Pré-visualização padrão
 

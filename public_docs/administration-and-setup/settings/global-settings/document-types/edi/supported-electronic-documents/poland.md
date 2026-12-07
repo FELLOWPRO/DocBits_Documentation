@@ -4,21 +4,9 @@ description: "KSeF tem entradas genéricas, FA2 e FA3."
 
 # Polónia
 
-Utilize este guia para identificar a família configurada e o âmbito das versões antes de testar um ficheiro de origem.
+Utilize este guia para ver que formatos de e-fatura o DocBits tem configurados para Polónia, que versões e sintaxes as entradas abrangem e onde os encontrar nas definições. Indica o que verificar antes de testar uma e-fatura recebida relativa a este país.
 
 [Todos os países e âmbito do suporte](README.md)
-
-## Vídeo explicativo do país
-
-A narração e as legendas WebVTT traduzidas explicam a seleção do formato, a configuração e as verificações de aceitação.
-
-Este percurso apenas de leitura mostra a configuração existente do país no DocBits. Verifique a fonte utilizada e a versão ativa e teste faturas, notas de crédito e exportações representativas na sua organização.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_poland/v2/pt.mp4" %}
-
-[Polónia — Vídeo explicativo do país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_poland/v2/pt.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_poland/v2/pt.vtt)
 
 ## Variantes e limites das versões
 
@@ -28,42 +16,26 @@ KSeF tem entradas genéricas, FA2 e FA3.
 
 FA2 e FA3 utilizam estruturas diferentes. Confirme o esquema de origem e teste o mapeamento adequado; analisar um ficheiro não submete uma fatura ao KSeF.
 
-As tabelas registam uma verificação do catálogo de desenvolvimento realizada em 17 de outubro de 2026 e o código de processamento correspondente. Descrevem as regras e os componentes de configuração disponíveis; não certificam todos os ficheiros, requisitos legais ou implementações em produção. A sua organização pode sobrepor-se às predefinições.
+## Formatos e componentes
 
-## Matriz de regras e componentes examinados
+Todos os formatos da tabela têm configurados os quatro componentes (reconhecimento, Transformation, Preview e Extraction Paths). O tipo de documento é o tipo sob o qual a configuração é consultada. Uma Transformation pode ainda assim classificar uma nota de crédito através de um mapeamento de fatura; por isso, teste uma nota de crédito e verifique o tipo de documento guardado.
 
-| Designação exata do formato | Chave do documento na regra | Componentes disponíveis |
-| --- | --- | --- |
-| `KSEF` | `INVOICE` | C / T / P / E |
-| `KSEF FA2` | `INVOICE` | C / T / P / E |
-| `KSEF FA3` | `INVOICE` | C / T / P / E |
+| Formato | Tipo de documento |
+| --- | --- |
+| `KSEF` | Fatura |
+| `KSEF FA2` | Fatura |
+| `KSEF FA3` | Fatura |
 
-C = classificação, T = Transformation, P = Preview, E = Extraction Paths. A chave do documento é a chave de consulta da regra ou da configuração; não garante o valor final guardado em invoice_type. Uma transformação pode classificar uma nota de crédito através de um mapeamento INVOICE.
+## Vídeo explicativo
 
-Um travessão significa que a verificação de estado não indicou um componente dedicado para esta combinação exata de formato e chave do documento. Isso não exclui a utilização de um mapeamento partilhado ou de recurso. Verifique o mecanismo de resolução efetivo e um ficheiro representativo antes de depender desse caminho.
+Este vídeo curto percorre a seleção do formato e a configuração para Polónia.
 
-## Encontrar o mapeamento no DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-poland-pt.png" alt="Polónia"><figcaption><p>Interface real de desenvolvimento: o formato representativo e os respetivos componentes de configuração disponíveis. As outras versões estão indicadas na matriz.</p></figcaption></figure>
-
-## Verificações de aceitação
-
-Uma verificação de componentes confirma a presença da configuração. Não é um teste de processamento de ponta a ponta de todas as versões. Teste o conteúdo exato e o caminho de fatura ou nota de crédito exigido pela sua integração.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_poland/v2/pt.mp4" %}
 
 ## Verificar um formato na sua organização
 
-1. Conserve o XML original ou o PDF com o XML incorporado. Consulte o espaço de nomes, o esquema ou o identificador de personalização e a versão ou o perfil declarados.
-
-2. Abra Definições → Tipos de documento → E-Doc para o documento de negócio aplicável. Procure o formato de documento eletrónico exato indicado no guia.
-
-3. Verifique a origem efetiva, Default ou Custom, e a respetiva versão de configuração ativa. Examine Transformation, Preview e Extraction Paths. Guardar um rascunho não o ativa.
-
-4. Teste ficheiros de origem representativos de cada sintaxe, versão e documento de negócio de que necessita. Verifique os campos principais, os montantes, os impostos, a classificação como fatura ou nota de crédito e a exportação para o ERP.
-
-5. Confirme separadamente a política de validação e a transmissão. Preserve os mapeamentos personalizados e verifique as aprovações e o histórico de exportação antes de reiniciar documentos existentes.
+Conserve o XML original (ou o PDF com o XML incorporado) e leia nele a versão ou o perfil declarado. Em seguida, abra **Definições → Processamento de documentos → Tipos de documento → Fatura → E-Doc** e procure a designação exata do formato na tabela acima. O procedimento geral, incluindo testes e ativação segura, está descrito em [Verificar um formato na sua organização](README.md#verificar-um-formato-na-sua-organizacao). O significado dos componentes é explicado em [Interpretar corretamente a matriz de suporte](README.md#interpretar-corretamente-a-matriz-de-suporte).
 
 ## Referência de formato relacionada
 
-- [🇵🇱 KSEF](ksef.md)
-- [🇵🇱 KSEF FA2](ksef.md)
-- [🇵🇱 KSEF FA3](ksef.md)
+* [🇵🇱 KSEF](ksef.md)

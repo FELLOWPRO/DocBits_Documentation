@@ -4,10 +4,8 @@ description: Suporte para o documento eletrônico INVOIC02 no DocBits
 
 # INVOIC02
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Internacional](international.md). Os mapeamentos de faturas, encomendas, respostas e expedições são distintos. O processamento de ficheiros, por si só, não disponibiliza um ponto de acesso Peppol nem conectividade com parceiros comerciais.
+**Antes de confiar neste formato.** Esta página abrange apenas a mensagem INVOIC (fatura). As mensagens de encomenda, resposta e expedição utilizam mapeamentos diferentes. O DocBits lê o ficheiro; não disponibiliza um ponto de acesso Peppol nem uma ligação a parceiros comerciais. Visão geral do país: [Internacional](international.md).
 {% endhint %}
 
 | Propriedade          | Valor                   |
@@ -19,13 +17,19 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 O INVOIC02 é uma mensagem de fatura UN/EDIFACT baseada na versão de diretório D.02B. O EDIFACT (Electronic Data Interchange for Administration, Commerce and Transport) é um padrão EDI amplamente utilizado na logística, no retalho e na indústria transformadora. O DocBits analisa a estrutura de segmentos EDIFACT e extrai os campos de cabeçalho, de linhas de itens e de resumo.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Definições → Processamento de documentos → Tipos de documento**, selecione o tipo de documento e abra **E-Doc**. Aí vê os três passos que o DocBits executa para este formato (Transformation, Extraction paths, Preview). Consulte [Documentos eletrónicos e configuração EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente          | Status       |
 | ------------------- | ------------ |
 | Pré-visualização    | ✅ Suportado |
 | Extração de campos  | ✅ Suportado |
 | Transformação       | ✅ Suportado |
+
+Estes são os passos que o DocBits disponibiliza para este formato. Não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou por uma rede. Teste ficheiros representativos dos seus próprios parceiros comerciais antes de entrar em produção.
 
 ## Pré-visualização padrão
 

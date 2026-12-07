@@ -4,10 +4,8 @@ description: Suporte a documentos eletrônicos BRAZIL NFS-E no DocBits
 
 # 🇧🇷 BRAZIL NFS-E
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Brasil](brazil.md). São famílias de documentos diferentes. Uma versão NFS-e configurada não certifica todos os esquemas municipais nem todos os formatos nacionais de faturas de serviços.
+**Antes de confiar neste formato.** São famílias de documentos diferentes. Uma versão NFS-e configurada não certifica todos os esquemas municipais nem todos os formatos nacionais de faturas de serviços. Visão geral do país: [Brasil](brazil.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -20,7 +18,11 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 
 A NFS-e (Nota Fiscal de Serviços Eletrônica) é a nota fiscal eletrônica brasileira para serviços, emitida em nível municipal. O DocBits oferece suporte ao esquema padrão da ABRASF (Associação Brasileira das Secretarias de Finanças das Capitais). Os documentos NFS-e usam uma estrutura XML diferente da NF-e: o principal imposto é o ISS (Imposto Sobre Serviços) em vez do ICMS, e o fornecedor/comprador são chamados de `PrestadorServico` / `TomadorServico`. O elemento `Discriminacao` contém a descrição do serviço em texto livre.
 
-## Status de suporte
+## Onde encontrar
+
+Abra **Definições → Processamento de documentos → Tipos de documento**, selecione o tipo de documento e abra **E-Doc**. Aí vê os três passos que o DocBits executa para este formato (Transformation, Extraction paths, Preview). Consulte [Documentos eletrónicos e configuração EDI](../README.md).
+
+## O que o DocBits oferece
 
 | Componente | Status |
 | --- | --- |
@@ -28,11 +30,15 @@ A NFS-e (Nota Fiscal de Serviços Eletrônica) é a nota fiscal eletrônica bras
 | Extração de campos | ✅ Suportado |
 | Transformação | ✅ Suportado |
 
+Estes são os passos que o DocBits disponibiliza para este formato. Não certificam uma assinatura digital nem a aceitação por uma autoridade fiscal ou por uma rede. Teste ficheiros representativos dos seus próprios parceiros comerciais antes de entrar em produção.
+
 ## Visualização padrão
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-nfse-preview.png" alt="Visualização de NFS-e do Brasil no DocBits"><figcaption><p>Visualização padrão do DocBits para um documento BRAZIL NFS-E</p></figcaption></figure>
 
 ## Mapeamento de campos
+
+As tabelas mostram onde o DocBits lê cada valor no ficheiro XML (coluna XPath). A maioria dos leitores só precisa da primeira e da última coluna: o campo do DocBits e a respetiva nota.
 
 ### Campos de cabeçalho
 

@@ -9,7 +9,7 @@ Ustawienia sekcji **Przetwarzanie Dokumentów** określają, jak DocBits odczytu
 
 Na przykład otwórz **Ustawienia OCR**, aby sprawdzić **Ogólne ustawienia OCR**. Opcja **Użyj E-Textu, jeśli jest dostępny** wykorzystuje osadzony tekst elektroniczny. Opcja **Użyj DESKEW, jeśli jest dostępny** prostuje zeskanowane strony. Opcja **Wersja AI OCR** wybiera wersję silnika rozpoznawania. Szczegółowy opis elementów sterujących znajdziesz na stronie [Ustawienia OCR](ocr-settings.md).
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-pl-20261031.png" alt="Ogólne ustawienia OCR w polskim interfejsie DocBits z elementami sterującymi E-Text, DESKEW i wersją AI OCR"><figcaption><p>Ogólne ustawienia OCR to jeden z obszarów przetwarzania dokumentów. Wybrane wartości zależą od organizacji.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-pl.png" alt="Ogólne ustawienia OCR w polskim interfejsie DocBits z elementami sterującymi E-Text, DESKEW i wersją AI OCR"><figcaption><p>Ogólne ustawienia OCR to jeden z obszarów przetwarzania dokumentów. Wybrane wartości zależą od organizacji.</p></figcaption></figure>
 
 Pozostałe obszary w tej sekcji to [Import](import/README.md), [Klasyfikacja i ekstrakcja](classification-and-extraction/README.md), [Zarządzanie regułami](rule-manager/README.md), [Listy wartości](list-of-values.md) i [Moduł](module/README.md).
 

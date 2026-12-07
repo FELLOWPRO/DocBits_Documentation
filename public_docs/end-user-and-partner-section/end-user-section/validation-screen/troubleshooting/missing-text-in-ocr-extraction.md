@@ -38,10 +38,10 @@ Aby rozwiązać ten problem, wyłącz funkcję E-Text—dla [konkretnego dostawc
 
 1.  Przejdź do **Ustawienia → Przetwarzanie dokumentów → Ustawienia OCR**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-pl.png" alt="Ustawienia OCR w polskim interfejsie."><figcaption><p>Ustawienia OCR w polskim interfejsie.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-pl.png" alt="Ustawienia OCR w polskim interfejsie."><figcaption><p>Ustawienia OCR w polskim interfejsie.</p></figcaption></figure>
 
 2.  W sekcji **Ogólne ustawienia OCR** odznacz opcję **Użyj E-Textu, jeśli jest dostępny**.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-pl.png" alt="Ogólne ustawienia OCR z opcją tekstu elektronicznego."><figcaption><p>Ogólne ustawienia OCR z opcją tekstu elektronicznego.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-pl.png" alt="Ogólne ustawienia OCR z opcją tekstu elektronicznego."><figcaption><p>Ogólne ustawienia OCR z opcją tekstu elektronicznego.</p></figcaption></figure>
 
 Obrazy wykorzystują fikcyjną fakturę z dostępnym tekstem OCR. Pokazują elementy interfejsu, a nie odtworzony incydent brakującego tekstu.

@@ -1,12 +1,13 @@
 # OCR Settings
 
+## Overview
+
+OCR (Optical Character Recognition) turns scanned pages into text. These settings control how strictly DocBits checks scan quality, whether it reads text that is already embedded in a PDF, which OCR version it uses, and how header fields and tables are extracted. They apply to the whole organization and are used by administrators when documents are read poorly or extraction results change after an OCR update. Changes affect documents processed afterwards.
+
 {% embed url="https://youtu.be/5XqEP-5fq6M" %}
 DocBits OCR & E-Text Explained: Settings, Quality & Header Extraction
 {% endembed %}
 
-## Overview
-
-In the OCR (Optical Character Recognition) settings, you can set the minimum required quality, choose whether to use embedded text (e-text), and select the OCR version.
 
 ## How to Access OCR Settings
 
@@ -14,7 +15,7 @@ To access the OCR settings:
 
 *   Navigate to: **Settings** → **Document Processing** → **OCR Settings**
 
-    <figure><img src="../../../.gitbook/assets/settings-ocr-nav-20261207.png" alt="Settings Document Processing list with an arrow pointing to OCR Settings"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/settings-ocr-nav-20261207.png" alt="Settings Document Processing list with an arrow pointing to OCR Settings"><figcaption><p>OCR Settings in the Document Processing group of the Settings sidebar.</p></figcaption></figure>
 
 ## OCR Quality
 
@@ -27,14 +28,14 @@ If a document does not meet the defined quality level, DocBits provides three op
 * **Run Again After Confirmation**\
   **DocBits** will pause and prompt you to confirm whether to proceed with processing.
 * **Throw Error**\
-  Document processing will stop entirely, and an error message will be displayed, indicating that the document did not meet the required quality threshold.
+  Document processing will stop entirely (use with care: affected documents are not processed further), and an error message will be displayed, indicating that the document did not meet the required quality threshold.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-20261207.png" alt="OCR Quality slider set to 75 percent with the low-quality handling dropdown showing Run anyway, Run again after confirmation and Throw error"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207.png" alt="OCR Quality slider set to 75 percent with the low-quality handling dropdown showing Run anyway, Run again after confirmation and Throw error"><figcaption><p>The quality slider and the handling for documents below the threshold.</p></figcaption></figure>
 
 ## General OCR Settings
 
 * **Use E-Text if Available**\
-  When enabled, **DocBits** will use embedded electronic text (e.g., from PDFs) instead of performing OCR. This improves both speed and accuracy, as the text is extracted directly without requiring OCR processing.
+  E-text is the text that is already embedded in digitally created ("born-digital") PDFs. When enabled, **DocBits** will use this embedded text instead of performing OCR. This improves both speed and accuracy, as the text is extracted directly without requiring OCR processing.
 * **Use DESKEW if Available**\
   This option automatically corrects the alignment of scanned documents. Straightening skewed images helps improve OCR accuracy.
 *   **AI OCR Version**\
@@ -52,7 +53,7 @@ If a document does not meet the defined quality level, DocBits provides three op
 ## OCR Settings for Tables
 
 * **Use AI Data for Tables if Available**\
-  When enabled, DocBits will use OCR data for tables instead of embedded electronic text (E-Text) — even if the **Use E-Text if Available** setting is turned on.
+  When enabled, DocBits will use OCR data for tables instead of embedded electronic text (E-Text) — even if the **Use E-Text if Available** setting is turned on. Consider enabling it when table columns or amounts are read incorrectly from the embedded text of a PDF; check results on a few typical documents afterwards.
 
 ## OCR Settings for Header Fields
 
@@ -61,11 +62,11 @@ If a document does not meet the defined quality level, DocBits provides three op
 * **Use AI Extraction**\
   DocBits will use AI to automatically detect and extract header fields.
 
-**Execution Order:**\
-If both options are enabled, **DocBits** will perform extraction in the following order:\
-**Rules Extraction → AI Extraction**\
-\
-<mark style="color:red;">**Note**</mark>: For best results and consistent behavior, enable both options. This allows **DocBits** to use both rule-based and AI-based methods in combination during header extraction.
+If both options are enabled, DocBits performs extraction in this order: **Rules Extraction → AI Extraction**.
+
+{% hint style="info" %}
+For best results and consistent behavior, enable both options. DocBits then uses rule-based and AI-based methods in combination during header extraction.
+{% endhint %}
 
 ## Extraction Insights
 

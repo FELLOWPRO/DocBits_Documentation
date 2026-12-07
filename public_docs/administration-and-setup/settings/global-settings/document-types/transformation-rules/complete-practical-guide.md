@@ -1,300 +1,189 @@
-# Transformation Rules: Complete Practical Overview
+# Transformation rules: worked examples
 
-Transformation rules change values that DocBits has already extracted. Use them to clean a reference number, standardize item or unit codes, copy a value into another field, rebuild table rows, or assign a document to an existing sub-organization.
+This page complements [Transformation Rules](README.md). The overview explains what rules are, how to create them and when they run. Here you find, step by step, what each transformation does to a concrete value, which counter-examples to test and where a result can surprise you. Nine short videos walk through the same topics in the editor.
 
-Start with the result you need, choose the right scope, and then configure the source, conditions, and steps. The examples below use synthetic training values reviewed on **28 October 2026 in Dev NOVA**. Available controls and behavior depend on your deployed version, document type, and organization configuration.
+**A preview is a first check only.** It does not prove that a document was saved correctly, that a purchase order matched, or that an ERP received an export. Always test the saved result as well, with a matching value, a non-matching value, an empty value and an already processed value.
 
-**For your first rule:** read sections 1–2, then follow Recipe 1 in section 3. Use section 4 as a reference when choosing an operation.
+## Test a rule safely
 
-**A preview is a first check.** It does not prove that a document was saved correctly, that a purchase order matched, or that an ERP received an export. Test the saved result as well.
+1. Define the result you need, the target field and the format your target system expects.
+2. Build the rule in the live preview and check every intermediate value.
+3. Save the rule, reopen it and verify source, target, conditions and steps.
+4. Test on a copy of a document or on a document type that is not used in production. Save the document, reload it and compare the stored value with the display value. For tables check the row count and the columns too.
+5. Save again. Values must not keep changing and rows must not multiply.
+6. If the process depends on it, verify the PO match and the ERP receipt separately. A transformation log proves neither.
 
-## 1. Understand the four scopes
+**Run only once per document** counts a rule as applied only after it actually executes; a pass in which the condition does not match does not consume it. Test both the source and the pipeline, because run once does not protect against a wrong source or a wrong step.
 
-In **Step 1 — What & where**, choose what the rule changes:
+<figure><img src="../../../../../.gitbook/assets/transformation-document-persisted-en-20261028.png" alt="A document after saving: the original value is kept in the source field and the transformed value INV-4711 is stored in the output field"><figcaption><p>After saving and reloading, the source field keeps the original value and the output field holds the transformed value.</p></figcaption></figure>
 
-| Scope | What it changes | Typical use |
-| --- | --- | --- |
-| **Header field** | One header value per document | Clean an invoice number or fill a purchase order number |
-| **Table rows** | The entire selected table | Remove existing rows or add a defined row |
-| **Table column** | One column in each row of the selected table | Standardize every line's item number or unit code |
-| **Routing** | The document's `sub_org_id` attribute | Assign an existing sub-organization |
+## Examples and counter-examples per step
 
-<figure><img src="../../../../../.gitbook/assets/transformation-four-scopes-en-20261102.png" alt="Step 1 in the English editor: Header field, Table rows, Table column and Routing"><figcaption><p>Step 1 in the English editor: choose Header field, Table rows, Table column or Routing. Header field is selected in this training example.</p></figcaption></figure>
+Inputs and results below were verified with the server-side test of the rule editor. Such a test does not change saved documents.
 
-These scopes execute in this order:
+### Change case, Trim and Sanitise
 
-**Header field → Routing → Table rows → Table column**
+| Step | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Change case: UPPERCASE | `inv-4711` | `INV-4711` | An input that is already upper case stays unchanged. |
+| Change case: lowercase | `INFO@BEISPIEL.DE` | `info@beispiel.de` | |
+| Change case: Title Case | `acme gmbh` | `Acme Gmbh` | Abbreviations and proper names change more than expected. |
+| Change case: Capitalise first | `aCME GMBH` | `Acme gmbh` | The remaining letters are lower-cased. |
+| Trim, both sides | `··4711··` | `4711` | Spaces inside a value remain: `47 11` stays `47 11`. |
+| Trim, left, character `0` | `004711` | `4711` | The characters form a set, not a prefix: `000` becomes empty. |
+| Sanitise: keep letters and digits | `DE 123.456.789` | `DE123456789` | Punctuation can carry meaning; remove it only if the target system expects that. |
+| Sanitise: keep letters | `DE-123` | `DE` | |
+| Sanitise: keep digits | `DE-123` | `123` | |
+| Sanitise: keep letters, digits and spaces | `ACME GmbH!` | `ACME GmbH` | |
+| Sanitise: strip given characters | `ab-12/3.` | `ab123` | The input is a character class; put a hyphen at the end of the class so that it stays literal, for example `.-`. |
 
-Within a scope, priority and rule key determine rule order. Within a rule, the steps run from top to bottom. Each step receives the previous step's result, and a later rule can read values that an earlier rule changed. Changing one rule's priority does not reverse the order of the four scopes.
+`·` marks one space. Enter real spaces in DocBits.
 
-### When rules run
+Video: Clean text
 
-Rules can run during processing and again when a document is saved. The processing relationship is:
-
-1. DocBits reads and extracts the document.
-2. The regular transformation pass runs.
-3. Master data lookup fills available values.
-4. Rules configured for **Also run after master data lookup** get an additional pass before PO matching.
-5. Purchase order matching and validation continue.
-6. A later **Save** can run applicable transformation rules again.
-
-This is a guide to the relevant phases, not a promise that every save repeats the whole processing pipeline. The after-lookup pass is optional; the other regular passes still exist. Combined with one-time execution, a configured rule waits for the later phase during the first extraction pass. If that phase does not occur, a later regular pass may apply. Check the editor's phase display and test the deployed version.
-
-## 2. Configure a rule in three steps
-
-### Step 1 — Choose the target
-
-Select the scope and the value to change. A table-column rule needs a table and a column; a table-row rule changes the whole selected table. Routing is limited to the offered sub-organization attribute.
-
-For example, a header rule can write into `purchase_order`. The **target** is where the result goes; the **source** is where its input comes from. Copying a value does not move or erase the source.
-
-### Step 2 — Decide when it runs
-
-Use **Always** for every document of the selected type, or **Only when…** to add conditions. For example, fill a purchase order number only when `header.purchase_order` is empty, so a correct existing number is protected.
-
-Condition contexts are:
-
-- `header.*`: header fields.
-- `doc.*`: document attributes.
-- `row.*`: the current row, available only for table-column rules.
-
-Combine conditions with nested **AND/OR** groups. A matching example alone is not enough: also test a document or value that should be skipped.
-
-### Step 3 — Build the pipeline
-
-Choose whether to read the target itself or **another field**, then add the transformation steps in order.
-
-Example: target `purchase_order`, source `header.invoice_id`, steps **Trim → Change case: UPPERCASE**. The source value `  po-4711  ` becomes `PO-4711` in the target. The source remains unchanged unless another rule modifies it.
-
-The foundations video uses the isolated training fields `header.input` → `output` to demonstrate this pattern. For your own document type, select the actual source and target fields you need.
-
-**Separate-source requirement:** In the reviewed server contract, `substring`, `regex_extract`, and `regex_replace` must not read their own target. Select another original source field. **Run only once per document** (`run_once`) does not override this requirement.
-
-### Watch the foundations walkthrough
-
-See the four scopes and follow a real Trim → UPPERCASE example, including matching, skipped, and already corrected inputs.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v2/en.mp4" %}
-Choose a scope, configure the source and target, and verify the result.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-02-text-cleaning-preview-admin/v1/en.mp4" %}
+Case, Trim and Sanitise with worked examples and counter-examples.
 {% endembed %}
 
-[Open with English captions and chapters](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v2/en.html). This corrected review version is awaiting subject-matter and complete listening review.
+### Pad, Truncate, Prefix and Suffix
 
-## 3. Try a complete recipe
+| Step | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Pad: length 10, `0`, left | `4711` | `0000004711` | |
+| Pad: length 10, `0`, left | `12345678901` | `12345678901` | Padding never shortens a value. |
+| Pad: length 6, `_`, right | `ABC` | `ABC___` | |
+| Truncate: 10 | `ABCDEFGHIJKL` | `ABCDEFGHIJ` | The removed part is lost; different references can become identical. |
+| Affix: add prefix `INV-` | `4711` | `INV-4711` | |
+| Affix: add prefix `INV-` | `INV-4711` | `INV-4711` | An exact prefix that is already present is not added twice. |
+| Affix: add suffix `-DE` | `4711` | `4711-DE` | |
+| Affix: strip prefix `Art.-Nr. ` | `Art.-Nr. 4711` | `4711` | Matching is case-sensitive: `ART.-NR. 4711` stays unchanged. |
+| Affix: strip prefix `Art.-Nr. ` | `Art.-Nr. Art.-Nr. 4711` | `Art.-Nr. 4711` | One occurrence is removed per run, so repeated saves can keep shortening a value. Test a second run. |
+| Affix: strip suffix ` EUR` | `123 EUR` | `123` | Only acts at the matching end: `123 EUR netto` stays unchanged. |
 
-### Recipe 1 — Fill a missing purchase order reference
+Video: Pad, Truncate, Prefix and Suffix
 
-1. Choose **Header field**, target `purchase_order`.
-2. Add the condition **`header.purchase_order` is empty**.
-3. Read from `header.invoice_id`.
-4. Add **Trim → Change case: UPPERCASE**.
-5. Test `  po-4711  ` → `PO-4711`, then check that an already filled purchase order number is skipped.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-03-numbers-and-affixes-preview-admin/v1/en.mp4" %}
+Pad, Truncate, Prefix and Suffix with worked examples and counter-examples.
+{% endembed %}
 
-Keep the source intact. Copying and processing a value does not move it.
+### Take a slice, Extract and Find & replace
 
-### Recipe 2 — Standardize an item number
+These three steps must read from **another field** than the one they write to. The editor requires a separate source, and **Run only once per document** does not lift this requirement.
 
-Choose table `INVOICE_TABLE`, column `ITEM_NUMBER`. Apply **Strip prefix** `Art.-Nr. ` → **keep letters and digits** → **UPPERCASE**.
+| Step | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Take a slice: start 0, length 4 | `2026-10-28` | `2026` | Counting starts at 0; a value shorter than the slice stays as it is. |
+| Take a slice: start 3, end 7 | `DE-4711-X` | `4711` | The end position is excluded. |
+| Take a slice: start -4 | `INV-4711` | `4711` | Negative positions count from the end. |
+| Extract: pattern `PO[- ]?(\d+)`, group 1 | `Order PO-45001234` | `45001234` | Group 0 returns the whole match. |
+| Extract: same pattern | `Invoice 4711` | empty | No match produces an empty value; only the first match is used. |
+| Find & replace: `\s+` with one space | `ACME····GmbH` | `ACME·GmbH` | No match leaves the input unchanged. |
+| Find & replace: `-` with `/`, count 1 | `AB-CD-EF` | `AB/CD-EF` | Count 0 replaces every match. |
 
-`Art.-Nr. ab-12/3` → `AB123`. Use this only when the target system expects that exact form, and test the result again as an input.
+Video: Substrings and patterns
 
-### Recipe 3 — Rebuild a summary row
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-04-substrings-and-patterns-preview-admin/v1/en.mp4" %}
+Cut, Extract and Replace with worked examples and counter-examples.
+{% endembed %}
 
-For a clearly restricted supplier, use **Clear all rows → Add row**. Set `POSITION=001`, `QUANTITY=1`, and `NET_AMOUNT` from the header net amount.
+### Map values (per table row)
 
-Check row count, column values, and the second save. A correct summary row does not prove that matching a purchase order against the total is appropriate; that needs its own PO configuration and match test.
+| Case | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| `STK → PCE`, ignore case | `stk` | `PCE` | |
+| `STK → PCE` | `PCE` | `PCE` | A value that is already normalised stays unchanged. |
+| `STK → PCE`, no fallback | `BOX` | `BOX` | With a blank no-match value the input is kept. |
+| `STK → PCE`, fallback `C62` | `BOX` | `C62` | A fallback overwrites every value without a pair. |
+| Strip prefix, keep alphanumeric, UPPERCASE | `Art.-Nr. ab-12/3` | `AB123` | Use only if your purchase orders use exactly this form. |
 
-## 4. Choose the transformation step
+Spaces are not trimmed automatically; add **Trim** first if needed. Pairs such as `A → B` and `B → C` can turn `A` into `C` across two runs. Test every output code again as an input.
 
-The reviewed editor has **14 value steps** for header fields and table columns, **two table-row steps**, and **one fixed routing assignment**. The API also supports `default`, which is separate from the normal step menu. Use **Ctrl+F / Cmd+F** to find a step or task below, such as “zeros”, “prefix”, “date”, or “unit”.
+Video: Value mappings
 
-### Change case (`case`)
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-05-value-mapping-preview-admin/v1/en.mp4" %}
+Value mappings and rules per table row.
+{% endembed %}
 
-Choose **UPPERCASE**, **lowercase**, **Title Case**, or **Capitalise first** (`upper`, `lower`, `title`, `capitalize`).
+### Reformat date and Format number
 
-- UPPERCASE: `inv-4711` → `INV-4711`.
-- Title Case: `acme gmbh` → `Acme Gmbh`.
-- Capitalise first: the reviewed server changes `aCME GMBH` → `Acme gmbh`.
+| Step | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Reformat date: `%d.%m.%Y` | `2026-10-28` | `28.10.2026` | The input must be in the stored form `YYYY-MM-DD`. |
+| Reformat date: `%d.%m.%Y` | text without a date | unchanged | Unreadable text stays unchanged. |
+| Format number: `de_DE`, 2 decimals | `1234.5` | `1234,50` | No thousands separator; this is formatting, not a conversion. |
+| Format number: `en_US`, 2 decimals | `1234.5` | `1234.50` | |
 
-**Check:** abbreviations and proper names change more than expected. In version 11.23.7 the browser preview applies the same rule as the server: `title` and `capitalize` lower-case the remaining letters, so `ACME GMBH` becomes `Acme Gmbh` in the preview and in the stored value.
+For a date field, the stored value can remain ISO while the displayed format changes. Verify stored and displayed values separately.
 
-### Trim (`trim`)
+Video: Dates and numbers
 
-Choose **Both**, **Left**, or **Right**. Leave the characters empty to remove outer whitespace, or specify the characters to remove.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-06-dates-and-numbers-preview-admin/v1/en.mp4" %}
+Format dates and numbers correctly.
+{% endembed %}
 
-`  4711  ` → `4711`. With Left and `0`, `004711` → `4711`.
+### Copy from another field, Fix value and Clear
 
-**Check:** characters form a set, not a complete word or prefix. Left `0` changes `000` to empty. Internal spaces, such as `47 11`, remain.
+| Step | Input | Result | Watch out |
+| --- | --- | --- | --- |
+| Read from another field, Trim, UPPERCASE | `··po-4711··` | `PO-4711` | The source stays unchanged: this is a copy with processing, not a move. |
+| Fix value `EUR` | `USD` | `EUR` | Overwrites the existing value and is not a currency conversion. Restrict it with a condition. |
+| Fix value `EUR` | empty | `EUR` | |
+| Clear | `Altwert` | empty | Empties the value; the field and the document remain. |
 
-### Pad (`pad`)
+To fill only empty targets, add the condition **target is empty** and use **Fix value**. A separate "default" step does not exist in the editor's step menu.
 
-Set a minimum length, one fill character, and Left or Right.
+Video: Copy fields, fixed values, Clear
 
-Length 10, fill `0`, Left: `4711` → `0000004711`. Length 6, fill `_`, Right: `ABC` → `ABC___`.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v2/en.mp4" %}
+Carry over fields, fixed values, Clear and default values.
+{% endembed %}
 
-**Check:** padding never shortens a value. An existing 11-character value stays 11 characters when the minimum is 10.
+### Rebuild table rows
 
-### Truncate (`truncate`)
+**Clear all rows** deletes the rows of the selected table; **Add a row** adds a row before the first or after the last row, using a fixed value or a header field for each column. This is not an automatic summation of existing lines.
 
-Set the maximum length. Length 10 changes `ABCDEFGHIJKL` → `ABCDEFGHIJ`; `ABC` remains `ABC`.
+* The order matters. **Clear all rows**, then **Add a row** gives the new row. The reverse order removes the row that was just added.
+* Without a preceding **Clear all rows**, every save appends another row.
+* Rebuilding lines can change row identities and remove an existing purchase order assignment. For an invoice that is deliberately matched on the total you additionally need a suitable [purchase order matching rule](../more-settings/purchase-order/purchase-order-matching-rules.md).
+* A column rule runs after the table rules, so it also cleans up newly added rows.
+* Check the row count, the column values and the matching status again after a second save.
 
-**Check:** the removed part is lost. Different reference numbers can become identical after truncation.
+Video: Rebuild table rows
 
-### Affix (`affix`)
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-08-table-rows-preview-admin/v1/en.mp4" %}
+Rebuild table rows with Clear all rows and Add a row.
+{% endembed %}
 
-Choose **Add prefix**, **Add suffix**, **Strip prefix**, or **Strip suffix**, and enter the text.
+### Routing, order, master data and repetitions
 
-Add prefix `INV-`: `4711` → `INV-4711`. The reviewed server does not add an already present exact affix twice. Strip prefix `INV-`: `INV-4711` → `4711`.
+**Routing** writes the sub-organisation of the document, either as a fixed selection or mapped from a source value. It does not grant user permissions and does not make approval decisions. Use only existing sub-organisations and test the opposite case.
 
-**Check:** removal is case-sensitive and acts only at the matching edge. Repeated removal can keep shortening a multiply prefixed value. Test a second run and choose an appropriate one-time rule when needed; it is not a substitute for testing the whole pipeline. The browser's add-prefix discrepancy is recorded under Known limitations below.
+Scopes run in the order header field, routing, table rows, table column. A cleaned header value can therefore already be read by a routing rule. **Also run after master data lookup** adds a pass before PO matching so that a rule can use values filled in from master data; it does not move the other passes there. Together with **Run only once per document**, the rule waits for that pass during the first extraction. Check the execution log for condition, result and phase, and reload the document to confirm the stored effect.
 
-### Clean characters (`sanitize`)
+<figure><img src="../../../../../.gitbook/assets/transformation-routing-phases-en-20261028.png" alt="Rule options Run only once per document and Also run after master data lookup in the transformation rule editor"><figcaption><p>The options for one-time execution and the additional pass after the master data lookup (unsaved preview).</p></figcaption></figure>
 
-Keep **letters and digits**, **letters**, **digits**, or **letters, digits and spaces**. Alternatively, remove a character class.
+Video: Routing and execution
 
-Keeping letters and digits: `DE 123.456.789` → `DE123456789`. The remove input is a regular-expression character class; place a hyphen at the end of the class so that it stays literal, for example `.-`.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-09-routing-and-execution-preview-admin/v1/en.mp4" %}
+Routing, order, master data and repetitions.
+{% endembed %}
 
-**Check:** punctuation can carry meaning. Do not remove characters unless the target system expects that result.
+### Basics and scopes
 
-### Take a slice (`substring`)
+Video: Basics, scopes and safe tests
 
-Set the start index and either a length or an end index. Counting starts at `0`; the end index is excluded. Negative indices count from the end.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v2/en.mp4" %}
+Choose a scope, configure source and target, and verify the result.
+{% endembed %}
 
-Start 3, end 7: `DE-4711-X` → `4711`. Start −4 takes the last four characters.
+## Limits
 
-**Check:** a separate original source is required. The target must not feed its shortened result back into this step.
+Transformation rules do not run OCR again, do not convert units or currencies mathematically, do not aggregate arbitrary table lines and do not complete an ERP posting. Routing is limited to the sub-organisation. A preview, a saved value, a PO match and an ERP receipt are separate checks.
 
-### Extract (`regex_extract`)
-
-Enter a regular-expression pattern and capture group. Group `0` returns the complete match; group `1` returns the first parenthesized part.
-
-Pattern `PO[- ]?(\d+)`, group 1: `Order PO-45001234` → `45001234`.
-
-**Check:** only the first match is used. No match produces an empty value. A separate source is required; test matching and non-matching inputs.
-
-### Find and replace (`regex_replace`)
-
-Set the pattern, replacement, and count. Count `0` replaces every match; `1` replaces only the first.
-
-Pattern `\s+`, replacement one space: `ACME    GmbH` → `ACME GmbH`.
-
-**Check:** no match leaves the input unchanged. A separate source is required. Compare browser and server results for complex regular expressions, and test inputs with multiple matches.
-
-### Map values (`value_map`)
-
-Add complete From → To pairs, choose whether to ignore case, and set an optional replacement when no pair matches.
-
-With `STK→PCE` and Ignore case, `stk` → `PCE`. With an empty fallback, `BOX` stays `BOX`; fallback `C62` would overwrite it with `C62`.
-
-**Check:** spaces are not trimmed automatically. Add Trim first if needed. Pairs `A→B` and `B→C` can change `A` into `C` across two runs. Test every output code again as an input.
-
-### Reformat date (`date_format`)
-
-Choose an output pattern, for example `%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, or `%d %b %Y`.
-
-For a text target, `2026-10-28` → `28.10.2026` with `%d.%m.%Y`.
-
-**Check:** for a DATE header field, the saved value may remain ISO while its displayed format changes. Verify stored and displayed values separately. Unreadable text stays unchanged; the server test states the reason.
-
-### Format number (`number_format`)
-
-Choose a locale (`de_DE`, `en_US`, `en_GB`, or `fr_FR`) and the minimum/maximum decimal places.
-
-With both decimal limits set to **2**, the reviewed server result for `1234.5` is `1234,50` or `1234.50`, depending on locale.
-
-**Check:** the reviewed result has no thousands separator. This is formatting, not a currency or quantity conversion. Test rounding and a second processing pass.
-
-### Fix value (`fix_value` in the editor, `set_value` in the API)
-
-Enter one fixed value. For example, `USD` → `EUR`.
-
-**Check:** this overwrites an existing value; it does not convert an amount between currencies. To fill only empty targets, add the condition **target is empty**.
-
-### Clear (`clear`)
-
-No parameters are needed. The value becomes `""`.
-
-**Check:** this empties the value; it does not delete the field definition or the document.
-
-### Clear all rows (`clear_rows`)
-
-**Table rows only.** Deletes the rows of the selected table: two positions → zero.
-
-**Check:** this can invalidate row references and an existing purchase order match. Verify downstream matching separately.
-
-### Add row (`add_row`)
-
-**Table rows only.** Insert before the first row or after the last row. For each column, use a fixed value or a header source. For example, quantity `1` and net amount from `header.total_net_amount`.
-
-**Check:** repeated execution can add another row on every save. A rebuild usually uses **Clear all rows → Add row**; an intentional append needs suitable one-time execution. This step does not aggregate existing positions automatically.
-
-### Set a sub-organization (`set_value`, Routing)
-
-Choose an existing target from the sub-organization selection. For example, supplier A → sub-organization North. Routing can alternatively use `value_map` and a source value.
-
-**Check:** the supported attribute is `sub_org_id`. Routing cannot assign arbitrary document statuses, users, or permissions.
-
-### API default values (`default`)
-
-This is **not a dedicated step in the reviewed standard editor**. The API's `default` fills missing or empty input only. With default `1`:
-
-| Input | Server result |
-| --- | --- |
-| `null` | `1` |
-| `""` | `1` |
-| `0` | `0` |
-| `100` | `100` |
-
-A simple editor equivalent can often use **target is empty → Fix value**. That is a condition with assignment, not a hidden default menu item. Existing numeric zero stays zero.
-
-## 5. Test beyond the preview
-
-Use an isolated test scope before enabling a rule for production documents.
-
-1. Define the required result, target, scope, and target-system format.
-2. Prepare a matching input, a non-matching input, an empty value, and an already processed value.
-3. Check conditions and every intermediate preview result.
-4. Run a server-side test against the same inputs, especially for patterns and date/number formats.
-5. Save the rule, reopen it, and verify the preserved configuration.
-6. Save an isolated test document, reload it, and check both the stored value and its display. For tables, check row count and columns too.
-7. Save again. Values must not keep changing and rows must not multiply unexpectedly.
-8. Verify the PO match and actual target-system receipt when the business process requires them. A transformation log alone proves neither.
-
-**Run only once per document:** a rule is marked as applied only after it actually executes. A condition that does not match does not consume the application. If reliable document/application proof cannot be read, the one-time rule is deferred. This protects neither an incorrect source nor an incorrect pipeline: test both.
-
-## 6. Know the limits
-
-### Preview and server differences
-
-Two preview differences were observed in earlier builds and are fixed in the delivered version 11.23.7.
-
-- **Affix:** in version 11.15.2, adding prefix `INV-` to `INV-4711` produced `INV-INV-4711` in the browser preview, while the server kept `INV-4711`. The preview now keeps a value that already carries the prefix or suffix, so both show `INV-4711`. Strip steps still remove one occurrence per run.
-- **Change case:** the browser preview of `capitalize` used to leave the remaining letters unchanged, while the server lower-cased them. It now lower-cases them as well, so `title` and `capitalize` agree with the server.
-
-A correct preview does not establish the stored result: save a test document and check the value as described in the verification steps above.
-
-### What these rules do not establish
-
-Transformations do not run OCR again, perform mathematical unit or currency conversion, aggregate arbitrary table positions, or complete an ERP posting. Routing is limited to the offered sub-organization attribute. A preview, a saved value, a PO match, and an ERP receipt are separate checks.
-
-## 7. Continue with the nine practical lessons
-
-Each lesson adds detailed setup, examples, counterexamples, and its video:
-
-- [01 · Basics, Scopes, and Safe Testing](01-foundations.md)
-- [02 · Clean Text: Case, Trim, and Characters](02-text-cleaning.md)
-- [03 · Shape Numbers: Pad, Truncate, Prefix and Suffix](03-numbers-and-affixes.md)
-- [04 · Substrings and Patterns: Cut, Extract, Replace](04-substrings-and-patterns.md)
-- [05 · Value Mappings and Rules per Table Row](05-value-mapping.md)
-- [06 · Format Dates and Numbers Correctly](06-dates-and-numbers.md)
-- [07 · Carry Over Fields, Fixed Values, Clear, and Default Values](07-field-copy-and-defaults.md)
-- [08 · Rebuild Table Rows](08-table-rows.md)
-- [09 · Routing, Order, Master Data, and Repetitions](09-routing-and-execution.md)
-
-### Download the training document
+## Training document
 
 {% file src="../../../../../.gitbook/assets/transformation-training-invoice-en-20261028.pdf" %}
 Download training invoice
 {% endfile %}
 
-The fictitious invoice contains two positions, different unit representations, and a purchase order reference in free text. Initial values are prepared deliberately for repeatable tests; this is not proof of automatically error-free OCR extraction.
+The fictitious invoice contains two lines, different unit representations and a purchase order reference in free text. Use it to try the examples above.

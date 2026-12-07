@@ -33,8 +33,14 @@ Sign in to DocBits as an administrator and open **Settings → System & Administ
 4. **Upload your IdP metadata to DocBits.** Export the SAML XML metadata of the configured application from your IdP. In **Identity Service Provider Settings**, enter the **Tenant ID**, select the XML file under **Upload file** and click **Configure**. Do not upload the downloaded DocBits SP metadata in its place.
 5. **Test.** Check that a test user can sign in to DocBits through the IdP. Test single logout only if both your IdP and DocBits support it and it is configured on both sides. Logging out of DocBits does not by itself log the user out of every other connected application.
 
+## Recommendations
+
+* **Keep a working administrator sign-in** while you configure and test SSO, and test with one assigned user before switching everybody.
+* **Watch the certificate and metadata expiry** at your identity provider. When the certificate is renewed, export the new metadata and import it again under Identity Service Provider Settings.
+* **Treat certificates and metadata as confidential** and store them where only administrators can reach them.
+* **Write down changes** to the SSO settings (who, when, which metadata file) so that you can return to the previous configuration if necessary.
+
 ## Related pages
 
 * [Identity Service Provider Configuration](../identity-service-provider-configuration.md)
 * [Troubleshooting Common Issues](../troubleshooting-common-issues.md)
-* [Best practices](../best-practices.md)

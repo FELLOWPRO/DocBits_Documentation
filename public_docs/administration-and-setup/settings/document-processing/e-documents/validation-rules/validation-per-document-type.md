@@ -6,9 +6,9 @@ Administrators decide for each document type whether DocBits validates incoming 
 
 ## The table
 
-Go to **Settings → E-Documents → E-Invoice Validation**. The tab **Rules and policy** starts with the table **Validation for each document type**.
+Go to **Settings → Document Processing → E-Documents → E-Invoice Validation**. The tab **Rules and policy** starts with the table **Validation for each document type**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-en-20261104.png" alt="Validation and blocking per document type. Configured names are hidden. Dev example."><figcaption><p>Validation and blocking per document type. Configured names are hidden. Dev example.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-en-20261104.png" alt="Validation and blocking per document type"><figcaption><p>The table with the switches Enabled and Blocking.</p></figcaption></figure>
 
 | Switch       | What it does                                                                                                                                                                                                      |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -20,7 +20,7 @@ If a document type has sub-type overrides, the table shows a note about them.
 ## Change a setting
 
 1. Select the switch you want to change.
-2. DocBits shows **Confirm validation change** with the document type and the change, for example _QUOTE: Enabled → On_.
+2. DocBits shows **Confirm validation change** with the document type and the change, for example _Invoice: Blocking → On_.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm.png" alt="Every change needs a confirmation"><figcaption><p>Every change needs a confirmation</p></figcaption></figure>
 

@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-en.png" alt="Due Date Calculation settings"><figcaption><p>Due Date Calculation settings</p></figcaption></figure>
 
-The **Due Date Calculation** page (**Document Processing → Due Date Calculation**) controls how DocBits computes invoice due dates, discount (Skonto) due dates and payment terms from the payment-term codes found on invoices.
+The **Due Date Calculation** page (**Settings → Document Processing → Due Date Calculation**) controls how DocBits computes invoice due dates, discount (Skonto) due dates and payment terms from the payment-term codes found on invoices. For example, the code `N30` means net 30 days; the weekend setting below then decides what happens if the resulting date is a Saturday or Sunday. The discount due date follows the same logic from the discount terms (a discount, or *Skonto*, is a price reduction for early payment).
 
 The **Invoice Due Date Calculation** card holds the general settings. Use **Save** in its header to store changes to these settings. Further down the page are the discount and payment-term mapping tables and a reference of the supported formats.
 
@@ -26,19 +26,17 @@ Choose the **Weekend convention** to control how a due date that lands on a Satu
 
 ### AP Assignment Code
 
-Map vendor payment terms to AP assignment codes for automated invoice routing by choosing the **AP Assignment Code Field**.
+Select the **AP Assignment Code Field** to fill the AP assignment code of the invoice from the vendor's payment terms. The code can then be used to route invoices automatically, for example to different approvers or accounts payable groups, depending on the payment terms.
 
 ## Discount Term Overwrites
 
-<figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-en.png" alt="Discount Term Overwrites"><figcaption><p>Discount Term Overwrites</p></figcaption></figure>
-
-Use **Discount Term Overwrites** to map a specific prefix to a discount percentage and a number of days. Click **Add Mapping** to add a row with **Prefix**, **Percentage** and **Days**. To change or remove an existing mapping, open its row menu (⋮) and choose **Edit** or **Delete**.
+Use **Discount Term Overwrites** to define your own meaning for a discount code. A **Prefix** is the beginning of the code as it appears on the invoice. The mapping assigns this prefix a discount percentage and a number of days, instead of the standard reading of the code (see Supported formats). Click **Add Mapping** to add a row with **Prefix**, **Percentage** and **Days**. To change or remove an existing mapping, open its row menu (⋮) and choose **Edit** or **Delete**.
 
 ## Payment Term Overwrites
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-en.png" alt="Payment Term Overwrites"><figcaption><p>Payment Term Overwrites</p></figcaption></figure>
 
-Use **Payment Term Overwrites** to map a payment-term code to a term type, a number of days and a description. Click **Add Mapping** to add a row with **Code**, **Term Type**, **Days** and **Description**, and use the row menu (⋮) to **Edit** or **Delete** a mapping.
+Use **Payment Term Overwrites** to define your own meaning for a payment-term code, for example a code that is specific to one supplier. A row assigns the code a term type, a number of days and a description. Click **Add Mapping** to add a row with **Code**, **Term Type**, **Days** and **Description**, and use the row menu (⋮) to **Edit** or **Delete** a mapping.
 
 ## Supported formats
 

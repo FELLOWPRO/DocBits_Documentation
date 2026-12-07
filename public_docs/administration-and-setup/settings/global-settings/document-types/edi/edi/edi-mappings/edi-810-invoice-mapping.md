@@ -1,6 +1,6 @@
 # EDI 810 (Invoice) Mapping
 
-These are illustrative source-field references for X12 004010, not a verified active DocBits mapping. Check the partner implementation guide, segment loops, qualifiers, status, currency, units and price basis before configuring extraction. Interpret N2 amounts with two implied decimal places. Quantity multiplied by unit price does not itself add tax; apply the agreed tax and allowance rules separately.
+These are illustrative X12 004010 source-field references, not a verified active DocBits mapping. Check them against your partner's implementation guide and test with a representative file before relying on them. N2 amounts have two implied decimal places.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

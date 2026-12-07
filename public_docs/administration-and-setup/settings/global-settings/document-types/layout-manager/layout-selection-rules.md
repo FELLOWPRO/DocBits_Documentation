@@ -16,7 +16,7 @@ The origin is still available — as one condition among many. A rule can just a
 
 | Requirement                                                         | Classic origin-based layouts                | With selection rules                                                                  |
 | ------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------- |
-| One supplier's invoices need extra fields (project, customs number) | impossible without a new origin             | rule _Supplier ID is 20723_ → layout "Invoice with project fields"                    |
+| One supplier's invoices need extra fields (project, customs number) | impossible without a new origin             | rule _Supplier ID is 10020_ → layout "Invoice with project fields"                    |
 | DE, AT and CH documents should look the same                        | three copies of the same layout to maintain | one layout, one rule per origin (or an ANY group) pointing to it                      |
 | E-invoices need a simpler screen than scanned PDFs                  | not possible                                | rule _Extraction Method is ELECTRONIC\_DOCUMENT_ → layout "E-invoice"                 |
 | High-value invoices need more fields on the approval screen         | not possible                                | Approval rule _Total Amount greater than 10000_ → layout "High value approval"        |
@@ -75,7 +75,7 @@ Rules of the **Field Validation** screen:
 
 | Priority | Rule                  | Condition                                   | Layout                         |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
-| 5        | Behaelterbau invoices | _Supplier ID is HP0000278_                  | Invoice with project fields    |
+| 5        | Project invoices | _Supplier ID is 10020_                  | Invoice with project fields    |
 | 10       | E-invoices            | _Extraction Method is ELECTRONIC\_DOCUMENT_ | E-invoice                      |
 | 2020     | Layout for DE         | _Document Origin is DE_                     | Field Validation Layout (DE)   |
 | —        | Default layout        | —                                           | Field Validation Layout (Base) |
@@ -84,7 +84,7 @@ Which layout each document gets:
 
 | Document | Supplier  | Extraction  | Origin | Layout                         | Because                                               |
 | -------- | --------- | ----------- | ------ | ------------------------------ | ----------------------------------------------------- |
-| 1        | HP0000278 | e-invoice   | DE     | Invoice with project fields    | priority 5 matches first; later rules are not checked |
+| 1        | 10020 | e-invoice   | DE     | Invoice with project fields    | priority 5 matches first; later rules are not checked |
 | 2        | 10040     | e-invoice   | DE     | E-invoice                      | priority 5 does not match, 10 does                    |
 | 3        | 10040     | scanned PDF | DE     | Field Validation Layout (DE)   | only the origin rule matches                          |
 | 4        | 10040     | scanned PDF | US     | Field Validation Layout (Base) | no rule matches → default                             |
@@ -132,7 +132,7 @@ The sentence at the top summarises the rule as you build it — "When doc.doc_or
 
 | Setting                             | What it does                                                                                                      |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Rule Name**                       | Shown in the rule list. Describe the business case: "Behaelterbau invoices", "E-invoices", "High value approval". |
+| **Rule Name**                       | Shown in the rule list. Describe the business case: "Project invoices", "E-invoices", "High value approval". |
 | **Rule key**                        | Generated from the name; stays the same when you rename the rule.                                                 |
 | **Document Type** / **Layout type** | The document type and the screen the rule is for. Taken from where you clicked **New rule**.                      |
 | **Priority**                        | Lower numbers are checked first. Leave gaps (5, 10, 20 …) so you can insert rules later.                          |
@@ -154,14 +154,14 @@ Leave the step empty to match every document at this priority. How conditions wo
 
 Click the layout the document should get. The list shows your own layouts and the system layouts of the selected screen. A layout cannot be deleted while a rule still points to it.
 
-### Live preview · /resolve
+### Live preview
 
 The panel on the right shows what the rule does for a sample document that has the values of your conditions:
 
 | Line                | Meaning                                                                                               |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Sample document** | The values used for the preview, taken from your conditions                                           |
-| **matched\_by**     | `rule` if a rule matched, otherwise the default                                                       |
+| **matched\_by**     | Whether a rule matched (`rule`) or the default layout is used                                          |
 | **Resolved layout** | The layout the sample document would get                                                              |
 | **Priority hit**    | The priority of the rule that matched                                                                 |
 | **watched\_fields** | The fields the layout choice depends on. When a user changes one of them, the layout is chosen again. |
@@ -172,7 +172,7 @@ Click **Create Rule** (or **Save rule** when editing) to save. **Cancel** return
 
 ### Extra fields for one supplier
 
-Screen **Field Validation** · priority **5** · _Supplier ID is HP0000278_ · target _Invoice with project fields_ (a clone of your standard layout with the additional project and cost center fields).
+Screen **Field Validation** · priority **5** · _Supplier ID is 10020_ · target _Invoice with project fields_ (a clone of your standard layout with the additional project and cost center fields).
 
 ### One layout for several countries
 

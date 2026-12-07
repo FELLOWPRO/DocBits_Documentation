@@ -1,36 +1,17 @@
 # Troubleshooting
 
-These tips and additional troubleshooting steps help you resolve delays in notification delivery:
+If an expected email does not arrive, work through the following table. Check the rule first, then the document, then the recipient.
 
-## Delayed notifications:
+| Symptom | Likely cause | What to do |
+| --- | --- | --- |
+| No email at all | The rule is not active. | In **Settings → Communication & Notifications → Email Notification**, open the **Actions** menu of the rule and select **Activate**. |
+| No email for a document | The document never reached the status of the rule, or its type differs from the type of the rule. | Check the status and document type of the document against the rule. |
+| Email arrives later than expected | The delay of the rule has not elapsed yet. The minimum delay is five minutes. | Check **Time Unit** and **Delay** of the rule. |
+| No email although the delay has elapsed | The document status changed before the delay ended. The email is sent only if the status is unchanged after the delay. | Open the **Logs** of the rule to see which notifications were triggered. |
+| The template cannot be selected in the rule | There is no email template for the document type. | Create a template for the document type under **Settings → Communication & Notifications → Email Templates**, then return to the rule. See [Email Templates](../e-mail-templates.md). |
+| The recipient does not get the email | **Send Email to Assigned User/Group** is on, but nobody is assigned to the document, or the fixed email address is wrong. | Check the assignment of the document or the **Email Address** of the rule. Also ask the recipient to check the spam folder. |
+| Too many emails | **Repeat** is on with a short delay. | Switch to **Do not Repeat** or lengthen the delay. |
 
-* **Check network delays**:&#x20;
-* Make sure the network over which notifications are sent is not congested or disrupted. Network problems such as packet loss or delays can affect email delivery.
+## Check the logs
 
-
-
-* **Email Queue Monitoring:**&#x20;
-* Check the email server queue to determine whether notifications are being queued and sent properly. A large number of emails in the queue may indicate problems with the email server.
-
-
-
-* **SMTP configuration verification:**
-* &#x20;Verify that the SMTP configuration is correct and that the email server is properly configured to send outgoing emails. Check the authentication settings and server address to ensure they are correct.
-
-
-
-* **Check firewalls and security settings:**&#x20;
-* Check firewall settings and other security settings to ensure that the email server is properly configured to send outgoing email and that no ports used for email are blocked.
-
-
-
-* **Server utilization check:**&#x20;
-* Check the utilization of the server hosting the document management system to ensure that there are no resource bottlenecks that could affect the delivery of notifications.
-
-
-
-By performing these additional checks, you can identify potential causes of delayed notifications and take appropriate action to optimize notification delivery and ensure users are informed in a timely manner.
-
-\
-
-
+Open the **Actions** menu of the rule and select **Logs**. The log lists document name, trigger time, recipient and status of each notification. If the document does not appear in the log, the rule was not triggered for it. If it appears, the email was triggered, and the next step is to check the recipient address and the spam folder.

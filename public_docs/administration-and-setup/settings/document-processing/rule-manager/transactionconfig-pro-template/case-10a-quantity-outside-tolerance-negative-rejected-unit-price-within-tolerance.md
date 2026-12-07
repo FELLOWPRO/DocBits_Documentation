@@ -1,6 +1,8 @@
 # Case 10a: Quantity Outside Tolerance (Negative Rejected), Unit Price Within Tolerance
 
-The following scenario is an illustrative configured mapping, not a verified deployed default template. Actual output, amounts, signs and document types depend on the active `conflict_resolution` rules and expressions, export mapping and approval decisions. Any debit or credit note described below is conditional on that configuration; the example does not guarantee automatic issuance or legal compliance.
+{% hint style="info" %}
+This is an illustrative example of a configured mapping, not a default behavior. Actual results depend on your active rules, export mapping and approval decisions. See the [overview](README.md).
+{% endhint %}
 
 ## Scenario:
 
@@ -8,7 +10,7 @@ The quantity is below the acceptable range (negative tolerance) and is not appro
 
 ## Action:
 
-The system adjusts the quantity to match the approved level, keeping the unit price consistent. The transaction is processed accordingly.
+The example mapping adjusts the quantity to match the approved level, keeping the unit price consistent. The transaction is processed accordingly.
 
 ## Example:
 
@@ -24,15 +26,13 @@ The system adjusts the quantity to match the approved level, keeping the unit pr
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Since the quantity (140 units) is below the acceptable tolerance limit (6.67% below the PO value) and is not approved, but the unit price ($20.00) is within tolerance, the system will:
+Since the quantity (140 units) is below the acceptable tolerance limit (6.67% below the PO value) and is not approved, but the unit price ($20.00) is within tolerance, the example mapping does the following:
 
-1. **Reject the Lower Quantity:** The system does not accept the lower quantity since it is outside the approved tolerance range.
-2. **Adjust the Quantity:** The system adjusts the quantity to match the approved level specified in the purchase order.
+1. **Reject the Lower Quantity:** The example mapping does not accept the lower quantity since it is outside the approved tolerance range.
+2. **Adjust the Quantity:** The example mapping adjusts the quantity to match the approved level specified in the purchase order.
    * Approved Quantity = 150 units (from PO)
 3. **Maintain the Unit Price:** The unit price of $20.00 per unit is within tolerance and remains unchanged.
-4. **Recalculate the Total Amount:** The system calculates the total amount using the approved quantity and the accepted unit price:
+4. **Recalculate the Total Amount:** The example mapping calculates the total amount using the approved quantity and the accepted unit price:
    * **Total Amount = Approved Quantity × Unit Price**
    * **Total Amount = 150 units × $20.00 per unit = $3,000.00**
-5. **Process the Invoice:** The system processes the invoice with the adjusted total amount of $3,000.00, reflecting the approved quantity and unit price. The supplier is expected to invoice for the full approved quantity.
-
-This approach ensures that the financial transaction aligns with the purchase order's terms, and prevents under-invoicing while maintaining accurate financial records.
+5. **Process the Invoice:** The example mapping processes the invoice with the adjusted total amount of $3,000.00, reflecting the approved quantity and unit price. The supplier is expected to invoice for the full approved quantity.

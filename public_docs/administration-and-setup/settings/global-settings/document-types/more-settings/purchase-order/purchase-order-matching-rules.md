@@ -2,7 +2,9 @@
 
 ## Configure PO matching rules and tolerances
 
-The walkthrough opens the invoice document type, checks the published rule version and clones an inactive draft. It explains rule types, priority within the matching stage, comparison columns, quantity basis, matching modes and tolerance calculations. Only the tutorial draft is saved; the active version and configured global tolerances are preserved. The five-percent calculation is an illustration, not a change to the active tolerance.
+PO matching rules decide how invoice lines are paired with purchase order lines, and how far values may deviate before a line counts as a mismatch. Well-tuned rules raise the share of documents that match automatically; rules that are too loose can pair wrong lines. Changes are made on a draft and only take effect when you activate the new version, so you can prepare and review them without affecting running documents.
+
+The video walks through the rule page and a tolerance calculation. The five-percent calculation in it is an illustration only.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/en.mp4" %}
 
@@ -15,7 +17,7 @@ Purchase Order (PO) Matching is a critical process for ensuring consistency betw
 This configuration page is used to define and manage the rules that determine _how_ PO line items are matched to the corresponding incoming document (Invoice, Order Confirmation).
 
 {% hint style="info" %}
-**Prerequisite:** the matching rules are only used when **PO match server side** is switched on for the document type (Settings → Document Types → More Settings → Purchase Order). With the switch off, DocBits matches with its built-in matcher (quantity, unit price, item number, purchase order number) and ignores the rule set.
+**Prerequisite:** the matching rules are only used when **PO match server side** is switched on for the document type (Settings → Document Processing → Document Types → More Settings → Purchase Order). With the switch off, DocBits matches with its built-in matcher (quantity, unit price, item number, purchase order number) and ignores the rule set.
 {% endhint %}
 
 ***
@@ -54,7 +56,7 @@ These settings establish the framework that applies to all matching rules:
   * **Dependency:** Determines the basis for all matching rules that include quantity in their comparison criteria.
 * **Setting:** Standard Tolerance (Default Tolerance)
   * **Purpose:** Defines how far a numeric value on the document may deviate from the purchase order value and still count as a match. It compensates for rounding differences. It applies to **every numeric column** with "Allow Tolerance" enabled — quantity as well as unit price.
-  * **Valid Value:** A decimal number. Whether it is read as an **absolute value** (0.005 = a deviation of up to 0.005 in the compared quantity or price) or as a **percentage** (0.5 = 0.5 % of the compared value) is set by the **tolerance type** of the rule set (`value` or `percent`; new rule sets use `value`). Per-item tolerances (see [Tolerance settings](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) override the standard tolerance for that item.
+  * **Valid Value:** A decimal number. Whether it is read as an **absolute value** (0.005 = a deviation of up to 0.005 in the compared quantity or price) or as a **percentage** (0.5 = 0.5 % of the compared value) is set by the **tolerance type** of the rule set (absolute value or percent; new rule sets use absolute value). Per-item tolerances (see [Tolerance settings](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) override the standard tolerance for that item.
   * **Dependency:** Applies to rules that use numeric fields for matching and have the "Allow Tolerance" option enabled.
 * **Setting:** Enable Fallback Single Match
   * **Purpose:** When enabled, a last remaining unmatched purchase order line is matched automatically even if the packing slip number differs. The match is flagged as a mismatch for your review.
@@ -86,7 +88,7 @@ This detailed configuration area defines the specific logic and criteria for an 
 
 #### Base Parameters
 
-* **Rule Type:** Specifies the matching cardinality.
+* **Rule Type:** Specifies how many lines are matched with each other: one to one, several to one, or the whole total.
 
 | Rule type          | What it does                                                                                                                                                                                                    | Typical use                                                               |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -128,7 +130,7 @@ This is the core definition of the rule's logic, specifying which fields must al
 1. Defining the Columns to Compare:
    * **PO Columns:** The field drawn from the Purchase Order data (e.g., line number).
    * **Extracted Table Columns:** The corresponding field extracted or parsed from the incoming document (Invoice/Order Confirmation) (e.g., `POSITION`).
-2. **Comparison Type:** Defines the nature of the required match (e.g., Tt for Text/String comparison, requiring an exact character-for-character match; # for Numerical comparison).
+2. **Comparison Type:** Defines the nature of the required match (a text comparison requires an exact character-for-character match; a numerical comparison compares numbers and can use a tolerance).
 3. **Allow Tolerance:** For numerical fields (quantity, price), activating this option instructs the system to apply the Global Standard Tolerance defined earlier. If this is _not_ enabled for a numerical field, the values must match exactly.
 4. **Ignore in Manual Match:** If checked, this criterion is relaxed during manual intervention. This is useful for fields like descriptions or internal references that may vary slightly, allowing the user to override minor non-critical mismatches.
 
@@ -178,7 +180,7 @@ DocBits works through five stages from top to bottom. Each stage has up to three
 | 4. Single mismatch validation | Applies the single match rules again, with the unit price ignored.                                        |
 | 5. Fallback logic             | Pairs the last purchase order line with the last table line when exactly one line is left on each side.   |
 
-Under the chart the panel lists the rules of every stage by priority, with the columns each rule compares. A note at the top tells you where the tolerances come from: from the rule set, or, when `CUSTOM_RANGE_FOR_PO_TOLERANCE` is on, from the [document type settings](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Under the chart the panel lists the rules of every stage by priority, with the columns each rule compares. A note at the top tells you where the tolerances come from: from the rule set, or, when the document type attribute `CUSTOM_RANGE_FOR_PO_TOLERANCE` is on (an administrator setting that makes the unit price and quantity tolerances come from the document type), from the [document type settings](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage.png" alt="The list of rules by priority per stage with the compared columns, the tolerance and the rule options"><figcaption><p>Under the chart: the rules of each stage with the columns they compare, the tolerance and the options Auto match, Manual match and Fallback.</p></figcaption></figure>
 

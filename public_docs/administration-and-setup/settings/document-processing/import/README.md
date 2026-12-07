@@ -2,7 +2,13 @@
 
 ## Overview
 
-You need an administrator account to create a connection. Use **Import** to configure automated document import from an FTP/SFTP server, a connected mailbox, or the incoming DocBits email address. Check the current organization and environment before entering connection details.
+Use **Import** to set up how documents reach DocBits automatically, without manual upload: from an FTP/SFTP server, from a connected mailbox, or by email to the incoming DocBits address. You need an administrator account to create a connection. Check the current organization and environment before entering connection details.
+
+| If your documents... | Use |
+| --- | --- |
+| are placed as files on an FTP, FTPS or SFTP server | [FTP Import](#ftp-import) |
+| arrive in a mailbox you own (IMAP or Microsoft 365) | [Email Import](#email-import) |
+| can simply be sent to a DocBits address by approved senders | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-en-20261109.png" alt="Import settings page with the Import Pipeline diagram, the FTP Import list with a New button and the Email Import list with a New button"><figcaption><p>The Import page: the read-only Import Pipeline diagram, the FTP Import list and the Email Import list, each with its own <strong>New</strong> button.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ You need an administrator account to create a connection. Use **Import** to conf
 1. Navigate to **Settings** → **Document Processing** → **Import**.
 2. Expand the required section. **FTP Import** and **Email Import** each have their own **New** button.
 
-## **Document Settings**
+## Import Pipeline
 
-The current Import page contains **Import Pipeline**, **FTP Import**, **Email Import**, and, when enabled, **Inbound Emails**. Page trimming, default payment terms, and date-pattern fields are not controls in this Import view.
+**Import Pipeline** is a read-only diagram of the FTP/SFTP routing topology, including the source and target regions. Check any displayed advisory before changing a connection. The **Email** pipeline tab currently displays a coming-soon message.
 
-**Import Pipeline** shows the FTP/SFTP routing topology, including the source and target regions. Check any displayed advisory before changing a connection. The **Email** pipeline tab currently displays a coming-soon message; it does not show an email processing diagram.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="FTP Import table with the New button and columns for type, server, username, port, sub-organization and directory"><figcaption><p>Use New in FTP Import to add a server connection. Existing connection rows are obscured in this example.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ The saved connection's **Actions** menu provides:
 
 Testing, activation, editing, and deletion affect a real connection. Verify the selected row and organization before using them.
 
-## **Email Import**
+## Email Import
 
 A connected mailbox is separate from the incoming DocBits email address described in the tutorial below. Choose the method that fits your process.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Email Import table with New, the import-log icon and mailbox configuration columns"><figcaption><p>Use New for a mailbox connection or the log icon to review imports. Existing connection rows and the informational link are obscured.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Only documents with the following file types will be imported:
+{% hint style="warning" %}
+**Note**: Only documents with the following file types will be imported.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,13 +155,12 @@ Email Inbox and Error Troubleshooting
 
 [Watch with subtitles and chapter navigation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/en.html)
 
-Some native product labels may remain in another language. Technical field IDs are preserved.
+The video shows the incoming DocBits address (separate from a connected mailbox) in a demo organization. Key points:
 
-Under settings and import, I use the incoming DocBits address in this example. A directly connected mailbox is a separate import method. For this training, I work in a dedicated demo organization with synthetic invoices. Notifications remain turned off.
-
-First, I check the displayed receiving address and the scope. The address belongs exactly to this organization and its environment. For a different company or a production environment, I always use the address actually displayed there.
-
-Here I restrict the inbox to our approved test sender. I only select the assignment to a sub-organization if it belongs to the intended process. I save the setting and open it again. The allowed sender has been kept; automatic reply emails remain turned off in this training.
+* Check the displayed receiving address. It belongs to exactly this organization and environment; use the address shown there.
+* Restrict the inbox to approved senders, save, and reopen the setting to confirm the sender list was kept.
+* In the log, check subject, sender and attachment, then open the created document and compare file name, invoice number, supplier and amount. A successful import says nothing about approval or an ERP booking.
+* For a rejected message, search the inbound log with the error filter. The details name the cause (for example an unapproved sender). Check the sender list and, for technical errors, pass the trace ID and the error message on to support instead of triggering the import repeatedly.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Allowed sender saved with notifications off"><figcaption><p>Allowed sender saved with notifications off</p></figcaption></figure>
 

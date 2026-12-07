@@ -5,7 +5,7 @@ description: BRAZIL CT-E electronic document support in DocBits
 # 🇧🇷 BRAZIL CT-E
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Brazil](brazil.md). These are different document families. A configured NFS-e version does not certify every municipal schema or every national service-invoice layout.
+**Before you rely on this format.** Brazil has several document families with different schemas: NF-e (goods, model 55), NFC-e (retail, model 65), CT-e (transport, model 57) and NFS-e (services). Choose the page that matches the model code or namespace of your file. Country overview: [Brazil](brazil.md).
 {% endhint %}
 
 | Property             | Value                                                     |
@@ -18,7 +18,11 @@ Check the country guide for version limits, effective configuration and the coun
 
 CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) is the Brazilian electronic transport document issued by logistics and freight companies. It documents the transport service, cargo value, origin and destination municipalities (`cMunIni` / `cMunFim`), and the freight price (`vTPrest`). Unlike NF-e, CT-e uses `cteProc` as root element and references linked NF-e documents.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -26,11 +30,15 @@ CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) is the Brazilian 
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Brazil CT-e preview in DocBits"><figcaption><p>Default DocBits preview for a BRAZIL CT-E document</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

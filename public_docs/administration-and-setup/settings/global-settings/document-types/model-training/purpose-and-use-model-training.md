@@ -1,37 +1,18 @@
 # Purpose and Use: Model Training
 
-Regular model training is critical to ensure that a document processing system continues to work effectively and accurately as document formats and content change.&#x20;
+Model training improves how DocBits recognises your documents. You provide sample PDF documents of a document type, start the training, and DocBits uses them to decide, for new documents, which document type and origin they belong to.
 
-**Here are some key reasons for regular model training:**&#x20;
+## When to train
 
+* New suppliers or layouts are classified as the wrong document type.
+* You added a document type and want DocBits to recognise it automatically.
+* Many documents of one document type need manual correction of the type.
 
+Training is not needed for every change. Missing or wrong field values are handled by [field settings](../fields/README.md), [scripts](../script/README.md) or table and extraction configuration, not by model training.
 
-**Adaptation to new formats:**&#x20;
+## What it changes and what to watch for
 
-* Documents are often created in different formats, be it PDF, Word, Excel, or others.&#x20;
-* New versions of these formats may have additional features or changes in formatting that the processing system may not recognize unless it is updated accordingly.
-* By regularly training the model, the system can adapt to these new formats to ensure smooth processing.
+* After training, new documents are classified with the updated model. Check a few documents of your main document types afterwards, because a changed model can also change how other documents are recognised.
+* In a customer environment, make and test changes in a test organization before you train in production.
 
-**Adaptation to changing content:**&#x20;
-
-* The content of documents can change over time, be it due to updates to business processes, changes in policies, or new industry standards.&#x20;
-* Regular training allows the processing system to adapt to these changes and continue to deliver accurate results.
-
-**Optimizing accuracy:**
-
-* By training the model with new data, algorithms and models can be continuously improved to increase the accuracy of document processing.
-* This is especially important in areas where precision and reliability are critical, such as processing financial documents or medical records.&#x20;
-
-**Handling exceptions:**&#x20;
-
-* Regular model training allows the system to better identify and handle exceptions and boundary conditions.&#x20;
-* This can help reduce errors and improve overall system performance.&#x20;
-
-**Ensuring compliance:**  &#x20;
-
-* In industries with strict compliance requirements, it is important that the document processing system is always up to date to meet legal requirements.
-* Regular training and updating of the model can help ensure the system complies with current standards.
-
-Overall, regular model training is an essential component to the effectiveness and reliability of a document processing system. It allows the system to continuously adapt to changing requirements and deliver accurate results, which in turn improves efficiency and productivity.
-
-
+Next steps: [Import sample documents](import-data-model-training.md), [Manage training data](manage-training-data.md), [Testing the model](testing-the-model.md).

@@ -1,5 +1,9 @@
 # Document Types
 
+A document type tells DocBits what kind of document it is processing (for example an invoice or an order confirmation) and how: which fields and table columns are extracted, how values are corrected and checked, which layout the reviewer sees and which scripts run. Each document type is configured separately.
+
+**Where:** Settings → Document Processing → Document Types. You need administrator access.
+
 {% embed url="https://youtu.be/pFz_6tvNlU4" %}
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 {% endembed %}
@@ -44,7 +48,7 @@ Under the Activate and Extraction switches, each card carries links to the confi
 
 Custom validation rules are rules **you** write for a single document type. They check values that the standard field checks cannot cover, for example a supplier tax ID that is only required for German invoices above 250 EUR, or a due date that must not be earlier than the invoice date. Each rule has a condition that decides whether it applies at all, a check that must be true, and a severity that decides whether a violation blocks the document (Error) or only shows a message (Warning).
 
-Before you use them, know two things:
+Two things to know before you use them:
 
 * The rules are switched on **per document type**, not for the whole organisation. Open the card's settings gear, open the **Custom Validation Rules** panel and turn the toggle on. The card then shows the **Validation Rules** link.
 * While the toggle is on, the built-in amount checks (total amount = net + tax, and the line amount checks) are replaced by your rules. Recreate the checks you rely on as rules before switching it on.
@@ -57,29 +61,17 @@ To copy a rule instead of rebuilding it, follow [Duplicate a Custom Validation R
 
 [Custom Validation Rules](custom-validation-rules.md) explains the whole workflow: enabling, the rule list, the three levels (header field, table line, whole table), the checks (Required, Formula, Pattern, Range, Compare fields, Allowed values, List of Values), the condition step [Rule Conditions (Applies when)](rule-conditions-applies-when.md), testing a rule against a document, the execution [Logs](custom-validation-rules.md#logs), ready-to-use recipes and troubleshooting.
 
-## Configure fields and required information
+## Fields and required information
+
+The **Fields** link of a card opens the field configuration of the document type: group, technical field name, display label, required, read-only, hidden, and the OCR and Match Score thresholds. A readable display label is a separate setting from the technical field name; changing it does not create a new field. Marking a field as required means that a value must be supplied. It does not invent a missing value and does not guarantee correct extraction. See [Fields](fields/README.md) and [Adding and editing fields](fields/adding-and-editing-fields.md).
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/en.mp4" %}
-Document Types
+Configuring fields of a document type
 {% endembed %}
 
 [Watch with subtitles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/document-types-fields-admin/v1/en.html)
 
-The recording shows the actual test interface. Configured values and technical labels retain their original meaning.
-
-Configure the reference field in an isolated custom test type, save its label and required-review settings, and verify them after reloading.
-
-The video uses an already-created, isolated custom test type. It changes that type's reference field; it does not change the existing invoice configuration.
-
-1. Open the document type and select its fields.
-2. Check the field group and stable technical field name. A readable display label is a separate setting; changing it does not create a new field ID.
-3. Make the reference field required while keeping it visible and editable. Required information must be supplied; the setting does not invent a missing value or guarantee correct extraction.
-4. Configure explicit field review separately from the required value. Read-only, hidden, OCR thresholds and Match Score thresholds have their own effects; they are not interchangeable switches.
-5. Save the configuration, reopen it and verify the stored display label and flags.
-
-<figure><img src="../../../../.gitbook/assets/admin-reload-en-36dbf8128abf.png" alt="Saved field settings in an isolated custom test type."><figcaption><p>Saved field settings in an isolated custom test type.</p></figcaption></figure>
-
-The demonstrated result proves that the field configuration was saved and reloaded. It does not constitute model training, invoice approval, export or a downstream validation test. Before using a configuration in production, test representative documents and the intended ordinary-user workflow.
+Before you use a changed configuration in production, test it with representative documents.
 
 ## Creating a Custom Document Type
 

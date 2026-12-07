@@ -38,10 +38,10 @@ Per risolvere questo problema, disabilita la funzione E-Text—sia per il [forni
 
 1.  Vai su **Impostazioni → Elaborazione dei documenti → Impostazioni OCR**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-it.png" alt="Impostazioni OCR nell’interfaccia italiana."><figcaption><p>Impostazioni OCR nell’interfaccia italiana.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-it.png" alt="Impostazioni OCR nell’interfaccia italiana."><figcaption><p>Impostazioni OCR nell’interfaccia italiana.</p></figcaption></figure>
 
 2.  Sotto **Impostazioni generali OCR**, deseleziona l'opzione **Utilizzare il testo elettronico, se disponibile**.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-it.png" alt="Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico."><figcaption><p>Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-it.png" alt="Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico."><figcaption><p>Impostazioni OCR generali con l’opzione di utilizzo del testo elettronico.</p></figcaption></figure>
 
 Le immagini utilizzano una fattura fittizia con testo OCR disponibile. Illustrano verifiche dell’interfaccia, non un incidente riprodotto di testo mancante.

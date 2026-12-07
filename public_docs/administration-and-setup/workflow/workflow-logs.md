@@ -48,13 +48,13 @@ In alto compare una nota quando un Workflow ha raggiunto il suo limite di esecuz
 
 Per accedere ai Workflow Logs:
 
-1. Vai al **Dashboard**.
-2. Fai clic sull'**Actions menu** (icona con tre punti) accanto al documento desiderato.
-3. Seleziona **Workflow Logs** dal menu.
+1. Vai al **Cruscotto**.
+2. Fai clic sul **menu Azioni** (icona con tre punti) accanto al documento desiderato.
+3. Seleziona **Registri del flusso di lavoro** dal menu.
    * <mark style="color:red;">**Note**</mark>: La funzione Workflow deve essere abilitata per accedere a questa opzione.
-4.  Si apre un **side panel** che mostra un riepilogo dei Workflow eseguiti.\\
+4.  Si apre un **pannello laterale** che mostra un riepilogo dei Workflow eseguiti.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Cruscotto con il pannello laterale dei registri del flusso di lavoro, con i contatori riepilogativi e una tabella dei Workflow eseguiti con le icone del risultato" width="563"><figcaption></figcaption></figure></div>
 
 ## **Aprire un registro come pagina dedicata**
 
@@ -91,7 +91,7 @@ Ogni riga della tabella rappresenta un'esecuzione di un Workflow e include:
 
 Facendo clic sulla **freccia** a sinistra di ogni riga si espande la **vista di dettaglio del Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-it.png" alt="Riga di registro del Workflow espansa con la scheda Quando… contrassegnata da un segno di spunta verde, una scheda Poi… in grigio che non è stata eseguita e i registri delle schede" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vista di dettaglio del Workflow**
 

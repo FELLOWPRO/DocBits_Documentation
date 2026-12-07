@@ -7,7 +7,7 @@ description: >-
 # 🇨🇴 COLOMBIA DIAN
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Colombia](colombia.md). The credit-note classification entry has no dedicated extraction bundle in the inspected status. Confirm the effective mapping instead of inferring support from the invoice entry.
+**Before you rely on this format.** The credit-note classification entry has no dedicated extraction bundle in the inspected status. Confirm the effective mapping instead of inferring support from the invoice entry. Country overview: [Colombia](colombia.md).
 {% endhint %}
 
 | Property             | Value                                                                           |
@@ -30,7 +30,11 @@ The Colombian electronic invoicing standard is regulated by the **DIAN** (Direcc
 
 The DIAN identifier (**NIT** — Número de Identificación Tributaria) uses `schemeID="31"` in the UBL `CompanyID` element.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -38,11 +42,15 @@ The DIAN identifier (**NIT** — Número de Identificación Tributaria) uses `sc
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/colombia-dian-preview.png" alt="Colombia DIAN Factura Electrónica preview in DocBits"><figcaption><p>Default DocBits preview for a COLOMBIA FACTURA ELECTRONICA (CustomizationID 10)</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

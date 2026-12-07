@@ -4,14 +4,14 @@
 
 ### Overview
 
-The **Supplier General Settings** page configures how the supplier portal looks and behaves for your suppliers. It contains six sections:
+The **Supplier General Settings** page configures how the supplier portal looks and behaves for your suppliers. Open it from **Settings → Supplier Settings → Supplier General Settings**. It is available to administrators. It contains six sections:
 
 * **General** — three modules that shape the supplier onboarding workflow:
   * **Supplier Portal Additional Invitation Fields**: add extra fields to the supplier registration form.
   * **Status**: define the workflow statuses a supplier can pass through and who may approve each one.
   * **Vendor ID Grouping**: group several vendor IDs so they are treated as one supplier.
 * **Upload Logo** — the company logo shown in the supplier portal and in invitation emails.
-* **Policy and Privacy Statement** — the legal documents suppliers must accept.
+* **Policy and Privacy Statement** — your policy and privacy statement for the supplier portal, shown as a PDF.
 * **Supplier Registration Reference Documents** — reference documents suppliers can view during registration.
 
 The sections are only meaningful once the **Supplier Portal** module is enabled; see [Supplier Portal](../../setup/supplier-portal/README.md) for how to activate it.
@@ -48,54 +48,22 @@ Use **Vendor ID Grouping** when the same supplier appears in your system under s
 
 ### Upload Logo
 
-#### Purpose
+The logo identifies your company in the supplier portal and in invitation e-mails, so suppliers recognize that the portal is yours.
 
-The **Upload Logo** feature allows administrators to customize the supplier portal by uploading their company's logo. This enhances brand recognition and provides a consistent visual experience for users accessing the portal.
+1. In the **Upload Logo** section, select the file field and choose an image file from your computer.
+2. A preview of the image is shown next to the field.
+3. Select **Save** to apply the logo. If you select **Save** without choosing an image, DocBits asks you to upload an image first.
 
-#### Steps to Upload a Logo
-
-1. **Access Supplier General Settings**:
-   * Navigate to the **Supplier General Settings** section from the main menu.
-2. **Locate the Upload Logo Section**:
-   * Scroll down to the **Upload Logo** section within the settings page.
-3. **Upload a New Logo**:
-   * Click on the **Upload Logo** area to open the file selection dialog.
-   * Select the image file you wish to upload. Supported formats typically include `.png`, `.jpg`, or `.jpeg`.
-   * The uploaded logo will be displayed in the preview area.
-4. **Save the Uploaded Logo**:
-   * Once the logo is uploaded, click the **Save** button to apply the changes.
-   * The new logo will now be displayed across the supplier portal.
-
-#### Best Practices
-
-* **Logo Dimensions**: Ensure that the logo's dimensions are optimized for both desktop and mobile views. The system might offer guidelines or automatic resizing.
-* **File Size**: Use a compressed image file to reduce load times and enhance user experience.
-* **Brand Consistency**: Use the same logo across all platforms to maintain a consistent brand identity.
+Use an image with a transparent or white background that is readable at a small size, and check the result in the supplier portal after saving. The page does not state a required image size or file size; if a logo is rejected or looks wrong, try a smaller file in a common image format such as PNG or JPEG.
 
 ### Policy and Privacy Statement
 
-#### Purpose
+This section shows the policy and privacy statement that belongs to your supplier portal, so that suppliers can see how their data is handled. The document is displayed as a PDF preview. If no statement has been uploaded yet, the section says so.
 
-The **Policy and Privacy Statement** section allows administrators to upload or define the legal documents that govern the use of the supplier portal. These documents are critical for compliance with legal and regulatory requirements, outlining the terms of use, data protection policies, and other essential information for users.
+1. In the **Policy and Privacy Statement** section, upload the document.
+2. Check the preview that is displayed.
 
-#### Steps to Upload Policy and Privacy Statement
-
-1. **Access Supplier General Settings**:
-   * Navigate to the **Supplier General Settings** section from the main menu.
-2. **Locate the Policy and Privacy Statement Section**:
-   * Scroll down to the **Policy and Privacy Statement** section.
-3. **Upload or Update the Documents**:
-   * Click on the **Upload Document** button to select the relevant file(s).
-   * Choose the document file from your local storage. Supported formats typically include `.pdf`, `.docx`, or `.txt`.
-   * Uploaded documents will be listed in this section for review.
-4. **Save the Changes**:
-   * After uploading or updating the documents, click the **Save** button to ensure the new policies are applied.
-
-#### Best Practices
-
-* **Regular Updates**: Regularly review and update the Policy and Privacy Statement to ensure they comply with the latest legal requirements and company policies.
-* **Clarity and Accessibility**: Ensure that the uploaded documents are clear, concise, and accessible to all users. Consider providing translations if your supplier base is international.
-* **Legal Review**: Have all documents reviewed by legal counsel before uploading to ensure compliance with relevant laws and regulations.
+Have the document reviewed by your legal department before you upload it, and keep it up to date when your policies change.
 
 ### Supplier Registration Reference Documents
 

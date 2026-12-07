@@ -60,4 +60,3 @@ A component check confirms configuration presence. It is not an end-to-end proce
 ## Related format reference
 
 * [🇯🇵 JP PINT](jp-pint.md)
-* [🇯🇵 JP PINT SELF-BILLING](jp-pint-self-billing.md)

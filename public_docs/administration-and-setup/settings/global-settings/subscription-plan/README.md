@@ -61,6 +61,8 @@ Der Dialog **Wählen Sie Ihren Tarif** zeigt eine Karte je verfügbarem Plan mit
 
 > **Warnung:** **Bestätigen** in diesem Dialog legt ein echtes Abonnement für Ihre Organisation an oder ändert es. Verwenden Sie es nicht, um die Seite zu erkunden.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-de.png" alt="Funktions-Abonnements mit geöffnetem Aktionsmenü einer App und dem Eintrag „Verwalten“"><figcaption><p>Das Aktionsmenü einer App. Verwenden Sie „Bestätigen“ im Tarifdialog nicht, nur um die Seite zu erkunden.</p></figcaption></figure>
+
 Ein Abonnement, das gekündigt wird, bleibt bis zu seinem Enddatum aktiv. Prüfen Sie das Enddatum, bevor Sie eine App kündigen, von der Ihre Prozesse abhängen.
 
 ## Nutzungsanalyse
@@ -101,4 +103,6 @@ Der Abschnitt **Nutzung des Abonnements** (Untertitel: Überwachen Sie Ihre Toke
 | **Verbrauchte Tokens** | Im Zeitraum verbrauchte Tokens. |
 | **Verbleibende Token** | Das verbleibende Guthaben Ihres aktiven Abonnements. Dieser Wert hängt nicht vom gewählten Zeitraum ab und kann negativ sein, wenn mehr Token verbraucht wurden als enthalten waren. |
 
-Standardmäßig umfasst die Tabelle den aktuellen Kalendermonat. Mit **Auswählen** öffnen Sie einen Kalender und wählen einen anderen Bereich; bestätigen Sie mit **OK** (oder verlassen Sie ihn mit **Schließen**). Die Auswahl eines einzelnen Tages weist nur diesen Tag aus. Zum Sortieren klicken Sie auf den kleinen Pfeil nach oben oder unten neben der Beschriftung von **Typ**, **Von**, **Bis** oder **Verbleibende Token**; ein Klick auf die Beschriftung selbst sortiert nicht.
+Standardmäßig umfasst die Tabelle den aktuellen Kalendermonat. Mit **Wählen Sie** öffnen Sie einen Kalender und wählen einen anderen Bereich; bestätigen Sie mit **OK** (oder verlassen Sie ihn mit **Schließen**). Die Auswahl eines einzelnen Tages weist nur diesen Tag aus. Zum Sortieren klicken Sie auf den kleinen Pfeil nach oben oder unten neben der Beschriftung von **Typ**, **Von**, **Bis** oder **Verbleibende Token**; ein Klick auf die Beschriftung selbst sortiert nicht.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-de.png" alt="Tabelle „Nutzung des Abonnements“ mit geöffnetem Kalender zur Zeitraumauswahl"><figcaption><p>Der Kalender zur Auswahl eines anderen Zeitraums.</p></figcaption></figure>

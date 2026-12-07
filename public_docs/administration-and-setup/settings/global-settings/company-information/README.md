@@ -67,7 +67,7 @@ Prüfen Sie vor dem Hinzufügen einer Domain, welche Organisation neue Anmeldung
 
 Der Abschnitt **Release-Kanal** (nur für Organisationsadministratoren) steuert, wie diese Organisation DocBits-Updates erhält. Oben zeigt er die Version, die Ihre Organisation aktuell nutzt („Diese Organisation nutzt aktuell API v…“), zusammen mit dem Kanal-Badge.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Aufgeklappter Abschnitt „Release-Kanal“ mit den Optionen Vesta und Nova (englische Oberfläche)"><figcaption><p>Der Abschnitt „Release-Kanal“. Vesta liefert nur Hotfixes, Nova liefert neue Funktionen nach jedem Release.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-de.png" alt="Aufgeklappter Abschnitt „Release-Kanal“ mit dem Versionshinweis und den Optionen Vesta und Nova"><figcaption><p>Der Abschnitt „Release-Kanal“ mit dem Versionshinweis. Vesta liefert nur Hotfixes, Nova liefert neue Funktionen nach jedem Release.</p></figcaption></figure>
 
 | Kanal | Sie erhalten | Wählen Sie ihn, wenn |
 |---|---|---|
@@ -80,7 +80,7 @@ Wählen Sie einen Kanal und klicken Sie auf **Speichern**. Die Änderung wird in
 In manchen Umgebungen ist der Kanal gesperrt. Beide Optionen sind dann ausgegraut, **Speichern** ist deaktiviert, und der Abschnitt zeigt „Der Release-Kanal ist für diese Umgebung derzeit gesperrt. Wenden Sie sich an den Support, wenn Sie wechseln möchten.“ Wenden Sie sich in diesem Fall an den DocBits-Support.
 {% endhint %}
 
-Einige Funktionen unter Darstellung (Organisations-Themes) sind nur im Nova-Kanal verfügbar; siehe [Darstellung](../../appearance.md).
+Einige Funktionen unter Erscheinungsbild (Organisations-Themes) sind nur im Nova-Kanal verfügbar; siehe [Darstellung](../../appearance.md).
 
 ## Zwei-Faktor-Authentifizierung
 
@@ -98,7 +98,7 @@ Der Abschnitt **Assistenten** (nur für Organisationsadministratoren) hat drei S
 
 Siehe [Einstellungsassistent](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Aufgeklappter Abschnitt „Assistenten“ mit den Schaltern der Assistenten (englische Oberfläche)"><figcaption><p>Der Abschnitt „Assistenten“ mit seinen Schaltern.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-de.png" alt="Aufgeklappter Abschnitt „Assistenten“ mit den Schaltern Einstellungs-Assistent, Validierungs-Assistent und Sprachausgabe für Erklärvideos"><figcaption><p>Der Abschnitt „Assistenten“ mit seinen drei Schaltern.</p></figcaption></figure>
 
 ## Verwandte Einstellungen
 

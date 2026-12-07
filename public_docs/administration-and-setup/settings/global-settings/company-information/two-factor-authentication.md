@@ -20,7 +20,7 @@ Diese Einstellung finden Sie unter **Einstellungen → Organisation & Zugang →
 2. Öffnen Sie den Abschnitt **Zwei-Faktor-Authentifizierung**.
 3. Aktivieren Sie **Zwei-Faktor-Authentifizierung für alle Mitglieder erzwingen** und klicken Sie auf **Speichern**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-en.png" alt="Organisationsweite Anforderung der Zwei-Faktor-Authentifizierung (englische Oberfläche)"><figcaption><p>Organisationsweite Anforderung der Zwei-Faktor-Authentifizierung.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-de.png" alt="Aufgeklappter Abschnitt „Zwei-Faktor-Authentifizierung“ mit dem Schalter für die Anforderung und dem Bereich „MFA-Nutzung“"><figcaption><p>Der Abschnitt „Zwei-Faktor-Authentifizierung“: der Schalter für die Anforderung und der Bereich „MFA-Nutzung“.</p></figcaption></figure>
 
 Nach dem Speichern gilt die Anforderung für jede Passwort-Anmeldung. Ab diesem Zeitpunkt gilt:
 

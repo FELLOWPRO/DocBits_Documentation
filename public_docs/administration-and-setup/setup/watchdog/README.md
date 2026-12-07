@@ -28,11 +28,11 @@
 
 ## Quick Start
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="WatchDog General Tab"><figcaption></figcaption></figure>
 
 ### 1. Download WatchDog
 
-Download `WatchDog.exe` from **Settings → Document Processing → WatchDog → General Tab** in the DocBits application.
+Download `WatchDog.exe` from **Settings → System & Administration → Watchdog → General Tab** in the DocBits application.
 
 ### 2. Configure via API Key
 
@@ -55,7 +55,7 @@ WatchDog.exe start
 
 All import and export configurations are created directly in the **DocBits application**:
 
-**Settings → Document Processing → WatchDog → Configurations Tab**
+**Settings → System & Administration → Watchdog → Configurations Tab**
 
 * **Import Configurations** — define watch folders and document types
 * **Export Configurations** — define export destinations, XSLT templates, and export methods

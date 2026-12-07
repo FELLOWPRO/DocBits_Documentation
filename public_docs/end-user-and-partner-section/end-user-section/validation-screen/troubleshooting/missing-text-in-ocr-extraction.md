@@ -36,9 +36,9 @@
 
 1.  前往 **Settings → Document Processing → OCR Settings**。
 
-    <figure><img src="../../../../.gitbook/assets/s150-settings_ocr-zh.png" alt="中文界面中的 OCR 设置。"><figcaption><p>中文界面中的 OCR 设置。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-zh.png" alt="中文界面中的 OCR 设置。"><figcaption><p>中文界面中的 OCR 设置。</p></figcaption></figure>
 2.  在 **常规 OCR 设置** 下，取消勾选 **如果可用，请使用电子文本** 选项。
 
-    <figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-zh.png" alt="包含电子文本选项的常规 OCR 设置。"><figcaption><p>包含电子文本选项的常规 OCR 设置。</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-zh.png" alt="包含电子文本选项的常规 OCR 设置。"><figcaption><p>包含电子文本选项的常规 OCR 设置。</p></figcaption></figure>
 
 图片使用具有可用 OCR 文本的虚构发票。它们展示界面控件，并非复现文本缺失的故障。

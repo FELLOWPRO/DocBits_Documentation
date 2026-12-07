@@ -3,7 +3,7 @@
 ## 新列未显示在验证界面上
 
 * 添加列之前，文档就已处理完成。更改仅适用于之后上传或重新启动的文档，**请重新启动文档**（Dashboard → document menu → Restart）。
-* 该列处于**隐藏**状态。请检查 Table Columns 列表中的标记。
+* 该列处于**隐藏**状态。请检查 Table columns 列表中的标记。
 * 该列被添加到了**其他表格**，而不是当前显示的表格。验证界面会显示此文档类型中的表格；请对照 *Table name* 列。
 * 该文档不属于你配置的文档类型。
 
@@ -14,7 +14,9 @@
 
 ## “Column name already exists”
 
-表格中已存在技术名称相同的列。如果列表中没有显示该列，则它是一个隐藏的默认列：提示信息会显示 *Please activate it in Table Column settings*。请取消选中该列的 *Hidden*，而不是新建一列。
+表格中已存在技术名称相同的列。它可能是一个隐藏的默认列：您在验证界面中看不到它，但它仍在 Table columns 列表中。请取消选中该列的 *Hidden*，而不是新建一列。
+
+较长的消息 *Column name already exists – Please activate it in Table Column settings* 会在创建列失败时显示，即使原因是其他问题。如果不存在同名的列，请检查标题和类型后重试。
 
 ## 必填列导致审批受阻
 

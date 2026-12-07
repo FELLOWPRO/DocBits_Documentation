@@ -1,140 +1,189 @@
-# 转换规则：完整实践概览
+# 转换规则：实操示例
 
-> 已知预览限制（于2026年10月29日验证，版本11.15.2）：添加前缀 `INV-` 时，预览错误地将 `INV-4711` 变为 `INV-INV-4711`。独立验证的服务器测试仍返回 `INV-4711`。因此还应通过服务器测试检查重复执行；仅有正确的预览结果并不能证明保存时的完整执行。
+本页是对[转换规则](README.md)的补充。概览页说明了规则是什么、如何创建以及何时运行。在这里，您可以逐步看到每个转换会对具体的值做什么、应当测试哪些反例，以及结果在哪些地方可能出乎意料。九个简短的视频在编辑器中演示相同的主题。
 
-检查日期：2026年10月28日。示例使用 Dev NOVA 上的合成训练值进行验证。预览不能作为已保存文档更改、采购订单匹配或 ERP 导出的证明。
+**预览只是第一道检查。**它不能证明文档已被正确保存、采购订单已匹配，或 ERP 已收到导出。请务必同时测试已保存的结果，使用一个匹配的值、一个不匹配的值、一个空值和一个已经处理过的值。
 
+## 安全地测试规则
 
-## 编辑器中的实际标签
+1. 确定您需要的结果、目标字段以及目标系统期望的格式。
+2. 在实时预览中构建规则，并检查每一个中间值。
+3. 保存规则，重新打开它，并核对来源、目标、条件和步骤。
+4. 在文档副本上，或在不用于生产的文档类型上进行测试。保存文档，重新加载，并将存储的值与显示的值进行比较。对于表格，还要检查行数和各列。
+5. 再次保存。值不得继续变化，行也不得成倍增加。
+6. 如果流程依赖于此，请分别核对采购订单匹配和 ERP 接收情况。转换日志并不能证明这两者。
 
-当前界面的部分标签翻译不够准确。下表列出实际显示的文字，便于找到正确步骤；功能说明使用技术术语。截图保留真实界面，未修改其中的文字。
+**Run only once per document** 只有在规则真正执行之后才将其计为已应用；条件不匹配的那一轮不会消耗它。请同时测试来源和管道，因为“仅运行一次”并不能防止来源错误或步骤错误。
 
-| 操作 | 实际显示的标签 |
-| --- | --- |
-| case | 更改大小写 |
-| trim | 修剪 |
-| pad | 软垫 |
-| truncate | 截短 |
-| affix | 词缀 |
-| sanitize | 消毒 |
-| substring | 切一块 |
-| regex_extract | 提炼 |
-| regex_replace | 查找和替换 |
-| value_map | 映射值 |
-| date_format | 重新格式化日期 |
-| number_format | 格式数字 |
-| fix_value | 固定值 |
-| clear | 清除 |
-| clear_rows | 清除所有行 |
-| add_row | 添加行 |
+<figure><img src="../../../../../.gitbook/assets/transformation-document-persisted-zh-20261028.png" alt="保存后的文档：原始值保留在来源字段中，转换后的值 INV-4711 存储在输出字段中"><figcaption><p>保存并重新加载后，来源字段保留原始值，输出字段保存转换后的值。</p></figcaption></figure>
 
+## 每个步骤的示例和反例
 
-## 四个适用范围
+下面的输入和结果已通过规则编辑器的服务器端测试验证。这样的测试不会更改已保存的文档。
 
-| 范围 | 输入和目标 | 典型任务 |
-| --- | --- | --- |
-| 单据头字段 | 每个文档一个字段；源可以是另一个单据头字段 | 清理发票编号，复制采购订单号 |
-| 表格列 | 所选表格每行的所选列 | 统一物料编号或单位代码 |
-| 表格行 | 整个表格 | 删除行或添加指定明细项 |
-| 路由 | 文档属性 `sub_org_id` | 分配现有子组织 |
+### Change case、Trim 和 Sanitise
 
-各范围按 **单据头字段 → 路由 → 表格行 → 表格列** 的顺序执行。在单个范围内，优先级和规则键决定顺序。规则的步骤从上到下运行。因此，后续规则可以读取已更改的值。单个规则的优先级不会反转各范围的顺序。
-
-## 编辑器的所有步骤
-
-经验证的编辑器为单据头/列提供 14 个值步骤，为整个表格提供两个步骤，以及路由中的固定分配。`fix_value` 和固定路由分配在服务器端均使用 `set_value`。此外，接口还识别 `default`；该步骤在经验证的普通步骤菜单中不提供。
-
-| 步骤 | 变体和参数 | 示例 | 限制和对照验证 |
+| 步骤 | 输入 | 结果 | 注意事项 |
 | --- | --- | --- | --- |
-| 更改大小写 (`case`) | upper, lower, title, capitalize | `inv-4711` → `INV-4711` | Title: `acme gmbh` → `Acme Gmbh`; capitalize: `aCME GMBH` → `Acme gmbh`。专有名词/缩写可能在业务上产生不期望的更改。对于 `capitalize`，经验证的浏览器预览保持其余部分不变，而服务器将其小写；需单独验证服务器值。 |
-| 修剪 (`trim`) | 两侧 / 左侧 / 右侧；字符留空 = 空白字符 | `  4711  ` → `4711` | `47 11` 保留。左侧字符 `0`: `004711` → `4711`，但 `000` → 空。字符是一个集合，不是完整的前缀文本。 |
-| 填充 (`pad`) | 最小长度，单个填充字符，左/右 | 长度 10，左侧 `0`: `4711` → `0000004711` | 已有 11 个字符保持 11 个字符。右侧 `_`，长度 6: `ABC` → `ABC___`。 |
-| 截断 (`truncate`) | 最大长度 | 长度 10: `ABCDEFGHIJKL` → `ABCDEFGHIJ` | `ABC` 保持 `ABC`。截断会丢失信息，并可能导致编号合并。 |
-| 词缀 (`affix`) | 添加/移除前缀/后缀 | `INV-` + `4711` → `INV-4711` | 已存在的精确词缀不会重复添加。移除仅在相应边缘生效，并注意大小写。 |
-| 清理字符 (`sanitize`) | 保留字母数字 / 字母 / 数字 / 字母数字+空格；或移除字符类 | `DE 123.456.789` → `DE123456789` | 标记字符可能具有语义意义。移除时，输入为正则表达式字符类；需正确保护连字符，例如 `.\-/`。 |
-| 子串 (`substring`) | 起始 + 长度 **或** 起始 + 结束；允许负索引 | 起始 3，结束 7: `DE-4711-X` → `4711` | 起始从 0 开始计数，结束为不包含。起始 −4：最后四个字符。需要独立的原始源。 |
-| 提取 (`regex_extract`) | 正则表达式，捕获组 | `PO[- ]?(\d+)`，组 1: `Order PO-45001234` → `45001234` | 首个匹配；组 0 = 完整匹配。无匹配时：空。需要独立源。 |
-| 查找和替换 (`regex_replace`) | 模式，替换，数量 | `\s+` → 空格: `ACME    GmbH` → `ACME GmbH` | 数量 0 = 全部，1 = 首个匹配。需要独立源。复杂模式的浏览器/服务器正则表达式需分别验证。 |
-| 值映射 (`value_map`) | 完整的从→到配对；忽略大小写；无匹配时的替换 | `stk` → `PCE` 使用 `STK→PCE` 和忽略大小写 | 空替换表示 **保留输入**。`BOX` 保持 `BOX`；固定替换 `C62` 会覆盖 `BOX`。不会自动修剪。 |
-| 格式化日期 (`date_format`) | 输出模式，例如 `%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y` | `2026-10-28` → `28.10.2026` 在文本目标中 | 对于 DATE 单据头字段，保存值可能保持 ISO 格式，仅显示发生变化。无法读取的文本保持不变；服务器测试会说明原因。 |
-| 格式化数字 (`number_format`) | de_DE / en_US / en_GB / fr_FR；最小/最大小数位数 | `1234.5` → `1234,50` 或 `1234.50` 在经验证的服务器结果中 | 经验证的服务器结果中无千位分隔符。无货币或数量转换。需单独验证舍入和重新处理。 |
-| 固定值 (`fix_value` 在编辑器中，`set_value` 在 API 中) | 单个固定值 | `USD` → `EUR` | 也会覆盖现有值。不要与默认值混淆。 |
-| 清空 (`clear`) | 无参数 | `Altwert` → `""` | 清空值；不删除字段定义或文档。 |
-| 删除所有行 (`clear_rows`) | 仅表格行 | 2 个明细项 → 0 | 可能使行引用和现有 PO 匹配失效。 |
-| 添加行 (`add_row`) | 开头/结尾；每列固定值或单据头源 | 数量 `1`，净额来自 `header.total_net_amount` | 不预先删除时，仅适合一次性执行。不会自动聚合现有明细项。 |
-| 固定子组织 (`set_value`，路由) | 子组织选择中的现有目标 | 供应商 A → 子组织 北部 | 非任意状态/用户/权限属性。或者通过 `value_map` 和源进行分配。 |
+| Change case: UPPERCASE | `inv-4711` | `INV-4711` | 已经是大写的输入保持不变。 |
+| Change case: lowercase | `INFO@BEISPIEL.DE` | `info@beispiel.de` | |
+| Change case: Title Case | `acme gmbh` | `Acme Gmbh` | 缩写和专有名称的变化比预期更多。 |
+| Change case: Capitalise first | `aCME GMBH` | `Acme gmbh` | 其余字母会转为小写。 |
+| Trim，两侧 | `··4711··` | `4711` | 值内部的空格保留：`47 11` 仍为 `47 11`。 |
+| Trim，左侧，字符 `0` | `004711` | `4711` | 这些字符构成一个字符集，而不是前缀：`000` 会变为空。 |
+| Sanitise：保留字母和数字 | `DE 123.456.789` | `DE123456789` | 标点符号可能带有含义；仅在目标系统期望时才将其移除。 |
+| Sanitise：保留字母 | `DE-123` | `DE` | |
+| Sanitise：保留数字 | `DE-123` | `123` | |
+| Sanitise：保留字母、数字和空格 | `ACME GmbH!` | `ACME GmbH` | |
+| Sanitise：去除指定字符 | `ab-12/3.` | `ab123` | 输入是一个字符类；请把连字符放在字符类的末尾，使其保持字面含义，例如 `.-`。 |
 
-### 通过接口设置默认值
+`·` 表示一个空格。请在 DocBits 中输入真实的空格。
 
-`default` 仅在输入缺失/为空时补充其值。使用默认值 `1`，`null` 和 `""` 产生值 `1`；`0` 保持 `0`，`100` 保持 `100`。这在服务器端已验证。普通编辑器在验证状态下没有为此提供独立步骤。业务上对应的简单情况通常可用 **目标为空 → 固定值** 表示。这是带有分配的规则条件，不是隐藏的菜单项。
+视频：清理文本
 
-## 九个详细实践序列
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-02-text-cleaning-preview-admin/v1/zh.mp4" %}
+大小写、Trim 和 Sanitise 的示例与反例。
+{% endembed %}
 
-- [01 · 基础、适用范围和安全测试](complete-practical-guide.md)
-- [02 · 文本清理：大小写、修剪和字符](complete-practical-guide.md)
-- [03 · 编号处理：填充、截断、前缀和后缀](complete-practical-guide.md)
-- [04 · 子串和模式：剪切、提取、替换](complete-practical-guide.md)
-- [05 · 值映射和每表格行规则](complete-practical-guide.md)
-- [06 · 正确格式化日期和数字](complete-practical-guide.md)
-- [07 · 字段复制、固定值、清空和默认值](complete-practical-guide.md)
-- [08 · 重建表格行](complete-practical-guide.md)
-- [09 · 路由、顺序、主数据和重复执行](complete-practical-guide.md)
+### Pad、Truncate、前缀和后缀
 
-| 序列 | 内容 | 具体验证点 |
-| --- | --- | --- |
-| 01 基础 | 目标、源、四个范围、流水线、条件、预览、保存 | 合适案例、反例、重新打开已保存规则 |
-| 02 文本清理 | 所有四种大小写、修剪、所有清理模式 | 内部空格、纯零序列、具有语义意义的字符 |
-| 03 编号 | 填充、截断、所有四种词缀变体 | 过长编号、已存在前缀、重复前缀 |
-| 04 模式 | 子串、负索引、提取/组、替换/数量 | 独立源、无匹配、多个匹配 |
-| 05 映射 | 配对、大小写、替换、每行应用 | `STK→PCE`、未知 `BOX`、重新应用于 `PCE` |
-| 06 格式 | 日期、DATE 与文本、无法读取的日期、数字格式 | 实际服务器值而非假设的浏览器显示 |
-| 07 字段复制 | 其他源、空目标、固定值、清空、API 默认值 | 保护现有正确的采购订单号；零保持为零 |
-| 08 表格 | 删除、添加、静态和动态列值 | 顺序、重复、行数和 PO 引用 |
-| 09 协作 | 路由、阶段、查找、一次性执行、日志 | 清理后的单据头源、跳过的条件、第二次保存 |
+| 步骤 | 输入 | 结果 | 注意事项 |
+| --- | --- | --- | --- |
+| Pad：长度 10，`0`，左侧 | `4711` | `0000004711` | |
+| Pad：长度 10，`0`，左侧 | `12345678901` | `12345678901` | 填充绝不会缩短值。 |
+| Pad：长度 6，`_`，右侧 | `ABC` | `ABC___` | |
+| Truncate：10 | `ABCDEFGHIJKL` | `ABCDEFGHIJ` | 被去掉的部分会丢失；不同的参考编号可能变得相同。 |
+| Affix：添加前缀 `INV-` | `4711` | `INV-4711` | |
+| Affix：添加前缀 `INV-` | `INV-4711` | `INV-4711` | 已经存在的完全相同的前缀不会被重复添加。 |
+| Affix：添加后缀 `-DE` | `4711` | `4711-DE` | |
+| Affix：去除前缀 `Art.-Nr. ` | `Art.-Nr. 4711` | `4711` | 匹配区分大小写：`ART.-NR. 4711` 保持不变。 |
+| Affix：去除前缀 `Art.-Nr. ` | `Art.-Nr. Art.-Nr. 4711` | `Art.-Nr. 4711` | 每次运行只去除一次，因此多次保存可能不断缩短值。请测试第二次运行。 |
+| Affix：去除后缀 ` EUR` | `123 EUR` | `123` | 只在匹配的末端起作用：`123 EUR netto` 保持不变。 |
 
-## 条件和源
+视频：Pad、Truncate、前缀和后缀
 
-使用"始终"时，规则对文档类型无业务限制适用。"仅当…"通过条件进行限制。单据头值在上下文 `header.*` 中，文档特征在 `doc.*` 中；`row.*` 仅在列规则的行上下文中可用。嵌套的与/或组允许组合条件。各运算符适用规则条件的独立文档。
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-03-numbers-and-affixes-preview-admin/v1/zh.mp4" %}
+Pad、Truncate、前缀和后缀的示例与反例。
+{% endembed %}
 
-**字段复制示例：** 目标 `purchase_order`，源 `header.invoice_id`，条件 `header.purchase_order` 为空，步骤 修剪 → 大写。`  po-4711  ` 产生 `PO-4711`。已正确填充的采购订单号应保持不变。不要清空错误的源：带处理的复制不会移动源。
+### Take a slice、Extract 和 Find & replace
 
-**物料编号示例：** 表格 `INVOICE_TABLE`，列 `ITEM_NUMBER`，移除前缀 `Art.-Nr. ` → 保留字母数字 → 大写。`Art.-Nr. ab-12/3` 产生 `AB123`。仅当目标系统恰好期望此形式时适用。
+这三个步骤必须从与其写入目标**不同的字段**读取。编辑器要求使用单独的来源，而 **Run only once per document** 并不能取消这一要求。
 
-**总计行示例：** 对于明确界定的供应商，首先 `clear_rows`，然后 `add_row`；`POSITION=001`, `QUANTITY=1`, `NET_AMOUNT` 来自单据头净额。采购订单匹配对总计金额是否业务正确，由额外的 PO 配置和单独的匹配测试决定。
+| 步骤 | 输入 | 结果 | 注意事项 |
+| --- | --- | --- | --- |
+| Take a slice：起始 0，长度 4 | `2026-10-28` | `2026` | 从 0 开始计数；比切片短的值保持原样。 |
+| Take a slice：起始 3，结束 7 | `DE-4711-X` | `4711` | 结束位置不包含在内。 |
+| Take a slice：起始 -4 | `INV-4711` | `4711` | 负数位置从末尾开始计数。 |
+| Extract：模式 `PO[- ]?(\d+)`，组 1 | `Order PO-45001234` | `45001234` | 组 0 返回整个匹配。 |
+| Extract：相同的模式 | `Invoice 4711` | 空 | 没有匹配时产生空值；只使用第一个匹配。 |
+| Find & replace：`\s+` 替换为一个空格 | `ACME····GmbH` | `ACME·GmbH` | 没有匹配时输入保持不变。 |
+| Find & replace：`-` 替换为 `/`，次数 1 | `AB-CD-EF` | `AB/CD-EF` | 次数 0 会替换每一个匹配。 |
 
-## 重复执行和一次性执行
+视频：子字符串和模式
 
-规则可在多个处理运行中以及保存时再次运行。始终验证 **整个流水线**，而不仅是单个步骤的稳定性。
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-04-substrings-and-patterns-preview-admin/v1/zh.mp4" %}
+Cut、Extract 和 Replace 的示例与反例。
+{% endembed %}
 
-* `substring`、`regex_extract` 和 `regex_replace` 在经验证的服务器约定中不得读取其自身的目标值。需要独立源；`run_once` 不解除此要求。
-* 补充已存在的精确词缀是稳定的。相反，移除多次存在的前缀可能在每次运行时继续移除。
-* 同一值映射中的 `A→B` 和 `B→C` 在两次运行后可能将 `A` 最终变为 `C`。将输出再次作为输入进行测试。
-* `clear_rows → add_row` 有限地重建表格。`add_row` 不预先删除时需要适当的一次性执行，否则每次保存时表格都会增长。
-* "每文档仅一次"标记实际应用的规则。未满足的条件不消耗应用次数。没有可靠可读的文档/应用证明时，一次性规则的执行会被暂缓。
+### Map values（按表格行）
 
-## 查找之后和采购订单匹配之前
+| 情形 | 输入 | 结果 | 注意事项 |
+| --- | --- | --- | --- |
+| `STK → PCE`，忽略大小写 | `stk` | `PCE` | |
+| `STK → PCE` | `PCE` | `PCE` | 已经规范化的值保持不变。 |
+| `STK → PCE`，无后备值 | `BOX` | `BOX` | 当无匹配值留空时，保留输入。 |
+| `STK → PCE`，后备值 `C62` | `BOX` | `C62` | 后备值会覆盖每个没有对应配对的值。 |
+| 去除前缀，保留字母数字，UPPERCASE | `Art.-Nr. ab-12/3` | `AB123` | 仅当您的采购订单恰好使用这种形式时才使用。 |
 
-"也在主数据搜索后执行"在查找填充之后和 PO 匹配之前添加一个阶段。仅相应标记的规则在此附加阶段运行。其余运行保持不变。与一次性执行结合时，规则在首次提取运行中等待后续阶段；如果查找阶段缺失，则考虑后续常规运行。当前编辑器的阶段显示展示这些差异。
+空格不会被自动裁剪；如有需要，请先添加 **Trim**。像 `A → B` 和 `B → C` 这样的配对，可能在两次运行中把 `A` 变成 `C`。请将每个输出代码再次作为输入进行测试。
 
-## 可靠的验收测试
+视频：值映射
 
-1. 确定业务目标、目标系统格式和适用范围。
-2. 准备合适的原始值、反例、空值和已处理结果。
-3. 在预览中验证条件和所有中间值。
-4. 对相同示例执行服务器端测试；特别比较复杂模式和数字/日期格式。
-5. 保存并重新打开规则。仅在预定测试范围内使用活动规则。
-6. 对隔离文档保存、重新加载并验证值和显示；对表格还需验证行数和列值。
-7. 再次保存。结果不得被意外进一步更改或倍增。
-8. 如业务需要，额外验证 PO 匹配和目标系统中的实际接收。单独的转换日志不能证明这些结果。
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-05-value-mapping-preview-admin/v1/zh.mp4" %}
+值映射和按表格行的规则。
+{% endembed %}
 
-## 转换不会自动完成的事项
+### Reformat date 和 Format number
 
-无新的 OCR 识别、无数学单位或货币转换、无任意表格聚合、无完整 ERP 过账。路由仅限于提供的文档属性。可用性和精确显示取决于所使用的版本、文档类型和组织配置。
+| 步骤 | 输入 | 结果 | 注意事项 |
+| --- | --- | --- | --- |
+| Reformat date：`%d.%m.%Y` | `2026-10-28` | `28.10.2026` | 输入必须是存储形式 `YYYY-MM-DD`。 |
+| Reformat date：`%d.%m.%Y` | 不含日期的文本 | 不变 | 无法读取的文本保持不变。 |
+| Format number：`de_DE`，2 位小数 | `1234.5` | `1234,50` | 没有千位分隔符；这只是格式化，不是换算。 |
+| Format number：`en_US`，2 位小数 | `1234.5` | `1234.50` | |
 
-## 贯穿练习凭证
+对于日期字段，存储的值可能仍为 ISO 格式，而显示的格式会改变。请分别核对存储的值和显示的值。
+
+视频：日期和数字
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-06-dates-and-numbers-preview-admin/v1/zh.mp4" %}
+正确格式化日期和数字。
+{% endembed %}
+
+### 从另一个字段复制、Fix value 和 Clear
+
+| 步骤 | 输入 | 结果 | 注意事项 |
+| --- | --- | --- | --- |
+| 从另一个字段读取，Trim，UPPERCASE | `··po-4711··` | `PO-4711` | 来源保持不变：这是带处理的复制，而不是移动。 |
+| Fix value `EUR` | `USD` | `EUR` | 会覆盖现有的值，并且不是币种换算。请用条件加以限制。 |
+| Fix value `EUR` | 空 | `EUR` | |
+| Clear | `Altwert` | 空 | 清空该值；字段和文档保留。 |
+
+如果只想填充空的目标，请添加条件 **target is empty** 并使用 **Fix value**。编辑器的步骤菜单中没有单独的“default”步骤。
+
+视频：复制字段、固定值、Clear
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/zh.mp4" %}
+传递字段、固定值、Clear 和默认值。
+{% endembed %}
+
+### 重建表格行
+
+**Clear all rows** 会删除所选表格的行；**Add a row** 会在第一行之前或最后一行之后添加一行，每一列使用固定值或 header 字段。这不是对现有行的自动求和。
+
+* 顺序很重要。先 **Clear all rows**，再 **Add a row**，才会得到新行。相反的顺序会删除刚刚添加的行。
+* 如果 **Add a row** 之前没有 **Clear all rows**，每次保存都会追加一行。
+* 重建行可能改变行的标识，并移除现有的采购订单分配。对于特意按总额匹配的发票，您还需要一条合适的[采购订单匹配规则](../more-settings/purchase-order/purchase-order-matching-rules.md)。
+* Column 规则在表格规则之后运行，因此它也会清理新添加的行。
+* 再次保存后，请再次检查行数、各列的值和匹配状态。
+
+视频：重建表格行
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-08-table-rows-preview-admin/v1/zh.mp4" %}
+用 Clear all rows 和 Add a row 重建表格行。
+{% endembed %}
+
+### Routing、顺序、主数据和重复执行
+
+**Routing** 写入文档的子组织，可以是固定选择，也可以由来源值映射而来。它不会授予用户权限，也不会作出审批决定。请只使用现有的子组织，并测试相反的情形。
+
+各作用域按 header field、routing、table rows、table column 的顺序运行。因此，已清理的 header 值可以被 routing 规则读取。**Also run after master data lookup** 会在采购订单匹配之前增加一轮执行，使规则可以使用从主数据填入的值；它不会把其他各轮也移到那里。与 **Run only once per document** 一起使用时，规则会在首次提取期间等待该轮执行。请检查执行日志中的条件、结果和阶段，并重新加载文档以确认存储的效果。
+
+<figure><img src="../../../../../.gitbook/assets/transformation-routing-phases-zh-20261028.png" alt="转换规则编辑器中的规则选项 Run only once per document 和 Also run after master data lookup"><figcaption><p>一次性执行以及主数据查找之后的额外一轮执行的选项（未保存的预览）。</p></figcaption></figure>
+
+视频：Routing 与执行
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-09-routing-and-execution-preview-admin/v1/zh.mp4" %}
+Routing、顺序、主数据和重复执行。
+{% endembed %}
+
+### 基础和作用域
+
+视频：基础、作用域和安全测试
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/zh.mp4" %}
+选择作用域，配置来源和目标，并核对结果。
+{% endembed %}
+
+## 限制
+
+转换规则不会再次进行 OCR，不会对单位或币种进行数学换算，不会汇总任意的表格行，也不会完成 ERP 过账。Routing 仅限于子组织。预览、已保存的值、采购订单匹配和 ERP 接收是各自独立的检查。
+
+## 培训文档
 
 {% file src="../../../../../.gitbook/assets/transformation-training-invoice-zh-20261028.pdf" %}
 下载培训发票
 {% endfile %}
 
-虚构凭证包含两个明细项、单位的不同大小写形式以及自由文本中的采购订单参考。为可重复的规则测试，原始值经过专门准备；这不是自动无误 OCR 提取的证明。
+这张虚构的发票包含两行、不同的单位表示方式，以及自由文本中的一个采购订单参考。可用它来尝试上面的示例。

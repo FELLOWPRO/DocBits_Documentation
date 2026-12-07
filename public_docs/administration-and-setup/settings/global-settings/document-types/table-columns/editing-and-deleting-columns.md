@@ -2,13 +2,13 @@
 
 复选框控制必填、可编辑性和可见性。Use AI 通过下方说明的三态下拉菜单单独配置。
 
-除了标题以外，所有内容都直接在列表中更改；没有编辑对话框。
+标记和 Use AI 直接在列表中更改。标题可就地编辑，也可在 *Update translation key* 对话框中编辑（见下文）。
 
-**位置：** Settings → Document Processing → Document Types → Table Columns
+**位置：** Settings → Document Processing → Document Types → 文档类型卡片 → **Tables** 链接（仅管理员）
 
 ## 切换标记
 
-勾选或取消勾选行中的复选框。更改会立即保存（*Successfully saved*）。
+勾选或取消勾选行中的复选框。更改会立即保存；不会出现确认消息。
 
 | 标记 | 开启 | 关闭 |
 |---|---|---|
@@ -23,7 +23,12 @@
 
 ## 重命名标题
 
-点击 *Actions* 列中的翻译图标（*Update translation key*），输入新标签并确认。旁边的信息图标会显示当前生效的标签及其来源。只有标签会更改；技术性的 *Column name* 保持不变，因此脚本、导出映射和已训练规则仍可正常工作。
+有两种方式：
+
+* 点击列表中的标题，在 *Update title* 弹出框中修改文字并按 Enter。
+* 点击 *Actions* 列中的翻译图标，打开 *Update translation key* 对话框。它显示 *Column name*（只读）、*Title* 和 *Translation Key*（只读，带有 **Auto-Generate** 按钮），以及按钮 **Back** 和 **Update**。点击 **Update** 后会出现确认消息。
+
+旁边的信息图标会显示当前生效的标签及其来源。只有标签会更改；技术性的 *Column name* 保持不变，因此脚本、导出映射和已训练规则仍可正常工作。
 
 ## 更改类型或表格
 
@@ -31,10 +36,10 @@
 
 ## 删除列
 
-只有组织创建的列才提供删除操作。默认列无法删除，可以将其隐藏。
+只有组织创建的列才提供删除操作。默认列无法删除；请改为将其隐藏。
 
 1. 打开 *Actions* 列中的三点菜单，然后选择 **Delete**。默认列不会显示此选项。
-2. 确认。
+2. 该列会立即被删除。没有确认对话框，因此请在点击前检查该行。
 
 删除后的影响：
 
@@ -45,11 +50,11 @@
 
 ## 撤销删除
 
-无法从列表中恢复已删除的列。重新添加同名列即可：技术名称根据标题生成，因此以相同标题创建的列会获得相同的 *Column name*，现有映射也会再次匹配。
+无法从列表中恢复已删除的列。您可以用相同的标题重新添加它：技术名称根据标题生成，因此新列会获得相同的 *Column name*。之后请检查映射和脚本是否按预期工作。
 
-## Use AI：默认、是或否
+## Use AI：默认、是或否 <a id="use-ai-default-yes-or-no"></a>
 
-打开正确文档类型及表格的[表格列](README.md)。**利用人工智能 (Use AI)** 是三态下拉选择，不是复选框；更改后立即保存。
+打开正确文档类型及表格的[Table columns](README.md)。**利用人工智能 (Use AI)** 是三态下拉选择，不是复选框；更改后立即保存。
 
 | 当前菜单选项 | 对基础架构的影响 |
 | --- | --- |
@@ -61,4 +66,4 @@
 
 **Required**、**Read Only**和**隐藏**分别控制完整性检查、可编辑性和可见性，不替代 AI 选择。“否”不会删除列或清除已有值，也不阻止规则、脚本或其他来源填充值。供应商训练和额外 AI 标签可能扩展实际请求，相关矛盾也需要处理。Structured Output 开关不会自动替换纯规则提取结果。
 
-[表格的 Structured Output](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+另请参阅[表格的 Structured Output](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。

@@ -22,7 +22,7 @@ Python 内置函数、字符串操作、数学、正则表达式、日期/时间
 
 ### [全文和向量搜索函数](fulltext-search-functions.md)
 
-搜索文档存档、查找相似文档并查询 ERP 主数据——`fulltext_search()`、`vector_search()`、`fulltext_search_erp()`、`fulltext_suggestions()`。**从版本 11.48.0 起提供**，需要 `OPENSEARCH_ENABLED` 许可证。
+搜索文档存档、查找相似文档并查询 ERP 主数据——`fulltext_search()`、`vector_search()`、`fulltext_search_erp()`、`fulltext_suggestions()`。需要为您的组织启用全文搜索。
 
 ## 快速参考
 

@@ -2,8 +2,6 @@
 
 用于读取、写入和控制文档字段的函数。
 
-**来源：** `module/script/helper/document_script_functions.py`
-
 ---
 
 ## get\_field\_value() <a id="get_field_value"></a>

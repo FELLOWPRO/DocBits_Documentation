@@ -2,14 +2,14 @@
 
 **Export quantity in base unit of measure** 开关位于文档类型 **More Settings** 的 **Purchase Order** 部分。它改变 Infor ERP / SAP 导出为已匹配采购订单行写入的数量和单价。
 
-在 **Settings → Document Types** 中打开它：在文档类型卡片上选择齿轮图标（**More Settings**），然后展开 **Purchase Order**。
+在 **Settings → Document Processing → Document Types** 中打开它：在文档类型卡片上选择齿轮图标（**More Settings**），然后展开 **Purchase Order**。
 
 ## 开关的作用
 
 * **Off:** DocBits 按发票单位导出数量和单价。
 * **On:** DocBits 使用每条已匹配采购订单行的换算系数，将其数量和单价换算为该行的基本计量单位，并写入基本单位代码而不是开票单位代码。
 
-没有换算系数的行按原样导出，因此缺少系数不会阻止导出。
+例如，采购订单行以“件”为基本单位订购，单位 *箱* 的换算系数为 12，则发票行上的 2 箱会导出为 24 件，单价也会换算为每件的价格。没有换算系数的行按原样导出，因此缺少系数不会阻止导出。
 
 {% hint style="info" %}
 该换算仅适用于 Infor ERP / SAP 导出。其他导出目标保留开票单位。

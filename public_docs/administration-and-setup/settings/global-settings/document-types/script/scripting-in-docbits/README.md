@@ -14,7 +14,9 @@ DocBits 中最重要的脚本函数
 
 ### 入门
 
-DocBits 中的脚本使用 Python 编写。它们与文档字段和元数据交互，以执行各种操作，从简单的数据格式化到复杂的逻辑处理。
+DocBits 中的脚本使用 Python 编写。它们与文档字段和元数据交互，以执行各种操作，从简单的数据格式化到复杂的逻辑处理。脚本在其 **Trigger On** 选项所设定的处理环节运行（例如 **After Extraction** 或 **Before Validation**）；完整列表请参阅[脚本](../README.md)，编辑器请参阅[创建和编辑脚本](../creating-and-editing-scripts.md)。
+
+每个脚本都会收到的变量（例如 `document_data`）列在[上下文变量](context-variables.md)下。函数按类别归入[函数](functions.md)。
 
 #### 关键函数
 
@@ -49,3 +51,5 @@ if currency_value:
         currency_value = currency_map[currency_value]
     set_field_value(document_data, "currency", currency_value)
 ```
+
+[示例脚本](sample-scripts/README.md)中还有关于查找、采购订单匹配、任务、到期日、税码和重复检测的更多示例。在启用每个脚本之前请先测试，请参阅[测试脚本](../testing-scripts.md)。

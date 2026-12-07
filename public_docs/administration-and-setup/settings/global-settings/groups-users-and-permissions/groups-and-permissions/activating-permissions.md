@@ -1,49 +1,46 @@
 # Activando Permisos
 
-La interfaz actual usa una matriz de permisos por tipo de documento y acción. Los valores **Dueño**, **Everyone** y **Sin acceso** todavía se muestran en inglés. Las instrucciones sobre el antiguo interruptor «Only Assigned Documents» solo se aplican a versiones que dispongan de ese interruptor.
+El sistema de permisos basado en grupos se activa o desactiva con un único interruptor, **Activar/desactivar grupos y permisos**, situado en la parte superior de **Ajustes → Organización y acceso → Grupos y Permisos**. El interruptor afecta a todos los usuarios de la organización a la vez y se guarda de inmediato, así que decida con criterio cuándo cambiarlo.
 
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
 DocBits Tutorial de grupos y permisos: establezca roles de usuario, derechos de acceso y proteja su espacio de trabajo
 {% endembed %}
 
-Habilitar o deshabilitar el sistema de permisos mediante el interruptor tiene varios efectos en la funcionalidad de DocBits.
+| | Activado | Desactivado |
+|---|---|---|
+| Lista de grupos en la página | Se muestra; puede crear grupos y establecer permisos | No se muestra |
+| Acceso de los usuarios | Los usuarios que no son administradores solo obtienen lo que permiten sus grupos; si un usuario está en varios grupos, se aplica el permiso más alto por acción | Los permisos de grupo no se aplican; todos los usuarios tienen acceso completo |
+| Administradores de la organización | Nunca restringidos | Nunca restringidos |
 
-## **Habilitando el sistema de permisos:**
+## Habilitando el sistema de permisos
 
-<figure><img src="../../../../../.gitbook/assets/prior-u007-es.png" alt="Selección de un grupo para consultar sus permisos."><figcaption><p>Selección de un grupo para consultar sus permisos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u007-es.png" alt="Selección de un grupo para consultar sus permisos."><figcaption><p>El interruptor de activación de la parte superior de la página está activado; los grupos se muestran debajo.</p></figcaption></figure>
 
 * Cuando el sistema de permisos está habilitado, se aplican los permisos de acceso de usuarios y grupos.
-* A los usuarios solo se les concede acceso a los recursos para los que están explícitamente autorizados según los permisos asignados.
-* Los administradores pueden gestionar los permisos de usuarios y grupos individuales y asegurarse de que solo las personas autorizadas puedan ver o editar los datos.
+* Los usuarios solo obtienen acceso a lo que los permisos de sus grupos permiten explícitamente.
+* Los administradores gestionan los permisos por grupo y se aseguran de que solo las personas autorizadas puedan ver o editar los datos.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u004-es.png" alt="Matriz de permisos por tipo de documento y acción."><figcaption><p>Matriz de permisos por tipo de documento y acción.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/prior-u004-es.png" alt="Matriz de permisos por tipo de documento y acción."><figcaption><p>La matriz de permisos de un grupo (consulte <a href="access-control.md">Control de Acceso</a>).</p></figcaption></figure>
 
-## Solo documentos asignados
+{% hint style="warning" %}
+Antes de activar el sistema en una organización en producción, configure primero los grupos y sus permisos y pruébelos con un usuario de prueba sin privilegios de administrador. Un tipo de documento que ningún grupo ha habilitado no está disponible para los usuarios que no son administradores. Un usuario que no pertenece a ningún grupo queda limitado en el panel a los documentos que cargó o que le están asignados, así que compruebe que cada usuario esté en el grupo correcto.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u008-es.png" alt="Opciones de acceso por acción en la matriz de permisos."><figcaption><p>Opciones de acceso por acción en la matriz de permisos.</p></figcaption></figure>
+## Limitar a los usuarios a sus documentos propios o asignados
 
-El botón de alternancia **Sólo documentos asignados** controla la visibilidad de los documentos para los usuarios en función de sus asignaciones de grupo. Cuando está activado, los usuarios solo pueden ver los documentos que se les han asignado específicamente a ellos o a un grupo al que pertenecen. Cuando está desactivado, los usuarios con el permiso de visualización adecuado pueden ver todos los documentos, independientemente de la asignación.
+Para ello no hay un interruptor aparte. En el [Control de Acceso](access-control.md) del grupo, establezca el ámbito de una acción como **Listar** o **Ver** en **Owner**, **Assignee** u **Owner & Assignee**. Los miembros solo verán o gestionarán entonces los documentos que cargaron o que les están asignados a ellos o a uno de sus grupos. Los documentos que nadie ha asignado son invisibles para esos miembros, así que revise su proceso de asignación antes de usar estos ámbitos.
 
-#### Funcionamiento
-
-* **Estado desactivado (predeterminado)**:
-  * Cuando el interruptor está desactivado, los usuarios que forman parte de un grupo pueden ver todos los documentos si tienen el permiso de visualización adecuado. La asignación de documentos no afecta a la visibilidad.
-* **Estado activado**:
-  * Cuando el interruptor está activado, los usuarios solo pueden ver los documentos que se les han asignado explícitamente a ellos o a un grupo del que forman parte. Esto impone una visibilidad de documentos más estricta basada en las asignaciones de grupo.
-
-#### Escenario de ejemplo
-
-1. **Predeterminado (estado desactivado)**:
-   * Un usuario que forma parte del grupo "Sales" puede ver todos los documentos del sistema que tiene permiso para ver, aunque no estén asignados a él.
-2. **Activado (estado activado)**:
-   * Un usuario del grupo "Sales" solo puede ver los documentos asignados a él o al grupo "Sales", lo que restringe el acceso a los documentos fuera de sus asignaciones.
-
-## Deshabilitando el sistema de permisos:
+## Deshabilitando el sistema de permisos
 
 <figure><img src="../../../../../.gitbook/assets/prior-u009-es.png" alt="Control para activar o desactivar la gestión de permisos."><figcaption><p>Control para activar o desactivar la gestión de permisos.</p></figcaption></figure>
 
-* Cuando el sistema de permisos está deshabilitado, se eliminan todos los permisos de acceso y los usuarios suelen tener acceso sin restricciones a todos los recursos.
-* Esto puede ser útil cuando se necesita temporalmente una colaboración abierta sin las restricciones del control de acceso.
-* Sin embargo, puede haber un mayor riesgo de fuga de datos o de acceso no autorizado, ya que los usuarios podrían acceder a información sensible a la que no están autorizados.
+* Cuando el sistema de permisos está desactivado, los ajustes de los grupos permanecen guardados pero no se aplican, y todos los usuarios tienen acceso completo.
+* Esto puede ser útil cuando se necesita temporalmente una colaboración abierta.
+* Aumenta el riesgo de fuga de datos o de acceso no autorizado, ya que los usuarios podrían abrir información sensible a la que no están autorizados.
 
-Habilitar o deshabilitar el sistema de permisos es una decisión importante que depende de los requisitos de seguridad y de la forma de operar de la organización. En entornos donde la privacidad y el control de acceso son críticos, es habitual dejar el sistema de permisos habilitado para garantizar la integridad y la confidencialidad de los datos. En otros casos, puede ser necesario deshabilitar temporalmente el sistema de permisos para facilitar la colaboración, pero debe hacerse con precaución para minimizar los posibles riesgos de seguridad.
+Habilitar o deshabilitar el sistema de permisos es una decisión importante que depende de los requisitos de seguridad y de la forma de trabajar de la organización. Donde la privacidad y el control de acceso son críticos, deje el sistema habilitado. Desactívelo solo temporalmente y con precaución.
+
+## Páginas relacionadas
+
+* [Control de Acceso](access-control.md) para la matriz de permisos.
+* [Solución de problemas](troubleshooting.md) si los usuarios no pueden ver documentos o acciones.

@@ -108,7 +108,7 @@ El orden de ejecución importa cuando varios workflows modifican el mismo docume
 
 **Standard Workflow**
 
-Para una regla lineal elijo Standard Workflow. Cuando define el desencadenante, Y añade condiciones, y Entonces ejecuta las acciones. La biblioteca ofrece las tarjetas disponibles.
+Para una regla lineal elijo Standard Workflow. **Cuando** define el desencadenante, **Y** añade condiciones y **Entonces** ejecuta las acciones. La biblioteca ofrece las tarjetas disponibles.
 
 **Advanced Workflow**
 

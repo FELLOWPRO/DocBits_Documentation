@@ -1,22 +1,24 @@
 # Uso de las acciones
 
-Aquí tienes una guía sobre cómo utilizar correctamente las acciones "Copiar" y "Eliminar" para una gestión eficiente de los subtipos:
+El menú **Acciones** de un subtipo también ofrece **Copiar** y **Eliminar**. Ábralo desde **Ajustes → Procesamiento de documentos → Tipos de documento → Subtipos de documento**, en la fila del subtipo. Las demás entradas (**Campos**, **Layout Builder**, **Scripts**) se describen en [Configurar subtipos](configure-subtypes.md).
 
-## **Copiar un subtipo:**  &#x20;
+## Copiar un subtipo
 
-* Navega hasta la configuración de gestión de subtipos en tu sistema de gestión documental.
-* Selecciona el subtipo que quieres copiar, haz clic en "Copiar" e introduce un nuevo nombre para el subtipo copiado si es necesario.
-* Confirma la acción y el sistema creará una copia del subtipo seleccionado con todas las configuraciones, campos, diseños y scripts existentes.
+Use **Copiar** cuando un subtipo nuevo deba partir de uno existente, por ejemplo una segunda variante de proveedor con pequeñas diferencias.
 
-<figure><img src="../../../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
+1. En la fila del subtipo, abra **Acciones** y seleccione **Copiar**.
+2. En el diálogo **Clone Sub Document Type**, mantenga el nombre sugerido (termina en `_copy`) o introduzca uno más claro.
+3. Seleccione **Guardar** para crear la copia, o **Cancelar** para salir sin crearla.
 
-## Eliminar un subtipo:
+<figure><img src="../../../../.gitbook/assets/image (78).png" alt="Diálogo Clone Sub Document Type que duplica un subtipo como copia con los botones Cancelar y Guardar"><figcaption></figcaption></figure>
 
-* Navega hasta la configuración de gestión de subtipos y selecciona el subtipo que quieres eliminar.
-* Haz clic en el icono de la papelera situado a la derecha del menú de acciones.
-* Confirma la acción de eliminación aceptando un mensaje de confirmación si se te solicita.
-* Ten en cuenta que eliminar un subtipo puede eliminar de forma irreversible todos los documentos y datos asociados a él. Asegúrate de tomar todas las precauciones de seguridad necesarias y comprueba que el subtipo ya no sea necesario antes de eliminarlo.
+La copia parte de los campos, los ajustes de campo y los diseños del original. Los scripts **no** se copian; vuelva a asignarlos a la copia en **Scripts**. El título de la copia es inicialmente igual a su nombre, así que cámbielo en **Editar** si desea otro nombre visible. Los cambios en la copia no modifican el original.
 
-El uso correcto de estas acciones te permite agilizar la gestión de los subtipos. Copiar te permite aprovechar configuraciones existentes para nuevos subtipos, mientras que eliminar permite una limpieza eficiente de los subtipos que ya no se necesitan. No obstante, es importante tener cuidado al eliminar para evitar la pérdida de datos.\
-\
+## Eliminar un subtipo
 
+1. En la fila del subtipo, abra **Acciones** y seleccione **Eliminar**.
+2. Confirme el mensaje **Are you sure?** con **Delete**.
+
+{% hint style="warning" %}
+Al eliminar solo se quita el propio subtipo; el tipo de documento superior y sus documentos no se eliminan. Elimine un subtipo únicamente cuando ya no se necesite y compruebe antes si todavía lo utilizan documentos o proveedores. La interfaz no ofrece deshacer; si solo desea probar algo, use **Copiar** y trabaje sobre la copia.
+{% endhint %}

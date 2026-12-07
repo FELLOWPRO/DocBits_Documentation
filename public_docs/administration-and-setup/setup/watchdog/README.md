@@ -18,7 +18,7 @@
 
 ### 1. Descargue WatchDog
 
-Descargue `WatchDog.exe` desde **Ajustes → Procesamiento de documentos → WatchDog → General** en la aplicación DocBits.
+Descargue `WatchDog.exe` desde **Ajustes → Sistema y administración → Watchdog → General** en la aplicación DocBits.
 
 ### 2. Configure con la clave de API
 
@@ -41,7 +41,7 @@ WatchDog.exe start
 
 Todas las configuraciones de importación y exportación se crean directamente en la **aplicación DocBits**:
 
-**Ajustes → Procesamiento de documentos → WatchDog → Configuraciones**
+**Ajustes → Sistema y administración → Watchdog → Configuraciones**
 
 * **Configuraciones de importación** — definen las carpetas vigiladas y los tipos de documento
 * **Configuraciones de exportación** — definen los destinos de exportación, las plantillas XSLT y los métodos de exportación

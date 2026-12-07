@@ -1,35 +1,17 @@
 # Solución de problemas
 
-Estos consejos y pasos adicionales de solución de problemas le ayudan a resolver los retrasos en la entrega de notificaciones:
+Si un correo electrónico esperado no llega, repase la siguiente tabla. Compruebe primero la regla, después el documento y por último el destinatario.
 
-## Notificaciones retrasadas:
+| Síntoma | Causa probable | Qué hacer |
+| --- | --- | --- |
+| No llega ningún correo electrónico | La regla no está activa. | En **Ajustes → Comunicación y notificaciones → Notificación de correo electrónico**, abra el menú **Acciones** de la regla y seleccione **Activar**. |
+| No llega correo para un documento | El documento nunca alcanzó el estado de la regla, o su tipo difiere del tipo de la regla. | Compare el estado y el tipo del documento con la regla. |
+| El correo llega más tarde de lo esperado | Aún no ha transcurrido la demora de la regla. La demora mínima es de cinco minutos. | Compruebe **Unidad de tiempo** y **Demora** de la regla. |
+| No llega correo aunque la demora ha transcurrido | El estado del documento cambió antes de que terminara la demora. El correo solo se envía si el estado no ha cambiado tras la demora. | Abra los **Registros** de la regla para ver qué notificaciones se desencadenaron. |
+| No se puede seleccionar la plantilla en la regla | No existe ninguna plantilla de correo electrónico para el tipo de documento. | Cree una plantilla para el tipo de documento en **Ajustes → Comunicación y notificaciones → Plantillas de correo electrónico** y vuelva a la regla. Consulte [Plantillas de correo electrónico](../e-mail-templates.md). |
+| El destinatario no recibe el correo | **Enviar correo electrónico al usuario/grupo asignado** está activado, pero nadie está asignado al documento, o la dirección de correo fija es incorrecta. | Compruebe la asignación del documento o la **Dirección de correo electrónico** de la regla. Pida también al destinatario que revise la carpeta de spam. |
+| Demasiados correos electrónicos | **Repetir** está activado con una demora corta. | Cambie a **No repetir** o alargue la demora. |
 
-* **Compruebe los retrasos de la red**:&#x20;
-* Asegúrese de que la red por la que se envían las notificaciones no esté congestionada ni interrumpida. Los problemas de red, como la pérdida de paquetes o los retrasos, pueden afectar a la entrega del correo electrónico.
+## Comprobar los registros
 
-
-
-* **Supervisión de la cola de correo electrónico:**&#x20;
-* Compruebe la cola del servidor de correo electrónico para determinar si las notificaciones se están poniendo en cola y enviando correctamente. Un gran número de correos electrónicos en la cola puede indicar problemas con el servidor de correo electrónico.
-
-
-
-* **Verificación de la configuración SMTP:**
-* &#x20;Verifique que la configuración SMTP sea correcta y que el servidor de correo electrónico esté configurado adecuadamente para enviar correos electrónicos salientes. Compruebe la configuración de autenticación y la dirección del servidor para asegurarse de que sean correctas.
-
-
-
-* **Compruebe los firewalls y la configuración de seguridad:**&#x20;
-* Compruebe la configuración del firewall y otros ajustes de seguridad para asegurarse de que el servidor de correo electrónico esté configurado correctamente para enviar correo saliente y de que no haya ningún puerto utilizado para el correo electrónico bloqueado. El envío es necesario.
-
-
-
-* **Comprobación de la utilización del servidor:**&#x20;
-* Compruebe la utilización del servidor que aloja el sistema de gestión de documentos para asegurarse de que no haya cuellos de botella en los recursos que puedan afectar a la entrega de las notificaciones.
-
-
-
-Al realizar estas comprobaciones adicionales, puede identificar las posibles causas de las notificaciones retrasadas y tomar las medidas oportunas para optimizar la entrega de notificaciones y garantizar que los usuarios estén informados a tiempo.
-
-\
-
+Abra el menú **Acciones** de la regla y seleccione **Registros**. El registro muestra el nombre del documento, la hora del desencadenante, el destinatario y el estado de cada notificación. Si el documento no aparece en el registro, la regla no se desencadenó para él. Si aparece, el correo electrónico se desencadenó y el siguiente paso es comprobar la dirección del destinatario y la carpeta de spam.

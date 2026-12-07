@@ -11,7 +11,7 @@ Como cada integración puede tener su propia clave, puede desactivar una sin mol
 
 ## Abrir la gestión de claves API
 
-Vaya a **Ajustes** y seleccione **Integración y SSO** bajo **Sistema y Administración**.
+Vaya a **Ajustes → Sistema y administración → Integración y SSO**.
 
 
 <figure><img src="../../../../.gitbook/assets/prior-t020-es.png" alt="Acceso a la administración de claves API."><figcaption><p>Acceso a la administración de claves API.</p></figcaption></figure>
@@ -31,12 +31,12 @@ La sección **Clave API** de la parte superior de la página lista todas las cla
 
 | Columna | Qué le indica |
 | --- | --- |
-| **Llave** | Los primeros caracteres de la clave, seguidos de `****`. El resto no se vuelve a mostrar nunca después de crearla — consulte [Crear una clave API](#crear-una-clave-api). |
+| **Llave** | Los primeros caracteres de la clave, seguidos de `****`. El icono de copiar situado junto a ella copia este prefijo visible, no la clave completa. El resto no se vuelve a mostrar nunca después de crearla — consulte [Crear una clave API](#crear-una-clave-api). |
 | **Nombre** | El nombre que le dio a la clave, con su descripción debajo. |
 | **Caduca** | La fecha en la que la clave deja de funcionar, o **Nunca** si no puso ninguna. |
 | **Último uso** | Cuándo llegó por última vez una petición con esta clave. **Nunca usado** significa que ningún sistema la ha usado todavía — útil para detectar claves que puede quitar sin riesgo. |
 | **Estado** | **Activo** significa que la clave funciona. Una clave revocada queda desactivada de forma permanente. |
-| **Acciones** | El menú de tres puntos, donde puede revocar la clave. |
+| **Acciones** | El menú de tres puntos: **Editar** cambia el nombre y la descripción, **Revocar** desactiva la clave de forma permanente y **Eliminar** quita una clave que ya ha sido revocada. |
 
 Si tiene más claves de las que caben en una página, use los controles de paginación del final de la lista.
 
@@ -59,9 +59,7 @@ Si tiene más claves de las que caben en una página, use los controles de pagin
 | **Descripción** | Opcional. Espacio para una nota sobre para qué sirve la clave o quién la configuró. |
 | **Vencimiento** | Elija una fecha de caducidad o déjelo en **Nunca caduca**. Una fecha de caducidad es la opción más segura: la clave se retira sola si alguna vez se olvida la integración. |
 
-3. Haga clic en **Crear**. DocBits le muestra la clave nueva:
-
-
+3. Haga clic en **Crear**. DocBits le muestra la clave nueva una sola vez, en un diálogo con un icono de copiar.
 4. Copie la clave con el icono de copiar y péguela directamente en el sistema que la va a usar, o en su gestor de contraseñas.
 5. Marque **He copiado y guardado esta clave** y haga clic en **Done**.
 
@@ -74,4 +72,8 @@ Trate la clave como una contraseña. Cualquiera que la tenga puede actuar sobre 
 Consulte [Almacenamiento seguro de credenciales](../../../../security/secure-storage-of-credentials.md).
 
 
-La clave API completa solo se muestra una vez tras crearla. Cópiela en el almacenamiento seguro aprobado y confirme que la ha guardado antes de cerrar el diálogo. La lista no vuelve a revelar el secreto completo.
+## Revocar o eliminar una clave
+
+* **Revoque** una clave en cuanto quede expuesta o la integración se retire. DocBits pide confirmación y advierte de que *esta acción no se puede deshacer*; la clave deja de funcionar de inmediato.
+* **Eliminar** solo está disponible para claves que ya han sido revocadas. Quita la clave de la lista de forma permanente y no se puede deshacer.
+* Tras revocar una clave, cree una nueva y actualice la integración que la usaba. Use una clave por sistema y sustituya las claves con regularidad creando primero la clave nueva y revocando después la antigua.

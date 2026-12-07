@@ -1,6 +1,6 @@
-# Orientación en el Nuevo Diseño
+# Orientación en DocBits
 
-Esta página es una orientación rápida al diseño actual de DocBits — dónde encontrar las cosas, cómo funciona la navegación y cómo aprovechar las nuevas ayudas. Úsela como referencia si una pantalla se ve distinta a como la recuerda o si no localiza una opción al instante.
+Esta página es una orientación rápida a la navegación de DocBits: cómo funciona la barra lateral, dónde está cada tipo de ajuste y cómo saltar de una pantalla a su documentación. Úsela si no localiza una opción al instante. La lista completa de páginas de Ajustes está en la página [Ajustes](README.md).
 
 ## La barra lateral
 
@@ -13,35 +13,30 @@ Para el paseo completo por reordenar, ocultar y fijar, consulte [Barra Lateral P
 
 ## Dónde están ahora las configuraciones
 
-El menú Configuración está agrupado por intención y no por modelo de datos. Si recuerda una opción pero no la encuentra, pruebe el grupo correspondiente a continuación:
+El menú Ajustes tiene cinco grupos: Organización y acceso, Procesamiento de documentos, Comunicación y notificaciones, Sistema y administración y Configuración del proveedor. Si recuerda una opción pero no la encuentra, pruebe la entrada correspondiente a continuación:
 
-| Si busca… | Abra Settings → |
+| Si busca… | Abra Ajustes → |
 |---|---|
-| Nombre de la empresa, logotipo, zona horaria, color de la aplicación | Empresa y Usuarios → Company Information |
-| Usuarios, grupos, permisos | Empresa y Usuarios → Groups, Users and Permissions |
-| Claves de API, conexiones ERP, configuraciones de exportación | Integración |
-| Tipos de documento, campos, scripts, EDI, entrenamiento de modelos | Tipos de Documento |
-| Configuración OCR, árboles de decisión, listas de valores, gestor de reglas | Procesamiento de Documentos |
-| Auditoría de acceso, analítica, índice de texto completo, registro de eventos | Registros y Búsqueda |
-| Portal de proveedores, Watchdog | Configuración |
-
-Dentro de cada grupo, las páginas más usadas están situadas arriba.
-
-## Páginas de configuración largas — navegación por anclas
-
-Las páginas de configuración con muchas secciones (como la descripción general de la configuración o la configuración de un Tipo de Documento) muestran una lista de enlaces de ancla en la cabecera. Haga clic en un ancla para saltar a esa sección. La URL se actualiza al desplazarse, por lo que el enlace a una sección concreta se puede compartir o guardar como marcador.
+| Nombre de la empresa, dirección e identificadores legales | Organización y acceso → Información de la empresa |
+| Color de la aplicación y tema | Organización y acceso → Apariencia |
+| Usuarios, suborganizaciones, grupos, permisos | Organización y acceso → Usuarios, Suborganizaciones, Grupos y Permisos |
+| Tipos de documento, campos, scripts, entrenamiento de modelos | Procesamiento de documentos → Tipos de documento |
+| Documentos electrónicos (EDI) | Procesamiento de documentos → Documentos electrónicos |
+| Configuración OCR, árboles de decisión | Procesamiento de documentos → Configuración OCR, Árboles de decisión |
+| Listas de valores, gestor de reglas | Procesamiento de documentos → Datos maestros de consulta → Listas de valores, Gestión de reglas |
+| Configuraciones de exportación | Procesamiento de documentos → Exportación |
+| Claves de API, inicio de sesión único | Sistema y administración → Integración y SSO |
+| Integraciones de terceros (ERP), Watchdog | Sistema y administración → Integraciones de terceros, Watchdog |
+| Auditoría de acceso y registro de eventos | Sistema y administración → Activity & Audit |
+| Portal de proveedores | Configuración del proveedor |
 
 ## Encontrar documentación mientras trabaja — iconos de ayuda
 
-La mayoría de las páginas de configuración, diálogos y pantallas de herramientas ahora muestran un pequeño icono **?** en la cabecera.
+Muchas páginas de configuración, diálogos y pantallas de herramientas muestran un pequeño icono **?** en la cabecera.
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-es.png" alt="Icono de ayuda en la cabecera de una página"><figcaption><p>El icono de ayuda abre la página de documentación correspondiente en una pestaña nueva.</p></figcaption></figure>
 
 Al hacer clic se abre la página correspondiente en `docs.docbits.com` en una pestaña nueva — sin necesidad de buscar la página correcta en la documentación. El icono respeta el idioma de la interfaz y abre la documentación traducida cuando existe; de lo contrario, recurre al inglés.
-
-## Iniciar sesión
-
-La pantalla de inicio de sesión, el restablecimiento de contraseña y los puntos de entrada SSO (Microsoft 365, Google, Infor OS) comparten el mismo diseño que el resto de DocBits. Los errores aparecen directamente bajo el campo que los provocó; los enlaces de restablecimiento y ayuda están en la parte inferior del formulario. El flujo es el mismo que antes — solo cambió el aspecto.
 
 ## Si algo parece faltar
 

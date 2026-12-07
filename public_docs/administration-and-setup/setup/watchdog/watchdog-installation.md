@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Descargue `WatchDog.exe` desde la aplicación DocBits:
 
-**Ajustes → Procesamiento de documentos → WatchDog → General**
+**Ajustes → Sistema y administración → Watchdog → General**
 
 Coloque el archivo `WatchDog.exe` descargado en `C:\WatchDog\`.
 
@@ -59,7 +59,7 @@ WatchDog.exe start
 
 ### 6. Cree configuraciones en DocBits
 
-Vaya a **Ajustes → Procesamiento de documentos → WatchDog → Configuraciones** en DocBits:
+Vaya a **Ajustes → Sistema y administración → Watchdog → Configuraciones** en DocBits:
 
 * Haga clic en **Nueva configuración de importación** para configurar las carpetas vigiladas
 * Haga clic en **Nueva configuración de exportación** para configurar los destinos de exportación
@@ -78,7 +78,7 @@ Vaya a **Ajustes → Procesamiento de documentos → WatchDog → Configuracione
 
 Después de la instalación, compruebe el estado de WatchDog en DocBits:
 
-**Ajustes → Procesamiento de documentos → WatchDog → General**
+**Ajustes → Sistema y administración → Watchdog → General**
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-es.png" alt="Vista General de WatchDog con las cuatro pestañas actuales y el estado Desconectado del entorno de prueba. Los comandos con la clave de API y la ruta de instalación están ocultos. Esta imagen no acredita una instalación ni una conexión correcta."><figcaption><p>Vista General de WatchDog con las cuatro pestañas actuales y el estado Desconectado del entorno de prueba. Los comandos con la clave de API y la ruta de instalación están ocultos. Esta imagen no acredita una instalación ni una conexión correcta.</p></figcaption></figure>
 

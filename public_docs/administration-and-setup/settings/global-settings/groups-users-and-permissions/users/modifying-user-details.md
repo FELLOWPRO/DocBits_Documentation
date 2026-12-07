@@ -1,47 +1,44 @@
-# Modificando Detalles del Usuario
+# Modificar los detalles del usuario
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-es.png" alt="Administración de usuarios con los datos personales ocultos."><figcaption><p>Administración de usuarios con los datos personales ocultos.</p></figcaption></figure>
+Utilice esta página para cambiar los datos o los derechos de un usuario, desactivar una cuenta cuando alguien se va o eliminar un usuario de forma definitiva. Necesita derechos de administrador. Abra **Ajustes → Organización y acceso → Usuarios**.
 
-* **Iniciando sesión como administrador:** Inicie sesión con sus privilegios de administrador.
-* **Accediendo a la gestión de usuarios:** Navegue a la configuración de usuarios, donde puede editar usuarios existentes.
-* **Seleccionando usuarios:** Encuentre y seleccione al usuario cuyos detalles desea cambiar. Esto se puede hacer haciendo clic en el nombre de usuario o en un botón de edición junto al usuario.
+<figure><img src="../../../../../.gitbook/assets/prior-u001-es.png" alt="Lista de usuarios en Ajustes con las columnas Nombre, Correo electrónico, Última conexión, Admin, System Admin y Activo"><figcaption><p>Ajustes → Organización y acceso → Usuarios. Haga clic en una fila para abrir el usuario o use el menú Acciones de la fila.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/user_selection_list.png" alt="Lista de selección de usuarios"><figcaption></figcaption></figure>
+## Editar un usuario
 
-*   **Editando detalles del usuario:** Aparecerá un formulario que contiene los detalles actuales del usuario. Edite los campos requeridos de acuerdo con los cambios que desea realizar. Los detalles típicos a editar incluyen:
+1. Abra **Ajustes → Organización y acceso → Usuarios**.
+2. Busque al usuario (si la lista es larga, use la barra **Buscar**, que busca en el nombre y en la dirección de correo electrónico) y elija **Editar** en el menú de fila, o haga clic en la fila y use **Editar** en la página de detalle.
+3. Cambie los campos en el diálogo **Editar usuario**:
 
-    * Nombre y apellido
-    * Dirección de correo electrónico
-    * Rol de usuario o nivel de permiso
+   | Campo | Qué hace |
+   |---|---|
+   | **Nombre**, **Apellido** | El nombre del usuario tal como se muestra en DocBits. El apellido es obligatorio. |
+   | **Correo electrónico** | Solo lectura. La dirección de correo electrónico no se puede cambiar. |
+   | **Contraseña** y **Confirmar contraseña** | Opcionales. Rellénelas solo si desea establecer una nueva contraseña para el usuario. La contraseña necesita al menos 8 caracteres con una letra minúscula, una mayúscula, un dígito y un carácter especial; el diálogo muestra qué reglas se cumplen y avisa si las dos entradas no coinciden. Una nueva contraseña establecida aquí cierra las sesiones actuales del usuario. |
+   | **Cuenta activa** | Desactívela para impedir que el usuario inicie sesión sin eliminar la cuenta. |
+   | **Admin** | Concede derechos de administrador: acceso a todos los ajustes y a la gestión de usuarios. Al marcar **System Admin** se establece automáticamente. |
+   | **System Admin** | La única cuenta que DocBits utiliza para acciones automáticas. Si la organización ya tiene una, DocBits rechaza una segunda. No puede cambiarlo para su propia cuenta. Consulte [Privilegios de administrador](admin-privileges.md#administrador-y-administrador-del-sistema). |
 
+   <figure><img src="../../../../../.gitbook/assets/prior-u002-es.png" alt="Diálogo Editar usuario con nombre, correo electrónico, contraseña, Cuenta activa y campos de rol"><figcaption><p>El diálogo Editar usuario.</p></figcaption></figure>
 
-    <figure><img src="../../../../../.gitbook/assets/prior-u002-es.png" alt="Formulario para editar un usuario; los valores están ocultos."><figcaption><p>Formulario para editar un usuario; los valores están ocultos.</p></figcaption></figure>
-* **Guardando Cambios:** Revise cualquier cambio que haya realizado y haga clic en Save para guardar los nuevos detalles del usuario.
+4. Haga clic en **Guardar**.
 
-<figure><img src="../../../../../.gitbook/assets/user_save_changes_button.png" alt="Botón para guardar los cambios del usuario"><figcaption></figcaption></figure>
+Un cambio de rol afecta a lo que el usuario puede hacer en Ajustes. Si concede o retira derechos de **Admin**, compruebe después que el usuario puede seguir haciendo su trabajo. Qué documentos ve el usuario se controla por separado con [Grupos y permisos](../groups-and-permissions/README.md).
 
-* **Revise el impacto de los cambios de rol:** Si cambió el rol del usuario, revise el impacto de ese cambio en los niveles de acceso de seguridad. Asegúrese de que, después del cambio de rol, el usuario tenga los permisos necesarios para continuar realizando sus funciones.
-* **Enviar notificación (opcional):** Puede enviar una notificación al usuario para informarle sobre los cambios realizados.
+## La página de detalle del usuario
 
-Después de completar estos pasos, los detalles del usuario se actualizan correctamente y el usuario tiene la nueva información y los permisos de acuerdo con los cambios realizados.
+Haga clic en una fila para abrir la página de detalle. Muestra el nombre, una insignia **Activo** o **Inactivo**, la dirección de correo electrónico y el último inicio de sesión, y ofrece los botones **Reenviar correo electrónico para establecer la contraseña**, **Editar** y **Eliminar usuario**. Debajo, unas tarjetas muestran la información de la cuenta (fecha de creación, empresa, rol, si el usuario es Admin o System Admin), los grupos y suborganizaciones a los que pertenece el usuario y la actividad reciente (último inicio de sesión, quién editó la cuenta por última vez, historial de inicios de sesión).
 
+**Reenviar correo electrónico para establecer la contraseña** envía un nuevo enlace tras una confirmación. El enlace es válido durante 24 horas; un enlace anterior sigue siendo válido. DocBits permite un correo por usuario y minuto y no lo envía para cuentas desactivadas.
 
-## Eliminando Usuarios:
+## Desactivar un usuario en lugar de eliminarlo
 
-* **Seleccionando Usuarios:** Encuentre y seleccione al usuario cuyo acceso desea eliminar. Esto se puede hacer haciendo clic en el nombre del usuario o en un botón de edición junto al usuario.
+Cuando alguien deja la empresa o está ausente durante un tiempo prolongado, desactive **Cuenta activa**. El usuario ya no puede iniciar sesión y la cuenta permanece en la lista (se muestra con la casilla **Activo** desmarcada), de modo que puede volver a activarla más adelante. Las pertenencias a suborganizaciones se conservan. Prefiera esta opción a eliminar.
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_selection.png" alt="Selección del usuario a eliminar"><figcaption></figcaption></figure>
+## Eliminar un usuario
 
-* **Eliminando Acceso:** Haga clic en "delete" para eliminar al usuario.
+La eliminación es permanente y quita al usuario de su organización y de todas sus suborganizaciones. No puede eliminar su propia cuenta. DocBits le avisa: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
-<figure><img src="../../../../../.gitbook/assets/user_delete_button.png" alt="Botón para eliminar usuario"><figcaption></figcaption></figure>
-
-* **Confirmación:** Se le pide que confirme la eliminación del usuario.
-
-<figure><img src="../../../../../.gitbook/assets/user_delete_confirmation_dialog.png" alt="Cuadro de diálogo de confirmación de eliminación de usuario"><figcaption></figcaption></figure>
-
-* **Notificación Opcional:** Puede enviar opcionalmente una notificación al usuario para informarle sobre la eliminación de su acceso.
-* **Revisar Tareas y Documentos:** Antes de eliminar al usuario, revise qué tareas o documentos están asignados al usuario. Mueva o transfiera la responsabilidad de esas tareas o documentos a otro usuario para asegurarse de que nada se pierda o quede sin terminar.
-* **Guardar Cambios:** Confirme la eliminación del usuario y guarde los cambios.
-
-Siguiendo estos pasos, puede asegurarse de que el acceso del usuario se elimine de manera segura mientras gestiona adecuadamente todas las tareas y documentos relevantes.
+1. Antes de eliminar, compruebe qué tareas o documentos están asignados al usuario y transfiéralos a un compañero, para que no quede nada sin terminar.
+2. Elija **Eliminar** en el menú de fila del usuario (o **Eliminar usuario** en la página de detalle).
+3. Confirme con **Eliminar usuario**.

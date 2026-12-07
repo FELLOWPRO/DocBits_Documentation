@@ -1,6 +1,6 @@
 # Configuración de WatchDog
 
-Abra **Ajustes → Procesamiento de documentos → WatchDog**. La interfaz actual tiene cuatro pestañas: **General**, **Configuraciones**, **Registros** y **Plantillas XSLT**. El estado del servicio está en General y las exportaciones se gestionan desde Configuraciones.
+Abra **Ajustes → Sistema y administración → Watchdog**. La interfaz actual tiene cuatro pestañas: **General**, **Configuraciones**, **Registros** y **Plantillas XSLT**. El estado del servicio está en General y las exportaciones se gestionan desde Configuraciones.
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-es.svg" alt="Configuración de WatchDog: funciones de las cuatro pestañas."><figcaption><p>Configuración de WatchDog: funciones de las cuatro pestañas.</p></figcaption></figure>
 

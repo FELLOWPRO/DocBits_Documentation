@@ -1,46 +1,33 @@
-# Análisis de inicios de sesión
+# Inicios de sesión (Activity & Audit)
 
-## Tutorial en vídeo: Empresa, suscripción y auditoría
+La pestaña **Sign-ins** muestra a los administradores cuándo iniciaron sesión las personas en DocBits, cómo lo hicieron y qué intentos fallaron. Sustituye a la antigua página Análisis de inicios de sesión; la dirección anterior `/settings/login-analytics` abre esta pestaña.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/es.mp4" %}
-Información de la empresa, plan de suscripción y registros de auditoría en DocBits
-{% endembed %}
+> **Acceso:** Abra **Ajustes → Sistema y administración → Activity & Audit** con una cuenta de administrador y elija la pestaña **Sign-ins**. Para el último inicio de sesión de un solo usuario basta con la página [Usuarios](README.md).
 
-El vídeo muestra la información y las preferencias de la empresa, el plan de suscripción, la actividad de inicio de sesión y los registros de auditoría.
+## Buscar inicios de sesión
 
-**Análisis de inicios de sesión** ofrece a los administradores una vista de solo lectura, a nivel de toda la organización, sobre *cuándo* y *con qué frecuencia* las personas inician sesión en DocBits. Responde a preguntas como «¿están aumentando los inicios de sesión?», «¿cuántos usuarios distintos estuvieron activos este mes?» y «¿cuándo se producen los picos de uso?», sin exponer las credenciales ni los datos personales de ningún usuario concreto.
+| Control | Qué hace |
+|---|---|
+| **Search** | Encuentra los inicios de sesión de una persona. Introduzca al menos dos caracteres. |
+| **Period** | Limita la lista a los últimos 7, 30 o 90 días (por defecto: 30). Los periodos más largos solo se ofrecen si el entorno conserva tanto historial. |
+| **Result** | Muestra solo los inicios de sesión **Successful** o solo los **Failed**; sin selección se muestran ambos. |
+| **Refresh** | Vuelve a cargar la lista. |
 
-> **Acceso:** Abra **Ajustes → Organización y acceso → Usuarios** y haga clic en el botón **Análisis de inicios de sesión** en la esquina superior derecha (`/settings/login-analytics`).
+## Gráfico y resumen
 
-<figure><img src="../../../../../.gitbook/assets/prior-u003-es.png" alt="Resumen del análisis de inicios de sesión."><figcaption><p>Resumen del análisis de inicios de sesión.</p></figcaption></figure>
+Sobre la tabla, un gráfico muestra los inicios de sesión correctos y fallidos durante el periodo seleccionado, con una frase que resume el periodo (número de inicios de sesión y de personas distintas). Si existen intentos fallidos, la frase enlaza a ellos para que pueda filtrar la lista con un clic.
 
-## Rango de tiempo
+## Tabla
 
-Elija el periodo que desea analizar con el selector de la esquina superior derecha: **7D**, **30D**, **90D**, **180D**, **Año** o **A medida** para un rango de fechas libre. Todo lo que hay en la página —el gráfico y las tarjetas de resumen— se recalcula para el periodo que elija.
+| Columna | Significado |
+|---|---|
+| **User** | La persona que inició sesión. |
+| **When** | Fecha y hora del intento. |
+| **Method** | Cómo inició sesión la persona: contraseña, SAML, Microsoft, Google u otro. |
+| **Result** | **Successful** o **Failed**. Los intentos fallidos repetidos seguidos se muestran como una sola entrada con su número. |
+| **Reason** | En los intentos fallidos, el motivo, por ejemplo una contraseña incorrecta. |
+| **Browser · Device** | El navegador y el tipo de dispositivo (ordenador, tableta o móvil). |
 
-El aviso de **Información de datos** vuelve a indicar la ventana exacta que se está viendo (por ejemplo, *Showing data from 19.05.2026 to 18.06.2026*), de modo que siempre queda claro qué fechas abarcan las cifras.
+User, When, Method y Result se pueden ordenar haciendo clic en el encabezado. La tabla muestra 10, 25 o 50 entradas por página.
 
-## Gráfico de actividad de inicios de sesión
-
-El gráfico representa dos series a lo largo del periodo seleccionado:
-
-| Serie | Significado |
-|--------|-------------|
-| **Total de inicios de sesión** | El número de inicios de sesión por día, incluidos los inicios de sesión repetidos de la misma persona. |
-| **Usuarios únicos** | Cuántos usuarios *distintos* iniciaron sesión ese día. |
-
-Pase el cursor sobre cualquier punto para leer el valor exacto de ese día. Los picos muestran sus días de mayor actividad; una línea plana de **Usuarios únicos** bajo una línea irregular de **Total de inicios de sesión** significa que unas pocas personas iniciaron sesión muchas veces.
-
-## Tarjetas de resumen
-
-Debajo del gráfico, tres tarjetas resumen todo el periodo seleccionado:
-
-| Tarjeta | Significado |
-|------|-------------|
-| **Total de inicios de sesión** | Todos los inicios de sesión a lo largo del periodo. |
-| **Usuarios únicos** | Usuarios distintos que iniciaron sesión al menos una vez. |
-| **Promedio/día** | Número medio de inicios de sesión por día durante el periodo. |
-
-## Privacidad
-
-El Análisis de inicios de sesión informa únicamente de cifras **agregadas**: recuentos y tendencias de la organización en su conjunto. No enumera usuarios individuales, direcciones de correo electrónico ni direcciones IP. Para ver o editar la cuenta de una persona concreta, utilice en su lugar la página de [Usuarios](README.md).
+Las cuentas y sus derechos se cambian en la página [Usuarios](README.md). Para saber quién creó, cambió o eliminó recursos, consulte [Access Audit](../../../log-settings/access-audit.md).

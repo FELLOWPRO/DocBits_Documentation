@@ -4,30 +4,22 @@
 DocBits Tutorial de tareas y notificaciones: asignar trabajo, realizar un seguimiento del estado y gestionar tareas de flujo de trabajo
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Docbits Email Notifications Header"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/docbits_email_notifications_header.png" alt="Docbits Email Notifications Header"><figcaption><p>La página Notificación de correo electrónico muestra todas las reglas de notificación de la organización.</p></figcaption></figure>
 
-Configurar las notificaciones por correo electrónico es fundamental. Las notificaciones por correo electrónico en DocBits se pueden configurar para notificar a los usuarios sobre diversos eventos relacionados con documentos, como: finalización del procesamiento, errores de importación o exportación o solicitudes de intervención del usuario. Esta herramienta es esencial para mantener una comunicación efectiva y una continuidad operativa en entornos de procesamiento de documentos. Aquí hay algunas razones por las que esto es importante:
+Las notificaciones por correo electrónico avisan a las personas de que un documento ha alcanzado un determinado estado y permanece en él, por ejemplo cuando un documento está listo para validación y nadie se ha hecho cargo de él. Cada notificación es una **regla** que conecta un tipo de documento y un estado de documento con una plantilla de correo electrónico y un destinatario.
 
-**Comunicación en tiempo real:**
+La página se encuentra en **Ajustes → Comunicación y notificaciones → Notificación de correo electrónico**.
 
-* Las alertas por correo electrónico permiten a los usuarios recibir notificaciones inmediatas sobre eventos importantes o cambios en su sistema de gestión de documentos. Esto garantiza que todas las partes relevantes sean informadas inmediatamente sobre las actualizaciones importantes.
+## Cómo funciona
 
-**Transparencia y trazabilidad:**
+1. Cree una [plantilla de correo electrónico](../e-mail-templates.md) para el tipo de documento. La plantilla aporta el asunto y el mensaje.
+2. [Configure una regla de notificación](configuring-notifications.md): elija el tipo de documento, la plantilla, el estado, la demora y el destinatario.
+3. [Gestione la regla](managing-notifications.md): actívela, edítela, desactívela, elimínela o abra sus registros.
 
-* Al configurar notificaciones por correo electrónico, los usuarios pueden rastrear y monitorear el estado de los eventos de procesamiento de documentos. Esto mejora la transparencia y la trazabilidad en el sistema de gestión documental.
+El correo electrónico se envía una vez transcurrida la demora seleccionada si el estado del documento no ha cambiado entretanto. La demora mínima es de cinco minutos.
 
-**Timely reactions:**
+## En esta sección
 
-* La notificación automática de eventos como publicaciones, comentarios o aprobaciones de documentos permite a los usuarios responder rápidamente a solicitudes o actualizaciones. Esto ayuda a aumentar la eficiencia y la productividad.
-
-**Automatización de flujos de trabajo:**
-
-* Las notificaciones por correo electrónico se pueden integrar en los flujos de trabajo para enviar automáticamente notificaciones a los usuarios relevantes cuando se realizan determinadas acciones. Esto permite una automatización perfecta de los procesos comerciales.
-
-**Recordatorios y plazos:**
-
-* La configuración de notificación por correo electrónico se puede utilizar para recordar a los usuarios los próximos plazos o las tareas pendientes. Esto ayuda a garantizar que las tareas importantes se completen a tiempo.
-
-En general, la configuración de notificaciones por correo electrónico desempeña un papel importante a la hora de mejorar la comunicación, aumentar la eficiencia y garantizar que los eventos de procesamiento de documentos se gestionen de manera oportuna y eficaz. Al automatizar las notificaciones, las organizaciones pueden garantizar que no se pierda información importante y que todas las partes relevantes se mantengan siempre actualizadas.
-
-Esta configuración es fundamental para garantizar que las partes interesadas se mantengan informadas sobre el estado del procesamiento de documentos importantes, lo que ayuda a tomar decisiones rápidas y a una gestión eficiente de los flujos de trabajo de documentos.
+* [Configurar notificaciones](configuring-notifications.md): los campos de una regla, con consejos para crear buenas reglas.
+* [Gestión de notificaciones](managing-notifications.md): un ejemplo y cómo editar, activar y comprobar reglas.
+* [Solución de problemas](troubleshooting.md): qué comprobar si un correo electrónico no llega.

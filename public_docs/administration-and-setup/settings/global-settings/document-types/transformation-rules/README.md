@@ -8,8 +8,8 @@ Una trasformazione modifica dati esistenti; non esegue di nuovo l'OCR. Legge un 
 
 **Esempio:** Una cella di tabella di dati contiene `STK`. Una mappatura dei valori valida per il fornitore scrive `PCE`. Il successivo PO matching usa quindi il codice unità normalizzato. Verificare anche un valore già normalizzato e un valore a cui la regola non deve applicarsi.
 
-1. **Attivazione:** Durante l'elaborazione, le regole possono essere eseguite dopo l'estrazione. Nelle versioni più recenti, **Run after lookup population (before PO match)** aggiunge una passata dopo il lookup. Le regole run-once che usano questa opzione vengono trattenute durante la passata successiva all'estrazione. Anche il salvataggio di dati di estrazione modificati può eseguire di nuovo le regole.
-2. **Ordine:** All'interno di una esecuzione, gli ambiti vengono elaborati in questo ordine: **Header field → Routing → Table rows → Table column**. All'interno di ciascun ambito, priorità e chiave determinano l'ordine.
+1. **Attivazione:** Le regole vengono eseguite dopo l'estrazione e di nuovo ogni volta che il documento viene salvato con dati di estrazione modificati. L'opzione **Also run after master data lookup** aggiunge un'ulteriore passata dopo il lookup dei dati anagrafici e prima dell'abbinamento PO.
+2. **Ordine:** All'interno di una esecuzione, gli ambiti vengono elaborati in questo ordine: regole **Header field** e **Field group** insieme (per priorità) → **Routing** → **Table rows** → **Table column**. All'interno di un ambito, priorità e chiave della regola determinano l'ordine. Vengono eseguite tutte le regole che corrispondono, una dopo l'altra; non esiste «vince la prima corrispondenza» (vedi [Quando più regole scrivono la stessa destinazione](#quando-piu-regole-scrivono-la-stessa-destinazione)).
 3. **Effetto:** Una regola di tabella di dati può modificare o rimuovere righe di articolo. Questo può cambiare il numero di righe e i prerequisiti per l'abbinamento degli ordini di acquisto. Sostituire righe già abbinate può rimuovere un'assegnazione esistente.
 4. **Controllo:** Confrontare input, anteprima e risultato salvato. Quando la registrazione dell'esecuzione è attiva, la traccia della condizione mostra perché una regola è stata applicata o saltata.
 
@@ -28,9 +28,10 @@ Una trasformazione modifica dati esistenti; non esegue di nuovo l'OCR. Legge un 
 * un **campo di intestazione** (numero di fattura, valuta, ID fiscale del fornitore …),
 * una **colonna** in ogni riga di una tabella di dati (unità, numero articolo, base del prezzo …),
 * le **righe** di una tabella di dati (svuotarle, aggiungere una riga),
+* un **gruppo di campi**: un campo all'interno di un gruppo ripetibile del layout, elaborato una volta per ogni copia del gruppo,
 * un **attributo del documento** — oggi la sotto-organizzazione a cui appartiene (**Routing**).
 
-Ogni regola **legge** un valore, lo invia attraverso una breve **pipeline** di passi e **riscrive** il risultato. L'esecuzione dipende dallo stadio configurato. Verificare la configurazione della regola e la traccia di esecuzione prima di affidarsi a un ordine rispetto a lookup, validazione o script. L'opzione dopo-lookup e il suo comportamento run-once sono spiegati più sotto.
+Ogni regola **legge** un valore, lo invia attraverso una breve **pipeline** di passi e **riscrive** il risultato. Le regole vengono eseguite prima dell'abbinamento degli ordini di acquisto; vedi [Quando vengono eseguite le regole](#quando-vengono-eseguite-le-regole) per le passate esatte. Se una regola deve essere eseguita in un ordine fisso rispetto a validazione o script, controlla prima il log di esecuzione.
 
 Le regole di trasformazione sostituiscono la maggior parte dei piccoli script che le organizzazioni scrivevano per "ritagliare sempre questo campo", "mappare i codici unità di questo fornitore", "aggiungere il prefisso che il nostro ERP si aspetta" o "ridurre le righe di questo fornitore a un'unica riga totale" — con un modulo, un'anteprima live e nessun codice.
 
@@ -51,11 +52,11 @@ Le regole di trasformazione sostituiscono la maggior parte dei piccoli script ch
 
 ## Attivare le regole di trasformazione
 
-Le regole di trasformazione vengono attivate **per tipo di documento** da un **amministratore dell'organizzazione**.
+Le regole di trasformazione vengono attivate **per tipo di documento** da un **amministratore dell'organizzazione**. L'interruttore è **disattivato per impostazione predefinita**: finché è disattivato per un tipo di documento, nessuna delle sue regole viene eseguita, anche se esistono regole.
 
-1. Andare in **Settings → Document Processing → Document Types**.
+1. Andare in **Impostazioni → Elaborazione documenti → Tipi di documento**.
 2. Fare clic sull'icona **settings** (ingranaggio) sulla scheda del tipo di documento.
-3. Aprire **Transformation Rules** e attivare l'interruttore. Fare clic su **Manage transformation rules** per aprire l'elenco.
+3. Aprire **Transformation Rules** e attivare l'interruttore (è disattivato finché non lo si attiva). Fare clic su **Manage transformation rules** per aprire l'elenco.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>L'interruttore Transformation Rules nelle impostazioni aggiuntive di un tipo di documento</p></figcaption></figure>
 
@@ -63,15 +64,41 @@ La scheda del tipo di documento mostra ora un collegamento **Transformation Rule
 
 ## L'elenco delle regole
 
-L'elenco mostra tutte le regole del tipo di documento nell'ordine in cui vengono eseguite, ciascuna con un riepilogo di una frase ("When invoice\_id is abcd, take invoice\_id, make it UPPERCASE, and save it back."), il suo ambito (**Header**, **Table**, **Column**, **Routing**), il numero di passi, la sua origine e se **Log execution** è attivo. Filtrare per ambito e per **Active / Inactive**, cercare e usare il menu **⋮** per duplicare o eliminare una regola.
+L'elenco mostra tutte le regole del tipo di documento, ordinate per **priorità** e poi per nome. Questo **non** è l'ordine in cui le regole vengono eseguite: quando un documento viene elaborato, prima viene l'ambito (vedi [Quando vengono eseguite le regole](#quando-vengono-eseguite-le-regole)); la priorità decide solo l'ordine all'interno di un ambito.
 
-Le regole provengono da tre origini, come per le Validation Rules: regole **System default** fornite con DocBits (fare clic su **Customize** per ottenere una copia modificabile), regole di sistema **Customized** (**Reset to Default** ripristina l'originale) e regole **Custom** create dall'utente.
+### Cosa mostra la scheda di una regola
+
+* **Numero di rango e maniglia di trascinamento** a sinistra (vedi [Modificare l'ordine](#modificare-lordine)).
+* Il **nome** della regola e il riepilogo di una frase di ciò che fa.
+* **Chip**: l'ambito (**Header**, **Table rows**, **Table column**, **Field group**, **Routing**), il numero di passi, **once per doc** (Run only once per document), **after lookup** (Also run after master data lookup), l'origine della regola (vedi sotto), **created via assistant/MCP** (la regola è stata creata dall'assistente delle impostazioni o tramite l'interfaccia MCP, non nel builder) e **Log execution** quando la registrazione è attiva.
+* Chi ha modificato la regola e quando.
+* Un interruttore **Active**. Disattivare una regola la conserva ma ne impedisce l'esecuzione. Attivare o disattivare una regola **System default** crea una tua copia di essa.
+* Un menu **⋮** con **Customize** (regole System default), **Duplicate**, **Reset to default** (regole di sistema personalizzate) e **Delete**.
+
+Sopra l'elenco puoi cercare, filtrare per ambito (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) e per **Active / Inactive**, e usare **Export**, **Import** e **New rule**.
+
+Le regole provengono da tre origini, come per le Validation Rules, mostrate in tre colori con una legenda: regole **System default** fornite con DocBits (usa **Customize** per ottenere una copia modificabile), regole di sistema **Customized** (**Reset to default** ripristina l'originale) e regole **Custom** create dall'utente.
+
+### Modificare l'ordine
+
+Trascina la scheda di una regola, tenendola per la maniglia, in una nuova posizione. DocBits salva il nuovo ordine come **priorità** delle regole (0, 1, 2 …); le regole con un numero più basso vengono eseguite prima all'interno del loro ambito. Vengono salvate solo le regole la cui posizione è cambiata. Il trascinamento è disponibile solo finché non è attiva alcuna ricerca o filtro. Se sposti una regola **System default**, DocBits crea prima una tua copia di essa.
+
+Usa l'ordine con criterio quando due regole scrivono la stessa destinazione (vedi sotto).
+
+### Esportare e importare le regole
+
+**Export** apre un selettore in cui scegli le regole da esportare; DocBits le scarica come un unico file JSON (`transformation_rules_<document type>_<date>.json`). **Import** accetta un file di questo tipo tramite trascinamento o selezione del file. Se esiste già una regola con la stessa chiave, scegli come gestire il conflitto:
+
+* **Skip**: mantieni la regola esistente e ignora quella importata.
+* **Rename**: importa la regola con una nuova chiave accanto a quella esistente.
+
+Al termine dell'importazione, un elenco dei risultati mostra per ogni regola se è stata **created**, **revived**, **renamed**, **skipped** o **failed**. Usa export e import per spostare le regole tra tipi di documento o ambienti. Controlla le regole importate nell'anteprima live prima di affidarti a esse.
 
 ## Creare una regola
 
 Fare clic su **New rule**. Il builder presenta tre passi a sinistra e una **Live preview** a destra. In alto riassume la regola in una frase mentre la si costruisce.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>Ambiti di trasformazione: campo di intestazione, righe di tabella di dati, colonna di tabella di dati e routing.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Le schede degli ambiti del builder delle regole (campo di intestazione, righe di tabella, colonna di tabella e routing; la scheda Field group non compare in questo screenshot meno recente)."><figcaption><p>Le schede degli ambiti del builder delle regole. Nella versione attuale una quinta scheda, <strong>Field group</strong>, segue dopo <strong>Table column</strong>.</p></figcaption></figure>
 
 ### Passo 1 — Cosa e dove
 
@@ -82,9 +109,10 @@ Fare clic su **New rule**. Il builder presenta tre passi a sinistra e una **Live
 | **Header field** | un valore per documento                                    | un campo di intestazione, ad es. _Invoice Number_               | una volta per documento |
 | **Table rows**   | intere righe di articolo — svuotarle o aggiungere righe             | una tabella di dati, ad es. `INVOICE_TABLE`                       | una volta per documento |
 | **Table column** | un valore in ogni riga di articolo                            | una tabella di dati e una colonna, ad es. `INVOICE_TABLE` / `UNIT` | una volta per riga      |
+| **Field group**  | un campo all'interno di un gruppo ripetibile del layout (sottogruppo) | un gruppo di campi e il campo al suo interno; la sorgente può essere un altro campo dello stesso gruppo | una volta per copia del gruppo |
 | **Routing**      | un attributo del documento — oggi la sotto-organizzazione | _sotto-organizzazione_                                  | una volta per documento |
 
-Poi inserire il **Rule Name** (il **Rule key** viene generato da esso), scegliere il **Target field** / **Table name** / **Target column** e, facoltativamente, una **Description**. **Log execution** scrive una voce di log per ogni applicazione — utile mentre si mette a punto una regola.
+Con **Field group** scegli anche il gruppo in **Field group**; il selettore è vuoto quando nessun layout del tipo di documento ha un gruppo ripetibile. Poi inserire il **Rule Name** (il **Rule key** viene generato da esso), scegliere il **Target field** / **Table name** / **Target column** e, facoltativamente, una **Description**. **Log execution** scrive una voce di log per ogni applicazione — utile mentre si mette a punto una regola.
 
 ### Passo 2 — Quando viene eseguita
 
@@ -95,8 +123,8 @@ Due opzioni controllano con quale frequenza la regola si applica:
 
 | Opzione                                            | Effetto                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Run only once per document**                    | Normalmente le regole vengono eseguite di nuovo a ogni salvataggio. Con questa opzione attiva, la regola si applica **al massimo una volta** a un documento e poi è conclusa per quel documento. Una passata in cui le condizioni non corrispondono non conta, quindi la regola può applicarsi comunque a un salvataggio successivo. Necessaria per i passi che modificherebbero di nuovo il valore a ogni salvataggio (vedere [Idempotenza](./#run-once-and-idempotency)) e per le regole di tabella di dati che non devono ricostruire di nuovo le righe. |
-| **Run after lookup population (before PO match)** | _(versioni più recenti)_ Esegue la regola in una passata aggiuntiva dopo che i dati di lookup (per esempio i dati master del fornitore) sono stati compilati, e prima dell'abbinamento degli ordini di acquisto. Usarla quando la regola ha bisogno di un valore fornito da un lookup. La regola viene comunque eseguita anche negli stadi usuali. Una regola run-once con questa opzione viene trattenuta durante la passata successiva all'estrazione; se il lookup viene saltato, una passata successiva può comunque applicarla.      |
+| **Run only once per document**                    | Normalmente le regole vengono eseguite di nuovo a ogni salvataggio. Con questa opzione attiva, la regola si applica **al massimo una volta** a un documento e poi è conclusa per quel documento. Una passata in cui le condizioni non corrispondono non conta, quindi la regola può applicarsi comunque a un salvataggio successivo. Necessaria per i passi che modificherebbero di nuovo il valore a ogni salvataggio (vedere [Idempotenza](#esecuzione-una-tantum-e-idempotenza)) e per le regole di tabella di dati che non devono ricostruire di nuovo le righe. |
+| **Also run after master data lookup**             | Esegue la regola in una passata aggiuntiva dopo che i dati di lookup (per esempio i dati master del fornitore) sono stati compilati, e prima dell'abbinamento degli ordini di acquisto. Usarla quando la regola ha bisogno di un valore fornito da un lookup. La regola viene comunque eseguita anche negli stadi usuali. Una regola run-once con questa opzione viene trattenuta durante la passata successiva all'estrazione; se il lookup viene saltato, una passata successiva può comunque applicarla.      |
 
 ### Passo 3 — La pipeline
 
@@ -185,9 +213,9 @@ L'ordine è importante: **Clear all rows** deve venire **prima** di **Add a row*
 
 Campo di intestazione **Purchase Order** · solo quando _Purchase Order is empty_ · **Read from** _Invoice Number_ → Trim → Change case UPPERCASE.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>La regola e la sua anteprima live: <code>po-4711</code> diventa <code>PO-4711</code> in <code>purchase_order</code>. Regola di esempio su un tipo di documento di test.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>La regola e la sua anteprima live: <code>po-4711</code> diventa <code>PO-4711</code> in <code>purchase_order</code>. Regola di esempio con un valore di prova.</p></figcaption></figure>
 
-Alcuni fornitori stampano il numero d'ordine dove l'estrazione si aspetta il numero di fattura. Allora **Invoice Number** contiene il numero d'ordine e **Purchase Order** è vuoto, e il matcher degli ordini di acquisto non trova nulla da abbinare. Questa regola copia il valore prima che inizi l'abbinamento. In un test su un sistema di sviluppo, un documento con esattamente questo problema è passato da _not matched_ a _fully matched_ (2 of 2 lines) quando è stato salvato con la regola. La regola viene eseguita solo mentre **Purchase Order** è vuoto, quindi non sovrascrive mai un numero estratto correttamente.
+Alcuni fornitori stampano il numero d'ordine dove l'estrazione si aspetta il numero di fattura. Allora **Invoice Number** contiene il numero d'ordine e **Purchase Order** è vuoto, e il matcher degli ordini di acquisto non trova nulla da abbinare. Questa regola copia il valore prima che inizi l'abbinamento. Un documento con esattamente questo problema può passare da _not matched_ a _fully matched_ una volta salvato con la regola. La regola viene eseguita solo mentre **Purchase Order** è vuoto, quindi non sovrascrive mai un numero estratto correttamente.
 
 ### Rendere comparabili i numeri articolo per il PO matching
 
@@ -224,15 +252,24 @@ Una regola **Routing** non modifica un campo. Appone un attributo al documento q
 
 ## Quando vengono eseguite le regole
 
-* **Durante l'elaborazione**, dopo l'estrazione, con una passata aggiuntiva dopo il lookup per le regole configurate per utilizzarla nelle versioni più recenti. Una regola run-once con questa opzione viene trattenuta durante la passata successiva all'estrazione; se il lookup viene saltato, una passata successiva può comunque applicarla. L'ordine relativo degli script dipende dal loro trigger.
+* **Durante l'elaborazione**, dopo l'estrazione, con una passata aggiuntiva dopo il lookup dei dati anagrafici per le regole con **Also run after master data lookup** attivo. Una regola run-once con questa opzione viene trattenuta durante la passata successiva all'estrazione; se il lookup viene saltato, una passata successiva può comunque applicarla. L'ordine relativo degli script dipende dal loro trigger.
 * A **ogni salvataggio** del documento in cui i dati estratti sono cambiati. Le regole senza **Run only once per document** vengono applicate di nuovo ogni volta.
-* All'interno di una passata, le regole vengono eseguite ambito per ambito in questo ordine: **Header → Routing → Table rows → Table column**. Una regola di colonna si applica quindi anche alle righe appena aggiunte da una regola di tabella di dati. All'interno di un ambito, le regole vengono eseguite per priorità, poi per chiave.
+* All'interno di una passata, le regole vengono eseguite in questo ordine: regole **Header** e **Field group** insieme (per priorità) → **Routing** → **Table rows** → **Table column**. Una regola di colonna si applica quindi anche alle righe appena aggiunte da una regola di tabella di dati. All'interno di un ambito, le regole vengono eseguite per priorità, poi per chiave della regola. L'ordine dell'elenco nella pagina delle impostazioni (priorità tra tutti gli ambiti) non è quindi l'ordine di esecuzione tra gli ambiti.
+
+### Quando più regole scrivono la stessa destinazione
+
+DocBits non si ferma alla prima regola che corrisponde. **Viene eseguita ogni regola la cui condizione corrisponde**, una dopo l'altra, e ciascuna scrive la propria destinazione. Se due regole scrivono lo stesso campo, quella eseguita per seconda sovrascrive il risultato della prima. Preferisci una regola per destinazione, oppure imposta la priorità (trascinamento) in modo che la regola che deve prevalere venga eseguita per ultima.
+
+### Errori
+
+* Se la condizione di una regola non può essere valutata, la regola conta come **non corrispondente** e viene saltata; l'errore viene scritto nei log.
+* Se un'espressione regolare in un passo **Extract** o **Find & replace** richiede troppo tempo, DocBits la interrompe e lascia il valore **invariato**.
 
 ### Esecuzione una tantum e idempotenza
 
 La maggior parte dei passi dà lo stesso risultato quando viene eseguita sul proprio output — ritagliare un valore già ritagliato, mappare di nuovo `PCE`, aggiungere un prefisso già presente. Queste regole possono essere eseguite in sicurezza a ogni salvataggio.
 
-L'editor attuale tratta **Take a slice**, **Extract** e **Find & replace** come passi dipendenti dalla posizione e richiede **Read from another field**, così il loro input resta separato dalla destinazione. **Run only once per document** non rimuove questa restrizione. Dove l'esigenza è una sostituzione condizionale di prefisso, usare i [due passi Affix nel tutorial sul prefisso del PO](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix).
+L'editor attuale tratta **Take a slice**, **Extract** e **Find & replace** come passi dipendenti dalla posizione e richiede **Read from another field**, così il loro input resta separato dalla destinazione. **Run only once per document** non rimuove questa restrizione. Dove l'esigenza è una sostituzione condizionale di prefisso, usare i [due passi Affix nell'esempio del prefisso PO](correct-po-number-ocr-error.md).
 
 ## Regole di trasformazione e PO matching
 
@@ -240,10 +277,10 @@ Le regole vengono eseguite **prima** del PO matching, quindi possono preparare e
 
 | Il matcher legge                       | Una regola può                                                                            | Esempio                                                                                                           |
 | --------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Il numero d'ordine di acquisto nell'intestazione | copiarlo da un altro campo, estrarlo da un testo, rimuovere prefissi e zeri iniziali | [Compilare l'ordine di acquisto dal campo del numero di fattura](./#fill-the-purchase-order-from-the-invoice-number-field) |
-| I numeri articolo delle righe           | rimuovere prefissi, rimuovere caratteri speciali, uniformare le maiuscole                             | [Rendere comparabili i numeri articolo](./#make-item-numbers-comparable-for-purchase-order-matching)                       |
-| I codici unità                          | mappare i codici del fornitore sui propri                                                     | [Mappare i codici unità](./#map-unit-codes)                                                                               |
-| Il numero di righe                     | ridurre le righe a un'unica riga totale                                                | [Un'unica riga totale](./#one-total-line-for-a-supplier-matched-on-the-total)                                           |
+| Il numero d'ordine di acquisto nell'intestazione | copiarlo da un altro campo, estrarlo da un testo, rimuovere prefissi e zeri iniziali | [Compilare l'ordine di acquisto dal campo del numero di fattura](#compilare-lordine-di-acquisto-dal-campo-del-numero-di-fattura) |
+| I numeri articolo delle righe           | rimuovere prefissi, rimuovere caratteri speciali, uniformare le maiuscole                             | [Rendere comparabili i numeri articolo](#rendere-comparabili-i-numeri-articolo-per-il-po-matching)                       |
+| I codici unità                          | mappare i codici del fornitore sui propri                                                     | [Mappare i codici unità](#mappare-i-codici-unita)                                                                               |
+| Il numero di righe                     | ridurre le righe a un'unica riga totale                                                | [Un'unica riga totale](#ununica-riga-totale-per-un-fornitore-abbinato-sul-totale)                                           |
 
 Le regole di tabella di dati e le regole di colonna cambiano ciò che vede il matcher degli ordini di acquisto:
 
@@ -253,7 +290,7 @@ Le regole di tabella di dati e le regole di colonna cambiano ciò che vede il ma
 
 ## Log
 
-Con **Log execution** attivo, ogni applicazione della regola viene scritta in **Document Types → (document type) → Logs**, con l'esito (applicata, nessuna modifica, saltata), il documento e — per le regole saltate — la traccia della condizione che ne spiega il motivo. Vedere [Leggere la traccia della condizione](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+Con **Log execution** attivo, ogni applicazione della regola viene scritta in **Document Types → (document type) → Logs**, con l'esito (applicata, nessuna modifica, saltata), il documento e — per le regole saltate — la traccia della condizione che ne spiega il motivo. Vedere [Log di esecuzione delle regole](../rule-execution-logs.md) e [Leggere la traccia della condizione](../rule-conditions-applies-when.md#leggere-la-traccia-della-condizione-nei-log).
 
 ## Buone pratiche
 
@@ -273,7 +310,8 @@ Con **Log execution** attivo, ogni applicazione della regola viene scritta in **
 | Una tabella di dati guadagna una riga in più a ogni salvataggio                                 | Un passo **Add a row** senza **Clear all rows** prima. Aggiungere prima il passo di clear, oppure attivare run once.                                                                                                                         |
 | L'abbinamento dell'ordine di acquisto si perde dopo il salvataggio                           | Una regola di tabella di dati ha sostituito le righe abbinate. Il motivo sul documento indica la regola; fare in modo che la regola riproduca le stesse righe, oppure impostarla su run once.                                                                                   |
 | Una regola di abbinamento non viene mai eseguita dopo la trasformazione                     | La regola ha cambiato il numero di righe; adattare la condizione di attivazione della regola di abbinamento.                                                                                                                                          |
-| La regola ha bisogno di un valore dai dati master del fornitore, ma è ancora vuoto | Attivare **Run after lookup population (before PO match)**.                                                                                                                                                                         |
+| La regola ha bisogno di un valore dai dati master del fornitore, ma è ancora vuoto | Attivare **Also run after master data lookup**. |
+| Un campo ha un valore diverso da quello che la regola dovrebbe scrivere | Un'altra regola potrebbe scrivere la stessa destinazione più tardi. Controlla l'ordine nell'elenco (numero di rango) e l'ordine di esecuzione per ambito; vince la regola successiva. |
 | Una data non viene riformattata                                               | Reformat date si aspetta `YYYY-MM-DD` come input.                                                                                                                                                                                         |
 
 ## Correlati
@@ -285,4 +323,4 @@ Con **Log execution** attivo, ogni applicazione della regola viene scritta in **
 
 ## Formazione pratica dettagliata
 
-[Panoramica pratica completa e nove tutorial per amministratori](complete-practical-guide.md) coprono tutte le operazioni di trasformazione revisionate, gli esempi testati, i controesempi e le attuali limitazioni dell'anteprima.
+[Regole di trasformazione: esempi pratici](complete-practical-guide.md) raccoglie input e risultati testati per ogni passo, controesempi, i limiti dell'anteprima e nove brevi tutorial video.

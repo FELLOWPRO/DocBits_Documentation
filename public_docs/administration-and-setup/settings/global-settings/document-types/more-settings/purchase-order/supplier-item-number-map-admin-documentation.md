@@ -1,42 +1,34 @@
 # Mappa dei Numeri di Articolo Fornitore - Documentazione Amministrativa
 
-### **Panoramica**
+## Panoramica
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+La **Mappa dei Numeri di Articolo Fornitore** (**Supplier Item Number Map**) è una tabella delle assegnazioni tra i tuoi numeri di articolo interni e i numeri di articolo che un fornitore usa per lo stesso prodotto. DocBits usa queste assegnazioni durante l'abbinamento degli ordini di acquisto, così che una riga di fattura con il numero di articolo del fornitore possa essere abbinata alla riga dell'ordine di acquisto che riporta il tuo numero di articolo. Come amministratore puoi controllare la tabella ed eliminare le assegnazioni errate.
 
+## Dove trovarla
 
-Come amministratore, hai la possibilità di visualizzare e gestire le mappature tra i numeri di articolo interni e i numeri di articolo dei fornitori. Questa funzionalità garantisce che le discrepanze tra il tuo sistema e i sistemi dei tuoi fornitori siano gestite in modo efficiente. Puoi rivedere, modificare ed eliminare mappature errate per mantenere l'accuratezza dei dati.
+Vai su **Impostazioni → Elaborazione documenti → Tipi di documento**, seleziona l'icona a ingranaggio (**Altre impostazioni**) sulla scheda del tipo di documento e scorri fino alla scheda **Mappa dei Numeri di Articolo Fornitore** alla fine della pagina, sotto le impostazioni dell'ordine di acquisto.
 
-**Accesso alla Mappa dei Numeri di Articolo Fornitore**
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-it.png" alt="La tabella Supplier Item Number Map"><figcaption><p>La Mappa dei Numeri di Articolo Fornitore nelle impostazioni del tipo di documento.</p></figcaption></figure>
 
-1. **Naviga a Impostazioni:**
-   * Vai alla sezione **Impostazioni** nel tuo cruscotto amministrativo.
-2. **Accedi ai Tipi di Documento:**
-   * Sotto **Impostazioni**, seleziona **Tipi di Documento**.
-3. **Ulteriori Impostazioni:**
-   * Clicca su **Ulteriori Impostazioni** per accedere ad opzioni di configurazione aggiuntive.
-4. **Mappa dei Numeri di Articolo Fornitore:**
-   * Nella sezione **Ulteriori Impostazioni**, troverai la tabella **Mappa dei Numeri di Articolo Fornitore**. Questa tabella elenca tutte le mappature attuali tra i tuoi numeri di articolo interni e i corrispondenti numeri di articolo dei fornitori.
+## La tabella
 
-### **Gestione delle Mappature dei Numeri di Articolo**
+| Colonna | Significato |
+| --- | --- |
+| **ID Fornitore** | Identificatore del fornitore. |
+| **Numero di Articolo** | Il tuo numero di articolo interno. |
+| **Numero di Articolo Fornitore** | Il numero di articolo che il fornitore usa per lo stesso prodotto. |
+| **Azione** | Elimina l'assegnazione (icona del cestino). |
 
-1. **Visualizzazione delle Mappature:**
-   * La tabella visualizza le seguenti colonne:
-     * **ID Fornitore:** L'identificatore unico per il fornitore.
-     * **Numero di Articolo:** Il tuo numero di articolo interno per il prodotto.
-     * **Numero di Articolo Fornitore:** Il numero di articolo corrispondente utilizzato dal fornitore.
-     * **Azione:** Opzioni per gestire le mappature.
-2. **Eliminazione delle Mappature Errate:**
-   * Se identifichi una mappatura errata, puoi eliminarla cliccando sull'icona del cestino (🗑) nella colonna **Azione**.
-   * Apparirà un messaggio di conferma per assicurarti che desideri eliminare la mappatura.
-3. **Modifica delle Mappature:**
-   * (Se applicabile) Potresti anche avere l'opzione di modificare le mappature esistenti per correggere eventuali discrepanze. Questo potrebbe comportare il clic sul numero di articolo o sul numero del fornitore per apportare modifiche.
+Usa il campo di ricerca sopra la tabella (**Cerca per colonna**) per trovare una voce in base all'ID fornitore, al numero di articolo o al numero di articolo del fornitore.
 
-### **Esempio di Flusso di Lavoro**
+## Eliminare un'assegnazione errata
 
-1. **Identificare le Discrepanze:**
-   * Rivedi regolarmente la **Mappa dei Numeri di Articolo Fornitore** per identificare eventuali discrepanze o mappature errate.
-2. **Eliminare le Mappature Errate:**
-   * Per qualsiasi mappatura errata, clicca sull'icona del cestino per eliminarle.
-3. **Reinserire le Mappature Corrette:**
-   * Assicurati che le mappature corrette siano inserite manualmente durante la prossima transazione o modificando le voci esistenti se il sistema lo supporta.
+1. Trova la voce con il campo di ricerca.
+2. Fai clic sull'icona del cestino nella colonna **Azione**.
+3. Conferma la richiesta.
+
+La tabella non può essere modificata direttamente. Elimina un'assegnazione quando è errata, perché un'assegnazione sbagliata può portare ad abbinare le righe all'articolo sbagliato. Controlla la tabella dopo che un fornitore ha cambiato la propria numerazione degli articoli.
+
+{% hint style="warning" %}
+L'eliminazione di una voce non può essere annullata da questa tabella. Controlla l'ID fornitore e i due numeri di articolo prima di confermare.
+{% endhint %}

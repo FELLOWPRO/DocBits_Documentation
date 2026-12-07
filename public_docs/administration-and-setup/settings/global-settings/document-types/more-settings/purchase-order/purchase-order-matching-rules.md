@@ -2,7 +2,9 @@
 
 ## Configurare regole di abbinamento e tolleranze
 
-Il percorso apre il tipo di documento fattura, controlla la versione pubblicata e crea un clone come bozza inattiva. Spiega tipi di regola, priorità nella fase di abbinamento, colonne, quantità di riferimento, modalità e calcoli delle tolleranze. Viene salvata solo la bozza del tutorial; versione attiva e tolleranze globali restano invariate. Il calcolo al cinque per cento è un esempio e non cambia la tolleranza attiva.
+Le regole di abbinamento PO decidono come le righe di fattura vengono associate alle righe dell'ordine di acquisto e di quanto i valori possono discostarsi prima che una riga sia considerata una discrepanza. Regole ben calibrate aumentano la quota di documenti abbinati automaticamente; regole troppo permissive possono associare righe sbagliate. Le modifiche si fanno su una bozza e hanno effetto solo quando attivi la nuova versione: puoi quindi prepararle e controllarle senza influire sui documenti in elaborazione.
+
+Il video mostra la pagina delle regole e un calcolo di tolleranza. Il calcolo al cinque per cento è solo un esempio.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/it.mp4" %}
 
@@ -15,7 +17,7 @@ La corrispondenza degli Ordini di Acquisto (PO) è un processo critico per garan
 Questa pagina di configurazione viene utilizzata per definire e gestire le regole che determinano _come_ le righe dell’ordine di acquisto vengono abbinate al documento in entrata corrispondente (Fattura, Conferma d’Ordine).
 
 {% hint style="info" %}
-**Prerequisito:** le regole di corrispondenza sono utilizzate solo quando **Lato server di corrispondenza PO** è attivato per il tipo di documento (Settings → Document Types → More Settings → Ordine di acquisto). Con l’interruttore disattivato, DocBits esegue la corrispondenza con il suo matcher integrato (quantità, prezzo unitario, numero articolo, numero ordine di acquisto) e ignora il set di regole.
+**Prerequisito:** le regole di corrispondenza sono utilizzate solo quando **Lato server di corrispondenza PO** è attivato per il tipo di documento (Impostazioni → Elaborazione documenti → Tipi di documento → Altre impostazioni → Ordine di acquisto). Con l’interruttore disattivato, DocBits esegue la corrispondenza con il suo matcher integrato (quantità, prezzo unitario, numero articolo, numero ordine di acquisto) e ignora il set di regole.
 {% endhint %}
 
 ***
@@ -38,7 +40,7 @@ In alto la pagina ha tre pulsanti:
 * **Salva le regole** salva le modifiche nella bozza che stai modificando.
 * **Configurare il controllo delle versioni** apre la cronologia delle versioni. Vedi Versioni e bozze.
 
-Sotto i pulsanti compare un avviso **Solo lettura** quando visualizzi una versione pubblicata: *Questa è una versione pubblicata e non può essere modificata. Clona come bozza per apportare modifiche.* Sotto di esso si trovano la scheda **Impostazioni globali (Regole di base)** e l’**Elenco delle regole**. Seleziona una regola nell’elenco per configurarla nell’area **Configurazione delle regole** sotto l’elenco.
+Sotto i pulsanti compare un avviso **Solo lettura** quando visualizzi una versione pubblicata: *Questa è una versione pubblicata e non può essere modificata. Clona come bozza per apportare modifiche.* Sotto di esso si trovano la scheda **Impostazioni globali (Regole di base)** e l’**Elenco delle regole**. Seleziona una regola nell’elenco per configurarla nell’area **Configurazione delle regole** sotto l’elenco. Ogni riga di regola ha un interruttore **Attiva** e un menu di riga con **Duplica** ed **Elimina**. I pulsanti di chiusura sopra i pannelli laterali (**Nascondi immagini**, **Nascondi immagini di confronto**) nascondono le immagini di esempio del documento accanto alla configurazione della regola, così che la configurazione disponga di tutta la larghezza.
 
 ***
 
@@ -54,7 +56,7 @@ Queste impostazioni stabiliscono il quadro che si applica a tutte le regole di c
   * **Dipendenza:** Determina la base per tutte le regole di corrispondenza che includono la quantità nei criteri di confronto.
 * **Impostazione:** Tolleranza predefinita (Tolleranza Standard)
   * **Scopo:** Definisce quanto un valore numerico sul documento può discostarsi dal valore dell’ordine di acquisto e comunque essere considerato una corrispondenza. Compensa le differenze di arrotondamento. Si applica a **ogni colonna numerica** con l’opzione "Consenti tolleranza" abilitata — quantità così come prezzo unitario.
-  * **Valore Valido:** Un numero decimale. Se viene interpretato come un **valore assoluto** (0.005 = una deviazione fino a 0.005 nella quantità o prezzo confrontati) o come una **percentuale** (0.5 = 0.5 % del valore confrontato) è impostato dal **tipo di tolleranza** del set di regole (`value` o `percent`; i nuovi set di regole usano `value`). Le tolleranze per singolo articolo (vedi [Impostazioni di Tolleranza](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) sovrascrivono la tolleranza standard per quell’articolo.
+  * **Valore Valido:** Un numero decimale. Se viene interpretato come un **valore assoluto** (0.005 = una deviazione fino a 0.005 nella quantità o prezzo confrontati) o come una **percentuale** (0.5 = 0.5 % del valore confrontato) è impostato dal **tipo di tolleranza** del set di regole (valore assoluto o percentuale; i nuovi set di regole usano il valore assoluto). Le tolleranze per singolo articolo (vedi [Impostazioni di Tolleranza](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) sovrascrivono la tolleranza standard per quell’articolo.
   * **Dipendenza:** Si applica alle regole che utilizzano campi numerici per la corrispondenza e hanno l’opzione "Consenti tolleranza" abilitata.
 * **Impostazione:** Abilita la partita singola di fallback
   * **Scopo:** Quando è abilitata, l’ultima riga dell’ordine di acquisto rimasta senza corrispondenza viene abbinata automaticamente anche se il numero della bolla di consegna è diverso. La corrispondenza viene contrassegnata come non corrispondente per la tua verifica.
@@ -86,7 +88,7 @@ Quest’area di configurazione dettagliata definisce la logica specifica e i cri
 
 #### Parametri Base
 
-* **Tipo di regola:** Specifica la cardinalità della corrispondenza.
+* **Tipo di regola:** Specifica quante righe vengono abbinate tra loro: una a una, più righe a una, oppure il totale complessivo.
 
 | Tipo di regola       | Cosa fa                                                                                                                                                                                                | Uso tipico                                                                     |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
@@ -128,9 +130,10 @@ Questa è la definizione centrale della logica della regola, specificando quali 
 1. Definizione delle Colonne da Confrontare:
    * **Colonne PO:** Il campo estratto dai dati dell’Ordine di Acquisto (es. numero riga).
    * **Colonne della tabella estratte:** Il campo corrispondente estratto o parsato dal documento in entrata (Fattura/Conferma d’Ordine) (es. `POSITION`).
-2. **Tipo di confronto:** Definisce la natura della corrispondenza richiesta (es. Tt per confronto Testo/Stringa, richiedendo una corrispondenza esatta carattere per carattere; # per confronto Numerico).
+2. **Tipo di confronto:** Definisce la natura della corrispondenza richiesta (un confronto di testo richiede una corrispondenza esatta carattere per carattere; un confronto numerico confronta numeri e può usare una tolleranza).
 3. **Consenti tolleranza:** Per i campi numerici (quantità, prezzo), attivando questa opzione il sistema applica la Tolleranza Standard Globale definita in precedenza. Se _non_ abilitata per un campo numerico, i valori devono corrispondere esattamente.
-4. **Ignora per corrispondenza manuale:** Se selezionato, questo criterio è rilassato durante l’intervento manuale. Utile per campi come descrizioni o riferimenti interni che possono variare leggermente, permettendo all’utente di ignorare piccole discrepanze non critiche.
+4. **Consenti discrepanza:** Un interruttore per ogni riga di colonna, con un'icona informativa che lo spiega nel prodotto. Attenua il confronto per questa colonna. Non può essere attivato per le colonne identificative dell'articolo né per le strategie di abbinamento aggregate (**aggregato** e **aggregato entro la tolleranza**), perché queste definiscono quali righe appartengono insieme.
+5. **Ignora per corrispondenza manuale:** Se selezionato, questo criterio è rilassato durante l’intervento manuale. Utile per campi come descrizioni o riferimenti interni che possono variare leggermente, permettendo all’utente di ignorare piccole discrepanze non critiche.
 
 **Quali colonne possono essere confrontate**
 
@@ -178,7 +181,7 @@ DocBits percorre cinque stadi dall’alto verso il basso. Ogni stadio ha fino a 
 | 4. Single mismatch validation | Applica di nuovo le regole di partita singola, ignorando il prezzo unitario. |
 | 5. Fallback logic | Abbina l’ultima riga dell’ordine di acquisto con l’ultima riga della tabella quando su ogni lato è rimasta esattamente una riga. |
 
-Sotto il diagramma il pannello elenca le regole di ogni stadio per priorità, con le colonne che ciascuna regola confronta. Una nota in alto indica da dove provengono le tolleranze: dal set di regole oppure, quando `CUSTOM_RANGE_FOR_PO_TOLERANCE` è attivo, dalle [impostazioni del tipo di documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Sotto il diagramma il pannello elenca le regole di ogni stadio per priorità, con le colonne che ciascuna regola confronta. Una nota in alto indica da dove provengono le tolleranze: dal set di regole oppure, quando l'attributo del tipo di documento `CUSTOM_RANGE_FOR_PO_TOLERANCE` è attivo (un'impostazione amministrativa che fa derivare le tolleranze di prezzo unitario e quantità dal tipo di documento), dalle [impostazioni del tipo di documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-it.png" alt="L’elenco delle regole per priorità e per stadio con le colonne confrontate, la tolleranza e le opzioni delle regole"><figcaption><p>Sotto il diagramma: le regole di ogni stadio con le colonne che confrontano, la tolleranza e le opzioni Corrispondenza automatica, Abbinamento manuale e Ricaderci.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ Le regole di corrispondenza sono soggette a versioning. Puoi modificare solo una
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-it.png" alt="La cronologia delle versioni con versioni in bozza, approvate e attive"><figcaption><p>La Cronologia delle versioni con tutte le versioni del set di regole.</p></figcaption></figure>
 
-Ogni versione mostra il suo numero, la data e l’ora e il suo stato, ad esempio **Bozza** o **Approvato**. Il menu di una versione offre le azioni disponibili. Per modificare il set di regole predefinito, clonalo prima: apri **Configurare il controllo delle versioni** e scegli **Clona come bozza** dalle opzioni della scheda della versione. Modifica la bozza, fai clic su **Applicare** su ogni regola modificata e su **Salva le regole**. Le regole modificate hanno effetto quando la versione viene attivata.
+Ogni versione mostra il suo numero, la data e l’ora e il suo stato, ad esempio **Bozza** o **Approvato**. Il menu di una versione offre **Approva**, **Attiva** o **Disattiva**, **Clona come bozza**, **Ripristina predefiniti** e, dove consentito, **Elimina**. Per modificare il set di regole predefinito, clonalo prima: apri **Configurare il controllo delle versioni** e scegli **Clona come bozza** dalle opzioni della scheda della versione. Modifica la bozza, fai clic su **Applicare** su ogni regola modificata e su **Salva le regole**. Le regole modificate hanno effetto quando la versione viene attivata.

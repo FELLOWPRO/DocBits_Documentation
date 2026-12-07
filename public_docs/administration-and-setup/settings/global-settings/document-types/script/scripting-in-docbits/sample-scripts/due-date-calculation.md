@@ -6,7 +6,7 @@ Calcola la data di scadenza del pagamento basandosi sulla data della fattura, ag
 
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 

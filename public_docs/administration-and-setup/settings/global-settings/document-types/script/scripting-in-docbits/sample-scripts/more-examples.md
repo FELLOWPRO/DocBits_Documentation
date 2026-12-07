@@ -1,55 +1,39 @@
-# Altri esempi di script
+# Formattare e Combinare i Campi
 
-## Script per la Formattazione dei Numeri di Riferimento del Certificato di Esportazione per Docbits
+Due brevi esempi per valori di campo che devono seguire un formato fisso. Entrambi usano il trigger `AFTER_FORMATTING`; vedi [Script di esempio](README.md#triggers) per sapere dove si seleziona. I nomi dei campi sono esempi; sostituiscili con i campi del tuo tipo di documento.
 
-Questo documento descrive lo script "Formatting Export Certificate Reference Numbers", finalizzato a standardizzare i numeri di riferimento sui certificati di esportazione in Docbits. Una formattazione corretta garantisce che i numeri di riferimento siano conformi ai requisiti dei sistemi esterni o alle normative.
+## Completare i numeri di riferimento con zeri iniziali
 
-### Scopo
-
-L'obiettivo principale dello script e formattare i numeri di riferimento sui certificati di esportazione, assicurando che soddisfino un requisito di lunghezza predefinito aggiungendo zeri iniziali. Questa coerenza aiuta a mantenere un formato standardizzato per tutti i documenti di esportazione elaborati tramite Docbits.
-
-### Panoramica dello Script
-
-Lo script identifica il campo `reference_number` in un certificato di esportazione, ne verifica la lunghezza e, se necessario, aggiunge zeri iniziali al numero per assicurarsi che soddisfi il requisito di lunghezza minima.
-
-#### Frammento di Codice
+**Scopo:** Alcuni sistemi esterni o autorità si aspettano numeri di riferimento di lunghezza fissa, ad esempio 10 caratteri. Lo script completa a sinistra con zeri i numeri più corti, ad esempio `12345` diventa `0000012345`. Si applica a un tipo di documento con un campo `reference_number`, come un certificato di esportazione.
 
 ```python
-ref_number = get_field_value(fields_dict, 'reference_number')
-# Assicurarsi che il numero di riferimento abbia una lunghezza minima di 10 caratteri
-if len(ref_number) < 10:
-    ref_number = ref_number.zfill(10)
-    set_field_value(fields_dict, 'reference_number', ref_number)
+ref_number = get_field_value(document_data, "reference_number", "")
+
+# Completare fino a una lunghezza minima di 10 caratteri
+if ref_number and len(ref_number) < 10:
+    set_field_value(document_data, "reference_number", ref_number.zfill(10))
 ```
 
-## Script per la Generazione di Numeri di Fattura Estesi per Docbits
+Un campo vuoto resta invariato. Verifica con il sistema ricevente la lunghezza richiesta prima di usare lo script.
 
-Questo documento descrive in dettaglio lo script "Generating Extended Invoice Numbers", che automatizza la creazione di numeri di fattura estesi in Docbits. I numeri di fattura estesi combinano piu identificatori di documenti, come l'ID fattura e il numero dell'ordine di acquisto, in un unico identificatore completo. Questo script migliora la tracciabilita dei documenti e semplifica la tenuta dei registri.
+## Costruire un numero di fattura esteso
 
-### Scopo
-
-Lo scopo di questo script e ottimizzare il processo di generazione di numeri di fattura estesi concatenando automaticamente l'ID fattura e il numero dell'ordine di acquisto, fornendo cosi un identificatore unificato e univoco per ogni documento di fattura.
-
-### Panoramica dello Script
-
-Lo script verifica la presenza dei campi ID fattura e numero dell'ordine di acquisto all'interno del documento, concatena i loro valori se entrambi sono presenti (separati da un trattino) e aggiorna o crea un nuovo campo per memorizzare il valore combinato.
-
-#### Frammento di Codice
+**Scopo:** Combina il numero di fattura e il numero dell'ordine di acquisto in un unico identificatore, ad esempio `INV-1001-PO-77`, per rendere i documenti più facili da rintracciare. Il risultato viene scritto nel campo `invoice_extended_number`, che viene creato se non esiste.
 
 ```python
-invoice_id = get_field_value(fields_dict, 'invoice_id')
-purchase_order = get_field_value(fields_dict, 'purchase_order')
+invoice_id = get_field_value(document_data, "invoice_id", "")
+purchase_order = get_field_value(document_data, "purchase_order", "")
 
-# Combinare l'ID fattura e il numero dell'ordine di acquisto con un trattino come separatore
-extended_number = '-'.join(filter(None, [invoice_id, purchase_order]))
+# Unire le parti presenti, separate da un trattino
+extended_number = "-".join(part for part in [invoice_id, purchase_order] if part)
 
-# Verificare se c'e un numero esteso da impostare
 if extended_number:
-    # Aggiornare il campo 'invoice_extended_number' con il valore combinato
-    if not 'invoice_extended_number' in fields_dict:
-        new_field = create_new_field('invoice_extended_number', extended_number)
-        fields_dict['invoice_extended_number'] = new_field
-        document_json['fields'].append(new_field)
-    else:
-        set_field_value(fields_dict, 'invoice_extended_number', extended_number)
+    set_field_value(document_data, "invoice_extended_number", extended_number)
 ```
+
+Se manca una parte, viene usata solo quella disponibile. Se mancano entrambe, il campo non viene modificato.
+
+## Funzioni Utilizzate
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Leggere il valore del campo
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Scrivere il valore del campo, crea il campo se necessario

@@ -44,7 +44,7 @@ Poi aggiungi una configurazione di esportazione di tipo **Vertex** per il tipo d
 
 I campi che gli utenti vedono nella schermata di verifica vengono progettati per ogni tipo di documento.
 
-1. Apri **Impostazioni** → **Impostazioni globali** → **Tipi di Documento**, seleziona il tipo di documento e fai clic su **Altre impostazioni**.
+1. Apri **Impostazioni** → **Elaborazione documenti** → **Tipi di documento**, seleziona il tipo di documento e fai clic sull'icona a ingranaggio (**Altre impostazioni**).
 2. Apri la scheda **Verifica fiscale Vertex** e fai clic su **Verifica fiscale del vertice di progettazione**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-it.png" alt="La scheda Verifica fiscale Vertex nelle impostazioni del tipo di documento"><figcaption><p>La scheda Verifica fiscale Vertex.</p></figcaption></figure>

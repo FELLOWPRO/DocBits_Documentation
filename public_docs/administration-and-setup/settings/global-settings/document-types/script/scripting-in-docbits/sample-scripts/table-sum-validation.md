@@ -2,11 +2,15 @@
 
 ## Cosa fa questo script?
 
-Valida che la somma di tutti i totali di riga nella tabella fattura corrisponda all'importo netto del documento. Se c'e una discrepanza maggiore di 0,01, la somma calcolata sostituisce l'importo netto estratto — garantendo la coerenza tra le voci e i campi dell'intestazione.
+Controlla che la somma di tutti i totali di riga nella tabella fattura corrisponda all'importo netto del documento. Se la differenza è maggiore di 0,01, il primo script qui sotto sovrascrive l'importo netto estratto con la somma calcolata.
+
+{% hint style="warning" %}
+**Rischio:** sovrascrivere l'importo netto nasconde errori di estrazione, perché il valore dell'intestazione concorda poi sempre con le righe. Se vuoi che una persona controlli le differenze, usa invece la variante «Contrassegnare come non valido invece di sovrascrivere» qui sotto.
+{% endhint %}
 
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 

@@ -26,7 +26,7 @@ Gli amministratori vedono sempre l'azione. L'impostazione non attiva la funzione
 
 ## Utilizzare l'importo netto delle linee per il totale corrispondente visibile a
 
-Lo schermo di corrispondenza PO può calcolare il **Totale abbinato** a partire dall'**Importo netto** delle righe di fattura abbinate, invece di calcolarlo in altro modo. Questa impostazione controlla chi può attivare questo calcolo:
+Lo schermo di corrispondenza PO può calcolare il **Totale abbinato** a partire dall'**Importo netto** delle righe di fattura abbinate, invece che dai record di abbinamento PO. Questa impostazione controlla chi può attivare questo calcolo:
 
 | Valore | Chi vede l'interruttore |
 | ------ | ----------------------- |

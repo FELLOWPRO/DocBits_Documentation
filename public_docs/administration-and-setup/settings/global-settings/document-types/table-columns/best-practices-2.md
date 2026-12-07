@@ -6,7 +6,7 @@ I controlli sulle voci di riga (*quantità × prezzo unitario = totale riga*) e 
 
 ## Nascondi, non eliminare
 
-Le colonne predefinite che non ti servono vanno nascoste, non eliminate; in ogni caso non possono essere eliminate. Anche per le colonne personalizzate, nascondere è la scelta più sicura finché non sei certo che nessuno script o mappatura di esportazione faccia ancora riferimento alla colonna.
+Le colonne predefinite che non ti servono vanno nascoste, non eliminate; in ogni caso non possono essere eliminate. Anche per le colonne personalizzate nascondere è la scelta più sicura, perché l'eliminazione non ha alcuna finestra di conferma. Nascondi la colonna finché non sei certo che nessuno script o mappatura di esportazione faccia ancora riferimento a essa.
 
 ## Contrassegna come obbligatorio solo ciò che blocca l'esportazione
 

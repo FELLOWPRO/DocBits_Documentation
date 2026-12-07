@@ -8,13 +8,15 @@ Le funzioni di script più importanti in DocBits
 
 Il video mostra nell'editor di script come leggere un campo (`get_field_value`), impostare un valore (`set_field_value`), calcolare una data di scadenza (`set_date_value`), contrassegnare un campo come non valido (`set_field_as_invalid`) e renderlo obbligatorio (`set_is_required`).
 
-## Guida allo Scripting di Docbits
+## Guida allo Scripting di DocBits
 
-Benvenuti nella guida allo scripting di Docbits! Qui imparerete come utilizzare gli script per automatizzare e migliorare l'elaborazione dei documenti in Docbits. Gli script consentono la manipolazione personalizzata dei campi, la trasformazione dei dati e l'implementazione di logiche su vari tipi di documento.
+Benvenuti nella guida allo scripting di DocBits! Qui imparerete come utilizzare gli script per automatizzare e migliorare l'elaborazione dei documenti in DocBits. Gli script consentono la manipolazione personalizzata dei campi, la trasformazione dei dati e l'implementazione di logiche su vari tipi di documento.
 
 ### Per Iniziare
 
-Gli script in Docbits sono scritti in Python. Interagiscono con i campi e i metadati dei documenti per eseguire un'ampia gamma di operazioni, dalla semplice formattazione dei dati alla logica complessa.
+Gli script in DocBits sono scritti in Python. Interagiscono con i campi e i metadati dei documenti per eseguire un'ampia gamma di operazioni, dalla semplice formattazione dei dati alla logica complessa. Uno script viene eseguito nel punto di elaborazione impostato nell'opzione **Trigger On** (ad esempio **After Extraction** o **Before Validation**); vedi [Script](../README.md) per l'elenco completo e [Creazione e modifica degli script](../creating-and-editing-scripts.md) per l'editor.
+
+Le variabili che ogni script riceve, come `document_data`, sono elencate in [Variabili di Contesto](context-variables.md). Le funzioni sono raggruppate in [Funzioni](functions.md).
 
 #### Funzioni Chiave
 
@@ -49,3 +51,5 @@ if currency_value:
         currency_value = currency_map[currency_value]
     set_field_value(document_data, "currency", currency_value)
 ```
+
+Altri esempi per lookup, abbinamento PO, attività, date di scadenza, codici fiscali e rilevamento dei duplicati si trovano negli [Script di esempio](sample-scripts/README.md). Testa ogni script prima di attivarlo, vedi [Test degli script](../testing-scripts.md).

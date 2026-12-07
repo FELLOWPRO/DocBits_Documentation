@@ -2,18 +2,18 @@
 
 ## **Panoramica**
 
-Puoi scegliere di calcolare automaticamente il **prezzo unitario** di ogni riga dell'ordine di acquisto a partire dall’**importo** e dalla **quantità** della riga, invece di utilizzare il prezzo unitario presente nell'ordine di acquisto. Questo è particolarmente utile quando il prezzo unitario nell'ordine di acquisto (in Infor ERP / SAP) differisce dal prezzo sul documento. Tali discrepanze possono verificarsi se uno sconto viene applicato al prezzo unitario nell'ordine di acquisto, mentre il documento applica lo sconto solo all'importo netto.
+Normalmente DocBits confronta il prezzo della fattura con il prezzo unitario fornito con l'ordine di acquisto. Con questa impostazione, DocBits calcola invece il prezzo unitario di ogni riga dell'ordine di acquisto a partire dall'importo netto e dalla quantità della riga. È utile quando il prezzo unitario nell'ordine di acquisto (in Infor ERP / SAP) differisce dal prezzo sulla fattura, ad esempio perché nell'ordine di acquisto lo sconto è applicato al prezzo unitario, mentre la fattura lo applica all'importo netto.
 
 ## **Passaggi di attivazione**
 
-1.  Vai a **Settings** -> **Document Processing** -> **Document Types**.
+1.  Vai a **Impostazioni → Elaborazione documenti → Tipi di documento**.
 
 2.  Seleziona il tipo di documento desiderato e fai clic su **More Settings**.
 
     <figure><img src="../../../../../../.gitbook/assets/prior-u044-it.png" alt="Accesso alle impostazioni aggiuntive del tipo di documento Fattura."><figcaption><p>Accesso alle impostazioni aggiuntive del tipo di documento Fattura.</p></figcaption></figure>
 3.  Nella sezione **Purchase Order**, attiva l’opzione **Calculate PO Unit Price**.
 
-    <figure><img src="../../../../../../.gitbook/assets/prior-u045-it.png" alt="Impostazioni per le righe dell'ordine di acquisto già utilizzate."><figcaption><p>Impostazioni per le righe dell'ordine di acquisto già utilizzate.</p></figcaption></figure>
+    <figure><img src="../../../../../../.gitbook/assets/prior-u045-it.png" alt="Sezione Purchase Order di Altre impostazioni con l'opzione Calculate PO Unit Price"><figcaption><p>L'opzione <strong>Calculate PO Unit Price</strong> nella sezione Purchase Order.</p></figcaption></figure>
 
 ## Come viene calcolato il prezzo
 
@@ -25,21 +25,23 @@ dove l'**importo della riga** viene scelto così:
 
 | La riga dell'ordine di acquisto contiene                                                      | Importo della riga utilizzato          |
 | -------------------------------------------------------------------------------------------- | ------------------------------------ |
-| un **importo netto** (`extended_amount`) maggiore di 0 e non superiore al totale della riga   | l'importo netto                       |
-| nessun importo netto, o un importo netto superiore al totale della riga                       | il **totale** della riga (`total_amount`) |
+| un **importo netto** maggiore di 0 e non superiore al totale della riga   | l'importo netto                       |
+| nessun importo netto, o un importo netto superiore al totale della riga                       | il **totale** della riga |
 | nessun importo positivo, o nessuna quantità positiva                                         | non viene calcolato nulla, il prezzo PO rimane |
 
-Perché l'importo netto viene considerato prima: i feed ERP (Infor BODs) inviano l'importo netto della riga come `extended_amount` e riportano **tasse e oneri aggiuntivi** in `total_amount`. Dividere un totale comprensivo di tasse per la quantità dà un prezzo unitario lordo, e ogni fattura che è prezzata al netto risulta quindi come _prezzo unitario sottostimato_ anche se è corretto. Esempio di una riga reale di ordine di acquisto: quantità 9, importo netto 879,84, totale 954,63 (8,5% di imposta) — il prezzo basato sul netto è 97,76 e corrisponde alla fattura; il prezzo basato sul totale sarebbe 106,07.
+Perché l'importo netto viene considerato prima: l'ERP invia l'importo netto della riga e riporta **imposte e oneri aggiuntivi** nel totale della riga. Dividere un totale comprensivo di imposte per la quantità dà un prezzo unitario lordo, e ogni fattura prezzata al netto risulterebbe quindi come _prezzo unitario sottostimato_ anche se è corretta. L'esempio pratico qui sotto mostra la differenza.
 
-Se l’importo netto è **superiore** al totale della riga, non può essere un importo netto: in quel caso viene usato il totale. Un `Unit Price Per` pari a 0 o vuoto vale 1.
+Se l'importo netto è **superiore** al totale della riga, non può essere un importo netto: in quel caso viene usato il totale.
+
+**Unit Price Per** è la quantità a cui si riferisce il prezzo, ad esempio 100 quando un prezzo è indicato per 100 pezzi. Un valore pari a 0 o vuoto vale 1.
 
 {% hint style="info" %}
-Il prezzo calcolato viene scritto nell'istantanea dell'ordine di acquisto memorizzata nel documento, ed è **ricalcolato ogni volta che il documento viene abbinato** (Auto PO Match, abbinamento manuale, abbinamento al salvataggio). Un documento che è stato abbinato prima della modifica dell'impostazione acquisisce quindi il nuovo prezzo al suo prossimo abbinamento — non è necessario ricaricare l'ordine di acquisto.
+Il prezzo calcolato viene memorizzato insieme ai dati dell'ordine di acquisto nel documento, ed è **ricalcolato ogni volta che il documento viene abbinato** (Auto PO Match, abbinamento manuale, abbinamento al salvataggio). Un documento che è stato abbinato prima della modifica dell'impostazione acquisisce quindi il nuovo prezzo al suo prossimo abbinamento — non è necessario ricaricare l'ordine di acquisto.
 {% endhint %}
 
 ## Esempio pratico
 
-Per una quantità di 9 e Unit Price Per = 1:
+Una riga di ordine di acquisto con quantità 9, importo netto 879,84 e totale della riga 954,63 (imposta dell'8,5% inclusa), con Unit Price Per = 1:
 
 | Base dell'importo | Calcolo | Prezzo unitario |
 | --- | --- | --- |

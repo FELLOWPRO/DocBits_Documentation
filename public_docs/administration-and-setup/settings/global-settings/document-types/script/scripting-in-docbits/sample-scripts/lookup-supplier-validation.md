@@ -4,9 +4,14 @@
 
 Valida il numero fornitore dalla fattura rispetto ai dati master nella tabella di ricerca. Se il fornitore viene trovato, il nome e i termini di pagamento vengono compilati automaticamente. Se non viene trovato, il campo viene contrassegnato come non valido in modo che l'utente possa correggerlo.
 
+## Prima di usarlo
+
+* Nella tua organizzazione deve esistere una tabella di lookup chiamata `supplier` con le colonne `VENDOR_ID`, `NAME` e `PAYMENT_TERMS`. Adatta il nome della tabella e delle colonne nello script ai tuoi dati anagrafici.
+* Il tipo di documento richiede i campi `supplier_id`, `supplier_name` e `payment_terms`.
+
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 

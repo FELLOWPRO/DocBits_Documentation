@@ -4,9 +4,14 @@
 
 Crea un'attivita di approvazione quando il totale della fattura supera una soglia (es. 100.000). L'attivita viene assegnata al gruppo "Finance Approval" e attiva una notifica email per garantire una revisione tempestiva.
 
+## Prima di usarlo
+
+* Deve esistere un gruppo di utenti chiamato «Finance Approval» (vedi `get_group_by_name()`). Se non esiste, l'attività viene creata senza assegnatario.
+* La soglia di 100.000 è fissa nello script e la valuta non viene controllata. Modifica il numero oppure confronta anche il campo valuta se elabori più valute.
+
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 

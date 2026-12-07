@@ -1,34 +1,23 @@
 # Test degli script
 
-## Testare a fondo gli script in un ambiente controllato è fondamentale prima di distribuirli in un flusso di lavoro di elaborazione documentale attivo. Ecco alcuni motivi per cui è importante.
+Uno script modifica automaticamente i dati dei documenti. Uno script difettoso può scrivere valori errati in ogni documento di un tipo di documento, quindi testa ogni script prima che venga eseguito su documenti reali. Questo è particolarmente importante negli ambienti dei clienti come sandbox, demo e produzione.
 
-### Prevenzione degli errori:
+L'editor degli script non ha un pulsante **Test**. Si testa uno script elaborando documenti reali o di prova, come descritto di seguito.
 
-* Gli script possono contenere errori, dovuti a errori di sintassi, errori logici o casi limite imprevisti.&#x20;
-* Il test in un ambiente controllato consente di individuare e correggere questi errori prima che lo script venga distribuito in un flusso di lavoro attivo.&#x20;
-* Questo aiuta a evitare potenziali problemi e tempi di inattività.
+## Come testare uno script
 
-### Sicurezza dei dati:
+1. **Lavora prima in un'organizzazione di test o in un ambiente di sviluppo.** Non provare un nuovo script in produzione.
+2. **Mantieni lo script inattivo durante il test.** Crea lo script o una bozza della versione modificata e lascialo inattivo, oppure disattivalo. Vedi [Attivare e gestire gli script](script-activation-and-management.md): una versione pubblicata è di sola lettura, quindi le modifiche si fanno in una bozza che viene resa attiva solo quando è pronta.
+3. **Scegli documenti rappresentativi.** Includi un documento normale, documenti con valori mancanti e un documento con valori insoliti come altre valute o date.
+4. **Attiva lo script ed elabora i documenti.** Caricali oppure riavvia documenti di prova esistenti, così che lo script venga eseguito al suo trigger.
+5. **Controlla il risultato.** Confronta i valori dei campi con quelli che ti aspetti. Nella schermata di validazione di un documento il log degli script elenca gli script eseguiti (nome, trigger, stato, ultima esecuzione e tempo impiegato), così puoi vedere se il tuo script è stato eseguito e se è fallito.
+6. **Correggi e ripeti.** Modifica la bozza, salvala ed elabora di nuovo gli stessi documenti finché il risultato non è corretto.
+7. **Rilascia.** Rendi attiva la versione testata nell'ambiente di destinazione e controlla i primi documenti reali.
 
-* In un flusso di lavoro attivo, l'uso di script difettosi può comportare la perdita o il danneggiamento dei dati, con possibili gravi problemi di sicurezza.&#x20;
-* Il test in un ambiente controllato consente di individuare e correggere le potenziali vulnerabilità di sicurezza prima che vengano compromessi dati sensibili.
+## Errori tipici
 
-### Garantire la funzionalità:
+* Un **Trigger On** o un **Execution order** sbagliato: lo script viene eseguito troppo presto o troppo tardi, oppure dopo un altro script che ne sovrascrive il risultato. L'Execution order ordina solo gli script con lo stesso trigger.
+* Un nome di campo scritto male: `get_field_value` restituisce allora il valore predefinito e `set_field_value` crea un nuovo campo invece di compilare quello esistente. Controlla i nomi tecnici dei campi nella pagina [Campi](../fields/README.md).
+* Uno script che funziona su un documento ma fallisce su documenti con un valore vuoto: testa sempre con valori vuoti.
 
-* Gli script sono progettati per automatizzare attività specifiche o migliorare i processi.&#x20;
-* Un test approfondito aiuta a garantire che lo script svolga correttamente le funzioni desiderate e produca i risultati previsti.&#x20;
-* Questo contribuisce a migliorare l'efficienza e la qualità dell'elaborazione documentale.
-
-### Adattamento a diversi ambienti:
-
-* Un ambiente di test controllato consente di testare lo script in condizioni diverse e di garantire che funzioni in modo stabile in ambienti differenti.&#x20;
-* Ciò è particolarmente importante quando lo script viene distribuito in configurazioni di sistema diverse o con set di dati diversi.
-
-### Usabilità:
-
-* Il test in un ambiente controllato consente inoltre di verificare l'usabilità dello script e di garantire che sia facile da usare e da comprendere.&#x20;
-* Il feedback raccolto durante il processo di test consente di perfezionare lo script, se necessario, per migliorare l'esperienza utente.
-
-
-
-Nel complesso, testare a fondo gli script in un ambiente controllato aiuta a garantire l'affidabilità, la sicurezza e l'efficacia dell'elaborazione documentale. È un passaggio indispensabile per individuare potenziali problemi e assicurarsi che lo script funzioni in modo ottimale prima di distribuirlo in un flusso di lavoro attivo.
+Se lo script fallisce o non mostra alcun effetto, controlla prima lo stato nel log degli script, poi il codice. L'[Assistente AI](script-ai-assistant.md) può aiutare a spiegare un errore.

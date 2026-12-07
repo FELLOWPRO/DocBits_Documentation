@@ -1,16 +1,20 @@
 # Rilevamento Fatture Duplicate
 
 {% hint style="info" %}
-**Disponibile dalla versione 11.48.0** — Richiede la licenza `OPENSEARCH_ENABLED`.
+**Prerequisito:** la ricerca fulltext deve essere abilitata per la tua organizzazione (preferenza `OPENSEARCH_ENABLED`); vedi [Funzioni di Ricerca Fulltext e Vettoriale](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Cosa fa questo script?
 
 Cerca nell'archivio documenti le fatture esistenti con lo stesso numero di fattura dallo stesso fornitore. Se viene trovato un potenziale duplicato, il campo del numero fattura viene contrassegnato come non valido con un avviso che mostra il nome del documento duplicato e il suo stato.
 
+{% hint style="warning" %}
+**Possibili falsi riscontri:** La ricerca esamina il testo completo di tutti i documenti. Un numero di fattura può comparire anche in un altro documento dello stesso fornitore, ad esempio come riferimento in una nota di credito, e allora contare come duplicato. Lo script mostra quindi solo un avviso che una persona deve controllare e ignora il documento corrente. Vengono confrontati solo i documenti con gli stati `ready_for_validation` e `exported`; i documenti rifiutati o eliminati non vengono conteggiati. Adatta l'elenco in `status=` al tuo flusso di elaborazione.
+{% endhint %}
+
 ## Trigger
 
-`AFTER_FORMATTING` sul tipo di documento **INVOICE**
+`AFTER_FORMATTING` sul tipo di documento **INVOICE**. Il trigger si seleziona quando crei lo script; vedi [Script di esempio](README.md#triggers).
 
 ## Script Completo
 
@@ -29,7 +33,11 @@ if inv_id and vendor:
 
     # Escludi il documento corrente dai risultati
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # ignora note di credito e altri documenti che citano il numero
+    ]
 
     if duplicates:
         dup = duplicates[0]

@@ -2,6 +2,8 @@
 
 Ogni script riceve automaticamente le seguenti variabili nel suo contesto di esecuzione. Queste **non** devono essere importate -- sono semplicemente disponibili.
 
+Questa pagina è un riferimento per chi scrive script. Se usi soltanto script esistenti, non ti serve. Per un'introduzione agli script vedi [Script in DocBits](README.md).
+
 ---
 
 ## Variabili Principali
@@ -176,6 +178,7 @@ if table:
     for row in table["rows"]:
         desc = get_column_value(row, "DESCRIPTION", "")
         qty = get_column_value(row, "QUANTITY", "0")
+        price = get_column_value(row, "UNIT_PRICE", "0")
         set_column_value(row, "TOTAL", str(float(qty) * float(price)))
 ```
 

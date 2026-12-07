@@ -1,99 +1,68 @@
-# Verwijder regels met lege hoeveelheid en bedrag
+# Lege Regels Verwijderen en het Nettobedrag Controleren
 
-#### Deel 1: Verwijder Regels met Lege Hoeveelheid en Bedrag
+## Wat doet dit script?
 
-Dit gedeelte van het script verwerkt een factuurtabel om alle regels te verwijderen waar zowel de hoeveelheid als het totaalbedrag nul of niet opgegeven zijn.
+Twee stappen in één script voor facturen met een tabel met regelposten:
 
-* **Controleer INVOICE\_TABLE:** Het begint met controleren of de sleutel `INVOICE_TABLE` bestaat in het woordenboek `tables_dict`.
-* **Itereer over Rijen:** Voor elke rij in de tabel initialiseert het script vlaggen en variabelen om te bepalen of de kolommen `TOTAL_AMOUNT` en `QUANTITY` bestaan en om hun waarden vast te leggen.
-* **Controleer Kolomnamen:** Tijdens het itereren door elke kolom in een rij zoekt het naar kolommen met de naam `TOTAL_AMOUNT` en `QUANTITY`.
-  * Als `TOTAL_AMOUNT` wordt gevonden, legt het de waarde vast. Als deze waarde niet nul is, wordt deze geconverteerd naar een drijvende-kommagetal.
-  * Hetzelfde geldt voor `QUANTITY`, waarbij de waarde wordt vastgelegd en geconverteerd als deze niet nul is.
-* **Markeer Rij voor Verwijdering:** Na het controleren van beide kolommen in een rij, als zowel het totaalbedrag als de hoeveelheid effectief nul zijn (hetzij door nul te zijn of door niet te bestaan), wordt de rij gemarkeerd voor verwijdering door `row['is_deleted']` op `True` te zetten.
+1. **Lege regels verwijderen.** Regels waarvan zowel de hoeveelheid als het regelbedrag leeg of nul is, worden als verwijderd gemarkeerd. Zulke regels zijn vaak paginavoeten of lege rijen die per ongeluk als tabelregel zijn gelezen en zouden anders worden geëxporteerd.
+2. **De totalen controleren.** De regelbedragen worden opgeteld en vergeleken met het nettobedrag van het document. Verschillen ze meer dan 0,05, dan wordt het nettobedrag als ongeldig gemarkeerd, zodat een persoon het controleert.
 
-#### Deel 2: Valideer Regeltotaal tegen Factuurtotaal
+## Voordat u het gebruikt
 
-Dit gedeelte berekent het totaalbedrag van alle regels in een factuur en vergelijkt dit met het gerapporteerde factuurtotaal om hun consistentie te valideren.
+* De tabel `INVOICE_TABLE`, de kolommen `TOTAL_AMOUNT` en `QUANTITY` en het veld `net_amount` zijn voorbeelden; gebruik de namen van uw documenttype.
+* Het script markeert regels met `is_deleted`; het gebruikt `remove_rows_from_table()` niet. Test het op voorbeelddocumenten en controleer de regelposten op het validatiescherm voordat u erop vertrouwt. Om rijen op positie te verwijderen, zie [Tabelfuncties](../table-functions.md#remove\_rows\_from\_table).
+* De tolerantie van 0,05 is een voorbeeld. [Tabelsom Validatie](table-sum-validation.md) gebruikt 0,01; kies één waarde voor al uw scripts.
 
-* **Initialiseer Regeltotaal:** Begint met het instellen van een variabele `lines_total` op 0.0 om het totaalbedrag van alle regels te accumuleren.
-* **Som Regelbedragen:** Itereert over elke rij in de `INVOICE_TABLE`, haalt het `TOTAL_AMOUNT` uit elke rij en voegt dit toe aan `lines_total`.
-* **Haal Factuurtotaal Op en Converteer:** Haalt het totale factuurbedrag op met behulp van een hulpfunctie `get_field_value` en converteert het naar een drijvende-kommagetal.
-* **Vergelijk Totalen:** Ten slotte controleert het of het absolute verschil tussen het berekende regeltotaal (`lines_total`) en het gerapporteerde factuurtotaal (`total_amount`) een drempel van 0,05 overschrijdt. Als dat zo is, markeert het het veld factuurtotaal als ongeldig met behulp van een andere hulpfunctie `set_field_as_invalid`, met vermelding van een afwijking.
+## Trigger
+
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
+
+## Volledig Script
 
 ```python
-##################################################
-# Regels met lege hoeveelheid en bedrag verwijderen
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
 
+if table:
+    # Stap 1: regels met lege hoeveelheid en bedrag als verwijderd markeren
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # regels met niet-numerieke waarden ongemoeid laten
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
+    # Stap 2: de som van de resterende regels vergelijken met het nettobedrag
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-##################################################
-# Einde: Regels met lege hoeveelheid en bedrag verwijderen
-##################################################
-
-##################################################
-# Regeltotaal valideren tegen factuurtotaal
-##################################################
-lines_total = 0.0
-# Regeltotalen ophalen
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Factuurtotaal ophalen
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Regeltotalen vergelijken met factuurtotaal
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# Einde: Regeltotaal valideren tegen factuurtotaal
-##################################################
-
-
-
-
-
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### Samenvatting
+## Stapsgewijze Uitleg
 
-Het script zorgt effectief voor gegevensintegriteit door:
+1. **De tabel lezen** `INVOICE_TABLE`. Er gebeurt niets als het document zo'n tabel niet heeft.
+2. **Lege regels markeren**: een regel wordt als verwijderd gemarkeerd wanneer hoeveelheid en regelbedrag beide nul of leeg zijn.
+3. **De resterende regels optellen** (verwijderde regels worden overgeslagen).
+4. **Vergelijken** van de som met het nettobedrag. Is het verschil groter dan 0,05, dan wordt het nettobedrag ongeldig gemarkeerd met de code `AMOUNTS_MISMATCH` en de melding "Invoice total mismatches lines total".
 
-1. Gegevensrijen te verwijderen die niet bijdragen aan het financiële totaal van de factuur vanwege ontbrekende hoeveelheden of bedragen.
-2. De consistentie te valideren tussen de som van individuele regelbedragen en het totale factuurtotaal, waarbij afwijkingen worden gemarkeerd voor verdere actie.
+Dit helpt de gegevens consistent te houden voor een ERP-systeem dat exacte bedragen verwacht.
 
-Deze automatisering helpt bij het onderhouden van nauwkeurige financiële gegevens en kan cruciaal zijn voor systemen zoals ERP die nauwkeurige gegevens vereisen voor boekhouding en financiële rapportage.
+## Gebruikte Functies
 
-
+- [get\_column\_value()](../table-functions.md#get\_column\_value) — Kolomwaarden uit rijen lezen
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Het nettobedrag lezen
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Een validatiemelding tonen

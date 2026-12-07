@@ -8,8 +8,8 @@ Een transformatie wijzigt bestaande gegevens; zij voert niet opnieuw OCR uit. Zi
 
 **Voorbeeld:** Een cel van een gegevenstabel bevat `STK`. Een waardetoewijzing die voor de leverancier geldt, schrijft `PCE`. De daaropvolgende PO matching gebruikt dan de genormaliseerde eenheidscode. Test ook een waarde die al genormaliseerd is en een waarde waarop de regel niet van toepassing zou moeten zijn.
 
-1. **Aanleiding:** Tijdens de verwerking kunnen regels na de extractie lopen. In nieuwere versies voegt **Run after lookup population (before PO match)** een doorgang na de lookup toe. Regels die eenmalig lopen en die optie gebruiken, worden tijdens de doorgang na de extractie tegengehouden. Het opslaan van gewijzigde extractiegegevens kan de regels ook opnieuw laten lopen.
-2. **Volgorde:** Binnen één run worden de scopes in deze volgorde verwerkt: **Header field → Routing → Table rows → Table column**. Binnen elke scope bepalen prioriteit en key de volgorde.
+1. **Aanleiding:** Regels lopen na de extractie en opnieuw telkens wanneer het document wordt opgeslagen met gewijzigde extractiegegevens. De optie **Also run after master data lookup** voegt een extra doorgang toe na de stamgegevenslookup en vóór de PO-matching.
+2. **Volgorde:** Binnen één run worden de scopes in deze volgorde verwerkt: **Header field**- en **Field group**-regels samen (op prioriteit) → **Routing** → **Table rows** → **Table column**. Binnen een scope bepalen prioriteit en rule key de volgorde. Alle passende regels lopen, na elkaar; er is geen "eerste treffer wint" (zie [Als meerdere regels hetzelfde doel schrijven](#als-meerdere-regels-hetzelfde-doel-schrijven)).
 3. **Effect:** Een regel op een gegevenstabel kan regelitems wijzigen of verwijderen. Daardoor kunnen het aantal rijen en de voorwaarden voor purchase order matching veranderen. Het vervangen van rijen die al gematcht zijn, kan een bestaande toewijzing verwijderen.
 4. **Controle:** Vergelijk invoer, voorbeeld en opgeslagen resultaat. Wanneer uitvoeringslogging is ingeschakeld, toont het conditiespoor waarom een regel is toegepast of overgeslagen.
 
@@ -26,11 +26,12 @@ Een transformatie wijzigt bestaande gegevens; zij voert niet opnieuw OCR uit. Zi
 **Scope:** Een regel geldt voor een van de volgende zaken:
 
 * een **header field** (factuurnummer, valuta, btw-nummer van de leverancier …),
+* een **veldgroep**: een veld in een herhaalbare groep van de lay-out, eenmaal per exemplaar van de groep verwerkt,
 * een **kolom** in elke rij van een gegevenstabel (eenheid, artikelnummer, prijsbasis …),
 * de **rijen** van een gegevenstabel (ze wissen, een rij toevoegen),
 * een **attribuut van het document** — momenteel de sub-organisatie waartoe het behoort (**Routing**).
 
-Elke regel **leest** een waarde, stuurt die door een korte **pijplijn** van stappen en **schrijft** het resultaat terug. De uitvoering hangt af van de geconfigureerde fase. Controleer de configuratie van de regel en het uitvoeringsspoor voordat u op een volgorde ten opzichte van lookup, validatie of scripts vertrouwt. De optie na de lookup en het gedrag bij eenmalige uitvoering worden hieronder uitgelegd.
+Elke regel **leest** een waarde, stuurt die door een korte **pijplijn** van stappen en **schrijft** het resultaat terug. Regels lopen vóór purchase order matching; zie [Wanneer regels lopen](#wanneer-regels-lopen) voor de exacte doorgangen. Moet een regel in een vaste volgorde ten opzichte van validatie of scripts lopen, controleer dan eerst het uitvoeringslogboek.
 
 Transformation rules vervangen het grootste deel van de kleine scripts die organisaties vroeger schreven voor "dit formulierveld altijd trimmen", "de eenheidscodes van deze leverancier toewijzen", "het voorvoegsel toevoegen dat ons ERP verwacht" of "de regels van deze leverancier samenvoegen tot één totaalregel" — met een formulier, een live voorbeeld en zonder code.
 
@@ -51,11 +52,11 @@ Transformation rules vervangen het grootste deel van de kleine scripts die organ
 
 ## Transformatiregels inschakelen
 
-Transformation rules worden **per documenttype** ingeschakeld door een **organisatiebeheerder**.
+Transformation rules worden **per documenttype** ingeschakeld door een **organisatiebeheerder**. De schakelaar staat **standaard uit**: zolang hij voor een documenttype uit staat, loopt geen van de regels ervan, ook al bestaan er regels.
 
 1. Ga naar **Settings → Document Processing → Document Types**.
 2. Klik op het pictogram **settings** (tandwiel) op de workflowkaart van het documenttype.
-3. Open **Transformation Rules** en zet de schakelaar aan. Klik op **Manage transformation rules** om de lijst te openen.
+3. Open **Transformation Rules** en zet de schakelaar aan (hij staat uit totdat u dat doet). Klik op **Manage transformation rules** om de lijst te openen.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>De schakelaar Transformation Rules in de aanvullende instellingen van een documenttype</p></figcaption></figure>
 
@@ -63,7 +64,35 @@ De workflowkaart van het documenttype toont nu een link **Transformation Rules**
 
 ## De regellijst
 
-De lijst toont alle regels van het documenttype in de volgorde waarin ze lopen, elk met een samenvatting van één zin ("When invoice\_id is abcd, take invoice\_id, make it UPPERCASE, and save it back."), hun scope (**Header**, **Table**, **Column**, **Routing**), het aantal stappen, de bron en of **Log execution** aan staat. Filter op scope en op **Active / Inactive**, zoek, en gebruik het menu **⋮** om een regel te dupliceren of te verwijderen.
+De lijst toont alle regels van het documenttype, gesorteerd op **prioriteit** en daarna op naam. Dit is **niet** de volgorde waarin de regels lopen: wanneer een document wordt verwerkt, komt eerst de scope (zie [Wanneer regels lopen](#wanneer-regels-lopen)); de prioriteit bepaalt alleen de volgorde binnen een scope.
+
+### Wat een regelkaart toont
+
+* **Rangnummer en sleepgreep** links (zie [De volgorde wijzigen](#de-volgorde-wijzigen)).
+* De **naam** van de regel en de samenvatting van één zin van wat hij doet.
+* **Chips**: de scope (**Header**, **Table rows**, **Table column**, **Field group**, **Routing**), het aantal stappen, **once per doc** (Run only once per document), **after lookup** (Also run after master data lookup), de bron van de regel (zie hieronder), **created via assistant/MCP** (de regel is gemaakt door de Settings-assistent of via de MCP-interface, niet in de bouwer) en **Log execution** wanneer logging aan staat.
+* Wie de regel wanneer heeft gewijzigd.
+* Een schakelaar **Active**. Een regel uitschakelen bewaart hem maar stopt hem met lopen. Een **System default**-regel in- of uitschakelen maakt een eigen kopie ervan.
+* Een menu **⋮** met **Customize** (system default-regels), **Duplicate**, **Reset to default** (aangepaste systeemregels) en **Delete**.
+
+Boven de lijst kunt u zoeken, filteren op scope (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) en op **Active / Inactive**, en **Export**, **Import** en **New rule** gebruiken.
+
+Regels komen uit drie bronnen, net als bij validation rules, weergegeven in drie kleuren met een legenda: **System default**-regels die met DocBits worden meegeleverd (gebruik **Customize** voor een bewerkbare kopie), **Customized** systeemregels (**Reset to default** herstelt het origineel) en **Custom** regels die u zelf hebt gemaakt.
+
+### De volgorde wijzigen
+
+Sleep een regelkaart aan zijn greep naar een nieuwe positie. DocBits slaat de nieuwe volgorde op als **prioriteit** van de regels (0, 1, 2 …); regels met een lager nummer lopen binnen hun scope eerder. Alleen regels waarvan de positie is veranderd, worden opgeslagen. Slepen is alleen beschikbaar zolang geen zoekopdracht of filter actief is. Verplaatst u een **System default**-regel, dan maakt DocBits eerst een eigen kopie ervan.
+
+Gebruik de volgorde bewust wanneer twee regels hetzelfde doel schrijven (zie hieronder).
+
+### Regels exporteren en importeren
+
+**Export** opent een keuzelijst waarin u de te exporteren regels kiest; DocBits downloadt ze als één JSON-bestand (`transformation_rules_<documenttype>_<datum>.json`). **Import** neemt zo'n bestand aan via slepen en neerzetten of bestandsselectie. Bestaat er al een regel met dezelfde key, dan kiest u hoe het conflict wordt afgehandeld:
+
+* **Skip**: de bestaande regel behouden en de geïmporteerde negeren.
+* **Rename**: de regel onder een nieuwe key importeren naast de bestaande.
+
+Wanneer de import klaar is, toont een resultaatlijst per regel of hij **created**, **revived**, **renamed**, **skipped** of **failed** is. Gebruik export en import om regels tussen documenttypen of omgevingen te verplaatsen. Controleer de geïmporteerde regels in de live preview voordat u erop vertrouwt.
 
 Regels komen uit drie bronnen, net als bij validation rules: **System default**-regels die met DocBits worden meegeleverd (klik op **Customize** voor een bewerkbare kopie), **Customized** systeemregels (**Reset to Default** herstelt het origineel) en **Custom** regels die u zelf hebt gemaakt.
 
@@ -71,7 +100,7 @@ Regels komen uit drie bronnen, net als bij validation rules: **System default**-
 
 Klik op **New rule**. De builder heeft drie stappen aan de linkerkant en een **Live preview** aan de rechterkant. Bovenaan vat hij de regel in één zin samen terwijl u hem opbouwt.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Transformation scopes: header field, table rows, table column and routing."><figcaption><p>Transformatiescopes: header field, table rows, table column en routing.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="De scopekaarten van de regelbouwer (header field, table rows, table column en routing; de kaart Field group staat niet op deze oudere schermafbeelding)."><figcaption><p>De scopekaarten van de regelbouwer. In de huidige versie volgt na <strong>Table column</strong> een vijfde kaart, <strong>Field group</strong>.</p></figcaption></figure>
 
 ### Stap 1 — Wat & waar
 
@@ -83,8 +112,9 @@ Klik op **New rule**. De builder heeft drie stappen aan de linkerkant en een **L
 | **Table rows**   | hele regelitem-rijen — ze wissen of rijen toevoegen        | een gegevenstabel, bijv. `INVOICE_TABLE`            | eenmalig per document |
 | **Table column** | een waarde in elke regelitem-rij                           | een gegevenstabel en een kolom, bijv. `INVOICE_TABLE` / `UNIT` | eenmalig per rij |
 | **Routing**      | een attribuut van het document — momenteel de sub-organisatie | _sub-organisatie_                                  | eenmalig per document |
+| **Field group** | een veld in een herhaalbare groep van de lay-out (subgroep) | een veldgroep en het veld erin; de bron kan een ander veld van dezelfde groep zijn | eenmalig per exemplaar van de groep |
 
-Voer daarna de **Rule Name** in (de **Rule key** wordt daarvan afgeleid), kies het **Target field** / **Table name** / **Target column** en optioneel een **Description**. **Log execution** schrijft één logboekregel per toepassing — handig terwijl u een regel afstelt.
+Bij **Field group** kiest u ook de groep onder **Field group**; de keuzelijst is leeg wanneer geen lay-out van het documenttype een herhaalbare groep heeft. Voer daarna de **Rule Name** in (de **Rule key** wordt daarvan afgeleid), kies het **Target field** / **Table name** / **Target column** en optioneel een **Description**. **Log execution** schrijft één logboekregel per toepassing — handig terwijl u een regel afstelt.
 
 ### Stap 2 — Wanneer hij loopt
 
@@ -96,7 +126,7 @@ Twee opties bepalen hoe vaak de regel geldt:
 | Optie                                             | Effect                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Run only once per document**                    | Normaal lopen regels bij elke opslag opnieuw. Met deze optie past de regel **hoogstens één keer** toe op een document en is daarna klaar met dat document. Een doorgang waarin de voorwaarden niet kloppen, telt niet, dus de regel kan bij een latere opslag alsnog toegepast worden. Nodig voor stappen die de waarde bij elke opslag opnieuw zouden wijzigen (zie [Idempotentie](./#run-once-and-idempotency)) en voor gegevenstabelregels die de regels niet opnieuw mogen opbouwen. |
-| **Run after lookup population (before PO match)** | _(nieuwere versies)_ Voert de regel uit in een extra doorgang nadat de lookupgegevens (bijvoorbeeld stamgegevens van leveranciers) zijn ingevuld, en vóór purchase order matching. Gebruik dit wanneer de regel een waarde nodig heeft die een lookup levert. De regel loopt ook op de gebruikelijke fasen. Een eenmalige regel met deze optie wordt tijdens de doorgang na de extractie tegengehouden; als de lookup wordt overgeslagen, kan een latere doorgang hem alsnog toepassen.      |
+| **Also run after master data lookup** | Voert de regel uit in een extra doorgang nadat de lookupgegevens (bijvoorbeeld stamgegevens van leveranciers) zijn ingevuld, en vóór purchase order matching. Gebruik dit wanneer de regel een waarde nodig heeft die een lookup levert. De regel loopt ook op de gebruikelijke fasen. Een eenmalige regel met deze optie wordt tijdens de doorgang na de extractie tegengehouden; als de lookup wordt overgeslagen, kan een latere doorgang hem alsnog toepassen. |
 
 ### Stap 3 — De pijplijn
 
@@ -187,7 +217,7 @@ Header field **Purchase Order** · alleen wanneer _Purchase Order is empty_ · *
 
 <figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>De regel en zijn live voorbeeld: <code>po-4711</code> wordt <code>PO-4711</code> in <code>purchase_order</code>. Voorbeeldregel op een testdocumenttype.</p></figcaption></figure>
 
-Sommige leveranciers drukken het ordernummer af waar de extractie het factuurnummer verwacht. Dan staat in **Invoice Number** het PO-nummer en is **Purchase Order** leeg, en vindt de purchase order matcher niets om te matchen. Deze regel kopieert de waarde voordat het matchen begint. In een test op een ontwikkelsysteem ging een document met precies dit probleem van _not matched_ naar _fully matched_ (2 of 2 lines) toen het met de regel werd opgeslagen. De regel loopt alleen zolang **Purchase Order** leeg is, dus hij overschrijft nooit een nummer dat correct is geëxtraheerd.
+Sommige leveranciers drukken het ordernummer af waar de extractie het factuurnummer verwacht. Dan staat in **Invoice Number** het PO-nummer en is **Purchase Order** leeg, en vindt de purchase order matcher niets om te matchen. Deze regel kopieert de waarde voordat het matchen begint. Een document met precies dit probleem kan van _not matched_ naar _fully matched_ gaan zodra het met de regel wordt opgeslagen. De regel loopt alleen zolang **Purchase Order** leeg is, dus hij overschrijft nooit een nummer dat correct is geëxtraheerd.
 
 ### Artikelnummers vergelijkbaar maken voor purchase order matching
 
@@ -224,15 +254,24 @@ Een **Routing**-regel wijzigt geen formulierveld. Hij stempelt een attribuut op 
 
 ## Wanneer regels lopen
 
-* **Tijdens de verwerking**, na de extractie, met een extra doorgang na de lookup voor regels die daar in nieuwere versies voor zijn geconfigureerd. Een eenmalige regel met die optie wordt tijdens de doorgang na de extractie tegengehouden; als de lookup wordt overgeslagen, kan een latere doorgang hem alsnog toepassen. De relatieve volgorde van scripts hangt af van hun trigger.
+* **Tijdens de verwerking**, na de extractie, met een extra doorgang na de stamgegevenslookup voor regels waarbij **Also run after master data lookup** aan staat. Een eenmalige regel met die optie wordt tijdens de doorgang na de extractie tegengehouden; als de lookup wordt overgeslagen, kan een latere doorgang hem alsnog toepassen. De relatieve volgorde van scripts hangt af van hun trigger.
 * Bij **elke opslag** van het document waarin de geëxtraheerde gegevens zijn gewijzigd. Regels zonder **Run only once per document** worden elke keer opnieuw toegepast.
-* Binnen één doorgang lopen regels scope voor scope in deze volgorde: **Header → Routing → Table rows → Table column**. Een kolomregel geldt dus ook voor rijen die een gegevenstabelregel net heeft toegevoegd. Binnen een scope lopen regels op prioriteit en dan op key.
+* Binnen één doorgang lopen regels in deze volgorde: **Header**- en **Field group**-regels samen (op prioriteit) → **Routing** → **Table rows** → **Table column**. Een kolomregel geldt dus ook voor rijen die een gegevenstabelregel net heeft toegevoegd. Binnen een scope lopen regels op prioriteit en dan op rule key. De volgorde van de lijst op de instellingenpagina (prioriteit over alle scopes heen) is dus niet de uitvoervolgorde over scopes heen.
+
+### Als meerdere regels hetzelfde doel schrijven
+
+DocBits stopt niet bij de eerste passende regel. **Elke regel waarvan de voorwaarde klopt, loopt**, na elkaar, en elke regel schrijft zijn doel. Schrijven twee regels hetzelfde veld, dan overschrijft de regel die later loopt het resultaat van de eerdere. Geef de voorkeur aan één regel per doel, of stel de prioriteit in (slepen en neerzetten) zodat de regel die moet winnen als laatste loopt.
+
+### Fouten
+
+* Als de voorwaarde van een regel niet kan worden geëvalueerd, geldt de regel als **niet passend** en wordt hij overgeslagen; de fout wordt naar de logs geschreven.
+* Als een reguliere expressie in een stap **Extract** of **Find & replace** te lang duurt, stopt DocBits haar en laat de waarde **ongewijzigd**.
 
 ### Eenmalig lopen en idempotentie
 
 De meeste stappen geven hetzelfde resultaat wanneer ze op hun eigen uitvoer lopen — een getrimde waarde trimmen, `PCE` opnieuw toewijzen, een voorvoegsel toevoegen dat er al staat. Deze regels kunnen veilig bij elke opslag lopen.
 
-De huidige editor behandelt **Take a slice**, **Extract** en **Find & replace** als positieafhankelijke stappen en vereist **Read from another field**, zodat hun invoer gescheiden blijft van het doel. **Run only once per document** heft die beperking niet op. Waar de eis een voorwaardelijke vervanging van een voorvoegsel is, gebruikt u de [twee Affix-stappen in de PO-voorvoegselhandleiding](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix).
+De huidige editor behandelt **Take a slice**, **Extract** en **Find & replace** als positieafhankelijke stappen en vereist **Read from another field**, zodat hun invoer gescheiden blijft van het doel. **Run only once per document** heft die beperking niet op. Waar de eis een voorwaardelijke vervanging van een voorvoegsel is, gebruikt u de [twee Affix-stappen in het PO-voorvoegselvoorbeeld](correct-po-number-ocr-error.md).
 
 ## Transformatiregels en purchase order matching
 
@@ -253,7 +292,7 @@ Regels op gegevenstabellen en kolomregels wijzigen wat de PO-matcher ziet:
 
 ## Logs
 
-Met **Log execution** aan wordt elke toepassing van de regel geschreven naar **Document Types → (document type) → Logs**, met de uitkomst (toegepast, geen wijziging, overgeslagen), het document en — voor overgeslagen regels — het conditiespoor dat uitlegt waarom. Zie [Het conditiespoor in de logs lezen](../rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
+Met **Log execution** aan wordt elke toepassing van de regel geschreven naar **Document Types → (document type) → Logs**, met de uitkomst (toegepast, geen wijziging, overgeslagen), het document en — voor overgeslagen regels — het conditiespoor dat uitlegt waarom. Zie [Regeluitvoeringslogboeken](../rule-execution-logs.md) en [Het conditiespoor lezen](../rule-conditions-applies-when.md#het-voorwaardespoor-in-de-logboeken-lezen).
 
 ## Best practices
 
@@ -273,7 +312,8 @@ Met **Log execution** aan wordt elke toepassing van de regel geschreven naar **D
 | Een gegevenstabel krijgt bij elke opslag één rij meer                    | Een stap **Add a row** zonder **Clear all rows** ervoor. Voeg eerst de wisstap toe, of schakel run once in.                                                                                                                         |
 | De purchase order-match gaat verloren na opslaan                         | Een gegevenstabelregel heeft de gematchte regels vervangen. De reden op het document noemt de regel; laat de regel dezelfde regels reproduceren, of zet hem op eenmalig lopen.                                                      |
 | Een matchingregel loopt nooit na de transformatie                         | De regel heeft het aantal regels gewijzigd; pas de activeringsvoorwaarde van de matchingregel aan.                                                                                                                                  |
-| De regel heeft een waarde uit stamgegevens van leveranciers nodig, maar die is nog leeg | Schakel **Run after lookup population (before PO match)** in.                                                                                                                                                    |
+| De regel heeft een waarde uit stamgegevens van leveranciers nodig, maar die is nog leeg | Schakel **Also run after master data lookup** in. |
+| Een veld heeft een andere waarde dan de regel zou moeten schrijven | Mogelijk schrijft een andere regel later hetzelfde doel. Controleer de volgorde in de lijst (rangnummer) en de uitvoervolgorde per scope; de latere regel wint. |
 | Een datum wordt niet geherformatteerd                                    | Reformat date verwacht `YYYY-MM-DD` als invoer.                                                                                                                                                                                      |
 
 ## Gerelateerd
@@ -285,4 +325,4 @@ Met **Log execution** aan wordt elke toepassing van de regel geschreven naar **D
 
 ## Uitgebreide praktijktraining
 
-[Volledig praktisch overzicht en negen beheerdershandleidingen](complete-practical-guide.md) behandelen alle beoordeelde transformatiebewerkingen, geteste voorbeelden, tegenvoorbeelden en de huidige beperkingen van het voorbeeld.
+[Transformatieregels: uitgewerkte voorbeelden](complete-practical-guide.md) verzamelt geteste invoer en resultaten per stap, tegenvoorbeelden, de beperkingen van het voorbeeld en negen korte videohandleidingen.

@@ -1,12 +1,16 @@
 # Auto-Export op Basis van Voorwaarden
 
+{% hint style="danger" %}
+**Risico:** Dit script verplaatst documenten richting export zonder handmatige controle. Schakel het alleen in nadat u het in een testorganisatie hebt getest, houd de voorwaarden strikt en controleer de eerste live resultaten. De statusnaam `ready_for_export` moet in uw verwerkingsflow bestaan; zie [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update\_document\_status\_with\_doc\_id).
+{% endhint %}
+
 ## Wat doet dit script?
 
 Stelt automatisch de documentstatus in op "ready for export" wanneer aan specifieke voorwaarden is voldaan: de leverancier is een bekende/vertrouwde leverancier EN het factuurbedrag ligt onder een drempelwaarde. Dit slaat handmatige validatie over voor laagrisicofacturen.
 
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 
@@ -21,7 +25,7 @@ except ValueError:
     net_float = 0
 
 # Vertrouwde leveranciers definiëren voor auto-export
-auto_export_suppliers = ["OFFICEDEPOT", "STAPLES", "AMAZON"]
+auto_export_suppliers = ["SUPPLIER_A", "SUPPLIER_B", "SUPPLIER_C"]  # vervang door uw goedgekeurde leveranciers, in hoofdletters en zonder spaties
 
 # Auto-export voor bekende leveranciers met kleine bedragen
 if any(s in supplier for s in auto_export_suppliers) and net_float < 500:

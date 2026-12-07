@@ -1,43 +1,42 @@
-# Script voor het Berekenen van Totale Kosten voor Docbits
+# Totale Kosten Berekenen
 
-Het "Calculating Total Charges" script automatiseert het proces van het optellen van verschillende kosten en extra bedragen binnen factuurdocumenten. Deze handleiding leidt u door de scriptconfiguratie, logica en toepassing om nauwkeurige totale kostenberekeningen in uw documenten te garanderen.
+## Wat doet dit script?
 
-### Doel
+Telt extra kosten op, hier vracht en verpakking, en schrijft de som naar het veld `total_charges`. Gebruik het wanneer uw documenten de kosten in aparte velden dragen en de export één totaal nodig heeft.
 
-Dit script biedt een dynamische manier om de totale kosten op een factuur te berekenen door verschillende soorten kosten op te tellen, zoals basiskosten, vracht (Fracht) en verpakking (Verpackung). Het werkt vervolgens het veld voor totale kosten van de factuur bij met de berekende som, waardoor nauwkeurige factureringsinformatie wordt gegarandeerd.
+## Voordat u het gebruikt
 
-### Scriptoverzicht
+De veldnamen `additional_amount_2` (vracht) en `additional_amount` (verpakking) en het doelveld `total_charges` zijn voorbeelden. Vervang ze door de velden van uw documenttype.
 
-Het script haalt waarden op uit opgegeven velden, converteert ze naar drijvende-kommagetallen, telt ze op en werkt vervolgens het veld `total_charges` bij met het resultaat. Als het veld `total_charges` niet bestaat, maakt het script dit veld aan en stelt de waarde dienovereenkomstig in.
+## Trigger
 
-#### Codefragment
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
+
+## Volledig Script
 
 ```python
-total_charges = get_field_value(fields_dict, 'total_charges', None)
-fracht = get_field_value(fields_dict, 'additional_amount_2', None)
-verpackung = get_field_value(fields_dict, 'additional_amount', None)
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Totaal initialiseren op 0
-total = 0
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # waarden negeren die geen gewoon getal zijn
 
-# Vracht optellen bij totaal als het bestaat
-if fracht:
-    fracht = float(fracht)
-    total += fracht
-
-# Verpakking optellen bij totaal als het bestaat
-if verpackung:
-    verpackung = float(verpackung)
-    total += verpackung
-
-# Totaal opmaken naar twee decimalen
-formatted_total = "{0:.2f}".format(total)
-
-# Controleren of het veld total_charges bestaat en dienovereenkomstig bijwerken of aanmaken
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', formatted_total)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', formatted_total)
+# set_field_value maakt het veld aan als het niet bestaat
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## Stapsgewijze Uitleg
+
+1. **De bedragen voor vracht en verpakking lezen** met `get_field_value()`.
+2. **De waarden optellen die getallen zijn**. Lege velden tellen als 0 en een waarde die geen gewoon getal is, wordt overgeslagen in plaats van het script te stoppen.
+3. **De som schrijven** met twee decimalen naar `total_charges`. Het veld wordt automatisch aangemaakt als het niet bestaat.
+
+## Gebruikte Functies
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Veldwaarde lezen
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Veldwaarde schrijven, maakt het veld aan indien nodig

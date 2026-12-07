@@ -4,9 +4,14 @@
 
 Maakt een goedkeuringstaak aan wanneer het factuurtotaal een drempelwaarde overschrijdt (bijv. 100.000). De taak wordt toegewezen aan de groep "Finance Approval" en activeert een e-mailnotificatie om tijdige beoordeling te garanderen.
 
+## Voordat u het gebruikt
+
+* Er moet een gebruikersgroep met de naam "Finance Approval" bestaan (zie `get_group_by_name()`). Bestaat die niet, dan wordt de taak zonder toegewezene aangemaakt.
+* De drempel van 100.000 staat vast in het script en de valuta wordt niet gecontroleerd. Pas het getal aan, of vergelijk ook het valutaveld, als u meerdere valuta verwerkt.
+
 ## Trigger
 
-`AFTER_FORMATTING` op documenttype **INVOICE**
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
 ## Volledig Script
 

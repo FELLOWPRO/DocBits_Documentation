@@ -4,23 +4,20 @@
 
 <figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-02-dubletten-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-02-dubletten-nl-light-20261029.png" alt="Detecteer duplicaten en neem een weloverwogen beslissing"></picture><figcaption><p>Detecteer duplicaten en neem een weloverwogen beslissing</p></figcaption></figure>
 
-DocBits vergelijkt de geconfigureerde velden binnen het geselecteerde tijdvenster. Wanneer er een match wordt gevonden, opent u de duplicaatwaarschuwing en vergelijkt u de documenten voordat u doorgaat of archiveert. Het blokkeren van dubbele exporten is een aparte instelling; een match archiveert niet automatisch een document.
-
-
-Gebruik **Duplicaatdetectie** om documenten te markeren die binnen een gekozen periode overeenkomen met een ander document op geselecteerde velden. De opties behoren bij elk documenttype.
+Duplicaatdetectie behoedt u ervoor hetzelfde document twee keer te betalen of te boeken, bijvoorbeeld wanneer een leverancier een factuur per e-mail en daarna nog eens per post stuurt. DocBits vergelijkt de velden die u kiest met andere documenten van hetzelfde documenttype binnen een tijdvenster en markeert overeenkomsten. Een gemarkeerd document wordt niet automatisch gearchiveerd of geblokkeerd: een gebruiker vergelijkt de documenten en beslist. Het blokkeren van de export van duplicaten is een aparte schakelaar.
 
 ## De instellingen openen
 
-1. Open **Instellingen → Documenttypen**.
-2. Selecteer bij het documenttype dat u wilt configureren **Meer Instellingen**.
-3. Open in **Meer Instellingen** het onderdeel **Duplicaatdetectie**.
+1. Open **Instellingen → Documentverwerking → Documenttypen**.
+2. Selecteer op de kaart van het documenttype dat u wilt configureren het **tandwielpictogram** om **Meer Instellingen** te openen.
+3. Klap **Duplicaatdetectie** uit.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc664-duplicate-settings-off-nl-20261011.png" alt="Meer Instellingen voor Factuur met geopend onderdeel Duplicaatdetectie en uitgeschakelde detectieopties"><figcaption><p>De Factuur-instellingen tonen vier aparte schakelaars. De selectors voor velden en interval verschijnen wanneer detectie is ingeschakeld.</p></figcaption></figure>
 
 ## Kies wat als duplicaat geldt
 
 1. Zet **Detectie van dubbele documenten** aan. De selectors **Duplicaatdetectievelden** en **Duplicaatdetectie-interval** verschijnen.
-2. Selecteer de velden die moeten overeenkomen. Voor een factuur kunt u bijvoorbeeld **Factuurnummer** en **Leveranciersnaam** kiezen. Kies velden die documenten in uw eigen proces onderscheiden.
+2. Selecteer de velden die moeten overeenkomen. Voor een factuur kunt u bijvoorbeeld **Factuurnummer** en **Leveranciersnaam** kiezen. Kies velden die in uw eigen proces hetzelfde document identificeren. Te weinig velden (bijvoorbeeld alleen **Leveranciers-ID**) markeren veel echte documenten als duplicaat; te veel velden (bijvoorbeeld inclusief de datum) laten echte duplicaten door wanneer één waarde anders wordt gelezen.
 3. Kies een interval: **1 maand**, **3 maanden (aanbevolen)**, **6 maanden** of **1 jaar**. Een langer interval controleert een breder datumbereik en kan langer laden.
 
 Elke wijziging wordt direct bij het uitvoeren opgeslagen; er is geen aparte Save-knop in dit onderdeel. Als u de detectie uitschakelt, worden de selectors voor velden en interval verborgen.
@@ -29,7 +26,15 @@ Elke wijziging wordt direct bij het uitvoeren opgeslagen; er is geen aparte Save
 
 <figure><img src="../../../../../.gitbook/assets/dbdc664-duplicate-interval-options-nl-20261011.png" alt="Menu Duplicaatdetectie-interval met 1 maand, 3 maanden, 6 maanden en 1 jaar"><figcaption><p>3 maanden staat in het menu gemarkeerd als aanbevolen interval.</p></figcaption></figure>
 
-Voor **Factuur** biedt dit onderdeel ook **Detectie van dubbele facturen**, **Dubbele documentexport blokkeren** en **Negeer de belastingvrije lijn**. Dit zijn aparte schakelaars; schakel alleen het gedrag in dat uw factuurproces nodig heeft. De extra schakelaars worden voor andere documenttypen niet getoond.
+## Extra schakelaars voor facturen
+
+Voor **Factuur** biedt het onderdeel ook drie aparte schakelaars, elk gemarkeerd als **Aanbevolen**. Ze worden voor andere documenttypen niet getoond. Schakel alleen het gedrag in dat uw factuurproces nodig heeft.
+
+| Schakelaar | Wat er gebeurt | Wanneer te gebruiken |
+| --- | --- | --- |
+| **Detectie van dubbele facturen** | Voor facturen die nog in behandeling zijn (klaar voor validatie, wachtend op goedkeuring of wachtend op export) worden gerelateerde facturen van dezelfde leverancier opgezocht en beschikbaar gesteld voor vergelijking. | Wanneer gebruikers eerdere facturen van dezelfde leverancier moeten zien terwijl ze een nieuwe factuur controleren. |
+| **Dubbele documentexport blokkeren** | Een document dat als duplicaat is gemarkeerd, kan niet worden geëxporteerd. Alleen het latere document wordt geblokkeerd, niet het eerdere. De export mislukt met de melding dat het document als duplicaat is gemarkeerd en dat de organisatie-instellingen het exporteren van duplicaten niet toestaan. | Wanneer een dubbele boeking in het ERP kostbaar zou zijn. Gebruikers moeten het duplicaat dan vóór de export oplossen (bijvoorbeeld door het te archiveren); een ten onrechte gemarkeerd document wordt dus tegengehouden totdat iemand beslist. |
+| **Negeer de belastingvrije lijn** (standaard aan) | Belastingvrije factuurregels blijven buiten beschouwing wanneer de belastingregels voor de export worden opgebouwd. | Wanneer uw ERP alleen belastingregels verwacht voor belaste bedragen. Controleer een testexport, want een ontbrekende belastingregel verandert wat er wordt geboekt. |
 
 ## Een gemarkeerd document bekijken
 

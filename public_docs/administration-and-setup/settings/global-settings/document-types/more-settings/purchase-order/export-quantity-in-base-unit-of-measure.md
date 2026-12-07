@@ -2,14 +2,14 @@
 
 De schakelaar **Export quantity in base unit of measure** staat in het gedeelte **Purchase Order** van de **More Settings** van een documenttype. Hij wijzigt de hoeveelheid en de eenheidsprijs die de Infor ERP / SAP-export voor gematchte inkooporderregels wegschrijft.
 
-U opent hem onder **Settings → Document Types**, selecteert het tandwielpictogram (**More Settings**) op de kaart van het documenttype en klapt **Purchase Order** open.
+U opent hem onder **Instellingen → Documentverwerking → Documenttypen**, selecteert het tandwielpictogram (**More Settings**) op de kaart van het documenttype en klapt **Purchase Order** open.
 
 ## Wat de schakelaar doet
 
 * **Off:** DocBits exporteert de hoeveelheid en de eenheidsprijs in de eenheid van de factuur.
 * **On:** DocBits rekent de hoeveelheid en de eenheidsprijs van elke gematchte inkooporderregel met de conversiefactor ervan om naar de basiseenheid van die inkooporderregel en schrijft de code van de basiseenheid in plaats van de code van de gefactureerde eenheid.
 
-Een regel zonder conversiefactor wordt ongewijzigd geëxporteerd; een ontbrekende factor blokkeert de export dus niet.
+Heeft de inkooporderregel bijvoorbeeld als basiseenheid stuks en een conversiefactor van 12 voor de eenheid *doos*, dan wordt een factuurregel van 2 dozen als 24 stuks geëxporteerd en wordt de eenheidsprijs omgerekend naar de prijs per stuk. Een regel zonder conversiefactor wordt ongewijzigd geëxporteerd; een ontbrekende factor blokkeert de export dus niet.
 
 {% hint style="info" %}
 De omrekening geldt alleen voor de Infor ERP / SAP-export. Andere exportdoelen behouden de gefactureerde eenheid.

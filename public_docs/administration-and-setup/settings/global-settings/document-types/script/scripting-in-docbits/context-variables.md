@@ -1,5 +1,7 @@
 # Contextvariabelen
 
+Deze pagina is een naslagwerk voor mensen die scripts schrijven. Gebruikt u alleen bestaande scripts, dan hebt u haar niet nodig. Voor een inleiding op scripts zie [Scripting in DocBits](README.md).
+
 Elk script ontvangt automatisch de volgende variabelen in zijn uitvoeringscontext. Deze hoeven **niet** geimporteerd te worden -- ze zijn gewoon beschikbaar.
 
 ---
@@ -176,6 +178,7 @@ if table:
     for row in table["rows"]:
         desc = get_column_value(row, "DESCRIPTION", "")
         qty = get_column_value(row, "QUANTITY", "0")
+        price = get_column_value(row, "UNIT_PRICE", "0")
         set_column_value(row, "TOTAL", str(float(qty) * float(price)))
 ```
 

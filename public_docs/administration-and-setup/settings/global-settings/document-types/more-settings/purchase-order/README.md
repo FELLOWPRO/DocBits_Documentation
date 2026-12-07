@@ -1,16 +1,16 @@
 # Inkooporder
 
-De kaart **Purchase Order** in de **More Settings** van een documenttype bepaalt hoe documenten van dat type tegen inkooporders worden gematcht. Instellingen gelden telkens voor één documenttype; open daarom eerst het documenttype dat u wilt wijzigen onder **Settings → Document Types**.
+De kaart **Purchase Order** in de **More Settings** van een documenttype bepaalt hoe documenten van dat type tegen inkooporders worden gematcht. Instellingen gelden telkens voor één documenttype; open daarom eerst het documenttype dat u wilt wijzigen onder **Instellingen → Documentverwerking → Documenttypen**.
 
 Zo vindt u de instellingen voor een factuur:
 
-1. Open **Settings → Document Types**.
+1. Open **Instellingen → Documentverwerking → Documenttypen**.
 2. Zoek de kaart **Invoice** en selecteer het tandwielpictogram (**More Settings**).
 3. Open het gedeelte **Purchase Order** om de opties voor matching en validatie te bekijken.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>De kaart Invoice in de huidige Engelse Dev-testomgeving. Met het tandwielpictogram opent u More Settings; de overige bedieningselementen gelden voor het documenttype.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>De kaart Invoice. Met het tandwielpictogram opent u More Settings; de overige bedieningselementen gelden voor het documenttype.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>Het gedeelte Purchase Order in More Settings, gesloten weergegeven. Klap de kopregel open om de opties te zien; voor deze opname is geen instelling gewijzigd.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>Het gedeelte Purchase Order in More Settings, gesloten weergegeven. Klap de kopregel open om de opties te zien;</p></figcaption></figure>
 
 Begin met de matchingregels en toleranties en pas daarna het gedrag rond matching en export aan:
 

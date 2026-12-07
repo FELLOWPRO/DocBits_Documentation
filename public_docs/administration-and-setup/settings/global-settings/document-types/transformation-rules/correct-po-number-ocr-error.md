@@ -4,7 +4,7 @@ Het derde teken van `06O123` is de **letter O**. Levert de extractie `060123` op
 
 ## De voorvoegselcorrectie instellen
 
-1. Open **Instellingen → Documenttypen → tandwiel → Transformatieregels → Transformatieregels beheren**. Een organisatiebeheerder moet de functie voor het gekozen documenttype inschakelen.
+1. Open **Instellingen → Documentverwerking → Documenttypen → tandwiel → Transformatieregels → Transformatieregels beheren**. Een organisatiebeheerder moet de functie voor het gekozen documenttype inschakelen.
 2. Maak een regel voor een **kopveld** met **Bestelnummer (`Purchase Order`)** als doel. Lees uit **het veld zelf**.
 3. Kies voorwaardelijke uitvoering en selecteer het bestelnummer, **begint met** en `060`.
 4. Verwijder de eerste stap voor het weghalen van spaties. Voeg **Affix → Voorvoegsel verwijderen → `060`** toe, gevolgd door **Affix → Voorvoegsel toevoegen → `06O`**. Voer in de tweede stap de hoofdletter O in. De voorwaarde beperkt beide stappen tot het betrokken voorvoegsel; de overige tekens blijven behouden.

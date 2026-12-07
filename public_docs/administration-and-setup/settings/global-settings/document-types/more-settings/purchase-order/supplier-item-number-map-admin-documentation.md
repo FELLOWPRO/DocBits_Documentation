@@ -1,44 +1,34 @@
-# Mapping van leveranciersartikelnummers: beheerdersdocumentatie
+# Mapping van leveranciersartikelnummers
 
-## **Overzicht**
+## Overzicht
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+De **Supplier Item Number Map** is een tabel met de koppelingen tussen uw interne artikelnummers en de artikelnummers die een leverancier voor hetzelfde product gebruikt. DocBits gebruikt deze koppelingen bij de inkoopordermatching, zodat een factuurregel met het artikelnummer van de leverancier kan worden gematcht met de inkooporderregel die uw artikelnummer bevat. Als beheerder kunt u de tabel bekijken en onjuiste koppelingen verwijderen.
 
+## Waar te vinden
 
-Als beheerder kunt u de koppelingen tussen interne artikelnummers en leveranciersartikelnummers bekijken en beheren. Zo kunt u verschillen tussen uw systeem en de systemen van leveranciers efficiënt afhandelen. Controleer, bewerk of verwijder onjuiste koppelingen om gegevens nauwkeurig te houden.
+Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het tandwielpictogram (**Meer Instellingen**) op de kaart van het documenttype en scrol naar de kaart **Supplier Item Number Map** aan het einde van de pagina, onder de inkooporderinstellingen.
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_supplier_item_map_admin_view.png" alt="Beheerdersweergave van leveranciersartikelkoppelingen in DocBits"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-nl.png" alt="De tabel Supplier Item Number Map"><figcaption><p>De Supplier Item Number Map in de instellingen van het documenttype.</p></figcaption></figure>
 
-**De koppeling van leveranciersartikelnummers openen**
+## De tabel
 
-1. **Instellingen openen:**
-   * Open **Settings** in uw beheerdersdashboard.
-2. **Documenttypen openen:**
-   * Selecteer **Document Types** onder **Settings**.
-3. **Meer instellingen:**
-   * Klik op **More Settings** om aanvullende configuratieopties te openen.
-4. **Koppeling van leveranciersartikelnummers:**
-   * In **More Settings** vindt u de tabel **Supplier Item Number Map**. Deze toont alle huidige koppelingen tussen interne artikelnummers en de bijbehorende leveranciersartikelnummers.
+| Kolom | Betekenis |
+| --- | --- |
+| **Supplier ID** | Identificatie van de leverancier. |
+| **Item Number** | Uw interne artikelnummer. |
+| **Supplier Item Number** | Het artikelnummer dat de leverancier voor hetzelfde product gebruikt. |
+| **Action** | De koppeling verwijderen (prullenbakpictogram). |
 
-## **Artikelnummerkoppelingen beheren**
+Gebruik het zoekveld boven de tabel (**Search by column**) om een vermelding te vinden op leveranciers-ID, artikelnummer of leveranciersartikelnummer.
 
-1. **Koppelingen bekijken:**
-   * De tabel bevat de volgende kolommen:
-     * **Supplier ID:** de unieke identificatie van de leverancier.
-     * **Item Number:** uw interne artikelnummer voor het product.
-     * **Supplier Item Number:** het bijbehorende artikelnummer van de leverancier.
-     * **Action:** opties om de koppelingen te beheren.
-2. **Onjuiste koppelingen verwijderen:**
-   * Klik bij een onjuiste koppeling op het prullenbakpictogram (🗑) in de kolom **Action** om deze te verwijderen.
-   * Er verschijnt een bevestiging om na te gaan of u de koppeling wilt verwijderen.
-3. **Koppelingen bewerken:**
-   * Als uw systeem dit ondersteunt, kunt u bestaande koppelingen bewerken om verschillen te corrigeren. Mogelijk kunt u daarvoor op het interne artikelnummer of leveranciersartikelnummer klikken.
+## Een onjuiste koppeling verwijderen
 
-## **Voorbeeldworkflow**
+1. Zoek de vermelding met het zoekveld.
+2. Klik op het prullenbakpictogram in de kolom **Action**.
+3. Bevestig de melding.
 
-1. **Verschillen herkennen:**
-   * Controleer **Supplier Item Number Map** regelmatig op verschillen en onjuiste koppelingen.
-2. **Onjuiste koppelingen verwijderen:**
-   * Klik op het prullenbakpictogram om onjuiste koppelingen te verwijderen.
-3. **Juiste koppelingen opnieuw invoeren:**
-   * Voer de juiste koppelingen handmatig in bij de volgende transactie of bewerk bestaande vermeldingen als het systeem dit ondersteunt.
+De tabel kan niet ter plaatse worden bewerkt. Verwijder een koppeling wanneer die onjuist is, want een onjuiste koppeling kan ertoe leiden dat regels aan het verkeerde artikel worden gematcht. Controleer de tabel nadat een leverancier zijn artikelnummering heeft gewijzigd.
+
+{% hint style="warning" %}
+Het verwijderen van een vermelding kan vanuit deze tabel niet ongedaan worden gemaakt. Controleer het leveranciers-ID en beide artikelnummers voordat u bevestigt.
+{% endhint %}

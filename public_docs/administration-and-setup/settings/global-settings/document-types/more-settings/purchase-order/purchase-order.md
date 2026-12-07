@@ -1,20 +1,22 @@
-# Inkooporder
+# Inkoopordermatching inschakelen
 
 ## Overzicht
 
-Deze instelling schakelt de sectie [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) in, die na de documentvalidatie bereikbaar wordt.
+De instelling **Inkooporder** schakelt de sectie [**Purchase Order Matching**](../../../../../../end-user-and-partner-section/end-user-section/purchase-order-matching/README.md) in, die na de documentvalidatie bereikbaar wordt.
 
-<mark style="color:red;">**Opmerking**</mark>: Voor het documenttype **Invoice** moeten daarnaast de volgende voorwaarden gelden:
+{% hint style="warning" %}
+Voor het documenttype **Invoice** moet aan alle onderstaande voorwaarden zijn voldaan voordat de matchingsectie beschikbaar is:
 
-* De instelling **Purchase Order** moet zijn ingeschakeld (zoals op deze pagina beschreven)
-* De factuur moet van het type **Purchase Invoice** zijn
-* Een **Extracted Table** moet aanwezig zijn
+* De instelling **Inkooporder** is ingeschakeld (zoals op deze pagina beschreven).
+* De factuur is van het type **Purchase Invoice**.
+* Een **Extracted Table** is aanwezig.
+{% endhint %}
 
 ## Activatiestappen <a href="#activation-steps" id="activation-steps"></a>
 
-1. Ga naar **Settings → Document Types**.
-2. Zoek de kaart van het documenttype en klik op het tandwiel (**More Settings**).
-3. Open de sectie **Purchase Order** en schakel **Purchase Order** in.
+1. Ga naar **Instellingen → Documentverwerking → Documenttypen**.
+2. Zoek de kaart van het documenttype en klik op het tandwielpictogram (**Meer Instellingen**).
+3. Open de sectie **Inkooporder** en schakel **Inkooporder** in.
 
 <figure><img src="../../../../../../.gitbook/assets/po-settings-purchase-order-nl-20261031.png" alt="More Settings van het documenttype Invoice met de sectie Purchase Order open"><figcaption><p>De sectie <strong>Purchase Order</strong> in <strong>More Settings</strong>. De eerste schakelaar schakelt de inkooporderafstemming voor het documenttype in, de schakelaars eronder verfijnen die.</p></figcaption></figure>
 
@@ -24,14 +26,15 @@ Zodra de instelling is ingeschakeld, is de sectie [**Purchase Order Matching**](
 
 ### Welke hoeveelheid wordt vergeleken
 
-Welke hoeveelheid van de inkooporder de afstemming gebruikt, hangt af van **PO match server side**:
+Welke hoeveelheid van de inkooporder de afstemming gebruikt, hangt af van **PO match server side**. Staat de optie uit, dan matcht DocBits met de ingebouwde matcher. Staat hij aan, dan loopt de matching met de matchregels van het documenttype.
+
 
 * **PO match server side off** – naast de schakelaar **Purchase Order** staat een keuzelijst **Match quantity**. Kies **Quantity**, **Received Quantity** of **Received Delivery Open Quantity**. DocBits stemt af met de ingebouwde matcher en vergelijkt de gekozen hoeveelheid.
 * **PO match server side on** – de afstemming gebruikt de regelset van het documenttype, en **Match quantity** hoort bij die regels. De kopregel van de sectie toont dan de link **Configure PO matching rules**, die de regels opent. Zie [Purchase Order Matching Rules](purchase-order-matching-rules.md).
 
-{% hint style="info" %}
-De opname hierboven is gemaakt met **PO match server side** aan; de keuzelijst **Match quantity** staat daarom niet op dat scherm - die wordt in de afstemmingsregels ingesteld.
-{% endhint %}
+### Alleen matchbare PO-regels
+
+De schakelaar **Matchable PO lines only** laadt alleen de inkooporderregels die nog kunnen worden gematcht. Gebruikers kunnen op het PO-matchingscherm alle regels tonen. De schakelaar verschijnt wanneer **Inkooporder** en **PO match server side** aan staan. Hij heeft geen effect zolang **Export non-matched PO lines** of **Allow pre-payment before goods receipt** aan staat, omdat die elke inkooporderregel nodig hebben; de instellingenpagina toont in dat geval een opmerking.
 
 ### Vooruitbetaling vóór goederenontvangst
 

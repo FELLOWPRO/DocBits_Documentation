@@ -1,8 +1,12 @@
 # Tabelfuncties
 
-Functies voor het lezen, schrijven en manipuleren van tabellen en tabelrijen.
+Gebruik deze functies wanneer een script met de regelposten van een document moet werken: een kolom lezen, een regeltotaal berekenen, een kolom toevoegen of rijen verwijderen die niet moeten worden geëxporteerd. Een typisch geval is controleren of de som van alle regeltotalen gelijk is aan het nettobedrag.
 
-**Source:** `module/script/helper/document_table_script_functions.py`
+Scripts maakt u aan onder **Instellingen → Documenttypen** (groep **Documentverwerking**) door bij een documenttype **Scripts** te selecteren; zie [Scripts activeren en beheren](../script-activation-and-management.md). De hieronder gebruikte variabelen (`document_data`, `tables_dict`, `org_id`, `user`) worden automatisch aangeleverd; zie [Contextvariabelen](context-variables.md).
+
+{% hint style="warning" %}
+**Rijen tellen:** `remove_rows_from_table()` telt vanaf 0 (de eerste rij heeft index 0), terwijl `remove_all_rows_except_one_from_table()` vanaf 1 telt (de eerste rij is regel 1). Controleer het aantal in een testdocument voordat u op een script vertrouwt.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Aantal te verwijderen rijen |
 | `start` | `int` | Startindex (0-gebaseerd) |
 
-**Gooit:** `ValueError` als `start` of `count` buiten bereik is
+**Gooit:** `ValueError` als `start` of `count` buiten bereik is. De volgorde van de parameters is eerst `count`, dan `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` verwijdert 2 rijen vanaf de eerste rij.
 
 **Voorbeeld — Koptekstrijen of laatste rij verwijderen:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Neveneffecten:**
 - Slaat tabellen op onder `last_deleted_table`
-- Verwijdert `po_items`, `po_multi_matched`, `po_match_status`
+- Verwijdert `po_items`, `po_multi_matched`, `po_match_status`, waardoor een eerder PO-matchresultaat verloren gaat
 
 **Voorbeeld:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Herstelt tabellen die eerder zijn verwijderd met `delete_tables()`.
+Herstelt tabellen die eerder zijn verwijderd met `delete_tables()`. De functie heeft geen andere parameters en werkt alleen als de tabellen eerder met `delete_tables()` zijn verwijderd; het PO-matchresultaat dat `delete_tables()` verwijdert, maakt geen deel uit van de back-up.
 
 ```python
 restore_tables(document_data)

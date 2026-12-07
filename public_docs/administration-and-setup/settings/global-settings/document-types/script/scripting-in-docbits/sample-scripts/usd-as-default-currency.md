@@ -1,37 +1,52 @@
 ---
-description: Een script dat USD instelt als standaardvaluta en controleert of deze geldig is of niet
+description: Een script dat USD instelt als standaardvaluta en controleert of de valuta een van de geaccepteerde codes is
 ---
 
 # USD als Standaardvaluta
 
-### Overzicht
+## Wat doet dit script?
 
-Het script is ontworpen om USD (Amerikaanse dollar) in te stellen als de standaardvaluta voor een applicatie of systeem, zodat alle monetaire waarden worden weergegeven en verwerkt in USD, tenzij anders aangegeven.
+Vult een leeg valutaveld met `USD`, zet twee veelvoorkomende lange schrijfwijzen van de Amerikaanse dollar om naar de code `USD` en markeert het veld als ongeldig wanneer de uiteindelijke waarde niet een van de geaccepteerde valutacodes is. Het wijzigt alleen het veld `currency` van het document; er worden geen bedragen omgerekend.
 
-### Doelstelling
+## Voordat u het gebruikt
 
-Het primaire doel van dit script is om het valutaveld automatisch te vullen met USD en te controleren of deze geldig is of niet.
+De geaccepteerde codes in de lijst (`USD`, `EUR`, `GBP`, `CAD`, `AUD`, `CHF`) zijn voorbeelden. Vervang ze door de valuta's die u werkelijk verwerkt.
 
-### Script-implementatie
+## Trigger
 
-#### Codefragment
+`AFTER_FORMATTING` op documenttype **INVOICE**. De trigger kiest u bij het aanmaken van het script; zie [Voorbeeldscripts](README.md#triggers).
 
-```
-// currency = get_field_value(document_data, 'currency', None)
+## Volledig Script
 
+```python
+currency = get_field_value(document_data, "currency", "")
+
+# 1. Normaliseren
 if not currency:
-    if 'currency' not in fields_dict:
-        new_field = create_new_field('currency','')
-        fields_dict['currency'] = new_field
-        document_json['fields'].append(new_field)
-    set_field_value(document_data, "currency", "USD")
+    currency = "USD"                       # standaardwaarde voor een leeg veld
+elif currency in ("USD US Dollar", "U.S. Dollars"):
+    currency = "USD"
 
-elif currency == "USD US Dollar" or currency == "U.S. Dollars":
-    set_field_value(document_data, "currency", "USD")
+set_field_value(document_data, "currency", currency)
 
-if currency != "USD" and currency != "EUR" and currency != "GBP" and currency != "CAD" and currency != "AUD" and currency != "CHF":
+# 2. Controleren tegen de geaccepteerde codes
+accepted = ["USD", "EUR", "GBP", "CAD", "AUD", "CHF"]
+if currency not in accepted:
     set_field_as_invalid(document_data, "currency", "Currency is not valid")
 else:
-    set_field_attribute(document_data, "currency", "is_valid", True)
-    set_field_attribute(document_data, "currency", "validation_message","")
+    set_field_as_valid(document_data, "currency", "")
 ```
+
+## Stapsgewijze Uitleg
+
+1. **De valuta lezen** van het document.
+2. **Normaliseren**: een lege waarde wordt `USD` en de schrijfwijzen "USD US Dollar" en "U.S. Dollars" worden `USD`.
+3. **De waarde terugschrijven** en in de variabele `currency` houden, zodat de controle hieronder de uiteindelijke waarde ziet.
+4. **De code controleren** tegen de lijst met geaccepteerde valuta's en een validatiemelding tonen als ze niet in de lijst staat.
+
+## Gebruikte Functies
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Veldwaarde lezen
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Veldwaarde schrijven
+- [set\_field\_as\_invalid()](../field-functions.md#set\_field\_as\_invalid) — Een validatiemelding tonen
+- [set\_field\_as\_valid()](../field-functions.md#set\_field\_as\_valid) — De validatiemelding wissen

@@ -2,7 +2,9 @@
 
 ## Regels en toleranties voor inkoopordermatching instellen
 
-De rondleiding opent het documenttype factuur, controleert de gepubliceerde regelversie en maakt een inactief concept. Ze behandelt regeltypen, prioriteit binnen de matchfase, vergelijkingskolommen, hoeveelheidsbasis, matchmodi en tolerantieberekeningen. Alleen het tutorialconcept wordt opgeslagen; de actieve versie en globale toleranties blijven behouden. De berekening met vijf procent is een voorbeeld en wijzigt de actieve tolerantie niet.
+Regels voor PO-matching bepalen hoe factuurregels aan inkooporderregels worden gekoppeld en hoever waarden mogen afwijken voordat een regel als afwijking geldt. Goed afgestelde regels verhogen het aandeel documenten dat automatisch wordt gematcht; te ruime regels kunnen verkeerde regels koppelen. Wijzigingen worden op een concept gemaakt en gelden pas wanneer u de nieuwe versie activeert, zodat u ze kunt voorbereiden en controleren zonder lopende documenten te beïnvloeden.
+
+De video doorloopt de regelpagina en een tolerantieberekening. De berekening met vijf procent daarin is slechts een voorbeeld.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/nl.mp4" %}
 
@@ -15,14 +17,14 @@ Het matchen van inkooporders (PO) is een cruciaal proces om consistentie te waar
 Deze configuratiepagina wordt gebruikt om de regels te definiëren en te beheren die bepalen _hoe_ PO-regelitems worden gematcht met het bijbehorende binnenkomende document (factuur, orderbevestiging).
 
 {% hint style="info" %}
-**Vereiste:** de matchregels worden alleen gebruikt wanneer **PO-match serverzijde** is ingeschakeld voor het documenttype (Settings → Document Types → More Settings → Inkooporder). Bij een uitgeschakelde schakelaar matcht DocBits met zijn ingebouwde matcher (hoeveelheid, eenheidsprijs, artikelnummer, inkoopordernummer) en negeert de regelset.
+**Vereiste:** de matchregels worden alleen gebruikt wanneer **PO-match serverzijde** is ingeschakeld voor het documenttype (Instellingen → Documentverwerking → Documenttypen → Meer Instellingen → Inkooporder). Bij een uitgeschakelde schakelaar matcht DocBits met zijn ingebouwde matcher (hoeveelheid, eenheidsprijs, artikelnummer, inkoopordernummer) en negeert de regelset.
 {% endhint %}
 
 ***
 
 ## Toegang
 
-1. Navigeer naar **Settings** → **Document Processing** → **Document Types**, selecteer het documenttype en klik op **More Settings**.
+1. Navigeer naar **Instellingen** → **Documentverwerking** → **Documenttypen**, selecteer het documenttype en klik op **Meer Instellingen**.
 2. Schakel op de kaart **Purchase Order** **PO-match serverzijde** in.
 3. Klik naast de schakelaar op **PO-matchingregels configureren**.
 
@@ -38,7 +40,7 @@ De pagina heeft drie knoppen bovenaan:
 * **Regels opslaan** slaat je wijzigingen op in het concept dat je bewerkt.
 * **Versiebeheer configureren** opent de versiegeschiedenis. Zie Versies en concepten.
 
-Onder de knoppen verschijnt een melding **Read Only** wanneer je naar een gepubliceerde versie kijkt: *Dit is een gepubliceerde versie en kan niet worden bewerkt. Kloon als concept om wijzigingen aan te brengen.* Daaronder staan de kaart **Globale instellingen (Basisregels)** en de **Regellijst**. Selecteer een regel in de lijst om deze te configureren in het gebied **Regelconfiguratie** onder de lijst.
+Onder de knoppen verschijnt een melding **Read Only** wanneer je naar een gepubliceerde versie kijkt: *Dit is een gepubliceerde versie en kan niet worden bewerkt. Kloon als concept om wijzigingen aan te brengen.* Daaronder staan de kaart **Globale instellingen (Basisregels)** en de **Regellijst**. Selecteer een regel in de lijst om deze te configureren in het gebied **Regelconfiguratie** onder de lijst. Elke regelrij heeft een schakelaar **Actief** en een rijmenu met **Dupliceren** en **Verwijderen**. De sluitknoppen boven de zijpanelen (**Afbeeldingen verbergen**, **Vergelijkingsafbeeldingen verbergen**) verbergen de voorbeeldafbeeldingen naast de regelconfiguratie, zodat de configuratie de volle breedte krijgt.
 
 ***
 
@@ -54,7 +56,7 @@ Deze instellingen vormen het kader dat van toepassing is op alle matchregels:
   * **Afhankelijkheid:** Bepaalt de basis voor alle matchregels die hoeveelheid in hun vergelijkingscriteria opnemen.
 * **Instelling:** Standaardtolerantie
   * **Doel:** Bepaalt hoe ver een numerieke waarde op het document mag afwijken van de waarde op de inkooporder en toch als een match wordt beschouwd. Het compenseert afrondingsverschillen. Het is van toepassing op **elke numerieke kolom** waarvoor "Tolerantie toestaan" is ingeschakeld — zowel hoeveelheid als eenheidsprijs.
-  * **Geldige waarde:** Een decimaal getal. Of dit wordt gelezen als een **absolute waarde** (0,005 = een afwijking tot 0,005 in de vergeleken hoeveelheid of prijs) of als een **percentage** (0,5 = 0,5 % van de vergeleken waarde) wordt bepaald door het **tolerantietype** van de regelset (`value` of `percent`; nieuwe regelsets gebruiken `value`). Toleranties per item (zie [Tolerantie-instellingen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) overschrijven de standaardtolerantie voor dat item.
+  * **Geldige waarde:** Een decimaal getal. Of dit wordt gelezen als een **absolute waarde** (0,005 = een afwijking tot 0,005 in de vergeleken hoeveelheid of prijs) of als een **percentage** (0,5 = 0,5 % van de vergeleken waarde) wordt bepaald door het **tolerantietype** van de regelset (absolute waarde of percentage; nieuwe regelsets gebruiken de absolute waarde). Toleranties per item (zie [Tolerantie-instellingen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) overschrijven de standaardtolerantie voor dat item.
   * **Afhankelijkheid:** Van toepassing op regels die numerieke velden gebruiken voor matching en waarvoor de optie "Tolerantie toestaan" is ingeschakeld.
 * **Instelling:** Schakel terugvalpositie voor enkele wedstrijd in
   * **Doel:** Wanneer ingeschakeld, wordt een laatste overgebleven niet-gematchte inkooporderregel automatisch gematcht, ook als het pakbonnummer afwijkt. De match wordt voor je controle als mismatch gemarkeerd.
@@ -86,7 +88,7 @@ Dit gedetailleerde configuratiegebied definieert de specifieke logica en criteri
 
 #### Basisparameters
 
-* **Regeltype:** Specificeert de matchingcardinaliteit.
+* **Regeltype:** Specificeert hoeveel regels met elkaar worden gematcht: één op één, meerdere op één, of het volledige totaal.
 
 | Regeltype | Wat het doet | Typisch gebruik |
 | --------- | ------------ | --------------- |
@@ -128,9 +130,10 @@ Dit is de kerndefinitie van de logica van de regel, waarin wordt gespecificeerd 
 1. De te vergelijken kolommen definiëren:
    * **PO-kolommen:** Het veld afkomstig uit de inkoopordergegevens (bijv. regelnummer).
    * **Geëxtraheerde tabelkolommen:** Het overeenkomstige veld dat is geëxtraheerd of geparseerd uit het binnenkomende document (factuur/orderbevestiging) (bijv. `POSITION`).
-2. **Vergelijkingstype:** Bepaalt de aard van de vereiste match (bijv. Tt voor tekst-/stringvergelijking, die een exacte karakter-voor-karakter overeenkomst vereist; # voor numerieke vergelijking).
+2. **Vergelijkingstype:** Bepaalt de aard van de vereiste match (een tekstvergelijking vereist een exacte karakter-voor-karakter overeenkomst; een numerieke vergelijking vergelijkt getallen en kan een tolerantie gebruiken).
 3. **Tolerantie toestaan:** Voor numerieke velden (hoeveelheid, prijs) zorgt het inschakelen van deze optie ervoor dat het systeem de eerder gedefinieerde standaardtolerantie toepast. Als dit _niet_ is ingeschakeld voor een numeriek veld, moeten de waarden exact overeenkomen.
 4. **Negeren voor handmatige match:** Indien aangevinkt wordt dit criterium versoepeld tijdens handmatige interventie. Dit is nuttig voor velden zoals omschrijvingen of interne referenties die licht kunnen variëren, waardoor de gebruiker kleine niet-kritieke afwijkingen kan negeren.
+4. **Afwijking toestaan:** Een schakelaar per kolomrij, met een informatiepictogram dat de werking in het product toelicht. Hij versoepelt de vergelijking voor deze kolom. Hij kan niet worden ingeschakeld voor kolommen met artikelidentificatie of voor de aggregerende matchstrategieën (**aggregate** en **aggregate within tolerance**), omdat die bepalen welke regels bij elkaar horen.
 
 **Welke kolommen kunnen worden vergeleken**
 
@@ -178,7 +181,7 @@ DocBits doorloopt vijf fasen van boven naar beneden. Elke fase heeft maximaal dr
 | 4. Single mismatch validation | Past de regels voor een enkele match opnieuw toe, waarbij de eenheidsprijs wordt genegeerd. |
 | 5. Fallback logic | Koppelt de laatste inkooporderregel aan de laatste tabelregel wanneer aan beide zijden precies één regel over is. |
 
-Onder het diagram toont het paneel de regels van elke fase op prioriteit, met de kolommen die elke regel vergelijkt. Een opmerking bovenaan vertelt je waar de toleranties vandaan komen: uit de regelset of, wanneer `CUSTOM_RANGE_FOR_PO_TOLERANCE` is ingeschakeld, uit de [instellingen van het documenttype](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Onder het diagram toont het paneel de regels van elke fase op prioriteit, met de kolommen die elke regel vergelijkt. Een opmerking bovenaan vertelt je waar de toleranties vandaan komen: uit de regelset of, wanneer het documenttypekenmerk `CUSTOM_RANGE_FOR_PO_TOLERANCE` is ingeschakeld (een beheerdersinstelling waarmee de toleranties voor eenheidsprijs en hoeveelheid uit het documenttype komen), uit de [instellingen van het documenttype](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-nl.png" alt="De lijst met regels op prioriteit per fase met de vergeleken kolommen, de tolerantie en de regelopties"><figcaption><p>Onder het diagram: de regels van elke fase met de kolommen die ze vergelijken, de tolerantie en de opties Automatische match, Handmatige match en Terugvaloptie.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ De matchregels hebben versies. Je kunt alleen een **concept** bewerken; een gepu
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-nl.png" alt="De versiegeschiedenis met concept-, goedgekeurde en actieve versies"><figcaption><p>De Versiegeschiedenis met alle versies van de regelset.</p></figcaption></figure>
 
-Elke versie toont zijn nummer, de datum en tijd en zijn status, bijvoorbeeld **Voorlopige versie** of **Goedgekeurd**. Het menu bij een versie biedt de acties ervoor. Om de standaardregelset te wijzigen, kloon je deze eerst: open **Versiebeheer configureren** en kies **Klonen als concept** in de kaartopties van de versie. Bewerk het concept, klik bij elke gewijzigde regel op **Toepassen** en op **Regels opslaan**. De gewijzigde regels worden van kracht wanneer de versie wordt geactiveerd.
+Elke versie toont zijn nummer, de datum en tijd en zijn status, bijvoorbeeld **Voorlopige versie** of **Goedgekeurd**. Het menu bij een versie biedt **Goedkeuren**, **Activeren** of **Deactiveren**, **Klonen als concept**, **Terugzetten naar standaard** en, waar toegestaan, **Verwijderen**. Om de standaardregelset te wijzigen, kloon je deze eerst: open **Versiebeheer configureren** en kies **Klonen als concept** in de kaartopties van de versie. Bewerk het concept, klik bij elke gewijzigde regel op **Toepassen** en op **Regels opslaan**. De gewijzigde regels worden van kracht wanneer de versie wordt geactiveerd.

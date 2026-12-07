@@ -169,7 +169,7 @@ Wie deze regels kent, voorkomt de meeste verrassingen:
 2. **Al het andere wordt als tekst vergeleken, na verwijdering van voorloop- en volgspaties.** `" EUR "` is `EUR`.
 3. **Hoofdletters en kleine letters tellen mee**, tenzij **Aa** (hoofdlettergevoeligheid negeren) aan staat.
 4. **Leeg is bijzonder.** Een veld dat ontbreekt of leeg is:
-   * is waar voor **is empty** en **is not**,
+   * is waar voor **is empty** en voor elke ontkennende vergelijking zoals **is not**,
    * is onwaar voor **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** en alle getalsvergelijkingen.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Elke functie laat u een voorwaarde uitproberen voordat u erop vertrouwt:
 
 ### Het voorwaardespoor in de logboeken lezen
 
-Schakel **Log execution** in bij een regel. Elke evaluatie wordt dan weggeschreven naar **Document Types → (documenttype) → Logs**. Open een item: onder **Log details** wordt elke voorwaarderegel getoond met de waarde die de regel verwachtte, de waarde die het document daadwerkelijk had en of de regel slaagde.
+Schakel **Log execution** in bij een regel. Elke evaluatie wordt dan weggeschreven naar **Document Types → (documenttype) → Logs**, zie [Regeluitvoeringslogboeken](rule-execution-logs.md). Open een item: **Log Details** toont het record als JSON. In de lijst `conditions` heeft elke voorwaarderegel zijn operator, het veld, de waarde die de regel verwachtte, de waarde die het document daadwerkelijk had en of de regel slaagde.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Een logitem met het voorwaardespoor"><figcaption><p>Het logitem verklaart waarom de regel werd overgeslagen: de regel verwachtte <code>abcd</code>, het document had <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="De details van een logitem van een overgeslagen transformatieregel, met het voorwaardespoor in de Log Details"><figcaption><p>Het logitem verklaart waarom de regel werd overgeslagen: de regel verwachtte <code>abcd</code>, het document had <code>911892112</code></p></figcaption></figure>
 
-De logboeken kunnen worden doorzocht op **Rule key**, **Rule ID** of **Document**, en worden gefilterd op regeltype, uitkomst en datum. Schakel **Log execution** weer uit als u klaar bent — het schrijft één item per evaluatie, en regels draaien bij elke opslag.
+De logboeken kunnen worden doorzocht op **Rule key**, **Rule ID** of **Document**, en worden gefilterd op regeltype, uitkomst en datum. Schakel **Log execution** weer uit als u klaar bent — het schrijft één item per evaluatie (bij regels die per tabelrij draaien mogelijk één per rij) en de logtabel blijft groeien.
 
 ## Veelgemaakte fouten
 

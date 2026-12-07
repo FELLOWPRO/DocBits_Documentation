@@ -1,24 +1,23 @@
 # Export niet gematchte PO-regels
 
-## Begrijp het exportbereik met drie inkooporderregels
+Standaard worden alleen inkooporderregels geëxporteerd die zijn gematcht met een regel van het document. Schakel **Export Not Matched PO Lines** in wanneer de export **alle** regels van de inkooporder moet bevatten, ook regels die de leverancier niet heeft bevestigd of gefactureerd. De optie maakt geen extra matches aan. Als u hem inschakelt, worden niet-gematchte regels ook naar de Infor ERP / SAP-export gestuurd; controleer daarom het ontvangende proces voordat u hem activeert.
 
-<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-light-20261029.png" alt="Begrijp het exportbereik met drie inkooporderregels"></picture><figcaption><p>Begrijp het exportbereik met drie inkooporderregels</p></figcaption></figure>
+## Waar te vinden
 
-In dit voorbeeld heeft de inkooporder drie regels en wordt er slechts één gekoppeld aan een orderbevestigingsregel. Als “Export Not Matched PO Lines” is uitgeschakeld, wordt alleen de overeenkomende inkooporderregel geëxporteerd. Als de optie is ingeschakeld, worden de twee niet-gekoppelde inkooporderregels ook opgenomen. Hierdoor ontstaan er geen extra matches.
+Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het tandwielpictogram (**Meer Instellingen**) op de kaart van het documenttype, open de sectie **Inkooporder** en schakel **Export Not Matched PO Lines** in.
 
+<figure><img src="../../../../../../.gitbook/assets/image (39).png" alt="De instelling Export not matched PO lines als schakelaar in de uit-stand, met een pijl die ernaar wijst"><figcaption><p>De schakelaar <strong>Export Not Matched PO Lines</strong> (uitgeschakeld weergegeven).</p></figcaption></figure>
 
-## **Waar te Vinden**
+## Hoe het werkt
 
-Ga naar **Instellingen → Algemene Instellingen → Documenttypen → Meer Instellingen → Aankooporder Sectie → Export Niet Gematchte PO-regels**. Schakel de knop in om deze instelling in te schakelen.
+* **Wanneer uitgeschakeld**, worden alleen inkooporderregels geëxporteerd die zijn gematcht met een regel van het document.
+* **Wanneer ingeschakeld**, worden alle inkooporderregels geëxporteerd, ook als ze niet zijn gematcht.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F1oYek9ovYpdxvJfOQLPf%252Fimage.png%3Falt%3Dmedia%26token%3D469348b8-eaad-4887-805a-ca14d573a227\&width=768\&dpr=4\&quality=100\&sign=d0b89044\&sv=2)
+## Voorbeeld
 
-## **Hoe Het Werkt**
+Een inkooporder heeft drie regels, maar de leverancier stuurt een orderbevestiging met slechts één regel en u matcht die regel met een inkooporderregel. De overige twee inkooporderregels zijn:
 
-* **Wanneer uitgeschakeld**, exporteert het systeem alleen aankooporderregels die zijn gematcht met een orderbevestigingsregel. Ongematchte aankooporderregels worden niet opgenomen in de export.
-* **Wanneer ingeschakeld**, exporteert het systeem alle aankooporderregels, zelfs als ze niet zijn gematcht met een orderbevestigingsregel.
+* **uitgesloten van de export** als de instelling is uitgeschakeld,
+* **opgenomen in de export** als de instelling is ingeschakeld.
 
-Bijvoorbeeld, als een aankooporder **drie regels** heeft, maar de leverancier een **orderbevestiging met slechts één regel** stuurt, match je die regel met een aankooporderregel. De overige twee ongematchte aankooporderregels zullen zijn:
-
-* **Uitsluitend van de export** als de instelling is uitgeschakeld.
-* **Inbegrepen in de export** als de instelling is ingeschakeld.
+<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-nl-light-20261029.png" alt="Begrijp het exportbereik met drie inkooporderregels"></picture><figcaption><p>Het exportbereik met drie inkooporderregels, waarvan er één is gematcht.</p></figcaption></figure>

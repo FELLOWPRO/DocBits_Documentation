@@ -14,7 +14,9 @@ Welkom bij de Docbits scripting gids! Hier leer je hoe je scripts kunt gebruiken
 
 ### Aan de Slag
 
-Scripts in Docbits worden geschreven in Python. Ze werken samen met documentvelden en metadata om een breed scala aan bewerkingen uit te voeren, van eenvoudige dataopmaak tot complexe logica.
+Scripts in Docbits worden geschreven in Python. Ze werken samen met documentvelden en metadata om een breed scala aan bewerkingen uit te voeren, van eenvoudige dataopmaak tot complexe logica. Een script draait op het verwerkingsmoment dat is ingesteld in de optie **Trigger On** (bijvoorbeeld **After Extraction** of **Before Validation**); zie [Script](../README.md) voor de volledige lijst en [Scripts maken en bewerken](../creating-and-editing-scripts.md) voor de editor.
+
+De variabelen die elk script ontvangt, zoals `document_data`, staan onder [Contextvariabelen](context-variables.md). De functies zijn gegroepeerd in [Functies](functions.md).
 
 #### **Belangrijke Functies**
 
@@ -49,3 +51,5 @@ if currency_value:
         currency_value = currency_map[currency_value]
     set_field_value(document_data, "currency", currency_value)
 ```
+
+Meer voorbeelden voor opzoekingen, PO-matching, taken, vervaldatums, belastingcodes en detectie van duplicaten staan bij de [Voorbeeldscripts](sample-scripts/README.md). Test elk script voordat u het inschakelt, zie [Scripts testen](../testing-scripts.md).

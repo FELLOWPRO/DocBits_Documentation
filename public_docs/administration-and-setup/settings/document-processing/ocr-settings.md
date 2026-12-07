@@ -35,7 +35,7 @@ DocBits OCR 与电子文本说明：设置、质量与表头提取
 
 ## 常规 OCR 设置
 
-<figure><img src="../../../.gitbook/assets/ocr-general-current-zh.png" alt="常规 OCR 设置：电子文本、倾斜校正和 AI OCR 版本选项。"><figcaption><p>常规 OCR 设置：电子文本、倾斜校正和 AI OCR 版本选项。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-version-nexus-zh.png" alt="常规 OCR 设置，已展开 AI OCR 版本列表：1_2、2_0、2_1、Nexus 和 Nexus Classic"><figcaption><p>常规 OCR 设置，已展开 AI OCR 版本列表：1_2、2_0、2_1、Nexus 和 Nexus Classic</p></figcaption></figure>
 
 * **如果可用，则使用电子文本**\
   启用后，**DocBits** 将使用嵌入的电子文本（例如 PDF 中的文本），而不执行 OCR。这可以减少重复 OCR，但嵌入文本也可能缺失、乱码或顺序错误；请用实际文档验证字段和表格结果，不保证总能提高准确性。

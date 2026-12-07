@@ -1,30 +1,10 @@
 # Klassifizierung und Extraktion
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output für Tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## Welche Einstellung wirkt an welchem Prozessschritt?
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-de-20261028.png" alt="Von der Datei zu erkannten Daten: Dokumenttyp, Datenquelle und Extraktionspfad getrennt betrachten."><figcaption><p>Dokumenttyp, Datenquelle und Extraktionspfad getrennt betrachten. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
-
-Klassifizierung beantwortet die Frage **„Was für ein Dokument ist das?“**. Extraktion beantwortet **„Welche Werte enthält es?“**. Die Einstellungen dieser Seite wirken an unterschiedlichen Stellen der Verarbeitung und sollten nicht als ein einzelner KI-Schalter verstanden werden.
-
-1. **Eingabe vorbereiten:** Bei PDFs kann vorhandener Text oder OCR verwendet werden; unterstützte elektronische Dokumente können strukturierte Werte liefern. Eine aktivierte Aufteilung kann ein eingehendes Dokument anhand der konfigurierten Barcode- oder QR-Kriterien trennen.
-2. **Dokumenttyp bestimmen:** Klassifizierungsregeln und Modelle ordnen Dokumente einem Typ und bei Bedarf einem Untertyp zu. Diese Zuordnung ist von der späteren Feld- und Tabellenextraktion zu unterscheiden.
-3. **Werte extrahieren:** Tabellen können je nach Konfiguration und geltenden gespeicherten Regeln unterschiedliche Wege nehmen. Kopffelder haben eigene Quellenkennzeichen. Das gewählte KI-Modell allein erklärt daher nicht jede Zeile oder jeden Feldwert.
-4. **Ergebnis nachvollziehen:** Prüfen Sie im Validierungsbildschirm, welcher Tabellen-Tab die Zeilen enthält und welches Quellenkennzeichen ein Kopffeld trägt. Fehlt ein Verarbeitungsschritt, lesen Sie die Dokumentprotokolle, bevor Sie Einstellungen ändern.
-
-### Regelpfad und KI-Pfad unterscheiden
-
-Passende gespeicherte Tabellenregeln können die Tabellenextraktion für die betreffende Vorlage oder den betreffenden Lieferanten bestimmen. Ohne passende Regeln kann der KI-Pfad verwendet werden, wenn die KI-Tabellenextraktion aktiviert ist. Einzelne Spalten können eigene KI-Optionen haben. Eine KI-Quelle für ein Kopffeld bedeutet nicht, dass die gesamte Tabelle aus der KI stammt.
-
-Die Diagnoseanleitung [Welcher Extraktionspfad wurde verwendet?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) erklärt Tabs, Quellenkennzeichen und Protokolle. Die Seite [KI-Modell](ai-model.md) erläutert den Organisationsstandard und vorlagenbezogene Überschreibungen.
-
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction mit General, Classification Rules und AI Models sowie Document Splitting und Document Processing"><figcaption><p>General enthält Einstellungen zur Verarbeitung. AI Models ist hier sichtbar, weil das Modul aktiviert ist; die eigenen Klassifizierungsmodelle sind vom Selektor der Extraktionsstufe getrennt. Das gespeicherte Barcode-Muster ist unkenntlich gemacht.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
-
 ## Übersicht
 
-In den Einstellungen für **Classification and Extraction** können Sie:
+**Classification and Extraction** steuert, wie DocBits erkennt, welche Art von Dokument eingegangen ist (Klassifizierung), und wie es die Werte und Tabellen daraus liest (Extraktion). Administratoren nutzen es, um Aufteilung, Tabellenextraktion, Betragsvergleich und die automatische Zuweisung des Dokumenttyps für die gesamte Organisation abzustimmen. Änderungen wirken auf Dokumente, die danach verarbeitet werden.
+
+In diesen Einstellungen können Sie:
 
 * steuern, wie hochgeladene Dokumente **aufgeteilt** werden und wie viele Seiten verarbeitet werden
 * die **Betragsformatierung** für den Betragsvergleich konfigurieren
@@ -43,9 +23,33 @@ Die Seite hat **General** und **Classification Rules**, dazu **AI Models**, wenn
 
 ## Zugriff auf die Einstellungen für Klassifizierung und Extraktion
 
-Gehen Sie zu **Settings → Document Types → Classification and Extraction**.
+Gehen Sie zu **Settings** → **Document Processing** → **Classification and Extraction**.
+
+## Welche Einstellung wirkt an welchem Prozessschritt?
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-de-20261028.png" alt="Ablauf von der Datei bis zu den erkannten Daten: Eingabe, Dokumenttyp, extrahierte Werte und Ergebnis"><figcaption><p>Klassifizierung und Extraktion an den einzelnen Prozessschritten. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
+
+Klassifizierung beantwortet die Frage **„Was für ein Dokument ist das?“**. Extraktion beantwortet **„Welche Werte enthält es?“**. Die Einstellungen dieser Seite wirken an unterschiedlichen Stellen der Verarbeitung und sollten nicht als ein einzelner KI-Schalter verstanden werden.
+
+1. **Eingabe vorbereiten:** Bei PDFs kann vorhandener Text oder OCR verwendet werden; unterstützte elektronische Dokumente können strukturierte Werte liefern. Eine aktivierte Aufteilung kann ein eingehendes Dokument anhand der konfigurierten Barcode- oder QR-Kriterien trennen.
+2. **Dokumenttyp bestimmen:** Klassifizierungsregeln und Modelle ordnen Dokumente einem Typ und bei Bedarf einem Untertyp zu. Diese Zuordnung ist von der späteren Feld- und Tabellenextraktion zu unterscheiden.
+3. **Werte extrahieren:** Tabellen können je nach Konfiguration und geltenden gespeicherten Regeln unterschiedliche Wege nehmen. Kopffelder haben eigene Quellenkennzeichen. Das gewählte KI-Modell allein erklärt daher nicht jede Zeile oder jeden Feldwert.
+4. **Ergebnis nachvollziehen:** Prüfen Sie im Validierungsbildschirm, welcher Tabellen-Tab die Zeilen enthält und welches Quellenkennzeichen ein Kopffeld trägt. Fehlt ein Verarbeitungsschritt, lesen Sie die Dokumentprotokolle, bevor Sie Einstellungen ändern.
+
+### Regelpfad und KI-Pfad unterscheiden
+
+Passende gespeicherte Tabellenregeln können die Tabellenextraktion für die betreffende Vorlage oder den betreffenden Lieferanten bestimmen. Ohne passende Regeln kann der KI-Pfad verwendet werden, wenn die KI-Tabellenextraktion aktiviert ist. Einzelne Spalten können eigene KI-Optionen haben. Ein Kopffeld, das von der KI gefüllt wurde, bedeutet nicht, dass auch die Tabelle per KI extrahiert wurde; Kopffelder und Tabellen werden getrennt entschieden.
+
+Die Diagnoseanleitung [Welcher Extraktionspfad wurde verwendet?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) erklärt Tabs, Quellenkennzeichen und Protokolle. Die Seite [KI-Modell](ai-model.md) erläutert den Organisationsstandard und vorlagenbezogene Überschreibungen.
+
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction mit General, Classification Rules und AI Models sowie Document Splitting und Document Processing"><figcaption><p>General enthält Einstellungen zur Verarbeitung. AI Models ist hier sichtbar, weil das Modul aktiviert ist; die eigenen Klassifizierungsmodelle sind vom Selektor der Extraktionsstufe getrennt.</p></figcaption></figure>
+<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
 
 ## General
+
+{% hint style="warning" %}
+Die Einstellungen hier gelten für die gesamte Organisation und für Dokumente, die danach verarbeitet werden. Starten Sie ein Dokument neu, um es mit einer geänderten Einstellung erneut zu extrahieren.
+{% endhint %}
 
 Der Tab **General** fasst Einstellungen in aufklappbaren Abschnitten zusammen. Die meisten Steuerelemente speichern, sobald sich ihr Wert ändert. Ein geändertes, nicht leeres **Barcode Pattern** verwendet seine Aktion zur Validierung bzw. **Save**, und eine Änderung der Version der Tabellenextraktion erfordert eine Bestätigung. Prüfen Sie Organisation und beabsichtigtes Verhalten, bevor Sie ein Steuerelement bearbeiten.
 
@@ -56,7 +60,7 @@ Der Tab **General** fasst Einstellungen in aufklappbaren Abschnitten zusammen. D
 * **Do not split uploaded documents** – die Standardeinstellung; das Dokument wird als eine Datei verarbeitet.
 * **Split by Barcode/QR-Code** – das Dokument wird an jedem erkannten Barcode geteilt.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting mit Aufteilung nach Barcode und QR-Code, gewählten Barcode-Typen und dem unkenntlich gemachten Feld Barcode Pattern"><figcaption><p>Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern. Das organisationsspezifische Muster ist unkenntlich gemacht; es wurde kein Wert geändert.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting mit Aufteilung nach Barcode und QR-Code, gewählten Barcode-Typen und dem unkenntlich gemachten Feld Barcode Pattern"><figcaption><p>Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern.</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 Ist **Split by Barcode/QR-Code** gewählt, erscheinen zwei weitere Felder:
@@ -66,7 +70,7 @@ Ist **Split by Barcode/QR-Code** gewählt, erscheinen zwei weitere Felder:
 
 Nach einer erfolgreichen Aufteilung wird das Ausgangsdokument gelöscht, und die Seiten laufen als eigenständige Dokumente weiter, die denselben Batch teilen.
 
-<figure><img src="../../../../.gitbook/assets/anatomy-barcode-split.svg" alt="Isometrische Darstellung von acht Blättern in einer Ablage, über denen ein Scanner den Barcode auf Blatt 6 liest. Trennkarten stehen vor Blatt 3 und Blatt 6 und teilen die Blätter in drei Dokumente, und ein Gummiband umschließt die gesamte Ablage."><figcaption><p>Beispiel mit dem Muster <code>^INV\d{6}$</code>: Die Codes auf Blatt 3 und 6 passen und beginnen jeweils ein neues Dokument, der Code auf Blatt 4 passt nicht und teilt nichts, und das Gummiband steht für den Batch, den die entstehenden Dokumente gemeinsam haben.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/anatomy-barcode-split.svg" alt="Isometrische Darstellung von acht Blättern in einer Ablage, über denen ein Scanner den Barcode auf Blatt 6 liest. Trennkarten stehen vor Blatt 3 und Blatt 6 und teilen die Blätter in drei Dokumente, und ein Gummiband umschließt die gesamte Ablage."><figcaption><p>Prüfen Sie die Aufteilungsmethode und die Barcode-Typen, bevor Sie sie ändern.</p></figcaption></figure>
 
 ### Dokumentverarbeitung
 
@@ -85,10 +89,13 @@ Zwei Schalter steuern, wie Beträge gegen Stammdaten und Bestellungen verglichen
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting mit Allow Rounding During Amount Comparison und Require Exact Match for Amount Comparison"><figcaption><p>Die beiden Schalter für den Betragsvergleich sind in diesem Beispiel ausgeschaltet. Prüfen Sie die beabsichtigte Regel, bevor Sie einen der Schalter ändern.</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
-* **Allow Rounding During Amount Comparison** – wenn aktiviert, ist eine Toleranz von ±0,5 zulässig. Wenn deaktiviert, gilt ±0,05.
-* **Require Exact Match for Amount Comparison** – wenn aktiviert, müssen Beträge exakt übereinstimmen, ohne Toleranz. Wenn deaktiviert, gilt ±0,05.
+| Allow Rounding | Require Exact Match | Zulässige Differenz beim Betragsvergleich |
+| --- | --- | --- |
+| aus | aus | ±0,05 (Standardverhalten) |
+| ein | aus | ±0,5 |
+| aus | ein | keine, Beträge müssen exakt übereinstimmen |
 
-Nur einer der beiden Schalter kann gleichzeitig aktiv sein; das Einschalten des einen schaltet den anderen aus.
+Nur einer der beiden Schalter kann gleichzeitig aktiv sein; das Einschalten des einen schaltet den anderen aus. Wählen Sie den exakten Abgleich nur, wenn Ihre Stammdaten und Bestellungen dieselben Beträge auf den Cent genau enthalten.
 
 ### Tabellenextraktion
 
@@ -103,7 +110,7 @@ Nur einer der beiden Schalter kann gleichzeitig aktiv sein; das Einschalten des 
 
 Sie können Tabellen aus Dokumenten extrahieren, indem Sie entweder **Table Extraction** oder **AI Table Extraction** einschalten. Eine trainierte Tabelle (ob KI-basiert oder manuell) ist immer mit einem bestimmten Lieferanten verknüpft.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraktionssteuerelemente für regelbasierte und KI-Tabellenextraktion, Vision-Modus, strukturierte Extraktion, ausgeblendete Felder und die KI-Modellauswahl"><figcaption><p>Der Selektor der Extraktionsstufe liegt unter General → Extraction. Der Kopf der Tabelle für Lieferanten-Überschreibungen ist darunter zu sehen; vorhandene Zeilendaten sind unkenntlich gemacht, und es wurde keine Einstellung geändert.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraktionssteuerelemente für regelbasierte und KI-Tabellenextraktion, Vision-Modus, strukturierte Extraktion, ausgeblendete Felder und die KI-Modellauswahl"><figcaption><p>Der Selektor der Extraktionsstufe liegt unter General → Extraction.</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** Aktiviert die regelbasierte Tabellenextraktion. Tabellen werden pro Lieferant im Validierungsbildschirm trainiert (*Go to table extraction view*).\
@@ -118,10 +125,12 @@ Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-
 * **Hybrid (text and images)** – Textlayer und Seitenbild werden in derselben Anfrage kombiniert.
 * **Auto (decided per document)** – DocBits wählt für jedes Dokument Texteingabe oder Hybrid.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Aktuelles englisches Vision-Dropdown mit Off (text only), Images only, Hybrid (text and images) und Auto (decided per document)"><figcaption><p>Die vier Eingabemodi im aktuellen englischen Dev-Menü. Das Menü wurde geöffnet und geschlossen, ohne einen anderen Modus zu wählen; es wurde keine Extraktion ausgeführt.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Aktuelles englisches Vision-Dropdown mit Off (text only), Images only, Hybrid (text and images) und Auto (decided per document)"><figcaption><p>Die vier Eingabemodi.</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** Der Schalter setzt den Organisationsstandard für strukturierte Ausgabe. Welche Spalten angefordert werden, hängt von der dreistufigen Use AI-Auswahl ab; auch Vorlagenüberschreibungen und Lieferantentraining wirken mit. Lesen Sie die vollständige [Anleitung zu Konfiguration, Vorschau und Beispiel](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) für Structured Output für Tabellen.
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-de-20261104.png" alt="Aktuelle Extraktionssteuerelemente. Structured Output ist in dieser vorhandenen Konfiguration ausgeschaltet, daher wird keine Schema-Vorschau angezeigt."><figcaption><p>Aktuelle Extraktionssteuerelemente. Structured Output ist in dieser vorhandenen Konfiguration ausgeschaltet, daher wird keine Schema-Vorschau angezeigt.</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** Wenn aktiviert, kann DocBits Kostenelemente aus Tabellen auf Positionsebene extrahieren und entsprechend klassifizieren.\
 Eine ausführliche Erklärung finden Sie [hier](table-extraction-for-costing-element.md).
@@ -172,7 +181,7 @@ Jeder Schalter in diesem Abschnitt wird als Organisations-Preference gespeichert
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol` (Full), `gpt-6-luna` (Fast), `qwen3.8-max` (Nexus), `glm-5.3-flash` (Nexus Flash), `auto` (Auto), `auto-nexus` (Auto Nexus) |
+| AI Model | `AI_MODEL` | Name der Stufe: Full, Fast, Nexus, Nexus Flash, Auto, Auto Nexus (wird über die Auswahl AI Model gesetzt; die gespeicherten technischen Werte verwaltet DocBits) |
 | Table extraction version (Bestätigungsdialog) | `TBL_EXT_VERSION` | Versionszeichenfolge |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -191,7 +200,7 @@ Hinweise:
 
 Die Liste der unterstützten **ZUGFeRD**-Versionen finden Sie [hier](../../global-settings/document-types/edi/zugferd/README.md).
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document mit dem Schalter Process Unsupported ZUGFeRD PDF"><figcaption><p>Electronic Document enthält die Option für nicht unterstützte ZUGFeRD-PDFs. Der angezeigte Zustand ist eine vorhandene Einstellung; für diese Aufnahme wurde kein Dokument verarbeitet.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document mit dem Schalter Process Unsupported ZUGFeRD PDF"><figcaption><p>Die vier Eingabemodi.</p></figcaption></figure>
 <!-- English source image: dbdc-193-electronic-document-en-20261030.png -->
 
 ## Klassifizierungsregeln
@@ -200,7 +209,7 @@ Der Tab **Classification Rules** listet die Regeln, die während der Verarbeitun
 
 Wechseln Sie zum Tab, indem Sie oben auf der Seite auf **Classification Rules** klicken.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules mit Search by column, Add und den Spaltenköpfen der Regeltabelle"><figcaption><p>Bestehende Regeln durchsuchen oder mit Add eine Regel vorbereiten. Vorhandene Regelzeilen sind unkenntlich gemacht; dies ist kein Beispiel einer leeren Liste.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules mit Search by column, Add und den Spaltenköpfen der Regeltabelle"><figcaption><p>Bestehende Regeln durchsuchen oder mit Add eine Regel vorbereiten.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 Die Tabelle hat eine Zeile pro Regel mit diesen Spalten:
@@ -218,7 +227,7 @@ Das Suchfeld über der Tabelle filtert alle Spalten, einschließlich der Anzeige
 
 1.  Klicken Sie über der Tabelle auf **Add**.
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leerer Dialog Configure classification Rule mit Pattern, Show help, Type, Organisation, Dokumenttyp, Cancel und Save"><figcaption><p>Add öffnet dieses leere Regelformular. Prüfen Sie Muster und Zieltyp vor Save; Cancel schließt den Dialog, ohne eine Regel anzulegen.</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Leerer Dialog Configure classification Rule mit Pattern, Show help, Type, Organisation, Dokumenttyp, Cancel und Save"><figcaption><p>Add öffnet dieses leere Regelformular.</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. Füllen Sie die Felder aus:
    * **Pattern** (erforderlich) – der Regex, nach dem die Regel sucht.
@@ -237,7 +246,7 @@ Der Schalter **Show help** unter dem Musterfeld öffnet eine Inline-Referenz mit
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Musterhilfe mit den Quellnamen-Formaten für O365 und Gmail, Beispielen für reguläre Ausdrücke und Hinweisen zum Abgleich"><figcaption><p>Show help erklärt, gegen welchen Quellnamen der Regex abgeglichen wird. Referenz und Beispiele werden angezeigt, ohne eine Regel einzugeben oder zu speichern.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Musterhilfe mit den Quellnamen-Formaten für O365 und Gmail, Beispielen für reguläre Ausdrücke und Hinweisen zum Abgleich"><figcaption><p>Add öffnet dieses leere Regelformular.</p></figcaption></figure>
 <!-- English source image: dbdc-193-rule-pattern-help-en-20261030.png -->
 
 Beispiele im Panel:
@@ -302,9 +311,9 @@ Klicken Sie in einer Label-Zeile auf das Stiftsymbol, um den Bearbeitungsdialog 
 
 ## Verwandte Seiten
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output für Tabellen](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – die sechs Extraktionsstufen und wie ein Lieferant sein eigenes Modell erhält
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-de-20261104.png" alt="Aktuelle Extraktionssteuerelemente. Structured Output ist in dieser vorhandenen Konfiguration ausgeschaltet, daher wird keine Schema-Vorschau angezeigt. Es wurde keine Extraktionseinstellung geändert."><figcaption><p>Aktuelle Extraktionssteuerelemente. Structured Output ist in dieser vorhandenen Konfiguration ausgeschaltet, daher wird keine Schema-Vorschau angezeigt. Es wurde keine Extraktionseinstellung geändert.</p></figcaption></figure>

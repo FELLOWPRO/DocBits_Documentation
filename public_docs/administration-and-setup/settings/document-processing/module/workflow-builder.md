@@ -17,21 +17,30 @@ Das Einschalten des Schalters legt nicht nur einen Schalter um — es startet ei
 **Der Workflow Builder ist der Hauptschalter, der DocFlow für die gesamte Organisation ein- oder ausschaltet.** Da er ein Abonnement verwaltet, öffnet das Aktivieren einen Plan-Auswahldialog, und das Deaktivieren kündigt das aktive DocFlow-Abonnement.
 {% endhint %}
 
-### Vorteile
+### Standard und Advanced
 
-* **Automatisierung**: Ersetzen Sie manuelle Übergaben durch automatisierte Schritte (Weiterleitung, Genehmigungen, Bedingungen).
-* **Einheitlichkeit**: Jedes Dokument folgt demselben definierten Prozess.
-* **Übersicht**: Workflows werden an einem Ort entworfen und verwaltet.
+DocFlow bietet zwei Workflow-Typen, die getrennt lizenziert werden (der Plan-Dialog listet die verfügbaren Abonnements):
+
+| Plan | Workflow-Typ | Geeignet für |
+| --- | --- | --- |
+| **DocFlow Standard** | Standard-Workflow: eine lineare Regel aus **When** (Auslöser), **And** (Bedingungen) und **Then** (Aktionen). | Einfache Automatisierungen wie Weiterleiten oder Benachrichtigen. |
+| **DocFlow Advanced** | Advanced-Workflow: explizite Verbindungen, sodass Erfolg, eine nicht erfüllte Bedingung und ein Fehler unterschiedlichen Wegen folgen können. | Prozesse mit alternativen Pfaden. |
+
+Die Designer beschreibt der Abschnitt [Workflow](../../../workflow/README.md). Preis und Vertragsbedingungen eines Plans entnehmen Sie dem Plan-Dialog und Ihren Abonnementbedingungen.
 
 ### Verwendung
 
 1. Gehen Sie zu **Einstellungen**.
-2. Wählen Sie **Dokumentverarbeitung**.
-3. Wählen Sie **Modul**.
+2. Wählen Sie **Dokumentenverarbeitung**.
+3. Wählen Sie **Modul** und öffnen Sie **Document Integration**.
 4. Öffnen Sie den Abschnitt **Dokumenttyp**.
 5. Finden Sie **Workflow Builder** und schalten Sie den Schalter ein.
 6. Wählen Sie im Dialog Ihren DocFlow-Plan (Standard, optional Advanced) und bestätigen Sie. DocFlow wird aktiviert, sobald das Abonnement erstellt ist.
 7. Entwerfen Sie anschließend Ihre Dokument-Workflows in DocFlow — siehe den Abschnitt [Workflow](../../../workflow/README.md), wie Sie sie erstellen.
+
+### Vor dem Ausschalten
+
+Das Ausschalten des Schalters kündigt das DocFlow-Abonnement und stoppt die Workflows für die gesamte Organisation. Dokumente, die gerade auf einen Workflow-Schritt warten (zum Beispiel eine Genehmigung), werden von diesem Workflow nicht mehr bearbeitet; erledigen oder übertragen Sie sie daher zuerst. Prüfen Sie vor dem Ausschalten, welche Workflows aktiv sind, und stimmen Sie die Änderung mit den Personen ab, die sich auf sie verlassen.
 
 ### Wann diese Funktion nutzen
 

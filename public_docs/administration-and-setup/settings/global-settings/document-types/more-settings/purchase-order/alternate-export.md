@@ -22,7 +22,7 @@ Sobald die Einstellung aktiviert ist, können Sie einen Dokumentstatus auswähle
 * **Status** - der Dokumentstatus, in dem die zusätzliche Exportoption angeboten wird.
 * **Exportkonfiguration** - die Exportkonfiguration, die diese Option verwendet.
 
-Weitere Informationen zur Einrichtung von Exportkonfigurationen finden Sie [hier](../../../../document-processing/export.md).
+Weitere Informationen zur Einrichtung von Exportkonfigurationen finden Sie [hier](../../../../document-processing/export/README.md).
 
 Sie können zwischen den folgenden Status wählen:
 

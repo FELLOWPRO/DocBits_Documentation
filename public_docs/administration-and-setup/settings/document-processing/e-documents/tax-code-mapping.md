@@ -25,4 +25,4 @@ Eine deutsche Rechnung mit `S` und Satz `19` benötigt den dafür eingerichteten
 
 Vergleichen Sie bei fehlender Zuordnung tatsächliches Land, Kategorie, Satz, Geltungsbereich und Aktivstatus. Prüfen Sie die Integrationsantwort, bevor Sie einen Export mit unklarem Zielergebnis wiederholen. Das Entfernen einer Zuordnung verändert zukünftige Vorgänge und macht frühere Exporte nicht rückgängig.
 
-Siehe [E-Rechnungsprüfung](validation-rules.md) und [Export](../export.md).
+Siehe [E-Rechnungsprüfung](validation-rules/README.md) und [Export](../export/README.md).

@@ -1,6 +1,8 @@
 # Regelreihenfolge
 
-Diese Policy wendet die Regeln in der Reihenfolge an, in der sie im Entscheidungsbaum erscheinen, und gibt das Ergebnis der zuerst zutreffenden Regel zurück.
+Diese Policy prüft jede Regel und gibt die Ergebnisse **aller** zutreffenden Regeln als Liste zurück, und zwar in der Reihenfolge, in der die Regeln im Entscheidungsbaum erscheinen. Im Gegensatz zur Policy [Erste](first-policy.md) hört sie nicht bei der ersten zutreffenden Regel auf.
+
+Verwenden Sie sie, wenn ein Dokument berechtigterweise mehrere Ergebnisse gleichzeitig erfüllen kann, zum Beispiel wenn Sie jede zutreffende Gruppe sammeln und einen Folgeschritt entscheiden lassen möchten, wie die Liste verwendet wird.
 
 **Beispiel:**
 
@@ -20,10 +22,12 @@ Bei dem Eingabewert **Total Amount = 2500** würde die Auswertung der Regeln wie
 * **Regel 4**: Total Amount <= 4000 (trifft zu)
 * **Regel 5**: Total Amount <= 5000 (trifft zu)
 
-Bei **Regel Bestellung** verarbeitet der Baum die Regeln in der Reihenfolge, in der sie aufgeführt sind. Die zutreffenden Regeln sind also:
+Bei **Regelreihenfolge** werden alle zutreffenden Regeln in der Reihenfolge zurückgegeben, in der sie aufgeführt sind:
 
 * **Regel 3**: GROUP_3
 * **Regel 4**: GROUP_4
 * **Regel 5**: GROUP_5
 
 **Ergebnis**: **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+Trifft keine Regel zu, wird kein Ergebnis zurückgegeben.

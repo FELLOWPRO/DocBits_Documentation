@@ -2,9 +2,9 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-de.png" alt="Einstellungen der Fälligkeitsberechnung"><figcaption><p>Einstellungen der Fälligkeitsberechnung</p></figcaption></figure>
 
-Die Seite **Fälligkeitsberechnung** (**Dokumentenverarbeitung → Fälligkeitsberechnung**) steuert, wie DocBits Fälligkeitsdaten von Rechnungen, Skonto-Fälligkeitsdaten und Zahlungsbedingungen aus den auf Rechnungen gefundenen Zahlungsbedingungs-Codes berechnet.
+Die Seite **Fälligkeitsberechnung** (**Settings → Document Processing → Due Date Calculation**) steuert, wie DocBits Fälligkeitsdaten von Rechnungen, Skonto-Fälligkeitsdaten und Zahlungsbedingungen aus den auf Rechnungen gefundenen Zahlungsbedingungs-Codes berechnet. Der Code `N30` bedeutet zum Beispiel netto 30 Tage; die Wochenend-Einstellung unten entscheidet dann, was passiert, wenn das errechnete Datum auf einen Samstag oder Sonntag fällt. Das Skonto-Fälligkeitsdatum folgt derselben Logik aus den Skontobedingungen (ein Skonto ist ein Preisnachlass bei früher Zahlung).
 
-Die Karte **Invoice Due Date Calculation** enthält die allgemeinen Einstellungen. Speichern Sie Änderungen über **Speichern** in ihrer Kopfzeile. Darunter finden Sie die Tabellen für Skonto- und Zahlungsbedingungs-Überschreibungen sowie eine Übersicht der unterstützten Formate.
+Die Karte **Invoice Due Date Calculation** enthält die allgemeinen Einstellungen. Speichern Sie Änderungen an diesen Einstellungen über **Speichern** in ihrer Kopfzeile. Darunter finden Sie die Tabellen für Skonto- und Zahlungsbedingungs-Überschreibungen sowie eine Übersicht der unterstützten Formate.
 
 ## Berechnete Felder anzeigen
 
@@ -26,19 +26,17 @@ Wählen Sie die **Wochenend-Behandlung**, um festzulegen, wie ein Fälligkeitsda
 
 ### AP-Zuordnungscode
 
-Ordnen Sie Lieferanten-Zahlungsbedingungen AP-Zuordnungscodes für die automatisierte Rechnungsweiterleitung zu, indem Sie das **AP-Zuordnungscode-Feld** auswählen.
+Wählen Sie das **AP-Zuordnungscode-Feld**, um den AP-Zuordnungscode der Rechnung aus den Zahlungsbedingungen des Lieferanten zu füllen. Mit dem Code lassen sich Rechnungen anschließend automatisch weiterleiten, zum Beispiel je nach Zahlungsbedingungen an unterschiedliche Genehmiger oder Kreditorengruppen.
 
 ## Skonto-Überschreibungen
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-de.png" alt="Skonto-Überschreibungen"><figcaption><p>Skonto-Überschreibungen</p></figcaption></figure>
-
-Verwenden Sie **Skonto-Überschreibungen**, um ein bestimmtes Präfix einem Skonto-Prozentsatz und einer Anzahl von Tagen zuzuordnen. Klicken Sie auf **Zuordnung hinzufügen**, um eine Zeile mit **Präfix**, **Prozentsatz** und **Tagen** hinzuzufügen. Um eine bestehende Zuordnung zu ändern oder zu entfernen, verwenden Sie das Menü (⋮) am Zeilenende.
+Verwenden Sie **Skonto-Überschreibungen**, um einem Skonto-Code eine eigene Bedeutung zu geben. Ein **Präfix** ist der Anfang des Codes, wie er auf der Rechnung steht. Die Zuordnung weist diesem Präfix einen Skonto-Prozentsatz und eine Anzahl von Tagen zu, statt der Standardauslegung des Codes (siehe Unterstützte Formate). Klicken Sie auf **Zuordnung hinzufügen**, um eine Zeile mit **Präfix**, **Prozentsatz** und **Tagen** hinzuzufügen. Um eine bestehende Zuordnung zu ändern oder zu entfernen, öffnen Sie das Menü (⋮) ihrer Zeile und wählen Sie **Bearbeiten** oder **Löschen**.
 
 ## Zahlungsbedingungs-Überschreibungen
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-de.png" alt="Zahlungsbedingungs-Überschreibungen"><figcaption><p>Zahlungsbedingungs-Überschreibungen</p></figcaption></figure>
 
-Verwenden Sie **Zahlungsbedingungs-Überschreibungen**, um einem Zahlungsbedingungs-Code einen Typ, eine Anzahl Tage und eine Beschreibung zuzuordnen. Klicken Sie auf **Zuordnung hinzufügen**, um eine Zeile anzulegen, und verwenden Sie das Menü (⋮) am Zeilenende, um eine Zuordnung zu ändern oder zu entfernen.
+Verwenden Sie **Zahlungsbedingungs-Überschreibungen**, um einem Zahlungsbedingungs-Code eine eigene Bedeutung zu geben, zum Beispiel einem Code, der für einen Lieferanten spezifisch ist. Eine Zeile weist dem Code einen Bedingungstyp, eine Anzahl Tage und eine Beschreibung zu. Klicken Sie auf **Zuordnung hinzufügen**, um eine Zeile mit **Code**, **Bedingungstyp**, **Tagen** und **Beschreibung** hinzuzufügen, und verwenden Sie das Zeilenmenü (⋮), um eine Zuordnung zu **bearbeiten** oder zu **löschen**.
 
 ## Unterstützte Formate
 

@@ -1,17 +1,6 @@
 # Stammdaten-Lookup
 
-## Video-Tutorial: Stammdaten und Wertelisten
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/de.mp4" %}
-Stammdatenquellen, Wertelisten und Stammdaten-Einstellungen in DocBits
-{% endembed %}
-
-Das Video zeigt die Stammdatenquellen, die Wertelisten und die Stammdaten-Einstellungen eines Dokumenttyps.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-Mit dem **Master Data Lookup** (Seitenleiste: **Lookup Master Data**) können Sie die Stammdaten einsehen und verwalten, mit denen DocBits extrahierte Dokumentdaten gegen Ihr ERP-System validiert. Er ist unverzichtbar für ein korrektes PO Matching, die Lieferantenvalidierung und die automatische Vervollständigung von Feldern. Sie öffnen ihn über **Settings → Document Processing → Lookup Master Data**.
+Mit dem **Master Data Lookup** (Seitenleiste: **Lookup Master Data**) können Sie die Stammdaten einsehen und verwalten, mit denen DocBits extrahierte Dokumentdaten gegen Ihr ERP-System validiert. Er ist unverzichtbar für ein korrektes PO Matching, die Lieferantenvalidierung und die automatische Vervollständigung von Feldern. Sie öffnen ihn über **Settings → Document Processing → Lookup Master Data** (Seitenleistengruppe **Dokumentenverarbeitung**).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-de.png" alt="Deutsche Stammdatenansicht mit ausgeblendeten Datensätzen. Spaltenbezeichnungen der Datenquelle wie Address und Custom Field bleiben im Bild englisch."><figcaption><p>Deutsche Stammdatenansicht mit ausgeblendeten Datensätzen. Spaltenbezeichnungen der Datenquelle wie Address und Custom Field bleiben im Bild englisch.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Klicken Sie unten links im Datenquellen-Panel auf **Settings** (Zahnradsymbol), 
 
 **Delete Purchase Order After** – legen Sie fest, wann abgeschlossene Bestellungen entfernt werden sollen. Nach dem gewählten Zeitraum werden die Datensätze automatisch gelöscht.
 
+{% hint style="warning" %}
+Gelöschte Bestellungen stehen für den Bestellabgleich nicht mehr zur Verfügung. Wählen Sie einen Zeitraum, der länger ist als die Zeit, in der Rechnungen zu diesen Bestellungen noch eintreffen können.
+{% endhint %}
+
 {% hint style="info" %}
 Wie Sie Stammdaten in DocBits laden, erfahren Sie unter [Stammdaten importieren](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Video-Tutorials
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/de.mp4" %}
+Stammdatenquellen, Wertelisten und Stammdaten-Einstellungen in DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

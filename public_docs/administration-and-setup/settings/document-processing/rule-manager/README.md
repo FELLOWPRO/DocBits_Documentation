@@ -1,195 +1,59 @@
 # Regelverwaltung
 
-<figure><img src="../../../../.gitbook/assets/s150-rule_management-de.png" alt="Deutsche Regelverwaltung für den Bestellabgleich und Export."><figcaption><p>Deutsche Regelverwaltung für den Bestellabgleich und Export.</p></figcaption></figure>
+Die Regelverwaltung (**Rule Management**) legt fest, was DocBits tut, wenn eine Rechnung nicht zu ihrer Bestellung (Purchase Order, PO) passt: zum Beispiel wenn Menge, Stückpreis, Zusatzkosten oder Steuer abweichen. Ein Regelsatz beschreibt je Abweichungsart, ob die Rechnungswerte akzeptiert werden, ob stattdessen die Bestellwerte gelten und wie eine verbleibende Differenz im Export weitergegeben wird (zum Beispiel als Positionszuschlag oder als Belastungsanzeige bzw. Gutschrift).
 
-Mit der Regelverwaltung (Rule Management) erstellen und verwalten Sie TOML-basierte Regeln zur Konfliktlösung, die beim PO Matching und beim Dokumentenexport verwendet werden. Jedes Regelwerk legt fest, wie DocBits mit Abweichungen zwischen Rechnungsdaten und Bestelldaten umgeht.
+Nutzen Sie sie, wenn Sie in ein ERP-System exportieren und Ihr Prozess eine definierte Behandlung von Bestellabweichungen braucht. Regelsätze werden von Administratoren bearbeitet, meist gemeinsam mit der Person, die für die Exportzuordnung ins ERP verantwortlich ist.
 
-## Regelliste
+## Wo Sie sie finden
 
-Die Haupttabelle zeigt alle Regelkonfigurationen:
+**Einstellungen** → **Dokumentenverarbeitung** → **Lookup Master Data** → **Rule Management**. Ist der Eintrag nicht sichtbar, kann ein Administrator unter **Einstellungen** → **Module** prüfen, ob das Modul Rule Management aktiviert ist.
 
-| Spalte | Beschreibung |
-|--------|-------------|
-| **Name** | Der Name des Regelwerks. Einträge mit dem Tag **default** sind vom System bereitgestellte Vorlagen. |
-| **Beschreibung** | Eine Zusammenfassung dessen, was das Regelwerk behandelt. |
-| **Zuletzt geändert von** | Der Benutzer, der dieses Regelwerk zuletzt bearbeitet hat. |
-| **Zuletzt geändert am** | Zeitstempel der letzten Änderung. |
-| **Aktionen** | Drei-Punkte-Menü zum Bearbeiten, Kopieren oder Löschen. |
+<figure><img src="../../../../.gitbook/assets/s150-rule_management-de.png" alt="Liste der Regelverwaltung mit der Schaltfläche Neu; die Namen der Regelsätze sind ausgeblendet"><figcaption><p>Liste der Regelverwaltung. Konfigurierte Namen sind in diesem Beispiel ausgeblendet.</p></figcaption></figure>
 
-Klicken Sie auf **+ New**, um ein neues Regelwerk zu erstellen, oder klicken Sie auf einen vorhandenen Namen, um den Regeleditor zu öffnen.
+## Die Regelsatzliste
 
----
+| Spalte | Bedeutung |
+| --- | --- |
+| **Name** | Name des Regelsatzes. Einträge mit der Markierung **default** sind Vorlagen, die mit DocBits geliefert werden. |
+| **Description** | Kurze Zusammenfassung, was der Regelsatz behandelt. |
+| **Last Modified By** | Benutzer, der den Regelsatz zuletzt geändert hat. |
+| **Last Modified At** | Zeitpunkt der letzten Änderung. |
+| **Actions** | Einen Regelsatz bearbeiten, duplizieren oder löschen. |
 
-## Referenz zur Regelstruktur
+Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginnt mit der Standardvorlage, sofern eine verfügbar ist. Wählen Sie einen Namen (oder die Bearbeiten-Aktion), um den Editor zu öffnen.
 
-Dieser Abschnitt erklärt ausführlich die Regeln zur Konfliktlösung, die im DocBits-Rechnungssystem verwendet werden. Diese Regeln sind darauf ausgelegt, Abweichungen zwischen Rechnungsangaben und Bestelldaten (PO) automatisch zu behandeln und so einen korrekten finanziellen Abgleich sicherzustellen. Das System wendet diese Regeln an, um Rechnungspositionen, Kosten und Steuern zu verarbeiten, und erzeugt bei Bedarf passende Anpassungen oder Hinweise.
+{% hint style="info" %}
+**default**-Vorlagen sind schreibgeschützt: Änderungen daran können nicht gespeichert und sie können nicht gelöscht werden. Um eine Vorlage anzupassen, duplizieren Sie sie. Die Kopie erhält den Zusatz „(Copy)“ im Namen und kann frei bearbeitet werden.
+{% endhint %}
 
-## Struktur der Regeln
+## Der Editor
 
-### 1. Metadaten
+<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-de.png" alt="Regeleditor mit den Feldern Name und Beschreibung, einer Zeile Regel hinzufügen mit Dropdown für den Abschnitt, der Regeltabelle mit den Spalten Aktiv, Name und Abschnitt und der TOML-Datei auf der rechten Seite"><figcaption><p>Regeleditor: links die Regeln, rechts die zugrunde liegende TOML-Datei.</p></figcaption></figure>
 
-• version: Kennzeichnet die Version der Mapping-Datei.
+* **Name** und **Description** identifizieren den Regelsatz in der Liste.
+* **Add Rule**: Geben Sie einen Regelnamen ein, wählen Sie den **Section**, für den die Regel gilt (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** oder **Header Charges**), und wählen Sie **Add Rule**.
+* Die Regeltabelle listet jede Regel mit ihrem Schalter **Active**, dem **Name** und dem **Section**. Regeln, die nicht aktiv sind, werden nicht angewendet.
+* Das Feld **TOML-File** zeigt die vollständige Konfiguration des Regelsatzes als Text. Hinzugefügte Regeln werden darin festgehalten; fortgeschrittene Benutzer können die Datei direkt bearbeiten.
+* **Save** speichert den Regelsatz.
+* **Test Export Json** öffnet einen Testbereich: Geben Sie eine **Document id** ein und wählen Sie **Test**, um das Exportergebnis für dieses Dokument mit dem aktuellen Regelsatz zu sehen.
 
-• revision: Revisionsnummer zur Nachverfolgung von Änderungen.
+Testen Sie mit einem Dokument, das die Abweichung abbildet, die Sie konfigurieren, bevor Sie sich in der Produktion auf einen geänderten Regelsatz verlassen.
 
-• author: Gibt den Ersteller der Mapping-Datei an.
+## Wie Regeln aufgebaut sind
 
-• description: Eine kurze Beschreibung des Zwecks der Datei.
+Jede Regel besteht aus Bedingungen und Aktionen.
 
-• created_at & updated_at: Zeitstempel für die Erstellung und die letzte Aktualisierung der Datei.
+* **Bedingungen** vergleichen den Rechnungswert mit dem erwarteten Bestellwert über einen Operator (gleich, größer als, größer oder gleich, kleiner als, kleiner oder gleich, innerhalb der Toleranz, außerhalb der Toleranz) und einen Genehmigungsstatus (**approved**, **rejected** oder **any**).
+* **Aktionen** legen fest, was bei zutreffenden Bedingungen geschieht: die Wareneingangszeile, Kostenzeile, den Kopfzuschlag, Positionszuschlag oder die Steuerzeile verwenden oder den entsprechenden Eintrag einer Belastungsanzeige bzw. Gutschrift erzeugen (Wareneingangszeile, Kostenzeile, Kopfzuschlag, Positionszuschlag; bei der Gutschrift zusätzlich die Steuerzeile).
 
-### 2. Exportkonfiguration
+Die TOML-Datei enthält außerdem einen Metadatenblock (Version, Revision, Autor, Beschreibung, Erstellungs- und Änderungszeit) und eine Exportkonfiguration, die DocBits-Felder den Feldern des Exports zuordnet (Kopf, Steuerzeilen, Bestellkopfzuschläge, Wareneingangszeilen, Bestellpositionszuschläge, Kostenzeilen, Belastungsanzeige und Gutschrift). Ändern Sie die Exportkonfiguration nur gemeinsam mit den Personen, die für den ERP-Export zuständig sind.
 
-Der Abschnitt „Export Configuration“ definiert die Zuordnung zwischen den Datenfeldern im System und den entsprechenden Feldern in den Exportdateien.
+## Beispiele
 
-• Header: Definiert die Kopffelder für die exportierten Rechnungsdaten.
+Die [TransactionConfig-Pro-Vorlage](transactionconfig-pro-template/README.md) führt 18 anschauliche Fälle (Menge, Stückpreis, Zuschläge und Steuer, jeweils innerhalb oder außerhalb der Toleranz, genehmigt oder abgelehnt) mit durchgerechneten Zahlen vor.
 
-• Tax Lines: Legt die Felder für Steuerpositionen im Export fest.
+## Risiken
 
-• Order Header Charges: Ordnet Felder für zusätzliche Kosten auf Bestellkopfebene zu.
-
-• Receipt Lines: Ordnet Felder für einzelne Positionen eines Wareneingangs zu.
-
-• Order Line Charges: Definiert die Felder für Kosten, die sich auf bestimmte Bestellpositionen beziehen.
-
-• Cost Lines: Legt Felder für Kostenverteilungspositionen fest.
-
-• Debit Note & Credit Note: Definiert Felder für die Erstellung von Belastungs- und Gutschriftsanzeigen bei Abweichungen.
-
-### 3. Regeln zur Konfliktlösung
-
-Diese Regeln behandeln Abweichungen zwischen den Rechnungsdaten und den zugehörigen Bestelldaten. Jede Regel besteht aus mehreren Komponenten:
-
-• Name: Der beschreibende Name der Regel, der die Art der behandelten Abweichung angibt.
-
-• Section: Gibt an, auf welchen Teil der Rechnung (z. B. receipt_lines, line_charges) die Regel angewendet wird.
-
-• Active: Boolescher Wert (true oder false), der angibt, ob die Regel derzeit aktiv ist.
-
-• Match Criteria: Bedingungen, die die Regel auslösen, basierend auf Vergleichen zwischen den tatsächlichen Rechnungsdaten und den erwarteten Bestelldaten.
-
-• Actions: Legt fest, was das System tun soll, wenn die Regel ausgelöst wird, einschließlich Anpassung von Werten, Anwendung von Kosten oder Erstellung von Gutschriften/Belastungsanzeigen.
-
-## Allgemeine Elemente der Regeln
-
-### Vergleichsoperatoren
-
-Diese Operatoren legen fest, wie die tatsächlichen Rechnungswerte mit den erwarteten Bestellwerten verglichen werden:
-
-• equal – gleich
-
-• greater than – größer als
-
-• greater than or equal to – größer oder gleich
-
-• less than – kleiner als
-
-• less than or equal to – kleiner oder gleich
-
-• within tolerance – innerhalb der Toleranz
-
-• outside tolerance – außerhalb der Toleranz
-
-### Genehmigungsstatus
-
-Gibt an, ob eine Abweichung genehmigt ist oder nicht:
-
-• approved – genehmigt
-
-• rejected – abgelehnt
-
-• any – beliebiger Genehmigungsstatus
-
-### Aktionstypen
-
-Legt fest, welche Aktionen bei einer erkannten Abweichung ausgeführt werden:
-
-• receipt line – Wareneingangsposition
-
-• cost line – Kostenposition
-
-• header charge – Kopfzuschlag
-
-• line charge – Positionszuschlag
-
-• tax line – Steuerposition
-
-• debit note receipt line – Wareneingangsposition der Belastungsanzeige
-
-• debit note cost line – Kostenposition der Belastungsanzeige
-
-• debit note header charge – Kopfzuschlag der Belastungsanzeige
-
-• debit note line charge – Positionszuschlag der Belastungsanzeige
-
-• credit note receipt line – Wareneingangsposition der Gutschrift
-
-• credit note cost line – Kostenposition der Gutschrift
-
-• credit note header charge – Kopfzuschlag der Gutschrift
-
-• credit note line charge – Positionszuschlag der Gutschrift
-
-• credit note tax line – Steuerposition der Gutschrift
-
-### Regelbeispiele
-
-#### [Fall 1, 2, 3: Menge und Einzelpreis innerhalb der Toleranz](transactionconfig-pro-template/case-1-2-3-quantity-and-unit-price-within-tolerance.md)
-
-• Zweck: Behandelt Szenarien, in denen sowohl die Menge als auch der Einzelpreis auf der Rechnung im Vergleich zur Bestellung innerhalb der zulässigen Toleranzgrenzen liegen.
-
-• Aktion: Das System übernimmt die Rechnungswerte und berechnet den Gesamtbetrag.
-
-#### [Fall 4, 5: Menge innerhalb der Toleranz, Einzelpreis außerhalb der Toleranz (genehmigt)](./#fall-4-5-menge-innerhalb-der-toleranz-einzelpreis-ausserhalb-der-toleranz-genehmigt)
-
-• Zweck: Gilt, wenn die Menge innerhalb der Toleranz liegt, der Einzelpreis aber außerhalb der Toleranz liegt und genehmigt wurde.
-
-• Aktion: Das System passt den Einzelpreis an die Bestellung an und wendet alle erforderlichen Positionskosten an.
-
-#### [Fall 6: Menge innerhalb der Toleranz, Einzelpreis außerhalb der negativen Toleranz (abgelehnt)](transactionconfig-pro-template/case-6-quantity-within-tolerance-unit-price-outside-negative-tolerance-rejected.md)
-
-• Zweck: Behandelt Fälle, in denen der Einzelpreis niedriger als erwartet ist und außerhalb des Toleranzbereichs liegt, was zur Ablehnung führt.
-
-• Aktion: Das System passt den Einzelpreis an die Bestellung an, erstellt eine Gutschrift über die Differenz und wendet bei Bedarf Kopfkosten an.
-
-### Umgang mit Kosten und Steuern
-
-### Toleranz bei Kosten pro Einheit
-
-• Regeln dieser Kategorie behandeln Abweichungen bei Kosten pro Einheit, mit bestimmten Aktionen je nachdem, ob die Kosten innerhalb oder außerhalb der Toleranz liegen und ob sie genehmigt oder abgelehnt sind.
-
-### Anpassungen von Steuerpositionen
-
-• Diese Regeln behandeln Steuerabweichungen, indem sie die Steuerpositionen anpassen oder entsprechende Gutschriften bzw. Belastungsanzeigen erzeugen, basierend auf den Unterschieden zwischen den Steuerdaten der Rechnung und der Bestellung.
-
-### Enums und Optionen
-
-• Enums: Vordefinierte Wertelisten, die Konsistenz über alle Regeln hinweg sicherstellen (z. B. Vergleichsoperatoren, Genehmigungstypen).
-
-• Options: Vordefinierte Auswahlmöglichkeiten für den Umgang mit Mengen oder Einzelpreisen, die Flexibilität bei der Regeldefinition bieten.
-
-## Erläuterung der Screenshots
-
-### Screenshot 1: Oberfläche der Regelverwaltung
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_management_interface-de.png" alt="Übersicht der Regelwerke und ihrer Aktionen."><figcaption><p>Übersicht der Regelwerke und ihrer Aktionen.</p></figcaption></figure>
-
-Dieser Screenshot zeigt die Oberfläche der Regelverwaltung, in der Administratoren alle Regeln zur Konfliktlösung einsehen und verwalten können. Zu den wichtigsten Elementen gehören:
-
-• Schaltfläche zum Hinzufügen einer Regel: Ermöglicht das Hinzufügen neuer Regeln.
-
-• Regelliste: Zeigt alle aktiven Regeln mit Details wie Name, Section und Active-Status an.
-
-• Auswahl des Regelbereichs (Section): Filtert die Regeln nach dem Bereich, auf den sie angewendet werden (z. B. Receipt Lines, Line Charges).
-
-### Screenshot 2: Detaillierte Regelbearbeitung
-
-<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-de.png" alt="Deutscher Editor eines TOML-basierten Regelwerks."><figcaption><p>Deutscher Editor eines TOML-basierten Regelwerks.</p></figcaption></figure>
-
-Dieser Screenshot zeigt die Detailansicht einer Regel, die gerade bearbeitet wird. Zu den wichtigsten Elementen gehören:
-
-• Kriterienbereich: Definiert die Bedingungen, unter denen die Regel ausgelöst wird. Die Kriterien könnten z. B. festlegen, dass die Regel angewendet werden soll, wenn Menge und Einzelpreis von der Bestellung abweichen, aber innerhalb der Toleranz liegen.
-
-• Aktionsbereich: Legt fest, welche Aktionen ausgeführt werden, wenn die Kriterien erfüllt sind. Dazu können die Anpassung der Rechnungspositionen, die Erstellung von Gutschriften oder Belastungsanzeigen oder die Anwendung zusätzlicher Kosten gehören.
-
-• Dokumenttyp und Kostenelemente: Ermöglicht dem Administrator, bestimmte Aktionen Dokumenttypen und Kostenelementen zuzuordnen, was Flexibilität im Umgang mit verschiedenen Szenarien bietet.
+* Regelsätze beeinflussen die Ergebnisse des Bestellabgleichs und das, was ins ERP exportiert wird. Eine falsche Regel kann zu falschen Beträgen oder Belegen im Zielsystem führen.
+* Ob aus einer Abweichung eine Belastungsanzeige, eine Gutschrift, ein Positionszuschlag oder nichts wird, hängt vom Regelsatz und von der Exportzuordnung ab. Klären Sie die vorgesehene buchhalterische Behandlung mit Ihrer Finanzabteilung.
+* Das Löschen eines Regelsatzes entfernt seine Konfiguration. Duplizieren Sie ihn zuvor, wenn Sie ihn eventuell erneut brauchen.

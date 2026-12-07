@@ -1,18 +1,39 @@
 # Automatische Erfassung des Steuercodes
 
-## **Aktivierung**
+Wenn diese Einstellung eingeschaltet ist, füllt DocBits das Steuercode-Feld im Validierungsbildschirm automatisch aus, sodass Prüfer den Code nicht bei jeder Rechnung auswählen müssen. Der Code wird aus dem Dokumenttyp (Kostenrechnung oder Bestellrechnung), der Angabe, ob die Rechnung einen Steuerbetrag ausweist, dem Steuersatz und dem Land des Lieferanten im Vergleich zum Land Ihres Unternehmens abgeleitet.
 
-1. **Settings → Document Processing → Classification and Extraction** öffnen.
-2. **Auto extract tax code** aktivieren.
+## Voraussetzungen
 
-<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="English automatic tax-code extraction settings."><figcaption><p>Englische Einstellungen zur automatischen Erfassung des Steuercodes.</p></figcaption></figure>
+* Für den Dokumenttyp ist ein **Steuercode-Feld** eingerichtet. Ohne dieses Feld gibt es nichts auszufüllen.
+* Ihre Steuercodes im ERP entsprechen den Codes in der folgenden Tabelle. Die Tabelle zeigt die Codes, die die automatische Logik verwendet; prüfen Sie sie anhand Ihrer eigenen Konfiguration, bevor Sie sich auf das Ergebnis verlassen.
 
-## **Funktion**
+## Aktivierung
 
-* Ist die Option aktiviert, **befüllt das System das Steuercode-Feld automatisch** im **Validation Screen**, sofern ein **Steuercode-Feld** eingerichtet ist.
+1. Öffnen Sie **Settings → Document Processing → Classification and Extraction** (Seitenleistengruppe **Document Processing**).
+2. Klappen Sie auf dem Tab **General** den Abschnitt **Extraction** auf und schalten Sie **Auto extract tax code** ein.
 
+<figure><img src="../../../../.gitbook/assets/s150-auto_extract_tax_code_1.png" alt="Der Abschnitt Extraction der Einstellungen für Klassifizierung und Extraktion mit dem Schalter Auto extract tax code"><figcaption><p>Der Schalter <strong>Auto extract tax code</strong> in den Extraktionseinstellungen.</p></figcaption></figure>
 
+## So wird der Steuercode ermittelt
 
-* Die Logik zur Ermittlung des Steuercodes ist in der folgenden Tabelle beschrieben.
+* **Kostenrechnung** bedeutet eine Rechnung ohne Bestellnummer. **Bestellrechnung** bedeutet eine Rechnung mit Bestellnummer.
+* Das Land des Lieferanten wird aus den ersten beiden Zeichen der Steuer-ID oder aus dem Land der Lieferantenadresse übernommen.
+* „Land des Unternehmens“ ist das Land Ihres eigenen Unternehmens; „EU-Land“ und „Nicht-EU-Land“ werden anhand der Länder-Tabelle des ERP geprüft.
+* Der Textwert („LD“, „ED“, „ID“, „IG“) wird mit dem Steuersatz kombiniert, gerundet auf den höchsten Absolutbetrag der Rechnung.
 
-<table data-full-width="true"><thead><tr><th>Rechnungstyp</th><th></th><th>Steuercode</th><th>Oder im Textfeld</th><th>Bestellnummer</th><th>Lieferantenland</th><th>Regel</th></tr></thead><tbody><tr><td>Kostenrechnung</td><td>Mit Steuerbetrag</td><td>NAGDH</td><td>LD + % (auf den höchsten ABS-Betrag gerundet)</td><td>leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land dem Firmenland entspricht</td></tr><tr><td>Kostenrechnung</td><td>Ohne Steuerbetrag</td><td>NAGD0</td><td>LD + % (auf den höchsten ABS-Betrag gerundet)</td><td>leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land dem Firmenland entspricht</td></tr><tr><td>Kostenrechnung</td><td>Ohne Steuerbetrag</td><td>EUDH</td><td>ED 0 %</td><td>leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land vom Firmenland abweicht und in der Ländertabelle (tcmcs010) als EU-Land geführt wird</td></tr><tr><td>Bestellrechnung</td><td>Mit Steuerbetrag</td><td>NAHGH</td><td>IG + % (auf den höchsten ABS-Betrag gerundet)</td><td>nicht leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land dem Firmenland entspricht</td></tr><tr><td>Bestellrechnung</td><td>Ohne Steuerbetrag</td><td>NAHG0</td><td>IG + % (auf den höchsten ABS-Betrag gerundet)</td><td>nicht leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land dem Firmenland entspricht</td></tr><tr><td>Bestellrechnung</td><td>Mit Steuerbetrag</td><td>EUGH</td><td>ED 0 %</td><td>nicht leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land vom Firmenland abweicht und in der Ländertabelle (tcmcs010) als EU-Land geführt wird</td></tr><tr><td>Kostenrechnung</td><td>Ohne Steuerbetrag</td><td>IMGD</td><td>ID 0 %</td><td>leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land vom Firmenland abweicht und in der Ländertabelle (tcmcs010) kein EU-Mitglied ist</td></tr><tr><td>Bestellrechnung</td><td>Mit Steuerbetrag</td><td>IMHG</td><td>IG 0 %</td><td>nicht leer</td><td>Kann den ersten 2 Stellen der Steuer-ID entsprechen <br>oder dem Land der Lieferantenadresse tccom120.cadr  -->  tccom130.cadr, Feld tccom130.ccty</td><td>Wenn das Land vom Firmenland abweicht und in der Ländertabelle (tcmcs010) kein EU-Mitglied ist</td></tr></tbody></table>
+| Rechnungstyp | Steuerbetrag auf der Rechnung | Land des Lieferanten | Steuercode | Textwert |
+| --- | --- | --- | --- | --- |
+| Kostenrechnung | Ja | Land des Unternehmens | NAGDH | LD + % |
+| Kostenrechnung | Nein | Land des Unternehmens | NAGD0 | LD + % |
+| Kostenrechnung | Nein | anderes EU-Land | EUDH | ED 0 % |
+| Kostenrechnung | Nein | Nicht-EU-Land | IMGD | ID 0 % |
+| Bestellrechnung | Ja | Land des Unternehmens | NAHGH | IG + % |
+| Bestellrechnung | Nein | Land des Unternehmens | NAHG0 | IG + % |
+| Bestellrechnung | Ja | anderes EU-Land | EUGH | ED 0 % |
+| Bestellrechnung | Ja | Nicht-EU-Land | IMHG | IG 0 % |
+
+{% hint style="info" %}
+Die oben genannten Codes sind die, die die automatische Logik verwendet. Ob sie sich je Organisation ändern lassen, wird hier nicht beschrieben; wenden Sie sich an den Support, wenn Ihr ERP andere Steuercodes verwendet.
+{% endhint %}
+
+Prüfer können den Steuercode im Validierungsbildschirm vor der Freigabe eines Dokuments weiterhin ändern.

@@ -1,39 +1,48 @@
 # Dokumentenablauf
 
-## Zwei Aufbewahrungsregeln statt einer allgemeinen Löschfrist
+Der **Dokumentenablauf (Documents Expiry)** steuert, wie lange DocBits Ihre Dokumente aufbewahrt. Nach dem von Ihnen gewählten Zeitraum löscht DocBits die Dokumente automatisch. Die Einstellungen gelten für die gesamte Organisation und nur Administratoren können sie ändern. Nutzen Sie sie, um Ihre eigenen Aufbewahrungsregeln und Datenschutzanforderungen einzuhalten und die Menge der gespeicherten Daten im Griff zu behalten.
 
-<figure><img src="../../../.gitbook/assets/process-expiry-de-20261028.png" alt="Dokumentenablauf und Löschung: Zwei Aufbewahrungseinstellungen getrennt betrachten."><figcaption><p>Zwei Aufbewahrungseinstellungen getrennt betrachten. Die Grafik ist schematisch; maßgeblich sind die aktiven Einstellungen Ihrer Organisation.</p></figcaption></figure>
+{% hint style="warning" %}
+Das Löschen erfolgt automatisch und betrifft jedes Dokument, das älter als der gewählte Zeitraum ist. Es gilt außerdem **rückwirkend**: Wenn Sie einen Zeitraum speichern, werden Dokumente, die bereits älter als dieser Zeitraum sind, beim nächsten Lauf der Bereinigung gelöscht; dieser folgt innerhalb weniger Minuten und warnt nicht vorher. Bei **Delete document after** gehören dazu auch Dokumente, die sich noch in Bearbeitung befinden, zum Beispiel in Prüfung, in Freigabe oder wartend auf den Export.
 
-Der Dokumentenablauf unterscheidet die allgemeine Dokumentenaufbewahrung von der Aufbewahrung abgeschlossener Dokumente. Prüfen Sie beide Einstellungen zusammen mit den Anforderungen Ihres Prozesses und dem vorgesehenen Zielarchiv.
+Die gelöschten Dokumente werden als gelöscht markiert (Soft Delete). Die Anwendung bietet keine Möglichkeit, sie wiederherzustellen. Stimmen Sie die Zeiträume mit den Fachabteilungen ab, die die Dokumente benötigen, und stellen Sie sicher, dass die exportierte Kopie in Ihrem ERP oder Archiv vollständig ist, bevor Dokumente ablaufen.
+{% endhint %}
 
-| Einstellung | Was Sie klären sollten |
+## Wo Sie die Einstellung finden
+
+**Settings → Document Processing → Documents Expiry**. Die Seite heißt **General Document Settings** und enthält eine einklappbare Karte **Documents Expiry**, die standardmäßig geöffnet ist. Sie steht nur Administratoren zur Verfügung.
+
+Es gibt keinen Button **Save**. Wenn Sie ein Dropdown ändern, wird der Wert sofort gespeichert und die Meldung *Saved Successfully!* erscheint.
+
+<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Einstellungen für den Dokumentenablauf"><figcaption><p>Die beiden Aufbewahrungseinstellungen des Dokumentenablaufs.</p></figcaption></figure>
+
+## Die beiden Einstellungen
+
+| Einstellung | Gilt für |
 | --- | --- |
-| **Delete document after** | Welcher Aufbewahrungswert für Dokumente in Ihrer Organisation tatsächlich wirksam ist. |
-| **Delete finished document after** | Welcher Wert für abgeschlossene, vollständig verarbeitete und exportierte Dokumente gilt. |
-| **Default** | Welcher Systemstandard in Ihrer Bereitstellung hinterlegt ist. Die Bezeichnung allein nennt keine Dauer. |
+| **Delete document after** | Dokumente allgemein, in jedem Status. |
+| **Delete finished document after** | Dokumente, die abgeschlossen sind: solche mit dem Status classified, error, export error, e-invoice validation failed oder finished. Dokumente mit dem Status **exported** werden von dieser Einstellung **nicht** erfasst. |
 
-Die Grafik ist **keine maßstabsgetreue Zeitachse**. Sie legt weder den technischen Beginn der Frist noch den Vorrang der beiden Einstellungen fest. Aus einem Dropdown-Wert allein lässt sich kein sekundengenauer Löschzeitpunkt ableiten. Lassen Sie für eine verbindliche Planung auch den Bereinigungsrhythmus bestätigen.
+Beide Zeiträume zählen ab dem **Upload** des Dokuments, nicht ab der letzten Änderung oder dem Abschluss. Die beiden Einstellungen sind voneinander unabhängig: Sind beide gesetzt, wird ein abgeschlossenes Dokument gelöscht, sobald es älter ist als der kürzere der beiden Zeiträume.
 
-### Export, Aufbewahrung und Backups trennen
+Nutzen Sie die zweite Einstellung, wenn abgeschlossene Dokumente früher entfernt werden sollen als Dokumente, die sich noch in Bearbeitung befinden. Wählen Sie für jede Einstellung einen Zeitraum im Dropdown:
 
-Ein erfolgreicher Export ist kein Beleg, dass die DocBits-Kopie bereits gelöscht wurde. Umgekehrt entfernt eine Löschung in DocBits keine unabhängig gespeicherte ERP- oder Archivkopie. Sicherungen können eigene Aufbewahrungsregeln haben; die produktive Dokumentenlöschung belegt nicht die gleichzeitige Entfernung aller Backup-Kopien.
-
-Prüfen Sie die Fristen vor Änderungen und stimmen Sie das Zielarchiv sowie die Behandlung von Sicherungen ab. Die Übersicht [Datenspeicherung, Aufbewahrung und Löschung](../../../security/data-storage-and-retention.md) erklärt die Unterschiede zwischen Dokumenten, OCR-Zwischendateien, Protokollen und Backups.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Einstellungen für den Dokumentenablauf"><figcaption><p>Einstellungen für den Dokumentenablauf</p></figcaption></figure>
-
-Unter **Document Processing → Documents Expiry** konfigurieren Sie die Dokumentenaufbewahrung. Bestätigen Sie vor Änderungen die wirksamen Fristen, das Zielarchiv und den Löschumfang für Ihre Organisation. Die Einstellung allein belegt weder die Einhaltung rechtlicher Aufbewahrungspflichten noch die gleichzeitige Löschung unabhängig gespeicherter Archiv- und Sicherungskopien.
-
-Für jede der beiden Einstellungen wählen Sie im Dropdown-Menü einen Zeitraum. **Delete document after** gilt für jedes verarbeitete Dokument; **Delete finished document after** gilt für Dokumente, die vollständig verarbeitet und exportiert sind.
-
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Optionen für den Dokumentenablauf"><figcaption><p>Verfügbare Aufbewahrungszeiträume</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Optionen für den Dokumentenablauf"><figcaption><p>Die verfügbaren Aufbewahrungszeiträume.</p></figcaption></figure>
 
 | Option | Bedeutung |
-|--------|---------|
-| **Default** | Der Standard-Aufbewahrungszeitraum des Systems wird verwendet (keine benutzerdefinierte Abweichung). |
-| **48 Hours** | Expliziter Aufbewahrungswert von 48 Stunden; Fristbeginn und Bereinigungsrhythmus gesondert bestätigen. |
-| **1 Week** | Expliziter Aufbewahrungswert von einer Woche. |
-| **2 Weeks** | Expliziter Aufbewahrungswert von zwei Wochen. |
-| **4 Weeks** | Expliziter Aufbewahrungswert von vier Wochen. |
+| --- | --- |
+| *(leer)* | Keine automatische Löschung durch diese Einstellung. |
+| **Default** | Keine automatische Löschung durch diese Einstellung. |
+| **48 Hours** | Dokumente werden nach 48 Stunden gelöscht. |
+| **1 Week** | Dokumente werden nach einer Woche gelöscht. |
+| **2 Weeks** | Dokumente werden nach zwei Wochen gelöscht. |
+| **4 Weeks** | Dokumente werden nach vier Wochen gelöscht. |
 
-Die Einstellungen unterstützen die geplante Dokumentenaufbewahrung. Sie ersetzen keine Abstimmung der wirksamen Fristen, des Zielarchivs und des Löschumfangs für Ihre Organisation.
+## Was Sie beachten sollten
+
+* **Export ist keine Aufbewahrung.** Ein erfolgreicher Export bedeutet nicht, dass das Dokument in DocBits bereits gelöscht wurde. Das Löschen eines Dokuments in DocBits entfernt nicht die Kopie in Ihrem ERP oder Archiv.
+* **Backups folgen einem eigenen Zeitplan.** Das Löschen eines Dokuments in DocBits entfernt Sicherungskopien nicht im selben Moment. Sie laufen ab, wenn die Aufbewahrungsfrist des jeweiligen Backups endet.
+* **Andere Daten folgen anderen Regeln.** Temporäre OCR-Dateien, Protokolle und Backups werden von dieser Einstellung nicht gesteuert. Die Seite [Datenspeicherung, Aufbewahrung und Löschung](../../../security/data-storage-and-retention.md) erklärt die Unterschiede.
+* **Der kürzeste Zeitraum beträgt 48 Stunden.** Das Dropdown bietet keinen kürzeren Zeitraum.
+* **Prüfen Sie die wirksamen Werte.** **Default** und die leere Option löschen von sich aus nichts. Wählen Sie einen der Zeiträume, wenn Dokumente gelöscht werden sollen.
+* **Testen Sie zuerst.** Wählen Sie zunächst einen langen Zeitraum und verkürzen Sie ihn erst, wenn Sie sicher sind, dass niemand die Dokumente mehr braucht.

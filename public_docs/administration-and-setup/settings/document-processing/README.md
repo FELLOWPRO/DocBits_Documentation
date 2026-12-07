@@ -1,16 +1,31 @@
 # Dokumentenverarbeitung
 
-Die **Dokumentenverarbeitung** steuert, wie DocBits Dokumente liest, mit weiteren Daten anreichert und exportiert. Öffnen Sie die **Einstellungen** und wählen Sie unter **Dokumentenverarbeitung** den passenden Bereich.
+Die **Dokumentenverarbeitung** steuert, wie DocBits Dokumente liest, klassifiziert, mit weiteren Daten anreichert, validiert und exportiert und wie lange es sie aufbewahrt. Sie finden die Einstellungen unter **Einstellungen** in der Gruppe **Dokumentenverarbeitung**.
 
-* [OCR-Einstellungen](ocr-settings.md): wie Text aus Dokumenten gelesen wird.
-* [Stammdaten-Lookup](master-data-lookup.md): wie extrahierte Werte mit Ihren Stammdaten abgeglichen werden.
-* [Fälligkeitsberechnung](due-date-calculation.md): wie Fälligkeiten ermittelt werden.
-* [Export](export.md): wohin und wie verarbeitete Dokumente exportiert werden.
+Die meisten Bereiche ändern das Verhalten für **jedes neue Dokument** der Organisation. Prüfen Sie eine Änderung zuerst mit einem Testdokument und ändern Sie jeweils nur einen Bereich, damit Sie erkennen, welche Änderung welche Wirkung hatte.
 
-Öffnen Sie zum Beispiel **OCR-Einstellungen**, um die **Allgemeinen OCR-Einstellungen** zu prüfen. **E-Text verwenden, falls verfügbar** nutzt eingebetteten elektronischen Text. **DESKEW verwenden, wenn verfügbar** richtet gescannte Seiten gerade aus. **AI OCR Version** wählt die Version der Texterkennung aus. Einzelheiten finden Sie unter [OCR-Einstellungen](ocr-settings.md).
+| Bereich | Wofür er dient | Wann Sie ihn ändern |
+| --- | --- | --- |
+| [Dokumenttypen](../global-settings/document-types/README.md) | Felder, Tabellen und Optionen je Dokumenttyp. | Wenn ein Dokumenttyp andere Felder oder ein anderes Verhalten braucht. |
+| [Importieren](import/README.md) | Automatischer Import per FTP/SFTP und E-Mail. | Wenn Dokumente automatisch eintreffen sollen. |
+| [OCR-Einstellungen](ocr-settings.md) | Wie Text aus Dokumenten gelesen wird. | Wenn Text fehlt oder falsch gelesen wird. |
+| [Klassifizierung und Extraktion](classification-and-extraction/README.md) | Wie der Dokumenttyp erkannt und Werte extrahiert werden. | Wenn Dokumente dem falschen Typ zugeordnet werden oder Werte fehlen. |
+| [Stammdaten-Lookup](master-data-lookup.md) | Vergleicht extrahierte Werte mit Ihren Stammdaten. | Wenn Werte ergänzt oder mit Referenzdaten geprüft werden sollen. |
+| [Wertelisten](list-of-values.md) | Listen zulässiger Werte für Felder. | Wenn ein Feld nur definierte Werte akzeptieren soll. |
+| [Regelverwaltung](rule-manager/README.md) | Regeln zur Auflösung von Abweichungen zwischen Rechnungs- und Bestelldaten. | Wenn der Bestellabgleich oder der Export eigene Auflösungsregeln braucht. |
+| [Entscheidungsbäume](decision-trees/README.md) | Regelbasiertes Routing und regelbasierte Entscheidungen. | Wenn Dokumente nach Bedingungen weitergeleitet oder bepreist werden sollen. |
+| [E-Documents](e-documents/README.md) | Validierung elektronischer Rechnungen (zum Beispiel XRechnung, ZUGFeRD). | Wenn eingehende elektronische Rechnungen gegen Standards geprüft werden sollen. |
+| [Fälligkeitsberechnung](due-date-calculation.md) | Wie Fälligkeits- und Skontodaten aus Zahlungsbedingungen abgeleitet werden. | Wenn Fälligkeiten von Ihren Zahlungsbedingungen abweichen. |
+| [Export](export/README.md) | Wohin und wie verarbeitete Dokumente exportiert werden. | Wenn Dokumente DocBits auf anderem Weg verlassen sollen. |
+| [Modul](module/README.md) | Schalter für optionale Module, zum Beispiel Bestellung und Finanzen. | Wenn ein Modul aktiviert oder deaktiviert werden soll. |
+| [Dokumentenablauf](documents-expiry.md) | Wie lange Dokumente aufbewahrt werden, bevor sie gelöscht werden. | Wenn sich Aufbewahrungsregeln ändern. |
 
-<figure><img src="../../../.gitbook/assets/ocr-general-20261207-de.png" alt="Allgemeine OCR-Einstellungen in der deutschen DocBits-Oberfläche mit E-Text-, DESKEW- und AI-OCR-Version-Steuerelementen"><figcaption><p>Die allgemeinen OCR-Einstellungen sind ein Bereich der Dokumentenverarbeitung. Die gewählten Werte hängen von Ihrer Organisation ab.</p></figcaption></figure>
+## Wo Sie bei einem Problem beginnen
 
-Weitere Bereiche sind [Importieren](import/README.md), [Klassifizierung und Extraktion](classification-and-extraction/README.md), [Regelverwaltung](rule-manager/README.md), [Wertelisten](list-of-values.md) und [Modul](module/README.md).
-
-Wenn sich eine Einstellung nicht wie erwartet verhält, prüfen Sie sie zuerst mit einem Testdokument. Eine Änderung kann jedes neue Dokument der Organisation betreffen.
+| Was Sie prüfen möchten | Anleitung |
+| --- | --- |
+| Text fehlt oder wird falsch gelesen | [OCR-Einstellungen](ocr-settings.md) |
+| Ein Wert soll mit Referenzdaten verglichen werden | [Stammdaten-Lookup](master-data-lookup.md) oder [Wertelisten](list-of-values.md) |
+| Eine Fälligkeit ist unerwartet | [Fälligkeitsberechnung](due-date-calculation.md) |
+| Ein Dokument soll DocBits verlassen | [Export](export/README.md) |
+| Eine Regel soll ein Dokument weiterleiten oder ändern | [Entscheidungsbäume](decision-trees/README.md) |

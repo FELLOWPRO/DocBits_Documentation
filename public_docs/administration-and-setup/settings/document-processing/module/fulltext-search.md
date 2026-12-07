@@ -111,18 +111,19 @@ KI-Suche und Vektorsuche sind nicht austauschbar: Die Vektorsuche findet ähnlic
 * Im Hintergrund läuft die OpenSearch-Infrastruktur, die den Index betreibt.
 * Beim ersten Aktivieren werden alle vorhandenen Dokumente neu indiziert. Die Dauer skaliert mit der Anzahl der Dokumente in der Organisation.
 * Nur Organisationsadministratoren können Module aktivieren oder deaktivieren.
+* Das Volltext-Modul und die erforderlichen Berechtigungen müssen verfügbar sein, um die Volltextsuche zu nutzen. Erscheint ein Hinweis, dass ein Modul erforderlich ist, bitten Sie Ihren Administrator, Verfügbarkeit und Zugriff zu prüfen.
 
 ## So aktivieren Sie das Modul
 
-1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Module**.
-2. Aktivieren Sie unter der Gruppe **Dashboards** den Schalter **Volltextsuche**.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Module** (Seitenleistengruppe **Dokumentenverarbeitung**).
+2. Aktivieren Sie unter der Gruppe **Dashboards** den Schalter **Volltextsuche** (das Modul heißt in dieser Anleitung Volltextsuche).
 3. Bestätigen Sie den Abonnement-Dialog, sofern er erscheint.
 4. Warten Sie auf den Abschluss der ersten Neuindizierung, bevor Sie Volltext-Abfragen nutzen.
 
 <figure><img src="../../../../.gitbook/assets/s50-fulltext-search-module-toggle-de.png" alt="Deutsche Dashboard-Konfiguration mit dem Schalter Volltextsuche. Es wurde kein Modulschalter verändert."><figcaption><p>Deutsche Dashboard-Konfiguration mit dem Schalter Volltextsuche. Es wurde kein Modulschalter verändert.</p></figcaption></figure>
 
 {% hint style="info" %}
-Die Preisgestaltung für das Volltext-Modul wird über Ihren DocBits-Vertriebskontakt abgewickelt. Der Abonnement-Hinweis erscheint beim ersten Aktivieren des Moduls.
+Die Preisgestaltung für das Volltext-Modul wird über Ihren DocBits-Vertriebskontakt abgewickelt. Der Abonnement-Hinweis erscheint beim ersten Aktivieren des Moduls. Beim ersten Aktivieren werden alle vorhandenen Dokumente neu indiziert; Suchergebnisse für ältere Dokumente stehen daher erst nach Abschluss der Neuindizierung zur Verfügung.
 {% endhint %}
 
 ## Siehe auch

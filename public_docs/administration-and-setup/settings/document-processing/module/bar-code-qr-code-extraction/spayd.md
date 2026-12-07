@@ -1,5 +1,9 @@
 # SPAYD / Short Payment Descriptor (Tschechien)
 
+{% hint style="info" %}
+Diese Seite ist eine Referenz der extrahierten Feldnamen, die in der Dokumenten-API-Antwort zurückgegeben werden. Sie ist vor allem für Integrationspartner und für die Zuordnung von Feldern in Export und Validierung nützlich.
+{% endhint %}
+
 ## Überblick
 
 **SPAYD** (Short Payment Descriptor), auch **SPD** genannt, ist der von der tschechischen Bankenvereinigung definierte Standard-QR-Code für Zahlungen. Er ist auf nahezu jeder tschechischen Geschäftsrechnung zu finden und wird teilweise auch in der Slowakei genutzt. DocBits decodiert SPAYD-Payloads und liefert die vollständige Zahlungsanweisung — inklusive der tschechischen Spezifika (Variable-, Specific-, Constant-Symbol) — in der Dokumenten-API-Antwort.
@@ -7,14 +11,6 @@
 ### Funktions-Überblick
 
 Eine SPAYD-Payload ist eine durch Sterne getrennte Liste aus Schlüssel-Wert-Paaren. Werte sind prozent-codiert, sodass UTF-8-Empfängernamen und -Nachrichten erhalten bleiben. DocBits unterstützt die verbreitete `ACC`-Variante (IBAN plus optionaler BIC, plus-getrennt), `ALT-ACC` (alternative IBANs, komma-getrennt) und bewahrt unbekannte anbieterspezifische Schlüssel in einem eigenen Feld (`spayd_raw_pairs`) auf, damit keine Daten verloren gehen.
-
-#### Hauptvorteile
-
-* **Vollständige Abdeckung des tschechischen Zahlungsverkehrs**: IBAN/BIC sowie VS/SS/KS-Symbole werden in benannte Felder überführt.
-* **Unicode-sicher**: prozent-codierte UTF-8-Empfängernamen und -Nachrichten bleiben erhalten.
-* **Vorwärtskompatibel**: unbekannte Schlüssel bleiben in `spayd_raw_pairs` erhalten.
-
-***
 
 ### Erkennung
 
@@ -61,13 +57,4 @@ Alle Felder verwenden das Präfix `spayd_`:
 
 ### So aktivieren Sie die Funktion
 
-Die SPAYD-Erkennung ist Teil der allgemeinen **Bar-Code / QR-Code-Extraktion** — eine standardspezifische Konfiguration ist nicht nötig.
-
-1. **Einstellungen öffnen**:
-   * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** und dann **Modul**.
-2. **Funktion aktivieren**:
-   * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
-   * Schalten Sie den Schieberegler um, um sie zu aktivieren.
-
-Eine vollständige Liste der Payment-QR-Code-Standards finden Sie auf der [Übersichtsseite](./README.md).
+Eine standardspezifische Konfiguration ist nicht nötig. Die Erkennung ist Teil des allgemeinen Schalters **Bar-Code / QR-Code-Extraktion**. Die Schritte finden Sie unter [So aktivieren Sie die Bar-Code / QR-Code-Extraktion](README.md#so-aktivieren-sie-die-bar-code--qr-code-extraktion), eine Übersicht aller Payment-QR-Code-Standards unter [Payment-QR-Code-Standards](README.md#payment-qr-code-standards).

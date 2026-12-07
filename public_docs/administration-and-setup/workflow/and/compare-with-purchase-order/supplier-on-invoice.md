@@ -31,4 +31,4 @@ Diese Workflow-Karte ist darauf ausgelegt, die Lieferanteninformationen auf eine
 
 ## **Fazit:**
 
-Die Workflow-Karte "Supplier Comparison" stellt sicher, dass der richtige Lieferant für die Bestellung in Rechnung stellt, und hilft so, Abweichungen und Fehler im Beschaffungsprozess zu vermeiden. Durch die automatische Überprüfung der Lieferanteninformationen können Organisationen ihren Rechnungsfreigabeprozess optimieren und das Risiko von Betrug oder Fehlern bei der Lieferantenabrechnung reduzieren.
+Die Workflow-Karte **Supplier on Invoice** stellt sicher, dass der richtige Lieferant für die Bestellung in Rechnung stellt, und hilft so, Abweichungen und Fehler im Beschaffungsprozess zu vermeiden. Durch die automatische Überprüfung der Lieferanteninformationen können Organisationen ihren Rechnungsfreigabeprozess optimieren und das Risiko von Betrug oder Fehlern bei der Lieferantenabrechnung reduzieren.

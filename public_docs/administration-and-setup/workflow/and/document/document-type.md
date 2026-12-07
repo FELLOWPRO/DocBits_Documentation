@@ -32,7 +32,7 @@ Diese Workflow-Karte ist darauf ausgelegt auszuwerten, ob ein Dokument einem bes
 
 ## Fazit:
 
-Die Workflow-Karte "Document Type Comparison" ist unverzichtbar, um sicherzustellen, dass Workflows auf Basis des Typs des verarbeiteten Dokuments ablaufen. Durch den Vergleich des Dokumenttyps hilft sie Organisationen, die Weiterleitung und Verarbeitung von Dokumenten zu automatisieren, und stellt sicher, dass Dokumente entsprechend ihrem Typ angemessen behandelt werden.
+Die Workflow-Karte **Document Type** lässt einen Workflow nur für die von Ihnen genannten Dokumenttypen fortfahren. Durch den Vergleich des Dokumenttyps hilft sie Organisationen, die Weiterleitung und Verarbeitung von Dokumenten zu automatisieren und sicherzustellen, dass Dokumente je nach Typ angemessen behandelt werden.
 
 <!-- workflow-card-practical-example-20261021 -->
 

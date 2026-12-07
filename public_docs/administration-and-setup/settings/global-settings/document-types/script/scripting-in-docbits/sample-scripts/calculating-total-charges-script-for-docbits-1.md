@@ -1,43 +1,42 @@
-# Calculating Total Charges Script for Docbits
+# Calculating Total Charges
 
-The "Calculating Total Charges" script automates the process of summing up various charges and additional amounts within invoice documents. This guide walks you through the script setup, logic, and application to ensure accurate total charge calculations across your documents.
+## What does this script do?
 
-### Purpose
+Adds additional charges, here freight and packaging, and writes the sum into the field `total_charges`. Use it when your documents carry the charges in separate fields and the export needs one total.
 
-This script aims to provide a dynamic way to calculate the total charges on an invoice by adding up different charge types, such as base charges, freight (Fracht), and packaging (Verpackung). It then updates the invoice's total charges field with the calculated sum, ensuring accurate billing information.
+## Before you use it
 
-### Script Overview
+The field names `additional_amount_2` (freight) and `additional_amount` (packaging) and the target field `total_charges` are examples. Replace them with the fields of your document type.
 
-The script retrieves values from specified fields, converts them to floats, sums them up, and then updates the `total_charges` field with the result. If the `total_charges` field doesn't exist, the script creates this field and sets its value accordingly.
+## Trigger
 
-#### Code Snippet
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
+
+## Full Script
 
 ```python
-total_charges = get_field_value(fields_dict, 'total_charges', None)
-fracht = get_field_value(fields_dict, 'additional_amount_2', None)
-verpackung = get_field_value(fields_dict, 'additional_amount', None)
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Initialize total to 0
-total = 0
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # ignore values that are not plain numbers
 
-# Add fracht to total if it exists
-if fracht:
-    fracht = float(fracht)
-    total += fracht
-
-# Add verpackung to total if it exists
-if verpackung:
-    verpackung = float(verpackung)
-    total += verpackung
-
-# Formatting the total to two decimal places
-formatted_total = "{0:.2f}".format(total)
-
-# Checking if the total_charges field exists and updating or creating accordingly
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', formatted_total)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', formatted_total)
+# set_field_value creates the field if it does not exist
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## Step-by-Step Explanation
+
+1. **Read the freight and packaging amounts** with `get_field_value()`.
+2. **Add the values that are numbers**. Empty fields count as 0, and a value that is not a plain number is skipped instead of stopping the script.
+3. **Write the sum** with two decimal places into `total_charges`. The field is created automatically if it does not exist.
+
+## Functions Used
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Read field value
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Write field value, creates the field if needed

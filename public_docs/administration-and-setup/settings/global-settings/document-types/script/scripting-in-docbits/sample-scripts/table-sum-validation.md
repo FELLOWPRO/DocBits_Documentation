@@ -2,11 +2,15 @@
 
 ## What does this script do?
 
-Validates that the sum of all line totals in the invoice table matches the document's net amount. If there is a discrepancy greater than 0.01, the calculated sum replaces the extracted net amount — ensuring consistency between line items and header fields.
+Checks that the sum of all line totals in the invoice table matches the document's net amount. If the difference is greater than 0.01, the first script below overwrites the extracted net amount with the calculated sum.
+
+{% hint style="warning" %}
+**Risk:** Overwriting the net amount hides extraction errors, because the header value then always agrees with the lines. If you want a person to look at differences, use the variation "Mark as invalid instead of overwriting" below instead.
+{% endhint %}
 
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

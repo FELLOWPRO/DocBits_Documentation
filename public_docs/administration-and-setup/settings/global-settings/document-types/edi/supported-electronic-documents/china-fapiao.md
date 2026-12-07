@@ -97,5 +97,5 @@ The root element is `<fapiao>` with namespace `urn:china:tax:fapiao:1.0`. Classi
 
 ## Related
 
-* [Currently Supported E-Invoice Standards](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs formats, versions and country guides](README.md)
 * [Supported Electronic Documents](./)

@@ -21,6 +21,14 @@ The tables record a development-catalogue check on 17 October 2026 and the corre
 * Rule and components: classification, Transformation, Preview and Extraction Paths are separate. A configured profile does not necessarily have its own classification rule.
 * Validation and transmission: rendering or extracting a file does not by itself verify all legal rules, signatures, tax clearance or network delivery.
 
+## Important notes
+
+* Catalogue entries describe available configuration. Check the effective rules in your organization and test representative source files before you rely on a format.
+* File processing, legal validation and network transmission require separate checks.
+* **Chorus Pro** is a transmission platform. Processing Factur-X or Peppol XML does not establish connectivity to Chorus Pro or tax clearance. Confirm the required connector, environment and transmission process separately.
+* For an additional requirement, keep an original sample and identify its format, syntax, version, profile and business document type. Compare it with the country guide, then test the required extraction and export in your organization.
+* Version references: [ZUGFeRD 2.5](zugferd-2-5.md), [Factur-X 1.09 / ZUGFeRD 2.5](facturx-1-09-zugferd-2-5.md).
+
 ## Country guides
 
 The overview links to 39 country guides and one international guide. Each guide lists exact format labels and configuration components, followed by available DocBits screenshots, videos and acceptance checks.

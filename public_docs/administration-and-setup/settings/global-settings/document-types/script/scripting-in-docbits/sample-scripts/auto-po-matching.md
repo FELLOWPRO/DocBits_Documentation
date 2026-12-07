@@ -4,9 +4,13 @@
 
 Automatically triggers PO (Purchase Order) matching when a PO number is present on the invoice. The po-match-service microservice compares invoice line items against the PO and populates match results.
 
+## Before you use it
+
+The script removes a leading "PO" from the purchase order number, whatever follows. If your real order numbers begin with the letters PO (for example "POLE-5"), remove the clean-up block, or the matching will look for the wrong number. Already verified PO numbers are remembered on the document and are not matched a second time.
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

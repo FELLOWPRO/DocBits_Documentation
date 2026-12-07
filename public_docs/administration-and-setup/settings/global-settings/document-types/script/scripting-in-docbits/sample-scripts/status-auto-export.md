@@ -1,12 +1,16 @@
 # Auto-Export Based on Conditions
 
+{% hint style="danger" %}
+**Risk:** This script moves documents toward export without a manual check. Switch it on only after you tested it in a test organization, keep the conditions strict, and review the first live results. The status name `ready_for_export` must exist in your processing flow; see [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update\_document\_status\_with\_doc\_id).
+{% endhint %}
+
 ## What does this script do?
 
 Automatically sets the document status to "ready for export" when specific conditions are met: the supplier is a known/trusted vendor AND the invoice amount is below a threshold. This skips manual validation for low-risk invoices.
 
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 
@@ -21,7 +25,7 @@ except ValueError:
     net_float = 0
 
 # Define trusted suppliers for auto-export
-auto_export_suppliers = ["OFFICEDEPOT", "STAPLES", "AMAZON"]
+auto_export_suppliers = ["SUPPLIER_A", "SUPPLIER_B", "SUPPLIER_C"]  # replace with your approved suppliers, written in capital letters without spaces
 
 # Auto-export for known suppliers with small amounts
 if any(s in supplier for s in auto_export_suppliers) and net_float < 500:

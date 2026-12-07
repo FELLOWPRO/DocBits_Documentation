@@ -23,6 +23,11 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/global-settings/document-types/script/purpose-and-use: administration-and-setup/settings/global-settings/document-types/script/README.md
+    administration-and-setup/settings/global-settings/document-types/script/scripting-in-docbits/sample-scripts/formatting-export-certificate-reference-numbers-script-for-docbits: administration-and-setup/settings/global-settings/document-types/script/scripting-in-docbits/sample-scripts/more-examples.md
+    administration-and-setup/settings/global-settings/document-types/script/scripting-in-docbits/sample-scripts/generating-extended-invoice-numbers-script-for-docbits-1: administration-and-setup/settings/global-settings/document-types/script/scripting-in-docbits/sample-scripts/more-examples.md
+    administration-and-setup/settings/global-settings/document-types/edi/currently-supported-e-invoice-standards/README: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md
+    administration-and-setup/settings/global-settings/document-types/edi/currently-supported-e-invoice-standards/roadmap: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-basic: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-comfort: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0-extended: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/zugferd-1-0.md

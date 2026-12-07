@@ -4,55 +4,72 @@
 
 ### Übersicht
 
-Die Oberfläche **Allgemeine Lieferanteneinstellungen** bietet Administratoren die wichtigsten Werkzeuge, um das Lieferantenportal anzupassen. Zu den Kernfunktionen gehören das Hochladen eines Firmenlogos sowie die Definition der Richtlinien- und Datenschutzerklärung. Diese Einstellungen sind entscheidend, um ein einheitliches Markenbild zu wahren und rechtliche Anforderungen einzuhalten.
+Die Seite **Allgemeine Lieferanteneinstellungen** konfiguriert, wie das Lieferantenportal für Ihre Lieferanten aussieht und sich verhält. Öffnen Sie sie unter **Einstellungen → Lieferanteneinstellungen → Allgemeine Lieferanteneinstellungen**. Sie steht Administratoren zur Verfügung. Sie enthält sechs Abschnitte:
+
+* **Allgemein** – drei Module, die den Onboarding-Workflow der Lieferanten prägen:
+  * **Lieferantenportal Zusätzliche Einladungsfelder**: fügt dem Registrierungsformular der Lieferanten zusätzliche Felder hinzu.
+  * **Status**: legt die Workflow-Status fest, die ein Lieferant durchlaufen kann, und wer jeden davon genehmigen darf.
+  * **Lieferanten-ID-Gruppierung**: gruppiert mehrere Lieferanten-IDs, sodass sie als ein Lieferant behandelt werden.
+* **Logo hochladen** – das Firmenlogo, das im Lieferantenportal und in Einladungs-E-Mails angezeigt wird.
+* **Politik und Erklärung zum Datenschutz** – Ihre Richtlinien- und Datenschutzerklärung für das Lieferantenportal, als PDF angezeigt.
+* **Referenzdokumente zur Lieferantenregistrierung** – Referenzdokumente, die Lieferanten während der Registrierung einsehen können.
+
+Die Abschnitte sind erst sinnvoll, wenn das Modul **Lieferantenportal** aktiviert ist; wie Sie es aktivieren, beschreibt das [Lieferantenportal](../../setup/supplier-portal/README.md).
+
+### Lieferantenportal Zusätzliche Einladungsfelder
+
+Standardmäßig registrieren sich Lieferanten mit den Standardfeldern des Lieferantenlayouts. In diesem Abschnitt können Sie während der Registrierung zusätzlich Felder aus Ihren Lieferantenstammdaten abfragen (zum Beispiel **USt-IdNr.**, **Website**, **IBAN** oder **Ansprechpartner**).
+
+1. Schalten Sie den Schalter **Lieferantenportal Zusätzliche Einladungsfelder** ein.
+2. Wählen Sie in der erscheinenden Dropdown-Liste **Felder** ein oder mehrere Felder aus. Die Liste enthält die Felder, die für den Stammdatentyp Lieferant definiert sind; ist sie leer, wurden die Lieferantenstammdatenfelder in Ihrer Organisation noch nicht eingerichtet.
+3. Die Auswahl wird automatisch gespeichert. Eingeladene Lieferanten sehen die ausgewählten Felder nun im Registrierungsformular.
+
+### Status
+
+Der Abschnitt **Status** legt den Workflow fest, den eine Lieferantenregistrierung durchläuft. Das linke Panel listet alle Status der Reihe nach auf; das rechte Panel konfiguriert den ausgewählten Status. Wie sich Aktivierungs-, Einladungs-, Registrierungs- und Genehmigungszustände unterscheiden, beschreibt [Lieferantenportal – Zugriff und Status verstehen](../../setup/supplier-portal/README.md#understand-access-and-status).
+
+* **Status neu anordnen**: Ziehen Sie einen Status am Griff links. Die neue Reihenfolge wird automatisch gespeichert.
+* **Status auswählen**: Klicken Sie in der Liste auf einen Status, um ihn in das Panel **Konfigurationsstatus** zu laden. Eingebaute Status sind gesperrt: Ihr Name und ihre Genehmigungseinstellungen können nicht geändert werden, und sie können nicht gelöscht werden.
+* **Status-Name**: Geben Sie einen Namen ein, um einen neuen benutzerdefinierten Status anzulegen (wenn keiner ausgewählt ist) oder den ausgewählten benutzerdefinierten Status umzubenennen.
+* **Genehmigungsstatus**: Schalten Sie **Markieren Sie dies als Status, der Genehmigung erfordert** ein, wenn ein Lieferant diesen Status nur nach ausdrücklicher Genehmigung verlassen darf. Der Status trägt dann in der Liste ein Kennzeichen *Genehmigung*.
+* **Wer kann die Genehmigung erteilen?**: Sobald ein Status eine Genehmigung erfordert, wählen Sie, welche Rollen sie erteilen dürfen: **Admin-Benutzer**, den **Referent** (den Benutzer, der den Lieferanten eingeladen hat), den **Zugewiesener Benutzer** und beliebig viele **Benutzergruppen**.
+* **Änderungen speichern** speichert den ausgewählten Status; **Zurücksetzen** leert das Formular.
+* **Einen benutzerdefinierten Status löschen**: Klicken Sie auf das Papierkorb-Symbol daneben und bestätigen Sie. Eingebaute Status können nicht gelöscht werden.
+
+### Lieferanten-ID-Gruppierung
+
+Verwenden Sie die **Lieferanten-ID-Gruppierung**, wenn derselbe Lieferant in Ihrem System unter mehreren Lieferanten-IDs erscheint (zum Beispiel nach einer Fusion oder über mehrere Werke hinweg). Alle IDs einer Gruppe werden im Lieferantenportal als ein einziger Lieferant behandelt.
+
+1. Geben Sie im Eingabefeld die Lieferanten-IDs durch Kommas getrennt ein (zum Beispiel `1001, 1002`).
+2. Klicken Sie auf **Neue Gruppe erstellen**. Jede Gruppe braucht mindestens zwei IDs; andernfalls erscheint eine Warnung und es wird keine Gruppe angelegt.
+3. Jede Gruppe erscheint als Zeile mit ID-Chips, beschriftet mit **GROUP 1**, **GROUP 2** usw. Änderungen werden automatisch gespeichert.
+4. **Eine Gruppe bearbeiten**: Klicken Sie auf ihre Zeile, passen Sie die kommagetrennte Liste an und klicken Sie dann auf **Save** (oder **Cancel**, um zu verwerfen).
+5. **Eine Gruppe löschen**: Klicken Sie auf das Papierkorb-Symbol am Zeilenende.
 
 ### Logo hochladen
 
-#### Zweck
+Das Logo kennzeichnet Ihr Unternehmen im Lieferantenportal und in Einladungs-E-Mails, damit Lieferanten erkennen, dass das Portal von Ihnen stammt.
 
-Mit der Funktion **Logo hochladen** können Administratoren das Lieferantenportal anpassen, indem sie das Logo ihres Unternehmens hochladen. Das stärkt die Markenwahrnehmung und sorgt für ein einheitliches visuelles Erscheinungsbild für Benutzer, die auf das Portal zugreifen.
+1. Wählen Sie im Abschnitt **Logo hochladen** das Dateifeld und dann eine Bilddatei von Ihrem Computer.
+2. Neben dem Feld erscheint eine Vorschau des Bildes.
+3. Wählen Sie **Speichern**, um das Logo zu übernehmen. Wählen Sie **Speichern**, ohne ein Bild gewählt zu haben, fordert DocBits Sie auf, zuerst ein Bild hochzuladen.
 
-#### Schritte zum Hochladen eines Logos
+Verwenden Sie ein Bild mit transparentem oder weißem Hintergrund, das auch in kleiner Größe lesbar ist, und prüfen Sie das Ergebnis nach dem Speichern im Lieferantenportal. Die Seite nennt keine erforderliche Bild- oder Dateigröße; wird ein Logo abgelehnt oder sieht es falsch aus, versuchen Sie eine kleinere Datei in einem gängigen Bildformat wie PNG oder JPEG.
 
-1. **Allgemeine Lieferanteneinstellungen öffnen**:
-   * Navigieren Sie im Hauptmenü zum Bereich **Allgemeine Lieferanteneinstellungen**.
-2. **Bereich „Upload Logo“ suchen**:
-   * Scrollen Sie auf der Einstellungsseite nach unten zum Bereich **Logo hochladen**.
-3. **Neues Logo hochladen**:
-   * Klicken Sie auf den Bereich **Logo hochladen**, um den Dialog zur Dateiauswahl zu öffnen.
-   * Wählen Sie die Bilddatei aus, die Sie hochladen möchten. Unterstützt werden in der Regel die Formate `.png`, `.jpg` oder `.jpeg`.
-   * Das hochgeladene Logo wird im Vorschaubereich angezeigt.
-4. **Hochgeladenes Logo speichern**:
-   * Klicken Sie nach dem Hochladen des Logos auf die Schaltfläche **Speichern**, um die Änderungen zu übernehmen.
-   * Das neue Logo wird nun im gesamten Lieferantenportal angezeigt.
+### Politik und Erklärung zum Datenschutz
 
-#### Bewährte Vorgehensweisen
+Dieser Abschnitt zeigt die Richtlinien- und Datenschutzerklärung Ihres Lieferantenportals, damit Lieferanten sehen können, wie mit ihren Daten umgegangen wird. Das Dokument wird als PDF-Vorschau angezeigt. Wurde noch keine Erklärung hochgeladen, weist der Abschnitt darauf hin.
 
-* **Logo-Abmessungen**: Stellen Sie sicher, dass die Abmessungen des Logos sowohl für die Desktop- als auch für die mobile Ansicht optimiert sind. Das System bietet möglicherweise Richtlinien oder eine automatische Größenanpassung.
-* **Dateigröße**: Verwenden Sie eine komprimierte Bilddatei, um die Ladezeiten zu verkürzen und die Benutzerfreundlichkeit zu verbessern.
-* **Markenkonsistenz**: Verwenden Sie auf allen Plattformen dasselbe Logo, um eine einheitliche Markenidentität zu wahren.
+1. Laden Sie im Abschnitt **Politik und Erklärung zum Datenschutz** das Dokument hoch.
+2. Prüfen Sie die angezeigte Vorschau.
 
-### Richtlinien- und Datenschutzerklärung
+Lassen Sie das Dokument vor dem Hochladen von Ihrer Rechtsabteilung prüfen und halten Sie es aktuell, wenn sich Ihre Richtlinien ändern.
 
-#### Zweck
+### Referenzdokumente zur Lieferantenregistrierung
 
-Im Bereich **Politik und Erklärung zum Datenschutz** können Administratoren die rechtlichen Dokumente hochladen oder festlegen, die die Nutzung des Lieferantenportals regeln. Diese Dokumente sind für die Einhaltung gesetzlicher und regulatorischer Anforderungen unverzichtbar und enthalten die Nutzungsbedingungen, Datenschutzrichtlinien und weitere wesentliche Informationen für Benutzer.
+Dieser Abschnitt enthält Dokumente, die Lieferanten bei der Registrierung unterstützen – zum Beispiel ein Formular zur USt-Registrierung oder eine Vorlage für eine Gewerbeerlaubnis. Hochgeladene Dokumente werden in einer Tabelle mit den Spalten **Name** und **Dateityp** aufgelistet.
 
-#### Schritte zum Hochladen der Richtlinien- und Datenschutzerklärung
-
-1. **Allgemeine Lieferanteneinstellungen öffnen**:
-   * Navigieren Sie im Hauptmenü zum Bereich **Allgemeine Lieferanteneinstellungen**.
-2. **Bereich „Policy and Privacy Statement“ suchen**:
-   * Scrollen Sie nach unten zum Bereich **Politik und Erklärung zum Datenschutz**.
-3. **Dokumente hochladen oder aktualisieren**:
-   * Klicken Sie auf die Schaltfläche **Dokument hochladen**, um die relevanten Dateien auszuwählen.
-   * Wählen Sie die Dokumentdatei aus Ihrem lokalen Speicher aus. Unterstützt werden in der Regel die Formate `.pdf`, `.docx` oder `.txt`.
-   * Hochgeladene Dokumente werden in diesem Bereich zur Überprüfung aufgelistet.
-4. **Änderungen speichern**:
-   * Klicken Sie nach dem Hochladen oder Aktualisieren der Dokumente auf die Schaltfläche **Speichern**, damit die neuen Richtlinien übernommen werden.
-
-#### Bewährte Vorgehensweisen
-
-* **Regelmäßige Aktualisierung**: Prüfen und aktualisieren Sie die Richtlinien- und Datenschutzerklärung regelmäßig, damit sie den aktuellen gesetzlichen Anforderungen und Unternehmensrichtlinien entspricht.
-* **Klarheit und Zugänglichkeit**: Stellen Sie sicher, dass die hochgeladenen Dokumente klar, präzise und für alle Benutzer zugänglich sind. Erwägen Sie Übersetzungen, wenn Ihr Lieferantenstamm international ist.
-* **Rechtliche Prüfung**: Lassen Sie alle Dokumente vor dem Hochladen von einer Rechtsberatung prüfen, um die Einhaltung der einschlägigen Gesetze und Vorschriften sicherzustellen.
+* **Hochladen**: Klicken Sie auf **Upload** und wählen Sie die Datei. Sie erscheint in der Tabelle, sobald der Upload abgeschlossen ist.
+* **Vorschau**: Klicken Sie auf das Augensymbol neben einem Dokumentnamen, um das Dokument in einem Vorschaufenster zu öffnen.
+* **Link kopieren**: Verwenden Sie die Kopieren-Aktion in der Spalte **Aktionen**, um einen Link zum Dokument in die Zwischenablage zu kopieren, zum Beispiel um ihn in eigene Anleitungen aufzunehmen.
+* **Löschen**: Verwenden Sie die Löschen-Aktion in der Spalte **Aktionen** und bestätigen Sie die Abfrage.

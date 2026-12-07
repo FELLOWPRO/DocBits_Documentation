@@ -93,7 +93,7 @@ Um dieses Verhalten in einem bestehenden Workflow zu erhalten, ersetzen Sie die 
 
 Auch Version 2 vergleicht je Gebühr und fasst die Ergebnisse dokumentweit mit der Einstellung **Beliebig/Alle** zusammen, hat aber keine Fallunterscheidung, was ändert, was geschieht, sobald Gebühren nicht auf beiden Seiten vorhanden sind:
 
-* Version 2 hat keine Option **Verhalten bei fehlenden Daten**. Ihr Satz endet nach dem Toleranz Typ.
+* Version 2 hat keine Option **Verhalten bei fehlenden Daten**. Ihre Einstellungen enden nach dem Toleranz Typ.
 * Version 2 sortiert die zugeordneten Positionen nicht und erkennt daher keine Gebühr, die nur auf einer Seite vorhanden ist. Sie vergleicht den vorhandenen Betrag gegen die 0,00 der fehlenden Seite, und der Operator entscheidet: **innerhalb** ist nicht erfüllt und der Workflow stoppt, **Außerhalb** ist erfüllt und der Workflow läuft weiter. Das Kartenprotokoll zeigt den Vergleich gegen 0,00.
 * Trägt keine der beiden Seiten Gebühren, hat Version 2 nichts zu vergleichen und meldet fehlende Daten, statt das Fehlen auf beiden Seiten als Übereinstimmung zu werten.
 

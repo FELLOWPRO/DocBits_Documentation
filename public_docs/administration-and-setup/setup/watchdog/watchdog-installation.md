@@ -30,7 +30,7 @@ C:\WatchDog\Export\        ← Export folder for exported files
 
 Laden Sie `WatchDog.exe` aus der DocBits-Anwendung herunter:
 
-**Settings → Document Processing → WatchDog → General Tab → Download**
+**Settings → System & Administration → Watchdog → General Tab → Download**
 
 Legen Sie die heruntergeladene Datei `WatchDog.exe` in `C:\WatchDog\` ab.
 
@@ -59,7 +59,7 @@ WatchDog.exe start
 
 ### 6. Konfigurationen in DocBits erstellen
 
-Navigieren Sie in DocBits zu **Settings → Document Processing → WatchDog → Configurations Tab**:
+Navigieren Sie in DocBits zu **Settings → System & Administration → Watchdog → Configurations Tab**:
 
 * Klicken Sie auf **New Import Configuration**, um Überwachungsordner einzurichten
 * Klicken Sie auf **New Export Configuration**, um Exportziele einzurichten
@@ -80,7 +80,7 @@ Prüfen Sie nach der Installation den WatchDog-Status in DocBits:
 
 **Settings → WatchDog → General Tab**
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="Registerkarte „General“ von WatchDog — Dienststatus"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="Registerkarte „General“ von WatchDog — Dienststatus"><figcaption></figcaption></figure>
 
 * ✅ **Online** — WatchDog ist verbunden und sendet Heartbeats
 * Version, letzter Neustart und Systeminformationen sollten sichtbar sein
@@ -112,7 +112,7 @@ Die folgende V1-Einrichtungsmethode mit lokalen Konfigurationsdateien ist **vera
 ### WatchDog in DocBits konfigurieren (V1)
 
 1. **Auf die WatchDog-Einstellungen zugreifen**
-   * Navigieren Sie zu **Settings → Document Processing → WatchDog**
+   * Navigieren Sie zu **Settings → System & Administration → Watchdog**
 2. **Ordnereinstellungen**
    * Definieren Sie die Pfade: `C:/WatchDog/Read` und `C:/WatchDog/Processed`
 

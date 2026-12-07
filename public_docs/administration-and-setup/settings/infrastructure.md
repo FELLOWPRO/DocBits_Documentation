@@ -1,83 +1,101 @@
 # Infrastruktur
 
-Die Seite **Infrastructure** gibt Administratoren eine aktuelle Übersicht darüber, wo jeder Teil der Plattform läuft (EU oder US) und ob die Verarbeitung fehlerfrei läuft. Sie ist schreibgeschützt, hier wird also nichts konfiguriert.
+Die Seite **Infrastructure** gibt Administratoren eine schreibgeschützte Übersicht darüber, wo jeder Teil der Plattform läuft (EU oder US), wie ein Dokument durch DocBits fließt und ob die Verarbeitung fehlerfrei läuft. Hier wird nichts konfiguriert; die einzigen Aktionen sind Links zu den Seiten, auf denen Sie etwas ändern (**Activate**, **Edit**), sowie die Schaltflächen **Refresh** oder **Retry**.
 
-> **Access:** Infrastructure ist eine reine Administratorenseite. Öffnen Sie **Settings → Organization & Access → Infrastructure**.
+> **Zugriff:** Infrastructure ist eine reine Administratorenseite. Öffnen Sie **Einstellungen → Organisation & Zugriff → Infrastructure**.
 
-Die Seite hat drei Tabs. Jeder lädt seine Daten beim ersten Öffnen, ein Hin- und Herwechseln ruft also nicht alles neu ab.
+Die Seite hat sechs Tabs. **Document flow** öffnet standardmäßig. Jeder Tab lässt sich direkt über einen Link öffnen, sodass andere Einstellungsseiten Sie an die richtige Stelle schicken können.
 
-| Tab | Answers |
+| Tab | Beantwortet |
 |-----|---------|
-| **Topology** | Wo läuft jede Komponente, und wie durchläuft ein Dokument DocBits? |
+| **Document flow** | Wie läuft ein Dokument durch DocBits, und welche optionalen Schritte sind für Ihre Organisation aktiv? |
+| **Import channels** | Welche FTP-Ordner und E-Mail-Postfächer liefern Dokumente an Ihre Organisation? |
+| **Search index** | Ist der Suchindex aktiv, und wie viele Ihrer Dokumente sind indexiert? |
+| **Architecture** | Wo läuft jede Komponente, und sind die kritischen gesund? (Früher **Topology** genannt.) |
 | **Processing** | Laufen die Schritte der Dokumentenverarbeitung, und staut sich die Arbeit? |
 | **Scheduled Tasks** | Werden die wiederkehrenden Hintergrundaufgaben planmäßig ausgelöst? |
 
-## Topology
+## Document flow
 
-**Topology** öffnet standardmäßig. Die Ansicht zeigt die Plattform in zwei Darstellungen: **Architecture** und **Process**. Über den Umschalter oberhalb des Diagramms wechseln Sie zwischen ihnen; die Anzeige daneben lautet **live**, solange die Ansicht ihren Zustand streamt.
+Der Tab **Document flow** zeigt ein statisches Diagramm des Wegs, den ein Dokument nimmt. Es ist nicht animiert.
+
+* **Eingang:** **Email inbox**, **FTP folder** und **Web upload**. E-Mail und FTP zeigen einen Zähler wie „2 of 3 active“ oder „not set up“ sowie eine Regionsmarkierung; ein Klick darauf öffnet **Import channels**. Web upload ist immer eingeschaltet.
+* **Stufen:** API, OCR, Extraction, PO Matching, Auto Accounting und Export.
+* **Datenspeicher:** Eine Leiste darunter zeigt **Database** und **File storage**.
+
+PO Matching und Auto Accounting sind optional. Beide tragen eine Markierung **Active** oder **Inactive**. Eine inaktive Stufe ist ausgegraut und bietet einen Link **Activate**: Für PO Matching führt er zu **Document Types**, für Auto Accounting zu den Moduleinstellungen **Order & Finance**.
+
+## Import channels
+
+Der Tab **Import channels** listet die Quellen auf, die Ihre Organisation speisen. Mit dem Umschalter oben zeigen Sie **FTP folder** oder **Email inbox** an. Die Schaltfläche **Edit** öffnet die Importeinstellungen, in denen Sie sie ändern.
+
+* **FTP folder:** Ein Regionsbanner zeigt, ob das FTP-Ziel in der Region Ihrer Organisation läuft, und nennt den Zielhost. Darunter zeigt jede Quelle ihren Typ und die Server-URL, eine Markierung **Active** oder **Inactive**, das Importverzeichnis, das Archivverzeichnis, ob Unterordner einbezogen werden, und eine Regionsübersteuerung, falls eine gesetzt ist. Zugangsdaten werden nie angezeigt.
+* **Email inbox:** Jedes Postfach zeigt seine Adresse, das Protokoll, den Ordner, ob es ein gemeinsames Postfach ist, und eine Markierung **Active** oder **Inactive**.
+
+Ist nichts konfiguriert, sagt der Tab das. Schlägt das Laden fehl, verwenden Sie **Retry**.
+
+## Search index
+
+Der Tab **Search index** zeigt, wie weit Ihre Dokumente für die Suche indexiert sind.
+
+* Ist das Modul für die Volltextsuche ausgeschaltet, weist ein Banner darauf hin, dass es nicht aktiv ist, und bietet **Activate**, was zu den Moduleinstellungen **Dashboards & Analytics** führt.
+* Andernfalls zeigt der Tab den Weg von der Datenbank zum Suchindex mit Regionsmarkierungen und drei Abdeckungsbalken: **slim**, **text** und **vector**. Jeder Balken vergleicht die indexierten Dokumente mit den Dokumenten in der Datenbank und zeigt einen Prozentwert. Der Vektorbalken zeigt **off**, wenn die Vektorsuche für Ihre Organisation nicht aktiviert ist.
+* Ein Hinweis erscheint, wenn Datenbank und Suchindex in unterschiedlichen Regionen laufen. Verwenden Sie **Retry**, wenn das Laden fehlschlägt.
+
+## Architecture
+
+Der Tab **Architecture** zeichnet die Plattform als Spuren von Komponentenkarten: Edge / Web, Core API, Import, Background Services, Modules, Data und Authentication. Pfeile zeigen die Verbindungen zwischen den Karten. Es gibt weder einen Ansichtsumschalter noch eine Live- oder Wiedergabesteuerung; das Diagramm ist eine Momentaufnahme beim Öffnen des Tabs.
 
 Ein Banner oberhalb des Diagramms fasst die Regionsprüfung zusammen:
 
-* **Green**: alle Komponenten laufen in der Region Ihrer Organisation, und das Banner nennt diese Region (zum Beispiel **EU**).
-* **Red**: eine als kritisch gekennzeichnete Komponente läuft außerhalb der Region Ihrer Organisation.
-* **Amber**: der Hinweis nennt Komponenten, die in einer anderen Region liegen, obwohl die Gesamtprüfung besteht. Das ist eine Regionsabweichung, kein Fehler.
+* **Green**: Alle Komponenten laufen in der Region Ihrer Organisation, und das Banner nennt diese Region (zum Beispiel **EU**). Es wird nicht angezeigt, solange ein Hinweis vorliegt.
+* **Red**: Eine kritische Komponente läuft außerhalb der Region Ihrer Organisation („A component is in the WRONG region“).
+* **Amber**: **Cross-region (non-blocking)** nennt unkritische Komponenten, die in einer anderen Region liegen. Das ist eine Regionsabweichung, kein Fehler.
 
-### Architekturansicht
+Jede Karte zeigt den Komponentennamen und eine Regionsmarkierung, der Host steht in einem Tooltip. Kritische Komponenten (Database, Cache/Queue und Search Store) zeigen außerdem einen Statuspunkt: grün mit der Latenz in Millisekunden, wenn die Komponente antwortet, rot, wenn nicht.
 
-Die Architekturansicht zeichnet die Plattform als Spuren von Komponentenkarten, zum Beispiel Edge / Web, Core API, Import, Background Services und Modules. Pfeile zeigen die Verbindungen zwischen den Karten.
-
-Jede Karte zeigt den Komponentennamen, eine Regionsmarkierung und bei kritischen Komponenten einen Statuspunkt, der grün wird, wenn die Komponente antwortet, und ihre Latenz in Millisekunden anzeigt, wenn ein Wert gemeldet wird.
-
-| Badge | Meaning |
+| Markierung | Bedeutung |
 |-------|---------|
 | **EU ✓** / **US ✓** | Die Komponente läuft in der Region Ihrer Organisation. |
 | **SHARED** | Eine globale Komponente wie das CDN, die keiner einzelnen Region zugeordnet ist. Das ist erwartet. |
 | **EU ⓘ** / **US ⓘ** | Die Komponente läuft in einer anderen Region und wird als Hinweis gemeldet. |
 | **EU ⚠** / **US ⚠** | Die Komponente läuft in einer anderen Region und wird als Fehler gemeldet. Melden Sie dies dem Support. |
-| Graue Markierung, kein Zeichen | Die Region dieser Komponente ist nicht bekannt. |
-
-### Prozessansicht
-
-Die Prozessansicht animiert ein einzelnes Dokument durch die Pipeline: die Eingangsquellen **Email**, **FTP** und **Web** laufen auf **API** zusammen und durchlaufen dann **OCR**, **Extraction**, **PO matching**, **Auto Accounting** und **Export**. Jede Stufe ist mit einem Balken für die Datenspeicher verbunden, mit **Postgres** und Dateispeicher. Eine Bildunterschrift nennt den Schritt, der gerade animiert wird, und die Wiedergabetaste pausiert die Animation oder setzt sie fort.
-
-PO matching und Auto Accounting sind optional. Wenn eines davon für Ihre Organisation abgeschaltet ist, ist die zugehörige Stufe ausgegraut und die Animation überspringt sie.
+| **N/A** | Die Region dieser Komponente ist nicht bekannt. |
 
 ### Optionale Module
 
-Optionale Module (Full-Text Search, DocFlow, Auto-Accounting, DocNet und PO Matching) tragen auf ihrer Karte eine Markierung **active** oder **inactive**. Ein deaktiviertes Modul bietet eine Schaltfläche **Activate**, die Sie auf die Seite führt, auf der Sie es einschalten: die Module-Einstellungen für die meisten Module oder **Document Types** für PO Matching, das je Dokumenttyp aktiviert wird.
+Die Karten von Full-Text Search, DocFlow, Auto-Accounting und DocNet tragen eine Markierung **Active** oder **Inactive**. Ein inaktives Modul bietet **Activate**, was zu den Moduleinstellungen führt: **Dashboards & Analytics** für Full-Text Search, **Document Integration** für DocFlow und DocNet und **Order & Finance** für Auto-Accounting. PO Matching erscheint nur im Tab **Document flow**.
 
 ## Processing
 
-Der Tab **Processing** listet die Schritte der Dokumentenverarbeitung für Ihre Organisation auf und sagt Ihnen, ob Arbeit fließt oder sich staut.
+Der Tab **Processing** zeigt, wann jeder Schritt der Dokumentenverarbeitung für Ihre Organisation zuletzt gelaufen ist. **Refresh** lädt die Zahlen neu.
 
-| Column | Description |
+| Spalte | Beschreibung |
 |--------|-------------|
-| **Process** | Der Verarbeitungsschritt: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction und PO Match. |
-| **Last run** | Wie lange die letzte Ausführung zurückliegt. Fahren Sie mit der Maus darüber, um den genauen Zeitstempel zu sehen. **Never run** bedeutet, dass noch kein Dokument diesen Schritt erreicht hat. |
+| **Process** | Der Verarbeitungsschritt: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction und PO Match. Ein Schritt wird erst aufgelistet, wenn Daten für ihn vorliegen. |
+| **Last run** | Wie lange der Schritt zuletzt gelaufen ist. Fahren Sie mit der Maus darüber, um den genauen Zeitstempel zu sehen. **Never run yet** bedeutet, dass noch kein Dokument diesen Schritt erreicht hat. |
 | **Status** | Eine oder mehrere Markierungen (siehe unten). |
 
-Die Statusmarkierungen sind unabhängige Signale:
+Die Statusmarkierungen sind unabhängige Signale, und die Zahlen zählen Aufgaben:
 
-* Rote Markierung **Errors (N)**: `N` Dokumente sind bei diesem Schritt kürzlich fehlgeschlagen.
-* Gelbe Markierung mit einer Anzahl: `N` Dokumente werden gerade von diesem Schritt verarbeitet.
-* Grüne Markierung **OK**: keine aktuellen Fehler und nichts in der Warteschlange.
+* Rote Markierung **Errors (N)**: `N` Aufgaben sind bei diesem Schritt in den letzten 24 Stunden fehlgeschlagen.
+* Gelbe Markierung **In progress (N)**: `N` Aufgaben sind offen (ausstehend oder gestartet), unabhängig vom Alter. Aufgaben, die schon lange hängen, sind eingeschlossen; eine dauerhaft hohe Zahl ist daher eine Untersuchung wert.
+* Grüne Markierung **OK**: keine Fehler in den letzten 24 Stunden und keine offenen Aufgaben.
 
-Da Fehler und laufende Arbeit getrennt gezählt werden, kann ein Schritt beides gleichzeitig zeigen; ein Fehler bleibt also sichtbar, während andere Dokumente noch laufen.
+Da Fehler und offene Aufgaben getrennt gezählt werden, kann ein Schritt beide Markierungen gleichzeitig zeigen.
 
 ## Scheduled Tasks
 
-Der Tab **Scheduled Tasks** listet die wiederkehrenden Hintergrundaufgaben auf, die DocBits am Laufen halten, zum Beispiel Cache-Aktualisierungen, Statuswarnungen, Dokument-Timeouts und ausgehende Synchronisierungen. Jede Zeile zeigt, ob die Aufgabe pünktlich ausgelöst wird.
+Der Tab **Scheduled Tasks** listet die wiederkehrenden Hintergrundaufgaben auf, die DocBits am Laufen halten, zum Beispiel Cache-Aktualisierungen, Statuswarnungen, Dokument-Timeouts und ausgehende Synchronisierungen. Diese Aufgaben gehören zur gesamten DocBits-Instanz, nicht zu Ihrer Organisation; die Liste ist daher für jede Organisation auf dieser Instanz dieselbe. **Refresh** lädt die Zahlen neu.
 
-| Column | Description |
+| Spalte | Beschreibung |
 |--------|-------------|
 | **Task** | Der Name der geplanten Aufgabe, wobei Trennzeichen durch Leerzeichen ersetzt sind. |
-| **Last run** | Wie lange die letzte Ausführung zurückliegt. Fahren Sie mit der Maus darüber, um den genauen Zeitstempel zu sehen. **Never run** bedeutet, dass sie noch nicht ausgelöst wurde. |
+| **Last run** | Wie lange die Aufgabe zuletzt gelaufen ist. Fahren Sie mit der Maus darüber, um den genauen Zeitstempel zu sehen. **Never run yet** bedeutet, dass sie noch nicht ausgelöst wurde. |
 | **Status** | Zustand des Zeitplans (siehe unten). |
 
-| Status | Meaning |
+| Status | Bedeutung |
 |--------|---------|
 | **On schedule** (grün) | Die Aufgabe läuft in ihrem erwarteten Intervall. |
-| **Delayed** (rot) | Die Aufgabe ist nicht zur erwarteten Zeit gelaufen. Untersuchen Sie das oder melden Sie es dem Support. |
+| **Delayed** (rot) | Die nächste Ausführung ist überfällig. Untersuchen Sie das oder melden Sie es dem Support. |
 | **Unknown** (grau) | Der Zustand des Zeitplans konnte nicht ermittelt werden. |
-
-Beide Tabellen haben eine Schaltfläche **Refresh**, die die aktuellen Zahlen auf Anforderung neu lädt.

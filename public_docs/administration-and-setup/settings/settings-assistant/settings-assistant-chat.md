@@ -1,51 +1,45 @@
 # Einstellungs-Assistent: Was der Chat kann
 
-## Übersicht
+Der Chat des [Settings Assistant](README.md) beantwortet Fragen zu Ihren Einstellungen, warnt Sie, wenn ein Import nicht mehr funktioniert, und ändert mit Ihrer Bestätigung eine Einstellung für Sie. Er erspart Ihnen die Suche im Einstellungsmenü, wenn Sie wissen, **was** Sie wollen, aber nicht, **wo** die Einstellung liegt, oder wenn Sie sich fragen, **warum** etwas nicht passiert.
 
-Der Chat des **Settings Assistant** beantwortet Fragen zu Ihren Einstellungen, warnt Sie, wenn ein Import nicht mehr funktioniert, und ändert mit Ihrer Bestätigung eine Einstellung für Sie. Bevor Sie ihn nutzen, muss ein Administrator [den Assistenten einschalten](README.md).
+{% hint style="warning" %}
+Der Assistent kann Einstellungen Ihrer laufenden Organisation ändern, auch Dokumenttypen ausschalten und ein Feld oder eine Importverbindung löschen. Er ändert nie von sich aus etwas: Sie sehen immer zuerst eine Vorschau und bestätigen. Lesen Sie die Vorschau sorgfältig, besonders die Werte **current → proposed**. Siehe [Einstellungen sicher ändern](#einstellungen-sicher-aendern).
+{% endhint %}
 
-### Was er kann
+## Was er kann
 
 | Sie möchten … | Beispiel | Was Sie erhalten |
-| --- | --- | --- |
+|---|---|---|
 | Eine Einstellung finden | „Wo finde ich die Einstellungen für den E-Mail-Import?“ | Den Pfad (zum Beispiel Settings / Import) und eine Schaltfläche **Open setting**, die zur Einstellung springt und sie hervorhebt |
 | Eine Einstellung verstehen | „Wie aktiviere ich die Barcode-Erkennung?“ | Eine kurze Erklärung zu jeder passenden Einstellung: wann Sie sie einschalten, wann Sie sie ausgeschaltet lassen |
 | Ihre Konfiguration prüfen | „Warum ist der Bestellabgleich nicht aktiv?“ | Den aktuellen Wert jeder zugehörigen Einstellung in Ihrer Organisation (**Current: On** oder **Current: Off**) und welche Einstellung Sie blockiert |
 | Einen defekten Import erkennen | Eine rote Karte oben im Panel | Welches Postfach oder welche FTP-Verbindung fehlschlägt, wie oft und einen wahrscheinlichen Grund |
-| Eine Einstellung sicher ändern | **Switch off** bei einem fehlerhaften Postfach in einer Befund-Karte | Eine Vorschau der Änderung. Nichts wird gespeichert, bevor Sie bestätigen. Jede Änderung lässt sich rückgängig machen. |
-| Eine Seite kennenlernen | **Watch video explanation** | Ein kurzes Video zur aktuellen Seite (für ausgewählte Seiten verfügbar) |
-
-{% hint style="info" %}
-Der Assistent läuft auf der KI-Stufe **Fast**. Es gibt keine Organisationseinstellung, um ein anderes Modell zu wählen.
-{% endhint %}
+| Eine Einstellung sicher ändern | **Switch off** bei einem fehlerhaften Postfach in einer Befund-Karte | Eine Vorschau der Änderung. Nichts wird gespeichert, bevor Sie bestätigen. |
+| Eine Seite kennenlernen | **Watch video explanation** | Ein kurzes Video zur aktuellen Seite (nur für ausgewählte Seiten) |
 
 ## Fragen stellen
 
 Geben Sie eine Frage in das Feld unten ein („Frage zu Ihren Einstellungen stellen …“) und drücken Sie **Enter**. Der Assistent zeigt, was er gerade tut („Konfiguration wird gelesen …“, „Dokumentation wird durchsucht …“, „Antwort wird geschrieben …“), und Sie können ihn jederzeit mit **Stop** anhalten.
 
-### Das Panel weiß, auf welcher Seite Sie sind
-
-Wenn Sie das Panel auf einer Einstellungsseite öffnen, begrüßt es Sie **für diese Seite** und bietet drei passende Fragen an. Das sind echte Beispiele:
+Wenn Sie das Panel auf einer Einstellungsseite öffnen, begrüßt es Sie **für diese Seite** und bietet drei passende Fragen an. Ein Klick auf eine Frage sendet sie sofort. Während einer Unterhaltung bleibt der Chip **Help with this page** unten stehen und fragt „Was kann ich auf dieser Seite konfigurieren?“.
 
 | Seite | Beispielfragen |
-| --- | --- |
+|---|---|
 | Company Information | „Wie ändere ich unsere Firmenadresse?“, „Wo lade ich unser Logo hoch?“, „Welche Domains sind für unsere Organisation registriert?“ |
 | Import | „Ist der E-Mail-Import für uns aktiv?“, „An welche E-Mail-Adresse senden wir Dokumente?“, „Wie richte ich einen FTP- oder SFTP-Import ein?“ |
 | Classify & Extract | „Welches KI-Modell wird für die Extraktion verwendet?“, „Ist das Aufteilen von Dokumenten nach Barcodes für uns aktiv?“, „Kann ich für einen Lieferanten ein anderes KI-Modell verwenden?“ |
 | Users | „Wie lade ich einen neuen Benutzer ein?“, „Wie mache ich einen Benutzer zum Administrator?“, „Wie deaktiviere ich einen Benutzer?“ |
 | Settings overview | „Wie aktiviere ich die Barcode-Erkennung?“, „Warum ist der Bestellabgleich nicht aktiv?“, „Wo finde ich die Einstellungen für den E-Mail-Import?“ |
 
-Klicken Sie auf eine Frage, und sie wird sofort gesendet. Unter den drei Fragen steht *Ich helfe auch bei jeder anderen Einstellung — fragen Sie einfach.* Während einer Unterhaltung bleibt der Chip **Help with this page** unten stehen und fragt „Was kann ich auf dieser Seite konfigurieren?“.
-
-### Beispiel 1: Eine Einstellung finden
+### Beispiel: Eine Einstellung finden
 
 Sie fragen **„Wie ändere ich unsere Firmenadresse?“**
 
 <figure><img src="../../../.gitbook/assets/settings-assistant-answer-company-address-de.png" alt="Der Assistent antwortet mit dem Pfad zur Firmenadresse und einer Schaltfläche „Open setting“"><figcaption><p>Die Antwort nennt den Ort, und die Karte gibt Ihnen den genauen Pfad und eine Schaltfläche <strong>Open setting</strong>.</p></figcaption></figure>
 
-Die Antwort sagt, wo die Adresse liegt. Die Karte darunter zeigt den Pfad (**Settings / Company Settings**) und die Schaltfläche **Open setting**. Klicken Sie darauf: DocBits öffnet die Seite, scrollt zur Einstellung und hebt sie einige Sekunden lang hervor.
+Klicken Sie auf **Open setting**: DocBits öffnet die Seite, scrollt zur Einstellung und hebt sie einige Sekunden lang hervor.
 
-### Beispiel 2: Eine Einstellung mit mehreren Namen verstehen
+### Beispiel: Eine Einstellung mit mehreren Namen verstehen
 
 Sie fragen **„Wie aktiviere ich die Barcode-Erkennung?“**
 
@@ -57,55 +51,29 @@ Sie fragen **„Wie aktiviere ich die Barcode-Erkennung?“**
 * **Barcode Assignment**: lässt einen Prüfer decodierte Barcode-Werte während der Validierung von Hand Feldern zuordnen. Sie braucht die Extraktion, die den Code zuerst erkennt, und macht die Verarbeitung nicht touchless.
 * **Split Document on Barcode**: teilt eine hochgeladene Datei an Trennseiten in einzelne Dokumente auf. Verwenden Sie sie nur, wenn die Trenncodes zuverlässig sind.
 
-### Beispiel 3: Herausfinden, warum etwas nicht passiert
+### Beispiel: Herausfinden, warum etwas nicht passiert
 
 Sie fragen **„Warum ist der Bestellabgleich nicht aktiv?“**
 
 <figure><img src="../../../.gitbook/assets/settings-assistant-answer-po-matching-de.png" alt="Der Assistent zeigt den aktuellen Wert jeder Einstellung zum Bestellabgleich"><figcaption><p>Bei einer „Warum“-Frage liest der Assistent Ihre Konfiguration und zeigt jede Einstellung mit ihrem <strong>Current</strong> Wert.</p></figcaption></figure>
 
-Der Assistent liest die Einstellungen Ihrer Organisation und berichtet, was er gefunden hat. In diesem Beispiel ist der Bestellabgleich für alle vier Dokumenttypen **On**, und die Einstellung **Auto export if PO matched 100%** ist **Off**, daher laufen der automatische Abgleich und Export nicht. Jede Karte zeigt **Current: On / Off** und eine Schaltfläche **Open setting**, sodass Sie es gleich beheben können.
+In diesem Beispiel ist der Bestellabgleich für alle vier Dokumenttypen **On**, und die Einstellung **Auto export if PO matched 100%** ist **Off**, daher laufen der automatische Abgleich und Export nicht. Jede Karte zeigt **Current: On / Off** und eine Schaltfläche **Open setting**, sodass Sie es gleich beheben können. Zu den Abgleichregeln und Toleranzen siehe [Purchase Order Matching Rules](../global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md). Um zu sehen, warum Dokumente eines Lieferanten nicht abgeglichen werden, öffnen Sie [Touchless Intelligence: Bestellabgleich-Diagnose](../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
-### Beispiel 4: Bestellabgleich
+### Beispiel: Benutzerdefinierte Validierungsregeln
 
-Sie öffnen **Settings → Document Types** und fragen **„Ist der Bestellabgleich für Rechnungen aktiv?“** (diese Frage gehört auch zu den drei Vorschlägen auf dieser Seite).
-
-<figure><img src="../../../.gitbook/assets/settings-assistant-in-document-types-po-matching-de.png" alt="Die Seite Dokumenttypen in den Einstellungen mit dem Einstellungs-Assistenten rechts, der antwortet, dass der Bestellabgleich für Rechnungen an ist, und drei zugehörige Einstellungen zeigt"><figcaption><p>Die Seite <strong>Document Types</strong> mit dem Assistenten rechts. Die Antwort sagt, dass der <strong>Bestellabgleich für Rechnungen in Ihrer Organisation aktiv ist</strong>, und zeigt drei zugehörige Einstellungen: <strong>PO Matching</strong> (Current: On), die <strong>PO match rules</strong> und <strong>Auto export if PO matched 100%</strong> (Current: Off).</p></figcaption></figure>
-
-Der Assistent liest die Einstellung für den Dokumenttyp und ergänzt die Einstellungen, die dazugehören. In diesem Beispiel ist der Abgleich an, aber der automatische Export nach einem 100-%-Treffer ist aus, daher warten abgeglichene Rechnungen weiter auf eine Person. Jede Karte hat eine Schaltfläche **Open setting**.
-
-* Für die **Abgleichregeln und Toleranzen** nutzen Sie die Seite [Purchase Order Matching Rules](../global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md).
-* Um zu sehen, **warum Dokumente eines Lieferanten nicht abgeglichen werden**, öffnen Sie [Touchless Intelligence: Bestellabgleich-Diagnose](../../touchless-po-matching-diagnosis.md). Sie zeigt den Grund, die betroffenen Dokumente und den Entscheidungsablauf.
-
-### Beispiel 5: Feldvalidierung (benutzerdefinierte Validierungsregeln)
-
-Auf der Seite **Settings → Document Types → Custom Validation Rules** begrüßt Sie das Panel für diese Seite und schlägt drei Fragen vor.
+Auf **Settings → Document Types → Custom Validation Rules** schlägt das Panel Fragen für diese Seite vor, etwa **Welche Validierungsregeln gibt es für diesen Dokumenttyp?** und **Was passiert, wenn eine Validierungsregel fehlschlägt?**
 
 <figure><img src="../../../.gitbook/assets/settings-assistant-in-custom-validation-rules-de.png" alt="Die Seite Custom Validation Rules in den Einstellungen mit der Regelliste in der Mitte und dem Einstellungs-Assistenten mit drei vorgeschlagenen Fragen rechts"><figcaption><p>Die Seite <strong>Custom Validation Rules</strong> mit dem Assistenten rechts. Die Regelliste steht in der Mitte, die drei Vorschläge des Panels lauten: <strong>Welche Validierungsregeln gibt es für diesen Dokumenttyp?</strong>, <strong>Wie lege ich eine neue Validierungsregel an?</strong> und <strong>Was passiert, wenn eine Validierungsregel fehlschlägt?</strong></p></figcaption></figure>
 
-Nutzen Sie den Assistenten hier, um die richtige Einstellung zu **finden** und zu erfahren, was eine Regel tut. Um eine Regel zu **erstellen oder zu ändern**, arbeiten Sie auf der Seite selbst: siehe [Custom Validation Rules](../global-settings/document-types/custom-validation-rules.md) und [Duplicate a Custom Validation Rule](../global-settings/document-types/duplicate-a-custom-validation-rule.md). Legt der Assistent eine Regel für Sie an, wird die Regel immer **inaktiv** angelegt, und Sie schalten sie selbst ein.
-
-{% hint style="info" %}
-Verwechseln Sie **Custom Validation Rules** (Regeln für die Felder eines Dokumenttyps) nicht mit der **E-Invoice Validation** (die Prüfung von XRechnung-, ZUGFeRD- und Factur-X-Dateien). Das sind zwei verschiedene Seiten.
-{% endhint %}
-
-### Beispiel 6: Weitere Fragen zum Ausprobieren
-
-* „Welches KI-Modell wird für die Extraktion verwendet?“
-* „Ist das Aufteilen von Dokumenten nach Barcodes für uns aktiv?“
-* „Wie deaktiviere ich einen Benutzer?“
-* „Wo stelle ich ein, wie lange Dokumente aufbewahrt werden?“
-* „Welche Einstellungen beeinflussen die Touchless-Quote?“
-* „Zeig mir einen Screenshot der Einstellungen des Lieferantenportals.“
-
-{% hint style="info" %}
-Liegt eine Frage außerhalb des Einstellungsbereichs, oder findet der Assistent in den DocBits-Informationen, die ihm vorliegen, nichts dazu, sagt er das. Eine Frage zu etwas, das keine Einstellung ist, liefert zum Beispiel *Ich finde nichts zu … in den hier verfügbaren DocBits-Informationen* zusammen mit einem Link zur nächstliegenden Seite. Er rät nicht.
-{% endhint %}
+Nutzen Sie den Assistenten hier, um die richtige Einstellung zu finden und zu erfahren, was eine Regel tut. Um eine Regel zu erstellen oder zu ändern, arbeiten Sie auf der Seite selbst: siehe [Custom Validation Rules](../global-settings/document-types/custom-validation-rules.md) und [Duplicate a Custom Validation Rule](../global-settings/document-types/duplicate-a-custom-validation-rule.md). Verwechseln Sie **Custom Validation Rules** (Regeln für die Felder eines Dokumenttyps) nicht mit der **E-Invoice Validation** (die Prüfung von XRechnung-, ZUGFeRD- und Factur-X-Dateien).
 
 ### Links und Screenshots in Antworten
 
-* Antworten können **View documentation**-Links enthalten. Sie verweisen nur auf docs.docbits.com und öffnen sich in einem neuen Tab. Links zur Dokumentation erscheinen, wenn die Dokumentationssuche in Ihrer Umgebung verfügbar ist.
+* Antworten können **View documentation**-Links enthalten. Sie verweisen nur auf docs.docbits.com und öffnen sich in einem neuen Tab. Sie erscheinen, wenn die Dokumentationssuche in Ihrer Umgebung verfügbar ist.
 * Antworten können **Screenshots** aus der Dokumentation zeigen. Klicken Sie auf eine Vorschau, um sie zu vergrößern.
 * **Copy answer** (das kleine Kopier-Symbol neben einer Antwort) kopiert den Text.
+
+Liegt eine Frage außerhalb des Einstellungsbereichs, oder findet der Assistent in den DocBits-Informationen, die ihm vorliegen, nichts dazu, sagt er das (*Ich finde nichts zu … in den hier verfügbaren DocBits-Informationen*) und verlinkt auf die nächstliegende Seite. Er rät nicht.
 
 ## Befunde: Der Assistent warnt Sie
 
@@ -116,30 +84,22 @@ Wenn etwas in Ihrer Konfiguration nicht mehr funktioniert, erscheint oben im Pan
 Derzeit gibt es zwei Prüfungen:
 
 | Prüfung | Titel der Karte | Was gezählt wird |
-| --- | --- | --- |
-| E-Mail-Import | „E-Mail-Import: 1 Postfach betroffen“ / „E-Mail-Import: 3 Postfächer betroffen“ | Postfächer mit fehlgeschlagenen Anmeldungen |
-| FTP-Import | „FTP-Import: 1 Verbindung betroffen“ / „FTP-Import: 2 Verbindungen betroffen“ | Verbindungen mit fehlgeschlagenen Verbindungs- oder Anmeldeversuchen |
+|---|---|---|
+| E-Mail-Import | „E-Mail-Import: 1 Postfach betroffen“ | Postfächer mit fehlgeschlagenen Anmeldungen |
+| FTP-Import | „FTP-Import: 2 Verbindungen betroffen“ | Verbindungen mit fehlgeschlagenen Verbindungs- oder Anmeldeversuchen |
 
 Jede Karte hat drei Schaltflächen:
 
-* **Show errors** (danach **Hide**): listet die betroffenen Postfächer oder Verbindungen auf, bis zu zehn, mit dem Zustand (**Switched off** oder **Retrying**), der Anzahl der fehlgeschlagenen Versuche und dem Grund.
+* **Show errors** (danach **Hide**): listet bis zu zehn betroffene Postfächer oder Verbindungen mit dem Zustand (**Switched off** oder **Retrying**), der Anzahl der fehlgeschlagenen Versuche und dem Grund auf.
 * **Open import settings**: öffnet **Settings → Import**.
-* **Help me fix this**: startet einen Chat. Der Assistent stellt sich selbst die Frage „Mein E-Mail-Import funktioniert nicht mehr. Können Sie mir bei der Behebung helfen?“ und führt Sie durch den Grund.
+* **Help me fix this**: startet einen Chat, in dem der Assistent Sie durch den Grund führt.
 
-Die Zusammenfassungszeile sagt Ihnen, wie schlimm es ist:
-
-| Zusammenfassungszeile | Bedeutung |
-| --- | --- |
-| *Ausgeschaltet: Von hier wird nichts importiert.* | Alle betroffenen Postfächer sind ausgeschaltet. Es kommt nichts an. |
-| *Wird weiter versucht, aber Importe schlagen wahrscheinlich fehl.* | DocBits versucht es weiter, aber die Anmeldung funktioniert nicht. |
-| *1 ausgeschaltet, 2 werden weiter versucht.* | Eine Mischung aus beidem. |
+Die Zusammenfassungszeile sagt Ihnen, wie ernst es ist: *Ausgeschaltet: Von hier wird nichts importiert.* bedeutet, dass nichts ankommt; *Wird weiter versucht, aber Importe schlagen wahrscheinlich fehl.* bedeutet, dass DocBits es weiter versucht, aber die Anmeldung nicht funktioniert; eine Mischung aus beidem wird zum Beispiel als *1 ausgeschaltet, 2 werden weiter versucht.* angezeigt.
 
 ### Gründe, die Sie sehen können
 
-Der Assistent übersetzt den technischen Fehler in einen dieser Gründe:
-
 | Angezeigter Grund | Was zu tun ist |
-| --- | --- |
+|---|---|
 | Anmeldung durch Richtlinie blockiert (z. B. Basisauthentifizierung deaktiviert oder App-Passwort/MFA erforderlich) | Bitten Sie Ihren Mail-Administrator um ein App-Passwort oder stellen Sie das Postfach auf moderne Authentifizierung um |
 | Anmeldung abgelehnt (Benutzername und Passwort prüfen) | Das Passwort hat sich geändert. Geben Sie das neue in den Importeinstellungen ein |
 | Postfach oder Pfad nicht gefunden | Das Postfach wurde umbenannt oder gelöscht. Prüfen Sie die Adresse oder den Ordner |
@@ -150,49 +110,41 @@ Der Assistent übersetzt den technischen Fehler in einen dieser Gründe:
 
 ### Eine fehlerhafte Verbindung ausschalten oder löschen
 
-In einer aufgeklappten Zeile können Sie **Switch off** (wird nur angezeigt, wenn sie noch an ist) oder **Delete** verwenden. Beide folgen demselben sicheren Ablauf:
-
-1. Sie klicken auf die Schaltfläche. Der Assistent fragt *(Name) ausschalten? Aus diesem Postfach wird nichts importiert, bis es wieder eingeschaltet wird.* oder *(Name) löschen? Es wird dauerhaft entfernt und kann nicht wiederhergestellt werden.*
-2. Sie bestätigen mit **Yes, switch off** oder **Yes, delete**, oder Sie klicken auf **Cancel**.
-3. Die Ergebniszeile erscheint: *(Name) wurde ausgeschaltet.* mit einer Schaltfläche **Undo**. Eine gelöschte Verbindung hat kein **Undo**, weil Löschen dauerhaft ist.
-
-Hat zwischenzeitlich jemand anderes das Postfach geändert, sehen Sie *Dieses Postfach wurde zwischenzeitlich geändert. Bitte prüfen Sie es und versuchen Sie es erneut.* Es wird nichts geändert.
+In einer aufgeklappten Zeile können Sie **Switch off** (wird nur angezeigt, solange die Verbindung an ist) oder **Delete** verwenden. Beide fragen zuerst nach einer Bestätigung. Nach **Switch off** erscheint eine Ergebniszeile mit einer Schaltfläche **Undo**. **Löschen ist dauerhaft**: *Es wird dauerhaft entfernt und kann nicht wiederhergestellt werden*, und die Ergebniszeile hat kein **Undo**. Hat zwischenzeitlich jemand anderes das Postfach geändert, sehen Sie *Dieses Postfach wurde zwischenzeitlich geändert. Bitte prüfen Sie es und versuchen Sie es erneut.* und es wird nichts geändert.
 
 ## Einstellungen sicher ändern
 
-Der Assistent ändert nie von sich aus etwas. Jede Änderung folgt denselben vier Schritten:
+Der Assistent ändert nie von sich aus etwas. Jede Änderung folgt denselben Schritten:
 
 1. **Preview**: Sie sehen die Einstellung, ihren Geltungsbereich (**Organization**) und den Wert **current → proposed**. Es ist noch nichts gespeichert.
 2. **Ihre Bestätigung**: Sie klicken auf **Confirm** (oder **Yes**). Das kann nur ein Organisations-Administrator.
 3. **Ergebniszeile**: Der Chat zeigt **Changed: (setting) → (value)**.
-4. **Undo**: Eine Schaltfläche mit Countdown („Noch 14 Min. verfügbar“) lässt Sie die Änderung zurücknehmen. Die Änderung wird außerdem im Protokoll festgehalten.
-
-**Beispiel (zur Veranschaulichung).** Eine Empfehlungskarte zu einer Einstellung, die der Assistent schreiben darf, zeigt neben **Open setting** eine Schaltfläche **Apply**. Angenommen, die Karte betrifft **Auto export if PO matched 100%**. Sie klicken auf **Apply**. Der Dialog **Apply this change?** zeigt *Current: Off → Proposed: On*. Sie klicken auf **Confirm**. Eine Meldung **Setting updated.** erscheint mit einer Schaltfläche **Undo**. Bemerken Sie innerhalb von etwa 15 Minuten einen Fehler, klicken Sie auf **Undo**, und der alte Wert ist wieder da. Karten ohne Schaltfläche **Apply** dienen nur der Navigation: Nutzen Sie **Open setting** und ändern Sie den Wert selbst.
+4. **Undo**: Wo eine Änderung zurückgenommen werden kann, lässt Sie eine Schaltfläche mit Countdown (zum Beispiel „Noch 14 Min. verfügbar“) die Änderung innerhalb von 15 Minuten zurücknehmen. Die Änderung wird außerdem im Protokoll festgehalten.
 
 Hat sich der Wert geändert, seit Sie den Dialog geöffnet haben, sehen Sie *Diese Einstellung hat sich geändert, seit Sie diesen Dialog geöffnet haben. Bitte erneut prüfen.* und es wird nichts angewendet.
+
+**Beispiel (zur Veranschaulichung).** Eine Empfehlungskarte zu **Auto export if PO matched 100%** zeigt neben **Open setting** eine Schaltfläche **Apply**. Sie klicken auf **Apply**; der Dialog **Apply this change?** zeigt *Current: Off → Proposed: On*; Sie klicken auf **Confirm**; **Setting updated.** erscheint mit einer Schaltfläche **Undo**. Karten ohne Schaltfläche **Apply** dienen nur der Navigation: Nutzen Sie **Open setting** und ändern Sie den Wert selbst.
 
 ### Was der Assistent ändern kann
 
 | Änderung | Beispielanfrage (zur Veranschaulichung) |
-| --- | --- |
+|---|---|
 | Eine einzelne Organisationseinstellung (**Apply** bei einer Empfehlung) | „Automatischen Bestellabgleich und Export einschalten“ |
 | Dokumenttypen ein- oder ausschalten | „Dokumenttyp Lieferschein deaktivieren“ |
 | Eine Zugriffsgruppe umbenennen | „Die Gruppe Einkäufer in Einkauf umbenennen“ |
 | Suchmodus eines Nachschlagefelds (Auto oder Manuell) | „Lieferanten manuell statt automatisch suchen“ |
 | Ein Feld löschen | „Das Feld Kostenstelle löschen“ |
-| Eine inaktive Validierungsregel aus einem Katalog anlegen | Öffnen Sie die Seite **Custom Validation Rules** und beschreiben Sie die Prüfung |
+| Eine inaktive Validierungsregel aus einem Katalog anlegen | Öffnen Sie **Custom Validation Rules** und beschreiben Sie die Prüfung |
 | Eine inaktive Transformationsregel anlegen | „Eine Regel anlegen, die Bindestriche aus der USt-IdNr. des Lieferanten entfernt“ |
 | Eine Importverbindung ausschalten oder löschen | Nutzen Sie die Schaltflächen in der Befund-Karte |
 
+Das Ausschalten eines Dokumenttyps, das Löschen eines Felds und das Löschen einer Importverbindung wirken sich auf die laufende Verarbeitung aus. Prüfen Sie die Vorschau doppelt. Das Löschen einer Importverbindung kann nicht rückgängig gemacht werden, und bei den anderen Änderungen sollten Sie nicht davon ausgehen, dass **Undo** angeboten wird.
+
 ### Regelentwürfe
 
-Bitten Sie um eine **Transformationsregel**, zeigt der Assistent zuerst eine **Rule preview**:
+Bitten Sie um eine **Transformationsregel**, zeigt der Assistent zuerst eine **Rule preview**: den Regelnamen und einen einfachen Satz („Bindestriche aus der USt-IdNr. des Lieferanten entfernen“), das Ziel (Kopffeld, Spalte einer Tabelle, Zeilen einer Tabelle, Dokumentattribut) und einen Test an Beispieldokumenten, zum Beispiel **Applies to 4 of 5 samples** (die Zahlen sind ein Beispiel), wobei jedes Dokument mit **Applies**, **Does not apply** oder **Applies, no change** markiert ist.
 
-* den Regelnamen und einen einfachen Satz („Bindestriche aus der USt-IdNr. des Lieferanten entfernen“),
-* das Ziel (Kopffeld, Spalte einer Tabelle, Zeilen einer Tabelle, Dokumentattribut),
-* einen Test an Beispieldokumenten: **Applies to 4 of 5 samples**, wobei jedes Dokument mit **Applies**, **Does not apply** oder **Applies, no change** markiert ist.
-
-Mit **Create rule** speichern Sie sie. Die Regel wird **inaktiv** angelegt: Sie aktivieren sie selbst, nachdem Sie sie geprüft haben. Das Anlegen können Sie **15 Minuten** lang rückgängig machen. Danach löschen Sie die Regel in der Regelliste. Über den Assistenten können höchstens **10 Regeln pro Stunde** angelegt werden.
+Mit **Create rule** speichern Sie sie. Die Regel wird **inaktiv** angelegt: Sie aktivieren sie selbst, nachdem Sie sie geprüft haben. Das Anlegen können Sie 15 Minuten lang rückgängig machen; danach löschen Sie die Regel in der Regelliste.
 
 ## Videoerklärungen
 
@@ -200,8 +152,10 @@ Auf ausgewählten Seiten (derzeit **Layouts**, **Users** und **Sub-Organizations
 
 ## Grenzen und Meldungen
 
+Eine Frage kann bis zu 4000 Zeichen lang sein, eine Unterhaltung behält die letzten 50 Beiträge in Ihrem Browser, und über den Assistenten können höchstens 10 Regeln pro Stunde angelegt werden.
+
 | Meldung | Bedeutung |
-| --- | --- |
+|---|---|
 | Zu viele Anfragen. Bitte kurz warten. | Sie haben schnell viele Fragen gesendet. **Retry** wird nach kurzer Wartezeit aktiv. |
 | Nur für Administratoren verfügbar. | Ihr Konto ist kein Organisations-Administrator. |
 | Der Assistent ist vorübergehend nicht erreichbar. | Versuchen Sie es in einigen Minuten erneut. |
@@ -210,20 +164,14 @@ Auf ausgewählten Seiten (derzeit **Layouts**, **Users** und **Sub-Organizations
 | Der Assistent wird gerade eingerichtet | Die Funktion ist in Ihrer Umgebung noch nicht verfügbar. |
 | Sie haben die Organisation gewechselt — diese Antwort gilt hier nicht mehr. | Sie haben die Organisation gewechselt, während eine Antwort oder eine Änderung geöffnet war. |
 
-Eine Unterhaltung behält die letzten 50 Beiträge in Ihrem Browser. Eine Frage kann bis zu 4000 Zeichen lang sein.
-
 ## Tipps
 
 * Fragen Sie nach **einer Sache auf einmal**. „Wo ist der E-Mail-Import und ist er an?“ funktioniert besser als zwei Fragen.
-* Nutzen Sie die **Seitenbegrüßung**. Die drei Fragen sind für die Seite geschrieben, auf der Sie sind, und sie sind der schnellste Einstieg.
 * Sagen Sie, **was Sie erreichen möchten**, nicht den Namen einer Einstellung. „Ich möchte, dass Rechnungen exportiert werden, ohne dass jemand sie ansieht“ findet die richtigen Einstellungen.
-* Prüfen Sie die **Preview**, bevor Sie bestätigen, besonders die Werte **current → proposed**.
-* Sie sind unsicher? Nutzen Sie **Open setting** und sehen Sie sich die Seite an. Der Assistent verbirgt nie, wo eine Einstellung liegt.
+* Sie sind unsicher? Nutzen Sie **Open setting** und sehen Sie sich die Seite an.
 
-## Weiterführende Seiten
+## Verwandte Seiten
 
-* [Einstellungs-Assistent: Einschalten](README.md)
+* [Einstellungs-Assistent](README.md)
 * [Analyse-Dashboard](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
-
-<!-- Source notes (not shown): the assistant answers for custom validation rules and for PO tolerance / "why not matched" questions are weak on dev (tracked in the CORE project, CORE-6433), so this page shows only the greeting for validation and the PO matching status answer. Re-test and add answer screenshots after the fix. facts read from the doc2app code on dev (SettingsAssistant, AssistantChat components) and checked in the dev UI on 14 Oct 2026. "Fast tier, no organisation switch" and "documentation search not configured on Sandbox yet" come from the feature team (CORE-6379). Strings for the apply/action cards not verified in the UI are described, not quoted. -->

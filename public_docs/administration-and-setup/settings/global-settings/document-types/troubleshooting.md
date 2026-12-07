@@ -4,122 +4,15 @@
 DocBits-Anleitung für Support-Tickets: Fehler melden, Dateien anhängen und schneller Hilfe erhalten
 {% endembed %}
 
-## Die Fehlerbehebung bei der Konfiguration von Belegtypen in DocBits kann komplex sein, da verschiedene Faktoren die Datenerkennung und -extraktion beeinflussen können.
+Häufige Situationen bei der Konfiguration von Dokumenttypen. Die in der Tabelle genannten Einstellungsseiten erklären jeden Bereich im Detail.
 
-### Hier sind einige allgemeine Tipps zur Fehlerbehebung, die helfen können, häufige Probleme zu identifizieren und zu lösen:
-
-### Layout-Konfiguration überprüfen
-
-**Konsistenz prüfen:**
-
-* Stellen Sie sicher, dass alle Dokumente des Typs ein konsistentes Layout haben. Abweichungen im Layout können die Erkennung beeinträchtigen.
-
-**Zonen und Bereiche prüfen:**
-
-* Überprüfen Sie, ob die definierten Zonen und Bereiche korrekt positioniert sind und die relevanten Informationen abdecken.
-
-**Vorlagen aktualisieren:**
-
-* Wenn sich das Layout der Dokumente ändert, aktualisieren Sie die Vorlagen entsprechend.
-
-### Felddefinitionen und Metadaten prüfen
-
-**Feldnamen und Datentypen:**
-
-* Stellen Sie sicher, dass Feldnamen korrekt sind und Datentypen richtig definiert sind.
-
-**Formatierungsrichtlinien:**
-
-* Überprüfen Sie, ob die Formatierungsrichtlinien für die Felder korrekt sind und mit den tatsächlichen Daten übereinstimmen.
-
-**Pflichtfelder prüfen:**
-
-* Stellen Sie sicher, dass alle erforderlichen Felder korrekt erkannt und ausgefüllt werden.
-
-### Regex-Muster und Extraktionsregeln anpassen
-
-**Regex-Muster testen:**
-
-* Verwenden Sie ein Regex-Tool, um die Muster zu testen und sicherzustellen, dass sie die gewünschten Daten korrekt erfassen.
-
-**Spezifität erhöhen:**
-
-* Passen Sie die Regex-Muster an, um spezifischer zu sein und Fehlinterpretationen zu vermeiden.
-
-**Ankerpunkte prüfen:**
-
-* Stellen Sie sicher, dass die Ankerpunkte für die Datenextraktion korrekt gesetzt sind. Wenn das Muster nicht richtig funktioniert, prüfen Sie, ob Sonderzeichen oder unterschiedliche Formate berücksichtigt werden müssen.
-
-### Validierungsregeln anpassen
-
-**Fehlermeldungen analysieren:**
-
-* Untersuchen Sie die Fehlermeldungen und Protokolldateien auf Hinweise auf fehlerhafte Validierungen.
-
-**Regeln verfeinern:**
-
-* Passen Sie die Validierungsregeln an, um sie bei Bedarf flexibler oder strenger zu gestalten.
-
-**Mehrstufige Validierung:**
-
-* Implementieren Sie zusätzliche Validierungsschritte, um die Datenqualität zu verbessern.
-
-### Trainingsdaten und Modelle verbessern
-
-**Repräsentative Daten sammeln:**
-
-* Stellen Sie sicher, dass die Trainingsdaten eine breite Palette von Beispielen abdecken, die alle möglichen Variationen widerspiegeln.
-
-**Modelle neu trainieren:**
-
-* Trainieren Sie die Modelle regelmäßig neu, insbesondere wenn neue Dokumentvarianten hinzugefügt werden.
-
-**Feedback-Schleifen:**
-
-* Nutzen Sie Feedback-Schleifen, um die Modelle kontinuierlich zu verbessern.
-
-### Automatisierungs-Workflows überprüfen
-
-**Workflow-Schritte überprüfen:**
-
-* Überprüfen Sie jeden Schritt im Workflow, um sicherzustellen, dass die Daten korrekt verarbeitet und weitergeleitet werden.
-
-**Protokolle analysieren:**
-
-* Analysieren Sie die Workflow-Protokolle, um Fehlerquellen zu identifizieren und zu beheben.
-
-**Benutzerfeedback sammeln:**
-
-* Fragen Sie Benutzer nach ihren Erfahrungen und Problemen mit den Workflows, um potenzielle Schwachstellen zu identifizieren.
-
-### Benutzerrechte und Zugriffskontrolle überprüfen
-
-**Zugriffsrechte überprüfen:**
-
-* Stellen Sie sicher, dass die richtigen Benutzer Zugriff auf die relevanten Belegtypen und Felder haben.
-
-**Änderungen nachverfolgen:**
-
-* Überprüfen Sie, ob kürzlich vorgenommene Änderungen an den Zugriffsrechten die Dokumentenverarbeitung beeinflusst haben könnten.
-
-**Regelmäßige Überprüfung:**
-
-* Führen Sie regelmäßige Überprüfungen der Zugriffsrechte durch, um sicherzustellen, dass alles korrekt konfiguriert ist.
-
-### Allgemeine Tipps zur Fehlerbehebung
-
-**Dokumentation konsultieren:**
-
-* Nutzen Sie die DocBits-Systemdokumentation und Support-Ressourcen, um Lösungen für Probleme zu finden.
-
-**Schulung anbieten:**
-
-* Stellen Sie sicher, dass alle Benutzer angemessen geschult sind, um häufige Fehler zu vermeiden.
-
-**Updates und Patches:**
-
-* Halten Sie das System auf dem neuesten Stand, indem Sie regelmäßig Updates und Patches installieren, die Fehlerbehebungen und Verbesserungen enthalten.
-
-
-
-Die Fehlerbehebung bei der Konfiguration von Belegtypen erfordert einen systematischen Ansatz und eine sorgfältige Überprüfung aller Aspekte der Konfiguration. Durch die Anwendung der oben genannten Tipps können Sie häufige Probleme identifizieren und beheben, um die Genauigkeit und Effizienz der Dokumentenverarbeitung in DocBits zu verbessern.
+| Symptom | Was zu prüfen ist |
+| --- | --- |
+| Ein Dokumenttyp verarbeitet keine Dokumente. | Öffnen Sie **Settings → Document Processing → Document Types** und prüfen Sie, ob der Schalter **Aktivieren** auf der Karte eingeschaltet ist. Ein neu angelegter eigener Typ bleibt inaktiv, bis Sie ihn einschalten. Der Schalter **Extraktion** wählt nur den Extraktionsmodus (Flex oder Fix); er schaltet den Typ weder ein noch aus. Siehe [Einen Dokumenttyp aktivieren oder deaktivieren](activation.md). |
+| Ein Link wie Validierungsregeln, Transformationsregeln, Skripte oder E-Doc fehlt auf der Karte. | **Layouts**, **Felder**, **Tabellen**, **Modelltraining** und **Dokument-Untertypen** werden immer angezeigt. Validierungsregeln, Transformationsregeln, Skripte, E-Doc und Protokolle erscheinen nur, wenn die jeweilige Funktion für den Typ oder die Organisation eingeschaltet ist. Eigene Validierungsregeln schalten Sie je Dokumenttyp unter dem Zahnrad ein. Siehe [Dokumenttypen](README.md). |
+| Ein Feld wird nicht oder falsch extrahiert. | Prüfen Sie das Feld unter **Felder** (Gruppe, technischer Name, Schwellenwerte für OCR und Abgleichswert). Wird das Feld auf dem Beispieldokument falsch erfasst, liegt die Ursache in den Feldeinstellungen oder im trainierten Modell, nicht im Layout. Siehe [Felder](fields/README.md) und [Modelltraining](model-training/README.md). |
+| Ein Feld oder eine Spalte fehlt auf dem Validierungsbildschirm. | Prüfen Sie, ob das Feld im Layout platziert ist (Layout Builder, Reiter **Felder**, Filter **Nicht verwendet**) und ob es nicht als verborgen eingestellt ist. Siehe [Fehlerbehebung im Layout Manager](layout-manager/troubleshooting.md). |
+| Eine neue oder geänderte Tabellenspalte erscheint nicht bei vorhandenen Dokumenten. | Spaltenänderungen gelten für Dokumente, die nach der Änderung hochgeladen oder neu gestartet werden. Starten Sie das Dokument neu. Siehe [Tabellenspalten](table-columns/README.md). |
+| Dokumente werden durch die Validierung blockiert oder die integrierten Betragsprüfungen sind verschwunden. | Solange eigene Validierungsregeln für einen Typ eingeschaltet sind, ersetzen Ihre Regeln die integrierten Betragsprüfungen. Legen Sie die Prüfungen, auf die Sie sich verlassen, neu an, oder sehen Sie sich die Regelprotokolle an. Siehe [Eigene Validierungsregeln](custom-validation-rules.md). |
+| Ein Wert ist nach der Extraktion falsch. | Transformationsregeln korrigieren Werte nach der Extraktion und vor der Validierung. Prüfen Sie die Reihenfolge der Regeln und die Regelprotokolle. Siehe [Transformationsregeln](transformation-rules/README.md). |
+| Ein Testtyp ist in der Liste aufgetaucht. | **Weiter** im Dialog zum Anlegen speichert den neuen Typ sofort. Vermeiden Sie Testnamen in einer Produktivorganisation; ein eigener Typ lässt sich mit dem Papierkorb-Symbol auf seiner Karte löschen (seine Felder, Gruppen, Tabellen und Regeln werden entfernt, vorhandene Dokumente nicht), Standardtypen lassen sich nicht löschen. Siehe [Dokumenttypen hinzufügen und bearbeiten](adding-editing-document-types.md). |

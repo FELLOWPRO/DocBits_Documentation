@@ -1,6 +1,6 @@
 # WatchDog Konfiguration
 
-Diese Anleitung erklärt, wie Sie den WatchDog-Dienst innerhalb der DocBits-Anwendung konfigurieren. Alle Konfigurationen werden direkt unter **Settings → Document Processing → WatchDog** verwaltet.
+Diese Anleitung erklärt, wie Sie den WatchDog-Dienst innerhalb der DocBits-Anwendung konfigurieren. Alle Konfigurationen werden direkt unter **Settings → System & Administration → Watchdog** verwaltet.
 
 <figure><img src="../../../.gitbook/assets/watchdog-v2-config-infographic.svg" alt="WatchDog Konfiguration Übersicht"><figcaption></figcaption></figure>
 
@@ -10,7 +10,7 @@ Diese Anleitung erklärt, wie Sie den WatchDog-Dienst innerhalb der DocBits-Anwe
 
 Die Registerkarte General enthält Einrichtungsanweisungen, Download-Links und Update-Einstellungen.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_01.png" alt="WatchDog Registerkarte General"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_01-20261207.png" alt="WatchDog Registerkarte General"><figcaption></figcaption></figure>
 
 ### 1.1 Download & Einrichtung
 
@@ -74,7 +74,7 @@ Legen Sie fest, wie und wohin verarbeitete Dokumente exportiert werden.
 | :--- | :--- |
 | **Folder (watcher)** | PDF + XML in einen lokalen Ordner exportieren |
 | **Infor IDM** | Upload in Infor Document Management |
-| **Infor BOD** | BOD-XML an Infor ERP / SAP bzw. M3 senden |
+| **Infor BOD** | BOD-XML an Infor ERP / SAP senden |
 | **ION API** | Infor-ION-API-Endpunkte aufrufen |
 | **GLS840MI** | M3-Stapelverarbeitung (über REST API) |
 | **REST API** | Senden an eine externe API mit ION-OAuth-Authentifizierung |
@@ -121,7 +121,7 @@ Legen Sie fest, wie und wohin verarbeitete Dokumente exportiert werden.
 
 Zeigen Sie alle in OpenSearch gespeicherten WatchDog-Ereignisse an.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_05.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_05-20261207.png" alt="WatchDog Logs"><figcaption></figcaption></figure>
 
 * Filtern Sie nach Datum, Ereignistyp oder Stichwörtern
 * Ereignistypen: `FILE_IMPORT_STARTED`, `FILE_IMPORT_COMPLETED`, `FILE_IMPORT_FAILED`, `EXPORT_STARTED`, `EXPORT_COMPLETED`, `EXPORT_FAILED`, `FOLDER_VALIDATION_FAILED`, `CONFIG_LOADED`, `SERVICE_RESTART_INITIATED`, `SERVICE_RESTART_COMPLETED`
@@ -132,7 +132,7 @@ Zeigen Sie alle in OpenSearch gespeicherten WatchDog-Ereignisse an.
 
 Verwalten Sie XSLT-Transformationsvorlagen, die für XML-Exporte verwendet werden.
 
-<figure><img src="../../../.gitbook/assets/watchdog_v2_06.png" alt="XSLT-Vorlagen Liste"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/watchdog_v2_06-20261207.png" alt="XSLT-Vorlagen Liste"><figcaption></figcaption></figure>
 
 * XSLT-Vorlagen hochladen und bearbeiten
 * **Live-Validierung** – Vorlagen anhand von Beispiel-XML mit Feldanalyse testen

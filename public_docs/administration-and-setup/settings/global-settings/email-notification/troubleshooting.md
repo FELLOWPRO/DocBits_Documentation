@@ -1,32 +1,17 @@
 # Fehlerbehebung
 
-Diese Tipps und zusätzlichen Schritte zur Fehlerbehebung helfen Ihnen, Verzögerungen bei der Zustellung von Benachrichtigungen zu beheben:
+Wenn eine erwartete E-Mail nicht ankommt, gehen Sie die folgende Tabelle durch. Prüfen Sie zuerst die Regel, dann das Dokument, dann den Empfänger.
 
-## Verzögerte Benachrichtigungen:
+| Symptom | Wahrscheinliche Ursache | Was zu tun ist |
+| --- | --- | --- |
+| Überhaupt keine E-Mail | Die Regel ist nicht aktiv. | Öffnen Sie unter **Einstellungen → Kommunikation & Benachrichtigungen → E-Mail-Benachrichtigung** das **Actions**-Menü der Regel und wählen Sie **Aktivieren**. |
+| Keine E-Mail für ein Dokument | Das Dokument hat den Status der Regel nie erreicht, oder sein Typ weicht vom Typ der Regel ab. | Vergleichen Sie Status und Dokumenttyp des Dokuments mit der Regel. |
+| E-Mail kommt später als erwartet | Die Verzögerung der Regel ist noch nicht abgelaufen. Die Mindestverzögerung beträgt fünf Minuten. | Prüfen Sie **Zeiteinheit** und **Verzögerung** der Regel. |
+| Keine E-Mail, obwohl die Verzögerung abgelaufen ist | Der Dokumentstatus hat sich vor Ablauf der Verzögerung geändert. Die E-Mail wird nur gesendet, wenn der Status nach der Verzögerung unverändert ist. | Öffnen Sie die **Logs** der Regel, um zu sehen, welche Benachrichtigungen ausgelöst wurden. |
+| Die Vorlage lässt sich in der Regel nicht auswählen | Für den Dokumenttyp gibt es keine E-Mail-Vorlage. | Legen Sie unter **Einstellungen → Kommunikation & Benachrichtigungen → E-Mail-Vorlagen** eine Vorlage für den Dokumenttyp an und kehren Sie dann zur Regel zurück. Siehe [E-Mail-Vorlagen](../e-mail-templates.md). |
+| Der Empfänger erhält die E-Mail nicht | **E-Mail an zugewiesenen Benutzer/Gruppe senden** ist eingeschaltet, aber dem Dokument ist niemand zugewiesen, oder die feste E-Mail-Adresse ist falsch. | Prüfen Sie die Zuweisung des Dokuments oder die **E-Mail-Adresse** der Regel. Bitten Sie den Empfänger außerdem, den Spam-Ordner zu prüfen. |
+| Zu viele E-Mails | **Wiederholen** ist mit einer kurzen Verzögerung eingeschaltet. | Wechseln Sie zu **Nicht wiederholen** oder verlängern Sie die Verzögerung. |
 
-* **Netzwerkverzögerungen prüfen**:
-* Stellen Sie sicher, dass das Netzwerk, über das Benachrichtigungen gesendet werden, nicht überlastet oder gestört ist. Netzwerkprobleme wie Paketverlust oder Verzögerungen können die E-Mail-Zustellung beeinträchtigen.
+## Logs prüfen
 
-
-
-* **E-Mail-Warteschlangenüberwachung:**
-* Überprüfen Sie die Warteschlange des E-Mail-Servers, um festzustellen, ob Benachrichtigungen ordnungsgemäß in die Warteschlange gestellt und gesendet werden. Eine große Anzahl von E-Mails in der Warteschlange kann auf Probleme mit dem E-Mail-Server hinweisen.
-
-
-
-* **Überprüfung der SMTP-Konfiguration:**
-* Überprüfen Sie, ob die SMTP-Konfiguration korrekt ist und ob der E-Mail-Server ordnungsgemäß für das Senden ausgehender E-Mails konfiguriert ist. Überprüfen Sie die Authentifizierungseinstellungen und die Serveradresse, um sicherzustellen, dass sie korrekt sind.
-
-
-
-* **Firewalls und Sicherheitseinstellungen prüfen:**
-* Überprüfen Sie Firewall-Einstellungen und andere Sicherheitseinstellungen, um sicherzustellen, dass der E-Mail-Server ordnungsgemäß für das Senden ausgehender E-Mails konfiguriert ist und dass keine für E-Mails verwendeten Ports blockiert sind. Versand ist erforderlich.
-
-
-
-* **Serverauslastungsprüfung:**
-* Überprüfen Sie die Auslastung des Servers, der das Dokumentenmanagementsystem hostet, um sicherzustellen, dass keine Ressourcenengpässe vorliegen, die die Zustellung von Benachrichtigungen beeinträchtigen könnten.
-
-
-
-Durch das Durchführen dieser zusätzlichen Überprüfungen können Sie potenzielle Ursachen für verzögerte Benachrichtigungen identifizieren und geeignete Maßnahmen ergreifen, um die Zustellung von Benachrichtigungen zu optimieren und sicherzustellen, dass Benutzer rechtzeitig informiert werden.
+Öffnen Sie das **Actions**-Menü der Regel und wählen Sie **Logs**. Das Log listet Dokumentname, Auslösezeitpunkt, Empfänger und Status jeder Benachrichtigung auf. Erscheint das Dokument nicht im Log, wurde die Regel für dieses Dokument nicht ausgelöst. Erscheint es, wurde die E-Mail ausgelöst, und der nächste Schritt ist die Prüfung von Empfängeradresse und Spam-Ordner.

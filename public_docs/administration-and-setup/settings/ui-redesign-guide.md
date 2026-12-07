@@ -1,6 +1,6 @@
-# Orientierung im neuen Layout
+# Orientierung in DocBits
 
-Diese Seite ist eine kurze Orientierung für das aktuelle DocBits-Layout — wo Sie was finden, wie die Navigation funktioniert und wie Sie die neuen Hilfe-Werkzeuge einsetzen. Nutzen Sie sie als Nachschlagewerk, wenn ein Bildschirm anders aussieht als gewohnt oder Sie eine Einstellung nicht sofort finden.
+Diese Seite ist eine kurze Orientierung zur DocBits-Navigation: wie die Seitenleiste funktioniert, wo welche Art von Einstellung liegt und wie Sie von einem Bildschirm zur passenden Dokumentation springen. Nutzen Sie sie, wenn Sie eine Einstellung nicht sofort finden. Die vollständige Liste der Einstellungsseiten steht auf der Seite [Einstellungen](README.md).
 
 ## Die Seitenleiste
 
@@ -11,37 +11,32 @@ Die Hauptseitenleiste listet jeden Bereich von DocBits, für den Sie eine Berech
 
 Die vollständige Anleitung für Anordnen, Ausblenden und Anheften finden Sie unter [Anpassbare Seitenleiste](../../end-user-and-partner-section/end-user-section/customizable-sidebar.md).
 
-## Wo Einstellungen jetzt liegen
+## Wo Einstellungen liegen
 
-Das Menü Einstellungen ist nach Absicht statt nach Datenmodell gruppiert. Wenn Sie eine Einstellung suchen, sich aber nicht erinnern, wo sie war, probieren Sie die passende Gruppe unten:
+Das Menü Einstellungen hat fünf Gruppen: Organisation & Zugriff, Dokumentverarbeitung, Kommunikation & Benachrichtigungen, System & Administration und Lieferanteneinstellungen. Wenn Sie eine Einstellung suchen, sich aber nicht erinnern, wo sie war, probieren Sie den passenden Eintrag unten:
 
-| Sie suchen … | Öffnen Sie Settings → |
+| Sie suchen … | Öffnen Sie Einstellungen → |
 |---|---|
-| Firmenname, Logo, Zeitzone, App-Farbe | Company & Users → Company Information |
-| Benutzer, Gruppen, Berechtigungen | Company & Users → Groups, Users and Permissions |
-| API-Schlüssel, ERP-Verbindungen, Export-Konfigurationen | Integration |
-| Dokumenttypen, Felder, Skripte, EDI, Modelltraining | Dokumenttypen |
-| OCR-Einstellungen, Entscheidungsbäume, Wertelisten, Regelmanager | Dokumentenverarbeitung |
-| Zugriffs-Audit, Analyse, Volltextindex, Ereignisprotokoll | Logging & Suche |
-| Lieferantenportal, Watchdog | Einrichtung |
-
-Innerhalb jeder Gruppe sind die am häufigsten genutzten Seiten oben angeordnet.
-
-## Lange Einstellungsseiten — Anker-Navigation
-
-Einstellungsseiten mit vielen Abschnitten (etwa die Einstellungsübersicht oder die Konfiguration eines Dokumenttyps) zeigen im Seitenkopf eine Liste mit Anker-Links. Klicken Sie auf einen Anker, um zu diesem Abschnitt zu springen. Die URL aktualisiert sich beim Scrollen, sodass der Link zu einem bestimmten Abschnitt kopiert oder als Lesezeichen gespeichert werden kann.
+| Firmenname, Adresse und rechtliche Kennungen | Organisation & Zugriff → Unternehmensinformationen |
+| App-Farbe und Design | Organisation & Zugriff → Erscheinungsbild |
+| Benutzer, Unterorganisationen, Gruppen, Berechtigungen | Organisation & Zugriff → Benutzer, Unterorganisationen, Gruppen und Berechtigungen |
+| Dokumenttypen, Felder, Skripte, Modelltraining | Dokumentverarbeitung → Dokumenttypen |
+| E-Dokumente (EDI) | Dokumentverarbeitung → E-Dokumente |
+| OCR-Einstellungen, Entscheidungsbäume | Dokumentverarbeitung → OCR-Einstellungen, Entscheidungsbäume |
+| Wertelisten, Regelmanager | Dokumentverarbeitung → Stammdaten-Lookup → Werteliste, Regelverwaltung |
+| Export-Konfigurationen | Dokumentverarbeitung → Export |
+| API-Schlüssel, Single Sign-On | System & Administration → Integration und SSO |
+| Integrationen von Drittanbietern (ERP), Watchdog | System & Administration → Integrationen von Drittanbietern, Watchdog |
+| Zugriffs-Audit und Ereignisprotokoll | System & Administration → Activity & Audit |
+| Lieferantenportal | Lieferanteneinstellungen |
 
 ## Dokumentation während der Arbeit — Hilfe-Symbole
 
-Auf den meisten Einstellungsseiten, Dialogen und Werkzeug-Bildschirmen sehen Sie jetzt ein kleines **?**-Symbol im Kopfbereich.
+Auf vielen Einstellungsseiten, Dialogen und Werkzeug-Bildschirmen sehen Sie ein kleines **?**-Symbol im Kopfbereich.
 
 <figure><img src="../../.gitbook/assets/ui-redesign-help-icon-de.png" alt="Hilfe-Symbol im Seitenkopf"><figcaption><p>Das Hilfe-Symbol öffnet die passende Dokumentationsseite in einem neuen Tab.</p></figcaption></figure>
 
 Ein Klick öffnet die passende Seite auf `docs.docbits.com` in einem neuen Tab — ohne die Dokumentation nach der richtigen Seite durchsuchen zu müssen. Das Symbol berücksichtigt Ihre Oberflächensprache und öffnet die übersetzte Dokumentationsseite, sofern eine existiert; andernfalls weicht es auf Englisch aus.
-
-## Anmelden
-
-Der Anmeldebildschirm, das Zurücksetzen des Passworts und die SSO-Einstiege (Microsoft 365, Google, Infor OS) verwenden dasselbe Layout wie der Rest von DocBits. Fehler erscheinen direkt unter dem Feld, das sie ausgelöst hat; das Zurücksetzen des Passworts und der Hilfe-Link stehen unten im Formular. Der Ablauf ist unverändert — nur das Aussehen wurde aktualisiert.
 
 ## Wenn etwas zu fehlen scheint
 

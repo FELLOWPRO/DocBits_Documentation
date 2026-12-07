@@ -6,13 +6,13 @@ Die Volltextsuche-Einstellungen legen fest, was DocBits indexiert und wie diese 
 
 ## Voraussetzungen
 
-Das **Fulltext Search module** muss unter **Settings → Module → Dashboards & Analytics → Full text search** aktiviert sein. Ist das Modul nicht aktiviert, bietet der Dialog drei Aktionen:
+Das **Fulltext Search module** muss unter **Settings → Document Processing → Module → Dashboards & Analytics → Full text search** aktiviert sein. Ist das Modul nicht aktiviert, bietet der Dialog drei Aktionen:
 
 * **Help (?)** — Öffnet die Volltextsuche-Dokumentation in einem neuen Tab, bevor Sie eine Einstellung ändern.
 * **Go to Modules** — Öffnet die Moduleinstellungen von Dashboards & Analytics, um die Konfiguration zu prüfen.
 * **Enable Now** — Öffnet den Abonnement-Dialog. Prüfen und bestätigen Sie diesen Dialog, bevor das Modul aktiviert wird; ein Klick auf diese Schaltfläche allein aktiviert es nicht.
 
-Die Einstellungsseite selbst wird verfügbar, sobald das Modul aktiv ist.
+Die Einstellungsseite selbst wird verfügbar, sobald das Modul aktiv ist. Sie finden sie unter **Settings → System & Administration** als **Volltextsuche Einstellungen** unterhalb von **System Licenses**.
 
 ## Aufbau der Seite
 
@@ -27,7 +27,7 @@ Der Reiter Documents umfasst alles rund um die Indexierung verarbeiteter Dokumen
 * **Reindex actions** — startet eine vollständige oder inkrementelle Neuindexierung. Während eine Neuindexierung läuft, sehen Sie den Live-Fortschritt (Dokumente pro Minute, voraussichtliche Restzeit), den aktuellen Stream-Status und den letzten Fehler (falls vorhanden).
 * **Sync diagnostics** — bei Bedarf abrufbare Diagnose für Fälle, in denen der Index nicht mit dem zugrunde liegenden Dokumentenspeicher übereinzustimmen scheint.
 
-<mark>Die Neuindexierung ist nicht destruktiv — die bestehende Suche funktioniert weiter, während der neue Index aufgebaut wird.</mark>
+Die Neuindexierung ist nicht destruktiv: Die bestehende Suche funktioniert weiter, während der neue Index aufgebaut wird.
 
 ### Reiter ERP
 

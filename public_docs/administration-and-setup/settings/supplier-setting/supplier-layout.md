@@ -4,6 +4,13 @@
 
 Lieferantenlayouts bestimmen Formulare für Lieferanten und interne Mitarbeiter. Sie verändern weder das gedruckte Rechnungsbild noch das Extraktionstraining. Sie benötigen Administratorrechte und abgestimmte Informationsanforderungen je Zielgruppe.
 
+Kurz gesagt: Mit dem Lieferantenlayout legen Sie fest, welche Felder ein Lieferant bei der Registrierung ausfüllt und welche Felder Ihre eigenen Mitarbeiter im Lieferantendatensatz sehen, und Sie markieren jedes Feld als **Pflichtfeld**, **schreibgeschützt** oder **verborgen**.
+
+Zwei Beispiele:
+
+* **Ein Feld verpflichtend machen.** Damit jeder neue Lieferant eine Steuernummer angibt, öffnen Sie das Feld unter **Lieferantenfelder**, schalten **Pflichtfeld** ein und platzieren es im Layout für **Lieferant-Benutzer**.
+* **Ein Feld intern halten.** Um einen Wert zu speichern, den nur Ihre Mitarbeiter sehen sollen, etwa eine interne Bemerkung, fügen Sie das Feld dem Layout **Lieferantenmanagement** hinzu und lassen es im Layout **Lieferant-Benutzer** weg oder markieren es dort als **verborgen**.
+
 ## Zielgruppe wählen
 
 1. Öffnen Sie **Einstellungen → Lieferanteneinstellungen → Lieferantenlayout**.

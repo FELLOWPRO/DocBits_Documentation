@@ -1,16 +1,10 @@
 # Admin-Privilegien
 
-Die Rolle eines Administrators ist entscheidend für die Verwaltung von IT-Systemen, Netzwerken und digitalen Plattformen in einer Organisation. Ein Administrator verfügt über erweiterte Berechtigungen und Verantwortlichkeiten, mit denen er verschiedene Bereiche der technischen Infrastruktur steuern und sicherstellen kann, dass diese effizient und sicher betrieben wird. Hier sind einige der wichtigsten Aufgaben eines Administrators:
-
-* **Benutzerverwaltung:** Administratoren verwalten Benutzerkonten, Zugriffsrechte und Berechtigungen. Sie erstellen neue Benutzerkonten, weisen ihnen die erforderlichen Berechtigungen zu und steuern die Zugriffskontrolle, damit nur autorisierte Benutzer auf bestimmte Ressourcen zugreifen können.
-* **Sicherheit:** Administratoren sind für die Sicherheit der IT-Systeme verantwortlich, um vor Datenverlust und unbefugtem Zugriff zu schützen.
-* **Fehlerbehebung und Support:** Der Administrator ist oft die erste Anlaufstelle bei technischen Problemen. Er unterstützt Benutzer bei der Fehlersuche und -behebung und sorgt dafür, dass das System reibungslos läuft.
-
-Neben diesen Aufgaben sind Administratoren auch dafür zuständig, sensible Einstellungen zu verwalten und sicherzustellen, dass die Systeme den Compliance-Anforderungen und den bewährten Verfahren der Informationssicherheit entsprechen. Dazu gehören die Verwaltung sensibler Daten, die Konfiguration von Zugriffskontrollen und Berechtigungen sowie die Überwachung und Analyse von Systemprotokollen, um potenzielle Sicherheitsrisiken zu erkennen und zu beheben.
+DocBits kennt zwei Administratorrollen, die je Benutzer auf der Seite [Benutzer](README.md) (**Einstellungen → Organisation & Zugriff → Benutzer**) festgelegt werden: **Admin** und **System Admin**. Diese Seite erklärt den Unterschied, damit Sie die richtige Rolle dem richtigen Konto geben.
 
 ## Administrator und Systemadministrator <a href="#admin-vs-system-admin" id="admin-vs-system-admin"></a>
 
-DocBits kennt zwei Administratorrollen: **Admin** und **System Admin**. Sie klingen ähnlich, erfüllen aber unterschiedliche Aufgaben. Hier die einfache Erklärung.
+Beide klingen ähnlich, erfüllen aber unterschiedliche Aufgaben.
 
 ### Admin – eine Person, die Ihre Organisation verwaltet
 
@@ -32,7 +26,7 @@ Ein System Admin ist in dreierlei Hinsicht besonders:
 
 * **Er ist immer zugleich ein Admin.** Mit der Auswahl von System Admin erhält dieses Konto automatisch auch vollständige Admin-Rechte.
 * **Es gibt nur einen pro Organisation.** Sobald ein System Admin existiert, können Sie keinen weiteren Benutzer als System Admin kennzeichnen.
-* **Er wird nur beim Anlegen des Benutzers festgelegt.** Sie entscheiden dies im Moment des Anlegens. Er **kann später weder ein- noch ausgeschaltet werden**.
+* **Er lässt sich beim Anlegen des Benutzers oder später festlegen.** Aktivieren Sie **System-Administrator** im Dialog **Benutzer hinzufügen** oder **Benutzer bearbeiten**. Hat die Organisation bereits einen System Admin, lehnt DocBits einen zweiten ab; deaktivieren Sie zuerst das Kontrollkästchen beim aktuellen System Admin. Den System-Admin-Status Ihres eigenen Kontos können Sie nicht ändern.
 
 > **Empfehlung:** Legen Sie für diesen Zweck ein eigenes Konto an – zum Beispiel `system@your-company.com` – und kennzeichnen Sie es als System Admin. So erscheint alles, was DocBits automatisch erledigt, in Ihren Protokollen und im Dokumentenverlauf eindeutig als **System Admin**, getrennt von Ihren realen Benutzern.
 
@@ -42,19 +36,13 @@ Ein System Admin ist in dreierlei Hinsicht besonders:
 |---|---|---|
 | Voller Zugriff zur Verwaltung der Organisation | Ja | Ja |
 | Wie viele möglich sind | So viele wie nötig | Nur einer |
-| Nach dem Anlegen des Benutzers änderbar | Ja, jederzeit | Nein, nur beim Anlegen festgelegt |
+| Nach dem Anlegen des Benutzers änderbar | Ja, jederzeit | Ja, im Dialog „Benutzer bearbeiten“ (nicht für das eigene Konto) |
 | Für automatische Aktionen im Hintergrund genutzt | Nein | Ja |
 | Verfügt immer über Admin-Rechte | – | Ja |
 
-## Bewährte Sicherheitspraktiken
+## Empfehlungen
 
-Sicherheit ist ein wesentlicher Aspekt jeder Organisation, insbesondere wenn es um die Verwaltung von Benutzerkonten und Zugriffsrechten geht. Hier sind einige bewährte Verfahren, um ein sicheres Benutzerverwaltungsprotokoll aufrechtzuerhalten:
-
-* **Regelmäßige Passwortaktualisierungen:** Ermutigen Sie Benutzer, ihre Passwörter regelmäßig zu aktualisieren, um ihre Konten zu schützen. Legen Sie Richtlinien zur Passwortkomplexität fest und verlangen Sie die Verwendung sicherer Passwörter, die eine Kombination aus Buchstaben, Zahlen und Sonderzeichen enthalten.
-* **Administratoraktionen überwachen:** Richten Sie Mechanismen ein, um Administratoraktivitäten zu überwachen und verdächtige oder ungewöhnliche Aktivitäten zu erkennen. Protokollieren Sie alle Administratoraktionen, einschließlich des Zugriffs auf sensible Daten oder Einstellungen, um Nachvollziehbarkeit zu gewährleisten und mögliche Sicherheitsverletzungen zu erkennen.
-* **Anzahl der Administratoren begrenzen:** Halten Sie die Anzahl der Administratoren möglichst gering und gewähren Sie Administratorrechte nur denjenigen, die sie wirklich benötigen. Indem Sie die Zahl der Administratoren begrenzen, minimieren Sie das Risiko von Sicherheitsverletzungen und erleichtern die Verwaltung und Überwachung von Benutzerkonten.
-* **Zwei-Faktor-Authentifizierung (2FA):** Implementieren Sie eine Zwei-Faktor-Authentifizierung für Administratorkonten, um die Sicherheit zusätzlich zu erhöhen. Dadurch wird ein zusätzlicher Sicherheitsschritt eingeführt, der sicherstellt, dass selbst bei Kompromittierung eines Kennworts ein Angreifer keinen unbefugten Zugriff auf das Konto erhält.
-* **Regelmäßige Sicherheitsüberprüfungen:** Führen Sie regelmäßige Sicherheitsüberprüfungen und Audits durch, um potenzielle Sicherheitslücken oder Schwachstellen zu identifizieren und zu beheben. Überprüfen Sie die Zugriffsrechte und Berechtigungen von Benutzerkonten, um sicherzustellen, dass sie den aktuellen Anforderungen und Best Practices entsprechen.
-* **Schulung und Sensibilisierung:** Schulen Sie Mitarbeiter und Administratoren regelmäßig zu bewährten Sicherheitspraktiken und zum Bewusstsein für Phishing-Angriffe und andere Cyberbedrohungen. Machen Sie ihnen die Bedeutung von Sicherheit bewusst und ermutigen Sie sie, verdächtige Aktivitäten zu melden.
-
-Durch die Umsetzung dieser bewährten Verfahren können Organisationen die Sicherheit ihres Benutzerverwaltungsprotokolls verbessern und das Risiko von Sicherheitsverletzungen und Datenverlust minimieren. Es ist wichtig, Sicherheit als fortlaufenden Prozess zu betrachten und regelmäßige Aktualisierungen und Anpassungen vorzunehmen, um mit den sich ständig ändernden Bedrohungen und Sicherheitsanforderungen Schritt zu halten.
+* **Halten Sie die Zahl der Admins klein.** Vergeben Sie Admin-Rechte nur an Personen, die die Organisation tatsächlich verwalten. Admins können alle Einstellungen öffnen, daher ist jeder zusätzliche Admin ein zusätzliches Risiko. Prüfen Sie die Spalte **Administrator** auf der Seite „Benutzer“ von Zeit zu Zeit.
+* **Schützen Sie Admin-Konten mit einem zweiten Faktor.** Verwenden Sie die [Zwei-Faktor-Authentifizierung](../../company-information/two-factor-authentication.md), damit ein gestohlenes Passwort allein nicht genügt.
+* **Verwenden Sie ein eigenes System-Admin-Konto** (zum Beispiel `system@your-company.com`) und nutzen Sie es nicht für die tägliche Arbeit.
+* **Prüfen Sie, was Admins getan haben.** Das [Access Audit](../../../log-settings/access-audit.md) protokolliert Aktionen zum Erstellen, Ändern und Löschen in Ihrer Organisation; der Reiter **Sign-ins** unter [Activity & Audit](login-analytics.md) zeigt, wann sich Personen angemeldet haben und welche Versuche fehlgeschlagen sind.

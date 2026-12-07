@@ -1,72 +1,57 @@
-# Fehlerbehebung bei Zugriffssteuerung und Berechtigungsproblemen
+# Fehlerbehebung bei Zugriffskontrolle und Berechtigungen
 
-Wenn Benutzer unerwartete Zugriffsbeschränkungen erleben - wie fehlende Dokumente, Unfähigkeit, Felder zu bearbeiten oder verweigerte Aktionen -, verwenden Sie die folgende Checkliste, um das Problem basierend darauf zu identifizieren und zu lösen, wie Berechtigungen in DocBits konfiguriert sind.
+Verwenden Sie diese Seite, wenn Benutzer unerwartete Einschränkungen melden, etwa fehlende Dokumente, nicht bearbeitbare Felder oder verweigerte Aktionen. Gehen Sie zuerst die Kurztabelle durch, dann die Checkliste.
 
-### 1. Überprüfen Sie, ob die Zugriffssteuerung aktiviert ist
+## Kurztabelle
 
-Zugriffssteuerungseinstellungen gelten nur, wenn die Funktion **aktiviert** ist.
+| Was der Benutzer meldet | Zuerst prüfen |
+|---|---|
+| „Ich sehe keine Dokumente eines Typs“ | Der Dokumenttyp ist für eine der Gruppen des Benutzers **Enabled**, und **Liste** und **View** stehen nicht auf **No Access** (Schritt 3) |
+| „Ich sehe einige Dokumente, andere nicht“ | Der Bereich **Owner** oder **Assignee** bei **Liste**/**View** und ob das Dokument dem Benutzer zugewiesen ist (Schritt 5) |
+| „Ich kann ein Feld nicht bearbeiten“ | Die Feldstufe ist **Read Only** oder **Kein Zugriff** (Schritt 4) |
+| „Ich kann nicht genehmigen“ | **First/Second Approval** ist gesetzt, und **Edit** und **View** sind ebenfalls vergeben ([Zugriffskontrolle](access-control.md#genehmigung-erfordert-auch-bearbeiten)) |
+| „Bei niemandem ist etwas eingeschränkt“ | Der Schalter Gruppen & Berechtigungen ist ausgeschaltet, oder der Benutzer ist Administrator (Schritt 1) |
 
-* Navigieren Sie zu: `Einstellungen` > `Dokumentenverarbeitung` > `Modul`.
-* Stellen Sie sicher, dass der **Access Control**-Schalter **aktiviert** ist.
-* Wenn deaktiviert, haben in der Regel alle Benutzer uneingeschränkten Zugriff, unabhängig von Gruppen- oder Feldberechtigungen.
+## 1. Prüfen, ob Gruppen & Berechtigungen eingeschaltet ist
 
-### 2. Überprüfen Sie Gruppenzuweisungen
+Die Zugriffskontrolle wird nur angewendet, solange das Gruppensystem eingeschaltet ist.
 
-Stellen Sie sicher, dass der Benutzer korrekt den entsprechenden Gruppen zugeordnet ist:
+* Öffnen Sie **Einstellungen → Organisation & Zugriff → Gruppen und Berechtigungen**.
+* Stellen Sie sicher, dass der Schalter **Aktivieren/Deaktivieren von Gruppen und Berechtigungen** oben eingeschaltet ist.
+* Ist er ausgeschaltet, werden Gruppenberechtigungen nicht angewendet. Denken Sie außerdem daran, dass **Organisationsadministratoren die Zugriffskontrolle immer umgehen**; testen Sie daher mit einem Benutzer ohne Administratorrechte.
 
-* Navigieren Sie zu: `Einstellungen` > `Organisation & Zugang` > `Gruppen und Berechtigungen`.
-* Wählen Sie **Groups and Permissions** aus.
-* Bestätigen Sie, dass der Benutzer unter der erwarteten Gruppe aufgeführt ist.
-* Wenn die Gruppe spezifische Zugriffssteuerung verwendet, blockiert eine fehlende Gruppenzuweisung den Zugriff auf Dokumente und Aktionen.
+## 2. Gruppenzuordnungen prüfen
 
-### 3. Überprüfen Sie Gruppenzugriffsberechtigungen
+* Wählen Sie unter **Einstellungen → Organisation & Zugriff → Gruppen und Berechtigungen** die Gruppe im Navigator aus.
+* Bestätigen Sie, dass der Benutzer Mitglied der erwarteten Gruppe ist.
+* Ein Benutzer, der keiner Gruppe angehört, ist auf die von ihm hochgeladenen oder ihm zugewiesenen Dokumente beschränkt. Gehört der Benutzer mehreren Gruppen an, gilt je Aktion die höchste Berechtigung.
 
-Der Zugriff wird pro Dokumententyp und pro Aktion gewährt:
+## 3. Zugriffsberechtigungen der Gruppe prüfen
 
-* Überprüfen Sie im **Access Control**-Bildschirm für die Gruppe den Dokumententyp (z. B. Rechnung, Bestellung).
-* Validieren Sie Berechtigungen wie:
-  * **Auflisten**, **View**, **Edit**, **Delete**, **Mass Update**
-  * **Genehmigungsstufen** (1., 2.), **Dokument entsperren**
-* Stellen Sie sicher, dass die Zugriffsebene nicht auf **Besitzer** oder **Admin** beschränkt ist, es sei denn, dies ist angemessen.
+Der Zugriff wird je Dokumenttyp und je Aktion gewährt.
 
-### 4. Bestätigen Sie Feldberechtigungen
+* Öffnen Sie das Menü **⋮** der Gruppe und wählen Sie **Zugriffskontrolle verwalten**.
+* Prüfen Sie den Dokumenttyp (zum Beispiel Invoice oder Purchase Order): Steht sein Kennzeichen in der Spalte **Zugriff** auf **ENABLED**? Neue Dokumenttypen starten als **Disabled** mit **No Access**.
+* Prüfen Sie die Aktionen **Liste**, **View**, **Edit**, **Delete**, **Mass Update**, **First Approval** und **Second Approval**.
+* Prüfen Sie den Bereich jeder Aktion: **No Access**, **Everyone**, **Owner**, **Assignee** oder **Owner & Assignee**. Ein Bereich **Owner** oder **Assignee** wirkt nur bei Dokumenten, die der Benutzer hochgeladen hat oder die ihm zugewiesen sind.
 
-Der Zugriff kann auch auf Felderebene eingeschränkt sein, was das Bearbeiten oder die Sichtbarkeit blockieren kann:
+## 4. Feldberechtigungen bestätigen
 
-* Navigieren Sie in der Zugriffskontiguration der Gruppe zum Dokumententyp und überprüfen Sie die Einstellungen auf Felderebene.
-* Bestätigen Sie, ob Felder auf Folgendes eingestellt sind:
-  * **Lesen/Schreiben**, **Read Only**, **Besitzer Schreiben**, **Keine**
-* Passen Sie bei Bedarf basierend auf der Benutzerrolle an.
+* Klicken Sie in der Zugriffskontrolle der Gruppe auf die Zeile des Dokumenttyps und öffnen Sie das Panel **Feldberechtigungen**.
+* Prüfen Sie, ob das Feld auf **Lesen/Schreiben**, **Read Only**, **Genehmigung** oder **Kein Zugriff** steht. Passen Sie es an die Rolle des Benutzers an.
 
-### 5. Überprüfen Sie die Einstellung "Nur zugewiesene Dokumente"
+## 5. Dokumentzuweisungen prüfen
 
-Diese globale Einstellung beschränkt die Dokumentsichtbarkeit:
+Ist eine Aktion auf **Owner**, **Assignee** oder **Owner & Assignee** gesetzt, sehen oder bearbeiten Benutzer nur Dokumente, die sie hochgeladen haben oder die ihnen oder einer ihrer Gruppen zugewiesen sind. Öffnen Sie das Dokument als Administrator und prüfen oder ändern Sie die Zuweisung in der Dokumentdetailansicht. Siehe [Berechtigungen aktivieren](activating-permissions.md).
 
-* Navigieren Sie zu: `Einstellungen` > `Organisation & Zugang` > `Gruppen und Berechtigungen`.
-* Wenn **Nur zugewiesene Dokumente** aktiviert ist, können Benutzer nur Dokumente sehen, die ihnen oder ihrer Gruppe explizit zugewiesen sind.
-* Wenn Benutzer erwartete Dokumente nicht sehen können:
-  * Überprüfen Sie die Dokumentenzuweisungen.
-  * Deaktivieren Sie die Einstellung vorübergehend, um zu testen, ob sie die Ursache ist.
+## 6. Mit einem bekannten funktionierenden Benutzer vergleichen
 
-### 6. Testen mit einem bekannten funktionierenden Benutzer oder einer Gruppe
+Melden Sie sich als Benutzer einer Gruppe mit bestätigtem Zugriff an und vergleichen Sie, welche Dokumente und Aktionen verfügbar sind. So sehen Sie, ob das Problem an einem Benutzer, einer Gruppe oder der ganzen Organisation liegt.
 
-Um das Problem zu isolieren:
+## 7. Berechtigungen vorsichtig ändern
 
-* Melden Sie sich mit einem Benutzer aus einer Gruppe an, der Zugriff bestätigt hat.
-* Vergleichen Sie die Dokumentsichtbarkeit und verfügbaren Aktionen.
-* Dies hilft festzustellen, ob das Problem benutzerspezifisch, gruppenspezifisch oder systemweit ist.
+Wurden Berechtigungen kürzlich geändert oder Benutzer zwischen Gruppen verschoben, prüfen Sie, ob die Einstellungen der Zugriffskontrolle noch zur neuen Gruppenstruktur passen.
 
-### 7. Überprüfen Sie Dokumentenzuweisungen erneut
-
-Wenn "Nur zugewiesene Dokumente" aktiviert ist, stellen Sie sicher:
-
-* Das Dokument ist dem Benutzer oder einer ihrer Gruppen **zugewiesen**.
-* Verwenden Sie die Zuweisungssteuerelemente in der Dokumentendetailansicht, um Zuweisungen zu erstellen oder zu überprüfen.
-
-### 8. Berechtigungen zurücksetzen oder neu konfigurieren
-
-Wenn Berechtigungen kürzlich geändert wurden oder Benutzer zwischen Gruppen verschoben wurden:
-
-* Bestätigen Sie erneut, dass die Zugriffssteuerungseinstellungen die neuen Gruppenkonfigurationen widerspiegeln.
-* Passen Sie Feld- und Dokumentenberechtigungen bei Bedarf an.
-* Wenn Sie unsicher sind, erstellen Sie eine Testgruppe mit umfangreichen Berechtigungen und testen Sie das Zugriffsverhalten, bevor Sie Änderungen an Live-Gruppen vornehmen.
+{% hint style="warning" %}
+Experimentieren Sie nicht mit weitreichenden Berechtigungen an einer produktiven Gruppe. Legen Sie eine Testgruppe und einen Testbenutzer an, um Änderungen auszuprobieren, oder verwenden Sie eine Testorganisation, denn eine Gruppe mit weitreichenden Berechtigungen gibt ihren Mitgliedern Zugriff auf echte Dokumente.
+{% endhint %}

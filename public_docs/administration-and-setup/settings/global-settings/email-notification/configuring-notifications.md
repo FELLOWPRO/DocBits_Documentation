@@ -1,49 +1,41 @@
-# Benachrichtigungen konfigurieren
+# E-Mail-Benachrichtigungen konfigurieren
 
-#### Um zu den E-Mail-Benachrichtigungseinstellungen zu gelangen, führen Sie folgende Schritte aus:
-
-* Navigieren Sie zum Bereich Globale Einstellungen in Ihrem Benutzerkonto oder Administrationsbereich.
-* Suchen Sie nach der Option für E-Mail-Benachrichtigungen.
-* Klicken Sie auf die entsprechende Option, um die E-Mail-Benachrichtigungseinstellungen zu öffnen.
-
-Innerhalb dieser Einstellungen können Sie dann die gewünschten Konfigurationen vornehmen, um sicherzustellen, dass Sie Benachrichtigungen nach Ihren Präferenzen erhalten. Denken Sie daran, die Einstellungen basierend auf Ihren Bedürfnissen anzupassen und sicherzustellen, dass sie den Datenschutzrichtlinien und Sicherheitsstandards Ihrer Organisation entsprechen.
+E-Mail-Benachrichtigungen können Empfänger informieren, wenn ein Dokument einen ausgewählten Status erreicht. Bevor Sie eine Benachrichtigung anlegen, stellen Sie sicher, dass für den gewünschten Dokumenttyp eine [E-Mail-Vorlage](../e-mail-templates.md) existiert.
 
 {% embed url="https://youtu.be/R5IrCpiP__4" %}
 {% endembed %}
 
-**Neue Benachrichtigung erstellen:**
+## Die Benachrichtigungsliste öffnen
 
-* Klicken Sie auf die Schaltfläche, um eine neue Benachrichtigung hinzuzufügen oder zu erstellen.
+Wählen Sie in den **Einstellungen** **Kommunikation & Benachrichtigungen → E-Mail-Benachrichtigung**. Die Liste zeigt vorhandene Regeln mit Dokumenttyp, Status, Priorität, Verzögerung, Empfänger und letzter Änderung. Mit **Neu** legen Sie eine Regel an.
 
-#### Hauptmerkmale und Optionen
+## Eine Regel einrichten
 
-1. **Konfiguration der E-Mail-Benachrichtigung**:
+Der Dialog **Neu** enthält die folgenden Bedienelemente:
 
-* **Name**: Geben Sie hier den Namen ein.
-* Die Kennung für die Benachrichtigung, die Benutzern hilft, den Zweck der Benachrichtigungseinstellung zu erkennen.
+| Bedienelement | Was Sie eingeben |
+| --- | --- |
+| **Name** | Ein Name, den Sie in der Benachrichtigungsliste wiedererkennen. Verwenden Sie Buchstaben, Ziffern und Leerzeichen. |
+| **Dokumenttyp** | Der Dokumenttyp, für den die Regel gilt. Wählen Sie ihn vor der Vorlage aus. |
+| **E-Mail-Vorlage auswählen** | Eine Vorlage für den gewählten Dokumenttyp. Die Auswahl steht erst zur Verfügung, wenn passende Vorlagen geladen sind. |
+| **Status** | Der Dokumentstatus, der die Benachrichtigung auslöst. |
+| **Priorität** | **Niedrig**, **Mittel** oder **Hoch**. Der Wert wird mit der Regel gespeichert und in der Spalte **Priorität** der Benachrichtigungsliste angezeigt, damit Sie dringende von routinemäßigen Regeln unterscheiden können. |
+| **Zeiteinheit** und **Verzögerung** | Wie lange vor dem Senden gewartet wird. Die Zeiteinheit ist Minuten, Stunden oder Tage. Die E-Mail wird nur gesendet, wenn der Dokumentstatus nach der Verzögerung noch unverändert ist. Bei Minuten muss die Verzögerung mindestens fünf betragen; geben Sie eine ganze Zahl ein. |
+| **Nicht wiederholen / Wiederholen** | Schalten Sie **Wiederholen** ein, wenn die Benachrichtigung erneut gesendet werden soll, solange die Bedingung gilt, zum Beispiel als Erinnerung an ein Dokument, das im Status bleibt. |
+| **E-Mail an zugewiesenen Benutzer/Gruppe senden** | Senden an den zugewiesenen Empfänger des Dokuments statt an eine feste Adresse. Dadurch wird **E-Mail-Adresse** ausgeblendet. |
+| **E-Mail-Adresse** | Geben Sie eine gültige Adresse ein, wenn die Option für den zugewiesenen Empfänger ausgeschaltet ist. |
+| **Benachrichtigung bei Neuzuweisung erneut senden** | Erneut senden, wenn das Dokument einer anderen Person zugewiesen wird, damit auch der neue Bearbeiter informiert wird. |
 
-* **Belegtyp**: Wählen Sie den Belegtyp aus, für den Sie eine Benachrichtigung erhalten möchten. Dies könnte das Hinzufügen eines neuen Dokuments, das Löschen eines Dokuments, das Aktualisieren eines Dokuments oder andere relevante Ereignisse sein.
-* Verknüpft die Benachrichtigung mit einem bestimmten Belegtyp, was gezielte Warnungen basierend auf dem Verarbeitungszyklus des Dokuments ermöglicht.
+<figure><img src="../../../../.gitbook/assets/s150-image-41-1-de.png" alt="Deutscher Dialog für eine E-Mail-Benachrichtigung."><figcaption><p>Wählen Sie einen Dokumenttyp und seine E-Mail-Vorlage und legen Sie dann Auslöser und Empfänger fest.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/s150-image-41-1-de.png" alt="Deutscher Dialog für eine E-Mail-Benachrichtigung."><figcaption><p>Deutscher Dialog für eine E-Mail-Benachrichtigung.</p></figcaption></figure>
+Ist **E-Mail an zugewiesenen Benutzer/Gruppe senden** ausgewählt, verschwindet das Feld **E-Mail-Adresse**. Der Wiederholungsschalter wechselt seine Beschriftung von **Nicht wiederholen** zu **Wiederholen**.
 
-*   **E-Mail-Vorlage auswählen**: Wählen Sie eine vorkonfigurierte Vorlage aus dem Dropdown-Menü. Vorlagen können in den [E-Mail-Vorlagen-Einstellungen](../../../../advanced-functions-and-tools/sql-access/sql-access/email-template.md) erstellt oder geändert werden.
+Wählen Sie **Speichern**, um die Regel zur Liste hinzuzufügen, oder **Abbrechen**, um den Entwurf zu verwerfen. Bietet **E-Mail-Vorlage auswählen** keine Auswahl, legen Sie zuerst eine Vorlage für den gewählten Dokumenttyp an und kehren Sie dann zu diesem Dialog zurück.
 
+## Tipps für gute Benachrichtigungsregeln
 
-* **Status**: Geben Sie den Status oder die Bedingung an, die eine Benachrichtigung auslösen soll, wenn sie sich ändert. Dies könnte ein bestimmter Workflow-Status, ein Genehmigungsstatus, ein Fehlerstatus oder ein anderer relevanter Status sein.
-
-* **Priorität**: Wählen Sie die entsprechende Priorität aus. Dies könnte beispielsweise "Niedrig", "Mittel" oder "Hoch" sein.
-* Legt die Dringlichkeitsstufe der Benachrichtigung fest, was die E-Mail-Warnung im Posteingang des Empfängers priorisieren kann.
-
-* **Verzögerung**: Geben Sie die gewünschte Zeitdauer ein, um die Verzögerungszeit vor dem Senden der Benachrichtigung festzulegen. Dies könnte in Minuten, Stunden oder Tagen erfolgen, abhängig von Ihren Systemeinstellungen.
-* Durch das Konfigurieren einer Verzögerungszeit vor dem Senden der Benachrichtigung haben Benutzer genügend Zeit für eventuelle Stornierungen oder Korrekturen, bevor die Warnung ausgegeben wird. Dies kann helfen, Fehler zu vermeiden und die Benutzererfahrung zu verbessern.
-
-* **Wiederholungsoption:** Sie können auch eine Einstellung aktivieren, um **die Benachrichtigung in regelmäßigen Abständen zu wiederholen**, bis sich der Dokumentstatus ändert. Dies stellt sicher, dass wichtige Benachrichtigungen nicht übersehen werden und sichtbar bleiben, bis die erforderliche Aktion ergriffen wurde.
-
-* **E-Mail-Adresse**: Geben Sie die E-Mail-Adressen der Empfänger ein, an die die Benachrichtigung gesendet werden soll. Benutzer können mehrere E-Mail-Adressen eingeben, um mehrere Empfänger anzugeben. Dies könnte bedeuten, dass Benachrichtigungen an bestimmte E-Mail-Adressen basierend auf den Eigenschaften des betreffenden Dokuments oder der Rolle des Benutzers gesendet werden.
-
-**Umsetzbare Erkenntnisse**:
-
-* **E-Mail an zugewiesenen Benutzer/Gruppe senden**: Eine optionale Einstellung, die, wenn aktiviert, automatisch Benachrichtigungen an den Benutzer sendet, der dem Dokument zugewiesen ist, um sicherzustellen, dass die verantwortliche Partei immer informiert ist.
-
-* **Speichern:** Klicken Sie nach Eingabe aller erforderlichen Informationen auf die Schaltfläche "Speichern", um die Benachrichtigungseinstellungen zu speichern.
+* **Wählen Sie Auslöser sorgfältig.** Legen Sie Regeln nur für Status an, bei denen jemand handeln muss, damit Empfänger nicht mit E-Mails überflutet werden.
+* **Setzen Sie Verzögerung und Wiederholung sparsam ein.** Eine kurze Verzögerung zusammen mit **Wiederholen** kann viele E-Mails für dasselbe Dokument auslösen. Beginnen Sie mit einer längeren Verzögerung und verkürzen Sie sie bei Bedarf.
+* **Bevorzugen Sie den zugewiesenen Benutzer oder die zugewiesene Gruppe** gegenüber einer festen E-Mail-Adresse, damit Zuständigkeitswechsel keine Änderung der Regel erfordern.
+* **Halten Sie feste Adressen aktuell**, wenn Sie **E-Mail-Adresse** verwenden, zum Beispiel nach Personalwechseln.
+* **Testen Sie jede neue Regel** mit einem Testdokument im gewählten Status und prüfen Sie das Ergebnis in den [Logs der Regel](managing-notifications.md).

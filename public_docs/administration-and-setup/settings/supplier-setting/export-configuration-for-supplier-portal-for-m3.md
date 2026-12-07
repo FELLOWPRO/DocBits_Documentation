@@ -4,46 +4,50 @@
 
 ## Übersicht
 
-Die Exportkonfigurationsdatei ist ein zentraler Bestandteil des Lieferantenportals. Sie definiert, wie Daten zwischen dem Lieferantenportal und dem ERP-System zugeordnet werden. Diese Konfiguration stellt sicher, dass Daten korrekt zwischen den Systemen übertragen und synchronisiert werden, und ermöglicht so einen reibungslosen und effizienten Betrieb.
+Wenn sich ein Lieferant im Lieferantenportal registriert oder seine Daten ändert, kann DocBits den Lieferanten in Ihrem ERP-System anlegen oder aktualisieren. Die **Exportkonfiguration** legt fest, wie das geschieht: welches ERP-Programm aufgerufen wird, welches Portalfeld in welches ERP-Feld geschrieben wird und welche festen oder berechneten Werte ergänzt werden. Die Konfiguration ist eine JSON-Datei und wird daher meist von einem Integrationsberater oder einem DocBits-Administrator vorbereitet, der sowohl die Portalfelder als auch die ERP-Felder kennt. Die Beispiele auf dieser Seite verwenden die Schnittstellen von Infor ERP (Programm `CRS620MI`).
+
+Öffnen Sie sie unter **Einstellungen → Lieferanteneinstellungen → Exportkonfiguration**. Die Seite steht Administratoren zur Verfügung.
+
+## Die Konfiguration hochladen oder ändern
+
+1. Öffnen Sie **Exportkonfiguration**.
+2. Im linken Bereich haben die Abschnitte **ION-Mapping File**, **IDM Mapping File** und **Supplier Details Mapping** jeweils ein Feld **URL**. Bei den ersten beiden können Sie außerdem eine Mapping-Datei hochladen. Wurde zuvor eine Datei hochgeladen, können Sie sie mit der Schaltfläche **Download** abrufen.
+3. Die JSON-Konfiguration selbst steht im Editor rechts. Bearbeiten Sie sie dort oder ersetzen Sie sie durch die Standardvorlage.
+4. Wählen Sie **Save**, um die Konfiguration zu übernehmen.
+
+Weitere Schaltflächen im Editor:
+
+* **Use Default Template** ersetzt den aktuellen Inhalt durch die von DocBits bereitgestellte Standardvorlage. Verwenden Sie sie bewusst, da Ihre eigenen Änderungen im Editor ersetzt werden.
+* **Format** formatiert das JSON, damit es leichter lesbar ist.
+
+{% hint style="warning" %}
+Die Konfiguration steuert, was in Ihr ERP-System geschrieben wird. Testen Sie Änderungen zuerst mit einem Testlieferanten in einer Nicht-Produktionsumgebung und bewahren Sie eine Kopie der funktionierenden Konfiguration auf, bevor Sie sie ändern.
+{% endhint %}
 
 ## Struktur der Konfigurationsdatei
 
-Die Exportkonfigurationsdatei ist als JSON-Objekt aufgebaut, das mehrere Zuordnungen enthält. Jede Zuordnung gehört zu einem bestimmten Programm im ERP-System und definiert die auszuführenden Aktionen, die zuzuordnenden Felder und die anzuwendenden Bedingungen.
+Die Datei ist eine JSON-Liste. Jeder Eintrag ist eine Zuordnung für ein ERP-Programm und legt die auszuführenden Aktionen, die zuzuordnenden Felder und etwaige Bedingungen fest.
 
-## Wichtige Komponenten
+| Schlüssel | Bedeutung | Beispiel |
+| --- | --- | --- |
+| `program` | Das ERP-Programm, auf das sich die Zuordnung bezieht. | `"program": "CRS620MI"` |
+| `actions` | Die ERP-Aktionen zum Anlegen und zum Aktualisieren eines Datensatzes. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | Die Liste der Feldzuordnungen. | Siehe unten. |
+| `loop_on` | Wiederholt die Zuordnung für jedes Element einer Liste in den Portaldaten, zum Beispiel jede Adresse oder jede Kontaktreferenz. | `"loop_on": "address_details"` |
 
-### 1. Program
+### Einträge der Feldzuordnung
 
-* **Definition**: Gibt das ERP-Programm an, auf das sich die Zuordnung bezieht.
-* **Beispiel**: `"program": "CRS620MI"`
+| Schlüssel | Bedeutung |
+| --- | --- |
+| `erp_field_name` | Der Feldname im ERP-System. |
+| `value_field_name` | Der entsprechende Feldname im Lieferantenportal. |
+| `main_value_field` | Ein Feld des Haupt-Lieferantendatensatzes, innerhalb einer Schleife verwendet. |
+| `value` | Ein fester Wert, der verwendet wird, wenn es kein Portalfeld gibt. |
+| `if_conditions` | Optionale Bedingungen, die den Wert abhängig von einem Portalfeld ändern. |
+| `value_field_calculated` | Ein zur Laufzeit berechneter Wert, zum Beispiel `now()` für das aktuelle Datum. |
+| `mapping_field_name` und `mapping_list` | Übersetzen einen Portalwert mithilfe einer Liste in einen ERP-Wert. |
 
-### 2. Actions
-
-* **Definition**: Definiert die Aktionen, die ausgeführt werden können, etwa das Hinzufügen oder Aktualisieren von Datensätzen.
-*   **Beispiel**:
-
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
-
-### 3. Mapping
-
-• Definition: Gibt die Zuordnung zwischen Feldern im ERP-System und Feldern im Lieferantenportal an.
-
-• Komponenten:
-
-• erp\_field\_name: Der Feldname im ERP-System.
-
-• value\_field\_name: Der entsprechende Feldname im Lieferantenportal.
-
-• value: Ein statischer Wert, der verwendet wird, wenn im Lieferantenportal kein entsprechendes Feld vorhanden ist.
-
-• if\_conditions: Optionale Bedingungen, die den Wert anhand bestimmter Kriterien festlegen.
-
-• Beispiel:
+Beispiele:
 
 ```json
 {
@@ -52,19 +56,7 @@ Die Exportkonfigurationsdatei ist als JSON-Objekt aufgebaut, das mehrere Zuordnu
 }
 ```
 
-### 4. Bedingte Logik (if\_conditions)
-
-• Definition: Gibt Bedingungen an, die erfüllt sein müssen, damit ein bestimmter Wert verwendet wird.
-
-• Komponenten:
-
-• field\_name: Der Feldname im Lieferantenportal, der ausgewertet wird.
-
-• field\_value: Der Wert, der die Bedingung auslöst.
-
-• then\_value: Der Wert, der verwendet wird, wenn die Bedingung erfüllt ist.
-
-• Beispiel:
+Ein fester Wert, der sich abhängig von der Lieferantengruppe ändert (`SUTY` ist `0`, aber `5` für die Gruppe `FRT`):
 
 ```json
 {
@@ -78,21 +70,7 @@ Die Exportkonfigurationsdatei ist als JSON-Objekt aufgebaut, das mehrere Zuordnu
 }
 ```
 
-### 5. Schleifen (loop\_on)
-
-• Definition: Definiert die Abschnitte, in denen die Konfiguration eine Liste von Elementen durchlaufen soll, z. B. Adress- oder Referenzdetails.
-
-• Beispiel:
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Berechnete Felder (value\_field\_calculated)
-
-• Definition: Gibt Felder an, die zur Laufzeit berechnet werden sollen, z. B. die Ermittlung des aktuellen Datums.
-
-• Beispiel:
+Ein berechneter Wert:
 
 ```json
 {
@@ -101,17 +79,7 @@ Die Exportkonfigurationsdatei ist als JSON-Objekt aufgebaut, das mehrere Zuordnu
 }
 ```
 
-### 7. Feldzuordnungen mit Listen (mapping\_field\_name und mapping\_list)
-
-• Definition: Ordnet bestimmte Werte aus dem Lieferantenportal anhand einer vordefinierten Liste den entsprechenden Werten im ERP-System zu.
-
-• Komponenten:
-
-• mapping\_field\_name: Das Feld, das die Zuordnung bestimmt.
-
-• mapping\_list: Ein Wörterbuch, das Werte aus dem Lieferantenportal in Werte des ERP-Systems übersetzt.
-
-• Beispiel:
+Ein Wert, der über eine Liste übersetzt wird:
 
 ```json
 {
@@ -128,97 +96,15 @@ Die Exportkonfigurationsdatei ist als JSON-Objekt aufgebaut, das mehrere Zuordnu
 }
 ```
 
-## Aufschlüsselung der Beispielkonfiguration
+## Was das vollständige Beispiel unten bewirkt
 
-### Lieferant anlegen und aktualisieren (CRS620MI)
+| Zuordnung | ERP-Aktionen | Verwendete Portaldaten |
+| --- | --- | --- |
+| Lieferant | `AddSupplier`, `UpdSupplier` | Lieferantennummer (`SUNO`), Name (`SUNM`), Land (`CSCD`), Steuer-ID (`TINO`) sowie feste und bedingte Werte. |
+| Adressen (`loop_on: address_details`) | `AddAddress` für Anlegen und Aktualisieren | Lieferantennummer, Adresse (`ADR1`), Ort (`TOWN`), Postleitzahl (`PONO`); das Startdatum wird mit `now()` berechnet. |
+| Referenzen (`loop_on: reference_details`) | `AddSupplierRef` für Anlegen und Aktualisieren | Lieferantennummer, Referenztyp, Name, Telefon und E-Mail; der Referenztyp wird über eine Liste übersetzt. |
 
-• Programm: CRS620MI
-
-• Aktionen:
-
-• Lieferant anlegen: AddSupplier
-
-• Lieferant aktualisieren: UpdSupplier
-
-• Zugeordnete Felder:
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• Weitere Felder enthalten statische Werte und bedingte Zuordnungen.
-
-### Adressdetails (CRS620MI)
-
-• Schleife über: _**address\_details**_
-
-• Aktionen:
-
-• Adresse anlegen: AddAddress
-
-• Adresse aktualisieren: AddAddress
-
-• Zugeordnete Felder:
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• Weitere Felder enthalten berechnete Felder wie now() für das aktuelle Datum.
-
-### Referenzdetails (CRS620MI)
-
-• Schleife über: _**reference\_details**_
-
-• Aktionen:
-
-• Lieferantenreferenz anlegen: AddSupplierRef
-
-• Lieferantenreferenz aktualisieren: AddSupplierRef
-
-• Zugeordnete Felder:
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID wird über eine Liste zugeordnet, um Typen wie „PURCHASING“, „QA“ und „FINANCE“ zu übersetzen.
-
-## Die Exportkonfiguration verwenden
-
-### 1. Konfigurationsdatei hochladen
-
-#### 1. Zur Exportkonfiguration navigieren:
-
-• Rufen Sie im Hauptmenü den Bereich Exportkonfiguration auf.
-
-#### 2. Konfigurationsdatei hochladen:
-
-• Klicken Sie auf den Bereich ION-Mapping File oder IDM Mapping File, um die jeweilige Konfigurationsdatei hochzuladen.
-
-#### 3. Konfiguration speichern:
-
-• Klicken Sie nach dem Hochladen auf die Schaltfläche Save, um die Konfiguration zu übernehmen.
-
-### 2. Standardvorlagen verwenden
-
-• Klicken Sie auf die Schaltfläche Use Default Template, wenn Sie zur vom System bereitgestellten Standardvorlage zurückkehren möchten.
-
-### 3. JSON formatieren
-
-• Verwenden Sie die Schaltfläche Format, um den JSON-Code für eine bessere Lesbarkeit automatisch zu formatieren.
-
-## Fazit
-
-Diese Konfigurationsdatei ist entscheidend dafür, dass die Daten zwischen dem Lieferantenportal und dem ERP-System korrekt zugeordnet und synchronisiert werden. Wenn Administratoren die Struktur und die wichtigsten Komponenten verstehen, können sie den Exportprozess effektiv verwalten und an ihre spezifischen Geschäftsanforderungen anpassen.
-
-## Vollständiges Beispiel&#x20;
+## Vollständiges Beispiel
 
 ```json
 [{
@@ -279,7 +165,7 @@ Diese Konfigurationsdatei ist entscheidend dafür, dass die Daten zwischen dem L
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

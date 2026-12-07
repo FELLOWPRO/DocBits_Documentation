@@ -7,7 +7,7 @@ Diese Übersicht hilft, wenn ein Lieferant, eine Bestellung oder andere erwartet
 ## Schritt für Schritt
 
 1. Prüfen Sie Organisation, relevante Unterorganisation und ERP-Quellmandant.
-2. Öffnen Sie **Einstellungen → Aktivitätsprotokoll → Datensynchronisation**. In älteren Ansichten liegt die Funktion unter den Protokolleinstellungen.
+2. Öffnen Sie die Seite **Datensynchronisation** (`/settings/data-sync-settings`). Sie steht Administratoren zur Verfügung.
 3. Suchen Sie den Datentyp in **Data Type** und lesen Sie **Last Synchronization Time** im eingestellten Datumsformat. Die neuesten Einträge stehen oben.
 4. Vergleichen Sie den Zeitpunkt mit der erwarteten Quelländerung. Ein aktueller Lieferantenimport sagt nichts über die Aktualität einer Bestellung aus.
 5. Suchen Sie die tatsächlich fehlende Kennung in der Stammdaten- oder Bestellansicht. Vergleichen Sie Mandant, Lieferanten-/Bestellnummer und Positionskennungen.

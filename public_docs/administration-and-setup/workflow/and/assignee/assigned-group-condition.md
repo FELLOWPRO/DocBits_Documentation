@@ -44,7 +44,7 @@ Die Workflow-Karte "Assigned Group Condition" ist unverzichtbar für die Verwalt
 
 **Wann zu verwenden ist:** Wenden Sie dieselbe Regel auf zwei Prüfteams an.
 
-**Konfiguration:** Wählen Sie eine der konfigurierten Gruppen `Demo Finance` und `Demo Procurement` aus.
+**Konfiguration:** Wählen Sie **IS** und die konfigurierten Gruppen `Demo Finance` und `Demo Procurement`.
 
 **Erwartetes Ergebnis und Gegenbeispiel:** Ein Dokument, das einer der ausgewählten Gruppen zugeordnet ist, besteht. Ein Dokument, das nur `Demo Support` zugewiesen ist, schlägt fehl.
 

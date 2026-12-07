@@ -4,10 +4,10 @@
 
 Die Zugriffskontrolle legt für eine einzelne **Gruppe** (Rolle) genau fest, was deren Mitglieder tun dürfen — sowohl auf **Dokumenttyp-Ebene** (welche Dokumenttypen sie sehen und welche Aktionen sie ausführen dürfen) als auch auf **Feldebene** (welche einzelnen Felder sie lesen oder bearbeiten dürfen).
 
-Berechtigungen werden immer **pro Gruppe** ausgewertet. Ein Benutzer erbt die Berechtigungen jeder Gruppe, der er angehört.
+Berechtigungen werden immer **pro Gruppe** ausgewertet. Ein Benutzer erbt die Berechtigungen jeder Gruppe, der er angehört; setzen mehrere Gruppen unterschiedliche Stufen für dieselbe Aktion, gilt die **höchste** Berechtigung.
 
 {% hint style="info" %}
-Die Zugriffskontrolle greift nur, wenn das System **Gruppen & Berechtigungen** eingeschaltet ist (siehe [Berechtigungen aktivieren](activating-permissions.md)). **Administratoren umgehen die Zugriffskontrolle immer** und können unabhängig von den Einstellungen auf dieser Seite alles sehen und tun.
+Die Zugriffskontrolle greift nur, wenn das System **Gruppen & Berechtigungen** eingeschaltet ist (siehe [Berechtigungen aktivieren](activating-permissions.md)). **Administratoren umgehen die Zugriffskontrolle immer** und können unabhängig von den Einstellungen auf dieser Seite alles sehen und tun. Wenn ein Benutzer etwas nicht sehen oder tun kann, obwohl er es sollte, siehe [Fehlerbehebung](troubleshooting.md).
 {% endhint %}
 
 Jede Gruppe kann konfiguriert werden für:
@@ -18,21 +18,19 @@ Jede Gruppe kann konfiguriert werden für:
 
 ## Aktivierung
 
-1. Navigieren Sie zu **Settings**.
-2. Wählen Sie **Document Processing**.
-3. Wählen Sie **Module.**
-4. Aktivieren Sie die **Zugriffskontrolle**, indem Sie den Schieberegler aktivieren.
-
-<figure><img src="../../../../../.gitbook/assets/Access-Control3_de.png" alt=""><figcaption></figcaption></figure>
+Die Zugriffskontrolle ist Teil des Systems Gruppen & Berechtigungen. Schalten Sie sie mit dem Schalter **Aktivieren/Deaktivieren von Gruppen und Berechtigungen** oben unter **Einstellungen → Organisation & Zugriff → Gruppen und Berechtigungen** ein. Einen zweiten Schalter dafür gibt es nicht. Siehe [Berechtigungen aktivieren](activating-permissions.md).
 
 ## Zugriffskontrolle einer Gruppe öffnen
 
-1. Navigieren Sie zu **Settings**.
-2. Wählen Sie unter **Organization & Access** die Option **Groups and Permissions**.
-3. Um die Berechtigungen einer Gruppe (z. B. PROCUREMENT\_DIRECTOR) zu verwalten, klicken Sie auf die drei Punkte auf der rechten Seite.
-4. Wählen Sie **Zugriffskontrolle verwalten**.
+1. Öffnen Sie **Einstellungen → Organisation & Zugriff → Gruppen und Berechtigungen**.
+2. Öffnen Sie im Gruppennavigator das Menü **⋮** der Gruppe, die Sie konfigurieren möchten, zum Beispiel PROCUREMENT\_DIRECTOR.
+3. Wählen Sie **Zugriffskontrolle verwalten**.
 
 <figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Zeilenmenü einer Gruppe öffnen und Zugriffskontrolle verwalten wählen"><figcaption><p>Öffnen Sie auf der Seite „Gruppen und Berechtigungen" das <strong>⋮</strong>-Menü einer Gruppe und wählen Sie <strong>Zugriffskontrolle verwalten</strong>.</p></figcaption></figure>
+
+## Die Seite Zugriffskontrolle
+
+Die Seite zeigt den Gruppennamen als Überschrift, einen Pfeil zurück zu **Gruppen und Berechtigungen** und eine Schaltfläche **Speichern** für die Matrix.
 
 ## Wie eine Berechtigung ausgewertet wird
 
@@ -47,7 +45,7 @@ Wenn ein Benutzer etwas mit einem Dokument tun möchte, prüft DocBits der Reihe
 
 Jede Zeile der Matrix ist ein Dokumenttyp (Invoice, Credit Note, Purchase Order, …).
 
-Die erste Spalte ist ein Schalter **Aktiviert / Deaktiviert**. Deaktivieren Sie ihn, kann die Gruppe diesen Dokumenttyp gar nicht nutzen — er verschwindet aus ihrem Dashboard. Aktivieren Sie ihn, werden die sieben Aktionsspalten bearbeitbar.
+Die Spalte **Zugriff** zeigt ein Kennzeichen, **ENABLED** oder **Disabled**, das Sie anklicken, um umzuschalten. Deaktivieren Sie es, kann die Gruppe diesen Dokumenttyp gar nicht nutzen — er verschwindet aus ihrem Dashboard, und die Zeile wird ausgegraut. Aktivieren Sie es, werden die sieben Aktionsspalten bearbeitbar. Neue oder noch nicht konfigurierte Dokumenttypen starten als Disabled mit **No Access**. Jede Spaltenüberschrift hat einen (i)-Tooltip, der die Aktion erklärt.
 
 | Aktion | Bestimmt, ob die Gruppe … |
 |--------|----------------------------|
@@ -58,6 +56,8 @@ Die erste Spalte ist ein Schalter **Aktiviert / Deaktiviert**. Deaktivieren Sie 
 | **Mass Update** | mehrere Dokumente auf einmal aktualisieren darf. |
 | **First Approval** | die Genehmigung der ersten Stufe erteilen darf. |
 | **Second Approval** | die Genehmigung der zweiten Stufe erteilen darf. |
+
+Die letzte Zeile, **Nicht klassifiziert**, betrifft Dokumente, die noch keinen Dokumenttyp haben. Sie ist immer aktiviert, bietet nur **Everyone** und **Owner** an (Standard **Owner**) und hat keine Genehmigungsspalten.
 
 ### Zugriffsbereiche
 
@@ -91,13 +91,13 @@ Wann immer Sie **First Approval** oder **Second Approval** vergeben, vergeben Si
 
 ## Feldberechtigungen
 
-Klicken Sie auf eine Dokumenttyp-Zeile, um darunter das Panel **Feldberechtigungen** zu öffnen. Felder sind in Reiter gegliedert (z. B. *Table Columns*, *Details der Rechnung*, *Einzelheiten zur Zahlung*, *Steuersätze & Beträge*). Jedes Feld hat seine eigene Zugriffsstufe:
+Klicken Sie auf den Namen eines aktivierten Dokumenttyps, um darunter das Panel **Feldberechtigungen** zu öffnen. Das Panel hat eigene Schaltflächen **Speichern** und **Schließen**; **Speichern** oben auf der Seite speichert nur die Matrix darüber, speichern Sie also beides, wenn Sie beides geändert haben. Felder stehen standardmäßig auf **Lesen/Schreiben**. Felder sind in Reiter gegliedert (z. B. *Table Columns*, *Details der Rechnung*, *Einzelheiten zur Zahlung*, *Steuersätze & Beträge*). Jedes Feld hat seine eigene Zugriffsstufe:
 
 | Stufe | Wirkung auf das Feld |
 |-------|----------------------|
 | **Lesen/Schreiben** | Das Feld ist sichtbar **und** bearbeitbar. |
 | **Read Only** | Das Feld ist sichtbar, kann aber **nicht bearbeitet** werden (ausgegraut). |
-| **Genehmigung** | Das Feld kann bearbeitet werden, die Änderung durchläuft aber zuerst einen **Genehmigungs-Workflow**. |
+| **Genehmigung** | Das Feld ist als genehmigungspflichtig markiert. |
 | **Kein Zugriff** | Das Feld ist **vollständig ausgeblendet** — der Benutzer sieht es nie. |
 
 {% hint style="info" %}
@@ -114,7 +114,7 @@ Angenommen, Sie erstellen eine Gruppe **AP_CLERK** für Ihre Kreditorenbuchhalte
 
 | Aktion | Bereich |
 |--------|---------|
-| Aktiviert | ✅ An |
+| Aktiviert | An |
 | Liste | Everyone |
 | Anzeigen | Everyone |
 | Bearbeiten | Owner & Assignee |
@@ -135,21 +135,21 @@ Verfolgen Sie nun ein konkretes Dokument — den Beleg **INV-4711**, den **Maria
 
 **Maria (Eigentümerin *und* Zugewiesene von INV-4711):**
 
-* ✅ Sieht INV-4711 in der Dashboard-Liste *(Liste = Everyone)*.
-* ✅ Öffnet ihn *(Anzeigen = Everyone)*.
-* ✅ Bearbeitet Lieferantennamen und Positionen *(Bearbeiten = Owner & Assignee — sie ist die Eigentümerin)*.
-* 🔒 Sieht `TOTAL_AMOUNT`, das Feld ist aber ausgegraut und nicht änderbar *(Nur Lesen)*.
-* 🚫 Sieht das Feld `CUSTOMER_DISCOUNT` gar nicht *(Kein Zugriff)*.
-* 🚫 Die Schaltfläche **Delete** ist ausgeblendet *(Löschen = No Access — niemand in der Gruppe darf löschen)*.
-* ✅ Kann die **erste Genehmigung** erteilen *(Erste Genehmigung = Assignee — sie ist die Zugewiesene)*.
+* Sieht INV-4711 in der Dashboard-Liste *(Liste = Everyone)*.
+* Öffnet ihn *(Anzeigen = Everyone)*.
+* Bearbeitet Lieferantennamen und Positionen *(Bearbeiten = Owner & Assignee — sie ist die Eigentümerin)*.
+* Sieht `TOTAL_AMOUNT`, das Feld ist aber ausgegraut und nicht änderbar *(Nur Lesen)*.
+* Sieht das Feld `CUSTOMER_DISCOUNT` gar nicht *(Kein Zugriff)*.
+* Die Schaltfläche **Delete** ist ausgeblendet *(Löschen = No Access — niemand in der Gruppe darf löschen)*.
+* Kann die **erste Genehmigung** erteilen *(Erste Genehmigung = Assignee — sie ist die Zugewiesene)*.
 
 **Tom (gleiche Gruppe, hat INV-4711 aber *nicht* hochgeladen und er ist ihm *nicht* zugewiesen):**
 
-* ✅ Sieht ihn in der Liste und ✅ öffnet ihn *(Liste & Anzeigen = Everyone)*.
-* 🚫 Kann nichts bearbeiten — das Dokument öffnet **schreibgeschützt** *(Bearbeiten = Owner & Assignee — Tom ist keines von beiden)*.
-* 🔒 / 🚫 Sieht genau dieselbe Feldsichtbarkeit wie Maria: `TOTAL_AMOUNT` gesperrt, `CUSTOMER_DISCOUNT` ausgeblendet *(Feldregeln gelten für die ganze Gruppe)*.
-* 🚫 Kann die erste Genehmigung nicht erteilen *(Erste Genehmigung = Assignee — nicht Tom)*.
-* 🚫 Kann nicht löschen *(No Access)*.
+* Sieht ihn in der Liste und öffnet ihn *(Liste & Anzeigen = Everyone)*.
+* Kann nichts bearbeiten — das Dokument öffnet **schreibgeschützt** *(Bearbeiten = Owner & Assignee — Tom ist keines von beiden)*.
+* Sieht genau dieselbe Feldsichtbarkeit wie Maria: `TOTAL_AMOUNT` gesperrt, `CUSTOMER_DISCOUNT` ausgeblendet *(Feldregeln gelten für die ganze Gruppe)*.
+* Kann die erste Genehmigung nicht erteilen *(Erste Genehmigung = Assignee — nicht Tom)*.
+* Kann nicht löschen *(No Access)*.
 
 **Was dieses Beispiel zeigt**
 

@@ -1,46 +1,33 @@
-# Anmelde-Analyse
+# Anmeldungen (Activity & Audit)
 
-## Video-Tutorial: Unternehmen, Abonnement und Audit
+Der Reiter **Sign-ins** zeigt Administratoren, wann sich Personen bei DocBits angemeldet haben, wie sie sich angemeldet haben und welche Versuche fehlgeschlagen sind. Er ersetzt die frühere Seite „Anmelde-Analyse“; die alte Adresse `/settings/login-analytics` öffnet diesen Reiter.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/de.mp4" %}
-Unternehmensinformationen, Abonnement-Plan und Audit-Protokoll in DocBits
-{% endembed %}
+> **Zugriff:** Öffnen Sie mit einem Administratorkonto **Einstellungen → System & Administration → Activity & Audit** und wählen Sie den Reiter **Sign-ins**. Für die letzte Anmeldung eines einzelnen Benutzers genügt die Seite [Benutzer](README.md).
 
-Das Video zeigt die Unternehmensinformationen und -präferenzen, den Abonnement-Plan, die Anmeldeaktivität und das Audit-Protokoll.
+## Anmeldungen finden
 
-Die **Anmelde-Analyse** bietet Administratoren einen schreibgeschützten, organisationsweiten Überblick darüber, *wann* und *wie oft* sich Personen bei DocBits anmelden. Sie beantwortet Fragen wie „Steigt die Zahl der Anmeldungen?“, „Wie viele unterschiedliche Benutzer waren in diesem Monat aktiv?“ und „Wann treten die Nutzungsspitzen auf?“ – ganz ohne die Anmeldedaten oder personenbezogenen Daten einzelner Benutzer offenzulegen.
+| Bedienelement | Was es bewirkt |
+|---|---|
+| **Search** | Findet Anmeldungen einer Person. Geben Sie mindestens zwei Zeichen ein. |
+| **Period** | Beschränkt die Liste auf die letzten 7, 30 oder 90 Tage (Standard: 30). Längere Zeiträume werden nur angeboten, wenn die Umgebung so viel Verlauf aufbewahrt. |
+| **Result** | Zeigt nur **Successful** oder nur **Failed** Anmeldungen; ohne Auswahl werden beide angezeigt. |
+| **Refresh** | Lädt die Liste neu. |
 
-> **Zugriff:** Öffnen Sie **Einstellungen → Organisation & Zugriff → Benutzer** und klicken Sie oben rechts auf die Schaltfläche **Anmelde-Analyse** (`/settings/login-analytics`).
+## Diagramm und Zusammenfassung
 
-<figure><img src="../../../../../.gitbook/assets/s50-login_analytics_overview-de.png" alt="Deutsche Anmelde-Analyse mit Zeitraum, Anmeldeaktivität und zusammengefassten Kennzahlen."><figcaption><p>Deutsche Anmelde-Analyse mit Zeitraum, Anmeldeaktivität und zusammengefassten Kennzahlen.</p></figcaption></figure>
+Über der Tabelle zeigt ein Diagramm erfolgreiche und fehlgeschlagene Anmeldungen über den gewählten Zeitraum, dazu ein Satz, der den Zeitraum zusammenfasst (Anzahl der Anmeldungen und der unterschiedlichen Personen). Gibt es fehlgeschlagene Versuche, verlinkt der Satz darauf, sodass Sie die Liste mit einem Klick filtern können.
 
-## Zeitraum
+## Tabelle
 
-Wählen Sie mit dem Auswahlfeld oben rechts den auszuwertenden Zeitraum: **7D**, **30T**, **90T**, **180T**, **Jahr** oder **BENUTZERDEFINIERT** für einen frei wählbaren Datumsbereich. Alles auf der Seite – das Diagramm und die Übersichtskarten – wird für den von Ihnen gewählten Zeitraum neu berechnet.
+| Spalte | Bedeutung |
+|---|---|
+| **User** | Die Person, die sich angemeldet hat. |
+| **When** | Datum und Uhrzeit des Versuchs. |
+| **Method** | Wie sich die Person angemeldet hat: Passwort, SAML, Microsoft, Google oder andere. |
+| **Result** | **Successful** oder **Failed**. Mehrere fehlgeschlagene Versuche in Folge werden als ein Eintrag mit ihrer Anzahl angezeigt. |
+| **Reason** | Bei fehlgeschlagenen Versuchen der Grund, zum Beispiel ein falsches Passwort. |
+| **Browser · Device** | Der Browser und die Art des Geräts (Desktop, Tablet oder Mobilgerät). |
 
-Das Banner **Dateninformation** gibt das genau angezeigte Zeitfenster erneut wieder (z. B. *Showing data from 19.05.2026 to 18.06.2026*), sodass stets klar ist, welche Daten die Zahlen abdecken.
+User, When, Method und Result lassen sich per Klick auf die Überschrift sortieren. Die Tabelle zeigt 10, 25 oder 50 Einträge pro Seite.
 
-## Diagramm der Anmeldeaktivität
-
-Das Diagramm stellt über den ausgewählten Zeitraum zwei Datenreihen dar:
-
-| Datenreihe | Bedeutung |
-|--------|-------------|
-| **Anmeldungen gesamt** | Die Anzahl der Anmeldungen pro Tag, einschließlich wiederholter Anmeldungen derselben Person. |
-| **Eindeutige Benutzer** | Wie viele *unterschiedliche* Benutzer sich an diesem Tag angemeldet haben. |
-
-Bewegen Sie den Mauszeiger über einen beliebigen Punkt, um den genauen Wert für diesen Tag abzulesen. Spitzen zeigen Ihre Tage mit der höchsten Aktivität; eine flache **Eindeutige Benutzer**-Linie unter einer stark schwankenden **Anmeldungen gesamt**-Linie bedeutet, dass sich wenige Personen viele Male angemeldet haben.
-
-## Übersichtskarten
-
-Unterhalb des Diagramms fassen drei Karten den gesamten ausgewählten Zeitraum zusammen:
-
-| Karte | Bedeutung |
-|------|-------------|
-| **Anmeldungen gesamt** | Alle Anmeldungen über den gesamten Zeitraum. |
-| **Eindeutige Benutzer** | Unterschiedliche Benutzer, die sich mindestens einmal angemeldet haben. |
-| **Durchschn./Tag** | Durchschnittliche Anzahl der Anmeldungen pro Tag über den Zeitraum. |
-
-## Datenschutz
-
-Die Anmelde-Analyse weist ausschließlich **aggregierte** Zahlen aus – Kennzahlen und Trends für die Organisation als Ganzes. Sie führt keine einzelnen Benutzer, E-Mail-Adressen oder IP-Adressen auf. Um das Konto einer bestimmten Person einzusehen oder zu bearbeiten, verwenden Sie stattdessen die Seite [Users](README.md).
+Konten und ihre Rechte ändern Sie auf der Seite [Benutzer](README.md). Wer Ressourcen erstellt, geändert oder gelöscht hat, finden Sie im [Access Audit](../../../log-settings/access-audit.md).

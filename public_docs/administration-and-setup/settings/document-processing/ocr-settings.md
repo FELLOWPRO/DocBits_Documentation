@@ -14,7 +14,7 @@ To access the OCR settings:
 
 *   Navigate to: **Settings** → **Document Processing** → **OCR Settings**
 
-    <figure><img src="../../../.gitbook/assets/settings_ocr.png" alt="Settings Document Processing list with an arrow pointing to OCR Settings"><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/settings-ocr-nav-20261207.png" alt="Settings Document Processing list with an arrow pointing to OCR Settings"><figcaption></figcaption></figure>
 
 ## OCR Quality
 
@@ -29,7 +29,7 @@ If a document does not meet the defined quality level, DocBits provides three op
 * **Throw Error**\
   Document processing will stop entirely, and an error message will be displayed, indicating that the document did not meet the required quality threshold.
 
-<figure><img src="../../../.gitbook/assets/ocr_settings_1.png" alt="OCR Quality slider set to 75 percent with the low-quality handling dropdown showing Run anyway, Run again after confirmation and Throw error"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207.png" alt="OCR Quality slider set to 75 percent with the low-quality handling dropdown showing Run anyway, Run again after confirmation and Throw error"><figcaption></figcaption></figure>
 
 ## General OCR Settings
 

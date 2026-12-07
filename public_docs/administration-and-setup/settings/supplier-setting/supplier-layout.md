@@ -4,6 +4,13 @@
 
 Supplier layouts define forms for suppliers and internal supplier-management staff. They do not define the printed invoice or train invoice extraction. You need administrative access and agreed information requirements for each audience.
 
+In short: use the supplier layout to decide which fields a supplier fills in during registration and which fields your own staff see in the supplier record, and to mark each field as **Required**, **Read Only** or **Hidden**.
+
+Two examples:
+
+* **Make a field mandatory.** To make sure every new supplier provides a tax ID, open the field in **Supplier Fields**, switch on **Required**, and place it in the layout for **Supplier User**.
+* **Keep a field internal.** To store a value that only your staff should see, such as an internal remark, add the field to the **Supplier Management** layout and leave it out of the **Supplier User** layout, or mark it **Hidden** there.
+
 ## Choose the audience
 
 1. Open **Settings → Supplier Settings → Supplier Layout**.

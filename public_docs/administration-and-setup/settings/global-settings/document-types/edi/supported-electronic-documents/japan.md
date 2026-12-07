@@ -44,4 +44,3 @@ Test a representative source file before relying on a format, as described in [C
 ## Related format reference
 
 * [🇯🇵 JP PINT](jp-pint.md)
-* [🇯🇵 JP PINT SELF-BILLING](jp-pint-self-billing.md)

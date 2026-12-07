@@ -64,8 +64,5 @@ A component check confirms configuration presence. It is not an end-to-end proce
 
 ## Related format reference
 
-* [🇫🇮 FINVOICE 1.3](finvoice-1-3.md)
-* [🇫🇮 FINVOICE 2.0](finvoice-2-0.md)
-* [🇫🇮 FINVOICE 2.01](finvoice-2-01.md)
-* [🇫🇮 FINVOICE 3.0](finvoice-3-0.md)
+* [🇫🇮 FINVOICE](finvoice.md)
 * [🇫🇮 TEAPPSXML](teappsxml.md)

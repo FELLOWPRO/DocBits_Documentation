@@ -48,6 +48,3 @@ Test a representative source file before relying on a format, as described in [C
 ## Related format reference
 
 * [🇵🇪 PERU CPE](peru-cpe.md)
-* [🇵🇪 PERU CPE UBL 2.0](peru-cpe-ubl-2-0.md)
-* [🇵🇪 PERU CPE UBL 2.1](peru-cpe-ubl-2-1.md)
-* [🇵🇪 PERU FACTURA ELECTRONICA](peru-factura-electronica.md)

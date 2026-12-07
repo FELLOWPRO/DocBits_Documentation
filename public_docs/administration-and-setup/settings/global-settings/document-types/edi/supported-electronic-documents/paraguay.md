@@ -46,6 +46,4 @@ Test a representative source file before relying on a format, as described in [C
 
 ## Related format reference
 
-* [🇵🇾 PARAGUAY DTE](paraguay-dte.md)
 * [🇵🇾 PARAGUAY SIFEN](paraguay-sifen.md)
-* [🇵🇾 PARAGUAY SIFEN 150](paraguay-sifen-150.md)

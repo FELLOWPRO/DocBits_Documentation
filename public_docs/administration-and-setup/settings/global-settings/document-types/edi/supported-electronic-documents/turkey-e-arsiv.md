@@ -4,8 +4,10 @@ description: TURKEY E-ARSIV electronic document support in DocBits
 
 # 🇹🇷 TURKEY E-ARSIV
 
+Use this page when you receive e-Arşiv invoices from Turkey. DocBits reads the UBL-TR XML and uses it for the preview and the invoice fields.
+
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Turkey](turkey.md). Check the source profile and document structure. The family label does not identify every UBL-TR release or establish delivery through the tax platform.
+The entry does not identify a specific UBL-TR release, so check the profile and document structure of your file. Reading a file does not submit anything to GİB, and a successfully read file is not proof that GİB has accepted it.
 {% endhint %}
 
 | Property             | Value                                         |
@@ -14,16 +16,13 @@ Check the country guide for version limits, effective configuration and the coun
 | **Document Types**   | Archive Invoice                               |
 | **Format**           | UBL-TR XML                                    |
 | **Standard**         | e-Arşiv Fatura (GİB - Revenue Administration) |
+| **Recipient**        | Not registered in the e-Fatura system         |
 
-Turkey e-Arşiv (e-Archive) is the electronic invoice format used for invoices issued to recipients who are not registered in the Turkish e-Fatura system. e-Arşiv invoices are stored on the GİB (Gelir İdaresi Başkanlığı) platform and can be delivered to recipients as PDF or paper. DocBits processes the UBL-TR XML format.
+Turkey e-Arşiv (e-Archive) is used for invoices issued to recipients who are not registered in the Turkish e-Fatura system. e-Arşiv invoices are stored on the GİB (Gelir İdaresi Başkanlığı) platform and can be delivered to recipients as PDF or paper. DocBits processes the UBL-TR XML format.
 
-## Support Status
+## How DocBits handles it
 
-| Component        | Status      |
-| ---------------- | ----------- |
-| Preview          | ✅ Supported |
-| Field Extraction | ✅ Supported |
-| Transformation   | ✅ Supported |
+DocBits has a dedicated format entry for this standard (exact label: `TURKEY E-ARSIV`). For invoices, classification, transformation, preview and extraction paths are available. The [Turkey guide](turkey.md) lists the exact configuration components. You can check or override the mapping under **Settings → Document Processing → Document Types → E-Doc**; your organization's settings take precedence over the defaults.
 
 ## Default Preview
 
@@ -32,4 +31,5 @@ Turkey e-Arşiv (e-Archive) is the electronic invoice format used for invoices i
 ## Related
 
 * [Supported Electronic Documents](./)
+* [Turkey guide](turkey.md)
 * [TURKEY E-FATURA](turkey-e-fatura.md)

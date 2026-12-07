@@ -47,4 +47,3 @@ Test a representative source file before relying on a format, as described in [C
 ## Related format reference
 
 * [🇸🇬 INVOICENOW](invoicenow.md)
-* [🇸🇬 INVOICENOW SG](invoicenow-sg.md)

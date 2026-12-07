@@ -7,7 +7,7 @@ description: >-
 # 🇪🇨 ECUADOR SRI
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Ecuador](ecuador.md). The credit-note classification entry has no dedicated extraction bundle in the inspected status. Check the effective mapping and the source document type.
+**Before you rely on this format.** The credit-note classification entry has no dedicated extraction bundle in the inspected status. Check the effective mapping and the source document type. Country overview: [Ecuador](ecuador.md).
 {% endhint %}
 
 | Property             | Value                                                                                          |
@@ -29,7 +29,11 @@ The Ecuador SRI electronic invoice standard is issued under the authority of the
 
 The invoice number is a composite of three fields: `estab-ptoEmi-secuencial` (e.g. `001-001-000000001`). The `claveAcceso` is a 49-digit access key issued by SRI for document authentication. Ecuador uses the **US Dollar (USD)** as its official currency.
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -37,11 +41,15 @@ The invoice number is a composite of three fields: `estab-ptoEmi-secuencial` (e.
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Ecuador SRI Factura preview in DocBits"><figcaption><p>Default DocBits preview for an Ecuador SRI Factura Electrónica (version 2.1.0)</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

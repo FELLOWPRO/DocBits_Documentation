@@ -5,7 +5,7 @@ description: CHILE DTE electronic document support in DocBits
 # 🇨🇱 CHILE DTE
 
 {% hint style="info" %}
-Check the country guide for version limits, effective configuration and the country explainer. [Chile](chile.md). Select the business document type before checking fields. Invoice, credit note and delivery information use different mappings.
+**Before you rely on this format.** Select the business document type before checking fields. Invoice, credit note and delivery information use different mappings. Country overview: [Chile](chile.md).
 {% endhint %}
 
 | Property             | Value                                                      |
@@ -26,7 +26,11 @@ DTE (Documento Tributario Electrónico) is the Chilean electronic tax document s
 | 56        | Nota de Débito (Debit Note)                     |
 | 61        | Nota de Crédito (Credit Note)                   |
 
-## Support Status
+## Where to find it
+
+Open **Settings → Document Processing → Document Types**, select the document type and open **E-Doc**. There you see the three steps DocBits runs for this format (Transformation, Extraction paths, Preview). See [Electronic documents and EDI configuration](../README.md).
+
+## What DocBits provides
 
 | Component        | Status      |
 | ---------------- | ----------- |
@@ -34,11 +38,15 @@ DTE (Documento Tributario Electrónico) is the Chilean electronic tax document s
 | Field Extraction | ✅ Supported |
 | Transformation   | ✅ Supported |
 
+These are the steps DocBits provides for this format. They do not certify a digital signature or acceptance by a tax authority or network. Test representative files from your own trading partners before go-live.
+
 ## Default Preview
 
 <figure><img src="../../../../../../.gitbook/assets/chile-dte-preview.png" alt="Chile DTE Factura preview in DocBits"><figcaption><p>Default DocBits preview for a CHILE DTE FACTURA (type 33)</p></figcaption></figure>
 
 ## Field Mapping
+
+The tables show where DocBits reads each value in the XML file (the XPath column). Most readers only need the first and last column: the DocBits field and its note.
 
 ### Header Fields
 

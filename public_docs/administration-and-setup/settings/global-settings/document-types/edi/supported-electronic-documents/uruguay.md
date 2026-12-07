@@ -50,7 +50,4 @@ Test a representative source file before relying on a format, as described in [C
 ## Related format reference
 
 * [🇺🇾 URUGUAY CFE](uruguay-cfe.md)
-* [🇺🇾 URUGUAY CFE 24](uruguay-cfe-24.md)
-* [🇺🇾 URUGUAY CFE 25](uruguay-cfe-25.md)
-* [🇺🇾 URUGUAY E-FACTURA](uruguay-e-factura.md)
 * [🇺🇾 URUGUAY E-NOTA CREDITO](uruguay-e-nota-credito.md)

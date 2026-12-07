@@ -1,1 +1,0 @@
-# Zatwierdzenie Przed Eksportem

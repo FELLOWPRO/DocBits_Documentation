@@ -1,72 +1,57 @@
 # Troubleshooting Access Control & Permissions Issues
 
-If users are experiencing unexpected access restrictions—such as missing documents, inability to edit fields, or denied actions—use the following checklist to identify and resolve the issue based on how permissions are configured in DocBits.
+Use this page when users report unexpected restrictions, such as missing documents, fields that cannot be edited or actions that are denied. Work through the quick table first, then the checklist.
 
-### 1. Verify If Access Control Is Enabled
+## Quick table
 
-Access Control settings only apply if the feature is **enabled**.
+| What the user reports | Check first |
+|---|---|
+| "I cannot see any documents of a type" | The document type is **Enabled** for one of the user's groups and **List** and **View** are not **No Access** ([step 3](#3-review-the-groups-access-permissions)) |
+| "I see some documents but not others" | The **Owner** or **Assignee** scope of **List**/**View**, and whether the document is assigned to the user ([step 5](#5-check-document-assignments)) |
+| "I cannot edit a field" | The field level is **Read Only** or **No Access** ([step 4](#4-confirm-field-level-permissions)) |
+| "I cannot approve" | **First/Second Approval** is set, and **Edit** and **View** are granted as well ([Access Control](access-control.md#approval-also-needs-edit)) |
+| "Nothing is restricted for anybody" | The Groups & Permissions toggle is off, or the user is an administrator ([step 1](#1-verify-that-groups-and-permissions-is-on)) |
 
-* Navigate to: `Settings` > `Document Processing` > `Module`.
-* Ensure the **Access Control** switch is turned **on**.
-* If disabled, all users typically have unrestricted access regardless of group or field permissions.
+## 1. Verify that Groups & Permissions is on
 
-### 2. Check Group Assignments
+Access Control is only applied while the group system is switched on.
 
-Ensure the user is correctly assigned to the appropriate group(s):
+* Open **Settings → Organization & Access → Groups and Permissions**.
+* Make sure the toggle **Activate/de-activate Groups & Permissions** at the top is on.
+* If it is off, group permissions are not applied. Also remember that **organization administrators always bypass Access Control**, so test with a non-admin user.
 
-* Navigate to: `Settings` > `Organization & Access` > `Groups and Permissions`.
-* Select **Groups and Permissions**.
-* Confirm the user is listed under the expected group.
-* If the group uses specific access control, missing group assignment will block access to documents and actions.
+## 2. Check group assignments
 
-### 3. Review Group Access Permissions
+* On **Settings → Organization & Access → Groups and Permissions**, select the group in the navigator.
+* Confirm that the user is a member of the expected group.
+* Without a group that grants access, the user cannot use the affected documents and actions.
 
-Access is granted per document type and per action:
+## 3. Review the group's access permissions
 
-* In the **Access Control** screen for the group, check the document type (e.g., Invoice, Purchase Order).
-* Validate permissions like:
-  * **List**, **View**, **Edit**, **Delete**, **Mass Update**
-  * **Approval Levels** (1st, 2nd), **Unlock Document**
-* Ensure the access level is not limited to **Owner** or **Admin** unless appropriate.
+Access is granted per document type and per action.
 
-### 4. Confirm Field-Level Permissions
+* Open the group's **⋮** menu and choose **Manage Access Control**.
+* Check the document type (for example Invoice or Purchase Order): is it **Enabled**?
+* Check the actions **List**, **View**, **Edit**, **Delete**, **Mass Update**, **First Approval** and **Second Approval**.
+* Check the scope of each action: **No Access**, **Everyone**, **Owner**, **Assignee** or **Owner & Assignee**. A scope of **Owner** or **Assignee** only works for documents the user uploaded or that are assigned to them.
 
-Access can also be restricted at the **field level**, which may block editing or visibility:
+## 4. Confirm field-level permissions
 
-* In the group’s Access Control configuration, navigate to the document type and check field-level settings.
-* Confirm whether fields are set to:
-  * **Read/Write**, **Read Only**, **Owner Write**, **None**
-* Adjust if necessary based on the user's role.
+* In the group's Access Control, click the document-type row and open the **Field Permissions** panel.
+* Check whether the field is **Read/Write**, **Read Only**, **Approval** or **No Access**. Adjust it according to the user's role.
 
-### 5. Check the "Only Assigned Documents" Setting
+## 5. Check document assignments
 
-This global setting limits document visibility:
+If your group offers the **Only assigned documents** option and it is on, users only see documents that are assigned to them or to one of their groups. Open the document as an administrator and check or change the assignment in the document detail view. See [Activating Permissions](activating-permissions.md#only-assigned-documents).
 
-* Navigate to: `Settings` > `Organization & Access` > `Groups and Permissions`.
-* If **Only Assigned Documents** is **enabled**, users can only see documents explicitly assigned to them or their group.
-* If users can’t see expected documents:
-  * Check document assignments.
-  * Disable the setting temporarily to test if it’s the root cause.
+## 6. Compare with a known-working user
 
-### 6. Test with a Known-Working User or Group
+Log in as a user from a group with confirmed access and compare which documents and actions are available. This shows whether the problem is specific to one user, one group or the whole organization.
 
-To isolate the issue:
+## 7. Change permissions carefully
 
-* Log in with a user from a group that has confirmed access.
-* Compare document visibility and available actions.
-* This helps determine if the issue is user-specific, group-specific, or system-wide.
+If permissions were changed recently or users moved between groups, check that the Access Control settings still match the new group setup.
 
-### 7. Recheck Document Assignments
-
-If “Only Assigned Documents” is **enabled**, ensure:
-
-* The document is **assigned** to the user or one of their groups.
-* Use the assignment controls in the document detail view to make or review assignments.
-
-### 8. Reset or Reconfigure Permissions
-
-If permissions were recently changed or users were moved between groups:
-
-* Reconfirm that Access Control settings reflect the new group configurations.
-* Adjust field and document permissions as needed.
-* If unsure, create a test group with broad permissions and test access behavior before applying changes to live groups.
+{% hint style="warning" %}
+Do not experiment with broad permissions on a live group. Create a test group and a test user to try changes, or use a test organization, because a group with broad permissions gives its members access to real documents.
+{% endhint %}

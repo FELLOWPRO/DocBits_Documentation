@@ -4,9 +4,14 @@
 
 Creates an approval task when the invoice total exceeds a threshold (e.g., 100,000). The task is assigned to the "Finance Approval" group and triggers an email notification to ensure timely review.
 
+## Before you use it
+
+* A user group named "Finance Approval" must exist (see `get_group_by_name()`). If it does not, the task is created without an assignee.
+* The threshold 100,000 is fixed in the script and the currency is not checked. Adjust the number, or compare the currency field as well, if you process several currencies.
+
 ## Trigger
 
-`AFTER_FORMATTING` on document type **INVOICE**
+`AFTER_FORMATTING` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers).
 
 ## Full Script
 

@@ -7,7 +7,7 @@ Access Control defines, for a single **group** (role), exactly what its members 
 Permissions are always evaluated **per group**. A user inherits the permissions of every group they belong to.
 
 {% hint style="info" %}
-Access Control is only enforced when the **Groups & Permissions** system is switched on (see [Activating Permissions](activating-permissions.md)). **Administrators always bypass Access Control** and can see and do everything, regardless of the settings on this page.
+Access Control is only enforced when the **Groups & Permissions** system is switched on (see [Activating Permissions](activating-permissions.md)). **Administrators always bypass Access Control** and can see and do everything, regardless of the settings on this page. If a user cannot see or do something they should, see [Troubleshooting](troubleshooting.md).
 {% endhint %}
 
 Each group can be configured for:
@@ -18,19 +18,13 @@ Each group can be configured for:
 
 ## Activation
 
-1. Navigate to **Settings**.
-2. Select **Document Processing**.
-3. Select **Module.**
-4. Activate **Access Control** by enabling the slider.
-
-<figure><img src="../../../../../.gitbook/assets/Access-Control3.png" alt="Access Control module section with the Access Control toggle highlighted"><figcaption></figcaption></figure>
+Access Control is part of the Groups & Permissions system. Switch it on with the toggle **Activate/de-activate Groups & Permissions** at the top of **Settings → Organization & Access → Groups and Permissions**. There is no second switch for it. See [Activating Permissions](activating-permissions.md).
 
 ## Opening a group's Access Control
 
-1. Navigate to **Settings**.
-2. Under **Organization & Access**, select **Groups and Permissions**.
-3. To manage permissions for a group, such as PROCUREMENT\_DIRECTOR, click the three dots on the right side of the screen.
-4. Select **Manage Access Control**.
+1. Open **Settings → Organization & Access → Groups and Permissions**.
+2. In the group navigator, open the **⋮** menu of the group you want to configure, such as PROCUREMENT\_DIRECTOR.
+3. Select **Manage Access Control**.
 
 <figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Open a group&#39;s row menu and choose Manage Access Control"><figcaption><p>On the Groups and Permissions page, open a group's <strong>⋮</strong> menu and choose <strong>Manage Access Control</strong>.</p></figcaption></figure>
 
@@ -114,7 +108,7 @@ Suppose you create a group **AP_CLERK** for your accounts-payable clerks and con
 
 | Action | Scope |
 |--------|-------|
-| Enabled | ✅ On |
+| Enabled | On |
 | List | Everyone |
 | View | Everyone |
 | Edit | Owner & Assignee |
@@ -135,21 +129,21 @@ Now follow one real document — invoice **INV-4711**, which **Maria uploaded** 
 
 **Maria (owner *and* assignee of INV-4711):**
 
-* ✅ Sees INV-4711 in the dashboard list *(List = Everyone)*.
-* ✅ Opens it *(View = Everyone)*.
-* ✅ Edits the supplier name and line items *(Edit = Owner & Assignee — she is the owner)*.
-* 🔒 Sees `TOTAL_AMOUNT`, but the field is greyed out and she cannot change it *(Read Only)*.
-* 🚫 Never sees the `CUSTOMER_DISCOUNT` field at all *(No Access)*.
-* 🚫 The **Delete** button is hidden *(Delete = No Access — nobody in the group may delete)*.
-* ✅ Can grant the **first approval** *(First Approval = Assignee — she is the assignee)*.
+* Sees INV-4711 in the dashboard list *(List = Everyone)*.
+* Opens it *(View = Everyone)*.
+* Edits the supplier name and line items *(Edit = Owner & Assignee — she is the owner)*.
+* Sees `TOTAL_AMOUNT`, but the field is greyed out and she cannot change it *(Read Only)*.
+* Never sees the `CUSTOMER_DISCOUNT` field at all *(No Access)*.
+* The **Delete** button is hidden *(Delete = No Access — nobody in the group may delete)*.
+* Can grant the **first approval** *(First Approval = Assignee — she is the assignee)*.
 
 **Tom (same group, but did *not* upload INV-4711 and it is *not* assigned to him):**
 
-* ✅ Sees it in the list and ✅ opens it *(List & View = Everyone)*.
-* 🚫 Cannot edit anything — the document opens **read-only** *(Edit = Owner & Assignee — Tom is neither)*.
-* 🔒 / 🚫 Sees exactly the same field visibility as Maria: `TOTAL_AMOUNT` locked, `CUSTOMER_DISCOUNT` hidden *(field rules apply to the whole group)*.
-* 🚫 Cannot grant the first approval *(First Approval = Assignee — not Tom)*.
-* 🚫 Cannot delete *(No Access)*.
+* Sees it in the list and opens it *(List & View = Everyone)*.
+* Cannot edit anything — the document opens **read-only** *(Edit = Owner & Assignee — Tom is neither)*.
+* Sees exactly the same field visibility as Maria: `TOTAL_AMOUNT` locked, `CUSTOMER_DISCOUNT` hidden *(field rules apply to the whole group)*.
+* Cannot grant the first approval *(First Approval = Assignee — not Tom)*.
+* Cannot delete *(No Access)*.
 
 **What this example shows**
 

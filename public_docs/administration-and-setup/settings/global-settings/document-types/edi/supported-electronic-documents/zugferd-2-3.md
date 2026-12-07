@@ -24,6 +24,6 @@ DocBits provides Preview, Field Extraction and Transformation entries for ZUGFeR
 
 ## Related
 
-* [ZUGFeRD 2.3 field mapping](../zugferd/zugferd-2-3.md)
+* [ZUGFeRD 2.3 field mapping](../zugferd/README.md)
 * [ZUGFeRD Configuration](../zugferd/configuration.md)
 * [Supported Electronic Documents](./)

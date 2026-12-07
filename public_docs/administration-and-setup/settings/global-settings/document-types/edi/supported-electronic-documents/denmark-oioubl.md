@@ -97,7 +97,7 @@ The root element is `<Invoice>` (or `<CreditNote>`) in the UBL 2.1 namespace `ur
 
 ## Related
 
+* [eDocs formats, versions and country guides](README.md)
 * [OIOUBL 2.1](oioubl-2-1.md)
 * [Peppol BIS 3.0](peppol-bis-3-0.md)
-* [Currently Supported E-Invoice Standards](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
 * [Supported Electronic Documents](./)

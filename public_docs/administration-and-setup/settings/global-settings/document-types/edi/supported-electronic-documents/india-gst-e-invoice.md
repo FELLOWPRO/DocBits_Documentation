@@ -108,5 +108,5 @@ DocBits detects India GST E-Invoice documents by matching the root element:
 
 ## Related
 
-* [Currently Supported E-Invoice Standards](https://github.com/Fellow-Consulting-AG/docbits/tree/main/readme/administration-and-setup/settings/global-settings/document-types/currently-supported-e-invoice-standards/README.md)
+* [eDocs formats, versions and country guides](README.md)
 * [Supported Electronic Documents](./)

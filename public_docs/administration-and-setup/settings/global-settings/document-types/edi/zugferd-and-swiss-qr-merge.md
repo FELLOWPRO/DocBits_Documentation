@@ -2,14 +2,21 @@
 
 ## Overview
 
-When processing PDF invoices that contain both ZUGFeRD XML data and a Swiss QR Code, DocBits extracts data from both sources and intelligently merges them.
+Many Swiss invoices are PDFs that contain both ZUGFeRD XML data and a Swiss QR Code. DocBits reads both sources and merges them, so that payment details such as the IBAN, amount and payment reference are complete even when the XML leaves a field empty. The values from the XML are never overwritten.
 
-## How It Works
+Use this page to understand which source fills which field, and what to check if a payment field is missing or comes from the unexpected source.
 
-1. **ZUGFeRD XML Extraction** - DocBits first extracts fields from the embedded ZUGFeRD XML
-2. **Swiss QR Code Detection** - The barcode service detects and parses Swiss QR codes
-3. **Smart Merge** - Empty fields are filled from Swiss QR data (fields with values are preserved)
-4. **Audit Trail** - Full QR code data is stored in `qr_code_data` for verification
+## Prerequisites
+
+* Turn on **Settings → Document Processing → Module → Bar-Code / QR Code Extraction**. Without it, DocBits does not read the QR code and only the ZUGFeRD XML is used. See [Bar-Code / QR Code Extraction](../../../document-processing/module/bar-code-qr-code-extraction/README.md).
+* The invoice must be a PDF with embedded ZUGFeRD XML and a Swiss QR Bill. For the QR code itself see [Swiss QR Bill](../../../document-processing/module/bar-code-qr-code-extraction/swiss-qr-code.md).
+
+## How it works
+
+1. **ZUGFeRD XML extraction:** DocBits first extracts the fields from the embedded ZUGFeRD XML.
+2. **Swiss QR Code detection:** The barcode service detects and parses the Swiss QR code.
+3. **Merge:** Empty fields are filled from the Swiss QR data. Fields that already have a value are preserved.
+4. **Traceability:** The complete QR code data is stored with the document in `qr_code_data`, so you can verify where a value came from.
 
 ## Field Mapping Table
 
@@ -31,13 +38,17 @@ When processing PDF invoices that contain both ZUGFeRD XML data and a Swiss QR C
 | Debtor.PostalCode | `company_plz` | Recipient postal code |
 | Debtor.City | `company_city` | Recipient city |
 
-## Example: Sample Invoice Processing
+## Example: sample invoice
 
-### Input Document
+### Input document
 
 *   **PDF**: Invoice with embedded ZUGFeRD 1.0 XML + Swiss QR Code barcode
 
-### Swiss QR Code Data Extracted
+### Swiss QR code data extracted
+
+<details>
+
+<summary>Show the extracted QR data (technical)</summary>
 
 ```json
 {
@@ -64,7 +75,11 @@ When processing PDF invoices that contain both ZUGFeRD XML data and a Swiss QR C
 }
 ```
 
-### Field Extraction Results
+</details>
+
+### Field extraction results
+
+The **Method** column shows how each value was obtained (see the codes below).
 
 | Field | Value | Source | Method |
 | :--- | :--- | :--- | :--- |
@@ -77,37 +92,26 @@ When processing PDF invoices that contain both ZUGFeRD XML data and a Swiss QR C
 | `supplier_plz` | 8000 | Swiss QR | SWISS_QR |
 | `supplier_city` | Zürich | Swiss QR | SWISS_QR |
 
-## Extraction Methods
+## Extraction method codes
+
+Every extracted field records how its value was obtained:
 
 | Method Code | Description |
 | :--- | :--- |
-| **ED** | Electronic Document (ZUGFeRD/XRechnung/PEPPOL XML) |
-| **SWISS_QR** | Swiss QR Code barcode extraction |
-| **OCR** | Optical Character Recognition |
-| **ML** | Machine Learning extraction |
+| **ED** | Electronic document: the value comes from the structured XML (ZUGFeRD, XRechnung, Peppol). |
+| **SWISS_QR** | The value comes from the Swiss QR code. |
+| **OCR** | The value was read from the printed page by text recognition. |
+| **ML** | The value was found by the machine-learning extraction. |
 
-## Merge Priority
+## Merge priority
 
 1.  **ZUGFeRD XML** has highest priority (structured, reliable data)
 2.  **Swiss QR Code** fills empty fields (guaranteed accurate for payment data)
 3.  **OCR/ML** used for fields not in electronic sources
 
-## Supported Swiss QR Code Versions
+## Supported Swiss QR code variants
 
 *   Swiss QR Bill format (ISO 20022)
 *   QR-IBAN format (starts with 30, 31)
 *   Standard IBAN format
 *   With/without structured reference (QRR, SCOR)
-
-## Version Requirement
-
-This feature requires **api version 10.95.6** and **barcode version 1.0.5** or higher.
-
-### Component Versions (Environment)
-
-| Component | Version | Description |
-| :--- | :--- | :--- |
-| `api` | 10.95.6 | Core API with ZUGFeRD 1.0 extraction support |
-| `barcode` | 1.0.5 | Swiss QR Code detection and parsing |
-| `Auth` | 1.48.8 | Authentication service |
-

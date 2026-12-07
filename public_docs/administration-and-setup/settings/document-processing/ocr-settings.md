@@ -4,6 +4,17 @@
 
 OCR (Optical Character Recognition) turns scanned pages into text. These settings control how strictly DocBits checks scan quality, whether it reads text that is already embedded in a PDF, which OCR version it uses, and how header fields and tables are extracted. They apply to the whole organization and are used by administrators when documents are read poorly or extraction results change after an OCR update. Changes affect documents processed afterwards.
 
+## Which setting for which problem?
+
+| Problem you see | Setting to look at | What it changes | Risk or side effect |
+| --- | --- | --- | --- |
+| Poor scans are processed and produce wrong values | **OCR Quality** threshold and the low-quality handling | Documents below the threshold are processed anyway, wait for your confirmation, or stop with an error | A high threshold with **Throw Error** stops affected documents completely; they are not processed further |
+| Skewed scans are read badly | **Use DESKEW if available** | Straightens scanned pages before they are read | Changes how scans are read, so results of rescanned or reprocessed documents can differ slightly |
+| Digital PDFs are slow or read differently than expected | **Use E-Text if Available** | Pages with embedded text use that text; other pages are read with OCR | Turning it off sends every page through OCR, which is slower and can change values |
+| Table columns or amounts are wrong | **Use AI Data for Tables if Available** | Table cells of OCR-read documents are filled with the AI-recognized text | Table content can change for documents read with OCR; it does not apply to documents read from embedded text |
+| Header fields are missing or wrong | **Use Rules Extraction** and **Use AI Extraction** | Which methods find header fields, in the order rules first, then AI | Turning one off removes that method from header extraction |
+| Existing extraction rules stopped matching after an OCR update, or you set up a new organization | **AI OCR Version** (**Nexus** or **Nexus Classic**) | How text such as `D-64372` is split into items; see the explanation under [General OCR Settings](#general-ocr-settings) | Switching versions can change values of documents processed afterwards |
+
 {% embed url="https://youtu.be/5XqEP-5fq6M" %}
 DocBits OCR & E-Text Explained: Settings, Quality & Header Extraction
 {% endembed %}
@@ -15,7 +26,7 @@ To access the OCR settings:
 
 *   Navigate to: **Settings** → **Document Processing** → **OCR Settings**
 
-    <figure><img src="../../../.gitbook/assets/settings-ocr-nav-20261207.png" alt="Settings Document Processing list with an arrow pointing to OCR Settings"><figcaption><p>OCR Settings in the Document Processing group of the Settings sidebar.</p></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/settings-ocr-nav-20261207.png" alt="Settings sidebar with the Document Processing group expanded and OCR Settings highlighted"><figcaption><p>OCR Settings in the Document Processing group of the Settings sidebar.</p></figcaption></figure>
 
 ## OCR Quality
 
@@ -24,7 +35,7 @@ In this section, you can set the minimum document quality required for OCR proce
 If a document does not meet the defined quality level, DocBits provides three options for handling it:
 
 * **Run Anyway**\
-  The document will be processed regardless of its quality.
+  The document will be processed regardless of its quality. Poor scans can then produce wrong values.
 * **Run Again After Confirmation**\
   **DocBits** will pause and prompt you to confirm whether to proceed with processing.
 * **Throw Error**\
@@ -34,10 +45,12 @@ If a document does not meet the defined quality level, DocBits provides three op
 
 ## General OCR Settings
 
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207.png" alt="General OCR settings with the switches Use E-Text if available and Use DESKEW if available and the AI OCR Version dropdown"><figcaption><p>The general OCR settings: E-Text, DESKEW and AI OCR Version.</p></figcaption></figure>
+
 * **Use E-Text if Available**\
-  E-text is the text that is already embedded in digitally created ("born-digital") PDFs. When enabled, **DocBits** will use this embedded text instead of performing OCR. This improves both speed and accuracy, as the text is extracted directly without requiring OCR processing.
+  E-text is the text that is already embedded in digitally created ("born-digital") PDFs. When enabled, **DocBits** checks each page: pages that contain embedded text use this text instead of OCR, while scanned or image-based pages are still read with OCR. This is usually faster, because digital text does not need to be recognized. If the embedded text of a PDF is unusable (for example, garbled characters), DocBits reads the document with OCR instead. This setting is on by default. Turning it off sends every page through OCR.
 * **Use DESKEW if Available**\
-  This option automatically corrects the alignment of scanned documents. Straightening skewed images helps improve OCR accuracy.
+  This option automatically corrects the alignment of scanned documents. Straightening skewed images can improve OCR accuracy. It only concerns scanned pages and can slightly change how they are read.
 *   **AI OCR Version**\
     Selects which version of DocBits' AI text recognition reads your documents. Besides the numbered versions (**1\_2**, **2\_0**, **2\_1**), you can choose **Nexus** or **Nexus Classic**.
 
@@ -46,21 +59,21 @@ If a document does not meet the defined quality level, DocBits provides three op
 
     **Which one should I choose?** Use **Nexus** for new setups. If you already have extraction rules that were set up with an earlier OCR version, select **Nexus Classic**. Your existing rules then keep working exactly as before and you do not have to rebuild them.
 
-    You can also switch versions if you are not getting the results you expect or while you are investigating OCR quality. Hover over the help icon next to **AI OCR Version** to see a short explanation in the app.
+    You can also switch versions if you are not getting the results you expect or while you are investigating OCR quality. Hover over the help icon next to **AI OCR Version** to see a short explanation in the app. Switching versions applies to documents processed afterwards and can change the values that extraction rules find.
 
     <figure><img src="../../../.gitbook/assets/ocr-version-nexus.png" alt="General OCR settings with the AI OCR Version dropdown open, listing 1_2, 2_0, 2_1, Nexus and Nexus Classic"><figcaption><p>General OCR settings with the AI OCR Version dropdown open, listing 1_2, 2_0, 2_1, Nexus and Nexus Classic</p></figcaption></figure>
 
 ## OCR Settings for Tables
 
 * **Use AI Data for Tables if Available**\
-  When enabled, DocBits will use OCR data for tables instead of embedded electronic text (E-Text) — even if the **Use E-Text if Available** setting is turned on. Consider enabling it when table columns or amounts are read incorrectly from the embedded text of a PDF; check results on a few typical documents afterwards.
+  When enabled, the content of table cells (columns and amounts) is taken from the AI text recognition of the document instead of the text found by the table detection. It applies to documents that DocBits read with OCR, such as scans. For documents whose text was read from embedded E-Text, DocBits keeps using the embedded text for tables. The setting is on by default. If table values look wrong on scans, compare the result with the setting on and off on a few typical documents.
 
 ## OCR Settings for Header Fields
 
 * **Use Rules Extraction**\
-  DocBits will apply your predefined extraction rules for identifying header fields.
+  DocBits will apply your predefined extraction rules for identifying header fields. Turn it off only if you do not want trained rules to decide the values.
 * **Use AI Extraction**\
-  DocBits will use AI to automatically detect and extract header fields.
+  DocBits will use AI to automatically detect and extract header fields. Turn it off only if AI values should not be used for header fields.
 
 If both options are enabled, DocBits performs extraction in this order: **Rules Extraction → AI Extraction**.
 

@@ -1,45 +1,33 @@
 # Best Practices
 
-## Here are some best practices for script development in DocBits, such as keeping scripts modular, handling errors properly, and documenting the purpose and function of each script.
+Recommendations for scripts that run in DocBits document processing. For the mechanics, see [Script Activation and Management](script-activation-and-management.md) and [Scripting in DocBits](scripting-in-docbits/README.md).
 
-### Modular Development:
+## Keep each script small and single-purpose
 
-* Keep your scripts modular and well-structured.&#x20;
-* Break complex tasks into smaller, more manageable modules.&#x20;
-* Not only does this make your scripts easier to maintain and update, but it also allows you to reuse code and improve readability.
+* One script per task, for example "calculate due date" or "check supplier". Small scripts are easier to test, switch off and explain.
+* Several scripts on a document type run one after the other. Set the **Execution order** when one script depends on the result of another (lower numbers run first).
+* Give each script a name that says what it does.
 
-### Error Handling:
+## Choose the trigger deliberately
 
-* Implement robust error handling in your scripts.&#x20;
-* Make sure your code detects error cases and responds appropriately, whether by catching and logging errors, issuing helpful error messages, or taking action to recover.
+* Use `AFTER_FORMATTING` for checks and calculations on freshly processed documents; it runs once per processing run.
+* Use `ON_FIELD_CHANGE` only for rules that must react while a person edits a document, such as "required if". It runs every time a field changes, so keep these scripts short.
+* The list of triggers is in [Sample Scripts](scripting-in-docbits/sample-scripts/README.md#triggers).
 
-### Documentation:
+## Use the functions that DocBits provides
 
-* Document the purpose, functions, and usage of each script in detail.&#x20;
-* Describe what tasks the script performs, what inputs it expects, what outputs it generates, and how it integrates with the document processing workflow.&#x20;
-* Clear documentation makes it easier for other developers to understand and maintain your scripts.
+* Read and write values with `get_field_value()` and `set_field_value()` and check the result with `set_field_as_invalid()` and `set_field_as_valid()`, so users see a clear message on the field.
+* Guard calculations: a field can be empty, and `float("abc")` raises an error. Wrap conversions in `try` / `except ValueError` and use default values.
+* Do not rely on `print()`; its output goes to the server log and is not visible in the editor.
 
-### Commenting:
+## Test before you activate
 
-* Comment your code thoroughly to explain its functionality and logic.&#x20;
-* Use meaningful comments to explain important steps or complex parts of the code.&#x20;
-* This not only makes the code easier for others to understand, but also for yourself when making future changes or updates.
+* Test every new or changed script in a test organization with representative documents, including documents with empty fields and with unusual values.
+* A published version is read-only. Change it by creating a draft from **Version History**, test the draft, and then make it the active version. Keep the previous version available for going back.
+* Scripts that change statuses, create tasks or export documents have effects downstream. Test them with particular care.
 
-### Versioning:
+## Keep scripts safe and traceable
 
-* Implement an effective version control system for your scripts.&#x20;
-* This allows you to track changes, manage different versions, and revert to previous versions when needed.&#x20;
-* This is especially useful when multiple developers are working on the same scripts or when you want to test different iterations.
-
-### Security:&#x20;
-
-* Make sure your scripts are secure and free of potential security vulnerabilities.&#x20;
-* For example, avoid unsafe practices such as directly executing user input or storing sensitive information in plain text.&#x20;
-* Instead, implement security best practices and regularly audit your code for security vulnerabilities.
-
-
-
-By following these best practices for script development in DocBits, you can create efficient, reliable, and well-documented scripts that improve the functionality and security of your document processing workflow.
-
-
-
+* Do not put passwords, tokens or other secrets into a script.
+* Switch off a script that is no longer needed (**Inactive**) instead of leaving it active with an unclear purpose.
+* Add short comments that explain the business reason ("Supplier X always sends the net amount without freight"), not only what the code does.

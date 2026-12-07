@@ -1,18 +1,18 @@
 # Fulltext & Vector Search Functions
 
 {% hint style="info" %}
-**Available from version 11.48.0**
-
-These functions require the **OPENSEARCH\_ENABLED** license/preference to be activated for your organization. Without it, all functions throw a `RuntimeError("Fulltext search license is missing")`.
+**Prerequisite:** These functions need fulltext search to be enabled for your organization (the organization preference `OPENSEARCH_ENABLED`). Without it, every function raises `RuntimeError("Fulltext search license is missing")`. Ask your DocBits contact if you are not sure whether it is enabled.
 {% endhint %}
+
+Use these functions when a script has to look beyond the current document, for example to find an earlier invoice with the same number, to find similar documents, or to check a vendor against ERP master data.
+
+Scripts are created under **Settings → Document Types** (group **Document Processing**) by selecting **Scripts** on a document type; see [Script Activation and Management](../script-activation-and-management.md).
 
 Functions for searching document archives, finding similar documents, and querying ERP master data. These search across **all documents** of the organization — unlike `get_document_content()` which only reads the current document's text.
 
 {% hint style="success" %}
-**Security:** The `org_id` is automatically injected by the script sandbox. You never need to pass it — your scripts always operate within your own organization's data.
+**Security:** The search functions on this page take no `org_id` parameter. DocBits always searches within your own organization's data.
 {% endhint %}
-
-**Source:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -77,6 +77,10 @@ results = fulltext_search("Rechn", search_type="prefix",
 
 {% hint style="warning" %}
 **Empty query:** Passing an empty string returns `[]` immediately without making an HTTP call.
+{% endhint %}
+
+{% hint style="warning" %}
+**False hits:** The search looks at the complete text of all documents. A value such as an invoice number can also appear in another document, for example as a reference. Check the returned `vendor_name`, `doc_type` or `total_amount` before you act on a hit, and do not mark a document as invalid on a weak match alone.
 {% endhint %}
 
 {% hint style="info" %}

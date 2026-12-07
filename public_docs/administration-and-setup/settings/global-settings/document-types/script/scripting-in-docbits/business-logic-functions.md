@@ -1,8 +1,8 @@
 # Business Logic Functions
 
-Functions for lookups, PO matching, tasks, user/group management, and status changes.
+Use these functions when a script has to go beyond the document itself: check a supplier against master data, start PO matching, create an approval task for a user group, assign a sub-organization, or change the document status.
 
-**Source:** `module/script/helper/document_script_functions.py`
+Scripts are created under **Settings → Document Types** (group **Document Processing**) by selecting **Scripts** on a document type; see [Script Activation and Management](../script-activation-and-management.md). The variables used below (`document_data`, `tables_dict`, `org_id`, `user`) are supplied automatically; see [Context Variables](context-variables.md). `org_id` is the organization of the document, `user` is the user the script runs for, and `document_json` is the document itself.
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | User context |
 | `title` | `str` | Task title |
 | `description` | `str` | Description |
-| `priority` | `str/int` | Priority |
+| `priority` | `str/int` | Priority, for example `"HIGH"` or `"MEDIUM"` as used in the examples on this page |
 | `assigned_to_user_id` | `str/None` | Assigned user |
 | `assigned_to_group_id` | `str/None` | Assigned group |
 | `send_email` | `bool` | Send email notification |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Invoice amount: {amount} exceeds 50,000 threshold",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # the group must exist
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `doc_id` | `str` | Document UUID |
-| `status` | `str` | New status (e.g., `"error"`, `"ready_for_validation"`) |
+| `status` | `str` | New status, written as the internal status name (e.g., `"error"`, `"ready_for_validation"`, `"ready_for_export"`). Use only status names that appear on your dashboard. |
 | `message` | `str/None` | Status message |
 | `doc_classification_class` | `str/None` | For `CLASSIFIED` status: new document type |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**Caution:** Status changes trigger downstream actions (DocFlow workflows, status-change hooks). Only use when necessary.
+**Caution:** Status changes trigger downstream actions (DocFlow workflows, status-change hooks) and can start an export. Only use when necessary and test in a test organization first.
 {% endhint %}
 
 ---
@@ -315,7 +315,7 @@ if match:
 ```
 
 {% hint style="info" %}
-The result is cached for 60 seconds (TTL cache with max 128 entries).
+The text is cached for a short time (60 seconds). A script that runs again right after the text changed can still see the previous text.
 {% endhint %}
 
 ---

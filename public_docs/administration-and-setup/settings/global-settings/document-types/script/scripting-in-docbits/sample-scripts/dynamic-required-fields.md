@@ -6,7 +6,7 @@ Dynamically sets field requirements based on document content. In this example: 
 
 ## Trigger
 
-`ON_FIELD_CHANGE` on document type **INVOICE**
+`ON_FIELD_CHANGE` on document type **INVOICE**. The trigger is selected when you create the script; see [Sample Scripts](README.md#triggers). The currency `EUR` stands for your home currency; replace it with the currency your organization books in.
 
 ## Full Script
 

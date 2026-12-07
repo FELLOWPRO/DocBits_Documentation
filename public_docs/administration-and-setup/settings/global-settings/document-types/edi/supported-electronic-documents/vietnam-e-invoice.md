@@ -4,25 +4,23 @@ description: Unterstützung für das elektronische Dokument VIETNAM E-INVOICE in
 
 # 🇻🇳 VIETNAM E-INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Vietnam](vietnam.md). Die Bezeichnung nennt keine Veröffentlichungsversion. Prüfen Sie Namespace und Schema der Quelldatei, statt vorauszusetzen, dass alle Exporte der Steuerplattform dieselbe Struktur haben.
+Vietnamesische E-Rechnungen stammen von unterschiedlichen Rechnungsanbietern und Steuerplattformen, und ihre XML-Struktur kann voneinander abweichen. Die Bezeichnung nennt keine Veröffentlichungsversion; prüfen Sie daher den Namespace und das Schema der Datei, die Sie erhalten. Zur Konfigurationsprüfung siehe die Länderanleitung: [Vietnam](vietnam.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
-| ----------- | ---- |
+| --- | --- |
 | **Land / Region** | Vietnam |
 | **Dokumenttypen** | Rechnung |
 | **Format** | XML |
-| **Standard** | Vietnamese E-Invoice (General Department of Taxation) |
+| **Standard** | Vietnamese E-Invoice (Dekret 123/2020, Rundschreiben 78/2021) |
 
-Vietnam E-Invoice ist der Standard für elektronische Rechnungen, der von der General Department of Taxation gemäß Dekret 123/2020 und Rundschreiben 78/2021 vorgeschrieben wird. Alle Unternehmen in Vietnam müssen E-Rechnungen verwenden, die an das System der Steuerbehörde übermittelt und dort validiert werden. Jede Rechnung enthält einen eindeutigen Prüfcode.
+Vietnam E-Invoice ist der Standard für elektronische Rechnungen, der von der General Department of Taxation gemäß Dekret 123/2020 und Rundschreiben 78/2021 vorgeschrieben wird. Unternehmen in Vietnam stellen E-Rechnungen aus, die an das System der Steuerbehörde übermittelt und dort validiert werden; jede Rechnung enthält einen eindeutigen Prüfcode. Verwenden Sie diesen Eintrag für XML-E-Rechnungen, die Sie von vietnamesischen Lieferanten erhalten. DocBits liest die Rechnungsdaten aus der XML-Datei.
 
 ## Unterstützungsstatus
 
 | Komponente | Status |
-| ---------- | ------ |
+| --- | --- |
 | Vorschau | ✅ Unterstützt |
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
@@ -33,4 +31,5 @@ Vietnam E-Invoice ist der Standard für elektronische Rechnungen, der von der Ge
 
 ## Verwandte Themen
 
+* [Länderanleitung Vietnam](vietnam.md)
 * [Unterstützte elektronische Dokumente](./)

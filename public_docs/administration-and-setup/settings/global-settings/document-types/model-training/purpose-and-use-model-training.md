@@ -1,35 +1,20 @@
 # Zweck und Verwendung: Modelltraining
 
-Regelmäßiges Modelltraining ist entscheidend, um sicherzustellen, dass ein Belegverarbeitungssystem weiterhin effektiv und genau arbeitet, wenn sich Belegformate und -inhalte ändern.
+Das Modelltraining verbessert, wie DocBits Ihre Dokumente erkennt. Sie stellen PDF-Beispieldokumente eines Dokumenttyps bereit, starten das Training, und DocBits entscheidet damit für neue Dokumente, zu welchem Dokumenttyp und welcher Origin sie gehören.
 
-**Hier sind einige Hauptgründe für regelmäßiges Modelltraining:**
+## Wann Sie trainieren sollten
 
+* Neue Lieferanten oder Layouts werden als falscher Dokumenttyp klassifiziert.
+* Sie haben einen Dokumenttyp hinzugefügt und möchten, dass DocBits ihn automatisch erkennt.
+* Bei vielen Dokumenten eines Dokumenttyps muss der Typ manuell korrigiert werden.
 
+Training ist nicht bei jeder Änderung nötig. Fehlende oder falsche Feldwerte werden durch [Feldeinstellungen](../fields/README.md), [Skripte](../script/README.md) oder die Tabellen- und Extraktionskonfiguration behandelt, nicht durch das Modelltraining.
 
-**Anpassung an neue Formate:**
+## Was es ändert und worauf Sie achten sollten
 
-* Belege werden oft in verschiedenen Formaten erstellt, sei es PDF, Word, Excel oder andere.
-* Neue Versionen dieser Formate können zusätzliche Funktionen oder Änderungen in der Formatierung aufweisen, die das Verarbeitungssystem möglicherweise nicht erkennt, es sei denn, es wird entsprechend aktualisiert.
-* Durch regelmäßiges Training des Modells kann sich das System an diese neuen Formate anpassen, um eine reibungslose Verarbeitung zu gewährleisten.
+* DocBits trainiert außerdem jede Stunde automatisch neu, auch aus exportierten und manuell korrigierten Dokumenten. Ein Klick auf **Modell trainieren** lässt eine Änderung nur früher wirksam werden.
+* Das Training ändert das Modell Ihrer gesamten Organisation, nicht nur eines Dokumenttyps, und gilt nur für neue Dokumente. Bereits klassifizierte Dokumente werden nicht geändert. Es gibt kein Zurücksetzen und keinen Versionsverlauf des Modells.
+* Nach dem Training werden neue Dokumente mit dem aktualisierten Modell klassifiziert. Prüfen Sie anschließend einige Dokumente Ihrer wichtigsten Dokumenttypen, denn ein geändertes Modell kann auch ändern, wie andere Dokumente erkannt werden.
+* Nehmen Sie in einer Kundenumgebung Änderungen in einer Testorganisation vor und testen Sie sie dort, bevor Sie in der Produktion trainieren.
 
-**Anpassung an sich ändernde Inhalte:**
-
-* Der Inhalt von Belegen kann sich im Laufe der Zeit ändern, sei es aufgrund von Aktualisierungen von Geschäftsprozessen, Änderungen in Richtlinien oder neuen Industriestandards.
-* Regelmäßiges Training ermöglicht es dem Verarbeitungssystem, sich an diese Änderungen anzupassen und weiterhin genaue Ergebnisse zu liefern.
-
-**Optimierung der Genauigkeit:**
-
-* Durch das Training des Modells mit neuen Daten können Algorithmen und Modelle kontinuierlich verbessert werden, um die Genauigkeit der Belegverarbeitung zu erhöhen.
-* Dies ist besonders wichtig in Bereichen, in denen Präzision und Zuverlässigkeit entscheidend sind, wie z. B. bei der Verarbeitung von Finanzdokumenten oder medizinischen Aufzeichnungen.
-
-**Umgang mit Ausnahmen:**
-
-* Regelmäßiges Modelltraining ermöglicht es dem System, Ausnahmen und Randbedingungen besser zu identifizieren und zu handhaben.
-* Dies kann dazu beitragen, Fehler zu reduzieren und die Gesamtleistung des Systems zu verbessern.
-
-**Sicherstellung der Compliance:**
-
-* In Branchen mit strengen Compliance-Anforderungen ist es wichtig, dass das Belegverarbeitungssystem immer auf dem neuesten Stand ist, um gesetzliche Anforderungen zu erfüllen.
-* Regelmäßiges Training und Aktualisieren des Modells können dazu beitragen, dass das System den aktuellen Standards entspricht.
-
-Insgesamt ist regelmäßiges Modelltraining eine wesentliche Komponente für die Effektivität und Zuverlässigkeit eines Belegverarbeitungssystems. Es ermöglicht dem System, sich kontinuierlich an sich ändernde Anforderungen anzupassen und genaue Ergebnisse zu liefern, was wiederum die Effizienz und Produktivität verbessert.
+Nächste Schritte: [Beispieldokumente importieren](import-data-model-training.md), [Trainingsdaten verwalten](manage-training-data.md), [Das Modell testen](testing-the-model.md).

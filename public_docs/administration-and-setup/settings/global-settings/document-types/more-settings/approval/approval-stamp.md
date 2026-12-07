@@ -1,27 +1,28 @@
 # Genehmigungsstempel
 
-Ein Genehmigungsstempel ist eine Anmerkung im Genehmigungsworkflow, wenn die Option für den betreffenden Dokumenttyp aktiviert ist. Er hilft dem Prüfer nachzuvollziehen, wer ein Dokument wann genehmigt hat. Prüfen Sie die Anmerkung und das PDF-Ergebnis mit einer Testrechnung in dem Workflow, den Ihre Organisation tatsächlich verwendet.
+Der Genehmigungsstempel kennzeichnet ein Dokument als genehmigt. Ist die Option eingeschaltet und genehmigt ein Prüfer ein Dokument, setzt DocBits einen Stempel auf die Dokumentseite, der den Namen des Genehmigers sowie Datum und Uhrzeit der Genehmigung zeigt. Wer das Dokument oder das von Ihrem Workflow erzeugte Dokument-PDF öffnet, sieht, wer es wann freigegeben hat, ohne den Genehmigungsverlauf zu öffnen.
 
-## Option finden
+Der Stempel wird einmal je Dokument angebracht: Trägt das Dokument bereits einen Genehmigungsstempel, fügt eine weitere Genehmigung keinen zweiten hinzu. Er ist eine optionale Ergänzung des [Genehmigungsworkflows](README.md) und getrennt von **Zweite Genehmigung** und [Genehmigungsverlauf](approval-history.md); das Einschalten des einen schaltet die anderen nicht ein.
 
-1. Öffnen Sie mit einem Administratorkonto **Einstellungen → Dokumenttypen**. Suchen Sie den Dokumenttyp, den Sie konfigurieren möchten, z. B. **Rechnung**, und wählen Sie das **Zahnradsymbol** auf dieser Karte. Es öffnet **Weitere Einstellungen** für diesen Dokumenttyp.
+## Den Stempel einschalten
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-de-20261031.png" alt="Rechnungskarte der aktuellen deutschen Oberfläche mit Aktivieren, Extraktion und dem Zahnrad für Weitere Einstellungen"><figcaption><p>Echte Rechnungskarte aus der deutschen Dev-Oberfläche. Das Zahnrad öffnet Weitere Einstellungen; kein Steuerelement wurde geändert.</p></figcaption></figure>
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
+2. Wählen Sie auf der Karte des Dokumenttyps, zum Beispiel **Rechnung**, das **Zahnrad-Symbol**, um **Weitere Einstellungen** zu öffnen.
 
-   **Aktivieren** steuert die Verfügbarkeit des Dokumenttyps, **Extraktion** dessen Extraktionsmodus. Die Links im Kartenfuß öffnen eigene Bereiche: **Layouts**, **Felder**, **Tabellen**, **Validierungsregeln**, **Transformationsregeln**, **Skripte**, **Modell Training**, **E-Doc**, **Untertypen von Dokumenten** und **Logs**. Welche Links verfügbar sind, hängt von den Modulen und Einstellungen des Dokumenttyps ab. Zum Genehmigungsstempel gelangen Sie über das Zahnrad.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-de-20261031.png" alt="Karte des Dokumenttyps Rechnung mit dem Zahnrad-Symbol, das Weitere Einstellungen öffnet"><figcaption><p>Das Zahnrad-Symbol auf der Dokumenttyp-Karte öffnet Weitere Einstellungen.</p></figcaption></figure>
 
-2. Klappen Sie in **Weitere Einstellungen** den Bereich **Genehmigung & Ablehnung** auf. Suchen Sie **Genehmigungsstempel** neben **Erste Genehmigung**, **Zweite Genehmigung** und **Genehmigungsverlauf**. Die Aufnahme zeigt die vorhandene Einstellung des Stempels **ausgeschaltet**; in Ihrer Organisation kann ein anderer Zustand gelten. Sie zeigt kein genehmigtes Dokument.
+3. Klappen Sie **Genehmigung & Ablehnung** auf und schalten Sie **Genehmigungsstempel** ein. Der Schalter steht neben **Erste Genehmigung**, **Zweite Genehmigung** und **Genehmigungsverlauf**. Die Einstellung wird gespeichert, sobald Sie den Schalter umlegen, und gilt nur für diesen Dokumenttyp.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-de-20261031.png" alt="Aktueller deutscher Bereich Genehmigung und Ablehnung der Rechnung mit ausgeschaltetem Genehmigungsstempel und weiteren Workflow-Optionen"><figcaption><p>Echte deutsche Dev-Ansicht von Genehmigung &amp; Ablehnung. Die Schalterzustände wurden ausschließlich gelesen.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-de-20261031.png" alt="Karte Genehmigung und Ablehnung mit dem Schalter Genehmigungsstempel neben den übrigen Genehmigungsoptionen"><figcaption><p>Die Karte Genehmigung &#x26; Ablehnung. Der Genehmigungsstempel ist hier ausgeschaltet.</p></figcaption></figure>
 
-   **Erste Genehmigung**, **Vor dem Export genehmigen V2**, **Zweite Genehmigung** und **Genehmigungsverlauf** sind vom Stempel getrennte Workflow-Einstellungen. Die angezeigten Design-Links öffnen die jeweiligen Editoren für Genehmigungs-, Überprüfungs- oder Ablehnungsformulare. Um die Stempel-Einstellung anzusehen, müssen Sie diese Editoren nicht öffnen.
+Der Stempel wird gesetzt, wenn ein Dokument genehmigt wird; er erscheint daher nur bei Dokumenten, die einen Genehmigungsschritt durchlaufen.
 
-3. Ändern Sie **Genehmigungsstempel** erst, nachdem Sie den Ablauf von Genehmigungen und Exporten in Ihrer Organisation abgestimmt haben. **Eine Schalteränderung speichert die Einstellung sofort.** Halten Sie den vorherigen Zustand fest, damit Sie die Wirkung an einer Testrechnung überprüfen können.
+## Was Sie prüfen sollten
 
-## Eine Genehmigung prüfen
+* Genehmigen Sie ein Testdokument dieses Typs mit einem berechtigten Konto, öffnen Sie es erneut und prüfen Sie, ob der Stempel den erwarteten Namen und das erwartete Datum zeigt.
+* Lädt oder exportiert Ihr Prozess das Dokument als PDF, prüfen Sie auch diese Datei, denn das PDF, das Ihr Workflow verwendet, entscheidet, ob der Stempel dort sichtbar ist.
+* Fehlt der Stempel, prüfen Sie den Dokumenttyp, den Genehmigungsstatus des Dokuments und den Schalter.
 
-Schicken Sie eine synthetische Rechnung dieses Dokumenttyps durch den konfigurierten Genehmigungsworkflow. Genehmigen Sie sie im Genehmigungsschritt dieses Workflows mit einem berechtigten Testkonto. Öffnen Sie das genehmigte Dokument erneut und prüfen Sie, ob die Anmerkung den erwarteten Namen und das Datum enthält. Prüfen Sie auch das heruntergeladene PDF, das Ihr Workflow tatsächlich verwendet. Fehlt der Stempel, prüfen Sie Dokumenttyp, Genehmigungsstatus, Einstellung und Exportkonfiguration.
-
-Ein Genehmigungsstempel ist von **Zweiter Genehmigung** und **Genehmigungsverlauf** getrennt. Das Aktivieren einer Option beweist nicht, dass die anderen konfiguriert sind. Die verfügbaren Dashboard-Downloadaktionen und das IDM-Exportformat hängen von der Umgebung ab und wurden für diese Seite nicht geprüft; dieser Leitfaden verspricht daher keine bestimmten Beschriftungen im Downloadmenü und keinen automatischen IDM-Output.
-
-Die beiden Aufnahmen zeigen echte deutsche Dev-Ansichten. Bei dieser Prüfung wurde kein Schalter geändert und kein Dokument genehmigt oder exportiert. Der gestempelte Endzustand benötigt eine eigene synthetische Testrechnung im genehmigten Zustand.
+{% hint style="info" %}
+Der Stempel enthält den Namen des genehmigenden Benutzers. Berücksichtigen Sie das, bevor Sie genehmigte Dokumente an externe Parteien weitergeben.
+{% endhint %}

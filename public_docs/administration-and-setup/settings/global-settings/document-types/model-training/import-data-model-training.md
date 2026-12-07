@@ -1,46 +1,27 @@
-# Datenimport: Modelltraining
+# Beispieldokumente für das Modelltraining importieren
 
-## Beispiele vorbereiten, importieren und prüfen
+<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-de-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-de-light-20261029.png" alt="Diagramm der Importschritte: PDF-Dokumente vorbereiten, das Format wählen, sie in die Trainingsliste importieren"></picture><figcaption><p>Beispieldokumente vorbereiten, importieren und prüfen</p></figcaption></figure>
 
-<figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-04-trainingsimport-de-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-04-trainingsimport-de-light-20261029.png" alt="Beispiele vorbereiten, importieren und prüfen"></picture><figcaption><p>Beispiele vorbereiten, importieren und prüfen</p></figcaption></figure>
+Der Import fügt der Trainingsliste eines Dokumenttyps Beispieldokumente hinzu. Importierte Muster verwendet **Modell trainieren** zusammen mit den Trainingsbeispielen, die DocBits automatisch aus Ihren verarbeiteten Dokumenten sammelt.
 
-Wählen Sie repräsentative Beispielbelege, bereiten Sie die verfügbaren Importoptionen vor und kontrollieren Sie den Importstatus. Erst erfolgreich importierte Beispiele stehen für das weitere Training bereit. Klären Sie Importfehler vor dem nächsten Schritt und halten Sie unabhängige Testbelege vom Trainingsdatensatz getrennt.
+## Die Dokumente vorbereiten
 
+* Verwenden Sie PDF-Dateien. Andere Dateitypen werden mit der Meldung abgelehnt, dass nur PDF-Dateien hochgeladen werden können.
+* Wählen Sie Dokumente, die die Layouts, Sprachen und Lieferanten repräsentieren, die Sie verarbeiten. Mehrere verschiedene Beispiele sind besser als viele Kopien desselben Layouts.
+* Entfernen Sie Duplikate. Ein Dokument, das bereits in der Liste steht, wird als „already uploaded“ abgelehnt.
+* Halten Sie Dokumente zum Testen getrennt von den Trainingsdokumenten. Siehe [Das Modell testen](testing-the-model.md).
 
-Verwenden Sie diese Seite, um Beispiel-PDFs für einen Dokumenttyp hinzuzufügen und anschließend sein Klassifizierungsmodell zu trainieren oder zu testen. Sie benötigen Zugriff auf **Einstellungen** und **Dokumenttypen**. Den Zweck der Trainingsfunktionen finden Sie unter [Zweck und Verwendung: Modelltraining](purpose-and-use-model-training.md).
+## Die Dokumente importieren
 
-## Den Dokumenttyp öffnen
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte des Dokumenttyps **Model Training**.
+2. Klicken Sie auf **Import**. Der Dialog **Document Uploader** öffnet sich.
+3. Wählen Sie das **Amount & Date Format**, das zu den Dateien passt. Es wird als Origin des Musters gespeichert, und das ist es, was DocBits für die Origin Ihrer Dokumente lernt. `1.234,56` und `1,234.56` verwenden zum Beispiel unterschiedliche Trennzeichen, und `05/06/2026` wird gemäß dem gewählten Format gelesen.
+4. Ziehen Sie die PDF-Dateien in den Dialog oder wählen Sie sie über das Upload-Feld aus.
 
-1. Wechseln Sie zu **Einstellungen → Dokumenttypen**.
-2. Suchen Sie den Dokumenttyp, den Sie trainieren möchten. Wählen Sie in seiner Zeile **Modell Training**. Das folgende Beispiel verwendet **Rechnung**.
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-de.png" alt="Dialog Document Uploader der Seite Modell trainieren mit der Auswahl Amount &#x26; Date Format, dem Bereich zum Ablegen von Dateien und dem Upload-Feld; keine Dateien ausgewählt"><figcaption><p>Der Dialog <strong>Document Uploader</strong>: Wählen Sie das Betrags- und Datumsformat und dann die Dateien.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc646-document-types-de-20261011.png" alt="Zeile Rechnung auf der Seite Dokumenttypen mit dem Link Modell Training"><figcaption><p>Modell Training öffnen Sie über den gewählten Dokumenttyp.</p></figcaption></figure>
+Nach dem Upload erscheinen die Dokumente in der Trainingsliste. Wird der Upload abgelehnt, nennt die Meldung den Grund (falscher Dateityp oder bereits hochgeladen).
 
-Die übrigen Steuerelemente auf dieser Karte haben andere Zwecke: **Aktivieren** schaltet den Dokumenttyp ein, **Extraction** wechselt seinen Extraktionsmodus, das Zahnrad öffnet seine Einstellungen, und die übrigen Links öffnen andere Konfigurationsbereiche. Nur um Modell Training zu öffnen, müssen Sie nichts davon ändern.
+## Nächster Schritt
 
-Die Seite **Trainingsmodel** zeigt die Anzahl der Beispiele und eine Liste der hochgeladenen Trainingsdokumente. Im gezeigten Beispiel enthält die Liste fünf PDF-Dokumente; Ihre Organisation kann andere Dokumente und Zahlen anzeigen.
-
-<figure><img src="../../../../../.gitbook/assets/dbdc646-model-training-de-20261011.png" alt="Seite Trainingsmodel der Rechnung mit Beispielanzahl sowie den Schaltflächen Import, Trainingsmodel, Test-Klassifizierung und der Dokumentenliste"><figcaption><p>Die drei Aktionen befinden sich oben rechts über der Trainingsliste.</p></figcaption></figure>
-
-## Beispiel-PDFs importieren
-
-1. Wählen Sie **Import**.
-2. Wählen Sie das **Betrag und Datumsformat**, das zum Beispieldokument passt. Wählen Sie zum Beispiel **United States** für US-Nummern- und Datumsformate. Diese Auswahl sagt DocBits, wie Werte im hochgeladenen Dokument zu lesen sind; sie ändert nicht die Sprache der App.
-3. Ziehen Sie PDF-Dateien in den Dialog oder wählen Sie sie über **Upload** aus. Der aktuelle Import für Beispieldokumente akzeptiert **PDF-Dateien**; andere Dateitypen werden abgelehnt. Mit der Auswahl der Dateien beginnt der Upload.
-4. Schließen Sie den Dialog und prüfen Sie, ob die Dokumente in der Trainingsliste erscheinen. Meldet DocBits einen Upload-Fehler oder dass ein Dokument bereits existiert, korrigieren Sie die Datei oder wählen Sie ein anderes Beispiel, bevor Sie fortfahren.
-
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-de.png" alt="Import-Dialog mit Auswahlfeld für Betrag und Datumsformat, Ablehn-Bereich für Dateien und Upload-Feld"><figcaption><p>Wählen Sie das Format, bevor Sie Beispiel-PDFs auswählen.</p></figcaption></figure>
-
-<figure><img src="../../../../../.gitbook/assets/dbdc646-format-menu-de-20261011.png" alt="Menü Betrag und Datumsformat mit Ländern und Regionen, darunter Germany und United Kingdom"><figcaption><p>Wählen Sie das Format des Dokuments, nicht Ihre bevorzugte Oberflächensprache.</p></figcaption></figure>
-
-Aktionen zu importierten Beispielen finden Sie unter [Trainingsdaten verwalten](manage-training-data.md).
-
-## Das Modell trainieren und prüfen
-
-Wenn die gewünschten Beispiel-PDFs in der Liste stehen, wählen Sie **Trainingsmodel**. DocBits kann das Training im Hintergrund verarbeiten; warten Sie die Abschlussmeldung ab, bevor Sie das neue Modell als fertig betrachten. Die Beispielanzahl und eine auf dieser Seite angezeigte Plan-Grenze gehören zu Ihrer Organisation.
-
-Um die Klassifizierung zu prüfen, wählen Sie **Test-Klassifizierung** und laden Sie in dem Dialog eine separate Beispiel Datei hoch. Nach der Verarbeitung zeigt DocBits, ob der vorhergesagte Dokumenttyp mit dieser Seite übereinstimmt, und meldet Einzelheiten zur Klassifizierung. Der leere Test-Dialog unten wird ohne hochgeladene Datei gezeigt.
-
-<figure><img src="../../../../../.gitbook/assets/dbdc646-test-dialog-de-20261011.png" alt="Dialog Test-Klassifizierung mit Bereich zum Ablegen von Dateien und Upload-Feld"><figcaption><p>Mit Test-Klassifizierung prüfen Sie das Modell mit einem weiteren Dokument.</p></figcaption></figure>
-
-Zur Deutung des Ergebnisses siehe [Das Modell testen](testing-the-model.md). Wenn das Ergebnis schlecht ist, prüfen Sie die [Trainingsdaten](manage-training-data.md) und die [Fehlerbehebung](README.md), bevor Sie weitere Beispiele hinzufügen.
+Enthält die Liste genügend verschiedene Dokumente, klicken Sie auf der Seite [Modelltraining](README.md) auf **Modell trainieren**. Es gibt keine feste Mindestzahl an Dokumenten. Das Training gilt für Ihre gesamte Organisation, nicht nur für diesen Dokumenttyp.

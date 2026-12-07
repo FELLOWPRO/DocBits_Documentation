@@ -1,23 +1,34 @@
 # ZUGFeRD-Überblick
 
-## Einführung
+ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) ist ein deutscher E-Rechnungsstandard. Eine ZUGFeRD-Rechnung ist eine PDF/A-3-Datei, die ihre Rechnungsdaten als strukturiertes XML (UN/CEFACT Cross Industry Invoice, CII) im PDF mitführt. Factur-X ist das französische Gegenstück und verwendet dasselbe CII-Vokabular.
 
-ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) ist ein deutscher E-Invoicing-Standard, der auf der UN/CEFACT Cross Industry Invoice (CII) und der ISO-Norm 19005-3 (PDF/A-3) basiert. Er kombiniert strukturierte Rechnungsdaten mit einer PDF-Datei.
+DocBits liest das eingebettete XML, statt die gedruckte Seite zu interpretieren. Es extrahiert die Felder, erzeugt eine lesbare Vorschau und gleicht die Felder mit Ihrem ERP-Export ab (für Infor ERP / SAP über OAGIS Business Object Documents, BOD). Nutzen Sie diese Seite, wenn Sie wissen möchten, welche XML-Elemente in welchem DocBits-Feld landen, oder wenn Sie die Zuordnung anpassen müssen.
 
-DocBits extrahiert Felder aus ZUGFeRD-Dokumenten und gleicht sie mit Infor ERP-Systemen (M3, LN) unter Verwendung von OAGIS BOD-Standards ab.
+**Wo Sie es finden:** **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Rechnung → E-Doc**, öffnen Sie dann unter **Germany** das Format ZUGFeRD oder Factur-X / ZUGFeRD (siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md)). Wie Sie Transformation, Preview und Extraction Paths ändern, steht unter [ZUGFeRD-Konfiguration](configuration.md).
 
 ## Unterstützte ZUGFeRD-Versionen
 
-DocBits unterstützt mehrere Versionen des ZUGFeRD-Standards:
+Die E-Doc-Verwaltung listet diese ZUGFeRD-Formate unter Germany auf. Jedes Format hat eigene Transformation, Preview und Extraction Paths. Die genaue Liste einschließlich aller Profile (MINIMUM, BASIC WL, BASIC, EN16931 und EXTENDED) steht in der [Anleitung Deutschland](../supported-electronic-documents/germany.md).
 
-* [ZUGFeRD 1.0](README.md)
-* [ZUGFeRD 2.0](README.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
-* [ZUGFeRD 2.2](README.md)
-* [ZUGFeRD 2.3](README.md)
-* [ZUGFeRD 2.3.2](README.md)
+| Version | Was anders ist | Wo sich die Pfade unterscheiden |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Ursprüngliche Version mit dem älteren CII-Vokabular. | Wurzelelement `CrossIndustryDocument`. Der Dokumenttyp wird aus `HeaderExchangedDocument/TypeCode` gelesen und die Bestellreferenz aus `ApplicableSupplyChainTradeAgreement`. Die 2.x-Tabellen unten gelten nicht eins zu eins. |
+| ZUGFeRD 2.0 | Erste an EN 16931 angelehnte Version; verwendet die UN/CEFACT-CII-D16B-Struktur. | Wurzelelement `CrossIndustryInvoice`; die Pfade in den Tabellen unten gelten. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Weitere Veröffentlichungen der 2.x-Linie, verfügbar mit den Profilen MINIMUM, BASIC WL, BASIC, EN16931 und EXTENDED. | Gleiche Logik für Dokumenttyp und Untertyp wie bei 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Als eigenes Format mit denselben Profilen aufgeführt. | Prüfen Sie die Extraction Paths des Formats in E-Doc. |
+| ZUGFeRD 2.5 CII und 2.5 UBL | Zwei getrennte Formate: die CII-Variante und eine UBL-Variante. | Die Tabellen unten beschreiben CII-Pfade. Die UBL-Variante hat eigene Extraction Paths. |
 
-## Vollständige Kopffeldzuordnung
+{% hint style="info" %}
+Factur-X und ZUGFeRD teilen das CII-Vokabular, aber eine Factur-X-Veröffentlichungsnummer ist keine ZUGFeRD-Versionsnummer. Die [Anleitung Frankreich](../supported-electronic-documents/france.md) listet die Factur-X-Veröffentlichungen getrennt auf. Siehe auch [Factur-X / ZUGFeRD: keine Veröffentlichungsversion erfinden](../supported-electronic-documents/README.md#factur-x--zugferd-keine-veroffentlichungsversion-erfinden).
+{% endhint %}
+
+## Feldreferenz
+
+Die beiden Referenzabschnitte unten listen die CII-Pfade, die DocBits liest, das DocBits-Feld, das den Wert erhält, und das passende Infor-BOD-Feld. Die Spalte **Infor-BOD-Feld** ist nur relevant, wenn Sie in Infor ERP / SAP exportieren. Klappen Sie einen Abschnitt auf, um die Tabelle zu sehen.
+
+<details>
+
+<summary>Kopffelder (Rechnungsnummer, Daten, Lieferant, Käufer, Zahlung, Beträge, Steuer)</summary>
 
 ### Rechnungsidentifikation
 
@@ -28,9 +39,9 @@ DocBits unterstützt mehrere Versionen des ZUGFeRD-Standards:
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE` | `DocumentDateTime` | DATE | Rechnungsausstellungsdatum |
 | `ExchangedDocument/IncludedNote` | `INVOICE_NOTE` | `Note` | STRING | Rechnungsanmerkungen |
 
-### Dokumenttyp & Untertyp (TRA-gesteuert)
+### Dokumenttyp und Untertyp
 
-> Dieselbe Logik gilt für **Factur-X** — Factur-X 1.x verwendet das gleiche CII-Vokabular wie ZUGFeRD 2.x, sodass der unten beschriebene dynamische Block für beide ausgegeben wird.
+Dieselbe Logik gilt für **Factur-X**: Factur-X 1.x verwendet dasselbe CII-Vokabular wie ZUGFeRD 2.x.
 
 Zusätzlich zum rohen `INVOICE_TYPE_CODE` erzeugt das Standard-TRANSFORMATION-XSLT einen kanonischen `<INVOICE>`-Baum mit zwei abgeleiteten Feldern:
 
@@ -132,7 +143,11 @@ Das Standard-TRANSFORMATION-XSLT verteilt `ApplicableTradeTax`-Blöcke auf drei 
 | `ApplicableTradeTax/BasisAmount` (Stufe 3) | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Nettobetrag zum Nullsatz |
 | `ApplicableTradeTax/CalculatedAmount` (Stufe 3) | `TAX_AMOUNT_3` | `TaxAmount3` | AMOUNT | Steuerbetrag zum Nullsatz |
 
-## Vollständige Positionszuordnung (Tabelle)
+</details>
+
+<details>
+
+<summary>Positionen (Tabellenspalten) und Abschläge und Zuschläge auf Positionsebene</summary>
 
 ### Positionsidentifikation
 
@@ -200,6 +215,8 @@ Das Standard-TRANSFORMATION-XSLT verteilt `ApplicableTradeTax`-Blöcke auf drei 
 | `SpecifiedTradeProduct/OriginTradeCountry/ID` | `COUNTRY_OF_ORIGIN` | `CountryOfOrigin` | STRING | Ursprungsland |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Produktmerkmal |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime` | `DELIVERY_DATE` | `ActualDeliveryDate` | DATE | Lieferdatum der Position |
+
+</details>
 
 ## Verwendete Regeln und Aktivierung
 

@@ -1,30 +1,10 @@
 # 分类与提取
 
-[AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md) · [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
-
-## 哪个设置作用于哪个处理步骤？
-
-<figure><img src="../../../../.gitbook/assets/process-extraction-zh-20261028.png" alt="从文件到识别数据：分别查看文档类型、数据源和提取路径。"><figcaption><p>分别查看文档类型、数据源和提取路径。该图是示意性的；您组织的活动设置决定实际行为。</p></figcaption></figure>
-
-分类回答的是**“这是什么类型的文档？”**这个问题。提取回答的是**“它包含哪些值？”**。本页上的设置影响处理过程中的不同环节，不应把它们理解为一个统一的 AI 开关。
-
-1. **准备输入:** 对于 PDF，可以使用已有的文本或 OCR；受支持的电子文档可以提供结构化值。已启用的拆分可以根据配置的条形码或二维码条件，把收到的文档分开。
-2. **确定文档类型:** 分类规则和模型把文档归入某个类型，并在必要时归入某个子类型。这一归类要与后续的字段和表格提取区分开来。
-3. **提取值:** 表格可能根据配置和适用的已保存规则走不同路径。标题字段有自己的来源标示。因此，仅凭所选的 AI 模型并不能解释每一行或每一个字段值。
-4. **追踪结果:** 在验证界面中，检查包含这些行的表格选项卡是哪一个，以及某个标题字段的来源标示是什么。如果缺少某个处理步骤，请在更改设置之前阅读文档日志。
-
-### 区分规则路径与 AI 路径
-
-合适的已保存表格规则可以决定相应模板或供应商的表格提取。在没有合适规则的情况下，如果已启用 AI 表格提取，就可以走 AI 路径。个别列可以有自己的 AI 选项。某个标题字段来自 AI，并不意味着整张表格都来自 AI。
-
-[使用了哪条提取路径？](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) 这份诊断指南解释了选项卡、来源标识和协议。页面 [AI 模型](ai-model.md) 说明了组织标准以及与模板相关的覆盖设置。
-
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="分类与提取，包含 General、Classification Rules 和 AI Models，以及 Document Splitting 和 Document Processing"><figcaption><p>General 包含处理设置。此处能看到 AI Models，是因为该模块已启用；它的自定义分类模型与提取层级选择器是相互独立的。已存储的条形码模式已被遮盖。</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
-
 ## 概述
 
-在**分类与提取**设置中，您可以：
+**分类与提取**控制 DocBits 如何识别收到的文档属于哪种类型（分类），以及如何从中读取值和表格（提取）。管理员使用它为整个组织调整拆分、表格提取、金额比较和自动分配文档类型。更改会影响之后处理的文档。
+
+在这些设置中，您可以：
 
 * 控制上传的文档如何被**拆分**，以及处理多少页
 * 为金额比较配置**金额格式**
@@ -43,9 +23,34 @@
 
 ## 访问分类与提取设置
 
-前往 **Settings → Document Types → Classification and Extraction**。
+前往**设置** → **文档处理** → **分类与提取**。
+
+## 哪个设置作用于哪个处理步骤？
+
+<figure><img src="../../../../.gitbook/assets/process-extraction-zh-20261028.png" alt="从文件到识别数据的流程：输入、文档类型、提取的值和结果"><figcaption><p>各处理步骤中的分类与提取。该图是示意性的；您组织的活动设置决定实际行为。</p></figcaption></figure>
+
+分类回答的是**“这是什么类型的文档？”**这个问题。提取回答的是**“它包含哪些值？”**。本页上的设置影响处理过程中的不同环节，不应把它们理解为一个统一的 AI 开关。
+
+1. **准备输入:** 对于 PDF，可以使用已有的文本或 OCR；受支持的电子文档可以提供结构化值。已启用的拆分可以根据配置的条形码或二维码条件，把收到的文档分开。
+2. **确定文档类型:** 分类规则和模型把文档归入某个类型，并在必要时归入某个子类型。这一归类要与后续的字段和表格提取区分开来。
+3. **提取值:** 表格可能根据配置和适用的已保存规则走不同路径。标题字段有自己的来源标示。因此，仅凭所选的 AI 模型并不能解释每一行或每一个字段值。
+4. **追踪结果:** 在验证界面中，检查包含这些行的表格选项卡是哪一个，以及某个标题字段的来源标示是什么。如果缺少某个处理步骤，请在更改设置之前阅读文档日志。
+
+### 区分规则路径与 AI 路径
+
+合适的已保存表格规则可以决定相应模板或供应商的表格提取。在没有合适规则的情况下，如果已启用 AI 表格提取，就可以走 AI 路径。个别列可以有自己的 AI 选项。某个标题字段由 AI 填写，并不意味着表格也是由 AI 提取的；标题字段和表格是分别决定的。
+
+[使用了哪条提取路径？](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) 这份诊断指南解释了选项卡、来源标识和协议。页面 [AI 模型](ai-model.md) 说明了组织标准以及与模板相关的覆盖设置。
+
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="分类与提取，包含 General、Classification Rules 和 AI Models，以及 Document Splitting 和 Document Processing"><figcaption><p>General 包含处理设置。此处能看到 AI Models，是因为该模块已启用；它的自定义分类模型与提取层级选择器是相互独立的。</p></figcaption></figure>
+<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
+
 
 ## General
+
+{% hint style="warning" %}
+此处的设置适用于整个组织以及之后处理的文档。更改设置后，请重新启动文档以重新提取。
+{% endhint %}
 
 **General** 选项卡把设置分为可折叠的区块。大多数控件在值发生变化时即保存。更改后的非空 **Barcode Pattern** 使用其验证/**Save** 操作，而表格提取版本变更需要确认。编辑控件前，请先了解组织情况与预期行为。
 
@@ -56,7 +61,7 @@
 * **Do not split uploaded documents** – 默认值；文档作为一个文件处理。
 * **Split by Barcode/QR-Code** – 在每个检测到的条形码处拆分文档。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting，包含条形码和二维码拆分、所选的条形码类型以及被遮盖的 Barcode Pattern 字段"><figcaption><p>更改拆分方式和条形码类型前请先核对。组织专用的模式已被遮盖；未更改任何值。</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting，包含条形码和二维码拆分、所选的条形码类型以及被遮盖的 Barcode Pattern 字段"><figcaption><p>更改拆分方式和条形码类型前请先核对。</p></figcaption></figure>
 <!-- English source image: dbdc-193-document-splitting-en-20261030.png -->
 
 选择 **Split by Barcode/QR-Code** 时，会再出现两个字段：
@@ -85,10 +90,13 @@
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting，包含 Allow Rounding During Amount Comparison 和 Require Exact Match for Amount Comparison"><figcaption><p>此示例中两个金额比较开关均为关闭状态。更改任一开关前请先核对预期的策略。</p></figcaption></figure>
 <!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
 
-* **Allow Rounding During Amount Comparison** – 启用时允许 ±0.5 的容差。禁用时为 ±0.05。
-* **Require Exact Match for Amount Comparison** – 启用时金额必须完全一致，零容差。禁用时为 ±0.05。
+| Allow Rounding | Require Exact Match | 比较金额时允许的差异 |
+| --- | --- | --- |
+| 关 | 关 | ±0.05（默认行为） |
+| 开 | 关 | ±0.5 |
+| 关 | 开 | 无，金额必须完全一致 |
 
-两个开关同时只能有一个处于启用状态；启用其中一个会禁用另一个。
+两个开关同时只能有一个处于启用状态；启用其中一个会禁用另一个。仅当您的主数据和采购订单中的金额精确到分且完全相同时，才选择精确匹配。
 
 ### Table Extraction
 
@@ -103,7 +111,7 @@
 
 您可以通过启用 **Table Extraction** 或 **AI Table Extraction** 来从文档中提取表格。已训练的表格（无论基于 AI 还是手动训练）始终与特定供应商绑定。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="规则表格提取和 AI 表格提取的提取控件、vision 模式、结构化提取、隐藏字段以及 AI 模型选择器"><figcaption><p>提取层级选择器位于 General → Extraction 内。下方显示供应商覆盖表的表头；现有行数据已被遮盖，未更改任何设置。</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="规则表格提取和 AI 表格提取的提取控件、vision 模式、结构化提取、隐藏字段以及 AI 模型选择器"><figcaption><p>提取层级选择器位于 General → Extraction 内。</p></figcaption></figure>
 <!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
 
 **Table Extraction:** 启用基于规则的表格提取。表格在验证界面（*Go to table extraction view*）按供应商训练。\
@@ -118,10 +126,12 @@
 * **Hybrid (text and images)** – 在同一请求中组合文本层和页面图像。
 * **Auto (decided per document)** – DocBits 为每份文档选择仅文本或混合输入。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="当前英文 Vision 下拉列表，显示 Off (text only)、Images only、Hybrid (text and images) 和 Auto (decided per document)"><figcaption><p>当前英文 Dev 菜单中的四种输入模式。该菜单被打开并关闭，未选择其他模式；未运行任何提取。</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="当前英文 Vision 下拉列表，显示 Off (text only)、Images only、Hybrid (text and images) 和 Auto (decided per document)"><figcaption><p>四种输入模式。</p></figcaption></figure>
 <!-- English source image: dbdc-3-four-vision-options-en-20261031.png -->
 
 **Use Structured Extraction (AI):** 该开关设置组织的结构化输出默认值。请求的列取决于三态 Use AI 选择；模板覆盖和供应商训练也有影响。请阅读完整的 [Structured Output for Tables 配置、预览与示例指南](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)。
+
+<figure><img src="../../../../.gitbook/assets/structured-output-settings-zh-20261104.png" alt="当前提取控件。此现存配置中 Structured Output 为关闭，因此不显示架构预览。"><figcaption><p>当前提取控件。此现存配置中 Structured Output 为关闭，因此不显示架构预览。</p></figcaption></figure>
 
 **Table Extraction for Costing Element:** 启用后，DocBits 可以在行项目层面从表格中提取成本要素并相应分类。\
 详细说明见 [here](table-extraction-for-costing-element.md)。
@@ -172,7 +182,7 @@
 | Auto extract tax code | `AUTO_EXTRACT_TAX_CODE` | `true` / `false` |
 | Save extraction rules (Admin only) | `ONLY_ADMIN_CAN_SAVE_RULES` | `true` / `false` |
 | Extract hidden fields | `EXTRACT_HIDDEN_FIELDS` | `true` / `false` |
-| AI Model | `AI_MODEL` | `gpt-6-sol`（Full）、`gpt-6-luna`（Fast）、`qwen3.8-max`（Nexus）、`glm-5.3-flash`（Nexus Flash）、`auto`（Auto）、`auto-nexus`（Auto Nexus） |
+| AI Model | `AI_MODEL` | 层级名称：Full、Fast、Nexus、Nexus Flash、Auto、Auto Nexus（通过 AI Model 选择器设置；存储的技术值由 DocBits 管理） |
 | Table extraction version（确认对话框） | `TBL_EXT_VERSION` | 版本字符串 |
 | OCR Settings → Use AI data for tables if available | `USE_AI_DATA_FOR_TABLE` | `true` / `false` |
 | OCR Settings → Use E-Text if available | `USE_ETEXT_IF_AVAILABLE` | `true` / `false` |
@@ -200,7 +210,7 @@
 
 点击页面顶部的 **Classification Rules** 切换到该选项卡。
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules，包含 Search by column、Add 以及规则表的列标题"><figcaption><p>搜索现有规则，或选择 Add 准备创建规则。现有规则行已被遮盖；这不是空列表示例。</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules，包含 Search by column、Add 以及规则表的列标题"><figcaption><p>搜索现有规则，或选择 Add 准备创建规则。</p></figcaption></figure>
 <!-- English source image: dbdc-193-rules-list-en-20261030.png -->
 
 表格每条规则一行，包含以下列：
@@ -218,7 +228,7 @@
 
 1.  点击表格上方的 **Add**。
 
-    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="空白的 Configure classification Rule 对话框，包含 Pattern、Show help、Type、组织、文档类型、Cancel 和 Save"><figcaption><p>Add 会打开这个空白的规则表单。Save 之前请检查模式和目标类型；Cancel 会关闭它而不创建规则。</p></figcaption></figure>
+    <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="空白的 Configure classification Rule 对话框，包含 Pattern、Show help、Type、组织、文档类型、Cancel 和 Save"><figcaption><p>Add 会打开这个空白的规则表单。</p></figcaption></figure>
     <!-- English source image: dbdc-193-rule-add-en-20261030.png -->
 2. 填写各字段：
    * **Pattern**（必填）– 规则要查找的正则表达式。
@@ -302,9 +312,9 @@
 
 ## 相关页面
 
+* [AI Table](../../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
+* [Structured Output for Tables](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md)
 * [AI Model](ai-model.md) – 六个提取层级以及某个供应商如何获得自己的模型
 * [Auto Extract Tax Code](auto-extract-tax-code.md)
 * [Table Extraction for Costing Element](table-extraction-for-costing-element.md)
 * [OCR Settings](../ocr-settings.md)
-
-<figure><img src="../../../../.gitbook/assets/structured-output-settings-zh-20261104.png" alt="当前提取控件。此现存配置中 Structured Output 为关闭，因此不显示架构预览。未更改任何提取设置。"><figcaption><p>当前提取控件。此现存配置中 Structured Output 为关闭，因此不显示架构预览。未更改任何提取设置。</p></figcaption></figure>

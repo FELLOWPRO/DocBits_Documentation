@@ -4,13 +4,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/en.mp4" %}
 
-**E-Invoice Validation**页面（**Settings → E-Documents → E-Invoice Validation**，路径 `/settings/einvoice-validation`；早期称为 _验证规则_）用于控制 DocBits 如何验证收到的电子发票。该功能基于官方 **KoSIT XRechnung + ZUGFeRD** 规则集，以及验证器内部的校验代码，并允许您为所在组织覆盖每条规则的严重级别。
+**E-Invoice Validation**页面（**设置 → 文档处理 → 电子文档 → 电子发票验证**；早期称为 _验证规则_）用于控制 DocBits 如何验证收到的电子发票。该功能基于官方 **KoSIT XRechnung + ZUGFeRD** 规则集，以及 DocBits 的额外检查，并允许您为所在组织覆盖每条规则的严重级别。
 
 > 此页面适用于**电子发票**（XRechnung、ZUGFeRD、Factur-X）。它不同于**Data Validation Rules**，后者用于检查提取出的文档字段。
 
 ## 此页面包含的内容
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-zh-20261104.png" alt="按文档类型设置验证与阻止处理。已隐藏自定义名称。Dev 示例。"><figcaption><p>按文档类型设置验证与阻止处理。已隐藏自定义名称。Dev 示例。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-zh-20261104.png" alt="按文档类型设置验证与阻止处理"><figcaption><p>按文档类型设置验证与阻止处理。</p></figcaption></figure>
 
 | 主题 | 功能 | 适用对象 |
 | --- | --- | --- |

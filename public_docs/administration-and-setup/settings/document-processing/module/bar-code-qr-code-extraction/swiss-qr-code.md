@@ -1,5 +1,9 @@
 # 瑞士 QR 账单
 
+{% hint style="info" %}
+此页面是提取字段名称的参考，这些字段在文档 API 响应中返回。它主要对集成合作伙伴以及在导出和验证中映射字段有用。
+{% endhint %}
+
 ## 概述
 
 **瑞士 QR 账单**是瑞士国家级支付单标准，自 2020 年 6 月 30 日起取代了橙色和红色瑞士支付单。如今，每张瑞士境内发出的发票——无论来自公用事业公司、保险公司还是业务合作伙伴——都带有瑞士 QR 账单二维码。DocBits 会自动解码这些二维码，并通过 API 响应提供所有支付字段。
@@ -8,13 +12,8 @@
 
 瑞士 QR 账单遵循 **ISO 20022** 支付标准，共有两个版本：**v1.0**（早期推出）和 **v2.0**（当前版本）。DocBits 提取器支持这两个版本。识别出的数据会解码为一组完整的支付字段，包括债权人、债务人、IBAN / QR-IBAN、金额、货币、参考类型（QRR、SCOR 或 NON）、结构化和非结构化消息，以及替代支付方案。
 
-<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="二维码提取示例"><figcaption></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/qr_code_extraction_example.png" alt="带有 DocBits 所解码二维码的瑞士 QR 账单付款单"><figcaption><p>DocBits 将其解码为付款字段的二维码示例。</p></figcaption></figure>
 
-#### 主要优势
-
-* 瑞士发票**无需手动录入**：IBAN、金额、参考信息和债权人信息会直接写入文档。
-* **覆盖两个版本**：系统会自动检测 v1.0 和 v2.0。
-* **保留参考类型**：QRR、SCOR 和 NON 会按打印内容原样保留，确保后续对账正常进行。
 
 ***
 
@@ -64,19 +63,6 @@
 }
 ```
 
-***
-
 ### 如何启用
 
-瑞士 QR 账单解析由通用的 **条形码 / QR 码提取**模块开关控制，无需针对特定标准进行配置。
-
-1. **前往设置**：
-   * 从仪表板进入 **设置**。
-   * 选择 **文档处理**，然后选择 **模块**。
-2. **启用功能**：
-   * 向下滚动，找到 **条形码 / QR 码提取**选项。
-   * 切换滑块以启用该功能。
-
-<figure><img src="../../../../../.gitbook/assets/image (435).png" alt="条形码和二维码提取开关"><figcaption></figcaption></figure>
-
-如需查看支付 QR 码标准的完整列表，请参阅[概览](./)页面。
+无需针对特定标准进行配置。解析由通用的 **Bar-Code / QR Code Extraction** 模块开关控制。步骤请参阅[如何启用条形码 / QR 码提取](README.md#how-to-enable-bar-code--qr-code-extraction)，所有付款 QR 码标准请参阅[概览](README.md#payment-qr-code-standards)。

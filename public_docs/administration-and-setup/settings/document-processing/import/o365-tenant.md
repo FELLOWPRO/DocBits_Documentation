@@ -1,110 +1,46 @@
-# O365 租户
+# 使用您自己的 Entra 应用（租户）连接 Microsoft 365 邮箱
 
-## 在 Azure AD 中注册应用
+本指南说明如何通过您自行注册并控制的 Microsoft Entra 应用程序（**OAuth Office365 - Tenant**），连接组织自有的 Microsoft 365 邮箱。这与标准的 **OAuth Office365** 选项不同：在后者中，用户通过设备代码登录，不需要您自己的 Entra 应用程序；请参阅 [Import](README.md#add-new-oauth-office365-connection)。管理员需要有权访问目标 Entra 租户和对应的 DocBits 组织。在启用导入之前，请先就邮箱、文档目的地和凭证负责人达成一致。
 
-<mark style="color:red;">**注意**</mark>：这些权限可能需要管理员授权。
+## 1. 准备 Entra 应用程序 <a href="#register-app-on-azure-a-d" id="register-app-on-azure-a-d"></a>
 
-1. 使用您的凭据登录 [Azure 门户](https://portal.azure.com/)。
-2. 在 Azure 服务中找到并打开 Azure Active Directory（也称为 Azure AD）。
+在 [Microsoft Entra 管理中心](https://entra.microsoft.com/)，于目标租户中打开 **Identity → Applications → App registrations → New registration**。选择一个易于识别的名称，以及经您的身份管理员批准的账户类型。仅在您组织内部使用的应用程序通常使用单租户账户选项。记录其 **Directory (tenant) ID** 和 **Application (client) ID**。门户中的具体步骤请参阅 Microsoft 的[当前注册说明](https://learn.microsoft.com/en-us/graph/auth-register-app-v2)。
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_1.png" alt="Azure 门户搜索和服务列表中的 Azure Active Directory 条目"><figcaption></figcaption></figure>
+DocBits 租户表单需要一个客户端密码。在 **Certificates & secrets** 下，按照批准的有效期策略创建该密码，并在其可见期间记录其 **Value**。请安全保存，并在其到期前指定负责轮换的人员。将此 Value 输入 DocBits 的 **Client App Value** 中。请勿让密码出现在截图、工单和文档中。
 
-3. 在 **Manage** 部分中，选择 **App registrations**。
+对于这种基于密码的设置，请保持公共客户端流程处于禁用状态，除非您的身份管理员另有明确的要求。Microsoft 的[客户端类型指南](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications)说明了为什么公共客户端应用程序无法安全地保存应用程序密码。
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_2.png" alt="Azure Active Directory 概述页，左侧菜单显示 Manage 区域和 App registrations 条目"><figcaption></figcaption></figure>
+## 2. 批准权限和邮箱范围
 
-4. 在 App registrations 页面中，点击 **+ New registration**。
+请 Microsoft 365 管理员为此应用程序批准邮件操作和邮箱范围。Microsoft Graph 的 **Mail.ReadWrite 应用程序权限**允许在没有登录用户的情况下访问和更改邮件，并且需要管理员同意。Mail.ReadWrite 不授予发送邮件的权限；发送功能需要单独的权限审查。
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_3.png" alt="App registrations 页面，工具栏中显示 + New registration 按钮"><figcaption></figcaption></figure>
+{% hint style="warning" %}
+未限定范围的 Mail.ReadWrite 应用程序授权涵盖整个组织的所有邮箱。在启用该来源之前，请将其限制到目标邮箱。
+{% endhint %}
 
-5. 此时会显示 **Register an application** 页面。在 **Name** 中输入应用面向用户显示的名称。
+请参阅 [Microsoft Graph 权限参考](https://learn.microsoft.com/en-us/graph/permissions-reference#mailreadwrite)。
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_4.png" alt="Register an application 表单，显示 Name 字段及其显示名称的帮助文本"><figcaption></figcaption></figure>
+请与 Exchange 管理员一起，使用[应用程序的 RBAC](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac) 审查受限的邮箱访问。Entra 权限授权和 Exchange RBAC 授权会叠加：仅添加限定范围的 RBAC 授权，并不会缩小已有的租户范围 Entra 授权。在启用该来源之前，请让管理员确认对目标邮箱的实际访问权限。
 
-6. 根据需要选择以下帐户类型之一：
+## 3. 配置 DocBits 租户连接
 
-* **Accounts in any organizational directory (Any Azure AD directory Multitenant) and personal Microsoft accounts (e.g. Skype, Xbox)**（任何组织目录中的账户〔任何 Azure AD 目录，多租户〕及个人 Microsoft 账户，例如 Skype、Xbox）
-* **Accounts in any organizational directory (Any Azure AD directory Multitenant)**（任何组织目录中的帐户，即任何 Azure AD 目录中的多租户帐户）
+在目标 DocBits 组织中，打开**设置** → **文档处理** → **Import** → **Email Import**，然后选择 **New**。
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_5.png" alt="Supported account types 列表，显示单租户、多租户和个人 Microsoft 账户选项"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="当前英文版 Email Import 部分，带有 New、导入日志控件和表格标题；表格数据和生成的入站地址已被遮盖。"><figcaption><p>New 会打开电子邮件设置向导。本文档图片中已遮盖现有表格数据和生成的入站地址。</p></figcaption></figure>
 
-7. 保持 **Redirect URI (optional)** 选项不变。
+在 **Protocol** 下选择 **OAuth Office365 - Tenant**，并为预期的目的地选择 **Document Routing**。填写管理员提供的租户字段：
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_6.png" alt="Register an application 表单，显示支持的账户类型并已选中多租户选项"><figcaption></figcaption></figure>
+| DocBits 字段 | 输入内容 |
+| --- | --- |
+| Tenant ID | 目标 Entra 租户的 Directory (tenant) ID。 |
+| Client App ID | 已注册应用程序的 Application (client) ID。 |
+| Client App Value | 该注册中的客户端密码 Value。 |
+| Tenant Type | 租户的云环境，例如 Commercial 或 GCC High。请选择与您的 Microsoft 365 云相符的值；DocBits 中的下拉列表列出了可用的类型。 |
 
-8. 点击 **Register** 完成应用注册。随后会返回新应用的页面。
-9. 在应用页面中找到 **Application (client) ID**。复制此 ID，以便在为 **DocBits** 配置电子邮件导入时使用。
+<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="当前英文版向导，包含 OAuth Office365 - Tenant、DocBits 路由、三个空白的凭证字段、Commercial 租户类型、Test connection 和 Save。"><figcaption><p>Tenant 变体有自己的凭证表单。此示例使用 DocBits 路由和 Commercial 租户类型；三个凭证字段均为空白。截取此文档图片时没有使用 Test connection 和 Save。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_7.png" alt="注册表单的 Redirect URI (optional) 区域及其下方的 Register 按钮"><figcaption></figcaption></figure>
+在 **Save** 之前，请使用获得授权的租户凭证执行 **Test connection**。测试会联系所配置的服务；Save 会提交租户配置。连接测试成功并不能证明消息或文档已被导入。如果您只是查看表单，请使用 **Cancel** 或关闭控件。
 
-10. 在左侧面板中选择 **Certificates & secrets**：
+## 4. 验证已保存的来源
 
-<figure><img src="../../../../.gitbook/assets/o365_tenant_8.png" alt="已注册应用程序的概述页，显示 Display name、Application (client) ID 以及 Delete 和 Endpoints 按钮"><figcaption></figcaption></figure>
-
-11. 在 **Certificates & secrets** 页面中，点击 **Client secrets** 部分下的 **+ New client secret** 按钮：
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_9.png" alt="已注册应用程序左侧菜单中的 Certificates & secrets 条目"><figcaption></figcaption></figure>
-
-12. 在 **Add a client secret** 对话框中，点击 **Add** 按钮：
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_10.png" alt="Client secrets 区域及其说明，并提示尚未创建任何客户端密码"><figcaption></figcaption></figure>
-
-建议填写描述，以便在多个密钥中识别此密钥（目前每个应用最多可创建 2 个密钥）。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_11.png" alt="Add a client secret 对话框，显示 Description 字段以及 1 年、2 年和永不过期的选项"><figcaption></figcaption></figure>
-
-<mark style="color:red;">**注意**</mark>：请根据公司的策略选择过期日期。密钥过期后，需要创建新的客户端密钥，并在之前使用该密钥的每项电子邮件配置中指定新密钥。
-
-13. 新生成的客户端密钥将会显示。复制此客户端密钥，以便在配置 DocBits 电子邮件导入时使用。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_12.png" alt="Client secrets 表格，显示已创建的密码、到期日期以及值旁的复制图标"><figcaption></figcaption></figure>
-
-**重要提示：**请确保已复制客户端密钥。关闭后将无法再次查看该密钥。
-
-14. 在左侧面板中选择 **Authentication**。右侧将显示 **Authentication** 页面。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_13.png" alt="已注册应用程序左侧菜单中的 Authentication 条目"><figcaption></figcaption></figure>
-
-15. 在 **Advanced settings** 部分中，将 **Default client type** 设置为 **Yes**。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_14.png" alt="Authentication 页面的 Advanced settings 区域，Default client type 设为 Yes 以作为公共客户端"><figcaption></figcaption></figure>
-
-16. 点击 **Save** 以确认更改。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_15.png" alt="Authentication 页面，工具栏中显示 Save 和 Discard 按钮"><figcaption></figcaption></figure>
-
-17. 在左侧面板中选择 **API permissions**。随后会显示 API permissions 页面。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_16.png" alt="已注册应用程序左侧菜单中的 API permissions 条目"><figcaption></figcaption></figure>
-
-18. 默认情况下，**Microsoft Graph** 的 **User.Read** 权限已存在，请保持不变。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_17.png" alt="API permissions 表格，显示 Microsoft Graph 的委托权限 User.Read"><figcaption></figcaption></figure>
-
-<mark style="color:red;">**注意**</mark>：此权限为必需权限。如果没有此权限，请按照下方添加 **Mail.ReadWrite** 权限的步骤添加该权限。
-
-19. 点击 **+ Add a permission**。这将打开 **Request API permissions** 面板。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_18.png" alt="Configured permissions 面板，显示 + Add a permission 按钮和空的权限列表"><figcaption></figcaption></figure>
-
-20. 点击 **Microsoft Graph**。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_19.png" alt="Request API permissions 面板，在常用 Microsoft API 中显示 Microsoft Graph 条目"><figcaption></figcaption></figure>
-
-21. 从两个子类别中选择 **App Permissions**。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_20.png" alt="Microsoft Graph 权限面板，可在 Delegated permissions 和 Application permissions 之间选择"><figcaption></figcaption></figure>
-
-22. 在搜索框中输入 **Mail.ReadWrite**。勾选该权限对应的 **Mail.ReadWrite** 复选框。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_21.png" alt="Request API permissions 面板，权限搜索中已输入 Mail.ReadWrite 并显示匹配的 Mail 权限"><figcaption></figcaption></figure>
-
-23. 面板底部将启用 **Add permissions** 按钮。点击 **Add permissions**。
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_22.png" alt="Request API permissions 面板，Mail.ReadWrite 复选框已选中，Add permissions 按钮可用"><figcaption></figcaption></figure>
-
-24. 这会将 **Mail.ReadWrite** 权限添加到应用的 **Configured permissions** 列表中。
-
-<mark style="color:red;">**注意**</mark>：可能需要管理员权限。管理员必须授权应用使用这些权限。授权后，授予状态将如下所示：
-
-<figure><img src="../../../../.gitbook/assets/o365_tenant_23.png" alt="Configured permissions 面板，显示 Mail.ReadWrite 权限和用于该租户的 Grant admin consent 按钮"><figcaption></figcaption></figure>
+对于经授权的上线，请使用指定的测试邮箱和无害的示例附件。保存来源后，向该邮箱发送一封测试邮件，检查 Email Import 列表和导入日志，并确认文档到达所选的目的地。根据需要与管理员一起审查共享邮箱和邮件移动选项。请在内部运行手册中记录路由、邮箱和密码到期负责人，但不要记录密码本身。

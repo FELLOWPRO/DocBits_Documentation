@@ -109,24 +109,4 @@ AI 搜索和向量搜索不可互换：向量搜索用于匹配相似内容，AI
 * OpenSearch 基础设施在后台运行，为索引提供支持。
 * 首次启用模块时，系统会为所有现有文档重新编制索引。索引所需时间取决于组织中的文档数量。
 * 只有组织管理员可以切换模块。
-
-## 如何启用
-
-1. 前往 **设置 → 文档处理 → 模块**。
-2. 在 **仪表板** 组下，启用 **全文搜索**。
-3. 出现订阅对话框时确认订阅。
-4. 等待初始重新索引完成，再使用全文查询。
-
-<figure><img src="../../../../.gitbook/assets/prior-u050-zh.png" alt="全文搜索模块的可用情况。"><figcaption><p>全文搜索模块的可用情况。</p></figcaption></figure>
-
-{% hint style="info" %}
-全文搜索模块的定价由您的 DocBits 销售联系人处理。首次启用该模块时会显示订阅确认窗口。
-{% endhint %}
-
-## 另请参阅
-
-* [全文搜索设置](../../log-settings/fulltext-search-settings.md) — 索引管理和向量索引开关。
-* [全文搜索函数](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — `fulltext_search()` 和 `vector_search()` 的脚本 API。
-* [模块概览](README.md) — DocBits 可选模块的完整列表。
-
-全文搜索需要相应模块和权限。如果提示缺少模块，请让管理员检查组织的功能可用性和访问权限。
+* 使用

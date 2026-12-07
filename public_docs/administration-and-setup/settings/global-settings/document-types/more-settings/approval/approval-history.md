@@ -1,21 +1,31 @@
 # Historial de aprobaciones
 
-El **Historial de aprobaciones** permite revisar las decisiones del flujo de aprobación de un documento. La versión anterior de esta página enlazaba una ruta antigua de **Ajustes generales** y mostraba tres imágenes de una interfaz más antigua sin explicar los controles. Use la configuración actual de tipos de documento para activar la opción y verifique el resultado con una aprobación de prueba en su propia organización.
+El historial de aprobaciones muestra cómo pasó un documento por el [flujo de aprobación](README.md): quién lo aprobó o rechazó, cuándo y con qué nota. Responde directamente en el documento a la pregunta de auditoría «¿quién liberó este documento?», sin tener que buscar en registros.
 
-## Activar la opción para un tipo de documento
+## Qué ven los usuarios
 
-1. Con una cuenta de administrador, abra **Ajustes** → **Tipos de Documento**. Busque el tipo de documento, por ejemplo **Factura**, y seleccione su **icono de engranaje** para abrir **Más ajustes**. Los enlaces **Diseños** y **Campos** de la tarjeta llevan a otros editores.
+Con la opción activada, la pantalla de aprobación y la validación de campos ofrecen el historial de aprobaciones del documento. Es una línea de tiempo con una entrada por decisión:
+
+* el nombre del revisor, con el grupo al que se asignó el documento,
+* la fecha y la hora de la decisión,
+* una etiqueta **Approved** o **Rejected** (los rechazos se muestran en rojo),
+* la nota que introdujo el revisor, si la hay.
+
+En un flujo con más de un aprobador, las entradas muestran la secuencia de decisiones. Un documento sin ninguna decisión muestra **No approval history available**.
+
+## Activar el historial
+
+1. Abra **Ajustes → Procesamiento de Documentos → Tipos de Documento**.
+2. En la tarjeta del tipo de documento, por ejemplo **Factura**, seleccione el **icono de engranaje** para abrir **Más ajustes**.
 
    <figure><img src="../../../../../../.gitbook/assets/dbdc568-invoice-card-native-es-20261103.png" alt="Tarjeta completa Factura en español, marcada como Estándar, con el icono de engranaje a la derecha para Más ajustes"><figcaption><p>Abra «Más ajustes» en el tipo de documento cuyo flujo de aprobación desea revisar.</p></figcaption></figure>
 
-2. Despliegue **Aprobación y rechazo** y busque **Historial de aprobaciones**. Este ajuste se configura por separado de **Aprobar antes de la exportación**, **Segunda aprobación** y **Sello de aprobación**. La captura nativa en español muestra el tipo de documento **Factura**: **Aprobar antes de la exportación** e **Historial de aprobaciones** ya estaban **activados**; **Aprobar antes de la exportación V2**, **Segunda aprobación** y **Sello de aprobación** estaban **desactivados**. Estos estados se observaron sin cambiar los ajustes y no indican valores predeterminados ni una configuración recomendada.
+3. Despliegue **Aprobación y rechazo** y active **Historial de aprobaciones**. El interruptor es independiente de **Aprobar antes de la exportación**, **Segunda aprobación** y **Sello de aprobación**, de modo que puede mostrar el historial sin sello y al revés.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc561-568-approval-panel-native-es-20261103.png" alt="Panel completo Aprobación y rechazo en español para Factura, con Historial de aprobaciones activado y el resto de ajustes sin modificar"><figcaption><p>Compruebe el interruptor «Historial de aprobaciones» del tipo de documento seleccionado.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc561-568-approval-panel-native-es-20261103.png" alt="Panel completo Aprobación y rechazo en español para Factura, con Historial de aprobaciones activado y el resto de ajustes sin modificar"><figcaption><p>El interruptor «Historial de aprobaciones» en la tarjeta Aprobación y rechazo.</p></figcaption></figure>
 
-3. Active **Historial de aprobaciones** solo después de confirmar el flujo de aprobación previsto y quién puede ver sus decisiones. Anote el ajuste previo para poder compararlo con la prueba.
+El ajuste se aplica a un tipo de documento. Decida quién puede ver las decisiones antes de activarlo, porque el historial es visible para los usuarios que pueden abrir la vista de aprobación del documento.
 
-## Verificar con un documento de prueba
+## Comprobar el resultado
 
-Use un documento de prueba del tipo configurado que entre realmente en el flujo de aprobación. Pida a un usuario de prueba autorizado que lo apruebe o lo rechace, abra después la vista de aprobación de ese documento y revise el historial disponible. Compare la decisión, el usuario, la hora y cualquier comentario introducido con la acción que realizó. En un flujo con más de un aprobador, compruebe la secuencia tras cada decisión. Si no se ve ningún historial, revise el tipo de documento, el estado del flujo, el interruptor y los permisos de visualización antes de tratarlo como un error de documentación o del producto.
-
-Las dos capturas nativas de Dev muestran la ruta de configuración actual y los ajustes visibles. Para estas capturas no se aprobó ni rechazó ningún documento y no se realizó ninguna exportación. La vista del historial todavía necesita un documento de prueba con actividad de aprobación; un interruptor activado no demuestra por sí solo que ya exista un historial.
+Apruebe o rechace un documento de prueba de este tipo, abra su vista de aprobación y compare el historial con lo que hizo: revisor, hora y nota. Si no se ve ningún historial, compruebe el tipo de documento, el estado del flujo, el interruptor y los permisos de visualización.

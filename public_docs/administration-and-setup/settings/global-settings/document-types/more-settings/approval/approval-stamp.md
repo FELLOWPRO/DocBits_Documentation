@@ -1,31 +1,28 @@
 # Sello de aprobación
 
-El sello de aprobación es una anotación del flujo de aprobación cuando la opción está habilitada para ese tipo de documento. Ayuda al revisor a comprobar quién aprobó un documento y cuándo. Verifica la anotación y el resultado del PDF con una factura de prueba en el flujo de trabajo que utiliza tu organización.
+El sello de aprobación marca un documento como aprobado. Cuando la opción está activada y un revisor aprueba un documento, DocBits coloca en la página del documento un sello que muestra el nombre del aprobador y la fecha y la hora de la aprobación. Quien abra el documento, o el PDF del documento que genera su flujo de trabajo, puede ver quién lo liberó y cuándo sin abrir el historial de aprobaciones.
 
-## Encontrar la opción
+El sello se añade una vez por documento: si el documento ya lleva un sello de aprobación, una nueva aprobación no añade un segundo sello. Es un extra opcional del [flujo de aprobación](README.md) y es independiente de **Segunda aprobación** y del [Historial de aprobaciones](approval-history.md); activar uno no activa los demás.
 
-1. Con una cuenta de administrador, abre **Tipos de Documento** en los ajustes de administración. Busca el tipo que quieres configurar, por ejemplo **Factura**, y selecciona el **icono de engranaje** de esa tarjeta. El engranaje abre **Más ajustes** para ese tipo de documento.
+## Activar el sello
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-es-20261031.png" alt="Tarjeta Factura de la interfaz española actual con Activar, Extracción y el engranaje de Más ajustes"><figcaption><p>Tarjeta real de Factura en Dev en español. El engranaje abre Más ajustes; no se modificó ningún control.</p></figcaption></figure>
+1. Abra **Ajustes → Procesamiento de Documentos → Tipos de Documento**.
+2. En la tarjeta del tipo de documento, por ejemplo **Factura**, seleccione el **icono de engranaje** para abrir **Más ajustes**.
 
-   **Activar** controla la disponibilidad del tipo de documento y **Extracción** ajusta su modo de extracción. Los enlaces al pie de la tarjeta abren áreas independientes: **Diseños**, **Campos**, **Tablas**, **Reglas de validación**, **Reglas de transformación**, **Guiones**, **Entrenamiento modelo**, **E-Doc**, **Subtipos de documentos** y **Registros**. Los enlaces disponibles dependen de los módulos y ajustes del tipo. Para localizar el sello, utiliza el engranaje.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-document-type-card-es-20261031.png" alt="Tarjeta Factura de la interfaz española actual con Activar, Extracción y el engranaje de Más ajustes"><figcaption><p>El engranaje de la tarjeta del tipo de documento abre Más ajustes.</p></figcaption></figure>
 
-2. En **Más ajustes**, expande **Aprobación y rechazo**. Localiza **Sello de aprobación** junto a **Aprobar antes de la exportación**, **Segunda aprobación** e **Historial de aprobaciones**. La imagen muestra el ajuste existente del sello **desactivado**; en tu organización puede tener otro estado. No muestra un documento aprobado.
+3. Despliegue **Aprobación y rechazo** y active **Sello de aprobación**. El interruptor está junto a **Aprobar antes de la exportación**, **Segunda aprobación** e **Historial de aprobaciones**. El ajuste se guarda en cuanto cambia el interruptor y se aplica solo a este tipo de documento.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-es-20261031.png" alt="Sección española actual Aprobación y rechazo de Factura con Sello de aprobación desactivado y las demás opciones del flujo"><figcaption><p>Vista real de Aprobación y rechazo en Dev en español. Los estados de los controles solo se consultaron.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-86-approval-stamp-panel-es-20261031.png" alt="Sección española actual Aprobación y rechazo de Factura con Sello de aprobación desactivado y las demás opciones del flujo"><figcaption><p>La tarjeta Aprobación y rechazo. Aquí Sello de aprobación aparece desactivado.</p></figcaption></figure>
 
-   **Aprobar antes de la exportación**, **Aprobar antes de la exportación V2**, **Segunda aprobación** e **Historial de aprobaciones** son ajustes del flujo separados del sello. Los enlaces de diseño abren los editores de los formularios de aprobación, revisión o rechazo correspondientes. No es necesario abrir estos editores para consultar el ajuste del sello.
+El sello se coloca cuando se aprueba un documento, por lo que solo aparece en los documentos que pasan por una etapa de aprobación.
 
-3. Cambia **Sello de aprobación** solo después de acordar cómo funcionan las aprobaciones y exportaciones en tu organización. **El cambio del interruptor guarda el ajuste inmediatamente.** Guarda un registro del estado anterior para poder verificar su efecto en una factura de prueba.
+## Qué comprobar
 
-## Verificar una aprobación
+* Apruebe un documento de prueba de este tipo con una cuenta autorizada, vuelva a abrirlo y compruebe que el sello muestra el nombre y la fecha esperados.
+* Si su proceso descarga o exporta el documento como PDF, compruebe también ese archivo, porque el PDF que usa su flujo de trabajo decide si el sello es visible en él.
+* Si falta el sello, compruebe el tipo de documento, el estado de aprobación del documento y el interruptor.
 
-Envía una factura sintética de este tipo de documento por el flujo de aprobación configurado. En el paso de aprobación de ese flujo, apruébala con una cuenta de prueba autorizada. Vuelve a abrir el documento aprobado y comprueba que la anotación contiene el nombre y la fecha esperados. Inspecciona también el PDF descargado que usa realmente tu flujo de trabajo. Si el sello no aparece, revisa el tipo de documento, el estado de aprobación, el ajuste y la configuración de exportación.
-
-El sello de aprobación es independiente de **Segunda aprobación** e **Historial de aprobaciones**. Activar uno no demuestra que los demás estén configurados. Las acciones de descarga disponibles en el panel y el formato de exportación a IDM dependen del entorno y no se verificaron para esta página, por lo que esta guía no promete etiquetas concretas en el menú de descarga ni salida automática a IDM.
-
-Las dos capturas muestran vistas reales de Dev en español. No se cambió ningún interruptor ni se aprobó o exportó ningún documento durante esta comprobación. El resultado final con sello necesita una factura sintética aprobada dedicada a la prueba.
-
-## Observaciones sobre la traducción de la aplicación <a href="#achados-de-traduccion-de-la-aplicacion" id="achados-de-traduccion-de-la-aplicacion"></a>
-
-En la interfaz Dev consultada, los términos son **Tipos de Documento**, **Más ajustes**, **Aprobación y rechazo**, **Sello de aprobación** e **Historial de aprobaciones**. Se citan tal como aparecen en la interfaz española actual. Los enlaces **Guiones** y **Entrenamiento modelo** corresponden a las áreas de scripts y entrenamiento de modelos; no es necesario abrirlos para consultar el sello.
+{% hint style="info" %}
+El sello contiene el nombre del usuario que aprueba. Téngalo en cuenta antes de compartir documentos aprobados con terceros.
+{% endhint %}

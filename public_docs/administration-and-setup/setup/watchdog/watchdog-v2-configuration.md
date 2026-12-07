@@ -1,6 +1,6 @@
 # WatchDog Configuratie
 
-Deze handleiding legt uit hoe u de WatchDog-service binnen de DocBits-applicatie configureert. Alle configuraties worden rechtstreeks beheerd onder **Instellingen → Documentverwerking → WatchDog**.
+Deze handleiding legt uit hoe u de WatchDog-service binnen de DocBits-applicatie configureert. Alle configuraties worden rechtstreeks beheerd onder **Settings → System & Administration → Watchdog**.
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-nl.svg" alt="WatchDog-configuratie: functies van de vier tabbladen."><figcaption><p>WatchDog-configuratie: functies van de vier tabbladen.</p></figcaption></figure>
 
@@ -74,7 +74,7 @@ Definieer hoe en waarheen verwerkte documenten worden geëxporteerd.
 | :--- | :--- |
 | **Folder (watcher)** | PDF + XML exporteren naar een lokale map |
 | **Infor IDM** | Uploaden naar Infor Document Management |
-| **Infor BOD** | BOD-XML versturen naar Infor ERP / SAP of M3 |
+| **Infor BOD** | BOD-XML versturen naar Infor ERP / SAP |
 | **ION API** | Infor ION API-endpoints aanroepen |
 | **GLS840MI** | M3-batchverwerking (via REST API) |
 | **REST API** | Versturen naar een externe API met ION OAuth-authenticatie |

@@ -1,8 +1,18 @@
 # Activiteitenlogboek
 
-<figure><img src="../../../.gitbook/assets/prior-t011-nl.png" alt="Filters van het activiteitenlogboek; vermeldingen zijn afgeschermd."><figcaption><p>Filters van het activiteitenlogboek; vermeldingen zijn afgeschermd.</p></figcaption></figure>
+Activity Logging biedt een realtime overzicht van systeemgebeurtenissen in alle DocBits-services. Gebruik het om verwerkingsactiviteit te bewaken, fouten op te sporen en systeemgedrag te auditen. Typische vragen die het beantwoordt: Waarom is een document niet geïmporteerd of geëxporteerd? Welke service heeft een fout gemeld en wanneer?
 
-Activity Logging biedt een realtime overzicht van systeemgebeurtenissen in alle DocBits-services. Gebruik het om verwerkingsactiviteit te bewaken, fouten op te sporen en systeemgedrag te auditen.
+Open het via **Settings → System & Administration → Activity Logging**. De pagina is beschikbaar voor beheerders.
+
+## Gerelateerde pagina's
+
+| Pagina | Wat het toont |
+|------|---------------|
+| [Analytics](analytics.md) | Grafieken en metrics over het systeem, bereikbaar via de banner op deze pagina. |
+| [Access Audit](access-audit.md) | Wie wanneer waartoe toegang had. |
+| [Taakbeheer](task-management.md) | Geplande achtergrondtaken en hun uitvoertijden. |
+| [Gegevenssynchronisatie](data-synchronization.md) | Wanneer stamgegevens voor het laatst zijn gesynchroniseerd. |
+| [Instellingen voor zoeken in volledige tekst](fulltext-search-settings.md) | Wat DocBits voor zoeken indexeert. |
 
 ## Analytics-banner
 
@@ -44,5 +54,5 @@ Selecteer het kopieerpictogram rechtsonder in **Logboekdetails** om het volledig
 |--------|-------------|
 | **Auto-refresh** | Schakelaar om de logweergave met regelmatige tussenpozen automatisch te vernieuwen. |
 | **Refresh Now** | Ververs de loggegevens handmatig. |
-| **Export JSON** | Exporteer de huidige gefilterde logboeken als JSON-bestand. |
-| **Download Logs** | Download de volledige loggegevens. |
+| **Export JSON** | Exporteer de huidige gefilterde logboeken als JSON-bestand. Stel eerst de filters in om alleen te exporteren wat u nodig hebt. |
+| **Download Logs** | Download de volledige loggegevens, ongeacht de filters. |

@@ -6,13 +6,13 @@ De instellingen voor zoeken in volledige tekst bepalen wat DocBits indexeert en 
 
 ## Vereisten
 
-De module Fulltext Search moet zijn geactiveerd in **Settings → Module → Dashboards & Analytics → Full text search**. Als de module niet is ingeschakeld, biedt het dialoogvenster drie acties:
+De module Fulltext Search moet zijn geactiveerd in **Settings → Document Processing → Module → Dashboards & Analytics → Full text search**. Als de module niet is ingeschakeld, biedt het dialoogvenster drie acties:
 
 * **Help (?)** — Opent de documentatie over zoeken in volledige tekst in een nieuw tabblad voordat u een instelling wijzigt.
 * **Go to Modules** — Opent de module-instellingen onder Dashboards & Analytics om de configuratie te controleren.
 * **Enable Now** — Opent het abonnementsvenster. Controleer en bevestig dat venster voordat de module wordt ingeschakeld; alleen op deze knop klikken schakelt de module nog niet in.
 
-De instellingenpagina zelf wordt beschikbaar zodra de module actief is.
+De instellingenpagina zelf wordt beschikbaar zodra de module actief is. U vindt hem onder **Settings → System & Administration**, als **Fulltext Search Settings** onder **System Licenses**.
 
 ## Pagina-indeling
 
@@ -27,7 +27,7 @@ Het tabblad Documents omvat alles rond het indexeren van verwerkte documenten:
 * **Reindex actions** — start een volledige of incrementele herindexering. Tijdens een herindexering ziet u live voortgang (documenten per minuut, verwachte resterende tijd), de huidige streamstatus en de laatste fout (indien aanwezig).
 * **Sync diagnostics** — diagnostiek op aanvraag voor gevallen waarin de index niet synchroon lijkt met de onderliggende documentopslag.
 
-<mark>Herindexering is niet-destructief — bestaand zoeken blijft werken terwijl de nieuwe index wordt opgebouwd.</mark>
+Herindexering is niet-destructief: bestaand zoeken blijft werken terwijl de nieuwe index wordt opgebouwd.
 
 ### Tabblad ERP
 

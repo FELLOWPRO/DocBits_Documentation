@@ -44,7 +44,7 @@ De workflow-kaart "Assigned Group Condition" is essentieel voor het beheren van 
 
 **Wanneer gebruiken:** Pas dezelfde regel toe op twee beoordelingsteams.
 
-**Configuratie:** Selecteer is-een-van en de geconfigureerde groepen `Demo Finance` en `Demo Procurement`.
+**Configuratie:** Selecteer **IS** en de geconfigureerde groepen `Demo Finance` en `Demo Procurement`.
 
 **Verwacht resultaat en tegenvoorbeeld:** Een document dat aan een van de geselecteerde groepen is toegewezen, wordt goedgekeurd. Een document dat alleen aan `Demo Support` is toegewezen, mislukt.
 

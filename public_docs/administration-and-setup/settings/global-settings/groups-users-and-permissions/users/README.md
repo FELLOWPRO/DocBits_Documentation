@@ -4,7 +4,7 @@
 
 <figure><img src="../../../../../.gitbook/assets/prior-u046-nl.png" alt="Gebruikersweergave met afgeschermde namen en accounts."><figcaption><p>Gebruikersweergave met afgeschermde namen en accounts.</p></figcaption></figure>
 
-Op de pagina Gebruikers kunnen beheerders alle gebruikersaccounts in uw DocBits-organisatie beheren. Hier kunt u nieuwe gebruikers toevoegen, rollen toewijzen en toegang regelen.
+Op de pagina Gebruikers beheren beheerders de mensen die in uw DocBits-organisatie werken: een gebruiker toevoegen, beheerdersrechten geven of intrekken en accounts uitschakelen wanneer iemand vertrekt. U opent de pagina onder **Settings → Organization & Access → Users**. Wie welke documenten mag zien, wordt hier niet bepaald, maar door [Groepen en machtigingen](../groups-and-permissions/README.md).
 
 ## Gebruikerslijst
 
@@ -14,29 +14,33 @@ De gebruikerstabel toont de volgende kolommen:
 |--------|-------------|
 | **Naam** | De volledige naam van de gebruiker. |
 | **E-mail** | Het e-mailadres van de gebruiker, dat wordt gebruikt om in te loggen. |
-| **Laatste aanmelding** | Datum en tijd van de meest recente aanmelding van de gebruiker. |
-| **Beheerder** | Selectievakje dat aangeeft of de gebruiker beheerdersrechten heeft. Admins hebben toegang tot alle instellingen en kunnen andere gebruikers beheren. |
-| **Systeembeheerder** | Selectievakje dat de enige System Admin van de organisatie aangeeft — het account dat DocBits gebruikt voor automatische acties op de achtergrond (zoals automatische imports en exports). Een System Admin heeft altijd ook Admin-rechten. Zie [Beheerdersrechten](admin-privileges.md#admin-vs-system-admin) voor het verschil tussen Admin en System Admin. |
-| **Actief** | Selectievakje dat aangeeft of het gebruikersaccount momenteel actief is. Inactieve gebruikers kunnen niet inloggen. |
-| **Acties** | Menu met opties zoals het bewerken van gebruikersgegevens, het opnieuw instellen van wachtwoorden of het deactiveren van het account. |
+| **Laatste aanmelding** | Datum en tijd van de meest recente aanmelding van de gebruiker. De kolom kan niet worden gesorteerd. |
+| **Beheerder** | Selectievakje voor beheerdersrechten. Admins hebben toegang tot alle instellingen en kunnen andere gebruikers beheren. U kunt het rechtstreeks in de lijst aan- of uitvinken; de wijziging wordt **direct** opgeslagen, zonder bevestigingsvraag (een korte melding bevestigt het). |
+| **Systeembeheerder** | Selectievakje dat de enige System Admin van de organisatie aangeeft — het account dat DocBits gebruikt voor automatische acties op de achtergrond (zoals automatische imports en exports). Een System Admin heeft altijd ook Admin-rechten. Alleen-lezen in de lijst. Zie [Admin- en System Admin-rollen](admin-privileges.md#admin-vs-system-admin) voor het verschil tussen Admin en System Admin. |
+| **Actief** | Toont of het gebruikersaccount momenteel actief is (alleen-lezen in de lijst). Inactieve gebruikers kunnen niet inloggen. Wijzig dit met **Account Active** in het bewerkvenster. |
+| **Acties** | Rijmenu met **Edit** en **Delete**. Een klik op een rij opent de detailpagina van de gebruiker, waar ook **Resend set-password email** beschikbaar is. Zie [Gebruikersgegevens wijzigen](modifying-user-details.md). |
 
-Gebruik de **Zoekbalk** bovenaan om snel gebruikers te vinden op naam of ID.
+Gebruik de **Zoekbalk** bovenaan om gebruikers te vinden op voornaam, achternaam of e-mailadres (niet op ID). De lijst wordt bijgewerkt na een korte pauze in het typen, of direct wanneer u op Enter drukt. De overige kolommen kunt u sorteren door op de kop te klikken en herschikken door te slepen; DocBits onthoudt de volgorde in uw browser. De lijst heeft geen paginering.
 
-## Aanmeldingsstatistieken
+## Aanmeldingsgeschiedenis
 
-Klik op **Aanmeldingsstatistieken** om gegevens over aanmeldingsactiviteit binnen uw organisatie te bekijken, waaronder de frequentie en patronen van aanmeldingen.
-
-Zie [Aanmeldingsanalyses](login-analytics.md) voor de volledige uitsplitsing.
+De pagina Gebruikers zelf toont alleen de datum van de laatste aanmelding. Voor de volledige geschiedenis van geslaagde en mislukte aanmeldingen opent u **Settings → System & Administration → Activity & Audit** en kiest u het tabblad **Sign-ins**. Zie [Aanmeldingen (Activity & Audit)](login-analytics.md).
 
 ## Een nieuwe gebruiker toevoegen
 
 1. Klik op de knop **Gebruiker toevoegen** rechtsboven.
-2. Vul de vereiste gegevens in:
-   * **Gebruikersnaam**: Een unieke naam voor de gebruiker.
-   * **Voornaam** en **Achternaam**: De volledige naam van de gebruiker.
-   * **E-mailadres**: Wordt gebruikt om in te loggen en voor meldingen.
-   * **Wachtwoord**: Moet voldoen aan het beveiligingsbeleid van uw organisatie.
-   * **Gebruikersrol**: Wijs de juiste rol toe (Standard User, Admin of System Admin).
-3. Klik op **Opslaan** om het gebruikersaccount aan te maken. De nieuwe gebruiker ontvangt een e-mail met de inloggegevens en een koppeling om het eerste wachtwoord in te stellen op de pagina Stel een wachtwoord in. Zie [Toegang verkrijgen en inloggen](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#eerste-wachtwoord-voor-door-de-beheerder-aangemaakte-accounts).
+2. Vul het venster in:
+   * **First Name** en **Last Name**: De volledige naam van de gebruiker. De achternaam is verplicht.
+   * **E-Mail**: Wordt gebruikt als inlogidentificatie en voor meldingen. Het moet een geldig e-mailadres zijn en kan later niet worden gewijzigd. Is het adres al in gebruik, dan toont DocBits een foutmelding.
+   * **Admin** en **System Admin**: Vink **Admin** aan om beheerdersrechten te geven. Laat beide uitgevinkt voor een standaardgebruiker. Als u **System Admin** aanvinkt, worden ook Admin-rechten toegekend.
+3. Klik op **Opslaan** om het gebruikersaccount aan te maken. De nieuwe gebruiker ontvangt een e-mail met een koppeling om het eerste wachtwoord in te stellen op de pagina Stel een wachtwoord in. Komt de e-mail niet aan, open dan de gebruiker en gebruik **Resend set-password email**. Zie [Toegang verkrijgen en inloggen](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#eerste-wachtwoord-voor-door-de-beheerder-aangemaakte-accounts).
 
-> **Let op:** De rol **Systeembeheerder** kan alleen worden gekozen bij het aanmaken van een gebruiker — die kan later niet meer worden toegevoegd of verwijderd. Elke organisatie kan slechts één System Admin hebben, en bij het kiezen ervan worden automatisch ook Admin-rechten toegekend. Zie [Beheerdersrechten](admin-privileges.md#admin-vs-system-admin) om te leren wanneer u deze rol gebruikt.
+Er is geen veld voor een gebruikersnaam of een wachtwoord: de gebruiker meldt zich aan met het e-mailadres en stelt het wachtwoord in via de koppeling in de e-mail.
+
+> **Let op:** Elke organisatie kan slechts één System Admin hebben, en bij het kiezen ervan worden automatisch ook Admin-rechten toegekend. U kunt dit later ook instellen of verwijderen in het venster **Edit User**, maar niet voor uw eigen account. Zie [Admin- en System Admin-rollen](admin-privileges.md#admin-vs-system-admin) om te leren wanneer u deze rol gebruikt.
+
+## Volgende stappen
+
+* Een gebruiker wijzigen of verwijderen: [Gebruikersgegevens wijzigen](modifying-user-details.md).
+* Bepalen wat de gebruiker mag zien en doen: [Groepen en machtigingen](../groups-and-permissions/README.md).
+* De rollen begrijpen: [Admin- en System Admin-rollen](admin-privileges.md).

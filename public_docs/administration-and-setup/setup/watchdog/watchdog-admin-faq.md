@@ -4,7 +4,7 @@
 
 Deze documentatie helpt beheerders om foutmeldingen van WatchDog te begrijpen en problemen op te lossen.
 
-**Locatie in de UI:** Instellingen → Documentverwerking → WatchDog
+**Locatie in de UI:** Settings → System & Administration → Watchdog
 
 ---
 
@@ -180,7 +180,7 @@ WatchDog stuurt ongeveer elke 10 seconden een heartbeat naar DocBits met systeem
 ### Probleem: WatchDog importeert geen bestanden
 
 1. Controleer of de service draait: `services.msc` → WatchDog
-2. Controleer de logs: Instellingen → WatchDog → tabblad Logs
+2. Controleer de logs: Settings → System & Administration → Watchdog → tabblad Logs
 3. Controleer de maprechten voor het WatchDog-serviceaccount
 4. Test de API-verbinding: `WatchDog.exe debug` in CMD
 5. Controleer of het bestandstype PDF is

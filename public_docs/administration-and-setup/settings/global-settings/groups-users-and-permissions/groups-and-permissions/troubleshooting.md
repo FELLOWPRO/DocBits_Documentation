@@ -1,72 +1,65 @@
 # Résolution des problèmes de contrôle d'accès et de permissions
 
-Si les utilisateurs rencontrent des restrictions d'accès inattendues, telles que des documents manquants, l'incapacité à modifier des champs ou des actions refusées, utilisez la liste de contrôle suivante pour identifier et résoudre le problème en fonction de la configuration des autorisations dans DocBits.
+Utilisez cette page lorsque des utilisateurs signalent des restrictions inattendues, telles que des documents manquants, des champs impossibles à modifier ou des actions refusées. Parcourez d'abord le tableau rapide, puis la liste de contrôle.
 
-### 1. Vérifier si le contrôle d'accès est activé
+## Tableau rapide
 
-Les paramètres de contrôle d'accès s'appliquent uniquement si la fonctionnalité est **activée**.
+| Ce que signale l'utilisateur | À vérifier en premier |
+|---|---|
+| « Je ne vois aucun document d'un type » | Le type de document est **Enabled** pour l'un des groupes de l'utilisateur et **List** et **View** ne sont pas sur **No Access** ([étape 3](#3-review-the-groups-access-permissions)) |
+| « Je vois certains documents, mais pas d'autres » | Le périmètre **Owner** ou **Assignee** de **List**/**View**, et si le document est attribué à l'utilisateur ([étape 5](#5-check-document-assignments)) |
+| « Je ne peux pas modifier un champ » | Le niveau du champ est **Read Only** ou **No Access** ([étape 4](#4-confirm-field-level-permissions)) |
+| « Je ne peux pas approuver » | **First/Second Approval** est défini, et **Edit** et **View** sont également accordés ([Contrôle d'accès](access-control.md#approval-also-needs-edit)) |
+| « Rien n'est restreint pour personne » | Le commutateur Groups & Permissions est désactivé, ou l'utilisateur est administrateur ([étape 1](#1-verify-that-groups-and-permissions-is-on)) |
 
-* Accédez à : `Paramètres` > `Traitement de documents` > `Module`.
-* Assurez-vous que le commutateur **Contrôle d'accès** est activé.
-* Si désactivé, tous les utilisateurs ont généralement un accès illimité indépendamment des autorisations de groupe ou de champ.
+<a id="1-verify-that-groups-and-permissions-is-on"></a>
 
-### 2. Vérifier les affectations de groupe
+## 1. Vérifier que Groups & Permissions est activé
 
-Assurez-vous que l'utilisateur est correctement affecté au(x) groupe(s) approprié(s) :
+Le Contrôle d'accès n'est appliqué que tant que le système de groupes est activé.
 
-* Accédez à : `Paramètres` > `Organisation et Accès` > `Groupes et Autorisations`.
-* Sélectionnez **Groupes et autorisations**.
-* Confirmez que l'utilisateur est répertorié sous le groupe attendu.
-* Si le groupe utilise un contrôle d'accès spécifique, une affectation de groupe manquante bloquera l'accès aux documents et aux actions.
+* Ouvrez **Paramètres → Organisation et accès → Groupes et autorisations**.
+* Assurez-vous que le commutateur **Activate/de-activate Groups & Permissions** en haut est activé.
+* S'il est désactivé, les autorisations de groupe ne sont pas appliquées. N'oubliez pas non plus que **les administrateurs de l'organisation contournent toujours le Contrôle d'accès** ; testez donc avec un utilisateur non administrateur.
 
-### 3. Examiner les autorisations d'accès au groupe
+## 2. Vérifier les affectations de groupe
 
-L'accès est accordé par type de document et par action :
+* Sur **Paramètres → Organisation et accès → Groupes et autorisations**, sélectionnez le groupe dans le navigateur.
+* Confirmez que l'utilisateur est membre du groupe attendu.
+* Un utilisateur qui n'appartient à aucun groupe est limité aux documents qu'il a téléversés ou qui lui sont attribués. Si l'utilisateur appartient à plusieurs groupes, l'autorisation la plus élevée par action s'applique.
 
-* Dans l'écran de **Contrôle d'accès** pour le groupe, vérifiez le type de document (par ex. : Facture, Bon de commande).
-* Validez des autorisations telles que :
-  * **Liste**, **Affichage**, **Modification**, **Suppression**, **Mise à jour en masse**
-  * **Niveaux d'approbation** (1er, 2ème), **Déverrouiller le document**
-* Assurez-vous que le niveau d'accès n'est pas limité à **Propriétaire** ou **Administrateur** sauf si approprié.
+<a id="3-review-the-groups-access-permissions"></a>
 
-### 4. Confirmer les autorisations au niveau des champs
+## 3. Examiner les autorisations d'accès du groupe
 
-L'accès peut également être restreint au niveau des **champs**, ce qui peut bloquer la modification ou la visibilité :
+L'accès est accordé par type de document et par action.
 
-* Dans la configuration de contrôle d'accès du groupe, accédez au type de document et vérifiez les paramètres au niveau des champs.
-* Confirmez si les champs sont définis comme :
-  * **Lecture/Écriture**, **Read Only**, **Écriture propriétaire**, **Aucun**
-* Ajustez si nécessaire en fonction du rôle de l'utilisateur.
+* Ouvrez le menu **⋮** du groupe et choisissez **Manage Access Control**.
+* Vérifiez le type de document (par exemple Invoice ou Purchase Order) : son badge **Access** est-il sur **ENABLED** ? Les nouveaux types de documents démarrent à **Disabled** avec **No Access**.
+* Vérifiez les actions **List**, **View**, **Edit**, **Delete**, **Mass Update**, **First Approval** et **Second Approval**.
+* Vérifiez le périmètre de chaque action : **No Access**, **Everyone**, **Owner**, **Assignee** ou **Owner & Assignee**. Un périmètre **Owner** ou **Assignee** ne fonctionne que pour les documents que l'utilisateur a téléversés ou qui lui sont attribués.
 
-### 5. Vérifier le paramètre "Uniquement les documents assignés"
+<a id="4-confirm-field-level-permissions"></a>
 
-Ce paramètre global limite la visibilité des documents :
+## 4. Confirmer les autorisations au niveau des champs
 
-* Accédez à : `Paramètres` > `Organisation et Accès` > `Groupes et Autorisations`.
-* Si **Uniquement les documents assignés** sont **activés**, les utilisateurs ne peuvent voir que les documents qui leur sont explicitement assignés ou à leur groupe.
-* Si les utilisateurs ne peuvent pas voir les documents attendus :
-  * Vérifiez les affectations de documents.
-  * Désactivez temporairement le paramètre pour tester s'il est à l'origine du problème.
+* Dans le Contrôle d'accès du groupe, cliquez sur la ligne du type de document et ouvrez le panneau **Field Permissions**.
+* Vérifiez si le champ est en **Read/Write**, **Read Only**, **Approval** ou **No Access**. Ajustez-le en fonction du rôle de l'utilisateur.
 
-### 6. Tester avec un utilisateur ou un groupe dont le fonctionnement est connu
+<a id="5-check-document-assignments"></a>
 
-Pour isoler le problème :
+## 5. Vérifier les attributions de documents
 
-* Connectez-vous avec un utilisateur d'un groupe ayant un accès confirmé.
-* Comparez la visibilité des documents et les actions disponibles.
-* Cela aide à déterminer si le problème est spécifique à l'utilisateur, au groupe ou à l'ensemble du système.
+Si une action est définie sur **Owner**, **Assignee** ou **Owner & Assignee**, les utilisateurs ne voient ou ne traitent que les documents qu'ils ont téléversés ou qui leur sont attribués, à eux ou à l'un de leurs groupes. Ouvrez le document en tant qu'administrateur et vérifiez ou modifiez l'attribution dans la vue détaillée du document. Voir [Activation des autorisations](activating-permissions.md#limiting-users-to-their-own-or-assigned-documents).
 
-### 7. Vérifier à nouveau les affectations de documents
+## 6. Comparer avec un utilisateur dont le fonctionnement est connu
 
-Si "Uniquement les documents assignés" est **activé**, assurez-vous que :
+Connectez-vous avec un utilisateur d'un groupe dont l'accès est confirmé et comparez les documents et les actions disponibles. Cela montre si le problème est propre à un utilisateur, à un groupe ou à toute l'organisation.
 
-* Le document est **assigné** à l'utilisateur ou à l'un de ses groupes.
-* Utilisez les contrôles d'affectation dans la vue détaillée du document pour effectuer ou revoir les affectations.
+## 7. Modifier les autorisations avec prudence
 
-### 8. Réinitialiser ou reconfigurer les autorisations
+Si des autorisations ont été modifiées récemment ou si des utilisateurs ont changé de groupe, vérifiez que les paramètres du Contrôle d'accès correspondent toujours à la nouvelle configuration des groupes.
 
-Si les autorisations ont été récemment modifiées ou si les utilisateurs ont été déplacés entre les groupes :
-
-* Vérifiez à nouveau que les paramètres de contrôle d'accès reflètent les nouvelles configurations de groupe.
-* Ajustez les autorisations des champs et des documents si nécessaire.
-* En cas de doute, créez un groupe de test avec des autorisations étendues et testez le comportement d'accès avant d'appliquer des modifications aux groupes en production.
+{% hint style="warning" %}
+N'expérimentez pas avec des autorisations étendues sur un groupe en production. Créez un groupe de test et un utilisateur de test pour essayer les modifications, ou utilisez une organisation de test, car un groupe aux autorisations étendues donne à ses membres l'accès à de vrais documents.
+{% endhint %}

@@ -1,6 +1,6 @@
 # Configuration de WatchDog
 
-Ouvrez **Paramètres → WatchDog**. La vue actuelle comprend quatre onglets : **Général**, **Configurations**, **Journaux** et **Modèles XSLT**. Le statut du service figure dans Général et les exportations se gèrent depuis Configurations.
+Ouvrez **Paramètres → Système et administration → Watchdog**. La vue actuelle comprend quatre onglets : **Général**, **Configurations**, **Journaux** et **Modèles XSLT**. Le statut du service figure dans Général et les exportations se gèrent depuis Configurations.
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-fr.svg" alt="Configuration de WatchDog : fonctions des quatre onglets."><figcaption><p>Configuration de WatchDog : fonctions des quatre onglets.</p></figcaption></figure>
 

@@ -4,10 +4,10 @@
 
 Le Contrôle d'Accès définit, pour un seul **groupe** (rôle), exactement ce que ses membres peuvent faire — à la fois au **niveau du type de document** (quels types de documents ils voient et quelles actions ils peuvent effectuer) et au **niveau du champ** (quels champs individuels ils peuvent lire ou modifier).
 
-Les autorisations sont toujours évaluées **par groupe**. Un utilisateur hérite des autorisations de chaque groupe auquel il appartient.
+Les autorisations sont toujours évaluées **par groupe**. Un utilisateur hérite des autorisations de chaque groupe auquel il appartient ; si plusieurs groupes définissent des niveaux différents pour la même action, l'autorisation la **plus élevée** s'applique.
 
 {% hint style="info" %}
-Le Contrôle d'Accès n'est appliqué que lorsque le système **Groupes et Autorisations** est activé (voir [Activer les Autorisations](activating-permissions.md)). **Les administrateurs contournent toujours le Contrôle d'Accès** et peuvent tout voir et tout faire, indépendamment des réglages de cette page.
+Le Contrôle d'Accès n'est appliqué que lorsque le système **Groupes et Autorisations** est activé (voir [Activer les Autorisations](activating-permissions.md)). **Les administrateurs contournent toujours le Contrôle d'Accès** et peuvent tout voir et tout faire, indépendamment des réglages de cette page. Si un utilisateur ne peut pas voir ou faire quelque chose qu'il devrait pouvoir, consultez [Dépannage](troubleshooting.md).
 {% endhint %}
 
 Chaque groupe peut être configuré pour :
@@ -18,19 +18,13 @@ Chaque groupe peut être configuré pour :
 
 ## Activation
 
-1. Accédez aux **Settings**.
-2. Sélectionnez **Document Processing**.
-3. Sélectionnez **Module.**
-4. Activez le **Contrôle d'Accès** en activant le curseur.
-
-<figure><img src="../../../../../.gitbook/assets/Access-Control3_fr.png" alt=""><figcaption></figcaption></figure>
+Le Contrôle d'Accès fait partie du système Groupes et Autorisations. Activez-le avec le commutateur **Activate/de-activate Groups & Permissions** en haut de **Paramètres → Organisation et accès → Groupes et autorisations**. Il n'existe pas de second interrupteur pour cela. Voir [Activer les Autorisations](activating-permissions.md).
 
 ## Ouvrir le Contrôle d'Accès d'un groupe
 
-1. Accédez aux **Settings**.
-2. Sous **Organization & Access**, sélectionnez **Groupes et Autorisations**.
-3. Pour gérer les autorisations d'un groupe (par exemple PROCUREMENT\_DIRECTOR), cliquez sur les trois points à droite.
-4. Sélectionnez **Gérer le Contrôle d'Accès**.
+1. Ouvrez **Paramètres → Organisation et accès → Groupes et autorisations**.
+2. Dans le navigateur de groupes, ouvrez le menu **⋮** du groupe que vous souhaitez configurer, par exemple PROCUREMENT\_DIRECTOR.
+3. Sélectionnez **Gérer le Contrôle d'Accès**.
 
 <figure><img src="../../../../../.gitbook/assets/access_control_open_menu.png" alt="Ouvrir le menu de ligne d'un groupe et choisir Gérer le Contrôle d'Accès"><figcaption><p>Sur la page « Groupes et Autorisations », ouvrez le menu <strong>⋮</strong> d'un groupe et choisissez <strong>Gérer le Contrôle d'Accès</strong>.</p></figcaption></figure>
 
@@ -43,11 +37,15 @@ Lorsqu'un utilisateur tente de faire quelque chose avec un document, DocBits vé
 3. **Quel périmètre d'accès est défini pour l'action ?** (par exemple *Modifier = Owner*). Le périmètre est comparé à la relation de l'utilisateur avec *ce document précis* — est-il le propriétaire, le destinataire, les deux ou aucun ?
 4. **Quelle autorisation de champ s'applique ?** Même lorsqu'un utilisateur peut ouvrir un document, certains champs peuvent rester masqués ou verrouillés.
 
+## La page Contrôle d'Accès
+
+La page affiche le nom du groupe comme titre, une flèche de retour vers **Groupes et Autorisations** et un bouton **Save** pour la matrice.
+
 ## Autorisations au niveau du type de document
 
 Chaque ligne de la matrice est un type de document (Invoice, Credit Note, Purchase Order, …).
 
-La première colonne est un interrupteur **Activé / Désactivé**. Désactivez-le et le groupe ne pourra pas du tout utiliser ce type de document — il disparaît de son tableau de bord. Activez-le et les sept colonnes d'action deviennent modifiables.
+La colonne **Access** affiche un badge, **ENABLED** ou **Disabled**, sur lequel vous cliquez pour basculer. Désactivez-le et le groupe ne pourra pas du tout utiliser ce type de document — il disparaît de son tableau de bord, et la ligne est grisée. Activez-le et les sept colonnes d'action deviennent modifiables. Les types de documents nouveaux ou pas encore configurés démarrent à Disabled avec **No Access**. Chaque en-tête de colonne dispose d'une info-bulle (i) qui explique l'action.
 
 | Action | Détermine si le groupe peut… |
 |--------|------------------------------|
@@ -58,6 +56,8 @@ La première colonne est un interrupteur **Activé / Désactivé**. Désactivez-
 | **Mise à jour groupée** | appliquer une mise à jour groupée à plusieurs documents à la fois. |
 | **Première Approbation** | accorder l'approbation de premier niveau. |
 | **Deuxième Approbation** | accorder l'approbation de deuxième niveau. |
+
+La dernière ligne, **Unclassified**, couvre les documents qui n'ont pas encore de type de document. Elle est toujours activée, ne propose que **Everyone** et **Owner** (par défaut **Owner**) et n'a pas de colonnes d'approbation.
 
 ### Périmètres d'accès
 
@@ -79,11 +79,13 @@ Chaque colonne d'action est une liste déroulante. La valeur choisie répond à 
 
 <figure><img src="../../../../../.gitbook/assets/access_control_scope_dropdown.png" alt="Liste déroulante des périmètres d'accès"><figcaption><p>Chaque colonne d'action propose les mêmes cinq périmètres d'accès.</p></figcaption></figure>
 
+<a id="approval-also-needs-edit"></a>
+
 ### L'approbation nécessite aussi Modifier
 
 Approuver un document déclenche **deux actions** en arrière-plan : DocBits **enregistre** d'abord le document, puis le fait passer au statut approuvé. L'étape d'enregistrement nécessite l'autorisation **Edit** ; les deux autorisations sont donc liées.
 
-Un utilisateur à qui l'on accorde uniquement **Première Approbation** ou **Deuxième Approbation** — mais *pas* **Edit** — rencontre une erreur d'autorisation lors de l'étape d'enregistrement et ne peut pas approuver le document.
+Un utilisateur à qui l'on accorde uniquement **Première Approbation** ou **Deuxième Approbation** — mais *pas* **Edit** — peut rencontrer une erreur d'autorisation lors de l'étape d'enregistrement et ne pas pouvoir approuver le document.
 
 {% hint style="warning" %}
 Chaque fois que vous accordez **Première Approbation** ou **Deuxième Approbation**, accordez également **Edit** (et **View**) pour le même type de document. Une autorisation d'approbation seule ne suffit pas.
@@ -91,13 +93,13 @@ Chaque fois que vous accordez **Première Approbation** ou **Deuxième Approbati
 
 ## Autorisations au niveau du champ
 
-Cliquez sur une ligne de type de document pour ouvrir le panneau **Autorisations de Champ** en dessous. Les champs sont organisés en onglets (par exemple *Colonnes de tableau*, *Détails de la facture*, *Détails de paiement*, *Taxes et montants*). Chaque champ a son propre niveau d'accès :
+Cliquez sur le nom d'un type de document activé pour ouvrir le panneau **Autorisations de Champ** en dessous. Le panneau dispose de son propre bouton **Save** et d'un bouton **Close** ; le **Save** en haut de la page n'enregistre que la matrice ci-dessus, enregistrez donc les deux après avoir modifié les deux. Les champs sont par défaut en **Lecture/Écriture**. Les champs sont organisés en onglets (par exemple *Colonnes de tableau*, *Détails de la facture*, *Détails de paiement*, *Taxes et montants*). Chaque champ a son propre niveau d'accès :
 
 | Niveau | Effet sur le champ |
 |--------|--------------------|
 | **Lecture/Écriture** | Le champ est visible **et** modifiable. |
 | **Read Only** | Le champ est visible mais **ne peut pas être modifié** (grisé). |
-| **Approbation** | Le champ peut être modifié, mais la modification doit passer par un **flux d'approbation** avant d'être appliquée. |
+| **Approbation** | Le champ est marqué comme soumis à approbation. |
 | **Aucun accès** | Le champ est **entièrement masqué** — l'utilisateur ne le voit jamais. |
 
 {% hint style="info" %}
@@ -114,7 +116,7 @@ Supposons que vous créiez un groupe **AP_CLERK** pour vos comptables fournisseu
 
 | Action | Périmètre |
 |--------|-----------|
-| Activé | ✅ Oui |
+| Activé | Oui |
 | Lister | Everyone |
 | Afficher | Everyone |
 | Modifier | Owner & Assignee |
@@ -135,21 +137,21 @@ Suivez maintenant un document précis — la facture **INV-4711**, que **Maria a
 
 **Maria (propriétaire *et* destinataire d'INV-4711) :**
 
-* ✅ Voit INV-4711 dans la liste du tableau de bord *(Lister = Everyone)*.
-* ✅ L'ouvre *(Afficher = Everyone)*.
-* ✅ Modifie le nom du fournisseur et les lignes *(Modifier = Owner & Assignee — elle est la propriétaire)*.
-* 🔒 Voit `TOTAL_AMOUNT`, mais le champ est grisé et elle ne peut pas le modifier *(Lecture seule)*.
-* 🚫 Ne voit jamais le champ `CUSTOMER_DISCOUNT` *(Aucun accès)*.
-* 🚫 Le bouton **Delete** est masqué *(Supprimer = No Access — personne dans le groupe ne peut supprimer)*.
-* ✅ Peut accorder la **première approbation** *(Première Approbation = Assignee — elle est la destinataire)*.
+* Voit INV-4711 dans la liste du tableau de bord *(Lister = Everyone)*.
+* L'ouvre *(Afficher = Everyone)*.
+* Modifie le nom du fournisseur et les lignes *(Modifier = Owner & Assignee — elle est la propriétaire)*.
+* Voit `TOTAL_AMOUNT`, mais le champ est grisé et elle ne peut pas le modifier *(Lecture seule)*.
+* Ne voit jamais le champ `CUSTOMER_DISCOUNT` *(Aucun accès)*.
+* Le bouton **Delete** est masqué *(Supprimer = No Access — personne dans le groupe ne peut supprimer)*.
+* Peut accorder la **première approbation** *(Première Approbation = Assignee — elle est la destinataire)*.
 
 **Tom (même groupe, mais il n'a *pas* téléversé INV-4711 et elle ne lui est *pas* attribuée) :**
 
-* ✅ La voit dans la liste et ✅ l'ouvre *(Lister et Afficher = Everyone)*.
-* 🚫 Ne peut rien modifier — le document s'ouvre en **lecture seule** *(Modifier = Owner & Assignee — Tom n'est ni l'un ni l'autre)*.
-* 🔒 / 🚫 Voit exactement la même visibilité de champs que Maria : `TOTAL_AMOUNT` verrouillé, `CUSTOMER_DISCOUNT` masqué *(les règles de champ s'appliquent à tout le groupe)*.
-* 🚫 Ne peut pas accorder la première approbation *(Première Approbation = Assignee — pas Tom)*.
-* 🚫 Ne peut pas supprimer *(No Access)*.
+* La voit dans la liste et l'ouvre *(Lister et Afficher = Everyone)*.
+* Ne peut rien modifier — le document s'ouvre en **lecture seule** *(Modifier = Owner & Assignee — Tom n'est ni l'un ni l'autre)*.
+* Voit exactement la même visibilité de champs que Maria : `TOTAL_AMOUNT` verrouillé, `CUSTOMER_DISCOUNT` masqué *(les règles de champ s'appliquent à tout le groupe)*.
+* Ne peut pas accorder la première approbation *(Première Approbation = Assignee — pas Tom)*.
+* Ne peut pas supprimer *(No Access)*.
 
 **Ce que montre cet exemple**
 

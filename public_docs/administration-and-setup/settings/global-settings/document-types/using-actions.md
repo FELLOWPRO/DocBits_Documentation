@@ -1,22 +1,22 @@
 # Utiliser les actions
 
-Voici un guide expliquant comment utiliser correctement les actions « Copier » et « Supprimer » pour une gestion efficace des sous-types :
+Le menu **Actions** d'un sous-type propose aussi **Copy** et **Delete**. Ouvrez-le depuis **Settings → Document Processing → Document Types → Document Sub Types**, dans la ligne du sous-type. Les autres entrées (**Fields**, **Layout Builder**, **Scripts**) sont décrites dans [Configurer les sous-types](configure-subtypes.md).
 
-## **Copier un sous-type :**  &#x20;
+## Copier un sous-type
 
-* Accédez aux paramètres de gestion des sous-types dans votre système de gestion documentaire.
-* Sélectionnez le sous-type que vous souhaitez copier, cliquez sur « Copier » et saisissez un nouveau nom pour le sous-type copié si nécessaire.
-* Confirmez l'action et le système créera une copie du sous-type sélectionné avec tous les paramètres, champs, mises en page et scripts existants.
+Utilisez **Copy** lorsqu'un nouveau sous-type doit partir d'un sous-type existant, par exemple une deuxième variante de fournisseur avec de petites différences.
 
-<figure><img src="../../../../.gitbook/assets/image (78).png" alt=""><figcaption></figcaption></figure>
+1. Dans la ligne du sous-type, ouvrez **Actions** et sélectionnez **Copy**.
+2. Dans la boîte de dialogue **Clone Sub Document Type**, conservez le nom proposé (il se termine par `_copy`) ou saisissez un nom plus clair.
+3. Sélectionnez **Save** pour créer la copie, ou **Cancel** pour quitter sans la créer.
 
-## Supprimer un sous-type :
+La copie démarre avec les champs, les paramètres de champs et les mises en page de l'original. Les scripts ne sont **pas** copiés ; rattachez-les de nouveau à la copie sous **Scripts**. Le titre de la copie est d'abord identique à son nom ; modifiez-le sous **Edit** si vous souhaitez un autre nom d'affichage. Les modifications de la copie ne changent pas l'original.
 
-* Accédez aux paramètres de gestion des sous-types et sélectionnez le sous-type que vous souhaitez supprimer.
-* Cliquez sur l'icône de la corbeille à droite du menu d'actions.
-* Confirmez l'action de suppression en acceptant un message de confirmation si vous y êtes invité.
-* Notez que la suppression d'un sous-type peut supprimer de manière irréversible tous les documents et données qui y sont associés. Assurez-vous de prendre toutes les précautions de sécurité nécessaires et vérifiez que le sous-type n'est plus nécessaire avant de le supprimer.
+## Supprimer un sous-type
 
-L'utilisation correcte de ces actions vous permet de rationaliser la gestion des sous-types. La copie vous permet de tirer parti des configurations existantes pour de nouveaux sous-types, tandis que la suppression permet un nettoyage efficace des sous-types qui ne sont plus nécessaires. Il est toutefois important d'être prudent lors de la suppression afin d'éviter toute perte de données.\
-\
+1. Dans la ligne du sous-type, ouvrez **Actions** et sélectionnez **Delete**.
+2. Confirmez le message **Are you sure?** avec **Delete**.
 
+{% hint style="warning" %}
+La suppression retire uniquement le sous-type lui-même ; le type de document parent et ses documents ne sont pas supprimés. Ne supprimez un sous-type que s'il n'est plus nécessaire, et vérifiez au préalable si des documents ou des fournisseurs l'utilisent encore. L'interface ne propose pas d'annulation ; si vous voulez simplement essayer quelque chose, utilisez **Copy** et travaillez sur la copie.
+{% endhint %}

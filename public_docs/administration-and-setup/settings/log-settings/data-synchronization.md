@@ -7,7 +7,7 @@ Utilisez cette vue lorsqu'un fournisseur, une commande ou une autre donnée de r
 ## Étapes
 
 1. Confirmez organisation, sous-organisation concernée et société ERP d'origine.
-2. Ouvrez **Paramètres → Journal d'activité → Synchronisation des données**. Les anciennes versions la placent dans les paramètres des journaux.
+2. Ouvrez la page **Data Synchronization** (`/settings/data-sync-settings`). Elle est disponible pour les administrateurs.
 3. Repérez le type dans **Data Type** et lisez **Last Synchronization Time** selon votre format de date. Les mises à jour les plus récentes apparaissent d'abord.
 4. Comparez cette date au changement attendu à la source. Une mise à jour des fournisseurs ne prouve pas l'actualité des commandes.
 5. Recherchez l'identifiant manquant dans les données de référence ou les commandes. Comparez société, numéro fournisseur/commande et identifiants de ligne avec la source.

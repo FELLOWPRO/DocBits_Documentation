@@ -1,49 +1,46 @@
 # Activation des autorisations
 
+Le système d'autorisations basé sur les groupes s'active ou se désactive avec un seul commutateur, **Activate/de-activate Groups & Permissions**, en haut de **Paramètres → Organisation et accès → Groupes et autorisations**. Le commutateur agit en une fois sur tous les utilisateurs de l'organisation et est enregistré immédiatement ; décidez donc de le modifier en connaissance de cause.
+
 {% embed url="https://youtu.be/xE4RQnbOMug" %}
-DocBits Tutoriel Groupes et autorisations : définissez les rôles des utilisateurs, les droits d'accès et sécurisez votre espace de travail
+DocBits Tutoriel Groupes et autorisations : définissez les rôles des utilisateurs, les droits d'accès et sécurisez votre espace de travail
 {% endembed %}
 
-L'activation ou la désactivation du système d'autorisations à l'aide du commutateur a divers effets sur les fonctionnalités de DocBits.
+| | Activé | Désactivé |
+|---|---|---|
+| Liste des groupes sur la page | Affichée ; vous pouvez créer des groupes et définir des autorisations | Non affichée |
+| Accès des utilisateurs | Les utilisateurs non administrateurs n'obtiennent que ce que leurs groupes autorisent ; si un utilisateur appartient à plusieurs groupes, l'autorisation la plus élevée par action s'applique | Les autorisations de groupe ne sont pas appliquées ; tous les utilisateurs ont un accès complet |
+| Administrateurs de l'organisation | Jamais restreints | Jamais restreints |
 
-## **Activation du système d'autorisations :**
+## Activation du système d'autorisations
 
-<figure><img src="../../../../../.gitbook/assets/prior-u007-fr.png" alt="Sélection d’un groupe pour consulter ses permissions."><figcaption><p>Sélection d’un groupe pour consulter ses permissions.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/groups-and-permissions-toggle-on-20261207.png" alt="Page Groupes et autorisations avec le commutateur d'activation activé et la liste des groupes"><figcaption><p>Le commutateur d'activation en haut de la page est activé ; les groupes sont listés en dessous.</p></figcaption></figure>
 
 * Lorsque le système d'autorisations est activé, les autorisations d'accès des utilisateurs et des groupes sont appliquées.
-* Les utilisateurs n'ont accès qu'aux ressources auxquelles ils sont explicitement autorisés à accéder, en fonction des autorisations attribuées.
-* Les administrateurs peuvent gérer les autorisations des utilisateurs et des groupes individuels et s'assurer que seules les personnes autorisées peuvent consulter ou modifier les données.
+* Les utilisateurs n'ont accès qu'à ce que les autorisations de leurs groupes leur permettent explicitement.
+* Les administrateurs gèrent les autorisations par groupe et veillent à ce que seules les personnes autorisées puissent consulter ou modifier les données.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u004-fr.png" alt="Matrice de permissions par type de document et action."><figcaption><p>Matrice de permissions par type de document et action.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/group-permission-matrix-20261207.png" alt="Page Contrôle d'accès d'un groupe avec Access, List, View, Edit, Delete, Mass Update et niveaux d'approbation par type de document"><figcaption><p>La matrice d'autorisations d'un groupe (voir <a href="access-control.md">Contrôle d'accès</a>).</p></figcaption></figure>
 
-## Documents attribués uniquement
+{% hint style="warning" %}
+Avant d'activer le système dans une organisation en production, configurez d'abord les groupes et leurs autorisations et testez-les avec un utilisateur de test non administrateur. Un type de document qu'aucun groupe n'a activé n'est pas disponible pour les utilisateurs non administrateurs. Un utilisateur qui n'appartient à aucun groupe est limité, sur le tableau de bord, aux documents qu'il a téléversés ou qui lui sont attribués ; vérifiez donc que chaque utilisateur se trouve dans le bon groupe.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u008-fr.png" alt="Niveaux d’accès par action dans la matrice de permissions."><figcaption><p>Niveaux d’accès par action dans la matrice de permissions.</p></figcaption></figure>
+<a id="limiting-users-to-their-own-or-assigned-documents"></a>
 
-Le commutateur **Uniquement les documents attribués** contrôle la visibilité des documents pour les utilisateurs en fonction de leurs appartenances à des groupes. Lorsqu'il est activé, les utilisateurs ne peuvent voir que les documents qui leur sont spécifiquement attribués ou qui sont attribués à un groupe auquel ils appartiennent. Lorsqu'il est désactivé, les utilisateurs disposant de l'autorisation de visualisation appropriée peuvent voir tous les documents, indépendamment de l'attribution.
+## Limiter les utilisateurs à leurs documents ou aux documents qui leur sont attribués
 
-#### Fonctionnement
+Il n'existe pas d'interrupteur distinct pour cela. Dans le [Contrôle d'accès](access-control.md) du groupe, définissez le périmètre d'une action telle que **List** ou **View** sur **Owner**, **Assignee** ou **Owner & Assignee**. Les membres ne voient ou ne traitent alors que les documents qu'ils ont téléversés ou qui leur sont attribués, à eux ou à l'un de leurs groupes. Les documents que personne n'a attribués sont invisibles pour ces membres ; vérifiez donc votre processus d'attribution avant d'utiliser ces périmètres.
 
-* **État désactivé (par défaut)** :
-  * Lorsque le commutateur est désactivé, les utilisateurs qui font partie d'un groupe peuvent voir tous les documents s'ils disposent de l'autorisation de visualisation appropriée. L'attribution des documents n'affecte pas la visibilité.
-* **État activé** :
-  * Lorsque le commutateur est activé, les utilisateurs ne peuvent voir que les documents qui leur sont explicitement attribués ou qui sont attribués à un groupe dont ils font partie. Cela impose une visibilité des documents plus stricte, basée sur les affectations aux groupes.
+## Désactivation du système d'autorisations
 
-#### Scénario d'exemple
+* Lorsque le système d'autorisations est désactivé, les paramètres des groupes restent enregistrés mais ne sont pas appliqués, et tous les utilisateurs ont un accès complet.
+* Cela peut être utile lorsqu'une collaboration ouverte est temporairement nécessaire.
+* Le risque de fuite de données ou d'accès non autorisé augmente, car les utilisateurs peuvent ouvrir des informations sensibles qu'ils ne sont pas autorisés à voir.
 
-1. **Par défaut (état désactivé)** :
-   * Un utilisateur qui fait partie du groupe « Sales » peut voir tous les documents du système qu'il a l'autorisation de consulter, même s'ils ne lui sont pas attribués.
-2. **Activé (état activé)** :
-   * Un utilisateur du groupe « Sales » ne peut voir que les documents qui lui sont attribués ou qui sont attribués au groupe « Sales », ce qui restreint l'accès aux documents en dehors de ses attributions.
+L'activation ou la désactivation du système d'autorisations est une décision importante, fondée sur vos exigences de sécurité et sur le fonctionnement de votre organisation. Là où la confidentialité et le contrôle d'accès sont essentiels, laissez le système activé. Ne le désactivez que temporairement et avec prudence.
 
-## Désactivation du système d'autorisations :
+## Pages associées
 
-<figure><img src="../../../../../.gitbook/assets/prior-u009-fr.png" alt="Commande d’activation de la gestion des permissions."><figcaption><p>Commande d’activation de la gestion des permissions.</p></figcaption></figure>
-
-* Lorsque le système d'autorisations est désactivé, toutes les autorisations d'accès sont supprimées et les utilisateurs ont généralement un accès illimité à toutes les ressources.
-* Cela peut être utile lorsqu'une collaboration ouverte est temporairement nécessaire, sans les restrictions du contrôle d'accès.
-* Cependant, le risque de fuite de données ou d'accès non autorisé peut être accru, car les utilisateurs peuvent accéder à des informations sensibles auxquelles ils ne sont pas autorisés à accéder.
-
-L'activation ou la désactivation du système d'autorisations est une décision importante, fondée sur les exigences de sécurité et sur le fonctionnement de l'organisation. Dans les environnements où la confidentialité et le contrôle d'accès sont essentiels, il est courant de laisser le système d'autorisations activé afin de garantir l'intégrité et la confidentialité des données. Dans d'autres cas, la désactivation du système d'autorisations peut être temporairement nécessaire pour faciliter la collaboration, mais elle doit être utilisée avec prudence pour minimiser les risques de sécurité potentiels.
-
-L’interface actuelle utilise une matrice de permissions par type de document et action. Certains niveaux d’accès peuvent rester en anglais. Les instructions sur l’ancien interrupteur Only Assigned Documents s’appliquent uniquement aux versions qui proposent cet interrupteur.
+* [Contrôle d'accès](access-control.md) pour la matrice d'autorisations.
+* [Dépannage](troubleshooting.md) si des utilisateurs ne voient pas des documents ou des actions.

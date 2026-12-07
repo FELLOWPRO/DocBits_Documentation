@@ -4,46 +4,50 @@
 
 ## Vue d'ensemble
 
-Le fichier de configuration d'export est un composant essentiel du portail fournisseur ; il définit la manière dont les données sont mappées entre le portail fournisseur et le système ERP. Cette configuration garantit que les données sont transférées et synchronisées avec précision entre les systèmes, permettant des opérations fluides et efficaces.
+Lorsqu'un fournisseur s'inscrit ou modifie ses données dans le portail fournisseur, DocBits peut créer ou mettre à jour le fournisseur dans votre système ERP. La **configuration d'export** définit comment : quel programme ERP est appelé, quel champ du portail va dans quel champ ERP, et quelles valeurs fixes ou calculées sont ajoutées. La configuration est un fichier JSON ; elle est donc généralement préparée par un consultant en intégration ou un administrateur DocBits qui connaît à la fois les champs du portail et les champs ERP. Les exemples de cette page utilisent les interfaces d'Infor ERP (programme `CRS620MI`).
+
+Ouvrez-la dans **Paramètres → Supplier Settings → Export Configuration**. La page est disponible pour les administrateurs.
+
+## Téléverser ou modifier la configuration
+
+1. Ouvrez **Export Configuration**.
+2. Dans le panneau de gauche, les sections **ION-Mapping File**, **IDM Mapping File** et **Supplier Details Mapping** disposent chacune d'un champ **URL**. Les deux premières permettent aussi de téléverser un fichier de mappage. Si un fichier a déjà été téléversé, un bouton **Download** permet de le récupérer.
+3. La configuration JSON elle-même s'affiche dans l'éditeur à droite. Modifiez-la à cet endroit, ou remplacez-la par le modèle par défaut.
+4. Sélectionnez **Save** pour appliquer la configuration.
+
+Autres boutons de l'éditeur :
+
+* **Use Default Template** remplace le contenu actuel par le modèle de configuration par défaut fourni par DocBits. Utilisez-le délibérément, car vos propres modifications dans l'éditeur sont remplacées.
+* **Format** remet en forme le JSON afin qu'il soit plus facile à lire.
+
+{% hint style="warning" %}
+La configuration contrôle ce qui est écrit dans votre système ERP. Testez d'abord les modifications avec un fournisseur de test dans un environnement hors production, et conservez une copie de la configuration qui fonctionne avant de la modifier.
+{% endhint %}
 
 ## Structure du fichier de configuration
 
-Le fichier de configuration d'export est structuré sous la forme d'un objet JSON contenant plusieurs mappages. Chaque mappage est associé à un programme spécifique du système ERP et définit les actions à effectuer, les champs à mapper ainsi que les conditions éventuelles à appliquer.
+Le fichier est une liste JSON. Chaque entrée est un mappage pour un programme ERP et définit les actions à exécuter, les champs à mapper et d'éventuelles conditions.
 
-## Composants clés
+| Clé | Signification | Exemple |
+| --- | --- | --- |
+| `program` | Le programme ERP auquel s'applique le mappage. | `"program": "CRS620MI"` |
+| `actions` | Les actions ERP utilisées pour ajouter et pour mettre à jour un enregistrement. | `"add": "AddSupplier"`, `"update": "UpdSupplier"` |
+| `mapping` | La liste des mappages de champs. | Voir ci-dessous. |
+| `loop_on` | Répète le mappage pour chaque élément d'une liste des données du portail, par exemple chaque adresse ou chaque référence de contact. | `"loop_on": "address_details"` |
 
-### 1. Programme
+### Entrées de mappage de champs
 
-* **Définition** : Spécifie le programme ERP auquel s'applique le mappage.
-* **Exemple** : `"program": "CRS620MI"`
+| Clé | Signification |
+| --- | --- |
+| `erp_field_name` | Le nom du champ dans le système ERP. |
+| `value_field_name` | Le nom du champ correspondant dans le portail fournisseur. |
+| `main_value_field` | Un champ de l'enregistrement fournisseur principal, utilisé à l'intérieur d'une boucle. |
+| `value` | Une valeur fixe, utilisée lorsqu'il n'existe pas de champ du portail. |
+| `if_conditions` | Conditions facultatives qui modifient la valeur en fonction d'un champ du portail. |
+| `value_field_calculated` | Une valeur calculée à l'exécution, par exemple `now()` pour la date du jour. |
+| `mapping_field_name` et `mapping_list` | Traduisent une valeur du portail en valeur ERP à l'aide d'une liste. |
 
-### 2. Actions
-
-* **Définition** : Définit les actions qui peuvent être effectuées, telles que l'ajout ou la mise à jour d'enregistrements.
-*   **Exemple** :
-
-    ```json
-    "actions": {
-        "add": "AddSupplier",
-        "update": "UpdSupplier"
-    }
-    ```
-
-### 3. Mappage
-
-• Définition : Spécifie le mappage entre les champs du système ERP et les champs du portail fournisseur.
-
-• Composants :
-
-• erp\_field\_name : Le nom du champ dans le système ERP.
-
-• value\_field\_name : Le nom de champ correspondant dans le portail fournisseur.
-
-• value : Une valeur statique à utiliser si aucun champ correspondant n'existe dans le portail fournisseur.
-
-• if\_conditions : Conditions facultatives qui déterminent la valeur selon certains critères.
-
-• Exemple :
+Exemples :
 
 ```json
 {
@@ -52,19 +56,7 @@ Le fichier de configuration d'export est structuré sous la forme d'un objet JSO
 }
 ```
 
-### 4. Logique conditionnelle (if\_conditions)
-
-• Définition : Spécifie les conditions qui doivent être remplies pour qu'une valeur particulière soit utilisée.
-
-• Composants :
-
-• field\_name : Le nom du champ dans le portail fournisseur qui est évalué.
-
-• field\_value : La valeur qui déclenche la condition.
-
-• then\_value : La valeur à utiliser si la condition est remplie.
-
-• Exemple :
+Une valeur fixe qui change selon le groupe de fournisseurs (`SUTY` vaut `0`, mais `5` pour le groupe `FRT`) :
 
 ```json
 {
@@ -78,21 +70,7 @@ Le fichier de configuration d'export est structuré sous la forme d'un objet JSO
 }
 ```
 
-### 5. Boucles (loop\_on)
-
-• Définition : Définit les sections où la configuration doit itérer sur une liste d'éléments, comme les détails d'adresse ou de référence.
-
-• Exemple :
-
-```json
-"loop_on": "address_details"
-```
-
-### 6. Champs calculés (value\_field\_calculated)
-
-• Définition : Spécifie les champs qui doivent être calculés au moment de l'exécution, comme la génération de la date actuelle.
-
-• Exemple :
+Une valeur calculée :
 
 ```json
 {
@@ -101,17 +79,7 @@ Le fichier de configuration d'export est structuré sous la forme d'un objet JSO
 }
 ```
 
-### 7. Mappages de champs avec listes (mapping\_field\_name et mapping\_list)
-
-• Définition : Mappe des valeurs spécifiques du portail fournisseur vers les valeurs correspondantes du système ERP en fonction d'une liste prédéfinie.
-
-• Composants :
-
-• mapping\_field\_name : Le champ qui détermine le mappage.
-
-• mapping\_list : Un dictionnaire qui traduit les valeurs du portail fournisseur vers le système ERP.
-
-• Exemple :
+Une valeur traduite à l'aide d'une liste :
 
 ```json
 {
@@ -128,97 +96,15 @@ Le fichier de configuration d'export est structuré sous la forme d'un objet JSO
 }
 ```
 
-## Détail d'un exemple de configuration
+## Ce que fait l'exemple complet ci-dessous
 
-### Ajout et mise à jour de fournisseur (CRS620MI)
+| Mappage | Actions ERP | Données du portail utilisées |
+| --- | --- | --- |
+| Fournisseur | `AddSupplier`, `UpdSupplier` | Numéro de fournisseur (`SUNO`), nom (`SUNM`), pays (`CSCD`), numéro fiscal (`TINO`), plus des valeurs fixes et conditionnelles. |
+| Adresses (`loop_on: address_details`) | `AddAddress` pour l'ajout et la mise à jour | Numéro de fournisseur, adresse (`ADR1`), ville (`TOWN`), code postal (`PONO`) ; la date de début est calculée avec `now()`. |
+| Références (`loop_on: reference_details`) | `AddSupplierRef` pour l'ajout et la mise à jour | Numéro de fournisseur, type de référence, nom, téléphone et e-mail ; le type de référence est traduit à l'aide d'une liste. |
 
-• Programme : CRS620MI
-
-• Actions :
-
-• Ajouter un fournisseur : AddSupplier
-
-• Mettre à jour un fournisseur : UpdSupplier
-
-• Champs de mappage :
-
-• SUNO → supplier\_number
-
-• SUNM → name
-
-• CSCD → supplier\_country
-
-• TINO → tax\_id
-
-• Les champs supplémentaires incluent des valeurs statiques et des mappages conditionnels.
-
-### Détails d'adresse (CRS620MI)
-
-• Boucle sur : _**address\_details**_
-
-• Actions :
-
-• Ajouter une adresse : AddAddress
-
-• Mettre à jour une adresse : AddAddress
-
-• Champs de mappage :
-
-• SUNO → supplier\_number
-
-• ADR1 → address
-
-• TOWN → city
-
-• Les champs supplémentaires incluent des champs calculés comme now() pour la date actuelle.
-
-### Détails de référence (CRS620MI)
-
-• Boucle sur : _**reference\_details**_
-
-• Actions :
-
-• Ajouter une référence fournisseur : AddSupplierRef
-
-• Mettre à jour une référence fournisseur : AddSupplierRef
-
-• Champs de mappage :
-
-• SUNO → supplier\_number
-
-• RFTY → reference\_type
-
-• RFID est mappé à l'aide d'une liste pour traduire des types tels que « PURCHASING », « QA » et « FINANCE ».
-
-## Utilisation de la configuration d'export
-
-### 1. Téléversement du fichier de configuration
-
-#### 1. Accéder à la configuration d'export :
-
-• Accédez à la section Configuration d'export depuis le menu principal.
-
-#### 2. Téléverser le fichier de configuration :
-
-• Cliquez sur les sections Fichier de mappage ION ou Fichier de mappage IDM pour téléverser le fichier de configuration correspondant.
-
-#### 3. Enregistrer la configuration :
-
-• Après le téléversement, cliquez sur le bouton Enregistrer pour appliquer la configuration.
-
-### 2. Utilisation des modèles par défaut
-
-• Cliquez sur le bouton Utiliser le modèle par défaut si vous souhaitez revenir au modèle de configuration par défaut fourni par le système.
-
-### 3. Formatage du JSON
-
-• Utilisez le bouton Formater pour formater automatiquement le code JSON afin d'en améliorer la lisibilité.
-
-## Conclusion
-
-Ce fichier de configuration est essentiel pour garantir que les données entre le portail fournisseur et le système ERP sont correctement mappées et synchronisées. En comprenant la structure et les composants clés, les administrateurs peuvent gérer et personnaliser efficacement le processus d'export afin de répondre à leurs exigences métier spécifiques.
-
-## Exemple complet&#x20;
+## Exemple complet
 
 ```json
 [{
@@ -279,7 +165,7 @@ Ce fichier de configuration est essentiel pour garantir que les données entre l
         "value_field_name": "language"
     }, {
         "erp_field_name": "CONO",
-        "value": "781_DDD"
+        "value": "100"
     }, {
         "erp_field_name": "TEDL",
         "value": "FOB"

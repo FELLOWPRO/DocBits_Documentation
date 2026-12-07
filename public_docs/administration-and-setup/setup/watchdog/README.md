@@ -8,7 +8,7 @@ WatchDog est un service Windows qui surveille des dossiers, transmet les documen
 
 ### 1. Télécharger et préparer
 
-Ouvrez **Paramètres → WatchDog → Général**. Utilisez le téléchargement et les instructions adaptés à votre environnement. Une version Dev illustrée n’est pas une recommandation de déploiement pour tous les environnements.
+Ouvrez **Paramètres → Système et administration → Watchdog → Général**. Utilisez le téléchargement et les instructions adaptés à votre environnement. Une version Dev illustrée n’est pas une recommandation de déploiement pour tous les environnements.
 
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-general-safe-fr.png" alt="Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie."><figcaption><p>Vue Général avec les quatre onglets actuels et l’état Hors ligne de l’environnement de test. La clé API, les commandes sensibles et le chemin d’installation sont masqués. Cette image ne prouve pas une installation ou une connexion réussie.</p></figcaption></figure>
 

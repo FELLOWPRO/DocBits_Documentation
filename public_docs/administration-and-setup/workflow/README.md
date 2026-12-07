@@ -108,7 +108,7 @@ L’ordre d’exécution compte lorsque plusieurs workflows traitent le même do
 
 **Standard Workflow**
 
-Pour une règle linéaire, je choisis Standard Workflow. Quand définit le déclencheur, Et ajoute les conditions, puis Alors exécute les actions. La bibliothèque propose les cartes disponibles.
+Pour une règle linéaire, je choisis Standard Workflow. **Quand** définit le déclencheur, **Et** ajoute les conditions, puis **Alors** exécute les actions. La bibliothèque propose les cartes disponibles.
 
 **Advanced Workflow**
 
@@ -132,7 +132,7 @@ Card SDK sert aux extensions personnalisées. Les développeurs peuvent utiliser
 
 **Vérifier la préparation**
 
-Avant de construire, je confirme l’organisation, les accès, la licence nécessaire, les champs du document et le résultat attendu. Je décide si une règle linéaire suffit. La prochaine vidéo crée un Standard Workflow pas à pas.
+Avant de construire, je confirme l’organisation, les accès, la licence nécessaire, les champs du document et le résultat attendu. Je décide si une règle linéaire suffit. La prochaine vidéo montre comment créer un Standard Workflow pas à pas.
 
 </details>
 

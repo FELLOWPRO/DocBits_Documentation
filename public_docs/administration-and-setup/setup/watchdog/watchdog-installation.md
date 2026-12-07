@@ -23,7 +23,7 @@ Les chemins réseau UNC, comme `\\server\share`, nécessitent l’accès de la v
 
 ### 2. Télécharger WatchDog
 
-Dans **Paramètres → WatchDog → Général**, téléchargez le paquet adapté à l’environnement et placez l’exécutable dans le dossier prévu.
+Dans **Paramètres → Système et administration → Watchdog → Général**, téléchargez le paquet adapté à l’environnement et placez l’exécutable dans le dossier prévu.
 
 ### 3. Configurer la connexion à l’API
 
@@ -50,7 +50,7 @@ WatchDog.exe start
 
 ### 6. Définir les importations et exportations
 
-Ouvrez **Paramètres → WatchDog → Configurations**. **Nouvelle configuration d’importation** définit notamment les dossiers et le périmètre ; **Nouvelle configuration d’exportation** ouvre l’assistant d’exportation. Choisissez un type de document pour l’exportation et vérifiez les paramètres propres à la méthode sélectionnée.
+Ouvrez **Paramètres → Système et administration → Watchdog → Configurations**. **Nouvelle configuration d’importation** définit notamment les dossiers et le périmètre ; **Nouvelle configuration d’exportation** ouvre l’assistant d’exportation. Choisissez un type de document pour l’exportation et vérifiez les paramètres propres à la méthode sélectionnée.
 
 ### 7. Configurer le démarrage automatique
 

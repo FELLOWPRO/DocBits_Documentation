@@ -4,7 +4,7 @@
 
 Cette documentation aide les administrateurs à comprendre les messages d'erreur de WatchDog et à résoudre les problèmes.
 
-**Emplacement dans l'interface :** Paramètres → Traitement des documents → WatchDog
+**Emplacement dans l'interface :** Paramètres → Système et administration → Watchdog
 
 ---
 
@@ -150,7 +150,7 @@ WatchDog communique son état à DocBits par des signaux de présence (heartbeat
 ### Problème : WatchDog n'importe pas les fichiers
 
 1. Vérifiez que le service est en cours d'exécution : `services.msc` → WatchDog
-2. Consultez les journaux : Settings → WatchDog → onglet Journaux
+2. Consultez les journaux : Paramètres → Système et administration → Watchdog → onglet Journaux
 3. Vérifiez les autorisations des dossiers pour le compte de service WatchDog
 4. Testez la connexion à l'API : `WatchDog.exe debug` dans CMD
 5. Vérifiez que le type de fichier est PDF

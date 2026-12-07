@@ -12,7 +12,7 @@ Comme chaque intégration peut avoir sa propre clé, vous pouvez en désactiver 
 
 ## Ouvrir la gestion des clés API
 
-Allez dans **Paramètres de la table** et sélectionnez **Intégration et SSO** sous **Système et Administration**.
+Allez dans **Paramètres → Système et administration → Integration & SSO**.
 
 <figure><img src="../../../../.gitbook/assets/prior-t020-fr.png" alt="Accès à l’administration des clés API."><figcaption><p>Accès à l’administration des clés API.</p></figcaption></figure>
 
@@ -26,12 +26,12 @@ La section **Clé API** en haut de la page liste toutes les clés que possède v
 
 | Colonne | Ce qu'elle vous indique |
 | --- | --- |
-| **Clé** | Les premiers caractères de la clé, suivis de `****`. Le reste n'est plus jamais affiché après la création — voir [Créer une clé API](#creer-une-cle-api). |
+| **Clé** | Les premiers caractères de la clé, suivis de `****`. L'icône de copie à côté copie ce préfixe visible, pas la clé complète. Le reste n'est plus jamais affiché après la création — voir [Créer une clé API](#creer-une-cle-api). |
 | **Nom** | Le nom que vous avez donné à la clé, avec sa description en dessous. |
 | **Expire** | La date à laquelle la clé cesse de fonctionner, ou **Jamais** si vous n'en avez pas défini. |
 | **Dernière utilisation** | Quand une requête est arrivée pour la dernière fois avec cette clé. **Jamais utilisé** signifie qu'aucun système ne l'a encore utilisée — utile pour repérer les clés que vous pouvez retirer sans risque. |
 | **Statut** | **Actif** signifie que la clé fonctionne. Une clé révoquée est désactivée définitivement. |
-| **Actes** | Le menu à trois points, où vous pouvez révoquer la clé. |
+| **Actes** | Le menu à trois points : **Modifier** change le nom et la description, **Revoke** désactive la clé définitivement, et **Delete** supprime une clé déjà révoquée. |
 
 Si vous avez plus de clés qu'il n'en tient sur une page, utilisez les commandes de pagination au bas de la liste.
 
@@ -52,7 +52,7 @@ Si vous avez plus de clés qu'il n'en tient sur une page, utilisez les commandes
 | **Description** | Facultatif. De la place pour une note sur l'usage de la clé ou sur qui l'a mise en place. |
 | **Expiration** | Choisissez une date d'expiration, ou laissez **Ne périme jamais**. Une date d'expiration est le choix le plus sûr : la clé se retire d'elle-même si l'intégration venait à être oubliée. |
 
-3. Cliquez sur **Créer**. DocBits vous montre la nouvelle clé :
+3. Cliquez sur **Créer**. DocBits vous montre la nouvelle clé une seule fois, dans une boîte de dialogue avec une icône de copie.
 
 4. Copiez la clé à l'aide de l'icône de copie et collez-la directement dans le système qui l'utilisera, ou dans votre gestionnaire de mots de passe.
 5. Cochez **J'ai copié et enregistré cette clé** et cliquez sur **Fait**.
@@ -63,6 +63,10 @@ Si vous avez plus de clés qu'il n'en tient sur une page, utilisez les commandes
 
 Traitez la clé comme un mot de passe. Quiconque la détient peut agir sur les documents et les données de votre organisation.
 
-Voir [Stockage sécurisé des identifiants](../../../../security/secure-storage-of-credentials.md).
+Pour le hachage des mots de passe, TLS, la visibilité pour le fournisseur et la distinction entre les clés DocBits et les identifiants des systèmes connectés, voir [Stockage sécurisé des identifiants](../../../../security/secure-storage-of-credentials.md).
 
-La clé API complète n’est affichée qu’une fois après sa création. Copiez-la dans le stockage sécurisé approuvé et vérifiez sa conservation avant de fermer le dialogue. La liste ne révèle pas à nouveau le secret complet.
+## Révoquer ou supprimer une clé
+
+* **Révoquez** une clé dès qu'elle est exposée ou que l'intégration est retirée. DocBits demande une confirmation et avertit que *cette action est irréversible* ; la clé cesse de fonctionner immédiatement.
+* **Delete** n'est disponible que pour les clés révoquées. Il retire définitivement la clé de la liste et ne peut pas être annulé.
+* Après avoir révoqué une clé, créez-en une nouvelle et mettez à jour l'intégration qui l'utilisait. Utilisez une clé par système et remplacez régulièrement les clés en créant d'abord la nouvelle clé, puis en révoquant l'ancienne.

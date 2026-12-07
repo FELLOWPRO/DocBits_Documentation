@@ -1,6 +1,15 @@
-# Paramètres du Fournisseur
+# Paramètres du fournisseur
 
-1. **Permissions du Fournisseur**: Ce paramètre définit les actions qu'un fournisseur peut ou ne peut pas effectuer dans le système. Par exemple, vous pouvez contrôler si les fournisseurs peuvent uniquement consulter leurs transactions, soumettre des factures, accéder à l'historique des paiements ou mettre à jour leurs informations. Définir ces autorisations aide à maintenir la sécurité du système et garantit que les fournisseurs n'accèdent qu'aux données nécessaires pour leurs interactions avec votre entreprise.
-2. **Groupe de Fournisseurs**: Les fournisseurs peuvent être catégorisés en différents groupes en fonction de critères tels que le type de produits fournis, leur emplacement géographique ou leur rôle au sein de la chaîne d'approvisionnement. Regrouper les fournisseurs permet une gestion plus efficace et peut faciliter l'application de flux de travail ou de règles spécifiques à un ensemble de fournisseurs plutôt qu'individuellement.
-3. **Association Utilisateur et Groupe de Fournisseurs**: Ce paramètre consiste à lier les utilisateurs au sein de votre organisation à un ou plusieurs groupes de fournisseurs. Cela est crucial pour gérer quels employés ont accès aux informations et aux capacités d'interaction avec des groupes de fournisseurs spécifiques. Par exemple, un responsable des achats dans votre entreprise peut avoir besoin d'accéder à tous les groupes de fournisseurs, tandis qu'un chef de projet peut avoir seulement besoin d'accéder aux fournisseurs liés à ses projets.
-4. **Politique et Déclaration de Confidentialité**: Il est essentiel d'avoir des politiques claires et des déclarations de confidentialité accessibles aux fournisseurs concernant la manière dont leurs données seront utilisées et protégées. Ce paramètre vous permet de gérer et de communiquer ces documents aux fournisseurs, garantissant la conformité aux normes légales et renforçant la confiance avec vos fournisseurs en montrant de manière transparente comment leurs informations sont traitées.
+Le groupe **Supplier Settings** dans **Settings** configure le portail fournisseur : comment les fournisseurs s'inscrivent, ce qu'ils voient, quels e-mails ils reçoivent, comment leurs données parviennent à votre système ERP et lesquels de vos employés gèrent quels fournisseurs. Le groupe est disponible pour les administrateurs dès que le portail fournisseur est utilisé ; voir [Portail fournisseurs](../../setup/supplier-portal/README.md) pour le processus d'ensemble.
+
+Ouvrez-le depuis **Paramètres → Supplier Settings**.
+
+| Page | Ce que vous configurez |
+| --- | --- |
+| [Paramètres généraux des fournisseurs](supplier-general-settings.md) | Champs supplémentaires de l'invitation fournisseur, workflow des statuts d'inscription et qui approuve chaque statut, regroupement des identifiants fournisseur, logo du portail, politique et déclaration de confidentialité, et documents de référence pour l'inscription. |
+| [Modèles d'e-mails](editing-email-templates.md) | Le texte et la mise en page des e-mails que le portail fournisseur envoie aux fournisseurs. |
+| [Présentation fournisseurs](supplier-layout.md) | Les formulaires que voient les fournisseurs et votre personnel interne de gestion des fournisseurs : quels champs apparaissent et lesquels sont obligatoires, en lecture seule ou masqués. |
+| [Configuration de l'exportation](export-configuration-for-supplier-portal-for-m3.md) | Comment les données fournisseur du portail sont écrites dans votre système ERP. |
+| [Autorisations fournisseur](supplier-permissions.md) | Les groupes de fournisseurs, et lesquels de vos utilisateurs sont associés à quels groupes de fournisseurs. |
+
+Ordre typique pour une nouvelle configuration : définissez les groupes de fournisseurs et l'association des utilisateurs, adaptez la présentation et les paramètres généraux, ajustez les modèles d'e-mails, puis vérifiez enfin la configuration de l'exportation avec un fournisseur de test.

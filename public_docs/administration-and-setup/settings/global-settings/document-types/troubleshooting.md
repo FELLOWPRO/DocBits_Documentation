@@ -1,125 +1,14 @@
 # Dépannage
 
-{% embed url="https://youtu.be/fQUIrp-qz9c" %}
-DocBits Tutoriel sur les tickets d'assistance : signaler des bogues, joindre des fichiers et obtenir de l'aide plus rapidement
-{% endembed %}
+Situations courantes lors de la configuration des types de documents. Les pages de paramètres citées dans le tableau expliquent chaque domaine en détail.
 
-## Le dépannage de la configuration des types de documents dans DocBits peut être complexe, car divers facteurs peuvent affecter la reconnaissance et l'extraction des données.&#x20;
-
-### Voici quelques conseils généraux de dépannage qui peuvent aider à identifier et résoudre les problèmes courants :
-
-### Vérifier la configuration de la mise en page&#x20;
-
-**Vérifier la cohérence :**&#x20;
-
-* Assurez-vous que tous les documents de ce type ont une mise en page cohérente. Les variations de mise en page peuvent affecter la reconnaissance.
-
-**Vérifier les zones et les régions :**&#x20;
-
-* Vérifiez que les zones et régions définies sont positionnées correctement et couvrent les informations pertinentes.
-
-**Mettre à jour les modèles :**&#x20;
-
-* Si la mise en page des documents change, mettez à jour les modèles en conséquence.
-
-### Vérifier les définitions de champs et les métadonnées&#x20;
-
-**Noms de champs et types de données :**&#x20;
-
-* Assurez-vous que les noms de champs sont corrects et que les types de données sont correctement définis.
-
-**Règles de formatage :**&#x20;
-
-* Vérifiez que les règles de formatage des champs sont correctes et correspondent aux données réelles.
-
-**Vérifier les champs obligatoires :**&#x20;
-
-* Assurez-vous que tous les champs obligatoires sont correctement reconnus et renseignés.
-
-### Ajuster les modèles regex et les règles d'extraction&#x20;
-
-**Tester les modèles regex :**&#x20;
-
-* Utilisez un outil regex pour tester les modèles et vous assurer qu'ils capturent correctement les données souhaitées.
-
-**Augmenter la spécificité :**&#x20;
-
-* Ajustez les modèles regex pour qu'ils soient plus spécifiques et éviter les interprétations erronées.
-
-**Vérifier les points d'ancrage :**&#x20;
-
-* Assurez-vous que les points d'ancrage de l'extraction des données sont correctement définis. Si le modèle ne fonctionne pas correctement, vérifiez si des caractères spéciaux ou des formats différents doivent être pris en compte.
-
-### Ajuster les règles de validation&#x20;
-
-**Analyser les messages d'erreur :**&#x20;
-
-* Examinez les messages d'erreur et les fichiers journaux à la recherche d'indices de validations incorrectes.
-
-**Affiner les règles :**&#x20;
-
-* Ajustez les règles de validation pour les rendre plus souples ou plus strictes si nécessaire.
-
-**Validation en plusieurs étapes :**&#x20;
-
-* Mettez en place des étapes de validation supplémentaires pour améliorer la qualité des données.
-
-### Améliorer les données d'entraînement et les modèles&#x20;
-
-**Collecter des données représentatives :**&#x20;
-
-* Assurez-vous que les données d'entraînement couvrent un large éventail d'exemples reflétant toutes les variations possibles.
-
-**Réentraîner les modèles :**&#x20;
-
-* Réentraînez régulièrement les modèles, en particulier lorsque de nouvelles variantes de documents sont ajoutées.
-
-**Boucles de rétroaction :**&#x20;
-
-* Utilisez des boucles de rétroaction pour améliorer continuellement les modèles.
-
-### Vérifier les flux de travail d'automatisation &#x20;
-
-**Vérifier les étapes du flux de travail :**&#x20;
-
-* Vérifiez chaque étape du flux de travail pour vous assurer que les données sont traitées et acheminées correctement.
-
-**Analyser les journaux :**&#x20;
-
-* Analysez les journaux du flux de travail pour identifier et résoudre les sources d'erreurs.
-
-**Recueillir les retours des utilisateurs :**&#x20;
-
-* Interrogez les utilisateurs sur leurs expériences et problèmes avec les flux de travail afin d'identifier les points faibles potentiels.
-
-### Vérifier les droits des utilisateurs et le contrôle d'accès&#x20;
-
-**Vérifier les droits d'accès :**&#x20;
-
-* Assurez-vous que les bons utilisateurs ont accès aux types de documents et champs pertinents.
-
-**Suivre les modifications :**&#x20;
-
-* Vérifiez si des modifications récentes des droits d'accès ont pu affecter le traitement des documents.
-
-**Vérification régulière :**&#x20;
-
-* Effectuez des vérifications régulières des droits d'accès pour vous assurer que tout est correctement configuré.
-
-### Conseils généraux de dépannage&#x20;
-
-**Consulter la documentation :**&#x20;
-
-* Utilisez la documentation système de DocBits et les ressources de support pour trouver des solutions aux problèmes.
-
-**Assurer une formation :**&#x20;
-
-* Assurez-vous que tous les utilisateurs sont suffisamment formés pour éviter les erreurs courantes.
-
-**Mises à jour et correctifs :**&#x20;
-
-* Maintenez le système à jour en appliquant régulièrement les mises à jour et correctifs qui contiennent des corrections de bogues et des améliorations.
-
-
-
-Le dépannage de la configuration des types de documents nécessite une approche systématique et une vérification minutieuse de tous les aspects de la configuration. En appliquant les conseils ci-dessus, vous pouvez identifier et corriger les problèmes courants afin d'améliorer la précision et l'efficacité du traitement des documents dans DocBits.
+| Symptôme | Points à vérifier |
+| --- | --- |
+| Un type de document ne traite aucun document. | Ouvrez **Settings → Document Processing → Document Types** et vérifiez que le commutateur **Activate** de sa carte est activé. Un type personnalisé nouvellement créé reste inactif tant que vous ne l'activez pas. Le commutateur **Extraction** sélectionne uniquement le mode d'extraction (Flex ou Fix) ; il n'active ni ne désactive le type. Voir [Activer ou désactiver un type de document](activation.md). |
+| Un lien tel que Validation Rules, Transformation Rules, Scripts ou E-Doc manque sur la carte. | **Layouts**, **Fields**, **Tables**, **Model Training** et **Document Sub Types** sont toujours affichés. Validation Rules, Transformation Rules, Scripts, E-Doc et Logs n'apparaissent que si la fonction correspondante est activée pour le type ou pour l'organisation. Les règles de validation personnalisées s'activent par type de document sous l'engrenage des paramètres. Voir [Types de documents](README.md). |
+| Un champ n'est pas extrait ou est extrait de façon erronée. | Vérifiez le champ dans **Fields** (groupe, nom technique, seuils OCR et Match Score). Si le champ est mal capturé sur le document d'exemple, la cause se trouve dans les paramètres du champ ou dans le modèle entraîné, pas dans la mise en page. Voir [Champs](fields/README.md) et [Entraînement du modèle](model-training/README.md). |
+| Un champ ou une colonne manque sur l'écran de validation. | Vérifiez que le champ est placé dans la mise en page (Layout Builder, onglet **Fields**, filtre **Unused**) et qu'il n'est pas défini sur Hidden. Voir [Dépannage du Layout Manager](layout-manager/troubleshooting.md). |
+| Une colonne de tableau nouvelle ou modifiée n'apparaît pas sur les documents existants. | Les modifications de colonnes s'appliquent aux documents téléversés ou redémarrés après la modification. Redémarrez le document. Voir [Colonnes de tableau](table-columns/README.md). |
+| Des documents sont bloqués par la validation ou les contrôles de montant intégrés ont disparu. | Tant que les règles de validation personnalisées sont activées pour un type, les contrôles de montant intégrés sont remplacés par vos règles. Recréez les contrôles dont vous dépendez ou consultez les journaux des règles. Voir [Règles de validation personnalisées](custom-validation-rules.md). |
+| Une valeur est erronée après l'extraction. | Les règles de transformation corrigent les valeurs après l'extraction et avant la validation. Vérifiez l'ordre des règles et les journaux des règles. Voir [Règles de transformation](transformation-rules/README.md). |
+| Un type de test est apparu dans la liste. | **Next** dans la boîte de dialogue de création enregistre immédiatement le nouveau type. Évitez les noms de test dans une organisation de production ; un type personnalisé peut être supprimé avec l'icône de corbeille de sa carte (ses champs, groupes, tableaux et règles sont supprimés, les documents existants ne le sont pas) ; les types par défaut ne peuvent pas être supprimés. Voir [Ajouter/modifier des types de documents](adding-editing-document-types.md). |

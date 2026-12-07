@@ -6,6 +6,10 @@ Paramètre Origin de DocBits expliqué : Normes de pays pour les formats de date
 
 DocBits excelle dans l'adaptation des mises en page de documents en fonction de leurs origines géographiques tout en standardisant des éléments tels que les formats de devise en fonction des paramètres du navigateur de l'utilisateur. Explorons comment vous pouvez utiliser le Layout Builder pour personnaliser les mises en page pour différentes origines, comme les États-Unis et l'Allemagne.
 
+{% hint style="info" %}
+Cette page décrit le builder basé sur l'origine. Il est utilisé pour les types de documents dont **Manage Layouts** est désactivé : le lien **Layouts** sur la carte du type de document ouvre **Layouts & Selection Rules**, et les mises en page s'ouvrent dans ce builder, avec un sélecteur d'origine en haut à gauche. Si **Manage Layouts** est activé, les règles de sélection choisissent la mise en page et l'origine n'est qu'une condition parmi beaucoup d'autres ; voir [Règles de sélection de mise en page](../../settings/global-settings/document-types/layout-manager/layout-selection-rules.md).
+{% endhint %}
+
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_1-fr.png" alt="Générateur de mise en page avec les commandes françaises."><figcaption><p>Générateur de mise en page avec les commandes françaises.</p></figcaption></figure>
 
 ## **Comprendre la personnalisation basée sur l'origine**
@@ -20,11 +24,11 @@ DocBits excelle dans l'adaptation des mises en page de documents en fonction de 
 
 ## **Utilisation du Layout Builder**
 
-* Sélectionner l'Origin Layout : Dans le Layout Builder, choisissez la mise en page de base correspondant à l'origine du document.
+* Sélectionner l'Origin Layout : Dans le Layout Builder, choisissez l'origine dans le sélecteur en haut à gauche. Cela charge la mise en page de cette origine ; s'il n'y en a pas encore, DocBits la crée. DocBits demande d'abord une confirmation si vous avez des modifications non enregistrées.
 * Personnaliser les champs : Adaptez la mise en page en ajoutant ou en supprimant des champs. Par exemple, incluez 'City Tax' pour une mise en page américaine.
 * Appliquer et tester : Une fois personnalisé, appliquez la mise en page à vos documents et testez pour garantir l'exactitude.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/origin_layout_2.svg)
+<figure><img src="../../../.gitbook/assets/origin_layout_2.svg" alt="Processus en quatre étapes : sélectionner l'Origin Layout, personnaliser les champs, appliquer la mise en page, tester l'exactitude"><figcaption></figcaption></figure>
 
 ## **Conseils pour une personnalisation efficace**
 
@@ -34,7 +38,7 @@ DocBits excelle dans l'adaptation des mises en page de documents en fonction de 
 
 ## Appliquer la mise en page par défaut à plusieurs Origins
 
-Lorsque vous souhaitez appliquer la mise en page par défaut à plusieurs origines, appuyez sur **Appliquer la disposition par défaut à Origins**.
+Lorsque vous souhaitez appliquer la mise en page par défaut à plusieurs origines, sélectionnez l'icône **Apply Default layout to Origins** dans l'en-tête du builder.
 
 <figure><img src="../../../.gitbook/assets/s150-origin_layout_3-fr.png" alt="Sélection d’origine ; les noms d’origine configurés restent inchangés."><figcaption><p>Sélection d’origine ; les noms d’origine configurés restent inchangés.</p></figcaption></figure>
 

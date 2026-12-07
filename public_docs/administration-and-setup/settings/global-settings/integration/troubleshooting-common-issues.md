@@ -1,13 +1,14 @@
 # Dépannage des problèmes courants
 
-Voici des étapes de dépannage pour les problèmes courants lors de l'intégration de DocBits avec un fournisseur de services d'identité (IdP) ou d'autres services :
+| Symptôme | Cause probable et que faire |
+| --- | --- |
+| **Configure** n'enregistre pas le fournisseur d'identité. | Aucun fichier de métadonnées n'a été sélectionné. Sélectionnez d'abord le XML du fournisseur d'identité avec **Import** ; un Tenant ID seul ne suffit pas. |
+| La configuration est acceptée mais la connexion échoue. | Vous avez peut-être téléversé les métadonnées du fournisseur de services DocBits au lieu de celles du fournisseur d'identité. Exportez le XML depuis votre fournisseur d'identité et importez ce fichier. |
+| Le fournisseur d'identité rejette la requête. | Comparez l'Entity ID, la SSO Url (URL du consommateur d'assertion) et la SLO Url chez le fournisseur d'identité avec les valeurs de **SSO Service Provider Settings**. Chaque adresse doit être complète, avec schéma, hôte et chemin. |
+| La connexion fonctionne mais l'utilisateur arrive dans la mauvaise organisation ou a des accès erronés. | Vérifiez que l'e-mail de l'utilisateur chez le fournisseur d'identité correspond à l'utilisateur DocBits et vérifiez l'affectation de l'utilisateur chez le fournisseur d'identité. |
+| Le SSO fonctionnait auparavant et s'est arrêté. | Le certificat ou les métadonnées du fournisseur d'identité ont peut-être expiré ou été renouvelés. Exportez les métadonnées actuelles et importez-les de nouveau. |
+| La déconnexion ne met pas fin à la session dans les autres applications. | Le Single Log-Out ne fonctionne que si le fournisseur d'identité et DocBits le prennent en charge et l'ont configuré. |
 
-* **Vérifier la configuration :** Assurez-vous que les paramètres d'intégration dans DocBits sont correctement configurés et correspondent aux exigences de votre fournisseur de services d'identité. Vérifiez en particulier l'URL SSO, l'Entity ID et les certificats.
-* **Surveiller les journaux :** Surveillez les journaux dans DocBits et du côté du fournisseur de services d'identité afin d'identifier d'éventuels messages d'erreur ou avertissements. Ces journaux peuvent indiquer où se situe le problème.
-* **Vérifier les connexions réseau :** Assurez-vous qu'aucun problème réseau ne perturbe la communication entre DocBits et votre fournisseur de services d'identité. Contrôlez les paramètres du pare-feu, les configurations DNS et les règles d'accès réseau.
-* **Tester les processus SSO :** Effectuez des connexions de test via l'authentification unique (SSO) pour vous assurer que les utilisateurs sont correctement authentifiés et redirigés vers DocBits. Notez tout message d'erreur ou problème de redirection.
-* **Vérifier les autorisations :** Assurez-vous que les utilisateurs de DocBits disposent des autorisations requises pour accéder aux fonctionnalités ou ressources concernées. Contrôlez l'affectation des groupes et des rôles.
-* **Mettre à jour les certificats :** Assurez-vous que les certificats SAML et les métadonnées sont à jour des deux côtés. Si un certificat a expiré, vous devez le mettre à jour et tester de nouveau l'intégration.
-* **Contacter le support :** Si vous ne parvenez pas à identifier la cause du problème, contactez le support DocBits ou votre fournisseur de services d'identité. Ils peuvent vous aider à résoudre le problème et vous fournir des conseils spécifiques à votre configuration.
+Si vous ne trouvez pas la cause, conservez votre session d'administrateur, notez l'heure de la connexion échouée et l'utilisateur, et contactez le support DocBits ou l'administrateur de votre fournisseur d'identité.
 
-En suivant ces étapes de dépannage, vous pouvez rapidement identifier et résoudre les problèmes les plus courants lors de l'intégration entre DocBits et votre fournisseur de services d'identité.
+Voir [Configurer l'authentification unique (SSO)](configuring-single-sign-on-sso/README.md) pour les guides de configuration.

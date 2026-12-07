@@ -4,10 +4,8 @@ description: Ondersteuning voor KOREA E-TAX INVOICE elektronische documenten in 
 
 # 🇰🇷 KOREA E-TAX INVOICE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zuid-Korea](korea.md). De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform.
+**Controleer dit voordat u op dit formaat vertrouwt.** De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform. Landenoverzicht: [Zuid-Korea](korea.md).
 {% endhint %}
 
 | Eigenschap           | Waarde                             |
@@ -19,13 +17,19 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 Korea E-Tax Invoice is de standaard voor elektronische belastingfacturen die wordt beheerd door de National Tax Service (NTS) via het HomeTax-systeem. Bedrijven moeten voor B2B-transacties elektronische belastingfacturen uitgeven en deze naar de NTS verzenden. Het formaat bevat het bedrijfsregistratienummer, de specificatie van de belastingbedragen en het NTS-goedkeuringsnummer.
 
-## Ondersteuningsstatus
+## Waar u het vindt
 
-| Component     | Status         |
-| ------------- | -------------- |
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
+
+| Component | Status |
+| --- | --- |
 | Voorbeeld     | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaardvoorbeeld
 
@@ -33,4 +37,5 @@ Korea E-Tax Invoice is de standaard voor elektronische belastingfacturen die wor
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Korea NTS](korea-nts.md) (bredere NTS-documentfamilie, inclusief kassabonnen)
+- [Ondersteunde elektronische documenten](./)

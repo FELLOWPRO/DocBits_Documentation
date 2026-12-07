@@ -4,28 +4,29 @@ description: Ondersteuning voor PHILIPPINES EIS elektronische documenten in DocB
 
 # 🇵🇭 PHILIPPINES EIS
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer u documenten ontvangt van het Philippine Electronic Invoicing System (EIS). DocBits leest de XML-gegevensinhoud en gebruikt die voor het voorbeeld en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Filipijnen](philippines.md). Het label noemt geen versie. Controleer het schema van de gegevensinhoud en het betreffende documenttype voordat u op een algemeen EIS-label vertrouwt.
+De vermelding heeft geen versienummer. Controleer het schema van de gegevensinhoud en het documenttype voordat u op deze algemene EIS-vermelding vertrouwt. Het inlezen van een bestand dient niets in bij de BIR en een met succes ingelezen bestand is geen bewijs dat de BIR het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap           | Waarde                                  |
 | -------------------- | --------------------------------------- |
 | **Land / Regio**     | Filipijnen                              |
 | **Documenttypen**    | Factuur, Officieel ontvangstbewijs      |
-| **Formaat**          | XML/JSON                                |
+| **Formaat**          | XML                                     |
 | **Standaard**        | EIS (Electronic Invoicing System - BIR) |
 
 Philippines EIS is het Electronic Invoicing System van het Bureau of Internal Revenue (BIR). Het beoogt het factureren en het uitgeven van ontvangstbewijzen voor Filipijnse bedrijven te digitaliseren en vereist dat verkoopgegevens elektronisch naar het systeem van de BIR worden verzonden voor toezicht op de naleving van de belastingregels.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `PHILIPPINES EIS`). Voor facturen zijn classificatie, Transformation, Preview en Extraction Paths beschikbaar. De [gids voor de Filipijnen](philippines.md) vermeldt de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
+
+## Beperkingen
+
+* Creditnota’s: de regellijst heeft voor dit formaat geen aparte vermelding voor creditnota’s. Een transformatie kan een creditnota via de factuurtoewijzing classificeren; test daarom een representatieve creditnota voordat u erop vertrouwt.
+* Voor deze vermelding is alleen het XML-pad gedocumenteerd. JSON-gegevensinhoud wordt niet als ondersteund beschreven.
 
 ## Standaardvoorbeeld
 
@@ -33,4 +34,5 @@ Philippines EIS is het Electronic Invoicing System van het Bureau of Internal Re
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor de Filipijnen](philippines.md)

@@ -4,10 +4,10 @@ description: Ondersteuning voor MEXICO CFDI 3.3 elektronische documenten in DocB
 
 # 🇲🇽 MEXICO CFDI 3.3
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina voor Mexicaanse CFDI-bestanden van versie 3.3. Deze versie is vervangen door [CFDI 4.0](mexico-cfdi-4-0.md); u komt haar vooral tegen op historische facturen.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Mexico](mexico.md). Controleer de naamruimte, versie en TipoDeComprobante. Een creditnota wordt niet alleen door een negatief bedrag geïdentificeerd; het parseren certificeert geen SAT-goedkeuring.
+Controleer de naamruimte, de versie en het attribuut `TipoDeComprobante` van het bestand om te zien welk documenttype en welke versie u hebt. Een creditnota wordt niet herkend aan een negatief bedrag alleen. Het inlezen van een bestand dient niets in bij de SAT en een met succes ingelezen bestand is geen bewijs dat de SAT het heeft geaccepteerd.
 {% endhint %}
 
 | Eigenschap           | Waarde                                             |
@@ -19,13 +19,13 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 CFDI 3.3 is de vorige generatie van de Mexicaanse standaard voor digitale belastingbewijzen, uitgegeven door de SAT (Servicio de Administración Tributaria). Hoewel deze is vervangen door CFDI 4.0, gebruiken veel historische facturen nog steeds deze versie. De standaard bevat de UUID (folio fiscal), RFC-identificaties en IEPS/IVA-belastingberekeningen.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `MEXICO CFDI 3.3`). Voor facturen zijn classificatie, Transformation, Preview en Extraction Paths beschikbaar. De [gids voor Mexico](mexico.md) vermeldt de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
+
+## Beperkingen
+
+* Creditnota’s: de regellijst heeft voor dit formaat geen aparte vermelding voor creditnota’s. Een transformatie kan een creditnota via de factuurtoewijzing classificeren; test daarom een representatieve creditnota voordat u erop vertrouwt.
 
 ## Standaardvoorbeeld
 
@@ -33,4 +33,5 @@ CFDI 3.3 is de vorige generatie van de Mexicaanse standaard voor digitale belast
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor Mexico](mexico.md)

@@ -4,10 +4,10 @@ description: Ondersteuning voor OIOUBL 2.1 elektronische documenten in DocBits
 
 # 🇩🇰 OIOUBL 2.1
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer Deense leveranciers OIOUBL 2.1-bestanden sturen. DocBits leest de UBL-XML en gebruikt die voor het voorbeeld en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Denemarken](denmark.md). OIOUBL en Peppol BIS zijn verschillende profielen. Alleen UBL-syntaxis identificeert het nationale profiel niet.
+OIOUBL en [Peppol BIS](peppol-bis-3-0.md) zijn afzonderlijke profielen. UBL-syntaxis alleen geeft niet aan dat een bestand OIOUBL is; controleer daarom de profielidentificatie in het bestand.
 {% endhint %}
 
 | Eigenschap           | Waarde                                         |
@@ -19,13 +19,14 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 OIOUBL 2.1 is de huidige versie van de Deense e-factureringsstandaard. Gebaseerd op OASIS UBL 2.1 breidt deze de internationale standaard uit met Deense bedrijfsregels en codelijsten die door de Deense overheid worden vereist.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `OIOUBL 2.1`). Voor facturen zijn classificatie, Transformation, Preview en Extraction Paths beschikbaar. De [gids voor Denemarken](denmark.md) vermeldt de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
+
+## Beperkingen
+
+* Creditnota’s: de regellijst heeft voor dit formaat geen aparte vermelding voor creditnota’s. Een transformatie kan een creditnota via de factuurtoewijzing classificeren; test daarom een representatieve creditnota voordat u erop vertrouwt.
+* Aanmaning (Reminder) en Rekeningoverzicht (Statement) zijn documenttypen van de OIOUBL-standaard. De regellijst bevat alleen een vermelding voor facturen; test deze documenttypen dus voordat u erop vertrouwt.
 
 ## Standaardvoorbeeld
 
@@ -33,5 +34,6 @@ OIOUBL 2.1 is de huidige versie van de Deense e-factureringsstandaard. Gebaseerd
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
-* [Denemarken OIOUBL](denmark-oioubl.md)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor Denemarken](denmark.md)
+- [Denemarken OIOUBL](denmark-oioubl.md)

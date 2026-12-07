@@ -4,10 +4,8 @@ description: Ondersteuning voor Deens OIOUBL 2.1 elektronisch document in DocBit
 
 # 🇩🇰 Denemarken OIOUBL 2.1
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Denemarken](denmark.md). OIOUBL en Peppol BIS zijn verschillende profielen. Alleen UBL-syntaxis identificeert het nationale profiel niet.
+**Controleer dit voordat u op dit formaat vertrouwt.** OIOUBL en Peppol BIS zijn verschillende profielen. Alleen UBL-syntaxis identificeert het nationale profiel niet. Landenoverzicht: [Denemarken](denmark.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -20,19 +18,27 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 OIOUBL (Offentlig Information Online UBL) is de Deense e-factuurstandaard gebaseerd op UBL 2.1. Deze is verplicht voor facturen aan Deense overheidsinstanties en wordt veel gebruikt in B2B-transacties. DocBits detecteert OIOUBL 2.1-documenten aan de hand van de aanwezigheid van `<cbc:CustomizationID>OIOUBL-2.1</cbc:CustomizationID>`. De profielidentificatie `urn:www.nesubl.eu:profiles:profile5:ver2.0` geeft het NES (Northern European Subset) factuurprofiel aan.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorbeeld | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaard voorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/denmark-oioubl-preview.png" alt="Denemarken OIOUBL 2.1 factuurvoorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een Deense OIOUBL 2.1-factuur (Faktura)</p></figcaption></figure>
 
 ## Veldtoewijzing
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Headervelden
 
@@ -91,5 +97,7 @@ Het rootelement is `<Invoice>` (of `<CreditNote>`) in de UBL 2.1-namespace `urn:
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](README.md)
+- [eDocs-formaten, versies en landengidsen](README.md)
+- [OIOUBL 2.1](oioubl-2-1.md)
+- [Peppol BIS 3.0](peppol-bis-3-0.md)
 - [Ondersteunde elektronische documenten](./)

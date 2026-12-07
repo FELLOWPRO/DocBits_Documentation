@@ -4,10 +4,10 @@ description: Ondersteuning voor KOREA NTS elektronische documenten in DocBits
 
 # 🇰🇷 KOREA NTS
 
-<!-- edocs-country-scope -->
+Gebruik deze pagina wanneer u Koreaanse belastingdocumenten ontvangt in de XML-structuur van de National Tax Service (NTS). DocBits leest de XML als gestructureerde gegevens en gebruikt die voor het voorbeeld en de factuurvelden.
 
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Zuid-Korea](korea.md). De labels noemen geen versie. Stem af op de werkelijke XML-structuur en beschouw extractie niet als bewijs van acceptatie door het belastingplatform.
+DocBits leest het bestand, toont het in het voorbeeld en vult de factuurvelden. Er wordt niets ingediend bij het Koreaanse belastingplatform en een met succes ingelezen bestand is geen bewijs dat het Koreaanse belastingplatform het heeft geaccepteerd. Korea NTS en [Korea E-Tax Invoice](korea-e-tax-invoice.md) zijn afzonderlijke vermeldingen zonder versienummer; vergelijk daarom de XML-structuur van uw bestand met de vermelding.
 {% endhint %}
 
 | Eigenschap           | Waarde                          |
@@ -19,13 +19,13 @@ Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte confi
 
 Korea NTS verwijst naar het bredere elektronische documentensysteem van de National Tax Service, dat belastingfacturen, kassabonnen en andere belastinggerelateerde documenten omvat. DocBits verwerkt NTS-documenten en extraheert alle standaardvelden, waaronder bedrijfsregistratienummers, leveringswaarden en belastingbedragen.
 
-## Ondersteuningsstatus
+## Hoe DocBits dit verwerkt
 
-| Component     | Status         |
-| ------------- | -------------- |
-| Voorbeeld     | ✅ Ondersteund |
-| Veldextractie | ✅ Ondersteund |
-| Transformatie | ✅ Ondersteund |
+DocBits heeft een eigen formaatvermelding voor deze standaard (exact label: `KOREA NTS`). Voor facturen zijn classificatie, Transformation, Preview en Extraction Paths beschikbaar. De [gids voor Zuid-Korea](korea.md) vermeldt de exacte configuratiecomponenten. U kunt de toewijzing controleren of overschrijven onder **Instellingen → Documentverwerking → Documenttypen → E-Doc**; de instellingen van uw organisatie gaan vóór de standaardwaarden.
+
+## Beperkingen
+
+* De vermelding heeft geen versienummer. Stem af op de werkelijke XML-structuur van uw bestand en test representatieve documenten.
 
 ## Standaardvoorbeeld
 
@@ -33,5 +33,6 @@ Korea NTS verwijst naar het bredere elektronische documentensysteem van de Natio
 
 ## Gerelateerd
 
-* [Ondersteunde elektronische documenten](./)
-* [Korea E-Tax Invoice](korea-e-tax-invoice.md)
+- [Ondersteunde elektronische documenten](./)
+- [Gids voor Zuid-Korea](korea.md)
+- [Korea E-Tax Invoice](korea-e-tax-invoice.md)

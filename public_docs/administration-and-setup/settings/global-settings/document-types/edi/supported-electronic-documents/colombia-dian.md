@@ -4,10 +4,8 @@ description: Ondersteuning voor Colombiaanse DIAN elektronische documenten in Do
 
 # 🇨🇴 Colombia DIAN
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Raadpleeg de landengids voor versiebeperkingen, de daadwerkelijk gebruikte configuratie en de uitlegvideo voor het land. [Colombia](colombia.md). De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Bevestig de daadwerkelijk gebruikte toewijzing in plaats van ondersteuning af te leiden uit de factuurvermelding.
+**Controleer dit voordat u op dit formaat vertrouwt.** De classificatievermelding voor creditnota’s heeft in de onderzochte status geen eigen extractiebundel. Bevestig de daadwerkelijk gebruikte toewijzing in plaats van ondersteuning af te leiden uit de factuurvermelding. Landenoverzicht: [Colombia](colombia.md).
 {% endhint %}
 
 | Eigenschap | Waarde |
@@ -30,19 +28,27 @@ De Colombiaanse elektronische factuurstandaard wordt geregeld door de **DIAN** (
 
 De DIAN-identificator (**NIT** — Número de Identificación Tributaria) gebruikt `schemeID="31"` in het UBL `CompanyID`-element.
 
-## Ondersteuningsstatus
+## Waar u het vindt
+
+Open **Instellingen → Documentverwerking → Documenttypen**, selecteer het documenttype en open **E-Doc**. Daar ziet u de drie stappen die DocBits voor dit formaat uitvoert (Transformation, Extraction Paths, Preview). Zie [Elektronische documenten en EDI-configuratie](../README.md).
+
+## Wat DocBits biedt
 
 | Component | Status |
-|-----------|--------|
+| --- | --- |
 | Voorbeeld | ✅ Ondersteund |
 | Veldextractie | ✅ Ondersteund |
 | Transformatie | ✅ Ondersteund |
+
+Dit zijn de stappen die DocBits voor dit formaat biedt. Ze certificeren geen digitale handtekening en geen acceptatie door een belastingautoriteit of netwerk. Test vóór de livegang representatieve bestanden van uw eigen handelspartners.
 
 ## Standaardvoorbeeld
 
 <figure><img src="../../../../../../.gitbook/assets/colombia-dian-preview.png" alt="Colombia DIAN Factura Electrónica voorbeeld in DocBits"><figcaption><p>Standaard DocBits-voorbeeld voor een COLOMBIA FACTURA ELECTRONICA (CustomizationID 10)</p></figcaption></figure>
 
 ## Veldtoewijzing
+
+De tabellen laten zien waar DocBits elke waarde in het XML-bestand leest (kolom XPath). De meeste lezers hebben alleen de eerste en de laatste kolom nodig: het DocBits-veld en de bijbehorende opmerking.
 
 ### Koptekstvelden
 
@@ -85,5 +91,5 @@ Het hoofdelement is `<Invoice>` (UBL 2.1) voor facturen, `<CreditNote>` voor cre
 
 ## Gerelateerd
 
-- [Momenteel ondersteunde e-factuurstandaarden](README.md)
+- [eDocs-formaten, versies en landengidsen](README.md)
 - [Ondersteunde elektronische documenten](./)

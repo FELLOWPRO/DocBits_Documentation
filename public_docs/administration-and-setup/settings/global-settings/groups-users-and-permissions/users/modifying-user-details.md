@@ -2,7 +2,7 @@
 
 Use this page to change a user's data or rights, to switch an account off when someone leaves, or to remove a user for good. You need administrator rights. Open **Settings → Organization & Access → Users**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-en.png" alt="User list in Settings with the columns Name, E-Mail, Last Login, Admin, System Admin and Active"><figcaption><p>Settings → Organization & Access → Users. Click a row to open the user, or use the row's Actions menu.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207.png" alt="User list with the row Actions menu open, showing Edit and Delete"><figcaption><p>Settings → Organization &#x26; Access → Users. Click a row to open the user, or use the row's Actions menu with Edit and Delete.</p></figcaption></figure>
 
 ## Edit a user
 
@@ -29,6 +29,8 @@ A role change takes effect for what the user may do in Settings. If you give or 
 
 Click a row to open the detail page. It shows the name, an **Active** or **Inactive** badge, the e-mail address and the last login, and offers the buttons **Resend set-password email**, **Edit** and **Delete User**. Below, cards show the account information (creation date, company, role, whether the user is Admin or System Admin), the groups and sub-organizations the user belongs to, and recent activity (last login, who edited the account last, login history).
 
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207.png" alt="User detail page with the buttons Resend set-password email, Edit and Delete User and the cards Account Information, Access and Membership and Recent Activity; the name and e-mail address are placeholders"><figcaption><p>The user detail page. The name and e-mail address are placeholders.</p></figcaption></figure>
+
 **Resend set-password email** sends a new link after a confirmation. The link is valid for 24 hours; an earlier link stays valid. DocBits allows one e-mail per user and minute, and does not send it for deactivated accounts.
 
 ## Deactivate a user instead of deleting
@@ -42,3 +44,5 @@ Deleting is permanent and removes the user from your organization and from all i
 1. Before you delete, check which tasks or documents are assigned to the user and hand them over to a colleague, so that nothing is left unfinished.
 2. Choose **Delete** in the user's row menu (or **Delete User** on the detail page).
 3. Confirm with **Delete User**.
+
+<figure><img src="../../../../../.gitbook/assets/users-delete-dialog-20261207.png" alt="Confirmation dialog Delete User with the warning that the user and all assigned permissions are removed permanently, and the buttons Cancel and Delete User"><figcaption><p>The confirmation dialog. Use **Cancel** if you are not sure.</p></figcaption></figure>

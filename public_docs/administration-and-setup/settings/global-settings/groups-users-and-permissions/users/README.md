@@ -2,7 +2,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/en.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u046-en.png" alt="User list with names and accounts hidden."><figcaption><p>User list with names and accounts hidden.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-list-20261207.png" alt="User list in Settings with the columns Name, E-Mail, Last Login, Admin, System Admin, Active and Actions; names and e-mail addresses are placeholders"><figcaption><p>Settings → Organization &#x26; Access → Users. Names and e-mail addresses are placeholders.</p></figcaption></figure>
 
 The Users page is where administrators manage the people who work in your DocBits organization: add a user, give or take away administrator rights, and switch accounts off when someone leaves. Open it under **Settings → Organization & Access → Users**. Who may see which documents is not decided here but by [Groups and Permissions](../groups-and-permissions/README.md).
 
@@ -34,6 +34,8 @@ The Users page itself shows only the date of the last login. For the full histor
    * **E-Mail**: Used as the login identifier and for notifications. It must be a valid e-mail address and cannot be changed later. If the address is already in use, DocBits shows an error.
    * **Admin** and **System Admin**: Tick **Admin** to give administrator rights. Leave both unticked for a standard user. Ticking **System Admin** also grants Admin rights.
 3. Click **Save** to create the user account. The new user receives an e-mail with a link to set the first password on the Set Password page. If the e-mail does not arrive, open the user and use **Resend set-password email**. See [Getting Access and Signing In](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#first-password-for-admin-created-accounts).
+
+<figure><img src="../../../../../.gitbook/assets/users-add-dialog-20261207.png" alt="Add User dialog with the fields First name, Last name and E-Mail and the options Admin and System Admin"><figcaption><p>The Add User dialog.</p></figcaption></figure>
 
 There is no field for a user name or a password: the user signs in with the e-mail address and sets the password through the e-mail link.
 

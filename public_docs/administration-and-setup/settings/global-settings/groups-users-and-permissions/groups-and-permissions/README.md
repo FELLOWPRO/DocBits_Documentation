@@ -43,6 +43,10 @@ Each group entry has a **⋮** (more actions) menu. The details pane on the righ
 4. Select the group, then add its users in the **Group Members** card: choose **Add User**, select the user and click **Save**. The option **Remove From Other Groups** takes the user out of all other groups at the same time; leave it off (default) if the user should keep their other groups. The member list has its own search. To remove a member, use the delete action in the member's row; it takes effect immediately.
 5. Open **⋮ → Manage Access Control** and set what the group may do per document type and field (see [Access Control](access-control.md)).
 
+<figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207.png" alt="Create new group dialog with a group name that contains a space and an exclamation mark and the message Spaces and special characters are not allowed"><figcaption><p>The group name accepts only letters, digits and underscores. Anything else is rejected with a message.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207.png" alt="Add User dialog for a group with the field Select User and the option Remove From Other Groups"><figcaption><p>Adding a user to a group. The option **Remove From Other Groups** is set to **No** by default.</p></figcaption></figure>
+
 If a user cannot see a document or action they should, see [Troubleshooting](troubleshooting.md).
 
 ## Menu Tab Access

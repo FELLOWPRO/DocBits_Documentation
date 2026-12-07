@@ -47,6 +47,8 @@ Each row in the matrix is one document type (Invoice, Credit Note, Purchase Orde
 
 The **Access** column shows a badge, **ENABLED** or **Disabled**, which you click to switch. Disable it and the group cannot use that document type at all — it disappears from their dashboard, and the row is greyed out. Enable it and the seven action columns become editable. New or not yet configured document types start as Disabled with **No Access**. Each column heading has an (i) tooltip that explains the action.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207.png" alt="Access Control matrix with the tooltip of the Edit column heading open"><figcaption><p>Hover over the (i) next to a column heading to read what the action controls.</p></figcaption></figure>
+
 | Action | Controls whether the group can… |
 |--------|----------------------------------|
 | **List** | See the document type in the dashboard list. |
@@ -58,6 +60,8 @@ The **Access** column shows a badge, **ENABLED** or **Disabled**, which you clic
 | **Second Approval** | Grant the second-level approval. |
 
 The last row, **Unclassified**, covers documents that have no document type yet. It is always enabled, offers only **Everyone** and **Owner** (default **Owner**) and has no approval columns.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207.png" alt="Bottom of the Access Control matrix with the row Unclassified, which is enabled and offers only the scope Owner in five columns"><figcaption><p>The **Unclassified** row at the end of the matrix.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Access Control permission matrix"><figcaption><p>The document-type permission matrix. Here the <strong>Invoice</strong> type is enabled and its actions are set to different access scopes; the other types are disabled.</p></figcaption></figure>
 

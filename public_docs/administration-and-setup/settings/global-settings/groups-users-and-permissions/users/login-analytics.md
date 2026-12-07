@@ -4,6 +4,8 @@ The **Sign-ins** tab shows administrators when people signed in to DocBits, how 
 
 > **Access:** Open **Settings → System & Administration → Activity & Audit** with an administrator account and choose the **Sign-ins** tab. For the last login of a single user, the [Users](README.md) page is enough.
 
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207.png" alt="Activity and Audit page with the Sign-ins tab open, showing the chart Sign-ins per day and the table of sign-ins; the user names are placeholders"><figcaption><p>The Sign-ins tab with the chart and the table. The user names are placeholders.</p></figcaption></figure>
+
 ## Find sign-ins
 
 | Control | What it does |

@@ -28,6 +28,8 @@ The two can be combined. Do not create a sub-organization only to restrict what 
 | **Description** | A brief description of the sub-organization's purpose; shown as "-" if empty. |
 | **Actions** | Row menu with **Manage users**, **Edit** and **Delete**. |
 
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207.png" alt="Sub-organization list with the row Actions menu open, showing Manage users, Edit and Delete"><figcaption><p>The row's **Actions** menu with **Manage users**, **Edit** and **Delete**. Some names and descriptions are placeholders.</p></figcaption></figure>
+
 Use the **Search Sub-Organization** bar to find sub-organizations by name; the list filters while you type. The columns can be sorted and reordered by dragging; DocBits remembers your sort order.
 
 ## Create a sub-organization
@@ -47,6 +49,8 @@ Creating a sub-organization only adds the name and description; it does not copy
 
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Dialog for creating a sub-organization with the fields Name and Description"><figcaption><p>The dialog for creating a sub-organization.</p></figcaption></figure>
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207.png" alt="Create New Sub Organization dialog with a hyphen in the name and the validation message Field can only contain characters"><figcaption><p>A name with a character that is not allowed, here a hyphen, is rejected with a message under the field.</p></figcaption></figure>
+
 ## Manage users of a sub-organization
 
 Choose **Manage users** in the row's **Actions** menu to see the users of the sub-organization. The dialog has a search field for the user name and an **Add User** button.
@@ -55,7 +59,7 @@ Choose **Manage users** in the row's **Actions** menu to see the users of the su
 
 To add a user, select the user in the **Add user** dialog. The option **Remove From Other Sub-Organizations** decides whether the user is taken out of their other sub-organizations at the same time; leave it off if the user should work in several units.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Dialog for adding a user to a sub-organization with the option to remove the user from other sub-organizations"><figcaption><p>Adding a user to a sub-organization.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207.png" alt="Add User dialog on top of the user list of a sub-organization, with the field Select User and the checkbox Remove From Other Sub-Organizations"><figcaption><p>Adding a user to a sub-organization. The names in the list behind the dialog are placeholders.</p></figcaption></figure>
 
 To take a user out of the sub-organization, open the row menu of the user in the dialog and choose **Delete**. This only removes the assignment; the user account stays. User accounts themselves (name, rights, active state) are edited on the [Users](../users/README.md) page.
 

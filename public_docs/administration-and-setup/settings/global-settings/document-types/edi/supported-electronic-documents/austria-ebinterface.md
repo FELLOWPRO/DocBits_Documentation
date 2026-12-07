@@ -93,8 +93,15 @@ DocBits détecte la version ebInterface en faisant correspondre l'espace de noms
 
 Toutes les versions partagent l'élément racine `<eb:Invoice>` avec l'URI d'espace de noms correspondant.
 
+## Différences entre versions
+
+Le mappage des champs ci-dessus s’applique à ebInterface 6.0 et 6.1, qui ne diffèrent que par leur espace de noms et par les changements introduits par la norme :
+
+| Version | Espace de noms | Remarques |
+| --- | --- | --- |
+| ebInterface 6.0 | `http://www.ebinterface.at/schema/6p0/` | Introduction de l’alignement sur la norme européenne EN 16931 tout en maintenant la rétrocompatibilité avec les exigences propres à l’Autriche. |
+| ebInterface 6.1 | `http://www.ebinterface.at/schema/6p1/` | Règles de validation mises à jour, meilleure prise en charge des avoirs et compatibilité renforcée avec le réseau Peppol pour la facturation transfrontalière. |
+
 ## Voir aussi
 
-- Austria ebInterface 6.0
-- Austria ebInterface 6.1
 - [Documents électroniques pris en charge](./)

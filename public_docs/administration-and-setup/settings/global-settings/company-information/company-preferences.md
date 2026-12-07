@@ -1,21 +1,28 @@
 # Préférences de l’entreprise
 
-## Tutoriel vidéo : entreprise, abonnement et audit
+Les préférences de l’entreprise définissent le format d’affichage des dates et des montants pour toute votre organisation. Définissez-les une fois pour que chacun voie `31.12.2026` ou `12/31/2026`, et `1.000,00` ou `1,000.00`, comme votre entreprise a l’habitude de les lire. Ouvrez **Paramètres → Organisation et accès → Informations sur l’entreprise** et développez **Préférences de l’entreprise** ; la section comporte deux réglages.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/fr.mp4" %}
-Informations sur l'entreprise, formule d'abonnement et journaux d'audit dans DocBits
-{% endembed %}
+| Réglage | Ce qu’il définit | Exemple |
+|---|---|---|
+| **Modèle de date** | Ordre et séparateur des dates affichées | Une option affiche 31.12.2026 (jour, mois, année avec des points) ; une autre affiche 12/31/2026 (mois en premier, barres obliques) |
+| **Formatage du montant** | Format numérique régional des montants affichés | Le format allemand affiche 1.000,00 ; le format des États-Unis affiche 1,000.00 |
 
-La vidéo présente les informations et les préférences de l'entreprise, la formule d'abonnement, l'activité de connexion et les journaux d'audit.
+La modification s’applique à toute l’organisation ; prévenez donc votre équipe avant de changer. Si vos documents sont exportés vers un autre système, vérifiez un export de test après avoir modifié ces valeurs.
 
-Dans les informations de l’entreprise, ouvrez les préférences pour définir les formats de date et de montant de votre organisation.
+<figure><img src="../../../../.gitbook/assets/prior-i003-fr.png" alt="Section Préférences de l’entreprise développée avec Modèle de date, Formatage du montant et son propre bouton Enregistrer"><figcaption><p>Les deux préférences de l’entreprise et leur bouton Enregistrer.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/prior-i003-fr.png" alt="Préférences de l’entreprise et formats des montants et dates."><figcaption><p>Préférences de l’entreprise et formats des montants et dates.</p></figcaption></figure>
+## Choisir un modèle de date
 
-Choisissez un format de date adapté aux documents. Les symboles `%d`, `%m` et `%Y` sont des codes techniques du format.
+Ouvrez **Modèle de date** et sélectionnez l’ordre et le séparateur souhaités pour les dates affichées. Par exemple, une option affiche le jour, le mois et l’année à quatre chiffres avec des points ; une autre place le mois en premier et utilise des barres obliques. La liste dans DocBits présente tous les modèles disponibles, et les libellés proviennent de DocBits.
 
-<figure><img src="../../../../.gitbook/assets/prior-i004-fr.png" alt="Sélection du format de date dans les préférences de l’entreprise."><figcaption><p>Sélection du format de date dans les préférences de l’entreprise.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-i004-fr.png" alt="Liste déroulante Modèle de date avec les modèles de date disponibles"><figcaption><p>Sélectionnez un modèle de date adapté à votre organisation.</p></figcaption></figure>
 
-Le format des montants est indépendant ; son nom configuré peut rester inchangé. Vérifiez les deux formats avant l’enregistrement. L’ancien dialogue de notification de version ne fait pas partie de cette vue actuelle. Aucune préférence n’a été modifiée pour ces images.
+## Choisir le formatage des montants
 
-{% embed url="https://youtu.be/TLmAHw3EXs4" %}
+Ouvrez **Formatage du montant** et sélectionnez le format régional utilisé par votre organisation. La liste propose les formats régionaux disponibles, par exemple pour l’Allemagne, les États-Unis, la Grande-Bretagne ou la France ; les libellés exacts proviennent de DocBits.
+
+Cliquez sur **Enregistrer** dans **Préférences de l’entreprise** après chaque modification. Ce bouton est distinct du bouton Enregistrer de **Informations sur l’entreprise** situé au-dessus.
+
+## Canal de diffusion
+
+Le **Canal de diffusion** (Vesta ou Nova) est une section distincte de la même page **Informations sur l’entreprise** (réservée aux administrateurs de l’organisation). Il est décrit dans [Informations sur l’entreprise](README.md#canal-de-diffusion).

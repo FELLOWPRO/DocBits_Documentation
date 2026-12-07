@@ -7,7 +7,7 @@ description: Prise en charge du document électronique ARGENTINA FACTURA ELECTRO
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Argentine](argentina.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et testez un véritable exemple d’avoir.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Argentine](argentina.md). Une entrée de classification des avoirs existe, mais elle ne possède pas d’ensemble d’extraction dédié. Vérifiez le mappage effectivement utilisé et testez avec un véritable exemple d’avoir.
 {% endhint %}
 
 | Propriété            | Valeur                                                                  |
@@ -18,7 +18,7 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 | **Standard**         | Argentina Factura Electrónica (types de comprobante AFIP autres que Factura A) |
 | **Locale**           | `es_AR`                                                                 |
 
-ARGENTINA FACTURA ELECTRONICA couvre l'ensemble plus large des documents électroniques AFIP argentins au-delà de la Factura A (type 001). Cela comprend d'autres types de comprobante tels que la Factura B (type 006), la Factura C (type 011), la Nota de Crédito (type 003) et d'autres variantes. DocBits détecte automatiquement le type de document à partir de `<tipoComprobante>` et applique l'extraction appropriée.
+ARGENTINA FACTURA ELECTRONICA couvre l'ensemble plus large des documents électroniques AFIP argentins au-delà de la Factura A (type 001), qui est traitée par [ARGENTINA AFIP](argentina-afip.md). Cela comprend d'autres types de comprobante tels que la Factura B (type 006), la Factura C (type 011), la Nota de Crédito (type 003) et d'autres variantes. DocBits détecte automatiquement le type de document à partir de `<tipoComprobante>` et applique l'extraction appropriée.
 
 ## Statut de la prise en charge
 

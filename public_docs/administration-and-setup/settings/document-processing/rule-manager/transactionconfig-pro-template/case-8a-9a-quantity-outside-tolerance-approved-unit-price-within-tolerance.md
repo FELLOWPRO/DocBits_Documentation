@@ -1,36 +1,36 @@
-# Cas 8a, 9a: Quantité hors tolérances (Approuvé), Prix unitaire dans les tolérances
+# Cas 8a, 9a : Quantité hors tolérance (approuvée), prix unitaire dans la tolérance
 
-Le scénario suivant illustre un mappage configuré ; il ne constitue pas un modèle par défaut dont le déploiement aurait été vérifié. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d’export et des décisions d’approbation. Toute note de débit ou de crédit décrite ci-dessous est soumise à cette configuration ; cet exemple ne garantit ni son émission automatique ni la conformité juridique.
+{% hint style="info" %}
+Il s’agit d’un exemple illustratif d’un mappage configuré, et non d’un comportement par défaut. Les résultats réels dépendent de vos règles actives, du mappage d’export et des décisions d’approbation. Voir la [vue d’ensemble](README.md).
+{% endhint %}
 
 ## Scénario :
 
-La quantité sur la facture est en dehors de la tolérance acceptable mais a été approuvée, tandis que le prix unitaire reste dans la tolérance.
+La quantité de la facture est en dehors de la tolérance acceptable, mais a été approuvée, tandis que le prix unitaire reste dans la tolérance.
 
 ## Action :
 
-Le système accepte la quantité approuvée et le prix unitaire selon la facture et traite la transaction en conséquence.
+Le mappage d’exemple accepte la quantité approuvée et le prix unitaire de la facture, puis traite la transaction en conséquence.
 
 ## Exemple :
 
-* **Purchase Order (PO):**
-  * Quantity: 150 units
-  * Unit Price: $12.00 per unit
-  * Total Amount: $1,800.00
-* **Invoice Received:**
-  * Quantity: 160 units — 6.67% above the PO value, outside the configured ±5% tolerance; approved.
-  * Unit Price: $12.00 per unit (within tolerance)
-  * Total Amount: $1,920.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±5%
-  * Unit Price Tolerance: ±2%
+* **Bon de commande (BC) :**
+  * Quantité : 150 unités
+  * Prix unitaire : $12.00 par unité
+  * Montant total : $1,800.00
+* **Facture reçue :**
+  * Quantité : 160 unités — soit 6.67 % au-dessus de la valeur du BC, hors de la tolérance configurée de ±5 % ; approuvée.
+  * Prix unitaire : $12.00 par unité (dans la tolérance)
+  * Montant total : $1,920.00
+* **Niveaux de tolérance :**
+  * Tolérance de quantité : ±5 %
+  * Tolérance de prix unitaire : ±2 %
 
-Étant donné que la quantité (160 unités) dépasse la limite de tolérance acceptable mais a été approuvée et que le prix unitaire ($12.00) se situe dans la fourchette acceptable, le système :
+Étant donné que la quantité (160 unités) dépasse la limite de tolérance acceptable mais a été approuvée, et que le prix unitaire ($12.00) est dans la plage acceptable, le mappage d’exemple procède comme suit :
 
-1. **Accepter la quantité approuvée :** Le système reconnaît que la quantité a été approuvée même si elle est en dehors de la plage de tolérance normale.
-2. **Accepter le prix unitaire :** Le prix unitaire de $12.00 par unité se situe dans la tolérance acceptable, il est donc accepté tel que facturé.
-3. **Traitez la transaction :** Le système calcule le montant total en utilisant la quantité approuvée et le prix unitaire :
-   * **Total Amount = Quantity × Unit Price**
-   * **Total Amount = 160 units × $12.00 per unit = $1,920.00**
-4. **Finaliser la facture :** Le système traite la facture pour un montant total de $1,920.00, correspondant à la quantité approuvée et au prix unitaire accepté.
-
-Cette approche permet au système de prendre en compte les écarts de quantité approuvés tout en garantissant que le prix unitaire reste dans la fourchette prévue, facilitant ainsi le traitement fluide des transactions.
+1. **Accepter la quantité approuvée :** le mappage d’exemple reconnaît que la quantité a été approuvée bien qu’elle soit hors de la plage de tolérance habituelle.
+2. **Accepter le prix unitaire :** le prix unitaire de $12.00 par unité est dans la tolérance acceptable ; il est donc accepté tel que facturé.
+3. **Traiter la transaction :** le mappage d’exemple calcule le montant total à partir de la quantité approuvée et du prix unitaire :
+   * **Montant total = Quantité × Prix unitaire**
+   * **Montant total = 160 unités × $12.00 par unité = $1,920.00**
+4. **Finaliser la facture :** le mappage d’exemple traite la facture avec le montant total de $1,920.00, qui reflète la quantité approuvée et le prix unitaire accepté.

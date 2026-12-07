@@ -16,6 +16,8 @@ Lorsque le contrôle échoue, DocBits marque le champ ou la cellule sur l'**écr
 
 Les règles sont définies par **type de document** et s'exécutent sur chaque document de ce type : pendant le traitement et à chaque enregistrement du document.
 
+Toute personne pouvant ouvrir les paramètres peut lire les règles et les tester. Créer, modifier, activer, importer et supprimer des règles exige un **administrateur de l'organisation** ; les autres utilisateurs reçoivent l'erreur « organization administrator required ».
+
 ### Problèmes qu'elles résolvent
 
 | Exigence métier | Sans règles personnalisées | Avec une règle personnalisée |
@@ -44,7 +46,7 @@ Désormais, la carte du type de document affiche aussi un lien **Validation Rule
 <figure><img src="../../../../.gitbook/assets/validation-cvr-card-links.png" alt="La carte du type de document avec le lien Validation Rules"><figcaption><p>Les liens sur la carte du type de document</p></figcaption></figure>
 
 {% hint style="warning" %}
-**Le bouton remplace les contrôles de montants intégrés.** Tant que les règles de validation personnalisées sont activées pour un type de document, les contrôles codés en dur « montant total = montant net + montant de la taxe » ainsi que les contrôles du montant des lignes et des remises ne sont **pas** exécutés pour ce type ; les règles configurables prennent leur place. Recréez les contrôles dont vous dépendez sous forme de règles (voir les [recettes](#recettes)) avant de l'activer. Désactiver le bouton rétablit les contrôles intégrés. Toutes les autres validations de champs (champs obligatoires, formats, données de base) continuent de s'exécuter.
+**Le bouton modifie la manière dont les contrôles de montants s'exécutent.** Tant que les règles de validation personnalisées sont activées pour un type de document, les contrôles de montants sont exécutés par des règles : le contrôle des totaux (« montant total = montant net + montant de la taxe ») revient sous la forme d'une **règle système par défaut active** (`totals_sum_check_us` / `totals_sum_check_eu`) ; vous n'avez donc pas besoin de la recréer. Les contrôles du montant des lignes et des remises (`line_total_math*`) sont des règles système par défaut **inactives** par défaut ; activez celle qui convient à vos documents si vous vous y fiez. Voir [Règles système par défaut](custom-validation-rules.md#catalogue-des-regles-systeme-par-defaut). Toutes les autres validations de champs (champs obligatoires, formats, données de base) continuent de s'exécuter.
 {% endhint %}
 
 ## La liste des règles
@@ -53,7 +55,9 @@ Désormais, la carte du type de document affiche aussi un lien **Validation Rule
 
 <figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-fr.png" alt="Gestion des règles de validation avec les noms configurés masqués."><figcaption><p>Gestion des règles de validation avec les noms configurés masqués.</p></figcaption></figure>
 
-Chaque carte affiche le nom et la description de la règle, ainsi que les badges de son **niveau** (Header / Line / Table), de sa **gravité** (Error / Warning), du **champ** auquel l'erreur est rattachée et de sa **source**. Utilisez l'interrupteur à droite pour activer ou désactiver une règle, et le menu **⋮** pour la modifier, la dupliquer ou la supprimer. Filtrez la liste par niveau (**All / Header / Line / Table**) et par état (**All / Active / Inactive**), ou effectuez une recherche.
+Chaque carte affiche le nom et la description de la règle, ainsi que les badges de son **niveau** (Header / Line / Table / Field group), de sa **gravité** (Error / Warning), du **champ** auquel l'erreur est rattachée et de sa **source**. Utilisez l'interrupteur à droite pour activer ou désactiver une règle, et le menu **⋮** pour la modifier, la dupliquer, l'exporter ou la supprimer. Filtrez la liste par niveau (**All / Header / Line / Table / Field group**) et par état (**All / Active / Inactive**), ou effectuez une recherche. Chaque carte indique aussi qui a modifié la règle en dernier et quand. L'interrupteur est enregistré immédiatement.
+
+La barre d'outils comporte les boutons **Import** et **Export**. Export écrit les règles du type de document dans un fichier ; Import lit un tel fichier dans le même type de document ou dans un autre type de document ou une autre organisation. Le menu **⋮** d'une règle propose aussi **Export** pour cette seule règle. Vérifiez les règles importées avec **Test rule** avant de vous y fier.
 
 ### Règles System default, Customized et Custom
 
@@ -65,9 +69,22 @@ Chaque carte affiche le nom et la description de la règle, ainsi que les badges
 
 Les modifications apportées aux règles système par défaut n'affectent jamais les autres organisations.
 
+### Catalogue des règles système par défaut
+
+DocBits fournit ces règles système par défaut pour le type de document Facture (plusieurs sont également fournies pour d'autres types de documents, comme les notes de crédit). Activez celles dont vous avez besoin ; Active signifie que la règle s'exécute sans aucune action de votre part.
+
+| Clé de règle | Contrôle | État par défaut |
+| --- | --- | --- |
+| `totals_sum_check_us`, `totals_sum_check_eu` | Montant total = montant net + montant de la taxe (tolérance 0.05 / 0.10 ; ignoré pour les documents électroniques) | **Active** |
+| `line_total_math`, `line_total_math_discount`, `line_total_math_discount_percent`, `line_total_math_discount_per_unit` | Total de la ligne = quantité × prix unitaire, avec les variantes de remise | Inactive |
+| `lines_sum_matches_net` | Les lignes s'additionnent au montant net (Avertissement) | Inactive |
+| `de_vat_id_format`, `iban_format_sepa`, `tax_rate_allowed_de` | Format du numéro de TVA allemand, format IBAN SEPA, taux de taxe allemands autorisés | Inactive |
+| `invoice_date_not_future`, `due_date_after_invoice_date` | Plausibilité des dates | Inactive |
+| `line_quantity_positive` | Quantité supérieure à zéro sur les lignes | Inactive |
+
 ## Créer une règle
 
-Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** et **Save** se trouvent en haut à droite.
+Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** et **Save** se trouvent en haut à droite. **Save** enregistre la règle et l'active immédiatement ; désactivez-la dans la liste si elle ne doit pas encore s'exécuter.
 
 ### Étape 1 : Nom et portée (Name & scope)
 
@@ -82,6 +99,7 @@ Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** 
 | **Description** | Explication facultative pour les autres administrateurs. |
 | **Nom de la table** | *Table line uniquement.* Le tableau dont les lignes sont contrôlées, par exemple `INVOICE_TABLE`. |
 | **Attach error to field / column** | Le champ (ou, pour les lignes de tableau, la colonne) qui affiche l'erreur sur l'écran de validation. |
+| **Log execution** | Écrit une entrée de journal par évaluation, avec la raison pour laquelle la règle s'est appliquée ou non. Voir [Journaux d'exécution des règles](rule-execution-logs.md). |
 
 #### Niveaux de règle
 
@@ -90,6 +108,9 @@ Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** 
 | **Champ d'en-tête** | une fois par document | un champ d'en-tête | `header.*`, `doc.*` | « Le numéro fiscal du fournisseur est obligatoire pour les factures allemandes » |
 | **Ligne du tableau** | une fois pour chaque ligne du tableau sélectionné | la cellule de la ligne en échec | `row.*` (la ligne courante), `header.*`, `doc.*` | « La quantité doit être supérieure à zéro » |
 | **Table entière** | une fois par document, en considérant toutes les lignes ensemble | un champ d'en-tête | totaux sur les lignes (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | « Les montants nets des lignes doivent s'additionner au montant net » |
+| **Groupe de champs** | une fois pour chaque instance d'un groupe de champs | l'instance du groupe de champs | les champs du groupe (`group.*`), `header.*`, `doc.*` | un contrôle qui s'applique à chaque instance d'un groupe de champs répété |
+
+Les règles **Table entière** ne proposent que le contrôle **Formula** ; les autres contrôles ne sont pas disponibles à ce niveau. Pour une règle **Groupe de champs**, l'étape 1 affiche un sélecteur **Groupe de champs** (la règle apparaît dans la liste avec le badge *Field group · nom*).
 
 <figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Étape 1 pour une règle sur une ligne de tableau"><figcaption><p>Une règle sur une ligne de tableau : le tableau et la colonne qui affiche l'erreur</p></figcaption></figure>
 
@@ -222,7 +243,7 @@ Testez chaque nouvelle règle sur au moins un document qui doit échouer, un qui
 * **Pendant le traitement**, avec les autres validations, après l'extraction et les règles de transformation.
 * **À chaque enregistrement** du document sur l'écran de validation.
 * **Après une modification de règle**, les documents existants ne sont **pas** tous recontrôlés d'un seul coup. Chaque document est recontrôlé avec les nouvelles règles à son prochain enregistrement ou retraitement. Les documents déjà exportés ne sont pas concernés.
-* Les règles s'exécutent par ordre de priorité (puis par clé). Un champ n'affiche qu'**une** erreur : si deux règles échouent sur le même champ, la première l'emporte ; les suivantes ne l'écrasent pas.
+* Les règles de gravité Erreur s'exécutent avant celles de gravité Avertissement ; au sein de chaque groupe, l'ordre est déterminé par la clé de règle. Il n'existe aucun réglage de priorité. Un champ n'affiche qu'**une** erreur : si deux règles échouent sur le même champ, la première l'emporte ; les suivantes ne l'écrasent pas.
 * Les avertissements sont collectés séparément et ne masquent jamais une erreur : un champ qui échoue aussi à une règle bloquante n'affiche que l'erreur, et il n'y a rien à y reconnaître.
 * Si une règle ne peut pas être évaluée (par exemple une division par zéro dans une formule), elle est ignorée. Une règle défectueuse ne marque jamais un document comme invalide par erreur.
 
@@ -240,15 +261,9 @@ Le bouton **Reconnaître** est proposé pour les champs d'en-tête.
 
 ## Journaux <a id="logs"></a>
 
-Chaque règle peut journaliser ses évaluations. Ouvrez pour cela la page **Journaux d'exécution des règles** du type de document : l'en-tête nomme le type de document et l'icône d'actualisation recharge la liste.
+Activez **Log execution** dans une règle pour enregistrer ses évaluations. L'option est désactivée par défaut. Chaque évaluation apparaît alors sous **Document Types → (type de document) → Logs**, avec le résultat (**passed**, **failed** ou **skipped**), le document et la trace de la condition qui explique pourquoi. La même page affiche les journaux des règles de transformation et de sélection de mise en page.
 
-**Trouver par** détermine ce que vous recherchez ; la valeur par défaut est **Clé de règle**, et vous saisissez la valeur dans le champ voisin. Lors d'une recherche par document, **Type de règle** est obligatoire. Affinez le résultat avec **Résultat**, **Exécuté**, **À partir de la date** et **À ce jour**.
-
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-fr.png" alt="Les journaux d'exécution des règles"><figcaption><p>La page des journaux d'exécution : les filtres en haut, une ligne par évaluation en dessous. Tant que rien n'est recherché, le tableau indique la marche à suivre.</p></figcaption></figure>
-
-Ouvrez une entrée pour voir son détail, dont la **trace de la condition** : chaque ligne de *Applies when* avec la valeur attendue, la valeur réelle du document et le résultat. Voir [Lire la trace de la condition dans les journaux](rule-conditions-applies-when.md#read-the-condition-trace-in-the-logs).
-
-La même page affiche aussi les journaux des règles de transformation et de sélection de mise en page.
+Recherchez par clé de règle, ID de règle ou document, et affinez la liste par type de règle, résultat, exécution ou non de la règle et plage de dates. Voir [Journaux d'exécution des règles](rule-execution-logs.md) pour les filtres, les colonnes, le détail des entrées et les remarques sur la croissance des tables. Désactivez à nouveau **Log execution** lorsque vous avez terminé d'analyser la règle.
 
 ## Recettes
 
@@ -257,10 +272,10 @@ Copiez ces règles comme point de départ. Les clés de champs et de colonnes so
 **1. Numéro fiscal du fournisseur pour les factures allemandes supérieures à 250 EUR**
 Header field · Error · rattaché à *Supplier Tax ID* · Applies when **Tous** : *Document Origin* is *Deutsch*, *Total Amount* greater than *250* · Contrôle **Required** · Message « Le numéro fiscal du fournisseur est manquant. Les factures allemandes de plus de 250 EUR doivent l'indiquer. » · Code `REQUIRED_CONDITIONAL`.
 
-**2. Les totaux d'en-tête s'additionnent** (remplace le contrôle intégré)
+**2. Les totaux d'en-tête s'additionnent** (variante plus stricte de la règle système par défaut active `totals_sum_check_*`)
 Header field · Error · rattaché à *Total Amount* · toujours · **Formule** `header.total_amount == header.total_net_amount + header.total_tax_amount`, tolérance `0.01` · Message « Le total {actual} ne correspond pas au net plus la taxe ({expected}). »
 
-**3. Les lignes s'additionnent au montant net** (remplace le contrôle intégré)
+**3. Les lignes s'additionnent au montant net** (similaire à la règle système par défaut inactive `lines_sum_matches_net`)
 Whole table · Error · rattaché à *Total Net Amount* · toujours · **Formule** `sum(row.NET_AMOUNT) == header.total_net_amount`, tolérance `0.05` · Message « Les montants nets des lignes totalisent {actual}, mais le montant net de la facture est {expected}. » · Code `LINES_HEADER_MISMATCH`.
 
 **4. La quantité doit être positive sur les lignes d'article**
@@ -286,7 +301,7 @@ Champ d'en-tête · Erreur · *Bon de commande* · S'applique lorsque *Montant t
 
 ## Bonnes pratiques
 
-* **Commencez par un avertissement.** Enregistrez une nouvelle règle avec la gravité **Avertissement**, observez-la pendant quelques jours (Test rule, journaux), puis passez-la en **Erreur**. Les utilisateurs ne sont pas obligés de corriger la valeur, mais ils sont bloqués jusqu'à ce qu'ils aient confirmé chaque occurrence.
+* **Commencez par un avertissement.** Comme l'enregistrement active immédiatement une règle, choisissez la gravité **Avertissement** pour une nouvelle règle, observez-la pendant quelques jours (Test rule, journaux), puis passez-la en **Erreur**. Les utilisateurs ne sont pas obligés de corriger la valeur, mais ils sont bloqués jusqu'à ce qu'ils aient confirmé chaque occurrence.
 * **Une règle, un message.** Plusieurs petites règles avec des messages clairs sont plus faciles à comprendre qu'une grande formule.
 * **Utilisez Applies when plutôt que des copies.** Une règle avec une condition vaut mieux que cinq copies pour cinq fournisseurs.
 * **Soyez tolérant avec les montants.** Donnez toujours une tolérance aux formules de montants.
@@ -298,10 +313,10 @@ Champ d'en-tête · Erreur · *Bon de commande* · S'applique lorsque *Montant t
 | --- | --- |
 | La règle ne lève jamais d'erreur | La fonctionnalité est-elle activée pour le type de document et la règle **Active** ? Exécutez **Test rule** sur le document : « skipped » signifie que *Applies when* était faux. |
 | Un champ vide n'est pas signalé | Seul **Required** signale les valeurs vides. Ajoutez une règle Required. |
-| Les contrôles de totaux intégrés ont disparu | Comportement attendu tant que les règles personnalisées sont activées. Recréez-les sous forme de règles Formula (recettes 2 et 3). |
+| Les contrôles du montant des lignes ne s'exécutent pas | Les règles système par défaut `line_total_math*` sont inactives par défaut. Activez celle qui convient, ou créez une règle Formula (recette 5). Le contrôle des totaux est une règle système par défaut active. |
 | Une règle modifiée n'a aucun effet sur un document | Les documents sont recontrôlés à leur prochain enregistrement. Enregistrez ou retraitez le document. |
 | Un Pattern correspond à des valeurs qu'il ne devrait pas | Les motifs recherchent à l'intérieur de la valeur. Ancrez avec `^` et `$`. |
-| Une seule de deux erreurs est affichée sur un champ | Un champ n'affiche que la première règle en échec. Ajustez les priorités ou rattachez l'une des règles à un autre champ. |
+| Une seule de deux erreurs est affichée sur un champ | Un champ n'affiche que la première règle en échec (les erreurs avant les avertissements). Rattachez l'une des règles à un autre champ, ou fusionnez-les en une seule règle. |
 | Les colonnes de tableau manquent dans *Applies when* | Elles ne sont disponibles qu'au niveau **Ligne du tableau**. |
 | La règle système par défaut ne peut pas être modifiée | Cliquez sur **Customize** pour créer votre propre copie. |
 

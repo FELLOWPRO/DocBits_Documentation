@@ -7,7 +7,7 @@ description: Prise en charge du document électronique ARGENTINA AFIP dans DocBi
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Argentine](argentina.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et testez un véritable exemple d’avoir.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Argentine](argentina.md). Une entrée de classification des avoirs existe, mais elle ne possède pas d’ensemble d’extraction dédié. Vérifiez le mappage effectivement utilisé et testez avec un véritable exemple d’avoir.
 {% endhint %}
 
 | Propriété            | Valeur                                                                     |
@@ -18,7 +18,7 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 | **Standard**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Locale**           | `es_AR`                                                                    |
 
-Le standard ARGENTINA AFIP est le format de facture électronique de l'autorité fiscale fédérale argentine (AFIP). Les documents sont identifiés par `<tipoComprobante>`, p. ex. le type `001` = Factura A. Chaque facture comprend un numéro CAE (Código de Autorización Electrónica) et un code-barres pour la validation par l'AFIP.
+Le standard ARGENTINA AFIP est le format de facture électronique de l'autorité fiscale fédérale argentine (AFIP). Les documents sont identifiés par `<tipoComprobante>`, p. ex. le type `001` = Factura A. Chaque facture comprend un numéro CAE (Código de Autorización Electrónica) et un code-barres pour la validation par l'AFIP. Cette page ne couvre que le type `001` (Factura A) ; tous les autres types de comprobante sont couverts par [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Statut de la prise en charge
 

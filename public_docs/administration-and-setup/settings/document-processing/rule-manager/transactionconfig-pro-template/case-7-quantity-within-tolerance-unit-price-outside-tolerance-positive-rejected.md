@@ -1,41 +1,40 @@
-# Cas 7 : Quantité dans la tolérance, Prix unitaire hors tolérance (Dépassement positif rejeté)
+# Cas 7 : Quantité dans la tolérance, prix unitaire hors tolérance (dépassement positif rejeté)
 
-Le scénario suivant est un mappage configuré à titre d'exemple, et non un modèle par défaut dont le déploiement aurait été vérifié. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d'export et des décisions d'approbation. Toute note de débit ou de crédit décrite ci-dessous est conditionnée par cette configuration ; cet exemple ne garantit ni une émission automatique ni la conformité juridique.
+{% hint style="info" %}
+Il s’agit d’un exemple illustratif d’un mappage configuré, et non d’un comportement par défaut. Les résultats réels dépendent de vos règles actives, du mappage d’export et des décisions d’approbation. Voir la [vue d’ensemble](README.md).
+{% endhint %}
 
 ## Scénario :
 
-La quantité se situe dans la tolérance, mais le prix unitaire dépasse la plage acceptable (tolérance positive) et n'est pas approuvé.
+La quantité est dans la tolérance, mais le prix unitaire dépasse la plage acceptable (tolérance positive) et n’est pas approuvé.
 
 ## Action :
 
-Le système rejette le prix unitaire facturé, l'ajuste pour correspondre au bon de commande et peut générer une note de débit pour tenir compte du montant surfacturé.
+Le mappage d’exemple rejette le prix unitaire facturé, l’ajuste pour qu’il corresponde au bon de commande et, si le mappage d’export le prévoit, affecte le montant surfacturé à une note de débit ou de crédit.
 
 ## Exemple :
 
-* **Purchase Order (PO):**
-  * Quantity: 200 units
-  * Unit Price: $15.00 per unit
-  * Total Amount: $3,000.00
-* **Invoice Received:**
-  * Quantity: 198 units — 1% below the PO value, within the configured ±2% tolerance.
-  * Unit Price: $17.00 per unit — 13.33% above the PO value, outside the configured ±1% tolerance; rejected.
-  * Total Amount: $3,366.00
-* **Tolerance Levels:**
-  * Quantity Tolerance: ±2%
-  * Unit Price Tolerance: ±1%
+* **Bon de commande (BC) :**
+  * Quantité : 200 unités
+  * Prix unitaire : $15.00 par unité
+  * Montant total : $3,000.00
+* **Facture reçue :**
+  * Quantité : 198 unités — soit 1 % en dessous de la valeur du BC, dans la tolérance configurée de ±2 %.
+  * Prix unitaire : $17.00 par unité — soit 13.33 % au-dessus de la valeur du BC, hors de la tolérance configurée de ±1 % ; rejeté.
+  * Montant total : $3,366.00
+* **Niveaux de tolérance :**
+  * Tolérance de quantité : ±2 %
+  * Tolérance de prix unitaire : ±1 %
 
-La quantité (198 unités) se situe dans la plage de tolérance acceptable, mais le prix unitaire ($17.00) dépasse la tolérance acceptable et n'est pas approuvé ; le système va donc :
+Étant donné que la quantité (198 unités) est dans la plage de tolérance acceptable, mais que le prix unitaire ($17.00) dépasse la tolérance acceptable et n’est pas approuvé, le mappage d’exemple procède comme suit :
 
-1. **Rejeter le prix unitaire facturé:** Le système n'accepte pas le prix unitaire facturé de $17.00.
-2. **Ajuster le prix unitaire:** Le système ajuste le prix unitaire pour correspondre au prix unitaire du bon de commande d'origine.
-   * Adjusted Unit Price = $15.00 (from PO)
-3. **Calculer le montant total corrigé:** À l'aide du prix unitaire ajusté, le système recalcule le montant total.
-   * **Corrected Total Amount = Quantity × Adjusted Unit Price**
-   * **Corrected Total Amount = 198 units × $15.00 per unit = $2,970.00**
-4. **Générer une note de débit:** Le système génère une note de débit pour tenir compte de l'écart dû à la surfacturation.
-   * **Debit Note Amount = Original Invoice Total - Corrected Total Amount**
-   * **Debit Note Amount = $3,366.00 - $2,970.00 = $396.00**
-   * Cette note de débit représente le montant surfacturé par le fournisseur.
-5. **Traiter la facture:** Le système traite la facture avec le montant total corrigé de $2,970.00 et émet une note de débit de $396.00 pour compenser la surfacturation.
-
-Cette approche garantit que toute surfacturation est corrigée, en alignant la transaction sur les conditions du bon de commande et en protégeant les intérêts financiers de l'entreprise.
+1. **Rejeter le prix unitaire facturé :** le mappage d’exemple n’accepte pas le prix unitaire facturé de $17.00.
+2. **Ajuster le prix unitaire :** le mappage d’exemple ajuste le prix unitaire pour qu’il corresponde au prix unitaire du bon de commande d’origine.
+   * Prix unitaire ajusté = $15.00 (du BC)
+3. **Calculer le montant total corrigé :** à partir du prix unitaire ajusté, le mappage d’exemple recalcule le montant total.
+   * **Montant total corrigé = Quantité × Prix unitaire ajusté**
+   * **Montant total corrigé = 198 unités × $15.00 par unité = $2,970.00**
+4. **Affecter l’écart :** si le mappage d’export le prévoit, le montant surfacturé peut être affecté à une note de débit ou de crédit.
+   * **Montant surfacturé = Total de la facture d’origine - Montant total corrigé**
+   * **Montant surfacturé = $3,366.00 - $2,970.00 = $396.00**
+5. **Traiter la facture :** le mappage d’exemple traite la facture avec le montant total corrigé de $2,970.00 et, si l’affectation est configurée, traite le surplus de $396.00 comme une note de débit ou de crédit.

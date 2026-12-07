@@ -1,6 +1,6 @@
 # Mappage EDI 810 (Facture)
 
-Ces références de champs sources X12 004010 sont des exemples, pas un mappage DocBits actif vérifié. Avant de configurer l’extraction, vérifiez le guide du partenaire, les boucles de segments, les qualifiants, le statut, la devise, les unités et la base du prix. Les montants N2 comportent deux décimales implicites. Multiplier la quantité par le prix unitaire n’ajoute aucune taxe ; appliquez séparément les règles convenues de taxes et de remises.
+Ces références de champs sources X12 004010 sont indicatives et ne constituent pas un mappage DocBits actif vérifié. Comparez-les au guide d’implémentation de votre partenaire et testez-les avec un fichier représentatif avant de vous y fier. Les montants N2 comportent deux décimales implicites.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

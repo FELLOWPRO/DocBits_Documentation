@@ -4,21 +4,9 @@ description: "EHF Invoice 3.0 figure aux côtés d’EHF Order, Order Response e
 
 # Norvège
 
-Utilisez ce guide pour identifier la famille configurée et le périmètre des versions avant de tester un fichier source.
+Utilisez ce guide pour voir quels formats de facture électronique DocBits a configurés pour la Norvège, quelles versions et syntaxes les entrées couvrent et où les trouver dans les paramètres. Il indique ce qu’il faut vérifier avant de tester une facture électronique entrante de Norvège.
 
 [Tous les pays et périmètre de prise en charge](README.md)
-
-## Vidéo explicative du pays
-
-La narration localisée et les sous-titres WebVTT expliquent le choix du format, la configuration et les vérifications d’acceptation.
-
-Cette visite en lecture seule montre la configuration existante du pays dans DocBits. Vérifiez la source utilisée et la version active, puis testez des factures, des avoirs et des exports représentatifs dans votre organisation.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_norway/v2/fr.mp4" %}
-
-[Norvège — Vidéo explicative du pays](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_norway/v2/fr.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_norway/v2/fr.vtt)
 
 ## Variantes et limites de version
 
@@ -28,40 +16,26 @@ EHF Invoice 3.0 figure aux côtés d’EHF Order, Order Response et Despatch Adv
 
 Choisissez la correspondance du document métier réel. Une commande ou un avis d’expédition n’est pas une facture.
 
-Les tableaux consignent une vérification du catalogue de développement effectuée le 17 octobre 2026 et du code de traitement correspondant. Ils décrivent les règles et composants de configuration disponibles, sans certifier chaque fichier, exigence légale ou déploiement en production. Votre organisation peut remplacer les valeurs par défaut.
+## Formats et composants
 
-## Matrice des règles et composants examinés
+Chaque format du tableau dispose des quatre composants configurés (reconnaissance, Transformation, Aperçu et Chemins d’extraction). Le type de document est le type sous lequel la configuration est recherchée. Une Transformation peut néanmoins classer un avoir via un mappage de facture ; testez donc un avoir et vérifiez le type de document enregistré.
 
-| Libellé exact du format | Clé de document de la règle | Composants disponibles |
-| --- | --- | --- |
-| `EHF DESPATCH ADVICE` | `DELIVERY_NOTE` | C / T / P / E |
-| `EHF INVOICE 3.0` | `INVOICE` | C / T / P / E |
-| `EHF ORDER` | `PURCHASE_ORDER` | C / T / P / E |
-| `EHF ORDER RESPONSE` | `ORDER_CONFIRMATION` | C / T / P / E |
+| Format | Type de document |
+| --- | --- |
+| `EHF DESPATCH ADVICE` | Bon de livraison |
+| `EHF INVOICE 3.0` | Facture |
+| `EHF ORDER` | Commande |
+| `EHF ORDER RESPONSE` | Confirmation de commande |
 
-C = classification, T = Transformation, P = Preview, E = Extraction Paths. La clé de document sert à rechercher la règle ou la configuration ; elle ne garantit pas la valeur finale enregistrée de invoice_type. Une transformation peut classifier un avoir au moyen d’une correspondance INVOICE.
+## Visite vidéo
 
-Un tiret signifie que la vérification de l’état n’a pas signalé de composant dédié pour cette combinaison exacte de format et de clé de document. Cela n’exclut pas une correspondance partagée ou de repli. Vérifiez le mécanisme de résolution effectivement utilisé et un fichier représentatif avant de vous appuyer sur ce chemin.
+Cette courte vidéo présente le choix du format et la configuration pour la Norvège.
 
-## Trouver la correspondance dans DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-norway-fr.png" alt="Norvège: EHF INVOICE 3.0"><figcaption><p>Interface réelle de développement : le format représentatif et ses composants de configuration disponibles. Les autres versions figurent dans la matrice.</p></figcaption></figure>
-
-## Vérifications d’acceptation
-
-La vérification d’un composant confirme la présence d’une configuration. Ce n’est pas un test de traitement de bout en bout pour chaque version. Testez le contenu exact et le chemin de traitement de facture ou d’avoir requis par votre intégration.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_norway/v2/fr.mp4" %}
 
 ## Vérifier un format dans votre organisation
 
-1. Conservez le XML d’origine ou le PDF avec son XML intégré. Relevez l’espace de noms, le schéma ou l’identifiant de personnalisation, ainsi que la version et le profil déclarés.
-
-2. Ouvrez Paramètres → Types de documents → E-Doc pour le document métier concerné. Recherchez le format exact de document électronique indiqué dans le guide.
-
-3. Vérifiez la source Default ou Custom effectivement utilisée et sa version de configuration active. Examinez Transformation, Preview et Extraction Paths. Enregistrer un brouillon ne l’active pas.
-
-4. Testez des fichiers source représentatifs pour chaque syntaxe, version et document métier dont vous avez besoin. Vérifiez les champs clés, les montants, les taxes, la classification facture/avoir et l’export ERP.
-
-5. Confirmez séparément la politique de validation et le transport. Préservez les correspondances personnalisées et vérifiez les approbations ainsi que l’historique des exports avant de relancer des documents existants.
+Conservez le XML d’origine (ou le PDF avec son XML intégré) et relevez-y la version ou le profil déclaré. Ouvrez ensuite **Paramètres → Traitement des documents → Types de documents → Invoice → E-Doc** et recherchez le libellé exact du format indiqué dans le tableau ci-dessus. La procédure générale, y compris les tests et l’activation en toute sécurité, est décrite dans [Vérifier un format dans votre organisation](README.md#verifier-un-format-dans-votre-organisation). La signification des composants est expliquée sous [Bien lire la matrice de prise en charge](README.md#bien-lire-la-matrice-de-prise-en-charge).
 
 ## Référence de format associée
 

@@ -4,10 +4,8 @@ description: Prise en charge du document électronique FACTURX 1.09 - ZUGFERD 2.
 
 # 🇫🇷 FACTURX 1.09 - ZUGFERD 2.5
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [France](france.md). Le marqueur XML 1p0 et Factur-X XMP Version 1.0 n’identifient pas une version de publication. Conservez le libellé générique lorsque la publication est inconnue.
+**Avant de vous appuyer sur ce format.** Le marqueur XML 1p0 et Factur-X XMP Version 1.0 n’identifient pas une version de publication. Conservez le libellé générique lorsque la publication est inconnue. Aperçu du pays : [France](france.md).
 {% endhint %}
 
 | Propriété | Valeur |
@@ -22,25 +20,27 @@ ZUGFeRD 2.5 et Factur-X 1.09 sont des publications équivalentes. Le format hybr
 
 Le standard définit les profils MINIMUM, BASIC WL, BASIC, EN16931 et EXTENDED. Un nom de profil dans le catalogue ne prouve ni sa détection automatique ni une couverture complète des champs. MINIMUM et BASIC WL peuvent omettre des informations de lignes nécessaires à votre intégration.
 
-Cette page décrit la publication de juin 2026. La [publication ultérieure Factur-X 1.09.2 / ZUGFeRD 2.5.2](https://fnfe-mpe.org/factur-x/factur-x_en/) doit être identifiée séparément ; le seul identifiant de famille `1p0` ne suffit pas.
+Une [publication ultérieure Factur-X 1.09.2 / ZUGFeRD 2.5.2](https://fnfe-mpe.org/factur-x/factur-x_en/) existe et doit être identifiée séparément ; le seul identifiant de famille `1p0` ne suffit pas.
 
-## Statut de prise en charge
+## Où le trouver
 
-La vérification en lecture seule du catalogue de développement, le 31 octobre 2026, a trouvé `FACTURX 1.09 - ZUGFERD 2.5` pour `INVOICE`.
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
 
-| Composant | Configuration observée |
-|-----------|------------------------|
+## Ce que DocBits fournit
+
+DocBits dispose d’une configuration pour `FACTURX 1.09 - ZUGFERD 2.5` pour les factures :
+
+| Composant | Configuration |
+|-----------|---------------|
 | Aperçu | `PREVIEW` (XSLT) |
 | Extraction des champs | `EXTRACTION_PATHS` (JSON) |
 | Transformation | `TRANSFORMATION` (XSLT) |
 
 Ces entrées confirment une configuration disponible, pas le traitement réussi de chaque fichier ou profil. Vérifiez la source par défaut ou personnalisée et la version active dans votre organisation. La rétrocompatibilité du standard ne garantit pas des résultats d’extraction ou de transformation inchangés. Testez séparément des factures et avoirs représentatifs, les champs nécessaires et l’export ERP ; la validation légale et les exigences du réseau de transmission nécessitent leur propre recette.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-261-facturx-fr-20261031.png" alt="Interface de développement DocBits en français : FACTURX 1.09 - ZUGFERD 2.5 et ses trois composants par défaut"><figcaption><p>Interface de développement en français, consultée en lecture seule le 31 octobre 2026 : l’entrée du catalogue pour INVOICE et ses composants par défaut disponibles. Cette capture ne montre pas un test de traitement de fichier.</p></figcaption></figure>
-
 ## Voir aussi
 
 - [ZUGFeRD 2.5](zugferd-2-5.md)
 - [Configuration de ZUGFeRD](../zugferd/configuration.md)
-- [Mappage des champs ZUGFeRD](../zugferd/README.md)
+- [Mappage des champs ZUGFeRD](../zugferd/)
 - [Documents électroniques pris en charge](./)

@@ -5,7 +5,7 @@ description: Prise en charge des documents électroniques Finvoice (1.3, 2.0, 2.
 # 🇫🇮 FINVOICE
 
 {% hint style="info" %}
-**Avant de vous appuyer sur ce format.** Vérifiez la version source avant de choisir une correspondance. Le libellé TEAPPSXML ne précise pas de version. Vue d’ensemble du pays : [Finlande](finland.md).
+**Avant de vous appuyer sur ce format.** Vérifiez la version source avant de choisir une correspondance. Le libellé TEAPPSXML ne précise pas de version. Aperçu du pays : [Finlande](finland.md).
 {% endhint %}
 
 | Propriété              | Valeur                                       |
@@ -28,7 +28,11 @@ Finvoice est la norme finlandaise de facturation électronique. Elle définit un
 
 Vérifiez la version déclarée dans votre fichier avant de choisir une correspondance.
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant             | Statut           |
 | --------------------- | ---------------- |
@@ -36,10 +40,13 @@ Vérifiez la version déclarée dans votre fichier avant de choisir une correspo
 | Extraction des champs | ✅ Pris en charge |
 | Transformation        | ✅ Pris en charge |
 
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
+
 ## Aperçu par défaut
 
 <figure><img src="../../../../../../.gitbook/assets/finland-finvoice-preview.png" alt="Aperçu d'une facture Finvoice dans DocBits"><figcaption><p>Aperçu DocBits par défaut d'une facture finlandaise Finvoice (identique pour toutes les versions)</p></figcaption></figure>
 
 ## Voir aussi
 
-* [Documents électroniques pris en charge](README.md)
+* [Finlande](finland.md)
+* [Documents électroniques pris en charge](./)

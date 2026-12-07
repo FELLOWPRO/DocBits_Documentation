@@ -4,10 +4,8 @@ description: Prise en charge des documents électroniques Ecuador SRI (Factura E
 
 # 🇪🇨 Ecuador SRI
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Équateur](ecuador.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et le type de document source.
+**Avant de vous appuyer sur ce format.** L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et le type de document source. Aperçu du pays : [Équateur](ecuador.md).
 {% endhint %}
 
 | Propriété | Valeur |
@@ -29,7 +27,11 @@ La norme de facturation électronique Ecuador SRI est émise sous l'autorité du
 
 Le numéro de facture est un composite de trois champs : `estab-ptoEmi-secuencial` (ex. `001-001-000000001`). La `claveAcceso` est une clé d'accès à 49 chiffres émise par le SRI pour l'authentification des documents. L'Équateur utilise le **dollar américain (USD)** comme monnaie officielle.
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant | Statut |
 |-----------|--------|
@@ -37,11 +39,15 @@ Le numéro de facture est un composite de trois champs : `estab-ptoEmi-secuencia
 | Extraction de champs | ✅ Pris en charge |
 | Transformation | ✅ Pris en charge |
 
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
+
 ## Aperçu par défaut
 
 <figure><img src="../../../../../../.gitbook/assets/ecuador-sri-preview.png" alt="Aperçu de la Factura Ecuador SRI dans DocBits"><figcaption><p>Aperçu DocBits par défaut pour une Factura Electrónica Ecuador SRI (version 2.1.0)</p></figcaption></figure>
 
 ## Correspondance des champs
+
+Les tableaux indiquent où DocBits lit chaque valeur dans le fichier XML (colonne XPath). La plupart des lecteurs n’ont besoin que de la première et de la dernière colonne : le champ DocBits et sa remarque.
 
 ### Champs d'en-tête
 
@@ -93,5 +99,5 @@ L'élément racine est `<factura>` avec `id="comprobante"`. L'attribut `version`
 
 ## Liens connexes
 
-- [Normes e-Facture actuellement prises en charge](README.md)
+- [Formats eDocs, versions et guides par pays](README.md)
 - [Documents électroniques pris en charge](./)

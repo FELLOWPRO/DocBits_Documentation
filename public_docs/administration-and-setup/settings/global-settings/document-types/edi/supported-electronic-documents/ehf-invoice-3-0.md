@@ -4,10 +4,8 @@ description: Prise en charge du document électronique EHF INVOICE 3.0 dans DocB
 
 # 🇳🇴 EHF INVOICE 3.0
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Norvège](norway.md). Choisissez la correspondance du document métier réel. Une commande ou un avis d’expédition n’est pas une facture.
+**Avant de vous appuyer sur ce format.** Choisissez la correspondance du document métier réel. Une commande ou un avis d’expédition n’est pas une facture. Aperçu du pays : [Norvège](norway.md).
 {% endhint %}
 
 | Propriété              | Valeur                                            |
@@ -19,13 +17,19 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 
 EHF (Elektronisk Handelsformat) Invoice 3.0 est la norme norvégienne de facturation électronique, maintenue par l'Agence pour la gestion publique et le gouvernement électronique (Difi). La version 3.0 est alignée sur Peppol BIS Billing 3.0, ce qui rend les factures électroniques norvégiennes interopérables sur l'ensemble du réseau européen Peppol.
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant             | Statut           |
 | --------------------- | ---------------- |
 | Aperçu                | ✅ Pris en charge |
 | Extraction des champs | ✅ Pris en charge |
 | Transformation        | ✅ Pris en charge |
+
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
 
 ## Aperçu par défaut
 

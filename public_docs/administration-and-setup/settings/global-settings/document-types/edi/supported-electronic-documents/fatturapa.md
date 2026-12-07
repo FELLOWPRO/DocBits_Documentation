@@ -4,10 +4,8 @@ description: Prise en charge du document électronique FATTURAPA dans DocBits
 
 # 🇮🇹 FATTURAPA
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Italie](italy.md). Le libellé de famille ne certifie pas chaque version de FatturaPA ni la transmission via SDI. Vérifiez le schéma source et les exigences du destinataire.
+**Avant de vous appuyer sur ce format.** Le libellé de famille ne certifie pas chaque version de FatturaPA ni la transmission via SDI. Vérifiez le schéma source et les exigences du destinataire. Aperçu du pays : [Italie](italy.md).
 {% endhint %}
 
 | Propriété              | Valeur                                   |
@@ -19,13 +17,19 @@ Consultez le guide du pays pour connaître les limites de version, la configurat
 
 FatturaPA est la norme italienne de facturation électronique imposée par l'Agenzia delle Entrate. Depuis janvier 2019, toutes les factures entre entreprises italiennes doivent être transmises via le Sistema di Interscambio (SDI). DocBits traite les documents XML FatturaPA et en extrait tous les champs d'en-tête et de lignes.
 
-## Statut de prise en charge
+## Où le trouver
+
+Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez le type de document et ouvrez **E-Doc**. Vous y voyez les trois étapes que DocBits exécute pour ce format (Transformation, Chemins d’extraction, Aperçu). Voir [Documents électroniques et configuration EDI](../README.md).
+
+## Ce que DocBits fournit
 
 | Composant             | Statut           |
 | --------------------- | ---------------- |
 | Aperçu                | ✅ Pris en charge |
 | Extraction des champs | ✅ Pris en charge |
 | Transformation        | ✅ Pris en charge |
+
+Ce sont les étapes que DocBits fournit pour ce format. Elles ne certifient ni une signature numérique ni l’acceptation par une autorité fiscale ou un réseau. Testez des fichiers représentatifs de vos propres partenaires commerciaux avant la mise en production.
 
 ## Aperçu par défaut
 

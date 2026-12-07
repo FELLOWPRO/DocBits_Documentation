@@ -1,6 +1,6 @@
-# Configure and test invoice approvals
+# Approval & Rejection
 
-Configure an isolated approval process and test first approval, a different second reviewer and rejection.
+Use approval when a document must be checked and released by a responsible person before it is exported, for example an invoice that needs sign-off by a budget owner. With approval on, a validated document waits for an approval decision instead of going straight to export. A reviewer can approve it, reject it with a reason, or, with a second approval stage, pass it on to a second independent reviewer.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-approval-admin/v2/en.mp4" %}
 Configure and test invoice approvals
@@ -8,40 +8,43 @@ Configure and test invoice approvals
 
 [Watch with subtitles](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-approval-admin/v2/en.html)
 
-The recording shows the real application. Option wording may vary with the deployed version.
+## Before you start
 
-Configure approval for the document type used by your process. Identify the intended reviewers and decide whether you need a second independent review. The video uses a separate document type and temporary ordinary reviewer accounts.
+* Decide which document type needs approval. All approval settings apply to one document type at a time.
+* Decide who approves. A switch alone does not assign a person: reviewers need to be in a group with the approval permission for the stage they work on, and the document must be assigned to them. See [Groups, users and permissions](../../../groups-users-and-permissions/README.md).
+* Decide whether you need a second, independent review.
 
-## Configure the document type
+## Switch approval on
 
-Open **Settings → Document Types**, select the intended type and open **More settings → Approval & Rejection**. Choose the settings your process needs, then reload the page to check what was saved.
+Open **Settings → Document Processing → Document Types**, select the gear icon on the document type card to open **More Settings**, and expand **Approval & Rejection**. Changes are saved when you change a switch; reload the page to check what was stored.
 
-| Setting | Purpose |
+| Setting | What it does |
 | --- | --- |
-| Approve before export | Require an approval decision before the document proceeds to export. |
-| Approve before export V2 | Use the newer approval screen. With V2 on, the **Ready for approval** screen shows a rebuilt approval form that can restrict fields for the approver. Leave V2 off to keep the previous approval screen. See [Document Status](../../../../../../end-user-and-partner-section/end-user-section/dashboard/document-status.md) for where a document waits for approval. |
-| Second Approval | Add a second approval stage to the configured process. |
-| Approval History | Keep the recorded decisions available for review. |
-| Approval Stamp | Configure a mark on an approved document; see the separate stamp guide. |
+| Approve before export | Requires an approval decision before the document proceeds to export. |
+| Approve before export V2 | Uses the newer approval screen. With V2 on, the **Ready for approval** screen shows a rebuilt approval form that can restrict fields for the approver. Leave V2 off to keep the previous approval screen. See [Document Status](../../../../../../end-user-and-partner-section/end-user-section/dashboard/document-status.md) for where a document waits for approval. |
+| Second Approval | Adds a second approval stage to the configured process. |
+| [Approval History](approval-history.md) | Shows who approved or rejected the document, when, and with which note, in the approval screen and in field validation. |
+| [Approval Stamp](approval-stamp.md) | Places a stamp with the approver's name and the date on the document when it is approved. |
 
-The form designers are described in [Design the approval forms](#design-the-approval-forms) below. This tutorial uses prepared standard approval forms.
+The forms that reviewers see are designed in the same card; see [Design the approval forms](#design-the-approval-forms) below.
 
-## Test with the intended roles
+{% hint style="warning" %}
+Switching approval on changes the route of every new document of this type. Documents wait for a decision until a permitted reviewer acts, so confirm reviewers and permissions first. Approval history alone does not prove that a document reached the ERP.
+{% endhint %}
 
-1. Give the first and second reviewers separate groups and the intended assigned-document access. In this example, the first account has first-stage approval permission and the second account has second-stage permission. A switch alone does not assign a person or grant that permission.
-2. Use the first ordinary account to check the assigned, already validated invoice, add a note and give first approval. Verify that the saved document still awaits second approval. Check that this account cannot perform the second stage when its permissions forbid it.
-3. Assign the waiting invoice to the other authorized reviewer. Use that second ordinary account to check it and give second approval with a separate note.
-4. Reopen the history and verify both different reviewers, times and notes. Also reject a separate test invoice with a reason and verify that decision after reloading.
+<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Saved approval settings in the Approval and Rejection card of a document type"><figcaption><p>Approval settings of a document type.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/admin-options-en-2322c0ba802b.png" alt="Saved approval settings for the dedicated test document type."><figcaption><p>Saved approval settings for the dedicated test document type.</p></figcaption></figure>
+## Check the process with test documents
 
-<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Two different reviewers and both saved review notes."><figcaption><p>Two different reviewers and both saved review notes.</p></figcaption></figure>
+Before using the process on live documents, run a test document through every stage:
 
-## Verify the outcome
+1. Give the first and second reviewer separate groups with the permission for their stage and assign the document to them.
+2. As the first reviewer, check the document, add a note and approve. The document should still wait for the second approval, and this account must not be able to perform the second stage.
+3. Assign the waiting document to the second reviewer, check it and approve with a separate note.
+4. Open the approval history and verify both reviewers, times and notes.
+5. Reject a separate test document with a reason and verify that decision after reloading. First approval, outstanding second approval and rejection are different outcomes, and the invoice values must remain unchanged after each decision.
 
-Keep first approval, outstanding second approval and rejection as different outcomes. Confirm that the invoice values remain unchanged after each decision. In this isolated test, the test channel waits for data retrieval and has no external ERP target. The technical status `pending_data_fetch`, when displayed, means waiting for data retrieval. Approval history alone does not prove an ERP transfer.
-
-Test the configured roles, assignment and full decision path before applying the process to live documents.
+<figure><img src="../../../../../../.gitbook/assets/admin-second-en-2322c0ba802b.png" alt="Approval history with two different reviewers and their review notes"><figcaption><p>Two different reviewers and their saved review notes.</p></figcaption></figure>
 
 ## Design the approval forms
 

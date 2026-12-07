@@ -174,9 +174,6 @@ A component check confirms configuration presence. It is not an end-to-end proce
 
 * [🇩🇪 XRECHNUNG, all versions 1.0 to 3.0.2 (CII and UBL)](germany.md#xrechnung-versions-at-a-glance)
 * [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
-* [🇩🇪 ZUGFERD 1.0 BASIC](zugferd-1-0-basic.md)
-* [🇩🇪 ZUGFERD 1.0 COMFORT](zugferd-1-0-comfort.md)
-* [🇩🇪 ZUGFERD 1.0 EXTENDED](zugferd-1-0-extended.md)
 * [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
 * [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
 * [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)

@@ -8,7 +8,7 @@ A transformation changes existing data; it does not perform OCR again. It reads 
 
 **Example:** A table cell contains `STK`. A value mapping that applies to the supplier writes `PCE`. Downstream PO matching then uses the normalized unit code. Also test a value that is already normalized and a value to which the rule should not apply.
 
-1. **Trigger:** During processing, rules can run after extraction. In newer versions, **Run after lookup population (before PO match)** adds a pass after lookup. Run-once rules using that option are held back during the after-extraction pass. Saving changed extraction data can also run rules again.
+1. **Trigger:** Rules run after extraction and again whenever the document is saved with changed extraction data. The option **Also run after master data lookup** adds a further pass after the master data lookup and before PO matching.
 2. **Order:** Within a run, the scopes are processed in this order: **Header field → Routing → Table rows → Table column**. Within each scope, priority and key determine the order.
 3. **Effect:** A table rule can change or remove line items. This can change the row count and the prerequisites for purchase order matching. Replacing rows that have already been matched can remove an existing assignment.
 4. **Control:** Compare input, preview and saved result. When execution logging is enabled, the condition trace shows why a rule was applied or skipped.
@@ -30,7 +30,7 @@ A transformation changes existing data; it does not perform OCR again. It reads 
 * the **rows** of a table (clear them, add a row),
 * an **attribute of the document** — today the sub-organisation it belongs to (**Routing**).
 
-Each rule **reads** a value, sends it through a short **pipeline** of steps, and **writes** the result back. Execution depends on the configured stage. Check the rule configuration and execution trace before relying on an order relative to lookup, validation or scripts. The after-lookup option and its run-once behavior are explained below.
+Each rule **reads** a value, sends it through a short **pipeline** of steps, and **writes** the result back. Rules run before purchase order matching; see [When rules run](#when-rules-run) for the exact passes. If a rule must run in a fixed order relative to validation or scripts, check the execution log first.
 
 Transformation rules replace most of the small scripts organisations used to write for "always trim this field", "map this supplier's unit codes", "add the prefix our ERP expects" or "collapse this supplier's lines into one total line" — with a form, a live preview and no code.
 
@@ -96,7 +96,7 @@ Two options control how often the rule applies:
 | Option                                            | Effect                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Run only once per document**                    | Normally rules run again on every save. With this on, the rule applies **at most once** to a document and is then finished with it. A pass in which the conditions do not match does not count, so the rule can still apply on a later save. Needed for steps that would change the value again on every save (see [Idempotency](./#run-once-and-idempotency)) and for table rules that should not rebuild the lines again. |
-| **Run after lookup population (before PO match)** | _(newer versions)_ Runs the rule in an additional pass after the lookup data (for example supplier master data) has been filled in, and before purchase order matching. Use it when the rule needs a value that a lookup provides. The rule still runs at the usual stages too. A run-once rule with this option is held back during the after-extraction pass; if lookup is skipped, a later pass can still apply it.      |
+| **Also run after master data lookup**             | Runs the rule in an additional pass after the lookup data (for example supplier master data) has been filled in, and before purchase order matching. Use it when the rule needs a value that a lookup provides. The rule still runs at the usual stages too. A run-once rule with this option is held back during the after-extraction pass; if lookup is skipped, a later pass can still apply it.      |
 
 ### Step 3 — The pipeline
 
@@ -185,9 +185,9 @@ Order matters: **Clear all rows** must come **before** **Add a row**. The builde
 
 Header field **Purchase Order** · only when _Purchase Order is empty_ · **Read from** _Invoice Number_ → Trim → Change case UPPERCASE.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>The rule and its live preview: <code>po-4711</code> becomes <code>PO-4711</code> in <code>purchase_order</code>. Example rule on a test document type.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-po-from-invoice-number.png" alt="The rule builder for the rule that fills Purchase Order from Invoice Number, with the live preview"><figcaption><p>The rule and its live preview: <code>po-4711</code> becomes <code>PO-4711</code> in <code>purchase_order</code>. Example rule with a sample value.</p></figcaption></figure>
 
-Some suppliers print the order number where the extraction expects the invoice number. Then **Invoice Number** holds the PO number and **Purchase Order** is empty, and the purchase order matcher finds nothing to match. This rule copies the value over before the matching starts. In a test on a development system, a document with exactly this problem went from _not matched_ to _fully matched_ (2 of 2 lines) when it was saved with the rule. The rule only runs while **Purchase Order** is empty, so it never overwrites a number that was extracted correctly.
+Some suppliers print the order number where the extraction expects the invoice number. Then **Invoice Number** holds the PO number and **Purchase Order** is empty, and the purchase order matcher finds nothing to match. This rule copies the value over before the matching starts. A document with exactly this problem can go from _not matched_ to _fully matched_ once it is saved with the rule. The rule only runs while **Purchase Order** is empty, so it never overwrites a number that was extracted correctly.
 
 ### Make item numbers comparable for purchase order matching
 
@@ -224,7 +224,7 @@ A **Routing** rule does not change a field. It stamps an attribute on the docume
 
 ## When rules run
 
-* **During processing**, after extraction, with an additional after-lookup pass for rules configured to use it in newer versions. A run-once rule with that option is held back during the after-extraction pass; if lookup is skipped, a later pass can still apply it. The relative order of scripts depends on their trigger.
+* **During processing**, after extraction, with an additional pass after the master data lookup for rules that have **Also run after master data lookup** switched on. A run-once rule with that option is held back during the after-extraction pass; if lookup is skipped, a later pass can still apply it. The relative order of scripts depends on their trigger.
 * On **every save** of the document in which the extracted data changed. Rules without **Run only once per document** are applied again each time.
 * Within one pass, rules run scope by scope in this order: **Header → Routing → Table rows → Table column**. A column rule therefore also applies to rows that a table rule has just added. Within a scope, rules run by priority, then by key.
 
@@ -232,7 +232,7 @@ A **Routing** rule does not change a field. It stamps an attribute on the docume
 
 Most steps give the same result when they run on their own output — trimming a trimmed value, mapping `PCE` again, adding a prefix that is already there. These rules can safely run on every save.
 
-The current editor treats **Take a slice**, **Extract** and **Find & replace** as position-dependent steps and requires **Read from another field**, so their input stays separate from the target. **Run only once per document** does not remove this restriction. Where the requirement is a conditional prefix replacement, use the [two Affix steps in the PO prefix tutorial](./#video-tutorial-correct-an-ocr-error-in-a-po-prefix).
+The current editor treats **Take a slice**, **Extract** and **Find & replace** as position-dependent steps and requires **Read from another field**, so their input stays separate from the target. **Run only once per document** does not remove this restriction. Where the requirement is a conditional prefix replacement, use the [two Affix steps in the PO prefix example](correct-po-number-ocr-error.md).
 
 ## Transformation rules and purchase order matching
 
@@ -273,7 +273,7 @@ With **Log execution** on, every application of the rule is written to **Documen
 | A table gets one more row on every save                                 | An **Add a row** step without **Clear all rows** before it. Add the clear step first, or switch on run once.                                                                                                                         |
 | The purchase order match is lost after saving                           | A table rule replaced the matched lines. The reason on the document names the rule; make the rule reproduce the same lines, or set it to run once.                                                                                   |
 | A matching rule never runs after the transformation                     | The rule changed the number of lines; adjust the activation condition of the matching rule.                                                                                                                                          |
-| The rule needs a value from supplier master data, but it is still empty | Switch on **Run after lookup population (before PO match)**.                                                                                                                                                                         |
+| The rule needs a value from supplier master data, but it is still empty | Switch on **Also run after master data lookup**.                                                                                                                                                                         |
 | A date is not reformatted                                               | Reformat date expects `YYYY-MM-DD` as input.                                                                                                                                                                                         |
 
 ## Related
@@ -285,4 +285,4 @@ With **Log execution** on, every application of the rule is written to **Documen
 
 ## Detailed practical training
 
-[Complete practical overview and nine administrator tutorials](complete-practical-guide.md) cover all reviewed transformation operations, tested examples, counterexamples and current preview limitations.
+[Transformation rules: worked examples](complete-practical-guide.md) collects tested inputs and results per step, counter-examples, the limits of the preview and nine short video tutorials.

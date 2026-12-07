@@ -22,7 +22,7 @@ This setting lives in **Settings → Organization & Access → Company Informati
 
 <figure><img src="../../../../.gitbook/assets/prior-t001-en.png" alt="Organization requirement for two-factor authentication."><figcaption><p>Organization requirement for two-factor authentication.</p></figcaption></figure>
 
-Once saved, the change takes effect within a minute. From then on:
+Once saved, the requirement applies to every password login. From then on:
 
 * A member **with** a second factor is challenged for it after their password, as usual.
 * A member **without** a second factor is required to enrol one before they receive a session.

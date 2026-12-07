@@ -40,8 +40,8 @@ Um dieses Problem zu beheben, deaktivieren Sie die E-Text-Funktion—entweder f�
 
 1.  Gehen Sie zu **Einstellungen → Verarbeitung von Dokumenten → OCR-Einstellungen**.
 
-<figure><img src="../../../../.gitbook/assets/s150-settings_ocr-de.png" alt="OCR-Einstellungen in der deutschen Oberfläche."><figcaption><p>OCR-Einstellungen in der deutschen Oberfläche.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-ocr-nav-20261207-de.png" alt="OCR-Einstellungen in der deutschen Oberfläche."><figcaption><p>OCR-Einstellungen in der deutschen Oberfläche.</p></figcaption></figure>
 
 2.  Deaktivieren Sie unter **Allgemeine OCR-Einstellungen** die Option **E-Text verwenden, falls verfügbar**.
 
-<figure><img src="../../../../.gitbook/assets/s150-troubleshooting_ocr_1-de.png" alt="Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text."><figcaption><p>Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/ocr-general-20261207-de.png" alt="Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text."><figcaption><p>Allgemeine OCR-Einstellungen mit der Option zur Verwendung von E-Text.</p></figcaption></figure>

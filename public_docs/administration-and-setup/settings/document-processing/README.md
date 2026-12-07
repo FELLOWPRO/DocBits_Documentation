@@ -9,7 +9,7 @@ Die **Dokumentenverarbeitung** steuert, wie DocBits Dokumente liest, mit weitere
 
 Öffnen Sie zum Beispiel **OCR-Einstellungen**, um die **Allgemeinen OCR-Einstellungen** zu prüfen. **E-Text verwenden, falls verfügbar** nutzt eingebetteten elektronischen Text. **DESKEW verwenden, wenn verfügbar** richtet gescannte Seiten gerade aus. **AI OCR Version** wählt die Version der Texterkennung aus. Einzelheiten finden Sie unter [OCR-Einstellungen](ocr-settings.md).
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-de-20261031.png" alt="Allgemeine OCR-Einstellungen in der deutschen DocBits-Oberfläche mit E-Text-, DESKEW- und AI-OCR-Version-Steuerelementen"><figcaption><p>Die allgemeinen OCR-Einstellungen sind ein Bereich der Dokumentenverarbeitung. Die gewählten Werte hängen von Ihrer Organisation ab.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-de.png" alt="Allgemeine OCR-Einstellungen in der deutschen DocBits-Oberfläche mit E-Text-, DESKEW- und AI-OCR-Version-Steuerelementen"><figcaption><p>Die allgemeinen OCR-Einstellungen sind ein Bereich der Dokumentenverarbeitung. Die gewählten Werte hängen von Ihrer Organisation ab.</p></figcaption></figure>
 
 Weitere Bereiche sind [Importieren](import/README.md), [Klassifizierung und Extraktion](classification-and-extraction/README.md), [Regelverwaltung](rule-manager/README.md), [Wertelisten](list-of-values.md) und [Modul](module/README.md).
 

@@ -4,10 +4,8 @@ description: Compatibilidad de DocBits con el documento electrónico INDONESIA E
 
 # 🇮🇩 INDONESIA E-FAKTUR
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Indonesia](indonesia.md). La entrada no indica un número de publicación. Confirme el contenido XML real. Una factura impresa o una imagen QR no demuestra la compatibilidad con XML.
+**Antes de confiar en este formato.** La entrada no indica un número de publicación. Confirme el contenido XML real. Una factura impresa o una imagen QR no demuestra la compatibilidad con XML. Resumen del país: [Indonesia](indonesia.md).
 {% endhint %}
 
 | Propiedad              | Valor                                      |
@@ -19,13 +17,19 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 e-Faktur es el sistema indonesio de facturas fiscales electrónicas gestionado por la Dirección General de Impuestos (DJP). Es obligatorio para todos los contribuyentes PKP (Pengusaha Kena Pajak) e incluye el número de serie NSFP (Nomor Seri Faktur Pajak), los identificadores fiscales NPWP y los cálculos de PPN (IVA).
 
-## Estado de compatibilidad
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformación, Rutas de extracción, Vista previa). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
 
 | Componente             | Estado          |
 | ---------------------- | --------------- |
 | Vista previa           | ✅ Compatible    |
 | Extracción de campos   | ✅ Compatible    |
 | Transformación         | ✅ Compatible    |
+
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o de una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en marcha.
 
 ## Vista previa predeterminada
 

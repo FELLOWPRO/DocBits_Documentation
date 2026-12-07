@@ -4,10 +4,8 @@ description: Soporte de documentos electrónicos Denmark OIOUBL 2.1 en DocBits
 
 # 🇩🇰 Denmark OIOUBL 2.1
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Dinamarca](denmark.md). OIOUBL y Peppol BIS son perfiles distintos. La sintaxis UBL por sí sola no identifica el perfil nacional.
+**Antes de confiar en este formato.** OIOUBL y Peppol BIS son perfiles distintos. La sintaxis UBL por sí sola no identifica el perfil nacional. Resumen del país: [Dinamarca](denmark.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -20,7 +18,11 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 OIOUBL (Offentlig Information Online UBL) es el estándar danés de facturación electrónica basado en UBL 2.1. Es obligatorio para facturas dirigidas a entidades del sector público danés y se utiliza ampliamente en transacciones B2B. DocBits detecta documentos OIOUBL 2.1 por la presencia de `<cbc:CustomizationID>OIOUBL-2.1</cbc:CustomizationID>`. El identificador de perfil `urn:www.nesubl.eu:profiles:profile5:ver2.0` indica el perfil de factura NES (Northern European Subset).
 
-## Estado de soporte
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformación, Rutas de extracción, Vista previa). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
 
 | Componente | Estado |
 |-----------|--------|
@@ -28,11 +30,15 @@ OIOUBL (Offentlig Information Online UBL) es el estándar danés de facturación
 | Extracción de campos | ✅ Soportado |
 | Transformación | ✅ Soportado |
 
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o de una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en marcha.
+
 ## Vista previa predeterminada
 
 <figure><img src="../../../../../../.gitbook/assets/denmark-oioubl-preview.png" alt="Denmark OIOUBL 2.1 invoice preview in DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una factura Denmark OIOUBL 2.1 (Faktura)</p></figcaption></figure>
 
 ## Mapeo de campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesita la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de cabecera
 
@@ -91,5 +97,7 @@ El elemento raíz es `<Invoice>` (o `<CreditNote>`) en el espacio de nombres UBL
 
 ## Relacionado
 
-- [Estándares de e-factura actualmente soportados](README.md)
+- [Formatos, versiones y guías por país de eDocs](README.md)
+- [OIOUBL 2.1](oioubl-2-1.md)
+- [Peppol BIS 3.0](peppol-bis-3-0.md)
 - [Documentos electrónicos soportados](./)

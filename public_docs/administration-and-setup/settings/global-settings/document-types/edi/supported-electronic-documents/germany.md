@@ -4,21 +4,9 @@ description: "XRechnung tiene trece etiquetas de versión de 1.0 a 3.0.2, cada u
 
 # Alemania
 
-Utilice esta guía para identificar la familia configurada y el alcance de versiones antes de probar un archivo de origen.
+Utilice esta guía para ver qué formatos de factura electrónica ha configurado DocBits para Alemania, qué versiones y sintaxis cubren las entradas y dónde encontrarlas en los ajustes. Le indica qué debe comprobar antes de probar una factura electrónica entrante de Alemania.
 
 [Todos los países y alcance de la compatibilidad](README.md)
-
-## Vídeo explicativo del país
-
-La narración y los subtítulos WebVTT en el idioma correspondiente explican la selección del formato, la configuración y las pruebas de aceptación.
-
-Este recorrido de solo lectura muestra la configuración existente del país en DocBits. Compruebe la fuente utilizada y la versión activa y valide facturas, notas de crédito y exportaciones representativas en su organización.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/es.mp4" %}
-
-[Alemania — Vídeo explicativo del país](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/es.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/es.vtt)
 
 ## Variantes y límites de versión
 
@@ -28,158 +16,131 @@ XRechnung tiene trece etiquetas de versión de 1.0 a 3.0.2, cada una en CII y UB
 
 La sintaxis, la versión de publicación y el perfil son opciones diferentes. No deduzca una publicación de Factur-X a partir del marcador compartido 1p0.
 
-Las tablas recogen una comprobación del catálogo de desarrollo realizada el 17 de octubre de 2026 y del código de procesamiento correspondiente. Describen las reglas y los componentes de configuración disponibles; no certifican todos los archivos, los requisitos legales ni el despliegue en producción. Su organización puede sobrescribir los valores predeterminados.
+## Formatos y componentes
 
-## Matriz de reglas y componentes inspeccionados
+Cada formato de la tabla tiene configurados los cuatro componentes (reconocimiento, Transformation, Preview y Extraction Paths). El tipo de documento es el tipo con el que se busca la configuración. Una Transformation puede seguir clasificando una nota de crédito mediante una asignación de factura, así que pruebe una nota de crédito y compruebe el tipo de documento almacenado.
 
-| Etiqueta de formato exacta | Clave de documento de la regla | Componentes disponibles |
-| --- | --- | --- |
-| `EDNA UTILITY CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 1.2.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.0.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.3 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 2.3 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0.1 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 CII` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 CII CREDITNOTE` | `CREDIT_NOTE` | C / T / P / E |
-| `XRECHNUNG 3.0.2 UBL` | `INVOICE` | C / T / P / E |
-| `XRECHNUNG ORDER` | `PURCHASE_ORDER` | C / T / P / E |
-| `XRECHNUNG ORDER RESPONSE` | `ORDER_CONFIRMATION` | C / T / P / E |
-| `ZUGFERD 1.0 BASIC` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 1.0 COMFORT` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 1.0 EXTENDED` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.2` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.3.2` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.4` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.5 CII` | `INVOICE` | C / T / P / E |
-| `ZUGFERD 2.5 UBL` | `INVOICE` | C / T / P / E |
+### XRechnung
 
-C = clasificación, T = Transformation, P = Preview, E = Extraction Paths. La clave de documento se utiliza para buscar la regla o configuración; no garantiza el valor final almacenado de invoice_type. Una transformación puede clasificar una nota de crédito mediante una asignación INVOICE.
+XRechnung es el estándar alemán de facturas electrónicas dirigidas a organismos públicos y a sus proveedores. Se basa en EN 16931 y está disponible en dos sintaxis, **CII** y **UBL**. DocBits tiene una etiqueta de formato para cada una de las versiones siguientes en ambas sintaxis (26 etiquetas). Para las versiones 3.0, 3.0.1 y 3.0.2, el formato CII tiene además una entrada independiente para notas de crédito.
 
-Un guion indica que la comprobación de estado no informó de un componente dedicado para esa combinación exacta de formato y clave de documento. No descarta una asignación compartida o alternativa. Verifique la lógica de resolución que se está utilizando y un archivo representativo antes de depender de esa ruta.
+| Versión | Qué es | CII | UBL | Nota de crédito CII | Nota práctica |
+| --- | --- | --- | --- | --- | --- |
+| 1.0 | Versión inicial | Sí | Sí | - | Se mantiene para documentos antiguos. |
+| 1.1 | Versión inicial | Sí | Sí | - | Se mantiene para documentos antiguos. |
+| 1.2 | Versión inicial | Sí | Sí | - | Se mantiene para documentos antiguos. |
+| 1.2.1 | Versión inicial | Sí | Sí | - | Se mantiene para documentos antiguos. |
+| 1.2.2 | Versión inicial | Sí | Sí | - | Se mantiene para documentos antiguos. |
+| 2.0 | Reestructuración importante con reglas de validación actualizadas | Sí | Sí | - | Generación anterior. |
+| 2.0.1 | Versión de corrección de errores de la 2.0 | Sí | Sí | - | Generación anterior. |
+| 2.1 | Reglas de validación Schematron mejoradas | Sí | Sí | - | Generación anterior. |
+| 2.2 | Reglas de negocio adicionales | Sí | Sí | - | Generación anterior. |
+| 2.3 | Alineación con Peppol | Sí | Sí | - | Generación anterior. |
+| 3.0 | Generación actual, alineada con las últimas actualizaciones de EN 16931 | Sí | Sí | Sí | Úsela para documentos nuevos, salvo que su proveedor envíe una versión anterior. |
+| 3.0.1 | Versión de mantenimiento de la 3.0 (correcciones, reglas de negocio actualizadas y validación Schematron) | Sí | Sí | Sí | Misma familia que la 3.0. |
+| 3.0.2 | Versión de mantenimiento de la 3.0 (correcciones, reglas de negocio actualizadas y validación Schematron) | Sí | Sí | Sí | Misma familia que la 3.0. |
 
-### Etiquetas de configuración adicionales
+La versión que ha utilizado un proveedor se declara dentro del XML (identificador de personalización). Utilice la versión del archivo, no la que espera, para buscar la etiqueta de formato correspondiente. La etiqueta de formato que busca en Ajustes tiene la forma `XRECHNUNG <versión> <CII o UBL>`, por ejemplo `XRECHNUNG 3.0.2 UBL`.
 
-Estas etiquetas tienen entradas de configuración, pero no una regla de clasificación independiente en el catálogo inspeccionado. Una familia genérica o una identificación más precisa pueden permitir seleccionar una ruta compatible. Su presencia por sí sola no demuestra la detección automática de esa publicación o perfil.
+La asignación de campos y la configuración se describen en la [vista general de XRechnung](../xrechnung/README.md) y en [Asignación de campos de XRechnung](../xrechnung/mapping-xrechnung-in-docbits/README.md).
 
-- `ZUGFERD 1.0`
-- `ZUGFERD 2.1 BASIC`
-- `ZUGFERD 2.1 BASIC WL`
-- `ZUGFERD 2.1 EN16931`
-- `ZUGFERD 2.1 EXTENDED`
-- `ZUGFERD 2.1 MINIMUM`
-- `ZUGFERD 2.2 BASIC`
-- `ZUGFERD 2.2 BASIC WL`
-- `ZUGFERD 2.2 EN16931`
-- `ZUGFERD 2.2 EXTENDED`
-- `ZUGFERD 2.2 MINIMUM`
-- `ZUGFERD 2.3`
-- `ZUGFERD 2.3 BASIC`
-- `ZUGFERD 2.3 BASIC WL`
-- `ZUGFERD 2.3 EN16931`
-- `ZUGFERD 2.3 EXTENDED`
-- `ZUGFERD 2.3 MINIMUM`
-- `ZUGFERD 2.3.2 BASIC`
-- `ZUGFERD 2.3.2 BASIC WL`
-- `ZUGFERD 2.3.2 EN16931`
-- `ZUGFERD 2.3.2 EXTENDED`
-- `ZUGFERD 2.3.2 MINIMUM`
-- `ZUGFERD 2.4 BASIC`
-- `ZUGFERD 2.4 BASIC WL`
-- `ZUGFERD 2.4 EN16931`
-- `ZUGFERD 2.4 EXTENDED`
-- `ZUGFERD 2.4 MINIMUM`
-- `ZUGFERD 2.5 CII BASIC`
-- `ZUGFERD 2.5 CII BASIC WL`
-- `ZUGFERD 2.5 CII EN16931`
-- `ZUGFERD 2.5 CII EXTENDED`
-- `ZUGFERD 2.5 CII MINIMUM`
-- `ZUGFERD 2.5 UBL BASIC`
-- `ZUGFERD 2.5 UBL BASIC WL`
-- `ZUGFERD 2.5 UBL EN16931`
-- `ZUGFERD 2.5 UBL EXTENDED`
-- `ZUGFERD 2.5 UBL MINIMUM`
+#### Vistas previas predeterminadas
 
-### Factur-X / ZUGFeRD: no deduzca una versión de publicación sin pruebas
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-cii-preview.png" alt="Vista previa predeterminada de DocBits de una factura XRechnung en sintaxis CII"><figcaption><p>Vista previa predeterminada de DocBits de una factura XRechnung CII (el diseño de la vista previa es el mismo para todas las versiones).</p></figcaption></figure>
 
-Un CII Guideline ID armonizado puede identificar una familia y un perfil aunque varias publicaciones compartan el mismo marcador 1p0. Factur-X XMP Version 1.0 es un marcador de esquema, no una publicación como 1.08 o 1.09. El XMP de ZUGFeRD puede declarar su versión. Si no se dispone de metadatos de una fuente autorizada, mantenga el resultado de familia genérica y confirme el archivo original con el remitente.
+<figure><img src="../../../../../../.gitbook/assets/xrechnung-ubl-preview.png" alt="Vista previa predeterminada de DocBits de una factura XRechnung en sintaxis UBL"><figcaption><p>Vista previa predeterminada de DocBits de una factura XRechnung UBL (el diseño de la vista previa es el mismo para todas las versiones).</p></figcaption></figure>
 
-MINIMUM y BASIC WL pueden omitir información de líneas de detalle necesaria en procesos posteriores. BASIC, EN16931/COMFORT y EXTENDED ofrecen distintas coberturas de datos. Un perfil más amplio puede incluir campos que su asignación de extracción no utiliza. Compruebe los campos necesarios con ejemplos reales.
+### Documentos de pedido de XRechnung
 
-## Encuentre la asignación en DocBits
+| Formato | Tipo de documento |
+| --- | --- |
+| `XRECHNUNG ORDER` | Pedido |
+| `XRECHNUNG ORDER RESPONSE` | Confirmación de pedido |
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-germany-es.png" alt="Alemania: XRECHNUNG 3.0 CII"><figcaption><p>Interfaz real de desarrollo: el formato representativo y sus componentes de configuración disponibles. Las demás versiones figuran en la matriz.</p></figcaption></figure>
+### ZUGFeRD y otros
 
-## Pruebas de aceptación
+| Formato | Tipo de documento |
+| --- | --- |
+| `EDNA UTILITY CII` | Factura |
+| `ZUGFERD 1.0 BASIC` | Factura |
+| `ZUGFERD 1.0 COMFORT` | Factura |
+| `ZUGFERD 1.0 EXTENDED` | Factura |
+| `ZUGFERD 2.2` | Factura |
+| `ZUGFERD 2.3.2` | Factura |
+| `ZUGFERD 2.4` | Factura |
+| `ZUGFERD 2.5 CII` | Factura |
+| `ZUGFERD 2.5 UBL` | Factura |
 
-Una comprobación de componentes confirma que existe una configuración. No es una prueba de procesamiento de principio a fin para todas las versiones. Pruebe el contenido exacto y la ruta de factura o nota de crédito que necesite su integración.
+<details>
+
+<summary>Etiquetas de configuración adicionales</summary>
+
+Estas etiquetas tienen entradas de configuración, pero no una regla de reconocimiento independiente. Una familia genérica o una identificación más precisa pueden permitir seleccionar una ruta compatible. Su presencia por sí sola no demuestra la detección automática de esa publicación o perfil.
+
+* `ZUGFERD 1.0`
+* `ZUGFERD 2.1 BASIC`
+* `ZUGFERD 2.1 BASIC WL`
+* `ZUGFERD 2.1 EN16931`
+* `ZUGFERD 2.1 EXTENDED`
+* `ZUGFERD 2.1 MINIMUM`
+* `ZUGFERD 2.2 BASIC`
+* `ZUGFERD 2.2 BASIC WL`
+* `ZUGFERD 2.2 EN16931`
+* `ZUGFERD 2.2 EXTENDED`
+* `ZUGFERD 2.2 MINIMUM`
+* `ZUGFERD 2.3`
+* `ZUGFERD 2.3 BASIC`
+* `ZUGFERD 2.3 BASIC WL`
+* `ZUGFERD 2.3 EN16931`
+* `ZUGFERD 2.3 EXTENDED`
+* `ZUGFERD 2.3 MINIMUM`
+* `ZUGFERD 2.3.2 BASIC`
+* `ZUGFERD 2.3.2 BASIC WL`
+* `ZUGFERD 2.3.2 EN16931`
+* `ZUGFERD 2.3.2 EXTENDED`
+* `ZUGFERD 2.3.2 MINIMUM`
+* `ZUGFERD 2.4 BASIC`
+* `ZUGFERD 2.4 BASIC WL`
+* `ZUGFERD 2.4 EN16931`
+* `ZUGFERD 2.4 EXTENDED`
+* `ZUGFERD 2.4 MINIMUM`
+* `ZUGFERD 2.5 CII BASIC`
+* `ZUGFERD 2.5 CII BASIC WL`
+* `ZUGFERD 2.5 CII EN16931`
+* `ZUGFERD 2.5 CII EXTENDED`
+* `ZUGFERD 2.5 CII MINIMUM`
+* `ZUGFERD 2.5 UBL BASIC`
+* `ZUGFERD 2.5 UBL BASIC WL`
+* `ZUGFERD 2.5 UBL EN16931`
+* `ZUGFERD 2.5 UBL EXTENDED`
+* `ZUGFERD 2.5 UBL MINIMUM`
+
+</details>
+
+Para las reglas sobre los números de versión de Factur-X y ZUGFeRD, consulte [Factur-X / ZUGFeRD: no deduzca una versión de publicación sin pruebas](README.md#factur-x--zugferd-no-deduzca-una-version-de-publicacion-sin-pruebas).
+
+## Recorrido en vídeo
+
+Este breve vídeo recorre la selección del formato y la configuración para Alemania.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/es.mp4" %}
 
 ## Compruebe un formato en su organización
 
-1. Conserve el XML original o el PDF con su XML incrustado. Consulte el espacio de nombres, el identificador de esquema o de personalización y la versión y el perfil declarados.
-
-2. Abra Configuración → Tipos de documento → E-Doc para el documento de negocio correspondiente. Busque el formato de documento electrónico exacto que aparece en la guía.
-
-3. Compruebe el origen Default o Custom que se está utilizando y su versión de configuración activa. Revise Transformation, Preview y Extraction Paths. Guardar un borrador no lo activa.
-
-4. Pruebe archivos de origen representativos de cada sintaxis, versión y documento de negocio que necesite. Verifique los campos clave, los importes, los impuestos, la clasificación como factura o nota de crédito y la exportación al ERP.
-
-5. Confirme por separado la política de validación y el transporte. Conserve las asignaciones personalizadas y compruebe las aprobaciones y el historial de exportación antes de reiniciar documentos existentes.
+Conserve el XML original (o el PDF con su XML incrustado) y lea de él la versión o el perfil declarado. Después abra **Ajustes → Procesamiento de documentos → Tipos de documentos → Factura → E-Doc** y busque la etiqueta de formato exacta de la tabla anterior. El procedimiento general, incluidas las pruebas y la activación segura, se describe en [Compruebe un formato en su organización](README.md#compruebe-un-formato-en-su-organizacion). Qué significan los componentes se explica en [Cómo interpretar la matriz de compatibilidad](README.md#como-interpretar-la-matriz-de-compatibilidad).
 
 ## Referencia de formato relacionada
 
-- [🇩🇪 XRECHNUNG 1.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 1.2.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.0.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.0.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.2 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 2.3 CII](germany.md)
-- [🇩🇪 XRECHNUNG 2.3 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.1 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.1 UBL](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.2 CII](germany.md)
-- [🇩🇪 XRECHNUNG 3.0.2 UBL](germany.md)
-- [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 BASIC](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 COMFORT](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 1.0 EXTENDED](zugferd-1-0.md)
-- [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
-- [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
-- [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)
-- [🇩🇪 ZUGFERD 2.5](zugferd-2-5.md)
+<details>
+
+<summary>Páginas de detalle de cada formato</summary>
+
+* [🇩🇪 XRECHNUNG, todas las versiones de la 1.0 a la 3.0.2 (CII y UBL)](germany.md#xrechnung)
+* [Vista general y configuración de ZUGFeRD](../zugferd/README.md)
+* [🇩🇪 ZUGFERD 1.0](zugferd-1-0.md)
+* [🇩🇪 ZUGFERD 2.2](zugferd-2-2.md)
+* [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
+* [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)
+* [🇩🇪 ZUGFERD 2.5](zugferd-2-5.md)
+
+</details>

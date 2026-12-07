@@ -4,10 +4,8 @@ description: Compatibilidad con la factura electrónica GST de India en DocBits
 
 # 🇮🇳 India GST E-Invoice
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [India](india.md). El adaptador documentado procesa XML SignedInvoice. No dé por hecho que el JSON original de IRP, una imagen QR o un PDF escaneado siguen la misma ruta de extracción.
+**Antes de confiar en este formato.** El adaptador documentado procesa XML SignedInvoice. No dé por hecho que el JSON original de IRP, una imagen QR o un PDF escaneado siguen la misma ruta de extracción. Resumen del país: [India](india.md).
 {% endhint %}
 
 | Propiedad | Valor |
@@ -30,7 +28,11 @@ DocBits detecta los documentos GST E-Invoice por la presencia de `<SignedInvoice
 
 El identificador del contribuyente es el **GSTIN** (Goods and Services Tax Identification Number), un código alfanumérico de 15 caracteres con el formato `29AABCU9603R1ZM` (código de estado de 2 dígitos + PAN de 10 dígitos + número de entidad + dígito de control). Las fechas usan el formato `DD/MM/AAAA`.
 
-## Estado de soporte
+## Dónde encontrarlo
+
+Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el tipo de documento y abra **E-Doc**. Allí verá los tres pasos que DocBits ejecuta para este formato (Transformación, Rutas de extracción, Vista previa). Consulte [Documentos electrónicos y configuración EDI](../README.md).
+
+## Qué ofrece DocBits
 
 | Componente | Estado |
 |-----------|--------|
@@ -38,11 +40,15 @@ El identificador del contribuyente es el **GSTIN** (Goods and Services Tax Ident
 | Extracción de campos | ✅ Compatible |
 | Transformación | ✅ Compatible |
 
+Estos son los pasos que DocBits ofrece para este formato. No certifican una firma digital ni la aceptación por parte de una autoridad fiscal o de una red. Pruebe archivos representativos de sus propios socios comerciales antes de la puesta en marcha.
+
 ## Vista previa predeterminada
 
 <figure><img src="../../../../../../.gitbook/assets/india-gst-e-invoice-preview.png" alt="India GST E-Invoice preview in DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una factura electrónica GST de India</p></figcaption></figure>
 
 ## Mapeo de campos
+
+Las tablas muestran dónde lee DocBits cada valor del archivo XML (columna XPath). La mayoría de los lectores solo necesita la primera y la última columna: el campo de DocBits y su nota.
 
 ### Campos de cabecera
 
@@ -102,5 +108,5 @@ DocBits detecta los documentos India GST E-Invoice comparando el elemento raíz:
 
 ## Relacionados
 
-- [Estándares de factura electrónica actualmente compatibles](README.md)
+- [Formatos, versiones y guías por país de eDocs](README.md)
 - [Documentos electrónicos compatibles](./)

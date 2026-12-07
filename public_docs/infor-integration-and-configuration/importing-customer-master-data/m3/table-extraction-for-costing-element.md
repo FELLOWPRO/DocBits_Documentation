@@ -1,8 +1,8 @@
 # Tabellenextraktion für Costing Element
 
-Navigieren Sie zu **Settings → Document Processing → Classification and Extraction**
+Navigieren Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Klassifizierung und Extraktion** und öffnen Sie den Bereich **Extraktion**. Dort finden Sie die Einstellung **Tabellenextraktion für Kalkulationselement**.
 
-<figure><img src="../../../.gitbook/assets/image (432).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207-de.png" alt="Der Bereich Extraktion in Klassifizierung und Extraktion mit der Einstellung Tabellenextraktion für Kalkulationselement"><figcaption></figcaption></figure>
 
 <mark style="color:red;">**Hinweis:**</mark> Um die Tabellenextraktion für **Costing Elements** zu aktivieren, müssen Sie zunächst die entsprechende Costing-Element-Tabelle in **DocBits** importieren. Ohne diese Konfiguration werden Benutzer beim Öffnen eines Dokuments auf den folgenden Fehler stoßen:
 
@@ -45,15 +45,15 @@ _**„Costing elements are not properly configured. Please ask your admin to con
    * Speichern Sie die geänderte Excel-Datei als `.csv`
 6. **In DocBits hochladen:**
 
-* Gehen Sie zu **Settings → Document Processing → Master Data Lookup**
-*   Klicken Sie auf das Plus neben „imported"
+* Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Stammdaten**
+*   Klicken Sie auf das Plus neben **Importiert**
 
-    <figure><img src="../../../.gitbook/assets/image (437).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/lookup-master-data-importiert-20261207-de.png" alt="Stammdaten mit der Gruppe Importiert und dem Plus-Symbol"><figcaption></figcaption></figure>
 * Füllen Sie die erforderlichen Informationen aus
-  * **Data Type**: `costing_element`
-  * **File**: Wählen Sie Ihre geänderte `.csv`-Datei
-  * **Delimiter**: `comma`
-  * **On Conflict**: Wählen Sie eine Strategie zur Konfliktlösung
-  *   **Auto-generate ID**: Stellen Sie sicher, dass diese Option **aktiviert** ist\\
+  * **Datenart**: `costing_element`
+  * **Datei**: Wählen Sie Ihre geänderte `.csv`-Datei
+  * **Begrenzungszeichen**: `,` (Komma; der Dialog zeigt zunächst `;`)
+  * **Zum Konflikt**: Wählen Sie eine Strategie zur Konfliktlösung
+  *   **ID automatisch generieren**: Stellen Sie sicher, dass diese Option **aktiviert** ist\\
 
-      <figure><img src="../../../.gitbook/assets/image (438) (1).png" alt=""><figcaption></figcaption></figure>
+      <figure><img src="../../../.gitbook/assets/upload-csv-dialog-20261207-de.png" alt="Der Dialog CSV hochladen mit Datenart, Datei, Begrenzungszeichen, Zum Konflikt, Alle ersetzen und ID automatisch generieren"><figcaption></figcaption></figure>

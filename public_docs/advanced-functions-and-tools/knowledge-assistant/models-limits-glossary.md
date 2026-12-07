@@ -41,5 +41,5 @@ Company Brain 使用承担不同角色的模型。这些模型由平台提供。
 | **连接类型** | 连接的种类，例如“开具” |
 | **已批准、已拒绝** | 您对提议的连接类型所做的决定。已拒绝的类型被隐藏，不会再次被提出 |
 | **来源** | 连接是在哪里找到的：文档、DocBits 文档、表格或 Wiki |
-| **子组织** | 您在 DocBits 中的组织的一部分。知识库和文档属于子组织。请参阅 [它能做什么、不能做什么](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **子组织** | 您在 DocBits 中的组织的一部分。知识库和文档属于子组织。请参阅 [它能做什么、不能做什么](what-it-can-and-cannot-do.md) |
 | **CROSS** | 覆盖所有子组织的视图。它是只读的，聊天保持私密。要创建知识库或上传文档，请先选择一个子组织 |

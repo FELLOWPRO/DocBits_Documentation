@@ -48,3 +48,7 @@
 ## 技术背景
 
 从技术上讲，知识库采用检索增强生成（RAG）：文档被分成段落并建立索引;针对每个问题，检索最匹配的段落，并将其交给语言模型作为回答的依据。
+
+## 后续步骤
+
+[Company Brain](README.md) · [任务及其所在位置](tasks-and-where-to-find-them.md) · [它能做什么、不能做什么](what-it-can-and-cannot-do.md)

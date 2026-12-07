@@ -7,7 +7,7 @@ description: Suporte para documentos eletrônicos URUGUAY CFE no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Uruguai](countries/uruguay.md). As entradas de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Confirme a versão CFE e o mapeamento efetivo de fatura ou nota de crédito.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Uruguai](uruguay.md). As entradas de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Confirme a versão CFE e o mapeamento efetivo de fatura ou nota de crédito.
 {% endhint %}
 
 | Propriedade          | Valor                                                   |
@@ -34,5 +34,5 @@ O CFE (Comprobante Fiscal Electrónico) é o padrão uruguaio de documento fisca
 ## Veja também
 
 * [Documentos eletrônicos suportados](./)
-* [Uruguay CFE 24](uruguay-cfe-24.md)
-* [Uruguay CFE 25](uruguay-cfe-25.md)
+* [Uruguay CFE 24](uruguay-cfe.md)
+* [Uruguay CFE 25](uruguay-cfe.md)

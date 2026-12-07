@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos DIAN da Colômbia no DocBits (Fac
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Colômbia](countries/colombia.md). A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Confirme o mapeamento efetivo, em vez de deduzir o suporte a partir da entrada de faturas.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Colômbia](colombia.md). A entrada de classificação de notas de crédito não tem um conjunto de extração dedicado no estado examinado. Confirme o mapeamento efetivo, em vez de deduzir o suporte a partir da entrada de faturas.
 {% endhint %}
 
 | Propriedade | Valor |
@@ -85,5 +85,5 @@ O elemento raiz é `<Invoice>` (UBL 2.1) para faturas, `<CreditNote>` para notas
 
 ## Relacionado
 
-- [Padrões de fatura eletrônica atualmente suportados](../currently-supported-e-invoice-standards/README.md)
+- [Padrões de fatura eletrônica atualmente suportados](README.md)
 - [Documentos eletrônicos suportados](./)

@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico MYINVOIS no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Malásia](countries/malaysia.md). O caminho de extração examinado baseia-se em XML. A plataforma nacional também aceita JSON, mas isso não comprova o suporte de importação JSON neste mapeamento do DocBits.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Malásia](malaysia.md). O caminho de extração examinado baseia-se em XML. A plataforma nacional também aceita JSON, mas isso não comprova o suporte de importação JSON neste mapeamento do DocBits.
 {% endhint %}
 
 | Propriedade          | Valor                                                 |

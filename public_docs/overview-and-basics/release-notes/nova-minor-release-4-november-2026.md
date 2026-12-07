@@ -96,7 +96,7 @@ O painel existente do [Touchless Intelligence](../../administration-and-setup/to
 
 ## Assistente de definições: ações adicionais e explicações de páginas
 
-O [Assistente de definições](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), incluindo avisos proativos de saúde de email/FTP, já foi lançado no VESTA. O NOVA adiciona ações e contexto a essa experiência existente:
+O [Assistente de definições](../../administration-and-setup/settings/settings-assistant/README.md), incluindo avisos proativos de saúde de email/FTP, já foi lançado no VESTA. O NOVA adiciona ações e contexto a essa experiência existente:
 
 * **Ações de conexão a partir de um aviso de saúde.** Abra a conexão afetada, reveja a ação disponível e confirme-a a partir do assistente. Os avisos de saúde também podem ser descartados. Os cartões básicos de aviso por canal e as suas informações de erro/repetição já existem no VESTA.
 * **Histórico de desativação visível.** Onde registado, uma importação desativada mostra quando foi desligada e por quem.
@@ -137,7 +137,7 @@ Consulte [Regras de validação de documentos eletrónicos](../../administration
 * **Suporte para email assinado.** Mensagens S/MIME assinadas opacas que contêm faturas podem ser descompactadas em vez de ignoradas.
 * **Histórico e estado da configuração de email.** As definições de importação mostram quem guardou ou ativou uma configuração pela última vez. O interruptor de email de entrada reflete o estado ativo armazenado, incluindo uma configuração recém-guardada.
 
-Consulte [Importação FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e [Testar uma ligação de importação FTP](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Consulte [Importação FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e [Testar uma ligação de importação FTP](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Processamento e extração de documentos
 

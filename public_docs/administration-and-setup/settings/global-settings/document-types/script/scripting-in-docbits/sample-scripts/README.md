@@ -28,6 +28,6 @@ Scripts de exemplo prontos para produção para casos de uso comuns de automaç�
 ### Exemplos Legados
 - [Cálculo de Encargos Totais](calculating-total-charges-script-for-docbits-1.md) — Somar valores de frete e embalagem
 - [Eliminar Linhas Vazias](delete-lines-with-empty-quantity-and-amount.md) — Remover linhas com quantidade/valor zero
-- [Números de Certificado de Exportação](formatting-export-certificate-reference-numbers-script-for-docbits.md) — Preencher números de referência com zeros à esquerda
-- [Números de Fatura Estendidos](generating-extended-invoice-numbers-script-for-docbits-1.md) — Concatenar ID da fatura e número da OC
+- [Números de Certificado de Exportação](more-examples.md) — Preencher números de referência com zeros à esquerda
+- [Números de Fatura Estendidos](more-examples.md) — Concatenar ID da fatura e número da OC
 - [USD como Moeda Padrão](usd-as-default-currency.md) — Definir USD como moeda padrão

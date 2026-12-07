@@ -7,7 +7,7 @@ description: Suporte para o documento eletrônico PARAGUAY SIFEN no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Paraguai](countries/paraguay.md). As entradas de classificação de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Verifique o mapeamento efetivo e não trate as designações como equivalentes.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Paraguai](paraguay.md). As entradas de classificação de notas de crédito não têm conjuntos de extração dedicados no estado examinado. Verifique o mapeamento efetivo e não trate as designações como equivalentes.
 {% endhint %}
 
 | Propriedade          | Valor                                                         |
@@ -34,4 +34,4 @@ O SIFEN é o sistema nacional integrado de faturação eletrônica do Paraguai, 
 ## Relacionados
 
 * [Documentos eletrônicos suportados](./)
-* [Paraguay SIFEN 150](paraguay-sifen-150.md)
+* [Paraguay SIFEN 150](paraguay-sifen.md)

@@ -25,46 +25,46 @@ A visão geral contém ligações para 39 guias nacionais e um guia internaciona
 
 | País / região | Famílias e âmbito das versões | Resultado no catálogo |
 | --- | --- | --- |
-| [Áustria](countries/austria.md) | ebInterface 4.3, 5.0, 6.0 e 6.1 têm entradas distintas. | Entradas encontradas |
-| [Dinamarca](countries/denmark.md) | OIOUBL 2.1 é a entrada dinamarquesa identificada. | Entradas encontradas |
-| [Finlândia](countries/finland.md) | Finvoice 1.3, 2.0, 2.01 e 3.0 têm entradas distintas. TEAPPSXML é outra família. | Entradas encontradas |
-| [França](countries/france.md) | Factur-X tem entradas genéricas e específicas de cada edição, incluindo 1.0.05, 1.08 e 1.09. VRBL FR CIUS 1.0 é uma entrada distinta. | Entradas encontradas |
-| [Alemanha](countries/germany.md) | XRechnung tem treze designações de versão, de 1.0 a 3.0.2, cada uma em CII e UBL. ZUGFeRD inclui perfis antigos e entradas 2.5 em CII e UBL. | Entradas encontradas |
-| [Itália](countries/italy.md) | FatturaPA é a família italiana configurada. | Entradas encontradas |
-| [Países Baixos](countries/netherlands.md) | SI-UBL 2.0 tem uma entrada dedicada. | Entradas encontradas |
-| [Noruega](countries/norway.md) | EHF Invoice 3.0 está listado juntamente com EHF Order, Order Response e Despatch Advice. | Entradas encontradas |
-| [Polónia](countries/poland.md) | KSeF tem entradas genéricas, FA2 e FA3. | Entradas encontradas |
-| [Eslovénia](countries/slovenia.md) | e-SLOG 1.6 e 2.0 têm entradas distintas. | Entradas encontradas |
-| [Espanha](countries/spain.md) | Facturae tem entradas genéricas, 3.2, 3.2.1 e 3.2.2. | Entradas encontradas |
-| [Suécia](countries/sweden.md) | Svefaktura 1.0 é a entrada sueca identificada. | Entradas encontradas |
-| [Austrália](countries/australia.md) | PINT A-NZ tem entradas de regras para faturas e notas de crédito partilhadas com a Nova Zelândia. | Entradas encontradas |
-| [Nova Zelândia](countries/new-zealand.md) | PINT A-NZ tem entradas de regras para faturas e notas de crédito partilhadas com a Austrália. | Entradas encontradas |
-| [Índia](countries/india.md) | India GST E-Invoice e GST CreditNote têm entradas distintas. | Entradas encontradas |
-| [Indonésia](countries/indonesia.md) | Indonesia E-Faktur é a família configurada. | Entradas encontradas |
-| [China](countries/china.md) | O catálogo inclui Fapiao, E-Fapiao, General VAT Invoice e Special VAT Invoice. | Entradas encontradas |
-| [Japão](countries/japan.md) | JP PINT e JP PINT Self-Billing são entradas distintas. | Entradas encontradas |
-| [Coreia do Sul](countries/korea.md) | Korea E-Tax Invoice e Korea NTS são famílias configuradas. | Entradas encontradas |
-| [Malásia](countries/malaysia.md) | MyInvois tem entradas de regras para faturas e notas de crédito. | Entradas encontradas |
-| [Filipinas](countries/philippines.md) | Philippines EIS é a família configurada. | Entradas encontradas |
-| [Singapura](countries/singapore.md) | InvoiceNow tem entradas para faturas e notas de crédito; InvoiceNow SG é outra designação configurada. | Entradas encontradas |
-| [Taiwan](countries/taiwan.md) | Taiwan eGUI é a família configurada. | Entradas encontradas |
-| [Tailândia](countries/thailand.md) | Thailand E-Tax Invoice é a família configurada. | Entradas encontradas |
-| [Vietname](countries/vietnam.md) | Vietnam E-Invoice é a família configurada. | Entradas encontradas |
-| [Argentina](countries/argentina.md) | Argentina AFIP e Factura Electronica são designações configuradas. | Entradas encontradas |
-| [Brasil](countries/brazil.md) | O Brasil tem entradas NF-e, NFC-e, CT-e, NFS-e e SPED NFS-e. NFS-e inclui as versões 1.00 e 2.00 a 2.04; SPED inclui 1.00.02 e 1.01. | Entradas encontradas |
-| [Chile](countries/chile.md) | Chile DTE tem entradas para faturas, notas de crédito e guias de expedição. | Entradas encontradas |
-| [Colômbia](countries/colombia.md) | Colombia Factura Electronica e Documento Soporte têm entradas distintas. | Entradas encontradas |
-| [Costa Rica](countries/costa-rica.md) | A documentação anterior menciona a Costa Rica, mas não foi encontrada nenhuma entrada de classificação ou de configuração correspondente no catálogo de desenvolvimento examinado. | Não confirmado |
-| [Equador](countries/ecuador.md) | Ecuador SRI tem entradas genéricas, 1.0.0, 1.1.0, 2.0.0 e 2.1.0. A retenção na fonte é um tipo de documento distinto. | Entradas encontradas |
-| [México](countries/mexico.md) | Mexico CFDI 3.3 e 4.0 têm entradas distintas. | Entradas encontradas |
-| [Paraguai](countries/paraguay.md) | Paraguay DTE, SIFEN e SIFEN 150 são designações configuradas. | Entradas encontradas |
-| [Peru](countries/peru.md) | Peru CPE tem entradas genéricas, UBL 2.0 e UBL 2.1. Factura Electronica é outra designação. | Entradas encontradas |
-| [Uruguai](countries/uruguay.md) | Uruguay CFE tem entradas genéricas, 24 e 25. E-Factura e E-Nota Credito também estão listadas. | Entradas encontradas |
-| [Cazaquistão](countries/kazakhstan.md) | Kazakhstan ESF é a família configurada. | Entradas encontradas |
-| [Arábia Saudita](countries/saudi-arabia.md) | ZATCA Fatoorah, Reporting, Simplified e Tax Invoice têm entradas distintas. | Entradas encontradas |
-| [Turquia](countries/turkey.md) | Turkey E-Fatura e E-Arsiv são famílias configuradas distintas. | Entradas encontradas |
-| [Emirados Árabes Unidos](countries/united-arab-emirates.md) | UAE VAT Invoice é a designação configurada. | Entradas encontradas |
-| [Internacional](countries/international.md) | As entradas internacionais incluem Peppol BIS 3.0, UBL 2.1, CII puro, EDI, INVOIC02, cXML, OCI, BOD e SPS Commerce RSX 7.7.4. | Entradas encontradas |
+| [Áustria](austria.md) | ebInterface 4.3, 5.0, 6.0 e 6.1 têm entradas distintas. | Entradas encontradas |
+| [Dinamarca](denmark.md) | OIOUBL 2.1 é a entrada dinamarquesa identificada. | Entradas encontradas |
+| [Finlândia](finland.md) | Finvoice 1.3, 2.0, 2.01 e 3.0 têm entradas distintas. TEAPPSXML é outra família. | Entradas encontradas |
+| [França](france.md) | Factur-X tem entradas genéricas e específicas de cada edição, incluindo 1.0.05, 1.08 e 1.09. VRBL FR CIUS 1.0 é uma entrada distinta. | Entradas encontradas |
+| [Alemanha](germany.md) | XRechnung tem treze designações de versão, de 1.0 a 3.0.2, cada uma em CII e UBL. ZUGFeRD inclui perfis antigos e entradas 2.5 em CII e UBL. | Entradas encontradas |
+| [Itália](italy.md) | FatturaPA é a família italiana configurada. | Entradas encontradas |
+| [Países Baixos](netherlands.md) | SI-UBL 2.0 tem uma entrada dedicada. | Entradas encontradas |
+| [Noruega](norway.md) | EHF Invoice 3.0 está listado juntamente com EHF Order, Order Response e Despatch Advice. | Entradas encontradas |
+| [Polónia](poland.md) | KSeF tem entradas genéricas, FA2 e FA3. | Entradas encontradas |
+| [Eslovénia](slovenia.md) | e-SLOG 1.6 e 2.0 têm entradas distintas. | Entradas encontradas |
+| [Espanha](spain.md) | Facturae tem entradas genéricas, 3.2, 3.2.1 e 3.2.2. | Entradas encontradas |
+| [Suécia](sweden.md) | Svefaktura 1.0 é a entrada sueca identificada. | Entradas encontradas |
+| [Austrália](australia.md) | PINT A-NZ tem entradas de regras para faturas e notas de crédito partilhadas com a Nova Zelândia. | Entradas encontradas |
+| [Nova Zelândia](new-zealand.md) | PINT A-NZ tem entradas de regras para faturas e notas de crédito partilhadas com a Austrália. | Entradas encontradas |
+| [Índia](india.md) | India GST E-Invoice e GST CreditNote têm entradas distintas. | Entradas encontradas |
+| [Indonésia](indonesia.md) | Indonesia E-Faktur é a família configurada. | Entradas encontradas |
+| [China](china.md) | O catálogo inclui Fapiao, E-Fapiao, General VAT Invoice e Special VAT Invoice. | Entradas encontradas |
+| [Japão](japan.md) | JP PINT e JP PINT Self-Billing são entradas distintas. | Entradas encontradas |
+| [Coreia do Sul](korea.md) | Korea E-Tax Invoice e Korea NTS são famílias configuradas. | Entradas encontradas |
+| [Malásia](malaysia.md) | MyInvois tem entradas de regras para faturas e notas de crédito. | Entradas encontradas |
+| [Filipinas](philippines.md) | Philippines EIS é a família configurada. | Entradas encontradas |
+| [Singapura](singapore.md) | InvoiceNow tem entradas para faturas e notas de crédito; InvoiceNow SG é outra designação configurada. | Entradas encontradas |
+| [Taiwan](taiwan.md) | Taiwan eGUI é a família configurada. | Entradas encontradas |
+| [Tailândia](thailand.md) | Thailand E-Tax Invoice é a família configurada. | Entradas encontradas |
+| [Vietname](vietnam.md) | Vietnam E-Invoice é a família configurada. | Entradas encontradas |
+| [Argentina](argentina.md) | Argentina AFIP e Factura Electronica são designações configuradas. | Entradas encontradas |
+| [Brasil](brazil.md) | O Brasil tem entradas NF-e, NFC-e, CT-e, NFS-e e SPED NFS-e. NFS-e inclui as versões 1.00 e 2.00 a 2.04; SPED inclui 1.00.02 e 1.01. | Entradas encontradas |
+| [Chile](chile.md) | Chile DTE tem entradas para faturas, notas de crédito e guias de expedição. | Entradas encontradas |
+| [Colômbia](colombia.md) | Colombia Factura Electronica e Documento Soporte têm entradas distintas. | Entradas encontradas |
+| [Costa Rica](README.md) | A documentação anterior menciona a Costa Rica, mas não foi encontrada nenhuma entrada de classificação ou de configuração correspondente no catálogo de desenvolvimento examinado. | Não confirmado |
+| [Equador](ecuador.md) | Ecuador SRI tem entradas genéricas, 1.0.0, 1.1.0, 2.0.0 e 2.1.0. A retenção na fonte é um tipo de documento distinto. | Entradas encontradas |
+| [México](mexico.md) | Mexico CFDI 3.3 e 4.0 têm entradas distintas. | Entradas encontradas |
+| [Paraguai](paraguay.md) | Paraguay DTE, SIFEN e SIFEN 150 são designações configuradas. | Entradas encontradas |
+| [Peru](peru.md) | Peru CPE tem entradas genéricas, UBL 2.0 e UBL 2.1. Factura Electronica é outra designação. | Entradas encontradas |
+| [Uruguai](uruguay.md) | Uruguay CFE tem entradas genéricas, 24 e 25. E-Factura e E-Nota Credito também estão listadas. | Entradas encontradas |
+| [Cazaquistão](kazakhstan.md) | Kazakhstan ESF é a família configurada. | Entradas encontradas |
+| [Arábia Saudita](saudi-arabia.md) | ZATCA Fatoorah, Reporting, Simplified e Tax Invoice têm entradas distintas. | Entradas encontradas |
+| [Turquia](turkey.md) | Turkey E-Fatura e E-Arsiv são famílias configuradas distintas. | Entradas encontradas |
+| [Emirados Árabes Unidos](united-arab-emirates.md) | UAE VAT Invoice é a designação configurada. | Entradas encontradas |
+| [Internacional](international.md) | As entradas internacionais incluem Peppol BIS 3.0, UBL 2.1, CII puro, EDI, INVOIC02, cXML, OCI, BOD e SPS Commerce RSX 7.7.4. | Entradas encontradas |
 
 ## Factur-X / ZUGFeRD: não inventar uma versão da publicação
 

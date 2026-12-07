@@ -70,15 +70,15 @@ O editor verificado oferece 14 passos de valor para cabeçalho/coluna, dois pass
 
 ## Nove Sequências Práticas Detalhadas
 
-- [01 · Fundamentos, âmbitos de aplicação e testes seguros](01-foundations.md)
-- [02 · Limpar texto: escrita, aparar e carateres](02-text-cleaning.md)
-- [03 · Moldar números: preencher, truncar, prefixo e sufixo](03-numbers-and-affixes.md)
-- [04 · Fragmentos e padrões: recortar, extrair, substituir](04-substrings-and-patterns.md)
-- [05 · Mapeamentos de valor e regras por linha de tabela](05-value-mapping.md)
-- [06 · Formatar datas e números corretamente](06-dates-and-numbers.md)
-- [07 · Assumir campos, valores fixos, esvaziar e valores por omissão](07-field-copy-and-defaults.md)
-- [08 · Reconstruir linhas de tabela](08-table-rows.md)
-- [09 · Routing, ordem, dados mestre e repetições](09-routing-and-execution.md)
+- [01 · Fundamentos, âmbitos de aplicação e testes seguros](complete-practical-guide.md)
+- [02 · Limpar texto: escrita, aparar e carateres](complete-practical-guide.md)
+- [03 · Moldar números: preencher, truncar, prefixo e sufixo](complete-practical-guide.md)
+- [04 · Fragmentos e padrões: recortar, extrair, substituir](complete-practical-guide.md)
+- [05 · Mapeamentos de valor e regras por linha de tabela](complete-practical-guide.md)
+- [06 · Formatar datas e números corretamente](complete-practical-guide.md)
+- [07 · Assumir campos, valores fixos, esvaziar e valores por omissão](complete-practical-guide.md)
+- [08 · Reconstruir linhas de tabela](complete-practical-guide.md)
+- [09 · Routing, ordem, dados mestre e repetições](complete-practical-guide.md)
 
 | Sequência | Conteúdo | Ponto de Verificação Concreto |
 | --- | --- | --- |

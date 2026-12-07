@@ -57,4 +57,4 @@ Além da decodificação genérica de QR, o DocBits reconhece **sete padrões di
 
 ### **Páginas relacionadas**
 
-[Detalhes da Extração de códigos de barras](bar-code-extractions.md)
+[Detalhes da Extração de códigos de barras](README.md)

@@ -7,7 +7,7 @@ description: Suporte a documentos eletrônicos FACTURX no DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [França](countries/france.md). O marcador XML 1p0 e Factur-X XMP Version 1.0 não identificam uma edição da publicação. Mantenha a designação genérica quando a edição for desconhecida.
+Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [França](france.md). O marcador XML 1p0 e Factur-X XMP Version 1.0 não identificam uma edição da publicação. Mantenha a designação genérica quando a edição for desconhecida.
 {% endhint %}
 
 | Propriedade | Valor |

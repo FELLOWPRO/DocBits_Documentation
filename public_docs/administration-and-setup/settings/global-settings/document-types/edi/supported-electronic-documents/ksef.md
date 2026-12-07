@@ -1,13 +1,13 @@
 ---
-description: Obsługa dokumentu elektronicznego KSEF w DocBits
+description: Obsługa dokumentów elektronicznych KSEF w DocBits (ogólny, FA2 i FA3)
 ---
 
 # 🇵🇱 KSEF
 
-<!-- edocs-country-scope -->
+Skorzystaj z tej strony, gdy polscy dostawcy wysyłają faktury jako XML KSeF. DocBits odczytuje XML i używa go do podglądu oraz pól faktury. Strona obejmuje ogólny wpis KSeF oraz wersje schematu FA(2) i FA(3).
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Polska](poland.md). FA2 i FA3 mają różne struktury. Potwierdź schemat źródłowy i przetestuj właściwe mapowanie; parsowanie nie przesyła faktury do KSeF.
+FA(2) i FA(3) używają różnych struktur, dlatego sprawdź, którego schematu używa Twój plik, i przetestuj odpowiadający mu wpis. Odczyt pliku nie przesyła faktury do KSeF, a pomyślnie odczytany plik nie jest dowodem, że KSeF go zaakceptował.
 {% endhint %}
 
 | Właściwość           | Wartość                                          |
@@ -17,22 +17,29 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 | **Format**           | XML                                              |
 | **Standard**         | KSeF (Krajowy System e-Faktur)                   |
 
-KSeF to Krajowy System e-Faktur prowadzony przez Ministerstwo Finansów. Stanie się obowiązkowy dla wszystkich polskich podatników VAT. DocBits obsługuje przetwarzanie faktur w wersjach schematu KSeF FA2 i FA3.
+KSeF to polski Krajowy System e-Faktur prowadzony przez Ministerstwo Finansów, używany przez polskich podatników VAT.
 
-## Status obsługi
+## Wpisy i wersje
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+| Dokładne oznaczenie formatu | Schemat | Typy dokumentów |
+| --- | --- | --- |
+| `KSEF` | Wpis ogólny | Faktura, Nota kredytowa, Faktura korygująca |
+| `KSEF FA2` | FA(2), druga wersja schematu. Definiuje strukturę XML faktur ustrukturyzowanych (faktury): dane sprzedawcy i nabywcy, pozycje, stawki VAT i warunki płatności. | Faktura, Faktura korygująca |
+| `KSEF FA3` | FA(3), najnowsza wersja schematu. Dodaje kolejne typy dokumentów, ulepszoną obsługę faktur korygujących i zaktualizowane reguły walidacji zgodne z polskimi przepisami o VAT. | Faktura, Faktura korygująca |
+
+## Jak DocBits to obsługuje
+
+Każdy wpis w tabeli ma własną regułę z klasyfikacją, transformacją, podglądem i ścieżkami ekstrakcji dla faktur. [Przewodnik: Polska](poland.md) zawiera dokładną listę komponentów konfiguracji. Mapowanie możesz sprawdzić lub nadpisać w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → E-Doc**; ustawienia Twojej organizacji mają pierwszeństwo przed wartościami domyślnymi.
+
+## Ograniczenia
+
+* Przetestuj reprezentatywne faktury korygujące dla otrzymywanego schematu (FA(2) lub FA(3)).
 
 ## Domyślny podgląd
 
-<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="Podgląd faktury KSeF w DocBits"><figcaption><p>Domyślny podgląd DocBits dla faktury KSeF z Polski</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="Podgląd faktury KSeF FA(3) w DocBits"><figcaption><p>Domyślny podgląd DocBits polskiej faktury KSeF FA(3)</p></figcaption></figure>
 
 ## Powiązane
 
 * [Obsługiwane dokumenty elektroniczne](./)
-* [KSeF FA2](ksef.md)
-* [KSeF FA3](ksef.md)
+* [Przewodnik: Polska](poland.md)

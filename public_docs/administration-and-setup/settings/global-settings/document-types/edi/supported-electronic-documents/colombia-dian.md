@@ -4,10 +4,8 @@ description: Obsługa kolumbijskich dokumentów elektronicznych DIAN w DocBits (
 
 # 🇨🇴 Kolumbia DIAN
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Kolumbia](colombia.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Potwierdź faktycznie używane mapowanie zamiast wnioskować o obsłudze na podstawie wpisu faktury.
+**Zanim oprzesz się na tym formacie.** Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Potwierdź faktycznie używane mapowanie zamiast wnioskować o obsłudze na podstawie wpisu faktury. Przegląd kraju: [Kolumbia](colombia.md).
 {% endhint %}
 
 | Właściwość | Wartość |
@@ -30,19 +28,27 @@ Kolumbijski standard fakturowania elektronicznego jest regulowany przez **DIAN**
 
 Identyfikator DIAN (**NIT** — Número de Identificación Tributaria) używa `schemeID="31"` w elemencie UBL `CompanyID`.
 
-## Status obsługi
+## Gdzie to znaleźć
 
-| Komponent | Status |
-|-----------|--------|
-| Podgląd | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja | ✅ Obsługiwane |
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 
 <figure><img src="../../../../../../.gitbook/assets/colombia-dian-preview.png" alt="Podgląd Colombia DIAN Factura Electrónica w DocBits"><figcaption><p>Domyślny podgląd DocBits dla COLOMBIA FACTURA ELECTRONICA (CustomizationID 10)</p></figcaption></figure>
 
 ## Mapowanie pól
+
+Tabele pokazują, skąd DocBits odczytuje każdą wartość w pliku XML (kolumna XPath). Większość czytelników potrzebuje tylko pierwszej i ostatniej kolumny: pola DocBits i jego uwagi.
 
 ### Pola nagłówka
 
@@ -85,5 +91,5 @@ Element główny to `<Invoice>` (UBL 2.1) dla faktur, `<CreditNote>` dla not kre
 
 ## Powiązane
 
-- [Aktualnie obsługiwane standardy faktur elektronicznych](README.md)
+* [Formaty eDocs, wersje i przewodniki krajowe](README.md)
 - [Obsługiwane dokumenty elektroniczne](./)

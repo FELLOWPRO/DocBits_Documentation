@@ -4,10 +4,8 @@ description: Obsługa dokumentu elektronicznego KAZAKHSTAN ESF w DocBits
 
 # 🇰🇿 KAZAKHSTAN ESF
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Kazachstan](kazakhstan.md). Oznaczenie nie podaje wydania. Potwierdź rzeczywisty schemat XML i nie wnioskuj o przesyłaniu do platformy podatkowej na podstawie obsługi ekstrakcji.
+**Zanim oprzesz się na tym formacie.** Oznaczenie nie podaje wydania. Potwierdź rzeczywisty schemat XML i nie wnioskuj o przesyłaniu do platformy podatkowej na podstawie obsługi ekstrakcji. Przegląd kraju: [Kazachstan](kazakhstan.md).
 {% endhint %}
 
 | Właściwość           | Wartość                                              |
@@ -19,13 +17,19 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 
 Kazakhstan ESF (Электронные счета-фактуры) to system faktur elektronicznych prowadzony przez Komitet Dochodów Państwowych. Wszystkie firmy zarejestrowane jako podatnicy VAT muszą wystawiać faktury elektroniczne za pośrednictwem systemu informatycznego ESF. Dokumenty zawierają identyfikację podatkową BIN/IIN, obliczenia VAT i są podpisywane cyfrowo.
 
-## Status obsługi
+## Gdzie to znaleźć
 
-| Komponent      | Status         |
-| -------------- | -------------- |
-| Podgląd        | ✅ Obsługiwane |
-| Ekstrakcja pól | ✅ Obsługiwane |
-| Transformacja  | ✅ Obsługiwane |
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-Doc**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformation, Extraction Paths, Preview). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
+
+| Komponent        | Status         |
+| ---------------- | -------------- |
+| Podgląd          | ✅ Obsługiwane |
+| Ekstrakcja pól   | ✅ Obsługiwane |
+| Transformacja    | ✅ Obsługiwane |
+
+Są to kroki, które DocBits udostępnia dla tego formatu. Nie poświadczają one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przed uruchomieniem produkcyjnym przetestuj reprezentatywne pliki od własnych partnerów handlowych.
 
 ## Domyślny podgląd
 

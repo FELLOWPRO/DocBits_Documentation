@@ -4,10 +4,8 @@ description: Obsługa dokumentów elektronicznych BRAZIL NF-E w DocBits
 
 # 🇧🇷 BRAZIL NF-E
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Brazylia](brazil.md). Są to różne rodziny dokumentów. Skonfigurowana wersja NFS-e nie certyfikuje każdego schematu gminnego ani każdego krajowego układu faktury za usługi.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Brazylia](brazil.md). NF-e obejmuje towary i handel międzystanowy; faktury za usługi to inna rodzina (zob. [BRAZIL NFS-E](brazil-nfse.md)). Skonfigurowana wersja nie certyfikuje każdego możliwego układu.
 {% endhint %}
 
 | Właściwość           | Wartość                                                         |

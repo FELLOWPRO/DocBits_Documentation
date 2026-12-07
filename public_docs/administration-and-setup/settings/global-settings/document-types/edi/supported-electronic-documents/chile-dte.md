@@ -4,10 +4,8 @@ description: CHILE DTE elektronisches Dokument in DocBits unterstützt
 
 # 🇨🇱 CHILE DTE
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Chile](chile.md). Wählen Sie den Geschäftsdokumenttyp aus, bevor Sie die Felder prüfen. Rechnungen, Gutschriften und Lieferinformationen verwenden unterschiedliche Zuordnungen.
+**Bevor Sie sich auf dieses Format verlassen.** Wählen Sie den Geschäftsdokumenttyp, bevor Sie Felder prüfen. Rechnung, Gutschrift und Lieferinformationen verwenden unterschiedliche Zuordnungen. Länderübersicht: [Chile](chile.md).
 {% endhint %}
 
 | Eigenschaft | Wert |
@@ -28,7 +26,11 @@ DTE (Documento Tributario Electrónico) ist der chilenische Standard für elektr
 | 56 | Nota de Débito (Belastungsanzeige) |
 | 61 | Nota de Crédito (Gutschrift) |
 
-## Unterstützungsstatus
+## Wo Sie es finden
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie den Dokumenttyp aus und öffnen Sie **E-Doc**. Dort sehen Sie die drei Schritte, die DocBits für dieses Format ausführt (Transformation, Extraction Paths, Preview). Siehe [Elektronische Dokumente und EDI-Konfiguration](../README.md).
+
+## Was DocBits bietet
 
 | Komponente | Status |
 |-----------|--------|
@@ -36,11 +38,15 @@ DTE (Documento Tributario Electrónico) ist der chilenische Standard für elektr
 | Feldextraktion | ✅ Unterstützt |
 | Transformation | ✅ Unterstützt |
 
+Dies sind die Schritte, die DocBits für dieses Format bereitstellt. Sie bestätigen weder eine digitale Signatur noch die Annahme durch eine Steuerbehörde oder ein Netzwerk. Testen Sie vor dem Produktivstart repräsentative Dateien Ihrer eigenen Handelspartner.
+
 ## Standardvorschau
 
 <figure><img src="../../../../../../.gitbook/assets/chile-dte-preview.png" alt="Chile DTE Factura Vorschau in DocBits"><figcaption><p>Standard-DocBits-Vorschau für eine CHILE DTE FACTURA (Typ 33)</p></figcaption></figure>
 
 ## Feldzuordnung
+
+Die Tabellen zeigen, wo DocBits jeden Wert in der XML-Datei liest (Spalte XPath). Die meisten Leser benötigen nur die erste und die letzte Spalte: das DocBits-Feld und den zugehörigen Hinweis.
 
 ### Kopffelder
 
@@ -94,5 +100,5 @@ Das Hüllenelement ist `<EnvioDTE>` und jedes DTE ist in `<DTE><Documento>` eing
 
 ## Siehe auch
 
-- [Aktuell unterstützte E-Rechnungsstandards](README.md)
-- [Unterstützte elektronische Dokumente](./)
+* [eDocs-Formate, Versionen und Länderanleitungen](README.md)
+* [Unterstützte elektronische Dokumente](./)

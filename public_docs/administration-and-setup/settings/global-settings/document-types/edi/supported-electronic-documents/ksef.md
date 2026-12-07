@@ -1,13 +1,13 @@
 ---
-description: KSEF elektronische Dokumentenunterstützung in DocBits
+description: KSEF elektronische Dokumentenunterstützung in DocBits (generisch, FA2 und FA3)
 ---
 
 # 🇵🇱 KSEF
 
-<!-- edocs-country-scope -->
+Verwenden Sie diese Seite, wenn polnische Lieferanten Rechnungen als KSeF-XML senden. DocBits liest das XML und verwendet es für die Vorschau und die Rechnungsfelder. Diese Seite behandelt den generischen KSeF-Eintrag und die Schemaversionen FA(2) und FA(3).
 
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Polen](poland.md). FA2 und FA3 verwenden unterschiedliche Strukturen. Bestätigen Sie das Quellschema und testen Sie die passende Zuordnung. Das Einlesen übermittelt keine Rechnung an KSeF.
+FA(2) und FA(3) verwenden unterschiedliche Strukturen. Prüfen Sie daher, welches Schema Ihre Datei verwendet, und testen Sie den passenden Eintrag. Das Lesen einer Datei übermittelt keine Rechnung an KSeF, und eine erfolgreich gelesene Datei ist kein Nachweis dafür, dass KSeF sie angenommen hat.
 {% endhint %}
 
 | Eigenschaft          | Wert                                     |
@@ -17,22 +17,29 @@ Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfi
 | **Format**           | XML                                      |
 | **Standard**         | KSeF (Krajowy System e-Faktur)           |
 
-KSeF ist das polnische nationale E-Rechnungssystem, das vom Finanzministerium betrieben wird. Es wird für alle in Polen umsatzsteuerlich registrierten Unternehmen verpflichtend. DocBits unterstützt für die Rechnungsverarbeitung die Schemaversionen KSeF FA2 und FA3.
+KSeF ist das polnische nationale E-Rechnungssystem des Finanzministeriums, das von umsatzsteuerlich registrierten Unternehmen in Polen genutzt wird.
 
-## Unterstützungsstatus
+## Einträge und Versionen
 
-| Komponente       | Status         |
-| ---------------- | -------------- |
-| Vorschau         | ✅ Unterstützt |
-| Feldextraktion   | ✅ Unterstützt |
-| Transformation   | ✅ Unterstützt |
+| Genaue Formatbezeichnung | Schema | Dokumenttypen |
+| --- | --- | --- |
+| `KSEF` | Generischer Eintrag | Rechnung, Gutschrift, Korrekturrechnung |
+| `KSEF FA2` | FA(2), die zweite Schemaversion. Definiert die XML-Struktur für strukturierte Rechnungen (faktury): Daten von Verkäufer und Käufer, Rechnungspositionen, Umsatzsteuersätze und Zahlungsbedingungen. | Rechnung, Korrekturrechnung |
+| `KSEF FA3` | FA(3), die neueste Schemaversion. Ergänzt weitere Dokumenttypen, verbessert den Umgang mit Korrekturrechnungen und enthält aktualisierte Validierungsregeln, die auf die polnischen Umsatzsteuervorschriften abgestimmt sind. | Rechnung, Korrekturrechnung |
+
+## So verarbeitet DocBits das Format
+
+Jeder Eintrag in der Tabelle hat für Rechnungen eine eigene Regel mit Klassifizierung, Transformation, Vorschau und Extraction Paths. Die [Anleitung Polen](poland.md) listet die genauen Konfigurationskomponenten auf. Sie können die Zuordnung unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen → E-Doc** prüfen oder überschreiben; die Einstellungen Ihrer Organisation haben Vorrang vor den Standardwerten.
+
+## Grenzen
+
+* Testen Sie repräsentative Korrekturrechnungen für das Schema, das Sie erhalten (FA(2) oder FA(3)).
 
 ## Standard-Vorschau
 
-<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="KSeF-Rechnungsvorschau in DocBits"><figcaption><p>Standard-DocBits-Vorschau für eine polnische KSeF-Rechnung</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/ksef-preview.png" alt="Vorschau einer KSeF-FA(3)-Rechnung in DocBits"><figcaption><p>Standard-DocBits-Vorschau einer polnischen KSeF-FA(3)-Rechnung</p></figcaption></figure>
 
 ## Verwandte Seiten
 
 * [Unterstützte elektronische Dokumente](./)
-* [KSeF FA2](ksef.md)
-* [KSeF FA3](ksef.md)
+* [Anleitung Polen](poland.md)

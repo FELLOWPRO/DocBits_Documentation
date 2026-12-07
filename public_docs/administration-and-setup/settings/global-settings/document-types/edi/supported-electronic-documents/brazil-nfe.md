@@ -4,10 +4,8 @@ description: Unterstützung für das elektronische Dokument BRAZIL NF-E in DocBi
 
 # 🇧🇷 BRAZIL NF-E
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Brasilien](brazil.md). Dies sind unterschiedliche Dokumentfamilien. Eine konfigurierte NFS-e-Version bestätigt nicht jedes kommunale Schema oder jedes nationale Format für Dienstleistungsrechnungen.
+Die Länderanleitung enthält Versionsgrenzen, die tatsächlich verwendete Konfiguration und das Erklärvideo zum Land. [Brasilien](brazil.md). NF-e umfasst Waren und den zwischenstaatlichen Handel; Dienstleistungsrechnungen sind eine andere Familie (siehe [BRAZIL NFS-E](brazil-nfse.md)). Eine konfigurierte Version bestätigt nicht jedes mögliche Format.
 {% endhint %}
 
 | Eigenschaft          | Wert                                                                       |

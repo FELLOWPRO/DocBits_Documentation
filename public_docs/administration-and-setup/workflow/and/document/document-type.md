@@ -32,7 +32,7 @@ Deze workflow-kaart is ontworpen om te evalueren of een document overeenkomt met
 
 ## Conclusie:
 
-De workflow-kaart "Document Type Comparison" is essentieel om ervoor te zorgen dat workflows doorgaan op basis van het type document dat wordt verwerkt. Door het documenttype te vergelijken, helpt hij organisaties documentroutering en -verwerkingstaken te automatiseren, zodat documenten op de juiste manier worden afgehandeld op basis van hun type.
+Met de workflow-kaart **Documenttype** gaat een workflow alleen verder voor de documenttypen die u opgeeft. Door het documenttype te vergelijken, helpt hij organisaties documentroutering en -verwerkingstaken te automatiseren, zodat documenten op de juiste manier worden afgehandeld op basis van hun type.
 
 <!-- workflow-card-practical-example-20261021 -->
 

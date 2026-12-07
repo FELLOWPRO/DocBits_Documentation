@@ -1,44 +1,51 @@
-# Frankrijk: erkende platforms en PEPPOL voor elektronische facturatie
+# Frankrijk, e-facturatie: erkende platforms en PEPPOL
 
-## Erkend platform vereist voor binnenlandse B2B-facturen
+## Huidige regels en tijdpad
 
-Voor binnenlandse B2B-transacties tussen Franse btw-plichtige ondernemingen die onder de hervorming vallen, verloopt de uitwisseling van elektronische facturen via een erkend platform (plateforme agréée, **PA**, voorheen **PDP**). Het openbare portaal **PPF** is geen alternatief platform voor factuuruitwisseling; het vervult functies voor het centrale adresregister en de verzameling van gegevens. PEPPOL kan het transport en de interoperabiliteit ondersteunen, maar vervangt het vereiste erkende platform niet. Zie de [officiële informatie over erkende platforms](https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees). De onderstaande oudere verwijzingen naar [vereisten](https://www.ey.com/en_gl/technical/tax-alerts/france-revises-schedule-for-adopting-e-invoicing-reform) en het [overheidsportaal](https://www.avalara.com/blog/en/europe/2022/09/france-publishes-updated-specifications-for-e-invoicing-and-e-reporting.html) beschrijven eerdere versies van de hervorming en zijn geen actuele implementatie-instructies.
+Voor Franse binnenlandse B2B-facturen binnen het toepassingsgebied van de hervorming tussen btw-plichtige ondernemingen moet de facturenuitwisseling verlopen via een **erkend platform (plateforme agréée, PA; voorheen PDP)**. Het **openbare factureringsportaal (PPF)** vervult de functies van openbaar adresregister en gegevensverzameling voor de belastingdienst; het is voor deze transacties geen alternatief platform voor facturenuitwisseling.
 
-<figure><img src="../../.gitbook/assets/Picture 1.png" alt=""><figcaption></figcaption></figure>
+* **1 september 2026:** Alle ondernemingen binnen het toepassingsgebied moeten elektronische facturen kunnen ontvangen. Grote ondernemingen (GE) en ondernemingen van middelgrote omvang (ETI) moeten vanaf die datum ook elektronische facturen uitgeven en aan hun e-reportingverplichtingen voldoen.
+* **1 september 2027:** De verplichtingen voor het uitgeven van facturen en voor e-reporting gelden voor kleine en middelgrote ondernemingen (PME) en micro-ondernemingen.
 
-### Historische technische context van het dienstenaanbod
+De toepasselijke verplichting hangt af van de reikwijdte van de transactie en van de categorie van de onderneming. Raadpleeg de officiële [richtlijnen voor erkende platforms](https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees), het [tijdpad voor de invoering](https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation) en het [antwoord van het ministerie](https://www.senat.fr/questions/base/2026/qSEQ260107185.html).
 
-De volgende beschrijving en de oorspronkelijke diagrammen documenteren een eerdere technische opzet rond het PPF. Ze blijven als historische context behouden. Verwijzingen naar factuuruitwisseling via het PPF beschrijven niet de huidige rolverdeling. In die eerdere opzet bood de API-modus toegang tot functies vanuit de bestaande IT-systemen van partners, met twee integratiemethoden:
+## PEPPOL en interoperabiliteit
 
-### ·       Integratie in informatiesystemen (IS):
+PEPPOL kan zorgen voor transport en interoperabiliteit tussen gekoppelde systemen en platforms. Het gebruik van PEPPOL vervangt niet de verplichting om voor facturenuitwisseling binnen het Franse mandaat een PA te gebruiken. Beschouw een PEPPOL-verbinding op zichzelf niet als bewijs dat aan de Franse verplichtingen voor uitwisseling en rapportage is voldaan.
 
-API's werden rechtstreeks geïntegreerd in informatiesystemen of beheersoftware van verzenders en ontvangers van facturen of hun digitaliseringsdienstverleners (OD's). Zo konden gebruikers vanuit hun gebruikelijke interne IT-tools of de tools van hun OD toegang krijgen tot de functies van de oplossing en de bijbehorende updates.
+Zie voor de formatencatalogus van DocBits [eDocs-formaten, versies en landgidsen](../../administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md).
 
-API's konden ook worden geïntegreerd in de informatiesystemen van PDP's om meer flexibiliteit te bieden dan de EDI-modus. Sommige API's waren specifiek voor deze platforms bedoeld.
+## Historische technische context
 
-### ·       Integratie in software van derden:
+De zes diagrammen en de API-beschrijvingen hieronder zijn overgenomen uit eerder PPF/PDP-materiaal en dienen als historische technische context. Ze gebruiken de oude terminologie en architectuur; ze beschrijven geen actuele mogelijkheid om verplichte B2B-facturen via het PPF uit te wisselen. Controleer de actuele specificaties van PA's en van de overheidsdiensten voordat u een koppeling implementeert.
 
-Softwareleveranciers konden software op basis van de API's aanbieden. Afhankelijk van de gekozen werkwijze werd de verbinding door de leverancier of door de klant tijdens de installatie of uitrol in het eigen informatiesysteem ingericht. Deze software voegde in de eerdere opzet een communicatielaag met het PPF toe aan het informatiesysteem van de klant.
+<figure><img src="../../.gitbook/assets/Picture 1.png" alt="Diagram van de levenscyclus van Franse e-facturen over voorbereiding, ontvangst, validatie en betaling, met de statussen van leverancier en afnemer"><figcaption><p>Historisch levenscyclusdiagram: voorbereiding en verzending, ontvangst, validatie/retour en betaling, met in elke fase de statuslabels van leverancier en afnemer.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Picture 6.png" alt=""><figcaption></figcaption></figure>
+### Historisch API-dienstenmodel
 
-## PEPPOL als transport- en interoperabiliteitslaag
+Het eerdere API-model beschreef de toegang tot de beschikbare functies vanuit de IT-tools van partnerorganisaties, via twee integratiemethoden:
 
-PEPPOL kan erkende platforms ondersteunen bij transport en interoperabiliteit. Het vormt geen afzonderlijke route die het gebruik van een PA vervangt. Het PPF richt zich op het centrale adresregister en de verzameling van gegevens; het is geen alternatief voor factuuruitwisseling via een erkend platform. De oudere toelichtingen over de [onderlinge verbinding](https://www.avalara.com/blog/en/europe/2025/01/e-invoicing-reform-france.html) van platforms, de uitwisseling van [facturen](https://nymus.be/fr/facturation-electronique-en-france/) en het gebruik van [PEPPOL](https://edicomgroup.com/blog/status-of-b2b-electronic-invoicing-in-france) voor die [uitwisseling](https://nymus.be/fr/facturation-electronique-en-france/) blijven achtergrondinformatie. Raadpleeg voor de huidige rolverdeling de [officiële uitleg over erkende platforms](https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees).
+* **Informatiesystemen (IS):** API's werden beschreven als geïntegreerd in de systemen van facturanten, ontvangers of hun digitaliseringsdienstverleners (OD's). Sommige API's waren bestemd voor PDP-systemen en vormden een alternatief voor EDI-integratie.
+* **Software van derden:** Softwareleveranciers konden een communicatielaag aan de systemen van klanten toevoegen. Eerdere verwijzingen naar een verbinding met het PPF horen bij dat historische model en zijn geen actuele route voor facturenuitwisseling.
 
-\
+<figure><img src="../../.gitbook/assets/Picture 6.png" alt="Diagram van een uitgever en een ontvanger die facturen uitwisselen via OD-PDP-serviceportalen en het PPF, met gegevenscontrole en herstel"><figcaption><p>Historisch koppelingsdiagram: uitgever en ontvanger maken verbinding via software van derden, serviceportalen en OD/PDP-blokken rond het PPF-blok voor gegevenscontrole en herstel.</p></figcaption></figure>
 
+### Historisch koppelingsdiagram
 
-<figure><img src="../../.gitbook/assets/Picture 2.png" alt=""><figcaption></figcaption></figure>
+Dit diagram toont de eerdere context van de koppeling tussen platforms. Een actuele implementatie moet de eisen van de PA's volgen; hier wordt niet beweerd dat elke uitwisseling over één enkel transportnetwerk moet lopen.
 
-## Historische technische context: aansluiting van een hub
+<figure><img src="../../.gitbook/assets/Picture 2.png" alt="Diagram van de controles op stromen, facturen en factureringsgegevens: inzendingen van leveranciers doorlopen technische, applicatie- en functionele controles met afwijzingen"><figcaption><p>Historisch controlediagram: technische, applicatie- en functionele/zakelijke controles voor handmatige, API- en EDI-inzendingen, met de uitkomsten niet-ontvankelijk, afgewezen en geweigerd.</p></figcaption></figure>
 
-In de eerdere opzet bood de hub klanten een web- of applicatieoplossing om API-aanroepen uit te voeren. **De hub voerde daarbij de API-aanroepen namens al zijn klanten uit**. Elke partner had een technisch account nodig, terwijl alleen de hub een toepassing onder PISTE en een verbinding met het PPF nodig had. Dit beschrijft de historische technische context van het onderstaande diagram, geen actuele instructie om facturen via het PPF uit te wisselen.
+### Historische hubverbinding
 
-<figure><img src="../../.gitbook/assets/Picture 5.png" alt=""><figcaption></figcaption></figure>
+Het eerdere hubmodel beschreef een web- of applicatieoplossing waarin **de hub API-aanroepen namens zijn klanten uitvoerde**. Het noemde een technisch account voor elke partner en een toepassing onder PISTE plus een PPF-verbinding voor de hub. Dit zijn historische architectuurdetails, geen geverifieerde actuele integratieprocedure.
 
+<figure><img src="../../.gitbook/assets/Picture 5.png" alt="Diagram van partners met technische accounts die via één hub verbinding maken met één toepassing onder PISTE en één verbinding"><figcaption><p>Historisch hubdiagram: partners met technische accounts maken via één hub verbinding met één toepassing onder PISTE en één verbinding.</p></figcaption></figure>
 
+### Historische verwijzingen
 
-Actueel tijdpad: ondernemingen binnen de reikwijdte van de hervorming moeten vanaf **1 september 2026** elektronische facturen kunnen ontvangen. Voor grote ondernemingen en ondernemingen van middelgrote omvang (GE/ETI) beginnen de uitgifteplicht en e-reporting op die datum; voor kleine en middelgrote ondernemingen en micro-ondernemingen (PME/micro) op **1 september 2027**. Zie het [officiële tijdpad](https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation) en de [toelichting van het ministerie](https://www.senat.fr/questions/base/2026/qSEQ260107185.html). De oorspronkelijke diagrammen hieronder blijven bewaard als historische technische context. Ze vormen geen actuele instructies of garantie dat een integratie aan alle wettelijke verplichtingen voldoet.
+Het eerdere materiaal verwees naar [het voormalige tijdpad en juridisch overzicht](https://www.ey.com/en_gl/technical/tax-alerts/france-revises-schedule-for-adopting-e-invoicing-reform), [specificaties uit 2022](https://www.avalara.com/blog/en/europe/2022/09/france-publishes-updated-specifications-for-e-invoicing-and-e-reporting.html), [een overzicht van de hervorming uit 2025](https://www.avalara.com/blog/en/europe/2025/01/e-invoicing-reform-france.html), [achtergrond over de koppeling van platforms](https://nymus.be/fr/facturation-electronique-en-france/), [achtergrond over PEPPOL](https://edicomgroup.com/blog/status-of-b2b-electronic-invoicing-in-france) en [achtergrond over uitwisseling](https://nymus.be/fr/facturation-electronique-en-france/).
 
-<div><figure><img src="../../.gitbook/assets/Picture 3.png" alt=""><figcaption></figcaption></figure> <figure><img src="../../.gitbook/assets/Picture 4.png" alt=""><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/Picture 3.png" alt="Stroomdiagram van het uitgifteproces van EDI-stroom en API-ontvangst via controles op stroom, applicatie en functie tot de uitgegeven factuur"><figcaption><p>Historisch stroomdiagram van de uitgifte: binnenkomende EDI- en API-stromen doorlopen controles op stroom, applicatie en functie voordat de factureringsgegevens worden opgenomen; ook getoond zijn afwijzingspaden, uitgaande stromen 1 en 2 en meldingen over de levenscyclus.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/Picture 4.png" alt="Stroomdiagram van het ontvangstproces van EDI-stroom en API-ontvangst via controles met afwijzing of weigering tot de beschikbaar gestelde factuur"><figcaption><p>Historisch stroomdiagram van de ontvangst: technische, applicatie- en functionele controles omvatten specifieke bedrijfsregels, met afwijzings- of weigeringspaden; geaccepteerde gegevens leiden tot een ontvangen en beschikbaar gestelde factuur, naast stroom 2 van de ontvanger en meldingen over de levenscyclus.</p></figcaption></figure>

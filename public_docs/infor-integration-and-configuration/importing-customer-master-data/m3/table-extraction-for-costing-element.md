@@ -1,51 +1,52 @@
-# Tabelextractie voor kostenelement
+# M3-kostenelementen importeren voor tabelextractie
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FhfKR7nRoSOXm7ms0X7P2%252FBildschirmfoto%25202024-09-20%2520um%252013.42.20.png%3Falt%3Dmedia%26token%3Dff914785-1bd7-41c5-a6c0-413058dbe9fc\&width=768\&dpr=4\&quality=100\&sign=2616709f\&sv=2)
+Als DocBits bij het openen van een document de melding **"Costing elements are not properly configured"** toont, vraag dan een beheerder om zowel de geïmporteerde kostenelementgegevens als de instelling voor tabelextractie te controleren. Deze handleiding laat zien waar u de gegevens voorbereidt en waar u ze in DocBits controleert.
 
-Om de tabelextractie voor kostenelement in te schakelen, moet je de m3kostenelementtabel in DocBits importeren.
+## 1. De M3-export voorbereiden
 
-Typ vanaf de M3-startpagina Command + r en zoek de prompt “PPS280”.
+1. Open in uw M3-omgeving **PPS280** en selecteer de kostenelementregels die uw organisatie nodig heeft. De menu's en beschikbare regels hangen af van uw M3-tenant en uw rechten.
+2. Biedt uw M3-scherm **Tools → Export to Excel**, exporteer dan de geselecteerde regels of alle benodigde regels. Controleer vóór het exporteren de omvang: het hieronder getoonde historische dialoogvenster heeft een maximaal aantal rijen.
+3. Bewaar de oorspronkelijke export. Werk op een kopie, zodat u elke gekoppelde kolom met de M3-bron kunt vergelijken.
 
-Selecteer een van de weergegeven regels. Kies in het volgende menu voor HULPMIDDELEN en “Exporteer naar Excel”.
+<figure><img src="../../../.gitbook/assets/image (431).png" alt="Historisch M3-voorbeeld van PPS280 met het geopende menu Tools voor een Excel-export"><figcaption><p>Historisch M3-voorbeeld: zoek de exportactie in uw eigen tenant.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FI8SYWm-JwpyYRHFUp2obGtXcsa7m_blJ_lTrnhczztRIXIN5gfxCt3eRw6ZI42fH6AwnsKyv4ux5-rhaT505PsyDFFI_anUNvmACFyx_ssgxaqWq25vLt_E5s310HNoiPPLf35qJlYtstjpj5Cc4aB4\&width=768\&dpr=4\&quality=100\&sign=5aa04ccf\&sv=2)
+<figure><img src="../../../.gitbook/assets/image (432).png" alt="Historisch M3-dialoogvenster Export to Excel met opties voor geselecteerde rijen, alle rijen en gegevensformaat"><figcaption><p>Historisch M3-voorbeeld: kies de rijen en het formaat bewust.</p></figcaption></figure>
 
-Selecteer “Exporteer alle rijen” en druk vervolgens op EXPORTEREN.
+## 2. Een CSV-bestand voor DocBits voorbereiden
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FwtjHI9L4YUhf-yJFjcPGu218Vis_zELtCIfpmkIUKgasfrdfNW-dr_J1DqXlfD-SBrnVduDrMLAIAQh6UTlzBqEP_JPXP48elGMyGj0ByZbX7TpqlnIfRZ4ZoD0pyCo-AKigeKjlHN6cFcdpeClZ9L4\&width=768\&dpr=4\&quality=100\&sign=7cf7a274\&sv=2)
+Koppel de export aan deze kolomnamen voordat u het bestand als CSV opslaat. Controleer de betekenis van elke bronkolom bij uw M3-beheerder; de letterposities in een Excel-export zijn geen stabiele interface.
 
-Zodra het is gedownload, moet je het Excel-bestand aanpassen voordat je het in een CSV-bestand converteert.
+| DocBits-kolom | Waarde om in de M3-export te controleren |
+| --- | --- |
+| `costing_element` | Code van het kostenelement |
+| `description` | Leesbare naam van het element |
+| `charge_operator` | Operator van de toeslag |
+| `charge_type` | Type toeslag |
+| `distribution_method` | Verdelingsmethode |
+| `distribution_type` | Verdelingstype |
+| `charge_sequence_number` | Volgnummer, indien door uw configuratie geleverd |
 
-Je moet het Excel-bestand openen, het zal er ongeveer zo uitzien als hieronder weergegeven.
+Verwijder niet-relevante kolommen uit de CSV-kopie. Controleer vóór het importeren enkele rijen, ook met speciale tekens en lege waarden. De onderstaande schermafbeelding is een **ouder M3-spreadsheetvoorbeeld**, geen importsjabloon van DocBits.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FmR6GtTDYMGf48yc3GCau%252Fimage.png%3Falt%3Dmedia%26token%3Daf52d75f-bdb9-4b18-a4b0-572b76e14309\&width=768\&dpr=4\&quality=100\&sign=57660254\&sv=2)
+<figure><img src="../../../.gitbook/assets/image (106).png" alt="Historische M3-spreadsheet met kostenelementcodes, namen en extra bronkolommen vóór de koppeling"><figcaption><p>Gebruik de spreadsheet alleen om de brongegevens te herkennen; koppel de kolommen op basis van hun betekenis.</p></figcaption></figure>
 
-Van deze Excel-sheet heb je de kolommen A, B, H, J, K en I nodig, pas de Excel-sheet aan zodat het eindresultaat er als volgt uitziet.
+## 3. Importeren in DocBits
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FajTC0UO55QZRMDyhBxm1%252Fimage.png%3Falt%3Dmedia%26token%3D5b29b038-8156-4e67-8536-e0bcb65c35ff\&width=768\&dpr=4\&quality=100\&sign=5e46e6c2\&sv=2)
+1. Open **Instellingen → Documentverwerking → Stamgegevens opzoeken**.
+2. Selecteer onder **Imported** de knop **plus**. Hiermee opent **Upload CSV**.
+3. Voer `costing_element` in bij **Data Type** en selecteer uw CSV-bestand bij **File**.
+4. Stel **Delimiter** in op het scheidingsteken dat uw bestand gebruikt. Het huidige dialoogvenster toont mogelijk eerst `;`; ga er niet van uit dat het bestand een komma gebruikt.
+5. Controleer **On Conflict**, **Replace All** en **Auto Generate Id** samen met uw beheerder voordat u uploadt. Deze keuzes kunnen bestaande geïmporteerde gegevens wijzigen. **Cancel** sluit het dialoogvenster zonder te importeren; **Upload** start de import nadat het CSV-bestand en de opties zijn gecontroleerd.
+6. Open na de import het nieuwe item onder **Imported** en controleer of de verwachte kostenelementcodes en omschrijvingen zichtbaar zijn.
 
-Zodra dit is gedaan, sla het bestand op als een CSV.
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Actueel Engelstalig DocBits-scherm Lookup Master Data met de groep Imported en de plusknop"><figcaption><p>De plusknop naast Imported opent het uploaddialoogvenster voor CSV-bestanden.</p></figcaption></figure>
 
-Zodra je je CSV-bestand hebt, ga naar de volgende webpagina. Dit hangt af van welke omgeving je gebruikt:
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Actueel Engelstalig dialoogvenster Upload CSV met Data Type, File, Delimiter, On Conflict, Replace All en Auto Generate Id"><figcaption><p>Stem het scheidingsteken af op uw bestand en controleer de vervangingsopties voordat u uploadt.</p></figcaption></figure>
 
-* Prod: http://api.docbits.com/
-* Sandbox: http://sandbox.api.docbits.com/
-* Stage: http://stage.api.docbits.com/
-* Demo: http://demo.api.docbits.com/
-* Dev: http://dev.api.docbits.com/
+## 4. De extractie-instelling controleren
 
-Hier kun je de CostingElement-tabel handmatig uploaden via een API. Klik op de knop Autoriseren.
+Open **Instellingen → Documentverwerking → Classificatie en extractie → Extractie** en zoek **Table extraction for costing element**. Controleer of de instelling is geconfigureerd voor het documenttype dat u test. Open daarna een geschikt document opnieuw en controleer of de oorspronkelijke configuratiefout is verdwenen. Blijft de fout bestaan, geef uw beheerder dan het documenttype, de code van het kostenelement en de exacte tekst van de foutmelding.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2FtyzOq3BR2QqTguQFKicxo0dE5j5hGsP-BhfVbS81O_mxN5bSVp40jYfgsVJcE_rBLFMDJNvbPkPIdjPqaqoNbHBBM-9hx0i-U4VAH9ISBYhpwKgqQeUEd67VV1E4izwNyxbAwwrhCmrAo1uIKhLherY\&width=768\&dpr=4\&quality=100\&sign=188f5712\&sv=2)
+<figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Actueel DocBits-scherm Classificatie en extractie, sectie Extractie, met de instelling Table extraction for costing element"><figcaption><p>De instelling staat in de sectie Extractie van Classificatie en extractie.</p></figcaption></figure>
 
-Hier moet je de API-sleutel van je DocBits-omgeving invoeren. Deze bevindt zich in Instellingen onder Integratie.
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2F4ADnevq6kq_vbxUJpyPbHNcGvRvpO-l9Gwd8ZaYf_vO4uWhSl1jmKNpddmHGc9ZHMMbXCgLOElLDYbNwB3INmBDETecPrDnpI601IUOZQlT7tc7OLSPXwkooOJFNwML2i_gvBPuE8CvfwRpX-ZIlb_g\&width=768\&dpr=4\&quality=100\&sign=dedfcaaf\&sv=2)
-
-Zodra dit is voltooid, zoek naar de API genaamd master\_data\_lookup/import\_data en vul de vereiste informatie in. Zodra dit is voltooid, klik op UITVOEREN om de API te activeren.
-
-### data\_type moet kostenelement zijn
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2Flh7-us.googleusercontent.com%2F8UD4FhFv2dRB4cMjCDL4G9ndjH7laVMKWqdeMaJGgEo48-UVvucB1uOydzNdfFy0yPM5bb66mZB4k9uJR7TTiEREGFaV2EqW01gxJpTyuUfGNh5QmBjySkyhZ56gWV8sYs8WI5RnHcENtXgjTU0vg0Q\&width=768\&dpr=4\&quality=100\&sign=7c9f4dbb\&sv=2)
-
-Als dit correct is gedaan, zou de M3CostingElement-tabel nu in je DocBits-omgeving moeten staan. Tabelextractie voor kostenelementen is nu geconfigureerd voor je omgeving.
+De Sandbox-schermafbeeldingen van de dialoogvensters Lookup Master Data en Upload CSV tonen de huidige bedieningselementen in de synthetische organisatie **DocBits Documentation Test A**. Bij het opstellen van deze handleiding is geen M3-export of CSV-bestand geüpload; controleer het resultaat van de import daarom in uw eigen omgeving.

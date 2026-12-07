@@ -48,3 +48,7 @@ Het antwoord volgt de taal van uw vraag, ook als het document in een andere taal
 ## Technische achtergrond
 
 Technisch werkt de kennisbank met Retrieval-Augmented Generation (RAG): documenten worden in secties verdeeld en geïndexeerd; bij elke vraag worden de best passende secties opgezocht en aan het taalmodel doorgegeven als basis voor zijn antwoord.
+
+## Volgende stappen
+
+[Company Brain](README.md) · [Taken en waar u ze vindt](tasks-and-where-to-find-them.md) · [Wat het wel en niet kan](what-it-can-and-cannot-do.md)

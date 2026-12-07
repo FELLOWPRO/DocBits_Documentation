@@ -1,0 +1,54 @@
+# Company Brain voor Transport, douane en vliegtuigonderdelen
+
+Komt er een schadeclaim of een inspectie binnen, dan hebt u de documenten van een zending snel bij elkaar, ook uit een scan, en ziet u verschillen tussen de papieren voordat bewijs verloren gaat.
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
+
+_Demo met verzonnen gegevens · Engels · 1:32 min · Full HD_
+
+[Video met ondertitels](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.html) · [Video downloaden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4)
+
+{% hint style="info" %}
+De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve documenten voor deze branche. Bedrijfsnamen, documentnummers en waarden zijn verzonnen.
+{% endhint %}
+
+## Wat het profiel biedt
+
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+
+**Kennisbanken** (u uploadt er uw documenten in):
+
+* Frachtverträge und Schadensfälle
+* Zoll und Gefahrgut
+* Luftfahrt: Teile und Freigaben
+
+**Assistenten** (u kiest er een in Chat):
+
+* Frachtschaden-Assistent CMR
+* Nachweis-Wächter
+* Teile-Herkunftsprüfer
+
+De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+
+## Voorbeeldvragen uit de demoset
+
+| Vraag | Antwoord |
+| --- | --- |
+| Welk kenteken en welke schadeopmerking zijn voor zending CMR-2602-1062 vastgelegd? | Kenteken XX-NR 4471, schadeopmerking "pallet tipped", met de vrachtbrief als bron. |
+| Zijn er tegenstrijdige uitspraken over de brutomassa van douaneaangifte ZA-2609-9833? | Ja: 17.478 kg in het origineel en 8.194 kg in de kopie. De assistent noemt beide bestanden en zegt dat ze elkaar tegenspreken. |
+| Is vrijgavecertificaat PN-2607-5726 vandaag (23 november 2026) nog geldig? | Het document zegt geldig tot 8 juni 2025. De assistent noemt de datum, wijst op de tegenstrijdigheid met de status en laat de beslissing aan u. |
+
+U kunt in het Duits, Engels of Frans vragen. In onze tests volgde het antwoord de taal van de vraag, ongeacht de taal van het document.
+
+## Wat bij u blijft
+
+* **Controle:** elk antwoord noemt zijn bron. Open die en lees de passage voordat u handelt. Staat iets niet in uw documenten, dan zegt de assistent "niet in de documenten".
+* **Beheer:** het profiel staat uit totdat uw beheerder het inschakelt. Uitschakelen verwijdert de assistenten; uw documenten blijven.
+* **Scheiding:** documenten en antwoorden zijn per organisatie gescheiden.
+* **Beslissing:** de assistent zoekt op en vergelijkt. Goedkeuren, betalen en beoordelen blijven bij uw specialisten. Hij geeft geen juridisch advies.
+
+## Niet getest met de demoset
+
+Het opstellen van een schadeclaimbrief en de vergelijking van order, pakbon en vrijgavecertificaat voor onderdelen zijn niet getest met de demoset. De assistent geeft geen juridisch advies, aanvaardt geen aansprakelijkheid en geeft geen onderdeel vrij.
+
+Hoe goed de assistent met uw documenten werkt, zoals lange contracten, handschrift, stempels of slechte kopieën, kan alleen een pilot met uw eigen documenten laten zien. Zie [Wat het wel en niet kan](../what-it-can-and-cannot-do.md).

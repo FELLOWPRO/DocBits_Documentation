@@ -4,6 +4,8 @@
 
 Le paramètre **Models & Labels** déverrouille la zone **AI Models** dans DocBits. Lorsqu'il est activé, un onglet supplémentaire **AI Models** apparaît sur la page de paramètres **Classify & Extract**, où vous pouvez gérer les modèles d'IA personnalisés utilisés pour reconnaître et extraire les données de vos documents.
 
+Un **modèle** désigne ici un modèle d'IA personnalisé que votre organisation utilise pour reconnaître et extraire des données de ses propres types de documents, en plus des modèles intégrés. Pour les autres paramètres d'extraction, voir [Classification et extraction](../classification-and-extraction/README.md) et [Modèle d'IA](../classification-and-extraction/ai-model.md).
+
 Ce paramètre est **désactivé par défaut**.
 
 ### Que fait ce paramètre ?
@@ -15,20 +17,16 @@ Ce paramètre est **désactivé par défaut**.
 Ce paramètre contrôle l'accès à la **gestion des modèles d'IA personnalisés**. Il est destiné aux organisations qui entraînent ou maintiennent leurs propres modèles d'extraction.
 {% endhint %}
 
-### Avantages
-
-* **Extraction personnalisée** : Gérez des modèles d'IA adaptés à vos propres types de documents.
-* **Meilleure reconnaissance au fil du temps** : Maintenez les modèles qui pilotent la détection des champs.
-* **Sans encombrement** : L'onglet AI Models n'apparaît que pour les organisations qui en ont besoin.
-
 ### Utilisation
 
 1. Allez dans **Paramètres**.
 2. Sélectionnez **Traitement des documents**.
-3. Sélectionnez **Module**.
+3. Sélectionnez **Module** et ouvrez **Document Integration**.
 4. Ouvrez la section **Type de document**.
 5. Repérez **Models & Labels** et activez le commutateur.
-6. L'onglet **AI Models** apparaît alors sur la page **Classify & Extract**, où vous pouvez gérer vos modèles personnalisés.
+6. L'onglet **AI Models** apparaît alors sur la page **Classify & Extract** (**Paramètres → Traitement des documents → Classify & Extract**), où vous pouvez gérer vos modèles personnalisés.
+
+Seuls les administrateurs peuvent modifier les paramètres des modules.
 
 ### Quand utiliser cette fonction
 

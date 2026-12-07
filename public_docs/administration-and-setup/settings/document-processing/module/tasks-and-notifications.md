@@ -93,7 +93,7 @@ Avec **Comportement par défaut**, les tâches ouvertes restent ouvertes lorsqu'
 ### Utilisation
 
 1. Allez dans **Paramètres**.
-2. Sélectionnez **Traitement des documents**.
+2. Sélectionnez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale).
 3. Sélectionnez **Module**.
 4. Ouvrez la section **Type de document**.
 5. Activez **Tâches et notifications**.

@@ -32,3 +32,7 @@ Les boutons à la fin du rapport :
 Cliquez sur **Cancel** pour laisser le document tel quel.
 
 > Seuls les utilisateurs autorisés à modifier les documents voient **Reject document**. Le bouton est masqué lorsque le document est déjà rejeté ou terminé.
+
+## Rejeter depuis l'écran d'erreur
+
+L'[écran d'erreur](validation-error-screen.md) propose la même action sous le nom **Reject** dans son bloc **Next step**. Le dialogue indique le fichier, le vendeur et le numéro de facture, et vous informe que le document reçoit le statut **Rejected** avec une note dans son historique et que le fournisseur n'est pas informé. Il demande un motif et confirme avec **Reject now**. Si quelque chose échoue, le message apparaît dans le dialogue et vous pouvez réessayer. Le bloc propose aussi **Download invoice XML** (le fichier tel qu'il a été reçu, par exemple pour le renvoyer au fournisseur) et **Print report**.

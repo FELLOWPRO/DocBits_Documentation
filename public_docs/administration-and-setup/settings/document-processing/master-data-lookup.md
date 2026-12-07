@@ -1,17 +1,6 @@
 # Recherche de données de référence
 
-## Tutoriel vidéo : données de base et listes de valeurs
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/fr.mp4" %}
-Sources de données de base, listes de valeurs et paramètres des données de base dans DocBits
-{% endembed %}
-
-La vidéo présente les sources de données de base, les listes de valeurs et les paramètres des données de base d'un type de document.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-La **Recherche de données de référence** (barre latérale : **Lookup Master Data**) vous permet de consulter et de gérer les données de référence que DocBits utilise pour valider les données extraites des documents par rapport à votre système ERP. Elle est essentielle pour un PO matching précis, la validation des fournisseurs et la saisie automatique des champs. Ouvrez-la depuis **Paramètres → Traitement des documents → Lookup Master Data**.
+La **Recherche de données de référence** (entrée de la barre latérale : **Lookup Master Data**) vous permet de consulter et de gérer les données de référence que DocBits utilise pour valider les données extraites des documents par rapport à votre système ERP. Elle est essentielle pour un PO matching précis, la validation des fournisseurs et la saisie automatique des champs. Ouvrez-la depuis **Paramètres → Traitement des documents → Lookup Master Data** (groupe **Traitement des documents** de la barre latérale).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-fr.png" alt="Consultation des données de base : sources et tableau fournisseur. Les valeurs et identifiants de l’organisation sont masqués."><figcaption><p>Consultation des données de base : sources et tableau fournisseur. Les valeurs et identifiants de l’organisation sont masqués.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Cliquez sur **Settings** (icône en forme d'engrenage) en bas à gauche du panne
 
 **Delete Purchase Order After** : choisissez quand les bons de commande clôturés doivent être supprimés. Après la période sélectionnée, les enregistrements sont supprimés automatiquement.
 
+{% hint style="warning" %}
+Les bons de commande supprimés ne sont plus disponibles pour le PO matching. Choisissez une période plus longue que celle pendant laquelle des factures pour ces commandes peuvent encore arriver.
+{% endhint %}
+
 {% hint style="info" %}
 Pour savoir comment charger des données de référence dans DocBits, consultez [Importer des données de référence](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Tutoriels vidéo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/fr.mp4" %}
+Sources de données de base, listes de valeurs et paramètres des données de base dans DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

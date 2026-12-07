@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-fr.png" alt="Paramètres du calcul de la date d'échéance"><figcaption><p>Paramètres du calcul de la date d'échéance</p></figcaption></figure>
 
-La page **Calcul de la date d'échéance** (**Traitement des documents → Calcul de la date d'échéance**) contrôle la manière dont DocBits calcule les dates d'échéance des factures, les dates d'échéance d'escompte (Skonto) et les conditions de paiement à partir des codes de conditions de paiement trouvés sur les factures.
+La page **Calcul de la date d'échéance** (**Paramètres → Traitement des documents → Calcul de la date d'échéance**) contrôle la manière dont DocBits calcule les dates d'échéance des factures, les dates d'échéance d'escompte (Skonto) et les conditions de paiement à partir des codes de conditions de paiement trouvés sur les factures. Par exemple, le code `N30` signifie net 30 jours ; le paramètre de week-end ci-dessous détermine alors ce qui se passe si la date obtenue tombe un samedi ou un dimanche. La date d'échéance d'escompte suit la même logique à partir des conditions d'escompte (un escompte, ou *Skonto*, est une réduction de prix pour paiement anticipé).
 
 La carte **Invoice Due Date Calculation** regroupe les paramètres généraux. Utilisez **Enregistrer** dans son en-tête pour enregistrer vos modifications. Plus bas se trouvent les tableaux des conditions d’escompte et de paiement ainsi qu’une référence des formats pris en charge.
 
@@ -26,19 +26,17 @@ Choisissez la **Gestion des week-ends** pour contrôler comment une date d’éc
 
 ### Code d'affectation comptable (AP)
 
-Associez les conditions de paiement du fournisseur à des codes d'affectation comptable pour l'acheminement automatisé des factures en sélectionnant le **champ du code d'affectation comptable**.
+Sélectionnez le **champ du code d'affectation comptable** pour renseigner le code d'affectation comptable (AP) de la facture à partir des conditions de paiement du fournisseur. Le code peut ensuite servir à acheminer automatiquement les factures, par exemple vers différents approbateurs ou groupes de comptabilité fournisseurs, selon les conditions de paiement.
 
 ## Remplacements des conditions d'escompte
 
-<figure><img src="../../../.gitbook/assets/core6846-discount-term-overwrites-fr.png" alt="Remplacements des conditions d'escompte"><figcaption><p>Remplacements des conditions d'escompte</p></figcaption></figure>
-
-Utilisez les **Remplacements des conditions d’escompte** pour associer un préfixe précis à un pourcentage d’escompte et à un nombre de jours. Cliquez sur **Ajouter une association** pour ajouter une ligne avec **Préfixe**, **Pourcentage** et **Jours**. Pour modifier ou supprimer une association existante, utilisez le menu (⋮) en fin de ligne.
+Utilisez les **Remplacements des conditions d’escompte** pour définir votre propre signification d'un code d'escompte. Un **préfixe** est le début du code tel qu'il apparaît sur la facture. L'association attribue à ce préfixe un pourcentage d'escompte et un nombre de jours, à la place de la lecture standard du code (voir Formats pris en charge). Cliquez sur **Ajouter une association** pour ajouter une ligne avec **Préfixe**, **Pourcentage** et **Jours**. Pour modifier ou supprimer une association existante, ouvrez le menu (⋮) en fin de ligne et choisissez **Modifier** ou **Supprimer**.
 
 ## Remplacements des conditions de paiement
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-fr.png" alt="Remplacements des conditions de paiement"><figcaption><p>Remplacements des conditions de paiement</p></figcaption></figure>
 
-Utilisez les **Remplacements des conditions de paiement** pour associer un code de conditions de paiement à un type de délai, à un nombre de jours et à une description. Cliquez sur **Ajouter une association** pour ajouter une ligne, puis utilisez le menu (⋮) en fin de ligne pour modifier ou supprimer une association.
+Utilisez les **Remplacements des conditions de paiement** pour définir votre propre signification d'un code de conditions de paiement, par exemple un code propre à un fournisseur. Une ligne attribue au code un type de délai, un nombre de jours et une description. Cliquez sur **Ajouter une association** pour ajouter une ligne avec **Code**, **Type de délai**, **Jours** et **Description**, puis utilisez le menu (⋮) en fin de ligne pour modifier ou supprimer une association.
 
 ## Formats pris en charge
 

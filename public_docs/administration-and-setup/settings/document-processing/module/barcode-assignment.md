@@ -6,9 +6,19 @@ Le paramètre **Affectation par code-barres** (Barcode Assignment) ajoute un out
 
 Ce paramètre est **désactivé par défaut**.
 
+### Comment l'activer
+
+1. Allez dans **Paramètres**.
+2. Sélectionnez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale).
+3. Sélectionnez **Module**.
+4. Ouvrez la section **Type de document**.
+5. Repérez **Affectation par code-barres** et activez le commutateur.
+
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Commutateur Affectation par code-barres"><figcaption><p>Le commutateur Affectation par code-barres dans Paramètres → Traitement des documents → Module.</p></figcaption></figure>
+
 ### Ce que vous obtenez en l'activant
 
-Une fois le paramètre activé, un nouveau **bouton code-barres** (une icône QR code) apparaît dans la barre d'outils sur le côté droit de l'**écran de validation** (`/field_validation_v1/…`). Ce bouton est le point d'entrée de toute la fonction — sans le paramètre, l'icône reste masquée.
+Une fois le paramètre activé, un nouveau **bouton code-barres** (une icône QR code) apparaît dans la barre d'outils sur le côté droit de l'**écran de validation**. Ce bouton est le point d'entrée de toute la fonction — sans le paramètre, l'icône reste masquée.
 
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_validation_icon.png" alt="L'icône code-barres (QR code) dans la barre d'outils de validation"><figcaption><p>Lorsque le paramètre est activé, l'icône code-barres apparaît dans la barre d'outils de validation.</p></figcaption></figure>
 
@@ -23,7 +33,7 @@ DocBits détecte les codes-barres pendant le traitement du document et propose l
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Facture de démonstration comportant plusieurs types de codes-barres"><figcaption><p>Exemple de facture de démonstration DocBits comportant trois types de codes-barres (QR code → numéro de commande, Code 128 → numéro de facture, EAN-13 → GLN de fournisseur), chacun encodant une valeur que vous pouvez affecter à un champ.</p></figcaption></figure>
 
 {% hint style="info" %}
-Les types de codes-barres détectés sont déterminés par le paramètre **Bar-Code / QR Code Extraction** (`Barcode Extraction Types`). Si la boîte de dialogue affiche *« no barcodes extracted found »*, vérifiez que l'extraction des codes-barres est activée et que les types attendus (p. ex. `QRCODE`, `CODE128`, `EAN13`) sont sélectionnés. Voir [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
+Les types de codes-barres détectés sont déterminés par le paramètre **Bar-Code / QR Code Extraction** . Si la boîte de dialogue affiche *« no barcodes extracted found »*, vérifiez que l'extraction des codes-barres est activée et que les types attendus (par exemple QR code, Code 128, EAN-13) sont sélectionnés. Voir [Bar-Code / QR Code Extraction](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Utiliser la boîte de dialogue d'Affectation par code-barres
@@ -41,16 +51,6 @@ Les types de codes-barres détectés sont déterminés par le paramètre **Bar-C
 5. Dès que vous sélectionnez un champ, celui-ci est renseigné avec la valeur du code-barres.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_field_mapped-fr.png" alt="Association non enregistrée au champ de commande."><figcaption><p>Association non enregistrée au champ de commande.</p></figcaption></figure>
-
-### Comment l'activer
-
-1. Allez dans **Paramètres**.
-2. Sélectionnez **Traitement des documents**.
-3. Sélectionnez **Module**.
-4. Ouvrez la section **Type de document**.
-5. Repérez **Affectation par code-barres** et activez le commutateur.
-
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Commutateur Affectation par code-barres"><figcaption><p>Le commutateur Affectation par code-barres dans Paramètres → Traitement des documents → Module.</p></figcaption></figure>
 
 ### Avantages
 

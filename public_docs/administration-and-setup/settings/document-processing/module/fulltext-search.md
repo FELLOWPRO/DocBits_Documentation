@@ -107,18 +107,19 @@ La recherche IA et la recherche vectorielle ne sont pas interchangeables : la ve
 * L'infrastructure OpenSearch tourne en arrière-plan pour alimenter l'index.
 * Lors de la première activation, tous les documents existants sont réindexés. La durée dépend du volume de documents de l'organisation.
 * Seuls les administrateurs d'organisation peuvent activer ou désactiver les modules.
+* Le module plein texte et les permissions requises doivent être disponibles pour utiliser la recherche plein texte. Si un avis de module requis apparaît, demandez à votre administrateur de vérifier la disponibilité et l'accès.
 
 ## Activation du module
 
-1. Allez dans **Paramètres → Traitement de document → Module**.
-2. Dans le groupe **Tableaux de bord**, activez **Recherche de texte intégral**.
+1. Allez dans **Paramètres → Traitement des documents → Module** (groupe **Traitement des documents** de la barre latérale).
+2. Dans le groupe **Tableaux de bord**, activez **Recherche de texte intégral** (le module s'appelle Recherche plein texte dans ce guide).
 3. Confirmez la boîte de dialogue d'abonnement si elle s'affiche.
 4. Attendez la fin de la première réindexation avant d'utiliser les requêtes plein texte.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-fr.png" alt="Disponibilité du module de recherche en texte intégral."><figcaption><p>Disponibilité du module de recherche en texte intégral.</p></figcaption></figure>
 
 {% hint style="info" %}
-La tarification du module de recherche plein texte est gérée par votre interlocuteur commercial DocBits. La confirmation d'abonnement apparaît lors de la première activation du module.
+La tarification du module de recherche plein texte est gérée par votre interlocuteur commercial DocBits. La confirmation d'abonnement apparaît lors de la première activation du module. L'activation initiale du module réindexe tous les documents existants ; les résultats de recherche pour les documents plus anciens ne sont donc disponibles qu'à la fin de la réindexation.
 {% endhint %}
 
 ## Voir aussi
@@ -126,5 +127,3 @@ La tarification du module de recherche plein texte est gérée par votre interlo
 * [Paramètres de recherche plein texte](../../log-settings/fulltext-search-settings.md) — gestion de l'index et interrupteur de l'index vectoriel.
 * [Fonctions Fulltext & Vector Search](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — API de scripting pour `fulltext_search()` et `vector_search()`.
 * [Vue d'ensemble des modules](README.md) — liste complète des modules optionnels de DocBits.
-
-La recherche en texte intégral nécessite le module et les permissions correspondants. Si un avis de module requis apparaît, demandez à votre administrateur de vérifier la disponibilité et l’accès.

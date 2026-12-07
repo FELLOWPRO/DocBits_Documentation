@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ présente des exemples de mappage de documents financiers : factures, notes de débit et notes de crédit. Le gestionnaire de règles peut utiliser des règles et expressions `conflict_resolution` configurées pour déterminer les actions de traitement. Cette documentation ne prouve pas qu’un modèle prédéfini soit déployé dans votre environnement.
 
-Les mappages de champs, les types de transactions et les décisions du processus doivent être configurés pour l’intégration Infor M3/LN concernée. Ces exemples expliquent cette configuration ; ils ne garantissent ni des résultats exacts, ni une intégration sans adaptation, ni la conformité aux normes financières internationales.
+Les mappages de champs, les types de transactions et les décisions du processus doivent être configurés pour l’intégration Infor ERP / SAP concernée. Ces exemples expliquent cette configuration ; ils ne garantissent ni des résultats exacts, ni une intégration sans adaptation, ni la conformité aux normes financières internationales.
 
 ### Domaines de configuration
 
 * **Mappage :** Définir les champs source et cible pour chaque type de transaction et vérifier les données produites.
 * **Personnalisation :** Configurer les règles du processus métier et des approbations.
 * **Automatisation :** Automatiser uniquement les décisions explicitement couvertes par les règles et expressions actives.
-* **Intégration :** Vérifier le mappage d’export et les exigences du système Infor M3/LN cible.
+* **Intégration :** Vérifier le mappage d’export et les exigences du système Infor ERP / SAP cible.
 * **Conformité :** Examiner séparément les exigences comptables et fiscales ; la configuration seule ne garantit pas la conformité juridique.
 
 ## Cas illustratifs de résolution des conflits
 
-Le scénario suivant illustre un mappage configuré ; il ne constitue pas un modèle par défaut dont le déploiement aurait été vérifié. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d’export et des décisions d’approbation. Toute note de débit ou de crédit décrite ci-dessous est soumise à cette configuration ; cet exemple ne garantit ni son émission automatique ni la conformité juridique.
+Les cas suivants illustrent des mappages configurés ; ils ne constituent pas un modèle par défaut dont le déploiement aurait été vérifié. Les pages des cas individuels ne reprennent que la courte remarque et renvoient à cette page. Les cas qui approuvent un écart peuvent le mapper différemment, par exemple en conservant le prix de la PO et en comptabilisant la différence comme frais de ligne (cas 4, 5) ou en reprenant les valeurs approuvées de la facture (cas 8b, 9b) ; la variante applicable dépend de vos règles. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d’export et des décisions d’approbation. Toute note de débit ou de crédit décrite ci-dessous est soumise à cette configuration ; cet exemple ne garantit ni son émission automatique ni la conformité juridique.
 
 ### [Cas 1, 2, 3 : Quantité et prix unitaire dans la tolérance](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ Le scénario suivant illustre un mappage configuré ; il ne constitue pas un mod
 
 **Action illustrative:** Le mappage illustratif retient les frais d’en-tête du PO ou les frais approuvés. Toute note distincte dépend du traitement configuré.
 
-### [Lignes de taxe](tax-lines.md "mention")
+### [Lignes de taxe](tax-lines.md)
 
 **Scénario:** Les montants de taxe de la facture et du PO diffèrent.
 

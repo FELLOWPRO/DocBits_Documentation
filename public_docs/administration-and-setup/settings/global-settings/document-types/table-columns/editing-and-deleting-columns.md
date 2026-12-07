@@ -2,13 +2,13 @@
 
 Die Checkboxen steuern Pflichtwerte, Bearbeitbarkeit und Sichtbarkeit. Use AI wird gesondert über die unten erklärte dreistufige Auswahl konfiguriert.
 
-Alles außer dem Titel wird direkt in der Liste geändert; es gibt keinen Bearbeiten-Dialog.
+Flags und Use AI werden direkt in der Liste geändert. Der Titel wird direkt in der Zeile oder im Dialog *Update translation key* bearbeitet (siehe unten).
 
-**Wo:** Settings → Document Processing → Document Types → Table Columns
+**Wo:** Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Karte des Dokumenttyps → Link **Tabellen** (nur Administratoren)
 
 ## Ein Flag umschalten
 
-Aktivieren oder deaktivieren Sie das Kontrollkästchen in der Zeile. Die Änderung wird sofort gespeichert (*Successfully saved*).
+Aktivieren oder deaktivieren Sie das Kontrollkästchen in der Zeile. Die Änderung wird sofort gespeichert; es erscheint keine Bestätigungsmeldung.
 
 | Flag | An | Aus |
 |---|---|---|
@@ -23,7 +23,12 @@ Flags gelten für Dokumente, die **nach** der Änderung hochgeladen oder neu ges
 
 ## Den Titel umbenennen
 
-Klicken Sie in der Spalte *Actions* auf das Übersetzungs-Symbol (*Update translation key*), geben Sie die neue Bezeichnung ein und bestätigen Sie. Das Info-Symbol daneben zeigt, welche Bezeichnung aktuell gilt und woher sie stammt. Nur die Bezeichnung ändert sich; der technische *Column name* bleibt gleich, sodass Skripte, Export-Mappings und trainierte Regeln weiter funktionieren.
+Es gibt zwei Wege:
+
+* Klicken Sie in der Liste auf den Titel, ändern Sie den Text im Popup *Update title* und drücken Sie die Eingabetaste.
+* Klicken Sie in der Spalte *Actions* auf das Übersetzungs-Symbol, um den Dialog *Update translation key* zu öffnen. Er zeigt den *Column name* (schreibgeschützt), den *Title* und den *Translation Key* (schreibgeschützt, mit der Schaltfläche **Auto-Generate**) sowie die Schaltflächen **Back** und **Update**. Nach **Update** erscheint eine Bestätigungsmeldung.
+
+Das Info-Symbol daneben zeigt, welche Bezeichnung aktuell gilt und woher sie stammt. Nur die Bezeichnung ändert sich; der technische *Column name* bleibt gleich, sodass Skripte, Export-Mappings und trainierte Regeln weiter funktionieren.
 
 ## Typ oder Tabelle ändern
 
@@ -34,7 +39,7 @@ Nicht möglich. Blenden Sie die Spalte aus (oder löschen Sie sie, wenn es Ihre 
 Die Löschen-Aktion wird nur für Spalten angeboten, die Ihre Organisation angelegt hat. Standardspalten können nicht gelöscht werden; blenden Sie sie aus.
 
 1. Öffnen Sie das Drei-Punkte-Menü in der Spalte *Actions* und wählen Sie **Delete**. Bei Standardspalten fehlt dieser Eintrag.
-2. Bestätigen Sie.
+2. Die Spalte wird sofort gelöscht. Es gibt keinen Bestätigungsdialog, prüfen Sie die Zeile also, bevor Sie klicken.
 
 Was passiert:
 
@@ -45,7 +50,7 @@ Was passiert:
 
 ## Ein Löschen rückgängig machen
 
-Eine gelöschte Spalte kann nicht aus der Liste wiederhergestellt werden. Fügen Sie sie mit demselben Titel erneut hinzu: Der technische Name wird aus dem Titel abgeleitet, daher erhält eine Spalte mit demselben Titel denselben *Column name*, und bestehende Mappings passen wieder.
+Eine gelöschte Spalte kann nicht aus der Liste wiederhergestellt werden. Sie können sie mit demselben Titel erneut hinzufügen: Der technische Name wird aus dem Titel abgeleitet, daher erhält die neue Spalte denselben *Column name*. Prüfen Sie anschließend, ob Mappings und Skripte wie erwartet funktionieren.
 
 ## Use AI: Standard, Ja oder Nein
 
@@ -61,4 +66,4 @@ Zurück auf **Default** entfernt die ausdrückliche Ja-/Nein-Auswahl. Eine neu a
 
 **Required**, **Read Only** und **Hidden** haben andere Aufgaben: Vollständigkeitsprüfung, Bearbeitbarkeit und Sichtbarkeit. Keines dieser Merkmale ersetzt die KI-Auswahl. **No** löscht weder die Spalte noch vorhandene Werte und verhindert nicht, dass Regeln, Skripte oder andere Quellen Werte liefern. Lieferantentraining und zusätzliche KI-Tags können den Laufauftrag erweitern; lösen Sie Widersprüche dort ebenfalls auf. Ein rein regelbasiertes Ergebnis wird durch den Structured-Output-Schalter nicht automatisch ersetzt.
 
-[Structured Output für Tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Siehe auch [Structured Output für Tabellen](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

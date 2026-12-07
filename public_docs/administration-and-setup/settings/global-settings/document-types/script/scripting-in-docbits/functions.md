@@ -22,7 +22,7 @@ Python-Built-ins, String-Operationen, Mathematik, Regex, Datum/Uhrzeit und Daten
 
 ### [Funktionen für Volltext- und Vektorsuche](fulltext-search-functions.md)
 
-Dokumentarchive durchsuchen, ähnliche Dokumente finden und ERP-Stammdaten abfragen — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Verfügbar ab Version 11.48.0**, erfordert `OPENSEARCH_ENABLED` Lizenz.
+Dokumentarchive durchsuchen, ähnliche Dokumente finden und ERP-Stammdaten abfragen — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Erfordert, dass die Volltextsuche für Ihre Organisation aktiviert ist.
 
 ## Kurzreferenz
 

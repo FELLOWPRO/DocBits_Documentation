@@ -2,11 +2,15 @@
 
 ## Was macht dieses Skript?
 
-Validiert, dass die Summe aller Positionsbeträge in der Rechnungstabelle mit dem Nettobetrag des Dokuments übereinstimmt. Wenn eine Abweichung größer als 0,01 vorliegt, ersetzt die berechnete Summe den extrahierten Nettobetrag — um die Konsistenz zwischen Positionen und Kopffeldern sicherzustellen.
+Prüft, ob die Summe aller Positionsbeträge in der Rechnungstabelle mit dem Nettobetrag des Dokuments übereinstimmt. Ist die Differenz größer als 0,01, überschreibt das erste Skript unten den extrahierten Nettobetrag mit der berechneten Summe.
+
+{% hint style="warning" %}
+**Risiko:** Das Überschreiben des Nettobetrags verdeckt Extraktionsfehler, weil der Kopfwert dann immer mit den Zeilen übereinstimmt. Soll sich eine Person Differenzen ansehen, verwenden Sie stattdessen die Variation „Als ungültig markieren statt überschreiben“ weiter unten.
+{% endhint %}
 
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

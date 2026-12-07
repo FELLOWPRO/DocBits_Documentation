@@ -4,9 +4,14 @@
 
 Validiert die Lieferantennummer der Rechnung gegen die Stammdaten in der Lookup-Tabelle. Wenn der Lieferant gefunden wird, werden Name und Zahlungsbedingungen automatisch ausgefüllt. Wenn nicht gefunden, wird das Feld als ungültig markiert, damit der Benutzer es korrigieren kann.
 
+## Vor der Verwendung
+
+* In Ihrer Organisation muss eine Lookup-Tabelle namens `supplier` mit den Spalten `VENDOR_ID`, `NAME` und `PAYMENT_TERMS` existieren. Passen Sie Tabellen- und Spaltennamen im Skript an Ihre Stammdaten an.
+* Der Dokumenttyp benötigt die Felder `supplier_id`, `supplier_name` und `payment_terms`.
+
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 

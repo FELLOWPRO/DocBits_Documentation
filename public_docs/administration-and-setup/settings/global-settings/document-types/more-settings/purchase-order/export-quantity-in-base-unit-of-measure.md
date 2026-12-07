@@ -1,15 +1,15 @@
 # Exportmenge in Basismaßeinheit
 
-Der Schalter **Export quantity in base unit of measure** steht im Abschnitt **Purchase Order** der **More Settings** eines Dokumenttyps. Er ändert die Menge und den Stückpreis, die der Infor ERP / SAP-Export für zugeordnete Bestellzeilen schreibt.
+Der Schalter **Exportmenge in Basismaßeinheit** steht im Abschnitt **Bestellung** der **Weiteren Einstellungen** eines Dokumenttyps. Er ändert die Menge und den Stückpreis, die der Infor ERP / SAP-Export für zugeordnete Bestellzeilen schreibt.
 
-Sie öffnen ihn unter **Settings → Document Types**, wählen auf der Karte des Dokumenttyps das Zahnradsymbol (**More Settings**) und klappen **Purchase Order** auf.
+Sie öffnen ihn unter **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen auf der Karte des Dokumenttyps das Zahnradsymbol (**Weitere Einstellungen**) und klappen **Bestellung** auf.
 
 ## Was der Schalter bewirkt
 
-* **Off:** DocBits exportiert die Menge und den Stückpreis in der Einheit der Rechnung.
-* **On:** DocBits rechnet die Menge und den Stückpreis jeder zugeordneten Bestellzeile mit deren Umrechnungsfaktor in die Basismaßeinheit dieser Bestellzeile um und schreibt den Code der Basiseinheit statt des Codes der abgerechneten Einheit.
+* **Aus:** DocBits exportiert die Menge und den Stückpreis in der Einheit der Rechnung.
+* **Ein:** DocBits rechnet die Menge und den Stückpreis jeder zugeordneten Bestellzeile mit deren Umrechnungsfaktor in die Basismaßeinheit dieser Bestellzeile um und schreibt den Code der Basiseinheit statt des Codes der abgerechneten Einheit.
 
-Eine Zeile ohne Umrechnungsfaktor wird unverändert exportiert; ein fehlender Faktor blockiert den Export also nicht.
+Ist die Bestellzeile zum Beispiel in der Basiseinheit Stück mit dem Umrechnungsfaktor 12 für die Einheit *Karton* bestellt, wird eine Rechnungszeile mit 2 Kartons als 24 Stück exportiert, und der Stückpreis wird auf den Preis je Stück umgerechnet. Eine Zeile ohne Umrechnungsfaktor wird unverändert exportiert; ein fehlender Faktor blockiert den Export also nicht.
 
 {% hint style="info" %}
 Die Umrechnung gilt nur für den Infor ERP / SAP-Export. Andere Exportziele behalten die abgerechnete Einheit.
@@ -26,5 +26,3 @@ Einstellungen können Live-Dokumente betreffen. Prüfen Sie das Ergebnis mit ein
 * [Bestellung](README.md)
 * [Export nicht übereinstimmender PO-Zeilen](export-not-matched-po-lines.md)
 * [Alternativer Export](alternate-export.md)
-
-<!-- Documentation review 2026-11-27: switch label, help text and behaviour checked against DocBits_Web src/pages/Settings/Components/DocTypes/PO.vue on origin/sandbox-nova (DOP-53, commit feb262ab89, contained in the deployed NOVA build 11.24.8). -->

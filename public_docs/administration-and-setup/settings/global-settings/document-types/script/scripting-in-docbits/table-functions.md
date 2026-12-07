@@ -1,8 +1,12 @@
 # Tabellen-Funktionen
 
-Funktionen zum Lesen, Schreiben und Manipulieren von Tabellen und Tabellenzeilen.
+Verwenden Sie diese Funktionen, wenn ein Skript mit den Positionszeilen eines Dokuments arbeiten muss: eine Spalte lesen, eine Zeilensumme berechnen, eine Spalte hinzufügen oder Zeilen entfernen, die nicht exportiert werden sollen. Ein typischer Fall ist die Prüfung, ob die Summe aller Zeilensummen dem Nettobetrag entspricht.
 
-**Quelle:** `module/script/helper/document_table_script_functions.py`
+Skripte erstellen Sie unter **Einstellungen → Dokumenttypen** (Gruppe **Dokumentenverarbeitung**), indem Sie bei einem Dokumenttyp **Skripte** wählen; siehe [Skriptaktivierung und -verwaltung](../script-activation-and-management.md). Die unten verwendeten Variablen (`document_data`, `tables_dict`, `org_id`, `user`) werden automatisch bereitgestellt; siehe [Kontextvariablen](context-variables.md).
+
+{% hint style="warning" %}
+**Zeilen zählen:** `remove_rows_from_table()` zählt ab 0 (die erste Zeile hat den Index 0), während `remove_all_rows_except_one_from_table()` ab 1 zählt (die erste Zeile ist Zeile 1). Prüfen Sie die Zählung an einem Testdokument, bevor Sie sich auf ein Skript verlassen.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Anzahl der zu entfernenden Zeilen |
 | `start` | `int` | Startindex (0-basiert) |
 
-**Wirft:** `ValueError` wenn `start` oder `count` außerhalb des Bereichs liegt
+**Wirft:** `ValueError` wenn `start` oder `count` außerhalb des Bereichs liegt. Die Parameterreihenfolge ist zuerst `count`, dann `start`: `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` entfernt 2 Zeilen ab der ersten Zeile.
 
 **Beispiel — Kopfzeilen oder letzte Zeile entfernen:**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Nebeneffekte:**
 - Speichert Tabellen unter `last_deleted_table`
-- Entfernt `po_items`, `po_multi_matched`, `po_match_status`
+- Entfernt `po_items`, `po_multi_matched`, `po_match_status`, sodass ein früheres PO-Match-Ergebnis verloren geht
 
 **Beispiel:**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Stellt zuvor mit `delete_tables()` gelöschte Tabellen wieder her.
+Stellt zuvor mit `delete_tables()` gelöschte Tabellen wieder her. Sie hat keine weiteren Parameter und wirkt nur, wenn die Tabellen zuvor mit `delete_tables()` gelöscht wurden; das von `delete_tables()` entfernte PO-Match-Ergebnis ist nicht Teil der Sicherung.
 
 ```python
 restore_tables(document_data)

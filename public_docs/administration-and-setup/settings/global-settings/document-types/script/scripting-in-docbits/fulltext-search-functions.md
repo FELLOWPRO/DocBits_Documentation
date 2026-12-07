@@ -1,18 +1,18 @@
 # Funktionen für Volltext- und Vektorsuche
 
 {% hint style="info" %}
-**Verfügbar ab Version 11.48.0**
-
-Diese Funktionen erfordern, dass die Lizenz bzw. Einstellung **OPENSEARCH\_ENABLED** für Ihre Organisation aktiviert ist. Ohne Aktivierung lösen alle Funktionen einen `RuntimeError("Fulltext search license is missing")` aus.
+**Voraussetzung:** Diese Funktionen erfordern, dass die Volltextsuche für Ihre Organisation aktiviert ist (die Organisationseinstellung `OPENSEARCH_ENABLED`). Ohne Aktivierung löst jede Funktion `RuntimeError("Fulltext search license is missing")` aus. Fragen Sie Ihren DocBits-Ansprechpartner, wenn Sie nicht sicher sind, ob sie aktiviert ist.
 {% endhint %}
+
+Verwenden Sie diese Funktionen, wenn ein Skript über das aktuelle Dokument hinausschauen muss, zum Beispiel um eine frühere Rechnung mit derselben Nummer zu finden, ähnliche Dokumente zu finden oder einen Lieferanten gegen ERP-Stammdaten zu prüfen.
+
+Skripte erstellen Sie unter **Einstellungen → Dokumenttypen** (Gruppe **Dokumentenverarbeitung**), indem Sie bei einem Dokumenttyp **Skripte** wählen; siehe [Skriptaktivierung und -verwaltung](../script-activation-and-management.md).
 
 Funktionen zum Durchsuchen von Dokumentarchiven, zum Finden ähnlicher Dokumente und zum Abfragen von ERP-Stammdaten. Diese durchsuchen **alle Dokumente** der Organisation — im Gegensatz zu `get_document_content()`, das nur den Text des aktuellen Dokuments liest.
 
 {% hint style="success" %}
-**Sicherheit:** Die `org_id` wird von der Skript-Sandbox automatisch eingefügt. Sie müssen sie nie übergeben — Ihre Skripte arbeiten immer ausschließlich mit den Daten Ihrer eigenen Organisation.
+**Sicherheit:** Die Suchfunktionen auf dieser Seite haben keinen Parameter `org_id`. DocBits sucht immer ausschließlich in den Daten Ihrer eigenen Organisation.
 {% endhint %}
-
-**Quelle:** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -74,6 +74,10 @@ results = fulltext_search("REVERSE CHARGE",
 results = fulltext_search("Rechn", search_type="prefix",
                           date_range="last_90_days")
 ```
+
+{% hint style="warning" %}
+**Fehltreffer:** Die Suche betrachtet den vollständigen Text aller Dokumente. Ein Wert wie eine Rechnungsnummer kann auch in einem anderen Dokument vorkommen, zum Beispiel als Referenz. Prüfen Sie `vendor_name`, `doc_type` oder `total_amount` des Treffers, bevor Sie handeln, und markieren Sie ein Dokument nicht allein aufgrund eines schwachen Treffers als ungültig.
+{% endhint %}
 
 {% hint style="warning" %}
 **Leere Abfrage:** Die Übergabe eines leeren Strings gibt sofort `[]` zurück, ohne einen HTTP-Aufruf auszuführen.

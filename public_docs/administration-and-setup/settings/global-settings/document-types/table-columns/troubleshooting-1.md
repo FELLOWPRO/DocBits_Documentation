@@ -3,7 +3,7 @@
 ## Die neue Spalte erscheint nicht in der Validierungsmaske
 
 * Das Dokument wurde verarbeitet, bevor die Spalte hinzugefügt wurde. Änderungen gelten für Dokumente, die danach hochgeladen oder neu gestartet werden, daher **starten Sie das Dokument neu** (Dashboard → Dokumentmenü → Restart).
-* Die Spalte ist **Hidden**. Prüfen Sie das Flag in der Liste Table Columns.
+* Die Spalte ist **Hidden**. Prüfen Sie das Flag in der Liste *Table columns*.
 * Die Spalte wurde einer **anderen Tabelle** hinzugefügt als der angezeigten. Die Validierungsmaske zeigt die Tabellen des Dokumenttyps; vergleichen Sie die Spalte *Table name*.
 * Das Dokument gehört nicht zu dem Dokumenttyp, den Sie konfiguriert haben.
 
@@ -14,7 +14,9 @@
 
 ## „Column name already exists“
 
-Eine Spalte mit demselben technischen Namen ist bereits in der Tabelle vorhanden. Steht sie nicht in der Liste, handelt es sich um eine ausgeblendete Standardspalte: Die Meldung lautet *Please activate it in Table Column settings*. Entfernen Sie das Flag *Hidden* bei dieser Spalte, statt eine neue anzulegen.
+Eine Spalte mit demselben technischen Namen ist bereits in der Tabelle vorhanden. Es kann eine ausgeblendete Standardspalte sein, die Sie in der Validierungsmaske nicht sehen, die aber weiterhin in der Liste *Table columns* steht. Entfernen Sie das Flag *Hidden* bei dieser Spalte, statt eine neue anzulegen.
+
+Die längere Meldung *Column name already exists – Please activate it in Table Column settings* erscheint immer, wenn das Anlegen einer Spalte fehlschlägt, auch aus anderen Gründen. Existiert keine Spalte mit diesem Namen, prüfen Sie Titel und Typ und versuchen Sie es erneut.
 
 ## Die Freigabe ist durch eine erforderliche Spalte blockiert
 

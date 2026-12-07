@@ -8,13 +8,15 @@ Die wichtigsten Skript-Funktionen in DocBits
 
 Das Video zeigt im Skript-Editor, wie Sie ein Feld lesen (`get_field_value`), einen Wert setzen (`set_field_value`), ein Fälligkeitsdatum berechnen (`set_date_value`), ein Feld als ungültig markieren (`set_field_as_invalid`) und ein Feld zum Pflichtfeld machen (`set_is_required`).
 
-## Leitfaden zur Skripterstellung in DocBits
+## DocBits-Scripting-Leitfaden
 
-Willkommen im Docbits Scripting Guide! Hier lernen Sie, wie Sie Skripte verwenden, um die Dokumentenverarbeitung in Docbits zu automatisieren und zu verbessern. Skripte ermöglichen die benutzerdefinierte Feldmanipulation, Datenumwandlung und Logikimplementierung über verschiedene Dokumenttypen hinweg.
+Willkommen im DocBits-Scripting-Leitfaden! Hier lernen Sie, wie Sie Skripte verwenden, um die Dokumentenverarbeitung in DocBits zu automatisieren und zu verbessern. Skripte ermöglichen die benutzerdefinierte Feldmanipulation, Datenumwandlung und Logikimplementierung über verschiedene Dokumenttypen hinweg.
 
 ### Erste Schritte
 
-Skripte in Docbits werden in Python geschrieben. Sie interagieren mit Dokumentfeldern und Metadaten, um eine Vielzahl von Operationen durchzuführen, von einfacher Datenformatierung bis hin zu komplexer Logik.
+Skripte in DocBits werden in Python geschrieben. Sie interagieren mit Dokumentfeldern und Metadaten, um eine Vielzahl von Operationen durchzuführen, von einfacher Datenformatierung bis hin zu komplexer Logik. Ein Skript läuft an dem Punkt der Verarbeitung, den seine Option **Auslöser Ein** festlegt (zum Beispiel **After Extraction** oder **Before Validation**); die vollständige Liste steht unter [Skripte](../README.md), den Editor beschreibt [Erstellen und Bearbeiten von Skripten](../creating-and-editing-scripts.md).
+
+Die Variablen, die jedes Skript erhält, etwa `document_data`, sind unter [Kontextvariablen](context-variables.md) aufgeführt. Die Funktionen sind unter [Funktionen](functions.md) gruppiert.
 
 #### Wichtige Funktionen
 
@@ -49,3 +51,5 @@ if currency_value:
         currency_value = currency_map[currency_value]
     set_field_value(document_data, "currency", currency_value)
 ```
+
+Weitere Beispiele für Lookups, PO-Matching, Aufgaben, Fälligkeitsdaten, Steuercodes und Duplikaterkennung finden Sie in den [Beispielskripten](sample-scripts/README.md). Testen Sie jedes Skript, bevor Sie es einschalten, siehe [Testen von Skripten](../testing-scripts.md).

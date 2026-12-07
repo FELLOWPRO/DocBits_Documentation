@@ -1,10 +1,10 @@
 # Regeln für die Übereinstimmung von Bestellungen
 
-## Video: PO-Abgleichsregeln und Toleranzen einrichten
+## PO-Abgleichsregeln und Toleranzen konfigurieren
 
-Der Administrator zeigt, wie er eine veröffentlichte Regelversion als Entwurf kopiert, die Vergleiche prüft, eine Änderung speichert und den gespeicherten Entwurf erneut lädt. Der Rundgang erklärt **Single Match**, **Multi Match** und **Match on Total**, Prioritäten innerhalb der Verarbeitungsstufen, automatische und manuelle Anwendung, Spaltenvergleiche, Aktivierungsbedingungen, Einheiten und Verpackungseinheiten.
+Die PO-Abgleichsregeln bestimmen, wie Rechnungszeilen mit Bestellzeilen gepaart werden und wie weit Werte abweichen dürfen, bevor eine Zeile als Abweichung gilt. Gut abgestimmte Regeln erhöhen den Anteil der Dokumente, die automatisch abgeglichen werden; zu lockere Regeln können falsche Zeilen paaren. Änderungen werden an einem Entwurf vorgenommen und wirken erst, wenn Sie die neue Version aktivieren. So können Sie sie vorbereiten und prüfen, ohne laufende Dokumente zu beeinflussen.
 
-Im zweiten Teil richtet er beim Dokumenttyp eine **Einzelpreistoleranz von fünf Prozent** ein und erklärt Prozentwerte, feste Beträge, artikelbezogene Vorgaben sowie getrennte Toleranzen für Fracht, Zusatzkosten und Steuern. Die Veröffentlichung und Aktivierung einer Regelversion erfolgen erst nach fachlichen Tests.
+Das Video führt durch die Regelseite und eine Toleranzberechnung. Die darin gezeigte Fünf-Prozent-Berechnung ist nur ein Beispiel.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/de.mp4" %}
 
@@ -19,7 +19,7 @@ Die PO-Abgleichsregeln bestimmen, welche Rechnungs- und Bestellpositionen zusamm
 Diese Konfigurationsseite dient dazu, die Regeln zu definieren und zu verwalten, die bestimmen, _wie_ PO-Positionen mit dem entsprechenden eingehenden Dokument (Rechnung, Auftragsbestätigung) abgeglichen werden.
 
 {% hint style="info" %}
-**Voraussetzung:** Die Matching-Regeln werden nur verwendet, wenn **PO-Match serverseitig** für den Dokumenttyp aktiviert ist (Settings → Document Types → More Settings → Bestellung). Ist der Schalter deaktiviert, führt DocBits den Abgleich mit seinem eingebauten Matcher durch (Menge, Stückpreis, Artikelnummer, Bestellnummer) und ignoriert das Regelwerk.
+**Voraussetzung:** Die Matching-Regeln werden nur verwendet, wenn **PO-Match serverseitig** für den Dokumenttyp aktiviert ist (Einstellungen → Dokumentenverarbeitung → Dokumenttypen → Weitere Einstellungen → Bestellung). Ist der Schalter deaktiviert, führt DocBits den Abgleich mit seinem eingebauten Matcher durch (Menge, Stückpreis, Artikelnummer, Bestellnummer) und ignoriert das Regelwerk.
 {% endhint %}
 
 ***
@@ -42,7 +42,7 @@ Die Seite hat oben drei Schaltflächen:
 * **Regeln speichern** speichert Ihre Änderungen im Entwurf, den Sie bearbeiten.
 * **Versionierung konfigurieren** öffnet den Versionsverlauf. Siehe Abschnitt "Versionen und Entwürfe".
 
-Unter den Schaltflächen erscheint ein Hinweis **Read Only**, wenn Sie eine veröffentlichte Version ansehen: *Dies ist eine veröffentlichte Version und kann nicht bearbeitet werden. Um Änderungen vorzunehmen, kopieren Sie die Datei als Entwurf.* Darunter folgen die Karte **Globale Einstellungen (Basisregeln)** und die **Regelliste**. Wählen Sie eine Regel in der Liste aus, um sie im Bereich **Regelkonfiguration** unter der Liste zu konfigurieren.
+Unter den Schaltflächen erscheint ein Hinweis **Read Only**, wenn Sie eine veröffentlichte Version ansehen: *Dies ist eine veröffentlichte Version und kann nicht bearbeitet werden. Um Änderungen vorzunehmen, kopieren Sie die Datei als Entwurf.* Darunter folgen die Karte **Globale Einstellungen (Basisregeln)** und die **Regelliste**. Wählen Sie eine Regel in der Liste aus, um sie im Bereich **Regelkonfiguration** unter der Liste zu konfigurieren. Jede Regelzeile hat einen Schalter **Aktiv** und ein Zeilenmenü mit **Duplizieren** und **Löschen**. Die Schließen-Schaltflächen über den Seitenpanels (**Bilder ausblenden**, **Vergleichsbilder ausblenden**) blenden die Beispieldokumentbilder neben der Regelkonfiguration aus, damit die Konfiguration die volle Breite erhält.
 
 ***
 
@@ -57,9 +57,9 @@ Diese Einstellungen legen den Rahmen fest, der für alle Matching-Regeln gilt:
   * **Gültige Werte:** Menge oder andere verfügbare Mengenfelder im System, abhängig von der Datenstruktur (z. B. ein alternatives normalisiertes Mengenfeld).
   * **Abhängigkeit:** Bestimmt die Grundlage für alle Matching-Regeln, die Menge in ihren Vergleichskriterien einschließen.
 * **Einstellung:** Standardtoleranz
-  * Die Anzeige, zum Beispiel `0.005`, ist keine Eingabe für fünf Prozent Einzelpreisabweichung. Richten Sie fachliche Mengen- und Einzelpreisgrenzen in den [PO-Toleranzeinstellungen des Dokumenttyps](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md) ein. Dort besitzt jeder Wert eine eigene Auswahl für Prozent oder einen festen Wert.
-  * Im numerischen Spaltenvergleich der Regel muss **Toleranz zulassen** aktiviert sein. Artikelbezogene Vorgaben können die allgemeinen Werte übersteuern; prüfen Sie das konkrete Ergebnis mit Testbelegen.
-
+  * **Zweck:** Legt fest, wie weit ein numerischer Wert auf dem Dokument vom Wert der Bestellung abweichen darf und trotzdem als Übereinstimmung gilt. Sie gleicht Rundungsunterschiede aus. Sie gilt für **jede numerische Spalte** mit aktivierter Option „Toleranz zulassen“, also für Menge ebenso wie für den Stückpreis.
+  * **Gültiger Wert:** Eine Dezimalzahl. Ob sie als **absoluter Wert** (0,005 = eine Abweichung von bis zu 0,005 in der verglichenen Menge oder dem verglichenen Preis) oder als **Prozentwert** (0,5 = 0,5 % des verglichenen Werts) gelesen wird, legt der **Toleranztyp** des Regelwerks fest (absoluter Wert oder Prozent; neue Regelwerke verwenden den absoluten Wert). Artikelbezogene Toleranzen (siehe [Toleranzeinstellungen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) übersteuern die Standardtoleranz für den jeweiligen Artikel.
+  * **Abhängigkeit:** Gilt für Regeln, die numerische Felder für den Abgleich verwenden und bei denen die Option „Toleranz zulassen“ aktiviert ist.
 ***
 
 ## Regelliste
@@ -86,7 +86,7 @@ Dieser detaillierte Konfigurationsbereich definiert die spezifische Logik und Kr
 
 #### Basisparameter
 
-* **Regeltyp:** Gibt die Matching-Kardinalität an.
+* **Regeltyp:** Gibt an, wie viele Zeilen miteinander abgeglichen werden: eins zu eins, mehrere zu eins oder die gesamte Summe.
 
 | Regeltyp           | Was sie bewirkt                                                                                                                                                                                                                  | Typische Verwendung                                                                    |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
@@ -128,9 +128,10 @@ Dies ist die Kern-Definition der Logik der Regel, die angibt, welche Felder zwis
 1. Definition der zu vergleichenden Spalten:
    * **PO-Spalten:** Das Feld, das aus den Bestelldaten entnommen wird (z. B. Zeilennummer).
    * **Extrahierte Tabellenspalten:** Das entsprechende Feld, das aus dem eingehenden Dokument (Rechnung/Auftragsbestätigung) extrahiert oder geparst wurde (z. B. `POSITION`).
-2. **Vergleichstyp:** Definiert die Art der erforderlichen Übereinstimmung (z. B. Tt für Text-/Stringvergleich, der eine genaue Zeichen-für-Zeichen-Übereinstimmung erfordert; # für numerischen Vergleich).
+2. **Vergleichstyp:** Definiert die Art der erforderlichen Übereinstimmung (ein Textvergleich erfordert eine genaue Zeichen-für-Zeichen-Übereinstimmung; ein numerischer Vergleich vergleicht Zahlen und kann eine Toleranz nutzen).
 3. **Toleranz zulassen:** Erlaubt beim jeweiligen numerischen Vergleich die zutreffenden [Mengen- und Einzelpreistoleranzen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md). Ohne diese Option wird die fachliche Toleranz für diese Vergleichsspalte nicht angewendet. Prüfen Sie auch mögliche artikelbezogene Vorgaben.
-4. **Bei manueller Übereinstimmung ignorieren:** Wenn aktiviert, wird dieses Kriterium bei manueller Intervention gelockert. Dies ist nützlich für Felder wie Beschreibungen oder interne Referenzen, die leicht variieren können, sodass der Benutzer kleinere, nicht kritische Abweichungen übergehen kann.
+4. **Abweichung zulassen:** Ein Schalter je Spaltenzeile mit einem Informationssymbol, das ihn im Produkt erklärt. Er lockert den Vergleich für diese Spalte. Er lässt sich nicht für Artikelkennungsspalten und nicht für die Aggregat-Abgleichsstrategien (**Aggregat** und **Aggregat innerhalb der Toleranz**) einschalten, weil diese festlegen, welche Zeilen zusammengehören.
+5. **Bei manueller Übereinstimmung ignorieren:** Wenn aktiviert, wird dieses Kriterium bei manueller Intervention gelockert. Dies ist nützlich für Felder wie Beschreibungen oder interne Referenzen, die leicht variieren können, sodass der Benutzer kleinere, nicht kritische Abweichungen übergehen kann.
 
 **Welche Spalten können verglichen werden**
 
@@ -178,7 +179,7 @@ DocBits durchläuft fünf Stufen von oben nach unten. Jede Stufe hat bis zu drei
 | 4. Abweichungsabgleich | Wendet die Regeln des Einzelabgleichs erneut an, wobei der Stückpreis ignoriert wird. |
 | 5. Rückfall-Logik | Ordnet die letzte Bestellposition der letzten Tabellenposition zu, wenn auf jeder Seite genau eine Position übrig ist. |
 
-Unter dem Diagramm listet das Panel die Regeln jeder Stufe nach Priorität auf, mit den Spalten, die jede Regel vergleicht. Ein Hinweis oben zeigt, woher die Toleranzen stammen: aus dem Regelwerk oder, wenn `CUSTOM_RANGE_FOR_PO_TOLERANCE` aktiviert ist, aus den [Dokumenttyp-Einstellungen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Unter dem Diagramm listet das Panel die Regeln jeder Stufe nach Priorität auf, mit den Spalten, die jede Regel vergleicht. Ein Hinweis oben zeigt, woher die Toleranzen stammen: aus dem Regelwerk oder, wenn das Dokumenttyp-Attribut `CUSTOM_RANGE_FOR_PO_TOLERANCE` aktiviert ist (eine Administratoreinstellung, durch die die Toleranzen für Stückpreis und Menge aus dem Dokumenttyp stammen), aus den [Dokumenttyp-Einstellungen](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-de.png" alt="Die Liste der Regeln nach Priorität je Stufe mit den verglichenen Spalten, der Toleranz und den Regeloptionen"><figcaption><p>Unter dem Diagramm: die Regeln jeder Stufe mit den Spalten, die sie vergleichen, der Toleranz und den Optionen Automatische Übereinstimmung, Manuelle Übereinstimmung und Rückfall.</p></figcaption></figure>
 
@@ -242,4 +243,4 @@ Die Matching-Regeln sind versioniert. Sie können nur einen **Entwurf** bearbeit
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-de.png" alt="Der Versionsverlauf mit Entwurf, genehmigten und aktiven Versionen"><figcaption><p>Der Versionsverlauf mit allen Versionen des Regelwerks.</p></figcaption></figure>
 
-Jede Version zeigt ihre Nummer, Datum und Uhrzeit sowie ihren Status, zum Beispiel **Entwurf** oder **Genehmigt**. Das Menü einer Version bietet die Aktionen dafür. Um das Standardregelwerk zu ändern, klonen Sie es zuerst: Öffnen Sie **Versionierung konfigurieren** und wählen Sie **Als Entwurf klonen** aus den Kartenoptionen der Version. Bearbeiten Sie den Entwurf, klicken Sie bei jeder geänderten Regel auf **Anwenden** und dann auf **Regeln speichern**. Die geänderten Regeln werden wirksam, sobald die Version aktiviert wird.
+Jede Version zeigt ihre Nummer, Datum und Uhrzeit sowie ihren Status, zum Beispiel **Entwurf** oder **Genehmigt**. Das Menü einer Version bietet **Genehmigen**, **Aktivieren** oder **Deaktivieren**, **Als Entwurf klonen**, **Auf Standard zurücksetzen** und, wo erlaubt, **Löschen**. Um das Standardregelwerk zu ändern, klonen Sie es zuerst: Öffnen Sie **Versionierung konfigurieren** und wählen Sie **Als Entwurf klonen** aus den Kartenoptionen der Version. Bearbeiten Sie den Entwurf, klicken Sie bei jeder geänderten Regel auf **Anwenden** und dann auf **Regeln speichern**. Die geänderten Regeln werden wirksam, sobald die Version aktiviert wird.

@@ -1,8 +1,8 @@
 # Hilfsfunktionen
 
-Eingebaute Funktionen für Stringverarbeitung, Mathematik, Datumsoperationen, Regex und Datentypen.
+Verwenden Sie diese Funktionen, um Werte zu bereinigen, Namen zu vergleichen, mit einem regulären Ausdruck Werte aus dem Dokumenttext zu ziehen und mit Daten zu arbeiten. Die meisten verhalten sich wie die gleichnamige Python-Funktion; Grundkenntnisse in Python sind hilfreich. Zum allgemeinen Verhalten von Python siehe die Python-Dokumentation.
 
-**Quelle:** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Skripte erstellen Sie unter **Einstellungen → Dokumenttypen** (Gruppe **Dokumentenverarbeitung**), indem Sie bei einem Dokumenttyp **Skripte** wählen; siehe [Skriptaktivierung und -verwaltung](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Häufig bei deutschen Kunden:** Liefertermine werden oft als "KW 12" angegeben. Muster:
+**Kalenderwochen:** Liefertermine werden oft als Kalenderwoche angegeben, zum Beispiel „KW 12“ in deutschen Dokumenten. Muster:
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Debug-Ausgabe (nur zum Testen)
 ```
 
 {% hint style="warning" %}
-`print()` ist nur zu Debug-Zwecken verfügbar. Die Ausgabe geht in das Server-Log, nicht zum Benutzer.
+`print()` ist nur zu Debug-Zwecken verfügbar. Die Ausgabe geht in das Server-Log, nicht zum Benutzer, Administratoren sehen sie also nicht. Um ein Zwischenergebnis sichtbar zu machen, zeigen Sie es mit `set_field_as_invalid()` oder `set_field_as_valid()` als Validierungsmeldung an und entfernen Sie die Meldung nach dem Test.
 {% endhint %}

@@ -26,7 +26,7 @@ Administratoren sehen die Aktion immer. Die Einstellung schaltet die Funktion ni
 
 ## Verwenden Sie den Nettobetrag der Zeilen für den angezeigten Gesamtbetrag.
 
-Der Bildschirm für den PO-Abgleich kann die **Abgestimmte Summe** aus dem **Nettobetrag** der abgeglichenen Rechnungspositionen berechnen, statt sie zu errechnen. Diese Einstellung steuert, wer diese Berechnung einschalten kann:
+Der Bildschirm für den PO-Abgleich kann die **Abgestimmte Summe** aus dem **Nettobetrag** der abgeglichenen Rechnungspositionen berechnen, statt aus den PO-Abgleichsdatensätzen. Diese Einstellung steuert, wer diese Berechnung einschalten kann:
 
 | Wert | Wer den Schalter sieht |
 | ---- | ---------------------- |

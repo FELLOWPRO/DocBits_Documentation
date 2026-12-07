@@ -6,7 +6,7 @@ Die Positionsprüfungen (*Menge × Einzelpreis = Zeilensumme*) und der Bestellab
 
 ## Ausblenden statt löschen
 
-Standardspalten, die Sie nicht benötigen, werden ausgeblendet und nicht gelöscht; sie lassen sich ohnehin nicht löschen. Auch bei eigenen Spalten ist Ausblenden die sicherere Wahl, solange Sie nicht sicher wissen, ob ein Skript oder ein Export-Mapping die Spalte noch referenziert.
+Standardspalten, die Sie nicht benötigen, werden ausgeblendet und nicht gelöscht; sie lassen sich ohnehin nicht löschen. Auch bei eigenen Spalten ist Ausblenden die sicherere Wahl, weil das Löschen keinen Bestätigungsdialog hat. Blenden Sie die Spalte aus, solange Sie nicht sicher wissen, ob ein Skript oder ein Export-Mapping sie noch referenziert.
 
 ## Nur als erforderlich markieren, was den Export blockiert
 

@@ -169,7 +169,7 @@ Wenn Sie diese Regeln kennen, vermeiden Sie die meisten Überraschungen:
 2. **Alles andere wird als Text verglichen, nachdem führende und nachfolgende Leerzeichen entfernt wurden.** `" EUR "` ist `EUR`.
 3. **Groß- und Kleinschreibung zählen**, sofern **Aa** (Groß-/Kleinschreibung ignorieren) nicht eingeschaltet ist.
 4. **Leer ist ein Sonderfall.** Ein Feld, das fehlt oder leer ist:
-   * trifft zu für **is empty** und **is not**,
+   * trifft zu für **is empty** und für jeden negierten Vergleich wie **is not**,
    * trifft nicht zu für **is**, **is one of**, **contains**, **starts with**, **ends with**, **matches** und alle Zahlenvergleiche.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Jede Funktion bietet die Möglichkeit, eine Bedingung auszuprobieren, bevor Sie 
 
 ### Die Bedingungsspur in den Protokollen lesen
 
-Aktivieren Sie **Log execution** in einer Regel. Jede Auswertung wird dann unter **Document Types → (Dokumenttyp) → Logs** protokolliert. Öffnen Sie einen Eintrag: Unter **Log details** wird jede Bedingungszeile mit dem von der Regel erwarteten Wert, dem tatsächlichen Wert des Dokuments und dem Ergebnis der Prüfung aufgeführt.
+Aktivieren Sie **Log execution** in einer Regel. Jede Auswertung wird dann unter **Dokumenttypen → (Dokumenttyp) → Logs** protokolliert, siehe [Regelausführungsprotokolle](rule-execution-logs.md). Öffnen Sie einen Eintrag: **Log Details** zeigt den Datensatz als JSON. In der Liste `conditions` hat jede Bedingungszeile ihren Operator, das Feld, den von der Regel erwarteten Wert, den tatsächlichen Wert des Dokuments und das Ergebnis der Prüfung.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Ein Protokolleintrag mit der Bedingungsspur"><figcaption><p>Der Protokolleintrag erklärt, warum die Regel übersprungen wurde: Die Regel erwartete <code>abcd</code>, das Dokument hatte <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Die Details eines Protokolleintrags einer übersprungenen Transformationsregel, mit der Bedingungsspur in den Log Details"><figcaption><p>Der Protokolleintrag erklärt, warum die Regel übersprungen wurde: Die Regel erwartete <code>abcd</code>, das Dokument hatte <code>911892112</code></p></figcaption></figure>
 
-Die Protokolle lassen sich nach **Rule key**, **Rule ID** oder **Document** durchsuchen und nach Regeltyp, Ergebnis und Datum filtern. Schalten Sie **Log execution** wieder aus, wenn Sie fertig sind – es schreibt pro Auswertung einen Eintrag, und Regeln laufen bei jedem Speichern.
+Die Protokolle lassen sich nach **Rule key**, **Rule ID** oder **Document** durchsuchen und nach Regeltyp, Ergebnis und Datum filtern. Schalten Sie **Log execution** wieder aus, wenn Sie fertig sind – es schreibt pro Auswertung einen Eintrag (bei Regeln, die je Tabellenzeile laufen, möglicherweise einen je Zeile), und die Protokolltabelle wächst weiter.
 
 ## Häufige Fehler
 

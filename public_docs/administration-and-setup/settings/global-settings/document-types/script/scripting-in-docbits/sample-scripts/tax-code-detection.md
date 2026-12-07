@@ -4,9 +4,13 @@
 
 Ermittelt automatisch den korrekten Steuercode basierend auf dem Volltext des Dokuments und den Steuer-/Nettobeträgen. Erkennt Reverse-Charge-Szenarien, steuerfreie Rechnungen und berechnet den Steuersatz, um den passenden Code zuzuweisen (z.B. S1 für 19%, S2 für 7%).
 
+## Vor der Verwendung
+
+Die Steuercodes `RC`, `Z0`, `S1`, `S2` und `S3` sowie die Sätze 19 % und 7 % sind Beispiele (die Sätze sind der deutsche Regel- und der ermäßigte Steuersatz). Ersetzen Sie sie durch die Steuercodes Ihres ERP-Systems und die Steuersätze Ihres Landes. Der berechnete Satz wird auf ganze Prozent gerundet, ein Satz wie 18,6 % wird daher wie 19 % behandelt.
+
 ## Auslöser
 
-`AFTER_FORMATTING` für Dokumenttyp **INVOICE**
+`AFTER_FORMATTING` für Dokumenttyp **INVOICE**. Der Auslöser wird beim Erstellen des Skripts gewählt; siehe [Beispielskripte](README.md#triggers).
 
 ## Vollständiges Skript
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Regel 3: Steuersatz aus Beträgen berechnen
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # ganze Prozent
+    if tax_rate == 19:   # Beispiel: deutscher Regelsteuersatz
         set_field_value(document_data, "tax_code", "S1")    # Normalsatz
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Ermäßigter Satz

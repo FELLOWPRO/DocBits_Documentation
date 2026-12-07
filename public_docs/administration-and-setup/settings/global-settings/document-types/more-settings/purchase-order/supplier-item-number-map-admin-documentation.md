@@ -1,44 +1,34 @@
 # Lieferantenartikelnummer-Zuordnung - Admin-Dokumentation
 
+## Übersicht
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+Die **Lieferantenartikelnummer-Zuordnung** ist eine Tabelle der Zuordnungen zwischen Ihren internen Artikelnummern und den Artikelnummern, die ein Lieferant für dasselbe Produkt verwendet. DocBits nutzt diese Zuordnungen beim Bestellabgleich, damit eine Rechnungszeile mit der Artikelnummer des Lieferanten der Bestellzeile mit Ihrer Artikelnummer zugeordnet werden kann. Als Administrator können Sie die Tabelle prüfen und fehlerhafte Zuordnungen löschen.
 
-## **Übersicht**
+## Wo Sie die Tabelle finden
 
-Als Administrator haben Sie die Möglichkeit, die Zuordnungen (Mappings) zwischen internen Artikelnummern und Lieferantenartikelnummern einzusehen und zu verwalten. Diese Funktion stellt sicher, dass Unstimmigkeiten zwischen Ihrem System und den Systemen Ihrer Lieferanten effizient gehandhabt werden. Sie können fehlerhafte Zuordnungen überprüfen, bearbeiten und löschen, um die Datengenauigkeit aufrechtzuerhalten.
+Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**, wählen Sie auf der Karte des Dokumenttyps das Zahnradsymbol (**Weitere Einstellungen**) und scrollen Sie zur Karte **Lieferantenartikelnummer-Zuordnung** am Ende der Seite, unterhalb der Einstellungen zur Bestellung.
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_supplier_item_map_admin_view.png" alt="Administrationsansicht der Lieferantenartikelnummern-Zuordnung in DocBits"><figcaption></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-de.png" alt="Die Tabelle der Lieferantenartikelnummer-Zuordnung"><figcaption><p>Die Lieferantenartikelnummer-Zuordnung in den Dokumenttyp-Einstellungen.</p></figcaption></figure>
 
-**Zugriff auf die Lieferantenartikelnummer-Zuordnung**
+## Die Tabelle
 
-1. **Navigieren Sie zu den Einstellungen:**
-   * Gehen Sie zum Abschnitt **Einstellungen** in Ihrem Admin-Dashboard.
-2. **Belegtypen aufrufen:**
-   * Wählen Sie unter **Einstellungen** die Option **Belegtypen**.
-3. **Weitere Einstellungen:**
-   * Klicken Sie auf **Weitere Einstellungen**, um auf zusätzliche Konfigurationsoptionen zuzugreifen.
-4. **Lieferantenartikelnummer-Zuordnung:**
-   * Im Abschnitt **Weitere Einstellungen** finden Sie die Tabelle **Lieferantenartikelnummer-Zuordnung**. Diese Tabelle listet alle aktuellen Zuordnungen zwischen Ihren internen Artikelnummern und den entsprechenden Lieferantenartikelnummern auf.
+| Spalte | Bedeutung |
+| --- | --- |
+| **Lieferanten-ID** | Kennung des Lieferanten. |
+| **Artikelnummer** | Ihre interne Artikelnummer. |
+| **Lieferantenartikelnummer** | Die Artikelnummer, die der Lieferant für dasselbe Produkt verwendet. |
+| **Aktion** | Die Zuordnung löschen (Mülleimer-Symbol). |
 
-## **Verwalten von Artikelnummer-Zuordnungen**
+Mit dem Suchfeld über der Tabelle (**Search by column**) finden Sie einen Eintrag über Lieferanten-ID, Artikelnummer oder Lieferantenartikelnummer.
 
-1. **Anzeigen der Zuordnungen:**
-   * Die Tabelle zeigt die folgenden Spalten an:
-     * **Lieferanten-ID:** Die eindeutige Kennung für den Lieferanten.
-     * **Artikelnummer:** Ihre interne Artikelnummer für das Produkt.
-     * **Lieferantenartikelnummer:** Die vom Lieferanten verwendete entsprechende Artikelnummer.
-     * **Aktion:** Optionen zur Verwaltung der Zuordnungen.
-2. **Löschen fehlerhafter Zuordnungen:**
-   * Wenn Sie eine fehlerhafte Zuordnung identifizieren, können Sie diese löschen, indem Sie auf das Mülleimer-Symbol (🗑) in der Spalte **Aktion** klicken.
-   * Es erscheint eine Bestätigungsaufforderung, um sicherzustellen, dass Sie die Zuordnung löschen möchten.
-3. **Bearbeiten von Zuordnungen:**
-   * (Falls zutreffend) Möglicherweise haben Sie auch die Option, bestehende Zuordnungen zu bearbeiten, um Unstimmigkeiten zu korrigieren. Dies könnte durch Klicken auf die Artikel- oder Lieferantennummer erfolgen, um Änderungen vorzunehmen.
+## Eine fehlerhafte Zuordnung löschen
 
-## **Beispiel-Workflow**
+1. Suchen Sie den Eintrag mit dem Suchfeld.
+2. Klicken Sie in der Spalte **Aktion** auf das Mülleimer-Symbol.
+3. Bestätigen Sie die Rückfrage.
 
-1. **Unstimmigkeiten identifizieren:**
-   * Überprüfen Sie regelmäßig die **Lieferantenartikelnummer-Zuordnung**, um Unstimmigkeiten oder fehlerhafte Zuordnungen zu identifizieren.
-2. **Fehlerhafte Zuordnungen löschen:**
-   * Klicken Sie bei fehlerhaften Zuordnungen auf das Mülleimer-Symbol, um diese zu löschen.
-3. **Korrekte Zuordnungen erneut eingeben:**
-   * Stellen Sie sicher, dass korrekte Zuordnungen entweder manuell bei der nächsten Transaktion eingegeben werden oder indem Sie die vorhandenen Einträge bearbeiten, sofern das System dies unterstützt.
+Die Tabelle lässt sich nicht direkt bearbeiten. Löschen Sie eine Zuordnung, wenn sie falsch ist, denn eine fehlerhafte Zuordnung kann dazu führen, dass Zeilen dem falschen Artikel zugeordnet werden. Prüfen Sie die Tabelle, nachdem ein Lieferant seine Artikelnummerierung geändert hat.
+
+{% hint style="warning" %}
+Das Löschen eines Eintrags kann in dieser Tabelle nicht rückgängig gemacht werden. Prüfen Sie Lieferanten-ID und beide Artikelnummern, bevor Sie bestätigen.
+{% endhint %}

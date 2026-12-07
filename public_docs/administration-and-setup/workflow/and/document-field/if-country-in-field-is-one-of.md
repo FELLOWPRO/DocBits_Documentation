@@ -29,7 +29,7 @@ Nazwy krajów zapisane jako kod są stałymi wartościami wejściowymi w tym prz
 
 ## Ograniczenia i kontrole
 
-`false` nie odwraca porównania. Przy tym ustawieniu nawet pasujący kraj nie daje pozytywnego wyniku warunku. Aby sprawdzić warunek przeciwny, wybierz `isnot` z `true`.
+`false` nie odwraca porównania. Przy tym ustawieniu nawet pasujący kraj nie daje pozytywnego wyniku warunku. Aby sprawdzić warunek przeciwny, wybierz **Nie jest** z `true`.
 
 Obsługuj osobno brakujące pola i puste wartości kraju: mogą zwrócić wynik braku danych zamiast zwykłego braku dopasowania.
 

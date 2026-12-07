@@ -50,11 +50,11 @@ Ta karta przepływu pracy ocenia, czy dokument należy do określonej sub-organi
 
 ## Konfiguracja:
 
-* Użytkownicy konfigurują kartę, wybierając pole dokumentu zawierające dokument i określając sub-organizację do sprawdzenia. Następnie operator jest wybierany z listy rozwijanej, aby zdefiniować, czy dokument musi należeć do określonej sub-organizacji, czy nie. Na koniec użytkownicy ustawiają warunek kontynuacji (true lub false), który dyktuje kolejny krok w przepływie pracy.
+* Użytkownicy konfigurują kartę, wybierając pole dokumentu, które zawiera sub-organizację, i wskazując sub-organizację do sprawdzenia. Następnie operator jest wybierany z listy rozwijanej, aby zdefiniować, czy dokument musi należeć do wskazanej sub-organizacji, czy nie. Na koniec użytkownicy ustawiają warunek kontynuacji (true lub false), który dyktuje kolejny krok w przepływie pracy.
 
 ## Podsumowanie:
 
-Karta przepływu pracy "Document in Sub-organization" jest pomocnym narzędziem do automatyzacji akcji na podstawie tego, czy dokument należy do określonej sub-organizacji. Zapewniając, że dokumenty są przetwarzane zgodnie z regułami specyficznymi dla sub-organizacji, karta ta poprawia efektywność przepływu pracy i zapewnia, że akcje są wykonywane we właściwym kontekście organizacyjnym.
+Karta przepływu pracy **Document Operator for Sub-Organizations** uruchamia akcje tylko dla dokumentów należących do określonej sub-organizacji. Dzięki temu reguły różniące się w zależności od zakładu lub podmiotu prawnego mogą znajdować się w jednym przepływie pracy.
 
 <!-- workflow-card-practical-example-20261021 -->
 

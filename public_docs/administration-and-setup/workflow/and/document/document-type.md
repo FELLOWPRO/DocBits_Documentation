@@ -32,7 +32,7 @@ Ta karta przepływu pracy służy do oceny, czy dokument odpowiada określonemu 
 
 ## Podsumowanie:
 
-Karta przepływu pracy "Document Type Comparison" jest niezbędna do zapewnienia, że przepływy pracy są kontynuowane na podstawie typu przetwarzanego dokumentu. Porównując typ dokumentu, pomaga organizacjom zautomatyzować zadania routingu i przetwarzania dokumentów, zapewniając, że dokumenty są odpowiednio obsługiwane na podstawie ich typu.
+Karta przepływu pracy **Document Type** pozwala kontynuować przepływ pracy tylko dla wskazanych typów dokumentów. Porównując typ dokumentu, pomaga organizacjom zautomatyzować zadania routingu i przetwarzania dokumentów, zapewniając, że dokumenty są odpowiednio obsługiwane na podstawie ich typu.
 
 <!-- workflow-card-practical-example-20261021 -->
 

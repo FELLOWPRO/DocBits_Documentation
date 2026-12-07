@@ -32,7 +32,7 @@ Ta karta służy do zarządzania akcjami na dokumentach w zależności od ich ty
 
 ## Podsumowanie:
 
-Karta przepływu pracy "Document Type Condition" odgrywa kluczową rolę w zarządzaniu operacjami opartymi na dokumentach z precyzją i elastycznością. Korzystając z prostej logiki warunkowej, pomaga zapewnić, że dokumenty są odpowiednio przetwarzane, zwiększając efektywność i zgodność. Jasne udokumentowanie tej karty pomoże użytkownikom zrozumieć, jak skutecznie ją wdrożyć i wykorzystać, czyniąc ją cenną częścią dokumentacji systemu ERP.
+Karta przepływu pracy **Document Type Operation one of** kieruje dokument dalej lub go blokuje na podstawie typu dokumentu. Dodaj jedną kartę dla każdej listy typów dokumentów, które mają przechodzić tą samą ścieżką.
 
 <!-- workflow-card-practical-example-20261021 -->
 

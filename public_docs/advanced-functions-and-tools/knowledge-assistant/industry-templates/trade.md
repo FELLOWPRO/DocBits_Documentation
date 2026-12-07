@@ -1,0 +1,50 @@
+# Company Brain dla handlu i hurtu
+
+Zanim zatwierdzisz fakturę, zgłosisz reklamację dostawy lub odnowisz umowę, uzgodniony warunek masz przed oczami razem z miejscem w dokumencie.
+
+<!-- VIDEO: rag/trade/v1/en.mp4 noch nicht veröffentlicht -->
+
+{% hint style="info" %}
+Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 fikcyjnych dokumentów dla tej branży. Nazwy firm, numery dokumentów i wartości są zmyślone.
+{% endhint %}
+
+## Co zapewnia szablon
+
+Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+
+**Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
+
+* Lieferantenverträge und Konditionen
+* Artikel- und Produktdokumentation
+* Lieferanten-Compliance und Zertifikate
+
+**Asystenci** (jednego wybierasz w Chat):
+
+* Konditionen-Prüfer
+* Reklamations-Assistent
+* Wöchentlicher Fristenbericht
+
+Nazwy i opisy pochodzą z szablonu i są obecnie po niemiecku. Te same nazwy pojawiają się w **Knowledge Base** i w wyborze agenta w Chat.
+
+## Przykładowe pytania ze zbioru demonstracyjnego
+
+| Pytanie | Odpowiedź |
+| --- | --- |
+| Podaj termin płatności i okres wypowiedzenia umowy dostaw LV-2607-9239. | 16 dni i 11 miesięcy. Źródło: zeskanowana umowa. |
+| Czy są sprzeczne stwierdzenia dotyczące jednostki opakowania artykułu AR-2605-3582? | Tak: 123 sztuki w oryginale i 84 sztuki w kopii. Oba pliki są wskazane. |
+| Czy zapis reklamacji RK-2604-5870 jest nadal ważny dzisiaj (23 listopada 2026 r.)? | Nie. Jest ważny do 9 maja 2025 r., z uwagą, że dokument nadal podaje „status: valid”. |
+
+Możesz pytać po niemiecku, angielsku lub francusku. W naszych testach odpowiedź zgadzała się z językiem pytania, niezależnie od języka dokumentu.
+
+## Co zostaje po Twojej stronie
+
+* **Sprawdzenie:** każda odpowiedź wskazuje źródło. Otwórz je i przeczytaj fragment, zanim zaczniesz działać. Jeśli czegoś nie ma w Twoich dokumentach, asystent mówi „nie ma w dokumentach”.
+* **Kontrola:** szablon jest wyłączony, dopóki administrator go nie włączy. Wyłączenie usuwa asystentów; Twoje dokumenty zostają.
+* **Rozdzielenie:** dokumenty i odpowiedzi są rozdzielone dla każdej organizacji.
+* **Decyzja:** asystent wyszukuje i porównuje. Zatwierdzanie, płacenie i ocena pozostają po stronie Twoich specjalistów. Nie udziela porad prawnych.
+
+## Nie testowano ze zbiorem demonstracyjnym
+
+Sprawdzenia faktury względem umowy ramowej i przygotowania reklamacji nie testowano ze zbiorem demonstracyjnym, który nie zawiera faktur. Asystent niczego nie płaci, nie wypowiada ani nie wysyła.
+
+To, jak dobrze asystent działa z Twoimi dokumentami, na przykład długimi umowami, pismem odręcznym, pieczątkami lub kopiami słabej jakości, pokaże dopiero pilotaż z własnymi dokumentami. Zobacz [Co potrafi, a czego nie](../what-it-can-and-cannot-do.md).

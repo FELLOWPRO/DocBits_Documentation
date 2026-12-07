@@ -58,13 +58,15 @@ Las reglas de transformación se activan **por tipo de documento** mediante un *
 2. Haga clic en el icono de **ajustes** (engranaje) de la tarjeta del tipo de documento.
 3. Abra **Transformation Rules** y active el interruptor (está desactivado hasta que lo haga). Haga clic en **Manage transformation rules** para abrir la lista.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>El interruptor Transformation Rules en los ajustes adicionales de un tipo de documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-es.png" alt="Los interruptores de reglas en los ajustes adicionales de un tipo de documento, incluido Reglas de transformación"><figcaption><p>El interruptor de Reglas de transformación en los ajustes adicionales de un tipo de documento</p></figcaption></figure>
 
 La tarjeta del tipo de documento muestra ahora un enlace **Transformation Rules** y un enlace **Logs** para los registros de ejecución.
 
 ## La lista de reglas
 
 La lista muestra todas las reglas del tipo de documento, ordenadas por **prioridad** y después por nombre. Este **no** es el orden en que se ejecutan las reglas: cuando se procesa un documento, primero va el ámbito (consulte [Cuándo se ejecutan las reglas](#cuándo-se-ejecutan-las-reglas)); la prioridad solo decide el orden dentro de un ámbito.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-es.png" alt="La lista de reglas de transformación con números de posición, filtros de ámbito, los botones Exportar e Importar y el menú abierto de una regla"><figcaption><p>La lista de reglas: posición, etiquetas de ámbito y filtros arriba, Exportar e Importar en la barra de herramientas y el menú de una regla.</p></figcaption></figure>
 
 ### Qué muestra una tarjeta de regla
 
@@ -94,11 +96,13 @@ Use el orden con criterio cuando dos reglas escriben el mismo destino (véase m�
 
 Cuando termina la importación, una lista de resultados muestra, para cada regla, si se **creó**, se **reactivó**, se **renombró**, se **omitió** o **falló**. Use la exportación y la importación para mover reglas entre tipos de documento o entornos. Compruebe las reglas importadas en la vista previa en vivo antes de fiarse de ellas.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-es.png" alt="El selector de exportación de la lista de reglas de transformación para elegir las reglas que se exportan"><figcaption><p>El selector de exportación: elija las reglas que van al archivo JSON.</p></figcaption></figure>
+
 ## Crear una regla
 
 Haga clic en **New rule**. El editor tiene tres pasos a la izquierda y una **Live preview** a la derecha. En la parte superior resume la regla en una frase mientras la construye.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Las tarjetas de ámbito del constructor de reglas (header field, table rows, table column y routing; la tarjeta Field group no aparece en esta captura más antigua)."><figcaption><p>Las tarjetas de ámbito del constructor de reglas. En la versión actual, una quinta tarjeta, <strong>Field group</strong>, sigue a <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-es.png" alt="Las cinco tarjetas de ámbito del constructor de reglas: Campo de encabezado, Filas de la tabla, Columna de tabla, Grupo de campo y Enrutamiento"><figcaption><p>Las cinco tarjetas de ámbito del constructor de reglas: Campo de encabezado, Filas de la tabla, Columna de tabla, Grupo de campo y Enrutamiento.</p></figcaption></figure>
 
 ### Paso 1 — Qué y dónde
 
@@ -113,6 +117,8 @@ Haga clic en **New rule**. El editor tiene tres pasos a la izquierda y una **Liv
 | **Routing** | un atributo del documento — hoy la suborganización | _suborganización_ | una vez por documento |
 
 Con **Field group**, elija además el grupo en **Field group**; el selector está vacío cuando ningún diseño del tipo de documento tiene un grupo repetible. A continuación, introduzca el **Rule Name** (el **Rule key** se genera a partir de él), elija el **Target field** / **Table name** / **Target column** y, opcionalmente, una **Description**. **Log execution** escribe una entrada de registro por cada aplicación — útil mientras ajusta una regla.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-es.png" alt="Paso 1 de una regla de transformación con el ámbito Grupo de campo seleccionado y el selector de grupo"><figcaption><p>Paso 1 con el ámbito Grupo de campo: elija el grupo y después el campo de destino dentro de él.</p></figcaption></figure>
 
 ### Paso 2 — Cuándo se ejecuta
 
@@ -138,7 +144,7 @@ Dos opciones controlan con qué frecuencia se aplica la regla:
 
 En los ejemplos siguientes, `·` marca un espacio para que los espacios iniciales, finales y repetidos sigan siendo visibles. Introduzca un espacio real en DocBits, no el símbolo `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Todos los pasos, agrupados por finalidad</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-es.png" alt="El menú de pasos del constructor de reglas con todos los pasos agrupados por finalidad"><figcaption><p>Todos los pasos, agrupados por finalidad</p></figcaption></figure>
 
 | Paso | Ajustes | Ejemplo entrada → salida |
 | --- | --- | --- |

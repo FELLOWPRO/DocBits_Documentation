@@ -17,8 +17,10 @@ Los administradores usan **Scripts** para gestionar las reglas de procesamiento 
 1. Abra **Ajustes → Procesamiento de documentos → Tipos de documentos**.
 2. En el tipo de documento que quiera gestionar, seleccione **Scripts**. La página muestra la lista de scripts de ese tipo de documento. También puede abrir la lista desde el icono de scripts de la pantalla de validación.
 3. Busque por nombre, tipo de documento, subtipo de documento o disparador, o use **Todo**, **Activo** e **Inactivo** (con contadores) para acotar la lista.
-4. Abra la ventana de **filtro** para filtrar por **Tipo de documento**, **Trigger event** y un intervalo de fechas **Modified from / to**. **Apply** aplica el filtro y **Clear** lo restablece.
+4. Abra la ventana de **filtro** para filtrar por **Evento desencadenante** y por un intervalo de fechas (**Modificado de** / **Modificado a**). **Aplicar** aplica el filtro y **Borrar Filtros** lo restablece.
 5. Elija el orden con los botones de ordenación: **Execution order** (predeterminado), **A-Z**, **Z-A**, modificados más recientes o más antiguos primero.
+
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-es.png" alt="La ventana de filtro abierta de la lista de scripts"><figcaption><p>La ventana de filtro de la lista de scripts.</p></figcaption></figure>
 
 Cada tarjeta muestra el nombre del script, su orden de ejecución como una etiqueta numerada, el disparador, la versión, quién lo creó y lo modificó por última vez, y el estado. Una insignia **Standard** marca un script predeterminado que proporciona DocBits: es de solo lectura y no se puede eliminar. El lápiz abre el editor; el icono de copiar duplica el script (el cuadro de diálogo sugiere el nombre «<nombre> (Copy)»); el icono de papelera elimina el script tras una confirmación. **Nuevo** abre el editor para crear un script nuevo. Cuando todavía no existe ningún script, la página muestra **No scripts yet** con un botón para crear uno.
 
@@ -68,5 +70,7 @@ Use el interruptor **Activo/Inactivo** de la tarjeta del script. El cambio se gu
 * **Delete Draft**: elimina un borrador. Solo se ofrece para borradores y solo mientras el script tenga más de una versión.
 
 Al activar otra versión, DocBits avisa de que los cambios sin guardar se pierden. **Undo Unsaved Changes** en la barra de herramientas descarta sus ediciones sin guardar.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-es.png" alt="El editor de scripts con el panel de historial de versiones abierto"><figcaption><p>El editor de un script publicado con el panel del historial de versiones.</p></figcaption></figure>
 
 Para ver ejemplos de scripts y las funciones disponibles, consulte [Programación en DocBits](scripting-in-docbits/README.md).

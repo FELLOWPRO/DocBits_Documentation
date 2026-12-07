@@ -42,6 +42,10 @@ Jeder Gruppeneintrag hat ein Menü **⋮** (weitere Aktionen). Der Detailbereich
 4. Wählen Sie die Gruppe aus und fügen Sie ihre Benutzer in der Karte **Gruppenmitglieder** hinzu: Wählen Sie **Benutzer hinzufügen**, wählen Sie den Benutzer und klicken Sie auf **Speichern**. Die Option **Aus anderen Gruppen entfernen** nimmt den Benutzer gleichzeitig aus allen anderen Gruppen heraus; lassen Sie sie ausgeschaltet (Standard), wenn der Benutzer seine anderen Gruppen behalten soll. Die Mitgliederliste hat eine eigene Suche. Um ein Mitglied zu entfernen, verwenden Sie die Löschaktion in der Zeile des Mitglieds; sie wirkt sofort.
 5. Öffnen Sie **⋮ → Zugriffskontrolle verwalten** und legen Sie fest, was die Gruppe je Dokumenttyp und Feld tun darf (siehe [Zugriffskontrolle](access-control.md)).
 
+<figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207-de.png" alt="Dialog Neue Gruppe erstellen mit einem Gruppennamen mit Leerzeichen und Ausrufezeichen und der Meldung Leerzeichen und Sonderzeichen sind nicht erlaubt"><figcaption><p>Der Gruppenname akzeptiert nur Buchstaben, Ziffern und Unterstriche. Alles andere wird mit einer Meldung abgelehnt.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207-de.png" alt="Dialog Benutzer hinzufügen für eine Gruppe mit dem Feld Benutzer auswählen und der Option Aus anderen Gruppen entfernen"><figcaption><p>Einen Benutzer zu einer Gruppe hinzufügen. Die Option **Aus anderen Gruppen entfernen** steht standardmäßig auf **Nein**.</p></figcaption></figure>
+
 Wenn ein Benutzer ein Dokument oder eine Aktion nicht sehen kann, obwohl er es sollte, siehe [Fehlerbehebung](troubleshooting.md).
 
 ## Zugriff auf Menü-Reiter

@@ -2,7 +2,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/de.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/s50-users_settings-de.png" alt="Deutsche Benutzerverwaltung. Namen, E-Mail-Adressen und weitere Personenwerte sind ausgeblendet."><figcaption><p>Deutsche Benutzerverwaltung. Namen, E-Mail-Adressen und weitere Personenwerte sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-list-20261207-de.png" alt="Benutzerliste in den Einstellungen mit den Spalten Name, E-Mail, Letzte Anmeldung, Admin, System Admin, Aktiv und Aktionen; Namen und E-Mail-Adressen sind Platzhalter"><figcaption><p>Einstellungen → Organisation &#x26; Zugang → Benutzer. Namen und E-Mail-Adressen sind Platzhalter.</p></figcaption></figure>
 
 Auf der Seite „Benutzer“ verwalten Administratoren die Personen, die in Ihrer DocBits-Organisation arbeiten: Sie fügen Benutzer hinzu, erteilen oder entziehen Administratorrechte und schalten Konten ab, wenn jemand ausscheidet. Sie öffnen die Seite unter **Einstellungen → Organisation & Zugriff → Benutzer**. Wer welche Dokumente sehen darf, wird hier nicht entschieden, sondern über [Gruppen und Berechtigungen](../groups-and-permissions/README.md).
 
@@ -24,7 +24,7 @@ Verwenden Sie die **Suchleiste** am oberen Rand, um Benutzer nach Vorname, Nachn
 
 ## Anmeldeverlauf
 
-Die Seite „Benutzer“ selbst zeigt nur das Datum der letzten Anmeldung. Den vollständigen Verlauf erfolgreicher und fehlgeschlagener Anmeldungen finden Sie unter **Einstellungen → System & Administration → Activity & Audit** auf dem Reiter **Sign-ins**. Siehe [Anmelde-Analyse](login-analytics.md).
+Die Seite „Benutzer“ selbst zeigt nur das Datum der letzten Anmeldung. Den vollständigen Verlauf erfolgreicher und fehlgeschlagener Anmeldungen finden Sie unter **Einstellungen → System & Administration → Aktivität & Audit** auf dem Reiter **Anmeldungen**. Siehe [Anmelde-Analyse](login-analytics.md).
 
 ## Einen neuen Benutzer hinzufügen
 
@@ -34,6 +34,8 @@ Die Seite „Benutzer“ selbst zeigt nur das Datum der letzten Anmeldung. Den v
    * **E-Mail**: Wird als Anmeldekennung und für Benachrichtigungen verwendet. Es muss eine gültige E-Mail-Adresse sein, und sie lässt sich später nicht ändern. Ist die Adresse bereits vergeben, zeigt DocBits einen Fehler an.
    * **Administrator** und **System-Administrator**: Aktivieren Sie **Administrator**, um Administratorrechte zu erteilen. Lassen Sie beides deaktiviert für einen Standardbenutzer. Mit **System-Administrator** werden automatisch auch Admin-Rechte vergeben.
 3. Klicken Sie auf **Speichern**, um das Benutzerkonto anzulegen. Der neue Benutzer erhält eine E-Mail mit einem Link, über den er auf der Seite **Passwort festlegen** sein erstes Passwort setzt. Kommt die E-Mail nicht an, öffnen Sie den Benutzer und verwenden Sie **Set-Password-Mail erneut senden**. Siehe [Erste Schritte und Anmeldung](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#erstes-passwort-fur-vom-administrator-angelegte-konten).
+
+<figure><img src="../../../../../.gitbook/assets/users-add-dialog-20261207-de.png" alt="Dialog Benutzer hinzufügen mit den Feldern Vorname, Nachname und E-Mail und den Optionen Administrator und System-Administrator"><figcaption><p>Der Dialog „Benutzer hinzufügen“.</p></figcaption></figure>
 
 Es gibt kein Feld für einen Benutzernamen oder ein Passwort: Der Benutzer meldet sich mit der E-Mail-Adresse an und setzt das Passwort über den Link in der E-Mail.
 

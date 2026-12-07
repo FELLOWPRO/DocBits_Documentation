@@ -45,23 +45,27 @@ Wenn ein Benutzer etwas mit einem Dokument tun möchte, prüft DocBits der Reihe
 
 Jede Zeile der Matrix ist ein Dokumenttyp (Invoice, Credit Note, Purchase Order, …).
 
-Die Spalte **Zugriff** zeigt ein Kennzeichen, **ENABLED** oder **Disabled**, das Sie anklicken, um umzuschalten. Deaktivieren Sie es, kann die Gruppe diesen Dokumenttyp gar nicht nutzen — er verschwindet aus ihrem Dashboard, und die Zeile wird ausgegraut. Aktivieren Sie es, werden die sieben Aktionsspalten bearbeitbar. Neue oder noch nicht konfigurierte Dokumenttypen starten als Disabled mit **No Access**. Jede Spaltenüberschrift hat einen (i)-Tooltip, der die Aktion erklärt.
+Die Spalte **Zugang** zeigt ein Kennzeichen, **ERMÖGLICHT** oder **Deaktiviert**, das Sie anklicken, um umzuschalten. Deaktivieren Sie es, kann die Gruppe diesen Dokumenttyp gar nicht nutzen — er verschwindet aus ihrem Dashboard, und die Zeile wird ausgegraut. Aktivieren Sie es, werden die sieben Aktionsspalten bearbeitbar. Neue oder noch nicht konfigurierte Dokumenttypen starten als Deaktiviert mit **No Access**. Jede Spaltenüberschrift hat einen (i)-Tooltip, der die Aktion erklärt.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-de.png" alt="Zugriffskontroll-Matrix mit geöffnetem Tooltip der Spaltenüberschrift Bearbeiten"><figcaption><p>Fahren Sie mit der Maus über das (i) neben einer Spaltenüberschrift, um zu lesen, was die Aktion steuert.</p></figcaption></figure>
 
 | Aktion | Bestimmt, ob die Gruppe … |
 |--------|----------------------------|
 | **Liste** | den Dokumenttyp in der Dashboard-Liste sehen darf. |
-| **View** | ein Dokument öffnen und seine Details ansehen darf. |
-| **Edit** | Feldwerte eines Dokuments ändern darf. |
-| **Delete** | ein Dokument löschen darf. |
-| **Mass Update** | mehrere Dokumente auf einmal aktualisieren darf. |
-| **First Approval** | die Genehmigung der ersten Stufe erteilen darf. |
-| **Second Approval** | die Genehmigung der zweiten Stufe erteilen darf. |
+| **Anzeigen** (View) | ein Dokument öffnen und seine Details ansehen darf. |
+| **Bearbeiten** (Edit) | Feldwerte eines Dokuments ändern darf. |
+| **Löschen** (Delete) | ein Dokument löschen darf. |
+| **Massenaktualisierung** (Mass Update) | mehrere Dokumente auf einmal aktualisieren darf. |
+| **Erste Genehmigung** (First Approval) | die Genehmigung der ersten Stufe erteilen darf. |
+| **Zweite Genehmigung** (Second Approval) | die Genehmigung der zweiten Stufe erteilen darf. |
 
 Die letzte Zeile, **Nicht klassifiziert**, betrifft Dokumente, die noch keinen Dokumenttyp haben. Sie ist immer aktiviert, bietet nur **Everyone** und **Owner** an (Standard **Owner**) und hat keine Genehmigungsspalten.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-de.png" alt="Ende der Zugriffskontroll-Matrix mit der Zeile Nicht klassifiziert, die ermöglicht ist und in fünf Spalten nur den Bereich Eigentümer anbietet"><figcaption><p>Die Zeile **Nicht klassifiziert** am Ende der Matrix.</p></figcaption></figure>
+
 ### Zugriffsbereiche
 
-Jede Aktionsspalte ist ein Dropdown. Der gewählte Wert beantwortet die Frage *„für welche Dokumente darf die Gruppe das tun?"*. Die Bereichsnamen erscheinen in der Oberfläche auf Englisch:
+Jede Aktionsspalte ist ein Dropdown. Der gewählte Wert beantwortet die Frage *„für welche Dokumente darf die Gruppe das tun?"*. Die Bereichsnamen erscheinen in der Oberfläche teils auf Englisch, teils übersetzt (zum Beispiel **Kein Zugriff**, **Eigentümer** und **Bearbeiter**):
 
 | Bereich | Wer ist erlaubt | Wirkung auf ein Dokument |
 |---------|-----------------|--------------------------|

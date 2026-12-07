@@ -82,4 +82,6 @@ Kliknij **Zapisz**, aby zastosować zmiany.
 
 {% hint style="info" %}
 Ograniczanie nadawców (Metoda 2) i wybór właściwego celu **Routingu dokumentów** (Metoda 1) to dwa najczęstsze sposoby utrzymania czystego potoku przychodzącego — tylko oczekiwane dokumenty, kierowane tam, gdzie chcesz.
+
+Bez ograniczenia nadawców adres importu przyjmuje dokumenty od każdego nadawcy, który go zna. Włącz **Import Document only from predefined E‑Mail(s)**, jeśli adres może zostać udostępniony poza organizacją. Włącz też odpowiedź o niepowodzeniu, aby błędy importu nie umykały uwadze.
 {% endhint %}

@@ -1,6 +1,8 @@
 # Przypadek 11b: Ilość za duża i cena poza tolerancją — odrzucenie
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne zachowanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
@@ -8,7 +10,7 @@ Ilość przekracza dopuszczalny zakres (dodatni) i zostaje odrzucona, a cena jed
 
 ## Działanie:
 
-System dostosowuje ilość i cenę jednostkową do zatwierdzonych poziomów z zamówienia, odrzucając ewentualne nadwyżki i realizuje transakcję.
+Przykładowe mapowanie dostosowuje ilość i cenę jednostkową do zatwierdzonych poziomów z zamówienia, odrzucając ewentualne nadwyżki i realizuje transakcję.
 
 ## Przykład:
 
@@ -24,15 +26,13 @@ System dostosowuje ilość i cenę jednostkową do zatwierdzonych poziomów z za
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Ponieważ zarówno ilość (220 sztuk), jak i cena jednostkowa ($55.00) przekraczają dopuszczalne granice tolerancji i żadna z nich nie została zatwierdzona, system:
+Ponieważ zarówno ilość (220 sztuk), jak i cena jednostkowa ($55.00) przekraczają dopuszczalne granice tolerancji i żadna z nich nie została zatwierdzona, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Odrzuć nadwyżkę:** System nie akceptuje zafakturowanej ilości 220 sztuk i dostosowuje ją tak, aby odpowiadała pierwotnemu zamówieniu.
+1. **Odrzuć nadwyżkę:** Przykładowe mapowanie nie akceptuje zafakturowanej ilości 220 sztuk i dostosowuje ją tak, aby odpowiadała pierwotnemu zamówieniu.
    * Adjusted Quantity = 200 units (from PO)
-2. **Odrzuć fakturowaną cenę jednostkową:** System nie akceptuje zafakturowanej ceny jednostkowej wynoszącej $55.00 i dostosowuje ją do pierwotnego zamówienia.
+2. **Odrzuć fakturowaną cenę jednostkową:** Przykładowe mapowanie nie akceptuje zafakturowanej ceny jednostkowej wynoszącej $55.00 i dostosowuje ją do pierwotnego zamówienia.
    * Adjusted Unit Price = $50.00 per unit (from PO)
-3. **Przelicz kwotę całkowitą:** System oblicza kwotę całkowitą na podstawie skorygowanej ilości i ceny jednostkowej:
+3. **Przelicz kwotę całkowitą:** Przykładowe mapowanie oblicza kwotę całkowitą na podstawie skorygowanej ilości i ceny jednostkowej:
    * **Corrected Total Amount = Adjusted Quantity × Adjusted Unit Price**
    * **Corrected Total Amount = 200 units × $50.00 per unit = $10,000.00**
-4. **Przetwórz fakturę:** System przetwarza fakturę ze skorygowaną kwotą całkowitą $10,000.00, odrzucając nadmierną ilość i wyższą cenę jednostkową.
-
-Takie podejście gwarantuje, że transakcja jest zgodna z pierwotnymi warunkami zamówienia, zachowując spójną kontrolę cen i ilości, jednocześnie odrzucając niezatwierdzone odchylenia.
+4. **Przetwórz fakturę:** Przykładowe mapowanie przetwarza fakturę ze skorygowaną kwotą całkowitą $10,000.00, odrzucając nadmierną ilość i wyższą cenę jednostkową.

@@ -107,18 +107,19 @@ Wyszukiwanie AI i wyszukiwanie wektorowe nie są wymienne: wektorowe znajduje po
 * W tle działa infrastruktura OpenSearch, która zasila indeks.
 * Przy pierwszym włączeniu modułu wszystkie istniejące dokumenty są reindeksowane. Czas zależy od liczby dokumentów w organizacji.
 * Tylko administratorzy organizacji mogą włączać i wyłączać moduły.
+* Aby korzystać z wyszukiwania pełnotekstowego, muszą być dostępne moduł pełnotekstowy i wymagane uprawnienia. Jeśli pojawi się komunikat o wymaganym module, poproś administratora o sprawdzenie dostępności i dostępu.
 
 ## Jak włączyć moduł
 
-1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Moduł**.
-2. W grupie **Tablice rozdzielcze** włącz **Wyszukiwanie pełnotekstowe**.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Moduł** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
+2. W grupie **Tablice rozdzielcze** włącz **Wyszukiwanie pełnotekstowe** (w tym przewodniku moduł nazywa się Fulltext Search).
 3. Potwierdź okno subskrypcji, jeśli się pojawi.
 4. Poczekaj na zakończenie pierwszego indeksowania, zanim zaczniesz polegać na zapytaniach pełnotekstowych.
 
 <figure><img src="../../../../.gitbook/assets/prior-u050-pl.png" alt="Dostępność modułu wyszukiwania pełnotekstowego."><figcaption><p>Dostępność modułu wyszukiwania pełnotekstowego.</p></figcaption></figure>
 
 {% hint style="info" %}
-Ceny modułu wyszukiwania pełnotekstowego ustala Twój opiekun handlowy DocBits. Potwierdzenie subskrypcji pojawi się przy pierwszej aktywacji modułu.
+Ceny modułu wyszukiwania pełnotekstowego ustala Twój opiekun handlowy DocBits. Potwierdzenie subskrypcji pojawi się przy pierwszej aktywacji modułu. Pierwsze włączenie modułu reindeksuje wszystkie istniejące dokumenty, więc wyniki wyszukiwania dla starszych dokumentów będą dostępne dopiero po zakończeniu reindeksowania.
 {% endhint %}
 
 ## Zobacz także
@@ -126,5 +127,3 @@ Ceny modułu wyszukiwania pełnotekstowego ustala Twój opiekun handlowy DocBits
 * [Ustawienia wyszukiwania pełnotekstowego](../../log-settings/fulltext-search-settings.md) — zarządzanie indeksem i przełącznik indeksu wektorowego.
 * [Funkcje Fulltext i Vector Search](../../global-settings/document-types/script/scripting-in-docbits/fulltext-search-functions.md) — API skryptów dla `fulltext_search()` i `vector_search()`.
 * [Przegląd modułów](README.md) — pełna lista opcjonalnych modułów DocBits.
-
-Wyszukiwanie pełnotekstowe wymaga odpowiedniego modułu i uprawnień. Jeśli pojawi się komunikat o wymaganym module, poproś administratora o sprawdzenie dostępności i dostępu.

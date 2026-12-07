@@ -8,9 +8,9 @@ Administratorzy decydują dla każdego typu dokumentu, czy DocBits waliduje przy
 
 ## Tabela
 
-Przejdź do **Settings → E-Documents → E-Invoice Validation**. Karta **Rules and policy** zaczyna się od tabeli **Validation for each document type**.
+Przejdź do **Settings → Document Processing → E-Documents → E-Invoice Validation**. Karta **Rules and policy** zaczyna się od tabeli **Validation for each document type**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-pl-20261104.png" alt="Walidacja i blokowanie według typu dokumentu. Skonfigurowane nazwy są ukryte. Przykład z Dev. W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs."><figcaption><p>Walidacja i blokowanie według typu dokumentu. Skonfigurowane nazwy są ukryte. Przykład z Dev. W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-pl-20261104.png" alt="Walidacja i blokowanie według typu dokumentu"><figcaption><p>Tabela z przełącznikami Enabled i Blocking.</p></figcaption></figure>
 
 | Przełącznik | Co robi |
 | --- | --- |
@@ -22,7 +22,7 @@ Jeśli typ dokumentu ma nadpisania dla podtypów, tabela pokazuje o tym informac
 ## Zmiana ustawienia
 
 1. Wybierz przełącznik, który chcesz zmienić.
-2. DocBits pokazuje okno **Confirm validation change** z typem dokumentu i zmianą, na przykład *QUOTE: Włączony → Włączone*.
+2. DocBits pokazuje okno **Confirm validation change** z typem dokumentu i zmianą, na przykład *Invoice: Blocking → On*.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-pl.png" alt="Potwierdzenie zmiany ustawienia. Zmiana została anulowana na potrzeby tego zrzutu."><figcaption><p>Potwierdzenie zmiany ustawienia. Zmiana została anulowana na potrzeby tego zrzutu.</p></figcaption></figure>
 

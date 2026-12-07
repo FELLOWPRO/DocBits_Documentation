@@ -4,19 +4,19 @@
 
 _TransactionConfig Pro Template_ opisuje przykładowe mapowania dla faktur oraz not obciążeniowych i uznaniowych. Menedżer reguł może wykorzystywać skonfigurowane reguły i wyrażenia `conflict_resolution` do określania działań przetwarzania. Dokumentacja nie potwierdza wdrożenia predefiniowanego szablonu w danym środowisku.
 
-Mapowania pól, typy transakcji i decyzje procesu trzeba skonfigurować dla właściwej integracji Infor M3/LN. Przykłady wyjaśniają tę konfigurację; nie gwarantują poprawnych wyników, integracji bez dostosowań ani zgodności z międzynarodowymi standardami finansowymi.
+Mapowania pól, typy transakcji i decyzje procesu trzeba skonfigurować dla właściwej integracji Infor ERP / SAP. Przykłady wyjaśniają tę konfigurację; nie gwarantują poprawnych wyników, integracji bez dostosowań ani zgodności z międzynarodowymi standardami finansowymi.
 
 ### Obszary konfiguracji
 
 * **Mapowanie:** Zdefiniuj pola źródłowe i docelowe dla każdego typu transakcji i sprawdź wynikowe dane.
 * **Dostosowanie:** Skonfiguruj reguły procesu biznesowego i zatwierdzania.
 * **Automatyzacja:** Automatyzuj tylko decyzje wyraźnie objęte aktywnymi regułami i wyrażeniami.
-* **Integracja:** Sprawdź mapowanie eksportu i wymagania docelowego systemu Infor M3/LN.
+* **Integracja:** Sprawdź mapowanie eksportu i wymagania docelowego systemu Infor ERP / SAP.
 * **Zgodność:** Osobno oceń wymagania księgowe i podatkowe; sama konfiguracja nie gwarantuje zgodności z prawem.
 
 ## Przykładowe przypadki rozwiązywania konfliktów
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+Poniższe przypadki ilustrują skonfigurowane mapowania, a nie domyślny szablon o zweryfikowanym wdrożeniu. Poszczególne strony przypadków powtarzają tylko krótką uwagę i odsyłają do tej strony. Przypadki, w których zatwierdza się odchylenie, mogą być mapowane inaczej, na przykład przez zachowanie ceny z zamówienia i zaksięgowanie różnicy jako opłaty pozycji (Przypadki 4, 5) albo przez przejęcie zatwierdzonych wartości z faktury (Przypadki 8b, 9b); co obowiązuje, zależy od Twoich reguł. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
 
 ### [Przypadki 1, 2, 3: Ilość i cena jednostkowa w tolerancji](case-1-2-3-quantity-and-unit-price-within-tolerance.md)
 
@@ -114,7 +114,7 @@ Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon
 
 **Przykładowe działanie:** Przykładowe mapowanie używa opłaty nagłówka z PO lub wartości zatwierdzonej. Każda osobna nota zależy od skonfigurowanej obsługi.
 
-### [Pozycje podatkowe](tax-lines.md "mention")
+### [Pozycje podatkowe](tax-lines.md)
 
 **Scenariusz:** Kwoty podatku na fakturze i w PO różnią się.
 

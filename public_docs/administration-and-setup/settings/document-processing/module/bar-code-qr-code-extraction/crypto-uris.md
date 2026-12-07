@@ -1,18 +1,18 @@
 # Kryptowalutowe URI płatności (BIP21 / BIP321)
 
+{% hint style="info" %}
+Ta strona jest odniesieniem do nazw wyodrębnianych pól, które są zwracane w odpowiedzi API dokumentu. Przydaje się głównie partnerom integracyjnym oraz przy mapowaniu pól w eksportach i walidacji.
+{% endhint %}
+
 ## Przegląd
 
 Kryptowalutowe URI płatności to nieformalny, ale szeroko przyjęty standard kodowania żądań płatności w kryptowalutach w kodach QR. DocBits rozpoznaje zarówno **BIP21** (oryginalny URI płatności Bitcoin), jak i **BIP321** (zmodernizowane rozszerzenie z 2024 r.) dla pięciu najpopularniejszych blockchainów: **Bitcoin**, **Lightning Network**, **Zcash**, **Ethereum** i **Litecoin**.
 
+Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawierają; są rozpoznawane automatycznie, a w przeciwnym razie ignorowane.
+
 ### Przegląd funkcji
 
 Payload QR krypto to URI ze schematem (`bitcoin:`, `lightning:`, `zcash:`, `ethereum:`, `litecoin:`), adresem odbiorcy i zestawem parametrów w stylu URL. DocBits wyodrębnia wszystkie standardowe parametry BIP21 (`amount`, `label`, `message`) oraz nowsze rozszerzenia BIP321 (`lightning=` fallback, `pj=` / `pjos=` endpointy payjoin). Zgodnie ze specyfikacją BIP21 parametry z prefiksem `req-` mogą być odrzucane przez klientów, jeśli nie są obsługiwane — DocBits zachowuje je więc w osobnym polu (`crypto_required_params`), aby klienci mogli zdecydować, jak je obsłużyć.
-
-#### Kluczowe korzyści
-
-* **Wsparcie multi-chain**: Bitcoin, Lightning, Zcash, Ethereum i Litecoin w jednym ekstraktorze.
-* **BIP21 + BIP321**: obie wersje rozpoznawane; wersja udostępniana w wyjściu.
-* **Schemat niezależny od wielkości liter**: `BITCOIN:` i `bitcoin:` traktowane identycznie.
 
 ***
 
@@ -64,17 +64,6 @@ Wszystkie pola używają prefiksu `crypto_`:
 }
 ```
 
-***
+### Jak włączyć
 
-### Jak włączyć funkcję
-
-Parsowanie URI krypto jest objęte ogólnym przełącznikiem **Ekstrakcja kodów kreskowych / QR** — nie jest wymagana konfiguracja specyficzna dla standardu.
-
-1. **Otwórz Ustawienia**:
-   * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
-2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   * Ustaw przełącznik na włączony.
-
-Pełną listę standardów płatniczych kodów QR znajdziesz na stronie [Przegląd](./README.md).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).

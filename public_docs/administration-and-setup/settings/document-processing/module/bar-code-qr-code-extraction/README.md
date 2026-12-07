@@ -6,7 +6,7 @@
 
 ## **Przegląd**
 
-Ta funkcja umożliwia automatyczne wyodrębnianie informacji z **kodów kreskowych i kodów QR** osadzonych w dokumentach. Jest to ustawienie „wszystko albo nic" — włączenie aktywuje ekstrakcję dla obu typów.
+Ten moduł wyodrębnia podczas przetwarzania informacje z **kodów kreskowych i kodów QR** osadzonych w dokumentach. Jeden przełącznik aktywuje ekstrakcję dla obu rodzajów kodów. Wyodrębnione wartości można wykorzystać do dopasowania, walidacji i eksportu, do przypisania wartości do pola oraz do dzielenia wielostronicowych skanów na osobne dokumenty.
 
 ## Jak włączyć Ekstrakcję kodów kreskowych / QR
 
@@ -14,7 +14,7 @@ Aby włączyć funkcję, wykonaj następujące kroki:
 
 1. **Otwórz Ustawienia**:
    * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
+   * Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), a następnie **Moduł**.
 2. **Włącz funkcję**:
    * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
    *   Przełącznik ustaw na włączony.\
@@ -41,7 +41,7 @@ DocBits obsługuje ekstrakcję następujących typów kodów:
 
 ## Standardy płatniczych kodów QR
 
-Oprócz ogólnego dekodowania kodów QR, DocBits rozpoznaje **siedem odrębnych standardów płatniczych kodów QR** i automatycznie wyodrębnia ich pola płatności do odpowiedzi API dokumentu. Klienci nie muszą już ręcznie dekodować tych ciągów — każdy standard ma własny prefiks pola (np. `swissqr_*`, `girocode_*`), dzięki czemu wartości trafiają bezpośrednio do matchingu, walidacji i eksportu.
+Oprócz ogólnego dekodowania kodów QR, DocBits rozpoznaje **siedem odrębnych standardów płatniczych kodów QR** i automatycznie wyodrębnia ich pola płatności do odpowiedzi API dokumentu. Każdy standard ma własny prefiks pola (na przykład `swissqr_*`, `girocode_*`), więc wartości są dostępne do dopasowania, walidacji i eksportu bez ręcznego dekodowania.
 
 | # | Standard | Region | Prefiks pola | Typowe zastosowanie |
 |---|----------|--------|--------------|---------------------|
@@ -55,6 +55,18 @@ Oprócz ogólnego dekodowania kodów QR, DocBits rozpoznaje **siedem odrębnych 
 
 **Wykrywanie jest automatyczne.** Każdy zdekodowany ciąg QR jest sprawdzany pod kątem jego magicznego prefiksu (np. `SPC\n0200` dla szwajcarskiego QR Bill v2.0 lub `PAGOPA|002|` dla PagoPA); tylko rozpoznane standardy są analizowane do pól strukturalnych.
 
-### **Powiązane strony**
+## Przypisanie na podstawie kodu kreskowego
 
-[Szczegóły ekstrakcji kodów kreskowych](README.md)
+Przypisanie na podstawie kodu kreskowego (Barcode Assignment) pozwala walidatorom przypisać wyodrębnioną wartość kodu kreskowego do pola dokumentu, takiego jak numer zamówienia lub numer faktury, podczas walidacji pól. Ma własny przełącznik w **Ustawienia → Przetwarzanie dokumentów → Moduł**. Zobacz [Przypisanie na podstawie kodu kreskowego](../barcode-assignment.md).
+
+## Dzielenie dokumentów według kodu kreskowego / QR
+
+Wielostronicowy dokument możesz podzielić na osobne dokumenty za każdym razem, gdy strona zawiera pasujący kod kreskowy.
+
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Classification and Extraction**.
+2. Znajdź opcję **Document Splitting**.
+3. W polu **Split** wybierz **Split by Barcode / QR Code**.
+4. W polu **Barcode Type** wybierz jeden lub więcej obsługiwanych typów kodów wymienionych powyżej.
+5. W polu **Barcode Pattern** zdefiniuj wzorzec, który wyzwala podział. Może to być stały ciąg lub wyrażenie regularne, na przykład `^INV\d{6}$` dla kodów takich jak `INV123456`.
+
+Podczas przetwarzania każda strona zawierająca pasujący kod kreskowy rozpoczyna **nowy dokument**.

@@ -1,19 +1,18 @@
 # ZATCA Fatoora (Arabia Saudyjska)
 
+{% hint style="info" %}
+Ta strona jest odniesieniem do nazw wyodrębnianych pól, które są zwracane w odpowiedzi API dokumentu. Przydaje się głównie partnerom integracyjnym oraz przy mapowaniu pól w eksportach i walidacji.
+{% endhint %}
+
 ## Przegląd
 
 **ZATCA Fatoora** to kod QR e-fakturowania wymagany przez Urząd Zakatu, Podatków i Ceł Arabii Saudyjskiej. Od **grudnia 2021 (Faza 1)** każda faktura B2C wystawiana w Królestwie musi zawierać QR Fatoora z pięcioma podstawowymi polami faktury, a od **stycznia 2023 (Faza 2)** QR zawiera dodatkowo kopertę podpisu kryptograficznego. DocBits dekoduje obie fazy i zwraca każde pole płatności z Fazy 1 jako nazwaną właściwość w odpowiedzi API dokumentu.
 
+Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawierają; są rozpoznawane automatycznie, a w przeciwnym razie ignorowane.
+
 ### Przegląd funkcji
 
 ZATCA Fatoora używa formatu **binarnego TLV** (1 bajt ID tagu, 1 bajt długości, wartość) opakowanego w **Base64**. Cały tekst jest w UTF-8, więc arabskie nazwy sprzedawców dekodują się poprawnie. Ekstraktor udostępnia tagi 1–5 z Fazy 1 jako pola strukturalne, a — gdy są obecne — tagi 6–9 z Fazy 2 jako ciągi Base64 dla narzędzi compliance downstream. **Weryfikacja podpisu/skrótu jest celowo poza zakresem**; należy do dedykowanych stosów compliance e-fakturowania.
-
-#### Kluczowe korzyści
-
-* **Obowiązkowe pokrycie compliance**: każda saudyjska faktura B2C jest parsowana.
-* **Wsparcie arabskiego**: nazwy sprzedawców UTF-8 przechodzą bez re-kodowania.
-* **Faza 1 i Faza 2**: obie fazy wykrywane; faza udostępniana w wyjściu.
-* **Koperta Fazy 2 zachowana**: hash, podpis, klucz publiczny i podpis certyfikatu zachowane jako ciągi Base64 dla narzędzi compliance.
 
 ***
 
@@ -53,7 +52,7 @@ Wszystkie pola używają prefiksu `zatca_`:
 | `zatca_public_key` | Klucz publiczny — tylko Faza 2, Base64 |
 | `zatca_certificate_signature` | Podpis certyfikatu — tylko Faza 2, Base64 |
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Poza zakresem**: DocBits nie weryfikuje podpisu kryptograficznego, hasha ani łańcucha certyfikatów. Ta weryfikacja to osobna kwestia compliance i powinna być obsługiwana przez certyfikowany przez ZATCA stos e-fakturowania.
 {% endhint %}
 
@@ -70,17 +69,6 @@ Wszystkie pola używają prefiksu `zatca_`:
 }
 ```
 
-***
+### Jak włączyć
 
-### Jak włączyć funkcję
-
-Parsowanie ZATCA Fatoora jest objęte ogólnym przełącznikiem **Ekstrakcja kodów kreskowych / QR** — nie jest wymagana konfiguracja specyficzna dla standardu.
-
-1. **Otwórz Ustawienia**:
-   * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
-2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   * Ustaw przełącznik na włączony.
-
-Pełną listę standardów płatniczych kodów QR znajdziesz na stronie [Przegląd](./README.md).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).

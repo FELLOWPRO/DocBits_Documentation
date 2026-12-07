@@ -1,17 +1,6 @@
 # Wyszukiwanie danych podstawowych
 
-## Samouczek wideo: Dane główne i listy wartości
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pl.mp4" %}
-Źródła danych głównych, listy wartości i ustawienia danych głównych w DocBits
-{% endembed %}
-
-Film pokazuje źródła danych głównych, listy wartości oraz ustawienia danych głównych typu dokumentu.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-**Wyszukiwanie danych podstawowych** (pasek boczny: **Lookup Master Data**) umożliwia przeglądanie danych podstawowych, których DocBits używa do walidacji danych wyodrębnionych z dokumentów względem systemu ERP, oraz zarządzanie nimi. Jest to niezbędne do precyzyjnego PO matchingu, walidacji dostawców i automatycznego uzupełniania pól. Otwórz tę stronę z poziomu **Ustawienia → Przetwarzanie dokumentów → Lookup Master Data**.
+**Wyszukiwanie danych podstawowych** (pozycja paska bocznego: **Lookup Master Data**) umożliwia przeglądanie danych podstawowych, których DocBits używa do walidacji danych wyodrębnionych z dokumentów względem systemu ERP, oraz zarządzanie nimi. Jest to niezbędne do precyzyjnego PO matchingu, walidacji dostawców i automatycznego uzupełniania pól. Otwórz tę stronę z poziomu **Ustawienia → Przetwarzanie dokumentów → Lookup Master Data** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-pl.png" alt="Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami."><figcaption><p>Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami.</p></figcaption></figure>
 
@@ -54,6 +43,19 @@ Kliknij **Settings** (ikona koła zębatego) w lewym dolnym rogu panelu źróde�
 
 **Delete Purchase Order After** – wybierz, kiedy zamknięte zamówienia zakupu mają zostać usunięte. Po wybranym okresie rekordy są usuwane automatycznie.
 
+{% hint style="warning" %}
+Usunięte zamówienia zakupu nie są już dostępne do dopasowania PO. Wybierz okres dłuższy niż czas, w którym mogą jeszcze nadejść faktury do tych zamówień.
+{% endhint %}
+
 {% hint style="info" %}
 Aby dowiedzieć się, jak wczytać dane podstawowe do DocBits, zobacz [Importowanie danych podstawowych](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Samouczki wideo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pl.mp4" %}
+Źródła danych głównych, listy wartości i ustawienia danych głównych w DocBits
+{% endembed %}
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

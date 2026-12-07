@@ -1,18 +1,18 @@
 # SPAYD / Krótki deskryptor płatności (Czeski)
 
+{% hint style="info" %}
+Ta strona jest odniesieniem do nazw wyodrębnianych pól, które są zwracane w odpowiedzi API dokumentu. Przydaje się głównie partnerom integracyjnym oraz przy mapowaniu pól w eksportach i walidacji.
+{% endhint %}
+
 ## Przegląd
 
 **SPAYD** (Short Payment Descriptor), znany również jako **SPD**, to standardowy kod QR płatności zdefiniowany przez Czeskie Stowarzyszenie Banków. Drukowany jest na praktycznie każdej czeskiej fakturze biznesowej i używany częściowo również na Słowacji. DocBits dekoduje payloady SPAYD i zwraca pełną instrukcję płatności — włączając czeskie specyficzne symbole (variable, specific, constant) — w odpowiedzi API dokumentu.
 
+Te kody mają znaczenie tylko wtedy, gdy Twoje dokumenty faktycznie je zawierają; są rozpoznawane automatycznie, a w przeciwnym razie ignorowane.
+
 ### Przegląd funkcji
 
 Payload SPAYD to lista par klucz:wartość oddzielonych gwiazdkami. Wartości są kodowane procentowo, więc imiona odbiorców i wiadomości w UTF-8 są zachowywane. DocBits obsługuje popularny wariant `ACC` (IBAN plus opcjonalny BIC, oddzielone `+`), `ALT-ACC` (alternatywne IBAN-y oddzielone przecinkami) i zachowuje nieznane klucze specyficzne dla dostawcy w dedykowanym polu (`spayd_raw_pairs`), dzięki czemu konsumenci downstream nigdy nie tracą danych.
-
-#### Kluczowe korzyści
-
-* **Pełne pokrycie czeskich płatności**: IBAN/BIC oraz symbole VS/SS/KS są wyodrębniane do nazwanych pól.
-* **Unicode-safe**: kodowane procentowo imiona odbiorców i wiadomości UTF-8 przechodzą bez szkody.
-* **Forward-compatible**: nieznane klucze są zachowywane w `spayd_raw_pairs`.
 
 ***
 
@@ -57,17 +57,6 @@ Wszystkie pola używają prefiksu `spayd_`:
 }
 ```
 
-***
+### Jak włączyć
 
-### Jak włączyć funkcję
-
-Parsowanie SPAYD jest objęte ogólnym przełącznikiem **Ekstrakcja kodów kreskowych / QR** — nie jest wymagana konfiguracja specyficzna dla standardu.
-
-1. **Otwórz Ustawienia**:
-   * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów**, a następnie **Moduł**.
-2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   * Ustaw przełącznik na włączony.
-
-Pełną listę standardów płatniczych kodów QR znajdziesz na stronie [Przegląd](./README.md).
+Nie jest wymagana konfiguracja specyficzna dla standardu. Analiza jest objęta ogólnym przełącznikiem modułu **Ekstrakcja kodów kreskowych / QR**. Kroki znajdziesz w [Jak włączyć Ekstrakcję kodów kreskowych / QR](README.md#jak-włączyć-ekstrakcję-kodów-kreskowych--qr), a przegląd wszystkich standardów w [Standardy płatniczych kodów QR](README.md#standardy-płatniczych-kodów-qr).

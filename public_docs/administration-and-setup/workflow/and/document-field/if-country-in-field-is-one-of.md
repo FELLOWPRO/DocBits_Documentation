@@ -29,7 +29,7 @@ Os nomes dos países apresentados como código são valores de entrada fixos par
 
 ## Limites e verificações
 
-`false` não inverte a comparação. Com essa definição, mesmo um país correspondente não produz uma condição positiva. Para verificar a condição oposta, selecione `isnot` com `true`.
+`false` não inverte a comparação. Com essa definição, mesmo um país correspondente não produz uma condição positiva. Para verificar a condição oposta, selecione **Não é** com `true`.
 
 Trate separadamente campos ausentes e valores de país vazios; eles podem devolver um resultado de dados em falta em vez de uma falta de correspondência normal.
 

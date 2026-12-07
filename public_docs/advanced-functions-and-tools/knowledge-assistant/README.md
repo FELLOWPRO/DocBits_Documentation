@@ -27,13 +27,13 @@ Todos os exemplos nesta secção utilizam **dados de demonstração inventados**
 * **Receber «não está nos documentos» em vez de um número inventado.** Se a informação não estiver nos documentos carregados, o assistente indica-o. É uma resposta útil: o documento está em falta.
 * **Ler digitalizações e fotografias de documentos.** Os PDF digitalizados são lidos por reconhecimento de texto e podem depois ser pesquisados e consultados.
 * **Perguntar no seu idioma.** Nos nossos testes, a resposta seguiu o idioma da pergunta (testado em alemão, inglês e francês), mesmo quando o documento estava escrito noutro idioma.
-* **Começar com um modelo setorial.** Um administrador ativa um modelo para oito setores e obtém bases de conhecimento e assistentes prontos a usar. Consulte [Modelos setoriais](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/industry-templates).
+* **Começar com um modelo setorial.** Um administrador ativa um modelo para oito setores e obtém bases de conhecimento e assistentes prontos a usar. Consulte [Modelos setoriais](industry-templates/README.md).
 
 ## Como funciona em quatro passos
 
-1. **Um administrador ativa o Company Brain** para a sua organização e, se pretendido, um modelo setorial. Consulte [Tarefas e onde encontrá-las](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them#switch-on-company-brain-administrator).
+1. **Um administrador ativa o Company Brain** para a sua organização e, se pretendido, um modelo setorial. Consulte [Tarefas e onde encontrá-las](tasks-and-where-to-find-them.md#).
 2. **Carrega documentos** numa base de conhecimento (PDF, PDF digitalizados, Word, Excel, Markdown, texto, fotografias).
-3. **Faz uma pergunta no chat** e escolhe um agente. Consulte [Escolher o agente certo](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent).
+3. **Faz uma pergunta no chat** e escolhe um agente. Consulte [Escolher o agente certo](choose-the-right-agent.md).
 4. **Abre a fonte** por baixo da resposta e confirma o valor no documento.
 
 ## O que não é
@@ -45,26 +45,26 @@ O Company Brain é uma **ferramenta de investigação com fontes**. Não substit
 * Não **substitui relatórios e dashboards do DocBits**. Totais, listas e filtros sobre muitos documentos («todas as faturas em aberto acima de 10 000 EUR») provêm do dashboard do DocBits e dos campos extraídos.
 * Não é **um sistema validado**. Em áreas regulamentadas, por exemplo nas ciências da vida, utilize-o apenas como ferramenta de consulta.
 
-Leia [O que pode e não pode fazer](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) antes de confiar nele para decisões importantes.
+Leia [O que pode e não pode fazer](what-it-can-and-cannot-do.md) antes de confiar nele para decisões importantes.
 
 ## Nesta secção
 
 | Página | Para que serve |
 | --- | --- |
-| [Tarefas e onde encontrá-las](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them) | Saber onde clicar para cada tarefa: configurar, carregar, perguntar, verificar fontes e gerir bases de conhecimento |
-| [Escolher o agente certo](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent) | Compreender os agentes integrados e escolher o mais adequado para a sua pergunta |
+| [Tarefas e onde encontrá-las](tasks-and-where-to-find-them.md) | Saber onde clicar para cada tarefa: configurar, carregar, perguntar, verificar fontes e gerir bases de conhecimento |
+| [Escolher o agente certo](choose-the-right-agent.md) | Compreender os agentes integrados e escolher o mais adequado para a sua pergunta |
 | [Rever os tipos de ligação](review-connection-types.md) | Aprovar, alterar ou rejeitar os tipos de ligação que o assistente propõe para o grafo de conhecimento e anular cada decisão |
 | [Escolher de onde vem uma ligação](set-connection-source.md) | Permitir um tipo de ligação ou um tipo de elemento apenas a partir de determinadas fontes, por exemplo encomendas só da tabela |
-| [Pedir no chat a explicação de diferenças nas unidades de medida](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/uom-reconcile) | Perguntar por que motivo a quantidade, unidade ou preço de uma fatura difere da encomenda, receção e conhecimento de embarque, e ler a resposta |
-| [Pedir no chat a explicação dos tempos de processamento de faturas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/invoice-processing-times) | Perguntar por que motivo uma fatura foi paga com atraso e ler a resposta com os dias por etapa |
-| [Configurar os tempos de processamento de faturas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/invoice-processing-times-setup) | Administradores: ativar a função por organização e verificá-la |
-| [Configurar a reconciliação de unidades de medida](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/uom-reconcile-setup) | Administradores: ativar a função por organização e verificar os dados mestres e as tolerâncias |
-| [Resolução de problemas](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/troubleshooting) | Procurar um sintoma e a ação que ajuda a resolvê-lo |
-| [O que pode e não pode fazer](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) | Compreender os limites e o que foi testado |
+| [Pedir no chat a explicação de diferenças nas unidades de medida](uom-reconcile.md) | Perguntar por que motivo a quantidade, unidade ou preço de uma fatura difere da encomenda, receção e conhecimento de embarque, e ler a resposta |
+| [Pedir no chat a explicação dos tempos de processamento de faturas](invoice-processing-times.md) | Perguntar por que motivo uma fatura foi paga com atraso e ler a resposta com os dias por etapa |
+| [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md) | Administradores: ativar a função por organização e verificá-la |
+| [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md) | Administradores: ativar a função por organização e verificar os dados mestres e as tolerâncias |
+| [Resolução de problemas](troubleshooting.md) | Procurar um sintoma e a ação que ajuda a resolvê-lo |
+| [O que pode e não pode fazer](what-it-can-and-cannot-do.md) | Compreender os limites e o que foi testado |
 | [Modelos, limites e glossário](models-limits-glossary.md) | Ver que tipos de modelos são usados, onde fica guardado o grafo de conhecimento, os seus limites e os termos usados |
-| [Utilizar a pesquisa web no assistente](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/web-search-use) | Utilizadores: fazer perguntas que exijam informação pública, ler as fontes e conhecer os limites |
-| [Ativar e controlar a pesquisa web](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/web-search-admin) | Administradores: ativar a pesquisa web opcional, definir a confirmação e compreender a proteção de dados e os limites |
-| [Modelos setoriais](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/industry-templates) | Ver o que o modelo do seu setor oferece, com exemplos de perguntas |
+| [Utilizar a pesquisa web no assistente](web-search-use.md) | Utilizadores: fazer perguntas que exijam informação pública, ler as fontes e conhecer os limites |
+| [Ativar e controlar a pesquisa web](web-search-admin.md) | Administradores: ativar a pesquisa web opcional, definir a confirmação e compreender a proteção de dados e os limites |
+| [Modelos setoriais](industry-templates/README.md) | Ver o que o modelo do seu setor oferece, com exemplos de perguntas |
 
 {% hint style="warning" %}
 Os documentos de demonstração utilizados nos nossos testes são curtos e limpos. Apenas um projeto-piloto com os seus próprios documentos poderá mostrar como o assistente funciona, por exemplo com contratos longos, escrita manual ou cópias de fraca qualidade.

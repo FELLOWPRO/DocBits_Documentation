@@ -32,7 +32,7 @@ Este cartão de fluxo de trabalho foi concebido para avaliar se um documento cor
 
 ## Conclusão:
 
-O cartão de fluxo de trabalho "Document Type Comparison" é essencial para garantir que os fluxos de trabalho prosseguem com base no tipo de documento que está a ser processado. Ao comparar o tipo de documento, ajuda as organizações a automatizar tarefas de encaminhamento e processamento de documentos, assegurando que os documentos são tratados de forma adequada com base no seu tipo.
+O cartão de fluxo de trabalho **Tipo de documento** permite que um fluxo de trabalho prossiga apenas para os tipos de documento que indicar. Ao comparar o tipo de documento, ajuda as organizações a automatizar tarefas de encaminhamento e processamento de documentos, assegurando que os documentos são tratados de forma adequada com base no seu tipo.
 
 <!-- workflow-card-practical-example-20261021 -->
 

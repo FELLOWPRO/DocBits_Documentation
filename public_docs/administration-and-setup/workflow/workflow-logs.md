@@ -91,7 +91,7 @@ Cada linha da tabela representa uma execução de Workflow e inclui:
 
 Clicar na **seta** à esquerda de cada linha expande a **vista de detalhe do Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-pt.png" alt="Linha de registo de Workflow expandida com o cartão Quando… com uma marca de verificação, um cartão Então… a cinzento que não foi executado e os registos de cartões" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vista de Detalhe do Workflow**
 

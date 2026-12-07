@@ -17,14 +17,14 @@ O `{{magic_link}}` é um espaço reservado que é substituído dinamicamente por
 #### Acessando o Editor de Modelos de E-mail
 
 1. **Navegue até Modelos de E-mail**:
-   * Vá para a seção **Modelos de E-mail** no menu principal.
+   * Abra **Configurações → Comunicação e notificações → Modelos de e-mail**.
 2. **Selecione um Modelo para Editar**:
    * Escolha o modelo de e-mail que você deseja editar clicando no nome do modelo (por exemplo, "Supplier Invitation Email").
 3. **Edite o Modelo**:
    * O editor permite modificar tanto o código HTML quanto o design visual do e-mail.
    * Você pode alternar entre a edição visual e a edição de código usando as abas fornecidas.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/editing-email-templates-20261207-pt.png" alt="Editor de modelos de e-mail com os campos Nome, Tipo de documento e Assunto, a opção Incluir documento como anexo e a barra de ferramentas do editor"><figcaption></figcaption></figure>
 
 #### Definindo `{{magic_link}}` como um Link
 

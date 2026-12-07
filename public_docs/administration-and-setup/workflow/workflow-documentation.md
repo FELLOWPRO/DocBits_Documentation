@@ -163,7 +163,7 @@ Se você quiser adicionar todas as sobretaxas como um desconto negativo na colun
 
 Após calcular as sobretaxas, você pode querer notificar um usuário específico para autorizar a confirmação de pedido. Para isso, você pode usar o notification card.
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Workflow Notification Card"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-pt.png" alt="Cartão Tarefa na seção Então… de um rascunho de Workflow não guardado"><figcaption></figcaption></figure>
 
 Dependendo das configurações, o usuário recebe uma nova tarefa atribuída no DocBits e, opcionalmente, um e-mail para notificá-lo sobre sua nova tarefa.
 

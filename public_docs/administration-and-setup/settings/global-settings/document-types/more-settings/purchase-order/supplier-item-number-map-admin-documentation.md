@@ -1,43 +1,34 @@
-# Supplier Item Number Map - Admin Documentation
+# Supplier Item Number Map
 
-## **Overview**
+## Overview
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+The **Supplier Item Number Map** is a table of the assignments between your internal item numbers and the item numbers that a supplier uses for the same product. DocBits uses these assignments during purchase order matching, so that an invoice line that carries the supplier's item number can be matched to the purchase order line that carries your item number. As an administrator you can review the table and delete incorrect assignments.
 
-As an admin, you have the ability to view and manage the mappings between internal item numbers and supplier item numbers. This feature ensures that discrepancies between your system and your suppliers' systems are handled efficiently. You can review, edit, and delete incorrect mappings to maintain data accuracy.
+## Where to find it
 
-<figure><img src="../../../../../../.gitbook/assets/supplier_item_number_map_interface.png" alt="Supplier Item Number Map table with supplier ID, item number and supplier item number columns, delete actions and pagination"><figcaption></figcaption></figure>
+Go to **Settings → Document Processing → Document Types**, select the gear icon (**More Settings**) on the document type card and scroll to the **Supplier Item Number Map** card at the end of the page, below the Purchase Order settings.
 
-**Accessing the Supplier Item Number Map**
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map.png" alt="The Supplier Item Number Map table"><figcaption><p>The Supplier Item Number Map in the document type settings.</p></figcaption></figure>
 
-1. **Navigate to Settings:**
-   * Go to the **Settings** section in your admin dashboard.
-2. **Access Document Types:**
-   * Under **Settings**, select **Document Types**.
-3. **More Settings:**
-   * Click on **More Settings** to access additional configuration options.
-4. **Supplier Item Number Map:**
-   * In the **More Settings** section, you will find the **Supplier Item Number Map** table. This table lists all the current mappings between your internal item numbers and the corresponding supplier item numbers.
+## The table
 
-## **Managing Item Number Mappings**
+| Column | Meaning |
+| --- | --- |
+| **Supplier ID** | Identifier of the supplier. |
+| **Item Number** | Your internal item number. |
+| **Supplier Item Number** | The item number the supplier uses for the same product. |
+| **Action** | Delete the assignment (trash can icon). |
 
-1. **Viewing Mappings:**
-   * The table displays the following columns:
-     * **Supplier ID:** The unique identifier for the supplier.
-     * **Item Number:** Your internal item number for the product.
-     * **Supplier Item Number:** The corresponding item number used by the supplier.
-     * **Action:** Options to manage the mappings.
-2. **Deleting Incorrect Mappings:**
-   * If you identify an incorrect mapping, you can delete it by clicking the trash can icon (🗑) in the **Action** column.
-   * A confirmation prompt will appear to ensure that you want to delete the mapping.
-3. **Editing Mappings:**
-   * (If applicable) You may also have the option to edit existing mappings to correct any discrepancies. This could involve clicking on the item or supplier number to make changes.
+Use the search field above the table (**Search by column**) to find an entry by supplier ID, item number or supplier item number.
 
-## **Example Workflow**
+## Delete an incorrect assignment
 
-1. **Identify Discrepancies:**
-   * Regularly review the **Supplier Item Number Map** to identify any discrepancies or incorrect mappings.
-2. **Delete Incorrect Mappings:**
-   * For any incorrect mappings, click the trash can icon to delete them.
-3. **Re-enter Correct Mappings:**
-   * Ensure that correct mappings are entered either manually during the next transaction or by editing the existing entries if the system supports it.
+1. Find the entry with the search field.
+2. Click the trash can icon in the **Action** column.
+3. Confirm the prompt.
+
+The table cannot be edited in place. Delete an assignment when it is wrong, because an incorrect assignment can lead to lines being matched to the wrong item. Review the table after a supplier changes its item numbering.
+
+{% hint style="warning" %}
+Deleting an entry cannot be undone from this table. Check the supplier ID and both item numbers before you confirm.
+{% endhint %}

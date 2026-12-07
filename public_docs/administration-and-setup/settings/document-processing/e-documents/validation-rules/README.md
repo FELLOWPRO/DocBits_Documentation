@@ -2,13 +2,13 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/en.mp4" %}
 
-The **E-Invoice Validation** page (**Settings → E-Documents → E-Invoice Validation**, path `/settings/einvoice-validation`; earlier called _Validation Rules_) controls how DocBits validates incoming e-invoices. It is based on the official **KoSIT XRechnung + ZUGFeRD** rule set plus the validator's in-house finding codes, and lets you override the severity of each rule for your organization.
+The **E-Invoice Validation** page (**Settings → Document Processing → E-Documents → E-Invoice Validation**; earlier called _Validation Rules_) controls how DocBits validates incoming e-invoices. It is based on the official **KoSIT XRechnung + ZUGFeRD** rule set plus additional DocBits checks, and lets you override the severity of each rule for your organization.
 
 > This page is for **e-invoices** (XRechnung, ZUGFeRD, Factur-X). It is not the same as **Data Validation Rules**, which check extracted document fields.
 
 ## What is on this page
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-en-20261104.png" alt="Validation and blocking per document type. Configured names are hidden. Dev example."><figcaption><p>Validation and blocking per document type. Configured names are hidden. Dev example.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-en-20261104.png" alt="Validation and blocking per document type"><figcaption><p>Validation and blocking per document type.</p></figcaption></figure>
 
 | Topic                                                                   | What it does                                                                                                                             | Who                             |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

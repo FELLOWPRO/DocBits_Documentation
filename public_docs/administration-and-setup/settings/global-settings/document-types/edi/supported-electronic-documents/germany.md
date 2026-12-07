@@ -6,21 +6,9 @@ description: >-
 
 # Germany
 
-Use this guide to identify the configured family and version scope before testing a source file.
+Use this guide to see which e-invoice formats DocBits has configured for Germany, which versions and syntaxes the entries cover, and where to find them in the settings. It tells you what to check before you test an incoming Germany e-invoice.
 
 [All countries and support scope](./)
-
-## Country explainer
-
-Localized narration and WebVTT captions explain format selection, configuration and acceptance checks.
-
-This read-only walkthrough shows the country’s existing DocBits configuration. Check the effective source and active version, then validate representative invoices, credit notes and exports in your own organisation.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/en.mp4" %}
-
-[Germany — Country explainer](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/en.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/en.vtt)
 
 ## Variants and version limits
 
@@ -30,60 +18,56 @@ XRechnung has thirteen version labels from 1.0 to 3.0.2, each in CII and UBL. ZU
 
 Syntax, publication version and profile are different choices. Do not infer a Factur-X publication from the shared 1p0 marker.
 
-The tables record a development-catalogue check on 17 October 2026 and the corresponding processing code. They describe available rules and configuration components, not a certification of every file, legal requirement or production rollout. Your organization can override the defaults.
+## Formats and components
 
-## Inspected rule and component matrix
+Every format in the table has all four components (recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
 
-| Exact format label               | Rule document key    | Available components |
-| -------------------------------- | -------------------- | -------------------- |
-| `EDNA UTILITY CII`               | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.0 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.0 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.1 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.1 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2.1 CII`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2.1 UBL`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2.2 CII`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 1.2.2 UBL`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.0 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.0 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.0.1 CII`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.0.1 UBL`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.1 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.1 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.2 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.2 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.3 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 2.3 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0 CII`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0 CII CREDITNOTE`   | `CREDIT_NOTE`        | C / T / P / E        |
-| `XRECHNUNG 3.0 UBL`              | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0.1 CII`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0.1 CII CREDITNOTE` | `CREDIT_NOTE`        | C / T / P / E        |
-| `XRECHNUNG 3.0.1 UBL`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0.2 CII`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG 3.0.2 CII CREDITNOTE` | `CREDIT_NOTE`        | C / T / P / E        |
-| `XRECHNUNG 3.0.2 UBL`            | `INVOICE`            | C / T / P / E        |
-| `XRECHNUNG ORDER`                | `PURCHASE_ORDER`     | C / T / P / E        |
-| `XRECHNUNG ORDER RESPONSE`       | `ORDER_CONFIRMATION` | C / T / P / E        |
-| `ZUGFERD 1.0 BASIC`              | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 1.0 COMFORT`            | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 1.0 EXTENDED`           | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 2.2`                    | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 2.3.2`                  | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 2.4`                    | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 2.5 CII`                | `INVOICE`            | C / T / P / E        |
-| `ZUGFERD 2.5 UBL`                | `INVOICE`            | C / T / P / E        |
+### XRechnung
 
-C = classification, T = Transformation, P = Preview, E = Extraction Paths. The document key is the rule/configuration lookup key; it does not guarantee the final stored invoice\_type. A transformation can classify a credit note through an INVOICE mapping.
+Invoice formats by version. For versions 3.0, 3.0.1 and 3.0.2 the CII format also has a separate credit-note entry.
 
-A dash means the status check did not report a dedicated component for this exact format/document key. It does not rule out a shared or fallback mapping. Verify the effective resolver and a representative file before relying on that path.
+| Version | CII | UBL | CII credit note |
+| --- | --- | --- | --- |
+| 1.0 | Yes | Yes | - |
+| 1.1 | Yes | Yes | - |
+| 1.2 | Yes | Yes | - |
+| 1.2.1 | Yes | Yes | - |
+| 1.2.2 | Yes | Yes | - |
+| 2.0 | Yes | Yes | - |
+| 2.0.1 | Yes | Yes | - |
+| 2.1 | Yes | Yes | - |
+| 2.2 | Yes | Yes | - |
+| 2.3 | Yes | Yes | - |
+| 3.0 | Yes | Yes | Yes |
+| 3.0.1 | Yes | Yes | Yes |
+| 3.0.2 | Yes | Yes | Yes |
 
-### Additional configuration labels
+### XRechnung order documents
 
-These labels have configuration entries but no standalone classification rule in the inspected catalogue. A generic family or identity refinement may select a compatible path. Their presence alone does not prove automatic detection of that publication or profile.
+| Format | Document type |
+| --- | --- |
+| `XRECHNUNG ORDER` | Purchase order |
+| `XRECHNUNG ORDER RESPONSE` | Order confirmation |
+
+### ZUGFeRD and others
+
+| Format | Document type |
+| --- | --- |
+| `EDNA UTILITY CII` | Invoice |
+| `ZUGFERD 1.0 BASIC` | Invoice |
+| `ZUGFERD 1.0 COMFORT` | Invoice |
+| `ZUGFERD 1.0 EXTENDED` | Invoice |
+| `ZUGFERD 2.2` | Invoice |
+| `ZUGFERD 2.3.2` | Invoice |
+| `ZUGFERD 2.4` | Invoice |
+| `ZUGFERD 2.5 CII` | Invoice |
+| `ZUGFERD 2.5 UBL` | Invoice |
+
+<details>
+
+<summary>Additional configuration labels</summary>
+
+These labels have configuration entries but no standalone recognition rule. A generic family or identity refinement may select a compatible path. Their presence alone does not prove automatic detection of that publication or profile.
 
 * `ZUGFERD 1.0`
 * `ZUGFERD 2.1 BASIC`
@@ -123,29 +107,25 @@ These labels have configuration entries but no standalone classification rule in
 * `ZUGFERD 2.5 UBL EXTENDED`
 * `ZUGFERD 2.5 UBL MINIMUM`
 
-### Factur-X / ZUGFeRD: do not invent a publication version
+</details>
 
-A harmonized CII Guideline ID can identify a family and profile while sharing the same 1p0 marker across several releases. Factur-X XMP Version 1.0 is a schema marker, not a publication such as 1.08 or 1.09. ZUGFeRD XMP can declare its version. When authoritative metadata is absent, keep the generic family result and confirm the original file with the sender.
+For the rules on Factur-X and ZUGFeRD version numbers, see [Factur-X / ZUGFeRD: do not invent a publication version](README.md#factur-x--zugferd-do-not-invent-a-publication-version).
 
-MINIMUM and BASIC WL can omit line-item information needed downstream. BASIC, EN16931/COMFORT and EXTENDED offer different data coverage. A more extensive profile can carry fields that your extraction mapping does not use. Check required fields with actual examples.
+## Video walkthrough
 
-## Find the mapping in DocBits
+This short video walks through the format selection and the configuration for Germany.
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-germany-en.png" alt="Germany: XRECHNUNG 3.0 CII"><figcaption><p>Real development UI: the representative format and its available configuration components. Other versions are listed in the matrix.</p></figcaption></figure>
-
-## Acceptance checks
-
-A component check confirms configuration presence. It is not an end-to-end processing test for every version. Test the exact payload and the invoice or credit-note path required by your integration.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_germany/v2/en.mp4" %}
 
 ## Check a format in your organization
 
-1. Keep the original XML or the PDF with its embedded XML. Read the namespace, schema or customization identifier and the declared version/profile.
-2. Open Settings → Document Types → E-Doc for the applicable business document. Search for the exact electronic-document format shown in the guide.
-3. Check the effective Default or Custom source and its active configuration version. Inspect Transformation, Preview and Extraction Paths. Saving a draft does not activate it.
-4. Test representative source files for each syntax, version and business document you need. Verify key fields, amounts, tax, invoice/credit-note classification and the ERP export.
-5. Confirm validation policy and transport separately. Preserve custom mappings and check approvals and export history before restarting existing documents.
+Keep the original XML (or the PDF with its embedded XML) and read the declared version or profile from it. Then open **Settings → Document Processing → Document Types → Invoice → E-Doc** and search for the exact format label from the table above. The general procedure, including testing and safe activation, is described in [Check a format in your organization](README.md#check-a-format-in-your-organization). What the components mean is explained under [Read the support matrix correctly](README.md#read-the-support-matrix-correctly).
 
 ## Related format reference
+
+<details>
+
+<summary>Detail pages for each format</summary>
 
 * [🇩🇪 XRECHNUNG 1.0 CII](xrechnung-1-0-cii.md)
 * [🇩🇪 XRECHNUNG 1.0 UBL](xrechnung-1-0-ubl.md)
@@ -181,3 +161,5 @@ A component check confirms configuration presence. It is not an end-to-end proce
 * [🇩🇪 ZUGFERD 2.3](zugferd-2-3.md)
 * [🇩🇪 ZUGFERD 2.3.2](zugferd-2-3-2.md)
 * [🇩🇪 ZUGFERD 2.5](zugferd-2-5.md)
+
+</details>

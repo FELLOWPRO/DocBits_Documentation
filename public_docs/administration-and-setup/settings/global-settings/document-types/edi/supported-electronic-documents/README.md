@@ -6,67 +6,78 @@ description: >-
 
 # eDocs formats, versions and country guides
 
-Start with the source document and the matching country guide. A country name alone does not identify a file format. A version label, XML syntax and a business profile describe different things.
+Electronic invoices arrive in many formats. This page and the country guides help you find out whether DocBits has a configuration for the format you receive, which versions are available and where to find them in the settings. Start with the source document and the matching country guide. A country name alone does not identify a file format.
 
 {% hint style="info" %}
-The tables record a development-catalogue check on 17 October 2026 and the corresponding processing code. They describe available rules and configuration components, not a certification of every file, legal requirement or production rollout. Your organization can override the defaults.
+The guides describe the available rules and configuration components, not a certification of every file, legal requirement or production rollout. Your organization can override the defaults.
 {% endhint %}
 
 ## Read the support matrix correctly
 
-* Family: the electronic-document format, such as XRechnung, Factur-X, KSeF or CFDI.
-* Syntax: the actual payload, such as UBL XML, CII XML or a PDF with embedded XML. A PDF scan, JSON export or QR image is not an equivalent XML payload.
-* Version: the declared publication or schema release. A generic family label does not establish support for every release.
-* Profile: a business or data subset, such as BASIC, EN16931, EXTENDED or self-billing. A profile is not a publication version.
-* Rule and components: classification, Transformation, Preview and Extraction Paths are separate. A configured profile does not necessarily have its own classification rule.
-* Validation and transmission: rendering or extracting a file does not by itself verify all legal rules, signatures, tax clearance or network delivery.
+A format has four independent properties. Examples:
+
+* **Family:** the electronic-document format, for example XRechnung, Factur-X, KSeF or CFDI.
+* **Syntax:** the actual payload, for example CII XML, UBL XML or a PDF with embedded XML. A PDF scan, JSON export or QR image is not an equivalent XML payload.
+* **Version:** the declared publication or schema release, for example 3.0.2 for XRechnung. A generic family label does not establish support for every release.
+* **Profile:** a business or data subset, for example BASIC, EN16931, EXTENDED or self-billing. A profile is not a publication version.
+
+Every format in the country guides is shown with its **components**. Each component is a separate configuration step:
+
+| Component | What it does |
+| --- | --- |
+| Recognition | DocBits identifies the file as this format and business document. |
+| Transformation | Converts the source XML into a structured XML tree. |
+| Preview | Defines the readable view of the document. |
+| Extraction Paths | Fills DocBits fields and table columns from the transformed XML. |
+
+A configured profile does not necessarily have its own recognition rule. The document type shown in a country guide is the type under which the configuration is looked up; a Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored type. Rendering or extracting a file also does not by itself verify all legal rules, signatures, tax clearance or network delivery.
 
 ## Country guides
 
-The overview links to 39 country guides and one international guide. Each guide lists exact format labels and configuration components, followed by available DocBits screenshots, videos and acceptance checks.
+The table links to the guide of each country or region and to one international guide. Each guide lists the exact format labels as they appear in DocBits, the document types and the available components.
 
-| Country / region                                | Families and version scope                                                                                                                        | Catalogue result |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
-| [Austria](austria.md)                           | ebInterface 4.3, 5.0, 6.0 and 6.1 have separate entries.                                                                                          | Entries found    |
-| [Denmark](denmark.md)                           | OIOUBL 2.1 is the named Danish entry.                                                                                                             | Entries found    |
-| [Finland](finland.md)                           | Finvoice 1.3, 2.0, 2.01 and 3.0 have separate entries. TEAPPSXML is another family.                                                               | Entries found    |
-| [France](france.md)                             | Factur-X has generic and release-specific entries, including 1.0.05, 1.08 and 1.09. VRBL FR CIUS 1.0 is separate.                                 | Entries found    |
-| [Germany](germany.md)                           | XRechnung has thirteen version labels from 1.0 to 3.0.2, each in CII and UBL. ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries.       | Entries found    |
-| [Italy](italy.md)                               | FatturaPA is the configured Italian family.                                                                                                       | Entries found    |
-| [Netherlands](netherlands.md)                   | SI-UBL 2.0 has a dedicated entry.                                                                                                                 | Entries found    |
-| [Norway](norway.md)                             | EHF Invoice 3.0 is listed alongside EHF Order, Order Response and Despatch Advice.                                                                | Entries found    |
-| [Poland](poland.md)                             | KSeF has generic, FA2 and FA3 entries.                                                                                                            | Entries found    |
-| [Slovenia](slovenia.md)                         | e-SLOG 1.6 and 2.0 have separate entries.                                                                                                         | Entries found    |
-| [Spain](spain.md)                               | Facturae has generic, 3.2, 3.2.1 and 3.2.2 entries.                                                                                               | Entries found    |
-| [Sweden](sweden.md)                             | Svefaktura 1.0 is the named Swedish entry.                                                                                                        | Entries found    |
-| [Australia](australia.md)                       | PINT A-NZ has invoice and credit-note rule entries shared with New Zealand.                                                                       | Entries found    |
-| [New Zealand](new-zealand.md)                   | PINT A-NZ has invoice and credit-note rule entries shared with Australia.                                                                         | Entries found    |
-| [India](india.md)                               | India GST E-Invoice and GST CreditNote have separate entries.                                                                                     | Entries found    |
-| [Indonesia](indonesia.md)                       | Indonesia E-Faktur is the configured family.                                                                                                      | Entries found    |
-| [China](china.md)                               | The catalogue includes Fapiao, E-Fapiao, General VAT Invoice and Special VAT Invoice.                                                             | Entries found    |
-| [Japan](japan.md)                               | JP PINT and JP PINT Self-Billing are separate entries.                                                                                            | Entries found    |
-| [South Korea](korea.md)                         | Korea E-Tax Invoice and Korea NTS are configured families.                                                                                        | Entries found    |
-| [Malaysia](malaysia.md)                         | MyInvois has invoice and credit-note rule entries.                                                                                                | Entries found    |
-| [Philippines](philippines.md)                   | Philippines EIS is the configured family.                                                                                                         | Entries found    |
-| [Singapore](singapore.md)                       | InvoiceNow has invoice and credit-note entries; InvoiceNow SG is another configured label.                                                        | Entries found    |
-| [Taiwan](taiwan.md)                             | Taiwan eGUI is the configured family.                                                                                                             | Entries found    |
-| [Thailand](thailand.md)                         | Thailand E-Tax Invoice is the configured family.                                                                                                  | Entries found    |
-| [Vietnam](vietnam.md)                           | Vietnam E-Invoice is the configured family.                                                                                                       | Entries found    |
-| [Argentina](argentina.md)                       | Argentina AFIP and Factura Electronica are configured labels.                                                                                     | Entries found    |
-| [Brazil](brazil.md)                             | Brazil has NF-e, NFC-e, CT-e, NFS-e and SPED NFS-e entries. NFS-e includes versions 1.00 and 2.00 to 2.04; SPED includes 1.00.02 and 1.01.        | Entries found    |
-| [Chile](chile.md)                               | Chile DTE has invoice, credit-note and despatch-guide entries.                                                                                    | Entries found    |
-| [Colombia](colombia.md)                         | Colombia Factura Electronica and Documento Soporte have separate entries.                                                                         | Entries found    |
-| [Costa Rica](costa-rica.md)                     | The older documentation names Costa Rica, but no matching classification or configuration entry was found in the inspected development catalogue. | Not confirmed    |
-| [Ecuador](ecuador.md)                           | Ecuador SRI has generic, 1.0.0, 1.1.0, 2.0.0 and 2.1.0 entries. Withholding is a separate document type.                                          | Entries found    |
-| [Mexico](mexico.md)                             | Mexico CFDI 3.3 and 4.0 have separate entries.                                                                                                    | Entries found    |
-| [Paraguay](paraguay.md)                         | Paraguay DTE, SIFEN and SIFEN 150 are configured labels.                                                                                          | Entries found    |
-| [Peru](peru.md)                                 | Peru CPE has generic, UBL 2.0 and UBL 2.1 entries. Factura Electronica is another label.                                                          | Entries found    |
-| [Uruguay](uruguay.md)                           | Uruguay CFE has generic, 24 and 25 entries. E-Factura and E-Nota Credito are also listed.                                                         | Entries found    |
-| [Kazakhstan](kazakhstan.md)                     | Kazakhstan ESF is the configured family.                                                                                                          | Entries found    |
-| [Saudi Arabia](saudi-arabia.md)                 | ZATCA Fatoorah, Reporting, Simplified and Tax Invoice have separate entries.                                                                      | Entries found    |
-| [Turkey](turkey.md)                             | Turkey E-Fatura and E-Arsiv are separate configured families.                                                                                     | Entries found    |
-| [United Arab Emirates](united-arab-emirates.md) | UAE VAT Invoice is the configured label.                                                                                                          | Entries found    |
-| [International](international.md)               | International entries include Peppol BIS 3.0, UBL 2.1, pure CII, EDI, INVOIC02, cXML, OCI, BOD and SPS Commerce RSX 7.7.4.                        | Entries found    |
+| Country / region                                | Families and version scope |
+| --- | --- |
+| [Austria](austria.md)                           | ebInterface 4.3, 5.0, 6.0 and 6.1 have separate entries. |
+| [Denmark](denmark.md)                           | OIOUBL 2.1 is the named Danish entry. |
+| [Finland](finland.md)                           | Finvoice 1.3, 2.0, 2.01 and 3.0 have separate entries. TEAPPSXML is another family. |
+| [France](france.md)                             | Factur-X has generic and release-specific entries, including 1.0.05, 1.08 and 1.09. VRBL FR CIUS 1.0 is separate. |
+| [Germany](germany.md)                           | XRechnung has thirteen version labels from 1.0 to 3.0.2, each in CII and UBL. ZUGFeRD includes legacy profiles and 2.5 CII and UBL entries. |
+| [Italy](italy.md)                               | FatturaPA is the configured Italian family. |
+| [Netherlands](netherlands.md)                   | SI-UBL 2.0 has a dedicated entry. |
+| [Norway](norway.md)                             | EHF Invoice 3.0 is listed alongside EHF Order, Order Response and Despatch Advice. |
+| [Poland](poland.md)                             | KSeF has generic, FA2 and FA3 entries. |
+| [Slovenia](slovenia.md)                         | e-SLOG 1.6 and 2.0 have separate entries. |
+| [Spain](spain.md)                               | Facturae has generic, 3.2, 3.2.1 and 3.2.2 entries. |
+| [Sweden](sweden.md)                             | Svefaktura 1.0 is the named Swedish entry. |
+| [Australia](australia.md)                       | PINT A-NZ has invoice and credit-note rule entries shared with New Zealand. |
+| [New Zealand](new-zealand.md)                   | PINT A-NZ has invoice and credit-note rule entries shared with Australia. |
+| [India](india.md)                               | India GST E-Invoice and GST CreditNote have separate entries. |
+| [Indonesia](indonesia.md)                       | Indonesia E-Faktur is the configured family. |
+| [China](china.md)                               | The catalogue includes Fapiao, E-Fapiao, General VAT Invoice and Special VAT Invoice. |
+| [Japan](japan.md)                               | JP PINT and JP PINT Self-Billing are separate entries. |
+| [South Korea](korea.md)                         | Korea E-Tax Invoice and Korea NTS are configured families. |
+| [Malaysia](malaysia.md)                         | MyInvois has invoice and credit-note rule entries. |
+| [Philippines](philippines.md)                   | Philippines EIS is the configured family. |
+| [Singapore](singapore.md)                       | InvoiceNow has invoice and credit-note entries; InvoiceNow SG is another configured label. |
+| [Taiwan](taiwan.md)                             | Taiwan eGUI is the configured family. |
+| [Thailand](thailand.md)                         | Thailand E-Tax Invoice is the configured family. |
+| [Vietnam](vietnam.md)                           | Vietnam E-Invoice is the configured family. |
+| [Argentina](argentina.md)                       | Argentina AFIP and Factura Electronica are configured labels. |
+| [Brazil](brazil.md)                             | Brazil has NF-e, NFC-e, CT-e, NFS-e and SPED NFS-e entries. NFS-e includes versions 1.00 and 2.00 to 2.04; SPED includes 1.00.02 and 1.01. |
+| [Chile](chile.md)                               | Chile DTE has invoice, credit-note and despatch-guide entries. |
+| [Colombia](colombia.md)                         | Colombia Factura Electronica and Documento Soporte have separate entries. |
+| [Costa Rica](costa-rica.md)                     | No Costa Rica-specific format entry is configured at present. |
+| [Ecuador](ecuador.md)                           | Ecuador SRI has generic, 1.0.0, 1.1.0, 2.0.0 and 2.1.0 entries. Withholding is a separate document type. |
+| [Mexico](mexico.md)                             | Mexico CFDI 3.3 and 4.0 have separate entries. |
+| [Paraguay](paraguay.md)                         | Paraguay DTE, SIFEN and SIFEN 150 are configured labels. |
+| [Peru](peru.md)                                 | Peru CPE has generic, UBL 2.0 and UBL 2.1 entries. Factura Electronica is another label. |
+| [Uruguay](uruguay.md)                           | Uruguay CFE has generic, 24 and 25 entries. E-Factura and E-Nota Credito are also listed. |
+| [Kazakhstan](kazakhstan.md)                     | Kazakhstan ESF is the configured family. |
+| [Saudi Arabia](saudi-arabia.md)                 | ZATCA Fatoorah, Reporting, Simplified and Tax Invoice have separate entries. |
+| [Turkey](turkey.md)                             | Turkey E-Fatura and E-Arsiv are separate configured families. |
+| [United Arab Emirates](united-arab-emirates.md) | UAE VAT Invoice is the configured label. |
+| [International](international.md)               | International entries include Peppol BIS 3.0, UBL 2.1, pure CII, EDI, INVOIC02, cXML, OCI, BOD and SPS Commerce RSX 7.7.4. |
 
 ## Factur-X / ZUGFeRD: do not invent a publication version
 
@@ -77,11 +88,11 @@ MINIMUM and BASIC WL can omit line-item information needed downstream. BASIC, EN
 ## Check a format in your organization
 
 1. Keep the original XML or the PDF with its embedded XML. Read the namespace, schema or customization identifier and the declared version/profile.
-2. Open Settings → Document Types → E-Doc for the applicable business document. Search for the exact electronic-document format shown in the guide.
+2. Open **Settings → Document Processing → Document Types**, select the applicable business document (for example **Invoice**) and open **E-Doc**. Search for the exact electronic-document format shown in the guide.
 3. Check the effective Default or Custom source and its active configuration version. Inspect Transformation, Preview and Extraction Paths. Saving a draft does not activate it.
 4. Test representative source files for each syntax, version and business document you need. Verify key fields, amounts, tax, invoice/credit-note classification and the ERP export.
 5. Confirm validation policy and transport separately. Preserve custom mappings and check approvals and export history before restarting existing documents.
 
-[Acceptance checks](../credit-note-recognized-as-invoice.md)
+For credit notes that show up as invoices and for safe activation of a change, see [Acceptance checks](../credit-note-recognized-as-invoice.md).
 
-[Configure DocBits with Claude or Codex](../../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md): connection, copyable prompts, previews, versioned changes, checks and rollback.
+To review or change formats with an AI assistant, see [Configure DocBits with Claude or Codex](../../../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md). It covers the connection, copyable prompts, previews, versioned changes, checks and rollback.

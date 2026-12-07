@@ -1,6 +1,6 @@
 # eSLOG 1.6 and 2.0
 
-**eSLOG 1.6** and **eSLOG 2.0** appear as separate electronic invoice formats in DocBits. Choose the version used by your incoming Slovenian invoice. The screenshots below show the English interface in a documentation test organization. Existing row names, versions and timestamps are masked; the images do not prove that an invoice of either version has been processed successfully.
+**eSLOG 1.6** and **eSLOG 2.0** appear as separate electronic invoice formats in DocBits. Choose the version used by your incoming Slovenian invoice. See the [Slovenia guide](supported-electronic-documents/slovenia.md) for the supported formats. The screenshots below show the English interface; row names, versions and timestamps are masked.
 
 ## Find the configurations
 

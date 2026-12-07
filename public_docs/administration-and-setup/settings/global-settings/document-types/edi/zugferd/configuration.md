@@ -4,75 +4,58 @@
 DocBits E-Invoice Tutorial: Process XRechnung / ZUGFeRD (Factur-X), Validate Data & Automate Workflows
 {% endembed %}
 
-## **Supported Versions of ZUGFeRD**
+ZUGFeRD invoices work out of the box: the standard configuration is always active. Change it only if your supplier files carry values in places the default does not read, or if you need an additional field in the validation screen. This page explains where to change the three configuration steps of a ZUGFeRD format and how to put a change live safely. For the list of fields that DocBits reads by default, see the [ZUGFeRD Overview](README.md).
 
-DocBits supports all major versions of ZUGFeRD, including:
+## Supported versions
 
-* **1.0**
-* **2.0**
-* **2.1** (compliant with FACTUR-X 1.0.05)
-* **2.2**
-* **2.3** (compliant with FACTUR-X 1.07.2)
-* **2.3.2**
+DocBits supports the ZUGFeRD versions 1.0, 2.0, 2.1, 2.2, 2.3, 2.3.2, 2.4 and 2.5 (CII and UBL), each with its own E-Doc entries. See the [version table](README.md#supported-zugferd-versions) and the [Germany guide](../supported-electronic-documents/germany.md) for details.
 
-#### Standard Activation and Modification
+## Open the configuration
 
-The ZUGFeRD standard is always active by default, but you can make modifications to it if needed.
+1. Go to **Settings → Document Processing → Document Types → Invoice**.
+2. Click **E-Doc**. The list shows all available electronic document formats, grouped by country.
+3. Open the ZUGFeRD version you want to change. Every version has the three steps **Transformation**, **Preview** and **Extraction Paths**.
 
-### **Steps to Modify ZUGFeRD Settings:**
+## Which step do I change?
 
-1. Navigate to **Settings → Document Processing → Document Types → Invoice**.
-2. Click on **E-Doc**.\\
-3. A list of all available e-docs will appear.
-4. Locate the **ZUGFeRD** version you want to modify.\\
+| Step | What it does | Change it when |
+| --- | --- | --- |
+| **Transformation** | Reads the XML inside the PDF and saves the values in a new, simpler XML structure. | A value sits in a place the default does not read, or you want to derive a value. |
+| **Preview** | Produces a readable view of the document. | Only for **Factur-X**. ZUGFeRD documents use the original PDF as preview. |
+| **Extraction Paths** | Fills the DocBits fields in the validation screen, for example the invoice table. | You want another XML value in an existing DocBits field, or a new field to be filled. |
 
-## **Transformation and XML Path Configuration:**
+## Change a step safely
 
-In the **transformation settings**, you can define the path to locate specific information within the XML file and save it in a new structure, making it easier to access the data.\
-<mark style="color:red;">**Note**</mark>: If you use this functionality, you must use the newly created XML paths, not the original XML paths, in the **Preview** and **Extraction Path**.
+All three steps follow the same pattern. A draft never affects live documents until you activate it.
 
-### **Steps to Modify Transformation File:**
+1. Open the step (**Transformation**, **Preview** or **Extraction Paths**).
+2. Create a new draft with the **pencil icon** and select the draft.
+3. Create a new field or modify an existing one (see the step-specific notes below).
+4. Click **Save**. Saving stores a draft only.
+5. Test the draft with the **Preview** test panel and a representative uploaded document.
+6. Activate the draft with the **checkmark**.
 
-1. Open the **Transformation**.
-2. Create a new draft by clicking the **pencil icon**.
-3. Select the newly created draft.
-4. Either create a new field or modify an existing one.
-5. Set the desired path for data extraction.
-6. Click **Save**.
+{% hint style="warning" %}
+After activation the new version is used for all future ZUGFeRD documents of this format in your organization. Test with a representative invoice and a credit note first.
+{% endhint %}
 
-### Important Notes:
+### Transformation
 
-* The **preview file** is used only for **FACTUR-X** and not for **ZUGFeRD**. ZUGFeRD will use the original **PDF**.
+In the transformation you define the path that locates a value in the XML file and save it in a new structure, which makes the data easier to access later.
 
-## Preview PDF Configuration
+If you add or rename values here, you must use the **newly created XML paths**, not the original ones, in the **Preview** and in the **Extraction Paths**.
 
-The **Preview PDF Configuration** is used to generate a user-readable version of the document. You can customize it with HTML to match your needs.
+### Preview
 
-### **Steps to Modify Preview File:**
+The preview is used only for **Factur-X** and not for ZUGFeRD; ZUGFeRD uses the original PDF. For Factur-X it generates a user-readable version of the document that you can customize with HTML. If you changed the Transformation, reference the new XML paths in the preview layout.
 
-1. Open the **Preview**.
-2. Create a new draft by clicking the **pencil icon**.
-3. Select the newly created draft.
-4. Either create a new field or modify an existing one.
-5. Set the desired path for data extraction.
-6. Click **Save**.
+### Extraction Paths
 
-## Extraction Paths Configuration
+The extraction paths fill the validation screen, such as the invoice table or the fields configured in the invoice layout.
 
-The **Extraction Paths Configuration** is used to extract data and populate fields in the **validation screen**, such as the invoice table or fields configured in the invoice layout.
-
-### **Steps to Modify** **Extraction Paths**:
-
-1. Open the **Extraction Paths**.
-2. Create a new draft by clicking the **pencil icon**.
-3. Select the newly created draft.
-4. Create a new field or modify an existing one.
-5. The left side represents the **DocBits field ID**, which can be found in the **Settings → Document Processing → Document Types → Invoice → Fields**.\\
-6. The right side represents the **path to the field** created in the Transformation.
-7. Click **Save**.
-
-By following these steps, you can ensure accurate data extraction and validation for ZUGFeRD invoices.
+* The left side is the **DocBits field ID**. You find the IDs under **Settings → Document Processing → Document Types → Invoice → Fields**.
+* The right side is the **path to the value** created in the Transformation.
 
 ## Effective rules and activation
 
-Organization-specific rules take precedence over defaults for the detected eDoc format. Check the active TRANSFORMATION and check which node supplies invoice_type in the transformed XML; the path depends on the format. Save stores a draft; use the checkmark to activate it after testing. A rendered Preview does not prove the stored document type. See the [classification troubleshooting guide](../credit-note-recognized-as-invoice.md) for codes 381/261, later scripts and reprocessing safeguards.
+Organization-specific rules take precedence over defaults for the detected eDoc format. Check the active Transformation and check which node supplies `invoice_type` in the transformed XML; the path depends on the format. A rendered Preview does not prove the stored document type. See the [classification troubleshooting guide](../credit-note-recognized-as-invoice.md) for codes 381/261, later scripts and reprocessing safeguards.

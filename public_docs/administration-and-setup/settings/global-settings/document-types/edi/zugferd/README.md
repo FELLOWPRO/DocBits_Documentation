@@ -1,23 +1,34 @@
 # ZUGFeRD Overview
 
-## Introduction
+ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) is a German e-invoicing standard. A ZUGFeRD invoice is a PDF/A-3 file that carries its invoice data as structured XML (UN/CEFACT Cross Industry Invoice, CII) inside the PDF. Factur-X is the French counterpart and uses the same CII vocabulary.
 
-ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) is a German e-invoicing standard based on the UN/CEFACT Cross Industry Invoice (CII) and ISO 19005-3 (PDF/A-3). It combines structured invoice data with a PDF file.
+DocBits reads the embedded XML instead of interpreting the printed page. It extracts the fields, renders a readable preview and aligns the fields with your ERP export (for Infor ERP / SAP via OAGIS Business Object Documents, BOD). Use this page when you want to know which XML elements end up in which DocBits field, or when you need to adjust the mapping.
 
-DocBits extracts fields from ZUGFeRD documents and matches them with Infor ERP systems (M3, LN) using OAGIS BOD standards.
+**Where to find it:** **Settings → Document Processing → Document Types → Invoice → E-Doc**, then open the ZUGFeRD or Factur-X / ZUGFeRD format under **Germany** (see [Electronic documents and EDI configuration](../README.md)). How to change the Transformation, Preview and Extraction Paths is described in [ZUGFeRD Configuration](configuration.md).
 
-## Supported ZUGFeRD Versions
+## Supported ZUGFeRD versions
 
-DocBits supports several versions of the ZUGFeRD standard:
+The E-Doc administration lists these ZUGFeRD formats under Germany. Each format has its own Transformation, Preview and Extraction Paths. For the exact list including all profiles (MINIMUM, BASIC WL, BASIC, EN16931 and EXTENDED) see the [Germany guide](../supported-electronic-documents/germany.md).
 
-* [ZUGFeRD 1.0](zugferd-1-0.md)
-* [ZUGFeRD 2.0](zugferd-2-0.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](zugferd-2-1.md)
-* [ZUGFeRD 2.2](zugferd-2-2.md)
-* [ZUGFeRD 2.3](zugferd-2-3.md)
-* [ZUGFeRD 2.3.2](zugferd-2-3-2.md)
+| Version | What is different | Where the paths differ |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Original version with the legacy CII vocabulary. | Root element `CrossIndustryDocument`. The document type is read from `HeaderExchangedDocument/TypeCode` and the purchase order reference from `ApplicableSupplyChainTradeAgreement`. The 2.x tables below do not apply one to one. |
+| ZUGFeRD 2.0 | First version aligned with EN 16931; uses the UN/CEFACT CII D16B structure. | Root element `CrossIndustryInvoice`; the paths in the tables below apply. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Further releases of the 2.x line, available with the profiles MINIMUM, BASIC WL, BASIC, EN16931 and EXTENDED. | Same document type and sub-type logic as 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Listed as its own format with the same profiles. | Check the extraction paths of the format in E-Doc. |
+| ZUGFeRD 2.5 CII and 2.5 UBL | Two separate formats: the CII variant and a UBL variant. | The tables below describe CII paths. The UBL variant has its own Extraction Paths. |
 
-## Complete Header Field Mapping
+{% hint style="info" %}
+Factur-X and ZUGFeRD share the CII vocabulary, but a Factur-X publication number is not a ZUGFeRD version number. The [France guide](../supported-electronic-documents/france.md) lists the Factur-X releases separately. See also [Factur-X / ZUGFeRD: do not invent a publication version](../supported-electronic-documents/README.md#factur-x--zugferd-do-not-invent-a-publication-version).
+{% endhint %}
+
+## Field reference
+
+The two reference sections below list the CII paths that DocBits reads, the DocBits field that receives the value, and the matching Infor BOD field. The **Infor BOD Field** column only matters if you export to Infor ERP / SAP. Open a section to see the table.
+
+<details>
+
+<summary>Header fields (invoice number, dates, supplier, buyer, payment, amounts, tax)</summary>
 
 ### Invoice Identification
 
@@ -28,9 +39,9 @@ DocBits supports several versions of the ZUGFeRD standard:
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE`      | `DocumentDateTime` | DATE   | Invoice issue date |
 | `ExchangedDocument/IncludedNote`  | `INVOICE_NOTE`      | `Note`             | STRING | Invoice notes      |
 
-### Document Type & Sub-Type (TRA-driven)
+### Document type and sub-type
 
-> Same logic applies to **Factur-X** — Factur-X 1.x uses the same CII vocabulary as ZUGFeRD 2.x, so the dynamic block below is emitted for both.
+The same logic applies to **Factur-X**: Factur-X 1.x uses the same CII vocabulary as ZUGFeRD 2.x.
 
 In addition to the raw `INVOICE_TYPE_CODE`, the default TRANSFORMATION XSLT emits a canonical `<INVOICE>` tree with two derived fields:
 
@@ -132,7 +143,11 @@ The default TRANSFORMATION XSLT distributes `ApplicableTradeTax` blocks across t
 | `ApplicableTradeTax/BasisAmount` (tier 3)           | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Zero-rated net amount        |
 | `ApplicableTradeTax/CalculatedAmount` (tier 3)      | `TAX_AMOUNT_3` | `TaxAmount3`     | AMOUNT | Zero-rate tax amount         |
 
-## Complete Line Item (Table) Field Mapping
+</details>
+
+<details>
+
+<summary>Line items (table columns) and line-level allowances and charges</summary>
 
 ### Line Identification
 
@@ -200,6 +215,8 @@ The default TRANSFORMATION XSLT distributes `ApplicableTradeTax` blocks across t
 | `SpecifiedTradeProduct/OriginTradeCountry/ID`                 | `COUNTRY_OF_ORIGIN`      | `CountryOfOrigin`       | STRING | Country of origin      |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Product characteristic |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime`           | `DELIVERY_DATE`          | `ActualDeliveryDate`    | DATE   | Line delivery date     |
+
+</details>
 
 ## Effective rules and activation
 

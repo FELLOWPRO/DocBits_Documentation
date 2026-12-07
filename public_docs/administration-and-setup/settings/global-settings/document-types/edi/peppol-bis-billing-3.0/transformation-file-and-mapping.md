@@ -1,23 +1,44 @@
 # Transformation file and Mapping
 
-## 1. **Purpose**
+## Purpose
 
-This file is responsible for extracting data from a PEPPOL BIS Billing 3.0 XML file, processing it, and saving the relevant information in a specified format. It is designed to enable the extraction of key fields to facilitate further processing or integration into DocBits.
+The Transformation reads a PEPPOL BIS Billing 3.0 XML file, picks out the invoice details, supplier information, amounts and dates, and saves them in a structured XML tree. The Extraction Paths and the Preview then use this tree. This page lists which source element ends up where, and how to restore or change the Transformation file.
 
-## 2. **Overview**
+## Overview
 
-* **Source File**: The input is a PEPPOL XML file that follows the PEPPOL BIS Billing 3.0 standard.
-* **Extraction Process**: The file performs a series of steps to read, parse, and extract key elements such as invoice details, supplier information, amounts, and dates.
-* **Output**: The extracted data is stored in a structured format, in another XML file.
+* **Source file:** The input is a PEPPOL XML file that follows the PEPPOL BIS Billing 3.0 standard.
+* **Extraction process:** The Transformation performs a series of steps to read, parse and extract key elements such as invoice details, supplier information, amounts and dates.
+* **Output:** The extracted data is stored in a structured format, in another XML file.
 
-## _**3.**_**&#x20;Download** **the PEPPOL XML Transformation File.**
+## When to change it
 
-* Example: _This file contains the PEPPOL XML transformation logic for extracting and saving data to another XML file._
-* If you encounter issues with your current file or it becomes unusable, download this backup version to restore the transformation functionality.
+The standard Transformation covers the usual Peppol invoice. Change it only if a value that you need is not extracted, or is extracted from the wrong element. Without a change, nothing has to be done on this page.
+
+## Open the Transformation
+
+1. Go to **Settings → Document Processing → Document Types → Invoice → E-Doc**.
+2. Open the format **PEPPOL BIS 3.0** and select **Transformation**.
+
+## Change or restore the Transformation
+
+1. Create a draft with the **pencil icon** on the active version. The active version stays untouched.
+2. Edit the draft, or replace its content with the standard file from the download below.
+3. Test the draft with the **Preview** test panel and a representative Peppol invoice. Check the key fields (invoice number, amounts, tax, supplier).
+4. Activate the draft with the **checkmark**.
+
+{% hint style="warning" %}
+After activation, the Transformation applies to all future Peppol invoices of your organization. If you rename or add elements in the Transformation, update the Extraction Paths and the Preview to the new element names, otherwise fields stay empty.
+{% endhint %}
+
+## Download the standard Transformation file
+
+This file contains the PEPPOL XML transformation logic for extracting the data and saving it to another XML file. If your current file has problems or becomes unusable, download this backup version and use it as the content of a new draft (see above) to restore the standard behavior.
 
 {% file src="../../../../../../.gitbook/assets/Transformation.xslt" %}
 
-#### Here is the Mapping:
+## Mapping
+
+The lists below show, for each source element, the target in the structured XML and whether the element can appear more than once.
 
 <details>
 

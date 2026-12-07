@@ -6,21 +6,9 @@ description: >-
 
 # France
 
-Use this guide to identify the configured family and version scope before testing a source file.
+Use this guide to see which e-invoice formats DocBits has configured for France, which versions and syntaxes the entries cover, and where to find them in the settings. It tells you what to check before you test an incoming France e-invoice.
 
 [All countries and support scope](./)
-
-## Country explainer
-
-Localized narration and WebVTT captions explain format selection, configuration and acceptance checks.
-
-This read-only walkthrough shows the country’s existing DocBits configuration. Check the effective source and active version, then validate representative invoices, credit notes and exports in your own organisation.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/en.mp4" %}
-
-[France — Country explainer](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/en.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/en.vtt)
 
 ## Variants and version limits
 
@@ -30,28 +18,26 @@ Factur-X has generic and release-specific entries, including 1.0.05, 1.08 and 1.
 
 The XML marker 1p0 and Factur-X XMP Version 1.0 do not identify a publication release. Keep the generic label when the release is unknown.
 
-The tables record a development-catalogue check on 17 October 2026 and the corresponding processing code. They describe available rules and configuration components, not a certification of every file, legal requirement or production rollout. Your organization can override the defaults.
+## Formats and components
 
-## Inspected rule and component matrix
+Every format in the table has all four components (recognition, Transformation, Preview and Extraction Paths) configured. The document type is the type under which the configuration is looked up. A Transformation can still classify a credit note through an Invoice mapping, so test a credit note and check the stored document type.
 
-| Exact format label             | Rule document key | Available components |
-| ------------------------------ | ----------------- | -------------------- |
-| `FACTURX`                      | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.0.05 - ZUGFERD 2.1` | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.0.05 BASIC`         | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.0.05 EN16931`       | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.0.05 EXTENDED`      | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.08 - ZUGFERD 2.4`   | `INVOICE`         | C / T / P / E        |
-| `FACTURX 1.09 - ZUGFERD 2.5`   | `INVOICE`         | C / T / P / E        |
-| `VRBL FR CIUS 1.0`             | `INVOICE`         | C / T / P / E        |
+| Format | Document type |
+| --- | --- |
+| `FACTURX` | Invoice |
+| `FACTURX 1.0.05 - ZUGFERD 2.1` | Invoice |
+| `FACTURX 1.0.05 BASIC` | Invoice |
+| `FACTURX 1.0.05 EN16931` | Invoice |
+| `FACTURX 1.0.05 EXTENDED` | Invoice |
+| `FACTURX 1.08 - ZUGFERD 2.4` | Invoice |
+| `FACTURX 1.09 - ZUGFERD 2.5` | Invoice |
+| `VRBL FR CIUS 1.0` | Invoice |
 
-C = classification, T = Transformation, P = Preview, E = Extraction Paths. The document key is the rule/configuration lookup key; it does not guarantee the final stored invoice\_type. A transformation can classify a credit note through an INVOICE mapping.
+<details>
 
-A dash means the status check did not report a dedicated component for this exact format/document key. It does not rule out a shared or fallback mapping. Verify the effective resolver and a representative file before relying on that path.
+<summary>Additional configuration labels</summary>
 
-### Additional configuration labels
-
-These labels have configuration entries but no standalone classification rule in the inspected catalogue. A generic family or identity refinement may select a compatible path. Their presence alone does not prove automatic detection of that publication or profile.
+These labels have configuration entries but no standalone recognition rule. A generic family or identity refinement may select a compatible path. Their presence alone does not prove automatic detection of that publication or profile.
 
 * `FACTURX 1.0.05 BASIC WL`
 * `FACTURX 1.0.05 MINIMUM`
@@ -82,27 +68,19 @@ These labels have configuration entries but no standalone classification rule in
 * `FACTURX 1.09 EXTENDED`
 * `FACTURX 1.09 MINIMUM`
 
-### Factur-X / ZUGFeRD: do not invent a publication version
+</details>
 
-A harmonized CII Guideline ID can identify a family and profile while sharing the same 1p0 marker across several releases. Factur-X XMP Version 1.0 is a schema marker, not a publication such as 1.08 or 1.09. ZUGFeRD XMP can declare its version. When authoritative metadata is absent, keep the generic family result and confirm the original file with the sender.
+For the rules on Factur-X and ZUGFeRD version numbers, see [Factur-X / ZUGFeRD: do not invent a publication version](README.md#factur-x--zugferd-do-not-invent-a-publication-version).
 
-MINIMUM and BASIC WL can omit line-item information needed downstream. BASIC, EN16931/COMFORT and EXTENDED offer different data coverage. A more extensive profile can carry fields that your extraction mapping does not use. Check required fields with actual examples.
+## Video walkthrough
 
-## Find the mapping in DocBits
+This short video walks through the format selection and the configuration for France.
 
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-france-en.png" alt="France: FACTURX 1.09 - ZUGFERD 2.5"><figcaption><p>Real development UI: the representative format and its available configuration components. Other versions are listed in the matrix.</p></figcaption></figure>
-
-## Acceptance checks
-
-A component check confirms configuration presence. It is not an end-to-end processing test for every version. Test the exact payload and the invoice or credit-note path required by your integration.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_france/v2/en.mp4" %}
 
 ## Check a format in your organization
 
-1. Keep the original XML or the PDF with its embedded XML. Read the namespace, schema or customization identifier and the declared version/profile.
-2. Open Settings → Document Types → E-Doc for the applicable business document. Search for the exact electronic-document format shown in the guide.
-3. Check the effective Default or Custom source and its active configuration version. Inspect Transformation, Preview and Extraction Paths. Saving a draft does not activate it.
-4. Test representative source files for each syntax, version and business document you need. Verify key fields, amounts, tax, invoice/credit-note classification and the ERP export.
-5. Confirm validation policy and transport separately. Preserve custom mappings and check approvals and export history before restarting existing documents.
+Keep the original XML (or the PDF with its embedded XML) and read the declared version or profile from it. Then open **Settings → Document Processing → Document Types → Invoice → E-Doc** and search for the exact format label from the table above. The general procedure, including testing and safe activation, is described in [Check a format in your organization](README.md#check-a-format-in-your-organization). What the components mean is explained under [Read the support matrix correctly](README.md#read-the-support-matrix-correctly).
 
 ## Related format reference
 

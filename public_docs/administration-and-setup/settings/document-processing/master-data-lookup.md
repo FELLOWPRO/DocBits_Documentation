@@ -1,17 +1,6 @@
 # Búsqueda de datos maestros
 
-## Tutorial en vídeo: Datos maestros y listas de valores
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/es.mp4" %}
-Fuentes de datos maestros, listas de valores y ajustes de datos maestros en DocBits
-{% endembed %}
-
-El vídeo muestra las fuentes de datos maestros, las listas de valores y los ajustes de datos maestros de un tipo de documento.
-
-{% embed url="https://youtu.be/hn_bkeUMxJg" %}
-{% endembed %}
-
-La **Búsqueda de datos maestros** (barra lateral: **Lookup Master Data**) le permite ver y gestionar los datos maestros que DocBits utiliza para validar los datos extraídos de los documentos frente a su sistema ERP. Es esencial para un PO matching preciso, la validación de proveedores y el autocompletado de campos. Ábrala desde **Configuración → Procesamiento de documentos → Lookup Master Data**.
+La **Búsqueda de datos maestros** (entrada de la barra lateral: **Lookup Master Data**) le permite ver y gestionar los datos maestros que DocBits utiliza para validar los datos extraídos de los documentos frente a su sistema ERP. Es esencial para un PO matching preciso, la validación de proveedores y el autocompletado de campos. Ábrala desde **Configuración → Procesamiento de documentos → Lookup Master Data** (grupo **Procesamiento de documentos** de la barra lateral).
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-es.png" alt="Fuentes y tabla de datos maestros con los valores ocultos. La etiqueta «DBO Datos de entrada» contiene el acrónimo incorrecto: se trata de BOD. Address y Custom Field son nombres de columnas de la fuente."><figcaption><p>Fuentes y tabla de datos maestros con los valores ocultos. La etiqueta «DBO Datos de entrada» contiene el acrónimo incorrecto: se trata de BOD. Address y Custom Field son nombres de columnas de la fuente.</p></figcaption></figure>
 
@@ -54,6 +43,21 @@ Haga clic en **Settings** (icono de engranaje) en la parte inferior izquierda de
 
 **Delete Purchase Order After**: elija cuándo deben eliminarse las órdenes de compra cerradas. Tras el período seleccionado, los registros se eliminan automáticamente.
 
+{% hint style="warning" %}
+Las órdenes de compra eliminadas ya no están disponibles para el PO matching. Elija un período más largo que el plazo en el que todavía pueden llegar facturas de esas órdenes.
+{% endhint %}
+
 {% hint style="info" %}
 Para saber cómo cargar datos maestros en DocBits, consulte [Importar datos maestros](../../../infor-integration-and-configuration/importing-customer-master-data/).
 {% endhint %}
+
+## Tutoriales en vídeo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/es.mp4" %}
+Fuentes de datos maestros, listas de valores y ajustes de datos maestros en DocBits
+{% endembed %}
+
+El vídeo muestra las fuentes de datos maestros, las listas de valores y los ajustes de datos maestros de un tipo de documento.
+
+{% embed url="https://youtu.be/hn_bkeUMxJg" %}
+{% endembed %}

@@ -12,6 +12,8 @@ Training is not needed for every change. Missing or wrong field values are handl
 
 ## What it changes and what to watch for
 
+* DocBits also retrains automatically every hour, including from exported and manually corrected documents. Clicking **Train model** only makes a change take effect sooner.
+* Training changes the model of your whole organization, not only one document type, and applies to new documents only. Already classified documents are not changed. There is no rollback or model version history.
 * After training, new documents are classified with the updated model. Check a few documents of your main document types afterwards, because a changed model can also change how other documents are recognised.
 * In a customer environment, make and test changes in a test organization before you train in production.
 

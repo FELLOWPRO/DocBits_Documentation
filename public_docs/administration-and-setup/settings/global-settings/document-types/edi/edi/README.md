@@ -4,7 +4,7 @@ Electronic Data Interchange (EDI) is the automated exchange of business document
 
 ## Where to find it
 
-**Settings → Document Processing → Document Types**, then open **E-Doc** on the document type you want to configure (for example Invoice or Purchase Order) and expand the **EDI** format. You need administrator access. Change these files only if you maintain electronic document formats for your organization.
+**Settings → Document Processing → Document Types**, then open **E-Doc** on the document type you want to configure (for example Invoice or Purchase Order) and expand the **EDI** format. Administrators normally maintain these files. Change these files only if you maintain electronic document formats for your organization.
 
 ## The four configuration files
 
@@ -21,13 +21,13 @@ For field-level reference tables per message type, see the [EDI mappings](edi-ma
 
 ## How versions work
 
-Every file has a version list. The version marked **Active** is the one DocBits uses. The active version cannot be edited directly: create a draft with the pencil icon, change and test the draft, then activate it with the checkmark. Activating a version replaces the previously active one for new documents, so test before you activate.
+Every file has a version dropdown in the header of its detail page, with the status of each version (**Active**, **Approved** or **Draft**). The active version cannot be edited directly: choose **Edit** to create a draft, change and test the draft, then activate it with the checkmark in the dropdown. Activating a version replaces the previously active one for new documents, so test before you activate.
 
 ## Recommendations
 
-* Test every draft with the **Preview** button and the Document ID of a real, representative EDI document before you activate it.
+* Test every draft with **Run all steps** and a representative EDI document chosen under **Sample document** before you activate it.
 * Keep only one change per draft where possible, so you can tell which change caused a difference.
-* Previous versions stay in the version list for reference.
+* Previous versions stay in the version dropdown for reference. A file reset to default, or deleted, loses all its custom versions.
 * Record why a change was made, for example in your own change log.
 
 If something does not work as expected, see [Troubleshooting](troubleshooting-5.md).

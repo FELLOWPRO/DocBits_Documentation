@@ -22,7 +22,7 @@ A value must first be supplied by the Transformation before an Extraction Path c
 
 ## Changing and testing
 
-Active versions cannot be edited directly. Create a draft with the pencil icon, change it, test it with the **Preview** button and the Document ID of an uploaded XRechnung, then activate it with the checkmark. Activating a version replaces the previously active one, and earlier versions stay in the version list.
+Active versions cannot be edited directly. Create a draft with the pencil icon, change it, test it with **Sample document** and **Run all steps** using an uploaded XRechnung, then activate it with the checkmark. Activating a version replaces the previously active one, and earlier versions stay in the version list.
 
 ## Document type and credit notes
 

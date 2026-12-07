@@ -7,7 +7,7 @@ description: DocBits 对巴西 NF-e 电子文档的支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [巴西](countries/brazil.md). 它们属于不同的文档系列。已配置的 NFS-e 版本并不认证所有市级架构或所有国家服务发票版式。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [巴西](brazil.md). 它们属于不同的文档系列。已配置的 NFS-e 版本并不认证所有市级架构或所有国家服务发票版式。
 {% endhint %}
 
 | 属性 | 值 |

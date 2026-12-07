@@ -7,7 +7,7 @@ description: "DocBits 对奥地利 EBINTERFACE 电子文档的支持"
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [奥地利](countries/austria.md). 请将 XML 命名空间与已配置的版本匹配。不同的命名空间可能需要另一套映射。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [奥地利](austria.md). 请将 XML 命名空间与已配置的版本匹配。不同的命名空间可能需要另一套映射。
 {% endhint %}
 
 | 属性                   | 值                               |
@@ -95,6 +95,6 @@ DocBits 通过匹配 XML 命名空间检测 ebInterface 版本：
 
 ## 相关内容
 
-* [奥地利 ebInterface 6.0](austria-ebinterface-6-0.md)
-* [奥地利 ebInterface 6.1](austria-ebinterface-6-1.md)
+* [奥地利 ebInterface 6.0](austria-ebinterface.md)
+* [奥地利 ebInterface 6.1](austria-ebinterface.md)
 * [支持的电子文档](./)

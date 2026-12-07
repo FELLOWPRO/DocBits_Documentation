@@ -70,15 +70,15 @@
 
 ## 九个详细实践序列
 
-- [01 · 基础、适用范围和安全测试](01-foundations.md)
-- [02 · 文本清理：大小写、修剪和字符](02-text-cleaning.md)
-- [03 · 编号处理：填充、截断、前缀和后缀](03-numbers-and-affixes.md)
-- [04 · 子串和模式：剪切、提取、替换](04-substrings-and-patterns.md)
-- [05 · 值映射和每表格行规则](05-value-mapping.md)
-- [06 · 正确格式化日期和数字](06-dates-and-numbers.md)
-- [07 · 字段复制、固定值、清空和默认值](07-field-copy-and-defaults.md)
-- [08 · 重建表格行](08-table-rows.md)
-- [09 · 路由、顺序、主数据和重复执行](09-routing-and-execution.md)
+- [01 · 基础、适用范围和安全测试](complete-practical-guide.md)
+- [02 · 文本清理：大小写、修剪和字符](complete-practical-guide.md)
+- [03 · 编号处理：填充、截断、前缀和后缀](complete-practical-guide.md)
+- [04 · 子串和模式：剪切、提取、替换](complete-practical-guide.md)
+- [05 · 值映射和每表格行规则](complete-practical-guide.md)
+- [06 · 正确格式化日期和数字](complete-practical-guide.md)
+- [07 · 字段复制、固定值、清空和默认值](complete-practical-guide.md)
+- [08 · 重建表格行](complete-practical-guide.md)
+- [09 · 路由、顺序、主数据和重复执行](complete-practical-guide.md)
 
 | 序列 | 内容 | 具体验证点 |
 | --- | --- | --- |

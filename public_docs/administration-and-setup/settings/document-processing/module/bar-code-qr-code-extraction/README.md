@@ -53,4 +53,4 @@ DocBits 支持提取以下代码类型：
 
 ### **相关页面**
 
-[条形码提取详情](bar-code-extractions.md)
+[条形码提取详情](README.md)

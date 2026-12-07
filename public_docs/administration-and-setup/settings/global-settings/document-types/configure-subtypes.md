@@ -1,6 +1,6 @@
 # 配置子类型
 
-当同一文档类型的发票需要不同的字段、不同的验证布局或专属处理脚本时，请使用文档子类型。当前测试环境的列表为空；以下步骤适用于已创建的子类型，并非截图中已经完成的配置。先[创建子类型](creating-a-new-sub-type.md)，然后打开 **Settings → Document Types**，选择文档类型，再打开 **Document Sub Types**（文档子类型）。在子类型行中，打开 **Actions**（三个点）。菜单提供 **Fields**、**Layout Builder** 和 **Scripts**；其中还包含[复制、编辑和删除](using-actions.md)。
+当同一文档类型的发票需要不同的字段、不同的验证布局或专属处理脚本时，请使用文档子类型。当前测试环境的列表为空；以下步骤适用于已创建的子类型，并非截图中已经完成的配置。先[创建子类型](document-sub-types.md)，然后打开 **Settings → Document Types**，选择文档类型，再打开 **Document Sub Types**（文档子类型）。在子类型行中，打开 **Actions**（三个点）。菜单提供 **Fields**、**Layout Builder** 和 **Scripts**；其中还包含[复制、编辑和删除](using-actions.md)。
 
 <figure><img src="../../../../.gitbook/assets/site-complete-subtypes-overview-zh.png" alt="当前中文发票子类型列表为空，显示“未找到记录！”。下文介绍配置已有子类型的步骤，本图没有创建子类型或展示已完成的字段、布局或脚本配置。"><figcaption><p>当前中文发票子类型列表为空，显示“未找到记录！”。下文介绍配置已有子类型的步骤，本图没有创建子类型或展示已完成的字段、布局或脚本配置。</p></figcaption></figure>
 

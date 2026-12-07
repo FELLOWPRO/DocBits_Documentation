@@ -10,12 +10,12 @@ DocBits 从 ZUGFeRD 文档中提取字段，并使用 OAGIS BOD 标准将其与 
 
 DocBits 支持多个版本的 ZUGFeRD 标准：
 
-* [ZUGFeRD 1.0](zugferd-1-0.md)
-* [ZUGFeRD 2.0](zugferd-2-0.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](zugferd-2-1.md)
-* [ZUGFeRD 2.2](zugferd-2-2.md)
-* [ZUGFeRD 2.3](zugferd-2-3.md)
-* [ZUGFeRD 2.3.2](zugferd-2-3-2.md)
+* [ZUGFeRD 1.0](README.md)
+* [ZUGFeRD 2.0](README.md)
+* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
+* [ZUGFeRD 2.2](README.md)
+* [ZUGFeRD 2.3](README.md)
+* [ZUGFeRD 2.3.2](README.md)
 
 ## 完整的表头字段映射
 

@@ -34,8 +34,8 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="xrechnung-2.1.md" %}
-[XRechnung 2.1](xrechnung-2.1.md)
+{% content-ref url="README.md" %}
+[XRechnung 2.1](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 2.2：**
@@ -46,8 +46,8 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="xrechnung-2.2.md" %}
-[XRechnung 2.2](xrechnung-2.2.md)
+{% content-ref url="README.md" %}
+[XRechnung 2.2](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 2.3：**
@@ -58,8 +58,8 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="xrechnung-2.3.md" %}
-[XRechnung 2.3](xrechnung-2.3.md)
+{% content-ref url="README.md" %}
+[XRechnung 2.3](README.md)
 {% endcontent-ref %}
 
 **XRechnung UBL 3.0：**
@@ -70,8 +70,8 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="xrechnung-3.0.md" %}
-[XRechnung 3.0](xrechnung-3.0.md)
+{% content-ref url="README.md" %}
+[XRechnung 3.0](README.md)
 {% endcontent-ref %}
 
 **XRechnung 跨行业发票：**
@@ -82,8 +82,8 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="xrechnung-cross-industry-invoice.md" %}
-[XRechnung 跨行业发票](xrechnung-cross-industry-invoice.md)
+{% content-ref url="README.md" %}
+[XRechnung 跨行业发票](README.md)
 {% endcontent-ref %}
 
 **FacturX：**
@@ -99,6 +99,6 @@ DocBits 电子发票教程：处理 XRechnung 和 ZUGFeRD/Factur-X、验证数�
 
 文件导出的方式：
 
-{% content-ref url="facturx.md" %}
-[FacturX](facturx.md)
+{% content-ref url="README.md" %}
+[FacturX](README.md)
 {% endcontent-ref %}

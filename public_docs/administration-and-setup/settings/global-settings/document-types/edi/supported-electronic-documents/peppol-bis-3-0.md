@@ -7,7 +7,7 @@ description: "DocBits 中支持 PEPPOL BIS 3.0 电子文档"
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [国际](countries/international.md). 发票、订单、响应和发货映射相互独立。文件处理本身不提供 Peppol 接入点，也不提供与贸易伙伴的连接。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [国际](international.md). 发票、订单、响应和发货映射相互独立。文件处理本身不提供 Peppol 接入点，也不提供与贸易伙伴的连接。
 {% endhint %}
 
 | 属性                 | 值                                             |

@@ -7,7 +7,7 @@ description: "DocBits 对 EHF INVOICE 3.0 电子文档的支持"
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [挪威](countries/norway.md). 请根据实际业务文档选择映射。订单或发货通知不是发票。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [挪威](norway.md). 请根据实际业务文档选择映射。订单或发货通知不是发票。
 {% endhint %}
 
 | 属性                 | 值                                              |

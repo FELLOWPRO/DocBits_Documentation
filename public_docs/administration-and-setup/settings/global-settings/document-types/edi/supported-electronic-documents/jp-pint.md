@@ -7,7 +7,7 @@ description: DocBits 中对 JP PINT 电子文档的支持
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [日本](countries/japan.md). 买方代开票是业务流程变体，而非语言选项。请检查自定义标识和已配置的变体。
+请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [日本](japan.md). 买方代开票是业务流程变体，而非语言选项。请检查自定义标识和已配置的变体。
 {% endhint %}
 
 | 属性                 | 值                                             |
@@ -34,4 +34,4 @@ JP PINT 是 Peppol 国际（PINT）发票模型在日本的实施方案。它将
 ## 相关内容
 
 * [支持的电子文档](./)
-* [JP PINT 自开票](jp-pint-self-billing.md)
+* [JP PINT 自开票](jp-pint.md)

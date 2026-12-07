@@ -27,4 +27,4 @@ Settings Assistant 会在您使用 **Settings** 时帮助您找到正确的 DocB
 
 助手搜索的是**公开的 DocBits 帮助页面**，不会搜索您组织上传的发票或其他业务文档。要搜索这些内容，请参见 [Fulltext Search](../document-processing/module/fulltext-search.md)。
 
-进一步了解[文档搜索如何保持最新](documentation-search.md)。
+进一步了解[文档搜索如何保持最新](README.md)。

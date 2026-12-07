@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques AUNZ PINT SELF-BILLING
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Australie](countries/australia.md). Le libellé de famille actif ne comporte pas de numéro de publication PINT fixe. Vérifiez les identifiants de personnalisation et de profil ; la transmission réseau est une intégration distincte.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Australie](australia.md). Le libellé de famille actif ne comporte pas de numéro de publication PINT fixe. Vérifiez les identifiants de personnalisation et de profil ; la transmission réseau est une intégration distincte.
 {% endhint %}
 
 | Propriété | Valeur |

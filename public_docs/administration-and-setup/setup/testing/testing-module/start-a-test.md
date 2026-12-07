@@ -101,7 +101,7 @@ et [Configurer DocBits avec Claude ou Codex](../../../../advanced-functions-and-
 
 Votre automatisation de tests démarre une entrée avec un seul appel d'API, puis lit son journal. Elle a besoin de :
 
-* un jeton d'administrateur de l'organisation (voir [Clé API](../../../settings/global-settings/integration/api-key.md)) ;
+* un jeton d'administrateur de l'organisation (voir [Clé API](../../../settings/global-settings/integration/api-key-management.md)) ;
 * l'ID de l'entrée ;
 * l'ID de session d'un onglet de navigateur pour lequel **Autoriser les démarrages de l'extérieur** est activé.
 

@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques Ecuador SRI (Factura E
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Équateur](countries/ecuador.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et le type de document source.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Équateur](ecuador.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Vérifiez la correspondance effectivement utilisée et le type de document source.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -93,5 +93,5 @@ L'élément racine est `<factura>` avec `id="comprobante"`. L'attribut `version`
 
 ## Liens connexes
 
-- [Normes e-Facture actuellement prises en charge](../currently-supported-e-invoice-standards/README.md)
+- [Normes e-Facture actuellement prises en charge](README.md)
 - [Documents électroniques pris en charge](./)

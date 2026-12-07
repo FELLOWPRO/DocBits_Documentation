@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques PARAGUAY SIFEN dans Do
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Paraguay](countries/paraguay.md). Les entrées de classification des avoirs n’ont pas d’ensembles d’extraction dédiés dans l’état examiné. Vérifiez la correspondance effectivement utilisée et ne considérez pas ces libellés comme interchangeables.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Paraguay](paraguay.md). Les entrées de classification des avoirs n’ont pas d’ensembles d’extraction dédiés dans l’état examiné. Vérifiez la correspondance effectivement utilisée et ne considérez pas ces libellés comme interchangeables.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -34,4 +34,4 @@ SIFEN est le système national intégré de facturation électronique du Paragua
 ## Voir aussi
 
 * [Documents électroniques pris en charge](./)
-* [Paraguay SIFEN 150](paraguay-sifen-150.md)
+* Paraguay SIFEN 150

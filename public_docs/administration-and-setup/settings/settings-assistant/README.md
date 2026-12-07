@@ -27,4 +27,4 @@ Si une réponse n'a pas de source utile, essayez une question plus précise ou r
 
 L'assistant recherche dans les **pages d'aide publiques de DocBits**. Il ne recherche pas dans les factures ou autres documents métier téléversés par votre organisation. Pour ces recherches, voir [Fulltext Search](../document-processing/module/fulltext-search.md).
 
-En savoir plus sur [la manière dont la recherche dans la documentation reste à jour](documentation-search.md).
+En savoir plus sur la manière dont la recherche dans la documentation reste à jour.

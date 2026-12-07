@@ -30,11 +30,11 @@ L’onglet **Selection rules** de chaque écran contient les règles qui choisis
 
 #### Pages associées
 
-* [Objectif et utilisation](purpose-and-use.md)
+* Objectif et utilisation
 * [Naviguer dans le Layout Builder](navigating-the-layout-manager.md)
 * [Configuration des propriétés des champs](configuring-field-properties.md)
 * [Utiliser l’aperçu du modèle](using-the-template-preview.md)
 * [Enregistrer et appliquer les modifications](save-and-apply-changes.md)
 * [Règles de sélection de mise en page](layout-selection-rules.md)
-* [Bonnes pratiques](best-practices.md)
+* Bonnes pratiques
 * [Dépannage](troubleshooting.md)

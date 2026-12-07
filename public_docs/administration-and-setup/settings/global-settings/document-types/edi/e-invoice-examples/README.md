@@ -35,7 +35,7 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="xrechnung-2.1.md" %}
-[xrechnung-2.1.md](xrechnung-2.1.md)
+xrechnung-2.1.md
 {% endcontent-ref %}
 
 **XRechnung UBL 2.2 :**
@@ -47,7 +47,7 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="xrechnung-2.2.md" %}
-[xrechnung-2.2.md](xrechnung-2.2.md)
+xrechnung-2.2.md
 {% endcontent-ref %}
 
 **XRechnung UBL 2.3 :**
@@ -59,7 +59,7 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="xrechnung-2.3.md" %}
-[xrechnung-2.3.md](xrechnung-2.3.md)
+xrechnung-2.3.md
 {% endcontent-ref %}
 
 **XRechnung UBL 3.0 :**
@@ -71,7 +71,7 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="xrechnung-3.0.md" %}
-[xrechnung-3.0.md](xrechnung-3.0.md)
+xrechnung-3.0.md
 {% endcontent-ref %}
 
 **XRechnung Facture intersectorielle :**
@@ -83,7 +83,7 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="xrechnung-cross-industry-invoice.md" %}
-[xrechnung-cross-industry-invoice.md](xrechnung-cross-industry-invoice.md)
+xrechnung-cross-industry-invoice.md
 {% endcontent-ref %}
 
 **FacturX :**
@@ -100,5 +100,5 @@ Comment le fichier est exporté :
 Comment le fichier est exporté :
 
 {% content-ref url="facturx.md" %}
-[facturx.md](facturx.md)
+facturx.md
 {% endcontent-ref %}

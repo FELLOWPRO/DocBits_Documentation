@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques Denmark OIOUBL 2.1 dan
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Danemark](countries/denmark.md). OIOUBL et Peppol BIS sont des profils distincts. La syntaxe UBL seule n’identifie pas le profil national.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Danemark](denmark.md). OIOUBL et Peppol BIS sont des profils distincts. La syntaxe UBL seule n’identifie pas le profil national.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -91,5 +91,5 @@ L'élément racine est `<Invoice>` (ou `<CreditNote>`) dans l'espace de noms UBL
 
 ## Liens connexes
 
-- [Standards de facturation électronique actuellement pris en charge](../currently-supported-e-invoice-standards/README.md)
+- [Standards de facturation électronique actuellement pris en charge](README.md)
 - [Documents électroniques pris en charge](./)

@@ -96,7 +96,7 @@ Le tableau de bord [Touchless Intelligence](../../administration-and-setup/touch
 
 ## Assistant de configuration : actions supplémentaires et explications des pages
 
-L'[Assistant de configuration](../../administration-and-setup/settings/global-settings/company-information/settings-assistant.md), y compris les alertes de santé proactives pour les e-mails/FTP, est déjà disponible dans VESTA. NOVA ajoute des actions et du contexte à cette expérience existante :
+L'[Assistant de configuration](../../administration-and-setup/settings/settings-assistant/README.md), y compris les alertes de santé proactives pour les e-mails/FTP, est déjà disponible dans VESTA. NOVA ajoute des actions et du contexte à cette expérience existante :
 
 * **Actions de connexion depuis une alerte de santé.** Ouvrez la connexion concernée, examinez l'action disponible et confirmez-la depuis l'assistant. Les alertes de santé peuvent également être ignorées. Les cartes d'alerte de base par canal et leurs informations d'erreur/de nouvelle tentative existent déjà dans VESTA.
 * **Historique de désactivation visible.** Lorsqu'il est enregistré, un import désactivé indique quand il a été désactivé et par qui.
@@ -137,7 +137,7 @@ Consultez [Règles de validation des documents électroniques](../../administrat
 * **Prise en charge des e-mails signés.** Les messages S/MIME à signature opaque contenant des factures peuvent être décompressés au lieu d'être ignorés.
 * **Historique et état de la configuration e-mail.** Les paramètres d'import indiquent qui a enregistré ou activé une configuration pour la dernière fois. Le commutateur d'e-mails entrants reflète l'état actif enregistré, y compris une configuration nouvellement enregistrée.
 
-Consultez [Import FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) et [Tester une connexion d'import FTP](../../administration-and-setup/settings/document-processing/import/test-ftp-import-connection.md).
+Consultez [Import FTP](../../end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) et [Tester une connexion d'import FTP](../../administration-and-setup/settings/document-processing/import/README.md).
 
 ## Traitement et extraction de documents
 

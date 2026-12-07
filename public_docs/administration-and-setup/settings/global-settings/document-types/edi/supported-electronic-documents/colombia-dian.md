@@ -7,7 +7,7 @@ description: Prise en charge des documents électroniques colombiens DIAN dans D
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Colombie](countries/colombia.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Confirmez la correspondance effectivement utilisée au lieu de déduire la prise en charge de l’entrée de facture.
+Consultez le guide du pays pour connaître les limites de version, la configuration effectivement utilisée et la vidéo explicative du pays. [Colombie](colombia.md). L’entrée de classification des avoirs ne possède pas d’ensemble d’extraction dédié dans l’état examiné. Confirmez la correspondance effectivement utilisée au lieu de déduire la prise en charge de l’entrée de facture.
 {% endhint %}
 
 | Propriété | Valeur |
@@ -85,5 +85,5 @@ L'élément racine est `<Invoice>` (UBL 2.1) pour les factures et `<CreditNote>`
 
 ## Liens connexes
 
-- [Standards de facturation électronique pris en charge](../currently-supported-e-invoice-standards/README.md)
+- [Standards de facturation électronique pris en charge](README.md)
 - [Documents électroniques pris en charge](./)

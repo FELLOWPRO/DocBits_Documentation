@@ -7,7 +7,7 @@ description: Compatibilidad de DocBits con el documento electrónico ZUGFERD 2.3
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país. [Alemania](germany.md). La sintaxis, la versión de publicación y el perfil son opciones diferentes. No deduzca una publicación de Factur-X a partir del marcador compartido 1p0.
+Consulte la guía del país para conocer los límites de versión, la configuración que se está utilizando y el vídeo explicativo del país: [Alemania](germany.md). La sintaxis, la versión de publicación y el perfil son opciones diferentes; una entrada del catálogo por sí sola no demuestra que se procese cada archivo o perfil.
 {% endhint %}
 
 | Propiedad                | Valor                       |
@@ -20,20 +20,13 @@ Consulte la guía del país para conocer los límites de versión, la configurac
 
 ZUGFeRD 2.3.2, publicado en noviembre de 2024, equivale a Factur-X 1.0.07.2. Esta versión de mantenimiento incluye correcciones en las reglas Schematron, listas de códigos actualizadas y validaciones de reglas de negocio refinadas.
 
-## Estado de compatibilidad
+## Configuración
 
-| Componente                 | Estado        |
-| -------------------------- | ------------- |
-| Vista previa               | ✅ Compatible |
-| Extracción de campos       | ✅ Compatible |
-| Transformación             | ✅ Compatible |
-
-## Vista previa predeterminada
-
-<figure><img src="../../../../../../.gitbook/assets/zugferd-preview.png" alt="Vista previa de una factura ZUGFeRD 2.3.2 en DocBits"><figcaption><p>Vista previa predeterminada de DocBits para una factura ZUGFeRD 2.3.2 de Alemania</p></figcaption></figure>
+DocBits ofrece entradas de Preview, Field Extraction y Transformation para ZUGFeRD 2.3.2 en **Configuración → Procesamiento de Documentos → Tipos de documento → Factura → E-Doc**. En [Configuración de ZUGFeRD](../zugferd/configuration.md) se explica cómo revisarlas o modificarlas. Estas entradas confirman la configuración disponible, no que se procese correctamente cada archivo o perfil. Pruebe facturas y notas de crédito representativas, los campos obligatorios y la exportación al ERP antes del uso productivo.
 
 ## Relacionado
 
-* [Configuración de ZUGFeRD](../zugferd/)
-* [Asignación de campos de ZUGFeRD](../zugferd/README.md)
+* [Factur-X 1.0.07.2 / ZUGFeRD 2.3.2](facturx.md)
+* [Asignación de campos de ZUGFeRD 2.3.2](../zugferd/README.md)
+* [Configuración de ZUGFeRD](../zugferd/configuration.md)
 * [Documentos electrónicos compatibles](./)

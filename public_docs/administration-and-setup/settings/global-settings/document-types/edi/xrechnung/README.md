@@ -2,36 +2,36 @@
 
 ## Introducción
 
-XRechnung es un estándar alemán de facturación electrónica diseñado para la administración pública. Se basa en el estándar europeo EN 16931 y existe en dos formatos técnicos: **UBL** (Universal Business Language) y **CII** (Cross Industry Invoice).
+XRechnung es un estándar alemán de facturación electrónica para la administración pública. Se basa en el estándar europeo EN 16931 y existe en dos sintaxis técnicas: **UBL** (Universal Business Language) y **CII** (Cross Industry Invoice). DocBits lee facturas XRechnung, extrae sus datos estructurados a campos de DocBits y puede exportar el resultado a sistemas Infor. Las versiones y los límites exactos por país figuran en las guías por país que se indican más abajo.
 
-DocBits ofrece soporte completo para XRechnung, lo que permite la extracción de datos estructurados y la exportación fluida a los sistemas ERP de Infor.
+## Versiones de XRechnung en esta documentación
 
-## Versiones de XRechnung compatibles (CII)
+| Versión | Sintaxis | Asignación de campos | Exportación de ejemplo |
+| :--- | :--- | :--- | :--- |
+| 1.2 | CII | [Asignación de campos CII](versions/xrechnung-3-0.md) | [Ejemplo UBL](../e-invoice-examples/xrechnung-1.2.md) |
+| 2.0 | UBL | no se documenta por separado | [Ejemplo](../e-invoice-examples/xrechnung-2.0.md) |
+| 2.1 | CII | [Asignación de campos CII](versions/xrechnung-3-0.md) | [Ejemplos](../e-invoice-examples/README.md) |
+| 2.2, 2.3 | UBL | no se documenta por separado | [Ejemplos](../e-invoice-examples/README.md) |
+| 3.0, 3.0.1, 3.0.2 | CII | [Asignación de campos CII](versions/xrechnung-3-0.md) | [Ejemplos](../e-invoice-examples/README.md) |
 
-DocBits admite las siguientes versiones XRechnung CII:
-
-* [XRechnung 1.2](versions/xrechnung-3-0.md)
-* [XRechnung 2.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.2](versions/xrechnung-3-0.md)
+La página de asignación de campos cubre la sintaxis CII de las versiones 1.2, 2.1, 3.0, 3.0.1 y 3.0.2. Los archivos de ejemplo de la página [Ejemplos de facturas electrónicas](../e-invoice-examples/README.md) son UBL (más un ejemplo de Cross Industry Invoice).
 
 ## Flujo de datos
 
-El flujo de datos desde un documento XRechnung a su sistema ERP sigue estos pasos:
+1. **Extracción**: DocBits analiza el XML según la versión y la sintaxis de XRechnung (CII o UBL).
+2. **Asignación de campos**: los valores extraídos se asignan a los campos estándar de DocBits.
+3. **Alineación con el ERP**: los campos de DocBits se asignan a los campos del mensaje de factura de proveedor de Infor (el BOD `SyncSupplierInvoice`, un documento de negocio XML definido por Infor).
+4. **Exportación**: los datos asignados se exportan al sistema Infor.
 
-1. **Extracción**: DocBits analiza los datos de XML según la versión y el formato de XRechnung (CII o UBL).
-2. **Asignación de campos de DocBits**: los datos extraídos se asignan a los campos estándar DocBits.
-3. **Alineación con el ERP**: los campos DocBits se asignan a los campos Infor BOD (documento de objeto de negocio), normalmente utilizando `SyncSupplierInvoice` BOD.
-4. **Export**: Los datos mapeados se exportan al sistema Infor.
+## Estándares en los que se basa la asignación
 
-## Estándares de mapeo
+* **UN/CEFACT CII**: la base de la estructura XML CII de XRechnung.
+* **OAGIS**: el estándar en el que se basan los BOD de Infor.
+* **EN 16931**: el estándar europeo de facturación electrónica.
 
-El mapeo se basa en los siguientes estándares:
-* **UN/CEFACT CII**: La base para la estructura XRechnung CII XML.
-* **OAGIS/OASIS**: El estándar para los BOD de Infor.
-* **EN 16931**: El estándar europeo para facturación electrónica.
+## Páginas relacionadas
 
-## Guías por país
-
-Consulte las guías por país para conocer las etiquetas de formato exactas, la sintaxis, los límites de versión y el estado de configuración inspeccionado. [Formatos, versiones y guías por país de eDocs](../supported-electronic-documents/README.md).
+* [Configurar XRechnung](configuration.md): los archivos que mantiene un administrador.
+* [Vista previa estándar](standard-preview.md): la visualización legible de una XRechnung.
+* [Ejemplos de facturas electrónicas](../e-invoice-examples/README.md).
+* [Formatos, versiones y guías por país de eDocs](../supported-electronic-documents/README.md).

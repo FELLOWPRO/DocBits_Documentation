@@ -20,6 +20,8 @@ Administrators use **Scripts** to manage processing rules for a document type. T
 4. Open the **filter** popover to filter by **Document type**, **Trigger event** and a **Modified from / to** date range. **Apply** applies the filter, **Clear** resets it.
 5. Choose the sort order with the sort buttons: **Execution order** (default), **A-Z**, **Z-A**, modified newest or oldest first.
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207.png" alt="The open filter popover of the Scripts list with Trigger Event, Modified From and Modified To, Clear Filters and Apply"><figcaption><p>The filter popover: Trigger Event and a modified date range. Apply filters the list, Clear Filters resets it.</p></figcaption></figure>
+
 Each card shows the script name, its execution order as a numbered chip, trigger, version, who created and last modified it, and status. A **Standard** badge marks a default script that DocBits provides: it is read-only and cannot be deleted. The pencil opens the editor; the copy icon duplicates the script (the dialog suggests the name "<name> (Copy)"); the bin icon deletes the script after a confirmation. **New** opens the editor for a new script. When no script exists yet, the page shows **No scripts yet** with a button to create one.
 
 ### Work on several scripts at once
@@ -66,5 +68,7 @@ Use the **Active/Inactive** switch on the script card. The change is saved immed
 * **Delete Draft**: removes a draft. It is offered only for drafts, and only while the script has more than one version.
 
 When you make another version active, DocBits warns that unsaved changes are lost. **Undo Unsaved Changes** in the toolbar discards your unsaved edits.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207.png" alt="The script editor with name, document type, trigger and execution order, the code, and the open Version History panel listing the active version 2 and the approved version 1"><figcaption><p>The editor of a published script with the Execution order field and the Version History panel.</p></figcaption></figure>
 
 For scripting examples and available functions, see [Scripting in DocBits](scripting-in-docbits/README.md).

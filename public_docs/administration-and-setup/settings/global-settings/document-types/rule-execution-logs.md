@@ -25,11 +25,13 @@ The **Logs** link appears on the card only when at least one of the rule feature
 
 Administrators have a second way in from the **Dashboard**. The row action **Rule Execution Logs** of a document opens the same list in a full-screen dialog. The document and its document type are already filled in, the search is set to **Document** and the rule type to **Validation**; change the rule type to see the other rules for the same document. The action is shown only when one of the rule features is active for the document type.
 
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207.png" alt="The Rule Execution Logs dialog opened from a document in the Dashboard with the filters filled in"><figcaption><p>The same list as a full-screen dialog, opened from the Dashboard row action of a document.</p></figcaption></figure>
+
 The page is read-only. It does not allow you to export, change or delete entries.
 
 ## Search and filter
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-en.png" alt="The Rule Execution Logs page with the search filters Find by, Rule Type, Outcome, Executed, From Date and To Date above the table of log entries"><figcaption><p>The Rule Execution Logs page: filters on top, one row per evaluation below. Until you search, the table tells you what to enter.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207.png" alt="The Rule Execution Logs page with the search filters Find by, Rule Type, Outcome, Executed, From Date and To Date above the table of log entries"><figcaption><p>The Rule Execution Logs page: filters on top, one row per evaluation below. Until you search, the table tells you what to enter.</p></figcaption></figure>
 
 The header shows the title, the document type and, after a valid search, the number of log entries. The refresh button reloads the list.
 

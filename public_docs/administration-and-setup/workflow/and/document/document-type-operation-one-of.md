@@ -32,7 +32,7 @@ Questa scheda è progettata per gestire le azioni sui documenti in funzione del 
 
 ## Conclusione:
 
-La scheda di workflow "Document Type Condition" svolge un ruolo cruciale nella gestione delle operazioni basate sui documenti con precisione e flessibilità. Utilizzando una semplice logica condizionale, aiuta a garantire che i documenti vengano elaborati in modo appropriato, migliorando efficienza e conformità. Documentare chiaramente questa scheda aiuterà gli utenti a comprendere come implementarla e utilizzarla efficacemente, rendendola una parte preziosa della documentazione del tuo sistema ERP.
+La scheda di workflow **Tipo di documento Operazione uno di** instrada o blocca un documento in base al suo tipo. Aggiungi una scheda per ogni elenco di tipi di documento che deve seguire lo stesso percorso.
 
 <!-- workflow-card-practical-example-20261021 -->
 

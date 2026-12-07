@@ -54,7 +54,7 @@ Per accedere ai Workflow Logs:
    * <mark style="color:red;">**Note**</mark>: La funzione Workflow deve essere abilitata per accedere a questa opzione.
 4.  Si apre un **pannello laterale** che mostra un riepilogo dei Workflow eseguiti.\\
 
-    <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Cruscotto con il pannello laterale dei registri del flusso di lavoro, con i contatori riepilogativi e una tabella dei Workflow eseguiti con le icone del risultato" width="563"><figcaption></figcaption></figure></div>
+    <div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-panel-20261207.png" alt="Pannello laterale dei registri del workflow con i contatori riepilogativi e una tabella dei workflow eseguiti con le icone del risultato" width="563"><figcaption></figcaption></figure></div>
 
 ## **Aprire un registro come pagina dedicata**
 

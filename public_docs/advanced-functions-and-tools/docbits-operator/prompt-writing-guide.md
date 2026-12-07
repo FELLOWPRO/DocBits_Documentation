@@ -35,7 +35,7 @@ Per aprire il popup delle Variabili del Prompt, clicca sull'icona a **ruota dent
 
 ## Layout e Controlli del Popup
 
-<div align="left"><img src="https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F~%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FftlMKp0ql0miqBTdCtt3%252Fimage.png%3Falt%3Dmedia%26token%3D979b7c8e-0728-4a10-bb8a-3275203c4c3d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b07844a9&#x26;sv=2" alt="" width="375"></div>
+<div align="left"><figure><img src="../../.gitbook/assets/prompt-variables-popup-20261207.png" alt="Interfaccia del popup delle Variabili del Prompt" width="375"><figcaption></figcaption></figure></div>
 
 * **Campo di Inserimento Chiave:** Inserisci il nome della variabile qui (senza parentesi graffe).
 * **Campo di Inserimento Valore:** Inserisci il valore da utilizzare per questa variabile quando il prompt viene eseguito.

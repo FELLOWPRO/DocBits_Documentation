@@ -13,6 +13,8 @@ L’obbligo applicabile dipende dall’ambito dell’operazione e dalla categori
 
 PEPPOL può fornire trasporto e interoperabilità tra sistemi e piattaforme connessi. Il suo utilizzo non sostituisce l’obbligo di ricorrere a una PA per lo scambio delle fatture soggette alla normativa francese. Una sola connessione PEPPOL non dimostra l’adempimento degli obblighi di scambio e trasmissione dei dati.
 
+Per il catalogo dei formati DocBits, vedere [Formati eDocs, versioni e guide per paese](../../administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md).
+
 ## Contesto tecnico storico
 
 I sei diagrammi e le descrizioni API seguenti sono conservati come contesto tecnico proveniente da materiale precedente su PPF/PDP. Usano la terminologia e l’architettura passate; non descrivono un’opzione attuale per scambiare le fatture B2B obbligatorie tramite il PPF. Verificare le specifiche attuali delle PA e dei servizi pubblici prima di implementare un’integrazione.

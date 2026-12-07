@@ -50,11 +50,11 @@ Questa scheda di workflow valuta se un documento fa parte di una specifica sotto
 
 ## Configurazione e impostazione:
 
-* Gli utenti configurano la scheda selezionando il campo del documento che contiene il documento e specificando la sotto-organizzazione con cui effettuare il confronto. L'operatore viene quindi scelto da un menu a discesa per definire se il documento debba o meno far parte della sotto-organizzazione specificata. Infine, gli utenti impostano la condizione di continuazione (vera o falsa), che determina il passaggio successivo nel workflow.
+* Gli utenti configurano la scheda selezionando il campo del documento che contiene la sotto-organizzazione e indicando la sotto-organizzazione con cui effettuare il confronto. L'operatore viene quindi scelto da un menu a discesa per definire se il documento debba o meno far parte di tale sotto-organizzazione. Infine, gli utenti impostano la condizione di continuazione (vera o falsa), che determina il passaggio successivo nel workflow.
 
 ## Conclusione:
 
-La scheda di workflow "Document in Sub-organization" è uno strumento utile per automatizzare le azioni in base al fatto che un documento appartenga o meno a una particolare sotto-organizzazione. Garantendo che i documenti vengano elaborati secondo le regole specifiche della sotto-organizzazione, questa scheda migliora l'efficienza del workflow e assicura che le azioni vengano eseguite nel corretto contesto organizzativo.
+La scheda di workflow **Operatore documentale per le sotto-organizzazioni** esegue azioni solo per i documenti che appartengono a una determinata sotto-organizzazione. Le regole che differiscono per stabilimento o per entità giuridica possono così convivere in un unico workflow.
 
 <!-- workflow-card-practical-example-20261021 -->
 

@@ -41,5 +41,5 @@ Le connessioni del grafo della conoscenza sono memorizzate nello stesso sistema 
 | **Tipo di connessione** | Il genere di una connessione, ad esempio «emette» |
 | **Approvato, rifiutato** | La tua decisione su un tipo di connessione proposto. I tipi rifiutati sono nascosti e non vengono riproposti |
 | **Fonte** | Dove è stata trovata una connessione: documento, documento DocBits, tabella o wiki |
-| **Sotto-organizzazione** | Una parte della tua organizzazione in DocBits. Le basi di conoscenza e i documenti appartengono a sotto-organizzazioni. Vedi [Cosa può e cosa non può fare](https://docs.docbits.com/advanced-functions-and-tools/knowledge-assistant/what-it-can-and-cannot-do) |
+| **Sotto-organizzazione** | Una parte della tua organizzazione in DocBits. Le basi di conoscenza e i documenti appartengono a sotto-organizzazioni. Vedi [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md) |
 | **CROSS** | La vista su tutte le sotto-organizzazioni. È di sola lettura e le chat restano private. Per creare una base di conoscenza o caricare documenti, scegli prima una sotto-organizzazione |

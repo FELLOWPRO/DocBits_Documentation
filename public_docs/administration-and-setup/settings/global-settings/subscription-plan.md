@@ -1,16 +1,8 @@
 # Subscription Plan
 
-## Video tutorial: Company, subscription and audit
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/company-subscription-audit-admin/v2/en.mp4" %}
-Company information, subscription plan and audit logs in DocBits
-{% endembed %}
-
-The video shows the company information and preferences, the subscription plan, the login activity and the audit logs.
-
 <figure><img src="../../../.gitbook/assets/subscriptions_overview.png" alt="Subscription Plan"><figcaption><p>Subscription Plan page</p></figcaption></figure>
 
-The **Subscription Plan** page gives you a complete overview of your DocBits subscription in one place: the plan itself, the app and feature subscriptions enabled for your organization, and your token usage. Open it from **Settings → Organization & Access → Subscription Plan**.
+The **Subscription Plan** page gives you a complete overview of your DocBits subscription in one place: the plan itself, the app and feature subscriptions enabled for your organization, and your token usage. Open it from **Settings → Organization & Access → Subscription Plan**. There are two places that show consumption: the **Usage analytics** card compares your consumption with the included allowance and warns you before it runs out; the **Usage** panel at the bottom lists the consumption per period in detail.
 
 ## Subscription Plan
 
@@ -36,7 +28,18 @@ This section lists every DocBits app and feature and whether it is enabled for y
 | **Status**                | **Active**, **Cancelling** (active until the end date, then ends), or **None** when the app is not subscribed. |
 | **Start Date / End Date** | The subscription period.                                                                                       |
 | **Days Left**             | Days remaining until the end date.                                                                             |
-| **Actions**               | Per-app actions menu.                                                                                          |
+| **Actions**               | Row menu. The entries depend on the status of the app, see below.                                              |
+
+### Actions per app
+
+| Action | Shown when | What it does |
+|---|---|---|
+| **Subscribe** | The app has no subscription (status **None**, or the subscription has expired) | Opens a dialog to subscribe to the app. |
+| **Manage** | The subscription is **Active** | Opens a dialog to manage the subscription of this app. |
+| **Resume subscription** | The status is **Cancelling** | Cancels the pending end, so that the subscription continues. |
+| **Change contract start** | The app has a subscription, and only for DocBits global administrators | Changes the date from which remaining tokens are counted per contract year. |
+
+A cancelling subscription stays active until its end date. Check the end date before you cancel an app that your processes depend on.
 
 ## Usage analytics
 

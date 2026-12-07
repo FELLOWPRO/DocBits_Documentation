@@ -13,3 +13,12 @@ redirects:
     overview-and-basics/vulnerability-management: security/vulnerability-management.md
     overview-and-basics/other-security-controls: security/other-security-controls.md
     overview-and-basics/two-factor-authentication: security/two-factor-authentication.md
+    administration-and-setup/settings/settings-assistant/documentation-search: administration-and-setup/settings/settings-assistant/README.md
+    administration-and-setup/settings/global-settings/company-information/settings-assistant: administration-and-setup/settings/settings-assistant/README.md
+    administration-and-setup/settings/global-settings/company-information/settings-assistant/settings-assistant-chat: administration-and-setup/settings/settings-assistant/settings-assistant-chat.md
+    administration-and-setup/settings/global-settings/company-information/settings-assistant-chat: administration-and-setup/settings/settings-assistant/settings-assistant-chat.md
+    administration-and-setup/settings/global-settings/groups-users-and-permissions/sub-organizations/how-to-create-a-sub-organization: administration-and-setup/settings/global-settings/groups-users-and-permissions/sub-organizations/README.md
+    administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/purpose-and-use: administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/README.md
+    administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/adding-editing-groups: administration-and-setup/settings/global-settings/groups-users-and-permissions/groups-and-permissions/README.md
+    administration-and-setup/settings/global-settings/integration/api-key: administration-and-setup/settings/global-settings/integration/api-key-management.md
+    administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/sso-configuration: administration-and-setup/settings/global-settings/integration/configuring-single-sign-on-sso/README.md

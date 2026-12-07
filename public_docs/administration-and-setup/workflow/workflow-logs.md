@@ -48,11 +48,11 @@ Arriba aparece una nota cuando un Workflow ha alcanzado su límite de ejecucione
 
 Para acceder a los registros de flujos de trabajo:
 
-1. Navega hasta el **Dashboard**.
-2. Haz clic en el **Actions menu** (icono de tres puntos) junto al documento deseado.
-3. Selecciona **Workflow Logs** en el menú.
+1. Navega hasta el **Panel**.
+2. Haz clic en el **menú Acciones** (icono de tres puntos) junto al documento deseado.
+3. Selecciona **Registros de flujo de trabajo** en el menú.
    * <mark style="color:red;">**Note**</mark>: La función Workflow debe estar habilitada para acceder a esta opción.
-4.  Se abre un **side panel** que muestra un resumen de los Workflows ejecutados.\\
+4.  Se abre un **panel lateral** que muestra un resumen de los Workflows ejecutados.\\
 
     <div align="left"><figure><img src="../../.gitbook/assets/image (5).png" alt="Dashboard with the workflow logs side panel showing summary counters and a table of executed workflows with result icons" width="563"><figcaption></figcaption></figure></div>
 
@@ -91,7 +91,7 @@ Cada fila de la tabla representa una ejecución de Workflow e incluye:
 
 Al hacer clic en la **flecha** a la izquierda de cada fila se expande la **vista de detalle del Workflow**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_test9_match_check_overview.png" alt="Expanded workflow log row showing When and And condition cards with green checks and a grayed card that was not met, plus card logs" width="563"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/workflow-logs-detail-20261207-es.png" alt="Fila de registro de Workflow desplegada con la tarjeta Cuando con marca de verificación verde, una tarjeta Entonces atenuada que no se ejecutó y los registros de tarjetas" width="563"><figcaption></figcaption></figure></div>
 
 ### **Vista de detalle del Workflow**
 

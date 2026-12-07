@@ -165,6 +165,6 @@ Si desea añadir todos los recargos como un descuento negativo en la columna de 
 
 Después de calcular los recargos, es posible que desee notificar a un usuario concreto para que autorice la confirmación de pedido. Para ello puede utilizar la tarjeta de notificación.
 
-<figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Tarjeta de notificación del flujo de trabajo"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-es.png" alt="La tarjeta Tarea/Notificación en la sección Entonces de un borrador de flujo de trabajo sin guardar"><figcaption></figcaption></figure>
 
 Según la configuración, al usuario se le asigna una nueva tarea en DocBits y, opcionalmente, un correo electrónico para notificarle su nueva tarea.

@@ -16,15 +16,15 @@ El `{{magic_link}}` es un marcador de posición que se sustituye dinámicamente 
 
 #### Acceso al editor de plantillas de correo electrónico
 
-1. **Vaya a Email Templates**:
-   * Acceda a la sección **Plantillas de correo electrónico** desde el menú principal.
+1. **Vaya a las plantillas de correo electrónico**:
+   * Abra **Ajustes → Configuración del proveedor → Plantillas de correo electrónico**.
 2. **Seleccione una plantilla para editar**:
    * Elija la plantilla de correo electrónico que desea editar haciendo clic en su nombre (por ejemplo, "Supplier Invitation Email").
 3. **Edite la plantilla**:
    * El editor permite modificar tanto el código HTML como el diseño visual del correo electrónico.
    * Puede alternar entre la edición visual y la edición de código mediante las pestañas disponibles.
 
-<figure><img src="../../../.gitbook/assets/Bildschirmfoto 2024-08-25 um 12.36.41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/supplier-email-template-editor-20261207-es.png" alt="El editor de una plantilla de correo del proveedor con los campos Nombre, Asunto, Seleccionar plantilla de correo electrónico y CC, y la barra de herramientas del editor"><figcaption></figcaption></figure>
 
 #### Definir `{{magic_link}}` como enlace
 

@@ -9,7 +9,7 @@
 
 例如，打开 **OCR设置**，查看 **常规 OCR 设置**。选项 **如果可用，请使用电子文本** 用于读取文档中嵌入的电子文本；选项 **如果可用，请使用 DESKEW** 用于校正扫描页面的倾斜；**AI OCR版本** 用于选择识别引擎版本。有关各控件的详细说明，请参阅 [OCR设置](ocr-settings.md)。
 
-<figure><img src="../../../.gitbook/assets/dbdc-233-general-ocr-settings-zh-20261031.png" alt="DocBits 中文界面中的常规 OCR 设置，显示 E-Text、DESKEW 和 AI OCR 版本控件"><figcaption><p>常规 OCR 设置是文档处理的一个区域。所选值取决于您所在的组织。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-general-20261207-zh.png" alt="DocBits 中文界面中的常规 OCR 设置，显示 E-Text、DESKEW 和 AI OCR 版本控件"><figcaption><p>常规 OCR 设置是文档处理的一个区域。所选值取决于您所在的组织。</p></figcaption></figure>
 
 本节还包括：[导入](import/README.md)、[分类与提取](classification-and-extraction/README.md)、[规则管理](rule-manager/README.md)、[值列表](list-of-values.md)和[模块](module/README.md)。
 

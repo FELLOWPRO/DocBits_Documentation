@@ -25,7 +25,7 @@ Jeżeli dokument nie spełnia określonego poziomu jakości, DocBits udostępnia
 * **Zatrzymanie z błędem**\
   Przetwarzanie dokumentu zostanie całkowicie zatrzymane i wyświetlony zostanie komunikat o błędzie wskazujący, że dokument nie osiągnął wymaganego progu jakości.
 
-<figure><img src="../../../.gitbook/assets/ocr-quality-current-pl.png" alt="Jakość OCR: próg jakości i sposób postępowania z dokumentami poniżej tego progu."><figcaption><p>Jakość OCR: próg jakości i sposób postępowania z dokumentami poniżej tego progu.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-quality-20261207-pl.png" alt="Jakość OCR: próg jakości i sposób postępowania z dokumentami poniżej tego progu."><figcaption><p>Jakość OCR: próg jakości i sposób postępowania z dokumentami poniżej tego progu.</p></figcaption></figure>
 
 ## Ogólne ustawienia OCR
 
@@ -50,7 +50,7 @@ Jeżeli dokument nie spełnia określonego poziomu jakości, DocBits udostępnia
 * **Jeśli są dostępne, użyj danych AI w tabelach**\
   Po włączeniu DocBits będzie używać danych OCR w tabelach zamiast osadzonego tekstu elektronicznego (E-Tekst) — nawet jeśli włączona jest opcja **Użyj E-Textu, jeśli jest dostępny**.
 
-<figure><img src="../../../.gitbook/assets/ocr-tables-current-pl.png" alt="Ustawienia OCR dla tabel z opcją korzystania z danych AI, jeśli są dostępne."><figcaption><p>Ustawienia OCR dla tabel z opcją korzystania z danych AI, jeśli są dostępne.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-tables-20261207-pl.png" alt="Ustawienia OCR dla tabel z opcją korzystania z danych AI, jeśli są dostępne."><figcaption><p>Ustawienia OCR dla tabel z opcją korzystania z danych AI, jeśli są dostępne.</p></figcaption></figure>
 
 ## Ustawienia OCR dla pól nagłówka
 
@@ -65,4 +65,4 @@ Jeśli obie opcje są włączone, **DocBits** przeprowadzi wyodrębnianie w nast
 \
 <mark style="color:red;">**Uwaga**</mark>: Aby uzyskać najlepsze wyniki i spójne działanie, włącz obie opcje. Dzięki temu **DocBits** może używać zarówno metod opartych na regułach, jak i metod opartych na AI w połączeniu podczas ekstrakcji nagłówka.
 
-<figure><img src="../../../.gitbook/assets/ocr-header-current-pl.png" alt="Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI."><figcaption><p>Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ocr-header-20261207-pl.png" alt="Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI."><figcaption><p>Ustawienia OCR dla pól nagłówka z opcjami ekstrakcji opartej na regułach i AI.</p></figcaption></figure>

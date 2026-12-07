@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych BRAZIL CT-E w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Brazylia](brazil.md). Są to różne rodziny dokumentów. Skonfigurowana wersja NFS-e nie certyfikuje każdego schematu gminnego ani każdego krajowego układu faktury za usługi.
+**Zanim oprzesz się na tym formacie.** Brazylia ma kilka rodzin dokumentów o różnych schematach: NF-e (towary, model 55), NFC-e (detal, model 65), CT-e (transport, model 57) i NFS-e (usługi). Wybierz stronę odpowiadającą kodowi modelu lub przestrzeni nazw Twojego pliku. Przegląd kraju: [Brazylia](brazil.md).
 {% endhint %}
 
 | Właściwość           | Wartość                                                   |
@@ -20,7 +20,11 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 
 CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) to brazylijski elektroniczny dokument transportowy wystawiany przez firmy logistyczne i spedycyjne. Dokumentuje usługę transportową, wartość ładunku, gminy początkową i docelową (`cMunIni` / `cMunFim`) oraz cenę frachtu (`vTPrest`). W przeciwieństwie do NF-e, CT-e używa `cteProc` jako elementu głównego i odwołuje się do powiązanych dokumentów NF-e.
 
-## Status obsługi
+## Gdzie to znaleźć
+
+Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz typ dokumentu i otwórz **E-dokument**. Zobaczysz tam trzy kroki, które DocBits wykonuje dla tego formatu (Transformacja, Ścieżki ekstrakcji, Podgląd). Zobacz [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
+
+## Co zapewnia DocBits
 
 | Komponent        | Status         |
 | ---------------- | -------------- |
@@ -28,12 +32,15 @@ CT-e (Conhecimento de Transporte Eletrônico, `<mod>57</mod>`) to brazylijski el
 | Ekstrakcja pól   | ✅ Obsługiwane |
 | Transformacja    | ✅ Obsługiwane |
 
+To są kroki, które DocBits zapewnia dla tego formatu. Nie certyfikują one podpisu cyfrowego ani akceptacji przez organ podatkowy lub sieć. Przetestuj reprezentatywne pliki własnych partnerów handlowych przed uruchomieniem produkcyjnym.
+
 ## Domyślny podgląd
 
 <figure><img src="../../../../../../.gitbook/assets/brazil-cte-preview.png" alt="Podgląd Brazil CT-e w DocBits"><figcaption><p>Domyślny podgląd DocBits dla dokumentu BRAZIL CT-E</p></figcaption></figure>
 
 ## Mapowanie pól
 
+Tabele pokazują, skąd DocBits odczytuje każdą wartość w pliku XML (kolumna XPath). Większości czytelników wystarczą pierwsza i ostatnia kolumna: pole DocBits i uwaga.
 ### Pola nagłówka
 
 | Pole DocBits    | Źródłowy XPath                                         | Uwagi                              |

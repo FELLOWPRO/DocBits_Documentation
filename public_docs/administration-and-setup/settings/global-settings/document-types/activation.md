@@ -2,12 +2,16 @@
 
 Administratorzy mogą wybierać, które typy dokumentów są dostępne w ich organizacji. Możesz to zmienić na stronie **Typy dokumentów** bez usuwania typu ani jego konfiguracji.
 
-1. Otwórz **Ustawienia → Typy dokumentów**.
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** (grupa w menu bocznym **Przetwarzanie dokumentów**).
 2. Znajdź typ dokumentu, na przykład **Faktura**, w sekcji **Domyślne typy dokumentów** lub **Niestandardowe typy dokumentów**.
-3. Użyj przełącznika **Aktywować** na karcie tego typu. Kolorowy przełącznik oznacza, że typ jest aktywny; szary przełącznik oznacza, że jest nieaktywny. Przed opuszczeniem strony poczekaj na komunikat potwierdzający. Dla tego przełącznika nie ma osobnego przycisku Save.
+3. Użyj przełącznika **Aktywować** na karcie tego typu. Kolorowy przełącznik oznacza, że typ jest aktywny; szary przełącznik oznacza, że jest nieaktywny. Przed opuszczeniem strony poczekaj na komunikat potwierdzający. Dla tego przełącznika nie ma osobnego przycisku Zapisz.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-pl.png" alt="Typy dokumentów i opcje aktywacji."><figcaption><p>Typy dokumentów i opcje aktywacji.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/prior-t019-pl.png" alt="Karty typów dokumentów z przełącznikiem Aktywować obok nazwy typu dokumentu"><figcaption><p>Przełącznik Aktywować na każdej karcie typu dokumentu.</p></figcaption></figure>
 
-Przełącznik **Ekstrakcja** obok **Aktywować** to inne ustawienie. Wybiera on tryb ekstrakcji (Flex lub Fix); nie aktywuje ani nie dezaktywuje typu dokumentu. Ikona koła zębatego otwiera dodatkowe ustawienia tego typu. Linki pod nazwą typu otwierają jego układy, pola, tabele, skrypty i inne dostępne obszary konfiguracji.
+Przełącznik **Ekstrakcja** obok **Aktywować** to inne ustawienie. Wybiera on tryb ekstrakcji (Flex lub Fix) i można go zmieniać tylko dla typów niestandardowych; nie aktywuje ani nie dezaktywuje typu dokumentu. Ikona koła zębatego otwiera dodatkowe ustawienia tego typu. Linki pod nazwą typu otwierają jego układy, pola, tabele, skrypty i inne dostępne obszary konfiguracji.
 
-DocBits udostępnia domyślne typy dokumentów, których nie można usunąć. Możesz też tworzyć własne typy i nimi zarządzać. Kolejne kroki konfiguracji znajdziesz w [Adding and Editing Document Types](adding-editing-document-types.md), a konfigurację wyodrębnianych pozycji — w [Table Columns](table-columns/README.md).
+{% hint style="warning" %}
+Dezaktywowany typ nie jest już dostępny do przetwarzania. Zanim wyłączysz typ używany codziennie, sprawdź, czy żadne dokumenty tego typu nie czekają jeszcze na przetworzenie, a po ponownym włączeniu przetestuj dokument. Dezaktywacja zachowuje typ i jego konfigurację; niczego nie usuwa.
+{% endhint %}
+
+**Nowo utworzony niestandardowy typ dokumentu jest domyślnie nieaktywny**. Włącz **Aktywować** po zakończeniu kreatora tworzenia, w przeciwnym razie typ nie przetwarza żadnych dokumentów. DocBits udostępnia domyślne typy dokumentów, których nie można usunąć. Możesz też tworzyć własne typy i nimi zarządzać, a także usuwać je ikoną kosza na ich karcie (zobacz [Typy dokumentów](README.md)). Kolejne kroki konfiguracji znajdziesz w [Dodawanie i edytowanie typów dokumentów](adding-editing-document-types.md), a konfigurację wyodrębnianych pozycji — w [Kolumny tabeli](table-columns/README.md).

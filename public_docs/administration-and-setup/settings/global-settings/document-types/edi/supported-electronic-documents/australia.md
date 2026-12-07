@@ -4,21 +4,9 @@ description: "PINT A-NZ ma wpisy reguł faktur i not kredytowych współdzielone
 
 # Australia
 
-Skorzystaj z tego przewodnika, aby ustalić skonfigurowaną rodzinę i zakres wersji przed testowaniem pliku źródłowego.
+Ten przewodnik pokazuje, które formaty e-faktur DocBits ma skonfigurowane dla Australii, jakie wersje i składnie obejmują wpisy oraz gdzie znaleźć je w ustawieniach. Podpowiada, co sprawdzić przed testem przychodzącej australijskiej e-faktury.
 
 [Wszystkie kraje i zakres obsługi](README.md)
-
-## Film objaśniający dla kraju
-
-Narracja i napisy WebVTT w wybranym języku wyjaśniają wybór formatu, konfigurację i kontrole akceptacyjne.
-
-Ten przegląd bez wprowadzania zmian pokazuje istniejącą konfigurację kraju w DocBits. Sprawdź używane źródło i aktywną wersję, a następnie przetestuj reprezentatywne faktury, noty kredytowe i eksporty we własnej organizacji.
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pl.mp4" %}
-
-[Australia — Film objaśniający dla kraju](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pl.mp4)
-
-[WebVTT](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pl.vtt)
 
 ## Warianty i ograniczenia wersji
 
@@ -28,41 +16,27 @@ PINT A-NZ ma wpisy reguł faktur i not kredytowych współdzielone z Nową Zelan
 
 Aktywne oznaczenie rodziny nie ma stałego numeru wydania PINT. Sprawdź identyfikatory dostosowania i profilu; dostarczenie przez sieć wymaga osobnej integracji.
 
-Tabele przedstawiają wyniki kontroli katalogu środowiska deweloperskiego z 17 października 2026 i odpowiadającego mu kodu przetwarzania. Opisują dostępne reguły i komponenty konfiguracji, a nie certyfikację każdego pliku, wymogu prawnego czy wdrożenia produkcyjnego. Twoja organizacja może nadpisać ustawienia domyślne.
+## Formaty i komponenty
 
-## Macierz sprawdzonych reguł i komponentów
+Każdy format w tabeli ma skonfigurowane wszystkie cztery komponenty (rozpoznawanie, Transformację, Podgląd i Ścieżki ekstrakcji). Typ dokumentu to typ, pod którym wyszukiwana jest konfiguracja. Transformacja może nadal sklasyfikować notę kredytową przez mapowanie Faktury, dlatego przetestuj notę kredytową i sprawdź zapisany typ dokumentu.
 
-| Dokładne oznaczenie formatu | Klucz dokumentu reguły | Dostępne komponenty |
-| --- | --- | --- |
-| `PINT A-NZ` | `CREDIT_NOTE` | C / T / P / E |
-| `PINT A-NZ` | `INVOICE` | C / T / P / E |
+| Format | Typ dokumentu |
+| --- | --- |
+| `PINT A-NZ` | Nota kredytowa |
+| `PINT A-NZ` | Faktura |
 
-C = klasyfikacja, T = Transformation, P = Preview, E = Extraction Paths. Klucz dokumentu służy do wyszukiwania reguł i konfiguracji; nie gwarantuje ostatecznej zapisanej wartości invoice_type. Transformacja może sklasyfikować notę kredytową za pomocą mapowania INVOICE.
+## Film instruktażowy
 
-Myślnik oznacza, że kontrola statusu nie wykazała dedykowanego komponentu dla tej dokładnej pary formatu i klucza dokumentu. Nie wyklucza to mapowania współdzielonego lub rezerwowego. Zanim oprzesz się na tej ścieżce, sprawdź faktycznie używany mechanizm wyboru mapowania i reprezentatywny plik.
+Ten krótki film pokazuje wybór formatu i konfigurację dla Australii.
 
-## Znajdź mapowanie w DocBits
-
-<figure><img src="../../../../../../.gitbook/assets/edocs-support-australia-pl.png" alt="Australia"><figcaption><p>Rzeczywisty interfejs środowiska deweloperskiego: przykładowy format i dostępne komponenty konfiguracji. Pozostałe wersje wymieniono w macierzy.</p></figcaption></figure>
-
-## Kontrole akceptacyjne
-
-Kontrola komponentów potwierdza obecność konfiguracji. Nie jest testem pełnego przetwarzania każdej wersji. Przetestuj dokładną zawartość danych oraz ścieżkę faktury lub noty kredytowej wymaganą przez integrację.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/edocs_country_australia/v2/pl.mp4" %}
 
 ## Sprawdź format w swojej organizacji
 
-1. Zachowaj oryginalny plik XML lub PDF z osadzonym XML. Odczytaj przestrzeń nazw, schemat lub identyfikator dostosowania oraz zadeklarowaną wersję lub profil.
-
-2. Otwórz Ustawienia → Typy dokumentów → E-Doc dla odpowiedniego dokumentu biznesowego. Wyszukaj dokładny format dokumentu elektronicznego podany w przewodniku.
-
-3. Sprawdź faktycznie używane źródło Default lub Custom oraz aktywną wersję konfiguracji. Sprawdź Transformation, Preview i Extraction Paths. Zapisanie wersji roboczej nie powoduje jej aktywowania.
-
-4. Przetestuj reprezentatywne pliki źródłowe dla każdej wymaganej składni, wersji i rodzaju dokumentu biznesowego. Sprawdź kluczowe pola, kwoty, podatek, klasyfikację faktury lub noty kredytowej i eksport do ERP.
-
-5. Osobno potwierdź zasady walidacji i transport. Zachowaj mapowania niestandardowe oraz sprawdź zatwierdzenia i historię eksportu przed ponownym uruchomieniem istniejących dokumentów.
+Zachowaj oryginalny plik XML (lub PDF z osadzonym XML) i odczytaj z niego zadeklarowaną wersję lub profil. Następnie otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Faktura → E-dokument** i wyszukaj dokładne oznaczenie formatu z powyższej tabeli. Ogólną procedurę, w tym testowanie i bezpieczną aktywację, opisuje [Sprawdź format w swojej organizacji](README.md). Znaczenie komponentów wyjaśnia sekcja [Jak prawidłowo odczytywać macierz obsługi](README.md).
 
 ## Powiązana dokumentacja formatu
 
-- [🇦🇺 AUNZ PINT](aunz-pint.md)
-- [🇦🇺 AUNZ PINT SELF-BILLING](aunz-pint-self-billing.md)
-- [🇦🇺 PINT A-NZ](pint-a-nz.md)
+* [🇦🇺 AUNZ PINT](aunz-pint.md)
+* [🇦🇺 AUNZ PINT SELF-BILLING](aunz-pint-self-billing.md)
+* [🇦🇺 PINT A-NZ](pint-a-nz.md)

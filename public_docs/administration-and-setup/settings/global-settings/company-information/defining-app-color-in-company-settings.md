@@ -1,41 +1,32 @@
-# Definiowanie Aplikacja-Kolor w Ustawieniach Firmy
+# Definiowanie koloru aplikacji (App-Color)
 
 ## Przegląd
 
-Ustawienie **Aplikacja-Kolor** pozwala administratorom zdefiniować schemat kolorów interfejsu aplikacji. Ta funkcja jest szczególnie przydatna do rozróżniania różnych środowisk, takich jak testowe, sandbox i produkcyjne. Przypisując różne kolory do każdego środowiska, użytkownicy mogą łatwo zidentyfikować, w którym środowisku pracują, co zmniejsza ryzyko wykonywania krytycznych działań w niewłaściwym środowisku.
+Ustawienie **App-Color** pozwala administratorowi zdefiniować kolor podstawowy interfejsu DocBits dla organizacji. Służy głównie do rozróżniania środowisk, na przykład testowego, sandbox i produkcyjnego: gdy każde z nich wygląda inaczej, użytkownicy od razu zauważają, w którym środowisku pracują, i rzadziej wykonują krytyczne działanie w niewłaściwym.
 
-<figure><img src="../../../../.gitbook/assets/app-color-section-pl.png" alt="Sekcja Kolor aplikacji w ustawieniach firmy z polem Kolor oraz przyciskami Nastawić i Zapisz"><figcaption><p>Kolor aplikacji w Ustawienia → Ustawienia firmy</p></figcaption></figure>
+App-Color to jedna z kart strony **Wygląd**. Wygląd steruje także pełnym motywem kolorystycznym, promieniem zaokrągleń, gęstością, cieniem i czcionką; zobacz [Wygląd](../../appearance.md). Ta strona opisuje wyłącznie kartę App-Color. Nie jest ona już częścią strony Informacje o firmie.
 
-## Uzyskiwanie dostępu do ustawienia Aplikacja-Kolor
+## Gdzie to znaleźć
 
-1. **Przejdź do Ustawień Firmy**:
-   * Przejdź do **Ustawienia** → **Ustawienia firmy**.
-2. **Zlokalizuj sekcję Aplikacja-Kolor**:
-   * Rozwiń sekcję **Kolor aplikacji** (*Dostosuj kolory i branding aplikacji dla różnych środowisk*).
+Otwórz **Ustawienia → Organizacja i dostęp → Wygląd** (tylko dla administratorów organizacji) i znajdź kartę **App-Color** (*Dostosuj kolory i branding aplikacji dla różnych środowisk*). Karta znajduje się pod **Szablonami** i nad sekcją **Ogólne**.
 
-## Ustawianie Aplikacja-Kolor
+## Ustawianie App-Color
 
-1. **Wybierz kolor**:
-   * Kliknij ikonę pipety po prawej stronie pola **Kolor**. Otworzy się wybór kolorów.
-   * Wybierz żądany kolor. Pole **Kolor** pokazuje wartość hex aktualnie wybranego koloru.
-2. **Zapisz kolor**:
-   * Po wybraniu koloru kliknij przycisk **Zapisz**, aby zastosować zmianę.
-   * Interfejs aplikacji od razu przełącza się na nowy kolor.
-3. **Resetuj do domyślnego**:
-   * Kliknij **Nastawić**, aby przywrócić domyślny kolor **#2388AE**. Kolor domyślny zostaje zapisany od razu, nie trzeba nic więcej robić.
+1. Kliknij ikonę pipety po prawej stronie pola **Kolor**. Otworzy się próbnik kolorów. Możesz też wpisać w polu wartość szesnastkową: trzy lub sześć cyfr, z początkowym `#` lub bez (na przykład `#2388AE` lub `2388ae`); wielkość liter nie ma znaczenia.
+2. Wybierz kolor. Pole **Kolor** pokazuje wartość szesnastkową wybranego koloru. Podczas wpisywania lub wybierania DocBits stosuje kolor na żywo w aplikacji w Twojej własnej sesji przeglądarki, więc możesz go od razu ocenić. Inni użytkownicy jeszcze niczego nie widzą. Jeśli opuścisz stronę bez zapisania, poprzedni kolor zostanie przywrócony.
+3. Kliknij przycisk **Zapisz** na pasku nagłówka strony Wygląd. Dla App-Color nie ma osobnego zapisu: ten sam przycisk zapisuje także wszelkie zmiany motywu. Po zapisaniu interfejs używa nowego koloru.
 
-## Najlepsze praktyki dotyczące kolorów środowisk
+Aby wrócić do koloru domyślnego **#2388AE**, kliknij **Nastawić** na karcie App-Color. Przycisk ten tylko wstawia wartość domyślną do pola (jest nieaktywny, gdy ustawiony jest już kolor domyślny); zmiana zaczyna obowiązywać po kliknięciu **Zapisz**. Przycisk **Resetuj motyw** w nagłówku strony nie wpływa na App-Color; zobacz [Wygląd](../../appearance.md).
 
-Aby uniknąć zamieszania, zaleca się ustalenie standardowego schematu kolorów dla każdego środowiska:
+Jeśli na stronie Wygląd wyświetlany jest komunikat „Organisation themes are not available for this organisation”, zablokowana jest tylko część dotycząca motywu. App-Color nadal można zmieniać i zapisywać.
 
-* **Produkcja**: Użyj neutralnego lub domyślnego koloru, takiego jak **#FFFFFF** (biały) lub **#f0f0f0** (jasnoszary), aby wskazać środowisko na żywo.
-* **Testowanie**: Użyj jasnego lub alarmującego koloru, takiego jak **#ffcc00** (żółty) lub **#ffa500** (pomarańczowy), aby wskazać środowisko testowe.
-* **Sandbox**: Użyj wyraźnego koloru, takiego jak **#007bff** (niebieski) lub **#6c757d** (szary), aby wskazać środowisko sandbox lub deweloperskie.
+## Wybieraj kolory, które pozwalają odróżnić środowiska
 
-## Subskrypcja
+* Nadaj każdemu środowisku wyraźnie inny kolor, na przykład ciepły kolor, taki jak żółty lub pomarańczowy, dla środowiska testowego, niebieski dla sandbox i kolor domyślny dla produkcji.
+* Wybieraj kolory o wystarczającym kontraście względem białego tekstu i białego tła. Bardzo jasny kolor (biały lub jasnoszary) może utrudniać czytanie przycisków i tekstu.
+* Uzgodnij schemat kolorów z zespołem i zapisz go, aby każde nowe środowisko go stosowało.
 
-Dane subskrypcji znajdują się na osobnej stronie w ustawieniach; nie są częścią tej sekcji.
+## Powiązane strony
 
-## Znaczenie Aplikacja-Kolor
-
-Ustawienie Aplikacja-Kolor jest prostym, ale skutecznym narzędziem, które pomaga użytkownikom szybko rozpoznać środowisko, w którym pracują. Starannie wybierając i zarządzając tymi kolorami, organizacje mogą zminimalizować błędy i poprawić efektywność pracy.
+* [Wygląd](../../appearance.md)
+* [Informacje o firmie](README.md)

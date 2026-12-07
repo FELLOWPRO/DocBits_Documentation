@@ -2,40 +2,17 @@
 hidden: true
 ---
 
-# Rozwiązywanie Problemów
+# Rozwiązywanie problemów
 
-## Oto kilka porad dotyczących rozwiązywania typowych problemów:
+DocBits odbiera i odczytuje wiadomości EDI; nie wysyła ich. Problemy wynikają więc z jednego z czterech plików konfiguracyjnych [ustawień EDI](README.md) lub z samej wiadomości. Testuj za pomocą **Dokument przykładowy** i **Uruchom wszystkie kroki**, używając dokumentu, którego dotyczy problem.
 
-**Błędy formatowania danych:**
+| Objaw | Prawdopodobna przyczyna | Co sprawdzić |
+| :--- | :--- | :--- |
+| Powiązane segmenty (na przykład wiersze nazwy i adresu) nie są grupowane | [Structure Descriptor](edi-structure-descriptor-file-guide/README.md) nie wymienia segmentu lub pętli | Otwórz Structure Descriptor, wybierz dotknięty dokument jako **Dokument przykładowy** i kliknij **Uruchom wszystkie kroki**. |
+| Przekształcony XML jest pusty lub brakuje w nim wartości | [Transformacja](edi-transformation-file-guide.md) nie wybiera segmentu zawierającego wartość | Porównaj wyrażenia `select` w XSLT z segmentami swojej wiadomości. |
+| Pole lub tabela DocBits jest pusta, choć XML zawiera wartość | XPath w [ścieżkach ekstrakcji](edi-extraction-paths-file-guide.md) nie pasuje do struktury XML | Skopiuj ścieżkę z przekształconego XML własnego dokumentu. |
+| Czytelny widok wygląda źle, ale wartości pól są poprawne | Arkusz stylów [Preview](edi-preview-file-guide.md) | Popraw plik PREVIEW. Poprawny podgląd nie dowodzi zapisanego typu dokumentu. |
+| Zmiana nie ma efektu | Zmiana jest nadal wersją roboczą albo wersja Custom ma pierwszeństwo przed Default | Sprawdź, która wersja jest oznaczona **Active**, oraz jej Status (Default lub Custom). |
+| Nota kredytowa jest wyświetlana jako faktura | Kod typu nie jest zmapowany na typ noty kredytowej | Zobacz [Elektroniczna nota kredytowa jest rozpoznawana jako faktura](../credit-note-recognized-as-invoice.md). |
 
-* Dokładnie przejrzyj strukturę EDI i format swoich komunikatów, aby upewnić się, że są one zgodne ze standardami i specyfikacjami.
-* Zweryfikuj pola danych pod kątem poprawnej składni i formatowania zgodnie z uzgodnionymi standardami, takimi jak ANSI X12 lub EDIFACT.
-* Upewnij się, że używane transformacje i szablony są poprawnie skonfigurowane, aby odpowiednio formatować i interpretować dane.
-
-**Problemy z kompatybilnością z partnerami:**
-
-* Przejrzyj konfiguracje i specyfikacje swojego partnera biznesowego, aby upewnić się, że są zgodne z Twoimi.
-* Komunikuj się z partnerem, aby zidentyfikować wszelkie rozbieżności lub niezgodności i wspólnie wypracować rozwiązania.
-* W razie potrzeby wprowadź korekty w konfiguracjach EDI, aby poprawić kompatybilność z partnerem.
-
-**Obsługa błędów transmisji:**
-
-* Regularnie monitoruj swoje transmisje EDI, aby wcześnie identyfikować potencjalne błędy lub awarie.
-* Wdróż mechanizmy wykrywania i naprawiania błędów, takie jak automatyczne powiadomienia o błędach transmisji lub konfigurowanie mechanizmów ponawiania prób dla nieudanych transmisji.
-* Przeprowadzaj regularne testy procesów transmisji, aby upewnić się, że działają niezawodnie i bez błędów.
-
-**Dokumentacja i logowanie błędów:**
-
-* Prowadź szczegółowe logowanie wszystkich błędów i problemów w transakcjach EDI, w tym przyczyn i podjętych działań.
-* Dokumentuj rozwiązania powtarzających się problemów, aby szybciej rozwiązywać i zapobiegać przyszłym błędom.
-
-**Zaangażuj ekspertów merytorycznych:**
-
-* W razie potrzeby sprowadź ekspertów merytorycznych lub konsultantów EDI w celu rozwiązania złożonych problemów lub sprostania konkretnym wyzwaniom.
-* Skorzystaj z zasobów takich jak fora, szkolenia lub wsparcie dostawców EDI w celu uzyskania dodatkowej pomocy w rozwiązywaniu problemów.
-
-Systematycznie stosując te wskazówki, możesz skutecznie rozwiązywać problemy z transakcjami EDI i zapewnić niezawodność swojej elektronicznej komunikacji biznesowej.
-
-## Faktycznie używane reguły i aktywacja
-
-Jeśli elektroniczna nota kredytowa jest wyświetlana jako Invoice, skorzystaj z [przewodnika rozwiązywania problemów z klasyfikacją](../credit-note-recognized-as-invoice.md). Opisuje on faktycznie używane źródło niestandardowe lub domyślne, kody typów, Extraction Paths i bezpieczną aktywację.
+Jeśli pole jest oznaczone w [mapowaniach EDI](edi-mappings/README.md) jako „not mapped yet”, tabela referencyjna nie zawiera dla niego elementu źródłowego; dodaj go w Transformacji i Ścieżkach ekstrakcji, jeśli Twój partner go przesyła.

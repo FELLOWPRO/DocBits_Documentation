@@ -1,14 +1,16 @@
-# Opłata za jednostkę w granicach tolerancji
+# Przypadki 12, 13: Pozycja opłaty - opłata za jednostkę w granicach tolerancji
 
-Poniższy scenariusz ilustruje skonfigurowane mapowanie, a nie domyślny szablon o zweryfikowanym wdrożeniu. Rzeczywiste dane wyjściowe, kwoty, znaki i typy dokumentów zależą od aktywnych reguł i wyrażeń `conflict_resolution`, mapowania eksportu oraz decyzji zatwierdzających. Każda opisana nota obciążeniowa lub uznaniowa jest uzależniona od tej konfiguracji; przykład nie gwarantuje jej automatycznego wystawienia ani zgodności z prawem.
+{% hint style="info" %}
+To jest ilustracyjny przykład skonfigurowanego mapowania, a nie domyślne działanie. Rzeczywiste wyniki zależą od aktywnych reguł, mapowania eksportu i decyzji zatwierdzających. Zobacz [przegląd](README.md).
+{% endhint %}
 
 ## Scenariusz:
 
-Charge Per Unit na fakturze mieści się w dopuszczalnym zakresie tolerancji w porównaniu do zamówienia.
+Opłata za jednostkę na fakturze mieści się w dopuszczalnym zakresie tolerancji w porównaniu z zamówieniem.
 
 ## Działanie:
 
-System przyjmuje Charge Per Unit zgodnie z fakturą i przetwarza transakcję bez korekt.
+Przykładowe mapowanie akceptuje opłatę za jednostkę zgodnie z fakturą i przetwarza transakcję bez korekt.
 
 ## Przykład:
 
@@ -17,18 +19,16 @@ System przyjmuje Charge Per Unit zgodnie z fakturą i przetwarza transakcję bez
   * Quantity: 500 units
   * Total Charge Amount: $2,500.00
 * **Invoice Received:**
-  * Charge Per Unit: $5.10 — 2% above the PO value, within the configured ±3% tolerance.
+  * Charge Per Unit: $5.10 — 2% powyżej wartości z PO, w granicach skonfigurowanej tolerancji ±3%.
   * Quantity: 500 units
   * Total Charge Amount: $2,550.00
 * **Tolerance Levels:**
   * Charge Per Unit Tolerance: ±3%
 
-Ponieważ Charge Per Unit ($5.10) mieści się w akceptowalnym przedziale tolerancji wynoszącym 3% w porównaniu z zamówieniem, system:
+Ponieważ opłata za jednostkę ($5.10) mieści się w dopuszczalnym zakresie tolerancji wynoszącym 3% w porównaniu z zamówieniem, przykładowe mapowanie wykonuje następujące kroki:
 
-1. **Accept the Charge Per Unit:** System akceptuje zafakturowany Charge Per Unit w wysokości $5.10, ponieważ mieści się on w zdefiniowanym limicie tolerancji.
-2. **Process the Transaction:** System przetwarza fakturę z Total Charge Amount w oparciu o zafakturowany Charge Per Unit i Quantity:
+1. **Zaakceptuj opłatę za jednostkę:** Przykładowe mapowanie akceptuje zafakturowaną opłatę za jednostkę $5.10, ponieważ mieści się ona w zdefiniowanym limicie tolerancji.
+2. **Przetwórz transakcję:** Przykładowe mapowanie przetwarza fakturę z łączną kwotą opłaty obliczoną na podstawie zafakturowanej opłaty za jednostkę i ilości:
    * **Total Charge Amount = Quantity × Charge Per Unit**
    * **Total Charge Amount = 500 units × $5.10 = $2,550.00**
-3. **Finalize the Invoice:** System przetwarza transakcję bez żadnych korekt, akceptując fakturę taką, jaka jest.
-
-Takie podejście umożliwia systemowi uwzględnienie niewielkich, akceptowalnych różnic w opłatach, zapewniając płynne i wydajne przetwarzanie transakcji bez zbędnych odrzuceń i opóźnień.
+3. **Sfinalizuj fakturę:** Przykładowe mapowanie przetwarza transakcję bez żadnych korekt, akceptując fakturę taką, jaka jest.

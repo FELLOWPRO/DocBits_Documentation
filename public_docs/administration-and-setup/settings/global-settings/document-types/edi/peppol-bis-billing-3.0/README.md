@@ -1,76 +1,35 @@
 # Peppol BIS Billing 3.0
 
-### Przegląd
+Peppol BIS Billing 3.0 to europejski format e-fakturowania używany w sieci Peppol. Jest to faktura XML w standardzie UBL zgodna z europejską normą EN 16931. DocBits odczytuje taką fakturę bezpośrednio z jej XML, wyodrębnia dane faktury do pól DocBits i generuje czytelny podgląd PDF, dzięki czemu nie trzeba wprowadzać danych ręcznie ani rozpoznawać ich ze skanu.
 
-Ta sekcja opisuje plan wdrożenia importowania i mapowania danych z plików XML przy użyciu schematu Peppol BIS Billing 3.0. Peppol BIS Billing 3.0 został opracowany w celu standaryzacji procesów e-fakturowania i zapewnienia zgodności ze standardami europejskimi.
+Na tej stronie zobaczysz, jakie elementy Peppol odczytuje DocBits i gdzie możesz je dostosować.
 
-### Cele
+{% hint style="info" %}
+DocBits przetwarza **plik** faktury Peppol. Odbieranie plików z sieci Peppol wymaga punktu dostępowego lub innego sposobu dostarczenia XML do DocBits (na przykład e-mailem lub przez przesłanie); jest to odrębna integracja. Zobacz [przewodnik Międzynarodowe](../supported-electronic-documents/international.md).
+{% endhint %}
 
-* Zapewnienie pełnej zgodności ze specyfikacjami Peppol BIS Billing 3.0.
-* Bezproblemowa integracja danych e-faktur z naszym systemem zobowiązań przy użyciu DocBits.
-* Poprawa jakości danych i wydajności przetwarzania.
+## Gdzie to znaleźć
 
-### Zakres
+**Ustawienia → Przetwarzanie dokumentów → Typy dokumentów → Faktura → E-dokument**, następnie otwórz format **PEPPOL BIS 3.0** (wymieniony w sekcji Międzynarodowe). Format ma trzy kroki: **Transformację**, **Ścieżki ekstrakcji** i **Podgląd**; jak współpracują, opisuje [Dokumenty elektroniczne i konfiguracja EDI](../README.md).
 
-Zakresem tego projektu jest zmapowanie kluczowych elementów schematu Peppol BIS Billing 3.0 na nasze wewnętrzne struktury danych. W szczególności mapowanie obejmie następujące obszary:
+* Transformację tego formatu i jej mapowanie XML opisuje [Plik transformacji i mapowanie](transformation-file-and-mapping.md), wraz z możliwością pobrania standardowego pliku Transformacji.
+* Aby zmienić krok, utwórz wersję roboczą ikoną ołówka, przetestuj ją na reprezentatywnym dokumencie i aktywuj znacznikiem wyboru.
 
-* Dane Sprzedawcy i Kupującego
-* Dane faktury
-* Linie faktury
-* Instrukcje płatności
-* Informacje podatkowe i prawne
+## Co odczytuje DocBits
 
-### Kluczowe elementy i mapowanie
+Konfiguracja standardowa obejmuje następujące obszary faktury Peppol:
 
-**Informacje o dostawcy:**
+| Obszar | Element UBL | Zawartość |
+| --- | --- | --- |
+| Dostawca | `cac:AccountingSupplierParty` | Adres elektroniczny (`cbc:EndpointID`), nazwa, numer rejestracji prawnej (`cbc:CompanyID`), ulica, miasto i kod pocztowy |
+| Nabywca | `cac:AccountingCustomerParty` | Adres elektroniczny, nazwa, numer rejestracji prawnej, ulica, miasto i kod pocztowy |
+| Dane faktury | `cbc:ID`, `cbc:IssueDate`, `cbc:DueDate`, `cbc:InvoiceTypeCode` | Numer faktury, data wystawienia, termin płatności i typ faktury |
+| Linie faktury | `cac:InvoiceLine` | Numer linii, zafakturowana ilość, kwota linii, opis, nazwa pozycji, numer pozycji dostawcy, cena za jednostkę i ilość bazowa |
+| Instrukcje płatności | `cac:PaymentMeans` | Kod metody płatności (`cbc:PaymentMeansCode`) i identyfikator płatności (`cbc:PaymentID`) |
+| Podatek | `cac:TaxTotal` | Łączna kwota podatku i szczegóły dla każdej sumy częściowej podatku (`cac:TaxSubtotal`) |
 
-* cac:AccountingSupplierParty
-  * cbc:EndpointID: Adres elektroniczny dostawcy
-  * cbc:Name: Nazwa handlowa dostawcy
-  * cbc:CompanyID: Numer rejestracji prawnej dostawcy
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Dane adresowe dostawcy
+Transformacja mapuje każdy z tych elementów na ustrukturyzowane drzewo XML, które Ścieżki ekstrakcji przypisują następnie do pól DocBits i kolumn tabel. Pełną listę elementów zawiera [Plik transformacji i mapowanie](transformation-file-and-mapping.md).
 
-**Informacje o kupującym:**
+## Podgląd
 
-* cac:AccountingCustomerParty
-  * cbc:EndpointID: Adres elektroniczny kupującego
-  * cbc:Name: Nazwa handlowa kupującego
-  * cbc:CompanyID: Numer rejestracji prawnej kupującego
-  * cbc:StreetName, cbc:CityName, cbc:PostalZone: Dane adresowe kupującego
-
-**Dane faktury:**
-
-* cbc:ID: Numer faktury
-* cbc:IssueDate: Data wystawienia faktury
-* cbc:DueDate: Data wymagalności faktury
-* cbc:InvoiceTypeCode: Typ faktury
-
-**Linie faktury:**
-
-* cac:InvoiceLine
-  * cbc:ID: Numer linii faktury
-  * cbc:InvoicedQuantity: Ilość zafakturowana
-  * cbc:LineExtensionAmount: Kwota rozszerzenia linii
-  * cbc:Description: Opis pozycji rozliczeniowej
-  * cac:Item
-    * cbc:Name: Nazwa przedmiotu
-    * cbc:SellerItemIdentification/cbc:ID: Numer przedmiotu dostawcy
-  * cac:Price
-    * cbc:PriceAmount: Cena za jednostkę
-    * cbc:BaseQuantity: Ilość bazowa dla ceny
-
-**Instrukcje płatności:**
-
-* cac:PaymentMeans
-  * cbc:PaymentMeansCode: Kod identyfikujący metodę płatności
-  * cbc:PaymentID: Identyfikator płatności
-
-**Informacje podatkowe:**
-
-* cac:TaxTotal
-  * cbc:TaxAmount: Całkowita kwota podatku
-  * cac:TaxSubtotal: Szczegóły dla każdej tymczasowej kwoty podatku
-
-### Podgląd PDF dla e-faktury
-
-Dokument PDF jest generowany zgodnie ze standardowym układem z zaimportowanymi polami, aby zapewnić użytkownikowi podgląd do celów referencyjnych. Dalsze dostosowywanie układu podglądu PDF jest możliwe, ale wymaga dodatkowego wysiłku.
+DocBits generuje plik PDF z zaimportowanych pól w standardowym układzie, aby użytkownicy mieli czytelny dokument do wglądu. Układ jest zdefiniowany w kroku **Podgląd** formatu i można go tam dostosować.

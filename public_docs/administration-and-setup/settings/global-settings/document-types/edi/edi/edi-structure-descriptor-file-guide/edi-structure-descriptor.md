@@ -1,8 +1,8 @@
 # Opis struktury EDI
 
-Głównym celem deskryptora struktury jest przedstawienie elementów wiadomości EDI w sposób logiczny i uporządkowany, aby danymi łatwiej było zarządzać i je analizować. Odzwierciedla on hierarchię wiadomości.
+Ta strona wyjaśnia deskryptor struktury dla wiadomości w stylu zamówienia zakupu X12, używanej w przykładach. Głównym celem deskryptora struktury jest przedstawienie elementów wiadomości EDI w sposób logiczny i uporządkowany, aby danymi łatwiej było zarządzać i je analizować. Odzwierciedla on hierarchię wiadomości.
 
-### Elementy deskryptora struktury
+## Elementy deskryptora struktury
 
 **N1** – Zawiera następujące pola:
 
@@ -34,9 +34,11 @@ Głównym celem deskryptora struktury jest przedstawienie elementów wiadomości
 * **SAC** – Informacje o usłudze, promocji, zniżce lub opłacie (może być używane niezależnie lub w obrębie pętli IT1 do reprezentowania dodatkowych opłat/rabatów).
 * **TXI** – Informacje podatkowe związane z SAC (np. podatki od opłat lub zniżek).
 
-### Oto pełny przykład deskryptora struktury w formacie JSON:
+## Pełny przykład (JSON)
 
-```
+Każdy klucz najwyższego poziomu to grupa segmentów. `fields` wymienia segmenty należące do grupy; `loops` wymienia powtarzające się podgrupy wewnątrz niej (na przykład segment `SAC` dla dodatków/opłat wewnątrz pozycji `IT1`).
+
+```json
 {
     "N1": {
         "fields": [

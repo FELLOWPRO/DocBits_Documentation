@@ -13,38 +13,38 @@ _Pełny przykład ze szczegółami segmentów znajdziesz w_ [_Przykład Structur
 
 #### **Otwieranie pliku**
 
-1. Przejdź do **Settings** → **Document Types** i otwórz **E-Doc** dla typu dokumentu, który chcesz skonfigurować (na przykład _Purchase Order_). Do edycji tych plików wymagane są uprawnienia administratora w organizacji.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i otwórz **E-dokument** dla typu dokumentu, który chcesz skonfigurować (na przykład _Zamówienie zakupu_). Te pliki zwykle utrzymują administratorzy.
 
-    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Angielska strona E-Doc w Sandbox z rozwiniętym formatem EDI i wierszem STRUCTURE DESCRIPTOR (JSON) widocznym nad TRANSFORMATION, PREVIEW i EXTRACTION PATHS"><figcaption>Otwórz E-Doc dla swojego typu dokumentu; format EDI zawiera listę plików konfiguracyjnych.</figcaption></figure>
+    <!-- dbdc-139-edi-sd-list-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="Starszy widok strony E-Doc z rozwiniętym formatem EDI i wierszem STRUCTURE DESCRIPTOR (JSON) widocznym nad TRANSFORMATION, PREVIEW i EXTRACTION PATHS"><figcaption>Otwórz E-Doc dla swojego typu dokumentu; format EDI zawiera listę plików konfiguracyjnych.</figcaption></figure>
 
-2. Rozwiń format **EDI**. Jego pliki konfiguracyjne są wymienione razem: **STRUCTURE DESCRIPTOR**, **TRANSFORMATION**, **PREVIEW** i **EXTRACTION PATHS**.
-3. Kliknij wiersz **STRUCTURE DESCRIPTOR**, oznaczony jako **JSON**, aby go otworzyć.
+2. Rozwiń format **EDI**. Jego kroki są pokazane jako karty potoku, a Structure Descriptor jest wymieniony razem z pozostałymi atrybutami formatu.
+3. Wybierz **Structure Descriptor** (typ JSON), aby go otworzyć.
 
 #### **Zarządzanie wersjami roboczymi**
 
-W lewej kolumnie widoczna jest lista **Version** dla pliku. Wersja oznaczona jako **Active** to ta, której używa DocBits.
+Rozwijana lista **Wersja** w nagłówku wymienia wersje pliku. Wersja oznaczona jako **Active** to ta, której używa DocBits.
 
-* **Utworzenie wersji roboczej**: kliknij ikonę ołówka ✏️ obok aktywnej wersji, aby rozpocząć edycję. Samego aktywnego pliku nie można edytować bezpośrednio.
-* **Usuwanie wersji roboczych**: użyj ikony kosza 🗑️, aby usunąć nieużywane wersje robocze.
+* **Utworzenie wersji roboczej**: kliknij **Edit** (lub ołówek ✏️ na liście), aby rozpocząć edycję. Samego aktywnego pliku nie można edytować bezpośrednio.
+* **Usuwanie wersji roboczych**: użyj ikony kosza 🗑️, aby usunąć nieużywane, nieaktywne wersje robocze.
+* **Zapisz** jest wyłączone, dopóki JSON jest nieprawidłowy.
 * **Aktywowanie zmian**: kliknij ikonę znacznika wyboru ✅ na wersji roboczej, aby zatwierdzić i opublikować zmiany.
   * <mark style="color:red;">**Uwaga**</mark>: aktywacja nowej wersji **automatycznie dezaktywuje** poprzednią.
 
-<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Angielski edytor JSON Structure Descriptor w Sandbox z listą wersji po lewej stronie, wersją 1 oznaczoną jako Active i ikoną ołówka do utworzenia wersji roboczej"><figcaption>Plik Structure Descriptor z listą wersji; ikona ołówka tworzy wersję roboczą, którą można edytować.</figcaption></figure>
+<!-- dbdc-139-edi-sd-detail-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="Starszy widok edytora JSON Structure Descriptor z listą wersji po lewej stronie, wersją 1 oznaczoną jako Active i ikoną ołówka do utworzenia wersji roboczej"><figcaption>Plik Structure Descriptor z listą wersji; ikona ołówka tworzy wersję roboczą, którą można edytować.</figcaption></figure>
 
-## 3. Funkcja Preview (podgląd wyników parsowania)
+## 3. Test z dokumentem przykładowym (wynik parsowania)
 
-**Funkcja Preview** pozwala sprawdzić, jak przesłany plik EDI jest parsowany przy użyciu aktualnie wyświetlanego pliku Structure Descriptor, przed aktywacją jakichkolwiek zmian.
+Selektor **Dokument przykładowy** i **Uruchom wszystkie kroki** pozwalają sprawdzić, jak przesłany plik EDI jest parsowany przy użyciu aktualnie wyświetlanego pliku Structure Descriptor, przed aktywacją jakichkolwiek zmian.
 
 #### Jak używać
 
 * Prześlij plik EDI w standardowym procesie przesyłania.
-* Skopiuj **Document ID** przesłanego pliku.
 * Otwórz plik **Structure Descriptor** w sposób opisany powyżej.
-* Kliknij **Preview** w prawym górnym rogu, aby otworzyć panel testowy.
+* W **Dokument przykładowy** wybierz przesłany plik z listy najnowszych dokumentów albo wklej jego identyfikator lub adres URL.
 
-    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Angielska strona Structure Descriptor w Sandbox z otwartym panelem testowym Preview, pokazującym pole Document Id i przycisk Test" width="560"><figcaption>Panel testowy: wprowadź Document ID i kliknij Test.</figcaption></figure></div>
+    <div align="left"><!-- dbdc-139-edi-sd-preview-en.png --><figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="Starszy widok strony Structure Descriptor z otwartym panelem testowym, pokazującym pole Document Id i przycisk Test" width="560"><figcaption>Panel testowy w starszym widoku; obecnie wybierasz Dokument przykładowy i klikasz Uruchom wszystkie kroki.</figcaption></figure></div>
 
-* Wprowadź **Document ID** w polu formularza i kliknij **Test**.
+* Kliknij **Uruchom wszystkie kroki**.
 * Wynikowe **strukturyzowane dane wyjściowe** są wyświetlane obok edytora.
 
 Jest to szczególnie przydatne do debugowania mapowań i weryfikowania grupowania struktur w czasie rzeczywistym. Wymagany jest reprezentatywny dokument EDI w danym formacie; wyświetlany wynik zależy od przesłanego pliku.
@@ -54,4 +54,4 @@ Jest to szczególnie przydatne do debugowania mapowań i weryfikowania grupowani
 Przewodnik wideo dla tego typu pliku jest dostępny na [stronie Wideo.](../edi-videos.md)\
 Skorzystaj z niego, aby prześledzić konfigurację, edycję i podgląd.
 
-Pokazane widoki przedstawiają istniejącą konfigurację i wersję. Ustawienia różnią się w zależności od typu dokumentu i formatu. Zmiany należy zweryfikować w wersji roboczej przed aktywacją.
+**Ryzyko:** aktywacja wersji roboczej natychmiast zastępuje aktywną wersję dla nowych dokumentów EDI. Przed aktywacją zweryfikuj zmiany w wersji roboczej przyciskiem **Uruchom wszystkie kroki**.

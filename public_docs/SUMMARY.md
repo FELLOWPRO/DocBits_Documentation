@@ -397,6 +397,7 @@
       * [Rozwiązywanie problemów](administration-and-setup/settings/global-settings/email-notification/troubleshooting.md)
     * [Szablony e-maili](administration-and-setup/settings/global-settings/e-mail-templates.md)
     * [Pulpit](administration-and-setup/settings/global-settings/dashboard/README.md)
+      * [Filtr statusu pulpitu](administration-and-setup/settings/global-settings/dashboard/status-filter.md)
   * [Przetwarzanie Dokumentów](administration-and-setup/settings/document-processing/README.md)
     * [Obliczanie terminu płatności](administration-and-setup/settings/document-processing/due-date-calculation.md)
     * [Wygaśnięcie dokumentów](administration-and-setup/settings/document-processing/documents-expiry.md)

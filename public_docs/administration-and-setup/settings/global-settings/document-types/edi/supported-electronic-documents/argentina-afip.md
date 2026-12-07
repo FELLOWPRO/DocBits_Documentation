@@ -7,7 +7,7 @@ description: Obsługa dokumentów elektronicznych ARGENTINA AFIP w DocBits
 <!-- edocs-country-scope -->
 
 {% hint style="info" %}
-Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Argentyna](argentina.md). Wpis klasyfikacji not kredytowych nie ma dedykowanego pakietu ekstrakcji w sprawdzonym stanie. Zweryfikuj faktycznie używane mapowanie i przetestuj rzeczywisty przykład noty kredytowej.
+Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfigurację i film objaśniający dla kraju. [Argentyna](argentina.md). Wpis klasyfikacji not kredytowych istnieje, ale nie ma dedykowanego pakietu ekstrakcji. Zweryfikuj obowiązujące mapowanie i przetestuj na rzeczywistym przykładzie noty kredytowej.
 {% endhint %}
 
 | Właściwość           | Wartość                                                                    |
@@ -18,7 +18,7 @@ Sprawdź w przewodniku krajowym ograniczenia wersji, faktycznie używaną konfig
 | **Standard**         | AFIP Comprobante Electrónico (Administración Federal de Ingresos Públicos) |
 | **Ustawienia regionalne** | `es_AR`                                                               |
 
-Standard ARGENTINA AFIP to format faktury elektronicznej argentyńskiego federalnego urzędu skarbowego (AFIP). Dokumenty są identyfikowane za pomocą `<tipoComprobante>` — np. typ `001` = Factura A. Każda faktura zawiera numer CAE (Código de Autorización Electrónica) oraz kod kreskowy do walidacji w AFIP.
+Standard ARGENTINA AFIP to format faktury elektronicznej argentyńskiego federalnego urzędu skarbowego (AFIP). Dokumenty są identyfikowane za pomocą `<tipoComprobante>` — np. typ `001` = Factura A. Każda faktura zawiera numer CAE (Código de Autorización Electrónica) oraz kod kreskowy do walidacji w AFIP. Ta strona obejmuje wyłącznie typ `001` (Factura A); wszystkie pozostałe typy comprobante obsługuje [ARGENTINA FACTURA ELECTRONICA](argentina-factura-electronica.md).
 
 ## Status obsługi
 

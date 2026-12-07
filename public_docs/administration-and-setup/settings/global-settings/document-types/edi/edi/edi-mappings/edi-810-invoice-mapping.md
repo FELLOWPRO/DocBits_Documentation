@@ -1,6 +1,6 @@
 # Mapowanie EDI 810 (Faktura)
 
-Są to przykładowe odwołania do pól źródłowych X12 004010, a nie zweryfikowane aktywne mapowanie DocBits. Przed konfiguracją ekstrakcji sprawdź instrukcję partnera, pętle segmentów, kwalifikatory, status, walutę, jednostki i podstawę ceny. Kwoty N2 mają dwa domyślne miejsca dziesiętne. Mnożenie ilości przez cenę jednostkową nie dodaje podatku; uzgodnione reguły podatkowe i rabatowe stosuj oddzielnie.
+Są to przykładowe odwołania do pól źródłowych X12 004010, a nie zweryfikowane aktywne mapowanie DocBits. Sprawdź je w instrukcji wdrożeniowej partnera i przetestuj na reprezentatywnym pliku, zanim na nich zaczniesz polegać. Kwoty N2 mają dwa domyślne miejsca dziesiętne.
 
 [BIG](https://www.stedi.com/edi/x12-004010/segment/BIG), [SAC](https://www.stedi.com/edi/x12-004010/segment/SAC), [IT1](https://www.stedi.com/edi/x12-004010/segment/IT1), [TDS](https://www.stedi.com/edi/x12-004010/segment/TDS)
 

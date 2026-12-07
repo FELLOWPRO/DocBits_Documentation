@@ -2,7 +2,13 @@
 
 ## Aperçu
 
-Vous avez besoin d'un compte administrateur pour créer une connexion. Utilisez **Import** pour configurer l'importation automatique de documents depuis un serveur FTP/SFTP, une boîte aux lettres connectée ou l'adresse e-mail entrante DocBits. Vérifiez l'organisation et l'environnement actuels avant de saisir les détails de connexion.
+Utilisez **Import** pour configurer la manière dont les documents parviennent automatiquement dans DocBits, sans téléversement manuel : depuis un serveur FTP/SFTP, depuis une boîte aux lettres connectée ou par e-mail à l'adresse entrante DocBits. Vous avez besoin d'un compte administrateur pour créer une connexion. Vérifiez l'organisation et l'environnement actuels avant de saisir les détails de connexion.
+
+| Si vos documents... | Utilisez |
+| --- | --- |
+| sont déposés sous forme de fichiers sur un serveur FTP, FTPS ou SFTP | [FTP Import](#ftp-import) |
+| arrivent dans une boîte aux lettres que vous possédez (IMAP ou Microsoft 365) | [Email Import](#email-import) |
+| peuvent simplement être envoyés à une adresse DocBits par des expéditeurs approuvés | [Inbound Emails](#inbound-emails) |
 
 <figure><img src="../../../../.gitbook/assets/import-settings-overview-fr-20261109.png" alt="Page des paramètres d'importation avec le schéma Import Pipeline, la liste FTP Import avec un bouton New et la liste Email Import avec un bouton New"><figcaption><p>La page Import : le schéma Import Pipeline en lecture seule, la liste FTP Import et la liste Email Import, chacune avec son propre bouton <strong>New</strong>.</p></figcaption></figure>
 
@@ -11,13 +17,11 @@ Vous avez besoin d'un compte administrateur pour créer une connexion. Utilisez 
 1. Accédez à **Settings** → **Document Processing** → **Import**.
 2. Développez la section requise. **FTP Import** et **Email Import** disposent chacune de son propre bouton **New**.
 
-## **Document Settings**
+## Import Pipeline
 
-La page Import actuelle contient **Import Pipeline**, **FTP Import**, **Email Import** et, lorsqu'il est activé, **Inbound Emails**. Le découpage des pages, les conditions de paiement par défaut et les champs de format de date ne sont pas des contrôles dans cette vue Import.
+**Import Pipeline** est un schéma en lecture seule de la topologie de routage FTP/SFTP, y compris les régions source et cible. Vérifiez tout avertissement affiché avant de modifier une connexion. L'onglet **Email** du pipeline affiche actuellement un message annonçant une disponibilité prochaine.
 
-**Import Pipeline** affiche la topologie de routage FTP/SFTP, y compris les régions source et cible. Vérifiez tout avertissement affiché avant de modifier une connexion. L'onglet **Email** du pipeline affiche actuellement un message annonçant une disponibilité prochaine ; il n'affiche pas de schéma de traitement des e-mails.
-
-## **FTP Import**
+## FTP Import
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tableau FTP Import avec le bouton New et des colonnes pour le type, le serveur, le nom d'utilisateur, le port, la sous-organisation et le répertoire"><figcaption><p>Utilisez New dans FTP Import pour ajouter une connexion serveur. Les lignes de connexion existantes sont masquées dans cet exemple.</p></figcaption></figure>
 
@@ -58,13 +62,15 @@ Le menu **Actions** de la connexion enregistrée propose :
 
 Le test, l'activation, la modification et la suppression affectent une connexion réelle. Vérifiez la ligne et l'organisation sélectionnées avant de les utiliser.
 
-## **Email Import**
+## Email Import
 
 Une boîte aux lettres connectée est distincte de l'adresse e-mail entrante DocBits décrite dans le tutoriel ci-dessous. Choisissez la méthode adaptée à votre processus.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tableau Email Import avec New, l'icône du journal d'importation et les colonnes de configuration de la boîte aux lettres"><figcaption><p>Utilisez New pour une connexion de boîte aux lettres ou l'icône de journal pour consulter les importations. Les lignes de connexion existantes et le lien d'information sont masqués.</p></figcaption></figure>
 
-<mark style="color:red;">**Note**</mark>: Seuls les documents des types de fichiers suivants seront importés :
+{% hint style="warning" %}
+**Note** : seuls les documents des types de fichiers suivants seront importés.
+{% endhint %}
 
 * `.pdf`
 * `.tiff` / `.tif`
@@ -149,13 +155,12 @@ Boîte de réception et recherche d'erreurs
 
 [Regarder avec sous-titres et navigation par chapitres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/fr.html)
 
-Certains libellés natifs du produit peuvent rester dans une autre langue. Les identifiants techniques des champs sont conservés.
+La vidéo présente l'adresse DocBits entrante (distincte d'une boîte aux lettres connectée) dans une organisation de démonstration. Points clés :
 
-Sous les paramètres et l'importation, j'utilise l'adresse DocBits entrante dans cet exemple. Une boîte aux lettres directement connectée est une méthode d'importation distincte. Pour cette formation, je travaille dans une organisation de démonstration dédiée avec des factures synthétiques. Les notifications restent désactivées.
-
-Je vérifie d'abord l'adresse de réception affichée et le périmètre. L'adresse appartient exactement à cette organisation et à son environnement. Pour une autre entreprise ou un environnement de production, j'utilise toujours l'adresse qui y est réellement affichée.
-
-Ici, je limite la boîte de réception à notre expéditeur de test approuvé. Je ne sélectionne l'affectation à une sous-organisation que si elle relève du processus prévu. J'enregistre le paramètre et je le rouvre. L'expéditeur autorisé a été conservé ; les e-mails de réponse automatique restent désactivés dans cette formation.
+* Vérifiez l'adresse de réception affichée. Elle appartient exactement à cette organisation et à cet environnement ; utilisez l'adresse qui y est indiquée.
+* Limitez la boîte de réception aux expéditeurs approuvés, enregistrez, puis rouvrez le paramètre pour confirmer que la liste des expéditeurs a été conservée.
+* Dans le journal, vérifiez l'objet, l'expéditeur et la pièce jointe, puis ouvrez le document créé et comparez le nom du fichier, le numéro de facture, le fournisseur et le montant. Une importation réussie ne dit rien sur une approbation ni sur une écriture ERP.
+* Pour un message rejeté, recherchez-le dans le journal des e-mails entrants avec le filtre d'erreur. Les détails nomment la cause (par exemple un expéditeur non approuvé). Vérifiez la liste des expéditeurs et, pour les erreurs techniques, transmettez l'ID de trace et le message d'erreur au support au lieu de déclencher l'importation à plusieurs reprises.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Expéditeur autorisé enregistré avec notifications désactivées"><figcaption><p>Expéditeur autorisé enregistré avec notifications désactivées</p></figcaption></figure>
 

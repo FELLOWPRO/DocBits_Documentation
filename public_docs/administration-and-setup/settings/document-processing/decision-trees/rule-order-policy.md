@@ -1,6 +1,8 @@
 # Ordonnance sur les règles
 
-Cette politique applique les règles dans l'ordre où elles apparaissent dans l'arbre de décision et renvoie le résultat de la règle qui correspond en premier.
+Cette politique vérifie chaque règle et renvoie les résultats de **toutes** les règles correspondantes, sous forme de liste dans l'ordre où les règles apparaissent dans l'arbre de décision. Contrairement à la [politique Première](first-policy.md), elle ne s'arrête pas à la première correspondance.
+
+Utilisez-la lorsqu'un document peut légitimement donner lieu à plusieurs résultats à la fois, par exemple lorsque vous voulez collecter tous les groupes applicables et laisser une étape suivante décider comment utiliser la liste.
 
 **Exemple :**
 
@@ -20,10 +22,12 @@ Cette politique applique les règles dans l'ordre où elles apparaissent dans l'
 * **Règle 4** : Total Amount <= 4000 (correspond)
 * **Règle 5** : Total Amount <= 5000 (correspond)
 
-Sous **Ordonnance sur les règles**, l'arbre traitera les règles dans l'ordre où elles sont répertoriées. Ainsi, les règles correspondantes seront :
+Sous **Ordonnance sur les règles**, toutes les règles correspondantes sont renvoyées dans l'ordre où elles sont répertoriées :
 
 * **Règle 3** : GROUP_3
 * **Règle 4** : GROUP_4
 * **Règle 5** : GROUP_5
 
 **Résultat** : **GROUP_3**, **GROUP_4**, **GROUP_5**
+
+Si aucune règle ne correspond, aucun résultat n'est renvoyé.

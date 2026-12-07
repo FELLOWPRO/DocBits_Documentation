@@ -2,6 +2,8 @@
 
 > Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.
 
+Cette page s'adresse à toutes les personnes qui traitent des factures ; les administrateurs s'en servent pour voir ce que leurs utilisateurs voient lorsqu'un contrôle échoue. Elle figure ici parce que son contenu dépend des paramètres de validation du type de document.
+
 Lorsque vous importez une facture électronique erronée, DocBits ne la perd pas. Le document reçoit le statut **Error**, et l'écran d'erreur vous indique ce qui ne va pas, où, et ce qu'il faut faire ensuite. Cette page présente deux exemples : un fichier XML mal formé et une facture qui enfreint une règle commerciale.
 
 > Une facture reçoit le statut **Error** uniquement lorsque la validation est **on** et **blocking** pour son type de document. Voir [Validation pour chaque type de document](validation-per-document-type.md).
@@ -12,7 +14,7 @@ Une e-invoice rejetée par le validateur porte son propre statut de validation e
 
 Un fournisseur envoie un fichier XML dans lequel une balise fermante ne correspond pas à la balise ouvrante. Le fichier ne peut pas être lu, et DocBits s'arrête donc au premier contrôle, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-fr.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML. Example file with fictional data."><figcaption><p>Écran d’erreur d’un XML fictif dont une balise fermante a été volontairement endommagée. Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-fr.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Écran d’erreur d’un fichier XML endommagé : la ligne fautive est marquée dans le XML. Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.</p></figcaption></figure>
 
 L'écran comporte deux parties :
 
@@ -27,7 +29,7 @@ Le rapport indique la position exacte (ici ligne 5, colonne 4081) et fournit le 
 
 ## Exemple 2 : la facture enfreint une règle commerciale
 
-Le XML est correct, mais un champ obligatoire est manquant. Par exemple, le vendeur ne peut pas être identifié parce qu'aucun identifiant de vendeur, identifiant d'enregistrement ou identifiant de TVA n'est présent (règle `BR-CO-26`).
+Le XML est correct, mais un champ obligatoire est manquant. Par exemple, le vendeur ne peut pas être identifié parce que la facture ne contient ni identifiant de vendeur, ni identifiant d'enregistrement, ni numéro de TVA (règle `BR-CO-26`). La solution consiste à demander au fournisseur une facture contenant au moins l'un d'eux.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-fr.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Écran d’erreur d’une facture d’exemple entièrement fictive : la couche L3 · Business Rules, le code de la règle et une étape suivante. Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.</p></figcaption></figure>
 
@@ -45,28 +47,18 @@ Il s'agit d'une défaillance technique, pas d'un verdict sur la facture :
 
 ## Le bloc Next step et les boutons
 
-Pour une facture électronique invalide, la page commence par un bloc **Next step**. Il porte l'action qui aide dans ce cas :
+Pour une facture électronique invalide, la page commence par un bloc **Next step** avec l'action qui aide dans ce cas. **Reject**, les téléchargements et l'impression sont décrits sur la page [Étape suivante et rejet d'un document](validation-next-step-and-reject.md).
 
-| Action | Ce qu'elle fait |
-| --- | --- |
-| **Reject** | Rejette le document. Le dialogue indique le fichier, le vendeur et le numéro de facture, vous informe que le document reçoit le statut **Rejected** avec une note dans son historique et que le fournisseur n'est pas informé, et explique comment annuler le rejet. Il demande un motif et confirme avec **Reject now**. Si quelque chose échoue, le message apparaît dans le dialogue et vous pouvez réessayer. |
-| **Download invoice XML** | Télécharge le fichier tel qu'il a été reçu, par exemple pour le vérifier hors de DocBits ou pour le renvoyer au fournisseur. |
-| **Print report** | Imprime le [rapport de validation](validation-report.md). |
-
-La carte nomme aussi le contrôle en mots compréhensibles, avec le code de la règle comme petite référence.
-
-**Restart Processing** relance le traitement du document, par exemple après avoir modifié un paramètre ; le contrôle utilise les paramètres actuels. Le bouton se trouve sous le bloc Next step parce qu'un redémarrage d'un fichier inchangé échoue de la même manière. Les autres boutons restent à côté :
+Sous le bloc se trouvent les boutons suivants :
 
 | Bouton | Ce qu'il fait |
 | --- | --- |
-| **Restart Processing** | Relance le traitement du document, par exemple après avoir modifié un paramètre. Le contrôle utilise les paramètres actuels. |
+| **Restart Processing** | Relance le traitement du document, par exemple après avoir modifié un paramètre ; le contrôle utilise les paramètres actuels. Un redémarrage d'un fichier inchangé échoue de la même manière. |
 | **View DocFlow** | Affiche le workflow du document. |
 | **Copy Details** | Copie les détails de l'erreur, par exemple pour un message à votre administrateur. |
 | **Create ticket** | Ouvre un ticket de support avec les détails de l'erreur. |
 
 Sélectionnez **Show technical details** sur la carte pour obtenir les informations techniques brutes.
-
-Pendant le chargement du motif, la page affiche un espace réservé au lieu d'une carte à moitié écrite. Si le motif ne peut pas être chargé, la page propose de le recharger, et une étape dont le nom est inconnu est signalée comme telle au lieu d'afficher un champ vide. Sur un écran étroit, le XML et l'explication sont empilés au lieu d'être côte à côte.
 
 ## Que faire ensuite
 

@@ -1,24 +1,23 @@
 # PagoPA
 
+{% hint style="info" %}
+Cette page est une référence des noms de champs extraits, renvoyés dans la réponse API du document. Elle est surtout utile aux partenaires d'intégration et pour le mappage de champs dans les exports et la validation.
+{% endhint %}
+
 ## Vue d'ensemble
 
 **PagoPA** est le standard de QR code de paiement de l'administration publique italienne. Toute facture émise par un organisme de la PA italienne (communes, universités, santé, administrations fiscales) comporte un QR code PagoPA. DocBits décode la charge utile et renvoie les quatre champs de paiement obligatoires dans la réponse API du document.
 
 ### Présentation de la fonctionnalité
 
-Les charges utiles PagoPA sont compactes et strictement structurées : exactement **cinq champs séparés par un pipe** sur une seule ligne. Les montants sont encodés en **centimes** (entier) et automatiquement convertis en euros décimaux par l'extracteur. Les zéros de tête du `codice_avviso` (avis de paiement à 18 chiffres) sont préservés — il ne doit jamais être interprété comme entier, car il s'agit d'un identifiant de longueur fixe.
-
-#### Principaux avantages
-
-* **Couverture obligatoire** pour les factures PA italiennes : `codice_avviso` et code fiscal du créancier sont extraits vers des champs nommés.
-* **Traitement numérique sûr** : le `codice_avviso` à 18 chiffres conserve ses zéros de tête ; le montant en centimes est également exposé comme euro décimal.
+Les charges utiles PagoPA sont compactes et strictement structurées : exactement **six segments séparés par un pipe** sur une seule ligne (les deux segments de préfixe `PAGOPA|002` suivis de quatre champs de données). Les montants sont encodés en **centimes** (entier) et automatiquement convertis en euros décimaux par l'extracteur. Les zéros de tête du `codice_avviso` (avis de paiement à 18 chiffres) sont préservés — il ne doit jamais être interprété comme entier, car il s'agit d'un identifiant de longueur fixe.
 
 ***
 
 ### Détection
 
 - Préfixe magique : `PAGOPA|002|`
-- Exactement **5 champs séparés par un pipe** après le préfixe : `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
+- Exactement **quatre champs de données** après le préfixe `PAGOPA|002|` : `PAGOPA|002|<codice_avviso>|<fiscal_code_creditor>|<amount_cents>|<auth>`
 - **EUR uniquement** — aucune autre devise n'est valide selon la spécification
 
 ### Champs extraits
@@ -44,17 +43,6 @@ Tous les champs utilisent le préfixe `pagopa_` :
 }
 ```
 
-***
-
 ### Comment activer la fonctionnalité
 
-L'analyse PagoPA est couverte par le réglage général **Extraction de codes-barres / QR** — aucune configuration spécifique au standard n'est nécessaire.
-
-1. **Ouvrez les Paramètres** :
-   * Depuis le tableau de bord, allez dans **Paramètres**.
-   * Choisissez **Traitement des documents**, puis **Module**.
-2. **Activez la fonctionnalité** :
-   * Faites défiler jusqu'à l'option **Extraction de codes-barres / QR**.
-   * Basculez le curseur pour l'activer.
-
-Pour la liste complète des standards de QR codes de paiement, consultez la [page Vue d'ensemble](./README.md).
+Aucune configuration spécifique au standard n'est nécessaire. L'analyse est couverte par l'interrupteur général du module **Extraction de codes-barres / QR**. Voir [Comment activer l'extraction de codes-barres / QR](README.md#comment-activer-lextraction-de-codes-barres--qr) pour les étapes et l'[aperçu de tous les standards de QR codes de paiement](README.md#standards-de-qr-codes-de-paiement).

@@ -1,6 +1,8 @@
 # Cas 10a: Quantité hors tolérances (Dépassement négatif rejeté), Prix unitaire dans les tolérances
 
-Le scénario suivant illustre un mappage configuré ; il ne constitue pas un modèle par défaut dont le déploiement aurait été vérifié. La sortie réelle, les montants, les signes et les types de documents dépendent des règles et expressions `conflict_resolution` actives, du mappage d’export et des décisions d’approbation. Toute note de débit ou de crédit décrite ci-dessous est soumise à cette configuration ; cet exemple ne garantit ni son émission automatique ni la conformité juridique.
+{% hint style="info" %}
+Ceci est un exemple illustratif d'un mappage configuré, et non un comportement par défaut. Les résultats réels dépendent de vos règles actives, du mappage d'export et des décisions d'approbation. Voir la [vue d'ensemble](README.md).
+{% endhint %}
 
 ## Scénario :
 
@@ -8,7 +10,7 @@ La quantité est inférieure à la fourchette acceptable (tolérance négative) 
 
 ## Action :
 
-Le système ajuste la quantité pour qu'elle corresponde au niveau approuvé, gardant ainsi le prix unitaire cohérent. La transaction est traitée en conséquence.
+Le mappage d'exemple ajuste la quantité pour qu'elle corresponde au niveau approuvé, gardant ainsi le prix unitaire cohérent. La transaction est traitée en conséquence.
 
 ## Exemple :
 
@@ -24,15 +26,13 @@ Le système ajuste la quantité pour qu'elle corresponde au niveau approuvé, ga
   * Quantity Tolerance: ±5%
   * Unit Price Tolerance: ±2%
 
-Étant donné que la quantité (140 unités) est inférieure à la limite de tolérance acceptable (écart négatif de -6.67 %) et n'est pas approuvée, mais que le prix unitaire ($20.00) est dans la tolérance, le système :
+Étant donné que la quantité (140 unités) est inférieure à la limite de tolérance acceptable (écart négatif de -6.67 %) et n'est pas approuvée, mais que le prix unitaire ($20.00) est dans la tolérance, le mappage d'exemple procède ainsi :
 
-1. **Rejeter la quantité inférieure :** Le système n'accepte pas la quantité inférieure car elle se situe en dehors de la plage de tolérance approuvée.
-2. **Ajuster la quantité :** Le système ajuste la quantité pour qu'elle corresponde au niveau approuvé spécifié dans le bon de commande.
+1. **Rejeter la quantité inférieure :** Le mappage d'exemple n'accepte pas la quantité inférieure car elle se situe en dehors de la plage de tolérance approuvée.
+2. **Ajuster la quantité :** Le mappage d'exemple ajuste la quantité pour qu'elle corresponde au niveau approuvé spécifié dans le bon de commande.
    * Approved Quantity = 150 units (from PO)
 3. **Maintenir le prix unitaire :** Le prix unitaire de $20.00 par unité est dans les limites de tolérance et reste inchangé.
-4. **Recalculer le montant total :** Le système calcule le montant total en utilisant la quantité approuvée et le prix unitaire accepté :
+4. **Recalculer le montant total :** Le mappage d'exemple calcule le montant total en utilisant la quantité approuvée et le prix unitaire accepté :
    * **Total Amount = Approved Quantity × Unit Price**
    * **Total Amount = 150 units × $20.00 per unit = $3,000.00**
-5. **Traiter la facture :** Le système traite la facture pour un montant total ajusté de $3,000.00, correspondant à la quantité et au prix unitaire approuvés. Le fournisseur est censé facturer la totalité de la quantité approuvée.
-
-Cette approche garantit que la transaction financière est conforme aux conditions du bon de commande et évite la sous-facturation tout en conservant des registres financiers précis.
+5. **Traiter la facture :** Le mappage d'exemple traite la facture pour un montant total ajusté de $3,000.00, correspondant à la quantité et au prix unitaire approuvés. Le fournisseur est censé facturer la totalité de la quantité approuvée.

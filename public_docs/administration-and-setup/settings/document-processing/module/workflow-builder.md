@@ -17,21 +17,30 @@ Activer le commutateur ne fait pas que basculer un réglage : cela démarre un *
 **Workflow Builder est l'interrupteur principal qui active ou désactive DocFlow pour toute l'organisation.** Comme il gère un abonnement, son activation ouvre une boîte de sélection de formule, et sa désactivation annule l'abonnement DocFlow actif.
 {% endhint %}
 
-### Avantages
+### Standard et Advanced
 
-* **Automatisation** : Remplacez les transferts manuels par des étapes automatisées (acheminement, approbations, conditions).
-* **Cohérence** : Chaque document suit le même processus défini.
-* **Visibilité** : Les flux de travail sont conçus et gérés en un seul endroit.
+DocFlow propose deux types de workflows, sous licence séparée (la boîte de dialogue des formules liste les abonnements disponibles) :
+
+| Formule | Type de workflow | Adapté à |
+| --- | --- | --- |
+| **DocFlow Standard** | Workflow Standard : une règle linéaire composée de **When** (déclencheur), **And** (conditions) et **Then** (actions). | Automatisations simples, comme l'acheminement ou la notification. |
+| **DocFlow Advanced** | Workflow Advanced : connexions explicites, de sorte que le succès, une condition fausse et une erreur puissent suivre des chemins différents. | Processus avec des chemins alternatifs. |
+
+Voir [Workflow](../../../workflow/README.md) pour les concepteurs. Pour le prix et les conditions contractuelles d'une formule, consultez la boîte de dialogue des formules et vos conditions d'abonnement.
 
 ### Utilisation
 
 1. Allez dans **Paramètres**.
 2. Sélectionnez **Traitement des documents**.
-3. Sélectionnez **Module**.
+3. Sélectionnez **Module** et ouvrez **Document Integration**.
 4. Ouvrez la section **Type de document**.
 5. Repérez **Workflow Builder** et activez le commutateur.
 6. Dans la boîte de dialogue, choisissez votre formule DocFlow (Standard, en option Advanced) et confirmez. DocFlow est activé une fois l'abonnement créé.
 7. Ensuite, concevez vos flux de travail documentaires dans DocFlow — voir la section [Workflow](../../../workflow/README.md) pour savoir comment les créer.
+
+### Avant de le désactiver
+
+Désactiver l'interrupteur annule l'abonnement DocFlow et arrête les workflows pour toute l'organisation. Les documents qui attendent actuellement une étape de workflow (par exemple une approbation) ne sont plus traités par ce workflow ; traitez-les ou réaffectez-les donc d'abord. Vérifiez quels workflows sont actifs avant de désactiver, et convenez du changement avec les personnes qui en dépendent.
 
 ### Quand utiliser cette fonction
 

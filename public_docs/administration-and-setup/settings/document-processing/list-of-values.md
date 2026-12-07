@@ -1,22 +1,14 @@
 # Listes de valeurs
 
-## Tutoriel vidéo : données de base et listes de valeurs
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/fr.mp4" %}
-Sources de données de base, listes de valeurs et paramètres des données de base dans DocBits
-{% endembed %}
-
-La vidéo présente les sources de données de base, les listes de valeurs et les paramètres des données de base d'un type de document.
-
 Les listes de valeurs proposent des options prédéfinies pour les champs des documents. Un champ peut utiliser une liste pendant la validation. Les libellés peuvent être traduits ; la valeur technique reste identique dans toutes les langues.
 
 ## Ouvrir les listes
 
-Dans les paramètres, ouvrez la consultation des données de base et sélectionnez les listes de valeurs. Le champ **Rechercher des listes**, à gauche, permet de trouver une liste. Sélectionnez son nom pour ouvrir ses entrées à droite. Le dossier avec une étoile identifie une liste système ; le nombre à côté du nom indique le nombre d’entrées chargées.
+Ouvrez **Paramètres → Traitement des documents** (groupe **Traitement des documents** de la barre latérale), développez la consultation des données de base et sélectionnez les listes de valeurs. Le champ **Rechercher des listes**, à gauche, permet de trouver une liste. Sélectionnez son nom pour ouvrir ses entrées à droite. Le dossier avec une étoile identifie une liste système ; le nombre à côté du nom indique le nombre d’entrées chargées.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-fr.png" alt="Vue des listes de valeurs avec les noms configurés masqués."><figcaption><p>Vue des listes de valeurs avec les noms configurés masqués.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-fr-20261031.png" alt="La liste système sélectionnée ouvre la table des entrées. A-Z et Z-A trient les valeurs ; Ajouter une ligne ouvre le formulaire. Les valeurs et noms personnalisés sont masqués ; les noms des listes système, comme ISO Currency, sont des données existantes."><figcaption><p>La liste système sélectionnée ouvre la table des entrées. A-Z et Z-A trient les valeurs ; Ajouter une ligne ouvre le formulaire. Les valeurs et noms personnalisés sont masqués ; les noms des listes système, comme ISO Currency, sont des données existantes.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-fr-20261031.png" alt="La liste système sélectionnée ouvre la table des entrées. A-Z et Z-A trient les valeurs ; Ajouter une ligne ouvre le formulaire."><figcaption><p>La liste système sélectionnée ouvre la table des entrées. A-Z et Z-A trient les valeurs ; Ajouter une ligne ouvre le formulaire.</p></figcaption></figure>
 
 ## Créer une liste
 
@@ -42,12 +34,16 @@ Pour modifier une entrée, sélectionnez sa ligne ou l’option de modification 
 
 L’option de duplication du menu de la ligne crée une autre entrée. Pour plusieurs entrées, cochez leurs cases et utilisez le bouton de copie au-dessus de la table. La suppression est disponible pour les entrées de votre organisation et retire l’entrée sélectionnée ; les entrées système ne proposent pas cette action. Une liste système peut contenir des entrées protégées et des entrées de votre organisation.
 
-## Importer un fichier CSV
-
-Cette interface ne propose pas l’ancien import CSV depuis le menu **Actions**. Les anciennes étapes de chargement CSV ne s’appliquent pas à cet écran ; utilisez **Ajouter une ligne** pour y saisir des valeurs.
-
 ## Ajouter des traductions
 
 Dans le formulaire de l’entrée, sélectionnez **Langue** et saisissez l’**Étiquette**. Utilisez **Ajouter une traduction** pour ajouter une autre langue et son étiquette. Complétez ou retirez les lignes de traduction supplémentaires laissées vides avant d’enregistrer. Lorsqu’une ligne de traduction peut être retirée, sa corbeille la retire d’abord du formulaire ; enregistrez pour appliquer la modification.
 
 Le texte affiché peut varier selon la langue, mais la valeur technique reste identique. Sans étiquette pour la langue active, la valeur technique est affichée. Les entrées système et les traductions héritées peuvent comporter des champs protégés ; modifiez uniquement les données de votre organisation dont les champs sont éditables.
+
+## Tutoriel vidéo : données de base et listes de valeurs
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/fr.mp4" %}
+Sources de données de base, listes de valeurs et paramètres des données de base dans DocBits
+{% endembed %}
+
+La vidéo présente les sources de données de base, les listes de valeurs et les paramètres des données de base d'un type de document.

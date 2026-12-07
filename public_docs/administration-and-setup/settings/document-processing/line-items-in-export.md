@@ -4,6 +4,8 @@ Ce qu'il advient du tableau des éléments de ligne lorsqu'un document est appro
 
 ## Deux types d'exportation
 
+Les noms de méthodes d'exportation du tableau sont les identifiants techniques des types d'exportation que vous configurez sous [Exportation](export.md). Les méthodes JSON/XML (webhook, SFTP) envoient le tableau tel quel. Les méthodes Infor envoient ce que DocBits en déduit pour l'ERP.
+
 | Méthode d'exportation | Ce qui est envoyé pour le tableau |
 |---|---|
 | **webhook**, **watcher**, **sftp**, **infor_sftp** (JSON / XML) | Le tableau tel qu'il apparaît sur l'écran de validation : chaque [colonne de tableau](../global-settings/document-types/table-columns/README.md) non masquée de chaque ligne, avec la valeur, la valeur formatée et le niveau de confiance. |
@@ -27,7 +29,7 @@ Pour que la correspondance de bon de commande fonctionne, le tableau doit compor
 
 Avant qu'un document puisse être approuvé, DocBits contrôle le tableau :
 
-1. Chaque colonne marquée **Obligatoire** (Paramètres → Types de documents → Colonnes de tableau) doit avoir une valeur dans chaque ligne.
+1. Chaque colonne marquée **Obligatoire** (**Paramètres → Types de documents → Colonnes de tableau**) doit avoir une valeur dans chaque ligne.
 2. Chaque ligne doit passer le **contrôle du total de ligne** : `total = quantité × prix unitaire + frais − remise`, à 0,02 près. Les lignes en échec sont marquées ; le message indique la valeur attendue et la valeur réelle.
 3. La **somme des totaux de ligne** est comparée au montant net de l'en-tête. Un écart est un avertissement et ne bloque pas l'approbation.
 
@@ -43,7 +45,9 @@ Détail des messages : [Dépannage de l'extraction de table](../../../overview-a
 
 ## Vérifier avant d'approuver
 
-Les partenaires et le support disposant d'un accès API ou MCP peuvent demander la charge utile d'exportation d'un document avant son envoi : l'outil MCP `get_export_preview(doc_id)` renvoie exactement ce que l'exportation enverra, `receipt_lines`, `cost_lines` et `tax_lines` pour les exportations Infor, `tables` pour les exportations JSON. Utilisez-le lorsque l'ERP signale des lignes manquantes : si `receipt_lines` est vide, la facture n'a pas été rapprochée d'un bon de commande ; si `cost_lines` est vide, aucun enregistrement comptable n'existe.
+Si l'ERP signale des lignes manquantes, demandez au support ou à votre partenaire DocBits de vérifier la charge utile d'exportation du document avant son envoi. Elle montre exactement ce que l'exportation envoie : `receipt_lines`, `cost_lines` et `tax_lines` pour les exportations Infor, `tables` pour les exportations JSON. Si `receipt_lines` est vide, la facture n'a pas été rapprochée d'un bon de commande ; si `cost_lines` est vide, aucun enregistrement comptable n'existe.
+
+_Pour les partenaires disposant d'un accès API ou MCP : l'outil MCP `get_export_preview(doc_id)` renvoie cette charge utile._
 
 ## Pages associées
 

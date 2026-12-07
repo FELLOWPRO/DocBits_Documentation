@@ -82,4 +82,6 @@ Cliquez sur **Enregistrer** pour appliquer vos modifications.
 
 {% hint style="info" %}
 Restreindre les expéditeurs (Méthode 2) et choisir la bonne cible de **Routage des documents** (Méthode 1) sont les deux moyens les plus courants de garder un flux entrant propre — uniquement les documents attendus, dirigés là où vous le souhaitez.
+
+Sans restriction des expéditeurs, l'adresse d'importation accepte les documents de tout expéditeur qui la connaît. Activez **Import Document only from predefined E‑Mail(s)** si l'adresse risque d'être partagée en dehors de votre organisation. Activez aussi la réponse en cas d'échec afin que les importations échouées soient remarquées.
 {% endhint %}

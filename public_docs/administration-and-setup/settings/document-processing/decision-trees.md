@@ -6,7 +6,11 @@ Comment créer un arbre de décision dans DocBits (conditions, politiques, test 
 
 ## Vue d'ensemble
 
-Les arbres de décision sont une fonctionnalité puissante qui permet d'automatiser le processus de routage et de prise de décision en s'appuyant sur des règles prédéfinies. Cette fonctionnalité est particulièrement utile dans les environnements complexes où diverses conditions doivent être évaluées pour déterminer la marche à suivre appropriée, comme attribuer des prix, déterminer des quantités ou router des documents.
+Un arbre de décision est un tableau de règles : vous décrivez des conditions sur les champs d'un document (par exemple *Total Amount <= 1000*) et ce qui doit être renvoyé lorsque les conditions sont remplies (par exemple un utilisateur ou un groupe). DocBits évalue les règles pour un document et renvoie le résultat, ce qui permet d'automatiser des décisions de routage et d'attribution sans écrire de script. Un usage courant consiste à choisir le groupe d'approbation d'une facture en fonction de son montant.
+
+Les arbres de décision sont utilisés à partir des workflows : une carte de workflow peut demander à un arbre de décision un utilisateur ou un groupe, par exemple pour attribuer une tâche. Voir [Workflow](../../workflow/README.md).
+
+Ouvrez la page depuis **Settings → Document Processing → Decision Trees**. Seuls les administrateurs peuvent la voir.
 
 #### Composants clés
 
@@ -17,7 +21,7 @@ Les arbres de décision sont une fonctionnalité puissante qui permet d'automati
 
 #### Liste des arbres de décision
 
-La liste des arbres de décision affiche tous les arbres de décision configurés. Ouvrez-la depuis **Settings → Document Processing → Decision Trees**.
+La liste des arbres de décision affiche tous les arbres de décision configurés.
 
 <figure><img src="../../../.gitbook/assets/site-extra-decision-trees-fr.png" alt="Liste des arbres de décision avec les noms et données de l’organisation masqués ; les lignes masquées ne représentent pas une liste vide."><figcaption><p>Liste des arbres de décision avec les noms et données de l’organisation masqués ; les lignes masquées ne représentent pas une liste vide.</p></figcaption></figure>
 
@@ -47,27 +51,55 @@ Le concepteur d'arbre de décision vous permet de configurer les règles qui ré
 
 ### **Composants du concepteur d'arbre de décision**
 
-* **Rules** : chaque règle se compose de conditions et d'actions.
+* **Select Decision Tree Policy** : choisit comment plusieurs règles correspondantes sont combinées en un seul résultat. Ce choix est obligatoire ; un arbre ne peut pas être enregistré sans politique. Voir [Politique de l'arbre de décision](#politique-de-larbre-de-decision).
+* **Rules** : chaque règle est une ligne. Elle se compose de conditions et d'un résultat.
 * **Select Source** : ce menu déroulant vous permet de spécifier le champ source à évaluer.
 * **Select Operator** : définit l'opérateur logique (par ex. `<=`, `>=`, `=`, `!=`) à appliquer au champ source.
-* **Result** : définit le résultat ou l'action à exécuter lorsque les conditions sont remplies.
+* **Result** : définit le résultat renvoyé lorsque toutes les conditions de la ligne sont remplies. Pour chaque colonne de résultat, vous choisissez un **Return Type** :
+
+| Return Type | Ce que la règle renvoie |
+| --- | --- |
+| **Return Value** | Une valeur fixe que vous saisissez. |
+| **Return User** | Un utilisateur. Si plusieurs utilisateurs sont renvoyés, seul le premier est attribué. |
+| **Return Group** | Un groupe. |
+| **Priority** | Un numéro de priorité, utilisé par la politique Priority. |
+| **Return Document Field** | La valeur d'un champ de document sélectionné. |
+| **Set Document Field** | Écrit une valeur dans un champ de document sélectionné. |
+
 * **Add New Row** : vous permet d'ajouter des règles supplémentaires à l'arbre de décision.
 
 ### Exemple de configuration d'un arbre de décision
 
 Cet arbre de décision évalue le champ **Total Amount** et l'attribue à différents groupes selon des conditions prédéfinies. Chaque règle compare le montant total à une valeur spécifique et, selon la condition qui est vraie, le **Group** correspondant est renvoyé.
 
-<figure><img src="../../../.gitbook/assets/decision_tree_example_total_amount.png" alt="Exemple d'arbre de décision Total Amount"><figcaption></figcaption></figure>
+| Règle | Condition | Return Group |
+| ---- | --------- | ------------ |
+| 1 | Total Amount <= 1000 | GROUP_1 |
+| 2 | Total Amount <= 5000 | GROUP_2 |
+| 3 | Total Amount <= 20000 | GROUP_3 |
 
 Cet arbre de décision évalue deux conditions clés pour déterminer quel groupe doit être attribué : **Total Amount** et **Warehouse Status**. L'arbre utilise des seuils basés sur le montant total pour définir quel groupe est renvoyé, avec la distinction supplémentaire de savoir si l'entrepôt est désigné comme « Warehouse Main », « Warehouse Sub » ou « Not Warehouse Main ».
 
 <figure><img src="../../../.gitbook/assets/decision_tree_example_warehouse_status.png" alt="Exemple d'arbre de décision Warehouse Status"><figcaption></figcaption></figure>
 
-Chaque règle est évaluée de manière séquentielle.
+La manière dont plusieurs règles correspondantes sont combinées dépend de la politique choisie (voir ci-dessous). Notez qu'avec l'exemple ci-dessus, un montant de 800 correspond aux trois règles ; c'est donc la politique qui décide quel groupe est renvoyé.
 
 ## Politique de l'arbre de décision
 
-La politique de l'arbre de décision définit la manière dont les multiples règles d'un arbre de décision sont traitées. Vous pouvez choisir parmi plusieurs politiques :
+La politique de l'arbre de décision définit la manière dont les multiples règles d'un arbre de décision sont traitées. Choisissez la politique dans **Select Decision Tree Policy**, en haut du concepteur.
+
+| Si vous voulez... | Utilisez |
+| --- | --- |
+| Garantir qu'une seule règle peut correspondre et traiter tout autre cas comme une erreur | [Unique](decision-trees/unique-policy.md) |
+| Prendre la première règle correspondante en partant du haut | [Première](decision-trees/first-policy.md) |
+| Donner une priorité à chaque règle et prendre la meilleure | [Priorité](decision-trees/priority-policy.md) |
+| Additionner les valeurs de toutes les règles correspondantes | [Collecte (Somme)](decision-trees/collect-sum-policy.md) |
+| Obtenir la plus petite ou la plus grande valeur, ou le nombre de règles correspondantes | [Collecte (Min/Max/compter)](decision-trees/collect-min-max-count-policy.md) |
+| Obtenir les résultats de toutes les règles correspondantes sous forme de liste, dans l'ordre des règles | [Ordonnance sur les règles](decision-trees/rule-order-policy.md) |
+| Accepter plusieurs règles correspondantes uniquement si elles renvoient toutes le même résultat | [N'importe quel](decision-trees/any-policy.md) |
+| Trouver une chaîne de deux approbateurs via le demandeur | [Première et adjacente](decision-trees/first-and-adjacent-policy.md) |
+
+Vous pouvez choisir parmi ces politiques :
 
 * [Unique](decision-trees/unique-policy.md)
 * [Première](decision-trees/first-policy.md)
@@ -77,6 +109,7 @@ La politique de l'arbre de décision définit la manière dont les multiples rè
 * [Ordonnance sur les règles](decision-trees/rule-order-policy.md)
 * [N'importe quel](decision-trees/any-policy.md)
 * [Première et adjacente](decision-trees/first-and-adjacent-policy.md)
+* **First & Next** : renvoie le résultat de la première règle correspondante et le résultat de la règle située juste en dessous.
 
 ## **Tester l'arbre de décision**
 

@@ -6,7 +6,7 @@
 
 ## **Vue d'ensemble**
 
-Cette fonctionnalité permet l'extraction automatique d'informations contenues dans **les codes-barres et les QR codes** présents dans les documents. Il s'agit d'un réglage « tout ou rien » — l'activer déclenche l'extraction pour les deux types de codes.
+Ce module extrait pendant le traitement les informations contenues dans **les codes-barres et les QR codes** présents dans les documents. Un seul interrupteur active l'extraction pour les deux types de codes. Les valeurs extraites peuvent servir au rapprochement, à la validation et à l'export, à l'affectation d'une valeur à un champ, ainsi qu'à la séparation de numérisations de plusieurs pages en documents distincts.
 
 ## Comment activer l'extraction de codes-barres / QR
 
@@ -14,7 +14,7 @@ Pour activer la fonctionnalité, procédez ainsi :
 
 1. **Ouvrez les Paramètres** :
    * Depuis le tableau de bord, allez dans **Paramètres**.
-   * Choisissez **Traitement des documents**, puis **Module**.
+   * Choisissez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale), puis **Module**.
 2. **Activez la fonctionnalité** :
    * Faites défiler jusqu'à l'option **Extraction de codes-barres / QR**.
    *   Basculez le curseur pour activer l'extraction.\
@@ -41,7 +41,7 @@ DocBits prend en charge l'extraction des types de codes suivants :
 
 ## Standards de QR codes de paiement
 
-Au-delà du décodage générique, DocBits reconnaît **sept standards distincts de QR codes de paiement** et extrait automatiquement leurs champs de paiement dans la réponse API du document. Les clients n'ont plus besoin de décoder manuellement ces chaînes — chaque standard dispose de son propre préfixe de champ (p. ex. `swissqr_*`, `girocode_*`) afin que les valeurs alimentent directement le matching, la validation et l'export.
+Au-delà du décodage générique, DocBits reconnaît **sept standards distincts de QR codes de paiement** et extrait automatiquement leurs champs de paiement dans la réponse API du document. Chaque standard dispose de son propre préfixe de champ (par exemple `swissqr_*`, `girocode_*`) ; les valeurs sont ainsi disponibles pour le matching, la validation et l'export sans décodage manuel.
 
 | # | Standard | Région | Préfixe de champ | Usage typique |
 |---|----------|--------|------------------|---------------|
@@ -55,6 +55,18 @@ Au-delà du décodage générique, DocBits reconnaît **sept standards distincts
 
 **La détection est automatique.** Chaque chaîne QR décodée est inspectée pour son préfixe magique (p. ex. `SPC\n0200` pour Swiss QR Bill v2.0 ou `PAGOPA|002|` pour PagoPA) ; seuls les standards reconnus sont convertis en champs structurés.
 
-### **Pages associées**
+## Affectation par code-barres
 
-Détails sur l'extraction de codes-barres
+L'affectation par code-barres permet aux valideurs d'affecter, pendant la validation des champs, une valeur de code-barres extraite à un champ du document, par exemple le numéro de commande ou le numéro de facture. Elle dispose de son propre interrupteur sous **Paramètres → Traitement des documents → Module**. Voir [Affectation par code-barres](../barcode-assignment.md).
+
+## Séparer les documents par code-barres / QR code
+
+Vous pouvez séparer un document de plusieurs pages en documents distincts chaque fois qu'une page porte un code-barres correspondant.
+
+1. Allez dans **Paramètres → Traitement des documents → Classification et extraction**.
+2. Repérez l'option **Document Splitting**.
+3. Pour **Split**, sélectionnez **Split by Barcode / QR Code**.
+4. Pour **Barcode Type**, choisissez un ou plusieurs des types de codes pris en charge listés ci-dessus.
+5. Pour **Barcode Pattern**, définissez le motif qui déclenche une séparation. Il peut s'agir d'une chaîne fixe ou d'une expression régulière, par exemple `^INV\d{6}$` pour reconnaître des codes-barres tels que `INV123456`.
+
+Pendant le traitement, chaque page contenant un code-barres correspondant commence un **nouveau document**.

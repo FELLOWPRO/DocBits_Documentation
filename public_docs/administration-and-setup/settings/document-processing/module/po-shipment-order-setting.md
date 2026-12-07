@@ -2,17 +2,17 @@
 
 ## **Aperçu**
 
-La section **Commande d'expédition PO** fournit un aperçu de l'état de livraison et de facturation des articles de commande d'achat correspondants. Cette section apparaît dans l'écran de **Correspondance de commande d'achat** lorsque la fonctionnalité est activée.
+La section **Commande d'expédition PO** fournit un aperçu de l'état de livraison et de facturation des articles de commande d'achat correspondants. Elle est utile lorsqu'une commande d'achat est livrée et facturée en plusieurs parties : vous voyez pour chaque article la quantité expédiée, la quantité facturée et ce qui reste ouvert à la facturation. Cette section apparaît dans l'écran de **Correspondance de commande d'achat** lorsque la fonctionnalité est activée.
 
 ## **Comment activer**
 
 Pour activer cette fonctionnalité :
 
-1. Allez dans **Paramètres** → **Module**.
+1. Allez dans **Paramètres** → **Traitement des documents** → **Module** (groupe **Traitement des documents** de la barre latérale).
 2. Ouvrez la section **Bon de commande** (*Appariement et validation des bons de commande*).
 3.  Activez l'option **PO Ordre d'expédition**.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-fr.png" alt="Section Bon de commande dans Paramètres → Module, avec l'interrupteur PO Ordre d'expédition" width="563"><figcaption><p>Paramètres → Module → Bon de commande</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-fr.png" alt="Section Bon de commande dans Paramètres → Traitement des documents → Module, avec l'interrupteur PO Ordre d'expédition" width="563"><figcaption><p>Paramètres → Traitement des documents → Module → Bon de commande</p></figcaption></figure></div>
 
 Cette même section contient deux autres interrupteurs : **Tableau de bord PO** ajoute un tableau de bord des bons de commande à la navigation, et **Tableau de bord de l'ordre d'expédition** ajoute un tableau de bord des ordres d'expédition qui liste les livraisons entrantes par ligne de commande.
 
@@ -20,7 +20,8 @@ Cette même section contient deux autres interrupteurs : **Tableau de bord PO** 
 
 Une fois activée, la section PO Ordre d'expédition devient visible dans l'interface de Correspondance de commande d'achat.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2R9tB3JySdIMk8meRSVZ%252FPO-Shipment-Order-1.jpg%3Falt%3Dmedia%26token%3D70aa50f4-84cd-4a55-b580-037b893d1f5b\&width=768\&dpr=4\&quality=100\&sign=e4619335\&sv=2)
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/PO-Shipment-Order-1.jpg" alt="Tableau PO Ordre d'expédition avec quantité expédiée, facturée et ouverte, une barre de progression de 76 pour cent et la date de livraison"><figcaption><p>Le tableau PO Ordre d'expédition dans l'écran de Correspondance de commande d'achat.</p></figcaption></figure>
+<!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/PO-Shipment-Order-1.jpg -->
 
 ### **PO Ordre d'expédition - Descriptions des champs**
 

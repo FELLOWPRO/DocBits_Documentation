@@ -1,42 +1,34 @@
-# Mapa de Números de Artículos de Proveedores - Documentación para Administradores
+# Mapa de números de artículo de proveedores
 
+## Resumen
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+El **Supplier Item Number Map** (mapa de números de artículo de proveedores) es una tabla con las asignaciones entre sus números de artículo internos y los números de artículo que un proveedor usa para el mismo producto. DocBits utiliza estas asignaciones durante la conciliación de órdenes de compra, de modo que una línea de factura que lleva el número de artículo del proveedor pueda emparejarse con la línea del pedido de compra que lleva su número de artículo. Como administrador, puede revisar la tabla y eliminar las asignaciones incorrectas.
 
-### **Descripción General**
+## Dónde encontrarlo
 
-Como administrador, tienes la capacidad de ver y gestionar los mapeos entre los números de artículos internos y los números de artículos de los proveedores. Esta función asegura que las discrepancias entre tu sistema y los sistemas de tus proveedores se manejen de manera eficiente. Puedes revisar, editar y eliminar mapeos incorrectos para mantener la precisión de los datos.
+Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el icono de engranaje (**Más ajustes**) en la tarjeta del tipo de documento y desplácese hasta la tarjeta **Supplier Item Number Map** al final de la página, debajo de los ajustes de Purchase Order.
 
-**Accediendo al Mapa de Números de Artículos de Proveedores**
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-es.png" alt="La tabla Supplier Item Number Map"><figcaption><p>El Supplier Item Number Map en los ajustes del tipo de documento.</p></figcaption></figure>
 
-1. **Navegar a Configuración:**
-   * Ve a la sección de **Configuración** en tu panel de administración.
-2. **Acceder a Tipos de Documentos:**
-   * Bajo **Configuración**, selecciona **Tipos de Documentos**.
-3. **Más Configuraciones:**
-   * Haz clic en **Más Configuraciones** para acceder a opciones de configuración adicionales.
-4. **Mapa de Números de Artículos de Proveedores:**
-   * En la sección de **Más Configuraciones**, encontrarás la tabla de **Mapa de Números de Artículos de Proveedores**. Esta tabla lista todos los mapeos actuales entre tus números de artículos internos y los números de artículos correspondientes de los proveedores.
+## La tabla
 
-### **Gestión de Mapeos de Números de Artículos**
+| Columna | Significado |
+| --- | --- |
+| **Supplier ID** | Identificador del proveedor. |
+| **Item Number** | Su número de artículo interno. |
+| **Supplier Item Number** | El número de artículo que el proveedor usa para el mismo producto. |
+| **Action** | Eliminar la asignación (icono de papelera). |
 
-1. **Visualizando Mapeos:**
-   * La tabla muestra las siguientes columnas:
-     * **ID del Proveedor:** El identificador único para el proveedor.
-     * **Número de Artículo:** Tu número de artículo interno para el producto.
-     * **Número de Artículo del Proveedor:** El número de artículo correspondiente utilizado por el proveedor.
-     * **Acción:** Opciones para gestionar los mapeos.
-2. **Eliminando Mapeos Incorrectos:**
-   * Si identificas un mapeo incorrecto, puedes eliminarlo haciendo clic en el ícono de la papelera (🗑) en la columna de **Acción**.
-   * Aparecerá un mensaje de confirmación para asegurarte de que deseas eliminar el mapeo.
-3. **Editando Mapeos:**
-   * (Si aplica) También puedes tener la opción de editar mapeos existentes para corregir cualquier discrepancia. Esto podría implicar hacer clic en el número de artículo o del proveedor para realizar cambios.
+Use el campo de búsqueda situado sobre la tabla (**Search by column**) para encontrar una entrada por ID de proveedor, número de artículo o número de artículo del proveedor.
 
-### **Ejemplo de Flujo de Trabajo**
+## Eliminar una asignación incorrecta
 
-1. **Identificar Discrepancias:**
-   * Revisa regularmente el **Mapa de Números de Artículos de Proveedores** para identificar cualquier discrepancia o mapeo incorrecto.
-2. **Eliminar Mapeos Incorrectos:**
-   * Para cualquier mapeo incorrecto, haz clic en el ícono de la papelera para eliminarlos.
-3. **Reingresar Mapeos Correctos:**
-   * Asegúrate de que los mapeos correctos se ingresen ya sea manualmente durante la siguiente transacción o editando las entradas existentes si el sistema lo permite.
+1. Busque la entrada con el campo de búsqueda.
+2. Haga clic en el icono de papelera de la columna **Action**.
+3. Confirme el aviso.
+
+La tabla no se puede editar directamente. Elimine una asignación cuando sea incorrecta, porque una asignación errónea puede hacer que se emparejen líneas con el artículo equivocado. Revise la tabla después de que un proveedor cambie su numeración de artículos.
+
+{% hint style="warning" %}
+La eliminación de una entrada no se puede deshacer desde esta tabla. Compruebe el ID del proveedor y ambos números de artículo antes de confirmar.
+{% endhint %}

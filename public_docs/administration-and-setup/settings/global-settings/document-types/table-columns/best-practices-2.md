@@ -6,7 +6,7 @@ Las comprobaciones de líneas (*cantidad × precio unitario = total de línea*) 
 
 ## Oculte, no elimine
 
-Las columnas predeterminadas que no necesita se ocultan, no se eliminan; de todos modos, no se pueden eliminar. En el caso de sus propias columnas, ocultar también es la opción más segura mientras no esté seguro de si un script o un mapeo de exportación sigue haciendo referencia a la columna.
+Las columnas predeterminadas que no necesita se ocultan, no se eliminan; de todos modos, no se pueden eliminar. En el caso de sus propias columnas, ocultar también es la opción más segura, porque eliminar no tiene cuadro de diálogo de confirmación. Oculte la columna mientras no esté seguro de si un script o un mapeo de exportación sigue haciendo referencia a ella.
 
 ## Marque como obligatorio solo lo que bloquea la exportación
 

@@ -26,7 +26,7 @@ Los administradores siempre ven la acción. El ajuste no activa la función. El 
 
 ## Utilice el importe neto de las líneas para el total coincidente visible en
 
-La pantalla de coincidencia de OC puede calcular el **Total coincidente** a partir del **Importe neto** de las líneas de factura coincidentes, en lugar de calcularlo de otra forma. Este ajuste controla quién puede activar ese cálculo:
+La pantalla de coincidencia de OC puede calcular el **Total coincidente** a partir del **Importe neto** de las líneas de factura coincidentes, en lugar de calcularlo a partir de los registros de conciliación de OC. Este ajuste controla quién puede activar ese cálculo:
 
 | Valor | Quién ve el interruptor |
 | ----- | ----------------------- |

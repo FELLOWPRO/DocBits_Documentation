@@ -1,92 +1,68 @@
-# Eliminar lineas con cantidad y monto vacios
+# Eliminar Líneas Vacías y Comprobar el Importe Neto
 
-#### Parte 1: Eliminar Lineas con Cantidad y Monto Vacios
+## ¿Qué hace este script?
 
-Esta seccion del script procesa una tabla de factura para eliminar cualquier linea donde tanto la cantidad como el monto total sean cero o no esten proporcionados.
+Dos pasos en un solo script para facturas con una tabla de líneas:
 
-* **Verificar INVOICE\_TABLE:** Comienza verificando si la clave `INVOICE_TABLE` existe en el diccionario `tables_dict`.
-* **Iterar sobre Filas:** Para cada fila en la tabla, el script inicializa flags y variables para determinar si existen las columnas `TOTAL_AMOUNT` y `QUANTITY` y para capturar sus valores.
-* **Verificar Nombres de Columnas:** Al iterar a traves de cada columna en una fila, busca columnas llamadas `TOTAL_AMOUNT` y `QUANTITY`.
-  * Si se encuentra `TOTAL_AMOUNT`, captura el valor. Si este valor no es cero, lo convierte a numero de punto flotante.
-  * De manera similar para `QUANTITY`, capturando y convirtiendo el valor si no es cero.
-* **Marcar Fila para Eliminacion:** Despues de verificar ambas columnas en una fila, si tanto el monto total como la cantidad son efectivamente cero (ya sea por ser cero o por no existir), la fila se marca para eliminacion estableciendo `row['is_deleted']` en `True`.
+1. **Eliminar las líneas vacías.** Las líneas en las que la cantidad y el importe de la línea están vacíos o son cero se marcan como eliminadas. Estas líneas suelen ser pies de página o filas en blanco que se leyeron por error como líneas de tabla, y de lo contrario se exportarían.
+2. **Comprobar los totales.** Se suman los importes de línea y se comparan con el importe neto del documento. Si difieren en más de 0,05, el importe neto se marca como no válido para que una persona lo compruebe.
 
-#### Parte 2: Validar Total de Lineas contra Total de Factura
+## Antes de usarlo
 
-Esta seccion calcula el monto total de todas las lineas en una factura y lo compara con el total reportado de la factura para validar su consistencia.
+* La tabla `INVOICE_TABLE`, las columnas `TOTAL_AMOUNT` y `QUANTITY` y el campo `net_amount` son ejemplos; use los nombres de su tipo de documento.
+* El script marca las líneas con `is_deleted`; no usa `remove_rows_from_table()`. Pruébelo con documentos de muestra y compruebe las líneas en la pantalla de validación antes de confiar en él. Para eliminar filas por posición, consulte [Funciones de Tabla](../table-functions.md#remove_rows_from_table).
+* La tolerancia 0,05 es un ejemplo. [Validación de Suma de Tabla](table-sum-validation.md) usa 0,01; elija un único valor para todos sus scripts.
 
-* **Inicializar Total de Lineas:** Comienza estableciendo una variable `lines_total` en 0.0 para acumular el monto total de todas las lineas.
-* **Sumar Montos de Lineas:** Itera sobre cada fila en la `INVOICE_TABLE`, extrayendo el `TOTAL_AMOUNT` de cada una y anadiendolo a `lines_total`.
-* **Recuperar y Convertir Total de Factura:** Obtiene el monto total de la factura usando una funcion auxiliar `get_field_value` y lo convierte a numero de punto flotante.
-* **Comparar Totales:** Finalmente, verifica si la diferencia absoluta entre el total calculado de lineas (`lines_total`) y el total reportado de la factura (`total_amount`) excede un umbral de 0.05. Si es asi, marca el campo de total de factura como invalido usando otra funcion auxiliar `set_field_as_invalid`, citando una discrepancia.
+## Disparador
+
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
+
+## Script Completo
 
 ```python
-##################################################
-# Eliminar lineas con cantidad y monto vacios
-##################################################
+table = tables_dict.get("INVOICE_TABLE")
 
+if table:
+    # Step 1: mark lines with empty quantity and amount as deleted
+    for row in table["rows"]:
+        amount = get_column_value(row, "TOTAL_AMOUNT", "0")
+        quantity = get_column_value(row, "QUANTITY", "0")
+        try:
+            if float(amount or 0) == 0 and float(quantity or 0) == 0:
+                row["is_deleted"] = True
+        except ValueError:
+            pass  # leave lines with non-numeric values untouched
 
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        amount_col_found = False
-        quantity_col_found = False
-        line_amount = 0.0
-        line_quantity = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                amount_col_found = True
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-            if col['name'] == 'QUANTITY':
-                quantity_col_found = True
-                line_quantity = col.get('value', 0)
-                if line_quantity:
-                    line_quantity = float(line_quantity)
-            if amount_col_found and quantity_col_found:
-                break
-        if amount_col_found and quantity_col_found and (not line_amount and not line_quantity or (line_amount + line_quantity) == 0):
-            row['is_deleted'] = True
+    # Step 2: compare the sum of the remaining lines with the net amount
+    lines_total = 0.0
+    for row in table["rows"]:
+        if row.get("is_deleted"):
+            continue
+        try:
+            lines_total += float(get_column_value(row, "TOTAL_AMOUNT", "0") or 0)
+        except ValueError:
+            pass
 
-##################################################
-# Fin: Eliminar lineas con cantidad y monto vacios
-##################################################
-
-##################################################
-# Validar total de lineas contra total de factura
-##################################################
-lines_total = 0.0
-# Obtener total de lineas
-if tables_dict.get('INVOICE_TABLE'):
-    for row in tables_dict['INVOICE_TABLE']['rows']:
-        line_amount = 0.0
-        for col in row['columns']:
-            if col['name'] == 'TOTAL_AMOUNT':
-                line_amount = col.get('value', 0)
-                if line_amount:
-                    line_amount = float(line_amount)
-                break
-        lines_total += line_amount
-
-# Obtener total de factura
-total_amount = get_field_value(fields_dict, "net_amount", "0.0")
-if total_amount:
-    total_amount = float(total_amount)
-
-# Comparar total de lineas con total de factura
-if abs(total_amount - lines_total) > 0.05:
-    set_field_as_invalid(fields_dict, "net_amount", "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
-
-##################################################
-# Fin: Validar total de lineas contra total de factura
-##################################################
+    try:
+        net_amount = float(get_field_value(document_data, "net_amount", "0") or 0)
+        if abs(net_amount - lines_total) > 0.05:
+            set_field_as_invalid(document_data, "net_amount",
+                                 "Invoice total mismatches lines total", "AMOUNTS_MISMATCH")
+    except ValueError:
+        pass
 ```
 
-#### Resumen
+## Explicación Paso a Paso
 
-El script asegura efectivamente la integridad de los datos mediante:
+1. **Leer la tabla** `INVOICE_TABLE`. No ocurre nada si el documento no tiene esa tabla.
+2. **Marcar las líneas vacías**: una línea se marca como eliminada cuando la cantidad y el importe de la línea son ambos cero o están vacíos.
+3. **Sumar las líneas restantes** (las líneas eliminadas se omiten).
+4. **Comparar** la suma con el importe neto. Si la diferencia es superior a 0,05, el importe neto se marca como no válido con el código `AMOUNTS_MISMATCH` y el mensaje «Invoice total mismatches lines total».
 
-1. Eliminar filas de datos que no contribuyen al total financiero de la factura debido a la falta de cantidades o montos.
-2. Validar la consistencia entre la suma de los montos individuales de lineas y el total general de la factura, destacando discrepancias para acciones adicionales.
+Esto ayuda a mantener la coherencia de los datos para un sistema ERP que espera importes exactos.
 
-Esta automatizacion ayuda a mantener registros financieros precisos y puede ser crucial para sistemas como ERP que requieren datos precisos para contabilidad e informes financieros.
+## Funciones Utilizadas
+
+- [get\_column\_value()](../table-functions.md#get_column_value) — Leer valores de columna de las filas
+- [get\_field\_value()](../field-functions.md#get_field_value) — Leer el importe neto
+- [set\_field\_as\_invalid()](../field-functions.md#set_field_as_invalid) — Mostrar un mensaje de validación

@@ -2,7 +2,9 @@
 
 ## Configurar reglas de conciliación y tolerancias
 
-El recorrido abre el tipo de documento factura, comprueba la versión publicada y crea un borrador inactivo. Explica los tipos de regla, la prioridad dentro de la etapa de coincidencia, las columnas comparadas, la base de cantidad, los modos y los cálculos de tolerancia. Solo se guarda el borrador del tutorial; la versión activa y las tolerancias globales se conservan. El cálculo del cinco por ciento es ilustrativo y no cambia la tolerancia activa.
+Las reglas de coincidencia de OC deciden cómo se emparejan las líneas de factura con las líneas del pedido de compra y cuánto pueden desviarse los valores antes de que una línea cuente como discrepancia. Unas reglas bien ajustadas aumentan la proporción de documentos que se concilian automáticamente; unas reglas demasiado laxas pueden emparejar líneas equivocadas. Los cambios se realizan sobre un borrador y solo surten efecto cuando activas la nueva versión, de modo que puedes prepararlos y revisarlos sin afectar a los documentos en curso.
+
+El vídeo recorre la página de reglas y un cálculo de tolerancia. El cálculo del cinco por ciento que aparece en él es solo ilustrativo.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/es.mp4" %}
 
@@ -15,7 +17,7 @@ La Coincidencia de Órdenes de Compra (OC) es un proceso crítico para asegurar 
 Esta página de configuración se utiliza para definir y gestionar las reglas que determinan _cómo_ se emparejan las líneas de la OC con el documento entrante correspondiente (factura, confirmación de pedido).
 
 {% hint style="info" %}
-**Requisito previo:** las reglas de coincidencia solo se usan cuando **lado del servidor de coincidencia de PO** está activado para el tipo de documento (Settings → Document Types → More Settings → Orden de compra). Con el interruptor desactivado, DocBits realiza la coincidencia con su comparador incorporado (cantidad, precio unitario, número de artículo, número de orden de compra) e ignora el conjunto de reglas.
+**Requisito previo:** las reglas de coincidencia solo se usan cuando **lado del servidor de coincidencia de PO** está activado para el tipo de documento (Settings → Document Processing → Document Types → More Settings → Orden de compra). Con el interruptor desactivado, DocBits realiza la coincidencia con su comparador incorporado (cantidad, precio unitario, número de artículo, número de orden de compra) e ignora el conjunto de reglas.
 {% endhint %}
 
 ***
@@ -38,7 +40,7 @@ La página tiene tres botones en la parte superior:
 * **Guardar reglas** guarda tus cambios en el borrador que estás editando.
 * **Configurar el control de versiones** abre el historial de versiones. Consulta Versiones y borradores más abajo.
 
-Debajo de los botones aparece un aviso **Read Only** cuando miras una versión publicada: *Esta es una versión publicada y no se puede editar. Clónela como borrador para realizar cambios.* Debajo vienen la tarjeta **Configuración global (reglas básicas)** y la **Lista de reglas**. Selecciona una regla de la lista para configurarla en el área **Configuración de reglas** situada debajo de la lista.
+Debajo de los botones aparece un aviso **Read Only** cuando miras una versión publicada: *Esta es una versión publicada y no se puede editar. Clónela como borrador para realizar cambios.* Debajo vienen la tarjeta **Configuración global (reglas básicas)** y la **Lista de reglas**. Selecciona una regla de la lista para configurarla en el área **Configuración de reglas** situada debajo de la lista. Cada fila de regla tiene un interruptor **Active** y un menú de fila con **Duplicate** y **Delete**. Los botones de cierre situados sobre los paneles laterales (**Hide Images**, **Hide Comparison Images**) ocultan las imágenes de documento de muestra junto a la configuración de la regla, de modo que la configuración ocupe todo el ancho.
 
 ***
 
@@ -54,7 +56,7 @@ Estos ajustes establecen el marco que se aplica a todas las reglas de coincidenc
   * **Dependencia:** Determina la base de todas las reglas de coincidencia que incluyen la cantidad en sus criterios de comparación.
 * **Ajuste:** Tolerancia estándar (Tolerancia predeterminada)
   * **Propósito:** Define cuánto puede desviarse un valor numérico del documento respecto al valor de la orden de compra y seguir contando como coincidencia. Compensa las diferencias de redondeo. Se aplica a **cada columna numérica** con "Permitir la tolerancia" activada, tanto la cantidad como el precio unitario.
-  * **Valor válido:** Un número decimal. Si se interpreta como **valor absoluto** (0.005 = una desviación de hasta 0.005 en la cantidad o el precio comparados) o como **porcentaje** (0.5 = 0.5 % del valor comparado) lo determina el **tipo de tolerancia** del conjunto de reglas (`value` o `percent`; los conjuntos de reglas nuevos usan `value`). Las tolerancias por artículo (consulta [Configuración de tolerancia](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) sustituyen a la tolerancia estándar para ese artículo.
+  * **Valor válido:** Un número decimal. Si se interpreta como **valor absoluto** (0.005 = una desviación de hasta 0.005 en la cantidad o el precio comparados) o como **porcentaje** (0.5 = 0.5 % del valor comparado) lo determina el **tipo de tolerancia** del conjunto de reglas (valor absoluto o porcentaje; los conjuntos de reglas nuevos usan valor absoluto). Las tolerancias por artículo (consulta [Configuración de tolerancia](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) sustituyen a la tolerancia estándar para ese artículo.
   * **Dependencia:** Se aplica a las reglas que usan campos numéricos para la coincidencia y tienen activada la opción "Permitir la tolerancia".
 * **Ajuste:** Habilitar coincidencia única de reserva
   * **Propósito:** Cuando está activado, la última línea de orden de compra sin emparejar se empareja automáticamente aunque el número del albarán sea distinto. La coincidencia se marca como desajuste para que la revises.
@@ -86,7 +88,7 @@ Esta área de configuración detallada define la lógica y los criterios especí
 
 #### Parámetros básicos
 
-* **Tipo de regla:** Especifica la cardinalidad de la coincidencia.
+* **Tipo de regla:** Especifica cuántas líneas se emparejan entre sí: una con una, varias con una, o el total completo.
 
 | Tipo de regla | Qué hace | Uso típico |
 | ------------- | -------- | ---------- |
@@ -128,9 +130,10 @@ Esta es la definición central de la lógica de la regla: especifica qué campos
 1. Definir las columnas que se comparan:
    * **Columnas de PO:** El campo tomado de los datos de la orden de compra (por ejemplo, el número de línea).
    * **Columnas de tabla extraídas:** El campo correspondiente extraído o analizado del documento entrante (factura/confirmación de pedido) (por ejemplo, `POSITION`).
-2. **Tipo de comparación** (columna «Fuera de tolerancia» en la interfaz)**:** Define la naturaleza de la coincidencia requerida (por ejemplo, Tt para la comparación de texto/cadena, que exige una coincidencia exacta carácter por carácter; # para la comparación numérica).
+2. **Tipo de comparación** (columna «Fuera de tolerancia» en la interfaz)**:** Define la naturaleza de la coincidencia requerida (una comparación de texto exige una coincidencia exacta carácter por carácter; una comparación numérica compara números y puede usar una tolerancia).
 3. **Permitir la tolerancia:** En los campos numéricos (cantidad, precio), activar esta opción indica al sistema que aplique la tolerancia estándar global definida antes. Si _no_ está activada para un campo numérico, los valores deben coincidir exactamente.
-4. **Ignorar para coincidencia manual:** Si está marcada, este criterio se relaja durante la intervención manual. Es útil para campos como descripciones o referencias internas que pueden variar ligeramente, y permite al usuario pasar por alto pequeñas diferencias no críticas.
+4. **Allow Mismatch:** Un interruptor por fila de columna, con un icono de información que lo explica en el producto. Relaja la comparación de esta columna. No se puede activar para las columnas de identificador de artículo ni para las estrategias de coincidencia agregada (**aggregate** y **aggregate within tolerance**), porque estas definen qué líneas van juntas.
+5. **Ignorar para coincidencia manual:** Si está marcada, este criterio se relaja durante la intervención manual. Es útil para campos como descripciones o referencias internas que pueden variar ligeramente, y permite al usuario pasar por alto pequeñas diferencias no críticas.
 
 **Qué columnas se pueden comparar**
 
@@ -178,7 +181,7 @@ DocBits recorre cinco etapas de arriba abajo. Cada etapa tiene hasta tres pasada
 | 4. Single mismatch validation | Aplica de nuevo las reglas de coincidencia simple, ignorando el precio unitario. |
 | 5. Fallback logic | Empareja la última línea de la orden de compra con la última línea de la tabla cuando queda exactamente una línea en cada lado. |
 
-Debajo del diagrama, el panel enumera las reglas de cada etapa por prioridad, con las columnas que compara cada regla. Una nota en la parte superior indica de dónde proceden las tolerancias: del conjunto de reglas o, cuando `CUSTOM_RANGE_FOR_PO_TOLERANCE` está activado, de los [ajustes del tipo de documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Debajo del diagrama, el panel enumera las reglas de cada etapa por prioridad, con las columnas que compara cada regla. Una nota en la parte superior indica de dónde proceden las tolerancias: del conjunto de reglas o, cuando el atributo de tipo de documento `CUSTOM_RANGE_FOR_PO_TOLERANCE` está activado (un ajuste de administrador que hace que las tolerancias de precio unitario y cantidad procedan del tipo de documento), de los [ajustes del tipo de documento](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-es.png" alt="La lista de reglas por prioridad y por etapa con las columnas comparadas, la tolerancia y las opciones de la regla"><figcaption><p>Debajo del diagrama: las reglas de cada etapa con las columnas que comparan, la tolerancia y las opciones coincidencia automática, coincidencia manual y Retroceder.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ Las reglas de coincidencia tienen versiones. Solo puedes editar un **borrador**;
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-es.png" alt="El historial de versiones con versiones en borrador, aprobadas y activas"><figcaption><p>El Historial de versiones con todas las versiones del conjunto de reglas.</p></figcaption></figure>
 
-Cada versión muestra su número, la fecha y la hora y su estado, por ejemplo **Borrador** o **Aprobado**. El menú de una versión ofrece las acciones disponibles. Para cambiar el conjunto de reglas predeterminado, clónalo primero: abre **Configurar el control de versiones** y elige **Clonar como borrador** en las opciones de la tarjeta de la versión. Edita el borrador, haz clic en **Aplicar** en cada regla que hayas cambiado y en **Guardar reglas**. Las reglas modificadas surten efecto cuando se activa la versión.
+Cada versión muestra su número, la fecha y la hora y su estado, por ejemplo **Borrador** o **Aprobado**. El menú de una versión ofrece **Approve**, **Activate** o **Deactivate**, **Clone as draft**, **Reset to Default** y, cuando está permitido, **Delete**. Para cambiar el conjunto de reglas predeterminado, clónalo primero: abre **Configurar el control de versiones** y elige **Clonar como borrador** en las opciones de la tarjeta de la versión. Edita el borrador, haz clic en **Aplicar** en cada regla que hayas cambiado y en **Guardar reglas**. Las reglas modificadas surten efecto cuando se activa la versión.

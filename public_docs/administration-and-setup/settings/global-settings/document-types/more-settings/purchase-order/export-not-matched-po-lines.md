@@ -1,24 +1,23 @@
 # Exportar líneas de PO no coincidentes
 
-## Comprender el alcance de las exportaciones con tres líneas de orden de compra
+De forma predeterminada, solo se exportan las líneas de pedido de compra que están emparejadas con una línea del documento. Active **Export Not Matched PO Lines** cuando la exportación deba contener **todas** las líneas del pedido de compra, incluidas las líneas que el proveedor no confirmó ni facturó. La opción no crea coincidencias adicionales. Al activarla, las líneas no coincidentes también se envían a la exportación a Infor ERP / SAP, así que compruebe el proceso de recepción antes de habilitarla.
 
-<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-es-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-es-light-20261029.png" alt="Comprender el alcance de las exportaciones con tres líneas de orden de compra"></picture><figcaption><p>Comprender el alcance de las exportaciones con tres líneas de orden de compra</p></figcaption></figure>
+## Dónde encontrarlo
 
-En este ejemplo, la orden de compra tiene tres líneas y solo una coincide con una línea de confirmación de orden. Con “Export Not Matched PO Lines” desactivado, solo se exporta la línea de orden de compra coincidente. Con la opción activada, también se incluyen las dos líneas de orden de compra no coincidentes. Esto no crea coincidencias adicionales.
+Vaya a **Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el icono de engranaje (**Más ajustes**) en la tarjeta del tipo de documento, abra la sección **Orden de compra** y active **Export Not Matched PO Lines**.
 
+<figure><img src="../../../../../../.gitbook/assets/image (39).png" alt="Ajuste Export not matched PO lines mostrado como interruptor desactivado, con una flecha que lo señala"><figcaption><p>El interruptor <strong>Export Not Matched PO Lines</strong> (mostrado desactivado).</p></figcaption></figure>
 
-## **Dónde Encontrarlo**
+## Cómo funciona
 
-Ve a **Configuración → Configuración General → Tipos de Documentos → Más Configuraciones → Sección de Orden de Compra → Exportar Líneas de PO No Coincidentes**. Activa el botón para habilitar esta configuración.
+* **Cuando está desactivado**, solo se exportan las líneas de pedido de compra que están emparejadas con una línea del documento.
+* **Cuando está activado**, se exportan todas las líneas de pedido de compra, aunque no estén emparejadas.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F1oYek9ovYpdxvJfOQLPf%252Fimage.png%3Falt%3Dmedia%26token%3D469348b8-eaad-4887-805a-ca14d573a227\&width=768\&dpr=4\&quality=100\&sign=d0b89044\&sv=2)
+## Ejemplo
 
-## **Cómo Funciona**
+Un pedido de compra tiene tres líneas, pero el proveedor envía una confirmación de pedido con solo una línea, y usted empareja esa línea con una línea del pedido de compra. Las dos líneas restantes del pedido de compra son:
 
-* **Cuando está deshabilitado**, el sistema solo exporta las líneas de orden de compra que están emparejadas con una línea de confirmación de pedido. Las líneas de orden de compra no coincidentes no se incluirán en la exportación.
-* **Cuando está habilitado**, el sistema exporta todas las líneas de orden de compra, incluso si no están emparejadas con una línea de confirmación de pedido.
+* **excluidas de la exportación** si el ajuste está desactivado,
+* **incluidas en la exportación** si el ajuste está activado.
 
-Por ejemplo, si una orden de compra tiene **tres líneas**, pero el proveedor envía una **confirmación de pedido con solo una línea**, emparejas esa línea con una línea de orden de compra. Las dos líneas de orden de compra no coincidentes restantes serán:
-
-* **Excluidas de la exportación** si la configuración está deshabilitada.
-* **Incluidas en la exportación** si la configuración está habilitada.
+<figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-es-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-es-light-20261029.png" alt="Comprender el alcance de la exportación con tres líneas de pedido de compra"></picture><figcaption><p>El alcance de la exportación con tres líneas de pedido de compra, una de ellas emparejada.</p></figcaption></figure>

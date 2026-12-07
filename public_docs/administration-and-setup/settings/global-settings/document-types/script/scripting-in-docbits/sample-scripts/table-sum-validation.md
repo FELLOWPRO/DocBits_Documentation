@@ -2,11 +2,15 @@
 
 ## Que hace este script?
 
-Valida que la suma de todos los totales de linea en la tabla de factura coincida con el monto neto del documento. Si hay una discrepancia mayor a 0.01, la suma calculada reemplaza el monto neto extraido — asegurando consistencia entre las partidas y los campos de encabezado.
+Comprueba que la suma de todos los totales de línea de la tabla de factura coincida con el importe neto del documento. Si la diferencia es mayor que 0,01, el primer script siguiente sobrescribe el importe neto extraído con la suma calculada.
+
+{% hint style="warning" %}
+**Riesgo:** Sobrescribir el importe neto oculta errores de extracción, porque el valor de la cabecera pasa a coincidir siempre con las líneas. Si quiere que una persona revise las diferencias, use en su lugar la variación «Marcar como inválido en lugar de sobrescribir» que figura más abajo.
+{% endhint %}
 
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

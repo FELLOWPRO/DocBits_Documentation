@@ -4,77 +4,48 @@
 Scripts de documentos de DocBits explicados: automatice la lógica personalizada en su flujo de trabajo de documentos
 {% endembed %}
 
-## Para crear un nuevo script en DocBits, siga estas instrucciones detalladas:
+Cree un script cuando quiera que DocBits aplique su propia regla a cada documento de un tipo de documento. Los scripts se escriben en Python; el editor no tiene selección de lenguaje. Necesita el módulo **Document Script** (de lo contrario falta el enlace **Scripts**) y una cuenta de administrador (de lo contrario el editor muestra una tarjeta **No access**). Esta página explica el editor y muestra un primer ejemplo que funciona. La activación y desactivación de scripts, las versiones y el orden de ejecución se tratan en [Activación y administración de scripts](script-activation-and-management.md).
 
-**Elija el lenguaje de scripting:**
+## Crear un script
 
-Seleccione un tipo de script y un lenguaje que ofrezcan el editor y el entorno de ejecución de su instalación de DocBits. Los tipos disponibles y los contextos de ejecución dependen de la versión instalada.
+1. Abra **Ajustes → Procesamiento de documentos → Tipos de documentos** y seleccione **Scripts** en la tarjeta del tipo de documento.
+2. Haga clic en **Nuevo**. Se abre el editor de scripts.
+3. Rellene los campos de la parte superior del editor:
 
-**Abra el entorno de desarrollo de scripts:**
+| Campo | Significado |
+| --- | --- |
+| **Name** | Un nombre significativo que describa la finalidad del script. |
+| **Document Type** | El tipo de documento al que se aplica el script. |
+| **Sub Document Type** | Opcional. Limita el script a un subtipo de documento. |
+| **Trigger On** | Cuándo se ejecuta el script, por ejemplo **After Extraction** o **Before Validation**. Consulte la lista en [Script](README.md). |
+| **Execution order** | Un número entero a partir de 0. Entre los scripts con el **mismo disparador**, se ejecutan primero los números más bajos; los scripts con disparadores distintos se ejecutan en el orden de los pasos de procesamiento, y **All** se ejecuta al final. |
 
-Inicie sesión en DocBits y navegue al entorno de desarrollo de scripts. Se encuentra en el área de administración.
+4. Escriba el código. Cada script recibe el documento como `document_data`; las funciones disponibles se describen en [Programación en DocBits](scripting-in-docbits/README.md). Un script nuevo comienza con una plantilla. La barra de herramientas del editor ofrece **Format**, **Undo Unsaved Changes**, **Save**, el chat de IA ([Asistente de IA en el editor de scripts](script-ai-assistant.md)) y **Show Version History**.
+5. Haga clic en **Save**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-es.png" alt="Lista de scripts con nombres, fechas y datos de la organización ocultos."><figcaption><p>Lista de scripts con nombres, fechas y datos de la organización ocultos.</p></figcaption></figure>
+## Un primer ejemplo
 
-**Cree un nuevo script:**
-
-Haga clic en el botón "+ New" para abrir un nuevo editor de scripts.
-
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-37-es.png" alt="Editor de un nuevo script con la plantilla inicial suministrada; es distinto del ejemplo independiente de Python que aparece a continuación."><figcaption><p>Editor de un nuevo script con la plantilla inicial suministrada; es distinto del ejemplo independiente de Python que aparece a continuación.</p></figcaption></figure>
-
-**Escriba el código:**
-
-Utilice el editor para escribir el código de su script. Comience con la sintaxis básica del lenguaje de scripting elegido.
-
-Por ejemplo, si utiliza Python, su script podría tener este aspecto:
-
-## 1. Script de ejemplo en Python
-
-
-
-## Función para limpiar nombres de pacientes
-
-Este ejemplo independiente de Python muestra la sintaxis. No es un punto de ejecución del ciclo de vida de DocBits verificado; adáptelo al contexto de script documentado antes de utilizarlo.
+Este script convierte símbolos y palabras de moneda en códigos ISO. Establezca **Trigger On** en **After Extraction** y el tipo de documento en **Invoice**.
 
 ```python
-def clean_patient_name(name):
-    cleaned_name = name.strip().title()
-    return cleaned_name
-
-if __name__ == "__main__":
-    patient_name = " john doe "
-    cleaned_name = clean_patient_name(patient_name)
-    print("Cleaned patient name:", cleaned_name)
+currency_map = {
+    "€": "EUR",
+    "EURO": "EUR",
+    "$": "USD",
+    "£": "GBP"
+}
+currency_value = get_field_value(document_data, "currency", None)
+if currency_value:
+    currency_value = currency_value.upper()
+    if currency_value in currency_map:
+        currency_value = currency_map[currency_value]
+    set_field_value(document_data, "currency", currency_value)
 ```
 
-## 2. Script de ejemplo
+Encontrará más ejemplos en los [scripts de ejemplo](scripting-in-docbits/sample-scripts/README.md).
 
+## Antes de confiar en un script
 
+Un script activo se ejecuta en cada documento nuevo del tipo de documento. Tras guardar, compruebe el estado **Activo/Inactivo**, pruebe el script procesando documentos representativos (el editor no tiene un botón **Test**) y manténgalo inactivo hasta que el resultado sea correcto. Consulte [Prueba de scripts](testing-scripts.md).
 
-**Pruebe el script:**
-
-Compruebe el código en busca de errores y pruébelo en un entorno de pruebas. Asegúrese de que el script produzca los resultados esperados y funcione correctamente.
-
-
-
-**Guarde el script:**
-
-Guarde el script en DocBits y asígnele un nombre significativo que describa su finalidad.
-
-
-
-**Asigne el script a tipos de documento:**
-
-Un paso importante es asignar el script a los tipos de documento adecuados. Esto determina cuándo y cómo se aplica el script. Normalmente puede hacerse a través de una interfaz de configuración de DocBits, donde puede asignar el script a un tipo de documento específico y especificar en qué condiciones debe aplicarse.
-
-
-
-**Revise y publique:**
-
-Después de haber creado, probado y asignado el script, vuelva a comprobar que no haya errores ni incoherencias. Si todo está correcto, puede publicar el script en el entorno de producción de DocBits.
-
-
-
-
-
-Mediante estos pasos, puede crear, probar e implementar con éxito un nuevo script en DocBits para automatizar procesos y mejorar la eficiencia de la documentación médica.
+Para cambiar un script que ya está publicado, cree un borrador desde su historial de versiones; consulte [Activación y administración de scripts](script-activation-and-management.md).

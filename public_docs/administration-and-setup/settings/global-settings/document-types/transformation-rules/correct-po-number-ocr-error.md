@@ -4,7 +4,7 @@ El tercer carácter de `06O123` es la **letra O**. Si la extracción produce `06
 
 ## Configurar la corrección del prefijo
 
-1. Abra **Configuración → Tipos de documento → engranaje → Reglas de transformación → Administrar reglas de transformación**. Un administrador de la organización debe habilitar la función para el tipo seleccionado.
+1. Abra **Configuración → Procesamiento de documentos → Tipos de documento → engranaje → Reglas de transformación → Administrar reglas de transformación**. Un administrador de la organización debe habilitar la función para el tipo seleccionado.
 2. Cree una regla de **campo de cabecera** con **Número de pedido (`Purchase Order`)** como destino. Lea del **propio campo**.
 3. En la ejecución condicional, seleccione el número de pedido, **empieza por** y `060`.
 4. Elimine el paso inicial de recorte. Añada **Afijo → Quitar prefijo → `060`** y después **Afijo → Añadir prefijo → `06O`**. Introduzca la O mayúscula en el segundo paso. La condición limita ambos pasos al prefijo afectado; los demás caracteres se conservan.

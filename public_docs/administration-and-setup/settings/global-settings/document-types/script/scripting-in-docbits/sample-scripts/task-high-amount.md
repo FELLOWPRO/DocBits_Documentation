@@ -4,9 +4,14 @@
 
 Crea una tarea de aprobacion cuando el total de la factura excede un umbral (ej., 100.000). La tarea se asigna al grupo "Finance Approval" y activa una notificacion por correo electronico para asegurar una revision oportuna.
 
+## Antes de usarlo
+
+* Debe existir un grupo de usuarios llamado «Finance Approval» (consulte `get_group_by_name()`). Si no existe, la tarea se crea sin responsable.
+* El umbral de 100.000 está fijado en el script y la moneda no se comprueba. Ajuste el número, o compare también el campo de moneda, si procesa varias monedas.
+
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

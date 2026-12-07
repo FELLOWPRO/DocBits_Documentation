@@ -1,21 +1,39 @@
 # Verificación automática de actualizaciones de OC
 
-#### Dónde Encontrarlo
+Los pedidos de compra cambian en su ERP después de que DocBits los haya cargado: se añaden líneas, se ajustan cantidades o precios, u otras facturas consumen parte del pedido. **Auto check for PO updates** (verificación automática de actualizaciones de OC) garantiza que quienes concilian una factura trabajen con los datos actuales del pedido de compra y no con una copia obsoleta.
 
-Ir a **Ajuste** → **Ajuste General** → **Tipos de Documentos** → **Más Configuraciones** → **Sección de Órdenes de Compra** → **Verificación Automática de Actualizaciones de OC**&#x20;
+## Dónde encontrarlo
 
-Activa el botón para habilitar esta configuración.
+**Ajustes → Procesamiento de documentos → Tipos de documentos**, seleccione el icono de engranaje (**Más ajustes**) en la tarjeta del tipo de documento, abra la sección **Orden de compra** y active **Auto check for PO updates**.
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_po_auto_check_settings.jpg" alt="DocBits Po Auto Verificación Configuración"><figcaption></figcaption></figure>
+<div align="center" data-full-width="false"><figure><img src="../../../../../../.gitbook/assets/image (411).png" alt="Interruptor Auto check for PO updates activado, con una flecha que lo señala"><figcaption><p>El interruptor <strong>Auto check for PO updates</strong> en la sección Orden de compra.</p></figcaption></figure></div>
 
+## Qué ocurre cuando está activado
 
+Cada vez que un usuario abre la pantalla **Conciliación de órdenes de compra** de un documento, DocBits compara los datos del pedido de compra almacenados en el documento con los datos actuales del pedido. Un pedido de compra se considera **actualizado** cuando:
 
-Cómo Funciona
+* el número de líneas es distinto, o
+* una línea ha cambiado desde que se cargó, o su precio unitario calculado es diferente.
 
-Cuando está habilitada, el sistema proporciona un **indicador visual** en la pantalla de **Emparejamiento de Órdenes de Compra** cada vez que una orden de compra ha sido actualizada. Este ícono indica que la orden de compra debe ser refrescada para asegurar que los usuarios estén trabajando con la información más **actualizada** antes de tomar decisiones.
+La cantidad consumida de las líneas (cuánto de cada línea ya está conciliado con otros documentos) se actualiza en silencio y no cuenta como actualización.
 
-<div align="left"><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2FF8XWBZv8qYmgX4AlJCTw%2Fimage.png?alt=media&#x26;token=c298b346-b1bc-4513-8bb7-520384fe0b1b" alt=""></div>
+Para un pedido de compra actualizado aparece un **icono de información** junto al icono de actualizar, al lado del número del pedido. El icono indica al usuario que debe actualizar el pedido de compra antes de tomar decisiones.
 
-Para refrescar la orden de compra, haz clic en el **ícono de refresco** junto al número de la orden de compra (ver imagen a continuación).
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (414).png" alt="Número de pedido de compra con una flecha que señala el icono de información junto al icono de actualizar"><figcaption><p>El icono de información junto al icono de actualizar marca un pedido de compra actualizado.</p></figcaption></figure></div>
 
-​![](<../../../../../../.gitbook/assets/image (5).png>)
+Para cargar los datos actuales, haga clic en el **icono de actualizar** junto al número del pedido de compra.
+
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (415).png" alt="Número de pedido de compra con una flecha que señala el icono de actualizar"><figcaption><p>Haga clic en el icono de actualizar para cargar los datos actuales del pedido de compra.</p></figcaption></figure></div>
+
+## Actualizar automáticamente
+
+Cuando **Auto check for PO updates** está activado, debajo aparece un segundo interruptor, **Auto update PO data**. Con **Auto update PO data** activado, DocBits actualiza por sí mismo los pedidos de compra modificados y ejecuta de nuevo la conciliación automática del pedido, de modo que los usuarios no tienen que hacer clic en el icono de actualizar. Mientras un pedido de compra espera a ser actualizado, la exportación automática del documento queda retenida.
+
+## Cuándo usarlo
+
+* Actívelo si los pedidos de compra de su ERP cambian con frecuencia entre la recepción de la factura y la conciliación.
+* Déjelo desactivado si los pedidos de compra son estables. La comprobación añade una consulta de los datos actuales del pedido cada vez que se abre la pantalla de conciliación.
+
+{% hint style="warning" %}
+Una actualización sustituye los datos del pedido de compra del documento por los datos actuales del ERP. Compruebe el resultado de la conciliación después de una actualización, especialmente cuando **Auto update PO data** está activado.
+{% endhint %}

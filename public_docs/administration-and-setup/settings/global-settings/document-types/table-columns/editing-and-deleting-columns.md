@@ -2,13 +2,13 @@
 
 Las casillas controlan obligatoriedad, edición y visibilidad. Use AI se configura por separado mediante el desplegable de tres estados explicado abajo.
 
-Todo excepto el título se cambia directamente en la lista; no hay cuadro de diálogo de edición.
+Los indicadores y Use AI se cambian directamente en la lista. El título se edita en la propia lista o en el cuadro de diálogo *Update translation key* (véase más abajo).
 
-**Dónde:** Settings → Document Processing → Document Types → Table Columns
+**Dónde:** Settings → Document Processing → Document Types → tarjeta del tipo de documento → enlace **Tables** (solo administradores)
 
 ## Cambiar un indicador
 
-Marque o desmarque la casilla de la fila. El cambio se guarda de inmediato (*Successfully saved*).
+Marque o desmarque la casilla de la fila. El cambio se guarda de inmediato; no aparece ningún mensaje de confirmación.
 
 | Indicador | Activado | Desactivado |
 |---|---|---|
@@ -23,7 +23,12 @@ Los indicadores surten efecto en los documentos cargados o reiniciados **despué
 
 ## Cambiar el título
 
-Haga clic en el icono de traducción de la columna *Actions* (*Update translation key*), introduzca la nueva etiqueta y confirme. El icono de información situado junto a él muestra qué etiqueta está en vigor actualmente y de dónde procede. Solo cambia la etiqueta; el *Column name* técnico permanece igual, de modo que los scripts, los mapeos de exportación y las reglas entrenadas siguen funcionando.
+Hay dos formas:
+
+* Haga clic en el título en la lista, cambie el texto en la ventana emergente *Update title* y pulse Intro.
+* Haga clic en el icono de traducción de la columna *Actions* para abrir el cuadro de diálogo *Update translation key*. Muestra el *Column name* (solo lectura), el *Title* y la *Translation Key* (solo lectura, con un botón **Auto-Generate**), y los botones **Back** y **Update**. Tras **Update** aparece un mensaje de confirmación.
+
+El icono de información situado junto a él muestra qué etiqueta está en vigor actualmente y de dónde procede. Solo cambia la etiqueta; el *Column name* técnico permanece igual, de modo que los scripts, los mapeos de exportación y las reglas entrenadas siguen funcionando.
 
 ## Cambiar el tipo o la tabla
 
@@ -31,10 +36,10 @@ No es posible. Oculte la columna (o elimínela si es suya) y añada una nueva co
 
 ## Eliminar una columna
 
-La acción de eliminar solo se ofrece para columnas creadas por su organización. Las columnas predeterminadas no se pueden eliminar; ocúltelas.
+La acción de eliminar solo se ofrece para columnas creadas por su organización. Las columnas predeterminadas no se pueden eliminar; ocúltelas en su lugar.
 
 1. Abra el menú de tres puntos de la columna *Actions* y elija **Delete**. La entrada no aparece en las columnas predeterminadas.
-2. Confirme.
+2. La columna se elimina de inmediato. No hay cuadro de diálogo de confirmación, así que compruebe la fila antes de hacer clic.
 
 Qué ocurre:
 
@@ -45,7 +50,7 @@ Qué ocurre:
 
 ## Deshacer una eliminación
 
-Una columna eliminada no se puede restaurar desde la lista. Vuelva a añadirla con el mismo título: el nombre técnico se deriva del título, por lo que una columna creada con el mismo título obtiene el mismo *Column name* y los mapeos existentes vuelven a coincidir.
+Una columna eliminada no se puede restaurar desde la lista. Puede volver a añadirla con el mismo título: el nombre técnico se deriva del título, por lo que la nueva columna obtiene el mismo *Column name*. Compruebe después que los mapeos y los scripts funcionan como se espera.
 
 ## Use AI: Predeterminado, Sí o No
 
@@ -61,4 +66,4 @@ Volver a **Default** elimina la elección explícita. Una columna propia nueva n
 
 **Required**, **Read Only** y **Hidden** controlan integridad, edición y visibilidad; no sustituyen la elección de IA. **No** no elimina la columna ni borra valores, y no impide que reglas, scripts u otras fuentes la rellenen. El entrenamiento y las etiquetas adicionales pueden ampliar la solicitud del proveedor: resuelva también allí las contradicciones. Este ajuste no sustituye automáticamente un resultado obtenido solo mediante reglas.
 
-[Structured Output para tablas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Consulte también [Structured Output para tablas](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

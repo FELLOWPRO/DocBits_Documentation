@@ -6,7 +6,7 @@ Establece dinamicamente los requisitos de campos basandose en el contenido del d
 
 ## Disparador
 
-`ON_FIELD_CHANGE` en tipo de documento **INVOICE**
+`ON_FIELD_CHANGE` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores). La moneda `EUR` representa su moneda local; sustitúyala por la moneda en la que contabiliza su organización.
 
 ## Script Completo
 

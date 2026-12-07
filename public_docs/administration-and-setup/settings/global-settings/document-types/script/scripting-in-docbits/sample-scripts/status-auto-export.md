@@ -1,12 +1,16 @@
 # Auto-Exportacion por Condiciones
 
+{% hint style="danger" %}
+**Riesgo:** Este script lleva los documentos hacia la exportación sin una comprobación manual. Actívelo solo después de probarlo en una organización de prueba, mantenga las condiciones estrictas y revise los primeros resultados reales. El nombre de estado `ready_for_export` debe existir en su flujo de procesamiento; consulte [update\_document\_status\_with\_doc\_id()](../business-logic-functions.md#update_document_status_with_doc_id).
+{% endhint %}
+
 ## Que hace este script?
 
 Establece automaticamente el estado del documento a "listo para exportar" cuando se cumplen condiciones especificas: el proveedor es un vendedor conocido/confiable Y el monto de la factura esta por debajo de un umbral. Esto omite la validacion manual para facturas de bajo riesgo.
 
 ## Disparador
 
-`AFTER_FORMATTING` en tipo de documento **INVOICE**
+`AFTER_FORMATTING` en tipo de documento **INVOICE**. El disparador se selecciona al crear el script; consulte [Scripts de Ejemplo](README.md#disparadores).
 
 ## Script Completo
 

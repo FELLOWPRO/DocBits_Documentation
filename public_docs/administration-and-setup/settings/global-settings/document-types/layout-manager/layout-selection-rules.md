@@ -16,7 +16,7 @@ A origem continua disponível — como uma condição entre muitas. Uma regra po
 
 | Requisito                                                          | Layouts clássicos baseados na origem        | Com regras de seleção                                                                 |
 | ------------------------------------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------- |
-| As faturas de um fornecedor precisam de campos extra (projeto, número aduaneiro) | impossível sem uma nova origem              | regra _Supplier ID is 20723_ → layout "Invoice with project fields"                   |
+| As faturas de um fornecedor precisam de campos extra (projeto, número aduaneiro) | impossível sem uma nova origem              | regra _Supplier ID is 10020_ → layout "Invoice with project fields"                   |
 | Os documentos de DE, AT e CH devem ter o mesmo aspeto               | três cópias do mesmo layout a manter        | um layout, uma regra por origem (ou um grupo ANY) a apontar para ele                  |
 | As faturas eletrónicas precisam de um ecrã mais simples do que os PDF digitalizados | não é possível                              | regra _Extraction Method is ELECTRONIC\_DOCUMENT_ → layout "E-invoice"                |
 | As faturas de valor elevado precisam de mais campos no ecrã de aprovação | não é possível                              | regra de Approval _Total Amount greater than 10000_ → layout "High value approval"    |
@@ -33,7 +33,7 @@ Os layouts baseados em regras são ativados **por tipo de documento** por um **a
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="A secção Manage Layouts nas configurações adicionais de um tipo de documento, com o subtítulo Enable Layout Management, e o interruptor Manage Layouts ligado."><figcaption><p>O interruptor Manage Layouts nas configurações adicionais de um tipo de documento</p></figcaption></figure>
 <!-- English source image: lsr-manage-layouts-toggle-en-20261102.png -->
 
-O link **Layouts** no cartão do tipo de documento passa a abrir **Layouts & Selection Rules**.
+O link **Layouts** no cartão do tipo de documento abre sempre **Layouts & Selection Rules**. O que o interruptor altera é a forma como o layout é escolhido e aberto: com **Manage Layouts** ligado, as [regras de seleção](#como-um-layout-é-escolhido) escolhem o layout e os layouts abrem no construtor baseado em regras; com o interruptor desligado, a página mostra apenas os layouts, que abrem no construtor baseado na origem ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)), e a origem do documento escolhe o layout. O separador **Selection rules** permanece visível nos dois casos.
 
 ### O que acontece quando o ativa
 
@@ -47,7 +47,7 @@ O DocBits converte os layouts existentes baseados na origem em regras — uma ú
 
 Nada é eliminado nem alterado nos próprios layouts. Logo após a ativação, cada documento recebe portanto exatamente o layout que recebia antes. O comportamento só muda quando adiciona ou altera regras.
 
-**Desativá-lo** devolve o tipo de documento imediatamente à seleção baseada na origem. As regras são mantidas mas não são usadas, e voltam a ter efeito quando ligar novamente o interruptor.
+**Desativá-lo** devolve o tipo de documento imediatamente à seleção baseada na origem. As regras são mantidas mas não são usadas, e voltam a ter efeito quando ligar novamente o interruptor. Apenas um administrador da organização pode alterar o interruptor.
 
 ## O ecrã Layouts & Selection Rules
 
@@ -56,10 +56,10 @@ Nada é eliminado nem alterado nos próprios layouts. Logo após a ativação, c
 
 * **Layouts / Selection rules** (no cabeçalho da página) alternam entre a lista de layouts e a lista de regras. Os números mostram quantos existem.
 * **Field Validation / Approval / Reject / Review** alternam o **ecrã**. Cada ecrã tem os seus próprios layouts, as suas próprias regras e o seu próprio layout padrão — uma regra de Approval nunca altera o ecrã de validação.
-* No separador **Layouts** pode criar, editar, clonar e eliminar layouts. Cada cartão mostra se uma regra usa o layout ("Not targeted by rules" quando nenhuma usa). Filtre com **All / My layouts / System**; os layouts de sistema vêm com o DocBits e podem ser vistos e clonados, mas não alterados.
+* No separador **Layouts** pode criar, editar, clonar e eliminar layouts. Cada cartão mostra se uma regra usa o layout ("Not targeted by rules" quando nenhuma usa). Filtre com **All / My layouts / System**; os layouts de sistema vêm com o DocBits e podem ser vistos e clonados, mas não alterados nem eliminados. Um clone recebe como nome sugerido o nome do layout seguido de **(Clone)**, com um número se o nome já existir. Um layout para o qual uma regra ainda aponta não pode ser eliminado.
 
 {% hint style="info" %}
-A primeira e a segunda aprovação partilham os layouts e as regras de **Approval**. Para dar à segunda etapa de aprovação um ecrã próprio, adicione uma regra de Approval com a condição _Document Status is Pending second approval_ — veja o [exemplo](layout-selection-rules.md#different-screens-for-first-and-second-approval).
+A primeira e a segunda aprovação partilham os layouts e as regras de **Approval**. Para dar à segunda etapa de aprovação um ecrã próprio, adicione uma regra de Approval com a condição _Document Status is Pending second approval_ — veja o [exemplo](layout-selection-rules.md#ecrãs-diferentes-para-a-primeira-e-a-segunda-aprovação).
 {% endhint %}
 
 ## Como um layout é escolhido
@@ -78,7 +78,7 @@ Regras do ecrã **Field Validation**:
 
 | Prioridade | Regra                 | Condição                                    | Layout                         |
 | -------- | --------------------- | ------------------------------------------- | ------------------------------ |
-| 5        | Behaelterbau invoices | _Supplier ID is HP0000278_                  | Invoice with project fields    |
+| 5        | Project invoices | _Supplier ID is 10020_                  | Invoice with project fields    |
 | 10       | E-invoices            | _Extraction Method is ELECTRONIC\_DOCUMENT_ | E-invoice                      |
 | 2020     | Layout for DE         | _Document Origin is DE_                     | Field Validation Layout (DE)   |
 | —        | Default layout        | —                                           | Field Validation Layout (Base) |
@@ -87,7 +87,7 @@ Que layout cada documento recebe:
 
 | Documento | Fornecedor  | Extração  | Origem | Layout                         | Porque                                               |
 | -------- | --------- | ----------- | ------ | ------------------------------ | ----------------------------------------------------- |
-| 1        | HP0000278 | e-invoice   | DE     | Invoice with project fields    | a prioridade 5 corresponde primeiro; as regras seguintes não são verificadas |
+| 1        | 10020 | e-invoice   | DE     | Invoice with project fields    | a prioridade 5 corresponde primeiro; as regras seguintes não são verificadas |
 | 2        | 10040     | e-invoice   | DE     | E-invoice                      | a prioridade 5 não corresponde, a 10 corresponde      |
 | 3        | 10040     | scanned PDF | DE     | Field Validation Layout (DE)   | só a regra de origem corresponde                      |
 | 4        | 10040     | scanned PDF | US     | Field Validation Layout (Base) | nenhuma regra corresponde → padrão                    |
@@ -111,8 +111,14 @@ Cada linha mostra a **prioridade** (a primeira linha está marcada **FIRST**), o
 | Editar uma regra      | Clique na linha                                                                     |
 | Alterar a ordem       | Arraste a pega à esquerda de uma linha para cima ou para baixo. A nova ordem é guardada imediatamente. |
 | Desligar uma regra    | Interruptor **Active**. As regras inativas são ignoradas.                           |
-| Duplicar ou eliminar  | Menu **⋮** da linha                                                                 |
+| Editar o layout de destino | **Edit layout** na linha ou no menu **⋮**                                      |
+| Duplicar, exportar ou eliminar | Menu **⋮** da linha (as regras de sistema não podem ser exportadas)        |
+| Exportar ou importar regras | **Export** e **Import** acima da tabela, ver abaixo                          |
 | Encontrar uma regra   | **Search rules…**                                                                   |
+
+### Exportar e importar regras
+
+**Export** permite escolher as regras a exportar e transfere-as como ficheiro JSON com o nome do tipo de documento (por exemplo `layout_selection_rules_INVOICE_20261111.json`). As regras de sistema não são oferecidas. **Import** lê esse ficheiro, por exemplo para levar regras para outra organização ou ambiente, e mostra uma pré-visualização com as regras que seriam importadas, ignoradas ou que falhariam, antes de gravar o que quer que seja. Se já existir uma regra com o mesmo nome, escolhe como proceder: **skip** (ignorá-la, a opção padrão) ou importá-la com um novo nome. Após uma importação, abra cada regra nova e confirme que o layout de destino é o pretendido.
 
 O selo de **origem** indica de onde vem uma regra: as regras **System** vêm com o DocBits. Editar uma cria uma cópia para a sua organização, apresentada como **Customized**; o original mantém-se intacto e pode ser reposto. As regras que cria são **Custom**.
 
@@ -137,7 +143,7 @@ A frase no topo resume a regra à medida que a constrói — "When doc.doc_origi
 
 | Configuração                        | O que faz                                                                                                          |
 | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Rule Name**                       | Apresentado na lista de regras. Descreva o caso de negócio: "Behaelterbau invoices", "E-invoices", "High value approval". |
+| **Rule Name**                       | Apresentado na lista de regras. Descreva o caso de negócio: "Project invoices", "E-invoices", "High value approval". |
 | **Rule key**                        | Gerada a partir do nome; mantém-se igual quando renomeia a regra.                                                  |
 | **Document Type** / **Layout type** | O tipo de documento e o ecrã a que a regra se destina. Obtidos do local onde clicou em **New rule**.               |
 | **Priority**                        | Os números mais baixos são verificados primeiro. Deixe intervalos (5, 10, 20 …) para poder inserir regras depois.   |
@@ -159,14 +165,14 @@ Deixe a etapa vazia para corresponder a todos os documentos nesta prioridade. Co
 
 Clique no layout que o documento deve receber. A lista mostra os seus próprios layouts e os layouts de sistema do ecrã selecionado. Um layout não pode ser eliminado enquanto uma regra ainda apontar para ele.
 
-### Pré-visualização em tempo real · /resolve
+### Pré-visualização em tempo real
 
 O painel à direita mostra o que a regra faz para um documento de exemplo com os valores das suas condições:
 
 | Linha               | Significado                                                                                            |
 | ------------------- | ----------------------------------------------------------------------------------------------------- |
 | **Sample document** | Os valores usados na pré-visualização, obtidos das suas condições                                      |
-| **matched\_by**     | `rule` se uma regra correspondeu, caso contrário o padrão                                              |
+| **matched\_by**     | Se uma regra correspondeu (`rule`) ou se é usado o layout padrão                                        |
 | **Resolved layout** | O layout que o documento de exemplo receberia                                                          |
 | **Priority hit**    | A prioridade da regra que correspondeu                                                                 |
 | **watched\_fields** | Os campos de que depende a escolha do layout. Quando um utilizador altera um deles, o layout é escolhido novamente. |
@@ -177,7 +183,7 @@ Clique em **Create Rule** (ou **Save rule** ao editar) para guardar. **Cancel** 
 
 ### Campos extra para um fornecedor
 
-Ecrã **Field Validation** · prioridade **5** · _Supplier ID is HP0000278_ · destino _Invoice with project fields_ (um clone do seu layout padrão com os campos adicionais de projeto e centro de custo).
+Ecrã **Field Validation** · prioridade **5** · _Supplier ID is 10020_ · destino _Invoice with project fields_ (um clone do seu layout padrão com os campos adicionais de projeto e centro de custo).
 
 ### Um layout para vários países
 

@@ -1,24 +1,31 @@
-# Mapeamento de Campos ZUGFeRD + Swiss QR Code
+# Mapeamento de campos ZUGFeRD + Swiss QR Code
 
-## Visão Geral
+## Visão geral
 
-Ao processar faturas em PDF que contêm tanto dados XML ZUGFeRD quanto um Swiss QR Code, o DocBits extrai dados de ambas as fontes e os mescla de forma inteligente.
+Muitas faturas suíças são PDFs que contêm tanto dados XML ZUGFeRD quanto um Swiss QR Code. O DocBits lê as duas fontes e as mescla, de modo que os dados de pagamento, como o IBAN, o valor e a referência de pagamento, fiquem completos mesmo quando o XML deixa um campo vazio. Os valores do XML nunca são sobrescritos.
 
-## Como Funciona
+Use esta página para entender qual fonte preenche qual campo e o que verificar se um campo de pagamento estiver ausente ou vier de uma fonte inesperada.
 
-1. **Extração XML ZUGFeRD** - O DocBits extrai primeiro os campos do XML ZUGFeRD incorporado
-2. **Detecção de Swiss QR Code** - O barcode detecta e analisa códigos Swiss QR
-3. **Mesclagem Inteligente (Smart Merge)** - Campos vazios são preenchidos com dados do Swiss QR (campos com valores são preservados)
-4. **Trilha de Auditoria (Audit Trail)** - Dados completos do código QR são armazenados em `qr_code_data` para verificação
+## Pré-requisitos
 
-## Tabela de Mapeamento de Campos
+* Ative **Configurações → Processamento de documentos → Módulo → Extração de código de barras/QR Code**. Sem isso, o DocBits não lê o QR Code e apenas o XML ZUGFeRD é usado. Veja [Extração de códigos de barras / QR](../../../document-processing/module/bar-code-qr-code-extraction/README.md).
+* A fatura deve ser um PDF com XML ZUGFeRD incorporado e um Swiss QR Bill. Para o próprio QR Code, veja [Swiss QR Bill](../../../document-processing/module/bar-code-qr-code-extraction/swiss-qr-code.md).
 
-### Mapeamento de Campos Swiss QR Code → DocBits
+## Como funciona
+
+1. **Extração do XML ZUGFeRD:** o DocBits extrai primeiro os campos do XML ZUGFeRD incorporado.
+2. **Detecção do Swiss QR Code:** o serviço de código de barras detecta e analisa o Swiss QR Code.
+3. **Mesclagem:** os campos vazios são preenchidos com os dados do Swiss QR. Os campos que já têm um valor são preservados.
+4. **Rastreabilidade:** os dados completos do QR Code são armazenados com o documento em `qr_code_data`, para que você possa verificar de onde veio um valor.
+
+## Tabela de mapeamento de campos
+
+### Mapeamento de campos Swiss QR Code → DocBits
 
 | Campo Swiss QR | Campo DocBits | Descrição |
 | :--- | :--- | :--- |
-| IBAN | `supplier_iban` | IBAN do credor (ex: CH9300762011...) |
-| Amount | `total_amount` | Valor do pagamento (ex: 1234.56) |
+| IBAN | `supplier_iban` | IBAN do credor (ex.: CH9300762011...) |
+| Amount | `total_amount` | Valor do pagamento (ex.: 1234.56) |
 | Currency | `currency` | Código da moeda (CHF ou EUR) |
 | Reference | `payment_reference` / `esr_reference` | Referência QR ou número ESR |
 | Creditor.Name | `supplier_name` | Nome da empresa fornecedora |
@@ -31,13 +38,17 @@ Ao processar faturas em PDF que contêm tanto dados XML ZUGFeRD quanto um Swiss 
 | Debtor.PostalCode | `company_plz` | Código postal do destinatário |
 | Debtor.City | `company_city` | Cidade do destinatário |
 
-## Exemplo: Processamento de Fatura de Amostra
+## Exemplo: fatura de amostra
 
-### Documento de Entrada
+### Documento de entrada
 
-*   **PDF**: Fatura com XML ZUGFeRD 1.0 incorporado + código de barras Swiss QR Code
+*   **PDF**: fatura com XML ZUGFeRD 1.0 incorporado + código de barras Swiss QR Code
 
-### Dados Extraídos do Swiss QR Code
+### Dados extraídos do Swiss QR Code
+
+<details>
+
+<summary>Mostrar os dados QR extraídos (técnico)</summary>
 
 ```json
 {
@@ -64,7 +75,11 @@ Ao processar faturas em PDF que contêm tanto dados XML ZUGFeRD quanto um Swiss 
 }
 ```
 
-### Resultados da Extração de Campos
+</details>
+
+### Resultados da extração de campos
+
+A coluna **Método** mostra como cada valor foi obtido (veja os códigos abaixo).
 
 | Campo | Valor | Fonte | Método |
 | :--- | :--- | :--- | :--- |
@@ -77,37 +92,26 @@ Ao processar faturas em PDF que contêm tanto dados XML ZUGFeRD quanto um Swiss 
 | `supplier_plz` | 8000 | Swiss QR | SWISS_QR |
 | `supplier_city` | Zürich | Swiss QR | SWISS_QR |
 
-## Métodos de Extração
+## Códigos dos métodos de extração
 
-| Código do Método | Descrição |
+Cada campo extraído registra como o seu valor foi obtido:
+
+| Código do método | Descrição |
 | :--- | :--- |
-| **ED** | Documento Eletrônico (ZUGFeRD/XRechnung/PEPPOL XML) |
-| **SWISS_QR** | Extração de código de barras Swiss QR Code |
-| **OCR** | Reconhecimento Óptico de Caracteres |
-| **ML** | Extração por Machine Learning |
+| **ED** | Documento eletrônico: o valor vem do XML estruturado (ZUGFeRD, XRechnung, Peppol). |
+| **SWISS_QR** | O valor vem do Swiss QR Code. |
+| **OCR** | O valor foi lido da página impressa por reconhecimento de texto. |
+| **ML** | O valor foi encontrado pela extração por aprendizado de máquina. |
 
-## Prioridade de Mesclagem (Merge)
+## Prioridade de mesclagem
 
 1.  **ZUGFeRD XML** tem a maior prioridade (dados estruturados e confiáveis)
 2.  **Swiss QR Code** preenche campos vazios (garantido como preciso para dados de pagamento)
 3.  **OCR/ML** usado para campos não presentes em fontes eletrônicas
 
-## Versões de Swiss QR Code Suportadas
+## Variantes de Swiss QR Code suportadas
 
 *   Formato Swiss QR Bill (ISO 20022)
 *   Formato QR-IBAN (começa com 30, 31)
-*   Formato IBAN Padrão
+*   Formato IBAN padrão
 *   Com/sem referência estruturada (QRR, SCOR)
-
-## Requisito de Versão
-
-Este recurso requer **api versão 10.95.6** e **barcode versão 1.0.5** ou superior.
-
-### Versões dos Componentes (Ambiente Dev)
-
-| Componente | Versão | Descrição |
-| :--- | :--- | :--- |
-| `api` | 10.95.6 | API principal com suporte à extração ZUGFeRD 1.0 |
-| `barcode` | 1.0.5 | Detecção e análise de Swiss QR Code |
-| `Auth` | 1.48.8 | Serviço de autenticação |
-

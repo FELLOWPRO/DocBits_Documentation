@@ -1,23 +1,34 @@
-# Visão geral do mapeamento de campos ZUGFeRD
+# Visão geral do ZUGFeRD
 
-## Introdução
+O ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) é um padrão alemão de faturamento eletrônico. Uma fatura ZUGFeRD é um arquivo PDF/A-3 que carrega os seus dados de fatura como XML estruturado (UN/CEFACT Cross Industry Invoice, CII) dentro do PDF. O Factur-X é a contrapartida francesa e usa o mesmo vocabulário CII.
 
-O ZUGFeRD é uma norma alemã de faturação eletrónica baseada no UN/CEFACT Cross Industry Invoice (CII) e na norma ISO 19005-3 (PDF/A-3). Permite trocar dados de fatura estruturados incorporados num ficheiro PDF.
+O DocBits lê o XML incorporado em vez de interpretar a página impressa. Ele extrai os campos, gera uma visualização legível e alinha os campos com a sua exportação para o ERP (para Infor ERP / SAP via OAGIS Business Object Documents, BOD). Use esta página quando quiser saber quais elementos XML terminam em qual campo do DocBits ou quando precisar ajustar o mapeamento.
 
-O DocBits extrai campos de documentos ZUGFeRD e mapeia-os para sistemas ERP Infor (M3 e LN) através das normas OAGIS BOD.
+**Onde encontrar:** **Configurações → Processamento de documentos → Tipos de documentos → Fatura → E-Doc** e, em seguida, abra o formato ZUGFeRD ou Factur-X / ZUGFeRD em **Alemanha** (veja [Documentos eletrônicos e configuração de EDI](../README.md)). Como alterar a Transformation, o Preview e os Extraction Paths está descrito em [Configuração do ZUGFeRD](configuration.md).
 
-## Versões ZUGFeRD suportadas
+## Versões suportadas do ZUGFeRD
 
-O DocBits suporta várias versões da norma ZUGFeRD:
+A administração de E-Doc lista estes formatos ZUGFeRD em Alemanha. Cada formato tem a sua própria Transformation, Preview e Extraction Paths. Para a lista exata, incluindo todos os perfis (MINIMUM, BASIC WL, BASIC, EN16931 e EXTENDED), veja o [guia da Alemanha](../supported-electronic-documents/germany.md).
 
-* [ZUGFeRD 1.0](README.md)
-* [ZUGFeRD 2.0](README.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
-* [ZUGFeRD 2.2](README.md)
-* [ZUGFeRD 2.3](README.md)
-* [ZUGFeRD 2.3.2](README.md)
+| Versão | O que é diferente | Onde os caminhos diferem |
+| --- | --- | --- |
+| ZUGFeRD 1.0 (BASIC, COMFORT, EXTENDED) | Versão original com o vocabulário CII legado. | Elemento raiz `CrossIndustryDocument`. O tipo de documento é lido de `HeaderExchangedDocument/TypeCode` e a referência do pedido de compra de `ApplicableSupplyChainTradeAgreement`. As tabelas 2.x abaixo não se aplicam um a um. |
+| ZUGFeRD 2.0 | Primeira versão alinhada com a EN 16931; usa a estrutura UN/CEFACT CII D16B. | Elemento raiz `CrossIndustryInvoice`; os caminhos das tabelas abaixo se aplicam. |
+| ZUGFeRD 2.1, 2.2, 2.3, 2.3.2 | Outras versões da linha 2.x, disponíveis com os perfis MINIMUM, BASIC WL, BASIC, EN16931 e EXTENDED. | Mesma lógica de tipo e subtipo de documento que a 2.0 (`ExchangedDocument/TypeCode`, `ApplicableHeaderTradeAgreement`). |
+| ZUGFeRD 2.4 | Listada como formato próprio com os mesmos perfis. | Verifique os Extraction Paths do formato em E-Doc. |
+| ZUGFeRD 2.5 CII e 2.5 UBL | Dois formatos separados: a variante CII e uma variante UBL. | As tabelas abaixo descrevem caminhos CII. A variante UBL tem os seus próprios Extraction Paths. |
 
-## Mapeamento completo dos campos de cabeçalho
+{% hint style="info" %}
+O Factur-X e o ZUGFeRD compartilham o vocabulário CII, mas o número de publicação do Factur-X não é um número de versão do ZUGFeRD. O [guia da França](../supported-electronic-documents/france.md) lista as versões do Factur-X separadamente. Veja também [Factur-X / ZUGFeRD: não inventar uma versão da publicação](../supported-electronic-documents/README.md#factur-x--zugferd-não-inventar-uma-versão-da-publicação).
+{% endhint %}
+
+## Referência de campos
+
+As duas seções de referência abaixo listam os caminhos CII que o DocBits lê, o campo do DocBits que recebe o valor e o campo Infor BOD correspondente. A coluna **Campo Infor BOD** só importa se você exportar para Infor ERP / SAP. Abra uma seção para ver a tabela.
+
+<details>
+
+<summary>Campos de cabeçalho (número da fatura, datas, fornecedor, comprador, pagamento, valores, impostos)</summary>
 
 ### Identificação da fatura
 
@@ -28,9 +39,9 @@ O DocBits suporta várias versões da norma ZUGFeRD:
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE` | `DocumentDateTime` | DATE | Data de emissão da fatura |
 | `ExchangedDocument/IncludedNote` | `INVOICE_NOTE` | `Note` | STRING | Notas da fatura |
 
-### Tipo e subtipo do documento (orientado pelo TRA)
+### Tipo e subtipo do documento
 
-> A mesma lógica se aplica ao **Factur-X** — Factur-X 1.x usa o mesmo vocabulário CII que o ZUGFeRD 2.x, então o bloco dinâmico abaixo é emitido para ambos.
+A mesma lógica se aplica ao **Factur-X**: o Factur-X 1.x usa o mesmo vocabulário CII que o ZUGFeRD 2.x.
 
 Além do `INVOICE_TYPE_CODE` bruto, o XSLT de TRANSFORMATION padrão emite uma árvore `<INVOICE>` canônica com dois campos derivados:
 
@@ -132,7 +143,11 @@ O XSLT de TRANSFORMATION padrão distribui os blocos `ApplicableTradeTax` em tr�
 | `ApplicableTradeTax/BasisAmount` (faixa 3) | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | Valor líquido com alíquota zero |
 | `ApplicableTradeTax/CalculatedAmount` (faixa 3) | `TAX_AMOUNT_3` | `TaxAmount3` | AMOUNT | Valor do imposto da faixa zero |
 
-## Mapeamento completo de itens de linha (tabela)
+</details>
+
+<details>
+
+<summary>Itens de linha (colunas da tabela) e descontos e encargos no nível da linha</summary>
 
 ### Identificação da linha
 
@@ -201,10 +216,12 @@ O XSLT de TRANSFORMATION padrão distribui os blocos `ApplicableTradeTax` em tr�
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | Característica do produto |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime` | `DELIVERY_DATE` | `ActualDeliveryDate` | DATE | Data de entrega da linha |
 
+</details>
+
 ## Regras efetivas e ativação
 
-Se uma nota de crédito eletrónica aparecer como Invoice, siga o [guia de resolução de problemas de classificação](../credit-note-recognized-as-invoice.md). Este explica como verificar a origem personalizada ou predefinida efetivamente utilizada, os códigos de tipo, os Extraction Paths e a ativação segura.
+Se uma nota de crédito eletrônica aparecer como fatura, siga o [guia de resolução de problemas de classificação](../credit-note-recognized-as-invoice.md). Ele cobre a origem efetiva personalizada/padrão, os códigos de tipo, os Extraction Paths e a ativação segura.
 
 ## Guias por país
 
-Consulte os guias por país para obter as designações exatas dos formatos, a sintaxe, os limites das versões e o estado da configuração examinada. [Formatos, versões e guias por país para eDocs](../supported-electronic-documents/README.md).
+Consulte os guias por país para as designações exatas dos formatos, a sintaxe, os limites das versões e o estado da configuração examinada. [Formatos, versões e guias por país para eDocs](../supported-electronic-documents/README.md).

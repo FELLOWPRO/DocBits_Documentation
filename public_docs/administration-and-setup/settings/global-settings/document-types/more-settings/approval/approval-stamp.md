@@ -1,27 +1,28 @@
-# Selo de Aprovação
+# Selo de aprovação
 
-Um selo de aprovação é uma anotação usada no fluxo de aprovação do documento quando a opção está ativada para esse tipo de documento. Ajuda o revisor a verificar quem aprovou o documento e quando. Confirme a anotação e o resultado do PDF com uma fatura de teste no fluxo de trabalho que a sua organização utiliza.
+O selo de aprovação marca um documento como aprovado. Com a opção ativada, quando um revisor aprova um documento, o DocBits coloca na página do documento um selo com o nome do aprovador e a data e hora da aprovação. Quem abrir o documento, ou o PDF do documento que o seu fluxo produz, vê quem o liberou e quando, sem abrir o histórico de aprovação.
 
-## Encontrar a opção
+O selo é adicionado uma única vez por documento: se o documento já tiver um selo de aprovação, uma nova aprovação não adiciona um segundo. É um extra opcional do [fluxo de aprovação](README.md) e é independente de **Segunda Aprovação** e do [Histórico de aprovação](approval-history.md); ativar um não ativa os outros.
 
-1. Com uma conta de administrador, abra **Configurações → Tipos de Documentos**. Encontre o tipo que deseja configurar, como **Fatura**, e selecione o **ícone de engrenagem** nesse cartão. A engrenagem abre **Mais configurações** para esse tipo de documento.
+## Ativar o selo
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-708-document-type-card-pt-20261031.png" alt="Cartão Fatura da interface portuguesa atual com os controlos Ativar e Extração e a engrenagem de Mais configurações"><figcaption><p>Cartão real de Fatura no ambiente Dev em português. A engrenagem abre Mais configurações; nenhum controlo foi alterado.</p></figcaption></figure>
+1. Abra **Configurações → Processamento de documentos → Tipos de documentos**.
+2. No cartão do tipo de documento, por exemplo **Fatura**, selecione o **ícone de engrenagem** para abrir **Mais configurações**.
 
-   **Ativar** controla a disponibilidade do tipo e **Extração** ajusta o seu modo de extração. Os links no rodapé abrem áreas próprias: **Layouts**, **Campos**, **Tabelas**, **Regras de Validação**, **Regras de Transformação**, **Roteiros**, **Treinamento de modelo**, **E-Doc**, **Subtipos de documentos** e **Registros**. Os links disponíveis dependem dos módulos e das definições do tipo. Para localizar o selo, utilize a engrenagem.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-708-document-type-card-pt-20261031.png" alt="Cartão do tipo de documento Fatura com o ícone de engrenagem que abre Mais configurações"><figcaption><p>O ícone de engrenagem no cartão do tipo de documento abre Mais configurações.</p></figcaption></figure>
 
-2. Em **Mais configurações**, expanda **Aprovação e Rejeição**. Localize **Selo de aprovação** junto a **Aprovar antes de exportar**, **Segunda Aprovação** e **Histórico de aprovação**. A imagem mostra a definição existente do selo **desativada**; este estado pode ser diferente na sua organização. A imagem não mostra um documento aprovado.
+3. Expanda **Aprovação e Rejeição** e ative **Selo de aprovação**. O interruptor fica junto a **Aprovar antes de exportar**, **Segunda Aprovação** e **Histórico de aprovação**. A configuração é guardada assim que você muda o interruptor e aplica-se apenas a este tipo de documento.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc-708-approval-stamp-panel-pt-20261031.png" alt="Secção Aprovação e Rejeição da Fatura na interface portuguesa atual com Selo de aprovação desativado e as outras opções do fluxo"><figcaption><p>Vista real da secção Aprovação e Rejeição no ambiente Dev em português. O estado dos controlos foi apenas lido.</p></figcaption></figure>
+   <figure><img src="../../../../../../.gitbook/assets/dbdc-708-approval-stamp-panel-pt-20261031.png" alt="Cartão Aprovação e Rejeição com o interruptor Selo de aprovação ao lado das outras opções de aprovação"><figcaption><p>O cartão Aprovação &#x26; Rejeição. O Selo de aprovação é mostrado aqui desativado.</p></figcaption></figure>
 
-   **Aprovar antes de exportar**, a opção **Aprovar antes da exportação V2**, **Segunda Aprovação** e **Histórico de aprovação** são definições do fluxo separadas do selo. Os links de design apresentados abrem os editores dos formulários de aprovação, revisão ou rejeição correspondentes. Não é necessário abrir esses editores para consultar a definição do selo.
+O selo é colocado quando um documento é aprovado, por isso só aparece em documentos que passam por uma etapa de aprovação.
 
-3. Altere **Selo de aprovação** somente depois de acordar como as aprovações e exportações funcionam na sua organização. **A mudança do interruptor guarda a definição imediatamente.** Guarde um registo da definição anterior para poder verificar o efeito numa fatura de teste.
+## O que verificar
 
-## Verificar uma aprovação
+* Aprove um documento de teste deste tipo com uma conta autorizada, reabra-o e verifique se o selo mostra o nome e a data esperados.
+* Se o seu processo descarrega ou exporta o documento como PDF, verifique também esse arquivo, porque o PDF que o seu fluxo usa decide se o selo é visível nele.
+* Se o selo estiver ausente, verifique o tipo de documento, o estado de aprovação do documento e o interruptor.
 
-Envie uma fatura sintética deste tipo de documento pelo fluxo de trabalho de aprovação configurado. No passo de aprovação desse fluxo, aprove-a com uma conta de teste autorizada. Reabra o documento aprovado e verifique se a anotação apresenta o nome do aprovador e a data esperados. Examine também o PDF transferido que o seu fluxo de trabalho realmente utiliza. Se o selo estiver ausente, verifique o tipo de documento, o estado de aprovação, a definição e a configuração de exportação.
-
-Um selo de aprovação é separado de **Segunda Aprovação** e **Histórico de aprovação**. Ativar um não prova que os outros estão configurados. As ações de download disponíveis no painel e o formato de exportação IDM dependem do ambiente e não foram verificados para esta página, por isso este guia não promete etiquetas específicas de menu de download nem saída IDM automática.
-
-As duas capturas mostram vistas reais do ambiente Dev em português. Nenhum interruptor foi alterado e nenhum documento foi aprovado ou exportado durante esta verificação. O resultado final com selo precisa de uma fatura sintética aprovada dedicada ao teste.
+{% hint style="info" %}
+O selo contém o nome do usuário que aprova. Considere isto antes de compartilhar documentos aprovados com terceiros.
+{% endhint %}

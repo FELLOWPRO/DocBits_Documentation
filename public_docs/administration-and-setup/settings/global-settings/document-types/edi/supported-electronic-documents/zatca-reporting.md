@@ -4,10 +4,8 @@ description: Suporte para documento eletrônico ZATCA REPORTING no DocBits
 
 # 🇸🇦 ZATCA REPORTING
 
-<!-- edocs-country-scope -->
-
 {% hint style="info" %}
-Consulte o guia do país para conhecer os limites das versões, a configuração efetiva e o vídeo explicativo. [Arábia Saudita](saudi-arabia.md). Estas designações descrevem processos e variantes de fatura diferentes. Analisar um ficheiro não comprova a assinatura, a aprovação fiscal nem a comunicação através da ZATCA.
+A ZATCA é a autoridade fiscal da Arábia Saudita (Zakat, Tax and Customs Authority). O DocBits lê, pré-visualiza e mapeia arquivos XML UBL 2.1 da ZATCA. Não assina faturas, não as submete a autorização (clearance) na ZATCA nem as comunica à ZATCA; essas etapas permanecem no sistema do emitente. Para as quatro designações ZATCA e a verificação da configuração, consulte o guia do país: [Arábia Saudita](saudi-arabia.md).
 {% endhint %}
 
 | Propriedade | Valor |
@@ -17,7 +15,14 @@ Consulte o guia do país para conhecer os limites das versões, a configuração
 | **Formato** | UBL 2.1 XML |
 | **Padrão** | ZATCA Reporting (Integração da Fase 2) |
 
-O ZATCA Reporting refere-se ao modo de integração da Fase 2, em que as faturas fiscais padrão são comunicadas à plataforma da ZATCA no prazo de 24 horas após a emissão. A fatura comunicada inclui um selo criptográfico, um código QR e um UUID atribuído pelo portal Fatoorah da ZATCA.
+A ZATCA Reporting é a designação das faturas tratadas no processo da Fase 2 (integração), em que as faturas são submetidas à plataforma da ZATCA. "Fatura comunicada" descreve o estado de processamento de uma fatura, não um tipo de fatura separado.
+
+## O que difere das outras variantes
+
+* As faturas simplificadas (empresa a consumidor, veja [ZATCA SIMPLIFIED](zatca-simplified.md)) são comunicadas à ZATCA após a emissão, no prazo de 24 horas.
+* As faturas padrão (empresa a empresa, veja [ZATCA TAX INVOICE](zatca-tax-invoice.md)) passam por autorização (clearance) na plataforma da ZATCA antes de serem compartilhadas com o comprador.
+
+O DocBits lê o XML de uma fatura comunicada e extrai os seus campos. O DocBits não verifica se uma fatura foi realmente autorizada ou comunicada.
 
 ## Estado do suporte
 
@@ -33,4 +38,8 @@ O ZATCA Reporting refere-se ao modo de integração da Fase 2, em que as faturas
 
 ## Relacionados
 
+* [ZATCA FATOORAH](zatca-fatoorah.md)
+* [ZATCA SIMPLIFIED](zatca-simplified.md)
+* [ZATCA TAX INVOICE](zatca-tax-invoice.md)
+* [Guia da Arábia Saudita](saudi-arabia.md)
 * [Documentos eletrônicos suportados](./)

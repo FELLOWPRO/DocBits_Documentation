@@ -1,21 +1,31 @@
-# Histórico de Aprovação
+# Histórico de aprovação
 
-O **Histórico de aprovação** ajuda os usuários a inspecionar as decisões no fluxo de aprovação de um documento. A versão anterior desta página indicava um caminho antigo em **Configurações Gerais** e mostrava três imagens de uma interface mais antiga sem explicar os controles. Use as configurações atuais do tipo de documento para habilitar a opção e depois verifique o resultado com uma aprovação de teste na sua própria organização.
+O Histórico de aprovação mostra como um documento percorreu o [fluxo de aprovação](README.md): quem o aprovou ou rejeitou, quando e com que nota. Responde diretamente no documento à pergunta de auditoria "quem liberou este documento?", sem procurar nos registros.
 
-## Habilitar a opção para um tipo de documento
+## O que os usuários veem
 
-1. Com uma conta de administrador, abra **Configurações → Tipos de documentos**. Encontre o tipo de documento, como **Fatura**, e selecione seu **ícone de engrenagem** para abrir **Mais Configurações**. Os links **Layouts** e **Campos** no cartão levam a editores diferentes.
+Com a opção ativada, a tela de aprovação e a validação de campos oferecem o histórico de aprovação do documento. É uma linha do tempo com uma entrada por decisão:
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-pt-20261010.png" alt="Página Tipos de documentos do DocBits em português com o cartão Fatura e o ícone de engrenagem para Mais Configurações"><figcaption><p>Abra <strong>Mais Configurações</strong> no tipo de documento cujo fluxo de aprovação você deseja inspecionar.</p></figcaption></figure>
+* o nome do revisor, com o grupo ao qual o documento foi atribuído,
+* a data e a hora da decisão,
+* uma etiqueta **Aprovado** ou **Rejeitado** (as rejeições são mostradas a vermelho),
+* a nota que o revisor inseriu, se houver.
 
-2. Expanda **Aprovação e Rejeição** e localize **Histórico de aprovação**. Este interruptor é independente de **Aprovar antes de exportar**, **Segunda Aprovação** e **Selo de aprovação**. A captura de tela em português mostra o tipo de documento **Fatura** com dados de exemplo inventados. Nenhuma configuração foi alterada para este guia.
+Num fluxo com mais de um aprovador, as entradas mostram a sequência das decisões. Um documento sem nenhuma decisão mostra **No approval history available**.
 
-   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-pt-20261010.png" alt="Página Mais Configurações do tipo de documento Fatura em português com a seção Aprovação e Rejeição expandida e o interruptor Histórico de aprovação visível"><figcaption><p>Verifique o interruptor <strong>Histórico de aprovação</strong> para o tipo de documento selecionado.</p></figcaption></figure>
+## Ativar o histórico
 
-3. Habilite o Histórico de aprovação somente depois de confirmar o fluxo de aprovação pretendido e quem pode ver suas decisões. Anote a configuração anterior para poder compará-la com um teste.
+1. Abra **Configurações → Processamento de documentos → Tipos de documentos**.
+2. No cartão do tipo de documento, por exemplo **Fatura**, selecione o **ícone de engrenagem** para abrir **Mais configurações**.
 
-## Verificar com um documento de teste
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-document-types-pt-20261010.png" alt="Página Tipos de documentos com um cartão Fatura e o ícone de engrenagem para Mais configurações"><figcaption><p>Abra <strong>Mais configurações</strong> no tipo de documento cujo fluxo de aprovação você deseja inspecionar.</p></figcaption></figure>
 
-Use um documento de teste do tipo configurado que realmente entre no fluxo de aprovação. Peça a um usuário de teste autorizado que o aprove ou rejeite e depois abra a visualização de aprovação desse documento e inspecione o histórico disponível. Compare a decisão, o usuário, o horário e qualquer comentário inserido com a ação executada. Em um fluxo com mais de um aprovador, verifique a sequência após cada decisão. Se nenhum histórico estiver visível, verifique o tipo de documento, o estado do fluxo, o interruptor e as permissões de visualização antes de tratá-lo como erro de documentação ou do produto.
+3. Expanda **Aprovação e Rejeição** e ative **Histórico de aprovação**. O interruptor é independente de **Aprovar antes de exportar**, **Segunda Aprovação** e **Selo de aprovação**, de modo que você pode mostrar o histórico sem selo e vice-versa.
 
-As cores e a navegação no canto superior esquerdo das capturas antigas não são apresentadas como comportamento atual, porque nenhum documento aprovado ou rejeitado estava disponível. As duas novas imagens verificam apenas o caminho atual das configurações e o interruptor; a visualização do histórico ainda exige um documento de teste com atividade de aprovação.
+   <figure><img src="../../../../../../.gitbook/assets/dbdc222-approval-history-pt-20261010.png" alt="Cartão Aprovação e Rejeição com o interruptor Histórico de aprovação ao lado das outras opções de aprovação"><figcaption><p>O interruptor <strong>Histórico de aprovação</strong> no cartão Aprovação &#x26; Rejeição.</p></figcaption></figure>
+
+A configuração aplica-se a um tipo de documento. Decida quem pode ver as decisões antes de a ativar, porque o histórico fica visível para os usuários que podem abrir a vista de aprovação do documento.
+
+## Verificar o resultado
+
+Aprove ou rejeite um documento de teste deste tipo, abra a vista de aprovação dele e compare o histórico com o que você fez: revisor, hora e nota. Se nenhum histórico estiver visível, verifique o tipo de documento, o estado do fluxo, o interruptor e as permissões de visualização.

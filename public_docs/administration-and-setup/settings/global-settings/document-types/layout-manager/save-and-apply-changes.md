@@ -4,42 +4,72 @@ As alterações feitas no Layout Builder só entram em vigor depois de salvas. A
 
 ## Salvar as alterações
 
-Depois de editar o layout, selecione **Salvar** no canto superior direito do cabeçalho.
+Depois de editar o layout, selecione **Salvar** no canto superior direito do cabeçalho, ou pressione **Ctrl+S** (**Cmd+S** no Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-pt.png" alt="Cabeçalho do Layout Builder com os seletores de layout à esquerda e o botão Salvar e o menu de três pontos à direita"><figcaption>O botão **Salvar** fica no canto superior direito do Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-pt.png" alt="Cabeçalho do Layout Builder com os seletores de layout à esquerda e o botão Salvar e os ícones de ação do layout à direita"><figcaption>O botão **Salvar** fica no canto superior direito do Layout Builder.</figcaption></figure>
 
 Enquanto você trabalha, o cabeçalho mostra o estado das suas alterações:
 
-- Um botão **Salvar** sem mensagem ao lado significa que o layout não foi alterado.
-- **Alterações não salvas** aparece assim que você modifica o layout. Selecione **Salvar** para guardar as alterações.
+- **Salvar** fica esmaecido enquanto o layout não for alterado — não há nada a guardar.
+- **Alterações não salvas** aparece assim que você modifica o layout, inclusive ao renomeá-lo. **Salvar** fica então disponível.
 
 <figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-pt.png" alt="Cabeçalho do Layout Builder com a indicação Alterações não salvas ao lado do botão Salvar"><figcaption>A indicação **Alterações não salvas** aparece enquanto o layout ainda não foi salvo.</figcaption></figure>
 
-Após salvar com êxito, a indicação é substituída pela hora em que o layout foi salvo pela última vez. Selecionar **Salvar** novamente não traz riscos: se nada mudou desde o último salvamento, nada é gravado.
+Após salvar com êxito, a indicação é substituída pela hora em que o layout foi salvo pela última vez.
 
-Se você sair do Layout Builder com alterações não salvas, o DocBits pergunta **Descartar alterações?**. Selecione **Cancelar** para permanecer e salvar, ou **OK** para sair sem salvar.
+Um layout **System default** não pode ser alterado. O cabeçalho dele mostra "This is a system default layout and cannot be edited." e não tem botão **Salvar**. [Clone](README.md) o layout na aba **Layouts** e edite a cópia.
+
+### A verificação antes de salvar
+
+Antes de um layout ser guardado, o DocBits verifica-o. Se algo estiver errado, uma caixa de diálogo lista todos os problemas, e ao selecionar uma entrada você salta para o elemento no canvas:
+
+- o layout **não tem nome** (todo layout precisa de um — renomeie-o com o lápis ao lado do nome),
+- um **campo é usado duas vezes** no layout,
+- um **grupo está vazio**,
+- um campo do layout **já não existe** nas [Configurações de Campos](../fields/configuring-field-properties-1.md) do tipo de documento, por exemplo porque foi renomeado.
+
+Para o último caso, a caixa de diálogo oferece **Remove missing fields** e **Remove missing fields (and save)**. Ambos retiram do layout os elementos afetados; depois você pode colocar o campo de novo com o novo nome. Corrija os outros problemas no canvas e selecione **Salvar** novamente. Layouts com um nome de campo usado duas vezes também são recusados, com uma mensagem que indica o campo.
+
+### Sair com alterações não salvas
+
+Se você tentar sair do Layout Builder com alterações não salvas, o DocBits pergunta **Descartar alterações?**. Selecione **Cancelar** para permanecer e salvar, ou **OK** para sair sem salvar. A mesma pergunta aparece ao mudar o tipo de documento, o tipo de layout ou, no construtor baseado na origem, a origem. Se você fechar a aba do navegador, é o próprio navegador que avisa.
 
 <figure><img src="../../../../../.gitbook/assets/layout-builder-save-leave-prompt-pt.png" alt="Caixa de diálogo pedindo a confirmação da saída do Layout Builder com alterações não salvas"><figcaption>Confirmação exibida ao sair com alterações não salvas.</figcaption></figure>
 
 ## Outras ações do cabeçalho
 
-O menu de três pontos ao lado de **Salvar** reúne as demais ações de layout:
+As outras ações de layout são botões de ícone separados ao lado de **Salvar**; passe o rato sobre um ícone para ver o nome dele:
 
-- **Gerar modelo automaticamente** – cria um layout automaticamente a partir dos campos do tipo de documento.
-- **Editar JSON** – edita a definição do layout diretamente em JSON.
-- **Copiar JSON** – copia a definição do layout para a área de transferência.
-- **Configurações de layout** – abre as configurações gerais do layout.
+- **Undo** e **Redo** — voltam atrás e avançam nas suas edições no construtor. **Ctrl+Z** desfaz, **Ctrl+Shift+Z** (ou **Ctrl+Y**) refaz; no Mac use **Cmd** em vez de **Ctrl**. Dentro de um campo de texto vale o desfazer do próprio navegador.
+- **Editar JSON** (num layout somente de leitura: **Ver JSON**) — mostra ou edita a definição bruta do layout em JSON. Use-o apenas se você conhecer o formato do layout.
+- **Copiar JSON** — copia a definição do layout para a área de transferência.
+- **Configurações de layout** — abre as configurações gerais do layout, veja abaixo.
+- **Gerar modelo automaticamente** — cria um layout automaticamente a partir dos campos do tipo de documento. Disponível apenas em layouts de Field Validation.
+- **Apply Default layout to Origins** e **Use default template** — só são exibidos quando **Manage Layouts** está desligado para o tipo de documento (o construtor baseado na origem, veja [Origin Layouts](../../../../setup/document-types/origin-layouts.md)). **Apply Default layout to Origins** copia o layout padrão para os layouts das origens que você selecionar; **Use default template** repõe o layout atual para o padrão depois de você confirmar. Ambos substituem a disposição que você vê, portanto verifique antes o tipo de documento e o layout, ou clone o layout antes.
 
-**Gerar modelo automaticamente** substitui o layout existente, portanto verifique antes qual layout está aberto. **Editar JSON** destina-se a usuários avançados e deve ser usado apenas se você conhecer o formato do modelo.
+{% hint style="warning" %}
+**Gerar modelo automaticamente** e **Use default template** substituem a disposição no construtor. Verifique o resultado antes de selecionar **Salvar**.
+{% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-pt.png" alt="Menu de três pontos do Layout Builder com as entradas Gerar modelo automaticamente, Editar JSON, Copiar JSON e Configurações de layout"><figcaption>As ações disponíveis no menu de três pontos.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-pt.png" alt="Cabeçalho do Layout Builder com os ícones de ação do layout ao lado do botão Salvar"><figcaption>As ações do layout no cabeçalho.</figcaption></figure>
+
+### Configurações de layout
+
+**Configurações de layout** abre uma pequena caixa de diálogo com caixas de seleção para todo o layout:
+
+- **Show Tab Index** — mostra o número do índice de tabulação nos campos do construtor, para você verificar a ordem de tabulação. É um auxílio de exibição para a edição.
+- **Auto generate tab index** — os índices de tabulação são atribuídos automaticamente aos campos de entrada, em ordem sequencial.
+- **Disable Extraction** — oculta a caixa cinza de confirmação da extração na tela de validação de campos.
+- **Validation time spent counter** — mostra um contador de tempo gasto na vista de validação.
+
+Lembre-se de selecionar **Salvar** depois de alterar uma configuração.
 
 ## Aplicar as alterações
 
-Depois de salvo, o layout é usado pelo fluxo de trabalho de processamento de documentos para esse tipo de documento:
+Um layout não é copiado para um documento. O DocBits escolhe o layout de um documento sempre que ele é aberto, e novamente depois de salvo, verificando as [regras de seleção](layout-selection-rules.md) com os valores atuais do documento:
 
-- Os novos documentos processados com este tipo de documento usam o layout atualizado.
-- Os documentos já processados mantêm o layout com o qual foram capturados.
+- Depois de salvo, o layout atualizado é usado por todos os documentos que as regras lhe atribuem, novos e já processados.
+- Para mudar o layout que um documento recebe, altere as regras de seleção, não o layout.
 
 ## Testar as alterações
 

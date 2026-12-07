@@ -2,36 +2,36 @@
 
 ## Introdução
 
-XRechnung é um padrão alemão de faturação eletrónica concebido para a administração pública. Baseia-se na norma europeia EN 16931 e existe em dois formatos técnicos: **UBL** (Universal Business Language) e **CII** (Cross Industry Invoice).
+O XRechnung é um padrão alemão de faturamento eletrônico para a administração pública. Baseia-se na norma europeia EN 16931 e existe em duas sintaxes técnicas: **UBL** (Universal Business Language) e **CII** (Cross Industry Invoice). O DocBits lê faturas XRechnung, extrai os seus dados estruturados para campos do DocBits e pode exportar o resultado para sistemas Infor. As versões e os limites exatos por país estão listados nos guias por país abaixo.
 
-O DocBits oferece suporte total para XRechnung, permitindo a extração de dados estruturados e a exportação perfeita para sistemas Infor ERP.
+## Versões do XRechnung nesta documentação
 
-## Versões do XRechnung suportadas (CII)
+| Versão | Sintaxe | Mapeamento de campos | Exportação de exemplo |
+| :--- | :--- | :--- | :--- |
+| 1.2 | CII | [Mapeamento de campos CII](versions/xrechnung-3-0.md) | [Exemplo UBL](../e-invoice-examples/xrechnung-1.2.md) |
+| 2.0 | UBL | não documentado separadamente | [Exemplo](../e-invoice-examples/xrechnung-2.0.md) |
+| 2.1 | CII | [Mapeamento de campos CII](versions/xrechnung-3-0.md) | [Exemplos](../e-invoice-examples/README.md) |
+| 2.2, 2.3 | UBL | não documentado separadamente | [Exemplos](../e-invoice-examples/README.md) |
+| 3.0, 3.0.1, 3.0.2 | CII | [Mapeamento de campos CII](versions/xrechnung-3-0.md) | [Exemplos](../e-invoice-examples/README.md) |
 
-O DocBits suporta as seguintes versões de XRechnung CII:
-
-* [XRechnung 1.2](versions/xrechnung-3-0.md)
-* [XRechnung 2.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.1](versions/xrechnung-3-0.md)
-* [XRechnung 3.0.2](versions/xrechnung-3-0.md)
+A página de mapeamento de campos cobre a sintaxe CII das versões 1.2, 2.1, 3.0, 3.0.1 e 3.0.2. Os arquivos de exemplo na página [Exemplos de e-faturas](../e-invoice-examples/README.md) são UBL (mais um exemplo de Cross Industry Invoice).
 
 ## Fluxo de dados
 
-O fluxo de dados de um documento XRechnung para o seu sistema ERP segue estes passos:
-
-1. **Extração**: o DocBits interpreta os dados XML de acordo com a versão e o formato XRechnung (CII ou UBL).
-2. **Mapeamento de campos do DocBits**: os dados extraídos são mapeados para os campos padrão do DocBits.
-3. **Alinhamento com o ERP**: os campos do DocBits são mapeados para os campos Infor BOD (Business Object Document), normalmente através do BOD `SyncSupplierInvoice`.
+1. **Extração**: o DocBits interpreta o XML de acordo com a versão e a sintaxe do XRechnung (CII ou UBL).
+2. **Mapeamento de campos**: os valores extraídos são mapeados para os campos padrão do DocBits.
+3. **Alinhamento com o ERP**: os campos do DocBits são mapeados para os campos da mensagem de fatura de fornecedor da Infor (o BOD `SyncSupplierInvoice`, um documento de negócio XML definido pela Infor).
 4. **Exportação**: os dados mapeados são exportados para o sistema Infor.
 
-## Padrões de mapeamento
+## Padrões por trás do mapeamento
 
-O mapeamento baseia-se nas seguintes normas:
-* **UN/CEFACT CII**: base da estrutura XML do XRechnung CII.
-* **OAGIS/OASIS**: norma dos BODs da Infor.
-* **EN 16931**: norma europeia de faturação eletrónica.
+* **UN/CEFACT CII**: a base da estrutura XML CII do XRechnung.
+* **OAGIS**: o padrão no qual os BODs da Infor se baseiam.
+* **EN 16931**: a norma europeia de faturamento eletrônico.
 
-## Guias por país
+## Páginas relacionadas
 
-Consulte os guias por país para obter as designações exatas dos formatos, a sintaxe, os limites das versões e o estado da configuração examinada. [Formatos, versões e guias por país para eDocs](../supported-electronic-documents/README.md).
+* [Configurar o XRechnung](configuration.md): os arquivos que um administrador mantém.
+* [Visualização padrão](standard-preview.md): a apresentação legível de um XRechnung.
+* [Exemplos de e-faturas](../e-invoice-examples/README.md).
+* [Formatos, versões e guias por país para eDocs](../supported-electronic-documents/README.md).

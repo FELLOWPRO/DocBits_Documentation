@@ -26,7 +26,7 @@ Les administrateurs voient toujours l'action. Le paramètre n'active pas la fonc
 
 ## Utilisez le montant net des lignes pour le total correspondant visible à
 
-L'écran de correspondance des BC peut calculer le **Total correspondant** à partir du **Montant net** des lignes de facture appariées au lieu de le calculer autrement. Ce paramètre détermine qui peut activer ce calcul :
+L'écran de correspondance des BC peut calculer le **Total correspondant** à partir du **Montant net** des lignes de facture appariées au lieu de le calculer à partir des enregistrements d'appariement des BC. Ce paramètre détermine qui peut activer ce calcul :
 
 | Valeur | Qui voit l'interrupteur |
 | ------ | ----------------------- |

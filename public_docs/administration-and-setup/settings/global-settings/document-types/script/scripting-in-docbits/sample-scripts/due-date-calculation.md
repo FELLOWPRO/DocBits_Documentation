@@ -6,7 +6,7 @@ Calcule la date d'échéance de paiement en fonction de la date de facture en aj
 
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 

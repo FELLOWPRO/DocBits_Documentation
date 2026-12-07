@@ -1,18 +1,18 @@
 # Fonctions de recherche Fulltext et vectorielle
 
 {% hint style="info" %}
-**Disponible à partir de la version 11.48.0**
-
-Ces fonctions nécessitent que la licence/préférence **OPENSEARCH\_ENABLED** soit activée pour votre organisation. Sans activation, toutes les fonctions lèvent une `RuntimeError("Fulltext search license is missing")`.
+**Prérequis :** ces fonctions nécessitent que la recherche plein texte soit activée pour votre organisation (la préférence d'organisation `OPENSEARCH_ENABLED`). Sans elle, chaque fonction lève `RuntimeError("Fulltext search license is missing")`. Demandez à votre interlocuteur DocBits si vous n'êtes pas sûr qu'elle soit activée.
 {% endhint %}
+
+Utilisez ces fonctions lorsqu'un script doit regarder au-delà du document actuel, par exemple pour retrouver une facture antérieure portant le même numéro, pour trouver des documents similaires ou pour contrôler un fournisseur par rapport aux données de base de l'ERP.
+
+Les scripts sont créés sous **Paramètres → Types de documents** (groupe **Traitement des documents**) en sélectionnant **Scénarios** sur un type de document ; voir [Activation et gestion des scripts](../script-activation-and-management.md).
 
 Fonctions pour rechercher dans les archives de documents, trouver des documents similaires et interroger les données de référence ERP. Elles recherchent dans **tous les documents** de l'organisation, contrairement à `get_document_content()` qui ne lit que le texte du document actuel.
 
 {% hint style="success" %}
-**Sécurité :** L'`org_id` est injecté automatiquement par le bac à sable des scripts. Vous n'avez jamais besoin de le transmettre : vos scripts opèrent toujours dans les données de votre propre organisation.
+**Sécurité :** les fonctions de recherche de cette page n'ont pas de paramètre `org_id`. DocBits recherche toujours dans les données de votre propre organisation.
 {% endhint %}
-
-**Source :** `module/script/helper/document_script_functions.py`
 
 ---
 
@@ -77,6 +77,10 @@ results = fulltext_search("Rechn", search_type="prefix",
 
 {% hint style="warning" %}
 **Requête vide :** Passer une chaîne vide retourne immédiatement `[]` sans effectuer d'appel HTTP.
+{% endhint %}
+
+{% hint style="warning" %}
+**Faux résultats :** la recherche porte sur le texte complet de tous les documents. Une valeur telle qu'un numéro de facture peut aussi apparaître dans un autre document, par exemple comme référence. Vérifiez `vendor_name`, `doc_type` ou `total_amount` dans le résultat avant d'agir, et ne marquez pas un document comme invalide sur la seule base d'une correspondance faible.
 {% endhint %}
 
 {% hint style="info" %}

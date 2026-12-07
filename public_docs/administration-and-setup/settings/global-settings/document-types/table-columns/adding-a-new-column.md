@@ -1,16 +1,16 @@
 # Ajouter une nouvelle colonne
 
-Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que les colonnes par défaut ne la couvrent pas : un centre de coûts, un numéro de projet, un numéro d'article interne.
+Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que les colonnes par défaut ne la couvrent pas : comme un centre de coûts, un numéro de projet ou un numéro d'article interne.
 
 ## Avant de commencer
 
 * Décidez à quelle **table** appartient la colonne. La plupart des types de document ont une seule table (par exemple `INVOICE_TABLE`). Si la liste est vide, cliquez d'abord sur **Create new table** ; la boîte de dialogue demande uniquement un nom de table.
-* Décidez du **type** : `AMOUNT` pour les montants, `NUMBER` pour les quantités, `DATE`, `BOOLEAN` pour oui/non, `CURRENCY` pour un code de devise ISO, `STRING` pour tout le reste. Le type ne peut plus être modifié après l'enregistrement.
-* Vérifiez si une **colonne par défaut** de même signification existe déjà mais est masquée. Les colonnes masquées apparaissent dans la liste avec l'indicateur *Hidden* activé ; réaffichez-la au lieu de créer un doublon.
+* Décidez du **type** : **Amount** pour les montants, **Number** pour les quantités, **Date**, **BOOLEAN** pour oui/non, **STRING** pour tout le reste. La liste déroulante affiche exactement ces libellés. Le type ne peut plus être modifié après l'enregistrement.
+* Vérifiez si une **colonne par défaut** de même signification existe déjà mais est masquée. Les colonnes masquées apparaissent dans la liste avec l'indicateur *Hidden* activé ; réaffichez-les au lieu de créer un doublon.
 
 ## Étapes
 
-1. Ouvrez **Settings → Document Processing → Document Types → Table Columns**.
+1. Ouvrez **Settings → Document Processing → Document Types**, puis cliquez sur le lien **Tables** dans le pied de la carte du type de document. La page s'intitule *Table columns* et n'est accessible qu'aux administrateurs.
 2. Cliquez sur **Add new table column**.
 
 <figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Boîte de dialogue Add new table column avec Title, Is column required, Select column type et Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
@@ -19,10 +19,10 @@ Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que
 
 | Champ | Ce qu'il faut saisir |
 |---|---|
-| **Title** | Libellé que l'utilisateur voit sur l'écran de validation, par exemple `Cost Centre`. Lettres et chiffres uniquement. DocBits en déduit le *Column name* technique (`COST_CENTRE`). |
+| **Title** | Libellé que l'utilisateur voit sur l'écran de validation, par exemple `Cost Centre`. Utilisez uniquement des lettres et des chiffres (l'indication de la boîte de dialogue dit *Only use Words and numbers*). Les espaces deviennent des tirets bas ; les trémas et les tirets sont refusés. DocBits en déduit le *Column name* technique en majuscules (`COST_CENTRE`). |
 | **Is column required?** | Cochez si le document ne doit pas être approuvé tant que la colonne est vide dans une ligne quelconque. |
 | **Select column type** | Voir la liste des types ci-dessus. |
-| **Select Table** | La table qui reçoit la colonne. |
+| **Select Table** | La table qui reçoit la colonne. Présélectionnée lorsque le type de document a une ou deux tables. |
 
 4. Cliquez sur **Continuer**. Une boîte de confirmation rappelle que la nouvelle colonne s'applique à **toutes les futures factures de chaque fournisseur**, et pas seulement au document ouvert.
 
@@ -41,8 +41,9 @@ Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que
 
 | Message | Signification |
 |---|---|
-| *Column name already exists* | Une colonne portant ce nom technique existe déjà dans la table. Choisissez un autre titre. |
-| *Column name already exists – Please activate it in Table Column settings* | Une colonne par défaut masquée porte ce nom. Désactivez son indicateur *Hidden* au lieu d'en créer une nouvelle. |
+| *Column name already exists* | Une colonne portant ce nom technique existe déjà dans la table, éventuellement une colonne par défaut masquée. Choisissez un autre titre, ou désactivez *Hidden* sur la colonne existante. |
+| *Another column with this name already exists.* | Le serveur a trouvé une colonne portant ce nom lors de l'enregistrement. Choisissez un autre titre. |
+| *Column name already exists – Please activate it in Table Column settings* | Message général affiché lorsque la création de la colonne échoue. Si le nom n'est pas pris, vérifiez le titre et le type et réessayez ; si l'échec persiste, contactez le support. |
 | *No table exists. Please create table before creating columns.* | Le type de document n'a pas encore de table : cliquez d'abord sur **Create new table**. |
 
-[Structured Output pour les tableaux](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Pour savoir comment l'IA utilise les colonnes, voir [Structured Output pour les tableaux](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

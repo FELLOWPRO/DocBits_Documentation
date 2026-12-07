@@ -4,9 +4,13 @@
 
 Détermine automatiquement le code fiscal correct en se basant sur le texte intégral du document et les montants de taxe/net. Détecte les scénarios d'autoliquidation (reverse charge), les factures exonérées de taxe, et calcule le taux de taxe pour attribuer le code approprié (ex. S1 pour 19 %, S2 pour 7 %).
 
+## Avant de l'utiliser
+
+Les codes fiscaux `RC`, `Z0`, `S1`, `S2` et `S3` et les taux de 19 % et 7 % sont des exemples (les taux sont les taux normal et réduit allemands). Remplacez-les par les codes fiscaux de votre système ERP et les taux de votre pays. Le taux calculé est arrondi au pour cent entier : un taux comme 18,6 % est donc traité comme 19 %.
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 
@@ -33,8 +37,8 @@ elif tax == 0:
 
 # Règle 3 : Calculer le taux de taxe à partir des montants
 elif net > 0:
-    tax_rate = round((tax / net) * 100, 0)
-    if tax_rate == 19:
+    tax_rate = round((tax / net) * 100, 0)   # pour cent entier
+    if tax_rate == 19:   # exemple : taux normal allemand
         set_field_value(document_data, "tax_code", "S1")    # Taux standard
     elif tax_rate == 7:
         set_field_value(document_data, "tax_code", "S2")    # Taux réduit

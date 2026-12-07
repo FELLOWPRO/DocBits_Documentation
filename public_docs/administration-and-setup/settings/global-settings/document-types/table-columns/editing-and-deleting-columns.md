@@ -2,13 +2,13 @@
 
 Les cases contrôlent les valeurs obligatoires, la modification et la visibilité. Use AI se règle séparément dans la liste à trois états expliquée ci-dessous.
 
-Tout, à l'exception du titre, se modifie directement dans la liste ; il n'y a pas de boîte de dialogue de modification.
+Les options et Use AI se modifient directement dans la liste. Le titre se modifie directement ou dans la boîte de dialogue *Update translation key* (voir ci-dessous).
 
-**Où :** Settings → Document Processing → Document Types → Table Columns
+**Où :** Settings → Document Processing → Document Types → carte du type de document → lien **Tables** (administrateurs uniquement)
 
 ## Activer ou désactiver une option
 
-Cochez ou décochez la case dans la ligne. La modification est enregistrée immédiatement (*Successfully saved*).
+Cochez ou décochez la case dans la ligne. La modification est enregistrée immédiatement ; aucun message de confirmation n'apparaît.
 
 | Option | Activée | Désactivée |
 |---|---|---|
@@ -23,7 +23,12 @@ Les options prennent effet sur les documents importés ou redémarrés **après*
 
 ## Renommer le titre
 
-Cliquez sur l'icône de traduction dans la colonne *Actions* (*Update translation key*), saisissez le nouveau libellé et confirmez. L'icône d'information à côté indique quel libellé est actuellement en vigueur et d'où il provient. Seul le libellé change ; le *Column name* technique reste le même, de sorte que les scripts, les mappings d'export et les règles entraînées continuent de fonctionner.
+Il y a deux façons :
+
+* Cliquez sur le titre dans la liste, modifiez le texte dans la fenêtre *Update title* et appuyez sur Entrée.
+* Cliquez sur l'icône de traduction dans la colonne *Actions* pour ouvrir la boîte de dialogue *Update translation key*. Elle affiche le *Column name* (lecture seule), le *Title* et la *Translation Key* (lecture seule, avec un bouton **Auto-Generate**), ainsi que les boutons **Back** et **Update**. Un message de confirmation apparaît après **Update**.
+
+L'icône d'information à côté indique quel libellé est actuellement en vigueur et d'où il provient. Seul le libellé change ; le *Column name* technique reste le même, de sorte que les scripts, les mappings d'export et les règles entraînées continuent de fonctionner.
 
 ## Modifier le type ou la table
 
@@ -31,10 +36,10 @@ Impossible. Masquez la colonne (ou supprimez-la s'il s'agit de la vôtre) et ajo
 
 ## Supprimer une colonne
 
-L'action de suppression n'est proposée que pour les colonnes créées par votre organisation. Les colonnes par défaut ne peuvent pas être supprimées, masquez-les.
+L'action de suppression n'est proposée que pour les colonnes créées par votre organisation. Les colonnes par défaut ne peuvent pas être supprimées ; masquez-les plutôt.
 
 1. Ouvrez le menu à trois points dans la colonne *Actions* et choisissez **Delete**. L'entrée est absente pour les colonnes par défaut.
-2. Confirmez.
+2. La colonne est supprimée immédiatement. Il n'y a pas de boîte de dialogue de confirmation : vérifiez donc la ligne avant de cliquer.
 
 Ce qui se passe :
 
@@ -45,7 +50,7 @@ Ce qui se passe :
 
 ## Annuler une suppression
 
-Une colonne supprimée ne peut pas être restaurée depuis la liste. Ajoutez-la à nouveau avec le même titre : le nom technique est dérivé du titre, donc une colonne créée avec le même titre reçoit le même *Column name* et les mappings existants correspondent de nouveau.
+Une colonne supprimée ne peut pas être restaurée depuis la liste. Vous pouvez l'ajouter à nouveau avec le même titre : le nom technique est dérivé du titre, la nouvelle colonne reçoit donc le même *Column name*. Vérifiez ensuite que les mappings et les scripts fonctionnent comme prévu.
 
 ## Use AI : Par défaut, Oui ou Non
 
@@ -61,4 +66,4 @@ Revenir à **Default** supprime le choix explicite. Une nouvelle colonne personn
 
 **Required**, **Read Only** et **Hidden** concernent les contrôles de complétude, la modification et la visibilité ; ils ne remplacent pas le choix IA. **No** ne supprime ni la colonne ni ses valeurs et n'empêche pas des règles, scripts ou autres sources de la renseigner. L'apprentissage fournisseur et les tags IA peuvent étendre la demande effective : résolvez aussi leurs contradictions. Le commutateur ne remplace pas automatiquement un résultat purement issu de règles.
 
-[Structured Output pour les tableaux](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).
+Voir aussi [Structured Output pour les tableaux](../../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md).

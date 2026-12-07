@@ -6,7 +6,7 @@ Les contrôles des lignes (*quantité × prix unitaire = total de la ligne*) et 
 
 ## Masquer plutôt que supprimer
 
-Les colonnes par défaut dont vous n'avez pas besoin sont masquées, non supprimées ; elles ne peuvent de toute façon pas être supprimées. Pour vos propres colonnes, le masquage est également le choix le plus sûr tant que vous ne savez pas si un script ou un mapping d'export fait encore référence à la colonne.
+Les colonnes par défaut dont vous n'avez pas besoin sont masquées, non supprimées ; elles ne peuvent de toute façon pas être supprimées. Pour vos propres colonnes, le masquage est également le choix le plus sûr, car la suppression n'a pas de boîte de dialogue de confirmation. Masquez la colonne tant que vous ne savez pas si un script ou un mapping d'export y fait encore référence.
 
 ## Ne marquer comme obligatoire que ce qui bloque l'export
 

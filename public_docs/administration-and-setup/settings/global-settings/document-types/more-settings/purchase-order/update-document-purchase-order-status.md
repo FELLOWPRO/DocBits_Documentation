@@ -1,14 +1,16 @@
 # Mettre à jour le statut du bon de commande du document
 
-Ce paramètre concerne les types de documents qui utilisent des bons de commande. Il contrôle si un document peut recevoir des mises à jour de statut depuis le bon de commande auquel il est lié. Le commutateur se configure par type de document. Pour afficher un statut de bon de commande dans le tableau de bord, le champ concerné doit également être disponible et visible en tant que colonne.
+**Mettre à jour le statut du bon de commande du document** maintient le statut du bon de commande affiché sur le tableau de bord en phase avec la commande. Lorsque le statut du bon de commande lié change, la valeur **Statut du BC** (**PO Status**) du document change avec lui : les utilisateurs voient ainsi sur le tableau de bord si la commande est encore ouverte, réceptionnée ou clôturée, sans ouvrir le document.
 
-Avant de modifier le paramètre, sélectionnez la bonne organisation et le bon type de document. Un accès administrateur est nécessaire pour modifier les paramètres d'un type de document. Un bon de commande doit être lié à un document avant qu'un changement de statut puisse être vérifié.
+Le commutateur se configure par type de document. Pour afficher le statut du BC sur le tableau de bord, le champ doit également être disponible et visible en tant que colonne.
+
+Un accès administrateur est nécessaire pour modifier les paramètres d'un type de document. Un bon de commande doit être lié au document avant que son statut puisse être mis à jour.
 
 ## Activer le paramètre
 
 1. Ouvrez **Paramètres → Traitement des documents → Types de Documents**.
 2. Repérez le type de document utilisé pour les documents liés aux bons de commande, par exemple **Facture**, et sélectionnez l'engrenage sur sa carte pour ouvrir **Plus de paramètres**.
-3. Développez **Appariement et validation des bons de commande**. Trouvez **Mettre à jour le statut du bon de commande du document** et activez-le. L'icône d'aide à proximité explique l'option dans l'application. Modifier ce commutateur ne modifie pas les autres paramètres de bon de commande de la même section.
+3. Développez **Appariement et validation des bons de commande**. Trouvez **Mettre à jour le statut du bon de commande du document** et activez-le. L'icône d'aide à côté du commutateur explique l'option dans l'application.
 
 <figure><img src="../../../../../../.gitbook/assets/dbdc697_document_types_fr.png" alt="Page Types de documents avec la carte Facture et son engrenage Plus de paramètres"><figcaption>Ouvrez les paramètres du type de document que vous utilisez.</figcaption></figure>
 
@@ -26,7 +28,7 @@ La boîte de dialogue des colonnes contient **Colonnes cachées** et **Colonnes 
 
 ## Vérifier la consultation des données de base du bon de commande
 
-Dans **Paramètres → Traitement des documents → Types de Documents → Champs → Paramètres des données maîtres**, développez **Consultation des données de base**, puis **Order Header Lookup**. Vérifiez que le mappage du champ de bon de commande requis existe et que la consultation concernée a **Déclenchement Automatique** lorsque la consultation automatique est nécessaire. La capture ci-dessous montre la liste de configuration ; les croix rouges signifient que le déclenchement automatique est désactivé pour ces lignes d'exemple. Elle ne démontre pas un statut de bon de commande mis à jour.
+Dans **Paramètres → Traitement des documents → Types de Documents → Champs → Paramètres des données maîtres**, développez **Consultation des données de base**, puis **Purchase Order Header**. Vérifiez que le mappage du champ de bon de commande requis existe et que la consultation concernée a **Déclenchement Automatique** lorsque la consultation automatique est nécessaire. La capture ci-dessous montre la liste de configuration . Une croix rouge signifie que **Déclenchement Automatique** est désactivé pour cette ligne.
 
 <figure><img src="../../../../../../.gitbook/assets/dbdc697_lookup_po_header_fr.png" alt="Configuration Order Header Lookup montrant Recherche Possible et Déclenchement Automatique pour chaque champ"><figcaption>Vérifiez les lignes réelles de la consultation pour le type de document.</figcaption></figure>
 
@@ -34,4 +36,4 @@ Pour configurer une consultation, consultez [Configuration de données floues av
 
 ## Vérifier avec un document connu
 
-Utilisez un document déjà lié à un bon de commande de test. Modifiez le statut de ce bon de commande selon votre processus habituel, actualisez le tableau de bord, puis vérifiez le document et le champ de statut visible. Si le statut ne se met pas à jour, vérifiez le lien du document avec le bon de commande, la configuration de consultation, et si le champ concerné a bien été ajouté au tableau de bord. Ne déduisez pas une mise à jour réussie du seul commutateur.
+Utilisez un document lié à un bon de commande de test. Modifiez le statut de ce bon de commande selon votre processus habituel, actualisez le tableau de bord, puis vérifiez la colonne **Statut du BC** du document. Si le statut ne se met pas à jour, vérifiez le lien du document avec le bon de commande, la configuration de consultation, et si le champ a bien été ajouté au tableau de bord.

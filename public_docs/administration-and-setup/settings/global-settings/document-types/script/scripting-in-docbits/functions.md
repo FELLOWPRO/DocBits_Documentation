@@ -22,7 +22,7 @@ Built-ins Python, opérations sur les chaînes, mathématiques, regex, date/heur
 
 ### [Fonctions de Recherche Fulltext et Vectorielle](fulltext-search-functions.md)
 
-Rechercher dans les archives de documents, trouver des documents similaires et interroger les données maîtres ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. **Disponible à partir de la version 11.48.0**, nécessite la licence `OPENSEARCH_ENABLED`.
+Rechercher dans les archives de documents, trouver des documents similaires et interroger les données maîtres ERP — `fulltext_search()`, `vector_search()`, `fulltext_search_erp()`, `fulltext_suggestions()`. Nécessite que la recherche plein texte soit activée pour votre organisation.
 
 ## Référence Rapide
 

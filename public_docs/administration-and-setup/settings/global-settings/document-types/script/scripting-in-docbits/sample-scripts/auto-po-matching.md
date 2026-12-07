@@ -4,9 +4,13 @@
 
 Déclenche automatiquement la correspondance BC (Bon de Commande) lorsqu'un numéro de BC est présent sur la facture. Le microservice po-match-service compare les postes de la facture avec le BC et remplit les résultats de correspondance.
 
+## Avant de l'utiliser
+
+Le script supprime un « PO » initial du numéro de bon de commande, quelle que soit la suite. Si vos vrais numéros de commande commencent par les lettres PO (par exemple « POLE-5 »), supprimez le bloc de nettoyage, sinon le rapprochement cherchera un mauvais numéro. Les numéros de BC déjà vérifiés sont mémorisés sur le document et ne sont pas rapprochés une seconde fois.
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 

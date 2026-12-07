@@ -1,18 +1,39 @@
 # Vérification automatique des mises à jour de CA
 
-#### Où le trouver
+Les commandes d'achat évoluent dans votre ERP après leur chargement dans DocBits : des lignes sont ajoutées, des quantités ou des prix sont ajustés, ou d'autres factures consomment une partie de la commande. **Vérification automatique des mises à jour de CA** (**Auto check for PO updates**) garantit que les personnes qui rapprochent une facture travaillent avec les données actuelles de la commande d'achat et non avec une copie obsolète.
 
-Allez à **Paramètres** → **Paramètres généraux** → **Types de documents** → **Plus de paramètres** → **Section de commande d'achat** → **Vérification automatique des mises à jour de CA** Activez le bouton pour activer ce paramètre.
+## Où le trouver
 
-<figure><img src="../../../../../../.gitbook/assets/docbits_approval.png" alt="DocBits Approbation"><figcaption></figcaption></figure>
+**Paramètres → Traitement des documents → Types de documents**, sélectionnez l'icône d'engrenage (**Plus de paramètres**) sur la carte du type de document, ouvrez la section **Bon de commande** et activez **Vérification automatique des mises à jour de CA**.
 
-#### Comment ça fonctionne
+<div align="center" data-full-width="false"><figure><img src="../../../../../../.gitbook/assets/image (411).png" alt="Interrupteur Vérification automatique des mises à jour de CA activé, avec une flèche qui le désigne"><figcaption><p>L'interrupteur <strong>Vérification automatique des mises à jour de CA</strong> dans la section Bon de commande.</p></figcaption></figure></div>
 
-Lorsqu'il est activé, le système fournit un **indicateur visuel** dans l'écran **Appariement de commande d'achat** chaque fois qu'une commande d'achat a été mise à jour. Cette icône indique que la commande d'achat doit être actualisée pour s'assurer que les utilisateurs travaillent avec les informations les plus **récentes** avant de prendre des décisions.
+## Ce qui se passe lorsqu'il est activé
 
-<div align="left"><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FT2n2w4uDCJvv7CJ5zrdk%2Fuploads%2FF8XWBZv8qYmgX4AlJCTw%2Fimage.png?alt=media&#x26;token=c298b346-b1bc-4513-8bb7-520384fe0b1b" alt=""></div>
+À chaque ouverture de l'écran **Appariement de commande d'achat** pour un document, DocBits compare les données de commande d'achat enregistrées sur le document avec les données actuelles de la commande. Une commande d'achat est considérée comme **mise à jour** lorsque :
 
-Pour actualiser la commande d'achat, cliquez sur l'**icône de rafraîchissement** à côté du numéro de commande d'achat (voir image ci-dessous).
+* le nombre de lignes diffère, ou
+* une ligne a été modifiée depuis son chargement, ou son prix unitaire calculé est différent.
 
-<div align="left"><figure><img src="../../../../../../.gitbook/assets/docbits_settings_workflow_2.png" alt="DocBits Paramètres Workflow 2"><figcaption></figcaption></figure></div>
+La quantité consommée des lignes (la part de chaque ligne déjà rapprochée par d'autres documents) est actualisée en silence et ne compte pas comme une mise à jour.
 
+Pour une commande d'achat mise à jour, une **icône d'information** apparaît à côté de l'icône d'actualisation, près du numéro de commande d'achat. L'icône indique à l'utilisateur que la commande d'achat doit être actualisée avant de prendre des décisions.
+
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (414).png" alt="Numéro de commande d'achat avec une flèche qui désigne l'icône d'information à côté de l'icône d'actualisation"><figcaption><p>L'icône d'information à côté de l'icône d'actualisation signale une commande d'achat mise à jour.</p></figcaption></figure></div>
+
+Pour charger les données actuelles, cliquez sur l'**icône d'actualisation** à côté du numéro de commande d'achat.
+
+<div align="left"><figure><img src="../../../../../../.gitbook/assets/image (415).png" alt="Numéro de commande d'achat avec une flèche qui désigne l'icône d'actualisation"><figcaption><p>Cliquez sur l'icône d'actualisation pour charger les données actuelles de la commande d'achat.</p></figcaption></figure></div>
+
+## Actualiser automatiquement
+
+Lorsque **Vérification automatique des mises à jour de CA** est activée, un second interrupteur, **Mise à jour automatique des données de CA** (**Auto update PO data**), apparaît en dessous. Avec cet interrupteur activé, DocBits actualise lui-même les commandes d'achat mises à jour et relance l'appariement automatique de la commande d'achat, de sorte que les utilisateurs n'ont pas à cliquer sur l'icône d'actualisation. Tant qu'une commande d'achat attend son actualisation, l'exportation automatique du document est suspendue.
+
+## Quand l'utiliser
+
+* Activez-la si les commandes d'achat de votre ERP changent souvent entre la réception de la facture et le rapprochement.
+* Laissez-la désactivée si les commandes d'achat sont stables. La vérification ajoute une recherche des données actuelles de la commande d'achat à chaque ouverture de l'écran de rapprochement.
+
+{% hint style="warning" %}
+Une actualisation remplace les données de commande d'achat du document par les données actuelles de l'ERP. Vérifiez le résultat du rapprochement après une actualisation, en particulier lorsque **Mise à jour automatique des données de CA** est activée.
+{% endhint %}

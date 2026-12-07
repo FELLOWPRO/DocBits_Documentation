@@ -1,140 +1,189 @@
-# Règles de transformation : aperçu pratique complet
+# Règles de transformation : exemples pratiques
 
-> Limite connue de l’aperçu (vérifiée le 29 octobre 2026, version 11.15.2) : lors de l’ajout du préfixe `INV-`, l’aperçu transforme à tort `INV-4711` en `INV-INV-4711`. Le test indépendant du serveur conserve `INV-4711`. Vérifiez aussi les exécutions répétées par un test serveur ; un aperçu correct ne prouve pas à lui seul l’exécution complète lors de l’enregistrement.
+Cette page complète [Règles de transformation](README.md). L'aperçu explique ce que sont les règles, comment les créer et quand elles s'exécutent. Vous trouvez ici, étape par étape, ce que chaque transformation fait à une valeur concrète, quels contre-exemples tester et où un résultat peut surprendre. Neuf courtes vidéos parcourent les mêmes sujets dans l'éditeur.
 
-Date de vérification : 28 octobre 2026. Les exemples ont été vérifiés avec des valeurs de formation synthétiques sur Dev NOVA. Un aperçu ne constitue pas une preuve de modification de document enregistrée, de rapprochement de commande ou d'export ERP.
+**Un aperçu n'est qu'un premier contrôle.** Il ne prouve ni qu'un document a été correctement enregistré, ni qu'une commande d'achat a été rapprochée, ni qu'un ERP a reçu une exportation. Testez toujours aussi le résultat enregistré, avec une valeur correspondante, une valeur non correspondante, une valeur vide et une valeur déjà traitée.
 
+## Tester une règle en toute sécurité
 
-## Libellés visibles dans l’éditeur
+1. Définissez le résultat dont vous avez besoin, le champ cible et le format attendu par votre système cible.
+2. Construisez la règle dans l'aperçu en direct et vérifiez chaque valeur intermédiaire.
+3. Enregistrez la règle, rouvrez-la et vérifiez la source, la cible, les conditions et les étapes.
+4. Testez sur une copie d'un document ou sur un type de document qui n'est pas utilisé en production. Enregistrez le document, rechargez-le et comparez la valeur enregistrée avec la valeur affichée. Pour les tableaux, vérifiez aussi le nombre de lignes et les colonnes.
+5. Enregistrez à nouveau. Les valeurs ne doivent pas continuer à changer et les lignes ne doivent pas se multiplier.
+6. Si le processus en dépend, vérifiez séparément le rapprochement de la commande d'achat et la réception par l'ERP. Un journal de transformation ne prouve ni l'un ni l'autre.
 
-Certains libellés de l’interface actuelle sont traduits de manière imprécise. Le tableau reprend le texte réellement affiché pour retrouver la bonne étape ; les explications fonctionnelles utilisent les termes techniques. Les captures montrent l’interface sans modification.
+**Run only once per document** ne compte une règle comme appliquée qu'après son exécution effective ; un passage où la condition ne correspond pas ne la consomme pas. Testez à la fois la source et le pipeline, car l'exécution unique ne protège ni contre une mauvaise source ni contre une mauvaise étape.
 
-| Opération | Libellé affiché |
-| --- | --- |
-| case | Changer la casse |
-| trim | Supprimer les espaces |
-| pad | Tampon |
-| truncate | Tronquer |
-| affix | Affixe |
-| sanitize | Nettoyer |
-| substring | Prenez une tranche |
-| regex_extract | Extrait |
-| regex_replace | Rechercher et remplacer |
-| value_map | Valeurs de la carte |
-| date_format | Date de reformatage |
-| number_format | numéro de format |
-| fix_value | valeur fixe |
-| clear | Supprimer |
-| clear_rows | Effacer toutes les lignes |
-| add_row | Ajouter une ligne |
+<figure><img src="../../../../../.gitbook/assets/transformation-document-persisted-fr-20261028.png" alt="Un document après enregistrement : la valeur d'origine est conservée dans le champ source et la valeur transformée INV-4711 est enregistrée dans le champ de sortie"><figcaption><p>Après enregistrement et rechargement, le champ source conserve la valeur d'origine et le champ de sortie contient la valeur transformée.</p></figcaption></figure>
 
+## Exemples et contre-exemples par étape
 
-## Quatre domaines d'application
+Les entrées et résultats ci-dessous ont été vérifiés avec le test côté serveur de l'éditeur de règles. Un tel test ne modifie pas les documents enregistrés.
 
-| Domaine | Entrée et cible | Tâche typique |
-| --- | --- | --- |
-| Champ d'en-tête | Un champ par document ; la source peut être un autre champ d'en-tête | Nettoyer le numéro de facture, reprendre le numéro de commande |
-| Colonne de tableau | La colonne choisie pour chaque ligne du tableau sélectionné | Uniformiser les numéros d'article ou les codes d'unité |
-| Lignes de tableau | Tableau entier | Supprimer des lignes ou ajouter des positions définies |
-| Routage | Attribut de document `sub_org_id` | Attribuer une sous-organisation existante |
+### Change case, Trim et Sanitise
 
-Les domaines s'exécutent dans l'ordre **Champ d'en-tête → Routage → Lignes de tableau → Colonne de tableau**. Au sein d'un domaine, la priorité et la clé de règle déterminent l'ordre. Les étapes d'une règle s'exécutent de haut en bas. Une règle ultérieure peut donc lire des valeurs déjà modifiées. L'ordre des domaines n'est pas inversé par la priorité d'une seule règle.
-
-## Toutes les étapes de l'éditeur
-
-L'éditeur vérifié propose 14 étapes de valeur pour l'en-tête/la colonne, deux étapes pour les tableaux entiers et une attribution fixe dans le routage. `fix_value` et l'attribution de routage fixe utilisent côté serveur toutes deux `set_value`. De plus, l'interface connaît `default` ; cette étape n'est pas proposée dans le menu d'étapes normales vérifié.
-
-| Étape | Variantes et paramètres | Exemple | Limite et contre-épreuve |
+| Étape | Entrée | Résultat | À surveiller |
 | --- | --- | --- | --- |
-| Modifier la casse (`case`) | upper, lower, title, capitalize | `inv-4711` → `INV-4711` | Title : `acme gmbh` → `Acme Gmbh` ; capitalize : `aCME GMBH` → `Acme gmbh`. Les noms propres/abréviations peuvent changer de manière indésirable sur le plan métier. Pour `capitalize`, l'aperçu navigateur vérifié laisse le reste inchangé, tandis que le serveur le met en minuscules ; vérifier la valeur serveur séparément. |
-| Trimmer (`trim`) | les deux / gauche / droite ; caractères vides = espaces | `  4711  ` → `4711` | `47 11` est conservé. Caractères à gauche `0` : `004711` → `4711`, mais `000` → vide. Les caractères constituent un ensemble, pas un texte de préfixe complet. |
-| Remplir (`pad`) | longueur minimale, un caractère de remplissage, gauche/droite | Longueur 10, gauche `0` : `4711` → `0000004711` | Déjà 11 caractères restent 11 caractères. Droite `_`, longueur 6 : `ABC` → `ABC___`. |
-| Tronquer (`truncate`) | longueur maximale | Longueur 10 : `ABCDEFGHIJKL` → `ABCDEFGHIJ` | `ABC` reste `ABC`. La troncature perd des informations et peut faire fusionner des numéros. |
-| Affixe (`affix`) | ajouter/supprimer préfixe/suffixe | `INV-` + `4711` → `INV-4711` | Un affixe exact existant n'est pas ajouté en double. La suppression n'agit que sur le bord approprié et respecte la casse. |
-| Nettoyer les caractères (`sanitize`) | conserver alphanumérique / lettres / chiffres / alphanumérique + espaces ; alternativement supprimer une classe de caractères | `DE 123.456.789` → `DE123456789` | Les signes peuvent être porteurs de sens. Lors de la suppression, l'entrée est une classe de caractères d'expression régulière ; protéger correctement le tiret, par exemple `.\-/`. |
-| Sous-chaîne (`substring`) | début + longueur **ou** début + fin ; indices négatifs possibles | Début 3, fin 7 : `DE-4711-X` → `4711` | Le début compte à partir de 0, la fin est exclusive. Début −4 : quatre derniers caractères. Une source originale séparée est requise. |
-| Extraire (`regex_extract`) | expression régulière, groupe de capture | `PO[- ]?(\d+)`, groupe 1 : `Order PO-45001234` → `45001234` | Premier résultat ; groupe 0 = résultat complet. Sans résultat : vide. Une source séparée est requise. |
-| Rechercher et remplacer (`regex_replace`) | motif, remplacement, nombre | `\s+` → espace : `ACME    GmbH` → `ACME GmbH` | Nombre 0 = tous, 1 = premier résultat. Une source séparée est requise. Vérifier séparément l'expression régulière navigateur/serveur pour les motifs complexes. |
-| Mapper les valeurs (`value_map`) | paires complètes de→vers ; ignorer la casse ; remplacement sans résultat | `stk` → `PCE` avec `STK→PCE` et casse ignorée | Un remplacement vide signifie **conserver l'entrée**. `BOX` reste `BOX` ; un remplacement fixe `C62` écraserait `BOX`. Le trimmage n'est pas automatique. |
-| Formater la date (`date_format`) | modèle de sortie, par exemple `%d.%m.%Y`, `%m/%d/%Y`, `%Y-%m-%d`, `%d %b %Y` | `2026-10-28` → `28.10.2026` dans la cible texte | Pour les champs d'en-tête DATE, la valeur enregistrée peut rester ISO et seule l'affichage change. Un texte illisible reste inchangé ; le test serveur indique la raison. |
-| Formater le nombre (`number_format`) | de_DE / en_US / en_GB / fr_FR ; décimales min./max. | `1234.5` → `1234,50` ou `1234.50` dans le résultat serveur vérifié | Pas de séparateur de milliers dans le résultat serveur vérifié. Pas de conversion de devise ou de quantité. Vérifier séparément l'arrondi et le retraitement. |
-| Valeur fixe (`fix_value` dans l'éditeur, `set_value` dans l'API) | une valeur fixe | `USD` → `EUR` | Écrase également les valeurs existantes. À ne pas confondre avec une valeur par défaut. |
-| Vider (`clear`) | aucun paramètre | `Altwert` → `""` | Vide la valeur ; ne supprime ni la définition de champ ni le document. |
-| Supprimer toutes les lignes (`clear_rows`) | lignes de tableau uniquement | 2 positions → 0 | Peut invalider les références de lignes et le rapprochement de commande existant. |
-| Ajouter une ligne (`add_row`) | début/fin ; par colonne valeur fixe ou source d'en-tête | Quantité `1`, montant net à partir de `header.total_net_amount` | Sans suppression préalable, uniquement avec une exécution unique appropriée. Pas d'agrégation automatique des positions existantes. |
-| Sous-organisation fixe (`set_value`, routage) | cible existante parmi le choix des sous-organisations | Fournisseur A → Sous-organisation Nord | Pas d'attribut de statut/utilisateur/droit arbitraire. Alternativement attribution via `value_map` et source. |
+| Change case : UPPERCASE | `inv-4711` | `INV-4711` | Une entrée déjà en majuscules reste inchangée. |
+| Change case : lowercase | `INFO@BEISPIEL.DE` | `info@beispiel.de` | |
+| Change case : Title Case | `acme gmbh` | `Acme Gmbh` | Les abréviations et les noms propres changent plus que prévu. |
+| Change case : Capitalise first | `aCME GMBH` | `Acme gmbh` | Les autres lettres passent en minuscules. |
+| Trim, des deux côtés | `··4711··` | `4711` | Les espaces à l'intérieur d'une valeur restent : `47 11` reste `47 11`. |
+| Trim, à gauche, caractère `0` | `004711` | `4711` | Les caractères forment un ensemble, pas un préfixe : `000` devient vide. |
+| Sanitise : garder lettres et chiffres | `DE 123.456.789` | `DE123456789` | La ponctuation peut porter un sens ; ne la supprimez que si le système cible l'attend. |
+| Sanitise : garder les lettres | `DE-123` | `DE` | |
+| Sanitise : garder les chiffres | `DE-123` | `123` | |
+| Sanitise : garder lettres, chiffres et espaces | `ACME GmbH!` | `ACME GmbH` | |
+| Sanitise : supprimer les caractères indiqués | `ab-12/3.` | `ab123` | L'entrée est une classe de caractères ; placez un tiret à la fin de la classe pour qu'il reste littéral, par exemple `.-`. |
 
-### Valeur par défaut via l'interface
+`·` représente un espace. Saisissez de vrais espaces dans DocBits.
 
-`default` complète sa valeur uniquement en cas d'entrée manquante/vide. Avec la valeur par défaut `1`, `null` et `""` donnent la valeur `1` ; `0` reste `0`, `100` reste `100`. C'est vérifié côté serveur. L'éditeur normal n'a pas d'étape propre à cet effet dans l'état vérifié. Le cas simple correspondant sur le plan métier peut souvent être représenté par **Cible est vide → Valeur fixe**. C'est une condition de règle avec attribution, pas un élément de menu masqué.
+Vidéo : nettoyer le texte
 
-## Neuf séquences pratiques détaillées
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-02-text-cleaning-preview-admin/v1/fr.mp4" %}
+Case, Trim et Sanitise avec des exemples et des contre-exemples.
+{% endembed %}
 
-- 01 · Fondamentaux, domaines d'application et tests sûrs
-- 02 · Nettoyage de texte : casse, trimmage et caractères
-- 03 · Façonnage de numéros : remplissage, troncature, préfixe et suffixe
-- 04 · Sous-chaînes et motifs : découpage, extraction, remplacement
-- 05 · Mappages de valeurs et règles par ligne de tableau
-- 06 · Formater correctement les dates et les nombres
-- 07 · Reprise de champs, valeurs fixes, vidage et valeurs par défaut
-- 08 · Reconstruction des lignes de tableau
-- 09 · Routage, ordre, données de base et répétitions
+### Pad, Truncate, Prefix et Suffix
 
-| Séquence | Contenu | Point de vérification concret |
-| --- | --- | --- |
-| 01 Fondamentaux | Cible, source, quatre domaines, pipeline, conditions, aperçu, enregistrement | Cas approprié, cas contraire, règle enregistrée rouverte |
-| 02 Nettoyage de texte | Les quatre casses, trimmage, tous les modes de nettoyage | Espaces internes, suite de zéros pure, caractères porteurs de sens |
-| 03 Nombres | Remplissage, troncature, les quatre variantes d'affixe | Numéro trop long, préfixe déjà présent, préfixes doubles |
-| 04 Motifs | Sous-chaîne, indices négatifs, extraction/groupes, remplacement/nombre | Source séparée, aucun résultat, plusieurs résultats |
-| 05 Mappage | Paires, casse, remplacement, application par ligne | `STK→PCE`, `BOX` inconnu, réapplication sur `PCE` |
-| 06 Formats | Date, DATE vs. texte, date illisible, formats de nombres | Valeur serveur réelle plutôt qu'affichage navigateur supposé |
-| 07 Reprise de champ | Autre source, cible vide, valeur fixe, vidage, valeur par défaut API | Protéger le numéro de commande correct existant ; zéro reste zéro |
-| 08 Tableaux | Suppression, ajout, valeurs de colonnes statiques et dynamiques | Ordre, répétition, nombre de lignes et références de commande |
-| 09 Interaction | Routage, phases, recherche, exécution unique, journaux | Source d'en-tête nettoyée, condition sautée, deuxième enregistrement |
+| Étape | Entrée | Résultat | À surveiller |
+| --- | --- | --- | --- |
+| Pad : longueur 10, `0`, à gauche | `4711` | `0000004711` | |
+| Pad : longueur 10, `0`, à gauche | `12345678901` | `12345678901` | Le remplissage ne raccourcit jamais une valeur. |
+| Pad : longueur 6, `_`, à droite | `ABC` | `ABC___` | |
+| Truncate : 10 | `ABCDEFGHIJKL` | `ABCDEFGHIJ` | La partie supprimée est perdue ; des références différentes peuvent devenir identiques. |
+| Affix : ajouter le préfixe `INV-` | `4711` | `INV-4711` | |
+| Affix : ajouter le préfixe `INV-` | `INV-4711` | `INV-4711` | Un préfixe exact déjà présent n'est pas ajouté deux fois. |
+| Affix : ajouter le suffixe `-DE` | `4711` | `4711-DE` | |
+| Affix : supprimer le préfixe `Art.-Nr. ` | `Art.-Nr. 4711` | `4711` | La correspondance est sensible à la casse : `ART.-NR. 4711` reste inchangé. |
+| Affix : supprimer le préfixe `Art.-Nr. ` | `Art.-Nr. Art.-Nr. 4711` | `Art.-Nr. 4711` | Une occurrence est supprimée par exécution ; des enregistrements répétés peuvent donc continuer à raccourcir une valeur. Testez une seconde exécution. |
+| Affix : supprimer le suffixe ` EUR` | `123 EUR` | `123` | N'agit qu'à l'extrémité correspondante : `123 EUR netto` reste inchangé. |
 
-## Conditions et sources
+Vidéo : Pad, Truncate, Prefix et Suffix
 
-Avec « Toujours », la règle s'applique sans restriction métier pour le type de document. « Seulement si… » la limite par des conditions. Les valeurs d'en-tête sont disponibles dans le contexte `header.*`, les caractéristiques de document dans `doc.*` ; `row.*` n'est disponible que dans le contexte de ligne d'une règle de colonne. Les groupes imbriqués Et/Ou permettent des critères combinés. Pour les opérateurs individuels, s'applique la documentation séparée des conditions de règle.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-03-numbers-and-affixes-preview-admin/v1/fr.mp4" %}
+Pad, Truncate, Prefix et Suffix avec des exemples et des contre-exemples.
+{% endembed %}
 
-**Exemple de reprise de champ :** Cible `purchase_order`, source `header.invoice_id`, condition `header.purchase_order` est vide, étapes Trimmer → Mise en majuscules. `  po-4711  ` donne `PO-4711`. Un numéro de commande déjà correctement renseigné doit rester inchangé. Ne pas vider la fausse source : copier avec traitement ne déplace pas la source.
+### Take a slice, Extract et Find & replace
 
-**Exemple de numéro d'article :** Tableau `INVOICE_TABLE`, colonne `ITEM_NUMBER`, supprimer le préfixe `Art.-Nr. ` → conserver alphanumérique → Mise en majuscules. `Art.-Nr. ab-12/3` donne `AB123`. Uniquement approprié si le système cible attend exactement cette forme.
+Ces trois étapes doivent lire depuis **un autre champ** que celui dans lequel elles écrivent. L'éditeur exige une source séparée, et **Run only once per document** ne lève pas cette exigence.
 
-**Exemple de ligne totale :** Pour un fournisseur clairement délimité, d'abord `clear_rows`, puis `add_row` ; `POSITION=001`, `QUANTITY=1`, `NET_AMOUNT` à partir du montant net de l'en-tête. La question de savoir si un rapprochement de commande sur le total est métier correct est décidée par la configuration PO supplémentaire et un test de rapprochement séparé.
+| Étape | Entrée | Résultat | À surveiller |
+| --- | --- | --- | --- |
+| Take a slice : début 0, longueur 4 | `2026-10-28` | `2026` | Le comptage commence à 0 ; une valeur plus courte que la tranche reste telle quelle. |
+| Take a slice : début 3, fin 7 | `DE-4711-X` | `4711` | La position de fin est exclue. |
+| Take a slice : début -4 | `INV-4711` | `4711` | Les positions négatives comptent à partir de la fin. |
+| Extract : motif `PO[- ]?(\d+)`, groupe 1 | `Order PO-45001234` | `45001234` | Le groupe 0 renvoie la correspondance entière. |
+| Extract : même motif | `Invoice 4711` | vide | Aucune correspondance produit une valeur vide ; seule la première correspondance est utilisée. |
+| Find & replace : `\s+` par un espace | `ACME····GmbH` | `ACME·GmbH` | Sans correspondance, l'entrée reste inchangée. |
+| Find & replace : `-` par `/`, nombre 1 | `AB-CD-EF` | `AB/CD-EF` | Un nombre de 0 remplace chaque correspondance. |
 
-## Répétition et exécution unique
+Vidéo : sous-chaînes et motifs
 
-Les règles peuvent s'exécuter à nouveau dans plusieurs passages de traitement et lors de l'enregistrement. Vérifiez toujours **l'ensemble du pipeline**, pas seulement la stabilité d'une seule étape.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-04-substrings-and-patterns-preview-admin/v1/fr.mp4" %}
+Couper, extraire et remplacer avec des exemples et des contre-exemples.
+{% endembed %}
 
-* `substring`, `regex_extract` et `regex_replace` ne peuvent pas lire leur propre valeur cible dans le contrat serveur vérifié. Une source séparée est requise ; `run_once` ne lève pas cette prescription.
-* L'ajout d'un affixe exact déjà présent est stable. La suppression d'un préfixe présent plusieurs fois peut, en revanche, continuer à supprimer à chaque passage.
-* `A→B` et `B→C` dans le même mappage de valeurs peuvent, en deux passages, transformer `A` en `C`. Testez les sorties à nouveau comme entrées.
-* `clear_rows → add_row` reconstruit un tableau de manière limitée. `add_row` sans suppression préalable nécessite une exécution unique appropriée, sinon le tableau croît à chaque enregistrement.
-* « Une seule fois par document » marque une règle effectivement appliquée. Les conditions non remplies ne consomment pas l'application. Sans preuve de document/application lisible de manière fiable, l'exécution d'une règle à exécution unique est différée.
+### Map values (par ligne de tableau)
 
-## Après la recherche de données de base et avant le rapprochement de commande
+| Cas | Entrée | Résultat | À surveiller |
+| --- | --- | --- | --- |
+| `STK → PCE`, sans tenir compte de la casse | `stk` | `PCE` | |
+| `STK → PCE` | `PCE` | `PCE` | Une valeur déjà normalisée reste inchangée. |
+| `STK → PCE`, sans valeur de repli | `BOX` | `BOX` | Avec une valeur « sans correspondance » vide, l'entrée est conservée. |
+| `STK → PCE`, valeur de repli `C62` | `BOX` | `C62` | Une valeur de repli écrase toute valeur sans paire. |
+| Supprimer le préfixe, garder l'alphanumérique, UPPERCASE | `Art.-Nr. ab-12/3` | `AB123` | À n'utiliser que si vos commandes d'achat emploient exactement cette forme. |
 
-« Exécuter également après la recherche de données de base » ajoute une phase après le remplissage par recherche et avant le rapprochement de commande. Seules les règles ainsi marquées s'exécutent dans cette phase supplémentaire. Les autres passages restent en place. Combiné avec l'exécution unique, la règle attend lors du premier passage d'extraction la phase ultérieure ; si la phase de recherche n'a pas lieu, un passage régulier ultérieur est envisageable. L'affichage des phases de l'éditeur actuel montre ces différences.
+Les espaces ne sont pas supprimés automatiquement ; ajoutez d'abord **Trim** si nécessaire. Des paires comme `A → B` et `B → C` peuvent transformer `A` en `C` en deux exécutions. Testez à nouveau chaque code de sortie comme entrée.
 
-## Un test de réception fiable
+Vidéo : mappages de valeurs
 
-1. Définir l'objectif métier, le format du système cible et le domaine d'application.
-2. Préparer une valeur brute appropriée, un cas contraire, une valeur vide et un résultat déjà traité.
-3. Vérifier les conditions et toutes les valeurs intermédiaires dans l'aperçu.
-4. Exécuter le test côté serveur avec le même exemple ; comparer particulièrement les motifs complexes et les formats de nombres/dates.
-5. Enregistrer la règle et la rouvrir. N'utiliser une règle active que dans la portée de test prévue.
-6. Pour un document isolé, enregistrer, recharger et vérifier la valeur et l'affichage ; pour les tableaux, vérifier également le nombre de lignes et les valeurs de colonnes.
-7. Enregistrer une nouvelle fois. Le résultat ne doit pas être modifié ou multiplié de manière involontaire.
-8. Si métier nécessaire, vérifier également le rapprochement de commande et la réception réelle dans le système cible. Un journal de transformation seul ne prouve pas ces résultats.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-05-value-mapping-preview-admin/v1/fr.mp4" %}
+Mappages de valeurs et règles par ligne de tableau.
+{% endembed %}
 
-## Ce qu'une transformation n'accomplit pas automatiquement
+### Reformat date et Format number
 
-Pas de nouvelle reconnaissance OCR, pas de conversion mathématique d'unité ou de devise, pas d'agrégation arbitraire de tableaux et pas d'écriture ERP complète. Le routage est limité à l'attribut de document proposé. La disponibilité et l'affichage exact dépendent de la version déployée, du type de document et de la configuration de l'organisation.
+| Étape | Entrée | Résultat | À surveiller |
+| --- | --- | --- | --- |
+| Reformat date : `%d.%m.%Y` | `2026-10-28` | `28.10.2026` | L'entrée doit être dans la forme enregistrée `YYYY-MM-DD`. |
+| Reformat date : `%d.%m.%Y` | texte sans date | inchangé | Un texte illisible reste inchangé. |
+| Format number : `de_DE`, 2 décimales | `1234.5` | `1234,50` | Pas de séparateur de milliers ; il s'agit d'une mise en forme, pas d'une conversion. |
+| Format number : `en_US`, 2 décimales | `1234.5` | `1234.50` | |
 
-## Document d'exercice cohérent
+Pour un champ de date, la valeur enregistrée peut rester au format ISO pendant que le format affiché change. Vérifiez séparément les valeurs enregistrées et affichées.
+
+Vidéo : dates et nombres
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-06-dates-and-numbers-preview-admin/v1/fr.mp4" %}
+Formater correctement les dates et les nombres.
+{% endembed %}
+
+### Copy from another field, Fix value et Clear
+
+| Étape | Entrée | Résultat | À surveiller |
+| --- | --- | --- | --- |
+| Read from another field, Trim, UPPERCASE | `··po-4711··` | `PO-4711` | La source reste inchangée : c'est une copie avec traitement, pas un déplacement. |
+| Fix value `EUR` | `USD` | `EUR` | Écrase la valeur existante et n'est pas une conversion de devise. Limitez-la avec une condition. |
+| Fix value `EUR` | vide | `EUR` | |
+| Clear | `Altwert` | vide | Vide la valeur ; le champ et le document subsistent. |
+
+Pour ne remplir que des cibles vides, ajoutez la condition **target is empty** et utilisez **Fix value**. Une étape « valeur par défaut » distincte n'existe pas dans le menu des étapes de l'éditeur.
+
+Vidéo : copier des champs, valeurs fixes, Clear
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-07-field-copy-and-defaults-preview-admin/v1/fr.mp4" %}
+Reprendre des champs, valeurs fixes, Clear et valeurs par défaut.
+{% endembed %}
+
+### Reconstruire des lignes de tableau
+
+**Clear all rows** supprime les lignes du tableau sélectionné ; **Add a row** ajoute une ligne avant la première ou après la dernière ligne, avec une valeur fixe ou un champ d'en-tête pour chaque colonne. Ce n'est pas une sommation automatique des lignes existantes.
+
+* L'ordre compte. **Clear all rows**, puis **Add a row** donne la nouvelle ligne. L'ordre inverse supprime la ligne qui vient d'être ajoutée.
+* Sans **Clear all rows** préalable, chaque enregistrement ajoute une ligne supplémentaire.
+* La reconstruction des lignes peut modifier l'identité des lignes et supprimer une affectation de commande d'achat existante. Pour une facture rapprochée volontairement sur le total, vous avez en plus besoin d'une [règle de rapprochement des commandes d'achat](../more-settings/purchase-order/purchase-order-matching-rules.md) adaptée.
+* Une règle de colonne s'exécute après les règles de tableau ; elle nettoie donc aussi les lignes nouvellement ajoutées.
+* Vérifiez à nouveau le nombre de lignes, les valeurs des colonnes et le statut de rapprochement après un second enregistrement.
+
+Vidéo : reconstruire des lignes de tableau
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-08-table-rows-preview-admin/v1/fr.mp4" %}
+Reconstruire des lignes de tableau avec Clear all rows et Add a row.
+{% endembed %}
+
+### Routing, ordre, données de base et répétitions
+
+**Routing** écrit la sous-organisation du document, soit comme sélection fixe, soit à partir d'une valeur source. Il n'accorde pas de droits d'utilisateur et ne prend pas de décisions d'approbation. Utilisez uniquement des sous-organisations existantes et testez le cas inverse.
+
+Les périmètres s'exécutent dans l'ordre champ d'en-tête, routing, lignes de tableau, colonne de tableau. Une valeur d'en-tête nettoyée peut donc déjà être lue par une règle de routing. **Also run after master data lookup** ajoute une passe avant le rapprochement des commandes d'achat afin qu'une règle puisse utiliser des valeurs remplies à partir des données de base ; il ne déplace pas les autres passes à cet endroit. Avec **Run only once per document**, la règle attend cette passe pendant la première extraction. Vérifiez dans le journal d'exécution la condition, le résultat et la phase, et rechargez le document pour confirmer l'effet enregistré.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-routing-phases-fr-20261028.png" alt="Les options Run only once per document et Also run after master data lookup dans l'éditeur de règles de transformation"><figcaption><p>Les options d'exécution unique et de passe supplémentaire après le lookup des données de base (aperçu non enregistré).</p></figcaption></figure>
+
+Vidéo : routing et exécution
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-09-routing-and-execution-preview-admin/v1/fr.mp4" %}
+Routing, ordre, données de base et répétitions.
+{% endembed %}
+
+### Principes de base et périmètres
+
+Vidéo : principes de base, périmètres et tests sûrs
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules-01-foundations-preview-admin/v1/fr.mp4" %}
+Choisir un périmètre, configurer la source et la cible et vérifier le résultat.
+{% endembed %}
+
+## Limites
+
+Les règles de transformation n'exécutent pas à nouveau l'OCR, ne convertissent pas mathématiquement les unités ou les devises, n'agrègent pas des lignes de tableau arbitraires et ne terminent pas une comptabilisation dans l'ERP. Le routing se limite à la sous-organisation. Un aperçu, une valeur enregistrée, un rapprochement de commande d'achat et une réception par l'ERP sont des contrôles distincts.
+
+## Document d'exercice
 
 {% file src="../../../../../.gitbook/assets/transformation-training-invoice-fr-20261028.pdf" %}
-Télécharger la facture de formation
+Télécharger la facture d'exercice
 {% endfile %}
 
-Le document fictif contient deux positions, des écritures différentes de l'unité et une référence de commande dans le texte libre. Pour des tests de règles reproductibles, les valeurs de départ sont préparées de manière ciblée ; ceci ne constitue pas une preuve d'extraction OCR automatique sans erreur.
+La facture fictive contient deux lignes, différentes représentations d'unités et une référence de commande d'achat dans un texte libre. Utilisez-la pour essayer les exemples ci-dessus.

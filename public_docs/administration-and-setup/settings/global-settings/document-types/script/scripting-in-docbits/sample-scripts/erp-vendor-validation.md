@@ -1,16 +1,22 @@
 # Validation de Fournisseur ERP
 
 {% hint style="info" %}
-**Disponible à partir de la version 11.48.0** — Nécessite la licence `OPENSEARCH_ENABLED`.
+**Prérequis :** la recherche plein texte doit être activée pour votre organisation (préférence `OPENSEARCH_ENABLED`) ; voir [Fonctions de recherche Fulltext et vectorielle](../fulltext-search-functions.md).
 {% endhint %}
+
+Les données de référence ERP (fournisseurs, commandes, clients, articles) doivent être indexées pour votre organisation. Demandez à votre interlocuteur DocBits si cela est configuré.
 
 ## Que fait ce script ?
 
 Vérifie si le fournisseur de la facture existe dans les données de référence ERP indexées dans OpenSearch. Si le fournisseur n'est pas trouvé dans l'ERP, le champ est marqué comme invalide.
 
+{% hint style="warning" %}
+**La recherche par nom est approximative :** une recherche par nom de fournisseur peut aussi renvoyer des fournisseurs similaires ; un nom seulement proche d'un vrai fournisseur peut donc passer pour valide. Lorsque le document comporte un numéro de fournisseur, préférez la variante « Validation avec Numéro de Fournisseur » ci-dessous.
+{% endhint %}
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script Complet
 

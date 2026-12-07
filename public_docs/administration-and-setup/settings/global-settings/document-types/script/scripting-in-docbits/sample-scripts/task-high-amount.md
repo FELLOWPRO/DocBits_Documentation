@@ -4,9 +4,14 @@
 
 Crée une tâche d'approbation lorsque le total de la facture dépasse un seuil (ex. 100 000). La tâche est assignée au groupe "Finance Approval" et déclenche une notification par e-mail pour assurer une révision rapide.
 
+## Avant de l'utiliser
+
+* Un groupe d'utilisateurs nommé « Finance Approval » doit exister (voir `get_group_by_name()`). S'il n'existe pas, la tâche est créée sans destinataire.
+* Le seuil de 100 000 est fixé dans le script et la devise n'est pas contrôlée. Adaptez le nombre, ou comparez aussi le champ de devise, si vous traitez plusieurs devises.
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 

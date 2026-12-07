@@ -44,7 +44,7 @@ Ajoutez ensuite une configuration d'exportation de type **Sommet** pour le type 
 
 Les champs que les utilisateurs voient sur l'écran de vérification sont conçus par type de document.
 
-1. Ouvrez **Paramètres** → **Paramètres globaux** → **Types de documents**, sélectionnez le type de document et cliquez sur **Plus de paramètres**.
+1. Ouvrez **Paramètres** → **Traitement des documents** → **Types de documents**, sélectionnez le type de document et cliquez sur l'icône d'engrenage (**Plus de paramètres**).
 2. Ouvrez la carte **Vérification fiscale Vertex** et cliquez sur **Vérification fiscale du sommet de conception**.
 
 <figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-fr.png" alt="La carte Vérification fiscale Vertex dans les paramètres du type de document"><figcaption><p>La carte Vérification fiscale Vertex.</p></figcaption></figure>

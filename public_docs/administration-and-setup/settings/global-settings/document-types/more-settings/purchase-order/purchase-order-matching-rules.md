@@ -2,7 +2,9 @@
 
 ## Configurer les règles de rapprochement et les tolérances
 
-Le parcours ouvre le type de document facture, vérifie la version publiée des règles et la clone en brouillon inactif. Il explique les types de règles, la priorité au sein de l’étape de rapprochement, les colonnes, la quantité de référence, les modes et le calcul des tolérances. Seul le brouillon du tutoriel est enregistré ; la version active et les tolérances globales restent inchangées. Le calcul à cinq pour cent est une illustration, pas une modification de la tolérance active.
+Les règles de rapprochement des commandes d'achat déterminent comment les lignes de facture sont appariées aux lignes de commande et dans quelle mesure les valeurs peuvent s'écarter avant qu'une ligne soit considérée comme non conforme. Des règles bien ajustées augmentent la part de documents rapprochés automatiquement ; des règles trop souples peuvent apparier de mauvaises lignes. Les modifications se font sur un brouillon et ne prennent effet que lorsque vous activez la nouvelle version : vous pouvez donc les préparer et les relire sans affecter les documents en cours.
+
+La vidéo présente la page des règles et un calcul de tolérance. Le calcul à cinq pour cent qui y figure n'est qu'une illustration.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-matching-rules-admin/v3/fr.mp4" %}
 
@@ -15,7 +17,7 @@ La correspondance des Bons de Commande (BC) est un processus crucial pour garant
 Cette page de configuration est utilisée pour définir et gérer les règles qui déterminent _comment_ les lignes de BC sont appariées au document entrant correspondant (Facture, Confirmation de commande).
 
 {% hint style="info" %}
-**Prérequis :** les règles de correspondance ne sont utilisées que lorsque **Correspondance des commandes côté serveur** est activé pour le type de document (Settings → Document Types → More Settings → Bon de commande). Lorsque ce paramètre est désactivé, DocBits utilise son moteur de correspondance intégré (quantité, prix unitaire, numéro d'article, numéro de bon de commande) et ignore l'ensemble des règles.
+**Prérequis :** les règles de correspondance ne sont utilisées que lorsque **Correspondance des commandes côté serveur** est activé pour le type de document (Settings → Document Processing → Document Types → More Settings → Bon de commande). Lorsque ce paramètre est désactivé, DocBits utilise son moteur de correspondance intégré (quantité, prix unitaire, numéro d'article, numéro de bon de commande) et ignore l'ensemble des règles.
 {% endhint %}
 
 ***
@@ -38,7 +40,7 @@ La page comporte trois boutons en haut :
 * **Règles de sauvegarde** enregistre vos modifications dans le brouillon que vous éditez.
 * **Configurer le versionnage** ouvre l'historique des versions. Voir Versions et brouillons ci-dessous.
 
-Sous les boutons, un avis **Read Only** apparaît lorsque vous consultez une version publiée : *Ceci est une version publiée et ne peut être modifiée. Clonez-la en tant que brouillon pour y apporter des modifications.* Viennent ensuite la carte **Paramètres globaux (Règles de base)** et la **Liste des règles**. Sélectionnez une règle dans la liste pour la configurer dans la zone **Configuration des règles** sous la liste.
+Sous les boutons, un avis **Read Only** apparaît lorsque vous consultez une version publiée : *Ceci est une version publiée et ne peut être modifiée. Clonez-la en tant que brouillon pour y apporter des modifications.* Viennent ensuite la carte **Paramètres globaux (Règles de base)** et la **Liste des règles**. Sélectionnez une règle dans la liste pour la configurer dans la zone **Configuration des règles** sous la liste. Chaque ligne de règle comporte un interrupteur **Actif** et un menu de ligne avec **Dupliquer** et **Supprimer**. Les boutons de fermeture au-dessus des panneaux latéraux (**Masquer les images**, **Masquer les images de comparaison**) masquent les images d'exemple du document à côté de la configuration de la règle, afin que la configuration dispose de toute la largeur.
 
 ***
 
@@ -54,7 +56,7 @@ Ces paramètres établissent le cadre qui s'applique à toutes les règles de co
   * **Dépendance :** Détermine la base pour toutes les règles de correspondance qui incluent la quantité dans leurs critères de comparaison.
 * **Paramètre :** Tolérance standard (Tolérance par défaut)
   * **Objectif :** Définit jusqu'où une valeur numérique sur le document peut s'écarter de la valeur du bon de commande tout en étant considérée comme une correspondance. Cela compense les différences d'arrondi. S'applique à **chaque colonne numérique** avec l'option "Tolérance autorisée" activée — quantité ainsi que prix unitaire.
-  * **Valeur valide :** Un nombre décimal. Qu'il soit interprété comme une **valeur absolue** (0,005 = un écart jusqu'à 0,005 dans la quantité ou le prix comparé) ou comme un **pourcentage** (0,5 = 0,5 % de la valeur comparée) est défini par le **type de tolérance** de l'ensemble de règles (`value` ou `percent` ; les nouveaux ensembles de règles utilisent `value`). Les tolérances par article (voir [Paramètres de tolérance](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) remplacent la tolérance standard pour cet article.
+  * **Valeur valide :** Un nombre décimal. Qu'il soit interprété comme une **valeur absolue** (0,005 = un écart jusqu'à 0,005 dans la quantité ou le prix comparé) ou comme un **pourcentage** (0,5 = 0,5 % de la valeur comparée) est défini par le **type de tolérance** de l'ensemble de règles (valeur absolue ou pourcentage ; les nouveaux ensembles de règles utilisent la valeur absolue). Les tolérances par article (voir [Paramètres de tolérance](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md)) remplacent la tolérance standard pour cet article.
   * **Dépendance :** S'applique aux règles qui utilisent des champs numériques pour la correspondance et ont l'option "Tolérance autorisée" activée.
 * **Paramètre :** Activer la correspondance unique de repli
   * **Objectif :** Lorsque cette option est activée, la dernière ligne de bon de commande non appariée restante est appariée automatiquement, même si le numéro du bordereau de livraison diffère. La correspondance est signalée comme une divergence pour votre vérification.
@@ -86,7 +88,7 @@ Cette zone de configuration détaillée définit la logique spécifique et les c
 
 #### Paramètres de base
 
-* **Type de règle :** Spécifie la cardinalité de la correspondance.
+* **Type de règle :** Indique combien de lignes sont appariées entre elles : un pour un, plusieurs pour un, ou le total entier.
 
 | Type de règle | Ce qu'elle fait | Usage typique |
 | ------------- | --------------- | ------------- |
@@ -128,9 +130,10 @@ C'est la définition centrale de la logique de la règle, spécifiant quels cham
 1. Définition des colonnes à comparer :
    * **Colonnes PO :** Le champ tiré des données du Bon de commande (par ex., numéro de ligne).
    * **Colonnes du tableau extraites :** Le champ correspondant extrait ou analysé du document entrant (Facture/Confirmation de commande) (par ex., `POSITION`).
-2. **Type de comparaison** (colonne « Tolérance extérieure » dans l'interface) **:** Définit la nature de la correspondance requise (par ex., Tt pour comparaison Texte/Chaîne, nécessitant une correspondance exacte caractère par caractère ; # pour comparaison Numérique).
+2. **Type de comparaison** (colonne « Tolérance extérieure » dans l'interface) **:** Définit la nature de la correspondance requise (une comparaison de texte exige une correspondance exacte caractère par caractère ; une comparaison numérique compare des nombres et peut utiliser une tolérance).
 3. **Tolérance autorisée :** Pour les champs numériques (quantité, prix), activer cette option indique au système d'appliquer la Tolérance standard globale définie précédemment. Si cette option n'est _pas_ activée pour un champ numérique, les valeurs doivent correspondre exactement.
-4. **Ignorer pour correspondance manuelle :** Si coché, ce critère est assoupli lors de l'intervention manuelle. Cela est utile pour des champs comme les descriptions ou références internes qui peuvent varier légèrement, permettant à l'utilisateur de passer outre de petites divergences non critiques.
+4. **Autoriser l'écart :** Un interrupteur par ligne de colonne, avec une icône d'information qui l'explique dans le produit. Il assouplit la comparaison pour cette colonne. Il ne peut pas être activé pour les colonnes d'identifiant d'article ni pour les stratégies de correspondance agrégées (**agrégée** et **agrégée dans la tolérance**), car celles-ci définissent quelles lignes vont ensemble.
+5. **Ignorer pour correspondance manuelle :** Si coché, ce critère est assoupli lors de l'intervention manuelle. Cela est utile pour des champs comme les descriptions ou références internes qui peuvent varier légèrement, permettant à l'utilisateur de passer outre de petites divergences non critiques.
 
 **Quelles colonnes peuvent être comparées**
 
@@ -178,7 +181,7 @@ DocBits parcourt cinq phases de haut en bas. Chaque phase comporte jusqu'à troi
 | 4. Single mismatch validation | Applique à nouveau les règles de correspondance simple, en ignorant le prix unitaire. |
 | 5. Fallback logic | Apparie la dernière ligne de bon de commande avec la dernière ligne du tableau lorsqu'il reste exactement une ligne de chaque côté. |
 
-Sous le diagramme, le panneau répertorie les règles de chaque phase par priorité, avec les colonnes que chaque règle compare. Une remarque en haut indique d'où viennent les tolérances : de l'ensemble de règles ou, lorsque `CUSTOM_RANGE_FOR_PO_TOLERANCE` est activé, des [paramètres du type de document](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
+Sous le diagramme, le panneau répertorie les règles de chaque phase par priorité, avec les colonnes que chaque règle compare. Une remarque en haut indique d'où viennent les tolérances : de l'ensemble de règles ou, lorsque l'attribut de type de document `CUSTOM_RANGE_FOR_PO_TOLERANCE` est activé (un réglage d'administrateur qui fait provenir les tolérances de prix unitaire et de quantité du type de document), des [paramètres du type de document](purchase-order-tolerance-settings-additional-purchase-order-tolerance.md).
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-diagram-rules-by-stage-fr.png" alt="La liste des règles par ordre de priorité et par phase, avec les colonnes comparées, la tolérance et les options de la règle"><figcaption><p>Sous le diagramme : les règles de chaque phase avec les colonnes qu'elles comparent, la tolérance et les options Correspondance automatique, Correspondance manuelle et Retomber.</p></figcaption></figure>
 
@@ -242,4 +245,4 @@ Les règles de correspondance sont versionnées. Vous ne pouvez modifier qu'un *
 
 <figure><img src="../../../../../../.gitbook/assets/po-match-rules-version-history-fr.png" alt="L'historique des versions avec les versions brouillon, approuvée et active"><figcaption><p>L'Historique des versions avec toutes les versions de l'ensemble de règles.</p></figcaption></figure>
 
-Chaque version affiche son numéro, la date et l'heure ainsi que son statut, par exemple **Brouillon** ou **Approuvé**. Le menu d'une version propose les actions correspondantes. Pour modifier l'ensemble de règles par défaut, clonez-le d'abord : ouvrez **Configurer le versionnage** et choisissez **Cloner comme brouillon** dans les options de carte de la version. Modifiez le brouillon, cliquez sur **Appliquer** pour chaque règle modifiée, puis sur **Règles de sauvegarde**. Les règles modifiées prennent effet lorsque la version est activée.
+Chaque version affiche son numéro, la date et l'heure ainsi que son statut, par exemple **Brouillon** ou **Approuvé**. Le menu d'une version propose **Approuver**, **Activer** ou **Désactiver**, **Cloner comme brouillon**, **Réinitialiser par défaut** et, lorsque c'est autorisé, **Supprimer**. Pour modifier l'ensemble de règles par défaut, clonez-le d'abord : ouvrez **Configurer le versionnage** et choisissez **Cloner comme brouillon** dans les options de carte de la version. Modifiez le brouillon, cliquez sur **Appliquer** pour chaque règle modifiée, puis sur **Règles de sauvegarde**. Les règles modifiées prennent effet lorsque la version est activée.

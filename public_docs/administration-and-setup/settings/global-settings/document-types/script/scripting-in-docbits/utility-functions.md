@@ -1,8 +1,8 @@
 # Fonctions Utilitaires
 
-Fonctions intégrées pour le traitement de chaînes, les mathématiques, les opérations de dates, les regex et les types de données.
+Utilisez ces fonctions pour nettoyer des valeurs, comparer des noms, extraire des valeurs du texte du document avec une expression régulière et travailler avec des dates. La plupart se comportent comme la fonction Python du même nom ; des connaissances de base en Python sont utiles. Pour le comportement général de Python, consultez la documentation Python.
 
-**Source :** `module/script/helper/script_processor.py:get_allowed_functions_list()`
+Les scripts sont créés sous **Paramètres → Types de documents** (groupe **Traitement des documents**) en sélectionnant **Scénarios** sur un type de document ; voir [Activation et gestion des scripts](../script-activation-and-management.md).
 
 ---
 
@@ -216,7 +216,7 @@ set_date_value(document_data, "delivery_date", str(d))
 ```
 
 {% hint style="success" %}
-**Courant avec les clients allemands :** Les dates de livraison sont souvent spécifiées comme "KW 12". Modèle :
+**Semaines calendaires :** les dates de livraison sont souvent écrites sous forme de semaine calendaire, par exemple « KW 12 » dans les documents allemands. Modèle :
 
 ```python
 content = get_document_content(document_data)
@@ -322,5 +322,5 @@ print(x)          # Sortie de débogage (pour les tests uniquement)
 ```
 
 {% hint style="warning" %}
-`print()` n'est disponible qu'à des fins de débogage. La sortie va dans le journal du serveur, pas vers l'utilisateur.
+`print()` n'est disponible qu'à des fins de débogage. La sortie va dans le journal du serveur, pas vers l'utilisateur, de sorte que les administrateurs ne la voient pas. Pour rendre un résultat intermédiaire visible, affichez-le comme message de validation avec `set_field_as_invalid()` ou `set_field_as_valid()`, et supprimez le message après le test.
 {% endhint %}

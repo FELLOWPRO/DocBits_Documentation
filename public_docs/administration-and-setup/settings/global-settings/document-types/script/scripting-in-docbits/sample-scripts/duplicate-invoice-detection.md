@@ -1,16 +1,20 @@
 # Détection de Factures en Double
 
 {% hint style="info" %}
-**Disponible à partir de la version 11.48.0** — Nécessite la licence `OPENSEARCH_ENABLED`.
+**Prérequis :** la recherche plein texte doit être activée pour votre organisation (préférence `OPENSEARCH_ENABLED`) ; voir [Fonctions de recherche Fulltext et vectorielle](../fulltext-search-functions.md).
 {% endhint %}
 
 ## Que fait ce script ?
 
 Recherche dans l'archive de documents les factures existantes avec le même numéro de facture du même fournisseur. Si un doublon potentiel est trouvé, le champ numéro de facture est marqué comme invalide.
 
+{% hint style="warning" %}
+**Faux résultats possibles :** la recherche porte sur le texte complet de tous les documents. Un numéro de facture peut aussi apparaître dans un autre document du même fournisseur, par exemple comme référence dans une note de crédit, et compter alors comme doublon. Le script n'affiche donc qu'un avertissement à vérifier par une personne, et il ignore le document actuel. Seuls les documents aux statuts `ready_for_validation` et `exported` sont comparés ; les documents rejetés ou supprimés ne sont pas comptés. Adaptez la liste dans `status=` à votre flux de traitement.
+{% endhint %}
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script Complet
 
@@ -26,7 +30,11 @@ if inv_id and vendor:
         size=5
     )
     current_doc_id = document_json["doc_id"]
-    duplicates = [d for d in existing if d["doc_id"] != current_doc_id]
+    duplicates = [
+        d for d in existing
+        if d["doc_id"] != current_doc_id
+        and d.get("doc_type") == "INVOICE"   # ignorer les notes de crédit et autres documents qui mentionnent le numéro
+    ]
 
     if duplicates:
         dup = duplicates[0]

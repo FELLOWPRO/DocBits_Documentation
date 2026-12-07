@@ -1,8 +1,12 @@
 # Fonctions de Tableau
 
-Fonctions pour lire, écrire et manipuler les tables et les lignes de table.
+Utilisez ces fonctions lorsqu'un script doit travailler avec les lignes d'un document : lire une colonne, calculer le total d'une ligne, ajouter une colonne ou supprimer des lignes qui ne doivent pas être exportées. Un cas typique consiste à vérifier que la somme de tous les totaux de lignes est égale au montant net.
 
-**Source :** `module/script/helper/document_table_script_functions.py`
+Les scripts sont créés sous **Paramètres → Types de documents** (groupe **Traitement des documents**) en sélectionnant **Scénarios** sur un type de document ; voir [Activation et gestion des scripts](../script-activation-and-management.md). Les variables utilisées ci-dessous (`document_data`, `tables_dict`, `org_id`, `user`) sont fournies automatiquement ; voir [Variables de contexte](context-variables.md).
+
+{% hint style="warning" %}
+**Comptage des lignes :** `remove_rows_from_table()` compte à partir de 0 (la première ligne a l'indice 0), alors que `remove_all_rows_except_one_from_table()` compte à partir de 1 (la première ligne est la ligne 1). Vérifiez le comptage sur un document de test avant de vous fier à un script.
+{% endhint %}
 
 ---
 
@@ -184,7 +188,7 @@ remove_rows_from_table(document_data, table_name, count, start)
 | `count` | `int` | Nombre de lignes à supprimer |
 | `start` | `int` | Index de départ (basé sur 0) |
 
-**Lève :** `ValueError` si `start` ou `count` est hors limites
+**Lève :** `ValueError` si `start` ou `count` est hors limites. L'ordre des paramètres est `count` d'abord, puis `start` : `remove_rows_from_table(document_data, "INVOICE_TABLE", 2, 0)` supprime 2 lignes à partir de la première ligne.
 
 **Exemple — Supprimer les lignes d'en-tête ou la dernière ligne :**
 
@@ -238,7 +242,7 @@ delete_tables(document_data)
 
 **Effets de bord :**
 - Sauvegarde les tables sous `last_deleted_table`
-- Supprime `po_items`, `po_multi_matched`, `po_match_status`
+- Supprime `po_items`, `po_multi_matched`, `po_match_status`, de sorte qu'un résultat de rapprochement de BC antérieur est perdu
 
 **Exemple :**
 
@@ -251,7 +255,7 @@ delete_tables(document_data)
 
 ## restore\_tables()
 
-Restaure les tables précédemment supprimées avec `delete_tables()`.
+Restaure les tables précédemment supprimées avec `delete_tables()`. Elle n'a pas d'autres paramètres et n'a d'effet que si les tables ont été supprimées auparavant par `delete_tables()` ; le résultat de rapprochement de BC supprimé par `delete_tables()` ne fait pas partie de la sauvegarde.
 
 ```python
 restore_tables(document_data)

@@ -4,23 +4,20 @@
 
 <figure><picture><source srcset="../../../../../.gitbook/assets/intro-process-02-dubletten-fr-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../.gitbook/assets/intro-process-02-dubletten-fr-light-20261029.png" alt="Détectez les doublons et prenez une décision éclairée"></picture><figcaption><p>Détectez les doublons et prenez une décision éclairée</p></figcaption></figure>
 
-DocBits compare les champs configurés dans la période sélectionnée. Lorsqu'une correspondance est trouvée, ouvrez l’avertissement de doublon et comparez les documents avant de continuer ou d'archiver. Le blocage des exportations en double est un paramètre distinct ; une correspondance n’archive pas automatiquement un document.
-
-
-Utilisez la **Détection des doublons** pour signaler les documents qui correspondent à un autre document sur des champs choisis, dans une période donnée. Les options appartiennent à chaque type de document.
+La détection des doublons vous évite de payer ou de comptabiliser deux fois le même document, par exemple lorsqu'un fournisseur envoie une facture par e-mail puis par courrier. DocBits compare les champs que vous choisissez avec les autres documents du même type de document dans une période donnée et signale les correspondances. Un document signalé n'est ni archivé ni bloqué automatiquement : un utilisateur compare les documents et décide. Le blocage de l'exportation des doublons est un interrupteur distinct.
 
 ## Ouvrir les paramètres
 
-1. Ouvrez **Paramètres → Types de Documents**.
-2. Sur le type de document que vous voulez configurer, sélectionnez **Plus De Paramètres**.
-3. Dans **Plus De Paramètres**, ouvrez **Détection des doublons**.
+1. Ouvrez **Paramètres → Traitement des documents → Types de documents**.
+2. Sur la carte du type de document que vous voulez configurer, sélectionnez l'**icône d'engrenage** pour ouvrir **Plus De Paramètres**.
+3. Déployez **Détection des doublons**.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc662-duplicate-settings-off-fr-20261011.png" alt="Plus De Paramètres pour Facture avec la section Détection des doublons ouverte et les options de détection désactivées"><figcaption><p>Les paramètres de Facture montrent quatre interrupteurs séparés. Les sélecteurs de champs et d'intervalle apparaissent lorsque la détection est activée.</p></figcaption></figure>
 
 ## Choisir ce qui compte comme doublon
 
 1. Activez **Détection des documents en double**. Les sélecteurs **Champs de détection des doublons** et **Intervalle de détection des doublons** apparaissent.
-2. Sélectionnez les champs qui doivent correspondre. Pour une facture, vous pouvez choisir par exemple le numéro de la facture et le nom du fournisseur. Choisissez des champs qui distinguent les documents dans votre propre processus.
+2. Sélectionnez les champs qui doivent correspondre. Pour une facture, vous pouvez choisir par exemple le numéro de la facture et le nom du fournisseur. Choisissez des champs qui identifient le même document dans votre propre processus. Trop peu de champs (par exemple uniquement **ID fournisseur**) signalent à tort de nombreux documents légitimes comme doublons ; trop de champs (par exemple en incluant la date) laissent passer de vrais doublons lorsqu'une valeur est lue différemment.
 3. Choisissez un intervalle : **1 mois**, **3 mois (recommandé)**, **6 mois** ou **1 an**. Un intervalle plus long vérifie une plage de dates plus large et peut allonger le temps de chargement.
 
 Chaque modification est enregistrée dès que vous la faites ; il n'y a pas de bouton d'enregistrement séparé dans cette section. Si vous désactivez la détection, les sélecteurs de champs et d'intervalle sont masqués.
@@ -29,7 +26,15 @@ Chaque modification est enregistrée dès que vous la faites ; il n'y a pas de b
 
 <figure><img src="../../../../../.gitbook/assets/dbdc662-duplicate-interval-options-fr-20261011.png" alt="Menu Intervalle de détection des doublons avec un mois, trois mois, six mois et un an"><figcaption><p>Trois mois est marqué comme intervalle recommandé dans le menu.</p></figcaption></figure>
 
-Pour **Facture**, cette section propose aussi **Détection des factures en double**, **Bloquer l'exportation de documents en double** et **Ignorer la file d'attente hors taxes**. Ce sont des interrupteurs séparés ; activez uniquement le comportement dont votre processus de facturation a besoin. Les interrupteurs supplémentaires ne sont pas affichés pour les autres types de documents.
+## Interrupteurs supplémentaires pour les factures
+
+Pour **Facture**, la section propose en outre trois interrupteurs distincts, chacun marqué **Recommandé**. Ils ne sont pas affichés pour les autres types de documents. Activez uniquement le comportement dont votre processus de facturation a besoin.
+
+| Interrupteur | Ce qui se passe | Quand l'utiliser |
+| --- | --- | --- |
+| **Détection des factures en double** | Pour les factures encore en cours de traitement (prêtes pour la validation, en attente d'approbation ou en attente d'exportation), les factures associées du même fournisseur sont recherchées et mises à disposition pour comparaison. | Lorsque les utilisateurs doivent voir les factures précédentes du même fournisseur pendant qu'ils contrôlent une nouvelle facture. |
+| **Bloquer l'exportation de documents en double** | Un document marqué comme doublon ne peut pas être exporté. Seul le document le plus récent est bloqué, pas le plus ancien. L'exportation échoue avec le message indiquant que le document est marqué comme doublon et que les paramètres de l'organisation n'autorisent pas l'exportation des doublons. | Lorsqu'une double comptabilisation dans l'ERP serait coûteuse. Les utilisateurs doivent alors résoudre le doublon (par exemple l'archiver) avant l'exportation ; un document signalé à tort est donc retenu jusqu'à ce que quelqu'un décide. |
+| **Ignorer la file d'attente hors taxes** (activé par défaut) | Les lignes de facture exonérées de taxes sont ignorées lors de la construction des lignes de taxe pour l'exportation. | Lorsque votre ERP attend des lignes de taxe uniquement pour les montants taxés. Vérifiez une exportation de test, car une ligne de taxe manquante modifie ce qui est comptabilisé. |
 
 ## Examiner un document signalé
 

@@ -17,7 +17,7 @@ Une colonne de table est un champ du tableau des lignes d'articles. Tout ce que 
 ## Portée
 
 * Les colonnes de table sont configurées **par table**, et une table appartient à un **type de document**. Les colonnes des factures n'ont aucun effet sur les bons de livraison.
-* La configuration est **par organisation**. Les sous-organisations en héritent.
+* La configuration est **par organisation**.
 * Les colonnes qui sont *renseignées* pour un fournisseur donné sont déterminées par l'entraînement de ce fournisseur ou par l'IA ; la configuration des colonnes indique uniquement quelles colonnes existent.
 
 ## Raisons typiques de modifier la configuration

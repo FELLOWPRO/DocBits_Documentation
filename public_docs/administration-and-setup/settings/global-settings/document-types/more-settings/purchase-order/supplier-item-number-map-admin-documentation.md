@@ -1,42 +1,34 @@
-# Carte des Numéros d'Article Fournisseur - Documentation Administrateur
+# Carte des Numéros d'Article Fournisseur
 
-### **Aperçu**
+## Aperçu
 
-{% embed url="https://youtu.be/agxk8WQhtJA" %}
+La **Carte des Numéros d'Article Fournisseur** (**Supplier Item Number Map**) est un tableau des correspondances entre vos numéros d'article internes et les numéros d'article qu'un fournisseur utilise pour le même produit. DocBits utilise ces correspondances lors du rapprochement des commandes d'achat, afin qu'une ligne de facture portant le numéro d'article du fournisseur puisse être appariée à la ligne de commande qui porte votre numéro d'article. En tant qu'administrateur, vous pouvez examiner le tableau et supprimer les correspondances incorrectes.
 
+## Où le trouver
 
-En tant qu'administrateur, vous avez la possibilité de visualiser et de gérer les correspondances entre les numéros d'article internes et les numéros d'article des fournisseurs. Cette fonctionnalité garantit que les écarts entre votre système et ceux de vos fournisseurs sont traités efficacement. Vous pouvez examiner, modifier et supprimer les correspondances incorrectes pour maintenir l'exactitude des données.
+Allez dans **Paramètres → Traitement des documents → Types de documents**, sélectionnez l'icône d'engrenage (**Plus de Paramètres**) sur la carte du type de document et faites défiler jusqu'à la carte **Carte des Numéros d'Article Fournisseur** à la fin de la page, sous les paramètres du bon de commande.
 
-**Accéder à la Carte des Numéros d'Article Fournisseur**
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-supplier-item-map-fr.png" alt="Le tableau de la Carte des Numéros d'Article Fournisseur"><figcaption><p>La Carte des Numéros d'Article Fournisseur dans les paramètres du type de document.</p></figcaption></figure>
 
-1. **Naviguer vers les Paramètres :**
-   * Allez dans la section **Paramètres** de votre tableau de bord administrateur.
-2. **Accéder aux Types de Documents :**
-   * Sous **Paramètres**, sélectionnez **Types de Documents**.
-3. **Plus de Paramètres :**
-   * Cliquez sur **Plus de Paramètres** pour accéder à des options de configuration supplémentaires.
-4. **Carte des Numéros d'Article Fournisseur :**
-   * Dans la section **Plus de Paramètres**, vous trouverez le tableau **Carte des Numéros d'Article Fournisseur**. Ce tableau répertorie toutes les correspondances actuelles entre vos numéros d'article internes et les numéros d'article correspondants des fournisseurs.
+## Le tableau
 
-### **Gestion des Correspondances de Numéros d'Article**
+| Colonne | Signification |
+| --- | --- |
+| **ID Fournisseur** | Identifiant du fournisseur. |
+| **Numéro d'Article** | Votre numéro d'article interne. |
+| **Numéro d'Article Fournisseur** | Le numéro d'article que le fournisseur utilise pour le même produit. |
+| **Action** | Supprimer la correspondance (icône de corbeille). |
 
-1. **Visualiser les Correspondances :**
-   * Le tableau affiche les colonnes suivantes :
-     * **ID Fournisseur :** L'identifiant unique du fournisseur.
-     * **Numéro d'Article :** Votre numéro d'article interne pour le produit.
-     * **Numéro d'Article Fournisseur :** Le numéro d'article correspondant utilisé par le fournisseur.
-     * **Action :** Options pour gérer les correspondances.
-2. **Supprimer les Correspondances Incorrectes :**
-   * Si vous identifiez une correspondance incorrecte, vous pouvez la supprimer en cliquant sur l'icône de la corbeille (🗑) dans la colonne **Action**.
-   * Une invite de confirmation apparaîtra pour s'assurer que vous souhaitez supprimer la correspondance.
-3. **Modifier les Correspondances :**
-   * (Si applicable) Vous pouvez également avoir la possibilité de modifier les correspondances existantes pour corriger d'éventuels écarts. Cela pourrait impliquer de cliquer sur le numéro d'article ou le numéro de fournisseur pour apporter des modifications.
+Utilisez le champ de recherche au-dessus du tableau (**Rechercher par colonne**) pour trouver une entrée par ID fournisseur, numéro d'article ou numéro d'article fournisseur.
 
-### **Exemple de Flux de Travail**
+## Supprimer une correspondance incorrecte
 
-1. **Identifier les Écarts :**
-   * Examinez régulièrement la **Carte des Numéros d'Article Fournisseur** pour identifier les écarts ou les correspondances incorrectes.
-2. **Supprimer les Correspondances Incorrectes :**
-   * Pour toute correspondance incorrecte, cliquez sur l'icône de la corbeille pour les supprimer.
-3. **Rentrer les Correspondances Correctes :**
-   * Assurez-vous que les correspondances correctes sont saisies soit manuellement lors de la prochaine transaction, soit en modifiant les entrées existantes si le système le permet.
+1. Trouvez l'entrée avec le champ de recherche.
+2. Cliquez sur l'icône de corbeille dans la colonne **Action**.
+3. Confirmez l'invite.
+
+Le tableau ne peut pas être modifié directement. Supprimez une correspondance lorsqu'elle est erronée, car une correspondance incorrecte peut conduire à apparier des lignes au mauvais article. Examinez le tableau après qu'un fournisseur a modifié sa numérotation d'articles.
+
+{% hint style="warning" %}
+La suppression d'une entrée ne peut pas être annulée depuis ce tableau. Vérifiez l'ID fournisseur et les deux numéros d'article avant de confirmer.
+{% endhint %}

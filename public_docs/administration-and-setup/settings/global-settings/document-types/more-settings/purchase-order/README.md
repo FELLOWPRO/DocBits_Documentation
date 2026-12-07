@@ -1,16 +1,16 @@
 # Commande d'achat
 
-La carte **Purchase Order** des **More Settings** d'un type de document contrôle la manière dont les documents de ce type sont appariés aux commandes d'achat. Les paramètres s'appliquent à un seul type de document à la fois : ouvrez donc d'abord le type de document que vous voulez modifier sous **Settings → Document Types**.
+La carte **Purchase Order** des **More Settings** d'un type de document contrôle la manière dont les documents de ce type sont appariés aux commandes d'achat. Les paramètres s'appliquent à un seul type de document à la fois : ouvrez donc d'abord le type de document que vous voulez modifier sous **Settings → Document Processing → Document Types**.
 
 Pour trouver les paramètres d'une facture :
 
-1. Ouvrez **Settings → Document Types**.
+1. Ouvrez **Settings → Document Processing → Document Types**.
 2. Trouvez la carte **Invoice** et sélectionnez son icône d'engrenage (**More Settings**).
 3. Ouvrez la section **Purchase Order** pour examiner ses options d'appariement et de validation.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>La carte Invoice dans l'environnement de test Dev anglais actuel. L'icône d'engrenage ouvre More Settings ; les autres contrôles s'appliquent au type de document.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>La carte Invoice. Utilisez l'icône d'engrenage pour ouvrir More Settings ; les autres contrôles s'appliquent au type de document.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>La section Purchase Order dans More Settings, affichée fermée. Déployez son en-tête pour voir les options ; aucun paramètre n'a été modifié pour cette capture.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>La section Purchase Order dans More Settings, affichée fermée. Déployez son en-tête pour voir les options.</p></figcaption></figure>
 
 Commencez par les règles d'appariement et les tolérances, puis ajustez le comportement autour de l'appariement et de l'export :
 

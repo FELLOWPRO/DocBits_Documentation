@@ -1,37 +1,23 @@
 # Tester les scripts
 
-## Tester minutieusement les scripts dans un environnement contrôlé est essentiel avant de les déployer dans un flux de traitement de documents en production. Voici quelques raisons pour lesquelles c'est important.
+Un script modifie automatiquement les données d'un document. Un script défectueux peut écrire de mauvaises valeurs dans chaque document d'un type de document : testez donc chaque script avant qu'il s'exécute sur des documents réels. C'est particulièrement important dans les environnements clients tels que sandbox, demo et production.
 
-### Prévention des erreurs :
+L'éditeur de scripts n'a pas de bouton **Test**. Vous testez un script en traitant des documents réels ou de test, comme décrit ci-dessous.
 
-* Les scripts peuvent contenir des erreurs, qu'il s'agisse d'erreurs de syntaxe, d'erreurs de logique ou de cas limites imprévus.&#x20;
-* Les tests dans un environnement contrôlé permettent d'identifier et de corriger ces erreurs avant que le script ne soit déployé dans un flux en production.&#x20;
-* Cela permet d'éviter d'éventuels problèmes et interruptions de service.
+## Comment tester un script
 
-### Sécurité des données :
+1. **Travaillez d'abord dans une organisation de test ou un environnement de développement.** N'essayez pas un nouveau script en production.
+2. **Gardez le script inactif pendant les tests.** Créez le script ou un brouillon de la version modifiée et laissez-le inactif, ou désactivez-le. Voir [Activation et gestion des scripts](script-activation-and-management.md) : une version publiée est en lecture seule, les modifications se font donc dans un brouillon qui n'est rendu actif que lorsqu'il est prêt.
+3. **Choisissez des documents représentatifs.** Incluez un document normal, des documents avec des valeurs manquantes et un document avec des valeurs inhabituelles, comme d'autres devises ou dates.
+4. **Activez le script et traitez les documents.** Chargez-les ou redémarrez des documents de test existants afin que le script s'exécute à son déclenchement.
+5. **Vérifiez le résultat.** Comparez les valeurs des champs avec ce que vous attendez. Sur l'écran de validation d'un document, le journal des scripts liste les scripts exécutés (nom, déclenchement, statut, dernière exécution et durée), ce qui vous permet de voir si votre script s'est exécuté et s'il a échoué.
+6. **Corrigez et recommencez.** Modifiez le brouillon, enregistrez-le et traitez à nouveau les mêmes documents jusqu'à ce que le résultat soit correct.
+7. **Déployez.** Rendez la version testée active dans l'environnement cible et vérifiez les premiers documents réels.
 
-* Dans un flux en production, l'utilisation de scripts défectueux peut entraîner une perte ou une corruption de données, ce qui peut causer de graves problèmes de sécurité.&#x20;
-* Les tests dans un environnement contrôlé permettent d'identifier et de corriger d'éventuelles failles de sécurité avant que des données sensibles ne soient touchées.
+## Erreurs typiques
 
-### Garantie du bon fonctionnement :
+* Un **Déclenchement sur** ou un **Ordre d'exécution** incorrect : le script s'exécute trop tôt ou trop tard, ou après un autre script qui écrase son résultat. L'ordre d'exécution ne trie que les scripts ayant le même déclenchement.
+* Un nom de champ mal orthographié : `get_field_value` renvoie alors la valeur par défaut, et `set_field_value` crée un nouveau champ au lieu de remplir le champ existant. Vérifiez les noms techniques des champs sur la page [Champs](../fields/README.md).
+* Un script qui fonctionne sur un document mais échoue sur des documents avec une valeur vide : testez toujours avec des valeurs vides.
 
-* Les scripts sont conçus pour automatiser des tâches précises ou améliorer des processus.&#x20;
-* Des tests approfondis vous aident à vous assurer que le script exécute correctement les fonctions souhaitées et produit les résultats prévus.&#x20;
-* Cela contribue à améliorer l'efficacité et la qualité du traitement des documents.
-
-### Adaptation à différents environnements :
-
-* Un environnement de test contrôlé vous permet de tester le script dans différentes conditions et de vous assurer qu'il fonctionne de manière stable dans différents environnements.&#x20;
-* Cela est particulièrement important lorsque le script est déployé dans des configurations système différentes ou avec des jeux de données différents.
-
-### Facilité d'utilisation :
-
-* Les tests dans un environnement contrôlé vous permettent également de vérifier la facilité d'utilisation du script et de vous assurer qu'il est simple à utiliser et à comprendre.&#x20;
-* Les retours issus du processus de test vous permettent d'ajuster le script si nécessaire pour améliorer l'expérience utilisateur.
-
-
-
-Globalement, tester minutieusement les scripts dans un environnement contrôlé contribue à garantir la fiabilité, la sécurité et l'efficacité du traitement des documents. C'est une étape indispensable pour identifier d'éventuels problèmes et s'assurer que le script fonctionne de manière optimale avant son déploiement dans un flux en production.
-
-
-
+Si le script échoue ou n'a aucun effet, vérifiez d'abord le statut dans le journal des scripts, puis le code. L'[assistant IA](script-ai-assistant.md) peut aider à expliquer une erreur.

@@ -2,11 +2,15 @@
 
 ## Que fait ce script ?
 
-Valide que la somme de tous les totaux de lignes dans le tableau de facture correspond au montant net du document. S'il y a un écart supérieur à 0,01, la somme calculée remplace le montant net extrait — garantissant la cohérence entre les postes et les champs d'en-tête.
+Vérifie que la somme de tous les totaux de lignes du tableau de facture correspond au montant net du document. Si l'écart est supérieur à 0,01, le premier script ci-dessous remplace le montant net extrait par la somme calculée.
+
+{% hint style="warning" %}
+**Risque :** écraser le montant net masque les erreurs d'extraction, car la valeur de l'en-tête concorde alors toujours avec les lignes. Si vous voulez qu'une personne examine les écarts, utilisez plutôt la variante « Marquer comme invalide au lieu d'écraser » ci-dessous.
+{% endhint %}
 
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 

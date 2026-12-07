@@ -6,7 +6,7 @@ Définit dynamiquement les exigences des champs en fonction du contenu du docume
 
 ## Déclencheur
 
-`ON_FIELD_CHANGE` sur le type de document **INVOICE**
+`ON_FIELD_CHANGE` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers). La devise `EUR` représente votre devise locale ; remplacez-la par la devise dans laquelle votre organisation comptabilise.
 
 ## Script complet
 

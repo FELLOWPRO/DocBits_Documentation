@@ -4,9 +4,14 @@
 
 Valide le numéro de fournisseur de la facture par rapport aux données de référence dans la table de recherche. Si le fournisseur est trouvé, son nom et ses conditions de paiement sont automatiquement remplis. S'il n'est pas trouvé, le champ est marqué comme invalide afin que l'utilisateur puisse le corriger.
 
+## Avant de l'utiliser
+
+* Une table de recherche nommée `supplier` avec les colonnes `VENDOR_ID`, `NAME` et `PAYMENT_TERMS` doit exister dans votre organisation. Renommez la table et les colonnes dans le script pour qu'elles correspondent à vos données maîtres.
+* Le type de document a besoin des champs `supplier_id`, `supplier_name` et `payment_terms`.
+
 ## Déclencheur
 
-`AFTER_FORMATTING` sur le type de document **INVOICE**
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
 
 ## Script complet
 

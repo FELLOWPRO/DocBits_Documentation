@@ -1,8 +1,8 @@
 # Fonctions de Logique Métier
 
-Fonctions pour les recherches, la correspondance BC, les tâches, la gestion des utilisateurs/groupes et les changements de statut.
+Utilisez ces fonctions lorsqu'un script doit aller au-delà du document lui-même : contrôler un fournisseur par rapport aux données de base, lancer le rapprochement des commandes, créer une tâche d'approbation pour un groupe d'utilisateurs, attribuer une sous-organisation ou changer le statut du document.
 
-**Source :** `module/script/helper/document_script_functions.py`
+Les scripts sont créés sous **Paramètres → Types de documents** (groupe **Traitement des documents**) en sélectionnant **Scénarios** sur un type de document ; voir [Activation et gestion des scripts](../script-activation-and-management.md). Les variables utilisées ci-dessous (`document_data`, `tables_dict`, `org_id`, `user`) sont fournies automatiquement ; voir [Variables de contexte](context-variables.md). `org_id` est l'organisation du document, `user` est l'utilisateur pour lequel le script s'exécute, et `document_json` est le document lui-même.
 
 ---
 
@@ -206,7 +206,7 @@ create_document_task(user, document_data, title, description, priority,
 | `user` | `UserAuthentication` | Contexte utilisateur |
 | `title` | `str` | Titre de la tâche |
 | `description` | `str` | Description |
-| `priority` | `str/int` | Priorité |
+| `priority` | `str/int` | Priorité, par exemple `"HIGH"` ou `"MEDIUM"` comme dans les exemples de cette page |
 | `assigned_to_user_id` | `str/None` | Utilisateur assigné |
 | `assigned_to_group_id` | `str/None` | Groupe assigné |
 | `send_email` | `bool` | Envoyer une notification par e-mail |
@@ -222,7 +222,7 @@ if amount > 50000:
         description=f"Invoice amount: {amount} exceeds 50,000 threshold",
         priority="HIGH",
         assigned_to_user_id=None,
-        assigned_to_group_id="uuid-of-finance-group",
+        assigned_to_group_id=str(get_group_by_name(org_id, "Finance").id),  # le groupe doit exister
         send_email=True
     )
 ```
@@ -271,7 +271,7 @@ update_document_status_with_doc_id(doc_id, user, org_id, status, message=None,
 | Nom | Type | Description |
 | ---- | ---- | ----------- |
 | `doc_id` | `str` | UUID du document |
-| `status` | `str` | Nouveau statut (ex. `"error"`, `"ready_for_validation"`) |
+| `status` | `str` | Nouveau statut, écrit comme nom de statut interne (ex. `"error"`, `"ready_for_validation"`, `"ready_for_export"`). N'utilisez que des noms de statut qui apparaissent sur votre tableau de bord. |
 | `message` | `str/None` | Message de statut |
 | `doc_classification_class` | `str/None` | Pour le statut `CLASSIFIED` : nouveau type de document |
 
@@ -286,7 +286,7 @@ update_document_status_with_doc_id(
 ```
 
 {% hint style="warning" %}
-**Attention :** Les changements de statut déclenchent des actions en aval (flux de travail DocFlow, hooks de changement de statut). N'utilisez que lorsque c'est nécessaire.
+**Attention :** Les changements de statut déclenchent des actions en aval (flux de travail DocFlow, hooks de changement de statut) et peuvent lancer une exportation. N'utilisez que lorsque c'est nécessaire et testez d'abord dans une organisation de test.
 {% endhint %}
 
 ---
@@ -315,8 +315,56 @@ if match:
 ```
 
 {% hint style="info" %}
-Le résultat est mis en cache pendant 60 secondes (cache TTL avec max 128 entrées).
+Le texte est mis en cache pendant une courte durée (60 secondes). Un script qui s'exécute à nouveau juste après la modification du texte peut encore voir l'ancien texte.
 {% endhint %}
+
+---
+
+## get\_electronic\_document\_content()
+
+Retourne le texte source d'un document électronique (par exemple le XML d'une facture électronique). C'est la contrepartie de `get_document_content()` : cette fonction retourne le texte OCR, celle-ci le fichier envoyé par le fournisseur. Utilisez-la pour rechercher des données que seul le fichier contient, comme un code de catégorie de taxe ou une remarque.
+
+```python
+get_electronic_document_content(document_data)
+```
+
+**Retourne :** `str` — le texte source, ou une chaîne vide si le document n'est pas un document électronique, si son fichier ne contient pas de XML ou s'il n'appartient pas à votre organisation. Vous ne transmettez pas l'organisation ; DocBits utilise celle dans laquelle le script s'exécute.
+
+**Exemple — Lire une remarque d'une facture électronique :**
+
+```python
+xml_text = get_electronic_document_content(document_data)
+if "REVERSE CHARGE" in xml_text.upper():
+    set_field_value(document_data, "tax_code", "RC")
+```
+
+---
+
+## set\_document\_assignee()
+
+Attribue le document à un utilisateur ou, si la valeur n'est pas un ID d'utilisateur, à un groupe.
+
+```python
+set_document_assignee(document_data, user_or_group_id)
+```
+
+**Paramètres :**
+
+| Nom | Type | Description |
+| ---- | ---- | ----------- |
+| `user_or_group_id` | `int/str` | Un nombre entier (ou un texte numérique) est lu comme un **ID d'utilisateur** ; une valeur au format UUID est lue comme un **ID de groupe**. |
+
+**Retourne :** `bool` — `True` si la valeur a pu être utilisée comme ID d'utilisateur ou de groupe, `False` si elle n'est ni l'un ni l'autre (l'attribution reste alors inchangée).
+
+**Effets de bord :** la fonction ne modifie que les données du document de l'exécution du script (`assigned_to` et `assigned_to_group_id`) ; l'attribution est enregistrée lorsque le document est enregistré. Elle ne vérifie pas si l'utilisateur ou le groupe existe ou s'il peut recevoir le document, et elle n'envoie aucune notification. L'attribution à un utilisateur efface le groupe, et inversement.
+
+**Exemple — Attribuer les grosses factures à un groupe :**
+
+```python
+amount = get_field_value(document_data, "total_amount", 0)
+if float(amount or 0) > 10000:
+    set_document_assignee(document_data, "00000000-0000-0000-0000-000000000000")  # remplacez par l'ID de votre groupe
+```
 
 ---
 

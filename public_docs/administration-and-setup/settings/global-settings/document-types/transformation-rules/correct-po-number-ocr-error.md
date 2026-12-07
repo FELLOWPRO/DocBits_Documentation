@@ -2,9 +2,19 @@
 
 Le troisième caractère de `06O123` est la **lettre O**. Si l'extraction produit `060123`, utilisez une transformation conditionnelle de préfixe pour corriger ce schéma connu sans script personnalisé.
 
+## Présentation vidéo
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.mp4" %}
+La vidéo (en anglais) montre la correction du préfixe, cinq cas d'aperçu et le résultat enregistré dans le document.
+{% endembed %}
+
+[Regarder avec les sous-titres anglais, les chapitres et la transcription](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/po-number-ocr-correction-preview-admin/v2/en.html).
+
+La démonstration utilise une facture synthétique avec une erreur d'extraction préparée à dessein. Les temps d'attente du traitement sont raccourcis.
+
 ## Configurer la correction du préfixe
 
-1. Ouvrez **Paramètres → Types de documents → roue dentée → Règles de transformation → Gérer les règles de transformation**. Un administrateur de l'organisation doit activer la fonction pour le type sélectionné.
+1. Ouvrez **Paramètres → Traitement des documents → Types de documents → roue dentée → Règles de transformation → Gérer les règles de transformation**. Un administrateur de l'organisation doit activer la fonction pour le type sélectionné.
 2. Créez une règle de **champ d'en-tête** avec le **Numéro de commande (`Purchase Order`)** comme cible. Lisez depuis **le champ lui-même**.
 3. Pour l'exécution conditionnelle, sélectionnez le numéro de commande, **commence par** et `060`.
 4. Supprimez l'étape initiale de suppression des espaces. Ajoutez **Affixe → Retirer le préfixe → `060`**, puis **Affixe → Ajouter le préfixe → `06O`**. Saisissez la lettre O majuscule dans la deuxième étape. La condition limite les deux opérations au préfixe concerné ; les autres caractères sont conservés.

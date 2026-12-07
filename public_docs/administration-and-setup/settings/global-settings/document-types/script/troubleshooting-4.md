@@ -1,66 +1,33 @@
 # Dépannage
 
-## Voici quelques conseils pour résoudre les problèmes de script courants dans DocBits : par exemple, des astuces pour le débogage, la gestion des comportements de script inattendus et l'optimisation des performances.
+Raisons courantes pour lesquelles un script ne fait pas ce que vous attendez, et ce qu'il faut vérifier. L'éditeur affiche le script ; la liste des scripts affiche son déclenchement, son ordre d'exécution, sa version et son statut (voir [Activation et gestion des scripts](script-activation-and-management.md)).
 
-### Conseils de débogage :
+## Le script ne s'exécute pas du tout
 
-**Utilisez les outils de débogage :**
+| Vérification | Explication |
+| --- | --- |
+| Le script est-il **Actif** ? | Un script inactif ne s'exécute pas pendant le traitement des documents. Vérifiez l'interrupteur sur la carte du script. |
+| La bonne version est-elle active ? | L'enregistrement d'un brouillon ne l'active pas. Dans **Historique des versions**, la version marquée **ACTIF** est celle qui s'exécute. |
+| Est-il attribué au bon type de document ? | Un script ne s'exécute que pour les documents du type de document sélectionné dans le script. |
+| Le déclenchement est-il correct ? | Un script avec `AFTER_FORMATTING` s'exécute une fois par traitement et ne réagit pas aux modifications ultérieures d'un utilisateur ; pour cela, le déclenchement est `ON_FIELD_CHANGE`. Voir [Scripts d'exemple](scripting-in-docbits/sample-scripts/README.md#triggers). |
+| Un autre script écrase-t-il le résultat ? | Les scripts ayant le même déclenchement s'exécutent dans l'ordre d'exécution, et un script avec un numéro plus élevé peut modifier à nouveau une valeur. Les scripts à déclenchements différents s'exécutent dans l'ordre des étapes de traitement (par exemple **After Extraction** avant **Before Validation**), quel que soit leur numéro ; **All** s'exécute en dernier. Vérifiez les pastilles de déclenchement et d'ordre d'exécution sur les cartes. |
 
-* Utilisez des débogueurs ou des frameworks de journalisation pour suivre le déroulement de votre script et identifier les sources potentielles d'erreurs.
+## Le script s'exécute, mais le résultat est faux ou absent
 
-**Exécution pas à pas :**&#x20;
+| Symptôme | Cause probable | Que faire |
+| --- | --- | --- |
+| Un champ reste vide ou inchangé | Le nom du champ dans le script diffère du nom du champ de votre type de document | Comparez le nom avec la liste des champs du type de document. |
+| `ValueError` lors d'un calcul | La valeur est vide ou n'est pas un nombre simple, par exemple `1.234,56` ou une chaîne vide | Convertissez avec `try` / `except ValueError` et utilisez une valeur par défaut, comme dans les [exemples](scripting-in-docbits/sample-scripts/README.md). |
+| Un tableau est introuvable | Le nom du tableau dans `tables_dict.get("...")` n'est pas celui de votre tableau | Vérifiez le nom du tableau du type de document. Un script qui travaille sur `INVOICE_TABLE` ne trouve rien dans un autre tableau. |
+| Une date ou un montant a un autre aspect que prévu | Les valeurs sont formatées avec le format de date et de montant du document | Utilisez `set_date_value()` et `set_amount_value()`, qui appliquent le format, voir [Fonctions de champ](scripting-in-docbits/field-functions.md). |
+| Une fonction de recherche renvoie `Fulltext search license is missing` | La recherche plein texte n'est pas activée pour l'organisation | Voir [Fonctions de recherche Fulltext et vectorielle](scripting-in-docbits/fulltext-search-functions.md), ou contactez votre interlocuteur DocBits. |
 
-* Exécutez votre script pas à pas et vérifiez après chaque étape que le comportement attendu se produit.&#x20;
-* Cela peut vous aider à repérer le moment exact et la cause d'une erreur.
+## Comment trouver la cause
 
-**Affichez les résultats intermédiaires :**
+1. Reproduisez le problème avec un seul document de test dans une organisation de test.
+2. Rendez les valeurs intermédiaires visibles : utilisez `set_field_as_invalid()` ou `set_field_as_valid()` avec un message qui contient la valeur, par exemple `f"net={net}"`. La sortie de `print()` va dans le journal du serveur, pas dans l'éditeur. Supprimez ensuite ces messages de test.
+3. Désactivez temporairement les autres scripts du type de document, ou comparez leur ordre d'exécution, pour trouver quel script modifie la valeur.
+4. Modifiez une seule chose à la fois dans un brouillon, testez-la, et ne faites du brouillon la version active qu'ensuite.
+5. Si vous utilisez l'[assistant IA dans l'éditeur de scripts](script-ai-assistant.md), donnez-lui le symptôme et un exemple de valeur ; vérifiez sa suggestion avec cette page avant de l'activer.
 
-* Intégrez dans votre script des sorties ciblées de variables ou de résultats intermédiaires pour vérifier l'état du code et comprendre ce qui se passe.
-
-### Gérer les comportements de script inattendus :
-
-**Isolez le problème :**
-
-* Essayez d'isoler le problème à un endroit précis du code ou à une donnée d'entrée spécifique afin de trouver la source du comportement inattendu.
-
-**Vérifiez les dépendances externes :**
-
-Assurez-vous que les ressources ou bibliothèques externes sont installées et configurées correctement et que votre script peut y accéder sans problème.
-
-**Vérifiez les modifications :**
-
-* Si le comportement inattendu apparaît après une modification du code, passez en revue vos changements récents et demandez-vous s'ils pourraient être à l'origine du problème.
-
-### Optimisation des performances :
-
-**Identifiez les goulots d'étranglement :**
-
-* Analysez votre script pour repérer les goulots d'étranglement ou les zones inefficaces susceptibles d'affecter les performances.
-
-**Optimisez les sections critiques :**
-
-* Examinez les sections critiques de votre code et cherchez des moyens de les optimiser, par exemple en utilisant des algorithmes ou des structures de données plus efficaces.
-
-**Pensez à la montée en charge :**
-
-* Réfléchissez à la montée en charge de vos scripts et à leur comportement lorsque la charge augmente.&#x20;
-* Testez votre script sous différentes conditions de charge pour vous assurer qu'il fonctionne efficacement même en cas de forte utilisation.
-
-### Documentation et partage des connaissances :
-
-**Documentez vos étapes de dépannage :**
-
-* Gardez une trace des étapes que vous avez suivies pour diagnostiquer et résoudre les problèmes.&#x20;
-* Cela peut vous aider à identifier et à résoudre plus rapidement des problèmes similaires à l'avenir.
-
-**Recherchez des ressources et de l'expertise :**
-
-* Utilisez des ressources en ligne, des forums ou la documentation du langage de script que vous utilisez pour obtenir de l'aide en matière de dépannage.&#x20;
-* Partager vos expériences avec d'autres développeurs peut aussi être utile.
-
-
-
-En appliquant ces conseils, vous diagnostiquerez et résoudrez plus efficacement les problèmes de script courants dans DocBits et optimiserez les performances de vos scripts.
-
-
-
+Si la cause reste floue, contactez le support avec le nom du script, la version, le type de document, le déclenchement et un document d'exemple.

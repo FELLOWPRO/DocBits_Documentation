@@ -1,43 +1,42 @@
-# Script de Calcul des Frais Totaux pour DocBits
+# Calcul des Frais Totaux
 
-Le script "Calcul des Frais Totaux" automatise le processus de sommation de divers frais et montants supplémentaires dans les documents de facture. Ce guide vous explique la configuration, la logique et l'application du script pour garantir des calculs précis des frais totaux dans vos documents.
+## Que fait ce script ?
 
-### Objectif
+Additionne des frais supplémentaires, ici le fret et l'emballage, et écrit la somme dans le champ `total_charges`. Utilisez-le lorsque vos documents portent les frais dans des champs séparés et que l'export a besoin d'un seul total.
 
-Ce script vise à fournir une méthode dynamique pour calculer les frais totaux d'une facture en additionnant différents types de frais, tels que les frais de base, le fret (Fracht) et l'emballage (Verpackung). Il met ensuite à jour le champ des frais totaux de la facture avec la somme calculée, garantissant ainsi des informations de facturation précises.
+## Avant de l'utiliser
 
-### Aperçu du Script
+Les noms de champs `additional_amount_2` (fret) et `additional_amount` (emballage) et le champ cible `total_charges` sont des exemples. Remplacez-les par les champs de votre type de document.
 
-Le script récupère les valeurs des champs spécifiés, les convertit en nombres à virgule flottante, les additionne, puis met à jour le champ `total_charges` avec le résultat. Si le champ `total_charges` n'existe pas, le script crée ce champ et définit sa valeur en conséquence.
+## Déclencheur
 
-#### Extrait de Code
+`AFTER_FORMATTING` sur le type de document **INVOICE**. Le déclencheur est sélectionné lors de la création du script ; voir [Scripts d'Exemple](README.md#triggers).
+
+## Script Complet
 
 ```python
-total_charges = get_field_value(fields_dict, 'total_charges', None)
-fracht = get_field_value(fields_dict, 'additional_amount_2', None)
-verpackung = get_field_value(fields_dict, 'additional_amount', None)
+freight = get_field_value(document_data, "additional_amount_2", "")
+packaging = get_field_value(document_data, "additional_amount", "")
 
-# Initialiser le total à 0
-total = 0
+total = 0.0
+for value in (freight, packaging):
+    if value:
+        try:
+            total += float(value)
+        except ValueError:
+            pass  # ignorer les valeurs qui ne sont pas de simples nombres
 
-# Ajouter le fret au total s'il existe
-if fracht:
-    fracht = float(fracht)
-    total += fracht
-
-# Ajouter l'emballage au total s'il existe
-if verpackung:
-    verpackung = float(verpackung)
-    total += verpackung
-
-# Formatage du total à deux décimales
-formatted_total = "{0:.2f}".format(total)
-
-# Vérifier si le champ total_charges existe et mettre à jour ou créer en conséquence
-if 'total_charges' not in fields_dict:
-    new_field = create_new_field('total_charges', formatted_total)
-    fields_dict['total_charges'] = new_field
-    document_json['fields'].append(new_field)
-else:
-    set_field_value(fields_dict, 'total_charges', formatted_total)
+# set_field_value crée le champ s'il n'existe pas
+set_field_value(document_data, "total_charges", "{0:.2f}".format(total))
 ```
+
+## Explication Étape par Étape
+
+1. **Lire les montants de fret et d'emballage** avec `get_field_value()`.
+2. **Additionner les valeurs qui sont des nombres**. Les champs vides comptent pour 0, et une valeur qui n'est pas un simple nombre est ignorée au lieu d'arrêter le script.
+3. **Écrire la somme** avec deux décimales dans `total_charges`. Le champ est créé automatiquement s'il n'existe pas.
+
+## Fonctions Utilisées
+
+- [get\_field\_value()](../field-functions.md#get\_field\_value) — Lire la valeur d'un champ
+- [set\_field\_value()](../field-functions.md#set\_field\_value) — Écrire la valeur d'un champ, crée le champ si nécessaire

@@ -169,7 +169,7 @@ Connaître ces règles évite la plupart des surprises :
 2. **Tout le reste est comparé comme du texte, après suppression des espaces au début et à la fin.** `" EUR "` équivaut à `EUR`.
 3. **La casse compte**, sauf si **Aa** (ignorer la casse) est activé.
 4. **Le vide est un cas particulier.** Un champ absent ou vide :
-   * est vrai pour **est vide** et **n'est pas**,
+   * est vrai pour **est vide** et pour toute comparaison négative comme **n'est pas**,
    * est faux pour **est**, **fait partie de**, **contient**, **commence par**, **se termine par**, **correspond à** et toutes les comparaisons numériques.
 
 {% hint style="warning" %}
@@ -216,11 +216,11 @@ Chaque fonction permet d'essayer une condition avant de s'y fier :
 
 ### Lire la trace de la condition dans les journaux
 
-Activez **Journaliser l'exécution** dans une règle. Chaque évaluation est alors écrite dans **Types de documents → (type de document) → Journaux**. Ouvrez une entrée : sous **Détails du journal**, chaque ligne de condition est listée avec la valeur attendue par la règle, la valeur réellement présente dans le document et le résultat de la ligne.
+Activez **Journaliser l'exécution** dans une règle. Chaque évaluation est alors écrite dans **Types de documents → (type de document) → Journaux**, voir [Journaux d'exécution des règles](rule-execution-logs.md). Ouvrez une entrée : **Détails du journal** affiche l'enregistrement au format JSON. Dans la liste `conditions`, chaque ligne de condition indique son opérateur, le champ, la valeur attendue par la règle, la valeur réellement présente dans le document et le résultat de la ligne.
 
-<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Une entrée de journal avec la trace de la condition"><figcaption><p>L'entrée de journal explique pourquoi la règle a été ignorée : la règle attendait <code>abcd</code>, le document contenait <code>911892112</code></p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-log-detail.png" alt="Les détails d'une entrée de journal d'une règle de transformation ignorée, avec la trace de la condition dans les Détails du journal"><figcaption><p>L'entrée de journal explique pourquoi la règle a été ignorée : la règle attendait <code>abcd</code>, le document contenait <code>911892112</code></p></figcaption></figure>
 
-Les journaux peuvent être recherchés par **clé de règle**, **ID de règle** ou **document**, et filtrés par type de règle, résultat et date. Désactivez de nouveau **Journaliser l'exécution** lorsque vous avez terminé — l'option écrit une entrée par évaluation, et les règles s'exécutent à chaque enregistrement.
+Les journaux peuvent être recherchés par **clé de règle**, **ID de règle** ou **document**, et filtrés par type de règle, résultat et date. Désactivez de nouveau **Journaliser l'exécution** lorsque vous avez terminé — l'option écrit une entrée par évaluation (pour les règles qui s'exécutent par ligne de tableau, éventuellement une par ligne), et le tableau des journaux continue de grossir.
 
 ## Erreurs courantes
 

@@ -14,7 +14,9 @@ Bienvenue dans le guide de scripting DocBits ! Ici, vous apprendrez comment util
 
 ### Premiers pas
 
-Les scripts dans DocBits sont écrits en Python. Ils interagissent avec les champs et les métadonnées des documents pour effectuer un large éventail d'opérations, de la simple mise en forme de données à la logique complexe.
+Les scripts dans DocBits sont écrits en Python. Ils interagissent avec les champs et les métadonnées des documents pour effectuer un large éventail d'opérations, de la simple mise en forme de données à la logique complexe. Un script s'exécute au moment du traitement défini par son option **Déclenchement sur** (par exemple **After Extraction** ou **Before Validation**) ; voir [Script](../README.md) pour la liste complète et [Créer et modifier des scripts](../creating-and-editing-scripts.md) pour l'éditeur.
+
+Les variables que chaque script reçoit, comme `document_data`, sont listées sous [Variables de contexte](context-variables.md). Les fonctions sont regroupées dans [Fonctions](functions.md).
 
 #### Fonctions clés
 
@@ -49,3 +51,5 @@ if currency_value:
         currency_value = currency_map[currency_value]
     set_field_value(document_data, "currency", currency_value)
 ```
+
+D'autres exemples pour les recherches, le rapprochement des commandes, les tâches, les échéances, les codes de taxe et la détection de doublons figurent dans les [Scripts d'exemple](sample-scripts/README.md). Testez chaque script avant de l'activer, voir [Tester les scripts](../testing-scripts.md).

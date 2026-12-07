@@ -1,2 +1,0 @@
-# Gruppen, Benutzer und Berechtigungen
-

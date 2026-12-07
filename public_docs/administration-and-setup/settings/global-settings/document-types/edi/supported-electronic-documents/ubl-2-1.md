@@ -6,8 +6,10 @@ description: "DocBits 对 UBL 2.1 电子文档的支持"
 
 <!-- edocs-country-scope -->
 
+当文件是不属于特定国家标准的通用 UBL 2.1 时，请使用本页。DocBits 读取该 UBL XML，并将其用于预览和文档字段。
+
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [国际](international.md). 发票、订单、响应和发货映射相互独立。文件处理本身不提供 Peppol 接入点，也不提供与贸易伙伴的连接。
+UBL 2.1 是一种语法，而不是国家业务规范。如果您的文件带有国家或 Peppol 业务规范标识，请使用对应的条目，例如 [Peppol BIS 3.0](peppol-bis-3-0.md)、[OIOUBL 2.1](oioubl-2-1.md) 或 [SI-UBL 2.0](si-ubl-2-0.md)。读取文件不会将您连接到 Peppol 网络；接入点是单独的连接。
 {% endhint %}
 
 | 属性                   | 值                                           |
@@ -19,13 +21,19 @@ description: "DocBits 对 UBL 2.1 电子文档的支持"
 
 UBL 2.1（通用商业语言）是 OASIS 制定的商业文档开放标准。它是许多国家电子发票标准的基础，包括 Peppol BIS、XRechnung（UBL 变体）、OIOUBL 和 SI-UBL。DocBits 可处理不符合任何特定国家标准的通用 UBL 2.1 发票。
 
-## 支持状态
+以下条目适用于 UBL 2.1：
 
-| 组件       | 状态       |
-| ---------------- | ----------- |
-| 预览       | ✅ 支持 |
-| 字段提取   | ✅ 支持 |
-| 转换       | ✅ 支持 |
+| 准确格式名称              | 文档类型                 |
+| ------------------------- | ------------------------ |
+| `UBL 2.1`                 | 发票                     |
+| `UBL 2.1 CREDITNOTE`      | 贷项通知单               |
+| `UBL 2.1 ORDER`           | 采购订单                 |
+| `UBL 2.1 ORDER RESPONSE`  | 订单响应                 |
+| `UBL 2.1 DESPATCH ADVICE` | 发货通知（送货单）       |
+
+## DocBits 如何处理
+
+DocBits 为该标准提供了专用格式条目（准确名称：`UBL 2.1`）。每种 UBL 文档类型都有单独的条目（见上表）。[国际指南](international.md) 列出了准确的配置组件。您可以在 **Settings → Document Processing → Document Types → E-Doc** 下检查或覆盖映射；组织设置优先于默认设置。
 
 ## 默认预览
 
@@ -34,3 +42,4 @@ UBL 2.1（通用商业语言）是 OASIS 制定的商业文档开放标准。它
 ## 相关内容
 
 * [支持的电子文档](./)
+* [国际指南](international.md)

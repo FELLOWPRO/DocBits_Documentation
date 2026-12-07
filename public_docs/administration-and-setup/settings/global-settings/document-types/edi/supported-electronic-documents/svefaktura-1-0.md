@@ -6,8 +6,10 @@ description: "DocBits 对 SVEFAKTURA 1.0 电子文档的支持"
 
 <!-- edocs-country-scope -->
 
+当瑞典供应商仍发送 Svefaktura 1.0 文件时，请使用本页。DocBits 读取该 UBL XML，并将其用于预览和发票字段。
+
 {% hint style="info" %}
-请参阅国家指南，了解版本限制、实际生效的配置和国家说明视频。 [瑞典](sweden.md). 请区分这个早期格式系列与 Peppol BIS Billing 3.0，并确认接收方要求的业务规范。
+Svefaktura 1.0 是旧版格式。请将其与 [Peppol BIS Billing 3.0](peppol-bis-3-0.md) 区分开，并确认接收方要求哪种业务规范。
 {% endhint %}
 
 | 属性                 | 值             |
@@ -19,13 +21,9 @@ description: "DocBits 对 SVEFAKTURA 1.0 电子文档的支持"
 
 Svefaktura 1.0 是基于 UBL 的瑞典电子发票格式，由瑞典地方政府与地区协会（SFTI）维护。虽然瑞典较新的电子发票已转向 Peppol BIS，但 Svefaktura 1.0 仍在使用中，DocBits 继续支持处理旧版文档。
 
-## 支持状态
+## DocBits 如何处理
 
-| 组件             | 状态          |
-| ---------------- | ----------- |
-| 预览             | ✅ 支持       |
-| 字段提取         | ✅ 支持       |
-| 转换             | ✅ 支持       |
+DocBits 为该标准提供了专用格式条目（准确名称：`SVEFAKTURA 1.0`）。对于发票，分类、Transformation、Preview 和 Extraction Paths 均可用。[瑞典指南](sweden.md) 列出了准确的配置组件。您可以在 **Settings → Document Processing → Document Types → E-Doc** 下检查或覆盖映射；组织设置优先于默认设置。
 
 ## 默认预览
 
@@ -34,3 +32,5 @@ Svefaktura 1.0 是基于 UBL 的瑞典电子发票格式，由瑞典地方政府
 ## 相关内容
 
 * [支持的电子文档](./)
+* [瑞典指南](sweden.md)
+* [Peppol BIS 3.0](peppol-bis-3-0.md)

@@ -1,103 +1,29 @@
-# XRechnung
+# XRechnung 配置
 
 {% embed url="https://youtu.be/AxrHNEmmXtg" %}
 DocBits 电子发票教程：处理 XRechnung / ZUGFeRD (Factur-X)、验证数据并自动化工作流
 {% endembed %}
 
-## 概览
+XRechnung 的配置方式与其他电子文档格式相同。仅当您为组织维护电子文档格式时才更改这些文件；需要管理员权限。
 
-在 XRechnung 管理面板中，您会看到以下关键组件：
+## 在哪里找到
 
-## 1. 转换
+**Settings → Document Processing → Document Types**，在文档类型（通常为 Invoice）上打开 **E-Doc**，然后展开 XRechnung 格式。该格式会列出其配置文件，并显示状态（Default 或 Custom）、类型、版本和最后修改日期。打开、编辑和测试这些文件的方式与 EDI 相同；请参阅 [EDI 设置](../edi/README.md)。
 
-### 用途
+## 三个文件
 
-转换流程对于将原始数据（通常为 XML 格式）转换为符合特定要求的结构化格式至关重要，例如生成发票。在 XRechnung 中，这主要通过 XSLT（可扩展样式表语言转换）实现。XSLT 是一种用于将 XML 文档转换为其他类型文档的语言，例如其他 XML、HTML 或纯文本。
+| 文件 | 类型 | 作用 |
+| :--- | :--- | :--- |
+| Transformation | XSLT | 将收到的 XRechnung 的 XML 转换为 DocBits 所用的结构化 XML。它通过诸如 `<xsl:value-of select="//INVOICE/INVOICE_ID/text()" />` 的表达式读取值。请参阅 [Transformation 指南](../edi/edi-transformation-file-guide.md)。 |
+| Extraction Paths | JSON | 将该 XML 的值映射到 DocBits 字段和表格列的 XPath 表达式，例如 `"invoice_id": "//INVOICE/INVOICE_ID/text()"`。要添加字段，请为其添加路径。请参阅 [Extraction Paths 指南](../edi/edi-extraction-paths-file-guide.md)。 |
+| Preview | XSLT | 控制文档的可读显示。请参阅 [Preview 指南](../edi/edi-preview-file-guide.md)和[标准预览](standard-preview.md)。 |
 
-### 工作原理
+值必须先由 Transformation 提供，Extraction Path 才能获取它：要提取客户参考号等额外的值，请先在 Transformation 中添加，再在 Extraction Paths 中添加其路径。
 
-• XSLT 模板：XSLT 文件定义了如何处理 XML 数据以及最终输出应是什么样子。它应用规则和模板，从 XML 文档中提取、处理并输出数据。
+## 更改与测试
 
-• 元素和属性：XSLT 文件包含用于控制转换流程的特定元素和属性。例如，\<xsl:value-of> 用于提取 XML 文档中特定节点的值。
+处于活动状态的版本不能直接编辑。请使用铅笔图标创建草稿并进行更改，使用上传的 XRechnung 通过 **Sample document** 和 **Run all steps** 进行测试，然后用对勾激活。激活某个版本会替换之前处于活动状态的版本，较早的版本仍保留在版本列表中。
 
-### 管理员功能
+## 文档类型与贷项通知单
 
-• 修改 XSLT：
-
-• 编辑现有模板：管理员可以修改现有的 XSLT 模板，以更改输入 XML 数据的转换方式。例如，如果需要从 XML 文档中提取其他信息，管理员可以在 XSLT 文件中添加新规则。
-
-• 创建新版本：如果需要进行更改，管理员可以创建新的 XSLT 模板版本。这样可以保留旧版本，供历史参考或在需要时回滚。
-
-### 示例：
-
-假设 XSLT 模板使用以下内容提取发票 ID：
-
-```xml
-<xsl:value-of select="//INVOICE/INVOICE_ID/text()" />
-```
-
-如果需要提取客户参考编号等新字段，管理员可以添加：
-
-```xml
-<xsl:value-of select="//INVOICE/CUSTOMER_REFERENCE_NUMBER/text()" />
-```
-
-## 2. 预览
-
-### 用途
-
-预览功能允许管理员在最终确定前查看 XSLT 转换生成的输出。此步骤对于确保转换规则正常工作且输出符合要求标准至关重要。
-
-### 工作原理
-
-• 实时验证：预览功能可实时呈现转换后的数据应用于实际文档（例如发票）时的效果。这有助于及早发现错误或格式问题。
-
-• 调整：如果预览中出现差异或错误，可以直接在转换（XSLT）文件中进行调整。
-
-### 管理员功能
-
-• 自定义预览：
-
-• 修改预览设置：管理员可以调整要预览转换结果中的哪些部分。例如，他们可以重点查看文档的特定部分，或测试添加到 XSLT 模板中的新规则。
-
-• 保存并迭代：进行调整后，可以刷新预览以查看更改。通过反复调整，可以逐步优化，直到获得预期输出。
-
-### 示例：
-
-如果管理员发现预览中的日期格式不正确（例如显示为 YYYY-MM-DD，而不是 DD-MM-YYYY），可以修改 XSLT 以正确格式化日期，并立即在预览中查看结果。
-
-## 3. 提取路径
-
-### 用途
-
-提取路径用于定义 XML 或 JSON 结构中应从哪些特定路径提取数据。此流程对于从文档中分离关键信息至关重要，这些信息将用于转换或其他处理任务。
-
-### 工作原理
-
-• XPath 和 JSONPath：提取路径使用 XPath（用于 XML）或 JSONPath（用于 JSON）等语言，指定数据在文档中的位置。这些路径对于明确告知系统所需信息的位置及提取方式至关重要。
-
-### 管理员功能
-
-• 定义和修改路径：
-
-• 修改现有路径：如果数据结构发生变化或需要提取其他数据，管理员可以修改提取路径。这可能需要更改 XPath 或 JSONPath 表达式。
-
-• 添加新路径：对于新字段或数据点，管理员可以定义新的提取路径。具体做法是在 XML 或 JSON 文档中指定正确的路径。
-
-### 示例：
-
-在 XML 发票文档中，如果发票 ID 的路径定义如下：
-
-```json
-"invoice_id": "//INVOICE/INVOICE_ID/text()"
-```
-
-如果需要添加配送地址等新字段，管理员可以添加：
-
-```json
-"shipping_address": "//INVOICE/SHIPPING/ADDRESS/text()"
-```
-
-## 实际生效的规则与激活
-
-对于检测出的 eDoc 格式，组织专属规则优先于默认规则。请检查活动的 TRANSFORMATION，并确认转换后 XML 中哪个节点提供 invoice_type；路径取决于格式。Save 只保存草稿；测试后需使用勾号激活。渲染后的 Preview 不能证明已保存的文档类型正确。有关代码 381/261、后续脚本和重新处理的注意事项，请参阅[分类故障排查指南](../credit-note-recognized-as-invoice.md)。
+组织专用（Custom）文件优先于检测到的格式的 Default 文件。请检查转换后 XML 的哪个节点提供文档类型（`invoice_type`）。对于显示为发票的贷项通知单（代码 381/261），请参阅[电子贷项通知单被识别为发票](../credit-note-recognized-as-invoice.md)。字段映射请参阅 [CII 字段映射](xrechnung-3-0.md)页面。

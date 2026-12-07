@@ -1,8 +1,18 @@
-# XRechnung 3.0 CII 字段映射
+# XRechnung CII 字段映射
 
 ## 概述
 
-本文档介绍 XRechnung 3.0 CII（跨行业发票）格式的完整字段映射流程。
+本页介绍 CII（跨行业发票）语法下 XRechnung 的字段映射流程：从 CII XML 到 DocBits 字段，以及从 DocBits 字段到 Infor 供应商发票导出（`SyncSupplierInvoice` BOD，一种标准的 Infor 业务消息）。下列所有版本的映射相同，仅分类 URN 不同。
+
+| XRechnung 版本 | 分类 URN |
+| :--- | :--- |
+| 1.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_1.2` |
+| 2.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_2.1` |
+| 3.0 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0` |
+| 3.0.1 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.1` |
+| 3.0.2 | `urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0.2` |
+
+第 2 节中的名称（例如 `supplier_vat`）是提取字段名称；第 3 节中的名称（例如 `VENDOR_ID`）属于导出。这是两个步骤各自使用的不同名称集。
 
 ## 1. CII XML 结构
 
@@ -14,8 +24,6 @@ XRechnung CII 使用 UN/CEFACT 跨行业发票格式，包含以下命名空间�
 | `ram` | `urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100` | 业务实体 |
 | `qdt` | `urn:un:unece:uncefact:data:standard:QualifiedDataType:100` | 限定数据类型 |
 | `udt` | `urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100` | 非限定数据类型 |
-
-**分类 URN**：`urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0`
 
 ## 2. CII XML → DocBits 字段提取
 

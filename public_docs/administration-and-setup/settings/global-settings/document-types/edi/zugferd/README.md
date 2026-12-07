@@ -1,23 +1,34 @@
 # ZUGFeRD 概览
 
-## 简介
+ZUGFeRD（Zentraler User Guide des Forums elektronische Rechnung Deutschland）是一种德国电子发票标准。ZUGFeRD 发票是一个 PDF/A-3 文件，其发票数据以结构化 XML（UN/CEFACT 跨行业发票，CII）的形式嵌入 PDF 中。Factur-X 是法国的对应标准，使用相同的 CII 词汇。
 
-ZUGFeRD（Zentraler User Guide des Forums elektronische Rechnung Deutschland）是一种德国电子发票标准，基于 UN/CEFACT 跨行业发票（CII）和 ISO 19005-3（PDF/A-3）。它将结构化发票数据与 PDF 文件结合起来。
+DocBits 读取嵌入的 XML，而不是解读打印页面。它提取字段、渲染可读的预览，并将字段与您的 ERP 导出对齐（对于 Infor ERP / SAP，通过 OAGIS 业务对象文档 BOD）。当您想了解哪些 XML 元素进入哪个 DocBits 字段，或需要调整映射时，请使用本页。
 
-DocBits 从 ZUGFeRD 文档中提取字段，并使用 OAGIS BOD 标准将其与 Infor ERP 系统（M3、LN）匹配。
+**在哪里找到：** **Settings → Document Processing → Document Types → Invoice → E-Doc**，然后在 **Germany** 下打开 ZUGFeRD 或 Factur-X / ZUGFeRD 格式（参见[电子文档与 EDI 配置](../README.md)）。如何更改 Transformation、Preview 和 Extraction Paths，请参阅 [ZUGFeRD 配置](configuration.md)。
 
 ## 支持的 ZUGFeRD 版本
 
-DocBits 支持多个版本的 ZUGFeRD 标准：
+E-Doc 管理在 Germany 下列出了这些 ZUGFeRD 格式。每种格式都有各自的 Transformation、Preview 和 Extraction Paths。包含所有配置文件（MINIMUM、BASIC WL、BASIC、EN16931 和 EXTENDED）的准确列表，请参阅[德国指南](../supported-electronic-documents/germany.md)。
 
-* [ZUGFeRD 1.0](README.md)
-* [ZUGFeRD 2.0](README.md)
-* [ZUGFeRD 2.1 (Factur-X 1.0)](README.md)
-* [ZUGFeRD 2.2](README.md)
-* [ZUGFeRD 2.3](README.md)
-* [ZUGFeRD 2.3.2](README.md)
+| 版本 | 有何不同 | 路径的差异 |
+| --- | --- | --- |
+| ZUGFeRD 1.0（BASIC、COMFORT、EXTENDED） | 采用旧版 CII 词汇的原始版本。 | 根元素为 `CrossIndustryDocument`。文档类型从 `HeaderExchangedDocument/TypeCode` 读取，采购订单引用从 `ApplicableSupplyChainTradeAgreement` 读取。下方 2.x 的表格并不一一适用。 |
+| ZUGFeRD 2.0 | 首个与 EN 16931 对齐的版本；使用 UN/CEFACT CII D16B 结构。 | 根元素为 `CrossIndustryInvoice`；下方表格中的路径适用。 |
+| ZUGFeRD 2.1、2.2、2.3、2.3.2 | 2.x 系列的后续版本，提供 MINIMUM、BASIC WL、BASIC、EN16931 和 EXTENDED 配置文件。 | 文档类型和子类型逻辑与 2.0 相同（`ExchangedDocument/TypeCode`、`ApplicableHeaderTradeAgreement`）。 |
+| ZUGFeRD 2.4 | 作为独立格式列出，配置文件相同。 | 请在 E-Doc 中检查该格式的 Extraction Paths。 |
+| ZUGFeRD 2.5 CII 和 2.5 UBL | 两种独立的格式：CII 变体和 UBL 变体。 | 下方表格描述的是 CII 路径。UBL 变体有自己的 Extraction Paths。 |
 
-## 完整的表头字段映射
+{% hint style="info" %}
+Factur-X 与 ZUGFeRD 共用 CII 词汇，但 Factur-X 的发布编号不是 ZUGFeRD 的版本号。[法国指南](../supported-electronic-documents/france.md)单独列出了 Factur-X 的各个版本。另请参阅 [Factur-X / ZUGFeRD：不要臆测发布版本](../supported-electronic-documents/README.md#factur-x--zugferd不要臆测发布版本)。
+{% endhint %}
+
+## 字段参考
+
+下面两个参考部分列出了 DocBits 读取的 CII 路径、接收该值的 DocBits 字段以及对应的 Infor BOD 字段。**Infor BOD 字段**列仅在您导出到 Infor ERP / SAP 时才有意义。展开某一部分即可查看表格。
+
+<details>
+
+<summary>表头字段（发票号码、日期、供应商、买方、付款、金额、税额）</summary>
 
 ### 发票标识
 
@@ -28,9 +39,9 @@ DocBits 支持多个版本的 ZUGFeRD 标准：
 | `ExchangedDocument/IssueDateTime` | `INVOICE_DATE`      | `DocumentDateTime` | DATE   | 发票开具日期 |
 | `ExchangedDocument/IncludedNote`  | `INVOICE_NOTE`      | `Note`             | STRING | 发票备注     |
 
-### 文档类型和子类型（由 TRA 驱动）
+### 文档类型和子类型
 
-> **Factur-X** 也采用相同逻辑 — Factur-X 1.x 使用与 ZUGFeRD 2.x 相同的 CII 词汇，因此下方的动态区块也会为两者生成。
+同样的逻辑也适用于 **Factur-X**：Factur-X 1.x 使用与 ZUGFeRD 2.x 相同的 CII 词汇。
 
 除原始的 `INVOICE_TYPE_CODE` 外，默认的 TRANSFORMATION XSLT 还会生成包含两个派生字段的规范 `<INVOICE>` 树：
 
@@ -132,7 +143,11 @@ DocBits 支持多个版本的 ZUGFeRD 标准：
 | `ApplicableTradeTax/BasisAmount`（档位 3）           | `NET_AMOUNT_3` | `TaxableAmount3` | AMOUNT | 零税率净额 |
 | `ApplicableTradeTax/CalculatedAmount`（档位 3）      | `TAX_AMOUNT_3` | `TaxAmount3`     | AMOUNT | 零税率税额 |
 
-## 完整的行项目（表格）字段映射
+</details>
+
+<details>
+
+<summary>行项目（表格列）以及行项目级别的折让和费用</summary>
 
 ### 行项目标识
 
@@ -200,6 +215,8 @@ DocBits 支持多个版本的 ZUGFeRD 标准：
 | `SpecifiedTradeProduct/OriginTradeCountry/ID`                 | `COUNTRY_OF_ORIGIN`      | `CountryOfOrigin`       | STRING | 原产国       |
 | `SpecifiedTradeProduct/ApplicableProductCharacteristic/Value` | `PRODUCT_CHARACTERISTIC` | `ProductCharacteristic` | STRING | 商品特征     |
 | `ActualDeliverySupplyChainEvent/OccurrenceDateTime`           | `DELIVERY_DATE`          | `ActualDeliveryDate`    | DATE   | 行项目交货日期 |
+
+</details>
 
 ## 实际生效的规则与激活
 

@@ -2,7 +2,11 @@
 
 Une facture électronique peut contenir une catégorie de TVA comme **S** au lieu du code fiscal de l'ERP. La **correspondance des codes fiscaux** définit la conversion prévue. Elle est distincte de la modification des montants fiscaux et des règles de validation des factures électroniques.
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-fr.png" alt="Formulaire de correspondance des codes fiscaux avant l'enregistrement d'une entrée."><figcaption><p>Formulaire de correspondance des codes fiscaux avant l'enregistrement d'une entrée.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207-fr.png" alt="La page Cartographie du code fiscal avec le bouton Ajouter une cartographie et un tableau vide"><figcaption><p>Cartographie du code fiscal avec un tableau vide. Les entrées sont ajoutées avec Ajouter une cartographie.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207-fr.png" alt="La boîte de dialogue Ajouter un mappage des codes fiscaux avant l'enregistrement d'une entrée"><figcaption><p>Le formulaire avant l'enregistrement d'une entrée.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207-fr.png" alt="La liste des dix catégories de TVA des factures électroniques ouverte dans la boîte de dialogue"><figcaption><p>La liste fixe des catégories de TVA.</p></figcaption></figure>
 
 ## Avant de commencer
 
@@ -10,14 +14,14 @@ Vous devez disposer des droits d'administrateur ; la page n'est pas accessible a
 
 ## Ajouter une correspondance
 
-1. Ouvrez **Paramètres → Traitement des documents → Documents électroniques → Cartographie du code fiscal**. Le tableau répertorie les entrées existantes avec les colonnes **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** et **Active**. Un tableau vide n'affiche que la ligne d'en-tête.
+1. Ouvrez **Paramètres → Traitement des documents → Documents électroniques → Cartographie du code fiscal**. Le tableau répertorie les entrées existantes avec les colonnes **Pays fiscal**, **Catégorie de TVA sur les factures électroniques**, **Taux d'imposition (%)**, **Code fiscal ERP**, **Sous-organisations** et **Actif**. Un tableau vide n'affiche que la ligne d'en-tête.
 2. Choisissez **Ajouter une cartographie**.
-3. Saisissez le **Tax country** avec son code ISO à deux lettres, par exemple `DE`. Le champ est obligatoire.
-4. Sélectionnez la **E-invoice VAT category** (par défaut **S — Standard rate**). La liste est fixe et contient les dix catégories ci-dessous. Elles ont des significations différentes ; ne les interchangez pas pour contourner une erreur.
-5. Saisissez éventuellement le **Tax rate (%)**. Laissez le champ vide pour accepter tous les taux de cette catégorie.
-6. Saisissez le **ERP tax code**. Laissez-le vide pour autoriser explicitement l'export de la catégorie brute sans modification ; utilisez-le seulement si la destination accepte la catégorie. Ces entrées apparaissent avec un badge orange **allowed unmapped**.
-7. Sélectionnez éventuellement une **Sub-Organization** (sélection unique). Laissez le champ vide pour appliquer la correspondance à toute l'organisation. Pour plusieurs sous-organisations, créez une entrée pour chacune.
-8. Choisissez **Add**. Les nouvelles entrées sont toujours actives ; la colonne **Active** est en lecture seule (coche verte).
+3. Saisissez le **Pays fiscal** avec son code ISO à deux lettres, par exemple `DE`. Le champ est obligatoire.
+4. Sélectionnez la **Catégorie de TVA sur les factures électroniques** (par défaut **S — Standard rate**). La liste est fixe et contient les dix catégories ci-dessous. Elles ont des significations différentes ; ne les interchangez pas pour contourner une erreur.
+5. Saisissez éventuellement le **Taux d'imposition (%)**. Laissez le champ vide pour accepter tous les taux de cette catégorie.
+6. Saisissez le **Code fiscal ERP**. Laissez-le vide pour autoriser explicitement l'export de la catégorie brute sans modification ; utilisez-le seulement si la destination accepte la catégorie. Ces entrées apparaissent avec un badge orange **allowed unmapped**.
+7. Sélectionnez éventuellement une des **Sous-organisations** (sélection unique). Laissez le champ vide pour appliquer la correspondance à toute l'organisation. Pour plusieurs sous-organisations, créez une entrée pour chacune.
+8. Choisissez **Ajouter** (ou **Annuler** pour fermer la boîte de dialogue sans rien enregistrer). Les nouvelles entrées sont toujours actives ; la colonne **Actif** est en lecture seule (coche verte).
 9. Testez une facture électronique représentative avec une destination d'export contrôlée, et testez aussi une correspondance absente pour vérifier le cas d'échec.
 
 | Code | Signification |

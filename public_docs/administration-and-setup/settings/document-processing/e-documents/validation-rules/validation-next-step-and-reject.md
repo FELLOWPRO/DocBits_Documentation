@@ -1,7 +1,5 @@
 # Passo successivo e rifiuto di un documento
 
-> In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.
-
 Dopo aver letto il [rapporto di convalida](validation-report.md), il rapporto ti dice cosa fare. Puoi anche rifiutare il documento.
 
 ## Cosa fare dopo

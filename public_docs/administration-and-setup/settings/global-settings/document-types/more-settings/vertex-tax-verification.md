@@ -33,7 +33,7 @@ La verificación solo se ejecuta para los tipos de documento que tienen una conf
 
 ## Configurar la integración
 
-Abre **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **System & Administration** de la barra lateral). También puedes hacer clic en **Open Vertex Tax** en la tarjeta **Vertex Tax Integration** de **Settings** → **Module** → **Order & Finance**; esa tarjeta solo muestra este enlace y no contiene ningún ajuste propio.
+Abre **Ajustes** → **Integraciones con terceros** → **Impuesto Vertex** (grupo **Sistema y administración** de la barra lateral). También puedes hacer clic en **Impuesto de vértice abierto** en la tarjeta **Integración fiscal de Vertex** de **Ajustes** → **Módulo** → **Pedido y Finanzas**; esa tarjeta solo muestra este enlace y no contiene ningún ajuste propio.
 
 1. Activa **Integración fiscal de Vertex**. La función requiere la suscripción de impuestos de Vertex.
 2. Introduce la **URL base** de tu punto final de token de Vertex, tu **ID de cliente** y tu **Secreto del cliente**.
@@ -45,6 +45,8 @@ Abre **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **S
    * **Disparador de verificación:** **Antes de la exportación** o **Antes de la aprobación**. Con **Antes de la aprobación**, la comprobación se ejecuta mientras se procesa el documento, antes de que pase a la aprobación. Si la propia comprobación falla, el documento obtiene el estado **Error de exportación**.
 
 Después, agrega una configuración de exportación de tipo **Vertex** para el tipo de documento (**Ajustes** → **Exportar**). Utiliza un archivo de mapeo TOML.
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-es.png" alt="La página Integraciones con terceros con la tarjeta Impuesto Vertex, que muestra su estado y el nombre del host, y la tarjeta Agregar integración. El nombre del host es un valor de ejemplo."><figcaption><p>La conexión con Vertex se guarda en <strong>Ajustes → Integraciones con terceros</strong> (el nombre del host es un valor de ejemplo).</p></figcaption></figure>
 
 ## Diseñar el formulario de verificación
 

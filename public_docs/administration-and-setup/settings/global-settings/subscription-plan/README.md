@@ -45,13 +45,15 @@ Cette section est ouverte par défaut. Elle répertorie un ensemble fixe de 11 a
 | Action | Affichée lorsque | Fonction |
 |---|---|---|
 | **Subscribe** | Le statut est **None** ou **Expired** | Ouvre la boîte de dialogue **Choose your plan**. |
-| **Manage** | Le statut est **Active** | Ouvre la même boîte de dialogue pour modifier le plan de cette application. |
+| **Gérer** | Le statut est **Active** | Ouvre la même boîte de dialogue pour modifier le plan de cette application. |
 | **Resume subscription** | Le statut est **Cancelling** | Réactive immédiatement l'abonnement, afin qu'il se poursuive au lieu de prendre fin. |
 | **Change contract start** | L'application a un abonnement, et uniquement pour les administrateurs globaux de DocBits | Modifie la date à partir de laquelle les jetons restants sont comptés par année de contrat. |
 
 La boîte de dialogue **Choose your plan** affiche une carte par plan disponible avec son nom et sa durée en jours. Un badge signale le plan actuellement **Active** et le plan **Recommended**. Utilisez **Cancel** pour quitter sans modification.
 
 > **Avertissement :** **Confirm** dans cette boîte de dialogue crée ou modifie un véritable abonnement pour votre organisation. Ne l'utilisez pas pour explorer la page.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-fr.png" alt="Abonnements aux fonctionnalités avec le menu Actions d'une application ouvert"><figcaption><p>Le menu Actions d'une application. N'utilisez pas Confirm dans la boîte de dialogue du plan pour explorer.</p></figcaption></figure>
 
 Un abonnement en cours d'annulation reste actif jusqu'à sa date de fin. Vérifiez la date de fin avant d'annuler une application dont vos processus dépendent.
 
@@ -82,13 +84,17 @@ Si aucun abonnement ne comporte de volume de jetons, la carte affiche **No activ
 
 ## Subscription Usage
 
-La section **Subscription Usage** (sous-titre : Monitor your token and workflow usage) est repliée au départ. Ouvrez-la pour voir ce que votre organisation a consommé sur une période.
+La section **Utilisation de l'abonnement** (sous-titre : Surveillez l'utilisation de vos jetons et de votre flux de travail) est repliée au départ. Ouvrez-la pour voir ce que votre organisation a consommé sur une période.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-20261207-fr.png" alt="Section Utilisation de l'abonnement ouverte avec le tableau d'utilisation par type, période et jetons"><figcaption><p>La section Utilisation de l'abonnement ouverte.</p></figcaption></figure>
 
 | Colonne | Description |
 | --- | --- |
 | **Type** | La catégorie d'utilisation. **Document** est toujours listée. **Workflow**, **Advanced Workflow** et **DocNet** ne sont listées que lorsque la fonction correspondante est activée pour votre organisation. |
-| **From / To** | La période pour laquelle l'utilisation est indiquée. |
-| **Tokens Used** | Jetons consommés pendant la période. |
-| **Remaining tokens** | Le crédit restant de votre abonnement actif. Cette valeur ne dépend pas de la période sélectionnée et peut être négative lorsque plus de jetons ont été utilisés que ceux inclus. |
+| **De / À** | La période pour laquelle l'utilisation est indiquée. |
+| **Tokens Utilisé** | Jetons consommés pendant la période. |
+| **Jetons Restants** | Le crédit restant de votre abonnement actif. Cette valeur ne dépend pas de la période sélectionnée et peut être négative lorsque plus de jetons ont été utilisés que ceux inclus. |
 
-Par défaut, le tableau couvre le mois civil en cours. Utilisez **Select** pour ouvrir un calendrier et choisir une autre plage, puis confirmez avec **OK** (ou quittez avec **Close**). La sélection d'un seul jour ne rapporte que ce jour. Pour trier, cliquez sur la petite flèche vers le haut ou vers le bas à côté du libellé de **Type**, **From**, **To** ou **Remaining tokens** ; un clic sur le libellé lui-même ne trie pas.
+Par défaut, le tableau couvre le mois civil en cours. Utilisez **Sélectionner** pour ouvrir un calendrier et choisir une autre plage, puis confirmez avec **OK** (ou quittez avec **Fermer**). La sélection d'un seul jour ne rapporte que ce jour. Pour trier, cliquez sur la petite flèche vers le haut ou vers le bas à côté du libellé de **Type**, **From**, **To** ou **Remaining tokens** ; un clic sur le libellé lui-même ne trie pas.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-fr.png" alt="Tableau Utilisation de l'abonnement avec le calendrier Sélectionner ouvert"><figcaption><p>Le calendrier Sélectionner pour choisir une autre période.</p></figcaption></figure>

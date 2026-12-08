@@ -37,16 +37,14 @@ Ces cas de formation expliquent les fonctions du rapport. Une recommandation ou 
 
 ## Paramètres du rapport
 
-Le rapport lit quatre paramètres d'organisation qu'un administrateur tient à jour :
-
-* **Settings → Module → Dashboards & Analytics** — ils définissent l'objectif et la vue des coûts ; un champ vide signifie que DocBits utilise la valeur par défaut.
+Le rapport lit quatre paramètres d'organisation qu'un administrateur tient à jour sous **Paramètres → Traitement des documents → Module → Dashboards & Analytics** (carte **Dashboards**). Les champs s'affichent lorsque **Analytics dashboard** est activé. Ils définissent l'objectif et la vue des coûts ; un champ vide signifie que DocBits utilise la valeur par défaut.
 
 | Paramètre | Valeur par défaut | Ce qu'il contrôle |
 | --- | --- | --- |
-| Touchless target | 70 % | La part de documents qui devraient passer sans intervention de traitement. Le rapport l'utilise comme marque cible dans le graphique du taux. |
+| Touchless target (pure rate) | 70 % | La part de documents qui devraient passer sans intervention de traitement. Le rapport l'utilise comme marque cible dans le graphique du taux. |
 | Minutes per AP intervention | 6 min | Le temps dont un employé AP a besoin pour corriger et libérer un document. |
-| Hourly cost | 40 | Le coût d'une heure de travail AP dans la devise ci-dessous. |
-| Currency | EUR | La devise de la vue des coûts, sous forme de code ISO 4217 à trois lettres comme `EUR`, `CHF` ou `USD`. DocBits stocke le code en majuscules et rejette une valeur qui n'est pas un code de devise ; une faute de frappe ne peut donc pas atteindre le rapport. |
+| Cost per AP hour | 40 | Le coût d'une heure de travail AP dans la devise ci-dessous. |
+| Currency (ISO code) | EUR | La devise de la vue des coûts, sous forme de code ISO 4217 à trois lettres comme `EUR`, `CHF` ou `USD`. DocBits stocke le code en majuscules et rejette une valeur qui n'est pas un code de devise ; une faute de frappe ne peut donc pas atteindre le rapport. |
 
 L'API revérifie les valeurs stockées et utilise la valeur par défaut pour une valeur avec laquelle elle ne peut pas travailler.
 

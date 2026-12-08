@@ -50,7 +50,7 @@ La carte **Bon de commande** (**Appariement et validation des bons de commande**
 
 ### Voir les règles de correspondance sous forme de diagramme
 
-DocBits peut dessiner l'ensemble de règles de correspondance des BC actif sous forme d'organigramme, afin que vous voyiez dans quel ordre les règles sont essayées et où la correspondance s'arrête. Activez **Correspondance des commandes côté serveur**, cliquez sur **Configurer les règles de correspondance des commandes d'achat**, puis sur **Ensemble de règles sous forme de diagramme**. Le diagramme, ses phases et un exemple détaillé sont décrits sur la page [Règles de Correspondance des Bons de Commande](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Pour le chemin suivi par un seul document, voir [Touchless Intelligence : Diagnostic du rapprochement avec le BC](../../../../touchless-po-matching-diagnosis.md).
+DocBits peut dessiner l'ensemble de règles de correspondance des BC actif sous forme d'organigramme, afin que vous voyiez dans quel ordre les règles sont essayées et où la correspondance s'arrête. Activez **Correspondance des commandes côté serveur**, cliquez sur **Configurer les règles de correspondance des commandes d'achat**, puis sur **Ensemble de règles sous forme de diagramme**. Le diagramme, ses phases et un exemple détaillé sont décrits sur la page [Règles de Correspondance des Bons de Commande](purchase-order/purchase-order-matching-rules.md#ensemble-de-regles-sous-forme-de-diagramme). Pour le chemin suivi par un seul document, voir [Touchless Intelligence : Diagnostic du rapprochement avec le BC](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### Paramètre de tolérance PO
 
@@ -96,7 +96,7 @@ Pour le **Module de création de mise en page**, voir le [Gestionnaire de mises 
 
 ## Vérification fiscale Vertex
 
-La carte **Vérification fiscale Vertex** contient **Vérification fiscale du sommet de conception**. Elle ouvre le Module de création de mise en page pour le formulaire que les utilisateurs voient lorsque DocBits compare la taxe du fournisseur à la taxe calculée par Vertex. Voir [Vérification fiscale Vertex](vertex-tax-verification.md) pour l'intégration, la tolérance et le résultat.
+La carte **Vérification fiscale Vertex** contient **Vérification fiscale du sommet de conception**. Elle ouvre le Module de création de mise en page pour le formulaire que les utilisateurs voient lorsque DocBits compare la taxe du fournisseur à la taxe calculée par Vertex. L'interrupteur **Vertex Tax Integration** se trouve sous **Paramètres → Third-party integrations → Vertex Tax** (la carte **Vertex Tax Integration** sous **Paramètres → Module → Order & Finance** ne fait que renvoyer vers cette page). Voir [Vérification fiscale Vertex](vertex-tax-verification.md) pour l'intégration, le déclencheur **Before Export** ou **Before Approval**, la tolérance et l'écran de résultat.
 
 ## Validation des factures électroniques
 

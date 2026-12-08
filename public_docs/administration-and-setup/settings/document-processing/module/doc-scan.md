@@ -36,7 +36,7 @@ Connectez-vous sur la page de connexion DocBits pour accéder à votre tableau d
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Page de connexion DocBits ouverte depuis le service local"><figcaption></figcaption></figure>
 
-Activez Doc Scan dans les paramètres, sous Modules.
+Activez Doc Scan en tant qu'administrateur sous **Paramètres → Traitement des documents → Module → Document Integration → Document Type** : activez **Document scan**. Une boîte de dialogue d'abonnement s'ouvre d'abord ; l'interrupteur reste désactivé tant que vous ne confirmez pas. Seuls les administrateurs de l'organisation peuvent modifier ce paramètre. Sans cet interrupteur, le bouton **Scan Document** n'est pas disponible sur le tableau de bord.
 
 <figure><img src="../../../../.gitbook/assets/image (210).png" alt="Paramètre du module Doc Scan"><figcaption></figcaption></figure>
 

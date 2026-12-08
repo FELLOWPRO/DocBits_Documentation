@@ -94,8 +94,8 @@ Avec **Comportement par défaut**, les tâches ouvertes restent ouvertes lorsqu'
 
 1. Allez dans **Paramètres**.
 2. Sélectionnez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale).
-3. Sélectionnez **Module**.
-4. Ouvrez la section **Type de document**.
+3. Sélectionnez **Module** et ouvrez **Document Integration**.
+4. Ouvrez la section **Document Type**.
 5. Activez **Tâches et notifications**.
 6. (Facultatif) Activez **Nombre de tâches dans le tableau de bord** pour afficher l'icône de tâche sur le tableau de bord.
 7. (Facultatif) Activez **Autoriser le filtre « Tous » pour les non-administrateurs** si tous les utilisateurs doivent voir toutes les tâches.

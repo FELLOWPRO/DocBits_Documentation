@@ -8,13 +8,13 @@ La section **Commande d'expédition PO** fournit un aperçu de l'état de livrai
 
 Pour activer cette fonctionnalité :
 
-1. Allez dans **Paramètres** → **Traitement des documents** → **Module** (groupe **Traitement des documents** de la barre latérale).
-2. Ouvrez la section **Bon de commande** (*Appariement et validation des bons de commande*).
-3.  Activez l'option **PO Ordre d'expédition**.
+1. Allez dans **Paramètres** → **Module** → **Commande et financement** (*Order & Finance*) (groupe **Traitement des documents** de la barre latérale). Seuls les administrateurs peuvent ouvrir cette page.
+2. Ouvrez la carte **Bon de commande** (*PO Matching & Validation*) ; elle est ouverte à votre arrivée.
+3.  Activez l'interrupteur **PO Ordre d'expédition**. Il est enregistré immédiatement et s'applique à toute l'organisation.
 
     <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-fr.png" alt="Section Bon de commande dans Paramètres → Traitement des documents → Module, avec l'interrupteur PO Ordre d'expédition" width="563"><figcaption><p>Paramètres → Traitement des documents → Module → Bon de commande</p></figcaption></figure></div>
 
-Cette même section contient deux autres interrupteurs : **Tableau de bord PO** ajoute un tableau de bord des bons de commande à la navigation, et **Tableau de bord de l'ordre d'expédition** ajoute un tableau de bord des ordres d'expédition qui liste les livraisons entrantes par ligne de commande.
+L'interrupteur ajoute uniquement le panneau **PO Ordre d'expédition** à l'écran de rapprochement des bons de commande ; il ne modifie aucune donnée et n'a aucun effet sur l'export. Le panneau a besoin des données de livraison de votre ERP et reste vide sans elles. La même carte contient deux interrupteurs associés qui fonctionnent indépendamment de celui-ci : **Tableau de bord PO** ajoute un tableau de bord des bons de commande au menu de gauche, et **Tableau de bord de l'ordre d'expédition** ajoute un tableau de bord des ordres d'expédition au menu de gauche.
 
 ## **Où cela apparaît**
 

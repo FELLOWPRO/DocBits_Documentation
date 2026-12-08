@@ -1,27 +1,27 @@
 # Extraction de codes-barres / QR
 
-{% hint style="info" %}
-**Associé :** Pour lire manuellement la valeur d'un code-barres/QR lors de la validation d'un document et l'affecter à un champ, voir [Affectation par code-barres](../barcode-assignment.md).
-{% endhint %}
-
 ## **Vue d'ensemble**
 
 Ce module extrait pendant le traitement les informations contenues dans **les codes-barres et les QR codes** présents dans les documents. Un seul interrupteur active l'extraction pour les deux types de codes. Les valeurs extraites peuvent servir au rapprochement, à la validation et à l'export, à l'affectation d'une valeur à un champ, ainsi qu'à la séparation de numérisations de plusieurs pages en documents distincts.
 
+{% hint style="info" %}
+**Associé :** pour lire manuellement la valeur d'un code-barres/QR pendant la validation d'un document et l'affecter à un champ, voir [Affectation par code-barres](../barcode-assignment.md).
+{% endhint %}
+
 ## Comment activer l'extraction de codes-barres / QR
 
-Pour activer la fonctionnalité, procédez ainsi :
+Pour activer la fonctionnalité Extraction de codes-barres / QR, procédez ainsi :
 
 1. **Ouvrez les Paramètres** :
    * Depuis le tableau de bord, allez dans **Paramètres**.
-   * Choisissez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale), puis **Module**.
+   * Choisissez **Traitement des documents** (groupe **Traitement des documents** de la barre latérale), puis **Module**, et ouvrez **Document Integration**.
 2. **Activez la fonctionnalité** :
-   * Faites défiler jusqu'à l'option **Extraction de codes-barres / QR**.
-   *   Basculez le curseur pour activer l'extraction.\
+   * Dans la carte **Document Type**, repérez l'option **Bar-Code/QR Code extraction**.
+   *   Basculez le curseur pour l'activer. Le champ **Select** apparaît alors ; choisissez les types de codes que DocBits doit lire.\
        \
 
 
-       <figure><img src="../../../../../.gitbook/assets/image (445).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../../../../.gitbook/assets/image (445).png" alt="Interrupteur Bar-Code/QR Code extraction avec le champ Select pour les types de codes"><figcaption></figcaption></figure>
 
 ## **Types de codes pris en charge**
 

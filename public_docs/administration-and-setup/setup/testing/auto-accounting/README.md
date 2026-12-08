@@ -4,9 +4,9 @@ Auto Accounting nécessite un module activé, des données comptables maîtresse
 
 ## Vérifier les paramètres du module
 
-1. Ouvrez **Paramètres → Module → Commande et financement** et développez **Comptabilité automatique**. L'ancien chemin **Document Processing → Module → Purchase Order / Auto Accounting** n'est plus le chemin affiché dans l'application actuelle.
+1. Ouvrez **Paramètres → Module → Commande et financement** (*Order & Finance*) (groupe **Traitement des documents** de la barre latérale) et développez la carte **Comptabilité automatique**. Chaque modification de cette page est enregistrée immédiatement.
 2. Choisissez le **Type** correspondant à votre système connecté (**LN** ou **M3**). Activez **Comptabilité automatique** uniquement lorsque les données maîtresses requises et la connexion sont prêtes.
-3. Une fois activé, sélectionnez la liste **Comptes** et les listes de dimensions appropriées à votre système. Pour LN, les champs visibles incluent **Dimension Range Dropdown** et **Nom de la liste de dimensions**. M3 propose d'autres champs. N'utilisez **Réinitialiser les données comptables lors de la modification d'un élément** que si un recalcul après la modification d'un élément est souhaité.
+3. Une fois activé, sélectionnez la liste **Accounts** et les listes de dimensions appropriées à votre système. Pour LN, les champs visibles sont **Dimension Range Dropdown** et **Dimension List Name**. Pour M3, ce sont **Dimension Range Dropdown**, **General Dropdown** et **PO Account List Name**. N'utilisez **Éliminer les lignes comptables lors de la modification des données fiscales** que si les utilisateurs doivent être invités à supprimer les lignes comptables existantes chaque fois que le montant net, le code de taxe ou le pays de taxe d'une ligne de taxe change.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-620-auto-accounting-off-fr.png" alt="Paramètres du module Commande et financement en français avec la comptabilité automatique désactivée et le Type réglé sur LN"><figcaption><p>La comptabilité automatique est désactivée dans l'organisation de test Sandbox.</p></figcaption></figure>
 

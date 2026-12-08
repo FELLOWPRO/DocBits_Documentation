@@ -2,65 +2,123 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-en.png" alt="Due Date Calculation settings"><figcaption><p>Due Date Calculation settings</p></figcaption></figure>
 
-The **Due Date Calculation** page (**Settings → Document Processing → Due Date Calculation**) controls how DocBits computes invoice due dates, discount (Skonto) due dates and payment terms from the payment-term codes found on invoices. For example, the code `N30` means net 30 days; the weekend setting below then decides what happens if the resulting date is a Saturday or Sunday. The discount due date follows the same logic from the discount terms (a discount, or *Skonto*, is a price reduction for early payment).
+The **Due Date Calculation** page (**Settings → Document Processing → Due Date Calculation**) controls how DocBits works out the due date of an invoice, the due date of its early-payment discount (*Skonto*, a price reduction for paying early) and the AP assignment code.
 
-The **Invoice Due Date Calculation** card holds the general settings. Use **Save** in its header to store changes to these settings. Further down the page are the discount and payment-term mapping tables and a reference of the supported formats.
+**How the calculation works**
 
-## Show Calculated Fields
+* DocBits calculates the **invoice due date** from the invoice date and the payment term stored for the matched supplier in your supplier master data. The payment term is not read from the invoice itself. For example, if the supplier has the term `N30` (net 30 days), the due date is 30 days after the invoice date.
+* The **discount due date** is calculated from the invoice date and the discount term found on the invoice. If the invoice shows none, DocBits falls back to the supplier's term.
+* The **AP assignment code** is taken from a custom field of the supplier master record (see below).
+* The calculation only runs after DocBits has matched a supplier and when the invoice has an invoice date. Without a supplier match or invoice date, nothing is calculated.
+* If one of these fields already contains a value, a (re)calculation overwrites it.
+* The weekend setting below is applied last, to the invoice due date and the discount due date alike.
 
-Enable **Show Calculated Fields** to make the auto-calculated invoice fields — due date, discount due date, payment terms and AP assignment code — appear in Field Settings and as variables in Quick Search and email templates. Custom document types are never affected.
+The page consists of the card **Invoice Due Date Calculation**, the two mapping cards **Discount Term Overwrites** and **Payment Term Overwrites**, and a reference of the supported formats. Click a column header in a table to sort it. Each card can be collapsed with its arrow.
+
+{% hint style="info" %}
+Not everything on this page is saved with the **Save** button. **Save** stores the weekend convention and the AP assignment code field. **Show Calculated Fields** and the mapping tables are saved immediately when you use them.
+{% endhint %}
 
 ## Invoice Due Date Calculation
 
+### Show Calculated Fields
+
+Enable **Show Calculated Fields** to make the calculated invoice fields (due date, discount due date, payment terms and AP assignment code) appear in Field Settings and as variables in Quick Search and email templates. Custom document types are never affected.
+
+* **Default:** off.
+* **Effect:** the switch is saved immediately, without **Save**. It only controls visibility. DocBits calculates the fields in any case, so switching it off does not stop the calculation.
+* **When to switch it on:** when you want to show these fields on the document, search for them, or use them in email templates.
+
 ### Weekend Handling
 
-Choose the **Weekend convention** to control how a due date that lands on a Saturday or Sunday is adjusted. This applies to **both** the invoice due date and the discount (Skonto) due date.
+Choose the **Weekend convention** to control how a due date that lands on a Saturday or Sunday is adjusted. This applies to **both** the invoice due date and the discount due date. The default is **None**. Use **Save** to store the choice.
 
 | Convention             | Effect                                                                    |
 | ---------------------- | ------------------------------------------------------------------------- |
-| **None**               | Keep the calendar date (no adjustment).                                   |
+| **None** (default)     | Keep the calendar date (no adjustment).                                   |
 | **Following**          | Move Sat/Sun to the next Monday.                                          |
 | **Preceding**          | Move Sat/Sun to the previous Friday.                                      |
 | **Nearest**            | Saturday → Friday, Sunday → Monday.                                       |
 | **Modified Following** | Next Monday, unless it crosses into the next month, then previous Friday. |
 
+Choose the convention that matches your payment run or your contracts. Moving a date earlier (**Preceding**) means paying before the contractual date, while moving it later (**Following**) can mean paying after it and missing a discount deadline.
+
 ### AP Assignment Code
 
-Select the **AP Assignment Code Field** to fill the AP assignment code of the invoice from the vendor's payment terms. The code can then be used to route invoices automatically, for example to different approvers or accounts payable groups, depending on the payment terms.
+Select the **AP Assignment Code Field** (Custom Field 1 to 10, default **Custom Field 2**). DocBits copies the value of this custom field from the matched supplier's master record, unchanged, into the AP assignment code of the invoice. The code can then be used to route invoices automatically, for example to different approvers or accounts payable groups. Use **Save** to store the choice.
+
+If you change the field, make sure the supplier master data holds the routing value in that field, otherwise the code stays empty or picks up the wrong value.
 
 ## Discount Term Overwrites
 
-Use **Discount Term Overwrites** to define your own meaning for a discount code. A **Prefix** is the beginning of the code as it appears on the invoice. The mapping assigns this prefix a discount percentage and a number of days, instead of the standard reading of the code (see Supported formats). Click **Add Mapping** to add a row with **Prefix**, **Percentage** and **Days**. To change or remove an existing mapping, open its row menu (⋮) and choose **Edit** or **Delete**.
+Use **Discount Term Overwrites** to define your own meaning for a discount code. Enter the complete discount code as it appears on the invoice (for example `143`). The mapping sets the percentage and the number of days for exactly this code. Leave **Percentage** or **Days** empty to keep the standard reading for that part (see Supported formats).
+
+Click **Add Mapping** to add a row with these fields:
+
+| Field          | Rule                            |
+| -------------- | ------------------------------- |
+| **Prefix**     | Required, up to 10 characters.  |
+| **Percentage** | 0 to 100.                       |
+| **Days**       | 0 to 365.                       |
+
+The table shows the columns **Prefix**, **Percentage**, **Days** and **Actions**. A percentage or number of days of 0 or less means no discount.
+
+* **Add:** adding a mapping takes effect immediately.
+* **Change:** there is no edit action. Click **Add Mapping** and enter the same prefix again: the existing row is overwritten.
+* **Remove:** open the row menu (⋮) and choose **Delete**, then confirm.
+
+Mappings apply to your organization only.
 
 ## Payment Term Overwrites
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-en.png" alt="Payment Term Overwrites"><figcaption><p>Payment Term Overwrites</p></figcaption></figure>
 
-Use **Payment Term Overwrites** to define your own meaning for a payment-term code, for example a code that is specific to one supplier. A row assigns the code a term type, a number of days and a description. Click **Add Mapping** to add a row with **Code**, **Term Type**, **Days** and **Description**, and use the row menu (⋮) to **Edit** or **Delete** a mapping.
+Use **Payment Term Overwrites** to define your own meaning for a payment-term code, for example a code that is specific to one supplier or your ERP. DocBits checks these mappings first, before the standard reading of a code. Click **Add Mapping** to add a row with these fields:
+
+| Field                   | Rule                                                                  |
+| ----------------------- | --------------------------------------------------------------------- |
+| **ERP Code** (column **Code**) | Required, up to 20 characters, stored in upper case.           |
+| **Term Type**           | See the table below. Default: Net (Standard).                         |
+| **Days**                | 0 to 365 (for Day of Month: 1 to 31).                                 |
+| **Description**         | Up to 100 characters.                                                 |
+
+| Term Type              | Meaning                                  |
+| ---------------------- | ---------------------------------------- |
+| **Net (Standard)**     | Due the given number of days after the invoice date. |
+| **Receipt (Immediate)**| Due on the invoice date.                 |
+| **DOM (Day of Month)** | Due on a fixed day of the month (1 to 31). |
+| **EOM (End of Month)** | Due at the end of the month plus the given days. |
+
+* **Add:** adding a mapping takes effect immediately.
+* **Change:** there is no edit action. Click **Add Mapping** and enter the same code again: the existing row is overwritten.
+* **Remove:** open the row menu (⋮) and choose **Delete**, then confirm.
 
 ## Supported formats
-
-<figure><img src="../../../.gitbook/assets/core6846-supported-formats-en.png" alt="Supported payment-term and discount formats"><figcaption><p>Supported payment-term and discount formats</p></figcaption></figure>
 
 DocBits recognises the following payment-term and discount-term codes.
 
 **Supported Payment Term Formats**
 
-| Format     | Example             | Meaning                |
-| ---------- | ------------------- | ---------------------- |
-| Infor M3   | `N90`, `N30`        | Net 90 / 30 days       |
-| Infor M3   | `NET`               | Due on receipt         |
-| Infor M3   | `M20`               | 20th of next month     |
-| Infor M3   | `E15`               | End of month + 15 days |
-| Infor ERP / SAP | `030`, `30`         | Net 30 days            |
-| Reversed   | `14N`, `30N`        | Net 14 / 30 days       |
-| Text Codes | `REC`, `DUE`, `COD` | Due on receipt         |
+| Format          | Example                                        | Meaning                                                                                      |
+| --------------- | ---------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Infor M3        | `N90`, `N30`, `B28`                            | Net 90 / 30 / 28 days                                                                        |
+| Infor M3        | `NET`                                          | Due on receipt                                                                               |
+| Infor M3        | `M20`                                          | 20th of the month (this month if the invoice date is before the 20th, otherwise next month)  |
+| Infor M3        | `E15`, `EOM`                                   | End of month + 15 days; end of month                                                         |
+| Infor ERP / SAP | `030`, `30`                                    | Net 30 days                                                                                  |
+| Reversed        | `14N`, `30N`, `15E`                            | Net 14 / 30 days; end of month + 15 days                                                     |
+| Text Codes      | `REC`, `DUE`, `COD`, `CIA`, `ZRO`, `PRO`, `CIP`, `IC1`, `IRC` | Due on receipt                                                        |
 
-**Discount Term Format** — discount terms encode early-payment discounts as 3-digit codes: the first digit is the discount percentage, the last two are the days within which to pay.
+Placeholder values such as `-`, `XXX`, `ZZZ`, `TBD` and `PND` are ignored.
 
-| Code  | Meaning                            |
-| ----- | ---------------------------------- |
-| `210` | 2% discount if paid within 10 days |
-| `130` | 1% discount if paid within 30 days |
-| `545` | 5% discount if paid within 45 days |
-| `0`   | No discount                        |
+**Discount Term Format**
+
+The digits before the last two are the discount percentage, the last two digits are the days within which to pay. The built-in special prefixes are `5` = 0.5%, `8` = 10% and `9` = no discount.
+
+| Code  | Meaning                              |
+| ----- | ------------------------------------ |
+| `210` | 2% discount if paid within 10 days   |
+| `314` | 3% discount if paid within 14 days   |
+| `510` | 0.5% discount if paid within 10 days |
+| `545` | 0.5% discount if paid within 45 days |
+| `0`   | No discount                          |

@@ -56,9 +56,9 @@ To connect at the tenant (organisation) level via an Azure app registration, cho
 
 ### Method 2 — Forward emails to DocBits (Inbound Emails)
 
-This method needs the **Inbound Email** module to be switched on first. Go to **Settings → Document Processing → Module**, open the **Document Type** section, find **Inbound Email** and enable the toggle.
+This method needs the **Inbound Emails** switch to be turned on first. Go to **Settings → Document Processing → Module → Document Integration**, open the **Document Type** card, find **Inbound Emails** and enable the toggle. The switch saves immediately.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Enabling the Inbound Email module"><figcaption><p>Enable <strong>Inbound Email</strong> under Settings → Document Processing → Module.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Enabling the Inbound Emails switch"><figcaption><p>Enable <strong>Inbound Emails</strong> under Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
 Once enabled, an **Inbound Emails** section appears under **Settings → Document Processing → Import**. It gives you everything needed to receive forwarded documents:
 

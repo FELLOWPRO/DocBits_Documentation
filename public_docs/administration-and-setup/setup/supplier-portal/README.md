@@ -14,9 +14,9 @@ An administrator explains the portal option and plan selection, invitation prepa
 
 ## Admin: enable the portal
 
-1. In Settings, open Modules and select **Document Integration**.
-2. Expand **Shipping & Supplier** and enable **Supplier Portal**.
-3. If an activation dialog appears, review the displayed plan and confirm the activation you need.
+1. Go to **Settings → Document Processing → Module → Document Integration** (sidebar group **Document Processing**).
+2. Expand the **Shipping & Supplier** card and enable **Supplier Portal**.
+3. A subscription dialog opens when you switch it on. Review the displayed plan and confirm; the setting is saved only after you confirm. Switching it off saves directly.
 
 <figure><img src="../../../.gitbook/assets/dbdc-186-module-en-20261030.png" alt="Shipping and Supplier module with Supplier Portal enabled in the example organisation."><figcaption><p>The Supplier Portal option is already enabled in this example. The switch controls organisation availability; it does not send an invitation or register a supplier.</p></figcaption></figure>
 

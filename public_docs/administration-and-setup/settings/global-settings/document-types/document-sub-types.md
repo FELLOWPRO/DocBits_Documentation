@@ -15,11 +15,11 @@
 1. 前往 **设置 → 文档处理 → 文档类型**。
 2. 在文档类型的卡片上，选择 **文档子类型**。
 
-<figure><img src="../../../../.gitbook/assets/document-types-list-en.png" alt="文档类型设置页面，显示发票卡片及其操作行，包含布局、字段、表格、验证规则、转换规则、脚本、模型训练、电子文档、文档子类型和日志"><figcaption>文档子类型是每张文档类型卡片上的操作之一。</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-zh.png" alt="文档类型设置页面，显示发票卡片及其操作行，包含布局、字段、表格、验证规则、转换规则、脚本、模型训练、电子文档、文档子类型和日志"><figcaption>文档子类型是每张文档类型卡片上的操作之一。</figcaption></figure>
 
 该页面列出该文档类型的子类型，以及它们的 **名称** 和每个子类型可用的 **操作**。
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="文档子类型页面，带有新建按钮以及名称和操作列"><figcaption>所选文档类型的子类型；没有子类型的文档类型会显示空列表。</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-zh.png" alt="发票文档类型的文档子类型页面，带有新的按钮以及名称和行动列；列表为空，显示“未找到记录！”"><figcaption>所选文档类型的子类型；没有子类型的文档类型会显示空列表。</figcaption></figure>
 
 ## 子类型上的操作
 
@@ -41,6 +41,6 @@
 3. 为子类型输入 **标题**。两个字段均为必填。
 4. 选择 **保存** 创建子类型，或选择 **取消** 离开而不创建。
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="创建新的子文档类型对话框，包含名称和标题字段以及取消和保存按钮"><figcaption>在“创建新的子文档类型”对话框中创建新的子类型。</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-zh.png" alt="创建新的子文档类型对话框，包含名称和标题字段、名称只能包含字符和下划线的提示，以及取消和保存按钮"><figcaption>在“创建新的子文档类型”对话框中创建新的子类型。</figcaption></figure>
 
 保存后，新子类型会出现在列表中。其字段、布局和脚本不在 **新建** 对话框中设置；请打开该行的 **操作** 菜单并按照[配置子类型](configure-subtypes.md)操作。如需复制或删除子类型，请参阅[使用操作](using-actions.md)。

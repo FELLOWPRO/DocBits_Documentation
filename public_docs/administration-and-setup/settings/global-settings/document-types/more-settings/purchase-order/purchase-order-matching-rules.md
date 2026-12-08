@@ -28,7 +28,7 @@ PO 匹配规则决定发票行如何与采购订单行配对，以及数值偏�
 2. 在 **Purchase Order** 卡片中启用 **PO match server side**。
 3. 点击开关旁边的 **Configure PO Matching Rules**。
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="显示 PO match server side 和 Configure PO Matching Rules 的采购订单卡片"><figcaption><p>采购订单卡片。<strong>Configure PO Matching Rules</strong> 位于 <strong>PO match server side</strong> 旁边。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-zh.png" alt="文档类型设置中已展开的采购订单卡片，包含 PO 匹配服务器端（带有配置采购订单匹配规则链接）、仅限可匹配的采购订单行、允许在收货前预付款等选项"><figcaption><p>采购订单卡片。<strong>Configure PO Matching Rules</strong> 位于 <strong>PO match server side</strong> 旁边。</p></figcaption></figure>
 
 ## 页面概览
 

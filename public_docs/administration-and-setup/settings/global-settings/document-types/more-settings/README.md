@@ -4,7 +4,7 @@
 
 **更多设置**包含属于某一种文档类型的选项，例如发票。在此处启用的设置仅适用于该文档类型。本页面由多个可折叠卡片组成，每张卡片对应一个主题。展开卡片即可查看其中的设置。
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview.png" alt="发票文档类型的“更多设置”页面，带有十张已折叠的卡片，从 Purchase Order 到 Duplicate Detection"><figcaption><p>“更多设置”页面中的卡片，当前均已折叠。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-zh.png" alt="发票文档类型的“更多设置”页面，带有十一张已折叠的卡片：采购订单、管理布局、自定义验证规则、转换规则、批准与拒绝、Vertex 税核实、电子发票验证、表格提取、总金额验证、导出设置和重复检测"><figcaption><p>发票的“更多设置”页面中的卡片，当前均已折叠。</p></figcaption></figure>
 
 ## 如何访问
 
@@ -31,7 +31,7 @@
 
 **Purchase Order** 卡片（**PO Matching & Validation**）用于控制此类型的文档如何与采购订单匹配。
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="包含多个开关的 Purchase Order 卡片"><figcaption><p>包含各项选项的 Purchase Order 卡片。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-zh.png" alt="已展开的采购订单卡片，包含采购订单、PO 匹配服务器端（带有配置采购订单匹配规则链接）、布局构建器中的采购订单表、自动检查采购订单更新、仅限可匹配的采购订单行、允许在收货前预付款等开关，下方为采购订单容差设置"><figcaption><p>包含各项选项的采购订单卡片。</p></figcaption></figure>
 
 * [**Purchase Order**](purchase-order/purchase-order.md)：切换是否在“Purchase Order Matching”屏幕中处理该文档。你也可以指定匹配所依据的数量。
 * [**PO match server side**](purchase-order/purchase-order-matching-rules.md)：使用可配置的规则集进行匹配。点击 **Configure PO Matching Rules** 可打开[规则页面](purchase-order/purchase-order-matching-rules.md)。
@@ -82,7 +82,7 @@ Purchase Order 卡片下方紧接着有三张卡片：
 
 **Approval & Rejection** 卡片包含审批工作流，以及用户在审核或拒绝文档时看到的表单。
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval.png" alt="Approval and Rejection 卡片"><figcaption><p>Approval &#x26; Rejection 卡片。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-zh.png" alt="已展开的批准与拒绝卡片，导出前审批已开启，并包含导出前需批准 V2、第二次批准、批准印章、批准历史、设计评审表和设计拒绝表选项"><figcaption><p>批准与拒绝卡片，导出前审批已开启。</p></figcaption></figure>
 
 * **Approve before export**：文档必须先获得审批才能导出；在此之前它们会等待审核人处理。点击 **Design Approval Form** 可打开用于审批屏幕的 **Layout Builder**。开启之前，请确保审核人和权限已就绪。
 * **Approve before export V2**：启用 Approval V2，以动态字段替代静态字段。仅当 **Approve before export** 开启时才会出现。
@@ -112,9 +112,11 @@ Purchase Order 卡片下方紧接着有三张卡片：
 
 **Total Amount Validation** 卡片设置文档的计算总金额与提取总金额的比较严格程度：完全匹配，或以金额或百分比表示的容差。该卡片适用于 Invoice、Order Confirmation、Credit Note 和 Customer Orders。请参阅 [Total Amount Validation](total-amount-validation.md)。
 
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-zh.png" alt="已展开的总金额验证卡片，开关“允许总金额存在一定的容差范围”已开启，并带有最大差异和单元字段"><figcaption><p>总金额验证卡片，容差已开启。</p></figcaption></figure>
+
 ## 导出设置 <a id="export-settings"></a>
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings.png" alt="Export Settings 卡片"><figcaption><p>Export Settings 卡片。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-zh.png" alt="已展开的导出设置卡片，包含多路导出、带有导出文件格式下拉列表的导出 PDF 格式以及替代导出"><figcaption><p>导出设置卡片。</p></figcaption></figure>
 
 * **Multiple Export**：允许该文档类型有多个导出配置。默认关闭；未开启时，同一文档类型的第二个导出配置会被拒绝。请谨慎使用：多个导出到同一 ERP 的配置可能造成重复过账。
 * **Export PDF Format**：**Export File Format** 用于设置导出文档时使用的 PDF 格式，例如 **Original Document**。

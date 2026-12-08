@@ -2,7 +2,7 @@
 
 **采购订单**卡片末尾的三项设置用于决定哪些用户可以看到 PO 匹配快捷操作，以及哪些文档在匹配后可以自行导出。每次仅适用于一种文档类型。
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options.png" alt="文档类型设置中的采购订单卡片，包含所有 PO 选项"><figcaption><p>采购订单卡片。下方的三个选项是最后三行。</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-zh.png" alt="文档类型设置中已展开的采购订单卡片，包含 PO 匹配服务器端（带有配置采购订单匹配规则链接）、仅限可匹配的采购订单行、允许在收货前预付款等选项"><figcaption><p>采购订单卡片。下方的三个选项是最后三行。</p></figcaption></figure>
 
 ## 允许自动导出无法匹配采购订单行的文档
 

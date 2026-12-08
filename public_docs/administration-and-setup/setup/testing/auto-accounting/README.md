@@ -4,13 +4,13 @@ Auto Accounting benötigt ein aktiviertes Modul, buchhalterische Stammdaten und 
 
 ## Einstellungen des Moduls prüfen
 
-1. Öffnen Sie **Einstellungen → Modul → Order & Finance** (Seitenleistengruppe **Dokumentenverarbeitung**) und klappen Sie die Karte **Auto accounting** auf. Jede Änderung auf dieser Seite wird sofort gespeichert.
-2. Wählen Sie den **Type** Ihres angebundenen Systems (**LN** oder **M3**). Schalten Sie **Auto accounting** erst ein, wenn die erforderlichen Stammdaten und die Anbindung bereit sind.
-3. Wählen Sie im eingeschalteten Zustand die Liste **Accounts** und die zu Ihrem System passenden Dimensionslisten. Bei LN sind die sichtbaren Felder **Dimension Range Dropdown** und **Dimension List Name**. Bei M3 sind es **Dimension Range Dropdown**, **General Dropdown** und **PO Account List Name**. Nutzen Sie **Kontierungszeilen bei Änderung der Steuerdaten löschen** nur, wenn Benutzer gefragt werden sollen, ob die vorhandenen Kontierungszeilen entfernt werden, sobald sich Nettobetrag, Steuercode oder Steuerland einer Steuerzeile ändern.
+1. Öffnen Sie **Einstellungen → Module → Bestellung & Finanzen** (Seitenleistengruppe **Dokumentenverarbeitung**) und klappen Sie die Karte **Auto Accounting** auf. Jede Änderung auf dieser Seite wird sofort gespeichert.
+2. Wählen Sie den **Typ** Ihres angebundenen Systems (**LN** oder **M3**). Schalten Sie **Auto Accounting** erst ein, wenn die erforderlichen Stammdaten und die Anbindung bereit sind.
+3. Wählen Sie im eingeschalteten Zustand die Liste **Konten** und die zu Ihrem System passenden Dimensionslisten. Bei LN sind die sichtbaren Felder **Abmessungsbereich Dropdown** und **Dimension List Name**. Bei M3 sind es **Abmessungsbereich Dropdown**, **Allgemeines Dropdown** und **PO Kontoliste Name**. Nutzen Sie **Kontierungszeilen bei Änderung der Steuerdaten löschen** nur, wenn Benutzer gefragt werden sollen, ob die vorhandenen Kontierungszeilen entfernt werden, sobald sich Nettobetrag, Steuercode oder Steuerland einer Steuerzeile ändern.
 
 <figure><img src="../../../../.gitbook/assets/testing-auto-accounting-off-de-20261010.png" alt="Deutsche Modul-Einstellungen Bestellung & Finanzen mit ausgeschaltetem Auto accounting und Typ LN"><figcaption><p>Auto accounting ist in der deutschen Sandbox-Testorganisation ausgeschaltet.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/testing-auto-accounting-on-de-20261010.png" alt="Deutsche Modul-Einstellungen Bestellung & Finanzen vorübergehend aktiviert, mit Konto- und Dimensionsauswahl"><figcaption><p>Die Felder, die bei aktivierter Einstellung sichtbar werden. Nach der Aufnahme wurde die Einstellung wieder ausgeschaltet; es wurden keine Konten oder Dimensionen konfiguriert.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-de.png" alt="Die Karte Auto Accounting mit eingeschaltetem Schalter und Typ M3, mit den Listen Konten, Abmessungsbereich Dropdown, Allgemeines Dropdown und PO Kontoliste Name sowie dem Schalter Kontierungszeilen bei Änderung der Steuerdaten löschen."><figcaption><p>Die Felder, wenn Auto Accounting eingeschaltet und der Typ M3 ist.</p></figcaption></figure>
 
 ## Test mit einer eingerichteten Rechnung
 

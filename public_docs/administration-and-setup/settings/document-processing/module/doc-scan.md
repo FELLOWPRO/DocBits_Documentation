@@ -36,9 +36,9 @@ Melden Sie sich auf der DocBits-Anmeldeseite an, um Ihr Dashboard aufzurufen.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Über den lokalen Dienst aufgerufene DocBits-Anmeldeseite"><figcaption></figcaption></figure>
 
-Aktivieren Sie Doc Scan als Administrator unter **Einstellungen → Modul → Document Integration → Document Type** (Seitenleistengruppe **Dokumentenverarbeitung**): Schalten Sie **Document scan** ein. Zuerst öffnet sich ein Abonnementdialog; der Schalter bleibt ausgeschaltet, bis Sie bestätigen. Nur Organisationsadministratoren können diese Einstellung ändern. Ohne den Schalter ist die Schaltfläche **Scan Document** im Dashboard nicht verfügbar.
+Aktivieren Sie Doc Scan als Administrator unter **Einstellungen → Module → Dokumentenintegration → Dokumenttyp** (Seitenleistengruppe **Dokumentenverarbeitung**): Schalten Sie **Scannen von Dokumenten** ein. Zuerst öffnet sich ein Abonnementdialog; der Schalter bleibt ausgeschaltet, bis Sie bestätigen. Nur Organisationsadministratoren können diese Einstellung ändern. Ohne den Schalter ist die Schaltfläche **Scan Document** im Dashboard nicht verfügbar.
 
-<figure><img src="../../../../.gitbook/assets/image (210).png" alt="Doc-Scan-Moduleinstellung"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-de.png" alt="Der Schalter Scannen von Dokumenten in der Karte Dokumenttyp unter Einstellungen → Module → Dokumentenintegration, eingeschaltet."><figcaption><p>Der Schalter <strong>Scannen von Dokumenten</strong> in der Karte Dokumenttyp.</p></figcaption></figure>
 
 ## Netzwerkeinstellungen der FRITZ!Box
 

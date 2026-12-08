@@ -56,9 +56,9 @@ Die **Dokumentenweiterleitung** legt fest, wohin die importierten Dokumente gehe
 
 ### Methode 2 — E-Mails an DocBits weiterleiten (Eingehende E-Mails)
 
-Für diese Methode muss zuerst der Schalter **Inbound Emails** eingeschaltet sein. Gehen Sie zu **Einstellungen → Modul → Document Integration** (Seitenleistengruppe **Dokumentenverarbeitung**), öffnen Sie die Karte **Document Type**, suchen Sie **Inbound Emails** und aktivieren Sie den Schalter. Der Schalter wird sofort gespeichert.
+Für diese Methode muss zuerst der Schalter **Eingehende E-Mails** eingeschaltet sein. Gehen Sie zu **Einstellungen → Module → Dokumentenintegration** (Seitenleistengruppe **Dokumentenverarbeitung**), öffnen Sie die Karte **Dokumenttyp**, suchen Sie **Eingehende E-Mails** und aktivieren Sie den Schalter. Der Schalter wird sofort gespeichert.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1-de.png" alt="Aktivieren des Schalters Inbound Emails"><figcaption><p>Aktivieren Sie <strong>Inbound Emails</strong> unter Einstellungen → Modul → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-de.png" alt="Der Schalter Eingehende E-Mails in der Karte Dokumenttyp unter Einstellungen → Module → Dokumentenintegration, eingeschaltet."><figcaption><p>Aktivieren Sie <strong>Eingehende E-Mails</strong> unter Einstellungen → Module → Dokumentenintegration.</p></figcaption></figure>
 
 Sobald er eingeschaltet ist, erscheint unter **Einstellungen → Import** (Seitenleistengruppe **Dokumentenverarbeitung**) ein Abschnitt **Eingehende E-Mails**. Er enthält alles, was zum Empfang weitergeleiteter Dokumente nötig ist:
 

@@ -69,11 +69,21 @@ Ouvrez l’engrenage **Paramètres avancés** à droite de la barre de recherche
 
 Les statuts de traitement indiquent des étapes telles que l’OCR, la classification ou l’export. **Prêt pour la validation** signifie que le document peut être vérifié. Les statuts d’approbation indiquent une approbation en attente. **Terminé** indique que l’export du document est achevé. Cliquez sur le statut **Erreur** pour consulter les détails disponibles.
 
-Si des durées de traitement sont disponibles, survolez un statut pour voir les phases et leur durée. Une icône de doublon apparaît pour les documents ayant des doublons possibles ; ouvrez-la pour comparer les documents associés.
+Si des durées de traitement sont disponibles, survolez un statut pour voir les phases et leur durée. Une icône orange de doublons (infobulle **Afficher les factures en double**) apparaît pour les documents ayant des doublons possibles ; ouvrez-la pour comparer les documents associés.
 
-Ouvrez une ligne pour travailler dans l’écran de validation. Le menu d’actions propose les opérations autorisées : attribution, téléchargement, historique ou redémarrage du traitement. Les variantes de téléchargement dépendent du document et peuvent inclure des annotations ou des formats de facture électronique.
+Ouvrez une ligne pour travailler dans l’écran de validation. Le menu d’actions propose les opérations autorisées : attribution, téléchargement, historique ou redémarrage du traitement. Les variantes de téléchargement dépendent du document et peuvent inclure des annotations ou des formats de facture électronique. Chaque entrée du menu, avec ses conditions et ses effets, est expliquée dans [Actions de ligne](row-actions.md).
 
 Cochez plusieurs documents et ouvrez le menu de l’en-tête pour les actions groupées autorisées : attribution, fusion, redémarrage, relance d’export ou suppression. Vérifiez la sélection et chaque confirmation. Ces actions peuvent modifier les documents ; enregistrer une vue change uniquement la présentation de la liste.
+
+## Registres des documents
+
+Ouvrez le menu **Actions** de la ligne et choisissez **Registres des documents** pour voir ce qui est arrivé à un document. Toutes les autres actions de ligne sont décrites dans [Actions de ligne](row-actions.md).
+
+La fenêtre liste les entrées enregistrées en quatre colonnes : **Modified By/On**, **Description**, **Previous Status** et **Current Status**. Si rien n’a été enregistré pour le document, elle affiche **No Record Found!**.
+
+Élargissez ou réduisez une colonne en faisant glisser le séparateur entre deux en-têtes. Lorsque la fenêtre est plus étroite que le tableau, faites défiler latéralement pour atteindre la dernière colonne ; l’en-tête reste visible pendant le défilement des lignes. Une description tronquée dans sa cellule s’affiche en entier lorsque vous la survolez.
+
+Fermez la fenêtre avec le X de sa barre de titre.
 
 ## Enregistrer un tableau de bord personnel
 

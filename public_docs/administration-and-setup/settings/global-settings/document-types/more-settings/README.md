@@ -100,7 +100,7 @@ For the Invoice document type, expand the **Vertex Tax Verification** card and u
 
 <figure><img src="../../../../../.gitbook/assets/dbdc-805-vertex-tax-verification-en-20261101.png" alt="Current English Vertex Tax Verification card for the Invoice document type with its Design link"><figcaption><p>Current English Invoice More Settings card with Design Vertex Tax Verification.</p></figcaption></figure>
 
-The **Vertex Tax Integration** switch is in **Settings → Module → Order & Finance**. See [Vertex Tax Verification](vertex-tax-verification.md) for integration setup, the **Before Export** or **Before Approval** trigger, tolerance settings and the verification result screen.
+The **Vertex Tax Integration** switch is in **Settings → Third-party integrations → Vertex Tax** (the **Vertex Tax Integration** card under **Settings → Module → Order & Finance** only links to it). See [Vertex Tax Verification](vertex-tax-verification.md) for integration setup, the **Before Export** or **Before Approval** trigger, tolerance settings and the verification result screen.
 
 ## E-Invoice Validation
 

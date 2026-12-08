@@ -8,28 +8,63 @@
 
 Modules are optional features that you switch on or off for your organization. Switching a module on makes its function available to users; some modules also need further setup or an additional subscription, as noted below.
 
-Open them under **Settings → Document Processing → Module** (sidebar group **Document Processing**). The modules are spread over three pages: **Order & Finance**, **Dashboards & Analytics** and **Document Integration**. Where a module has its own guide, it is linked in the tables.
+Open them under **Settings → Module** (sidebar group **Document Processing**). The modules are spread over three pages: **Order & Finance**, **Dashboards & Analytics** and **Document Integration**. Only administrators can open these pages. Where a module has its own guide, it is linked in the tables.
 
-Each page consists of cards that you can open and close. The search field **Search Settings** above the menu dims the cards that do not match. Switches save immediately: there is no **Save** button, and a message confirms each change. Only organisation administrators can open these pages.
+{% hint style="info" %}
+**Changes are saved at once.** Every switch and list on these pages is saved the moment you change it, and a short confirmation appears. There is no page-level **Save** button; the exceptions are named in the tables. Settings apply to the whole organization, not to a single document type. Use **Search Settings** to find a setting: cards without a match are dimmed.
+{% endhint %}
 
 Switches that start a paid function (**Workflow Builder**, **Document scan**, **DocBits Operator**, **AI Workforce**, **Supplier Portal** and **BOD Connection Stream**) first show a confirmation or plan dialog. The switch stays off until you confirm. Check the plan and your contract terms in the dialog.
 
-## Purchase Order
+## Order & Finance
 
-PO Matching & Validation settings.
+This page controls everything around purchase orders, accounting and customer orders. It has four cards. **Purchase Order** is open when you arrive; the others are collapsed until you click them:
 
-| Setting | Description |
-|---------|-------------|
-| **Auto Export if PO matched 100%** | Automatically exports the document when PO matching reaches 100%. See [Auto Export if PO matched 100%](auto-export-if-po-matched-100.md). |
-| **PO Dashboard** | Enables the Purchase Order dashboard. Includes a **PO Date Limit** field to restrict PO data by date. |
-| **PO Shipment Order** | Enables shipment order processing linked to purchase orders. See [PO Shipment Order](po-shipment-order-setting.md). |
-| **Shipment Order Dashboard** | Enables a dedicated dashboard for shipment orders. |
+| Card | What it is for |
+|------|----------------|
+| **Purchase Order** (*PO Matching & Validation*) | Auto export after PO matching, the PO and shipment dashboards, the shipment panel in PO matching |
+| **Auto accounting** | Automatic account assignment for invoices |
+| **Vertex Tax Integration** | Only a notice: Vertex is configured under **Settings → Third-party integrations** |
+| **Order Intake** | Customer orders by e-mail or pasted text. Shown only if your organization has AI Workforce (DocNet). See [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-## Auto Accounting
+### Purchase Order
 
-| Setting | Description |
-|---------|-------------|
-| **Auto Accounting** | Enables automatic accounting for documents. Select the ERP type (for example Infor ERP / SAP or M3). |
+Use this card to decide how far purchase order matching may act on its own and which purchase order dashboards your users see. All switches are off until you switch them on.
+
+| Setting | Default | What it does | Who should change it |
+|---------|---------|--------------|----------------------|
+| **Auto Export if PO matched 100%** | Off | Lets DocBits export an invoice by itself right after **Auto Match** on the Purchase Order matching screen. When a user opens the matching screen (from the **PO** button in the validation screen or from the dashboard), DocBits matches the invoice with the purchase order and, if the match is complete and nothing is pending, exports it without another click. It does not change how documents are exported during import or in DocFlow workflows. Invoices are then exported without a human look at the match, so enable it only when your matching rules are reliable. See [Auto Export if PO matched 100%](auto-export-if-po-matched-100.md). | A finance administrator who trusts the PO matching rules |
+| **PO dashboard** | Off | Adds the **Purchase Order** dashboard to the left menu. It changes no data. | Administrators |
+| **PO Date Limit** | Empty | Appears next to the **PO dashboard** switch while that switch is on. Suppliers who open their purchase orders in the supplier portal see only purchase orders created after this date. Click the calendar, pick the date and click **Save**; click **Close** to leave without saving. Empty means that all purchase orders are shown. It does not filter your own dashboard. | Administrators who work with the supplier portal |
+| **PO Shipment Order** | Off | Shows the **PO Shipment Order** panel (shipped, invoiced and open quantity per item) on the Purchase Order matching screen. It needs delivery data from your ERP and has no effect on export. See [PO Shipment Order](po-shipment-order-setting.md). | Administrators whose ERP delivers goods-receipt data |
+| **Shipment Order Dashboard** | Off | Adds the **Shipment Order** dashboard to the left menu. It works independently of **PO Shipment Order**. | Administrators |
+
+Besides **Auto Export if PO matched 100%**, each document type has its own permission **Auto Match and Export permission** (document type **More settings → Purchase Order**). Check both when auto export does not behave as expected.
+
+### Auto accounting
+
+Auto accounting proposes account and dimension assignments for invoices. Switch it on only when the master data for your ERP is available. The info icon next to the switch reminds you that it works for **invoices** only.
+
+| Setting | Default | What it does |
+|---------|---------|--------------|
+| **Auto accounting** | Off | Makes the **Auto Accounting** action available on invoices. |
+| **Type** | LN | Your accounting model, **LN** or **M3**. It decides which fields appear below. If the type was never saved, **LN** is shown, so check the type before you switch Auto accounting on; a wrong type breaks the account assignment. |
+| **Accounts** | Empty | The master-data list that holds your accounts, for example *chartofaccounts*. Appears when Auto accounting is on. |
+| **Dimension Range Dropdown** | Empty | The master-data list with the dimension ranges. Shown for both types; can be cleared with the x. |
+| **Dimension List Name** (LN only) | Empty | The master-data list with the dimensions. |
+| **General Dropdown** (M3 only) | Empty | The master-data list with the general dimensions. Can be cleared. |
+| **PO Account List Name** (M3 only) | Empty | The master-data list with the accounts used for PO-based bookings. |
+| **Clear accounting lines when tax data is edited** | Off | On: if an invoice already has accounting lines and a user changes **Net Amount**, **Tax Code** or **Tax Country** of a tax line, DocBits asks for confirmation and then removes the accounting lines, so that no outdated lines are exported. **Cancel** keeps the original value. Off: such edits leave the lines unchanged. Changing the **Invoice Sub Type** always clears the lines. Users lose manual accounting work when they confirm. |
+
+The lists you can choose come from the master data you import under **Settings → Lookup Master Data**. See the guides for [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) and [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), and the [test guide](../../../setup/testing/auto-accounting/README.md).
+
+### Vertex Tax Integration
+
+The **Vertex Tax Integration** card on this page no longer holds any fields. It shows the note *Vertex Tax is now configured under Third-party integrations* and the button **Open Vertex Tax**, which takes you to **Settings → Third-party integrations → Vertex Tax** (sidebar group **System & Administration**). Connection data, tolerance and trigger are described in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+
+### Order Intake
+
+The **Order Intake** card controls the agent that turns customer orders into checked sales orders: activation, which mismatches the agent may ask the customer about, what it may send or export on its own, required order data, matching thresholds, the price check and the ERP export. Every item is explained in [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate).
 
 ## Dashboards
 
@@ -159,12 +194,6 @@ The **Analytics** card has one switch, **Use PostgreSQL for Quality Analytics**.
 | Real-time updates | Immediate | Refreshed every 15 minutes |
 
 The default is off. Switch it on if you want trends and the list of worst-performing fields. Leave it off if you only need the live view.
-
-## Vertex Tax Integration
-
-| Setting | Description |
-|---------|-------------|
-| **Vertex Tax Integration** | Enables Vertex tax calculation. Configure **Base URL**, **Client ID**, and **Client Secret**. Use **Test Connection** to verify. |
 
 ## Video tutorial: Settings hub and modules
 

@@ -8,15 +8,15 @@ The **PO Shipment Order** section provides a breakdown of delivery and invoicing
 
 To activate this feature:
 
-1. Go to **Settings** → **Document Processing** → **Module** (sidebar group **Document Processing**).
-2. Open the **Purchase Order** section (*PO Matching & Validation*).
-3.  Enable the **PO Shipment Order** option.\
+1. Go to **Settings** → **Module** → **Order & Finance** (sidebar group **Document Processing**). Only administrators can open this page.
+2. Open the **Purchase Order** card (*PO Matching & Validation*); it is open when you arrive.
+3.  Enable the **PO Shipment Order** switch. It is saved at once and applies to the whole organization.\
     \
 
 
     <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting.png" alt="Purchase Order section in Settings → Document Processing → Module with the PO Shipment Order switch" width="563"><figcaption><p>Settings → Document Processing → Module → Purchase Order</p></figcaption></figure></div>
 
-The same section holds two related switches: **PO dashboard** adds a Purchase Order dashboard to the navigation, and **Shipment Order Dashboard** adds a Shipment Order dashboard that lists incoming deliveries per Purchase Order item.
+The switch only adds the **PO Shipment Order** panel to the Purchase Order Matching screen; it changes no data and has no effect on export. The panel needs delivery data from your ERP, so it stays empty without it. The same card holds two related switches that work independently of it: **PO dashboard** adds a Purchase Order dashboard to the left menu, and **Shipment Order Dashboard** adds a Shipment Order dashboard to the left menu.
 
 ## **Where It Appears**
 

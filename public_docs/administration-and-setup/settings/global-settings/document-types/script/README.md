@@ -1,6 +1,6 @@
 # Script
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-pt.png" alt="Lista de scripts de um tipo de documento com os cartões dos scripts, os controlos de pesquisa e filtro e o botão Novo"><figcaption><p>A lista de scripts de um tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-pt.png" alt="Lista de scripts de um tipo de documento com os cartões dos scripts, a ordem de execução, o gatilho, a versão e o interruptor Ativo, além dos controlos de pesquisa, filtro e ordenação e do botão Novo"><figcaption><p>A lista de scripts de um tipo de documento.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 Scripts de documentos do DocBits: automatizar lógica personalizada no fluxo de trabalho dos documentos

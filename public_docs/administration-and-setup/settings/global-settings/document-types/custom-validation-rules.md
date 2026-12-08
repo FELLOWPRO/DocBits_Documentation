@@ -37,7 +37,7 @@ As regras de validação personalizadas são ativadas **por tipo de documento**.
 3. Abra a seção **Regras de Validação Personalizadas** e ative o alternador.
 4. Clique em **Gerenciar regras de validação** para abrir a lista de regras.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="Os alternadores de regras nas configurações adicionais de um tipo de documento"><figcaption><p>Os alternadores de Manage Layouts, Custom Validation Rules e Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pt.png" alt="Os alternadores de regras nas configurações adicionais de um tipo de documento: Gerenciar layouts, Regras de Validação Personalizadas e Regras de Transformação"><figcaption><p>Os alternadores de Gerenciar layouts, Regras de Validação Personalizadas e Regras de Transformação</p></figcaption></figure>
 
 A partir de agora, o cartão do tipo de documento também mostra um link **Regras de Validação**.
 
@@ -51,7 +51,7 @@ A partir de agora, o cartão do tipo de documento também mostra um link **Regra
 
 **Tipos de documentos → (tipo de documento) → Regras de Validação** lista todas as regras do tipo de documento.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-pt.png" alt="Gestão de regras de validação com nomes configurados ocultos. Algumas datas relativas continuam em alemão; Mesa significa aqui tabela de dados."><figcaption><p>Gestão de regras de validação com nomes configurados ocultos. Algumas datas relativas continuam em alemão; Mesa significa aqui tabela de dados.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-pt.png" alt="A lista de Regras de Validação Personalizadas com os filtros de nível e de estado, os botões Exportar e Importar e o menu de linha aberto de uma regra"><figcaption><p>A lista de regras: filtre por nível e estado, Exportar e Importar na barra de ferramentas e o menu de linha com Editar, Duplicado, Exportar e Excluir.</p></figcaption></figure>
 
 Cada cartão mostra o nome e a descrição da regra, além dos selos de seu **nível** (Header / Line / Table / Field group), **severidade** (Error / Warning), do **campo** ao qual o erro está associado e de sua **origem**. Use o interruptor à direita para ativar ou desativar uma regra e o menu **⋮** para editá-la, duplicá-la, exportá-la ou excluí-la. Filtre a lista por nível (**All / Header / Line / Table / Field group**) e por estado (**All / Active / Inactive**), ou pesquise nela. Cada cartão também mostra quem alterou a regra por último e quando. O interruptor é salvo imediatamente.
 
@@ -86,7 +86,7 @@ Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** 
 
 ### Etapa 1 — Nome e escopo
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Etapa 1 do construtor de regras de validação para uma regra de campo de cabeçalho"><figcaption><p>Etapa 1 para uma regra de campo de cabeçalho</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-pt.png" alt="Etapa 1 do construtor de regras de validação com os quatro níveis de regra Campo de cabeçalho, Linha da tabela, Tabela inteira e Grupo de campo"><figcaption><p>Etapa 1 para uma regra de campo de cabeçalho. Os quatro botões de nível decidem o que a regra pode ver e onde o erro aparece.</p></figcaption></figure>
 
 | Configuração | O que faz |
 | --- | --- |
@@ -110,7 +110,9 @@ Clique em **New rule**. O construtor tem três etapas. **Test rule** e **Save** 
 
 As regras de **Tabela completa** oferecem apenas a verificação **Fórmula**; as demais verificações não estão disponíveis nesse nível. Para uma regra de **Grupo de campos**, a etapa 1 mostra um seletor **Field group** (a regra é listada com o selo *Field group · nome*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Etapa 1 para uma regra de linha de tabela"><figcaption><p>Uma regra de linha de tabela: a tabela e a coluna que exibe o erro</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-pt.png" alt="Etapa 1 de uma regra de Grupo de campo com o seletor Grupo de campo ao lado do nome e da chave da regra"><figcaption><p>Etapa 1 de uma regra de Grupo de campo: o seletor Grupo de campo ao lado do campo de destino. O seletor fica vazio quando nenhum layout tem um grupo repetível.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-pt.png" alt="Etapa 1 para uma regra de linha da tabela com o nome da tabela e a coluna que exibe o erro"><figcaption><p>Uma regra de linha da tabela: a tabela e a coluna que exibe o erro</p></figcaption></figure>
 
 ### Passo 2 — Condições de aplicação (Applies when)
 
@@ -128,7 +130,7 @@ As condições são explicadas em detalhes — cada campo, operador e regra de c
 
 Escolha uma verificação. As configurações abaixo dos cartões mudam conforme a verificação escolhida.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step3-checks.png" alt="Etapa 3 com a verificação Required selecionada"><figcaption><p>As sete verificações. Required não precisa de configurações adicionais</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-pt.png" alt="Etapa 3 do construtor de regras com as sete verificações Obrigatório, Fórmula, Padrão, Faixa, Comparar campos, Valores permitidos e Lista de Valores"><figcaption><p>As sete verificações. Obrigatório não precisa de configurações adicionais.</p></figcaption></figure>
 
 #### Required — o campo deve ter um valor
 
@@ -144,7 +146,7 @@ Use-a junto com **Aplica-se quando** para tornar um campo obrigatório **condici
 
 Uma comparação aritmética. A expressão contém exatamente **uma** comparação (`==`, `!=`, `>`, `>=`, `<`, `<=`); ambos os lados podem usar `+ - * /`, números, parênteses e referências a campos.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-formula.png" alt="Uma verificação Formula"><figcaption><p>Uma fórmula de tabela inteira com tolerância e marcadores de posição na mensagem</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-pt.png" alt="Uma regra de Tabela inteira com a verificação Fórmula, uma tolerância e marcadores de posição na mensagem de erro"><figcaption><p>Uma fórmula de tabela inteira com tolerância e marcadores de posição na mensagem. As regras de Tabela inteira oferecem apenas a verificação Fórmula.</p></figcaption></figure>
 
 * Clique nos chips abaixo da expressão para inserir funções e prefixos de campo: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Enquanto você digita o nome de um campo, uma lista de campos correspondentes é aberta.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` funcionam sobre todas as linhas e só estão disponíveis no nível **Tabela completa**. `count()` conta as linhas em que a coluna está preenchida.
@@ -183,7 +185,7 @@ O valor deve ser um número entre **Mínimo** e **Máximo** (ambos incluídos). 
 
 Os limites são introduzidos como números simples: um sinal opcional e dígitos, com a vírgula aceite como separador decimal (`0,5`). Separadores de milhares, expoentes e palavras são recusados ao guardar, com um aviso de que o limite não é um número. Introduza pelo menos um limite, porque um intervalo sem mínimo e máximo não é guardado, e mantenha o mínimo igual ou inferior ao máximo.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-range.png" alt="Uma verificação Range"><figcaption><p>Range somente com mínimo: as quantidades devem ser de pelo menos 0,01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-pt.png" alt="Uma regra de linha da tabela com a verificação Faixa e um mínimo de 0,01"><figcaption><p>Faixa somente com mínimo: as quantidades devem ser de pelo menos 0,01</p></figcaption></figure>
 
 #### Compare fields — por exemplo, vencimento ≥ data da fatura
 
@@ -228,9 +230,9 @@ O resultado é um destes três desfechos:
 | **Regra aprovada** | A condição correspondeu e a verificação foi aprovada. As regras de linha de tabela mostram o resultado por linha ("4 of 4 checked rows passed"). |
 | **Regra ignorada — escopo não correspondido** | A condição *Applies when* era falsa para este documento; portanto, nada foi verificado e nenhum erro foi gerado. |
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-test-dialog.png" alt="Test rule: regra com falha"><figcaption><p>A fatura alemã não tem número de identificação fiscal do fornecedor: a regra falha com a mensagem configurada</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-pt.png" alt="Caixa de diálogo Regra de teste com o resultado Regra falhou e a mensagem de erro configurada"><figcaption><p>O documento de teste não tem número do pedido: a regra falha e mostra a mensagem configurada.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: regra ignorada"><figcaption><p>A mesma regra com o limite elevado para 1000: a fatura (469,18) não está no escopo; portanto, a regra é ignorada</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-pt.png" alt="Caixa de diálogo Regra de teste com o resultado Regra ignorada, escopo não correspondido"><figcaption><p>A condição de aplicação não corresponde ao documento de teste: a regra é ignorada e nenhum erro é gerado.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: resultados por linha"><figcaption><p>Uma regra de linha de tabela informa cada linha verificada</p></figcaption></figure>
 

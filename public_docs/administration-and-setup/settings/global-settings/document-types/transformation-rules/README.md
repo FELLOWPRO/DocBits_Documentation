@@ -58,13 +58,15 @@ As regras de transformação são ativadas **por tipo de documento** por um **ad
 2. Clique no ícone **settings** (roda dentada) no cartão do tipo de documento.
 3. Abra **Transformation Rules** e ative o interruptor (está desativado até o fazer). Clique em **Manage transformation rules** para abrir a lista.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>O interruptor Transformation Rules nas definições adicionais de um tipo de documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pt.png" alt="Os alternadores de regras nas configurações adicionais de um tipo de documento, incluindo Regras de Transformação"><figcaption><p>O alternador Regras de Transformação nas configurações adicionais de um tipo de documento</p></figcaption></figure>
 
 O cartão do tipo de documento mostra agora uma ligação **Transformation Rules** e uma ligação **Logs** para os registos de execução.
 
 ## A lista de regras
 
 A lista mostra todas as regras do tipo de documento, ordenadas por **prioridade** e depois por nome. Esta **não** é a ordem em que as regras são executadas: quando um documento é processado, primeiro vem o âmbito (consulte [Quando as regras são executadas](#quando-as-regras-são-executadas)); a prioridade só decide a ordem dentro de um âmbito.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-pt.png" alt="A lista de Regras de Transformação com números de ordem, filtros de âmbito, botões Exportar e Importar e o menu de linha aberto de uma regra"><figcaption><p>A lista de regras: ordem, filtros de âmbito e de estado no topo, Exportar e Importar e o menu de linha com Editar, Duplicado, Exportar e Excluir.</p></figcaption></figure>
 
 ### O que um cartão de regra mostra
 
@@ -96,11 +98,13 @@ Quando a importação termina, uma lista de resultados mostra, para cada regra, 
 
 As regras vêm de três origens, tal como nas validation rules: regras **System default** fornecidas com o DocBits (clique em **Customize** para obter uma cópia editável), regras de sistema **Customized** (**Reset to Default** repõe o original) e regras **Custom** criadas por si.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-pt.png" alt="O seletor de exportação da lista de Regras de Transformação para escolher as regras a exportar"><figcaption><p>O seletor de exportação: escolha as regras que vão para o ficheiro JSON.</p></figcaption></figure>
+
 ## Criar uma regra
 
 Clique em **New rule**. O construtor tem três passos à esquerda e uma **Live preview** à direita. No topo, resume a regra numa frase à medida que a constrói.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Os cartões de âmbito do construtor de regras (header field, table rows, table column e routing; o cartão Field group não aparece nesta captura mais antiga)."><figcaption><p>Os cartões de âmbito do construtor de regras. Na versão atual, um quinto cartão, <strong>Field group</strong>, segue-se a <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-pt.png" alt="Os cartões de âmbito do construtor de regras: Campo de cabeçalho, Linhas da tabela, Coluna da tabela, Grupo de campo e Roteamento"><figcaption><p>Os cinco cartões de âmbito do construtor de regras: Campo de cabeçalho, Linhas da tabela, Coluna da tabela, Grupo de campo e Roteamento.</p></figcaption></figure>
 
 ### Passo 1 — O quê e onde
 
@@ -115,6 +119,8 @@ Clique em **New rule**. O construtor tem três passos à esquerda e uma **Live p
 | **Routing** | um atributo do documento — atualmente a sub-organização | _sub-organização_ | uma vez por documento |
 
 Com **Field group**, escolhe também o grupo em **Field group**; o seletor fica vazio quando nenhum layout do tipo de documento tem um grupo repetível. De seguida, introduza o **Rule Name** (a **Rule key** é gerada a partir dele), escolha o **Target field** / o **Table name** / a **Target column** e, opcionalmente, uma **Description**. **Log execution** escreve uma entrada de registo por aplicação — útil enquanto ajusta uma regra.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-pt.png" alt="Etapa 1 de uma regra de transformação com o âmbito Grupo de campo selecionado e o seletor Grupo de campo"><figcaption><p>Etapa 1 com o âmbito Grupo de campo: escolha o grupo e depois o campo de destino dentro dele.</p></figcaption></figure>
 
 ### Passo 2 — Quando é executada
 
@@ -140,7 +146,7 @@ Duas opções controlam a frequência com que a regra se aplica:
 
 Nos exemplos abaixo, `·` marca um espaço, para que os espaços iniciais, finais e repetidos permaneçam visíveis. Introduza um espaço real no DocBits, não o símbolo `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Todos os passos, agrupados por finalidade</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-pt.png" alt="O menu de passos do construtor de regras com todos os passos agrupados por finalidade"><figcaption><p>Todos os passos, agrupados por finalidade</p></figcaption></figure>
 
 | Passo | Definições | Exemplo de entrada → saída |
 | --- | --- | --- |

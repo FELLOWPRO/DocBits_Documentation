@@ -8,7 +8,7 @@ Typ dokumentu informuje DocBits, jaki rodzaj dokumentu przetwarza (na przykład 
 Typy dokumentów w DocBits: tworzenie, konfiguracja i przypisywanie ustawień przetwarzania
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-pl.png" alt="Strona Typy dokumentów w ustawieniach DocBits: domyślne typy dokumentów (Faktura, Nota kredytowa, Nota dostawy, Potwierdzenie zamówienia, Zamówienie zakupu, Umowa) i niestandardowe typy dokumentów; każda karta ma przełączniki Aktywować i Ekstrakcja, koło zębate ustawień oraz linki do Układów, Pól, Tabel, Zasad walidacji, Zasad transformacji, Skryptów, Szkolenia modelowego, E-dokumentu, Podtypów dokumentów i Dzienników"><figcaption><p>Strona Typy dokumentów. Każda karta zawiera przełączniki Aktywować i Ekstrakcja, koło zębate ustawień oraz linki konfiguracyjne opisane poniżej.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pl.png" alt="Strona Typy dokumentów z sekcją Domyślne typy dokumentów: karty Faktura, Nota kredytowa, Nota dostawy, Potwierdzenie zamówienia, Umowa i Całkowity podatek u źródła, każda z plakietką Standard, przełącznikami Aktywować i Ekstrakcja, kołem zębatym ustawień i linkami konfiguracyjnymi, takimi jak Układy, Pola, Tabele i Podtypy dokumentów"><figcaption><p>Strona Typy dokumentów. Każda karta zawiera przełączniki Aktywować i Ekstrakcja, koło zębate ustawień oraz linki konfiguracyjne opisane poniżej.</p></figcaption></figure>
 
 ## Przegląd
 
@@ -16,6 +16,8 @@ Strona Typy dokumentów zawiera listę wszystkich typów dokumentów rozpoznawan
 
 * **Domyślne typy dokumentów**: Wstępnie skonfigurowane typy dostarczane przez DocBits (na przykład Faktura, Nota kredytowa, Nota dostawy, Potwierdzenie zamówienia, Zamówienie zakupu i Umowa; dokładna lista zależy od Twojej organizacji). Każda karta ma plakietkę **Standard**. Tych typów nie można usunąć. Typy niedostępne dla Twojej grupy użytkowników nie są wyświetlane.
 * **Niestandardowe typy dokumentów**: Typy tworzone na potrzeby Twojej firmy. Karta typu niestandardowego dodatkowo pokazuje ikonę kosza do usunięcia typu. Nazwy typu niestandardowego nie można zmienić po jego utworzeniu.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-pl.png" alt="Sekcja Niestandardowe typy dokumentów z przyciskiem Nowy; każda karta niestandardowa pokazuje przełączniki Aktywować i Ekstrakcja, koło zębate ustawień oraz ikonę kosza"><figcaption><p>Sekcja Niestandardowe typy dokumentów. W odróżnieniu od typów domyślnych każda karta niestandardowa ma ikonę kosza.</p></figcaption></figure>
 
 ## Kontrolki na karcie typu dokumentu
 
@@ -89,7 +91,9 @@ Trenowanie modelu i konfiguracja ekstrakcji są niezależne od samego zapisania 
 Usunąć można tylko niestandardowe typy dokumentów. Typy domyślne nie mają ikony kosza.
 
 1. Na karcie typu niestandardowego kliknij ikonę kosza.
-2. Potwierdź okno **Czy na pewno?** przyciskiem **Usuń**. W interfejsie nie ma cofania.
+2. Potwierdź okno **Jesteś pewien? Potwierdź swój wybór!** przyciskiem **Usuwać**. **Anulować** pozostawia typ bez zmian. W interfejsie nie ma cofania.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-pl.png" alt="Okno potwierdzenia Jesteś pewien? Potwierdź swój wybór! z przyciskami Anulować i Usuwać nad stroną Typy dokumentów"><figcaption><p>Usunięcie typu niestandardowego wymaga potwierdzenia. Anulować pozostawia typ bez zmian.</p></figcaption></figure>
 
 Usunięcie powoduje usunięcie typu wraz z jego grupami pól, polami, regułami walidacji pól, tabelami i kolumnami tabel. Nie sprawdza, czy istnieją dokumenty tego typu, a istniejące dokumenty nie są zmieniane ani usuwane. Jeśli chcesz tylko zatrzymać przetwarzanie, zamiast usuwać typ, dezaktywuj go, ponieważ dezaktywacja zachowuje całą konfigurację (zobacz [Aktywacja lub dezaktywacja typu dokumentu](activation.md)).
 

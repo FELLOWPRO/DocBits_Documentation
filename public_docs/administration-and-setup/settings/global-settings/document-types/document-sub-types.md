@@ -15,11 +15,11 @@ Podtypy dokumentów to wyspecjalizowane wersje typu dokumentu. Pod głównym typ
 1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**.
 2. Na karcie typu dokumentu wybierz **Podtypy dokumentów**.
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-pl.png" alt="Strona ustawień Typy dokumentów z kartą Faktura i jej wierszem akcji zawierającym Układy, Pola, Tabele, Zasady walidacji, Zasady transformacji, Skrypty, Szkolenie modelowe, E-dokument, Podtypy dokumentów i Dzienniki"><figcaption>Podtypy dokumentów to jedna z akcji na każdej karcie typu dokumentu.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pl.png" alt="Strona ustawień Typy dokumentów z kartą Faktura i jej wierszem akcji zawierającym Układy, Pola, Tabele, Zasady walidacji, Zasady transformacji, Skrypty, Szkolenie modelowe, E-dokument, Podtypy dokumentów i Dzienniki"><figcaption><p>Podtypy dokumentów to jedna z akcji na każdej karcie typu dokumentu.</p></figcaption></figure>
 
 Strona zawiera listę podtypów tego typu dokumentu wraz z ich **Nazwą** i dostępnymi dla każdego **Akcjami**.
 
-<figure><img src="../../../../.gitbook/assets/new-subtype-list-pl.png" alt="Strona Podtypy dokumentów z przyciskiem Nowy i kolumnami Name i Actions"><figcaption>Podtypy wybranego typu dokumentu; typ dokumentu bez podtypów pokazuje pustą listę. Nagłówki kolumn pozostają w języku angielskim.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-pl.png" alt="Strona Podtypy dokumentów typu Faktura z przyciskiem Nowy i kolumnami Nazwa i Akcje; lista jest pusta i pokazuje komunikat Nie znaleziono żadnego rekordu"><figcaption><p>Podtypy wybranego typu dokumentu; typ dokumentu bez podtypów pokazuje pustą listę.</p></figcaption></figure>
 
 ## Akcje dla podtypu
 
@@ -41,6 +41,6 @@ Twórz podtyp tylko wtedy, gdy odmiana wymaga własnych pól, układu lub skrypt
 3. Wprowadź **Tytuł** podtypu. Oba pola są wymagane.
 4. Wybierz **Zapisz**, aby utworzyć podtyp, lub **Anuluj**, aby wyjść bez tworzenia.
 
-<figure><img src="../../../../.gitbook/assets/new-subtype-dialog-pl.png" alt="Okno Utwórz nowy podtyp dokumentu z polami Nazwa i Tytuł oraz przyciskami Anuluj i Zapisz"><figcaption>Nowy podtyp tworzy się w oknie dialogowym tworzenia nowego podtypu dokumentu.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-pl.png" alt="Okno Utwórz nowy typ dokumentu podrzędnego z polami Nazwa i Tytuł, wskazówką, że nazwa może zawierać tylko znaki i podkreślenia, oraz przyciskami Anulować i Zapisz"><figcaption><p>Nowy podtyp tworzy się w oknie Utwórz nowy typ dokumentu podrzędnego.</p></figcaption></figure>
 
-Po zapisaniu nowy podtyp pojawia się na liście. Jego pola, układ i skrypty nie są ustawiane w oknie **Nowy**; otwórz menu **Actions** wiersza i postępuj zgodnie z [Konfigurowanie podtypów](configure-subtypes.md). Informacje o kopiowaniu lub usuwaniu podtypu znajdziesz w [Używanie akcji](using-actions.md).
+Po zapisaniu nowy podtyp pojawia się na liście. Jego pola, układ i skrypty nie są ustawiane w oknie **Nowy**; otwórz menu **Akcje** wiersza i postępuj zgodnie z [Konfigurowanie podtypów](configure-subtypes.md). Informacje o kopiowaniu lub usuwaniu podtypu znajdziesz w [Używanie akcji](using-actions.md).

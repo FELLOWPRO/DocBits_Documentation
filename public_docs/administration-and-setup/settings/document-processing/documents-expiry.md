@@ -14,7 +14,7 @@ Usunięte dokumenty są oznaczane jako usunięte (soft delete). Aplikacja nie of
 
 Nie ma przycisku **Save**. Zmiana wartości na liście rozwijanej zapisuje ją natychmiast i wyświetla komunikat *Saved Successfully!*.
 
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Ustawienia wygaśnięcia dokumentów"><figcaption><p>Dwa ustawienia przechowywania w Documents Expiry.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-full-20261207-pl.png" alt="Strona Ogólne Ustawienia Dokumentu z kartą Wygaśnięcie dokumentów i jej dwoma ustawieniami: Usuń dokument po (48 godzin) i Usuń ukończony dokument po (4 tygodnie)"><figcaption><p>Dwa ustawienia przechowywania w Wygaśnięciu dokumentów.</p></figcaption></figure>
 
 ## Dwa ustawienia
 
@@ -27,7 +27,7 @@ Oba okresy liczone są od **przesłania** dokumentu, a nie od ostatniej zmiany a
 
 Użyj drugiego ustawienia, jeśli dokumenty zakończone mają być usuwane wcześniej niż dokumenty, które są jeszcze w trakcie przetwarzania. Dla każdego ustawienia wybierz okres z listy rozwijanej:
 
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opcje wygaśnięcia dokumentów"><figcaption><p>Dostępne okresy przechowywania.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-dropdown-20261207-pl.png" alt="Otwarta lista Usuń ukończony dokument po z wpisami (pusty), Domyślny, 48 godzin, 1 tydzień, 2 tygodnie i 4 tygodnie; zaznaczone jest 4 tygodnie"><figcaption><p>Dostępne okresy przechowywania.</p></figcaption></figure>
 
 | Opcja | Znaczenie |
 | --- | --- |

@@ -4,7 +4,7 @@
 
 **位置：**Settings → Document Processing → Document Types → 文档类型卡片 → **Tables** 链接（页面标题为 *Table columns*）。只有管理员可以打开它。该页面配置的是行项目表的列，而不是仪表板的列。
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-zh-20261104.png" alt="文档类型的 Table columns 列表，以及某一列的 Use AI 下拉菜单"><figcaption><p>Table columns 列表。某一列的 Use AI 下拉菜单提供“默认”“是”和“否”。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-zh.png" alt="发票文档类型的 Table columns 列表，某一列的 Use AI 下拉菜单已展开，提供“默认”“是”和“否”"><figcaption><p>Table columns 列表。某一列的 Use AI 下拉菜单提供“默认”“是”和“否”。</p></figcaption></figure>
 
 ## 您会看到什么
 

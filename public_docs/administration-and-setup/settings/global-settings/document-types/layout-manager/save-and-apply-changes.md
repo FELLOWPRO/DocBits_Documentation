@@ -6,14 +6,14 @@
 
 编辑好布局后，选择页眉右上角的**保存**，或按 **Ctrl+S**（Mac 上为 **Cmd+S**）。
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-zh.png" alt="Layout Builder 页眉：左侧为布局名称和选择器，右侧为布局操作图标和保存按钮"><figcaption>保存按钮位于 Layout Builder 页眉右上角。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-zh.png" alt="Layout Builder 页眉：左侧为布局名称、文档类型和布局类型，右侧为图标按钮（自动生成模板、撤销、重做、编辑 JSON、复制 JSON、布局设置）以及灰色的保存按钮"><figcaption><p>布局未更改时页眉的样子：<strong>保存</strong>为灰色。</p></figcaption></figure>
 
 工作过程中，页眉会显示更改的状态：
 
 - 只要布局未发生更改，**保存**就是灰色的：没有任何内容需要保存。
 - 一旦修改布局（包括重命名），就会出现**未保存的更改**。此时**保存**可用。
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-zh.png" alt="Layout Builder 页眉中保存按钮旁显示的未保存的更改提示"><figcaption>布局尚未保存时会显示未保存的更改提示。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-zh.png" alt="Layout Builder 页眉在图标按钮旁显示“未保存的更改”提示，保存按钮可用"><figcaption><p>布局尚未保存时会显示未保存的更改提示。</p></figcaption></figure>
 
 保存成功后，该提示会被上次保存的时间取代。
 
@@ -51,7 +51,7 @@
 **自动生成模板**和 **Use default template** 会替换构建器中的排列。选择**保存**之前，请检查结果。
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-zh.png" alt="Layout Builder 页眉：保存按钮旁的布局操作图标"><figcaption>页眉中的布局操作。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-zh.png" alt="“布局设置”对话框，包含四个复选框：显示标签索引、自动生成标签索引、禁用提取和验证时间花费计数器"><figcaption><p><strong>布局设置</strong>对话框。</p></figcaption></figure>
 
 ### 布局设置
 

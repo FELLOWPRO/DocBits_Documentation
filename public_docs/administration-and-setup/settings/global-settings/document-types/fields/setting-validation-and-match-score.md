@@ -4,7 +4,7 @@
 
 打开 **Settings → Document Processing → Document Types**，在文档类型的卡片上选择 **Fields**，并使用 **Search by Name** 查找字段，例如 `invoice_id`（显示为 **Invoice number**）。每次更改后请点击 **Save Settings**。
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_choose_column_type-zh.png" alt="强制验证、OCR 和 Match Score 的独立列。"><figcaption><p>Force Validation、OCR 和 Match Score 是字段行中的独立列。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-zh.png" alt="invoice_id 字段行，包含强制验证、光学字符识别和匹配得分的独立列"><figcaption><p>Force Validation、OCR 和 Match Score 是字段行中的独立列。</p></figcaption></figure>
 
 ## Force Validation
 

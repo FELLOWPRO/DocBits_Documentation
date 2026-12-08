@@ -20,7 +20,7 @@ Deze instelling bevindt zich in **Instellingen → Organisatie & Toegang → Bed
 2. Open de sectie **Tweefactorauthenticatie**.
 3. Schakel **Vereis tweefactorauthenticatie voor alle leden.** in en klik op **Opslaan**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-nl.png" alt="Vereiste voor tweefactorauthenticatie binnen de organisatie. Het product gebruikt Wachtwoord bij de passkey-teller; deze teller gaat over geregistreerde passkeys."><figcaption><p>Vereiste voor tweefactorauthenticatie binnen de organisatie. Het product gebruikt Wachtwoord bij de passkey-teller; deze teller gaat over geregistreerde passkeys.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-nl.png" alt="Uitgeklapte sectie Tweefactorauthenticatie met de schakelaar voor de verplichting en het paneel MFA-adoptie"><figcaption><p>De sectie Tweefactorauthenticatie: de schakelaar voor de verplichting en het adoptiepaneel.</p></figcaption></figure>
 
 Na het opslaan geldt de verplichting voor elke wachtwoordaanmelding. Vanaf dan:
 

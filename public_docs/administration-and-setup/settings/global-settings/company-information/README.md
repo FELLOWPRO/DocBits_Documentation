@@ -8,7 +8,7 @@ Bedrijfsinformatie, abonnementsplan en auditlogboeken in DocBits
 
 De video toont de bedrijfsinformatie en bedrijfsvoorkeuren, het abonnementsplan, de aanmeldingsactiviteit en de auditlogboeken.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-nl.png" alt="Pagina Bedrijfsinformatie met bedrijfsidentiteit, adres, juridische informatie en contactvelden"><figcaption><p>Instellingen → Organisatie & Toegang → Bedrijfsinformatie.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-nl.png" alt="Pagina Bedrijfsinformatie met de secties Bedrijfsinformatie, Bedrijfsvoorkeuren, E-maildomeinen, Releasekanaal, Tweefactorauthenticatie en Assistenten"><figcaption><p>Instellingen → Organisatie & Toegang → Bedrijfsinformatie. Bij het laden van de pagina is alleen de eerste sectie geopend.</p></figcaption></figure>
 
 **Bedrijfsinformatie** bevat de stamgegevens van uw organisatie en een paar organisatiebrede schakelaars: hoe DocBits aan u wordt geleverd, of een tweede aanmeldfactor vereist is en of de assistenten beschikbaar zijn. U opent de pagina via **Instellingen → Organisatie & Toegang → Bedrijfsinformatie**. Selecteer de kop van een sectie om die uit of in te klappen; bij het laden van de pagina is alleen de eerste sectie geopend, en een documentatiepictogram in de kop van elke sectie leidt naar deze pagina. De eerste twee secties zijn beschikbaar voor iedereen die de pagina kan openen; E-maildomeinen, Releasekanaal, Tweefactorauthenticatie en Assistenten worden alleen aan organisatiebeheerders getoond. Secties met een formulier (Bedrijfsinformatie, Bedrijfsvoorkeuren, Releasekanaal, Tweefactorauthenticatie) hebben een eigen knop **Opslaan**; E-maildomeinen en Assistenten slaan elke actie direct op.
 
@@ -65,7 +65,7 @@ Controleer voordat u een domein toevoegt welke organisatie nieuwe aanmeldingen m
 
 De sectie **Releasekanaal** (alleen voor organisatiebeheerders) bepaalt hoe deze organisatie DocBits-updates ontvangt. Bovenaan staat de versie die uw organisatie momenteel gebruikt ("Deze organisatie beheert momenteel een API v…"), samen met de badge van het kanaal.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Uitgeklapte sectie Releasekanaal met de opties Vesta en Nova"><figcaption><p>De sectie Releasekanaal (Engelstalige interface). Vesta levert alleen hotfixes, Nova levert nieuwe functies na elke release.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-nl.png" alt="Uitgeklapte sectie Releasekanaal met de versiebanner en de opties Vesta en Nova"><figcaption><p>De sectie Releasekanaal met de versiebanner. Vesta levert alleen hotfixes, Nova levert nieuwe functies na elke release.</p></figcaption></figure>
 
 | Kanaal | U ontvangt | Kies dit wanneer |
 |---|---|---|
@@ -96,7 +96,7 @@ De sectie **Assistenten** (alleen voor organisatiebeheerders) heeft drie schakel
 
 Zie [Instellingenassistent](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Uitgeklapte sectie Assistenten met de schakelaars voor de assistenten"><figcaption><p>De sectie Assistenten met de bijbehorende schakelaars (Engelstalige interface).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-nl.png" alt="Uitgeklapte sectie Assistenten met de schakelaars voor de instellingenassistent, de validatieassistent en de voice-over"><figcaption><p>De sectie Assistenten met de drie schakelaars.</p></figcaption></figure>
 
 ## Gerelateerde instellingen
 

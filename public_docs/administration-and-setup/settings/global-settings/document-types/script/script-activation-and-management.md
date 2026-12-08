@@ -20,6 +20,8 @@
 4. 打开**筛选**弹出框，可按 **Document type**、**Trigger event** 和 **Modified from / to** 日期范围筛选。**Apply** 应用筛选，**Clear** 重置筛选。
 5. 使用排序按钮选择排序方式：**Execution order**（默认）、**A-Z**、**Z-A**，以及按修改时间从新到旧或从旧到新。
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-zh.png" alt="脚本列表中已打开的筛选弹出框：触发事件、修改自、修改为、清除筛选条件和应用"><figcaption><p>筛选弹出框：触发事件和修改日期范围。“应用”应用筛选，“清除筛选条件”重置筛选。</p></figcaption></figure>
+
 每张卡片显示脚本名称、以数字标签表示的执行顺序、触发方式、版本、创建者和最后修改者，以及状态。**Standard** 徽章标记 DocBits 提供的默认脚本：它是只读的，不能删除。铅笔图标打开编辑器；复制图标复制脚本（对话框会建议名称“<名称> (Copy)”）；垃圾桶图标在确认后删除脚本。**New** 打开新脚本的编辑器。当还没有任何脚本时，页面会显示 **No scripts yet** 和一个创建按钮。
 
 ### 同时处理多个脚本
@@ -68,5 +70,7 @@
 * **Delete Draft**：删除草稿。仅对草稿提供，并且只有当脚本有多个版本时才提供。
 
 当您将另一个版本设为活动版本时，DocBits 会提示未保存的更改将丢失。工具栏中的 **Undo Unsaved Changes** 会放弃您尚未保存的编辑。
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-zh.png" alt="脚本编辑器：名称、文档类型、触发方式和执行顺序、代码，以及已打开的版本历史面板，列出活动的版本 2 和已批准的版本 1"><figcaption><p>已发布脚本的编辑器：带有 Execution order 字段和版本历史面板。</p></figcaption></figure>
 
 脚本示例和可用函数请参阅 [DocBits 中的脚本编写](scripting-in-docbits/README.md)。

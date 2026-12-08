@@ -58,13 +58,15 @@
 2. 点击文档类型卡片上的 **settings**（齿轮）图标。
 3. 打开 **Transformation Rules** 并打开开关（在您打开之前它是关闭的）。点击 **Manage transformation rules** 打开列表。
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>文档类型的附加设置中的 Transformation Rules 开关</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-zh.png" alt="文档类型附加设置中的规则开关，包括 Transformation Rules"><figcaption><p>文档类型的附加设置中的 Transformation Rules 开关</p></figcaption></figure>
 
 该文档类型的卡片现在会显示一个 **Transformation Rules** 链接，以及用于执行日志的 **Logs** 链接。
 
 ## 规则列表
 
 该列表显示文档类型的所有规则，先按**优先级**、再按名称排序。这**不是**规则的运行顺序：处理文档时，先按作用域（请参阅[规则何时运行](#when-rules-run)）；优先级只决定一个作用域内部的顺序。
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-zh.png" alt="转换规则列表：带排名编号、作用域筛选、导出和导入按钮，以及已打开的规则行菜单"><figcaption><p>规则列表：排名、作用域标签和顶部的筛选器，工具栏中的导出和导入，以及规则的行菜单。</p></figcaption></figure>
 
 ### 规则卡片显示的内容
 
@@ -94,11 +96,13 @@
 
 导入完成后，结果列表会显示每条规则是 **created**、**revived**、**renamed**、**skipped** 还是 **failed**。可使用导出和导入在不同文档类型或环境之间迁移规则。在依赖导入的规则之前，请先在实时预览中检查它们。
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-zh.png" alt="转换规则列表的导出选择器，用于选择要导出的规则"><figcaption><p>导出选择器：选择要写入 JSON 文件的规则。</p></figcaption></figure>
+
 ## 创建规则
 
 点击 **New rule**。构建器左侧有三个步骤，右侧是 **Live preview**。在顶部，它会在您构建过程中用一句话概括该规则。
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="规则构建器的作用域卡片（header field、table rows、table column 和 routing；此旧截图中未显示 Field group 卡片）。"><figcaption><p>规则构建器的作用域卡片。在当前版本中，<strong>Table column</strong> 之后还有第五张卡片 <strong>Field group</strong>。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-zh.png" alt="规则构建器的作用域卡片：标题字段、表格行、表格列、野外小组和路由"><figcaption><p>规则构建器的五张作用域卡片：标题字段、表格行、表格列、野外小组和路由。</p></figcaption></figure>
 
 ### 第 1 步 —— 更改什么以及在哪里
 
@@ -113,6 +117,8 @@
 | **Routing** | 文档的一个属性 —— 目前是子组织 | _sub-organisation_ | 每个文档一次 |
 
 选择 **Field group** 时，还需要在 **Field group** 下选取该分组；如果文档类型的任何布局都没有可重复分组，该选择器为空。然后输入 **Rule Name**（**Rule key** 由此生成），选择 **Target field** / **Table name** / **Target column**，并可选填 **Description**。**Log execution** 会为每次应用写入一条日志条目 —— 在调整规则时很有用。
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-zh.png" alt="选择了野外小组作用域的转换规则第 1 步，带有字段组选择器"><figcaption><p>选择“野外小组”作用域的第 1 步：先选择分组，再选择其中的目标字段。</p></figcaption></figure>
 
 ### 第 2 步 —— 何时运行
 
@@ -138,7 +144,7 @@
 
 在下面的示例中，`·` 表示一个空格，以便前导、尾随和重复的空格保持可见。请在 DocBits 中输入真实空格，而不是 `·` 符号。
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>按用途分组的全部步骤</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-zh.png" alt="规则构建器的步骤菜单，按用途分组列出全部步骤"><figcaption><p>按用途分组的全部步骤</p></figcaption></figure>
 
 | 步骤 | 设置 | 示例输入 → 输出 |
 | --- | --- | --- |

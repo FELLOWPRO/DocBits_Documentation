@@ -4,7 +4,7 @@ La vérification fiscale Vertex compare la taxe qu'un fournisseur a facturée su
 
 ## Comment ça fonctionne
 
-1. Le document atteint le point de déclenchement. Vous le choisissez dans les paramètres du module : **Avant l'exportation** (par défaut) ou **Avant approbation**.
+1. Le document atteint le point de déclenchement. Vous le choisissez dans les paramètres de Vertex Tax : **Avant l'exportation** (par défaut) ou **Avant approbation**.
 2. DocBits envoie les lignes de la facture à Vertex et reçoit la taxe calculée.
 3. DocBits réécrit le résultat dans le document : le **Montant de la taxe Vertex** et le **Taux d'imposition Vertex** par ligne, ainsi que les totaux d'en-tête **Taxe du vendeur** (la taxe facturée sur la facture), **Taxe Vertex**, le sous-total et la **Variance**.
 4. DocBits compare la taxe du fournisseur avec la taxe Vertex :
@@ -26,9 +26,7 @@ La vérification ne s'exécute que pour les types de document qui ont une config
 
 ## Configurer l'intégration
 
-Ouvrez **Paramètres** → **Module** → **Commande et financement** et allez à la carte **Intégration fiscale Vertex**. La page contient aussi les paramètres de correspondance des BC et de comptabilisation automatique.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-fr.png" alt="La carte Intégration fiscale Vertex avec les paramètres de connexion et de tolérance"><figcaption><p>La carte Intégration fiscale Vertex. Les valeurs du locataire et du client sont remplacées par des espaces réservés dans cette capture d'écran.</p></figcaption></figure>
+Ouvrez **Paramètres** → **Third-party integrations** → **Vertex Tax** (groupe **System & Administration** de la barre latérale). Vous pouvez aussi cliquer sur **Open Vertex Tax** dans la carte **Vertex Tax Integration** sous **Paramètres** → **Module** → **Order & Finance** ; cette carte ne montre que ce renvoi et ne contient elle-même aucun paramètre.
 
 1. Activez **Intégration fiscale Vertex**. La fonctionnalité nécessite l'abonnement Vertex Tax.
 2. Saisissez l'**URL de base** de votre point de terminaison de jeton Vertex, votre **ID client** et votre **Secret du client**.
@@ -36,6 +34,7 @@ Ouvrez **Paramètres** → **Module** → **Commande et financement** et allez �
 4. Définissez la tolérance et le déclencheur :
    * **Type de variance :** **Montant fixe** ou **Pourcentage**.
    * **Seuil de variance :** L'écart qui est encore accepté. La valeur par défaut est un montant fixe de 25. En mode pourcentage, saisissez la valeur sous forme décimale, par exemple 0,05 pour 5 %.
+   * **Mode de variance :** Détermine quels écarts peuvent être rejetés. Par défaut, seule une taxe du fournisseur **supérieure** à la taxe Vertex est rejetée (surfacturation) ; une taxe du fournisseur inférieure est acceptée et le montant manquant est provisionné. L'alternative, **Reject over- and under-charges**, applique le seuil dans les deux sens, de sorte qu'une taxe du fournisseur trop basse est également rejetée. Ne la choisissez que si votre équipe fiscale souhaite aussi détecter les sous-facturations.
    * **Déclencheur de vérification :** **Avant l'exportation** ou **Avant approbation**. Avec **Avant approbation**, la vérification s'exécute pendant le traitement du document, avant son envoi à l'approbation. Si la vérification elle-même échoue, le document obtient le statut **Erreur d'exportation**.
 
 Ajoutez ensuite une configuration d'exportation de type **Sommet** pour le type de document (**Paramètres** → **Exportation**). Elle utilise un fichier de mappage TOML.

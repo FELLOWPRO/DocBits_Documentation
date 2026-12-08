@@ -35,8 +35,8 @@ Pour les organisations de l'UE/d'Allemagne, laissez ce paramètre **désactivé*
 1. **Ouvrir le paramètre** :
    * Allez dans **Paramètres**.
    * Sélectionnez **Traitement des documents**.
-   * Sélectionnez **Module**.
-   * Ouvrez la section **Type de document**.
+   * Sélectionnez **Module** et ouvrez **Document Integration**.
+   * Ouvrez la section **Document Type**.
    * Repérez **Ignorer l'extraction XML des PDF hybrides** et activez le commutateur.
 2. **Choisir le mode** :
    * **Organisations américaines / orientées PDF** → activez le commutateur pour que les PDF ZUGFeRD/Factur-X soient traités par OCR en tant que document principal.

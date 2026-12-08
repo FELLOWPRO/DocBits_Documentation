@@ -1,43 +1,49 @@
 # Opérateur DocBits
 
-Opérateur DocBits permet de préparer des instructions pour des actions dans le navigateur. Le résultat dépend de l’instruction, de l’application cible, des données et des autorisations disponibles. Une instruction enregistrée n’est pas une preuve de son exécution réussie.
+DocBits Operator exécute des tâches à partir d'instructions de l'utilisateur. Une instruction décrit les étapes, tandis que des variables fournissent les données nécessaires à une exécution donnée.
 
-## Accès et contexte
+## Activer et ouvrir
 
-Vérifiez le module correspondant dans **Paramètres → Module → Intégration de documents** lorsque votre organisation utilise cette fonction. La vue montre les réglages existants, sans modification.
+1. Ouvrez **Paramètres → Traitement des documents → Module → Document Integration** (groupe **Traitement des documents** de la barre latérale).
+2. Dans la carte **Document Type**, activez **DocBits Operator**. Cela nécessite un administrateur de l'organisation. Une boîte de dialogue d'abonnement s'ouvre d'abord ; l'interrupteur reste désactivé tant que vous ne confirmez pas.
+3. Ouvrez **Opérateur DocBits** depuis la navigation principale de l'application.
 
-<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-fr.png" alt="Contexte des modules d’intégration de documents dans leur état existant. Aucun interrupteur n’a été modifié."><figcaption><p>Contexte des modules d’intégration de documents dans leur état existant. Aucun interrupteur n’a été modifié.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-fr.png" alt="Modules d'intégration de documents : scripts, numérisation de documents, extraction de codes-barres et données de base personnalisées."><figcaption><p>Modules d'intégration de documents : scripts, numérisation de documents, extraction de codes-barres et données de base personnalisées.</p></figcaption></figure>
 
-Ouvrez **Opérateur DocBits** depuis la navigation disponible dans votre environnement.
+## Saisir une instruction
 
-<figure><img src="../../.gitbook/assets/site-extra-docbits-operator-fr.png" alt="Écran initial réel d’Opérateur DocBits avec son champ d’instruction vide. Aucune instruction n’a été envoyée ni exécutée."><figcaption><p>Écran initial réel d’Opérateur DocBits avec son champ d’instruction vide. Aucune instruction n’a été envoyée ni exécutée.</p></figcaption></figure>
+Utilisez le champ de saisie en bas de l'écran pour décrire le résultat attendu et les étapes à suivre. Écrivez les variables entre accolades, par exemple `{invoice_number}` ou `{url}`. Le bouton en forme d'engrenage ouvre la fenêtre de définition des noms et des valeurs des variables.
 
-## Préparer une instruction
+<figure><img src="../../.gitbook/assets/site-extra-docbits-operator-fr.png" alt="Interface d'Opérateur DocBits avec un champ d'instruction vide. Aucune tâche n'a été démarrée."><figcaption><p>Interface d'Opérateur DocBits avec un champ d'instruction vide. Aucune tâche n'a été démarrée.</p></figcaption></figure>
 
-Décrivez l’objectif et les étapes attendues de manière précise. Identifiez l’application et les données nécessaires. Des variables telles que `{invoice_number}` ou `{url}` peuvent servir de paramètres lorsque votre configuration les prend en charge ; ce sont des exemples de noms, pas des valeurs universelles.
+La flèche lance l'exécution. L'icône de téléchargement ouvre la boîte de dialogue d'enregistrement de l'invite, et l'icône de corbeille efface la conversation. L'ouverture de la boîte de dialogue d'enregistrement n'enregistre aucun modèle.
 
-Commencez avec un cas de test autorisé et vérifiez les valeurs des variables avant de lancer une action. N’intégrez pas de mots de passe ou de données privées dans un exemple partagé.
+Consultez le [guide de rédaction des invites](prompt-writing-guide.md) pour des exemples.
 
-## Enregistrer une invite
+## Enregistrer une instruction
 
-L’action de sauvegarde ouvre **Sauvegarder l’invite**. Renseignez **Nom de l’invite** et examinez l’option **Enregistrer l’invite publiquement** avant de confirmer **Enregistrer**. Le périmètre de partage et les droits doivent correspondre à votre organisation ; cette page ne garantit pas un partage entre tous les comptes ou environnements.
+Saisissez un **nom d'invite** dans la boîte de dialogue d'enregistrement. L'option de partage public contrôle le partage du modèle. Lorsque vous préparez un modèle partagé, utilisez des noms de variables dans l'instruction et fournissez les valeurs nécessaires à chaque exécution avant de la lancer.
 
-<figure><img src="../../.gitbook/assets/site-extra-operator-prompt-dialog-fr.png" alt="Formulaire initial Sauvegarder l’invite, sans contenu enregistré. Invite désigne ici une instruction ou prompt. Aucune instruction ni préférence de partage n’a été sauvegardée."><figcaption><p>Formulaire initial Sauvegarder l’invite, sans contenu enregistré. Invite désigne ici une instruction ou prompt. Aucune instruction ni préférence de partage n’a été sauvegardée.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-operator-prompt-dialog-fr.png" alt="Boîte de dialogue d'enregistrement d'invite vide. Aucune valeur n'a été saisie et le bouton d'enregistrement final n'a pas été cliqué."><figcaption><p>Boîte de dialogue d'enregistrement d'invite vide. Aucune valeur n'a été saisie et le bouton d'enregistrement final n'a pas été cliqué.</p></figcaption></figure>
 
-Annuler ou la croix ferme le formulaire sans enregistrer. Ici, invite désigne une instruction (prompt), pas un courriel d’invitation. Aucun nom, aucune variable ni option de partage n’a été enregistré pendant cette prise de vue.
+Lorsqu'il est activé, le bouton de modification des variables ouvre les définitions de variables. Le bouton d'enregistrement enregistre le modèle. Utilisez la croix en haut à droite pour fermer la boîte de dialogue sans enregistrer.
 
-**Modifier les variables** donne accès à leur configuration lorsque cette action est disponible. Vérifiez les valeurs stockées et leur portée ; leur durée de vie ne doit pas être déduite de ce formulaire vide.
+Dans la version illustrée, **Annuler** ferme cette boîte de dialogue sans enregistrer. **Modifier les variables** peut être désactivé pour une invite vide ; saisissez l'instruction et les variables prévues avant de l'utiliser.
 
-## Exécuter et contrôler
+## Instructions enregistrées
 
-Avant de lancer une instruction, vérifiez ses paramètres et ses effets attendus. Suivez l’exécution et contrôlez le résultat dans l’application cible. Ne confondez pas une instruction envoyée, une étape commencée et une opération achevée.
+Le menu en haut à droite ouvre la barre latérale des invites enregistrées. Elle comporte des sections distinctes pour les invites de l'organisation et les invites publiques, ainsi qu'une recherche par nom.
 
-Les commandes de reprise et d’arrêt servent au contrôle d’une exécution lorsque ces commandes sont proposées. Les icônes suivantes sont des repères visuels ; elles ne montrent aucune exécution réalisée pendant cette documentation.
+Les invites de l'organisation disposent d'icônes d'exécution, de modification et de suppression. Dans la section publique, la flèche exécute le modèle sélectionné. Fournissez ses valeurs de variables avant de l'exécuter.
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt="Exemple des icônes de reprise et d’arrêt."><figcaption><p>Exemple des icônes de reprise et d’arrêt.</p></figcaption></figure>
+## Commandes d'exécution
 
-La commande d’agrandissement ouvre une vue détaillée lorsqu’elle est disponible.
+Pendant l'exécution, vous pouvez mettre en pause, reprendre, annuler ou prendre la main. La pause arrête les étapes suivantes pendant que vous examinez l'état actuel. La reprise poursuit le travail ; l'annulation termine l'exécution. Prendre la main permet d'interagir manuellement avec la vue du navigateur.
 
-<figure><img src="../../.gitbook/assets/Detailed view .jpg" alt="Icône d’agrandissement de la vue détaillée."><figcaption><p>Icône d’agrandissement de la vue détaillée.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1).png" alt="Exemple des icônes de reprise et d'arrêt."><figcaption><p>Exemple des icônes de reprise et d'arrêt.</p></figcaption></figure>
 
-Cette page montre uniquement l’écran initial, le formulaire de sauvegarde vide et des icônes sans texte. Aucune instruction n’a été envoyée, aucun modèle d’invite n’a été sauvegardé et aucune opération externe n’a été exécutée pendant la prise de vue.
+## Vue détaillée
+
+Le bouton d'agrandissement ouvre la vue détaillée de l'exécution. Utilisez-la pour suivre les actions, l'étape en cours et les messages d'Operator, et pour accéder aux commandes d'exécution.
+
+<figure><img src="../../.gitbook/assets/Detailed view .jpg" alt="Icône d'agrandissement de la vue détaillée."><figcaption><p>Icône d'agrandissement de la vue détaillée.</p></figcaption></figure>

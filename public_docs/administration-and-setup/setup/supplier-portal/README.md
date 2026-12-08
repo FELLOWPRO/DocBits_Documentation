@@ -14,9 +14,9 @@ Un administrateur présente l’option du portail, le choix du forfait, la prép
 
 ## Admin : activer le portail
 
-1. Dans les paramètres, ouvrez les modules puis la rubrique **Intégration de documents**.
-2. Développez **Expédition et fournisseur** et activez **Tableau de bord du fournisseur**.
-3. Si une fenêtre d’activation apparaît, vérifiez l’offre affichée et confirmez l’activation souhaitée.
+1. Allez dans **Paramètres → Traitement des documents → Module → Document Integration** (groupe **Traitement des documents** de la barre latérale).
+2. Développez la carte **Expédition et fournisseur** (*Shipping & Supplier*) et activez **Tableau de bord du fournisseur** (*Supplier Portal*).
+3. Une boîte de dialogue d’abonnement s’ouvre lorsque vous l’activez. Vérifiez l’offre affichée et confirmez ; le paramètre n’est enregistré qu’après votre confirmation. La désactivation est enregistrée directement.
 
 <figure><img src="../../../.gitbook/assets/dbdc-49-module-fr-20261031.png" alt="Vue réelle de Dev en français, Expédition et fournisseur : Tableau de bord du fournisseur est déjà activé dans cette organisation de test. L’interrupteur n’a pas été modifié pour la capture."><figcaption><p>Vue réelle de Dev en français, Expédition et fournisseur : Tableau de bord du fournisseur est déjà activé dans cette organisation de test. L’interrupteur n’a pas été modifié pour la capture.</p></figcaption></figure>
 

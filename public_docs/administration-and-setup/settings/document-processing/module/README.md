@@ -8,113 +8,193 @@
 
 Les modules sont des fonctions optionnelles que vous activez ou désactivez pour votre organisation. L'activation d'un module met sa fonction à disposition des utilisateurs ; certains modules nécessitent en outre une configuration complémentaire ou un abonnement supplémentaire, comme indiqué ci-dessous.
 
-Vous les trouvez sous **Paramètres → Traitement des documents → Module** (groupe **Traitement des documents** de la barre latérale). Les modules sont répartis sur trois pages : **Order & Finance**, **Dashboards & Analytics** et **Document Integration**. Lorsqu'un module dispose de son propre guide, il est lié dans les tableaux.
+Vous les trouvez sous **Paramètres → Module** (groupe **Traitement des documents** de la barre latérale). Les modules sont répartis sur trois pages : **Order & Finance**, **Dashboards & Analytics** et **Document Integration**. Seuls les administrateurs peuvent ouvrir ces pages. Lorsqu'un module dispose de son propre guide, il est lié dans les tableaux.
 
-## Commande fournisseur
+{% hint style="info" %}
+**Les modifications sont enregistrées immédiatement.** Chaque interrupteur et chaque liste de ces pages est enregistré dès que vous le modifiez, et une courte confirmation s'affiche. Il n'y a pas de bouton **Save** au niveau de la page ; les exceptions sont indiquées dans les tableaux. Les paramètres s'appliquent à toute l'organisation, et non à un seul type de document. Utilisez **Search Settings** pour trouver un paramètre : les cartes sans correspondance sont estompées.
+{% endhint %}
 
-Paramètres de PO Matching et de validation.
+Les interrupteurs qui démarrent une fonction payante (**Workflow Builder**, **Document scan**, **DocBits Operator**, **AI Workforce**, **Supplier Portal** et **BOD Connection Stream**) affichent d'abord une boîte de dialogue de confirmation ou de choix de l'offre. L'interrupteur reste désactivé tant que vous ne confirmez pas. Vérifiez l'offre et les conditions de votre contrat dans la boîte de dialogue.
 
-| Paramètre | Description |
-|---------|-------------|
-| **Auto Export if PO matched 100%** | Exporte automatiquement le document lorsque le rapprochement avec le bon de commande atteint 100 %. Voir [Export automatique en cas de rapprochement PO à 100%](auto-export-if-po-matched-100.md). |
-| **PO Dashboard** | Active le tableau de bord des bons de commande. Comprend un champ **PO Date Limit** pour restreindre les données de bons de commande par date. |
-| **PO Shipment Order** | Active le traitement des ordres d'expédition liés aux bons de commande. Voir [PO Shipment Order](po-shipment-order-setting.md). |
-| **Tableau de bord des commandes d'expédition** | Active un tableau de bord dédié aux ordres d'expédition. |
+## Order & Finance
 
-## Comptabilisation automatique
+Cette page régit tout ce qui concerne les bons de commande, la comptabilisation et les commandes clients. Elle comporte quatre cartes. **Purchase Order** est ouverte à votre arrivée ; les autres sont repliées jusqu'à ce que vous cliquiez dessus :
 
-| Paramètre | Description |
-|---------|-------------|
-| **Auto Accounting** | Active la comptabilisation automatique des documents. Sélectionnez le type d'ERP (par exemple Infor ERP / SAP ou M3). |
+| Carte | À quoi elle sert |
+|------|----------------|
+| **Purchase Order** (*PO Matching & Validation*) | Export automatique après le rapprochement PO, tableaux de bord des bons de commande et des expéditions, panneau d'expédition dans le rapprochement PO |
+| **Auto accounting** | Affectation automatique des comptes pour les factures |
+| **Vertex Tax Integration** | Simple avis : Vertex se configure sous **Paramètres → Intégrations tierces** |
+| **Order Intake** | Commandes clients par e-mail ou texte collé. Affichée uniquement si votre organisation dispose d'AI Workforce (DocNet). Voir [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
-## Tableaux de bord
+### Purchase Order
 
-| Paramètre | Description |
-|---------|-------------|
-| **Tableau de bord avancé des expéditions** | Tableau de bord pour le suivi des activités d'expédition avancées. |
-| **Invoice Dashboard** | Tableau de bord pour le suivi et l'analyse des factures. Lorsque l'interrupteur est activé, **Invoice Date Limit** limite les factures chargées par le tableau de bord à celles datant de cette date ou d'une date ultérieure. |
-| **Recherche en texte intégral** | Active la recherche en texte intégral dans les documents. Voir [Recherche plein texte](fulltext-search.md). |
-| **Analytics Dashboard** | Active le tableau de bord de présentation des analyses et son rapport Touchless Intelligence. |
-| **Change log** | Active le journal des modifications. |
-| **Touchless Intelligence** | Active le rapport Touchless Intelligence. L'objectif et les valeurs de coût du rapport se définissent dans les champs situés sous l'interrupteur. |
+Utilisez cette carte pour décider dans quelle mesure le rapprochement des bons de commande peut agir seul et quels tableaux de bord de bons de commande vos utilisateurs voient. Tous les interrupteurs sont désactivés tant que vous ne les activez pas.
+
+| Paramètre | Par défaut | Ce qu'il fait | Qui doit le modifier |
+|---------|---------|--------------|----------------------|
+| **Correspondance et exportation automatiques des bons de commande 100%** (*Auto Export if PO matched 100%*) | Désactivé | Permet à DocBits d'exporter une facture de lui-même juste après **Auto Match** dans l'écran de rapprochement des bons de commande. Lorsqu'un utilisateur ouvre l'écran de rapprochement (via le bouton **PO** de l'écran de validation ou depuis le tableau de bord), DocBits rapproche la facture du bon de commande et, si le rapprochement est complet et que rien n'est en attente, l'exporte sans clic supplémentaire. Cela ne modifie pas l'export des documents lors de l'import ou dans les workflows DocFlow. Les factures sont alors exportées sans contrôle humain du rapprochement ; n'activez donc ce paramètre que si vos règles de rapprochement sont fiables. Voir [Export automatique en cas de rapprochement PO à 100%](auto-export-if-po-matched-100.md). | Un administrateur financier qui fait confiance aux règles de rapprochement PO |
+| **PO dashboard** | Désactivé | Ajoute le tableau de bord **Purchase Order** au menu de gauche. Il ne modifie aucune donnée. | Les administrateurs |
+| **PO Date Limit** | Vide | Apparaît à côté de l'interrupteur **PO dashboard** tant que celui-ci est activé. Les fournisseurs qui ouvrent leurs bons de commande dans le portail fournisseurs ne voient que les bons de commande créés après cette date. Cliquez sur le calendrier, choisissez la date puis cliquez sur **Save** ; cliquez sur **Close** pour quitter sans enregistrer. Vide signifie que tous les bons de commande sont affichés. Cela ne filtre pas votre propre tableau de bord. | Les administrateurs qui travaillent avec le portail fournisseurs |
+| **PO Shipment Order** | Désactivé | Affiche le panneau **PO Shipment Order** (quantité expédiée, facturée et ouverte par article) dans l'écran de rapprochement des bons de commande. Il nécessite des données de livraison de votre ERP et n'a aucun effet sur l'export. Voir [PO Shipment Order](po-shipment-order-setting.md). | Les administrateurs dont l'ERP fournit des données d'entrée de marchandises |
+| **Shipment Order Dashboard** | Désactivé | Ajoute le tableau de bord **Shipment Order** au menu de gauche. Il fonctionne indépendamment de **PO Shipment Order**. | Les administrateurs |
+
+Outre **Auto Export if PO matched 100%**, chaque type de document possède sa propre autorisation **Auto Match and Export permission** (type de document **More settings → Purchase Order**). Vérifiez les deux lorsque l'export automatique ne se comporte pas comme prévu.
+
+### Auto accounting
+
+Auto accounting propose des affectations de comptes et de dimensions pour les factures. N'activez-le que lorsque les données de base de votre ERP sont disponibles. L'icône d'information à côté de l'interrupteur rappelle qu'il ne fonctionne que pour les **factures**.
+
+| Paramètre | Par défaut | Ce qu'il fait |
+|---------|---------|--------------|
+| **Comptabilité automatique** (*Auto accounting*) | Désactivé | Met l'action **Auto Accounting** à disposition sur les factures. |
+| **Type** | LN | Votre modèle comptable, **LN** ou **M3**. Il détermine les champs qui s'affichent en dessous. Si le type n'a jamais été enregistré, **LN** est affiché ; vérifiez donc le type avant d'activer Auto accounting, car un type erroné fausse l'affectation des comptes. |
+| **Accounts** | Vide | La liste de données de base qui contient vos comptes, par exemple *chartofaccounts*. S'affiche lorsque Auto accounting est activé. |
+| **Dimension Range Dropdown** | Vide | La liste de données de base avec les plages de dimensions. Affichée pour les deux types ; peut être effacée avec le x. |
+| **Dimension List Name** (LN uniquement) | Vide | La liste de données de base avec les dimensions. |
+| **General Dropdown** (M3 uniquement) | Vide | La liste de données de base avec les dimensions générales. Peut être effacée. |
+| **PO Account List Name** (M3 uniquement) | Vide | La liste de données de base avec les comptes utilisés pour les écritures basées sur les bons de commande. |
+| **Éliminer les lignes comptables lors de la modification des données fiscales** (*Clear accounting lines when tax data is edited*) | Désactivé | Activé : si une facture comporte déjà des lignes comptables et qu'un utilisateur modifie **Net Amount**, **Tax Code** ou **Tax Country** d'une ligne de taxe, DocBits demande confirmation puis supprime les lignes comptables, afin qu'aucune ligne obsolète ne soit exportée. **Cancel** conserve la valeur d'origine. Désactivé : ces modifications laissent les lignes inchangées. La modification du **Invoice Sub Type** efface toujours les lignes. Les utilisateurs perdent leur travail de comptabilisation manuel lorsqu'ils confirment. |
+
+Les listes que vous pouvez choisir proviennent des données de base que vous importez sous **Paramètres → Lookup Master Data**. Voir les guides pour [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) et [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), ainsi que le [guide de test](../../../setup/testing/auto-accounting/README.md).
+
+### Vertex Tax Integration
+
+La carte **Vertex Tax Integration** de cette page ne contient plus aucun champ. Elle affiche la note *Vertex Tax is now configured under Third-party integrations* et le bouton **Open Vertex Tax**, qui vous mène à **Paramètres → Intégrations tierces → Vertex Tax** (groupe **System & Administration** de la barre latérale). Les données de connexion, la tolérance et le déclencheur sont décrits dans [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+
+### Order Intake
+
+La carte **Order Intake** commande l'agent qui transforme les commandes clients en commandes de vente contrôlées : activation, écarts sur lesquels l'agent peut interroger le client, ce qu'il peut envoyer ou exporter seul, données de commande requises, seuils de rapprochement, contrôle des prix et export vers l'ERP. Chaque élément est expliqué dans [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#activation).
+
+## Dashboards
+
+La page **Dashboards & Analytics** comporte quatre cartes dans cet ordre : **Dashboards**, **AI Dashboard**, **Analytics** et **Database Access**. Seule la carte **Dashboards** est ouverte à votre arrivée ; cliquez sur l'en-tête d'une carte pour ouvrir les autres (les cartes se referment à la prochaine ouverture de la page). Utilisez **Search Settings** pour trouver un paramètre ; les cartes sans correspondance sont estompées. Chaque interrupteur de cette page est enregistré dès que vous cliquez dessus ; il n'y a pas de bouton Save. Les sections ci-dessous suivent les cartes. Un paramètre est modifié par un administrateur et s'applique à toute l'organisation.
+
+La carte **Dashboards** active les tableaux de bord et les fonctions de recherche que les utilisateurs voient dans l'application.
+
+| Paramètre | Par défaut | Ce qu'il fait | À savoir |
+|---------|---------|--------------|--------------|
+| **Advance Shipment Dashboard** | Désactivé | Affiche le tableau de bord des avis d'expédition (ASN) et son entrée de menu. | Activez-le lorsque vous recevez des avis d'expédition et souhaitez les suivre. Le même paramètre figure aussi dans les paramètres Shipping & Supplier ; le modifier à un endroit le modifie aux deux. |
+| **Invoice Dashboard** | Désactivé | Met à disposition de vos fournisseurs et utilisateurs le tableau de bord des factures. Tant qu'il est activé, trois éléments supplémentaires apparaissent : **Invoice Date Limit**, **Fact Sheet PDF** et **Invoice Document**. | Le désactiver masque le tableau de bord et les trois éléments. N'activez-le que si les données de factures doivent être visibles pour les personnes qui utilisent le tableau de bord. |
+| **Invoice Date Limit** | Vide (affiché « - ») | Limite le tableau de bord aux factures créées après la date choisie. | Cliquez sur l'icône de calendrier, choisissez une date puis cliquez sur **Save** dans la fenêtre. **Close** laisse la valeur enregistrée inchangée. La date s'affiche dans votre propre format de date. L'icône (i) à côté du champ indique : « If date is set, suppliers will be shown invoices created after this date. » Une date trop tardive masque des factures à vos fournisseurs. |
+| **Fact Sheet PDF** | Désactivé | Affiche chaque facture sous forme de fiche récapitulative PDF générée comme aperçu de la facture. | Un seul des deux, **Fact Sheet PDF** ou **Invoice Document**, peut être activé. Activer l'un désactive l'autre et réinitialise l'aperçu de facture enregistré. |
+| **Invoice Document** | Désactivé | Affiche le document de facture d'origine comme aperçu de la facture. | Voir **Fact Sheet PDF**. Choisissez-le lorsque les fournisseurs doivent voir le document tel qu'il est arrivé. |
+| **Full text search** | Désactivé | Active la recherche dans le contenu de vos documents. | L'activation ouvre une boîte de dialogue d'abonnement ; l'index de recherche est créé après votre confirmation. La désactivation est enregistrée immédiatement, **supprime l'index de recherche** et désactive aussi les options de recherche vectorielle des paramètres Fulltext Search. Une nouvelle activation ne réactive pas les options vectorielles, et l'index doit être reconstruit. Planifiez la désactivation avec vos administrateurs. Voir [Recherche plein texte](fulltext-search.md). |
+| **Analytics dashboard** | Désactivé | Active l'espace d'analyse et le rapport Touchless Intelligence. | Nécessite **AI Document Warehouse** de la carte **AI Dashboard**. Tant qu'il est désactivé, l'interrupteur est grisé et l'icône d'information orange indique « Requires AI Document Warehouse subscription ». Les utilisateurs ne peuvent ouvrir les analyses que s'ils sont administrateurs ou si leur rôle a reçu l'autorisation Analytics Dashboard. |
+| **Change log** | Désactivé | Active le Change Log, l'historique des modifications de vos objets. | Nécessite également **AI Document Warehouse** et est grisé de la même manière. Si l'entrepôt est désactivé par la suite, **Analytics dashboard** et **Change log** conservent leur dernière valeur mais ne peuvent plus être modifiés avant la réactivation de l'entrepôt. |
+| **Touchless Intelligence** | Désactivé | Affiche les pages Touchless Intelligence dans l'application. | Fonctionne avec **Analytics dashboard** : le rapport ne s'ouvre que si **Analytics dashboard** est activé et que l'utilisateur y a accès. Contrairement aux deux interrupteurs ci-dessus, cet interrupteur n'est pas grisé lorsque l'entrepôt est désactivé. |
 
 ### Paramètres du rapport Touchless
 
 Le rapport Touchless indique combien de documents ont été traités sans intervention et ce que coûte une intervention. Il nécessite deux groupes de valeurs : l'objectif par rapport auquel il mesure et la vue des coûts. Les deux sont des paramètres de l'organisation.
 
-Les quatre champs situés sous l'interrupteur **Touchless Intelligence** s'affichent lorsque **Analytics dashboard** est activé. Laissez un champ vide pour utiliser la valeur par défaut indiquée dans son texte indicatif : 70 %, 6 min, 40 par heure, EUR. DocBits enregistre un champ dès que vous le quittez et n'enregistre pas une valeur qu'il ne peut pas utiliser.
+Les quatre champs situés sous l'interrupteur **Touchless Intelligence** s'affichent lorsque **Analytics dashboard** est activé. Sous les interrupteurs, une indication rappelle qu'un champ vide utilise la valeur par défaut (70 %, 6 min, 40 par heure, EUR). DocBits enregistre un champ dès que vous le quittez et n'enregistre pas une valeur qu'il ne peut pas utiliser : un message rouge sous le champ signifie que la valeur n'a pas été enregistrée. Une virgule ou un point décimal est accepté.
 
 <figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="L'interrupteur Touchless Intelligence de la carte Tableaux de bord avec l'indication « Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR) » et les champs Touchless target (pure rate) avec un signe pourcentage, Minutes per AP intervention avec le suffixe min, Cost per AP hour et Currency (ISO code)."><figcaption><p>Les champs du rapport Touchless s'affichent sous l'interrupteur Touchless Intelligence.</p></figcaption></figure>
 <!-- Shared English screenshot, do not re-shoot: public_docs/.gitbook/assets/module-touchless-report-settings-en-20261109.png -->
 
-| Paramètre | Valeur par défaut | Ce qu'il contrôle |
-|---------|---------|------------------|
-| **Touchless target (pure rate)** | 70 % | La part des documents qui doivent passer sans intervention de traitement. Le rapport l'utilise comme repère d'objectif dans le graphique du taux. |
-| **Minutes per AP intervention** | 6 min | Le temps dont un collaborateur de la comptabilité fournisseurs a besoin pour corriger et libérer un document. |
-| **Cost per AP hour** | 40 | Le coût d'une heure de travail en comptabilité fournisseurs, dans la devise ci-dessous. |
-| **Currency (ISO code)** | EUR | La devise de la vue des coûts, sous forme de code ISO 4217 à trois lettres, par exemple `EUR`, `CHF` ou `USD`. DocBits enregistre le code en majuscules et rejette une valeur qui n'est pas un code de devise. |
+| Paramètre | Par défaut | Valeurs autorisées | Ce qu'il contrôle |
+|---------|---------|----------------|------------------|
+| **Touchless target (pure rate)** | 70 % | Plus de 0 et jusqu'à 100 | La part des documents qui doivent passer sans intervention de traitement. Le rapport l'utilise comme repère d'objectif dans le graphique du taux. Réglez-le sur l'objectif d'automatisation convenu dans votre organisation. |
+| **Minutes per AP intervention** | 6 min | Plus de 0 et jusqu'à 480 | Le temps dont un collaborateur de la comptabilité fournisseurs a besoin pour corriger et libérer un document. Utilisé pour la vue des coûts ; utilisez votre propre moyenne mesurée. |
+| **Cost per AP hour** | 40 | 0 à 10 000 | Le coût d'une heure de travail en comptabilité fournisseurs, dans la devise ci-dessous. La valeur 0 est autorisée. |
+| **Currency (ISO code)** | EUR | Un code ISO 4217 à trois lettres, par exemple `EUR`, `CHF` ou `USD` | La devise de la vue des coûts. DocBits enregistre le code en majuscules et rejette une valeur qui n'est pas un code de devise. |
 
-Le rapport et son calcul sont décrits dans le [guide Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+La modification de ces valeurs change le repère d'objectif et les chiffres de coûts du rapport, et non le traitement des documents. L'API vérifie à nouveau les valeurs enregistrées et utilise la valeur par défaut pour une valeur qu'elle ne peut pas exploiter. Le rapport et son calcul sont décrits dans le [guide Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
-## Accès à la base de données
+## AI Dashboard
 
-| Paramètre | Description |
-|---------|-------------|
-| **DB Access** | Active l'accès direct à la base de données pour l'organisation. Voir [Accès direct à la base de données](how-to-create-database-access-for-a-specific-organization-user/README.md). |
+La carte **AI Dashboard** contient l'entrepôt d'analyse. Elle est fermée à votre arrivée.
 
-## Tableau de bord IA
+| Paramètre | Par défaut | Ce qu'il fait | À savoir |
+|---------|---------|--------------|--------------|
+| **AI Document Warehouse** | Désactivé | Copie les données de vos documents dans un entrepôt Clickhouse pour les analyses. | Nécessite un abonnement Clickhouse : une boîte de dialogue demande de confirmer avant l'activation de l'interrupteur ; tant que vous ne confirmez pas, il reste désactivé. Il déverrouille **Analytics dashboard** et **Change log** dans la carte Dashboards ainsi que les deux paramètres ci-dessous. Le désactiver désactive aussi le Reporting Engine et efface ses identifiants. |
+| **Reporting Engine** (affiché uniquement tant que l'entrepôt est activé ; d'anciennes captures d'écran l'appellent **Clickhouse Direct Access**) | Désactivé | Crée des identifiants de lecture pour que des outils BI puissent lire directement l'entrepôt. | Affiche **Username**, **Password**, **Database**, **Host**, **Port** et la liste **Available tables for report** ; cliquez sur l'icône de copie à côté d'une valeur pour la copier. Le mot de passe est affiché en clair : ne partagez pas de captures d'écran de cette carte et ne transmettez les données qu'aux personnes autorisées à lire les données d'analyse de votre organisation. Le désactiver efface les identifiants. |
+| **Supplier Statistics** (affiché uniquement tant que l'entrepôt est activé) | Désactivé | Active les statistiques fournisseurs. | DocBits active aussi le regroupement des bons de commande que les statistiques utilisent. Voir le guide utilisateur [Statistiques fournisseurs](../../../../end-user-and-partner-section/end-user-section/supplier-statistics.md). |
 
-Ces interrupteurs sont regroupés dans la section **AI Dashboard** de la page **Paramètres → Traitement des documents → Module → Dashboards & Analytics**. **AI Document Warehouse** nécessite un abonnement Clickhouse ; **Clickhouse Direct Access** et **Supplier Statistics** n'apparaissent qu'une fois **AI Document Warehouse** activé.
+## Database Access
 
-| Paramètre | Description |
-|---------|-------------|
-| **AI Document Warehouse** | Analyses de l'entrepôt de documents basées sur l'IA. |
-| **Clickhouse Direct Access** | Active l'accès direct à la base de données Clickhouse. |
-| **Supplier Statistics** | Active les statistiques et les rapports au niveau des fournisseurs. Voir le guide utilisateur [Statistiques fournisseurs](../../../../end-user-and-partner-section/end-user-section/supplier-statistics.md). |
+La carte **Database Access** est fermée à votre arrivée.
 
-## Expédition et fournisseur
+| Paramètre | Par défaut | Ce qu'il fait | À savoir |
+|---------|---------|--------------|--------------|
+| **DB Access** | Désactivé | Donne à votre organisation un utilisateur de base de données en lecture seule pour les outils SQL et BI. | L'activation ouvre une boîte de dialogue d'abonnement. Après votre confirmation, **Username**, **Password**, **Database**, **Host**, **Port** et la liste **Available tables for report** apparaissent, chacun avec une icône de copie. Le désactiver supprime les identifiants. Voir [Accès direct à la base de données](how-to-create-database-access-for-a-specific-organization-user/README.md). |
 
-| Paramètre | Description |
-|---------|-------------|
-| **Supplier Portal** | Active le portail fournisseurs pour la collaboration avec les fournisseurs. |
+**Reporting Engine** (carte AI Dashboard) et **DB Access** sont deux accès différents : le premier lit l'entrepôt d'analyse, le second lit la base de données de l'application. Traitez les identifiants de l'un comme de l'autre comme des informations sensibles.
 
-## Type de document
+## Shipping & Supplier
 
-| Paramètre | Description |
-|---------|-------------|
-| **Workflow Builder** | Permet de créer et de personnaliser les workflows de traitement des documents. |
-| **Annotation Mode** | Permet aux utilisateurs d'annoter les documents dans la vue de validation. Voir [Annotation Mode](annotation-mode.md). |
-| **Show Report** | Active la génération de rapports pour les documents. |
-| **Inbound Emails** | Active la gestion des e-mails entrants par type de document. Voir [Inbound Emails](inbound-emails.md). |
-| **Models & Labels** | Gère les modèles d'IA et les libellés pour la reconnaissance des documents. |
-| **Document Script** | Active les scripts personnalisés pour le traitement des documents. |
-| **Document Scan** | Active la fonctionnalité de numérisation de documents. Voir [Doc Scan](doc-scan.md). |
-| **Bar-Code/QR Code Extraction** | Extrait les données des codes-barres/codes QR des documents. Sélectionnez les types de codes pris en charge. Voir [Extraction de codes-barres/codes QR](bar-code-qr-code-extraction/README.md). |
-| **Données de base personnalisées** | Active les champs de données de base personnalisés. |
-| **Tasks & Notifications** | Active les fonctionnalités de gestion des tâches et de notification. Comprend l'option **Dashboard Tasks Count**. Voir [Tasks & Notifications](tasks-and-notifications.md). |
-| **DocBits Operator** | Active la fonctionnalité d'automatisation du navigateur DocBits Operator. |
-| **DocNet** | Active la mise en réseau de documents DocNet. |
-| **IDM ACL Updater** | Met à jour les listes de contrôle d'accès d'Infor Document Management. Téléversez un fichier ION-Mapping et configurez les correspondances entre Infor-Doctype et ACL. Voir [IDM ACL Updater](idm-acl-updater.md). |
-| **Barcode Assignment** | Active l'affectation de codes-barres aux documents. Voir [Barcode Assignment](barcode-assignment.md). |
-| **Définir le signe négatif pour les notes de crédit** | Applique automatiquement le signe négatif aux montants des avoirs. Voir [Définir le signe négatif pour les notes de crédit](set-negative-sign-for-credit-notes.md). |
-
-## Flux de connexion BOD
+Cette carte se trouve sur la page **Document Integration**. Elle est fermée par défaut ; ouvrez-la pour voir l'interrupteur.
 
 | Paramètre | Description |
 |---------|-------------|
-| **BOD Connection Stream** | Active l'intégration BOD (Business Object Document). Affiche le **Stream Name** utilisé pour la connexion. |
+| **Supplier Portal** | Active le portail fournisseurs pour la collaboration avec les fournisseurs. **Effet :** l'interrupteur ne fait que mettre le portail à disposition de votre organisation ; il n'invite et n'enregistre aucun fournisseur. **Dépendances :** l'activation ouvre une boîte de dialogue d'abonnement et le paramètre n'est enregistré qu'après votre confirmation ; la désactivation est enregistrée directement. **Par défaut :** désactivé. Voir le [guide du portail fournisseurs](../../../setup/supplier-portal/README.md) pour la configuration du portail et les invitations. |
 
-## Analytique
+## Document Type
+
+Cette carte se trouve sur la page **Document Integration** et est ouverte par défaut. Les paramètres apparaissent dans l'ordre du tableau. Sauf indication contraire dans une ligne, un interrupteur est **désactivé** tant qu'un administrateur ne l'active pas, et il est enregistré immédiatement.
+
+| Paramètre | Ce qu'il fait et quand le modifier | Dépendances, effet et risque |
+|---------|------------------------------------|-------------------------------|
+| **Workflow Builder** | L'interrupteur principal de DocFlow, le moteur de workflows pour l'acheminement, les étapes d'approbation, les conditions et les actions de suite. Activez-le lorsque les documents doivent suivre des étapes définies. Une boîte de dialogue demande l'offre (DocFlow Standard, éventuellement DocFlow Advanced). | L'activation démarre un abonnement ; le paramètre n'est activé qu'après votre confirmation. **La désactivation résilie l'abonnement et arrête tous les workflows de l'organisation.** Convenez-en d'abord avec les responsables des workflows et le contrat. Voir [Workflow Builder](workflow-builder.md). |
+| **Annotation Mode** | Les utilisateurs peuvent placer des notes sur un document en validation et en approbation. Les annotations sont incluses lorsque le document est exporté vers Infor IDM. Activez-le si les relecteurs doivent commenter directement le document. | Aucune dépendance. Risque faible. Voir [Annotation Mode](annotation-mode.md). |
+| **Show report** | Ajoute **Report** au menu principal afin que les utilisateurs puissent ouvrir la page de rapports. Désactivez-le pour retirer l'entrée du menu. | Aucune dépendance. Risque faible. Voir [Show Report](show-report.md). |
+| **Inbound Emails** | Affiche la section **Inbound Emails** sous **Paramètres → Traitement des documents → Import** avec l'adresse d'import, la liste des expéditeurs autorisés et la réponse en cas d'échec. Activez-le avant de transférer des documents à l'adresse d'import. | L'interrupteur ne fait qu'afficher la section ; l'adresse d'import et les expéditeurs autorisés s'y configurent. Risque moyen : il ouvre une boîte aux lettres par laquelle des documents entrent dans votre organisation ; tenez donc la liste des expéditeurs autorisés à jour. Voir [Inbound Emails](inbound-emails.md). |
+| **Models & Labels** | Affiche l'onglet **AI Models** sous **Paramètres → Traitement des documents → Classify & Extract**, où les modèles personnalisés sont gérés. Activez-le uniquement si votre organisation entraîne ou maintient ses propres modèles. | Aucune dépendance. Le désactiver masque l'onglet. Voir [Models & Labels](models-and-labels.md). |
+| **Document script** | Autorise les scripts de document personnalisés. Lorsqu'il est activé, la liste des types de document propose un lien **Scripts** pour chaque type de document, et les écrans de validation et d'approbation affichent un bouton de journal de script avec le nombre d'erreurs de script. Activez-le uniquement si votre organisation utilise des scripts de document. | Uniquement pour les administrateurs qui connaissent l'effet d'un script. Le désactiver supprime ces points d'accès. |
+| **Document scan** | Ajoute le bouton **Scan Document** au tableau de bord afin que les utilisateurs puissent créer des documents avec un scanner local. | L'activation ouvre une boîte de dialogue d'abonnement ; le paramètre est enregistré après votre confirmation. Le logiciel du scanner doit être installé sur le PC de l'utilisateur. Voir [Doc Scan](doc-scan.md). |
+| **Bar-Code/QR Code extraction** | Lit les codes-barres et codes QR pendant le traitement d'un document. Après l'activation, le champ **Select** apparaît ; choisissez les types de codes que DocBits doit lire (QR-CODE, EAN-2, EAN-5, EAN-8, EAN-13, UPC-A, UPC-E, ISBN-10, ISBN-13, COMPOSITE, I25, DATABAR, DATABAR-EXP, CODABAR, CODE-39, CODE-93, CODE-128, PDF-417 et SQ-CODE). | Ne choisissez que les types de codes que vos documents contiennent réellement. Les valeurs extraites sont la base de [Barcode Assignment](barcode-assignment.md). Voir [Extraction de codes-barres/codes QR](bar-code-qr-code-extraction/README.md). |
+| **Custom Master Data** | Permet de connecter votre propre API comme source de données de base : il déverrouille la boîte de dialogue de données de base personnalisées sous Lookup Master Data (**ERP API Data**). Activez-le lorsque vos données de base ne sont pas fournies par l'une des connexions standard. | Nécessite un point d'accès API de votre propre système. Voir [Données de base personnalisées](../../../../infor-integration-and-configuration/importing-customer-master-data/custom-master-data.md). |
+| **Tasks & Notifications** | Active la gestion des tâches : les utilisateurs s'attribuent des documents et reçoivent des notifications. Quatre lignes supplémentaires apparaissent en dessous tant que l'interrupteur est activé : **Dashboard Tasks Count**, **Allow "All" filter for non-admins**, **Non-admin task deletion** et **Non-admin task completion**. | Le désactiver désactive aussi **Dashboard Tasks Count**. Les options de suppression et d'achèvement déterminent ce que les utilisateurs non administrateurs peuvent faire avec les tâches ; les administrateurs ne sont jamais limités. **Non-admin task completion** influence aussi le flux d'approbation : avec une restriction, les tâches ouvertes sont rejetées automatiquement lorsqu'un document en approbation est renvoyé en validation. Toutes les options et leurs valeurs par défaut sont expliquées dans [Tasks & Notifications](tasks-and-notifications.md). |
+| **DocBits Operator** | Active DocBits Operator, l'automatisation du navigateur qui exécute des tâches à partir d'instructions. Il apparaît ensuite dans la navigation principale. | L'activation ouvre une boîte de dialogue d'abonnement ; le paramètre est enregistré après votre confirmation. Voir [DocBits Operator](../../../../advanced-functions-and-tools/docbits-operator/README.md). |
+| **AI Workforce** | Active l'application AI Workforce (anciennement DocNet) : une équipe d'IA qui traite les cas que vos règles manquent. | L'activation ouvre une boîte de dialogue d'abonnement ; le paramètre est enregistré après votre confirmation. Tant qu'il est désactivé, les pages d'AI Workforce ne peuvent pas être ouvertes. Voir [AI Workforce](../../../../advanced-functions-and-tools/ai_workforce/README.md). |
+| **Company Brain** | Active Company Brain : discussion avec vos propres documents, avec des bases de connaissances, des agents et des automatisations. Après l'activation, Company Brain apparaît dans le menu de gauche et le bloc **Functions** apparaît sous l'interrupteur. | Enregistré directement, sans boîte de dialogue. Seuls les administrateurs voient le bloc **Functions**. Company Brain traite vos documents avec l'IA ; impliquez donc votre responsable de la protection des données avant de l'activer. Voir [Company Brain](../../../../advanced-functions-and-tools/knowledge-assistant/README.md) et les fonctions ci-dessous. |
+| **IDM ACL Updater** | Fait correspondre le statut ACL des documents exportés vers Infor IDM. Après l'activation, vous pouvez téléverser un **ION-Mapping File** et gérer le tableau avec les colonnes Infor-Doctype, Old-ACL, New-ACL et Actions. **Add** ouvre la boîte de dialogue **Add IDM ACL Mapping** (IDM Document Type, Current IDM ACL status, New IDM ACL status). | Uniquement pour l'export Infor IDM. Risque élevé : une correspondance erronée donne de mauvais droits d'accès aux documents exportés ; faites-la donc vérifier par l'administrateur Infor. Voir [IDM ACL Updater](idm-acl-updater.md). |
+| **Barcode Assignment** | Ajoute un bouton de code-barres à la barre d'outils de validation afin que les valideurs puissent affecter une valeur de code-barres à un champ. | Fonctionne mieux avec **Bar-Code/QR Code extraction**. Risque faible. Voir [Barcode Assignment](barcode-assignment.md). |
+| **Set Negative Sign For Credit Notes** | Pour les factures dont le type de facture est **credit note**, les montants sont rendus négatifs ; si le type est remis sur **invoice**, ils redeviennent positifs. Ne le désactivez que si votre système en aval gère lui-même le signe. | Dépend d'un type de facture correct. Risque moyen : il modifie les montants comptabilisés. Si le paramètre n'a jamais été enregistré, le traitement le considère comme activé, même si l'interrupteur peut être affiché comme désactivé. Voir [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
+| **Skip Hybrid PDF XML Extraction** | Traite les PDF ZUGFeRD/Factur-X par OCR et ignore la facture XML intégrée. Le PDF d'origine avec son XML reste conservé. Il est destiné aux organisations sans obligation de facturation électronique, par exemple les organisations américaines. | Laissez-le **désactivé** dans l'UE et en Allemagne, où la facture électronique structurée est la facture juridiquement pertinente. Voir [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
+
+### Fonctions de Company Brain
+
+Sous **Company Brain**, le bloc **Functions** (visible pour les administrateurs tant que Company Brain est activé) permet de choisir les fonctions de Company Brain que votre organisation utilise. Une modification s'applique après la réouverture de Company Brain ; un message sous la liste le rappelle. Une ligne qui indique **Not available in this version.** ne peut pas être activée. Une ligne qui indique **Switch on "..." first.** nécessite d'abord une autre fonction (**Skills** nécessite **Code sandbox**). Si la liste ne peut pas être chargée, le bloc affiche une erreur avec un bouton **Try again**.
+
+| Fonction | Ce qu'elle fait |
+|----------|--------------|
+| **Web search** | Les réponses peuvent utiliser une recherche web lorsque la question exige des informations actuelles. |
+| **Import from web addresses** | Ajouter des pages web à une base de connaissances à partir de leur adresse. |
+| **Data sources** | Connecter des sources externes et garder les bases de connaissances synchronisées. |
+| **Code sandbox** | Les agents peuvent exécuter du code dans un environnement isolé. |
+| **Skills** | Les agents peuvent utiliser des compétences réutilisables. Nécessite le code sandbox. |
+| **Local browser** | Les agents peuvent ouvrir et lire des pages dans un navigateur. |
+| **Memory** | L'assistant retient des faits issus de conversations précédentes. Vérifiez vos règles de protection des données avant de l'activer. |
+| **Speech input** | Poser des questions à la voix. |
+| **Own models** | Utiliser des modèles de langage que votre organisation connecte elle-même. Vérifiez où vont les données avant de l'activer. |
+| **Channels** | Utiliser l'assistant depuis des canaux de discussion connectés. |
+| **MCP services** | Connecter des services d'outils externes pour les agents. Vérifiez vos règles de sécurité avant de l'activer. |
+| **Images and multimodal** | Comprendre les images dans les documents et les conversations. |
+
+## BOD Connection Stream
+
+Cette carte se trouve sur la page **Document Integration** et est fermée par défaut. L'icône d'information à côté de l'interrupteur indique **Cloud only feature** : le flux est la cible de flux de données pour les clients cloud d'Infor.
 
 | Paramètre | Description |
 |---------|-------------|
-| **Use PostgreSQL for Quality Analytics** | Permet de basculer entre Prometheus (temps réel, réinitialisé à chaque déploiement) et PostgreSQL (persistant sur 90 jours, analyse des tendances, champs les moins performants). |
+| **BOD Connection Stream** | Active l'intégration BOD (Business Object Document). **Effet :** l'activation ouvre une boîte de dialogue de confirmation ; après votre confirmation, la connexion est créée sous forme d'abonnement et DocBits génère le **Stream Name**. La désactivation résilie l'abonnement au flux. **Par défaut :** désactivé. |
+| **Stream Name** | Apparaît tant que l'interrupteur est activé. Le champ est en lecture seule ; utilisez l'icône de copie pour copier le nom et saisissez-le dans Infor OS sous **ION → Data Flows**. Voir [Flux pour les clients cloud](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-## Intégration fiscale Vertex
+## Analytics
 
-| Paramètre | Description |
-|---------|-------------|
-| **Vertex Tax Integration** | Active le calcul des taxes Vertex. Configurez **Base URL**, **Client ID** et **Client Secret**. Utilisez **Test Connection** pour vérifier. |
+La carte **Analytics** comporte un seul interrupteur, **Use PostgreSQL for Quality Analytics**. Il détermine où les analyses de qualité lisent leurs données. La modification est enregistrée immédiatement et aucun message de confirmation n'apparaît. Les textes de cette carte s'affichent en anglais dans toutes les langues d'interface.
+
+| | Prometheus (interrupteur désactivé) | PostgreSQL (interrupteur activé) |
+|---|---|---|
+| Persistance des données | Réinitialisée à chaque déploiement | Conservées 90 jours |
+| Analyse des tendances | Non | Oui |
+| Liste des champs les moins performants | Non | Oui |
+| Indicateur de fraîcheur des données | Non | Oui |
+| Mises à jour en temps réel | Immédiates | Actualisées toutes les 15 minutes |
+
+La valeur par défaut est désactivé. Activez-le si vous souhaitez des tendances et la liste des champs les moins performants. Laissez-le désactivé si vous n'avez besoin que de la vue en direct.
 
 ## Tutoriel vidéo : aperçu des paramètres et modules
 

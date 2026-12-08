@@ -45,6 +45,8 @@ La page affiche le nom du groupe comme titre, une flèche de retour vers **Group
 
 Chaque ligne de la matrice est un type de document (Invoice, Credit Note, Purchase Order, …).
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-fr.png" alt="Matrice de contrôle d'accès avec l'infobulle de l'en-tête de colonne Éditer ouverte"><figcaption><p>Survolez le (i) à côté d'un en-tête de colonne pour lire ce que l'action contrôle.</p></figcaption></figure>
+
 La colonne **Access** affiche un badge, **ENABLED** ou **Disabled**, sur lequel vous cliquez pour basculer. Désactivez-le et le groupe ne pourra pas du tout utiliser ce type de document — il disparaît de son tableau de bord, et la ligne est grisée. Activez-le et les sept colonnes d'action deviennent modifiables. Les types de documents nouveaux ou pas encore configurés démarrent à Disabled avec **No Access**. Chaque en-tête de colonne dispose d'une info-bulle (i) qui explique l'action.
 
 | Action | Détermine si le groupe peut… |
@@ -58,6 +60,8 @@ La colonne **Access** affiche un badge, **ENABLED** ou **Disabled**, sur lequel 
 | **Deuxième Approbation** | accorder l'approbation de deuxième niveau. |
 
 La dernière ligne, **Unclassified**, couvre les documents qui n'ont pas encore de type de document. Elle est toujours activée, ne propose que **Everyone** et **Owner** (par défaut **Owner**) et n'a pas de colonnes d'approbation.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-fr.png" alt="Bas de la matrice de contrôle d'accès avec la ligne Non classifié, activée, qui ne propose que le périmètre Propriétaire dans cinq colonnes"><figcaption><p>La ligne **Non classifié** (**Unclassified**) à la fin de la matrice.</p></figcaption></figure>
 
 ### Périmètres d'accès
 

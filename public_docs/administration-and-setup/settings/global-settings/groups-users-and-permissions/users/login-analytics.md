@@ -1,8 +1,10 @@
 # Connexions (Activité et audit)
 
-L'onglet **Sign-ins** indique aux administrateurs quand les personnes se sont connectées à DocBits, comment elles se sont connectées et quelles tentatives ont échoué. Il remplace l'ancienne page Statistiques de connexion ; l'ancienne adresse `/settings/login-analytics` ouvre cet onglet.
+L'onglet **Connexions** indique aux administrateurs quand les personnes se sont connectées à DocBits, comment elles se sont connectées et quelles tentatives ont échoué. Il remplace l'ancienne page Statistiques de connexion ; l'ancienne adresse `/settings/login-analytics` ouvre cet onglet.
 
-> **Accès :** ouvrez **Paramètres → Système et administration → Activité et audit** avec un compte administrateur et choisissez l'onglet **Sign-ins**. Pour la dernière connexion d'un utilisateur donné, la page [Utilisateurs](README.md) suffit.
+> **Accès :** ouvrez **Paramètres → Système et administration → Activité et audit** avec un compte administrateur et choisissez l'onglet **Connexions**. Pour la dernière connexion d'un utilisateur donné, la page [Utilisateurs](README.md) suffit.
+
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-fr.png" alt="Page Activité et audit avec l'onglet Connexions ouvert, avec le graphique Connexions par jour et le tableau des connexions ; les noms d'utilisateur sont des exemples"><figcaption><p>L'onglet **Connexions** avec le graphique et le tableau. Les noms d'utilisateur sont des exemples.</p></figcaption></figure>
 
 ## Rechercher des connexions
 

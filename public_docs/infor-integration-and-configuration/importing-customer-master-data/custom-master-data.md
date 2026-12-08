@@ -1,67 +1,93 @@
 ---
-description: So importieren Sie Stammdaten direkt in DocBits.
+description: Richten Sie in DocBits ein Template oder einen API-Endpunkt für benutzerdefinierte Stammdaten ein.
 ---
 
 # Benutzerdefinierte Stammdaten
 
-#### Benutzerdefinierte Stammdaten aktivieren <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
+Mit benutzerdefinierten Stammdaten verbinden Sie DocBits mit einem Ihrer eigenen API-Endpunkte und nutzen die zurückgelieferten Daten als Stammdaten – zum Beispiel Ihre eigene Lieferanten- oder Artikeltabelle – neben den Daten, die DocBits für Sie pflegt. Klären Sie API-URL, Authentifizierungsdaten und eine Beispielantwort vorab mit Ihrem Integrationsadministrator.
 
-Navigieren Sie vom Dashboard zu Settings → Document Processing → Module.
+## Benutzerdefinierte Stammdaten aktivieren
 
-![](<../../.gitbook/assets/DocBits_CMD_1 (1).png>)
+Benutzerdefinierte Stammdaten sind ein Modul. Zum Aktivieren gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Modul → Document Integration** und aktivieren im Abschnitt **Document type configuration** den Schalter **Custom Master Data**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-de.png" alt="Module der Dokumentintegration: Skripte, Dokumentenscan, Barcode-Erkennung und benutzerdefinierte Stammdaten."><figcaption><p>Module der Dokumentintegration: Skripte, Dokumentenscan, Barcode-Erkennung und benutzerdefinierte Stammdaten.</p></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-de.png" alt="Seite Modul, Abschnitt Document Integration mit dem Schalter Custom Master Data im Bereich Document type configuration"><figcaption><p>Der Schalter Custom Master Data im Bereich Document type configuration von Document Integration</p></figcaption></figure>
 
-Aktivieren Sie im Bereich Module die Option Custom Master Data, indem Sie wie unten gezeigt auf den Schieberegler klicken.
+Weitere Informationen zu Modulen finden Sie unter [Modul](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<div align="left"></div>
+## Den Dialog Custom Master Data öffnen
 
-#### Funktionsübersicht <a href="#feature-overview" id="feature-overview"></a>
+Sobald das Modul aktiv ist, gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Stammdaten**. Klicken Sie in der Liste der Stammdatengruppen links auf das Symbol **Einstellungen** (Zahnrad) neben **ERP API Data**, um den Dialog **Custom Master Data** zu öffnen. Das Pluszeichen neben **Imported** dient dem CSV-Upload, nicht den API-Endpunkten.
 
-Um eigene Stammdaten in DocBits hinzuzufügen, navigieren Sie in den Settings zu Master Data Lookup.
+<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-de.png" alt="Stammdatenseite mit der Liste der Stammdatengruppen auf der linken Seite"><figcaption><p>Stammdaten – das Zahnradsymbol neben ERP API Data öffnet den Dialog Custom Master Data</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-de.png" alt="Deutsche Stammdatenansicht mit ausgeblendeten Datensätzen. Spaltenbezeichnungen der Datenquelle wie Address und Custom Field bleiben im Bild englisch."><figcaption><p>Deutsche Stammdatenansicht mit ausgeblendeten Datensätzen. Spaltenbezeichnungen der Datenquelle wie Address und Custom Field bleiben im Bild englisch.</p></figcaption></figure></div>
+Der Dialog listet Ihre benutzerdefinierten Stammdatentabellen mit **Name**, **Mode**, **Method** und **Body Type** auf und bietet zwei Möglichkeiten, eine neue hinzuzufügen:
 
-Klicken Sie auf „Custom Master Data“.
+- **Create Template** – definieren Sie eine wiederverwendbare Voreinstellung, die Sie beim Anlegen von Endpunkten auswählen können.
+- **Create Endpoint** – verbinden Sie eine Stammdatentabelle, die DocBits aus Ihrer API befüllt.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Dialog Custom Master Data mit den Schaltflächen Create Template und Create Endpoint" width="375"><figcaption><p>Der Dialog Custom Master Data mit Create Template und Create Endpoint</p></figcaption></figure>
 
-Anschließend haben Sie die Möglichkeit, ein Template oder einen Endpoint zu erstellen.
+Jede vorhandene Verbindung hat vier Zeilenaktionen:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* **Edit** öffnet die Endpunkt-Konfiguration.
+* **Trigger Endpoint** führt den API-Aufruf sofort aus, statt auf die nächste automatische Abfrage zu warten.
+* **Clear data** löscht alle Datensätze des Datenbestands, auch Datensätze aus anderen Quellen wie einem CSV-Upload. Die Endpunkt-Konfiguration bleibt erhalten, sodass Sie ihn erneut auslösen können; bis dahin liefern Abfragen, die den Datenbestand verwenden, keine Ergebnisse.
+* **Delete** entfernt die Verbindung aus DocBits. Die Datenquelle auf Ihrer Seite bleibt unverändert.
 
-#### Ein Template erstellen <a href="#create-a-template" id="create-a-template"></a>
+## Ein Template erstellen
 
-Im ersten Schritt wählen Sie, ob Sie die ION-API-Datei Ihrer Organisation verwenden oder OAuth2 nutzen und die erforderlichen Daten eingeben.
+Klicken Sie auf **Create Template**, um eine Voreinstellung zu definieren, die Sie für mehrere Endpunkte wiederverwenden können. Templates verwalten Sie auf der Seite **Create Preset** (**Einstellungen → Stammdaten → Create Preset**).
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Der erste Schritt ist **Select Preset**: Wählen Sie, ob die Voreinstellung die **ION API**-Datei Ihrer Organisation oder **OAUTH2** verwenden soll. Bei ION API laden Sie im nächsten Bildschirm die ION-API-JSON-Datei Ihrer Organisation hoch; bei OAUTH2 geben Sie die Zugangsdaten beim Konfigurieren der Voreinstellung ein.
 
-Als Nächstes konfigurieren wir die Voreinstellungen. Hier geben Sie den Namen der Stammdatentabelle und die URL des API-Aufrufs ein.
+<figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="Seite Create Preset mit dem Schritt Select Preset und den Optionen ION API und OAUTH2" width="375"><figcaption><p>Create Preset – Select Preset: ION API oder OAUTH2</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Im Schritt **Configure Preset** vergeben Sie einen Namen ohne Leerzeichen, wählen den Body-Typ und die Anfragemethode und geben die Basis-URL sowie die URL des API-Aufrufs ein. Die übrigen Tabs beschreiben den Aufruf selbst:
 
-Danach müssen Sie den JSON-Pfad in Punktnotation angeben. Weitere Informationen zur Punktnotation finden Sie [hier](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+- **Params** – Abfrageparameter als Schlüssel-Wert-Paare.
+- **Headers** – HTTP-Header-Felder als Schlüssel-Wert-Paare.
+- **Authorization** – der Authentifizierungstyp und seine JSON-Daten; das Upload-Feld akzeptiert eine JSON-Datei zur Authentifizierung.
+- **Body** – der Anfragetext, der bei Methoden gesendet wird, die einen verwenden.
 
-Zum Schluss ordnen Sie die Daten den Spalten zu, die Sie erstellen möchten, wie im folgenden Beispiel.
+Fahren Sie mit **Select Tabledata Path** und **Create Table with Response** fort, wie unten für einen Endpunkt beschrieben, und schließen Sie mit **Done** ab. Die gespeicherte Voreinstellung erscheint anschließend im Schritt **Select Preset** des Endpunkt-Assistenten.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+## Einen Endpunkt erstellen
 
-Klicken Sie danach auf Done, damit Ihre neuen Stammdaten erstellt und befüllt werden.
+Klicken Sie auf **Create Endpoint**, um eine Stammdatentabelle zu verbinden. Der Assistent hat vier Schritte.
 
-#### Einen Endpoint erstellen <a href="#create-an-endpoint" id="create-an-endpoint"></a>
+### Schritt 1 – Select Preset
 
-Im ersten Schritt wählen Sie, ob Sie die ION-API-Datei Ihrer Organisation oder OAuth2 verwenden oder dieses Feld leer lassen und die erforderlichen Daten eingeben.
+Wählen Sie den Ausgangspunkt: **Blank**, um alles selbst zu konfigurieren, **ION API**, um die Authentifizierung aus der ION-API-Datei Ihrer Organisation vorzubelegen, **OAUTH2**, um die OAuth2-Authentifizierung vorzubelegen, oder eines Ihrer gespeicherten Templates.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="Seite Create mit dem Schritt Select Preset und den Optionen Blank, ION API, OAuth2 und gespeicherte Templates" width="375"><figcaption><p>Create Endpoint – Select Preset: Blank, ION API, OAuth2 oder ein gespeichertes Template</p></figcaption></figure>
 
-Als Nächstes konfigurieren wir die Voreinstellungen. Hier geben Sie den Namen der Stammdatentabelle und die URL des API-Aufrufs ein.
+### Schritt 2 – Configure API Endpoint
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Geben Sie einen **Endpoint Name** ohne Leerzeichen ein; dieser Name wird zum Namen Ihrer Stammdatentabelle.
 
-Danach müssen Sie den JSON-Pfad in Punktnotation angeben. Weitere Informationen zur Punktnotation finden Sie [hier](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+Aktivieren Sie **Dynamic Lookup Population Based on Document Fields**, wenn die Abfrage vom verarbeiteten Dokument abhängen soll. DocBits füllt dann Platzhalter im API-Aufruf – in der URL, in den Abfrageparametern oder in den Headern – mit Werten aus dem aktuellen Dokument, sodass der Aufruf Daten liefern kann, die zu diesem Dokument passen.
 
-Zum Schluss ordnen Sie die Daten den Spalten zu, die Sie erstellen möchten, wie im folgenden Beispiel.
+Wählen Sie **Body Type** und **Method** des Aufrufs und geben Sie die **Base URL** ein. Die Tabs darunter beschreiben den Aufruf:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+- **Params** – Abfrageparameter als Schlüssel-Wert-Paare; bei dynamischer Befüllung können die Werte aus Dokumentfeldern stammen.
+- **Headers** – HTTP-Header-Felder als Schlüssel-Wert-Paare, hinzugefügt mit **Add New**.
+- **Authorization** – der Authentifizierungstyp und seine JSON-Daten. Die verfügbaren Typen hängen von der gewählten Voreinstellung ab.
+- **Body** – der Anfragetext für Methoden, die einen senden. **Beautify** formatiert das JSON für bessere Lesbarkeit.
 
-Klicken Sie danach auf Done, damit Ihre neuen Stammdaten erstellt und befüllt werden.
+<figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="Schritt Configure API Endpoint mit Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL und den Tabs Params, Headers, Authorization und Body" width="375"><figcaption><p>Create Endpoint – Configure API Endpoint</p></figcaption></figure>
+
+Mit **Continue** gelangen Sie weiter; **Back** führt zum vorherigen Schritt zurück, ohne dass Ihre Eingaben verloren gehen.
+
+### Schritt 3 – Select Tabledata Path
+
+Geben Sie den **JSON-Pfad** in Punktnotation des Feldes in der API-Antwort an, das die Tabellendaten enthält. Die Seite zeigt die API-Antwort neben den extrahierten Daten, damit Sie prüfen können, ob der Pfad die richtigen Einträge auswählt. Weitere Informationen zur Punktnotation finden Sie unter [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Schritt 4 – Create Table with Response
+
+Ordnen Sie die Antwortwerte den Spalten zu, die Sie erstellen möchten: Geben Sie einen Namen für die Spalte und den passenden Wert aus der Antwort ein und klicken Sie auf **Add**. Mit **Test Extraction** prüfen Sie vor dem Speichern, ob DocBits die erwarteten Werte liest.
+
+<figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="Zuordnung der Antwortwerte zu den Spalten der neuen Stammdatentabelle" width="375"><figcaption><p>Create Table with Response – Antwortwerte den Spalten zuordnen</p></figcaption></figure>
+
+Klicken Sie abschließend auf **Done**, damit Ihre neue Stammdatentabelle erstellt und befüllt wird.
+
+Hilfe zum Finden und Verwenden der Stammdaten nach der Einrichtung finden Sie unter [Stammdaten-Lookup](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

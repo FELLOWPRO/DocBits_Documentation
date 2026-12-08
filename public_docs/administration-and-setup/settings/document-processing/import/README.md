@@ -10,16 +10,16 @@ Mit **Import** richten Sie ein, wie Dokumente automatisch, ohne manuellen Upload
 | in einem Postfach eintreffen, das Ihnen gehört (IMAP oder Microsoft 365) | [Email Import](#email-import) |
 | von freigegebenen Absendern einfach an eine DocBits-Adresse gesendet werden können | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-de-20261109.png" alt="Importseite mit dem Diagramm Import Pipeline, der Liste FTP Import mit der Schaltfläche New und der Liste Email Import mit der Schaltfläche New"><figcaption><p>Die Seite Import: das schreibgeschützte Diagramm Import Pipeline, die Liste FTP Import und die Liste Email Import, jeweils mit eigener Schaltfläche <strong>New</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-settings-overview-de-20261109.png" alt="Importseite mit der Liste FTP Import und der Liste Email Import, jeweils mit eigener Schaltfläche New"><figcaption><p>Die Seite Import: die Liste FTP Import und die Liste Email Import, jeweils mit eigener Schaltfläche <strong>New</strong>.</p></figcaption></figure>
 
 ## Zugriff
 
-1. Navigieren Sie zu **Settings** → **Document Processing** → **Import**.
-2. Klappen Sie den gewünschten Bereich auf. **FTP Import** und **Email Import** haben jeweils eine eigene Schaltfläche **New**.
+1. Navigieren Sie zu **Einstellungen** → **Dokumentenverarbeitung** → **Importieren**.
+2. Klappen Sie den gewünschten Bereich auf. **FTP Import** und **Email Import** haben jeweils eine eigene Schaltfläche **New**. Der Bereich **Inbound Emails** wird nur angezeigt, wenn die Option für eingehende E-Mails für Ihre Organisation aktiviert ist (siehe [Inbound Emails](#inbound-emails)).
 
-## Import Pipeline
+## Importablauf anzeigen
 
-**Import Pipeline** ist ein schreibgeschütztes Diagramm der FTP/SFTP-Routing-Topologie einschließlich Quell- und Zielregionen. Prüfen Sie jeden angezeigten Hinweis, bevor Sie eine Verbindung ändern. Der Pipeline-Reiter **Email** zeigt derzeit eine Meldung, dass die Funktion folgt.
+Die Schaltfläche **View import flow** oben rechts öffnet **Einstellungen** → **System & Administration** → **Infrastructure** auf dem Reiter **Import channels**. Sie bietet einen schreibgeschützten Überblick über Ihre konfigurierten FTP-Ordner und E-Mail-Postfächer, einschließlich der Angabe, ob sie jeweils aktiv sind. Die Schaltfläche **Edit** dort führt Sie zurück auf diese Seite. Siehe [Infrastruktur](../../infrastructure.md#import-channels).
 
 ## FTP Import
 
@@ -33,29 +33,51 @@ Mit **Import** richten Sie ein, wie Dokumente automatisch, ohne manuellen Upload
 
 ### Neue Verbindung hinzufügen
 
-1. Klicken Sie in **FTP Import** auf **New**.
-2. Geben Sie die Verbindungseinstellungen ein. Ein neues Formular startet mit **SFTP** und Port **22**; ersetzen Sie diese Werte, wenn Ihr Server ein anderes Protokoll oder einen anderen Port verwendet.
+Klicken Sie in **FTP Import** auf **New**. Die Verbindung wird in einem Assistenten mit drei Schritten angelegt (**Server Configuration**, **Options**, **Config**). Mit **Next** und **Back** wechseln Sie zwischen den Schritten; **Save** ist nur im letzten Schritt verfügbar. Pflichtfelder sind mit einem Sternchen markiert. Mit **Cancel** oder dem Schließen-Symbol verlassen Sie den Assistenten, ohne zu speichern.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Neues FTP-Verbindungsformular mit SFTP, Port 22, Verzeichnisfeldern, Wiederholungseinstellungen sowie Save und Cancel"><figcaption><p>Geben Sie Server- und Anmeldedaten ein und prüfen Sie anschließend Verzeichnisse, Routing und Wiederholungseinstellungen. Passwort- und API-Key-Felder sind unkenntlich gemacht; dieses Beispiel wurde nicht gespeichert.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Assistent für eine neue FTP-Verbindung mit SFTP, Port 22 und Verzeichnisfeldern"><figcaption><p>Der Assistent für die FTP-Verbindung. Passwort- und API-Key-Felder sind unkenntlich gemacht; dieses Beispiel wurde nicht gespeichert.</p></figcaption></figure>
 
-* **Type**, **Server name**, **Port**, **Username** und **Password** identifizieren und authentifizieren die Serververbindung.
-* **Primary Directory** legt das Basisverzeichnis fest. **Import Directory** wählt den zu verarbeitenden Ordner; die Ordnerauswahl wird verfügbar, nachdem die Verbindung gespeichert wurde.
-* **Document Type** und **Sub-Organizations** steuern die Zuordnung. **File name matching patterns** begrenzt, welche Dateinamen berücksichtigt werden.
-* **Archive after Import** ermöglicht das Verschieben verarbeiteter Dateien in das angegebene Archivverzeichnis. **Include Subfolder Files** erweitert die Verarbeitung auf Unterordner.
-* **Retry interval (min)**, **Retry duration (hours)** und **Notification emails (comma-separated)** steuern Wiederholungs- und Benachrichtigungsverhalten. Die dargestellten Standardwerte sind 60 Minuten und 48 Stunden.
-* **API Key** verwendet den vorhandenen App-Subscription-Schlüssel der Organisation. Das Augensymbol zeigt diesen Schlüssel an oder blendet ihn aus; das Kopiersymbol kopiert ihn in die Zwischenablage. Diese Bedienelemente erzeugen keinen neuen Schlüssel. Behandeln Sie den Schlüssel vertraulich; nehmen Sie ihn nicht in Screenshots oder Supportnachrichten auf.
+**Schritt 1: Server Configuration**
 
-Mit **Cancel** oder dem Schließen-Symbol verlassen Sie ein neues Verbindungsformular, ohne es zu speichern.
+* **Type**: das Übertragungsprotokoll (**FTP**, **FTPS** oder **SFTP**). Standard: **SFTP**. Wählen Sie das Protokoll, das Ihr Serveranbieter verlangt. Reines FTP sendet Daten unverschlüsselt; verwenden Sie daher SFTP oder FTPS, sobald der Server es unterstützt.
+* **Port**: Standard **22** (der übliche SFTP-Port). Ändern Sie ihn, wenn Ihr Server einen anderen Port verwendet, zum Beispiel den üblichen FTP-Port 21 oder den FTPS-Port 990. Der Assistent zeigt dazu einen **Connection Tip** an.
+* **Server name**: Hostname oder Adresse des Servers.
+* **Username** und **Password**: die Anmeldedaten des technischen Kontos auf dem Server. Verwenden Sie ein eigenes Konto, das nur den Importordner sehen kann.
+* **Ignore certificate** (nur für **FTP** und **FTPS**): überspringt die Prüfung des Sicherheitszertifikats des Servers. Standard: aus. Schalten Sie die Option nur für einen Server mit selbstsigniertem Zertifikat ein, dem Sie vertrauen; sie hebt den Schutz vor einem gefälschten Server auf.
 
-3. Prüfen Sie die Werte und klicken Sie auf **Save**, wenn die Verbindung erstellt werden kann.
-4. Wählen Sie im Menü **Actions** der gespeicherten Zeile **Activate**, wenn Importe ausgeführt werden dürfen.
+**Schritt 2: Options**
+
+* **Primary Directory**: das Basisverzeichnis auf dem Server.
+* **Import Directory**: der Ordner, den DocBits liest. Die Ordnerliste wird vom Server geladen und ist daher erst verfügbar, nachdem die Verbindung gespeichert wurde. Speichern Sie die Verbindung und wählen Sie den Ordner dann über **Edit**.
+* **Include Subfolder Files**: liest auch Dateien in Unterordnern. Standard: aus.
+* **After Import** legt fest, was mit einer Datei nach dem Import geschieht. Die beiden Optionen schließen sich gegenseitig aus:
+  * **Archive after Import** verschiebt die Datei in ein **Archive directory**, das Sie auswählen. Empfohlen, weil Sie das Original jederzeit prüfen können. Ist **Include Subfolder Files** eingeschaltet, darf das Archivverzeichnis nicht innerhalb des Importordners liegen; andernfalls zeigt der Assistent einen Fehler an.
+  * **Delete after Import** entfernt die Datei vom Server und zeigt eine Warnung an. Verwenden Sie die Option nur, wenn das Quellsystem eine eigene Kopie behält, denn die Datei lässt sich anschließend nicht vom Server wiederherstellen.
+  * Ist keine der beiden Optionen aktiv, bleiben die Dateien, wo sie sind.
+* **Document Type**: der Dokumenttyp, der importierten Dateien zugewiesen wird.
+* **File name matching patterns**: begrenzt, welche Dateinamen importiert werden. Lassen Sie das Feld leer, um alle Dateien zu berücksichtigen.
+* **Retry interval (min)** und **Retry duration (hours)**: wie oft DocBits eine fehlerhafte Verbindung erneut versucht und wie lange. Standardwerte: **60** Minuten und **48** Stunden. Zulässige Werte: 5 bis 1440 Minuten und 1 bis 168 Stunden. Ist die Wiederholungsdauer ohne Erfolg abgelaufen, deaktiviert DocBits die Verbindung automatisch und zeigt beim erneuten Öffnen einen Hinweis mit dem letzten Verbindungsfehler an.
+* **Notification emails (comma-separated)**: Adressen, die über Verbindungsprobleme benachrichtigt werden, zum Beispiel über die automatische Deaktivierung. Ungültige Adressen werden beim Speichern abgelehnt.
+
+**Schritt 3: Config**
+
+* **Sub-Organizations**: ordnet importierte Dokumente einer Unterorganisation zu.
+* **API Key**: der vorhandene App-Subscription-Schlüssel Ihrer Organisation. Das Augensymbol zeigt ihn an oder blendet ihn aus; **Copy** kopiert ihn in die Zwischenablage. Diese Bedienelemente erzeugen keinen neuen Schlüssel. Behandeln Sie den Schlüssel vertraulich; nehmen Sie ihn nicht in Screenshots oder Supportnachrichten auf.
+* Bei einer bereits gespeicherten Verbindung bietet Schritt 3 zusätzlich **Test connection** (prüft die Anmeldung sofort) und **Import** (startet sofort einen Import; verwenden Sie die Aktion bewusst).
+
+Klicken Sie auf **Save**, um die Verbindung zu erstellen. Wählen Sie im Menü **Actions** der gespeicherten Zeile **Activate**, wenn Importe ausgeführt werden dürfen.
+
+### FTP Import Log
+
+Die Protokoll-Schaltfläche neben **New** in **FTP Import** öffnet das **Import Log** für alle FTP-Verbindungen. Es listet jede Datei mit ihrem Status (**Completed**, **Failed** oder in Bearbeitung), dem erreichten Schritt, dem Dateinamen, dem Quell- und Zielpfad, der zugehörigen Verbindung (Konfiguration), dem Erstellungszeitpunkt und gegebenenfalls dem Fehler. Mit dem Statusfilter und dem Suchfeld grenzen Sie die Liste ein. Prüfen Sie die Fehlerspalte, bevor Sie einen Import wiederholen.
 
 ### Aktionen für FTP
 
 Das Menü **Actions** der gespeicherten Verbindung bietet:
 
-* **Test Connection**: kontaktiert den konfigurierten Server, um die Verbindung zu prüfen.
+* **Test connection**: kontaktiert den konfigurierten Server, um die Verbindung zu prüfen.
 * **Connection Logs**: zeigt Verbindungsversuche und Fehler.
+* **Import Log**: zeigt die importierten Dateien dieser Verbindung.
 * **Activate/Deactivate**: aktiviert oder stoppt die automatische Verarbeitung für diese Verbindung.
 * **Edit**: ändert die Konfiguration.
 * **Delete**: entfernt die Verbindung.
@@ -64,7 +86,9 @@ Testen, Aktivieren, Bearbeiten und Löschen wirken auf eine echte Verbindung. Pr
 
 ## Email Import
 
-Ein angebundenes Postfach ist von der eingehenden DocBits-E-Mail-Adresse aus der untenstehenden Videoanleitung zu unterscheiden. Wählen Sie die Methode, die zu Ihrem Prozess passt.
+Ein angebundenes Postfach ist von der eingehenden DocBits-E-Mail-Adresse zu unterscheiden, die unter [Inbound Emails](#inbound-emails) beschrieben ist. Wählen Sie die Methode, die zu Ihrem Prozess passt.
+
+Die Liste zeigt je Verbindung den Benutzernamen, die E-Mail-Adresse, die gemeinsame E-Mail-Adresse, das Protokoll, die Verschlüsselung, die Unterorganisationen, den Ordner, das Dokument-Routing, wer zuletzt geändert hat (**Updated By**) und wann (**Last Modified On**). Der Einleitungstext verlinkt auf weitere Informationen auf der DocBits-Website.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabelle Email Import mit New, dem Importprotokoll-Symbol und Spalten zur Postfachkonfiguration"><figcaption><p>Mit New erstellen Sie eine Postfachverbindung, mit dem Protokollsymbol prüfen Sie Importe. Bestehende Verbindungszeilen und der Informationslink sind unkenntlich gemacht.</p></figcaption></figure>
 
@@ -95,7 +119,7 @@ Kann ein Anhang nicht importiert werden und ist für die Eingangsadresse die Opt
 ### Neue IMAP-Verbindung hinzufügen
 
 1. Klicken Sie in **Email Import** auf **New** und wählen Sie unter **Protocol** den Eintrag **IMAP**.
-2. Geben Sie in **Email Server Setup** den Servernamen, den Port, die Verschlüsselung, den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; die angezeigte 993 ist ein Portbeispiel und keine abgeschlossene Einstellung.
+2. Geben Sie in **Email Server Setup** den Servernamen, den Port, die Verschlüsselung (**SSL** oder **TLS**), den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; Port 993 ist der übliche Port für IMAP über SSL, muss aber zu Ihrem Anbieter passen.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup mit Protokoll, Server, Port, Verschlüsselung, Kontozugangsdaten und Next"><figcaption><p>Füllen Sie die erforderlichen Server- und Kontofelder vor Next aus. Der Passwortbereich ist unkenntlich gemacht; in diesem Beispiel wurden keine Postfach-Zugangsdaten übermittelt.</p></figcaption></figure>
 
@@ -140,12 +164,22 @@ Mit dem Protokollsymbol oben rechts in **Email Import** prüfen Sie Importe übe
 
 ## Inbound Emails
 
-Die beiden Screenshots der Anleitung unten zeigen die eingehende DocBits-Adresse und ihre Protokolle. Das ist von den oben beschriebenen Postfachverbindungen zu unterscheiden.
+Inbound Emails ist der einfachste Weg, Dokumente zu empfangen: Jede Organisation hat ihre eigene DocBits-Empfangsadresse, und jeder von Ihnen freigegebene Absender kann Dokumente dorthin senden. Ein Postfach-Login ist nicht nötig. Das ist von den oben beschriebenen Postfachverbindungen zu unterscheiden.
 
-* Mit dem Kopiersymbol neben **E-Mail** kopieren Sie die Empfangsadresse, die für die aktuelle Organisation und Umgebung angezeigt wird.
-* **Add** fügt im Formular eine weitere Zeile für einen zulässigen Absender ein. Wählen Sie den Absender und gegebenenfalls die vorgesehene Unterorganisation und speichern Sie die Konfiguration mit **Save**. Das bloße Hinzufügen einer Zeile speichert sie nicht.
-* **Logs** öffnet das Protokoll der eingehenden E-Mails. **Errors** filtert auf Fehler; **Inbound** und **Outbound** wählen die Nachrichtenrichtung.
-* Klappen Sie eine Protokollzeile über das Pfeilsymbol auf, um Anhangsdetails zu prüfen. Das Kopiersymbol neben der Trace-ID kopiert diese ID für die Fehlersuche. **Original email** lädt, sofern für eine eingehende Zeile verfügbar, die ausgewählte Originalnachricht als `.eml`-Datei herunter; ein erneuter Import wird dabei nicht ausgelöst.
+Der Bereich **Inbound Emails** wird nur angezeigt, wenn die Option für eingehende E-Mails für Ihre Organisation eingeschaltet ist. Ein Administrator kann sie in den Moduleinstellungen der Organisation (**Document Integration**) aktivieren; sehen Sie den Bereich nicht, fragen Sie Ihren Administrator oder den DocBits-Support.
+
+* **Info / E-Mail**: die Empfangsadresse der aktuellen Organisation und Umgebung. Das Kopiersymbol kopiert sie. Verwenden Sie genau die hier angezeigte Adresse.
+* **Senders**: schalten Sie ein, um die Adresse auf freigegebene Absender zu beschränken. Mails von einem nicht freigegebenen Absender werden abgelehnt und erscheinen als Fehler im Protokoll. Mit **Add new** tragen Sie einen weiteren freigegebenen Absender ein und weisen ihm optional eine Unterorganisation zu. Eine Zeile entfernen Sie mit ihrer Löschen-Schaltfläche.
+* **Receiver**: schalten Sie ein, um für diese Organisation eine Empfängeradresse einzutragen. Das Adressfeld darf nicht leer sein, solange der Schalter eingeschaltet ist.
+* **Notify sender** und **Notify sender on receipt**: Schalter für automatische Nachrichten an den Absender (der zweite bei Eingang der Mail). Beide sind in einer neuen Einrichtung ausgeschaltet; schalten Sie sie nur ein, wenn Absender automatische Mails erhalten sollen.
+* **Notify error recipients**: Ist der Schalter eingeschaltet, tragen Sie die Adressen ein, die über fehlgeschlagene Importe informiert werden.
+* **Save** speichert die Konfiguration. Das bloße Hinzufügen einer Zeile oder das Ändern eines Schalters speichert sie nicht. **Logs** öffnet das Protokoll der eingehenden E-Mails.
+
+Im Protokoll zeigt **Errors** nur fehlgeschlagene Nachrichten, **Inbound** und **Outbound** wählen die Nachrichtenrichtung, und das Suchfeld grenzt die Liste ein. Klappen Sie eine Zeile über das Pfeilsymbol auf, um jeden Anhang mit seinem Status, dem erstellten Dokument und dem Grund eines Fehlers zu sehen. Das Kopiersymbol neben der Trace-ID kopiert diese ID für die Fehlersuche. **Original email** lädt, sofern für eine eingehende Zeile verfügbar, die ausgewählte Originalnachricht als `.eml`-Datei herunter; ein erneuter Import wird dabei nicht ausgelöst.
+
+<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet"><figcaption><p>Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Fehlgeschlagener Import mit Anhang, Ursache und Trace"><figcaption><p>Fehlgeschlagener Import mit Anhang, Ursache und Trace</p></figcaption></figure>
 
 ## Videoanleitung: E-Mail-Postfach und Fehlersuche
 
@@ -155,21 +189,9 @@ E-Mail-Postfach und Fehlersuche
 
 [Mit Untertiteln und Kapiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/de.html)
 
-Das Video zeigt die eingehende DocBits-Adresse (getrennt von einem angebundenen Postfach) in einer Demoorganisation. Die wichtigsten Punkte:
+Das Video zeigt die eingehende DocBits-Adresse (getrennt von einem angebundenen Postfach). Die wichtigsten Punkte:
 
 * Prüfen Sie die angezeigte Empfangsadresse. Sie gehört genau zu dieser Organisation und Umgebung; verwenden Sie die dort angezeigte Adresse.
 * Beschränken Sie den Posteingang auf freigegebene Absender, speichern Sie und öffnen Sie die Einstellung erneut, um zu prüfen, dass die Absenderliste erhalten geblieben ist.
 * Prüfen Sie im Protokoll Betreff, Absender und Anhang, öffnen Sie dann das erstellte Dokument und vergleichen Sie Dateiname, Rechnungsnummer, Lieferant und Betrag. Ein erfolgreicher Import sagt nichts über eine Freigabe oder eine ERP-Buchung aus.
 * Suchen Sie bei einer abgelehnten Nachricht im Eingangsprotokoll mit dem Fehlerfilter. Die Details nennen die Ursache (zum Beispiel einen nicht freigegebenen Absender). Prüfen Sie die Absenderliste und geben Sie bei technischen Fehlern die Trace-ID und die Fehlermeldung an den Support weiter, statt den Import mehrfach auszulösen.
-
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet"><figcaption><p>Zulässiger Absender gespeichert, Benachrichtigungen ausgeschaltet</p></figcaption></figure>
-
-Für diese Schulung wurde eine Testnachricht direkt an die DocBits-Eingangsverarbeitung übergeben. Dieser Test bestätigt keine externe E-Mail-Zustellung. Im Protokoll prüfe ich den passenden Betreff, den Absender und den importierten Anhang. Anschließend prüfe ich das tatsächlich erstellte Dokument.
-
-Ich öffne das zugehörige Dokument und vergleiche den PDF-Anhang mit der Rechnung in DocBits. Dateiname, Rechnungsnummer, Lieferant und Betrag müssen übereinstimmen. Ein erfolgreicher Import sagt nichts über eine Freigabe oder eine ERP-Buchung aus.
-
-Ein zweiter kontrollierter Test stammt von einem nicht freigegebenen Absender. Im Protokoll suche ich gezielt nach diesem Eingang und aktiviere den Fehlerfilter. Die Details nennen den abgelehnten Absender. Ich prüfe die Ursache anhand des Betreffs und der Trace-ID, statt den Import mehrfach auszulösen.
-
-In einem echten Fall kläre ich zuerst, ob dieser Absender überhaupt berechtigt ist. Eine genehmigte Änderung an der Absenderliste wird gespeichert und erneut geprüft. Danach überprüfe ich einen neuen eindeutigen Testeingang bis zum erstellten Dokument. Bei technischen Fehlern übergebe ich die Trace-ID und die konkrete Fehlermeldung.
-
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Fehlgeschlagener Import mit Anhang, Ursache und Trace"><figcaption><p>Fehlgeschlagener Import mit Anhang, Ursache und Trace</p></figcaption></figure>

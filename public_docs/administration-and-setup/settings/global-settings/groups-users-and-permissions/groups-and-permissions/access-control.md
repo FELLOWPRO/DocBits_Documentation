@@ -47,6 +47,8 @@
 
 **Access** 列显示一个徽章，**ENABLED** 或 **Disabled**，点击即可切换。将其禁用后，该组将完全无法使用此文档类型 — 此类型会从他们的仪表板中消失，并且该行显示为灰色。启用后，七个操作列即可编辑。新建的或尚未配置的文档类型起初为 Disabled，且为 **No Access**。每个列标题都有一个 (i) 提示，用于说明该操作。
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-zh.png" alt="访问控制矩阵，已显示“编辑”列标题的提示。"><figcaption><p>将鼠标悬停在列标题旁的 (i) 上，即可阅读该操作控制的内容。</p></figcaption></figure>
+
 | 操作 | 控制该组是否可以… |
 |--------|----------------------------------|
 | **List**（列表） | 在仪表板列表中查看此文档类型。 |
@@ -58,6 +60,8 @@
 | **Second Approval**（二级审批） | 授予第二级审批。 |
 
 最后一行 **Unclassified** 涵盖尚无文档类型的文档。它始终处于启用状态，只提供 **Everyone** 和 **Owner**（默认为 **Owner**），并且没有审批列。
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-zh.png" alt="访问控制矩阵底部的“未分类”行，该行已启用，五列中只提供“所有者”范围。"><figcaption><p>矩阵末尾的“未分类”行。</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/site-complete-access-control-matrix-zh.png" alt="中文访问控制矩阵的列结构。AI_TEST_ACL 是测试组标识；权限范围和字段数据已隐藏，不能据此判断某个用户的有效权限。"><figcaption><p>中文访问控制矩阵的列结构。AI_TEST_ACL 是测试组标识；权限范围和字段数据已隐藏，不能据此判断某个用户的有效权限。</p></figcaption></figure>
 

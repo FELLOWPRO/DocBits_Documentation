@@ -2,7 +2,9 @@
 
 **Sign-ins** 选项卡向管理员显示人员何时登录 DocBits、通过何种方式登录，以及哪些尝试失败。它取代了原先的登录分析页面；旧地址 `/settings/login-analytics` 会打开此选项卡。
 
-> **访问方式：** 使用管理员账户打开 **设置 → System & Administration → Activity & Audit**，然后选择 **Sign-ins** 选项卡。如果只需查看单个用户的最近一次登录，“[用户](README.md)”页面即可。
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-zh.png" alt="“活动与审计”页面，已打开“登录”选项卡，显示“每日登录次数”图表和登录表格；用户名为占位符。"><figcaption><p>“登录”选项卡，包含图表和表格。用户名为占位符。</p></figcaption></figure>
+
+> **访问方式：** 使用管理员账户打开 **设置 → 系统与管理 → 活动与审计**，然后选择 **登录** 选项卡。如果只需查看单个用户的最近一次登录，“[用户](README.md)”页面即可。
 
 ## 查找登录记录
 

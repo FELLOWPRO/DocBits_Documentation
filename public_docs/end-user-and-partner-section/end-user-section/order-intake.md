@@ -41,7 +41,7 @@ Orderverwerking vereist het abonnement **AI Workforce**.
 2. Schakel **Activeer het dashboard voor orderverwerking** in. "Orderverwerking" verschijnt nu in de zijbalk.
 3. Geef de rol van de medewerkers toegang tot Orderverwerking onder **Instellingen › Groepen en machtigingen** (beheerders hebben altijd toegang).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-nl.png" alt="Instellingen van Orderverwerking onder Instellingen › Module › Bestellen &#x26; Financiering; onderaan het onderdeel ERP-export, hier nog zonder ERP-export."><figcaption><p>Instellingen van Orderverwerking onder Instellingen › Module › Bestellen &#x26; Financiering; onderaan het onderdeel ERP-export, hier nog zonder ERP-export.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207-nl.png" alt="De geopende kaart Orderverwerking onder Instellingen › Module › Bestellen &#x26; Financiering met de activeringsschakelaar, Automatisering, Bestelvereisten, Koppelingsdrempels en het onderdeel ERP-export."><figcaption><p>Instellingen van Orderverwerking onder Instellingen › Module › Bestellen &#x26; Financiering, van de activeringsschakelaar tot het onderdeel ERP-export.</p></figcaption></figure>
 
 In dezelfde kaart bepaalt een beheerder hoe de module werkt. **Elke schakelaar wordt direct opgeslagen** met een korte bevestiging. Alleen de getallen onder **Koppelingsdrempels** (en de prijstolerantie) worden met **Opslaan** bewaard. Zolang u **Activeer het dashboard voor orderverwerking** niet inschakelt, toont de kaart alleen een melding dat de module uit staat en niets onder de schakelaar.
 

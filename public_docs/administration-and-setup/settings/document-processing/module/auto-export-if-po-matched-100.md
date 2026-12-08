@@ -2,7 +2,7 @@
 
 ## Overzicht
 
-De schakelaar **Auto Export if PO matched 100%** bepaalt of **Auto Match** op het Purchase Order-matchingscherm de factuur ook mag exporteren. Het is een schakelaar voor de hele organisatie en staat uit tot u hem inschakelt. De inkooporder is alleen de vergelijkingsreferentie; deze instelling exporteert de inkooporder zelf niet.
+De schakelaar **Automatische export indien inkooporder 100% overeenkomt** bepaalt of **Auto Match** op het Purchase Order-matchingscherm de factuur ook mag exporteren. Het is een schakelaar voor de hele organisatie en staat uit tot u hem inschakelt. De inkooporder is alleen de vergelijkingsreferentie; deze instelling exporteert de inkooporder zelf niet.
 
 ## Werking
 
@@ -20,9 +20,11 @@ Minder handmatige stappen voor facturen die volledig met hun PO overeenkomen: de
 
 ## Gebruik
 
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-nl.png" alt="De pagina Bestellen &amp; Financiering met de geopende kaart Inkooporder; Automatische export indien inkooporder 100% overeenkomt is de eerste schakelaar."><figcaption><p><strong>Automatische export indien inkooporder 100% overeenkomt</strong> is de eerste schakelaar van de kaart Inkooporder.</p></figcaption></figure>
+
 1. **Functie inschakelen:**
-   * Ga naar **Settings** → **Module** → **Order & Finance** → **Purchase Order** (zijbalkgroep **Documentverwerking**). Alleen beheerders kunnen deze pagina openen.
-   * Zet de schakelaar **Auto Export if PO matched 100%** aan. Hij wordt direct opgeslagen; er is geen **Save**-knop.
+   * Ga naar **Instellingen** → **Module** → **Bestellen & Financiering** → **Inkooporder** (zijbalkgroep **Documentverwerking**). Alleen beheerders kunnen deze pagina openen.
+   * Zet de schakelaar **Automatische export indien inkooporder 100% overeenkomt** aan. Hij wordt direct opgeslagen; er is geen **Opslaan**-knop.
 2. **Verwerking volgen:**
    * Open het Purchase Order-matchingscherm voor een factuur en controleer de match- en exportstatus.
    * Wordt de factuur ondanks een overeenkomst van 100% niet geëxporteerd, controleer dan de exportconfiguratie van het documenttype, de **Auto Match and Export permission** en openstaande taken.

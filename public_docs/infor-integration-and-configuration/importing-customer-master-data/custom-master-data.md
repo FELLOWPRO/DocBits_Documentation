@@ -1,67 +1,91 @@
 ---
-description: Jak importować dane podstawowe bezpośrednio w DocBits.
+description: Skonfiguruj w DocBits własny szablon danych podstawowych lub punkt końcowy API.
 ---
 
 # Własne dane podstawowe
 
-#### Aktywacja własnych danych podstawowych <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
+**Custom Master Data** (Własne dane podstawowe) pozwala połączyć DocBits z jednym z Twoich własnych punktów końcowych API i używać zwracanych przez niego danych jako danych podstawowych — na przykład własnej tabeli dostawców lub artykułów — obok danych, które DocBits utrzymuje dla Ciebie. Przed rozpoczęciem przygotuj razem z administratorem integracji adres URL API, dane uwierzytelniające i przykładową odpowiedź.
 
-Na pulpicie przejdź do Ustawienia → Przetwarzanie dokumentów → Moduł.
+## Aktywacja własnych danych podstawowych
 
-![](<../../.gitbook/assets/DocBits_CMD_1 (1).png>)
+Custom Master Data jest modułem. Aby go włączyć, przejdź do **Settings → DOCUMENT PROCESSING → Module → Document Integration** i aktywuj przełącznik **Custom Master Data** w sekcji **Document type configuration**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-pl.png" alt="Moduły integracji dokumentów: skrypty, skanowanie, kody kreskowe i niestandardowe dane podstawowe. W przedstawionej wersji etykieta wyboru kodów kreskowych „Select” pozostaje angielska."><figcaption><p>Moduły integracji dokumentów: skrypty, skanowanie, kody kreskowe i niestandardowe dane podstawowe. W przedstawionej wersji etykieta wyboru kodów kreskowych „Select” pozostaje angielska.</p></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/custom-master-data-module-en-20261012.png" alt="Strona Module w Settings, sekcja Document Integration, Document type configuration, z przełącznikiem Custom Master Data"><figcaption><p>Przełącznik Custom Master Data w sekcji Document type configuration w Document Integration</p></figcaption></figure>
 
-W sekcji Moduł aktywuj funkcję Custom Master Data, przesuwając suwak, jak pokazano poniżej.
+Więcej o modułach znajdziesz na stronie [Moduł](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<div align="left"></div>
+## Otwieranie okna Custom Master Data
 
-#### Przegląd funkcji <a href="#feature-overview" id="feature-overview"></a>
+Gdy moduł jest aktywny, przejdź do **Settings → DOCUMENT PROCESSING → Lookup Master Data**. Na liście grup danych podstawowych po lewej stronie kliknij ikonę **ustawień** obok **ERP API Data**, aby otworzyć okno **Custom Master Data**. Ikona plus obok **Imported** służy do wczytywania plików CSV, a nie do punktów końcowych API.
 
-Aby dodać własne dane podstawowe do DocBits, przejdź w Ustawieniach do Master Data Lookup.
+<figure><img src="../../.gitbook/assets/custom-master-data-lookup-en-20261012.png" alt="Strona Lookup Master Data z listą grup danych podstawowych po lewej stronie"><figcaption><p>Lookup Master Data — ikona ustawień obok ERP API Data otwiera okno Custom Master Data</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-pl.png" alt="Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami."><figcaption><p>Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami.</p></figcaption></figure></div>
+Okno wyświetla Twoje tabele własnych danych podstawowych z kolumnami **Name**, **Mode**, **Method** i **Body Type** oraz oferuje dwa sposoby dodania nowej:
 
-Kliknij „Custom Master Data”
+- **Create Template** — zdefiniuj wielokrotnego użytku ustawienie wstępne, które możesz wybrać podczas tworzenia punktów końcowych.
+- **Create Endpoint** — połącz tabelę danych podstawowych, którą DocBits wypełnia z Twojego API.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/custom-master-data-actions-en-20261012.png" alt="Okno Custom Master Data z przyciskami Create Template i Create Endpoint oraz listą istniejących punktów końcowych"><figcaption><p>Okno Custom Master Data z przyciskami Create Template i Create Endpoint</p></figcaption></figure>
 
-Następnie możesz utworzyć szablon (Template) lub punkt końcowy (Endpoint).
+Każde istniejące połączenie ma cztery akcje w wierszu:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* **Edit** otwiera konfigurację punktu końcowego.
+* **Trigger Endpoint** natychmiast uruchamia wywołanie API zamiast czekać na następne automatyczne wyszukiwanie.
+* **Clear data** usuwa wszystkie rekordy zbioru danych, także rekordy z innych źródeł, na przykład z wczytanego pliku CSV. Konfiguracja punktu końcowego pozostaje, więc możesz uruchomić go ponownie; do tego czasu wyszukiwania korzystające ze zbioru danych nie zwracają wyników.
+* **Delete** usuwa połączenie z DocBits. Źródło danych po Twojej stronie pozostaje bez zmian.
 
-#### Tworzenie szablonu <a href="#create-a-template" id="create-a-template"></a>
+## Tworzenie szablonu
 
-Pierwszym krokiem jest wybór między użyciem pliku ION API Twojej organizacji a użyciem OAuth2 i wprowadzeniem niezbędnych danych.
+Kliknij **Create Template**, aby zdefiniować ustawienie wstępne, które możesz wykorzystać w kilku punktach końcowych. Szablonami zarządza się na stronie **Create Preset** (**Settings → Lookup Master Data → Create Preset**).
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Pierwszy krok to **Select Preset**: wybierz, czy ustawienie wstępne ma używać pliku **ION API** Twojej organizacji, czy **OAUTH2**. W przypadku ION API na następnym ekranie wczytujesz plik JSON ION API organizacji; w przypadku OAUTH2 podajesz dane uwierzytelniające podczas konfiguracji ustawienia wstępnego.
 
-Następnie skonfigurujemy ustawienia wstępne. Tutaj wprowadzisz nazwę tabeli danych podstawowych oraz adres URL wywołania API.
+<figure><img src="../../.gitbook/assets/custom-master-data-template-en-20261012.png" alt="Strona Create Preset z krokiem Select Preset oferującym ION API i OAUTH2"><figcaption><p>Create Preset — Select Preset: ION API lub OAUTH2</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+W kroku **Configure Preset** nadaj ustawieniu wstępnemu nazwę bez spacji, wybierz typ treści (body type) i metodę żądania oraz wpisz bazowy adres URL i adres URL wywołania API. Pozostałe karty opisują samo wywołanie:
 
-Następnie należy podać ścieżkę JSON w notacji kropkowej. Więcej informacji o notacji kropkowej znajdziesz [tutaj](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+- **Params** — parametry zapytania jako pary klucz/wartość.
+- **Headers** — pola nagłówka HTTP jako pary klucz/wartość.
+- **Authorization** — typ uwierzytelnienia i jego dane w formacie JSON; pole wczytywania akceptuje plik JSON z uwierzytelnieniem.
+- **Body** — treść żądania, wysyłana dla metod, które jej używają.
 
-Na koniec musisz zmapować dane na kolumny, które chcesz utworzyć, jak w przykładzie poniżej.
+Kontynuuj krokami **Select Tabledata Path** i **Create Table with Response**, jak opisano poniżej dla punktu końcowego, i zakończ przyciskiem **Done**. Zapisane ustawienie wstępne pojawi się następnie w kroku **Select Preset** kreatora punktu końcowego.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+## Tworzenie punktu końcowego
 
-Po wykonaniu tych czynności kliknij Done, aby utworzyć i wypełnić nowe dane podstawowe.
+Kliknij **Create Endpoint**, aby połączyć tabelę danych podstawowych. Kreator ma cztery kroki.
 
-#### Tworzenie punktu końcowego <a href="#create-an-endpoint" id="create-an-endpoint"></a>
+### Krok 1 — Select Preset
 
-Pierwszym krokiem jest wybór między użyciem pliku ION API Twojej organizacji, użyciem OAuth2 lub pozostawieniem tego pola pustego i wprowadzeniem niezbędnych danych.
+Wybierz punkt wyjścia: **Blank**, aby skonfigurować wszystko samodzielnie, **ION API**, aby wstępnie uzupełnić uwierzytelnienie z pliku ION API Twojej organizacji, **OAUTH2**, aby wstępnie uzupełnić uwierzytelnienie OAuth2, albo jeden z zapisanych szablonów.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/custom-master-data-create-en-20261012.png" alt="Strona tworzenia z krokiem Select Preset oferującym Blank, ION API, OAuth2 i zapisane szablony"><figcaption><p>Create Endpoint — Select Preset: Blank, ION API, OAuth2 lub zapisany szablon</p></figcaption></figure>
 
-Następnie skonfigurujemy ustawienia wstępne. Tutaj wprowadzisz nazwę tabeli danych podstawowych oraz adres URL wywołania API.
+### Krok 2 — Configure API Endpoint
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Wpisz **Endpoint Name** bez spacji; ta nazwa staje się nazwą Twojej tabeli danych podstawowych.
 
-Następnie należy podać ścieżkę JSON w notacji kropkowej. Więcej informacji o notacji kropkowej znajdziesz [tutaj](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+Aktywuj **Dynamic Lookup Population Based on Document Fields**, jeśli wyszukiwanie ma zależeć od przetwarzanego dokumentu. DocBits uzupełnia wtedy symbole zastępcze w wywołaniu API — w adresie URL, parametrach zapytania lub nagłówkach — wartościami z bieżącego dokumentu, dzięki czemu wywołanie może zwrócić dane pasujące do tego dokumentu.
 
-Na koniec musisz zmapować dane na kolumny, które chcesz utworzyć, jak w przykładzie poniżej.
+Wybierz **Body Type** i **Method** wywołania oraz wpisz **Base URL**. Karty poniżej opisują wywołanie:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+- **Params** — parametry zapytania jako pary klucz/wartość; przy dynamicznym uzupełnianiu wyszukiwania wartości mogą pochodzić z pól dokumentu.
+- **Headers** — pola nagłówka HTTP jako pary klucz/wartość, dodawane przyciskiem **Add New**.
+- **Authorization** — typ uwierzytelnienia i jego dane w formacie JSON. Dostępne typy zależą od wybranego ustawienia wstępnego.
+- **Body** — treść żądania dla metod, które ją wysyłają. **Beautify** formatuje JSON dla lepszej czytelności.
 
-Po wykonaniu tych czynności kliknij Done, aby utworzyć i wypełnić nowe dane podstawowe.
+<figure><img src="../../.gitbook/assets/custom-master-data-endpoint-en-20261012.png" alt="Krok Configure API Endpoint z polami Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL oraz kartami Params, Headers, Authorization i Body"><figcaption><p>Create Endpoint — Configure API Endpoint</p></figcaption></figure>
+
+Użyj **Continue**, aby przejść dalej; **Back** wraca do poprzedniego kroku bez utraty wprowadzonych danych.
+
+### Krok 3 — Select Tabledata Path
+
+Wpisz **ścieżkę JSON** w notacji kropkowej do pola odpowiedzi API, które zawiera dane tabeli. Strona pokazuje odpowiedź API obok wyodrębnionych danych, abyś mógł sprawdzić, czy ścieżka wybiera właściwe wpisy. Więcej o notacji kropkowej znajdziesz w artykule [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Krok 4 — Create Table with Response
+
+Zmapuj wartości odpowiedzi na kolumny, które chcesz utworzyć: wpisz nazwę kolumny i odpowiadającą jej wartość z odpowiedzi, a następnie kliknij **Add**. Użyj **Test Extraction**, aby przed zapisaniem sprawdzić, czy DocBits odczytuje oczekiwane wartości.
+
+Na koniec kliknij **Done**, aby nowa tabela danych podstawowych została utworzona i wypełniona.
+
+Wskazówki dotyczące wyszukiwania i używania danych podstawowych po konfiguracji znajdziesz w [Wyszukiwanie danych podstawowych](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

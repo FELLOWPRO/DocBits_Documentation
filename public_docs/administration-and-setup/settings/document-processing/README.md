@@ -10,7 +10,7 @@ Większość obszarów zmienia zachowanie dla **każdego nowego dokumentu** orga
 | [Import](import/README.md) | Automatyczny import przez FTP/SFTP i e-mail. | Gdy dokumenty mają trafiać automatycznie. |
 | [OCR Settings](ocr-settings.md) | Sposób odczytywania tekstu z dokumentów. | Gdy brakuje tekstu lub jest odczytany błędnie. |
 | [Classification And Extraction](classification-and-extraction/README.md) | Sposób rozpoznawania typu dokumentu i wyodrębniania wartości. | Gdy dokumenty są przypisywane do złego typu lub brakuje wartości. |
-| [Master Data Lookup](master-data-lookup.md) | Porównuje wyodrębnione wartości z danymi podstawowymi. | Gdy wartości mają być uzupełniane lub sprawdzane względem danych referencyjnych. |
+| [Lookup Master Data](master-data-lookup.md) | Porównuje wyodrębnione wartości z danymi podstawowymi. | Gdy wartości mają być uzupełniane lub sprawdzane względem danych referencyjnych. |
 | [List Of Values](list-of-values.md) | Listy dozwolonych wartości pól. | Gdy pole ma przyjmować tylko zdefiniowane wartości. |
 | [Rule Manager](rule-manager/README.md) | Reguły rozwiązywania różnic między danymi faktury i zamówienia. | Gdy dopasowanie PO lub eksport wymaga własnych reguł rozwiązywania. |
 | [Decision Trees](decision-trees.md) | Routing i decyzje oparte na regułach. | Gdy dokumenty mają być kierowane lub wyceniane według warunków. |
@@ -25,7 +25,7 @@ Większość obszarów zmienia zachowanie dla **każdego nowego dokumentu** orga
 | Co chcesz sprawdzić | Przewodnik |
 | --- | --- |
 | Brakuje tekstu lub jest odczytany błędnie | [OCR Settings](ocr-settings.md) |
-| Wartość ma być porównana z danymi referencyjnymi | [Master Data Lookup](master-data-lookup.md) lub [List Of Values](list-of-values.md) |
+| Wartość ma być porównana z danymi referencyjnymi | [Lookup Master Data](master-data-lookup.md) lub [List Of Values](list-of-values.md) |
 | Termin płatności jest nieoczekiwany | [Due Date Calculation](due-date-calculation.md) |
 | Dokument ma opuścić DocBits | [Export](export.md) |
 | Reguła ma kierować lub zmieniać dokument | [Decision Trees](decision-trees.md) |

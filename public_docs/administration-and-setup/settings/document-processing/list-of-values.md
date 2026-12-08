@@ -1,49 +1,105 @@
 # Listy wartości
 
-Listy wartości zawierają wstępnie zdefiniowane opcje pól dokumentu. Pole może korzystać z listy, aby wyświetlać opcje podczas walidacji. Etykiety mogą mieć tłumaczenia; wartość techniczna jest taka sama we wszystkich językach.
+## Przegląd
+
+Lista wartości dostarcza predefiniowane opcje dla pola, takie jak typy faktur lub waluty. Każdy wpis ma zapisaną **Wartość** i może mieć **Synonimy** oraz przetłumaczone **Etykiety**. Używaj list przy konfigurowaniu pól rozwijanych w [Polach](../global-settings/document-types/fields/) oraz w walidacji pól.
+
+Listy i wpisy mogą być przypisane do podorganizacji. Tłumaczenia określają etykietę wyświetlaną dla danego języka; wartość techniczna pozostaje taka sama.
+
+Zmień listę, gdy zmieniają się Twoje dane podstawowe, na przykład gdy wprowadzasz nowy typ faktury. Pola i reguły walidacji, które odwołują się do listy, odczytują jej wpisy, dlatego przed zmianą nazwy lub usunięciem wpisów sprawdź, gdzie lista jest używana.
 
 ## Jak uzyskać dostęp
 
-Otwórz **Ustawienia → Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), rozwiń **Wyszukiwanie danych podstawowych** i wybierz **Listy wartości**. Pole **Wyszukaj listy** po lewej stronie pozwala znaleźć listę. Wybierz jej nazwę, aby otworzyć wartości po prawej stronie. Folder z gwiazdką oznacza listę systemową; liczba obok nazwy wskazuje liczbę wczytanych wartości.
+Otwórz **Ustawienia → Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), rozwiń **Lookup Master Data** i wybierz **Listy wartości**.
 
-<figure><img src="../../../.gitbook/assets/s150-list_of_values_1-pl.png" alt="Listy wartości z ukrytymi skonfigurowanymi nazwami."><figcaption><p>Listy wartości z ukrytymi skonfigurowanymi nazwami.</p></figcaption></figure>
+Użyj pola **Wyszukaj listy** w lewym panelu, aby znaleźć listę, a następnie wybierz jej nazwę. Jej wpisy pojawią się po prawej stronie. Liczba obok nazwy listy pokazuje liczbę wczytanych wpisów. Ikona folderu z gwiazdką oznacza listę zdefiniowaną przez system.
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-pl-20261031.png" alt="Wybrana lista systemowa otwiera tabelę wartości. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz. Wartości i własne nazwy są ukryte; nazwy list systemowych, takie jak ISO Currency, są istniejącymi danymi."><figcaption><p>Wybranie istniejącej listy otwiera tabelę wartości. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz nowej wartości.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-list_of_values_1-pl.png" alt="Listy wartości z ukrytymi skonfigurowanymi nazwami."><figcaption><p>Znajdź i wybierz listę w lewym panelu, aby otworzyć jej wpisy. W tym przeglądzie skonfigurowane nazwy list są ukryte.</p></figcaption></figure>
 
-## Tworzenie listy
+<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-pl-20261031.png" alt="Wybrana lista systemowa otwiera tabelę wartości. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz. Wartości i własne nazwy są ukryte; nazwy list systemowych, takie jak ISO Currency, są istniejącymi danymi."><figcaption><p>Wybranie istniejącej listy otwiera tabelę wpisów. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz nowego wpisu. Pasek narzędzi oferuje też <strong>Import CSV</strong> (zobacz poniżej).</p></figcaption></figure>
 
-1. Wybierz **Nowy** nad nazwami list.
-2. Uzupełnij pole **Nazwa** i w razie potrzeby wybierz **Podorganizacje**, aby ograniczyć zakres listy.
-3. **Zapisz** tworzy listę. **X** zamyka okno bez tworzenia listy.
+### Tabela wpisów
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-new-list-pl-20261031.png" alt="Nowy otwiera puste okno Utwórz nową listę z polami Nazwa i Podorganizacje oraz przyciskami X i Zapisz. Widok nie przedstawia zapisanej listy."><figcaption><p>Nowy otwiera puste okno Utwórz nową listę z polami Nazwa i Podorganizacje oraz przyciskami X i Zapisz. Widok nie przedstawia zapisanej listy.</p></figcaption></figure>
+Pasek narzędzi nad tabelą oferuje **Sort by: Value** z opcjami **A-Z** i **Z-A**, **Import CSV** oraz **Dodaj wiersz**. Tabela ma kolumny **Wartość**, **Podorganizacja**, **Synonimy**, **Język** i **Etykieta** oraz menu **Akcje** dla każdego wiersza.
 
-Aby usunąć listę utworzoną przez swoją organizację, użyj opcji usuwania w menu z trzema kropkami obok jej nazwy i potwierdź tylko właściwą listę. Listy systemowe nie mają tego menu usuwania i nie można ich usuwać.
+- Wybierz nagłówek **Wartość**, **Podorganizacja** lub **Synonimy**, aby posortować według tej kolumny.
+- Przeciągnij nagłówek kolumny, aby zmienić kolejność kolumn. Kolejność jest zapamiętywana tylko w Twojej przeglądarce, więc nie zmienia się dla innych użytkowników.
+- Użyj pola wyboru w wierszu lub pola wyboru w nagłówku, aby zaznaczyć wszystkie wiersze. Po zaznaczeniu wierszy nad tabelą pojawia się przycisk kopiowania dla opcji **Duplicate**.
 
-## Dodawanie i zmienianie wartości
+## Jak dodać lub usunąć listę
 
-1. Wybierz listę po lewej stronie, a następnie **Dodaj wiersz** nad tabelą.
-2. Wprowadź techniczną **Wartość** i w razie potrzeby wybierz pole **Podorganizacja**.
-3. Dodaj potrzebne **Synonimy**. Każdy z nich potwierdź klawiszem **Enter**, aby dodać go do pola.
-4. W sekcji **Tłumaczenia** wybierz **Język** i uzupełnij pole **Etykieta**. Etykieta nie może być pusta. Nowa wartość wymaga co najmniej jednego pełnego tłumaczenia.
-5. **Zapisz** tworzy wartość. **Anulować** lub **X** zamyka formularz bez zapisywania.
+### Tworzenie nowej listy wartości
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-add-row-pl-20261031.png" alt="Dodaj wiersz otwiera Utwórz wartości pod tabelą: Wartość, Podorganizacja, Synonimy, Język, Etykieta i Dodaj tłumaczenie. Zapisz tworzy wartość; Anulować odrzuca niezapisany szkic."><figcaption><p>Dodaj wiersz otwiera Utwórz wartości pod tabelą: Wartość, Podorganizacja, Synonimy, Język, Etykieta i Dodaj tłumaczenie. Zapisz tworzy wartość; Anulować odrzuca niezapisany szkic.</p></figcaption></figure>
+1. Wybierz **Nowy** nad nazwami list w lewym panelu.
+2. Wpisz **Nazwa**. Nazwa może zawierać tylko litery i podkreślenia i musi być unikalna; istniejąca nazwa jest odrzucana komunikatem „Already exists”.
+3. Opcjonalnie wybierz **Podorganizacje**, aby ograniczyć zakres listy. Zostaw pole puste, jeśli lista ma być dostępna dla całej organizacji.
+4. Wybierz **Zapisz**, aby ją utworzyć. Zamknij okno przyciskiem **X**, aby wyjść bez tworzenia listy.
 
-Aby edytować wartość, wybierz jej wiersz lub opcję edycji w kolumnie **Akcje**. Chronione pola pozostają tylko do odczytu; wartość techniczna także może być zablokowana, gdy istnieją już tłumaczenia. **Anulować** odrzuca niezapisane zmiany.
+<figure><img src="../../../.gitbook/assets/dbdc-36-new-list-pl-20261031.png" alt="Nowy otwiera puste okno Utwórz nową listę z polami Nazwa i Podorganizacje oraz przyciskami X i Zapisz. Widok nie przedstawia zapisanej listy."><figcaption><p>Nowy otwiera to okno. Nazwa identyfikuje listę; Podorganizacje ograniczają jej zakres. Zapisz tworzy listę.</p></figcaption></figure>
 
-Opcja duplikowania w menu wiersza tworzy inną wartość. Aby skopiować kilka wartości, zaznacz ich pola wyboru i użyj przycisku kopiowania nad tabelą. Usuwanie jest dostępne dla wartości własnej organizacji i usuwa wybraną wartość; wartości systemowe nie mają tej akcji. Lista systemowa może zawierać zarówno wartości chronione, jak i wartości własnej organizacji.
+### Jak usunąć listę
 
-## Dodawanie tłumaczeń
+Dla listy utworzonej przez Twoją organizację otwórz menu z trzema kropkami obok jej nazwy i wybierz **Usuwać**. Okno potwierdzenia pyta, czy ją usunąć. Potwierdź tylko właściwą listę. Listy zdefiniowane przez system nie mają menu usuwania.
 
-W formularzu wartości wybierz **Język** i uzupełnij pole **Etykieta**. **Dodaj tłumaczenie** dodaje kolejny język i jego etykietę. Przed zapisaniem uzupełnij lub usuń dodatkowe puste wiersze tłumaczeń. Jeżeli wiersz tłumaczenia można usunąć, jego kosz najpierw usuwa go z formularza; zapisz, aby zastosować zmianę.
+## Jak dodawać, edytować lub usuwać wartości z istniejącej listy
 
-Wyświetlany tekst może zależeć od języka, ale wartość techniczna pozostaje taka sama. Bez etykiety dla aktywnego języka pojawia się wartość techniczna. Wartości systemowe i odziedziczone tłumaczenia mogą mieć chronione pola; zmieniaj tylko dane swojej organizacji, których pola można edytować.
+### Ręczne dodawanie wartości
 
-## Samouczek wideo: Dane główne i listy wartości
+1. Wybierz listę w lewym panelu.
+2. Wybierz **Dodaj wiersz** nad jej tabelą. Pod tabelą otworzy się formularz **Utwórz wartości**.
+3. Wpisz zapisaną **Wartość** i w razie potrzeby jej **Podorganizacja**.
+4. Opcjonalnie dodaj **Synonimy**. Po każdym naciśnij **Enter**, aby stał się znacznikiem (chipem).
+5. W sekcji **Tłumaczenia** wybierz **Język** i wpisz niepustą **Etykieta**. Nowy wpis wymaga co najmniej jednego uzupełnionego tłumaczenia.
+6. Wybierz **Zapisz**, aby zapisać wpis, lub **Anulować**, aby zamknąć formularz bez zapisywania.
+
+<figure><img src="../../../.gitbook/assets/dbdc-36-add-row-pl-20261031.png" alt="Dodaj wiersz otwiera Utwórz wartości pod tabelą: Wartość, Podorganizacja, Synonimy, Język, Etykieta i Dodaj tłumaczenie. Zapisz tworzy wartość; Anulować odrzuca niezapisany szkic."><figcaption><p>Dodaj wiersz otwiera formularz wpisu pod tabelą. Przed zapisaniem wpisz wartość i co najmniej jedną etykietę językową; Anulować zamyka formularz bez zapisywania wpisu.</p></figcaption></figure>
+
+### Edycja istniejących wartości
+
+Wybierz wiersz, aby otworzyć pod tabelą jego formularz **Edit Value**, albo użyj **Redagować** w menu **Akcje** wiersza. Zaktualizuj edytowalne pola i wybierz **Save Changes**. **Anulować** lub przycisk zamknięcia **X** w nagłówku formularza odrzuca niezapisaną zmianę. Ponowne wybranie tego samego wiersza zamyka formularz. Pola chronione pozostają tylko do odczytu; zapisana wartość może być także zablokowana, gdy istnieją już tłumaczenia.
+
+Menu wiersza oferuje także **Duplicate**. Aby zduplikować kilka wpisów, zaznacz ich pola wyboru i użyj przycisku kopiowania nad tabelą. Duplikowanie tworzy dodatkowe wpisy.
+
+### Usuwanie wartości
+
+Dla wpisu utworzonego przez Twoją organizację menu **Akcje** wiersza zawiera **Usuwać**. **Usuwać** usuwa wpis natychmiast. Nie ma okna potwierdzenia ani cofania, dlatego wybieraj tę opcję tylko dla wpisu, który na pewno chcesz usunąć. (Usunięcie całej listy natomiast wymaga potwierdzenia.) Wpisy zdefiniowane przez system nie oferują tej akcji.
+
+## Import wartości z pliku CSV
+
+Użyj **Import CSV**, aby dodać lub zaktualizować wiele wpisów w wybranej liście naraz, zamiast wprowadzać je pojedynczo przez **Dodaj wiersz**. Używaj go do początkowego wczytania dużej listy danych podstawowych lub do regularnych zbiorczych aktualizacji z innego systemu.
+
+1. Wybierz listę w lewym panelu i wybierz **Import CSV** na pasku narzędzi. Otworzy się okno **Import values from CSV** dla tej listy.
+2. Jeśli potrzebujesz wzoru, pobierz w oknie **Sample CSV: one language** lub **Sample CSV: multiple languages**.
+3. Wybierz **File** (plik `.csv`).
+4. Ustaw **Delimiter**. Domyślnie jest to `;`; dostępny jest też `,`. Wybierz ten, którego faktycznie używa Twój plik, w przeciwnym razie nagłówek nie zostanie rozpoznany.
+5. Opcjonalnie wybierz **Sub-Organization** (wyświetlane tylko wtedy, gdy Twoja organizacja ma podorganizacje), aby przypisać do niej importowane wpisy.
+6. W przypadku starego pliku jednojęzycznego z kolumną `label` ustaw **Language of the label column**. Domyślnie jest to angielski; nie jest to potrzebne dla plików z jedną kolumną na język.
+7. Wybierz **Import CSV**. Przycisk pozostaje nieaktywny, dopóki nie zostanie wybrany plik. **Close** zamyka okno bez importu.
+
+**Format pliku**
+
+- Pierwszy wiersz nazywa kolumny. Nazwy nie rozróżniają wielkości liter, a kolejność kolumn nie ma znaczenia.
+- `value` jest wymagane. Dodaj co najmniej jedną kolumnę języka, używając kodów języków `en-us`, `de`, `fr`, `es-es`, `it`, `nl` lub `zh`. Kolumna `synonyms` jest opcjonalna.
+- Zapisywane są tylko wypełnione komórki. Pusta komórka lub kolumna języka, której brakuje w pliku, pozostawia istniejącą etykietę w tym języku bez zmian, więc plik jednojęzyczny nigdy nie usuwa etykiet w innych językach.
+- Wpisy, które już istnieją na liście, są aktualizowane zamiast duplikowane; ta sama wartość nie może występować w pliku dwa razy.
+- Wartość może mieć co najwyżej 100 znaków, a etykieta co najwyżej 255 znaków.
+
+Po imporcie okno informuje, ile wartości i etykiet zostało utworzonych i zaktualizowanych. Jeśli plik zostanie odrzucony, okno wyświetla listę dotkniętych wierszy wraz z przyczyną, na przykład brakującą kolumną `value`, nieobsługiwaną kolumną języka lub zduplikowaną wartością, a nic z pliku nie zostaje zapisane. Popraw wiersze i zaimportuj ponownie.
+
+## Dodawanie tłumaczeń do wartości
+
+W formularzu wpisu wybierz **Język** i wpisz jego **Etykieta**. Dostępne języki to angielski, niemiecki, francuski, hiszpański, włoski, niderlandzki i chiński. Wybierz **Dodaj tłumaczenie**, aby dodać kolejny język i etykietę. Przed zapisaniem uzupełnij lub usuń dodatkowe puste wiersze tłumaczeń. Gdy widoczny jest wiersz tłumaczenia, który można usunąć, jego ikona kosza usuwa to tłumaczenie z formularza; zapisz formularz, aby zachować zmianę.
+
+## Listy i wiersze zdefiniowane przez system
+
+Listy systemowe są oznaczone ikoną folderu z gwiazdką i nie można ich usuwać. Mogą zawierać dodatkowe wpisy utworzone przez Twoją organizację.
+
+Wpisy zdefiniowane przez system i odziedziczone tłumaczenia mają pola chronione. Używaj edytowalnych kontrolek dla wpisów i tłumaczeń własnej organizacji. Brak akcji usuwania wskazuje wpis chroniony; lista systemowa może zawierać zarówno wpisy chronione, jak i utworzone przez organizację.
+
+## Samouczek wideo: Dane podstawowe i listy wartości
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pl.mp4" %}
-Źródła danych głównych, listy wartości i ustawienia danych głównych w DocBits
+Źródła danych podstawowych, listy wartości i ustawienia danych podstawowych w DocBits
 {% endembed %}
 
-Film pokazuje źródła danych głównych, listy wartości oraz ustawienia danych głównych typu dokumentu.
+Film pokazuje źródła danych podstawowych, listy wartości oraz ustawienia danych podstawowych typu dokumentu.

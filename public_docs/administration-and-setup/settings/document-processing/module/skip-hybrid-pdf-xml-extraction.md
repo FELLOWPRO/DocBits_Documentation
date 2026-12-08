@@ -35,7 +35,7 @@ ZUGFeRD/Factur-X 文件是一个包含机器可读 XML 发票的单一 PDF。默
 1. **打开设置**：
    * 前往 **Settings（设置）**。
    * 选择 **Document Processing（文档处理）**。
-   * 选择 **Module（模块）**。
+   * 选择 **Module（模块）**并打开 **Document Integration**。
    * 打开 **Document Type（文档类型）**部分。
    * 找到 **Skip Hybrid PDF XML Extraction（跳过混合 PDF XML 提取）**并切换滑块。
 2. **选择模式**：

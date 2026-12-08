@@ -8,7 +8,7 @@ Aggiungi un campo quando un tipo di documento richiede un valore che DocBits non
 2. Nel gruppo a cui appartiene il campo (ad esempio *Dettagli della fattura*), fai clic su **Creare un campo**. Si apre la finestra **Dettagli del campo del documento**.
 3. Compila la finestra di dialogo:
 
-<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207.png" alt="Finestra Dettagli del campo del documento con Nome, Titolo e Selezionare il tipo di campo" width="375"><figcaption><p>La finestra Dettagli del campo del documento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field_basic_configuration_form-20261207-it.png" alt="Finestra Dettagli del campo del documento con Nome, Titolo e Selezionare il tipo di campo" width="375"><figcaption><p>La finestra Dettagli del campo del documento.</p></figcaption></figure>
 
 | Voce | Significato |
 | --- | --- |
@@ -18,6 +18,10 @@ Aggiungi un campo quando un tipo di documento richiede un valore che DocBits non
 | **Select List of Values** | Obbligatorio per il tipo **Dropdown**: l’elenco che fornisce le scelte. |
 | **Barcode** e **Barcode Pattern** | Per il tipo **Barcode**: il tipo di codice a barre e il modello da leggere. Il modello è obbligatorio. |
 | **Abilitazione dell’elemento di carica** | Facoltativo. Associa il campo a un elemento di costo, in modo che l’importo venga trasmesso come costo aggiuntivo. Se la casella è selezionata, **Selezionare la mappatura dei costi** è obbligatorio. Vedi [Creare campi con costi aggiuntivi](new-fields-with-charges.md). |
+
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-it.png" alt="Finestra Dettagli del campo del documento con l’elenco Selezionare il tipo di campo aperto: Importo, String, Data, Numero, Boolean, Valuta, Dropdown, LOV, Barcode, Discesa per l’utente e Gruppo a discesa"><figcaption><p>L’elenco dei tipi di campo.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-it.png" alt="Finestra Dettagli del campo del documento con il tipo Barcode e i campi aggiuntivi Codice a barre e Modello di codice a barre"><figcaption><p>Il tipo <strong>Barcode</strong> aggiunge <strong>Codice a barre</strong> e <strong>Modello di codice a barre</strong>.</p></figcaption></figure>
 
 I tipi **User dropdown** e **Group dropdown** vengono memorizzati come campi di testo che offrono agli utenti la selezione di utenti o gruppi di utenti.
 

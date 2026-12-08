@@ -36,9 +36,9 @@ Connectez-vous sur la page de connexion DocBits pour accéder à votre tableau d
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Page de connexion DocBits ouverte depuis le service local"><figcaption></figcaption></figure>
 
-Activez Doc Scan en tant qu'administrateur sous **Paramètres → Traitement des documents → Module → Document Integration → Document Type** : activez **Document scan**. Une boîte de dialogue d'abonnement s'ouvre d'abord ; l'interrupteur reste désactivé tant que vous ne confirmez pas. Seuls les administrateurs de l'organisation peuvent modifier ce paramètre. Sans cet interrupteur, le bouton **Scan Document** n'est pas disponible sur le tableau de bord.
+Activez Doc Scan en tant qu'administrateur sous **Paramètres → Traitement des documents → Module → Intégration de documents → Type de document** : activez **Numérisation de documents**. Une boîte de dialogue d'abonnement s'ouvre d'abord ; l'interrupteur reste désactivé tant que vous ne confirmez pas. Seuls les administrateurs de l'organisation peuvent modifier ce paramètre. Sans cet interrupteur, le bouton **Scan Document** n'est pas disponible sur le tableau de bord.
 
-<figure><img src="../../../../.gitbook/assets/image (210).png" alt="Paramètre du module Doc Scan"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-fr.png" alt="L'interrupteur Numérisation de documents dans la carte Type de document de Paramètres → Module → Intégration de documents, activé."><figcaption><p>L'interrupteur **Numérisation de documents** dans la carte Type de document.</p></figcaption></figure>
 
 ## Paramètres réseau de la FRITZ!Box
 

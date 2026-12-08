@@ -4,6 +4,8 @@ description: "Infor-CSD-Rechnungen über ION-BODs anbinden und prüfen; vom Zur�
 
 # Infor-CSD-Integration
 
+<figure><img src="../../../.gitbook/assets/ln-csd-integration-overview-de.png" alt="Schema für Stammdaten nach DocBits, Rechnungen nach LN oder CSD und die gesonderte Schnittstelle des Lieferantenportals."><figcaption><p>Allgemeine Übersicht. Die vereinbarte Schnittstelle und das fachliche Ergebnis müssen für die jeweilige Umgebung geprüft werden.</p></figcaption></figure>
+
 Infor CSD steht für **Infor CloudSuite Distribution**. Die Infor-Dokumentation verwendet auch **Distribution SX.e**. Diese Anleitung gilt, wenn für die Anbindung zwischen DocBits und CSD Infor-ION-BODs vereinbart sind.
 
 DocBits stellt ION/BOD-Exportkonfigurationen bereit. Die Transformation und die empfangende CSD-Konfiguration bestimmen, wie aus der Nachricht eine Lieferantenrechnung wird. In den hier beschriebenen Exportarten gibt es keine gesonderte CSD-Auswahl. Wählen Sie nicht M3 oder LN, nur weil CSD ebenfalls ein Infor-ERP ist.

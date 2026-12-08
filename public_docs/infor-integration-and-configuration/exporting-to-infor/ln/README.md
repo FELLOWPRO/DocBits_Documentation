@@ -2,6 +2,8 @@
 
 DocBits kann Lieferanten- und Bestelldaten aus Infor LN importieren und Rechnungsdaten an LN exportieren. Verwenden Sie die für Ihre Umgebung vereinbarte Schnittstelle. Stammdatenimport und Rechnungsexport sind vom Zurückschreiben von Lieferantendaten aus dem Lieferantenportal getrennt.
 
+<figure><img src="../../../.gitbook/assets/ln-csd-integration-overview-de.png" alt="Schema für Stammdaten nach DocBits, Rechnungen nach LN oder CSD und die gesonderte Schnittstelle des Lieferantenportals."><figcaption><p>Allgemeine Übersicht. Die vereinbarte Schnittstelle und das fachliche Ergebnis müssen für die jeweilige Umgebung geprüft werden.</p></figcaption></figure>
+
 ## Datenflüsse
 
 | Richtung | Zweck | Anleitung |

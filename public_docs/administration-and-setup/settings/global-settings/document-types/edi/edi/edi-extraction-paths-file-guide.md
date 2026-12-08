@@ -6,9 +6,9 @@ De configuratie **Extraction Paths** vertelt DocBits waar de documentwaarden in 
 
 1. Ga naar **Instellingen → Documentverwerking → Documenttypen**.
 2. Open **E-Doc** bij het documenttype dat u wilt configureren. De schermafbeeldingen hieronder tonen een **Inkooporder**; de stappen zijn voor andere documenttypen hetzelfde.
-3. Klap het formaat **EDI** uit en selecteer de kaart **Extraction paths** (type JSON).
+3. Klap het formaat **EDI** uit en selecteer de kaart **Extractiepaden** (type JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Oudere weergave van de EDI-lijst met Extraction Paths gemarkeerd als JSON"><figcaption>EDI heeft aparte stappen Transformation, Preview en Extraction Paths (oudere weergave).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-nl.png" alt="Het EDI-formaat uitgeklapt in het E-Doc-beheer met de kaarten Transformatie, Extractiepaden en Voorbeeld, verbonden door pijlen, en de Structuurbeschrijving eronder, elk met Standaard en het type"><figcaption><p>De drie stappen van het EDI-formaat en de structuurbeschrijving.</p></figcaption></figure>
 
 Als u een ander EDI-onderdeel moet wijzigen, gebruikt u de bijbehorende gids [Transformation](edi-transformation-file-guide.md) of [Preview](edi-preview-file-guide.md).
 
@@ -16,7 +16,7 @@ Als u een ander EDI-onderdeel moet wijzigen, gebruikt u de bijbehorende gids [Tr
 
 De kop van de detailpagina toont het formaat en een versie-dropdown; de badge **Active** geeft de versie aan die momenteel in gebruik is. De JSON-mapping staat in de editor. **Format** rangschikt de JSON om te lezen; het activeert geen versie.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-nl.png" alt="Detail van Extraction Paths met de actieve versie, de JSON-editor en de knop Format"><figcaption>De actieve EDI-mapping van een inkooporder.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-nl.png" alt="Stap Extractiepaden van het EDI-formaat op het tabblad Code met de versie-dropdown met v3 Actief, de knop Bewerking, het veld Voorbeelddocument en de JSON-mapping"><figcaption><p>De actieve EDI-mapping van een inkooporder.</p></figcaption></figure>
 
 De JSON bestaat uit twee hoofdonderdelen:
 
@@ -27,11 +27,9 @@ De getoonde inkoopordermapping bevat bijvoorbeeld `"order_number": "//PURCHASE_O
 
 ## Een wijziging maken en controleren
 
-**Bewerken** (of het potlood in de versie-dropdown) maakt een **concept**. Voer uw JSON-wijzigingen in dat concept door. **Opslaan** is uitgeschakeld zolang de JSON ongeldig is. Controleer de veldnamen en paden aan de hand van uw XML voordat u het concept activeert. Het vinkje van het concept in de dropdown activeert die versie; het activeren van een nieuwe versie vervangt de eerder actieve versie. Gebruik het prullenbakpictogram alleen om een ongewenst concept te verwijderen.
+**Bewerking** (of het potlood in de versie-dropdown) maakt een **concept**. Voer uw JSON-wijzigingen in dat concept door. **Opslaan** is uitgeschakeld zolang de JSON ongeldig is. Controleer de veldnamen en paden aan de hand van uw XML voordat u het concept activeert. Het vinkje van het concept in de dropdown activeert die versie; het activeren van een nieuwe versie vervangt de eerder actieve versie. Gebruik het prullenbakpictogram alleen om een ongewenst concept te verwijderen.
 
 Selecteer een **Voorbeelddocument** en klik op **Alle stappen uitvoeren**. Vergelijk de geretourneerde waarden met het brondocument.
-
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-nl.png" alt="Oudere weergave van het testpaneel van Extraction Paths met een invoerveld voor het document-ID en de knop Test"><figcaption>Test de geselecteerde mapping met een echt EDI-voorbeelddocument voordat u een concept activeert (oudere weergave).</figcaption></figure>
 
 Staat uw eigen document niet in de lijst met voorbeelden? Plak het document-ID of de URL ervan in **Voorbeelddocument**; open het geüploade document in DocBits om het ID te kopiëren. Voor achtergrond bij deze bestanden, zie de [EDI-instellingen](README.md) en de [EDI-videogids](edi-videos.md).
 

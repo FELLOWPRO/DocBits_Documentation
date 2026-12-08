@@ -20,6 +20,8 @@ Os administradores usam **Roteiros** para gerir regras de processamento de um ti
 4. Abra o painel de **filtro** para filtrar por **Tipo de documento**, **Evento de gatilho** e um intervalo de datas **Modificado de / até**. **Aplicar** aplica o filtro, **Limpar** repõe-no.
 5. Escolha a ordenação com os botões de ordenação: **Execution order** (predefinição), **A-Z**, **Z-A**, modificados mais recentes ou mais antigos primeiro.
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-pt.png" alt="O painel de filtro aberto da lista de scripts com Evento de gatilho, Modificado de e Modificado para, Limpar Filtros e Aplicar"><figcaption><p>O painel de filtro: Evento de gatilho e um intervalo de datas de modificação. Aplicar aplica o filtro, Limpar Filtros repõe-no.</p></figcaption></figure>
+
 Cada cartão mostra o nome do script, a sua ordem de execução como uma etiqueta numerada, o gatilho, a versão, quem o criou e o modificou pela última vez, e o estado. Um distintivo **Standard** marca um script predefinido que o DocBits fornece: é só de leitura e não pode ser eliminado. O lápis abre o editor; o ícone de cópia duplica o script (a caixa de diálogo sugere o nome "<nome> (Copy)"); o ícone do caixote do lixo elimina o script após uma confirmação. **Novo** abre o editor para um novo script. Quando ainda não existe nenhum script, a página mostra **No scripts yet** com um botão para criar um.
 
 ### Trabalhar com vários scripts ao mesmo tempo
@@ -70,5 +72,7 @@ Use o interruptor **Ativo/Inativo** no cartão do script. A alteração é guard
 * **Eliminar rascunho**: remove um rascunho. É oferecido apenas para rascunhos, e só enquanto o script tiver mais de uma versão.
 
 Quando torna outra versão a versão ativa, o DocBits avisa que as alterações não guardadas se perdem. **Anular alterações não guardadas** na barra de ferramentas descarta as suas edições não guardadas.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-pt.png" alt="O editor de scripts com nome, tipo de documento, gatilho e ordem de execução, o código e o painel Histórico de versões aberto com a versão ativa 2 e a versão aprovada 1"><figcaption><p>O editor com o painel Histórico de versões aberto: a versão 2 está ATIVA e a versão 1 APROVADA. Uma versão publicada é só de leitura; clone-a como rascunho para fazer alterações.</p></figcaption></figure>
 
 Para exemplos de scripts e funções disponíveis, consulte [Scripting no DocBits](scripting-in-docbits/README.md).

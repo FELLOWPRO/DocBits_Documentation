@@ -25,6 +25,8 @@ A ligação **Logs** só aparece no cartão quando pelo menos uma das funcionali
 
 Os administradores têm uma segunda via de acesso a partir do **Painel**. A ação de linha **Rule Execution Logs** de um documento abre a mesma lista numa caixa de diálogo em ecrã completo. O documento e o seu tipo de documento já vêm preenchidos, a pesquisa está definida para **Document** e o tipo de regra para **Validation**; altere o tipo de regra para ver as outras regras do mesmo documento. A ação só é mostrada quando uma das funcionalidades de regras está ativa para o tipo de documento.
 
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207-pt.png" alt="A caixa de diálogo Registros de execução de regras aberta a partir de um documento no Painel, com os filtros já preenchidos"><figcaption><p>A mesma lista como caixa de diálogo em ecrã completo, aberta a partir da ação de linha do Painel: documento, tipo de regra Validação e pesquisa por Documento já vêm preenchidos.</p></figcaption></figure>
+
 A página é só de leitura. Não permite exportar, alterar nem eliminar entradas.
 
 ## Pesquisar e filtrar

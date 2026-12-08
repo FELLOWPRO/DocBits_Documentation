@@ -4,8 +4,8 @@ O DocBits Operator executa tarefas a partir das instruções do utilizador. A in
 
 ## Ativação e acesso
 
-1. Abra **Definições → Módulo → Integração de documentos**.
-2. Desloque-se até **DocBits Operator** e ative a funcionalidade se tiver as permissões necessárias.
+1. Abra **Definições → Processamento de documentos → Módulo → Integração de documentos** (grupo **Processamento de documentos** da barra lateral).
+2. No cartão **Tipo de documento**, ative **DocBits Operator**. Isto exige um administrador da organização. Abre-se primeiro uma janela de assinatura; o interruptor permanece desligado até a confirmar.
 3. Abra o **Operador DocBits** na navegação principal da aplicação.
 
 <figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-pt.png" alt="Módulos de integração de documentos: scripts, digitalização, códigos de barras e dados mestre personalizados. A etiqueta Select do seletor de códigos de barras mantém-se em inglês na versão ilustrada."><figcaption><p>Módulos de integração de documentos: scripts, digitalização, códigos de barras e dados mestre personalizados. A etiqueta Select do seletor de códigos de barras mantém-se em inglês na versão ilustrada.</p></figcaption></figure>

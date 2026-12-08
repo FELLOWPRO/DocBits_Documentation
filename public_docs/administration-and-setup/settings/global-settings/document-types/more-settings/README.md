@@ -50,7 +50,7 @@ O cartão **Ordem de compra** (**Conciliação e Validação de Pedidos de Compr
 
 ### Veja as regras de correspondência como um diagrama
 
-O DocBits pode desenhar o conjunto de regras de correspondência de PO ativo como um fluxograma, para que você veja em que ordem as regras são tentadas e onde a correspondência termina. Ative **PO corresponde ao lado do servidor**, clique em **Configurar regras de correspondência de pedidos de compra** e depois em **Conjunto de regras como um diagrama**. O gráfico, as suas etapas e um exemplo prático estão descritos na página [Purchase Order Matching Rules](purchase-order/purchase-order-matching-rules.md#conjunto-de-regras-como-um-diagrama). Para o caminho que um único documento percorreu, veja [Touchless Intelligence: diagnóstico de PO Matching](../../../../touchless-po-matching-diagnosis.md).
+O DocBits pode desenhar o conjunto de regras de correspondência de PO ativo como um fluxograma, para que você veja em que ordem as regras são tentadas e onde a correspondência termina. Ative **PO corresponde ao lado do servidor**, clique em **Configurar regras de correspondência de pedidos de compra** e depois em **Conjunto de regras como um diagrama**. O gráfico, as suas etapas e um exemplo prático estão descritos na página [Purchase Order Matching Rules](purchase-order/purchase-order-matching-rules.md#conjunto-de-regras-como-um-diagrama). Para o caminho que um único documento percorreu, veja [Touchless Intelligence: diagnóstico de PO Matching](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### Configuração de tolerância PO
 
@@ -96,11 +96,11 @@ Para o **Construtor de layout**, veja o [Layout Manager](../layout-manager/READM
 
 ## Verificação de impostos Vertex
 
-O cartão **Verificação de impostos Vertex** contém **Verificação de impostos do Design Vertex**. Ele abre o Construtor de layout para o formulário que os usuários veem quando o DocBits compara o imposto do fornecedor com o imposto calculado pela Vertex. Veja [Verificação de impostos Vertex](vertex-tax-verification.md) para a integração, a tolerância e o resultado.
+O cartão **Verificação de impostos Vertex** contém **Verificação de impostos do Design Vertex**. Ele abre o Construtor de layout para o formulário que os usuários veem quando o DocBits compara o imposto do fornecedor com o imposto calculado pela Vertex. O interruptor **Integração de Impostos Vertex** está em **Settings → Third-party integrations → Vertex Tax** (o cartão **Integração de Impostos Vertex** em **Configurações → Módulo → Ordem e Finanças** apenas tem um link para lá). Veja [Verificação de impostos Vertex](vertex-tax-verification.md) para a integração, o gatilho **Antes da exportação** ou **Antes da aprovação**, a tolerância e a tela de resultado da verificação.
 
 ## Validação de faturas eletrônicas
 
-O cartão **Validação de faturas eletrônicas** ativa a validação das faturas eletrônicas recebidas e permite decidir se o fornecedor é notificado quando uma fatura é rejeitada. Use-o quando receber faturas eletrônicas e quiser que as inválidas sejam detectadas na chegada; notificar o fornecedor é opcional, por isso verifique se os seus fornecedores devem receber essas mensagens antes de ativá-lo. Veja [Validação de faturas eletrônicas](../../../document-processing/e-documents/validation-rules.md).
+O cartão **Validação de faturas eletrônicas** ativa a validação das faturas eletrônicas recebidas e permite decidir se o fornecedor é notificado quando uma fatura é rejeitada. Use-o quando receber faturas eletrônicas e quiser que as inválidas sejam detectadas na chegada; notificar o fornecedor é opcional, por isso verifique se os seus fornecedores devem receber essas mensagens antes de ativá-lo. Veja [Validação de faturas eletrônicas](../../../document-processing/e-documents/validation-rules/).
 
 ## Extração de tabela
 

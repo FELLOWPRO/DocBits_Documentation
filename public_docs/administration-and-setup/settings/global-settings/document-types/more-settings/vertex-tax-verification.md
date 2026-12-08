@@ -4,7 +4,7 @@ A Verificação de impostos Vertex compara o imposto que um fornecedor cobrou em
 
 ## Como funciona
 
-1. O documento chega ao ponto de disparo. Você o escolhe nas configurações do módulo: **Antes da exportação** (padrão) ou **Antes da aprovação**.
+1. O documento chega ao ponto de disparo. Você o escolhe nas configurações do Vertex Tax: **Antes da exportação** (padrão) ou **Antes da aprovação**.
 2. O DocBits envia as linhas da fatura à Vertex e recebe o imposto calculado.
 3. O DocBits grava o resultado de volta no documento: o **Valor do Imposto Vertex** e a **Taxa de imposto Vertex** por linha, e os totais do cabeçalho **Imposto sobre o fornecedor** (o imposto cobrado na fatura), **Imposto Vertex**, o subtotal e a **Variância**.
 4. O DocBits compara o imposto do fornecedor com o imposto Vertex:
@@ -33,9 +33,7 @@ A verificação só é executada para tipos de documento que têm uma configura�
 
 ## Configurar a integração
 
-Abra **Configurações** → **Módulo** → **Ordem e Finanças** e vá ao cartão **Integração de Impostos Vertex**. A página também contém as configurações de correspondência de PO e de contabilização automática.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-pt.png" alt="O cartão Integração de Impostos Vertex com as configurações de conexão e de tolerância"><figcaption><p>O cartão Integração de Impostos Vertex. Nesta captura de tela, os valores de tenant e de cliente foram substituídos por valores de exemplo.</p></figcaption></figure>
+Abra **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **System & Administration** da barra lateral). Você também pode clicar em **Open Vertex Tax** no cartão **Integração de Impostos Vertex** em **Configurações** → **Módulo** → **Ordem e Finanças**; esse cartão apenas mostra este atalho e não contém nenhuma configuração própria.
 
 1. Ative **Integração de Impostos Vertex**. O recurso exige a assinatura de impostos da Vertex.
 2. Informe a **URL base** do seu endpoint de token da Vertex, seu **ID do cliente** e seu **Segredo do cliente**.
@@ -43,6 +41,7 @@ Abra **Configurações** → **Módulo** → **Ordem e Finanças** e vá ao cart
 4. Defina a tolerância e o disparo:
    * **Tipo de Variância:** **Valor fixo** ou **Percentagem**.
    * **Limiar de Variância:** O desvio que ainda é aceito. O padrão é um valor fixo de 25. No modo percentual, informe o valor como decimal, por exemplo 0.05 para 5 %.
+   * **Variance Mode:** Decide quais desvios podem ser rejeitados. O padrão rejeita apenas um imposto do fornecedor **maior** que o imposto Vertex (cobrança a maior); um imposto do fornecedor menor é aceito e o valor faltante é provisionado. A alternativa, **Reject over- and under-charges**, aplica o limiar nos dois sentidos, de modo que um imposto do fornecedor baixo demais também é rejeitado. Escolha-a somente se a sua equipe fiscal quiser detectar também cobranças a menor.
    * **Gatilho de verificação:** **Antes da exportação** ou **Antes da aprovação**. Com **Antes da aprovação**, a verificação é executada enquanto o documento é processado, antes de ele seguir para a aprovação. Se a própria verificação falhar, o documento recebe o status **Erro de exportação**.
 
 Em seguida, adicione uma configuração de exportação do tipo **Vertex** para o tipo de documento (**Configurações** → **Exportar**). Ela usa um arquivo de mapeamento TOML.

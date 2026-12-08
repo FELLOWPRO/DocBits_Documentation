@@ -4,17 +4,17 @@
 
 A configuração **Definir sinal negativo para notas de crédito** (Set Negative Sign for Credit Notes) garante que as **notas de crédito** sejam armazenadas com **valores negativos**. Uma nota de crédito estorna ou reembolsa parte de uma fatura, portanto, na contabilidade, seus valores devem reduzir os totais — ou seja, ser negativos. Quando esta configuração está ativada, o DocBits aplica esse sinal negativo automaticamente.
 
-Esta configuração está **ativada por padrão**.
+Se a configuração nunca foi salva para a sua organização, o processamento do DocBits a trata como **ligada**. O interruptor na página ainda pode ser exibido como desligado até que você mesmo o defina. Se o tratamento do sinal for importante para a sua contabilidade, defina o interruptor explicitamente.
 
 ### O que faz?
 
 Quando um documento é reconhecido como uma **nota de crédito**, o DocBits converte automaticamente os seus valores em valores negativos durante o processamento. Isso afeta os campos monetários, incluindo os valores líquidos, os valores de impostos e os totais (por exemplo, valor líquido, valor do imposto, valor total do imposto, valor líquido total e valor total).
 
-* **Ativada (padrão)** — Os valores das notas de crédito são salvos como valores negativos (por exemplo, `150,00` torna-se `-150,00`). As faturas normais não são afetadas.
+* **Ativada** — Quando o tipo de fatura de um documento é **credit note**, os seus valores são tornados negativos (por exemplo, `150,00` torna-se `-150,00`). Quando o tipo de fatura é alterado de volta para **invoice**, o DocBits restaura os valores positivos, de modo que um documento classificado incorretamente não mantém sinais de menos desatualizados.
 * **Desativada** — Os valores são mantidos exatamente como foram lidos do documento, sem alteração de sinal.
 
 {% hint style="info" %}
-Isso se aplica apenas a documentos identificados como **notas de crédito**. As faturas normais permanecem sempre inalteradas.
+A regra se aplica a documentos do tipo de documento Invoice e depende do valor do campo de tipo de fatura (valor **credit note** ou **invoice**). Documentos sem um tipo de fatura reconhecido permanecem inalterados.
 {% endhint %}
 
 ### Benefícios
@@ -27,13 +27,13 @@ Isso se aplica apenas a documentos identificados como **notas de crédito**. As 
 
 1. Vá para **Configurações**.
 2. Selecione **Processamento de Documentos**.
-3. Selecione **Módulo**.
+3. Selecione **Módulo** e abra **Integração de documentos**.
 4. Abra a seção **Tipo de Documento**.
 5. Encontre **Definir sinal negativo para notas de crédito** e ligue ou desligue o botão.
 
 ### Quando usar este recurso
 
-* **Mantenha ativado** se o seu sistema contábil ou ERP espera que as notas de crédito cheguem com valores negativos (esta é a configuração mais comum).
+* **Mantenha ativado** se o seu sistema contábil ou ERP espera que as notas de crédito cheguem com valores negativos. Risco: a configuração altera os valores lançados; por isso, verifique o tipo de fatura dos seus documentos antes de alterá-la.
 * **Desative** apenas se o seu sistema posterior já tratar o sinal por conta própria ou esperar que os valores das notas de crédito permaneçam positivos.
 
 ## Tipo de documento incorreto?

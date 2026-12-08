@@ -56,9 +56,9 @@ O **Roteamento de documentos** decide para onde vão os documentos importados �
 
 ### Método 2 — Encaminhar e-mails para o DocBits (E-mails recebidos)
 
-Este método requer que o módulo **E-mails recebidos** esteja ativado primeiro. Vá para **Configurações → Processamento de Documentos → Módulo**, abra a seção **Tipo de Documento**, encontre **E-mails recebidos** e ative o botão.
+Este método requer que o interruptor **E-mails recebidos** esteja ligado primeiro. Vá para **Configurações → Processamento de Documentos → Módulo → Integração de documentos**, abra o cartão **Tipo de Documento**, encontre **E-mails recebidos** e ative o botão. O interruptor é salvo imediatamente.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Ativando o módulo E-mails recebidos"><figcaption><p>Ative <strong>E-mails recebidos</strong> em Configurações → Processamento de Documentos → Módulo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Ativando o interruptor E-mails recebidos"><figcaption><p>Ative <strong>E-mails recebidos</strong> em Configurações → Processamento de Documentos → Módulo → Integração de documentos.</p></figcaption></figure>
 
 Uma vez ativado, uma seção **E-mails recebidos** aparece em **Configurações → Processamento de Documentos → Importar**. Ela contém tudo o que é necessário para receber documentos encaminhados:
 

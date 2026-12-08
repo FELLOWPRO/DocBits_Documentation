@@ -48,6 +48,7 @@ Om dashboardgegevens te exporteren, moet de optie **Dashboardgegevens exporteren
   * **Alleen voor Admin**: Alleen gebruikers met Admin-rechten kunnen documenten opnieuw starten, ongeacht de machtigingen die aan niet-admin gebruikers zijn verleend.
   * **Alleen Admin en Toegewezen**: Alleen gebruikers met Admin-rechten en de toegewezen gebruiker kunnen het document opnieuw starten.
   * **Alle gebruikers**: Alle gebruikers die de nodige [machtigingen](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) hebben gekregen, kunnen documenten opnieuw starten.
+  * Wat een herstart verwijdert en wanneer de optie wordt aangeboden, staat beschreven in [Rijacties](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#opnieuw-starten).
 
 * **In afwachting van invoertoegang (dagen)**: stelt in hoeveel dagen iemand die in het activiteitenlogboek om invoer is gevraagd het document alleen-lezen kan openen; daarna werkt de link niet meer. De standaardwaarde is 14 dagen en de toegang eindigt ook zodra het document verdergaat. Zie [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Terug naar validatie (geëxporteerde documenten)**: Een schakelaar waarmee geëxporteerde documenten naar de validatie kunnen worden teruggestuurd, bijvoorbeeld om na de export een waarde te corrigeren. Standaard staat deze uit.

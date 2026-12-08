@@ -4,6 +4,8 @@ De documentstroom toont volgorde, status en duur van de verwerkingsfasen. Het vo
 
 ## De documentstroom openen
 
+De snelste weg is het actiemenu van de rij in het dashboard: kies **Documentstroom**. De optie wordt voor elk document getoond; zie [Rijacties](row-actions.md). U kunt de stroom ook openen vanuit het validatiescherm, zoals hieronder beschreven.
+
 Zoek het document in het dashboard. Documentwaarden zijn afgeschermd.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-nl.png" alt="Het fictieve document zoeken in het dashboard; waarden zijn afgeschermd."><figcaption><p>Het fictieve document zoeken in het dashboard; waarden zijn afgeschermd.</p></figcaption></figure>

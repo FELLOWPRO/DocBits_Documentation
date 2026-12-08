@@ -58,11 +58,21 @@ Open het tandwiel **Geavanceerde instellingen** rechts van de zoekbalk en daarin
 
 Verwerkingsstatussen tonen stappen zoals OCR, classificatie of export. **Klaar voor validatie** betekent dat het document kan worden gecontroleerd. Goedkeuringsstatussen geven aan dat goedkeuring nog nodig is. **Geëxporteerd** geeft aan dat de documentexport klaar is. Klik op de status **Fout** voor beschikbare foutdetails.
 
-Als verwerkingstijden beschikbaar zijn, houdt u de aanwijzer boven een status om de fasen en hun duur te zien. Documenten met mogelijke duplicaten tonen een duplicaatpictogram; open dit om de gerelateerde documenten te vergelijken.
+Als verwerkingstijden beschikbaar zijn, houdt u de aanwijzer boven een status om de fasen en hun duur te zien. Documenten met mogelijke duplicaten tonen een oranje duplicaatpictogram (tooltip **Dubbele resultaten weergeven**); open dit om de gerelateerde documenten te vergelijken.
 
-Open een rij om in het validatiescherm te werken. Het actiemenu biedt toegestane bewerkingen, zoals toewijzen, downloaden, geschiedenis bekijken of de verwerking opnieuw starten. Downloadvarianten hangen van het document af en kunnen aantekeningen of elektronische factuurformaten bevatten.
+Open een rij om in het validatiescherm te werken. Het actiemenu biedt toegestane bewerkingen, zoals toewijzen, downloaden, geschiedenis bekijken of de verwerking opnieuw starten. Downloadvarianten hangen van het document af en kunnen aantekeningen of elektronische factuurformaten bevatten. Elke optie van het menu, met voorwaarden en effecten, wordt uitgelegd in [Rijacties](row-actions.md).
 
 Selecteer meerdere documenten met de selectievakjes en open het menu in de tabelkop voor toegestane bulkacties, zoals toewijzen, samenvoegen, herstarten, export herstarten of verwijderen. Controleer de selectie en iedere bevestiging. Deze acties kunnen documenten wijzigen; een weergave opslaan wijzigt alleen de presentatie van de werklijst.
+
+## Documentlogboeken
+
+Open het actiemenu van de rij en kies **Documentlogboeken** om te zien wat er met een document is gebeurd. Alle andere rijacties worden beschreven in [Rijacties](row-actions.md).
+
+Het venster toont de vastgelegde vermeldingen in vier kolommen: **Modified By/On**, **Description**, **Previous Status** en **Current Status**. Is er niets vastgelegd voor het document, dan toont het **No Record Found!**.
+
+Maak een kolom breder of smaller door de scheidingslijn tussen twee kolomkoppen te slepen. Is het venster smaller dan de tabel, scrol dan zijwaarts om de laatste kolom te bereiken; de kop blijft zichtbaar terwijl u door de rijen scrolt. Een beschrijving die in zijn cel is afgekapt, toont de volledige tekst als u de aanwijzer erboven houdt.
+
+Sluit het venster met het X in de titelbalk.
 
 ## Een persoonlijk dashboard opslaan
 

@@ -8,15 +8,15 @@ La configuration **Chemins d’extraction** indique à DocBits où trouver les v
 2. Ouvrez **E-Doc** pour le type de document que vous souhaitez configurer. Les captures d’écran ci-dessous montrent un **Bon de commande** ; les étapes sont identiques pour les autres types de documents.
 3. Développez le format **EDI** et sélectionnez la carte **Chemins d’extraction** (type JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-fr.png" alt="Format EDI existant avec ses quatre attributs configurés."><figcaption><p>EDI comporte des étapes distinctes Transformation, Aperçu et Chemins d’extraction.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-fr.png" alt="Le format EDI déplié dans l'administration E-Doc avec les cartes Transformation, Chemins d'extraction et Aperçu reliées par des flèches et le descripteur de structure en dessous, chacun avec Par défaut et son type"><figcaption><p>Les trois étapes du format EDI et le descripteur de structure.</p></figcaption></figure>
 
 Si vous devez modifier un autre composant EDI, utilisez le guide correspondant : [Transformation](edi-transformation-file-guide.md) ou [Aperçu](edi-preview-file-guide.md).
 
 ## Lire le mappage
 
-L’en-tête de la page de détail affiche le format et une liste déroulante des versions ; le badge **Active** identifie la version actuellement utilisée. Le mappage JSON se trouve dans l’éditeur. **Format** met en forme le JSON pour la lecture ; il n’active pas de version.
+L’en-tête de la page de détail affiche le format et une liste déroulante des versions ; le badge **Actif** identifie la version actuellement utilisée. Le mappage JSON se trouve dans l’éditeur. **Format** met en forme le JSON pour la lecture ; il n’active pas de version.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-fr.png" alt="Attribut EXTRACTIONPATHS actif : configuration JSON contenant des expressions XPath d’extraction."><figcaption><p>Le mappage EDI actif d’un bon de commande.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-fr.png" alt="Étape Chemins d'extraction du format EDI dans l'onglet Code avec la liste des versions (v3 Actif), le bouton Éditer, le champ Document d'exemple et le mappage JSON"><figcaption><p>Le mappage EDI actif d’un bon de commande.</p></figcaption></figure>
 
 Le JSON comporte deux parties principales :
 

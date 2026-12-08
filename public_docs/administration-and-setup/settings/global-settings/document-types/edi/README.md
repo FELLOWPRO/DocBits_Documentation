@@ -48,6 +48,8 @@ Sélectionnez une carte pour ouvrir cette étape. Le menu à trois points d'une 
 | **Réinitialiser par défaut** | Étape personnalisée | Supprime votre étape personnalisée avec **toutes ses versions**, de sorte que l'étape par défaut s'applique à nouveau. Cette action est irréversible. |
 | **Supprimer** | Vue administrateur | Supprime l'étape personnalisée avec toutes ses versions. Une étape par défaut ne peut pas être supprimée. Cette action est irréversible. |
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-fr.png" alt="Menu à trois points de la carte Transformation du format EDI avec l'action Personnaliser"><figcaption><p>Le menu à trois points d'une étape par défaut propose <strong>Personnaliser</strong>.</p></figcaption></figure>
+
 Au-dessus des cartes, **Nouveau** ajoute un attribut supplémentaire pour le format, et **Tout réinitialiser par défaut** (affiché uniquement lorsqu'il existe des étapes personnalisées) supprime toutes les étapes personnalisées du format avec toutes leurs versions. L'interface n'affiche **Nouveau**, **Tout réinitialiser par défaut** et **Supprimer** qu'aux administrateurs.
 
 ## Modifier une étape
@@ -61,7 +63,11 @@ La page de détail a la même structure pour les trois étapes :
 * **Enregistrer** (ou **Ctrl + S**) enregistre un brouillon. Enregistrer est désactivé tant que le XML (XSLT) ou le JSON est invalide, afin que les erreurs soient détectées avant d'être enregistrées.
 * Si vous quittez une étape avec des modifications non enregistrées, DocBits vous demande si vous souhaitez annuler, ignorer ou enregistrer les modifications.
 
-Modifier une version active ou déjà utilisée ne la change pas : DocBits crée une copie en brouillon et ouvre celle-ci. Une étape par défaut n'est jamais modifiée : la première modification crée la copie propre à votre organisation. Un brouillon inutilisé est modifié directement. Une étape écrite à la main s'ouvre dans l'onglet **Éditeur** avec une bannière qui propose de la convertir pour l'éditeur ; la conversion crée une nouvelle version, et l'original reste disponible.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-fr.png" alt="Liste déroulante des versions de la transformation EDI ouverte dans l'en-tête, avec v4 Actif, v3 Approuvé et v2 Approuvé, leurs dates, des coches pour activer et des crayons pour modifier"><figcaption><p>La liste déroulante des versions affiche chaque version avec son statut et propose d'activer ou de modifier.</p></figcaption></figure>
+
+Modifier une version active ou déjà utilisée ne la change pas : DocBits crée une copie en brouillon et ouvre celle-ci. Une étape par défaut n'est jamais modifiée : la première modification crée la copie propre à votre organisation. Un brouillon inutilisé est modifié directement. Une étape écrite à la main n'est pas encore un modèle de l'éditeur : l'onglet **Éditeur** l'indique et propose **Créer une nouvelle version et convertir**, et l'onglet **Code** affiche la même proposition dans une bannière (**Convertir en modèle de l'éditeur**). La conversion crée une nouvelle version, et l'original reste disponible.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-fr.png" alt="Onglet Éditeur de l'étape Aperçu du format EDI avec le message Cette étape n'est pas encore un modèle de l'éditeur et les boutons Afficher le code et Créer une nouvelle version et convertir"><figcaption><p>Une étape écrite à la main propose d'être convertie en modèle de l'éditeur.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-fr.png" alt="La page de détail d'une transformation avec la liste déroulante des versions, les onglets Éditeur, Code et Flux, le sélecteur de document d'exemple et la feuille de style dans l'éditeur de code"><figcaption><p>La page de détail : liste déroulante des versions dans l'en-tête, onglets Éditeur, Code et Flux, document d'exemple et l'étape elle-même.</p></figcaption></figure>
 
@@ -70,6 +76,8 @@ Modifier une version active ou déjà utilisée ne la change pas : DocBits crée
 L'**Éditeur** affiche le XML source à gauche, le mapping au milieu et le XML résultant à droite. Sélectionnez un élément dans l'arborescence source et déposez-le sur un champ, ou ajoutez une valeur de texte fixe.
 
 Un champ peut être construit à partir de plusieurs parties, et chaque partie peut avoir une condition : **existe**, **est absent**, **égal à**, **différent de** ou une expression XPath libre, reliées par **tous** ou **au moins un**. Les trois zones peuvent être redimensionnées, et la zone de résultat propose une liste **Champs** et la vue **XML**.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-fr.png" alt="Onglet Éditeur de la transformation EDI avec l'arborescence du XML source à gauche, le mapping avec conditions au milieu et le résultat avec les vues Champs et XML à droite ; aucun document d'exemple n'est encore sélectionné"><figcaption><p>L'éditeur de transformation : XML source, mapping avec conditions et résultat.</p></figcaption></figure>
 
 ### Chemins d'extraction
 
@@ -84,6 +92,8 @@ L'éditeur d'aperçu organise le PDF avec des blocs en glisser-déposer et affic
 ### Flux
 
 **Flux** montre l'ensemble du pipeline pour le document d'exemple choisi : ce que la transformation a produit, les valeurs trouvées par les chemins d'extraction et la façon dont l'aperçu les affiche. Utilisez-le pour vérifier un changement de bout en bout sans quitter la page.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-fr.png" alt="Onglet Flux de la transformation EDI montrant le pipeline XML source, Transformation, XML DocBits, Chemins d'extraction avec Champs et tableaux, et Aperçu avec Document d'aperçu ; la zone de détail demande de choisir d'abord un document d'exemple"><figcaption><p>L'onglet Flux montre l'ensemble du pipeline. Choisissez un document d'exemple pour voir les données à chaque étape.</p></figcaption></figure>
 
 ## Règles effectives et activation
 

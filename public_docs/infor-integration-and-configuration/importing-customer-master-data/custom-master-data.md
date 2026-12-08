@@ -1,35 +1,87 @@
 ---
-description: Comment importer des données de base directement dans DocBits.
+description: Configurez un modèle de données de base personnalisées ou un point de terminaison d'API dans DocBits.
 ---
 
 # Données de base personnalisées
 
-Préparez les jeux de données nécessaires à votre organisation en vérifiant la source, les autorisations et la structure des réponses. Une capture du premier écran ne prouve pas une connexion API ou un jeu de données créé.
+Les données de base personnalisées vous permettent de connecter DocBits à l'un de vos propres points de terminaison d'API et d'utiliser les données renvoyées comme données de référence (par exemple votre propre tableau de fournisseurs ou d'articles), en complément des données que DocBits gère pour vous. Avant de commencer, préparez avec votre administrateur d'intégration l'URL de l'API, les informations d'authentification et un exemple de réponse.
 
-## Accès
+## Activer les données de base personnalisées
 
-Dans **Paramètres → Module → Intégration de documents**, examinez la fonction de données de base personnalisées. Ne l’activez que si votre configuration le requiert. Aucun interrupteur n’a été modifié pour les illustrations.
+Les données de base personnalisées constituent un module. Pour l'activer, allez dans **Paramètres → Traitement des documents → Module → Document Integration** et activez l'interrupteur **Custom Master Data** dans la section **Document type configuration**.
 
-<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-fr.png" alt="Module d’intégration des documents : option des données de base personnalisées, affichée sans modification."><figcaption><p>Module d’intégration des documents : option des données de base personnalisées, affichée sans modification.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-fr.png" alt="Page Module des paramètres, section Intégration de documents, avec l'interrupteur des données de base personnalisées."><figcaption><p>L'interrupteur des données de base personnalisées dans la section Document type configuration de l'intégration de documents</p></figcaption></figure>
 
-Ouvrez ensuite la consultation des données de base et identifiez les jeux de votre organisation. Les lignes et noms privés masqués ne signifient pas que la liste est vide.
+Pour en savoir plus sur les modules, consultez [Module](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-fr.png" alt="Consultation des données de base ; les données de l’organisation sont masquées."><figcaption><p>Consultation des données de base ; les données de l’organisation sont masquées.</p></figcaption></figure>
+## Ouvrir la boîte de dialogue Custom Master Data
 
-## Choisir un préréglage
+Une fois le module actif, allez dans **Paramètres → Traitement des documents → Lookup Master Data**. Dans la liste des groupes de données de référence à gauche, cliquez sur l'icône **engrenage** à côté de **ERP API Data** pour ouvrir la boîte de dialogue **Custom Master Data**. L'icône plus à côté de **Imported** sert aux téléversements CSV, pas aux points de terminaison d'API.
 
-Le premier écran propose **Vide**, **ION API**, **OAuth2** ou un préréglage autorisé de votre organisation. Les noms des préréglages configurés sont masqués dans l’illustration.
+<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-fr.png" alt="Page de consultation des données de base avec la liste des groupes de données de référence à gauche."><figcaption><p>Consultation des données de base : l'icône en forme d'engrenage à côté de ERP API Data ouvre la boîte de dialogue Custom Master Data</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-template-fr.png" alt="Première étape du choix de préréglage avec Vide, ION API et OAuth2. Les noms des préréglages configurés sont masqués. Aucun choix, appel API ni tableau créé."><figcaption><p>Première étape du choix de préréglage avec Vide, ION API et OAuth2. Les noms des préréglages configurés sont masqués. Aucun choix, appel API ni tableau créé.</p></figcaption></figure>
+La boîte de dialogue répertorie vos tableaux de données de base personnalisées avec leur **Name**, **Mode**, **Method** et **Body Type**, et propose deux façons d'en ajouter un nouveau :
 
-Suivez les étapes de votre assistant : point de terminaison de l’API, chemin des données de table, puis création à partir de la réponse. Examinez l’URL, la méthode, l’authentification et les paramètres de la source. Contrôlez la réponse et les correspondances de colonnes avant de créer le jeu.
+- **Create Template** : définissez un préréglage réutilisable que vous pourrez choisir lors de la création de points de terminaison.
+- **Create Endpoint** : connectez un tableau de données de référence que DocBits alimente à partir de votre API.
 
-Lorsqu’un champ demande un chemin de données, utilisez sa syntaxe prise en charge et vérifiez-le avec la réponse réelle. La [référence JSONPath](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/) distingue les expressions de chemins et leurs structures d’exemple.
+Chaque connexion existante propose quatre actions de ligne :
 
-## Préparer un préréglage réutilisable
+* **Edit** ouvre la configuration du point de terminaison.
+* **Trigger Endpoint** exécute immédiatement l'appel d'API au lieu d'attendre la prochaine recherche automatique.
+* **Clear data** supprime tous les enregistrements du jeu de données, y compris ceux provenant d'autres sources, par exemple un téléversement CSV. La configuration du point de terminaison est conservée, vous pouvez donc le déclencher à nouveau ; d'ici là, les recherches qui utilisent ce jeu de données ne renvoient aucun résultat.
+* **Delete** supprime la connexion de DocBits. La source de données de votre côté reste inchangée.
 
-**Créer un préréglage** commence par le choix **ION API** ou **OAUTH2**. Sélectionnez la méthode adaptée au service et complétez la configuration et les correspondances réellement demandées.
+## Créer un modèle
 
-<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-preset-fr.png" alt="Première étape de Créer un préréglage avec ION API et OAUTH2. Ce sont des noms de protocoles ; aucun identifiant n’a été saisi et aucun préréglage n’a été enregistré."><figcaption><p>Première étape de Créer un préréglage avec ION API et OAUTH2. Ce sont des noms de protocoles ; aucun identifiant n’a été saisi et aucun préréglage n’a été enregistré.</p></figcaption></figure>
+Cliquez sur **Create Template** pour définir un préréglage réutilisable pour plusieurs points de terminaison. Les modèles se gèrent sur la page **Créer un préréglage** (**Paramètres → Lookup Master Data → Create Preset**).
 
-Les identifiants et valeurs d’API appartiennent à leur organisation et à leur environnement. Ne recopiez pas ceux d’une illustration. Pendant cette vérification, aucune API n’a été sélectionnée, aucun identifiant n’a été saisi, aucune étape suivante n’a été ouverte et aucun tableau ni préréglage n’a été enregistré.
+La première étape est **Select Preset** : choisissez si le préréglage doit utiliser le fichier **ION API** de votre organisation ou **OAUTH2**. Avec ION API, vous téléversez le fichier JSON ION API de l'organisation à l'écran suivant ; avec OAUTH2, vous saisissez les identifiants lors de la configuration du préréglage.
+
+<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-preset-fr.png" alt="Page Créer un préréglage avec l'étape de choix du préréglage proposant ION API et OAUTH2."><figcaption><p>Créer un préréglage : Select Preset, ION API ou OAUTH2</p></figcaption></figure>
+
+À l'étape **Configure Preset**, donnez au préréglage un nom sans espaces, choisissez le type de corps et la méthode de requête, puis saisissez l'URL de base et l'URL de l'appel d'API. Les autres onglets décrivent l'appel lui-même :
+
+- **Params** : paramètres de requête sous forme de paires clé/valeur.
+- **Headers** : champs d'en-tête HTTP sous forme de paires clé/valeur.
+- **Authorization** : le type d'authentification et ses données JSON ; le champ de téléversement accepte un fichier JSON d'authentification.
+- **Body** : le corps de la requête, envoyé pour les méthodes qui en utilisent un.
+
+Poursuivez avec **Select Tabledata Path** et **Create Table with Response** comme décrit ci-dessous pour un point de terminaison, puis terminez avec **Done**. Le préréglage enregistré apparaît ensuite à l'étape **Select Preset** de l'assistant de point de terminaison.
+
+## Créer un point de terminaison
+
+Cliquez sur **Create Endpoint** pour connecter un tableau de données de référence. L'assistant comporte quatre étapes.
+
+### Étape 1 : Select Preset
+
+Choisissez le point de départ : **Vide** pour tout configurer vous-même, **ION API** pour préremplir l'authentification à partir du fichier ION API de votre organisation, **OAuth2** pour préremplir l'authentification OAuth2, ou l'un de vos modèles enregistrés.
+
+<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-template-fr.png" alt="Page de création avec l'étape de choix du préréglage proposant Vide, ION API, OAuth2 et les modèles enregistrés."><figcaption><p>Créer un point de terminaison : Select Preset, Vide, ION API, OAuth2 ou un modèle enregistré</p></figcaption></figure>
+
+### Étape 2 : Configure API Endpoint
+
+Saisissez un **Endpoint Name** sans espaces ; ce nom devient le nom de votre tableau de données de référence.
+
+Activez **Dynamic Lookup Population Based on Document Fields** si la recherche doit dépendre du document en cours de traitement. DocBits remplit alors les espaces réservés de l'appel d'API (dans l'URL, les paramètres de requête ou les en-têtes) avec des valeurs tirées du document courant, de sorte que l'appel puisse renvoyer des données correspondant à ce document.
+
+Sélectionnez le **Body Type** et la **Method** de l'appel, puis saisissez la **Base URL**. Les onglets ci-dessous décrivent l'appel :
+
+- **Params** : paramètres de requête sous forme de paires clé/valeur ; avec le remplissage dynamique de la recherche, les valeurs peuvent provenir de champs du document.
+- **Headers** : champs d'en-tête HTTP sous forme de paires clé/valeur, ajoutés avec **Add New**.
+- **Authorization** : le type d'authentification et ses données JSON. Les types disponibles dépendent du préréglage sélectionné.
+- **Body** : le corps de la requête pour les méthodes qui en envoient un. **Beautify** met en forme le JSON pour une lecture plus facile.
+
+Utilisez **Continue** pour passer à l'étape suivante ; **Back** revient à l'étape précédente sans perdre vos saisies.
+
+### Étape 3 : Select Tabledata Path
+
+Saisissez le **chemin JSON**, en notation pointée, du champ de la réponse de l'API qui contient les données du tableau. La page affiche la réponse de l'API à côté des données extraites afin que vous puissiez vérifier si le chemin sélectionne les bonnes entrées. Pour en savoir plus sur la notation pointée, consultez [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Étape 4 : Create Table with Response
+
+Associez les valeurs de la réponse aux colonnes que vous souhaitez créer : saisissez un nom pour la colonne et la valeur correspondante de la réponse, puis cliquez sur **Add**. Utilisez **Test Extraction** pour vérifier que DocBits lit les valeurs attendues avant d'enregistrer.
+
+Enfin, cliquez sur **Done** pour que votre nouveau tableau de données de référence soit créé et alimenté.
+
+Pour savoir comment rechercher et utiliser les données de référence après la configuration, consultez [Recherche de données de référence](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

@@ -1,12 +1,10 @@
 # Siguiente paso y rechazar un documento
 
-> En esta versión, algunos textos de la interfaz pueden seguir en inglés o contener traducciones incorrectas. La guía explica su significado; las capturas muestran la interfaz sin modificar.
-
 Después de leer el [informe de validación](validation-report.md), el informe le indica qué hacer. También puede rechazar el documento.
 
 ## Qué hacer después
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-next-step-es.png" alt="Evaluación, siguiente paso y acciones del informe."><figcaption><p>Evaluación, siguiente paso y acciones del informe.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-next-step-es.png" alt="La evaluación, el siguiente paso y los botones al final del informe"><figcaption><p>La evaluación, el siguiente paso y los botones al final del informe</p></figcaption></figure>
 
 La **Assessment** dice en una frase si la factura es conforme. El bloque **Next step** le indica qué hacer:
 
@@ -23,7 +21,7 @@ Los botones al final del informe:
 
 ## Rechazar un documento
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-es.png" alt="Diálogo para rechazar la factura ficticia. Se canceló el rechazo."><figcaption><p>Diálogo para rechazar la factura ficticia. Se canceló el rechazo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-es.png" alt="El motivo se rellena a partir de los errores del informe. Puede editarlo."><figcaption><p>El motivo se rellena a partir de los errores del informe. Puede editarlo.</p></figcaption></figure>
 
 1. En el informe, seleccione **Reject document**.
 2. Revise el **Reason**. DocBits lo rellena a partir de los errores del informe. Puede editar el texto.

@@ -30,6 +30,8 @@ De tabel toont alle bestaande suborganisaties met:
 | **Beschrijving** | Een korte beschrijving van het doel van de suborganisatie; "-" als die leeg is. |
 | **Acties** | Rijmenu met **Gebruikers beheren**, **Bewerken** en **Verwijderen**. |
 
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-nl.png" alt="Lijst met suborganisaties met het geopende rijmenu Acties met Gebruikers beheren, Bewerking en Verwijderen"><figcaption><p>Het menu **Acties** van de rij met **Gebruikers beheren**, **Bewerking** en **Verwijderen**. Sommige namen en beschrijvingen zijn plaatsaanduidingen.</p></figcaption></figure>
+
 Gebruik de balk **Search Sub-Organization** om suborganisaties te vinden; de lijst filtert tijdens het typen. De kolommen zijn te sorteren en door slepen te herschikken; DocBits onthoudt uw sorteervolgorde.
 
 ## Een suborganisatie aanmaken
@@ -47,6 +49,8 @@ Regels voor de naam:
 
 Bij het aanmaken van een suborganisatie worden alleen de naam en de beschrijving toegevoegd; er worden geen instellingen of documenten van een andere eenheid gekopieerd.
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-nl.png" alt="Venster Nieuwe suborganisatie maken met een koppelteken in de naam en de melding Veld mag alleen tekens bevatten"><figcaption><p>Een naam met een niet toegestaan teken, hier een koppelteken, wordt geweigerd met een melding onder het veld.</p></figcaption></figure>
+
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-nl.png" alt="Venster om een suborganisatie te maken, met de velden Naam en Beschrijving."><figcaption><p>Het venster om een suborganisatie te maken.</p></figcaption></figure>
 
 ## Gebruikers van een suborganisatie beheren
@@ -57,7 +61,7 @@ Kies **Gebruikers beheren** in het menu **Acties** van de rij om de gebruikers v
 
 Selecteer om een gebruiker toe te voegen de gebruiker in het venster **Add user**. De optie **Remove From Other Sub-Organizations** bepaalt of de gebruiker tegelijkertijd uit zijn andere suborganisaties wordt verwijderd; laat die uit als de gebruiker in meerdere eenheden moet werken.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Een gebruiker aan een suborganisatie toevoegen" width="375"><figcaption><p>Een gebruiker aan een suborganisatie toevoegen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-nl.png" alt="Venster Gebruiker toevoegen boven de gebruikerslijst van een suborganisatie, met het veld Selecteer gebruiker en het selectievakje Verwijderen uit andere suborganisaties"><figcaption><p>Een gebruiker aan een suborganisatie toevoegen. De namen in de lijst achter het venster zijn plaatsaanduidingen.</p></figcaption></figure>
 
 Om een gebruiker uit de suborganisatie te halen, opent u in het venster het rijmenu van de gebruiker en kiest u **Verwijderen**. Daarmee verdwijnt alleen de toewijzing; het gebruikersaccount blijft bestaan. De gebruikersaccounts zelf (naam, rechten, actieve status) bewerkt u op de pagina [Gebruikers](../users/README.md).
 

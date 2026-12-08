@@ -44,8 +44,14 @@ Elk groepsitem heeft een menu **⋮** (meer acties). Het detailvlak rechts biedt
 
 1. Klik in de groepsnavigator op **+ New**. Om een bestaande groep te wijzigen, opent u het menu **⋮** en kiest u **Edit**.
 2. Voer een **Group Name** in (verplicht, maximaal 80 tekens) en een optionele **Description**. De naam mag alleen letters, cijfers en onderstrepingstekens bevatten; spaties en speciale tekens zijn niet toegestaan, gebruik dus een naam zoals ACCOUNTS_PAYABLE.
+
+   <figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207-nl.png" alt="Venster Nieuwe groep maken met een groepsnaam met een spatie en een uitroepteken en de melding Spaties en speciale tekens zijn niet toegestaan"><figcaption><p>De groepsnaam accepteert alleen letters, cijfers en onderstrepingstekens. Al het andere wordt geweigerd met een melding.</p></figcaption></figure>
+
 3. Klik op **Save**. De nieuwe groep verschijnt in de navigator.
 4. Selecteer de groep en voeg de gebruikers toe in de kaart **Group Members**: kies **Add User**, selecteer de gebruiker en klik op **Save**. De optie **Remove From Other Groups** haalt de gebruiker tegelijkertijd uit alle andere groepen; laat die uit (standaard) als de gebruiker zijn andere groepen moet behouden. De ledenlijst heeft een eigen zoekveld. Om een lid te verwijderen, gebruikt u de verwijderactie in de rij van het lid; die werkt direct.
+
+   <figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207-nl.png" alt="Venster Gebruiker toevoegen voor een groep met het veld Selecteer gebruiker en de optie Verwijderen uit andere groepen"><figcaption><p>Een gebruiker aan een groep toevoegen. De optie **Remove From Other Groups** staat standaard op **Nee**.</p></figcaption></figure>
+
 5. Open **⋮ → Manage Access Control** en stel in wat de groep per documenttype en veld mag doen (zie [Toegangsbeheer](access-control.md)).
 
 Kan een gebruiker een document of actie niet zien die hij wel zou moeten zien, raadpleeg dan [Problemen oplossen](troubleshooting.md).

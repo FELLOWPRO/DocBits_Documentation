@@ -25,11 +25,13 @@
 
 管理员还有第二个入口，即在**仪表板**中。文档的行操作 **Rule Execution Logs** 会在全屏对话框中打开同一个列表。文档及其文档类型已预先填好，搜索设为 **Document**，规则类型设为 **Validation**；更改规则类型即可查看同一文档的其他规则。只有该文档类型启用了其中一项规则功能时，才会显示此操作。
 
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207-zh.png" alt="从仪表板中的文档打开的规则执行日志对话框，筛选条件已填好"><figcaption><p>同一列表以全屏对话框的形式显示，由仪表板中文档的行操作打开。</p></figcaption></figure>
+
 该页面是只读的。它不允许导出、更改或删除条目。
 
 ## 搜索和筛选
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-en.png" alt="Rule Execution Logs 页面，日志条目表格上方有搜索筛选器 Find by、Rule Type、Outcome、Executed、From Date 和 To Date"><figcaption><p>Rule Execution Logs 页面：上方是筛选器，下方每次评估占一行。在您搜索之前，表格会提示需要输入的内容。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-zh.png" alt="规则执行日志页面，日志条目表格上方有搜索筛选器：查找、规则类型、结果、已执行、起始日期和迄今为止"><figcaption><p>规则执行日志页面：上方是筛选器，下方每次评估占一行。在您搜索之前，表格会提示需要输入的内容。</p></figcaption></figure>
 
 页眉显示标题、文档类型，以及（在有效搜索之后）日志条目的数量。刷新按钮会重新加载列表。
 

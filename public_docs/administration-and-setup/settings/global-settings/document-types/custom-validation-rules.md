@@ -39,7 +39,7 @@
 3. 打开 **Custom Validation Rules** 区域并打开开关。
 4. 点击 **Manage validation rules** 打开规则列表。
 
-<figure><img src="../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The rule toggles in the additional settings of a document type"><figcaption><p>Manage Layouts、Custom Validation Rules 与 Transformation Rules 的开关</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-zh.png" alt="文档类型附加设置中的规则开关：Manage Layouts、Custom Validation Rules 和 Transformation Rules"><figcaption><p>Manage Layouts、Custom Validation Rules 与 Transformation Rules 的开关</p></figcaption></figure>
 
 从现在起，文档类型的卡片上还会显示 **Validation Rules** 链接，以及用于执行日志的 **Logs** 链接。
 
@@ -53,7 +53,7 @@
 
 **Document Types →（文档类型）→ Validation Rules** 会列出该文档类型的所有规则。
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list.png" alt="Custom validation rule management with configuration names hidden."><figcaption><p>隐藏了配置名称的自定义校验规则管理界面。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-zh.png" alt="自定义校验规则列表，带有级别筛选、工具栏中的导入和导出按钮，以及已打开的规则行菜单"><figcaption><p>规则列表：按级别和状态筛选，工具栏中有导入和导出，以及规则的行菜单（⋮）。</p></figcaption></figure>
 
 每张卡片显示规则的名称和描述，以及**level**（Header / Line / Table / Field group）、**severity**（Error / Warning）、错误所附加的 **field** 及其 **source** 的标记。使用右侧的开关启用或停用规则，使用 **⋮** 菜单编辑、复制、导出或删除规则。可以按 level（**All / Header / Line / Table / Field group**）和 state（**All / Active / Inactive**）筛选列表，或对列表进行搜索。每张卡片还会显示最后更改该规则的人及时间。开关会立即保存。
 
@@ -88,7 +88,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 ### 步骤 1 — 名称与范围
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step1.png" alt="Step 1 of the validation rule builder for a header field rule"><figcaption><p>表头字段规则的第 1 步</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-zh.png" alt="校验规则构建器的第 1 步，带有四个规则级别：标题字段、表格行、整个表格和野外小组"><figcaption><p>表头字段规则的第 1 步。四个级别按钮（标题字段、表格行、整个表格、野外小组）决定规则能看到什么，以及错误显示在哪里。</p></figcaption></figure>
 
 | 设置                               | 作用                                                                                                                                                                             |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,7 +112,9 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 **Whole table** 规则只提供 **Formula** 检查；该级别不提供其他检查。对于 **Field group** 规则，步骤 1 会显示 **Field group** 选择器（该规则在列表中带有标记 *Field group · name*）。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1.png" alt="Step 1 for a table line rule"><figcaption><p>表格行规则：被检查的表格以及显示错误的列</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-zh.png" alt="野外小组规则的第 1 步，规则名称和规则键旁边是字段组选择器"><figcaption><p>野外小组规则的第 1 步：字段组选择器取代了目标字段。如果没有布局包含可重复的分组，该选择器为空。</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-zh.png" alt="表格行规则的第 1 步，带有表格名称和显示错误的列"><figcaption><p>表格行规则：被检查的表格以及显示错误的列</p></figcaption></figure>
 
 ### 步骤 2 — Applies when
 
@@ -130,7 +132,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 选择一项检查。卡片下方的设置会随您所选的检查而变化。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-step3-required.png" alt="Step 3 with the Required check selected"><figcaption><p>七种检查。Required 无需进一步设置</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-zh.png" alt="规则构建器的第 3 步，带有七种检查：必需的、公式、图案、范围、比较字段、允许值和值列表"><figcaption><p>七种检查。“必需的”（Required）无需进一步设置。</p></figcaption></figure>
 
 #### Required — 字段必须有值
 
@@ -144,7 +146,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 一种算术比较。表达式包含**一个**比较运算符（`==`、`!=`、`>`、`>=`、`<`、`<=`）；两侧都可以使用 `+ - * /`、数字、括号和字段引用。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-formula.png" alt="A Formula check"><figcaption><p>带容差和消息占位符的整表公式</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-zh.png" alt="整个表格规则的公式检查，带有容差和错误消息中的占位符"><figcaption><p>带容差和消息占位符的整表公式。整个表格规则只提供“公式”检查。</p></figcaption></figure>
 
 * 点击表达式下方的标签可插入函数和字段前缀：`sum()`、`count()`、`min()`、`max()`、`default()`、`coalesce()`、`header.`、`doc.`。输入字段名时，会打开匹配字段的列表。
 * `sum(row.NET_AMOUNT)`、`count(row.ITEM_NUMBER)`、`min(...)`、`max(...)` 作用于所有行，仅在 **Whole table** 级别可用。`count()` 统计该列已填写的行数。
@@ -181,7 +183,7 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 
 边界值本身以普通数字输入：可选的正负号和数字，允许使用逗号作为小数分隔符（`0,5`）。千位分隔符、指数和文字在保存时会被拒绝，并提示该边界不是数字。请至少填写一个边界，因为既没有最小值也没有最大值的范围不会被保存，并且请保持最小值小于或等于最大值。
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-line-range.png" alt="A Range check"><figcaption><p>仅设置最小值的范围：数量必须至少为 0.01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-zh.png" alt="表格行规则的范围检查，最小值为 0.01"><figcaption><p>仅设置最小值的范围：数量必须至少为 0.01</p></figcaption></figure>
 
 #### Compare fields — 例如到期日 ≥ 发票日期
 
@@ -226,9 +228,9 @@ DocBits 为文档类型 Invoice 提供下列系统默认规则（其中若干条
 | **Rule passed**                      | 条件匹配且检查通过。表格行规则会显示每一行的结果（“4 of 4 checked rows passed”）。                                    |
 | **Rule skipped — scope not matched** | 该文档的 _Applies when_ 条件为假，因此未进行任何检查，也未引发任何错误。                                              |
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-result.png" alt="Test rule: rule failed"><figcaption><p>该德国发票没有供应商税号：规则以所配置的消息失败</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-zh.png" alt="测试规则对话框显示规则失败，并带有所配置的错误消息"><figcaption><p>测试文档缺少采购订单号：规则失败，并显示所配置的消息。</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: rule skipped"><figcaption><p>同一规则将阈值提高到 1000：该发票（469.18）不在范围内，因此规则被跳过</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-zh.png" alt="测试规则对话框显示规则已跳过，范围不匹配"><figcaption><p>Applies when 条件与测试文档不匹配，因此规则被跳过，不会产生错误。</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: per-row results"><figcaption><p>表格行规则会报告每一个被检查的行</p></figcaption></figure>
 

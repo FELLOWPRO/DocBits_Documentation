@@ -1,6 +1,6 @@
 # 脚本
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-zh.png" alt="文档类型的脚本列表，显示脚本卡片、搜索和筛选控件以及 New 按钮"><figcaption><p>文档类型的脚本列表。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-zh.png" alt="文档类型的脚本列表：脚本卡片显示执行顺序、触发方式、版本和启用开关，另有搜索、筛选、排序控件和“新的”按钮"><figcaption><p>文档类型的脚本列表。</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits 文档脚本说明：在文档工作流中自动执行自定义逻辑

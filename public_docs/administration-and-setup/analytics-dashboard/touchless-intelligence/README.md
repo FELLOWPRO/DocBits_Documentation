@@ -39,14 +39,14 @@ These training cases explain report functions. A recommendation or preview prove
 
 ## Report settings
 
-The report reads four organisation settings that an administrator maintains under **Settings → Module → Dashboards & Analytics**. They set the target and the cost view; an empty field means DocBits uses the default.
+The report reads four organisation settings that an administrator maintains under **Settings → Document Processing → Module → Dashboards & Analytics** (card **Dashboards**). The fields are shown while **Analytics dashboard** is on. They set the target and the cost view; an empty field means DocBits uses the default.
 
 | Setting | Default | What it controls |
 | --- | --- | --- |
-| Touchless target | 70 % | The share of documents that should pass without a processing intervention. The report uses it as the target mark in the rate chart. |
+| Touchless target (pure rate) | 70 % | The share of documents that should pass without a processing intervention. The report uses it as the target mark in the rate chart. |
 | Minutes per AP intervention | 6 min | The time an AP employee needs to correct and release one document. |
-| Hourly cost | 40 | The cost of one hour of AP work in the currency below. |
-| Currency | EUR | The currency of the cost view, as a three-letter ISO 4217 code such as `EUR`, `CHF` or `USD`. DocBits stores the code in upper case and rejects a value that is not a currency code, so a typo cannot reach the report. |
+| Cost per AP hour | 40 | The cost of one hour of AP work in the currency below. |
+| Currency (ISO code) | EUR | The currency of the cost view, as a three-letter ISO 4217 code such as `EUR`, `CHF` or `USD`. DocBits stores the code in upper case and rejects a value that is not a currency code, so a typo cannot reach the report. |
 
 The API checks the stored values again and uses the default for a value it cannot work with.
 

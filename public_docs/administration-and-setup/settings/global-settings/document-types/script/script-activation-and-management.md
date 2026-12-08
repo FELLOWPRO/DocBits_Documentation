@@ -17,8 +17,10 @@ Gli amministratori usano **Scripts** per gestire le regole di elaborazione di un
 1. Apri **Impostazioni → Elaborazione documenti → Tipi di documento**.
 2. Sul tipo di documento che vuoi gestire, seleziona **Scripts**. La pagina elenca gli script di quel tipo di documento. Puoi aprire l'elenco anche dall'icona degli script nella schermata di validazione.
 3. Cerca per nome, tipo di documento, sottotipo di documento o trigger, oppure usa **All**, **Active** e **Inactive** (con contatori) per restringere l'elenco.
-4. Apri il popover del **filtro** per filtrare per **Document type**, **Trigger event** e un intervallo di date **Modified from / to**. **Apply** applica il filtro, **Clear** lo reimposta.
+4. Apri il popover del **filtro** per filtrare per **Evento di attivazione** e per un intervallo di date **Modificato da / Modificato in**. **Applicare** applica il filtro, **Cancella I Filtri** lo reimposta.
 5. Scegli l'ordinamento con i pulsanti di ordinamento: **Execution order** (predefinito), **A-Z**, **Z-A**, modificati dal più recente o dal meno recente.
+
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-it.png" alt="Il popover del filtro aperto nell'elenco degli script, con Evento di attivazione, Modificato da, Modificato in, Cancella I Filtri e Applicare"><figcaption><p>Il popover del filtro: evento di attivazione e intervallo di date di modifica.</p></figcaption></figure>
 
 Ogni scheda mostra il nome dello script, il suo ordine di esecuzione come badge numerato, il trigger, la versione, chi lo ha creato e modificato per ultimo e lo stato. Un badge **Standard** contrassegna uno script predefinito fornito da DocBits: è di sola lettura e non può essere eliminato. La matita apre l'editor; l'icona di copia duplica lo script (la finestra propone il nome «<nome> (Copy)»); l'icona del cestino elimina lo script dopo una conferma. **Nuovo** apre l'editor per un nuovo script. Quando non esiste ancora alcuno script, la pagina mostra **No scripts yet** con un pulsante per crearne uno.
 
@@ -63,6 +65,8 @@ Usa l'interruttore **Active/Inactive** sulla scheda dello script. La modifica vi
 ### Version History
 
 **Show Version History** apre un elenco di tutte le versioni dello script. Ogni versione mostra il suo stato (**DRAFT**, **ACTIVE** o **APPROVED**), l'utente e le azioni seguenti; usa **Load more** per vedere le versioni meno recenti.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-it.png" alt="L'editor dello script con nome, tipo di documento, trigger e ordine di esecuzione, il codice e il pannello Cronologia delle versioni aperto"><figcaption><p>L'editor con il pannello Cronologia delle versioni: la versione attiva (v2) e quella approvata (v1) con data e utente.</p></figcaption></figure>
 
 * **Mark as Active** (icona di spunta): rende attiva la versione.
 * **Restore Version**: ripristina una versione precedente. Non viene offerta per la versione attiva o approvata.

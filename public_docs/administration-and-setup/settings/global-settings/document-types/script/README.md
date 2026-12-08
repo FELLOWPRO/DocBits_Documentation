@@ -1,6 +1,6 @@
 # Script
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-it.png" alt="Elenco degli script di un tipo di documento con le schede degli script, i controlli di ricerca e filtro e il pulsante Nuovo"><figcaption><p>L'elenco degli script di un tipo di documento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-it.png" alt="Elenco degli script di un tipo di documento con le schede degli script che mostrano ordine di esecuzione, trigger, versione e interruttore Attivo, più i controlli di ricerca, filtro e ordinamento"><figcaption><p>L'elenco degli script di un tipo di documento.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits Spiegazione degli script dei documenti: automatizza la logica personalizzata nel flusso di lavoro dei documenti

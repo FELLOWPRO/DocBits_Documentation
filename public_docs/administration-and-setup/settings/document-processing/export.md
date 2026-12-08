@@ -202,3 +202,7 @@ De video gebruikt een eigen testconfiguratie met fictieve facturen en een teston
 {% hint style="info" %}
 In de video komt het factuurnummer dat naar de ontvanger wordt gestuurd uit het DocBits-veld `invoice_id`. De test dekt alleen kopgegevens. Factuurregels en ERP-boekingen vragen per project eigen bedrijfscontroles. In echte projecten moeten het doelsysteem, de rechten en de suborganisatie passen bij het beoogde proces.
 {% endhint %}
+
+## Facturen voor Infor LN en CSD
+
+Zie [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) en de [checklist](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Gebruik de afgesproken interface en mapping voor het ontvangende ERP.

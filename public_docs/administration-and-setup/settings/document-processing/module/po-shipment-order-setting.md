@@ -8,13 +8,13 @@ Sekcja **Zamówienie wysyłki PO** zawiera szczegółowe informacje dotyczące s
 
 Aby aktywować tę funkcję:
 
-1. Przejdź do **Ustawienia** → **Przetwarzanie dokumentów** → **Moduł** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
-2. Otwórz sekcję **Zamówienie zakupu** (*Dopasowanie i walidacja zamówień*).
-3.  Włącz opcję **Zamówienie wysyłki PO**.
+1. Przejdź do **Ustawienia** → **Moduł** → **Order & Finance** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
+2. Otwórz kartę **Purchase Order** (*PO Matching & Validation*); jest otwarta po wejściu na stronę.
+3.  Włącz przełącznik **PO Shipment Order**. Zapisuje się od razu i obowiązuje dla całej organizacji.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pl.png" alt="Sekcja Zamówienie zakupu w Ustawienia → Przetwarzanie dokumentów → Moduł z przełącznikiem Zamówienie wysyłki PO" width="563"><figcaption><p>Ustawienia → Przetwarzanie dokumentów → Moduł → Zamówienie zakupu</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pl.png" alt="Karta Purchase Order w Ustawienia → Moduł → Order & Finance z przełącznikiem PO Shipment Order" width="563"><figcaption><p>Ustawienia → Moduł → Order & Finance → Purchase Order</p></figcaption></figure></div>
 
-Ta sama sekcja zawiera jeszcze dwa przełączniki: **Panel PO** dodaje do nawigacji panel zamówień zakupu, a **Panel zamówień wysyłkowych** dodaje panel zamówień wysyłkowych, który wyświetla przychodzące dostawy dla każdej pozycji zamówienia zakupu.
+Przełącznik tylko dodaje panel **PO Shipment Order** do ekranu dopasowania zamówienia zakupu; nie zmienia żadnych danych i nie wpływa na eksport. Panel potrzebuje danych o dostawach z Twojego ERP, więc bez nich pozostaje pusty. Ta sama karta zawiera jeszcze dwa przełączniki działające niezależnie od niego: **PO dashboard** dodaje do lewego menu dashboard zamówień zakupu, a **Shipment Order Dashboard** dodaje do lewego menu dashboard zamówień wysyłkowych.
 
 ## **Gdzie się pojawia**
 

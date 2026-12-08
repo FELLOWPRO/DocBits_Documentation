@@ -10,11 +10,11 @@ To ustawienie jest **domyślnie wyłączone**.
 
 1. Przejdź do **Ustawienia**.
 2. Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
-3. Wybierz **Moduł**.
-4. Otwórz sekcję **Typ dokumentu**.
-5. Znajdź **Przypisanie na podstawie kodu kreskowego** i włącz suwak.
+3. Wybierz **Moduł** i otwórz **Document Integration**.
+4. Otwórz sekcję **Document Type**.
+5. Znajdź **Barcode Assignment** i włącz suwak.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Suwak Przypisanie na podstawie kodu kreskowego"><figcaption><p>Suwak Przypisanie na podstawie kodu kreskowego w Ustawienia → Przetwarzanie dokumentów → Moduł.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Suwak Przypisanie na podstawie kodu kreskowego"><figcaption><p>Suwak Barcode Assignment w Ustawienia → Przetwarzanie dokumentów → Moduł → Document Integration.</p></figcaption></figure>
 
 ### Co otrzymujesz po włączeniu
 

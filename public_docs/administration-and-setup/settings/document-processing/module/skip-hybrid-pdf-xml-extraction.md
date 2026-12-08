@@ -35,7 +35,7 @@ W przypadku organizacji z UE/Niemiec pozostaw to ustawienie **wyłączone**. Zgo
 1. **Otwórz ustawienie**:
    * Przejdź do **Ustawienia**.
    * Wybierz **Przetwarzanie dokumentów**.
-   * Wybierz **Moduł**.
+   * Wybierz **Moduł** i otwórz **Document Integration**.
    * Otwórz sekcję **Typ dokumentu**.
    * Znajdź **Pomiń ekstrakcję XML z hybrydowych plików PDF** i przełącz suwak.
 2. **Wybierz tryb**:

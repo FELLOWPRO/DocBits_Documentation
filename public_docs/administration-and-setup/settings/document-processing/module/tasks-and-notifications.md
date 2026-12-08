@@ -95,8 +95,8 @@ Przy opcji **Domyślne zachowanie** otwarte zadania pozostają otwarte po odesł
 
 1. Przejdź do **Ustawienia**.
 2. Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
-3. Wybierz **Moduł**.
-4. Otwórz sekcję **Typ dokumentu**.
+3. Wybierz **Moduł** i otwórz **Document Integration**.
+4. Otwórz kartę **Document Type**.
 5. Włącz **Zadania i powiadomienia**.
 6. (Opcjonalnie) Włącz opcję **Liczba zadań na pulpicie**, aby wyświetlać ikonę zadania na stronie **Panel**.
 7. (Opcjonalnie) Włącz opcję **Zezwalaj na filtr „Wszystkie” dla użytkowników niebędących administratorami**, jeśli wszyscy użytkownicy mają widzieć wszystkie zadania.

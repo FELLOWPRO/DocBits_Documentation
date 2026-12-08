@@ -4,9 +4,9 @@ Automatyczne rozliczanie wymaga włączonego modułu, danych podstawowych księg
 
 ## Sprawdź ustawienia modułu
 
-1. Otwórz **Ustawienia → Moduł → Zamówienia i finanse** i rozwiń **Automatyczne rozliczanie**. Starsza ścieżka **Przetwarzanie dokumentów → Moduł → Zamówienie zakupu / Automatyczne rozliczanie** nie jest już trasą wyświetlaną w bieżącej aplikacji.
+1. Otwórz **Ustawienia → Moduł → Zamówienia i finanse** (grupa na pasku bocznym **Przetwarzanie dokumentów**) i rozwiń kartę **Automatyczne rozliczanie**. Każda zmiana na tej stronie zapisuje się od razu.
 2. Wybierz **Typ** dla podłączonego systemu (**LN** lub **M3**). Włącz **Automatyczne rozliczanie** tylko wtedy, gdy wymagane dane podstawowe i połączenie są gotowe.
-3. Po włączeniu wybierz listę **Konta** oraz listy wymiarów odpowiednie dla Twojego systemu. W przypadku LN widoczne pola to między innymi **Rozwijana lista zakresu wymiarów** i **Nazwa listy wymiarów**. M3 ma inne pola. Użyj **Resetowanie danych księgowych przy zmianie elementu** tylko wtedy, gdy zamierzasz przeliczyć dane po zmianie elementu.
+3. Po włączeniu wybierz listę **Konta** oraz listy wymiarów odpowiednie dla Twojego systemu. W przypadku LN widoczne pola to **Rozwijana lista zakresu wymiarów** i **Nazwa listy wymiarów**. W przypadku M3 są to **Rozwijana lista zakresu wymiarów**, **General Dropdown** i **PO Account List Name**. Użyj **Wyczyść linie księgowe przy edycji danych podatkowych** (**Clear accounting lines when tax data is edited**) tylko wtedy, gdy użytkownicy mają być pytani o usunięcie istniejących linii księgowych za każdym razem, gdy zmieni się kwota netto, kod podatkowy lub kraj podatku w linii podatkowej.
 
 <figure><img src="../../../../.gitbook/assets/testing-auto-accounting-off-pl-20261010.png" alt="Polskie ustawienia modułu Zamówienia i finanse z wyłączonym Automatycznym rozliczaniem i typem ustawionym na LN"><figcaption><p>Automatyczne rozliczanie jest wyłączone w polskiej organizacji testowej Sandbox.</p></figcaption></figure>
 

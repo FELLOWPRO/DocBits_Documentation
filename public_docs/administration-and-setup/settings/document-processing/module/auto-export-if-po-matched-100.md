@@ -2,11 +2,13 @@
 
 ## Przegląd
 
-Opcja **Auto Export if PO matched 100%** w module zamówień zakupu (PO) pozwala, aby pełna zgodność z PO umożliwiła dalsze przetwarzanie bieżącej faktury lub dokumentu w kierunku automatycznego eksportu. Zamówienie zakupu stanowi punkt odniesienia do porównania; ta opcja nie eksportuje samego zamówienia.
+Przełącznik **Auto Export if PO matched 100%** decyduje, czy **Auto Match** na ekranie dopasowania zamówienia zakupu może również wyeksportować fakturę. Jest to przełącznik dla całej organizacji i pozostaje wyłączony, dopóki go nie włączysz. Zamówienie zakupu jest tylko punktem odniesienia do porównania; ta opcja nie eksportuje samego zamówienia.
 
 ## Jak to działa
 
-Po włączeniu opcji sprawdzany jest wynik dopasowania bieżącego dokumentu do PO. Zgodność wynosząca 100% spełnia ten warunek dopasowania, ale nie gwarantuje natychmiastowego eksportu. Walidacja dokumentu, skonfigurowany proces eksportu, wymagane zatwierdzenia i oczekujące zadania mogą nadal blokować lub opóźniać eksport. Niepełne dopasowanie normalnie blokuje automatyczny eksport na podstawie tego warunku. Oddzielny atrybut typu dokumentu, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, może dopuścić status `NO_MATCHABLE_PO_LINES`; nie jest częścią strony Module i nie zezwala ogólnie na eksport przy innych stanach niepełnego dopasowania.
+Przy **włączonym** przełączniku otwarcie ekranu dopasowania zamówienia zakupu dla faktury (przyciskiem **PO** na ekranie walidacji lub z dashboardu) automatycznie uruchamia dopasowanie. Gdy wynikiem jest pełne dopasowanie (lub status „brak pozycji PO do dopasowania”) i żadna kwota nie czeka na rozstrzygnięcie, DocBits od razu eksportuje fakturę, bez dodatkowego kliknięcia. Przy **wyłączonym** przełączniku ta akcja niczego nie eksportuje; użytkownik sprawdza dopasowanie i eksportuje ręcznie. Kontrola jest egzekwowana także po stronie serwera: żądanie eksportu opierające się na auto match jest odrzucane, dopóki przełącznik jest wyłączony.
+
+Przełącznik **nie** zmienia automatycznego eksportu podczas importu ani w workflowie DocFlow. Tam decydują wynik dopasowania PO i ustawienia typu dokumentu. Dla typu dokumentu uprawnienie **Auto Match and Export permission** (typ dokumentu **More settings → Purchase Order**) jest drugą kontrolą tej akcji, więc jeśli faktura nie jest eksportowana zgodnie z oczekiwaniami, sprawdź obie.
 
 {% hint style="warning" %}
 Gdy ta opcja jest włączona, faktury spełniające warunki są eksportowane bez dalszej ręcznej kontroli dopasowania do PO. Upewnij się, że kryteria dopasowania PO są wiarygodne, zanim ją włączysz. Ustawienie jest wyłączone, dopóki go nie włączysz.
@@ -14,23 +16,23 @@ Gdy ta opcja jest włączona, faktury spełniające warunki są eksportowane bez
 
 ## Korzyści
 
-Mniej kroków ręcznych przy fakturach w pełni zgodnych z PO i spełniających pozostałe wymagania przetwarzania. Termin zależy od pozostałych warunków procesu.
+Mniej kroków ręcznych przy fakturach w pełni zgodnych z PO: dopasowanie i eksport odbywają się w jednej akcji.
 
 ## Użycie
 
 1. **Włączenie funkcji:**
-   * Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Moduł** → **Zamówienie zakupu** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
-   * Włącz przełącznik **Auto Export if PO matched 100%**.
+   * Otwórz **Ustawienia** → **Moduł** → **Order & Finance** → **Purchase Order** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
+   * Włącz przełącznik **Auto Export if PO matched 100%**. Zapisuje się od razu; nie ma przycisku **Save**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
 
 2. **Monitorowanie przetwarzania:**
-   * Sprawdź status dopasowania, walidacji i eksportu bieżącej faktury.
-   * Jeśli nie została wyeksportowana mimo zgodności 100%, sprawdź konfigurację eksportu, wymagane zatwierdzenia i oczekujące zadania.
+   * Otwórz ekran dopasowania zamówienia zakupu dla faktury i sprawdź status jej dopasowania i eksportu.
+   * Jeśli nie została wyeksportowana mimo zgodności 100%, sprawdź konfigurację eksportu typu dokumentu, **Auto Match and Export permission** i oczekujące zadania.
 3. **Kontrola konfiguracji:**
    * Upewnij się, że kryteria dopasowania i ustawienia eksportu odpowiadają zamierzonemu procesowi.
    * Regularnie przeglądaj wyeksportowane faktury i wyjątki.
 
 ## Kiedy używać tej funkcji?
 
-Użyj jej przy dużych wolumenach rutynowych zakupów, w których ilości i ceny są spójne, na przykład przy cyklicznych dostawach od tych samych dostawców, oraz gdy kwalifikujące się faktury mają przechodzić dalej automatycznie po spełnieniu wszystkich wymaganych warunków.
+Użyj jej przy dużych wolumenach rutynowych zakupów, w których ilości i ceny są spójne, na przykład przy cyklicznych dostawach od tych samych dostawców, oraz gdy w pełni dopasowane faktury mają być eksportowane bez dalszej kontroli. Przełącznik jest przeznaczony dla administratora finansowego, który ufa regułom dopasowania PO.

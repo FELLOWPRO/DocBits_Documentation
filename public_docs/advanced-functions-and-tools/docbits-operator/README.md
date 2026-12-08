@@ -4,8 +4,8 @@ DocBits Operator wykonuje zadania na podstawie poleceń użytkownika. Polecenie 
 
 ## Włączenie i dostęp
 
-1. Otwórz **Ustawienia**, a następnie **Moduł → Integracja dokumentów**.
-2. Przewiń do ustawienia **DocBits Operator** i włącz tę funkcję, jeśli masz odpowiednie uprawnienia.
+1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Moduł → Integracja dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
+2. Na karcie **Document Type** włącz **DocBits Operator**. Wymaga to konta administratora organizacji. Najpierw otwiera się okno subskrypcji; przełącznik pozostaje wyłączony, dopóki go nie potwierdzisz.
 3. Otwórz **Operator DocBits** z głównej nawigacji aplikacji.
 
 <figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-pl.png" alt="Moduły integracji dokumentów: skrypty, skanowanie, kody kreskowe i niestandardowe dane podstawowe. W przedstawionej wersji etykieta wyboru kodów kreskowych „Select” pozostaje angielska."><figcaption><p>Moduły integracji dokumentów: skrypty, skanowanie, kody kreskowe i niestandardowe dane podstawowe. W przedstawionej wersji etykieta wyboru kodów kreskowych „Select” pozostaje angielska.</p></figcaption></figure>

@@ -1,4 +1,4 @@
-# One-off read-only retrieval check. This branch is not merged into main.
+# One-off read-only retrieval diagnosis. This branch is not merged into main.
 name: Docs Search Sync - LN CSD EN DE retrieval check
 'on':
   workflow_dispatch: {}
@@ -18,8 +18,10 @@ jobs:
         include:
         - lang: main
           query: Export Mappings for Infor LN and CSD
+          question: How do I map LN invoice API tax lines and CSD ION BOD export fields?
         - lang: de
           query: Export-Mappings für Infor LN und CSD
+          question: Wie mappe ich Steuerzeilen der LN-Rechnungs-API und die ION-BOD-Exportfelder für CSD?
     steps:
     - name: Read the approved sync implementation
       uses: actions/checkout@v6
@@ -34,19 +36,21 @@ jobs:
         DOCS_ROOT: public_docs
         SYNC_LANG: ${{ matrix.lang }}
       run: python3 .github/scripts/docs_search_sync.py verify --lang "$SYNC_LANG"
-    - name: Verify the new mapping guide in hybrid search
+    - name: Diagnose mapping retrieval with title and task question
       env:
         DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
         DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
         DOCS_ROOT: public_docs
         SYNC_LANG: ${{ matrix.lang }}
         SYNC_QUERY: ${{ matrix.query }}
-      run: "python3 - <<'PY'\nimport importlib.util,json,os,time\nspec=importlib.util.spec_from_file_location(\"docs_sync\"\
-        , \".github/scripts/docs_search_sync.py\")\nmodule=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)\n\
+        SYNC_QUESTION: ${{ matrix.question }}
+      run: "python3 - <<'PY'\nimport importlib.util,json,os\nspec=importlib.util.spec_from_file_location(\"docs_sync\", \"\
+        .github/scripts/docs_search_sync.py\")\nmodule=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)\n\
         lang=os.environ[\"SYNC_LANG\"]\nexpected=module.full_url(\"infor-integration-and-configuration/exporting-to-infor/export-mapping-for-ln-and-csd\"\
-        ,lang).rstrip(\"/\")\nfor attempt in range(10):\n    result=module._call_endpoint(\"/docs/search\",{\"query\":os.environ[\"\
-        SYNC_QUERY\"],\"lang\":lang,\"k\":5},dry_run=False)\n    urls=[hit.get(\"url\",\"\").rstrip(\"/\") for hit in result.get(\"\
-        hits\",[])]\n    found=expected in urls\n    fallback=bool(result.get(\"fallback_bm25_only\"))\n    print(json.dumps({\"\
-        lang\":lang,\"attempt\":attempt+1,\"mapping_page_found\":found,\"bm25_fallback\":fallback}),flush=True)\n    if found\
-        \ and not fallback:break\n    time.sleep(3)\nelse:raise SystemExit(\"The new mapping guide was not retrieved through\
-        \ hybrid search\")\nPY"
+        ,lang).rstrip(\"/\")\npassed=False\nfor kind,query in [(\"title\",os.environ[\"SYNC_QUERY\"]),(\"task_question\",os.environ[\"\
+        SYNC_QUESTION\"])]:\n    result=module._call_endpoint(\"/docs/search\",{\"query\":query,\"lang\":lang,\"k\":20},dry_run=False)\n\
+        \    urls=[hit.get(\"url\",\"\").split(\"#\",1)[0].rstrip(\"/\") for hit in result.get(\"hits\",[])]\n    rank=urls.index(expected)+1\
+        \ if expected in urls else None\n    fallback=bool(result.get(\"fallback_bm25_only\"))\n    print(json.dumps({\"lang\"\
+        :lang,\"query_kind\":kind,\"expected_rank\":rank,\"top_urls\":urls[:5],\"bm25_fallback\":fallback}),flush=True)\n\
+        \    if kind==\"task_question\" and rank is not None and rank<=5 and not fallback:passed=True\nif not passed:raise\
+        \ SystemExit(\"The mapping guide was not among the first five results for the task question\")\nPY"

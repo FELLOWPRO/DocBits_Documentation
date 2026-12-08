@@ -2,7 +2,7 @@
 
 Tre impostazioni alla fine della scheda **Ordine di acquisto** decidono chi vede le scorciatoie per la corrispondenza PO e quali documenti possono essere esportati automaticamente dopo una corrispondenza. Si applicano a un tipo di documento alla volta.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-it.png" alt="La scheda Ordine di acquisto delle impostazioni del tipo di documento con tutte le opzioni PO"><figcaption><p>La scheda Ordine di acquisto. Le tre opzioni descritte di seguito sono le ultime tre righe.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-it.png" alt="La scheda Ordine di acquisto aperta con tutte le opzioni PO; le ultime tre righe sono Consenti esportazione automatica per linee di ordine di acquisto non abbinabili, Corrispondenza automatica ed esportazione visibili a e Utilizzare l’importo netto delle linee per il totale corrispondente visibile a"><figcaption><p>La scheda Ordine di acquisto. Le tre opzioni descritte di seguito sono le ultime tre righe.</p></figcaption></figure>
 
 ## Consenti esportazione automatica per linee di ordine di acquisto non abbinabili
 

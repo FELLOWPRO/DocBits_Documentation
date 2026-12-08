@@ -8,7 +8,7 @@ Un tipo di documento indica a DocBits che tipo di documento sta elaborando (ad e
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-page-en-20261014.png" alt="La pagina Tipi di Documento nelle impostazioni di DocBits: tipi di documento predefiniti (Invoice, Credit Note, Delivery Note, Order Confirmation, Purchase Order, Contract) e tipi personalizzati, ogni scheda con gli interruttori Attiva ed Estrazione, un ingranaggio delle impostazioni e collegamenti a Layout, Campi, Tabelle, Regole di convalida, Regole di trasformazione, Script, Addestramento del modello, E-Doc, Sottotipi di documento e Registri"><figcaption><p>La pagina Tipi di Documento. Ogni scheda contiene gli interruttori Attiva ed Estrazione, l'ingranaggio delle impostazioni e i collegamenti di configurazione descritti di seguito.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-it.png" alt="La pagina Tipi di documento con la sezione Tipi di documento predefiniti: le schede Fattura, Nota di credito, Nota di consegna, Conferma dell’ordine, Contratto e Ritenuta d’acconto totale, ciascuna con il badge Standard, gli interruttori Attivare ed Estrazione, un ingranaggio delle impostazioni e i collegamenti di configurazione come Layout, Campi, Tabelle e Sottotipi di documento"><figcaption><p>La pagina Tipi di documento. Ogni scheda contiene gli interruttori Attivare ed Estrazione, l'ingranaggio delle impostazioni e i collegamenti di configurazione descritti di seguito.</p></figcaption></figure>
 
 ## Panoramica
 
@@ -16,6 +16,8 @@ La pagina Tipi di Documento elenca tutti i tipi di documento riconosciuti ed ela
 
 * **Tipi di documento predefiniti**: tipi preconfigurati forniti da DocBits (ad esempio Invoice, Credit Note, Delivery Note, Order Confirmation, Purchase Order e Contract; l'elenco esatto dipende dalla tua organizzazione). Ogni scheda riporta un badge **Standard**. Questi tipi non possono essere eliminati. I tipi non disponibili per il tuo gruppo di utenti non vengono mostrati.
 * **Tipi di documento personalizzati**: tipi che crei per le tue esigenze aziendali specifiche. Una scheda personalizzata mostra inoltre un'icona del cestino per eliminare il tipo. Un tipo personalizzato non può essere rinominato dopo la creazione.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-it.png" alt="La sezione Tipi di documenti personalizzati della pagina Tipi di documento con il pulsante Nuovo; ogni scheda personalizzata mostra gli interruttori Attivare ed Estrazione, l’ingranaggio delle impostazioni e l’icona del cestino"><figcaption><p>La sezione Tipi di documenti personalizzati. A differenza dei tipi predefiniti, ogni scheda personalizzata ha l'icona del cestino.</p></figcaption></figure>
 
 ## Controlli per tipo di documento
 
@@ -89,7 +91,9 @@ L'addestramento del modello e la configurazione dell'estrazione sono separati da
 Solo i tipi di documento personalizzati possono essere eliminati. I tipi predefiniti non hanno l'icona del cestino.
 
 1. Sulla scheda del tipo personalizzato, fai clic sull'icona del cestino.
-2. Conferma la finestra di dialogo **Are you sure?** con **Delete**. Nell'interfaccia non è possibile annullare l'operazione.
+2. Conferma la finestra di dialogo **Siete sicuri? Confermate la vostra selezione!** con **Cancellare**. Nell'interfaccia non è possibile annullare l'operazione.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-it.png" alt="La finestra di conferma «Siete sicuri? Confermate la vostra selezione!» con i pulsanti Annulla e Cancellare sopra la pagina Tipi di documento"><figcaption><p>L'eliminazione di un tipo personalizzato richiede una conferma. Annulla lascia il tipo invariato.</p></figcaption></figure>
 
 L'eliminazione rimuove il tipo insieme ai suoi gruppi di campi, campi, regole di convalida dei campi, tabelle e colonne di tabella. Non verifica se esistono documenti di questo tipo e i documenti esistenti non vengono modificati né rimossi. Se vuoi solo interrompere l'elaborazione, disattiva il tipo invece di eliminarlo: la disattivazione mantiene tutta la configurazione (vedi [Attivare o disattivare un tipo di documento](activation.md)).
 

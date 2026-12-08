@@ -4,7 +4,7 @@
 
 **Altre impostazioni** contiene le opzioni che appartengono a un singolo tipo di documento, ad esempio la fattura. Un'impostazione che attivi qui si applica solo a quel tipo di documento. La pagina è composta da schede comprimibili, una per ogni argomento. Apri una scheda per vedere le sue impostazioni.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-it.png" alt="La pagina Altre impostazioni del tipo di documento Invoice con dieci schede compresse, da Ordine di acquisto a Rilevamento dei duplicati"><figcaption><p>Le schede della pagina Altre impostazioni, tutte compresse.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-it.png" alt="La pagina Altre impostazioni del tipo di documento Fattura con undici schede compresse: Ordine di acquisto, Gestisci i layout, Regole di convalida personalizzate, Regole di trasformazione, Approvazione e rifiuto, Verifica fiscale Vertex, Validazione della fattura elettronica, Estrazione della tabella, Validazione dell’importo totale, Impostazioni di esportazione e Rilevamento dei duplicati"><figcaption><p>Le schede della pagina Altre impostazioni per la fattura, tutte compresse.</p></figcaption></figure>
 
 ## Come accedere
 
@@ -31,7 +31,7 @@ La breadcrumb in cima alla pagina mostra il percorso verso **Altre impostazioni*
 
 La scheda **Ordine di acquisto** (**Corrispondenza e convalida degli ordini di acquisto**) controlla come i documenti di questo tipo vengono abbinati agli ordini di acquisto.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-it.png" alt="La scheda Ordine di acquisto con i suoi interruttori"><figcaption><p>La scheda Ordine di acquisto con le sue opzioni.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-it.png" alt="La scheda Ordine di acquisto aperta con gli interruttori Ordine di acquisto, Lato server di corrispondenza PO con Configurare le regole di corrispondenza degli ordini di acquisto, Tabella PO nel generatore di layout, Controllo automatico degli aggiornamenti dell’OP, Solo righe PO abbinabili e le impostazioni di tolleranza sotto"><figcaption><p>La scheda Ordine di acquisto con le sue opzioni.</p></figcaption></figure>
 
 * [**Ordine di acquisto**](purchase-order/purchase-order.md): Attiva o disattiva se il documento deve essere elaborato nello schermo di corrispondenza degli ordini di acquisto. Puoi anche specificare su quale quantità si basa la corrispondenza.
 * [**Lato server di corrispondenza PO**](purchase-order/purchase-order-matching-rules.md): Esegue la corrispondenza con il set di regole configurabile. **Configurare le regole di corrispondenza degli ordini di acquisto** apre la [pagina delle regole](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Tre schede si trovano direttamente sotto la scheda Ordine di acquisto:
 
 La scheda **Approvazione e rifiuto** contiene il flusso di approvazione e i moduli che gli utenti vedono quando rivedono o rifiutano un documento.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-it.png" alt="La scheda Approvazione e rifiuto"><figcaption><p>La scheda Approvazione e rifiuto.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-it.png" alt="La scheda Approvazione e rifiuto aperta con Approvare prima dell’esportazione attivo e le opzioni Approvare prima dell’esportazione V2, Seconda approvazione, Timbro di approvazione, Storia dell’approvazione, Modulo di revisione del progetto e Progetta il modulo di rifiuto"><figcaption><p>La scheda Approvazione e rifiuto con Approvare prima dell'esportazione attivo.</p></figcaption></figure>
 
 * **Approvare prima dell'esportazione**: I documenti devono essere approvati prima di poter essere esportati; fino ad allora attendono un revisore. **Modulo di approvazione del progetto** apre il **Costruttore di layout** per la schermata di approvazione. Assicurati che esistano revisori e permessi prima di attivarlo.
 * **Approvare prima dell'esportazione V2**: Attiva l'Approvazione V2, che supporta l'uso di campi dinamici al posto di quelli statici. Compare solo mentre **Approvare prima dell'esportazione** è attivo.
@@ -90,7 +90,7 @@ La scheda **Approvazione e rifiuto** contiene il flusso di approvazione e i modu
 * [**Timbro di approvazione**](approval/approval-stamp.md): Aggiunge un timbro al documento quando viene approvato.
 * [**Storia dell'approvazione**](approval/approval-history.md): Mostra la storia dell'approvazione nella schermata di approvazione e nella convalida dei campi.
 * **Modulo di revisione del progetto**: Configura il layout del modulo di revisione con il **Costruttore di layout**.
-* **Modulo di rifiuto del design**: Configura il layout del modulo di rifiuto con il **Costruttore di layout**.
+* **Progetta il modulo di rifiuto**: Configura il layout del modulo di rifiuto con il **Costruttore di layout**.
 
 Per il **Costruttore di layout** vedi il [Layout Manager](../layout-manager/README.md).
 
@@ -112,9 +112,11 @@ La scheda **Validazione della fattura elettronica** attiva la convalida delle fa
 
 La scheda **Convalida dell’importo totale** stabilisce con quale rigore l’importo totale calcolato di un documento viene confrontato con quello estratto: una corrispondenza esatta oppure una tolleranza come importo o percentuale. La scheda è mostrata per Invoice, Order Confirmation, Credit Note e Customer Orders. Vedi [Convalida dell’importo totale](total-amount-validation.md).
 
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-it.png" alt="La scheda Validazione dell’importo totale aperta con l’interruttore Concedere una tolleranza per l’importo totale attivo e i campi Differenza massima e Unità"><figcaption><p>La scheda Validazione dell'importo totale con la tolleranza attivata.</p></figcaption></figure>
+
 ## Impostazioni di esportazione
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-it.png" alt="La scheda Impostazioni di esportazione"><figcaption><p>La scheda Impostazioni di esportazione.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-it.png" alt="La scheda Impostazioni di esportazione aperta con Esportazione multipla, Esporta formato PDF con l’elenco Formato del file di esportazione ed Esportazione alternativa"><figcaption><p>La scheda Impostazioni di esportazione.</p></figcaption></figure>
 
 * **Esportazione multipla**: Consente più di una configurazione di esportazione per il tipo di documento. È disattivata per impostazione predefinita; senza di essa, una seconda configurazione di esportazione per lo stesso tipo di documento viene rifiutata. Usala con cautela: più configurazioni che esportano verso lo stesso ERP possono causare registrazioni doppie.
 * **Esporta formato PDF**: **Formato del file di esportazione** imposta il formato PDF utilizzato quando si esportano i documenti, ad esempio **Documento originale**.

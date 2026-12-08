@@ -8,20 +8,7 @@ The **Actions** column of the dashboard holds two things for each document: an i
 
 Which entries you see depends on your permissions, the document status, your organization's settings and the active modules. An entry that does not apply to a document is not shown. If an entry you expect is missing, check the conditions in the table below first, then ask your administrator.
 
-<!-- screenshots pending: scenes to capture on the new UI (synthetic data, document values hidden), file names row-actions-<entry>-20261208.png:
-1. row-actions-menu: dashboard row with the orange duplicate icon and the fully opened Actions menu (administrator, status Ready for validation, workflows on, assistant on, preview file present)
-2. row-actions-duplicates: duplicate panel below the table
-3. row-actions-assign-to: Assign to dialog (sub-organization, User or Group, user)
-4. row-actions-document-flow: Document flow page opened from the dashboard
-5. row-actions-restart-with-pages: Restart with pages dialog, both modes (All pages and from 1 to N)
-6. row-actions-restart-workflows: confirmation dialog and result message
-7. row-actions-delete: delete confirmation
-8. row-actions-document-logs: Document Logs popup
-9. row-actions-workflow-logs: Workflow Logs side panel (existing image workflow-logs-panel-20261207.png)
-10. row-actions-rule-execution-logs: Rule Execution Logs dialog (existing image rule-execution-logs-dashboard-dialog-20261207.png)
-11. row-actions-analyze: Analyze panel next to the table
-12. row-actions-download: Download entries incl. ZUGFeRD, Peppol, annotated and Download preview files for an e-invoice
-Repeat for the localized branches after the English page is merged. -->
+<!-- screenshots skipped: Download ZUGFeRD / Download Peppol / Download annotated (no matching document on the test organization); Workflow Logs and Rule Execution Logs reuse the existing images workflow-logs-panel-20261207.png and rule-execution-logs-dashboard-dialog-20261207.png -->
 
 ## All entries at a glance
 
@@ -44,11 +31,23 @@ Repeat for the localized branches after the English page is merged. -->
 
 Further entries appear only in special situations, see [Conditional entries](#conditional-entries).
 
+![The dashboard row of a document with possible duplicates: orange Show Duplicates icon and the fully opened Actions menu](../../../.gitbook/assets/row-actions-menu-20261208.png)
+
+*The dashboard row of a document with possible duplicates: orange Show Duplicates icon and the fully opened Actions menu*
+
+![The Actions menu of an e-invoice (XML) document, which additionally offers Download preview files](../../../.gitbook/assets/row-actions-menu-einvoice-20261208.png)
+
+*The Actions menu of an e-invoice (XML) document, which additionally offers Download preview files*
+
 ## Show Duplicates (orange icon)
 
 **Purpose:** find out whether a document was already imported or entered before.
 
-The orange duplicate icon appears next to the Actions menu of a document that has possible duplicates. Its tooltip reads **Show Duplicates**. Select it to open the duplicate panel below the table and compare the related documents. The icon only displays information and does not change any document.
+The orange duplicate icon appears next to the Actions menu of a document that has possible duplicates. Its tooltip reads **Show Duplicates**. Select it to open the **Duplicate Document Detection** panel below the table and compare the related documents. The icon only displays information and does not change any document.
+
+![The duplicate panel (Duplicate Document Detection) below the table](../../../.gitbook/assets/row-actions-duplicates-20261208.png)
+
+*The duplicate panel (Duplicate Document Detection) below the table*
 
 How DocBits finds duplicates is set per document type, see [Duplicate Detection](../../../administration-and-setup/settings/global-settings/document-types/more-settings/duplicate-document-handling.md). The icon is a different control from the red exclamation mark behind the menu, which signals that the document needs a restart.
 
@@ -62,15 +61,23 @@ How DocBits finds duplicates is set per document type, see [Duplicate Detection]
 
 **Purpose:** hand a document to the person or team that should process it.
 
-**Assign to** opens a dialog. Optionally select a sub-organization first, choose whether the document goes to a **User** or a **Group**, then select the user or group and confirm. The list refreshes afterwards.
+**Assign to** opens a dialog. Optionally select a sub-organization first. In the field **Select User or Group** choose **User** or **Group**; a further field then lets you pick the member or group. Confirm with **Save**. The list refreshes afterwards.
 
 You see the entry if you may update the document, the document is not finished, in a workflow, running or restarting, and your organization's **Assign to** setting allows you: **Only for Admin** (administrators only, the default) or **All Users**. See [Dashboard settings](../../../administration-and-setup/settings/global-settings/dashboard/README.md).
+
+![The Assign to dialog with Sub-Organizations, Select User or Group and the member field](../../../.gitbook/assets/row-actions-assign-to-20261208.png)
+
+*The Assign to dialog with Sub-Organizations, Select User or Group and the member field*
 
 ## Document flow
 
 **Purpose:** understand which processing steps a document went through and where it is stuck.
 
 **Document flow** is available for every document and opens the processing history on its own page as numbered cards with module, status, duration and logs per step. See [Document Flow](document-flow.md) for how to read the cards.
+
+![The Document flow page opened from the dashboard](../../../.gitbook/assets/row-actions-document-flow-20261208.png)
+
+*The Document flow page opened from the dashboard*
 
 ## Download
 
@@ -102,7 +109,15 @@ Restart discards the extracted data and your corrections. Check the processing m
 
 **Purpose:** process only the first pages of a very long document, or all pages of a document that was cut off.
 
-**Restart with pages** does the same as **Restart**, but first asks how many pages to process. In the dialog choose **All pages** or a range **from 1 to** a number (the start is always page 1; the default is 5), then select **Restart**. The document is processed again from the original file, with only the pages up to that number. The limit is stored with the document, so later plain restarts keep it until you choose **All pages**. Invalid values are rejected.
+**Restart with pages** does the same as **Restart**, but first asks how many pages to process. The dialog reads "Choose how many pages to process. The document is reprocessed from the original file." Under **Pages** choose **All pages** or **Range from 1 to** a number (the start is always page 1; the range is preselected with 5), then select **Restart**. The document is processed again from the original file, with only the pages up to that number. The limit is stored with the document, so later plain restarts keep it until you choose **All pages**. Invalid values are rejected.
+
+![The Restart with pages dialog with the range 1 to 5](../../../.gitbook/assets/row-actions-restart-with-pages-20261208.png)
+
+*The Restart with pages dialog with the range 1 to 5*
+
+![The Restart with pages dialog with All pages selected](../../../.gitbook/assets/row-actions-restart-with-pages-all-20261208.png)
+
+*The Restart with pages dialog with All pages selected*
 
 The same visibility rules as **Restart** apply, and the entry is not available while a document waits for quality confirmation. The same warning about discarded data applies.
 
@@ -110,9 +125,13 @@ The same visibility rules as **Restart** apply, and the entry is not available w
 
 **Purpose:** run the workflows of a document again without extracting it again.
 
-**Restart workflows** keeps the captured data as it is. The workflows that belong to the document's current status run again. A confirmation dialog shows how many documents are affected; afterwards a message reports how many workflows started, were skipped or failed. A document counts as failed if no workflow could run, for example while a cooldown or an execution limit applies.
+**Restart workflows** keeps the captured data as it is. The workflows that belong to the document's current status run again. A confirmation dialog asks "Restart the workflows for N document(s)?" and lists the matching workflows as checkboxes under **All matching workflows**; clear the ones you do not want to run. The button reads **Restart N workflow(s)**. Afterwards a message reports how many workflows started, were skipped or failed. A document counts as failed if no workflow could run, for example while a cooldown or an execution limit applies.
 
 It is shown to administrators if Workflows are enabled, and only for documents that are waiting for review or approval, were rejected, or are in an error status. Exported documents are excluded on purpose to avoid exporting twice. Results appear in [Workflow Logs](../../../administration-and-setup/workflow/workflow-logs.md).
+
+![The Restart workflows confirmation dialog with the list of matching workflows (names replaced)](../../../.gitbook/assets/row-actions-restart-workflows-20261208.png)
+
+*The Restart workflows confirmation dialog with the list of matching workflows (names replaced)*
 
 ## Document Logs
 
@@ -120,11 +139,19 @@ It is shown to administrators if Workflows are enabled, and only for documents t
 
 **Document Logs** opens a popup with the recorded entries (**Modified By/On**, **Description**, **Previous Status**, **Current Status**). See [Document Logs](README.md#document-logs) in the dashboard guide for the details of the popup. The entry is always shown.
 
+![The Document Logs popup (values of lookup replacements hidden)](../../../.gitbook/assets/row-actions-document-logs-20261208.png)
+
+*The Document Logs popup (values of lookup replacements hidden)*
+
 ## Workflow Logs
 
 **Purpose:** check which workflows ran for the document and with which result.
 
 **Workflow Logs** opens a side panel next to the table with the workflow runs of the document; it can be opened as a full page. It is shown to administrators when Workflows are enabled. See [Workflow Logs](../../../administration-and-setup/workflow/workflow-logs.md).
+
+![The Workflow Logs side panel](../../../.gitbook/assets/workflow-logs-panel-20261207.png)
+
+*The Workflow Logs side panel next to the table*
 
 ## Rule Execution Logs
 
@@ -132,19 +159,31 @@ It is shown to administrators if Workflows are enabled, and only for documents t
 
 **Rule Execution Logs** opens the rule log for the document in a full-screen dialog; the document and its document type are already filled in. The view is read-only. It is shown to administrators when the document type uses Manage Layouts, Transformation Rules or Custom Validation Rules. See [Rule Execution Logs](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md).
 
+![The Rule Execution Logs dialog](../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207.png)
+
+*The Rule Execution Logs dialog opened from the dashboard*
+
 ## Analyze
 
 **Purpose:** get an explanation of how the document was processed, including timings.
 
-**Analyze** opens the assistant's analysis of the document in a panel next to the table; on narrow windows the panel overlays the table. Selecting **Analyze** again for the same document starts the analysis anew. The entry is available when an administrator has switched on the **Validation assistant** under **Settings → Organization & Access → Company Information → Assistants**; see [Company Information](../../../administration-and-setup/settings/global-settings/company-information/README.md). The same analysis opens from the status popup. If no processing times were recorded for the document, the panel says so.
+**Analyze** opens the assistant's analysis of the document in a panel next to the table; on narrow windows the panel overlays the table. The panel is titled **Processing analysis** with the document name, shows the phases with their durations (slow phases are marked **Slower than usual**), a short explanation, suggested questions and an input field to ask about the processing. **Analyze again** repeats the analysis. The entry is available when an administrator has switched on the **Validation assistant** under **Settings → Organization & Access → Company Information → Assistants**; see [Company Information](../../../administration-and-setup/settings/global-settings/company-information/README.md). The same analysis opens from the status popup. If no processing times were recorded for the document, the panel says so.
+
+![The Processing analysis panel next to the table](../../../.gitbook/assets/row-actions-analyze-20261208.png)
+
+*The Processing analysis panel next to the table*
 
 ## Delete
 
 **Purpose:** remove documents you do not need, such as test uploads or duplicates.
 
-**Delete** removes the document from the dashboard after you confirm the warning **Document will be deleted**. You need the permission to delete the document. Documents that are already exported or finished, and documents that are being processed (running, in a workflow, restarting), cannot be deleted.
+**Delete** removes the document from the dashboard after you confirm the dialog **Warning: Document will be deleted** ("Are you sure you want to delete the selected document(s)?" with **Cancel** and **Delete**). You need the permission to delete the document. Documents that are already exported or finished, and documents that are being processed (running, in a workflow, restarting), cannot be deleted.
 
 Deletion marks the document as deleted (soft delete); see [Documents expiry](../../../administration-and-setup/settings/document-processing/documents-expiry.md) for how long deleted documents are kept. When you delete several documents at once and some cannot be deleted, a message gives the reasons.
+
+![The delete confirmation dialog](../../../.gitbook/assets/row-actions-delete-20261208.png)
+
+*The delete confirmation dialog*
 
 ## Conditional entries
 

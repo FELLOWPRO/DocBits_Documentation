@@ -8,7 +8,7 @@ Informazioni sulla società, piano di abbonamento e registri di controllo in Doc
 
 Il video mostra le informazioni e le preferenze della società, il piano di abbonamento, l'attività di accesso e i registri di controllo.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-it.png" alt="Pagina Informazioni sulla società con identità dell’azienda, indirizzo, informazioni legali e campi di contatto"><figcaption><p>Impostazioni → Organizzazione e accesso → Informazioni sulla società.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-it.png" alt="Pagina Informazioni sulla società con le sezioni Informazioni sulla società, Preferenze aziendali, Domini di posta elettronica, Canale di rilascio, Autenticazione a due fattori e Assistenti"><figcaption><p>Impostazioni → Organizzazione e accesso → Informazioni sulla società. Al caricamento della pagina è aperta solo la prima sezione.</p></figcaption></figure>
 
 **Informazioni sulla società** contiene i dati anagrafici della tua organizzazione e alcuni interruttori validi per tutta l'organizzazione: come DocBits ti viene fornito, se è richiesto un secondo fattore di accesso e se gli assistenti sono disponibili. Apri la pagina in **Impostazioni → Organizzazione e accesso → Informazioni sulla società**. Seleziona il titolo di una sezione per espanderla o comprimerla; al caricamento della pagina è aperta solo la prima sezione, e un'icona con il collegamento alla documentazione nell'intestazione di ogni sezione rimanda a questa pagina. Le prime due sezioni sono disponibili a tutti gli utenti che possono aprire la pagina; Domini di posta elettronica, Canale di rilascio, Autenticazione a due fattori e Assistenti sono visibili solo agli amministratori dell'organizzazione. Le sezioni con un modulo (Informazioni sulla società, Preferenze aziendali, Canale di rilascio, Autenticazione a due fattori) hanno un proprio pulsante **Salva**; Domini di posta elettronica e Assistenti salvano ogni azione immediatamente.
 
@@ -67,7 +67,7 @@ Prima di aggiungere un dominio, verifica quale organizzazione deve ricevere i nu
 
 La sezione **Canale di rilascio** (solo per gli amministratori dell'organizzazione) controlla come questa organizzazione riceve gli aggiornamenti di DocBits. In alto mostra la versione attualmente in uso dalla tua organizzazione («This organisation currently runs API v…») insieme al badge del canale.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Sezione Canale di rilascio espansa con le opzioni Vesta e Nova"><figcaption><p>La sezione Canale di rilascio. Vesta fornisce solo hotfix, Nova fornisce nuove funzionalità a ogni rilascio.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-it.png" alt="Sezione Canale di rilascio espansa con il banner della versione e le opzioni Vesta e Nova"><figcaption><p>La sezione Canale di rilascio con il banner della versione. Vesta fornisce solo hotfix, Nova fornisce nuove funzionalità a ogni rilascio.</p></figcaption></figure>
 
 | Canale | Cosa ricevi | Scegli questo canale quando |
 |---|---|---|
@@ -98,7 +98,7 @@ La sezione **Assistenti** (solo per gli amministratori dell'organizzazione) cont
 
 Vedi [Settings Assistant](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Sezione Assistenti espansa con gli interruttori degli assistenti"><figcaption><p>La sezione Assistenti con i suoi interruttori.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-it.png" alt="Sezione Assistenti espansa con gli interruttori Assistente impostazioni, Assistente di convalida e Voce narrante dei video esplicativi"><figcaption><p>La sezione Assistenti con i suoi tre interruttori.</p></figcaption></figure>
 
 ## Impostazioni correlate
 

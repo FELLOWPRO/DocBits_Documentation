@@ -8,15 +8,17 @@ App-Color è una scheda della pagina **Appearance**. Appearance controlla anche 
 
 ## Dove si trova
 
-Apri **Impostazioni → Organizzazione e accesso → Appearance** (solo per gli amministratori dell'organizzazione) e individua la scheda **App-Color** (*Personalizza i colori e il marchio dell'app per diversi ambienti*). La scheda si trova sotto **Templates** e sopra **General**.
+Apri **Impostazioni → Organizzazione e accesso → Aspetto** (solo per gli amministratori dell'organizzazione) e individua la scheda **Colore dell'app** (*Personalizza i colori e il marchio dell'app per diversi ambienti*). La scheda si trova sotto **Modelli** e sopra **Generale**.
 
 ## Impostare l'App-Color
 
-1. Fai clic sull'icona del contagocce a destra del campo **Color**. Si apre il selettore dei colori. In alternativa, digita un valore esadecimale nel campo: tre o sei cifre, con o senza il `#` iniziale (ad esempio `#2388AE` o `2388ae`); maiuscole e minuscole sono entrambe accettate.
-2. Scegli il colore. Il campo **Color** mostra il valore esadecimale del colore selezionato. Mentre digiti o scegli, DocBits applica il colore dal vivo all'applicazione nella tua sessione del browser, così puoi valutarlo subito. Gli altri utenti non vedono ancora nulla. Se lasci la pagina senza salvare, viene ripristinato il colore precedente.
-3. Fai clic sul pulsante **Salva** nella barra di intestazione della pagina Appearance. Non esiste un salvataggio separato per l'App-Color: lo stesso pulsante salva anche le eventuali modifiche al tema. Dopo il salvataggio, l'interfaccia utilizza il nuovo colore.
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207-it.png" alt="Scheda Colore dell'app nella pagina Aspetto, con l'icona del contagocce accanto al campo Colore"><figcaption><p>La scheda Colore dell'app con il campo Colore e l'icona del contagocce, che apre il selettore dei colori.</p></figcaption></figure>
 
-Per tornare al colore predefinito **#2388AE**, fai clic su **Reset** nella scheda App-Color. Questo inserisce solo il valore predefinito nel campo (il pulsante è disabilitato se il valore predefinito è già impostato); la modifica ha effetto dopo aver fatto clic su **Salva**. Il pulsante **Reset theme** nell'intestazione della pagina non modifica l'App-Color; vedi [Appearance](../../appearance.md#save-and-reset).
+1. Fai clic sull'icona del contagocce a destra del campo **Colore**. Si apre il selettore dei colori. In alternativa, digita un valore esadecimale nel campo: tre o sei cifre, con o senza il `#` iniziale (ad esempio `#2388AE` o `2388ae`); maiuscole e minuscole sono entrambe accettate.
+2. Scegli il colore. Il campo **Colore** mostra il valore esadecimale del colore selezionato. Mentre digiti o scegli, DocBits applica il colore dal vivo all'applicazione nella tua sessione del browser, così puoi valutarlo subito. Gli altri utenti non vedono ancora nulla. Se lasci la pagina senza salvare, viene ripristinato il colore precedente.
+3. Fai clic sul pulsante **Salva** nella barra di intestazione della pagina Aspetto. Non esiste un salvataggio separato per l'App-Color: lo stesso pulsante salva anche le eventuali modifiche al tema. Dopo il salvataggio, l'interfaccia utilizza il nuovo colore.
+
+Per tornare al colore predefinito **#2388AE**, fai clic su **Reimposta** nella scheda Colore dell'app. Questo inserisce solo il valore predefinito nel campo (il pulsante è disabilitato se il valore predefinito è già impostato); la modifica ha effetto dopo aver fatto clic su **Salva**. Il pulsante **Reset theme** nell'intestazione della pagina non modifica l'App-Color; vedi [Appearance](../../appearance.md#save-and-reset).
 
 Se nella pagina Appearance viene mostrato l'avviso «Organisation themes are not available for this organisation», è bloccata solo la parte relativa al tema. L'App-Color può comunque essere modificato e salvato.
 

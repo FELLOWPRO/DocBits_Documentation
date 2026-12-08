@@ -20,7 +20,7 @@ Questa impostazione si trova in **Impostazioni → Organizzazione e accesso → 
 2. Apri la sezione **Autenticazione a due fattori**.
 3. Attiva **Richiedere l'autenticazione a due fattori per tutti i membri** e fai clic su **Salva**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-it.png" alt="Requisito di autenticazione a due fattori per l’organizzazione."><figcaption><p>Requisito di autenticazione a due fattori per l’organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-it.png" alt="Sezione Autenticazione a due fattori espansa con l'interruttore del requisito e il pannello Adozione del MFA"><figcaption><p>La sezione Autenticazione a due fattori: l'interruttore del requisito e il pannello Adozione del MFA.</p></figcaption></figure>
 
 Una volta salvato, il requisito si applica a ogni accesso con password. Da quel momento in poi:
 

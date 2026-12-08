@@ -45,13 +45,15 @@ Questa sezione è aperta per impostazione predefinita. Elenca un insieme fisso d
 | Azione | Mostrata quando | Cosa fa |
 |---|---|---|
 | **Sottoscrivi** | Lo stato è **Nessuno** o **Scaduto** | Apre la finestra **Scegli il tuo piano**. |
-| **Gestisci** | Lo stato è **Attivo** | Apre la stessa finestra per cambiare il piano di questa app. |
+| **Maneggio** | Lo stato è **Attivo** | Apre la stessa finestra per cambiare il piano di questa app. |
 | **Riprendi abbonamento** | Lo stato è **In fase di annullamento** | Riattiva subito l'abbonamento, che quindi prosegue invece di terminare. |
 | **Cambia inizio contratto** | L'app ha un abbonamento, e solo per gli amministratori globali di DocBits | Modifica la data a partire dalla quale i token rimanenti vengono conteggiati per anno contrattuale. |
 
 La finestra **Scegli il tuo piano** mostra una scheda per ogni piano disponibile con il suo nome e la durata in giorni. Un badge contrassegna il piano attualmente **Attivo** e il piano **Consigliato**. Usa **Annulla** per uscire senza modifiche.
 
 > **Avviso:** **Conferma** in questa finestra crea o modifica un abbonamento reale per la tua organizzazione. Non usarlo per esplorare la pagina.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-it.png" alt="Abbonamenti alle funzionalità con il menu Azioni di un'app aperto"><figcaption><p>Il menu Azioni di un'app. Non usare Conferma nella finestra del piano solo per esplorare.</p></figcaption></figure>
 
 Un abbonamento in fase di annullamento resta attivo fino alla data di fine. Controlla la data di fine prima di annullare un'app da cui dipendono i tuoi processi.
 
@@ -84,6 +86,8 @@ Se nessun abbonamento ha un quantitativo di token, la scheda mostra **Nessun abb
 
 La sezione **Utilizzo dell'abbonamento** (sottotitolo: Monitora l'utilizzo di token e flussi di lavoro) parte compressa. Aprila per vedere quanto ha consumato la tua organizzazione in un periodo.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-20261207-it.png" alt="Sezione Utilizzo dell'abbonamento aperta con la tabella dell'utilizzo per tipo, periodo e token"><figcaption><p>La sezione Utilizzo dell'abbonamento aperta.</p></figcaption></figure>
+
 | Colonna | Descrizione |
 |--------|-------------|
 | **Tipo** | La categoria di utilizzo. **Documento** è sempre elencato. **Flusso di lavoro**, **Flusso di lavoro avanzato** e **DocNet** sono elencati solo quando la rispettiva funzione è attivata per la tua organizzazione. |
@@ -91,4 +95,6 @@ La sezione **Utilizzo dell'abbonamento** (sottotitolo: Monitora l'utilizzo di to
 | **Token utilizzati** | Token consumati nel periodo. |
 | **Token rimanenti** | Il credito residuo del tuo abbonamento attivo. Questo valore non dipende dal periodo selezionato e può essere negativo quando sono stati utilizzati più token di quelli inclusi. |
 
-Per impostazione predefinita la tabella copre il mese solare corrente. Usa **Seleziona** per aprire un calendario e scegliere un altro intervallo, quindi conferma con **OK** (oppure esci con **Chiudi**). Selezionando un solo giorno viene riportato solo quel giorno. Per ordinare, fai clic sulla piccola freccia verso l'alto o verso il basso accanto all'etichetta di **Tipo**, **Da**, **A** o **Token rimanenti**; fare clic sull'etichetta stessa non ordina.
+Per impostazione predefinita la tabella copre il mese solare corrente. Usa **Selezionare** per aprire un calendario e scegliere un altro intervallo, quindi conferma con **OK** (oppure esci con **Chiudere**). Selezionando un solo giorno viene riportato solo quel giorno. Per ordinare, fai clic sulla piccola freccia verso l'alto o verso il basso accanto all'etichetta di **Tipo**, **Da**, **A** o **Token rimanenti**; fare clic sull'etichetta stessa non ordina.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-it.png" alt="Tabella Utilizzo dell'abbonamento con il calendario Seleziona aperto"><figcaption><p>Il calendario Seleziona per scegliere un altro periodo.</p></figcaption></figure>

@@ -28,6 +28,8 @@ Os dois podem ser combinados. Não crie uma suborganização apenas para restrin
 | **Descrição** | Uma breve descrição da finalidade da suborganização; mostrada como «-» se estiver vazia. |
 | **Ações** | Menu da linha com **Gerenciar usuários**, **Editar** e **Excluir**. |
 
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-pt.png" alt="Lista de suborganizações com o menu Ações da linha aberto, com Gerenciar usuários, Editar e Excluir"><figcaption><p>O menu <strong>Ações</strong> da linha com <strong>Gerenciar usuários</strong>, <strong>Editar</strong> e <strong>Excluir</strong>. Alguns nomes e descrições são marcadores de posição.</p></figcaption></figure>
+
 Use a barra **Pesquisar Suborganização** para encontrar suborganizações pelo nome; a lista filtra enquanto digita. As colunas podem ser ordenadas e reordenadas arrastando; o DocBits memoriza a sua ordenação.
 
 ## Criar uma suborganização
@@ -47,6 +49,8 @@ Criar uma suborganização apenas adiciona o nome e a descrição; não copia co
 
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-pt.png" alt="Caixa de diálogo para criar uma suborganização com os campos Nome e Descrição"><figcaption><p>A caixa de diálogo para criar uma suborganização.</p></figcaption></figure>
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-pt.png" alt="Caixa de diálogo Criar nova suborganização com um hífen no nome e a mensagem de validação O campo pode conter apenas caracteres"><figcaption><p>Um nome com um caractere não permitido, aqui um hífen, é recusado com uma mensagem abaixo do campo.</p></figcaption></figure>
+
 ## Gerenciar os usuários de uma suborganização
 
 Escolha **Gerenciar usuários** no menu **Ações** da linha para ver os usuários da suborganização. A caixa de diálogo tem um campo de pesquisa para o nome do usuário e um botão **Adicionar usuário**.
@@ -55,7 +59,7 @@ Escolha **Gerenciar usuários** no menu **Ações** da linha para ver os usuári
 
 Para adicionar um usuário, selecione-o na caixa de diálogo **Adicionar usuário**. A opção **Remover de outras suborganizações** decide se o usuário é retirado das suas outras suborganizações ao mesmo tempo; deixe-a desligada se o usuário deve trabalhar em várias unidades.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Caixa de diálogo para adicionar um usuário a uma suborganização com a opção de remover o usuário de outras suborganizações"><figcaption><p>Adicionar um usuário a uma suborganização.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-pt.png" alt="Caixa de diálogo Adicionar usuário sobre a lista de usuários de uma suborganização, com o campo Selecionar usuário e a opção Remover de outras suborganizações"><figcaption><p>Adicionar um usuário a uma suborganização. Os nomes na lista por trás da caixa de diálogo são marcadores de posição.</p></figcaption></figure>
 
 Para retirar um usuário da suborganização, abra o menu da linha do usuário na caixa de diálogo e escolha **Excluir**. Isto remove apenas a atribuição; a conta do usuário permanece. As próprias contas de usuário (nome, direitos, estado ativo) são editadas na página [Usuários](../users/README.md).
 

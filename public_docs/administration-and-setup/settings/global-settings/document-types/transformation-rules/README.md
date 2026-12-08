@@ -58,13 +58,15 @@ Le regole di trasformazione vengono attivate **per tipo di documento** da un **a
 2. Fare clic sull'icona **settings** (ingranaggio) sulla scheda del tipo di documento.
 3. Aprire **Transformation Rules** e attivare l'interruttore (è disattivato finché non lo si attiva). Fare clic su **Manage transformation rules** per aprire l'elenco.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>L'interruttore Transformation Rules nelle impostazioni aggiuntive di un tipo di documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-it.png" alt="Gli interruttori delle regole nelle impostazioni aggiuntive di un tipo di documento, comprese le Regole di trasformazione"><figcaption><p>L'interruttore Regole di trasformazione nelle impostazioni aggiuntive del tipo di documento</p></figcaption></figure>
 
-La scheda del tipo di documento mostra ora un collegamento **Transformation Rules** e un collegamento **Logs** per i log di esecuzione.
+La scheda del tipo di documento mostra ora un collegamento **Transformation Rules** e un collegamento **Registri** per i log di esecuzione.
 
 ## L'elenco delle regole
 
 L'elenco mostra tutte le regole del tipo di documento, ordinate per **priorità** e poi per nome. Questo **non** è l'ordine in cui le regole vengono eseguite: quando un documento viene elaborato, prima viene l'ambito (vedi [Quando vengono eseguite le regole](#quando-vengono-eseguite-le-regole)); la priorità decide solo l'ordine all'interno di un ambito.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-it.png" alt="L'elenco delle regole di trasformazione con numeri di posizione, filtri per ambito, pulsanti Esportazione e Importazione e il menu di riga aperto di una regola"><figcaption><p>L'elenco: filtri per ambito e stato, Esportazione e Importazione nella barra e il menu di riga con Modifica, Duplicato, Esportazione e Cancellare</p></figcaption></figure>
 
 ### Cosa mostra la scheda di una regola
 
@@ -89,6 +91,8 @@ Usa l'ordine con criterio quando due regole scrivono la stessa destinazione (ved
 
 **Export** apre un selettore in cui scegli le regole da esportare; DocBits le scarica come un unico file JSON (`transformation_rules_<document type>_<date>.json`). **Import** accetta un file di questo tipo tramite trascinamento o selezione del file. Se esiste già una regola con la stessa chiave, scegli come gestire il conflitto:
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-it.png" alt="Il selettore di esportazione dell'elenco delle regole di trasformazione per scegliere le regole da esportare"><figcaption><p>Il selettore di esportazione: scegli le regole da inserire nel file</p></figcaption></figure>
+
 * **Skip**: mantieni la regola esistente e ignora quella importata.
 * **Rename**: importa la regola con una nuova chiave accanto a quella esistente.
 
@@ -98,7 +102,7 @@ Al termine dell'importazione, un elenco dei risultati mostra per ogni regola se 
 
 Fare clic su **New rule**. Il builder presenta tre passi a sinistra e una **Live preview** a destra. In alto riassume la regola in una frase mentre la si costruisce.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Le schede degli ambiti del builder delle regole (campo di intestazione, righe di tabella, colonna di tabella e routing; la scheda Field group non compare in questo screenshot meno recente)."><figcaption><p>Le schede degli ambiti del builder delle regole. Nella versione attuale una quinta scheda, <strong>Field group</strong>, segue dopo <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-it.png" alt="Le schede degli ambiti del builder: Campo di intestazione, Righe della tabella, Colonna della tabella, Gruppo di campo e Instradamento"><figcaption><p>I cinque ambiti tra cui scegliere nel passo 1</p></figcaption></figure>
 
 ### Passo 1 — Cosa e dove
 
@@ -113,6 +117,8 @@ Fare clic su **New rule**. Il builder presenta tre passi a sinistra e una **Live
 | **Routing**      | un attributo del documento — oggi la sotto-organizzazione | _sotto-organizzazione_                                  | una volta per documento |
 
 Con **Field group** scegli anche il gruppo in **Field group**; il selettore è vuoto quando nessun layout del tipo di documento ha un gruppo ripetibile. Poi inserire il **Rule Name** (il **Rule key** viene generato da esso), scegliere il **Target field** / **Table name** / **Target column** e, facoltativamente, una **Description**. **Log execution** scrive una voce di log per ogni applicazione — utile mentre si mette a punto una regola.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-it.png" alt="Passo 1 di una regola di trasformazione con l'ambito Gruppo di campo selezionato e il selettore del gruppo di campi"><figcaption><p>Passo 1 con l'ambito Gruppo di campo: il selettore del gruppo si affianca al campo di destinazione</p></figcaption></figure>
 
 ### Passo 2 — Quando viene eseguita
 
@@ -138,7 +144,7 @@ Due opzioni controllano con quale frequenza la regola si applica:
 
 Negli esempi seguenti `·` indica uno spazio, in modo che gli spazi iniziali, finali e ripetuti restino visibili. In DocBits inserire uno spazio reale, non il simbolo `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Tutti i passi, raggruppati per scopo</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-it.png" alt="Il menu dei passaggi del builder con tutti i passi raggruppati per scopo"><figcaption><p>Tutti i passi, raggruppati per scopo</p></figcaption></figure>
 
 | Passo               | Impostazioni                                                                                  | Esempio input → output                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
@@ -290,7 +296,7 @@ Le regole di tabella di dati e le regole di colonna cambiano ciò che vede il ma
 
 ## Log
 
-Con **Log execution** attivo, ogni applicazione della regola viene scritta in **Document Types → (document type) → Logs**, con l'esito (applicata, nessuna modifica, saltata), il documento e — per le regole saltate — la traccia della condizione che ne spiega il motivo. Vedere [Log di esecuzione delle regole](../rule-execution-logs.md) e [Leggere la traccia della condizione](../rule-conditions-applies-when.md#leggere-la-traccia-della-condizione-nei-log).
+Con **Log execution** attivo, ogni applicazione della regola viene scritta in **Document Types → (tipo di documento) → Registri**, con l'esito (applicata, nessuna modifica, saltata), il documento e — per le regole saltate — la traccia della condizione che ne spiega il motivo. Vedere [Log di esecuzione delle regole](../rule-execution-logs.md) e [Leggere la traccia della condizione](../rule-conditions-applies-when.md#leggere-la-traccia-della-condizione-nei-log).
 
 ## Buone pratiche
 

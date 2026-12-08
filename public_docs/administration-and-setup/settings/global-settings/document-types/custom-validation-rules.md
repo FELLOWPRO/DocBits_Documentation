@@ -39,7 +39,7 @@ Le regole di convalida personalizzate si attivano **per tipo di documento**. Non
 3. Apri la sezione **Regole di convalida personalizzate** e attiva l'interruttore.
 4. Clicca su **Gestisci le regole di convalida** per aprire l'elenco delle regole.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="Gli interruttori delle regole nelle impostazioni aggiuntive di un tipo di documento"><figcaption><p>Gli interruttori per Manage Layouts, Custom Validation Rules e Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-it.png" alt="Gli interruttori delle regole nelle impostazioni aggiuntive di un tipo di documento: Manage Layouts, Custom Validation Rules e Transformation Rules"><figcaption><p>Gli interruttori per Manage Layouts, Custom Validation Rules e Transformation Rules</p></figcaption></figure>
 
 Da questo momento la scheda del tipo di documento mostra anche un link **Validation Rules**.
 
@@ -53,7 +53,7 @@ Da questo momento la scheda del tipo di documento mostra anche un link **Validat
 
 **Document Types → (tipo di documento) → Validation Rules** elenca tutte le regole del tipo di documento.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-it.png" alt="Gestione delle regole di convalida con i nomi configurati nascosti. Le date relative restano in tedesco nel prodotto."><figcaption><p>Gestione delle regole di convalida con i nomi configurati nascosti. Le date relative restano in tedesco nel prodotto.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-it.png" alt="L'elenco delle regole di convalida personalizzate con il filtro per livello Gruppo di campo, i pulsanti Importazione ed Esportazione e il menu di riga aperto di una regola"><figcaption><p>L'elenco delle regole: filtro per livello e stato, Importazione ed Esportazione nella barra e il menu di riga con Modifica, Duplicato, Esportazione e Cancellare</p></figcaption></figure>
 
 Ogni scheda mostra il nome e la descrizione della regola e i badge del suo **livello** (Header / Line / Table / Field group), della **gravità** (Error / Warning), del **campo** a cui è associato l'errore e della sua **origine**. Usa l'interruttore a destra per attivare o disattivare una regola e il menu **⋮** per modificarla, duplicarla, esportarla o eliminarla. Filtra l'elenco per livello (**All / Header / Line / Table / Field group**) e per stato (**All / Active / Inactive**), oppure cercalo. Ogni scheda mostra anche chi ha modificato per ultimo la regola e quando. L'interruttore viene salvato immediatamente.
 
@@ -88,7 +88,7 @@ Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save
 
 ### Passaggio 1 — Name & scope
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Passaggio 1 del builder delle regole di convalida per una regola su un campo di testata"><figcaption><p>Passaggio 1 per una regola su un campo di testata</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-it.png" alt="Passaggio 1 del builder delle regole di convalida con i quattro livelli Campo di intestazione, Riga della tabella, Intera tabella e Gruppo di campo"><figcaption><p>Passaggio 1 per una regola su un campo di testata. I quattro pulsanti di livello decidono cosa vede la regola e dove cade l'errore.</p></figcaption></figure>
 
 | Impostazione | Cosa fa |
 | --- | --- |
@@ -112,7 +112,9 @@ Clicca su **New rule**. Il builder ha tre passaggi. **Regola di prova** e **Save
 
 Le regole **Intera tabella** offrono solo il controllo **Formula**; gli altri controlli non sono disponibili a questo livello. Per una regola **Field group**, il passaggio 1 mostra un selettore **Field group** (la regola compare nell'elenco con il badge *Field group · nome*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Passaggio 1 per una regola su riga di tabella"><figcaption><p>Una regola su riga di tabella: la tabella e la colonna che mostra l'errore</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-it.png" alt="Passaggio 1 di una regola su Gruppo di campo con il selettore del gruppo di campi accanto al nome e alla chiave della regola"><figcaption><p>Passaggio 1 di una regola su Gruppo di campo: il selettore del gruppo di campi sostituisce il campo di destinazione. Il selettore è vuoto se nessun layout ha un gruppo ripetibile.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-it.png" alt="Passaggio 1 per una regola su riga di tabella con il nome della tabella e la colonna che mostra l'errore"><figcaption><p>Una regola su riga di tabella: la tabella e la colonna che mostra l'errore</p></figcaption></figure>
 
 ### Passaggio 2 — Applies when
 
@@ -130,7 +132,7 @@ Le condizioni sono spiegate in dettaglio, con ogni campo, operatore e regola di 
 
 Scegli un controllo. Le impostazioni sotto le schede cambiano in base al controllo scelto.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step3-checks.png" alt="Passaggio 3 con il controllo Required selezionato"><figcaption><p>I sette controlli. Required non richiede ulteriori impostazioni</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-it.png" alt="Passaggio 3 del builder con i sette controlli Richiesto, Formula, Modello, Allineare, Confronta i campi, valori consentiti ed Elenco dei valori"><figcaption><p>I sette controlli. Required non richiede ulteriori impostazioni.</p></figcaption></figure>
 
 #### Obbligatorio — il campo deve avere un valore
 
@@ -146,7 +148,7 @@ Usalo insieme a **Si applica quando** per rendere un campo obbligatorio **in mod
 
 Un confronto aritmetico. L'espressione contiene esattamente **un** confronto (`==`, `!=`, `>`, `>=`, `<`, `<=`); entrambi i lati possono usare `+ - * /`, numeri, parentesi e riferimenti ai campi.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-formula.png" alt="Un controllo Formula"><figcaption><p>Una formula su tabella intera con tolleranza e segnaposto nel messaggio</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-it.png" alt="Una regola su intera tabella con il controllo Formula, una tolleranza e segnaposto nel messaggio di errore"><figcaption><p>Una formula su tabella intera con tolleranza e segnaposto nel messaggio. Le regole su intera tabella offrono solo il controllo Formula.</p></figcaption></figure>
 
 * Clicca sui chip sotto l'espressione per inserire funzioni e prefissi dei campi: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Mentre digiti il nome di un campo si apre un elenco dei campi corrispondenti.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` operano su tutte le righe e sono disponibili solo al livello **Intera tabella**. `count()` conta le righe in cui la colonna è compilata.
@@ -185,7 +187,7 @@ Il valore deve essere un numero compreso tra **Minimo** e **Massimo** (entrambi 
 
 I limiti stessi si inseriscono come numeri semplici: un segno facoltativo e cifre, con la virgola accettata come separatore decimale (`0,5`). I separatori delle migliaia, gli esponenti e le parole vengono rifiutati al salvataggio, con un avviso che il limite non è un numero. Inserisci almeno un limite, perché un intervallo senza minimo e massimo non viene salvato, e mantieni il minimo uguale o inferiore al massimo.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-range.png" alt="Un controllo Range"><figcaption><p>Range con solo un minimo: le quantità devono essere almeno 0,01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-it.png" alt="Una regola su riga di tabella con il controllo Range e un minimo di 0,01"><figcaption><p>Range con solo un minimo: le quantità devono essere almeno 0,01</p></figcaption></figure>
 
 #### Compare fields — ad es. data di scadenza ≥ data della fattura
 
@@ -236,9 +238,9 @@ Il risultato è uno di tre esiti:
 | **Regola approvata** | La condizione era soddisfatta e il controllo è stato superato. Le regole su riga di tabella mostrano il risultato per riga ("4 of 4 checked rows passed"). |
 | **Regola ignorata: ambito non corrispondente** | La condizione *Applies when* era falsa per questo documento, quindi non è stato controllato nulla e non è stato generato alcun errore. |
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-test-dialog.png" alt="Test rule: regola non superata"><figcaption><p>La fattura tedesca non ha la partita IVA del fornitore: la regola fallisce con il messaggio configurato</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-it.png" alt="Finestra Regola di prova con il risultato La regola non è riuscita e il messaggio di errore configurato"><figcaption><p>Il documento di prova non ha la data dell'ordine: la regola fallisce e mostra il messaggio configurato.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: regola saltata"><figcaption><p>La stessa regola con la soglia portata a 1000: la fattura (469,18) non rientra nell'ambito, quindi la regola viene saltata</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-it.png" alt="Finestra Regola di prova con il risultato Regola ignorata: ambito non corrispondente"><figcaption><p>La condizione Applies when non corrisponde al documento di prova: la regola viene saltata e non viene generato alcun errore.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: risultati per riga"><figcaption><p>Una regola su riga di tabella riporta ogni riga controllata</p></figcaption></figure>
 
@@ -267,7 +269,7 @@ Il pulsante **Riconoscere** è disponibile per i campi di testata.
 
 ## Log <a id="logs"></a>
 
-Attiva **Log execution** in una regola per registrarne le valutazioni. L'opzione è disattivata per impostazione predefinita. Ogni valutazione compare quindi in **Document Types → (tipo di documento) → Logs**, con l'esito (**passed**, **failed** o **skipped**), il documento e la traccia della condizione che ne spiega il motivo. La stessa pagina mostra anche i log delle regole di trasformazione e di selezione del layout.
+Attiva **Log execution** in una regola per registrarne le valutazioni. L'opzione è disattivata per impostazione predefinita. Ogni valutazione compare quindi in **Document Types → (tipo di documento) → Registri**, con l'esito (**passed**, **failed** o **skipped**), il documento e la traccia della condizione che ne spiega il motivo. La stessa pagina mostra anche i log delle regole di trasformazione e di selezione del layout.
 
 Cerca per chiave della regola, ID della regola o documento e restringi l'elenco per tipo di regola, esito, esecuzione o meno della regola e intervallo di date. Vedi [Log di esecuzione delle regole](rule-execution-logs.md) per i filtri, le colonne, il dettaglio delle voci e le note sulla crescita della tabella. Disattiva di nuovo **Log execution** quando hai finito di analizzare la regola.
 

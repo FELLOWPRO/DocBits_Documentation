@@ -2,7 +2,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/es.mp4" %}
 
-La página **E-Invoice Validation** controla cómo valida DocBits las facturas electrónicas entrantes, para que las facturas que incumplen el estándar no lleguen sin ser detectadas a su proceso contable. Se basa en el conjunto de reglas oficial **KoSIT XRechnung + ZUGFeRD** y en comprobaciones adicionales de DocBits, y permite ajustar la gravedad de cada regla para su organización. Ábrala en **Ajustes → Procesamiento de documentos → Documentos electrónicos → E-Invoice Validation** (antes llamada _Validation Rules_). El grupo **Documentos electrónicos** de la barra lateral contiene además **Acciones** y **Mapeo del código tributario**.
+La página **Validación de facturas electrónicas** controla cómo valida DocBits las facturas electrónicas entrantes, para que las facturas que incumplen el estándar no lleguen sin ser detectadas a su proceso contable. Se basa en el conjunto de reglas oficial **KoSIT XRechnung + ZUGFeRD** y en comprobaciones adicionales de DocBits, y permite ajustar la gravedad de cada regla para su organización. Ábrala en **Ajustes → Procesamiento de documentos → Documentos electrónicos → Validación de facturas electrónicas** (antes llamada _Validation Rules_). El grupo **Documentos electrónicos** de la barra lateral contiene además **Acciones** y **Mapeo del código tributario**.
 
 La página tiene dos pestañas: **Normas y políticas** (todos los ajustes) y **Registro de cambios** (quién cambió qué). Solo los administradores de la organización pueden cambiar estos ajustes.
 
@@ -10,9 +10,9 @@ La página tiene dos pestañas: **Normas y políticas** (todos los ajustes) y **
 
 ## Qué hay en esta página
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-es-20261104.png" alt="Validación y bloqueo por tipo de documento"><figcaption><p>Validación y bloqueo por tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-es.png" alt="La página Validación de facturas electrónicas, pestaña Normas y políticas, con la tabla Validación para cada tipo de documento y los interruptores Activado y Bloqueo"><figcaption><p>Validación y bloqueo por tipo de documento.</p></figcaption></figure>
 
-La pestaña **Normas y políticas** contiene, de arriba abajo: la tabla **Validation for each document type**, la tarjeta **Configuración de validación**, las tarjetas **Accepted XRechnung versions** y **Accepted ZUGFeRD / Factur-X profiles**, la explicación **What do these severities mean?** y la tabla de reglas con todas las reglas.
+La pestaña **Normas y políticas** contiene, de arriba abajo: la tabla **Validación para cada tipo de documento**, la tarjeta **Configuración de validación**, las tarjetas **Versiones aceptadas de XRechnung** y **Perfiles ZUGFeRD / Factur-X aceptados**, la explicación **¿Qué significan estos niveles de gravedad?** y la tabla de reglas con todas las reglas.
 
 | Tema | Qué hace | Para quién |
 | ---- | -------- | ---------- |

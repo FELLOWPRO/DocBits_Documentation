@@ -25,7 +25,7 @@ The dialog lists your custom master data tables with their **Name**, **Mode**, *
 - **Create Template** — define a reusable preset that you can pick when creating endpoints.
 - **Create Endpoint** — connect a master data table that DocBits fills from your API.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-actions-en-20261012.png" alt="Custom Master Data dialog with the Create Template and Create Endpoint buttons and the list of existing endpoints"><figcaption><p>The Custom Master Data dialog with Create Template and Create Endpoint</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207.png" alt="Custom Master Data dialog with the Create Template and Create Endpoint buttons and the list of existing endpoints"><figcaption><p>The Custom Master Data dialog with Create Template and Create Endpoint</p></figcaption></figure>
 
 Each existing connection has four row actions:
 

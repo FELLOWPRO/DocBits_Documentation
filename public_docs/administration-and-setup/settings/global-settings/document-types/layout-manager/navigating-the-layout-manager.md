@@ -14,7 +14,9 @@ O link **Layouts** sempre abre **Layouts & Selection Rules**. Se **Manage Layout
 
 O cabeçalho do construtor mostra o nome do layout com um ícone de lápis para renomeá-lo (um layout precisa de um nome para ser salvo), o **Tipo de documento** e o **Tipo de layout** do layout.
 
-Escolha outro **Tipo de documento** ou **Tipo de layout** para passar a um layout desse tipo. Se a sua organização tiver exatamente um layout do tipo de destino, ele abre. Se tiver vários, o DocBits pede que você escolha um (**Choose a layout**). Se ainda não tiver nenhum, ele pergunta se você quer criá-lo: **Copy default** copia o layout padrão do sistema e **Create empty** começa com um layout vazio. O novo layout recebe o nome do tipo de documento e do tipo de layout. As alterações não salvas são verificadas primeiro, veja [Salvar e aplicar alterações](save-and-apply-changes.md).
+Escolha outro **Tipo de documento** ou **Tipo de layout** para passar a um layout desse tipo. Se a sua organização tiver exatamente um layout do tipo de destino, ele abre. Se tiver vários, o DocBits pede que você escolha um (**Escolha um layout**). Se ainda não tiver nenhum, ele pergunta se você quer criá-lo: **Copy default** copia o layout padrão do sistema e **Create empty** começa com um layout vazio. O novo layout recebe o nome do tipo de documento e do tipo de layout. As alterações não salvas são verificadas primeiro, veja [Salvar e aplicar alterações](save-and-apply-changes.md).
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-pt.png" alt="Caixa de diálogo Escolha um layout para Fatura – Aprovação com a lista dos layouts existentes e as datas de edição"><figcaption><p>A caixa de diálogo <strong>Escolha um layout</strong> aparece quando existem vários layouts do tipo de destino.</p></figcaption></figure>
 
 ## Trabalhar com os três separadores do painel
 

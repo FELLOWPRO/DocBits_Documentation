@@ -4,7 +4,7 @@ As colunas de tabela definem quais colunas a tabela de itens de linha de um tipo
 
 **Onde:** Settings → Document Processing → Document Types → cartão do tipo de documento → ligação **Tables** (a página chama-se *Table columns*). Só os administradores a podem abrir. Esta página configura as colunas da tabela de itens de linha, não as colunas do painel.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-pt-20261104.png" alt="A lista Table columns de um tipo de documento com a lista Use AI de uma coluna"><figcaption><p>A lista Table columns. A lista Use AI de uma coluna oferece Padrão, Sim e Não.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-pt.png" alt="A lista Colunas da tabela do tipo de documento Fatura com a lista Usar IA de uma coluna aberta, com Padrão, Sim e Não"><figcaption><p>A lista de colunas da tabela. A lista <strong>Usar IA</strong> de uma coluna oferece <strong>Padrão</strong>, <strong>Sim</strong> e <strong>Não</strong>.</p></figcaption></figure>
 
 ## O que você vê
 

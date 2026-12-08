@@ -4,7 +4,7 @@
 
 Abra **Configurações → Processamento de documentos → Tipos de documentos**, selecione **Campos** no cartão do tipo de documento e use **Pesquisar por nome** para encontrar um campo, por exemplo `invoice_id` (exibido como **Número da fatura**). Clique em **Salvar configurações** após cada alteração.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-680-invoice-id-settings-pt.png" alt="Configurações de campos com as colunas Forçar validação, OCR e Pontuação de correspondência separadas."><figcaption><p>Forçar validação, OCR e Pontuação de correspondência são colunas separadas na linha do campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-pt.png" alt="Linha do campo invoice_id com as colunas separadas Forçar validação, OCR e Pontuação"><figcaption><p>Forçar validação, OCR e Pontuação de correspondência são colunas separadas na linha do campo.</p></figcaption></figure>
 
 ## Forçar validação
 

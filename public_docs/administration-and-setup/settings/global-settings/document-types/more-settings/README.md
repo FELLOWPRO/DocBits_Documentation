@@ -4,7 +4,7 @@
 
 **Plus de paramètres** regroupe les options qui appartiennent à un type de document, par exemple la facture. Un paramètre que vous activez ici s'applique uniquement à ce type de document. La page se compose de cartes repliables, une par thème. Ouvrez une carte pour afficher ses paramètres.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-fr.png" alt="Les cartes de la page Plus de paramètres pour le type de document Facture"><figcaption><p>Les cartes de la page Plus de paramètres, toutes repliées.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-fr.png" alt="La page Plus de paramètres du type de document Facture avec onze cartes repliées : Bon de commande, Gérer les mises en page, Règles de validation personnalisées, Règles de transformation, Approbation et rejet, Vérification fiscale Vertex, Validation des factures électroniques, Extraction de table, Validation du montant total, Paramètres d’exportation et Détection des doublons"><figcaption><p>Les cartes de la page Plus de paramètres pour la Facture, toutes repliées.</p></figcaption></figure>
 
 ## Comment accéder
 
@@ -31,7 +31,7 @@ Le fil d'Ariane en haut de la page affiche le chemin vers **Plus de paramètres*
 
 La carte **Bon de commande** (**Appariement et validation des bons de commande**) contrôle comment les documents de ce type sont appariés aux bons de commande.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-fr.png" alt="La carte Bon de commande avec ses interrupteurs"><figcaption><p>La carte Bon de commande avec ses options.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png" alt="La carte Bon de commande ouverte avec les interrupteurs Bon de commande, Correspondance des commandes côté serveur avec Configurer les règles de correspondance des commandes d’achat, Table PO dans le générateur de mise en page, Vérification automatique des mises à jour de l’OP, Lignes PO compatibles uniquement, Autoriser le paiement anticipé avant la réception des marchandises et les paramètres de tolérance"><figcaption><p>La carte Bon de commande avec ses options.</p></figcaption></figure>
 
 * [**Bon de commande**](purchase-order/purchase-order.md) : Bascule si le document doit être traité dans l'écran de correspondance des bons de commande. Vous pouvez également spécifier sur quelle quantité la correspondance doit être basée.
 * [**Correspondance des commandes côté serveur**](purchase-order/purchase-order-matching-rules.md) : Effectue la correspondance avec l'ensemble de règles configurable. **Configurer les règles de correspondance des commandes d'achat** ouvre la [page des règles](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Trois cartes se trouvent directement sous la carte Bon de commande :
 
 La carte **Approbation et rejet** contient le flux d'approbation et les formulaires que les utilisateurs voient lorsqu'ils examinent ou rejettent un document.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-fr.png" alt="La carte Approbation et rejet"><figcaption><p>La carte Approbation et rejet.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-fr.png" alt="La carte Approbation et rejet ouverte avec Approuver avant l’exportation activé et les options Approuver avant l’exportation V2, Deuxième approbation avant l’exportation, Cachet d’approbation, Historique de l’approbation, Formulaire de conception en cours d’examen et Concevoir le formulaire de rejet"><figcaption><p>La carte Approbation et rejet, avec Approuver avant l’exportation activé.</p></figcaption></figure>
 
 * **Approuver avant l'exportation** : Les documents doivent être approuvés avant de pouvoir être exportés ; d'ici là, ils attendent un réviseur. **Formulaire d'approbation de conception** ouvre le **Module de création de mise en page** pour l'écran d'approbation. Assurez-vous que les réviseurs et les autorisations existent avant de l'activer.
 * **Approuver avant l'exportation V2** : Active l'Approbation V2, qui prend en charge l'utilisation de champs dynamiques à la place de champs statiques. Il n'apparaît que lorsque **Approuver avant l'exportation** est activé.
@@ -112,9 +112,11 @@ La carte **Validation des factures électroniques** active la validation des fac
 
 La carte **Validation du montant total** définit la rigueur avec laquelle le montant total calculé d'un document est comparé au montant extrait : une correspondance exacte, ou une tolérance sous forme de montant ou de pourcentage. La carte est affichée pour la facture, la confirmation de commande, l'avoir et les commandes clients. Voir [Validation du montant total](total-amount-validation.md).
 
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-fr.png" alt="La carte Validation du montant total ouverte avec l’interrupteur Autoriser une tolérance pour le montant total activé et les champs Différence maximale et Unité"><figcaption><p>La carte Validation du montant total, avec la tolérance activée.</p></figcaption></figure>
+
 ## Paramètres d'exportation
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-fr.png" alt="La carte Paramètres d'exportation"><figcaption><p>La carte Paramètres d'exportation.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-fr.png" alt="La carte Paramètres d’exportation ouverte avec Exportation multiple, Exporter au format PDF avec la liste Format du fichier d’exportation et Exportation alternative"><figcaption><p>La carte Paramètres d'exportation.</p></figcaption></figure>
 
 * **Exportation multiple** : Autorise plus d'une configuration d'exportation pour le type de document. Désactivé par défaut ; sans lui, une seconde configuration d'exportation pour le même type de document est refusée. Utilisez-le à bon escient : plusieurs configurations qui exportent vers le même ERP peuvent créer des doubles écritures.
 * **Exporter au format PDF** : **Format du fichier d'exportation** définit le format PDF utilisé lors de l'exportation des documents, par exemple **Document original**.

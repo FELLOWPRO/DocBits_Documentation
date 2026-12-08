@@ -2,7 +2,7 @@
 
 Trois paramètres à la fin de la carte **Bon de commande** déterminent qui voit les raccourcis de correspondance des BC et quels documents peuvent être exportés automatiquement après une correspondance. Ils s'appliquent à un type de document à la fois.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-fr.png" alt="La carte Bon de commande des paramètres du type de document avec toutes les options de BC"><figcaption><p>La carte Bon de commande. Les trois options ci-dessous sont les trois dernières lignes.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png" alt="La carte Bon de commande des paramètres du type de document avec toutes les options de BC"><figcaption><p>La carte Bon de commande. Les trois options ci-dessous sont les trois dernières lignes.</p></figcaption></figure>
 
 ## Autoriser l'exportation automatique pour les lignes de commande non comparables
 

@@ -13,3 +13,7 @@ Otwórz ją w **Settings → Supplier Settings**.
 | [Uprawnienia dostawcy](supplier-permissions.md) | Grupy dostawców oraz to, którzy z Twoich użytkowników są przypisani do których grup dostawców. |
 
 Typowa kolejność dla nowej konfiguracji: zdefiniuj grupy dostawców i mapowanie użytkowników, dostosuj układ i ustawienia ogólne, dopasuj szablony e-maili, a na końcu sprawdź konfigurację eksportu na testowym dostawcy.
+
+## Infor LN i Infor CSD
+
+Zobacz [Portal dostawców i Infor LN](export-configuration-for-supplier-portal-for-ln.md) oraz [Portal dostawców i Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Import dostawców i eksport faktur to inne procesy niż tworzenie lub aktualizacja dostawcy w ERP z portalu.

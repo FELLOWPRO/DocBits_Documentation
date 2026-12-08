@@ -202,3 +202,7 @@ Film używa dedykowanej konfiguracji testowej z fikcyjnymi fakturami i odbiornik
 {% hint style="info" %}
 W filmie numer faktury wysyłany do odbiorcy pochodzi z pola DocBits `invoice_id`. Test obejmuje tylko dane nagłówka. Pozycje faktury i księgowania w ERP wymagają w każdym projekcie własnych kontroli biznesowych. W rzeczywistych projektach system docelowy, uprawnienia i podorganizacja muszą odpowiadać zamierzonemu procesowi.
 {% endhint %}
+
+## Faktury dla Infor LN i CSD
+
+Zobacz instrukcje [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) oraz [listę kontrolną](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Używaj interfejsu i mapowania uzgodnionych dla docelowego ERP.

@@ -1,12 +1,12 @@
 # Bar-Code / QR-Code-Extraktion
 
-{% hint style="info" %}
-**Verwandt:** Um beim Validieren eines Dokuments einen Barcode-/QR-Wert manuell auszulesen und einem Feld zuzuordnen, siehe [Barcode-Zuordnung](../barcode-assignment.md).
-{% endhint %}
-
 ## **Überblick**
 
 Dieses Modul extrahiert bei der Verarbeitung Informationen aus **Barcodes und QR-Codes**, die in Dokumenten eingebettet sind. Ein Schalter aktiviert die Extraktion für beide Code-Arten. Die extrahierten Werte können für Abgleich, Validierung und Export genutzt werden, um einem Feld einen Wert zuzuordnen und um mehrseitige Scans in einzelne Dokumente aufzuteilen.
+
+{% hint style="info" %}
+**Verwandt:** Um beim Validieren eines Dokuments einen Barcode-/QR-Wert manuell auszulesen und einem Feld zuzuordnen, siehe [Barcode-Zuordnung](../barcode-assignment.md).
+{% endhint %}
 
 ## So aktivieren Sie die Bar-Code / QR-Code-Extraktion
 
@@ -14,14 +14,12 @@ Folgen Sie diesen Schritten, um die Funktion zu aktivieren:
 
 1. **Einstellungen öffnen**:
    * Gehen Sie vom Dashboard zu **Einstellungen**.
-   * Wählen Sie **Dokumentenverarbeitung** (Seitenleistengruppe **Dokumentenverarbeitung**) und dann **Modul**.
+   * Wählen Sie **Modul** (Seitenleistengruppe **Dokumentenverarbeitung**) und öffnen Sie **Document Integration**.
 2. **Funktion aktivieren**:
-   * Scrollen Sie zur Option **Bar-Code / QR-Code-Extraktion**.
-   *   Schalten Sie den Schieberegler um, um die Bar-Code / QR-Code-Extraktion zu aktivieren.\
-       \
+   * Suchen Sie auf der Karte **Document Type** die Option **Bar-Code/QR Code extraction**.
+   * Schalten Sie den Schieberegler ein. Danach erscheint das Feld **Select**; wählen Sie die Code-Typen, die DocBits lesen soll.
 
-
-       <figure><img src="../../../../../.gitbook/assets/image (445).png" alt=""><figcaption></figcaption></figure>
+   <figure><img src="../../../../../.gitbook/assets/image (445).png" alt="Die Option Bar-Code/QR Code extraction auf der Karte Document Type"><figcaption></figcaption></figure>
 
 ## **Unterstützte Code-Typen**
 
@@ -57,7 +55,7 @@ DocBits unterstützt die Extraktion der folgenden Code-Typen:
 
 ## Barcode-Zuordnung
 
-Mit der Barcode-Zuordnung weisen Prüfer bei der Feldvalidierung einen extrahierten Barcode-Wert einem Dokumentfeld zu, etwa der Bestellnummer oder der Rechnungsnummer. Sie hat einen eigenen Schalter unter **Einstellungen → Dokumentenverarbeitung → Modul**. Siehe [Barcode-Zuordnung](../barcode-assignment.md).
+Mit der Barcode-Zuordnung weisen Prüfer bei der Feldvalidierung einen extrahierten Barcode-Wert einem Dokumentfeld zu, etwa der Bestellnummer oder der Rechnungsnummer. Sie hat einen eigenen Schalter unter **Einstellungen → Modul** (Seitenleistengruppe **Dokumentenverarbeitung**). Siehe [Barcode-Zuordnung](../barcode-assignment.md).
 
 ## Dokumente nach Barcode / QR-Code trennen
 

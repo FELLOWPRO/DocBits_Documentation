@@ -4,11 +4,11 @@ Auto Accounting benötigt ein aktiviertes Modul, buchhalterische Stammdaten und 
 
 ## Einstellungen des Moduls prüfen
 
-1. Öffnen Sie **Einstellungen → Modul → Bestellung & Finanzen** und klappen Sie **Auto Accounting** auf. Der ältere Pfad **Dokumentenverarbeitung → Modul → Purchase Order / Auto Accounting** ist in der aktuellen Anwendung nicht mehr der angezeigte Weg.
-2. Wählen Sie den **Typ** Ihres angebundenen Systems (**LN** oder **M3**). Schalten Sie **Auto Accounting** erst ein, wenn die erforderlichen Stammdaten und die Anbindung bereit sind.
-3. Wählen Sie im aktivierten Zustand die **Konto**-Liste und die zu Ihrem System passenden Dimensionslisten. Bei LN sind darunter die Felder **Abmessungsbereich Dropdown** und **Abmessungsliste Name**. M3 hat andere Felder. Nutzen Sie **Buchhaltungsdaten bei Elementänderung zurücksetzen** nur, wenn eine Neuberechnung nach einer Elementänderung beabsichtigt ist.
+1. Öffnen Sie **Einstellungen → Modul → Order & Finance** (Seitenleistengruppe **Dokumentenverarbeitung**) und klappen Sie die Karte **Auto accounting** auf. Jede Änderung auf dieser Seite wird sofort gespeichert.
+2. Wählen Sie den **Type** Ihres angebundenen Systems (**LN** oder **M3**). Schalten Sie **Auto accounting** erst ein, wenn die erforderlichen Stammdaten und die Anbindung bereit sind.
+3. Wählen Sie im eingeschalteten Zustand die Liste **Accounts** und die zu Ihrem System passenden Dimensionslisten. Bei LN sind die sichtbaren Felder **Dimension Range Dropdown** und **Dimension List Name**. Bei M3 sind es **Dimension Range Dropdown**, **General Dropdown** und **PO Account List Name**. Nutzen Sie **Kontierungszeilen bei Änderung der Steuerdaten löschen** nur, wenn Benutzer gefragt werden sollen, ob die vorhandenen Kontierungszeilen entfernt werden, sobald sich Nettobetrag, Steuercode oder Steuerland einer Steuerzeile ändern.
 
-<figure><img src="../../../../.gitbook/assets/testing-auto-accounting-off-de-20261010.png" alt="Deutsche Modul-Einstellungen Bestellung & Finanzen mit ausgeschaltetem Auto Accounting und Typ LN"><figcaption><p>Auto Accounting ist in der deutschen Sandbox-Testorganisation ausgeschaltet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/testing-auto-accounting-off-de-20261010.png" alt="Deutsche Modul-Einstellungen Bestellung & Finanzen mit ausgeschaltetem Auto accounting und Typ LN"><figcaption><p>Auto accounting ist in der deutschen Sandbox-Testorganisation ausgeschaltet.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/testing-auto-accounting-on-de-20261010.png" alt="Deutsche Modul-Einstellungen Bestellung & Finanzen vorübergehend aktiviert, mit Konto- und Dimensionsauswahl"><figcaption><p>Die Felder, die bei aktivierter Einstellung sichtbar werden. Nach der Aufnahme wurde die Einstellung wieder ausgeschaltet; es wurden keine Konten oder Dimensionen konfiguriert.</p></figcaption></figure>
 
@@ -23,6 +23,16 @@ Prüfen Sie auf dem Buchhaltungsbildschirm Folgendes mit Ihren eigenen LN- oder 
 3. Wenn Sie einen Betrag aufteilen, wählen Sie für jede Aufteilungszeile das gewünschte Konto. Geben Sie Beträge oder Prozentsätze ein und prüfen Sie, dass die verteilten Werte den übergeordneten Betrag ergeben. Fügen Sie eine Zeile hinzu oder entfernen Sie eine nur, wenn nötig.
 4. Prüfen Sie einen etwaigen **Unsettled amount** oder eine Validierungswarnung und korrigieren Sie diese vor dem Speichern oder Exportieren. Bestätigen Sie das Ergebnis separat im angebundenen System.
 
-Die Sandbox-Testorganisation, die für die obigen Screenshots verwendet wurde, hat keine konfigurierten Konto- und Dimensionslisten und keine Rechnungspositionen für diesen Ablauf. Der Buchhaltungsbildschirm, das Aufteilen und der Export wurden daher **hier nicht getestet oder abgebildet**. Verwenden Sie die Einstellungs-Screenshots nicht als Nachweis, dass die Verbuchung oder der Export erfolgreich war.
+### Mit Positionen arbeiten
+
+Jede Position auf dem Buchhaltungsbildschirm hat in ihrer Aktionsspalte eine Schaltfläche **Entfernen**, sodass sich eine Hauptposition aus der Buchung nehmen lässt und nicht nur die Aufteilungszeilen darunter. Das Entfernen einer Zeile berechnet die Summen sofort neu – prüfen Sie danach den **Unsettled amount** und stellen Sie sicher, dass er weiterhin zur Rechnung passt.
+
+Zeilen, die Sie hinzufügen, werden nach der Zeile nummeriert, zu der sie gehören: Eine unter Position 1 hinzugefügte Zeile wird zu **1.1**, die nächste zu **1.2**. Die Nummerierung zeigt auf einen Blick, welche Aufteilungszeilen zu welcher Position gehören, wenn eine Position auf mehrere Konten verteilt ist.
+
+### Eine optionale Dimension leeren
+
+Eine Dimension, die Sie ausgefüllt haben, lässt sich wieder leeren: Öffnen Sie die Dimension und verwenden Sie ihr Löschsymbol. Das funktioniert nur für **optionale** Dimensionen. Eine Dimension, die für Ihre Konfiguration verpflichtend oder schreibgeschützt ist, behält ihren Wert und bietet kein Löschsymbol – tragen Sie stattdessen den richtigen Wert ein, statt sie leeren zu wollen.
+
+Die Sandbox-Testorganisation, die für die obigen Screenshots verwendet wurde, hat keine konfigurierten Konto- und Dimensionslisten und keine Rechnungspositionen für diesen Ablauf. Der Buchhaltungsbildschirm, das Aufteilen, die oben beschriebenen Bedienelemente für Positionen und Dimensionen sowie der Export wurden daher **hier nicht abgebildet**. Verwenden Sie die Einstellungs-Screenshots nicht als Nachweis, dass die Verbuchung oder der Export erfolgreich war.
 
 Für die systemspezifische Einrichtung fahren Sie mit dem [LN-Leitfaden](ln.md) oder dem [M3-Leitfaden](m3.md) fort.

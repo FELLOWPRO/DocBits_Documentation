@@ -9,7 +9,7 @@ Die Grafik zeigt zwei Eingangswege: ein verbundenes Postfach und die Weiterleitu
 
 ### Überblick
 
-DocBits kann Dokumente direkt aus E-Mails übernehmen — ohne manuelles Hochladen. Es gibt **zwei Wege**, E-Mail-Dokumente einzuspielen, beide unter **Einstellungen → Dokumentverarbeitung → Import**:
+DocBits kann Dokumente direkt aus E-Mails übernehmen — ohne manuelles Hochladen. Es gibt **zwei Wege**, E-Mail-Dokumente einzuspielen, beide unter **Einstellungen → Import** (Seitenleistengruppe **Dokumentenverarbeitung**):
 
 | Methode | Funktionsweise | Am besten für |
 |---------|----------------|---------------|
@@ -20,7 +20,7 @@ Sie können jede Methode einzeln oder beide zusammen verwenden.
 
 ### Methode 1 — Postfach verbinden (E-Mail-Import)
 
-Gehen Sie zu **Einstellungen → Dokumentverarbeitung → Import** und öffnen Sie den Abschnitt **E-Mail-Import**. Klicken Sie auf **Neu**, um eine Postfach-Verbindung hinzuzufügen.
+Gehen Sie zu **Einstellungen → Import** (Seitenleistengruppe **Dokumentenverarbeitung**) und öffnen Sie den Abschnitt **E-Mail-Import**. Klicken Sie auf **Neu**, um eine Postfach-Verbindung hinzuzufügen.
 
 <figure><img src="../../../../.gitbook/assets/inbound_emails_email_import_entry.png" alt="E-Mail-Import-Abschnitt mit Neu-Button"><figcaption><p>Klicken Sie im Abschnitt E-Mail-Import auf <strong>Neu</strong>, um ein Postfach zu verbinden.</p></figcaption></figure>
 
@@ -56,11 +56,11 @@ Die **Dokumentenweiterleitung** legt fest, wohin die importierten Dokumente gehe
 
 ### Methode 2 — E-Mails an DocBits weiterleiten (Eingehende E-Mails)
 
-Für diese Methode muss zuerst das Modul **Eingehende E-Mails** aktiviert sein. Gehen Sie zu **Einstellungen → Dokumentverarbeitung → Modul**, öffnen Sie den Abschnitt **Dokumenttyp**, suchen Sie **Eingehende E-Mails** und aktivieren Sie den Schalter.
+Für diese Methode muss zuerst der Schalter **Inbound Emails** eingeschaltet sein. Gehen Sie zu **Einstellungen → Modul → Document Integration** (Seitenleistengruppe **Dokumentenverarbeitung**), öffnen Sie die Karte **Document Type**, suchen Sie **Inbound Emails** und aktivieren Sie den Schalter. Der Schalter wird sofort gespeichert.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1-de.png" alt="Aktivieren des Moduls Eingehende E-Mails"><figcaption><p>Aktivieren Sie <strong>Eingehende E-Mails</strong> unter Einstellungen → Dokumentverarbeitung → Modul.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_1-de.png" alt="Aktivieren des Schalters Inbound Emails"><figcaption><p>Aktivieren Sie <strong>Inbound Emails</strong> unter Einstellungen → Modul → Document Integration.</p></figcaption></figure>
 
-Sobald es aktiviert ist, erscheint unter **Einstellungen → Dokumentverarbeitung → Import** ein Abschnitt **Eingehende E-Mails**. Er enthält alles, was zum Empfang weitergeleiteter Dokumente nötig ist:
+Sobald er eingeschaltet ist, erscheint unter **Einstellungen → Import** (Seitenleistengruppe **Dokumentenverarbeitung**) ein Abschnitt **Eingehende E-Mails**. Er enthält alles, was zum Empfang weitergeleiteter Dokumente nötig ist:
 
 <figure><img src="../../../../.gitbook/assets/inbound_emails_forward.png" alt="Abschnitt Eingehende E-Mails: Import-Adresse, vordefinierte Absender und Adresse für Fehlerbenachrichtigung"><figcaption><p>Der Abschnitt Eingehende E-Mails: Ihre Import-Adresse, die Liste der vordefinierten Absender und die Adresse für Fehlerbenachrichtigungen.</p></figcaption></figure>
 
@@ -83,5 +83,5 @@ Klicken Sie auf **Speichern**, um Ihre Änderungen zu übernehmen.
 {% hint style="info" %}
 Das Einschränken von Absendern (Methode 2) und die Wahl des richtigen Ziels der **Dokumentenweiterleitung** (Methode 1) sind die zwei gängigsten Wege, eine eingehende Pipeline sauber zu halten — nur die erwarteten Dokumente, dorthin geleitet, wo Sie sie haben möchten.
 
-Ohne Absenderbeschränkung nimmt die Importadresse Dokumente von jedem Absender an, der sie kennt. Aktivieren Sie **Import Document only from predefined E‑Mail(s)**, wenn die Adresse außerhalb Ihrer Organisation weitergegeben werden könnte. Aktivieren Sie außerdem die Fehlerantwort, damit fehlgeschlagene Importe bemerkt werden.
+Ohne Absenderbeschränkung nimmt die Importadresse Dokumente von jedem Absender an, der sie kennt. Aktivieren Sie **Dokument nur aus vordefinierter(n) E-Mail(s) importieren**, wenn die Adresse außerhalb Ihrer Organisation weitergegeben werden könnte. Aktivieren Sie außerdem die Fehlerantwort, damit fehlgeschlagene Importe bemerkt werden.
 {% endhint %}

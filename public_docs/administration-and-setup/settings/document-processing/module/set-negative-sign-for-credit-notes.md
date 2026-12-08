@@ -2,19 +2,19 @@
 
 ### Überblick
 
-Die Einstellung **Negatives Vorzeichen für Gutschriften setzen** (Set Negative Sign for Credit Notes) stellt sicher, dass **Gutschriften** mit **negativen Beträgen** gespeichert werden. Eine Gutschrift storniert oder erstattet einen Teil einer Rechnung, daher sollten ihre Werte in der Buchhaltung die Summen verringern — also negativ sein. Wenn diese Einstellung aktiviert ist, setzt DocBits dieses negative Vorzeichen automatisch.
+Die Einstellung **Set Negative Sign For Credit Notes** stellt sicher, dass **Gutschriften** mit **negativen Beträgen** gespeichert werden. Eine Gutschrift storniert oder erstattet einen Teil einer Rechnung, daher sollten ihre Werte in der Buchhaltung die Summen verringern — also negativ sein. Wenn diese Einstellung aktiviert ist, setzt DocBits dieses negative Vorzeichen automatisch.
 
-Diese Einstellung ist **standardmäßig aktiviert**.
+Wurde die Einstellung für Ihre Organisation nie gespeichert, behandelt DocBits die Verarbeitung so, als wäre sie **eingeschaltet**. Der Schalter auf der Seite kann dennoch als ausgeschaltet angezeigt werden, bis Sie ihn selbst setzen. Wenn die Vorzeichenbehandlung für Ihre Buchhaltung wichtig ist, setzen Sie den Schalter ausdrücklich.
 
 ### Was bewirkt die Einstellung?
 
-Wird ein Dokument als **Gutschrift** erkannt, wandelt DocBits dessen Beträge bei der Verarbeitung automatisch in negative Werte um. Betroffen sind die Geldfelder, darunter Nettobeträge, Steuerbeträge und Summen (z. B. Nettobetrag, Steuerbetrag, Gesamtsteuerbetrag, Gesamtnettobetrag und Gesamtbetrag).
+Hat ein Dokument den Rechnungstyp **credit note** (Gutschrift), macht DocBits dessen Beträge bei der Verarbeitung automatisch negativ. Betroffen sind die Geldfelder, darunter Nettobeträge, Steuerbeträge und Summen (z. B. Nettobetrag, Steuerbetrag, Gesamtsteuerbetrag, Gesamtnettobetrag und Gesamtbetrag).
 
-* **Aktiviert (Standard)** — Gutschriftsbeträge werden als negative Werte gespeichert (z. B. wird aus `150,00` der Wert `-150,00`). Normale Rechnungen sind nicht betroffen.
+* **Aktiviert** — Hat ein Dokument den Rechnungstyp **credit note**, werden seine Beträge negativ gemacht (z. B. wird aus `150,00` der Wert `-150,00`). Wird der Rechnungstyp wieder auf **invoice** geändert, stellt DocBits positive Beträge wieder her, sodass ein falsch klassifiziertes Dokument keine veralteten Minuszeichen behält.
 * **Deaktiviert** — Die Beträge bleiben genau so, wie sie aus dem Dokument ausgelesen wurden, ohne Vorzeichenänderung.
 
 {% hint style="info" %}
-Dies gilt nur für Dokumente, die als **Gutschrift** erkannt werden. Normale Rechnungen bleiben immer unverändert.
+Die Regel gilt für Dokumente des Dokumenttyps Invoice und hängt vom Wert des Feldes Rechnungstyp ab (Wert **credit note** oder **invoice**). Dokumente ohne erkannten Rechnungstyp bleiben unverändert.
 {% endhint %}
 
 ### Vorteile
@@ -26,14 +26,14 @@ Dies gilt nur für Dokumente, die als **Gutschrift** erkannt werden. Normale Rec
 ### Verwendung
 
 1. Gehen Sie zu **Einstellungen**.
-2. Wählen Sie **Dokumentverarbeitung**.
-3. Wählen Sie **Modul**.
-4. Öffnen Sie den Abschnitt **Dokumenttyp**.
-5. Finden Sie **Negatives Vorzeichen für Gutschriften setzen** und schalten Sie den Schalter ein oder aus.
+2. Wählen Sie **Dokumentenverarbeitung**.
+3. Wählen Sie **Modul** und öffnen Sie **Document Integration**.
+4. Öffnen Sie den Abschnitt **Document Type**.
+5. Finden Sie **Set Negative Sign For Credit Notes** und schalten Sie den Schalter ein oder aus.
 
 ### Wann diese Funktion nutzen
 
-* **Aktiviert lassen**, wenn Ihr Buchhaltungs- oder ERP-System erwartet, dass Gutschriften mit negativen Beträgen ankommen (dies ist die häufigste Konfiguration).
+* **Aktiviert lassen**, wenn Ihr Buchhaltungs- oder ERP-System erwartet, dass Gutschriften mit negativen Beträgen ankommen. Risiko: Die Einstellung ändert die gebuchten Beträge; prüfen Sie daher den Rechnungstyp Ihrer Dokumente, bevor Sie sie ändern.
 * **Deaktivieren** Sie sie nur, wenn Ihr nachgelagertes System das Vorzeichen bereits selbst handhabt oder Gutschriftsbeträge positiv bleiben sollen.
 
 ## Falscher Dokumenttyp?

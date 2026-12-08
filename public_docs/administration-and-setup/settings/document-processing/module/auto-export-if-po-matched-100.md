@@ -2,11 +2,13 @@
 
 ## Überblick
 
-Die Einstellung **Auto Export if PO matched 100%** im Modul Bestellung (Purchase Order, PO) steuert, ob eine vollständige Bestellübereinstimmung dem aktuellen Rechnungsdokument erlaubt, auf den automatischen Export zuzulaufen. Die Bestellung dient als Vergleichsgrundlage; diese Einstellung exportiert nicht die Bestellung selbst.
+Der Schalter **Auto Export if PO matched 100%** legt fest, ob der **Auto Match** im Bildschirm für den Bestellabgleich die Rechnung auch exportieren darf. Es ist ein organisationsweiter Schalter, der ausgeschaltet ist, bis Sie ihn einschalten. Die Bestellung dient nur als Vergleichsgrundlage; diese Einstellung exportiert nicht die Bestellung selbst.
 
 ## Was bewirkt sie?
 
-Wenn die Option aktiviert ist, prüft sie das Ergebnis des Bestellabgleichs des aktuellen Dokuments. Eine 100-%-Übereinstimmung erfüllt diese Abgleichsbedingung, garantiert aber keinen sofortigen Export. Dokumentvalidierung, der konfigurierte Export-Workflow, erforderliche Genehmigungen und offene Aufgaben können den Export weiterhin verhindern oder verzögern. Ist die Übereinstimmung unvollständig, blockiert diese Bedingung den automatischen Export normalerweise. Ein separates Dokumenttyp-Attribut, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, kann den Status `NO_MATCHABLE_PO_LINES` zulassen; es ist nicht Teil der Modulseite und nimmt andere unvollständige Abgleiche nicht pauschal aus.
+Ist der Schalter **eingeschaltet**, startet das Öffnen des Bildschirms für den Bestellabgleich einer Rechnung (über die Schaltfläche **PO** im Validierungsbildschirm oder über das Dashboard) den Abgleich automatisch. Ist das Ergebnis ein vollständiger Abgleich (oder der Status „keine abgleichbaren Bestellpositionen“) und steht kein Betrag aus, exportiert DocBits die Rechnung sofort, ohne einen weiteren Klick. Ist der Schalter **ausgeschaltet**, wird durch diese Aktion nichts exportiert; der Benutzer prüft den Abgleich und exportiert manuell. Die Prüfung wird auch auf dem Server durchgesetzt: Eine Exportanfrage, die sich auf den automatischen Abgleich stützt, wird abgelehnt, solange der Schalter ausgeschaltet ist.
+
+Der Schalter ändert den automatischen Export beim Import oder in einem DocFlow-Workflow **nicht**. Dort entscheiden das Ergebnis des Bestellabgleichs und die Einstellungen des Dokumenttyps. Für einen Dokumenttyp ist die Berechtigung **Auto Match and Export permission** (Dokumenttyp **More settings → Purchase Order**) eine zweite Kontrolle für diese Aktion; prüfen Sie daher beide, wenn eine Rechnung nicht wie erwartet exportiert wird.
 
 {% hint style="warning" %}
 Ist diese Option eingeschaltet, werden Rechnungen, die die Bedingungen erfüllen, ohne weitere manuelle Prüfung des Bestellabgleichs exportiert. Stellen Sie sicher, dass Ihre Abgleichskriterien zuverlässig sind, bevor Sie sie aktivieren. Die Einstellung ist ausgeschaltet, solange Sie sie nicht einschalten.
@@ -14,23 +16,23 @@ Ist diese Option eingeschaltet, werden Rechnungen, die die Bedingungen erfüllen
 
 ## Vorteile
 
-Weniger manuelle Schritte für Rechnungen, die vollständig zu ihrer Bestellung passen und die übrigen Verarbeitungsvoraussetzungen erfüllen. Der Zeitpunkt hängt von den weiteren Workflow-Bedingungen ab.
+Weniger manuelle Schritte für Rechnungen, die vollständig zu ihrer Bestellung passen: Abgleich und Export erfolgen in einer Aktion.
 
 ## Verwendung
 
 1. **Funktion aktivieren:**
-   * Öffnen Sie **Settings → Document Processing → Module → Purchase Order** (Seitenleistengruppe **Dokumentenverarbeitung**).
-   * Aktivieren Sie **Auto Export if PO matched 100%** mit dem zugehörigen Schieberegler.
+   * Öffnen Sie **Einstellungen** → **Modul** → **Order & Finance** → **Purchase Order** (Seitenleistengruppe **Dokumentenverarbeitung**). Nur Administratoren können diese Seite öffnen.
+   * Aktivieren Sie **Auto Export if PO matched 100%** mit dem Schalter. Er wird sofort gespeichert; es gibt keine Schaltfläche **Save**.
 
-<figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/po-match-100.png" alt="Der Schalter Auto Export if PO matched 100% auf der Karte Purchase Order"><figcaption></figcaption></figure>
 
 2. **Verarbeitung überwachen:**
-   * Prüfen Sie Abgleich, Validierung und Exportstatus der aktuellen Rechnung.
-   * Wird sie trotz 100-%-Übereinstimmung nicht exportiert, prüfen Sie Exportkonfiguration, erforderliche Genehmigungen und offene Aufgaben.
+   * Öffnen Sie den Bildschirm für den Bestellabgleich einer Rechnung und prüfen Sie Abgleich- und Exportstatus.
+   * Wird sie trotz 100-%-Übereinstimmung nicht exportiert, prüfen Sie die Exportkonfiguration des Dokumenttyps, die **Auto Match and Export permission** und offene Aufgaben.
 3. **Konfiguration prüfen:**
    * Kontrollieren Sie, ob Abgleichskriterien und Exporteinstellungen den vorgesehenen Workflow abbilden.
    * Prüfen Sie exportierte Rechnungen und Ausnahmen regelmäßig.
 
 ## Einsatzbereiche
 
-Die Funktion eignet sich für hohe Mengen routinemäßiger Einkäufe mit konsistenten Mengen und Preisen, zum Beispiel wiederkehrende Lieferungen derselben Lieferanten, wenn geeignete Rechnungen automatisch weiterlaufen sollen, sobald alle erforderlichen Bedingungen erfüllt sind.
+Die Funktion eignet sich für hohe Mengen routinemäßiger Einkäufe mit konsistenten Mengen und Preisen, zum Beispiel wiederkehrende Lieferungen derselben Lieferanten, wenn vollständig abgeglichene Rechnungen ohne weitere Prüfung exportiert werden sollen. Der Schalter ist für einen Finanzadministrator gedacht, der den Regeln des Bestellabgleichs vertraut.

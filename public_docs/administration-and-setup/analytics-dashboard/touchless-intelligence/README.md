@@ -8,13 +8,13 @@ Diese bebilderte Einführung erklärt, wie DocBits aus Dokumenten Touchless-Vera
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/de.mp4" %}
 
-[English version ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4)
+[Englische Version ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-report-xiaohei/v1/en.mp4)
 
 ## Video: Funktionen des Touchless-Berichts
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence-preview-admin/v2/de.mp4" %}
 
-Diese Prüffassung mit 5:42 Minuten zeigt einen gefüllten Bericht: Filter, Kennzahlen und Berechnung, Trends, erste Blocker, aufgezeichnete Nachweise, Dokumentverlauf, Laufvergleich, gelernte Regeln, Verbesserungen und Verlauf, Consulting-Berichte und tatsächliche MCP-Ergebnisse.
+Diese Prüffassung mit 5:41 Minuten zeigt einen gefüllten Bericht: Filter, Kennzahlen und Berechnung, Trends, erste Blocker, aufgezeichnete Nachweise, Dokumentverlauf, Laufvergleich, gelernte Regeln, Verbesserungen und Verlauf, Consulting-Berichte und tatsächliche MCP-Ergebnisse.
 
 [Video mit deutschen Untertiteln und 16 direkt anwählbaren Kapiteln öffnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/touchless-intelligence-preview-admin/v2/de.html). Die Hörprüfung dieser neuen Fassung steht noch aus.
 
@@ -39,14 +39,14 @@ Diese Schulungsfälle erklären die Berichtsfunktionen. Eine Empfehlung oder Vor
 
 ## Berichtseinstellungen
 
-Ein Administrator pflegt die vier Organisationseinstellungen, die der Bericht liest, unter Settings → Module → Dashboards & Analytics. Sie legen Ziel und Kostenansicht fest; ein leeres Feld bedeutet, dass DocBits den Standardwert verwendet.
+Ein Administrator pflegt die vier Organisationseinstellungen, die der Bericht liest, unter **Einstellungen → Modul → Dashboards & Analytics** (Seitenleistengruppe **Dokumentenverarbeitung**, Karte **Dashboards**). Die Felder werden angezeigt, solange **Analytics dashboard** eingeschaltet ist. Sie legen Ziel und Kostenansicht fest; ein leeres Feld bedeutet, dass DocBits den Standardwert verwendet.
 
 | Einstellung | Standard | Was sie steuert |
 | --- | --- | --- |
-| Touchless target | 70 % | Der Anteil der Dokumente, der ohne Bearbeitungseingriff durchlaufen soll. Der Bericht verwendet ihn als Zielmarke im Quotendiagramm. |
-| Minutes per AP intervention | 6 min | Die Zeit, die ein AP-Mitarbeiter benötigt, um ein Dokument zu korrigieren und freizugeben. |
-| Hourly cost | 40 | Die Kosten einer Stunde AP-Arbeit in der unten genannten Währung. |
-| Currency | EUR | Die Währung der Kostenansicht als dreistelliger ISO 4217-Code wie `EUR`, `CHF` oder `USD`. DocBits speichert den Code in Großbuchstaben und weist jeden Wert zurück, der kein Währungscode ist, sodass ein Tippfehler den Bericht nicht erreichen kann. |
+| **Touchless target (pure rate)** | 70 % | Der Anteil der Dokumente, der ohne Bearbeitungseingriff durchlaufen soll. Der Bericht verwendet ihn als Zielmarke im Quotendiagramm. |
+| **Minutes per AP intervention** | 6 min | Die Zeit, die ein AP-Mitarbeiter benötigt, um ein Dokument zu korrigieren und freizugeben. |
+| **Cost per AP hour** | 40 | Die Kosten einer Stunde AP-Arbeit in der unten genannten Währung. |
+| **Currency (ISO code)** | EUR | Die Währung der Kostenansicht als dreistelliger ISO-4217-Code wie `EUR`, `CHF` oder `USD`. DocBits speichert den Code in Großbuchstaben und weist jeden Wert zurück, der kein Währungscode ist, sodass ein Tippfehler den Bericht nicht erreichen kann. |
 
 Die API prüft die gespeicherten Werte erneut und verwendet für einen Wert, mit dem sie nicht arbeiten kann, den Standardwert.
 

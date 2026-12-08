@@ -48,6 +48,7 @@ Per esportare i dati della dashboard, l'opzione **Esporta Dati Dashboard** nella
   * **Solo per Admin**: solo gli utenti con privilegi di Admin possono riavviare i documenti, indipendentemente dalle autorizzazioni concesse agli utenti non admin.
   * **Solo Admin e Assegnatario**: solo gli utenti con privilegi di Admin e l'utente assegnato possono riavviare il documento.
   * **Tutti gli Utenti**: tutti gli utenti a cui sono state concesse le necessarie [autorizzazioni](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) possono riavviare i documenti.
+  * Cosa scarta un riavvio e quando la voce viene offerta è descritto in [Azioni di riga](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#riavvio).
 
 * **Accesso ai dati in sospeso (giorni)**: stabilisce per quanti giorni la persona a cui è stata chiesta un'informazione nel flusso di attività può aprire il documento in sola lettura; dopo, il link non funziona più. Il valore predefinito è 14 giorni e l'accesso termina anche appena il documento prosegue. Vedi [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Return to Validation (Exported Docs)**: un interruttore che consente di rimandare in convalida i documenti esportati, ad esempio per correggere un valore dopo l'esportazione. È disattivato per impostazione predefinita.

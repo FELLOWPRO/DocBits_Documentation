@@ -2,6 +2,8 @@
 
 DocBits can import supplier and purchase-order data from Infor LN and export invoice data to LN. Choose the interface agreed for your environment. Master-data import and invoice export are separate from Supplier Portal writeback.
 
+<figure><img src="../../../.gitbook/assets/ln-csd-integration-overview-en.png" alt="Schematic of master data entering DocBits, invoices sent to LN or CSD, and a separate Supplier Portal interface."><figcaption><p>General overview. Validate the agreed interface and receiving business result for your environment.</p></figcaption></figure>
+
 ## Data flows
 
 | Direction | Purpose | Guide |

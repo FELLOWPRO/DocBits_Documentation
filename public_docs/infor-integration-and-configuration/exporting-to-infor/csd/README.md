@@ -4,6 +4,8 @@ description: "Configure and verify an Infor CSD invoice integration through ION 
 
 # Infor CSD Integration
 
+<figure><img src="../../../.gitbook/assets/ln-csd-integration-overview-en.png" alt="Schematic of master data entering DocBits, invoices sent to LN or CSD, and a separate Supplier Portal interface."><figcaption><p>General overview. Validate the agreed interface and receiving business result for your environment.</p></figcaption></figure>
+
 Infor CSD means **Infor CloudSuite Distribution**. Its documentation also uses **Distribution SX.e**. Use this guide when the agreed integration between DocBits and CSD uses Infor ION BODs.
 
 DocBits provides ION/BOD export configurations. The transformation and receiving CSD configuration determine how a message becomes a vendor invoice. There is no separate CSD selection in the export types covered here; do not select M3 or LN merely because CSD is another Infor ERP.

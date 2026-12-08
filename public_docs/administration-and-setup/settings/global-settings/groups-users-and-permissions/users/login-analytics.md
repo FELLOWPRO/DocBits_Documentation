@@ -1,8 +1,10 @@
 # Sign-ins (Activity & Audit)
 
-A aba **Sign-ins** mostra aos administradores quando as pessoas iniciaram sessão no DocBits, como o fizeram e que tentativas falharam. Substitui a antiga página Análise de Logins; o endereço antigo `/settings/login-analytics` abre esta aba.
+A aba **Logins** mostra aos administradores quando as pessoas iniciaram sessão no DocBits, como o fizeram e que tentativas falharam. Substitui a antiga página Análise de Logins; o endereço antigo `/settings/login-analytics` abre esta aba.
 
-> **Acesso:** abra **Configurações → Sistema e Administração → Activity & Audit** com uma conta de administrador e escolha a aba **Sign-ins**. Para o último login de um único usuário, a página [Usuários](README.md) é suficiente.
+> **Acesso:** abra **Configurações → Sistema e Administração → Atividade e Auditoria** com uma conta de administrador e escolha a aba **Logins**. Para o último login de um único usuário, a página [Usuários](README.md) é suficiente.
+
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-pt.png" alt="Página Atividade e Auditoria com a aba Logins aberta, com o gráfico Acessos diários e a tabela de logins; os nomes dos usuários são marcadores de posição"><figcaption><p>A aba de logins com o gráfico e a tabela. Os nomes dos usuários são marcadores de posição.</p></figcaption></figure>
 
 ## Encontrar logins
 

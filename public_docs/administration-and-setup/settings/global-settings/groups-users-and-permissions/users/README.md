@@ -2,7 +2,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/pt.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u046-pt.png" alt="Vista de utilizadores com nomes e contas ocultos."><figcaption><p>Vista de utilizadores com nomes e contas ocultos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-list-20261207-pt.png" alt="Lista de usuários em Configurações com as colunas Nome, E-mail, Último login, Administrador, Administrador do sistema, Ativo e Ações; nomes e endereços de e-mail são marcadores de posição"><figcaption><p>Configurações → Organização e Acesso → Usuários. Nomes e endereços de e-mail são marcadores de posição.</p></figcaption></figure>
 
 A página Usuários é onde os administradores gerenciam as pessoas que trabalham na sua organização do DocBits: adicionar um usuário, atribuir ou retirar direitos de administrador e desativar contas quando alguém sai. Abra-a em **Configurações → Organização e Acesso → Usuários**. Quem pode ver que documentos não é decidido aqui, mas por [Grupos e Permissões](../groups-and-permissions/README.md).
 
@@ -34,6 +34,8 @@ A própria página Usuários mostra apenas a data do último login. Para o hist�
    * **E-mail**: usado como identificador de login e para notificações. Tem de ser um endereço de e-mail válido e não pode ser alterado depois. Se o endereço já estiver em uso, o DocBits mostra um erro.
    * **Administrador** e **Administrador do sistema**: marque **Administrador** para conceder direitos de administrador. Deixe ambos desmarcados para um usuário padrão. Marcar **Administrador do sistema** concede também direitos de administrador.
 3. Clique em **Salvar** para criar a conta do usuário. O novo usuário recebe um e-mail com um link para definir a primeira senha na página Definir senha. Se o e-mail não chegar, abra o usuário e use **Reenviar e-mail de definição de senha**. Consulte [Obter acesso e iniciar sessão](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#primeira-palavra-passe-para-contas-criadas-pelo-administrador).
+
+<figure><img src="../../../../../.gitbook/assets/users-add-dialog-20261207-pt.png" alt="Caixa de diálogo Adicionar usuário com os campos Primeiro nome, Sobrenome e E-mail e as opções Administrador e Administrador do sistema"><figcaption><p>A caixa de diálogo Adicionar usuário.</p></figcaption></figure>
 
 Não existe campo para nome de usuário nem para senha: o usuário inicia sessão com o endereço de e-mail e define a senha através do link do e-mail.
 

@@ -2,7 +2,7 @@
 
 Use esta página para alterar os dados ou os direitos de um usuário, desativar uma conta quando alguém sai ou remover um usuário definitivamente. Precisa de direitos de administrador. Abra **Configurações → Organização e Acesso → Usuários**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-pt.png" alt="Lista de usuários em Configurações com as colunas Nome, E-mail, Último login, Administrador, Administrador do sistema e Ativo"><figcaption><p>Configurações → Organização e Acesso → Usuários. Clique numa linha para abrir o usuário ou use o menu Ações da linha.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-pt.png" alt="Lista de usuários com o menu Ações da linha aberto, com Editar e Excluir"><figcaption><p>Configurações → Organização e Acesso → Usuários. Clique numa linha para abrir o usuário ou use o menu Ações da linha, com Editar e Excluir.</p></figcaption></figure>
 
 ## Editar um usuário
 
@@ -28,6 +28,8 @@ Uma alteração de função aplica-se ao que o usuário pode fazer em Configura�
 ## A página de detalhes do usuário
 
 Clique numa linha para abrir a página de detalhes. Mostra o nome, um selo **Ativo** ou **Inativo**, o endereço de e-mail e o último login, e oferece os botões **Reenviar e-mail de definição de senha**, **Editar** e **Excluir usuário**. Abaixo, cartões mostram as informações da conta (data de criação, empresa, função, se o usuário é Administrador ou Administrador do sistema), os grupos e suborganizações a que o usuário pertence e a atividade recente (último login, quem editou a conta por último, histórico de logins).
+
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-pt.png" alt="Página de detalhes do usuário com os botões Reenviar e-mail de definição de senha, Editar e Excluir usuário e os cartões Informações da conta, Acesso e Associação e Atividade recente; o nome e o endereço de e-mail são marcadores de posição"><figcaption><p>A página de detalhes do usuário. O nome e o endereço de e-mail são marcadores de posição.</p></figcaption></figure>
 
 **Reenviar e-mail de definição de senha** envia um novo link após uma confirmação. O link é válido por 24 horas; um link anterior continua válido. O DocBits permite um e-mail por usuário e por minuto e não o envia para contas desativadas.
 

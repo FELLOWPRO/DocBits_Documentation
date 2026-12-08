@@ -47,6 +47,8 @@ Cada linha da matriz é um tipo de documento (Invoice, Credit Note, Purchase Ord
 
 A coluna **Acesso** mostra um selo, **HABILITADO** ou **Desabilitado**, no qual se clica para alternar. Desabilite-o e o grupo não poderá usar esse tipo de documento de forma alguma — ele desaparece do painel e a linha fica esmaecida. Habilite-o e as sete colunas de ação tornam-se editáveis. Tipos de documento novos ou ainda não configurados começam como Desabilitado com **No Access**. Cada cabeçalho de coluna tem uma dica (i) que explica a ação.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-pt.png" alt="Matriz de Controle de Acesso com a dica do cabeçalho de coluna Editar aberta"><figcaption><p>Passe o cursor sobre o (i) ao lado do cabeçalho de uma coluna para ler o que a ação controla.</p></figcaption></figure>
+
 | Ação | Determina se o grupo pode… |
 |------|----------------------------|
 | **Listar** | ver o tipo de documento na lista do painel. |
@@ -74,6 +76,8 @@ Cada coluna de ação é um menu suspenso. O valor escolhido responde à pergunt
 {% hint style="info" %}
 **Owner** e **Assignee** dependem da *relação entre o usuário e cada documento individual*, portanto dois membros do mesmo grupo podem ter direitos diferentes sobre a mesma fatura — consulte o exemplo prático abaixo.
 {% endhint %}
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-pt.png" alt="Final da matriz de Controle de Acesso com a linha Não classificado, habilitada, que oferece apenas o escopo Proprietário em cinco colunas"><figcaption><p>A linha <strong>Não classificado</strong> no final da matriz.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Matriz de Controle de Acesso de um grupo"><figcaption><p>A matriz de permissões por tipo de documento. Aqui o tipo <strong>Invoice</strong> está habilitado e suas ações têm escopos de acesso diferentes; os demais tipos estão desabilitados.</p></figcaption></figure>
 

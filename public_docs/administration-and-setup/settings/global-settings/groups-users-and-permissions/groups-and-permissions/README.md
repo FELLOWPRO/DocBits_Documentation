@@ -42,6 +42,10 @@ Cada entrada de grupo tem um menu **⋮** (mais ações). O painel de detalhes �
 4. Selecione o grupo e adicione os seus usuários no cartão **Membros do grupo**: escolha **Adicionar usuário**, selecione o usuário e clique em **Salvar**. A opção **Remover de outros grupos** retira o usuário de todos os outros grupos ao mesmo tempo; deixe-a desligada (padrão) se o usuário deve manter os seus outros grupos. A lista de membros tem a sua própria pesquisa. Para remover um membro, use a ação de excluir na linha do membro; tem efeito imediato.
 5. Abra **⋮ → Gerenciar controle de acesso** e defina o que o grupo pode fazer por tipo de documento e campo (consulte [Controle de Acesso](access-control.md)).
 
+<figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207-pt.png" alt="Caixa de diálogo Criar novo grupo com um nome de grupo que contém um espaço e um ponto de exclamação e a mensagem Espaços e caracteres especiais não são permitidos"><figcaption><p>O nome do grupo aceita apenas letras, dígitos e sublinhados. Qualquer outro caractere é recusado com uma mensagem.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207-pt.png" alt="Caixa de diálogo Adicionar usuário de um grupo com o campo Selecionar usuário e a opção Remover de outros grupos"><figcaption><p>Adicionar um usuário a um grupo. A opção <strong>Remover de outros grupos</strong> está em <strong>Não</strong> por padrão.</p></figcaption></figure>
+
 Se um usuário não consegue ver um documento ou uma ação que deveria, consulte [Resolução de problemas](troubleshooting.md).
 
 ## Acesso às abas do menu

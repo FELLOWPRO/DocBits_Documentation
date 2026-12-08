@@ -2,7 +2,7 @@
 
 Le fatture elettroniche possono contenere una categoria IVA come **S** anziché il codice fiscale dell'ERP. La **Mappatura del codice tributario** (eDoc Tax Code Mapping) definisce la conversione prevista. È distinta dalla modifica degli importi fiscali e dalle regole di validazione delle fatture elettroniche.
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-it.png" alt="Modulo di mappatura fiscale prima di salvare una voce. Alcune descrizioni delle categorie restano in inglese nell'interfaccia attuale; i codici tecnici non cambiano."><figcaption><p>Modulo di mappatura fiscale prima di salvare una voce. Alcune descrizioni delle categorie restano in inglese nell'interfaccia attuale; i codici tecnici non cambiano.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207-it.png" alt="La pagina Mappatura del codice tributario con il pulsante Aggiungi mappatura e una tabella vuota"><figcaption><p>Mappatura del codice tributario con una tabella vuota. Le voci si aggiungono con Aggiungi mappatura.</p></figcaption></figure>
 
 ## Prima di iniziare
 
@@ -10,15 +10,17 @@ Servono i permessi di amministratore; la pagina non è disponibile per gli altri
 
 ## Aggiungere una mappatura
 
-1. Apri **Settings → Document Processing → E-Documents → Mappatura del codice tributario**. La tabella elenca le voci esistenti con le colonne **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** e **Active**. Una tabella vuota mostra solo la riga di intestazione.
+1. Apri **Impostazioni → Elaborazione documenti → Documenti elettronici → Mappatura del codice tributario**. La tabella elenca le voci esistenti con le colonne **Paese delle tasse**, **Categoria IVA della fattura elettronica**, **Aliquota fiscale (%)**, **Codice fiscale ERP**, **Sotto-organizzazioni** e **Attivo**. Una tabella vuota mostra solo la riga di intestazione.
 2. Scegli **Aggiungi mappatura**.
-3. Inserisci il **Tax country** come codice ISO di due lettere, per esempio `DE`. Il campo è obbligatorio.
-4. Seleziona la **E-invoice VAT category** (predefinita **S — Standard rate**). L'elenco è fisso e contiene le dieci categorie qui sotto. Hanno significati diversi; non scambiarle per aggirare un errore.
-5. Facoltativamente inserisci l'**aliquota (Tax rate %)**. Lascialo vuoto per accettare qualsiasi aliquota di questa categoria.
-6. Inserisci il **codice fiscale ERP (ERP tax code)**. Lascialo vuoto per consentire espressamente l'esportazione della categoria originale non convertita; usalo solo se la destinazione accetta la categoria. Tali voci compaiono con un badge arancione **allowed unmapped**.
-7. Facoltativamente scegli una **Sub-Organization** (selezione singola). Lascialo vuoto per applicare la mappatura all'intera organizzazione. Per più sotto-organizzazioni, crea una voce per ciascuna.
-8. Scegli **Add**. Le nuove voci sono sempre attive; la colonna **Active** serve solo alla visualizzazione (segno di spunta verde).
+3. Inserisci il **Paese delle tasse** come codice ISO di due lettere, per esempio `DE`. Il campo è obbligatorio.
+4. Seleziona la **Categoria IVA della fattura elettronica** (predefinita **S — Standard rate**). L'elenco è fisso e contiene le dieci categorie qui sotto. Hanno significati diversi; non scambiarle per aggirare un errore.
+5. Facoltativamente inserisci l'**Aliquota fiscale (%)**. Lascialo vuoto per accettare qualsiasi aliquota di questa categoria.
+6. Inserisci il **Codice fiscale ERP**. Lascialo vuoto per consentire espressamente l'esportazione della categoria originale non convertita; usalo solo se la destinazione accetta la categoria. Tali voci compaiono con un badge arancione **allowed unmapped**.
+7. Facoltativamente scegli una **Sotto-organizzazioni** (selezione singola). Lascialo vuoto per applicare la mappatura all'intera organizzazione. Per più sotto-organizzazioni, crea una voce per ciascuna.
+8. Scegli **Aggiungi**. Le nuove voci sono sempre attive; la colonna **Attivo** serve solo alla visualizzazione (segno di spunta verde).
 9. Prova una fattura elettronica rappresentativa verso una destinazione di esportazione controllata e prova anche una mappatura mancante per verificare il percorso di errore.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207-it.png" alt="La finestra Aggiungi la mappatura dei codici fiscali prima di salvare una voce"><figcaption><p>Il modulo prima di salvare una voce.</p></figcaption></figure>
 
 | Codice | Significato |
 |---|---|
@@ -32,6 +34,8 @@ Servono i permessi di amministratore; la pagina non è disponibile per gli altri
 | O | Fuori campo di applicazione dell'imposta |
 | L | Isole Canarie (IGIC) |
 | M | Ceuta/Melilla (IPSI) |
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207-it.png" alt="L'elenco delle dieci categorie IVA della fattura elettronica aperto nella finestra Aggiungi la mappatura dei codici fiscali"><figcaption><p>L'elenco fisso delle categorie IVA.</p></figcaption></figure>
 
 Le etichette delle categorie sono mostrate in inglese in ogni lingua dell'interfaccia.
 

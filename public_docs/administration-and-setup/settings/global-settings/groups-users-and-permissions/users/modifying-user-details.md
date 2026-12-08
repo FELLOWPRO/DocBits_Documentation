@@ -2,7 +2,7 @@
 
 Usa questa pagina per modificare i dati o i diritti di un utente, per disattivare un account quando qualcuno lascia l'azienda o per rimuovere definitivamente un utente. Servono i diritti di amministratore. Apri **Impostazioni → Organizzazione e accesso → Utenti**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-it.png" alt="Elenco utenti nelle Impostazioni con le colonne Nome, Posta elettronica, Ultimo accesso, Admin, Amministratore di sistema e Attivo"><figcaption><p>Impostazioni → Organizzazione e accesso → Utenti. Fai clic su una riga per aprire l'utente oppure usa il menu Azioni della riga.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-it.png" alt="Elenco utenti con il menu Azioni della riga aperto, che mostra Modifica e Cancellare"><figcaption><p>Impostazioni → Organizzazione e accesso → Utenti. Fai clic su una riga per aprire l'utente oppure usa il menu Azioni della riga con Modifica e Cancellare.</p></figcaption></figure>
 
 ## Modificare un utente
 
@@ -29,6 +29,8 @@ Una modifica del ruolo ha effetto su ciò che l'utente può fare nelle Impostazi
 
 Fai clic su una riga per aprire la pagina di dettaglio. Mostra il nome, un badge **Attivo** o **Inattivo**, l'indirizzo e-mail e l'ultimo accesso, e offre i pulsanti **Reinvia l'e-mail per impostare la password**, **Modifica** ed **Elimina utente**. Sotto, alcune schede mostrano le informazioni dell'account (data di creazione, azienda, ruolo, se l'utente è Admin o System Admin), i gruppi e le sotto-organizzazioni a cui l'utente appartiene e l'attività recente (ultimo accesso, chi ha modificato per ultimo l'account, cronologia degli accessi).
 
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-it.png" alt="Pagina di dettaglio dell'utente con i pulsanti Reinvia l'email di impostazione della password, Modifica ed Elimina utente e le schede Informazioni sull'account, Accesso e iscrizione e Attività recenti; nome e indirizzo e-mail sono segnaposto"><figcaption><p>La pagina di dettaglio dell'utente. Nome e indirizzo e-mail sono segnaposto.</p></figcaption></figure>
+
 **Reinvia l'e-mail per impostare la password** invia un nuovo link dopo una conferma. Il link è valido per 24 ore; un link precedente resta valido. DocBits consente un'e-mail per utente e per minuto e non la invia per gli account disattivati.
 
 ## Disattivare un utente invece di eliminarlo
@@ -40,5 +42,5 @@ Quando qualcuno lascia l'azienda o è assente per un periodo lungo, disattiva **
 L'eliminazione è definitiva e rimuove l'utente dalla tua organizzazione e da tutte le sue sotto-organizzazioni. Non puoi eliminare il tuo stesso account. DocBits ti avvisa: *This will permanently remove the user and all assigned permissions. This action cannot be undone.*
 
 1. Prima di eliminare, controlla quali attività o documenti sono assegnati all'utente e affidali a un collega, così che nulla resti incompiuto.
-2. Scegli **Elimina** nel menu della riga dell'utente (oppure **Elimina utente** nella pagina di dettaglio).
+2. Scegli **Cancellare** nel menu della riga dell'utente (oppure **Elimina utente** nella pagina di dettaglio).
 3. Conferma con **Elimina utente**.

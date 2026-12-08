@@ -28,7 +28,10 @@ La tabella mostra tutte le sotto-organizzazioni esistenti con:
 |--------|-------------|
 | **Nome** | Il nome della sotto-organizzazione. |
 | **Descrizione** | Una breve descrizione dello scopo della sotto-organizzazione; mostrata come "-" se vuota. |
-| **Azioni** | Menu della riga con **Gestisci utenti**, **Modifica** ed **Elimina**. |
+| **Azioni** | Menu della riga con **Gestire gli utenti**, **Modifica** e **Cancellare**. |
+
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-it.png" alt="Elenco delle sotto-organizzazioni con il menu Azioni della riga aperto, che mostra Gestire gli utenti, Modifica e Cancellare"><figcaption><p>Il menu **Azioni** della riga con **Gestire gli utenti**, **Modifica** e **Cancellare**. Alcuni nomi e descrizioni sono segnaposto.</p></figcaption></figure>
+
 
 Usa la barra **Cerca sotto-organizzazione** per trovare le sotto-organizzazioni in base al nome; l'elenco si filtra mentre scrivi. Le colonne si possono ordinare e riordinare trascinandole; DocBits ricorda il tuo ordinamento.
 
@@ -49,22 +52,24 @@ La creazione di una sotto-organizzazione aggiunge solo nome e descrizione; non c
 
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization.png" alt="Finestra per la creazione di una sotto-organizzazione con i campi Nome e Descrizione"><figcaption><p>La finestra per creare una sotto-organizzazione.</p></figcaption></figure>
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-it.png" alt="Finestra Creare una nuova sotto-organizzazione con un trattino nel nome e il messaggio di convalida Il campo può contenere solo caratteri"><figcaption><p>Un nome con un carattere non consentito, qui un trattino, viene rifiutato con un messaggio sotto il campo.</p></figcaption></figure>
+
 ## Gestire gli utenti di una sotto-organizzazione
 
-Scegli **Gestisci utenti** nel menu **Azioni** della riga per vedere gli utenti della sotto-organizzazione. La finestra ha un campo di ricerca per il nome utente e un pulsante **Aggiungi utente**.
+Scegli **Gestire gli utenti** nel menu **Azioni** della riga per vedere gli utenti della sotto-organizzazione. La finestra ha un campo di ricerca per il nome utente e un pulsante **Aggiungi utente**.
 
 <figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization-20261207.png" alt="Elenco degli utenti di una sotto-organizzazione"><figcaption><p>Gli utenti di una sotto-organizzazione.</p></figcaption></figure>
 
-Per aggiungere un utente, selezionalo nella finestra **Aggiungi utente**. L'opzione **Rimuovi dalle altre sotto-organizzazioni** decide se l'utente viene tolto contemporaneamente dalle sue altre sotto-organizzazioni; lasciala disattivata se l'utente deve lavorare in più unità.
+Per aggiungere un utente, selezionalo nella finestra **Aggiungi utente**. L'opzione **Rimuovere da altre sotto-organizzazioni** decide se l'utente viene tolto contemporaneamente dalle sue altre sotto-organizzazioni; lasciala disattivata se l'utente deve lavorare in più unità.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Finestra per aggiungere un utente a una sotto-organizzazione con l'opzione di rimuovere l'utente dalle altre sotto-organizzazioni"><figcaption><p>Aggiungere un utente a una sotto-organizzazione.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-it.png" alt="Finestra Aggiungi utente sopra l'elenco utenti di una sotto-organizzazione, con il campo Selezionare l'utente e la casella Rimuovere da altre sotto-organizzazioni"><figcaption><p>Aggiungere un utente a una sotto-organizzazione. I nomi nell'elenco dietro la finestra sono segnaposto.</p></figcaption></figure>
 
 Per togliere un utente dalla sotto-organizzazione, apri il menu della riga dell'utente nella finestra e scegli **Elimina**. In questo modo viene rimossa solo l'assegnazione; l'account utente resta. Gli account utente stessi (nome, diritti, stato attivo) si modificano nella pagina [Utenti](../users/README.md).
 
 ## Modificare o eliminare una sotto-organizzazione
 
 * **Modifica** nel menu **Azioni** della riga cambia **Nome** e **Descrizione**.
-* **Elimina** chiede una conferma prima di rimuovere la sotto-organizzazione. La sotto-organizzazione viene contrassegnata come eliminata e scompare dall'elenco, ma insieme a essa nulla viene spostato o eliminato: assegnazioni degli utenti, documenti e configurazione non vengono migrati. Un utente che attualmente lavora nella sotto-organizzazione eliminata viene riportato all'organizzazione principale. In questa pagina non puoi annullare l'eliminazione, perciò controlla quali utenti e documenti appartengono all'unità prima di eliminarla.
+* **Cancellare** chiede una conferma prima di rimuovere la sotto-organizzazione. La sotto-organizzazione viene contrassegnata come eliminata e scompare dall'elenco, ma insieme a essa nulla viene spostato o eliminato: assegnazioni degli utenti, documenti e configurazione non vengono migrati. Un utente che attualmente lavora nella sotto-organizzazione eliminata viene riportato all'organizzazione principale. In questa pagina non puoi annullare l'eliminazione, perciò controlla quali utenti e documenti appartengono all'unità prima di eliminarla.
 
 ## Opzione «Mostra organizzazione incrociata» (Cross)
 

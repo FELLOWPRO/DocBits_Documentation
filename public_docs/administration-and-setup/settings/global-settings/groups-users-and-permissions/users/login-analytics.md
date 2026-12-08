@@ -2,7 +2,9 @@
 
 La scheda **Accessi** mostra agli amministratori quando le persone hanno effettuato l'accesso a DocBits, come lo hanno fatto e quali tentativi sono falliti. Sostituisce la precedente pagina Analisi degli accessi; il vecchio indirizzo `/settings/login-analytics` apre questa scheda.
 
-> **Accesso:** apri **Impostazioni → Sistema e amministrazione → Attività e audit** con un account amministratore e scegli la scheda **Accessi**. Per l'ultimo accesso di un singolo utente è sufficiente la pagina [Utenti](README.md).
+> **Accesso:** apri **Impostazioni → Sistema e amministrazione → Attività e audit** con un account amministratore e scegli la scheda **Accesso**. Per l'ultimo accesso di un singolo utente è sufficiente la pagina [Utenti](README.md).
+
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-it.png" alt="Pagina Attività e audit con la scheda Accesso aperta, con il grafico Accessi giornalieri e la tabella degli accessi; i nomi utente sono segnaposto"><figcaption><p>La scheda Accesso con il grafico e la tabella. I nomi utente sono segnaposto.</p></figcaption></figure>
 
 ## Trovare gli accessi
 

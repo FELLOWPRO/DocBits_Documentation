@@ -45,7 +45,9 @@ Quando un utente tenta di fare qualcosa con un documento, DocBits verifica, nell
 
 Ogni riga della matrice è un tipo di documento (Invoice, Credit Note, Purchase Order, …).
 
-La colonna **Accesso** mostra un badge, **ENABLED** o **Disabled**, su cui si fa clic per cambiarlo. Disabilitalo e il gruppo non potrà utilizzare affatto quel tipo di documento — scompare dalla loro dashboard e la riga diventa grigia. Abilitalo e le sette colonne di azione diventano modificabili. I tipi di documento nuovi o non ancora configurati partono come Disabled con **No Access**. Ogni intestazione di colonna ha un tooltip (i) che spiega l'azione.
+La colonna **Accesso** mostra un badge, **ABILITATO** o **Disattivato**, su cui si fa clic per cambiarlo. Disabilitalo e il gruppo non potrà utilizzare affatto quel tipo di documento — scompare dalla loro dashboard e la riga diventa grigia. Abilitalo e le sette colonne di azione diventano modificabili. I tipi di documento nuovi o non ancora configurati partono come Disabled con **No Access**. Ogni intestazione di colonna ha un tooltip (i) che spiega l'azione.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-it.png" alt="Matrice del Controllo Accessi con il tooltip dell'intestazione della colonna Modifica aperto"><figcaption><p>Passa il mouse sulla (i) accanto all'intestazione di una colonna per leggere che cosa controlla l'azione.</p></figcaption></figure>
 
 | Azione | Determina se il gruppo può… |
 |--------|------------------------------|
@@ -73,7 +75,9 @@ Ogni colonna di azione è un menu a discesa. Il valore scelto risponde alla doma
 **Owner** e **Assignee** dipendono dalla *relazione tra l'utente e ogni singolo documento*, quindi due membri dello stesso gruppo possono avere diritti diversi sulla stessa fattura — vedi l'esempio pratico qui sotto.
 {% endhint %}
 
-La riga finale, **Unclassified**, riguarda i documenti che non hanno ancora un tipo di documento. È sempre abilitata, offre solo **Everyone** e **Owner** (predefinito **Owner**) e non ha colonne di approvazione.
+La riga finale, **Non classificato**, riguarda i documenti che non hanno ancora un tipo di documento. È sempre abilitata, offre solo **Everyone** e **Owner** (predefinito **Owner**) e non ha colonne di approvazione.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-it.png" alt="Fondo della matrice del Controllo Accessi con la riga Non classificato, abilitata e con il solo ambito Proprietario in cinque colonne"><figcaption><p>La riga <strong>Non classificato</strong> alla fine della matrice.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Matrice del Controllo Accessi di un gruppo"><figcaption><p>La matrice delle autorizzazioni per tipo di documento. Qui il tipo <strong>Invoice</strong> è abilitato e le sue azioni hanno ambiti di accesso diversi; gli altri tipi sono disabilitati.</p></figcaption></figure>
 

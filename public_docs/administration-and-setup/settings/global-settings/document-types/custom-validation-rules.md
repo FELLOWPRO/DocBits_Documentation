@@ -39,7 +39,7 @@ Aangepaste validatieregels worden **per documenttype** ingeschakeld. Er is geen 
 3. Open het gedeelte **Aangepaste validatieregels** en zet de schakelaar aan.
 4. Klik op **Validatieregels beheren** om de regellijst te openen.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="De regelschakelaars in de aanvullende instellingen van een documenttype"><figcaption><p>De schakelaars voor Manage Layouts, Custom Validation Rules en Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-nl.png" alt="De regelschakelaars in de aanvullende instellingen van een documenttype: Lay-outs beheren, Aangepaste validatieregels en Transformatieregels"><figcaption><p>De schakelaars voor Lay-outs beheren, Aangepaste validatieregels en Transformatieregels</p></figcaption></figure>
 
 Vanaf nu toont de kaart van het documenttype ook een link **Validation Rules**.
 
@@ -53,7 +53,7 @@ Vanaf nu toont de kaart van het documenttype ook een link **Validation Rules**.
 
 **Document Types → (documenttype) → Validation Rules** toont alle regels van het documenttype.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-nl.png" alt="Beheer van validatieregels met afgeschermde geconfigureerde namen. Relatieve datumaanduidingen blijven in deze productweergave Duitstalig."><figcaption><p>Beheer van validatieregels met afgeschermde geconfigureerde namen. Relatieve datumaanduidingen blijven in deze productweergave Duitstalig.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-nl.png" alt="De lijst met validatieregels van een documenttype met rangnummers, filters en het rijmenu van een regel"><figcaption><p>De lijst met validatieregels: rangnummer, filters bovenaan en het rijmenu van een regel (Bewerking, Duplicaat, Exporteren, Verwijderen).</p></figcaption></figure>
 
 Elke kaart toont de naam en beschrijving van de regel en de badges voor het **niveau** (Header / Line / Table / Field group), de **ernst** (Error / Warning), het **veld** waaraan de fout is gekoppeld en de **bron**. Gebruik de schakelaar rechts om een regel te activeren of te deactiveren en het menu **⋮** om de regel te bewerken, te dupliceren, te exporteren of te verwijderen. Filter de lijst op niveau (**All / Header / Line / Table / Field group**) en op status (**All / Active / Inactive**), of doorzoek hem. Elke kaart toont ook wie de regel het laatst heeft gewijzigd en wanneer. De schakelaar wordt direct opgeslagen.
 
@@ -88,7 +88,7 @@ Klik op **New rule**. De builder heeft drie stappen. **Test rule** en **Save** s
 
 ### Stap 1 — Naam en bereik
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Stap 1 van de validatieregel-builder voor een regel op een headerveld"><figcaption><p>Stap 1 voor een regel op een headerveld</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-nl.png" alt="Stap 1 van de validatieregel-builder voor een regel op een headerveld"><figcaption><p>Stap 1 voor een regel op een headerveld</p></figcaption></figure>
 
 | Instelling | Wat het doet |
 | --- | --- |
@@ -110,9 +110,11 @@ Klik op **New rule**. De builder heeft drie stappen. **Test rule** en **Save** s
 | **Gehele tabel** | eenmaal per document, waarbij alle rijen samen worden bekeken | een headerveld | totalen over de rijen (`sum()`, `count()`, `min()`, `max()`), `header.*`, `doc.*` | "De nettobedragen van de regels moeten optellen tot het nettobedrag" |
 | **Veldgroep** | eenmaal voor elke instantie van een veldgroep | de instantie van de veldgroep | de velden van de groep (`group.*`), `header.*`, `doc.*` | een controle die geldt voor elke instantie van een herhaalde veldgroep |
 
-Regels voor **Gehele tabel** bieden alleen de controle **Formula**; de andere controles zijn op dit niveau niet beschikbaar. Voor een regel voor **Veldgroep** toont stap 1 een keuzelijst **Field group** (de regel wordt in de lijst getoond met de badge *Field group · naam*).
+Regels voor **Gehele tabel** bieden alleen de controle **Formula**; de andere controles zijn op dit niveau niet beschikbaar. Voor een regel voor **Veldgroep** toont stap 1 een keuzelijst **Veldgroep** (de regel wordt in de lijst getoond met de badge *Field group · naam*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Stap 1 voor een tabelregel"><figcaption><p>Een tabelregel: de tabel en de kolom die de fout toont</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-nl.png" alt="Stap 1 van een regel voor Veldgroep met de keuzelijst Veldgroep naast de regelnaam en de regelsleutel"><figcaption><p>Stap 1 van een regel voor Veldgroep: de keuzelijst Veldgroep vervangt het doelveld. De keuzelijst is leeg wanneer geen lay-out een herhaalbare groep heeft.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-nl.png" alt="Stap 1 voor een tabelregel met de tabelnaam en de kolom die de fout toont"><figcaption><p>Een tabelregel: de tabel en de kolom die de fout toont</p></figcaption></figure>
 
 ### Stap 2 — Applies when
 
@@ -130,7 +132,7 @@ Voorwaarden worden uitgebreid uitgelegd — elk veld, elke operator en elke verg
 
 Kies één controle. De instellingen onder de kaarten veranderen met de controle die u kiest.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step3-checks.png" alt="Stap 3 met de controle Required geselecteerd"><figcaption><p>De zeven controles. Required heeft geen verdere instellingen nodig</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-nl.png" alt="Stap 3 met de controle Required geselecteerd"><figcaption><p>De zeven controles. Required heeft geen verdere instellingen nodig</p></figcaption></figure>
 
 #### Required — veld moet een waarde hebben
 
@@ -146,7 +148,7 @@ Gebruik het samen met **Van toepassing wanneer** om een veld **voorwaardelijk** 
 
 Een rekenkundige vergelijking. De expressie bevat precies **één** vergelijking (`==`, `!=`, `>`, `>=`, `<`, `<=`); beide zijden mogen `+ - * /`, getallen, haakjes en veldverwijzingen gebruiken.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-formula.png" alt="Een Formula-controle"><figcaption><p>Een formule voor de hele tabel met een tolerantie en plaatsaanduidingen in het bericht</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-nl.png" alt="Een Formula-controle"><figcaption><p>Een formule voor de hele tabel met een tolerantie en plaatsaanduidingen in het bericht</p></figcaption></figure>
 
 * Klik op de chips onder de expressie om functies en veldvoorvoegsels in te voegen: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Terwijl u een veldnaam typt, opent zich een lijst met passende velden.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` werken over alle rijen en zijn alleen beschikbaar op het niveau **Gehele tabel**. `count()` telt de rijen waarin de kolom gevuld is.
@@ -185,7 +187,7 @@ De waarde moet een getal zijn tussen **Minimum** en **Maximaal** (beide inbegrep
 
 De grenzen zelf voert u in als gewone getallen: een optioneel teken en cijfers, waarbij een komma als decimaalteken wordt geaccepteerd (`0,5`). Duizendscheidingstekens, exponenten en woorden worden bij het opslaan geweigerd, met de melding dat de grens geen getal is. Vul minstens één grens in, want een bereik zonder minimum en maximum wordt niet opgeslagen, en houd het minimum gelijk aan of lager dan het maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-range.png" alt="Een Range-controle"><figcaption><p>Range met alleen een minimum: hoeveelheden moeten minstens 0.01 zijn</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-nl.png" alt="Een Range-controle"><figcaption><p>Range met alleen een minimum: hoeveelheden moeten minstens 0.01 zijn</p></figcaption></figure>
 
 #### Compare fields — bijv. vervaldatum ≥ factuurdatum
 
@@ -230,9 +232,9 @@ Het resultaat is een van drie uitkomsten:
 | **Regel aangenomen** | De voorwaarde kwam overeen en de controle slaagde. Tabelregels tonen het resultaat per rij ("4 of 4 checked rows passed"). |
 | **Regel overgeslagen — bereik niet overeenkomend** | De voorwaarde *Applies when* was onwaar voor dit document, dus er is niets gecontroleerd en er is geen fout gemeld. |
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-test-dialog.png" alt="Test rule: regel mislukt"><figcaption><p>De Duitse factuur heeft geen btw-nummer van de leverancier: de regel mislukt met het geconfigureerde bericht</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-nl.png" alt="Test rule: regel mislukt"><figcaption><p>De Duitse factuur heeft geen btw-nummer van de leverancier: de regel mislukt met het geconfigureerde bericht</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test rule: regel overgeslagen"><figcaption><p>Dezelfde regel met de drempel verhoogd naar 1000: de factuur (469.18) valt buiten het bereik, dus de regel wordt overgeslagen</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-nl.png" alt="Test rule: regel overgeslagen"><figcaption><p>Dezelfde regel met de drempel verhoogd naar 1000: de factuur (469.18) valt buiten het bereik, dus de regel wordt overgeslagen</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test rule: resultaten per rij"><figcaption><p>Een tabelregel rapporteert elke gecontroleerde rij</p></figcaption></figure>
 

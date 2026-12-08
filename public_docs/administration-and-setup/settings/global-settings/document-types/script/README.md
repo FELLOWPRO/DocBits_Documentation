@@ -1,6 +1,6 @@
 # Script
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-nl.png" alt="Scriptlijst van een documenttype met de scriptkaarten, de zoek- en filterbediening en de knop Nieuw"><figcaption><p>De scriptlijst van een documenttype.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-nl.png" alt="De scriptlijst van een documenttype met de scriptkaarten, de zoekbalk met filterknop, de statusfilters, de sorteerknoppen en de knop Nieuw"><figcaption><p>De scriptlijst van een documenttype.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits-scripts uitgelegd: eigen logica automatiseren in uw documentworkflow

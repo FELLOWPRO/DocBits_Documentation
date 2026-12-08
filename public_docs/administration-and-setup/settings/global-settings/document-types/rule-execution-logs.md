@@ -29,7 +29,7 @@ De pagina is alleen-lezen. Items exporteren, wijzigen of verwijderen is niet mog
 
 ## Zoeken en filteren
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-nl.png" alt="De pagina Regeluitvoeringslogboeken met de zoekfilters Find by, Rule Type, Outcome, Executed, From Date en To Date boven de tabel met logitems"><figcaption><p>De pagina Regeluitvoeringslogboeken: filters bovenaan, één rij per evaluatie eronder. Zolang u niet zoekt, vertelt de tabel wat u moet invoeren.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-nl.png" alt="De pagina Logboeken van regeluitvoering met de zoekfilters Zoek via, Regeltype, Resultaat, Uitgevoerd, Vanaf datum en Tot nu toe boven de tabel met logitems"><figcaption><p>De pagina Logboeken van regeluitvoering: filters bovenaan, één rij per evaluatie eronder. Zolang u niet zoekt, vertelt de tabel wat u moet invoeren.</p></figcaption></figure>
 
 De kop toont de titel, het documenttype en, na een geldige zoekopdracht, het aantal logitems. Met de verversknop laadt u de lijst opnieuw.
 

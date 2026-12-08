@@ -8,6 +8,8 @@ Mit diesen Karten legen Sie fest, **welche E-Rechnungen Sie überhaupt akzeptier
 
 Die Karte **Validierungs-Setup** zeigt Ihr aktuelles Validierungsprofil und seinen Status (zum Beispiel **Gespeichert** und _B2G — Öffentlicher Sektor_). Klicken Sie auf **Antworten bearbeiten**, um den Setup-Assistenten zu starten. Der Assistent hat zwei Schritte: **Einrichten** und **Prüfen**.
 
+<figure><img src="../../../../../.gitbook/assets/einvoice-wizard-step1-20261207-de.png" alt="Schritt Einrichten des Validierungs-Assistenten mit den fünf Schnellprofilen"><figcaption><p>Schritt 1 des Assistenten: die fünf Schnellprofile.</p></figcaption></figure>
+
 Im Schritt **Einrichten** wählen Sie eines von fünf Schnellprofilen:
 
 | Schnellprofil | Geschäftliche Situation | Was es festlegt |
@@ -53,9 +55,9 @@ Die Karte **Akzeptierte ZUGFeRD / Factur-X Profile** funktioniert wie die Versio
 
 Ein Dokument, das ein Profil außerhalb Ihrer Auswahl angibt, wird mit `VAL-PROFILE-NOT-ALLOWED` abgelehnt. Reine XRechnung-UBL-Dateien sind nicht betroffen. Wählen Sie **Alle akzeptieren** oder markieren Sie die Profile und wählen Sie **Speichern**. Akzeptieren Sie die Profile, die Ihre Lieferanten tatsächlich senden und die Ihr Prozess verarbeiten kann. Die mit **nicht EN 16931** gekennzeichneten Profile enthalten nicht alle Daten des europäischen Standards; Dokumente in diesen Profilen müssen daher eventuell manuell ergänzt werden.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-setup-versions-de-20261104.png" alt="Akzeptierte XRechnung-Versionen"><figcaption><p>Akzeptierte XRechnung-Versionen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-setup-versions-20261207-de.png" alt="Die Karte Validierungs-Setup und die Karte Akzeptierte XRechnung-Versionen mit den Versions-Kontrollkästchen"><figcaption><p>Akzeptierte XRechnung-Versionen.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-profiles-severity-de-20261104.png" alt="Akzeptierte ZUGFeRD- und Factur-X-Profile"><figcaption><p>Akzeptierte ZUGFeRD- und Factur-X-Profile.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-profiles-20261207-de.png" alt="Die Karte Akzeptierte ZUGFeRD / Factur-X Profile mit den Profil-Kontrollkästchen"><figcaption><p>Akzeptierte ZUGFeRD- und Factur-X-Profile.</p></figcaption></figure>
 
 ## Schweregrade
 
@@ -63,9 +65,9 @@ Jede Validierungsregel hat einen **Schweregrad**, der bestimmt, was beim Auslös
 
 | Schweregrad | Auswirkung |
 | --- | --- |
-| **Fatal** | Beendet die Validierung sofort. Keine weitere Prüfung läuft. Ob das Dokument blockiert wird, hängt zusätzlich von der Einstellung **Blockierend** des Dokumenttyps ab. |
+| **Kritischer Fehler** | Beendet die Validierung sofort. Keine weitere Prüfung läuft. Ob das Dokument blockiert wird, hängt zusätzlich von der Einstellung **Blockierend** des Dokumenttyps ab. |
 | **Fehler** | Das Dokument wird abgelehnt. Andere Befunde desselben Dokuments werden weiterhin angezeigt, und der Lieferant wird benachrichtigt, wenn das eingeschaltet ist. Ist **Blockierend** für den Dokumenttyp aus, wird das Dokument nicht gestoppt. |
 | **Warnung** | Erscheint im Prüfbericht, das Dokument durchläuft die Pipeline jedoch normal. |
-| **Info** | Nur zur Information erfasst. Es lehnt das Dokument weder ab noch blockiert es. |
+| **Hinweis** | Nur zur Information erfasst. Es lehnt das Dokument weder ab noch blockiert es. |
 
 Weiter: [Regel-Schweregrade](validation-rule-severities.md) und [Prüfung je Dokumenttyp](validation-per-document-type.md).

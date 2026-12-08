@@ -2,7 +2,7 @@
 
 E-Rechnungen können eine Umsatzsteuerkategorie wie **S** statt des Steuercodes des ERP enthalten. Das **eDoc Steuercode-Mapping** definiert die vorgesehene Umsetzung. Es ist von der Bearbeitung von Steuerbeträgen und von den E-Rechnungs-Prüfregeln getrennt.
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-de.png" alt="Das Formular für das Steuercode-Mapping, bevor ein Eintrag gespeichert wurde."><figcaption><p>Das Formular für das Steuercode-Mapping, bevor ein Eintrag gespeichert wurde.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207-de.png" alt="Die Seite Steuercode-Mapping mit der Schaltfläche Mapping hinzufügen und einer leeren Tabelle"><figcaption><p>Steuercode-Mapping mit leerer Tabelle. Einträge fügen Sie mit „Mapping hinzufügen“ hinzu.</p></figcaption></figure>
 
 ## Voraussetzungen
 
@@ -10,14 +10,18 @@ Sie benötigen Administratorrechte; die Seite steht anderen Benutzern nicht zur 
 
 ## Zuordnung hinzufügen
 
-1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → E-Dokumente → Steuercode-Mapping**. Die Tabelle listet vorhandene Einträge mit den Spalten **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** und **Active**. Eine leere Tabelle zeigt nur die Kopfzeile.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → E-Dokumente → Steuercode-Mapping**. Die Tabelle listet vorhandene Einträge mit den Spalten **Steuerland**, **E-Rechnungs-Steuerkategorie**, **Steuersatz (%)**, **ERP-Steuercode**, **Unter-Organisationen** und **Aktiv**. Eine leere Tabelle zeigt nur die Kopfzeile.
 2. Wählen Sie **Mapping hinzufügen**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207-de.png" alt="Der Dialog Steuercode-Mapping hinzufügen, bevor ein Eintrag gespeichert wurde"><figcaption><p>Das Formular, bevor ein Eintrag gespeichert wurde.</p></figcaption></figure>
 3. Geben Sie das **Steuerland** als zweistelligen ISO-Code ein, beispielsweise `DE`. Das Feld ist ein Pflichtfeld.
 4. Wählen Sie die **E-Rechnungs-Steuerkategorie** (Standard: **S — Standard rate**). Die Liste ist fest vorgegeben und enthält die zehn Kategorien unten. Sie haben unterschiedliche Bedeutungen; tauschen Sie sie nicht aus, um eine Fehlermeldung zu umgehen.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207-de.png" alt="Die Liste der zehn E-Rechnungs-Steuerkategorien im Dialog Steuercode-Mapping hinzufügen"><figcaption><p>Die fest vorgegebene Liste der Umsatzsteuerkategorien.</p></figcaption></figure>
 5. Geben Sie optional den **Steuersatz (%)** ein. Leer bedeutet: jeder Steuersatz dieser Kategorie.
 6. Geben Sie den **ERP-Steuercode** ein. Leer bedeutet, dass die Rohkategorie ausdrücklich unverändert exportiert werden darf; verwenden Sie dies nur, wenn das Ziel die Kategorie akzeptiert. Solche Einträge erscheinen mit einem orangefarbenen Badge **Ohne Mapping erlaubt**.
-7. Wählen Sie optional genau eine **Unterorganisation** (Einfachauswahl). Leer bedeutet: Das Mapping gilt für die gesamte Organisation. Für mehrere Unterorganisationen legen Sie je einen Eintrag an.
-8. Wählen Sie **Hinzufügen**. Neue Einträge sind immer aktiv; die Spalte **Active** dient nur der Anzeige (grünes Häkchen).
+7. Wählen Sie optional genau eine der **Unter-Organisationen** (Einfachauswahl). Leer bedeutet: Das Mapping gilt für die gesamte Organisation. Für mehrere Unterorganisationen legen Sie je einen Eintrag an.
+8. Wählen Sie **Hinzufügen**. Neue Einträge sind immer aktiv; die Spalte **Aktiv** dient nur der Anzeige (grünes Häkchen).
 9. Testen Sie eine repräsentative E-Rechnung mit einem kontrollierten Exportziel und testen Sie auch ein fehlendes Mapping, um den Fehlerfall zu prüfen.
 
 | Code | Bedeutung |

@@ -6,7 +6,7 @@ Os administradores podem escolher quais tipos de documento ficam disponíveis pa
 2. Encontre o tipo de documento, por exemplo **Fatura**, em **Tipos de documento padrão** ou **Tipos de documentos personalizados**.
 3. Use a chave chamada **Ativar** no cartão desse tipo. Uma chave colorida significa que o tipo está ativo; uma chave cinza significa que ele está inativo. Aguarde a mensagem de confirmação antes de sair da página. Não há um botão Salvar separado para essa chave.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-pt.png" alt="Cartões de tipos de documentos com a chave Ativar ao lado do nome do tipo de documento"><figcaption><p>A chave Ativar em cada cartão de tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pt.png" alt="Página Tipos de documentos com os cartões dos tipos de documento padrão e a chave Ativar ao lado de Extração em cada cartão"><figcaption><p>A chave Ativar em cada cartão de tipo de documento.</p></figcaption></figure>
 
 A chave **Extração** ao lado de **Ativar** é uma configuração diferente. Ela seleciona o modo de extração (Flex ou Fix) e só pode ser alterada em tipos personalizados; não ativa nem desativa o tipo de documento. O ícone de engrenagem abre mais configurações para esse tipo. Os links abaixo do nome do tipo abrem seus layouts, campos, tabelas, scripts e outras áreas de configuração disponíveis.
 

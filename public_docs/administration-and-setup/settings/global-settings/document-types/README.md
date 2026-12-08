@@ -8,7 +8,7 @@ Um tipo de documento informa ao DocBits que tipo de documento ele está processa
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-page-en-20261014.png" alt="A página Tipos de documentos nas configurações do DocBits: tipos de documento padrão (Fatura, Nota de crédito, Nota de entrega, Confirmação de pedido, Pedido de compra, Contrato) e tipos de documentos personalizados, cada cartão com as chaves Ativar e Extração, uma engrenagem de configurações e links para Layouts, Campos, Tabelas, Regras de Validação, Regras de Transformação, Roteiros, Treinamento de modelo, E-Doc, Subtipos de documentos e Registros"><figcaption><p>A página Tipos de documentos. Cada cartão traz as chaves Ativar e Extração, a engrenagem de configurações e os links de configuração descritos abaixo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pt.png" alt="A página Tipos de documentos com a seção Tipos de documento padrão: os cartões Fatura, Nota de Crédito, Nota de entrega, Confirmação do pedido, Contrato e Imposto de retenção total, cada um com o selo Padrão, as chaves Ativar e Extração, uma engrenagem de configurações e links de configuração como Layouts, Campos, Tabelas e Subtipos de documentos"><figcaption><p>A página Tipos de documentos. Cada cartão traz as chaves Ativar e Extração, a engrenagem de configurações e os links de configuração descritos abaixo.</p></figcaption></figure>
 
 ## Visão geral
 
@@ -16,6 +16,8 @@ A página Tipos de documentos lista todos os tipos de documento reconhecidos e p
 
 * **Tipos de documento padrão**: Tipos pré-configurados fornecidos pelo DocBits (por exemplo, Fatura, Nota de crédito, Nota de entrega, Confirmação de pedido, Pedido de compra e Contrato; a lista exata depende da sua organização). Cada cartão traz um selo **Padrão**. Esses tipos não podem ser excluídos. Os tipos que não estão disponíveis para o seu grupo de usuários não são exibidos.
 * **Tipos de documentos personalizados**: Tipos que você cria para as suas necessidades de negócio específicas. Um cartão personalizado mostra, além disso, um ícone de lixeira para excluir o tipo. Um tipo personalizado não pode ser renomeado depois de criado.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-pt.png" alt="A seção Tipos de documentos personalizados da página Tipos de documentos com o botão Novo; cada cartão personalizado mostra as chaves Ativar e Extração, a engrenagem de configurações e um ícone de lixeira"><figcaption><p>A seção Tipos de documentos personalizados. Ao contrário dos tipos padrão, cada cartão personalizado tem um ícone de lixeira.</p></figcaption></figure>
 
 ## Controles de cada tipo de documento
 
@@ -90,6 +92,8 @@ Somente os tipos de documentos personalizados podem ser excluídos. Os tipos pad
 
 1. No cartão do tipo personalizado, clique no ícone de lixeira.
 2. Confirme a caixa de diálogo **Tem certeza?** com **Excluir**. Não há como desfazer na interface.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-pt.png" alt="A caixa de diálogo de confirmação Tem certeza? Confirme sua seleção! com os botões Cancelar e Excluir sobre a página Tipos de documentos"><figcaption><p>A exclusão de um tipo personalizado pede uma confirmação. Cancelar deixa o tipo inalterado.</p></figcaption></figure>
 
 A exclusão remove o tipo junto com seus grupos de campos, campos, regras de validação de campos, tabelas e colunas de tabela. Ela não verifica se existem documentos desse tipo, e os documentos existentes não são alterados nem removidos. Desative o tipo em vez de excluí-lo se você só quer interromper o processamento, pois desativar mantém toda a configuração (consulte [Ativar ou desativar um tipo de documento](activation.md)).
 

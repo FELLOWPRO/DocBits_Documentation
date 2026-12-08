@@ -4,7 +4,7 @@
 
 **Mais configurações** reúne as opções que pertencem a um tipo de documento, por exemplo a Fatura. Uma configuração que você ativa aqui se aplica somente a esse tipo de documento. A página é composta por cartões recolhíveis, um por tema. Abra um cartão para ver as configurações dele.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-pt.png" alt="A página Mais configurações do tipo de documento Fatura com dez cartões recolhidos, de Ordem de compra a Detecção de duplicatas"><figcaption><p>Os cartões da página Mais configurações, todos recolhidos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-pt.png" alt="A página Mais configurações do tipo de documento Fatura com onze cartões recolhidos, de Ordem de compra a Detecção de duplicatas"><figcaption><p>Os cartões da página Mais configurações, todos recolhidos.</p></figcaption></figure>
 
 ## Como Acessar
 
@@ -31,7 +31,7 @@ O caminho de navegação no topo da página mostra o percurso até **Mais config
 
 O cartão **Ordem de compra** (**Conciliação e Validação de Pedidos de Compra**) controla como os documentos deste tipo são correspondidos aos pedidos de compra.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-pt.png" alt="O cartão Ordem de compra com seus interruptores"><figcaption><p>O cartão Ordem de compra com suas opções.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pt.png" alt="O cartão Ordem de compra aberto, com seus interruptores, a configuração de tolerância PO e o Mapa de Números de Itens do Fornecedor"><figcaption><p>O cartão Ordem de compra com suas opções.</p></figcaption></figure>
 
 * [**Ordem de compra**](purchase-order/purchase-order.md): Alterna se o documento é processado na tela de Correspondência de Ordem de Compra. Você também pode especificar em qual quantidade a correspondência se baseia.
 * [**PO corresponde ao lado do servidor**](purchase-order/purchase-order-matching-rules.md): Faz a correspondência com o conjunto de regras configurável. **Configurar regras de correspondência de pedidos de compra** abre a [página de regras](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Três cartões ficam logo abaixo do cartão Ordem de compra:
 
 O cartão **Aprovação e Rejeição** contém o fluxo de aprovação e os formulários que os usuários veem ao revisar ou rejeitar um documento.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-pt.png" alt="O cartão Aprovação e Rejeição"><figcaption><p>O cartão Aprovação &#x26; Rejeição.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-pt.png" alt="O cartão Aprovação e Rejeição aberto, com os interruptores do fluxo de aprovação"><figcaption><p>O cartão Aprovação &#x26; Rejeição.</p></figcaption></figure>
 
 * **Aprovar antes de exportar**: Os documentos precisam ser aprovados antes de poderem ser exportados; até lá, aguardam um revisor. **Formulário de Aprovação de Design** abre o **Construtor de layout** para a tela de aprovação. Certifique-se de que existem revisores e permissões antes de ativá-lo.
 * **Aprovar antes da exportação V2**: Ativa a Aprovação V2, que suporta campos dinâmicos no lugar de campos estáticos. Aparece apenas enquanto **Aprovar antes de exportar** está ativado.
@@ -112,9 +112,11 @@ O cartão **Validação de faturas eletrônicas** ativa a validação das fatura
 
 O cartão **Validação do valor total** define o rigor com que o valor total calculado de um documento é comparado com o extraído: uma correspondência exata ou uma tolerância como valor ou percentagem. O cartão é exibido para Fatura, Confirmação de pedido, Nota de crédito e Pedidos de clientes. Veja [Validação do valor total](total-amount-validation.md).
 
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-pt.png" alt="O cartão Validação do valor total aberto, com o interruptor de tolerância, Diferença máxima e Unidade"><figcaption><p>O cartão Validação do valor total.</p></figcaption></figure>
+
 ## Configurações de exportação
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-pt.png" alt="O cartão Configurações de exportação"><figcaption><p>O cartão Configurações de exportação.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-pt.png" alt="O cartão Configurações de exportação aberto, com Exportação múltipla e Exportar em formato PDF"><figcaption><p>O cartão Configurações de exportação.</p></figcaption></figure>
 
 * **Exportação múltipla**: Permite mais de uma configuração de exportação para o tipo de documento. Está desativado por padrão; sem ele, uma segunda configuração de exportação para o mesmo tipo de documento é recusada. Use-o de forma deliberada: várias configurações que exportam para o mesmo ERP podem criar lançamentos duplicados.
 * **Exportar em formato PDF**: **Formato de arquivo de exportação** define o formato PDF usado quando os documentos são exportados, por exemplo **Documento original**.

@@ -53,6 +53,8 @@
 
 > **警告：** 在此对话框中点击 **Confirm** 会为您的组织创建或更改真实的订阅。请勿将其用于浏览页面。
 
+<figure><img src="../../../.gitbook/assets/subscriptions-actions-menu-20261207-zh.png" alt="功能订阅中已打开某个应用的行动菜单"><figcaption><p>某个应用的行动菜单。请勿仅为了浏览而在计划对话框中使用确认。</p></figcaption></figure>
+
 处于取消状态的订阅在其结束日期之前仍然有效。取消某个您的流程所依赖的应用之前，请先检查结束日期。
 
 ## Usage analytics
@@ -82,6 +84,8 @@
 
 **Subscription Usage** 部分（副标题：Monitor your token and workflow usage）起初是折叠的。展开后可查看您的组织在某个期间内的消耗。
 
+<figure><img src="../../../.gitbook/assets/subscriptions-usage-20261207-zh.png" alt="已展开的订阅使用情况部分，表格按类型、期间和令牌显示用量"><figcaption><p>已展开的 Subscription Usage 部分。</p></figcaption></figure>
+
 | 列 | 说明 |
 | --- | --- |
 | **Type** | 用量类别。**Document** 始终会列出。只有当组织启用了相应功能时，才会列出 **Workflow**、**Advanced Workflow** 和 **DocNet**。 |
@@ -90,3 +94,5 @@
 | **Remaining tokens** | 您当前有效订阅的剩余额度。该值与所选期间无关，如果使用的令牌多于包含的数量，则可能为负数。 |
 
 默认情况下，表格涵盖当前日历月。使用 **Select** 打开日历并选择其他范围，然后用 **OK** 确认（或用 **Close** 退出）。选择单个日期时，只报告该日。要排序，请点击 **Type**、**From**、**To** 或 **Remaining tokens** 标签旁边的小上下箭头；点击标签本身不会排序。
+
+<figure><img src="../../../.gitbook/assets/subscriptions-usage-calendar-20261207-zh.png" alt="打开了选择日历的订阅使用情况表格"><figcaption><p>用于选择其他期间的选择日历。</p></figcaption></figure>

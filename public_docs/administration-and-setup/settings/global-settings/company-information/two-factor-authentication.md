@@ -20,7 +20,7 @@
 2. 打开 **双因素身份验证** 部分。
 3. 开启 **要求所有成员启用双因素身份验证**，然后点击 **保存**。
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-zh.png" alt="组织的双因素身份验证要求。"><figcaption><p>组织的双因素身份验证要求。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-zh.png" alt="已展开的双因素身份验证部分，包含要求开关和 MFA 使用情况面板"><figcaption><p>双因素身份验证部分：要求开关和使用情况面板。</p></figcaption></figure>
 
 保存后，该要求适用于每一次密码登录。此后：
 

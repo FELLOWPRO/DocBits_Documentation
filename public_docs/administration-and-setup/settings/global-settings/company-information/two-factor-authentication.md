@@ -20,7 +20,7 @@ Essa configuração fica em **Configurações → Organização e Acesso → Inf
 2. Abra a seção **Autenticação de dois fatores**.
 3. Ative **Exigir autenticação de dois fatores para todos os membros** e clique em **Salvar**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-pt.png" alt="Requisito de autenticação de dois fatores na organização."><figcaption><p>Requisito de autenticação de dois fatores na organização.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-pt.png" alt="Seção Autenticação de dois fatores expandida com a chave de exigência e o painel de adoção do MFA"><figcaption><p>A seção Autenticação de dois fatores: a chave de exigência e o painel de adoção.</p></figcaption></figure>
 
 Depois de salvar, a exigência se aplica a todos os logins com senha. A partir de então:
 

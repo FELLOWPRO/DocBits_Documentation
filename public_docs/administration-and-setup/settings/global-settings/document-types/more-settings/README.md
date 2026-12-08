@@ -4,7 +4,7 @@
 
 **Meer instellingen** bevat de opties die bij één documenttype horen, bijvoorbeeld de factuur. Een instelling die je hier inschakelt, geldt alleen voor dat documenttype. De pagina bestaat uit uitklapbare kaarten, één per onderwerp. Open een kaart om de instellingen ervan te zien.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-nl.png" alt="De kaarten van de pagina Meer instellingen voor het documenttype Factuur"><figcaption><p>De kaarten van de pagina Meer instellingen, allemaal ingeklapt.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-nl.png" alt="De pagina Meer instellingen van het documenttype Factuur met elf ingeklapte kaarten: Inkooporder, Lay-outs beheren, Aangepaste validatieregels, Transformatieregels, Goedkeuring en afwijzing, Vertex belastingverificatie, Validatie van elektronische facturen, Tabel extractie, Validatie van het totaalbedrag, Exportinstellingen en Duplicaatdetectie"><figcaption><p>De kaarten van de pagina Meer instellingen, allemaal ingeklapt.</p></figcaption></figure>
 
 ## Toegang
 
@@ -23,7 +23,7 @@ De broodkruimel boven aan de pagina toont het pad naar **Meer instellingen**. We
 | [Vertex belastingverificatie](vertex-tax-verification.md) | Het formulier voor de Vertex-belastingverificatie ontwerpen |
 | Validatie van elektronische facturen | Validatie van XRechnung-, ZUGFeRD- en Factur-X-facturen |
 | Tabel extractie | De validatie van geëxtraheerde tabellen overslaan |
-| [Total Amount Validation](total-amount-validation.md) | Tolerantie voor de controle van het totaalbedrag |
+| [Validatie van het totaalbedrag](total-amount-validation.md) | Tolerantie voor de controle van het totaalbedrag |
 | Exportinstellingen | Meerdere exportconfiguraties, PDF-formaat, alternatieve export |
 | Duplicaatdetectie | Dubbele documenten detecteren en blokkeren |
 
@@ -31,7 +31,7 @@ De broodkruimel boven aan de pagina toont het pad naar **Meer instellingen**. We
 
 De kaart **Inkooporder** (**Afstemming en validatie van inkooporders**) bepaalt hoe documenten van dit type worden gematcht met inkooporders.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-nl.png" alt="De kaart Inkooporder met zijn schakelaars"><figcaption><p>De kaart Inkooporder met zijn opties.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-nl.png" alt="De geopende kaart Inkooporder met de schakelaars Inkooporder, PO-match serverzijde met PO-matchingregels configureren, PO-tabel in layout builder en de overige opties, met de toleranties eronder"><figcaption><p>De kaart Inkooporder met zijn opties.</p></figcaption></figure>
 
 * [**Inkooporder**](purchase-order/purchase-order.md): Schakelt in of het document wordt verwerkt in het scherm Inkoopordermatching. Je kunt ook specificeren op welke hoeveelheid de matching wordt gebaseerd.
 * [**PO-match serverzijde**](purchase-order/purchase-order-matching-rules.md): Matcht met de configureerbare regelset. **PO-matchingregels configureren** opent de [pagina met regels](purchase-order/purchase-order-matching-rules.md).
@@ -83,7 +83,7 @@ Drie kaarten staan direct onder de kaart Inkooporder:
 
 De kaart **Goedkeuring en afwijzing** bevat de goedkeuringsworkflow en de formulieren die gebruikers zien terwijl ze een document beoordelen of afwijzen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-nl.png" alt="De kaart Goedkeuring en afwijzing"><figcaption><p>De kaart Goedkeuring en afwijzing.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-nl.png" alt="De geopende kaart Goedkeuring en afwijzing met Goedkeuren vóór export ingeschakeld en de opties Goedkeuren voor export V2, Tweede goedkeuring, Goedkeuringsstempel, Goedkeuringsgeschiedenis, Ontwerp in beoordelingsformulier en Ontwerp afwijzingsformulier"><figcaption><p>De kaart Goedkeuring en afwijzing.</p></figcaption></figure>
 
 * **Goedkeuren vóór export**: Documenten moeten worden goedgekeurd voordat ze kunnen worden geëxporteerd; tot dan wachten ze op een beoordelaar. **Ontwerpgoedkeuringsformulier** opent de **Lay-outbouwer** voor het goedkeuringsscherm. Zorg dat beoordelaars en rechten bestaan voordat je de schakelaar inschakelt.
 * **Goedkeuren voor export V2**: Activeert Goedkeuring V2, die dynamische velden ondersteunt in plaats van statische. Verschijnt alleen zolang **Goedkeuren vóór export** aan staat.
@@ -111,11 +111,13 @@ De kaart **Validatie van elektronische facturen** schakelt de validatie van binn
 
 ## Controle van het totaalbedrag
 
-De kaart **Total Amount Validation** bepaalt hoe strikt het berekende totaalbedrag van een document wordt vergeleken met het geëxtraheerde: een exacte overeenkomst, of een tolerantie als bedrag of percentage. De kaart wordt getoond voor factuur, orderbevestiging, creditnota en klantorders. Zie [Total Amount Validation](total-amount-validation.md).
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-nl.png" alt="De geopende kaart Validatie van het totaalbedrag met de ingeschakelde schakelaar Houd rekening met een tolerantie voor het totale bedrag en de velden Maximale verschil en Eenheid"><figcaption><p>De kaart Validatie van het totaalbedrag met ingeschakelde tolerantie.</p></figcaption></figure>
+
+De kaart **Validatie van het totaalbedrag** bepaalt hoe strikt het berekende totaalbedrag van een document wordt vergeleken met het geëxtraheerde: een exacte overeenkomst, of een tolerantie als bedrag of percentage. De kaart wordt getoond voor factuur, orderbevestiging, creditnota en klantorders. Zie [Validatie van het totaalbedrag](total-amount-validation.md).
 
 ## Exportinstellingen
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-nl.png" alt="De kaart Exportinstellingen"><figcaption><p>De kaart Exportinstellingen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-nl.png" alt="De kaart Exportinstellingen"><figcaption><p>De kaart Exportinstellingen.</p></figcaption></figure>
 
 * **Meerdere exporten**: Staat meer dan één exportconfiguratie voor het documenttype toe. Standaard staat de schakelaar uit; zonder wordt een tweede exportconfiguratie voor hetzelfde documenttype geweigerd. Gebruik hem bewust: meerdere configuraties die naar hetzelfde ERP exporteren, kunnen dubbele boekingen veroorzaken.
 * **Exporteer naar PDF-formaat**: **Exportbestandsformaat** stelt het PDF-formaat in dat wordt gebruikt bij het exporteren van documenten, bijvoorbeeld **Origineel document**.

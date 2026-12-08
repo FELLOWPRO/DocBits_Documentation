@@ -6,7 +6,7 @@ Beheerders kunnen kiezen welke documenttypes voor hun organisatie beschikbaar zi
 2. Zoek het documenttype, bijvoorbeeld **Factuur**, onder **Standaarddocumenttypen** of **Aangepaste documenttypen**.
 3. Gebruik de schakelaar met het label **Activeren** op de kaart van dat type. Een gekleurde schakelaar betekent dat het type actief is; een grijze schakelaar betekent dat het inactief is. Wacht op de bevestigingsmelding voordat u de pagina verlaat. Voor deze schakelaar is er geen aparte knop Save.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-nl.png" alt="Kaarten van documenttypen met de schakelaar Activeren naast de naam van het documenttype"><figcaption><p>De schakelaar Activeren op elke kaart van een documenttype.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-nl.png" alt="De pagina Documenttypen met de sectie Standaarddocumenttypen: de kaarten Factuur, Creditnota, Leveringsbewijs, Orderbevestiging, Contract en Totale bronbelasting met de schakelaars Activeren en Extractie en het instellingentandwiel"><figcaption><p>De schakelaar Activeren op elke kaart van een documenttype.</p></figcaption></figure>
 
 De schakelaar **Extractie** naast **Activeren** is een andere instelling. Hiermee kiest u de extractiemodus (Flex of Fix), die alleen voor aangepaste typen kan worden gewijzigd; het activeert of deactiveert het documenttype niet. Het tandwielpictogram opent meer instellingen voor dat type. De links onder de naam van het type openen de lay-outs, velden, tabellen, scripts en andere beschikbare configuratiegebieden.
 

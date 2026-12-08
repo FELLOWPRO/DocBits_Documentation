@@ -2,7 +2,7 @@
 
 Beheerders kunnen een aangepast documenttype maken of de instellingen van een bestaand type wijzigen. Open **Instellingen → Documentverwerking → Documenttypen** (zijbalkgroep **Documentverwerking**). De pagina maakt onderscheid tussen de ingebouwde **Standaarddocumenttypen** en **Aangepaste documenttypen**.
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-nl.png" alt="De pagina Documenttypen: de sectie Standaarddocumenttypen met de kaart Factuur, met de schakelaars Activeren en Extraction, het tandwiel Meer instellingen en de koppelingen Indelingen, Velden, Tabellen, Validatieregels, Transformatieregels, Scripts, Modeltraining, E-Doc, Document-subtypen en Logboeken; de andere kaarten tonen minder koppelingen."><figcaption><p>Open via de kaart van een documenttype de instelling die u wilt wijzigen. De kaart Factuur biedt de meeste koppelingen, omdat voor dit type validatie- en transformatieregels zijn ingeschakeld.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-nl.png" alt="De pagina Documenttypen: de sectie Standaarddocumenttypen met de kaart Factuur, met de schakelaars Activeren en Extraction, het tandwiel Meer instellingen en de koppelingen Indelingen, Velden, Tabellen, Validatieregels, Transformatieregels, Scripts, Modeltraining, E-Doc, Document-subtypen en Logboeken; de andere kaarten tonen minder koppelingen."><figcaption><p>Open via de kaart van een documenttype de instelling die u wilt wijzigen. De kaart Factuur biedt de meeste koppelingen, omdat voor dit type validatie- en transformatieregels zijn ingeschakeld.</p></figcaption></figure>
 
 ## Een aangepast documenttype maken
 
@@ -22,7 +22,7 @@ Beheerders kunnen een aangepast documenttype maken of de instellingen van een be
 
 <figure><img src="../../../../.gitbook/assets/dbdc180-custom-new-nl.png" alt="Sectie Aangepaste documenttypen met de knop Nieuw"><figcaption><p>Met de knop Nieuw start u de wizard voor het maken van een aangepast documenttype.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc180-create-form-nl.png" alt="Formulier Nieuw Documenttype Maken met Naam, Tafel beschikbaar, Beschrijving, Auto, Regex en de knop Volgende"><figcaption><p>Kies het type en de herkenningsmethode voordat u op Volgende selecteert.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-create-wizard-20261207-nl.png" alt="De pagina Nieuw documenttype maken met de stappen Creëren, Uploaden en Velden en groepen, de velden Naam en Beschrijving, het selectievakje Tabel beschikbaar, de knoppen Auto en Regex en Volgende"><figcaption><p>Kies het type en de herkenningsmethode voordat u op Volgende selecteert.</p></figcaption></figure>
 
 ## Een bestaand documenttype bewerken
 

@@ -2,7 +2,7 @@
 
 Drie instellingen aan het einde van de kaart **Inkooporder** bepalen wie de snelkoppelingen voor PO-matching ziet en welke documenten na een match zelf mogen exporteren. Ze gelden telkens voor één documenttype.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-nl.png" alt="De kaart Inkooporder van de documenttype-instellingen met alle PO-opties"><figcaption><p>De kaart Inkooporder. De drie onderstaande opties zijn de laatste drie rijen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-nl.png" alt="De kaart Inkooporder van de documenttype-instellingen met alle PO-opties"><figcaption><p>De kaart Inkooporder. De drie onderstaande opties zijn de laatste drie rijen.</p></figcaption></figure>
 
 ## Automatische export toestaan voor niet-overeenkomende inkooporderregels
 

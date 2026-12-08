@@ -4,6 +4,8 @@ O fluxo do documento mostra a sequência, o estado e a duração das etapas de p
 
 ## Abrir o fluxo
 
+O caminho mais rápido é o menu **Ações** da linha no painel: escolha **Fluxo de documentos**. A entrada é apresentada para todos os documentos; consulte [Ações de linha](row-actions.md). Também pode abrir o fluxo a partir do ecrã de validação, como descrito abaixo.
+
 Encontre o documento no painel. Os valores do documento estão ocultos.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-pt.png" alt="Pesquisa do documento fictício no painel; valores ocultos."><figcaption><p>Pesquisa do documento fictício no painel; valores ocultos.</p></figcaption></figure>

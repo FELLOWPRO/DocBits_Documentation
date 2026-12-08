@@ -48,6 +48,7 @@ Para exportar dados do painel, a opção **Exportar dados do painel** na seção
   * **Apenas para Admin**: Apenas usuários com privilégios de Admin podem reiniciar documentos, independentemente das permissões concedidas a usuários não administradores.
   * **Apenas Admin e Atribuído**: Apenas usuários com privilégios de Admin e o usuário atribuído podem reiniciar o documento.
   * **Todos os usuários**: Todos os usuários que receberam as [permissões](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necessárias podem reiniciar documentos.
+  * O que um reinício descarta e quando a entrada é oferecida está descrito em [Ações de linha](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#reiniciar).
 
 * **Acesso pendente (dias)**: Define por quantos dias a pessoa a quem foi pedida uma informação no fluxo de atividade pode abrir o documento somente para leitura; depois disso, o link deixa de funcionar. O padrão é 14 dias, e o acesso também termina assim que o documento avança. Consulte [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Voltar à Validação (Documentos Exportados)**: Uma chave que permite enviar documentos exportados de volta para a validação, por exemplo para corrigir um valor após a exportação. Vem desativada por padrão.

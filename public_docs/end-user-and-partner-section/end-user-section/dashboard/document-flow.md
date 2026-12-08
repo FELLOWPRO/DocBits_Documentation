@@ -4,6 +4,8 @@
 
 ## Find the document and open its flow
 
+The quickest way is the row's **Actions** menu in the dashboard: choose **Document flow**. The entry is shown for every document; see [Row actions](row-actions.md). You can also open the flow from the validation screen as described below.
+
 Find the document in the dashboard first. The image shows the search for the synthetic example; document values in the table are hidden.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu.png" alt="Find the synthetic example document in the English dashboard; document values are hidden."><figcaption><p>Find the synthetic example document in the English dashboard; document values are hidden.</p></figcaption></figure>

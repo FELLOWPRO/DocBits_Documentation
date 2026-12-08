@@ -1,28 +1,62 @@
 # Associer les catégories de TVA des factures électroniques aux codes ERP
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-fr.png" alt="Formulaire de correspondance fiscale avant l’enregistrement. Certaines descriptions de catégories restent en anglais dans l’interface actuelle ; les codes techniques sont inchangés."><figcaption><p>Formulaire de correspondance fiscale avant l’enregistrement. Certaines descriptions de catégories restent en anglais dans l’interface actuelle ; les codes techniques sont inchangés.</p></figcaption></figure>
+Une facture électronique peut contenir une catégorie de TVA comme **S** au lieu du code fiscal de l'ERP. La **correspondance des codes fiscaux** définit la conversion prévue. Elle est distincte de la modification des montants fiscaux et des règles de validation des factures électroniques.
 
-Une facture électronique peut contenir une catégorie de TVA comme **S** au lieu du code fiscal ERP. La correspondance définit cette conversion. Elle est distincte des corrections de montants fiscaux et des règles de validation.
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-fr.png" alt="Formulaire de correspondance des codes fiscaux avant l'enregistrement d'une entrée."><figcaption><p>Formulaire de correspondance des codes fiscaux avant l'enregistrement d'une entrée.</p></figcaption></figure>
 
-## Conditions
+## Avant de commencer
 
-Vous devez avoir un accès administrateur, le pays fiscal, la catégorie et le taux de la facture ainsi qu'un code ERP valide convenu avec son administrateur. Confirmez organisation et sous-organisation. La page doit exister dans votre version.
+Vous devez disposer des droits d'administrateur ; la page n'est pas accessible aux autres utilisateurs. Les modifications ne s'appliquent qu'à l'organisation courante. Préparez le pays fiscal, la catégorie de TVA et le taux des factures concernées, ainsi que le code fiscal ERP convenu avec votre administrateur ERP.
 
-## Ajouter et contrôler
+## Ajouter une correspondance
 
-1. Ouvrez **Paramètres → Documents électroniques → Correspondance des codes fiscaux** et examinez les entrées.
-2. Choisissez **Ajouter un mappage des codes fiscaux**.
-3. Saisissez le pays fiscal avec son code ISO à deux lettres, par exemple `DE`.
-4. Choisissez la catégorie : **S** taux standard, **Z** taux zéro, **E** exonéré ou **O** hors champ fiscal. Ne les interchangez pas pour contourner une erreur.
-5. Saisissez un pourcentage pour un taux précis. Un taux vide accepte tous les taux de cette catégorie, comme indiqué dans le formulaire.
-6. Saisissez le code fiscal ERP et les sous-organisations concernées. Un code ERP vide autorise explicitement l'export de la catégorie brute ; utilisez-le seulement si la destination l'accepte.
-7. Ajoutez puis vérifiez pays, catégorie, taux, code ERP, périmètre et état actif enregistrés.
-8. Testez une facture représentative vers une destination contrôlée. Vérifiez le code réel dans l'ERP et sa réponse, ainsi que le cas d'une correspondance absente/incorrecte.
+1. Ouvrez **Paramètres → Traitement des documents → Documents électroniques → Cartographie du code fiscal**. Le tableau répertorie les entrées existantes avec les colonnes **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** et **Active**. Un tableau vide n'affiche que la ligne d'en-tête.
+2. Choisissez **Ajouter une cartographie**.
+3. Saisissez le **Tax country** avec son code ISO à deux lettres, par exemple `DE`. Le champ est obligatoire.
+4. Sélectionnez la **E-invoice VAT category** (par défaut **S — Standard rate**). La liste est fixe et contient les dix catégories ci-dessous. Elles ont des significations différentes ; ne les interchangez pas pour contourner une erreur.
+5. Saisissez éventuellement le **Tax rate (%)**. Laissez le champ vide pour accepter tous les taux de cette catégorie.
+6. Saisissez le **ERP tax code**. Laissez-le vide pour autoriser explicitement l'export de la catégorie brute sans modification ; utilisez-le seulement si la destination accepte la catégorie. Ces entrées apparaissent avec un badge orange **allowed unmapped**.
+7. Sélectionnez éventuellement une **Sub-Organization** (sélection unique). Laissez le champ vide pour appliquer la correspondance à toute l'organisation. Pour plusieurs sous-organisations, créez une entrée pour chacune.
+8. Choisissez **Add**. Les nouvelles entrées sont toujours actives ; la colonne **Active** est en lecture seule (coche verte).
+9. Testez une facture électronique représentative avec une destination d'export contrôlée, et testez aussi une correspondance absente pour vérifier le cas d'échec.
 
-Une facture allemande `S` à taux `19` exige le code configuré pour ce cas. Prenez le vrai code dans votre ERP ; un exemple n'est pas une valeur de production par défaut.
+| Code | Signification |
+|---|---|
+| S | Taux normal |
+| AA | Taux réduit |
+| Z | Taux zéro |
+| E | Exonéré de taxe |
+| AE | Autoliquidation de la TVA |
+| K | Exonéré intracommunautaire |
+| G | Exportation hors UE |
+| O | Hors champ de la taxe |
+| L | Îles Canaries (IGIC) |
+| M | Ceuta/Melilla (IPSI) |
+
+Les libellés des catégories s'affichent en anglais dans toutes les langues de l'interface.
+
+Par exemple, une facture allemande avec la catégorie `S` et le taux `19` exige le code ERP configuré pour ce cas. Prenez le code réel dans la configuration de votre ERP ; un code de démonstration n'est pas une valeur de production par défaut.
+
+## Règles de saisie
+
+* Le pays fiscal doit comporter exactement deux lettres.
+* Le code fiscal ERP peut comporter 50 caractères au maximum et ne doit pas contenir de tiret bas (`_`).
+* Il ne peut exister qu'une seule entrée active pour la même combinaison de pays, de catégorie, de taux et de sous-organisation. Sinon, DocBits refuse l'entrée avec le message « An active mapping with this key already exists ».
+
+## Quelle entrée est utilisée
+
+Lorsque plusieurs entrées correspondent à une ligne de facture, la plus spécifique l'emporte : une entrée pour la sous-organisation prévaut sur une entrée valable pour toute l'organisation, et une entrée avec un taux exact prévaut sur une entrée valable pour la catégorie seule. Si deux entrées sont aussi spécifiques l'une que l'autre, la correspondance est ambiguë et l'export s'arrête avec une erreur ; évitez donc les entrées qui se chevauchent.
+
+## Ce qui se passe à l'export
+
+Avant un export, DocBits remplace les catégories de TVA brutes (comme `S` ou `Z`) dans les champs de code fiscal et dans les colonnes fiscales des tableaux par le code fiscal ERP associé. Si une catégorie n'a pas d'entrée, l'export s'arrête avec une erreur au lieu d'envoyer un code fiscal non valide à l'ERP. Une entrée avec un code ERP vide laisse passer la catégorie brute. Les modifications ne s'appliquent qu'aux exports ultérieurs ; les exports précédents ne sont pas modifiés.
+
+## Modifier ou supprimer une correspondance
+
+Les entrées ne peuvent pas être modifiées. Pour en changer une, supprimez-la avec l'icône de corbeille rouge dans la dernière colonne (confirmez la boîte de dialogue), puis ajoutez-la de nouveau. La suppression est définitive et n'affecte que les exports futurs.
 
 ## Résoudre une erreur
 
-Comparez pays, catégorie, taux, périmètre et activation. Vérifiez la réponse d'intégration avant de répéter un export au résultat incertain. Supprimer la correspondance affecte les opérations futures, sans annuler les exports passés.
+En cas d'erreur de correspondance absente, comparez le pays, la catégorie, le taux et la sous-organisation de la facture avec vos entrées. Vérifiez la réponse de l'intégration avant de répéter un export dont le résultat côté destination est incertain.
 
-Voir [Validation des factures électroniques](validation-rules.md) et [Exportation](../export.md).
+Voir [Validation des factures électroniques](validation-rules/README.md) et [Exportation](../export.md).

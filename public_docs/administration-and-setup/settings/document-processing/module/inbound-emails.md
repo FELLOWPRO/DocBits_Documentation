@@ -58,7 +58,7 @@ To connect at the tenant (organisation) level via an Azure app registration, cho
 
 This method needs the **Inbound Emails** switch to be turned on first. Go to **Settings → Document Processing → Module → Document Integration**, open the **Document Type** card, find **Inbound Emails** and enable the toggle. The switch saves immediately.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Enabling the Inbound Emails switch"><figcaption><p>Enable <strong>Inbound Emails</strong> under Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207.png" alt="The Inbound Emails switch in the Document Type card of Settings → Module → Document Integration, switched on."><figcaption><p>Enable <strong>Inbound Emails</strong> under Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
 Once enabled, an **Inbound Emails** section appears under **Settings → Document Processing → Import**. It gives you everything needed to receive forwarded documents:
 

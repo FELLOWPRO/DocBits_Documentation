@@ -40,7 +40,7 @@ Order Intake needs the **AI Workforce** subscription.
 2. Switch on **Activate Order Intake dashboard**. "Order Intake" now appears in the sidebar.
 3. Give the clerks' role access to Order Intake under **Settings › Groups and Permissions** (administrators always have access).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-en.png" alt="Order Intake settings under Settings › Module › Order &#x26; Finance; at the end the ERP export section, here without an ERP export."><figcaption><p>Order Intake settings under Settings › Module › Order &#x26; Finance; at the end the ERP export section, here without an ERP export.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207.png" alt="The opened Order Intake card under Settings › Module › Order &#x26; Finance with the activation switch, Automation, Order requirements, Matching thresholds and the ERP export section."><figcaption><p>Order Intake settings under Settings › Module › Order &#x26; Finance; at the end the ERP export section.</p></figcaption></figure>
 
 In the same card an administrator decides how the module works. **Every switch is saved at once** with a short confirmation. Only the numbers under **Matching thresholds** (and the price tolerance) are saved with **Save**. Until you switch on **Activate Order Intake dashboard**, the card shows only a note that the module is off and nothing below the switch.
 

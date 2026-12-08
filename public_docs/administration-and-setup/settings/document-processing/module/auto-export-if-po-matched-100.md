@@ -10,6 +10,8 @@ With the switch **on**, opening the Purchase Order matching screen for an invoic
 
 The switch does **not** change automatic export during import or in a DocFlow workflow. There, the PO match result and the settings of the document type decide. For a document type, the permission **Auto Match and Export permission** (document type **More settings → Purchase Order**) is a second control for this action, so check both when an invoice is not exported as expected.
 
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207.png" alt="The Order &amp; Finance page with the open Purchase Order card; Auto Export if PO matched 100% is the first switch."><figcaption><p><strong>Auto Export if PO matched 100%</strong> is the first switch of the Purchase Order card.</p></figcaption></figure>
+
 {% hint style="warning" %}
 When this option is on, invoices that satisfy the conditions are exported without a further manual check of the PO match. Make sure your PO matching criteria are reliable before you enable it. The setting is off unless you switch it on.
 {% endhint %}

@@ -10,7 +10,7 @@ Auto Accounting needs an enabled module, accounting master data and an invoice w
 
 <figure><img src="../../../../.gitbook/assets/dbdc-174-auto-accounting-off-en.png" alt="English Order and Finance module settings with Auto accounting switched off and Type set to LN"><figcaption><p>Auto accounting is off in the English Sandbox test organisation.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc-174-auto-accounting-on-en.png" alt="English Order and Finance module settings temporarily enabled, revealing account and dimension selectors"><figcaption><p>The fields shown when the setting is enabled. It was switched off again after this capture; no accounts or dimensions were configured.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207.png" alt="The Auto accounting card with the switch on and Type M3, showing the lists Accounts, Dimension Range Dropdown, General Dropdown and PO Account List Name and the switch Clear accounting lines when tax data is edited."><figcaption><p>The fields shown when Auto accounting is on and the type is M3.</p></figcaption></figure>
 
 ## Test with a configured invoice
 

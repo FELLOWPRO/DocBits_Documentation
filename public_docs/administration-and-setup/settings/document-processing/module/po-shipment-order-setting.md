@@ -14,7 +14,7 @@ To activate this feature:
     \
 
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting.png" alt="Purchase Order section in Settings → Document Processing → Module with the PO Shipment Order switch" width="563"><figcaption><p>Settings → Document Processing → Module → Purchase Order</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207.png" alt="The Order &amp; Finance page with the open Purchase Order card; PO Shipment Order is the third switch, below PO dashboard." width="563"><figcaption><p>Settings → Module → Order &amp; Finance → Purchase Order</p></figcaption></figure></div>
 
 The switch only adds the **PO Shipment Order** panel to the Purchase Order Matching screen; it changes no data and has no effect on export. The panel needs delivery data from your ERP, so it stays empty without it. The same card holds two related switches that work independently of it: **PO dashboard** adds a Purchase Order dashboard to the left menu, and **Shipment Order Dashboard** adds a Shipment Order dashboard to the left menu.
 

@@ -46,6 +46,8 @@ Open **Settings** → **Third-party integrations** → **Vertex Tax** (sidebar g
 
 Then add an export configuration of type **Vertex** for the document type (**Settings** → **Export**). It uses a TOML mapping file.
 
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207.png" alt="The page Third-party integrations with the card Vertex Tax showing its status and host name, and the card Add integration. The host name is a placeholder."><figcaption><p>The connection to Vertex is kept under <strong>Settings → Third-party integrations</strong> (the host name is a placeholder).</p></figcaption></figure>
+
 ## Design the verification form
 
 The fields that users see on the verification screen are designed per document type.

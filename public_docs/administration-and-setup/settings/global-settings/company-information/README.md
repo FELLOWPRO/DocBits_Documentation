@@ -8,7 +8,7 @@ DocBits 中的公司信息、订阅计划与审计日志
 
 视频演示了公司信息和偏好、订阅计划、登录活动以及审计日志。
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-zh.png" alt="公司信息页面，包含公司身份、地址、法律信息和联系方式字段"><figcaption><p>设置 → 组织与访问 → 公司信息。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-zh.png" alt="公司信息页面，包含公司信息、公司偏好、电子邮件域名、发布渠道、双因素身份验证和助手各部分"><figcaption><p>设置 → 组织与访问 → 公司信息。页面加载时只展开第一部分。</p></figcaption></figure>
 
 **公司信息** 保存您组织的主数据以及几个全组织范围的开关：DocBits 如何向您交付、是否要求第二种登录验证方式，以及助手是否可用。请在 **设置 → 组织与访问 → 公司信息** 下打开此页面。选择各部分的标题即可展开或折叠；页面加载时只有第一部分处于展开状态，每个部分标题中的文档链接图标会通向本页面。前两个部分对所有能打开此页面的用户可用；电子邮件域名、发布渠道、双因素身份验证和助手仅向组织管理员显示。带表单的部分（公司信息、公司偏好、发布渠道、双因素身份验证）各有自己的 **保存** 按钮；电子邮件域名和助手的每项操作会立即保存。
 
@@ -67,7 +67,7 @@ DocBits 中的公司信息、订阅计划与审计日志
 
 **发布渠道** 部分（仅限组织管理员）控制此组织如何接收 DocBits 更新。顶部会显示您的组织当前运行的版本（“此组织当前运行 API v…”）及其渠道标记。
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="已展开的发布渠道部分，包含 Vesta 和 Nova 选项"><figcaption><p>发布渠道部分。Vesta 仅提供热修复，Nova 在每次发布后提供新功能。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-zh.png" alt="已展开的发布渠道部分，包含当前版本横幅以及 Vesta 和 Nova 选项"><figcaption><p>发布渠道部分。Vesta 仅提供热修复，Nova 在每次发布后提供新功能。</p></figcaption></figure>
 
 | 渠道 | 您会收到 | 适用情形 |
 |---|---|---|
@@ -98,7 +98,7 @@ DocBits 中的公司信息、订阅计划与审计日志
 
 请参阅[设置助手](../../settings-assistant/README.md)。
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="已展开的助手部分，包含各助手开关"><figcaption><p>助手部分及其开关。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-zh.png" alt="已展开的助手部分，包含设置助手、验证助手和讲解视频的配音三个开关"><figcaption><p>助手部分及其三个开关。</p></figcaption></figure>
 
 ## 相关设置
 

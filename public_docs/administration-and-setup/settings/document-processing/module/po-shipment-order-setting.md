@@ -8,13 +8,13 @@ La sezione **Ordine di Spedizione PO** fornisce una panoramica dello stato di co
 
 Per attivare questa funzionalità:
 
-1. Vai su **Settings** → **Module** → **Order & Finance** (gruppo **Document Processing** della barra laterale). Solo gli amministratori possono aprire questa pagina.
-2. Apri la scheda **Purchase Order** (*PO Matching & Validation*); è aperta all'ingresso.
-3.  Abilita l'interruttore **PO Shipment Order**. Viene salvato subito e vale per l'intera organizzazione.
+1. Vai su **Impostazioni** → **Modulo** → **Ordini e finanziamenti** (gruppo **Elaborazione documenti** della barra laterale). Solo gli amministratori possono aprire questa pagina.
+2. Apri la scheda **Ordine di acquisto** (*Corrispondenza e convalida degli ordini di acquisto*); è aperta all'ingresso.
+3.  Abilita l'interruttore **PO Ordine di spedizione**. Viene salvato subito e vale per l'intera organizzazione.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-it.png" alt="Sezione Purchase Order in Settings → Document Processing → Module con l'interruttore PO Shipment Order" width="563"><figcaption><p>Settings → Document Processing → Module → Purchase Order</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-it.png" alt="La pagina Ordini e finanziamenti con la scheda Ordine di acquisto aperta; PO Ordine di spedizione è il terzo interruttore, sotto Cruscotto PO." width="563"><figcaption><p>Impostazioni → Modulo → Ordini e finanziamenti → Ordine di acquisto</p></figcaption></figure></div>
 
-L'interruttore aggiunge soltanto il pannello **PO Shipment Order** alla schermata di PO Matching; non modifica alcun dato e non ha effetto sull'esportazione. Il pannello richiede i dati di consegna del tuo ERP e senza di essi resta vuoto. La stessa scheda contiene due interruttori correlati che funzionano indipendentemente da questo: **PO dashboard** aggiunge al menu a sinistra un dashboard degli ordini di acquisto, mentre **Shipment Order Dashboard** aggiunge al menu a sinistra un dashboard degli ordini di spedizione.
+L'interruttore aggiunge soltanto il pannello **PO Shipment Order** alla schermata di PO Matching; non modifica alcun dato e non ha effetto sull'esportazione. Il pannello richiede i dati di consegna del tuo ERP e senza di essi resta vuoto. La stessa scheda contiene due interruttori correlati che funzionano indipendentemente da questo: **Cruscotto PO** aggiunge al menu a sinistra un dashboard degli ordini di acquisto, mentre **Cruscotto dell'ordine di spedizione** aggiunge al menu a sinistra un dashboard degli ordini di spedizione.
 
 ## **Dove Appare**
 

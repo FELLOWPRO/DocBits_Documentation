@@ -33,9 +33,7 @@ La verifica viene eseguita solo per i tipi di documento che hanno una configuraz
 
 ## Configurare l'integrazione
 
-Apri **Settings** → **Third-party integrations** → **Vertex Tax** (gruppo **System & Administration** della barra laterale). Puoi anche fare clic su **Open Vertex Tax** nella scheda **Vertex Tax Integration** in **Settings** → **Module** → **Order & Finance**; quella scheda mostra solo questo rimando e non contiene impostazioni proprie.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-it.png" alt="La scheda Integrazione fiscale Vertex con le impostazioni di connessione e di tolleranza"><figcaption><p>La scheda Integrazione fiscale Vertex. In questa schermata i valori di tenant e client sono sostituiti da segnaposto.</p></figcaption></figure>
+Apri **Impostazioni** → **Integrazioni di terze parti** → **Imposta Vertex** (gruppo **Sistema e amministrazione** della barra laterale). Puoi anche fare clic su **Tassa sui vertici aperti** nella scheda **Integrazione fiscale Vertex** in **Impostazioni** → **Modulo** → **Ordini e finanziamenti**; quella scheda mostra solo questo rimando e non contiene impostazioni proprie.
 
 1. Attiva **Integrazione fiscale Vertex**. La funzione richiede l'abbonamento Vertex per le imposte.
 2. Inserisci l'**URL di base** del tuo endpoint token Vertex, il tuo **ID cliente** e il tuo **Segreto del cliente**.
@@ -47,6 +45,8 @@ Apri **Settings** → **Third-party integrations** → **Vertex Tax** (gruppo **
    * **Grilletto di verifica:** **Prima dell'esportazione** oppure **Prima dell'approvazione**. Con **Prima dell'approvazione** il controllo viene eseguito durante l'elaborazione del documento, prima che vada in approvazione. Se il controllo stesso non riesce, il documento riceve lo stato **Errore di esportazione**.
 
 Poi aggiungi una configurazione di esportazione di tipo **Vertex** per il tipo di documento (**Impostazioni** → **Esportazione**). Utilizza un file di mappatura TOML.
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-it.png" alt="La pagina Integrazioni di terze parti con la scheda Imposta Vertex con stato e nome host e la scheda Aggiungi integrazione. Il nome host è un segnaposto."><figcaption><p>La connessione a Vertex si trova in <strong>Impostazioni → Integrazioni di terze parti</strong> (il nome host è un segnaposto).</p></figcaption></figure>
 
 ## Progettare il modulo di verifica
 

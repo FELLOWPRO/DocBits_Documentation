@@ -2,7 +2,7 @@
 
 ## Panoramica
 
-L'interruttore **Auto Export if PO matched 100%** decide se l'**Auto Match** nella schermata di PO Matching può esportare anche la fattura. È un interruttore valido per tutta l'organizzazione ed è disattivato finché non lo attivi. L'ordine di acquisto è solo il riferimento di confronto; questa impostazione non esporta l'ordine di acquisto stesso.
+L'interruttore **Esportazione automatica se l'ordine di acquisto corrisponde al 100%.** decide se l'**Auto Match** nella schermata di PO Matching può esportare anche la fattura. È un interruttore valido per tutta l'organizzazione ed è disattivato finché non lo attivi. L'ordine di acquisto è solo il riferimento di confronto; questa impostazione non esporta l'ordine di acquisto stesso.
 
 ## Funzionamento
 
@@ -21,10 +21,10 @@ Meno passaggi manuali per le fatture che corrispondono completamente al proprio 
 ## Utilizzo
 
 1. **Attivare la funzione:**
-   * Aprire **Settings** → **Module** → **Order & Finance** → **Purchase Order** (gruppo **Document Processing** della barra laterale). Solo gli amministratori possono aprire questa pagina.
-   * Attivare **Auto Export if PO matched 100%** con l'interruttore. Viene salvato subito; non c'è un pulsante **Save**.
+   * Aprire **Impostazioni** → **Modulo** → **Ordini e finanziamenti** → **Ordine di acquisto** (gruppo **Elaborazione documenti** della barra laterale). Solo gli amministratori possono aprire questa pagina.
+   * Attivare **Esportazione automatica se l'ordine di acquisto corrisponde al 100%.** con l'interruttore. Viene salvato subito; non c'è un pulsante **Salva**.
 
-<figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-it.png" alt="La pagina Ordini e finanziamenti con la scheda Ordine di acquisto aperta; Esportazione automatica se l'ordine di acquisto corrisponde al 100%. è il primo interruttore."><figcaption><p><strong>Esportazione automatica se l'ordine di acquisto corrisponde al 100%.</strong> è il primo interruttore della scheda Ordine di acquisto.</p></figcaption></figure>
 
 2. **Monitorare l'elaborazione:**
    * Aprire la schermata di PO Matching di una fattura e controllare lo stato di abbinamento ed esportazione.

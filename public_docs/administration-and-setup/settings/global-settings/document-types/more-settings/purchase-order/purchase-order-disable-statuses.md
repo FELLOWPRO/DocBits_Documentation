@@ -11,7 +11,7 @@ Die Auswahl erfolgt je Dokumenttyp. Standardmäßig ist kein Status ausgewählt,
 1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
 2. Suchen Sie den Dokumenttyp, den Sie konfigurieren möchten. Das folgende Beispiel verwendet **Rechnung**. Öffnen Sie über die Zahnrad-Schaltfläche die **Weiteren Einstellungen**.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disable-statuses-invoice-card-native-en-20261102.png" alt="Dokumenttyp-Karte Rechnung mit dem Zahnrad für die Weiteren Einstellungen"><figcaption><p>Die Karte Rechnung und ihr Zahnrad für die Weiteren Einstellungen.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doctypes-activation-20261207-de.png" alt="Dokumenttyp-Karte Rechnung mit dem Zahnrad für die Weiteren Einstellungen"><figcaption><p>Die Karte Rechnung und ihr Zahnrad für die Weiteren Einstellungen.</p></figcaption></figure>
 
 3. Öffnen Sie das Akkordeon **Bestellung** und suchen Sie **PO-Deaktivierungsstatus**.
 
@@ -21,7 +21,7 @@ Die Auswahl erfolgt je Dokumenttyp. Standardmäßig ist kein Status ausgewählt,
 
 Im [Bildschirm für den Bestellabgleich](https://docs.docbits.com/end-user-and-partner-section/end-user-section/purchase-order-matching) wird eine Zeile, deren Status deaktiviert ist, durchgestrichen markiert und kann nicht in einen Abgleich gezogen werden. Wenn sich eine Zeile nicht abgleichen lässt, vergleichen Sie ihren Status mit der Liste der deaktivierten Status des Dokumenttyps.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disabled-row-historical-strike-strokes-masked-20261102.png" alt="Stornierte Bestellzeile mit Durchstreichung"><figcaption><p>Eine Bestellzeile mit dem Status Canceled wird durchgestrichen dargestellt und kann nicht abgeglichen werden. Kennungen und Zahlen sind verdeckt.</p></figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disabled-row-historical-strike-strokes-masked-20261102.png" alt="Stornierte Bestellzeile mit Durchstreichung"><figcaption><p>Dieses Beispiel zeigt die Durchstreichung bei einer abgesagten Bestellzeile (ERP-Status Canceled). Kennungen und Zahlen sind verdeckt.</p></figcaption></figure>
 
 ### **So richten Sie es ein**
 

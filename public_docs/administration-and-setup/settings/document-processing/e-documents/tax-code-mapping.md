@@ -59,4 +59,4 @@ As entradas não podem ser editadas. Para alterar uma, elimine-a com o ícone ve
 
 Num erro de mapeamento em falta, compare o país, a categoria, a taxa e a suborganização da fatura com as suas entradas. Verifique a resposta de integração antes de repetir uma exportação de resultado incerto.
 
-Consulte [Validação de faturas eletrónicas](validation-rules/README.md) e [Exportação](../export/README.md).
+Consulte [Validação de faturas eletrónicas](validation-rules/README.md) e [Exportação](../export.md).

@@ -14,10 +14,10 @@ Aby włączyć funkcję, wykonaj następujące kroki:
 
 1. **Otwórz Ustawienia**:
    * Na pulpicie wybierz **Ustawienia**.
-   * Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), a następnie **Moduł**.
+   * Wybierz **Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), następnie **Moduł** i otwórz **Document Integration**.
 2. **Włącz funkcję**:
-   * Przewiń do opcji **Ekstrakcja kodów kreskowych / QR**.
-   *   Przełącznik ustaw na włączony.\
+   * Na karcie **Document Type** znajdź opcję **Bar-Code/QR Code extraction**.
+   *   Ustaw przełącznik na włączony. Pojawi się pole **Select**; wybierz typy kodów, które DocBits ma odczytywać.\
        \
 
 

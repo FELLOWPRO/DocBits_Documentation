@@ -4,7 +4,7 @@ Weryfikacja podatkowa Vertex porównuje podatek naliczony przez dostawcę na fak
 
 ## Jak to działa
 
-1. Dokument dociera do punktu wyzwolenia. Wybierasz go w ustawieniach modułu: **Przed eksportem** (domyślnie) lub **Przed zatwierdzeniem**.
+1. Dokument dociera do punktu wyzwolenia. Wybierasz go w ustawieniach Vertex Tax: **Przed eksportem** (domyślnie) lub **Przed zatwierdzeniem**.
 2. DocBits wysyła linie faktury do Vertex i otrzymuje obliczony podatek.
 3. DocBits zapisuje wynik w dokumencie: **Kwota podatku wierzchołkowego** i **Stawka podatku wierzchołkowego** dla każdej linii oraz sumy nagłówka **Podatek od sprzedawcy** (podatek naliczony na fakturze), **Podatek wierzchołkowy**, sumę częściową i **Zmienność**.
 4. DocBits porównuje podatek dostawcy z podatkiem Vertex:
@@ -26,16 +26,17 @@ Weryfikacja jest uruchamiana tylko dla typów dokumentów, które mają konfigur
 
 ## Konfiguracja integracji
 
-Otwórz **Ustawienia** → **Moduł** → **Zamówienia i finanse** i przejdź do karty **Integracja podatkowa Vertex**. Strona zawiera także ustawienia dopasowania PO i automatycznej księgowości.
+Otwórz **Ustawienia** → **Third-party integrations** → **Vertex Tax** (grupa na pasku bocznym **System & Administration**). Możesz też kliknąć **Open Vertex Tax** na karcie **Integracja podatkowa Vertex** w **Ustawienia** → **Moduł** → **Zamówienia i finanse**; ta karta pokazuje tylko to odesłanie i sama nie zawiera żadnych ustawień.
 
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-pl.png" alt="Karta Integracja podatkowa Vertex z ustawieniami połączenia i tolerancji"><figcaption><p>Karta Integracja podatkowa Vertex. Wartości dzierżawy i klienta są na tym zrzucie ekranu zastąpione symbolami zastępczymi.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-pl.png" alt="Ustawienia Vertex Tax z połączeniem i tolerancją"><figcaption><p>Ustawienia Vertex Tax. Wartości dzierżawy i klienta są na tym zrzucie ekranu zastąpione symbolami zastępczymi.</p></figcaption></figure>
 
 1. Włącz **Integracja podatkowa Vertex**. Funkcja wymaga subskrypcji podatkowej Vertex.
 2. Wprowadź **Podstawowy adres URL** swojego punktu końcowego tokenów Vertex, swój **Identyfikator klienta** i swoją **Tajemnica klienta**.
 3. Kliknij **Test połączenia**, a następnie **Ratować**.
 4. Ustaw tolerancję i wyzwalacz:
-   * **Typ wariancji:** **Stała kwota** lub **Procent**.
-   * **Próg wariancji:** Odchylenie, które jest nadal akceptowane. Wartość domyślna to stała kwota 25. W trybie procentowym wprowadź wartość jako liczbę dziesiętną, na przykład 0.05 dla 5 %.
+   * **Typ wariancji** (**Variance Type**): **Stała kwota** (**Fixed Amount**) lub **Procent** (**Percent**).
+   * **Próg wariancji** (**Variance Threshold**): Odchylenie, które jest nadal akceptowane. Wartość domyślna to stała kwota 25. W trybie procentowym wprowadź wartość jako liczbę dziesiętną, na przykład 0.05 dla 5 %.
+   * **Variance Mode:** Decyduje, które odchylenia mogą zostać odrzucone. Domyślnie odrzucany jest tylko podatek dostawcy **wyższy** niż podatek Vertex (zawyżenie); niższy podatek dostawcy jest akceptowany, a brakująca kwota jest naliczana jako rezerwa. Alternatywa, **Reject over- and under-charges**, stosuje próg w obu kierunkach, więc zbyt niski podatek dostawcy również jest odrzucany. Wybierz ją tylko wtedy, gdy Twój zespół podatkowy chce wychwytywać także zaniżenia.
    * **Wyzwalacz weryfikacji:** **Przed eksportem** lub **Przed zatwierdzeniem**. Przy opcji **Przed zatwierdzeniem** kontrola jest uruchamiana podczas przetwarzania dokumentu, przed jego przejściem do zatwierdzenia. Jeśli sama kontrola się nie powiedzie, dokument otrzymuje status **Błąd eksportu**.
 
 Następnie dodaj dla typu dokumentu konfigurację eksportu typu **Wierzchołek** (**Ustawienia** → **Eksport**). Używa ona pliku mapowania TOML.

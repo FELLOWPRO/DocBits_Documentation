@@ -37,14 +37,14 @@ Te przypadki szkoleniowe wyjaśniają funkcje raportu. Rekomendacja ani podgląd
 
 ## Ustawienia raportu
 
-Raport odczytuje cztery ustawienia organizacji, które administrator prowadzi w **Settings → Module → Dashboards &amp; Analytics**. Określają one cel i widok kosztów; puste pole oznacza, że DocBits używa wartości domyślnej.
+Raport odczytuje cztery ustawienia organizacji, które administrator prowadzi w **Settings → Document Processing → Module → Dashboards & Analytics** (karta **Dashboards**). Pola są widoczne, gdy włączony jest **Analytics dashboard**. Określają one cel i widok kosztów; puste pole oznacza, że DocBits używa wartości domyślnej.
 
 | Ustawienie | Wartość domyślna | Co kontroluje |
 | --- | --- | --- |
-| Touchless target | 70 % | Udział dokumentów, które powinny przejść bez ingerencji w przetwarzanie. Raport używa go jako znacznika celu na wykresie wskaźnika. |
+| Touchless target (pure rate) | 70 % | Udział dokumentów, które powinny przejść bez ingerencji w przetwarzanie. Raport używa go jako znacznika celu na wykresie wskaźnika. |
 | Minutes per AP intervention | 6 min | Czas, którego pracownik AP potrzebuje na poprawienie i zwolnienie jednego dokumentu. |
-| Hourly cost | 40 | Koszt jednej godziny pracy AP w walucie podanej poniżej. |
-| Currency | EUR | Waluta widoku kosztów, jako trzyliterowy kod ISO 4217, na przykład `EUR`, `CHF` lub `USD`. DocBits przechowuje kod wielkimi literami i odrzuca wartość, która nie jest kodem waluty, więc literówka nie trafi do raportu. |
+| Cost per AP hour | 40 | Koszt jednej godziny pracy AP w walucie podanej poniżej. |
+| Currency (ISO code) | EUR | Waluta widoku kosztów, jako trzyliterowy kod ISO 4217, na przykład `EUR`, `CHF` lub `USD`. DocBits przechowuje kod wielkimi literami i odrzuca wartość, która nie jest kodem waluty, więc literówka nie trafi do raportu. |
 
 API sprawdza zapisane wartości ponownie i używa wartości domyślnej dla wartości, z którą nie może pracować.
 

@@ -4,17 +4,17 @@
 
 Ustawienie **Ustaw znak ujemny dla not kredytowych** (Set Negative Sign for Credit Notes) zapewnia, że **noty kredytowe** są zapisywane z **kwotami ujemnymi**. Nota kredytowa cofa lub zwraca część faktury, więc w księgowości jej wartości powinny zmniejszać sumy — czyli być ujemne. Gdy to ustawienie jest włączone, DocBits automatycznie stosuje ten znak ujemny.
 
-To ustawienie jest **domyślnie włączone**.
+Jeśli ustawienie nigdy nie zostało zapisane dla Twojej organizacji, przetwarzanie DocBits traktuje je jako **włączone**. Przełącznik na stronie może jednak nadal być pokazany jako wyłączony, dopóki sam go nie ustawisz. Jeśli obsługa znaku ma znaczenie dla Twojej księgowości, ustaw przełącznik jawnie.
 
 ### Co robi to ustawienie?
 
-Gdy dokument zostanie rozpoznany jako **nota kredytowa**, DocBits automatycznie zamienia jego kwoty na wartości ujemne podczas przetwarzania. Dotyczy to pól pieniężnych, w tym kwot netto, kwot podatku i sum (np. kwota netto, kwota podatku, łączna kwota podatku, łączna kwota netto i kwota całkowita).
+Gdy typem faktury dokumentu jest **credit note**, DocBits automatycznie zamienia jego kwoty na wartości ujemne podczas przetwarzania. Dotyczy to pól pieniężnych, w tym kwot netto, kwot podatku i sum (np. kwota netto, kwota podatku, łączna kwota podatku, łączna kwota netto i kwota całkowita).
 
-* **Włączone (domyślnie)** — Kwoty not kredytowych są zapisywane jako wartości ujemne (np. `150,00` staje się `-150,00`). Zwykłe faktury nie są zmieniane.
+* **Włączone** — Gdy typem faktury dokumentu jest **credit note**, jego kwoty są zamieniane na ujemne (np. `150,00` staje się `-150,00`). Gdy typ faktury zostanie zmieniony z powrotem na **invoice**, DocBits przywraca kwoty dodatnie, więc błędnie sklasyfikowany dokument nie zachowuje nieaktualnych znaków minus.
 * **Wyłączone** — Kwoty pozostają dokładnie takie, jakie odczytano z dokumentu, bez zmiany znaku.
 
 {% hint style="info" %}
-Dotyczy to wyłącznie dokumentów zidentyfikowanych jako **noty kredytowe**. Zwykłe faktury zawsze pozostają niezmienione.
+Reguła dotyczy dokumentów typu Invoice i zależy od wartości pola typu faktury (wartość **credit note** lub **invoice**). Dokumenty bez rozpoznanego typu faktury pozostają niezmienione.
 {% endhint %}
 
 ### Korzyści
@@ -27,13 +27,13 @@ Dotyczy to wyłącznie dokumentów zidentyfikowanych jako **noty kredytowe**. Zw
 
 1. Przejdź do **Ustawienia**.
 2. Wybierz **Przetwarzanie dokumentów**.
-3. Wybierz **Moduł**.
+3. Wybierz **Moduł** i otwórz **Document Integration**.
 4. Otwórz sekcję **Typ dokumentu**.
 5. Znajdź **Ustaw znak ujemny dla not kredytowych** i przełącz suwak.
 
 ### Kiedy używać tej funkcji
 
-* **Pozostaw włączone**, jeśli Twój system księgowy lub ERP oczekuje, że noty kredytowe będą przychodzić z kwotami ujemnymi (jest to najczęstsza konfiguracja).
+* **Pozostaw włączone**, jeśli Twój system księgowy lub ERP oczekuje, że noty kredytowe będą przychodzić z kwotami ujemnymi. Ryzyko: ustawienie zmienia księgowane kwoty, więc przed zmianą sprawdź typ faktury swoich dokumentów.
 * **Wyłącz** tylko wtedy, gdy system docelowy sam obsługuje znak lub oczekuje, że kwoty not kredytowych pozostaną dodatnie.
 
 ## Nieprawidłowy typ dokumentu?

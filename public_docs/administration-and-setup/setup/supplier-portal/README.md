@@ -14,9 +14,9 @@ Administrator przedstawia opcję portalu, wybór planu, przygotowanie zaproszeni
 
 ## Administrator: włączenie portalu
 
-1. W ustawieniach otwórz moduły i wybierz **Integracja dokumentów**.
-2. Rozwiń **Wysyłka i dostawca** i włącz **Portal dostawców**.
-3. Jeśli pojawi się okno aktywacji, sprawdź wyświetlony plan i potwierdź wybraną aktywację.
+1. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Moduł → Integracja dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
+2. Rozwiń kartę **Wysyłka i dostawca** i włącz **Portal dostawców**.
+3. Po włączeniu otwiera się okno subskrypcji. Sprawdź wyświetlony plan i potwierdź; ustawienie jest zapisywane dopiero po potwierdzeniu. Wyłączenie zapisuje się bezpośrednio.
 
 <figure><img src="../../../.gitbook/assets/dbdc-49-module-pl-20261031.png" alt="Rzeczywisty widok Dev po polsku, Wysyłka i dostawca: Portal dostawców jest już włączony w tej organizacji testowej. Przełącznika nie zmieniono na potrzeby zrzutu."><figcaption><p>Rzeczywisty widok Dev po polsku, Wysyłka i dostawca: Portal dostawców jest już włączony w tej organizacji testowej. Przełącznika nie zmieniono na potrzeby zrzutu.</p></figcaption></figure>
 

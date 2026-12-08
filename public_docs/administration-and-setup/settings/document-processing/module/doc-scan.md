@@ -36,7 +36,7 @@ Zaloguj się na stronie logowania DocBits, aby otworzyć swój pulpit.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Strona logowania DocBits otwarta z usługi lokalnej"><figcaption></figcaption></figure>
 
-Włącz Doc Scan w ustawieniach, w sekcji Moduły.
+Włącz Doc Scan jako administrator w **Settings → Document Processing → Module → Document Integration → Document Type**: włącz **Document scan**. Najpierw otwiera się okno subskrypcji; przełącznik pozostaje wyłączony, dopóki go nie potwierdzisz. To ustawienie mogą zmieniać tylko administratorzy organizacji. Bez tego przełącznika przycisk **Scan Document** nie jest dostępny na dashboardzie.
 
 <figure><img src="../../../../.gitbook/assets/image (210).png" alt="Ustawienie modułu Doc Scan"><figcaption></figcaption></figure>
 

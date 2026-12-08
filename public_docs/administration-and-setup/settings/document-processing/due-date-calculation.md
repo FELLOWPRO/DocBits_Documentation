@@ -1,6 +1,6 @@
 # Obliczanie terminu płatności
 
-<figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-pl.png" alt="Ustawienia obliczania terminu płatności"><figcaption><p>Ustawienia obliczania terminu płatności</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-pl.png" alt="Strona Obliczanie terminu płatności z kartą Obliczanie terminu płatności faktury, konwencją weekendową, polem kodu przypisania AP i dwiema kartami nadpisań"><figcaption><p>Strona Obliczanie terminu płatności</p></figcaption></figure>
 
 Strona **Obliczanie terminu płatności** (**Ustawienia → Przetwarzanie dokumentów → Obliczanie terminu płatności**) kontroluje, jak DocBits oblicza termin płatności faktury, termin płatności rabatu za wcześniejszą płatność (*Skonto*, czyli obniżka ceny za szybszą zapłatę) oraz kod przypisania AP.
 
@@ -13,17 +13,17 @@ Strona **Obliczanie terminu płatności** (**Ustawienia → Przetwarzanie dokume
 * Jeśli jedno z tych pól zawiera już wartość, (ponowne) obliczenie ją nadpisuje.
 * Ustawienie weekendów opisane poniżej jest stosowane na końcu, zarówno do terminu płatności faktury, jak i do terminu płatności rabatu.
 
-Strona składa się z karty **Invoice Due Date Calculation**, dwóch kart mapowań **Nadpisania warunków rabatu** i **Nadpisania warunków płatności** oraz zestawienia obsługiwanych formatów. Kliknij nagłówek kolumny w tabeli, aby ją posortować. Każdą kartę można zwinąć jej strzałką.
+Strona składa się z karty **Obliczanie terminu płatności faktury**, dwóch kart mapowań **Nadpisania terminu rabatowego** i **Nadpisanie terminu płatności** oraz zestawienia obsługiwanych formatów. Kliknij nagłówek kolumny w tabeli, aby ją posortować. Każdą kartę można zwinąć jej strzałką.
 
 {% hint style="info" %}
-Nie wszystko na tej stronie jest zapisywane przyciskiem **Zapisz**. **Zapisz** zapisuje konwencję weekendową i pole kodu przypisania AP. **Pokaż obliczone pola** oraz tabele mapowań są zapisywane natychmiast po użyciu.
+Nie wszystko na tej stronie jest zapisywane przyciskiem **Zapisz**. **Zapisz** zapisuje konwencję weekendową i pole kodu przypisania AP. **Pokaż pola obliczeniowe** oraz tabele mapowań są zapisywane natychmiast po użyciu.
 {% endhint %}
 
 ## Obliczanie terminu płatności faktury
 
-### Pokaż obliczone pola
+### Pokaż pola obliczeniowe
 
-Włącz **Pokaż obliczone pola**, aby obliczone pola faktury (termin płatności, termin płatności rabatu, warunki płatności i kod przypisania AP) pojawiały się w Ustawieniach pól oraz jako zmienne w Szybkim wyszukiwaniu i szablonach e-mail. Niestandardowe typy dokumentów nigdy nie są objęte.
+Włącz **Pokaż pola obliczeniowe**, aby obliczone pola faktury (termin płatności, termin płatności rabatu, warunki płatności i kod przypisania AP) pojawiały się w Ustawieniach pól oraz jako zmienne w Szybkim wyszukiwaniu i szablonach e-mail. Niestandardowe typy dokumentów nigdy nie są objęte.
 
 * **Domyślnie:** wyłączone.
 * **Skutek:** przełącznik jest zapisywany natychmiast, bez **Zapisz**. Steruje wyłącznie widocznością. DocBits oblicza pola w każdym przypadku, więc wyłączenie przełącznika nie zatrzymuje obliczania.
@@ -31,27 +31,31 @@ Włącz **Pokaż obliczone pola**, aby obliczone pola faktury (termin płatnośc
 
 ### Obsługa weekendów
 
-Wybierz **Obsługę weekendów**, aby określić, jak dostosowywany jest termin płatności przypadający w sobotę lub niedzielę. Dotyczy to **zarówno** terminu płatności faktury, jak i terminu płatności rabatu. Wartość domyślna to **Brak**. Użyj **Zapisz**, aby zapisać wybór.
+Wybierz **Obsługę weekendową**, aby określić, jak dostosowywany jest termin płatności przypadający w sobotę lub niedzielę. Dotyczy to **zarówno** terminu płatności faktury, jak i terminu płatności rabatu. Wartość domyślna to **Brak**. Użyj **Zapisz**, aby zapisać wybór.
 
 | Konwencja | Efekt |
 |-----------|-------|
 | **Brak** (domyślnie) | Zachowaj datę kalendarzową (bez dostosowania). |
-| **Następna** | Przenieś sob./niedz. na następny poniedziałek. |
-| **Poprzednia** | Przenieś sob./niedz. na poprzedni piątek. |
-| **Najbliższa** | Sobota → piątek, niedziela → poniedziałek. |
-| **Zmodyfikowana następna** | Następny poniedziałek, chyba że wypada w następnym miesiącu; wtedy poprzedni piątek. |
+| **Następne** | Przenieś sob./niedz. na następny poniedziałek. |
+| **Poprzednio** | Przenieś sob./niedz. na poprzedni piątek. |
+| **Najbliższy** | Sobota → piątek, niedziela → poniedziałek. |
+| **Zmodyfikowany następny** | Następny poniedziałek, chyba że wypada w następnym miesiącu; wtedy poprzedni piątek. |
 
-Wybierz konwencję zgodną z Twoim cyklem płatności lub umowami. Przesunięcie daty wcześniej (**Poprzednia**) oznacza zapłatę przed terminem umownym, a przesunięcie później (**Następna**) może oznaczać zapłatę po nim i utratę terminu rabatu.
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-pl.png" alt="Lista konwencji weekendowej z pięcioma opcjami: Brak, Następne, Poprzednio, Najbliższy i Zmodyfikowany następny"><figcaption><p>Opcje konwencji weekendowej</p></figcaption></figure>
 
-### Kod przypisania AP
+Wybierz konwencję zgodną z Twoim cyklem płatności lub umowami. Przesunięcie daty wcześniej (**Poprzednio**) oznacza zapłatę przed terminem umownym, a przesunięcie później (**Następne**) może oznaczać zapłatę po nim i utratę terminu rabatu.
+
+### Kod przydziału AP
 
 Wybierz **pole kodu przypisania AP** (Custom Field 1 do 10, domyślnie **Custom Field 2**). DocBits kopiuje wartość tego pola niestandardowego z rekordu danych podstawowych dopasowanego dostawcy, bez zmian, do kodu przypisania AP faktury. Kod może być następnie używany do automatycznego kierowania faktur, na przykład do różnych osób zatwierdzających lub grup rozrachunków z dostawcami. Użyj **Zapisz**, aby zapisać wybór.
 
 Jeśli zmienisz pole, upewnij się, że dane podstawowe dostawcy zawierają w tym polu wartość kierującą; w przeciwnym razie kod pozostaje pusty lub przyjmuje niewłaściwą wartość.
 
-## Nadpisania warunków rabatu
+## Nadpisania terminu rabatowego
 
-Użyj **Nadpisań warunków rabatu**, aby zdefiniować własne znaczenie kodu rabatu. Wpisz pełny kod rabatu, tak jak występuje na fakturze (na przykład `143`). Mapowanie ustawia procent i liczbę dni dokładnie dla tego kodu. Pozostaw **Procent** lub **Dni** puste, aby zachować standardowy odczyt tej części (zobacz Obsługiwane formaty).
+Użyj **Nadpisań terminu rabatowego**, aby zdefiniować własne znaczenie kodu rabatu. Wpisz pełny kod rabatu, tak jak występuje na fakturze (na przykład `143`). Mapowanie ustawia procent i liczbę dni dokładnie dla tego kodu. Pozostaw **Procent** lub **DNI** puste, aby zachować standardowy odczyt tej części (zobacz Obsługiwane formaty).
+
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pl.png" alt="Karta Nadpisania terminu rabatowego z tabelą prefiksów, procentów i dni"><figcaption><p>Karta Nadpisania terminu rabatowego</p></figcaption></figure>
 
 Kliknij **Dodaj mapowanie**, aby dodać wiersz z następującymi polami:
 
@@ -59,28 +63,34 @@ Kliknij **Dodaj mapowanie**, aby dodać wiersz z następującymi polami:
 |------|--------|
 | **Prefiks** | Wymagane, do 10 znaków. |
 | **Procent** | 0 do 100. |
-| **Dni** | 0 do 365. |
+| **DNI** | 0 do 365. |
 
-Tabela zawiera kolumny **Prefiks**, **Procent**, **Dni** i **Akcje**. Procent lub liczba dni równa 0 lub mniejsza oznacza brak rabatu.
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-pl.png" alt="Okno Dodaj zniżkę Nadpisz z polami Prefiks, Procent i DNI"><figcaption><p>Okno dodawania nadpisania rabatu</p></figcaption></figure>
+
+Tabela zawiera kolumny **Prefiks**, **Procent**, **DNI** i **Akcje**. Procent lub liczba dni równa 0 lub mniejsza oznacza brak rabatu.
 
 * **Dodawanie:** dodanie mapowania działa natychmiast.
 * **Zmiana:** nie ma akcji edycji. Kliknij **Dodaj mapowanie** i wpisz ten sam prefiks ponownie: istniejący wiersz zostanie nadpisany.
-* **Usuwanie:** otwórz menu wiersza (⋮) i wybierz **Usuń**, a następnie potwierdź.
+* **Usuwanie:** otwórz menu wiersza (⋮) i wybierz **Usuwać**, a następnie potwierdź.
+
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-pl.png" alt="Menu wiersza mapowania rabatu zawierające tylko pozycję Usuwać"><figcaption><p>Menu wiersza zawiera tylko pozycję Usuwać</p></figcaption></figure>
 
 Mapowania dotyczą wyłącznie Twojej organizacji.
 
-## Nadpisania warunków płatności
+## Nadpisanie terminu płatności
 
-<figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-pl.png" alt="Nadpisania warunków płatności"><figcaption><p>Nadpisania warunków płatności</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-pl.png" alt="Karta Nadpisanie terminu płatności z tabelą kodów, typów terminu, dni i opisów"><figcaption><p>Karta Nadpisanie terminu płatności</p></figcaption></figure>
 
-Użyj **Nadpisań warunków płatności**, aby zdefiniować własne znaczenie kodu warunków płatności, na przykład kodu specyficznego dla jednego dostawcy lub Twojego systemu ERP. DocBits sprawdza te mapowania w pierwszej kolejności, przed standardowym odczytem kodu. Kliknij **Dodaj mapowanie**, aby dodać wiersz z następującymi polami:
+Użyj **Nadpisania terminu płatności**, aby zdefiniować własne znaczenie kodu warunków płatności, na przykład kodu specyficznego dla jednego dostawcy lub Twojego systemu ERP. DocBits sprawdza te mapowania w pierwszej kolejności, przed standardowym odczytem kodu. Kliknij **Dodaj mapowanie**, aby dodać wiersz z następującymi polami:
 
 | Pole | Reguła |
 |------|--------|
 | **Kod ERP** (kolumna **Kod**) | Wymagane, do 20 znaków, zapisywane wielkimi literami. |
-| **Typ terminu** | Zobacz tabelę poniżej. Domyślnie: Net (Standard). |
-| **Dni** | 0 do 365 (dla Day of Month: 1 do 31). |
+| **Typ terminu** (kolumna **Typ Terminu**) | Zobacz tabelę poniżej. Domyślnie: Net (Standard). |
+| **DNI** | 0 do 365 (dla Day of Month: 1 do 31). |
 | **Opis** | Do 100 znaków. |
+
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-pl.png" alt="Okno Dodaj mapowanie warunków płatności z otwartą listą Typ terminu: Net, Receipt, DOM i EOM"><figcaption><p>Okno dodawania mapowania warunków płatności z listą Typ terminu</p></figcaption></figure>
 
 | Typ terminu | Znaczenie |
 |-------------|-----------|
@@ -91,7 +101,7 @@ Użyj **Nadpisań warunków płatności**, aby zdefiniować własne znaczenie ko
 
 * **Dodawanie:** dodanie mapowania działa natychmiast.
 * **Zmiana:** nie ma akcji edycji. Kliknij **Dodaj mapowanie** i wpisz ten sam kod ponownie: istniejący wiersz zostanie nadpisany.
-* **Usuwanie:** otwórz menu wiersza (⋮) i wybierz **Usuń**, a następnie potwierdź.
+* **Usuwanie:** otwórz menu wiersza (⋮) i wybierz **Usuwać**, a następnie potwierdź.
 
 ## Obsługiwane formaty
 

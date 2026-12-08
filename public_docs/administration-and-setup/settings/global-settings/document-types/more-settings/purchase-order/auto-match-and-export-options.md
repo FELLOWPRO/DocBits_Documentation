@@ -2,7 +2,7 @@
 
 Três configurações no final do cartão **Ordem de compra** decidem quem vê os atalhos de correspondência de PO e quais documentos podem ser exportados por conta própria após uma correspondência. Elas se aplicam a um tipo de documento por vez.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-pt.png" alt="O cartão Ordem de compra das configurações do tipo de documento com todas as opções de PO"><figcaption><p>O cartão Ordem de compra. As três opções abaixo são as três últimas linhas.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pt.png" alt="O cartão Ordem de compra das configurações do tipo de documento com todas as opções de PO"><figcaption><p>O cartão Ordem de compra. As três opções abaixo são as três últimas linhas.</p></figcaption></figure>
 
 ## Permitir exportação automática para linhas de PO não correspondentes
 

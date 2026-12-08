@@ -28,7 +28,7 @@ Esta página de configuração é usada para definir e gerenciar as regras que d
 2. No cartão **Purchase Order**, ative **PO corresponde ao lado do servidor**.
 3. Clique em **Configurar regras de correspondência de pedidos de compra** ao lado do interruptor.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-pt.png" alt="O cartão Ordem de compra com PO corresponde ao lado do servidor e Configurar regras de correspondência de pedidos de compra"><figcaption><p>O cartão Ordem de compra. <strong>Configurar regras de correspondência de pedidos de compra</strong> fica ao lado de <strong>PO corresponde ao lado do servidor</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pt.png" alt="O cartão Ordem de compra com PO corresponde ao lado do servidor e Configurar regras de correspondência de pedidos de compra"><figcaption><p>O cartão Ordem de compra. <strong>Configurar regras de correspondência de pedidos de compra</strong> fica ao lado de <strong>PO corresponde ao lado do servidor</strong>.</p></figcaption></figure>
 
 ## A página em resumo
 

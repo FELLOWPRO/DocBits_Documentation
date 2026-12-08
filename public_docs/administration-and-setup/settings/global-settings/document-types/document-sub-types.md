@@ -19,7 +19,7 @@ Os subtipos de documentos são versões especializadas de um tipo de documento. 
 
 A página lista os subtipos desse tipo de documento com o seu **Nome** e as **Ações** disponíveis para cada um.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-list-en.png" alt="Página Subtipos de documentos com o botão Novo e as colunas Nome e Ações"><figcaption>Os subtipos do tipo de documento selecionado; um tipo de documento sem subtipos mostra uma lista vazia.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-pt.png" alt="A página Subtipos de documentos do tipo Fatura com o botão Novo e as colunas Nome e Ações; a lista está vazia"><figcaption><p>Os subtipos do tipo de documento selecionado; um tipo de documento sem subtipos mostra uma lista vazia.</p></figcaption></figure>
 
 ## Ações em um subtipo
 
@@ -41,6 +41,6 @@ Crie um subtipo somente quando a variação precisar de campos, layout ou script
 3. Informe um **Título** para o subtipo. Os dois campos são obrigatórios.
 4. Selecione **Salvar** para criar o subtipo, ou **Cancelar** para sair sem criá-lo.
 
-<figure><img src="../../../../.gitbook/assets/document-sub-types-create-dialog-en.png" alt="Caixa de diálogo Criar novo subtipo de documento com os campos Nome e Título e os botões Cancelar e Salvar"><figcaption>Um novo subtipo é criado na caixa de diálogo Criar novo subtipo de documento.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-pt.png" alt="A caixa de diálogo Criar novo subtipo de documento com os campos Nome e Título, uma dica sobre os caracteres permitidos e os botões Cancelar e Salvar"><figcaption><p>Um novo subtipo é criado na caixa de diálogo Criar novo subtipo de documento.</p></figcaption></figure>
 
 Depois de salvar, o novo subtipo aparece na lista. Seus campos, layout e scripts não são definidos na caixa de diálogo **Novo**; abra o menu **Ações** da linha e siga [Configurar subtipos](configure-subtypes.md). Para copiar ou excluir um subtipo, consulte [Usando ações](using-actions.md).

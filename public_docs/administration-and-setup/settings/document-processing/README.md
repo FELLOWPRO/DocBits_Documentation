@@ -10,7 +10,7 @@ A maioria das áreas altera o comportamento para **todos os novos documentos** d
 | [Importar](import/README.md) | Importação automática por FTP/SFTP e e-mail. | Quando os documentos devem chegar automaticamente. |
 | [Configurações OCR](ocr-settings.md) | Como o texto dos documentos é lido. | Quando falta texto ou este é lido incorretamente. |
 | [Classificação e extração](classification-and-extraction/README.md) | Como o tipo de documento é reconhecido e os valores são extraídos. | Quando os documentos são atribuídos ao tipo errado ou faltam valores. |
-| [Pesquisa de dados mestre](master-data-lookup.md) | Compara os valores extraídos com os seus dados mestres. | Quando os valores devem ser completados ou verificados com dados de referência. |
+| [Pesquisar Dados Mestres](master-data-lookup.md) | Compara os valores extraídos com os seus dados mestres. | Quando os valores devem ser completados ou verificados com dados de referência. |
 | [Listas de valores](list-of-values.md) | Listas de valores permitidos para campos. | Quando um campo só deve aceitar valores definidos. |
 | [Gestão de regras](rule-manager/README.md) | Regras para resolver diferenças entre os dados da fatura e da encomenda. | Quando a correspondência de PO ou a exportação precisa de regras de resolução próprias. |
 | [Árvores de decisão](decision-trees.md) | Encaminhamento e decisões baseados em regras. | Quando os documentos devem ser encaminhados ou valorizados segundo condições. |
@@ -25,7 +25,7 @@ A maioria das áreas altera o comportamento para **todos os novos documentos** d
 | O que quer verificar | Guia |
 | --- | --- |
 | Falta texto ou este é lido incorretamente | [Configurações OCR](ocr-settings.md) |
-| Um valor deve ser comparado com dados de referência | [Pesquisa de dados mestre](master-data-lookup.md) ou [Listas de valores](list-of-values.md) |
+| Um valor deve ser comparado com dados de referência | [Pesquisar Dados Mestres](master-data-lookup.md) ou [Listas de valores](list-of-values.md) |
 | Uma data de vencimento é inesperada | [Cálculo da data de vencimento](due-date-calculation.md) |
 | Um documento deve sair do DocBits | [Exportação](export.md) |
 | Uma regra deve encaminhar ou alterar um documento | [Árvores de decisão](decision-trees.md) |

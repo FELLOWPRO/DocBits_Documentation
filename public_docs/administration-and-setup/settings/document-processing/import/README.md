@@ -4,22 +4,22 @@
 
 Utilize **Import** para configurar como os documentos chegam automaticamente ao DocBits, sem carregamento manual: a partir de um servidor FTP/SFTP, de uma caixa de correio ligada ou por e-mail para o endereço de entrada do DocBits. É necessária uma conta de administrador para criar uma ligação. Verifique a organização e o ambiente atuais antes de introduzir os dados da ligação.
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-pt-20261109.png" alt="Página de definições de Import com o diagrama Import Pipeline, a lista FTP Import com um botão New e a lista Email Import com um botão New"><figcaption><p>A página Import: o diagrama Import Pipeline só de leitura, a lista FTP Import e a lista Email Import, cada uma com o seu próprio botão <strong>New</strong>.</p></figcaption></figure>
-
 | Se os seus documentos... | Use |
 | --- | --- |
 | são colocados como ficheiros num servidor FTP, FTPS ou SFTP | [FTP Import](#ftp-import) |
 | chegam a uma caixa de correio sua (IMAP ou Microsoft 365) | [Email Import](#email-import) |
 | podem simplesmente ser enviados para um endereço DocBits por remetentes aprovados | [Inbound Emails](#inbound-emails) |
 
+<figure><img src="../../../../.gitbook/assets/import-settings-overview-pt-20261109.png" alt="Página de definições de Import com a lista FTP Import e a lista Email Import, cada uma com o seu próprio botão New"><figcaption><p>A página Import: a lista FTP Import e a lista Email Import, cada uma com o seu próprio botão <strong>New</strong>.</p></figcaption></figure>
+
 ## Como aceder
 
-1. Navegue até **Settings** → **Document Processing** → **Import**.
-2. Expanda a secção necessária. **FTP Import** e **Email Import** têm cada uma o seu próprio botão **New**.
+1. Navegue até **Configurações** → **Processamento de Documentos** → **Importar**.
+2. Expanda a secção necessária. **FTP Import** e **Email Import** têm cada uma o seu próprio botão **New**. A secção **Inbound Emails** só é apresentada quando a opção Inbound Emails está ativada para a sua organização (veja [Inbound Emails](#inbound-emails)).
 
-## Import Pipeline
+## View import flow
 
-**Import Pipeline** é um diagrama só de leitura da topologia de encaminhamento FTP/SFTP, incluindo as regiões de origem e de destino. Verifique qualquer aviso apresentado antes de alterar uma ligação. O separador **Email** do pipeline apresenta atualmente uma mensagem de funcionalidade futura.
+O botão **View import flow**, no canto superior direito, abre **Configurações** → **System & Administration** → **Infrastructure** no separador **Import channels**. Oferece uma vista geral só de leitura das suas pastas FTP e caixas de entrada de e-mail configuradas, incluindo se cada uma está ativa. O botão **Edit** aí apresentado leva-o de volta a esta página. Consulte [Infraestrutura](../../infrastructure.md#import-channels).
 
 ## FTP Import
 
@@ -33,38 +33,62 @@ Utilize **Import** para configurar como os documentos chegam automaticamente ao 
 
 ### Adicionar nova ligação
 
-1. Clique em **New** em **FTP Import**.
-2. Introduza as definições da ligação. Um novo formulário começa com **SFTP** e porta **22**; substitua estes valores quando o seu servidor utilizar outro protocolo ou outra porta.
+Clique em **New** em **FTP Import**. A ligação é criada num assistente de três passos (**Server Configuration**, **Options**, **Config**). Utilize **Next** e **Back** para se mover entre os passos; **Save** só está disponível no último passo. Os campos obrigatórios estão marcados com um asterisco. **Cancel** ou o ícone de fechar sai do assistente sem guardar.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Novo formulário de ligação FTP com SFTP, porta 22, campos de diretório, definições de repetição e Save e Cancel"><figcaption><p>Introduza o servidor e os dados de início de sessão e, em seguida, verifique os diretórios, o encaminhamento e as definições de repetição. Os campos de palavra-passe e de chave API estão ocultados; este exemplo não foi guardado.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Assistente de nova ligação FTP com SFTP, porta 22 e campos de diretório"><figcaption><p>O assistente de ligação FTP. Os campos de palavra-passe e de chave API estão ocultados; este exemplo não foi guardado.</p></figcaption></figure>
 
-* **Type**, **Server name**, **Port**, **Username** e **Password** identificam e autenticam a ligação ao servidor.
-* **Primary Directory** define o diretório base. **Import Directory** seleciona a pasta a processar; a seleção de pastas fica disponível depois de a ligação ser guardada.
-* **Document Type** e **Sub-Organizations** controlam a atribuição. **File name matching patterns** limita os nomes de ficheiro considerados.
-* **Archive after Import** permite mover os ficheiros processados para o diretório de arquivo indicado. **Include Subfolder Files** alarga o processamento às subpastas.
-* **Retry interval (min)**, **Retry duration (hours)** e **Notification emails (comma-separated)** controlam o comportamento de repetição e de notificação. Os valores predefinidos ilustrados são 60 minutos e 48 horas.
-* **API Key** utiliza a chave de subscrição de aplicação existente da organização. O ícone de olho mostra ou oculta essa chave; o ícone de cópia copia-a para a área de transferência. Estes controlos não criam uma nova chave. Mantenha-a confidencial; não a inclua em capturas de ecrã ou mensagens de suporte.
+**Passo 1: Server Configuration**
 
-Utilize **Cancel** ou o ícone de fechar para sair de um novo formulário de ligação sem o guardar.
+* **Type**: o protocolo de transferência (**FTP**, **FTPS** ou **SFTP**). Predefinição: **SFTP**. Escolha o protocolo exigido pelo fornecedor do seu servidor. O FTP simples envia os dados sem encriptação; por isso, use SFTP ou FTPS sempre que o servidor o suporte.
+* **Port**: predefinição **22** (a porta SFTP padrão). Altere-a quando o seu servidor utilizar outra porta, por exemplo a porta FTP habitual 21 ou a porta FTPS 990. O assistente mostra uma **Connection Tip** com esta indicação.
+* **Server name**: nome do anfitrião ou endereço do servidor.
+* **Username** e **Password**: o início de sessão da conta técnica no servidor. Use uma conta dedicada que só veja a pasta de importação.
+* **Ignore certificate** (apenas para **FTP** e **FTPS**): ignora a verificação do certificado de segurança do servidor. Predefinição: desligado. Ative-o apenas para um servidor com certificado autoassinado em que confie; remove a proteção contra um servidor falsificado.
 
-3. Reveja os valores e clique em **Save** quando a ligação estiver pronta a ser criada.
-4. No menu **Actions** da linha guardada, escolha **Activate** quando as importações estiverem autorizadas a ser executadas.
+**Passo 2: Options**
+
+* **Primary Directory**: o diretório base no servidor.
+* **Import Directory**: a pasta que o DocBits lê. A lista de pastas é carregada a partir do servidor, pelo que só está disponível depois de a ligação ter sido guardada. Guarde a ligação e depois abra **Edit** para selecionar a pasta.
+* **Include Subfolder Files**: lê também os ficheiros em subpastas. Predefinição: desligado.
+* **After Import** define o que acontece a um ficheiro depois de importado. As duas opções excluem-se mutuamente:
+  * **Archive after Import** move o ficheiro para um **Archive directory** que selecionar. Recomendado, porque pode sempre verificar o original. Com **Include Subfolder Files** ativo, o diretório de arquivo não pode estar dentro da pasta de importação; caso contrário, o assistente mostra um erro.
+  * **Delete after Import** remove o ficheiro do servidor e mostra um aviso. Use-o apenas quando o sistema de origem mantém a sua própria cópia, porque o ficheiro não pode ser recuperado do servidor depois.
+  * Se nenhuma estiver ativa, os ficheiros permanecem onde estão.
+* **Document Type**: o tipo de documento atribuído aos ficheiros importados.
+* **File name matching patterns**: limita os nomes de ficheiro importados. Deixe vazio para considerar todos os ficheiros.
+* **Retry interval (min)** e **Retry duration (hours)**: com que frequência e durante quanto tempo o DocBits repete uma ligação com falhas. Predefinições: **60** minutos e **48** horas. Valores permitidos: 5 a 1440 minutos e 1 a 168 horas. Quando a duração de repetição termina sem sucesso, o DocBits desativa a ligação automaticamente e mostra, ao abri-la de novo, um aviso com o último erro de ligação.
+* **Notification emails (comma-separated)**: endereços notificados sobre problemas de ligação, por exemplo a desativação automática. Os endereços inválidos são rejeitados ao guardar.
+
+**Passo 3: Config**
+
+* **Sub-Organizations**: atribui os documentos importados a uma suborganização.
+* **API Key**: a chave de subscrição de aplicação existente da sua organização. O ícone de olho mostra ou oculta a chave; **Copy** copia-a para a área de transferência. Estes controlos não criam uma nova chave. Mantenha-a confidencial; não a inclua em capturas de ecrã ou mensagens de suporte.
+* Para uma ligação já guardada, o passo 3 oferece também **Test connection** (verifica agora o início de sessão) e **Import** (inicia uma importação de imediato; use-o de forma deliberada).
+
+Clique em **Save** para criar a ligação. No menu **Actions** da linha guardada, escolha **Activate** quando as importações estiverem autorizadas a ser executadas.
+
+### FTP Import Log
+
+O botão de registo junto a **New**, em **FTP Import**, abre o **Import Log** de todas as ligações FTP. Lista cada ficheiro com o seu estado (**Completed**, **Failed** ou em curso), o passo alcançado, o nome do ficheiro, o caminho de origem e de destino, a ligação (configuração) a que pertence, a hora de criação e o erro, se existir. Use o filtro de estado e o campo de pesquisa para restringir a lista. Verifique a coluna de erro antes de repetir uma importação.
 
 ### Ações para FTP
 
 O menu **Actions** da ligação guardada disponibiliza:
 
-* **Test Connection**: contacta o servidor configurado para verificar a ligação.
+* **Test connection**: contacta o servidor configurado para verificar a ligação.
 * **Connection Logs**: inspeciona as tentativas de ligação e os erros.
+* **Import Log**: mostra os ficheiros importados desta ligação.
 * **Activate/Deactivate**: ativa ou interrompe o processamento automático desta ligação.
 * **Edit**: altera a sua configuração.
 * **Delete**: remove a ligação.
 
-Testar, ativar, editar e eliminar afetam uma ligação real. Verifique a linha e a organização selecionadas antes de as utilizar.
+Testar, ativar, editar e eliminar afetam uma ligação real. Verifique a linha e a organização selecionadas antes de os utilizar.
 
 ## Email Import
 
-Uma caixa de correio ligada é independente do endereço de e-mail de entrada do DocBits descrito no tutorial abaixo. Escolha o método que se adequa ao seu processo.
+Uma caixa de correio ligada é independente do endereço de e-mail de entrada do DocBits descrito em [Inbound Emails](#inbound-emails). Escolha o método que se adequa ao seu processo.
+
+A lista mostra, por ligação, o nome de utilizador, o endereço de e-mail, o endereço de e-mail partilhado, o protocolo, a encriptação, as suborganizações, a pasta, o encaminhamento de documentos, quem fez a última alteração (**Updated By**) e quando (**Last Modified On**). O texto introdutório contém uma ligação para mais informações no sítio web do DocBits.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabela Email Import com New, o ícone do registo de importação e colunas de configuração da caixa de correio"><figcaption><p>Utilize New para uma ligação de caixa de correio ou o ícone de registo para rever as importações. As linhas de ligações existentes e a ligação informativa estão ocultadas.</p></figcaption></figure>
 
@@ -95,7 +119,7 @@ Se um anexo não puder ser importado e a opção **“Reply to this email if imp
 ### Adicionar nova ligação IMAP
 
 1. Clique em **New** em **Email Import** e selecione **IMAP** em **Protocol**.
-2. Em **Email Server Setup**, introduza o nome do servidor, a porta, a encriptação, o nome de utilizador, o endereço de e-mail e a palavra-passe. Utilize os valores exigidos pelo seu fornecedor de correio; o valor 993 apresentado é um exemplo de porta, não uma definição preenchida.
+2. Em **Email Server Setup**, introduza o nome do servidor, a porta, a encriptação (**SSL** ou **TLS**), o nome de utilizador, o endereço de e-mail e a palavra-passe. Utilize os valores exigidos pelo seu fornecedor de correio; a porta 993 é a porta habitual de IMAP sobre SSL, mas tem de corresponder ao seu fornecedor.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup com protocolo, servidor, porta, encriptação, credenciais da conta e Next"><figcaption><p>Preencha os campos obrigatórios do servidor e da conta antes de Next. A área da palavra-passe está ocultada; neste exemplo não foram submetidas credenciais de caixa de correio.</p></figcaption></figure>
 
@@ -140,12 +164,22 @@ Utilize o ícone de registo no canto superior direito de **Email Import** para r
 
 ## Inbound Emails
 
-As duas capturas de ecrã do tutorial abaixo mostram o endereço de entrada do DocBits e os respetivos registos. Isto é independente das ligações de caixa de correio acima.
+Inbound Emails é a forma mais simples de receber documentos: cada organização tem o seu próprio endereço de receção DocBits e qualquer pessoa que aprove pode enviar documentos para esse endereço. Não é necessário iniciar sessão numa caixa de correio. Isto é independente das ligações de caixa de correio acima.
 
-* Utilize o ícone de cópia junto a **E-Mail** para copiar o endereço de receção apresentado para a organização e o ambiente atuais.
-* **Add** insere outra linha de remetente permitido no formulário. Escolha o remetente e a suborganização pretendida e, em seguida, utilize **Save** para persistir a configuração. Adicionar uma linha, por si só, não a guarda.
-* **Logs** abre o registo de e-mails recebidos. **Errors** filtra por erros; **Inbound** e **Outbound** selecionam a direção da mensagem.
-* Expanda uma linha de registo com o respetivo chevron para inspecionar os detalhes do anexo. O ícone de cópia junto ao ID de rastreio copia esse ID para resolução de problemas. **Original email**, quando disponível para uma linha de entrada, transfere a mensagem original selecionada como um ficheiro `.eml`; não repete a importação.
+A secção **Inbound Emails** só é apresentada quando a opção Inbound Emails está ativada para a sua organização. Um administrador pode ativá-la nas definições de módulos da organização (**Document Integration**); se não vir a secção, contacte o seu administrador ou o suporte do DocBits.
+
+* **Info / E-Mail**: o endereço de receção da organização e do ambiente atuais. O ícone de cópia copia-o. Use exatamente o endereço aqui apresentado.
+* **Senders**: ative para restringir o endereço a remetentes aprovados. As mensagens de um remetente não aprovado são rejeitadas e aparecem como erros no registo. Use **Add new** para indicar outro remetente aprovado e, opcionalmente, atribuir uma suborganização. Remova uma linha com o respetivo botão de eliminar.
+* **Receiver**: ative para introduzir um endereço de destinatário para esta organização. O campo de endereço não pode estar vazio quando o interruptor está ativo.
+* **Notify sender** e **Notify sender on receipt**: interruptores para mensagens automáticas ao remetente (o segundo na receção da mensagem). Ambos estão desligados por predefinição numa configuração nova; ative-os apenas quando os remetentes devem receber mensagens automáticas.
+* **Notify error recipients**: quando ativo, introduza os endereços que são informados sobre importações falhadas.
+* **Save** guarda a configuração. Adicionar uma linha ou alterar apenas um interruptor não a guarda. **Logs** abre o registo de e-mails recebidos.
+
+No registo, **Errors** mostra apenas as mensagens falhadas, **Inbound** e **Outbound** selecionam a direção da mensagem e o campo de pesquisa restringe a lista. Expanda uma linha com o respetivo chevron para ver cada anexo com o seu estado, o documento criado e o motivo de uma falha. O ícone de cópia junto ao ID de rastreio copia esse ID para resolução de problemas. **Original email**, quando disponível para uma linha de entrada, transfere a mensagem original selecionada como um ficheiro `.eml`; não repete a importação.
+
+<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Remetente permitido guardado com as notificações desativadas"><figcaption><p>Remetente permitido guardado com as notificações desativadas</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Importação falhada com anexo, motivo e rastreio"><figcaption><p>Importação falhada com anexo, motivo e rastreio</p></figcaption></figure>
 
 ## Tutorial em vídeo: caixa de entrada de e-mail e resolução de erros
 
@@ -155,15 +189,9 @@ Caixa de entrada de e-mail e resolução de erros
 
 [Ver com legendas e navegação por capítulos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pt.html)
 
-Alguns rótulos nativos do produto podem permanecer noutro idioma. Os IDs técnicos dos campos são preservados.
-
-O vídeo mostra o endereço de entrada do DocBits (distinto de uma caixa de correio ligada) numa organização de demonstração. Pontos principais:
+O vídeo mostra o endereço de entrada do DocBits (distinto de uma caixa de correio ligada). Pontos principais:
 
 * Verifique o endereço de receção apresentado. Pertence exatamente a esta organização e ao seu ambiente; use o endereço aí apresentado.
 * Restrinja a caixa de entrada a remetentes aprovados, guarde e volte a abrir a definição para confirmar que a lista de remetentes foi mantida.
 * No registo, verifique o assunto, o remetente e o anexo; depois abra o documento criado e compare o nome do ficheiro, o número da fatura, o fornecedor e o valor. Uma importação bem-sucedida não diz nada sobre uma aprovação ou um registo no ERP.
 * Para uma mensagem rejeitada, pesquise no registo de entrada com o filtro de erros. Os detalhes indicam a causa (por exemplo, um remetente não aprovado). Verifique a lista de remetentes e, em caso de erros técnicos, entregue o ID de rastreio e a mensagem de erro ao suporte em vez de acionar a importação repetidamente.
-
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Remetente permitido guardado com as notificações desativadas"><figcaption><p>Remetente permitido guardado com as notificações desativadas</p></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Importação falhada com anexo, motivo e rastreio"><figcaption><p>Importação falhada com anexo, motivo e rastreio</p></figcaption></figure>

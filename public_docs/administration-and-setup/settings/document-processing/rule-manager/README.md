@@ -24,13 +24,15 @@ Use it when you export to an ERP and your process needs defined handling of PO d
 
 Click **New** to create a rule set. A new rule set starts from the default template when one is available; the **Name** is required before you can save. Click a row (or choose **Edit**) to open the editor.
 
+<figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207.png" alt="Rule Management list with the row menu open, showing Edit, Duplicate and Delete"><figcaption><p>The row menu of a rule set: Edit, Duplicate and Delete.</p></figcaption></figure>
+
 {% hint style="info" %}
 **Default** templates are read-only: they open as "View Template", their rule checkboxes, **Save** and **Test Export Json** are disabled, and they cannot be deleted. To adapt one, duplicate it. The copy is named with the suffix "(Copy)" and can be edited freely.
 {% endhint %}
 
 ## The editor
 
-<figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing.png" alt="Rule editor with Name and Description fields, an Add Rule row with a Section dropdown, the rule table with Active, Name and Section columns, and the TOML file on the right"><figcaption><p>Rule editor: rules on the left, the underlying TOML file on the right.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-editor-default-20261207.png" alt="Rule editor with Name and Description fields, an Add Rule row with a Section dropdown, the rule table with Active, Name, Section and Actions columns, and the TOML file on the right"><figcaption><p>Rule editor (default template, read-only): rules on the left, the underlying TOML file on the right.</p></figcaption></figure>
 
 * **Name** and **Description** identify the rule set in the list.
 * **Add Rule**: enter a rule name, choose the **Section** it applies to (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** or **Header Charges**) and click **Add Rule**. The section **Position Lines** is shown as **Receipt Lines** in the rule table.
@@ -40,6 +42,8 @@ Click **New** to create a rule set. A new rule set starts from the default templ
 * **Save** stores the rule set.
 * **Test Export Json** opens a test panel: enter a **Document id** and click **Test**. It shows the export JSON that the document currently produces with the export configuration saved for its document type. Rule changes only show up there after the TOML is saved and assigned in the export settings (**Select TOML**); unsaved edits in the editor are not used. The button is disabled for **Default** templates.
 
+<figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207.png" alt="The test panel next to the TOML file with the Document id field and the Test button"><figcaption><p>The test panel opens next to the TOML file: enter a document id and click Test.</p></figcaption></figure>
+
 Test with a document that represents the deviation you are configuring before you rely on a changed rule set in production.
 
 ## How rules are built
@@ -47,6 +51,8 @@ Test with a document that represents the deviation you are configuring before yo
 Each rule consists of criteria and actions, edited in the **Criteria** and **Actions** panels after you select a rule.
 
 * **Criteria** decide when the rule applies. Choose the value to compare (for example quantity, unit price or charge per unit), the **Comparison Type** (**Difference** or **Value**) and the **Comparison Operator** (**Equal**, **Greater than**, **Greater than or equal**, **Less than**, **Less than or equal**, **Within tolerance**, **Outside tolerance**), then enter the **Value**. The **Approved** / **Rejected** selection is only offered for **Outside tolerance**. Individual criteria can be deleted from the criteria table.
+
+<figure><img src="../../../../.gitbook/assets/rule-editor-criteria-20261207.png" alt="Criteria and Actions panels of a selected rule below the rule table"><figcaption><p>Criteria and Actions panels of the selected rule.</p></figcaption></figure>
 * **Actions** say what to do when the criteria match: choose the **Action Type** (use the receipt line, cost line, header charge, line charge or tax line, or create the corresponding debit note or credit note entry; credit note also tax line). Depending on the action you can set values such as quantity, unit price, amount, costing element, sequence, ledger account, voucher text and **Dimension 1** to **Dimension 7**, and optionally turn on **Add condition expression** to restrict the action further.
 
 The TOML file also contains a metadata block (version, revision, author, description, creation and update time) and an export configuration that maps DocBits fields to the fields of the export (header, tax lines, order header charges, receipt lines, order line charges, cost lines, debit note and credit note). Change the export configuration only together with the people who own the ERP export.

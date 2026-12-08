@@ -10,6 +10,8 @@ The **Validation Setup** card shows your current validation profile and its stat
 
 In the step **Setup** you choose one of five quick profiles:
 
+<figure><img src="../../../../../.gitbook/assets/einvoice-wizard-step1-20261207.png" alt="Step 1 Setup of the validation wizard with the five quick profiles"><figcaption><p>Step 1 of the wizard: the five quick profiles.</p></figcaption></figure>
+
 | Quick profile | Business situation | What it sets |
 | --- | --- | --- |
 | **B2G — Public sector receiver** | You receive XRechnung invoices as a German public-sector body. | Strictest checks, accepts XRechnung versions 2.2 and newer and the XRECHNUNG profile only, blocks invalid invoices and notifies the supplier. |
@@ -53,9 +55,9 @@ The card **Accepted ZUGFeRD / Factur-X profiles** works like the versions card. 
 
 A document that declares a profile outside your selection is rejected with `VAL-PROFILE-NOT-ALLOWED`. Plain XRechnung UBL files are not affected. Select **Accept all** or tick the profiles and select **Save**. Accept the profiles your suppliers actually send and that your process can handle. The profiles marked **not EN 16931** do not contain all the data of the European standard, so documents in these profiles may need manual completion.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-setup-versions-en-20261104.png" alt="Accepted XRechnung versions"><figcaption><p>Accepted XRechnung versions.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-setup-versions-20261207.png" alt="The Validation Setup card and the card Accepted XRechnung versions with the version checkboxes"><figcaption><p>Accepted XRechnung versions.</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-profiles-severity-en-20261104.png" alt="Accepted ZUGFeRD and Factur-X profiles"><figcaption><p>Accepted ZUGFeRD and Factur-X profiles.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-profiles-20261207.png" alt="The card Accepted ZUGFeRD / Factur-X profiles with the profile checkboxes"><figcaption><p>Accepted ZUGFeRD and Factur-X profiles.</p></figcaption></figure>
 
 ## Severities
 

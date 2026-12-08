@@ -1,6 +1,6 @@
 # Notification Routing
 
-<figure><img src="../../../../.gitbook/assets/einvoice-notification-routing.png" alt="Notification routes"><figcaption><p>Mapping validation findings to agents</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-notification-routing-20261207.png" alt="Notification Routing page with the five notification routes, the collapsed Advanced section and the Available Agents cards"><figcaption><p>Notification Routing: routes, the Advanced section and the available agents.</p></figcaption></figure>
 
 When an incoming e-invoice fails validation, DocBits can notify the supplier about the problem. **Notification Routing** lets you decide which notification agent (an AI Workforce agent that prepares the message) handles which kind of finding, so that, for example, bank-data problems and VAT-ID problems each get a suitable message.
 
@@ -34,10 +34,12 @@ The **Advanced (custom code rules)** section is collapsed by default. Use it whe
 
 1. Expand **Advanced (custom code rules)**.
 2. Click **Add custom route**.
-3. Under **What does this route apply to?**, choose a rule family or a single rule. Only if you need a code prefix that is not in the list, switch on **Enter custom prefix (expert)** and type the prefix.
+3. Under **Apply to which findings?**, choose a rule family or a single rule. Only if you need a code prefix that is not in the list, switch on **Enter a custom prefix (expert)** and type the prefix.
 4. Choose the **Agent**.
-5. Keep **Active** on for the route to take effect. Switch it off to keep the route without using it.
+5. Keep **Enabled** on for the route to take effect. Switch it off to keep the route without using it.
 6. Click **Save**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-notification-add-route-20261207.png" alt="The Add route dialog with Apply to which findings, the custom prefix switch, Agent and Enabled"><figcaption><p>The Add route dialog opened from Advanced (custom code rules).</p></figcaption></figure>
 
 A custom route applies to every finding whose code starts with the chosen value. When several routes match, the longest prefix wins, so a single-rule route beats a family route. A trailing `*` is ignored, and the prefix `*` alone matches every finding. Without custom routes the section shows "No custom routes." Custom routes can be deleted again from the list.
 

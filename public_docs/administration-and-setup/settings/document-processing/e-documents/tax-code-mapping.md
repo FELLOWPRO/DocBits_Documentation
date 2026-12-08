@@ -2,7 +2,7 @@
 
 Electronic invoices can carry a VAT category such as **S** rather than the ERP's tax code. **eDoc Tax Code Mapping** defines the intended conversion. It is separate from editing tax amounts or e-invoice validation rules.
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-en.png" alt="The tax-code mapping form before any entry is saved."><figcaption><p>The tax-code mapping form before any entry is saved.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207.png" alt="The Tax Code Mapping page with the Add Mapping button and an empty table"><figcaption><p>Tax Code Mapping with an empty table. Entries are added with Add Mapping.</p></figcaption></figure>
 
 ## Before you start
 
@@ -12,8 +12,12 @@ You need administrator permissions; the page is not available to other users. Ch
 
 1. Open **Settings → Document Processing → E-Documents → Tax Code Mapping**. The table lists existing entries with the columns **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** and **Active**. An empty table shows only the header row.
 2. Choose **Add Mapping**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207.png" alt="The Add tax code mapping dialog before any entry is saved"><figcaption><p>The form before any entry is saved.</p></figcaption></figure>
 3. Enter the **Tax country** as a two-letter ISO code, for example `DE`. The field is required.
 4. Select the **E-invoice VAT category** (default **S — Standard rate**). The list is fixed and contains the ten categories below. They have different meanings; do not interchange them to bypass an error.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207.png" alt="The list of the ten e-invoice VAT categories open in the Add tax code mapping dialog"><figcaption><p>The fixed list of VAT categories.</p></figcaption></figure>
 5. Optionally enter the **Tax rate (%)**. Leave it empty to match any rate of this category.
 6. Enter the **ERP tax code**. Leave it empty to explicitly allow the raw category to be exported unchanged; use that only if the destination accepts the category. Such entries appear with an orange **allowed unmapped** badge.
 7. Optionally pick one **Sub-Organization** (single selection). Leave it empty to apply the mapping to the whole organization. For several sub-organizations, create one entry each.

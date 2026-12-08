@@ -10,17 +10,17 @@ Modifiez une liste lorsque vos données de référence changent, par exemple lor
 
 ## Accès
 
-Ouvrez **Paramètres → Traitement des documents** (groupe **Traitement des documents** de la barre latérale), développez **Lookup Master Data** et sélectionnez **List of Values**.
+Ouvrez **Paramètres → Traitement des documents** (groupe **Traitement des documents** de la barre latérale), développez **Consultation des données de base** et sélectionnez **Liste de valeurs**.
 
 Utilisez **Rechercher des listes** dans le panneau de gauche pour trouver une liste, puis sélectionnez son nom. Ses entrées s'affichent à droite. Un nombre à côté du nom de la liste indique le nombre d'entrées chargées. L'icône de dossier avec une étoile identifie une liste définie par le système.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-fr.png" alt="Vue initiale des listes de valeurs avec Rechercher des listes et Nouveau, avant la sélection d'une liste ; les noms des listes configurées sont masqués."><figcaption><p>Trouvez et sélectionnez une liste dans le panneau de gauche pour ouvrir ses entrées. Les noms des listes configurées sont masqués dans cet aperçu.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-fr-20261031.png" alt="Une liste système est sélectionnée dans le panneau de gauche ; la table des entrées s'ouvre avec Nouveau, A-Z, Z-A et Ajouter une ligne ; les valeurs des lignes sont masquées."><figcaption><p>La sélection d'une liste existante ouvre la table des entrées. A-Z et Z-A trient ses valeurs ; Ajouter une ligne ouvre un formulaire d'entrée. La barre d'outils propose aussi Import CSV (voir ci-dessous).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-fr.png" alt="Invoice Type est sélectionnée dans le panneau de gauche ; la barre d'outils affiche Trier par: Valeur avec A-Z et Z-A, Importer un CSV et Ajouter une ligne au-dessus de la table avec Valeur, Sous-Organisation, Synonymes, Langue et Étiquette"><figcaption><p>La sélection d'une liste ouvre sa table d'entrées. La barre d'outils propose le tri, <strong>Importer un CSV</strong> et <strong>Ajouter une ligne</strong>.</p></figcaption></figure>
 
 ### La table des entrées
 
-La barre d'outils au-dessus de la table propose **Sort by: Value** avec **A-Z** et **Z-A**, **Import CSV** et **Ajouter une ligne**. La table comporte les colonnes **Valeur**, **Sous-organisation**, **Synonymes**, **Langue** et **Étiquette**, ainsi qu'un menu **Actions** par ligne.
+La barre d'outils au-dessus de la table propose **Trier par: Valeur** avec **A-Z** et **Z-A**, **Importer un CSV** et **Ajouter une ligne**. La table comporte les colonnes **Valeur**, **Sous-organisation**, **Synonymes**, **Langue** et **Étiquette**, ainsi qu'un menu **Actions** par ligne.
 
 - Sélectionnez l'en-tête **Valeur**, **Sous-organisation** ou **Synonymes** pour trier selon cette colonne.
 - Faites glisser un en-tête de colonne pour modifier l'ordre des colonnes. L'ordre n'est mémorisé que dans votre navigateur ; il ne change donc pas pour les autres utilisateurs.
@@ -68,13 +68,16 @@ Pour une entrée créée par votre organisation, le menu **Actions** de la ligne
 
 Utilisez **Import CSV** pour ajouter ou mettre à jour en une seule fois de nombreuses entrées de la liste sélectionnée, au lieu de les saisir une à une avec **Ajouter une ligne**. Utilisez-le pour le chargement initial d'une grande liste de données de référence ou pour des mises à jour régulières en masse depuis un autre système.
 
-1. Sélectionnez la liste dans le panneau de gauche, puis **Import CSV** dans la barre d'outils. La boîte de dialogue **Import values from CSV** s'ouvre pour cette liste.
-2. Si vous avez besoin d'un modèle, téléchargez **Sample CSV: one language** ou **Sample CSV: multiple languages** dans la boîte de dialogue.
-3. Choisissez le **File** (un fichier `.csv`).
-4. Définissez le **Delimiter**. La valeur par défaut est `;` ; `,` est également disponible. Choisissez celui que votre fichier utilise réellement, sinon l'en-tête n'est pas reconnu.
+1. Sélectionnez la liste dans le panneau de gauche, puis **Importer un CSV** dans la barre d'outils. La boîte de dialogue **Importer des valeurs depuis un CSV** s'ouvre pour cette liste.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207-fr.png" alt="Boîte de dialogue Importer des valeurs depuis un CSV avec les liens CSV d'exemple, Fichier, Délimiteur, Sous-organisation et Langue de la colonne label, Fermer et Importer un CSV"><figcaption><p>La boîte de dialogue <strong>Importer des valeurs depuis un CSV</strong> pour la liste sélectionnée. Aucun fichier n'est choisi : <strong>Importer un CSV</strong> reste donc désactivé.</p></figcaption></figure>
+
+2. Si vous avez besoin d'un modèle, téléchargez **CSV d'exemple : une langue** ou **CSV d'exemple : plusieurs langues** dans la boîte de dialogue.
+3. Choisissez le **Fichier** (un fichier `.csv`).
+4. Définissez le **Délimiteur**. La valeur par défaut est `;` ; `,` est également disponible. Choisissez celui que votre fichier utilise réellement, sinon l'en-tête n'est pas reconnu.
 5. Sélectionnez éventuellement une **Sous-organisation** (affichée uniquement si votre organisation possède des sous-organisations) pour y affecter les entrées importées.
-6. Pour un ancien fichier monolingue avec une colonne `label`, définissez **Language of the label column**. La valeur par défaut est l'anglais ; ce n'est pas nécessaire pour les fichiers comportant une colonne par langue.
-7. Sélectionnez **Import CSV**. Le bouton reste désactivé tant qu'aucun fichier n'est choisi. **Close** quitte la boîte de dialogue sans importer.
+6. Pour un ancien fichier monolingue avec une colonne `label`, définissez **Langue de la colonne label**. La valeur par défaut est l'anglais ; ce n'est pas nécessaire pour les fichiers comportant une colonne par langue.
+7. Sélectionnez **Importer un CSV**. Le bouton reste désactivé tant qu'aucun fichier n'est choisi. **Fermer** quitte la boîte de dialogue sans importer.
 
 **Format du fichier**
 

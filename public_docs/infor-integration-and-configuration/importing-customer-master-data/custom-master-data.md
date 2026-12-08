@@ -16,14 +16,16 @@ Pour en savoir plus sur les modules, consultez [Module](../../administration-and
 
 ## Ouvrir la boîte de dialogue Custom Master Data
 
-Une fois le module actif, allez dans **Paramètres → Traitement des documents → Lookup Master Data**. Dans la liste des groupes de données de référence à gauche, cliquez sur l'icône **engrenage** à côté de **ERP API Data** pour ouvrir la boîte de dialogue **Custom Master Data**. L'icône plus à côté de **Imported** sert aux téléversements CSV, pas aux points de terminaison d'API.
+Une fois le module actif, allez dans **Paramètres → Traitement des documents → Consultation des données de base**. Dans la liste des groupes de données de référence à gauche, cliquez sur l'icône **engrenage** à côté de **Données de l'API ERP** pour ouvrir la boîte de dialogue **Données de base personnalisées**. L'icône plus à côté de **Importé** sert aux téléversements CSV, pas aux points de terminaison d'API.
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-fr.png" alt="Page de consultation des données de base avec la liste des groupes de données de référence à gauche."><figcaption><p>Consultation des données de base : l'icône en forme d'engrenage à côté de ERP API Data ouvre la boîte de dialogue Custom Master Data</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/master-data-overview-20261207-fr.png" alt="Page Consultation des données de base avec la liste des groupes de données de référence à gauche."><figcaption><p>Consultation des données de base : l'icône en forme d'engrenage à côté de <strong>Données de l'API ERP</strong> ouvre la boîte de dialogue <strong>Données de base personnalisées</strong></p></figcaption></figure>
 
-La boîte de dialogue répertorie vos tableaux de données de base personnalisées avec leur **Name**, **Mode**, **Method** et **Body Type**, et propose deux façons d'en ajouter un nouveau :
+La boîte de dialogue répertorie vos tableaux de données de base personnalisées avec leur **Nom**, **Mode**, **Méthode De Classification Des Types De Document** et **Type De Corps**, et propose deux façons d'en ajouter un nouveau :
 
-- **Create Template** : définissez un préréglage réutilisable que vous pourrez choisir lors de la création de points de terminaison.
-- **Create Endpoint** : connectez un tableau de données de référence que DocBits alimente à partir de votre API.
+- **Créer un modèle** : définissez un préréglage réutilisable que vous pourrez choisir lors de la création de points de terminaison.
+- **Créer un point de terminaison** : connectez un tableau de données de référence que DocBits alimente à partir de votre API.
+
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-fr.png" alt="Boîte de dialogue Données de base personnalisées avec les boutons Créer un modèle et Créer un point de terminaison et la liste des points de terminaison existants"><figcaption><p>La boîte de dialogue <strong>Données de base personnalisées</strong> avec <strong>Créer un modèle</strong> et <strong>Créer un point de terminaison</strong>. Les noms des points de terminaison sont des valeurs d'exemple.</p></figcaption></figure>
 
 Chaque connexion existante propose quatre actions de ligne :
 
@@ -34,7 +36,7 @@ Chaque connexion existante propose quatre actions de ligne :
 
 ## Créer un modèle
 
-Cliquez sur **Create Template** pour définir un préréglage réutilisable pour plusieurs points de terminaison. Les modèles se gèrent sur la page **Créer un préréglage** (**Paramètres → Lookup Master Data → Create Preset**).
+Cliquez sur **Créer un modèle** pour définir un préréglage réutilisable pour plusieurs points de terminaison. Les modèles se gèrent sur la page **Créer un préréglage** (**Paramètres → Lookup Master Data → Create Preset**).
 
 La première étape est **Select Preset** : choisissez si le préréglage doit utiliser le fichier **ION API** de votre organisation ou **OAUTH2**. Avec ION API, vous téléversez le fichier JSON ION API de l'organisation à l'écran suivant ; avec OAUTH2, vous saisissez les identifiants lors de la configuration du préréglage.
 

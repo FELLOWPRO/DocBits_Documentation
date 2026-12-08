@@ -24,9 +24,9 @@ Examinez avec l'administrateur Exchange l'accès restreint aux boîtes aux lettr
 
 ## 3. Configurer la connexion de tenant dans DocBits
 
-Ouvrez **Settings** → **Document Processing** → **Import** → **Email Import** dans l'organisation DocBits concernée et sélectionnez **New**.
+Ouvrez **Paramètres** → **Traitement des documents** → **Importer** → **Importation d'e-mails** dans l'organisation DocBits concernée et sélectionnez **Nouveau**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Section Email Import avec New, la commande du journal d'importation et les en-têtes du tableau ; les données du tableau et l'adresse entrante générée sont masquées."><figcaption><p>New ouvre l'assistant de configuration de la messagerie. Les données existantes du tableau et l'adresse entrante générée sont masquées dans cette image de documentation.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-fr.png" alt="Carte Importation d'e-mails avec Nouveau, le bouton du journal d'importation et la liste des connexions"><figcaption><p>La carte <strong>Importation d'e-mails</strong> : <strong>Nouveau</strong> lance l'assistant de connexion. Les noms de boîte aux lettres et les adresses sont des valeurs d'exemple.</p></figcaption></figure>
 
 Sélectionnez **OAuth Office365 - Tenant** sous **Protocol** et choisissez **Document Routing** pour la destination prévue. Renseignez les champs de tenant fournis par votre administrateur :
 

@@ -97,7 +97,7 @@ With **Default behaviour**, open tasks stay open when a document is sent back, a
 
 1. Go to **Settings**.
 2. Select **Document Processing** (sidebar group **Document Processing**).
-3. Select **Module**.
+3. Select **Module** and open **Document Integration**.
 4. Open the **Document Type** section.
 5. Switch **Tasks & Notifications** on.
 6. (Optional) Switch **Dashboard Tasks Count** on to show the task icon on the Dashboard.

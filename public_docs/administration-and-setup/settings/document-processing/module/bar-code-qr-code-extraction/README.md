@@ -14,10 +14,10 @@ To enable the Bar-Code / QR Code Extraction feature, follow these steps:
 
 1. **Navigate to Settings**:
    * From the Dashboard, go to **Settings**.
-   * Select **Document Processing** (sidebar group **Document Processing**) and then choose **Module**.
+   * Select **Document Processing** (sidebar group **Document Processing**) and then choose **Module** and open **Document Integration**.
 2. **Enable the Feature**:
-   * Scroll down to locate the **Bar-Code / QR Code Extraction** option.
-   * Toggle the slider to enable Bar-Code / QR Code Extraction.
+   * In the **Document Type** card, locate the **Bar-Code/QR Code extraction** option.
+   * Toggle the slider to enable it. The field **Select** then appears; choose the code types DocBits should read.
 
 ## **Supported Code Types**
 

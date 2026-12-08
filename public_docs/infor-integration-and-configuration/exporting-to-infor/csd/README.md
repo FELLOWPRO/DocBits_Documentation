@@ -26,3 +26,5 @@ Controleer ook factuurtype, rekeningen en dimensies. Volg de [checklist](../inte
 ## Leveranciersportaal
 
 Factuurintegratie levert op zichzelf geen aanmaak of wijziging van vendors vanuit het portaal. Zie [Leveranciersportaal en Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
+
+[Exportmappings voor Infor LN en CSD](../export-mapping-for-ln-and-csd.md)

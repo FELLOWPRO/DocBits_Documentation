@@ -20,3 +20,5 @@ Een LN-API-mapping is geen BOD-mapping. De [checklist](../integration-checklist.
 ## Leveranciersportaal
 
 Een factuur exporteren maakt geen leverancier aan. Het M3-sjabloon roept programma’s zoals `CRS620MI` aan; een andere URL maakt daarvan geen LN-interface. Zie [Leveranciersportaal en Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+[Exportmappings voor Infor LN en CSD](../export-mapping-for-ln-and-csd.md)

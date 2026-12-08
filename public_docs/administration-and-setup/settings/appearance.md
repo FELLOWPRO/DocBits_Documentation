@@ -31,6 +31,8 @@ Pod nagłówkiem strona pokazuje poniższe karty, od góry do dołu. Na szerokic
 
 Jeden przycisk **Save** obejmuje wszystkie karty. Nie ma osobnego zapisu dla App-Color.
 
+<figure><img src="../.gitbook/assets/appearance-page-20261207-pl.png" alt="Strona Wygląd z paskiem nagłówka oraz kartami Szablony, Kolor aplikacji, Ogólny i Zabarwienie oraz panelem Podgląd"><figcaption><p>Strona Wygląd: pasek nagłówka z przyciskami Importuj JSON, Eksport, Zresetuj motyw i Zapisz, karty po lewej oraz panel Podgląd po prawej.</p></figcaption></figure>
+
 {% hint style="warning" %}
 **Motywy organizacji nie są dostępne dla tej organizacji.** Jeśli strona pokazuje tę informację, usługa motywów nie odpowiada dla Twojej organizacji, co się zdarza, gdy organizacja nie korzysta z kanału wydań Nova ([release channel](global-settings/company-information/README.md#release-channel)). Stosowanie szablonów, zapisywanie i resetowanie motywu są wtedy nieaktywne, a aktywny pozostaje domyślny motyw DocBits. Karta App-Color nadal działa i można ją zapisać.
 {% endhint %}
@@ -38,6 +40,8 @@ Jeden przycisk **Save** obejmuje wszystkie karty. Nie ma osobnego zapisu dla App
 ### Zmiana kolorów
 
 Każdy kolor ma próbkę (kliknij ją, aby otworzyć próbnik kolorów przeglądarki) i pole szesnastkowe obok, w którym możesz wpisywać lub wklejać wartość. Pozostaw kolor pusty, aby zachować domyślną wartość DocBits: pole pokazuje wartość domyślną jako tekst zastępczy, a próbka ma przerywaną ramkę, dopóki jest pusta. Przycisk czyszczenia obok pola ponownie je opróżnia. Przełącz zakładkę **Light** / **Dark**, aby ustawić drugi tryb; kolor, którego nie ustawisz w trybie ciemnym, zachowuje własną domyślną wartość DocBits dla trybu ciemnego i nie kopiuje wartości jasnej.
+
+<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-pl.png" alt="Karta Zabarwienie na zakładce Ciemny obok panelu Podgląd"><figcaption><p>Karta Zabarwienie na zakładce Ciemny. Podgląd pokazuje wynik w trybie ciemnym.</p></figcaption></figure>
 
 {% hint style="info" %}
 Kolory wprowadza się w zapisie szesnastkowym: `#rrggbb` lub `#rrggbbaa` (z kanałem alfa). Nazwy kolorów i wartości `rgb()` nie są akceptowane, mimo że komunikat błędu pola wspomina `rgb()`.
@@ -60,6 +64,8 @@ Dla tokenu designu, którego powyższe kontrolki nie udostępniają bezpośredni
 
 Jedno nadpisanie na linię, `--token: value`, maksymalnie 100 linii, każda wartość do 64 znaków. Nieprawidłowa linia (błędna składnia, zduplikowany token, nieznany token, token, którego nie można dostosować, niedozwolona lub zbyt długa wartość albo wartość niepasująca do oczekiwań tokenu) jest wyświetlana jako błąd pod polem. **Dopóki jakakolwiek linia jest nieprawidłowa, motywu nie można zapisać ani wyeksportować**: najpierw popraw lub usuń linię. Zmieniony App-Color można w tym czasie nadal zapisać.
 
+<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-pl.png" alt="Pole Zaawansowane nadpisania z nieprawidłową linią, komunikatem o błędzie i nieaktywnym przyciskiem Zapisz"><figcaption><p>Nieprawidłowa linia nadpisania wyświetla błąd i pozostawia przycisk Zapisz nieaktywny.</p></figcaption></figure>
+
 ## Podgląd
 
 Zmiany motywu natychmiast aktualizują panel **Preview**, nie wpływając na to, co widzą inni. Podgląd ma własne zakładki (Overview, Buttons, Forms, Surfaces, Indicators), aby sprawdzić kontrast i czytelność w częściach interfejsu najbardziej wrażliwych na kolor. Jeśli zmiana sprawi, że motyw będzie nieprawidłowy, podgląd nadal pokazuje ostatnią prawidłową wersję.
@@ -71,6 +77,8 @@ Jedynym wyjątkiem jest **App-Color**: podczas wpisywania lub wybierania koloru 
 * **Save** zapisuje App-Color i motyw dla całej organizacji. Jest nieaktywny, dopóki coś się nie zmieni. Część dotycząca motywu jest zapisywana tylko wtedy, gdy jest prawidłowa i motywy organizacji są dostępne. Po udanym zapisie wszyscy widzą zmianę po następnym załadowaniu strony.
 * **Reset theme** prosi o potwierdzenie („Remove the organisation theme and return to the default look?”), a następnie usuwa zapisany motyw organizacji i przywraca wszystkim domyślny motyw DocBits. **Nie** zmienia App-Color; użyj do tego przycisku **Reset** na karcie App-Color. Resetu nie można cofnąć ze strony: kolory trzeba wprowadzić ponownie lub zaimportować ponownie.
 * Nieudany zapis lub reset wyświetla problem nad edytorem i pozostawia stronę bez zmian.
+
+<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-pl.png" alt="Okno potwierdzenia usunięcia motywu organizacji"><figcaption><p>Okno potwierdzenia Zresetuj motyw. Anulować pozostawia zapisany motyw bez zmian.</p></figcaption></figure>
 
 Przed zapisaniem nie ma sprawdzania kontrastu; patrz [Wskazówki](#wskazówki).
 

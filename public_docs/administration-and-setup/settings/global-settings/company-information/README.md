@@ -8,7 +8,7 @@ Informacje o firmie, plan subskrypcji i dzienniki audytu w DocBits
 
 Film pokazuje informacje i preferencje firmy, plan subskrypcji, aktywność logowania oraz dzienniki audytu.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-pl.png" alt="Strona Informacje o firmie z danymi identyfikacyjnymi firmy, adresem, informacjami prawnymi i polami kontaktowymi"><figcaption><p>Ustawienia → Organizacja i dostęp → Informacje o firmie.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-pl.png" alt="Strona Informacje o firmie z sekcjami Informacje o firmie, Preferencje firmy, Domeny e-mail, Kanał wydania, Uwierzytelnianie dwuskładnikowe i Asystenci"><figcaption><p>Ustawienia → Organizacja i dostęp → Informacje o firmie. Po załadowaniu strony otwarta jest tylko pierwsza sekcja.</p></figcaption></figure>
 
 **Informacje o firmie** zawierają dane podstawowe Twojej organizacji oraz kilka przełączników obowiązujących w całej organizacji: sposób dostarczania DocBits, wymóg drugiego składnika logowania oraz dostępność asystentów. Otwórz tę stronę w **Ustawienia → Organizacja i dostęp → Informacje o firmie**. Wybierz nagłówek sekcji, aby ją rozwinąć lub zwinąć; po załadowaniu strony otwarta jest tylko pierwsza sekcja, a ikona linku do dokumentacji w nagłówku każdej sekcji prowadzi do tej strony. Pierwsze dwie sekcje są dostępne dla każdego, kto może otworzyć stronę; Domeny e-mail, Kanał wydań, Uwierzytelnianie dwuskładnikowe i Asystenci są widoczne wyłącznie dla administratorów organizacji. Sekcje z formularzem (Informacje o firmie, Preferencje firmy, Kanał wydań, Uwierzytelnianie dwuskładnikowe) mają własny przycisk **Zapisz**; w sekcjach Domeny e-mail i Asystenci każda czynność zapisuje się natychmiast.
 
@@ -67,7 +67,7 @@ Przed dodaniem domeny sprawdź, która organizacja powinna przyjmować nowe logo
 
 Sekcja **Kanał wydań** (tylko dla administratorów organizacji) określa, w jaki sposób ta organizacja otrzymuje aktualizacje DocBits. U góry pokazuje wersję, którą organizacja aktualnie uruchamia („This organisation currently runs API v…”), wraz z plakietką kanału.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Rozwinięta sekcja Kanał wydań z opcjami Vesta i Nova"><figcaption><p>Sekcja Kanał wydań (zrzut ekranu w języku angielskim). Vesta dostarcza tylko poprawki, Nova dostarcza nowe funkcje po każdym wydaniu.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-pl.png" alt="Rozwinięta sekcja Kanał wydania z banerem bieżącej wersji oraz opcjami Vesta i Nova"><figcaption><p>Sekcja Kanał wydania z banerem wersji. Vesta dostarcza tylko poprawki, Nova dostarcza nowe funkcje po każdym wydaniu.</p></figcaption></figure>
 
 | Kanał | Otrzymujesz | Wybierz go, gdy |
 |---|---|---|
@@ -98,7 +98,7 @@ Sekcja **Asystenci** (tylko dla administratorów organizacji) zawiera trzy prze�
 
 Zobacz [Asystent ustawień](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Rozwinięta sekcja Asystenci z przełącznikami asystentów"><figcaption><p>Sekcja Asystenci z przełącznikami (zrzut ekranu w języku angielskim).</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-pl.png" alt="Rozwinięta sekcja Asystenci z przełącznikami Asystent ustawień, Asystent walidacji i Lektor w filmach objaśniających"><figcaption><p>Sekcja Asystenci z trzema przełącznikami.</p></figcaption></figure>
 
 ## Powiązane ustawienia
 

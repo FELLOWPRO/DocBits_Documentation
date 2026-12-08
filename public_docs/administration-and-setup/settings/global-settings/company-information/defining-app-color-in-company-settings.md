@@ -18,6 +18,8 @@ Otwórz **Ustawienia → Organizacja i dostęp → Wygląd** (tylko dla administ
 
 Aby wrócić do koloru domyślnego **#2388AE**, kliknij **Nastawić** na karcie App-Color. Przycisk ten tylko wstawia wartość domyślną do pola (jest nieaktywny, gdy ustawiony jest już kolor domyślny); zmiana zaczyna obowiązywać po kliknięciu **Zapisz**. Przycisk **Resetuj motyw** w nagłówku strony nie wpływa na App-Color; zobacz [Wygląd](../../appearance.md).
 
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207-pl.png" alt="Karta Kolor aplikacji na stronie Wygląd z otwartym próbnikiem kolorów"><figcaption><p>Karta Kolor aplikacji z próbnikiem kolorów otwieranym ikoną pipety.</p></figcaption></figure>
+
 Jeśli na stronie Wygląd wyświetlany jest komunikat „Organisation themes are not available for this organisation”, zablokowana jest tylko część dotycząca motywu. App-Color nadal można zmieniać i zapisywać.
 
 ## Wybieraj kolory, które pozwalają odróżnić środowiska

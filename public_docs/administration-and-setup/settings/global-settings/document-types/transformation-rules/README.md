@@ -58,7 +58,7 @@ Zasady transformacji są włączane **dla każdego typu dokumentu** przez **admi
 2. Kliknij ikonę **settings** (koło zębate) na karcie workflow typu dokumentu.
 3. Otwórz **Transformation Rules** i włącz przełącznik (dopóki tego nie zrobisz, jest wyłączony). Kliknij **Manage transformation rules**, aby otworzyć listę.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>Przełącznik Transformation Rules w ustawieniach dodatkowych typu dokumentu</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pl.png" alt="Przełączniki Zarządzaj układami, Niestandardowe reguły walidacji i Zasady transformacji w ustawieniach dodatkowych typu dokumentu"><figcaption><p>Przełącznik Zasady transformacji w ustawieniach dodatkowych typu dokumentu</p></figcaption></figure>
 
 Karta workflow typu dokumentu pokazuje teraz link **Transformation Rules** oraz link **Logs** do dzienników wykonania.
 
@@ -77,6 +77,8 @@ Lista pokazuje wszystkie reguły typu dokumentu, posortowane według **priorytet
 
 Nad listą możesz wyszukiwać, filtrować według zakresu (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) i według **Active / Inactive** oraz używać **Export**, **Import** i **New rule**.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-pl.png" alt="Lista reguł transformacji typu dokumentu Faktura z filtrami, przyciskami Eksport, Import i Nowa reguła"><figcaption><p>Lista reguł transformacji z wyszukiwaniem, filtrami oraz przyciskami Eksport, Import i Nowa reguła.</p></figcaption></figure>
+
 Reguły pochodzą z trzech źródeł, podobnie jak w Validation Rules, pokazanych w trzech kolorach z legendą: reguły **System default** dostarczane z DocBits (użyj **Customize**, aby otrzymać edytowalną kopię), **Customized** reguły systemowe (**Reset to default** przywraca oryginał) oraz utworzone przez Ciebie reguły **Custom**.
 
 ### Zmiana kolejności
@@ -86,6 +88,8 @@ Przeciągnij kartę reguły za uchwyt w nowe miejsce. DocBits zapisuje nową kol
 Zmieniaj kolejność świadomie, gdy dwie reguły zapisują ten sam cel (zobacz niżej).
 
 ### Eksport i import reguł
+
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-pl.png" alt="Selektor reguł do wyeksportowania"><figcaption><p>Selektor eksportu: wybierz reguły, które trafią do jednego pliku JSON.</p></figcaption></figure>
 
 **Export** otwiera selektor, w którym wybierasz reguły do wyeksportowania; DocBits pobiera je jako jeden plik JSON (`transformation_rules_<document type>_<date>.json`). **Import** przyjmuje taki plik przez przeciągnięcie lub wybór pliku. Jeśli reguła o tym samym kluczu już istnieje, wybierasz sposób obsługi konfliktu:
 
@@ -98,7 +102,7 @@ Po zakończeniu importu lista wyników pokazuje dla każdej reguły, czy został
 
 Kliknij **New rule**. Kreator ma trzy kroki po lewej stronie i **Live preview** po prawej. U góry podsumowuje regułę w jednym zdaniu podczas jej budowania.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Karty zakresu kreatora reguł (header field, table rows, table column i routing; karta Field group nie jest widoczna na tym starszym zrzucie)."><figcaption><p>Karty zakresu kreatora reguł. W bieżącej wersji piąta karta, <strong>Field group</strong>, następuje po <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-pl.png" alt="Karty zakresu kreatora reguł: Pole nagłówka, Wiersze tabeli, Kolumna tabeli, Grupa terenowa i Routing"><figcaption><p>Karty zakresu kreatora reguł: Pole nagłówka, Wiersze tabeli, Kolumna tabeli, Grupa terenowa i Routing.</p></figcaption></figure>
 
 ### Krok 1 — Co i gdzie
 
@@ -113,6 +117,8 @@ Kliknij **New rule**. Kreator ma trzy kroki po lewej stronie i **Live preview** 
 | **Routing** | atrybut dokumentu — dziś podorganizacja | _sub-organisation_ | raz na dokument |
 
 Przy **Field group** wybierasz też grupę w polu **Field group**; selektor jest pusty, gdy żaden układ typu dokumentu nie ma powtarzalnej grupy. Następnie wpisz **Rule Name** (z niego generowany jest **Rule key**), wybierz **Target field** / **Table name** / **Target column** i opcjonalnie **Description**. **Log execution** zapisuje jeden wpis dziennika na każde zastosowanie — przydatne podczas dostrajania reguły.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-pl.png" alt="Krok 1 kreatora reguły transformacji z wybraną kartą Grupa terenowa i selektorem Grupa terenowa"><figcaption><p>Karta Grupa terenowa w kroku 1: selektor grupy pól jest pusty, gdy żaden układ nie ma powtarzalnej grupy.</p></figcaption></figure>
 
 ### Krok 2 — Kiedy się uruchamia
 
@@ -138,7 +144,7 @@ Dwie opcje kontrolują, jak często reguła jest stosowana:
 
 W poniższych przykładach `·` oznacza jedną spację, aby spacje na początku, na końcu i powtórzone pozostały widoczne. W DocBits wpisz rzeczywistą spację, a nie symbol `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Wszystkie kroki pogrupowane według przeznaczenia</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-pl.png" alt="Menu kroków pogrupowane według przeznaczenia"><figcaption><p>Wszystkie kroki pogrupowane według przeznaczenia</p></figcaption></figure>
 
 | Krok | Ustawienia | Przykład wejście → wyjście |
 | --- | --- | --- |

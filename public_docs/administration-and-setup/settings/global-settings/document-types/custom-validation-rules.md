@@ -39,7 +39,7 @@ Niestandardowe reguły walidacji włącza się **dla każdego typu dokumentu**. 
 3. Otwórz sekcję **Niestandardowe reguły walidacji** i włącz przełącznik.
 4. Kliknij **Zarządzaj regułami walidacji**, aby otworzyć listę reguł.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="Przełączniki reguł w ustawieniach dodatkowych typu dokumentu"><figcaption><p>Przełączniki Manage Layouts, Custom Validation Rules i Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-pl.png" alt="Przełączniki Zarządzaj układami, Niestandardowe reguły walidacji i Zasady transformacji w ustawieniach dodatkowych typu dokumentu"><figcaption><p>Przełączniki Zarządzaj układami, Niestandardowe reguły walidacji i Zasady transformacji z linkami do zarządzania</p></figcaption></figure>
 
 Od tej chwili karta typu dokumentu pokazuje także link **Validation Rules**.
 
@@ -53,7 +53,7 @@ Od tej chwili karta typu dokumentu pokazuje także link **Validation Rules**.
 
 **Document Types → (typ dokumentu) → Validation Rules** wyświetla wszystkie reguły danego typu dokumentu.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-pl.png" alt="Zarządzanie regułami walidacji z ukrytymi skonfigurowanymi nazwami. Błędna etykieta Chodnikowiec oznacza pole nagłówka, a Zwyczaj regułę niestandardową. Względne daty pozostają w języku niemieckim."><figcaption><p>Zarządzanie regułami walidacji z ukrytymi skonfigurowanymi nazwami. Błędna etykieta Chodnikowiec oznacza pole nagłówka, a Zwyczaj regułę niestandardową. Względne daty pozostają w języku niemieckim.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-pl.png" alt="Lista reguł walidacji typu dokumentu Faktura"><figcaption><p>Lista reguł walidacji typu dokumentu</p></figcaption></figure>
 
 Każda karta pokazuje nazwę i opis reguły oraz plakietki jej **poziomu** (Header / Line / Table / Field group), **ważności** (Error / Warning), **pola**, do którego przypisany jest błąd, oraz jej **źródła**. Użyj przełącznika po prawej stronie, aby aktywować lub dezaktywować regułę, oraz menu **⋮**, aby ją edytować, zduplikować, wyeksportować lub usunąć. Listę można filtrować według poziomu (**Wszystkie / Header / Line / Table / Field group**) i stanu (**Wszystkie / Aktywne / Nieaktywne**) lub przeszukiwać. Każda karta pokazuje też, kto ostatnio zmienił regułę i kiedy. Przełącznik zapisuje się natychmiast.
 
@@ -88,7 +88,7 @@ Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdu
 
 ### Krok 1 — Nazwa i zakres
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Krok 1 kreatora reguły walidacji dla reguły pola nagłówka"><figcaption><p>Krok 1 dla reguły pola nagłówka</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-pl.png" alt="Krok 1 kreatora reguły walidacji dla reguły pola nagłówka"><figcaption><p>Krok 1 dla reguły pola nagłówka</p></figcaption></figure>
 
 | Ustawienie | Co robi |
 | --- | --- |
@@ -112,7 +112,9 @@ Kliknij **Nowa reguła**. Kreator ma trzy kroki. **Test rule** i **Save** znajdu
 
 Reguły **Cała tabela** oferują wyłącznie kontrolę **Formuła**; pozostałe kontrole nie są na tym poziomie dostępne. W regule **Grupa pól** krok 1 pokazuje selektor **Field group** (reguła jest wyświetlana z plakietką *Field group · nazwa*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Krok 1 dla reguły wiersza tabeli"><figcaption><p>Reguła wiersza tabeli: tabela i kolumna, która pokazuje błąd</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-pl.png" alt="Krok 1 kreatora reguły walidacji z wybranym poziomem Grupa terenowa i selektorem Grupa terenowa"><figcaption><p>Reguła na poziomie Grupa terenowa: selektor Grupa terenowa w kroku 1</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-pl.png" alt="Krok 1 dla reguły wiersza tabeli"><figcaption><p>Reguła wiersza tabeli: tabela i kolumna, która pokazuje błąd</p></figcaption></figure>
 
 ### Krok 2 — Dotyczy, gdy
 
@@ -130,7 +132,7 @@ Warunki są szczegółowo wyjaśnione — każde pole, operator i reguła porów
 
 Wybierz jedną kontrolę. Ustawienia pod kartami zmieniają się zależnie od wybranej kontroli.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step3-checks.png" alt="Krok 3 z wybraną kontrolą Required"><figcaption><p>Siedem kontroli. Required nie wymaga dalszych ustawień</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-pl.png" alt="Krok 3 z siedmioma kontrolami, wybrana kontrola Wymagany"><figcaption><p>Siedem kontroli. Wymagany nie wymaga dalszych ustawień</p></figcaption></figure>
 
 #### Required — pole musi mieć wartość
 
@@ -146,7 +148,7 @@ Użyj razem z **Dotyczy, gdy**, aby uczynić pole **warunkowo** wymaganym. Pole,
 
 Porównanie arytmetyczne. Wyrażenie zawiera dokładnie **jedno** porównanie (`==`, `!=`, `>`, `>=`, `<`, `<=`); obie strony mogą używać `+ - * /`, liczb, nawiasów i odwołań do pól.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-formula.png" alt="Kontrola Formula"><figcaption><p>Formuła całej tabeli z tolerancją i symbolami zastępczymi w komunikacie</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-pl.png" alt="Kontrola Formuła w regule całej tabeli z tolerancją i komunikatem o błędzie"><figcaption><p>Formuła całej tabeli z tolerancją i symbolami zastępczymi w komunikacie</p></figcaption></figure>
 
 * Kliknij chipy pod wyrażeniem, aby wstawić funkcje i prefiksy pól: `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Podczas wpisywania nazwy pola otwiera się lista pasujących pól.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` działają na wszystkich wierszach i są dostępne tylko na poziomie **Cała tabela**. `count()` liczy wiersze, w których kolumna jest wypełniona.
@@ -185,7 +187,7 @@ Wartość musi być liczbą pomiędzy **Minimum** a **Maksimum** (włącznie). W
 
 Same granice wpisuje się jako zwykłe liczby: opcjonalny znak i cyfry, przy czym przecinek jest akceptowany jako separator dziesiętny (`0,5`). Separatory tysięcy, wykładniki i słowa są odrzucane przy zapisie, z komunikatem, że granica nie jest liczbą. Wpisz co najmniej jedną granicę, ponieważ zakres bez minimum i maksimum nie zostanie zapisany, a minimum ustaw na wartość równą maksimum lub niższą.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-range.png" alt="Kontrola Range"><figcaption><p>Range tylko z minimum: ilości muszą wynosić co najmniej 0,01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-pl.png" alt="Kontrola Zakres w regule wiersza tabeli"><figcaption><p>Zakres tylko z minimum: ilości muszą wynosić co najmniej 0,01</p></figcaption></figure>
 
 #### Compare fields — np. termin płatności ≥ data faktury
 
@@ -230,9 +232,9 @@ Wynik to jeden z trzech rezultatów:
 | **Zasada przyjęta** | Warunek został spełniony, a kontrola zakończyła się powodzeniem. Reguły wiersza tabeli pokazują wynik dla każdego wiersza („4 of 4 checked rows passed”). |
 | **Pominięto regułę — zakres nie został dopasowany** | Warunek *Dotyczy, gdy* był fałszywy dla tego dokumentu, więc nic nie sprawdzono i nie zgłoszono błędu. |
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-test-dialog.png" alt="Test reguły: reguła nie przeszła"><figcaption><p>Niemiecka faktura nie ma numeru identyfikacji podatkowej dostawcy: reguła nie przechodzi ze skonfigurowanym komunikatem</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-failed-20261207-pl.png" alt="Reguła testowa: reguła nie powiodła się, zgłoszony błąd"><figcaption><p>Faktura bez numeru zamówienia (purchase_order jest pusty): reguła nie powodzi się ze skonfigurowanym komunikatem</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped.png" alt="Test reguły: reguła pominięta"><figcaption><p>Ta sama reguła z progiem podniesionym do 1000: faktura (469,18) jest poza zakresem, więc reguła jest pomijana</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-test-skipped-20261207-pl.png" alt="Reguła testowa: reguła pominięta, zakres nie został dopasowany"><figcaption><p>Dokument, którego warunki reguły nie spełniają: reguła jest pomijana i nie zgłasza błędu</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/validation-rule-line-test.png" alt="Test reguły: wyniki dla poszczególnych wierszy"><figcaption><p>Reguła wiersza tabeli raportuje każdy sprawdzony wiersz</p></figcaption></figure>
 

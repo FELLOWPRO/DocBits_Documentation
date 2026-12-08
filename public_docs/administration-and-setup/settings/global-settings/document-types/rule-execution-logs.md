@@ -25,11 +25,13 @@ Włącz **Log execution** na czas analizy reguły i potem wyłącz je ponownie. 
 
 Administratorzy mają drugą drogę z **Pulpitu**. Akcja wiersza **Rule Execution Logs** dokumentu otwiera tę samą listę w oknie pełnoekranowym. Dokument i jego typ są już wypełnione, wyszukiwanie jest ustawione na **Document**, a typ reguły na **Validation**; zmień typ reguły, aby zobaczyć inne reguły dla tego samego dokumentu. Akcja jest widoczna tylko wtedy, gdy dla typu dokumentu aktywna jest jedna z funkcji reguł.
 
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207-pl.png" alt="Okno Rejestry wykonywania reguł otwarte z Pulpitu dla wybranego dokumentu"><figcaption><p>Rejestry wykonywania reguł otwarte z wiersza dokumentu na Pulpicie: dokument i jego typ są już wypełnione.</p></figcaption></figure>
+
 Strona jest tylko do odczytu. Nie pozwala eksportować, zmieniać ani usuwać wpisów.
 
 ## Wyszukiwanie i filtrowanie
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-pl.png" alt="Strona Rule Execution Logs z filtrami wyszukiwania Find by, Rule Type, Outcome, Executed, From Date i To Date nad tabelą wpisów logu"><figcaption><p>Strona Rule Execution Logs: filtry u góry, poniżej jeden wiersz na każdą ocenę. Dopóki nie wyszukasz, tabela podpowiada, co wpisać.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-pl.png" alt="Strona Rejestry wykonywania reguł z filtrami wyszukiwania nad tabelą wpisów logu"><figcaption><p>Strona Rejestry wykonywania reguł: filtry u góry, poniżej jeden wiersz na każdą ocenę. Dopóki nie wyszukasz, tabela podpowiada, co wpisać.</p></figcaption></figure>
 
 Nagłówek pokazuje tytuł, typ dokumentu i, po prawidłowym wyszukiwaniu, liczbę wpisów logu. Przycisk odświeżania ponownie wczytuje listę.
 

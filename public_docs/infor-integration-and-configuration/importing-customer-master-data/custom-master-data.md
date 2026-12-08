@@ -16,16 +16,16 @@ Para mais informações sobre os módulos, consulte [Módulos](../../administrat
 
 ## Abrir a caixa de diálogo Custom Master Data
 
-Com o módulo ativo, aceda a **Configurações → Processamento de Documentos → Pesquisar Dados Mestres**. Na lista de grupos de dados mestres, à esquerda, clique no ícone de **definições** junto a **Dados da API do ERP** para abrir a caixa de diálogo **Custom Master Data**. O ícone de mais junto a **Importado** serve para carregar ficheiros CSV, não para endpoints de API.
+Com o módulo ativo, aceda a **Configurações → Processamento de Documentos → Pesquisar Dados Mestres**. Na lista de grupos de dados mestres, à esquerda, clique no ícone de **definições** junto a **Dados da API do ERP** para abrir a caixa de diálogo **Dados Mestres Personalizados**. O ícone de mais junto a **Importado** serve para carregar ficheiros CSV, não para endpoints de API.
 
 <div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-pt.png" alt="Página Pesquisar Dados Mestres com a lista de grupos de dados mestres à esquerda"><figcaption><p>Pesquisar Dados Mestres — o ícone de definições junto a Dados da API do ERP abre a caixa de diálogo Custom Master Data</p></figcaption></figure></div>
 
-A caixa de diálogo lista as suas tabelas de dados mestres personalizados com **Name**, **Mode**, **Method** e **Body Type**, e oferece duas formas de adicionar uma nova:
+A caixa de diálogo lista as suas tabelas de dados mestres personalizados com **Nome**, **Mode**, **Método** e **Tipo De Corpo**, e oferece duas formas de adicionar uma nova:
 
-- **Create Template** — define uma predefinição reutilizável que pode escolher ao criar endpoints.
-- **Create Endpoint** — liga uma tabela de dados mestres que o DocBits preenche a partir da sua API.
+- **Criar modelo** — define uma predefinição reutilizável que pode escolher ao criar endpoints.
+- **Criar ponto final** — liga uma tabela de dados mestres que o DocBits preenche a partir da sua API.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Caixa de diálogo Custom Master Data com os botões Create Template e Create Endpoint e a lista de endpoints existentes" width="375"><figcaption><p>A caixa de diálogo Custom Master Data com Create Template e Create Endpoint</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-pt.png" alt="Caixa de diálogo Dados Mestres Personalizados com os botões Criar modelo e Criar ponto final e a lista de endpoints existentes"><figcaption><p>A caixa de diálogo Dados Mestres Personalizados com Criar modelo e Criar ponto final</p></figcaption></figure></div>
 
 Cada ligação existente tem quatro ações de linha:
 

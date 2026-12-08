@@ -6,7 +6,7 @@ hidden: true
 
 Um modelo EDI no DocBits é composto por até quatro arquivos para um formato E-Doc de um tipo de documento. Você gerencia todos eles em **Configurações → Processamento de documentos → Tipos de documentos → E-Doc**: abra o grupo do formato (por exemplo, **EDI**), e cada arquivo é exibido como um cartão com as etiquetas **Default** ou **Custom**, o seu tipo (JSON ou XSLT), a sua versão e a sua data.
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-list-en-20261010.png" alt="Visualização antiga da página de configurações de E-Doc listando os quatro arquivos de modelo EDI do tipo de documento PURCHASE_ORDER: Structure Descriptor, Transformação, Pré-visualização e Caminhos de extração"><figcaption><p>Os arquivos de modelo EDI de um tipo de documento na página de configurações de E-Doc.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-pt.png" alt="O formato EDI expandido na administração de E-Doc com os cartões Transformação, Caminhos de extração e Pré-visualização ligados por setas e o Descritor de estrutura por baixo, cada um com Padrão e o seu tipo"><figcaption><p>Os três passos do formato EDI e o descritor de estrutura.</p></figcaption></figure>
 
 Clique em um cartão para abrir o seu editor. A página de detalhes mostra uma lista suspensa **Versão** no cabeçalho (a versão em uso é marcada como **Ativo**), o seletor **Documento de exemplo**, **Executar todas as etapas**, o editor e **Salvar**. Na visualização de código, você pode reindentar o código com **Formatar**. Editar um arquivo padrão (Default) cria primeiro a cópia própria da sua organização como rascunho; ative uma versão na lista suspensa de versões para colocá-la em produção.
 
@@ -17,9 +17,9 @@ Clique em um cartão para abrir o seu editor. A página de detalhes mostra uma l
 | Caminhos de extração | JSON | Expressões XPath que mapeiam o XML resultante para campos e colunas de tabela do DocBits. | [Guia](edi-extraction-paths-file-guide.md) |
 | Pré-visualização | XSLT | Exibição legível do documento; configurada separadamente. | [Guia](edi-preview-file-guide.md) |
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-transformation-en-20261010.png" alt="O editor do modelo de Transformação para o formato EDI do tipo de documento PURCHASE_ORDER, mostrando a lista de versões com um selo Ativo, o editor de código XSLT e os botões Formatar e Salvar."><figcaption><p>O editor de Transformação (XSLT) com a lista de versões à esquerda.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-transformation-code-20261207-pt.png" alt="Passo Transformação do formato EDI no separador Código com o menu pendente de versões a mostrar v4 Ativo, o botão Editar, o campo Documento de exemplo e a folha de estilos XSLT"><figcaption><p>O editor de Transformação (XSLT) com o menu pendente de versões no cabeçalho.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/setting-up-edi-templates-extraction-paths-en-20261010.png" alt="O editor do modelo de Caminhos de extração para o formato EDI do tipo de documento PURCHASE_ORDER, mostrando o arquivo JSON com os caminhos de extração de campos e tabelas."><figcaption><p>O editor de Caminhos de extração (JSON) com os caminhos de campos e tabelas.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-pt.png" alt="Passo Caminhos de extração do formato EDI no separador Código com o mapeamento JSON de campos e tabelas"><figcaption><p>O editor de Caminhos de extração (JSON) com os caminhos de campos e tabelas.</p></figcaption></figure>
 
 ## Teste antes de ativar
 

@@ -12,9 +12,9 @@
 
 ## 此页面包含的内容
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-zh-20261104.png" alt="按文档类型设置验证与阻止处理"><figcaption><p>按文档类型设置验证与阻止处理。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-zh.png" alt="电子发票验证页面，规则和政策选项卡，包含“对每种文档类型进行验证”表格以及已启用和阻塞开关"><figcaption><p>按文档类型设置验证与阻止处理。</p></figcaption></figure>
 
-**规则和政策**选项卡从上到下包含：**Validation for each document type** 表格、**验证设置**卡片、**Accepted XRechnung versions** 和 **Accepted ZUGFeRD / Factur-X profiles** 卡片、**What do these severities mean?** 说明，以及包含所有规则的规则表。
+**规则和政策**选项卡从上到下包含：**对每种文档类型进行验证** 表格、**验证设置**卡片、**已接受的 XRechnung 版本** 和 **已接受的 ZUGFeRD / Factur-X 配置文件** 卡片、**这些严重程度意味着什么？** 说明，以及包含所有规则的规则表。
 
 | 主题 | 功能 | 适用对象 |
 | --- | --- | --- |

@@ -31,6 +31,8 @@ Por baixo do cabeçalho, a página mostra os cartões seguintes, de cima para ba
 
 Um único **Save** abrange todos os cartões. Não existe um botão de guardar separado para a App-Color.
 
+<figure><img src="../.gitbook/assets/appearance-page-20261207-pt.png" alt="Página Aparência com a barra de cabeçalho, os cartões Modelos, Cor do aplicativo, Em geral e Cores e o painel Visualização"><figcaption><p>A página Aparência: barra de cabeçalho com Importar JSON, Exportar, Redefinir tema e Salvar, os cartões à esquerda e a Visualização à direita.</p></figcaption></figure>
+
 {% hint style="warning" %}
 **Os temas da organização não estão disponíveis para esta organização.** Se a página mostrar este aviso, o serviço de temas não responde para a sua organização, o que acontece quando a organização não está no [canal de lançamento](global-settings/company-information/README.md) Nova. Aplicar modelos, guardar e repor o tema ficam então desativados e o tema predefinido do DocBits continua ativo. O cartão App-Color continua a funcionar e ainda pode ser guardado.
 {% endhint %}
@@ -38,6 +40,8 @@ Um único **Save** abrange todos os cartões. Não existe um botão de guardar s
 ### Alterar cores
 
 Cada cor tem uma amostra (clique nela para abrir o seletor de cores do navegador) e ao lado um campo hexadecimal onde pode escrever ou colar. Deixe uma cor vazia para manter a predefinição do DocBits para essa cor: o campo mostra a predefinição como marcador de posição e a amostra tem um contorno tracejado enquanto estiver vazia. O botão de limpar ao lado de um campo volta a esvaziá-lo. Alterne entre os separadores **Light** / **Dark** para definir o outro modo; uma cor que não definir para o modo escuro mantém a sua própria predefinição do DocBits para escuro e não copia o valor claro.
+
+<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-pt.png" alt="Cartão Cores no separador Escuro ao lado da Visualização"><figcaption><p>O cartão Cores no separador Escuro. A Visualização mostra o resultado no modo escuro.</p></figcaption></figure>
 
 {% hint style="info" %}
 As cores são introduzidas em hexadecimal: `#rrggbb` ou `#rrggbbaa` (com alfa). Nomes e valores `rgb()` não são aceites, embora a mensagem de erro do campo mencione `rgb()`.
@@ -60,6 +64,8 @@ Para um design token que os controlos acima não expõem diretamente (por exempl
 
 Uma sobreposição por linha, `--token: value`, no máximo 100 linhas, cada valor com até 64 caracteres. Uma linha inválida (sintaxe incorreta, um token duplicado, um token desconhecido, um token que não pode ser personalizado, um valor proibido ou demasiado longo, ou um valor que não se adequa ao que o token espera) é apresentada como erro por baixo da caixa. **Enquanto alguma linha for inválida, o tema não pode ser guardado nem exportado**: corrija ou elimine primeiro a linha. Entretanto, uma App-Color alterada ainda pode ser guardada.
 
+<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-pt.png" alt="Campo Substituições avançadas com uma linha inválida, a mensagem de erro e o botão Salvar desativado"><figcaption><p>Uma linha de substituição inválida mostra um erro e mantém o botão Salvar desativado.</p></figcaption></figure>
+
 ## Pré-visualização
 
 As alterações ao tema atualizam imediatamente o painel **Preview**, sem afetar o que os outros veem. A pré-visualização tem separadores próprios (Overview, Buttons, Forms, Surfaces, Indicators) para poder verificar o contraste e a legibilidade nas partes da interface mais sensíveis à cor. Se uma alteração tornar o tema inválido, a pré-visualização continua a mostrar a última versão válida.
@@ -70,6 +76,9 @@ A única exceção é a **App-Color**: enquanto escreve ou escolhe uma cor, o Do
 
 * **Save** grava a App-Color e o tema para toda a organização. Fica desativado até algo ter mudado. A parte do tema só é guardada quando é válida e os temas da organização estão disponíveis. Após um guardar bem-sucedido, todos veem a alteração após o próximo carregamento da página.
 * **Reset theme** pede confirmação («Remove the organisation theme and return to the default look?») e depois remove o tema da organização guardado e devolve todos ao tema predefinido do DocBits. **Não** altera a App-Color; para isso, use o botão **Reset** do cartão App-Color. Repor não pode ser anulado a partir da página: as cores têm de ser introduzidas novamente ou reimportadas.
+
+<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-pt.png" alt="Caixa de confirmação para remover o tema da organização"><figcaption><p>A caixa de confirmação Redefinir tema. Cancelar deixa o tema guardado intacto.</p></figcaption></figure>
+
 * Um guardar ou repor que falhe apresenta o problema acima do editor e deixa a página como estava.
 
 Não existem verificações de contraste antes de guardar; ver [Dicas](#dicas).

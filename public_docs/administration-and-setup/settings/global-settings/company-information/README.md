@@ -8,7 +8,7 @@ Informações da empresa, plano de assinatura e registros de auditoria no DocBit
 
 O vídeo mostra as informações e as preferências da empresa, o plano de assinatura, a atividade de login e os registros de auditoria.
 
-<figure><img src="../../../../.gitbook/assets/prior-i001-pt.png" alt="Página Informações da empresa com os campos de identidade, endereço, informações legais e contato da empresa"><figcaption><p>Configurações → Organização e Acesso → Informações da empresa.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-information-page-20261207-pt.png" alt="Página Informações da empresa com as seções Informações da empresa, Preferências da empresa, Domínios de e-mail, Canal de lançamento, Autenticação de dois fatores e Assistentes"><figcaption><p>Configurações → Organização e Acesso → Informações da empresa. Somente a primeira seção fica aberta quando a página é carregada.</p></figcaption></figure>
 
 **Informações da empresa** reúne os dados cadastrais da sua organização e algumas chaves que valem para toda a organização: como o DocBits é entregue a você, se um segundo fator de login é exigido e se os assistentes estão disponíveis. Abra em **Configurações → Organização e Acesso → Informações da empresa**. Selecione o título de uma seção para expandi-la ou recolhê-la; apenas a primeira seção fica aberta quando a página é carregada, e um ícone de link para a documentação no cabeçalho de cada seção leva a esta página. As duas primeiras seções estão disponíveis para todos que podem abrir a página; Domínios de e-mail, Canal de lançamento, Autenticação de dois fatores e Assistentes são exibidos somente para administradores da organização. As seções com formulário (Informações da empresa, Preferências da empresa, Canal de lançamento, Autenticação de dois fatores) têm o próprio botão **Salvar**; Domínios de e-mail e Assistentes salvam cada ação imediatamente.
 
@@ -67,7 +67,7 @@ Antes de adicionar um domínio, verifique qual organização deve receber os nov
 
 A seção **Canal de lançamento** (somente para administradores da organização) controla como esta organização recebe as atualizações do DocBits. Na parte superior, ela mostra a versão que a sua organização executa no momento ("Esta organização executa atualmente a API v…") junto com o selo do canal.
 
-<figure><img src="../../../../.gitbook/assets/company_release_channel_en-20261010.png" alt="Seção Canal de lançamento expandida com as opções Vesta e Nova"><figcaption><p>A seção Canal de lançamento. O Vesta entrega apenas correções urgentes, o Nova entrega novos recursos a cada lançamento.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-release-channel-20261207-pt.png" alt="Seção Canal de lançamento expandida com o aviso da versão atual e as opções Vesta e Nova"><figcaption><p>A seção Canal de lançamento com o aviso da versão. O Vesta entrega apenas correções urgentes, o Nova entrega novos recursos a cada lançamento.</p></figcaption></figure>
 
 | Canal | Você recebe | Escolha-o quando |
 |---|---|---|
@@ -98,7 +98,7 @@ A seção **Assistentes** (somente para administradores da organização) tem tr
 
 Consulte [Assistente de Configurações](../../settings-assistant/README.md).
 
-<figure><img src="../../../../.gitbook/assets/company_settings_assistant_en-20261010.png" alt="Seção Assistentes expandida com as chaves dos assistentes"><figcaption><p>A seção Assistentes com as suas chaves.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-assistants-20261207-pt.png" alt="Seção Assistentes expandida com as chaves Assistente de configurações, Assistente de validação e Narração dos vídeos explicativos"><figcaption><p>A seção Assistentes com as suas três chaves.</p></figcaption></figure>
 
 ## Configurações relacionadas
 

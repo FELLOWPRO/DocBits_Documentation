@@ -14,7 +14,7 @@ A página **Plano de subscrição** oferece aos administradores uma visão geral
 
 > **Acesso:** a página está disponível apenas para administradores.
 
-A página tem quatro secções recolhíveis. **Assinaturas de recursos** e **Usage analytics** estão abertas quando chega; **Plano de Assinatura** e **Uso da assinatura** começam recolhidas. Duas secções mostram o consumo: **Usage analytics** compara o seu consumo com a quantidade incluída e avisa antes de esta se esgotar, e **Uso da assinatura** lista o consumo por período em detalhe.
+A página tem quatro secções recolhíveis. **Assinaturas de recursos** e **Análise de utilização** estão abertas quando chega; **Plano de Assinatura** e **Uso da assinatura** começam recolhidas. Duas secções mostram o consumo: **Análise de utilização** compara o seu consumo com a quantidade incluída e avisa antes de esta se esgotar, e **Uso da assinatura** lista o consumo por período em detalhe.
 
 ## Plano de subscrição
 
@@ -50,6 +50,8 @@ Esta secção está aberta por predefinição. Lista um conjunto fixo de 11 apli
 
 ### Ações por aplicação
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-pt.png" alt="Assinaturas de recursos com o menu Ações de uma aplicação aberto"><figcaption><p>O menu Ações de uma aplicação. Não use Confirmar na caixa de diálogo do plano só para explorar.</p></figcaption></figure>
+
 | Ação | Mostrada quando | O que faz |
 |---|---|---|
 | **Subscribe** | O estado é **Nenhum** ou **Expirado** | Abre a caixa de diálogo **Escolha o seu plano**. |
@@ -63,11 +65,11 @@ A caixa de diálogo **Escolha o seu plano** mostra um cartão por plano disponí
 
 Uma subscrição em cancelamento permanece ativa até à sua data de fim. Verifique a data de fim antes de cancelar uma aplicação de que os seus processos dependem.
 
-## Usage analytics
+## Análise de utilização
 
-<figure><img src="../../../../.gitbook/assets/subscriptions_usage_analytics.png" alt="Usage analytics"><figcaption><p>Cartão Usage analytics</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subscriptions_usage_analytics.png" alt="Análise de utilização"><figcaption><p>Cartão Análise de utilização</p></figcaption></figure>
 
-Esta secção está aberta por predefinição. Mostra quanto da quantidade de tokens incluída as suas aplicações subscritas já utilizaram no período de faturação atual. A linha de cabeçalho indica esse período, por exemplo `Current billing period: Jan 1, 2026 – Dec 31, 2026`. O período é o seu ano de contrato: vai de um aniversário do início da subscrição ao seguinte, pelo que só é um ano civil se o contrato começar a 1 de janeiro. Só são incluídas as subscrições da própria organização que não expiraram.
+Esta secção está aberta por predefinição. Mostra quanto da quantidade de tokens incluída as suas aplicações subscritas já utilizaram no período de faturação atual. A linha de cabeçalho indica esse período, por exemplo `Período de faturação atual: 1 de jan. de 2026 – 31 de dez. de 2026`. O período é o seu ano de contrato: vai de um aniversário do início da subscrição ao seguinte, pelo que só é um ano civil se o contrato começar a 1 de janeiro. Só são incluídas as subscrições da própria organização que não expiraram.
 
 Cada aplicação com uma quantidade de tokens tem uma linha:
 
@@ -75,10 +77,10 @@ Cada aplicação com uma quantidade de tokens tem uma linha:
 | --- | --- |
 | **Aplicação** e plano | A aplicação e a subscrição a que a quantidade pertence (p. ex. AI Workforce, DocNet). |
 | Barra de progresso | Parte dos tokens incluídos já utilizada. |
-| Texto de utilização | Tokens utilizados da quantidade incluída, com a percentagem, p. ex. `5,040,000 of 12,000,000 tokens used (42%)`. |
-| Estado | **Within limit**, **Approaching limit** a partir de 80% da quantidade incluída, ou **Over limit** a partir de 100%. |
+| Texto de utilização | Tokens utilizados da quantidade incluída, com a percentagem, p. ex. `5.040.000 de 12.000.000 tokens utilizados (42%)`. |
+| Estado | **Dentro do limite**, **Approaching limit** a partir de 80% da quantidade incluída, ou **Acima do limite** a partir de 100%. |
 
-Quando uma linha ultrapassa o limite, acrescenta a linha **Over the included amount by N tokens**. Se a utilização ainda não foi calculada para uma subscrição, a linha indica **Usage is not available yet for this subscription**, e se o carregamento falhar o cartão mostra **Usage data could not be loaded. Please try again later.** A nota de rodapé do cartão indica os limiares: aviso a partir de 80% da quantidade incluída, acima do limite a partir de 100%.
+Quando uma linha ultrapassa o limite, acrescenta a linha **Acima da quantidade incluída em N tokens**. Se a utilização ainda não foi calculada para uma subscrição, a linha indica **Usage is not available yet for this subscription**, e se o carregamento falhar o cartão mostra **Usage data could not be loaded. Please try again later.** A nota de rodapé do cartão indica os limiares: aviso a partir de 80% da quantidade incluída, acima do limite a partir de 100%.
 
 A página apenas comunica o estado. Esta documentação não faz qualquer afirmação sobre o que acontece ao processamento quando um limite é excedido; pergunte ao seu contacto DocBits se o contrato define consequências.
 
@@ -92,6 +94,8 @@ Se nenhuma subscrição tiver uma quantidade de tokens, o cartão mostra **No ac
 
 A secção **Uso da assinatura** (subtítulo: monitorize a utilização de tokens e de fluxos de trabalho) começa recolhida. Abra-a para ver o que a sua organização consumiu num período.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-20261207-pt.png" alt="Secção Uso da assinatura aberta com a tabela de utilização por tipo, período e tokens"><figcaption><p>A secção Uso da assinatura aberta.</p></figcaption></figure>
+
 | Coluna | Descrição |
 | --- | --- |
 | **Tipo** | A categoria de utilização. **Documento** está sempre listado. **Fluxo de trabalho**, **Fluxo de trabalho avançado** e **DocNet** só são listados quando a respetiva função está ativada para a sua organização. |
@@ -100,3 +104,5 @@ A secção **Uso da assinatura** (subtítulo: monitorize a utilização de token
 | **Fichas restantes** | O crédito restante da sua subscrição ativa. Este valor não depende do período selecionado e pode ser negativo quando foram utilizados mais tokens do que os incluídos. |
 
 Por predefinição, a tabela abrange o mês civil atual. Use **Selecione** para abrir um calendário e escolher outro intervalo, e confirme com **OK** (ou saia com **Fechar**). Selecionar um único dia comunica apenas esse dia. Para ordenar, clique na pequena seta para cima ou para baixo junto à etiqueta de **Tipo**, **De**, **Para** ou **Fichas restantes**; clicar na própria etiqueta não ordena.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-pt.png" alt="Tabela Uso da assinatura com o calendário Selecione aberto"><figcaption><p>O calendário para escolher outro período.</p></figcaption></figure>

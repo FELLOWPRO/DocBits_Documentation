@@ -12,6 +12,8 @@ Abra **Configurações → Organização e Acesso → Aparência** (somente para
 
 ## Definir a App-Color
 
+<figure><img src="../../../../.gitbook/assets/appearance-app-color-20261207-pt.png" alt="Cartão Cor do aplicativo na página Aparência com o seletor de cores aberto"><figcaption><p>O cartão Cor do aplicativo com o seletor de cores aberto pelo ícone de conta-gotas.</p></figcaption></figure>
+
 1. Clique no ícone de conta-gotas à direita do campo **Cor**. Um seletor de cores é aberto. Como alternativa, digite um valor hexadecimal no campo: três ou seis dígitos, com ou sem o `#` inicial (por exemplo `#2388AE` ou `2388ae`); maiúsculas e minúsculas funcionam.
 2. Escolha a cor. O campo **Cor** mostra o valor hexadecimal da cor selecionada. Enquanto você digita ou escolhe, o DocBits aplica a cor ao vivo ao aplicativo na sua própria sessão do navegador, para que você possa avaliá-la na hora. Os outros usuários ainda não veem nada. Se você sair da página sem salvar, a cor anterior é restaurada.
 3. Clique no botão **Salvar** na barra de cabeçalho da página Aparência. Não existe um botão separado para salvar a App-Color: o mesmo botão também salva as alterações de tema que você fez. Depois de salvar, a interface usa a nova cor.

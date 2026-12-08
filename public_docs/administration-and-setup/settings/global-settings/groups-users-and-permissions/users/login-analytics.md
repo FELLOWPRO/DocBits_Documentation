@@ -4,6 +4,8 @@ Karta **Sign-ins** pokazuje administratorom, kiedy osoby logowały się do DocBi
 
 > **Dostęp:** Otwórz **Settings → System & Administration → Activity & Audit** na koncie administratora i wybierz kartę **Sign-ins**. Do sprawdzenia ostatniego logowania pojedynczego użytkownika wystarczy strona [Users](README.md).
 
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-pl.png" alt="Strona Aktywność i audyt z otwartą kartą Logowania, wykresem Logowania dziennie i tabelą logowań; nazwy użytkowników są zastępcze"><figcaption><p>Karta <strong>Sign-ins</strong> (Logowania) z wykresem i tabelą. Nazwy użytkowników są zastępcze.</p></figcaption></figure>
+
 ## Wyszukiwanie logowań
 
 | Element | Co robi |

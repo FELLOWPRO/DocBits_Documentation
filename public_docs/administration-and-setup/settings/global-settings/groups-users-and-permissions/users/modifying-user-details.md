@@ -2,7 +2,7 @@
 
 Ta strona służy do zmiany danych lub praw użytkownika, wyłączenia konta, gdy ktoś odchodzi, oraz trwałego usunięcia użytkownika. Potrzebujesz praw administratora. Otwórz **Settings → Organization & Access → Users**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-pl.png" alt="Lista użytkowników w Settings z kolumnami Name, E-Mail, Last Login, Admin, System Admin i Active"><figcaption><p>Settings → Organization & Access → Users. Kliknij wiersz, aby otworzyć użytkownika, albo użyj menu Actions wiersza.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-pl.png" alt="Lista użytkowników z otwartym menu Akcje wiersza z pozycjami Redagować i Usuwać"><figcaption><p>Settings → Organization &#x26; Access → Users. Kliknij wiersz, aby otworzyć użytkownika, albo użyj menu Akcje wiersza z pozycjami <strong>Redagować</strong> (Edit) i <strong>Usuwać</strong> (Delete).</p></figcaption></figure>
 
 ## Edycja użytkownika
 
@@ -29,6 +29,8 @@ Zmiana roli wpływa na to, co użytkownik może robić w Settings. Jeśli nadaje
 
 Kliknij wiersz, aby otworzyć stronę szczegółów. Pokazuje ona nazwę, plakietkę **Active** lub **Inactive**, adres e-mail i ostatnie logowanie oraz oferuje przyciski **Resend set-password email**, **Edit** i **Delete User**. Poniżej karty pokazują informacje o koncie (data utworzenia, firma, rola, czy użytkownik jest Admin lub System Admin), grupy i suborganizacje, do których użytkownik należy, oraz ostatnią aktywność (ostatnie logowanie, kto ostatnio edytował konto, historia logowań).
 
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-pl.png" alt="Strona szczegółów użytkownika z przyciskami Wyślij ponownie e-mail z ustawieniem hasła, Redagować i Usuń użytkownika oraz kartami Informacje o koncie, Dostęp i członkostwo i Ostatnia aktywność; nazwa i adres e-mail są zastępcze"><figcaption><p>Strona szczegółów użytkownika. Nazwa, adres e-mail i adresy IP są zastępcze.</p></figcaption></figure>
+
 **Resend set-password email** wysyła nowy link po potwierdzeniu. Link jest ważny 24 godziny; wcześniejszy link pozostaje ważny. DocBits pozwala na jeden e-mail na użytkownika i minutę i nie wysyła go dla dezaktywowanych kont.
 
 ## Dezaktywuj użytkownika zamiast usuwać
@@ -42,3 +44,5 @@ Usunięcie jest trwałe i usuwa użytkownika z Twojej organizacji oraz ze wszyst
 1. Przed usunięciem sprawdź, jakie zadania lub dokumenty są przypisane do użytkownika, i przekaż je koledze, aby nic nie zostało niedokończone.
 2. Wybierz **Delete** w menu wiersza użytkownika (lub **Delete User** na stronie szczegółów).
 3. Potwierdź przyciskiem **Delete User**.
+
+<figure><img src="../../../../../.gitbook/assets/users-delete-dialog-20261207-pl.png" alt="Okno potwierdzenia Delete User z ostrzeżeniem, że użytkownik i wszystkie przypisane uprawnienia zostaną trwale usunięte, oraz przyciskami Anulować i Delete User"><figcaption><p>Okno potwierdzenia. Jeśli nie masz pewności, wybierz <strong>Anulować</strong> (Cancel).</p></figcaption></figure>

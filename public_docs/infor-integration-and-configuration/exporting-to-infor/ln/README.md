@@ -20,3 +20,5 @@ LN API 映射与 BOD 映射不能互换。[检查清单](../integration-checklis
 ## 供应商门户
 
 导出发票不会创建供应商。M3 模板调用 `CRS620MI` 等 M3 程序，修改 URL 不会使其成为 LN 接口。参阅[供应商门户与 Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md)。
+
+[Infor LN 和 CSD 导出映射](../export-mapping-for-ln-and-csd.md)

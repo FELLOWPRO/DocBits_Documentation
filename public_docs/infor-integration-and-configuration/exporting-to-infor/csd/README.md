@@ -26,3 +26,5 @@ CSD 的 **Vendor Setup → eCommerce → Process Invoice Settings** 下有 **All
 ## 供应商门户
 
 发票集成本身不提供通过门户创建或更新 vendor 的能力。参阅[供应商门户与 Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md)。
+
+[Infor LN 和 CSD 导出映射](../export-mapping-for-ln-and-csd.md)

@@ -789,6 +789,7 @@
   * [导出模块](infor-integration-and-configuration/exporting-in-docbits/export-module.md)
   * [备用导出](infor-integration-and-configuration/exporting-in-docbits/alternate-export.md)
 * [导出至 Infor](infor-integration-and-configuration/exporting-to-infor/README.md)
+  * [Infor LN 和 CSD 导出映射](infor-integration-and-configuration/exporting-to-infor/export-mapping-for-ln-and-csd.md)
   * [LN 和 CSD 集成检查清单](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md)
   * [Infor CSD 集成](infor-integration-and-configuration/exporting-to-infor/csd/README.md)
   * [创建 BOD 映射文件](infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)

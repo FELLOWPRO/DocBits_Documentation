@@ -5,7 +5,8 @@ O DocBits valida as faturas eletrónicas recebidas (e-invoices) face aos padrõe
 * **[Validação de faturas eletrónicas](validation-rules/README.md)** — escolha que versões e perfis de fatura eletrónica aceita e defina a gravidade de cada regra de validação para a sua organização.
 * **[Relatório de validação](validation-rules/validation-report.md)** — o que o utilizador vê quando uma fatura falha na validação: os resultados em linguagem simples, o próximo passo e a opção de rejeitar o documento.
 * **[Validação para cada tipo de documento](validation-rules/validation-per-document-type.md)** — para administradores: ative a validação e defina se bloqueia, por tipo de documento, com um registo de alterações.
-* **[Encaminhamento de notificações](notification-routing.md)** — decida que resultados são passados a que responsável (um agente automático) para seguimento.
+* **[Encaminhamento de notificações](notification-routing.md)** — apresentado como **Actions** na barra lateral; decida que resultados são passados a que responsável (um agente automático) para seguimento.
+* **[Mapeamento de códigos fiscais](tax-code-mapping.md)** — associe as categorias de IVA das faturas eletrónicas aos códigos fiscais do seu ERP antes da exportação.
 
 Em conjunto, permitem decidir **o que conta como um problema** numa fatura eletrónica recebida e **quem trata disso**.
 

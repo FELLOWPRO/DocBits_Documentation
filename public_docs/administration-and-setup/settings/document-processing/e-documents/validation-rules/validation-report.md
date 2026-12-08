@@ -1,7 +1,5 @@
 # Relatório de validação
 
-> Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.
-
 Quando o DocBits rejeita uma fatura eletrónica, pode ler exatamente porquê. O **relatório de validação** lista cada resultado em linguagem simples, diz-lhe o que corrigir e mostra o próximo passo. Abre-o a partir do documento, não das definições. O ecrã onde o encontra está descrito em [O ecrã de erro de uma fatura eletrónica rejeitada](validation-error-screen.md).
 
 Esta página é para quem processa faturas. Os administradores definem as regras na página [Validação de faturas eletrónicas](./) e escolhem, por tipo de documento, se uma verificação falhada bloqueia a fatura, ver [Validação para cada tipo de documento](validation-per-document-type.md).
@@ -10,13 +8,13 @@ Esta página é para quem processa faturas. Os administradores definem as regras
 
 Se a validação estiver **on** e **blocking** para o tipo de documento, uma fatura com um resultado bloqueante fica com o estado **Error**. Uma fatura rejeitada pelo próprio validador tem, em vez disso, o estado dedicado de validação de e-invoice, ver [O ecrã de erro de uma fatura eletrónica rejeitada](validation-error-screen.md). Abra o documento no painel. A vista de erro mostra o XML à esquerda e o motivo à direita.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pt.png" alt="The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names."><figcaption><p>Ecrã de erro de uma fatura de exemplo inteiramente fictícia. Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pt.png" alt="A vista de erro: o XML da fatura e o primeiro resultado bloqueante com um passo seguinte. Fatura de exemplo com nomes fictícios."><figcaption><p>A vista de erro: o XML da fatura e o primeiro resultado bloqueante com um passo seguinte. Fatura de exemplo com nomes fictícios.</p></figcaption></figure>
 
 O cartão à direita indica a camada que rejeitou a fatura (por exemplo **L3 · Business Rules**), o código da regra (por exemplo `BR-CO-26`), uma explicação curta e um **Next step**. Selecione **View validation details** para abrir o relatório completo.
 
 ## Ler o relatório
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-pt.png" alt="The top of the report: file data, the verdict and the result for each level"><figcaption><p>Relatório da fatura fictícia com os dados do ficheiro e o resultado.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-pt.png" alt="O topo do relatório: dados do ficheiro, o veredicto e o resultado por nível"><figcaption><p>O topo do relatório: dados do ficheiro, o veredicto e o resultado por nível</p></figcaption></figure>
 
 O relatório começa com os factos sobre o ficheiro:
 
@@ -51,14 +49,14 @@ A tabela **Result per level** mostra quantos erros, avisos e mensagens de inform
 
 ## Os resultados
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-pt.png" alt="Each finding has a code, a level, a text you can read and a hint how to fix it"><figcaption><p>Cada resultado tem um código, um nível, um texto legível e uma indicação de como corrigir</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-pt.png" alt="Cada resultado tem um código, um nível, um texto legível e uma indicação de como corrigir"><figcaption><p>Cada resultado tem um código, um nível, um texto legível e uma indicação de como corrigir</p></figcaption></figure>
 
 Cada resultado é uma linha:
 
 * **Pos** e **Code**: a posição no relatório e o código da regra, por exemplo `BR-CO-26`.
 * **Level**: **Error**, **Warning** ou **Information**.
 * **Your organisation**: o nível segundo as definições da sua organização. Um traço significa que a sua organização não alterou o nível.
-* **Field and text**: o problema em linguagem simples, o campo a que diz respeito (por exemplo *BT-29*), a mensagem técnica do validador e **How to fix**.
+* **Field and text**: o problema em linguagem simples, o campo a que diz respeito (por exemplo _BT-29 Seller identifier_), a mensagem técnica do validador e **How to fix**.
 * **Line** e **Show in XML**: selecione **Show in XML** para fechar o relatório e saltar para a linha no visualizador de XML.
 
 O DocBits tem textos em linguagem simples para as regras mais comuns. Para uma regra sem esse texto, o relatório mostra a mensagem técnica do validador.

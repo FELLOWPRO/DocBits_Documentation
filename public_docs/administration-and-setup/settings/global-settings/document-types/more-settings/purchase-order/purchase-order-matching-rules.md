@@ -28,7 +28,7 @@ Cette page de configuration est utilisée pour définir et gérer les règles qu
 2. Dans la carte **Bon de commande**, activez **Correspondance des commandes côté serveur**.
 3. Cliquez sur **Configurer les règles de correspondance des commandes d'achat** à côté de l'interrupteur.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-fr.png" alt="La carte Bon de commande avec Correspondance des commandes côté serveur et Configurer les règles de correspondance des commandes d'achat"><figcaption><p>La carte Bon de commande. <strong>Configurer les règles de correspondance des commandes d'achat</strong> se trouve à côté de <strong>Correspondance des commandes côté serveur</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png" alt="La carte Bon de commande avec Correspondance des commandes côté serveur et Configurer les règles de correspondance des commandes d'achat"><figcaption><p>La carte Bon de commande. <strong>Configurer les règles de correspondance des commandes d'achat</strong> se trouve à côté de <strong>Correspondance des commandes côté serveur</strong>.</p></figcaption></figure>
 
 ## La page en un coup d'œil
 

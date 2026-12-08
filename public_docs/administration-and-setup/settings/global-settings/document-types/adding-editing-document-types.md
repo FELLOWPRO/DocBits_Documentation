@@ -22,7 +22,7 @@ Les administrateurs peuvent créer un type de document personnalisé ou modifier
 
 <figure><img src="../../../../.gitbook/assets/dbdc180-custom-new-fr.png" alt="Section Types de documents personnalisés avec le bouton Nouveau"><figcaption><p>Le bouton Nouveau démarre l'assistant de création d'un type de document personnalisé.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc180-create-form-fr.png" alt="Formulaire Créer un nouveau type de document avec les champs Nom, Tableau disponible, Description, Auto, Expression régulière et le bouton Suivant"><figcaption><p>Choisissez le type et la méthode de reconnaissance avant de sélectionner Suivant.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-create-wizard-20261207-fr.png" alt="Page Créer un nouveau type de document avec les étapes Créer, Télécharger et Champs et groupes, les champs Nom et Description, la case Tableau disponible, les boutons Auto et Expression régulière et Suivant"><figcaption><p>La première étape de l’assistant. Choisissez Auto ou Expression régulière, puis sélectionnez Suivant, ce qui enregistre le nouveau type.</p></figcaption></figure>
 
 ## Modifier un type de document existant
 

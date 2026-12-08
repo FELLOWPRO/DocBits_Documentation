@@ -6,7 +6,7 @@ Les administrateurs peuvent choisir quels types de documents sont disponibles po
 2. Trouvez le type de document, par exemple **Facture**, sous **Types de documents par défaut** ou **Types de documents personnalisés**.
 3. Utilisez l'interrupteur nommé **Activer** sur la carte de ce type. Un interrupteur coloré signifie que le type est actif ; un interrupteur gris signifie qu'il est inactif. Attendez le message de confirmation avant de quitter la page. Cet interrupteur n'a pas de bouton Save distinct.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-fr.png" alt="Cartes de types de document avec le commutateur Activer à côté du nom du type"><figcaption><p>Le commutateur Activer sur chaque carte de type de document.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-fr.png" alt="La page Types de documents : le commutateur Activer de chaque carte, activé pour Facture, Note de crédit, bon de Livraison et Impôt total retenu à la source, désactivé pour Confirmation de Commande et Contrat"><figcaption><p>Le commutateur Activer sur chaque carte de type de document. Un interrupteur coloré est actif, un interrupteur gris est inactif.</p></figcaption></figure>
 
 L'interrupteur **Extraction** à côté de **Activer** est un paramètre différent. Il sélectionne le mode d'extraction (Flex ou Fix) et ne peut être modifié que pour les types personnalisés ; il n'active ni ne désactive le type de document. L'icône d'engrenage ouvre d'autres paramètres pour ce type. Les liens sous le nom du type ouvrent ses mises en page, ses champs, ses tableaux, ses scripts et les autres zones de configuration disponibles.
 

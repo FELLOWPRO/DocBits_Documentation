@@ -15,6 +15,10 @@ La page Types de documents liste tous les types de documents reconnus et traité
 * **Types de documents par défaut** : types préconfigurés fournis par DocBits (par exemple Facture, Note de crédit, Bon de livraison, Confirmation de commande, Bon de commande et Contrat ; la liste exacte dépend de votre organisation). Chaque carte porte un badge **Standard**. Ces types ne peuvent pas être supprimés. Les types qui ne sont pas disponibles pour votre groupe d’utilisateurs ne sont pas affichés.
 * **Types de documents personnalisés** : types que vous créez pour vos besoins métier spécifiques. Une carte personnalisée affiche en plus une icône de corbeille pour supprimer le type. Un type personnalisé ne peut plus être renommé après sa création.
 
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-fr.png" alt="La page Types de documents avec la section Types de documents par défaut : les cartes Facture, Note de crédit, bon de Livraison, Confirmation de Commande, Contrat et Impôt total retenu à la source, chacune avec un badge Standard, les interrupteurs Activer et Extraction, un engrenage et les liens de configuration"><figcaption><p>La page Types de documents. Chaque carte porte les interrupteurs Activer et Extraction, l’engrenage Paramètres et les liens de configuration décrits ci-dessous.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-fr.png" alt="La section Types de documents personnalisés avec le bouton Nouveau ; chaque carte personnalisée affiche les interrupteurs Activer et Extraction, l’engrenage et une icône de corbeille"><figcaption><p>La section Types de documents personnalisés. Contrairement aux types par défaut, chaque carte personnalisée porte une icône de corbeille.</p></figcaption></figure>
+
 ## Commandes par type de document
 
 Chaque carte de type de document affiche :
@@ -88,6 +92,8 @@ Seuls les types de documents personnalisés peuvent être supprimés. Les types 
 
 1. Sur la carte du type personnalisé, cliquez sur l’icône de corbeille.
 2. Confirmez la boîte de dialogue **Êtes-vous sûr ?** avec **Supprimer**. Il n’y a pas d’annulation dans l’interface.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-fr.png" alt="La boîte de dialogue de confirmation Êtes-vous sûr ? Confirmez votre sélection ! avec les boutons Annuler et Supprimer au-dessus de la page Types de documents"><figcaption><p>La suppression d’un type personnalisé demande une confirmation. Annuler laisse le type inchangé.</p></figcaption></figure>
 
 La suppression retire le type ainsi que ses groupes de champs, champs, règles de validation de champ, tableaux et colonnes de tableau. Elle ne vérifie pas s’il existe des documents de ce type, et les documents existants ne sont ni modifiés ni supprimés. Désactivez le type au lieu de le supprimer si vous souhaitez seulement arrêter le traitement, car la désactivation conserve toute la configuration (voir [Activer ou désactiver un type de document](activation.md)).
 

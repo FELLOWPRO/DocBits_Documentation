@@ -15,11 +15,9 @@ Les sous-types de document sont des versions spécialisées d’un type de docum
 1. Allez dans **Paramètres → Traitement des documents → Types de documents**.
 2. Sur la carte du type de document, sélectionnez **Sous-types de documents**.
 
-<figure><img src="../../../../.gitbook/assets/s150-docbits_document_sub_types_overview-fr.png" alt="Vue d’ensemble des sous-types de document."><figcaption><p>Vue d’ensemble des sous-types de document.</p></figcaption></figure>
-
 La page liste les sous-types de ce type de document avec leur **Nom** et les **Actions** disponibles pour chacun.
 
-<figure><img src="../../../../.gitbook/assets/s150-docbits_document_sub_types_list-fr.png" alt="Liste des sous-types de document dans l’administration."><figcaption><p>Liste des sous-types de document dans l’administration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-fr.png" alt="Page Sous-types de documents du type Facture avec le bouton Nouveau et les colonnes Nom et Actions ; la liste est vide et affiche Aucun enregistrement trouvé !"><figcaption><p>Les sous-types du type de document sélectionné ; un type de document sans sous-types affiche une liste vide.</p></figcaption></figure>
 
 Un type de document sans sous-types affiche une liste vide.
 
@@ -42,5 +40,7 @@ Ne créez un sous-type que si la variante nécessite ses propres champs, sa prop
 2. Saisissez un **Nom**. Il peut contenir des lettres, des chiffres, des traits d’union et des traits de soulignement, et DocBits l’enregistre en majuscules. Il doit être unique au sein du type de document et ne peut pas être modifié par la suite.
 3. Saisissez un **Titre** pour le sous-type. Les deux champs sont obligatoires.
 4. Sélectionnez **Enregistrer** pour créer le sous-type, ou **Annuler** pour quitter sans le créer.
+
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-fr.png" alt="La boîte de dialogue Créer un nouveau sous-type de document avec les champs Nom et Titre, une indication que le nom ne peut contenir que des caractères et des traits de soulignement, et les boutons Annuler et Enregistrer"><figcaption><p>La boîte de dialogue Créer un nouveau sous-type de document.</p></figcaption></figure>
 
 Après l’enregistrement, le nouveau sous-type apparaît dans la liste. Ses champs, sa mise en page et ses scripts ne sont pas définis dans la boîte de dialogue **Nouveau** ; ouvrez le menu **Actions** de la ligne et suivez [Configurer les sous-types](configure-subtypes.md). Pour copier ou supprimer un sous-type, voir [Utiliser les actions](using-actions.md).

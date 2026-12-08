@@ -56,11 +56,11 @@ DocBits 可以直接从电子邮件获取文档，无需手动上传。导入电
 
 ### 方式 2 — 将电子邮件转发到 DocBits（Inbound Emails）
 
-此方式需要先开启 **Inbound Emails** 开关。前往**设置 → 文档处理 → 模块 → Document Integration**，打开 **Document Type** 卡片，找到 **Inbound Emails** 并启用开关。该开关会立即保存。
+此方式需要先开启 **入站电子邮件** 开关。前往**设置 → 文档处理 → 模块 → 文档集成**，打开 **文档类型** 卡片，找到 **入站电子邮件** 并启用开关。该开关会立即保存。
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="启用 Inbound Emails 开关"><figcaption><p>在设置 → 文档处理 → 模块 → Document Integration 下启用 <strong>Inbound Emails</strong>。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-zh.png" alt="设置 → 模块 → 文档集成的文档类型卡片中已开启的“入站电子邮件”开关。"><figcaption><p>在设置 → 文档处理 → 模块 → 文档集成 下启用 <strong>Inbound Emails</strong>。</p></figcaption></figure>
 
-启用后，**Inbound Emails** 部分会显示在**设置 → 文档处理 → Import** 下。该部分提供接收转发文档所需的全部信息：
+启用后，**入站电子邮件** 部分会显示在**设置 → 文档处理 → Import** 下。该部分提供接收转发文档所需的全部信息：
 
 <figure><img src="../../../../.gitbook/assets/inbound_emails_forward.png" alt="Inbound Emails 部分：导入地址、预定义发件人和失败回复地址"><figcaption><p>Inbound Emails 部分：您的导入地址、预定义发件人列表和失败通知地址。</p></figcaption></figure>
 

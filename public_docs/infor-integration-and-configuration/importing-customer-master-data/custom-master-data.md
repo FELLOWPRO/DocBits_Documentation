@@ -1,35 +1,87 @@
 ---
-description: Cómo importar datos maestros directamente en DocBits.
+description: Configure una plantilla de datos maestros personalizados o un endpoint de API en DocBits.
 ---
 
 # Datos maestros personalizados
 
-Utilice los datos maestros personalizados para preparar los conjuntos que necesite su organización. Compruebe el origen, los permisos de acceso y la estructura de los datos antes de crear una configuración.
+Los datos maestros personalizados le permiten conectar DocBits con uno de sus propios endpoints de API y usar los datos que devuelve como datos maestros —por ejemplo, su propia tabla de proveedores o de artículos— junto con los datos que DocBits mantiene por usted. Antes de empezar, prepare con su administrador de integración la URL de la API, los datos de autenticación y un ejemplo de respuesta.
 
-## Acceso
+## Activar los datos maestros personalizados
 
-Abra **Ajustes → Módulo → Integración de documentos** y revise **Datos maestros personalizados**. Habilite la función únicamente si lo requiere su configuración. Para estas imágenes no se cambió ningún interruptor.
+Los datos maestros personalizados son un módulo. Para activarlo, vaya a **Ajustes → Procesamiento de documentos → Módulo → Document Integration** y active el interruptor **Custom Master Data** en la sección **Document type configuration**.
 
-<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-es.png" alt="Módulos de integración de documentos: scripts, escaneo, extracción de códigos de barras y datos maestros personalizados."><figcaption><p>Módulos de integración de documentos: scripts, escaneo, extracción de códigos de barras y datos maestros personalizados.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-es.png" alt="Página de módulos de los ajustes, sección Document Integration, con el interruptor Custom Master Data"><figcaption><p>El interruptor Custom Master Data en la sección Document Integration</p></figcaption></figure>
 
-Abra **Ajustes → Búsqueda de datos maestros** y localice los conjuntos de su organización. Las filas y los nombres privados están ocultos en el ejemplo; esto no significa que las listas estén vacías.
+Para más información sobre los módulos, véase [Módulo](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-es.png" alt="Fuentes y tabla de datos maestros con los valores ocultos. La etiqueta «DBO Datos de entrada» contiene el acrónimo incorrecto: se trata de BOD. Address y Custom Field son nombres de columnas de la fuente."><figcaption><p>Fuentes y tabla de datos maestros con los valores ocultos. La etiqueta «DBO Datos de entrada» contiene el acrónimo incorrecto: se trata de BOD. Address y Custom Field son nombres de columnas de la fuente.</p></figcaption></figure>
+## Abrir el diálogo Custom Master Data
 
-## Crear un conjunto a partir de un preajuste
+Con el módulo activo, vaya a **Ajustes → Procesamiento de documentos → Búsqueda de datos maestros**. En la lista de grupos de datos maestros de la izquierda, haga clic en el icono de **ajustes** junto a **ERP API Data** para abrir el diálogo **Custom Master Data**. El icono más junto a **Imported** sirve para cargas de CSV, no para endpoints de API.
 
-En el asistente de creación, elija la base adecuada: **En blanco**, **ION API**, **OAuth2** o un preajuste autorizado de su organización. La imagen muestra solo esta selección inicial; no acredita una conexión API ni una tabla creada.
+<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-es.png" alt="Página de la Búsqueda de datos maestros con la lista de grupos de datos maestros a la izquierda"><figcaption><p>Búsqueda de datos maestros: el icono de ajustes junto a ERP API Data abre el diálogo Custom Master Data</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-template-es.png" alt="Paso inicial del asistente de datos maestros con En blanco, ION API y OAuth2. Los nombres de preajustes de la organización están ocultos. No se seleccionó ningún preajuste ni se creó una tabla."><figcaption><p>Paso inicial del asistente de datos maestros con En blanco, ION API y OAuth2. Los nombres de preajustes de la organización están ocultos. No se seleccionó ningún preajuste ni se creó una tabla.</p></figcaption></figure>
+El diálogo enumera sus tablas de datos maestros personalizados con **Name**, **Mode**, **Method** y **Body Type**, y ofrece dos formas de añadir una nueva:
 
-Siga las etapas que ofrece el asistente: configuración del endpoint de la API, selección de la ruta de datos de la tabla y creación a partir de la respuesta. Revise la URL, el método, la autenticación y los parámetros de su origen. Compruebe la respuesta y la correspondencia de columnas antes de crear el conjunto.
+- **Create Template**: defina un preajuste reutilizable que podrá elegir al crear endpoints.
+- **Create Endpoint**: conecte una tabla de datos maestros que DocBits rellena desde su API.
 
-Si la configuración requiere una ruta de datos, utilice el formato que admita ese campo y verifíquelo con la respuesta real. Consulte la [referencia de expresiones JSONPath](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/) para distinguir la sintaxis de rutas y las estructuras de ejemplo.
+Cada conexión existente tiene cuatro acciones de fila:
 
-## Preparar una preselección reutilizable
+* **Edit** abre la configuración del endpoint.
+* **Trigger Endpoint** ejecuta la llamada a la API de inmediato, sin esperar a la siguiente consulta automática.
+* **Clear data** elimina todos los registros del conjunto de datos, incluidos los de otras fuentes, como una carga de CSV. La configuración del endpoint se conserva, de modo que puede volver a activarlo; hasta entonces, las consultas que usan el conjunto de datos no devuelven resultados.
+* **Delete** quita la conexión de DocBits. La fuente de datos de su lado no se modifica.
 
-La pantalla **Crear Preselección** permite empezar por **ION API** u **OAUTH2**. Seleccione el método adecuado para el servicio y complete la configuración y la asignación de datos que solicite el asistente.
+## Crear una plantilla
 
-<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-preset-es.png" alt="Paso inicial de Crear Preselección con las opciones ION API y OAUTH2. Son nombres de protocolos. No se introdujeron credenciales ni se guardó una preselección."><figcaption><p>Paso inicial de Crear Preselección con las opciones ION API y OAUTH2. Son nombres de protocolos. No se introdujeron credenciales ni se guardó una preselección.</p></figcaption></figure>
+Haga clic en **Create Template** para definir un preajuste que pueda reutilizar en varios endpoints. Las plantillas se gestionan en la página **Create Preset** (**Ajustes → Búsqueda de datos maestros → Create Preset**).
 
-Las credenciales y los valores de API pertenecen al entorno y a la organización correspondientes. No los copie de una captura de ejemplo. Durante esta revisión no se eligió ninguna API, no se introdujeron credenciales, no se continuó el asistente ni se guardó ninguna tabla o preselección.
+El primer paso es **Select Preset**: elija si el preajuste debe usar el archivo **ION API** de su organización o **OAUTH2**. Con ION API, en la pantalla siguiente carga el archivo JSON de ION API de la organización; con OAUTH2, introduce las credenciales al configurar el preajuste.
+
+<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-preset-es.png" alt="Página Create Preset con el paso Select Preset que ofrece ION API y OAUTH2"><figcaption><p>Create Preset — Select Preset: ION API u OAUTH2</p></figcaption></figure>
+
+En el paso **Configure Preset**, dé al preajuste un nombre sin espacios, elija el tipo de cuerpo y el método de la solicitud, e introduzca la URL base y la URL de la llamada a la API. El resto de pestañas describen la propia llamada:
+
+- **Params**: parámetros de consulta como pares clave/valor.
+- **Headers**: campos de encabezado HTTP como pares clave/valor.
+- **Authorization**: el tipo de autenticación y sus datos JSON; el campo de carga acepta un archivo JSON de autenticación.
+- **Body**: el cuerpo de la solicitud, que se envía en los métodos que lo usan.
+
+Continúe con **Select Tabledata Path** y **Create Table with Response** como se describe más abajo para un endpoint y termine con **Done**. El preajuste guardado aparece después en el paso **Select Preset** del asistente de endpoints.
+
+## Crear un endpoint
+
+Haga clic en **Create Endpoint** para conectar una tabla de datos maestros. El asistente tiene cuatro pasos.
+
+### Paso 1 — Select Preset
+
+Elija el punto de partida: **Blank** para configurarlo todo usted mismo, **ION API** para rellenar previamente la autenticación con el archivo ION API de su organización, **OAUTH2** para rellenar previamente la autenticación OAuth2, o una de sus plantillas guardadas.
+
+<figure><img src="../../.gitbook/assets/site-extra-custom-master-data-template-es.png" alt="Página Create con el paso Select Preset que ofrece Blank, ION API, OAuth2 y plantillas guardadas"><figcaption><p>Create Endpoint — Select Preset: Blank, ION API, OAuth2 o una plantilla guardada</p></figcaption></figure>
+
+### Paso 2 — Configure API Endpoint
+
+Introduzca un **Endpoint Name** sin espacios; este nombre pasa a ser el nombre de su tabla de datos maestros.
+
+Active **Dynamic Lookup Population Based on Document Fields** si la consulta debe depender del documento que se está procesando. DocBits rellena entonces los marcadores de posición de la llamada a la API —en la URL, en los parámetros de consulta o en los encabezados— con valores tomados del documento actual, de modo que la llamada pueda devolver datos que correspondan a ese documento.
+
+Seleccione el **Body Type** y el **Method** de la llamada e introduzca la **Base URL**. Las pestañas siguientes describen la llamada:
+
+- **Params**: parámetros de consulta como pares clave/valor; con el relleno dinámico de la consulta, los valores pueden proceder de campos del documento.
+- **Headers**: campos de encabezado HTTP como pares clave/valor, que se añaden con **Add New**.
+- **Authorization**: el tipo de autenticación y sus datos JSON. Los tipos disponibles dependen del preajuste seleccionado.
+- **Body**: el cuerpo de la solicitud para los métodos que lo envían. **Beautify** da formato al JSON para facilitar su lectura.
+
+Use **Continue** para avanzar; **Back** vuelve al paso anterior sin perder sus entradas.
+
+### Paso 3 — Select Tabledata Path
+
+Introduzca la **ruta JSON**, en notación de puntos, del campo de la respuesta de la API que contiene los datos de la tabla. La página muestra la respuesta de la API junto a los datos extraídos para que pueda comprobar si la ruta selecciona las entradas correctas. Para más información sobre la notación de puntos, véase [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Paso 4 — Create Table with Response
+
+Asigne los valores de la respuesta a las columnas que desea crear: introduzca un nombre para la columna y el valor correspondiente de la respuesta y haga clic en **Add**. Use **Test Extraction** para comprobar que DocBits lee los valores que espera antes de guardar.
+
+Por último, haga clic en **Done** para que se cree y se rellene su nueva tabla de datos maestros.
+
+Para saber cómo encontrar y usar los datos maestros una vez configurados, véase [Búsqueda de datos maestros](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

@@ -22,9 +22,9 @@ Revise el acceso restringido al buzón con el administrador de Exchange mediante
 
 ## 3. Configurar la conexión de tenant en DocBits
 
-Abra **Settings** → **Document Processing** → **Import** → **Email Import** en la organización de DocBits prevista y seleccione **New**.
+Abra **Ajustes** → **Procesamiento de documentos** → **Importar** → **Importación de correo electrónico** en la organización de DocBits prevista y seleccione **Nuevo**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Sección Email Import actual en inglés con New, el control del registro de importación y los encabezados de la tabla; los datos de la tabla y la dirección entrante generada están tapados."><figcaption><p>New abre el asistente de configuración de correo. Los datos existentes de la tabla y la dirección entrante generada están tapados en esta imagen de documentación.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-es.png" alt="Tarjeta Importación de correo electrónico con Nuevo, el botón de registro de importación y la lista de conexiones"><figcaption><p>La tarjeta <strong>Importación de correo electrónico</strong>: <strong>Nuevo</strong> inicia el asistente de conexión. Los nombres de buzón y las direcciones son valores de ejemplo.</p></figcaption></figure>
 
 Seleccione **OAuth Office365 - Tenant** en **Protocol** y elija **Document Routing** para el destino previsto. Complete los campos del tenant que le facilite su administrador:
 

@@ -13,3 +13,7 @@ Abra-o em **Configurações → Configurações do fornecedor**.
 | [Permissões do Fornecedor](supplier-permissions.md) | Grupos de fornecedores e quais dos seus usuários estão mapeados para quais grupos de fornecedores. |
 
 Ordem típica numa nova configuração: defina os grupos de fornecedores e o mapeamento de usuários, adapte o layout e as configurações gerais, ajuste os modelos de e-mail e, por fim, verifique a configuração de exportação com um fornecedor de teste.
+
+## Infor LN e Infor CSD
+
+Consulte [Portal de fornecedores e Infor LN](export-configuration-for-supplier-portal-for-ln.md) e [Portal de fornecedores e Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Importar fornecedores e exportar faturas são processos distintos da criação ou atualização de fornecedores no ERP a partir do portal.

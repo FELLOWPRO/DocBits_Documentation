@@ -202,3 +202,7 @@ O vídeo usa uma configuração de teste dedicada com faturas sintéticas e um r
 {% hint style="info" %}
 No vídeo, o número da fatura enviado ao recetor provém do campo `invoice_id` do DocBits. O teste cobre apenas os dados de cabeçalho. As linhas da fatura e os lançamentos no ERP exigem verificações de negócio próprias em cada projeto. Em projetos reais, o sistema de destino, as permissões e a suborganização têm de corresponder ao processo pretendido.
 {% endhint %}
+
+## Faturas para Infor LN e CSD
+
+Consulte [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) e a [lista de verificação](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Use a interface e o mapeamento acordados para o ERP de destino.

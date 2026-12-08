@@ -10,11 +10,11 @@ Questa impostazione è **disattivata per impostazione predefinita**.
 
 1. Vai su **Impostazioni**.
 2. Seleziona **Elaborazione documenti** (gruppo **Elaborazione documenti** della barra laterale).
-3. Seleziona **Modulo**.
+3. Seleziona **Modulo** e apri **Document Integration**.
 4. Apri la sezione **Tipo di documento**.
 5. Trova **Assegnazione tramite codice a barre** e attiva l'interruttore.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruttore Assegnazione tramite codice a barre"><figcaption><p>L'interruttore Assegnazione tramite codice a barre in Impostazioni → Elaborazione documenti → Modulo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruttore Assegnazione tramite codice a barre"><figcaption><p>L'interruttore Assegnazione tramite codice a barre in Impostazioni → Elaborazione documenti → Modulo → Document Integration.</p></figcaption></figure>
 
 ### Cosa ottieni attivandola
 

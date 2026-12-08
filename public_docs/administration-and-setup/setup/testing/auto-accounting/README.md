@@ -4,9 +4,9 @@ La Contabilità auto richiede un modulo attivo, i dati anagrafici contabili e un
 
 ## Controllare le impostazioni del modulo
 
-1. Aprire **Impostazioni → Modulo → Ordini e finanziamenti** ed espandere **Contabilità auto**. Il percorso precedente **Elaborazione documenti → Modulo → Ordine di acquisto / Contabilità automatica** non è più il percorso mostrato nell'applicazione attuale.
+1. Aprire **Impostazioni → Modulo → Ordini e finanziamenti** (gruppo **Elaborazione documenti** della barra laterale) ed espandere la scheda **Contabilità auto**. Ogni modifica in questa pagina viene salvata subito.
 2. Scegliere il **Tipo** per il sistema collegato (**LN** o **M3**). Attivare **Contabilità auto** solo quando i dati anagrafici richiesti e la connessione sono pronti.
-3. Una volta attivata, selezionare l'elenco **Conti** e gli elenchi di dimensioni adatti al proprio sistema. Per LN, i campi visibili includono **Intervallo di dimensioni a discesa** e **Nome dell'elenco delle dimensioni**. M3 ha campi diversi. Usare **Reimposta i dati contabili in caso di modifica dell'elemento** solo se si intende un ricalcolo dopo la modifica di un elemento.
+3. Una volta attivata, selezionare l'elenco **Conti** e gli elenchi di dimensioni adatti al proprio sistema. Per LN, i campi visibili sono **Intervallo di dimensioni a discesa** e **Nome dell'elenco delle dimensioni**. Per M3 sono **Intervallo di dimensioni a discesa**, **General Dropdown** e **PO Account List Name**. Usare **Clear accounting lines when tax data is edited** solo se agli utenti deve essere chiesto di rimuovere le righe contabili esistenti ogni volta che cambiano importo netto, codice fiscale o paese fiscale di una riga fiscale.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-621-auto-accounting-off-it.png" alt="Impostazioni del modulo Ordini e finanziamenti in italiano con la Contabilità auto disattivata e il tipo impostato su LN"><figcaption><p>La Contabilità auto è disattivata nell'organizzazione di test della Sandbox in italiano.</p></figcaption></figure>
 

@@ -14,9 +14,9 @@ Un amministratore presenta l’opzione del portale, la scelta del piano, la prep
 
 ## Admin: attivare il portale
 
-1. Nelle impostazioni, aprire i moduli e selezionare **Integrazione dei documenti**.
-2. Espandere **Spedizioni e fornitori** e attivare **Portale fornitori**.
-3. Se compare una finestra di attivazione, verificare il piano visualizzato e confermare l’attivazione desiderata.
+1. Andare su **Settings → Document Processing → Module → Document Integration** (gruppo **Document Processing** della barra laterale).
+2. Espandere la scheda **Shipping & Supplier** e attivare **Supplier Portal**.
+3. Quando lo si attiva, si apre una finestra di abbonamento. Verificare il piano visualizzato e confermare; l'impostazione viene salvata solo dopo la conferma. La disattivazione viene salvata direttamente.
 
 <figure><img src="../../../.gitbook/assets/dbdc-49-module-it-20261031.png" alt="Vista reale di Dev in italiano, Spedizioni e fornitori: Portale fornitori è già attivato in questa organizzazione di prova. L’interruttore non è stato modificato per la cattura."><figcaption><p>Vista reale di Dev in italiano, Spedizioni e fornitori: Portale fornitori è già attivato in questa organizzazione di prova. L’interruttore non è stato modificato per la cattura.</p></figcaption></figure>
 

@@ -37,14 +37,14 @@ Questi casi didattici spiegano le funzioni del report. Una raccomandazione o un'
 
 ## Impostazioni del report
 
-**Settings → Module → Dashboards & Analytics**: qui un amministratore gestisce le quattro impostazioni dell'organizzazione che il report legge. Determinano l'obiettivo e la vista dei costi; un campo vuoto significa che DocBits usa il valore predefinito.
+Il report legge quattro impostazioni dell'organizzazione che un amministratore gestisce in **Settings → Document Processing → Module → Dashboards & Analytics** (scheda **Dashboards**). I campi sono visibili finché **Analytics dashboard** è attivo. Determinano l'obiettivo e la vista dei costi; un campo vuoto significa che DocBits usa il valore predefinito.
 
-| Setting | Default | What it controls |
+| Impostazione | Predefinito | Cosa controlla |
 | --- | --- | --- |
-| Touchless target | 70 % | La quota di documenti che dovrebbe passare senza interventi di elaborazione. Il report la usa come contrassegno dell'obiettivo nel grafico del tasso. |
+| Touchless target (pure rate) | 70 % | La quota di documenti che dovrebbe passare senza interventi di elaborazione. Il report la usa come contrassegno dell'obiettivo nel grafico del tasso. |
 | Minutes per AP intervention | 6 min | Il tempo necessario a un addetto AP per correggere e rilasciare un documento. |
-| Hourly cost | 40 | Il costo di un'ora di lavoro AP nella valuta indicata sotto. |
-| Currency | EUR | La valuta della vista dei costi, come codice ISO 4217 di tre lettere, ad esempio `EUR`, `CHF` o `USD`. DocBits memorizza il codice in maiuscolo e rifiuta un valore che non sia un codice di valuta, così un errore di battitura non può arrivare al report. |
+| Cost per AP hour | 40 | Il costo di un'ora di lavoro AP nella valuta indicata sotto. |
+| Currency (ISO code) | EUR | La valuta della vista dei costi, come codice ISO 4217 di tre lettere, ad esempio `EUR`, `CHF` o `USD`. DocBits memorizza il codice in maiuscolo e rifiuta un valore che non sia un codice di valuta, così un errore di battitura non può arrivare al report. |
 
 L'API ricontrolla i valori memorizzati e usa il valore predefinito per un valore con cui non riesce a lavorare.
 

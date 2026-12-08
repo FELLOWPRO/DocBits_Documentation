@@ -2,13 +2,15 @@
 
 L’Operatore DocBits permette di preparare istruzioni per attività nel browser. Il risultato dipende dall’istruzione, dall’applicazione, dai dati e dalle autorizzazioni disponibili. Il salvataggio di un prompt non dimostra che l’attività sia stata eseguita correttamente.
 
-## Accesso e contesto
+## Attivare e aprire
 
-Controlla il modulo corrispondente in **Impostazioni → Modulo → Integrazione documenti**, se la tua organizzazione utilizza questa funzione. L’immagine mostra le impostazioni esistenti, senza modificarle.
+1. Apri **Settings → Document Processing → Module → Document Integration** (gruppo **Document Processing** della barra laterale).
+2. Nella scheda **Document Type** attiva **DocBits Operator**. Serve un amministratore dell’organizzazione. Prima si apre una finestra di abbonamento; l’interruttore resta disattivato finché non confermi.
+3. Apri **Operatore DocBits** dalla navigazione principale dell’applicazione.
+
+L’immagine mostra le impostazioni esistenti, senza modificarle.
 
 <figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-it.png" alt="Contesto del modulo di integrazione documenti nella versione illustrata. I valori sono quelli esistenti; nessun modulo o interruttore è stato modificato."><figcaption><p>Contesto del modulo di integrazione documenti nella versione illustrata. I valori sono quelli esistenti; nessun modulo o interruttore è stato modificato.</p></figcaption></figure>
-
-Apri **Operatore DocBits** dalla navigazione disponibile nel tuo ambiente.
 
 <figure><img src="../../.gitbook/assets/site-extra-docbits-operator-it.png" alt="Schermata iniziale italiana dell’Operatore DocBits con campo delle istruzioni vuoto. Nessuna istruzione è stata inviata o eseguita."><figcaption><p>Schermata iniziale italiana dell’Operatore DocBits con campo delle istruzioni vuoto. Nessuna istruzione è stata inviata o eseguita.</p></figcaption></figure>
 

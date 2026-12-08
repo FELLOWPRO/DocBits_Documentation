@@ -1,73 +1,43 @@
 # Modalità annotazione
 
-## Panoramica
+L'Annotation Mode permette di inserire note direttamente su un documento durante la validazione. Puoi modificare, spostare o eliminare una nota prima di scaricare un PDF annotato. L'amministratore deve prima attivare la funzione per l'organizzazione. Se un documento contiene annotazioni, queste vengono incluse quando si **esporta in IDM**.
 
-L'impostazione **Annotation Mode** consente agli utenti di creare e gestire annotazioni direttamente su PDF. Se un documento contiene annotazioni, queste verranno incluse durante l'esportazione da **a IDM**.
+## Attivare l'Annotation Mode
 
-## Posizione
+Un amministratore apre **Settings → Document Processing → Module → Document Integration → Document Type** e attiva **Annotation Mode**. Se durante la validazione non vedi il pulsante delle annotazioni, chiedi a un amministratore di controllare questa impostazione e i tuoi accessi.
 
-Puoi trovare questa impostazione in: **Impostazioni → Elaborazione documenti → Modulo → Tipo documento → Modalità annotazione**
-
-<figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224104758.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-123-annotation-settings-en-20261101.png" alt="La sezione Document Type con Workflow Builder e Annotation Mode attivati"><figcaption><p>La scheda Document Type in Settings → Document Processing → Module → Document Integration. In questo esempio Annotation Mode è attivato.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/ay0gGtwlqRE" %}
-DocBits Tutorial sulla modalità annotazione: aggiunta di note nella convalida e download con/senza annotazioni
+Tutorial DocBits sull'Annotation Mode: aggiungere note in validazione e scaricare con/senza annotazioni
 {% endembed %}
 
-## Come usare la modalità annotazione
+## Aggiungere una nota durante la validazione
 
-### 1. Attivazione della modalità annotazione
+1. Apri il documento nella [schermata di validazione](../../../../end-user-and-partner-section/end-user-section/validation-screen/README.md).
+2. Seleziona il **fumetto** nella barra degli strumenti a destra. Il suggerimento dice **Activate annotation-mode**. Selezionalo di nuovo per uscire dall'Annotation Mode.
+3. Trascina sulla parte del PDF in cui deve comparire la nota. Accanto all'area selezionata compare una piccola barra degli strumenti.
+4. Seleziona la **penna** per aprire **Create/Edit Annotation**. Inserisci la nota in **Annotation-Text**. Puoi scegliere il carattere e la dimensione, usare **Bold** o *Italic* e impostare **Text-Color**. **Cancel** chiude la finestra senza applicare il testo; **Save** lo applica all'annotazione selezionata.
+5. Usa il pulsante **disco** della barra delle annotazioni per salvare la modifica. Usa il pulsante **cestino** per rimuovere l'annotazione se non serve più.
 
-* Passare alla **Schermata di convalida**.
-* Fai clic sull'icona **fumetto** a destra per accedere alla modalità Annotazione.
+<figure><img src="../../../../.gitbook/assets/annotation-mode-toolbar-en.png" alt="Pulsante a fumetto nella barra di validazione per entrare nell'Annotation Mode"><figcaption><p>Apri l'Annotation Mode dalla barra di validazione.</p></figcaption></figure>
 
-<div align="center"><figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224105047.jpg" alt=""><figcaption></figcaption></figure></div>
+<figure><img src="../../../../.gitbook/assets/annotation-mode-edit-toolbar-en.png" alt="Barra delle annotazioni con penna per modificare, disco per salvare e cestino per eliminare"><figcaption><p>La barra compare dopo aver selezionato un'area sul PDF.</p></figcaption></figure>
 
-### 2. Creazione di un’annotazione
+<figure><img src="../../../../.gitbook/assets/annotation-mode-dialog-en.png" alt="Finestra Create/Edit Annotation con carattere, dimensione, grassetto, corsivo, colore del testo, campo di testo, Cancel e Save"><figcaption><p>Scrivi e formatta la nota nella finestra delle annotazioni.</p></figcaption></figure>
 
-* Seleziona un'area su PDF in cui desideri inserire un'annotazione.
-* Fare clic sull'icona **pen** per scrivere il testo.
-* Fare clic sull'icona **document** per salvare l'annotazione.
-* Fare clic sull'icona **cestino** per eliminare l'annotazione.
+<figure><img src="../../../../.gitbook/assets/annotation-mode-dialog-filled-en.png" alt="Finestra delle annotazioni con il testo di esempio Please check this amount entered prima del salvataggio"><figcaption><p>Controlla la nota prima di selezionare Save.</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224105556.jpg" alt=""><figcaption></figcaption></figure></div>
+## Gestire una nota esistente
 
-*   Personalizza il testo utilizzando:
+Seleziona una nota nell'Annotation Mode per mostrarne la barra degli strumenti. Usa la **penna** per modificare il testo o la formattazione, trascina la nota selezionata per spostarla oppure usa il **cestino** per eliminarla. Puoi creare più annotazioni nello stesso documento. Le annotazioni sono visibili solo mentre l'Annotation Mode è attivo e compaiono sul PDF dopo il salvataggio. Il pulsante a fumetto non indica se un documento ha già delle note; attiva l'Annotation Mode per vederle.
 
-    * **Size** adjustment
-    * **Bold**
-    * _**Italic**_
-    * <mark style="color:purple;">**Color**</mark>
-    * **Font selection**
+<figure><img src="../../../../.gitbook/assets/annotation-mode-saved-en.png" alt="Nota di esempio salvata su una fattura sintetica, con i pulsanti di modifica, salvataggio ed eliminazione sotto la nota"><figcaption><p>Una nota salvata resta visibile sul documento nell'Annotation Mode.</p></figcaption></figure>
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224105351.jpg" alt=""><figcaption></figcaption></figure></div>
+Le annotazioni sono disponibili anche durante l'[approvazione dei documenti](../../global-settings/document-types/more-settings/approval/README.md), dove puoi visualizzarle, aggiungerle e modificarle. Per l'output tramite Infor IDM, vedi [Esportazione in IDM](../../../../infor-integration-and-configuration/exporting-to-infor/exporting-to-idm.md).
 
-### 3. Gestione delle annotazioni
+## Scaricare il PDF originale o annotato
 
-* **Sposta un'annotazione** facendo clic e tenendo premuto il pulsante sinistro del mouse.
-* **Crea più annotazioni** all'interno dello stesso documento.
-* **Le annotazioni sono visibili solo** quando la modalità Annotazione è abilitata.
-* Le annotazioni **saranno incluse** quando si esporta il documento in **IDM.**
-* Se un documento contiene annotazioni, l'icona del fumetto  mostrerà un piccolo punto esclamativo  per indicarne la presenza.
+Nel **Dashboard** apri il menu di azioni (tre puntini) del documento. Scegli **Download** per il PDF originale oppure **Download annotated PDF** per la versione con le note salvate. L'opzione con le annotazioni compare dopo il salvataggio di un'annotazione. Il menu offre anche **Validate** (apre la schermata di validazione), **Assign to** (scegli una persona), **Document flow** (mostra il [flusso del documento](../../../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)), **Restart** (elabora di nuovo il documento), **Document Logs** (mostra l'attività) e **Delete** (rimuove il documento). Usa queste azioni solo se intendi modificare o controllare il documento.
 
-<figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224105935.jpg" alt=""><figcaption></figcaption></figure>
-
-*
-
-<mark style="color:red;">**Nota:**</mark> Le annotazioni possono anche essere visualizzate, aggiunte e modificate direttamente nella **Schermata di approvazione**, consentendo agli utenti di apportare le modifiche necessarie durante il processo di approvazione.
-
-### 4. Scaricamento dei PDF con o senza annotazioni
-
-* Se un documento ha annotazioni, puoi scegliere di scaricare PDF con o senza annotazioni.
-* Per fare ciò, vai su **Dashboard**.
-* Clicca sui **tre punti** nella colonna **Azione**.
-* Seleziona una delle due opzioni di download disponibili:
-  * **Scarica con annotazioni**
-  * **Scarica senza annotazioni**
-
-<figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224115302.jpg" alt=""><figcaption></figcaption></figure>
-
-Abilitando e utilizzando la modalità Annotazione, gli utenti possono aggiungere, modificare e gestire in modo efficiente le annotazioni direttamente sui PDF, migliorando la collaborazione e la revisione dei documenti.
-
-
-
+<figure><img src="../../../../.gitbook/assets/annotation-mode-download-menu-en.png" alt="Menu di azioni del dashboard con Download per il PDF originale e Download annotated PDF per le note salvate"><figcaption><p>Scegli dal menu di azioni del documento la versione di PDF che ti serve.</p></figcaption></figure>

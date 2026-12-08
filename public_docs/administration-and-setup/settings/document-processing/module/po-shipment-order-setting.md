@@ -8,13 +8,13 @@ La sezione **Ordine di Spedizione PO** fornisce una panoramica dello stato di co
 
 Per attivare questa funzionalità:
 
-1. Vai su **Impostazioni** → **Elaborazione documenti** → **Modulo** (gruppo **Elaborazione documenti** della barra laterale).
-2. Apri la sezione **Ordine di acquisto** (*Corrispondenza e convalida degli ordini di acquisto*).
-3.  Abilita l'opzione **PO Ordine di spedizione**.
+1. Vai su **Settings** → **Module** → **Order & Finance** (gruppo **Document Processing** della barra laterale). Solo gli amministratori possono aprire questa pagina.
+2. Apri la scheda **Purchase Order** (*PO Matching & Validation*); è aperta all'ingresso.
+3.  Abilita l'interruttore **PO Shipment Order**. Viene salvato subito e vale per l'intera organizzazione.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-it.png" alt="Sezione Ordine di acquisto in Impostazioni → Elaborazione documenti → Modulo con l'interruttore PO Ordine di spedizione" width="563"><figcaption><p>Impostazioni → Elaborazione documenti → Modulo → Ordine di acquisto</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-it.png" alt="Sezione Purchase Order in Settings → Document Processing → Module con l'interruttore PO Shipment Order" width="563"><figcaption><p>Settings → Document Processing → Module → Purchase Order</p></figcaption></figure></div>
 
-La stessa sezione contiene altri due interruttori: **Cruscotto PO** aggiunge alla navigazione un cruscotto degli ordini di acquisto, mentre **Cruscotto dell'ordine di spedizione** aggiunge un cruscotto che elenca le consegne in arrivo per singola riga dell'ordine di acquisto.
+L'interruttore aggiunge soltanto il pannello **PO Shipment Order** alla schermata di PO Matching; non modifica alcun dato e non ha effetto sull'esportazione. Il pannello richiede i dati di consegna del tuo ERP e senza di essi resta vuoto. La stessa scheda contiene due interruttori correlati che funzionano indipendentemente da questo: **PO dashboard** aggiunge al menu a sinistra un dashboard degli ordini di acquisto, mentre **Shipment Order Dashboard** aggiunge al menu a sinistra un dashboard degli ordini di spedizione.
 
 ## **Dove Appare**
 

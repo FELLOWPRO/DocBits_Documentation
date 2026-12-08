@@ -20,3 +20,5 @@ Un mapping API LN non è un mapping BOD. La [checklist](../integration-checklist
 ## Portale fornitori
 
 L’esportazione di una fattura non crea il fornitore. Il modello M3 richiama programmi come `CRS620MI`; cambiarne l’URL non lo trasforma in un’interfaccia LN. Vedere [Portale fornitori e Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+[Mapping di esportazione per Infor LN e CSD](../export-mapping-for-ln-and-csd.md)

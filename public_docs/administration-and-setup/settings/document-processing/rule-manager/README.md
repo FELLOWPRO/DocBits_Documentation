@@ -2,11 +2,11 @@
 
 Die Regelverwaltung (**Rule Management**) legt fest, was DocBits tut, wenn eine Rechnung nicht zu ihrer Bestellung (Purchase Order, PO) passt: zum Beispiel wenn Menge, Stückpreis, Zusatzkosten oder Steuer abweichen. Ein Regelsatz beschreibt je Abweichungsart, ob die Rechnungswerte akzeptiert werden, ob stattdessen die Bestellwerte gelten und wie eine verbleibende Differenz im Export weitergegeben wird (zum Beispiel als Positionszuschlag oder als Belastungsanzeige bzw. Gutschrift).
 
-Nutzen Sie sie, wenn Sie in ein ERP-System exportieren und Ihr Prozess eine definierte Behandlung von Bestellabweichungen braucht. Regelsätze werden von Administratoren bearbeitet, meist gemeinsam mit der Person, die für die Exportzuordnung ins ERP verantwortlich ist.
+Nutzen Sie sie, wenn Sie in ein ERP-System exportieren und Ihr Prozess eine definierte Behandlung von Bestellabweichungen braucht. Regelsätze werden von Administratoren bearbeitet, meist gemeinsam mit der Person, die für die Exportzuordnung ins ERP verantwortlich ist. Ein Regelsatz ist eine TOML-Datei: Sie kann als Zuordnungsdatei eines M3-Exports ausgewählt werden (siehe [Export](../export/README.md), Option **Select TOML**) und steuert damit auch, was an das ERP gesendet wird.
 
 ## Wo Sie sie finden
 
-**Einstellungen** → **Dokumentenverarbeitung** → **Lookup Master Data** → **Rule Management**. Ist der Eintrag nicht sichtbar, kann ein Administrator unter **Einstellungen** → **Module** prüfen, ob das Modul Rule Management aktiviert ist.
+**Einstellungen** → **Dokumentenverarbeitung** → **Stammdaten** → **Rule Management** (neben **Liste von Werten**). Ist der Eintrag nicht sichtbar, kann ein Administrator unter **Einstellungen** → **Modul** prüfen, ob das Modul Rule Management aktiviert ist.
 
 <figure><img src="../../../../.gitbook/assets/s150-rule_management-de.png" alt="Liste der Regelverwaltung mit der Schaltfläche Neu; die Namen der Regelsätze sind ausgeblendet"><figcaption><p>Liste der Regelverwaltung. Konfigurierte Namen sind in diesem Beispiel ausgeblendet.</p></figcaption></figure>
 
@@ -14,16 +14,18 @@ Nutzen Sie sie, wenn Sie in ein ERP-System exportieren und Ihr Prozess eine defi
 
 | Spalte | Bedeutung |
 | --- | --- |
-| **Name** | Name des Regelsatzes. Einträge mit der Markierung **default** sind Vorlagen, die mit DocBits geliefert werden. |
+| **Name** | Name des Regelsatzes. Einträge mit der orangefarbenen Markierung **Default** sind Vorlagen, die mit DocBits geliefert werden. |
 | **Description** | Kurze Zusammenfassung, was der Regelsatz behandelt. |
 | **Last Modified By** | Benutzer, der den Regelsatz zuletzt geändert hat. |
 | **Last Modified At** | Zeitpunkt der letzten Änderung. |
-| **Actions** | Einen Regelsatz bearbeiten, duplizieren oder löschen. |
+| **Actions** | Das Zeilenmenü (drei Punkte) bietet **Edit**, **Duplicate** und **Delete**. **Delete** wird für **Default**-Zeilen nicht angeboten. |
 
-Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginnt mit der Standardvorlage, sofern eine verfügbar ist. Wählen Sie einen Namen (oder die Bearbeiten-Aktion), um den Editor zu öffnen.
+**Name** und **Description** lassen sich sortieren und filtern; die Liste zeigt 25 Zeilen pro Seite.
+
+Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginnt mit der Standardvorlage, sofern eine verfügbar ist; der **Name** ist erforderlich, bevor Sie speichern können. Wählen Sie eine Zeile (oder **Edit**), um den Editor zu öffnen.
 
 {% hint style="info" %}
-**default**-Vorlagen sind schreibgeschützt: Änderungen daran können nicht gespeichert und sie können nicht gelöscht werden. Um eine Vorlage anzupassen, duplizieren Sie sie. Die Kopie erhält den Zusatz „(Copy)“ im Namen und kann frei bearbeitet werden.
+**Default**-Vorlagen sind schreibgeschützt: Sie öffnen sich als „View Template“, ihre Regel-Kontrollkästchen sowie **Save** und **Test Export Json** sind deaktiviert, und sie können nicht gelöscht werden. Um eine Vorlage anzupassen, duplizieren Sie sie. Die Kopie erhält den Zusatz „(Copy)“ im Namen und kann frei bearbeitet werden.
 {% endhint %}
 
 ## Der Editor
@@ -31,20 +33,21 @@ Wählen Sie **Neu**, um einen Regelsatz zu erstellen. Ein neuer Regelsatz beginn
 <figure><img src="../../../../.gitbook/assets/s150-rule_detailed_editing-de.png" alt="Regeleditor mit den Feldern Name und Beschreibung, einer Zeile Regel hinzufügen mit Dropdown für den Abschnitt, der Regeltabelle mit den Spalten Aktiv, Name und Abschnitt und der TOML-Datei auf der rechten Seite"><figcaption><p>Regeleditor: links die Regeln, rechts die zugrunde liegende TOML-Datei.</p></figcaption></figure>
 
 * **Name** und **Description** identifizieren den Regelsatz in der Liste.
-* **Add Rule**: Geben Sie einen Regelnamen ein, wählen Sie den **Section**, für den die Regel gilt (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** oder **Header Charges**), und wählen Sie **Add Rule**.
-* Die Regeltabelle listet jede Regel mit ihrem Schalter **Active**, dem **Name** und dem **Section**. Regeln, die nicht aktiv sind, werden nicht angewendet.
+* **Add Rule**: Geben Sie einen Regelnamen ein, wählen Sie den **Section**, für den die Regel gilt (**Cost Lines**, **Tax Lines**, **Position Lines**, **Line Charges** oder **Header Charges**), und klicken Sie auf **Add Rule**. Der Abschnitt **Position Lines** wird in der Regeltabelle als **Receipt Lines** angezeigt.
+* Die Regeltabelle listet jede Regel mit ihrem Kontrollkästchen **Active**, dem **Name** und dem **Section** sowie ein Menü **Actions** (drei Punkte) mit **Delete** für die Regel. Regeln, die nicht aktiv sind, werden nicht angewendet.
+* Klicken Sie auf eine Regel, um sie auszuwählen. Die Schaltfläche **Add Rule** wechselt dann zu **Update Rule** (mit **Cancel**), und die Bereiche **Criteria** und **Actions** für diese Regel öffnen sich (siehe unten).
 * Das Feld **TOML-File** zeigt die vollständige Konfiguration des Regelsatzes als Text. Hinzugefügte Regeln werden darin festgehalten; fortgeschrittene Benutzer können die Datei direkt bearbeiten.
 * **Save** speichert den Regelsatz.
-* **Test Export Json** öffnet einen Testbereich: Geben Sie eine **Document id** ein und wählen Sie **Test**, um das Exportergebnis für dieses Dokument mit dem aktuellen Regelsatz zu sehen.
+* **Test Export Json** öffnet einen Testbereich: Geben Sie eine **Document id** ein und klicken Sie auf **Test**. Er zeigt das Export-JSON, das das Dokument aktuell mit der für seinen Dokumenttyp gespeicherten Exportkonfiguration erzeugt. Regeländerungen erscheinen dort erst, nachdem die TOML-Datei gespeichert und in den Exporteinstellungen zugewiesen wurde (**Select TOML**); ungespeicherte Änderungen im Editor werden nicht verwendet. Die Schaltfläche ist für **Default**-Vorlagen deaktiviert.
 
 Testen Sie mit einem Dokument, das die Abweichung abbildet, die Sie konfigurieren, bevor Sie sich in der Produktion auf einen geänderten Regelsatz verlassen.
 
 ## Wie Regeln aufgebaut sind
 
-Jede Regel besteht aus Bedingungen und Aktionen.
+Jede Regel besteht aus Bedingungen und Aktionen, die Sie in den Bereichen **Criteria** und **Actions** bearbeiten, nachdem Sie eine Regel ausgewählt haben.
 
-* **Bedingungen** vergleichen den Rechnungswert mit dem erwarteten Bestellwert über einen Operator (gleich, größer als, größer oder gleich, kleiner als, kleiner oder gleich, innerhalb der Toleranz, außerhalb der Toleranz) und einen Genehmigungsstatus (**approved**, **rejected** oder **any**).
-* **Aktionen** legen fest, was bei zutreffenden Bedingungen geschieht: die Wareneingangszeile, Kostenzeile, den Kopfzuschlag, Positionszuschlag oder die Steuerzeile verwenden oder den entsprechenden Eintrag einer Belastungsanzeige bzw. Gutschrift erzeugen (Wareneingangszeile, Kostenzeile, Kopfzuschlag, Positionszuschlag; bei der Gutschrift zusätzlich die Steuerzeile).
+* **Criteria** (Bedingungen) legen fest, wann die Regel gilt. Wählen Sie den zu vergleichenden Wert (zum Beispiel Menge, Stückpreis oder Zuschlag je Einheit), den **Comparison Type** (**Difference** oder **Value**) und den **Comparison Operator** (**Equal**, **Greater than**, **Greater than or equal**, **Less than**, **Less than or equal**, **Within tolerance**, **Outside tolerance**) und geben Sie dann den **Value** ein. Die Auswahl **Approved** / **Rejected** wird nur für **Outside tolerance** angeboten. Einzelne Bedingungen lassen sich in der Bedingungstabelle löschen.
+* **Actions** (Aktionen) legen fest, was bei zutreffenden Bedingungen geschieht: Wählen Sie den **Action Type** (die Wareneingangszeile, Kostenzeile, den Kopfzuschlag, Positionszuschlag oder die Steuerzeile verwenden oder den entsprechenden Eintrag einer Belastungsanzeige bzw. Gutschrift erzeugen; bei der Gutschrift zusätzlich die Steuerzeile). Je nach Aktion können Sie Werte wie Menge, Stückpreis, Betrag, Kostenelement, Reihenfolge, Sachkonto, Belegtext und **Dimension 1** bis **Dimension 7** festlegen und optional **Add condition expression** einschalten, um die Aktion weiter einzuschränken.
 
 Die TOML-Datei enthält außerdem einen Metadatenblock (Version, Revision, Autor, Beschreibung, Erstellungs- und Änderungszeit) und eine Exportkonfiguration, die DocBits-Felder den Feldern des Exports zuordnet (Kopf, Steuerzeilen, Bestellkopfzuschläge, Wareneingangszeilen, Bestellpositionszuschläge, Kostenzeilen, Belastungsanzeige und Gutschrift). Ändern Sie die Exportkonfiguration nur gemeinsam mit den Personen, die für den ERP-Export zuständig sind.
 
@@ -56,4 +59,4 @@ Die [TransactionConfig-Pro-Vorlage](transactionconfig-pro-template/README.md) f�
 
 * Regelsätze beeinflussen die Ergebnisse des Bestellabgleichs und das, was ins ERP exportiert wird. Eine falsche Regel kann zu falschen Beträgen oder Belegen im Zielsystem führen.
 * Ob aus einer Abweichung eine Belastungsanzeige, eine Gutschrift, ein Positionszuschlag oder nichts wird, hängt vom Regelsatz und von der Exportzuordnung ab. Klären Sie die vorgesehene buchhalterische Behandlung mit Ihrer Finanzabteilung.
-* Das Löschen eines Regelsatzes entfernt seine Konfiguration. Duplizieren Sie ihn zuvor, wenn Sie ihn eventuell erneut brauchen.
+* Das Löschen eines Regelsatzes (oder einer einzelnen Regel) wirkt sofort; es gibt keine Bestätigungsabfrage. Duplizieren Sie den Regelsatz zuvor, wenn Sie ihn eventuell erneut brauchen.

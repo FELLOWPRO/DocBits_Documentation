@@ -28,7 +28,7 @@ Deze configuratiepagina wordt gebruikt om de regels te definiëren en te beheren
 2. Schakel op de kaart **Purchase Order** **PO-match serverzijde** in.
 3. Klik naast de schakelaar op **PO-matchingregels configureren**.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-nl.png" alt="De kaart Inkooporder met PO-match serverzijde en PO-matchingregels configureren"><figcaption><p>De kaart Inkooporder. <strong>PO-matchingregels configureren</strong> staat naast <strong>PO-match serverzijde</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-nl.png" alt="De kaart Inkooporder met PO-match serverzijde en PO-matchingregels configureren"><figcaption><p>De kaart Inkooporder. <strong>PO-matchingregels configureren</strong> staat naast <strong>PO-match serverzijde</strong>.</p></figcaption></figure>
 
 ## De pagina in één oogopslag
 

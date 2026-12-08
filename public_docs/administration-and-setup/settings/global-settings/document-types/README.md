@@ -8,7 +8,7 @@ Een documenttype vertelt DocBits welk soort document wordt verwerkt (bijvoorbeel
 DocBits Document Types Explained: Create, Configure & Assign Processing Settings
 {% endembed %}
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-nl.png" alt="De pagina Documenttypen in de DocBits-instellingen: standaarddocumenttypen en aangepaste documenttypen, elke kaart met de schakelaars Activeren en Extraction, een instellingentandwiel en koppelingen naar Indelingen, Velden, Tabellen, Validatieregels, Transformatieregels, Scripts, Modeltraining, E-Doc, Document-subtypen en Logboeken"><figcaption><p>De pagina Documenttypen. Elke kaart heeft de schakelaars Activeren en Extraction, het instellingentandwiel en de hieronder beschreven configuratiekoppelingen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-nl.png" alt="De pagina Documenttypen in de DocBits-instellingen: standaarddocumenttypen en aangepaste documenttypen, elke kaart met de schakelaars Activeren en Extraction, een instellingentandwiel en koppelingen naar Indelingen, Velden, Tabellen, Validatieregels, Transformatieregels, Scripts, Modeltraining, E-Doc, Document-subtypen en Logboeken"><figcaption><p>De pagina Documenttypen. Elke kaart heeft de schakelaars Activeren en Extraction, het instellingentandwiel en de hieronder beschreven configuratiekoppelingen.</p></figcaption></figure>
 
 ## Overzicht
 
@@ -88,8 +88,12 @@ Modeltraining en extractieconfiguratie staan los van het louter opslaan van de i
 
 Alleen aangepaste documenttypen kunnen worden verwijderd. Standaardtypen hebben geen prullenbakpictogram.
 
+<figure><img src="../../../../.gitbook/assets/doctypes-custom-overview-20261207-nl.png" alt="De sectie Aangepaste documenttypen van de pagina Documenttypen met de knop Nieuw; elke aangepaste kaart toont de schakelaars Activeren en Extractie, het instellingentandwiel en een prullenbakpictogram"><figcaption><p>De sectie Aangepaste documenttypen. In tegenstelling tot de standaardtypen heeft elke aangepaste kaart een prullenbakpictogram.</p></figcaption></figure>
+
 1. Klik op de kaart van het aangepaste type op het prullenbakpictogram.
-2. Bevestig het dialoogvenster **Are you sure?** met **Verwijderen**. In de interface is er geen ongedaanmaking.
+2. Bevestig het dialoogvenster **Weet je het zeker? Bevestig je keuze!** met **Verwijderen**. In de interface is er geen ongedaanmaking.
+
+<figure><img src="../../../../.gitbook/assets/doctypes-delete-dialog-20261207-nl.png" alt="Het bevestigingsdialoogvenster Weet je het zeker? Bevestig je keuze! met de knoppen Annuleren en Verwijderen boven de pagina Documenttypen"><figcaption><p>Verwijderen vraagt om bevestiging. Annuleren laat het type ongewijzigd.</p></figcaption></figure>
 
 Bij het verwijderen verdwijnt het type samen met zijn veldgroepen, velden, veldvalidatieregels, tabellen en tabelkolommen. Er wordt niet gecontroleerd of er documenten van dit type bestaan, en bestaande documenten worden niet gewijzigd of verwijderd. Deactiveer het type in plaats van het te verwijderen als u alleen de verwerking wilt stoppen, omdat deactiveren de volledige configuratie behoudt (zie [Een documenttype activeren of deactiveren](activation.md)).
 

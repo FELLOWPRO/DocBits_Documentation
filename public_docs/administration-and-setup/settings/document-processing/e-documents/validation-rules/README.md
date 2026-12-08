@@ -10,7 +10,7 @@ De pagina heeft twee tabbladen: **Regels en beleid** (alle instellingen) en **Wi
 
 ## Wat er op deze pagina staat
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-nl-20261104.png" alt="Validatie en blokkering per documenttype"><figcaption><p>Validatie en blokkering per documenttype.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-nl.png" alt="Pagina Validatie van elektronische facturen, tabblad Regels en beleid, met de tabel Validatie voor elk documenttype en de schakelaars Ingeschakeld en Blokkeren"><figcaption><p>Validatie en blokkering per documenttype.</p></figcaption></figure>
 
 Het tabblad **Regels en beleid** bevat van boven naar beneden: de tabel **Validatie voor elk documenttype**, de kaart **Validatie-instellingen**, de kaarten **Geaccepteerde XRechnung-versies** en **Geaccepteerde ZUGFeRD / Factur-X profielen**, de uitleg **Wat betekenen deze ernstgraden?** en de regeltabel met alle regels.
 

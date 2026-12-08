@@ -1,24 +1,20 @@
 # 验证报告
 
-> 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。
-
-> 界面中的“线”指 XML 行号；本指南使用“行”。
-
 当 DocBits 拒绝一张电子发票时，您可以准确了解原因。**验证报告**会以通俗易懂的语言列出每项校验问题，告诉您需要修正什么，并显示下一步操作。您可以从文档中打开报告，而不是从设置中打开。查找报告的界面请参阅[被拒绝电子发票的错误界面](validation-error-screen.md)。
 
 本页面向处理发票的人员。管理员会在[电子发票验证](./)页面设置规则，并按文档类型选择检查失败时是否阻止发票，详见[按文档类型验证](validation-per-document-type.md)。
 
 ## 文档出现错误时
 
-如果该文档类型的验证已**on**且设为**blocking**，那么出现阻止处理的校验问题的发票状态会变为**Error**。被校验器本身拒绝的发票则带有专门的电子发票校验状态，参见[被拒绝电子发票的错误界面](validation-error-screen.md)。从仪表板打开文档。错误视图左侧显示 XML，右侧显示原因。
+如果该文档类型的验证已**启用**且设为**阻塞**，那么出现阻止处理的校验问题的发票状态会变为**Error**。被校验器本身拒绝的发票则带有专门的电子发票校验状态，参见[被拒绝电子发票的错误界面](validation-error-screen.md)。从仪表板打开文档。错误视图左侧显示 XML，右侧显示原因。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names."><figcaption><p>完全虚构的示例发票错误界面。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="错误视图：发票的 XML 和带有下一步的第一个阻止性校验问题。示例发票使用虚构名称。"><figcaption><p>完全虚构的示例发票错误界面。</p></figcaption></figure>
 
 右侧卡片会显示拒绝发票的层级（例如 **L3 · Business Rules**）、规则代码（例如 `BR-CO-26`）、简短说明和**Next step**。选择**View validation details**以打开完整报告。
 
 ## 阅读报告
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-zh.png" alt="The top of the report: file data, the verdict and the result for each level"><figcaption><p>虚构示例发票的报告，包含文件信息和检查结果。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-zh.png" alt="报告顶部：文件信息、判定结果和各级别的结果"><figcaption><p>虚构示例发票的报告，包含文件信息和检查结果。</p></figcaption></figure>
 
 报告开头列出文件信息：
 
@@ -53,7 +49,7 @@
 
 ## 校验问题
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-zh.png" alt="Each finding has a code, a level, a text you can read and a hint how to fix it"><figcaption><p>每个校验问题都包含代码、级别、可读文本和修正提示。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-zh.png" alt="每项校验问题都有代码、级别、可读文本和修正提示"><figcaption><p>每个校验问题都包含代码、级别、可读文本和修正提示。</p></figcaption></figure>
 
 每项校验问题占一行：
 

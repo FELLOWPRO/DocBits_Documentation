@@ -1,12 +1,10 @@
 # 被拒绝电子发票的错误界面
 
-> 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。
-
 本页面向所有处理发票的人员；管理员可通过它了解在检查失败时用户会看到什么。它之所以放在这里，是因为其内容取决于文档类型的验证设置。
 
 上传有误的电子发票时，DocBits 不会丢弃它。文档的状态会变为 **Error**，错误界面会告诉您问题所在、出现的位置以及接下来该怎么做。本页展示两个示例：格式不正确的 XML 文件，以及违反业务规则的发票。
 
-> 只有在该文档类型已启用验证且验证设为**blocking**时，发票的状态才会变为 **Error**。请参阅[按文档类型验证](validation-per-document-type.md)。
+> 只有在该文档类型已启用验证且验证设为**阻塞**时，发票的状态才会变为 **Error**。请参阅[按文档类型验证](validation-per-document-type.md)。
 
 被校验器拒绝的电子发票带有自己的电子发票校验状态，而不是简单的 **Error**。仪表板上的状态徽章会附加一个工具提示，说明文档停止的原因，因此在筛选文档列表时可以把被拒绝的发票与其他错误区分开。错误界面和下方的报告在两种情况下相同。
 
@@ -14,7 +12,7 @@
 
 供应商发送的 XML 文件中，结束标签与开始标签不匹配。该文件无法读取，因此 DocBits 会在第一个检查 **L1 · Well-formedness**处停止。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-zh.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>虚构 XML 文件的错误界面；结束标签已被故意损坏。 此版本的部分界面文字仍可能使用英语或存在翻译错误。本指南解释正确含义；截图保留实际界面文字。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-zh.png" alt="损坏 XML 文件的错误界面。XML 中出错的行已被标记。"><figcaption><p>虚构 XML 文件的错误界面；结束标签已被故意损坏。</p></figcaption></figure>
 
 界面分为两部分：
 
@@ -23,7 +21,7 @@
 
 选择 **View validation details**，打开完整的[验证报告](validation-report.md)。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-zh.png" alt="The report of the damaged file: one error at level 1 Syntax, with the technical message and the position"><figcaption><p>损坏文件的报告：第 1 层语法的一个错误，包含技术消息和位置。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-zh.png" alt="损坏文件的报告：第 1 层语法的一个错误，包含技术消息和位置"><figcaption><p>损坏文件的报告：第 1 层语法的一个错误，包含技术消息和位置。</p></figcaption></figure>
 
 报告会指出准确位置（此处为第 5 行、第 4081 列），并提供 XML 解析器的技术消息。选择 **Show in XML** 可跳转到该行。**How to fix** 提示建议您向发送方索取修正后的文件。
 
@@ -31,7 +29,7 @@
 
 XML 本身没有问题，但缺少必填字段。例如，发票中没有卖方标识符、没有注册标识符，也没有增值税号，因此无法识别卖方（规则 `BR-CO-26`）。解决办法是向供应商索取至少包含其中一项的发票。
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>完全虚构的示例发票的错误界面：层级 L3 · Business Rules、规则代码和一个下一步。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="业务规则错误的错误界面：层级 L3 · Business Rules、规则代码和下一步"><figcaption><p>完全虚构的示例发票的错误界面：层级 L3 · Business Rules、规则代码和一个下一步。</p></figcaption></figure>
 
 卡片会显示层级 **L3 · Business Rules** 和代码 `BR-CO-26`。报告中列出了该发票的所有校验问题，请参阅[验证报告](validation-report.md)。
 

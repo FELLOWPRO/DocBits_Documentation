@@ -36,7 +36,7 @@ Accedere nella pagina di login di DocBits per aprire la dashboard.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Pagina di accesso a DocBits aperta dal servizio locale"><figcaption></figcaption></figure>
 
-Attivare Doc Scan nelle impostazioni, sotto Moduli.
+Attivare Doc Scan come amministratore in **Impostazioni → Elaborazione documenti → Modulo → Document Integration → Document Type**: attivare l'interruttore **Document scan**. Si apre prima una finestra di abbonamento; l'interruttore resta disattivato finché non si conferma. Solo gli amministratori dell'organizzazione possono modificare questa impostazione. Senza l'interruttore, il pulsante **Scan Document** non è disponibile nel dashboard.
 
 <figure><img src="../../../../.gitbook/assets/image (210).png" alt="Impostazione del modulo Doc Scan"><figcaption></figcaption></figure>
 

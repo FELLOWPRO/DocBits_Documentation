@@ -94,7 +94,7 @@ Con **Comportamento predefinito**, le attività aperte restano aperte quando un 
 
 1. Vai su **Impostazioni**.
 2. Seleziona **Elaborazione dei documenti** (gruppo **Elaborazione dei documenti** della barra laterale).
-3. Seleziona **Modulo**.
+3. Seleziona **Modulo** e apri **Document Integration**.
 4. Apri la sezione **Tipo di documento**.
 5. Attiva **Attività e notifiche**.
 6. (Facoltativo) Attiva **Conteggio attività nel cruscotto** per mostrare l'icona delle attività nel cruscotto.

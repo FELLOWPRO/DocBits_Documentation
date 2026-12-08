@@ -96,11 +96,15 @@ Per il **Costruttore di layout** vedi il [Layout Manager](../layout-manager/READ
 
 ## Verifica fiscale Vertex
 
-La scheda **Verifica fiscale Vertex** contiene **Verifica fiscale del vertice di progettazione**. Apre il Costruttore di layout per il modulo che gli utenti vedono quando DocBits confronta l'imposta del fornitore con l'imposta calcolata da Vertex. Vedi [Verifica fiscale Vertex](vertex-tax-verification.md) per l'integrazione, la tolleranza e il risultato.
+Per il tipo di documento Fattura, espandi la scheda **Verifica fiscale Vertex** e usa **Verifica fiscale del vertice di progettazione** per aprire il Costruttore di layout del modulo di verifica. Il modulo definisce i campi mostrati accanto al confronto tra l'imposta del fornitore e l'imposta Vertex.
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-it.png" alt="Scheda Verifica fiscale Vertex per il tipo di documento Fattura con il suo collegamento di progettazione"><figcaption><p>Scheda Verifica fiscale Vertex nelle Altre impostazioni della fattura, con il collegamento di progettazione.</p></figcaption></figure>
+
+L'interruttore **Vertex Tax Integration** si trova in **Settings → Third-party integrations → Vertex Tax** (la scheda **Vertex Tax Integration** in **Settings → Module → Order & Finance** rimanda soltanto lì). Vedi [Verifica fiscale Vertex](vertex-tax-verification.md) per la configurazione dell'integrazione, il trigger **Before Export** o **Before Approval**, le impostazioni di tolleranza e la schermata del risultato della verifica.
 
 ## Validazione della fattura elettronica
 
-La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Usala quando ricevi fatture elettroniche e vuoi intercettare subito quelle non valide; informare il fornitore è facoltativo, quindi verifica che i tuoi fornitori debbano ricevere tali messaggi prima di attivarlo. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules.md).
+La scheda **Validazione della fattura elettronica** attiva la convalida delle fatture elettroniche in arrivo e ti permette di decidere se il fornitore viene informato quando una fattura viene rifiutata. Usala quando ricevi fatture elettroniche e vuoi intercettare subito quelle non valide; informare il fornitore è facoltativo, quindi verifica che i tuoi fornitori debbano ricevere tali messaggi prima di attivarlo. Vedi [Validazione della fattura elettronica](../../../document-processing/e-documents/validation-rules/).
 
 ## Estrazione della tabella
 

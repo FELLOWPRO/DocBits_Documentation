@@ -2,35 +2,37 @@
 
 ## Panoramica
 
-L’opzione **Auto Export if PO matched 100%**, nel modulo degli ordini di acquisto (PO), consente a una corrispondenza completa con il PO di autorizzare l’avanzamento della fattura o del documento corrente verso l’esportazione automatica. L’ordine di acquisto è il riferimento di confronto; questa opzione non esporta l’ordine stesso.
+L'interruttore **Auto Export if PO matched 100%** decide se l'**Auto Match** nella schermata di PO Matching può esportare anche la fattura. È un interruttore valido per tutta l'organizzazione ed è disattivato finché non lo attivi. L'ordine di acquisto è solo il riferimento di confronto; questa impostazione non esporta l'ordine di acquisto stesso.
 
 ## Funzionamento
 
-Quando è attiva, viene verificato il risultato dell’abbinamento del documento corrente al PO. Una corrispondenza del 100% soddisfa questa condizione, ma non garantisce un’esportazione immediata. La convalida del documento, il flusso di esportazione configurato, le approvazioni necessarie e le attività in sospeso possono ancora bloccare o ritardare l’esportazione. Una corrispondenza incompleta blocca normalmente l’esportazione automatica in base a questa condizione. Un attributo separato del tipo di documento, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, può consentire lo stato `NO_MATCHABLE_PO_LINES`; non fa parte della pagina Modulo e non autorizza in generale gli altri stati di abbinamento incompleto.
+Con l'interruttore **attivo**, l'apertura della schermata di PO Matching per una fattura (dal pulsante **PO** nella schermata di validazione o dal dashboard) avvia automaticamente l'abbinamento. Se il risultato è una corrispondenza completa (o lo stato «nessuna riga d'ordine abbinabile») e non c'è alcun importo in sospeso, DocBits esporta subito la fattura, senza un altro clic. Con l'interruttore **disattivato**, questa azione non esporta nulla; l'utente controlla l'abbinamento ed esporta manualmente. Il controllo viene applicato anche sul server: una richiesta di esportazione che si basa sull'Auto Match viene rifiutata finché l'interruttore è disattivato.
+
+L'interruttore **non** cambia l'esportazione automatica durante l'importazione o in un workflow DocFlow. In quei casi decidono il risultato del PO Matching e le impostazioni del tipo di documento. Per un tipo di documento, il permesso **Auto Match and Export permission** (tipo di documento **More settings → Purchase Order**) è un secondo controllo per questa azione: controlla entrambi quando una fattura non viene esportata come previsto.
 
 {% hint style="warning" %}
-Quando questa opzione è attiva, le fatture che soddisfano le condizioni vengono esportate senza un ulteriore controllo manuale dell’abbinamento al PO. Assicurati che i tuoi criteri di abbinamento siano affidabili prima di attivarla. L’opzione è disattivata finché non la attivi.
+Quando questa opzione è attiva, le fatture che soddisfano le condizioni vengono esportate senza un ulteriore controllo manuale dell'abbinamento al PO. Assicurati che i tuoi criteri di abbinamento siano affidabili prima di attivarla. L'impostazione è disattivata finché non la attivi.
 {% endhint %}
 
 ## Vantaggi
 
-Meno passaggi manuali per le fatture completamente abbinate al PO che soddisfano anche gli altri requisiti. I tempi dipendono dalle altre condizioni del flusso.
+Meno passaggi manuali per le fatture che corrispondono completamente al proprio PO: abbinamento ed esportazione avvengono in un'unica azione.
 
 ## Utilizzo
 
 1. **Attivare la funzione:**
-   * Aprire **Impostazioni** → **Elaborazione documenti** → **Modulo** → **Ordine di acquisto** (gruppo **Elaborazione documenti** della barra laterale).
-   * Attivare il selettore **Auto Export if PO matched 100%**.
+   * Aprire **Settings** → **Module** → **Order & Finance** → **Purchase Order** (gruppo **Document Processing** della barra laterale). Solo gli amministratori possono aprire questa pagina.
+   * Attivare **Auto Export if PO matched 100%** con l'interruttore. Viene salvato subito; non c'è un pulsante **Save**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
 
-2. **Monitorare l’elaborazione:**
-   * Controllare gli stati di abbinamento, convalida ed esportazione della fattura corrente.
-   * Se non viene esportata nonostante una corrispondenza del 100%, verificare la configurazione di esportazione, le approvazioni e le attività in sospeso.
+2. **Monitorare l'elaborazione:**
+   * Aprire la schermata di PO Matching di una fattura e controllare lo stato di abbinamento ed esportazione.
+   * Se non viene esportata nonostante una corrispondenza del 100%, verificare la configurazione di esportazione del tipo di documento, l'**Auto Match and Export permission** e le attività in sospeso.
 3. **Verificare la configurazione:**
    * Assicurarsi che i criteri di abbinamento e le impostazioni di esportazione corrispondano al flusso previsto.
    * Esaminare regolarmente le fatture esportate e le eccezioni.
 
 ## Quando utilizzarla
 
-Usala per volumi elevati di acquisti ricorrenti con quantità e prezzi coerenti, ad esempio consegne periodiche degli stessi fornitori, e quando le fatture idonee devono avanzare automaticamente dopo il soddisfacimento di tutte le condizioni richieste.
+Usala per volumi elevati di acquisti ricorrenti con quantità e prezzi coerenti, ad esempio consegne periodiche degli stessi fornitori, e quando le fatture completamente abbinate devono essere esportate senza un ulteriore controllo. L'interruttore è pensato per un amministratore finanziario che si fida delle regole di PO Matching.

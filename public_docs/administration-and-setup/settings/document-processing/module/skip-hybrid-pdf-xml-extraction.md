@@ -35,7 +35,7 @@ Per le organizzazioni UE/Germania, lasciare questa impostazione **disattivata**.
 1. **Aprire l'impostazione**:
    * Vai su **Impostazioni**.
    * Seleziona **Elaborazione documenti**.
-   * Seleziona **Modulo**.
+   * Seleziona **Modulo** e apri **Document Integration**.
    * Apri la sezione **Tipo di documento**.
    * Trova **Salta l'estrazione XML dai PDF ibridi** e attiva l'interruttore.
 2. **Scegliere la modalità**:

@@ -14,14 +14,10 @@ Per abilitare la funzione, seguire questi passaggi:
 
 1. **Aprire Impostazioni**:
    * Dalla dashboard, andare su **Impostazioni**.
-   * Selezionare **Elaborazione documenti** (gruppo **Elaborazione documenti** della barra laterale) e poi **Modulo**.
+   * Selezionare **Elaborazione documenti** (gruppo **Elaborazione documenti** della barra laterale), poi **Modulo** e aprire **Document Integration**.
 2. **Abilitare la funzione**:
-   * Scorrere fino all'opzione **Estrazione di codici a barre / QR**.
-   *   Spostare il cursore per abilitare l'estrazione.\
-       \
-
-
-       <figure><img src="../../../../../.gitbook/assets/image (445).png" alt=""><figcaption></figcaption></figure>
+   * Nella scheda **Document Type** individuare l'opzione **Bar-Code/QR Code extraction**.
+   * Spostare il cursore per abilitarla. Compare il campo **Select**: scegliere i tipi di codice che DocBits deve leggere.
 
 ## **Tipi di codice supportati**
 

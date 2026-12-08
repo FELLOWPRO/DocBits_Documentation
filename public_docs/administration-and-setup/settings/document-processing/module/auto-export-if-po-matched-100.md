@@ -2,11 +2,13 @@
 
 ## Overzicht
 
-De instelling **Auto Export if PO matched 100%** in de module voor inkooporders (PO) bepaalt of een volledige overeenkomst met de PO de huidige factuur of het huidige document kan laten doorgaan naar automatische export. De inkooporder is de vergelijkingsreferentie; deze instelling exporteert de inkooporder zelf niet.
+De schakelaar **Auto Export if PO matched 100%** bepaalt of **Auto Match** op het Purchase Order-matchingscherm de factuur ook mag exporteren. Het is een schakelaar voor de hele organisatie en staat uit tot u hem inschakelt. De inkooporder is alleen de vergelijkingsreferentie; deze instelling exporteert de inkooporder zelf niet.
 
 ## Werking
 
-Als de instelling actief is, wordt het resultaat van de PO-matching van het huidige document gecontroleerd. Een overeenkomst van 100% voldoet aan deze matchvoorwaarde, maar garandeert geen onmiddellijke export. Documentvalidatie, het geconfigureerde exportproces, vereiste goedkeuringen en openstaande taken kunnen de export nog blokkeren of vertragen. Een onvolledige overeenkomst blokkeert automatische export normaal op grond van deze voorwaarde. Een afzonderlijk attribuut van het documenttype, `ALLOW_AUTO_EXPORT_FOR_NON_MATCHABLE_PO_LINES`, kan de status `NO_MATCHABLE_PO_LINES` toestaan; het maakt geen deel uit van de pagina Module en geeft andere onvolledige matches niet algemeen vrij voor export.
+Als de schakelaar **aan** staat, start het openen van het Purchase Order-matchingscherm voor een factuur (via de knop **PO** in het validatiescherm of via het dashboard) automatisch de match. Is het resultaat een volledige match (of de status "no matchable PO lines") en staat er geen bedrag open, dan exporteert DocBits de factuur direct, zonder nog een klik. Als de schakelaar **uit** staat, exporteert deze actie niets; de gebruiker controleert de match en exporteert handmatig. De controle wordt ook op de server afgedwongen: een exportverzoek dat op Auto Match steunt, wordt geweigerd zolang de schakelaar uit staat.
+
+De schakelaar wijzigt **niet** het automatisch exporteren tijdens het importeren of in een DocFlow-workflow. Daar beslissen het PO-matchresultaat en de instellingen van het documenttype. Voor een documenttype is het recht **Auto Match and Export permission** (documenttype **More settings → Purchase Order**) een tweede regeling voor deze actie; controleer dus beide als een factuur niet wordt geëxporteerd zoals verwacht.
 
 {% hint style="warning" %}
 Wanneer deze optie aan staat, worden facturen die aan de voorwaarden voldoen geëxporteerd zonder verdere handmatige controle van de PO-match. Zorg dat uw PO-matchcriteria betrouwbaar zijn voordat u de optie inschakelt. De instelling staat uit, tenzij u haar inschakelt.
@@ -14,21 +16,20 @@ Wanneer deze optie aan staat, worden facturen die aan de voorwaarden voldoen ge�
 
 ## Voordelen
 
-Minder handmatige stappen voor facturen die volledig overeenkomen met hun PO en aan de overige verwerkingsvereisten voldoen. Het moment van export hangt af van de andere procesvoorwaarden.
+Minder handmatige stappen voor facturen die volledig met hun PO overeenkomen: de match en de export gebeuren in één actie.
 
 ## Gebruik
 
 1. **Functie inschakelen:**
-   * Ga naar **Settings** → **Document Processing** → **Module** → **Purchase Order** (zijbalkgroep **Documentverwerking**).
-   * Zoek de schakelaar **Auto Export if PO matched 100%** en zet deze aan.
+   * Ga naar **Settings** → **Module** → **Order & Finance** → **Purchase Order** (zijbalkgroep **Documentverwerking**). Alleen beheerders kunnen deze pagina openen.
+   * Zet de schakelaar **Auto Export if PO matched 100%** aan. Hij wordt direct opgeslagen; er is geen **Save**-knop.
 2. **Verwerking volgen:**
-   * Controleer de match-, validatie- en exportstatus van de huidige factuur.
-   * Wordt deze ondanks een overeenkomst van 100% niet geëxporteerd, controleer dan de exportconfiguratie, vereiste goedkeuringen en openstaande taken.
+   * Open het Purchase Order-matchingscherm voor een factuur en controleer de match- en exportstatus.
+   * Wordt de factuur ondanks een overeenkomst van 100% niet geëxporteerd, controleer dan de exportconfiguratie van het documenttype, de **Auto Match and Export permission** en openstaande taken.
 3. **Configuratie controleren:**
-   * Controleer of de matchcriteria en exportinstellingen bij het gewenste proces passen.
+   * Controleer of de PO-matchcriteria en exportinstellingen bij het gewenste proces passen.
    * Beoordeel regelmatig de geëxporteerde facturen en uitzonderingen.
 
 ## Wanneer gebruiken?
 
-Gebruik het voor grote aantallen routinematige inkopen waarbij hoeveelheden en prijzen consistent zijn, bijvoorbeeld terugkerende leveringen van dezelfde leveranciers, en waarbij geschikte facturen automatisch moeten doorgaan zodra aan alle vereiste voorwaarden is voldaan.
-
+Gebruik het voor grote aantallen routinematige inkopen waarbij hoeveelheden en prijzen consistent zijn, bijvoorbeeld terugkerende leveringen van dezelfde leveranciers, en waarbij volledig gematchte facturen zonder verdere controle moeten worden geëxporteerd. De schakelaar is bedoeld voor een financieel beheerder die de PO-matchingregels vertrouwt.

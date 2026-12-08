@@ -1,64 +1,43 @@
 # Annotatiemodus
 
-## Overzicht
+Met de annotatiemodus plaatst u tijdens de validatie notities rechtstreeks op een document. U kunt een notitie bewerken, verplaatsen of verwijderen voordat u een geannoteerde PDF downloadt. Uw beheerder moet de functie eerst voor de organisatie inschakelen. Bevat een document annotaties, dan worden ze meegestuurd bij het **exporteren naar IDM**.
 
-De instelling **Annotatiemodus** stelt gebruikers in staat om annotaties rechtstreeks op de PDF te maken en te beheren. Als een document annotaties bevat, worden deze opgenomen bij het exporteren naar IDM.
+## Annotatiemodus inschakelen
 
-## Locatie
+Een beheerder opent **Settings → Document Processing → Module → Document Integration → Document Type** en schakelt **Annotation Mode** in. Ziet u tijdens de validatie de annotatieknop niet, vraag dan een beheerder deze instelling en uw toegang te controleren.
 
-Je kunt deze instelling vinden onder: **Instellingen → Documentverwerking → Module → Documenttype → Annotatiemodus**
+<figure><img src="../../../../.gitbook/assets/dbdc-123-annotation-settings-en-20261101.png" alt="Huidige Engelse sectie Document Type met Workflow Builder en Annotation Mode ingeschakeld"><figcaption><p>De kaart Document Type onder Settings → Document Processing → Module → Document Integration. In dit voorbeeld is Annotation Mode ingeschakeld.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FHNnNsYz9tcEbr4GXr11s%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224104758.jpg%3Falt%3Dmedia%26token%3Dedd16bcd-d4f9-425c-a648-8b406f81e9a4\&width=768\&dpr=4\&quality=100\&sign=f1772756\&sv=2)
+{% embed url="https://youtu.be/ay0gGtwlqRE" %}
+DocBits Annotation Mode Tutorial: Add Notes in Validation & Download With/Without Annotations
+{% endembed %}
 
-## Hoe de Annotatiemodus te Gebruiken
+## Een notitie toevoegen tijdens de validatie
 
-### 1. Annotatiemodus Inschakelen
+1. Open het document in het [validatiescherm](../../../../end-user-and-partner-section/end-user-section/validation-screen/README.md).
+2. Selecteer de **spraakballon** in de werkbalk aan de rechterkant. De tooltip zegt **Activate annotation-mode**. Selecteer hem nogmaals om de annotatiemodus te verlaten.
+3. Sleep over het deel van de PDF waar de notitie moet komen. Naast het geselecteerde gebied verschijnt een kleine werkbalk.
+4. Selecteer de **pen** om **Create/Edit Annotation** te openen. Voer de notitie in bij **Annotation-Text**. U kunt lettertype en grootte kiezen, **vet** of *cursief* gebruiken en de **Text-Color** instellen. **Cancel** sluit de dialoog zonder de tekst toe te passen; **Save** past de tekst toe op de geselecteerde annotatie.
+5. Gebruik de **diskette**-knop op de annotatiewerkbalk om uw wijziging op te slaan. Gebruik de **prullenbak**-knop om de annotatie te verwijderen als ze niet meer nodig is.
 
-* Navigeer naar het **Validatiescherm**.
-* Klik op het **spraakballon**-icoon aan de rechterkant om de Annotatiemodus in te schakelen.
+<figure><img src="../../../../.gitbook/assets/annotation-mode-toolbar-en.png" alt="Spraakballonknop in de validatiewerkbalk om de annotatiemodus te openen"><figcaption><p>Open de annotatiemodus via de validatiewerkbalk.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FAIQdTYrAOgceAtUu0PNf%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224105047.jpg%3Falt%3Dmedia%26token%3D3e79f03b-205e-4e89-96e6-76fd24678b7f\&width=768\&dpr=4\&quality=100\&sign=9dc03134\&sv=2)
+<figure><img src="../../../../.gitbook/assets/annotation-mode-edit-toolbar-en.png" alt="Annotatiewerkbalk met pen om te bewerken, diskette om op te slaan en prullenbak om te verwijderen"><figcaption><p>De werkbalk verschijnt nadat u een gebied op de PDF hebt geselecteerd.</p></figcaption></figure>
 
-### 2. Een Annotatie Maken
+<figure><img src="../../../../.gitbook/assets/annotation-mode-dialog-en.png" alt="Dialoog Create/Edit Annotation met lettertype, grootte, vet, cursief, tekstkleur, tekstvak, Cancel en Save"><figcaption><p>Schrijf en opmaak de notitie in de annotatiedialoog.</p></figcaption></figure>
 
-* Selecteer een gebied op de PDF waar je een annotatie wilt plaatsen.
-* Klik op het **pen**-icoon om tekst te schrijven.
-* Klik op het **document**-icoon om de annotatie op te slaan.
-* Klik op het **prullenbak**-icoon om de annotatie te verwijderen.
+<figure><img src="../../../../.gitbook/assets/annotation-mode-dialog-filled-en.png" alt="Annotatiedialoog met de voorbeeldtekst Please check this amount entered before saving"><figcaption><p>Controleer de notitie voordat u Save selecteert.</p></figcaption></figure>
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FTdV1fsLkhBYNhAhIMlik%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224105556.jpg%3Falt%3Dmedia%26token%3D751ffda3-3511-4b25-bb18-9c60f6c535eb\&width=768\&dpr=4\&quality=100\&sign=d7e00cfe\&sv=2)
+## Een bestaande notitie beheren
 
-*   Pas de tekst aan met:
+Selecteer in de annotatiemodus een notitie om de bijbehorende werkbalk te tonen. Gebruik de **pen** om tekst of opmaak te wijzigen, sleep de geselecteerde notitie om haar te verplaatsen of gebruik de **prullenbak** om haar te verwijderen. U kunt in hetzelfde document meerdere annotaties maken. Annotaties zijn alleen zichtbaar zolang de annotatiemodus is ingeschakeld en verschijnen op de PDF nadat ze zijn opgeslagen. De spraakballonknop laat niet zien of een document al notities heeft; schakel de annotatiemodus in om ze te zien.
 
-    * **Grootte** aanpassing
-    * **Vet**
-    * _**Cursief**_
-    * **Kleur**
-    * **Lettertype selectie**
+<figure><img src="../../../../.gitbook/assets/annotation-mode-saved-en.png" alt="Opgeslagen Engelse voorbeeldnotitie op een synthetische factuur met knoppen voor bewerken, opslaan en verwijderen eronder"><figcaption><p>Een opgeslagen notitie blijft in de annotatiemodus zichtbaar op het document.</p></figcaption></figure>
 
-    ![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FMkAobvoRelI0VejPIgbW%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224105351.jpg%3Falt%3Dmedia%26token%3Df33f2f0a-4d1b-4bc4-a010-41e3bf1ac7df\&width=768\&dpr=4\&quality=100\&sign=2192f5a3\&sv=2)
+Annotaties zijn ook beschikbaar tijdens de [documentgoedkeuring](../../global-settings/document-types/more-settings/approval/README.md), waar u ze kunt bekijken, toevoegen en wijzigen. Voor de uitvoer via Infor IDM, zie [Exporteren naar IDM](../../../../infor-integration-and-configuration/exporting-to-infor/exporting-to-idm.md).
 
-### 3. Annotaties Beheren
+## De originele of geannoteerde PDF downloaden
 
-* **Verplaats een annotatie** door de linkermuisknop ingedrukt te houden en te slepen.
-* **Maak meerdere annotaties** binnen hetzelfde document.
-* **Annotaties zijn alleen zichtbaar** wanneer de Annotatiemodus is ingeschakeld.
-* Annotaties **worden opgenomen** bij het exporteren van het document naar **IDM.**
-* Als een document annotaties bevat, zal het **spraakballon-icoon** een klein **uitroepteken** tonen om hun aanwezigheid aan te geven.
+Open op het **Dashboard** het actiemenu met de drie puntjes van het document. Kies **Download** voor de originele PDF of **Download annotated PDF** voor de versie met opgeslagen notities. De geannoteerde optie verschijnt nadat een annotatie is opgeslagen. Het menu biedt ook **Validate** (het validatiescherm openen), **Assign to** (een persoon kiezen), **Document flow** (de [documentstroom](../../../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) bekijken), **Restart** (het document opnieuw verwerken), **Document Logs** (activiteit bekijken) en **Delete** (het document verwijderen). Gebruik deze acties alleen als u het document wilt wijzigen of inspecteren.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FgpoMvEHMfN4rQHzQ7vR2%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224105935.jpg%3Falt%3Dmedia%26token%3D981d4c25-80e8-4e11-ab06-cf2663bf815f\&width=768\&dpr=4\&quality=100\&sign=5f51c005\&sv=2)
-
-<mark style="color:red;">**Opmerking**</mark>**:** Annotaties kunnen ook rechtstreeks binnen het **Goedkeuringsscherm** worden bekeken, toegevoegd en gewijzigd, zodat gebruikers de nodige aanpassingen kunnen maken tijdens het goedkeuringsproces.
-
-### 4. PDF's Downloaden met of zonder Annotaties
-
-* Als een document annotaties heeft, kun je ervoor kiezen om de PDF met of zonder de annotaties te downloaden.
-* Om dit te doen, ga naar het **Dashboard**.
-* Klik op de **drie stippen** in de **Actie**-kolom.
-* Selecteer een van de twee beschikbare downloadopties:
-  * **Downloaden met Annotaties**
-  * **Downloaden zonder Annotaties**
-
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252FL5WHYoX2o80Pzn4eTGcj%252FiScreen%2520Shoter%2520-%2520Google%2520Chrome%2520-%2520250224115302.jpg%3Falt%3Dmedia%26token%3D3cbdf1d3-f8e1-41ae-adb3-12a0c85767ad\&width=768\&dpr=4\&quality=100\&sign=9dcd165f\&sv=2)
-
-Door de Annotatiemodus in te schakelen en te gebruiken, kunnen gebruikers efficiënt annotaties toevoegen, bewerken en beheren rechtstreeks op PDF's, wat de samenwerking en beoordeling van documenten verbetert.
+<figure><img src="../../../../.gitbook/assets/annotation-mode-download-menu-en.png" alt="Actiemenu op het dashboard met Download voor de originele PDF en Download annotated PDF voor de opgeslagen notities"><figcaption><p>Kies in het actiemenu van het document de PDF-versie die u nodig hebt.</p></figcaption></figure>

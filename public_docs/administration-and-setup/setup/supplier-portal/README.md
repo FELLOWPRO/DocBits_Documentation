@@ -14,9 +14,9 @@ Een beheerder legt de portaaloptie en abonnementkeuze uit, bereidt een uitnodigi
 
 ## Admin: het portaal activeren
 
-1. Open in de instellingen de modules en selecteer **Documentintegratie**.
-2. Open **Verzending & Leverancier** en schakel **Leveranciersportaal** in.
-3. Verschijnt er een activeringsvenster? Controleer het getoonde abonnement en bevestig de gewenste activering.
+1. Ga naar **Instellingen → Documentverwerking → Module → Documentintegratie** (zijbalkgroep **Documentverwerking**).
+2. Open de kaart **Verzending & Leverancier** en schakel **Leveranciersportaal** in.
+3. Zodra u de schakelaar inschakelt, opent een abonnementsvenster. Controleer het getoonde abonnement en bevestig; de instelling wordt pas opgeslagen nadat u bevestigt. Uitschakelen wordt direct opgeslagen.
 
 <figure><img src="../../../.gitbook/assets/dbdc-49-module-nl-20261031.png" alt="Echte Nederlandse Dev-weergave van Verzending &amp; Leverancier: Leveranciersportaal is al ingeschakeld in deze testorganisatie. De schakelaar is voor de opname niet gewijzigd."><figcaption><p>Echte Nederlandse Dev-weergave van Verzending &amp; Leverancier: Leveranciersportaal is al ingeschakeld in deze testorganisatie. De schakelaar is voor de opname niet gewijzigd.</p></figcaption></figure>
 
@@ -61,7 +61,7 @@ Open het leveranciersbeheer. Controleer vóór een uitnodiging het bedrijf, de l
 
 ## Admin: details vanuit het leveranciersdashboard openen
 
-Interne medewerkers kunnen via een leveranciersrij in het dashboard de detailweergave openen. Deze bevat dezelfde zes onderdelen die de leverancier invult en toont de status. Hier kunnen medewerkers de ingediende informatie controleren, bijhouden en de bijbehorende goedkeuring uitvoeren. Voor deze opnamen is geen rij van een bestaande leverancier geopend.
+Interne medewerkers kunnen via een leveranciersrij in het dashboard de detailweergave openen. Deze bevat dezelfde zes onderdelen die de leverancier invult en toont de status. Hier kunnen medewerkers de ingediende informatie controleren, bijhouden en de bijbehorende goedkeuring uitvoeren.
 
 ## Leverancier: registreren en DocBits openen
 
@@ -72,5 +72,3 @@ De leverancier opent de uitnodiging, maakt het bedoelde eigen account aan of geb
 ## Toegang en status begrijpen
 
 Portaal geactiveerd, uitnodiging verstuurd, registratie voltooid en goedkeuring verleend zijn verschillende toestanden. Een leveranciersrecord of opgeslagen stamgegevens bewijzen niet dat de portaaltoegang gereed is. De leveranciersweergave volgt de toegewezen rechten en verschilt van de interne adminweergave.
-
-De opnamen zijn gemaakt met het geautoriseerde Dev-testaccount en de Nederlandse interface. De leesverzoeken van de interface en lijsten, de zichtbare bedieningselementen en de ongewijzigd geannuleerde formulieren zijn gecontroleerd. Portaalinstellingen en kolomselecties zijn niet opgeslagen; er zijn geen leveranciers aangemaakt of gewijzigd en geen uitnodigingen, registraties of goedkeuringen uitgevoerd. Zoek- en filterresultaten en e-mailbezorging zijn hiermee niet functioneel getest. De bestaande video blijft behouden; er is geen nieuwe beoordeling van audio, taal of synchronisatie uitgevoerd.

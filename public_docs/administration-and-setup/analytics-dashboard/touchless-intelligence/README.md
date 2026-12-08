@@ -39,14 +39,14 @@ Deze leervoorbeelden verklaren functies van het rapport. Een aanbeveling of voor
 
 ## Rapportinstellingen
 
-Het rapport leest vier organisatie-instellingen die een beheerder onderhoudt onder **Settings → Module → Dashboards & Analytics**. Ze bepalen het doel en de kostenweergave; een leeg veld betekent dat DocBits de standaardwaarde gebruikt.
+Het rapport leest vier organisatie-instellingen die een beheerder onderhoudt onder **Settings → Document Processing → Module → Dashboards & Analytics** (kaart **Dashboards**). De velden worden getoond zolang **Analytics dashboard** aan staat. Ze bepalen het doel en de kostenweergave; een leeg veld betekent dat DocBits de standaardwaarde gebruikt.
 
 | Instelling | Standaard | Waar het invloed op heeft |
 | --- | --- | --- |
-| Touchless target | 70 % | Het aandeel documenten dat zonder verwerkingsingreep zou moeten passeren. Het rapport gebruikt dit als doelmarkering in de grafiek van het percentage. |
+| Touchless target (pure rate) | 70 % | Het aandeel documenten dat zonder verwerkingsingreep zou moeten passeren. Het rapport gebruikt dit als doelmarkering in de grafiek van het percentage. |
 | Minutes per AP intervention | 6 min | De tijd die een AP-medewerker nodig heeft om één document te corrigeren en vrij te geven. |
-| Hourly cost | 40 | De kosten van één uur AP-werk in de valuta hieronder. |
-| Currency | EUR | De valuta van de kostenweergave, als drieletterige ISO 4217-code zoals `EUR`, `CHF` of `USD`. DocBits bewaart de code in hoofdletters en weigert een waarde die geen valutacode is, zodat een typefout het rapport niet kan bereiken. |
+| Cost per AP hour | 40 | De kosten van één uur AP-werk in de valuta hieronder. |
+| Currency (ISO code) | EUR | De valuta van de kostenweergave, als drieletterige ISO 4217-code zoals `EUR`, `CHF` of `USD`. DocBits bewaart de code in hoofdletters en weigert een waarde die geen valutacode is, zodat een typefout het rapport niet kan bereiken. |
 
 De API controleert de bewaarde waarden opnieuw en gebruikt de standaardwaarde voor een waarde waarmee hij niet kan werken.
 

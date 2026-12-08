@@ -2,119 +2,198 @@
 
 <figure><img src="../../../../.gitbook/assets/site-extra-modules-order-finance-nl.png" alt="Modules voor orders en financiën, weergegeven in hun bestaande instelling."><figcaption><p>Modules voor orders en financiën, weergegeven in hun bestaande instelling.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-nl.png" alt="Modules voor documentintegratie, waaronder documentscripts, barcode-extractie en aangepaste stamgegevens. De ingestelde schakelaars zijn niet gewijzigd."><figcaption><p>Modules voor documentintegratie, waaronder documentscripts, barcode-extractie en aangepaste stamgegevens. De ingestelde schakelaars zijn niet gewijzigd.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-nl.png" alt="Modules voor documentintegratie: scripts, documentscan, barcode-extractie en aangepaste stamgegevens."><figcaption><p>Modules voor documentintegratie: scripts, documentscan, barcode-extractie en aangepaste stamgegevens.</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/module-dashboards-card-en-20261109.png" alt="De kaart Dashboards van Settings → Document Processing → Module → Dashboards &amp; Analytics: de schakelaars Advance Shipment Dashboard, Invoice Dashboard met Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log en Touchless Intelligence, en onder de laatste schakelaar de vier velden van het Touchless-rapport."><figcaption><p>De kaart Dashboards met de schakelaars en de velden van het Touchless-rapport.</p></figcaption></figure>
 
 Modules zijn optionele functies die u voor uw organisatie in- of uitschakelt. Het inschakelen van een module maakt de functie beschikbaar voor gebruikers; sommige modules vragen ook extra configuratie of een extra abonnement, zoals hieronder aangegeven.
 
-Open ze via **Settings → Document Processing → Module** (zijbalkgroep **Documentverwerking**). De modules zijn verdeeld over drie pagina's: **Order & Finance**, **Dashboards & Analytics** en **Document Integration**. Waar een module een eigen handleiding heeft, is die in de tabellen gelinkt.
+Open ze via **Settings → Module** (zijbalkgroep **Documentverwerking**). De modules zijn verdeeld over drie pagina's: **Order & Finance**, **Dashboards & Analytics** en **Document Integration**. Alleen beheerders kunnen deze pagina's openen. Waar een module een eigen handleiding heeft, is die in de tabellen gelinkt.
 
-## Inkooporder
+{% hint style="info" %}
+**Wijzigingen worden direct opgeslagen.** Elke schakelaar en elke lijst op deze pagina's wordt opgeslagen zodra u hem wijzigt, en er verschijnt een korte bevestiging. Er is geen **Save**-knop voor de hele pagina; de uitzonderingen staan in de tabellen. Instellingen gelden voor de hele organisatie, niet voor één documenttype. Gebruik **Search Settings** om een instelling te vinden: kaarten zonder treffer worden gedimd.
+{% endhint %}
 
-Instellingen voor PO Matching & Validatie.
+Schakelaars die een betaalde functie starten (**Workflow Builder**, **Document scan**, **DocBits Operator**, **AI Workforce**, **Supplier Portal** en **BOD Connection Stream**) tonen eerst een bevestigings- of abonnementsdialoog. De schakelaar blijft uit tot u bevestigt. Controleer in de dialoog het abonnement en uw contractvoorwaarden.
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Auto Export if PO matched 100%** | Exporteert het document automatisch wanneer de PO-matching 100% bereikt. Zie [Automatisch exporteren bij een PO-overeenkomst van 100%](auto-export-if-po-matched-100.md). |
-| **PO Dashboard** | Schakelt het Purchase Order-dashboard in. Bevat een veld **PO Date Limit** om PO-gegevens op datum te beperken. |
-| **PO Shipment Order** | Schakelt de verwerking van verzendorders in die aan inkooporders zijn gekoppeld. Zie [PO Shipment Order](po-shipment-order-setting.md). |
-| **Dashboard voor verzendingsorders** | Schakelt een speciaal dashboard voor verzendorders in. |
+## Order & Finance
 
-## Automatische boeking
+Deze pagina regelt alles rond inkooporders, boekhouding en klantorders. Ze heeft vier kaarten. **Purchase Order** is open zodra u de pagina opent; de andere zijn ingeklapt tot u erop klikt:
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Auto Accounting** | Schakelt automatische boekhouding voor documenten in. Selecteer het ERP-type (bijvoorbeeld Infor ERP / SAP of M3). |
+| Kaart | Waarvoor |
+|------|----------------|
+| **Purchase Order** (*PO Matching & Validation*) | Automatisch exporteren na PO-matching, de PO- en leveringsdashboards, het leveringspaneel in de PO-matching |
+| **Auto accounting** | Automatische rekeningtoewijzing voor facturen |
+| **Vertex Tax Integration** | Alleen een melding: Vertex wordt geconfigureerd onder **Settings → Third-party integrations** |
+| **Order Intake** | Klantorders per e-mail of geplakte tekst. Alleen zichtbaar als uw organisatie AI Workforce (DocNet) heeft. Zie [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
+
+### Purchase Order
+
+Met deze kaart bepaalt u hoe ver de matching van inkooporders zelfstandig mag gaan en welke inkoopordersdashboards uw gebruikers zien. Alle schakelaars staan uit tot u ze inschakelt.
+
+| Instelling | Standaard | Wat het doet | Wie het moet wijzigen |
+|---------|---------|--------------|----------------------|
+| **Auto Export if PO matched 100%** | Uit | Laat DocBits een factuur zelf exporteren direct na **Auto Match** op het Purchase Order-matchingscherm. Wanneer een gebruiker het matchingscherm opent (via de knop **PO** in het validatiescherm of via het dashboard), matcht DocBits de factuur met de inkooporder en exporteert die, als de match volledig is en niets openstaat, zonder nog een klik. Het wijzigt niet hoe documenten worden geëxporteerd tijdens het importeren of in DocFlow-workflows. Facturen worden dan geëxporteerd zonder dat iemand de match bekijkt; schakel dit dus alleen in als uw matchingregels betrouwbaar zijn. Zie [Auto Export if PO matched 100%](auto-export-if-po-matched-100.md). | Een financieel beheerder die de PO-matchingregels vertrouwt |
+| **PO dashboard** | Uit | Voegt het dashboard **Purchase Order** toe aan het linkermenu. Het wijzigt geen gegevens. | Beheerders |
+| **PO Date Limit** | Leeg | Verschijnt naast de schakelaar **PO dashboard** zolang die aan staat. Leveranciers die hun inkooporders in het leveranciersportaal openen, zien alleen inkooporders die na deze datum zijn aangemaakt. Klik op de kalender, kies de datum en klik op **Save**; klik op **Close** om te sluiten zonder op te slaan. Leeg betekent dat alle inkooporders worden getoond. Uw eigen dashboard wordt er niet door gefilterd. | Beheerders die met het leveranciersportaal werken |
+| **PO Shipment Order** | Uit | Toont het paneel **PO Shipment Order** (verzonden, gefactureerde en openstaande hoeveelheid per artikel) op het Purchase Order-matchingscherm. Het heeft leveringsgegevens uit uw ERP nodig en heeft geen invloed op de export. Zie [PO Shipment Order](po-shipment-order-setting.md). | Beheerders van wie het ERP goederenontvangstgegevens levert |
+| **Shipment Order Dashboard** | Uit | Voegt het dashboard **Shipment Order** toe aan het linkermenu. Het werkt onafhankelijk van **PO Shipment Order**. | Beheerders |
+
+Naast **Auto Export if PO matched 100%** heeft elk documenttype een eigen recht **Auto Match and Export permission** (documenttype **More settings → Purchase Order**). Controleer beide als de automatische export zich niet gedraagt zoals verwacht.
+
+### Auto accounting
+
+Auto accounting stelt rekening- en dimensietoewijzingen voor facturen voor. Schakel het alleen in als de stamgegevens voor uw ERP beschikbaar zijn. Het info-pictogram naast de schakelaar herinnert eraan dat het alleen voor **facturen** werkt.
+
+| Instelling | Standaard | Wat het doet |
+|---------|---------|--------------|
+| **Auto accounting** | Uit | Maakt de actie **Auto Accounting** beschikbaar voor facturen. |
+| **Type** | LN | Uw boekhoudmodel, **LN** of **M3**. Het bepaalt welke velden hieronder verschijnen. Als het type nooit is opgeslagen, wordt **LN** getoond; controleer het type dus voordat u Auto accounting inschakelt, want een verkeerd type verstoort de rekeningtoewijzing. |
+| **Accounts** | Leeg | De stamgegevenslijst met uw rekeningen, bijvoorbeeld *chartofaccounts*. Verschijnt als Auto accounting aan staat. |
+| **Dimension Range Dropdown** | Leeg | De stamgegevenslijst met de dimensiebereiken. Wordt voor beide typen getoond; kan met de x worden gewist. |
+| **Dimension List Name** (alleen LN) | Leeg | De stamgegevenslijst met de dimensies. |
+| **General Dropdown** (alleen M3) | Leeg | De stamgegevenslijst met de algemene dimensies. Kan worden gewist. |
+| **PO Account List Name** (alleen M3) | Leeg | De stamgegevenslijst met de rekeningen voor boekingen op basis van inkooporders. |
+| **Clear accounting lines when tax data is edited** | Uit | Aan: heeft een factuur al boekingsregels en wijzigt een gebruiker **Net Amount**, **Tax Code** of **Tax Country** van een belastingregel, dan vraagt DocBits om bevestiging en verwijdert daarna de boekingsregels, zodat er geen verouderde regels worden geëxporteerd. **Cancel** behoudt de oorspronkelijke waarde. Uit: dergelijke wijzigingen laten de regels ongemoeid. Het wijzigen van het **Invoice Sub Type** wist de regels altijd. Gebruikers verliezen handmatig boekingswerk als ze bevestigen. |
+
+De lijsten waaruit u kunt kiezen komen uit de stamgegevens die u importeert onder **Settings → Lookup Master Data**. Zie de handleidingen voor [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) en [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), en de [testhandleiding](../../../setup/testing/auto-accounting/README.md).
+
+### Vertex Tax Integration
+
+De kaart **Vertex Tax Integration** op deze pagina bevat geen velden meer. Ze toont de melding *Vertex Tax is now configured under Third-party integrations* en de knop **Open Vertex Tax**, die u naar **Settings → Third-party integrations → Vertex Tax** brengt (zijbalkgroep **System & Administration**). Verbindingsgegevens, tolerantie en trigger worden beschreven in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
+
+### Order Intake
+
+De kaart **Order Intake** stuurt de agent die klantorders omzet in gecontroleerde verkooporders: activering, over welke afwijkingen de agent de klant mag benaderen, wat hij zelfstandig mag verzenden of exporteren, vereiste ordergegevens, matchingdrempels, de prijscontrole en de ERP-export. Elk onderdeel wordt uitgelegd in [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#activeren).
 
 ## Dashboards
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Advance Shipment Dashboard** | Dashboard voor het monitoren van geavanceerde verzendactiviteiten. |
-| **Invoice Dashboard** | Dashboard voor factuurmonitoring en -analyses. Bij ingeschakelde schakelaar beperkt **Invoice Date Limit** de facturen die het dashboard laadt tot die vanaf die datum. |
-| **Full Text Search** | Schakelt full-text zoeken in alle documenten in. Zie [Fulltext Search](fulltext-search.md). |
-| **Analytics Dashboard** | Schakelt het analyseoverzichtsdashboard en het bijbehorende Touchless Intelligence-rapport in. |
-| **Change log** | Schakelt het wijzigingslogboek (Change Log) in. |
-| **Touchless Intelligence** | Schakelt het Touchless Intelligence-rapport in. De doel- en kostenwaarden van het rapport stelt u in via de velden onder de schakelaar. |
+De pagina **Dashboards & Analytics** heeft vier kaarten in deze volgorde: **Dashboards**, **AI Dashboard**, **Analytics** en **Database Access**. Alleen **Dashboards** is open zodra u de pagina opent; klik op een kaartkop om de andere te openen (de kaarten sluiten weer de volgende keer dat u de pagina opent). Gebruik **Search Settings** om een instelling te vinden; kaarten zonder treffer worden gedimd. Elke schakelaar op deze pagina wordt opgeslagen zodra u erop klikt; er is geen Save-knop. De onderstaande paragrafen volgen de kaarten. Een instelling wordt door een beheerder gewijzigd en geldt voor de hele organisatie.
+
+De kaart **Dashboards** schakelt de dashboards en zoekfuncties in die gebruikers in de toepassing zien.
+
+| Instelling | Standaard | Wat het doet | Goed om te weten |
+|---------|---------|--------------|--------------|
+| **Advance Shipment Dashboard** | Uit | Toont het Advance Shipment-dashboard (ASN) en het bijbehorende menu-item. | Schakel het in als u vooraankondigingen van zendingen ontvangt en wilt monitoren. Dezelfde instelling staat ook in de instellingen voor Shipping & Supplier; een wijziging op de ene plek geldt dus op beide. |
+| **Invoice Dashboard** | Uit | Geeft uw leveranciers en gebruikers het factuurdashboard. Zolang het aan staat, verschijnen drie extra onderdelen: **Invoice Date Limit**, **Fact Sheet PDF** en **Invoice Document**. | Uitschakelen verbergt het dashboard en de drie onderdelen. Schakel het alleen in als factuurgegevens zichtbaar moeten zijn voor de mensen die het dashboard gebruiken. |
+| **Invoice Date Limit** | Leeg (getoond als "-") | Beperkt het dashboard tot facturen die na de gekozen datum zijn aangemaakt. | Klik op het kalenderpictogram, kies een datum en klik in de popup op **Save**. **Close** laat de opgeslagen waarde ongewijzigd. De datum wordt getoond in uw eigen datumnotatie. Het (i)-pictogram naast het veld zegt: "If date is set, suppliers will be shown invoices created after this date." Een te late datum verbergt facturen voor uw leveranciers. |
+| **Fact Sheet PDF** | Uit | Toont elke factuur als gegenereerde fact-sheet-PDF als factuurvoorbeeld. | Slechts één van **Fact Sheet PDF** en **Invoice Document** kan aan staan. Als u de ene inschakelt, gaat de andere uit en wordt het opgeslagen factuurvoorbeeld gereset. |
+| **Invoice Document** | Uit | Toont het originele factuurdocument als factuurvoorbeeld. | Zie **Fact Sheet PDF**. Kies dit als leveranciers het document moeten zien zoals het is binnengekomen. |
+| **Full text search** | Uit | Schakelt zoeken in de inhoud van uw documenten in. | Inschakelen opent een abonnementsdialoog; de zoekindex wordt aangemaakt nadat u bevestigt. Uitschakelen wordt direct opgeslagen, **verwijdert de zoekindex** en schakelt ook de vectorzoekopties van de Fulltext Search-instellingen uit. Opnieuw inschakelen zet de vectoropties niet weer aan en de index moet opnieuw worden opgebouwd. Plan het uitschakelen samen met uw beheerders. Zie [Fulltext Search](fulltext-search.md). |
+| **Analytics dashboard** | Uit | Schakelt het analysegebied en het Touchless Intelligence-rapport in. | Vereist het **AI Document Warehouse** van de kaart **AI Dashboard**. Zolang dat uit staat, is de schakelaar grijs en zegt het oranje informatiepictogram "Requires AI Document Warehouse subscription". Gebruikers kunnen de analyses alleen openen als ze beheerder zijn of hun rol het recht Analytics Dashboard heeft gekregen. |
+| **Change log** | Uit | Schakelt het Change Log in, de geschiedenis van wijzigingen aan uw objecten. | Vereist eveneens het **AI Document Warehouse** en is op dezelfde manier grijs. Wordt het warehouse later uitgeschakeld, dan behouden **Analytics dashboard** en **Change log** hun laatste waarde maar kunnen ze niet worden gewijzigd tot het warehouse weer aan staat. |
+| **Touchless Intelligence** | Uit | Toont de Touchless Intelligence-pagina's in de toepassing. | Werkt samen met **Analytics dashboard**: het rapport opent alleen als **Analytics dashboard** aan staat en de gebruiker toegang heeft. Anders dan de twee schakelaars hierboven is deze schakelaar niet grijs terwijl het warehouse uit staat. |
 
 ### Instellingen van het Touchless-rapport
 
 Het Touchless-rapport toont hoeveel documenten zonder verwerkingsingreep zijn doorgekomen en wat een ingreep kost. Het heeft twee groepen waarden nodig: het doel waartegen wordt gemeten en de kostenweergave. Beide zijn organisatie-instellingen.
 
-De vier velden onder de schakelaar **Touchless Intelligence** worden getoond zolang **Analytics dashboard** aan staat. Laat een veld leeg om de standaardwaarde uit de plaatsaanduiding te gebruiken: 70 %, 6 min, 40 per uur, EUR. DocBits slaat een veld op zodra u het verlaat en slaat geen waarde op die het niet kan gebruiken.
+De vier velden onder de schakelaar **Touchless Intelligence** worden getoond zolang **Analytics dashboard** aan staat. Onder de schakelaars herinnert een hint eraan dat een leeg veld de standaardwaarde gebruikt (70 %, 6 min, 40 per uur, EUR). DocBits slaat een veld op zodra u het verlaat en slaat geen waarde op die het niet kan gebruiken: een rode melding onder het veld betekent dat de waarde niet is opgeslagen. Een decimale komma of punt wordt geaccepteerd.
 
 <figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="De schakelaar Touchless Intelligence van de kaart Dashboards met de hint “Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)” en de velden Touchless target (pure rate) met een procentteken, Minutes per AP intervention met het achtervoegsel min, Cost per AP hour en Currency (ISO code)."><figcaption><p>De velden van het Touchless-rapport staan onder de schakelaar Touchless Intelligence.</p></figcaption></figure>
 
-| Instelling | Standaard | Wat het regelt |
-|---------|-----------|----------------|
-| **Touchless target (pure rate)** | 70 % | Het aandeel documenten dat zonder verwerkingsingreep moet doorkomen. Het rapport gebruikt het als streefmarkering in de grafiek van het percentage. |
-| **Minutes per AP intervention** | 6 min | De tijd die een AP-medewerker nodig heeft om één document te corrigeren en vrij te geven. |
-| **Cost per AP hour** | 40 | De kosten van één uur AP-werk, in de hieronder genoemde valuta. |
-| **Currency (ISO code)** | EUR | De valuta van de kostenweergave, als ISO 4217-code van drie letters, zoals `EUR`, `CHF` of `USD`. DocBits slaat de code in hoofdletters op en weigert een waarde die geen valutacode is. |
+| Instelling | Standaard | Toegestane waarden | Wat het regelt |
+|---------|-----------|----------------|------------------|
+| **Touchless target (pure rate)** | 70 % | Meer dan 0 en maximaal 100 | Het aandeel documenten dat zonder verwerkingsingreep moet doorkomen. Het rapport gebruikt het als streefmarkering in de grafiek van het percentage. Stel het in op het doel dat uw organisatie voor automatisering heeft afgesproken. |
+| **Minutes per AP intervention** | 6 min | Meer dan 0 en maximaal 480 | De tijd die een AP-medewerker nodig heeft om één document te corrigeren en vrij te geven. Gebruikt voor de kostenweergave; gebruik uw eigen gemeten gemiddelde. |
+| **Cost per AP hour** | 40 | 0 tot 10.000 | De kosten van één uur AP-werk, in de hieronder genoemde valuta. De waarde 0 is toegestaan. |
+| **Currency (ISO code)** | EUR | Een ISO 4217-code van drie letters, zoals `EUR`, `CHF` of `USD` | De valuta van de kostenweergave. DocBits slaat de code in hoofdletters op en weigert een waarde die geen valutacode is. |
 
-Het rapport en de berekening ervan worden beschreven in de [handleiding Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
+Het wijzigen van deze waarden verandert de streefmarkering en de kostencijfers van het rapport, niet de verwerking van documenten. De API controleert de opgeslagen waarden opnieuw en gebruikt de standaardwaarde voor een waarde waarmee ze niet kan werken. Het rapport en de berekening ervan worden beschreven in de [handleiding Touchless Intelligence](../../../analytics-dashboard/touchless-intelligence/README.md).
 
-## Databasetoegang
+## AI Dashboard
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **DB Access** | Schakelt directe databasetoegang voor de organisatie in. Zie [Directe databasetoegang](how-to-create-database-access-for-a-specific-organization-user/README.md). |
+De kaart **AI Dashboard** bevat het analytics-warehouse. Ze is gesloten zodra u de pagina opent.
 
-## AI-dashboard
+| Instelling | Standaard | Wat het doet | Goed om te weten |
+|---------|---------|--------------|--------------|
+| **AI Document Warehouse** | Uit | Kopieert uw documentgegevens naar een Clickhouse-warehouse voor analyses. | Vereist een Clickhouse-abonnement: een dialoog vraagt om bevestiging voordat de schakelaar aangaat; tot u bevestigt, blijft hij uit. Het ontgrendelt **Analytics dashboard** en **Change log** op de kaart Dashboards en de twee instellingen hieronder. Uitschakelen schakelt ook de reporting engine uit en wist de bijbehorende toegangsgegevens. |
+| **Reporting Engine** (alleen zichtbaar zolang het warehouse aan staat; oudere schermafbeeldingen noemen het **Clickhouse Direct Access**) | Uit | Maakt leestoegangsgegevens aan, zodat BI-tools het warehouse rechtstreeks kunnen lezen. | Toont **Username**, **Password**, **Database**, **Host**, **Port** en de lijst **Available tables for report**; klik op het kopieerpictogram naast een waarde om die te kopiëren. Het wachtwoord wordt in leesbare tekst getoond: deel geen schermafbeeldingen van deze kaart en geef de gegevens alleen aan mensen die de analysegegevens van uw organisatie mogen lezen. Uitschakelen wist de toegangsgegevens. |
+| **Supplier Statistics** (alleen zichtbaar zolang het warehouse aan staat) | Uit | Schakelt leveranciersstatistieken in. | DocBits schakelt ook de groepering van inkooporders in die de statistieken gebruiken. Zie de gebruikershandleiding [Supplier Statistics](../../../../end-user-and-partner-section/end-user-section/supplier-statistics.md). |
 
-Deze schakelaars zijn gegroepeerd onder het onderdeel **AI Dashboard** op de pagina **Settings → Document Processing → Module → Dashboards & Analytics**. **AI Document Warehouse** vereist een Clickhouse-abonnement; **Clickhouse Direct Access** en **Supplier Statistics** verschijnen pas nadat **AI Document Warehouse** is ingeschakeld.
+## Database Access
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **AI Document Warehouse** | AI-gestuurde analyses van het documentmagazijn. |
-| **Dashboard v2** | Bijgewerkt dashboard met verbeterde functies. |
-| **Clickhouse Direct Access** | Schakelt directe toegang tot de Clickhouse-database in. |
-| **Supplier Statistics** | Schakelt statistieken en rapportage op leveranciersniveau in. Zie de gebruikershandleiding [Supplier Statistics](../../../../end-user-and-partner-section/end-user-section/supplier-statistics.md). |
+De kaart **Database Access** is gesloten zodra u de pagina opent.
 
-## Verzending en leverancier
+| Instelling | Standaard | Wat het doet | Goed om te weten |
+|---------|---------|--------------|--------------|
+| **DB Access** | Uit | Geeft uw organisatie een database-gebruiker met alleen leesrechten voor SQL- en BI-tools. | Inschakelen opent een abonnementsdialoog. Nadat u bevestigt, verschijnen **Username**, **Password**, **Database**, **Host**, **Port** en de lijst **Available tables for report**, elk met een kopieerpictogram. Uitschakelen verwijdert de toegangsgegevens. Zie [Directe databasetoegang](how-to-create-database-access-for-a-specific-organization-user/README.md). |
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Supplier Portal** | Schakelt het leveranciersportaal in voor samenwerking met leveranciers. |
+**Reporting Engine** (kaart AI Dashboard) en **DB Access** zijn twee verschillende toegangen: de eerste leest het analytics-warehouse, de tweede de database van de toepassing. Behandel de toegangsgegevens van beide als gevoelig.
 
-## Documenttype
+## Shipping & Supplier
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Workflow Builder** | Bouw en pas workflows voor documentverwerking aan. |
-| **Annotation Mode** | Staat gebruikers toe documenten te annoteren in de validatieweergave. Zie [Annotation Mode](annotation-mode.md). |
-| **Show Report** | Schakelt het genereren van rapporten voor documenten in. |
-| **Inbound Emails** | Schakelt de verwerking van inkomende e-mails per documenttype in. Zie [Inbound Emails](inbound-emails.md). |
-| **Models & Labels** | Beheer AI-modellen en labels voor documentherkenning. |
-| **Document Script** | Schakelt aangepaste scripts voor documentverwerking in. |
-| **Document Scan** | Schakelt de functie voor het scannen van documenten in. Zie [Doc Scan](doc-scan.md). |
-| **Bar-Code/QR Code Extraction** | Extraheert barcode-/QR-codegegevens uit documenten. Selecteer de ondersteunde codetypen. Zie [Bar-Code/QR Code Extraction](bar-code-qr-code-extraction/README.md). |
-| **Custom Master Data** | Schakelt aangepaste masterdatavelden in. |
-| **Tasks & Notifications** | Schakelt taakbeheer en notificatiefuncties in. Bevat de schakelaar **Dashboard Tasks Count**. Zie [Tasks & Notifications](tasks-and-notifications.md). |
-| **DocBits Operator** | Schakelt de browserautomatiseringsfunctie DocBits Operator in. |
-| **DocNet** | Schakelt DocNet-documentnetwerken in. |
-| **IDM ACL Updater** | Werkt de toegangscontrolelijsten (ACL's) van Infor Document Management bij. Upload een ION-Mapping-bestand en configureer de koppelingen van Infor-Doctype naar ACL. Zie [IDM ACL Updater](idm-acl-updater.md). |
-| **Barcode Assignment** | Schakelt het toewijzen van barcodes aan documenten in. Zie [Barcode Assignment](barcode-assignment.md). |
-| **Negatief teken instellen voor creditnota's** | Past automatisch negatieve tekens toe op bedragen van creditnota's. Zie [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
-
-## BOD-verbindingsstroom
+Deze kaart staat op de pagina **Document Integration**. Ze is standaard gesloten; open haar om de schakelaar te zien.
 
 | Instelling | Beschrijving |
 |---------|-------------|
-| **BOD Connection Stream** | Schakelt de BOD-integratie (Business Object Document) in. Toont de **Stream Name** die voor de verbinding wordt gebruikt. |
+| **Supplier Portal** | Schakelt het leveranciersportaal in voor samenwerking met leveranciers. **Effect:** de schakelaar maakt het portaal alleen beschikbaar voor uw organisatie; er wordt geen leverancier uitgenodigd of geregistreerd. **Afhankelijkheden:** inschakelen opent een abonnementsdialoog en de instelling wordt pas opgeslagen nadat u bevestigt; uitschakelen wordt direct opgeslagen. **Standaard:** uit. Zie de [handleiding Supplier Portal](../../../setup/supplier-portal/README.md) voor de inrichting van het portaal en de uitnodigingen. |
 
-## Analyse
+## Document Type
+
+Deze kaart staat op de pagina **Document Integration** en is standaard open. De instellingen staan in de volgorde van de tabel. Tenzij een rij anders zegt, staat een schakelaar **uit** tot een beheerder hem inschakelt, en wordt hij direct opgeslagen.
+
+| Instelling | Wat het doet en wanneer u het wijzigt | Afhankelijkheden, effect en risico |
+|---------|------------------------------------|-------------------------------|
+| **Workflow Builder** | De hoofdschakelaar voor DocFlow, de workflow-engine voor routering, goedkeuringsstappen, voorwaarden en vervolgacties. Schakel hem in als documenten gedefinieerde stappen moeten doorlopen. Een dialoog vraagt om het abonnement (DocFlow Standard, optioneel DocFlow Advanced). | Inschakelen start een abonnement; de instelling wordt pas geactiveerd nadat u bevestigt. **Uitschakelen zegt het abonnement op en stopt alle workflows van de organisatie.** Stem dit eerst af met de eigenaren van de workflows en met het contract. Zie [Workflow Builder](workflow-builder.md). |
+| **Annotation Mode** | Gebruikers kunnen notities op een document plaatsen tijdens validatie en goedkeuring. Annotaties worden meegestuurd wanneer het document naar Infor IDM wordt geëxporteerd. Schakel het in als beoordelaars rechtstreeks op het document commentaar moeten geven. | Geen afhankelijkheid. Laag risico. Zie [Annotation Mode](annotation-mode.md). |
+| **Show report** | Voegt **Report** toe aan het hoofdmenu, zodat gebruikers de rapportagepagina kunnen openen. Schakel uit om het menu-item te verwijderen. | Geen afhankelijkheid. Laag risico. Zie [Show Report](show-report.md). |
+| **Inbound Emails** | Toont de sectie **Inbound Emails** onder **Settings → Document Processing → Import** met het importadres, de lijst met toegestane afzenders en het antwoord bij mislukking. Schakel het in voordat u documenten naar het importadres doorstuurt. | De schakelaar zelf toont alleen de sectie; het importadres en de toegestane afzenders worden daar geconfigureerd. Gemiddeld risico: het opent een postbus waarlangs documenten uw organisatie binnenkomen; houd de lijst met toegestane afzenders dus actueel. Zie [Inbound Emails](inbound-emails.md). |
+| **Models & Labels** | Toont het tabblad **AI Models** op **Settings → Document Processing → Classify & Extract**, waar eigen modellen worden beheerd. Schakel het alleen in als uw organisatie eigen modellen traint of onderhoudt. | Geen afhankelijkheid. Uitschakelen verbergt het tabblad. Zie [Models & Labels](models-and-labels.md). |
+| **Document script** | Staat aangepaste documentscripts toe. Als het aan staat, biedt de lijst met documenttypen per documenttype een link **Scripts**, en tonen de validatie- en goedkeuringsschermen een scriptlogknop met het aantal scriptfouten. Schakel het alleen in als uw organisatie documentscripts gebruikt. | Alleen voor beheerders die het effect van een script kennen. Uitschakelen verwijdert deze toegangspunten. |
+| **Document scan** | Voegt de knop **Scan Document** toe aan het dashboard, zodat gebruikers documenten met een lokale scanner kunnen aanmaken. | Inschakelen opent een abonnementsdialoog; de instelling wordt opgeslagen nadat u bevestigt. De scannersoftware moet op de pc van de gebruiker zijn geïnstalleerd. Zie [Doc Scan](doc-scan.md). |
+| **Bar-Code/QR Code extraction** | Leest barcodes en QR-codes tijdens de verwerking van een document. Nadat u het inschakelt, verschijnt het veld **Select**; kies de codetypen die DocBits moet lezen (QR-CODE, EAN-2, EAN-5, EAN-8, EAN-13, UPC-A, UPC-E, ISBN-10, ISBN-13, COMPOSITE, I25, DATABAR, DATABAR-EXP, CODABAR, CODE-39, CODE-93, CODE-128, PDF-417 en SQ-CODE). | Kies alleen de codetypen die uw documenten echt bevatten. De uitgelezen waarden vormen de basis voor [Barcode Assignment](barcode-assignment.md). Zie [Bar-Code/QR Code Extraction](bar-code-qr-code-extraction/README.md). |
+| **Custom Master Data** | Laat u uw eigen API als bron voor stamgegevens koppelen: het ontgrendelt de dialoog voor aangepaste stamgegevens onder Lookup Master Data (**ERP API Data**). Schakel het in als uw stamgegevens niet via een van de standaardverbindingen worden geleverd. | Vereist een API-endpoint van uw eigen systeem. Zie [Custom Master Data](../../../../infor-integration-and-configuration/importing-customer-master-data/custom-master-data.md). |
+| **Tasks & Notifications** | Schakelt taakbeheer in: gebruikers wijzen documenten aan elkaar toe en ontvangen notificaties. Zolang de schakelaar aan staat, verschijnen er vier rijen bij: **Dashboard Tasks Count**, **Allow "All" filter for non-admins**, **Non-admin task deletion** en **Non-admin task completion**. | Uitschakelen schakelt ook **Dashboard Tasks Count** uit. De opties voor verwijderen en afronden bepalen wat gebruikers zonder beheerdersrechten met taken mogen doen; beheerders worden nooit beperkt. **Non-admin task completion** beïnvloedt ook de goedkeuringsstroom: bij een beperking worden openstaande taken automatisch afgewezen als een document in goedkeuring terug naar validatie wordt gestuurd. Alle opties en hun standaardwaarden worden uitgelegd in [Tasks & Notifications](tasks-and-notifications.md). |
+| **DocBits Operator** | Schakelt de DocBits Operator in, de browserautomatisering die taken uitvoert op basis van instructies. Daarna verschijnt hij in de hoofdnavigatie. | Inschakelen opent een abonnementsdialoog; de instelling wordt opgeslagen nadat u bevestigt. Zie [DocBits Operator](../../../../advanced-functions-and-tools/docbits-operator/README.md). |
+| **AI Workforce** | Schakelt de AI Workforce-app in (de eerdere naam was DocNet): een AI-team dat de gevallen afhandelt die uw regels missen. | Inschakelen opent een abonnementsdialoog; de instelling wordt opgeslagen nadat u bevestigt. Zolang het uit staat, kunnen de AI Workforce-pagina's niet worden geopend. Zie [AI Workforce](../../../../advanced-functions-and-tools/ai_workforce/README.md). |
+| **Company Brain** | Schakelt Company Brain in: chat met uw eigen documenten, met kennisbanken, agents en automatiseringen. Nadat u het inschakelt, verschijnt Company Brain in het linkermenu en verschijnt het blok **Functions** onder de schakelaar. | Wordt direct opgeslagen, zonder dialoog. Alleen beheerders zien het blok **Functions**. Company Brain verwerkt uw documenten met AI; betrek daarom uw verantwoordelijke voor gegevensbescherming voordat u het inschakelt. Zie [Company Brain](../../../../advanced-functions-and-tools/knowledge-assistant/README.md) en de functies hieronder. |
+| **IDM ACL Updater** | Wijst de ACL-status toe aan documenten die naar Infor IDM worden geëxporteerd. Nadat u het inschakelt, kunt u een **ION-Mapping File** uploaden en de tabel met de kolommen Infor-Doctype, Old-ACL, New-ACL en Actions onderhouden. **Add** opent de dialoog **Add IDM ACL Mapping** (IDM Document Type, Current IDM ACL status, New IDM ACL status). | Alleen voor de Infor IDM-export. Hoog risico: een verkeerde koppeling geeft geëxporteerde documenten de verkeerde toegangsrechten; laat de Infor-beheerder haar dus controleren. Zie [IDM ACL Updater](idm-acl-updater.md). |
+| **Barcode Assignment** | Voegt een barcodeknop toe aan de validatiewerkbalk, zodat validators een barcodewaarde aan een veld kunnen toewijzen. | Werkt het best samen met **Bar-Code/QR Code extraction**. Laag risico. Zie [Barcode Assignment](barcode-assignment.md). |
+| **Set Negative Sign For Credit Notes** | Bij facturen met factuurtype **credit note** worden bedragen negatief gemaakt; wordt het type teruggezet naar **invoice**, dan zijn ze weer positief. Schakel het alleen uit als uw volgende systeem het teken zelf afhandelt. | Hangt af van een juist factuurtype. Gemiddeld risico: het wijzigt de bedragen die worden geboekt. Als de instelling nooit is opgeslagen, behandelt de verwerking haar als aan, ook al kan de schakelaar als uit worden getoond. Zie [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
+| **Skip Hybrid PDF XML Extraction** | Verwerkt ZUGFeRD/Factur-X-PDF's via OCR en negeert de ingebedde XML-factuur. De originele PDF met zijn XML blijft opgeslagen. Bedoeld voor organisaties zonder verplichte e-facturering, zoals Amerikaanse organisaties. | Laat het **uit** in de EU en in Duitsland, waar de gestructureerde e-factuur de juridisch relevante factuur is. Zie [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
+
+### Company Brain-functies
+
+Onder **Company Brain** laat het blok **Functions** (zichtbaar voor beheerders zolang Company Brain aan staat) u kiezen welke functies van Company Brain uw organisatie gebruikt. Een wijziging geldt nadat u Company Brain opnieuw opent; een melding onder de lijst herinnert u eraan. Een rij met **Not available in this version.** kan niet worden ingeschakeld. Een rij met **Switch on "..." first.** vereist eerst een andere functie (**Skills** vereist **Code sandbox**). Kan de lijst niet worden geladen, dan toont het blok een fout met de knop **Try again**.
+
+| Functie | Wat ze doet |
+|----------|--------------|
+| **Web search** | Antwoorden kunnen een webzoekopdracht gebruiken als de vraag actuele informatie vereist. |
+| **Import from web addresses** | Voeg webpagina's via hun adres toe aan een kennisbank. |
+| **Data sources** | Koppel externe bronnen en houd kennisbanken gesynchroniseerd. |
+| **Code sandbox** | Agents kunnen code uitvoeren in een geïsoleerde omgeving. |
+| **Skills** | Agents kunnen herbruikbare skills gebruiken. Vereist de code sandbox. |
+| **Local browser** | Agents kunnen pagina's in een browser openen en lezen. |
+| **Memory** | De assistent onthoudt feiten uit eerdere chats. Controleer uw regels voor gegevensbescherming voordat u het inschakelt. |
+| **Speech input** | Stel vragen met uw stem. |
+| **Own models** | Gebruik taalmodellen die uw organisatie zelf koppelt. Controleer waar de gegevens naartoe gaan voordat u het inschakelt. |
+| **Channels** | Gebruik de assistent vanuit gekoppelde chatkanalen. |
+| **MCP services** | Koppel externe toolservices voor agents. Controleer uw beveiligingsregels voordat u het inschakelt. |
+| **Images and multimodal** | Begrijp afbeeldingen in documenten en chats. |
+
+## BOD Connection Stream
+
+Deze kaart staat op de pagina **Document Integration** en is standaard gesloten. Het info-pictogram naast de schakelaar zegt **Cloud only feature**: de stream is het doel van de gegevensstroom voor Infor-cloudklanten.
 
 | Instelling | Beschrijving |
 |---------|-------------|
-| **Use PostgreSQL for Quality Analytics** | Schakel tussen Prometheus (realtime, wordt bij elke deployment gereset) en PostgreSQL (permanent 90 dagen, trendanalyse, slechtst presterende velden). |
+| **BOD Connection Stream** | Schakelt de BOD-integratie (Business Object Document) in. **Effect:** inschakelen opent een bevestigingsdialoog; nadat u bevestigt, wordt de verbinding als abonnement aangemaakt en genereert DocBits de **Stream Name**. Uitschakelen zegt het streamabonnement op. **Standaard:** uit. |
+| **Stream Name** | Verschijnt zolang de schakelaar aan staat. Het veld is alleen-lezen; kopieer de naam met het kopieerpictogram en voer hem in Infor OS in onder **ION → Data Flows**. Zie [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
-## Vertex-belastingintegratie
+## Analytics
 
-| Instelling | Beschrijving |
-|---------|-------------|
-| **Vertex-belastingintegratie** | Schakelt Vertex-belastingberekening in. Configureer **Base URL**, **Client ID** en **Client Secret**. Gebruik **Test Connection** om te verifiëren. |
+De kaart **Analytics** heeft één schakelaar, **Use PostgreSQL for Quality Analytics**. Daarmee kiest u waar de kwaliteitsanalyses hun gegevens lezen. De wijziging wordt direct opgeslagen en er verschijnt geen bevestigingsmelding. De teksten op deze kaart worden in elke interfacetaal in het Engels getoond.
+
+| | Prometheus (schakelaar uit) | PostgreSQL (schakelaar aan) |
+|---|---|---|
+| Bewaring van gegevens | Wordt bij elke deployment gereset | 90 dagen bewaard |
+| Trendanalyse | Nee | Ja |
+| Lijst met slechtst presterende velden | Nee | Ja |
+| Indicator voor actualiteit van gegevens | Nee | Ja |
+| Realtime updates | Direct | Elke 15 minuten ververst |
+
+De standaardwaarde is uit. Schakel hem in als u trends en de lijst met slechtst presterende velden wilt. Laat hem uit als u alleen de live-weergave nodig hebt.
 
 ## Videotutorial: Instellingenoverzicht en modules
 

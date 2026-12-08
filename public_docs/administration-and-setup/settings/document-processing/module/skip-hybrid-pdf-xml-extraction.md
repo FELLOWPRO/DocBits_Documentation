@@ -35,7 +35,7 @@ Laat deze instelling voor EU/Duitse organisaties **uitgeschakeld**. Volgens de e
 1. **De instelling openen**:
    * Ga naar **Instellingen**.
    * Selecteer **Documentverwerking**.
-   * Selecteer **Module**.
+   * Selecteer **Module** en open **Document Integration**.
    * Open de sectie **Documenttype**.
    * Zoek **Hybride PDF-XML-extractie overslaan** en zet de schakelaar aan.
 2. **De modus kiezen**:

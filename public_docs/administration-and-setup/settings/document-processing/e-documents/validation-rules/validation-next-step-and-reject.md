@@ -1,7 +1,5 @@
 # Następny krok i odrzucenie dokumentu
 
-> W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.
-
 Po przeczytaniu [raportu walidacyjnego](validation-report.md) raport podpowiada, co zrobić. Możesz też odrzucić dokument.
 
 ## Co zrobić dalej
@@ -23,7 +21,7 @@ Przyciski na końcu raportu:
 
 ## Odrzucanie dokumentu
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-pl.png" alt="Okno odrzucenia fikcyjnej faktury. Odrzucenie zostało anulowane."><figcaption><p>Okno odrzucenia fikcyjnej faktury. Odrzucenie zostało anulowane.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-pl.png" alt="Powód jest wypełniany na podstawie błędów z raportu. Możesz go edytować."><figcaption><p>Powód jest wypełniany na podstawie błędów z raportu. Możesz go edytować.</p></figcaption></figure>
 
 1. W raporcie wybierz **Reject document**.
 2. Sprawdź **Reason**. DocBits wypełnia go na podstawie błędów z raportu. Możesz edytować tekst.

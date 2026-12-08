@@ -18,7 +18,7 @@ L’importazione aggiunge documenti di esempio all’elenco di addestramento di 
 3. Scegli l’**Importo e formato della data** che corrisponde ai file. Viene memorizzato come origine del campione, cioè ciò che DocBits impara per l’origine dei tuoi documenti. Ad esempio, `1.234,56` e `1,234.56` usano separatori diversi, e `05/06/2026` viene letto secondo il formato selezionato.
 4. Trascina i file PDF nella finestra oppure selezionali con il campo di caricamento.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-it.png" alt="Finestra Caricatore di documenti aperta da Train Model con il selettore Importo e formato della data, l’area Trascina e rilascia i file qui e il campo di caricamento; nessun file selezionato"><figcaption><p>La finestra <strong>Caricatore di documenti</strong>: scegli il formato di importi e date, poi seleziona i file.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207-it.png" alt="Finestra Caricatore di documenti aperta da Train Model con Italian selezionato nel campo Importo e formato della data, l’area Trascina e rilascia i file qui e il campo di caricamento; nessun file selezionato"><figcaption><p>La finestra <strong>Caricatore di documenti</strong> con un formato scelto: seleziona prima il formato di importi e date, poi i file.</p></figcaption></figure>
 
 Dopo il caricamento, i documenti compaiono nell’elenco di addestramento. Se il caricamento viene rifiutato, il messaggio indica il motivo (tipo di file errato o già caricato).
 

@@ -8,7 +8,7 @@ La configurazione **Extraction Paths** indica a DocBits dove trovare i valori de
 2. Apri **E-Doc** per il tipo di documento che vuoi configurare. Le schermate seguenti mostrano un **Purchase Order**; i passaggi sono gli stessi per gli altri tipi di documento.
 3. Espandi il formato **EDI** e seleziona la scheda **Extraction paths** (tipo JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-format-en.png" alt="Vista precedente dell'elenco EDI con Extraction Paths contrassegnato come JSON"><figcaption>EDI ha passaggi separati Transformation, Preview ed Extraction Paths (vista precedente).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-it.png" alt="Il formato EDI espanso nell’amministrazione E-Doc con le schede Trasformazione, Percorsi di estrazione e Anteprima unite da frecce e il Descrittore di struttura sotto, ciascuno con Predefinito e il tipo"><figcaption><p>I tre passaggi del formato EDI e il Descrittore di struttura.</p></figcaption></figure>
 
 Se devi modificare un altro componente EDI, usa la guida corrispondente: [Transformation](edi-transformation-file-guide.md) o [Preview](edi-preview-file-guide.md).
 
@@ -16,7 +16,7 @@ Se devi modificare un altro componente EDI, usa la guida corrispondente: [Transf
 
 L'intestazione della pagina di dettaglio mostra il formato e un menu a tendina delle versioni; il badge **Active** identifica la versione attualmente in uso. La mappatura JSON si trova nell'editor. **Format** dispone il JSON per facilitarne la lettura; non attiva una versione.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-path-detail-en.png" alt="Dettaglio di Extraction Paths con versione Active, editor JSON e pulsante Format"><figcaption>La mappatura EDI attiva di un ordine di acquisto.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-it.png" alt="Passaggio Percorsi di estrazione del formato EDI nella scheda Codice con il menu delle versioni che mostra v3 Attivo, il pulsante Modifica, il campo Documento di esempio e la mappatura JSON"><figcaption><p>La mappatura EDI attiva di un ordine di acquisto.</p></figcaption></figure>
 
 Il JSON ha due parti principali:
 
@@ -30,8 +30,6 @@ Ad esempio, la mappatura dell'ordine di acquisto mostrata comprende `"order_numb
 **Edit** (oppure la matita nel menu a tendina delle versioni) crea una **bozza**. Apporta le modifiche al JSON in quella bozza. **Save** è disattivato finché il JSON non è valido. Verifica i nomi dei campi e i percorsi rispetto al tuo XML prima di attivarla. Il segno di spunta della bozza nel menu a tendina attiva quella versione; l'attivazione di una nuova versione sostituisce quella precedentemente attiva. Usa l'icona del cestino solo per eliminare una bozza non desiderata.
 
 Seleziona un **Sample document** e fai clic su **Run all steps**. Confronta i valori restituiti con il documento di origine.
-
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Vista precedente del pannello di test di Extraction Paths con un campo Document ID e il pulsante Test"><figcaption>Testa la mappatura selezionata con un documento EDI di esempio reale prima di attivare una bozza (vista precedente).</figcaption></figure>
 
 Il tuo documento non è nell'elenco di esempio? Incolla il suo ID o URL in **Sample document**; apri il documento caricato in DocBits per copiarne l'ID. Per informazioni di contesto su questi file, vedi le [impostazioni EDI](README.md) e la [guida video EDI](edi-videos.md).
 

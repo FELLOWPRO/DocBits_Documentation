@@ -43,10 +43,12 @@ Selezionare una scheda per aprire quel passaggio. Il menu a tre puntini su una s
 
 | Azione | Quando | Cosa fa |
 | --- | --- | --- |
-| **Customize** | Passaggio predefinito | Crea una copia propria della vostra organizzazione (versione 1 del passaggio personalizzato) e la apre. Il passaggio predefinito resta invariato. |
+| **Customize** (nell’interfaccia italiana: **Personalizzazione**) | Passaggio predefinito | Crea una copia propria della vostra organizzazione (versione 1 del passaggio personalizzato) e la apre. Il passaggio predefinito resta invariato. |
 | **Edit** | Passaggio personalizzato | Apre il passaggio. |
 | **Reset to default** | Passaggio personalizzato | Rimuove il passaggio personalizzato con **tutte le sue versioni**, così torna ad applicarsi quello predefinito. Non può essere annullato. |
 | **Delete** | Vista amministratore | Elimina il passaggio personalizzato con tutte le sue versioni. Un passaggio predefinito non può essere eliminato. Non può essere annullato. |
+
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-it.png" alt="Menu a tre puntini della scheda Trasformazione del formato EDI con l’azione Personalizzazione"><figcaption><p>Il menu a tre puntini di un passaggio predefinito offre <strong>Personalizzazione</strong> (nel testo: <strong>Customize</strong>).</p></figcaption></figure>
 
 Sopra le schede, **New** aggiunge un ulteriore attributo per il formato e **Reset all to default** (visibile solo se esistono passaggi personalizzati) rimuove tutti i passaggi personalizzati del formato con tutte le loro versioni. L'interfaccia mostra **New**, **Reset all to default** e **Delete** solo agli amministratori.
 
@@ -61,7 +63,11 @@ La pagina di dettaglio ha la stessa struttura per tutti e tre i passaggi:
 * **Save** (oppure **Ctrl + S**) salva una bozza. Save è disattivato finché l'XML (XSLT) o il JSON non è valido, così gli errori vengono intercettati prima del salvataggio.
 * Se si lascia un passaggio con modifiche non salvate, DocBits chiede se annullare, scartare o salvare le modifiche.
 
-Modificare una versione attiva o già utilizzata non la cambia: DocBits crea una copia bozza e apre quella. Un passaggio predefinito non viene mai modificato: la prima modifica crea la copia propria della vostra organizzazione. Una bozza non utilizzata si modifica direttamente. Un passaggio scritto a mano si apre nella scheda **Builder** con un banner che propone di convertirlo nel builder; la conversione crea una nuova versione e l'originale resta disponibile.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-it.png" alt="Menu a tendina delle versioni della trasformazione EDI aperto nell’intestazione, con v4 Attivo, v3 Approvato e v2 Approvato con le date, segni di spunta per attivare e matite per modificare"><figcaption><p>Il menu delle versioni elenca ogni versione con il suo stato e offre le azioni per attivare e modificare.</p></figcaption></figure>
+
+Modificare una versione attiva o già utilizzata non la cambia: DocBits crea una copia bozza e apre quella. Un passaggio predefinito non viene mai modificato: la prima modifica crea la copia propria della vostra organizzazione. Una bozza non utilizzata si modifica direttamente. Un passaggio scritto a mano non è ancora un modello del builder: la scheda **Builder** lo segnala e propone **Crea nuova versione e converti**, e la scheda **Codice** mostra la stessa proposta come banner (**Converti in modello del builder**). La conversione crea una nuova versione e l'originale resta disponibile.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-it.png" alt="Scheda Builder del passaggio Anteprima EDI con il messaggio Questo passaggio non è ancora un modello del builder e i pulsanti Mostra codice e Crea nuova versione e converti"><figcaption><p>Un passaggio scritto a mano propone di essere convertito in un modello del builder.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-it.png" alt="La pagina di dettaglio di una trasformazione con il menu delle versioni, le schede Builder, Codice e Flusso, il selettore del documento di esempio e il foglio di stile nell'editor di codice"><figcaption><p>La pagina di dettaglio: menu delle versioni nell'intestazione, schede Builder, Codice e Flusso, documento di esempio e il passaggio stesso.</p></figcaption></figure>
 
@@ -70,6 +76,8 @@ Modificare una versione attiva o già utilizzata non la cambia: DocBits crea una
 Il **Builder** mostra l'XML di origine a sinistra, il mapping al centro e l'XML risultante a destra. Selezionate un elemento nell'albero di origine e trascinatelo su un campo, oppure aggiungete un valore di testo fisso.
 
 Un campo può essere composto da più parti, e ogni parte può avere una condizione: **esiste**, **manca**, **uguale a**, **diverso da** o un'espressione XPath libera, unite con **tutti** o **almeno uno**. I tre pannelli si possono ridimensionare, e l'area del risultato ha un elenco **Campi** e la vista **XML**.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-it.png" alt="Scheda Builder della trasformazione EDI con l’albero XML sorgente a sinistra, il mapping con le condizioni al centro e il risultato con le viste Campi e XML a destra; nessun documento di esempio selezionato"><figcaption><p>Il builder della trasformazione: XML sorgente, mapping con condizioni e risultato.</p></figcaption></figure>
 
 ### Percorsi di estrazione
 
@@ -84,6 +92,8 @@ Il builder di anteprima dispone il PDF con blocchi trascinabili e mostra il risu
 ### Flusso
 
 **Flusso** mostra l'intera pipeline per il documento di esempio scelto: cosa ha prodotto la trasformazione, quali valori hanno trovato i percorsi di estrazione e come l'anteprima li rappresenta. Usatelo per verificare una modifica dall'inizio alla fine senza uscire dalla pagina.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-it.png" alt="Scheda Flusso della trasformazione EDI con la pipeline XML sorgente, Trasformazione, XML DocBits, Percorsi di estrazione con Campi e tabelle e Anteprima con Documento di anteprima; l’area dei dettagli chiede di scegliere prima un documento di esempio"><figcaption><p>La scheda Flusso mostra l’intera pipeline. Scegli un documento di esempio per vedere i dati in ogni fase.</p></figcaption></figure>
 
 ## Regole effettive e attivazione
 

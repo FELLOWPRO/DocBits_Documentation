@@ -1,167 +1,97 @@
-name: Docs Search Sync
-
-# Keeps the fulltextsearch docs search index (CORE-6111, Settings-Assistent)
-# in step with docs.docbits.com.
-#
-# - push to main or de (public_docs/ on both): diffs the two commits and POSTs only the changed
-#   pages (see .github/scripts/docs_search_sync.py "diff" mode). A rename
-#   ingests the new URL before deleting the old one; a SUMMARY.md change
-#   also ingests any page newly reachable from it (even if that page's
-#   own file wasn't touched in this push).
-# - nightly schedule AND workflow_dispatch: the SAME full ingest +
-#   reconcile per lang (hash-skip keeps re-ingesting unchanged pages
-#   cheap — no re-embedding). This is the safety net for whatever a
-#   diff-based push step could miss: a squash-merge whose `before` SHA
-#   doesn't reflect the real prior state, a SUMMARY.md-only publication
-#   change, a replaced image asset, or a run that failed partway through.
-#
-# concurrency: ONE global group, not per-ref (CORE-6111 review round 2) —
-# a full run (nightly/workflow_dispatch) writes ALL languages' indices
-# in a single run, so a per-ref group would still let a main-branch push
-# and a de-branch push (or a full run and either push) race each other's
-# OpenSearch writes. Every sync, on any ref, queues behind whatever's
-# already running rather than cancelling it (cancel-in-progress: false),
-# since a cancelled ingest can leave a page's stale-ordinal cleanup
-# half-applied.
-#
-# Requires two repo secrets that this PR does NOT create (see the PR
-# description for the manual setup step):
-#   DOCS_INGEST_URL  — the fulltextsearch base URL (dev for now)
-#   DOCS_INGEST_KEY  — the shared X-Service-Key value (matches
-#                      fulltextsearch's DOCS_INGEST_SERVICE_KEY config var)
-
-on:
-  push:
-    branches:
-      - main
-      - de
-    paths:
-      - "public_docs/**"
-  schedule:
-    - cron: "17 3 * * *"
+# One-off scoped publication check. This branch is not merged into main.
+name: Docs Search Sync - LN CSD scoped publication
+'on':
   workflow_dispatch: {}
-
-env:
-  PYTHONUNBUFFERED: "1"
-
 permissions:
   contents: read
-
 concurrency:
   group: docs-search-sync
   cancel-in-progress: false
-
 jobs:
-  diff-sync:
-    if: github.event_name == 'push'
+  changed-pages:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
-
-      # The regression tests run on a push only when it adds or changes one of
-      # their test files (Daniel, 2026-12-07). A failing diff fails the job;
-      # a push without a previous commit runs them.
-      - name: Select changed test files
-        id: tests
-        env:
-          BEFORE: ${{ github.event.before }}
-          AFTER: ${{ github.event.after }}
-        run: |
-          set -euo pipefail
-          case "$BEFORE" in
-            ''|0000000000000000000000000000000000000000)
-              echo "run=true" >> "$GITHUB_OUTPUT"
-              exit 0 ;;
-          esac
-          CHANGED=$(git -c core.quotepath=false diff --name-only --diff-filter=ACMR "$BEFORE..$AFTER" -- .github/scripts)
-          if printf '%s\n' "$CHANGED" | grep -qE '^\.github/scripts/test_docs_search_sync[^/]*\.py$'; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "::notice::No changed search sync test file: regression tests skipped."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Check search sync regressions
-        if: steps.tests.outputs.run == 'true'
-        run: python3 -m unittest discover -s .github/scripts -p 'test_docs_search_sync*.py'
-
-      - name: Sync changed pages
-        env:
-          DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
-          DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
-          SYNC_LANG: ${{ github.ref_name }}
-          # Every branch keeps its GitBook content in public_docs/.
-          DOCS_ROOT: public_docs
-          SYNC_BEFORE: ${{ github.event.before }}
-          SYNC_AFTER: ${{ github.event.after }}
-        run: |
-          python3 .github/scripts/docs_search_sync.py diff \
-            --lang "$SYNC_LANG" \
-            --before "$SYNC_BEFORE" \
-            --after "$SYNC_AFTER"
-
-  full-sync:
-    if: >-
-      github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: ubuntu-latest
+    timeout-minutes: 20
     strategy:
       fail-fast: false
-      # 9 languages ingesting at once overloaded the shared ingress (502s)
       max-parallel: 3
       matrix:
-        # lang = index key (docs branch name), root = folder the pages are
-        # read from: public_docs/ on main for English, the branch's public_docs/ for
-        # the languages (fetched into _lang/ by the step below).
         include:
-          - { lang: main, root: public_docs }
-          - { lang: de, root: _lang/public_docs }
-          - { lang: es, root: _lang/public_docs }
-          - { lang: fr, root: _lang/public_docs }
-          - { lang: it, root: _lang/public_docs }
-          - { lang: nl, root: _lang/public_docs }
-          - { lang: pl, root: _lang/public_docs }
-          - { lang: pt, root: _lang/public_docs }
-          - { lang: zh, root: _lang/public_docs }
+        - lang: es
+          before: 3eca867e26fe3abca6118244981ce916b332304c
+          after: 6d5f75307907e2d0b06e32da41a150758cac56b8
+          query: Mappings de exportación para Infor LN y CSD
+        - lang: fr
+          before: 57b98fc355ad42bbbb257bd4cacf52099331d396
+          after: 5995fba3fc5af6441829350aacf4ee74d03c68ab
+          query: Mappings d’export pour Infor LN et CSD
+        - lang: it
+          before: 6c1c2f195e33a6c3149c0580dfe4cd8c38da023a
+          after: 3aa2f2bfac6af84cab2d5b198481ffd7f2b31e31
+          query: Mapping di esportazione per Infor LN e CSD
+        - lang: nl
+          before: 49abb59952e3bad3a15f3402e09f3c2e08b93f4a
+          after: a1fe17520c179b9d951d5fadcfc65d8bb9ef7a54
+          query: Exportmappings voor Infor LN en CSD
+        - lang: pl
+          before: 5f042ab426927dc830dc132c954e1aa039d009ee
+          after: c8b6ea46c18bb37c7c9b7d87e9f2189525b4631e
+          query: Mapowania eksportu dla Infor LN i CSD
+        - lang: pt
+          before: 635b7169fef9c452553bead07658f0a5983b581a
+          after: 1975b19da80484390682027bb194d33370aadbdf
+          query: Mapeamentos de exportação para Infor LN e CSD
+        - lang: zh
+          before: c840b4c0e4d03b14e2a22059752cdabc213e66b0
+          after: d455e1dcc18d8e21cdd89965eea71ebd8c2bf772
+          query: Infor LN 和 CSD 导出映射
     steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 1
+    - name: Read the approved sync implementation
+      uses: actions/checkout@v6
+      with:
+        ref: 89d28dce69794bad7a7ccb7a08706406d874f094
+        fetch-depth: 1
+        sparse-checkout: .github/scripts
+    - name: Keep the sync implementation for the language checkout
+      run: cp .github/scripts/docs_search_sync.py "$RUNNER_TEMP/ln-csd-docs-search-sync.py"
+    - name: Read the published language commit
+      uses: actions/checkout@v6
+      with:
+        ref: ${{ matrix.after }}
+        fetch-depth: 10
+        sparse-checkout: public_docs
+    - name: Restore the approved implementation
+      run: 'mkdir -p .github/scripts
 
-      - name: Check search sync regressions
-        run: python3 -m unittest discover -s .github/scripts -p 'test_docs_search_sync*.py'
-
-      # The language spaces sync from their own branch (public_docs/) since
-      # 2026-11-03; read the pages from there, not from main.
-      - name: Fetch language branch pages
-        if: matrix.lang != 'main'
-        env:
-          SYNC_LANG: ${{ matrix.lang }}
-        run: |
-          git fetch --no-tags --depth=1 origin "+refs/heads/$SYNC_LANG:refs/remotes/origin/$SYNC_LANG"
-          mkdir -p _lang
-          git archive "origin/$SYNC_LANG" public_docs | tar -x -C _lang
-
-      - name: Full ingest + reconcile
-        env:
-          DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
-          DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
-          SYNC_LANG: ${{ matrix.lang }}
-          DOCS_ROOT: ${{ matrix.root }}
-        run: |
-          python3 .github/scripts/docs_search_sync.py full \
-            --lang "$SYNC_LANG"
-
-      # Self test: one real question per language must find its page through
-      # the live hybrid search (kNN + BM25 + DigitalOcean rerank). Fails when
-      # the language index is empty, hits are outside the language space, or
-      # the service fell back to BM25 only (embedding/rerank not working).
-      - name: Verify search
-        env:
-          DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
-          DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
-          SYNC_LANG: ${{ matrix.lang }}
-          DOCS_ROOT: ${{ matrix.root }}
-        run: |
-          python3 .github/scripts/docs_search_sync.py verify --lang "$SYNC_LANG"
+        cp "$RUNNER_TEMP/ln-csd-docs-search-sync.py" .github/scripts/docs_search_sync.py'
+    - name: Ingest the changed documentation pages
+      env:
+        DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
+        DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
+        DOCS_ROOT: public_docs
+        SYNC_LANG: ${{ matrix.lang }}
+        SYNC_BEFORE: ${{ matrix.before }}
+        SYNC_AFTER: ${{ matrix.after }}
+      run: python3 .github/scripts/docs_search_sync.py diff --before "$SYNC_BEFORE" --after "$SYNC_AFTER" --lang "$SYNC_LANG"
+    - name: Verify language search health
+      env:
+        DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
+        DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
+        DOCS_ROOT: public_docs
+        SYNC_LANG: ${{ matrix.lang }}
+      run: python3 .github/scripts/docs_search_sync.py verify --lang "$SYNC_LANG"
+    - name: Verify the new mapping guide in hybrid search
+      env:
+        DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
+        DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
+        DOCS_ROOT: public_docs
+        SYNC_LANG: ${{ matrix.lang }}
+        SYNC_QUERY: ${{ matrix.query }}
+      run: "python3 - <<'PY'\nimport importlib.util,json,os,time\nspec=importlib.util.spec_from_file_location(\"docs_sync\"\
+        , \".github/scripts/docs_search_sync.py\")\nmodule=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)\n\
+        lang=os.environ[\"SYNC_LANG\"]\nexpected=module.full_url(\"infor-integration-and-configuration/exporting-to-infor/export-mapping-for-ln-and-csd\"\
+        ,lang).rstrip(\"/\")\nfor attempt in range(10):\n    result=module._call_endpoint(\"/docs/search\",{\"query\":os.environ[\"\
+        SYNC_QUERY\"],\"lang\":lang,\"k\":5},dry_run=False)\n    urls=[hit.get(\"url\",\"\").rstrip(\"/\") for hit in result.get(\"\
+        hits\",[])]\n    found=expected in urls\n    fallback=bool(result.get(\"fallback_bm25_only\"))\n    print(json.dumps({\"\
+        lang\":lang,\"attempt\":attempt+1,\"mapping_page_found\":found,\"bm25_fallback\":fallback}),flush=True)\n    if found\
+        \ and not fallback:break\n    time.sleep(3)\nelse:raise SystemExit(\"The new mapping guide was not retrieved through\
+        \ hybrid search\")\nPY"

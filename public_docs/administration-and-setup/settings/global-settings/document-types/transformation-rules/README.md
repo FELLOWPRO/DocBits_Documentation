@@ -58,7 +58,7 @@ Transformation rules worden **per documenttype** ingeschakeld door een **organis
 2. Klik op het pictogram **settings** (tandwiel) op de workflowkaart van het documenttype.
 3. Open **Transformation Rules** en zet de schakelaar aan (hij staat uit totdat u dat doet). Klik op **Manage transformation rules** om de lijst te openen.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>De schakelaar Transformation Rules in de aanvullende instellingen van een documenttype</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-nl.png" alt="De regelschakelaars in de aanvullende instellingen van een documenttype: Lay-outs beheren, Aangepaste validatieregels en Transformatieregels"><figcaption><p>De schakelaar Transformatieregels in de aanvullende instellingen van een documenttype</p></figcaption></figure>
 
 De workflowkaart van het documenttype toont nu een link **Transformation Rules** en een link **Logs** voor de uitvoeringslogs.
 
@@ -77,6 +77,8 @@ De lijst toont alle regels van het documenttype, gesorteerd op **prioriteit** en
 
 Boven de lijst kunt u zoeken, filteren op scope (**All**, **Header**, **Table**, **Column**, **Group**, **Routing**) en op **Active / Inactive**, en **Export**, **Import** en **New rule** gebruiken.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-nl.png" alt="De lijst met transformatieregels met rangnummers, scopefilters, de knoppen Exporteren en Importeren en het geopende rijmenu van een regel"><figcaption><p>De regellijst: rang, scopechips en filters bovenaan, Exporteren en Importeren in de werkbalk en het rijmenu van een regel.</p></figcaption></figure>
+
 Regels komen uit drie bronnen, net als bij validation rules, weergegeven in drie kleuren met een legenda: **System default**-regels die met DocBits worden meegeleverd (gebruik **Customize** voor een bewerkbare kopie), **Customized** systeemregels (**Reset to default** herstelt het origineel) en **Custom** regels die u zelf hebt gemaakt.
 
 ### De volgorde wijzigen
@@ -92,6 +94,8 @@ Gebruik de volgorde bewust wanneer twee regels hetzelfde doel schrijven (zie hie
 * **Skip**: de bestaande regel behouden en de geïmporteerde negeren.
 * **Rename**: de regel onder een nieuwe key importeren naast de bestaande.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-nl.png" alt="De exportkeuzelijst van de transformatieregels om de te exporteren regels te kiezen"><figcaption><p>De exportkeuzelijst: kies de regels die in het JSON-bestand komen.</p></figcaption></figure>
+
 Wanneer de import klaar is, toont een resultaatlijst per regel of hij **created**, **revived**, **renamed**, **skipped** of **failed** is. Gebruik export en import om regels tussen documenttypen of omgevingen te verplaatsen. Controleer de geïmporteerde regels in de live preview voordat u erop vertrouwt.
 
 Regels komen uit drie bronnen, net als bij validation rules: **System default**-regels die met DocBits worden meegeleverd (klik op **Customize** voor een bewerkbare kopie), **Customized** systeemregels (**Reset to Default** herstelt het origineel) en **Custom** regels die u zelf hebt gemaakt.
@@ -100,7 +104,7 @@ Regels komen uit drie bronnen, net als bij validation rules: **System default**-
 
 Klik op **New rule**. De builder heeft drie stappen aan de linkerkant en een **Live preview** aan de rechterkant. Bovenaan vat hij de regel in één zin samen terwijl u hem opbouwt.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="De scopekaarten van de regelbouwer (header field, table rows, table column en routing; de kaart Field group staat niet op deze oudere schermafbeelding)."><figcaption><p>De scopekaarten van de regelbouwer. In de huidige versie volgt na <strong>Table column</strong> een vijfde kaart, <strong>Field group</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-nl.png" alt="De scopekaarten van de regelbouwer: header field, table rows, table column, field group en routing"><figcaption><p>De scopekaarten van de regelbouwer, met als vijfde kaart <strong>Field group</strong>.</p></figcaption></figure>
 
 ### Stap 1 — Wat & waar
 
@@ -115,6 +119,8 @@ Klik op **New rule**. De builder heeft drie stappen aan de linkerkant en een **L
 | **Field group** | een veld in een herhaalbare groep van de lay-out (subgroep) | een veldgroep en het veld erin; de bron kan een ander veld van dezelfde groep zijn | eenmalig per exemplaar van de groep |
 
 Bij **Field group** kiest u ook de groep onder **Field group**; de keuzelijst is leeg wanneer geen lay-out van het documenttype een herhaalbare groep heeft. Voer daarna de **Rule Name** in (de **Rule key** wordt daarvan afgeleid), kies het **Target field** / **Table name** / **Target column** en optioneel een **Description**. **Log execution** schrijft één logboekregel per toepassing — handig terwijl u een regel afstelt.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-nl.png" alt="Stap 1 van een transformatieregel met de scope Field group en de keuzelijst Veldgroep"><figcaption><p>Stap 1 met de scope Field group: kies de groep en daarna het doelveld erin.</p></figcaption></figure>
 
 ### Stap 2 — Wanneer hij loopt
 
@@ -140,7 +146,7 @@ Twee opties bepalen hoe vaak de regel geldt:
 
 In de voorbeelden hieronder markeert `·` één spatie, zodat voorloop-, volg- en herhaalde spaties zichtbaar blijven. Voer in DocBits een echte spatie in, niet het teken `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Alle stappen, gegroepeerd naar doel</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-nl.png" alt="The step menu"><figcaption><p>Alle stappen, gegroepeerd naar doel</p></figcaption></figure>
 
 | Stap               | Instellingen                                                                              | Voorbeeld invoer → uitvoer                                                                 |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |

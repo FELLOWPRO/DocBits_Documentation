@@ -20,6 +20,8 @@ Beheerders gebruiken **Scripts** om verwerkingsregels van een documenttype te be
 4. Open het **filter**-venster om te filteren op **Document type**, **Trigger event** en een datumbereik **Modified from / to**. **Apply** past het filter toe, **Clear** zet het terug.
 5. Kies de sortering met de sorteerknoppen: **Execution order** (standaard), **A-Z**, **Z-A**, laatst gewijzigd nieuwste of oudste eerst.
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-nl.png" alt="Het geopende filtervenster van de scriptlijst met Triggergebeurtenis, Gewijzigd van en Gewijzigd naar, Filters Wissen en Toepassen"><figcaption><p>Het filtervenster: Triggergebeurtenis en een datumbereik voor de wijzigingsdatum. Toepassen filtert de lijst, Filters Wissen zet het terug.</p></figcaption></figure>
+
 Elke kaart toont de scriptnaam, de uitvoeringsvolgorde als genummerd label, de trigger, de versie, wie het script heeft aangemaakt en het laatst heeft gewijzigd, en de status. Een badge **Standard** markeert een standaardscript dat DocBits levert: het is alleen-lezen en kan niet worden verwijderd. Het potlood opent de editor; het kopieerpictogram dupliceert het script (het dialoogvenster stelt de naam "<naam> (Copy)" voor); het prullenbakpictogram verwijdert het script na een bevestiging. **New** opent de editor voor een nieuw script. Bestaat er nog geen script, dan toont de pagina **No scripts yet** met een knop om er een aan te maken.
 
 ### Met meerdere scripts tegelijk werken
@@ -66,5 +68,7 @@ Gebruik de schakelaar **Active/Inactive** op de scriptkaart. De wijziging wordt 
 * **Delete Draft**: verwijdert een concept. Wordt alleen aangeboden voor concepten, en alleen zolang het script meer dan één versie heeft.
 
 Wanneer u een andere versie actief maakt, waarschuwt DocBits dat niet-opgeslagen wijzigingen verloren gaan. **Undo Unsaved Changes** in de werkbalk verwerpt uw niet-opgeslagen bewerkingen.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-nl.png" alt="De scripteditor met naam, documenttype, trigger en uitvoeringsvolgorde, de code en het geopende paneel Versiegeschiedenis met de actieve versie 2 en de goedgekeurde versie 1"><figcaption><p>De editor van een gepubliceerd script met het veld Execution order en het paneel Versiegeschiedenis.</p></figcaption></figure>
 
 Voor scriptvoorbeelden en beschikbare functies, zie [Scripting in DocBits](scripting-in-docbits/README.md).

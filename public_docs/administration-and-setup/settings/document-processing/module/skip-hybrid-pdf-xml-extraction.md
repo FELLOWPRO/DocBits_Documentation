@@ -35,7 +35,7 @@ Para organizações da UE/Alemanha, deixe esta configuração **desativada**. De
 1. **Abrir a configuração**:
    * Vá para **Configurações**.
    * Selecione **Processamento de Documentos**.
-   * Selecione **Módulo**.
+   * Selecione **Módulo** e abra **Integração de documentos**.
    * Abra a seção **Tipo de Documento**.
    * Encontre **Ignorar a extração de XML de PDFs híbridos** e acione o botão.
 2. **Escolher o modo**:

@@ -37,14 +37,14 @@ Estes casos de treinamento explicam funções do relatório. Uma recomendação 
 
 ## Configurações do relatório
 
-O relatório lê quatro configurações da organização que um administrador mantém em **Settings → Module → Dashboards & Analytics**. Elas definem a meta e a visão de custos; um campo vazio significa que o DocBits usa o padrão.
+O relatório lê quatro configurações da organização que um administrador mantém em **Settings → Document Processing → Module → Dashboards & Analytics** (cartão **Dashboards**). Os campos são exibidos enquanto **Analytics dashboard** está ligado. Elas definem a meta e a visão de custos; um campo vazio significa que o DocBits usa o padrão.
 
 | Configuração | Padrão | O que controla |
 | --- | --- | --- |
-| Touchless target | 70 % | A parcela de documentos que deve passar sem uma intervenção de processamento. O relatório a usa como marca da meta no gráfico de taxa. |
+| Touchless target (pure rate) | 70 % | A parcela de documentos que deve passar sem uma intervenção de processamento. O relatório a usa como marca da meta no gráfico de taxa. |
 | Minutes per AP intervention | 6 min | O tempo que um funcionário de AP precisa para corrigir e liberar um documento. |
-| Hourly cost | 40 | O custo de uma hora de trabalho de AP na moeda abaixo. |
-| Currency | EUR | A moeda da visão de custos, como um código ISO 4217 de três letras, por exemplo `EUR`, `CHF` ou `USD`. O DocBits armazena o código em maiúsculas e rejeita um valor que não seja um código de moeda, para que um erro de digitação não chegue ao relatório. |
+| Cost per AP hour | 40 | O custo de uma hora de trabalho de AP na moeda abaixo. |
+| Currency (ISO code) | EUR | A moeda da visão de custos, como um código ISO 4217 de três letras, por exemplo `EUR`, `CHF` ou `USD`. O DocBits armazena o código em maiúsculas e rejeita um valor que não seja um código de moeda, para que um erro de digitação não chegue ao relatório. |
 
 A API verifica os valores armazenados novamente e usa o padrão para um valor com o qual não consegue trabalhar.
 

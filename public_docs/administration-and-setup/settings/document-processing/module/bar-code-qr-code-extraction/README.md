@@ -14,10 +14,10 @@ Para ativar a funcionalidade, siga estes passos:
 
 1. **Abra Configurações**:
    * No painel, vá para **Configurações**.
-   * Selecione **Processamento de documentos** (grupo **Processamento de documentos** da barra lateral) e depois **Módulo**.
+   * Selecione **Processamento de documentos** (grupo **Processamento de documentos** da barra lateral), depois **Módulo** e abra **Integração de documentos**.
 2. **Ative a funcionalidade**:
-   * Role até a opção **Extração de códigos de barras / QR**.
-   *   Mova o interruptor para ativar a extração.\
+   * No cartão **Tipo de documento**, localize a opção **Bar-Code/QR Code extraction**.
+   *   Mova o interruptor para ativá-la. O campo **Select** aparece então; escolha os tipos de código que o DocBits deve ler.\
        \
 
 
@@ -65,7 +65,7 @@ Pode dividir um documento de várias páginas em documentos separados sempre que
 
 1. Vá para **Settings → Document Processing → Classification and Extraction**.
 2. Localize a opção **Document Splitting**.
-3. Em **Split**, selecione **Split by Barcode/QR-Code**.
+3. Em **Split**, selecione **Split by Barcode / QR Code**.
 4. Em **Barcode Type**, escolha um ou mais dos tipos de código suportados listados acima.
 5. Em **Barcode Pattern**, defina o padrão que aciona uma divisão. Pode ser uma string fixa ou uma expressão regular, por exemplo `^INV\d{6}$` para corresponder a códigos de barras como `INV123456`.
 

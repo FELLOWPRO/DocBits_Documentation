@@ -4,9 +4,9 @@ Auto Accounting precisa de um módulo ativado, dados mestres contábeis e uma fa
 
 ## Verificar as configurações do módulo
 
-1. Abra **Configurações → Módulo → Ordem e Finanças** e expanda **Contabilidade automática**. O caminho mais antigo **Processamento de Documentos → Módulo → Purchase Order / Auto Accounting** não é mais o caminho exibido na aplicação atual.
+1. Abra **Configurações → Módulo → Ordem e Finanças** (grupo **Processamento de documentos** da barra lateral) e expanda o cartão **Contabilidade automática**. Cada alteração nesta página é salva imediatamente.
 2. Escolha o **Tipo** do seu sistema conectado (**LN** ou **M3**). Ative a **Contabilidade automática** somente quando os dados mestres necessários e a conexão estiverem prontos.
-3. Quando ativado, selecione a lista **Contas** e as listas de dimensões apropriadas ao seu sistema. Para LN, os campos visíveis incluem **Menu suspenso de intervalo de dimensões** e **Nome da lista de dimensões**. O M3 tem campos diferentes. Use **Redefinir dados contábeis na alteração do elemento** apenas se o recálculo após a alteração de um elemento for intencional.
+3. Quando ativado, selecione a lista **Contas** e as listas de dimensões apropriadas ao seu sistema. Para LN, os campos visíveis são **Menu suspenso de intervalo de dimensões** e **Nome da lista de dimensões**. Para M3, são **Menu suspenso de intervalo de dimensões**, **General Dropdown** e **PO Account List Name**. Use **Limpar linhas contábeis quando os dados fiscais forem editados** apenas se os usuários devem ser solicitados a remover as linhas contábeis existentes sempre que o valor líquido, o código de imposto ou o país do imposto de uma linha de imposto mudar.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-624-auto-accounting-off-pt.png" alt="Configurações do módulo Ordem e Finanças em português com a Contabilidade automática desativada e o Tipo definido como LN"><figcaption><p>A Contabilidade automática está desativada na organização de teste do Sandbox em português.</p></figcaption></figure>
 

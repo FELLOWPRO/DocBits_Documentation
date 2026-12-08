@@ -95,7 +95,7 @@ Com **Comportamento padrão**, as tarefas em aberto permanecem abertas quando um
 
 1. Vá para **Configurações**.
 2. Selecione **Processamento de documentos** (grupo **Processamento de documentos** da barra lateral).
-3. Selecione **Módulo**.
+3. Selecione **Módulo** e abra **Integração de documentos**.
 4. Abra a seção **Tipo de documento**.
 5. Ative **Tarefas e Notificações**.
 6. (Opcional) Ative **Contagem de tarefas do painel** para exibir o ícone de tarefa no painel.

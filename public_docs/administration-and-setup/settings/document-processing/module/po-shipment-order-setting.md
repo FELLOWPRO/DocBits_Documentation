@@ -8,19 +8,19 @@ A seção **Pedido de Envio de PO** fornece uma análise do status de entrega e 
 
 Para ativar este recurso:
 
-1. Vá para **Configurações** → **Processamento de documentos** → **Módulo** (grupo **Processamento de documentos** da barra lateral).
-2. Abra a seção **Ordem de compra** (*Conciliação e Validação de Pedidos de Compra*).
-3.  Ative a opção **Ordem de Remessa de PO**.
+1. Vá para **Configurações** → **Módulo** → **Ordem e Finanças** (grupo **Processamento de documentos** da barra lateral). Somente administradores podem abrir esta página.
+2. Abra o cartão **Ordem de compra** (*Conciliação e Validação de Pedidos de Compra*); ele está aberto quando você chega.
+3.  Ative o interruptor **Ordem de Remessa de PO**. Ele é salvo imediatamente e vale para toda a organização.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pt.png" alt="Seção Ordem de compra em Configurações → Processamento de documentos → Módulo com o interruptor Ordem de Remessa de PO" width="563"><figcaption><p>Configurações → Processamento de documentos → Módulo → Ordem de compra</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pt.png" alt="Cartão Ordem de compra em Configurações → Processamento de documentos → Módulo com o interruptor Ordem de Remessa de PO" width="563"><figcaption><p>Configurações → Processamento de documentos → Módulo → Ordem de compra</p></figcaption></figure></div>
 
-A mesma seção contém mais dois interruptores: **Painel de PO** adiciona à navegação um painel de pedidos de compra, e **Painel de Pedidos de Remessa** adiciona um painel de pedidos de remessa que lista as entregas recebidas por item do pedido de compra.
+O interruptor apenas adiciona o painel **Ordem de Remessa de PO** à tela de Correspondência de Pedido de Compra; ele não altera nenhum dado e não tem efeito sobre a exportação. O painel precisa de dados de entrega do seu ERP, portanto fica vazio sem eles. O mesmo cartão contém dois interruptores relacionados que funcionam independentemente dele: **Painel de PO** adiciona um painel de pedidos de compra ao menu à esquerda, e **Painel de Pedidos de Remessa** adiciona um painel de pedidos de remessa ao menu à esquerda.
 
 ## **Onde Aparece**
 
 Uma vez habilitada, a seção Ordem de Remessa de PO se torna visível na interface de Correspondência de Pedido de Compra.
 
-![](https://docs.docbits.com/~gitbook/image?url=https%3A%2F%2F578966019-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FT2n2w4uDCJvv7CJ5zrdk%252Fuploads%252F2R9tB3JySdIMk8meRSVZ%252FPO-Shipment-Order-1.jpg%3Falt%3Dmedia%26token%3D70aa50f4-84cd-4a55-b580-037b893d1f5b\&width=768\&dpr=4\&quality=100\&sign=e4619335\&sv=2)
+<figure><img src="../../../../.gitbook/assets/PO-Shipment-Order-1.jpg" alt="Tabela Ordem de Remessa de PO com quantidade enviada, faturada e em aberto, uma barra de progresso de 76 por cento e a data de entrega"><figcaption><p>A tabela Ordem de Remessa de PO na tela de Correspondência de Pedido de Compra.</p></figcaption></figure>
 
 ### **Ordem de Remessa de PO – Descrições dos Campos**
 

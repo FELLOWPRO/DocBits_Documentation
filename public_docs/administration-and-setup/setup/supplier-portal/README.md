@@ -14,9 +14,9 @@ Um administrador explica a opção do portal, a seleção do plano, a preparaç�
 
 ## Admin: ativar o portal
 
-1. Nas configurações, abra os módulos e selecione **Integração de Documentos**.
-2. Expanda **Envio e Fornecedor** e ative **Portal do Fornecedor**.
-3. Se aparecer uma janela de ativação, verifique o plano apresentado e confirme a ativação pretendida.
+1. Vá para **Configurações → Processamento de Documentos → Módulo → Integração de Documentos** (grupo **Processamento de Documentos** da barra lateral).
+2. Expanda o cartão **Envio e Fornecedor** e ative **Portal do Fornecedor**.
+3. Ao ligar o interruptor, abre-se uma janela de assinatura. Verifique o plano apresentado e confirme; a configuração só é salva depois da sua confirmação. Desligar salva diretamente.
 
 <figure><img src="../../../.gitbook/assets/dbdc-49-module-pt-20261031.png" alt="Vista real do Dev em português, Envio e Fornecedor: Portal do Fornecedor já está ativado nesta organização de teste. O interruptor não foi alterado para a captura."><figcaption><p>Vista real do Dev em português, Envio e Fornecedor: Portal do Fornecedor já está ativado nesta organização de teste. O interruptor não foi alterado para a captura.</p></figcaption></figure>
 

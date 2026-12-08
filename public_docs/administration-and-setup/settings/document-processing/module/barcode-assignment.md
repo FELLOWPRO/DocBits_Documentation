@@ -10,11 +10,11 @@ Esta configuração está **desativada por padrão**.
 
 1. Vá para **Configurações**.
 2. Selecione **Processamento de Documentos** (grupo **Processamento de Documentos** da barra lateral).
-3. Selecione **Módulo**.
+3. Selecione **Módulo** e abra **Integração de documentos**.
 4. Abra a seção **Tipo de Documento**.
 5. Encontre **Atribuição por código de barras** e ligue o botão.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Botão de Atribuição por código de barras"><figcaption><p>O botão de Atribuição por código de barras em Configurações → Processamento de Documentos → Módulo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Botão de Atribuição por código de barras"><figcaption><p>O botão de Atribuição por código de barras em Configurações → Processamento de Documentos → Módulo → Integração de documentos.</p></figcaption></figure>
 
 ### O que você obtém ao ativá-la
 

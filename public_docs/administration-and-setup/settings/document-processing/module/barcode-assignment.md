@@ -10,11 +10,11 @@ This setting is **disabled by default**.
 
 1. Go to **Settings**.
 2. Select **Document Processing** (sidebar group **Document Processing**).
-3. Select **Module**.
+3. Select **Module** and open **Document Integration**.
 4. Open the **Document Type** section.
 5. Find **Barcode Assignment** and switch the toggle on.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Barcode Assignment toggle"><figcaption><p>The Barcode Assignment toggle in Settings → Document Processing → Module.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Barcode Assignment toggle"><figcaption><p>The Barcode Assignment toggle in Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
 ### What You Get When You Enable It
 

@@ -4,9 +4,9 @@ Annotation Mode lets you place notes directly on a document during validation. Y
 
 ## Turn on Annotation Mode
 
-An administrator opens **Settings → Module → Document Integration → Document Type** and turns on **Annotation Mode**. If you cannot see the annotation button during validation, ask an administrator to check this setting and your access.
+An administrator opens **Settings → Document Processing → Module → Document Integration → Document Type** and turns on **Annotation Mode**. If you cannot see the annotation button during validation, ask an administrator to check this setting and your access.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-123-annotation-settings-en-20261101.png" alt="Current English Document Type section with Workflow Builder and Annotation Mode enabled"><figcaption><p>The Document Type section under Settings → Module → Document Integration. Annotation Mode is shown enabled in this example.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-123-annotation-settings-en-20261101.png" alt="Current English Document Type section with Workflow Builder and Annotation Mode enabled"><figcaption><p>The Document Type card under Settings → Document Processing → Module → Document Integration. Annotation Mode is shown enabled in this example.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/ay0gGtwlqRE" %}
 DocBits Annotation Mode Tutorial: Add Notes in Validation & Download With/Without Annotations

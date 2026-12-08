@@ -35,7 +35,7 @@ For EU/DE organizations, leave this setting **disabled**. Under the 2025 e-invoi
 1. **Open the setting**:
    * Go to **Settings**.
    * Select **Document Processing**.
-   * Select **Module**.
+   * Select **Module** and open **Document Integration**.
    * Open the **Document Type** section.
    * Find **Skip Hybrid PDF XML Extraction** and toggle the slider.
 2. **Choose the mode**:

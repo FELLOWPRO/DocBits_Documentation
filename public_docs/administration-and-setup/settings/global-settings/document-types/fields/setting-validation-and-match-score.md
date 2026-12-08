@@ -4,7 +4,7 @@
 
 Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, wybierz **Pola** na karcie typu dokumentu i użyj **Szukaj według nazwy**, aby znaleźć pole, na przykład `invoice_id` (wyświetlane jako **Numer faktury**). Po każdej zmianie kliknij **Zapisz ustawienia**.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-679-fields-overview-pl-20261011.png" alt="Polska strona Pola w Sandbox z ustawieniami rozpoznawania, elementami OCR i WYNIK MECZU, kolumnami pól i przyciskiem Zapisz ustawienia"><figcaption>Elementy sterujące rozpoznawaniem znajdują się nad listą pól.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-pl.png" alt="Wiersz pola invoice_id (Numer faktury) z osobnymi kolumnami Wymuszenie walidacji, OCR i Wynik dopasowania"><figcaption><p>Wymuszenie walidacji, OCR i Wynik dopasowania to osobne kolumny w wierszu pola.</p></figcaption></figure>
 
 ## Wymuszenie walidacji
 

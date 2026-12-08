@@ -6,14 +6,14 @@ Zmiany wprowadzone w Layout Builderze zaczynają obowiązywać dopiero po ich za
 
 Po edycji układu wybierz **Zapisz** w prawym górnym rogu nagłówka albo naciśnij **Ctrl+S** (**Cmd+S** na Macu).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-pl.png" alt="Nagłówek Layout Buildera z przyciskiem Zapisz po prawej stronie"><figcaption>Przycisk Zapisz znajduje się w prawym górnym rogu Layout Buildera.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-pl.png" alt="Kreator układów: po lewej nazwa układu, Typ dokumentu i Typ układu, po prawej przyciski z ikonami Automatyczne generowanie szablonu, Cofnij, Ponów, Edit JSON, Copy JSON, Ustawienia układu oraz wyszarzony przycisk Zapisz"><figcaption><p>Nagłówek Layout Buildera bez zmian: przycisk <strong>Zapisz</strong> jest wyszarzony.</p></figcaption></figure>
 
 Podczas pracy nagłówek pokazuje stan Twoich zmian:
 
 - **Zapisz** jest wyszarzone, dopóki układ nie został zmieniony — nie ma czego zapisywać.
 - Komunikat **Niezapisane zmiany** pojawia się, gdy tylko zmodyfikujesz układ, także gdy zmienisz jego nazwę. **Zapisz** jest wtedy dostępne.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-pl.png" alt="Nagłówek Layout Buildera z komunikatem Niezapisane zmiany obok przycisku Zapisz"><figcaption>Komunikat Niezapisane zmiany jest widoczny, dopóki układ nie zostanie zapisany.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-pl.png" alt="Nagłówek Kreatora układów z komunikatem Niezapisane zmiany obok przycisków z ikonami, z dostępnym przyciskiem Cofnij i aktywnym przyciskiem Zapisz"><figcaption><p>Komunikat <strong>Niezapisane zmiany</strong> jest widoczny, dopóki układ nie zostanie zapisany.</p></figcaption></figure>
 
 Po udanym zapisie komunikat zastępuje godzina ostatniego zapisu.
 
@@ -53,12 +53,14 @@ Pozostałe akcje dotyczące układu to osobne przyciski z ikonami obok **Zapisz*
 
 ### Layout settings
 
-**Layout settings** otwiera małe okno z polami wyboru dla całego układu:
+**Layout settings** (w interfejsie: **Ustawienia układu**) otwiera małe okno z polami wyboru dla całego układu:
 
-- **Show Tab Index** — pokazuje numer indeksu tabulacji na polach w kreatorze, abyś mógł sprawdzić kolejność tabulacji. To pomoc wyświetlania podczas edycji.
-- **Auto generate tab index** — indeksy tabulacji są przypisywane polom wejściowym automatycznie, w kolejności kolejnej.
-- **Disable Extraction** — ukrywa szare pole potwierdzenia ekstrakcji na ekranie walidacji pól.
-- **Validation time spent counter** — pokazuje licznik czasu spędzonego na widoku walidacji.
+- **Show Tab Index** (**Pokaż indeks kart**) — pokazuje numer indeksu tabulacji na polach w kreatorze, abyś mógł sprawdzić kolejność tabulacji. To pomoc wyświetlania podczas edycji.
+- **Auto generate tab index** (**Automatyczne generowanie indeksu kart**) — indeksy tabulacji są przypisywane polom wejściowym automatycznie, w kolejności kolejnej.
+- **Disable Extraction** (**Wyłącz ekstrakcję**) — ukrywa szare pole potwierdzenia ekstrakcji na ekranie walidacji pól.
+- **Validation time spent counter** (**Licznik czasu spędzonego na walidacji**) — pokazuje licznik czasu spędzonego na widoku walidacji.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-pl.png" alt="Okno Ustawienia układu z czterema polami wyboru: Pokaż indeks kart, Automatyczne generowanie indeksu kart, Wyłącz ekstrakcję i Licznik czasu spędzonego na walidacji"><figcaption><p>Okno <strong>Ustawienia układu</strong>.</p></figcaption></figure>
 
 Pamiętaj, aby po zmianie ustawienia wybrać **Zapisz**.
 

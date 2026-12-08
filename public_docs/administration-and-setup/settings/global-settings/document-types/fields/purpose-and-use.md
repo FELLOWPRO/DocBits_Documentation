@@ -4,7 +4,7 @@
 
 Otwórz stronę w **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Pola** na karcie typu dokumentu.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pl.png" alt="Strona Ustawienia pola typu dokumentu Faktura z suwakami rozpoznawania u góry i poniżej grupą pól"><figcaption><p>Ustawienia pola typu dokumentu Faktura: suwaki rozpoznawania u góry, poniżej po jednym wierszu na pole.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pl.png" alt="Strona Ustawienia pola typu dokumentu Faktura z suwakami rozpoznawania u góry i grupą Szczegóły faktury z jednym wierszem na pole poniżej"><figcaption><p>Ustawienia pola typu dokumentu Faktura: suwaki rozpoznawania u góry, poniżej po jednym wierszu na pole.</p></figcaption></figure>
 
 ## Kiedy zmieniać ustawienia pól
 

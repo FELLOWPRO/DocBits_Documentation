@@ -28,6 +28,8 @@ Są dwa sposoby:
 * Kliknij tytuł na liście, zmień tekst w oknie podręcznym *Update title* i naciśnij Enter.
 * Kliknij ikonę tłumaczenia w kolumnie *Actions*, aby otworzyć okno *Update translation key*. Pokazuje ono *Column name* (tylko do odczytu), *Title* i *Translation Key* (tylko do odczytu, z przyciskiem **Auto-Generate**) oraz przyciski **Back** i **Update**. Po **Update** pojawia się komunikat potwierdzenia.
 
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207-pl.png" alt="Okno Zaktualizuj klucz tłumaczenia dla kolumny ITEM_NUMBER z polami Nazwa kolumny, Tytuł i Klucz do tłumaczenia oraz przyciskami Z powrotem i Aktualizacja"><figcaption><p>Okno <strong>Zaktualizuj klucz tłumaczenia</strong> (Update translation key).</p></figcaption></figure>
+
 Ikona informacji obok pokazuje, która etykieta obowiązuje obecnie i skąd pochodzi. Zmienia się tylko etykieta; techniczna *Column name* pozostaje taka sama, więc skrypty, mapowania eksportu i wytrenowane reguły nadal działają.
 
 ## Zmiana typu lub tabeli
@@ -38,8 +40,10 @@ Nie jest to możliwe. Ukryj kolumnę (lub usuń ją, jeśli jest Twoja własna) 
 
 Akcja usuwania jest dostępna tylko dla kolumn utworzonych przez Twoją organizację. Kolumn domyślnych nie można usunąć; zamiast tego ukryj je.
 
-1. Otwórz menu z trzema kropkami w kolumnie *Actions* i wybierz **Delete**. Dla kolumn domyślnych ta pozycja nie jest dostępna.
+1. Otwórz menu z trzema kropkami w kolumnie *Actions* i wybierz **Usuwać** (w tekście: Delete). Dla kolumn domyślnych ta pozycja nie jest dostępna.
 2. Kolumna jest usuwana natychmiast. Nie ma okna potwierdzenia, więc sprawdź wiersz, zanim klikniesz.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207-pl.png" alt="Lista Kolumny tabeli z otwartym menu z trzema kropkami przy wierszu, pokazującym pozycję Usuwać"><figcaption><p>Menu z trzema kropkami przy kolumnie oferuje <strong>Usuwać</strong> (Delete).</p></figcaption></figure>
 
 Co się dzieje:
 

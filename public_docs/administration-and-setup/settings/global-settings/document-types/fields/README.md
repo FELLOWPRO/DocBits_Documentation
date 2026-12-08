@@ -2,7 +2,7 @@
 
 Strona **Ustawienia pola** typu dokumentu wymienia każde pole, które DocBits wyodrębnia lub zapisuje dla tego typu. Tutaj decydujesz, które pola są potrzebne do walidacji i jak pewne musi być rozpoznanie każdego z nich. Otwórz stronę z karty typu dokumentu: **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, a następnie **Pola** na karcie.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pl.png" alt="Strona Ustawienia pola typu dokumentu Faktura z suwakami rozpoznawania u góry i poniżej grupami pól"><figcaption><p>Strona <strong>Ustawienia pola</strong> typu dokumentu Faktura. Przełączniki i progi w wierszu dotyczą tylko tego jednego pola. Etykieta WYNIK MECZU na starszym zrzucie ekranu oznacza próg dopasowania (WYNIK DOPASOWANIA), nie wynik sportowy.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pl.png" alt="Strona Ustawienia pola typu dokumentu Faktura: suwaki OCR i WYNIK DOPASOWANIA oraz przycisk Przywróć ustawienia domyślne u góry, poniżej grupa Szczegóły faktury z jednym wierszem na pole i kolumnami Wymagany, Tylko do odczytu, Ukryty, Wymuszenie walidacji, Liczy się jako korekta, Użyj sztucznej inteligencji, OCR, Wynik dopasowania i Formuła"><figcaption><p>Strona <strong>Ustawienia pola</strong> typu dokumentu Faktura. Przełączniki i progi w wierszu dotyczą tylko tego jednego pola.</p></figcaption></figure>
 
 ## Przegląd
 
@@ -36,6 +36,14 @@ Pole wyboru w nagłówku kolumn **WYMAGANY**, **TYLKO DO CZYTANIA**, **UKRYTY** 
 Dla istniejącego pola nie ma okna edycji. Zmień nazwę wyświetlaną w komórce **Pola** wiersza, zmień przełączniki i progi w tym samym wierszu i kliknij **Zapisz ustawienia**. Nazwy i typu danych istniejącego pola nie można zmienić; aby uzyskać inną nazwę lub typ, utwórz nowe pole.
 
 Aby przenieść pola do innej grupy, zaznacz je w pierwszej kolumnie i wybierz **Przypisz ponownie grupę pól** z menu w nagłówku tabeli, a następnie wskaż grupę docelową.
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-pl.png" alt="Ustawienia pola z otwartą listą Użyj sztucznej inteligencji w wierszu Numer faktury, z opcjami Domyślne żądane, Tak poproszono i Nie nie poproszono"><figcaption><p>Lista <strong>Użyj sztucznej inteligencji</strong> w wierszu pola oferuje <strong>Domyślne</strong>, <strong>Tak</strong> i <strong>Nie</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-pl.png" alt="Okno Zaktualizuj klucz tłumaczenia dla pola invoice_id z polami Nazwa pola, Tytuł i Klucz do tłumaczenia oraz przyciskami Z powrotem i Aktualizacja"><figcaption><p>Ikona tłumaczenia na końcu wiersza otwiera okno <strong>Zaktualizuj klucz tłumaczenia</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-reassign-group-20261207-pl.png" alt="Okno Reassign Fields Group z listą Select Group oraz przyciskami Z powrotem i Zapisz"><figcaption><p>Pozycja menu <strong>Przypisz ponownie grupę pól</strong> otwiera okno przenoszenia zaznaczonych pól do innej grupy (tytuł okna jest w interfejsie wyświetlany po angielsku: Reassign Fields Group).</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-pl.png" alt="Okno Szczegóły typu dokumentu dla nowej grupy pól z polami Nazwa i Tytuł oraz przyciskami Anulować i Zapisz"><figcaption><p><strong>Utwórz nową grupę</strong> prosi o nazwę bez spacji i o tytuł.</p></figcaption></figure>
 
 ## Typy dokumentów z podtypami
 

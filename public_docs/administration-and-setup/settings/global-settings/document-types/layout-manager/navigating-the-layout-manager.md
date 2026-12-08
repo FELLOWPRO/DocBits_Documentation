@@ -12,6 +12,8 @@ Link **Układy** zawsze otwiera **Layouts & Selection Rules**. Jeśli **Manage L
 
 Wybierz inny **Typ dokumentu** lub **Typ układu**, aby przełączyć się na układ tego typu. Jeśli Twoja organizacja ma dokładnie jeden układ docelowego typu, zostanie otwarty. Jeśli ma ich kilka, DocBits prosi o wybór jednego (**Choose a layout**). Jeśli nie ma jeszcze żadnego, jesteś pytany, czy go utworzyć: **Copy default** kopiuje domyślny układ systemowy, **Create empty** zaczyna od pustego układu. Nowy układ otrzymuje nazwę od typu dokumentu i typu układu. Niezapisane zmiany są sprawdzane najpierw, zob. [Zapisywanie i stosowanie zmian](save-and-apply-changes.md).
 
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-pl.png" alt="Okno Wybierz układ dla typu Faktura – Aprobata z listą istniejących układów i datami ich ostatniej edycji"><figcaption><p>Okno <strong>Wybierz układ</strong> (w tekście: Choose a layout) pojawia się, gdy istnieje kilka układów docelowego typu.</p></figcaption></figure>
+
 <figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-pl.png" alt="Lista typów dokumentów z kartą Faktura i linkiem Układy"><figcaption><p>Otwórz <strong>Układy</strong> na karcie Faktura.</p></figcaption></figure>
 
 ## Praca z trzema kartami panelu

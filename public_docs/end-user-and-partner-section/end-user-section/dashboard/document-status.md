@@ -20,11 +20,11 @@ Abra el estado de error y lea el mensaje. Si falta un valor requerido, compruéb
 
 Los estados de procesamiento indican pasos como OCR, clasificación o exportación. **Listo para la validación** significa que puede revisar el documento. Los estados de aprobación indican una aprobación pendiente. **Exportado** indica que la exportación del documento terminó. Pulse el estado **Error** para consultar los detalles disponibles.
 
-Si hay tiempos de procesamiento, sitúe el puntero sobre el estado para ver las fases y su duración. Los documentos con posibles duplicados muestran un icono de duplicado; ábralo para comparar los documentos relacionados.
+Si hay tiempos de procesamiento, sitúe el puntero sobre el estado para ver las fases y su duración. Los documentos con posibles duplicados muestran un icono de duplicado naranja (información emergente **Mostrar facturas duplicadas**); ábralo para comparar los documentos relacionados.
 
 Un documento también puede esperar la respuesta de un compañero. En ese caso muestra el estado **Pending Input** y permanece fuera de la cola activa hasta que la persona consultada haya respondido y la persona asignada cierre la solicitud. Consulte [Pending Input](../pending-input.md).
 
-Abra la fila para trabajar en la pantalla de validación. El menú de acciones ofrece las operaciones permitidas, como asignar, descargar, consultar el historial o reiniciar el procesamiento. Las variantes de descarga dependen del documento y pueden incluir anotaciones o formatos de factura electrónica.
+Abra la fila para trabajar en la pantalla de validación. El menú de acciones ofrece las operaciones permitidas, como asignar, descargar, consultar el historial o reiniciar el procesamiento. Las variantes de descarga dependen del documento y pueden incluir anotaciones o formatos de factura electrónica. Cada entrada del menú, con sus condiciones y efectos, se explica en [Acciones de fila](row-actions.md).
 
 Marque varios documentos y abra el menú de la cabecera para las acciones masivas permitidas, como asignar, fusionar, reiniciar, reiniciar la exportación o eliminar. Compruebe la selección y cada confirmación. Estas acciones pueden modificar documentos; guardar una vista solo cambia la presentación de la lista.
 

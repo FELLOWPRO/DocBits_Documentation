@@ -48,6 +48,7 @@ Para exportar los datos del panel, la opción **Exportar datos del cuadro de man
   * **Solo para Admin**: solo los usuarios con privilegios de administrador pueden reiniciar documentos, independientemente de los permisos otorgados a los usuarios no administradores.
   * **Solo Admin y Asignado**: solo los usuarios con privilegios de administrador y el usuario asignado pueden reiniciar el documento.
   * **Todos los usuarios**: todos los usuarios que han recibido los [permisos](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) necesarios pueden reiniciar documentos.
+  * Qué descarta un reinicio y cuándo se ofrece la entrada se describe en [Acciones de fila](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#reiniciar).
 
 * **Acceso de entrada pendiente (días)**: define cuántos días puede abrir el documento en modo de solo lectura la persona a la que se le pidió una entrada en el flujo de actividad; después, el enlace deja de funcionar. El valor predeterminado es 14 días y el acceso también termina en cuanto el documento avanza. Consulte [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Regresar a Validación (Documentos Exportados)**: un interruptor que permite devolver a validación los documentos exportados, por ejemplo para corregir un valor después de la exportación. Está desactivado de forma predeterminada.

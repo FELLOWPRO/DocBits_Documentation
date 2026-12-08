@@ -4,6 +4,8 @@ El flujo de documentos muestra el orden, estado y duración de las etapas de pro
 
 ## Abrir el flujo
 
+La forma más rápida es el menú **Acciones** de la fila en el panel: elija **Flujo del documento**. La entrada se muestra para todos los documentos; consulte [Acciones de fila](row-actions.md). También puede abrir el flujo desde la pantalla de validación, como se describe a continuación.
+
 Localice el documento en el panel. La consulta visible busca el ejemplo; los valores de la tabla están ocultos.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-es.png" alt="Búsqueda del documento ficticio; los valores de la tabla están ocultos."><figcaption><p>Búsqueda del documento ficticio; los valores de la tabla están ocultos.</p></figcaption></figure>

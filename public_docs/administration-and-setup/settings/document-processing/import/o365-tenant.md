@@ -24,9 +24,9 @@ Beoordeel beperkte postvaktoegang samen met de Exchange-beheerder aan de hand va
 
 ## 3. De DocBits-tenantverbinding configureren
 
-Open in de beoogde DocBits-organisatie **Settings** → **Document Processing** → **Import** → **Email Import** en selecteer **New**.
+Open in de beoogde DocBits-organisatie **Instellingen** → **Documentverwerking** → **Importeren** → **E-mail importeren** en selecteer **Nieuw**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Sectie Email Import met New, de besturing voor het importlogboek en de tabelkoppen; tabelgegevens en het gegenereerde inkomende adres zijn afgedekt."><figcaption><p>New opent de e-mailinstallatiewizard. Bestaande tabelgegevens en het gegenereerde inkomende adres zijn in deze documentatieafbeelding afgedekt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-nl.png" alt="Kaart E-mail importeren met Nieuw, de logboekknop en de verbindingslijst"><figcaption><p>De kaart <strong>E-mail importeren</strong>: <strong>Nieuw</strong> start de verbindingswizard. Postvaknamen en adressen zijn voorbeeldwaarden.</p></figcaption></figure>
 
 Selecteer **OAuth Office365 - Tenant** onder **Protocol** en kies **Document Routing** voor de beoogde bestemming. Vul de tenantvelden in die uw beheerder aanlevert:
 

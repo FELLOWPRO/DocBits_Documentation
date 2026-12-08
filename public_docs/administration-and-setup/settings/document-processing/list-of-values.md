@@ -10,17 +10,17 @@ Wijzig een lijst wanneer uw stamgegevens veranderen, bijvoorbeeld wanneer een ni
 
 ## Lijsten openen
 
-Open **Instellingen → Documentverwerking** (zijbalkgroep **Documentverwerking**), vouw **Stamgegevens opzoeken** uit en selecteer **Waardenlijsten**.
+Open **Instellingen → Documentverwerking** (zijbalkgroep **Documentverwerking**), vouw **Stamgegevens opzoeken** uit en selecteer **Lijst met waarden**.
 
 Gebruik **Zoeklijsten** in het linkerpaneel om een lijst te vinden en selecteer de naam. De waarden verschijnen rechts. Een getal naast de lijstnaam toont het aantal geladen waarden. Het pictogram van een map met een ster markeert een door het systeem gedefinieerde lijst.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-nl.png" alt="Waardenlijsten met afgeschermde geconfigureerde namen."><figcaption><p>Waardenlijsten met afgeschermde geconfigureerde namen.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-nl-20261031.png" alt="De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier."><figcaption><p>De geselecteerde systeemlijst opent de tabel met waarden. A-Z en Z-A sorteren de waarden; Rij toevoegen opent het formulier. De werkbalk biedt ook Import CSV (zie hieronder).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-nl.png" alt="Invoice Type geselecteerd in het linkerpaneel; de werkbalk toont Sorteren op: Waarde met A-Z en Z-A, CSV importeren en Rij toevoegen boven de tabel met Waarde, Suborganisatie, Synoniemen, Taal en Label"><figcaption><p>Een geselecteerde lijst opent de waardentabel. De werkbalk biedt sorteren, <strong>CSV importeren</strong> en <strong>Rij toevoegen</strong>.</p></figcaption></figure>
 
 ### De waardentabel
 
-De werkbalk boven de tabel biedt **Sort by: Value** met **A-Z** en **Z-A**, **Import CSV** en **Rij toevoegen**. De tabel heeft de kolommen **Waarde**, **Suborganisatie**, **Synoniemen**, **Taal** en **Label**, plus een menu **Acties** per rij.
+De werkbalk boven de tabel biedt **Sorteren op: Waarde** met **A-Z** en **Z-A**, **CSV importeren** en **Rij toevoegen**. De tabel heeft de kolommen **Waarde**, **Suborganisatie**, **Synoniemen**, **Taal** en **Label**, plus een menu **Acties** per rij.
 
 - Selecteer de kop **Waarde**, **Suborganisatie** of **Synoniemen** om op die kolom te sorteren.
 - Sleep een kolomkop om de kolomvolgorde te wijzigen. De volgorde wordt alleen in uw browser onthouden en verandert dus niet voor andere gebruikers.
@@ -66,15 +66,18 @@ Voor een waarde van uw organisatie bevat het menu **Acties** van de rij de optie
 
 ## Waarden uit CSV importeren
 
-Gebruik **Import CSV** om veel waarden van de geselecteerde lijst in één keer toe te voegen of bij te werken, in plaats van ze een voor een met **Rij toevoegen** in te voeren. Gebruik dit voor de eerste vulling van een grote stamgegevenslijst of voor regelmatige bulkupdates vanuit een ander systeem.
+Gebruik **CSV importeren** om veel waarden van de geselecteerde lijst in één keer toe te voegen of bij te werken, in plaats van ze een voor een met **Rij toevoegen** in te voeren. Gebruik dit voor de eerste vulling van een grote stamgegevenslijst of voor regelmatige bulkupdates vanuit een ander systeem.
 
-1. Selecteer de lijst in het linkerpaneel en selecteer **Import CSV** in de werkbalk. Het dialoogvenster **Import values from CSV** opent voor die lijst.
-2. Hebt u een sjabloon nodig, download dan in het dialoogvenster **Sample CSV: one language** of **Sample CSV: multiple languages**.
-3. Kies het **File** (een `.csv`-bestand).
-4. Stel het **Delimiter** (scheidingsteken) in. Standaard is dat `;`; `,` is ook beschikbaar. Kies het teken dat uw bestand echt gebruikt, anders wordt de kopregel niet herkend.
+1. Selecteer de lijst in het linkerpaneel en selecteer **CSV importeren** in de werkbalk. Het dialoogvenster **Waarden importeren uit CSV** opent voor die lijst.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207-nl.png" alt="Dialoogvenster Waarden importeren uit CSV met de voorbeeld-CSV-koppelingen, Bestand, scheidingsteken, Suborganisatie en Taal van de kolom label, Dichtbij en CSV importeren"><figcaption><p>Het dialoogvenster <strong>Waarden importeren uit CSV</strong> voor de geselecteerde lijst. Er is geen bestand gekozen, dus <strong>CSV importeren</strong> is nog uitgeschakeld.</p></figcaption></figure>
+
+2. Hebt u een sjabloon nodig, download dan in het dialoogvenster **Voorbeeld-CSV: één taal** of **Voorbeeld-CSV: meerdere talen**.
+3. Kies het **Bestand** (een `.csv`-bestand).
+4. Stel het **scheidingsteken** in. Standaard is dat `;`; `,` is ook beschikbaar. Kies het teken dat uw bestand echt gebruikt, anders wordt de kopregel niet herkend.
 5. Selecteer eventueel een **Suborganisatie** (alleen zichtbaar als uw organisatie suborganisaties heeft) om de geïmporteerde waarden daaraan toe te wijzen.
-6. Stel voor een oud eentalig bestand met een kolom `label` **Language of the label column** in. Standaard is dat Engels; voor bestanden met één kolom per taal is dit niet nodig.
-7. Selecteer **Import CSV**. De knop blijft uitgeschakeld totdat een bestand is gekozen. **Close** verlaat het venster zonder te importeren.
+6. Stel voor een oud eentalig bestand met een kolom `label` **Taal van de kolom label** in. Standaard is dat Engels; voor bestanden met één kolom per taal is dit niet nodig.
+7. Selecteer **CSV importeren**. De knop blijft uitgeschakeld totdat een bestand is gekozen. **Dichtbij** verlaat het venster zonder te importeren.
 
 **Bestandsindeling**
 

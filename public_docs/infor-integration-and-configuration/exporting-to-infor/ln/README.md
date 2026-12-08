@@ -9,7 +9,7 @@ DocBits can import supplier and purchase-order data from Infor LN and export inv
 | LN → DocBits | Make existing suppliers and purchase orders available for identification and matching. Include goods receipts if your process requires them. | [Suppliers and Purchase Orders from Infor LN](../../importing-customer-master-data/ln/suppliers-and-purchase-orders/README.md) |
 | DocBits → LN invoice API | Register an invoice with header, tax, cost and receipt lines as required by the mapping. | [LN mapping example](example-export-ln/README.md) |
 | DocBits → ION → LN | Send a BOD through the approved ION transformation and document flow. | [LN configuration](ln-configuration.md) and [BOD mapping](../creating-a-bod-mapping-file.md) |
-| Supplier Portal → LN | Create or change a supplier/business partner. | [Supplier Portal and Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md) |
+| Supplier Portal → LN | Create or change a supplier/business partner only through a separately agreed and validated writeback interface. | [Supplier Portal and Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md) |
 
 ## Prerequisites
 

@@ -6,7 +6,7 @@ This page describes **Infor M3 supplier creation and updates**. For the other sy
 
 ## Overview
 
-When a supplier registers or changes their data in the supplier portal, DocBits can create or update the supplier in your ERP system. The **export configuration** defines how: which ERP program is called, which portal field goes into which ERP field, and which fixed or calculated values are added. The configuration is a JSON file, so it is usually prepared by an integration consultant or a DocBits administrator who knows both the portal fields and the ERP fields. The examples on this page use the interfaces of Infor M3 (program `CRS620MI`).
+When a supplier registers or changes their data in the supplier portal, DocBits can create or update the supplier in Infor M3. The **export configuration** defines how: which ERP program is called, which portal field goes into which ERP field, and which fixed or calculated values are added. The configuration is a JSON file, so it is usually prepared by an integration consultant or a DocBits administrator who knows both the portal fields and the ERP fields. The examples on this page use the interfaces of Infor M3 (program `CRS620MI`).
 
 Open it in **Settings → Supplier Settings → Export Configuration**. The page is available to administrators.
 

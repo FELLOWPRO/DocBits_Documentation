@@ -490,6 +490,8 @@
     * [Análise](administration-and-setup/settings/log-settings/analytics.md)
   * [Licenças do Sistema](administration-and-setup/settings/api-licenses.md)
   * [Configuração do Fornecedor](administration-and-setup/settings/supplier-setting/README.md)
+    * [Portal de fornecedores e Infor CSD](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md)
+    * [Portal de fornecedores e Infor LN](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md)
     * [Configurações Gerais do Fornecedor](administration-and-setup/settings/supplier-setting/supplier-general-settings.md)
     * [Edição de Modelos de E-mail](administration-and-setup/settings/supplier-setting/editing-email-templates.md)
     * [Configurar formulários de fornecedores](administration-and-setup/settings/supplier-setting/supplier-layout.md)
@@ -781,7 +783,9 @@
 * [Exportar no DocBits](infor-integration-and-configuration/exporting-in-docbits/README.md)
   * [Módulo de Exportação](infor-integration-and-configuration/exporting-in-docbits/export-module.md)
   * [Exportação Alternativa](infor-integration-and-configuration/exporting-in-docbits/alternate-export.md)
-* [Exportar para a Infor](infor-integration-and-configuration/exporting-to-infor/README.md)
+* [Exportação para Infor](infor-integration-and-configuration/exporting-to-infor/README.md)
+  * [Lista de verificação das integrações LN e CSD](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md)
+  * [Integração com Infor CSD](infor-integration-and-configuration/exporting-to-infor/csd/README.md)
   * [Criar um ficheiro de mapeamento BOD](infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
   * [Criando um Arquivo de Mapeamento IDM](infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
   * [Criar um endpoint da API ION da Infor para as exportações do DocBits](infor-integration-and-configuration/exporting-to-infor/creating-an-ion-api-endpoint.md)
@@ -795,11 +799,11 @@
     * [Exemplo de Exportação para o M3](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Tratamento de Encargos com o Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [Configurar uma exportação para o Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)
-  * [LN](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
+  * [Integração com Infor LN](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
     * [Exemplo de Exportação para o LN](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/README.md)
       * [Configurar o País de Imposto Padrão na Exportação para o LN](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/configuring-the-default-tax-country-for-export-ln.md)
     * [Exportar códigos fiscais para LN](infor-integration-and-configuration/exporting-to-infor/ln/export-tax-codes-to-ln.md)
-    * [Configuração do LN](infor-integration-and-configuration/exporting-to-infor/ln/ln-configuration.md)
+    * [Configuração LN](infor-integration-and-configuration/exporting-to-infor/ln/ln-configuration.md)
 
 ## Funções e ferramentas avançadas <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 

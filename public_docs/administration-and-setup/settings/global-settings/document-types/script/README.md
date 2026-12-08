@@ -1,6 +1,6 @@
 # Skrypt
 
-<figure><img src="../../../../../.gitbook/assets/s150-bildschirmfoto-2024-05-08-um-09-43-25-pl.png" alt="Lista skryptów typu dokumentu z kartami skryptów, polami wyszukiwania i filtrów oraz przyciskiem New"><figcaption><p>Lista skryptów typu dokumentu.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-pl.png" alt="Lista skryptów typu dokumentu Faktura z kartami skryptów, polem wyszukiwania, filtrami Wszystko, Aktywny i Nieaktywny oraz przyciskiem Nowy"><figcaption><p>Lista skryptów typu dokumentu.</p></figcaption></figure>
 
 {% embed url="https://youtu.be/n8NpWWIjmlA" %}
 DocBits Wyjaśnienie skryptów dokumentów: Zautomatyzuj niestandardową logikę w obiegu dokumentów

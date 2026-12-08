@@ -18,6 +18,8 @@ Administratorzy używają **Scripts** do zarządzania regułami przetwarzania dl
 2. Dla typu dokumentu, którym chcesz zarządzać, wybierz **Scripts**. Strona wyświetla listę skryptów tego typu dokumentu. Listę możesz też otworzyć z ikony skryptów na ekranie walidacji.
 3. Szukaj według nazwy, typu dokumentu, podtypu dokumentu lub wyzwalacza albo zawęź listę, używając opcji **All**, **Active** i **Inactive** (z licznikami).
 4. Otwórz okno **filter**, aby filtrować według **Document type**, **Trigger event** i zakresu dat **Modified from / to**. **Apply** stosuje filtr, **Clear** go resetuje.
+
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-pl.png" alt="Okno filtra listy skryptów z polami Wydarzenie wyzwalające, Zmodyfikowano z i Zmodyfikowano do oraz przyciskami Wyczyść Filtry i Zastosuj"><figcaption><p>Okno filtra: wydarzenie wyzwalające i zakres dat modyfikacji.</p></figcaption></figure>
 5. Wybierz kolejność sortowania przyciskami sortowania: **Execution order** (domyślnie), **A-Z**, **Z-A**, ostatnio zmodyfikowane najpierw lub najstarsze najpierw.
 
 Każda karta pokazuje nazwę skryptu, jego kolejność wykonania jako numerowaną etykietę, wyzwalacz, wersję, kto go utworzył i ostatnio zmodyfikował oraz status. Plakietka **Standard** oznacza skrypt domyślny dostarczany przez DocBits: jest tylko do odczytu i nie można go usunąć. Ikona ołówka otwiera edytor; ikona kopiowania duplikuje skrypt (okno proponuje nazwę „<nazwa> (Copy)”); ikona kosza usuwa skrypt po potwierdzeniu. **New** otwiera edytor dla nowego skryptu. Gdy nie ma jeszcze żadnego skryptu, strona pokazuje **No scripts yet** z przyciskiem tworzenia.
@@ -55,6 +57,8 @@ Użyj przełącznika **Active/Inactive** na karcie skryptu. Zmiana jest zapisywa
 5. Wróć do listy Scripts i sprawdź przełącznik **Active/Inactive** na karcie. Wersja oznaczona w Version History jako **ACTIVE** wskazuje wybraną wersję; przełącznik na karcie steruje tym, czy skrypt jest uruchamiany.
 
 <figure><img src="../../../../../.gitbook/assets/dbdc658-script-script-published-version-pl-20261011.png" alt="Opublikowana wersja skryptu wyświetlana jako tylko do odczytu z komunikatem o sklonowaniu jej jako wersji roboczej"><figcaption><p>Opublikowanej wersji nie można edytować bezpośrednio. Użyj ołówka w Version History, aby utworzyć wersję roboczą.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-pl.png" alt="Edytor skryptu z otwartym panelem Historia wersji, w którym widać wersje v2 (aktywna) i v1 (zatwierdzona)"><figcaption><p>Panel Historia wersji w edytorze skryptu: aktywna wersja jest oznaczona jako AKTYWNY, starsza jako ZATWIERDZONY.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc658-script-script-editable-draft-pl-20261011.png" alt="Edytowalna wersja robocza w Version History obok aktualnie aktywnej wersji skryptu"><figcaption><p>Zapisz i sprawdź wersję roboczą, zanim stanie się wersją aktywną.</p></figcaption></figure>
 

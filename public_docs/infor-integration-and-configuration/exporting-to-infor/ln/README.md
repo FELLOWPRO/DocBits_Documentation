@@ -33,6 +33,8 @@ Notieren Sie Rechnungsnummer, Lieferantennummer, Zielgesellschaft und Korrelatio
 
 Fehlt die Rechnung, prüfen Sie Organisation, Exportkonfiguration, Authentifizierung, Gesellschaftswerte, Mapping und empfangenden Dienst beziehungsweise ION-Fluss vor einem erneuten Export. Für HTTP 500 hilft die [LN-Exportfehler-Anleitung](../../../overview-and-basics/faq/infor-ln-ln-integration/export-error-error-exporting-document-to-ln.-status-code-500/README.md); für Steuern die [Steuercode-Anleitung](export-tax-codes-to-ln.md).
 
+Verwenden Sie die [Checkliste für LN- und CSD-Integrationen](../integration-checklist.md) für Mapping-Prüfung, Abnahmeszenarien und Fehlerdiagnose.
+
 ## Abgrenzung zum Lieferantenportal
 
 Ein Rechnungsexport legt keinen Lieferanten oder Geschäftspartner an. Die M3-Vorlage des Lieferantenportals verwendet M3-MI-Programme wie `CRS620MI`. Eine andere URL macht daraus keine LN-Lieferantenschnittstelle. Die gesonderten Anforderungen beschreibt [Lieferantenportal und Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).

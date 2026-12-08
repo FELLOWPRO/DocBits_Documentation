@@ -793,6 +793,7 @@
   * [Exportmodul](infor-integration-and-configuration/exporting-in-docbits/export-module.md)
   * [Alternativer Export](infor-integration-and-configuration/exporting-in-docbits/alternate-export.md)
 * [Export nach Infor](infor-integration-and-configuration/exporting-to-infor/README.md)
+  * [Checkliste für LN- und CSD-Integrationen](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md)
   * [BOD-Zuordnungsdatei erstellen](infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
   * [Erstellen einer IDM-Mapping-Datei](infor-integration-and-configuration/exporting-to-infor/creating-an-idm-mapping-file.md)
   * [Erstellen eines Infor-ION-API-Endpunkts für DocBits-Exporte](infor-integration-and-configuration/exporting-to-infor/creating-an-ion-api-endpoint.md)

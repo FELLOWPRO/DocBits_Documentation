@@ -48,6 +48,8 @@ Prüfen Sie bei einer fehlenden oder ungültigen Bestellnummer auf einer Kostenr
 
 Testen Sie eine Bestellrechnung und, falls benötigt, eine Kostenrechnung ohne Bestellung. Vergleichen Sie Lieferant, Gesellschaft, Rechnungsnummer, Währung, Beträge und Steuern in DocBits und CSD. Prüfen Sie Bestell- und Wareneingangsreferenzen sowie den fachlichen Empfang und den Fehlerweg. Halten Sie Kennungen und Ergebnisse vor einer Wiederholung fest, um doppelte Rechnungen zu vermeiden.
 
+Verwenden Sie die [Checkliste für LN- und CSD-Integrationen](../integration-checklist.md) für Mapping-Prüfung, Abnahmeszenarien und Fehlerdiagnose.
+
 ## Abgrenzung zum Lieferantenportal
 
 Eine CSD-Rechnungsanbindung stellt nicht automatisch das Anlegen oder Ändern von Lieferanten über das Portal bereit. Die M3-Standardvorlage ruft M3-MI-Programme auf. Für CSD sind Zieloperation, Mapping, Freigabeauslöser und Ergebnisverarbeitung gesondert festzulegen. Siehe [Lieferantenportal und Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).

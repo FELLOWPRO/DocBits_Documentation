@@ -26,7 +26,7 @@ La vérification ne s'exécute que pour les types de document qui ont une config
 
 ## Configurer l'intégration
 
-Ouvrez **Paramètres** → **Third-party integrations** → **Vertex Tax** (groupe **System & Administration** de la barre latérale). Vous pouvez aussi cliquer sur **Open Vertex Tax** dans la carte **Vertex Tax Integration** sous **Paramètres** → **Module** → **Order & Finance** ; cette carte ne montre que ce renvoi et ne contient elle-même aucun paramètre.
+Ouvrez **Paramètres** → **Intégrations tierces** → **Taxe Vertex** (groupe **Système et administration** de la barre latérale). Vous pouvez aussi cliquer sur **Taxe Open Vertex** dans la carte **Intégration fiscale Vertex** sous **Paramètres** → **Module** → **Commande et financement** ; cette carte ne montre que ce renvoi et ne contient elle-même aucun paramètre.
 
 1. Activez **Intégration fiscale Vertex**. La fonctionnalité nécessite l'abonnement Vertex Tax.
 2. Saisissez l'**URL de base** de votre point de terminaison de jeton Vertex, votre **ID client** et votre **Secret du client**.
@@ -38,6 +38,8 @@ Ouvrez **Paramètres** → **Third-party integrations** → **Vertex Tax** (grou
    * **Déclencheur de vérification :** **Avant l'exportation** ou **Avant approbation**. Avec **Avant approbation**, la vérification s'exécute pendant le traitement du document, avant son envoi à l'approbation. Si la vérification elle-même échoue, le document obtient le statut **Erreur d'exportation**.
 
 Ajoutez ensuite une configuration d'exportation de type **Sommet** pour le type de document (**Paramètres** → **Exportation**). Elle utilise un fichier de mappage TOML.
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-fr.png" alt="La page Intégrations tierces avec la carte Taxe Vertex qui affiche son statut et le nom d'hôte, et la carte Ajouter l'intégration. Le nom d'hôte est une valeur fictive."><figcaption><p>La connexion à Vertex se trouve sous <strong>Paramètres → Intégrations tierces</strong> (le nom d'hôte est une valeur fictive).</p></figcaption></figure>
 
 ## Concevoir le formulaire de vérification
 

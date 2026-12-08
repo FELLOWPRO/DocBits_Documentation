@@ -12,7 +12,7 @@ Pour activer cette fonctionnalité :
 2. Ouvrez la carte **Bon de commande** (*PO Matching & Validation*) ; elle est ouverte à votre arrivée.
 3.  Activez l'interrupteur **PO Ordre d'expédition**. Il est enregistré immédiatement et s'applique à toute l'organisation.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-fr.png" alt="Section Bon de commande dans Paramètres → Traitement des documents → Module, avec l'interrupteur PO Ordre d'expédition" width="563"><figcaption><p>Paramètres → Traitement des documents → Module → Bon de commande</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-fr.png" alt="La page Commande et financement avec la carte Bon de commande ouverte ; PO Ordre d'expédition est le troisième interrupteur, sous Tableau de bord PO." width="563"><figcaption><p>Paramètres → Module → Commande et financement → Bon de commande</p></figcaption></figure></div>
 
 L'interrupteur ajoute uniquement le panneau **PO Ordre d'expédition** à l'écran de rapprochement des bons de commande ; il ne modifie aucune donnée et n'a aucun effet sur l'export. Le panneau a besoin des données de livraison de votre ERP et reste vide sans elles. La même carte contient deux interrupteurs associés qui fonctionnent indépendamment de celui-ci : **Tableau de bord PO** ajoute un tableau de bord des bons de commande au menu de gauche, et **Tableau de bord de l'ordre d'expédition** ajoute un tableau de bord des ordres d'expédition au menu de gauche.
 

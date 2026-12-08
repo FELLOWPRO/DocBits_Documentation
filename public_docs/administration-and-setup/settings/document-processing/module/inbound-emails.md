@@ -56,9 +56,9 @@ Le **Routage des documents** décide où vont les documents importés — **DocB
 
 ### Méthode 2 — Transférer des e-mails vers DocBits (E-mails entrants)
 
-Cette méthode nécessite d'abord l'activation de l'interrupteur **Inbound Emails**. Allez dans **Paramètres → Traitement des documents → Module → Document Integration**, ouvrez la carte **Document Type**, repérez **Inbound Emails** et activez le commutateur. L'interrupteur est enregistré immédiatement.
+Cette méthode nécessite d'abord l'activation de l'interrupteur **Courriels entrants**. Allez dans **Paramètres → Traitement des documents → Module → Intégration de documents**, ouvrez la carte **Type de document**, repérez **Courriels entrants** et activez le commutateur. L'interrupteur est enregistré immédiatement.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Activation de l'interrupteur Inbound Emails"><figcaption><p>Activez <strong>Inbound Emails</strong> sous Paramètres → Traitement des documents → Module → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-fr.png" alt="L'interrupteur Courriels entrants dans la carte Type de document de Paramètres → Module → Intégration de documents, activé."><figcaption><p>Activez <strong>Courriels entrants</strong> sous Paramètres → Traitement des documents → Module → Intégration de documents.</p></figcaption></figure>
 
 Une fois activé, une section **E-mails entrants** apparaît dans **Paramètres → Traitement des documents → Importer**. Elle contient tout le nécessaire pour recevoir des documents transférés :
 

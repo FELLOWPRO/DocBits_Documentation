@@ -41,7 +41,7 @@ La Prise de commandes nécessite l'abonnement **AI Workforce**.
 2. Activez **Activer le tableau de bord Prise de commandes**. « Prise de commandes » apparaît alors dans la barre latérale.
 3. Donnez au rôle des gestionnaires l'accès à la Prise de commandes sous **Paramètres › Groupes et Autorisations** (les administrateurs ont toujours accès).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-fr.png" alt="Paramètres Order Intake sous Settings › Module › Order &#x26; Finance ; à la fin, la section Export ERP, ici sans export ERP."><figcaption><p>Paramètres Order Intake sous Settings › Module › Order &#x26; Finance ; à la fin, la section Export ERP, ici sans export ERP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207-fr.png" alt="La carte Prise de commandes ouverte sous Paramètres › Module › Commande et financement avec l'interrupteur d'activation, Automatisation, Exigences de commande, Seuils d'association et la section Export ERP."><figcaption><p>Paramètres Prise de commandes sous Paramètres › Module › Commande et financement ; à la fin, la section Export ERP.</p></figcaption></figure>
 
 Dans la même carte, un administrateur définit le fonctionnement du module. **Chaque interrupteur est enregistré immédiatement**, avec une courte confirmation. Seuls les nombres sous **Seuils d'association** (et la tolérance de prix) sont enregistrés avec **Enregistrer**. Tant que vous n'avez pas activé **Activer le tableau de bord Prise de commandes**, la carte n'affiche qu'une note indiquant que le module est désactivé, et rien sous l'interrupteur.
 

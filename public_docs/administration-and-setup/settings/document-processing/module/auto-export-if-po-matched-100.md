@@ -10,6 +10,8 @@ Lorsque l'interrupteur est **activé**, l'ouverture de l'écran de rapprochement
 
 L'interrupteur ne modifie **pas** l'export automatique pendant l'import ou dans un workflow DocFlow. Dans ces cas, ce sont le résultat du rapprochement PO et les paramètres du type de document qui décident. Pour un type de document, l'autorisation **Auto Match and Export permission** (type de document **More settings → Purchase Order**) est un second contrôle pour cette action ; vérifiez donc les deux lorsqu'une facture n'est pas exportée comme prévu.
 
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-fr.png" alt="La page Commande et financement avec la carte Bon de commande ouverte ; Correspondance et exportation automatiques des bons de commande 100% est le premier interrupteur."><figcaption><p>**Correspondance et exportation automatiques des bons de commande 100%** est le premier interrupteur de la carte Bon de commande.</p></figcaption></figure>
+
 {% hint style="warning" %}
 Lorsque cette option est activée, les factures qui remplissent les conditions sont exportées sans nouveau contrôle manuel du rapprochement PO. Assurez-vous que vos critères de rapprochement PO sont fiables avant de l'activer. L'option est désactivée tant que vous ne l'activez pas.
 {% endhint %}
@@ -21,8 +23,8 @@ Moins d'étapes manuelles pour les factures entièrement rapprochées de leur bo
 ## Utilisation
 
 1. **Activer la fonction :**
-   * Accédez à **Paramètres** → **Module** → **Order & Finance** → **Purchase Order** (groupe **Traitement des documents** de la barre latérale). Seuls les administrateurs peuvent ouvrir cette page.
-   * Activez **Correspondance et exportation automatiques des bons de commande 100%** avec l'interrupteur. Le réglage est enregistré immédiatement ; il n'y a pas de bouton **Save**.
+   * Accédez à **Paramètres** → **Module** → **Commande et financement** → **Bon de commande** (groupe **Traitement des documents** de la barre latérale). Seuls les administrateurs peuvent ouvrir cette page.
+   * Activez **Correspondance et exportation automatiques des bons de commande 100%** avec l'interrupteur. Le réglage est enregistré immédiatement ; il n'y a pas de bouton **Enregistrer**.
 
 <figure><img src="../../../../.gitbook/assets/po-match-100.png" alt="Interrupteur Correspondance et exportation automatiques des bons de commande 100% dans la carte Purchase Order"><figcaption></figcaption></figure>
 

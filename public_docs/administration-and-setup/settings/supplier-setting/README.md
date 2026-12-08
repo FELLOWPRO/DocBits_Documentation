@@ -13,3 +13,7 @@ El grupo **Configuración del proveedor** de **Ajustes** configura el portal de 
 | [Permisos de proveedores](supplier-permissions.md) | Los grupos de proveedores y a qué grupos de proveedores están asignados cuáles de sus usuarios. |
 
 Orden típico para una configuración nueva: defina los grupos de proveedores y la asignación de usuarios, adapte el diseño y la configuración general, ajuste las plantillas de correo electrónico y, por último, compruebe la configuración de exportación con un proveedor de prueba.
+
+## Infor LN e Infor CSD
+
+Consulte [Portal de proveedores e Infor LN](export-configuration-for-supplier-portal-for-ln.md) y [Portal de proveedores e Infor CSD](export-configuration-for-supplier-portal-for-csd.md). La importación de proveedores y la exportación de facturas son distintas de crear o actualizar un proveedor en el ERP desde el portal.

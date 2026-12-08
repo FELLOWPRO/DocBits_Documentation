@@ -211,3 +211,7 @@ El vídeo utiliza una configuración de prueba propia con facturas sintéticas y
 <figure><img src="../../../.gitbook/assets/admin-configuration-es-recovery-export-v1.png" alt="Configuración de exportación limitada al tipo de documento de formación"><figcaption><p>Configuración de exportación limitada al tipo de documento de formación.</p></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/admin-receipt-es-recovery-export-v1.png" alt="Justificante de recepción en el receptor de pruebas; sin contabilización en el ERP"><figcaption><p>Justificante de recepción en el receptor de pruebas. Un justificante confirma la transmisión, no una contabilización en el ERP.</p></figcaption></figure>
+
+## Facturas para Infor LN y CSD
+
+Consulte las guías de [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) y la [lista de verificación](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Seleccione la interfaz y el mapping acordados para el ERP de destino.

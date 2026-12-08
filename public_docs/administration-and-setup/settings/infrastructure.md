@@ -2,7 +2,7 @@
 
 La pagina **Infrastructure** offre agli amministratori una vista di sola lettura di dove viene eseguita ogni parte della piattaforma (EU o US), di come un documento attraversa DocBits e se l'elaborazione è in salute. Nulla in questa pagina si configura qui; le uniche azioni sono i collegamenti alle pagine in cui si modifica qualcosa (**Activate**, **Edit**) e i pulsanti **Refresh** o **Retry**.
 
-> **Access:** Infrastructure è una pagina riservata agli amministratori. Aprire **Settings → Organization & Access → Infrastructure**.
+> **Access:** Infrastructure è una pagina riservata agli amministratori. Aprire **Impostazioni → Organizzazione e accesso → Infrastruttura**.
 
 La pagina ha sei schede. **Document flow** si apre per impostazione predefinita. Ogni scheda può essere aperta direttamente tramite un collegamento, così altre pagine delle impostazioni possono indirizzarti nel punto giusto.
 
@@ -19,6 +19,8 @@ La pagina ha sei schede. **Document flow** si apre per impostazione predefinita.
 
 La scheda **Document flow** mostra un diagramma statico del percorso che un documento compie. Non è animato.
 
+<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-it.png" alt="Diagramma del flusso dei documenti da Casella di posta elettronica, cartella FTP e Caricamento via web attraverso API, OCR, Estrazione, Corrispondenza PO, Contabilità auto ed Esportazione, con la barra Archivi di dati"><figcaption><p>La scheda Flusso dei documenti.</p></figcaption></figure>
+
 * **Ingresso:** **Email inbox**, **FTP folder** e **Web upload**. Email e FTP mostrano un contatore come "2 of 3 active" oppure "not set up", più un badge di regione; facendo clic su di essi si apre **Import channels**. Web upload è sempre attivo.
 * **Fasi:** API, OCR, Extraction, PO Matching, Auto Accounting ed Export.
 * **Archivi dati:** una barra sottostante mostra **Database** e **File storage**.
@@ -28,6 +30,8 @@ PO Matching e Auto Accounting sono opzionali. Ciascuna porta un chip **Active** 
 ## Import channels
 
 La scheda **Import channels** elenca le sorgenti che alimentano la tua organizzazione. Usa l'interruttore in alto per mostrare **FTP folder** oppure **Email inbox**. Il pulsante **Edit** apre le impostazioni di importazione, dove le modifichi.
+
+<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-it.png" alt="Scheda Canali di importazione con l'interruttore cartella FTP, il banner della regione e una sorgente inattiva"><figcaption><p>La scheda Canali di importazione con le cartelle FTP.</p></figcaption></figure>
 
 * **FTP folder:** un banner di regione mostra se la destinazione FTP viene eseguita nella regione della tua organizzazione e ne indica l'host. Sotto, ogni sorgente mostra il tipo e l'URL del server, un chip **Active** o **Inactive**, la directory di importazione, la directory di archivio, se le sottocartelle sono incluse e un'eventuale regione forzata, se impostata. Le credenziali non vengono mai mostrate.
 * **Email inbox:** ogni casella mostra il proprio indirizzo, il protocollo, la cartella, se si tratta di una casella condivisa e un chip **Active** o **Inactive**.
@@ -45,6 +49,8 @@ La scheda **Search index** mostra fino a che punto i tuoi documenti sono indiciz
 ## Architecture
 
 La scheda **Architecture** rappresenta la piattaforma come corsie di schede dei componenti: Edge / Web, Core API, Import, Background Services, Modules, Data e Authentication. Le frecce mostrano le connessioni tra le schede. Non c'è un interruttore di vista né un comando live o di riproduzione; il diagramma è un'istantanea acquisita quando apri la scheda.
+
+<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-it.png" alt="Scheda Architettura con le corsie dei componenti, i badge di regione e i punti di stato"><figcaption><p>La scheda Architettura.</p></figcaption></figure>
 
 Un banner sopra il diagramma riassume il controllo delle regioni:
 
@@ -70,6 +76,8 @@ Le schede di Full-Text Search, DocFlow, Auto-Accounting e DocNet riportano un ch
 
 La scheda **Processing** mostra quando è stata eseguita l'ultima volta ciascuna fase di elaborazione dei documenti della propria organizzazione. **Refresh** ricarica i valori.
 
+<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-it.png" alt="Scheda Elaborazione con le fasi di elaborazione, le ultime esecuzioni e i badge di stato"><figcaption><p>La scheda Elaborazione.</p></figcaption></figure>
+
 | Column | Description |
 |--------|-------------|
 | **Process** | La fase di elaborazione: Document Processing, OCR, TR-OCR, Barcode Split, Barcode Extraction, Extraction e PO Match. Una fase è elencata solo quando ha dati. |
@@ -87,6 +95,8 @@ Poiché errori e attività aperte vengono contati separatamente, una fase può m
 ## Scheduled Tasks
 
 La scheda **Scheduled Tasks** elenca le attività in background ricorrenti che mantengono DocBits in funzione, per esempio aggiornamenti della cache, avvisi di stato, timeout dei documenti e sincronizzazioni in uscita. Questi job appartengono all'intera istanza di DocBits, non alla tua organizzazione, perciò l'elenco è lo stesso per ogni organizzazione su di essa. **Refresh** ricarica i valori.
+
+<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-it.png" alt="Scheda Attività programmate con l'elenco dei job in background, ultima esecuzione e stato"><figcaption><p>La scheda Attività programmate.</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|

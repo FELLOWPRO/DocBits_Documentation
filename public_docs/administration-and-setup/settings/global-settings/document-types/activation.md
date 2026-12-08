@@ -6,7 +6,7 @@ Gli amministratori possono scegliere quali tipi di documento sono disponibili pe
 2. Trova il tipo di documento, ad esempio **Fattura**, in **Tipi di documento predefiniti** oppure in **Tipi di documenti personalizzati**.
 3. Usa l'interruttore con l'etichetta **Attivare** nella scheda di quel tipo. Un interruttore colorato indica che il tipo è attivo; un interruttore grigio indica che è inattivo. Attendi il messaggio di conferma prima di lasciare la pagina. Per questo interruttore non esiste un pulsante Salva separato.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-it.png" alt="Schede dei tipi di documento con l'interruttore Attivare accanto al nome del tipo di documento"><figcaption><p>L'interruttore Attivare su ogni scheda di un tipo di documento.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-it.png" alt="La pagina Tipi di documento: l’interruttore Attivare di ogni scheda, attivo per Fattura, Nota di credito, Nota di consegna e Ritenuta d’acconto totale e spento per Conferma dell’ordine e Contratto"><figcaption><p>L'interruttore Attivare su ogni scheda di un tipo di documento. Un interruttore colorato è attivo, uno grigio è inattivo.</p></figcaption></figure>
 
 L'interruttore **Estrazione** accanto ad **Attivare** è un'impostazione diversa. Seleziona la modalità di estrazione (Flex o Fix) e può essere modificato solo per i tipi personalizzati; non attiva né disattiva il tipo di documento. L'icona a forma di ingranaggio apre ulteriori impostazioni per quel tipo. I link sotto il nome del tipo aprono i suoi layout, campi, tabelle, script e le altre aree di configurazione disponibili.
 

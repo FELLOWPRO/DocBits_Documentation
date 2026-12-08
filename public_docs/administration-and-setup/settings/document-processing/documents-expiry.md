@@ -14,7 +14,7 @@ I documenti eliminati vengono contrassegnati come eliminati (soft delete). L'app
 
 Non c'è alcun pulsante **Save**. Modificando un menu a discesa il valore viene salvato subito e compare il messaggio *Saved Successfully!*.
 
-<figure><img src="../../../.gitbook/assets/document_expiry_settings_overview.png" alt="Impostazioni di Documents Expiry"><figcaption><p>Le due impostazioni di conservazione di Documents Expiry.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-full-20261207-it.png" alt="La pagina Impostazioni generali del documento con la scheda Scadenza dei documenti e le sue due impostazioni, Eliminare il documento dopo (48 ore) ed Eliminare il documento finito dopo (4 settimane)"><figcaption><p>Le due impostazioni di conservazione di Documents Expiry.</p></figcaption></figure>
 
 ## Le due impostazioni
 
@@ -27,7 +27,7 @@ Entrambi i periodi decorrono dal **caricamento** del documento, non dalla sua ul
 
 Usa la seconda impostazione se i documenti conclusi devono essere rimossi prima di quelli ancora in elaborazione. Per ogni impostazione scegli un periodo dal menu a discesa:
 
-<figure><img src="../../../.gitbook/assets/document_expiry_options.png" alt="Opzioni di Documents Expiry"><figcaption><p>I periodi di conservazione disponibili.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/documents-expiry-dropdown-20261207-it.png" alt="L’elenco aperto di Eliminare il documento finito dopo con le voci (vuota), Predefinito, 48 ore, 1 settimana, 2 settimane e 4 settimane"><figcaption><p>I periodi di conservazione disponibili.</p></figcaption></figure>
 
 | Opzione | Significato |
 | --- | --- |

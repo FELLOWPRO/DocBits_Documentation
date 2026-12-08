@@ -28,7 +28,7 @@ Questa pagina di configurazione viene utilizzata per definire e gestire le regol
 2. Nella scheda **Purchase Order** attivare **Lato server di corrispondenza PO**.
 3. Cliccare su **Configurare le regole di corrispondenza degli ordini di acquisto** accanto all’interruttore.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-it.png" alt="La scheda Ordine di acquisto con Lato server di corrispondenza PO e Configurare le regole di corrispondenza degli ordini di acquisto"><figcaption><p>La scheda Ordine di acquisto. <strong>Configurare le regole di corrispondenza degli ordini di acquisto</strong> si trova accanto a <strong>Lato server di corrispondenza PO</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-it.png" alt="La scheda Ordine di acquisto aperta con Lato server di corrispondenza PO e Configurare le regole di corrispondenza degli ordini di acquisto"><figcaption><p>La scheda Ordine di acquisto. <strong>Configurare le regole di corrispondenza degli ordini di acquisto</strong> si trova accanto a <strong>Lato server di corrispondenza PO</strong>.</p></figcaption></figure>
 
 ## La pagina in sintesi
 

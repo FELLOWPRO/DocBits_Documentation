@@ -19,7 +19,7 @@ I sottotipi di documento sono versioni specializzate di un tipo di documento. So
 
 La pagina elenca i sottotipi di quel tipo di documento con il relativo **Nome** e le **Azioni** disponibili per ciascuno.
 
-<figure><img src="../../../../.gitbook/assets/new-subtype-list-it.png" alt="Pagina Sottotipi di documento con il pulsante Nuovo e le colonne Name e Actions"><figcaption>I sottotipi del tipo di documento selezionato; un tipo di documento senza sottotipi mostra un elenco vuoto.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-list-20261207-it.png" alt="La pagina Sottotipi di documento del tipo Fattura con il pulsante Nuovo e le colonne Nome e Azioni; l’elenco è vuoto e mostra Nessun record trovato"><figcaption><p>I sottotipi del tipo di documento selezionato; un tipo di documento senza sottotipi mostra un elenco vuoto.</p></figcaption></figure>
 
 ## Azioni su un sottotipo
 
@@ -41,6 +41,6 @@ Crea un sottotipo solo quando la variante richiede campi, layout o script propri
 3. Inserisci un **Titolo** per il sottotipo. Entrambi i campi sono obbligatori.
 4. Seleziona **Salva** per creare il sottotipo oppure **Annulla** per uscire senza crearlo.
 
-<figure><img src="../../../../.gitbook/assets/new-subtype-dialog-it.png" alt="Finestra Creare un nuovo sottotipo di documento con i campi Nome e Titolo e i pulsanti Annullamento e Salva"><figcaption>Un nuovo sottotipo viene creato nella finestra Creare un nuovo sottotipo di documento.</figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/subtypes-create-dialog-20261207-it.png" alt="La finestra Creare un nuovo sottotipo di documento con i campi Nome e Titolo, un’indicazione che il campo può contenere solo caratteri e trattini bassi, e i pulsanti Annulla e Salva"><figcaption><p>Un nuovo sottotipo viene creato nella finestra Creare un nuovo sottotipo di documento.</p></figcaption></figure>
 
 Dopo il salvataggio, il nuovo sottotipo compare nell'elenco. I suoi campi, il layout e gli script non vengono impostati nella finestra **Nuovo**; apri il menu **Azioni** della riga e segui [Configurare i sottotipi](configure-subtypes.md). Per copiare o eliminare un sottotipo, vedi [Usare le azioni](using-actions.md).

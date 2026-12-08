@@ -1,10 +1,10 @@
 # Benachrichtigungsrouting
 
-<figure><img src="../../../../.gitbook/assets/einvoice-notification-routing-de.png" alt="Benachrichtigungs-Routen"><figcaption><p>Zuordnung von Validierungsbefunden zu Agenten</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-notification-routing-20261207-de.png" alt="Seite Benachrichtigungs-Routing mit den fünf Routing-Regeln, dem eingeklappten Bereich Erweitert und den Karten der verfügbaren Agenten"><figcaption><p>Benachrichtigungs-Routing: Routen, der Bereich Erweitert und die verfügbaren Agenten.</p></figcaption></figure>
 
 Wenn eine eingehende E-Rechnung die Validierung nicht besteht, kann DocBits den Lieferanten über das Problem benachrichtigen. Mit dem **Benachrichtigungsrouting** legen Sie fest, welcher Benachrichtigungs-Agent (ein KI-Workforce-Agent, der die Nachricht vorbereitet) welche Art von Befund bearbeitet, sodass zum Beispiel Bankdaten-Probleme und USt-ID-Probleme jeweils eine passende Nachricht erhalten.
 
-Öffnen Sie die Seite unter **Einstellungen** → **Dokumentenverarbeitung** → **E-Dokumente** → **Aktionen** (der Seitentitel lautet **Benachrichtigungsrouting**). Sie wirkt nur, wenn **Eingehende E-Rechnungen validieren** und **Lieferant bei Ablehnung benachrichtigen** in den [E-Dokumente-Einstellungen](README.md) eingeschaltet sind.
+Öffnen Sie die Seite unter **Einstellungen** → **Dokumentenverarbeitung** → **E-Dokumente** → **Aktionen** (der Seitentitel lautet **Benachrichtigungs-Routing**). Sie wirkt nur, wenn **Eingehende E-Rechnungen validieren** und **Lieferant bei Ablehnung benachrichtigen** in den [E-Dokumente-Einstellungen](README.md) eingeschaltet sind.
 
 Jeder blockierende Befund (Schweregrad Fehler oder Fatal) löst genau einen Agenten aus: denjenigen, dessen Befund-Code-Präfix am genauesten übereinstimmt (das längste passende Präfix). Ein Befund mit dem Code `BR-DE-15` wird zum Beispiel von der Route für **Deutsche Geschäftsregeln** (Präfix `BR-DE-`) bearbeitet. Ein Befund, der zu keiner Route passt, geht an den Standard-Agenten für Lieferantenbenachrichtigungen; Organisationen, die nichts konfigurieren, behalten damit die standardmäßige Lieferanten-E-Mail.
 
@@ -16,7 +16,7 @@ Legen Sie fest, wer welche Art von Rechnungsproblem bearbeitet. Alles, was nicht
 | --- | --- | --- |
 | **Kolumbianische Geschäftsregeln** | `BR-CO-` | Befunde zu Geschäftsregeln mit dem Präfix `BR-CO-`. |
 | **Deutsche Geschäftsregeln** | `BR-DE-` | Befunde zu den deutschen XRechnung-Geschäftsregeln. |
-| **IBAN-/Bankkonto-Prüfungen** | `VAL-IBAN-` | Befunde zu Zahlungsdaten (IBAN-Prüfsumme, Länge, Land). |
+| **IBAN-/Bankverbindungs-Prüfungen** | `VAL-IBAN-` | Befunde zu Zahlungsdaten (IBAN-Prüfsumme, Länge, Land). |
 | **USt-ID-Prüfungen** | `VAL-VAT-` | Befunde zum Format der USt-IdNr. bzw. Steuer-ID. |
 | **Alles andere** | `*` | Der Standard-Rückfall für alles, was oben nicht zutrifft. |
 
@@ -34,10 +34,12 @@ Der Abschnitt **Erweitert (eigene Code-Regeln)** ist standardmäßig eingeklappt
 
 1. Klappen Sie **Erweitert (eigene Code-Regeln)** auf.
 2. Klicken Sie auf **Eigene Route hinzufügen**.
-3. Wählen Sie unter **What does this route apply to?** eine Regelfamilie oder eine einzelne Regel. Nur wenn Sie ein Code-Präfix brauchen, das nicht in der Liste steht, schalten Sie **Eigenen Präfix eingeben (Experten)** ein und geben das Präfix ein.
+3. Wählen Sie unter **Wofür gilt diese Route?** eine Regelfamilie oder eine einzelne Regel. Nur wenn Sie ein Code-Präfix brauchen, das nicht in der Liste steht, schalten Sie **Eigenen Präfix eingeben (Experten)** ein und geben das Präfix ein.
 4. Wählen Sie den **Agent**.
 5. Lassen Sie **Aktiv** eingeschaltet, damit die Route wirkt. Schalten Sie es aus, um die Route zu behalten, ohne sie zu verwenden.
 6. Klicken Sie auf **Speichern**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-notification-add-route-20261207-de.png" alt="Der Dialog Route hinzufügen mit Wofür gilt diese Route, dem Schalter für den eigenen Präfix, Agent und Aktiv"><figcaption><p>Der Dialog „Route hinzufügen“, geöffnet über „Eigene Route hinzufügen“ im Bereich „Erweitert (eigene Code-Regeln)“.</p></figcaption></figure>
 
 Eine eigene Route gilt für jeden Befund, dessen Code mit dem gewählten Wert beginnt. Passen mehrere Routen, gewinnt das längste Präfix; eine Route für eine einzelne Regel hat also Vorrang vor einer Familienroute. Ein angehängtes `*` wird ignoriert, und das Präfix `*` allein passt auf jeden Befund. Ohne eigene Routen zeigt der Abschnitt „No custom routes.“. Eigene Routen lassen sich aus der Liste wieder löschen.
 

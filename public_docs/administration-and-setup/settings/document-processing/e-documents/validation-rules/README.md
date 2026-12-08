@@ -10,7 +10,7 @@ Die Seite hat zwei Tabs: **Regeln und Richtlinie** (alle Einstellungen) und **Ä
 
 ## Was auf dieser Seite steht
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Prüfung und Blockierung je Dokumenttyp.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-de.png" alt="Seite E-Rechnungs-Prüfung, Tab Regeln und Richtlinie, mit der Tabelle Prüfung je Dokumenttyp und den Schaltern Aktiviert und Blockierend"><figcaption><p>Prüfung und Blockierung je Dokumenttyp.</p></figcaption></figure>
 
 Der Tab **Regeln und Richtlinie** enthält von oben nach unten: die Tabelle **Prüfung je Dokumenttyp**, die Karte **Validierungs-Setup**, die Karten **Akzeptierte XRechnung-Versionen** und **Akzeptierte ZUGFeRD / Factur-X Profile**, die Erklärung **Was bedeuten diese Schweregrade?** und die Regeltabelle mit allen Regeln.
 

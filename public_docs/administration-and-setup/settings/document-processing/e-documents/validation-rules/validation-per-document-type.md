@@ -8,16 +8,16 @@ Administratoren legen für jeden Dokumenttyp fest, ob DocBits eingehende E-Rechn
 
 Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung**. Der Tab **Regeln und Richtlinie** beginnt mit der Tabelle **Prüfung je Dokumenttyp**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Die Tabelle mit den Schaltern Aktiviert und Blockierend.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-de.png" alt="Die Tabelle Prüfung je Dokumenttyp mit den Schaltern Aktiviert und Blockierend und den akzeptierten Versionen und Profilen der Zeile Invoice"><figcaption><p>Die Tabelle mit den Schaltern Aktiviert und Blockierend.</p></figcaption></figure>
 
-Die Tabelle hat vier Spalten: **Dokumenttyp**, **Aktiviert**, **Blockierend** und **Accepted Versions And Profiles** (akzeptierte Versionen und Profile). Dokumenttypen werden mit ihren Anzeigenamen angezeigt, zum Beispiel Rechnung oder Gutschrift.
+Die Tabelle hat vier Spalten: **Dokumenttyp**, **Aktiviert**, **Blockierend** und **Akzeptierte Versionen Und Profile**. Dokumenttypen werden mit ihren Anzeigenamen angezeigt, zum Beispiel Rechnung oder Gutschrift.
 
 | Schalter | Was er bewirkt |
 | --- | --- |
 | **Aktiviert** | DocBits prüft jede eingehende E-Rechnung dieses Dokumenttyps und speichert einen [Prüfbericht](validation-report.md). |
 | **Blockierend** | Ein Befund mit dem Schweregrad Fehler stoppt das Dokument. Es erhält den Status **Fehler**. Ist die Blockierung aus, speichert DocBits den Bericht und das Dokument läuft weiter. **Blockierend** können Sie nur einschalten, wenn **Aktiviert** eingeschaltet ist. |
 
-Beide Schalter zeigen **Ein** oder **Aus**. Die Spalte **Accepted Versions And Profiles** zeigt die akzeptierten XRechnung-Versionen und ZUGFeRD-/Factur-X-Profile, die für den Dokumenttyp gelten, so wie sie unter [Validierungs-Setup und akzeptierte Versionen](validation-setup.md) festgelegt sind. Hat ein Dokumenttyp Einstellungen für Untertypen, zeigt die Tabelle daneben den Hinweis „Einstellungen für Untertypen haben Vorrang vor dieser Richtlinie.“
+Beide Schalter zeigen **Ein** oder **Aus**. Die Spalte **Akzeptierte Versionen Und Profile** zeigt die akzeptierten XRechnung-Versionen und ZUGFeRD-/Factur-X-Profile, die für den Dokumenttyp gelten, so wie sie unter [Validierungs-Setup und akzeptierte Versionen](validation-setup.md) festgelegt sind. Hat ein Dokumenttyp Einstellungen für Untertypen, zeigt die Tabelle daneben den Hinweis „Einstellungen für Untertypen haben Vorrang vor dieser Richtlinie.“
 
 Wann ändern: Schalten Sie **Aktiviert** für Dokumenttypen ein, die regelmäßig als E-Rechnung eintreffen. Schalten Sie **Blockierend** ein, sobald Sie den Regeln vertrauen und ungültige Rechnungen stoppen möchten, bevor sie Ihren Prozess erreichen. Risiko von **Blockierend**: Rechnungen mit einem Fehler werden nicht verarbeitet, bis sie korrigiert oder abgelehnt sind; beginnen Sie daher bei Unsicherheit mit ausgeschaltetem **Blockierend** (siehe **Migration / Testbetrieb** im Setup-Assistenten).
 
@@ -26,7 +26,7 @@ Wann ändern: Schalten Sie **Aktiviert** für Dokumenttypen ein, die regelmäßi
 1. Wählen Sie den Schalter, den Sie ändern möchten.
 2. DocBits zeigt **Änderung der Prüfung bestätigen** mit dem Dokumenttyp und der Änderung, zum Beispiel _Rechnung: Blockierend → Ein_, und eine Zeile, die sagt, was geschieht, zum Beispiel dass neue Dokumente dieses Typs geprüft werden.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-de.png" alt="Der Dialog „Änderung der Prüfung bestätigen“"><figcaption><p>Jede Änderung braucht eine Bestätigung</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-confirm-dialog-20261207-de.png" alt="Der Dialog Änderung der Prüfung bestätigen für Invoice: Blockierend zu Aus, mit den Schaltflächen Abbrechen und Änderung bestätigen"><figcaption><p>Jede Änderung braucht eine Bestätigung</p></figcaption></figure>
 
 3. Lesen Sie den Hinweis: **Bereits gespeicherte Prüfberichte bleiben unverändert.** Die Änderung gilt nur für neue Prüfungen, auch bei einem Neustart der Verarbeitung eines Dokuments.
 4. Wählen Sie **Änderung bestätigen** oder **Abbrechen**, um die alte Einstellung zu behalten.

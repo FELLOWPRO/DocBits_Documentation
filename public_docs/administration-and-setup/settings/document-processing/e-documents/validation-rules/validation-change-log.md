@@ -4,9 +4,9 @@ Das **Änderungsprotokoll** zeichnet jede Änderung der Validierungseinstellunge
 
 Öffnen Sie den Tab **Änderungsprotokoll** neben **Regeln und Richtlinie**. Damit finden Sie heraus, wer eine Einstellung wann geändert hat, zum Beispiel wenn Rechnungen plötzlich blockiert werden.
 
-Zwei Filter grenzen die Liste ein: **Filter by rule** und **Benutzer**. Sie filtern nur die geladene Seite (50 Einträge), nicht das gesamte Protokoll.
+Zwei Filter grenzen die Liste ein: **Nach Regel filtern** und **Benutzer**. Sie filtern nur die geladene Seite (50 Einträge), nicht das gesamte Protokoll.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-change-log-de-20261104.png" alt="Ausschnitt aus dem Änderungsprotokoll. Benutzerangaben sind ausgeblendet."><figcaption><p>Ausschnitt aus dem Änderungsprotokoll. Benutzerangaben sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-change-log-20261207-de.png" alt="Der Tab Änderungsprotokoll mit den Filtern Nach Regel filtern und Benutzer und den Spalten Zeitpunkt, Benutzer, Regel, Von nach Nach und Aktion. Die Benutzernamen sind ersetzt."><figcaption><p>Ausschnitt aus dem Änderungsprotokoll. Benutzernamen sind durch neutrale Bezeichnungen ersetzt.</p></figcaption></figure>
 
 | Spalte | Was sie zeigt |
 | ------------- | --------------------------------------------------------------------------------------- |

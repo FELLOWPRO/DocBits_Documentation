@@ -10,16 +10,16 @@ Gebruik **Import** om in te stellen hoe documenten automatisch, zonder handmatig
 | aankomen in een postvak dat u beheert (IMAP of Microsoft 365) | [Email Import](#email-import) |
 | eenvoudig naar een DocBits-adres kunnen worden gestuurd door goedgekeurde afzenders | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-nl-20261109.png" alt="Pagina Import-instellingen met het diagram Import Pipeline, de lijst FTP Import met een knop New en de lijst Email Import met een knop New"><figcaption><p>De pagina Import: het alleen-lezen diagram Import Pipeline, de lijst FTP Import en de lijst Email Import, elk met een eigen knop <strong>New</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-settings-overview-nl-20261109.png" alt="Pagina Import-instellingen met de lijst FTP Import en de lijst Email Import, elk met een eigen knop New"><figcaption><p>De pagina Import: de lijst FTP Import en de lijst Email Import, elk met een eigen knop <strong>New</strong>.</p></figcaption></figure>
 
 ## Toegang
 
-1. Navigeer naar **Settings** → **Document Processing** → **Import**.
-2. Vouw de gewenste sectie uit. **FTP Import** en **Email Import** hebben elk een eigen knop **New**.
+1. Navigeer naar **Instellingen** → **Documentverwerking** → **Importeren**.
+2. Vouw de gewenste sectie uit. **FTP Import** en **Email Import** hebben elk een eigen knop **New**. De sectie **Inbound Emails** wordt alleen getoond wanneer de optie Inbound Emails voor uw organisatie is ingeschakeld (zie [Inbound Emails](#inbound-emails)).
 
-## Import Pipeline
+## View import flow
 
-**Import Pipeline** is een alleen-lezen diagram van de FTP/SFTP-routeringstopologie, inclusief de bron- en doelregio's. Controleer elk weergegeven advies voordat u een verbinding wijzigt. Het tabblad **Email** van de pipeline toont momenteel een bericht dat de functie binnenkort beschikbaar komt.
+De knop **View import flow** rechtsboven opent **Settings** → **System & Administration** → **Infrastructure** op het tabblad **Import channels**. Daar vindt u een alleen-lezen overzicht van uw geconfigureerde FTP-mappen en e-mailinboxen, inclusief de vermelding of ze actief zijn. Met de knop **Edit** daar keert u terug naar deze pagina. Zie [Infrastructuur](../../infrastructure.md#import-channels).
 
 ## FTP Import
 
@@ -33,29 +33,51 @@ Gebruik **Import** om in te stellen hoe documenten automatisch, zonder handmatig
 
 ### Nieuwe verbinding toevoegen
 
-1. Klik op **New** in **FTP Import**.
-2. Voer de verbindingsinstellingen in. Een nieuw formulier begint met **SFTP** en poort **22**; vervang deze waarden wanneer uw server een ander protocol of een andere poort gebruikt.
+Klik op **New** in **FTP Import**. De verbinding wordt aangemaakt in een wizard met drie stappen (**Server Configuration**, **Options**, **Config**). Gebruik **Next** en **Back** om tussen de stappen te wisselen; **Save** is alleen in de laatste stap beschikbaar. Verplichte velden zijn gemarkeerd met een sterretje. **Cancel** of het sluitpictogram verlaat de wizard zonder op te slaan.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Nieuw formulier voor een FTP-verbinding met SFTP, poort 22, mapvelden, retry-instellingen en Save en Cancel"><figcaption><p>Voer de server- en inloggegevens in en controleer daarna de mappen, de routering en de retry-instellingen. De velden voor wachtwoord en API-sleutel zijn afgeschermd; dit voorbeeld is niet opgeslagen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Wizard voor een nieuwe FTP-verbinding met SFTP, poort 22 en mapvelden"><figcaption><p>De wizard voor een FTP-verbinding. De velden voor wachtwoord en API-sleutel zijn afgeschermd; dit voorbeeld is niet opgeslagen.</p></figcaption></figure>
 
-* **Type**, **Server name**, **Port**, **Username** en **Password** identificeren en authenticeren de serververbinding.
-* **Primary Directory** stelt de basismap in. Met **Import Directory** selecteert u de map die moet worden verwerkt; mapselectie wordt beschikbaar nadat de verbinding is opgeslagen.
-* **Document Type** en **Sub-Organizations** regelen de toewijzing. **File name matching patterns** beperkt welke bestandsnamen in aanmerking komen.
-* **Archive after Import** maakt het mogelijk verwerkte bestanden naar de opgegeven archiveringsmap te verplaatsen. **Include Subfolder Files** breidt de verwerking uit naar submappen.
-* **Retry interval (min)**, **Retry duration (hours)** en **Notification emails (comma-separated)** regelen het opnieuw proberen en de meldingen. De weergegeven standaardwaarden zijn 60 minuten en 48 uur.
-* **API Key** gebruikt de bestaande app-subscription-sleutel van de organisatie. Het oogpictogram toont of verbergt die sleutel; het kopieerpictogram kopieert deze naar het klembord. Deze bedieningselementen maken geen nieuwe sleutel aan. Houd de sleutel vertrouwelijk; neem deze niet op in schermafbeeldingen of supportberichten.
+**Stap 1: Server Configuration**
 
-Gebruik **Cancel** of het sluitpictogram om een formulier voor een nieuwe verbinding te verlaten zonder het op te slaan.
+* **Type**: het overdrachtsprotocol (**FTP**, **FTPS** of **SFTP**). Standaard: **SFTP**. Kies het protocol dat uw serverprovider vereist. Gewoon FTP verstuurt gegevens onversleuteld; gebruik dus SFTP of FTPS wanneer de server dat ondersteunt.
+* **Port**: standaard **22** (de standaardpoort voor SFTP). Wijzig dit wanneer uw server een andere poort gebruikt, bijvoorbeeld de gebruikelijke FTP-poort 21 of de FTPS-poort 990. De wizard toont hierover een **Connection Tip**.
+* **Server name**: hostnaam of adres van de server.
+* **Username** en **Password**: de inloggegevens van het technische account op de server. Gebruik een apart account dat alleen de importmap kan zien.
+* **Ignore certificate** (alleen voor **FTP** en **FTPS**): slaat de controle van het beveiligingscertificaat van de server over. Standaard: uit. Schakel dit alleen in voor een server met een zelfondertekend certificaat dat u vertrouwt; het verwijdert de bescherming tegen een vervalste server.
 
-3. Controleer de waarden en klik op **Save** wanneer de verbinding klaar is om te worden aangemaakt.
-4. Kies in het menu **Actions** van de opgeslagen rij **Activate** wanneer imports mogen worden uitgevoerd.
+**Stap 2: Options**
+
+* **Primary Directory**: de basismap op de server.
+* **Import Directory**: de map die DocBits leest. De lijst met mappen wordt van de server geladen en is daarom pas beschikbaar nadat de verbinding is opgeslagen. Sla de verbinding op en open daarna **Edit** om de map te selecteren.
+* **Include Subfolder Files**: leest ook bestanden in submappen. Standaard: uit.
+* **After Import** bepaalt wat er met een bestand gebeurt nadat het is geïmporteerd. De twee opties sluiten elkaar uit:
+  * **Archive after Import** verplaatst het bestand naar een **Archive directory** die u selecteert. Aanbevolen, omdat u het origineel altijd kunt controleren. Is **Include Subfolder Files** ingeschakeld, dan mag de archiefmap niet binnen de importmap liggen; anders toont de wizard een fout.
+  * **Delete after Import** verwijdert het bestand van de server en toont een waarschuwing. Gebruik dit alleen wanneer het bronsysteem zelf een kopie bewaart, omdat het bestand daarna niet meer van de server kan worden hersteld.
+  * Is geen van beide ingeschakeld, dan blijven de bestanden waar ze zijn.
+* **Document Type**: het documenttype dat aan geïmporteerde bestanden wordt toegewezen.
+* **File name matching patterns**: beperkt welke bestandsnamen worden geïmporteerd. Laat het veld leeg om alle bestanden te beschouwen.
+* **Retry interval (min)** en **Retry duration (hours)**: hoe vaak DocBits een mislukte verbinding opnieuw probeert en gedurende hoe lang. Standaard: **60** minuten en **48** uur. Toegestane waarden: 5 tot 1440 minuten en 1 tot 168 uur. Is de duur van het opnieuw proberen verstreken zonder succes, dan deactiveert DocBits de verbinding automatisch en toont het bij het opnieuw openen een melding met de laatste verbindingsfout.
+* **Notification emails (comma-separated)**: adressen die worden gewaarschuwd bij verbindingsproblemen, bijvoorbeeld bij de automatische deactivering. Ongeldige adressen worden bij het opslaan geweigerd.
+
+**Stap 3: Config**
+
+* **Sub-Organizations**: wijst geïmporteerde documenten aan een suborganisatie toe.
+* **API Key**: de bestaande app-subscription-sleutel van uw organisatie. Het oogpictogram toont of verbergt de sleutel; **Copy** kopieert deze naar het klembord. Deze bedieningselementen maken geen nieuwe sleutel aan. Houd de sleutel vertrouwelijk; neem deze niet op in schermafbeeldingen of supportberichten.
+* Voor een reeds opgeslagen verbinding biedt stap 3 ook **Test connection** (controleert nu de aanmelding) en **Import** (start direct een import; gebruik dit bewust).
+
+Klik op **Save** om de verbinding aan te maken. Kies in het menu **Actions** van de opgeslagen rij **Activate** wanneer imports mogen worden uitgevoerd.
+
+### FTP Import Log
+
+De logboekknop naast **New** in **FTP Import** opent het **Import Log** voor alle FTP-verbindingen. Het toont elk bestand met zijn status (**Completed**, **Failed** of in uitvoering), de bereikte stap, bestandsnaam, bron- en doelpad, de verbinding (configuratie) waartoe het behoort, het tijdstip van aanmaken en de eventuele fout. Gebruik het statusfilter en het zoekveld om de lijst te beperken. Controleer de kolom met fouten voordat u een import opnieuw probeert.
 
 ### Acties voor FTP
 
 Het menu **Actions** van de opgeslagen verbinding biedt:
 
-* **Test Connection**: de geconfigureerde server benaderen om de verbinding te controleren.
+* **Test connection**: de geconfigureerde server benaderen om de verbinding te controleren.
 * **Connection Logs**: verbindingspogingen en fouten bekijken.
+* **Import Log**: de geïmporteerde bestanden van deze verbinding tonen.
 * **Activate/Deactivate**: automatische verwerking voor deze verbinding inschakelen of stoppen.
 * **Edit**: de configuratie wijzigen.
 * **Delete**: de verbinding verwijderen.
@@ -64,7 +86,9 @@ Testen, activeren, bewerken en verwijderen hebben invloed op een echte verbindin
 
 ## Email Import
 
-Een gekoppeld postvak staat los van het inkomende DocBits-e-mailadres dat in de onderstaande handleiding wordt beschreven. Kies de methode die bij uw proces past.
+Een gekoppeld postvak staat los van het inkomende DocBits-e-mailadres dat onder [Inbound Emails](#inbound-emails) wordt beschreven. Kies de methode die bij uw proces past.
+
+De lijst toont per verbinding de gebruikersnaam, het e-mailadres, het gedeelde e-mailadres, het protocol, de encryptie, de suborganisaties, de map, de documentroutering, wie de verbinding het laatst heeft gewijzigd (**Updated By**) en wanneer (**Last Modified On**). De inleidende tekst bevat een link naar meer informatie op de DocBits-website.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabel Email Import met New, het pictogram voor het importlogboek en kolommen voor de mailboxconfiguratie"><figcaption><p>Gebruik New voor een postvakverbinding of het logboekpictogram om imports te bekijken. Bestaande verbindingsregels en de informatieve link zijn afgeschermd.</p></figcaption></figure>
 
@@ -95,7 +119,7 @@ Als een bijlage niet kan worden geïmporteerd en de optie **“Reply to this ema
 ### Nieuwe IMAP-verbinding toevoegen
 
 1. Klik op **New** in **Email Import** en selecteer **IMAP** onder **Protocol**.
-2. Voer in **Email Server Setup** de servernaam, poort, encryptie, gebruikersnaam, het e-mailadres en het wachtwoord in. Gebruik de waarden die uw mailprovider vereist; de weergegeven 993 is een poortvoorbeeld, geen ingevulde instelling.
+2. Voer in **Email Server Setup** de servernaam, poort, encryptie (**SSL** of **TLS**), gebruikersnaam, het e-mailadres en het wachtwoord in. Gebruik de waarden die uw mailprovider vereist; poort 993 is de gebruikelijke poort voor IMAP via SSL, maar moet overeenkomen met uw provider.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup met protocol, server, poort, encryptie, accountgegevens en Next"><figcaption><p>Vul de vereiste server- en accountvelden in voordat u op Next klikt. Het wachtwoordgedeelte is afgeschermd; in dit voorbeeld zijn geen mailboxgegevens verzonden.</p></figcaption></figure>
 
@@ -140,14 +164,24 @@ Gebruik het logboekpictogram rechtsboven in **Email Import** om imports over de 
 
 ## Inbound Emails
 
-De twee onderstaande schermafbeeldingen uit de handleiding tonen het inkomende DocBits-adres en de bijbehorende logboeken. Dit staat los van de postvakverbindingen hierboven.
+Inbound Emails is de eenvoudigste manier om documenten te ontvangen: elke organisatie heeft een eigen DocBits-ontvangstadres en iedereen die u goedkeurt, kan er documenten naartoe sturen. Aanmelden bij een postvak is niet nodig. Dit staat los van de hierboven beschreven postvakverbindingen.
 
-* Gebruik het kopieerpictogram naast **E-Mail** om het ontvangstadres te kopiëren dat voor de huidige organisatie en omgeving wordt weergegeven.
-* **Add** voegt een extra rij met een toegestane afzender toe in het formulier. Kies de afzender en de eventueel bedoelde suborganisatie en gebruik **Save** om de configuratie op te slaan. Alleen een rij toevoegen slaat deze niet op.
-* **Logs** opent het logboek voor inkomende e-mail. **Errors** filtert op fouten; **Inbound** en **Outbound** selecteren de berichtrichting.
-* Vouw een logregel uit met de chevron om de bijlagedetails te bekijken. Het kopieerpictogram naast de trace-ID kopieert die ID voor probleemoplossing. **Original email** downloadt, waar beschikbaar voor een inkomende rij, het geselecteerde oorspronkelijke bericht als een `.eml`-bestand; de import wordt niet opnieuw geprobeerd.
+De sectie **Inbound Emails** wordt alleen getoond wanneer de optie Inbound Emails voor uw organisatie is ingeschakeld. Een beheerder kan die inschakelen in de moduleinstellingen van de organisatie (**Document Integration**); ziet u de sectie niet, vraag het dan uw beheerder of DocBits-support.
 
-## Videohandleiding: Inbox en foutopsporing
+* **Info / E-Mail**: het ontvangstadres van de huidige organisatie en omgeving. Het kopieerpictogram kopieert het adres. Gebruik precies het hier getoonde adres.
+* **Senders**: schakel in om het adres tot goedgekeurde afzenders te beperken. Berichten van een niet-goedgekeurde afzender worden geweigerd en verschijnen als fouten in het logboek. Gebruik **Add new** om nog een goedgekeurde afzender toe te voegen en eventueel een suborganisatie toe te wijzen. Verwijder een rij met de verwijderknop.
+* **Receiver**: schakel in om voor deze organisatie een ontvangeradres in te voeren. Het adresveld mag niet leeg zijn wanneer de schakelaar aan staat.
+* **Notify sender** en **Notify sender on receipt**: schakelaars voor automatische berichten aan de afzender (de tweede bij ontvangst van het bericht). Beide staan in een nieuwe configuratie standaard uit; schakel ze alleen in wanneer afzenders automatische e-mails moeten ontvangen.
+* **Notify error recipients**: voer bij inschakeling de adressen in die over mislukte imports worden geïnformeerd.
+* **Save** slaat de configuratie op. Alleen een rij toevoegen of een schakelaar wijzigen slaat niets op. **Logs** opent het logboek voor inkomende e-mail.
+
+In het logboek toont **Errors** alleen mislukte berichten, selecteren **Inbound** en **Outbound** de berichtrichting en beperkt het zoekveld de lijst. Vouw een rij uit met de chevron om elke bijlage met zijn status, het aangemaakte document en de reden van een mislukking te zien. Het kopieerpictogram naast de trace-ID kopieert die ID voor probleemoplossing. **Original email** downloadt, waar beschikbaar voor een inkomende rij, het geselecteerde oorspronkelijke bericht als `.eml`-bestand; de import wordt niet opnieuw geprobeerd.
+
+<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Toegestane afzender opgeslagen met meldingen uitgeschakeld"><figcaption><p>Toegestane afzender opgeslagen met meldingen uitgeschakeld</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Mislukte import met bijlage, reden en trace"><figcaption><p>Mislukte import met bijlage, reden en trace</p></figcaption></figure>
+
+## Videotutorial: E-mailinbox en foutopsporing
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/nl.mp4" %}
 E-mailinbox en foutopsporing
@@ -155,13 +189,9 @@ E-mailinbox en foutopsporing
 
 [Bekijken met ondertiteling en hoofdstukken](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/nl.html)
 
-De video toont het inkomende DocBits-adres (los van een gekoppeld postvak) in een demo-organisatie. Belangrijkste punten:
+De video toont het inkomende DocBits-adres (los van een gekoppeld postvak). Belangrijkste punten:
 
 * Controleer het weergegeven ontvangstadres. Het hoort bij precies deze organisatie en omgeving; gebruik het adres dat daar wordt weergegeven.
 * Beperk de inbox tot goedgekeurde afzenders, sla op en open de instelling opnieuw om te bevestigen dat de afzenderlijst is behouden.
 * Controleer in het logboek onderwerp, afzender en bijlage, open daarna het aangemaakte document en vergelijk bestandsnaam, factuurnummer, leverancier en bedrag. Een geslaagde import zegt niets over een goedkeuring of een ERP-boeking.
 * Zoek bij een geweigerd bericht in het inkomende logboek met het foutenfilter. De details noemen de oorzaak (bijvoorbeeld een niet-goedgekeurde afzender). Controleer de afzenderlijst en geef bij technische fouten de trace-ID en de foutmelding door aan support, in plaats van de import herhaaldelijk te starten.
-
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Toegestane afzender opgeslagen met meldingen uitgeschakeld"><figcaption><p>Toegestane afzender opgeslagen met meldingen uitgeschakeld</p></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Mislukte import met bijlage, reden en trace"><figcaption><p>Mislukte import met bijlage, reden en trace</p></figcaption></figure>

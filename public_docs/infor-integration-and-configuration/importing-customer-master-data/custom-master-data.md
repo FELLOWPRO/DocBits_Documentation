@@ -1,67 +1,101 @@
 ---
-description: Stamgegevens rechtstreeks in DocBits importeren.
+description: Een aangepast stamgegevenssjabloon of API-eindpunt in DocBits instellen.
 ---
 
 # Aangepaste stamgegevens
 
-#### Aangepaste stamgegevens activeren <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
+Met aangepaste stamgegevens (**Custom Master Data**) koppelt u DocBits aan een eigen API-eindpunt en gebruikt u de geretourneerde gegevens als stamgegevens, bijvoorbeeld uw eigen leveranciers- of artikeltabel, naast de gegevens die DocBits voor u beheert. Zorg vóór de start samen met uw integratiebeheerder voor de API-URL, de authenticatiegegevens en een voorbeeldantwoord.
 
-Ga vanaf het dashboard naar Settings → Document Processing → Module.
+## Aangepaste stamgegevens activeren
+
+Aangepaste stamgegevens zijn een module. Om deze in te schakelen gaat u naar **Instellingen → Documentverwerking → Module → Document Integration** en activeert u de schakelaar **Custom Master Data** in de sectie **Document type configuration**.
 
 ![](<../../.gitbook/assets/DocBits_CMD_1 (1).png>)
 
-<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_activate_slider.png" alt="Schuifregelaar voor aangepaste stamgegevens activeren in DocBits" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_activate_slider.png" alt="Schuifregelaar Custom Master Data in de sectie Document type configuration van Document Integration" width="375"><figcaption><p>De schakelaar Custom Master Data in de sectie Document type configuration van Document Integration</p></figcaption></figure></div>
 
-Activeer Custom Master Data in Module met de schuifregelaar zoals hieronder weergegeven.
+Meer over modules vindt u onder [Module](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<div align="left"></div>
+## Het dialoogvenster Custom Master Data openen
 
-#### Functieoverzicht <a href="#feature-overview" id="feature-overview"></a>
+Zodra de module actief is, gaat u naar **Instellingen → Documentverwerking → Stamgegevens opzoeken**. Klik in de lijst met stamgegevensgroepen links op het **tandwielpictogram** naast **ERP API-gegevens** om het dialoogvenster **Custom Master Data** te openen. Het plusteken naast **Geïmporteerd** is bedoeld voor CSV-uploads, niet voor API-eindpunten.
 
-Ga naar Master Data Lookup in Settings om eigen stamgegevens aan DocBits toe te voegen.
+<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-nl.png" alt="Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden."><figcaption><p>Stamgegevens opzoeken: het tandwielpictogram naast ERP API-gegevens opent het dialoogvenster Custom Master Data</p></figcaption></figure>
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-nl.png" alt="Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden."><figcaption><p>Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden.</p></figcaption></figure></div>
+Het dialoogvenster toont uw tabellen met aangepaste stamgegevens met hun **Name**, **Mode**, **Method** en **Body Type** en biedt twee manieren om een nieuwe toe te voegen:
 
-Klik op “Custom Master Data”.
+- **Create Template**: definieer een herbruikbare voorinstelling die u kunt kiezen bij het aanmaken van eindpunten.
+- **Create Endpoint**: koppel een stamgegevenstabel die DocBits vanuit uw API vult.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="Dialoogvenster Custom Master Data met de knoppen Create Template en Create Endpoint en de lijst met bestaande eindpunten" width="375"><figcaption><p>Het dialoogvenster Custom Master Data met Create Template en Create Endpoint</p></figcaption></figure></div>
 
-U kunt vervolgens een sjabloon of een eindpunt aanmaken.
+Elke bestaande verbinding heeft vier rijacties:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* **Edit** opent de configuratie van het eindpunt.
+* **Trigger Endpoint** voert de API-aanroep direct uit in plaats van op de volgende automatische opzoeking te wachten.
+* **Clear data** verwijdert alle records van de gegevensset, ook records uit andere bronnen zoals een CSV-upload. De configuratie van het eindpunt blijft behouden, zodat u het opnieuw kunt starten; tot dan leveren opzoekingen die de gegevensset gebruiken geen resultaten op.
+* **Delete** verwijdert de verbinding uit DocBits. De gegevensbron aan uw kant blijft ongewijzigd.
 
-#### Een sjabloon maken <a href="#create-a-template" id="create-a-template"></a>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Rijacties van een bestaande verbinding in het dialoogvenster Custom Master Data" width="375"><figcaption><p>Rijacties van een bestaande verbinding</p></figcaption></figure></div>
 
-Kies eerst of u het ION API-bestand van uw organisatie of OAuth2 gebruikt en voer de vereiste gegevens in.
+## Een sjabloon maken
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Klik op **Create Template** om een voorinstelling te definiëren die u voor meerdere eindpunten kunt hergebruiken. Sjablonen worden beheerd op de pagina **Create Preset** (**Instellingen → Stamgegevens opzoeken → Create Preset**).
 
-Stel vervolgens de voorinstellingen in. Voer de naam van de stamgegevenstabel en de URL van de API-aanroep in.
+De eerste stap is **Select Preset**: kies of de voorinstelling het **ION API**-bestand van uw organisatie of **OAUTH2** gebruikt. Bij ION API uploadt u in het volgende scherm het ION API-JSON-bestand van de organisatie; bij OAUTH2 voert u de inloggegevens in bij het configureren van de voorinstelling.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="Pagina Create Preset met de stap Select Preset met ION API en OAUTH2" width="375"><figcaption><p>Create Preset, Select Preset: ION API of OAUTH2</p></figcaption></figure></div>
 
-Voer daarna het JSON-pad in met puntnotatie. Lees [hier](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/) meer over puntnotatie.
+Geef in de stap **Configure Preset** de voorinstelling een naam zonder spaties, kies het berichttype (body type) en de aanroepmethode en voer de basis-URL en de URL van de API-aanroep in. De overige tabbladen beschrijven de aanroep zelf:
 
-Koppel tot slot de gegevens aan de kolommen die u wilt aanmaken, zoals in het onderstaande voorbeeld.
+- **Params**: queryparameters als sleutel/waarde-paren.
+- **Headers**: HTTP-headervelden als sleutel/waarde-paren.
+- **Authorization**: het authenticatietype en de bijbehorende JSON-gegevens; het uploadveld accepteert een JSON-bestand voor authenticatie.
+- **Body**: de aanvraagtekst, verzonden bij methoden die er een gebruiken.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="Stap Configure Preset met naam, methode, URL en de tabbladen Params, Headers, Authorization en Body" width="375"><figcaption><p>Create Preset, Configure Preset</p></figcaption></figure></div>
 
-Klik daarna op Done om de nieuwe stamgegevens aan te maken en te vullen.
+Ga verder met **Select Tabledata Path** en **Create Table with Response** zoals hieronder voor een eindpunt beschreven en sluit af met **Done**. De opgeslagen voorinstelling verschijnt daarna in de stap **Select Preset** van de eindpuntwizard.
 
-#### Een eindpunt maken <a href="#create-an-endpoint" id="create-an-endpoint"></a>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="Kolommen van het antwoord koppelen aan de tabelkolommen van de voorinstelling" width="375"><figcaption><p>Create Preset, Create Table with Response</p></figcaption></figure></div>
 
-Kies eerst of u het ION API-bestand van uw organisatie, OAuth2 of geen van beide gebruikt en voer de vereiste gegevens in.
+## Een eindpunt maken
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Klik op **Create Endpoint** om een stamgegevenstabel te koppelen. De wizard heeft vier stappen.
 
-Stel vervolgens de voorinstellingen in. Voer de naam van de stamgegevenstabel en de URL van de API-aanroep in.
+### Stap 1: Select Preset
 
-<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_presets_config.png" alt="Voorinstellingen voor aangepaste stamgegevens in DocBits" width="375"><figcaption></figcaption></figure></div>
+Kies het uitgangspunt: **Blank** om alles zelf te configureren, **ION API** om de authenticatie vooraf in te vullen met het ION API-bestand van uw organisatie, **OAUTH2** om OAuth2-authenticatie vooraf in te vullen, of een van uw opgeslagen sjablonen.
 
-Voer daarna het JSON-pad in met puntnotatie. Lees [hier](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/) meer over puntnotatie.
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="Pagina Create met de stap Select Preset met Blank, ION API, OAuth2 en opgeslagen sjablonen" width="375"><figcaption><p>Create Endpoint, Select Preset: Blank, ION API, OAuth2 of een opgeslagen sjabloon</p></figcaption></figure></div>
 
-Koppel tot slot de gegevens aan de kolommen die u wilt aanmaken, zoals in het onderstaande voorbeeld.
+### Stap 2: Configure API Endpoint
 
-<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_map_columns.png" alt="Kolommen koppelen voor aangepaste stamgegevens in DocBits" width="375"><figcaption></figcaption></figure></div>
+Voer een **Endpoint Name** in zonder spaties; deze naam wordt de naam van uw stamgegevenstabel.
 
-Klik daarna op Done om de nieuwe stamgegevens aan te maken en te vullen.
+Activeer **Dynamic Lookup Population Based on Document Fields** wanneer de opzoeking afhankelijk moet zijn van het document dat wordt verwerkt. DocBits vult dan plaatshouders in de API-aanroep (in de URL, de queryparameters of de headers) met waarden uit het huidige document, zodat de aanroep gegevens kan opleveren die bij dat document passen.
+
+Selecteer het **Body Type** en de **Method** van de aanroep en voer de **Base URL** in. De tabbladen eronder beschrijven de aanroep:
+
+- **Params**: queryparameters als sleutel/waarde-paren; bij dynamische opzoekvulling kunnen de waarden uit documentvelden komen.
+- **Headers**: HTTP-headervelden als sleutel/waarde-paren, toegevoegd met **Add New**.
+- **Authorization**: het authenticatietype en de bijbehorende JSON-gegevens. De beschikbare typen hangen af van de gekozen voorinstelling.
+- **Body**: de aanvraagtekst voor methoden die er een versturen. **Beautify** formatteert de JSON voor betere leesbaarheid.
+
+<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_presets_config.png" alt="Stap Configure API Endpoint met Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL en de tabbladen Params, Headers, Authorization en Body" width="375"><figcaption><p>Create Endpoint, Configure API Endpoint</p></figcaption></figure></div>
+
+Gebruik **Continue** om verder te gaan; **Back** brengt u terug naar de vorige stap zonder uw invoer te verliezen.
+
+### Stap 3: Select Tabledata Path
+
+Voer het **JSON-pad** in, in puntnotatie, van het veld in het API-antwoord dat de tabelgegevens bevat. De pagina toont het API-antwoord naast de geëxtraheerde gegevens, zodat u kunt controleren of het pad de juiste items selecteert. Meer over puntnotatie leest u in [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Stap 4: Create Table with Response
+
+Koppel de waarden uit het antwoord aan de kolommen die u wilt aanmaken: voer een naam voor de kolom in en de bijbehorende waarde uit het antwoord en klik daarna op **Add**. Gebruik **Test Extraction** om te controleren of DocBits de verwachte waarden leest voordat u opslaat.
+
+Klik ten slotte op **Done** om de nieuwe stamgegevenstabel aan te maken en te vullen.
+
+<div align="left"><figure><img src="../../.gitbook/assets/docbits_cmd_map_columns.png" alt="Kolommen koppelen voor aangepaste stamgegevens in DocBits" width="375"><figcaption><p>Create Endpoint, Create Table with Response</p></figcaption></figure></div>
+
+Hulp bij het vinden en gebruiken van stamgegevens na de installatie vindt u onder [Stamgegevens opzoeken](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

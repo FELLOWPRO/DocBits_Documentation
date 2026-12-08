@@ -10,17 +10,17 @@ Altere uma lista quando os seus dados mestres mudarem, por exemplo quando é int
 
 ## Como aceder
 
-Abra **Configurações → Processamento de Documentos** (grupo **Processamento de Documentos** da barra lateral), expanda **Pesquisar Dados Mestres** e selecione **Listas de valores**.
+Abra **Configurações → Processamento de Documentos** (grupo **Processamento de Documentos** da barra lateral), expanda **Pesquisar Dados Mestres** e selecione **Lista de Valores**.
 
 Use **Listas de pesquisa**, no painel esquerdo, para encontrar uma lista e depois selecione o seu nome. As entradas aparecem à direita. Um número junto ao nome da lista mostra a quantidade de entradas carregadas. O ícone de pasta com estrela identifica uma lista definida pelo sistema.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-pt.png" alt="Vista inicial das Listas de valores com a pesquisa de listas e Novo, antes de selecionar uma lista; os nomes configurados estão ocultos"><figcaption><p>Encontre e selecione uma lista no painel esquerdo para abrir as suas entradas. Os nomes configurados estão ocultos nesta vista geral.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-pt-20261031.png" alt="A lista do sistema selecionada abre a tabela de valores. A-Z e Z-A ordenam os valores; Adicionar linha abre o formulário."><figcaption><p>Selecionar uma lista existente abre a tabela de entradas. A-Z e Z-A ordenam os seus valores; Adicionar linha abre o formulário de uma nova entrada. A barra de ferramentas oferece também Import CSV (veja abaixo).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-pt.png" alt="Lista Invoice Type selecionada no painel esquerdo; a barra de ferramentas mostra Ordenar por: Valor com A-Z e Z-A, Importar CSV e Adicionar linha acima da tabela com Valor, Suborganização, Sinônimos, Linguagem e Rótulo"><figcaption><p>Selecionar uma lista abre a tabela de entradas. A barra de ferramentas oferece a ordenação, <strong>Importar CSV</strong> e <strong>Adicionar linha</strong>.</p></figcaption></figure>
 
 ### A tabela de entradas
 
-A barra de ferramentas acima da tabela oferece **Sort by: Value** com **A-Z** e **Z-A**, **Import CSV** e **Adicionar linha**. A tabela tem as colunas **Valor**, **Suborganização**, **Sinônimos**, **Linguagem** e **Rótulo**, além de um menu **Ações** por linha.
+A barra de ferramentas acima da tabela oferece **Ordenar por: Valor** com **A-Z** e **Z-A**, **Importar CSV** e **Adicionar linha**. A tabela tem as colunas **Valor**, **Suborganização**, **Sinônimos**, **Linguagem** e **Rótulo**, além de um menu **Ações** por linha.
 
 - Selecione o cabeçalho **Valor**, **Suborganização** ou **Sinônimos** para ordenar por essa coluna.
 - Arraste o cabeçalho de uma coluna para alterar a ordem das colunas. A ordem é memorizada apenas no seu navegador, pelo que não muda para outros usuários.
@@ -66,15 +66,15 @@ Para uma entrada criada pela sua organização, o menu **Ações** da linha incl
 
 ## Importar valores a partir de CSV
 
-Use **Import CSV** para adicionar ou atualizar muitas entradas da lista selecionada de uma só vez, em vez de as introduzir uma a uma com **Adicionar linha**. Use-o para a carga inicial de uma lista grande de dados mestres ou para atualizações periódicas em massa a partir de outro sistema.
+Use **Importar CSV** para adicionar ou atualizar muitas entradas da lista selecionada de uma só vez, em vez de as introduzir uma a uma com **Adicionar linha**. Use-o para a carga inicial de uma lista grande de dados mestres ou para atualizações periódicas em massa a partir de outro sistema.
 
-1. Selecione a lista no painel esquerdo e selecione **Import CSV** na barra de ferramentas. A caixa de diálogo **Import values from CSV** abre-se para essa lista.
-2. Se precisar de um modelo, transfira **Sample CSV: one language** ou **Sample CSV: multiple languages** na caixa de diálogo.
-3. Escolha o **File** (um ficheiro `.csv`).
-4. Defina o **Delimiter**. A predefinição é `;`; `,` também está disponível. Escolha o que o seu ficheiro realmente utiliza, caso contrário o cabeçalho não é reconhecido.
-5. Opcionalmente, selecione uma **Sub-Organization** (apresentada apenas se a sua organização tiver suborganizações) para lhe atribuir as entradas importadas.
-6. Para um ficheiro antigo de um só idioma com uma coluna `label`, defina **Language of the label column**. A predefinição é inglês; não é necessário para ficheiros com uma coluna por idioma.
-7. Selecione **Import CSV**. O botão fica desativado até ser escolhido um ficheiro. **Close** sai da caixa de diálogo sem importar.
+1. Selecione a lista no painel esquerdo e selecione **Importar CSV** na barra de ferramentas. A caixa de diálogo **Importar valores de CSV** abre-se para essa lista.
+2. Se precisar de um modelo, transfira **CSV de exemplo: um idioma** ou **CSV de exemplo: vários idiomas** na caixa de diálogo.
+3. Escolha o **Arquivo** (um ficheiro `.csv`).
+4. Defina o **Delimitador**. A predefinição é `;`; `,` também está disponível. Escolha o que o seu ficheiro realmente utiliza, caso contrário o cabeçalho não é reconhecido.
+5. Opcionalmente, selecione uma **Suborganização** (apresentada apenas se a sua organização tiver suborganizações) para lhe atribuir as entradas importadas.
+6. Para um ficheiro antigo de um só idioma com uma coluna `label`, defina **Idioma da coluna label**. A predefinição é inglês; não é necessário para ficheiros com uma coluna por idioma.
+7. Selecione **Importar CSV**. O botão fica desativado até ser escolhido um ficheiro. **Fechar** sai da caixa de diálogo sem importar.
 
 **Formato do ficheiro**
 

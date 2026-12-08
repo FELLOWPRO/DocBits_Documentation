@@ -24,9 +24,9 @@ Reveja o acesso restrito a caixas de correio com o administrador do Exchange, us
 
 ## 3. Configurar a ligação de tenant no DocBits
 
-Abra **Settings** → **Document Processing** → **Import** → **Email Import** na organização DocBits pretendida e selecione **New**.
+Abra **Configurações** → **Processamento de Documentos** → **Importar** → **Importação de e-mail** na organização DocBits pretendida e selecione **Novo**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Secção Email Import atual em inglês com New, o controlo do registo de importação e os cabeçalhos da tabela; os dados da tabela e o endereço de entrada gerado estão cobertos."><figcaption><p>New abre o assistente de configuração de e-mail. Os dados existentes da tabela e o endereço de entrada gerado estão cobertos nesta imagem da documentação.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-pt.png" alt="Cartão Importação de e-mail com Novo, o botão de log e a lista de ligações"><figcaption><p>O cartão <strong>Importação de e-mail</strong>: <strong>Novo</strong> inicia o assistente de ligação. Os nomes das caixas de correio e os endereços são valores de exemplo.</p></figcaption></figure>
 
 Selecione **OAuth Office365 - Tenant** em **Protocol** e escolha **Document Routing** para o destino pretendido. Preencha os campos de tenant fornecidos pelo seu administrador:
 
@@ -39,7 +39,7 @@ Selecione **OAuth Office365 - Tenant** em **Protocol** e escolha **Document Rout
 
 <figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Assistente atual em inglês com OAuth Office365 - Tenant, encaminhamento DocBits, três campos de credenciais em branco, tipo de tenant Commercial, Test connection e Save."><figcaption><p>A variante Tenant tem o seu próprio formulário de credenciais. Este exemplo usa a rota DocBits e o tipo de tenant Commercial; os três campos de credenciais estão em branco. Test connection e Save não foram usados nesta captura para a documentação.</p></figcaption></figure>
 
-Use **Test connection** com as credenciais autorizadas do tenant antes de **Save**. O teste contacta o serviço configurado; Save submete a configuração do tenant. Um teste de ligação bem-sucedido não prova que uma mensagem ou um documento foi importado. Se estiver apenas a inspecionar o formulário, use **Cancel** ou o controlo de fechar.
+Use **Test connection** com as credenciais autorizadas do tenant antes de **Salvar**. O teste contacta o serviço configurado; Save submete a configuração do tenant. Um teste de ligação bem-sucedido não prova que uma mensagem ou um documento foi importado. Se estiver apenas a inspecionar o formulário, use **Cancelar** ou o controlo de fechar.
 
 ## 4. Verificar a origem guardada
 

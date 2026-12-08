@@ -39,14 +39,14 @@ Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正�
 
 ## 报告设置
 
-报告读取管理员在 **Settings → Module → Dashboards & Analytics** 中维护的四项组织设置。它们决定目标值和成本视图；字段为空表示 DocBits 使用默认值。
+报告读取四项组织设置，管理员在**设置 → 文档处理 → 模块 → Dashboards & Analytics**（卡片 **Dashboards**）下维护。这些字段在 **Analytics dashboard** 开启时显示。它们决定目标值和成本视图；字段为空表示 DocBits 使用默认值。
 
 | 设置 | 默认值 | 控制内容 |
 | --- | --- | --- |
-| Touchless target | 70 % | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。 |
+| Touchless target (pure rate) | 70 % | 应在没有处理干预的情况下通过的文档占比。报告将其用作比率图表中的目标标记。 |
 | Minutes per AP intervention | 6 min | AP 员工更正并放行一份文档所需的时间。 |
-| Hourly cost | 40 | 按下方货币计的一小时 AP 工作成本。 |
-| Currency | EUR | 成本视图使用的货币，为三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD`。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值，因此拼写错误不会进入报告。 |
+| Cost per AP hour | 40 | 按下方货币计的一小时 AP 工作成本。 |
+| Currency (ISO code) | EUR | 成本视图使用的货币，为三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD`。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值，因此拼写错误不会进入报告。 |
 
 API 会再次检查存储的值，并对无法使用的值采用默认值。
 

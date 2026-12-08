@@ -10,11 +10,11 @@
 
 1. 前往**设置**。
 2. 选择**文档处理**（侧边栏分组**文档处理**）。
-3. 选择**模块**。
-4. 打开**文档类型**部分。
-5. 找到**条码分配**并打开开关。
+3. 选择**模块**并打开 **Document Integration**。
+4. 打开 **Document Type** 部分。
+5. 找到 **Barcode Assignment** 并打开开关。
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="条码分配开关"><figcaption><p>“设置” → “文档处理” → “模块”中的条码分配开关。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="条码分配开关"><figcaption><p>设置 → 文档处理 → 模块 → Document Integration 中的 Barcode Assignment 开关。</p></figcaption></figure>
 
 ### 启用后可用的功能
 
@@ -33,7 +33,7 @@ DocBits 会在文档处理期间检测条码，并提供解码后的值供您分
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="包含多种条码类型的演示发票"><figcaption><p>DocBits 演示发票示例，包含三种条码类型（QR 码 → 采购订单，Code 128 → 发票编号，EAN-13 → 供应商 GLN），每种条码都编码了一个可映射到字段的值。</p></figcaption></figure>
 
 {% hint style="info" %}
-检测哪些条码类型由**条码/QR 码提取**设置控制。如果对话框显示 *“no barcodes extracted found”*，请确认已启用条码提取，并已选择预期的类型（例如 QR 码、Code 128、EAN-13）。请参阅[条码/QR 码提取](bar-code-qr-code-extraction/README.md)。
+检测哪些条码类型由 **Bar-Code / QR Code Extraction** 设置控制。如果对话框显示 *“no barcodes extracted found”*，请确认已启用条码提取，并已选择预期的类型（例如 QR 码、Code 128、EAN-13）。请参阅[条码/QR 码提取](bar-code-qr-code-extraction/README.md)。
 {% endhint %}
 
 ### 使用条码分配对话框

@@ -96,7 +96,7 @@ Purchase Order 卡片下方紧接着有三张卡片：
 
 ## Vertex 税务验证
 
-**Vertex Tax Verification** 卡片包含 **Design Vertex Tax Verification**。点击后会打开 Layout Builder，用于设计 DocBits 比较供应商税额和 Vertex 计算税额时用户看到的表单。有关集成、容差和结果，请参阅 [Vertex 税额校验](vertex-tax-verification.md)。
+**Vertex Tax Verification** 卡片包含 **Design Vertex Tax Verification**。点击后会打开 Layout Builder，用于设计 DocBits 比较供应商税额和 Vertex 计算税额时用户看到的表单。**Vertex Tax Integration** 开关位于**设置 → Third-party integrations → Vertex Tax**（**设置 → 模块 → Order & Finance** 下的 **Vertex Tax Integration** 卡片只提供指向它的链接）。有关集成设置、触发条件 **Before Export** 或 **Before Approval**、容差设置和验证结果界面，请参阅 [Vertex 税额校验](vertex-tax-verification.md)。
 
 ## 电子发票验证 <a id="e-invoice-validation"></a>
 

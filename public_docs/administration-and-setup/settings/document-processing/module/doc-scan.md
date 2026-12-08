@@ -32,13 +32,13 @@ description: 使用本地扫描仪和 Doc Scan 在 DocBits 中创建文档。
 
 <figure><img src="../../../../.gitbook/assets/doc_scan_browser_test_success.png" alt="连接成功后的本地扫描服务页面"><figcaption></figcaption></figure>
 
-在 DocBits 登录页面输入凭据，进入仪表板。
+在 DocBits 登录页面登录，进入您的仪表板。
 
 <figure><img src="../../../../.gitbook/assets/doc_scan_login_redirect.png" alt="从本地服务打开的 DocBits 登录页面"><figcaption></figcaption></figure>
 
-在设置的模块部分启用 Doc Scan。
+管理员在**设置 → 文档处理 → 模块 → Document Integration → Document Type** 下启用 Doc Scan：开启 **Document scan**。系统会先打开订阅对话框；在您确认之前，开关保持关闭。只有组织管理员可以更改此设置。没有开启该开关时，仪表板上无法使用 **Scan Document** 按钮。
 
-<figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-zh.png" alt="中文文档集成模块：脚本、扫描、条码及自定义主数据等选项；Select 仍为英文。未改动任何开关。"><figcaption><p>中文文档集成模块：脚本、扫描、条码及自定义主数据等选项；Select 仍为英文。未改动任何开关。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-zh.png" alt="文档集成模块中的 Document scan 设置"><figcaption><p>文档集成模块中的 Document scan 设置。</p></figcaption></figure>
 
 ## FRITZ!Box 网络设置
 

@@ -1,5 +1,7 @@
 # Export
 
+Die ERP-spezifische Einrichtung und Abnahme beschreiben [Infor-LN-Integration](../../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md) und [Infor-CSD-Integration](../../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md). Diese Dokumentexporte sind vom [Lieferantenportal-Export](../../supplier-setting/README.md) getrennt.
+
 Exporte senden freigegebene Dokumente und ihre extrahierten Daten an ein Zielsystem: Ihr ERP, ein Archiv wie Infor IDM, einen Dateiserver oder jedes System, das einen Webhook akzeptiert. Hier legen Sie je Dokumenttyp eine oder mehrere Exportkonfigurationen fest. Welche Konfiguration für ein Dokument läuft, hängt von seinem Dokumenttyp und optional von seiner Unterorganisation ab.
 
 ## Wo Sie die Einstellung finden

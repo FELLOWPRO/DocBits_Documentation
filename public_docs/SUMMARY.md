@@ -494,7 +494,9 @@
     * [Generelle Lieferanten Einstellungen](administration-and-setup/settings/supplier-setting/supplier-general-settings.md)
     * [Email Vorlagen editieren](administration-and-setup/settings/supplier-setting/editing-email-templates.md)
     * [Lieferantenformulare konfigurieren](administration-and-setup/settings/supplier-setting/supplier-layout.md)
-    * [Export Konfiguration für Lieferanten Portal M3](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-m3.md)
+    * [Exportkonfiguration für das Lieferantenportal für M3](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-m3.md)
+    * [Lieferantenportal und Infor LN](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md)
+    * [Lieferantenportal und Infor CSD](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md)
     * [Lieferantenberechtigungen](administration-and-setup/settings/supplier-setting/supplier-permissions.md)
   * [Cache-Verwaltung](administration-and-setup/settings/cache-management.md)
   * [Infrastruktur](administration-and-setup/settings/infrastructure.md)
@@ -804,11 +806,12 @@
     * [Beispielexport M3](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Umgang mit Zusatzkosten bei Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [Infor-M3-Export konfigurieren](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)
-  * [LN](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
+  * [Infor-LN-Integration](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
     * [Beispielexport LN](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/README.md)
       * [Standard-Steuerland für den Export LN konfigurieren](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/configuring-the-default-tax-country-for-export-ln.md)
     * [Exportieren von Steuercodes nach LN](infor-integration-and-configuration/exporting-to-infor/ln/export-tax-codes-to-ln.md)
     * [LN-Konfiguration](infor-integration-and-configuration/exporting-to-infor/ln/ln-configuration.md)
+  * [Infor-CSD-Integration](infor-integration-and-configuration/exporting-to-infor/csd/README.md)
 
 ## Erweiterte Funktionen und Werkzeuge <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 

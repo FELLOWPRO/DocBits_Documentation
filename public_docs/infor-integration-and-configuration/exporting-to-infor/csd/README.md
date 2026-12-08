@@ -26,3 +26,5 @@ Verifique também tipo de fatura, contas e dimensões. Siga a [lista de verifica
 ## Portal de fornecedores
 
 A integração de faturas não fornece, por si só, criação ou atualização de vendors a partir do portal. Veja [Portal de fornecedores e Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
+
+[Mapeamentos de exportação para Infor LN e CSD](../export-mapping-for-ln-and-csd.md)

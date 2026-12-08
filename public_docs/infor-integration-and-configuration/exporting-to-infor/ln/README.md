@@ -20,3 +20,5 @@ Um mapeamento de API LN não é um mapeamento BOD. A [lista de verificação](..
 ## Portal de fornecedores
 
 Exportar uma fatura não cria o fornecedor. O modelo M3 chama programas como `CRS620MI`; alterar o URL não o transforma numa interface LN. Veja [Portal de fornecedores e Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+[Mapeamentos de exportação para Infor LN e CSD](../export-mapping-for-ln-and-csd.md)

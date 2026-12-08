@@ -20,7 +20,7 @@ Once the module is active, go to **Settings → DOCUMENT PROCESSING → Lookup M
 
 <figure><img src="../../.gitbook/assets/custom-master-data-lookup-en-20261012.png" alt="Lookup Master Data page with the master data group list on the left"><figcaption><p>Lookup Master Data — the settings icon next to ERP API Data opens the Custom Master Data dialog</p></figcaption></figure>
 
-The dialog lists your custom master data tables with their **Name**, **Method**, and **Body Type**, and offers two ways to add a new one:
+The dialog lists your custom master data tables with their **Name**, **Mode**, **Method** and **Body Type**, and offers two ways to add a new one:
 
 - **Create Template** — define a reusable preset that you can pick when creating endpoints.
 - **Create Endpoint** — connect a master data table that DocBits fills from your API.
@@ -88,4 +88,4 @@ Map the response values to the columns you would like to create: enter a name fo
 
 Lastly, click **Done** for your new master data table to be created and populated.
 
-For help finding and using master data after setup, see [Master Data Lookup](../../administration-and-setup/settings/document-processing/master-data-lookup.md).
+For help finding and using master data after setup, see [Lookup Master Data](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

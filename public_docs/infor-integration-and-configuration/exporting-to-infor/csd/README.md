@@ -26,3 +26,5 @@ Sprawdź też typ faktury, konta i wymiary. Użyj [listy kontrolnej](../integrat
 ## Portal dostawców
 
 Integracja faktur nie zapewnia sama w sobie tworzenia ani aktualizacji vendorów z portalu. Zobacz [Portal dostawców i Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
+
+[Mapowania eksportu dla Infor LN i CSD](../export-mapping-for-ln-and-csd.md)

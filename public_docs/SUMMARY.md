@@ -785,6 +785,7 @@
   * [Moduł eksportu](infor-integration-and-configuration/exporting-in-docbits/export-module.md)
   * [Alternatywny eksport](infor-integration-and-configuration/exporting-in-docbits/alternate-export.md)
 * [Eksport do Infor](infor-integration-and-configuration/exporting-to-infor/README.md)
+  * [Mapowania eksportu dla Infor LN i CSD](infor-integration-and-configuration/exporting-to-infor/export-mapping-for-ln-and-csd.md)
   * [Lista kontrolna integracji LN i CSD](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md)
   * [Integracja z Infor CSD](infor-integration-and-configuration/exporting-to-infor/csd/README.md)
   * [Tworzenie pliku mapowania BOD](infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)

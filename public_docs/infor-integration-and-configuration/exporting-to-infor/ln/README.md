@@ -20,3 +20,5 @@ Mapowanie API LN nie jest mapowaniem BOD. [Lista kontrolna](../integration-check
 ## Portal dostawców
 
 Eksport faktury nie tworzy dostawcy. Szablon M3 wywołuje programy takie jak `CRS620MI`; zmiana URL nie tworzy interfejsu LN. Zobacz [Portal dostawców i Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md).
+
+[Mapowania eksportu dla Infor LN i CSD](../export-mapping-for-ln-and-csd.md)

@@ -68,11 +68,21 @@ Wenn die Gruppierung verfügbar ist, wählen Sie oberhalb der Tabelle ein Gruppi
 
 Verarbeitungsstatus zeigen Schritte wie OCR, Klassifizierung oder Export an. **Bereit zur Validierung** bedeutet, dass Sie das Dokument prüfen können. Freigabestatus zeigen einen ausstehenden Genehmigungsschritt an. **Exportiert** kennzeichnet den abgeschlossenen Dokumentexport. Klicken Sie bei **Fehler** auf den Fehlerstatus, um verfügbare Fehlerdetails zu öffnen.
 
-Wenn Verarbeitungszeiten vorliegen, bewegen Sie den Mauszeiger über den Status, um Phasen und Dauer zu sehen. Bei möglichen Duplikaten erscheint ein Duplikatsymbol; öffnen Sie es, um die zugehörigen Dokumente zu vergleichen.
+Wenn Verarbeitungszeiten vorliegen, bewegen Sie den Mauszeiger über den Status, um Phasen und Dauer zu sehen. Bei möglichen Duplikaten erscheint ein oranges Duplikatsymbol (Tooltip **Duplikate anzeigen**); öffnen Sie es, um die zugehörigen Dokumente zu vergleichen.
 
-Öffnen Sie eine Dokumentzeile, um in der Validierungsansicht zu arbeiten. Im Aktionsmenü der Zeile finden Sie die für das Dokument erlaubten Vorgänge, etwa Zuweisen, Herunterladen, Verlauf oder Neustart der Verarbeitung. Verfügbare Downloadvarianten hängen vom Dokument ab und können Anmerkungen oder elektronische Rechnungsformate enthalten.
+Öffnen Sie eine Dokumentzeile, um in der Validierungsansicht zu arbeiten. Im Aktionsmenü der Zeile finden Sie die für das Dokument erlaubten Vorgänge, etwa Zuweisen, Herunterladen, Verlauf oder Neustart der Verarbeitung. Verfügbare Downloadvarianten hängen vom Dokument ab und können Anmerkungen oder elektronische Rechnungsformate enthalten. Jeder Eintrag des Menüs mit seinen Bedingungen und Wirkungen wird unter [Zeilenaktionen](row-actions.md) erklärt.
 
 Wählen Sie mehrere Dokumente über ihre Kontrollkästchen aus und öffnen Sie das Menü im Tabellenkopf für erlaubte Sammelaktionen, etwa Zuweisen, Zusammenführen, Neustart, Exportneustart oder Löschen. Prüfen Sie Auswahl und Bestätigung sorgfältig. Diese Aktionen können Dokumente verändern; das Speichern einer Ansicht ändert nur die Darstellung der Arbeitsliste.
+
+## Dokumenten-Logs
+
+Öffnen Sie das Menü **Aktionen** der Zeile und wählen Sie **Dokumenten-Logs**, um zu sehen, was mit einem Dokument passiert ist. Alle übrigen Zeilenaktionen werden unter [Zeilenaktionen](row-actions.md) beschrieben.
+
+Das Popup listet die aufgezeichneten Einträge in vier Spalten: **Modified By/On**, **Description**, **Previous Status** und **Current Status**. Wurde für das Dokument nichts aufgezeichnet, zeigt es **No Record Found!**.
+
+Verbreitern oder verschmälern Sie eine Spalte, indem Sie die Trennlinie zwischen zwei Spaltenköpfen ziehen. Ist das Popup schmaler als die Tabelle, scrollen Sie seitlich bis zur letzten Spalte; der Kopf bleibt beim Scrollen durch die Zeilen sichtbar. Eine Beschreibung, die in ihrer Zelle abgeschnitten ist, zeigt den vollständigen Text, wenn Sie den Mauszeiger darauf bewegen.
+
+Schließen Sie das Popup mit dem X in der Titelleiste.
 
 ## Ein persönliches Dashboard speichern
 

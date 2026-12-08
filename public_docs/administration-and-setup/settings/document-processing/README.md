@@ -24,7 +24,7 @@ Die meisten Bereiche ändern das Verhalten für **jedes neue Dokument** der Orga
 
 | Was Sie prüfen möchten | Anleitung |
 | --- | --- |
-| Text fehlt oder wird falsch gelesen | [OCR-Einstellungen](ocr-settings.md) |
+| Text fehlt oder wird falsch gelesen | [Allgemeine OCR-Einstellungen](ocr-settings.md#allgemeine-ocr-einstellungen) |
 | Ein Wert soll mit Referenzdaten verglichen werden | [Stammdaten-Lookup](master-data-lookup.md) oder [Wertelisten](list-of-values.md) |
 | Eine Fälligkeit ist unerwartet | [Fälligkeitsberechnung](due-date-calculation.md) |
 | Ein Dokument soll DocBits verlassen | [Export](export/README.md) |

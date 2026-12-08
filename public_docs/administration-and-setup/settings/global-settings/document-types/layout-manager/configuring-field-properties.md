@@ -6,11 +6,11 @@ Der Bereich **Eigenschaften** auf der rechten Seite des Builders ist immer geöf
 
 ## Das Feld auswählen, das Sie ändern möchten
 
-1. Gehen Sie zu **Einstellungen → Dokumenttypen** und wählen Sie auf der Karte eines Dokumenttyps **Layouts**.
-2. Wählen Sie **Edit** beim Layout, das Sie ändern möchten. Der Layout Builder öffnet sich auf dem Tab **Felder**.
+1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen** und wählen Sie auf der Karte eines Dokumenttyps **Layouts**.
+2. Wählen Sie **Bearbeiten**, um ein eigenes Layout zu ändern. Mit **Anzeigen** öffnen Sie ein Systemlayout schreibgeschützt. Der Layout Builder öffnet sich auf dem Tab **Felder**.
 3. Wählen Sie das Feld auf der Arbeitsfläche oder eine Zeile im Tab **Struktur** oder **Felder**. Das Feld wird auf der Arbeitsfläche hervorgehoben, und der Bereich **Eigenschaften** zeigt es: die Bezeichnung und direkt unter der Überschrift den technischen Feldnamen mit einem Kopiersymbol.
 
-<figure><img src="../../../../../.gitbook/assets/s150-image-146-de.png" alt="Feldeigenschaften im deutschen Layout-Builder."><figcaption><p>Der Bereich Eigenschaften zeigt das ausgewählte Feld mit seinem technischen Namen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-layout-field-properties-20261208-de.png" alt="Das Feld Rechnungsnummer ist ausgewählt. Rechts zeigt Eigenschaften den technischen Feldnamen und die Bereiche Darstellung, Verhalten, Werte und Listen sowie Automatisierung."><figcaption><p>Wählen Sie das Feld in der Arbeitsfläche. Der technische Name steht im Bereich Eigenschaften direkt unter der Feldüberschrift.</p></figcaption></figure>
 
 Lesen Sie den technischen Feldnamen, bevor Sie eine Option ändern. Zwei Felder können dieselbe Bezeichnung tragen, zum Beispiel zwei Felder namens **Lieferdatum**, und nur der technische Name unterscheidet sie.
 
@@ -21,7 +21,7 @@ Der Bereich gliedert seine Optionen in einklappbare Abschnitte. Es werden nur di
 | Abschnitt | Optionen | Was er ändert |
 | --- | --- | --- |
 | **Darstellung** | **Label**, **Field Name**, **Display Label On Left**, **Element Width in Percentage**, **Is Textarea** | Den für das Feld angezeigten Text, den Namen, unter dem die App es speichert, die Position der Bezeichnung, die Breite innerhalb der Zeile und ob die Eingabe mehrere Zeilen umfasst. |
-| **Verhalten** | **Readonly**, **Hidden**, **Tab index** | Ob das Feld bearbeitet werden kann, ob es in diesem Layout ausgeblendet ist und seine Position, wenn jemand mit der Tab-Taste durch das Formular wechselt. |
+| **Verhalten** | **Schreibgeschützt**, **Versteckt**, **Tab-Index** | Ob das Feld bearbeitet werden kann, ob es in diesem Layout ausgeblendet ist und seine Position, wenn jemand mit der Tab-Taste durch das Formular wechselt. |
 | **Werte & Listen** | **Select AI modeltype**, **Select list of values**, **Field length**, **Banned keywords** | Welches KI-Modell und welche Werteliste das Feld verwenden darf, die maximale Zeichenzahl und die Wörter, die das Feld nicht akzeptieren darf. |
 | **Automatisierung** | **Run workflow on change**, **Run script on Change** | Startet einen Workflow oder ein Skript, sobald sich der Wert des Feldes ändert. Konfigurieren Sie den Workflow oder das Skript zuerst. |
 

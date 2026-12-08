@@ -124,24 +124,24 @@ Kann ein Anhang nicht importiert werden und ist für die Eingangsadresse die Opt
 
 ### Neue IMAP-Verbindung hinzufügen
 
-1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protocol** den Eintrag **IMAP**.
-2. Geben Sie in **Email Server Setup** den Servernamen, den Port, die Verschlüsselung (**SSL** oder **TLS**), den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; Port 993 ist der übliche Port für IMAP über SSL, muss aber zu Ihrem Anbieter passen.
+1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protokoll** den Eintrag **IMAP**.
+2. Geben Sie in **E-Mail-Server-Einrichtung** den Servernamen, den Port, die Verschlüsselung (**SSL** oder **TLS**), den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; Port 993 ist der übliche Port für IMAP über SSL, muss aber zu Ihrem Anbieter passen.
 
 <figure><img src="../../../../.gitbook/assets/settings-email-import-wizard-20261208-de.png" alt="Erster Schritt der deutschen E-Mail-Server-Einrichtung mit Auswahl des Protokolls, Servername, Port, Verschlüsselung, Benutzername, E-Mail, Passwort und Weiter"><figcaption><p>Wählen Sie das Protokoll und füllen Sie die Server- und Anmeldefelder aus, bevor Sie auf Weiter klicken.</p></figcaption></figure>
 
-Das Kopiersymbol neben **Password** kopiert das eingegebene Passwort in die Zwischenablage. Mit **Cancel** oder dem Schließen-Symbol verlassen Sie diesen Assistenten für eine neue Verbindung, ohne sie zu speichern.
+Das Kopiersymbol neben **Passwort** kopiert das eingegebene Passwort in die Zwischenablage. Mit **Abbrechen** oder dem Schließen-Symbol verlassen Sie diesen Assistenten für eine neue Verbindung, ohne sie zu speichern.
 
-3. Klicken Sie auf **Next**, um **Options** zu öffnen. Wählen Sie, ob **Merge attached documents** oder **Block duplicate filename import** gelten soll. **Email Notification** aktiviert eine Bestätigungs-E-Mail nach dem Import; aktivieren Sie die Option nur, wenn dieses Verhalten gewünscht ist.
+3. Klicken Sie auf **Weiter**, um **Optionen** zu öffnen. Wählen Sie, ob **Angehängte Dokumente zusammenführen** oder **Importieren doppelter Dateinamen blockieren** gelten soll. **E-Mail-Benachrichtigung** aktiviert eine Bestätigungs-E-Mail nach dem Import; aktivieren Sie die Option nur, wenn dieses Verhalten gewünscht ist.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="IMAP-Schritt Options mit Zusammenführen von Anhängen, Filterung doppelter Dateinamen, E-Mail-Benachrichtigung, Back und Next"><figcaption><p>Options trennt das Importverhalten von der E-Mail-Benachrichtigung. In diesem ungespeicherten Beispiel sind beide Kontrollkästchen und der Benachrichtigungsschalter ausgeschaltet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-imap-options-20261208-de.png" alt="IMAP-Schritt Optionen mit den Kontrollkästchen zum Zusammenführen angehängter Dokumente und zum Blockieren doppelter Dateinamen sowie dem Schalter E-Mail-Benachrichtigung"><figcaption><p>Wählen Sie unter Optionen, wie DocBits Anhänge verarbeitet und ob nach dem Import eine Bestätigung per E-Mail gesendet werden soll.</p></figcaption></figure>
 
-4. Klicken Sie auf **Next**, um **Config** zu öffnen. Wählen Sie die erforderlichen **Sub-Organizations**, prüfen Sie den vorhandenen **API Key**, legen Sie den Empfänger für Importfehler fest und kontrollieren Sie **Document Routing**. Klappen Sie **Advanced Settings** nur auf, wenn der Prozess zusätzliche Optionen benötigt.
+4. Klicken Sie auf **Weiter**, um **Konfiguration** zu öffnen. Wählen Sie die erforderlichen **Unter-Organisationen**, prüfen Sie den vorhandenen **API-Schlüssel**, legen Sie den Empfänger für Importfehler fest und kontrollieren Sie **Dokumentenweiterleitung**. Klappen Sie **Erweiterte Einstellungen** nur auf, wenn der Prozess zusätzliche Optionen benötigt.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="IMAP-Schritt Config mit Organisation, unkenntlich gemachtem API Key, Fehlerbenachrichtigungen, Document Routing, Advanced Settings und Save"><figcaption><p>Config bündelt die Organisationszuordnung, den vorhandenen Schlüssel, Fehlerbenachrichtigungen und das Routing. Der Schlüssel ist unkenntlich gemacht, und Save wurde nicht verwendet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-imap-configuration-20261208-de.png" alt="IMAP-Schritt Konfiguration mit Unter-Organisationen, verdecktem API-Schlüssel, Fehlermeldungen, Dokumentenweiterleitung und Erweiterten Einstellungen"><figcaption><p>Unter Konfiguration wählen Sie den Geltungsbereich, den Empfänger für Fehler und das Importziel. Der API-Schlüssel ist verdeckt.</p></figcaption></figure>
 
-In **Config** zeigt oder verbirgt das Augensymbol den vorhandenen **API Key**, und **Copy** kopiert ihn in die Zwischenablage. Keines der beiden Bedienelemente erzeugt einen neuen Schlüssel.
+In **Konfiguration** zeigt oder verbirgt das Augensymbol den vorhandenen **API-Schlüssel**, und **Kopieren** kopiert ihn in die Zwischenablage. Keines der beiden Bedienelemente erzeugt einen neuen Schlüssel.
 
-5. Klicken Sie auf **Save**, wenn die Konfiguration fertig ist. Verwenden Sie anschließend **Activate** im Menü **Aktionen** der gespeicherten Verbindung, um die automatische Verarbeitung zu starten.
+5. Klicken Sie auf **Speichern**, wenn die Konfiguration fertig ist. Verwenden Sie anschließend **Activate** im Menü **Aktionen** der gespeicherten Verbindung, um die automatische Verarbeitung zu starten.
 
 Bei einer gespeicherten IMAP-Verbindung bietet **Edit** Optionen für Ordner und die Behandlung nach dem Import. Wählen Sie den Quellordner und den Zielordner für verschobene E-Mails erst, nachdem die Verbindung erstellt wurde und die verfügbaren Ordner geladen werden können.
 
@@ -151,12 +151,12 @@ Das Menü **Aktionen** der gespeicherten Verbindung bietet **Test Connection**, 
 
 ### Neue OAuth Office365-Verbindung hinzufügen
 
-1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protocol** den Eintrag **OAuth Office365**. Für eine vom Administrator verwaltete Tenant-Anwendung wählen Sie **OAuth Office365 - Tenant** und beachten [O365 Tenant](o365-tenant.md).
-2. Prüfen Sie **Document Routing** vor der Authentifizierung.
+1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protokoll** den Eintrag **OAuth Office365**. Für eine vom Administrator verwaltete Tenant-Anwendung wählen Sie **OAuth Office365 - Tenant** und beachten [O365 Tenant](o365-tenant.md).
+2. Prüfen Sie **Dokumentenweiterleitung** vor der Authentifizierung.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365-Einrichtung mit Document Routing und der Schaltfläche Authenticate vor der Microsoft-Authentifizierung"><figcaption><p>Wählen Sie die Route vor Authenticate. Diese Ansicht zeigt den Zustand vor der Anmeldung; es wurde keine Microsoft-Authentifizierung gestartet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-o365-delegated-wizard-20261208-de.png" alt="Assistent für OAuth Office365 mit Dokumentenweiterleitung und der Schaltfläche Authentifizieren"><figcaption><p>Wählen Sie das Ziel bei Dokumentenweiterleitung, bevor Sie die Microsoft-Anmeldung über Authentifizieren starten.</p></figcaption></figure>
 
-3. Klicken Sie auf **Authenticate**, wenn die Postfachverbindung freigegeben ist. Schließen Sie die Microsoft-Anmeldung per Gerätecode mit dem von DocBits angezeigten Code ab, kehren Sie zurück und wählen Sie **Finish Authentication**.
+3. Klicken Sie auf **Authentifizieren**, wenn die Postfachverbindung freigegeben ist. Schließen Sie die Microsoft-Anmeldung per Gerätecode mit dem von DocBits angezeigten Code ab, kehren Sie zurück und wählen Sie **Finish Authentication**.
 4. Prüfen Sie nach der Authentifizierung die für die Verbindung angebotenen Optionen zu Organisation, Ordner, freigegebenem Postfach, Zielordner und Fehlerbenachrichtigung. Verwenden Sie **Next**, um zu **Config** zu wechseln, sobald es verfügbar ist, und speichern Sie dann die gewünschten Einstellungen.
 5. Aktivieren Sie die gespeicherte Verbindung, wenn automatische Importe laufen sollen. **Import** startet, sofern für eine gespeicherte Verbindung angeboten, einen tatsächlichen Import; verwenden Sie diese Aktion bewusst.
 

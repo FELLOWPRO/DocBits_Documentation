@@ -5,12 +5,12 @@ Der Layout Builder zeigt Ihr Layout auf einer Arbeitsfläche und kann daneben da
 Die Beispiele verwenden den Dokumenttyp **Rechnung** und eines seiner **Feldvalidierungs**-Layouts. Den Weg zum Builder beschreibt [Im Layout Builder navigieren](navigating-the-layout-manager.md); kurz:
 
 1. Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Dokumenttypen**.
-2. Suchen Sie **Rechnung** und wählen Sie auf der Karte **Layouts**. Das öffnet **Layouts & Selection Rules**.
-3. Wählen Sie **Edit** beim Layout, das Sie prüfen möchten. Um ein **System**-Layout anzusehen, klonen Sie es zuerst – Systemlayouts öffnen sich schreibgeschützt.
+2. Suchen Sie **Rechnung** und wählen Sie auf der Karte **Layouts**. Das öffnet **Layout- und Auswahlregeln**.
+3. Wählen Sie **Anzeigen**, um ein Systemlayout schreibgeschützt zu öffnen. Zum Ändern klonen Sie es zuerst. Bei einem bearbeitbaren Layout wählen Sie **Bearbeiten**.
 
 Der Builder hat drei Bereiche: das Panel links mit den Tabs **Struktur**, **Felder** und **Elemente**, die Arbeitsfläche in der Mitte und das Panel **Eigenschaften** rechts. Die Kopfzeile zeigt den Layoutnamen zusammen mit den Auswahlfeldern **Dokumenttyp** und **Layouttyp**.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_script_example_2-de.png" alt="Vorlagenvorschau im deutschen Layout-Builder."><figcaption><p>Der Layout Builder: Struktur und Felder links, die Layout-Arbeitsfläche in der Mitte, Eigenschaften rechts.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-layout-builder-overview-20261208-de.png" alt="Rechnungslayout im deutschen Layout Builder mit Struktur, Felder und Elemente links, Hauptlayout und Tabelle in der Mitte sowie Eigenschaften rechts"><figcaption><p>Die Schaltfläche Dokument liegt über der Arbeitsfläche neben Hauptlayout und Tabelle.</p></figcaption></figure>
 
 ## Die Arbeitsfläche: Hauptlayout und Tabelle
 
@@ -31,6 +31,8 @@ Wählen Sie in der Tab-Leiste der Arbeitsfläche **Dokument**. Das Beispieldokum
 - **Schließen** (das × in der Panel-Kopfzeile) blendet das Panel aus und zeigt wieder die Spalte Eigenschaften.
 
 Das Beispieldokument bleibt beim Bearbeiten verfügbar: Ordnen Sie das Layout auf der Arbeitsfläche an und prüfen Sie das Ergebnis im Panel an der echten Seite.
+
+<figure><img src="../../../../../.gitbook/assets/settings-layout-document-panel-20261208-de.png" alt="Geöffneter Dokumentbereich rechts über den Feldeigenschaften mit Steuerelementen zum Zoomen und Schließen"><figcaption><p>Der Dokumentbereich öffnet sich rechts über den Eigenschaften. Die sichtbaren Seiten hängen vom hinterlegten Beispieldokument ab.</p></figcaption></figure>
 
 ### Das Beispieldokument ersetzen
 

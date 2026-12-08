@@ -84,6 +84,8 @@ Einige Funktionen unter Erscheinungsbild (Organisations-Themes) sind nur im Nova
 
 ## Zwei-Faktor-Authentifizierung
 
+<figure><img src="../../../../.gitbook/assets/settings-company-mfa-20261208-de.png" alt="Abschnitt Zwei-Faktor-Authentifizierung mit dem Schalter Zwei-Faktor-Authentifizierung für alle Mitglieder erzwingen und dem Hinweis zur Ausnahme für Single Sign-on"><figcaption><p>Hier legen Organisationsadministratoren fest, ob Mitglieder bei der Anmeldung mit Passwort einen zweiten Faktor benötigen.</p></figcaption></figure>
+
 Im Abschnitt **Zwei-Faktor-Authentifizierung** kann ein Organisationsadministrator verlangen, dass jedes Mitglied eine Passwort-Anmeldung mit einem zweiten Faktor bestätigt. Anmeldungen per Single Sign-on (SSO) sind ausgenommen, weil der Identitätsanbieter MFA bereits erzwingt. Das Panel **MFA-Nutzung** zeigt, wie viele Mitglieder bereits einen zweiten Faktor verwenden. Wenn Sie die Anforderung einschalten, werden Passwort-Anmeldungen für Mitglieder ohne zweiten Faktor blockiert, bis sie ihn eingerichtet haben; bei der nächsten Anmeldung werden sie durch die Einrichtung geführt. Lesen Sie zuerst [Zwei-Faktor-Authentifizierung (Admin)](two-factor-authentication.md).
 
 ## Assistenten

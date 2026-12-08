@@ -1,6 +1,6 @@
 # Cálculo da data de vencimento
 
-<figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-pt.png" alt="Definições do cálculo da data de vencimento"><figcaption><p>Definições do cálculo da data de vencimento</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207-pt.png" alt="Página Cálculo da data de vencimento com o cartão Cálculo da data de vencimento da fatura, a convenção de fim de semana, o campo do código de atribuição AP e os dois cartões de sobrescrita"><figcaption><p>A página Cálculo da data de vencimento</p></figcaption></figure>
 
 A página **Cálculo da data de vencimento** (**Configurações → Processamento de Documentos → Cálculo da data de vencimento**) controla como o DocBits determina a data de vencimento de uma fatura, a data de vencimento do respetivo desconto por pagamento antecipado (*Skonto*, uma redução de preço por pagar mais cedo) e o código de atribuição de AP.
 
@@ -13,39 +13,41 @@ A página **Cálculo da data de vencimento** (**Configurações → Processament
 * Se um destes campos já contiver um valor, um (re)cálculo substitui-o.
 * A definição de fim de semana abaixo é aplicada em último lugar, tanto à data de vencimento da fatura como à do desconto.
 
-A página é composta pelo cartão **Invoice Due Date Calculation**, pelos dois cartões de associação **Substituições das condições de desconto** e **Substituições de condições de pagamento**, e por uma referência dos formatos suportados. Clique no cabeçalho de uma coluna de uma tabela para a ordenar. Cada cartão pode ser recolhido com a sua seta.
+A página é composta pelo cartão **Cálculo da data de vencimento da fatura**, pelos dois cartões de associação **O prazo de desconto é sobrescrito.** e **O prazo de pagamento é sobrescrito.**, e por uma referência dos formatos suportados. Clique no cabeçalho de uma coluna de uma tabela para a ordenar. Cada cartão pode ser recolhido com a sua seta.
 
 {% hint style="info" %}
-Nem tudo nesta página é guardado com o botão **Guardar**. **Guardar** armazena a convenção de fim de semana e o campo do código de atribuição de AP. **Mostrar campos calculados** e as tabelas de associação são guardados de imediato quando os utiliza.
+Nem tudo nesta página é guardado com o botão **Salvar**. **Salvar** armazena a convenção de fim de semana e o campo do código de atribuição de AP. **Exibir campos calculados** e as tabelas de associação são guardados de imediato quando os utiliza.
 {% endhint %}
 
 ## Cálculo da data de vencimento da fatura
 
-### Mostrar campos calculados
+### Exibir campos calculados
 
-Ative **Mostrar campos calculados** para que os campos da fatura calculados — data de vencimento, data de vencimento do desconto, condições de pagamento e código de atribuição de AP — apareçam nas Definições de campos e como variáveis na Pesquisa rápida e nos modelos de e-mail. Os tipos de documento personalizados nunca são afetados.
+Ative **Exibir campos calculados** para que os campos da fatura calculados — data de vencimento, data de vencimento do desconto, condições de pagamento e código de atribuição de AP — apareçam nas Definições de campos e como variáveis na Pesquisa rápida e nos modelos de e-mail. Os tipos de documento personalizados nunca são afetados.
 
 * **Predefinição:** desligado.
-* **Efeito:** o interruptor é guardado de imediato, sem **Guardar**. Controla apenas a visibilidade. O DocBits calcula os campos de qualquer forma, pelo que desligá-lo não interrompe o cálculo.
+* **Efeito:** o interruptor é guardado de imediato, sem **Salvar**. Controla apenas a visibilidade. O DocBits calcula os campos de qualquer forma, pelo que desligá-lo não interrompe o cálculo.
 * **Quando ativar:** quando quer mostrar estes campos no documento, pesquisá-los ou usá-los em modelos de e-mail.
 
 ### Tratamento de fins de semana
 
-Escolha o **Tratamento de fins de semana** para controlar como uma data de vencimento que calha a um sábado ou domingo é ajustada. Isto aplica-se **tanto** à data de vencimento da fatura como à do desconto. A predefinição é **Nenhuma**. Use **Guardar** para armazenar a escolha.
+Escolha a **Convenção de fim de semana** (em **Manuseio de fim de semana**) para controlar como uma data de vencimento que calha a um sábado ou domingo é ajustada. Isto aplica-se **tanto** à data de vencimento da fatura como à do desconto. A predefinição é **Nenhuma**. Use **Salvar** para armazenar a escolha.
 
 | Convenção | Efeito |
 |-----------|--------|
 | **Nenhuma** (predefinição) | Manter a data de calendário (sem ajuste). |
-| **Seguinte** | Mover sábado/domingo para a segunda-feira seguinte. |
+| **Em seguida** | Mover sábado/domingo para a segunda-feira seguinte. |
 | **Anterior** | Mover sábado/domingo para a sexta-feira anterior. |
-| **Mais próxima** | Sábado → sexta-feira, domingo → segunda-feira. |
-| **Seguinte modificada** | Segunda-feira seguinte, exceto se passar para o mês seguinte; nesse caso, a sexta-feira anterior. |
+| **Mais próximo** | Sábado → sexta-feira, domingo → segunda-feira. |
+| **Modificado** | Segunda-feira seguinte, exceto se passar para o mês seguinte; nesse caso, a sexta-feira anterior. |
 
-Escolha a convenção que corresponde ao seu ciclo de pagamentos ou aos seus contratos. Antecipar uma data (**Anterior**) significa pagar antes da data contratual, ao passo que adiá-la (**Seguinte**) pode significar pagar depois dela e perder o prazo de um desconto.
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207-pt.png" alt="Lista da convenção de fim de semana com as cinco opções"><figcaption><p>As opções da convenção de fim de semana</p></figcaption></figure>
 
-### Código de atribuição de AP
+Escolha a convenção que corresponde ao seu ciclo de pagamentos ou aos seus contratos. Antecipar uma data (**Anterior**) significa pagar antes da data contratual, ao passo que adiá-la (**Em seguida**) pode significar pagar depois dela e perder o prazo de um desconto.
 
-Selecione o **campo do código de atribuição de AP** (Custom Field 1 a 10, predefinição **Custom Field 2**). O DocBits copia o valor deste campo personalizado do registo mestre do fornecedor identificado, sem alterações, para o código de atribuição de AP da fatura. O código pode depois ser usado para encaminhar as faturas automaticamente, por exemplo para diferentes aprovadores ou grupos de contas a pagar. Use **Guardar** para armazenar a escolha.
+### Código de atribuição AP
+
+Selecione o **Campo de código de atribuição AP** (Custom Field 1 a 10, predefinição **Custom Field 2**). O DocBits copia o valor deste campo personalizado do registo mestre do fornecedor identificado, sem alterações, para o código de atribuição de AP da fatura. O código pode depois ser usado para encaminhar as faturas automaticamente, por exemplo para diferentes aprovadores ou grupos de contas a pagar. Use **Salvar** para armazenar a escolha.
 
 Se alterar o campo, certifique-se de que os dados mestres do fornecedor contêm o valor de encaminhamento nesse campo; caso contrário, o código fica vazio ou assume um valor errado.
 
@@ -53,36 +55,44 @@ Se alterar o campo, certifique-se de que os dados mestres do fornecedor contêm 
 
 Use as **Substituições das condições de desconto** para definir o seu próprio significado para um código de desconto. Introduza o código de desconto completo tal como aparece na fatura (por exemplo `143`). A associação define a percentagem e o número de dias exatamente para este código. Deixe **Percentagem** ou **Dias** vazio para manter a leitura padrão dessa parte (veja Formatos suportados).
 
-Clique em **Adicionar associação** para acrescentar uma linha com estes campos:
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207-pt.png" alt="Cartão de sobrescrita de prazos de desconto com uma tabela de prefixos, percentagens e dias"><figcaption><p>O cartão de sobrescrita de prazos de desconto</p></figcaption></figure>
+
+Clique em **Adicionar mapeamento** para acrescentar uma linha com estes campos:
 
 | Campo | Regra |
 |-------|-------|
 | **Prefixo** | Obrigatório, até 10 carateres. |
 | **Percentagem** | 0 a 100. |
-| **Dias** | 0 a 365. |
+| **DIAS** | 0 a 365. |
 
-A tabela mostra as colunas **Prefixo**, **Percentagem**, **Dias** e **Ações**. Uma percentagem ou um número de dias igual ou inferior a 0 significa que não há desconto.
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207-pt.png" alt="Caixa de diálogo Adicionar sobrescrita de desconto com os campos Prefixo, Percentagem e DIAS"><figcaption><p>A caixa de diálogo Adicionar sobrescrita de desconto</p></figcaption></figure>
+
+A tabela mostra as colunas **Prefixo**, **Percentagem**, **DIAS** e **Ações**. Uma percentagem ou um número de dias igual ou inferior a 0 significa que não há desconto.
 
 * **Adicionar:** adicionar uma associação tem efeito imediato.
-* **Alterar:** não existe ação de edição. Clique em **Adicionar associação** e introduza novamente o mesmo prefixo: a linha existente é substituída.
-* **Remover:** abra o menu da linha (⋮), escolha **Delete** e confirme.
+* **Alterar:** não existe ação de edição. Clique em **Adicionar mapeamento** e introduza novamente o mesmo prefixo: a linha existente é substituída.
+* **Remover:** abra o menu da linha (⋮), escolha **Excluir** e confirme.
+
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207-pt.png" alt="Menu da linha de um mapeamento de desconto que contém apenas a entrada Excluir"><figcaption><p>O menu da linha contém apenas Excluir</p></figcaption></figure>
 
 As associações aplicam-se apenas à sua organização.
 
 ## Substituições de condições de pagamento
 
-<figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-pt.png" alt="Substituições de condições de pagamento"><figcaption><p>Substituições de condições de pagamento</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207-pt.png" alt="Cartão de sobrescrita de prazos de pagamento com uma tabela de códigos, tipos de termo, dias e descrições"><figcaption><p>O cartão de sobrescrita de prazos de pagamento</p></figcaption></figure>
 
-Use as **Substituições de condições de pagamento** para definir o seu próprio significado para um código de condição de pagamento, por exemplo um código específico de um fornecedor ou do seu ERP. O DocBits verifica estas associações primeiro, antes da leitura padrão de um código. Clique em **Adicionar associação** para acrescentar uma linha com estes campos:
+Use as **Substituições de condições de pagamento** para definir o seu próprio significado para um código de condição de pagamento, por exemplo um código específico de um fornecedor ou do seu ERP. O DocBits verifica estas associações primeiro, antes da leitura padrão de um código. Clique em **Adicionar mapeamento** para acrescentar uma linha com estes campos:
 
 | Campo | Regra |
 |-------|-------|
-| **ERP Code** (coluna **Code**) | Obrigatório, até 20 carateres, guardado em maiúsculas. |
-| **Term Type** | Veja a tabela abaixo. Predefinição: Net (Standard). |
-| **Days** | 0 a 365 (para Day of Month: 1 a 31). |
-| **Description** | Até 100 carateres. |
+| **Código ERP** (coluna **Código**) | Obrigatório, até 20 carateres, guardado em maiúsculas. |
+| **Tipo de termo** | Veja a tabela abaixo. Predefinição: Net (Standard). |
+| **DIAS** | 0 a 365 (para Day of Month: 1 a 31). |
+| **Descrição** | Até 100 carateres. |
 
-| Term Type | Significado |
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207-pt.png" alt="Caixa de diálogo Adicionar mapeamento de prazos de pagamento com a lista Tipo de termo aberta"><figcaption><p>A caixa de diálogo Adicionar mapeamento de prazos de pagamento com a lista Tipo de termo</p></figcaption></figure>
+
+| Tipo de termo | Significado |
 |-----------|-------------|
 | **Net (Standard)** | Vence o número indicado de dias após a data da fatura. |
 | **Receipt (Immediate)** | Vence na data da fatura. |
@@ -90,8 +100,8 @@ Use as **Substituições de condições de pagamento** para definir o seu própr
 | **EOM (End of Month)** | Vence no fim do mês mais o número indicado de dias. |
 
 * **Adicionar:** adicionar uma associação tem efeito imediato.
-* **Alterar:** não existe ação de edição. Clique em **Adicionar associação** e introduza novamente o mesmo código: a linha existente é substituída.
-* **Remover:** abra o menu da linha (⋮), escolha **Delete** e confirme.
+* **Alterar:** não existe ação de edição. Clique em **Adicionar mapeamento** e introduza novamente o mesmo código: a linha existente é substituída.
+* **Remover:** abra o menu da linha (⋮), escolha **Excluir** e confirme.
 
 ## Formatos suportados
 

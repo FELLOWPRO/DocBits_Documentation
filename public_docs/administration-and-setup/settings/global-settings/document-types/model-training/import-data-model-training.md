@@ -18,7 +18,7 @@ A importação adiciona documentos de exemplo à lista de treinamento de um tipo
 3. Escolha o **Formato de valor e data** que corresponde aos arquivos. Ele é guardado como a origem da amostra, que é o que o DocBits aprende para a origem dos seus documentos. Por exemplo, `1.234,56` e `1,234.56` usam separadores diferentes, e `05/06/2026` é lido de acordo com o formato selecionado.
 4. Arraste os arquivos PDF para a caixa de diálogo ou selecione-os com o campo de carregamento.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-pt.png" alt="Caixa de diálogo Carregador de documentos aberta a partir de Treinar modelo, com o seletor Formato de valor e data, a área de arrastar e soltar e o campo Carregar; nenhum arquivo selecionado"><figcaption><p>A caixa de diálogo <strong>Carregador de documentos</strong>: escolha o formato de valor e data e depois selecione os arquivos.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207-pt.png" alt="Caixa de diálogo Carregador de documentos aberta a partir de Treinar modelo, com United States selecionado em Formato de valor e data, a área Arraste e solte os arquivos aqui e o campo Carregar; nenhum arquivo selecionado"><figcaption><p>A caixa de diálogo <strong>Carregador de documentos</strong> com um formato escolhido: selecione depois os arquivos.</p></figcaption></figure>
 
 Após o carregamento, os documentos aparecem na lista de treinamento. Se o carregamento for recusado, a mensagem indica o motivo (tipo de arquivo errado ou já carregado).
 

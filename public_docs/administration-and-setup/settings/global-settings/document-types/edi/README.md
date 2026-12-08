@@ -44,6 +44,8 @@ Selecione um cartão para abrir esse passo. O menu de três pontos de um cartão
 | **Repor o padrão** | Passo personalizado | Remove o seu passo personalizado com **todas as suas versões**, para que volte a aplicar-se o passo predefinido. Não pode ser anulado. |
 | **Eliminar** | Vista de administrador | Elimina o passo personalizado com todas as suas versões. Um passo predefinido não pode ser eliminado. Não pode ser anulado. |
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-pt.png" alt="Menu de três pontos do cartão Transformação do formato EDI com a ação Personalizar"><figcaption><p>O menu de três pontos de um passo predefinido oferece <strong>Personalizar</strong>.</p></figcaption></figure>
+
 Acima dos cartões, **Novo** adiciona um atributo adicional ao formato e **Repor tudo para o padrão** (mostrado apenas quando existem passos personalizados) remove todos os passos personalizados do formato com todas as suas versões. A interface mostra **Novo**, **Repor tudo para o padrão** e **Eliminar** apenas aos administradores.
 
 ## Editar um passo
@@ -57,7 +59,11 @@ A página de detalhe tem a mesma estrutura para os três passos:
 * **Guardar** (ou **Ctrl + S**) guarda um rascunho. Guardar fica desativado enquanto o XML (XSLT) ou o JSON for inválido, para que os erros sejam detetados antes de serem armazenados.
 * Se sair de um passo com alterações por guardar, o DocBits pergunta se pretende cancelar, descartar ou guardar essas alterações.
 
-Editar uma versão ativa ou já utilizada não a altera: o DocBits cria uma cópia de rascunho e abre essa. Um rascunho não utilizado é editado diretamente. Um passo predefinido nunca é alterado: a primeira edição cria a cópia própria da sua organização. Um passo escrito à mão abre no separador **Construtor** com um aviso que oferece a conversão para o construtor; a conversão cria uma nova versão e o original continua disponível.
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-pt.png" alt="Menu pendente de versões da transformação EDI aberto no cabeçalho, com v4 Ativo, v3 Aprovado e v2 Aprovado com as suas datas, marcas de seleção para ativar e lápis para editar"><figcaption><p>O menu pendente de versões mostra cada versão com o seu estado e oferece ativar e editar.</p></figcaption></figure>
+
+Editar uma versão ativa ou já utilizada não a altera: o DocBits cria uma cópia de rascunho e abre essa. Um rascunho não utilizado é editado diretamente. Um passo predefinido nunca é alterado: a primeira edição cria a cópia própria da sua organização. Um passo escrito à mão ainda não é um modelo do construtor: o separador **Construtor** di-lo e oferece **Criar nova versão e converter**, e o separador **Código** mostra a mesma oferta num aviso (**Converter em modelo do construtor**). A conversão cria uma nova versão e o original continua disponível.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-pt.png" alt="Separador Construtor do passo Pré-visualização do formato EDI com a mensagem Este passo ainda não é um modelo do construtor e os botões Mostrar código e Criar nova versão e converter"><figcaption><p>Um passo escrito à mão oferece a conversão para um modelo do construtor.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-pt.png" alt="A página de detalhe de uma transformação com o menu pendente de versões, os separadores Construtor, Código e Fluxo, o seletor de documento de exemplo e a folha de estilos no editor de código"><figcaption><p>A página de detalhe: menu pendente de versões no cabeçalho, separadores Construtor, Código e Fluxo, documento de exemplo e o próprio passo.</p></figcaption></figure>
 
@@ -66,6 +72,8 @@ Editar uma versão ativa ou já utilizada não a altera: o DocBits cria uma cóp
 O **Construtor** mostra o XML de origem à esquerda, o mapeamento ao centro e o XML resultante à direita. Selecione um elemento na árvore de origem e arraste-o para um campo, ou adicione um valor de texto fixo.
 
 Um campo pode ser construído a partir de várias partes, e cada parte pode ter uma condição: **existe**, **falta**, **igual a**, **diferente de** ou uma expressão XPath livre, combinadas com **todos** ou **qualquer**. Os três painéis podem ser redimensionados, e a área de resultado tem uma lista **Campos** e a vista **XML**.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-pt.png" alt="Separador Construtor da transformação EDI com a árvore do XML de origem à esquerda, o mapeamento com condições ao centro e o resultado com as vistas Campos e XML à direita; ainda sem documento de exemplo"><figcaption><p>O construtor da transformação: XML de origem, mapeamento com condições e resultado.</p></figcaption></figure>
 
 ### Caminhos de extração
 
@@ -80,6 +88,8 @@ O construtor de pré-visualização organiza o PDF com blocos de arrastar e larg
 ### Fluxo
 
 O **Fluxo** mostra todo o pipeline para o documento de exemplo escolhido: o que a transformação produziu, os valores que os caminhos de extração encontraram e como a pré-visualização os apresenta. Use-o para verificar uma alteração de ponta a ponta sem sair da página.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-pt.png" alt="Separador Fluxo da transformação EDI com o pipeline XML de origem, Transformação, XML do DocBits, Caminhos de extração com Campos e tabelas, e Pré-visualização com Documento de pré-visualização; a área de detalhes pede primeiro um documento de exemplo"><figcaption><p>O separador Fluxo mostra todo o pipeline. Escolha um documento de exemplo para ver os dados em cada etapa.</p></figcaption></figure>
 
 ## Regras efetivas e ativação
 

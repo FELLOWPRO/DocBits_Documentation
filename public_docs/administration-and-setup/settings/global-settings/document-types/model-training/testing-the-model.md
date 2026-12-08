@@ -13,7 +13,7 @@ Teste com documentos que **não** foram usados no treinamento; caso contrário, 
 3. Arraste um PDF para a caixa de diálogo ou selecione-o com o campo de carregamento.
 4. Aguarde o resultado.
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-pt.png" alt="Página de treinamento de modelo com os botões Importar, Treinar modelo e Testar classificação acima da lista de documentos de treinamento"><figcaption><p>O botão Testar classificação fica ao lado de Treinar modelo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-success-20261207-pt.png" alt="Caixa de diálogo Testar classificação com o arquivo invoice-demo.pdf e o resultado Status Success, Doc Type INVOICE com pontuação 89%, Doc Locale de_DE com pontuação 99%"><figcaption><p>Um teste bem-sucedido mostra o estado, o tipo de documento e a origem com as suas pontuações.</p></figcaption></figure>
 
 ## Ler o resultado
 
@@ -24,6 +24,8 @@ Teste com documentos que **não** foram usados no treinamento; caso contrário, 
 | **Doc Locale** e **Doc Locale Score** | A origem (país ou idioma) que o DocBits encontrou e o grau de confiança, em percentagem. Exibido apenas para **Success**. |
 
 Para **Failed**, o DocBits mostra apenas o selo. Não mostra qual tipo de documento foi encontrado nem qualquer pontuação. O teste usa a classificação atual da sua organização, incluindo as suas regras de classificação, e não apenas o modelo treinado.
+
+<figure><img src="../../../../../.gitbook/assets/model-training-test-failed-20261207-pt.png" alt="Caixa de diálogo Testar classificação com o arquivo recipe-demo.pdf e apenas o selo vermelho Failed ao lado de Status, sem tipo de documento nem pontuações"><figcaption><p>Um teste falhado mostra apenas o selo <strong>Failed</strong>.</p></figcaption></figure>
 
 Um único teste bem-sucedido não garante o mesmo resultado para todos os documentos futuros. Teste vários documentos, incluindo diferentes fornecedores e layouts, e anote quais falham.
 

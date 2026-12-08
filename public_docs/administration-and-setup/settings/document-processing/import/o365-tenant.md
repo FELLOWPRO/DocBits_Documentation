@@ -22,9 +22,9 @@ Esamina l'accesso limitato alle caselle con l'amministratore di Exchange usando 
 
 ## 3. Configurare la connessione tenant di DocBits
 
-Apri **Settings** → **Document Processing** → **Import** → **Email Import** nell'organizzazione DocBits prevista e seleziona **New**.
+Apri **Impostazioni** → **Elaborazione Documenti** → **Importazione** → **Importazione di e-mail** nell'organizzazione DocBits prevista e seleziona **Nuovo**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Sezione Email Import con New, il controllo del registro di importazione e le intestazioni della tabella; i dati della tabella e l'indirizzo in entrata generato sono coperti."><figcaption><p>New apre la procedura guidata per la posta. I dati esistenti della tabella e l'indirizzo in entrata generato sono coperti in questa immagine della documentazione.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-it.png" alt="Scheda Importazione di e-mail con Nuovo, il pulsante del registro e l'elenco delle connessioni"><figcaption><p>La scheda <strong>Importazione di e-mail</strong>: <strong>Nuovo</strong> avvia la procedura guidata della connessione. Nomi delle caselle e indirizzi sono valori di esempio.</p></figcaption></figure>
 
 Seleziona **OAuth Office365 - Tenant** in **Protocol** e scegli **Document Routing** per la destinazione prevista. Compila i campi del tenant forniti dal tuo amministratore:
 

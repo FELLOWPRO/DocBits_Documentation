@@ -1,6 +1,6 @@
 # Due Date Calculation
 
-<figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-en.png" alt="Due Date Calculation settings"><figcaption><p>Due Date Calculation settings</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-calculation-overview-20261207.png" alt="Due Date Calculation settings page with the Invoice Due Date Calculation card, the weekend convention, the AP assignment code field and the two overwrite cards"><figcaption><p>The Due Date Calculation settings page</p></figcaption></figure>
 
 The **Due Date Calculation** page (**Settings → Document Processing → Due Date Calculation**) controls how DocBits works out the due date of an invoice, the due date of its early-payment discount (*Skonto*, a price reduction for paying early) and the AP assignment code.
 
@@ -41,6 +41,8 @@ Choose the **Weekend convention** to control how a due date that lands on a Satu
 | **Nearest**            | Saturday → Friday, Sunday → Monday.                                       |
 | **Modified Following** | Next Monday, unless it crosses into the next month, then previous Friday. |
 
+<figure><img src="../../../.gitbook/assets/due-date-weekend-convention-20261207.png" alt="Weekend convention list with the five options None, Following, Preceding, Nearest and Modified Following"><figcaption><p>The Weekend convention options</p></figcaption></figure>
+
 Choose the convention that matches your payment run or your contracts. Moving a date earlier (**Preceding**) means paying before the contractual date, while moving it later (**Following**) can mean paying after it and missing a discount deadline.
 
 ### AP Assignment Code
@@ -53,6 +55,8 @@ If you change the field, make sure the supplier master data holds the routing va
 
 Use **Discount Term Overwrites** to define your own meaning for a discount code. Enter the complete discount code as it appears on the invoice (for example `143`). The mapping sets the percentage and the number of days for exactly this code. Leave **Percentage** or **Days** empty to keep the standard reading for that part (see Supported formats).
 
+<figure><img src="../../../.gitbook/assets/due-date-discount-overwrites-20261207.png" alt="Discount Term Overwrites card with a table of prefixes, percentages and days"><figcaption><p>The Discount Term Overwrites card</p></figcaption></figure>
+
 Click **Add Mapping** to add a row with these fields:
 
 | Field          | Rule                            |
@@ -61,17 +65,21 @@ Click **Add Mapping** to add a row with these fields:
 | **Percentage** | 0 to 100.                       |
 | **Days**       | 0 to 365.                       |
 
+<figure><img src="../../../.gitbook/assets/due-date-add-discount-dialog-20261207.png" alt="Add Discount Overwrite dialog with the fields Prefix, Percentage and DAYS"><figcaption><p>The Add Discount Overwrite dialog</p></figcaption></figure>
+
 The table shows the columns **Prefix**, **Percentage**, **Days** and **Actions**. A percentage or number of days of 0 or less means no discount.
 
 * **Add:** adding a mapping takes effect immediately.
 * **Change:** there is no edit action. Click **Add Mapping** and enter the same prefix again: the existing row is overwritten.
 * **Remove:** open the row menu (⋮) and choose **Delete**, then confirm.
 
+<figure><img src="../../../.gitbook/assets/due-date-row-menu-delete-20261207.png" alt="Row menu of a discount mapping that contains only the entry Delete"><figcaption><p>The row menu contains only Delete</p></figcaption></figure>
+
 Mappings apply to your organization only.
 
 ## Payment Term Overwrites
 
-<figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-en.png" alt="Payment Term Overwrites"><figcaption><p>Payment Term Overwrites</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/due-date-payment-overwrites-20261207.png" alt="Payment Term Overwrites card with a table of codes, term types, days and descriptions"><figcaption><p>The Payment Term Overwrites card</p></figcaption></figure>
 
 Use **Payment Term Overwrites** to define your own meaning for a payment-term code, for example a code that is specific to one supplier or your ERP. DocBits checks these mappings first, before the standard reading of a code. Click **Add Mapping** to add a row with these fields:
 
@@ -81,6 +89,8 @@ Use **Payment Term Overwrites** to define your own meaning for a payment-term co
 | **Term Type**           | See the table below. Default: Net (Standard).                         |
 | **Days**                | 0 to 365 (for Day of Month: 1 to 31).                                 |
 | **Description**         | Up to 100 characters.                                                 |
+
+<figure><img src="../../../.gitbook/assets/due-date-add-payment-dialog-20261207.png" alt="Add Payment Term Mapping dialog with the Term Type list open showing Net, Receipt, DOM and EOM"><figcaption><p>The Add Payment Term Mapping dialog with the Term Type list</p></figcaption></figure>
 
 | Term Type              | Meaning                                  |
 | ---------------------- | ---------------------------------------- |

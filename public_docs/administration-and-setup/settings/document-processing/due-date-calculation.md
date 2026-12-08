@@ -2,7 +2,7 @@
 
 <figure><img src="../../../.gitbook/assets/core6846-due-date-calculation-es.png" alt="Ajustes del cálculo de fecha de vencimiento"><figcaption><p>Ajustes del cálculo de fecha de vencimiento</p></figcaption></figure>
 
-La página **Cálculo de fecha de vencimiento** (**Ajustes → Procesamiento de documentos → Cálculo de fecha de vencimiento**) controla cómo DocBits calcula la fecha de vencimiento de una factura, la fecha de vencimiento de su descuento por pronto pago (*Skonto*, una reducción del precio por pagar antes) y el código de asignación de AP.
+La página **Cálculo de la fecha de vencimiento** (**Ajustes → Procesamiento de documentos → Cálculo de la fecha de vencimiento**) controla cómo DocBits calcula la fecha de vencimiento de una factura, la fecha de vencimiento de su descuento por pronto pago (*Skonto*, una reducción del precio por pagar antes) y el código de asignación de AP.
 
 **Cómo funciona el cálculo**
 
@@ -13,7 +13,7 @@ La página **Cálculo de fecha de vencimiento** (**Ajustes → Procesamiento de 
 * Si uno de estos campos ya contiene un valor, un (re)cálculo lo sobrescribe.
 * El ajuste de fin de semana descrito más abajo se aplica en último lugar, tanto a la fecha de vencimiento de la factura como a la del descuento.
 
-La página consta de la tarjeta **Invoice Due Date Calculation**, de las dos tarjetas de asignación **Anulaciones de condiciones de descuento** y **Anulaciones de condiciones de pago**, y de una referencia de los formatos admitidos. Haga clic en el encabezado de una columna de una tabla para ordenarla. Cada tarjeta se puede contraer con su flecha.
+La página consta de la tarjeta **Cálculo de la fecha de vencimiento de la factura**, de las dos tarjetas de asignación **El plazo de descuento anula las suscripciones** y **Modificaciones de plazos de pago**, y de una referencia de los formatos admitidos. Haga clic en el encabezado de una columna de una tabla para ordenarla. Cada tarjeta se puede contraer con su flecha.
 
 {% hint style="info" %}
 No todo en esta página se guarda con el botón **Guardar**. **Guardar** almacena la convención de fin de semana y el campo del código de asignación de AP. **Mostrar campos calculados** y las tablas de asignación se guardan de inmediato al usarlos.
@@ -31,7 +31,7 @@ Active **Mostrar campos calculados** para que los campos de factura calculados (
 
 ### Tratamiento de fines de semana
 
-Elija el **Tratamiento de fines de semana** para controlar cómo se ajusta una fecha de vencimiento que cae en sábado o domingo. Esto se aplica **tanto** a la fecha de vencimiento de la factura como a la del descuento. El valor predeterminado es **Ninguna**. Use **Guardar** para almacenar la elección.
+Elija el **Gestión de fines de semana** para controlar cómo se ajusta una fecha de vencimiento que cae en sábado o domingo. Esto se aplica **tanto** a la fecha de vencimiento de la factura como a la del descuento. El valor predeterminado es **Ninguna**. Use **Guardar** para almacenar la elección.
 
 | Convención | Efecto |
 |------------|--------|
@@ -45,15 +45,15 @@ Elija la convención que se corresponda con su ciclo de pagos o con sus contrato
 
 ### Código de asignación de AP
 
-Seleccione el **campo de código de asignación de AP** (Custom Field 1 a 10, valor predeterminado **Custom Field 2**). DocBits copia sin cambios el valor de este campo personalizado del registro maestro del proveedor identificado en el código de asignación de AP de la factura. Ese código puede utilizarse después para enrutar las facturas automáticamente, por ejemplo a distintos aprobadores o grupos de cuentas por pagar. Use **Guardar** para almacenar la elección.
+Seleccione el **Campo de código de asignación de AP** (Custom Field 1 a 10, valor predeterminado **Custom Field 2**). DocBits copia sin cambios el valor de este campo personalizado del registro maestro del proveedor identificado en el código de asignación de AP de la factura. Ese código puede utilizarse después para enrutar las facturas automáticamente, por ejemplo a distintos aprobadores o grupos de cuentas por pagar. Use **Guardar** para almacenar la elección.
 
 Si cambia el campo, asegúrese de que los datos maestros del proveedor contengan el valor de enrutamiento en ese campo; de lo contrario, el código queda vacío o recoge un valor equivocado.
 
 ## Anulaciones de condiciones de descuento
 
-Use las **Anulaciones de condiciones de descuento** para definir su propio significado de un código de descuento. Introduzca el código de descuento completo tal como aparece en la factura (por ejemplo, `143`). La asignación fija el porcentaje y el número de días exactamente para ese código. Deje **Porcentaje** o **Días** vacío para mantener la lectura estándar de esa parte (véase Formatos admitidos).
+Use las **El plazo de descuento anula las suscripciones** para definir su propio significado de un código de descuento. Introduzca el código de descuento completo tal como aparece en la factura (por ejemplo, `143`). La asignación fija el porcentaje y el número de días exactamente para ese código. Deje **Porcentaje** o **Días** vacío para mantener la lectura estándar de esa parte (véase Formatos admitidos).
 
-Haga clic en **Añadir asignación** para agregar una fila con estos campos:
+Haga clic en **Agregar mapeo** para agregar una fila con estos campos:
 
 | Campo | Regla |
 |-------|-------|
@@ -64,7 +64,7 @@ Haga clic en **Añadir asignación** para agregar una fila con estos campos:
 La tabla muestra las columnas **Prefijo**, **Porcentaje**, **Días** y **Acciones**. Un porcentaje o un número de días igual o inferior a 0 significa que no hay descuento.
 
 * **Añadir:** añadir una asignación surte efecto de inmediato.
-* **Cambiar:** no existe una acción de edición. Haga clic en **Añadir asignación** e introduzca de nuevo el mismo prefijo: la fila existente se sobrescribe.
+* **Cambiar:** no existe una acción de edición. Haga clic en **Agregar mapeo** e introduzca de nuevo el mismo prefijo: la fila existente se sobrescribe.
 * **Eliminar:** abra el menú de la fila (⋮), elija **Eliminar** y confirme.
 
 Las asignaciones se aplican únicamente a su organización.
@@ -73,7 +73,7 @@ Las asignaciones se aplican únicamente a su organización.
 
 <figure><img src="../../../.gitbook/assets/core6846-payment-term-overwrites-es.png" alt="Anulaciones de condiciones de pago"><figcaption><p>Anulaciones de condiciones de pago</p></figcaption></figure>
 
-Use las **Anulaciones de condiciones de pago** para definir su propio significado de un código de condiciones de pago, por ejemplo un código específico de un proveedor o de su ERP. DocBits comprueba primero estas asignaciones, antes de la lectura estándar de un código. Haga clic en **Añadir asignación** para agregar una fila con estos campos:
+Use las **Modificaciones de plazos de pago** para definir su propio significado de un código de condiciones de pago, por ejemplo un código específico de un proveedor o de su ERP. DocBits comprueba primero estas asignaciones, antes de la lectura estándar de un código. Haga clic en **Agregar mapeo** para agregar una fila con estos campos:
 
 | Campo | Regla |
 |-------|-------|
@@ -90,7 +90,7 @@ Use las **Anulaciones de condiciones de pago** para definir su propio significad
 | **EOM (End of Month)** | Vence a fin de mes más el número de días indicado. |
 
 * **Añadir:** añadir una asignación surte efecto de inmediato.
-* **Cambiar:** no existe una acción de edición. Haga clic en **Añadir asignación** e introduzca de nuevo el mismo código: la fila existente se sobrescribe.
+* **Cambiar:** no existe una acción de edición. Haga clic en **Agregar mapeo** e introduzca de nuevo el mismo código: la fila existente se sobrescribe.
 * **Eliminar:** abra el menú de la fila (⋮), elija **Eliminar** y confirme.
 
 ## Formatos admitidos

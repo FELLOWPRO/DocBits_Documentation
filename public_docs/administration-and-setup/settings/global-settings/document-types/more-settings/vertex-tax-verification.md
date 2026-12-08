@@ -46,6 +46,8 @@ Open **Settings** → **Third-party integrations** → **Vertex Tax** (zijbalkgr
 
 Voeg daarna een exportconfiguratie van het type **Vertex** toe voor het documenttype (**Instellingen** → **Exporteren**). Deze gebruikt een TOML-mappingbestand.
 
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-nl.png" alt="De pagina Integraties met externe partijen met de kaart Vertex-belasting met status en hostnaam, en de kaart Integratie toevoegen. De hostnaam is een plaatsvervanger."><figcaption><p>De verbinding met Vertex staat onder <strong>Instellingen → Integraties met externe partijen</strong> (de hostnaam is een plaatsvervanger).</p></figcaption></figure>
+
 ## Het verificatieformulier ontwerpen
 
 De velden die gebruikers op het verificatiescherm zien, worden per documenttype ontworpen.

@@ -56,9 +56,9 @@ Om op tenant-niveau (organisatie) verbinding te maken via een Azure-app-registra
 
 ### Methode 2 — E-mails doorsturen naar DocBits (Inkomende e-mails)
 
-Voor deze methode moet eerst de schakelaar **Inkomende e-mails** zijn ingeschakeld. Ga naar **Instellingen → Documentverwerking → Module → Documentintegratie**, open de kaart **Documenttype**, zoek **Inkomende e-mails** en zet de schakelaar aan. De schakelaar wordt direct opgeslagen.
+Voor deze methode moet eerst de schakelaar **Inkomende e-mails** zijn ingeschakeld. Ga naar **Instellingen → Module → Documentintegratie**, open de kaart **Documenttype**, zoek **Inkomende e-mails** en zet de schakelaar aan. De schakelaar wordt direct opgeslagen.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="De schakelaar Inkomende e-mails inschakelen"><figcaption><p>Schakel <strong>Inkomende e-mails</strong> in onder Instellingen → Documentverwerking → Module → Documentintegratie.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-nl.png" alt="De schakelaar Inkomende e-mails in de kaart Documenttype van Instellingen → Module → Documentintegratie, ingeschakeld."><figcaption><p>Schakel <strong>Inkomende e-mails</strong> in onder Instellingen → Module → Documentintegratie.</p></figcaption></figure>
 
 Zodra deze is ingeschakeld, verschijnt er een sectie **Inkomende e-mails** onder **Instellingen → Documentverwerking → Importeren**. Deze bevat alles wat nodig is om doorgestuurde documenten te ontvangen:
 

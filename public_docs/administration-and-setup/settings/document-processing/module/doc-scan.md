@@ -36,9 +36,9 @@ Meld u aan op de DocBits-aanmeldpagina om uw dashboard te openen.
 
 <figure><img src="../../../../.gitbook/assets/docbits_scan_doc_login.png" alt="DocBits-aanmeldpagina geopend vanuit de lokale service"><figcaption></figcaption></figure>
 
-Activeer Doc Scan als beheerder onder **Settings → Document Processing → Module → Document Integration → Document Type**: schakel **Document scan** in. Eerst opent een abonnementsdialoog; de schakelaar blijft uit tot u bevestigt. Alleen beheerders van de organisatie kunnen deze instelling wijzigen. Zonder de schakelaar is de knop **Scan Document** niet beschikbaar op het dashboard.
+Activeer Doc Scan als beheerder onder **Instellingen → Module → Documentintegratie → Documenttype**: schakel **Document scannen** in. Eerst opent een abonnementsdialoog; de schakelaar blijft uit tot u bevestigt. Alleen beheerders van de organisatie kunnen deze instelling wijzigen. Zonder de schakelaar is de knop **Scan Document** niet beschikbaar op het dashboard.
 
-<figure><img src="../../../../.gitbook/assets/docbits_scan_doc_activate_module.png" alt="Instelling van de Doc Scan-module"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-nl.png" alt="De schakelaar Document scannen in de kaart Documenttype van Instellingen → Module → Documentintegratie, ingeschakeld."><figcaption><p>De schakelaar <strong>Document scannen</strong> in de kaart Documenttype.</p></figcaption></figure>
 
 ## Netwerkinstellingen van de FRITZ!Box
 

@@ -454,7 +454,7 @@
       * [Table extraction for costing element](administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md)
       * [Auto extract tax code](administration-and-setup/settings/document-processing/classification-and-extraction/auto-extract-tax-code.md)
       * [AI Model](administration-and-setup/settings/document-processing/classification-and-extraction/ai-model.md)
-    * [Master Data Lookup](administration-and-setup/settings/document-processing/master-data-lookup.md)
+    * [Lookup Master Data](administration-and-setup/settings/document-processing/master-data-lookup.md)
     * [List Of Values](administration-and-setup/settings/document-processing/list-of-values.md)
     * [Export](administration-and-setup/settings/document-processing/export/README.md)
       * [Line Items in Export](administration-and-setup/settings/document-processing/export/line-items-in-export.md)

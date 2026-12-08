@@ -1,11 +1,5 @@
 # Module
 
-<figure><img src="../../../../.gitbook/assets/site-extra-modules-order-finance-en.png" alt="Order and finance modules in their existing configuration."><figcaption><p>Order and finance modules in their existing configuration.</p></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/site-extra-modules-document-integration-en.png" alt="Document-integration modules: scripts, document scanning, barcode extraction and custom master data."><figcaption><p>Document-integration modules: scripts, document scanning, barcode extraction and custom master data.</p></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/module-dashboards-card-en-20261109.png" alt="The Dashboards card of Settings → Document Processing → Module → Dashboards &amp; Analytics: the Advance Shipment Dashboard, Invoice Dashboard with its Invoice Date Limit, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log and Touchless Intelligence switches, and below the last switch the four Touchless report fields."><figcaption><p>The Dashboards card with the switches and the Touchless report fields.</p></figcaption></figure>
-
 Modules are optional features that you switch on or off for your organization. Switching a module on makes its function available to users; some modules also need further setup or an additional subscription, as noted below.
 
 Open them under **Settings → Module** (sidebar group **Document Processing**). The modules are spread over three pages: **Order & Finance**, **Dashboards & Analytics** and **Document Integration**. Only administrators can open these pages. Where a module has its own guide, it is linked in the tables.
@@ -27,6 +21,8 @@ This page controls everything around purchase orders, accounting and customer or
 | **Vertex Tax Integration** | Only a notice: Vertex is configured under **Settings → Third-party integrations** |
 | **Order Intake** | Customer orders by e-mail or pasted text. Shown only if your organization has AI Workforce (DocNet). See [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md) |
 
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207.png" alt="The Order &amp; Finance page of Settings → Module with the Purchase Order card open and the cards Auto accounting, Vertex Tax Integration and Order Intake collapsed below it."><figcaption><p>The Order &amp; Finance page: the Purchase Order card is open, the other three cards are collapsed.</p></figcaption></figure>
+
 ### Purchase Order
 
 Use this card to decide how far purchase order matching may act on its own and which purchase order dashboards your users see. All switches are off until you switch them on.
@@ -40,6 +36,8 @@ Use this card to decide how far purchase order matching may act on its own and w
 | **Shipment Order Dashboard** | Off | Adds the **Shipment Order** dashboard to the left menu. It works independently of **PO Shipment Order**. | Administrators |
 
 Besides **Auto Export if PO matched 100%**, each document type has its own permission **Auto Match and Export permission** (document type **More settings → Purchase Order**). Check both when auto export does not behave as expected.
+
+<figure><img src="../../../../.gitbook/assets/modules-po-date-limit-20261207.png" alt="The Purchase Order card with the calendar popup of the PO Date Limit field open; the popup has the buttons Save and Close."><figcaption><p>Clicking the calendar of <strong>PO Date Limit</strong> opens a date picker; <strong>Save</strong> stores the date, <strong>Close</strong> leaves without saving.</p></figcaption></figure>
 
 ### Auto accounting
 
@@ -56,21 +54,31 @@ Auto accounting proposes account and dimension assignments for invoices. Switch 
 | **PO Account List Name** (M3 only) | Empty | The master-data list with the accounts used for PO-based bookings. |
 | **Clear accounting lines when tax data is edited** | Off | On: if an invoice already has accounting lines and a user changes **Net Amount**, **Tax Code** or **Tax Country** of a tax line, DocBits asks for confirmation and then removes the accounting lines, so that no outdated lines are exported. **Cancel** keeps the original value. Off: such edits leave the lines unchanged. Changing the **Invoice Sub Type** always clears the lines. Users lose manual accounting work when they confirm. |
 
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207.png" alt="The opened Auto accounting card with the Auto accounting switch on, Type M3, the lists Accounts, Dimension Range Dropdown, General Dropdown and PO Account List Name, and the switch Clear accounting lines when tax data is edited."><figcaption><p>The Auto accounting card with type <strong>M3</strong>: the master-data lists and the switch for clearing accounting lines.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-tooltip-20261207.png" alt="The information tooltip of the switch Clear accounting lines when tax data is edited, explaining what happens when it is on and when it is off."><figcaption><p>The info icon next to <strong>Clear accounting lines when tax data is edited</strong> explains both states.</p></figcaption></figure>
+
 The lists you can choose come from the master data you import under **Settings → Lookup Master Data**. See the guides for [LN](../../../../infor-integration-and-configuration/importing-customer-master-data/ln/auto-accounting.md) and [M3](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/auto-accounting.md), and the [test guide](../../../setup/testing/auto-accounting/README.md).
 
 ### Vertex Tax Integration
 
 The **Vertex Tax Integration** card on this page no longer holds any fields. It shows the note *Vertex Tax is now configured under Third-party integrations* and the button **Open Vertex Tax**, which takes you to **Settings → Third-party integrations → Vertex Tax** (sidebar group **System & Administration**). Connection data, tolerance and trigger are described in [Vertex Tax Verification](../../global-settings/document-types/more-settings/vertex-tax-verification.md).
 
+<figure><img src="../../../../.gitbook/assets/modules-vertex-notice-20261207.png" alt="The opened Vertex Tax Integration card with the note that Vertex Tax is now configured under Third-party integrations and the button Open Vertex Tax."><figcaption><p>The Vertex Tax Integration card only points to Third-party integrations.</p></figcaption></figure>
+
 ### Order Intake
 
 The **Order Intake** card controls the agent that turns customer orders into checked sales orders: activation, which mismatches the agent may ask the customer about, what it may send or export on its own, required order data, matching thresholds, the price check and the ERP export. Every item is explained in [Order Intake](../../../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate).
+
+<figure><img src="../../../../.gitbook/assets/modules-order-intake-card-20261207.png" alt="The opened Order Intake card with the switch Activate Order Intake dashboard, the Automation switches, Order requirements, Matching thresholds with Save and Cancel, and the ERP export section."><figcaption><p>The Order Intake card from the activation switch down to the ERP export.</p></figcaption></figure>
 
 ## Dashboards
 
 The page **Dashboards & Analytics** has four cards in this order: **Dashboards**, **AI Dashboard**, **Analytics** and **Database Access**. Only **Dashboards** is open when you arrive; click a card header to open the others (the cards close again the next time you open the page). Use **Search Settings** to find a setting; cards without a match are dimmed. Every switch on this page saves as soon as you click it; there is no Save button. The sections below follow the cards. A setting is changed by an administrator and applies to the whole organization.
 
 The **Dashboards** card switches on the dashboards and search functions that users see in the application.
+
+<figure><img src="../../../../.gitbook/assets/modules-dashboards-card-20261207.png" alt="The opened Dashboards card with the switches Advance Shipment Dashboard, Invoice Dashboard with its Invoice Date Limit field, Fact Sheet PDF, Invoice Document, Full text search, Analytics dashboard, Change log and Touchless Intelligence, and below them the four Touchless report fields."><figcaption><p>The Dashboards card. <strong>Analytics dashboard</strong> and <strong>Change log</strong> are greyed out with an orange info icon while the AI Document Warehouse is off.</p></figcaption></figure>
 
 | Setting | Default | What it does | Good to know |
 |---------|---------|--------------|--------------|
@@ -115,6 +123,8 @@ The **AI Dashboard** card holds the analytics warehouse. It is closed when you a
 
 The **Database Access** card is closed when you arrive.
 
+<figure><img src="../../../../.gitbook/assets/modules-database-access-20261207.png" alt="The opened Database Access card with the DB Access switch on and the read-only credentials Username, Password, Database, Host and Port with copy icons, followed by the list Available tables for report. The values shown are placeholders."><figcaption><p>The Database Access card with <strong>DB Access</strong> on. The credential values in this screenshot are placeholders.</p></figcaption></figure>
+
 | Setting | Default | What it does | Good to know |
 |---------|---------|--------------|--------------|
 | **DB Access** | Off | Gives your organization a read-only database user for SQL and BI tools. | Switching it on opens a subscription dialog. After you confirm, **Username**, **Password**, **Database**, **Host**, **Port** and the list **Available tables for report** appear, each with a copy icon. Switching it off removes the credentials. See [Direct database access](how-to-create-database-access-for-a-specific-organization-user/README.md). |
@@ -132,6 +142,8 @@ This card is on the **Document Integration** page. It is closed by default; open
 ## Document Type
 
 This card is on the **Document Integration** page and is open by default. The settings appear in the order of the table. Unless a row says otherwise, a switch is **off** until an administrator turns it on, and it saves immediately.
+
+<figure><img src="../../../../.gitbook/assets/modules-document-type-top-20261207.png" alt="The top of the Document Type card on the Document Integration page with the switches Workflow Builder, Annotation Mode, Show report, Inbound Emails, Models &amp; Labels, Document script, Document scan, Bar-Code/QR Code extraction with its Select field, and Custom Master Data."><figcaption><p>The first rows of the Document Type card, from <strong>Workflow Builder</strong> to <strong>Custom Master Data</strong>.</p></figcaption></figure>
 
 | Setting | What it does and when to change it | Dependencies, effect and risk |
 |---------|------------------------------------|-------------------------------|
@@ -152,6 +164,10 @@ This card is on the **Document Integration** page and is open by default. The se
 | **Barcode Assignment** | Adds a barcode button to the validation toolbar so that validators can assign a barcode value to a field. | Works best together with **Bar-Code/QR Code extraction**. Low risk. See [Barcode Assignment](barcode-assignment.md). |
 | **Set Negative Sign For Credit Notes** | For invoices whose invoice type is **credit note**, amounts are made negative; if the type is changed back to **invoice**, they are positive again. Switch it off only if your downstream system handles the sign itself. | Depends on a correct invoice type. Medium risk: it changes the amounts that are booked. If the setting was never saved, processing treats it as on although the switch may be shown as off. See [Set Negative Sign For Credit Notes](set-negative-sign-for-credit-notes.md). |
 | **Skip Hybrid PDF XML Extraction** | Processes ZUGFeRD/Factur-X PDFs through OCR and ignores the embedded XML invoice. The original PDF with its XML stays stored. It is meant for organisations without an e-invoicing mandate, such as US organisations. | Leave it **off** in the EU and in Germany, where the structured e-invoice is the legally relevant invoice. See [Skip Hybrid PDF XML Extraction](skip-hybrid-pdf-xml-extraction.md). |
+
+<figure><img src="../../../../.gitbook/assets/modules-document-type-tasks-ai-20261207.png" alt="The Document Type card with Tasks &amp; Notifications on and its four sub-rows Dashboard Tasks Count, Allow All filter for non-admins, Non-admin task deletion and Non-admin task completion, followed by DocBits Operator, AI Workforce and Company Brain."><figcaption><p><strong>Tasks &amp; Notifications</strong> with its four sub-rows, then <strong>DocBits Operator</strong>, <strong>AI Workforce</strong> and <strong>Company Brain</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/modules-document-type-idm-barcode-20261207.png" alt="The lower part of the Document Type card with IDM ACL Updater (ION-Mapping File field and the table Infor-Doctype, Old-ACL, New-ACL, Actions), Barcode Assignment, Set Negative Sign For Credit Notes and Skip Hybrid PDF XML Extraction."><figcaption><p><strong>IDM ACL Updater</strong>, <strong>Barcode Assignment</strong>, <strong>Set Negative Sign For Credit Notes</strong> and <strong>Skip Hybrid PDF XML Extraction</strong>.</p></figcaption></figure>
 
 ### Company Brain functions
 
@@ -181,9 +197,13 @@ This card is on the **Document Integration** page and is closed by default. The 
 | **BOD Connection Stream** | Enables BOD (Business Object Document) integration. **Effect:** switching on opens a confirmation dialog; after you confirm, the connection is created as a subscription and DocBits generates the **Stream Name**. Switching off cancels the stream subscription. **Default:** off. |
 | **Stream Name** | Appears while the switch is on. The field is read-only; use the copy icon to copy the name and enter it in Infor OS under **ION → Data Flows**. See [Stream for Cloud Customers](../../../../infor-integration-and-configuration/exporting-to-infor/stream-for-cloud-customers.md). |
 
+<figure><img src="../../../../.gitbook/assets/modules-shipping-bod-20261207.png" alt="The Document Integration page with the Shipping &amp; Supplier card showing the Supplier Portal switch and the BOD Connection Stream card showing the switch with the read-only Stream Name field and a copy icon. The stream name is a placeholder."><figcaption><p>The cards <strong>Shipping &amp; Supplier</strong> and <strong>BOD Connection Stream</strong> (the stream name is a placeholder).</p></figcaption></figure>
+
 ## Analytics
 
 The **Analytics** card has one switch, **Use PostgreSQL for Quality Analytics**. It chooses where the quality analytics read their data. The change is saved at once and no confirmation message appears. The texts on this card are shown in English in every interface language.
+
+<figure><img src="../../../../.gitbook/assets/modules-analytics-card-20261207.png" alt="The opened Analytics card with the switch Use PostgreSQL for Quality Analytics and the Feature Comparison table of Prometheus and PostgreSQL."><figcaption><p>The Analytics card with the switch and the feature comparison.</p></figcaption></figure>
 
 | | Prometheus (switch off) | PostgreSQL (switch on) |
 |---|---|---|

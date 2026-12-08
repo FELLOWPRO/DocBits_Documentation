@@ -38,7 +38,7 @@ Sign in on the DocBits login page to access your dashboard.
 
 Activate Doc Scan as an administrator under **Settings → Document Processing → Module → Document Integration → Document Type**: switch on **Document scan**. A subscription dialog opens first; the switch stays off until you confirm it. Only organisation administrators can change this setting. Without the switch, the **Scan Document** button is not available on the dashboard.
 
-<figure><img src="../../../../.gitbook/assets/doc_scan_module_settings.png" alt="Doc Scan module setting"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207.png" alt="The Document scan switch in the Document Type card of Settings → Module → Document Integration, switched on."><figcaption><p>The <strong>Document scan</strong> switch in the Document Type card.</p></figcaption></figure>
 
 ## FRITZ!Box network settings
 

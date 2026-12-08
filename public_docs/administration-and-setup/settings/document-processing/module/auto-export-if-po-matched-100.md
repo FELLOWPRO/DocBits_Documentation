@@ -2,7 +2,7 @@
 
 ## Przegląd
 
-Przełącznik **Auto Export if PO matched 100%** decyduje, czy **Auto Match** na ekranie dopasowania zamówienia zakupu może również wyeksportować fakturę. Jest to przełącznik dla całej organizacji i pozostaje wyłączony, dopóki go nie włączysz. Zamówienie zakupu jest tylko punktem odniesienia do porównania; ta opcja nie eksportuje samego zamówienia.
+Przełącznik **Automatyczny eksport, jeśli zamówienie zostało dopasowane w 100%** decyduje, czy **Auto Match** na ekranie dopasowania zamówienia zakupu może również wyeksportować fakturę. Jest to przełącznik dla całej organizacji i pozostaje wyłączony, dopóki go nie włączysz. Zamówienie zakupu jest tylko punktem odniesienia do porównania; ta opcja nie eksportuje samego zamówienia.
 
 ## Jak to działa
 
@@ -21,10 +21,10 @@ Mniej kroków ręcznych przy fakturach w pełni zgodnych z PO: dopasowanie i eks
 ## Użycie
 
 1. **Włączenie funkcji:**
-   * Otwórz **Ustawienia** → **Moduł** → **Order & Finance** → **Purchase Order** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
-   * Włącz przełącznik **Auto Export if PO matched 100%**. Zapisuje się od razu; nie ma przycisku **Save**.
+   * Otwórz **Ustawienia** → **Moduł** → **Zamówienia i finanse** → **Zamówienie zakupu** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
+   * Włącz przełącznik **Automatyczny eksport, jeśli zamówienie zostało dopasowane w 100%**. Zapisuje się od razu; nie ma przycisku **Zapisz**.
 
-<figure><img src="../../../../.gitbook/assets/po-match-100.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pl.png" alt="Strona Zamówienia i finanse z otwartą kartą Zamówienie zakupu; Automatyczny eksport, jeśli zamówienie zostało dopasowane w 100% to pierwszy przełącznik."><figcaption><p><strong>Automatyczny eksport, jeśli zamówienie zostało dopasowane w 100%</strong> to pierwszy przełącznik karty Zamówienie zakupu.</p></figcaption></figure>
 
 2. **Monitorowanie przetwarzania:**
    * Otwórz ekran dopasowania zamówienia zakupu dla faktury i sprawdź status jej dopasowania i eksportu.

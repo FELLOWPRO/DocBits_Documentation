@@ -26,17 +26,19 @@ Weryfikacja jest uruchamiana tylko dla typów dokumentów, które mają konfigur
 
 ## Konfiguracja integracji
 
-Otwórz **Ustawienia** → **Third-party integrations** → **Vertex Tax** (grupa na pasku bocznym **System & Administration**). Możesz też kliknąć **Open Vertex Tax** na karcie **Integracja podatkowa Vertex** w **Ustawienia** → **Moduł** → **Zamówienia i finanse**; ta karta pokazuje tylko to odesłanie i sama nie zawiera żadnych ustawień.
+Otwórz **Ustawienia** → **Integracje z rozwiązaniami innych firm** → **Podatek Vertex** (grupa na pasku bocznym **System i administracja**). Możesz też kliknąć **Podatek Open Vertex** na karcie **Integracja podatkowa Vertex** w **Ustawienia** → **Moduł** → **Zamówienia i finanse**; ta karta pokazuje tylko to odesłanie i sama nie zawiera żadnych ustawień.
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-pl.png" alt="Strona Integracje z rozwiązaniami innych firm z kartą Podatek Vertex pokazującą status i nazwę hosta oraz kartą Dodaj integrację. Nazwa hosta jest wartością zastępczą."><figcaption><p>Połączenie z Vertex znajduje się w <strong>Ustawienia → Integracje z rozwiązaniami innych firm</strong> (nazwa hosta jest wartością zastępczą).</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/vertex-module-settings-pl.png" alt="Ustawienia Vertex Tax z połączeniem i tolerancją"><figcaption><p>Ustawienia Vertex Tax. Wartości dzierżawy i klienta są na tym zrzucie ekranu zastąpione symbolami zastępczymi.</p></figcaption></figure>
 
 1. Włącz **Integracja podatkowa Vertex**. Funkcja wymaga subskrypcji podatkowej Vertex.
 2. Wprowadź **Podstawowy adres URL** swojego punktu końcowego tokenów Vertex, swój **Identyfikator klienta** i swoją **Tajemnica klienta**.
-3. Kliknij **Test połączenia**, a następnie **Ratować**.
+3. Kliknij **Test połączenia**, a następnie **Zapisz**.
 4. Ustaw tolerancję i wyzwalacz:
    * **Typ wariancji** (**Variance Type**): **Stała kwota** (**Fixed Amount**) lub **Procent** (**Percent**).
    * **Próg wariancji** (**Variance Threshold**): Odchylenie, które jest nadal akceptowane. Wartość domyślna to stała kwota 25. W trybie procentowym wprowadź wartość jako liczbę dziesiętną, na przykład 0.05 dla 5 %.
-   * **Variance Mode:** Decyduje, które odchylenia mogą zostać odrzucone. Domyślnie odrzucany jest tylko podatek dostawcy **wyższy** niż podatek Vertex (zawyżenie); niższy podatek dostawcy jest akceptowany, a brakująca kwota jest naliczana jako rezerwa. Alternatywa, **Reject over- and under-charges**, stosuje próg w obu kierunkach, więc zbyt niski podatek dostawcy również jest odrzucany. Wybierz ją tylko wtedy, gdy Twój zespół podatkowy chce wychwytywać także zaniżenia.
+   * **Tryb wariancji:** Decyduje, które odchylenia mogą zostać odrzucone. Domyślnie odrzucany jest tylko podatek dostawcy **wyższy** niż podatek Vertex (zawyżenie); niższy podatek dostawcy jest akceptowany, a brakująca kwota jest naliczana jako rezerwa. Alternatywa, **Odrzuć zawyżone i zaniżone opłaty**, stosuje próg w obu kierunkach, więc zbyt niski podatek dostawcy również jest odrzucany. Wybierz ją tylko wtedy, gdy Twój zespół podatkowy chce wychwytywać także zaniżenia.
    * **Wyzwalacz weryfikacji:** **Przed eksportem** lub **Przed zatwierdzeniem**. Przy opcji **Przed zatwierdzeniem** kontrola jest uruchamiana podczas przetwarzania dokumentu, przed jego przejściem do zatwierdzenia. Jeśli sama kontrola się nie powiedzie, dokument otrzymuje status **Błąd eksportu**.
 
 Następnie dodaj dla typu dokumentu konfigurację eksportu typu **Wierzchołek** (**Ustawienia** → **Eksport**). Używa ona pliku mapowania TOML.

@@ -1,5 +1,7 @@
 # Export
 
+For ERP-specific setup and acceptance checks, see [Infor LN Integration](../../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md) and [Infor CSD Integration](../../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md). These document exports are separate from [Supplier Portal export](../../supplier-setting/README.md).
+
 Exports send approved documents and their extracted data to a target system: your ERP, an archive such as Infor IDM, a file server, or any system that accepts a webhook. You define one or more export configurations per document type here. Which configuration runs for a document depends on its document type and, optionally, its sub-organization.
 
 ## Where to find it

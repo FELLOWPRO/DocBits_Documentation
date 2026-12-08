@@ -505,6 +505,8 @@
     * [Editing Email Templates](administration-and-setup/settings/supplier-setting/editing-email-templates.md)
     * [Supplier Layout](administration-and-setup/settings/supplier-setting/supplier-layout.md)
     * [Export Configuration for Supplier Portal for M3](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-m3.md)
+    * [Supplier Portal and Infor LN](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md)
+    * [Supplier Portal and Infor CSD](administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md)
     * [Supplier Permissions](administration-and-setup/settings/supplier-setting/supplier-permissions.md)
   * [Cache Management](administration-and-setup/settings/cache-management.md)
   * [Infrastructure](administration-and-setup/settings/infrastructure.md)
@@ -806,11 +808,12 @@
     * [Example Export M3](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Handling Charges with Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [M3 Configuration](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)
-  * [LN](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
+  * [Infor LN Integration](infor-integration-and-configuration/exporting-to-infor/ln/README.md)
     * [Example Export LN](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/README.md)
       * [Configuring the Default Tax Country for Export LN](infor-integration-and-configuration/exporting-to-infor/ln/example-export-ln/configuring-the-default-tax-country-for-export-ln.md)
     * [Export Tax Codes to LN](infor-integration-and-configuration/exporting-to-infor/ln/export-tax-codes-to-ln.md)
     * [LN Configuration](infor-integration-and-configuration/exporting-to-infor/ln/ln-configuration.md)
+  * [Infor CSD Integration](infor-integration-and-configuration/exporting-to-infor/csd/README.md)
 
 ## Advanced functions and tools
 

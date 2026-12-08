@@ -1,10 +1,12 @@
-# Export Configuration for Supplier Portal
+# Export Configuration for Supplier Portal for M3
+
+This page describes **Infor M3 supplier creation and updates**. For the other systems, see [Supplier Portal and Infor LN](export-configuration-for-supplier-portal-for-ln.md) and [Supplier Portal and Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Their invoice integrations and supplier master-data writeback are separate flows. The M3 MI example below is not a shared LN/CSD supplier template.
 
 <figure><img src="../../../.gitbook/assets/prior-t014-en.png" alt="Supplier-portal export configuration."><figcaption><p>Supplier-portal export configuration.</p></figcaption></figure>
 
 ## Overview
 
-When a supplier registers or changes their data in the supplier portal, DocBits can create or update the supplier in your ERP system. The **export configuration** defines how: which ERP program is called, which portal field goes into which ERP field, and which fixed or calculated values are added. The configuration is a JSON file, so it is usually prepared by an integration consultant or a DocBits administrator who knows both the portal fields and the ERP fields. The examples on this page use the interfaces of Infor ERP (program `CRS620MI`).
+When a supplier registers or changes their data in the supplier portal, DocBits can create or update the supplier in your ERP system. The **export configuration** defines how: which ERP program is called, which portal field goes into which ERP field, and which fixed or calculated values are added. The configuration is a JSON file, so it is usually prepared by an integration consultant or a DocBits administrator who knows both the portal fields and the ERP fields. The examples on this page use the interfaces of Infor M3 (program `CRS620MI`).
 
 Open it in **Settings → Supplier Settings → Export Configuration**. The page is available to administrators.
 

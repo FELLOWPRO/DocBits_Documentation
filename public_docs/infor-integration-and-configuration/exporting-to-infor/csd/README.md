@@ -26,3 +26,5 @@ Compruebe también el tipo de factura, las cuentas y las dimensiones. Siga la [l
 ## Portal de proveedores
 
 La integración de facturas no proporciona por sí sola la creación o actualización de vendors desde el portal. Consulte [Portal de proveedores e Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
+
+[Mappings de exportación para Infor LN y CSD](../export-mapping-for-ln-and-csd.md)

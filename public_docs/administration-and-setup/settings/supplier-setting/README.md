@@ -13,3 +13,7 @@
 | [供应商权限](supplier-permissions.md) | 供应商组，以及您的哪些用户映射到哪些供应商组。 |
 
 新设置的典型顺序：先定义供应商组和用户映射，再调整布局和常规设置，然后调整电子邮件模板，最后使用测试供应商检查导出配置。
+
+## Infor LN 与 Infor CSD
+
+请参阅[供应商门户与 Infor LN](export-configuration-for-supplier-portal-for-ln.md)和[供应商门户与 Infor CSD](export-configuration-for-supplier-portal-for-csd.md)。导入供应商和导出发票，与通过门户在 ERP 中创建或更新供应商是不同的流程。

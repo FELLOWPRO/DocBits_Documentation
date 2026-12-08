@@ -4,25 +4,25 @@ Ajoutez une colonne lorsqu'une valeur doit être saisie pour chaque ligne et que
 
 ## Avant de commencer
 
-* Décidez à quelle **table** appartient la colonne. La plupart des types de document ont une seule table (par exemple `INVOICE_TABLE`). Si la liste est vide, cliquez d'abord sur **Create new table** ; la boîte de dialogue demande uniquement un nom de table.
+* Décidez à quelle **table** appartient la colonne. La plupart des types de document ont une seule table (par exemple `INVOICE_TABLE`). Si la liste est vide, cliquez d'abord sur **Créer une nouvelle table** ; la boîte de dialogue demande uniquement un nom de table.
 * Décidez du **type** : **Amount** pour les montants, **Number** pour les quantités, **Date**, **BOOLEAN** pour oui/non, **STRING** pour tout le reste. La liste déroulante affiche exactement ces libellés. Le type ne peut plus être modifié après l'enregistrement.
 * Vérifiez si une **colonne par défaut** de même signification existe déjà mais est masquée. Les colonnes masquées apparaissent dans la liste avec l'indicateur *Hidden* activé ; réaffichez-les au lieu de créer un doublon.
 
 ## Étapes
 
 1. Ouvrez **Settings → Document Processing → Document Types**, puis cliquez sur le lien **Tables** dans le pied de la carte du type de document. La page s'intitule *Table columns* et n'est accessible qu'aux administrateurs.
-2. Cliquez sur **Add new table column**.
+2. Cliquez sur **Ajouter une nouvelle colonne de tableau**.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Boîte de dialogue Add new table column avec Title, Is column required, Select column type et Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207-fr.png" alt="Boîte de dialogue Ajouter une nouvelle colonne de tableau avec Titre, Est-ce obligatoire ?, Sélectionner le type de colonne et Sélectionner la table, et les boutons Annuler et Continuer"><figcaption><p>Ajouter une nouvelle colonne de tableau</p></figcaption></figure>
 
 3. Remplissez la boîte de dialogue :
 
 | Champ | Ce qu'il faut saisir |
 |---|---|
-| **Title** | Libellé que l'utilisateur voit sur l'écran de validation, par exemple `Cost Centre`. Utilisez uniquement des lettres et des chiffres (l'indication de la boîte de dialogue dit *Only use Words and numbers*). Les espaces deviennent des tirets bas ; les trémas et les tirets sont refusés. DocBits en déduit le *Column name* technique en majuscules (`COST_CENTRE`). |
-| **Is column required?** | Cochez si le document ne doit pas être approuvé tant que la colonne est vide dans une ligne quelconque. |
-| **Select column type** | Voir la liste des types ci-dessus. |
-| **Select Table** | La table qui reçoit la colonne. Présélectionnée lorsque le type de document a une ou deux tables. |
+| **Titre** | Libellé que l'utilisateur voit sur l'écran de validation, par exemple `Cost Centre`. Utilisez uniquement des lettres et des chiffres (l'indication de la boîte de dialogue dit *Utiliser uniquement des lettres et des chiffres*). Les espaces deviennent des tirets bas ; les trémas et les tirets sont refusés. DocBits en déduit le *Column name* technique en majuscules (`COST_CENTRE`). |
+| **Est-ce obligatoire ?** | Cochez si le document ne doit pas être approuvé tant que la colonne est vide dans une ligne quelconque. |
+| **Sélectionner le type de colonne** | Voir la liste des types ci-dessus. |
+| **Sélectionner la table** | La table qui reçoit la colonne. Présélectionnée lorsque le type de document a une ou deux tables. |
 
 4. Cliquez sur **Continuer**. Une boîte de confirmation rappelle que la nouvelle colonne s'applique à **toutes les futures factures de chaque fournisseur**, et pas seulement au document ouvert.
 

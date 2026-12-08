@@ -12,9 +12,11 @@ Le lien **Layouts** ouvre toujours **Layouts & Selection Rules**. Si **Manage La
 
 L'en-tête du générateur affiche le nom de la mise en page avec un crayon pour la renommer (une mise en page a besoin d'un nom pour être enregistrée), le **Type de document** et le **Type de mise en page**.
 
-Choisissez un autre **Type de document** ou **Type de mise en page** pour passer à une mise en page de ce type. Si votre organisation possède exactement une mise en page du type cible, elle s'ouvre. Si elle en possède plusieurs, DocBits vous demande d'en choisir une (**Choose a layout**). Si elle n'en possède pas encore, on vous demande s'il faut la créer : **Copy default** copie la mise en page par défaut du système, **Create empty** démarre avec une mise en page vide. La nouvelle mise en page porte le nom du type de document et du type de mise en page. Les modifications non enregistrées sont d'abord vérifiées, voir [Enregistrer et appliquer les modifications](save-and-apply-changes.md).
+Choisissez un autre **Type de document** ou **Type de mise en page** pour passer à une mise en page de ce type. Si votre organisation possède exactement une mise en page du type cible, elle s'ouvre. Si elle en possède plusieurs, DocBits vous demande d'en choisir une (**Choisir une mise en page**). Si elle n'en possède pas encore, on vous demande s'il faut la créer : **Copy default** copie la mise en page par défaut du système, **Create empty** démarre avec une mise en page vide. La nouvelle mise en page porte le nom du type de document et du type de mise en page. Les modifications non enregistrées sont d'abord vérifiées, voir [Enregistrer et appliquer les modifications](save-and-apply-changes.md).
 
 <figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-fr.png" alt="Liste des types de documents par défaut avec la carte Facture, son badge Standard et les liens d'accès à ses plans, champs, tables et règles"><figcaption><p>Les plans d'un type de document s'ouvrent depuis sa carte.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-fr.png" alt="Boîte de dialogue Choisir une mise en page pour Facture – Approbation avec la liste des mises en page existantes et leur date de dernière modification"><figcaption><p>La boîte de dialogue <strong>Choisir une mise en page</strong> apparaît lorsque plusieurs mises en page du type cible existent.</p></figcaption></figure>
 
 ## Travailler avec les trois onglets du panneau
 

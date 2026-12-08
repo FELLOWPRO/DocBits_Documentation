@@ -14,10 +14,16 @@ Ajoutez un champ lorsqu’un type de document a besoin d’une valeur que DocBit
 | --- | --- |
 | **Nom** | Nom technique du champ. Il doit commencer par une lettre et ne contenir que des lettres, des chiffres et des tirets bas (ni espaces ni autres caractères spéciaux), 64 caractères au maximum, et il doit être unique. **Il ne peut plus être modifié une fois le champ créé.** |
 | **Titre** | Le nom que voient les utilisateurs dans l’interface. |
-| **Sélectionner le type de champ** | Le type de données, par exemple String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown ou Group dropdown. **Il ne peut plus être modifié une fois le champ créé.** |
+| **Sélectionner le type de champ** | Le type de données, par exemple Montant, String, Date de facture (date), Nombre, Boolean, Devise, Dropdown, LOV, Barcode, Liste déroulante de l’utilisateur ou Liste déroulante des groupes. **Il ne peut plus être modifié une fois le champ créé.** |
 | **Sélectionner la liste de valeurs** | Obligatoire pour le type **Dropdown** : la liste qui fournit les choix. |
-| **Barcode** et **Barcode Pattern** | Pour le type **Barcode** : le type de code-barres et le motif à lire. Le motif est obligatoire. |
+| **Code-barres** et **Motif du code-barres** | Pour le type **Barcode** : le type de code-barres et le motif à lire. Le motif est obligatoire. |
 | **Activer l’élément de frais** | Facultatif. Associe le champ à un élément de coût afin que le montant soit transmis comme frais. Lorsque l’option est cochée, la **sélection de la correspondance des coûts** est obligatoire. Voir [Créer des champs avec des frais supplémentaires](new-fields-with-charges.md). |
+
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-fr.png" alt="Boîte de dialogue Détails du champ de documents avec la liste Sélectionner le type de champ ouverte : Montant, String, Date de facture, Nombre, Boolean, Devise, Dropdown, LOV, Barcode, Liste déroulante de l'utilisateur et Liste déroulante des groupes"><figcaption><p>La liste des types de champ.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-dropdown-20261207-fr.png" alt="Boîte de dialogue Détails du champ de documents avec le type Dropdown et le champ supplémentaire Select List of Values"><figcaption><p>Le type <strong>Dropdown</strong> ajoute <strong>Select List of Values</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-fr.png" alt="Boîte de dialogue Détails du champ de documents avec le type Barcode et les champs supplémentaires Code-barres et Motif du code-barres"><figcaption><p>Le type <strong>Barcode</strong> ajoute <strong>Code-barres</strong> et <strong>Motif du code-barres</strong>.</p></figcaption></figure>
 
 Les types **User dropdown** et **Group dropdown** sont enregistrés comme champs de texte qui proposent à la sélection des utilisateurs ou des groupes d’utilisateurs.
 

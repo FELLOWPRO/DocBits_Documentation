@@ -4,7 +4,7 @@
 
 Ouvrez **Paramètres → Traitement des documents → Types de documents**, sélectionnez **Champs** sur la carte du type de document et utilisez **Recherche par nom** pour trouver un champ, par exemple `invoice_id` (affiché comme **Numéro de facture**). Cliquez sur **Enregistrer les paramètres** après chaque modification.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-676-fields-overview-fr-20261011.png" alt="Paramètres de champs avec des colonnes distinctes pour la validation forcée, l’OCR et le score de correspondance."><figcaption><p>La validation forcée, l’OCR et le score de correspondance sont des colonnes distinctes dans la ligne du champ.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-fr.png" alt="Paramètres de champs avec des colonnes distinctes pour la validation forcée, l’OCR et le score de correspondance."><figcaption><p>La validation forcée, l’OCR et le score de correspondance sont des colonnes distinctes dans la ligne du champ.</p></figcaption></figure>
 
 ## Validation forcée
 

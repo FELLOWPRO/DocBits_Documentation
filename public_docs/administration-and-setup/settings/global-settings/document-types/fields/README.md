@@ -2,7 +2,7 @@
 
 La page **Configuration de champ** d’un type de document liste chaque champ que DocBits extrait ou enregistre pour ce type. Vous y décidez quels champs la validation exige et quel niveau de confiance de reconnaissance chacun requiert. Ouvrez la page depuis la carte du type de document : **Paramètres → Traitement des documents → Types de documents**, puis **Champs** sur la carte.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-fr.png" alt="Page de configuration des champs du type de document Facture avec les curseurs de reconnaissance en haut et le groupe de champs de la facture en dessous"><figcaption><p>La page <strong>Configuration de champ</strong> du type de document Facture. Les interrupteurs et seuils d’une ligne s’appliquent à ce seul champ.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-fr.png" alt="Page Paramètres des champs du type de document Facture : curseurs OCR et Score du match et bouton Restaurer les valeurs par défaut en haut, puis le groupe Détails de la facture avec une ligne par champ et les colonnes Requis, Lecture seule, Masqué, Validation forcée, Compte comme correction, Utiliser l'IA, OCR, Score du match et Formule"><figcaption><p>La page <strong>Paramètres des champs</strong> du type de document Facture. Les interrupteurs et seuils d’une ligne s’appliquent à ce seul champ.</p></figcaption></figure>
 
 ## Vue d’ensemble
 
@@ -27,7 +27,7 @@ Chaque champ peut être ajusté pour optimiser la précision et l’efficacité 
 * **Counts as correction** : lorsqu’il est désactivé, la modification de la valeur de ce champ n’est pas comptée comme correction manuelle dans le taux de traitement sans intervention (touchless). Laissez-le activé pour les champs normaux.
 * **Utiliser l’IA** : indique si l’extraction par IA renseigne le champ. **Par défaut** conserve le comportement intégré du champ, **Oui** et **Non** imposent le comportement pour ce champ. La fin de chaque option (**demandé** / **non demandé**) indique ce que l’extraction fait actuellement du champ.
 * **OCR** et **Score de correspondance** : seuils pour ce seul champ. Les lignes portent toujours une valeur (50 sauf modification) ; il n’existe pas de comportement « vide signifie utiliser le curseur ».
-* Les icônes en fin de ligne : l’icône de corbeille supprime un champ que vous avez créé (les champs par défaut sont verrouillés ; vous confirmez **Êtes-vous sûr ?**), une autre icône ouvre **Update translation key** pour le libellé du champ, et l’icône d’information affiche une infobulle.
+* Les icônes en fin de ligne : l’icône de corbeille supprime un champ que vous avez créé (les champs par défaut sont verrouillés ; vous confirmez **Êtes-vous sûr ?**), une autre icône ouvre **Clé de mise à jour de la traduction** pour le libellé du champ, et l’icône d’information affiche une infobulle.
 
 La case à cocher de l’en-tête des colonnes **Obligatoire**, **Lecture seule**, **Masqué** et **Validation forcée** active ou désactive cette colonne pour tous les champs du type de document en une seule fois. Si quelques paramètres ne peuvent pas être appliqués, un message vous invite à vérifier les lignes.
 
@@ -36,6 +36,12 @@ La case à cocher de l’en-tête des colonnes **Obligatoire**, **Lecture seule*
 Il n’existe pas de boîte de dialogue de modification pour un champ existant. Modifiez le nom d’affichage dans la cellule **Champs** de la ligne, modifiez les interrupteurs et seuils dans la même ligne, puis cliquez sur **Enregistrer les paramètres**. Le nom et le type de données d’un champ existant ne peuvent pas être modifiés ; pour obtenir un autre nom ou un autre type, créez un nouveau champ.
 
 Pour déplacer des champs vers un autre groupe, cochez-les dans la première colonne, choisissez **Réaffecter le groupe de champ** dans le menu de l’en-tête du tableau, puis sélectionnez le groupe cible.
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-fr.png" alt="Paramètres des champs avec la liste déroulante Utiliser l'IA de la ligne Numéro de facture ouverte : Par défaut · demandé, Oui · demandé et Non · non demandé"><figcaption><p>La liste déroulante <strong>Utiliser l’IA</strong> d’une ligne propose <strong>Par défaut</strong>, <strong>Oui</strong> et <strong>Non</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-fr.png" alt="Boîte de dialogue Clé de mise à jour de la traduction pour le champ invoice_id avec Nom du champ, Titre et Clé de traduction et les boutons Retour et Mettre à jour"><figcaption><p>L’icône de traduction en fin de ligne ouvre <strong>Clé de mise à jour de la traduction</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-fr.png" alt="Boîte de dialogue Détails du type de document pour un nouveau groupe de champs avec Nom, Titre, Annuler et Enregistrer"><figcaption><p><strong>Créer un nouveau groupe</strong> demande un nom sans espaces et un titre.</p></figcaption></figure>
 
 ## Types de documents avec sous-types
 

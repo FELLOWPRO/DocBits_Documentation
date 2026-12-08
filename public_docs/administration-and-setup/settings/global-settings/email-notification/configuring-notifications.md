@@ -9,6 +9,8 @@ E-Mail-Benachrichtigungen können Empfänger informieren, wenn ein Dokument eine
 
 Wählen Sie in den **Einstellungen** **Kommunikation & Benachrichtigungen → E-Mail-Benachrichtigung**. Die Liste zeigt vorhandene Regeln mit Dokumenttyp, Status, Priorität, Verzögerung, Empfänger und letzter Änderung. Mit **Neu** legen Sie eine Regel an.
 
+<figure><img src="../../../../.gitbook/assets/settings-notifications-list-20261208-de.png" alt="E-Mail-Benachrichtigungen mit der Schaltfläche Neu und den Spalten Dokumenttyp, Unterorganisation, Status, Priorität, Verzögerung und Empfänger"><figcaption><p>Die Schaltfläche Neu öffnet das Formular für eine Benachrichtigung.</p></figcaption></figure>
+
 ## Eine Regel einrichten
 
 Der Dialog **Neu** enthält die folgenden Bedienelemente:
@@ -17,6 +19,7 @@ Der Dialog **Neu** enthält die folgenden Bedienelemente:
 | --- | --- |
 | **Name** | Ein Name, den Sie in der Benachrichtigungsliste wiedererkennen. Verwenden Sie Buchstaben, Ziffern und Leerzeichen. |
 | **Dokumenttyp** | Der Dokumenttyp, für den die Regel gilt. Wählen Sie ihn vor der Vorlage aus. |
+| **Unterorganisation** | Wählen Sie die Unterorganisation, für die die Regel gelten soll, wenn das Auswahlfeld angezeigt wird. |
 | **E-Mail-Vorlage auswählen** | Eine Vorlage für den gewählten Dokumenttyp. Die Auswahl steht erst zur Verfügung, wenn passende Vorlagen geladen sind. |
 | **Status** | Der Dokumentstatus, der die Benachrichtigung auslöst. |
 | **Priorität** | **Niedrig**, **Mittel** oder **Hoch**. Der Wert wird mit der Regel gespeichert und in der Spalte **Priorität** der Benachrichtigungsliste angezeigt, damit Sie dringende von routinemäßigen Regeln unterscheiden können. |
@@ -26,7 +29,7 @@ Der Dialog **Neu** enthält die folgenden Bedienelemente:
 | **E-Mail-Adresse** | Geben Sie eine gültige Adresse ein, wenn die Option für den zugewiesenen Empfänger ausgeschaltet ist. |
 | **Benachrichtigung bei Neuzuweisung erneut senden** | Erneut senden, wenn das Dokument einer anderen Person zugewiesen wird, damit auch der neue Bearbeiter informiert wird. |
 
-<figure><img src="../../../../.gitbook/assets/s150-image-41-1-de.png" alt="Deutscher Dialog für eine E-Mail-Benachrichtigung."><figcaption><p>Wählen Sie einen Dokumenttyp und seine E-Mail-Vorlage und legen Sie dann Auslöser und Empfänger fest.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-notifications-create-20261208-de.png" alt="Dialog für eine neue E-Mail-Benachrichtigung mit Dokumenttyp, Unterorganisation, Vorlage, Status, Priorität, Verzögerung und Empfänger"><figcaption><p>Wählen Sie zuerst den Dokumenttyp und gegebenenfalls die Unterorganisation. Danach wählen Sie die Vorlage und legen Auslöser und Empfänger fest.</p></figcaption></figure>
 
 Ist **E-Mail an zugewiesenen Benutzer/Gruppe senden** ausgewählt, verschwindet das Feld **E-Mail-Adresse**. Der Wiederholungsschalter wechselt seine Beschriftung von **Nicht wiederholen** zu **Wiederholen**.
 

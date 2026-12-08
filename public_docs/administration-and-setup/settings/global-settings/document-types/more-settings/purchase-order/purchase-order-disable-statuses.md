@@ -15,7 +15,7 @@ Die Auswahl erfolgt je Dokumenttyp. Standardmäßig ist kein Status ausgewählt,
 
 3. Öffnen Sie das Akkordeon **Bestellung** und suchen Sie **PO-Deaktivierungsstatus**.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disable-statuses-field-native-en-20261102.png" alt="Feld PO-Deaktivierungsstatus mit Dropdown-Pfeil und der Schaltfläche Apply"><figcaption><p>Das Feld PO-Deaktivierungsstatus und seine Schaltfläche Apply. Standardmäßig ist kein Status ausgewählt.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/settings-po-status-control-20261208-de.png" alt="Weitere Einstellungen für Rechnungen mit dem Feld PO-Deaktivierungsstatus und der Schaltfläche Anwenden"><figcaption><p>Wählen Sie unter PO-Deaktivierungsstatus die gewünschten Status aus und übernehmen Sie sie mit Anwenden.</p></figcaption></figure>
 
 ### **So erkennen Sie eine deaktivierte Bestellzeile**
 
@@ -28,22 +28,22 @@ Im [Bildschirm für den Bestellabgleich](https://docs.docbits.com/end-user-and-p
 1. Klicken Sie auf das Feld **PO-Deaktivierungsstatus**, um die verfügbaren Status zu öffnen.
 2. Wählen Sie die Kontrollkästchen der Status aus, die Ihr Prozess vom Abgleich ausschließt. Entfernen Sie ein Häkchen, um diesen Status aus der Auswahl zu nehmen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Dropdown PO-Deaktivierungsstatus mit allen elf Status-Kontrollkästchen und der Schaltfläche Apply"><figcaption><p>Die verfügbaren Status mit je einem Kontrollkästchen und die Schaltfläche Apply.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/settings-po-status-options-20261208-de.png" alt="Geöffnetes Dropdown PO-Deaktivierungsstatus mit den elf Statusoptionen"><figcaption><p>Öffnen Sie das Dropdown und markieren Sie die Status, die für diesen Dokumenttyp vom Abgleich ausgeschlossen werden sollen.</p></figcaption></figure>
 
-3. Klicken Sie auf **Apply**, um die Auswahl für diesen Dokumenttyp zu speichern. Allein das Öffnen des Dropdowns speichert keine Änderung.
+3. Klicken Sie auf **Anwenden**, um die Auswahl für diesen Dokumenttyp zu speichern.
 
 **Verfügbare Status**
 
 Das sind die Status der Bestellzeile, wie Ihr ERP sie liefert. Üblicherweise werden die Status deaktiviert, die bedeuten, dass die Bestellung nicht mehr abgerechnet werden kann, etwa Canceled, Deleted oder Closed. Status wie Open oder Partially Received bleiben normalerweise aktiviert, weil Rechnungen gegen sie abgeglichen werden.
 
-* Canceled
-* Deleted
-* Invoiced
-* Open
-* Partially Invoiced
-* Partially Received
-* Received
-* Rejected
-* Unapproved
-* Hold
-* Closed
+* Abgesagt (`Canceled`)
+* Gelöscht (`Deleted`)
+* In Rechnung gestellt (`Invoiced`)
+* Offen (`Open`)
+* Teilweise in Rechnung gestellt (`Partially Invoiced`)
+* Teilweise erhalten (`Partially Received`)
+* Erhalten (`Received`)
+* Abgelehnt (`Rejected`)
+* Nicht genehmigt (`Unapproved`)
+* on hold (`Hold`)
+* Geschlossen (`Closed`)

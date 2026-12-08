@@ -2,7 +2,7 @@
 
 Die Seite selbst heißt **Modell trainieren** (Train Model). Nur Administratoren können sie öffnen.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_model_training_overview-de.png" alt="Seite Modell trainieren eines Dokumenttyps mit Kennzahlen zu den Mustern, den Aktionen Import, Modell trainieren und Test-Klassifizierung sowie der Liste der Trainingsdokumente"><figcaption><p>Die Seite zeigt die Kennzahlen zu den Mustern, die Aktionen Import, Modell trainieren und Test-Klassifizierung sowie die Liste der Trainingsdokumente.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-model-training-20261208-de.png" alt="Modelltraining für einen Dokumenttyp mit den Aktionen Import, Modell trainieren und Test-Klassifizierung sowie der Tabelle mit Name und Aktionen"><figcaption><p>Die Seite Modell trainieren bündelt Import, Training und Test. Die Trainingsliste erscheint darunter.</p></figcaption></figure>
 
 ## Überblick
 

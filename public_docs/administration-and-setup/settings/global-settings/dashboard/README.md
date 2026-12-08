@@ -4,7 +4,7 @@
 
 Mit den Dashboard-Einstellungen steuern Administratoren, wie sich das DocBits-Dashboard für die Organisation verhält: wann Filter zurückgesetzt werden, wer Dokumente zuweisen oder neu starten darf, welche Statusfilter angeboten werden und wie lange gelieferte Bestellungen sichtbar bleiben. Änderungen wirken sich auf alle Benutzer der Organisation aus. Stimmen Sie sie daher mit den Personen ab, die täglich mit dem Dashboard arbeiten.
 
-<figure><img src="../../../../.gitbook/assets/dashboard-settings_1-de.png" alt="Dashboard-Einstellungen: Allgemein mit Filter zurücksetzen, automatischer Aktualisierung und Dashboard-Export sowie Exportverlauf"><figcaption><p>Die Dashboard-Einstellungen mit den Abschnitten Allgemein und Exportverlauf.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dashboard-general-20261208-de.png" alt="Dashboard-Einstellungen mit dem Abschnitt Allgemein, den Schaltern zum Zurücksetzen der Filter, der automatischen Aktualisierung, dem Datenexport und dem Exportverlauf"><figcaption><p>Der Schalter Dashboard-Daten exportieren befindet sich unter Allgemein. Darunter finden Sie den Exportverlauf.</p></figcaption></figure>
 
 ## Zugriff auf die Dashboard-Einstellungen
 
@@ -52,19 +52,19 @@ Um Dashboard-Daten zu exportieren, muss die Option **Dashboard-Daten exportieren
 
 * **Ausstehender Eingabezugriff (Tage)**: Legt fest, wie viele Tage eine Person, die im Aktivitätsprotokoll um eine Eingabe gebeten wurde, das Dokument schreibgeschützt öffnen kann; danach funktioniert der Link nicht mehr. Standard sind 14 Tage, und der Zugriff endet auch, sobald das Dokument weitergeht. Siehe [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Zurück zur Validierung (exportierte Dokumente)**: Ein Schalter, der erlaubt, exportierte Dokumente zur Validierung zurückzusenden, zum Beispiel um nach dem Export einen Wert zu korrigieren. Er ist standardmäßig aus.
-* **Fertige Dokumente sperren**: Der Hilfetext erklärt, dass fertige Dokumente nach dem Sperren nur noch archiviert oder auf einen Fehlerstatus gesetzt werden können. Workflows, die nach dem Export weiterlaufen müssen, verwenden den Status **Exportiert**.
+* **Abgeschlossene Dokumente sperren**: Der Hilfetext erklärt, dass fertige Dokumente nach dem Sperren nur noch archiviert oder auf einen Fehlerstatus gesetzt werden können. Workflows, die nach dem Export weiterlaufen müssen, verwenden den Status **Exportiert**.
 * **Fehlgeschlagene Exporte bis zur Wiederholung als Fehler behalten**: Behält bei einer inaktiven Exportkonfiguration, die von einem Workflow gestartet wurde, den **Exportfehler** bei, bis diese Konfiguration wieder erfolgreich exportiert. Ein bloßer Neustart des Exports hebt den Fehler nicht auf, wie im Hilfetext des Steuerelements erläutert.
 
-<figure><img src="../../../../.gitbook/assets/dashboard-settings_2-de.png" alt="Die Optionen Zuweisen an und Neustart im Abschnitt Aktion"><figcaption><p>Der Abschnitt Aktion steuert, wer Dokumente zuweisen und neu starten darf.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dashboard-actions-20261208-de.png" alt="Abschnitt Aktion mit Zuweisen an, Neustart, Zurück zur Validierung, Abgeschlossene Dokumente sperren und der Einstellung für fehlgeschlagene Exporte"><figcaption><p>Im Abschnitt Aktion legen Sie fest, wer zuweisen und neu starten kann und was mit exportierten oder abgeschlossenen Dokumenten passieren darf.</p></figcaption></figure>
 
 ## **Filter**
 
 Der **Statusfilter-Stil** steuert, welche Statusfilter das Dashboard anbietet: **Alle**, **Statisch** (eine kürzere, vordefinierte Liste) oder **Benutzerdefiniert** (die Status, die Sie auswählen und mit **Übernehmen** speichern). Die Schritte sind auf der Seite [Dashboard-Statusfilter](status-filter.md) beschrieben.
 
-<figure><img src="../../../../.gitbook/assets/dashboard-settings_5-de.png" alt="Der Abschnitt Filter mit Statusfilter-Stil und benutzerdefiniertem Statusfilter"><figcaption><p>Der Abschnitt Filter steuert Statusfilter-Stil und benutzerdefinierte Statusfilter.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dashboard-filters-20261208-de.png" alt="Abschnitt Filter der Dashboard-Einstellungen mit dem Auswahlfeld Statusfilter-Stil"><figcaption><p>Über Statusfilter-Stil legen Sie fest, welche Status im Dashboard als Filter angeboten werden.</p></figcaption></figure>
 
 ## Versand-Dashboard
 
-* **Sichtbarkeit gelieferter Bestellungen**: Die Anzahl der Tage, die gelieferte Bestellungen im Versand-Dashboard sichtbar bleiben. Geben Sie eine ganze Zahl von Tagen ein. Diese Einstellung ist nur relevant, wenn Ihre Organisation das Versand-Dashboard verwendet.
+* **Delivered Orders Visibility** (Sichtbarkeit gelieferter Bestellungen): Die Anzahl der Tage, die gelieferte Bestellungen im Versand-Dashboard sichtbar bleiben. Geben Sie eine ganze Zahl von Tagen ein. Diese Einstellung ist nur relevant, wenn Ihre Organisation das Versand-Dashboard verwendet.
 
-<figure><img src="../../../../.gitbook/assets/dashboard-settings_6-de.png" alt="Der Abschnitt Versand-Dashboard mit der Sichtbarkeit gelieferter Bestellungen"><figcaption><p>Der Abschnitt Versand-Dashboard steuert die Sichtbarkeit gelieferter Bestellungen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dashboard-shipping-20261208-de.png" alt="Versand-Dashboard mit der Einstellung Delivered Orders Visibility in Tagen"><figcaption><p>In Delivered Orders Visibility legen Sie fest, wie viele Tage gelieferte Bestellungen sichtbar bleiben.</p></figcaption></figure>

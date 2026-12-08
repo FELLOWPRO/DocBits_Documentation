@@ -42,8 +42,7 @@ Passende gespeicherte Tabellenregeln können die Tabellenextraktion für die bet
 
 Die Diagnoseanleitung [Welcher Extraktionspfad wurde verwendet?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) erklärt Tabs, Quellenkennzeichen und Protokolle. Die Seite [KI-Modell](ai-model.md) erläutert den Organisationsstandard und vorlagenbezogene Überschreibungen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction mit General, Classification Rules und AI Models sowie Document Splitting und Document Processing"><figcaption><p>General enthält Einstellungen zur Verarbeitung. AI Models ist hier sichtbar, weil das Modul aktiviert ist; die eigenen Klassifizierungsmodelle sind vom Selektor der Extraktionsstufe getrennt.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-20261208-de.png" alt="Klassifizierung und Extraktion mit den Reitern Allgemein, Klassifizierungsregeln und AI-Modelle sowie den Bereichen Aufteilung und Verarbeitung von Dokumenten"><figcaption><p>Unter Allgemein finden Sie die Einstellungen für die Aufteilung und Verarbeitung. Die beiden anderen Reiter verwalten Klassifizierungsregeln und KI-Modelle.</p></figcaption></figure>
 
 ## General
 
@@ -86,8 +85,7 @@ Nach einer erfolgreichen Aufteilung wird das Ausgangsdokument gelöscht, und die
 
 Zwei Schalter steuern, wie Beträge gegen Stammdaten und Bestellungen verglichen werden.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting mit Allow Rounding During Amount Comparison und Require Exact Match for Amount Comparison"><figcaption><p>Die beiden Schalter für den Betragsvergleich sind in diesem Beispiel ausgeschaltet. Prüfen Sie die beabsichtigte Regel, bevor Sie einen der Schalter ändern.</p></figcaption></figure>
-<!-- English source image: dbdc-193-amount-formatting-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-amount-20261208-de.png" alt="Betragsformatierung mit den Schaltern Rundung beim Betragsvergleich zulassen und Genaue Übereinstimmung für Betragsvergleich erforderlich"><figcaption><p>Hier legen Sie fest, ob DocBits beim Betragsvergleich runden darf oder exakt vergleichen soll.</p></figcaption></figure>
 
 | Allow Rounding | Require Exact Match | Zulässige Differenz beim Betragsvergleich |
 | --- | --- | --- |
@@ -110,8 +108,7 @@ Nur einer der beiden Schalter kann gleichzeitig aktiv sein; das Einschalten des 
 
 Sie können Tabellen aus Dokumenten extrahieren, indem Sie entweder **Table Extraction** oder **AI Table Extraction** einschalten. Eine trainierte Tabelle (ob KI-basiert oder manuell) ist immer mit einem bestimmten Lieferanten verknüpft.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Extraktionssteuerelemente für regelbasierte und KI-Tabellenextraktion, Vision-Modus, strukturierte Extraktion, ausgeblendete Felder und die KI-Modellauswahl"><figcaption><p>Der Selektor der Extraktionsstufe liegt unter General → Extraction.</p></figcaption></figure>
-<!-- English source image: dbdc-193-table-extraction-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-table-20261208-de.png" alt="Abschnitt Extraktion mit den Schaltern Tabelle Extraktion und AI-Tabellen-Extraktion"><figcaption><p>Die beiden Schalter aktivieren die regelbasierte beziehungsweise die KI-gestützte Tabellenextraktion. Die Einstellung für Vision wird darunter angezeigt.</p></figcaption></figure>
 
 **Table Extraction:** Aktiviert die regelbasierte Tabellenextraktion. Tabellen werden pro Lieferant im Validierungsbildschirm trainiert (*Go to table extraction view*).\
 Mehr zum Training erfahren Sie [hier](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
@@ -200,8 +197,7 @@ Hinweise:
 
 Die Liste der unterstützten **ZUGFeRD**-Versionen finden Sie [hier](../../global-settings/document-types/edi/zugferd/README.md).
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document mit dem Schalter Process Unsupported ZUGFeRD PDF"><figcaption><p>Die vier Eingabemodi.</p></figcaption></figure>
-<!-- English source image: dbdc-193-electronic-document-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-e-doc-20261208-de.png" alt="Abschnitt Elektronisches Dokument mit dem Schalter Nicht unterstützte ZUGFeRD PDF verarbeiten"><figcaption><p>Der Schalter steuert, ob DocBits auch nicht unterstützte ZUGFeRD-PDFs verarbeitet.</p></figcaption></figure>
 
 ## Klassifizierungsregeln
 
@@ -209,8 +205,7 @@ Der Tab **Classification Rules** listet die Regeln, die während der Verarbeitun
 
 Wechseln Sie zum Tab, indem Sie oben auf der Seite auf **Classification Rules** klicken.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules mit Search by column, Add und den Spaltenköpfen der Regeltabelle"><figcaption><p>Bestehende Regeln durchsuchen oder mit Add eine Regel vorbereiten.</p></figcaption></figure>
-<!-- English source image: dbdc-193-rules-list-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-rules-20261208-de.png" alt="Reiter Klassifizierungsregeln mit Spaltensuche, der Schaltfläche Hinzufügen und den Spalten Typ, Muster, Dokumenttyp, Unterdokumenttyp, Unterorganisation und Aktionen"><figcaption><p>Durchsuchen Sie die Regeltabelle nach Spalten oder öffnen Sie über Hinzufügen das Formular für eine neue Regel.</p></figcaption></figure>
 
 Die Tabelle hat eine Zeile pro Regel mit diesen Spalten:
 
@@ -278,8 +273,7 @@ Die Regel wird sofort aus der Liste entfernt. Das Löschen einer Regel ändert k
 
 Der Tab **AI Models** zeigt die individuell trainierten Modelle, die für die Dokumentklassifizierung verfügbar sind, und ihre Labels. Er erscheint nur, wenn das Modul für Modelle und Labels für Ihre Organisation aktiviert ist.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Tab AI Models ausgewählt, mit No Record Found in der aktuellen Organisation"><figcaption><p>AI Models ist ein optionaler Tab für eigene Klassifizierungsmodelle und Labels. In dieser Organisation hat das erfolgreiche Lesen der Liste keine Modelle ergeben; das beschreibt nicht die Einstellung der Extraktionsstufe.</p></figcaption></figure>
-<!-- English source image: dbdc-193-ai-models-empty-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-models-20261208-de.png" alt="Reiter AI-Modelle mit dem leeren Zustand Kein Datensatz gefunden"><figcaption><p>Der Reiter AI-Modelle zeigt die Klassifizierungsmodelle der Organisation. Gibt es keine Einträge, zeigt DocBits Kein Datensatz gefunden.</p></figcaption></figure>
 
 Ist für die Organisation kein eigenes Modell verfügbar, zeigt der Tab *No Record Found!*.
 

@@ -1,6 +1,6 @@
 # Allgemeine Lieferanteneinstellungen
 
-<figure><img src="../../../.gitbook/assets/supplier_general_settings-de.png" alt="Allgemeine Lieferanteneinstellungen"><figcaption><p>Deutscher Abschnitt „Allgemein“ mit zusätzlichen Einladungsfeldern für das Lieferantenportal. Konfigurierte Feldwerte sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-supplier-general-20261208-de.png" alt="Allgemeine Einstellungen des Lieferanten mit dem Schalter für zusätzliche Einladungsfelder und dem Abschnitt Status mit den Workflow- und Konfigurationsstatus"><figcaption><p>Unter Allgemein schalten Sie zusätzliche Einladungsfelder ein. Im Abschnitt Status legen Sie fest, welche Status das Lieferantenportal verwendet.</p></figcaption></figure>
 
 ### Übersicht
 
@@ -38,6 +38,8 @@ Der Abschnitt **Status** legt den Workflow fest, den eine Lieferantenregistrieru
 
 ### Lieferanten-ID-Gruppierung
 
+<figure><img src="../../../.gitbook/assets/settings-supplier-id-20261208-de.png" alt="Feld Lieferanten-ID-Gruppierung und die Schaltfläche Neue Gruppe erstellen"><figcaption><p>Über Neue Gruppe erstellen fügen Sie eine weitere Lieferanten-ID-Gruppe hinzu.</p></figcaption></figure>
+
 Verwenden Sie die **Lieferanten-ID-Gruppierung**, wenn derselbe Lieferant in Ihrem System unter mehreren Lieferanten-IDs erscheint (zum Beispiel nach einer Fusion oder über mehrere Werke hinweg). Alle IDs einer Gruppe werden im Lieferantenportal als ein einziger Lieferant behandelt.
 
 1. Geben Sie im Eingabefeld die Lieferanten-IDs durch Kommas getrennt ein (zum Beispiel `1001, 1002`).
@@ -66,6 +68,8 @@ Dieser Abschnitt zeigt die Richtlinien- und Datenschutzerklärung Ihres Lieferan
 Lassen Sie das Dokument vor dem Hochladen von Ihrer Rechtsabteilung prüfen und halten Sie es aktuell, wenn sich Ihre Richtlinien ändern.
 
 ### Referenzdokumente zur Lieferantenregistrierung
+
+<figure><img src="../../../.gitbook/assets/settings-supplier-reference-20261208-de.png" alt="Referenzdokumente zur Lieferantenregistrierung mit Upload und der Tabelle für Name, Dateityp und Aktionen"><figcaption><p>Über Upload stellen Sie ein Dokument für die Lieferantenregistrierung bereit.</p></figcaption></figure>
 
 Dieser Abschnitt enthält Dokumente, die Lieferanten bei der Registrierung unterstützen – zum Beispiel ein Formular zur USt-Registrierung oder eine Vorlage für eine Gewerbeerlaubnis. Hochgeladene Dokumente werden in einer Tabelle mit den Spalten **Name** und **Dateityp** aufgelistet.
 

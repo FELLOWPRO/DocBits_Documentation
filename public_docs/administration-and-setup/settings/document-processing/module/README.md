@@ -98,7 +98,7 @@ Der Touchless-Bericht zeigt, wie viele Dokumente ohne Bearbeitungseingriff durch
 
 Die vier Felder unter dem Schalter **Touchless Intelligence** werden angezeigt, solange **Analyse-Dashboard** eingeschaltet ist. Unter den Schaltern erinnert ein Hinweis daran, dass ein leeres Feld den Standard verwendet (70 %, 6 min, 40 pro Stunde, EUR). DocBits speichert ein Feld, sobald Sie es verlassen, und speichert keinen Wert, den es nicht verwenden kann: Eine rote Meldung unter dem Feld bedeutet, dass der Wert nicht gespeichert wurde. Ein Dezimalkomma oder -punkt wird akzeptiert.
 
-<figure><img src="../../../../.gitbook/assets/module-touchless-report-settings-en-20261109.png" alt="Der Schalter Touchless Intelligence der Karte Dashboards mit dem Hinweis „Leave a field empty to use the default (70 %, 6 min, 40 per hour, EUR)“ und den Feldern Touchless target (pure rate) mit Prozentzeichen, Minutes per AP intervention mit dem Suffix min, Cost per AP hour und Currency (ISO code)."><figcaption><p>Die Felder des Touchless-Berichts erscheinen unter dem Schalter Touchless Intelligence.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-touchless-module-20261208-de.png" alt="Modulseite Dashboards und Analysen mit Touchless Intelligence und den Feldern Touchless-Ziel, Minuten je Bearbeitung, Kosten je Stunde und Währung"><figcaption><p>Die Einstellungen für den Touchless-Bericht stehen in der Karte Dashboards unter Touchless Intelligence.</p></figcaption></figure>
 
 | Einstellung | Standard | Erlaubte Werte | Was sie steuert |
 |---------|---------|----------------|------------------|

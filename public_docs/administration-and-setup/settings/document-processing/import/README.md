@@ -127,7 +127,7 @@ Kann ein Anhang nicht importiert werden und ist für die Eingangsadresse die Opt
 1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protocol** den Eintrag **IMAP**.
 2. Geben Sie in **Email Server Setup** den Servernamen, den Port, die Verschlüsselung (**SSL** oder **TLS**), den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; Port 993 ist der übliche Port für IMAP über SSL, muss aber zu Ihrem Anbieter passen.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup mit Protokoll, Server, Port, Verschlüsselung, Kontozugangsdaten und Next"><figcaption><p>Füllen Sie die erforderlichen Server- und Kontofelder vor Next aus. Der Passwortbereich ist unkenntlich gemacht; in diesem Beispiel wurden keine Postfach-Zugangsdaten übermittelt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-email-import-wizard-20261208-de.png" alt="Erster Schritt der deutschen E-Mail-Server-Einrichtung mit Auswahl des Protokolls, Servername, Port, Verschlüsselung, Benutzername, E-Mail, Passwort und Weiter"><figcaption><p>Wählen Sie das Protokoll und füllen Sie die Server- und Anmeldefelder aus, bevor Sie auf Weiter klicken.</p></figcaption></figure>
 
 Das Kopiersymbol neben **Password** kopiert das eingegebene Passwort in die Zwischenablage. Mit **Cancel** oder dem Schließen-Symbol verlassen Sie diesen Assistenten für eine neue Verbindung, ohne sie zu speichern.
 

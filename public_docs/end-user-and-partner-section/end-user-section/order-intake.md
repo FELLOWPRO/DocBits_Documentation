@@ -41,9 +41,9 @@ La recepción de pedidos requiere la suscripción a **AI Workforce**.
 2. Active **Activar el panel de control de recepción de pedidos**. «Recepción de pedidos» aparece ahora en la barra lateral.
 3. Conceda al rol de los empleados acceso a la recepción de pedidos en **Ajustes › Grupos y Permisos** (los administradores siempre tienen acceso).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-es.png" alt="Ajustes de la recepción de pedidos en Settings › Module › Order &#x26; Finance; al final, la sección Exportación al ERP, aquí todavía sin exportación al ERP."><figcaption><p>Ajustes de la recepción de pedidos en Settings › Module › Order &#x26; Finance; al final, la sección Exportación al ERP, aquí todavía sin exportación al ERP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207-es.png" alt="La tarjeta Recepción de pedidos abierta en Ajustes › Módulo › Pedido y Finanzas con el interruptor de activación, Automatización, Requisitos del pedido, Umbrales de asignación y la sección Exportación al ERP."><figcaption><p>Ajustes de la recepción de pedidos en Ajustes › Módulo › Pedido y Finanzas; al final, la sección Exportación al ERP, aquí todavía sin exportación al ERP.</p></figcaption></figure>
 
-En la misma tarjeta, un administrador define cómo funciona el módulo. **Cada interruptor se guarda al instante** con una breve confirmación. Solo los números de **Umbrales de asignación** (y la tolerancia de precio) se guardan con **Save**. Mientras no active **Activar el panel de control de recepción de pedidos**, la tarjeta muestra únicamente una nota de que el módulo está desactivado y nada debajo del interruptor.
+En la misma tarjeta, un administrador define cómo funciona el módulo. **Cada interruptor se guarda al instante** con una breve confirmación. Solo los números de **Umbrales de asignación** (y la tolerancia de precio) se guardan con **Guardar**. Mientras no active **Activar el panel de control de recepción de pedidos**, la tarjeta muestra únicamente una nota de que el módulo está desactivado y nada debajo del interruptor.
 
 | Grupo | Ajuste | Qué hace |
 | --- | --- | --- |

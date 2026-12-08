@@ -36,9 +36,9 @@ Inicie sesión en la página de acceso de DocBits para entrar en su panel.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Página de inicio de sesión de DocBits abierta desde el servicio local"><figcaption></figcaption></figure>
 
-Active Doc Scan como administrador en **Settings → Document Processing → Module → Document Integration → Document Type**: active **Document scan**. Primero se abre un cuadro de suscripción; el interruptor permanece desactivado hasta que lo confirme. Solo los administradores de la organización pueden cambiar este ajuste. Sin el interruptor, el botón **Scan Document** no está disponible en el Dashboard.
+Active Doc Scan como administrador en **Ajustes → Procesamiento de documentos → Módulo → Integración de documentos → Tipo de Documento**: active **Escaneado de documentos**. Primero se abre un cuadro de suscripción; el interruptor permanece desactivado hasta que lo confirme. Solo los administradores de la organización pueden cambiar este ajuste. Sin el interruptor, el botón **Scan Document** no está disponible en el Dashboard.
 
-<figure><img src="../../../../.gitbook/assets/image (210).png" alt="Ajuste del módulo Doc Scan"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-es.png" alt="El interruptor Escaneado de documentos en la tarjeta Tipo de Documento de Ajustes → Módulo → Integración de documentos, activado."><figcaption><p>El interruptor <strong>Escaneado de documentos</strong> en la tarjeta Tipo de Documento.</p></figcaption></figure>
 
 ## Ajustes de red del FRITZ!Box
 

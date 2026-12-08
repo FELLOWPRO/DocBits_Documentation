@@ -8,13 +8,13 @@ La sección de **Orden de Envío de PO** proporciona un desglose del estado de e
 
 Para activar esta función:
 
-1. Ve a **Settings** → **Module** → **Order & Finance** (grupo **Document Processing** de la barra lateral). Solo los administradores pueden abrir esta página.
-2. Abre la tarjeta **Purchase Order** (*PO Matching & Validation*); está abierta al entrar.
+1. Ve a **Ajustes** → **Módulo** → **Pedido y Finanzas** (grupo **Procesamiento de documentos** de la barra lateral). Solo los administradores pueden abrir esta página.
+2. Abre la tarjeta **Orden de compra** (*Coincidencia y validación de órdenes de compra*); está abierta al entrar.
 3.  Activa el interruptor **PO Orden de envío**. Se guarda al instante y se aplica a toda la organización.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-es.png" alt="Sección Orden de compra en Ajustes → Procesamiento de documentos → Módulo con el interruptor PO Orden de envío" width="563"><figcaption><p>Ajustes → Procesamiento de documentos → Módulo → Orden de compra</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-es.png" alt="La página Pedido y Finanzas con la tarjeta Orden de compra abierta; PO Orden de envío es el tercer interruptor, debajo de Cuadro de mandos PO." width="563"><figcaption><p>Ajustes → Módulo → Pedido y Finanzas → Orden de compra</p></figcaption></figure></div>
 
-El interruptor solo añade el panel **PO Orden de envío** a la pantalla de Coincidencia de Orden de Compra; no modifica ningún dato y no tiene efecto en la exportación. El panel necesita datos de entrega de su ERP, por lo que permanece vacío sin ellos. La misma tarjeta contiene dos interruptores relacionados que funcionan con independencia de este: **PO dashboard** añade un panel Purchase Order al menú izquierdo y **Shipment Order Dashboard** añade un panel Shipment Order al menú izquierdo.
+El interruptor solo añade el panel **PO Orden de envío** a la pantalla de Coincidencia de Orden de Compra; no modifica ningún dato y no tiene efecto en la exportación. El panel necesita datos de entrega de su ERP, por lo que permanece vacío sin ellos. La misma tarjeta contiene dos interruptores relacionados que funcionan con independencia de este: **Cuadro de mandos PO** añade un panel Purchase Order al menú izquierdo y **Panel de órdenes de envío** añade un panel Shipment Order al menú izquierdo.
 
 ## **Dónde Aparece**
 

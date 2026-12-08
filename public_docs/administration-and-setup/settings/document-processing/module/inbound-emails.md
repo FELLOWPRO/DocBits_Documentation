@@ -56,9 +56,9 @@ El **Enrutamiento de documentos** decide adónde van los documentos importados: 
 
 ### Método 2 — Reenviar correos a DocBits (Correos entrantes)
 
-Este método requiere que primero esté activado el interruptor **Inbound Emails**. Vaya a **Settings → Document Processing → Module → Document Integration**, abra la tarjeta **Document Type**, busque **Inbound Emails** y active el interruptor. El interruptor se guarda al instante.
+Este método requiere que primero esté activado el interruptor **Correos electrónicos entrantes**. Vaya a **Ajustes → Procesamiento de documentos → Módulo → Integración de documentos**, abra la tarjeta **Tipo de Documento**, busque **Correos electrónicos entrantes** y active el interruptor. El interruptor se guarda al instante.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Activación del interruptor Inbound Emails"><figcaption><p>Active <strong>Inbound Emails</strong> en Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-es.png" alt="El interruptor Correos electrónicos entrantes en la tarjeta Tipo de Documento de Ajustes → Módulo → Integración de documentos, activado."><figcaption><p>Active <strong>Correos electrónicos entrantes</strong> en Ajustes → Procesamiento de documentos → Módulo → Integración de documentos.</p></figcaption></figure>
 
 Una vez activado, aparece una sección **Inbound Emails** en **Settings → Document Processing → Import**. Contiene todo lo necesario para recibir documentos reenviados:
 

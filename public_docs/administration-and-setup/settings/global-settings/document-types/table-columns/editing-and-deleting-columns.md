@@ -25,7 +25,9 @@ Os indicadores passam a valer para documentos enviados ou reiniciados **depois**
 Há duas formas:
 
 * Clique no título na lista, altere o texto na janela *Update title* e pressione Enter.
-* Clique no ícone de tradução na coluna *Actions* para abrir a caixa de diálogo *Update translation key*. Ela mostra o *Column name* (somente leitura), o *Title* e a *Translation Key* (somente leitura, com um botão **Auto-Generate**), e os botões **Back** e **Update**. Uma mensagem de confirmação aparece após **Update**.
+* Clique no ícone de tradução na coluna *Actions* para abrir a caixa de diálogo *Atualizar chave de tradução*. Ela mostra o *Nome da coluna* (somente leitura), o *Título* e a *Chave de tradução* (somente leitura, com um botão de geração automática), e os botões **Voltar** e **Atualizar**. Uma mensagem de confirmação aparece após **Atualizar**.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207-pt.png" alt="Caixa de diálogo Atualizar chave de tradução da coluna ITEM_NUMBER com Nome da coluna, Título e Chave de tradução e os botões Voltar e Atualizar"><figcaption><p>A caixa de diálogo <strong>Atualizar chave de tradução</strong>.</p></figcaption></figure>
 
 O ícone de informações ao lado mostra qual rótulo está em vigor no momento e de onde ele vem. Somente o rótulo muda; o *Column name* técnico permanece o mesmo, de modo que scripts, mapeamentos de exportação e regras treinadas continuam funcionando.
 
@@ -37,8 +39,10 @@ Não é possível. Oculte a coluna (ou exclua-a, se for sua) e adicione uma nova
 
 A ação de exclusão só é oferecida para colunas criadas pela sua organização. As colunas padrão não podem ser excluídas; oculte-as em vez disso.
 
-1. Abra o menu de três pontos na coluna *Actions* e escolha **Delete**. A entrada não existe para colunas padrão.
+1. Abra o menu de três pontos na coluna *Actions* e escolha **Excluir**. A entrada não existe para colunas padrão.
 2. A coluna é excluída imediatamente. Não há caixa de diálogo de confirmação, portanto confira a linha antes de clicar.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207-pt.png" alt="Lista Colunas da tabela com o menu de três pontos de uma linha aberto, com a entrada Excluir"><figcaption><p>O menu de três pontos de uma coluna oferece <strong>Excluir</strong>.</p></figcaption></figure>
 
 O que acontece:
 

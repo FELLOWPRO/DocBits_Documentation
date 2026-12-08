@@ -11,18 +11,18 @@ Adicione uma coluna quando um valor precisar ser capturado por item de linha e a
 ## Etapas
 
 1. Abra **Settings → Document Processing → Document Types** e clique na ligação **Tables** no rodapé do cartão do tipo de documento. A página chama-se *Table columns* e está disponível apenas para administradores.
-2. Clique em **Add new table column**.
+2. Clique em **Adicionar nova coluna de tabela**.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Caixa de diálogo Add new table column com Title, Is column required, Select column type e Select Table"><figcaption><p>Add new table column</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207-pt.png" alt="Caixa de diálogo Adicionar nova coluna de tabela com Título, A coluna é obrigatória?, Selecione o tipo de coluna e Selecionar tabela e os botões Cancelar e Prosseguir"><figcaption><p>Adicionar nova coluna de tabela</p></figcaption></figure>
 
 3. Preencha a caixa de diálogo:
 
 | Campo | O que informar |
 |---|---|
-| **Title** | Rótulo que o usuário vê na tela de validação, por exemplo `Cost Centre`. Use apenas letras e números (a dica da caixa de diálogo diz *Only use Words and numbers*). Os espaços tornam-se sublinhados; trémas e hífenes são rejeitados. O DocBits deriva dele o *Column name* técnico em maiúsculas (`COST_CENTRE`). |
-| **Is column required?** | Marque quando o documento não puder ser aprovado enquanto a coluna estiver vazia em qualquer linha. |
-| **Select column type** | Consulte a lista de tipos acima. |
-| **Select Table** | A tabela que receberá a coluna. Pré-selecionada quando o tipo de documento tem uma ou duas tabelas. |
+| **Título** | Rótulo que o usuário vê na tela de validação, por exemplo `Cost Centre`. Use apenas letras e números (a dica da caixa de diálogo diz *Use apenas palavras e números*). Os espaços tornam-se sublinhados; trémas e hífenes são rejeitados. O DocBits deriva dele o *Column name* técnico em maiúsculas (`COST_CENTRE`). |
+| **A coluna é obrigatória?** | Marque quando o documento não puder ser aprovado enquanto a coluna estiver vazia em qualquer linha. |
+| **Selecione o tipo de coluna** | Consulte a lista de tipos acima. |
+| **Selecionar tabela** | A tabela que receberá a coluna. Pré-selecionada quando o tipo de documento tem uma ou duas tabelas. |
 
 4. Clique em **Prosseguir**. Uma caixa de confirmação lembra que a nova coluna vale para **todos os documentos futuros de todos os fornecedores**, não apenas para o documento aberto.
 

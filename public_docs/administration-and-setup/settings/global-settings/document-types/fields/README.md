@@ -2,7 +2,7 @@
 
 A página **Configurações de campos** de um tipo de documento lista todos os campos que o DocBits extrai ou armazena para esse tipo. Aqui você decide quais campos a validação exige e quanta confiança de reconhecimento cada um precisa ter. Abra a página no cartão do tipo de documento: **Configurações → Processamento de documentos → Tipos de documentos** e, em seguida, **Campos** no cartão.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pt.png" alt="Página de configurações de campos do tipo de documento Fatura"><figcaption><p>A página de configurações de campos do tipo de documento Fatura. Os interruptores e limites de uma linha aplicam-se somente a esse campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pt.png" alt="Página Configurações de campo do tipo de documento Fatura: controles deslizantes OCR e Pontuação de correspondência e o botão Restaurar padrões no topo, abaixo o grupo Detalhes da fatura com uma linha por campo e as colunas Obrigatório, Somente leitura, Escondido, Forçar validação, Conta como correção, Usar IA, OCR, Pontuação e Fórmula"><figcaption><p>A página <strong>Configurações de campo</strong> do tipo de documento Fatura. Os interruptores e limites de uma linha aplicam-se somente a esse campo.</p></figcaption></figure>
 
 ## Visão geral
 
@@ -36,6 +36,14 @@ A caixa de seleção no cabeçalho das colunas **OBRIGATÓRIO**, **Somente leitu
 Não existe uma caixa de diálogo de edição para um campo existente. Altere o nome de exibição na célula **Campos** da linha, altere os interruptores e limites na mesma linha e clique em **Salvar configurações**. O nome e o tipo de dados de um campo existente não podem ser alterados; para obter outro nome ou tipo, crie um novo campo.
 
 Para mover campos para outro grupo, marque-os na primeira coluna e escolha **Reatribuir Grupo de Campo** no menu do cabeçalho da tabela; depois, selecione o grupo de destino.
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-pt.png" alt="Configurações de campo com a lista Usar IA da linha Número da fatura aberta, com Padrão solicitado, Sim solicitado e Não não solicitado"><figcaption><p>A lista <strong>Usar IA</strong> de uma linha de campo oferece <strong>Padrão</strong>, <strong>Sim</strong> e <strong>Não</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-pt.png" alt="Caixa de diálogo Atualizar chave de tradução do campo invoice_id com Nome do campo, Título e Chave de tradução e os botões Voltar e Atualizar"><figcaption><p>O ícone de tradução no fim da linha abre <strong>Atualizar chave de tradução</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-reassign-group-20261207-pt.png" alt="Caixa de diálogo Reassign Fields Group com a lista Select Group e os botões Voltar e Salvar"><figcaption><p><strong>Reatribuir Grupo de Campo</strong> move os campos marcados para outro grupo. A caixa de diálogo ainda aparece com o título em inglês.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-pt.png" alt="Caixa de diálogo Detalhes do tipo de documento para um novo grupo de campos com Nome, Título, Cancelar e Salvar"><figcaption><p><strong>Criar novo grupo</strong> pede um nome sem espaços e um título.</p></figcaption></figure>
 
 ## Tipos de documentos com subtipos
 

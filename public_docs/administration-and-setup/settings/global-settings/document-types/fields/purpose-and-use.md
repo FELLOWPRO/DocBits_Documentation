@@ -4,7 +4,7 @@ As **Configurações de campos** controlam, por tipo de documento, como cada cam
 
 Abra a página em **Configurações → Processamento de documentos → Tipos de documentos** e selecione **Campos** no cartão do tipo de documento.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-pt.png" alt="Página de configurações de campos do tipo de documento Fatura"><figcaption><p>Configurações de campos do tipo de documento Fatura: uma linha por campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pt.png" alt="Página Configurações de campo do tipo de documento Fatura com os controles deslizantes de reconhecimento no topo e o grupo Detalhes da fatura com uma linha por campo"><figcaption><p>Configurações de campo do tipo de documento Fatura: controles deslizantes de reconhecimento no topo, uma linha por campo abaixo.</p></figcaption></figure>
 
 ## Quando alterar as configurações de campos
 

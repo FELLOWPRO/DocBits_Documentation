@@ -6,14 +6,14 @@ As alterações feitas no Layout Builder só entram em vigor depois de salvas. A
 
 Depois de editar o layout, selecione **Salvar** no canto superior direito do cabeçalho, ou pressione **Ctrl+S** (**Cmd+S** no Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-pt.png" alt="Cabeçalho do Layout Builder com os seletores de layout à esquerda e o botão Salvar e os ícones de ação do layout à direita"><figcaption>O botão **Salvar** fica no canto superior direito do Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-pt.png" alt="Cabeçalho do Construtor de Layout com o nome do layout, o Tipo de documento e o Tipo de layout à esquerda e, à direita, os botões de ícone Gerar modelo automaticamente, Desfazer, Refazer, Editar JSON, Copiar JSON, Configurações de layout e o botão Salvar esmaecido"><figcaption><p>O cabeçalho do Construtor de Layout sem alterações: <strong>Salvar</strong> está esmaecido.</p></figcaption></figure>
 
 Enquanto você trabalha, o cabeçalho mostra o estado das suas alterações:
 
 - **Salvar** fica esmaecido enquanto o layout não for alterado — não há nada a guardar.
 - **Alterações não salvas** aparece assim que você modifica o layout, inclusive ao renomeá-lo. **Salvar** fica então disponível.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-pt.png" alt="Cabeçalho do Layout Builder com a indicação Alterações não salvas ao lado do botão Salvar"><figcaption>A indicação **Alterações não salvas** aparece enquanto o layout ainda não foi salvo.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-pt.png" alt="Cabeçalho do Construtor de Layout com a indicação Alterações não salvas ao lado dos botões de ícone, com Desfazer disponível e Salvar ativo"><figcaption><p>A indicação <strong>Alterações não salvas</strong> aparece enquanto o layout ainda não foi salvo.</p></figcaption></figure>
 
 Após salvar com êxito, a indicação é substituída pela hora em que o layout foi salvo pela última vez.
 
@@ -51,16 +51,16 @@ As outras ações de layout são botões de ícone separados ao lado de **Salvar
 **Gerar modelo automaticamente** e **Use default template** substituem a disposição no construtor. Verifique o resultado antes de selecionar **Salvar**.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-pt.png" alt="Cabeçalho do Layout Builder com os ícones de ação do layout ao lado do botão Salvar"><figcaption>As ações do layout no cabeçalho.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-pt.png" alt="Caixa de diálogo Configurações de layout com as quatro caixas de seleção Mostrar índice da guia, Gerar índice de tabulação automaticamente, Desativar extração e Contador de tempo gasto na validação"><figcaption><p>A caixa de diálogo <strong>Configurações de layout</strong>.</p></figcaption></figure>
 
 ### Configurações de layout
 
 **Configurações de layout** abre uma pequena caixa de diálogo com caixas de seleção para todo o layout:
 
-- **Show Tab Index** — mostra o número do índice de tabulação nos campos do construtor, para você verificar a ordem de tabulação. É um auxílio de exibição para a edição.
-- **Auto generate tab index** — os índices de tabulação são atribuídos automaticamente aos campos de entrada, em ordem sequencial.
-- **Disable Extraction** — oculta a caixa cinza de confirmação da extração na tela de validação de campos.
-- **Validation time spent counter** — mostra um contador de tempo gasto na vista de validação.
+- **Mostrar índice da guia** — mostra o número do índice de tabulação nos campos do construtor, para você verificar a ordem de tabulação. É um auxílio de exibição para a edição.
+- **Gerar índice de tabulação automaticamente** — os índices de tabulação são atribuídos automaticamente aos campos de entrada, em ordem sequencial.
+- **Desativar extração** — oculta a caixa cinza de confirmação da extração na tela de validação de campos.
+- **Contador de tempo gasto na validação** — mostra um contador de tempo gasto na vista de validação.
 
 Lembre-se de selecionar **Salvar** depois de alterar uma configuração.
 

@@ -2,7 +2,7 @@
 
 Abra **Configurações → Processamento de documentos → Tipos de documentos** e selecione **Campos** no cartão do tipo de documento. As imagens mostram campos da Fatura; identificadores técnicos como `invoice_id` permanecem inalterados. Uma alteração vale apenas para este tipo de documento.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-pt.png" alt="Configurações de campos para as propriedades obrigatório, somente leitura, escondido e forçar validação."><figcaption><p>Configurações de campos para as propriedades obrigatório, somente leitura, escondido e forçar validação.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pt.png" alt="Configurações de campo do tipo de documento Fatura com as colunas Obrigatório, Somente leitura, Escondido, Forçar validação, Conta como correção, Usar IA, OCR e Pontuação"><figcaption><p>As configurações de campo: Obrigatório, Somente leitura, Escondido, Forçar validação e os demais controles são colunas da linha do campo.</p></figcaption></figure>
 
 ## Encontrar um campo e alterar as suas propriedades
 
@@ -10,7 +10,7 @@ Abra **Configurações → Processamento de documentos → Tipos de documentos**
 2. Localize a linha do campo. Por exemplo, **Número da fatura** tem o nome técnico `invoice_id`.
 3. Ajuste os controles dessa linha e selecione **Salvar configurações**. O mesmo botão de salvar está disponível acima e abaixo da tabela.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-pt.png" alt="Configurações de campos filtradas por invoice_id, com OCR e pontuação de correspondência visíveis."><figcaption><p>Configurações de campos filtradas por invoice_id, com OCR e pontuação de correspondência visíveis.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-pt.png" alt="Configurações de campo filtradas por invoice_id: resta somente a linha Número da fatura, com Usar IA, OCR e Pontuação visíveis"><figcaption><p>Configurações de campo filtradas por invoice_id, com OCR e pontuação de correspondência visíveis.</p></figcaption></figure>
 
 | Controle | Para que serve |
 | --- | --- |

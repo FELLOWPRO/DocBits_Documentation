@@ -2,7 +2,7 @@
 
 ## Überblick
 
-Der Schalter **Auto Export if PO matched 100%** legt fest, ob der **Auto Match** im Bildschirm für den Bestellabgleich die Rechnung auch exportieren darf. Es ist ein organisationsweiter Schalter, der ausgeschaltet ist, bis Sie ihn einschalten. Die Bestellung dient nur als Vergleichsgrundlage; diese Einstellung exportiert nicht die Bestellung selbst.
+Der Schalter **Automatischer Export, wenn PO zu 100% übereinstimmt** legt fest, ob der **Auto Match** im Bildschirm für den Bestellabgleich die Rechnung auch exportieren darf. Es ist ein organisationsweiter Schalter, der ausgeschaltet ist, bis Sie ihn einschalten. Die Bestellung dient nur als Vergleichsgrundlage; diese Einstellung exportiert nicht die Bestellung selbst.
 
 ## Was bewirkt sie?
 
@@ -21,10 +21,10 @@ Weniger manuelle Schritte für Rechnungen, die vollständig zu ihrer Bestellung 
 ## Verwendung
 
 1. **Funktion aktivieren:**
-   * Öffnen Sie **Einstellungen** → **Modul** → **Order & Finance** → **Purchase Order** (Seitenleistengruppe **Dokumentenverarbeitung**). Nur Administratoren können diese Seite öffnen.
-   * Aktivieren Sie **Auto Export if PO matched 100%** mit dem Schalter. Er wird sofort gespeichert; es gibt keine Schaltfläche **Save**.
+   * Öffnen Sie **Einstellungen** → **Module** → **Bestellung & Finanzen** → **Bestellung** (Seitenleistengruppe **Dokumentenverarbeitung**). Nur Administratoren können diese Seite öffnen.
+   * Aktivieren Sie **Automatischer Export, wenn PO zu 100% übereinstimmt** mit dem Schalter. Er wird sofort gespeichert; es gibt keine Schaltfläche **Speichern**.
 
-<figure><img src="../../../../.gitbook/assets/po-match-100.png" alt="Der Schalter Auto Export if PO matched 100% auf der Karte Purchase Order"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-de.png" alt="Die Seite Bestellung &amp; Finanzen mit der geöffneten Karte Bestellung; Automatischer Export, wenn PO zu 100% übereinstimmt ist der erste Schalter."><figcaption><p><strong>Automatischer Export, wenn PO zu 100% übereinstimmt</strong> ist der erste Schalter der Karte Bestellung.</p></figcaption></figure>
 
 2. **Verarbeitung überwachen:**
    * Öffnen Sie den Bildschirm für den Bestellabgleich einer Rechnung und prüfen Sie Abgleich- und Exportstatus.

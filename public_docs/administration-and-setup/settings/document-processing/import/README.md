@@ -10,16 +10,16 @@
 | 到达您拥有的邮箱（IMAP 或 Microsoft 365） | [Email Import](#email-import) |
 | 可由获批的发件人直接发送到 DocBits 地址 | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-zh-20261109.png" alt="导入设置页面，包含 Import Pipeline 示意图、带 New 按钮的 FTP Import 列表以及带 New 按钮的 Email Import 列表"><figcaption><p>导入页面: 只读的 Import Pipeline 示意图、FTP Import 列表和 Email Import 列表，各自带有自己的 <strong>New</strong> 按钮。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-settings-overview-zh-20261109.png" alt="导入设置页面，包含带 New 按钮的 FTP Import 列表以及带 New 按钮的 Email Import 列表"><figcaption><p>导入页面：FTP Import 列表和 Email Import 列表，各自带有自己的 <strong>New</strong> 按钮。</p></figcaption></figure>
 
 ## 如何访问
 
 1. 依次转到 **Settings** → **Document Processing** → **Import**。
-2. 展开所需的部分。**FTP Import** 和 **Email Import** 各自带有自己的 **New** 按钮。
+2. 展开所需的部分。**FTP Import** 和 **Email Import** 各自带有自己的 **New** 按钮。只有在为您的组织启用了入站电子邮件选项时，才会显示 **Inbound Emails** 部分（参见 [Inbound Emails](#inbound-emails)）。
 
-## Import Pipeline
+## 查看导入流程
 
-**Import Pipeline** 是 FTP/SFTP 路由拓扑的只读示意图，包括源区域和目标区域。更改任何连接之前，请先检查显示的所有提示信息。**Email** 管道选项卡目前显示即将推出的消息。
+右上角的 **View import flow** 按钮会打开 **Settings** → **System & Administration** → **Infrastructure** 的 **Import channels** 选项卡。它以只读方式概览您已配置的 FTP 文件夹和电子邮件收件箱，包括每个是否处于启用状态。那里的 **Edit** 按钮会带您回到此页面。参见[基础设施](../../infrastructure.md#import-channels)。
 
 ## FTP Import
 
@@ -33,38 +33,62 @@
 
 ### 添加新连接
 
-1. 在 **FTP Import** 中点击 **New**。
-2. 输入连接设置。新表单起初为 **SFTP** 和端口 **22**；当您的服务器使用其他协议或端口时，请替换这些值。
+在 **FTP Import** 中点击 **New**。连接通过三步向导创建（**Server Configuration**、**Options**、**Config**）。使用 **Next** 和 **Back** 在步骤之间切换；**Save** 仅在最后一步可用。必填字段以星号标记。**Cancel** 或关闭图标会在不保存的情况下离开向导。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="新建 FTP 连接表单，显示 SFTP、端口 22、目录字段、重试设置以及 Save 和 Cancel"><figcaption><p>输入服务器和登录详细信息，然后检查目录、路由和重试设置。密码和 API 密钥字段已被遮盖；此示例尚未保存。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="新建 FTP 连接向导，显示 SFTP、端口 22 和目录字段"><figcaption><p>FTP 连接向导。密码和 API 密钥字段已被遮盖；此示例尚未保存。</p></figcaption></figure>
 
-* **Type**、**Server name**、**Port**、**Username** 和 **Password** 用于识别并验证服务器连接。
-* **Primary Directory** 设置基础目录。**Import Directory** 选择要处理的文件夹；保存连接后才能选择文件夹。
-* **Document Type** 和 **Sub-Organizations** 控制分配。**File name matching patterns** 限定考虑哪些文件名。
-* **Archive after Import** 可将已处理的文件移动到指定的归档目录。**Include Subfolder Files** 将处理扩展到子文件夹。
-* **Retry interval (min)**、**Retry duration (hours)** 和 **Notification emails (comma-separated)** 控制重试和通知行为。图示的默认值为 60 分钟和 48 小时。
-* **API Key** 使用组织现有的应用订阅密钥。眼睛图标显示或隐藏该密钥；复制图标将其复制到剪贴板。这些控件不会创建新密钥。请对其保密；不要将其包含在截图或支持消息中。
+**步骤 1：Server Configuration**
 
-使用 **Cancel** 或关闭图标可以在不保存的情况下离开新连接表单。
+* **Type**：传输协议（**FTP**、**FTPS** 或 **SFTP**）。默认：**SFTP**。请选择您的服务器提供方要求的协议。普通 FTP 以未加密方式发送数据，因此只要服务器支持，就请使用 SFTP 或 FTPS。
+* **Port**：默认 **22**（标准 SFTP 端口）。当您的服务器使用其他端口时请更改，例如常用的 FTP 端口 21 或 FTPS 端口 990。向导会显示包含此说明的 **Connection Tip**。
+* **Server name**：服务器的主机名或地址。
+* **Username** 和 **Password**：服务器上技术账户的登录信息。请使用只能看到导入文件夹的专用账户。
+* **Ignore certificate**（仅适用于 **FTP** 和 **FTPS**）：跳过对服务器安全证书的检查。默认：关闭。仅当服务器使用您信任的自签名证书时才开启；开启后将失去对伪造服务器的防护。
 
-3. 检查各项值，当连接可以创建时点击 **Save**。
-4. 在已保存行的 **Actions** 菜单中，当允许导入运行时选择 **Activate**。
+**步骤 2：Options**
+
+* **Primary Directory**：服务器上的基础目录。
+* **Import Directory**：DocBits 读取的文件夹。文件夹列表从服务器加载，因此只有在连接保存之后才可用。请先保存连接，然后打开 **Edit** 选择该文件夹。
+* **Include Subfolder Files**：同时读取子文件夹中的文件。默认：关闭。
+* **After Import** 决定文件被导入后如何处理。两个选项互相排斥：
+  * **Archive after Import** 会将文件移动到您选择的 **Archive directory**。推荐使用，因为您随时可以检查原件。开启 **Include Subfolder Files** 时，归档目录不得位于导入文件夹内，否则向导会显示错误。
+  * **Delete after Import** 会从服务器上删除文件并显示警告。仅当源系统自己保留了副本时才使用，因为之后无法再从服务器恢复该文件。
+  * 如果两者都未开启，文件保持在原处。
+* **Document Type**：分配给已导入文件的文档类型。
+* **File name matching patterns**：限定要导入的文件名。留空则考虑所有文件。
+* **Retry interval (min)** 和 **Retry duration (hours)**：DocBits 多久重试一次失败的连接以及重试多长时间。默认值：**60** 分钟和 **48** 小时。允许的值：5 至 1440 分钟和 1 至 168 小时。如果在重试期限过去后仍未成功，DocBits 会自动停用该连接，并在您再次打开它时显示包含最后一次连接错误的提示。
+* **Notification emails (comma-separated)**：接收连接问题通知的地址，例如自动停用。无效地址在保存时会被拒绝。
+
+**步骤 3：Config**
+
+* **Sub-Organizations**：将已导入的文档分配给子组织。
+* **API Key**：您组织现有的应用订阅密钥。眼睛图标显示或隐藏该密钥；**Copy** 将其复制到剪贴板。这些控件不会创建新密钥。请对其保密；不要将其包含在截图或支持消息中。
+* 对于已保存的连接，步骤 3 还提供 **Test connection**（立即检查登录）和 **Import**（立即开始导入；请谨慎使用）。
+
+点击 **Save** 创建连接。在已保存行的 **Actions** 菜单中，当允许导入运行时选择 **Activate**。
+
+### FTP Import Log
+
+**FTP Import** 中 **New** 旁边的日志按钮会打开所有 FTP 连接的 **Import Log**。它列出每个文件及其状态（**Completed**、**Failed** 或处理中）、所到达的步骤、文件名、源路径和目标路径、所属连接（配置）、创建时间以及错误（如有）。使用状态筛选和搜索栏缩小列表范围。在重试导入之前，请先查看错误列。
 
 ### FTP 的操作
 
-已保存连接的 **Actions** 菜单提供:
+已保存连接的 **Actions** 菜单提供：
 
-* **Test Connection**: 联系配置的服务器以检查连接。
-* **Connection Logs**: 查看连接尝试和错误。
-* **Activate/Deactivate**: 为此连接启用或停止自动处理。
-* **Edit**: 更改其配置。
-* **Delete**: 删除该连接。
+* * **Test connection**：联系配置的服务器以检查连接。
+* **Connection Logs**：查看连接尝试和错误。
+* **Import Log**：显示此连接已导入的文件。
+* **Activate/Deactivate**：为此连接启用或停止自动处理。
+* **Edit**：更改其配置。
+* **Delete**：删除该连接。
 
 测试、激活、编辑和删除会影响真实连接。使用这些操作之前，请确认所选行和组织。
 
 ## Email Import
 
-已连接的邮箱与下文教程中描述的 DocBits 入站电子邮件地址是分开的。请选择适合您流程的方法。
+已连接的邮箱与 [Inbound Emails](#inbound-emails) 中描述的 DocBits 入站电子邮件地址是分开的。请选择适合您流程的方法。
+
+列表按连接显示用户名、电子邮件地址、共享电子邮件地址、协议、加密方式、子组织、文件夹、文档路由、最后更改者（**Updated By**）以及更改时间（**Last Modified On**）。介绍文字链接到 DocBits 网站上的更多信息。
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Email Import 表格，带有 New、导入日志图标和邮箱配置列"><figcaption><p>使用 New 创建邮箱连接，或使用日志图标查看导入。此示例中现有连接行和信息链接已被遮盖。</p></figcaption></figure>
 
@@ -95,7 +119,7 @@
 ### 添加新的 IMAP 连接
 
 1. 在 **Email Import** 中点击 **New**，并在 **Protocol** 下选择 **IMAP**。
-2. 在 **Email Server Setup** 中，输入服务器名称、端口、加密方式、用户名、电子邮件地址和密码。使用您的邮件提供商要求的值；显示的 993 是端口示例，不是已完成的设置。
+2. 在 **Email Server Setup** 中，输入服务器名称、端口、加密方式（**SSL** 或 **TLS**）、用户名、电子邮件地址和密码。使用您的邮件提供商要求的值；993 是常用的 IMAP over SSL 端口，但必须与您的提供商一致。
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup，包含协议、服务器、端口、加密、账户凭据和 Next"><figcaption><p>在点击 Next 之前填写所需的服务器和账户字段。密码区域已被遮盖；此示例未提交任何邮箱凭据。</p></figcaption></figure>
 
@@ -140,12 +164,22 @@
 
 ## Inbound Emails
 
-下文的两个教程截图显示入站 DocBits 地址及其日志。这与上文的邮箱连接是分开的。
+Inbound Emails 是接收文档最简单的方式：每个组织都有自己的 DocBits 接收地址，任何您批准的人都可以向它发送文档。无需登录邮箱。这与上文的邮箱连接是分开的。
 
-* 使用 **E-Mail** 旁的复制图标复制为当前组织和环境显示的接收地址。
-* **Add** 在表单中插入另一个允许的发件人行。选择其发件人和任何预期的子组织，然后使用 **Save** 保存配置。仅添加一行并不会保存它。
-* **Logs** 打开入站电子邮件日志。**Errors** 筛选错误；**Inbound** 和 **Outbound** 选择消息方向。
-* 使用折叠箭头展开日志行以检查附件详细信息。追踪 ID 旁的复制图标会复制该 ID 以便排查。当入站行提供 **Original email** 时，它会将选定的原始邮件下载为 `.eml` 文件；它不会重试导入。
+只有在为您的组织开启了 Inbound Emails 选项时，才会显示 **Inbound Emails** 部分。管理员可以在组织的模块设置（**Document Integration**）中启用它；如果您没有看到该部分，请联系您的管理员或 DocBits 支持团队。
+
+* **Info / E-Mail**：当前组织和环境的接收地址。复制图标会复制它。请完全使用此处显示的地址。
+* **Senders**：开启后将该地址限制为获批的发件人。来自未获批发件人的邮件会被拒绝，并在日志中显示为错误。使用 **Add new** 列出另一个获批的发件人，并可选择分配子组织。使用其删除按钮移除一行。
+* **Receiver**：开启后可为此组织输入接收方地址。开关开启时，地址字段不得为空。
+* **Notify sender** 和 **Notify sender on receipt**：向发件人发送自动消息的开关（第二个在收到邮件时发送）。在新设置中两者默认均为关闭；仅当发件人应收到自动邮件时才开启。
+* **Notify error recipients**：开启后，输入会被告知导入失败的地址。
+* **Save** 存储配置。仅添加一行或更改开关并不会保存。**Logs** 打开入站电子邮件日志。
+
+在日志中，**Errors** 仅显示失败的消息，**Inbound** 和 **Outbound** 选择消息方向，搜索栏用于缩小列表范围。使用箭头展开某一行，可查看每个附件的状态、创建的文档以及失败原因。追踪 ID 旁的复制图标会复制该 ID 以便排查。当入站行提供 **Original email** 时，它会将选定的原始邮件下载为 `.eml` 文件；它不会重试导入。
+
+<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="允许的发件人已保存，通知已关闭"><figcaption><p>允许的发件人已保存，通知已关闭</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="导入失败，包含附件、原因和追踪"><figcaption><p>导入失败，包含附件、原因和追踪</p></figcaption></figure>
 
 ## 视频教程: 收件箱与错误排查
 
@@ -155,13 +189,9 @@
 
 [观看带字幕和章节导航的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/zh.html)
 
-视频在一个演示组织中展示了 DocBits 入站地址（与已连接的邮箱不同）。要点：
+视频展示了 DocBits 入站地址（与已连接的邮箱不同）。要点：
 
 * 检查显示的接收地址。它完全属于此组织及其环境；请使用那里显示的地址。
 * 将收件箱限制为获批的发件人，保存，并重新打开该设置，确认发件人列表已被保留。
 * 在日志中检查主题、发件人和附件，然后打开创建的文档，核对文件名、发票编号、供应商和金额。成功导入并不能说明已审批或已在 ERP 中记账。
-* 对于被拒绝的邮件，请使用错误筛选在入站日志中搜索。详细信息会指明原因（例如未获批准的发件人）。请检查发件人列表；对于技术错误，请将追踪 ID 和错误消息转交给支持团队，而不是反复触发导入。
-
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="允许的发件人已保存，通知已关闭"><figcaption><p>允许的发件人已保存，通知已关闭</p></figcaption></figure>
-
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="导入失败，包含附件、原因和追踪"><figcaption><p>导入失败，包含附件、原因和追踪</p></figcaption></figure>
+* 对于被拒绝的邮件，请使用错误筛选在入站日志中搜索。详细信息会指明原因（例如未获批准的发件人）。请检查发件人列表，对于技术错误，请将追踪 ID 和错误消息转交给支持团队，而不是反复触发导入。

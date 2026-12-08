@@ -39,7 +39,7 @@ Les règles de validation personnalisées s'activent **par type de document**. I
 3. Ouvrez la section **Règles de validation personnalisées** et activez le bouton.
 4. Cliquez sur **Gérer les règles de validation** pour ouvrir la liste des règles.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-toggles.png" alt="Les boutons de règles dans les paramètres supplémentaires d'un type de document"><figcaption><p>Les boutons pour Manage Layouts, Custom Validation Rules et Transformation Rules</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doc-type-rule-toggles-20261207-fr.png" alt="Les boutons de règles dans les paramètres supplémentaires d'un type de document : Gérer les mises en page, Règles de validation personnalisées et Règles de transformation"><figcaption><p>Les boutons pour Manage Layouts, Custom Validation Rules et Transformation Rules</p></figcaption></figure>
 
 Désormais, la carte du type de document affiche aussi un lien **Validation Rules**.
 
@@ -53,7 +53,7 @@ Désormais, la carte du type de document affiche aussi un lien **Validation Rule
 
 **Document Types → (type de document) → Validation Rules** répertorie toutes les règles du type de document.
 
-<figure><img src="../../../../.gitbook/assets/s150-validation-rules-list-fr.png" alt="Gestion des règles de validation avec les noms configurés masqués."><figcaption><p>Gestion des règles de validation avec les noms configurés masqués.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rules-list-20261207-fr.png" alt="La liste des règles de validation personnalisées avec les filtres de niveau et d'état, les boutons Exporter et Importer et le menu ouvert d'une règle"><figcaption><p>La liste des règles : filtre par niveau et par état, Exporter et Importer dans la barre d'outils, et le menu de ligne avec Éditer, Duplicata, Exporter et Supprimer.</p></figcaption></figure>
 
 Chaque carte affiche le nom et la description de la règle, ainsi que les badges de son **niveau** (Header / Line / Table / Field group), de sa **gravité** (Error / Warning), du **champ** auquel l'erreur est rattachée et de sa **source**. Utilisez l'interrupteur à droite pour activer ou désactiver une règle, et le menu **⋮** pour la modifier, la dupliquer, l'exporter ou la supprimer. Filtrez la liste par niveau (**All / Header / Line / Table / Field group**) et par état (**All / Active / Inactive**), ou effectuez une recherche. Chaque carte indique aussi qui a modifié la règle en dernier et quand. L'interrupteur est enregistré immédiatement.
 
@@ -88,7 +88,7 @@ Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** 
 
 ### Étape 1 : Nom et portée (Name & scope)
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step1.png" alt="Étape 1 du générateur de règles de validation pour une règle sur un champ d'en-tête"><figcaption><p>Étape 1 pour une règle sur un champ d'en-tête</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step1-20261207-fr.png" alt="Étape 1 du générateur de règles de validation avec les quatre niveaux de règle : Champ d'en-tête, Ligne du tableau, Table entière et Groupe de terrain"><figcaption><p>Étape 1 pour une règle sur un champ d'en-tête. Les quatre boutons de niveau déterminent ce que la règle voit et où l'erreur s'affiche.</p></figcaption></figure>
 
 | Paramètre | Ce qu'il fait |
 | --- | --- |
@@ -112,7 +112,9 @@ Cliquez sur **New rule**. Le générateur comporte trois étapes. **Test rule** 
 
 Les règles **Table entière** ne proposent que le contrôle **Formula** ; les autres contrôles ne sont pas disponibles à ce niveau. Pour une règle **Groupe de champs**, l'étape 1 affiche un sélecteur **Groupe de champs** (la règle apparaît dans la liste avec le badge *Field group · nom*).
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-line-step1.png" alt="Étape 1 pour une règle sur une ligne de tableau"><figcaption><p>Une règle sur une ligne de tableau : le tableau et la colonne qui affiche l'erreur</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-field-group-20261207-fr.png" alt="Étape 1 d'une règle de groupe de terrain avec le sélecteur de groupe de terrain à côté du nom et de la clé de la règle"><figcaption><p>Étape 1 d'une règle de groupe de terrain : le sélecteur de groupe de terrain remplace le champ cible. Le sélecteur est vide si aucune mise en page n'a de groupe répétable.</p></figcaption></figure>
+
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-step1-20261207-fr.png" alt="Étape 1 pour une règle sur une ligne de tableau avec le nom du tableau et la colonne qui affiche l'erreur"><figcaption><p>Une règle sur une ligne de tableau : le tableau et la colonne qui affiche l'erreur</p></figcaption></figure>
 
 ### Étape 2 : Applies when
 
@@ -130,7 +132,7 @@ Les conditions sont expliquées en détail (chaque champ, opérateur et règle d
 
 Choisissez un contrôle. Les paramètres sous les cartes changent selon le contrôle choisi.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-step3-checks.png" alt="Étape 3 avec le contrôle Required sélectionné"><figcaption><p>Les sept contrôles. Required ne nécessite aucun paramètre supplémentaire</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-step3-checks-20261207-fr.png" alt="Étape 3 du générateur avec les sept contrôles : Requis, Formule, Modèle, Gamme, Comparer les champs, Valeurs autorisées et Liste des valeurs"><figcaption><p>Les sept contrôles. Required ne nécessite aucun paramètre supplémentaire.</p></figcaption></figure>
 
 #### Required : le champ doit avoir une valeur
 
@@ -146,7 +148,7 @@ Utilisez-le avec **S'applique lorsque** pour rendre un champ obligatoire **sous 
 
 Une comparaison arithmétique. L'expression contient exactement **une** comparaison (`==`, `!=`, `>`, `>=`, `<`, `<=`) ; les deux côtés peuvent utiliser `+ - * /`, des nombres, des parenthèses et des références de champs.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-formula.png" alt="Un contrôle Formula"><figcaption><p>Une formule sur tout le tableau avec une tolérance et des espaces réservés dans le message</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-formula-20261207-fr.png" alt="Une règle sur table entière avec le contrôle Formule, une tolérance et des espaces réservés dans le message d'erreur"><figcaption><p>Une formule sur tout le tableau avec une tolérance et des espaces réservés dans le message. Les règles sur table entière ne proposent que le contrôle Formule.</p></figcaption></figure>
 
 * Cliquez sur les puces sous l'expression pour insérer des fonctions et des préfixes de champ : `sum()`, `count()`, `min()`, `max()`, `default()`, `coalesce()`, `header.`, `doc.`. Pendant que vous saisissez un nom de champ, une liste des champs correspondants s'ouvre.
 * `sum(row.NET_AMOUNT)`, `count(row.ITEM_NUMBER)`, `min(...)`, `max(...)` fonctionnent sur toutes les lignes et ne sont disponibles qu'au niveau **Table entière**. `count()` compte les lignes dans lesquelles la colonne est renseignée.
@@ -183,7 +185,7 @@ La valeur doit correspondre à une **expression régulière**. L'expression rech
 
 Les bornes se saisissent comme des nombres simples : un signe facultatif et des chiffres, la virgule étant acceptée comme séparateur décimal (`0,5`). Les séparateurs de milliers, les exposants et les mots sont refusés à l'enregistrement, avec un message indiquant que la borne n'est pas un nombre. Saisissez au moins une borne, car une plage sans minimum ni maximum n'est pas enregistrée, et gardez le minimum inférieur ou égal au maximum.
 
-<figure><img src="../../../../.gitbook/assets/validation-cvr-an-range.png" alt="un contrôle Range"><figcaption><p>Range avec un minimum uniquement : les quantités doivent être d'au moins 0.01</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/validation-rule-line-range-20261207-fr.png" alt="Une règle sur ligne de tableau avec le contrôle Gamme et un minimum de 0,01"><figcaption><p>Range avec un minimum uniquement : les quantités doivent être d'au moins 0.01</p></figcaption></figure>
 
 La valeur doit être un nombre compris entre **Minimum** et **Maximum** (inclus). Renseignez l'un des deux ou les deux. Une valeur qui n'est pas un nombre échoue. Les montants formatés tels que `1.234,56` sont compris.
 

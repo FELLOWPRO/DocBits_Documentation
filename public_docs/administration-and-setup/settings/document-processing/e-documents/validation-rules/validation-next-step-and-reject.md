@@ -1,12 +1,10 @@
 # Étape suivante et rejet d'un document
 
-> Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.
-
 Après la lecture du [rapport de validation](validation-report.md), le rapport vous indique quoi faire. Vous pouvez aussi rejeter le document.
 
 ## Que faire ensuite
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-next-step-fr.png" alt="Évaluation, étape suivante et actions du rapport."><figcaption><p>Évaluation, étape suivante et actions du rapport.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-next-step-fr.png" alt="L'évaluation, l'étape suivante et les boutons à la fin du rapport"><figcaption><p>L'évaluation, l'étape suivante et les boutons à la fin du rapport</p></figcaption></figure>
 
 L'**Assessment** indique en une phrase si la facture est conforme. Le bloc **Next step** vous dit quoi faire :
 
@@ -23,7 +21,7 @@ Les boutons à la fin du rapport :
 
 ## Rejeter un document
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-fr.png" alt="Boîte de dialogue de rejet de la facture fictive. Le rejet a été annulé."><figcaption><p>Boîte de dialogue de rejet de la facture fictive. Le rejet a été annulé.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-fr.png" alt="Le motif est rempli à partir des erreurs du rapport. Vous pouvez le modifier."><figcaption><p>Le motif est rempli à partir des erreurs du rapport. Vous pouvez le modifier.</p></figcaption></figure>
 
 1. Dans le rapport, cliquez sur **Reject document**.
 2. Vérifiez le **Reason**. DocBits le remplit à partir des erreurs du rapport. Vous pouvez modifier le texte.

@@ -5,7 +5,8 @@ DocBits valide les factures électroniques entrantes (e-invoices) au regard des 
 * **[Validation des factures électroniques](validation-rules/README.md)** — choisissez les versions et profils de facture électronique que vous acceptez et définissez la gravité de chaque règle de validation pour votre organisation.
 * **[Rapport de validation](validation-rules/validation-report.md)** — ce que voit un utilisateur lorsqu'une facture échoue à la validation : les résultats en langage clair, l'étape suivante et la possibilité de rejeter le document.
 * **[Validation pour chaque type de document](validation-rules/validation-per-document-type.md)** — pour les administrateurs : activer la validation et définir si elle bloque, par type de document, avec un journal des modifications.
-* **[Routage des notifications](notification-routing.md)** — décidez quels résultats sont transmis à quel responsable (un agent automatisé) pour suite à donner.
+* **[Routage des notifications](notification-routing.md)** — affiché sous **Actes** dans la barre latérale ; décidez quels résultats sont transmis à quel responsable (un agent automatisé) pour suite à donner.
+* **[Correspondance des codes fiscaux](tax-code-mapping.md)** — associez les catégories de TVA des factures électroniques aux codes fiscaux de votre ERP avant l'export.
 
 Ensemble, elles vous permettent de décider **ce qui constitue un problème** sur une facture électronique entrante et **qui s'en charge**.
 
@@ -25,3 +26,5 @@ Accédez à **Paramètres → Traitement des documents → Types de document**, 
 Vous pouvez aussi accéder directement ici avec la **recherche rapide globale** : appuyez sur <kbd>Cmd</kbd> + <kbd>K</kbd> (<kbd>Ctrl</kbd> + <kbd>K</kbd> sous Windows et Linux) n'importe où dans DocBits et saisissez *e-invoice*.
 
 <figure><img src="../../../../.gitbook/assets/einvoice-quicksearch-fr.png" alt="La recherche rapide globale ouvre la Validation des factures électroniques"><figcaption><p>Saisissez « e-invoice » dans la recherche rapide pour accéder directement à l'interrupteur.</p></figcaption></figure>
+
+Pour la conversion fiscale vers l'ERP, voir [Associer les catégories de TVA des factures électroniques aux codes ERP](tax-code-mapping.md).

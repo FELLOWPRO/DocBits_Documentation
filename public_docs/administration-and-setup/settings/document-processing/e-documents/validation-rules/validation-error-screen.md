@@ -1,7 +1,5 @@
 # L'écran d'erreur d'une facture électronique rejetée
 
-> Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.
-
 Cette page s'adresse à toutes les personnes qui traitent des factures ; les administrateurs s'en servent pour voir ce que leurs utilisateurs voient lorsqu'un contrôle échoue. Elle figure ici parce que son contenu dépend des paramètres de validation du type de document.
 
 Lorsque vous importez une facture électronique erronée, DocBits ne la perd pas. Le document reçoit le statut **Error**, et l'écran d'erreur vous indique ce qui ne va pas, où, et ce qu'il faut faire ensuite. Cette page présente deux exemples : un fichier XML mal formé et une facture qui enfreint une règle commerciale.
@@ -14,16 +12,16 @@ Une e-invoice rejetée par le validateur porte son propre statut de validation e
 
 Un fournisseur envoie un fichier XML dans lequel une balise fermante ne correspond pas à la balise ouvrante. Le fichier ne peut pas être lu, et DocBits s'arrête donc au premier contrôle, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-fr.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Écran d’erreur d’un fichier XML endommagé : la ligne fautive est marquée dans le XML. Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-fr.png" alt="L'écran d'erreur d'un fichier XML endommagé. La ligne fautive est marquée dans le XML."><figcaption><p>Écran d’erreur d’un fichier XML endommagé : la ligne fautive est marquée dans le XML.</p></figcaption></figure>
 
 L'écran comporte deux parties :
 
 * **À gauche : le fichier XML.** DocBits affiche le fichier avec les numéros de ligne. La ligne qui pose problème est marquée en rouge. Utilisez les boutons au-dessus du fichier pour copier le XML ou l'ouvrir dans un nouvel onglet.
-* **À droite : l'explication.** La carte **Rejected by** indique le contrôle qui a arrêté le fichier (ici **L1 · Well-formedness**) et le code de la règle (ici `XML-PARSE`). Vous voyez ensuite un titre (*Le XML n’est pas bien formé*), une courte explication et le bloc **Next step**. Les messages techniques du validateur peuvent conserver leur langue d’origine.
+* **À droite : l'explication.** La carte **Rejected by** indique le contrôle qui a arrêté le fichier (ici **L1 · Well-formedness**) et le code de la règle (ici `XML-PARSE`). Vous voyez ensuite un titre (*Le XML n’est pas bien formé*), une courte explication et le bloc **Next step**. Les messages techniques du validateur restent dans leur langue d'origine.
 
 Sélectionnez **View validation details** pour ouvrir le [rapport de validation](validation-report.md) complet.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-fr.png" alt="The report of the damaged file: one error at level 1 Syntax, with the technical message and the position"><figcaption><p>Rapport du fichier endommagé : une erreur au niveau 1 Syntaxe, avec le message technique et la position.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-fr.png" alt="Le rapport du fichier endommagé : une erreur au niveau 1 Syntax, avec le message technique et la position"><figcaption><p>Rapport du fichier endommagé : une erreur au niveau 1 Syntaxe, avec le message technique et la position.</p></figcaption></figure>
 
 Le rapport indique la position exacte (ici ligne 5, colonne 4081) et fournit le message technique de l'analyseur XML. Sélectionnez **Show in XML** pour accéder directement à cette ligne. L'indication **How to fix** vous invite à demander un fichier corrigé à l'expéditeur.
 
@@ -31,7 +29,7 @@ Le rapport indique la position exacte (ici ligne 5, colonne 4081) et fournit le 
 
 Le XML est correct, mais un champ obligatoire est manquant. Par exemple, le vendeur ne peut pas être identifié parce que la facture ne contient ni identifiant de vendeur, ni identifiant d'enregistrement, ni numéro de TVA (règle `BR-CO-26`). La solution consiste à demander au fournisseur une facture contenant au moins l'un d'eux.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-fr.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Écran d’erreur d’une facture d’exemple entièrement fictive : la couche L3 · Business Rules, le code de la règle et une étape suivante. Dans cette version, certains textes de l’interface peuvent encore être en anglais ou mal traduits. Le guide explique leur sens ; les captures montrent l’interface sans modification.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-fr.png" alt="L'écran d'erreur pour une erreur de règle commerciale : la couche L3 · Business Rules, le code de la règle et une étape suivante"><figcaption><p>Écran d'erreur pour une erreur de règle commerciale : la couche L3 · Business Rules, le code de la règle et une étape suivante.</p></figcaption></figure>
 
 La carte indique la couche **L3 · Business Rules** et le code `BR-CO-26`. Le rapport énumère tous les résultats de la facture, voir [Rapport de validation](validation-report.md).
 

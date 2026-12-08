@@ -13,3 +13,7 @@ Aprilo da **Impostazioni → Impostazioni fornitori**.
 | [Permessi fornitore](supplier-permissions.md) | I gruppi di fornitori e quali dei tuoi utenti sono associati a quali gruppi di fornitori. |
 
 Sequenza tipica per una nuova configurazione: definire i gruppi di fornitori e l'associazione degli utenti, adattare il layout e le impostazioni generali, regolare i modelli di email e infine verificare la configurazione di esportazione con un fornitore di prova.
+
+## Infor LN e Infor CSD
+
+Consultare [Portale fornitori e Infor LN](export-configuration-for-supplier-portal-for-ln.md) e [Portale fornitori e Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Importare fornitori ed esportare fatture è distinto dalla creazione o modifica dell’anagrafica ERP tramite il portale.

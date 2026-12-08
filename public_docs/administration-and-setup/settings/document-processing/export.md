@@ -213,3 +213,7 @@ Il video usa una configurazione di test dedicata con fatture sintetiche e un des
 {% hint style="info" %}
 Nel video, il numero di fattura inviato al destinatario deriva dal campo DocBits `invoice_id`. Il test riguarda solo i dati di intestazione. Le righe di fattura e le registrazioni nell'ERP richiedono verifiche aziendali separate per ogni progetto. Nei progetti reali, il sistema di destinazione, le autorizzazioni e la sotto-organizzazione devono corrispondere al processo previsto.
 {% endhint %}
+
+## Fatture per Infor LN e CSD
+
+Consultare le guide [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) e la [checklist](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Usare interfaccia e mapping concordati per l’ERP destinatario.

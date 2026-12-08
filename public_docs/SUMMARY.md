@@ -63,6 +63,7 @@
     * [合并文档](end-user-and-partner-section/end-user-section/dashboard/document-merging.md)
     * [拆分 PDF 并调整页面顺序](end-user-and-partner-section/end-user-section/dashboard/manual-pdf-splitting.md)
     * [文档状态](end-user-and-partner-section/end-user-section/dashboard/document-status.md)
+    * [行操作](end-user-and-partner-section/end-user-section/dashboard/row-actions.md)
     * [筛选文档](end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md)
     * [快速搜索](end-user-and-partner-section/end-user-section/dashboard/quick-search.md)
     * [智能搜索排序](end-user-and-partner-section/end-user-section/dashboard/smart-search-ranking.md)

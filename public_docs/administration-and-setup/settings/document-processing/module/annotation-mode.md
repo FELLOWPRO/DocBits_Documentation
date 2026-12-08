@@ -36,6 +36,6 @@ DocBits 注释模式教程：在验证中添加备注，并下载带注释或不
 
 ## 下载原始 PDF 或带注释的 PDF
 
-在 **Dashboard** 上，打开文档的三点操作菜单。选择 **Download** 获取原始 PDF，或选择 **Download annotated PDF** 获取带有已保存备注的版本。保存注释后才会出现带注释的选项。该菜单还提供 **Validate**（打开验证界面）、**Assign to**（选择人员）、**Document flow**（查看[文档流程](../../../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)）、**Restart**（重新处理文档）、**Document Logs**（查看活动）和 **Delete**（删除文档）。仅在您确实要更改或查看文档时才使用这些操作。
+在 **Dashboard** 上，打开文档的三点操作菜单。选择 **Download** 获取原始 PDF，或选择 **Download annotated PDF** 获取带有已保存备注的版本。保存注释后才会出现带注释的选项。该菜单还提供 **Validate**（打开验证界面）、**Assign to**（选择人员）、**Document flow**（查看[文档流程](../../../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)）、**Restart**（重新处理文档）、**Document Logs**（查看活动）和 **Delete**（删除文档）。仅在您确实要更改或查看文档时才使用这些操作。所有条目及其条件和效果请参阅[行操作](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md)。
 
 <figure><img src="../../../../.gitbook/assets/iScreen Shoter - Google Chrome - 250224115302.jpg" alt="仪表板操作菜单：Download 用于原始 PDF，Download annotated PDF 用于带已保存备注的 PDF"><figcaption><p>在文档的操作菜单中选择您需要的 PDF 版本。</p></figcaption></figure>

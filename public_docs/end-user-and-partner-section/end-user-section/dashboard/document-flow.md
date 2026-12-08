@@ -4,6 +4,8 @@
 
 ## 打开流程
 
+最快的方式是使用仪表板中行的**操作**菜单：选择**文档流**。该条目对每个文档都会显示；请参阅[行操作](row-actions.md)。您也可以按下面所述从验证界面打开流程。
+
 在仪表盘中找到文档。文档数据已隐藏。
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-zh.png" alt="在仪表盘中查找虚构文档；文档数据已隐藏。"><figcaption><p>在仪表盘中查找虚构文档；文档数据已隐藏。</p></figcaption></figure>

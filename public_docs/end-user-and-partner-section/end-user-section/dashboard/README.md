@@ -69,11 +69,21 @@ Abra el engranaje **Ajustes avanzados** a la derecha de la barra de búsqueda y,
 
 Los estados de procesamiento indican pasos como OCR, clasificación o exportación. **Listo para la validación** significa que puede revisar el documento. Los estados de aprobación indican una aprobación pendiente. **Exportado** indica que la exportación del documento terminó. Pulse el estado **Error** para consultar los detalles disponibles.
 
-Si hay tiempos de procesamiento, sitúe el puntero sobre el estado para ver las fases y su duración. Los documentos con posibles duplicados muestran un icono de duplicado; ábralo para comparar los documentos relacionados.
+Si hay tiempos de procesamiento, sitúe el puntero sobre el estado para ver las fases y su duración. Los documentos con posibles duplicados muestran un icono de duplicado naranja (información emergente **Mostrar facturas duplicadas**); ábralo para comparar los documentos relacionados.
 
-Abra la fila para trabajar en la pantalla de validación. El menú de acciones ofrece las operaciones permitidas, como asignar, descargar, consultar el historial o reiniciar el procesamiento. Las variantes de descarga dependen del documento y pueden incluir anotaciones o formatos de factura electrónica.
+Abra la fila para trabajar en la pantalla de validación. El menú de acciones ofrece las operaciones permitidas, como asignar, descargar, consultar el historial o reiniciar el procesamiento. Las variantes de descarga dependen del documento y pueden incluir anotaciones o formatos de factura electrónica. Cada entrada del menú, con sus condiciones y efectos, se explica en [Acciones de fila](row-actions.md).
 
 Marque varios documentos y abra el menú de la cabecera para las acciones masivas permitidas, como asignar, fusionar, reiniciar, reiniciar la exportación o eliminar. Compruebe la selección y cada confirmación. Estas acciones pueden modificar documentos; guardar una vista solo cambia la presentación de la lista.
+
+## Registros de documentos
+
+Abra el menú **Acciones** de la fila y elija **Registros de documentos** para ver qué ocurrió con un documento. Las demás acciones de fila se describen en [Acciones de fila](row-actions.md).
+
+La ventana emergente muestra las entradas registradas en cuatro columnas: **Modified By/On**, **Description**, **Previous Status** y **Current Status**. Si no se registró nada para el documento, muestra **No Record Found!**.
+
+Para ensanchar o estrechar una columna, arrastre el separador entre dos cabeceras. Si la ventana es más estrecha que la tabla, desplácese lateralmente para llegar a la última columna; la cabecera permanece visible mientras recorre las filas. Una descripción cortada en su celda muestra el texto completo al situar el puntero sobre ella.
+
+Cierre la ventana con la X de su barra de título.
 
 ## Guardar un panel personal
 

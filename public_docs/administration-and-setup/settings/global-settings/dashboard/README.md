@@ -48,6 +48,7 @@
   * **仅限管理员**：无论授予非管理员用户何种权限，只有拥有管理员权限的用户可以重启文档。
   * **仅限管理员和受分配者**：只有拥有管理员权限的用户和已分配的用户可以重启文档。
   * **所有用户**：所有已获得必要[权限](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md)的用户都可以重启文档。
+  * 重启会丢弃哪些内容以及该条目何时提供，请参阅[行操作](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#重启)。
 
 * **待处理输入访问（天）**：设置在活动流中被要求提供输入的用户可以只读打开文档的天数；超过该天数后链接即失效。默认值为 14 天，文档继续流转时访问也会立即结束。参见 [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md)。
 * **返回验证（导出文档）**：一个开关，允许将已导出的文档退回验证，例如在导出后更正某个值。默认关闭。

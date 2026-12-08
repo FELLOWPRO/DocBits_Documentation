@@ -1,5 +1,5 @@
-# One-off read-only retrieval diagnosis. This branch is not merged into main.
-name: Docs Search Sync - LN CSD EN DE retrieval check
+# One-off read-only retrieval acceptance. This branch is not merged into main.
+name: Docs Search Sync - LN CSD task question verification
 'on':
   workflow_dispatch: {}
 permissions:
@@ -36,7 +36,7 @@ jobs:
         DOCS_ROOT: public_docs
         SYNC_LANG: ${{ matrix.lang }}
       run: python3 .github/scripts/docs_search_sync.py verify --lang "$SYNC_LANG"
-    - name: Diagnose mapping retrieval with title and task question
+    - name: Verify mapping retrieval for the task question with five results
       env:
         DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
         DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
@@ -48,7 +48,7 @@ jobs:
         .github/scripts/docs_search_sync.py\")\nmodule=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)\n\
         lang=os.environ[\"SYNC_LANG\"]\nexpected=module.full_url(\"infor-integration-and-configuration/exporting-to-infor/export-mapping-for-ln-and-csd\"\
         ,lang).rstrip(\"/\")\npassed=False\nfor kind,query in [(\"title\",os.environ[\"SYNC_QUERY\"]),(\"task_question\",os.environ[\"\
-        SYNC_QUESTION\"])]:\n    result=module._call_endpoint(\"/docs/search\",{\"query\":query,\"lang\":lang,\"k\":20},dry_run=False)\n\
+        SYNC_QUESTION\"])]:\n    result=module._call_endpoint(\"/docs/search\",{\"query\":query,\"lang\":lang,\"k\":5},dry_run=False)\n\
         \    urls=[hit.get(\"url\",\"\").split(\"#\",1)[0].rstrip(\"/\") for hit in result.get(\"hits\",[])]\n    rank=urls.index(expected)+1\
         \ if expected in urls else None\n    fallback=bool(result.get(\"fallback_bm25_only\"))\n    print(json.dumps({\"lang\"\
         :lang,\"query_kind\":kind,\"expected_rank\":rank,\"top_urls\":urls[:5],\"bm25_fallback\":fallback}),flush=True)\n\

@@ -4,7 +4,7 @@ Vertex Tax Verification compares the tax a supplier charged on an invoice with t
 
 ## How it works
 
-1. The document reaches the trigger point. You choose it in the module settings: **Before Export** (default) or **Before Approval**.
+1. The document reaches the trigger point. You choose it in the Vertex Tax settings: **Before Export** (default) or **Before Approval**.
 2. DocBits sends the invoice lines to Vertex and receives the calculated tax.
 3. DocBits writes the result back to the document: the **Vertex Tax Amount** and **Vertex Tax Rate** per line, and the header totals **Vendor Tax** (the tax charged on the invoice), **Vertex Tax**, the sub total and the **Variance**.
 4. DocBits compares the vendor tax with the Vertex tax:
@@ -33,16 +33,15 @@ The verification only runs for document types that have an export configuration 
 
 ## Set up the integration
 
-Open **Settings** → **Module** → **Order & Finance** and go to the **Vertex Tax Integration** card. The page also holds the PO matching and auto accounting settings.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings.png" alt="The Vertex Tax Integration card with connection settings and tolerance settings"><figcaption><p>The Vertex Tax Integration card. Tenant and client values are replaced by placeholders in this screenshot.</p></figcaption></figure>
+Open **Settings** → **Third-party integrations** → **Vertex Tax** (sidebar group **System & Administration**). You can also click **Open Vertex Tax** on the **Vertex Tax Integration** card under **Settings** → **Module** → **Order & Finance**; that card only shows this pointer and holds no settings itself.
 
 1. Switch **Vertex Tax Integration** on. The feature needs the Vertex tax subscription.
 2. Enter the **Base URL** of your Vertex token endpoint, your **Client ID** and your **Client Secret**.
 3. Click **Test connection**, then **Save**.
 4. Set the tolerance and the trigger:
-   * **Variance Type:** **Fixed Amount** or **Percentage**.
-   * **Variance Threshold:** The deviation that is still accepted. The default is a fixed amount of 25. In percentage mode enter the value as a decimal, for example 0.05 for 5 %.
+   * **Variance Type:** **Fixed Amount** or **Percent**.
+   * **Variance Threshold:** The deviation that is still accepted. The default is a fixed amount of 25. In percent mode enter the value as a decimal, for example 0.05 for 5 %.
+   * **Variance Mode:** Decides which deviations can be rejected. The default only rejects a vendor tax that is **higher** than the Vertex tax (over-charges); a lower vendor tax is accepted and the missing amount is accrued. The alternative, **Reject over- and under-charges**, applies the threshold in both directions, so a vendor tax that is too low is rejected as well. Choose it only if your tax team wants to catch under-charges too.
    * **Verification trigger:** **Before Export** or **Before Approval**. With **Before Approval** the check runs while the document is processed, before it goes to approval. If the check itself fails, the document gets the status **Export Error**.
 
 Then add an export configuration of type **Vertex** for the document type (**Settings** → **Export**). It uses a TOML mapping file.

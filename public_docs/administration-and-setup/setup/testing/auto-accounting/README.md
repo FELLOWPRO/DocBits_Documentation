@@ -4,9 +4,9 @@ Auto Accounting needs an enabled module, accounting master data and an invoice w
 
 ## Check the module settings
 
-1. Open **Settings → Module → Order & Finance** and expand **Auto accounting**. The older **Document Processing → Module → Purchase Order / Auto Accounting** path is no longer the route shown in the current application.
+1. Open **Settings → Module → Order & Finance** (sidebar group **Document Processing**) and expand the **Auto accounting** card. Every change on this page is saved at once.
 2. Choose the **Type** for your connected system (**LN** or **M3**). Turn on **Auto accounting** only when the required master data and connection are ready.
-3. When enabled, select the **Accounts** list and the dimension lists appropriate to your system. For LN, the visible fields include **Dimension Range Dropdown** and **Dimension List Name**. M3 has different fields. Use **Reset accounting data on element change** only if recalculation after a changed element is intended.
+3. When enabled, select the **Accounts** list and the dimension lists appropriate to your system. For LN, the visible fields are **Dimension Range Dropdown** and **Dimension List Name**. For M3 they are **Dimension Range Dropdown**, **General Dropdown** and **PO Account List Name**. Use **Clear accounting lines when tax data is edited** only if users should be asked to remove the existing accounting lines whenever net amount, tax code or tax country of a tax line changes.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-174-auto-accounting-off-en.png" alt="English Order and Finance module settings with Auto accounting switched off and Type set to LN"><figcaption><p>Auto accounting is off in the English Sandbox test organisation.</p></figcaption></figure>
 

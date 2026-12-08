@@ -1,5 +1,5 @@
-# One-off scoped publication check. This branch is not merged into main.
-name: Docs Search Sync - LN CSD scoped publication
+# One-off read-only retrieval check. This branch is not merged into main.
+name: Docs Search Sync - LN CSD EN DE retrieval check
 'on':
   workflow_dispatch: {}
 permissions:
@@ -8,7 +8,7 @@ concurrency:
   group: docs-search-sync
   cancel-in-progress: false
 jobs:
-  changed-pages:
+  verify-published-mapping:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     strategy:
@@ -16,34 +16,10 @@ jobs:
       max-parallel: 3
       matrix:
         include:
-        - lang: es
-          before: 3eca867e26fe3abca6118244981ce916b332304c
-          after: 6d5f75307907e2d0b06e32da41a150758cac56b8
-          query: Mappings de exportación para Infor LN y CSD
-        - lang: fr
-          before: 57b98fc355ad42bbbb257bd4cacf52099331d396
-          after: 5995fba3fc5af6441829350aacf4ee74d03c68ab
-          query: Mappings d’export pour Infor LN et CSD
-        - lang: it
-          before: 6c1c2f195e33a6c3149c0580dfe4cd8c38da023a
-          after: 3aa2f2bfac6af84cab2d5b198481ffd7f2b31e31
-          query: Mapping di esportazione per Infor LN e CSD
-        - lang: nl
-          before: 49abb59952e3bad3a15f3402e09f3c2e08b93f4a
-          after: a1fe17520c179b9d951d5fadcfc65d8bb9ef7a54
-          query: Exportmappings voor Infor LN en CSD
-        - lang: pl
-          before: 5f042ab426927dc830dc132c954e1aa039d009ee
-          after: c8b6ea46c18bb37c7c9b7d87e9f2189525b4631e
-          query: Mapowania eksportu dla Infor LN i CSD
-        - lang: pt
-          before: 635b7169fef9c452553bead07658f0a5983b581a
-          after: 1975b19da80484390682027bb194d33370aadbdf
-          query: Mapeamentos de exportação para Infor LN e CSD
-        - lang: zh
-          before: c840b4c0e4d03b14e2a22059752cdabc213e66b0
-          after: d455e1dcc18d8e21cdd89965eea71ebd8c2bf772
-          query: Infor LN 和 CSD 导出映射
+        - lang: main
+          query: Export Mappings for Infor LN and CSD
+        - lang: de
+          query: Export-Mappings für Infor LN und CSD
     steps:
     - name: Read the approved sync implementation
       uses: actions/checkout@v6
@@ -51,27 +27,6 @@ jobs:
         ref: 89d28dce69794bad7a7ccb7a08706406d874f094
         fetch-depth: 1
         sparse-checkout: .github/scripts
-    - name: Keep the sync implementation for the language checkout
-      run: cp .github/scripts/docs_search_sync.py "$RUNNER_TEMP/ln-csd-docs-search-sync.py"
-    - name: Read the published language commit
-      uses: actions/checkout@v6
-      with:
-        ref: ${{ matrix.after }}
-        fetch-depth: 10
-        sparse-checkout: public_docs
-    - name: Restore the approved implementation
-      run: 'mkdir -p .github/scripts
-
-        cp "$RUNNER_TEMP/ln-csd-docs-search-sync.py" .github/scripts/docs_search_sync.py'
-    - name: Ingest the changed documentation pages
-      env:
-        DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}
-        DOCS_INGEST_KEY: ${{ secrets.DOCS_INGEST_KEY }}
-        DOCS_ROOT: public_docs
-        SYNC_LANG: ${{ matrix.lang }}
-        SYNC_BEFORE: ${{ matrix.before }}
-        SYNC_AFTER: ${{ matrix.after }}
-      run: python3 .github/scripts/docs_search_sync.py diff --before "$SYNC_BEFORE" --after "$SYNC_AFTER" --lang "$SYNC_LANG"
     - name: Verify language search health
       env:
         DOCS_INGEST_URL: ${{ secrets.DOCS_INGEST_URL }}

@@ -2,7 +2,7 @@
 
 Ouvrez **Paramètres → Traitement des documents → Types de documents** et sélectionnez **Champs** sur la carte du type de document. Les images montrent les champs de la facture dans l’interface française ; les identifiants techniques comme `invoice_id` restent inchangés. Une modification s’applique uniquement à ce type de document.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-fr.png" alt="Propriétés des champs : obligatoire, lecture seule, masqué et validation forcée."><figcaption><p>Propriétés des champs : obligatoire, lecture seule, masqué et validation forcée.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-fr.png" alt="Propriétés des champs : obligatoire, lecture seule, masqué et validation forcée."><figcaption><p>Propriétés des champs : obligatoire, lecture seule, masqué et validation forcée.</p></figcaption></figure>
 
 ## Trouver un champ et modifier ses propriétés
 
@@ -10,7 +10,7 @@ Ouvrez **Paramètres → Traitement des documents → Types de documents** et s�
 2. Trouvez la ligne du champ. Par exemple, **Numéro de facture** a pour nom technique `invoice_id`.
 3. Ajustez les contrôles de cette ligne, puis sélectionnez **Enregistrer les paramètres**. Le même bouton d’enregistrement est disponible au-dessus et en dessous du tableau.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-fr.png" alt="Champs filtrés par invoice_id avec les seuils OCR et Match Score."><figcaption><p>Champs filtrés par invoice_id avec les seuils OCR et Match Score.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-fr.png" alt="Champs filtrés par invoice_id avec les seuils OCR et Match Score."><figcaption><p>Champs filtrés par invoice_id avec les seuils OCR et Match Score.</p></figcaption></figure>
 
 | Contrôle | À quoi il sert |
 | --- | --- |
@@ -38,7 +38,7 @@ Les curseurs **OCR** et **Score de correspondance** sous **Paramètres de reconn
 - **Créer un nouveau groupe** et **Créer un champ** ajoutent un groupe ou un champ. Voir [Ajouter et modifier des champs](adding-and-editing-fields.md).
 - **Paramètres des données maîtres** ouvre la [configuration des données de base](master-data-settings.md).
 - Les cases à cocher tout à gauche sélectionnent des champs. Le menu adjacent propose **Réaffecter le groupe de champ** pour les champs sélectionnés.
-- L’icône d’**information** affiche les informations du champ. L’icône de corbeille supprime après confirmation un champ que vous avez créé et est verrouillée pour les champs standard. L’icône de traduction ouvre **Update translation key** pour le libellé du champ.
+- L’icône d’**information** affiche les informations du champ. L’icône de corbeille supprime après confirmation un champ que vous avez créé et est verrouillée pour les champs standard. L’icône de traduction ouvre **Clé de mise à jour de la traduction** pour le libellé du champ.
 - Pour un sous-type, la page comporte un second onglet portant le nom du type de document parent et se terminant par **Fields (ReadOnly)**, qui affiche les champs du type de document parent.
 
 Pour en savoir plus sur la validation et la correspondance, voir [Validation et Match Score](setting-validation-and-match-score.md).

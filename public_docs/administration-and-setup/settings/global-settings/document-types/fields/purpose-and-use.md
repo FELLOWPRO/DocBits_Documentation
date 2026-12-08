@@ -4,7 +4,7 @@ Les **paramètres de champs** déterminent, par type de document, la manière do
 
 Ouvrez la page sous **Paramètres → Traitement des documents → Types de documents** et sélectionnez **Champs** sur la carte du type de document.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-fr.png" alt="Page de configuration des champs du type de document Facture avec les curseurs de reconnaissance en haut et le groupe de champs de la facture en dessous"><figcaption><p>Paramètres de champs du type de document Facture : curseurs de reconnaissance en haut, une ligne par champ en dessous.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-fr.png" alt="Page de configuration des champs du type de document Facture avec les curseurs de reconnaissance en haut et le groupe de champs de la facture en dessous"><figcaption><p>Paramètres de champs du type de document Facture : curseurs de reconnaissance en haut, une ligne par champ en dessous.</p></figcaption></figure>
 
 ## Quand modifier les paramètres de champs
 

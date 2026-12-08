@@ -2,7 +2,7 @@
 
 Les cases contrôlent les valeurs obligatoires, la modification et la visibilité. Use AI se règle séparément dans la liste à trois états expliquée ci-dessous.
 
-Les options et Use AI se modifient directement dans la liste. Le titre se modifie directement ou dans la boîte de dialogue *Update translation key* (voir ci-dessous).
+Les options et Use AI se modifient directement dans la liste. Le titre se modifie directement ou dans la boîte de dialogue *Clé de mise à jour de la traduction* (voir ci-dessous).
 
 **Où :** Settings → Document Processing → Document Types → carte du type de document → lien **Tables** (administrateurs uniquement)
 
@@ -26,7 +26,9 @@ Les options prennent effet sur les documents importés ou redémarrés **après*
 Il y a deux façons :
 
 * Cliquez sur le titre dans la liste, modifiez le texte dans la fenêtre *Update title* et appuyez sur Entrée.
-* Cliquez sur l'icône de traduction dans la colonne *Actions* pour ouvrir la boîte de dialogue *Update translation key*. Elle affiche le *Column name* (lecture seule), le *Title* et la *Translation Key* (lecture seule, avec un bouton **Auto-Generate**), ainsi que les boutons **Back** et **Update**. Un message de confirmation apparaît après **Update**.
+* Cliquez sur l'icône de traduction dans la colonne *Actions* pour ouvrir la boîte de dialogue *Clé de mise à jour de la traduction*. Elle affiche le *Nom de la colonne* (lecture seule), le *Titre* et la *Clé de traduction* (lecture seule, avec une icône de baguette pour la générer automatiquement), ainsi que les boutons **Retour** et **Mettre à jour**. Un message de confirmation apparaît après **Mettre à jour**.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207-fr.png" alt="Boîte de dialogue Clé de mise à jour de la traduction pour la colonne ITEM_NUMBER avec Nom de la colonne, Titre et Clé de traduction et les boutons Retour et Mettre à jour"><figcaption><p>La boîte de dialogue <strong>Clé de mise à jour de la traduction</strong>.</p></figcaption></figure>
 
 L'icône d'information à côté indique quel libellé est actuellement en vigueur et d'où il provient. Seul le libellé change ; le *Column name* technique reste le même, de sorte que les scripts, les mappings d'export et les règles entraînées continuent de fonctionner.
 
@@ -38,8 +40,10 @@ Impossible. Masquez la colonne (ou supprimez-la s'il s'agit de la vôtre) et ajo
 
 L'action de suppression n'est proposée que pour les colonnes créées par votre organisation. Les colonnes par défaut ne peuvent pas être supprimées ; masquez-les plutôt.
 
-1. Ouvrez le menu à trois points dans la colonne *Actions* et choisissez **Delete**. L'entrée est absente pour les colonnes par défaut.
+1. Ouvrez le menu à trois points dans la colonne *Actions* et choisissez **Supprimer**. L'entrée est absente pour les colonnes par défaut.
 2. La colonne est supprimée immédiatement. Il n'y a pas de boîte de dialogue de confirmation : vérifiez donc la ligne avant de cliquer.
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207-fr.png" alt="Liste Colonnes du tableau avec le menu à trois points d'une ligne ouvert, qui propose l'entrée Supprimer"><figcaption><p>Le menu à trois points d'une colonne propose <strong>Supprimer</strong>.</p></figcaption></figure>
 
 Ce qui se passe :
 

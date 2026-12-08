@@ -10,17 +10,17 @@ Modifica un elenco quando cambiano i tuoi dati anagrafici, ad esempio quando vie
 
 ## Come accedere
 
-Apri **Impostazioni → Elaborazione Documenti** (gruppo **Elaborazione Documenti** della barra laterale), espandi **Ricerca di dati anagrafici** e seleziona **Elenchi di valori**.
+Apri **Impostazioni → Elaborazione Documenti** (gruppo **Elaborazione Documenti** della barra laterale), espandi **Ricerca di dati anagrafici** e seleziona **Elenco dei valori**.
 
 Usa **Cerca negli elenchi** nel pannello di sinistra per trovare un elenco, poi selezionane il nome. Le sue voci compaiono a destra. Un numero accanto al nome dell'elenco indica quante voci sono state caricate. L'icona della cartella con una stella identifica un elenco definito dal sistema.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-it.png" alt="Vista iniziale degli elenchi di valori con Cerca negli elenchi e Nuovo, prima di selezionare un elenco; i nomi configurati sono nascosti."><figcaption><p>Trova e seleziona un elenco nel pannello di sinistra per aprirne le voci. In questa panoramica i nomi configurati sono nascosti.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-it-20261031.png" alt="L'elenco di sistema selezionato apre la tabella delle voci. A-Z e Z-A ordinano i valori; Aggiungi riga apre il modulo."><figcaption><p>La selezione di un elenco esistente apre la tabella delle voci. A-Z e Z-A ordinano i valori; Aggiungi riga apre un modulo per una nuova voce. La barra degli strumenti offre anche Import CSV (vedi sotto).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-it.png" alt="Invoice Type selezionato nel pannello di sinistra; la barra degli strumenti mostra Ordina per: Valore con A-Z e Z-A, Importa CSV e Aggiungi riga sopra la tabella con Valore, Sotto-Organizzazione, Sinonimi, Lingua ed Etichetta"><figcaption><p>La selezione di un elenco apre la tabella delle voci. La barra degli strumenti offre l'ordinamento, <strong>Importa CSV</strong> e <strong>Aggiungi riga</strong>.</p></figcaption></figure>
 
 ### La tabella delle voci
 
-La barra degli strumenti sopra la tabella offre **Sort by: Value** con **A-Z** e **Z-A**, **Import CSV** e **Aggiungi riga**. La tabella ha le colonne **Valore**, **Sotto-organizzazione**, **Sinonimi**, **Lingua** ed **Etichetta**, oltre a un menu **Azioni** per ogni riga.
+La barra degli strumenti sopra la tabella offre **Ordina per: Valore** con **A-Z** e **Z-A**, **Importa CSV** e **Aggiungi riga**. La tabella ha le colonne **Valore**, **Sotto-organizzazione**, **Sinonimi**, **Lingua** ed **Etichetta**, oltre a un menu **Azioni** per ogni riga.
 
 - Seleziona l'intestazione **Valore**, **Sotto-organizzazione** o **Sinonimi** per ordinare in base a quella colonna.
 - Trascina l'intestazione di una colonna per cambiare l'ordine delle colonne. L'ordine viene ricordato solo nel tuo browser, quindi non cambia per gli altri utenti.
@@ -66,15 +66,17 @@ Per una voce creata dalla tua organizzazione, il menu **Azioni** della riga incl
 
 ## Importare valori da CSV
 
-Usa **Import CSV** per aggiungere o aggiornare molte voci dell'elenco selezionato in una sola volta, invece di inserirle una per una con **Aggiungi riga**. Usalo per il caricamento iniziale di un grande elenco di dati anagrafici o per aggiornamenti periodici in blocco da un altro sistema.
+Usa **Importa CSV** per aggiungere o aggiornare molte voci dell'elenco selezionato in una sola volta, invece di inserirle una per una con **Aggiungi riga**. Usalo per il caricamento iniziale di un grande elenco di dati anagrafici o per aggiornamenti periodici in blocco da un altro sistema.
 
-1. Seleziona l'elenco nel pannello di sinistra e seleziona **Import CSV** nella barra degli strumenti. Si apre la finestra **Import values from CSV** per quell'elenco.
-2. Se ti serve un modello, scarica **Sample CSV: one language** oppure **Sample CSV: multiple languages** nella finestra.
+1. Seleziona l'elenco nel pannello di sinistra e seleziona **Importa CSV** nella barra degli strumenti. Si apre la finestra **Importa valori da CSV** per quell'elenco.
+2. Se ti serve un modello, scarica **CSV di esempio: una lingua** oppure **CSV di esempio: più lingue** nella finestra.
 3. Scegli il **File** (un file `.csv`).
-4. Imposta il **Delimiter**. Il valore predefinito è `;`; è disponibile anche `,`. Scegli quello effettivamente usato dal tuo file, altrimenti l'intestazione non viene riconosciuta.
-5. Facoltativamente seleziona una **Sub-Organization** (mostrata solo se la tua organizzazione ha sotto-organizzazioni) a cui assegnare le voci importate.
-6. Per un vecchio file a lingua singola con una colonna `label`, imposta **Language of the label column**. Il valore predefinito è l'inglese; non serve per i file con una colonna per lingua.
-7. Seleziona **Import CSV**. Il pulsante resta disattivato finché non viene scelto un file. **Close** chiude la finestra senza importare.
+4. Imposta il **Delimitatore**. Il valore predefinito è `;`; è disponibile anche `,`. Scegli quello effettivamente usato dal tuo file, altrimenti l'intestazione non viene riconosciuta.
+5. Facoltativamente seleziona una **Sotto-organizzazione** (mostrata solo se la tua organizzazione ha sotto-organizzazioni) a cui assegnare le voci importate.
+6. Per un vecchio file a lingua singola con una colonna `label`, imposta **Lingua della colonna label**. Il valore predefinito è l'inglese; non serve per i file con una colonna per lingua.
+7. Seleziona **Importa CSV**. Il pulsante resta disattivato finché non viene scelto un file. **Chiudere** chiude la finestra senza importare.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207-it.png" alt="Finestra Importa valori da CSV con i collegamenti ai CSV di esempio, File, Delimitatore, Sotto-organizzazione e Lingua della colonna label, Chiudere e Importa CSV"><figcaption><p>La finestra <strong>Importa valori da CSV</strong> per l'elenco selezionato. Non è stato scelto alcun file, quindi <strong>Importa CSV</strong> è ancora disattivato.</p></figcaption></figure>
 
 **Formato del file**
 

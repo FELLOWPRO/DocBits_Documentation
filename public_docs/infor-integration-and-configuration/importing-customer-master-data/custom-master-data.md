@@ -14,12 +14,14 @@ Per ulteriori informazioni sui moduli, vedi [Modulo](../../administration-and-se
 
 ## Aprire la finestra Custom Master Data
 
-Quando il modulo è attivo, vai a **Impostazioni → Elaborazione Documenti → Ricerca di dati anagrafici**. Nell'elenco dei gruppi di dati anagrafici a sinistra, fai clic sull'icona delle **impostazioni** accanto a **Dati API ERP** per aprire la finestra **Custom Master Data**. L'icona più accanto a **Importato** serve per i caricamenti CSV, non per gli endpoint API.
+Quando il modulo è attivo, vai a **Impostazioni → Elaborazione Documenti → Ricerca di dati anagrafici**. Nell'elenco dei gruppi di dati anagrafici a sinistra, fai clic sull'icona delle **impostazioni** accanto a **Dati API ERP** per aprire la finestra **Dati anagrafici personalizzati**. L'icona più accanto a **Importato** serve per i caricamenti CSV, non per gli endpoint API.
 
-La finestra elenca le tue tabelle di dati anagrafici personalizzati con **Name**, **Mode**, **Method** e **Body Type** e offre due modi per aggiungerne una nuova:
+La finestra elenca le tue tabelle di dati anagrafici personalizzati con **Nome**, **Mode**, **Metodo** e **Tipo Di Corpo** e offre due modi per aggiungerne una nuova:
 
-- **Create Template**: definisce una preimpostazione riutilizzabile che puoi scegliere quando crei gli endpoint.
-- **Create Endpoint**: collega una tabella di dati anagrafici che DocBits popola dalla tua API.
+- **Crea modello**: definisce una preimpostazione riutilizzabile che puoi scegliere quando crei gli endpoint.
+- **Creare un punto finale**: collega una tabella di dati anagrafici che DocBits popola dalla tua API.
+
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-it.png" alt="Finestra Dati anagrafici personalizzati con i pulsanti Crea modello e Creare un punto finale e l'elenco degli endpoint esistenti"><figcaption><p>La finestra <strong>Dati anagrafici personalizzati</strong> con <strong>Crea modello</strong> e <strong>Creare un punto finale</strong>. I nomi degli endpoint sono valori di esempio.</p></figcaption></figure>
 
 Ogni connessione esistente ha quattro azioni di riga:
 
@@ -30,7 +32,7 @@ Ogni connessione esistente ha quattro azioni di riga:
 
 ## Creare un modello
 
-Fai clic su **Create Template** per definire una preimpostazione che puoi riutilizzare in più endpoint. I modelli si gestiscono nella pagina **Create Preset** (**Impostazioni → Ricerca di dati anagrafici → Create Preset**).
+Fai clic su **Crea modello** per definire una preimpostazione che puoi riutilizzare in più endpoint. I modelli si gestiscono nella pagina **Create Preset** (**Impostazioni → Ricerca di dati anagrafici → Create Preset**).
 
 Il primo passaggio è **Select Preset**: scegli se la preimpostazione deve usare il file **ION API** della tua organizzazione oppure **OAUTH2**. Con ION API carichi nella schermata successiva il file JSON ION API dell'organizzazione; con OAUTH2 inserisci le credenziali durante la configurazione della preimpostazione.
 
@@ -47,7 +49,7 @@ Prosegui con **Select Tabledata Path** e **Create Table with Response** come des
 
 ## Creare un endpoint
 
-Fai clic su **Create Endpoint** per collegare una tabella di dati anagrafici. La procedura guidata ha quattro passaggi.
+Fai clic su **Creare un punto finale** per collegare una tabella di dati anagrafici. La procedura guidata ha quattro passaggi.
 
 ### Passaggio 1: Select Preset
 

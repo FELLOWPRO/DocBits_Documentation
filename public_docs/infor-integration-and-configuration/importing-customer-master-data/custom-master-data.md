@@ -16,16 +16,16 @@ description: 在 DocBits 中设置自定义主数据模板或 API 端点。
 
 ## 打开 Custom Master Data 对话框
 
-模块激活后，前往 **设置 → 文档处理 → Lookup Master Data**。在左侧的主数据组列表中，点击 **ERP API Data** 旁边的**设置**图标，打开 **Custom Master Data** 对话框。**Imported** 旁边的加号图标用于 CSV 上传，而不是 API 端点。
+模块激活后，前往 **设置 → 文档处理 → 查找主数据**。在左侧的主数据组列表中，点击 **ERP API 数据**旁边的齿轮图标，打开**自定义主数据**对话框。**导入**旁边的加号图标用于 CSV 上传，而不是 API 端点。
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-zh.png" alt="中文主数据页面；已隐藏供应商及组织数据，所示配置的英语列标题保留原文。"><figcaption><p>Lookup Master Data — ERP API Data 旁边的设置图标会打开 Custom Master Data 对话框</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/master-data-overview-20261207-zh.png" alt="查找主数据页面；ERP API 数据旁边的齿轮图标打开自定义主数据对话框"><figcaption><p>查找主数据 — ERP API 数据旁边的设置图标会打开自定义主数据对话框</p></figcaption></figure>
 
-该对话框列出您的自定义主数据表及其 **Name**、**Mode**、**Method** 和 **Body Type**，并提供两种添加新表的方式：
+该对话框列出您的自定义主数据表及其**名称**、**Mode**、**方法**和**体型**，并提供两种添加新表的方式：
 
-- **Create Template** — 定义可复用的预设，在创建端点时可以选用。
-- **Create Endpoint** — 连接一张由 DocBits 从您的 API 填充的主数据表。
+- **创建模板** — 定义可复用的预设，在创建端点时可以选用。
+- **创建端点** — 连接一张由 DocBits 从您的 API 填充的主数据表。
 
-<figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Custom Master Data 对话框，包含 Create Template 和 Create Endpoint 按钮以及现有端点列表" width="375"><figcaption><p>包含 Create Template 和 Create Endpoint 的 Custom Master Data 对话框</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-zh.png" alt="自定义主数据对话框，包含创建模板和创建端点按钮以及现有端点列表"><figcaption><p>包含<strong>创建模板</strong>和<strong>创建端点</strong>的<strong>自定义主数据</strong>对话框。此示例中的端点名称为示例值。</p></figcaption></figure>
 
 每个现有连接有四个行操作：
 

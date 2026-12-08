@@ -24,9 +24,9 @@ DocBits 租户表单需要一个客户端密码。在 **Certificates & secrets**
 
 ## 3. 配置 DocBits 租户连接
 
-在目标 DocBits 组织中，打开**设置** → **文档处理** → **Import** → **Email Import**，然后选择 **New**。
+在目标 DocBits 组织中，打开**设置** → **文档处理** → **导入** → **电子邮件导入**，然后选择**新的**。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="当前英文版 Email Import 部分，带有 New、导入日志控件和表格标题；表格数据和生成的入站地址已被遮盖。"><figcaption><p>New 会打开电子邮件设置向导。本文档图片中已遮盖现有表格数据和生成的入站地址。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-zh.png" alt="电子邮件导入卡片，带有“新的”、导入日志按钮和连接列表"><figcaption><p><strong>电子邮件导入</strong>卡片：<strong>新的</strong>会打开电子邮件设置向导。此示例中的现有连接已替换为示例值。</p></figcaption></figure>
 
 在 **Protocol** 下选择 **OAuth Office365 - Tenant**，并为预期的目的地选择 **Document Routing**。填写管理员提供的租户字段：
 

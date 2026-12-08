@@ -14,18 +14,18 @@ Benutzerdefinierte Stammdaten sind ein Modul. Zum Aktivieren gehen Sie zu **Eins
 
 Weitere Informationen zu Modulen finden Sie unter [Modul](../../administration-and-setup/settings/document-processing/module/README.md).
 
-## Den Dialog Custom Master Data öffnen
+## Den Dialog Benutzerdefinierte Stammdaten öffnen
 
-Sobald das Modul aktiv ist, gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Stammdaten**. Klicken Sie in der Liste der Stammdatengruppen links auf das Symbol **Einstellungen** (Zahnrad) neben **ERP API Data**, um den Dialog **Custom Master Data** zu öffnen. Das Pluszeichen neben **Imported** dient dem CSV-Upload, nicht den API-Endpunkten.
+Sobald das Modul aktiv ist, gehen Sie zu **Einstellungen → Dokumentenverarbeitung → Stammdaten**. Klicken Sie in der Liste der Stammdatengruppen links auf das Symbol **Einstellungen** (Zahnrad) neben **ERP-API-Daten**, um den Dialog **Benutzerdefinierte Stammdaten** zu öffnen. Das Pluszeichen neben **Importiert** dient dem CSV-Upload, nicht den API-Endpunkten.
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-de.png" alt="Stammdatenseite mit der Liste der Stammdatengruppen auf der linken Seite"><figcaption><p>Stammdaten – das Zahnradsymbol neben ERP API Data öffnet den Dialog Custom Master Data</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/master-data-overview-20261207-de.png" alt="Stammdatenseite mit der Liste der Stammdatengruppen auf der linken Seite"><figcaption><p>Stammdaten – das Zahnradsymbol neben ERP-API-Daten öffnet den Dialog Benutzerdefinierte Stammdaten</p></figcaption></figure>
 
-Der Dialog listet Ihre benutzerdefinierten Stammdatentabellen mit **Name**, **Mode**, **Method** und **Body Type** auf und bietet zwei Möglichkeiten, eine neue hinzuzufügen:
+Der Dialog listet Ihre benutzerdefinierten Stammdatentabellen mit **Name**, **Mode**, **Methode** und **Körpertyp** auf und bietet zwei Möglichkeiten, eine neue hinzuzufügen:
 
-- **Create Template** – definieren Sie eine wiederverwendbare Voreinstellung, die Sie beim Anlegen von Endpunkten auswählen können.
-- **Create Endpoint** – verbinden Sie eine Stammdatentabelle, die DocBits aus Ihrer API befüllt.
+- **Vorlage erstellen** – definieren Sie eine wiederverwendbare Voreinstellung, die Sie beim Anlegen von Endpunkten auswählen können.
+- **Endpunkt erstellen** – verbinden Sie eine Stammdatentabelle, die DocBits aus Ihrer API befüllt.
 
-<figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Dialog Custom Master Data mit den Schaltflächen Create Template und Create Endpoint" width="375"><figcaption><p>Der Dialog Custom Master Data mit Create Template und Create Endpoint</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-de.png" alt="Dialog Benutzerdefinierte Stammdaten mit den Schaltflächen Vorlage erstellen und Endpunkt erstellen und der Liste der vorhandenen Endpunkte"><figcaption><p>Der Dialog Benutzerdefinierte Stammdaten mit Vorlage erstellen und Endpunkt erstellen</p></figcaption></figure>
 
 Jede vorhandene Verbindung hat vier Zeilenaktionen:
 
@@ -36,7 +36,7 @@ Jede vorhandene Verbindung hat vier Zeilenaktionen:
 
 ## Ein Template erstellen
 
-Klicken Sie auf **Create Template**, um eine Voreinstellung zu definieren, die Sie für mehrere Endpunkte wiederverwenden können. Templates verwalten Sie auf der Seite **Create Preset** (**Einstellungen → Stammdaten → Create Preset**).
+Klicken Sie auf **Vorlage erstellen**, um eine Voreinstellung zu definieren, die Sie für mehrere Endpunkte wiederverwenden können. Templates verwalten Sie auf der Seite **Create Preset** (**Einstellungen → Stammdaten → Create Preset**).
 
 Der erste Schritt ist **Select Preset**: Wählen Sie, ob die Voreinstellung die **ION API**-Datei Ihrer Organisation oder **OAUTH2** verwenden soll. Bei ION API laden Sie im nächsten Bildschirm die ION-API-JSON-Datei Ihrer Organisation hoch; bei OAUTH2 geben Sie die Zugangsdaten beim Konfigurieren der Voreinstellung ein.
 
@@ -53,7 +53,7 @@ Fahren Sie mit **Select Tabledata Path** und **Create Table with Response** fort
 
 ## Einen Endpunkt erstellen
 
-Klicken Sie auf **Create Endpoint**, um eine Stammdatentabelle zu verbinden. Der Assistent hat vier Schritte.
+Klicken Sie auf **Endpunkt erstellen**, um eine Stammdatentabelle zu verbinden. Der Assistent hat vier Schritte.
 
 ### Schritt 1 – Select Preset
 

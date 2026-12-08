@@ -16,11 +16,11 @@ Mit **Listen durchsuchen** finden Sie eine Liste im linken Bereich. Wählen Sie 
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-de.png" alt="Deutsche Wertelistenübersicht mit Listensuche und Neu, bevor eine Liste ausgewählt ist; konfigurierte Listennamen sind ausgeblendet."><figcaption><p>Wählen Sie im linken Bereich eine Liste, um ihre Einträge zu öffnen. Konfigurierte Listennamen sind in dieser Übersicht ausgeblendet.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-de-20261031.png" alt="Eine ausgewählte Systemliste öffnet die Eintragstabelle mit Neu, A-Z, Z-A, Zeile hinzufügen und den Spaltenüberschriften; die Zeilenwerte sind ausgeblendet."><figcaption><p>Eine ausgewählte Liste öffnet die Eintragstabelle. A-Z und Z-A sortieren nach Wert; Zeile hinzufügen öffnet das Eingabeformular. Die Symbolleiste bietet außerdem <strong>Import CSV</strong> (siehe unten).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-de.png" alt="Liste Invoice Type im linken Bereich ausgewählt; die Symbolleiste zeigt Sortieren nach Wert mit A-Z und Z-A, CSV importieren und Zeile hinzufügen über der Tabelle mit Wert, Unterorganisation, Synonyme, Sprache und Bezeichnung"><figcaption><p>Eine ausgewählte Liste öffnet die Eintragstabelle. Die Symbolleiste bietet Sortierung, <strong>CSV importieren</strong> und <strong>Zeile hinzufügen</strong>.</p></figcaption></figure>
 
 ### Die Eintragstabelle
 
-Die Symbolleiste über der Tabelle bietet **Sortieren nach: Wert** mit **A-Z** und **Z-A**, **Import CSV** und **Zeile hinzufügen**. Die Tabelle hat die Spalten **Wert**, **Unterorganisation**, **Synonyme**, **Sprache** und **Bezeichnung** sowie ein Menü **Aktionen** je Zeile.
+Die Symbolleiste über der Tabelle bietet **Sortieren nach: Wert** mit **A-Z** und **Z-A**, **CSV importieren** und **Zeile hinzufügen**. Die Tabelle hat die Spalten **Wert**, **Unterorganisation**, **Synonyme**, **Sprache** und **Bezeichnung** sowie ein Menü **Aktionen** je Zeile.
 
 - Wählen Sie die Spaltenüberschrift **Wert**, **Unterorganisation** oder **Synonyme**, um nach dieser Spalte zu sortieren.
 - Ziehen Sie eine Spaltenüberschrift, um die Spaltenreihenfolge zu ändern. Die Reihenfolge wird nur in Ihrem Browser gespeichert und ändert sich daher für andere Benutzer nicht.
@@ -66,15 +66,17 @@ Bei einem Eintrag, den Ihre Organisation erstellt hat, enthält das Menü **Akti
 
 ## Werte aus CSV importieren
 
-Mit **Import CSV** fügen Sie viele Einträge der ausgewählten Liste auf einmal hinzu oder aktualisieren sie, statt sie einzeln mit **Zeile hinzufügen** einzugeben. Verwenden Sie die Funktion für das erstmalige Laden einer großen Stammdatenliste oder für regelmäßige Massenaktualisierungen aus einem anderen System.
+Mit **CSV importieren** fügen Sie viele Einträge der ausgewählten Liste auf einmal hinzu oder aktualisieren sie, statt sie einzeln mit **Zeile hinzufügen** einzugeben. Verwenden Sie die Funktion für das erstmalige Laden einer großen Stammdatenliste oder für regelmäßige Massenaktualisierungen aus einem anderen System.
 
-1. Wählen Sie die Liste im linken Bereich und in der Symbolleiste **Import CSV**. Der Dialog **Import values from CSV** öffnet sich für diese Liste.
-2. Wenn Sie eine Vorlage benötigen, laden Sie im Dialog **Sample CSV: one language** oder **Sample CSV: multiple languages** herunter.
+1. Wählen Sie die Liste im linken Bereich und in der Symbolleiste **CSV importieren**. Der Dialog **Werte aus CSV importieren** öffnet sich für diese Liste.
+2. Wenn Sie eine Vorlage benötigen, laden Sie im Dialog **Beispiel-CSV: eine Sprache** oder **Beispiel-CSV: mehrere Sprachen** herunter.
 3. Wählen Sie die **Datei** (eine `.csv`-Datei).
 4. Legen Sie das **Begrenzungszeichen** fest. Standard ist `;`; `,` steht ebenfalls zur Wahl. Wählen Sie das Zeichen, das Ihre Datei tatsächlich verwendet, sonst wird die Kopfzeile nicht erkannt.
 5. Wählen Sie optional eine **Unterorganisation** (nur sichtbar, wenn Ihre Organisation Unterorganisationen hat), um die importierten Einträge ihr zuzuordnen.
-6. Legen Sie bei einer alten einsprachigen Datei mit einer Spalte `label` die **Sprache der Spalte „label“** fest (**Language of the label column**). Standard ist Englisch; bei Dateien mit einer Spalte je Sprache ist die Angabe nicht nötig.
-7. Wählen Sie **Import CSV**. Die Schaltfläche bleibt deaktiviert, bis eine Datei gewählt ist. **Schließen** verlässt den Dialog ohne Import.
+6. Legen Sie bei einer alten einsprachigen Datei mit einer Spalte `label` die **Sprache der Spalte „label“** fest (Feld **Sprache der Spalte label**). Standard ist Englisch; bei Dateien mit einer Spalte je Sprache ist die Angabe nicht nötig.
+7. Wählen Sie **CSV importieren**. Die Schaltfläche bleibt deaktiviert, bis eine Datei gewählt ist. **Schließen** verlässt den Dialog ohne Import.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207-de.png" alt="Dialog Werte aus CSV importieren mit den Beispiel-CSV-Links, Datei, Begrenzungszeichen, Unterorganisation und Sprache der Spalte label, Schließen und CSV importieren"><figcaption><p>Der Dialog <strong>Werte aus CSV importieren</strong> für die ausgewählte Liste. Es ist keine Datei gewählt, daher ist <strong>CSV importieren</strong> noch deaktiviert.</p></figcaption></figure>
 
 **Dateiformat**
 

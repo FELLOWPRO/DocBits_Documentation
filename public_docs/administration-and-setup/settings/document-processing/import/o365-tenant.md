@@ -22,9 +22,9 @@ Prüfen Sie den eingeschränkten Postfachzugriff gemeinsam mit dem Exchange-Admi
 
 ## 3. Die DocBits-Tenant-Verbindung konfigurieren
 
-Öffnen Sie in der vorgesehenen DocBits-Organisation **Settings** → **Document Processing** → **Import** → **Email Import** und wählen Sie **New**.
+Öffnen Sie in der vorgesehenen DocBits-Organisation **Einstellungen** → **Dokumentenverarbeitung** → **Import** → **E-Mail-Import** und wählen Sie **Neu**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Der Abschnitt Email Import mit New, dem Importprotokoll-Symbol und den Tabellenüberschriften; Tabellendaten und die generierte Eingangsadresse sind abgedeckt."><figcaption><p>New öffnet den E-Mail-Einrichtungsassistenten. Vorhandene Tabellendaten und die generierte Eingangsadresse sind in dieser Dokumentationsabbildung abgedeckt.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-de.png" alt="Karte E-Mail-Import mit Neu, der Schaltfläche für das Importprotokoll und der Verbindungsliste"><figcaption><p>Die Karte <strong>E-Mail-Import</strong>: <strong>Neu</strong> startet den Verbindungsassistenten. Postfachnamen und Adressen sind Beispielwerte.</p></figcaption></figure>
 
 Wählen Sie unter **Protocol** die Option **OAuth Office365 - Tenant** und für das vorgesehene Ziel **Document Routing**. Füllen Sie die Tenant-Felder aus, die Ihr Administrator bereitstellt:
 

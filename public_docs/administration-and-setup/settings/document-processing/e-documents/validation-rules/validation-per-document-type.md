@@ -2,30 +2,34 @@
 
 Administratoren legen für jeden Dokumenttyp fest, ob DocBits eingehende E-Rechnungen prüft und ob eine fehlgeschlagene Prüfung das Dokument blockiert. Jede Änderung wird bestätigt und im [Änderungsprotokoll](validation-change-log.md) festgehalten.
 
-> Nur **Organisationsadministratoren** können diese Einstellungen ändern. Andere Benutzer sehen die Tabelle nur lesend oder gar nicht.
+> Nur **Organisationsadministratoren** können diese Einstellungen ändern.
 
 ## Die Tabelle
 
-Gehen Sie zu **Settings → Document Processing → E-Documents → E-Invoice Validation**. Der Tab **Rules and policy** beginnt mit der Tabelle **Validation for each document type**.
+Gehen Sie zu **Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung**. Der Tab **Regeln und Richtlinie** beginnt mit der Tabelle **Prüfung je Dokumenttyp**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Die Tabelle mit den Schaltern Enabled und Blocking.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-de-20261104.png" alt="Prüfung und Blockierung je Dokumenttyp"><figcaption><p>Die Tabelle mit den Schaltern Aktiviert und Blockierend.</p></figcaption></figure>
+
+Die Tabelle hat vier Spalten: **Dokumenttyp**, **Aktiviert**, **Blockierend** und **Accepted Versions And Profiles** (akzeptierte Versionen und Profile). Dokumenttypen werden mit ihren Anzeigenamen angezeigt, zum Beispiel Rechnung oder Gutschrift.
 
 | Schalter | Was er bewirkt |
 | --- | --- |
-| **Enabled** | DocBits prüft jede eingehende E-Rechnung dieses Dokumenttyps und speichert einen [Prüfbericht](validation-report.md). |
-| **Blocking** | Ein Prüfhinweis mit dem Schweregrad Fehler stoppt das Dokument. Es erhält den Status **Error**. Ist Blockierend aus, speichert DocBits den Bericht und das Dokument läuft weiter. **Blocking** können Sie nur einschalten, wenn **Enabled** eingeschaltet ist. |
+| **Aktiviert** | DocBits prüft jede eingehende E-Rechnung dieses Dokumenttyps und speichert einen [Prüfbericht](validation-report.md). |
+| **Blockierend** | Ein Befund mit dem Schweregrad Fehler stoppt das Dokument. Es erhält den Status **Fehler**. Ist die Blockierung aus, speichert DocBits den Bericht und das Dokument läuft weiter. **Blockierend** können Sie nur einschalten, wenn **Aktiviert** eingeschaltet ist. |
 
-Hat ein Dokumenttyp Überschreibungen für Untertypen, zeigt die Tabelle einen Hinweis dazu.
+Beide Schalter zeigen **Ein** oder **Aus**. Die Spalte **Accepted Versions And Profiles** zeigt die akzeptierten XRechnung-Versionen und ZUGFeRD-/Factur-X-Profile, die für den Dokumenttyp gelten, so wie sie unter [Validierungs-Setup und akzeptierte Versionen](validation-setup.md) festgelegt sind. Hat ein Dokumenttyp Einstellungen für Untertypen, zeigt die Tabelle daneben den Hinweis „Einstellungen für Untertypen haben Vorrang vor dieser Richtlinie.“
+
+Wann ändern: Schalten Sie **Aktiviert** für Dokumenttypen ein, die regelmäßig als E-Rechnung eintreffen. Schalten Sie **Blockierend** ein, sobald Sie den Regeln vertrauen und ungültige Rechnungen stoppen möchten, bevor sie Ihren Prozess erreichen. Risiko von **Blockierend**: Rechnungen mit einem Fehler werden nicht verarbeitet, bis sie korrigiert oder abgelehnt sind; beginnen Sie daher bei Unsicherheit mit ausgeschaltetem **Blockierend** (siehe **Migration / Testbetrieb** im Setup-Assistenten).
 
 ## Eine Einstellung ändern
 
 1. Wählen Sie den Schalter, den Sie ändern möchten.
-2. DocBits zeigt **Confirm validation change** mit dem Dokumenttyp und der Änderung, zum Beispiel *Invoice: Blocking → On*.
+2. DocBits zeigt **Änderung der Prüfung bestätigen** mit dem Dokumenttyp und der Änderung, zum Beispiel _Rechnung: Blockierend → Ein_, und eine Zeile, die sagt, was geschieht, zum Beispiel dass neue Dokumente dieses Typs geprüft werden.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-de.png" alt="Bestätigung einer Einstellungsänderung. Die Änderung wurde für diese Aufnahme abgebrochen."><figcaption><p>Bestätigung einer Einstellungsänderung. Die Änderung wurde für diese Aufnahme abgebrochen.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-validation-confirm-de.png" alt="Der Dialog „Änderung der Prüfung bestätigen“"><figcaption><p>Jede Änderung braucht eine Bestätigung</p></figcaption></figure>
 
 3. Lesen Sie den Hinweis: **Bereits gespeicherte Prüfberichte bleiben unverändert.** Die Änderung gilt nur für neue Prüfungen, auch bei einem Neustart der Verarbeitung eines Dokuments.
-4. Wählen Sie **Confirm change** oder **Cancel**, um die alte Einstellung zu behalten.
+4. Wählen Sie **Änderung bestätigen** oder **Abbrechen**, um die alte Einstellung zu behalten.
 
 Fehlt Ihnen die Berechtigung, zeigt DocBits eine Meldung, dass ein Organisationsadministrator erforderlich ist, und nichts ändert sich.
 

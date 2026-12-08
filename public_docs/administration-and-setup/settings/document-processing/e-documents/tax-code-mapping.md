@@ -1,28 +1,62 @@
 # E-Rechnungs-Steuerkategorien ERP-Steuercodes zuordnen
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-de.png" alt="Formular für die Steuercode-Zuordnung vor dem Speichern eines Eintrags. Einige Kategorienbeschreibungen erscheinen in der aktuellen Oberfläche auf Englisch; die technischen Kategoriecodes bleiben unverändert."><figcaption><p>Formular für die Steuercode-Zuordnung vor dem Speichern eines Eintrags. Einige Kategorienbeschreibungen erscheinen in der aktuellen Oberfläche auf Englisch; die technischen Kategoriecodes bleiben unverändert.</p></figcaption></figure>
+E-Rechnungen können eine Umsatzsteuerkategorie wie **S** statt des Steuercodes des ERP enthalten. Das **eDoc Steuercode-Mapping** definiert die vorgesehene Umsetzung. Es ist von der Bearbeitung von Steuerbeträgen und von den E-Rechnungs-Prüfregeln getrennt.
 
-E-Rechnungen können eine Umsatzsteuerkategorie wie **S** statt des benötigten ERP-Steuercodes enthalten. Die Steuercode-Zuordnung definiert diese Umsetzung. Sie ist von Steuerbetragskorrekturen und E-Rechnungs-Prüfregeln getrennt.
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-de.png" alt="Das Formular für das Steuercode-Mapping, bevor ein Eintrag gespeichert wurde."><figcaption><p>Das Formular für das Steuercode-Mapping, bevor ein Eintrag gespeichert wurde.</p></figcaption></figure>
 
 ## Voraussetzungen
 
-Sie benötigen Administratorrechte, Steuerland, Kategorie und Steuersatz der Rechnung sowie einen mit der ERP-Verwaltung abgestimmten Steuercode. Prüfen Sie Organisation und Unterorganisation. Die Seite muss in Ihrer Version verfügbar sein.
+Sie benötigen Administratorrechte; die Seite steht anderen Benutzern nicht zur Verfügung. Änderungen gelten nur für die aktuelle Organisation. Halten Sie Steuerland, Umsatzsteuerkategorie und Steuersatz der betroffenen Rechnungen bereit sowie den mit Ihrer ERP-Verwaltung abgestimmten ERP-Steuercode.
 
-## Zuordnung erstellen und prüfen
+## Zuordnung hinzufügen
 
-1. Öffnen Sie **Einstellungen → E-Dokumente → Steuercode-Zuordnung** und prüfen Sie bestehende Einträge.
-2. Wählen Sie **Steuercode-Mapping hinzufügen**.
-3. Geben Sie das Steuerland als zweistelligen ISO-Code ein, beispielsweise `DE`.
-4. Wählen Sie die Umsatzsteuerkategorie: etwa **S** für regulären Steuersatz, **Z** für Nullsatz, **E** für steuerbefreit oder **O** für außerhalb des Steuerumfangs. Tauschen Sie Kategorien nicht zum Umgehen einer Fehlermeldung aus.
-5. Geben Sie einen bestimmten Steuersatz ein. Leer bedeutet laut Formular jeden Steuersatz dieser Kategorie.
-6. Geben Sie den ERP-Steuercode und gegebenenfalls die Unterorganisationen an. Ein leerer ERP-Code erlaubt ausdrücklich die unveränderte Rohkategorie; verwenden Sie dies nur, wenn das Ziel sie akzeptiert.
-7. Fügen Sie den Eintrag hinzu. Prüfen Sie gespeichertes Land, Kategorie, Satz, ERP-Code, Geltungsbereich und Aktivstatus.
-8. Testen Sie eine passende E-Rechnung mit kontrolliertem Exportziel. Prüfen Sie tatsächlichen ERP-Code und Antwort sowie den Fehlerfall einer fehlenden/falschen Zuordnung.
+1. Öffnen Sie **Einstellungen → Dokumentenverarbeitung → E-Dokumente → Steuercode-Mapping**. Die Tabelle listet vorhandene Einträge mit den Spalten **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** und **Active**. Eine leere Tabelle zeigt nur die Kopfzeile.
+2. Wählen Sie **Mapping hinzufügen**.
+3. Geben Sie das **Steuerland** als zweistelligen ISO-Code ein, beispielsweise `DE`. Das Feld ist ein Pflichtfeld.
+4. Wählen Sie die **E-Rechnungs-Steuerkategorie** (Standard: **S — Standard rate**). Die Liste ist fest vorgegeben und enthält die zehn Kategorien unten. Sie haben unterschiedliche Bedeutungen; tauschen Sie sie nicht aus, um eine Fehlermeldung zu umgehen.
+5. Geben Sie optional den **Steuersatz (%)** ein. Leer bedeutet: jeder Steuersatz dieser Kategorie.
+6. Geben Sie den **ERP-Steuercode** ein. Leer bedeutet, dass die Rohkategorie ausdrücklich unverändert exportiert werden darf; verwenden Sie dies nur, wenn das Ziel die Kategorie akzeptiert. Solche Einträge erscheinen mit einem orangefarbenen Badge **Ohne Mapping erlaubt**.
+7. Wählen Sie optional genau eine **Unterorganisation** (Einfachauswahl). Leer bedeutet: Das Mapping gilt für die gesamte Organisation. Für mehrere Unterorganisationen legen Sie je einen Eintrag an.
+8. Wählen Sie **Hinzufügen**. Neue Einträge sind immer aktiv; die Spalte **Active** dient nur der Anzeige (grünes Häkchen).
+9. Testen Sie eine repräsentative E-Rechnung mit einem kontrollierten Exportziel und testen Sie auch ein fehlendes Mapping, um den Fehlerfall zu prüfen.
 
-Eine deutsche Rechnung mit `S` und Satz `19` benötigt den dafür eingerichteten ERP-Code. Entnehmen Sie ihn Ihrer Konfiguration; ein Democode ist kein Produktivstandard.
+| Code | Bedeutung |
+|---|---|
+| S | Regulärer Steuersatz (Standard rate) |
+| AA | Ermäßigter Steuersatz (Lower rate) |
+| Z | Nullsatz (Zero rated) |
+| E | Steuerbefreit (Exempt from tax) |
+| AE | Umkehrung der Steuerschuldnerschaft (VAT reverse charge) |
+| K | Innergemeinschaftlich steuerbefreit (Intra-community exempt) |
+| G | Ausfuhr außerhalb der EU (Export outside the EU) |
+| O | Außerhalb des Steuerumfangs (Outside scope of tax) |
+| L | Kanarische Inseln (IGIC) |
+| M | Ceuta/Melilla (IPSI) |
+
+Die Kategoriebezeichnungen werden in jeder Oberflächensprache auf Englisch angezeigt.
+
+Eine deutsche Rechnung mit der Kategorie `S` und dem Satz `19` benötigt beispielsweise den dafür eingerichteten ERP-Code. Entnehmen Sie den tatsächlichen Code Ihrer ERP-Konfiguration; ein Demonstrationscode ist kein Produktivstandard.
+
+## Eingaberegeln
+
+* Das Steuerland muss aus genau zwei Buchstaben bestehen.
+* Der ERP-Steuercode darf höchstens 50 Zeichen lang sein und keinen Unterstrich (`_`) enthalten.
+* Für dieselbe Kombination aus Land, Kategorie, Steuersatz und Unterorganisation darf nur ein aktiver Eintrag existieren. Andernfalls lehnt DocBits den Eintrag mit der Meldung „An active mapping with this key already exists“ ab.
+
+## Welcher Eintrag verwendet wird
+
+Passen mehrere Einträge zu einer Rechnungszeile, gewinnt der spezifischste: Ein Eintrag für die Unterorganisation hat Vorrang vor einem organisationsweiten Eintrag, und ein Eintrag mit exaktem Steuersatz hat Vorrang vor einem Eintrag nur für die Kategorie. Sind zwei Einträge gleich spezifisch, ist die Zuordnung mehrdeutig und der Export bricht mit einem Fehler ab; vermeiden Sie daher überlappende Einträge.
+
+## Was beim Export geschieht
+
+Vor einem Export ersetzt DocBits die Roh-Umsatzsteuerkategorien (wie `S` oder `Z`) in Steuercode-Feldern und in den Steuerspalten von Tabellen durch den zugeordneten ERP-Steuercode. Hat eine Kategorie keinen Eintrag, bricht der Export mit einem Fehler ab, statt einen ungültigen Steuercode an das ERP zu senden. Ein Eintrag mit leerem ERP-Code lässt die Rohkategorie durch. Änderungen gelten nur für spätere Exporte; frühere Exporte werden nicht verändert.
+
+## Zuordnung ändern oder löschen
+
+Einträge lassen sich nicht bearbeiten. Um einen Eintrag zu ändern, löschen Sie ihn mit dem roten Papierkorbsymbol in der letzten Spalte (Dialog bestätigen) und legen ihn erneut an. Das Löschen ist endgültig und wirkt sich nur auf zukünftige Exporte aus.
 
 ## Fehler beheben
 
-Vergleichen Sie bei fehlender Zuordnung tatsächliches Land, Kategorie, Satz, Geltungsbereich und Aktivstatus. Prüfen Sie die Integrationsantwort, bevor Sie einen Export mit unklarem Zielergebnis wiederholen. Das Entfernen einer Zuordnung verändert zukünftige Vorgänge und macht frühere Exporte nicht rückgängig.
+Vergleichen Sie bei einem Fehler wegen fehlender Zuordnung Land, Kategorie, Steuersatz und Unterorganisation der Rechnung mit Ihren Einträgen. Prüfen Sie die Antwort der Integration, bevor Sie einen Export mit unklarem Zielergebnis wiederholen.
 
-Siehe [E-Rechnungsprüfung](validation-rules/README.md) und [Export](../export/README.md).
+Siehe [E-Rechnungs-Prüfung](validation-rules/README.md) und [Export](../export/README.md).

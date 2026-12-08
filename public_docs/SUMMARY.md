@@ -443,7 +443,7 @@
       * [Estrazione delle tabelle per l’elemento di costo](administration-and-setup/settings/document-processing/classification-and-extraction/table-extraction-for-costing-element.md)
       * [Estrarre automaticamente il codice d’imposta](administration-and-setup/settings/document-processing/classification-and-extraction/auto-extract-tax-code.md)
       * [Modello AI](administration-and-setup/settings/document-processing/classification-and-extraction/ai-model.md)
-    * [Ricerca dei dati anagrafici](administration-and-setup/settings/document-processing/master-data-lookup.md)
+    * [Ricerca di dati anagrafici](administration-and-setup/settings/document-processing/master-data-lookup.md)
     * [Elenchi di valori](administration-and-setup/settings/document-processing/list-of-values.md)
     * [Esportazione](administration-and-setup/settings/document-processing/export.md)
       * [Voci di riga nell'esportazione](administration-and-setup/settings/document-processing/line-items-in-export.md)

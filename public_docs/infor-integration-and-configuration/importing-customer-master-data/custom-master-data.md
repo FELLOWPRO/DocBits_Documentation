@@ -1,31 +1,83 @@
 ---
-description: Preparare le sorgenti dei dati anagrafici personalizzati in DocBits
+description: Configurare un modello di dati anagrafici personalizzati o un endpoint API in DocBits.
 ---
 
 # Dati anagrafici personalizzati
 
-## Disponibilità della funzione <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
+I dati anagrafici personalizzati (**Custom Master Data**) ti permettono di collegare DocBits a un tuo endpoint API e di usare i dati restituiti come dati anagrafici, ad esempio la tua tabella di fornitori o articoli, accanto ai dati gestiti da DocBits. Prima di iniziare, prepara con il tuo amministratore dell'integrazione l'URL dell'API, i dati di autenticazione e una risposta di esempio.
 
-Verifica con l’amministratore la disponibilità dei dati anagrafici personalizzati in **Impostazioni → Modulo**. L’abilitazione è una modifica dell’organizzazione: controlla autorizzazioni e requisiti dell’integrazione prima di procedere.
+## Attivare i dati anagrafici personalizzati <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
 
-## Panoramica <a href="#feature-overview" id="feature-overview"></a>
+I dati anagrafici personalizzati sono un modulo. Per attivarlo, vai a **Impostazioni → Elaborazione Documenti → Modulo → Document Integration** e attiva l'interruttore **Custom Master Data** nella sezione **Document type configuration**.
 
-Apri la ricerca dei dati anagrafici nelle impostazioni e l’area per le sorgenti personalizzate. Nella versione illustrata la preparazione distingue una **preimpostazione** di connessione e l’**endpoint** che la usa. I primi passaggi della procedura non dimostrano che una tabella sia stata creata o popolata.
+Per ulteriori informazioni sui moduli, vedi [Modulo](../../administration-and-setup/settings/document-processing/module/README.md).
 
-## Preparare una preimpostazione <a href="#create-a-template" id="create-a-template"></a>
+## Aprire la finestra Custom Master Data
 
-Apri la creazione di una preimpostazione e scegli il tipo di API richiesto dall’integrazione, ad esempio **ION API** o **OAuth2**. Fornisci soltanto le credenziali autorizzate per la sorgente prevista. I campi successivi dipendono dall’opzione e dalla versione installata.
+Quando il modulo è attivo, vai a **Impostazioni → Elaborazione Documenti → Ricerca di dati anagrafici**. Nell'elenco dei gruppi di dati anagrafici a sinistra, fai clic sull'icona delle **impostazioni** accanto a **Dati API ERP** per aprire la finestra **Custom Master Data**. L'icona più accanto a **Importato** serve per i caricamenti CSV, non per gli endpoint API.
 
-<figure><img src="../../.gitbook/assets/native-custom-master-data-preset-it-20261023.png" alt="Primo passaggio Crea preimpostazione con Quale API si desidera utilizzare? e opzioni tecniche ION API e OAuth2. Nessuna credenziale è stata inserita e nessuna preimpostazione è stata salvata."><figcaption><p>Primo passaggio Crea preimpostazione con Quale API si desidera utilizzare? e opzioni tecniche ION API e OAuth2. Nessuna credenziale è stata inserita e nessuna preimpostazione è stata salvata.</p></figcaption></figure>
+La finestra elenca le tue tabelle di dati anagrafici personalizzati con **Name**, **Mode**, **Method** e **Body Type** e offre due modi per aggiungerne una nuova:
 
-## Preparare un endpoint <a href="#create-an-endpoint" id="create-an-endpoint"></a>
+- **Create Template**: definisce una preimpostazione riutilizzabile che puoi scegliere quando crei gli endpoint.
+- **Create Endpoint**: collega una tabella di dati anagrafici che DocBits popola dalla tua API.
 
-Apri la creazione di un endpoint e seleziona la preimpostazione appropriata. **Vuoto**, **ION API** e **OAuth2** sono le scelte fisse visibili; eventuali preimpostazioni dell’organizzazione sono valori configurati, non impostazioni universali.
+Ogni connessione esistente ha quattro azioni di riga:
 
-<figure><img src="../../.gitbook/assets/native-custom-master-data-template-it-20261023.png" alt="Primo passaggio Selezionare la preimpostazione per l’endpoint, con Vuoto, ION API e OAuth2. I nomi configurati sono nascosti mantenendo la disposizione. Nessuna scelta o connessione è stata completata."><figcaption><p>Primo passaggio Selezionare la preimpostazione per l’endpoint, con Vuoto, ION API e OAuth2. I nomi configurati sono nascosti mantenendo la disposizione. Nessuna scelta o connessione è stata completata.</p></figcaption></figure>
+* **Edit** apre la configurazione dell'endpoint.
+* **Trigger Endpoint** esegue subito la chiamata API invece di attendere la successiva ricerca automatica.
+* **Clear data** elimina tutti i record del set di dati, inclusi quelli provenienti da altre fonti, come un caricamento CSV. La configurazione dell'endpoint viene mantenuta, quindi puoi attivarlo di nuovo; fino ad allora le ricerche che usano il set di dati non restituiscono risultati.
+* **Delete** rimuove la connessione da DocBits. L'origine dati sul tuo lato non viene modificata.
 
-## Verificare risposta e mappatura
+## Creare un modello
 
-Nei passaggi previsti dalla tua installazione, configura URL, nome della sorgente, percorso dei dati nella risposta e mappatura delle colonne. Non confondere un semplice percorso a punti con tutte le espressioni JSONPath: controlla la sintassi accettata e la struttura effettiva della risposta. Il [riferimento JSONPath di Hevo](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/) illustra le espressioni generali, ma non certifica quali varianti siano supportate dalla tua integrazione DocBits.
+Fai clic su **Create Template** per definire una preimpostazione che puoi riutilizzare in più endpoint. I modelli si gestiscono nella pagina **Create Preset** (**Impostazioni → Ricerca di dati anagrafici → Create Preset**).
 
-Prima di salvare, verifica autenticazione, risposta, tipi di dati, chiavi e mappatura su un campione autorizzato. Dopo il salvataggio controlla l’esito del caricamento: il completamento della procedura non garantisce che la sorgente sia raggiungibile o che le righe siano state importate. Questa verifica si è limitata ai primi passaggi vuoti, senza richieste a sorgenti esterne, creazione di tabelle o salvataggi.
+Il primo passaggio è **Select Preset**: scegli se la preimpostazione deve usare il file **ION API** della tua organizzazione oppure **OAUTH2**. Con ION API carichi nella schermata successiva il file JSON ION API dell'organizzazione; con OAUTH2 inserisci le credenziali durante la configurazione della preimpostazione.
+
+<figure><img src="../../.gitbook/assets/native-custom-master-data-preset-it-20261023.png" alt="Pagina Create Preset con il passaggio Select Preset che offre ION API e OAUTH2"><figcaption><p>Create Preset, Select Preset: ION API o OAUTH2</p></figcaption></figure>
+
+Nel passaggio **Configure Preset** assegna alla preimpostazione un nome senza spazi, scegli il tipo di corpo e il metodo della richiesta, quindi inserisci l'URL di base e l'URL della chiamata API. Le altre schede descrivono la chiamata stessa:
+
+- **Params**: parametri di query come coppie chiave/valore.
+- **Headers**: campi di intestazione HTTP come coppie chiave/valore.
+- **Authorization**: il tipo di autenticazione e i relativi dati JSON; il campo di caricamento accetta un file JSON di autenticazione.
+- **Body**: il corpo della richiesta, inviato per i metodi che ne prevedono uno.
+
+Prosegui con **Select Tabledata Path** e **Create Table with Response** come descritto di seguito per un endpoint e concludi con **Done**. La preimpostazione salvata compare poi nel passaggio **Select Preset** della procedura guidata dell'endpoint.
+
+## Creare un endpoint
+
+Fai clic su **Create Endpoint** per collegare una tabella di dati anagrafici. La procedura guidata ha quattro passaggi.
+
+### Passaggio 1: Select Preset
+
+Scegli il punto di partenza: **Blank** per configurare tutto da te, **ION API** per precompilare l'autenticazione dal file ION API della tua organizzazione, **OAUTH2** per precompilare l'autenticazione OAuth2, oppure uno dei tuoi modelli salvati.
+
+<figure><img src="../../.gitbook/assets/native-custom-master-data-template-it-20261023.png" alt="Pagina Create con il passaggio Select Preset che offre Blank, ION API, OAuth2 e i modelli salvati"><figcaption><p>Create Endpoint, Select Preset: Blank, ION API, OAuth2 o un modello salvato</p></figcaption></figure>
+
+### Passaggio 2: Configure API Endpoint
+
+Inserisci un **Endpoint Name** senza spazi; questo nome diventa il nome della tua tabella di dati anagrafici.
+
+Attiva **Dynamic Lookup Population Based on Document Fields** se la ricerca deve dipendere dal documento in elaborazione. DocBits compila quindi i segnaposto nella chiamata API (nell'URL, nei parametri di query o nelle intestazioni) con valori presi dal documento corrente, così la chiamata può restituire dati pertinenti a quel documento.
+
+Seleziona il **Body Type** e il **Method** della chiamata e inserisci il **Base URL**. Le schede sottostanti descrivono la chiamata:
+
+- **Params**: parametri di query come coppie chiave/valore; con la compilazione dinamica i valori possono provenire dai campi del documento.
+- **Headers**: campi di intestazione HTTP come coppie chiave/valore, aggiunti con **Add New**.
+- **Authorization**: il tipo di autenticazione e i relativi dati JSON. I tipi disponibili dipendono dalla preimpostazione selezionata.
+- **Body**: il corpo della richiesta per i metodi che ne inviano uno. **Beautify** formatta il JSON per una lettura più facile.
+
+Usa **Continue** per proseguire; **Back** torna al passaggio precedente senza perdere i dati inseriti.
+
+### Passaggio 3: Select Tabledata Path
+
+Inserisci il **JSON path**, in notazione a punti, del campo della risposta API che contiene i dati della tabella. La pagina mostra la risposta API accanto ai dati estratti, così puoi verificare se il percorso seleziona le voci corrette. Per ulteriori informazioni sulla notazione a punti, vedi [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Passaggio 4: Create Table with Response
+
+Associa i valori della risposta alle colonne che desideri creare: inserisci un nome per la colonna e il valore corrispondente della risposta, quindi fai clic su **Add**. Usa **Test Extraction** per verificare che DocBits legga i valori attesi prima di salvare.
+
+Infine, fai clic su **Done** per creare e popolare la nuova tabella di dati anagrafici.
+
+Per aiuto nel trovare e usare i dati anagrafici dopo la configurazione, vedi [Ricerca di dati anagrafici](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

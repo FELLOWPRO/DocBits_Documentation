@@ -213,3 +213,7 @@ La vidéo utilise une configuration de test dédiée avec des factures synthéti
 {% hint style="info" %}
 Dans la vidéo, le numéro de facture envoyé au récepteur provient du champ DocBits `invoice_id`. Le test porte uniquement sur les données d'en-tête. Les lignes de facture et les comptabilisations dans l'ERP demandent des contrôles métier distincts pour chaque projet. Dans les projets réels, le système cible, les permissions et la sous-organisation doivent correspondre au processus prévu.
 {% endhint %}
+
+## Factures pour Infor LN et CSD
+
+Consultez les guides [Infor LN](../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md), [Infor CSD](../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) et la [liste de contrôle](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md). Utilisez l’interface et le mapping convenus pour l’ERP destinataire.

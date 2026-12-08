@@ -13,3 +13,7 @@ Ouvrez-le depuis **Paramètres → Supplier Settings**.
 | [Autorisations fournisseur](supplier-permissions.md) | Les groupes de fournisseurs, et lesquels de vos utilisateurs sont associés à quels groupes de fournisseurs. |
 
 Ordre typique pour une nouvelle configuration : définissez les groupes de fournisseurs et l'association des utilisateurs, adaptez la présentation et les paramètres généraux, ajustez les modèles d'e-mails, puis vérifiez enfin la configuration de l'exportation avec un fournisseur de test.
+
+## Infor LN et Infor CSD
+
+Consultez [Portail fournisseurs et Infor LN](export-configuration-for-supplier-portal-for-ln.md) et [Portail fournisseurs et Infor CSD](export-configuration-for-supplier-portal-for-csd.md). L’import des fournisseurs et l’export des factures sont distincts de la création ou modification d’un fournisseur dans l’ERP depuis le portail.

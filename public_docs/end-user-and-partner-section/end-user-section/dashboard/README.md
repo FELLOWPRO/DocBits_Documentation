@@ -69,11 +69,21 @@ Otwórz koło zębate **Ustawienia zaawansowane** po prawej stronie paska wyszuk
 
 Statusy przetwarzania wskazują etapy takie jak OCR, klasyfikacja i eksport. **Gotowy do walidacji** oznacza możliwość sprawdzenia dokumentu. Statusy zatwierdzania wskazują oczekiwanie na akceptację. **Eksportowano** oznacza zakończenie eksportu dokumentu. Kliknij status **Błąd**, aby zobaczyć dostępne szczegóły.
 
-Jeśli dostępne są czasy przetwarzania, najedź na status, aby zobaczyć etapy i czas ich trwania. Dokumenty z możliwymi duplikatami mają ikonę duplikatu; otwórz ją, aby porównać powiązane dokumenty.
+Jeśli dostępne są czasy przetwarzania, najedź na status, aby zobaczyć etapy i czas ich trwania. Przy dokumentach z możliwymi duplikatami pojawia się pomarańczowa ikona duplikatu (podpowiedź **Pokaż duplikaty**); otwórz ją, aby porównać powiązane dokumenty.
 
-Otwórz wiersz, aby pracować na ekranie walidacji. Menu działań zawiera dozwolone operacje: przypisanie, pobieranie, historię i ponowne uruchomienie przetwarzania. Warianty pobierania zależą od dokumentu i mogą uwzględniać adnotacje lub formaty faktur elektronicznych.
+Otwórz wiersz, aby pracować na ekranie walidacji. Menu działań zawiera dozwolone operacje: przypisanie, pobieranie, historię i ponowne uruchomienie przetwarzania. Warianty pobierania zależą od dokumentu i mogą uwzględniać adnotacje lub formaty faktur elektronicznych. Każda pozycja menu wraz z warunkami i skutkami jest opisana w [Akcje w wierszu](row-actions.md).
 
 Zaznacz kilka dokumentów i otwórz menu w nagłówku tabeli, aby wykonać dozwolone działania zbiorcze: przypisanie, scalanie, ponowne uruchomienie, ponowny eksport lub usuwanie. Sprawdź zaznaczenie i każde potwierdzenie. Te działania mogą zmieniać dokumenty; zapisanie widoku zmienia tylko wygląd listy pracy.
+
+## Dzienniki dokumentów
+
+Otwórz menu **Akcje** wiersza i wybierz **Dzienniki dokumentów**, aby zobaczyć, co się stało z dokumentem. Wszystkie pozostałe akcje w wierszu opisano w [Akcje w wierszu](row-actions.md).
+
+Okno zawiera zapisane wpisy w czterech kolumnach: **Modified By/On**, **Description**, **Previous Status** i **Current Status**. Jeśli dla dokumentu nic nie zapisano, wyświetla komunikat **No Record Found!**.
+
+Zmień szerokość kolumny, przeciągając separator między dwoma nagłówkami kolumn. Gdy okno jest węższe niż tabela, przewiń w bok, aby dotrzeć do ostatniej kolumny; nagłówek pozostaje widoczny podczas przewijania wierszy. Opis ucięty w komórce pokazuje pełny tekst po najechaniu na niego kursorem.
+
+Zamknij okno przyciskiem X na pasku tytułu.
 
 ## Zapisywanie osobistego pulpitu
 

@@ -58,6 +58,7 @@
     * [Scalanie dokumentów](end-user-and-partner-section/end-user-section/dashboard/document-merging.md)
     * [Dzielenie pliku PDF i porządkowanie stron](end-user-and-partner-section/end-user-section/dashboard/manual-pdf-splitting.md)
     * [Status dokumentów](end-user-and-partner-section/end-user-section/dashboard/document-status.md)
+    * [Akcje w wierszu](end-user-and-partner-section/end-user-section/dashboard/row-actions.md)
     * [Filtrowanie dokumentów](end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md)
     * [Szybkie wyszukiwanie](end-user-and-partner-section/end-user-section/dashboard/quick-search.md)
     * [Smart Search Ranking](end-user-and-partner-section/end-user-section/dashboard/smart-search-ranking.md)

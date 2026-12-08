@@ -2,7 +2,7 @@
 
 ### Überblick
 
-Die Einstellung **Barcode-Zuordnung** (Barcode Assignment) fügt dem **Validierungs-Bildschirm** ein Barcode-Werkzeug hinzu. Es liest die in einem Dokument gefundenen Barcodes und QR-Codes aus und ermöglicht Ihnen, **deren Werte den Feldern des Dokuments zuzuordnen** — zum Beispiel eine Bestell-, Referenz- oder Lieferscheinnummer aus einem Barcode zu übernehmen, statt sie abzutippen.
+Die Einstellung **Barcode Assignment** fügt dem **Validierungs-Bildschirm** ein Barcode-Werkzeug hinzu. Es liest die in einem Dokument gefundenen Barcodes und QR-Codes aus und ermöglicht Ihnen, **deren Werte den Feldern des Dokuments zuzuordnen** — zum Beispiel eine Bestell-, Referenz- oder Lieferscheinnummer aus einem Barcode zu übernehmen, statt sie abzutippen.
 
 Diese Einstellung ist **standardmäßig deaktiviert**.
 
@@ -10,11 +10,11 @@ Diese Einstellung ist **standardmäßig deaktiviert**.
 
 1. Gehen Sie zu **Einstellungen**.
 2. Wählen Sie **Dokumentenverarbeitung** (Seitenleistengruppe **Dokumentenverarbeitung**).
-3. Wählen Sie **Modul**.
-4. Öffnen Sie den Abschnitt **Dokumenttyp**.
-5. Finden Sie **Barcode-Zuordnung** und schalten Sie den Schalter ein.
+3. Wählen Sie **Modul** und öffnen Sie **Document Integration**.
+4. Öffnen Sie den Abschnitt **Document Type**.
+5. Finden Sie **Barcode Assignment** und schalten Sie den Schalter ein.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schalter Barcode-Zuordnung"><figcaption><p>Der Schalter Barcode-Zuordnung unter Einstellungen → Dokumentverarbeitung → Modul.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schalter Barcode Assignment"><figcaption><p>Der Schalter Barcode Assignment unter Einstellungen → Modul → Document Integration.</p></figcaption></figure>
 
 ### Was Sie nach dem Aktivieren erhalten
 
@@ -33,14 +33,14 @@ DocBits erkennt die Barcodes während der Dokumentverarbeitung und bietet ihre d
 <figure><img src="../../../../.gitbook/assets/barcode_assignment_demo_invoice.png" alt="Demo-Rechnung mit mehreren Barcode-Typen"><figcaption><p>Beispielhafte DocBits-Demo-Rechnung mit drei Barcode-Typen (QR-Code → Bestellnummer, Code 128 → Rechnungsnummer, EAN-13 → Lieferanten-GLN), die jeweils einen einem Feld zuordenbaren Wert kodieren.</p></figcaption></figure>
 
 {% hint style="info" %}
-Welche Barcode-Typen erkannt werden, steuert die Einstellung **Bar-Code / QR-Code-Extraktion**. Zeigt der Dialog *„no barcodes extracted found“*, stellen Sie sicher, dass die Barcode-Extraktion aktiviert ist und die erwarteten Typen (zum Beispiel QR-Code, Code 128, EAN-13) ausgewählt sind. Siehe [Bar-Code / QR-Code-Extraktion](bar-code-qr-code-extraction/README.md).
+Welche Barcode-Typen erkannt werden, steuert die Einstellung **Bar-Code/QR Code extraction**. Zeigt der Dialog *„no barcodes extracted found“*, stellen Sie sicher, dass die Barcode-Extraktion aktiviert ist und die erwarteten Typen (zum Beispiel QR-Code, Code 128, EAN-13) ausgewählt sind. Siehe [Bar-Code / QR-Code-Extraktion](bar-code-qr-code-extraction/README.md).
 {% endhint %}
 
 ### Den Barcode-Zuordnungs-Dialog verwenden
 
 1. Öffnen Sie ein Dokument im **Validierungs-Bildschirm**.
 2. Klicken Sie auf das **Barcode-Symbol** in der rechten Werkzeugleiste.
-3. Der Dialog **Barcode-Zuordnung** listet jeden von DocBits im Dokument erkannten Barcode auf, dargestellt als `Barcode <n> : <Wert>`.
+3. Der Dialog **Barcode Assignment** listet jeden von DocBits im Dokument erkannten Barcode auf, dargestellt als `Barcode <n> : <Wert>`.
 
 <figure><img src="../../../../.gitbook/assets/s150-barcode_assignment_dialog-de.png" alt="Dialog zur Zuordnung erkannter Barcodes zu Dokumentfeldern."><figcaption><p>Dialog zur Zuordnung erkannter Barcodes zu Dokumentfeldern.</p></figcaption></figure>
 

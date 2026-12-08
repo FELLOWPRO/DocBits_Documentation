@@ -4,8 +4,8 @@ DocBits Operator führt Aufgaben anhand Ihrer Anweisungen aus. Eine Anweisung be
 
 ## Aktivieren und öffnen
 
-1. Öffnen Sie **Einstellungen → Module → Dokumentintegration**.
-2. Scrollen Sie zu **DocBits Operator** und aktivieren Sie die Funktion, sofern Sie die nötigen Berechtigungen haben.
+1. Öffnen Sie **Einstellungen → Modul → Document Integration** (Seitenleistengruppe **Dokumentenverarbeitung**).
+2. Schalten Sie auf der Karte **Document Type** **DocBits Operator** ein. Das erfordert einen Organisationsadministrator. Zuerst öffnet sich ein Abonnementdialog; der Schalter bleibt ausgeschaltet, bis Sie bestätigen.
 3. Öffnen Sie **DocBits Operator** über die Hauptnavigation der Anwendung.
 
 <figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-de.png" alt="Module der Dokumentintegration: Skripte, Dokumentenscan, Barcode-Erkennung und benutzerdefinierte Stammdaten."><figcaption><p>Module der Dokumentintegration: Skripte, Dokumentenscan, Barcode-Erkennung und benutzerdefinierte Stammdaten.</p></figcaption></figure>

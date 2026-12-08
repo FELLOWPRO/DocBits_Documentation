@@ -4,7 +4,7 @@ Die Vertex Tax Verifizierung vergleicht die Steuer, die ein Lieferant auf einer 
 
 ## So funktioniert es
 
-1. Das Dokument erreicht den Auslösepunkt. Sie wählen ihn in den Moduleinstellungen: **Vor dem Export** (Standard) oder **Vor der Genehmigung**.
+1. Das Dokument erreicht den Auslösepunkt. Sie wählen ihn in den Vertex-Tax-Einstellungen: **Vor dem Export** (Standard) oder **Vor der Genehmigung**.
 2. DocBits sendet die Rechnungspositionen an Vertex und erhält die berechnete Steuer.
 3. DocBits schreibt das Ergebnis zurück ins Dokument: den **Vertex-Steuerbetrag** und den **Vertex-Steuersatz** pro Position sowie die Kopfsummen **Verkäufersteuer** (die auf der Rechnung berechnete Steuer), **Vertex Tax**, die Zwischensumme und die **Varianz**.
 4. DocBits vergleicht die Verkäufersteuer mit der Vertex-Steuer:
@@ -33,16 +33,15 @@ Die Verifizierung läuft nur für Dokumenttypen, die eine Exportkonfiguration vo
 
 ## Die Integration einrichten
 
-Öffnen Sie **Einstellungen** → **Module** → **Bestellung & Finanzen** und gehen Sie zur Karte **Vertex Tax Integration**. Die Seite enthält auch die Einstellungen für den PO-Abgleich und die automatische Kontierung.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-de.png" alt="Die Karte Vertex Tax Integration mit Verbindungs- und Toleranzeinstellungen"><figcaption><p>Die Karte Vertex Tax Integration. Mandanten- und Client-Werte sind in diesem Screenshot durch Platzhalter ersetzt.</p></figcaption></figure>
+Öffnen Sie **Einstellungen** → **Third-party integrations** → **Vertex Tax** (Seitenleistengruppe **System & Administration**). Sie können auch auf der Karte **Vertex Tax Integration** unter **Einstellungen** → **Modul** → **Order & Finance** auf **Open Vertex Tax** klicken; diese Karte zeigt nur diesen Verweis und enthält selbst keine Einstellungen.
 
 1. Schalten Sie **Vertex Tax Integration** ein. Die Funktion benötigt das Vertex-Steuer-Abonnement.
 2. Geben Sie die **Basis-URL** Ihres Vertex-Token-Endpunkts, Ihre **Client-ID** und Ihr **Kundengeheimnis** ein.
 3. Klicken Sie auf **Verbindung testen** und dann auf **Speichern**.
 4. Legen Sie die Toleranz und den Auslöser fest:
-   * **Varianztyp:** **Festbetrag** oder **Prozentsatz**.
+   * **Varianztyp:** **Festbetrag** oder **Prozent**.
    * **Varianzschwelle:** Die Abweichung, die noch akzeptiert wird. Der Standard ist ein Festbetrag von 25. Im Prozentmodus geben Sie den Wert als Dezimalzahl ein, zum Beispiel 0,05 für 5 %.
+   * **Variance Mode:** Legt fest, welche Abweichungen abgelehnt werden können. Standardmäßig wird nur eine Verkäufersteuer abgelehnt, die **höher** ist als die Vertex-Steuer (Überberechnung); eine niedrigere Verkäufersteuer wird akzeptiert und der fehlende Betrag abgegrenzt. Die Alternative **Reject over- and under-charges** wendet die Schwelle in beiden Richtungen an, sodass auch eine zu niedrige Verkäufersteuer abgelehnt wird. Wählen Sie sie nur, wenn Ihr Steuerteam auch Unterberechnungen erkennen möchte.
    * **Verifizierungsauslöser:** **Vor dem Export** oder **Vor der Genehmigung**. Bei **Vor der Genehmigung** läuft die Prüfung während der Verarbeitung des Dokuments, bevor es zur Genehmigung geht. Schlägt die Prüfung selbst fehl, erhält das Dokument den Status **Exportfehler**.
 
 Fügen Sie dann für den Dokumenttyp eine Exportkonfiguration vom Typ **Vertex** hinzu (**Einstellungen** → **Exportieren**). Sie verwendet eine TOML-Mapping-Datei.

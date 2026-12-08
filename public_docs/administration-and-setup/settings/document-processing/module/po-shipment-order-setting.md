@@ -6,15 +6,15 @@ Der Abschnitt **PO Versandauftrag** bietet eine Aufschlüsselung des Liefer- und
 
 ## **Aktivierung**
 
-Um diese Funktion zu aktivieren:
+So aktivieren Sie diese Funktion:
 
-1. Gehe zu **Einstellungen** → **Dokumentenverarbeitung** → **Module** (Seitenleistengruppe **Dokumentenverarbeitung**).
-2. Öffne den Abschnitt **Bestellung** (*PO-Abgleich & Validierung*).
-3.  Aktiviere die Option **PO-Versandauftrag**.
+1. Gehen Sie zu **Einstellungen** → **Modul** → **Order & Finance** (Seitenleistengruppe **Dokumentenverarbeitung**). Nur Administratoren können diese Seite öffnen.
+2. Öffnen Sie die Karte **Purchase Order** (*PO Matching & Validation*); sie ist geöffnet, wenn Sie die Seite aufrufen.
+3.  Aktivieren Sie den Schalter **PO Shipment Order**. Er wird sofort gespeichert und gilt für die gesamte Organisation.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-de.png" alt="Abschnitt Bestellung unter Einstellungen → Dokumentenverarbeitung → Module mit dem Schalter PO-Versandauftrag" width="563"><figcaption><p>Einstellungen → Dokumentenverarbeitung → Module → Bestellung</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-de.png" alt="Karte Purchase Order unter Einstellungen → Modul mit dem Schalter PO Shipment Order" width="563"><figcaption><p>Einstellungen → Modul → Purchase Order</p></figcaption></figure></div>
 
-Derselbe Abschnitt enthält zwei weitere Schalter: **PO-Dashboard** ergänzt die Navigation um ein Dashboard für Bestellungen, und **Dashboard für Versandaufträge** ergänzt ein Versandauftrags-Dashboard, das eingehende Lieferungen je Bestellposition auflistet.
+Der Schalter fügt dem Bildschirm Bestellungsabgleich nur das Panel **PO Shipment Order** hinzu; er ändert keine Daten und hat keine Auswirkung auf den Export. Das Panel braucht Lieferdaten aus Ihrem ERP und bleibt ohne sie leer. Dieselbe Karte enthält zwei verwandte Schalter, die unabhängig davon funktionieren: **PO dashboard** ergänzt das linke Menü um ein Dashboard für Bestellungen, und **Shipment Order Dashboard** ergänzt das linke Menü um ein Versandauftrags-Dashboard.
 
 ## **Wo es erscheint**
 

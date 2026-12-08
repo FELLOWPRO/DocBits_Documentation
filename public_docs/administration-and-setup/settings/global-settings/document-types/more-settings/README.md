@@ -15,17 +15,17 @@ Die Brotkrümelnavigation oben auf der Seite zeigt den Pfad zu **Weitere Einstel
 
 | Karte | Was Sie dort einstellen |
 | ----- | ----------------------- |
-| Bestellung | PO-Abgleich, Toleranzen, Export von PO-Positionen, Lieferantenartikelnummern |
-| Layouts verwalten | Schalter für die Übersicht Layouts verwalten |
-| Benutzerdefinierte Validierungsregeln | Ihre eigenen Validierungsregeln für diesen Dokumenttyp |
-| Transformationsregeln | Regeln, die einen Wert lesen, schrittweise ändern und zurückschreiben |
-| Genehmigung & Ablehnung | Genehmigungsworkflow sowie die Formulare "In Prüfung" und "Ablehnen" |
+| [Bestellung](./#bestellung) | PO-Abgleich, Toleranzen, Export von PO-Positionen, Lieferantenartikelnummern |
+| [Layouts verwalten](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Schalter für die Übersicht Layouts verwalten |
+| [Benutzerdefinierte Validierungsregeln](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Ihre eigenen Validierungsregeln für diesen Dokumenttyp |
+| [Transformationsregeln](./#layouts-verwalten-benutzerdefinierte-validierungsregeln-und-transformationsregeln) | Regeln, die einen Wert lesen, schrittweise ändern und zurückschreiben |
+| [Genehmigung & Ablehnung](./#genehmigung-und-ablehnung) | Genehmigungsworkflow sowie die Formulare "In Prüfung" und "Ablehnen" |
 | [Vertex Tax Verifizierung](vertex-tax-verification.md) | Das Formular für die Vertex-Steuerprüfung gestalten |
-| E-Rechnung Validierung | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
-| Tabelle Extraktion | Validierung extrahierter Tabellen überspringen |
+| [E-Rechnung Validierung](./#e-rechnung-validierung) | Validierung von XRechnung-, ZUGFeRD- und Factur-X-Rechnungen |
+| [Tabelle Extraktion](./#tabelle-extraktion) | Validierung extrahierter Tabellen überspringen |
 | [Bestätigung des Gesamtbetrags](total-amount-validation.md) | Toleranz für die Prüfung des Gesamtbetrags |
-| Einstellungen exportieren | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
-| Duplikaterkennung | Doppelte Dokumente erkennen und blockieren |
+| [Einstellungen exportieren](./#einstellungen-exportieren) | Mehrere Exportkonfigurationen, PDF-Format, alternativer Export |
+| [Duplikaterkennung](./#duplikaterkennung) | Doppelte Dokumente erkennen und blockieren |
 
 ## Bestellung
 
@@ -50,7 +50,7 @@ Die Karte **Bestellung** (**PO-Abgleich & Validierung**) steuert, wie Dokumente 
 
 ### Die Abgleichsregeln als Diagramm ansehen
 
-DocBits kann das aktive PO-Abgleichsregelwerk als Flussdiagramm zeichnen, sodass Sie sehen, in welcher Reihenfolge die Regeln versucht werden und wo der Abgleich endet. Schalten Sie **PO-Match serverseitig** ein, klicken Sie auf **PO-Abgleichsregeln konfigurieren** und dann auf **Regelwerk als Diagramm**. Das Diagramm, seine Stufen und ein durchgerechnetes Beispiel beschreibt die Seite [Regeln für die Übereinstimmung von Bestellungen](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Den Pfad, den ein einzelnes Dokument genommen hat, finden Sie unter [Touchless Intelligence: Bestellabgleich-Diagnose](../../../../touchless-po-matching-diagnosis.md).
+DocBits kann das aktive PO-Abgleichsregelwerk als Flussdiagramm zeichnen, sodass Sie sehen, in welcher Reihenfolge die Regeln versucht werden und wo der Abgleich endet. Schalten Sie **PO-Match serverseitig** ein, klicken Sie auf **PO-Abgleichsregeln konfigurieren** und dann auf **Regelwerk als Diagramm**. Das Diagramm, seine Stufen und ein durchgerechnetes Beispiel beschreibt die Seite [Regeln für die Übereinstimmung von Bestellungen](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Den Pfad, den ein einzelnes Dokument genommen hat, finden Sie unter [Touchless Intelligence: Bestellabgleich-Diagnose](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### PO-Toleranzeinstellung
 
@@ -96,7 +96,11 @@ Zum **Layout Builder** siehe den [Layout Manager](../layout-manager/README.md).
 
 ## Vertex Tax Verifizierung
 
-Die Karte **Vertex Tax Verifizierung** enthält **Steuerprüfung für Design Vertex**. Sie öffnet den Layout Builder für das Formular, das Benutzer sehen, wenn DocBits die Steuer des Lieferanten mit der von Vertex berechneten Steuer vergleicht. Siehe [Vertex Tax Verifizierung](vertex-tax-verification.md) für die Integration, die Toleranz und das Ergebnis.
+Erweitern Sie für den Dokumenttyp Rechnung die Karte **Vertex Tax Verifizierung** und öffnen Sie mit **Steuerprüfung für Design Vertex** den Layout Builder für das Verifizierungsformular. Das Formular legt die Felder fest, die neben dem Vergleich von Verkäufersteuer und Vertex-Steuer angezeigt werden.
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-de.png" alt="Die Karte Vertex Tax Verifizierung des Dokumenttyps Rechnung mit dem Link zum Entwerfen"><figcaption><p>Die Karte Vertex Tax Verifizierung in den Weiteren Einstellungen der Rechnung.</p></figcaption></figure>
+
+Der Schalter **Vertex Tax Integration** befindet sich unter **Einstellungen → Third-party integrations → Vertex Tax** (die Karte **Vertex Tax Integration** unter **Einstellungen → Modul → Order & Finance** verweist nur dorthin). Siehe [Vertex Tax Verifizierung](vertex-tax-verification.md) für die Einrichtung der Integration, den Auslöser **Before Export** oder **Before Approval**, die Toleranzeinstellungen und den Ergebnisbildschirm der Verifizierung.
 
 ## E-Rechnung Validierung
 

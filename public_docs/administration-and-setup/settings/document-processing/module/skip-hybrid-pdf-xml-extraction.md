@@ -2,7 +2,7 @@
 
 ### Überblick
 
-Die Einstellung **Hybride PDF-XML-Extraktion überspringen** (Skip Hybrid PDF XML Extraction) steuert, wie DocBits **hybride PDFs** verarbeitet — PDF-Rechnungen mit eingebetteter strukturierter E-Rechnung (ZUGFeRD / Factur-X). Sie entscheidet, ob das **strukturierte XML im PDF** das führende Dokument für die automatische Verarbeitung ist oder ob das **PDF selbst** per OCR als primäres Dokument verarbeitet wird.
+Die Einstellung **Skip Hybrid PDF XML Extraction** steuert, wie DocBits **hybride PDFs** verarbeitet — PDF-Rechnungen mit eingebetteter strukturierter E-Rechnung (ZUGFeRD / Factur-X). Sie entscheidet, ob das **strukturierte XML im PDF** das führende Dokument für die automatische Verarbeitung ist oder ob das **PDF selbst** per OCR als primäres Dokument verarbeitet wird.
 
 Diese Einstellung ist besonders für **US-Kunden** relevant. Anders als in der EU/DE gibt es in den USA keine allgemeine B2B-E-Rechnungspflicht. US-Organisationen möchten das PDF daher meist als primäre, menschenlesbare Rechnung behandeln — auch wenn ein Geschäftspartner eine ZUGFeRD/Factur-X-Datei mit eingebettetem XML sendet.
 
@@ -34,10 +34,10 @@ Für EU/DE-Organisationen sollte diese Einstellung **deaktiviert** bleiben. Nach
 
 1. **Einstellung öffnen**:
    * Gehen Sie zu **Einstellungen**.
-   * Wählen Sie **Dokumentverarbeitung**.
-   * Wählen Sie **Modul**.
-   * Öffnen Sie den Abschnitt **Dokumenttyp**.
-   * Finden Sie **Hybride PDF-XML-Extraktion überspringen** und betätigen Sie den Schalter.
+   * Wählen Sie **Dokumentenverarbeitung**.
+   * Wählen Sie **Modul** und öffnen Sie **Document Integration**.
+   * Öffnen Sie den Abschnitt **Document Type**.
+   * Finden Sie **Skip Hybrid PDF XML Extraction** und betätigen Sie den Schalter.
 2. **Modus wählen**:
    * **US- / PDF-first-Organisationen** → Schalter aktivieren, damit ZUGFeRD/Factur-X-PDFs per OCR als primäres Dokument verarbeitet werden.
    * **EU/DE-Organisationen** → Schalter deaktiviert lassen, damit die strukturierte E-Rechnung das führende Dokument bleibt.

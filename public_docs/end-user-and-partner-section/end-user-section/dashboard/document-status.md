@@ -20,11 +20,11 @@ Abra o status de erro e leia a mensagem. Se um valor obrigatório estiver faltan
 
 Os estados de processamento indicam passos como OCR, classificação ou exportação. **Pronto para validação** significa que pode verificar o documento. Os estados de aprovação indicam uma aprovação pendente. **Exportado** indica que a exportação do documento terminou. Clique no estado **Erro** para consultar os detalhes disponíveis.
 
-Se houver tempos de processamento, passe o ponteiro sobre um estado para ver as fases e a sua duração. Os documentos com possíveis duplicados apresentam um ícone de duplicado; abra-o para comparar os documentos relacionados.
+Se houver tempos de processamento, passe o ponteiro sobre um estado para ver as fases e a sua duração. Os documentos com possíveis duplicados apresentam um ícone laranja de duplicados (dica de ferramenta **Mostrar duplicados**); abra-o para comparar os documentos relacionados.
 
 Um documento também pode aguardar a resposta de um colega. Nesse caso mostra o estado **Pending Input** e fica fora da fila ativa até a pessoa consultada responder e a pessoa atribuída fechar o pedido. Ver [Pending Input](../pending-input.md).
 
-Abra uma linha para trabalhar no ecrã de validação. O menu de ações apresenta as operações permitidas, como atribuir, transferir, consultar o histórico ou reiniciar o processamento. As variantes de transferência dependem do documento e podem incluir anotações ou formatos de fatura eletrónica.
+Abra uma linha para trabalhar no ecrã de validação. O menu de ações apresenta as operações permitidas, como atribuir, transferir, consultar o histórico ou reiniciar o processamento. As variantes de transferência dependem do documento e podem incluir anotações ou formatos de fatura eletrónica. Todas as entradas do menu, com as respetivas condições e efeitos, estão explicadas em [Ações de linha](row-actions.md).
 
 Selecione vários documentos nas caixas e abra o menu do cabeçalho para as ações em lote permitidas: atribuição, união, reinício, reinício da exportação ou eliminação. Verifique a seleção e cada confirmação. Estas ações podem alterar documentos; guardar uma vista altera apenas a apresentação da lista.
 

@@ -42,6 +42,10 @@ DocBits 用户组与权限教程：设置用户角色、访问权限并保护您
 4. 选中该用户组，然后在 **Group Members** 卡片中添加其用户：选择 **Add User**，选择用户并点击 **Save**。选项 **Remove From Other Groups** 会同时将该用户从所有其他用户组中移除；如果该用户应保留其他用户组，请保持关闭（默认）。成员列表有自己的搜索。要移除成员，请使用该成员所在行的删除操作；它会立即生效。
 5. 打开 **⋮ → Manage Access Control**，按文档类型和字段设置该用户组可以执行的操作（参见[访问控制](access-control.md)）。
 
+<figure><img src="../../../../../.gitbook/assets/group-create-dialog-error-20261207-zh.png" alt="“创建新组”对话框，组名中含有空格和感叹号，字段下方显示提示“不允许使用空格和特殊字符”。"><figcaption><p>组名只接受字母、数字和下划线；其他字符会被拒绝并显示提示。</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/group-add-user-dialog-20261207-zh.png" alt="用户组的“添加用户”对话框，包含“选择用户”字段和选项“从其他组中删除”。"><figcaption><p>向用户组添加用户。选项“从其他组中删除”默认为“不”。</p></figcaption></figure>
+
 如果用户看不到应当看到的文档或操作，请参见[故障排查](troubleshooting.md)。
 
 ## 菜单选项卡访问

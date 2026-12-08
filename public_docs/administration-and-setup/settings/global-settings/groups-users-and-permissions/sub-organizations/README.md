@@ -28,6 +28,8 @@
 | **Description** | 对子组织用途的简要说明；为空时显示为“-”。 |
 | **Actions** | 行菜单，包含 **Manage users**、**Edit** 和 **Delete**。 |
 
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-zh.png" alt="子组织列表，已打开行的“行动”菜单，显示“管理用户”、“编辑”和“删除”。"><figcaption><p>行的“行动”菜单，包含“管理用户”、“编辑”和“删除”。部分名称和描述为占位符。</p></figcaption></figure>
+
 使用 **Search Sub-Organization** 搜索栏可按名称查找子组织；列表会在您输入时进行筛选。各列可以排序，也可以通过拖动重新排列；DocBits 会记住您的排序方式。
 
 ## 创建子组织
@@ -45,11 +47,15 @@
 
 创建子组织只会添加名称和描述；不会从其他单元复制设置或文档。
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-zh.png" alt="“创建新的子组织”对话框，名称中含有连字符，字段下方显示验证信息“字段只能包含字符”。"><figcaption><p>名称中含有不允许的字符（此处为连字符）时，字段下方会显示提示信息。</p></figcaption></figure>
+
 ## 管理子组织的用户
 
 在行的 **Actions** 菜单中选择 **Manage users**，即可查看该子组织的用户。对话框中有一个用于搜索用户名的搜索框和一个 **Add User** 按钮。
 
 要添加用户，请在 **Add user** 对话框中选择该用户。选项 **Remove From Other Sub-Organizations** 决定是否同时将该用户从其其他子组织中移除；如果该用户应在多个单元中工作，请保持关闭。
+
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-zh.png" alt="子组织用户列表之上的“添加用户”对话框，包含“选择用户”字段和复选框“从其他子组织中删除”；对话框后方列表中的姓名为占位符。"><figcaption><p>向子组织添加用户。对话框后方列表中的姓名为占位符。</p></figcaption></figure>
 
 要将用户从子组织中移除，请在对话框中打开该用户的行菜单并选择 **Delete**。这只会移除分配关系；用户账户仍然保留。用户账户本身（名称、权限、激活状态）在[用户](../users/README.md)页面中编辑。
 

@@ -4,23 +4,42 @@
 
 Wanneer een binnenkomende e-factuur de validatie niet doorstaat, kan DocBits de leverancier op het probleem wijzen. Met **Notificatierouting** bepaalt u welke notificatie-agent (een AI Workforce-agent die het bericht opstelt) welk soort bevinding afhandelt, zodat bijvoorbeeld problemen met bankgegevens en problemen met het btw-nummer elk een passend bericht krijgen.
 
-Open de pagina via **Settings** → **Document Processing** → **E-Documents** → **Notification Routing**. Ze heeft alleen effect wanneer **Validate incoming e-invoices** is ingeschakeld in de [instellingen van E-documenten](README.md).
+Open de pagina via **Instellingen** → **Documentverwerking** → **E-documenten** → **Acties** (de paginatitel is **Notificatierouting**). De routering heeft alleen effect wanneer **Valideer binnenkomende e-facturen** is ingeschakeld en **Informeer de leverancier over de afwijzing** aan staat in de [instellingen van E-documenten](README.md).
 
-Elke blokkerende bevinding activeert precies één agent: die waarvan het bevindingscodeprefix het specifiekst overeenkomt (het langste overeenkomende prefix). Een bevindingscode die met een prefix voor Duitse bedrijfsregels begint, wordt bijvoorbeeld afgehandeld door de route voor **Duitse bedrijfsregels**. Een bevinding die met geen enkele route overeenkomt, gaat naar de standaard leveranciersmelding-agent.
+Elke blokkerende bevinding (ernst Error of Fatal) activeert precies één agent: die waarvan het prefix van de bevindingscode het specifiekst overeenkomt (het langste overeenkomende prefix). Een bevinding met de code `BR-DE-15` wordt bijvoorbeeld afgehandeld door de route voor **Duitse bedrijfsregels** (prefix `BR-DE-`). Een bevinding die met geen enkele route overeenkomt, gaat naar de standaard leveranciersmelding-agent, zodat organisaties die niets configureren de standaard leveranciers-e-mail behouden.
 
 ## Notificatieroutes
 
 Kies wie elk type factuurprobleem afhandelt. Alles wat niet vermeld staat, gaat naar de standaardagent:
 
-| Route | Bevindingen die het dekt |
-|-------|--------------------------|
-| **Colombiaanse bedrijfsregels** | Bevindingen van Colombia-specifieke bedrijfsregels. |
-| **Duitse bedrijfsregels** | Bevindingen van Duitsland-specifieke bedrijfsregels. |
-| **IBAN- / bankrekeningcontroles** | Bevindingen over betaalgegevens (IBAN-controlegetal, lengte, land). |
-| **Btw-nummercontroles** | Bevindingen over het formaat van het btw-nummer. |
-| **Al het overige** | De standaardterugval voor alles dat hierboven niet overeenkomt. |
+| Route | Codeprefix | Bevindingen die het dekt |
+| ----- | ---------- | ------------------------ |
+| **Colombiaanse bedrijfsregels** | `BR-CO-` | Bedrijfsregelbevindingen met het prefix `BR-CO-`. |
+| **Duitse bedrijfsregels** | `BR-DE-` | Duitse bedrijfsregelbevindingen van XRechnung. |
+| **IBAN- / bankrekeningcontroles** | `VAL-IBAN-` | Bevindingen over betaalgegevens (IBAN-controlegetal, lengte, land). |
+| **Btw-nummercontroles** | `VAL-VAT-` | Bevindingen over het formaat van het btw-nummer. |
+| **Al het overige** | `*` | De standaardterugval voor alles dat hierboven niet overeenkomt. |
 
-Kies voor elke route de afhandelende agent in de vervolgkeuzelijst. **Geavanceerd (aangepaste coderegels)** maakt routering op een exacte bevindingscode mogelijk wanneer u fijnere controle nodig hebt dan met de bovenstaande routes.
+Kies voor elke route de afhandelende agent in de vervolgkeuzelijst.
+
+* **Doel:** de vervolgkeuzelijst bepaalt welk bericht de leverancier bij dat type probleem ontvangt.
+* **Wanneer wijzigen:** wanneer een groep bevindingen een specifieker bericht nodig heeft dan het generieke, bijvoorbeeld een verzoek om een gecorrigeerde bankrekening bij IBAN-bevindingen.
+* **Opslaan:** een wijziging wordt direct opgeslagen zodra u een agent selecteert en er verschijnt een bevestigingsmelding. Er is geen aparte knop Opslaan.
+* **Standaard:** elke route gebruikt de standaard leveranciersmelding. Kiest u **Standaard (standaardagent)**, dan wordt de route verwijderd en vallen de bevindingen terug op de standaardagent.
+* **Risico:** wijst een route naar de verkeerde agent, dan ontvangen leveranciers een bericht dat niet bij het probleem past.
+
+## Geavanceerd (aangepaste coderegels)
+
+Het gedeelte **Geavanceerd (aangepaste coderegels)** is standaard ingeklapt. Gebruik het wanneer de bovenstaande routes te grof zijn, bijvoorbeeld om één enkele regel naar een specifieke agent te sturen.
+
+1. Klap **Geavanceerd (aangepaste coderegels)** uit.
+2. Klik op **Voeg een aangepaste route toe**.
+3. Kies onder **What does this route apply to?** een regelfamilie of één enkele regel. Alleen als u een codeprefix nodig hebt dat niet in de lijst staat, schakelt u **Enter custom prefix (expert)** in en typt u het prefix.
+4. Kies de **Agent**.
+5. Laat **Actief** ingeschakeld zodat de route effect heeft. Schakel het uit om de route te bewaren zonder haar te gebruiken.
+6. Klik op **Save**.
+
+Een aangepaste route geldt voor elke bevinding waarvan de code met de gekozen waarde begint. Komen meerdere routes overeen, dan wint het langste prefix; een route voor één regel gaat dus voor een route voor een regelfamilie. Een afsluitende `*` wordt genegeerd en het prefix `*` alleen komt met elke bevinding overeen. Zonder aangepaste routes toont het gedeelte "No custom routes." Aangepaste routes kunt u weer uit de lijst verwijderen.
 
 {% hint style="warning" %}
 Controleer de toewijzing voordat u haar wijzigt: wijst een route naar de verkeerde agent, dan ontvangen leveranciers een bericht dat niet bij het probleem past.
@@ -30,13 +49,11 @@ Controleer de toewijzing voordat u haar wijzigt: wijst een route naar de verkeer
 
 <figure><img src="../../../../.gitbook/assets/einvoice-notification-agents-nl.png" alt="Register van beschikbare agents"><figcaption><p>Alleen-lezen register van AI Workforce-agents</p></figcaption></figure>
 
-Het gedeelte **Beschikbare agents** is een alleen-lezen register van de AI Workforce-agents die met uw implementatie worden geleverd, bijvoorbeeld:
+Het gedeelte **Beschikbare agents** is een alleen-lezen register van de AI Workforce-agents die met uw implementatie worden geleverd. Elke kaart toont de beschrijving van de agent, de technische taaknaam en de prefixen van bevindingscodes die de agent standaard afhandelt:
 
-| Agent | Doel |
-|-------|------|
-| **Standaard leveranciersmelding** | Generieke leveranciersmelding-e-mail; de vangnetagent wanneer geen specifiekere agent overeenkomt. |
-| **Banking Bot** | Gespecialiseerd sjabloon voor betaalgegevensbevindingen (IBAN/BIC-correcties). |
-| **Tax Bot** | Leveranciersmelding specifiek voor het btw-nummer. |
-| **Compliance Bot** | Notificatie-agent voor compliancegerelateerde bevindingen. |
-
-Elke agent toont ook de bevindingscodeprefixen die hij standaard afhandelt.
+| Agent | Doel | Standaardprefixen |
+| ----- | ---- | ----------------- |
+| **Standaard leveranciersmelding** | Generieke leveranciersmelding per e-mail met regelcode, veldnaam en een korte toelichting; de vangnetagent. | `*` |
+| **Banking Bot - IBAN/BIC corrections** | Sjabloon voor bevindingen over betaalgegevens; vraagt de leverancier om een gecorrigeerde bankrekening voordat de factuur kan worden betaald. | `VAL-IBAN-` |
+| **Tax Bot - VAT/tax-ID corrections** | Legt het landspecifieke formaat van het btw-nummer uit en vraagt de leverancier om een correctie. | `VAL-VAT-` |
+| **Compliance Bot - KoSIT / B2G** | Op compliance gerichte e-mail voor afwijzingen door KoSIT XRechnung en EN 16931 Schematron; verwijst naar de specifieke regel. | `BR-DE-`, `BR-CO-` |

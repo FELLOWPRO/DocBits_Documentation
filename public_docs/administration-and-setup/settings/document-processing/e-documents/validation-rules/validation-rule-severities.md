@@ -1,17 +1,41 @@
 # Ernst van regels
 
-> Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.
+Elke validatieregel heeft een ernstniveau. U kunt de ernst van elke regel voor uw organisatie wijzigen, bijvoorbeeld om een kleine opmaakkwestie van een goede leverancier te tolereren. Deze pagina hoort bij [Validatie van elektronische facturen](./). Alleen organisatiebeheerders kunnen de ernst wijzigen.
 
-Elke validatieregel heeft een ernstniveau. U kunt de ernst van elke regel voor uw organisatie wijzigen. Deze pagina hoort bij [Validatie van elektronische facturen](./). Alleen organisatiebeheerders kunnen de ernst wijzigen.
+<figure><img src="../../../../../.gitbook/assets/einvoice-rule-table-nl.png" alt="De volledige regeltabel met de ernstinstelling per regel"><figcaption><p>De volledige regeltabel met de ernstinstelling per regel</p></figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-rule-table-nl.png" alt="Regeltabel met de werkelijke interfacelabels. Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface."><figcaption><p>Regeltabel met de werkelijke interfacelabels. Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.</p></figcaption></figure>
+## De regeltabel
 
-De regeltabel somt elke validatieregel op. Filter op **Layer** (de controlegroep waartoe een regel behoort), **Profile** (het e-factuurprofiel) of **Version**, of zoek op code of veld. Voor elke regel kunt u de **Severity** in de vervolgkeuzelijst overschrijven om ze af te stemmen op het beleid van uw organisatie. Verlaagt u een regel bijvoorbeeld van `ERROR` naar `WARNING`, dan stopt een bevinding van die regel het document niet meer; ze verschijnt alleen in het validatierapport.
+De regeltabel onderaan het tabblad **Regels en beleid** somt elke validatieregel op (meer dan 1.600). Beperk haar met de filters:
 
-De betekenis van **FATAL**, **ERROR**, **WARNING** en **INFO** staat op [Validatie-instellingen en geaccepteerde versies](validation-setup.md#geaccepteerde-profielen-en-het-ernstmodel). Een gewijzigde ernst ziet u ook in het [validatierapport](validation-report.md) in de kolom **Your organisation**.
+| Filter | Gebruik |
+| --- | --- |
+| **Check level** | De groep controles waartoe een regel behoort, bijvoorbeeld _PDF format L0_. |
+| **Profile** | Het e-factuurprofiel waarop de regel van toepassing is. |
+| **Version** | De versie van de standaard waarop de regel van toepassing is. |
+| **Search code or field** | Zoek een regel op zijn code of op het factuurveld dat hij controleert. |
+
+Elke rij toont **Check Level**, **Code**, **Profile**, **Version**, **Field** en de **Severity**. Open de pijl **Details** aan het begin van de rij om te lezen wat de regel controleert.
+
+## Een ernst wijzigen
+
+Selecteer een nieuwe waarde in de vervolgkeuzelijst **Severity** van de regel. De opties zijn **Fatal error**, **Error**, **Warning** en **Information**. Onder de vervolgkeuzelijst toont de tabel de **Default**-ernst van de regel, zodat u altijd ziet waar u naar terugkeert.
+
+* **Doel:** de strengheid van afzonderlijke regels afstemmen op uw proces en uw leveranciers.
+* **Effect:** de wijziging geldt alleen voor uw organisatie en voor nieuwe controles. Verlaagt u een regel bijvoorbeeld van **Error** naar **Warning**, dan stopt een bevinding van die regel het document niet meer; ze verschijnt alleen in het validatierapport. Reeds opgeslagen rapporten blijven ongewijzigd.
+* **Minimumniveau:** sommige regels kunnen niet lager dan **Fatal error** of **Error**. De tabel toont dan de hint "Minimum level Fatal error/Error: a lower level would let an unchecked document count as valid." Deze regels stoppen de controle zelf; een lager niveau zou een niet gecontroleerd document laten doorgaan.
+* **Standaard:** de ernstniveaus die de standaarden definiëren. Elke gewijzigde regel wordt vastgelegd in het [wijzigingslogboek](validation-change-log.md).
+
+## Terugzetten
+
+De rode link **Reset all rule adjustments (n)** boven de tabel zet elke gewijzigde regel terug naar de standaardwaarde. `n` is het aantal regels dat u hebt gewijzigd. Gebruik haar als de instellingen onoverzichtelijk zijn geworden. Verwijderde aanpassingen verschijnen in het [wijzigingslogboek](validation-change-log.md) met de actie **Override removed**.
 
 {% hint style="warning" %}
 Verlaag een regel alleen als u zeker weet dat de bevinding voor uw proces onschuldig is. De regels komen uit de officiële standaarden. Als u de ernst van een regel verlaagt, worden facturen die de standaard schenden toch geaccepteerd; dat kan van belang zijn als de factuur juridisch geldig moet zijn, bijvoorbeeld voor fiscale doeleinden.
 {% endhint %}
 
-De ernstniveaus die de standaarden definiëren, zijn de standaardwaarden. De overschrijvingen die u instelt, gelden alleen voor uw organisatie en elke wijziging wordt vastgelegd in het [wijzigingslogboek](validation-change-log.md).
+## Betekenis van de ernstniveaus
+
+De betekenis van **Fatal error**, **Error**, **Warning** en **Information** staat op [Validatie-instellingen en geaccepteerde versies](validation-setup.md#ernstniveaus) en in de kaart **Wat betekenen deze ernstgraden?** op de pagina. Een gewijzigde ernst ziet u ook in het [validatierapport](validation-report.md) in de kolom **Your organisation**.
+
+Let op: wanneer u de installatiewizard opnieuw uitvoert, [vervangt die alle handmatige ernstwijzigingen](validation-setup.md#validatie-instellingen).

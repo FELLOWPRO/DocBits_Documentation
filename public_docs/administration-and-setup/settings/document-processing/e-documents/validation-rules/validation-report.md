@@ -1,22 +1,20 @@
 # Validatierapport
 
-> Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.
-
 Wanneer DocBits een e-factuur afwijst, kunt u precies lezen waarom. Het **validatierapport** toont elke bevinding in begrijpelijke taal, vertelt u wat u moet herstellen en toont de volgende stap. U opent het vanuit het document, niet vanuit de instellingen. Het scherm waar u het vindt, wordt beschreven in [Het foutscherm voor een afgewezen e-factuur](validation-error-screen.md).
 
 Deze pagina is bedoeld voor mensen die facturen verwerken. Beheerders stellen de regels in op de pagina [Validatie van elektronische facturen](./) en kiezen per documenttype of een mislukte controle de factuur blokkeert, zie [Validatie voor elk documenttype](validation-per-document-type.md).
 
 ## Wanneer een document een fout krijgt
 
-Als validatie **on** staat en **blocking** is voor het documenttype, krijgt een factuur met een blokkerende bevinding de status **Error**. Een factuur die de validator zelf heeft afgewezen, draagt in plaats daarvan de eigen e-invoice-validatiestatus, zie [Het foutscherm voor een afgewezen e-invoice](validation-error-screen.md). Open het document vanuit het dashboard. De foutweergave toont links de XML en rechts de reden.
+Als validatie **on** staat en **blocking** is voor het documenttype, krijgt een factuur met een blokkerende bevinding de status **Error**. Een factuur die de validator zelf heeft afgewezen, draagt in plaats daarvan de eigen e-factuurvalidatiestatus, zie [Het foutscherm voor een afgewezen e-factuur](validation-error-screen.md). Open het document vanuit het dashboard. De foutweergave toont links de XML en rechts de reden.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-nl.png" alt="The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names."><figcaption><p>Foutscherm van een volledig fictieve voorbeeldfactuur. Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-nl.png" alt="De foutweergave: de XML van de factuur en de eerste blokkerende bevinding met een volgende stap. Voorbeeldfactuur met fictieve namen."><figcaption><p>Foutscherm van een volledig fictieve voorbeeldfactuur.</p></figcaption></figure>
 
 De kaart rechts noemt de laag die de factuur heeft afgewezen (bijvoorbeeld **L3 · Business Rules**), de regelcode (bijvoorbeeld `BR-CO-26`), een korte uitleg en een **Next step**. Selecteer **View validation details** om het volledige rapport te openen.
 
 ## Het rapport lezen
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-nl.png" alt="The top of the report: file data, the verdict and the result for each level"><figcaption><p>Rapport van de fictieve factuur met bestandsgegevens en het resultaat.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-nl.png" alt="De bovenkant van het rapport: bestandsgegevens, het oordeel en het resultaat per niveau"><figcaption><p>Rapport van de fictieve factuur met bestandsgegevens en het resultaat.</p></figcaption></figure>
 
 Het rapport begint met de feiten over het bestand:
 
@@ -31,7 +29,7 @@ Het rapport begint met de feiten over het bestand:
 
 Onder de bestandsgegevens ziet u het **oordeel**, bijvoorbeeld **Not conformant**, met het aantal fouten, waarschuwingen en informatieve meldingen. Als uw organisatie de ernst van een regel heeft gewijzigd, toont een tweede regel **Organisation severity** de aantallen volgens de instellingen van uw organisatie.
 
-> De uitslag luidt **Rejected** in plaats van een conformiteitswoord wanneer het document in de e-invoice-validatie is afgewezen, en de uitslag draagt dan een annuleerpictogram. De volgende stap verwijst naar de foutenlijst. Een rapport waarvan het resultaat niet leesbaar is, toont de factuur nooit als conform.
+> Het oordeel luidt **Rejected** in plaats van een conformiteitswoord wanneer het document in de e-factuurvalidatie is afgewezen, en het oordeel draagt dan een annuleerpictogram. De volgende stap verwijst naar de foutenlijst. Een rapport waarvan het resultaat niet leesbaar is, toont de factuur nooit als conform.
 
 ### Resultaat per niveau
 
@@ -51,7 +49,7 @@ De tabel **Result per level** toont hoeveel fouten, waarschuwingen en informatie
 
 ## De bevindingen
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-nl.png" alt="Each finding has a code, a level, a text you can read and a hint how to fix it"><figcaption><p>Elke bevinding heeft een code, een niveau, een leesbare tekst en een hint om het op te lossen</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-nl.png" alt="Elke bevinding heeft een code, een niveau, een leesbare tekst en een hint om het op te lossen"><figcaption><p>Elke bevinding heeft een code, een niveau, een leesbare tekst en een hint om het op te lossen</p></figcaption></figure>
 
 Elke bevinding is één rij:
 

@@ -1,28 +1,62 @@
 # Btw-categorieën van e-facturen aan ERP-belastingcodes koppelen
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-nl.png" alt="Belastingcodemapping voordat een regel wordt opgeslagen. Sommige categorieomschrijvingen blijven in de huidige interface Engels; de technische codes blijven gelijk."><figcaption><p>Belastingcodemapping voordat een regel wordt opgeslagen. Sommige categorieomschrijvingen blijven in de huidige interface Engels; de technische codes blijven gelijk.</p></figcaption></figure>
+Elektronische facturen kunnen een btw-categorie zoals **S** bevatten in plaats van de belastingcode van het ERP. De **Toewijzing van belastingcodes** (eDoc Tax Code Mapping) legt de beoogde omzetting vast. Dit staat los van het aanpassen van belastingbedragen en van de validatieregels voor e-facturen.
 
-Een e-factuur kan een btw-categorie zoals **S** bevatten in plaats van de ERP-belastingcode. De mapping bepaalt de omzetting. Dit staat los van belastingbedragen aanpassen en validatieregels wijzigen.
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-nl.png" alt="Het formulier voor de toewijzing van belastingcodes voordat een regel wordt opgeslagen."><figcaption><p>Het formulier voor de toewijzing van belastingcodes voordat een regel wordt opgeslagen.</p></figcaption></figure>
 
-## Voorwaarden
+## Voordat u begint
 
-Nodig zijn beheerdersrechten, belastingland, categorie en tarief van de factuur en een geldige code afgesproken met de ERP-beheerder. Controleer organisatie en suborganisatie. De pagina moet in uw versie beschikbaar zijn.
+U hebt beheerdersrechten nodig; de pagina is niet beschikbaar voor andere gebruikers. Wijzigingen gelden alleen voor de huidige organisatie. Houd het belastingland, de btw-categorie en het belastingtarief van de betreffende facturen bij de hand, evenals de ERP-belastingcode die u met uw ERP-beheerder hebt afgesproken.
 
-## Toevoegen en controleren
+## Een toewijzing toevoegen
 
-1. Open **Instellingen → Elektronische documenten → Belastingcodemapping** en bekijk bestaande regels.
-2. Kies het toevoegen van een mapping.
-3. Voer het belastingland in als ISO-code van twee letters, bijvoorbeeld `DE`.
-4. Kies de categorie: **S** standaardtarief, **Z** nultarief, **E** vrijgesteld of **O** buiten de belastingheffing. Wissel ze niet om een fout te omzeilen.
-5. Voer een percentage in voor een specifiek tarief. Leeg betekent elk tarief van die categorie, zoals het formulier aangeeft.
-6. Vul ERP-code en relevante suborganisaties in. Een lege ERP-code staat expliciet toe de oorspronkelijke categorie ongewijzigd te exporteren; gebruik dit alleen als het doel die accepteert.
-7. Voeg toe en controleer opgeslagen land, categorie, tarief, code, bereik en actieve status.
-8. Test een passende e-factuur met een gecontroleerd exportdoel. Controleer werkelijke ERP-code en antwoord, plus een onjuiste/ontbrekende mapping als foutgeval.
+1. Open **Instellingen → Documentverwerking → E-documenten → Toewijzing van belastingcodes**. De tabel toont bestaande regels met de kolommen **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** en **Active**. Een lege tabel toont alleen de koprij.
+2. Kies **Add Mapping**.
+3. Voer het **Tax country** in als ISO-code van twee letters, bijvoorbeeld `DE`. Het veld is verplicht.
+4. Selecteer de **E-invoice VAT category** (standaard **S — Standard rate**). De lijst is vast en bevat de tien onderstaande categorieën. Ze hebben verschillende betekenissen; wissel ze niet om een fout te omzeilen.
+5. Voer optioneel het **Tax rate (%)** in. Laat het leeg om elk tarief van deze categorie te laten overeenkomen.
+6. Voer de **ERP tax code** in. Laat het leeg om expliciet toe te staan dat de oorspronkelijke categorie ongewijzigd wordt geëxporteerd; gebruik dit alleen als het doelsysteem de categorie accepteert. Zulke regels krijgen een oranje badge **allowed unmapped**.
+7. Kies optioneel één **Sub-Organization** (enkele selectie). Laat het leeg om de toewijzing voor de hele organisatie te laten gelden. Maak voor meerdere suborganisaties telkens een eigen regel.
+8. Kies **Add**. Nieuwe regels zijn altijd actief; de kolom **Active** is alleen ter weergave (groen vinkje).
+9. Test een representatieve e-factuur met een gecontroleerd exportdoel en test ook een ontbrekende toewijzing om het foutpad te controleren.
 
-Een Duitse factuur met `S` en tarief `19` vereist de daarvoor ingestelde ERP-code. Haal de echte code uit uw ERP; een voorbeeld is geen productiestandaard.
+| Code | Betekenis |
+|---|---|
+| S | Standaardtarief |
+| AA | Verlaagd tarief |
+| Z | Nultarief |
+| E | Vrijgesteld van belasting |
+| AE | Btw verlegd |
+| K | Intracommunautair vrijgesteld |
+| G | Export buiten de EU |
+| O | Buiten de reikwijdte van de belasting |
+| L | Canarische Eilanden (IGIC) |
+| M | Ceuta/Melilla (IPSI) |
+
+De categorieomschrijvingen worden in elke interfacetaal in het Engels getoond.
+
+Een Duitse factuur met categorie `S` en tarief `19` vereist bijvoorbeeld de ERP-code die voor dat geval is ingesteld. Haal de werkelijke code uit uw ERP-configuratie; een voorbeeldcode is geen productiestandaard.
+
+## Invoerregels
+
+* Het belastingland moet uit precies twee letters bestaan.
+* De ERP-belastingcode mag maximaal 50 tekens bevatten en mag geen underscore (`_`) bevatten.
+* Voor dezelfde combinatie van land, categorie, tarief en suborganisatie mag maar één actieve regel bestaan. Anders weigert DocBits de regel met de melding "An active mapping with this key already exists".
+
+## Welke regel wordt gebruikt
+
+Als meerdere regels bij een factuurregel passen, wint de meest specifieke: een regel voor de suborganisatie gaat voor een regel voor de hele organisatie, en een regel met een exact belastingtarief gaat voor een regel die alleen op de categorie is gebaseerd. Zijn twee regels even specifiek, dan is de overeenkomst dubbelzinnig en stopt de export met een fout; vermijd dus overlappende regels.
+
+## Wat er bij de export gebeurt
+
+Vóór een export vervangt DocBits de oorspronkelijke btw-categorieën (zoals `S` of `Z`) in belastingcodevelden en in de belastingkolommen van tabellen door de toegewezen ERP-belastingcode. Heeft een categorie geen regel, dan stopt de export met een fout in plaats van een ongeldige belastingcode naar het ERP te sturen. Een regel met een lege ERP-code laat de oorspronkelijke categorie door. Wijzigingen gelden alleen voor latere exports; eerdere exports blijven ongewijzigd.
+
+## Een toewijzing wijzigen of verwijderen
+
+Regels kunnen niet worden bewerkt. Om er een te wijzigen, verwijdert u die met het rode prullenbakpictogram in de laatste kolom (bevestig het dialoogvenster) en voegt u hem opnieuw toe. Verwijderen is definitief en geldt alleen voor toekomstige exports.
 
 ## Een fout oplossen
 
-Vergelijk land, categorie, tarief, bereik en activering. Controleer het integratieantwoord voordat u een export met onzeker resultaat herhaalt. Verwijderen verandert toekomstige verwerking, maar draait eerdere exports niet terug.
+Vergelijk bij een fout over een ontbrekende toewijzing het land, de categorie, het tarief en de suborganisatie van de factuur met uw regels. Controleer het integratieantwoord voordat u een export met een onzeker resultaat bij het doelsysteem herhaalt.
 
-Zie [Validatie van e-facturen](validation-rules.md) en [Export](../export.md).
+Zie [Validatie van elektronische facturen](validation-rules/README.md) en [Export](../export.md).

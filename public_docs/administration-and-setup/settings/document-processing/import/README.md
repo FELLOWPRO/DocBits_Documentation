@@ -10,16 +10,16 @@ Użyj sekcji **Import**, aby ustawić, jak dokumenty trafiają do DocBits automa
 | trafiają do skrzynki, którą posiadasz (IMAP lub Microsoft 365) | [Email Import](#email-import) |
 | mogą być po prostu wysyłane na adres DocBits przez zatwierdzonych nadawców | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-pl-20261109.png" alt="Strona ustawień Import z diagramem Import Pipeline, listą FTP Import z przyciskiem New oraz listą Email Import z przyciskiem New"><figcaption><p>Strona Import: diagram Import Pipeline tylko do odczytu, lista FTP Import i lista Email Import, każda z własnym przyciskiem <strong>New</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-settings-overview-pl-20261109.png" alt="Strona ustawień Import z listą FTP Import i listą Email Import, każda z własnym przyciskiem New"><figcaption><p>Strona Import: lista FTP Import i lista Email Import, każda z własnym przyciskiem <strong>New</strong>.</p></figcaption></figure>
 
 ## Jak uzyskać dostęp
 
 1. Przejdź do **Settings** → **Document Processing** → **Import**.
-2. Rozwiń wymaganą sekcję. **FTP Import** i **Email Import** mają własne przyciski **New**.
+2. Rozwiń wymaganą sekcję. **FTP Import** i **Email Import** mają własne przyciski **New**. Sekcja **Inbound Emails** jest wyświetlana tylko wtedy, gdy opcja Inbound Emails jest włączona dla Twojej organizacji (zobacz [Inbound Emails](#inbound-emails)).
 
-## Import Pipeline
+## View import flow
 
-**Import Pipeline** to diagram tylko do odczytu pokazujący topologię routingu FTP/SFTP, w tym region źródłowy i docelowy. Przed zmianą połączenia sprawdź wszelkie wyświetlane wskazówki. Karta potoku **Email** wyświetla obecnie komunikat o planowanym udostępnieniu.
+Przycisk **View import flow** w prawym górnym rogu otwiera **Settings** → **System & Administration** → **Infrastructure** na karcie **Import channels**. Daje przegląd tylko do odczytu skonfigurowanych folderów FTP i skrzynek e-mail, wraz z informacją, czy każdy z nich jest aktywny. Przycisk **Edit** w tym miejscu przenosi z powrotem na tę stronę. Zobacz [Infrastructure](../../infrastructure.md#import-channels).
 
 ## FTP Import
 
@@ -33,29 +33,51 @@ Użyj sekcji **Import**, aby ustawić, jak dokumenty trafiają do DocBits automa
 
 ### Dodawanie nowego połączenia
 
-1. Kliknij **New** w **FTP Import**.
-2. Wprowadź ustawienia połączenia. Nowy formularz startuje z **SFTP** i portem **22**; zastąp te wartości, jeśli serwer używa innego protokołu lub portu.
+Kliknij **New** w **FTP Import**. Połączenie tworzy się w kreatorze z trzema krokami (**Server Configuration**, **Options**, **Config**). Użyj **Next** i **Back**, aby przechodzić między krokami; **Save** jest dostępne dopiero w ostatnim kroku. Pola wymagane są oznaczone gwiazdką. **Cancel** lub ikona zamknięcia opuszcza kreatora bez zapisywania.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Nowy formularz połączenia FTP z ustawieniami SFTP, portem 22, polami katalogów, ustawieniami ponowień oraz przyciskami Save i Cancel"><figcaption><p>Wprowadź dane serwera i logowania, a następnie sprawdź katalogi, routing i ustawienia ponowień. Pola hasła i klucza API są zasłonięte; ten przykład nie został zapisany.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Kreator nowego połączenia FTP z polami SFTP, portu 22 i katalogów"><figcaption><p>Kreator połączenia FTP. Pola hasła i klucza API są zasłonięte; ten przykład nie został zapisany.</p></figcaption></figure>
 
-* **Type**, **Server name**, **Port**, **Username** i **Password** identyfikują połączenie z serwerem i je uwierzytelniają.
-* **Primary Directory** ustawia katalog bazowy. **Import Directory** wybiera folder do przetwarzania; wybór folderu staje się dostępny po zapisaniu połączenia.
-* **Document Type** i **Sub-Organizations** sterują przypisaniem. **File name matching patterns** ogranicza, które nazwy plików są brane pod uwagę.
-* **Archive after Import** włącza przenoszenie przetworzonych plików do wskazanego katalogu archiwum. **Include Subfolder Files** rozszerza przetwarzanie na podfoldery.
-* **Retry interval (min)**, **Retry duration (hours)** i **Notification emails (comma-separated)** sterują zachowaniem ponowień i powiadomień. Domyślne wartości na ilustracji to 60 minut i 48 godzin.
-* **API Key** korzysta z istniejącego klucza subskrypcji aplikacji organizacji. Ikona oka pokazuje lub ukrywa ten klucz; ikona kopiowania kopiuje go do schowka. Te kontrolki nie tworzą nowego klucza. Zachowaj klucz w poufności; nie umieszczaj go na zrzutach ekranu ani w wiadomościach do pomocy technicznej.
+**Krok 1: Server Configuration**
 
-Użyj **Cancel** lub ikony zamknięcia, aby opuścić formularz nowego połączenia bez zapisywania.
+* **Type**: protokół transferu (**FTP**, **FTPS** lub **SFTP**). Domyślnie: **SFTP**. Wybierz protokół wymagany przez dostawcę serwera. Zwykły FTP wysyła dane bez szyfrowania, dlatego używaj SFTP lub FTPS, ilekroć serwer to obsługuje.
+* **Port**: domyślnie **22** (standardowy port SFTP). Zmień go, gdy serwer używa innego portu, na przykład typowego portu FTP 21 lub portu FTPS 990. Kreator wyświetla wskazówkę **Connection Tip** z tą informacją.
+* **Server name**: nazwa hosta lub adres serwera.
+* **Username** i **Password**: dane logowania konta technicznego na serwerze. Użyj dedykowanego konta, które widzi tylko folder importu.
+* **Ignore certificate** (tylko dla **FTP** i **FTPS**): pomija sprawdzanie certyfikatu bezpieczeństwa serwera. Domyślnie: wyłączone. Włącz tylko dla zaufanego serwera z certyfikatem samopodpisanym; usuwa to ochronę przed podszywaniem się pod serwer.
 
-3. Sprawdź wartości i kliknij **Save**, gdy połączenie jest gotowe do utworzenia.
-4. W menu **Actions** zapisanego wiersza wybierz **Activate**, gdy importy mają być uruchamiane.
+**Krok 2: Options**
+
+* **Primary Directory**: katalog bazowy na serwerze.
+* **Import Directory**: folder, który odczytuje DocBits. Lista folderów jest pobierana z serwera, dlatego jest dostępna dopiero po zapisaniu połączenia. Zapisz połączenie, a następnie otwórz **Edit**, aby wybrać folder.
+* **Include Subfolder Files**: odczytuje także pliki w podfolderach. Domyślnie: wyłączone.
+* **After Import** określa, co dzieje się z plikiem po zaimportowaniu. Obie opcje wzajemnie się wykluczają:
+  * **Archive after Import** przenosi plik do wybranego **Archive directory**. Zalecane, ponieważ zawsze można sprawdzić oryginał. Gdy włączone jest **Include Subfolder Files**, katalog archiwum nie może znajdować się wewnątrz folderu importu; w przeciwnym razie kreator wyświetla błąd.
+  * **Delete after Import** usuwa plik z serwera i wyświetla ostrzeżenie. Używaj tylko wtedy, gdy system źródłowy zachowuje własną kopię, ponieważ pliku nie można potem odzyskać z serwera.
+  * Jeśli żadna z nich nie jest włączona, pliki pozostają na miejscu.
+* **Document Type**: typ dokumentu przypisywany importowanym plikom.
+* **File name matching patterns**: ogranicza, które nazwy plików są importowane. Pozostaw puste, aby uwzględnić wszystkie pliki.
+* **Retry interval (min)** i **Retry duration (hours)**: jak często i jak długo DocBits ponawia próby przy błędnym połączeniu. Wartości domyślne: **60** minut i **48** godzin. Dozwolone wartości: od 5 do 1440 minut i od 1 do 168 godzin. Gdy czas ponawiania upłynie bez powodzenia, DocBits automatycznie dezaktywuje połączenie i po ponownym otwarciu wyświetla komunikat z ostatnim błędem połączenia.
+* **Notification emails (comma-separated)**: adresy powiadamiane o problemach z połączeniem, na przykład o automatycznej dezaktywacji. Nieprawidłowe adresy są odrzucane przy zapisie.
+
+**Krok 3: Config**
+
+* **Sub-Organizations**: przypisuje importowane dokumenty do podorganizacji.
+* **API Key**: istniejący klucz subskrypcji aplikacji Twojej organizacji. Ikona oka pokazuje lub ukrywa go; **Copy** kopiuje go do schowka. Te kontrolki nie tworzą nowego klucza. Zachowaj klucz w poufności; nie umieszczaj go na zrzutach ekranu ani w wiadomościach do pomocy technicznej.
+* Dla już zapisanego połączenia krok 3 oferuje także **Test connection** (sprawdza logowanie teraz) i **Import** (natychmiast uruchamia import; używaj świadomie).
+
+Kliknij **Save**, aby utworzyć połączenie. W menu **Actions** zapisanego wiersza wybierz **Activate**, gdy importy mają być uruchamiane.
+
+### FTP Import Log
+
+Przycisk dziennika obok **New** w **FTP Import** otwiera **Import Log** dla wszystkich połączeń FTP. Wyświetla każdy plik wraz ze statusem (**Completed**, **Failed** lub w toku), osiągniętym krokiem, nazwą pliku, ścieżką źródłową i docelową, połączeniem (konfiguracją), do którego należy, czasem utworzenia i ewentualnym błędem. Użyj filtra statusu i pola wyszukiwania, aby zawęzić listę. Przed ponowieniem importu sprawdź kolumnę błędów.
 
 ### Działania dla FTP
 
 Menu **Actions** zapisanego połączenia udostępnia:
 
-* **Test Connection**: kontaktuje się ze skonfigurowanym serwerem, aby sprawdzić połączenie.
+* **Test connection**: kontaktuje się ze skonfigurowanym serwerem, aby sprawdzić połączenie.
 * **Connection Logs**: przeglądanie prób połączenia i błędów.
+* **Import Log**: pokazuje zaimportowane pliki tego połączenia.
 * **Activate/Deactivate**: włącza lub zatrzymuje automatyczne przetwarzanie dla tego połączenia.
 * **Edit**: zmiana jego konfiguracji.
 * **Delete**: usunięcie połączenia.
@@ -64,7 +86,9 @@ Testowanie, aktywacja, edycja i usuwanie wpływają na rzeczywiste połączenie.
 
 ## Email Import
 
-Podłączona skrzynka pocztowa jest oddzielna od przychodzącego adresu e-mail DocBits opisanego w poniższym samouczku. Wybierz metodę odpowiednią dla swojego procesu.
+Podłączona skrzynka pocztowa jest oddzielna od przychodzącego adresu e-mail DocBits opisanego w sekcji [Inbound Emails](#inbound-emails). Wybierz metodę odpowiednią dla swojego procesu.
+
+Lista pokazuje dla każdego połączenia nazwę użytkownika, adres e-mail, współdzielony adres e-mail, protokół, szyfrowanie, podorganizacje, folder, routing dokumentów, osobę, która ostatnio je zmieniła (**Updated By**), oraz czas (**Last Modified On**). Tekst wprowadzający zawiera link do dodatkowych informacji na stronie DocBits.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabela Email Import z przyciskiem New, ikoną dziennika importu i kolumnami konfiguracji skrzynki pocztowej"><figcaption><p>Użyj przycisku New dla połączenia skrzynki pocztowej lub ikony dziennika, aby przejrzeć importy. Istniejące wiersze połączeń i link informacyjny są zasłonięte.</p></figcaption></figure>
 
@@ -95,7 +119,7 @@ Jeśli załącznika nie można zaimportować, a opcja **„Reply to this email i
 ### Dodawanie nowego połączenia IMAP
 
 1. Kliknij **New** w **Email Import** i wybierz **IMAP** w sekcji **Protocol**.
-2. W **Email Server Setup** wprowadź nazwę serwera, port, szyfrowanie, nazwę użytkownika, adres e-mail i hasło. Użyj wartości wymaganych przez Twojego dostawcę poczty; wyświetlane 993 to przykład portu, a nie ukończone ustawienie.
+2. W **Email Server Setup** wprowadź nazwę serwera, port, szyfrowanie (**SSL** lub **TLS**), nazwę użytkownika, adres e-mail i hasło. Użyj wartości wymaganych przez Twojego dostawcę poczty; port 993 jest typowym portem IMAP przez SSL, ale musi zgadzać się z ustawieniami dostawcy.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Konfiguracja serwera poczty IMAP z protokołem, serwerem, portem, szyfrowaniem, danymi konta i przyciskiem Next"><figcaption><p>Przed kliknięciem Next uzupełnij wymagane pola serwera i konta. Obszar hasła jest zasłonięty; w tym przykładzie nie przesłano danych logowania do skrzynki.</p></figcaption></figure>
 
@@ -140,28 +164,34 @@ Ikona dziennika w prawym górnym rogu **Email Import** służy do przeglądania 
 
 ## Inbound Emails
 
-Dwa zrzuty ekranu samouczka poniżej pokazują przychodzący adres DocBits i jego dzienniki. Jest to oddzielne od połączeń skrzynek pocztowych opisanych powyżej.
+Inbound Emails to najprostszy sposób odbierania dokumentów: każda organizacja ma własny adres odbiorczy DocBits, a każdy zatwierdzony przez Ciebie nadawca może wysyłać na niego dokumenty. Logowanie do skrzynki nie jest potrzebne. Jest to oddzielne od opisanych powyżej połączeń skrzynek pocztowych.
 
-* Użyj ikony kopiowania obok **E-Mail**, aby skopiować adres odbiorczy wyświetlany dla bieżącej organizacji i środowiska.
-* **Add** wstawia kolejny wiersz dozwolonego nadawcy w formularzu. Wybierz nadawcę i zamierzoną podorganizację, a następnie użyj **Save**, aby zapisać konfigurację. Samo dodanie wiersza go nie zapisuje.
-* **Logs** otwiera dziennik wiadomości przychodzących. **Errors** filtruje błędy; **Inbound** i **Outbound** wybierają kierunek wiadomości.
-* Rozwiń wiersz dziennika strzałką, aby sprawdzić szczegóły załącznika. Ikona kopiowania obok identyfikatora śledzenia kopiuje ten identyfikator do rozwiązywania problemów. **Original email**, gdy jest dostępny dla wiersza przychodzącego, pobiera wybraną oryginalną wiadomość jako plik `.eml`; nie ponawia importu.
+Sekcja **Inbound Emails** jest wyświetlana tylko wtedy, gdy opcja Inbound Emails jest włączona dla Twojej organizacji. Administrator może ją włączyć w ustawieniach modułów organizacji (**Document Integration**); jeśli nie widzisz tej sekcji, zapytaj swojego administratora lub pomoc techniczną DocBits.
 
-## Instrukcja wideo: Skrzynka odbiorcza i wyszukiwanie błędów
+* **Info / E-Mail**: adres odbiorczy bieżącej organizacji i środowiska. Ikona kopiowania go kopiuje. Używaj dokładnie adresu wyświetlanego w tym miejscu.
+* **Senders**: włącz, aby ograniczyć adres do zatwierdzonych nadawców. Wiadomości od niezatwierdzonego nadawcy są odrzucane i pojawiają się jako błędy w dzienniku. Użyj **Add new**, aby dodać kolejnego zatwierdzonego nadawcę i opcjonalnie przypisać podorganizację. Wiersz usuniesz jego przyciskiem usuwania.
+* **Receiver**: włącz, aby wprowadzić adres odbiorcy dla tej organizacji. Gdy przełącznik jest włączony, pole adresu nie może być puste.
+* **Notify sender** i **Notify sender on receipt**: przełączniki automatycznych wiadomości do nadawcy (drugi przy otrzymaniu wiadomości). W nowej konfiguracji oba są domyślnie wyłączone; włączaj je tylko wtedy, gdy nadawcy mają otrzymywać automatyczne wiadomości.
+* **Notify error recipients**: po włączeniu wpisz adresy, które są informowane o nieudanych importach.
+* **Save** zapisuje konfigurację. Samo dodanie wiersza lub zmiana przełącznika nie zapisuje jej. **Logs** otwiera dziennik wiadomości przychodzących.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pl.mp4" %}
-Skrzynka odbiorcza i wyszukiwanie błędów
-{% endembed %}
-
-[Oglądaj z napisami i rozdziałami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pl.html)
-
-Film pokazuje przychodzący adres DocBits (oddzielny od podłączonej skrzynki pocztowej) w organizacji demonstracyjnej. Najważniejsze punkty:
-
-* Sprawdź wyświetlany adres odbiorczy. Należy dokładnie do tej organizacji i środowiska; używaj adresu, który jest tam pokazany.
-* Ogranicz skrzynkę odbiorczą do zatwierdzonych nadawców, zapisz i otwórz ustawienie ponownie, aby potwierdzić, że lista nadawców została zachowana.
-* W logu sprawdź temat, nadawcę i załącznik, a następnie otwórz utworzony dokument i porównaj nazwę pliku, numer faktury, dostawcę i kwotę. Pomyślny import nic nie mówi o zatwierdzeniu ani księgowaniu w ERP.
-* Dla odrzuconej wiadomości przeszukaj log przychodzących za pomocą filtra błędów. Szczegóły wskazują przyczynę (na przykład niezatwierdzonego nadawcę). Sprawdź listę nadawców, a w przypadku błędów technicznych przekaż wsparciu identyfikator śledzenia i komunikat o błędzie, zamiast wielokrotnie uruchamiać import.
+W dzienniku **Errors** pokazuje tylko nieudane wiadomości, **Inbound** i **Outbound** wybierają kierunek wiadomości, a pole wyszukiwania zawęża listę. Rozwiń wiersz strzałką, aby zobaczyć każdy załącznik wraz ze statusem, utworzonym dokumentem i przyczyną niepowodzenia. Ikona kopiowania obok identyfikatora śledzenia (trace ID) kopiuje go na potrzeby rozwiązywania problemów. **Original email**, gdy jest dostępny dla wiersza przychodzącego, pobiera wybraną oryginalną wiadomość jako plik `.eml`; nie ponawia importu.
 
 <figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Dozwolony nadawca zapisany przy wyłączonych powiadomieniach"><figcaption><p>Dozwolony nadawca zapisany przy wyłączonych powiadomieniach</p></figcaption></figure>
 
 <figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Nieudany import z załącznikiem, przyczyną i identyfikatorem śledzenia"><figcaption><p>Nieudany import z załącznikiem, przyczyną i identyfikatorem śledzenia</p></figcaption></figure>
+
+## Samouczek wideo: skrzynka odbiorcza e-mail i rozwiązywanie błędów
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pl.mp4" %}
+Skrzynka odbiorcza e-mail i rozwiązywanie błędów
+{% endembed %}
+
+[Oglądaj z napisami i rozdziałami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/email-import-admin/v2/pl.html)
+
+Film pokazuje przychodzący adres DocBits (oddzielny od podłączonej skrzynki pocztowej). Najważniejsze punkty:
+
+* Sprawdź wyświetlany adres odbiorczy. Należy dokładnie do tej organizacji i środowiska; używaj adresu, który jest tam pokazany.
+* Ogranicz skrzynkę odbiorczą do zatwierdzonych nadawców, zapisz i otwórz ustawienie ponownie, aby potwierdzić, że lista nadawców została zachowana.
+* W dzienniku sprawdź temat, nadawcę i załącznik, a następnie otwórz utworzony dokument i porównaj nazwę pliku, numer faktury, dostawcę i kwotę. Pomyślny import nic nie mówi o zatwierdzeniu ani księgowaniu w ERP.
+* Dla odrzuconej wiadomości przeszukaj dziennik wiadomości przychodzących za pomocą filtra błędów. Szczegóły wskazują przyczynę (na przykład niezatwierdzonego nadawcę). Sprawdź listę nadawców, a w przypadku błędów technicznych przekaż pomocy technicznej identyfikator śledzenia i komunikat o błędzie, zamiast wielokrotnie uruchamiać import.

@@ -1,61 +1,87 @@
+---
+description: Przeglądaj, wyszukuj, importuj i utrzymuj dane podstawowe, których DocBits używa do walidacji dokumentów, oraz określ, jak długo przechowywane są zamknięte zamówienia zakupu.
+---
+
 # Wyszukiwanie danych podstawowych
 
-**Wyszukiwanie danych podstawowych** (pozycja paska bocznego: **Lookup Master Data**) umożliwia przeglądanie danych podstawowych, których DocBits używa do walidacji danych wyodrębnionych z dokumentów względem systemu ERP, oraz zarządzanie nimi. Jest to niezbędne do precyzyjnego PO matchingu, walidacji dostawców i automatycznego uzupełniania pól. Otwórz tę stronę z poziomu **Ustawienia → Przetwarzanie dokumentów → Lookup Master Data** (grupa na pasku bocznym **Przetwarzanie dokumentów**).
+**Lookup Master Data** (Wyszukiwanie danych podstawowych) to miejsce, w którym przeglądasz i utrzymujesz dane referencyjne, z którymi DocBits porównuje wartości wyodrębnione z dokumentów: dostawców, zamówienia zakupu, przyjęcia towaru oraz własne listy. Dokładne dane podstawowe sprawiają, że dopasowanie PO, walidacja dostawców i automatyczne uzupełnianie pól działają niezawodnie. Otwórz stronę z poziomu **Settings → Document Processing → Lookup Master Data** (grupa na pasku bocznym **Document Processing**). Strona jest dostępna tylko dla administratorów.
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-pl.png" alt="Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami."><figcaption><p>Wyszukiwanie danych podstawowych: źródła i tabela dostawców z ukrytymi wartościami.</p></figcaption></figure>
 
+Powiązane strony w tym samym menu: [Listy wartości](list-of-values.md) i [Zarządzanie regułami](rule-manager/README.md).
+
 ## Źródła danych
 
-Panel po lewej stronie wyświetla cztery kategorie źródeł danych:
+Panel po lewej stronie grupuje dane podstawowe w cztery kategorie. Każda grupa zawiera po jednej tabeli dla każdego typu danych podstawowych.
 
-| Źródło | Opis |
-|--------|------|
-| **BOD Input Data** | Dane otrzymywane za pośrednictwem komunikatów Infor BOD (Business Object Document). |
-| **ERP API Data** | Dane pobierane bezpośrednio z systemu ERP za pośrednictwem API. Kliknij ikonę koła zębatego, aby skonfigurować połączenie API. |
-| **Imported** | Dane zaimportowane ręcznie (na przykład przez przesłanie pliku CSV). Kliknij ikonę **+**, aby dodać nowe dane. |
-| **DocBits Master Data** | Wewnętrzne dane podstawowe zarządzane w DocBits. |
+| Źródło | Co zawiera | Co możesz zrobić |
+|--------|------------|------------------|
+| **BOD Input data** | Dane otrzymane z Twojego systemu ERP jako komunikaty BOD: Supplier, Supplier Accounts, Purchase Order, Purchase Order Header, Purchase_order_address, Receive Delivery i Receive Delivery Lines. | Przeglądać i wyszukiwać. Zawartość jest wypełniana przez import BOD, zobacz [Importowanie danych podstawowych](../../../infor-integration-and-configuration/importing-customer-master-data/README.md). |
+| **ERP API Data** | Dane z Twoich własnych punktów końcowych API ([Własne dane podstawowe](../../../infor-integration-and-configuration/importing-customer-master-data/custom-master-data.md)). | Ikona koła zębatego jest widoczna tylko wtedy, gdy moduł **Custom Master Data** jest aktywny (**Settings → Document Processing → Module → Document Integration**). Otwiera okno **Custom Master Data** z przyciskami **Create Template** i **Create Endpoint**. |
+| **Imported** | Tabele, które sam wczytujesz jako pliki CSV. | Kliknij **+**, aby otworzyć okno **Upload CSV** (zobacz poniżej). |
+| **DocBits Master Data** | Dane podstawowe utrzymywane w DocBits, na przykład Supplier_item_number_mapping_2 i Customer_item_alias. | Przeglądać i wyszukiwać. |
 
 ## Tabela danych
 
-Po wybraniu źródła danych jego dane są otwierane po prawej stronie w przeszukiwalnej, sortowalnej tabeli:
+Wybranie tabeli otwiera ją po prawej stronie. Karty można zamykać i zmieniać ich kolejność metodą przeciągnij i upuść.
 
-* **Karty** – każda karta to typ danych podstawowych (na przykład Dostawca, Zamówienie zakupu, Pozycja).
-* **Wyszukiwanie** – filtruj według kolumny (**Search by column**) lub wyszukuj według tekstu (**Search String**).
-* **Akcje** – aktualizowanie etykiet kolumn, ukrywanie pustych kolumn, aktualizowanie aliasów lub pobieranie danych jako CSV.
-* **Stronicowanie** – poruszaj się po dużych zbiorach danych za pomocą elementów sterujących stronami.
+* **Search by column** i **Search String** – wybierz kolumnę (lista zawiera wszystkie kolumny tabeli) i wpisz szukany tekst. Dzięki temu poznasz dokładne nazwy kolumn danej tabeli.
+* **Nagłówki kolumn** – sortuj za pomocą strzałek; menu kolumny oferuje dalsze opcje.
+* **Stronicowanie** – elementy sterujące: pierwsza, poprzednia, następna i ostatnia strona.
+* **Actions** – menu z czterema pozycjami:
+  * **Download as CSV** – eksportuje tabelę.
+  * **Update alias** – wybierz tabelę (**Select Table**) i wpisz **Alias**, czyli nazwę wyświetlaną, aby użytkownicy rozpoznawali tabelę.
+  * **Hide Empty Columns** – ukrywa kolumny bez wartości, dzięki czemu szerokie tabele są czytelniejsze.
+  * **Update custom column label** – nadaje ogólnym kolumnom (na przykład Custom Field 1 / `custom_field_1`) czytelny nagłówek. Zmienia to tylko wyświetlaną etykietę, nie dane.
 
-Tabele Dostawca i Zamówienie zakupu zawierają kolumny takie jak ID dostawcy, Nazwa dostawcy, Adres, Bank Id, Numer PO, ID pozycji, Opis, Ilość, Cena jednostkowa, Kwota łączna, Waluta i Status, a także pola niestandardowe.
+## Wczytywanie pliku CSV
+
+Użyj **+** obok **Imported**, aby wczytać własną tabelę.
+
+| Pole | Znaczenie | Domyślnie |
+|------|-----------|-----------|
+| **Data Type** | Tabela, do której wczytywane są dane. | – |
+| **File** | Plik CSV do przesłania. | – |
+| **Delimiter** | Znak oddzielający kolumny w pliku (`;` lub `,`). Wybierz ten, którego używa Twój plik, w przeciwnym razie kolumny nie zostaną poprawnie rozdzielone. | `;` |
+| **On Conflict** | Co się dzieje, gdy wiersz o tym samym ID już istnieje. **REPLACE** nadpisuje istniejący wiersz; **IGNORE** zachowuje istniejący wiersz i dodaje tylko nowe. | REPLACE |
+| **Replace All** | Usuwa istniejące dane tabeli przed wczytaniem, tak aby po wczytaniu tabela zawierała dokładnie zawartość pliku. Używaj tylko do pełnego odświeżenia; starych danych nie można przywrócić. | Wyłączone |
+| **Auto Generate Id** | DocBits tworzy identyfikatory wierszy samodzielnie zamiast odczytywać je z pliku. | Wyłączone |
 
 ## Ustawienia
 
-Kliknij **Settings** (ikona koła zębatego) w lewym dolnym rogu panelu źródeł danych, aby otworzyć ustawienia danych podstawowych.
+Kliknij **Settings** (ikona koła zębatego) w lewym dolnym rogu panelu źródeł danych. Nie ma przycisku zapisu: każda zmiana jest zapisywana natychmiast.
 
 <figure><img src="../../../.gitbook/assets/site-extra-master-data-settings-pl.png" alt="Ustawienia synchronizacji dostawców i okresu przechowywania zamówień zakupu."><figcaption><p>Ustawienia synchronizacji dostawców i okresu przechowywania zamówień zakupu.</p></figcaption></figure>
 
 ### BOD dostawcy
 
-**Zezwalaj na synchronizację wielu kont dostawców**
+**Allow Multiple Supplier Accounts Sync** – określa, co się dzieje, gdy BOD dostawcy zawiera kilka elementów `<FinancialParty>` (zwykle dlatego, że dostawca ma kilka numerów IBAN lub kont bankowych).
 
-* **Włączone**: pojedynczy dostawca może mieć wiele elementów `<FinancialParty>` w BOD (często z powodu wielu numerów IBAN lub kont finansowych). Wszystkie wpisy `<FinancialParty>` są wyodrębniane i zapisywane w tabeli dostawców, dzięki czemu można przechowywać wiele atrybutów finansowych.
-* **Wyłączone**: wyodrębniany jest tylko ostatni znaleziony dla dostawcy element `<FinancialParty>`. Wcześniejsze atrybuty finansowe (na przykład dodatkowe numery IBAN) są ignorowane i zapisywane są tylko dane z ostatniego wystąpienia.
+* **Włączone**: wszystkie wpisy `<FinancialParty>` są zapisywane, dzięki czemu dla dostawcy można przechowywać kilka atrybutów finansowych.
+* **Wyłączone** (domyślnie): zapisywany jest tylko ostatni element `<FinancialParty>`; wcześniejsze (na przykład dodatkowe numery IBAN) są ignorowane.
+
+Ustawienie dotyczy BOD-ów importowanych po zmianie. Włącz je tylko wtedy, gdy walidujesz względem kilku kont bankowych dostawcy.
 
 ### Asystent usuwania zamówień zakupu
 
-**Delete Purchase Order After** – wybierz, kiedy zamknięte zamówienia zakupu mają zostać usunięte. Po wybranym okresie rekordy są usuwane automatycznie.
+**Delete Purchase Order After** – utrzymuje niewielki zbiór zamówień zakupu, automatycznie usuwając stare, zamknięte zamówienia.
+
+* **Opcje**: 3 miesiące, 6 miesięcy, 1, 2, 3, 4 lub 5 lat (w niektórych wersjach pierwsze dwie opcje są wyświetlane jako 90D i 180D).
+* **Domyślnie**: 6 miesięcy. Dotyczy to również organizacji, które nigdy nie zmieniły tego ustawienia.
+* **Co jest usuwane**: zamówienia zakupu (wraz z pozycjami) o statusie *closed*, gdy ostatnia zmiana zamówienia jest starsza niż wybrany okres. Otwarte zamówienia nigdy nie są usuwane.
+* **Kiedy**: kontrola uruchamia się automatycznie co 12 godzin.
+* **Skutek**: usunięcie jest trwałe; usuniętych zamówień nie można przywrócić i nie są już dostępne do dopasowania PO.
 
 {% hint style="warning" %}
-Usunięte zamówienia zakupu nie są już dostępne do dopasowania PO. Wybierz okres dłuższy niż czas, w którym mogą jeszcze nadejść faktury do tych zamówień.
-{% endhint %}
-
-{% hint style="info" %}
-Aby dowiedzieć się, jak wczytać dane podstawowe do DocBits, zobacz [Importowanie danych podstawowych](../../../infor-integration-and-configuration/importing-customer-master-data/).
+Wybierz okres dłuższy niż czas, w którym mogą jeszcze nadejść faktury do danego zamówienia. Jeśli faktura nadejdzie po usunięciu jej zamkniętego zamówienia, DocBits nie może jej do tego zamówienia dopasować.
 {% endhint %}
 
 ## Samouczki wideo
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/master-data-lists-admin/v1/pl.mp4" %}
-Źródła danych głównych, listy wartości i ustawienia danych głównych w DocBits
+Źródła danych podstawowych, listy wartości i ustawienia danych podstawowych w DocBits
 {% endembed %}
 
 {% embed url="https://youtu.be/hn_bkeUMxJg" %}
+Samouczek wideo: Lookup Master Data
 {% endembed %}

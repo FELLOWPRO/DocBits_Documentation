@@ -202,3 +202,7 @@
 {% hint style="info" %}
 在视频中，发送给接收端的发票号码来自 DocBits 字段 `invoice_id`。测试只涵盖抬头数据。发票行项目和 ERP 记账需要在各自项目中另做业务核验。在实际项目中，目标系统、权限和子组织必须与预期流程相匹配。
 {% endhint %}
+
+## 向 Infor LN 和 CSD 发送发票
+
+请参阅 [Infor LN](../../../../infor-integration-and-configuration/exporting-to-infor/ln/README.md)、[Infor CSD](../../../../infor-integration-and-configuration/exporting-to-infor/csd/README.md) 和[集成检查清单](../../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md)。使用针对目标 ERP 约定的接口和映射。

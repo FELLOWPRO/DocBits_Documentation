@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160" role="img">
+<title>DocBits + Infor LN / CSD</title><desc>选择数据流向和已约定的接口; 现有供应商 · 采购订单 · 按约定提供的收货数据; 单独定义并验证供应商回写。M3 模板仅适用于 M3。; 重试前，先核实接收方 ERP 中的业务结果。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#286385" stroke-width="2"/></marker></defs>
+<rect width="1600" height="1160" rx="24" fill="#F3F6F8"/>
+<g font-family="Arial, PingFang SC, sans-serif">
+<text x="64" y="79.0" font-size="46" fill="#203648" font-weight="700">DocBits + Infor LN / CSD</text>
+<text x="64" y="126.0" font-size="27" fill="#203648">选择数据流向和已约定的接口</text>
+<rect x="48" y="170" width="1504" height="220" rx="20" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+<rect x="48" y="414" width="1504" height="345" rx="20" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+<rect x="48" y="783" width="1504" height="270" rx="20" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+<text x="77" y="216.0" font-size="25" fill="#28755B" font-weight="700">01</text>
+<text x="132" y="216.0" font-size="26" fill="#203648" font-weight="700">主数据</text>
+<text x="77" y="460.0" font-size="25" fill="#28755B" font-weight="700">02</text>
+<text x="132" y="460.0" font-size="26" fill="#203648" font-weight="700">发票</text>
+<text x="77" y="830.0" font-size="25" fill="#28755B" font-weight="700">03</text>
+<text x="132" y="830.0" font-size="26" fill="#203648" font-weight="700">供应商门户</text>
+<rect x="90" y="247" width="360" height="82" rx="14" fill="#FFFFFF" stroke="#C5D4DF" stroke-width="2"/>
+<text x="270.0" y="297.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">Infor LN / CSD</text>
+<path d="M490 288 H1105" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="1150" y="247" width="360" height="82" rx="14" fill="#EAF3FA" stroke="#C5D4DF" stroke-width="2"/>
+<text x="1330.0" y="297.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">DocBits</text>
+<text x="800" y="365.0" font-size="23" fill="#203648" text-anchor="middle">现有供应商 · 采购订单 · 按约定提供的收货数据</text>
+<rect x="90" y="487" width="360" height="82" rx="14" fill="#EAF3FA" stroke="#C5D4DF" stroke-width="2"/>
+<text x="270.0" y="537.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">DocBits</text>
+<path d="M483 528 H581" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="620" y="487" width="360" height="82" rx="14" fill="#EAF3FA" stroke="#C5D4DF" stroke-width="2"/>
+<text x="800.0" y="537.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">LN 发票 API</text>
+<path d="M1010 528 H1105" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="1150" y="487" width="360" height="82" rx="14" fill="#FFFFFF" stroke="#C5D4DF" stroke-width="2"/>
+<text x="1330.0" y="537.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">Infor LN</text>
+<rect x="90" y="631" width="360" height="82" rx="14" fill="#EAF3FA" stroke="#C5D4DF" stroke-width="2"/>
+<text x="270.0" y="681.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">DocBits</text>
+<path d="M483 672 H581" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="620" y="631" width="360" height="82" rx="14" fill="#EAF3FA" stroke="#C5D4DF" stroke-width="2"/>
+<text x="800.0" y="681.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">已批准的 ION/BOD 流程</text>
+<path d="M1010 672 H1105" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="1150" y="631" width="360" height="82" rx="14" fill="#FFFFFF" stroke="#C5D4DF" stroke-width="2"/>
+<text x="1330.0" y="681.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">Infor LN / CSD</text>
+<rect x="90" y="859" width="360" height="82" rx="14" fill="#FFF5DF" stroke="#DDC590" stroke-width="2"/>
+<text x="270.0" y="909.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">门户审批</text>
+<path d="M483 900 H581" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)" stroke-dasharray="10 8"/>
+<rect x="620" y="859" width="360" height="82" rx="14" fill="#FFF5DF" stroke="#DDC590" stroke-width="2"/>
+<text x="800.0" y="909.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">独立的供应商接口</text>
+<path d="M1010 900 H1105" fill="none" stroke="#286385" stroke-width="4" marker-end="url(#arrow)" stroke-dasharray="10 8"/>
+<rect x="1150" y="859" width="360" height="82" rx="14" fill="#FFF5DF" stroke="#DDC590" stroke-width="2"/>
+<text x="1330.0" y="909.0" font-size="26" fill="#203648" font-weight="700" text-anchor="middle">LN / CSD 供应商</text>
+<text x="800" y="994.0" font-size="24" fill="#203648" text-anchor="middle">单独定义并验证供应商回写。M3 模板仅适用于 M3。</text>
+<text x="800" y="1100.0" font-size="25" fill="#203648" font-weight="700" text-anchor="middle">重试前，先核实接收方 ERP 中的业务结果。</text>
+<text x="800" y="1140.0" font-size="22" fill="#203648" text-anchor="middle">ION 传输消息，IDM 存储文档。</text>
+</g></svg>

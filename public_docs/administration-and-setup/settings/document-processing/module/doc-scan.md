@@ -36,9 +36,9 @@ Inicie sessão na página de acesso do DocBits para abrir o seu painel.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Página de início de sessão do DocBits aberta a partir do serviço local"><figcaption></figcaption></figure>
 
-Ative o Doc Scan como administrador em **Settings → Document Processing → Module → Document Integration → Document Type**: ligue **Document scan**. Primeiro abre-se uma caixa de diálogo de assinatura; o interruptor permanece desligado até você confirmá-la. Somente os administradores da organização podem alterar esta configuração. Sem o interruptor, o botão **Scan Document** não está disponível no painel.
+Ative o Doc Scan como administrador em **Configurações → Processamento de documentos → Módulo → Integração de Documentos → Tipo de documento**: ligue **Digitalização de documentos**. Primeiro abre-se uma caixa de diálogo de assinatura; o interruptor permanece desligado até você confirmá-la. Somente os administradores da organização podem alterar esta configuração. Sem o interruptor, o botão **Scan Document** não está disponível no painel.
 
-<figure><img src="../../../../.gitbook/assets/image (210).png" alt="Definição do módulo Doc Scan"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-pt.png" alt="O interruptor Digitalização de documentos no cartão Tipo de documento de Configurações → Módulo → Integração de Documentos, ligado."><figcaption><p>O interruptor <strong>Digitalização de documentos</strong> no cartão Tipo de documento.</p></figcaption></figure>
 
 ## Definições de rede da FRITZ!Box
 

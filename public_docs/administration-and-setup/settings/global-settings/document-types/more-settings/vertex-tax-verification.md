@@ -33,7 +33,7 @@ A verificação só é executada para tipos de documento que têm uma configura�
 
 ## Configurar a integração
 
-Abra **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **System & Administration** da barra lateral). Você também pode clicar em **Open Vertex Tax** no cartão **Integração de Impostos Vertex** em **Configurações** → **Módulo** → **Ordem e Finanças**; esse cartão apenas mostra este atalho e não contém nenhuma configuração própria.
+Abra **Configurações** → **Integrações de terceiros** → **Imposto Vertex** (grupo **Sistema e Administração** da barra lateral). Você também pode clicar em **Imposto de vértice aberto** no cartão **Integração de Impostos Vertex** em **Configurações** → **Módulo** → **Ordem e Finanças**; esse cartão apenas mostra este atalho e não contém nenhuma configuração própria.
 
 1. Ative **Integração de Impostos Vertex**. O recurso exige a assinatura de impostos da Vertex.
 2. Informe a **URL base** do seu endpoint de token da Vertex, seu **ID do cliente** e seu **Segredo do cliente**.
@@ -45,6 +45,8 @@ Abra **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **S
    * **Gatilho de verificação:** **Antes da exportação** ou **Antes da aprovação**. Com **Antes da aprovação**, a verificação é executada enquanto o documento é processado, antes de ele seguir para a aprovação. Se a própria verificação falhar, o documento recebe o status **Erro de exportação**.
 
 Em seguida, adicione uma configuração de exportação do tipo **Vertex** para o tipo de documento (**Configurações** → **Exportar**). Ela usa um arquivo de mapeamento TOML.
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-pt.png" alt="A página Integrações de terceiros com o cartão Imposto Vertex, que mostra o estado e o nome do host, e o cartão Adicionar integração. O nome do host é um valor fictício."><figcaption><p>A conexão com a Vertex fica em <strong>Configurações → Integrações de terceiros</strong> (o nome do host é um valor fictício).</p></figcaption></figure>
 
 ## Desenhar o formulário de verificação
 

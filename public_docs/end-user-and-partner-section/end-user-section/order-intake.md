@@ -35,13 +35,13 @@ E-mail do cliente / texto colado
 
 ## Como ativar
 
-A Entrada de Pedidos requer a assinatura **AI Workforce**.
+A Entrada de Pedidos requer a assinatura **Força de trabalho de IA**.
 
-1. Acesse **Configurações › Módulo › Ordem e Finanças** (grupo **Processamento de documentos** da barra lateral) e abra o cartão **Entrada de Pedidos**. Ele fica recolhido quando você chega e só é exibido se a sua organização tem o AI Workforce. Somente administradores podem abrir esta página.
+1. Acesse **Configurações › Módulo › Ordem e Finanças** (grupo **Processamento de documentos** da barra lateral) e abra o cartão **Entrada de Pedidos**. Ele fica recolhido quando você chega e só é exibido se a sua organização tem a Força de trabalho de IA. Somente administradores podem abrir esta página.
 2. Ative **Ativar painel de controle de entrada de pedidos**. "Entrada de Pedidos" passa a aparecer na barra lateral.
 3. Dê à função dos atendentes acesso à Entrada de Pedidos em **Configurações › Grupos e Permissões** (administradores sempre têm acesso).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-pt.png" alt="Configurações da Entrada de Pedidos em Settings › Module › Order &#x26; Finance; no fim, a seção ERP export, aqui ainda sem exportação para o ERP."><figcaption><p>Configurações da Entrada de Pedidos em Settings › Module › Order &#x26; Finance; no fim, a seção ERP export, aqui ainda sem exportação para o ERP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207-pt.png" alt="O cartão Entrada de Pedidos aberto em Configurações › Módulo › Ordem e Finanças, com o interruptor de ativação, Automação, Requisitos do pedido, Limites de correspondência e a seção Exportação para o ERP."><figcaption><p>Configurações da Entrada de Pedidos em Configurações › Módulo › Ordem e Finanças; no fim, a seção Exportação para o ERP.</p></figcaption></figure>
 
 No mesmo cartão, um administrador define como o módulo funciona. **Cada interruptor é salvo imediatamente**, com uma breve confirmação. Somente os números em **Limites de correspondência** (e a tolerância de preço) são salvos com **Salvar**. Enquanto você não ligar **Ativar painel de controle de entrada de pedidos**, o cartão mostra apenas um aviso de que o módulo está desligado e nada abaixo do interruptor.
 

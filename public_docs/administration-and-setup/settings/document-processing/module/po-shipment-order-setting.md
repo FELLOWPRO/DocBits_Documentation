@@ -12,7 +12,7 @@ Para ativar este recurso:
 2. Abra o cartão **Ordem de compra** (*Conciliação e Validação de Pedidos de Compra*); ele está aberto quando você chega.
 3.  Ative o interruptor **Ordem de Remessa de PO**. Ele é salvo imediatamente e vale para toda a organização.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pt.png" alt="Cartão Ordem de compra em Configurações → Processamento de documentos → Módulo com o interruptor Ordem de Remessa de PO" width="563"><figcaption><p>Configurações → Processamento de documentos → Módulo → Ordem de compra</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pt.png" alt="A página Ordem e Finanças com o cartão Ordem de compra aberto; Ordem de Remessa de PO é o terceiro interruptor, abaixo de Painel de PO." width="563"><figcaption><p>Configurações → Módulo → Ordem e Finanças → Ordem de compra</p></figcaption></figure></div>
 
 O interruptor apenas adiciona o painel **Ordem de Remessa de PO** à tela de Correspondência de Pedido de Compra; ele não altera nenhum dado e não tem efeito sobre a exportação. O painel precisa de dados de entrega do seu ERP, portanto fica vazio sem eles. O mesmo cartão contém dois interruptores relacionados que funcionam independentemente dele: **Painel de PO** adiciona um painel de pedidos de compra ao menu à esquerda, e **Painel de Pedidos de Remessa** adiciona um painel de pedidos de remessa ao menu à esquerda.
 

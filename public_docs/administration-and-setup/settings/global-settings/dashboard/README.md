@@ -48,6 +48,7 @@ Aby eksportować dane pulpitu, opcja **Eksportuj dane pulpitu** w sekcji [Ogóln
   * **Tylko dla administratora**: Tylko użytkownicy z uprawnieniami administratora mogą ponownie uruchamiać dokumenty, niezależnie od uprawnień przyznanych użytkownikom niebędącym administratorami.
   * **Tylko administrator i przypisany**: Tylko użytkownicy z uprawnieniami administratora i przypisany użytkownik mogą ponownie uruchomić dokument.
   * **Wszyscy użytkownicy**: Wszyscy użytkownicy, którzy otrzymali niezbędne [uprawnienia](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md), mogą ponownie uruchamiać dokumenty.
+  * To, co usuwa ponowne uruchomienie i kiedy pozycja jest oferowana, opisuje strona [Akcje w wierszu](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#uruchom-ponownie).
 
 * **Oczekujący dostęp do danych wejściowych (dni)**: Określa, przez ile dni osoba poproszona o informację w strumieniu aktywności może otworzyć dokument w trybie tylko do odczytu; po tym czasie link przestaje działać. Domyślnie są to 14 dni, a dostęp kończy się także wtedy, gdy dokument przejdzie dalej. Zobacz [Oczekujące dane wejściowe](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Powrót do walidacji (wyeksportowane dokumenty)**: Przełącznik, który pozwala odesłać wyeksportowane dokumenty z powrotem do walidacji, na przykład w celu poprawienia wartości po eksporcie. Domyślnie jest wyłączony.

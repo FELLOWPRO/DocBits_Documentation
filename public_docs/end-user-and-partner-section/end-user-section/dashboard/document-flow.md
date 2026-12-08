@@ -4,6 +4,8 @@ Przepływ dokumentu pokazuje kolejność, status i czas etapów przetwarzania. P
 
 ## Otwieranie przepływu
 
+Najszybciej otworzysz przepływ z menu **Akcje** wiersza na pulpicie: wybierz **Przepływ dokumentów**. Pozycja jest widoczna dla każdego dokumentu; zobacz [Akcje w wierszu](row-actions.md). Przepływ możesz też otworzyć z ekranu walidacji, jak opisano poniżej.
+
 Znajdź dokument w panelu. Wartości dokumentu są ukryte.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-pl.png" alt="Wyszukiwanie fikcyjnego dokumentu w panelu; wartości są ukryte."><figcaption><p>Wyszukiwanie fikcyjnego dokumentu w panelu; wartości są ukryte.</p></figcaption></figure>

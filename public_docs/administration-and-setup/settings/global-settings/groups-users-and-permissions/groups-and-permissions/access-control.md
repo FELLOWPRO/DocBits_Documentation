@@ -47,6 +47,8 @@ Każdy wiersz macierzy to typ dokumentu (Invoice, Credit Note, Purchase Order, �
 
 Kolumna **Access** pokazuje plakietkę **ENABLED** lub **Disabled**, którą klikasz, aby przełączyć. Wyłącz ją, a grupa w ogóle nie będzie mogła używać tego typu dokumentu — znika on z jej pulpitu, a wiersz jest wyszarzony. Włącz ją, a siedem kolumn akcji stanie się edytowalnych. Nowe lub jeszcze nieskonfigurowane typy dokumentów zaczynają jako Disabled z **No Access**. Każdy nagłówek kolumny ma podpowiedź (i) wyjaśniającą akcję.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-pl.png" alt="Macierz Kontroli Dostępu z otwartą podpowiedzią nagłówka kolumny Redagować"><figcaption><p>Najedź kursorem na (i) obok nagłówka kolumny, aby przeczytać, czym steruje dana akcja.</p></figcaption></figure>
+
 | Akcja | Określa, czy grupa może… |
 |-------|--------------------------|
 | **Lista** | widzieć typ dokumentu na liście pulpitu. |
@@ -58,6 +60,8 @@ Kolumna **Access** pokazuje plakietkę **ENABLED** lub **Disabled**, którą kli
 | **Drugie Zatwierdzenie** | udzielić zatwierdzenia drugiego poziomu. |
 
 Ostatni wiersz, **Unclassified**, obejmuje dokumenty, które nie mają jeszcze typu dokumentu. Jest zawsze włączony, oferuje tylko **Everyone** i **Owner** (domyślnie **Owner**) i nie ma kolumn zatwierdzania.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-pl.png" alt="Dół macierzy Kontroli Dostępu z wierszem Nieklasyfikowane (Unclassified), który jest włączony i oferuje tylko zakres Właściciel w pięciu kolumnach"><figcaption><p>Wiersz <strong>Nieklasyfikowane</strong> (Unclassified) na końcu macierzy.</p></figcaption></figure>
 
 ### Zakresy dostępu
 

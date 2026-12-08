@@ -28,6 +28,8 @@ Oba mechanizmy można łączyć. Nie twórz suborganizacji wyłącznie po to, ab
 | **Description** | Krótki opis przeznaczenia suborganizacji; jeśli pusty, wyświetla się „-". |
 | **Actions** | Menu wiersza z pozycjami **Manage users**, **Edit** i **Delete**. |
 
+<figure><img src="../../../../../.gitbook/assets/sub-organizations-row-menu-20261207-pl.png" alt="Lista podorganizacji z otwartym menu Akcje wiersza z pozycjami Zarządzaj użytkownikami, Redagować i Usuwać"><figcaption><p>Menu <strong>Akcje</strong> wiersza z pozycjami <strong>Zarządzaj użytkownikami</strong> (Manage users), <strong>Redagować</strong> (Edit) i <strong>Usuwać</strong> (Delete). Niektóre opisy są zastępcze.</p></figcaption></figure>
+
 Użyj paska **Search Sub-Organization**, aby znaleźć suborganizacje według nazwy; lista filtruje się podczas pisania. Kolumny można sortować i zmieniać ich kolejność przeciąganiem; DocBits zapamiętuje kolejność sortowania.
 
 ## Tworzenie suborganizacji
@@ -45,6 +47,8 @@ Zasady dotyczące nazwy:
 
 Utworzenie suborganizacji dodaje tylko nazwę i opis; nie kopiuje ustawień ani dokumentów z innej jednostki.
 
+<figure><img src="../../../../../.gitbook/assets/sub-organization-create-error-20261207-pl.png" alt="Okno Utwórz nową podorganizację z łącznikiem w nazwie i komunikatem Pole może zawierać tylko znaki"><figcaption><p>Nazwa ze znakiem, który nie jest dozwolony, tu łącznikiem, jest odrzucana komunikatem pod polem.</p></figcaption></figure>
+
 <figure><img src="../../../../../.gitbook/assets/s150-edit_user_in_sub_organization-pl.png" alt="Okno tworzenia suborganizacji z polami Name i Description"><figcaption><p>Okno tworzenia suborganizacji.</p></figcaption></figure>
 
 ## Zarządzanie użytkownikami suborganizacji
@@ -53,9 +57,9 @@ Wybierz **Manage users** w menu **Actions** wiersza, aby zobaczyć użytkownikó
 
 <figure><img src="../../../../../.gitbook/assets/manage_users_in_sub_organization-20261207.png" alt="Lista użytkowników suborganizacji"><figcaption><p>Użytkownicy suborganizacji.</p></figcaption></figure>
 
-Aby dodać użytkownika, wybierz go w oknie **Add user**. Opcja **Remove From Other Sub-Organizations** decyduje, czy użytkownik zostanie jednocześnie usunięty ze swoich pozostałych suborganizacji; pozostaw ją wyłączoną, jeśli użytkownik ma pracować w kilku jednostkach.
+Aby dodać użytkownika, wybierz go w oknie **Add user**. Opcja **Usuń z innych podorganizacji** (Remove From Other Sub-Organizations) decyduje, czy użytkownik zostanie jednocześnie usunięty ze swoich pozostałych suborganizacji; pozostaw ją wyłączoną, jeśli użytkownik ma pracować w kilku jednostkach.
 
-<figure><img src="../../../../../.gitbook/assets/add_user_to_sub_organization_modal.png" alt="Okno dodawania użytkownika do suborganizacji z opcją usunięcia go z innych suborganizacji"><figcaption><p>Dodawanie użytkownika do suborganizacji.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/sub-organization-add-user-20261207-pl.png" alt="Okno Dodaj użytkownika nad listą użytkowników podorganizacji z polem Wybierz użytkownika i polem wyboru Usuń z innych podorganizacji"><figcaption><p>Dodawanie użytkownika do suborganizacji. Nazwy na liście za oknem są zastępcze.</p></figcaption></figure>
 
 Aby usunąć użytkownika z suborganizacji, otwórz menu wiersza użytkownika w oknie i wybierz **Delete**. Usuwa to tylko przypisanie; konto użytkownika pozostaje. Same konta użytkowników (nazwa, prawa, stan aktywności) edytuje się na stronie [Użytkownicy](../users/README.md).
 

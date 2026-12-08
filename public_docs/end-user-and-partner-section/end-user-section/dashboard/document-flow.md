@@ -4,6 +4,8 @@ Il flusso del documento mostra ordine, stato e durata delle fasi di elaborazione
 
 ## Aprire il flusso
 
+Il modo più rapido è il menu delle azioni della riga nella dashboard: scegli **Flusso dei documenti**. La voce è mostrata per ogni documento; vedi [Azioni di riga](row-actions.md). Puoi anche aprire il flusso dalla schermata di convalida, come descritto di seguito.
+
 Cercare il documento nella dashboard. I valori dei documenti sono nascosti.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-it.png" alt="Ricerca del documento fittizio nella dashboard; i valori sono nascosti."><figcaption><p>Ricerca del documento fittizio nella dashboard; i valori sono nascosti.</p></figcaption></figure>

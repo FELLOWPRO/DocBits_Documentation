@@ -69,11 +69,21 @@ Apri l’ingranaggio **Impostazioni avanzate** a destra della barra di ricerca, 
 
 Gli stati di elaborazione indicano passaggi come OCR, classificazione o esportazione. **Pronto per la convalida** indica che il documento può essere verificato. Gli stati di approvazione indicano un’approvazione in attesa. **Esportato** indica che l’esportazione del documento è terminata. Fai clic sullo stato **Errore** per consultare i dettagli disponibili.
 
-Se sono disponibili i tempi di elaborazione, passa il puntatore sullo stato per vedere le fasi e la loro durata. Per i documenti con possibili duplicati compare un’icona: aprila per confrontare i documenti correlati.
+Se sono disponibili i tempi di elaborazione, passa il puntatore sullo stato per vedere le fasi e la loro durata. Per i documenti con possibili duplicati compare un’icona arancione dei duplicati (suggerimento **Mostra duplicati**): aprila per confrontare i documenti correlati.
 
-Apri una riga per lavorare nella schermata di convalida. Il menu delle azioni offre le operazioni consentite, come assegnazione, download, cronologia o riavvio dell’elaborazione. Le varianti di download dipendono dal documento e possono includere annotazioni o formati di fattura elettronica.
+Apri una riga per lavorare nella schermata di convalida. Il menu delle azioni offre le operazioni consentite, come assegnazione, download, cronologia o riavvio dell’elaborazione. Le varianti di download dipendono dal documento e possono includere annotazioni o formati di fattura elettronica. Ogni voce del menu, con condizioni ed effetti, è spiegata in [Azioni di riga](row-actions.md).
 
 Seleziona più documenti con le caselle e apri il menu nell’intestazione per le azioni collettive consentite: assegnazione, unione, riavvio, riavvio dell’esportazione o eliminazione. Controlla selezione e conferme. Queste azioni possono modificare i documenti; salvare una vista cambia solo la presentazione dell’elenco.
+
+## Registri dei documenti
+
+Apri il menu delle azioni della riga e scegli **Registri dei documenti** per vedere cosa è successo a un documento. Tutte le altre azioni di riga sono descritte in [Azioni di riga](row-actions.md).
+
+Il popup elenca le voci registrate in quattro colonne: **Modificato da/il**, **Descrizione**, **Stato precedente** e **Stato attuale**. Se per il documento non è stato registrato nulla, mostra **Nessun record trovato!**.
+
+Allarga o restringi una colonna trascinando il divisore tra due intestazioni. Quando il popup è più stretto della tabella, scorri lateralmente per raggiungere l'ultima colonna; l'intestazione resta visibile mentre scorri le righe. Una descrizione troncata nella sua cella mostra il testo completo al passaggio del puntatore.
+
+Chiudi il popup con la X nella barra del titolo.
 
 ## Salvare una dashboard personale
 

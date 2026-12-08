@@ -46,6 +46,7 @@ Pour exporter les données du tableau de bord, l'option **Exporter les données 
   * **Uniquement pour les Admin** : seuls les utilisateurs ayant des privilèges d'administrateur peuvent redémarrer des documents, indépendamment des autorisations accordées aux utilisateurs non administrateurs.
   * **Uniquement Admin et Attribué** : seuls les utilisateurs ayant des privilèges d'administrateur et l'utilisateur attribué peuvent redémarrer le document.
   * **Tous les utilisateurs** : tous les utilisateurs qui ont reçu les [autorisations](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) nécessaires peuvent redémarrer des documents.
+  * Ce qu’un redémarrage supprime et quand l’entrée est proposée est décrit dans [Actions de ligne](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#redemarrer).
 
 * **En attente d'accès aux données (jours)** : définit pendant combien de jours une personne interrogée dans le flux d'activité peut ouvrir le document en lecture seule ; ensuite, le lien ne fonctionne plus. La valeur par défaut est de 14 jours, et l'accès se termine aussi dès que le document avance. Voir [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Retour à la validation (documents exportés)** : un commutateur qui permet de renvoyer les documents exportés en validation, par exemple pour corriger une valeur après l’export. Il est désactivé par défaut.

@@ -4,6 +4,8 @@ Le flux du document montre l’ordre, le statut et la durée des étapes de trai
 
 ## Ouvrir le flux
 
+Le plus rapide : dans le menu **Actions** de la ligne du tableau de bord, choisissez **flux de documents**. L’entrée est affichée pour chaque document ; voir [Actions de ligne](row-actions.md). Vous pouvez aussi ouvrir le flux depuis l’écran de validation, comme décrit ci-dessous.
+
 Recherchez le document dans le tableau de bord. Les valeurs des documents sont masquées.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-fr.png" alt="Recherche du document fictif dans le tableau de bord ; les valeurs sont masquées."><figcaption><p>Recherche du document fictif dans le tableau de bord ; les valeurs sont masquées.</p></figcaption></figure>

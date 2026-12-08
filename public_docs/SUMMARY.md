@@ -58,6 +58,7 @@
     * [Fusionner des documents](end-user-and-partner-section/end-user-section/dashboard/document-merging.md)
     * [Diviser un PDF et organiser ses pages](end-user-and-partner-section/end-user-section/dashboard/manual-pdf-splitting.md)
     * [Statut des documents](end-user-and-partner-section/end-user-section/dashboard/document-status.md)
+    * [Actions de ligne](end-user-and-partner-section/end-user-section/dashboard/row-actions.md)
     * [Filtrer les documents](end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md)
     * [Recherche rapide](end-user-and-partner-section/end-user-section/dashboard/quick-search.md)
     * [Smart Search Ranking](end-user-and-partner-section/end-user-section/dashboard/smart-search-ranking.md)

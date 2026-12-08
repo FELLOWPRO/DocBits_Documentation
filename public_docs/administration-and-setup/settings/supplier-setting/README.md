@@ -13,3 +13,7 @@ Open haar via **Settings → Supplier Settings**.
 | [Leveranciersmachtigingen](supplier-permissions.md) | Leveranciersgroepen en welke van uw gebruikers aan welke leveranciersgroepen zijn gekoppeld. |
 
 Typische volgorde voor een nieuwe installatie: definieer de leveranciersgroepen en de gebruikerskoppeling, pas de indeling en de algemene instellingen aan, pas de e-mailsjablonen aan en controleer ten slotte de exportconfiguratie met een testleverancier.
+
+## Infor LN en Infor CSD
+
+Zie [Leveranciersportaal en Infor LN](export-configuration-for-supplier-portal-for-ln.md) en [Leveranciersportaal en Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Leveranciers importeren en facturen exporteren staat los van het aanmaken of wijzigen van een leverancier in het ERP vanuit het portaal.

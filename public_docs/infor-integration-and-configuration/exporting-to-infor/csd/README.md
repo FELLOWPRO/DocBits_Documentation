@@ -57,3 +57,5 @@ Verwenden Sie die [Checkliste für LN- und CSD-Integrationen](../integration-che
 Eine CSD-Rechnungsanbindung stellt nicht automatisch das Anlegen oder Ändern von Lieferanten über das Portal bereit. Die M3-Standardvorlage ruft M3-MI-Programme auf. Für CSD sind Zieloperation, Mapping, Freigabeauslöser und Ergebnisverarbeitung gesondert festzulegen. Siehe [Lieferantenportal und Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
 
 Diese Anleitung dokumentiert den ION/BOD-Einrichtungsweg. Sie bestätigt weder das Mapping noch die Bereitstellung oder einen erfolgreichen Export in einem bestimmten Kundenmandanten.
+
+[Export-Mappings für Infor LN und CSD](../export-mapping-for-ln-and-csd.md)

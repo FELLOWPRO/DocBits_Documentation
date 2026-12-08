@@ -43,3 +43,4 @@ Ein Rechnungsexport legt keinen Lieferanten oder Geschäftspartner an. Die M3-Vo
 
 Eine gespeicherte Konfiguration belegt noch keinen erfolgreichen Transfer in Ihrem Mandanten. Halten Sie das Testergebnis vor dem Produktivstart fest.
 
+[Export-Mappings für Infor LN und CSD](../export-mapping-for-ln-and-csd.md)

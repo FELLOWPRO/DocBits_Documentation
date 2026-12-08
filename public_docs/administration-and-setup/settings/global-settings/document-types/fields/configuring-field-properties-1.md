@@ -2,7 +2,7 @@
 
 打开 **Settings → Document Processing → Document Types**，在文档类型的卡片上选择 **Fields**。图片显示的是英文界面中的发票字段；`invoice_id` 等技术标识符保持不变。更改仅适用于此文档类型。
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-zh.png" alt="字段属性：必填、只读、隐藏和强制验证。"><figcaption><p>字段属性：必填、只读、隐藏和强制验证。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-zh.png" alt="发票文档类型的字段设置，列为必需的、只读、隐藏、强制验证、算作纠正、利用人工智能、光学字符识别和匹配得分"><figcaption><p>字段属性：必填、只读、隐藏和强制验证等控件是字段行的各列。</p></figcaption></figure>
 
 ## 查找字段并更改其属性
 
@@ -10,7 +10,7 @@
 2. 找到该字段所在的行。例如，**Invoice number** 的技术名称为 `invoice_id`。
 3. 调整该行中的控件，然后选择 **Save Settings**。表格上方和下方都有同一个保存按钮。
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-zh.png" alt="按 invoice_id 筛选的字段及 OCR、Match Score 阈值。"><figcaption><p>按 invoice_id 筛选的字段及 OCR、Match Score 阈值。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-zh.png" alt="按 invoice_id 筛选的字段设置：仅剩发票号码一行，可见利用人工智能、光学字符识别和匹配得分"><figcaption><p>按 invoice_id 筛选的字段及 OCR、Match Score 阈值。</p></figcaption></figure>
 
 | 控件 | 用途 |
 | --- | --- |

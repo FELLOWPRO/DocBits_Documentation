@@ -2,7 +2,7 @@
 
 文档类型的 **Field Settings**（字段设置）页面列出 DocBits 为该类型提取或存储的每个字段。在这里，您可以决定验证需要哪些字段，以及每个字段需要多高的识别置信度。请从文档类型的卡片打开该页面：**Settings → Document Processing → Document Types**，然后点击卡片上的 **Fields**。
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-zh.png" alt="发票文档类型的 Field Settings 页面，顶部为识别滑块，下方为字段组"><figcaption>发票文档类型的 <strong>Field Settings</strong> 页面。行中的开关和阈值仅适用于该单个字段。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-zh.png" alt="发票文档类型的 Field Settings 页面：顶部为光学字符识别和匹配得分滑块及恢复默认设置按钮，下方为发票详情组，每个字段一行，列为必需的、只读、隐藏、强制验证、算作纠正、利用人工智能、光学字符识别、匹配得分和公式"><figcaption><p>发票文档类型的 <strong>Field Settings</strong> 页面。行中的开关和阈值仅适用于该单个字段。</p></figcaption></figure>
 
 ## 概览
 
@@ -36,6 +36,10 @@
 现有字段没有编辑对话框。请在行的 **Fields** 单元格中更改显示名称，在同一行中更改开关和阈值，然后点击 **Save Settings**。现有字段的名称和数据类型不能更改；若要使用其他名称或类型，请创建新字段。
 
 若要将字段移到其他组，请勾选第一列中的字段，从表头的菜单中选择 **Reassign Field Group**，然后选择目标组。
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-zh.png" alt="Field Settings 中发票号码行的 Use AI 下拉菜单已展开，列出“默认 · 已请求”“是的，已请求”和“否 · 未请求”"><figcaption><p>字段行的 <strong>Use AI</strong> 下拉菜单提供“默认”“是”和“否”。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-zh.png" alt="字段 invoice_id 的“更新翻译密钥”对话框，包含字段名称、标题和翻译关键词，以及后退和更新按钮"><figcaption><p>行末的翻译图标会打开 <strong>Update translation key</strong>。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-zh.png" alt="新字段组的“文档类型详细信息”对话框，包含名称和标题，以及取消和保存按钮"><figcaption><p><strong>Create new group</strong> 要求输入不含空格的名称和标题。</p></figcaption></figure>
 
 ## 带有子类型的文档类型
 

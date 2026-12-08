@@ -28,6 +28,8 @@
 * 点击列表中的标题，在 *Update title* 弹出框中修改文字并按 Enter。
 * 点击 *Actions* 列中的翻译图标，打开 *Update translation key* 对话框。它显示 *Column name*（只读）、*Title* 和 *Translation Key*（只读，带有 **Auto-Generate** 按钮），以及按钮 **Back** 和 **Update**。点击 **Update** 后会出现确认消息。
 
+<figure><img src="../../../../../.gitbook/assets/table-columns-translation-key-20261207-zh.png" alt="列 ITEM_NUMBER 的“更新翻译密钥”对话框，包含列名、标题和翻译关键词，以及后退和更新按钮"><figcaption><p><strong>Update translation key</strong> 对话框。</p></figcaption></figure>
+
 旁边的信息图标会显示当前生效的标签及其来源。只有标签会更改；技术性的 *Column name* 保持不变，因此脚本、导出映射和已训练规则仍可正常工作。
 
 ## 更改类型或表格
@@ -40,6 +42,8 @@
 
 1. 打开 *Actions* 列中的三点菜单，然后选择 **Delete**。默认列不会显示此选项。
 2. 该列会立即被删除。没有确认对话框，因此请在点击前检查该行。
+
+<figure><img src="../../../../../.gitbook/assets/table-columns-row-menu-20261207-zh.png" alt="Table columns 列表，某一行的三点菜单已展开，显示删除项"><figcaption><p>列的三点菜单提供 <strong>Delete</strong>。</p></figcaption></figure>
 
 删除后的影响：
 

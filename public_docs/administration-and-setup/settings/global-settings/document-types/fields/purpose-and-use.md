@@ -4,7 +4,7 @@
 
 请在 **Settings → Document Processing → Document Types** 下打开该页面，并在文档类型的卡片上选择 **Fields**。
 
-<figure><img src="../../../../../.gitbook/assets/field-settings-page-en-20261031.png" alt="发票文档类型的 Field Settings 页面，顶部为识别滑块，下方为 Invoice details 字段组"><figcaption><p>发票文档类型的 Field Settings：顶部为识别滑块，下方每个字段一行。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-zh.png" alt="发票文档类型的 Field Settings 页面，顶部为识别滑块，下方为发票详情字段组，每个字段一行"><figcaption><p>发票文档类型的 Field Settings：顶部为识别滑块，下方每个字段一行。</p></figcaption></figure>
 
 ## 何时更改字段设置
 

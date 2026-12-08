@@ -21,6 +21,10 @@
 
 **User dropdown** 和 **Group dropdown** 类型以文本字段形式存储，向用户提供用户或用户组供选择。
 
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-zh.png" alt="Document field details 对话框，选择字段类型列表已展开：数量、String、日期、数字、Boolean、货币、Dropdown、LOV、Barcode、用户下拉菜单和组下拉菜单"><figcaption><p>字段类型列表。</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-zh.png" alt="Document field details 对话框，类型为 Barcode，并带有附加字段条形码和条形码图案"><figcaption><p>类型 <strong>Barcode</strong> 会增加 <strong>Barcode</strong> 和 <strong>Barcode Pattern</strong>。</p></figcaption></figure>
+
 4. 点击 **Save**。字段会立即创建并出现在其所属的组中；创建本身不需要 **Save Settings**。**Back** 会关闭对话框而不创建字段。如果无法创建字段，对话框会提示字段名称已存在；请检查上述名称规则。
 
 ## 设置字段的属性

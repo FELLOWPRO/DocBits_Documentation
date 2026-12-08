@@ -16,6 +16,8 @@
 
 选择另一个**文档类型**或**布局类型**即可切换到该类型的布局。如果您的组织恰好有一个目标类型的布局，则会打开它。如果有多个，DocBits 会请您选择其中一个（**Choose a layout**）。如果还没有，系统会询问是否创建：**Copy default** 复制系统默认布局，**Create empty** 则从空布局开始。新布局以文档类型和布局类型命名。系统会先检查未保存的更改，请参阅[保存和应用更改](save-and-apply-changes.md)。
 
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-zh.png" alt="发票审批的“选择布局”对话框，列出现有布局及其最后编辑日期"><figcaption><p>存在多个目标类型的布局时，会出现 <strong>Choose a layout</strong> 对话框。</p></figcaption></figure>
+
 ## 使用左侧面板的三个选项卡
 
 左侧面板包含三个选项卡：**结构**、**字段** 和 **元素**。布局构建器默认打开 **字段** 选项卡。

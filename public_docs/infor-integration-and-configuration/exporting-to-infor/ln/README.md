@@ -9,7 +9,7 @@ DocBits kann Lieferanten- und Bestelldaten aus Infor LN importieren und Rechnung
 | LN → DocBits | Vorhandene Lieferanten und Bestellungen für Erkennung und Abgleich bereitstellen. Wareneingänge einbeziehen, wenn Ihr Prozess sie benötigt. | [Lieferanten und Bestellungen aus Infor LN](../../importing-customer-master-data/ln/suppliers-and-purchase-orders/README.md) |
 | DocBits → LN-Rechnungs-API | Rechnungen mit den erforderlichen Kopf-, Steuer-, Kosten- und Wareneingangszeilen registrieren. | [LN-Mappingbeispiel](example-export-ln/README.md) |
 | DocBits → ION → LN | Einen BOD durch die freigegebene ION-Transformation und den Dokumentenfluss senden. | [LN-Konfiguration](ln-configuration.md) und [BOD-Mapping](../creating-a-bod-mapping-file.md) |
-| Lieferantenportal → LN | Einen Lieferanten/Geschäftspartner anlegen oder ändern. | [Lieferantenportal und Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md) |
+| Lieferantenportal → LN | Einen Lieferanten/Geschäftspartner nur über eine gesondert vereinbarte und abgenommene Schnittstelle anlegen oder ändern. | [Lieferantenportal und Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md) |
 
 ## Voraussetzungen
 

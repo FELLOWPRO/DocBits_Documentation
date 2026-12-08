@@ -6,7 +6,7 @@ Diese Seite beschreibt das **Anlegen und Ändern von Lieferanten in Infor M3**. 
 
 ## Übersicht
 
-Wenn sich ein Lieferant im Lieferantenportal registriert oder seine Daten ändert, kann DocBits den Lieferanten in Ihrem ERP-System anlegen oder aktualisieren. Die **Exportkonfiguration** legt fest, wie das geschieht: welches ERP-Programm aufgerufen wird, welches Portalfeld in welches ERP-Feld geschrieben wird und welche festen oder berechneten Werte ergänzt werden. Die Konfiguration ist eine JSON-Datei und wird daher meist von einem Integrationsberater oder einem DocBits-Administrator vorbereitet, der sowohl die Portalfelder als auch die ERP-Felder kennt. Die Beispiele auf dieser Seite verwenden die Schnittstellen von Infor M3 (Programm `CRS620MI`).
+Wenn sich ein Lieferant im Lieferantenportal registriert oder seine Daten ändert, kann DocBits den Lieferanten in Infor M3 anlegen oder aktualisieren. Die **Exportkonfiguration** legt fest, wie das geschieht: welches ERP-Programm aufgerufen wird, welches Portalfeld in welches ERP-Feld geschrieben wird und welche festen oder berechneten Werte ergänzt werden. Die Konfiguration ist eine JSON-Datei und wird daher meist von einem Integrationsberater oder einem DocBits-Administrator vorbereitet, der sowohl die Portalfelder als auch die ERP-Felder kennt. Die Beispiele auf dieser Seite verwenden die Schnittstellen von Infor M3 (Programm `CRS620MI`).
 
 Öffnen Sie sie unter **Einstellungen → Lieferanteneinstellungen → Exportkonfiguration**. Die Seite steht Administratoren zur Verfügung.
 

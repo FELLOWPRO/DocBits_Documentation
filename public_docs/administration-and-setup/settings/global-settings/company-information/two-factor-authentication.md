@@ -20,7 +20,7 @@ To ustawienie znajduje się w **Ustawienia → Organizacja i dostęp → Informa
 2. Otwórz sekcję **Uwierzytelnianie dwuskładnikowe**.
 3. Włącz **Wymagaj uwierzytelniania dwuskładnikowego od wszystkich członków** i kliknij **Zapisz**.
 
-<figure><img src="../../../../.gitbook/assets/prior-t001-pl.png" alt="Wymóg uwierzytelniania dwuskładnikowego w organizacji."><figcaption><p>Wymóg uwierzytelniania dwuskładnikowego w organizacji.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/company-two-factor-20261207-pl.png" alt="Rozwinięta sekcja Uwierzytelnianie dwuskładnikowe z przełącznikiem wymogu i panelem Przyjęcie MFA"><figcaption><p>Sekcja Uwierzytelnianie dwuskładnikowe: przełącznik wymogu i panel wdrożenia MFA.</p></figcaption></figure>
 
 Po zapisaniu wymóg obowiązuje przy każdym logowaniu hasłem. Od tego momentu:
 

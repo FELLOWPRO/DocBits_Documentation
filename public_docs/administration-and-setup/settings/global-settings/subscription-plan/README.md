@@ -53,6 +53,8 @@ Okno **Choose your plan** pokazuje jedną kartę na każdy dostępny plan wraz z
 
 > **Ostrzeżenie:** **Confirm** w tym oknie tworzy lub zmienia rzeczywistą subskrypcję Twojej organizacji. Nie używaj go do zapoznawania się ze stroną.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-actions-menu-20261207-pl.png" alt="Subskrypcje funkcji z otwartym menu Akcje aplikacji"><figcaption><p>Menu Akcje aplikacji. Nie używaj przycisku Confirm w oknie planu tylko po to, by zapoznać się ze stroną.</p></figcaption></figure>
+
 Anulowana subskrypcja pozostaje aktywna do daty zakończenia. Sprawdź datę zakończenia, zanim anulujesz aplikację, od której zależą Twoje procesy.
 
 ## Usage analytics
@@ -84,6 +86,8 @@ Jeśli żadna subskrypcja nie ma limitu tokenów, karta pokazuje **No active sub
 
 Sekcja **Subscription Usage** (podtytuł: Monitor your token and workflow usage) jest początkowo zwinięta. Otwórz ją, aby zobaczyć, ile Twoja organizacja zużyła w danym okresie.
 
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-20261207-pl.png" alt="Otwarta sekcja Wykorzystanie subskrypcji z tabelą zużycia według typu, okresu i tokenów"><figcaption><p>Otwarta sekcja Wykorzystanie subskrypcji.</p></figcaption></figure>
+
 | Kolumna | Opis |
 | --- | --- |
 | **Type** | Kategoria zużycia. **Document** jest zawsze wymieniony. **Workflow**, **Advanced Workflow** i **DocNet** są wymienione tylko wtedy, gdy odpowiednia funkcja jest włączona dla Twojej organizacji. |
@@ -92,3 +96,5 @@ Sekcja **Subscription Usage** (podtytuł: Monitor your token and workflow usage)
 | **Remaining tokens** | Pozostały kredyt Twojej aktywnej subskrypcji. Ta wartość nie zależy od wybranego okresu i może być ujemna, gdy zużyto więcej tokenów, niż było wliczonych. |
 
 Domyślnie tabela obejmuje bieżący miesiąc kalendarzowy. Użyj **Select**, aby otworzyć kalendarz i wybrać inny zakres, a następnie potwierdź przyciskiem **OK** (lub wyjdź przyciskiem **Close**). Wybranie jednego dnia raportuje tylko ten dzień. Aby posortować, kliknij małą strzałkę w górę lub w dół obok etykiety **Type**, **From**, **To** lub **Remaining tokens**; kliknięcie samej etykiety nie sortuje.
+
+<figure><img src="../../../../.gitbook/assets/subscriptions-usage-calendar-20261207-pl.png" alt="Tabela Wykorzystanie subskrypcji z otwartym kalendarzem wyboru okresu"><figcaption><p>Kalendarz wyboru innego okresu.</p></figcaption></figure>

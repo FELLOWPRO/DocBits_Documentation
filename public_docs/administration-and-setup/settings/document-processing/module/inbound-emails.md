@@ -56,9 +56,9 @@ Aby połączyć się na poziomie dzierżawy (organizacji) przez rejestrację apl
 
 ### Metoda 2 — Przekazywanie e-maili do DocBits (Wiadomości przychodzące)
 
-Ta metoda wymaga najpierw włączenia przełącznika **Wiadomości przychodzące** (**Inbound Emails**). Przejdź do **Ustawienia → Przetwarzanie dokumentów → Moduł → Document Integration**, otwórz kartę **Document Type**, znajdź **Inbound Emails** i włącz przełącznik. Przełącznik zapisuje się od razu.
+Ta metoda wymaga najpierw włączenia przełącznika **Wiadomości e-mail przychodzące**. Przejdź do **Ustawienia → Przetwarzanie dokumentów → Moduł → Integracja dokumentów**, otwórz kartę **Typ dokumentu**, znajdź **Wiadomości e-mail przychodzące** i włącz przełącznik. Przełącznik zapisuje się od razu.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Włączanie przełącznika Wiadomości przychodzące"><figcaption><p>Włącz <strong>Wiadomości przychodzące</strong> w Ustawienia → Przetwarzanie dokumentów → Moduł → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-pl.png" alt="Przełącznik Wiadomości e-mail przychodzące na karcie Typ dokumentu w Ustawienia → Moduł → Integracja dokumentów, włączony."><figcaption><p>Włącz <strong>Wiadomości e-mail przychodzące</strong> w Ustawienia → Przetwarzanie dokumentów → Moduł → Integracja dokumentów.</p></figcaption></figure>
 
 Po włączeniu w **Ustawienia → Przetwarzanie dokumentów → Import** pojawia się sekcja **Wiadomości przychodzące**. Zawiera wszystko, co potrzebne do odbierania przekazywanych dokumentów:
 

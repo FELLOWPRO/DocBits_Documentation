@@ -36,9 +36,9 @@ Zaloguj się na stronie logowania DocBits, aby otworzyć swój pulpit.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Strona logowania DocBits otwarta z usługi lokalnej"><figcaption></figcaption></figure>
 
-Włącz Doc Scan jako administrator w **Settings → Document Processing → Module → Document Integration → Document Type**: włącz **Document scan**. Najpierw otwiera się okno subskrypcji; przełącznik pozostaje wyłączony, dopóki go nie potwierdzisz. To ustawienie mogą zmieniać tylko administratorzy organizacji. Bez tego przełącznika przycisk **Scan Document** nie jest dostępny na dashboardzie.
+Włącz Doc Scan jako administrator w **Ustawienia → Przetwarzanie dokumentów → Moduł → Integracja dokumentów → Typ dokumentu**: włącz **Skanowanie dokumentów**. Najpierw otwiera się okno subskrypcji; przełącznik pozostaje wyłączony, dopóki go nie potwierdzisz. To ustawienie mogą zmieniać tylko administratorzy organizacji. Bez tego przełącznika przycisk **Scan Document** nie jest dostępny na dashboardzie.
 
-<figure><img src="../../../../.gitbook/assets/image (210).png" alt="Ustawienie modułu Doc Scan"><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-doc-scan-row-20261207-pl.png" alt="Przełącznik Skanowanie dokumentów na karcie Typ dokumentu w Ustawienia → Moduł → Integracja dokumentów, włączony."><figcaption><p>Przełącznik <strong>Skanowanie dokumentów</strong> na karcie Typ dokumentu.</p></figcaption></figure>
 
 ## Ustawienia sieciowe FRITZ!Box
 

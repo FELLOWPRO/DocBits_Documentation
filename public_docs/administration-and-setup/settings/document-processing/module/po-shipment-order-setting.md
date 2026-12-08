@@ -8,13 +8,13 @@ Sekcja **Zamówienie wysyłki PO** zawiera szczegółowe informacje dotyczące s
 
 Aby aktywować tę funkcję:
 
-1. Przejdź do **Ustawienia** → **Moduł** → **Order & Finance** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
-2. Otwórz kartę **Purchase Order** (*PO Matching & Validation*); jest otwarta po wejściu na stronę.
-3.  Włącz przełącznik **PO Shipment Order**. Zapisuje się od razu i obowiązuje dla całej organizacji.
+1. Przejdź do **Ustawienia** → **Moduł** → **Zamówienia i finanse** (grupa na pasku bocznym **Przetwarzanie dokumentów**). Tę stronę mogą otworzyć tylko administratorzy.
+2. Otwórz kartę **Zamówienie zakupu** (*Dopasowanie i walidacja zamówień*); jest otwarta po wejściu na stronę.
+3.  Włącz przełącznik **Zamówienie wysyłki PO**. Zapisuje się od razu i obowiązuje dla całej organizacji.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-pl.png" alt="Karta Purchase Order w Ustawienia → Moduł → Order & Finance z przełącznikiem PO Shipment Order" width="563"><figcaption><p>Ustawienia → Moduł → Order & Finance → Purchase Order</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/modules-order-finance-overview-20261207-pl.png" alt="Strona Zamówienia i finanse z otwartą kartą Zamówienie zakupu; Zamówienie wysyłki PO to trzeci przełącznik, pod Panel PO." width="563"><figcaption><p>Ustawienia → Moduł → Zamówienia i finanse → Zamówienie zakupu</p></figcaption></figure></div>
 
-Przełącznik tylko dodaje panel **PO Shipment Order** do ekranu dopasowania zamówienia zakupu; nie zmienia żadnych danych i nie wpływa na eksport. Panel potrzebuje danych o dostawach z Twojego ERP, więc bez nich pozostaje pusty. Ta sama karta zawiera jeszcze dwa przełączniki działające niezależnie od niego: **PO dashboard** dodaje do lewego menu dashboard zamówień zakupu, a **Shipment Order Dashboard** dodaje do lewego menu dashboard zamówień wysyłkowych.
+Przełącznik tylko dodaje panel **PO Shipment Order** do ekranu dopasowania zamówienia zakupu; nie zmienia żadnych danych i nie wpływa na eksport. Panel potrzebuje danych o dostawach z Twojego ERP, więc bez nich pozostaje pusty. Ta sama karta zawiera jeszcze dwa przełączniki działające niezależnie od niego: **Panel PO** dodaje do lewego menu dashboard zamówień zakupu, a **Panel zamówień wysyłkowych** dodaje do lewego menu dashboard zamówień wysyłkowych.
 
 ## **Gdzie się pojawia**
 

@@ -1,29 +1,27 @@
 # Ekran błędu odrzuconej e-faktury
 
-> W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.
-
 Ta strona jest przeznaczona dla wszystkich, którzy przetwarzają faktury; administratorzy używają jej, aby zobaczyć, co widzą ich użytkownicy, gdy kontrola się nie powiedzie. Znajduje się tutaj, ponieważ jej treść zależy od ustawień walidacji typu dokumentu.
 
 Gdy wgrasz błędną e-fakturę, DocBits jej nie gubi. Dokument dostaje status **Error**, a ekran błędu pokazuje, co jest nie tak, gdzie i co zrobić dalej. Ta strona pokazuje dwa przykłady: plik XML, który nie jest poprawnie sformułowany, oraz fakturę, która łamie regułę biznesową.
 
 > Faktura dostaje status **Error** tylko wtedy, gdy walidacja jest **on** i **blocking** dla jej typu dokumentu. Zobacz [Walidacja dla każdego typu dokumentu](validation-per-document-type.md).
 
-Faktura e-invoice odrzucona przez walidator ma własny status walidacji e-invoice zamiast zwykłego **Error**. Odznaka statusu na dashboardzie dodaje podpowiedź, która mówi, dlaczego dokument się zatrzymał, dzięki czemu podczas filtrowania listy dokumentów odróżnisz odrzuconą fakturę od innych błędów. Ekran błędu i raport poniżej są w obu przypadkach takie same.
+E-faktura odrzucona przez walidator ma własny status walidacji e-faktur zamiast zwykłego **Error**. Odznaka statusu na Dashboardzie dodaje podpowiedź, która mówi, dlaczego dokument się zatrzymał, dzięki czemu podczas filtrowania listy dokumentów odróżnisz odrzuconą fakturę od innych błędów. Ekran błędu i raport poniżej są w obu przypadkach takie same.
 
 ## Przykład 1: plik XML jest uszkodzony
 
 Dostawca wysyła plik XML, w którym znacznik zamykający nie pasuje do znacznika otwierającego. Pliku nie można odczytać, więc DocBits zatrzymuje się na pierwszej kontroli, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pl.png" alt="Ekran błędu uszkodzonego pliku XML. Błędna linia jest zaznaczona w XML."><figcaption><p>Ekran błędu pliku XML z uszkodzonym znacznikiem zamykającym. W tej wersji niektóre teksty interfejsu mogą nadal być po angielsku lub mieć błędne tłumaczenie. Instrukcja wyjaśnia ich znaczenie; zrzuty pokazują niezmieniony interfejs.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pl.png" alt="Ekran błędu uszkodzonego pliku XML. Błędna linia jest zaznaczona w XML."><figcaption><p>Ekran błędu uszkodzonego pliku XML. Błędna linia jest zaznaczona w XML.</p></figcaption></figure>
 
 Ekran ma dwie strony:
 
 * **Po lewej: plik XML.** DocBits pokazuje plik z numerami linii. Linia z problemem jest zaznaczona na czerwono. Przyciskami nad plikiem skopiujesz XML lub otworzysz go w nowej karcie.
-* **Po prawej: wyjaśnienie.** Karta **Rejected by** wskazuje kontrolę, która zatrzymała plik (tutaj **L1 · Well-formedness**), oraz kod reguły (tutaj `XML-PARSE`). Poniżej widzisz tytuł (*Plik XML ma niepoprawną składnię*), krótkie wyjaśnienie i blok **Next step**.
+* **Po prawej: wyjaśnienie.** Karta **Rejected by** wskazuje kontrolę, która zatrzymała plik (tutaj **L1 · Well-formedness**), oraz kod reguły (tutaj `XML-PARSE`). Poniżej widzisz tytuł (_XML is not well-formed_), krótkie wyjaśnienie i blok **Next step**.
 
 Wybierz **View validation details**, aby otworzyć pełny [raport walidacyjny](validation-report.md).
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-pl.png" alt="The report of the damaged file: one error at level 1 Syntax, with the technical message and the position"><figcaption><p>Raport uszkodzonego pliku: jeden błąd na poziomie 1 Składnia, z komunikatem technicznym i pozycją</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-pl.png" alt="Raport uszkodzonego pliku: jeden błąd na poziomie 1 Składnia, z komunikatem technicznym i pozycją"><figcaption><p>Raport uszkodzonego pliku: jeden błąd na poziomie 1 Składnia, z komunikatem technicznym i pozycją</p></figcaption></figure>
 
 Raport podaje dokładną pozycję (tutaj wiersz 5, kolumna 4081) i techniczny komunikat parsera XML. Wybierz **Show in XML**, aby przejść do tej linii. Wskazówka **How to fix** mówi, że należy poprosić nadawcę o poprawiony plik.
 
@@ -31,7 +29,7 @@ Raport podaje dokładną pozycję (tutaj wiersz 5, kolumna 4081) i techniczny ko
 
 XML jest poprawny, ale brakuje wymaganego pola. Na przykład nie można zidentyfikować sprzedawcy, ponieważ faktura nie zawiera ani identyfikatora sprzedawcy, ani identyfikatora rejestracyjnego, ani numeru VAT (reguła `BR-CO-26`). Rozwiązaniem jest poproszenie dostawcy o fakturę zawierającą co najmniej jedno z nich.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pl.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Ekran błędu całkowicie fikcyjnej przykładowej faktury: warstwa L3 · Business Rules, kod reguły i następny krok</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pl.png" alt="Ekran błędu reguły biznesowej: warstwa L3 · Business Rules, kod reguły i następny krok"><figcaption><p>Ekran błędu reguły biznesowej: warstwa L3 · Business Rules, kod reguły i następny krok</p></figcaption></figure>
 
 Karta podaje warstwę **L3 · Business Rules** i kod `BR-CO-26`. Raport wymienia wszystkie wyniki faktury, zobacz [Raport walidacyjny](validation-report.md).
 
@@ -45,7 +43,7 @@ To awaria techniczna, a nie werdykt o fakturze:
 * Ponowne uruchomienie może się udać, bo przyczyna może leżeć w odczycie pliku. Wybierz **Restart Processing**, zanim poprosisz nadawcę o nową fakturę.
 * Jeśli po ponownym uruchomieniu ten sam kod pojawi się ponownie, prześlij plik i kod administratorowi.
 
-## Next step i przyciski
+## Pole Next step i przyciski
 
 Dla nieprawidłowej e-faktury na początku strony stoi pole **Next step** z akcją, która pomaga w tym przypadku. **Reject**, pobieranie plików i wydruk opisano na stronie [Następny krok i odrzucenie dokumentu](validation-next-step-and-reject.md).
 

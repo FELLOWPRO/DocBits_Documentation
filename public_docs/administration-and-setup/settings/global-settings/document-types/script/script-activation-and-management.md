@@ -12,13 +12,15 @@ Les administrateurs utilisent les **scripts** pour gérer les règles de traitem
 4. Ouvrez la fenêtre de **filtre** pour filtrer par **Type de document**, **Événement déclencheur** et une plage de dates **Modifié du / au**. **Appliquer** applique le filtre, **Effacer** le réinitialise.
 5. Choisissez l'ordre de tri avec les boutons de tri : **Ordre d'exécution** (par défaut), **A-Z**, **Z-A**, modifié le plus récemment ou le plus anciennement.
 
+<figure><img src="../../../../../.gitbook/assets/scripts-filter-popover-20261207-fr.png" alt="La fenêtre de filtre ouverte de la liste des scripts avec Événement déclencheur, Modifié à partir de, Modifié en, Effacer les filtres et Appliquer"><figcaption><p>La fenêtre de filtre : l'événement déclencheur et une plage de dates de modification. Appliquer filtre la liste, Effacer les filtres la réinitialise.</p></figcaption></figure>
+
 Chaque carte affiche le nom du script, son ordre d'exécution sous forme de pastille numérotée, le déclencheur, la version, la personne qui l'a créé et modifié en dernier, et le statut. Un badge **Standard** désigne un script par défaut fourni par DocBits : il est en lecture seule et ne peut pas être supprimé. Le crayon ouvre l'éditeur ; l'icône de copie duplique le script (la boîte de dialogue propose le nom « <nom> (Copy) ») ; l'icône de corbeille supprime le script après confirmation. **Nouveau** ouvre l'éditeur pour un nouveau script. Lorsqu'aucun script n'existe encore, la page affiche **No scripts yet** avec un bouton pour en créer un.
 
 ### Travailler sur plusieurs scripts à la fois
 
 Sélectionnez plusieurs cartes pour afficher la barre de sélection. Elle propose **Activer**, **Désactiver**, **Copier** et **Supprimer** pour tous les scripts sélectionnés ; la suppression demande confirmation (« Delete Multiple Scripts? ») et ignore les scripts **Standard**. Un bouton **Exporter** est visible dans la barre, mais l'exportation n'est pas encore disponible.
 
-<figure><img src="../../../../../.gitbook/assets/core2170-script-execution-order-list-fr.png" alt="Liste des scripts triée par ordre d'exécution ; chaque carte affiche une pastille numérotée avec l'ordre d'exécution à côté du nom du script"><figcaption><p>La pastille numérotée sur chaque carte correspond à l'ordre d'exécution du script.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/scripts-list-20261207-fr.png" alt="Liste des scripts triée par ordre d'exécution ; chaque carte affiche une pastille numérotée avec l'ordre d'exécution à côté du nom du script"><figcaption><p>La pastille numérotée sur chaque carte correspond à l'ordre d'exécution du script.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/dbdc655-scripts-list-inactive-fr-20261011.png" alt="Liste des scripts du type de document Facture avec un exemple de documentation inactif et les filtres Tous, Actif, Inactif"><figcaption><p>Vérifiez le statut à droite de la carte du script avant de le modifier.</p></figcaption></figure>
 
@@ -60,5 +62,7 @@ Utilisez l'interrupteur **Actif/Inactif** de la carte du script. La modification
 * **Delete Draft** : supprime un brouillon. Elle n'est proposée que pour les brouillons, et seulement tant que le script a plus d'une version.
 
 Lorsque vous rendez une autre version active, DocBits avertit que les modifications non enregistrées sont perdues. **Undo Unsaved Changes** dans la barre d'outils annule vos modifications non enregistrées.
+
+<figure><img src="../../../../../.gitbook/assets/script-editor-version-history-20261207-fr.png" alt="L'éditeur d'un script avec le nom, le type de document, le déclencheur et l'ordre d'exécution, le code et le panneau Historique des versions ouvert avec la version active v2 et la version approuvée v1"><figcaption><p>L'éditeur d'un script publié avec le champ Execution order et le panneau Historique des versions.</p></figcaption></figure>
 
 Pour des exemples de scripts et les fonctions disponibles, voir [Scripting dans DocBits](scripting-in-docbits/README.md).

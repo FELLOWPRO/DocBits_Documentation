@@ -29,7 +29,7 @@ La page est en lecture seule. Elle ne permet pas d'exporter, de modifier ou de s
 
 ## Rechercher et filtrer
 
-<figure><img src="../../../../.gitbook/assets/core6847-rule-execution-logs-fr.png" alt="La page Journaux d'exécution des règles avec les filtres de recherche Rechercher par, Type de règle, Résultat, Exécuté, Date de début et Date de fin au-dessus du tableau des entrées de journal"><figcaption><p>La page Journaux d'exécution des règles : les filtres en haut, une ligne par évaluation en dessous. Tant que vous n'avez pas lancé de recherche, le tableau indique ce qu'il faut saisir.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/rule-execution-logs-page-20261207-fr.png" alt="La page Journaux d'exécution des règles avec les filtres de recherche Rechercher par, Type de règle, Résultat, Exécuté, À partir de la date et À ce jour au-dessus du tableau des entrées de journal"><figcaption><p>La page Journaux d'exécution des règles : les filtres en haut, une ligne par évaluation en dessous. Tant que vous n'avez pas lancé de recherche, le tableau indique ce qu'il faut saisir.</p></figcaption></figure>
 
 L'en-tête affiche le titre, le type de document et, après une recherche valide, le nombre d'entrées de journal. Le bouton d'actualisation recharge la liste.
 

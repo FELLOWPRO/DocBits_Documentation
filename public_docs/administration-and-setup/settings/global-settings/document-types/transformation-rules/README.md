@@ -58,13 +58,15 @@ Les règles de transformation sont activées **par type de document** par un **a
 2. Cliquez sur l'icône **settings** (engrenage) sur la carte du type de document.
 3. Ouvrez **Transformation Rules** et activez le commutateur (il est désactivé tant que vous ne l'avez pas fait). Cliquez sur **Manage transformation rules** pour ouvrir la liste.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-rule-toggles.png" alt="The Transformation Rules toggle"><figcaption><p>Le commutateur Transformation Rules dans les paramètres supplémentaires d'un type de document</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-rule-toggles-20261207-fr.png" alt="Les boutons de règles dans les paramètres supplémentaires d'un type de document, dont Règles de transformation"><figcaption><p>Le commutateur Transformation Rules dans les paramètres supplémentaires d'un type de document</p></figcaption></figure>
 
 La carte du type de document affiche désormais un lien **Transformation Rules**, ainsi qu'un lien **Logs** pour les journaux d'exécution.
 
 ## La liste des règles
 
 La liste affiche toutes les règles du type de document, triées par **priorité** puis par nom. Ce n'est **pas** l'ordre dans lequel les règles s'exécutent : lorsqu'un document est traité, le périmètre passe en premier (voir [Quand les règles s'exécutent](#quand-les-regles-sexecutent)) ; la priorité ne détermine que l'ordre à l'intérieur d'un périmètre.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-list-20261207-fr.png" alt="La liste des règles de transformation avec les numéros de rang, les filtres de périmètre, les boutons Exporter et Importer et le menu ouvert d'une règle"><figcaption><p>La liste des règles : rang, filtres de périmètre en haut, Exporter et Importer dans la barre d'outils et menu de ligne d'une règle.</p></figcaption></figure>
 
 ### Ce qu'affiche une carte de règle
 
@@ -94,11 +96,13 @@ Utilisez l'ordre de façon réfléchie lorsque deux règles écrivent la même c
 
 À la fin de l'import, une liste de résultats indique pour chaque règle si elle a été **created**, **revived**, **renamed**, **skipped** ou **failed**. Utilisez l'export et l'import pour déplacer des règles entre des types de documents ou des environnements. Vérifiez les règles importées dans l'aperçu en direct avant de vous y fier.
 
+<figure><img src="../../../../../.gitbook/assets/transformation-export-picker-20261207-fr.png" alt="Le sélecteur d'exportation de la liste des règles de transformation pour choisir les règles à exporter"><figcaption><p>Le sélecteur d'exportation : choisissez les règles qui vont dans le fichier JSON.</p></figcaption></figure>
+
 ## Créer une règle
 
 Cliquez sur **New rule**. L'éditeur comporte trois étapes à gauche et un aperçu **Live preview** à droite. En haut, il résume la règle en une phrase pendant que vous la construisez.
 
-<figure><img src="../../../../../.gitbook/assets/s150-transformation-rule-scope.png" alt="Les cartes de périmètre de l'éditeur de règles (champ d'en-tête, lignes de tableau, colonne de tableau et routing ; la carte Field group n'apparaît pas dans cette ancienne capture d'écran)."><figcaption><p>Les cartes de périmètre de l'éditeur de règles. Dans la version actuelle, une cinquième carte, <strong>Field group</strong>, suit après <strong>Table column</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-scope-20261207-fr.png" alt="Les cartes de périmètre de l'éditeur de règles : Champ d'en-tête, Lignes du tableau, Colonne du tableau, Groupe de terrain et Routage"><figcaption><p>Les cinq cartes de périmètre de l'éditeur de règles : Header field, Table rows, Table column, Field group et Routing.</p></figcaption></figure>
 
 ### Étape 1 — Quoi et où
 
@@ -113,6 +117,8 @@ Cliquez sur **New rule**. L'éditeur comporte trois étapes à gauche et un aper
 | **Routing**      | un attribut du document — aujourd'hui la sous-organisation | _sous-organisation_                                 | une fois par document |
 
 Avec **Field group**, vous choisissez aussi le groupe sous **Field group** ; le sélecteur est vide si aucune mise en page du type de document n'a de groupe répétable. Saisissez ensuite le **Rule Name** (le **Rule key** est généré à partir de celui-ci), choisissez le **Target field** / **Table name** / **Target column**, et éventuellement une **Description**. **Log execution** écrit une entrée de journal par application — utile pendant que vous ajustez une règle.
+
+<figure><img src="../../../../../.gitbook/assets/transformation-rule-field-group-20261207-fr.png" alt="Étape 1 d'une règle de transformation avec le périmètre Groupe de terrain sélectionné et le sélecteur de groupe de terrain"><figcaption><p>Étape 1 avec le périmètre Field group : choisissez le groupe, puis le champ cible à l'intérieur.</p></figcaption></figure>
 
 ### Étape 2 — Quand elle s'exécute
 
@@ -138,7 +144,7 @@ Deux options contrôlent la fréquence d'application de la règle :
 
 Dans les exemples ci-dessous, `·` marque un espace afin que les espaces de début, de fin et répétés restent visibles. Saisissez un espace réel dans DocBits, pas le symbole `·`.
 
-<figure><img src="../../../../../.gitbook/assets/transformation-step-menu.png" alt="The step menu"><figcaption><p>Toutes les étapes, regroupées par objectif</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/transformation-step-menu-20261207-fr.png" alt="Le menu des étapes de l'éditeur de règles avec toutes les étapes regroupées par objectif"><figcaption><p>Toutes les étapes, regroupées par objectif</p></figcaption></figure>
 
 | Étape              | Paramètres                                                                                | Exemple d'entrée → sortie                                                                  |
 | ------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |

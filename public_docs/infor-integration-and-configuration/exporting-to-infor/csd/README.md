@@ -48,6 +48,8 @@ For a missing or invalid purchase-order error on a cost invoice, check that sett
 
 Test a purchase-order invoice and, if required, a cost invoice without a purchase order. Compare vendor, company, invoice number, currency, amounts and taxes between DocBits and CSD. Check order and receipt references. Verify the receiving business result and the error path. Record identifiers and results before repeating a failed export to avoid duplicate invoices.
 
+Use the [LN and CSD integration checklist](../integration-checklist.md) for mapping review, acceptance scenarios and troubleshooting.
+
 ## Supplier Portal scope
 
 CSD invoice integration does not by itself provide Supplier Portal vendor creation or updates. The standard M3 portal template calls M3 MI programs. CSD supplier writeback needs its own target operation, mapping, approval trigger and result handling. See [Supplier Portal and Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).

@@ -6,7 +6,7 @@ Mit dieser Anleitung verbinden Sie ein organisationseigenes Microsoft-365-Postfa
 
 Öffnen Sie im [Microsoft Entra Admin Center](https://entra.microsoft.com/) im vorgesehenen Tenant **Identity → Applications → App registrations → New registration**. Wählen Sie einen wiedererkennbaren Namen und den Kontotyp, den Ihr Identitätsadministrator freigegeben hat. Eine Anwendung, die nur innerhalb Ihrer Organisation verwendet wird, nutzt normalerweise die Einzelmandanten-Option. Notieren Sie ihre **Directory (tenant) ID** und **Application (client) ID**. Die Schritte im Portal finden Sie in den [aktuellen Registrierungsanweisungen](https://learn.microsoft.com/en-us/graph/auth-register-app-v2) von Microsoft.
 
-Das DocBits-Tenant-Formular verlangt ein Client Secret. Erstellen Sie das Secret unter **Certificates & secrets** gemäß der freigegebenen Ablaufrichtlinie und notieren Sie seinen **Value**, solange er verfügbar ist. Bewahren Sie ihn sicher auf und legen Sie vor dem Ablauf fest, wer für die Erneuerung verantwortlich ist. Tragen Sie diesen Value in DocBits unter **Client App Value** ein. Halten Sie Secrets aus Screenshots, Tickets und Dokumentation heraus.
+Das DocBits-Tenant-Formular verlangt ein Client Secret. Erstellen Sie das Secret unter **Certificates & secrets** gemäß der freigegebenen Ablaufrichtlinie und notieren Sie seinen **Value**, solange er verfügbar ist. Bewahren Sie ihn sicher auf und legen Sie vor dem Ablauf fest, wer für die Erneuerung verantwortlich ist. Tragen Sie diesen Value in DocBits unter **Wert der Client-App** ein. Halten Sie Secrets aus Screenshots, Tickets und Dokumentation heraus.
 
 Lassen Sie Public-Client-Flows für diese Einrichtung mit Secret deaktiviert, es sei denn, Ihr Identitätsadministrator hat eine eigene Anforderung festgelegt. Die [Hinweise von Microsoft zu Clienttypen](https://learn.microsoft.com/en-us/entra/identity-platform/msal-client-applications) erklären, warum öffentliche Client-Anwendungen Anwendungs-Secrets nicht sicher aufbewahren können.
 
@@ -26,18 +26,18 @@ Prüfen Sie den eingeschränkten Postfachzugriff gemeinsam mit dem Exchange-Admi
 
 <figure><img src="../../../../.gitbook/assets/import-email-list-20261207-de.png" alt="Karte E-Mail-Import mit Neu, der Schaltfläche für das Importprotokoll und der Verbindungsliste"><figcaption><p>Die Karte <strong>E-Mail-Import</strong>: <strong>Neu</strong> startet den Verbindungsassistenten. Postfachnamen und Adressen sind Beispielwerte.</p></figcaption></figure>
 
-Wählen Sie unter **Protocol** die Option **OAuth Office365 - Tenant** und für das vorgesehene Ziel **Document Routing**. Füllen Sie die Tenant-Felder aus, die Ihr Administrator bereitstellt:
+Wählen Sie unter **Protokoll** die Option **OAuth Office365 - Tenant** und für das vorgesehene Ziel **Dokumentenweiterleitung**. Füllen Sie die Tenant-Felder aus, die Ihr Administrator bereitstellt:
 
 | DocBits-Feld     | Eintrag                                                               |
 | ---------------- | --------------------------------------------------------------------- |
-| Tenant ID        | Directory (tenant) ID des vorgesehenen Entra-Tenants.                 |
-| Client App ID    | Application (client) ID der registrierten Anwendung.                  |
-| Client App Value | Der Value des Client Secrets aus dieser Registrierung.                |
-| Tenant Type      | Die Cloud-Umgebung des Tenants, zum Beispiel Commercial oder GCC High. Wählen Sie den Wert, der zu Ihrer Microsoft-365-Cloud passt; das Dropdown in DocBits listet die verfügbaren Typen. |
+| Mandanten-ID | Directory (tenant) ID des vorgesehenen Entra-Tenants.                 |
+| Client-App-ID | Application (client) ID der registrierten Anwendung.                  |
+| Wert der Client-App | Der Value des Client Secrets aus dieser Registrierung.                |
+| Mietertyp | Die Cloud-Umgebung des Tenants, zum Beispiel Commercial oder GCC High. Wählen Sie den Wert, der zu Ihrer Microsoft-365-Cloud passt; das Dropdown in DocBits listet die verfügbaren Typen. |
 
-<figure><img src="../../../../.gitbook/assets/dbdc-198-email-tenant-wizard-en-20261030.png" alt="Der Assistent mit OAuth Office365 - Tenant, DocBits-Routing, drei leeren Zugangsdatenfeldern, Tenant-Typ Commercial, Test connection und Save."><figcaption><p>Die Tenant-Variante hat ein eigenes Zugangsdatenformular. Dieses Beispiel verwendet die DocBits-Route und den Tenant-Typ Commercial; alle drei Zugangsdatenfelder sind leer. Test connection und Save wurden für diese Dokumentationsaufnahme nicht verwendet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-o365-tenant-wizard-20261208-de.png" alt="Assistent für OAuth Office365 - Tenant mit Dokumentenweiterleitung, Mandanten-ID, Client-App-ID, Wert der Client-App, Mietertyp sowie Verbindung testen und Speichern"><figcaption><p>Wählen Sie das Ziel der Dokumentenweiterleitung und tragen Sie anschließend die Daten der Entra-App ein. Die Aufnahme zeigt leere Zugangsdatenfelder.</p></figcaption></figure>
 
-Verwenden Sie **Test connection** mit den autorisierten Tenant-Zugangsdaten, bevor Sie **Save** wählen. Der Test kontaktiert den konfigurierten Dienst; Save übermittelt die Tenant-Konfiguration. Ein erfolgreicher Verbindungstest belegt nicht, dass eine Nachricht oder ein Dokument importiert wurde. Wenn Sie das Formular nur ansehen, verwenden Sie **Cancel** oder das Schließen-Symbol.
+Verwenden Sie **Verbindung testen** mit den autorisierten Tenant-Zugangsdaten, bevor Sie **Speichern** wählen. Der Test kontaktiert den konfigurierten Dienst; Speichern übermittelt die Tenant-Konfiguration. Ein erfolgreicher Verbindungstest belegt nicht, dass eine Nachricht oder ein Dokument importiert wurde. Wenn Sie das Formular nur ansehen, verwenden Sie **Abbrechen** oder das Schließen-Symbol.
 
 ## 4. Die gespeicherte Quelle prüfen
 

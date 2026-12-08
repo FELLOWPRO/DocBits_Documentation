@@ -124,7 +124,7 @@ Kann ein Anhang nicht importiert werden und ist für die Eingangsadresse die Opt
 
 ### Neue IMAP-Verbindung hinzufügen
 
-1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protocol** den Eintrag **IMAP**.
+1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protokoll** den Eintrag **IMAP**.
 2. Geben Sie in **Email Server Setup** den Servernamen, den Port, die Verschlüsselung (**SSL** oder **TLS**), den Benutzernamen, die E-Mail-Adresse und das Passwort ein. Verwenden Sie die von Ihrem Mailprovider geforderten Werte; Port 993 ist der übliche Port für IMAP über SSL, muss aber zu Ihrem Anbieter passen.
 
 <figure><img src="../../../../.gitbook/assets/settings-email-import-wizard-20261208-de.png" alt="Erster Schritt der deutschen E-Mail-Server-Einrichtung mit Auswahl des Protokolls, Servername, Port, Verschlüsselung, Benutzername, E-Mail, Passwort und Weiter"><figcaption><p>Wählen Sie das Protokoll und füllen Sie die Server- und Anmeldefelder aus, bevor Sie auf Weiter klicken.</p></figcaption></figure>
@@ -151,12 +151,12 @@ Das Menü **Aktionen** der gespeicherten Verbindung bietet **Test Connection**, 
 
 ### Neue OAuth Office365-Verbindung hinzufügen
 
-1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protocol** den Eintrag **OAuth Office365**. Für eine vom Administrator verwaltete Tenant-Anwendung wählen Sie **OAuth Office365 - Tenant** und beachten [O365 Tenant](o365-tenant.md).
-2. Prüfen Sie **Document Routing** vor der Authentifizierung.
+1. Klicken Sie in **E-Mail-Import** auf **Neu** und wählen Sie unter **Protokoll** den Eintrag **OAuth Office365**. Für eine vom Administrator verwaltete Tenant-Anwendung wählen Sie **OAuth Office365 - Tenant** und beachten [O365 Tenant](o365-tenant.md).
+2. Prüfen Sie **Dokumentenweiterleitung** vor der Authentifizierung.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365-Einrichtung mit Document Routing und der Schaltfläche Authenticate vor der Microsoft-Authentifizierung"><figcaption><p>Wählen Sie die Route vor Authenticate. Diese Ansicht zeigt den Zustand vor der Anmeldung; es wurde keine Microsoft-Authentifizierung gestartet.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-o365-delegated-wizard-20261208-de.png" alt="Assistent für OAuth Office365 mit Dokumentenweiterleitung und der Schaltfläche Authentifizieren"><figcaption><p>Wählen Sie das Ziel bei Dokumentenweiterleitung, bevor Sie die Microsoft-Anmeldung über Authentifizieren starten.</p></figcaption></figure>
 
-3. Klicken Sie auf **Authenticate**, wenn die Postfachverbindung freigegeben ist. Schließen Sie die Microsoft-Anmeldung per Gerätecode mit dem von DocBits angezeigten Code ab, kehren Sie zurück und wählen Sie **Finish Authentication**.
+3. Klicken Sie auf **Authentifizieren**, wenn die Postfachverbindung freigegeben ist. Schließen Sie die Microsoft-Anmeldung per Gerätecode mit dem von DocBits angezeigten Code ab, kehren Sie zurück und wählen Sie **Finish Authentication**.
 4. Prüfen Sie nach der Authentifizierung die für die Verbindung angebotenen Optionen zu Organisation, Ordner, freigegebenem Postfach, Zielordner und Fehlerbenachrichtigung. Verwenden Sie **Next**, um zu **Config** zu wechseln, sobald es verfügbar ist, und speichern Sie dann die gewünschten Einstellungen.
 5. Aktivieren Sie die gespeicherte Verbindung, wenn automatische Importe laufen sollen. **Import** startet, sofern für eine gespeicherte Verbindung angeboten, einen tatsächlichen Import; verwenden Sie diese Aktion bewusst.
 

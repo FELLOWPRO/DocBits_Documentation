@@ -4,6 +4,8 @@ Het tabblad **Sign-ins** toont beheerders wanneer mensen zich bij DocBits hebben
 
 > **Toegang:** Open met een beheerdersaccount **Settings → System & Administration → Activity & Audit** en kies het tabblad **Sign-ins**. Voor de laatste aanmelding van één gebruiker volstaat de pagina [Gebruikers](README.md).
 
+<figure><img src="../../../../../.gitbook/assets/users-signins-20261207-nl.png" alt="Pagina Activiteiten en controle met het tabblad Aanmelden, de grafiek Aanmeldingen per dag en de tabel met aanmeldingen; de gebruikersnamen zijn plaatsaanduidingen"><figcaption><p>Het tabblad Aanmelden met de grafiek en de tabel. De gebruikersnamen zijn plaatsaanduidingen.</p></figcaption></figure>
+
 ## Aanmeldingen zoeken
 
 | Besturingselement | Wat het doet |

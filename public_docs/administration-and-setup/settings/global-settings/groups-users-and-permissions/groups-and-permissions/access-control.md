@@ -47,6 +47,8 @@ Elke rij van de matrix is een documenttype (Invoice, Credit Note, Purchase Order
 
 De kolom **Access** toont een badge, **ENABLED** of **Disabled**, waarop u klikt om te schakelen. Schakel hem uit en de groep kan dat documenttype helemaal niet gebruiken — het verdwijnt uit hun dashboard en de rij wordt grijs weergegeven. Schakel hem in en de zeven actiekolommen worden bewerkbaar. Nieuwe of nog niet geconfigureerde documenttypen beginnen als Disabled met **No Access**. Elke kolomkop heeft een (i)-tooltip die de actie toelicht.
 
+<figure><img src="../../../../../.gitbook/assets/access-control-column-tooltip-20261207-nl.png" alt="Toegangscontrolematrix met de tooltip van de kolomkop Bewerking geopend"><figcaption><p>Beweeg de muis over het (i) naast een kolomkop om te lezen wat de actie regelt.</p></figcaption></figure>
+
 | Actie | Bepaalt of de groep kan… |
 |-------|--------------------------|
 | **Lijst** | het documenttype in de dashboardlijst zien. |
@@ -74,6 +76,8 @@ Elke actiekolom is een vervolgkeuzelijst. De gekozen waarde beantwoordt de vraag
 {% endhint %}
 
 De laatste rij, **Unclassified**, betreft documenten die nog geen documenttype hebben. Ze is altijd ingeschakeld, biedt alleen **Everyone** en **Owner** (standaard **Owner**) en heeft geen goedkeuringskolommen.
+
+<figure><img src="../../../../../.gitbook/assets/access-control-unclassified-20261207-nl.png" alt="Onderkant van de toegangscontrolematrix met de rij Niet geclassificeerd, die is ingeschakeld en in vijf kolommen alleen het bereik Eigenaar biedt"><figcaption><p>De rij **Unclassified** (in de interface **Niet geclassificeerd**) aan het einde van de matrix.</p></figcaption></figure>
 
 <figure><img src="../../../../../.gitbook/assets/access_control_matrix.png" alt="Toegangscontrolematrix van een groep"><figcaption><p>De matrix met machtigingen per documenttype. Hier is het type <strong>Invoice</strong> ingeschakeld en hebben de acties verschillende toegangsbereiken; de andere typen zijn uitgeschakeld.</p></figcaption></figure>
 

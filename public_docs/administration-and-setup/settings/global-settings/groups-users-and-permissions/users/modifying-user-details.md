@@ -2,7 +2,7 @@
 
 Gebruik deze pagina om de gegevens of rechten van een gebruiker te wijzigen, een account uit te schakelen wanneer iemand vertrekt of een gebruiker definitief te verwijderen. U hebt beheerdersrechten nodig. Open **Settings → Organization & Access → Users**.
 
-<figure><img src="../../../../../.gitbook/assets/prior-u001-nl.png" alt="Gebruikerslijst in Settings met de kolommen Naam, E-mail, Laatste aanmelding, Beheerder, Systeembeheerder en Actief"><figcaption><p>Settings → Organization & Access → Users. Klik op een rij om de gebruiker te openen, of gebruik het menu Acties van de rij.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-row-menu-20261207-nl.png" alt="Gebruikerslijst met het geopende rijmenu Acties met Bewerking en Verwijderen"><figcaption><p>Settings → Organization &#x26; Access → Users. Klik op een rij om de gebruiker te openen, of gebruik het menu Acties van de rij met Bewerking en Verwijderen.</p></figcaption></figure>
 
 ## Een gebruiker bewerken
 
@@ -28,6 +28,8 @@ Een rolwijziging geldt voor wat de gebruiker in Settings mag doen. Als u **Admin
 ## De detailpagina van de gebruiker
 
 Klik op een rij om de detailpagina te openen. Deze toont de naam, een badge **Active** of **Inactive**, het e-mailadres en de laatste aanmelding, en biedt de knoppen **Resend set-password email**, **Edit** en **Delete User**. Daaronder tonen kaarten de accountgegevens (aanmaakdatum, bedrijf, rol, of de gebruiker Admin of System Admin is), de groepen en suborganisaties waartoe de gebruiker behoort en recente activiteit (laatste aanmelding, wie het account het laatst heeft bewerkt, aanmeldingsgeschiedenis).
+
+<figure><img src="../../../../../.gitbook/assets/users-detail-20261207-nl.png" alt="Detailpagina van een gebruiker met de knoppen E-mail met wachtwoordherstel opnieuw verzenden, Bewerking en Gebruiker verwijderen en de kaarten Accountgegevens, Toegang &#x26; Lidmaatschap en Recente activiteit; naam en e-mailadres zijn plaatsaanduidingen"><figcaption><p>De detailpagina van een gebruiker. De naam en het e-mailadres zijn plaatsaanduidingen.</p></figcaption></figure>
 
 **Resend set-password email** verstuurt na een bevestiging een nieuwe koppeling. De koppeling is 24 uur geldig; een eerdere koppeling blijft geldig. DocBits staat één e-mail per gebruiker per minuut toe en verstuurt de e-mail niet voor gedeactiveerde accounts.
 

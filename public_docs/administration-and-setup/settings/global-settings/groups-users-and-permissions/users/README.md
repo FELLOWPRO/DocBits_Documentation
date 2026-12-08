@@ -2,7 +2,7 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/users/v1/nl.mp4" %}
 
-<figure><img src="../../../../../.gitbook/assets/prior-u046-nl.png" alt="Gebruikersweergave met afgeschermde namen en accounts."><figcaption><p>Gebruikersweergave met afgeschermde namen en accounts.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/users-list-20261207-nl.png" alt="Gebruikerslijst in Instellingen met de kolommen Naam, E-mail, Laatste aanmelding, Beheerder, Systeembeheerder, Actief en Acties; namen en e-mailadressen zijn plaatsaanduidingen"><figcaption><p>Instellingen → Organisatie &#x26; toegang → Gebruikers. Namen en e-mailadressen zijn plaatsaanduidingen.</p></figcaption></figure>
 
 Op de pagina Gebruikers beheren beheerders de mensen die in uw DocBits-organisatie werken: een gebruiker toevoegen, beheerdersrechten geven of intrekken en accounts uitschakelen wanneer iemand vertrekt. U opent de pagina onder **Settings → Organization & Access → Users**. Wie welke documenten mag zien, wordt hier niet bepaald, maar door [Groepen en machtigingen](../groups-and-permissions/README.md).
 
@@ -34,6 +34,8 @@ De pagina Gebruikers zelf toont alleen de datum van de laatste aanmelding. Voor 
    * **E-Mail**: Wordt gebruikt als inlogidentificatie en voor meldingen. Het moet een geldig e-mailadres zijn en kan later niet worden gewijzigd. Is het adres al in gebruik, dan toont DocBits een foutmelding.
    * **Admin** en **System Admin**: Vink **Admin** aan om beheerdersrechten te geven. Laat beide uitgevinkt voor een standaardgebruiker. Als u **System Admin** aanvinkt, worden ook Admin-rechten toegekend.
 3. Klik op **Opslaan** om het gebruikersaccount aan te maken. De nieuwe gebruiker ontvangt een e-mail met een koppeling om het eerste wachtwoord in te stellen op de pagina Stel een wachtwoord in. Komt de e-mail niet aan, open dan de gebruiker en gebruik **Resend set-password email**. Zie [Toegang verkrijgen en inloggen](../../../../../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md#eerste-wachtwoord-voor-door-de-beheerder-aangemaakte-accounts).
+
+<figure><img src="../../../../../.gitbook/assets/users-add-dialog-20261207-nl.png" alt="Venster Gebruiker toevoegen met de velden Voornaam, Achternaam en E-mail en de opties Beheerder en Systeembeheerder"><figcaption><p>Het venster Gebruiker toevoegen.</p></figcaption></figure>
 
 Er is geen veld voor een gebruikersnaam of een wachtwoord: de gebruiker meldt zich aan met het e-mailadres en stelt het wachtwoord in via de koppeling in de e-mail.
 

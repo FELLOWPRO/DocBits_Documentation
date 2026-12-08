@@ -16,7 +16,7 @@ Use **Search lists** in the left panel to find a list, then select its name. Its
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1.png" alt="Initial List of Values view with Search lists and New, before a list is selected; configured list names are hidden"><figcaption><p>Find and select a list in the left panel to open its entries. Configured list names are hidden in this overview.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-200-selected-system-list-en-20261030.png" alt="ISO Currency selected in the left panel, with New, A-Z, Z-A, Add Row and the entry-table column headings visible; row values are hidden"><figcaption><p>Selecting an existing list opens the entry table. A-Z and Z-A sort its values; Add Row opens a new entry form. The toolbar also offers Import CSV (see below).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207.png" alt="Invoice Type selected in the left panel; the toolbar shows Sort by Value with A-Z and Z-A, Import CSV and Add Row above the table with Value, Sub-Organization, Synonyms, Language and Label"><figcaption><p>Selecting a list opens its entry table. The toolbar offers sorting, <strong>Import CSV</strong> and <strong>Add Row</strong>.</p></figcaption></figure>
 
 ### The entry table
 
@@ -69,6 +69,8 @@ For an entry created by your organization, the row's **Actions** menu includes *
 Use **Import CSV** to add or update many entries in the selected list at once, instead of entering them one by one with **Add Row**. Use it for the initial load of a large master data list or for regular bulk updates from another system.
 
 1. Select the list in the left panel and select **Import CSV** in the toolbar. The dialog **Import values from CSV** opens for that list.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207.png" alt="Import values from CSV dialog with the sample CSV links, File, Delimiter, Sub-Organization and Language of the label column, Close and Import CSV"><figcaption><p>The <strong>Import values from CSV</strong> dialog for the selected list. No file has been chosen, so <strong>Import CSV</strong> is still disabled.</p></figcaption></figure>
 2. If you need a template, download **Sample CSV: one language** or **Sample CSV: multiple languages** in the dialog.
 3. Choose the **File** (a `.csv` file).
 4. Set the **Delimiter**. The default is `;`; `,` is also available. Choose the one your file actually uses, otherwise the header is not recognized.

@@ -10,7 +10,7 @@ Use **Import** to set up how documents reach DocBits automatically, without manu
 | arrive in a mailbox you own (IMAP or Microsoft 365) | [Email Import](#email-import) |
 | can simply be sent to a DocBits address by approved senders | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-en-20261109.png" alt="Import settings page with the FTP Import list and the Email Import list, each with its own New button"><figcaption><p>The Import page: the FTP Import list and the Email Import list, each with its own <strong>New</strong> button.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-overview-20261207.png" alt="Import settings page with the View import flow button, the FTP Import card and the Email Import card, each with New and an import log button"><figcaption><p>The Import page: the <strong>FTP Import</strong> and <strong>Email Import</strong> cards, each with <strong>New</strong> and a log button, and <strong>View import flow</strong> at the top right. Server and mailbox names are replaced by example values.</p></figcaption></figure>
 
 ## How to Access
 
@@ -23,7 +23,7 @@ The **View import flow** button at the top right opens **Settings** → **System
 
 ## FTP Import
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="FTP Import table with the New button and columns for type, server, username, port, sub-organization and directory"><figcaption><p>Use New in FTP Import to add a server connection. Existing connection rows are obscured in this example.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-ftp-list-20261207.png" alt="FTP Import card with the New and Import Log buttons and the columns Type, Server URL, Username, Port, Sub-Organizations, Primary Directory and Actions"><figcaption><p>The <strong>FTP Import</strong> card: <strong>New</strong> starts the wizard, the log button next to it opens the import log. Server and user are example values.</p></figcaption></figure>
 
 ### Requirements
 
@@ -35,9 +35,9 @@ The **View import flow** button at the top right opens **Settings** → **System
 
 Click **New** in **FTP Import**. The connection is created in a three-step wizard (**Server Configuration**, **Options**, **Config**). Use **Next** and **Back** to move between steps; **Save** is only available in the last step. Required fields are marked with an asterisk. **Cancel** or the close icon leaves the wizard without saving.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="New FTP connection wizard showing SFTP, port 22 and directory fields"><figcaption><p>The FTP connection wizard. Password and API key fields are obscured; this example has not been saved.</p></figcaption></figure>
-
 **Step 1: Server Configuration**
+
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-server-20261207.png" alt="Step 1 Server Configuration of the FTP wizard with Type SFTP, Port 22, Server name, Username and Password and the Connection Tip"><figcaption><p>Step 1: <strong>Server Configuration</strong>. Example values; the wizard has not been saved.</p></figcaption></figure>
 
 * **Type**: the transfer protocol (**FTP**, **FTPS** or **SFTP**). Default: **SFTP**. Choose the protocol your server provider requires. Plain FTP sends data unencrypted, so use SFTP or FTPS whenever the server supports it.
 * **Port**: default **22** (the standard SFTP port). Change it when your server uses another port, for example the usual FTP port 21 or FTPS port 990. The wizard shows a **Connection Tip** with this guidance.
@@ -46,6 +46,8 @@ Click **New** in **FTP Import**. The connection is created in a three-step wizar
 * **Ignore certificate** (only for **FTP** and **FTPS**): skips the check of the server's security certificate. Default: off. Turn it on only for a server with a self-signed certificate that you trust; it removes protection against a spoofed server.
 
 **Step 2: Options**
+
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-options-20261207.png" alt="Step 2 Options of the FTP wizard with Primary Directory, Import Directory, Include Subfolder Files, Archive after Import, Delete after Import, Document Type, file name patterns and connection retry"><figcaption><p>Step 2: <strong>Options</strong> with the import directories, the two exclusive <strong>After Import</strong> switches and the retry settings.</p></figcaption></figure>
 
 * **Primary Directory**: the base directory on the server.
 * **Import Directory**: the folder that DocBits reads. The list of folders is loaded from the server, so it is only available once the connection has been saved. Save the connection, then open **Edit** to select the folder.
@@ -61,6 +63,8 @@ Click **New** in **FTP Import**. The connection is created in a three-step wizar
 
 **Step 3: Config**
 
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-config-20261207.png" alt="Step 3 Config of the FTP wizard with Sub-Organizations, the hidden API key with eye icon and Copy, Back and Save"><figcaption><p>Step 3: <strong>Config</strong> with the sub-organization and the existing API key (hidden).</p></figcaption></figure>
+
 * **Sub-Organizations**: assigns imported documents to a sub-organization.
 * **API Key**: the existing app-subscription key of your organization. The eye icon shows or hides it; **Copy** copies it to the clipboard. These controls do not create a new key. Keep it confidential; do not include it in screenshots or support messages.
 * For an already saved connection, step 3 also offers **Test connection** (checks the login now) and **Import** (starts an import immediately; use it deliberately).
@@ -70,6 +74,8 @@ Click **Save** to create the connection. In the saved row's **Actions** menu, ch
 ### FTP Import Log
 
 The log button next to **New** in **FTP Import** opens the **Import Log** for all FTP connections. It lists each file with its status (**Completed**, **Failed** or in progress), the step it reached, file name, source and destination path, the connection (configuration) it belongs to, the time it was created and the error, if any. Use the status filter and the search field to narrow the list. Check the error column before retrying an import.
+
+<figure><img src="../../../../.gitbook/assets/import-ftp-log-20261207.png" alt="Import Log dialog of FTP Import with the filters All, Completed and Failed and the columns Status, Step, Document Name, Source Path, Destination Path, Configuration, Created and Error"><figcaption><p>The FTP <strong>Import Log</strong> with the filters <strong>All</strong>, <strong>Completed</strong> and <strong>Failed</strong>. Folder names are replaced by example paths.</p></figcaption></figure>
 
 ### Actions for FTP
 
@@ -90,7 +96,7 @@ A connected mailbox is separate from the incoming DocBits email address describe
 
 The list shows, per connection, the username, email address, shared email address, protocol, encryption, sub-organizations, folder, document routing, who last changed it (**Updated By**) and when (**Last Modified On**). The intro text links to more information on the DocBits website.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Email Import table with New, the import-log icon and mailbox configuration columns"><figcaption><p>Use New for a mailbox connection or the log icon to review imports. Existing connection rows and the informational link are obscured.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207.png" alt="Email Import card with New, the import log button and the columns from Username to Last Modified On"><figcaption><p>The <strong>Email Import</strong> card with <strong>New</strong>, the log button and the connection list including <strong>Updated By</strong> and <strong>Last Modified On</strong>. Mailbox names, addresses and user names are replaced by example values.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Note**: Only documents with the following file types will be imported.
@@ -177,9 +183,9 @@ The **Inbound Emails** section is only shown when the Inbound Emails option is s
 
 In the log, **Errors** shows only failed messages, **Inbound** and **Outbound** select the message direction, and the search field narrows the list. Expand a row with its chevron to see each attachment with its status, the created document and the reason for a failure. The copy icon beside the trace ID copies that ID for troubleshooting. **Original email**, when available for an inbound row, downloads the selected original message as an `.eml` file; it does not retry the import.
 
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Allowed sender saved with notifications off"><figcaption><p>Allowed sender saved with notifications off</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-inbound-emails-20261207.png" alt="Inbound Emails card with the receiving address, the switch for approved senders turned on with a sender row, Add and the notification switches"><figcaption><p>The <strong>Inbound Emails</strong> card with the sender restriction switched on and an approved sender entered. The address and sender are example values; nothing was saved.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Failed import with attachment, reason and trace"><figcaption><p>Failed import with attachment, reason and trace</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-inbound-log-errors-20261207.png" alt="Inbound email Import Log filtered with Errors, showing failed rows with their reason and failed file names"><figcaption><p>The inbound <strong>Import Log</strong> with the <strong>Errors</strong> filter: each failed row shows the reason and the failed file names.</p></figcaption></figure>
 
 ## Video tutorial: Email Inbox and Error Troubleshooting
 

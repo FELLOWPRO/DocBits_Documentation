@@ -24,7 +24,7 @@ Review restricted mailbox access with the Exchange administrator using [RBAC for
 
 Open **Settings** → **Document Processing** → **Import** → **Email Import** in the intended DocBits organisation and select **New**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Current English Email Import section with New, the import-log control and table headings; table data and the generated inbound address are covered."><figcaption><p>New opens the email setup wizard. Existing table data and the generated inbound address are covered in this documentation image.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207.png" alt="Email Import card with New, the import log button and the connection list"><figcaption><p>The <strong>Email Import</strong> card: <strong>New</strong> starts the connection wizard. Mailbox names and addresses are example values.</p></figcaption></figure>
 
 Select **OAuth Office365 - Tenant** under **Protocol** and choose **Document Routing** for the intended destination. Complete the tenant fields supplied by your administrator:
 

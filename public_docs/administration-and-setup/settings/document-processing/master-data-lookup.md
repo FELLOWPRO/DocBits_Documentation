@@ -6,7 +6,7 @@ description: Browse, search, import and maintain the master data DocBits uses to
 
 **Lookup Master Data** is the place where you see and maintain the reference data DocBits compares extracted document values with: suppliers, purchase orders, goods receipts and your own lists. Accurate master data is what makes PO matching, supplier validation and field auto-completion reliable. Open it from **Settings → Document Processing → Lookup Master Data** (sidebar group **Document Processing**). The page is available to administrators only.
 
-<figure><img src="../../../.gitbook/assets/site-extra-master-data-overview-en.png" alt="Master-data lookup: sources and supplier table with values hidden."><figcaption><p>Master-data lookup: sources and supplier table with values hidden.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-overview-20261207.png" alt="Lookup Master Data page with the groups BOD Input data, ERP API Data, Imported and DocBits Master Data on the left and the Supplier table with search, Actions and pagination on the right"><figcaption><p>The <strong>Lookup Master Data</strong> page: the four data groups on the left (<strong>BOD Input data</strong> expanded) and the selected table on the right.</p></figcaption></figure>
 
 Related pages in the same menu: [List Of Values](list-of-values.md) and [Rule Manager](rule-manager/README.md).
 
@@ -34,9 +34,13 @@ Selecting a table opens it on the right. Tabs can be closed and rearranged by dr
   * **Hide Empty Columns** — hides columns that contain no values, which makes wide tables easier to read.
   * **Update custom column label** — gives the generic columns (for example Custom Field 1 / `custom_field_1`) a meaningful heading. This changes only the label shown, not the data.
 
+<figure><img src="../../../.gitbook/assets/master-data-actions-menu-20261207.png" alt="Actions menu of a master data table with Download as CSV, Update alias, Hide Empty Columns and Update custom column label"><figcaption><p>The <strong>Actions</strong> menu of a table.</p></figcaption></figure>
+
 ## Upload a CSV file
 
 Use **+** next to **Imported** to load your own table.
+
+<figure><img src="../../../.gitbook/assets/master-data-upload-csv-20261207.png" alt="Upload CSV dialog with Data Type, File, Delimiter, On Conflict, Replace All and Auto Generate Id"><figcaption><p>The <strong>Upload CSV</strong> dialog with its defaults: delimiter <code>;</code> and <strong>On Conflict</strong> REPLACE.</p></figcaption></figure>
 
 | Field | Meaning | Default |
 |-------|---------|---------|
@@ -51,7 +55,7 @@ Use **+** next to **Imported** to load your own table.
 
 Click **Settings** (gear icon) at the bottom-left of the data-sources panel. There is no Save button: every change is saved immediately.
 
-<figure><img src="../../../.gitbook/assets/site-extra-master-data-settings-en.png" alt="Supplier synchronization and purchase-order retention settings."><figcaption><p>Supplier synchronization and purchase-order retention settings.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/master-data-settings-20261207.png" alt="Settings tab with the Supplier BOD switch and the Purchase Order Deletion Assistant with the open Delete Purchase Order After list"><figcaption><p>The <strong>Settings</strong> tab with the <strong>Delete Purchase Order After</strong> list open. Nothing was selected.</p></figcaption></figure>
 
 ### Supplier BOD
 

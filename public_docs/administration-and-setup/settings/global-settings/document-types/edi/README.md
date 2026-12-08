@@ -41,10 +41,12 @@ Pozostałe atrybuty formatu, na przykład Structure Descriptor formatów EDI, s�
 
 Wybierz kartę, aby otworzyć ten krok. Menu trzech kropek na karcie oferuje następujące akcje:
 
+<figure><img src="../../../../../.gitbook/assets/edoc-card-menu-20261207-pl.png" alt="Menu trzech kropek karty Transformacja formatu EDI z akcją Dostosuj"><figcaption><p>Menu trzech kropek kroku domyślnego oferuje <strong>Dostosuj</strong>.</p></figcaption></figure>
+
 | Akcja | Kiedy | Co robi |
 | --- | --- | --- |
-| **Customize** | Krok domyślny | Tworzy własną kopię kroku dla Twojej organizacji (wersja 1 Twojego kroku niestandardowego) i ją otwiera. Wersja domyślna pozostaje bez zmian. |
-| **Edit** | Krok niestandardowy | Otwiera krok. |
+| **Dostosuj** (Customize) | Krok domyślny | Tworzy własną kopię kroku dla Twojej organizacji (wersja 1 Twojego kroku niestandardowego) i ją otwiera. Wersja domyślna pozostaje bez zmian. |
+| **Redagować** (Edit) | Krok niestandardowy | Otwiera krok. |
 | **Reset to default** | Krok niestandardowy | Usuwa Twój krok niestandardowy wraz z **wszystkimi jego wersjami**, dzięki czemu znów obowiązuje wersja domyślna. Nie można tego cofnąć. |
 | **Delete** | Widok administratora | Usuwa krok niestandardowy ze wszystkimi jego wersjami. Kroku domyślnego nie można usunąć. Nie można tego cofnąć. |
 
@@ -63,6 +65,10 @@ Strona szczegółów ma tę samą strukturę dla wszystkich trzech kroków:
 
 Edycja aktywnej lub już używanej wersji jej nie zmienia: DocBits tworzy kopię roboczą i ją otwiera. Krok domyślny nigdy nie jest zmieniany: pierwsza edycja tworzy własną kopię dla Twojej organizacji. Nieużywana wersja robocza jest edytowana bezpośrednio. Krok napisany ręcznie otwiera się na karcie **Kreator** z banerem, który proponuje przekonwertowanie go na kreator; konwersja tworzy nową wersję, a oryginał pozostaje dostępny.
 
+<figure><img src="../../../../../.gitbook/assets/edoc-convert-to-builder-20261207-pl.png" alt="Karta Kreator kroku Podgląd formatu EDI z komunikatem Ten krok nie jest jeszcze szablonem kreatora i przyciskami Pokaż kod oraz Utwórz nową wersję i przekształć"><figcaption><p>Krok napisany ręcznie proponuje przekonwertowanie go na szablon kreatora.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/edoc-version-dropdown-20261207-pl.png" alt="Rozwijana lista wersji transformacji EDI otwarta w nagłówku z wersjami v4 Aktywny, v3 Zatwierdzony i v2 Zatwierdzony wraz z datami, znacznikami wyboru do aktywacji i ołówkami do edycji"><figcaption><p>Rozwijana lista wersji pokazuje każdą wersję ze statusem i oferuje aktywację oraz edycję.</p></figcaption></figure>
+
 <figure><img src="../../../../../.gitbook/assets/edoc-transformation-detail-pl.png" alt="Strona szczegółów transformacji z rozwijaną listą wersji, kartami Kreator, Kod i Przepływ, selektorem dokumentu przykładowego i arkuszem stylów w edytorze kodu"><figcaption><p>Strona szczegółów: rozwijana lista wersji w nagłówku, karty Kreator, Kod i Przepływ, dokument przykładowy i sam krok.</p></figcaption></figure>
 
 ### Transformacja
@@ -70,6 +76,8 @@ Edycja aktywnej lub już używanej wersji jej nie zmienia: DocBits tworzy kopię
 **Kreator** pokazuje źródłowy XML po lewej, mapowanie na środku i wynikowy XML po prawej. Wybierz element w drzewie źródłowym i przeciągnij go na pole albo dodaj stałą wartość tekstową.
 
 Pole może składać się z kilku części, a każda część może mieć warunek: **istnieje**, **brak**, **równe**, **nierówne** lub dowolne wyrażenie XPath, połączone za pomocą **wszystkie** lub **dowolne**. Rozmiar trzech paneli można zmieniać, a obszar wyników ma listę **Pola** i widok **XML**.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-transformation-builder-20261207-pl.png" alt="Karta Kreator transformacji EDI z drzewem XML źródłowego po lewej, mapowaniem z warunkami na środku i wynikiem z widokami Pola i XML po prawej; nie wybrano jeszcze dokumentu przykładowego"><figcaption><p>Kreator transformacji: XML źródłowy, mapowanie z warunkami i wynik.</p></figcaption></figure>
 
 ### Ścieżki ekstrakcji
 
@@ -84,6 +92,8 @@ Kreator podglądu układa PDF za pomocą bloków przeciąganych myszą i pokazuj
 ### Przepływ
 
 **Przepływ** pokazuje cały potok dla wybranego dokumentu przykładowego: co wyprodukowała transformacja, jakie wartości znalazły ścieżki ekstrakcji i jak podgląd je prezentuje. Użyj tego, aby sprawdzić zmianę od początku do końca bez opuszczania strony.
+
+<figure><img src="../../../../../.gitbook/assets/edoc-flow-tab-20261207-pl.png" alt="Karta Przepływ transformacji EDI z potokiem XML źródłowy, Transformacja, XML DocBits, Ścieżki ekstrakcji z polami i tabelami oraz Podgląd z dokumentem podglądu; obszar szczegółów prosi o wybranie dokumentu przykładowego"><figcaption><p>Karta Przepływ pokazuje cały potok. Wybierz dokument przykładowy, aby zobaczyć dane na każdym etapie.</p></figcaption></figure>
 
 ## Obowiązujące reguły i aktywacja
 

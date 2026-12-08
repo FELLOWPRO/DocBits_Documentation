@@ -13,7 +13,7 @@ Testuj na dokumentach, które **nie** były użyte do treningu, w przeciwnym raz
 3. Przeciągnij jeden plik PDF do okna lub wybierz go za pomocą pola przesyłania.
 4. Poczekaj na wynik.
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-pl.png" alt="Strona Train Model z przyciskami Import, Trenuj model i Test klasyfikacji nad listą dokumentów treningowych"><figcaption><p>Przycisk Test klasyfikacji znajduje się obok Trenuj model.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-success-20261207-pl.png" alt="Okno Test klasyfikacji z przesłanym plikiem invoice-demo.pdf i wynikiem Status Success, Doc Type INVOICE z wynikiem 84 procent, Doc Locale de_DE z wynikiem 100 procent"><figcaption><p>Udany test pokazuje status, typ dokumentu i pochodzenie wraz z ocenami.</p></figcaption></figure>
 
 ## Odczytaj wynik
 
@@ -24,6 +24,8 @@ Testuj na dokumentach, które **nie** były użyte do treningu, w przeciwnym raz
 | **Doc Locale** i **Doc Locale Score** | Pochodzenie (kraj lub język) znalezione przez DocBits i pewność tego wyniku w procentach. Wyświetlane tylko dla **Success**. |
 
 Dla **Failed** DocBits pokazuje tylko plakietkę. Nie pokazuje, jaki typ dokumentu został znaleziony, ani żadnych ocen. Test używa bieżącej klasyfikacji Twojej organizacji, w tym jej reguł klasyfikacji, a nie tylko wytrenowanego modelu.
+
+<figure><img src="../../../../../.gitbook/assets/model-training-test-failed-20261207-pl.png" alt="Okno Test klasyfikacji z przesłanym plikiem recipe-demo.pdf i tylko czerwoną plakietką Failed przy Status, bez typu dokumentu i ocen"><figcaption><p>Nieudany test pokazuje tylko plakietkę <strong>Failed</strong>.</p></figcaption></figure>
 
 Pojedynczy udany test nie gwarantuje takiego samego wyniku dla każdego przyszłego dokumentu. Przetestuj kilka dokumentów, w tym od różnych dostawców i o różnych układach, i zanotuj, które nie przechodzą.
 

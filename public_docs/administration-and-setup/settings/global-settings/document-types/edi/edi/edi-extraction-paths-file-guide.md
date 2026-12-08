@@ -8,15 +8,15 @@ Konfiguracja **Ścieżek ekstrakcji** informuje DocBits, gdzie w ustrukturyzowan
 2. Otwórz **E-dokument** dla typu dokumentu, który chcesz skonfigurować. Zrzuty ekranu poniżej pokazują **Zamówienie zakupu**; kroki są takie same dla innych typów dokumentów.
 3. Rozwiń format **EDI** i wybierz kartę **Ścieżki ekstrakcji** (typ JSON).
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-pl.png" alt="Istniejący format EDI z czterema skonfigurowanymi atrybutami, w tym Ścieżkami ekstrakcji oznaczonymi jako JSON"><figcaption>EDI ma osobne kroki Transformacja, Podgląd i Ścieżki ekstrakcji.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-pl.png" alt="Format EDI rozwinięty w administracji E-Doc z kartami Transformacja, Ścieżki ekstrakcji i Podgląd połączonymi strzałkami oraz Deskryptorem struktury poniżej, każdy z plakietkami Domyślny i typem"><figcaption><p>Trzy kroki formatu EDI i Deskryptor struktury.</p></figcaption></figure>
 
 Jeśli musisz zmienić inny komponent EDI, skorzystaj z odpowiedniego przewodnika: [Transformacja](edi-transformation-file-guide.md) lub [Podgląd](edi-preview-file-guide.md).
 
 ## Odczyt mapowania
 
-Nagłówek strony szczegółów pokazuje format i rozwijaną listę wersji; plakietka **Active** wskazuje wersję aktualnie używaną. Mapowanie JSON znajduje się w edytorze. **Format** porządkuje JSON do czytania; nie aktywuje wersji.
+Nagłówek strony szczegółów pokazuje format i rozwijaną listę wersji; plakietka **Aktywny** wskazuje wersję aktualnie używaną. Mapowanie JSON znajduje się w edytorze. **Format** porządkuje JSON do czytania; nie aktywuje wersji.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-extraction-paths-pl.png" alt="Szczegóły Ścieżek ekstrakcji z aktywną wersją, edytorem JSON i przyciskiem Format"><figcaption>Aktywne mapowanie EDI zamówienia zakupu.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-extraction-code-20261207-pl.png" alt="Krok Ścieżki ekstrakcji formatu EDI na karcie Kod z listą wersji pokazującą v3 Aktywny, przyciskiem Redagować, polem Dokument przykładowy i mapowaniem JSON"><figcaption><p>Aktywne mapowanie EDI zamówienia zakupu.</p></figcaption></figure>
 
 JSON składa się z dwóch głównych części:
 
@@ -27,11 +27,9 @@ Na przykład pokazane mapowanie zamówienia zakupu zawiera `"order_number": "//P
 
 ## Tworzenie i sprawdzanie zmiany
 
-**Edit** (lub ołówek na liście wersji) tworzy **wersję roboczą**. Wprowadź zmiany JSON w tej wersji roboczej. **Zapisz** jest wyłączone, dopóki JSON jest nieprawidłowy. Przed aktywacją sprawdź nazwy pól i ścieżki względem swojego XML. Znacznik wyboru wersji roboczej na liście aktywuje tę wersję; aktywacja nowej wersji zastępuje poprzednio aktywną. Ikony kosza używaj tylko do usunięcia niepotrzebnej wersji roboczej.
+**Redagować** (lub ołówek na liście wersji) tworzy **wersję roboczą**. Wprowadź zmiany JSON w tej wersji roboczej. **Zapisz** jest wyłączone, dopóki JSON jest nieprawidłowy. Przed aktywacją sprawdź nazwy pól i ścieżki względem swojego XML. Znacznik wyboru wersji roboczej na liście aktywuje tę wersję; aktywacja nowej wersji zastępuje poprzednio aktywną. Ikony kosza używaj tylko do usunięcia niepotrzebnej wersji roboczej.
 
 Wybierz **Dokument przykładowy** i kliknij **Uruchom wszystkie kroki**. Porównaj zwrócone wartości z dokumentem źródłowym.
-
-<figure><img src="../../../../../../.gitbook/assets/dbdc-137-edi-preview-en.png" alt="Starszy widok panelu testowego Ścieżek ekstrakcji z polem Document ID i przyciskiem Test"><figcaption>Przed aktywacją wersji roboczej przetestuj wybrane mapowanie na prawdziwym przykładowym dokumencie EDI (starszy widok, zrzut ekranu w języku angielskim).</figcaption></figure>
 
 Twojego dokumentu nie ma na liście przykładów? Wklej jego identyfikator lub adres URL do **Dokument przykładowy**; otwórz przesłany dokument w DocBits, aby skopiować jego identyfikator. Informacje ogólne o tych plikach znajdziesz w [ustawieniach EDI](README.md) i [przewodniku wideo EDI](edi-videos.md).
 

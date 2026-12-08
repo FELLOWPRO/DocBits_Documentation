@@ -14,11 +14,11 @@ Import dodaje dokumenty przykładowe do listy treningowej typu dokumentu. Zaimpo
 ## Zaimportuj dokumenty
 
 1. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Szkolenie modelowe** na karcie typu dokumentu.
-2. Kliknij **Import**. Otworzy się okno **Document Uploader**.
-3. Wybierz **Amount & Date Format** pasujący do plików. Jest on zapisywany jako pochodzenie próbki, czyli to, czego DocBits uczy się o pochodzeniu Twoich dokumentów. Na przykład `1.234,56` i `1,234.56` używają różnych separatorów, a `05/06/2026` jest odczytywane zgodnie z wybranym formatem.
-4. Przeciągnij pliki PDF do okna lub wybierz je za pomocą pola przesyłania.
+2. Kliknij **Import**. Otworzy się okno **Program do przesyłania dokumentów**.
+3. Wybierz w polu **Format kwoty i daty** wartość pasującą do plików. Jest on zapisywany jako pochodzenie próbki, czyli to, czego DocBits uczy się o pochodzeniu Twoich dokumentów. Na przykład `1.234,56` i `1,234.56` używają różnych separatorów, a `05/06/2026` jest odczytywane zgodnie z wybranym formatem.
+4. Przeciągnij pliki PDF do okna lub wybierz je za pomocą pola **Prześlij**.
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-pl.png" alt="Okno Document Uploader otwierane ze strony Train Model z selektorem Amount & Date Format, obszarem przeciągnij i upuść oraz polem przesyłania; nie wybrano plików"><figcaption><p>Okno <strong>Document Uploader</strong>: wybierz format kwot i dat, a następnie pliki.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207-pl.png" alt="Okno Program do przesyłania dokumentów otwarte ze strony Trenuj Model z wybraną wartością Poland w polu Format kwoty i daty, obszarem Przeciągnij i upuść plik(i) tutaj oraz polem Prześlij; nie wybrano plików"><figcaption><p>Okno <strong>Program do przesyłania dokumentów</strong> z wybranym formatem: najpierw wybierz format kwoty i daty, a następnie pliki.</p></figcaption></figure>
 
 Po przesłaniu dokumenty pojawiają się na liście treningowej. Jeśli przesłanie zostanie odrzucone, komunikat podaje powód (zły typ pliku lub już przesłany).
 

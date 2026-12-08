@@ -43,3 +43,4 @@ Exporting an invoice does not create its supplier or business partner. The Suppl
 
 A saved configuration is not proof of a successful transfer in your tenant. Record the non-production test result before go-live.
 
+[Export Mappings for Infor LN and CSD](../export-mapping-for-ln-and-csd.md)

@@ -57,3 +57,5 @@ Use the [LN and CSD integration checklist](../integration-checklist.md) for mapp
 CSD invoice integration does not by itself provide Supplier Portal vendor creation or updates. The standard M3 portal template calls M3 MI programs. CSD supplier writeback needs its own target operation, mapping, approval trigger and result handling. See [Supplier Portal and Infor CSD](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-csd.md).
 
 This guide documents the ION/BOD setup path. It does not certify a particular customer's mapping, deployment or successful export.
+
+[Export Mappings for Infor LN and CSD](../export-mapping-for-ln-and-csd.md)

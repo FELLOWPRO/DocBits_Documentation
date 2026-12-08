@@ -1,92 +1,49 @@
 # DocBits Operator
 
-## Overzicht
+DocBits Operator voert taken uit op basis van instructies van gebruikers. Een instructie beschrijft de stappen, terwijl variabelen de gegevens leveren die voor een bepaalde uitvoering nodig zijn.
 
-De **DocBits Operator** is een AI-gestuurde automatiseringsassistent die is ontworpen om repetitieve taken in uw workflows te vereenvoudigen. Gebruikers maken _prompts_: stapsgewijze instructies, aangevuld met variabelen, die de AI sturen om automatisch te navigeren, gegevens in te voeren en door interfaces te klikken. Dit vermindert handmatige inspanning en versnelt routinematige handelingen.
+## Inschakelen en openen
 
-## De DocBits Operator inschakelen
+1. Open **Instellingen → Documentverwerking → Module → Documentintegratie** (zijbalkgroep **Documentverwerking**).
+2. Schakel in de kaart **Documenttype** **DocBits Operator** in. Hiervoor is een beheerder van de organisatie nodig. Eerst opent een abonnementsvenster; de schakelaar blijft uit tot u bevestigt.
+3. Open **DocBits Operator** via de hoofdnavigatie van de toepassing.
 
-Volg deze stappen om de DocBits Operator in te schakelen:
+<figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-nl.png" alt="Modules voor documentintegratie: scripts, documentscan, barcode-extractie en aangepaste stamgegevens."><figcaption><p>Modules voor documentintegratie: scripts, documentscan, barcode-extractie en aangepaste stamgegevens.</p></figcaption></figure>
 
-1. **Navigeer naar Instellingen**:
-   * Ga vanaf het Dashboard naar **Instellingen**.
-   *   Selecteer **Documentverwerking** en kies vervolgens **Module**.
+## Een instructie invoeren
 
-       <figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-nl.png" alt="Modules voor documentintegratie, waaronder documentscripts, barcode-extractie en aangepaste stamgegevens. De ingestelde schakelaars zijn niet gewijzigd."><figcaption><p>Modules voor documentintegratie, waaronder documentscripts, barcode-extractie en aangepaste stamgegevens. De ingestelde schakelaars zijn niet gewijzigd.</p></figcaption></figure>
-2. **Schakel de functie in**:
-   * Scroll omlaag naar de optie **DocBits Operator**.
-   *   Zet de schuifschakelaar aan om de **DocBits Operator** in te schakelen.
+Gebruik het invoerveld onderaan het scherm om het verwachte resultaat en de te nemen stappen te beschrijven. Schrijf variabelen tussen accolades, zoals `{invoice_number}` of `{url}`. De tandwielknop opent het venster om namen en waarden van variabelen te definiëren.
 
-       <div align="left"></div>
+<figure><img src="../../.gitbook/assets/site-extra-docbits-operator-en.png" alt="Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart."><figcaption><p>Interface van DocBits Operator met een leeg instructieveld. Er is geen taak gestart.</p></figcaption></figure>
 
-## Toegang tot de interface
+De pijl start de uitvoering. Het downloadpictogram opent het venster om de prompt op te slaan en het prullenbakpictogram wist het gesprek. Het openen van het opslagvenster slaat geen sjabloon op.
 
-* Zodra de functie is ingeschakeld, opent u de **DocBits Operator** via het hoofdnavigatiemenu.
+Zie de [Prompt-schrijfgids](prompt-writing-guide.md) voor voorbeelden.
 
-### **1. Promptinvoer**
+## Een instructie opslaan
 
-Onderaan het scherm staat een invoerveld met het label _“Enter your prompt here…”_. Hier schrijven gebruikers de instructies die de operator moet volgen.
+Voer in het opslagvenster een **promptnaam** in. De optie voor openbaar delen regelt het delen van het sjabloon. Gebruik bij het voorbereiden van een gedeeld sjabloon variabelenamen in de instructie en lever vóór elke uitvoering de benodigde waarden aan.
 
-Naast het invoerveld staan verschillende bedieningsknoppen:
+<figure><img src="../../.gitbook/assets/site-extra-operator-prompt-dialog-en.png" alt="Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt."><figcaption><p>Leeg opslagvenster voor prompts. Er zijn geen waarden ingevoerd en de laatste knop Save is niet gebruikt.</p></figcaption></figure>
 
-* **Prompt Variabelen** – Opent een pop-up waarin u sleutel-waardeparen invoert die in de prompt worden gebruikt. Variabelen worden tussen accolades geschreven, zoals `{invoice_number}` of `{url}`. Deze waarden gelden alleen voor de huidige prompt in het invoerveld.
-* **Prompt Opslaan** – Slaat de huidige prompt op. Kies of u deze opslaat als:
-  * **Organisatieprompt** – Bewerkbaar binnen uw organisatie; bevat zowel de prompt als de gedefinieerde variabelewaarden.
-  * **Globale prompt** – Gedeeld door alle tenants; bevat alleen de prompt en de plaatshouders van de variabelen (er worden geen waarden opgeslagen).
-* **Chat wissen** – Wist het huidige gesprek met de operator, maar laat de prompt in het invoerveld ongewijzigd. Handig bij hergebruik of verfijning van een prompt.
+Indien ingeschakeld opent de knop voor het bewerken van variabelen de variabelendefinities. De opslagknop slaat het sjabloon op. Gebruik het kruisje rechtsboven om het venster te sluiten zonder op te slaan.
 
-Gedetailleerde richtlijnen voor het schrijven van effectieve prompts, inclusief syntaxis, variabelen en voorbeelden, vindt u in de [**Prompt-schrijfgids**](prompt-writing-guide.md).
+In de afgebeelde versie sluit **Cancel** dit venster zonder op te slaan. **Edit Variables** kan voor een lege prompt uitgeschakeld zijn; voer de bedoelde instructie en variabelen in voordat u de knop gebruikt.
 
-### **2. Navigatie via de zijbalk**
+## Opgeslagen instructies
 
-Gebruik het pictogram linksboven om de zijbalk te openen of te sluiten. De zijbalk toont opgeslagen prompts, ingedeeld in twee categorieën:
+Het menu rechtsboven opent de zijbalk met opgeslagen prompts. Die heeft aparte secties voor prompts van de organisatie en openbare prompts, plus zoeken op naam.
 
-* **Organisatieprompts**: bewerkbaar en herbruikbaar binnen uw organisatie.
-* **Globale prompts**: gedeeld door alle tenants. Deze kunnen geen variabelen opslaan en kunnen niet worden bewerkt of verwijderd.
-  * Een globale prompt blijft bewerkbaar en verwijderbaar voor de **organisatie die hem heeft gemaakt**, waar hij onder Organisatieprompts verschijnt.
-* **Zoekfunctie:** met de zoekbalk bovenaan de zijbalk vinden gebruikers snel opgeslagen prompts op naam of trefwoord.
-* **Pictogramoverzicht:** Elke opgeslagen prompt heeft een reeks actiepictogrammen
-  * **Pijl** – Start de prompt
-  * **Pen** – Bewerk de prompt (alleen beschikbaar voor prompts van uw eigen organisatie)
-  * **Prullenbak** – Verwijder de prompt (alleen beschikbaar voor prompts van uw eigen organisatie)
+Prompts van de organisatie hebben pictogrammen voor uitvoeren, bewerken en verwijderen. In de openbare sectie voert de pijl het geselecteerde sjabloon uit. Lever de waarden van de variabelen aan voordat u het uitvoert.
 
-### 3. Prompt opslaan
+## Bedieningselementen tijdens de uitvoering
 
-Een klik op de knop **Prompt Opslaan** opent een pop-up waarin u de huidige prompt voor later gebruik opslaat.
+Tijdens de uitvoering kunt u pauzeren, hervatten, annuleren of de besturing overnemen. Pauzeren stopt verdere stappen terwijl u de huidige status bekijkt. Hervatten zet het werk voort; annuleren beëindigt de uitvoering. Met de besturing overnemen kunt u handmatig met de browserweergave werken.
 
-<div align="left"><figure><img src="../../.gitbook/assets/workflow_notification_card_overview.png" alt="Pop-up Prompt opslaan"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/image (4).png" alt="Voorbeeld van de pictogrammen voor hervatten en stoppen."><figcaption><p>Voorbeeld van de pictogrammen voor hervatten en stoppen.</p></figcaption></figure>
 
-#### **Velden van de pop-up Prompt opslaan**
+## Detailweergave
 
-* **Promptnaam:** Voer een naam in om de prompt te identificeren.
-* **Prompt openbaar opslaan (selectievakje):** Wanneer dit is aangevinkt, wordt de prompt opgeslagen als **Globale prompt**. Globale prompts worden gedeeld door alle tenants en kunnen geen **waarden** van variabelen opslaan (alleen de **namen** van variabelen).
-* **Variabelen bewerken:** Opent de [**pop-up Prompt Variabelen**](prompt-writing-guide.md#prompt-variabelen-pop-up) om de variabelendefinities te controleren of aan te passen voordat u opslaat.
+De uitbreidknop opent de detailweergave van de uitvoering. Gebruik die om de acties, de huidige stap en de berichten van de Operator te volgen en om bij de bedieningselementen van de uitvoering te komen.
 
-**Acties**
-
-* **Annuleren:** Sluit de pop-up zonder op te slaan.
-* **Opslaan:** Slaat de prompt op met de opgegeven naam en zichtbaarheidsinstelling.
-
-### 4. Bedieningselementen voor promptuitvoering
-
-Wanneer een prompt wordt uitgevoerd, hebben gebruikers verschillende opties om de uitvoering te beheren of erin in te grijpen:
-
-* **Prompt pauzeren:** Onderbreekt de huidige uitvoering tijdelijk. Handig als u de huidige status wilt bekijken of het systeem wilt voorbereiden op de volgende stappen.&#x20;
-* **Prompt hervatten:** Zet de uitvoering voort vanaf het punt waar deze was gepauzeerd. ![](<../../.gitbook/assets/image (3) (1).png>)
-* **Prompt annuleren:** Stopt de uitvoering volledig en reset de sessie. Dit is handig als de prompt moet worden afgebroken of opnieuw gestart vanwege onjuist gedrag of gewijzigde invoer.&#x20;
-* **Besturing overnemen:** Hiermee kan de gebruiker handmatig ingrijpen door rechtstreeks met het systeem te werken. Dit is nuttig als de operator vastloopt of een stap verkeerd interpreteert. Wanneer u de besturing overneemt, wordt de prompt **automatisch gepauzeerd** en schakelt het systeem over naar de handmatige modus totdat u kiest om te hervatten of te annuleren.
-
-### 5. Detailweergave van de operator
-
-Zodra een prompt is gestart, komt er een extra knop beschikbaar waarmee gebruikers kunnen overschakelen naar een **gedetailleerde uitvoeringsweergave**. ![](<../../.gitbook/assets/Detailed view .jpg>)
-
-* **Detailweergave openen:** Met deze knop gaat u naar een aparte weergave die stap voor stap in realtime toont wat de operator doet.
-
-In de detailweergave kunnen gebruikers:
-
-* Elke uitgevoerde actie volgen (bijv. klikken, invoer, wachttijden).
-* Zien welke stap momenteel actief is.
-* Vaststellen waar problemen optreden als de prompt op problemen stuit.
-* Dezelfde acties **Pauzeren**, **Hervatten**, **Annuleren** en **Besturing overnemen** gebruiken.
-
-<div align="left"><figure><img src="../../.gitbook/assets/detailed view 2 .jpg" alt="" width="563"><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/Detailed view .jpg" alt="Uitbreidpictogram voor de detailweergave."><figcaption><p>Uitbreidpictogram voor de detailweergave.</p></figcaption></figure>

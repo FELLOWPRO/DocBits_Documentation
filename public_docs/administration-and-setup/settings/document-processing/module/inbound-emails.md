@@ -56,9 +56,9 @@ Om op tenant-niveau (organisatie) verbinding te maken via een Azure-app-registra
 
 ### Methode 2 — E-mails doorsturen naar DocBits (Inkomende e-mails)
 
-Voor deze methode moet eerst de module **Inkomende e-mails** zijn ingeschakeld. Ga naar **Instellingen → Documentverwerking → Module**, open de sectie **Documenttype**, zoek **Inkomende e-mails** en zet de schakelaar aan.
+Voor deze methode moet eerst de schakelaar **Inkomende e-mails** zijn ingeschakeld. Ga naar **Instellingen → Documentverwerking → Module → Documentintegratie**, open de kaart **Documenttype**, zoek **Inkomende e-mails** en zet de schakelaar aan. De schakelaar wordt direct opgeslagen.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="De module Inkomende e-mails inschakelen"><figcaption><p>Schakel <strong>Inkomende e-mails</strong> in onder Instellingen → Documentverwerking → Module.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="De schakelaar Inkomende e-mails inschakelen"><figcaption><p>Schakel <strong>Inkomende e-mails</strong> in onder Instellingen → Documentverwerking → Module → Documentintegratie.</p></figcaption></figure>
 
 Zodra deze is ingeschakeld, verschijnt er een sectie **Inkomende e-mails** onder **Instellingen → Documentverwerking → Importeren**. Deze bevat alles wat nodig is om doorgestuurde documenten te ontvangen:
 
@@ -82,6 +82,6 @@ Klik op **Opslaan** om uw wijzigingen toe te passen.
 
 {% hint style="info" %}
 Het beperken van afzenders (Methode 2) en het kiezen van de juiste bestemming voor **Documentroutering** (Methode 1) zijn de twee meest gebruikelijke manieren om een inkomende pijplijn schoon te houden — alleen de documenten die u verwacht, gestuurd naar waar u ze wilt hebben.
-{% endhint %}
 
-Zonder de afzenderbeperking accepteert het importadres documenten van elke afzender die het kent. Schakel **Import Document only from predefined E‑Mail(s)** in als het adres buiten uw organisatie gedeeld kan worden. Schakel ook het foutantwoord in, zodat mislukte imports worden opgemerkt.
+Zonder de afzenderbeperking accepteert het importadres documenten van elke afzender die het kent. Schakel **Document alleen importeren vanuit vooraf gedefinieerde e-mailadressen** in als het adres buiten uw organisatie gedeeld kan worden. Schakel ook het foutantwoord in, zodat mislukte imports worden opgemerkt.
+{% endhint %}

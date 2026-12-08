@@ -1,26 +1,23 @@
 # Barcode / QR-Code Extractie
 
-{% hint style="info" %}
-**Gerelateerd:** Om tijdens het valideren van een document handmatig een barcode-/QR-waarde uit te lezen en aan een veld toe te wijzen, zie [Barcodetoewijzing](../barcode-assignment.md).
-{% endhint %}
-
 ## **Overzicht**
 
 Deze module extraheert tijdens de verwerking informatie uit **barcodes en QR-codes** die in documenten zijn ingesloten. Eén schakelaar activeert de extractie voor beide soorten codes. De geëxtraheerde waarden kunnen worden gebruikt voor matching, validatie en export, om een waarde aan een veld toe te wijzen en om scans van meerdere pagina's in afzonderlijke documenten te splitsen.
 
-## Hoe Barcode / QR-Code Extractie In te Schakelen
+{% hint style="info" %}
+**Gerelateerd:** Om tijdens het valideren van een document handmatig een barcode-/QR-waarde uit te lezen en aan een veld toe te wijzen, zie [Barcodetoewijzing](../barcode-assignment.md).
+{% endhint %}
 
-Volg deze stappen om de Barcode / QR-Code Extractie functie in te schakelen:
+## Barcode / QR-code extractie inschakelen
 
-1. **Navigeer naar Instellingen**:
-   * Ga vanuit het Dashboard naar **Instellingen**.
-   * Selecteer **Documentverwerking** (zijbalkgroep **Documentverwerking**) en kies vervolgens **Module**.
-2. **Schakel de Functie In**:
-   * Scroll naar beneden om de optie **Barcode / QR-Code Extractie** te vinden.
-   *   Gebruik de schuifregelaar om Barcode / QR-Code Extractie in te schakelen.
-       
+Volg deze stappen om de functie Barcode / QR-code extractie in te schakelen:
 
-       <figure><img src="../../../../../.gitbook/assets/image (443) (1).png" alt=""><figcaption></figcaption></figure>
+1. **Ga naar Settings**:
+   * Ga vanaf het Dashboard naar **Settings**.
+   * Selecteer **Document Processing** (zijbalkgroep **Documentverwerking**), kies vervolgens **Module** en open **Document Integration**.
+2. **Schakel de functie in**:
+   * Zoek in de kaart **Document Type** de optie **Bar-Code/QR Code extraction**.
+   * Zet de schuifregelaar aan. Het veld **Select** verschijnt; kies de codetypen die DocBits moet lezen.
 
 ## **Ondersteunde Code Typen**
 

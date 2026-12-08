@@ -10,11 +10,11 @@ Deze instelling is **standaard uitgeschakeld**.
 
 1. Ga naar **Settings**.
 2. Selecteer **Document Processing** (zijbalkgroep **Documentverwerking**).
-3. Selecteer **Module**.
+3. Selecteer **Module** en open **Document Integration**.
 4. Open de sectie **Document Type**.
 5. Zoek **Barcode Assignment** en zet de schakelaar aan.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schakelaar Barcodetoewijzing"><figcaption><p>De schakelaar Barcodetoewijzing in Settings → Document Processing → Module.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Schakelaar Barcodetoewijzing"><figcaption><p>De schakelaar Barcodetoewijzing in Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
 ### Wat u krijgt als u het inschakelt
 

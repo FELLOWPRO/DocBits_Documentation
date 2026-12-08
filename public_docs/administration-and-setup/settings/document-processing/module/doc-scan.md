@@ -36,7 +36,7 @@ Meld u aan op de DocBits-aanmeldpagina om uw dashboard te openen.
 
 <figure><img src="../../../../.gitbook/assets/docbits_scan_doc_login.png" alt="DocBits-aanmeldpagina geopend vanuit de lokale service"><figcaption></figcaption></figure>
 
-Activeer Doc Scan in de instellingen onder Modules.
+Activeer Doc Scan als beheerder onder **Settings → Document Processing → Module → Document Integration → Document Type**: schakel **Document scan** in. Eerst opent een abonnementsdialoog; de schakelaar blijft uit tot u bevestigt. Alleen beheerders van de organisatie kunnen deze instelling wijzigen. Zonder de schakelaar is de knop **Scan Document** niet beschikbaar op het dashboard.
 
 <figure><img src="../../../../.gitbook/assets/docbits_scan_doc_activate_module.png" alt="Instelling van de Doc Scan-module"><figcaption></figcaption></figure>
 

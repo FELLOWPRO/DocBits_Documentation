@@ -2,39 +2,45 @@
 
 ## **Overzicht**
 
-De sectie **PO Verzendingsorder** geeft een overzicht van de leverings- en factureringsstatus voor overeenkomende items van de inkooporder. Ze helpt wanneer een inkooporder in meerdere delen wordt geleverd en gefactureerd: u ziet per item hoeveel er is verzonden, hoeveel er is gefactureerd en hoeveel er nog openstaat voor facturering. Deze sectie verschijnt binnen het scherm **Inkooporder Matching** wanneer de functie is ingeschakeld.
+De sectie **PO Shipment Order** geeft een overzicht van de leverings- en factureringsstatus voor overeenkomende items van de inkooporder. Ze helpt wanneer een inkooporder in meerdere delen wordt geleverd en gefactureerd: u ziet per item hoeveel er is verzonden, hoeveel er is gefactureerd en hoeveel er nog openstaat voor facturering. Deze sectie verschijnt binnen het scherm **Purchase Order Matching** wanneer de functie is ingeschakeld.
 
 ## **Hoe in te schakelen**
 
 Om deze functie te activeren:
 
-1. Ga naar **Settings** → **Document Processing** → **Module** (zijbalkgroep **Documentverwerking**).
-2. Open de sectie **Inkooporder** (*Afstemming en validatie van inkooporders*).
-3.  Schakel de optie **PO-verzendingsorder** in.
+1. Ga naar **Settings** → **Module** → **Order & Finance** (zijbalkgroep **Documentverwerking**). Alleen beheerders kunnen deze pagina openen.
+2. Open de kaart **Purchase Order** (*PO Matching & Validation*); ze is open zodra u de pagina opent.
+3.  Zet de schakelaar **PO Shipment Order** aan. Hij wordt direct opgeslagen en geldt voor de hele organisatie.
 
-    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-nl.png" alt="Sectie Inkooporder onder Settings → Document Processing → Module met de schakelaar PO-verzendingsorder" width="563"><figcaption><p>Settings → Document Processing → Module → Inkooporder</p></figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../.gitbook/assets/po-shipment-order-module-setting-nl.png" alt="Sectie Purchase Order onder Settings → Document Processing → Module met de schakelaar PO Shipment Order" width="563"><figcaption><p>Settings → Document Processing → Module → Purchase Order</p></figcaption></figure></div>
 
-Dezelfde sectie bevat nog twee schakelaars: **PO-dashboard** voegt een dashboard voor inkooporders toe aan de navigatie, en **Verzendorder Dashboard** voegt een dashboard voor verzendorders toe dat inkomende leveringen per inkooporderregel toont.
+De schakelaar voegt alleen het paneel **PO Shipment Order** toe aan het scherm Purchase Order Matching; hij wijzigt geen gegevens en heeft geen invloed op de export. Het paneel heeft leveringsgegevens uit uw ERP nodig en blijft zonder die gegevens leeg. Dezelfde kaart bevat twee verwante schakelaars die er onafhankelijk van werken: **PO dashboard** voegt een dashboard Purchase Order toe aan het linkermenu en **Shipment Order Dashboard** voegt een dashboard Shipment Order toe aan het linkermenu.
 
 ## **Waar het verschijnt**
 
-Eenmaal ingeschakeld, wordt de sectie PO-verzendingsorder zichtbaar in de interface Inkooporder Matching.\
+Eenmaal ingeschakeld, wordt de sectie PO Shipment Order zichtbaar in de interface Purchase Order Matching.
 
-<figure><img src="../../../../.gitbook/assets/docbits_settings_workflow.png" alt="DocBits Instellingen Workflow"><figcaption><p>De tabel PO-verzendingsorder in het scherm Inkooporder Matching.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/PO-Shipment-Order-1.jpg" alt="Tabel PO Shipment Order met verzonden, gefactureerde en openstaande hoeveelheid, een voortgangsbalk van 76 procent en de leveringsdatum"><figcaption><p>De tabel PO Shipment Order in het scherm Purchase Order Matching.</p></figcaption></figure>
 
-### **PO-verzendingsorder – Veldbeschrijvingen**
+### **PO Shipment Order – Veldbeschrijvingen**
 
-* **Item ID** Identificeert het specifieke item in de inkooporder.
-* **Leveringsnummer** Referentienummer voor de zending of levering.
-* **Verzonden Hoeveelheid** Hoeveelheid die is geleverd of ontvangen.
-* **Gefactureerde Hoeveelheid** Hoeveelheid die al is gefactureerd.
-* **Openstaande Factuurhoeveelheid** Hoeveelheid die nog openstaat voor facturering (berekend als _Verzonden Hoeveelheid - Gefactureerde Hoeveelheid_).
-* **Voortgangsbalk en Percentage**
-  * Toont hoeveel van de verzonden hoeveelheid is gematcht met facturen.
+* **Item ID**\
+  Identificeert het specifieke item in de inkooporder.
+* **Delivery Number**\
+  Referentienummer voor de zending of levering.
+* **Shipped Quantity**\
+  Hoeveelheid die is geleverd of ontvangen.
+* **Invoiced Quantity**\
+  Hoeveelheid die al is gefactureerd.
+* **Invoice Open Quantity**\
+  Hoeveelheid die nog openstaat voor facturering (berekend als _Shipped Quantity – Invoiced Quantity_).
+* **Voortgangsbalk en percentage**
+  * Toont hoeveel van de verzonden hoeveelheid met facturen is gematcht.
   * Begint bij 0% voor nieuwe inkooporders.
   * Wordt cumulatief bijgewerkt over meerdere facturen.
   * Weerspiegelt de totale voortgang van gefactureerde versus verzonden items.
-* **Verwachte Leveringsdatum** De verwachte leveringsdatum voor het PO-item.
+* **Promised Delivery Date**\
+  De verwachte leveringsdatum voor het PO-item.
 *   **Late Indicator**
 
-    Geeft het aantal dagen weer dat de levering te laat is op basis van de **Verwachte Leveringsdatum**.
+    Geeft het aantal dagen weer dat de levering te laat is op basis van de **Promised Delivery Date**.

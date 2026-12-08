@@ -51,7 +51,7 @@ De kaart **Inkooporder** (**Afstemming en validatie van inkooporders**) bepaalt 
 
 ### De matchingregels als diagram bekijken
 
-DocBits kan de actieve regelset voor PO-matching als stroomdiagram tekenen, zodat je ziet in welke volgorde de regels worden geprobeerd en waar de matching stopt. Schakel **PO-match serverzijde** in, klik op **PO-matchingregels configureren** en daarna op **Regels weergegeven als diagram**. Het diagram, de fasen ervan en een uitgewerkt voorbeeld worden beschreven op de pagina [Regels voor het matchen van inkooporders](purchase-order/purchase-order-matching-rules.md#regelset-als-diagram). Voor het pad dat een enkel document heeft afgelegd, zie [Touchless Intelligence: PO-matchingdiagnose](../../../../touchless-po-matching-diagnosis.md).
+DocBits kan de actieve regelset voor PO-matching als stroomdiagram tekenen, zodat je ziet in welke volgorde de regels worden geprobeerd en waar de matching stopt. Schakel **PO-match serverzijde** in, klik op **PO-matchingregels configureren** en daarna op **Regels weergegeven als diagram**. Het diagram, de fasen ervan en een uitgewerkt voorbeeld worden beschreven op de pagina [Regels voor het matchen van inkooporders](purchase-order/purchase-order-matching-rules.md#regelset-als-diagram). Voor het pad dat een enkel document heeft afgelegd, zie [Touchless Intelligence: PO-matchingdiagnose](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### PO-tolerantie-instelling
 
@@ -97,7 +97,11 @@ Voor de **Lay-outbouwer** zie de [Layout Manager](../layout-manager/README.md).
 
 ## Vertex belastingverificatie
 
-De kaart **Vertex belastingverificatie** bevat **Ontwerp Vertex Belastingverificatie**. Deze opent de Lay-outbouwer voor het formulier dat gebruikers zien wanneer DocBits de belasting van de verkoper vergelijkt met de belasting die Vertex heeft berekend. Zie [Vertex belastingverificatie](vertex-tax-verification.md) voor de integratie, de tolerantie en het resultaat.
+De kaart **Vertex belastingverificatie** bevat **Ontwerp Vertex Belastingverificatie**. Deze opent de Lay-outbouwer voor het formulier dat gebruikers zien wanneer DocBits de belasting van de verkoper vergelijkt met de belasting die Vertex heeft berekend.
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-nl.png" alt="De kaart Vertex belastingverificatie voor het documenttype Factuur met de koppeling Ontwerp Vertex Belastingverificatie"><figcaption><p>De kaart Meer instellingen van de factuur met Ontwerp Vertex Belastingverificatie.</p></figcaption></figure>
+
+De schakelaar **Vertex Tax Integration** staat onder **Settings → Third-party integrations → Vertex Tax** (de kaart **Vertex Tax Integration** onder **Instellingen → Module → Bestellen & Financiering** verwijst er alleen naar). Zie [Vertex belastingverificatie](vertex-tax-verification.md) voor de installatie van de integratie, de trigger **Before Export** of **Before Approval**, de toleranties en het resultaatscherm.
 
 ## Validatie van elektronische facturen
 

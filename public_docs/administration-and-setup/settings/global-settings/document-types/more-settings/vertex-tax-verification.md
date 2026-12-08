@@ -20,23 +20,29 @@ Het resultaatbericht noemt de bedragen, bijvoorbeeld: *Rejected: vendor tax $380
 
 Gebruikers openen het resultaat via het Vertex-pictogram in de dashboardrij van het document. Het scherm **Vertex belastingverificatie** toont een banner (**Verificatie mislukt** met het bericht, of **Verificatie succesvol**), de velden van de lay-out die je hebt ontworpen en de Vertex-tabellen met de belasting per regel.
 
+Het scherm verwerkt ook de twee lay-outknoppen waarmee het document verdergaat of terugkeert:
+
+* Een knop **Approve** start de normale vrijgave: het document gaat naar goedkeuring als goedkeuring voor het documenttype is ingeschakeld, anders wordt het geëxporteerd.
+* Een knop **Restart workflow** stuurt het document terug naar validatie. Openstaande goedkeuringstaken voor het document worden afgewezen en het validatiescherm voor velden opent, zodat een gebruiker de factuur kan corrigeren voordat ze opnieuw wordt gecontroleerd.
+
+Welke van de twee knoppen een gebruiker ziet, hangt af van de lay-out die je voor het documenttype hebt ontworpen.
+
 {% hint style="info" %}
 De verificatie wordt alleen uitgevoerd voor documenttypen die een exportconfiguratie van het type **Vertex** hebben. Zonder deze configuratie gaat het document verder zonder verificatie.
 {% endhint %}
 
 ## De integratie instellen
 
-Open **Instellingen** → **Module** → **Bestellen & Financiering** en ga naar de kaart **Vertex Belastingintegratie**. De pagina bevat ook de instellingen voor PO-matching en automatische boekhouding.
+Open **Settings** → **Third-party integrations** → **Vertex Tax** (zijbalkgroep **System & Administration**). Je kunt ook op **Open Vertex Tax** klikken op de kaart **Vertex Tax Integration** onder **Instellingen** → **Module** → **Bestellen & Financiering**; die kaart toont alleen deze verwijzing en bevat zelf geen instellingen.
 
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-nl.png" alt="De kaart Vertex Belastingintegratie met verbindingsinstellingen en toleratieinstellingen"><figcaption><p>De kaart Vertex Belastingintegratie. Tenant- en clientwaarden zijn in deze schermafbeelding vervangen door tijdelijke aanduidingen.</p></figcaption></figure>
-
-1. Schakel **Vertex Belastingintegratie** in. De functie vereist het Vertex-belastingabonnement.
-2. Voer de **Basis-URL** van je Vertex-tokenendpoint, je **Klant-ID** en je **Klantgeheim** in.
-3. Klik op **Testverbinding** en daarna op **Opslaan**.
+1. Schakel **Vertex Tax Integration** in. De functie vereist het Vertex-belastingabonnement.
+2. Voer de **Base URL** van je Vertex-tokenendpoint, je **Client ID** en je **Client Secret** in.
+3. Klik op **Test connection** en daarna op **Save**.
 4. Stel de tolerantie en de trigger in:
-   * **Variatietype:Groot bedrag** van **Percentage**.
-   * **Variantiedrempel:** De afwijking die nog wordt geaccepteerd. De standaard is een vast bedrag van 25. In de percentagemodus voer je de waarde in als decimaal getal, bijvoorbeeld 0,05 voor 5 %.
-   * **Verificatietrigger:** **Vóór export** of **Voor goedkeuring**. Bij **Voor goedkeuring** wordt de controle uitgevoerd terwijl het document wordt verwerkt, voordat het naar goedkeuring gaat. Als de controle zelf mislukt, krijgt het document de status **Exportfout**.
+   * **Variance Type:** **Fixed Amount** of **Percent**.
+   * **Variance Threshold:** De afwijking die nog wordt geaccepteerd. De standaard is een vast bedrag van 25. In de percentagemodus voer je de waarde in als decimaal getal, bijvoorbeeld 0,05 voor 5 %.
+   * **Variance Mode:** Bepaalt welke afwijkingen kunnen worden afgewezen. De standaard wijst alleen een belasting van de verkoper af die **hoger** is dan de Vertex-belasting (te veel in rekening gebracht); een lagere belasting van de verkoper wordt geaccepteerd en het ontbrekende bedrag wordt toegerekend. Het alternatief, **Reject over- and under-charges**, past de drempel in beide richtingen toe, zodat ook een te lage belasting van de verkoper wordt afgewezen. Kies dit alleen als je belastingteam ook te lage bedragen wil opsporen.
+   * **Verification trigger:** **Before Export** of **Before Approval**. Bij **Before Approval** wordt de controle uitgevoerd terwijl het document wordt verwerkt, voordat het naar goedkeuring gaat. Als de controle zelf mislukt, krijgt het document de status **Exportfout**.
 
 Voeg daarna een exportconfiguratie van het type **Vertex** toe voor het documenttype (**Instellingen** → **Exporteren**). Deze gebruikt een TOML-mappingbestand.
 

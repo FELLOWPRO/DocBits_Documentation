@@ -41,7 +41,7 @@ Acquisizione ordini richiede l'abbonamento **AI Workforce**.
 2. Attiva **Attiva la dashboard di acquisizione ordini**. Nella barra laterale compare ora "Acquisizione ordini".
 3. Concedi al ruolo degli addetti l'accesso ad Acquisizione ordini in **Impostazioni › Gruppi e autorizzazioni** (gli amministratori hanno sempre accesso).
 
-<figure><img src="../../.gitbook/assets/order-intake-settings-module-it.png" alt="Impostazioni di Order Intake in Settings › Module › Order &#x26; Finance; in fondo la sezione ERP-Export, qui ancora senza esportazione ERP."><figcaption><p>Impostazioni di Order Intake in Settings › Module › Order &#x26; Finance; in fondo la sezione ERP-Export, qui ancora senza esportazione ERP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/modules-order-intake-card-20261207-it.png" alt="La scheda Acquisizione ordini aperta in Impostazioni › Modulo › Ordini e finanziamenti con l'interruttore di attivazione, Automazione, Requisiti dell'ordine, Soglie di abbinamento ed Esportazione ERP."><figcaption><p>Impostazioni di Acquisizione ordini in Impostazioni › Modulo › Ordini e finanziamenti; in fondo la sezione Esportazione ERP.</p></figcaption></figure>
 
 Nella stessa scheda un amministratore stabilisce come funziona il modulo. **Ogni interruttore viene salvato subito**, con una breve conferma. Solo i numeri sotto **Soglie di abbinamento** (e la tolleranza di prezzo) si salvano con **Salva**. Finché non attivi **Attiva la dashboard di acquisizione ordini**, la scheda mostra solo un avviso che il modulo è disattivato e nulla sotto l'interruttore.
 

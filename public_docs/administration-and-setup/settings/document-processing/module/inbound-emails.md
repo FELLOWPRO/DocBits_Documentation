@@ -56,9 +56,9 @@ L'**Instradamento documenti** decide dove vanno i documenti importati — **DocB
 
 ### Metodo 2 — Inoltrare e-mail a DocBits (Email in entrata)
 
-Questo metodo richiede prima l'attivazione dell'interruttore **Email in entrata** (**Inbound Emails**). Vai su **Impostazioni → Elaborazione documenti → Modulo → Document Integration**, apri la scheda **Document Type**, trova **Email in entrata** e attiva l'interruttore. L'interruttore viene salvato subito.
+Questo metodo richiede prima l'attivazione dell'interruttore **Email in entrata** (**Inbound Emails**). Vai su **Impostazioni → Elaborazione documenti → Modulo → Integrazione dei documenti**, apri la scheda **Tipo di documento**, trova **Email in entrata** e attiva l'interruttore. L'interruttore viene salvato subito.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Attivazione dell'interruttore Email in entrata"><figcaption><p>Attiva <strong>Email in entrata</strong> in Impostazioni → Elaborazione documenti → Modulo → Document Integration.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-inbound-emails-row-20261207-it.png" alt="L'interruttore Email in entrata nella scheda Tipo di documento di Impostazioni → Modulo → Integrazione dei documenti, attivato."><figcaption><p>Attiva <strong>Email in entrata</strong> in Impostazioni → Elaborazione documenti → Modulo → Integrazione dei documenti.</p></figcaption></figure>
 
 Una volta attivato, nella sezione **Impostazioni → Elaborazione documenti → Importazione** compare una sezione **Email in entrata**. Contiene tutto il necessario per ricevere documenti inoltrati:
 

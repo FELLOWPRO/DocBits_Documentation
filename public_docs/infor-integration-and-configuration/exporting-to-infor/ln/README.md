@@ -33,6 +33,8 @@ Record the invoice number, supplier number, target company and correlation ident
 
 If the invoice is missing, check the organisation, selected export configuration, authentication, company values, mapping and receiving service or ION flow before retrying. See the [LN export-error guide](../../../overview-and-basics/faq/infor-ln-ln-integration/export-error-error-exporting-document-to-ln.-status-code-500/README.md) for a reported HTTP 500, and the [tax-code guide](export-tax-codes-to-ln.md) for tax mapping.
 
+Use the [LN and CSD integration checklist](../integration-checklist.md) for mapping review, acceptance scenarios and troubleshooting.
+
 ## Supplier Portal scope
 
 Exporting an invoice does not create its supplier or business partner. The Supplier Portal's M3 template uses M3 MI programs such as `CRS620MI`; changing a URL does not turn it into an LN supplier interface. See [Supplier Portal and Infor LN](../../../administration-and-setup/settings/supplier-setting/export-configuration-for-supplier-portal-for-ln.md) for the separate requirements.

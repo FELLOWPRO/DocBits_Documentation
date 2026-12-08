@@ -37,14 +37,14 @@ Estos casos didácticos explican funciones del informe. Una recomendación o una
 
 ## Ajustes del informe
 
-El informe lee cuatro ajustes de organización que un administrador mantiene en **Settings → Module → Dashboards & Analytics**. Definen el objetivo y la vista de costes; un campo vacío significa que DocBits usa el valor predeterminado.
+El informe lee cuatro ajustes de organización que un administrador mantiene en **Settings → Document Processing → Module → Dashboards & Analytics** (tarjeta **Dashboards**). Los campos se muestran mientras **Analytics dashboard** está activado. Definen el objetivo y la vista de costes; un campo vacío significa que DocBits usa el valor predeterminado.
 
 | Ajuste | Valor predeterminado | Qué controla |
 | --- | --- | --- |
-| Touchless target | 70 % | La proporción de documentos que debería pasar sin una intervención de procesamiento. El informe lo usa como marca objetivo en el gráfico de la tasa. |
+| Touchless target (pure rate) | 70 % | La proporción de documentos que debería pasar sin una intervención de procesamiento. El informe lo usa como marca objetivo en el gráfico de la tasa. |
 | Minutes per AP intervention | 6 min | El tiempo que un empleado de AP necesita para corregir y liberar un documento. |
-| Hourly cost | 40 | El coste de una hora de trabajo de AP en la moneda indicada abajo. |
-| Currency | EUR | La moneda de la vista de costes, como código ISO 4217 de tres letras, por ejemplo `EUR`, `CHF` o `USD`. DocBits guarda el código en mayúsculas y rechaza un valor que no sea un código de moneda, de modo que una errata no puede llegar al informe. |
+| Cost per AP hour | 40 | El coste de una hora de trabajo de AP en la moneda indicada abajo. |
+| Currency (ISO code) | EUR | La moneda de la vista de costes, como código ISO 4217 de tres letras, por ejemplo `EUR`, `CHF` o `USD`. DocBits guarda el código en mayúsculas y rechaza un valor que no sea un código de moneda, de modo que una errata no puede llegar al informe. |
 
 La API vuelve a comprobar los valores guardados y usa el valor predeterminado para un valor con el que no puede trabajar.
 

@@ -20,7 +20,7 @@ Estas opciones nunca restringen a los administradores de la organización.
 
 ### Recuento de tareas del cuadro de mando
 
-**Recuento de tareas del cuadro de mando** controla si el Panel muestra qué documentos tienen tareas abiertas. No añade un contador, sino un icono de tarea en cada documento afectado.
+**Recuento de tareas del cuadro de mando** controla si el Panel muestra qué documentos tienen tareas abiertas.
 
 * **Activada**: Un documento con tareas en estado **Abierto** o **En proceso** muestra un icono de tarea en la lista del Panel. Al pasar el cursor sobre el icono se ve cuántas tareas abiertas tiene el documento, por ejemplo "2 Tarea(s) abierta(s)". Las tareas hechas, rechazadas o eliminadas no se cuentan.
 * **Desactivada**: El icono se oculta. Las tareas siguen funcionando con normalidad.
@@ -94,7 +94,7 @@ Con **Comportamiento predeterminado**, las tareas abiertas siguen abiertas cuand
 
 1. Vaya a **Ajustes**.
 2. Seleccione **Procesamiento de documentos** (grupo **Procesamiento de documentos** de la barra lateral).
-3. Seleccione **Módulo**.
+3. Seleccione **Módulo** y abra **Document Integration**.
 4. Abra la sección **Tipo de Documento**.
 5. Active **Tareas y notificaciones**.
 6. (Opcional) Active **Recuento de tareas del cuadro de mando** para mostrar el icono de tarea en el Panel.

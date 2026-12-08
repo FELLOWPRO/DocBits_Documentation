@@ -51,7 +51,7 @@ La tarjeta **Orden de compra** (**Coincidencia y validación de órdenes de comp
 
 ### Ver las reglas de coincidencia como diagrama
 
-DocBits puede dibujar el conjunto de reglas de coincidencia de OC activo como un diagrama de flujo, para que veas en qué orden se intentan las reglas y dónde se detiene la coincidencia. Activa **lado del servidor de coincidencia de PO**, haz clic en **Configurar reglas de coincidencia de órdenes de compra** y después en **Conjunto de reglas como un diagrama**. El diagrama, sus etapas y un ejemplo práctico se describen en la página [Reglas de Coincidencia de Órdenes de Compra](purchase-order/purchase-order-matching-rules.md#rule-set-as-a-diagram). Para ver el camino que siguió un solo documento, consulta [Touchless Intelligence: Diagnóstico de la coincidencia con la OC](../../../../touchless-po-matching-diagnosis.md).
+DocBits puede dibujar el conjunto de reglas de coincidencia de OC activo como un diagrama de flujo, para que veas en qué orden se intentan las reglas y dónde se detiene la coincidencia. Activa **lado del servidor de coincidencia de PO**, haz clic en **Configurar reglas de coincidencia de órdenes de compra** y después en **Conjunto de reglas como un diagrama**. El diagrama, sus etapas y un ejemplo práctico se describen en la página [Reglas de Coincidencia de Órdenes de Compra](purchase-order/purchase-order-matching-rules.md#conjunto-de-reglas-como-diagrama). Para ver el camino que siguió un solo documento, consulta [Touchless Intelligence: Diagnóstico de la coincidencia con la OC](../../../../analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md).
 
 ### Configuración de tolerancia de PO
 
@@ -97,11 +97,15 @@ Para el **Creador de diseño**, consulta el [Gestor de Diseño](../layout-manage
 
 ## Verificación de impuestos de Vertex
 
-La tarjeta **Verificación de impuestos de Vertex** contiene **Verificación de impuestos de Design Vertex**. Abre el Creador de diseño para el formulario que ven los usuarios cuando DocBits compara el impuesto del proveedor con el impuesto calculado por Vertex. Consulta [Verificación de impuestos de Vertex](vertex-tax-verification.md) para la integración, la tolerancia y el resultado.
+Para el tipo de documento factura, despliega la tarjeta **Verificación de impuestos de Vertex** y utiliza **Design Vertex Tax Verification** para abrir el Creador de diseño del formulario de verificación. El formulario define los campos que se muestran junto a la comparación entre el impuesto del proveedor y el impuesto de Vertex.
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-vertex-tax-verification-es.png" alt="Tarjeta Verificación de impuestos de Vertex del tipo de documento factura con su enlace Design"><figcaption><p>Tarjeta Más ajustes de la factura con Design Vertex Tax Verification.</p></figcaption></figure>
+
+El interruptor **Vertex Tax Integration** está en **Settings → Third-party integrations → Vertex Tax** (la tarjeta **Vertex Tax Integration** de **Settings → Module → Order & Finance** solo enlaza con él). Consulta [Verificación de impuestos de Vertex](vertex-tax-verification.md) para la configuración de la integración, el desencadenante **Before Export** o **Before Approval**, los ajustes de tolerancia y la pantalla de resultado de la verificación.
 
 ## Validación de facturas electrónicas
 
-La tarjeta **Validación de facturas electrónicas** activa la validación de las facturas electrónicas entrantes y te permite decidir si se notifica al proveedor cuando se rechaza una factura. Úsala cuando recibas facturas electrónicas y quieras detectar las no válidas al llegar; notificar al proveedor es opcional, así que comprueba que tus proveedores deban recibir esos mensajes antes de activarla. Consulta [Validación de facturas electrónicas](../../../document-processing/e-documents/validation-rules.md).
+La tarjeta **Validación de facturas electrónicas** activa la validación de las facturas electrónicas entrantes y te permite decidir si se notifica al proveedor cuando se rechaza una factura. Úsala cuando recibas facturas electrónicas y quieras detectar las no válidas al llegar; notificar al proveedor es opcional, así que comprueba que tus proveedores deban recibir esos mensajes antes de activarla. Consulta [Validación de facturas electrónicas](../../../document-processing/e-documents/validation-rules/).
 
 ## Extracción de tabla
 

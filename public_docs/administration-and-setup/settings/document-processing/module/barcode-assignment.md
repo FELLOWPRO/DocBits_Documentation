@@ -8,13 +8,13 @@ Esta opción está **desactivada de forma predeterminada**.
 
 ### Cómo activarla
 
-1. Vaya a **Configuración**.
-2. Seleccione **Procesamiento de documentos** (grupo **Procesamiento de documentos** de la barra lateral).
-3. Seleccione **Módulo**.
-4. Abra la sección **Tipo de documento**.
-5. Busque **Asignación por código de barras** y active el interruptor.
+1. Vaya a **Settings**.
+2. Seleccione **Document Processing** (grupo **Document Processing** de la barra lateral).
+3. Seleccione **Module** y abra **Document Integration**.
+4. Abra la sección **Document Type**.
+5. Busque **Barcode Assignment** y active el interruptor.
 
-<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruptor de Asignación por código de barras"><figcaption><p>El interruptor de Asignación por código de barras en Configuración → Procesamiento de documentos → Módulo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/barcode_assignment_toggle.png" alt="Interruptor de Asignación por código de barras"><figcaption><p>El interruptor de Asignación por código de barras en Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
 ### Qué obtiene al activarla
 

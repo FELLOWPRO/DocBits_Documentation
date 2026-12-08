@@ -4,7 +4,7 @@ La verificación de impuestos de Vertex compara el impuesto que un proveedor cob
 
 ## Cómo funciona
 
-1. El documento llega al punto de activación. Lo eliges en los ajustes del módulo: **Antes de la exportación** (por defecto) o **Antes de la aprobación**.
+1. El documento llega al punto de activación. Lo eliges en los ajustes de Vertex Tax: **Antes de la exportación** (por defecto) o **Antes de la aprobación**.
 2. DocBits envía las líneas de la factura a Vertex y recibe el impuesto calculado.
 3. DocBits escribe el resultado en el documento: el **Monto del impuesto de vértice** y la **Tasa impositiva de Vertex** por línea, y los totales de cabecera **Impuesto del vendedor** (el impuesto cobrado en la factura), **Impuesto sobre el vértice**, el subtotal y la **Diferencia**.
 4. DocBits compara el impuesto del proveedor con el impuesto de Vertex:
@@ -20,22 +20,28 @@ El mensaje de resultado indica los importes, por ejemplo: *Rejected: vendor tax 
 
 Los usuarios abren el resultado desde el icono de Vertex en la fila del documento en el panel. La pantalla **Verificación de impuestos de Vertex** muestra un banner (**La verificación falló.** con el mensaje, o **Verificación exitosa**), los campos del diseño que creaste y las tablas de Vertex con el impuesto por línea.
 
+La pantalla gestiona además los dos botones de diseño que hacen avanzar o devuelven el documento:
+
+* Un botón **Aprobar** inicia la liberación normal: el documento pasa a aprobación cuando esta está activada para el tipo de documento; en caso contrario, se exporta.
+* Un botón **Reiniciar workflow** devuelve el documento a validación. Las tareas de aprobación abiertas del documento se rechazan y se abre la pantalla de validación de campos, de modo que un usuario puede corregir la factura antes de que se vuelva a comprobar.
+
+Cuál de los dos botones ve un usuario depende del diseño que hayas creado para el tipo de documento.
+
 {% hint style="info" %}
 La verificación solo se ejecuta para los tipos de documento que tienen una configuración de exportación de tipo **Vertex**. Sin ella, el documento continúa sin verificación.
 {% endhint %}
 
 ## Configurar la integración
 
-Abre **Ajustes** → **Módulo** → **Pedido y Finanzas** y ve a la tarjeta **Integración fiscal de Vertex**. La página también contiene los ajustes de coincidencia de OC y de contabilización automática.
-
-<figure><img src="../../../../../.gitbook/assets/vertex-module-settings-es.png" alt="La tarjeta Integración fiscal de Vertex con los ajustes de conexión y de tolerancia"><figcaption><p>La tarjeta Integración fiscal de Vertex. Los valores de tenant y de cliente se sustituyen por marcadores de posición en esta captura de pantalla.</p></figcaption></figure>
+Abre **Settings** → **Third-party integrations** → **Vertex Tax** (grupo **System & Administration** de la barra lateral). También puedes hacer clic en **Open Vertex Tax** en la tarjeta **Vertex Tax Integration** de **Settings** → **Module** → **Order & Finance**; esa tarjeta solo muestra este enlace y no contiene ningún ajuste propio.
 
 1. Activa **Integración fiscal de Vertex**. La función requiere la suscripción de impuestos de Vertex.
 2. Introduce la **URL base** de tu punto final de token de Vertex, tu **ID de cliente** y tu **Secreto del cliente**.
 3. Haz clic en **Conexión de prueba** y luego en **Guardar**.
 4. Define la tolerancia y el disparador:
-   * **Tipo de variación:** **Cantidad fija** o **Porcentaje**.
+   * **Tipo de variación:** **Cantidad fija** o **Porcentaje** (en la interfaz: **Fixed Amount** o **Percent**).
    * **Umbral de varianza:** La desviación que todavía se acepta. El valor por defecto es un importe fijo de 25. En modo porcentaje, introduce el valor como decimal, por ejemplo 0.05 para el 5 %.
+   * **Variance Mode:** Decide qué desviaciones pueden rechazarse. El valor predeterminado solo rechaza un impuesto del proveedor **superior** al impuesto de Vertex (cobros excesivos); un impuesto del proveedor inferior se acepta y el importe que falta se devenga. La alternativa, **Reject over- and under-charges**, aplica el umbral en ambos sentidos, de modo que también se rechaza un impuesto del proveedor demasiado bajo. Elígela solo si tu equipo fiscal también quiere detectar cobros insuficientes.
    * **Disparador de verificación:** **Antes de la exportación** o **Antes de la aprobación**. Con **Antes de la aprobación**, la comprobación se ejecuta mientras se procesa el documento, antes de que pase a la aprobación. Si la propia comprobación falla, el documento obtiene el estado **Error de exportación**.
 
 Después, agrega una configuración de exportación de tipo **Vertex** para el tipo de documento (**Ajustes** → **Exportar**). Utiliza un archivo de mapeo TOML.

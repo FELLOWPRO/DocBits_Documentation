@@ -33,9 +33,9 @@ Vertex 税务验证会将供应商在发票上收取的税额与 Vertex 对相�
 
 ## 设置集成
 
-打开**设置** → **Third-party integrations** → **Vertex Tax**（侧边栏分组**系统与管理**）。您也可以点击**设置** → **模块** → **Order & Finance** 下 **Vertex Tax Integration** 卡片上的 **Open Vertex Tax**；该卡片只显示此链接提示，本身不包含任何设置。
+打开**设置** → **第三方集成** → **Vertex 税**（侧边栏分组**系统与管理**）。您也可以点击**设置** → **模块** → **订单与财务** 下 **Vertex税务整合** 卡片上的 **开放顶点税**；该卡片只显示此链接提示，本身不包含任何设置。
 
-1. 打开 **Vertex Tax Integration** 开关。此功能需要 Vertex 税务订阅。
+1. 打开 **Vertex税务整合** 开关。此功能需要 Vertex 税务订阅。
 2. 输入 Vertex 令牌端点的 **Base URL**、**Client ID** 和 **Client Secret**。
 3. 点击 **Test connection**，然后点击 **Save**。
 4. 设置容差和触发点：
@@ -45,6 +45,8 @@ Vertex 税务验证会将供应商在发票上收取的税额与 Vertex 对相�
    * **Verification trigger：****Before Export** 或 **Before Approval**。选择 **Before Approval** 时，系统会在文档处理期间、进入审批流程前运行检查。如果检查本身失败，文档状态将变为 **Export Error**。
 
 然后，为该文档类型添加类型为 **Vertex** 的导出配置（**设置** → **导出**）。该配置使用 TOML 映射文件。
+
+<figure><img src="../../../../../.gitbook/assets/vertex-third-party-integration-20261207-zh.png" alt="第三方集成页面：Vertex 税卡片显示状态和主机名，旁边是“添加集成”卡片。主机名为占位符。"><figcaption><p>与 Vertex 的连接保存在<strong>设置 → 第三方集成</strong>下（主机名为占位符）。</p></figcaption></figure>
 
 ## 设计验证表单
 

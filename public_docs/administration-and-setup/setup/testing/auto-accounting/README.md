@@ -4,11 +4,11 @@
 
 ## 检查模块设置
 
-1. 打开**设置 → 模块 → 订单与财务**（侧边栏分组**文档处理**），展开 **Auto accounting** 卡片。此页面上的每项更改都会立即保存。
-2. 为已连接的系统选择 **Type**（**LN** 或 **M3**）。只有在所需主数据和连接都已就绪时，才开启 **Auto accounting**。
-3. 开启后，选择 **Accounts** 列表以及适用于您所用系统的维度列表。对于 LN，可见字段为 **Dimension Range Dropdown** 和 **Dimension List Name**。对于 M3，可见字段为 **Dimension Range Dropdown**、**General Dropdown** 和 **PO Account List Name**。仅当希望在税行的净额、税码或税国发生变化时，提示用户删除已有的记账行，才使用 **Clear accounting lines when tax data is edited**。
+1. 打开**设置 → 模块 → 订单与财务**（侧边栏分组**文档处理**），展开 **自动会计** 卡片。此页面上的每项更改都会立即保存。
+2. 为已连接的系统选择 **类型**（**LN** 或 **M3**）。只有在所需主数据和连接都已就绪时，才开启 **自动会计**。
+3. 开启后，选择 **账户** 列表以及适用于您所用系统的维度列表。对于 LN，可见字段为 **尺寸范围下拉菜单** 和 **Dimension List Name**。对于 M3，可见字段为 **尺寸范围下拉菜单**、**常规下拉菜单** 和 **采购订单帐户列表名称**。仅当希望在税行的净额、税码或税国发生变化时，提示用户删除已有的记账行，才使用 **编辑税务数据时清除会计科目记录**。
 
-<figure><img src="../../../../.gitbook/assets/site-complete-auto-accounting-settings-zh.png" alt="订单与财务模块设置，Auto accounting 已关闭。"><figcaption><p>此测试组织中的 Auto accounting 入口。截图只展示类型与开关，不代表账户、维度或实际记账结果已经验证。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/modules-auto-accounting-m3-20261207-zh.png" alt="自动会计卡片：开关已开启，类型为 M3，显示账户、尺寸范围下拉菜单、常规下拉菜单和采购订单帐户列表名称列表。"><figcaption><p>此测试组织中的 Auto accounting 入口。截图只展示类型与开关，不代表账户、维度或实际记账结果已经验证。</p></figcaption></figure>
 
 ## 使用已配置的发票进行测试
 

@@ -10,10 +10,10 @@ Aggiungi una colonna quando per ogni voce di riga deve essere acquisito un valor
 
 ## Passaggi
 
-1. Apri **Impostazioni → Elaborazione documenti → Tipi di documento**, poi fai clic sul link **Tables** nel piè di pagina della scheda del tipo di documento. La pagina si intitola *Table columns* ed è disponibile solo agli amministratori.
-2. Fai clic su **Aggiungi nuova colonna della tabella**.
+1. Apri **Impostazioni → Elaborazione documenti → Tipi di documento**, poi fai clic sul link **Tabelle** nel piè di pagina della scheda del tipo di documento. La pagina si intitola *Table columns* ed è disponibile solo agli amministratori.
+2. Fai clic su **Aggiungere una nuova colonna alla tabella**.
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Finestra di dialogo Aggiungi nuova colonna della tabella con Titolo, La colonna è obbligatoria, Seleziona tipo di colonna e Seleziona tabella"><figcaption><p>Aggiungi nuova colonna della tabella</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207-it.png" alt="Finestra Aggiungere una nuova colonna alla tabella con Titolo, La colonna è necessaria?, Selezionare il tipo di colonna, Selezionare la tabella e i pulsanti Annulla e Procedere"><figcaption><p>Aggiungere una nuova colonna alla tabella</p></figcaption></figure>
 
 3. Compila la finestra di dialogo:
 

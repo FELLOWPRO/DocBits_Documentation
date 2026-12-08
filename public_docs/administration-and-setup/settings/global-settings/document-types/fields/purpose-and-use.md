@@ -4,7 +4,7 @@ Le **Impostazioni del campo** controllano, per ogni tipo di documento, come vien
 
 Apri la pagina in **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e seleziona **Campi** sulla scheda del tipo di documento.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura con i cursori di riconoscimento in alto e il gruppo di campi dei dettagli della fattura sotto. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata."><figcaption><p>Impostazioni del campo del tipo di documento Fattura: cursori di riconoscimento in alto, una riga per ogni campo sotto.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura: cursori OCR e Punteggio di corrispondenza e pulsante Ripristinare le impostazioni predefinite in alto, poi il gruppo Dettagli della fattura con una riga per campo e le colonne Obbligatorio, Solo lettura, Nascosto, Convalida forzata, Conta come correzione, Utilizzare l’IA, OCR, Punteggio di corrispondenza e Formula"><figcaption><p>La pagina <strong>Impostazioni del campo</strong> del tipo di documento Fattura. Gli interruttori e le soglie di una riga valgono solo per quel campo.</p></figcaption></figure>
 
 ## Quando modificare le impostazioni dei campi
 

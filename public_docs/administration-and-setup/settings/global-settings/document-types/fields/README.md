@@ -2,7 +2,7 @@
 
 La pagina **Impostazioni del campo** di un tipo di documento elenca tutti i campi che DocBits estrae o memorizza per quel tipo. Qui decidi quali campi sono necessari per la validazione e quanta affidabilità di riconoscimento serve per ciascuno. Apri la pagina dalla scheda del tipo di documento: **Impostazioni → Elaborazione dei documenti → Tipi di Documento**, quindi **Campi** sulla scheda.
 
-<figure><img src="../../../../../.gitbook/assets/s150-docbits_fields_overview-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura con i cursori di riconoscimento in alto e il gruppo di campi dei dettagli della fattura sotto. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata."><figcaption><p>La pagina <strong>Impostazioni del campo</strong> del tipo di documento Fattura. Gli interruttori e le soglie di una riga valgono solo per quel campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura: cursori OCR e Punteggio di corrispondenza e pulsante Ripristinare le impostazioni predefinite in alto, poi il gruppo Dettagli della fattura con una riga per campo e le colonne Obbligatorio, Solo lettura, Nascosto, Convalida forzata, Conta come correzione, Utilizzare l’IA, OCR, Punteggio di corrispondenza e Formula"><figcaption><p>La pagina <strong>Impostazioni del campo</strong> del tipo di documento Fattura. Gli interruttori e le soglie di una riga valgono solo per quel campo.</p></figcaption></figure>
 
 ## Panoramica
 
@@ -24,7 +24,7 @@ Ogni campo può essere regolato per ottimizzare l’accuratezza e l’efficienza
 * **Solo lettura**: il valore viene mostrato ma non può essere modificato durante la validazione.
 * **Nascosto**: il campo non viene visualizzato nell’interfaccia. Attivandolo si disattivano anche **Obbligatorio** e **CONVALIDA FORZATA** per la riga e le due caselle vengono bloccate.
 * **CONVALIDA FORZATA**: il valore deve superare le regole di validazione del campo prima che il documento possa essere validato.
-* **COUNTS AS CORRECTION**: se disattivato, la modifica del valore di questo campo non viene conteggiata come correzione manuale nel tasso touchless. Lascialo attivo per i campi normali.
+* **Conta come correzione**: se disattivato, la modifica del valore di questo campo non viene conteggiata come correzione manuale nel tasso touchless. Lascialo attivo per i campi normali.
 * **Utilizzare l’IA**: indica se l’estrazione con IA compila il campo. **Predefinito** mantiene il comportamento integrato del campo, **Sì** e **No** impongono il comportamento per questo campo. La parte finale di ogni opzione (**richiesto** / **non richiesto**) indica che cosa fa attualmente l’estrazione con il campo.
 * **OCR** e **PUNTEGGIO DI CORRISPONDENZA**: soglie per questo singolo campo. Le righe hanno sempre un valore (50, se non modificato); non esiste il comportamento «vuoto significa usare il cursore».
 * Le icone alla fine della riga: l’icona del cestino elimina un campo creato da te (i campi predefiniti sono bloccati; confermi la richiesta di conferma), un’altra icona apre **Aggiorna la chiave di traduzione** per l’etichetta del campo e l’icona info mostra un suggerimento.
@@ -36,6 +36,12 @@ La casella nell’intestazione delle colonne **OBBLIGATORIO**, **Solo lettura**,
 Per un campo esistente non esiste una finestra di modifica. Modifica il nome visualizzato nella cella **Campi** della riga, cambia gli interruttori e le soglie nella stessa riga e fai clic su **Salva le impostazioni**. Il nome e il tipo di dati di un campo esistente non possono essere modificati; per ottenere un altro nome o un altro tipo, crea un nuovo campo.
 
 Per spostare campi in un altro gruppo, selezionali nella prima colonna, scegli **Riassegnare il gruppo di campo** dal menu nell’intestazione della tabella e poi il gruppo di destinazione.
+
+<figure><img src="../../../../../.gitbook/assets/fields-use-ai-dropdown-20261207-it.png" alt="Impostazioni del campo con il menu Utilizzare l’IA della riga Numero di fattura aperto: Predefinito · richiesto, Sì · richiesto e No · non richiesto"><figcaption><p>Il menu <strong>Utilizzare l’IA</strong> di una riga offre <strong>Predefinito</strong>, <strong>Sì</strong> e <strong>No</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-translation-key-20261207-it.png" alt="Finestra Aggiorna la chiave di traduzione per il campo invoice_id con Nome del campo, Titolo e Chiave di traduzione e i pulsanti Indietro e Aggiornamento"><figcaption><p>L’icona di traduzione alla fine di una riga apre <strong>Aggiorna la chiave di traduzione</strong>.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-group-20261207-it.png" alt="Finestra Dettagli sul tipo di documento per un nuovo gruppo di campi con Nome, Titolo, Annulla e Salva"><figcaption><p><strong>Creare un nuovo gruppo</strong> richiede un nome senza spazi e un titolo.</p></figcaption></figure>
 
 ## Tipi di documento con sottotipi
 

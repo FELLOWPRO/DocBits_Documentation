@@ -2,9 +2,9 @@
 
 Le colonne della tabella definiscono quali colonne ha la tabella delle voci di riga di un tipo di documento: cosa DocBits estrae in ogni colonna, cosa vede l'utente nella schermata di validazione e cosa viene inviato all'ERP in fase di esportazione.
 
-**Dove:** Impostazioni → Elaborazione documenti → Tipi di documento → scheda del tipo di documento → link **Tables** (la pagina si intitola *Table columns*). Solo gli amministratori possono aprirla. Questa pagina configura le colonne della tabella delle voci di riga, non le colonne del cruscotto.
+**Dove:** Impostazioni → Elaborazione documenti → Tipi di documento → scheda del tipo di documento → link **Tabelle** (la pagina si intitola *Table columns*). Solo gli amministratori possono aprirla. Questa pagina configura le colonne della tabella delle voci di riga, non le colonne del cruscotto.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-it-20261104.png" alt="L'elenco Table columns di un tipo di documento con il menu Use AI di una colonna"><figcaption><p>L'elenco Table columns. Il menu Use AI di una colonna offre Predefinito, Sì e No.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-it.png" alt="L’elenco Colonne della tabella del tipo di documento Fattura con il menu Utilizzare l’IA di una colonna aperto: Predefinito, Sì e No"><figcaption><p>L’elenco Table columns. Il menu Utilizzare l’IA di una colonna offre Predefinito, Sì e No.</p></figcaption></figure>
 
 ## Cosa vedi
 

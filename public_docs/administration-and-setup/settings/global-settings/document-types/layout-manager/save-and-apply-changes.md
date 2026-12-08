@@ -6,14 +6,14 @@ Le modifiche apportate nel Layout Builder non hanno effetto finché non vengono 
 
 Dopo aver modificato il layout, seleziona **Salva** nell’intestazione in alto a destra, oppure premi **Ctrl+S** (**Cmd+S** su Mac).
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-header-it.png" alt="Intestazione del Layout Builder con il nome del layout e i selettori a sinistra e le icone delle azioni sul layout e il pulsante Salva a destra"><figcaption>Il pulsante <strong>Salva</strong> si trova in alto a destra nel Layout Builder.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-saved-20261207-it.png" alt="Intestazione del Layout Builder con il nome del layout, Tipo di documento e Tipo di layout a sinistra e le icone delle azioni sul layout con il pulsante Salva disattivato a destra"><figcaption><p>Il pulsante <strong>Salva</strong> si trova in alto a destra nel Layout Builder. Finché il layout non è stato modificato è disattivato.</p></figcaption></figure>
 
 Mentre lavori, l’intestazione mostra lo stato delle modifiche:
 
 - **Salva** è disattivato (grigio) finché il layout non è stato modificato: non c’è nulla da memorizzare.
 - **Modifiche non salvate** compare non appena modifichi il layout, anche solo rinominandolo. **Salva** è allora disponibile.
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-unsaved-changes-it.png" alt="Intestazione del Layout Builder con l’indicazione Modifiche non salvate accanto al pulsante Salva"><figcaption>L’indicazione <strong>Modifiche non salvate</strong> compare finché il layout non è stato salvato.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-header-unsaved-20261207-it.png" alt="Intestazione del Layout Builder con l’indicazione Modifiche non salvate accanto alle icone delle azioni e il pulsante Salva attivo"><figcaption><p>L’indicazione <strong>Modifiche non salvate</strong> compare finché il layout non è stato salvato.</p></figcaption></figure>
 
 Dopo un salvataggio riuscito, l’indicazione viene sostituita dall’orario dell’ultimo salvataggio.
 
@@ -51,7 +51,6 @@ Le altre azioni sul layout sono pulsanti a icona separati accanto a **Salva**; p
 **Generazione automatica del modello** e **Use default template** sostituiscono la disposizione nel builder. Controlla il risultato prima di selezionare **Salva**.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-save-more-menu-it.png" alt="Intestazione del Layout Builder con le icone delle azioni sul layout accanto al pulsante Salva"><figcaption>Le azioni sul layout nell’intestazione.</figcaption></figure>
 
 ### Impostazioni di layout
 
@@ -61,6 +60,8 @@ Le altre azioni sul layout sono pulsanti a icona separati accanto a **Salva**; p
 - **Genera automaticamente l’indice delle schede**: gli indici di tabulazione vengono assegnati automaticamente ai campi di input, in ordine sequenziale.
 - **Disattivare l’estrazione**: nasconde il riquadro grigio di conferma dell’estrazione nella schermata di convalida dei campi.
 - **Tempo di convalida del contatore**: mostra un contatore del tempo impiegato nella vista di convalida.
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-settings-dialog-20261207-it.png" alt="Finestra Impostazioni di layout con le quattro caselle Mostra indice schede, Genera automaticamente l’indice delle schede, Disattivare l’estrazione e Tempo di convalida del contatore"><figcaption><p>La finestra <strong>Impostazioni di layout</strong>.</p></figcaption></figure>
 
 Ricorda di selezionare **Salva** dopo aver cambiato un’impostazione.
 

@@ -2,7 +2,7 @@
 
 Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e seleziona **Campi** sulla scheda del tipo di documento. Le immagini mostrano i campi della Fattura nell’interfaccia italiana; gli identificatori tecnici come `invoice_id` restano invariati. Una modifica vale solo per questo tipo di documento.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-it.png" alt="Proprietà dei campi: obbligatorio, sola lettura, nascosto e convalida forzata. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata."><figcaption><p>Proprietà dei campi: obbligatorio, sola lettura, nascosto e convalida forzata. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-it.png" alt="Pagina Impostazioni del campo del tipo di documento Fattura: cursori OCR e Punteggio di corrispondenza e pulsante Ripristinare le impostazioni predefinite in alto, poi il gruppo Dettagli della fattura con una riga per campo e le colonne Obbligatorio, Solo lettura, Nascosto, Convalida forzata, Conta come correzione, Utilizzare l’IA, OCR, Punteggio di corrispondenza e Formula"><figcaption><p>La pagina <strong>Impostazioni del campo</strong> del tipo di documento Fattura. Gli interruttori e le soglie di una riga valgono solo per quel campo.</p></figcaption></figure>
 
 ## Trovare un campo e modificarne le proprietà
 
@@ -10,7 +10,7 @@ Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento** e sel
 2. Trova la riga del campo. Ad esempio, **Numero di fattura** ha il nome tecnico `invoice_id`.
 3. Regola i controlli di quella riga, quindi seleziona **Salva le impostazioni**. Lo stesso pulsante di salvataggio è disponibile sopra e sotto la tabella.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-it.png" alt="Campi filtrati per invoice_id con soglie OCR e Match Score. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata."><figcaption><p>Campi filtrati per invoice_id con soglie OCR e Match Score. L’etichetta Punteggio della partita indica Match Score. L’etichetta CONVALIDA DELLA FORZA indica la convalida forzata.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-it.png" alt="Impostazioni del campo filtrate per invoice_id: una sola riga, Numero di fattura, con le soglie OCR e Punteggio di corrispondenza"><figcaption><p>Campi filtrati per invoice_id con le soglie OCR e Punteggio di corrispondenza.</p></figcaption></figure>
 
 | Controllo | A cosa serve |
 | --- | --- |

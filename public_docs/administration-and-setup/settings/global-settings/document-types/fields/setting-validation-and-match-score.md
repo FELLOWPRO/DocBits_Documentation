@@ -4,7 +4,7 @@
 
 Apri **Impostazioni → Elaborazione dei documenti → Tipi di Documento**, seleziona **Campi** sulla scheda del tipo di documento e usa **Ricerca per nome** per trovare un campo, ad esempio `invoice_id` (mostrato come **Numero di fattura**). Fai clic su **Salva le impostazioni** dopo ogni modifica.
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-677-invoice-id-settings-it.png" alt="Riga di un campo con le colonne separate Convalida forzata, OCR e Punteggio di corrispondenza."><figcaption><p>Convalida forzata, OCR e Punteggio di corrispondenza sono colonne separate nella riga del campo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-it.png" alt="Impostazioni del campo filtrate per invoice_id: una sola riga, Numero di fattura, con le soglie OCR e Punteggio di corrispondenza"><figcaption><p>Convalida forzata, OCR e Punteggio di corrispondenza sono colonne separate nella riga del campo.</p></figcaption></figure>
 
 ## Convalida forzata
 

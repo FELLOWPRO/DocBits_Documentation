@@ -6,15 +6,17 @@ Usa il **Layout Builder** per disporre i gruppi e i campi che gli utenti vedono 
 
 1. Vai su **Impostazioni → Tipi di documento**.
 2. Trova **Invoice** e seleziona **Layout** nella riga di collegamenti sotto il suo nome.
-3. Nell’elenco dei layout seleziona **Edit** sul layout su cui vuoi lavorare. Il Layout Builder si apre per quel tipo di documento. Un layout **System default** mostra **View** al posto di **Edit** e si apre in sola lettura.
+3. Nell’elenco dei layout seleziona **Modifica** sul layout su cui vuoi lavorare. Il Layout Builder si apre per quel tipo di documento. Un layout **System default** mostra **View** al posto di **Modifica** e si apre in sola lettura.
 
-Il collegamento **Layouts** apre sempre **Layouts & Selection Rules**. Se **Manage Layouts** è disattivato per il tipo di documento, i layout si aprono invece nel builder basato sull’origine; vedi [Layout per origine](../../../../setup/document-types/origin-layouts.md). Se apri l’indirizzo di un builder senza un layout, DocBits ti riporta all’elenco: un layout viene creato solo quando selezioni **New layout**.
+Il collegamento **Layout** apre sempre **Layout e regole di selezione**. Se **Manage Layouts** è disattivato per il tipo di documento, i layout si aprono invece nel builder basato sull’origine; vedi [Layout per origine](../../../../setup/document-types/origin-layouts.md). Se apri l’indirizzo di un builder senza un layout, DocBits ti riporta all’elenco: un layout viene creato solo quando selezioni **New layout**.
 
 <figure><img src="../../../../../.gitbook/assets/layout-builder-document-types-it.png" alt="Pagina Tipi di documento predefiniti con la scheda Invoice, il badge Standard, gli interruttori Attiva ed Estrazione e i collegamenti Layout, Campi, Tabelle, Regole di convalida, Regole di trasformazione, Script, Addestramento del modello, E-Doc, Sottotipi di documento e Log"><figcaption><p>Seleziona <strong>Layout</strong> sulla scheda Invoice.</p></figcaption></figure>
 
 L’intestazione del builder mostra il nome del layout con l’icona di una matita per rinominarlo (un layout ha bisogno di un nome per essere salvato), il **Tipo di documento** e il **Tipo di layout** del layout.
 
-Scegli un altro **Tipo di documento** o **Tipo di layout** per passare a un layout di quel tipo. Se la tua organizzazione ha esattamente un layout del tipo di destinazione, questo si apre. Se ne ha diversi, DocBits ti chiede di sceglierne uno (**Choose a layout**). Se non ne ha ancora nessuno, ti viene chiesto se crearlo: **Copy default** copia il layout predefinito del sistema, **Create empty** parte da un layout vuoto. Il nuovo layout prende il nome dal tipo di documento e dal tipo di layout. Le modifiche non salvate vengono controllate prima, vedi [Salvare e applicare le modifiche](save-and-apply-changes.md).
+Scegli un altro **Tipo di documento** o **Tipo di layout** per passare a un layout di quel tipo. Se la tua organizzazione ha esattamente un layout del tipo di destinazione, questo si apre. Se ne ha diversi, DocBits ti chiede di sceglierne uno (**Scegli un layout**). Se non ne ha ancora nessuno, ti viene chiesto se crearlo: **Copy default** copia il layout predefinito del sistema, **Create empty** parte da un layout vuoto. Il nuovo layout prende il nome dal tipo di documento e dal tipo di layout. Le modifiche non salvate vengono controllate prima, vedi [Salvare e applicare le modifiche](save-and-apply-changes.md).
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-it.png" alt="Finestra Scegli un layout per Fattura – Approvazione con l’elenco dei layout esistenti e la data dell’ultima modifica"><figcaption><p>La finestra <strong>Scegli un layout</strong> compare quando esistono più layout del tipo di destinazione.</p></figcaption></figure>
 
 ## Lavorare con le tre schede del pannello
 

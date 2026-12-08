@@ -28,7 +28,7 @@ Ta strona konfiguracji służy do definiowania i zarządzania zasadami, które o
 2. Na karcie **Purchase Order** włącz **Serwer dopasowania PO**.
 3. Kliknij **Konfiguruj reguły dopasowywania zamówień** obok przełącznika.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-pl.png" alt="Karta Zamówienie zakupu z opcjami Serwer dopasowania PO i Konfiguruj reguły dopasowywania zamówień"><figcaption><p>Karta Zamówienie zakupu. <strong>Konfiguruj reguły dopasowywania zamówień</strong> znajduje się obok <strong>Serwer dopasowania PO</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pl.png" alt="Karta Zamówienie zakupu z opcjami Serwer dopasowania PO i Konfiguruj reguły dopasowywania zamówień"><figcaption><p>Karta Zamówienie zakupu. <strong>Konfiguruj reguły dopasowywania zamówień</strong> znajduje się obok <strong>Serwer dopasowania PO</strong>.</p></figcaption></figure>
 
 ## Strona w skrócie
 

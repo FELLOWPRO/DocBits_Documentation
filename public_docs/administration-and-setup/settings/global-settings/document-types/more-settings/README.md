@@ -4,7 +4,7 @@
 
 Sekcja **Więcej ustawień** zawiera opcje, które należą do jednego typu dokumentu, na przykład do typu Faktura. Ustawienie, które tu włączysz, obowiązuje tylko dla tego typu dokumentu. Strona składa się ze zwijanych kart, po jednej na temat. Otwórz kartę, aby zobaczyć jej ustawienia.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-pl.png" alt="Strona Więcej ustawień typu dokumentu Faktura z dziesięcioma zwiniętymi kartami, od Zamówienia zakupu do Wykrywania duplikatów"><figcaption><p>Karty strony Więcej ustawień, wszystkie zwinięte.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-overview-20261207-pl.png" alt="Strona Więcej ustawień typu dokumentu Faktura z jedenastoma zwiniętymi kartami: Zamówienie zakupu, Zarządzaj układami, Niestandardowe reguły walidacji, Zasady transformacji, Zatwierdzenie i odrzucenie, Weryfikacja podatkowa Vertex, Walidacja e-faktury, Ekstrakcja tabeli, Walidacja kwoty całkowitej, Ustawienia eksportu i Wykrywanie duplikatów"><figcaption><p>Karty strony Więcej ustawień, wszystkie zwinięte.</p></figcaption></figure>
 
 ## Jak uzyskać dostęp
 
@@ -31,7 +31,7 @@ Sekcja **Więcej ustawień** zawiera opcje, które należą do jednego typu doku
 
 Karta **Zamówienie zakupu** (**Dopasowanie i walidacja zamówień**) określa, jak dokumenty tego typu są dopasowywane do zamówień zakupu.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-options-pl.png" alt="Karta Zamówienie zakupu z przełącznikami"><figcaption><p>Karta Zamówienie zakupu z jej opcjami.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pl.png" alt="Otwarta karta Zamówienie zakupu z przełącznikami Zamówienie zakupu, Serwer dopasowania PO z linkiem Konfiguruj reguły dopasowywania zamówień, Tabela PO w kreatorze układów, Automatyczne sprawdzanie aktualizacji zamówień, Tylko pasujące linie PO, Zezwalaj na przedpłatę przed odbiorem towaru oraz ustawieniami tolerancji poniżej"><figcaption><p>Karta Zamówienie zakupu z jej opcjami.</p></figcaption></figure>
 
 * [**Zamówienie zakupu**](purchase-order/purchase-order.md): Przełącza, czy dokument jest przetwarzany na ekranie dopasowania zamówienia zakupu. Możesz również określić, na podstawie jakiej ilości odbywa się dopasowanie.
 * [**Serwer dopasowania PO**](purchase-order/purchase-order-matching-rules.md): Dopasowuje za pomocą konfigurowalnego zestawu reguł. **Konfiguruj reguły dopasowywania zamówień** otwiera [stronę reguł](purchase-order/purchase-order-matching-rules.md).
@@ -82,7 +82,7 @@ Bezpośrednio pod kartą Zamówienie zakupu znajdują się trzy karty:
 
 Karta **Zatwierdzenie i odrzucenie** zawiera proces zatwierdzania oraz formularze, które użytkownicy widzą podczas przeglądu lub odrzucania dokumentu.
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-pl.png" alt="Karta Zatwierdzenie i odrzucenie"><figcaption><p>Karta Zatwierdzenie &#x26; odrzucenie.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-approval-20261207-pl.png" alt="Otwarta karta Zatwierdzenie i odrzucenie z włączonym przełącznikiem Zatwierdź przed eksportem oraz opcjami Zatwierdź przed eksportem V2, Drugie zatwierdzenie, Pieczęć zatwierdzenia, Historia zatwierdzeń, Formularz przeglądu projektu i Zaprojektuj formularz odrzucenia"><figcaption><p>Karta Zatwierdzenie &#x26; odrzucenie z włączonym przełącznikiem Zatwierdź przed eksportem.</p></figcaption></figure>
 
 * **Zatwierdź przed eksportem**: Dokumenty muszą być zatwierdzone, zanim będzie można je wyeksportować. dopóki tak się nie stanie, czekają na recenzenta. **Formularz zatwierdzenia projektu** otwiera **Kreator układów** dla ekranu zatwierdzenia. Zanim to włączysz, upewnij się, że istnieją recenzenci i uprawnienia.
 * **Zatwierdź przed eksportem V2**: Aktywuje Aprobata V2, która obsługuje pola dynamiczne zamiast statycznych. Pojawia się tylko wtedy, gdy włączone jest **Zatwierdź przed eksportem**.
@@ -110,11 +110,13 @@ Karta **Walidacja e-faktury** włącza walidację przychodzących e-faktur i poz
 
 ## Total Amount Validation
 
-Karta **Total Amount Validation** określa, jak ściśle obliczona kwota całkowita dokumentu jest porównywana z wyodrębnioną: dokładna zgodność albo tolerancja jako kwota lub procent. Karta jest wyświetlana dla Faktury, Potwierdzenia zamówienia, Noty kredytowej i Zamówień klienta. Zobacz [Total Amount Validation](total-amount-validation.md).
+Karta **Walidacja kwoty całkowitej** określa, jak ściśle obliczona kwota całkowita dokumentu jest porównywana z wyodrębnioną: dokładna zgodność albo tolerancja jako kwota lub procent. Karta jest wyświetlana dla Faktury, Potwierdzenia zamówienia, Noty kredytowej i Zamówień klienta. Zobacz [Total Amount Validation](total-amount-validation.md).
+
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-total-amount-20261207-pl.png" alt="Otwarta karta Walidacja kwoty całkowitej z włączonym przełącznikiem Dopuść tolerancję dla całkowitej kwoty oraz polami Maksymalna różnica i Jednostka"><figcaption><p>Karta Walidacja kwoty całkowitej z włączoną tolerancją.</p></figcaption></figure>
 
 ## Ustawienia eksportu
 
-<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-settings-pl.png" alt="Karta Ustawienia eksportu"><figcaption><p>Karta Ustawienia eksportu.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/doc-type-settings-export-20261207-pl.png" alt="Otwarta karta Ustawienia eksportu z opcjami Wielokrotny eksport, Eksportuj format PDF z listą Format pliku eksportowego oraz Alternatywny eksport"><figcaption><p>Karta Ustawienia eksportu.</p></figcaption></figure>
 
 * **Wielokrotny eksport**: Umożliwia więcej niż jedną konfigurację eksportu dla typu dokumentu. Domyślnie jest wyłączone; bez niego druga konfiguracja eksportu dla tego samego typu dokumentu jest odrzucana. Używaj go świadomie: kilka konfiguracji eksportujących do tego samego ERP może powodować podwójne księgowania.
 * **Eksportuj format PDF**: **Format pliku eksportowego** określa format PDF używany podczas eksportu dokumentów, na przykład **Oryginalny dokument**.

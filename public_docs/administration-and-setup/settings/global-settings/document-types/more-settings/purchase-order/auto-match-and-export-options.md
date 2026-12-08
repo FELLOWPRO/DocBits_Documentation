@@ -2,7 +2,7 @@
 
 Trzy ustawienia na końcu karty **Zamówienie zakupu** określają, kto widzi skróty dopasowania PO i które dokumenty mogą być eksportowane samodzielnie po dopasowaniu. Obowiązują dla jednego typu dokumentu naraz.
 
-<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-options-pl.png" alt="Karta Zamówienie zakupu w ustawieniach typu dokumentu ze wszystkimi opcjami PO"><figcaption><p>Karta Zamówienie zakupu. Trzy poniższe opcje to ostatnie trzy wiersze.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/doc-type-settings-po-card-20261207-pl.png" alt="Otwarta karta Zamówienie zakupu w ustawieniach typu dokumentu ze wszystkimi opcjami PO; ostatnie trzy wiersze to Zezwalaj na automatyczny eksport dla niepasujących wierszy zamówienia zakupu, Automatyczne dopasowanie i eksport widoczne dla oraz Użyj wierszy kwoty netto dla dopasowanej kwoty całkowitej widoczne dla"><figcaption><p>Karta Zamówienie zakupu. Trzy poniższe opcje to ostatnie trzy wiersze.</p></figcaption></figure>
 
 ## Zezwalaj na automatyczny eksport dla niepasujących wierszy zamówienia zakupu
 

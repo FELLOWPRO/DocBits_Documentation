@@ -6,7 +6,7 @@ Administratorzy mogą wybierać, które typy dokumentów są dostępne w ich org
 2. Znajdź typ dokumentu, na przykład **Faktura**, w sekcji **Domyślne typy dokumentów** lub **Niestandardowe typy dokumentów**.
 3. Użyj przełącznika **Aktywować** na karcie tego typu. Kolorowy przełącznik oznacza, że typ jest aktywny; szary przełącznik oznacza, że jest nieaktywny. Przed opuszczeniem strony poczekaj na komunikat potwierdzający. Dla tego przełącznika nie ma osobnego przycisku Zapisz.
 
-<figure><img src="../../../../.gitbook/assets/prior-t019-pl.png" alt="Karty typów dokumentów z przełącznikiem Aktywować obok nazwy typu dokumentu"><figcaption><p>Przełącznik Aktywować na każdej karcie typu dokumentu.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pl.png" alt="Strona Typy dokumentów: przełącznik Aktywować na każdej karcie typu dokumentu, kolorowy dla aktywnych typów i szary dla nieaktywnych"><figcaption><p>Przełącznik Aktywować na każdej karcie typu dokumentu. Kolorowy przełącznik jest aktywny, szary jest nieaktywny.</p></figcaption></figure>
 
 Przełącznik **Ekstrakcja** obok **Aktywować** to inne ustawienie. Wybiera on tryb ekstrakcji (Flex lub Fix) i można go zmieniać tylko dla typów niestandardowych; nie aktywuje ani nie dezaktywuje typu dokumentu. Ikona koła zębatego otwiera dodatkowe ustawienia tego typu. Linki pod nazwą typu otwierają jego układy, pola, tabele, skrypty i inne dostępne obszary konfiguracji.
 

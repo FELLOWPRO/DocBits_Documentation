@@ -2,7 +2,7 @@
 
 Administratorzy mogą utworzyć niestandardowy typ dokumentu lub zmienić ustawienia istniejącego. Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** (grupa w menu bocznym **Przetwarzanie dokumentów**). Strona oddziela wbudowane **Domyślne typy dokumentów** od **Niestandardowych typów dokumentów**.
 
-<figure><img src="../../../../.gitbook/assets/document-types-overview-20261104-pl.png" alt="Strona Typy dokumentów: sekcja Domyślne typy dokumentów z kartą Faktura, która pokazuje przełączniki Aktywować i Ekstrakcja, koło zębate Więcej ustawień oraz linki Układy, Pola, Tabele, Zasady walidacji, Zasady transformacji, Skrypty, Szkolenie modelowe, E-dokument, Podtypy dokumentów i Dzienniki; pozostałe karty pokazują mniej linków."><figcaption><p>Z karty typu dokumentu otworzysz ustawienie, które chcesz zmienić. Karta Faktura ma najwięcej linków, ponieważ ma włączone zasady walidacji i transformacji.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-activation-20261207-pl.png" alt="Strona Typy dokumentów: sekcja Domyślne typy dokumentów z kartą Faktura, która pokazuje przełączniki Aktywować i Ekstrakcja, koło zębate Więcej ustawień oraz linki Układy, Pola, Tabele, Zasady walidacji, Zasady transformacji, Skrypty, Szkolenie modelowe, E-dokument, Podtypy dokumentów i Dzienniki; pozostałe karty pokazują mniej linków"><figcaption><p>Z karty typu dokumentu otworzysz ustawienie, które chcesz zmienić. Karta Faktura ma najwięcej linków, ponieważ ma włączone zasady walidacji i transformacji.</p></figcaption></figure>
 
 ## Tworzenie niestandardowego typu dokumentu
 
@@ -22,7 +22,7 @@ Administratorzy mogą utworzyć niestandardowy typ dokumentu lub zmienić ustawi
 
 <figure><img src="../../../../.gitbook/assets/dbdc180-custom-new-pl.png" alt="Sekcja Niestandardowe typy dokumentów z przyciskiem Nowy"><figcaption><p>Przycisk Nowy uruchamia kreatora niestandardowego typu dokumentu.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/dbdc180-create-form-pl.png" alt="Formularz Utwórz Nowy Typ Dokumentu z polami Nazwa, Dostępny stół, Opis, opcjami Automatyczny i Wyrażenie regularne oraz przyciskiem Następny"><figcaption><p>Wybierz typ i metodę rozpoznawania, zanim wybierzesz Następny.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/doctypes-create-wizard-20261207-pl.png" alt="Strona Utwórz nowy typ dokumentu z krokami Tworzyć, Prześlij i Pola i grupy, polami Nazwa i Opis, polem wyboru Dostępny stół, przyciskami Automatyczny i Wyrażenie regularne oraz przyciskiem Następny"><figcaption><p>Pierwszy krok kreatora. Wybierz Automatyczny lub Wyrażenie regularne i wybierz Następny, co zapisuje nowy typ.</p></figcaption></figure>
 
 ## Edytowanie istniejącego typu dokumentu
 

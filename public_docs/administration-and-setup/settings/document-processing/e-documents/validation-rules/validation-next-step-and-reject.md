@@ -1,7 +1,5 @@
 # Volgende stap en een document afwijzen
 
-> Sommige interfaceteksten zijn in deze versie nog Engels of onjuist vertaald. De handleiding legt de betekenis uit; de schermafbeeldingen tonen de ongewijzigde interface.
-
 Nadat u het [validatierapport](validation-report.md) hebt gelezen, vertelt het rapport u wat u moet doen. U kunt het document ook afwijzen.
 
 ## Wat u hierna doet
@@ -23,7 +21,7 @@ De knoppen aan het einde van het rapport:
 
 ## Een document afwijzen
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-nl.png" alt="Dialoogvenster voor het afwijzen van de fictieve factuur. De afwijzing is geannuleerd."><figcaption><p>Dialoogvenster voor het afwijzen van de fictieve factuur. De afwijzing is geannuleerd.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-reject-dialog-nl.png" alt="De reden wordt ingevuld vanuit de fouten in het rapport. U kunt haar bewerken."><figcaption><p>De reden wordt ingevuld vanuit de fouten in het rapport. U kunt haar bewerken.</p></figcaption></figure>
 
 1. Selecteer in het rapport **Reject document**.
 2. Controleer de **Reason**. DocBits vult ze in vanuit de fouten in het rapport. U kunt de tekst bewerken.

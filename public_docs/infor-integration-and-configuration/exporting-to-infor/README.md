@@ -1,4 +1,4 @@
-# Exportieren nach INFOR
+# Export nach Infor
 
 Die DocBits-Anbindung an Infor ist nicht auf M3 beschränkt. Wählen Sie die Anleitung für Ihr ERP und den benötigten Datenfluss.
 

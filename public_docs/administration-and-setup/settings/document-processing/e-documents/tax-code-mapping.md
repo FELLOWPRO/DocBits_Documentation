@@ -2,7 +2,7 @@
 
 Elektronische facturen kunnen een btw-categorie zoals **S** bevatten in plaats van de belastingcode van het ERP. De **Toewijzing van belastingcodes** (eDoc Tax Code Mapping) legt de beoogde omzetting vast. Dit staat los van het aanpassen van belastingbedragen en van de validatieregels voor e-facturen.
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-nl.png" alt="Het formulier voor de toewijzing van belastingcodes voordat een regel wordt opgeslagen."><figcaption><p>Het formulier voor de toewijzing van belastingcodes voordat een regel wordt opgeslagen.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207-nl.png" alt="De pagina Toewijzing van belastingcodes met de knop Kaart toevoegen en een lege tabel"><figcaption><p>Toewijzing van belastingcodes met een lege tabel. Regels voegt u toe met Kaart toevoegen.</p></figcaption></figure>
 
 ## Voordat u begint
 
@@ -10,14 +10,20 @@ U hebt beheerdersrechten nodig; de pagina is niet beschikbaar voor andere gebrui
 
 ## Een toewijzing toevoegen
 
-1. Open **Instellingen → Documentverwerking → E-documenten → Toewijzing van belastingcodes**. De tabel toont bestaande regels met de kolommen **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** en **Active**. Een lege tabel toont alleen de koprij.
-2. Kies **Add Mapping**.
-3. Voer het **Tax country** in als ISO-code van twee letters, bijvoorbeeld `DE`. Het veld is verplicht.
-4. Selecteer de **E-invoice VAT category** (standaard **S — Standard rate**). De lijst is vast en bevat de tien onderstaande categorieën. Ze hebben verschillende betekenissen; wissel ze niet om een fout te omzeilen.
-5. Voer optioneel het **Tax rate (%)** in. Laat het leeg om elk tarief van deze categorie te laten overeenkomen.
-6. Voer de **ERP tax code** in. Laat het leeg om expliciet toe te staan dat de oorspronkelijke categorie ongewijzigd wordt geëxporteerd; gebruik dit alleen als het doelsysteem de categorie accepteert. Zulke regels krijgen een oranje badge **allowed unmapped**.
-7. Kies optioneel één **Sub-Organization** (enkele selectie). Laat het leeg om de toewijzing voor de hele organisatie te laten gelden. Maak voor meerdere suborganisaties telkens een eigen regel.
-8. Kies **Add**. Nieuwe regels zijn altijd actief; de kolom **Active** is alleen ter weergave (groen vinkje).
+1. Open **Instellingen → Documentverwerking → E-documenten → Toewijzing van belastingcodes**. De tabel toont bestaande regels met de kolommen **Belastingland**, **E-factuur btw-categorie**, **Belastingtarief (%)**, **ERP-belastingcode**, **Suborganisaties** en **Actief**. Een lege tabel toont alleen de koprij.
+2. Kies **Kaart toevoegen**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207-nl.png" alt="Het dialoogvenster Voeg een koppeling met belastingcodes toe voordat een regel wordt opgeslagen"><figcaption><p>Het formulier voordat een regel wordt opgeslagen.</p></figcaption></figure>
+
+3. Voer het **Belastingland** in als ISO-code van twee letters, bijvoorbeeld `DE`. Het veld is verplicht.
+4. Selecteer de **E-factuur btw-categorie** (standaard **S — Standard rate**). De lijst is vast en bevat de tien onderstaande categorieën. Ze hebben verschillende betekenissen; wissel ze niet om een fout te omzeilen.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207-nl.png" alt="De lijst met de tien btw-categorieën van e-facturen, geopend in het dialoogvenster Voeg een koppeling met belastingcodes toe"><figcaption><p>De vaste lijst met btw-categorieën.</p></figcaption></figure>
+
+5. Voer optioneel het **Belastingtarief (%)** in. Laat het leeg om elk tarief van deze categorie te laten overeenkomen.
+6. Voer de **ERP-belastingcode** in. Laat het leeg om expliciet toe te staan dat de oorspronkelijke categorie ongewijzigd wordt geëxporteerd; gebruik dit alleen als het doelsysteem de categorie accepteert. Zulke regels krijgen een oranje badge **allowed unmapped**.
+7. Kies optioneel één van de **Suborganisaties** (enkele selectie). Laat het leeg om de toewijzing voor de hele organisatie te laten gelden. Maak voor meerdere suborganisaties telkens een eigen regel.
+8. Kies **Toevoegen**. Nieuwe regels zijn altijd actief; de kolom **Actief** is alleen ter weergave (groen vinkje).
 9. Test een representatieve e-factuur met een gecontroleerd exportdoel en test ook een ontbrekende toewijzing om het foutpad te controleren.
 
 | Code | Betekenis |

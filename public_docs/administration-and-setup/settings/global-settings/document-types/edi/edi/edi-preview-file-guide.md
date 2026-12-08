@@ -6,17 +6,17 @@ Het **PREVIEW**-bestand bepaalt hoe een gestructureerd EDI-document voor een per
 
 1. Ga naar **Instellingen → Documentverwerking → Documenttypen** en open **E-Doc** bij het betreffende documenttype.
 2. Klap het elektronische formaat uit, zoals **EDI**.
-3. Selecteer de kaart **Preview** (type XSLT). Deze kaart is het stylesheetbestand; om het te testen gebruikt u **Voorbeelddocument** en **Alle stappen uitvoeren** op de detailpagina (zie hieronder).
+3. Selecteer de kaart **Voorbeeld** (type XSLT). Deze kaart is het stylesheetbestand; om het te testen gebruikt u **Voorbeelddocument** en **Alle stappen uitvoeren** op de detailpagina (zie hieronder).
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-nl.png" alt="Oudere weergave van de EDI-lijst met de afzonderlijke rijen PREVIEW XSLT en EXTRACTION PATHS JSON"><figcaption>Kies de stap Preview (XSLT) van het EDI-formaat (oudere weergave).</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-nl.png" alt="Het EDI-formaat uitgeklapt in het E-Doc-beheer met de kaarten Transformatie, Extractiepaden en Voorbeeld, verbonden door pijlen, en de Structuurbeschrijving eronder, elk met Standaard en het type"><figcaption><p>De drie stappen van het EDI-formaat en de structuurbeschrijving.</p></figcaption></figure>
 
 ## De editor en de versies begrijpen
 
 De kop van de detailpagina toont het formaat en een versie-dropdown. **Active** markeert de versie die momenteel in gebruik is. De editor bevat een XSLT-stylesheet. De HTML en CSS ervan bepalen lay-out en uiterlijk; XSLT voegt waarden uit het gestructureerde document in. **Format** rangschikt de bron om te lezen en activeert geen versie.
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-nl.png" alt="Detail van PREVIEW XSLT met de actieve versie, het stylesheet en de knop Format"><figcaption>Het PREVIEW-stylesheet en de versies ervan.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-preview-code-20261207-nl.png" alt="Stap Voorbeeld van het EDI-formaat op het tabblad Code met de versie-dropdown met v1 Actief, de knop Bewerking, een banner die aanbiedt de stap om te zetten naar een builder-sjabloon, de knop Formaat en het XSLT-stylesheet"><figcaption><p>Het PREVIEW-stylesheet en zijn versie.</p></figcaption></figure>
 
-**Bewerken** (of het potlood in de versie-dropdown) maakt een **concept** om te bewerken. Activeer het concept na het controleren van uw wijzigingen met het vinkje in de dropdown. Een geactiveerde versie vervangt de eerder actieve versie. Verwijder alleen een ongewenst concept met het prullenbakpictogram. **Opslaan** is uitgeschakeld zolang het stylesheet geen goedgevormde XML is.
+**Bewerking** (of het potlood in de versie-dropdown) maakt een **concept** om te bewerken. Activeer het concept na het controleren van uw wijzigingen met het vinkje in de dropdown. Een geactiveerde versie vervangt de eerder actieve versie. Verwijder alleen een ongewenst concept met het prullenbakpictogram. **Opslaan** is uitgeschakeld zolang het stylesheet geen goedgevormde XML is.
 
 ## Een preview testen
 

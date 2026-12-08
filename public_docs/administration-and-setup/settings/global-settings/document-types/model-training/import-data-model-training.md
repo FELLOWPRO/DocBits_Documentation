@@ -18,7 +18,7 @@
 3. 选择与文件相符的 **Amount & Date Format**。它会作为示例的来源被保存，DocBits 据此学习您文档的来源。例如，`1.234,56` 和 `1,234.56` 使用不同的分隔符，而 `05/06/2026` 会按所选格式解读。
 4. 将 PDF 文件拖入对话框，或使用上传字段选择它们。
 
-<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-zh.png" alt="中文训练数据上传窗口，可选择金额和日期格式；未选择文件，未导入任何数据。"><figcaption><p>中文训练数据上传窗口，可选择金额和日期格式；未选择文件，未导入任何数据。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-import-dialog-format-20261207-zh.png" alt="从训练模型打开的文档上传器对话框，金额和日期格式字段中选择了 United States，以及将文件拖放到此处区域和上传字段；未选择文件"><figcaption><p>已选择格式的<strong>文档上传器</strong>对话框：先选择金额和日期格式，再选择文件。</p></figcaption></figure>
 
 上传之后，文档会出现在训练列表中。如果上传被拒绝，消息会指明原因（文件类型错误或已上传）。
 

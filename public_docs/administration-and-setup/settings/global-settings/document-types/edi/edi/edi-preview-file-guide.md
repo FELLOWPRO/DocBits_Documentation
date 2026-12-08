@@ -8,20 +8,18 @@
 2. 展开电子格式，例如 **EDI**。
 3. 选择 **预览** 卡片（类型 XSLT）。该卡片即样式表文件；如需测试，请在详情页面上使用 **示例文档** 和 **运行所有步骤**（见下文）。
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-list-zh.png" alt="EDI 列表，显示独立的预览 XSLT 和提取路径 JSON 行"><figcaption>选择 EDI 格式的预览步骤（XSLT）。</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-pipeline-20261207-zh.png" alt="电子文档管理中展开的 EDI 格式，显示转换、提取路径和预览卡片（以箭头连接），下方为结构描述，每张卡片均标有默认及其类型"><figcaption><p>EDI 格式的三个步骤和结构描述。</p></figcaption></figure>
 
 ## 了解编辑器和版本
 
 详情页面的页眉显示格式和版本下拉菜单。**Active** 标记当前使用的版本。编辑器中是一个 XSLT 样式表。其中的 HTML 和 CSS 控制布局和外观；XSLT 从结构化文档中插入值。**格式** 会整理源代码以便阅读，不会激活某个版本。
 
-<figure><img src="../../../../../../.gitbook/assets/site-all-edi-preview-zh.png" alt="预览 XSLT 详情，显示活动版本、样式表和格式按钮"><figcaption>预览样式表及其版本。</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/edoc-edi-preview-code-20261207-zh.png" alt="EDI 格式的预览步骤，代码选项卡中版本下拉菜单显示 v1 已启用，另有编辑按钮、提示将该步骤转换为构建器模板的横幅、格式按钮和 XSLT 样式表"><figcaption><p>预览样式表及其版本。</p></figcaption></figure>
 
 **编辑**（或版本下拉菜单中的铅笔）会创建用于编辑的**草稿**。检查更改后，通过下拉菜单中的勾号激活草稿。已激活的版本会替换之前的活动版本。仅使用垃圾桶图标删除不需要的草稿。样式表不是格式正确的 XML 时，**保存** 处于禁用状态。
 
 ## 测试预览
 
 选择一个 **示例文档** 并点击 **运行所有步骤**。检查所显示的文档，查看标签、值和表格行是否易于阅读。
-
-<figure><img src="../../../../../../.gitbook/assets/dbdc-138-edi-preview-panel-en.png" alt="预览 XSLT 测试面板，带有文档 ID 字段和测试按钮"><figcaption>在激活之前，使用真实的示例文档测试所选的预览版本。</figcaption></figure>
 
 有关字段到 XML 的映射，请使用[提取路径指南](edi-extraction-paths-file-guide.md)。有关源转换步骤，请参阅[转换指南](edi-transformation-file-guide.md)。[EDI 视频指南](edi-videos.md)提供了演示。

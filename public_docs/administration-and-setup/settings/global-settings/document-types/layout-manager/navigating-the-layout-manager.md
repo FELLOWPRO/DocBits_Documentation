@@ -14,7 +14,9 @@ De koppeling **Indelingen** opent altijd **Layouts & Selection Rules**. Is **Man
 
 Bovenaan ziet u de naam van de indeling met een potloodpictogram om hem te hernoemen (een indeling heeft een naam nodig om te worden opgeslagen), het **Documenttype** en het **Indelingstype** van de indeling.
 
-Kies een ander **Documenttype** of **Indelingstype** om naar een indeling van dat type te schakelen. Heeft uw organisatie precies één indeling van het doeltype, dan opent die. Zijn het er meer, dan vraagt DocBits u er één te kiezen (**Choose a layout**). Is er nog geen, dan wordt u gevraagd of u er een wilt aanmaken: **Copy default** kopieert de standaardindeling van het systeem, **Create empty** begint met een lege indeling. De nieuwe indeling is genoemd naar het documenttype en het indelingstype. Niet-opgeslagen wijzigingen worden eerst gecontroleerd, zie [Wijzigingen opslaan en toepassen](save-and-apply-changes.md).
+Kies een ander **Documenttype** of **Indelingstype** om naar een indeling van dat type te schakelen. Heeft uw organisatie precies één indeling van het doeltype, dan opent die. Zijn het er meer, dan vraagt DocBits u er één te kiezen (**Kies een lay-out**).
+
+<figure><img src="../../../../../.gitbook/assets/layout-builder-choose-layout-20261207-nl.png" alt="Dialoog Kies een lay-out voor Factuur – Goedkeuring met de bestaande lay-outs en hun bewerkingsdatum"><figcaption><p>Het dialoogvenster <strong>Kies een lay-out</strong> verschijnt wanneer er meerdere lay-outs van het doeltype bestaan.</p></figcaption></figure> Is er nog geen, dan wordt u gevraagd of u er een wilt aanmaken: **Copy default** kopieert de standaardindeling van het systeem, **Create empty** begint met een lege indeling. De nieuwe indeling is genoemd naar het documenttype en het indelingstype. Niet-opgeslagen wijzigingen worden eerst gecontroleerd, zie [Wijzigingen opslaan en toepassen](save-and-apply-changes.md).
 
 ## Werken met de drie tabs van het paneel
 

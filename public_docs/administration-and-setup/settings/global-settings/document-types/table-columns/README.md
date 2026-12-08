@@ -2,9 +2,9 @@
 
 Tabelkolommen bepalen welke kolommen de regelitemtabel van een documenttype heeft: wat DocBits in elke kolom extraheert, wat de gebruiker op het validatiescherm ziet en wat bij het exporteren naar het ERP wordt verzonden.
 
-**Waar:** Instellingen → Documentverwerking → Documenttypen → kaart van het documenttype → link **Tables** (de pagina heet *Tabelkolommen*). Alleen beheerders kunnen haar openen. Deze pagina configureert de kolommen van de regelitemtabel, niet de kolommen van het dashboard.
+**Waar:** Instellingen → Documentverwerking → Documenttypen → kaart van het documenttype → link **Tabellen** (de pagina heet *Tabelkolommen*). Alleen beheerders kunnen haar openen. Deze pagina configureert de kolommen van de regelitemtabel, niet de kolommen van het dashboard.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-nl-20261104.png" alt="De lijst Tabelkolommen van een documenttype met de keuzelijst Use AI van een kolom"><figcaption><p>De lijst Tabelkolommen. De keuzelijst Use AI van een kolom biedt Standaard, Ja en Nee.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-nl.png" alt="De lijst Tabelkolommen van het documenttype Factuur met de geopende keuzelijst Gebruik AI van een kolom met Standaard, Ja en Nee"><figcaption><p>De lijst Tabelkolommen. De keuzelijst Gebruik AI van een kolom biedt Standaard, Ja en Nee.</p></figcaption></figure>
 
 ## Wat u ziet
 
@@ -13,18 +13,18 @@ Elke rij is één kolom van één tabel. De lijst toont:
 | Kolom | Betekenis |
 |---|---|
 | **Kolomnaam** | Technische naam, afgeleid van de titel (hoofdletters, underscores). Wordt gebruikt in scripts, exportmappings en de API. Kan achteraf niet worden gewijzigd. |
-| **Title** | Label dat op het validatiescherm wordt getoond. Klik op de titel om haar ter plaatse te bewerken, of gebruik het vertaalpictogram in de kolom *Acties* (*Vertaalsleutel bijwerken*). |
+| **Titel** | Label dat op het validatiescherm wordt getoond. Klik op de titel om haar ter plaatse te bewerken, of gebruik het vertaalpictogram in de kolom *Acties* (*Update de vertaalsleutel*). |
 | **Kolomtype** | Amount, STRING, Date, Number of BOOLEAN. Bepaalt de validatie en de opmaak. |
-| **Table name** | De tabel waartoe de kolom behoort, bijvoorbeeld `INVOICE_TABLE`. |
-| **Is Required** | Het document kan niet worden goedgekeurd zolang deze kolom in een rij leeg is. |
-| **Read Only** | Gebruikers zien de waarde, maar kunnen deze niet bewerken. |
-| **Hidden** | De kolom wordt niet getoond en niet geëxporteerd. Wordt gebruikt om standaardkolommen uit te schakelen die u niet nodig hebt. |
-| **Use AI** | Keuze met drie toestanden: Standaard neemt de AI-selectie van het documenttype over, Ja vraagt de kolom uitdrukkelijk en Nee sluit haar uit het basisschema uit. Dit staat los van Is Required, Read Only en Hidden. Zie [Use AI: Standaard, Ja of Nee](editing-and-deleting-columns.md#use-ai-standaard-ja-of-nee). |
-| **Acties** | Vertaalpictogram: het dialoogvenster *Vertaalsleutel bijwerken* openen. Infopictogram: waar het getoonde label vandaan komt (uw vertaling, de standaard, de sleutel). Menu met drie puntjes: *Delete*, alleen voor kolommen die uw organisatie heeft aangemaakt; standaardkolommen kunnen alleen worden verborgen. |
+| **Tabelnaam** | De tabel waartoe de kolom behoort, bijvoorbeeld `INVOICE_TABLE`. |
+| **Is Vereist** | Het document kan niet worden goedgekeurd zolang deze kolom in een rij leeg is. |
+| **Alleen Lezen** | Gebruikers zien de waarde, maar kunnen deze niet bewerken. |
+| **Verborgen** | De kolom wordt niet getoond en niet geëxporteerd. Wordt gebruikt om standaardkolommen uit te schakelen die u niet nodig hebt. |
+| **Gebruik AI** | Keuze met drie toestanden: Standaard neemt de AI-selectie van het documenttype over, Ja vraagt de kolom uitdrukkelijk en Nee sluit haar uit het basisschema uit. Dit staat los van Is Required, Read Only en Hidden. Zie [Gebruik AI: Standaard, Ja of Nee](editing-and-deleting-columns.md#use-ai-standaard-ja-of-nee). |
+| **Acties** | Vertaalpictogram: het dialoogvenster *Update de vertaalsleutel* openen. Infopictogram: waar het getoonde label vandaan komt (uw vertaling, de standaard, de sleutel). Menu met drie puntjes: *Verwijderen*, alleen voor kolommen die uw organisatie heeft aangemaakt; standaardkolommen kunnen alleen worden verborgen. |
 
 Boven de lijst filtert een **zoekveld** de rijen (het doorzoekt alle cellen). De kolommen van de lijst kunnen met slepen en neerzetten worden herschikt; deze volgorde wordt alleen in uw browser bewaard. Twee knoppen:
 
-* **Nieuwe tabel maken**: een tweede regelitemtabel voor het documenttype (bijvoorbeeld een kostentabel naast de artikeltabel). Het dialoogvenster vraagt om een *Table name*: die wordt in hoofdletters opgeslagen, mag letters, cijfers, koppelteken en underscore bevatten (geen spaties) en moet uniek zijn.
+* **Nieuwe tabel maken**: een tweede regelitemtabel voor het documenttype (bijvoorbeeld een kostentabel naast de artikeltabel). Het dialoogvenster vraagt om een *Tabelnaam*: die wordt in hoofdletters opgeslagen, mag letters, cijfers, koppelteken en underscore bevatten (geen spaties) en moet uniek zijn.
 * **Nieuwe tabelkolom toevoegen**: opent het dialoogvenster dat wordt beschreven in [Een nieuwe kolom toevoegen](adding-a-new-column.md).
 
 ## Standaardkolommen en eigen kolommen

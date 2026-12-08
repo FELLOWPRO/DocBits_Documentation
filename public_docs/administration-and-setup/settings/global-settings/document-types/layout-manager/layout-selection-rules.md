@@ -51,8 +51,7 @@ Es wird nichts gelöscht oder an den Layouts selbst geändert. Unmittelbar nach 
 
 ## Der Bildschirm „Layouts & Selection Rules“
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="Der Tab Layouts von Layouts and Selection Rules für den Dokumenttyp INVOICE: die Bildschirm-Tabs Field Validation, Approval, Reject und Review, der Filter All, My layouts und System, die Schaltfläche New layout und Layoutkarten mit Edit, Clone und Delete."><figcaption><p>Der Tab Layouts: jedes Layout des Dokumenttyps als Karte</p></figcaption></figure>
-<!-- English source image: lsr-layouts-overview-en-20261102.png -->
+<figure><img src="../../../../../.gitbook/assets/settings-layout-rules-20261208-de.png" alt="Layout- und Auswahlregeln für Rechnungen mit den Reitern Layouts und Auswahlregeln, den Bildschirmtypen Feldvalidierung, Genehmigung, Ablehnen und Rezension sowie der Schaltfläche Neues Layout"><figcaption><p>Im Reiter Layouts verwalten Sie die Layouts je Bildschirmtyp. Über Auswahlregeln bestimmen Sie, wann ein Layout verwendet wird.</p></figcaption></figure>
 
 * **Layouts / Selection rules** (in der Kopfzeile der Seite) wechseln zwischen der Liste der Layouts und der Liste der Regeln. Die Zahlen zeigen, wie viele es jeweils gibt.
 * **Field Validation / Approval / Reject / Review** wechseln den **Bildschirm**. Jeder Bildschirm hat eigene Layouts, eigene Regeln und ein eigenes Standardlayout – eine Approval-Regel ändert niemals den Validierungsbildschirm.

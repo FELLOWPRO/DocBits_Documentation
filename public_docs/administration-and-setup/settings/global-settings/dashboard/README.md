@@ -4,7 +4,7 @@
 
 Mit den Dashboard-Einstellungen steuern Administratoren, wie sich das DocBits-Dashboard für die Organisation verhält: wann Filter zurückgesetzt werden, wer Dokumente zuweisen oder neu starten darf, welche Statusfilter angeboten werden und wie lange gelieferte Bestellungen sichtbar bleiben. Änderungen wirken sich auf alle Benutzer der Organisation aus. Stimmen Sie sie daher mit den Personen ab, die täglich mit dem Dashboard arbeiten.
 
-<figure><img src="../../../../.gitbook/assets/dashboard-settings_1-de.png" alt="Dashboard-Einstellungen: Allgemein mit Filter zurücksetzen, automatischer Aktualisierung und Dashboard-Export sowie Exportverlauf"><figcaption><p>Die Dashboard-Einstellungen mit den Abschnitten Allgemein und Exportverlauf.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/settings-dashboard-general-20261208-de.png" alt="Dashboard-Einstellungen mit dem Abschnitt Allgemein, den Schaltern zum Zurücksetzen der Filter, der automatischen Aktualisierung, dem Datenexport und dem Exportverlauf"><figcaption><p>Der Schalter Dashboard-Daten exportieren befindet sich unter Allgemein. Darunter finden Sie den Exportverlauf.</p></figcaption></figure>
 
 ## Zugriff auf die Dashboard-Einstellungen
 

@@ -10,7 +10,7 @@ Einstellungsübersicht und Module in DocBits
 
 Das Video zeigt die fünf Gruppen der Einstellungsübersicht, die Suche und die Schnellzugriffe sowie was die drei Modulseiten steuern.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/site-extra-settings-overview-en.png" alt="Einstellungsübersicht mit den fünf Gruppen, dem Suchfeld und den Schnellzugriffen"><figcaption><p>Die Einstellungsübersicht mit ihren fünf Gruppen und den Schnellzugriffen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/settings-overview-20261208-de.png" alt="Deutsche Einstellungsübersicht mit Suchfeld links und Schnellzugriffen auf Unternehmensinformationen, Benutzer, Dokumenttypen, Import, Export und Integration und SSO"><figcaption><p>Über die Suche links finden Sie Einstellungen. Die Kacheln unter Schnellzugriff führen direkt zu häufig genutzten Seiten.</p></figcaption></figure>
 
 In den **Settings** konfigurieren Administratoren DocBits für ihre Organisation: wer darin arbeiten darf, wie Dokumente importiert, verarbeitet und exportiert werden, welche Nachrichten versendet werden und wie DocBits sich mit anderen Systemen verbindet. Die Einstellungen sind für Administratoren gedacht. Eine Änderung wirkt sich auf laufende Dokumente und andere Benutzer aus, sobald sie gespeichert ist. Probieren Sie neue Konfigurationen deshalb zuerst in einer Testorganisation aus.
 

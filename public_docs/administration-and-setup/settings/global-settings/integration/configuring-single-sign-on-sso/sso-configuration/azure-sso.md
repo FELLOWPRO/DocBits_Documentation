@@ -12,7 +12,7 @@ Verwenden Sie diese Anleitung, wenn sich Benutzer Ihrer Organisation über Micro
 
 Die Kopierschaltflächen neben **Entitäts-ID**, **SSO URL** und **SLO URL** kopieren die angezeigten Werte. Vergleichen Sie vor der Verwendung jede vollständige Adresse mit der heruntergeladenen XML. Weicht ein Wert ab, verwenden Sie den entsprechenden Metadatenwert und melden Sie die Abweichung. Behalten Sie Schema, Host und Pfad vollständig bei, einschließlich eines etwaigen Pfadpräfixes.
 
-<figure><img src="../../../../../../.gitbook/assets/s50-dbdc-182-infor-v2-sso-settings-de.png" alt="DocBits-Einstellungen Integration und SSO mit Entitäts-ID, SSO- und SLO-URLs, Metadaten-Download, Mandanten-ID, Dateiimport und Konfigurieren"><figcaption><p>DocBits-SSO-Einstellungen in der deutschen Oberfläche: Prüfen Sie oben die Werte des Service-Providers oder laden Sie seine Metadaten und sein Zertifikat herunter; wählen Sie unten die XML des Identitätsanbieters aus und konfigurieren Sie sie. Organisationsspezifische Werte sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/settings-sso-settings-20261208-de.png" alt="Integration und SSO mit den SSO-Dienstanbieter-Einstellungen für Entitäts-ID, SLO URL, SSO URL und den Download von Zertifikat und Metadaten"><figcaption><p>Unter SSO-Dienstanbieter-Einstellungen finden Sie die Daten und Metadaten für die Konfiguration in Microsoft Entra.</p></figcaption></figure>
 
 ## 2. Die Microsoft-Entra-Anwendung erstellen
 

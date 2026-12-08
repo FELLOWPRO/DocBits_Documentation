@@ -1,18 +1,18 @@
 # Volltextsuche-Einstellungen
 
-<figure><img src="../../../.gitbook/assets/fulltext_search_settings.png" alt="Volltextsuche-Einstellungen in der Sandbox mit einem Dialog, der das erforderliche Modul erklärt, und den Schaltflächen Go to Modules und Enable Now"><figcaption><p>Ist die Volltextsuche deaktiviert, erklärt dieser Dialog die nächsten Schritte.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-fulltext-20261208-de.png" alt="Dialog Volltext-Modul erforderlich mit Hilfesymbol und den Schaltflächen Zu Modulen und Jetzt aktivieren"><figcaption><p>Wenn die Volltextsuche ausgeschaltet ist, zeigt DocBits diesen Dialog.</p></figcaption></figure>
 
-Die Volltextsuche-Einstellungen legen fest, was DocBits indexiert und wie diese Inhalte über Dokumente, ERP-Stammdaten und Vorlagen hinweg durchsuchbar werden. Die Einstellungsseite zeigt einen Anforderungsdialog, bis das **Fulltext Search module** aktiviert ist — die benutzerseitige Abfragesprache finden Sie unter [Fulltext Search](../document-processing/module/fulltext-search.md).
+In den Volltextsuche-Einstellungen legen Sie fest, welche Dokumente, ERP-Stammdaten und Vorlagen DocBits indexiert. Beispiele für Suchabfragen finden Sie unter [Volltextsuche](../document-processing/module/fulltext-search.md).
 
 ## Voraussetzungen
 
-Das **Fulltext Search module** muss unter **Settings → Document Processing → Module → Dashboards & Analytics → Full text search** aktiviert sein. Ist das Modul nicht aktiviert, bietet der Dialog drei Aktionen:
+Öffnen Sie **Einstellungen → System & Administration → Volltextsuche-Einstellungen**. Wenn das Modul ausgeschaltet ist, zeigt DocBits den Dialog **Volltext-Modul erforderlich**. Dort haben Sie drei Möglichkeiten:
 
-* **Help (?)** — Öffnet die Volltextsuche-Dokumentation in einem neuen Tab, bevor Sie eine Einstellung ändern.
-* **Go to Modules** — Öffnet die Moduleinstellungen von Dashboards & Analytics, um die Konfiguration zu prüfen.
-* **Enable Now** — Öffnet den Abonnement-Dialog. Prüfen und bestätigen Sie diesen Dialog, bevor das Modul aktiviert wird; ein Klick auf diese Schaltfläche allein aktiviert es nicht.
+* Das **Hilfesymbol** öffnet die Dokumentation zur Volltextsuche in einem neuen Tab.
+* **Zu Modulen** führt zu **Module → Dashboards & Analytik**, wo Sie die Einstellung für die Volltextsuche finden.
+* **Jetzt aktivieren** öffnet den Abonnementdialog. Dort können Sie die Aktivierung prüfen und bestätigen.
 
-Die Einstellungsseite selbst wird verfügbar, sobald das Modul aktiv ist. Sie finden sie unter **Settings → System & Administration** als **Volltextsuche Einstellungen** unterhalb von **System Licenses**.
+Nach der Aktivierung gelangen Sie über denselben Eintrag zu den Indexierungseinstellungen.
 
 ## Aufbau der Seite
 

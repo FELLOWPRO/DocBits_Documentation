@@ -1,6 +1,6 @@
 # Allgemeine Lieferanteneinstellungen
 
-<figure><img src="../../../.gitbook/assets/supplier_general_settings-de.png" alt="Allgemeine Lieferanteneinstellungen"><figcaption><p>Deutscher Abschnitt „Allgemein“ mit zusätzlichen Einladungsfeldern für das Lieferantenportal. Konfigurierte Feldwerte sind ausgeblendet.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/settings-supplier-general-20261208-de.png" alt="Allgemeine Einstellungen des Lieferanten mit dem Schalter für zusätzliche Einladungsfelder und dem Abschnitt Status mit den Workflow- und Konfigurationsstatus"><figcaption><p>Unter Allgemein schalten Sie zusätzliche Einladungsfelder ein. Im Abschnitt Status legen Sie fest, welche Status das Lieferantenportal verwendet.</p></figcaption></figure>
 
 ### Übersicht
 

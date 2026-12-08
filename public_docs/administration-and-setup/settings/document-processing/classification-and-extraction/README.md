@@ -42,8 +42,7 @@ Passende gespeicherte Tabellenregeln können die Tabellenextraktion für die bet
 
 Die Diagnoseanleitung [Welcher Extraktionspfad wurde verwendet?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) erklärt Tabs, Quellenkennzeichen und Protokolle. Die Seite [KI-Modell](ai-model.md) erläutert den Organisationsstandard und vorlagenbezogene Überschreibungen.
 
-<figure><img src="https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Classification and Extraction mit General, Classification Rules und AI Models sowie Document Splitting und Document Processing"><figcaption><p>General enthält Einstellungen zur Verarbeitung. AI Models ist hier sichtbar, weil das Modul aktiviert ist; die eigenen Klassifizierungsmodelle sind vom Selektor der Extraktionsstufe getrennt.</p></figcaption></figure>
-<!-- English source image: dbdc-193-general-overview-en-20261030.png -->
+<figure><img src="../../../../.gitbook/assets/settings-classification-20261208-de.png" alt="Klassifizierung und Extraktion mit den Reitern Allgemein, Klassifizierungsregeln und AI-Modelle sowie den Bereichen Aufteilung und Verarbeitung von Dokumenten"><figcaption><p>Unter Allgemein finden Sie die Einstellungen für die Aufteilung und Verarbeitung. Die beiden anderen Reiter verwalten Klassifizierungsregeln und KI-Modelle.</p></figcaption></figure>
 
 ## General
 

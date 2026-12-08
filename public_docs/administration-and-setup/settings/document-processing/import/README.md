@@ -10,20 +10,20 @@ Use **Import** para configurar cómo llegan los documentos a DocBits automática
 | llegan a un buzón de su propiedad (IMAP o Microsoft 365) | [Email Import](#email-import) |
 | pueden enviarse sin más a una dirección de DocBits por remitentes aprobados | [Inbound Emails](#inbound-emails) |
 
-<figure><img src="../../../../.gitbook/assets/import-settings-overview-es-20261109.png" alt="Página de ajustes Import con la lista FTP Import y la lista Email Import, cada una con su propio botón New"><figcaption><p>La página Import: la lista FTP Import y la lista Email Import, cada una con su propio botón <strong>New</strong>.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-overview-20261207-es.png" alt="Página de ajustes Importar con el botón Ver flujo de importación y las tarjetas Importación ftp e Importación de correo electrónico, cada una con Nuevo y un botón de registro de importación"><figcaption><p>La página <strong>Importar</strong>: las tarjetas <strong>Importación ftp</strong> e <strong>Importación de correo electrónico</strong>, cada una con <strong>Nuevo</strong> y un botón de registro, y <strong>Ver flujo de importación</strong> arriba a la derecha. Los nombres de servidores y buzones son valores de ejemplo.</p></figcaption></figure>
 
 ## Cómo acceder
 
-1. Vaya a **Settings** → **Document Processing** → **Import**.
-2. Despliegue la sección necesaria. **FTP Import** y **Email Import** tienen cada una su propio botón **New**. La sección **Inbound Emails** solo se muestra cuando la opción Inbound Emails está habilitada para su organización (véase [Inbound Emails](#inbound-emails)).
+1. Vaya a **Ajustes** → **Procesamiento de documentos** → **Importar**.
+2. Despliegue la sección necesaria. **Importación ftp** y **Importación de correo electrónico** tienen cada una su propio botón **Nuevo**. La sección **Correos electrónicos entrantes** solo se muestra cuando la opción Inbound Emails está habilitada para su organización (véase [Inbound Emails](#inbound-emails)).
 
 ## View import flow
 
-El botón **View import flow**, en la esquina superior derecha, abre **Settings** → **System & Administration** → **Infrastructure** en la pestaña **Import channels**. Ofrece una vista general de solo lectura de sus carpetas FTP y buzones de correo configurados, incluido si cada uno está activo. El botón **Edit** de esa página le devuelve a esta. Véase [Infraestructura](../../infrastructure.md#import-channels).
+El botón **Ver flujo de importación**, en la esquina superior derecha, abre **Settings** → **System & Administration** → **Infrastructure** en la pestaña **Import channels**. Ofrece una vista general de solo lectura de sus carpetas FTP y buzones de correo configurados, incluido si cada uno está activo. El botón **Edit** de esa página le devuelve a esta. Véase [Infraestructura](../../infrastructure.md#import-channels).
 
 ## FTP Import
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-overview-en-20261030.png" alt="Tabla FTP Import con el botón New y columnas para tipo, servidor, nombre de usuario, puerto, suborganización y directorio"><figcaption><p>Use New en FTP Import para añadir una conexión de servidor. En este ejemplo, las filas de conexiones existentes están ocultas.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-ftp-list-20261207-es.png" alt="Tarjeta Importación ftp con los botones Nuevo y de registro de importación y las columnas Tipo, URL Del Servidor, Nombre De Usuario, Puerto, Suborganizaciones, Directorio Principal y Acciones"><figcaption><p>La tarjeta <strong>Importación ftp</strong>: <strong>Nuevo</strong> inicia el asistente y el botón de registro junto a él abre el registro de importación. El servidor y el usuario son valores de ejemplo.</p></figcaption></figure>
 
 ### Requisitos
 
@@ -33,43 +33,49 @@ El botón **View import flow**, en la esquina superior derecha, abre **Settings*
 
 ### Añadir nueva conexión
 
-Haga clic en **New** en **FTP Import**. La conexión se crea en un asistente de tres pasos (**Server Configuration**, **Options**, **Config**). Use **Next** y **Back** para moverse entre los pasos; **Save** solo está disponible en el último paso. Los campos obligatorios están marcados con un asterisco. **Cancel** o el icono de cierre abandonan el asistente sin guardar.
+Haga clic en **Nuevo** en **Importación ftp**. La conexión se crea en un asistente de tres pasos (**Configuración del servidor**, **Opciones**, **Configuración**). Use **Próximo** y **Atrás** para moverse entre los pasos; **Guardar** solo está disponible en el último paso. Los campos obligatorios están marcados con un asterisco. **Cancelar** o el icono de cierre abandonan el asistente sin guardar.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-ftp-blank-form-en-20261030.png" alt="Asistente de nueva conexión FTP con SFTP, puerto 22 y campos de directorio"><figcaption><p>El asistente de conexión FTP. Los campos de contraseña y de clave API están ocultos; este ejemplo no se ha guardado.</p></figcaption></figure>
+**Paso 1: Configuración del servidor**
 
-**Paso 1: Server Configuration**
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-server-20261207-es.png" alt="Paso 1 Configuración del servidor del asistente FTP con Tipo SFTP, Puerto 22, Nombre del servidor, Nombre de usuario y Contraseña y el Consejo de conexión"><figcaption><p>Paso 1: <strong>Configuración del servidor</strong>. Valores de ejemplo; el asistente no se ha guardado.</p></figcaption></figure>
 
-* **Type**: el protocolo de transferencia (**FTP**, **FTPS** o **SFTP**). Valor predeterminado: **SFTP**. Elija el protocolo que exija su proveedor del servidor. El FTP simple envía los datos sin cifrar, así que use SFTP o FTPS siempre que el servidor lo admita.
-* **Port**: valor predeterminado **22** (el puerto SFTP estándar). Cámbielo cuando su servidor use otro puerto, por ejemplo el puerto FTP habitual 21 o el puerto FTPS 990. El asistente muestra un **Connection Tip** con esta orientación.
-* **Server name**: nombre de host o dirección del servidor.
-* **Username** y **Password**: el inicio de sesión de la cuenta técnica en el servidor. Use una cuenta dedicada que solo vea la carpeta de importación.
+* **Tipo**: el protocolo de transferencia (**FTP**, **FTPS** o **SFTP**). Valor predeterminado: **SFTP**. Elija el protocolo que exija su proveedor del servidor. El FTP simple envía los datos sin cifrar, así que use SFTP o FTPS siempre que el servidor lo admita.
+* **Puerto**: valor predeterminado **22** (el puerto SFTP estándar). Cámbielo cuando su servidor use otro puerto, por ejemplo el puerto FTP habitual 21 o el puerto FTPS 990. El asistente muestra un **Consejo de conexión** con esta orientación.
+* **Nombre del servidor**: nombre de host o dirección del servidor.
+* **Nombre de usuario** y **Contraseña**: el inicio de sesión de la cuenta técnica en el servidor. Use una cuenta dedicada que solo vea la carpeta de importación.
 * **Ignore certificate** (solo para **FTP** y **FTPS**): omite la comprobación del certificado de seguridad del servidor. Valor predeterminado: desactivado. Actívelo solo para un servidor con un certificado autofirmado en el que confíe; elimina la protección frente a un servidor suplantado.
 
-**Paso 2: Options**
+**Paso 2: Opciones**
 
-* **Primary Directory**: el directorio base del servidor.
-* **Import Directory**: la carpeta que lee DocBits. La lista de carpetas se carga desde el servidor, por lo que solo está disponible una vez guardada la conexión. Guarde la conexión y abra después **Edit** para seleccionar la carpeta.
-* **Include Subfolder Files**: lee también los archivos de las subcarpetas. Valor predeterminado: desactivado.
-* **After Import** decide qué ocurre con un archivo una vez importado. Las dos opciones se excluyen entre sí:
-  * **Archive after Import** mueve el archivo a un **Archive directory** que usted selecciona. Recomendado, porque siempre puede comprobar el original. Con **Include Subfolder Files** activado, el directorio de archivo no debe estar dentro de la carpeta de importación; de lo contrario, el asistente muestra un error.
-  * **Delete after Import** elimina el archivo del servidor y muestra una advertencia. Úselo solo cuando el sistema de origen conserve su propia copia, porque después el archivo no se puede recuperar del servidor.
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-options-20261207-es.png" alt="Paso 2 Opciones del asistente FTP con Directorio principal, Directorio de importación, Incluir archivos de subcarpetas, Archivar después de importar, Eliminar después de importar, Tipo de Documento, patrones de nombre de archivo y reintento de conexión"><figcaption><p>Paso 2: <strong>Opciones</strong> con los directorios de importación, los dos interruptores excluyentes de <strong>Después de la importación</strong> y los ajustes de reintento.</p></figcaption></figure>
+
+* **Directorio principal**: el directorio base del servidor.
+* **Directorio de importación**: la carpeta que lee DocBits. La lista de carpetas se carga desde el servidor, por lo que solo está disponible una vez guardada la conexión. Guarde la conexión y abra después **Edit** para seleccionar la carpeta.
+* **Incluir archivos de subcarpetas**: lee también los archivos de las subcarpetas. Valor predeterminado: desactivado.
+* **Después de la importación** decide qué ocurre con un archivo una vez importado. Las dos opciones se excluyen entre sí:
+  * **Archivar después de importar** mueve el archivo a un **Archive directory** que usted selecciona. Recomendado, porque siempre puede comprobar el original. Con **Incluir archivos de subcarpetas** activado, el directorio de archivo no debe estar dentro de la carpeta de importación; de lo contrario, el asistente muestra un error.
+  * **Eliminar después de importar** elimina el archivo del servidor y muestra una advertencia. Úselo solo cuando el sistema de origen conserve su propia copia, porque después el archivo no se puede recuperar del servidor.
   * Si ninguna está activada, los archivos permanecen donde están.
-* **Document Type**: el tipo de documento asignado a los archivos importados.
-* **File name matching patterns**: limita qué nombres de archivo se importan. Déjelo vacío para tener en cuenta todos los archivos.
-* **Retry interval (min)** y **Retry duration (hours)**: con qué frecuencia y durante cuánto tiempo DocBits reintenta una conexión que falla. Valores predeterminados: **60** minutos y **48** horas. Valores permitidos: de 5 a 1440 minutos y de 1 a 168 horas. Cuando transcurre la duración de reintento sin éxito, DocBits desactiva la conexión automáticamente y, al abrirla de nuevo, muestra un aviso con el último error de conexión.
-* **Notification emails (comma-separated)**: direcciones a las que se notifican los problemas de conexión, por ejemplo la desactivación automática. Las direcciones no válidas se rechazan al guardar.
+* **Tipo de Documento**: el tipo de documento asignado a los archivos importados.
+* **Patrones de coincidencia de nombre de archivo**: limita qué nombres de archivo se importan. Déjelo vacío para tener en cuenta todos los archivos.
+* **Intervalo de reintento (min)** y **Duración del reintento (horas)**: con qué frecuencia y durante cuánto tiempo DocBits reintenta una conexión que falla. Valores predeterminados: **60** minutos y **48** horas. Valores permitidos: de 5 a 1440 minutos y de 1 a 168 horas. Cuando transcurre la duración de reintento sin éxito, DocBits desactiva la conexión automáticamente y, al abrirla de nuevo, muestra un aviso con el último error de conexión.
+* **Correos electrónicos de notificación (separados por comas)**: direcciones a las que se notifican los problemas de conexión, por ejemplo la desactivación automática. Las direcciones no válidas se rechazan al guardar.
 
-**Paso 3: Config**
+**Paso 3: Configuración**
 
-* **Sub-Organizations**: asigna los documentos importados a una suborganización.
-* **API Key**: la clave de suscripción de aplicación existente de su organización. El icono del ojo la muestra u oculta; **Copy** la copia al portapapeles. Estos controles no crean una clave nueva. Manténgala confidencial; no la incluya en capturas de pantalla ni en mensajes de soporte.
+<figure><img src="../../../../.gitbook/assets/import-ftp-wizard-config-20261207-es.png" alt="Paso 3 Configuración del asistente FTP con Suborganizaciones, la clave API oculta con el icono del ojo y Copiar, Atrás y Guardar"><figcaption><p>Paso 3: <strong>Configuración</strong> con la suborganización y la clave API existente (oculta).</p></figcaption></figure>
+
+* **Suborganizaciones**: asigna los documentos importados a una suborganización.
+* **Clave API**: la clave de suscripción de aplicación existente de su organización. El icono del ojo la muestra u oculta; **Copiar** la copia al portapapeles. Estos controles no crean una clave nueva. Manténgala confidencial; no la incluya en capturas de pantalla ni en mensajes de soporte.
 * En una conexión ya guardada, el paso 3 ofrece además **Test connection** (comprueba ahora el inicio de sesión) e **Import** (inicia una importación de inmediato; úselo de forma deliberada).
 
-Haga clic en **Save** para crear la conexión. En el menú **Actions** de la fila guardada, elija **Activate** cuando las importaciones estén autorizadas a ejecutarse.
+Haga clic en **Guardar** para crear la conexión. En el menú **Actions** de la fila guardada, elija **Activate** cuando las importaciones estén autorizadas a ejecutarse.
 
 ### FTP Import Log
 
-El botón de registro junto a **New** en **FTP Import** abre el **Import Log** de todas las conexiones FTP. Enumera cada archivo con su estado (**Completed**, **Failed** o en curso), el paso alcanzado, el nombre del archivo, la ruta de origen y de destino, la conexión (configuración) a la que pertenece, la hora de creación y el error, si lo hay. Use el filtro de estado y el campo de búsqueda para acotar la lista. Compruebe la columna de errores antes de reintentar una importación.
+El botón de registro junto a **Nuevo** en **Importación ftp** abre el **Registro de importación** de todas las conexiones FTP. Enumera cada archivo con su estado (**Terminado**, **Fallido** o en curso), el paso alcanzado, el nombre del archivo, la ruta de origen y de destino, la conexión (configuración) a la que pertenece, la hora de creación y el error, si lo hay. Use el filtro de estado y el campo de búsqueda para acotar la lista. Compruebe la columna de errores antes de reintentar una importación.
+
+<figure><img src="../../../../.gitbook/assets/import-ftp-log-20261207-es.png" alt="Diálogo Registro de importación de Importación ftp con los filtros Todo, Terminado y Fallido y las columnas Estado, Paso, Nombre Del Documento, Ruta De Origen, Ruta De Destino, Configuración, Importado En y Error"><figcaption><p>El <strong>Registro de importación</strong> de FTP con los filtros <strong>Todo</strong>, <strong>Terminado</strong> y <strong>Fallido</strong>. Las carpetas se han sustituido por rutas de ejemplo.</p></figcaption></figure>
 
 ### Acciones para FTP
 
@@ -88,9 +94,9 @@ Las pruebas, la activación, la edición y la eliminación afectan a una conexi�
 
 Un buzón conectado es distinto de la dirección de correo entrante de DocBits que se describe en [Inbound Emails](#inbound-emails). Elija el método que se ajuste a su proceso.
 
-La lista muestra, por conexión, el nombre de usuario, la dirección de correo, la dirección de correo compartida, el protocolo, el cifrado, las suborganizaciones, la carpeta, el enrutamiento de documentos, quién la modificó por última vez (**Updated By**) y cuándo (**Last Modified On**). El texto introductorio enlaza con más información en el sitio web de DocBits.
+La lista muestra, por conexión, el nombre de usuario, la dirección de correo, la dirección de correo compartida, el protocolo, el cifrado, las suborganizaciones, la carpeta, el enrutamiento de documentos, quién la modificó por última vez (**Modificado Por**) y cuándo (**Modificado En**). El texto introductorio enlaza con más información en el sitio web de DocBits.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Tabla Email Import con New, el icono del registro de importación y columnas de configuración del buzón"><figcaption><p>Use New para una conexión de buzón o el icono de registro para revisar las importaciones. En este ejemplo, las filas de conexiones existentes y el enlace informativo están ocultos.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-es.png" alt="Tarjeta Importación de correo electrónico con Nuevo, el botón de registro de importación y las columnas de Nombre De Usuario a Modificado En"><figcaption><p>La tarjeta <strong>Importación de correo electrónico</strong> con <strong>Nuevo</strong>, el botón de registro y la lista de conexiones, incluidas <strong>Modificado Por</strong> y <strong>Modificado En</strong>. Los nombres de buzón, las direcciones y los nombres de usuario son valores de ejemplo.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Note**: Solo se importarán documentos con los siguientes tipos de archivo.
@@ -118,7 +124,7 @@ Si un archivo adjunto no se puede importar y la opción **“Reply to this email
 
 ### Añadir nueva conexión IMAP
 
-1. Haga clic en **New** en **Email Import** y seleccione **IMAP** en **Protocol**.
+1. Haga clic en **Nuevo** en **Importación de correo electrónico** y seleccione **IMAP** en **Protocol**.
 2. En **Email Server Setup**, introduzca el nombre del servidor, el puerto, el cifrado (**SSL** o **TLS**), el nombre de usuario, la dirección de correo y la contraseña. Use los valores que exija su proveedor de correo; el puerto 993 es el habitual para IMAP sobre SSL, pero debe coincidir con su proveedor.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="Email Server Setup de IMAP con protocolo, servidor, puerto, cifrado, credenciales de cuenta y Next"><figcaption><p>Complete los campos necesarios de servidor y cuenta antes de Next. El área de contraseña está oculta; en este ejemplo no se han enviado credenciales de buzón.</p></figcaption></figure>
@@ -145,7 +151,7 @@ El menú **Actions** de la conexión guardada ofrece **Test Connection**, **Conn
 
 ### Añadir nueva conexión OAuth Office365
 
-1. Haga clic en **New** en **Email Import** y seleccione **OAuth Office365** en **Protocol**. Para una aplicación de inquilino gestionada por el administrador, seleccione **OAuth Office365 - Tenant** y siga [O365 Tenant](o365-tenant.md).
+1. Haga clic en **Nuevo** en **Importación de correo electrónico** y seleccione **OAuth Office365** en **Protocol**. Para una aplicación de inquilino gestionada por el administrador, seleccione **OAuth Office365 - Tenant** y siga [O365 Tenant](o365-tenant.md).
 2. Revise **Document Routing** antes de la autenticación.
 
 <figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="Configuración de OAuth Office365 con Document Routing y el botón Authenticate antes de la autenticación de Microsoft"><figcaption><p>Seleccione la ruta antes de Authenticate. Esta vista es anterior al inicio de sesión; no se ha iniciado ninguna autenticación de Microsoft.</p></figcaption></figure>
@@ -160,26 +166,26 @@ El menú **Actions** de la conexión guardada ofrece **Connection Logs**, **Impo
 
 ### Import Log
 
-Use el icono de registro en la esquina superior derecha de **Email Import** para revisar las importaciones de todas las conexiones de buzón configuradas. Use la acción **Import Log** de una fila guardada para esa conexión. Inspeccione el asunto, el remitente, el estado y los detalles de error disponibles antes de decidir si desea reintentar.
+Use el icono de registro en la esquina superior derecha de **Importación de correo electrónico** para revisar las importaciones de todas las conexiones de buzón configuradas. Use la acción **Import Log** de una fila guardada para esa conexión. Inspeccione el asunto, el remitente, el estado y los detalles de error disponibles antes de decidir si desea reintentar.
 
 ## Inbound Emails
 
 Inbound Emails es la forma más sencilla de recibir documentos: cada organización tiene su propia dirección de recepción de DocBits y cualquier persona que usted apruebe puede enviarle documentos. No hace falta iniciar sesión en ningún buzón. Es independiente de las conexiones de buzón anteriores.
 
-La sección **Inbound Emails** solo se muestra cuando la opción Inbound Emails está activada para su organización. Un administrador puede habilitarla en los ajustes de módulo de la organización (**Document Integration**); si no ve la sección, consulte a su administrador o al soporte de DocBits.
+La sección **Correos electrónicos entrantes** solo se muestra cuando la opción Inbound Emails está activada para su organización. Un administrador puede habilitarla en los ajustes de módulo de la organización (**Document Integration**); si no ve la sección, consulte a su administrador o al soporte de DocBits.
 
-* **Info / E-Mail**: la dirección de recepción de la organización y el entorno actuales. El icono de copia la copia. Use exactamente la dirección que se muestra aquí.
-* **Senders**: actívelo para restringir la dirección a remitentes aprobados. Los correos de un remitente no aprobado se rechazan y aparecen como errores en el registro. Use **Add new** para incluir otro remitente aprobado y, opcionalmente, asignar una suborganización. Elimine una fila con su botón de eliminar.
+* **Información / Correo electrónico**: la dirección de recepción de la organización y el entorno actuales. El icono de copia la copia. Use exactamente la dirección que se muestra aquí.
+* **Importar documento sólo desde correo(s) predefinido(s)**: actívelo para restringir la dirección a remitentes aprobados. Los correos de un remitente no aprobado se rechazan y aparecen como errores en el registro. Use **Agregar** para incluir otro remitente aprobado y, opcionalmente, asignar una suborganización. Elimine una fila con su botón de eliminar.
 * **Receiver**: actívelo para introducir una dirección de receptor para esta organización. El campo de dirección no debe estar vacío cuando el conmutador está activado.
-* **Notify sender** y **Notify sender on receipt**: conmutadores para los mensajes automáticos al remitente (el segundo, al recibir el correo). Ambos están desactivados de forma predeterminada en una configuración nueva; actívelos solo cuando los remitentes deban recibir correos automáticos.
-* **Notify error recipients**: cuando está activado, introduzca las direcciones a las que se informa de las importaciones fallidas.
-* **Save** guarda la configuración. Añadir una fila o cambiar un conmutador por sí solo no la guarda. **Logs** abre el registro de correos entrantes.
+* **Notificar al remitente cuando falle la importación.** y **Responder al remitente indicando que el correo electrónico fue recibido.**: conmutadores para los mensajes automáticos al remitente (el segundo, al recibir el correo). Ambos están desactivados de forma predeterminada en una configuración nueva; actívelos solo cuando los remitentes deban recibir correos automáticos.
+* **Enviar notificaciones de fallos a las direcciones de correo electrónico definidas.**: cuando está activado, introduzca las direcciones a las que se informa de las importaciones fallidas.
+* **Guardar** guarda la configuración. Añadir una fila o cambiar un conmutador por sí solo no la guarda. **Registros** abre el registro de correos entrantes.
 
-En el registro, **Errors** muestra solo los mensajes fallidos, **Inbound** y **Outbound** seleccionan la dirección de los mensajes y el campo de búsqueda acota la lista. Despliegue una fila con su chevron para ver cada archivo adjunto con su estado, el documento creado y el motivo de un fallo. El icono de copia junto al identificador de seguimiento copia ese identificador para la resolución de problemas. **Original email**, cuando está disponible para una fila de entrada, descarga el mensaje original seleccionado como archivo `.eml`; no reintenta la importación.
+En el registro, **Errores** muestra solo los mensajes fallidos, **Entrante** y **Salida** seleccionan la dirección de los mensajes y el campo de búsqueda acota la lista. Despliegue una fila con su chevron para ver cada archivo adjunto con su estado, el documento creado y el motivo de un fallo. El icono de copia junto al identificador de seguimiento copia ese identificador para la resolución de problemas. **Original email**, cuando está disponible para una fila de entrada, descarga el mensaje original seleccionado como archivo `.eml`; no reintenta la importación.
 
-<figure><img src="../../../../.gitbook/assets/admin-save-en-accounting-email-v1.png" alt="Remitente permitido guardado con las notificaciones desactivadas"><figcaption><p>Remitente permitido guardado con las notificaciones desactivadas</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-inbound-emails-20261207-es.png" alt="Tarjeta Correos electrónicos entrantes con la dirección de recepción, el interruptor de remitentes aprobados activado con una fila de remitente, Agregar y los interruptores de notificación"><figcaption><p>La tarjeta <strong>Correos electrónicos entrantes</strong> con la restricción de remitentes activada y un remitente aprobado introducido. La dirección y el remitente son valores de ejemplo; no se ha guardado nada.</p></figcaption></figure>
 
-<figure><img src="../../../../.gitbook/assets/admin-error-en-accounting-email-v1.png" alt="Importación fallida con adjunto, motivo e identificador de seguimiento"><figcaption><p>Importación fallida con adjunto, motivo e identificador de seguimiento</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-inbound-log-errors-20261207-es.png" alt="Registro de importación de correo entrante filtrado con Errores, con las filas fallidas, su motivo y los nombres de archivo fallidos"><figcaption><p>El <strong>Registro de importación</strong> entrante con el filtro <strong>Errores</strong>: cada fila fallida muestra el motivo y los nombres de archivo fallidos.</p></figcaption></figure>
 
 ## Videotutorial: Inbox de correo y resolución de errores
 

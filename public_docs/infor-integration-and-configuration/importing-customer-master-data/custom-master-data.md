@@ -16,14 +16,16 @@ Para más información sobre los módulos, véase [Módulo](../../administration
 
 ## Abrir el diálogo Custom Master Data
 
-Con el módulo activo, vaya a **Ajustes → Procesamiento de documentos → Búsqueda de datos maestros**. En la lista de grupos de datos maestros de la izquierda, haga clic en el icono de **ajustes** junto a **ERP API Data** para abrir el diálogo **Custom Master Data**. El icono más junto a **Imported** sirve para cargas de CSV, no para endpoints de API.
+Con el módulo activo, vaya a **Ajustes → Procesamiento de documentos → Búsqueda de datos maestros**. En la lista de grupos de datos maestros de la izquierda, haga clic en el icono de **ajustes** junto a **Datos de la API ERP** para abrir el diálogo **Datos maestros personalizados**. El icono más junto a **Importado** sirve para cargas de CSV, no para endpoints de API.
 
 <figure><img src="../../.gitbook/assets/site-extra-master-data-overview-es.png" alt="Página de la Búsqueda de datos maestros con la lista de grupos de datos maestros a la izquierda"><figcaption><p>Búsqueda de datos maestros: el icono de ajustes junto a ERP API Data abre el diálogo Custom Master Data</p></figcaption></figure>
 
-El diálogo enumera sus tablas de datos maestros personalizados con **Name**, **Mode**, **Method** y **Body Type**, y ofrece dos formas de añadir una nueva:
+El diálogo enumera sus tablas de datos maestros personalizados con **Nombre**, **Mode**, **Método** y **Tipo De Aplicación**, y ofrece dos formas de añadir una nueva:
 
-- **Create Template**: defina un preajuste reutilizable que podrá elegir al crear endpoints.
-- **Create Endpoint**: conecte una tabla de datos maestros que DocBits rellena desde su API.
+- **Crear plantilla**: defina un preajuste reutilizable que podrá elegir al crear endpoints.
+- **Crear punto final**: conecte una tabla de datos maestros que DocBits rellena desde su API.
+
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-es.png" alt="Diálogo Datos maestros personalizados con los botones Crear plantilla y Crear punto final y la lista de endpoints existentes"><figcaption><p>El diálogo Datos maestros personalizados con Crear plantilla y Crear punto final</p></figcaption></figure>
 
 Cada conexión existente tiene cuatro acciones de fila:
 
@@ -34,7 +36,7 @@ Cada conexión existente tiene cuatro acciones de fila:
 
 ## Crear una plantilla
 
-Haga clic en **Create Template** para definir un preajuste que pueda reutilizar en varios endpoints. Las plantillas se gestionan en la página **Create Preset** (**Ajustes → Búsqueda de datos maestros → Create Preset**).
+Haga clic en **Crear plantilla** para definir un preajuste que pueda reutilizar en varios endpoints. Las plantillas se gestionan en la página **Create Preset** (**Ajustes → Búsqueda de datos maestros → Create Preset**).
 
 El primer paso es **Select Preset**: elija si el preajuste debe usar el archivo **ION API** de su organización o **OAUTH2**. Con ION API, en la pantalla siguiente carga el archivo JSON de ION API de la organización; con OAUTH2, introduce las credenciales al configurar el preajuste.
 
@@ -51,7 +53,7 @@ Continúe con **Select Tabledata Path** y **Create Table with Response** como se
 
 ## Crear un endpoint
 
-Haga clic en **Create Endpoint** para conectar una tabla de datos maestros. El asistente tiene cuatro pasos.
+Haga clic en **Crear punto final** para conectar una tabla de datos maestros. El asistente tiene cuatro pasos.
 
 ### Paso 1 — Select Preset
 

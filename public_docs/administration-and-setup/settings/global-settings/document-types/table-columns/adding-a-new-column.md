@@ -11,18 +11,18 @@ Dodaj kolumnę, gdy dla każdej pozycji trzeba zapisać wartość, której nie o
 ## Kroki
 
 1. Otwórz **Settings → Document Processing → Document Types**, a następnie kliknij łącze **Tables** w stopce karty typu dokumentu. Strona nosi tytuł *Table columns* i jest dostępna tylko dla administratorów.
-2. Kliknij **Add new table column**.
+2. Kliknij **Dodaj nową kolumnę tabeli** (w tekście: Add new table column).
 
-<figure><img src="../../../../../.gitbook/assets/table-columns_add-dialog.png" alt="Okno Add new table column z polami Title, Is column required, Select column type i Select Table"><figcaption><p>Dodaj nową kolumnę tabeli</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-add-dialog-20261207-pl.png" alt="Okno Dodaj nową kolumnę tabeli z polami Tytuł, Czy kolumna jest wymagana, Wybierz typ kolumny i Wybierz tabelę oraz przyciskami Anulować i Przystępować"><figcaption><p>Dodaj nową kolumnę tabeli</p></figcaption></figure>
 
 3. Wypełnij okno:
 
 | Pole | Co wpisać |
 |---|---|
-| **Title** | Etykieta widoczna dla użytkownika na ekranie walidacji, na przykład `Cost Centre`. Używaj wyłącznie liter i cyfr (podpowiedź w oknie brzmi *Only use Words and numbers*). Spacje zamieniane są na podkreślenia; umlauty i myślniki są odrzucane. DocBits tworzy z niej techniczną *Column name* wielkimi literami (`COST_CENTRE`). |
-| **Is column required?** | Zaznacz, gdy dokumentu nie wolno zatwierdzić, dopóki kolumna jest pusta w którymkolwiek wierszu. |
-| **Select column type** | Zobacz listę typów powyżej. |
-| **Select Table** | Tabela, która otrzyma kolumnę. Wstępnie wybrana, gdy typ dokumentu ma jedną lub dwie tabele. |
+| **Tytuł** (Title) | Etykieta widoczna dla użytkownika na ekranie walidacji, na przykład `Cost Centre`. Używaj wyłącznie liter i cyfr (podpowiedź w oknie brzmi *Only use Words and numbers*). Spacje zamieniane są na podkreślenia; umlauty i myślniki są odrzucane. DocBits tworzy z niej techniczną *Column name* wielkimi literami (`COST_CENTRE`). |
+| **Czy kolumna jest wymagana?** (Is column required?) | Zaznacz, gdy dokumentu nie wolno zatwierdzić, dopóki kolumna jest pusta w którymkolwiek wierszu. |
+| **Wybierz typ kolumny** (Select column type) | Zobacz listę typów powyżej. |
+| **Wybierz tabelę** (Select Table) | Tabela, która otrzyma kolumnę. Wstępnie wybrana, gdy typ dokumentu ma jedną lub dwie tabele. |
 
 4. Kliknij **Przystępować**. Okno potwierdzenia przypomina, że nowa kolumna dotyczy **wszystkich przyszłych faktur każdego dostawcy**, a nie tylko otwartego dokumentu.
 

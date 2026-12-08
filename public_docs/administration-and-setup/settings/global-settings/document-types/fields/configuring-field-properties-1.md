@@ -2,7 +2,7 @@
 
 Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybierz **Pola** na karcie typu dokumentu. Obrazy pokazują pola faktury; identyfikatory techniczne, takie jak `invoice_id`, pozostają bez zmian. Zmiana dotyczy tylko tego typu dokumentu.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-overview-pl.png" alt="Właściwości pól: wymagane, tylko do odczytu, ukryte i wymuszona walidacja. Etykieta WYNIK MECZU oznacza tu próg dopasowania (Match Score), nie wynik sportowy."><figcaption><p>Właściwości pól: wymagane, tylko do odczytu, ukryte i wymuszona walidacja. Etykieta WYNIK MECZU oznacza tu próg dopasowania (Match Score), nie wynik sportowy.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-page-20261207-pl.png" alt="Ustawienia pola typu dokumentu Faktura z kolumnami Wymagany, Tylko do odczytu, Ukryty, Wymuszenie walidacji, Liczy się jako korekta, Użyj sztucznej inteligencji, OCR i Wynik dopasowania"><figcaption><p>Właściwości pól: Wymagany, Tylko do odczytu, Ukryty, Wymuszenie walidacji i pozostałe kontrolki są kolumnami wiersza pola.</p></figcaption></figure>
 
 ## Znajdź pole i zmień jego właściwości
 
@@ -10,7 +10,7 @@ Otwórz **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów** i wybi
 2. Znajdź wiersz pola. Na przykład **Numer faktury** ma nazwę techniczną `invoice_id`.
 3. Dostosuj kontrolki w tym wierszu, a następnie wybierz **Zapisz ustawienia**. Ten sam przycisk zapisu jest dostępny nad tabelą i pod nią.
 
-<figure><img src="../../../../../.gitbook/assets/s150-dbdc155-field-properties-filtered-pl.png" alt="Pola filtrowane według invoice_id z progami OCR i Match Score. Etykieta WYNIK MECZU oznacza tu próg dopasowania (Match Score), nie wynik sportowy."><figcaption><p>Pola filtrowane według invoice_id z progami OCR i Match Score. Etykieta WYNIK MECZU oznacza tu próg dopasowania (Match Score), nie wynik sportowy.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/fields-search-filtered-20261207-pl.png" alt="Ustawienia pola przefiltrowane według invoice_id: pozostał tylko wiersz Numer faktury z widocznymi kolumnami Użyj sztucznej inteligencji, OCR i Wynik dopasowania"><figcaption><p>Pola przefiltrowane według invoice_id, z widocznymi progami OCR i Wynik dopasowania.</p></figcaption></figure>
 
 | Kontrolka | Do czego służy |
 | --- | --- |

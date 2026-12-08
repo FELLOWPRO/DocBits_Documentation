@@ -4,7 +4,7 @@ Kolumny tabeli określają, jakie kolumny ma tabela pozycji dokumentu danego typ
 
 **Gdzie:** Settings → Document Processing → Document Types → karta typu dokumentu → łącze **Tables** (strona nosi tytuł *Table columns*). Mogą ją otworzyć tylko administratorzy. Ta strona konfiguruje kolumny tabeli pozycji, a nie kolumny pulpitu.
 
-<figure><img src="../../../../../.gitbook/assets/structured-output-column-choice-pl-20261104.png" alt="Lista Table columns typu dokumentu z listą Use AI przy kolumnie"><figcaption><p>Lista Table columns. Lista Use AI przy kolumnie oferuje Domyślne, Tak i Nie.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/table-columns-use-ai-20261207-pl.png" alt="Lista Kolumny tabeli typu dokumentu Faktura z otwartą listą Użyj sztucznej inteligencji przy kolumnie, oferującą Domyślne, Tak i Nie"><figcaption><p>Lista Kolumny tabeli. Lista Użyj sztucznej inteligencji przy kolumnie oferuje Domyślne, Tak i Nie.</p></figcaption></figure>
 
 ## Co widzisz
 

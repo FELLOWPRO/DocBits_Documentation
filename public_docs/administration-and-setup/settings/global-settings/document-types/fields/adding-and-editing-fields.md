@@ -16,8 +16,14 @@ Dodaj pole, gdy typ dokumentu potrzebuje wartości, której DocBits nie wyodręb
 | **Tytuł** | Nazwa widoczna dla użytkowników w interfejsie. |
 | **Wybierz typ pola** | Typ danych, na przykład String, Number, Amount, Date, Boolean, Currency, Dropdown, LOV, Barcode, User dropdown lub Group dropdown. **Nie można go zmienić po utworzeniu pola.** |
 | **Wybierz listę wartości** | Wymagane dla typu **Dropdown**: lista, która dostarcza opcje wyboru. |
-| **Barcode** i **Barcode Pattern** | Dla typu **Barcode**: typ kodu kreskowego i wzorzec do odczytu. Wzorzec jest wymagany. |
+| **Kod kreskowy** i **Wzór kodu kreskowego** | Dla typu **Barcode**: typ kodu kreskowego i wzorzec do odczytu. Wzorzec jest wymagany. |
 | **Włącz element opłat** | Opcjonalne. Mapuje pole na element kosztowy, aby kwota była przekazywana jako opłata. Po zaznaczeniu wymagane jest **Proszę wybrać mapowanie kosztów**. Zob. [Nowe pola z dodatkowymi opłatami](new-fields-with-charges.md). |
+
+<figure><img src="../../../../../.gitbook/assets/field-create-type-list-20261207-pl.png" alt="Okno Szczegóły pola dokumentu z otwartą listą Wybierz typ pola: Kwota, String, Data, Numer, Boolean, Waluta, Dropdown, LOV, Barcode, Rozwijana lista użytkownika i Grupa rozwijana"><figcaption><p>Lista typów pól.</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-dropdown-20261207-pl.png" alt="Okno Szczegóły pola dokumentu z typem Dropdown i dodatkowym polem Select List of Values"><figcaption><p>Typ <strong>Dropdown</strong> dodaje pole wyboru listy wartości (w interfejsie: Select List of Values).</p></figcaption></figure>
+
+<figure><img src="../../../../../.gitbook/assets/field-create-barcode-20261207-pl.png" alt="Okno Szczegóły pola dokumentu z typem Barcode i dodatkowymi polami Kod kreskowy oraz Wzór kodu kreskowego"><figcaption><p>Typ <strong>Barcode</strong> dodaje pola <strong>Kod kreskowy</strong> i <strong>Wzór kodu kreskowego</strong>.</p></figcaption></figure>
 
 Typy **User dropdown** i **Group dropdown** są zapisywane jako pola tekstowe, które oferują użytkowników lub grupy użytkowników do wyboru.
 

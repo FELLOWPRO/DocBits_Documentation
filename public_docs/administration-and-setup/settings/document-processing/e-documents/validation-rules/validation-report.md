@@ -1,22 +1,20 @@
 # Rapporto di convalida
 
-> In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.
-
 Quando DocBits rifiuta una fattura elettronica, puoi leggere esattamente il perché. Il **rapporto di convalida** elenca ogni risultato in linguaggio semplice, ti dice cosa correggere e mostra il passo successivo. Lo apri dal documento, non dalle impostazioni. La schermata in cui lo trovi è descritta in [La schermata di errore per una fattura elettronica rifiutata](validation-error-screen.md).
 
 Questa pagina è per chi elabora le fatture. Gli amministratori impostano le regole nella pagina [Validazione della fattura elettronica](./) e scelgono per ogni tipo di documento se un controllo non superato blocca la fattura, vedi [Validazione per ogni tipo di documento](validation-per-document-type.md).
 
 ## Quando un documento riceve un errore
 
-Se la validazione è **on** e **blocking** per il tipo di documento, una fattura con un risultato bloccante passa allo stato **Error**. Una fattura rifiutata dal validatore stesso porta invece lo stato dedicato di validazione e-invoice, vedi [La schermata di errore di una e-invoice rifiutata](validation-error-screen.md). Apri il documento dal cruscotto. La vista di errore mostra l'XML a sinistra e il motivo a destra.
+Se la validazione è **on** e **blocking** per il tipo di documento, una fattura con un risultato bloccante passa allo stato **Error**. Una fattura rifiutata dal validatore stesso porta invece lo stato dedicato di validazione e-invoice, vedi [La schermata di errore per una fattura elettronica rifiutata](validation-error-screen.md). Apri il documento dal cruscotto. La vista di errore mostra l'XML a sinistra e il motivo a destra.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-it.png" alt="The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names."><figcaption><p>Schermata di errore di una fattura di esempio interamente fittizia. In questa versione alcuni testi dell’interfaccia possono essere ancora in inglese o tradotti in modo errato. La guida ne spiega il significato; le schermate mostrano l’interfaccia originale.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-it.png" alt="La vista di errore: l'XML della fattura e il primo risultato bloccante con un passo successivo. Fattura di esempio con nomi fittizi."><figcaption><p>Schermata di errore di una fattura di esempio interamente fittizia.</p></figcaption></figure>
 
 La scheda a destra indica il livello che ha rifiutato la fattura (ad esempio **L3 · Business Rules**), il codice della regola (ad esempio `BR-CO-26`), una breve spiegazione e un **Next step**. Seleziona **View validation details** per aprire il rapporto completo.
 
 ## Leggere il rapporto
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-it.png" alt="The top of the report: file data, the verdict and the result for each level"><figcaption><p>Rapporto della fattura fittizia con i dati del file e l’esito.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-top-it.png" alt="La parte alta del rapporto: dati del file, verdetto e risultato per ogni livello"><figcaption><p>Rapporto della fattura fittizia con i dati del file e l’esito.</p></figcaption></figure>
 
 Il rapporto inizia con i dati del file:
 
@@ -51,7 +49,7 @@ La tabella **Result per level** mostra quanti errori, avvertenze e informazioni 
 
 ## I risultati
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-it.png" alt="Each finding has a code, a level, a text you can read and a hint how to fix it"><figcaption><p>Ogni esito ha un codice, un livello, un testo leggibile e un'indicazione su come correggerlo.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-findings-it.png" alt="Ogni risultato ha un codice, un livello, un testo leggibile e un'indicazione su come correggerlo"><figcaption><p>Ogni esito ha un codice, un livello, un testo leggibile e un'indicazione su come correggerlo.</p></figcaption></figure>
 
 Ogni risultato è una riga:
 

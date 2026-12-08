@@ -6,7 +6,7 @@ Open the tab **Change log** next to **Rules and policy**. Use it to find out who
 
 Two filters narrow the list: **Filter by rule** and **User**. They filter only the page that is loaded (50 entries), not the whole log.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-change-log-en-20261104.png" alt="Excerpt from the change log. User details are hidden."><figcaption><p>Excerpt from the change log. User details are hidden.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-change-log-20261207.png" alt="The Change log tab with the filters Filter by rule and User and the columns When, Who, Rule, From to To and Action. User names are replaced."><figcaption><p>The Change log tab. User names are replaced by neutral labels.</p></figcaption></figure>
 
 | Column        | What it shows                                                                           |
 | ------------- | --------------------------------------------------------------------------------------- |

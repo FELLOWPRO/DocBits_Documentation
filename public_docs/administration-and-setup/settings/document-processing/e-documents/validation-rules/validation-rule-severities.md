@@ -2,7 +2,7 @@
 
 Every validation rule has a severity. You can change the severity of each rule for your organisation, for example to tolerate a minor formatting issue of a good supplier. This page belongs to [E-Invoice Validation](./). Only organisation administrators can change the severities.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-rule-table.png" alt="The full rule table with per-rule severity setting"><figcaption><p>The full rule table with per-rule severity setting</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-severity-legend-20261207.png" alt="The card What do these severities mean followed by the rule table with filters, the reset link and the Severity dropdown per rule"><figcaption><p>The severity explanation and the rule table with a Severity dropdown per rule.</p></figcaption></figure>
 
 ## The rule table
 

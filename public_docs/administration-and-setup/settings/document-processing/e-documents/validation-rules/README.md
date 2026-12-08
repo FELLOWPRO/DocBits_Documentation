@@ -10,7 +10,7 @@ The page has two tabs: **Rules and policy** (all settings) and **Change log** (w
 
 ## What is on this page
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-en-20261104.png" alt="Validation and blocking per document type"><figcaption><p>Validation and blocking per document type.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207.png" alt="E-Invoice Validation page, tab Rules and policy, with the table Validation for each document type and the Enabled and Blocking switches"><figcaption><p>Validation and blocking per document type.</p></figcaption></figure>
 
 The tab **Rules and policy** contains, from top to bottom: the table **Validation for each document type**, the card **Validation Setup**, the cards **Accepted XRechnung versions** and **Accepted ZUGFeRD / Factur-X profiles**, the explanation **What do these severities mean?**, and the rule table with all rules.
 

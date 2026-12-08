@@ -1,10 +1,12 @@
-# Exportkonfiguration für das Lieferantenportal
+# Exportkonfiguration für das Lieferantenportal für M3
+
+Diese Seite beschreibt das **Anlegen und Ändern von Lieferanten in Infor M3**. Für die anderen Systeme siehe [Lieferantenportal und Infor LN](export-configuration-for-supplier-portal-for-ln.md) und [Lieferantenportal und Infor CSD](export-configuration-for-supplier-portal-for-csd.md). Deren Rechnungsanbindungen und das Zurückschreiben von Lieferantenstammdaten sind getrennte Datenflüsse. Das M3-MI-Beispiel unten ist keine gemeinsame LN-/CSD-Lieferantenvorlage.
 
 <figure><img src="../../../.gitbook/assets/supplier_export_configuration-de.png" alt="Exportkonfiguration für Lieferanten"><figcaption><p>Deutsche Exportkonfiguration mit ION- und IDM-Mapping. Der Editor ist in diesem Beispiel leer; es wurde keine Konfiguration gespeichert.</p></figcaption></figure>
 
 ## Übersicht
 
-Wenn sich ein Lieferant im Lieferantenportal registriert oder seine Daten ändert, kann DocBits den Lieferanten in Ihrem ERP-System anlegen oder aktualisieren. Die **Exportkonfiguration** legt fest, wie das geschieht: welches ERP-Programm aufgerufen wird, welches Portalfeld in welches ERP-Feld geschrieben wird und welche festen oder berechneten Werte ergänzt werden. Die Konfiguration ist eine JSON-Datei und wird daher meist von einem Integrationsberater oder einem DocBits-Administrator vorbereitet, der sowohl die Portalfelder als auch die ERP-Felder kennt. Die Beispiele auf dieser Seite verwenden die Schnittstellen von Infor ERP (Programm `CRS620MI`).
+Wenn sich ein Lieferant im Lieferantenportal registriert oder seine Daten ändert, kann DocBits den Lieferanten in Ihrem ERP-System anlegen oder aktualisieren. Die **Exportkonfiguration** legt fest, wie das geschieht: welches ERP-Programm aufgerufen wird, welches Portalfeld in welches ERP-Feld geschrieben wird und welche festen oder berechneten Werte ergänzt werden. Die Konfiguration ist eine JSON-Datei und wird daher meist von einem Integrationsberater oder einem DocBits-Administrator vorbereitet, der sowohl die Portalfelder als auch die ERP-Felder kennt. Die Beispiele auf dieser Seite verwenden die Schnittstellen von Infor M3 (Programm `CRS620MI`).
 
 Öffnen Sie sie unter **Einstellungen → Lieferanteneinstellungen → Exportkonfiguration**. Die Seite steht Administratoren zur Verfügung.
 

@@ -20,14 +20,14 @@ Meer over modules vindt u onder [Module](../../administration-and-setup/settings
 
 Zodra de module actief is, gaat u naar **Instellingen → Documentverwerking → Stamgegevens opzoeken**. Klik in de lijst met stamgegevensgroepen links op het **tandwielpictogram** naast **ERP API-gegevens** om het dialoogvenster **Custom Master Data** te openen. Het plusteken naast **Geïmporteerd** is bedoeld voor CSV-uploads, niet voor API-eindpunten.
 
-<figure><img src="../../.gitbook/assets/site-extra-master-data-overview-nl.png" alt="Stamgegevens opzoeken: gegevensbronnen en leverancierstabel met afgeschermde waarden."><figcaption><p>Stamgegevens opzoeken: het tandwielpictogram naast ERP API-gegevens opent het dialoogvenster Custom Master Data</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/master-data-overview-20261207-nl.png" alt="Stamgegevens opzoeken: gegevensgroepen met het tandwielpictogram naast ERP API-gegevens, links, en de tabel Leverancier rechts"><figcaption><p>Stamgegevens opzoeken: het tandwielpictogram naast ERP API-gegevens opent het dialoogvenster Aangepaste stamgegevens</p></figcaption></figure>
 
-Het dialoogvenster toont uw tabellen met aangepaste stamgegevens met hun **Name**, **Mode**, **Method** en **Body Type** en biedt twee manieren om een nieuwe toe te voegen:
+Het dialoogvenster toont uw tabellen met aangepaste stamgegevens met hun **Naam**, **Mode**, **Methode** en **Lichaamstype** en biedt twee manieren om een nieuwe toe te voegen:
 
-- **Create Template**: definieer een herbruikbare voorinstelling die u kunt kiezen bij het aanmaken van eindpunten.
-- **Create Endpoint**: koppel een stamgegevenstabel die DocBits vanuit uw API vult.
+- **Sjabloon maken**: definieer een herbruikbare voorinstelling die u kunt kiezen bij het aanmaken van eindpunten.
+- **Eindpunt maken**: koppel een stamgegevenstabel die DocBits vanuit uw API vult.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="Dialoogvenster Custom Master Data met de knoppen Create Template en Create Endpoint en de lijst met bestaande eindpunten" width="375"><figcaption><p>Het dialoogvenster Custom Master Data met Create Template en Create Endpoint</p></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-nl.png" alt="Dialoogvenster Aangepaste stamgegevens met de knoppen Sjabloon maken en Eindpunt maken en de lijst met bestaande eindpunten"><figcaption><p>Het dialoogvenster Aangepaste stamgegevens met Sjabloon maken en Eindpunt maken</p></figcaption></figure>
 
 Elke bestaande verbinding heeft vier rijacties:
 
@@ -40,7 +40,7 @@ Elke bestaande verbinding heeft vier rijacties:
 
 ## Een sjabloon maken
 
-Klik op **Create Template** om een voorinstelling te definiëren die u voor meerdere eindpunten kunt hergebruiken. Sjablonen worden beheerd op de pagina **Create Preset** (**Instellingen → Stamgegevens opzoeken → Create Preset**).
+Klik op **Sjabloon maken** om een voorinstelling te definiëren die u voor meerdere eindpunten kunt hergebruiken. Sjablonen worden beheerd op de pagina **Create Preset** (**Instellingen → Stamgegevens opzoeken → Create Preset**).
 
 De eerste stap is **Select Preset**: kies of de voorinstelling het **ION API**-bestand van uw organisatie of **OAUTH2** gebruikt. Bij ION API uploadt u in het volgende scherm het ION API-JSON-bestand van de organisatie; bij OAUTH2 voert u de inloggegevens in bij het configureren van de voorinstelling.
 
@@ -61,7 +61,7 @@ Ga verder met **Select Tabledata Path** en **Create Table with Response** zoals 
 
 ## Een eindpunt maken
 
-Klik op **Create Endpoint** om een stamgegevenstabel te koppelen. De wizard heeft vier stappen.
+Klik op **Eindpunt maken** om een stamgegevenstabel te koppelen. De wizard heeft vier stappen.
 
 ### Stap 1: Select Preset
 

@@ -1,67 +1,93 @@
 ---
-description: Como importar dados mestres diretamente no DocBits.
+description: Configurar um modelo de dados mestres personalizado ou um endpoint de API no DocBits.
 ---
 
 # Dados Mestres Personalizados
 
-#### Ativar os dados mestres personalizados <a href="#activating-custom-master-data" id="activating-custom-master-data"></a>
+Os Dados Mestres Personalizados (inglês: Custom Master Data) permitem ligar o DocBits a um dos seus próprios endpoints de API e usar os dados devolvidos como dados mestres — por exemplo a sua própria tabela de fornecedores ou de artigos — a par dos dados que o DocBits mantém por si. Antes de começar, prepare com o administrador de integração o URL da API, os dados de autenticação e um exemplo de resposta.
 
-No painel, acesse Configurações → Processamento de documentos → Módulo.
+## Ativar os Dados Mestres Personalizados
 
-![](<../../.gitbook/assets/DocBits_CMD_1 (1).png>)
+Os Dados Mestres Personalizados são um módulo. Para os ativar, aceda a **Configurações → Processamento de Documentos → Módulos → Document Integration** e ative o interruptor **Custom Master Data** na secção **Document type configuration**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-pt.png" alt="Módulos de integração de documentos: scripts, digitalização, códigos de barras e dados mestre personalizados. A etiqueta Select do seletor de códigos de barras mantém-se em inglês na versão ilustrada."><figcaption><p>Módulos de integração de documentos: scripts, digitalização, códigos de barras e dados mestre personalizados. A etiqueta Select do seletor de códigos de barras mantém-se em inglês na versão ilustrada.</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/site-extra-modules-document-integration-pt.png" alt="Módulos de integração de documentos: scripts, digitalização, códigos de barras e dados mestres personalizados. A etiqueta Select do seletor de códigos de barras mantém-se em inglês na versão ilustrada."><figcaption><p>O interruptor Custom Master Data na secção Document type configuration de Document Integration</p></figcaption></figure></div>
 
-Em Módulo, ative os dados mestres personalizados (Custom Master Data) clicando no controle deslizante, como mostrado abaixo.
+Para mais informações sobre os módulos, consulte [Módulos](../../administration-and-setup/settings/document-processing/module/README.md).
 
-<div align="left"></div>
+## Abrir a caixa de diálogo Custom Master Data
 
-#### Visão geral da funcionalidade <a href="#feature-overview" id="feature-overview"></a>
+Com o módulo ativo, aceda a **Configurações → Processamento de Documentos → Pesquisar Dados Mestres**. Na lista de grupos de dados mestres, à esquerda, clique no ícone de **definições** junto a **Dados da API do ERP** para abrir a caixa de diálogo **Custom Master Data**. O ícone de mais junto a **Importado** serve para carregar ficheiros CSV, não para endpoints de API.
 
-Para adicionar seus próprios dados mestres ao DocBits, acesse Master Data Lookup em Configurações.
+<div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-pt.png" alt="Página Pesquisar Dados Mestres com a lista de grupos de dados mestres à esquerda"><figcaption><p>Pesquisar Dados Mestres — o ícone de definições junto a Dados da API do ERP abre a caixa de diálogo Custom Master Data</p></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../.gitbook/assets/site-extra-master-data-overview-pt.png" alt="Consulta de dados mestre: fontes e tabela de fornecedores com valores ocultos."><figcaption><p>Consulta de dados mestre: fontes e tabela de fornecedores com valores ocultos.</p></figcaption></figure></div>
+A caixa de diálogo lista as suas tabelas de dados mestres personalizados com **Name**, **Mode**, **Method** e **Body Type**, e oferece duas formas de adicionar uma nova:
 
-Clique em “Custom Master Data”.
+- **Create Template** — define uma predefinição reutilizável que pode escolher ao criar endpoints.
+- **Create Endpoint** — liga uma tabela de dados mestres que o DocBits preenche a partir da sua API.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_5.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="Caixa de diálogo Custom Master Data com os botões Create Template e Create Endpoint e a lista de endpoints existentes" width="375"><figcaption><p>A caixa de diálogo Custom Master Data com Create Template e Create Endpoint</p></figcaption></figure></div>
 
-Em seguida, você pode optar por criar um Template (modelo) ou um Endpoint.
+Cada ligação existente tem quatro ações de linha:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_6.png" alt="" width="375"><figcaption></figcaption></figure></div>
+* **Edit** abre a configuração do endpoint.
+* **Trigger Endpoint** executa a chamada à API imediatamente, em vez de esperar pela próxima consulta automática.
+* **Clear data** elimina todos os registos do conjunto de dados, incluindo registos de outras fontes, como um carregamento CSV. A configuração do endpoint é mantida, pelo que pode acioná-lo novamente; até lá, as consultas que usam o conjunto de dados não devolvem resultados.
+* **Delete** remove a ligação do DocBits. A fonte de dados do seu lado não é alterada.
 
-#### Criar um template <a href="#create-a-template" id="create-a-template"></a>
+## Criar um template
 
-A primeira etapa é escolher entre usar o arquivo de API ION da sua organização ou usar OAuth2 e informar os dados necessários.
+Clique em **Create Template** para definir uma predefinição que pode reutilizar em vários endpoints. Os templates são geridos na página **Create Preset** (**Configurações → Pesquisar Dados Mestres → Create Preset**).
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="" width="375"><figcaption></figcaption></figure></div>
+O primeiro passo é **Select Preset**: escolha se a predefinição deve usar o ficheiro **ION API** da sua organização ou **OAUTH2**. Com ION API, carrega o ficheiro JSON ION API da organização no ecrã seguinte; com OAUTH2, introduz as credenciais ao configurar a predefinição.
 
-Em seguida, vamos configurar as predefinições. Aqui você informará o nome da tabela de dados mestres e a URL da chamada de API.
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_7.png" alt="Página Create Preset com o passo Select Preset a oferecer ION API e OAUTH2" width="375"><figcaption><p>Create Preset — Select Preset: ION API ou OAUTH2</p></figcaption></figure></div>
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+No passo **Configure Preset**, atribua um nome à predefinição sem espaços, escolha o tipo de corpo e o método do pedido, e introduza o URL base e o URL da chamada à API. Os restantes separadores descrevem a própria chamada:
 
-Depois, você precisará informar o caminho JSON usando a notação de pontos. Para mais informações sobre a notação de pontos, clique [aqui](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+- **Params** — parâmetros de consulta como pares chave/valor.
+- **Headers** — campos de cabeçalho HTTP como pares chave/valor.
+- **Authorization** — o tipo de autenticação e os respetivos dados JSON; o campo de carregamento aceita um ficheiro JSON de autenticação.
+- **Body** — o corpo do pedido, enviado nos métodos que o utilizam.
 
-Por fim, você precisará mapear os dados para as colunas que deseja criar, como no exemplo abaixo.
+Continue com **Select Tabledata Path** e **Create Table with Response**, como descrito abaixo para um endpoint, e termine com **Done**. A predefinição guardada aparece depois no passo **Select Preset** do assistente de endpoints.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+## Criar um endpoint
 
-Depois disso, clique em Concluído (Done) para que os novos dados mestres sejam criados e preenchidos.
+Clique em **Create Endpoint** para ligar uma tabela de dados mestres. O assistente tem quatro passos.
 
-#### Criar um endpoint <a href="#create-an-endpoint" id="create-an-endpoint"></a>
+### Passo 1 — Select Preset
 
-A primeira etapa é escolher entre usar o arquivo de API ION da sua organização, usar OAuth2 ou deixar essa opção em branco e informar os dados necessários.
+Escolha o ponto de partida: **Blank** para configurar tudo por si, **ION API** para preencher previamente a autenticação a partir do ficheiro ION API da sua organização, **OAUTH2** para preencher previamente a autenticação OAuth2, ou um dos seus templates guardados.
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="" width="375"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_10.png" alt="Página Create com o passo Select Preset a oferecer Blank, ION API, OAuth2 e templates guardados" width="375"><figcaption><p>Create Endpoint — Select Preset: Blank, ION API, OAuth2 ou um template guardado</p></figcaption></figure></div>
 
-Em seguida, vamos configurar as predefinições. Aqui você informará o nome da tabela de dados mestres e a URL da chamada de API.
+### Passo 2 — Configure API Endpoint
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="" width="375"><figcaption></figcaption></figure></div>
+Introduza um **Endpoint Name** sem espaços; este nome passa a ser o nome da sua tabela de dados mestres.
 
-Depois, você precisará informar o caminho JSON usando a notação de pontos. Para mais informações sobre a notação de pontos, clique [aqui](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+Ative **Dynamic Lookup Population Based on Document Fields** se a consulta deve depender do documento em processamento. O DocBits preenche então marcadores na chamada à API — no URL, nos parâmetros de consulta ou nos cabeçalhos — com valores do documento atual, de modo que a chamada possa devolver dados que correspondam a esse documento.
 
-Por fim, você precisará mapear os dados para as colunas que deseja criar, como no exemplo abaixo.
+Selecione o **Body Type** e o **Method** da chamada e introduza o **Base URL**. Os separadores abaixo descrevem a chamada:
 
-<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="" width="375"><figcaption></figcaption></figure></div>
+- **Params** — parâmetros de consulta como pares chave/valor; com a população dinâmica da consulta, os valores podem provir de campos do documento.
+- **Headers** — campos de cabeçalho HTTP como pares chave/valor, adicionados com **Add New**.
+- **Authorization** — o tipo de autenticação e os respetivos dados JSON. Os tipos disponíveis dependem da predefinição selecionada.
+- **Body** — o corpo do pedido nos métodos que o enviam. **Beautify** formata o JSON para facilitar a leitura.
 
-Depois disso, clique em Concluído (Done) para que os novos dados mestres sejam criados e preenchidos.
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_8.png" alt="Passo Configure API Endpoint com Endpoint Name, Dynamic Lookup Population Based on Document Fields, Body Type, Method, Base URL e os separadores Params, Headers, Authorization e Body" width="375"><figcaption><p>Create Endpoint — Configure API Endpoint</p></figcaption></figure></div>
+
+Use **Continue** para avançar; **Back** regressa ao passo anterior sem perder as suas entradas.
+
+### Passo 3 — Select Tabledata Path
+
+Introduza o **JSON path**, em notação de pontos, do campo da resposta da API que contém os dados da tabela. A página mostra a resposta da API ao lado dos dados extraídos, para que possa verificar se o caminho seleciona as entradas corretas. Para mais informações sobre a notação de pontos, consulte [Writing JSONPath expressions](https://docs.hevodata.com/sources/engg-analytics/streaming/rest-api/writing-jsonpath-expressions/).
+
+### Passo 4 — Create Table with Response
+
+Mapeie os valores da resposta para as colunas que pretende criar: introduza um nome para a coluna e o valor correspondente da resposta e clique em **Add**. Use **Test Extraction** para verificar se o DocBits lê os valores esperados antes de guardar.
+
+Por fim, clique em **Done** para que a sua nova tabela de dados mestres seja criada e preenchida.
+
+<div align="left"><figure><img src="../../.gitbook/assets/DocBits_CMD_9.png" alt="Mapeamento dos valores da resposta para as colunas da tabela" width="375"><figcaption><p>Create Table with Response — mapear os valores da resposta para colunas</p></figcaption></figure></div>
+
+Para ajuda na procura e utilização dos dados mestres após a configuração, consulte [Pesquisar Dados Mestres](../../administration-and-setup/settings/document-processing/master-data-lookup.md).

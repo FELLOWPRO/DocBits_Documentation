@@ -13,7 +13,7 @@
 3. 将一份 PDF 拖入对话框，或使用上传字段选择它。
 4. 等待结果。
 
-<figure><img src="../../../../../.gitbook/assets/site-extra-model-training-overview-zh.png" alt="Train Model 页面：训练文档列表上方有 Import、Train model 和 Test classification 按钮"><figcaption><p>Test classification 按钮位于 Train model 旁边。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/model-training-test-success-20261207-zh.png" alt="测试分类对话框，显示上传的文件 invoice-demo.pdf 以及结果：状态 Success，文档类型 INVOICE 及其得分，文档区域设置 de_DE 及其得分"><figcaption><p>成功的测试会显示状态、文档类型和来源及其得分。</p></figcaption></figure>
 
 ## 读取结果
 
@@ -24,6 +24,8 @@
 | **Doc Locale** 和 **Doc Locale Score** | DocBits 找到的来源（国家或语言）及其置信度（百分比）。仅在 **Success** 时显示。 |
 
 对于 **Failed**，DocBits 只显示徽章，不显示找到了哪种文档类型，也不显示任何分数。测试使用的是您组织当前的分类，包括其分类规则，而不仅是训练过的模型。
+
+<figure><img src="../../../../../.gitbook/assets/model-training-test-failed-20261207-zh.png" alt="测试分类对话框，显示上传的文件 recipe-demo.pdf，状态旁仅有红色的 Failed 徽章，没有文档类型或得分"><figcaption><p>失败的测试只显示 <strong>Failed</strong> 徽章。</p></figcaption></figure>
 
 一次成功的测试并不能保证之后每份文档都有相同的结果。请测试多份文档，包括不同的供应商和布局，并记下哪些失败。
 

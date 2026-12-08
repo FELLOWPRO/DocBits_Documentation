@@ -10,17 +10,17 @@ Zmień listę, gdy zmieniają się Twoje dane podstawowe, na przykład gdy wprow
 
 ## Jak uzyskać dostęp
 
-Otwórz **Ustawienia → Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), rozwiń **Lookup Master Data** i wybierz **Listy wartości**.
+Otwórz **Ustawienia → Przetwarzanie dokumentów** (grupa na pasku bocznym **Przetwarzanie dokumentów**), rozwiń **Wyszukaj dane główne** i wybierz **Listy wartości**.
 
 Użyj pola **Wyszukaj listy** w lewym panelu, aby znaleźć listę, a następnie wybierz jej nazwę. Jej wpisy pojawią się po prawej stronie. Liczba obok nazwy listy pokazuje liczbę wczytanych wpisów. Ikona folderu z gwiazdką oznacza listę zdefiniowaną przez system.
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1-pl.png" alt="Listy wartości z ukrytymi skonfigurowanymi nazwami."><figcaption><p>Znajdź i wybierz listę w lewym panelu, aby otworzyć jej wpisy. W tym przeglądzie skonfigurowane nazwy list są ukryte.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-36-selected-system-list-pl-20261031.png" alt="Wybrana lista systemowa otwiera tabelę wartości. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz. Wartości i własne nazwy są ukryte; nazwy list systemowych, takie jak ISO Currency, są istniejącymi danymi."><figcaption><p>Wybranie istniejącej listy otwiera tabelę wpisów. A-Z i Z-A sortują wartości; Dodaj wiersz otwiera formularz nowego wpisu. Pasek narzędzi oferuje też <strong>Import CSV</strong> (zobacz poniżej).</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/list-of-values-toolbar-20261207-pl.png" alt="Wybrana lista Invoice Type w lewym panelu; pasek narzędzi z opcjami Sortuj według: Wartość, A-Z, Z-A, Importuj CSV i Dodaj wiersz nad tabelą z kolumnami Wartość, Podorganizacja, Synonimy, Język i Etykieta"><figcaption><p>Wybranie listy otwiera tabelę wpisów. Pasek narzędzi oferuje <strong>Sortuj według: Wartość</strong> z opcjami <strong>A-Z</strong> i <strong>Z-A</strong>, <strong>Importuj CSV</strong> oraz <strong>Dodaj wiersz</strong> (zobacz poniżej).</p></figcaption></figure>
 
 ### Tabela wpisów
 
-Pasek narzędzi nad tabelą oferuje **Sort by: Value** z opcjami **A-Z** i **Z-A**, **Import CSV** oraz **Dodaj wiersz**. Tabela ma kolumny **Wartość**, **Podorganizacja**, **Synonimy**, **Język** i **Etykieta** oraz menu **Akcje** dla każdego wiersza.
+Pasek narzędzi nad tabelą oferuje **Sortuj według: Wartość** z opcjami **A-Z** i **Z-A**, **Importuj CSV** oraz **Dodaj wiersz**. Tabela ma kolumny **Wartość**, **Podorganizacja**, **Synonimy**, **Język** i **Etykieta** oraz menu **Akcje** dla każdego wiersza.
 
 - Wybierz nagłówek **Wartość**, **Podorganizacja** lub **Synonimy**, aby posortować według tej kolumny.
 - Przeciągnij nagłówek kolumny, aby zmienić kolejność kolumn. Kolejność jest zapamiętywana tylko w Twojej przeglądarce, więc nie zmienia się dla innych użytkowników.
@@ -66,15 +66,18 @@ Dla wpisu utworzonego przez Twoją organizację menu **Akcje** wiersza zawiera *
 
 ## Import wartości z pliku CSV
 
-Użyj **Import CSV**, aby dodać lub zaktualizować wiele wpisów w wybranej liście naraz, zamiast wprowadzać je pojedynczo przez **Dodaj wiersz**. Używaj go do początkowego wczytania dużej listy danych podstawowych lub do regularnych zbiorczych aktualizacji z innego systemu.
+Użyj **Importuj CSV**, aby dodać lub zaktualizować wiele wpisów w wybranej liście naraz, zamiast wprowadzać je pojedynczo przez **Dodaj wiersz**. Używaj go do początkowego wczytania dużej listy danych podstawowych lub do regularnych zbiorczych aktualizacji z innego systemu.
 
-1. Wybierz listę w lewym panelu i wybierz **Import CSV** na pasku narzędzi. Otworzy się okno **Import values from CSV** dla tej listy.
-2. Jeśli potrzebujesz wzoru, pobierz w oknie **Sample CSV: one language** lub **Sample CSV: multiple languages**.
-3. Wybierz **File** (plik `.csv`).
-4. Ustaw **Delimiter**. Domyślnie jest to `;`; dostępny jest też `,`. Wybierz ten, którego faktycznie używa Twój plik, w przeciwnym razie nagłówek nie zostanie rozpoznany.
-5. Opcjonalnie wybierz **Sub-Organization** (wyświetlane tylko wtedy, gdy Twoja organizacja ma podorganizacje), aby przypisać do niej importowane wpisy.
-6. W przypadku starego pliku jednojęzycznego z kolumną `label` ustaw **Language of the label column**. Domyślnie jest to angielski; nie jest to potrzebne dla plików z jedną kolumną na język.
-7. Wybierz **Import CSV**. Przycisk pozostaje nieaktywny, dopóki nie zostanie wybrany plik. **Close** zamyka okno bez importu.
+1. Wybierz listę w lewym panelu i wybierz **Importuj CSV** na pasku narzędzi. Otworzy się okno **Importuj wartości z CSV** dla tej listy.
+
+<figure><img src="../../../.gitbook/assets/list-of-values-import-csv-20261207-pl.png" alt="Okno Importuj wartości z CSV z linkami do przykładowych plików CSV, polami Plik, Rozgranicznik, Podorganizacja i Język kolumny label oraz przyciskami Zamknąć i Importuj CSV"><figcaption><p>Okno <strong>Importuj wartości z CSV</strong> dla wybranej listy. Nie wybrano pliku, a okno zamknięto bez importu.</p></figcaption></figure>
+
+2. Jeśli potrzebujesz wzoru, pobierz w oknie **Przykładowy CSV: jeden język** lub **Przykładowy CSV: wiele języków**.
+3. Wybierz **Plik** (plik `.csv`).
+4. Ustaw **Rozgranicznik**. Domyślnie jest to `;`; dostępny jest też `,`. Wybierz ten, którego faktycznie używa Twój plik, w przeciwnym razie nagłówek nie zostanie rozpoznany.
+5. Opcjonalnie wybierz **Podorganizacja** (wyświetlane tylko wtedy, gdy Twoja organizacja ma podorganizacje), aby przypisać do niej importowane wpisy.
+6. W przypadku starego pliku jednojęzycznego z kolumną `label` ustaw **Język kolumny label**. Domyślnie jest to angielski; nie jest to potrzebne dla plików z jedną kolumną na język.
+7. Wybierz **Importuj CSV**. Przycisk pozostaje nieaktywny, dopóki nie zostanie wybrany plik. **Zamknąć** zamyka okno bez importu.
 
 **Format pliku**
 

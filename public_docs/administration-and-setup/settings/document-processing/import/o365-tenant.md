@@ -24,9 +24,9 @@ Ograniczony dostęp do skrzynek przejrzyj z administratorem Exchange, korzystaj�
 
 ## 3. Skonfiguruj połączenie tenanta w DocBits
 
-Otwórz **Settings** → **Document Processing** → **Import** → **Email Import** w odpowiedniej organizacji DocBits i wybierz **New**.
+Otwórz **Ustawienia** → **Przetwarzanie dokumentów** → **Import** → **Importowanie wiadomości e-mail** w odpowiedniej organizacji DocBits i wybierz **Nowy**.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-overview-en-20261030.png" alt="Sekcja Email Import z przyciskiem New, kontrolką dziennika importu i nagłówkami tabeli; dane tabeli i wygenerowany adres przychodzący są zasłonięte."><figcaption><p>New otwiera kreator konfiguracji poczty. Istniejące dane tabeli i wygenerowany adres przychodzący są zasłonięte na tym obrazie dokumentacji.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/import-email-list-20261207-pl.png" alt="Karta Importowanie wiadomości e-mail z przyciskiem Nowy, przyciskiem dziennika importu i listą połączeń"><figcaption><p>Karta <strong>Importowanie wiadomości e-mail</strong>: <strong>Nowy</strong> uruchamia kreatora połączenia. Nazwy skrzynek i adresy to przykładowe wartości.</p></figcaption></figure>
 
 Wybierz **OAuth Office365 - Tenant** w polu **Protocol** i wybierz **Document Routing** dla zamierzonego miejsca docelowego. Wypełnij pola tenanta otrzymane od administratora:
 

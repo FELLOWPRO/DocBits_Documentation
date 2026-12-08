@@ -16,16 +16,16 @@ Więcej o modułach znajdziesz na stronie [Moduł](../../administration-and-setu
 
 ## Otwieranie okna Custom Master Data
 
-Gdy moduł jest aktywny, przejdź do **Settings → DOCUMENT PROCESSING → Lookup Master Data**. Na liście grup danych podstawowych po lewej stronie kliknij ikonę **ustawień** obok **ERP API Data**, aby otworzyć okno **Custom Master Data**. Ikona plus obok **Imported** służy do wczytywania plików CSV, a nie do punktów końcowych API.
+Gdy moduł jest aktywny, przejdź do **Ustawienia → Przetwarzanie dokumentów → Wyszukaj dane główne**. Na liście grup danych podstawowych po lewej stronie kliknij ikonę **ustawień** obok **Dane API ERP**, aby otworzyć okno **Niestandardowe dane główne**. Ikona plus obok **Importowany** służy do wczytywania plików CSV, a nie do punktów końcowych API.
 
 <figure><img src="../../.gitbook/assets/custom-master-data-lookup-en-20261012.png" alt="Strona Lookup Master Data z listą grup danych podstawowych po lewej stronie"><figcaption><p>Lookup Master Data — ikona ustawień obok ERP API Data otwiera okno Custom Master Data</p></figcaption></figure>
 
-Okno wyświetla Twoje tabele własnych danych podstawowych z kolumnami **Name**, **Mode**, **Method** i **Body Type** oraz oferuje dwa sposoby dodania nowej:
+Okno wyświetla Twoje tabele własnych danych podstawowych z kolumnami **Nazwa**, **Mode**, **Metoda** i **Typ Sylwetki** oraz oferuje dwa sposoby dodania nowej:
 
-- **Create Template** — zdefiniuj wielokrotnego użytku ustawienie wstępne, które możesz wybrać podczas tworzenia punktów końcowych.
-- **Create Endpoint** — połącz tabelę danych podstawowych, którą DocBits wypełnia z Twojego API.
+- **Utwórz szablon** — zdefiniuj wielokrotnego użytku ustawienie wstępne, które możesz wybrać podczas tworzenia punktów końcowych.
+- **Utwórz punkt końcowy** — połącz tabelę danych podstawowych, którą DocBits wypełnia z Twojego API.
 
-<figure><img src="../../.gitbook/assets/custom-master-data-actions-en-20261012.png" alt="Okno Custom Master Data z przyciskami Create Template i Create Endpoint oraz listą istniejących punktów końcowych"><figcaption><p>Okno Custom Master Data z przyciskami Create Template i Create Endpoint</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/custom-master-data-dialog-20261207-pl.png" alt="Okno Niestandardowe dane główne z przyciskami Utwórz szablon i Utwórz punkt końcowy oraz listą istniejących punktów końcowych"><figcaption><p>Okno Niestandardowe dane główne z przyciskami Utwórz szablon i Utwórz punkt końcowy</p></figcaption></figure>
 
 Każde istniejące połączenie ma cztery akcje w wierszu:
 

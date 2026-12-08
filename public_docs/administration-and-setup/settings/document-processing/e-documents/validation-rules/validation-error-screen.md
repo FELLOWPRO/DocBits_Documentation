@@ -1,7 +1,5 @@
 # O ecrã de erro de uma fatura eletrónica rejeitada
 
-> Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.
-
 Esta página destina-se a todos os que processam faturas; os administradores usam-na para ver o que os seus utilizadores veem quando uma verificação falha. Pertence a este local porque o seu conteúdo depende das definições de validação do tipo de documento.
 
 Quando carrega uma fatura eletrónica incorreta, o DocBits não a perde. O documento fica com o estado **Error** e o ecrã de erro diz-lhe o que está errado, onde, e o que fazer a seguir. Esta página mostra dois exemplos: um ficheiro XML que não está bem formado e uma fatura que viola uma regra de negócio.
@@ -14,7 +12,7 @@ Uma e-invoice rejeitada pelo validador tem o seu próprio estado de validação 
 
 Um fornecedor envia um ficheiro XML em que uma etiqueta de fecho não corresponde à etiqueta de abertura. O ficheiro não pode ser lido, por isso o DocBits para na primeira verificação, **L1 · Well-formedness**.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pt.png" alt="The error screen for a damaged XML file. The faulty line is marked in the XML."><figcaption><p>Ecrã de erro de um XML fictício com uma etiqueta de fecho danificada intencionalmente. Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-xml-malformed-pt.png" alt="O ecrã de erro de um ficheiro XML danificado. A linha com erro está assinalada no XML."><figcaption><p>O ecrã de erro de um ficheiro XML danificado. A linha com erro está assinalada no XML.</p></figcaption></figure>
 
 O ecrã tem dois lados:
 
@@ -23,7 +21,7 @@ O ecrã tem dois lados:
 
 Selecione **View validation details** para abrir o [relatório de validação](validation-report.md) completo.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-pt.png" alt="The report of the damaged file: one error at level 1 Syntax, with the technical message and the position"><figcaption><p>Relatório do ficheiro danificado: um erro no nível 1 Sintaxe, com a mensagem técnica e a posição</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-report-xml-malformed-pt.png" alt="O relatório do ficheiro danificado: um erro no nível 1 Sintaxe, com a mensagem técnica e a posição"><figcaption><p>Relatório do ficheiro danificado: um erro no nível 1 Sintaxe, com a mensagem técnica e a posição</p></figcaption></figure>
 
 O relatório indica a posição exata (aqui a linha 5, a coluna 4081) e dá a mensagem técnica do analisador de XML. Selecione **Show in XML** para saltar para essa linha. A dica **How to fix** diz-lhe para pedir ao remetente um ficheiro corrigido.
 
@@ -31,7 +29,7 @@ O relatório indica a posição exata (aqui a linha 5, a coluna 4081) e dá a me
 
 O XML está correto, mas falta um campo obrigatório. Por exemplo, o vendedor não pode ser identificado porque a fatura não contém identificador do vendedor, identificador de registo nem número de IVA (regra `BR-CO-26`). A correção é pedir ao fornecedor uma fatura que inclua pelo menos um deles.
 
-<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pt.png" alt="The error screen for a business-rule error: the layer L3 · Business Rules, the rule code and a next step"><figcaption><p>Ecrã de erro de uma fatura de exemplo inteiramente fictícia: a camada L3 · Business Rules, o código da regra e um passo seguinte</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pt.png" alt="O ecrã de erro de um erro de regra de negócio: a camada L3 · Business Rules, o código da regra e um passo seguinte"><figcaption><p>O ecrã de erro de um erro de regra de negócio: a camada L3 · Business Rules, o código da regra e um passo seguinte</p></figcaption></figure>
 
 O cartão indica a camada **L3 · Business Rules** e o código `BR-CO-26`. O relatório enumera todos os resultados da fatura, consulte [Relatório de validação](validation-report.md).
 

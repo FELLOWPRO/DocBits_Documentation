@@ -2,13 +2,17 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pt.mp4" %}
 
-A página **E-Invoice Validation** (**Settings → Document Processing → E-Documents → E-Invoice Validation**; anteriormente _Validation Rules_) controla como o DocBits valida as faturas eletrónicas recebidas. Baseia-se no conjunto de regras oficial **KoSIT XRechnung + ZUGFeRD** e em verificações adicionais do DocBits, e permite sobrepor a gravidade de cada regra para a sua organização.
+A página **E-Invoice Validation** controla como o DocBits valida as faturas eletrónicas recebidas, para que as faturas que infringem a norma não cheguem despercebidas ao seu processo de contabilização. Baseia-se no conjunto de regras oficial **KoSIT XRechnung + ZUGFeRD** e em verificações adicionais do DocBits, e permite ajustar a gravidade de cada regra para a sua organização. Abra-a em **Settings → Document Processing → E-Documents → E-Invoice Validation** (anteriormente _Validation Rules_). O grupo **E-Documents** da barra lateral contém também **Actions** e **Tax Code Mapping**.
+
+A página tem dois separadores: **Regras e políticas** (todas as definições) e **Registro de alterações** (quem alterou o quê). Apenas os administradores da organização alteram estas definições.
 
 > Esta página é para **faturas eletrónicas** (XRechnung, ZUGFeRD, Factur-X). Não é o mesmo que **Data Validation Rules**, que verificam campos extraídos dos documentos.
 
 ## O que existe nesta página
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-validation-settings-pt-20261104.png" alt="Validação e bloqueio por tipo de documento"><figcaption><p>Validação e bloqueio por tipo de documento.</p></figcaption></figure>
+
+O separador **Regras e políticas** contém, de cima para baixo: a tabela **Validation for each document type**, o cartão **Configuração de Validação**, os cartões **Accepted XRechnung versions** e **Accepted ZUGFeRD / Factur-X profiles**, a explicação **What do these severities mean?** e a tabela de regras com todas as regras.
 
 | Tópico | O que faz | Para quem |
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

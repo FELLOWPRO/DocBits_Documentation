@@ -1,7 +1,5 @@
 # Próximo passo e rejeitar um documento
 
-> Nesta versão, alguns textos da interface podem ainda estar em inglês ou ter traduções incorretas. A documentação explica o significado; as capturas mostram a interface sem alterações.
-
 Depois de ler o [relatório de validação](validation-report.md), o relatório diz-lhe o que fazer. Também pode rejeitar o documento.
 
 ## O que fazer a seguir

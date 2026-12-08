@@ -58,6 +58,7 @@
     * [Documenten samenvoegen](end-user-and-partner-section/end-user-section/dashboard/document-merging.md)
     * [Een PDF splitsen en pagina's ordenen](end-user-and-partner-section/end-user-section/dashboard/manual-pdf-splitting.md)
     * [Documentstatus](end-user-and-partner-section/end-user-section/dashboard/document-status.md)
+    * [Rijacties](end-user-and-partner-section/end-user-section/dashboard/row-actions.md)
     * [Documenten filteren](end-user-and-partner-section/end-user-section/dashboard/filtering-documents.md)
     * [Snel zoeken](end-user-and-partner-section/end-user-section/dashboard/quick-search.md)
     * [Smart Search Ranking](end-user-and-partner-section/end-user-section/dashboard/smart-search-ranking.md)

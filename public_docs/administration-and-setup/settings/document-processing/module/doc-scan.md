@@ -36,7 +36,7 @@ Inicie sesión en la página de acceso de DocBits para entrar en su panel.
 
 <figure><img src="../../../../.gitbook/assets/image (209).png" alt="Página de inicio de sesión de DocBits abierta desde el servicio local"><figcaption></figcaption></figure>
 
-Active Doc Scan en los ajustes, en Módulos.
+Active Doc Scan como administrador en **Settings → Document Processing → Module → Document Integration → Document Type**: active **Document scan**. Primero se abre un cuadro de suscripción; el interruptor permanece desactivado hasta que lo confirme. Solo los administradores de la organización pueden cambiar este ajuste. Sin el interruptor, el botón **Scan Document** no está disponible en el Dashboard.
 
 <figure><img src="../../../../.gitbook/assets/image (210).png" alt="Ajuste del módulo Doc Scan"><figcaption></figcaption></figure>
 

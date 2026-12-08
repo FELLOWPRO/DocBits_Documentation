@@ -14,11 +14,11 @@ Un administrador explica la opción del portal y la selección del plan, la prep
 
 ## Admin: activar el portal
 
-1. En Configuración, abra los módulos y seleccione **Integración de documentos**.
-2. Despliegue **Envío y proveedor** y active **Portal de proveedores**.
-3. Si aparece un diálogo de activación, revise el plan mostrado y confirme la activación que necesita.
+1. Vaya a **Ajustes → Procesamiento de documentos → Módulo → Integración de documentos** (grupo **Procesamiento de documentos** de la barra lateral).
+2. Despliegue la tarjeta **Envío y proveedor** y active **Portal de proveedores**.
+3. Al activarlo se abre un diálogo de suscripción. Revise el plan mostrado y confirme; el ajuste solo se guarda después de que confirme. Al desactivarlo se guarda directamente.
 
-<figure><img src="../../../.gitbook/assets/dbdc-49-module-es-20261031.png" alt="Vista real de Dev en español, Envío y proveedor: Portal de proveedores ya está activado en esta organización de prueba. El interruptor no se cambió para la captura."><figcaption><p>Vista real de Dev en español, Envío y proveedor: Portal de proveedores ya está activado en esta organización de prueba. El interruptor no se cambió para la captura.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-49-module-es-20261031.png" alt="Vista real de Dev en español, Envío y proveedor: Portal de proveedores ya está activado en esta organización de prueba. El interruptor no se cambió para la captura."><figcaption><p>La opción Portal de proveedores ya está activada en este ejemplo. El interruptor controla la disponibilidad para la organización; no envía ninguna invitación ni registra a ningún proveedor.</p></figcaption></figure>
 
 ## Admin: configurar el portal
 

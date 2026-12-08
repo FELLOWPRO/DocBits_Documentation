@@ -56,11 +56,11 @@ El **Enrutamiento de documentos** decide adónde van los documentos importados: 
 
 ### Método 2 — Reenviar correos a DocBits (Correos entrantes)
 
-Este método requiere que primero esté activado el módulo **Correos entrantes**. Vaya a **Configuración → Procesamiento de documentos → Módulo**, abra la sección **Tipo de documento**, busque **Correos entrantes** y active el interruptor.
+Este método requiere que primero esté activado el interruptor **Inbound Emails**. Vaya a **Settings → Document Processing → Module → Document Integration**, abra la tarjeta **Document Type**, busque **Inbound Emails** y active el interruptor. El interruptor se guarda al instante.
 
-<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Activación del módulo Correos entrantes"><figcaption><p>Active <strong>Correos entrantes</strong> en Configuración → Procesamiento de documentos → Módulo.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/inbound_emails_1.png" alt="Activación del interruptor Inbound Emails"><figcaption><p>Active <strong>Inbound Emails</strong> en Settings → Document Processing → Module → Document Integration.</p></figcaption></figure>
 
-Una vez activado, aparece una sección **Correos entrantes** en **Configuración → Procesamiento de documentos → Importar**. Contiene todo lo necesario para recibir documentos reenviados:
+Una vez activado, aparece una sección **Inbound Emails** en **Settings → Document Processing → Import**. Contiene todo lo necesario para recibir documentos reenviados:
 
 <figure><img src="../../../../.gitbook/assets/inbound_emails_forward.png" alt="Sección Correos entrantes: dirección de importación, remitentes predefinidos y dirección de notificación de fallos"><figcaption><p>La sección Correos entrantes: su dirección de importación, la lista de remitentes predefinidos y la dirección de notificación de fallos.</p></figcaption></figure>
 

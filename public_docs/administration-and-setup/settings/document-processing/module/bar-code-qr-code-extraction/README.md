@@ -1,27 +1,23 @@
 # Extracción de Códigos de Barras / QR
 
-{% hint style="info" %}
-**Relacionado:** Para leer manualmente un valor de código de barras/QR al validar un documento y asignarlo a un campo, consulte [Asignación por código de barras](../barcode-assignment.md).
-{% endhint %}
-
 ## **Descripción general**
 
 Este módulo extrae información de **códigos de barras y códigos QR** incrustados en los documentos durante el procesamiento. Un único interruptor activa la extracción de ambos tipos de código. Los valores extraídos pueden utilizarse para la conciliación, la validación y la exportación, para asignar un valor a un campo y para dividir escaneos de varias páginas en documentos independientes.
 
+{% hint style="info" %}
+**Relacionado:** Para leer manualmente un valor de código de barras/QR al validar un documento y asignarlo a un campo, consulte [Asignación por código de barras](../barcode-assignment.md).
+{% endhint %}
+
 ## Cómo habilitar la Extracción de Códigos de Barras / QR
 
-Siga estos pasos para activar la función:
+Para activar la función Bar-Code / QR Code Extraction, siga estos pasos:
 
-1. **Abra Ajustes**:
-   * Desde el panel, vaya a **Ajustes**.
-   * Seleccione **Procesamiento de documentos** (grupo **Procesamiento de documentos** de la barra lateral) y después **Módulo**.
-2. **Habilite la función**:
-   * Desplácese hasta la opción **Extracción de Códigos de Barras / QR**.
-   *   Mueva el interruptor para activar la extracción.\
-       \
-
-
-       <figure><img src="../../../../../.gitbook/assets/image (445).png" alt=""><figcaption></figcaption></figure>
+1. **Abra Settings**:
+   * Desde el Dashboard, vaya a **Settings**.
+   * Seleccione **Document Processing** (grupo **Document Processing** de la barra lateral), después **Module** y abra **Document Integration**.
+2. **Active la función**:
+   * En la tarjeta **Document Type**, localice la opción **Bar-Code/QR Code extraction**.
+   * Mueva el interruptor para activarla. Aparece entonces el campo **Select**; elija los tipos de código que DocBits debe leer.
 
 ## **Tipos de código admitidos**
 

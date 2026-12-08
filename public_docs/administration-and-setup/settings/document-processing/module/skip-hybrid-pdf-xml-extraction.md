@@ -33,11 +33,11 @@ Para las organizaciones de la UE/Alemania, deje esta opción **desactivada**. Se
 ### Cómo usarla
 
 1. **Abrir la opción**:
-   * Vaya a **Configuración**.
-   * Seleccione **Procesamiento de documentos**.
-   * Seleccione **Módulo**.
-   * Abra la sección **Tipo de documento**.
-   * Busque **Omitir la extracción de XML de PDF híbridos** y active el interruptor.
+   * Vaya a **Settings**.
+   * Seleccione **Document Processing**.
+   * Seleccione **Module** y abra **Document Integration**.
+   * Abra la sección **Document Type**.
+   * Busque **Skip Hybrid PDF XML Extraction** y active el interruptor.
 2. **Elegir el modo**:
    * **Organizaciones de EE. UU. / centradas en PDF** → active el interruptor para que los PDF ZUGFeRD/Factur-X se procesen mediante OCR como documento principal.
    * **Organizaciones de la UE/Alemania** → deje el interruptor desactivado para que la factura electrónica estructurada siga siendo el documento principal.

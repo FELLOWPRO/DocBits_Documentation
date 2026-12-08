@@ -1,6 +1,6 @@
 # Associar categorias de IVA de faturas eletrónicas a códigos ERP
 
-<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-pt.png" alt="Formulário de mapeamento fiscal antes de guardar uma entrada. As descrições das categorias aparecem em inglês em todos os idiomas da interface; os códigos técnicos mantêm-se."><figcaption><p>Formulário de mapeamento fiscal antes de guardar uma entrada. As descrições das categorias aparecem em inglês em todos os idiomas da interface; os códigos técnicos mantêm-se.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-page-20261207-pt.png" alt="A página de mapeamento de códigos fiscais com o botão Adicionar mapeamento e uma tabela vazia"><figcaption><p>Mapeamento de códigos fiscais com a tabela vazia. As entradas são acrescentadas com Adicionar mapeamento.</p></figcaption></figure>
 
 Uma fatura eletrónica pode conter uma categoria de IVA como **S** em vez do código fiscal ERP. O mapeamento define a conversão. É independente de corrigir montantes fiscais ou regras de validação.
 
@@ -10,14 +10,18 @@ Precisa de permissões de administrador; a página não está disponível para o
 
 ## Adicionar um mapeamento
 
-1. Abra **Settings → Document Processing → E-Documents → Tax Code Mapping**. A tabela lista as entradas existentes com as colunas **Tax Country**, **E-Invoice VAT Category**, **Tax Rate (%)**, **ERP Tax Code**, **Sub-Organizations** e **Active**. Uma tabela vazia mostra apenas a linha de cabeçalho.
-2. Escolha **Add Mapping**.
-3. Introduza o **Tax country** com código ISO de duas letras, por exemplo `DE`. O campo é obrigatório.
-4. Selecione a **E-invoice VAT category** (predefinição **S — Standard rate**). A lista é fixa e contém as dez categorias abaixo. Têm significados diferentes; não as troque para contornar um erro.
-5. Opcionalmente, introduza a **Tax rate (%)**. Deixe vazio para aceitar qualquer taxa desta categoria.
-6. Introduza o **ERP tax code**. Deixe vazio para permitir expressamente exportar a categoria original sem conversão; use apenas se o destino aceitar a categoria. Estas entradas aparecem com um distintivo laranja **allowed unmapped**.
-7. Opcionalmente, escolha uma **Sub-Organization** (seleção única). Deixe vazio para aplicar o mapeamento a toda a organização. Para várias suborganizações, crie uma entrada para cada uma.
-8. Escolha **Add**. As novas entradas ficam sempre ativas; a coluna **Active** é apenas de apresentação (visto verde).
+1. Abra **Configurações → Processamento de Documentos → Documentos eletrônicos → Mapeamento do Código Tributário**. A tabela lista as entradas existentes com as colunas **País fiscal**, **Categoria de IVA da fatura eletrônica**, **Taxa de imposto (%)**, **Código tributário ERP**, **Suborganizações** e **Ativo**. Uma tabela vazia mostra apenas a linha de cabeçalho.
+2. Escolha **Adicionar mapeamento**. Abre-se a caixa de diálogo **Adicionar mapeamento de código tributário**.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-form-20261207-pt.png" alt="A caixa de diálogo Adicionar mapeamento de código tributário antes de guardar uma entrada"><figcaption><p>O formulário antes de guardar uma entrada.</p></figcaption></figure>
+3. Introduza o **País fiscal** com código ISO de duas letras, por exemplo `DE`. O campo é obrigatório.
+4. Selecione a **Categoria de IVA da fatura eletrônica** (predefinição **S — Standard rate**). A lista é fixa e contém as dez categorias abaixo. Têm significados diferentes; não as troque para contornar um erro.
+
+<figure><img src="../../../../.gitbook/assets/edoc-tax-mapping-category-20261207-pt.png" alt="A lista das dez categorias de IVA de faturas eletrónicas aberta na caixa de diálogo"><figcaption><p>A lista fixa de categorias de IVA.</p></figcaption></figure>
+5. Opcionalmente, introduza a **Taxa de imposto (%)**. Deixe vazio para aceitar qualquer taxa desta categoria.
+6. Introduza o **Código tributário ERP**. Deixe vazio para permitir expressamente exportar a categoria original sem conversão; use apenas se o destino aceitar a categoria. Estas entradas aparecem com um distintivo laranja **allowed unmapped**.
+7. Opcionalmente, escolha uma suborganização em **Suborganizações** (seleção única). Deixe vazio para aplicar o mapeamento a toda a organização. Para várias suborganizações, crie uma entrada para cada uma.
+8. Escolha **Adicionar**. As novas entradas ficam sempre ativas; a coluna **Ativo** é apenas de apresentação (visto verde).
 9. Teste uma fatura eletrónica representativa com um destino de exportação controlado e teste também um mapeamento em falta para verificar o caso de erro.
 
 | Código | Significado |

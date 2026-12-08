@@ -5,7 +5,8 @@ DocBits validates incoming electronic invoices (e-invoices) against the official
 * [**E-Invoice Validation**](validation-rules/) — choose which e-invoice versions and profiles you accept, and set the severity of each validation rule for your organization.
 * [**Validation report**](validation-rules/validation-report.md) — what a user sees when an invoice fails validation: the findings in plain language, the next step, and the option to reject the document.
 * [**Validation for each document type**](validation-rules/validation-per-document-type.md) — for administrators: turn validation on and set whether it blocks, per document type, with a change log.
-* [**Notification Routing**](notification-routing.md) (shown as **Actions** in the sidebar) — decide which findings are passed on to which handler (an automated agent) for follow-up.
+* [**Notification Routing**](notification-routing.md) — shown as **Actions** in the sidebar; decide which findings are passed on to which handler (an automated agent) for follow-up.
+* [**Tax Code Mapping**](tax-code-mapping.md) — map e-invoice VAT categories to the tax codes of your ERP before export.
 
 Together they let you decide **what counts as a problem** on an incoming e-invoice and **who deals with it**.
 

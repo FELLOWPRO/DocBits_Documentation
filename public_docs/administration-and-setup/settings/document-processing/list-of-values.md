@@ -4,7 +4,9 @@
 
 A list of values supplies predefined choices for a field, such as invoice types or currencies. Each entry has a stored **Value** and can have **Synonyms** and translated **Labels**. Use lists when configuring dropdowns in [Fields](../global-settings/document-types/fields/) and field validation.
 
-Lists and entries can be scoped to a sub-organization. Translations control the label displayed for a language; the underlying value stays the same. If no label is available for the user's language, the underlying value provides the fallback.
+Lists and entries can be scoped to a sub-organization. Translations control the label displayed for a language; the underlying value stays the same.
+
+Change a list when your master data changes, for example when a new invoice type is introduced. Fields and validation rules that refer to a list read its entries, so check where a list is used before you rename or delete its entries.
 
 ## How to access
 
@@ -14,15 +16,23 @@ Use **Search lists** in the left panel to find a list, then select its name. Its
 
 <figure><img src="../../../.gitbook/assets/s150-list_of_values_1.png" alt="Initial List of Values view with Search lists and New, before a list is selected; configured list names are hidden"><figcaption><p>Find and select a list in the left panel to open its entries. Configured list names are hidden in this overview.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc-200-selected-system-list-en-20261030.png" alt="ISO Currency selected in the left panel, with New, A-Z, Z-A, Add Row and the entry-table column headings visible; row values are hidden"><figcaption><p>Selecting an existing list opens the entry table. A-Z and Z-A sort its values; Add Row opens a new entry form.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc-200-selected-system-list-en-20261030.png" alt="ISO Currency selected in the left panel, with New, A-Z, Z-A, Add Row and the entry-table column headings visible; row values are hidden"><figcaption><p>Selecting an existing list opens the entry table. A-Z and Z-A sort its values; Add Row opens a new entry form. The toolbar also offers Import CSV (see below).</p></figcaption></figure>
+
+### The entry table
+
+The toolbar above the table offers **Sort by: Value** with **A-Z** and **Z-A**, **Import CSV** and **Add Row**. The table has the columns **Value**, **Sub-Organization**, **Synonyms**, **Language** and **Label**, plus an **Actions** menu per row.
+
+- Select the **Value**, **Sub-Organization** or **Synonyms** header to sort by that column.
+- Drag a column header to change the column order. The order is remembered in your browser only, so it does not change for other users.
+- Use the checkbox in a row, or the header checkbox to select all rows. With rows selected, a copy control for **Duplicate** appears above the table.
 
 ## How to Add or Delete a List
 
 ### Create a New List of Values
 
 1. Select **New** above the list names in the left panel.
-2. Enter a **Name**.
-3. Optionally select **Sub-Organizations** to scope the list.
+2. Enter a **Name**. The name may only contain letters and underscores and must be unique; an existing name is rejected with "Already exists".
+3. Optionally select **Sub-Organizations** to scope the list. Leave it empty if the list should be available to the whole organization.
 4. Select **Save** to create it. Close the dialog with **X** to leave without creating a list.
 
 <figure><img src="../../../.gitbook/assets/dbdc-200-new-list-en-20261030.png" alt="Blank Create New List dialog with Name, Sub-Organizations, the close control and Save"><figcaption><p>New opens this dialog. Name identifies the list; Sub-Organizations limits its scope. Save creates the list.</p></figcaption></figure>
@@ -46,17 +56,39 @@ For a list created by your organization, open the three-dot menu beside its name
 
 ### Edit Existing Values
 
-Select a row to open its edit form below the table, or use **Edit** in the row's **Actions** menu. Update the editable fields and save the form. **Cancel** discards the unsaved edit. Protected fields remain read-only; the stored Value can also be locked once translations exist.
+Select a row to open its **Edit Value** form below the table, or use **Edit** in the row's **Actions** menu. Update the editable fields and select **Save Changes**. **Cancel** or the close **X** in the form header discards the unsaved edit. Selecting the same row again closes the form. Protected fields remain read-only; the stored Value can also be locked once translations exist.
 
 The row menu also offers **Duplicate**. To duplicate several entries, select their checkboxes and use the copy control above the table. Duplication creates additional entries.
 
 ### Delete Values
 
-For an entry created by your organization, the row's **Actions** menu includes **Delete**. This action removes the entry, so choose it only for an entry you intend to remove. System-defined entries do not offer this action.
+For an entry created by your organization, the row's **Actions** menu includes **Delete**. **Delete** removes the entry immediately. There is no confirmation dialog and no undo, so choose it only for an entry you intend to remove. (Deleting a whole list, in contrast, asks for confirmation.) System-defined entries do not offer this action.
+
+## Import Values from CSV
+
+Use **Import CSV** to add or update many entries in the selected list at once, instead of entering them one by one with **Add Row**. Use it for the initial load of a large master data list or for regular bulk updates from another system.
+
+1. Select the list in the left panel and select **Import CSV** in the toolbar. The dialog **Import values from CSV** opens for that list.
+2. If you need a template, download **Sample CSV: one language** or **Sample CSV: multiple languages** in the dialog.
+3. Choose the **File** (a `.csv` file).
+4. Set the **Delimiter**. The default is `;`; `,` is also available. Choose the one your file actually uses, otherwise the header is not recognized.
+5. Optionally select a **Sub-Organization** (shown only if your organization has sub-organizations) to assign the imported entries to it.
+6. For an old single-language file with a `label` column, set **Language of the label column**. The default is English; it is not needed for files with one column per language.
+7. Select **Import CSV**. The button stays disabled until a file is chosen. **Close** leaves the dialog without importing.
+
+**File format**
+
+- The first line names the columns. Names are not case-sensitive and the order does not matter.
+- `value` is required. Add at least one language column using the language codes `en-us`, `de`, `fr`, `es-es`, `it`, `nl` or `zh`. A `synonyms` column is optional.
+- Only filled cells are written. An empty cell, or a language column that is missing from the file, leaves the existing label in that language unchanged, so a one-language file never removes labels in other languages.
+- Entries that already exist in the list are updated instead of duplicated; the same value must not appear twice in one file.
+- A value can have at most 100 characters and a label at most 255 characters.
+
+After the import the dialog reports how many values and labels were created and updated. If the file is rejected, the dialog lists the affected rows with the reason, for example a missing `value` column, an unsupported language column or a duplicate value, and nothing from the file is stored. Fix the rows and import again.
 
 ## Add Translations to Your Values
 
-In the entry form, choose **Language** and enter its **Label**. Select **Add Translation** for another language and label. Complete or remove additional empty translation rows before saving. When a removable translation row is present, its trash control removes that translation from the form; save the form to store the change.
+In the entry form, choose **Language** and enter its **Label**. The available languages are English, German, French, Spanish, Italian, Dutch and Chinese. Select **Add Translation** for another language and label. Complete or remove additional empty translation rows before saving. When a removable translation row is present, its trash control removes that translation from the form; save the form to store the change.
 
 ## System-Defined Lists and Rows
 

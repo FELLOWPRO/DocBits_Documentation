@@ -4,6 +4,8 @@ Der **Dokumentenfluss** zeigt die Verarbeitungsschritte eines Dokuments. Die num
 
 ## Dokument finden und Dokumentenfluss öffnen
 
+Am schnellsten geht es über das Aktionsmenü der Zeile im Dashboard: Wählen Sie **Dokumentenfluss**. Der Eintrag wird für jedes Dokument angezeigt; siehe [Zeilenaktionen](row-actions.md). Sie können den Dokumentenfluss auch wie unten beschrieben aus dem Validierungsbildschirm öffnen.
+
 Suchen Sie das Dokument zunächst im Dashboard. Die folgende Aufnahme zeigt die Suche nach dem Beispieldokument; Dokumentwerte in der Tabelle sind ausgeblendet.
 
 <figure><img src="../../../.gitbook/assets/s150-document-flow-dashboard-menu-de.png" alt="Synthetisches Beispieldokument im deutschen Dashboard finden; Dokumentwerte sind ausgeblendet."><figcaption><p>Synthetisches Beispieldokument im deutschen Dashboard finden; Dokumentwerte sind ausgeblendet.</p></figcaption></figure>

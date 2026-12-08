@@ -48,6 +48,7 @@ Um Dashboard-Daten zu exportieren, muss die Option **Dashboard-Daten exportieren
   * **Nur für Admin**: Nur Benutzer mit Administratorrechten können Dokumente neu starten, unabhängig von den Berechtigungen, die nicht-Admin-Benutzern gewährt wurden.
   * **Nur Admin und Zuweisung**: Nur Benutzer mit Administratorrechten und der zugewiesene Benutzer können das Dokument neu starten.
   * **Alle Benutzer**: Alle Benutzer, die die erforderlichen [Berechtigungen](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) erhalten haben, können Dokumente neu starten.
+  * Was ein Neustart verwirft und wann der Eintrag angeboten wird, steht unter [Zeilenaktionen](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#neustart).
 
 * **Ausstehender Eingabezugriff (Tage)**: Legt fest, wie viele Tage eine Person, die im Aktivitätsprotokoll um eine Eingabe gebeten wurde, das Dokument schreibgeschützt öffnen kann; danach funktioniert der Link nicht mehr. Standard sind 14 Tage, und der Zugriff endet auch, sobald das Dokument weitergeht. Siehe [Pending Input](../../../../end-user-and-partner-section/end-user-section/pending-input.md).
 * **Zurück zur Validierung (exportierte Dokumente)**: Ein Schalter, der erlaubt, exportierte Dokumente zur Validierung zurückzusenden, zum Beispiel um nach dem Export einen Wert zu korrigieren. Er ist standardmäßig aus.

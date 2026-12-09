@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1279" viewBox="0 0 1440 1279" role="img" aria-labelledby="title desc" xml:lang="it">
+<title id="title">Il piano di integrazione</title>
+<desc id="desc">Dall’accesso e dai dati anagrafici alla consegna verificata dei documenti</desc>
+<rect width="1440" height="100%" fill="#f4f6f7"/>
+<style>text {font-family:Arial,"PingFang SC",sans-serif;fill:#152e43} .code {font-family:"DejaVu Sans Mono",Consolas,"PingFang SC",monospace;fill:#436079}</style>
+<text x="70" y="46" font-size="18" font-weight="700" letter-spacing="2" fill="#537283">DOCBITS · INTEGRAZIONE DI SISTEMI</text>
+<text class="fit" data-max="1300" x="70" y="104" font-size="46" font-weight="700">Il piano di integrazione</text>
+<text class="fit" data-max="1300" x="70" y="151" font-size="26">Dall’accesso e dai dati anagrafici alla consegna verificata dei documenti</text>
+<path d="M110 315 V334" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 327 L110 334 L117 327" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="195" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="254" r="26" fill="#135b4d"/>
+<text x="110" y="263" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">1</text>
+<text class="fit" data-max="1180" x="160" y="221" font-size="16" font-weight="700" letter-spacing="1" style="fill:#135b4d">AMMINISTRATORE</text>
+<text class="fit" data-max="1180" x="160" y="260" font-size="30" font-weight="700">Concordare ambito e accesso</text>
+<text class="fit code" data-max="1180" x="160" y="294" font-size="23">Ambiente · organizzazione · chiave API · autorizzazioni</text>
+<path d="M110 457 V476" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 469 L110 476 L117 469" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="337" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="396" r="26" fill="#154e73"/>
+<text x="110" y="405" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">2</text>
+<text class="fit" data-max="1180" x="160" y="363" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="402" font-size="30" font-weight="700">Testare la connessione API</text>
+<text class="fit code" data-max="1180" x="160" y="436" font-size="23">Swagger · X-API-KEY · tipi di documento</text>
+<path d="M110 599 V618" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 611 L110 618 L117 611" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="479" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="538" r="26" fill="#154e73"/>
+<text x="110" y="547" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">3</text>
+<text class="fit" data-max="1180" x="160" y="505" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="544" font-size="30" font-weight="700">Mappare e importare i fornitori</text>
+<text class="fit code" data-max="1180" x="160" y="578" font-size="23">Identificativi sorgente stabili · record completi concordati</text>
+<path d="M110 741 V760" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 753 L110 760 L117 753" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="621" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="680" r="26" fill="#154e73"/>
+<text x="110" y="689" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">4</text>
+<text class="fit" data-max="1180" x="160" y="647" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="686" font-size="30" font-weight="700">Importare ordini di acquisto e righe</text>
+<text class="fit code" data-max="1180" x="160" y="720" font-size="23">Riferimento fornitore · numero ordine · numero riga</text>
+<path d="M110 883 V902" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 895 L110 902 L117 895" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="763" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="822" r="26" fill="#154e73"/>
+<text x="110" y="831" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">5</text>
+<text class="fit" data-max="1180" x="160" y="789" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="828" font-size="30" font-weight="700">Collegare l’elaborazione dei documenti</text>
+<text class="fit code" data-max="1180" x="160" y="862" font-size="23">Caricare file o utilizzare il canale di ingresso concordato</text>
+<path d="M110 1025 V1044" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 1037 L110 1044 L117 1037" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="905" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="964" r="26" fill="#154e73"/>
+<text x="110" y="973" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">6</text>
+<text class="fit" data-max="1180" x="160" y="931" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="970" font-size="30" font-weight="700">Recuperare e consegnare i risultati</text>
+<text class="fit code" data-max="1180" x="160" y="1004" font-size="23">Notifica · stato · dati del documento · file · destinazione</text>
+<rect x="70" y="1047" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="1106" r="26" fill="#154e73"/>
+<text x="110" y="1115" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">7</text>
+<text class="fit" data-max="1180" x="160" y="1073" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRATORE DI SISTEMI</text>
+<text class="fit" data-max="1180" x="160" y="1112" font-size="30" font-weight="700">Testare, pianificare e monitorare</text>
+<text class="fit code" data-max="1180" x="160" y="1146" font-size="23">Rilettura · gestione duplicati · nuovi tentativi · riconciliazione</text>
+<text class="fit" data-max="1300" x="70" y="1252" font-size="21">Utilizzare lo stesso ambiente e la stessa organizzazione in ogni flusso.</text>
+</svg>

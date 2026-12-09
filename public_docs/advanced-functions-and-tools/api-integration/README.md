@@ -26,28 +26,28 @@ Administrator DocBits zapewnia:
 - Uzgodniony wyzwalacz powiadomienia, payload, uwierzytelnianie odbiornika i kontrakt odpowiedzi; przy pobieraniu plików akceptowany token i wybór nazwy pliku.
 - Kontakt do wsparcia, ograniczenia środowiska i oczekiwaną obsługę błędów.
 
-Integrator zapisuje mapowanie i weryfikuje założenia na reprezentatywnych danych testowych. Skorzystaj z [listy kontrolnej konfiguracji](import-and-export.md#lista-kontrolna-administratora-i-integratora).
+Integrator zapisuje mapowanie i weryfikuje założenia na reprezentatywnych danych testowych. Skorzystaj z [listy kontrolnej konfiguracji](import-and-export.md#admin-and-integrator-checklist).
 
 ## 2. Połącz i sprawdź Swagger
 
-Otwórz adres Swagger dla wybranego środowiska, autoryzuj za pomocą `X-API-KEY` i wykonaj żądanie tylko do odczytu, aby wyświetlić typy dokumentów. Potwierdź zakres organizacji i uprawnienia przed jakimkolwiek zapisem. Zobacz [przykłady połączenia i operacji](import-and-export.md#zanim-zaczniesz).
+Otwórz adres Swagger dla wybranego środowiska, autoryzuj za pomocą `X-API-KEY` i wykonaj żądanie tylko do odczytu, aby wyświetlić typy dokumentów. Potwierdź zakres organizacji i uprawnienia przed jakimkolwiek zapisem. Zobacz [przykłady połączenia i operacji](import-and-export.md#before-you-start).
 
 ## 3. Zmapuj i załaduj dostawców
 
-Uzgodnij stabilne identyfikatory dostawców i klientów, a następnie zmapuj pola źródłowe do kolumn CSV DocBits. Zaimportuj małą partię dostawców, sprawdź odpowiedź i odczytaj rekordy kontrolnie. Potwierdź, które zmiany źródłowe wymagają aktualizacji i jak obsługiwać usuniętych dostawców. Zobacz [mapowanie i import dostawców](import-and-export.md#import-wyślij-dane-dostawców-i-zamówień-zakupu).
+Uzgodnij stabilne identyfikatory dostawców i klientów, a następnie zmapuj pola źródłowe do kolumn CSV DocBits. Zaimportuj małą partię dostawców, sprawdź odpowiedź i odczytaj rekordy kontrolnie. Potwierdź, które zmiany źródłowe wymagają aktualizacji i jak obsługiwać usuniętych dostawców. Zobacz [mapowanie i import dostawców](import-and-export.md#import-send-supplier-and-purchase-order-data).
 
 ## 4. Zmapuj i załaduj zamówienia zakupu
 
-Po zweryfikowaniu dostawców zmapuj każdy nagłówek i pozycję zamówienia, w tym stabilne identyfikatory zamówienia i pozycji, odwołanie do dostawcy, ilości, jednostki i ceny. Powtarzaj wartości nagłówka dla wielu pozycji. Przetestuj zamówienie z dwiema pozycjami i sprawdź obie pozycje oraz relację dostawcy w DocBits. Uzgodnij początkowe ładowanie, aktualizacje przyrostowe i obsługę usuniętych lub zamkniętych pozycji. Zobacz [pełny przykład i uzgadnianie](import-and-export.md#zaprojektuj-przepływ-dostawców-i-zamówień).
+Po zweryfikowaniu dostawców zmapuj każdy nagłówek i pozycję zamówienia, w tym stabilne identyfikatory zamówienia i pozycji, odwołanie do dostawcy, ilości, jednostki i ceny. Powtarzaj wartości nagłówka dla wielu pozycji. Przetestuj zamówienie z dwiema pozycjami i sprawdź obie pozycje oraz relację dostawcy w DocBits. Uzgodnij początkowe ładowanie, aktualizacje przyrostowe i obsługę usuniętych lub zamkniętych pozycji. Zobacz [pełny przykład i uzgadnianie](import-and-export.md#design-the-supplier-and-order-feed).
 
 ## 5. Prześlij dokumenty, jeśli wymagane
 
-Jeśli integracja klienta dostarcza dokumenty do DocBits, prześlij plik testowy i zapisz zwrócony identyfikator dokumentu. Niezależnie sprawdź status przetwarzania i błędy. Zobacz [przesyłanie i status](import-and-export.md#prześlij-dokument-i-sprawdź-jego-status).
+Jeśli integracja klienta dostarcza dokumenty do DocBits, prześlij plik testowy i zapisz zwrócony identyfikator dokumentu. Niezależnie sprawdź status przetwarzania i błędy. Zobacz [przesyłanie i status](import-and-export.md#upload-a-document-and-check-its-status).
 
 ## 6. Pobierz i dostarcz dane oraz pliki dokumentów
 
-Uzgodnij, czy integracja otrzymuje skonfigurowany webhook eksportu z danymi dokumentu, czy osobno skonfigurowane powiadomienie o statusie finished z identyfikatorem. Kontrakty i momenty wykonania różnią się. Zbuduj odbiornik, pobierz wymagane dane i plik tam, gdzie to potrzebne, zmapuj je do miejsca docelowego i zapisz każdy wynik według identyfikatora dokumentu. Zobacz [webhook i pobieranie](import-and-export.md#eksport-odbierz-powiadomienie-i-pobierz-dokument).
+Uzgodnij, czy integracja otrzymuje skonfigurowany webhook eksportu z danymi dokumentu, czy osobno skonfigurowane powiadomienie o statusie finished z identyfikatorem. Kontrakty i momenty wykonania różnią się. Zbuduj odbiornik, pobierz wymagane dane i plik tam, gdzie to potrzebne, zmapuj je do miejsca docelowego i zapisz każdy wynik według identyfikatora dokumentu. Zobacz [webhook i pobieranie](import-and-export.md#export-receive-a-notification-and-retrieve-a-document).
 
 ## 7. Testuj, planuj i monitoruj
 
-Przetestuj zwykłe i powtórzone powiadomienia, brak dostępu, nieprawidłowy CSV, aktualizacje i błędy systemów docelowych. Porównaj rekordy źródłowe, wyniki DocBits i rekordy docelowe; zapisuj identyfikatory, błędy i działania naprawcze bez logowania sekretów. Przed produkcją uzgodnij harmonogramy importu, odpowiedzialność za alerty, uzgadnianie danych, bezpieczne ponawianie i odzyskiwanie pominiętych prac. Zobacz [odczyt kontrolny](import-and-export.md#odczytaj-i-uzgodnij-dane) i [rozwiązywanie problemów](import-and-export.md#rozwiązywanie-problemów).
+Przetestuj zwykłe i powtórzone powiadomienia, brak dostępu, nieprawidłowy CSV, aktualizacje i błędy systemów docelowych. Porównaj rekordy źródłowe, wyniki DocBits i rekordy docelowe; zapisuj identyfikatory, błędy i działania naprawcze bez logowania sekretów. Przed produkcją uzgodnij harmonogramy importu, odpowiedzialność za alerty, uzgadnianie danych, bezpieczne ponawianie i odzyskiwanie pominiętych prac. Zobacz [odczyt kontrolny](import-and-export.md#read-back-and-reconcile) i [rozwiązywanie problemów](import-and-export.md#troubleshooting).

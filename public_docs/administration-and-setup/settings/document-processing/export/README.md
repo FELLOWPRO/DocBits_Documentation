@@ -170,6 +170,8 @@
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[使用 TOML 映射导出到 M3](../../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../../.gitbook/assets/prior-u024-zh.png" alt="使用 TOML 的 Infor IDM + M3 导出配置"><figcaption><p>使用 TOML 的 Infor IDM + M3 导出配置</p></figcaption></figure>
 
 | 字段 | 说明 |

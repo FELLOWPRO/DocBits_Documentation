@@ -27,7 +27,7 @@ Haga clic en **Nuevo** para crear un conjunto de reglas. Un conjunto de reglas n
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207-es.png" alt="Lista de Gestión de Reglas con el menú de la fila abierto, que muestra Editar, Duplicar y Borrar"><figcaption><p>El menú de la fila de un conjunto de reglas: Editar, Duplicar y Borrar.</p></figcaption></figure>
 
 {% hint style="info" %}
-Las plantillas **Defecto** son de solo lectura: se abren como «Ver Plantilla», sus casillas de reglas, **Guardar** y **Prueba de exportación Json** están desactivados y no se pueden eliminar. Para adaptar una, duplíquela. La copia se nombra con el sufijo «(Copy)» y se puede editar libremente.
+Las plantillas **Defecto** son de solo lectura: se abren como «Ver Plantilla», sus casillas de reglas y **Guardar** están desactivados y no se pueden eliminar. Para adaptar una, duplíquela. La copia se nombra con el sufijo «(Copy)» y se puede editar libremente.
 {% endhint %}
 
 ## El editor
@@ -40,7 +40,7 @@ Las plantillas **Defecto** son de solo lectura: se abren como «Ver Plantilla»,
 * Haga clic en una regla para seleccionarla. El botón **Añadir regla** cambia entonces a **Norma de actualización** (con **Cancelar**) y se abren los paneles **Criterios** y **Acciones** de esa regla (véase más abajo).
 * El panel **Archivo TOML** muestra como texto la configuración completa del conjunto de reglas. Las reglas que añada se escriben en él; los usuarios avanzados pueden editarlo directamente.
 * **Guardar** guarda el conjunto de reglas.
-* **Prueba de exportación Json** abre un panel de prueba: introduzca un **Document id** y haga clic en **Prueba**. Muestra el JSON de exportación que el documento genera actualmente con la configuración de exportación guardada para su tipo de documento. Los cambios de reglas solo aparecen allí después de guardar el TOML y asignarlo en los ajustes de exportación (**Select TOML**); las ediciones sin guardar del editor no se usan. El botón está desactivado para las plantillas **Defecto**.
+* **Prueba de exportación Json** abre un panel de prueba: introduzca un **Document id** y haga clic en **Prueba**. Muestra el JSON de exportación que el documento genera actualmente con la configuración de exportación guardada para su tipo de documento. Los cambios de reglas solo aparecen allí después de guardar el TOML y asignarlo en los ajustes de exportación (**Select TOML**); las ediciones sin guardar del editor no se usan. El botón también funciona con las plantillas **Defecto**, de modo que puede consultar su JSON de exportación antes de duplicar una.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-es.png" alt="El panel de prueba junto al archivo TOML con el campo Document id y el botón Prueba"><figcaption><p>El panel de prueba se abre junto al archivo TOML: introduzca un id de documento y haga clic en Prueba.</p></figcaption></figure>
 

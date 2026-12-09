@@ -802,6 +802,7 @@
   * [Orderbevestiging](infor-integration-and-configuration/exporting-to-infor/order-conformation.md)
   * [Mapping voor documentexport](infor-integration-and-configuration/exporting-to-infor/document-export-mapping.md)
   * [M3](infor-integration-and-configuration/exporting-to-infor/m3/README.md)
+    * [M3-export met een TOML-toewijzing](infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
     * [Voorbeeld van M3-export](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Toeslagen verwerken met Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [Een Infor M3-export configureren](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)

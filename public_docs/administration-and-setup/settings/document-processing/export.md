@@ -170,6 +170,8 @@ Deze velden bestaan in elk exporttype:
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[M3-export met een TOML-toewijzing](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../.gitbook/assets/prior-u024-nl.png" alt="Exportconfiguratie naar Infor IDM + M3 met TOML"><figcaption><p>Exportconfiguratie naar Infor IDM + M3 met TOML</p></figcaption></figure>
 
 | Veld | Beschrijving |

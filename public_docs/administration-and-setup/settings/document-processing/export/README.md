@@ -185,6 +185,8 @@ Diese Felder gibt es in jedem Exporttyp:
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[M3-Export mit einer TOML-Zuordnung](../../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../../.gitbook/assets/s50-export_infor_idm_m3_toml_configuration-de.png" alt="Exportkonfiguration Infor IDM + M3 mit TOML"><figcaption><p>Exportkonfiguration Infor IDM + M3 mit TOML</p></figcaption></figure>
 
 | Feld | Beschreibung |

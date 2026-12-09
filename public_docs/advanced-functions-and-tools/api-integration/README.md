@@ -26,28 +26,28 @@ Der DocBits-Administrator stellt bereit:
 - Den vereinbarten Benachrichtigungsauslöser, Payload, Empfängerauthentifizierung und Antwortvertrag sowie für den Dateizugriff das akzeptierte Token und die Dateiauswahl.
 - Supportkontakt, Umgebungsbeschränkungen und erwartete Fehlerbehandlung.
 
-Der Integrator dokumentiert die Zuordnung und prüft Annahmen mit repräsentativen Testdaten. Beachten Sie die [Einrichtungscheckliste](import-and-export.md#api-integration-mit-docbits-planen).
+Der Integrator dokumentiert die Zuordnung und prüft Annahmen mit repräsentativen Testdaten. Beachten Sie die [Einrichtungscheckliste](import-and-export.md#admin-and-integrator-checklist).
 
 ## 2. Verbinden und Swagger prüfen
 
-Öffnen Sie Swagger für die gewählte Umgebung, autorisieren Sie sich mit `X-API-KEY` und rufen Sie lesend die Dokumenttypen ab. Prüfen Sie Organisation und Rechte vor jeder schreibenden Anfrage. Siehe [Verbindung und Beispiele](import-and-export.md#vorbereitung).
+Öffnen Sie Swagger für die gewählte Umgebung, autorisieren Sie sich mit `X-API-KEY` und rufen Sie lesend die Dokumenttypen ab. Prüfen Sie Organisation und Rechte vor jeder schreibenden Anfrage. Siehe [Verbindung und Beispiele](import-and-export.md#before-you-start).
 
 ## 3. Lieferanten zuordnen und laden
 
-Vereinbaren Sie stabile Lieferanten- und Kundenkennungen und ordnen Sie Quellfelder den DocBits-CSV-Spalten zu. Importieren Sie eine kleine Menge, prüfen Sie die Antwort und lesen Sie die Datensätze zurück. Klären Sie Aktualisierungen und den Umgang mit entfernten Lieferanten. Siehe [Lieferantenimport](import-and-export.md#import-lieferanten-und-bestellungen-senden).
+Vereinbaren Sie stabile Lieferanten- und Kundenkennungen und ordnen Sie Quellfelder den DocBits-CSV-Spalten zu. Importieren Sie eine kleine Menge, prüfen Sie die Antwort und lesen Sie die Datensätze zurück. Klären Sie Aktualisierungen und den Umgang mit entfernten Lieferanten. Siehe [Lieferantenimport](import-and-export.md#import-send-supplier-and-purchase-order-data).
 
 ## 4. Bestellungen zuordnen und laden
 
-Ordnen Sie nach Prüfung der Lieferanten jeden Bestellkopf und jede Position zu, einschließlich stabiler Bestell- und Positionskennungen, Lieferantenreferenz, Menge, Einheit und Preis. Wiederholen Sie die Kopfdaten auf jeder Zeile. Prüfen Sie eine Bestellung mit zwei Positionen und die Lieferantenbeziehung. Vereinbaren Sie Erstladung, Delta-Updates und den Umgang mit entfernten oder geschlossenen Positionen. Siehe [Zuordnung und Abgleich](import-and-export.md#lieferanten-und-bestellungen-zuordnen).
+Ordnen Sie nach Prüfung der Lieferanten jeden Bestellkopf und jede Position zu, einschließlich stabiler Bestell- und Positionskennungen, Lieferantenreferenz, Menge, Einheit und Preis. Wiederholen Sie die Kopfdaten auf jeder Zeile. Prüfen Sie eine Bestellung mit zwei Positionen und die Lieferantenbeziehung. Vereinbaren Sie Erstladung, Delta-Updates und den Umgang mit entfernten oder geschlossenen Positionen. Siehe [Zuordnung und Abgleich](import-and-export.md#design-the-supplier-and-order-feed).
 
 ## 5. Dokumente bei Bedarf hochladen
 
-Wenn die Integration Dokumente an DocBits übergibt, laden Sie eine Testdatei hoch und speichern Sie ihre Dokument-ID. Prüfen Sie Verarbeitungsstatus und Fehler getrennt. Siehe [Upload und Status](import-and-export.md#dokumente-optional-hochladen-und-status-prüfen).
+Wenn die Integration Dokumente an DocBits übergibt, laden Sie eine Testdatei hoch und speichern Sie ihre Dokument-ID. Prüfen Sie Verarbeitungsstatus und Fehler getrennt. Siehe [Upload und Status](import-and-export.md#upload-a-document-and-check-its-status).
 
 ## 6. Dokumentdaten und Dateien abrufen und übertragen
 
-Vereinbaren Sie, ob die Integration einen konfigurierten Export-Webhook mit Dokumentdaten oder eine separat konfigurierte Finished-Benachrichtigung mit ID empfängt. Vertrag und Zeitpunkt unterscheiden sich. Erstellen Sie einen Empfänger, rufen Sie bei Bedarf Daten und Datei ab, ordnen Sie sie dem Ziel zu und protokollieren Sie jedes Ergebnis anhand der Dokument-ID. Siehe [Webhook und Abruf](import-and-export.md#export-benachrichtigung-empfangen-und-dokument-abrufen).
+Vereinbaren Sie, ob die Integration einen konfigurierten Export-Webhook mit Dokumentdaten oder eine separat konfigurierte Finished-Benachrichtigung mit ID empfängt. Vertrag und Zeitpunkt unterscheiden sich. Erstellen Sie einen Empfänger, rufen Sie bei Bedarf Daten und Datei ab, ordnen Sie sie dem Ziel zu und protokollieren Sie jedes Ergebnis anhand der Dokument-ID. Siehe [Webhook und Abruf](import-and-export.md#export-receive-a-notification-and-retrieve-a-document).
 
 ## 7. Testen, planen und überwachen
 
-Testen Sie normale und doppelte Benachrichtigungen, fehlenden Zugriff, ungültige CSV-Dateien, Aktualisierungen und Zielfehler. Vergleichen Sie Quell-, DocBits- und Zieldaten und protokollieren Sie IDs, Fehler und Wiederherstellung ohne Geheimnisse. Vereinbaren Sie vor Produktion Importzeitpläne, Verantwortliche für Alarme, Abgleich, sichere Wiederholungen und die Wiederaufnahme ausgebliebener Vorgänge. Siehe [Abgleich](import-and-export.md#zurücklesen-und-abgleichen) und [Fehlerbehebung](import-and-export.md#fehlerbehebung).
+Testen Sie normale und doppelte Benachrichtigungen, fehlenden Zugriff, ungültige CSV-Dateien, Aktualisierungen und Zielfehler. Vergleichen Sie Quell-, DocBits- und Zieldaten und protokollieren Sie IDs, Fehler und Wiederherstellung ohne Geheimnisse. Vereinbaren Sie vor Produktion Importzeitpläne, Verantwortliche für Alarme, Abgleich, sichere Wiederholungen und die Wiederaufnahme ausgebliebener Vorgänge. Siehe [Abgleich](import-and-export.md#read-back-and-reconcile) und [Fehlerbehebung](import-and-export.md#troubleshooting).

@@ -2,7 +2,7 @@
 
 Gebruik de DocBits API om stamgegevens te importeren en na een melding gegevens van verwerkte documenten op te halen. Uw integratie verstuurt de API-aanvragen en draagt de resultaten over aan uw doelsysteem. De interactieve Swagger-documentatie van de API beschrijft de bewerkingen die in uw DocBits-omgeving beschikbaar zijn.
 
-## Checklist voor beheerder en integrator
+## Checklist voor beheerder en integrator <a id="admin-and-integrator-checklist"></a>
 
 **DocBits-beheerder**
 
@@ -18,7 +18,7 @@ Gebruik de DocBits API om stamgegevens te importeren en na een melding gegevens 
 
 ![Verantwoordelijkheden bij het instellen van de DocBits API-integratie](../../.gitbook/assets/api-integration-setup-nl.png)
 
-## Voordat u begint
+## Voordat u begint <a id="before-you-start"></a>
 
 1. Vraag uw DocBits-beheerder om de API-basis-URL, de Swagger/OpenAPI-URL, een [API-sleutel](../../administration-and-setup/settings/global-settings/integration/api-key-management.md) en de organisatie-ID voor uw **testomgeving**. Gebruik dezelfde omgeving en organisatie voor de webhook en de API-aanvragen.
 2. Geef het integratieaccount toegang tot de betreffende documenten en stamgegevens. Bewaar de sleutel in een geheimenbeheerder; zet deze niet in broncode, schermafbeeldingen of logboeken.
@@ -45,18 +45,18 @@ Onderstaande paden zijn relatief ten opzichte van de API-basis-URL. Toegang tot 
 
 | Methode en pad | Vereiste invoer | Gebruik |
 | --- | --- | --- |
-| `GET /document_type/get_document_types` | Geauthenticeerde sleutel | [Test de verbinding](#voordat-u-begint) en toon typen. |
-| `POST /document/process_documents` | Formulier: `org_id`, `files` | [Upload](#een-document-uploaden-en-de-status-controleren) een of meer bestanden. |
-| `GET /document/status/by-id/{doc_id}` | Pad `doc_id`, query `org_id` | [Controleer de status](#een-document-uploaden-en-de-status-controleren). |
-| `GET /document/by-id/{doc_id}` | Pad `doc_id`, query `org_id` | [Haal uitgelezen gegevens op](#exporteren-een-melding-ontvangen-en-een-document-ophalen). |
-| `GET /master_data_lookup/get_dataset_types` | Geauthenticeerde sleutel | [Toon datasets](#importeren-leveranciers--en-inkoopordergegevens-versturen). |
-| `GET /master_data_lookup/get_dataset_fields` | Query `dataset_name` | [Bekijk velden](#importeren-leveranciers--en-inkoopordergegevens-versturen). |
-| `POST /master_data_lookup/import_data` | Formulier `data_type` en CSV in `file` of `csv_data` | [Importeer stamgegevens](#importeren-leveranciers--en-inkoopordergegevens-versturen). |
-| `GET /master_data_lookup/get_data` | Query `data_type` | [Lees een pagina](#teruglezen-en-reconciliëren). |
-| `GET /master_data_lookup/download_csv` | Query `data_type`, stel `delimiter` in | [Download CSV](#teruglezen-en-reconciliëren). |
-| `GET /resource/document/{doc_id}/{filename}` | Pad `doc_id`, `filename`; query `token` voor authenticatie | [Haal een bestand op](#exporteren-een-melding-ontvangen-en-een-document-ophalen). |
+| `GET /document_type/get_document_types` | Geauthenticeerde sleutel | [Test de verbinding](#before-you-start) en toon typen. |
+| `POST /document/process_documents` | Formulier: `org_id`, `files` | [Upload](#upload-a-document-and-check-its-status) een of meer bestanden. |
+| `GET /document/status/by-id/{doc_id}` | Pad `doc_id`, query `org_id` | [Controleer de status](#upload-a-document-and-check-its-status). |
+| `GET /document/by-id/{doc_id}` | Pad `doc_id`, query `org_id` | [Haal uitgelezen gegevens op](#export-receive-a-notification-and-retrieve-a-document). |
+| `GET /master_data_lookup/get_dataset_types` | Geauthenticeerde sleutel | [Toon datasets](#import-send-supplier-and-purchase-order-data). |
+| `GET /master_data_lookup/get_dataset_fields` | Query `dataset_name` | [Bekijk velden](#import-send-supplier-and-purchase-order-data). |
+| `POST /master_data_lookup/import_data` | Formulier `data_type` en CSV in `file` of `csv_data` | [Importeer stamgegevens](#import-send-supplier-and-purchase-order-data). |
+| `GET /master_data_lookup/get_data` | Query `data_type` | [Lees een pagina](#read-back-and-reconcile). |
+| `GET /master_data_lookup/download_csv` | Query `data_type`, stel `delimiter` in | [Download CSV](#read-back-and-reconcile). |
+| `GET /resource/document/{doc_id}/{filename}` | Pad `doc_id`, `filename`; query `token` voor authenticatie | [Haal een bestand op](#export-receive-a-notification-and-retrieve-a-document). |
 
-## Een document uploaden en de status controleren
+## Een document uploaden en de status controleren <a id="upload-a-document-and-check-its-status"></a>
 
 Upload is een afzonderlijke inkomende stroom. Verstuur met een goedgekeurde test-PDF `invoice.pdf` een multipart-aanvraag. Herhaal `files` voor extra bestanden. `org_id` en `files` zijn verplicht; een optionele `sub_org_id` moet bij de organisatie horen.
 
@@ -87,7 +87,7 @@ Een verkort succesvol antwoord heeft deze vorm; de daadwerkelijke status en best
 
 Een ontbrekend document kan `{"success": false, "message": "No record found"}` retourneren. Controleer naast de HTTP-status ook de antwoordinhoud. Poll alleen met een afgesproken frequentie en stop of escaleer bij een fout of time-out. Wijzig de documentstatus niet in finished als ontvangstbevestiging.
 
-## Exporteren: een melding ontvangen en een document ophalen
+## Exporteren: een melding ontvangen en een document ophalen <a id="export-receive-a-notification-and-retrieve-a-document"></a>
 
 ![Webhookmelding en het ophalen van documenten](../../.gitbook/assets/api-integration-export-nl.png)
 
@@ -124,7 +124,7 @@ De melding is een signaal voor uw integratie om het document op te halen. Voor e
 
 Test de volledige stroom met een bekend document met de status finished. Vergelijk de ID en uitgelezen waarden in DocBits, de webhook, het API-antwoord en de bestemming. Test ook een ontbrekend of niet-toegankelijk document, een tijdelijke fout bij de bestemming en een herhaalde melding. Spreek af hoe ontbrekende of mislukte meldingen worden opgespoord en hersteld; ga niet uit van een bepaald herhaalbeleid van DocBits.
 
-## Importeren: leveranciers- en inkoopordergegevens versturen
+## Importeren: leveranciers- en inkoopordergegevens versturen <a id="import-send-supplier-and-purchase-order-data"></a>
 
 ![Stamgegevens importeren en verifiëren](../../.gitbook/assets/api-integration-import-nl.png)
 
@@ -151,7 +151,7 @@ curl --fail-with-body --get "$DOCBITS_API_BASE_URL/master_data_lookup/get_datase
 
 Als een suborganisatie binnen de scope valt, voegt u `--data-urlencode "sub_org_id=$DOCBITS_SUB_ORG_ID"` toe aan toepasselijke GET-aanvragen en neemt u `-F "sub_org_id=$DOCBITS_SUB_ORG_ID"` op in de import. Bevestig datasetnamen, veldmapping en rechten in uw eigen omgeving.
 
-### De leveranciers- en orderstroom ontwerpen
+### De leveranciers- en orderstroom ontwerpen <a id="design-the-supplier-and-order-feed"></a>
 
 Definieer eerst stabiele identificaties en hoe elk bronveld naar DocBits wordt gemapt. Importeer leveranciers vóór orders en controleer of de bijbehorende leverancier aanwezig is. Spreek met uw DocBits-beheerder af hoe de `supplier_id` van de order naar de leverancier in uw configuratie verwijst; ga er niet van uit dat een identificatie uit het bron-ERP automatisch overeenkomt. Een gebruikelijk mappingplan is:
 
@@ -211,7 +211,7 @@ Raadpleeg de [CSV-veldreferentie](../importing-supplier-and-purchase-order-data-
 
 Voor een nieuwe inkooporder met twee regels telt de implementatie de kop en beide regels als drie ingevoegde records. De import retourneert een JSON-succesindicator en bericht, bijvoorbeeld voor één nieuw ingevoegde leverancier: `{"success": true, "message": "Record(s) inserted: 1,  updated: 0 successfully"}`; de aantallen staan in het bericht. Controleer naast de HTTP-status ook de antwoordinhoud, waaronder eventuele succesindicatoren, fouten en aantallen ingevoegde/bijgewerkte records. Controleer de daadwerkelijke leverancier of inkooporder en de bijbehorende regels in DocBits en herhaal vervolgens een gecontroleerde import om het gekozen conflictgedrag te verifiëren. Bewaar bronidentificaties en vergelijk aantallen zodat mislukte of onvolledige batches kunnen worden onderzocht. Plan verdere imports in de klantintegratie pas nadat de mapping en het updategedrag zijn geverifieerd.
 
-### Teruglezen en reconciliëren
+### Teruglezen en reconciliëren <a id="read-back-and-reconcile"></a>
 
 Haal de eerste pagina leveranciersrecords op; gebruik `purchase_order` om orders te bekijken. Verhoog `skip` met de paginagrootte totdat alle relevante pagina’s zijn gecontroleerd. Gebruik dezelfde organisatie en, indien van toepassing, suborganisatie als bij de import. Vergelijk stabiele ID’s en daadwerkelijke velden, niet alleen aantallen rijen. Bevestig filtering en antwoordstructuur in Swagger van uw omgeving; stamgegevenslezingen kunnen worden gecachet.
 
@@ -233,7 +233,7 @@ curl --fail-with-body --get "$DOCBITS_API_BASE_URL/master_data_lookup/download_c
   --output suppliers-export.csv
 ```
 
-## Problemen oplossen
+## Problemen oplossen <a id="troubleshooting"></a>
 
 | Symptoom | Controle |
 | --- | --- |

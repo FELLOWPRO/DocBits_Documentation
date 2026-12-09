@@ -55,6 +55,8 @@ Lesen Sie [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md), 
 | [Den richtigen Agenten wählen](choose-the-right-agent.md) | Die integrierten Agenten verstehen und den passenden für Ihre Frage wählen |
 | [Verbindungsarten prüfen](review-connection-types.md) | Die vom Assistenten für den Wissensgraphen vorgeschlagenen Verbindungsarten freigeben, ändern oder ablehnen und jede Entscheidung zurücknehmen |
 | [Festlegen, woher eine Verbindung kommt](set-connection-source.md) | Eine Verbindungsart oder eine Art von Eintrag nur aus bestimmten Quellen zulassen, zum Beispiel Bestellungen nur aus der Tabelle |
+| [Zu einem Lieferanten fragen und den Beleg als Nachweis erhalten](ask-about-a-supplier.md) | Fragen, was mit einem Lieferanten vereinbart wurde, und den Wert mit Klausel und Vertrag als Quelle erhalten |
+| [Eine Rechnung gegen den Vertrag prüfen](check-invoice-against-contract.md) | Eine Rechnung mit Rahmenvertrag und Lieferschein vergleichen und jede Abweichung mit ihrer Quelle erhalten |
 | [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md) | Fragen, warum Menge, Einheit oder Preis einer Rechnung von Bestellung, Wareneingang und Frachtbrief abweichen, und die Antwort lesen |
 | [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md) | Fragen, warum eine Rechnung zu spät bezahlt wurde, und die Antwort mit Tagen je Schritt lesen |
 | [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md) | Administratoren: die Funktion pro Organisation einschalten und prüfen |
@@ -64,6 +66,7 @@ Lesen Sie [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md), 
 | [Modelle, Grenzen und Glossar](models-limits-glossary.md) | Sehen, welche Arten von Modellen genutzt werden, wo der Wissensgraph liegt, welche Grenzen er hat und was die Begriffe bedeuten |
 | [Websuche im Assistenten nutzen](web-search-use.md) | Benutzer: Fragen mit öffentlichem Informationsbedarf stellen, Quellen lesen und die Grenzen kennen |
 | [Websuche aktivieren und steuern](web-search-admin.md) | Administratoren: die optionale Websuche einschalten, Rückfrage festlegen, Datenschutz und Grenzen verstehen |
+| [Lieferkettenfälle im Chat untersuchen (Vorschau)](supply-chain-investigation-preview.md) | Sehen, was die Untersuchungsfunktionen zu Bestelländerungen, Wareneingängen, überfälligen Rechnungen, nicht abgerechneten Wareneingängen und Qualitätsfällen antworten, mit Beispieldaten |
 | [Branchenvorlagen](industry-templates/README.md) | Sehen, was die Vorlage Ihrer Branche bietet, mit Beispielfragen |
 
 {% hint style="warning" %}

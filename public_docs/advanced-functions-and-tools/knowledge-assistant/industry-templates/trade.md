@@ -49,6 +49,8 @@ Sie können auf Deutsch, Englisch oder Französisch fragen. In unseren Tests fol
 
 ## Am Demo-Satz nicht getestet
 
-Der Abgleich einer Rechnung mit einem Rahmenvertrag und das Entwerfen einer Reklamation wurden am Demo-Satz nicht getestet, der keine Rechnungen enthält. Der Assistent zahlt nicht, kündigt nicht und versendet nichts.
+Das Entwerfen einer Reklamation wurde in diesem Abschnitt nicht getestet. Der Assistent zahlt nicht, kündigt nicht und versendet nichts.
+
+Der Abgleich einer Rechnung mit einem Rahmenvertrag und einem Lieferschein wurde mit einer erfundenen Rechnung getestet, die absichtlich drei Abweichungen enthält. Siehe [Eine Rechnung gegen den Vertrag prüfen](../check-invoice-against-contract.md). Die Frage nach den Bedingungen eines Lieferanten ist in [Zu einem Lieferanten fragen und den Beleg als Nachweis erhalten](../ask-about-a-supplier.md) beschrieben.
 
 Wie gut der Assistent mit Ihren Dokumenten arbeitet, etwa mit langen Verträgen, Handschrift, Stempeln oder schlechten Kopien, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was Company Brain kann und was nicht](../what-it-can-and-cannot-do.md).

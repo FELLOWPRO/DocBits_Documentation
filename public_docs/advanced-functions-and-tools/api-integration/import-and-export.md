@@ -44,16 +44,16 @@ Eine erfolgreiche Antwort enthält `success: true` und ein `data`-Array der Doku
 
 | Methode und Pfad | Pflichtangaben | Verwendung |
 | --- | --- | --- |
-| `GET /document_type/get_document_types` | `X-API-KEY` | [Dokumenttypen](#vorbereitung) |
-| `POST /document/process_documents` | `org_id, files` | [Dokument hochladen](#dokumente-optional-hochladen-und-status-prüfen) |
-| `GET /document/status/by-id/{doc_id}` | `doc_id, org_id` | [Status](#dokumente-optional-hochladen-und-status-prüfen) |
-| `GET /document/by-id/{doc_id}` | `doc_id, org_id` | [Daten abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
-| `GET /master_data_lookup/get_dataset_types` | `X-API-KEY` | [Datensätze](#import-lieferanten-und-bestellungen-senden) |
-| `GET /master_data_lookup/get_dataset_fields` | `dataset_name` | [Felder](#import-lieferanten-und-bestellungen-senden) |
-| `POST /master_data_lookup/import_data` | `data_type, file / csv_data` | [CSV importieren](#import-lieferanten-und-bestellungen-senden) |
-| `GET /master_data_lookup/get_data` | `data_type` | [Seitenweise lesen](#zurücklesen-und-abgleichen) |
-| `GET /master_data_lookup/download_csv` | `data_type, delimiter` | [CSV herunterladen](#zurücklesen-und-abgleichen) |
-| `GET /resource/document/{doc_id}/{filename}` | `doc_id, filename, token` | [Datei abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
+| `GET /document_type/get_document_types` | Authentifizierter Schlüssel | [Dokumenttypen](#vorbereitung) |
+| `POST /document/process_documents` | Formular: `org_id`, `files` | [Dokument hochladen](#dokumente-optional-hochladen-und-status-prüfen) |
+| `GET /document/status/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Status](#dokumente-optional-hochladen-und-status-prüfen) |
+| `GET /document/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Daten abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
+| `GET /master_data_lookup/get_dataset_types` | Authentifizierter Schlüssel | [Datensätze](#import-lieferanten-und-bestellungen-senden) |
+| `GET /master_data_lookup/get_dataset_fields` | Query: `dataset_name` | [Felder](#import-lieferanten-und-bestellungen-senden) |
+| `POST /master_data_lookup/import_data` | Formular: `data_type` und CSV in `file` oder `csv_data` | [CSV importieren](#import-lieferanten-und-bestellungen-senden) |
+| `GET /master_data_lookup/get_data` | Query: `data_type` | [Seitenweise lesen](#zurücklesen-und-abgleichen) |
+| `GET /master_data_lookup/download_csv` | Query: `data_type`; `delimiter` setzen | [CSV herunterladen](#zurücklesen-und-abgleichen) |
+| `GET /resource/document/{doc_id}/{filename}` | Pfad: `doc_id`, `filename`; Query: `token` zur Authentifizierung | [Datei abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
 
 ## Dokumente optional hochladen und Status prüfen
 
@@ -82,6 +82,8 @@ Eine gekürzte erfolgreiche Antwort sieht so aus; Status und Dateiname sind doku
 ```json
 {"success": true, "status": "<status>", "name": "<filename>", "is_locked": false}
 ```
+
+Bei einem fehlenden Dokument kann die Antwort `{"success": false, "message": "No record found"}` lauten.
 
 Auch HTTP 200 kann `success: false` enthalten. In vereinbartem Abstand abfragen, bei Fehler oder Zeitüberschreitung eskalieren. Finished nicht als Empfangsbestätigung setzen.
 
@@ -191,6 +193,8 @@ curl --fail-with-body --request POST \
 
 Jede Bestellzeile bildet eine Position ab. Die erste Zeile liefert die Kopfdaten; Bestellnummer und Kopfdaten konsistent wiederholen. Die folgenden Werte sind Beispiele:
 
+Speichern Sie die folgende separate Bestelldatei als `purchase-orders.csv`.
+
 ```csv
 purchase_order_number,supplier_id,supplier_name,line_number,item_id,description,quantity,unit_of_measure,unit_price,currency
 PO-001,SUP-001,Example Supplier,10,ITEM-001,Example item,2,EA,12.50,EUR
@@ -221,6 +225,8 @@ Prüfen Sie HTTP-Status und Antwortinhalt einschließlich Erfolgsflag, Fehlern u
 
 Mit `skip` und `limit` alle relevanten Seiten lesen, IDs und Felder in derselben Organisation/Suborganisation abgleichen; Stammdatenabfragen können gecacht sein. `purchase_order` prüft Bestellungen:
 
+
+Erhöhen Sie `skip` bei jedem weiteren Abruf um die Seitengröße `limit`, bis alle relevanten Seiten geprüft sind.
 
 ```bash
 curl --fail-with-body --get "$DOCBITS_API_BASE_URL/master_data_lookup/get_data" \

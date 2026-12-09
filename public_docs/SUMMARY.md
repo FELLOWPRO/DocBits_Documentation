@@ -807,6 +807,7 @@
   * [Order Confirmation](infor-integration-and-configuration/exporting-to-infor/order-conformation.md)
   * [Document Export Mapping](infor-integration-and-configuration/exporting-to-infor/document-export-mapping.md)
   * [M3](infor-integration-and-configuration/exporting-to-infor/m3/README.md)
+    * [M3 export with a TOML mapping](infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
     * [Example Export M3](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Handling Charges with Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [M3 Configuration](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)

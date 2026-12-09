@@ -172,6 +172,8 @@ These fields exist in every export type:
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+For the mapping structure, setup and verification, see [M3 export with a TOML mapping](../../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md).
+
 <figure><img src="../../../../.gitbook/assets/prior-u024-en.png" alt="Infor IDM + M3 export configuration with TOML"><figcaption><p>Infor IDM + M3 export configuration with TOML</p></figcaption></figure>
 
 | Field | Description |

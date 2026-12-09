@@ -24,6 +24,8 @@ This page covers the Infor ION flow and the DocBits export configuration. The In
 
 5. Click **Save** to finalize the configuration.
 
+For the TOML variant, see [M3 export with a TOML mapping](toml-mapping.md).
+
 ## Step 2: Upload Mappings
 
 {% file src="../../../.gitbook/assets/CaptureDocument_to_ProcessSupplierInvoice.xml" %}

@@ -181,6 +181,8 @@ Ces champs existent dans tous les types d'exportation :
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[Exporter vers M3 avec un mapping TOML](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../.gitbook/assets/prior-u024-fr.png" alt="Configuration d'exportation Infor IDM + M3 avec TOML"><figcaption><p>Configuration d'exportation Infor IDM + M3 avec TOML</p></figcaption></figure>
 
 | Champ | Description |

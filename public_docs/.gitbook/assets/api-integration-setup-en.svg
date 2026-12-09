@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="853" viewBox="0 0 1440 853" role="img" aria-labelledby="title desc" xml:lang="en">
+<title id="title">Prepare the connection</title>
+<desc id="desc">The administrator provides access; the integrator verifies it.</desc>
+<rect width="1440" height="100%" fill="#f4f6f7"/>
+<style>text {font-family:Arial,"PingFang SC",sans-serif;fill:#152e43} .code {font-family:"DejaVu Sans Mono",Consolas,"PingFang SC",monospace;fill:#436079}</style>
+<text x="70" y="46" font-size="18" font-weight="700" letter-spacing="2" fill="#537283">DOCBITS · SYSTEM INTEGRATION</text>
+<text class="fit" data-max="1300" x="70" y="104" font-size="46" font-weight="700">Prepare the connection</text>
+<text class="fit" data-max="1300" x="70" y="151" font-size="26">The administrator provides access; the integrator verifies it.</text>
+<path d="M110 315 V334" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 327 L110 334 L117 327" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="195" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="254" r="26" fill="#135b4d"/>
+<text x="110" y="263" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">1</text>
+<text class="fit" data-max="1180" x="160" y="221" font-size="16" font-weight="700" letter-spacing="1" style="fill:#135b4d">ADMINISTRATOR</text>
+<text class="fit" data-max="1180" x="160" y="260" font-size="30" font-weight="700">Confirm the environment and organisation</text>
+<text class="fit code" data-max="1180" x="160" y="294" font-size="23">API base URL · organisation ID · optional sub-organisation</text>
+<path d="M110 457 V476" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 469 L110 476 L117 469" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="337" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="396" r="26" fill="#135b4d"/>
+<text x="110" y="405" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">2</text>
+<text class="fit" data-max="1180" x="160" y="363" font-size="16" font-weight="700" letter-spacing="1" style="fill:#135b4d">ADMINISTRATOR</text>
+<text class="fit" data-max="1180" x="160" y="402" font-size="30" font-weight="700">Provide a dedicated API key and access</text>
+<text class="fit code" data-max="1180" x="160" y="436" font-size="23">Document types · master data · key owner and rotation</text>
+<path d="M110 599 V618" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 611 L110 618 L117 611" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="479" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="538" r="26" fill="#135b4d"/>
+<text x="110" y="547" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">3</text>
+<text class="fit" data-max="1180" x="160" y="505" font-size="16" font-weight="700" letter-spacing="1" style="fill:#135b4d">ADMINISTRATOR</text>
+<text class="fit" data-max="1180" x="160" y="544" font-size="30" font-weight="700">Agree the mapping and outbound trigger</text>
+<text class="fit code" data-max="1180" x="160" y="578" font-size="23">Supplier and order IDs · notification contract · file selection</text>
+<rect x="70" y="621" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="680" r="26" fill="#154e73"/>
+<text x="110" y="689" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">4</text>
+<text class="fit" data-max="1180" x="160" y="647" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">SYSTEM INTEGRATOR</text>
+<text class="fit" data-max="1180" x="160" y="686" font-size="30" font-weight="700">Authorize and run a read-only request</text>
+<text class="fit code" data-max="1180" x="160" y="720" font-size="23">GET /document_type/get_document_types</text>
+<text class="fit" data-max="1300" x="70" y="826" font-size="21">Use the same environment and organisation throughout each flow.</text>
+</svg>

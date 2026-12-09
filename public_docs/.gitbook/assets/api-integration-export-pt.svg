@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="995" viewBox="0 0 1440 995" role="img" aria-labelledby="title desc" xml:lang="pt">
+<title id="title">Obter e entregar resultados de documentos</title>
+<desc id="desc">Processe notificações de forma assíncrona e registe cada entrega.</desc>
+<rect width="1440" height="100%" fill="#f4f6f7"/>
+<style>text {font-family:Arial,"PingFang SC",sans-serif;fill:#152e43} .code {font-family:"DejaVu Sans Mono",Consolas,"PingFang SC",monospace;fill:#436079}</style>
+<text x="70" y="46" font-size="18" font-weight="700" letter-spacing="2" fill="#537283">DOCBITS · INTEGRAÇÃO DE SISTEMAS</text>
+<text class="fit" data-max="1300" x="70" y="104" font-size="46" font-weight="700">Obter e entregar resultados de documentos</text>
+<text class="fit" data-max="1300" x="70" y="151" font-size="26">Processe notificações de forma assíncrona e registe cada entrega.</text>
+<path d="M110 315 V334" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 327 L110 334 L117 327" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="195" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="254" r="26" fill="#154e73"/>
+<text x="110" y="263" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">1</text>
+<text class="fit" data-max="1180" x="160" y="221" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRADOR DE SISTEMAS</text>
+<text class="fit" data-max="1180" x="160" y="260" font-size="30" font-weight="700">Autenticar, colocar em fila e confirmar o evento</text>
+<text class="fit code" data-max="1180" x="160" y="294" font-size="23">Use o evento e o conteúdo acordados; evite bloquear a exportação.</text>
+<path d="M110 457 V476" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 469 L110 476 L117 469" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="337" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="396" r="26" fill="#154e73"/>
+<text x="110" y="405" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">2</text>
+<text class="fit" data-max="1180" x="160" y="363" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRADOR DE SISTEMAS</text>
+<text class="fit" data-max="1180" x="160" y="402" font-size="30" font-weight="700">Verificar o estado do documento</text>
+<text class="fit code" data-max="1180" x="160" y="436" font-size="23">GET /document/status/by-id/{doc_id} · finished</text>
+<path d="M110 599 V618" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 611 L110 618 L117 611" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="479" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="538" r="26" fill="#154e73"/>
+<text x="110" y="547" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">3</text>
+<text class="fit" data-max="1180" x="160" y="505" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRADOR DE SISTEMAS</text>
+<text class="fit" data-max="1180" x="160" y="544" font-size="30" font-weight="700">Obter os dados do documento</text>
+<text class="fit code" data-max="1180" x="160" y="578" font-size="23">GET /document/by-id/{doc_id}</text>
+<path d="M110 741 V760" stroke="#8499a8" stroke-width="3"/>
+<path d="M103 753 L110 760 L117 753" fill="none" stroke="#8499a8" stroke-width="3"/>
+<rect x="70" y="621" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="680" r="26" fill="#154e73"/>
+<text x="110" y="689" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">4</text>
+<text class="fit" data-max="1180" x="160" y="647" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRADOR DE SISTEMAS</text>
+<text class="fit" data-max="1180" x="160" y="686" font-size="30" font-weight="700">Obter o ficheiro acordado</text>
+<text class="fit code" data-max="1180" x="160" y="720" font-size="23">GET /resource/document/{doc_id}/{filename}</text>
+<rect x="70" y="763" width="1300" height="120" rx="12" fill="#fff" stroke="#cfd9df"/>
+<circle cx="110" cy="822" r="26" fill="#154e73"/>
+<text x="110" y="831" font-size="26" font-weight="700" text-anchor="middle" style="fill:white">5</text>
+<text class="fit" data-max="1180" x="160" y="789" font-size="16" font-weight="700" letter-spacing="1" style="fill:#154e73">INTEGRADOR DE SISTEMAS</text>
+<text class="fit" data-max="1180" x="160" y="828" font-size="30" font-weight="700">Entregar ao destino e reconciliar</text>
+<text class="fit code" data-max="1180" x="160" y="862" font-size="23">Guarde o ID do documento DocBits e o resultado no destino.</text>
+<text class="fit" data-max="1300" x="70" y="968" font-size="21">Utilize o mesmo ambiente e a mesma organização em cada fluxo.</text>
+</svg>

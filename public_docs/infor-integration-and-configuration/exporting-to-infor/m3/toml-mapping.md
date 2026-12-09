@@ -73,7 +73,7 @@ To learn how to edit the criteria and actions for a rule, see [Rule Management](
 
 ## Step 3: Assign TOML to the export
 
-<figure><img src="../../../.gitbook/assets/prior-u024-en.png" alt="DocBits export configuration with Infor IDM + M3 (TOML) selected and empty ION API, IDM mapping and TOML mapping file fields"><figcaption><p>Example of an unsaved TOML export configuration. Choose the Infor type and provide the files required by your integration.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/prior-u024-en.png" alt="Example of an unsaved TOML export configuration. Choose the Infor type and provide the files required by your integration."><figcaption><p>Example of an unsaved TOML export configuration. Choose the Infor type and provide the files required by your integration.</p></figcaption></figure>
 
 1. Open **Settings → Export** in the intended organization. Create a configuration or open one you are authorized to maintain.
 2. Choose the **Document Type** and, if required, the **Sub-Organization**.

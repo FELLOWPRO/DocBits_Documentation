@@ -866,6 +866,8 @@
   * [Infor OS avec l'intégration de l'API DocBits](advanced-functions-and-tools/course/infor-os-with-docbits-api-integration.md)
   * [Export M3](advanced-functions-and-tools/course/m3-export.md)
   * [Synchronisation des dimensions Flex : Infor vers DocBits](advanced-functions-and-tools/course/sync-flex-dimensions-infor-to-docbits.md)
+* [Planifier votre intégration API DocBits](advanced-functions-and-tools/api-integration/README.md)
+  * [Importer et exporter des données avec l’API DocBits](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [Postman pour DocBits](advanced-functions-and-tools/postman-for-docbits/README.md)
   * [Testez votre connexion BOD avec Postman](advanced-functions-and-tools/postman-for-docbits/test-your-bod-connection-with-postman.md)
 * [Accès SQL](advanced-functions-and-tools/sql-access/README.md)

@@ -54,6 +54,8 @@ The assistant needs **one invoice**. If several invoices fit your information, i
 
 ## How to read the answer
 
+<figure><img src="../../.gitbook/assets/ka-uom-reconcile-en.png" alt="Chat answer about an invoice whose quantities do not agree with the purchase order: a table of purchase order, invoice, goods receipt and bill of lading with quantity and base quantity, and the explanation that the pack size differs: 40 lb per case on the order, 50 lb per case on the bill of lading"><figcaption><p>A real answer: the same 4,000 lb, but a 40 lb case on the order and a 50 lb case on the delivery.</p></figcaption></figure>
+
 An answer has the same building blocks every time. The wording differs from case to case.
 
 * **Documents per line.** Quantity, unit, price per unit and total of each document, with the document ID.

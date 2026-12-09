@@ -3,7 +3,7 @@
 Mit der DocBits API importieren Sie Stammdaten und rufen nach einer Benachrichtigung verarbeitete Dokumentdaten ab. Ihre Integration stellt die API-Anfragen und überträgt die Ergebnisse an das Zielsystem. Die interaktive Swagger-Dokumentation beschreibt die in Ihrer Umgebung verfügbaren Operationen.
 
 
-## API-Integration mit DocBits planen
+## API-Integration mit DocBits planen <a id="admin-and-integrator-checklist"></a>
 
 **DocBits-Administrator**
 
@@ -19,7 +19,7 @@ Mit der DocBits API importieren Sie Stammdaten und rufen nach einer Benachrichti
 
 ![Verantwortlichkeiten bei der Einrichtung der DocBits-API-Integration](../../.gitbook/assets/api-integration-setup-de.png)
 
-## Vorbereitung
+## Vorbereitung <a id="before-you-start"></a>
 
 1. Lassen Sie sich API-Basis-URL, Swagger/OpenAPI-URL, [API-Schlüssel](../../administration-and-setup/settings/global-settings/integration/api-key-management.md) und Organisations-ID für die **Testumgebung** geben. Verwenden Sie für Webhook und API dieselbe Umgebung und Organisation.
 2. Geben Sie dem Integrationskonto Zugriff auf die benötigten Dokumente und Stammdaten. Speichern Sie den Schlüssel in einem Secret Manager, nicht in Quelltext, Screenshots oder Logs.
@@ -44,18 +44,18 @@ Eine erfolgreiche Antwort enthält `success: true` und ein `data`-Array der Doku
 
 | Methode und Pfad | Pflichtangaben | Verwendung |
 | --- | --- | --- |
-| `GET /document_type/get_document_types` | Authentifizierter Schlüssel | [Dokumenttypen](#vorbereitung) |
-| `POST /document/process_documents` | Formular: `org_id`, `files` | [Dokument hochladen](#dokumente-optional-hochladen-und-status-prüfen) |
-| `GET /document/status/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Status](#dokumente-optional-hochladen-und-status-prüfen) |
-| `GET /document/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Daten abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
-| `GET /master_data_lookup/get_dataset_types` | Authentifizierter Schlüssel | [Datensätze](#import-lieferanten-und-bestellungen-senden) |
-| `GET /master_data_lookup/get_dataset_fields` | Query: `dataset_name` | [Felder](#import-lieferanten-und-bestellungen-senden) |
-| `POST /master_data_lookup/import_data` | Formular: `data_type` und CSV in `file` oder `csv_data` | [CSV importieren](#import-lieferanten-und-bestellungen-senden) |
-| `GET /master_data_lookup/get_data` | Query: `data_type` | [Seitenweise lesen](#zurücklesen-und-abgleichen) |
-| `GET /master_data_lookup/download_csv` | Query: `data_type`; `delimiter` setzen | [CSV herunterladen](#zurücklesen-und-abgleichen) |
-| `GET /resource/document/{doc_id}/{filename}` | Pfad: `doc_id`, `filename`; Query: `token` zur Authentifizierung | [Datei abrufen](#export-benachrichtigung-empfangen-und-dokument-abrufen) |
+| `GET /document_type/get_document_types` | Authentifizierter Schlüssel | [Dokumenttypen](#before-you-start) |
+| `POST /document/process_documents` | Formular: `org_id`, `files` | [Dokument hochladen](#upload-a-document-and-check-its-status) |
+| `GET /document/status/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Status](#upload-a-document-and-check-its-status) |
+| `GET /document/by-id/{doc_id}` | Pfad: `doc_id`; Query: `org_id` | [Daten abrufen](#export-receive-a-notification-and-retrieve-a-document) |
+| `GET /master_data_lookup/get_dataset_types` | Authentifizierter Schlüssel | [Datensätze](#import-send-supplier-and-purchase-order-data) |
+| `GET /master_data_lookup/get_dataset_fields` | Query: `dataset_name` | [Felder](#import-send-supplier-and-purchase-order-data) |
+| `POST /master_data_lookup/import_data` | Formular: `data_type` und CSV in `file` oder `csv_data` | [CSV importieren](#import-send-supplier-and-purchase-order-data) |
+| `GET /master_data_lookup/get_data` | Query: `data_type` | [Seitenweise lesen](#read-back-and-reconcile) |
+| `GET /master_data_lookup/download_csv` | Query: `data_type`; `delimiter` setzen | [CSV herunterladen](#read-back-and-reconcile) |
+| `GET /resource/document/{doc_id}/{filename}` | Pfad: `doc_id`, `filename`; Query: `token` zur Authentifizierung | [Datei abrufen](#export-receive-a-notification-and-retrieve-a-document) |
 
-## Dokumente optional hochladen und Status prüfen
+## Dokumente optional hochladen und Status prüfen <a id="upload-a-document-and-check-its-status"></a>
 
 Ein Testdokument als Multipart mit `org_id` und `files` senden; mehrere Dateien verwenden wiederholte `files`-Felder. Optional muss `sub_org_id` zur Organisation gehören. Die Ergebnisliste je Datei auf Fehler und `doc_id` prüfen; eine ID bedeutet nicht abgeschlossene Verarbeitung. `X-Idempotency-Key` schützt bei Wiederholungen nur bestmöglich und fail-open, nicht genau einmal. Unklare Ergebnisse vor erneutem Senden prüfen. Status abfragen:
 
@@ -87,7 +87,7 @@ Bei einem fehlenden Dokument kann die Antwort `{"success": false, "message": "No
 
 Auch HTTP 200 kann `success: false` enthalten. In vereinbartem Abstand abfragen, bei Fehler oder Zeitüberschreitung eskalieren. Finished nicht als Empfangsbestätigung setzen.
 
-## Export: Benachrichtigung empfangen und Dokument abrufen
+## Export: Benachrichtigung empfangen und Dokument abrufen <a id="export-receive-a-notification-and-retrieve-a-document"></a>
 
 ![Ablauf von Webhook-Benachrichtigung und Dokumentabruf](../../.gitbook/assets/api-integration-export-de.png)
 
@@ -127,7 +127,7 @@ curl --fail-with-body --get \
 
 Testen Sie ein abgeschlossenes Dokument Ende zu Ende und vergleichen Sie ID und Werte in DocBits, Webhook, API-Antwort und Ziel. Testen Sie auch fehlende oder nicht freigegebene Dokumente, vorübergehende Zielfehler und doppelte Benachrichtigungen. Vereinbaren Sie Erkennung und Wiederherstellung fehlgeschlagener oder ausgebliebener Benachrichtigungen; eine bestimmte Retry-Strategie ist nicht vorausgesetzt.
 
-## Import: Lieferanten und Bestellungen senden
+## Import: Lieferanten und Bestellungen senden <a id="import-send-supplier-and-purchase-order-data"></a>
 
 ![Stammdatenimport und Überprüfung](../../.gitbook/assets/api-integration-import-de.png)
 
@@ -156,7 +156,7 @@ curl --fail-with-body --get "$DOCBITS_API_BASE_URL/master_data_lookup/get_datase
   -H "X-API-KEY: $DOCBITS_API_KEY"
 ```
 
-### Lieferanten und Bestellungen zuordnen
+### Lieferanten und Bestellungen zuordnen <a id="design-the-supplier-and-order-feed"></a>
 
 Lieferanten vor Bestellungen laden. Stabile Quellkennungen auf `supplier_number` und den Bestellwert `supplier_id` abbilden und die Beziehung mit DocBits bestätigen; sie ist nicht automatisch garantiert. `customer_number`, `supplier_name`, `purchase_order_number`, `line_number`, `item_id`, `quantity`, `unit_of_measure` und `unit_price` sowie Einheiten und Dezimalwerte abstimmen. Für jede Bestellung eine stabile Nummer und je Position eine eigene stabile Nummer verwenden.
 
@@ -221,7 +221,7 @@ Prüfen Sie die [CSV-Feldreferenz](../importing-supplier-and-purchase-order-data
 
 Prüfen Sie HTTP-Status und Antwortinhalt einschließlich Erfolgsflag, Fehlern und Einfüge-/Aktualisierungszahlen. Kontrollieren Sie Lieferant beziehungsweise Bestellung und Positionen in DocBits und wiederholen Sie einen kontrollierten Import zur Prüfung des Konfliktverhaltens. Bewahren Sie Quellkennungen auf und vergleichen Sie die Zahlen. Planen Sie weitere Importe erst nach Prüfung von Zuordnung und Aktualisierung.
 
-## Zurücklesen und abgleichen
+## Zurücklesen und abgleichen <a id="read-back-and-reconcile"></a>
 
 Mit `skip` und `limit` alle relevanten Seiten lesen, IDs und Felder in derselben Organisation/Suborganisation abgleichen; Stammdatenabfragen können gecacht sein. `purchase_order` prüft Bestellungen:
 
@@ -247,7 +247,7 @@ curl --fail-with-body --get "$DOCBITS_API_BASE_URL/master_data_lookup/download_c
   --output suppliers-export.csv
 ```
 
-## Fehlerbehebung
+## Fehlerbehebung <a id="troubleshooting"></a>
 
 | Symptom | Prüfung |
 | --- | --- |

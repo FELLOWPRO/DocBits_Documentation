@@ -26,28 +26,28 @@ De DocBits-beheerder levert:
 - De afgesproken meldingstrigger, payload, ontvangerauthenticatie en antwoordcontract; voor bestandsophaling het geaccepteerde token en de selectie van de bestandsnaam.
 - Het ondersteuningscontact, omgevingsbeperkingen en de verwachte foutafhandeling.
 
-De integrator legt de mapping vast en valideert aannames met representatieve testgegevens. Volg de [configuratiechecklist](import-and-export.md#checklist-voor-beheerder-en-integrator).
+De integrator legt de mapping vast en valideert aannames met representatieve testgegevens. Volg de [configuratiechecklist](import-and-export.md#admin-and-integrator-checklist).
 
 ## 2. Verbinden en Swagger bekijken
 
-Open de Swagger-URL voor de geselecteerde omgeving, autoriseer met `X-API-KEY` en doe een alleen-lezen-aanvraag om documenttypen te tonen. Bevestig organisatiescope en rechten vóór elke schrijfactie. Zie [verbindings- en bewerkingsvoorbeelden](import-and-export.md#voordat-u-begint).
+Open de Swagger-URL voor de geselecteerde omgeving, autoriseer met `X-API-KEY` en doe een alleen-lezen-aanvraag om documenttypen te tonen. Bevestig organisatiescope en rechten vóór elke schrijfactie. Zie [verbindings- en bewerkingsvoorbeelden](import-and-export.md#before-you-start).
 
 ## 3. Leveranciers mappen en laden
 
-Spreek stabiele leveranciers- en klantidentificaties af en map bronvelden naar DocBits-CSV-kolommen. Importeer een kleine leveranciersbatch, bekijk het antwoord en lees de records terug. Bevestig welke bronwijzigingen een update vereisen en hoe verwijderde leveranciers worden behandeld. Zie [leveranciersmapping en import](import-and-export.md#importeren-leveranciers--en-inkoopordergegevens-versturen).
+Spreek stabiele leveranciers- en klantidentificaties af en map bronvelden naar DocBits-CSV-kolommen. Importeer een kleine leveranciersbatch, bekijk het antwoord en lees de records terug. Bevestig welke bronwijzigingen een update vereisen en hoe verwijderde leveranciers worden behandeld. Zie [leveranciersmapping en import](import-and-export.md#import-send-supplier-and-purchase-order-data).
 
 ## 4. Inkooporders mappen en laden
 
-Map na controle van de leveranciers elke orderkop en -regel, inclusief stabiele order- en regel-ID’s, leveranciersreferentie, hoeveelheden, eenheden en prijzen. Herhaal kopwaarden voor meerdere regels. Test een order met twee regels en controleer beide regels en de leveranciersrelatie in DocBits. Spreek eerste lading, delta-updates en de behandeling van verwijderde of afgesloten regels af. Zie [het uitgewerkte voorbeeld en reconciliatie](import-and-export.md#de-leveranciers--en-orderstroom-ontwerpen).
+Map na controle van de leveranciers elke orderkop en -regel, inclusief stabiele order- en regel-ID’s, leveranciersreferentie, hoeveelheden, eenheden en prijzen. Herhaal kopwaarden voor meerdere regels. Test een order met twee regels en controleer beide regels en de leveranciersrelatie in DocBits. Spreek eerste lading, delta-updates en de behandeling van verwijderde of afgesloten regels af. Zie [het uitgewerkte voorbeeld en reconciliatie](import-and-export.md#design-the-supplier-and-order-feed).
 
 ## 5. Documenten uploaden indien nodig
 
-Als de klantintegratie documenten aan DocBits levert, dien dan een testbestand in en bewaar de geretourneerde document-ID. Controleer verwerkingsstatus en fouten afzonderlijk. Zie [upload en status](import-and-export.md#een-document-uploaden-en-de-status-controleren).
+Als de klantintegratie documenten aan DocBits levert, dien dan een testbestand in en bewaar de geretourneerde document-ID. Controleer verwerkingsstatus en fouten afzonderlijk. Zie [upload en status](import-and-export.md#upload-a-document-and-check-its-status).
 
 ## 6. Documentgegevens en bestanden ophalen en leveren
 
-Spreek af of de integratie een geconfigureerde exportwebhook met documentgegevens ontvangt of een afzonderlijk geconfigureerde finished-statusmelding met een ID. Contracten en timing verschillen. Bouw een ontvanger, haal waar nodig de vereiste gegevens en het bestand op, map ze naar de bestemming en registreer elke uitkomst per document-ID. Zie [webhook en ophalen](import-and-export.md#exporteren-een-melding-ontvangen-en-een-document-ophalen).
+Spreek af of de integratie een geconfigureerde exportwebhook met documentgegevens ontvangt of een afzonderlijk geconfigureerde finished-statusmelding met een ID. Contracten en timing verschillen. Bouw een ontvanger, haal waar nodig de vereiste gegevens en het bestand op, map ze naar de bestemming en registreer elke uitkomst per document-ID. Zie [webhook en ophalen](import-and-export.md#export-receive-a-notification-and-retrieve-a-document).
 
 ## 7. Testen, plannen en monitoren
 
-Test normale en herhaalde meldingen, ontbrekende toegang, een ongeldig CSV-bestand, updates en fouten verderop in de keten. Vergelijk bronrecords, DocBits-resultaten en doelrecords; registreer ID’s, fouten en herstelacties zonder geheimen te loggen. Spreek vóór productie importschema’s, verantwoordelijkheid voor meldingen, reconciliatie, veilige herhaalpogingen en herstel van gemist werk af. Zie [teruglezen](import-and-export.md#teruglezen-en-reconciliëren) en [problemen oplossen](import-and-export.md#problemen-oplossen).
+Test normale en herhaalde meldingen, ontbrekende toegang, een ongeldig CSV-bestand, updates en fouten verderop in de keten. Vergelijk bronrecords, DocBits-resultaten en doelrecords; registreer ID’s, fouten en herstelacties zonder geheimen te loggen. Spreek vóór productie importschema’s, verantwoordelijkheid voor meldingen, reconciliatie, veilige herhaalpogingen en herstel van gemist werk af. Zie [teruglezen](import-and-export.md#read-back-and-reconcile) en [problemen oplossen](import-and-export.md#troubleshooting).

@@ -27,7 +27,7 @@ Klik op **Nieuw** om een regelset aan te maken. Een nieuwe regelset begint met h
 <figure><img src="../../../../.gitbook/assets/rule-management-row-menu-20261207-nl.png" alt="De lijst van Regelbeheer met het geopende rijmenu met Bewerking, Duplicaat en Verwijderen"><figcaption><p>Het rijmenu met Bewerking, Duplicaat en Verwijderen.</p></figcaption></figure>
 
 {% hint style="info" %}
-**Standaard**-sjablonen zijn alleen-lezen: ze openen als "Sjabloon bekijken", hun regelselectievakjes, **Opslaan** en **Test Export Json** zijn uitgeschakeld en ze kunnen niet worden verwijderd. Om er een aan te passen, dupliceert u het. De kopie krijgt het achtervoegsel "(Copy)" en kan vrij worden bewerkt.
+**Standaard**-sjablonen zijn alleen-lezen: ze openen als "Sjabloon bekijken", hun regelselectievakjes en **Opslaan** zijn uitgeschakeld en ze kunnen niet worden verwijderd. Om er een aan te passen, dupliceert u het. De kopie krijgt het achtervoegsel "(Copy)" en kan vrij worden bewerkt.
 {% endhint %}
 
 ## De editor
@@ -40,7 +40,7 @@ Klik op **Nieuw** om een regelset aan te maken. Een nieuwe regelset begint met h
 * Klik op een regel om die te selecteren. De knop **Regel toevoegen** verandert dan in **Regel bijwerken** (met **Annuleren**) en de panelen **Criteria** en **Acties** voor die regel openen (zie hieronder).
 * Het paneel **TOML-bestand** toont de volledige configuratie van de regelset als tekst. Regels die u toevoegt, worden erin geschreven; gevorderde gebruikers kunnen het bestand rechtstreeks bewerken.
 * **Opslaan** slaat de regelset op.
-* **Test Export Json** opent een testpaneel: voer een **Document id** in en klik op **Test**. Het toont de export-JSON die het document op dit moment oplevert met de exportconfiguratie die voor het documenttype is opgeslagen. Regelwijzigingen verschijnen daar pas nadat het TOML-bestand is opgeslagen en in de exportinstellingen is toegewezen (**Select TOML**); niet-opgeslagen wijzigingen in de editor worden niet gebruikt. De knop is voor **Standaard**-sjablonen uitgeschakeld.
+* **Test Export Json** opent een testpaneel: voer een **Document id** in en klik op **Test**. Het toont de export-JSON die het document op dit moment oplevert met de exportconfiguratie die voor het documenttype is opgeslagen. Regelwijzigingen verschijnen daar pas nadat het TOML-bestand is opgeslagen en in de exportinstellingen is toegewezen (**Select TOML**); niet-opgeslagen wijzigingen in de editor worden niet gebruikt. De knop werkt ook voor **Standaard**-sjablonen, zodat u de export-JSON ervan kunt bekijken voordat u er een dupliceert.
 
 <figure><img src="../../../../.gitbook/assets/rule-editor-test-20261207-nl.png" alt="Het testpaneel naast het TOML-bestand met het veld Document id en de knop Test"><figcaption><p>Het testpaneel van Test Export Json.</p></figcaption></figure>
 

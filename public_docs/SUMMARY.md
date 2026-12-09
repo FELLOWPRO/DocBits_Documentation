@@ -814,6 +814,8 @@
 
 ## 高级功能与工具 <a href="#advanced-functions-and-tools" id="advanced-functions-and-tools"></a>
 
+* [规划 DocBits API 集成](advanced-functions-and-tools/api-integration/README.md)
+  * [使用 DocBits API 导入和导出数据](advanced-functions-and-tools/api-integration/import-and-export.md)
 * [知识图谱探索器](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [什么是 DocBits 知识库？](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)

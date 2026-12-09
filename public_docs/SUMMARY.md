@@ -802,6 +802,7 @@
   * [订单确认](infor-integration-and-configuration/exporting-to-infor/order-conformation.md)
   * [文档导出映射](infor-integration-and-configuration/exporting-to-infor/document-export-mapping.md)
   * [M3](infor-integration-and-configuration/exporting-to-infor/m3/README.md)
+    * [使用 TOML 映射导出到 M3](infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
     * [M3 导出示例](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [使用 Infor M3 处理费用](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [M3 配置](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)

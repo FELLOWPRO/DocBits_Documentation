@@ -1,5 +1,7 @@
 # M3
 
+[Exportar a M3 con un mapeo TOML](toml-mapping.md)
+
 ## Paso 1: Crear un punto de conexión
 
 1. Navegue a **OS > ION > Conectar > Puntos de Conexión**

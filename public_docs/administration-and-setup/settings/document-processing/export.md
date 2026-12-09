@@ -183,6 +183,8 @@ Estos campos existen en todos los tipos de exportación:
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[Exportar a M3 con un mapeo TOML](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../.gitbook/assets/prior-u024-es.png" alt="Configuración de exportación Infor IDM + M3 con TOML"><figcaption><p>Configuración de exportación Infor IDM + M3 con TOML</p></figcaption></figure>
 
 | Campo | Descripción |

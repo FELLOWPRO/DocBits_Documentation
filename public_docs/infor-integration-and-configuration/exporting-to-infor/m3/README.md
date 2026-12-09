@@ -1,5 +1,7 @@
 # M3
 
+[M3-export met een TOML-toewijzing](toml-mapping.md)
+
 ## Stap 1: Een Connection Point aanmaken
 
 1. Navigeer naar **OS > ION > Connect > Connection Points**

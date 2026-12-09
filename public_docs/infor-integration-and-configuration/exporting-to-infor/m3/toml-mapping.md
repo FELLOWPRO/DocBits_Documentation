@@ -1,6 +1,10 @@
 # M3 export with a TOML mapping
 
-Use **Infor IDM + M3 (TOML)** when the M3 export is configured to build its field values from a TOML mapping. The mapping describes how DocBits values are placed in M3 fields and can contain rules for handling purchase-order differences. The actual field names, required values and accounting treatment depend on your M3 setup and document flow. Agree them with your M3 and finance administrators.
+A TOML file is a set of instructions for the export. It tells DocBits which value goes into which M3 field. It can also contain rules that decide how to handle differences between an invoice and its purchase order.
+
+For example, the file can say: take the invoice number from DocBits and send it as the M3 field `SINO`. It can map a purchase-order number for each receipt line, or define how a price difference is handled. The file does not send anything by itself: an active **Infor IDM + M3 (TOML)** export configuration must use it.
+
+The actual fields, required values and accounting treatment depend on your M3 setup. Agree changes with your M3 and finance administrators.
 
 ## Before you start
 
@@ -9,6 +13,19 @@ Use **Infor IDM + M3 (TOML)** when the M3 export is configured to build its fiel
 * Prepare representative non-production documents and an M3 test destination. Include a document with a purchase order, a document without one if applicable, and examples of relevant tax and price or quantity differences.
 
 ## How the mapping is used
+
+A TOML mapping has several parts. Start with the export fields, then check any rules that can change the prepared lines:
+
+| Part | What to check |
+| --- | --- |
+| `metadata` | The version and description help identify the file; they do not activate it. |
+| `export_configuration.header.fields` | Assigns document-wide values, such as invoice number and currency, to M3 header fields. |
+| `export_configuration.receipt_lines.fields` | Assigns values for each prepared purchase-order receipt line. |
+| `tax_lines`, `cost_lines`, `order_header_charges` and `order_line_charges` | Map the corresponding prepared tax, cost and charge lines when those lines are present. |
+| `debit_note` and `credit_note` | Contain separate mappings for notes created by the configured flow. |
+| `conflict_resolution.rule` | Contains rules with an active flag, criteria and actions. Review them together with the mapping. |
+| `enums` | Lists named options used in the configuration; do not assume every option is enabled as a rule. |
+
 
 DocBits first prepares the invoice data, including the results of applicable rules. It then maps the prepared values to M3 fields. The TOML can contain a `metadata` section, rule definitions and an `export_configuration` section. Depending on the flow, the export configuration contains mappings for the invoice header, tax lines, receipt lines, cost lines, order charges and debit or credit notes. An empty or missing line group in a particular document does not necessarily mean that its mapping is wrong: the document and its rules determine which lines are generated.
 
@@ -24,14 +41,46 @@ SINO = "[invoice_id]"
 PUNO = "[[purchase_order]]"
 ```
 
-In this example, the document's `invoice_id` supplies the M3 header field `SINO`; each prepared receipt line supplies its `purchase_order` to `PUNO`. A field name is a technical identifier, not necessarily the label shown on the validation screen. Verify that both the source and target exist in your setup. A syntactically valid TOML file can still produce empty or incorrect values if a referenced field is missing or the wrong line type is used.
+Read the first assignment from left to right:
+
+1. `SINO` is the target field in M3.
+2. The equals sign connects it to the value on the right.
+3. `[invoice_id]` tells DocBits to look up its document field named `invoice_id`. The quotation marks make the expression a TOML string.
+4. If the test document has invoice number `INV-1001` in that field, the intended value of `SINO` is `INV-1001`.
+
+For a receipt line, `PUNO = "[[purchase_order]]"` uses the purchase order on **that line**. The brackets around a section heading such as `[export_configuration.header.fields]` identify the TOML section; brackets *inside quotation marks* mark a value to look up. They serve different purposes.
+
+| Value in a mapping | Meaning | Example result |
+| --- | --- | --- |
+| `"[invoice_id]"` | Read a document field. | `INV-1001` for the example invoice. |
+| `"[[purchase_order]]"` | Read a value from the current prepared line. | The order number belonging to that line. |
+| `"example"` | Use the same literal text for each applicable document. | `example`. |
+
+These are illustrations, not settings to copy into production. A field name is a technical identifier, not necessarily the label on the validation screen. Confirm the source and target fields for your integration. A valid TOML file can still produce an empty or incorrect value if a field is missing or the wrong line type is used.
+
+### Change one field safely
+
+Suppose the M3 owner asks you to review which DocBits field supplies the invoice number:
+
+1. Open **Settings → Document Processing → Lookup Master Data → Rule Management** and open the applicable rule set. If it is a read-only **Default** template, first make an editable duplicate.
+2. In **TOML-File**, find `[export_configuration.header.fields]` and the `SINO` line. The text to the left is the M3 target; the value in quotation marks on the right is the source expression.
+3. Confirm the correct DocBits field ID with the document-type administrator. Edit the expression only if a change is needed; retain the quotation marks and brackets. Do not copy company-specific fixed values from another mapping.
+4. Save the rule set. Assign the saved rule set to the intended TOML export configuration using the steps below. An unsaved change is not used by the export test.
+5. With a non-production test invoice, use **Test Export Json** and check that `SINO` contains the expected invoice number. Then verify the actual transfer separately.
+
+The same approach applies to a line field, but check a representative line and use that mapping's line expression. A rule change is different from a field mapping change: a rule's criteria determine when its actions apply. Test an example both inside and outside the intended condition before relying on it.
 
 ## Configure the export
 
+<figure><img src="../../../.gitbook/assets/prior-u024-en.png" alt="DocBits export configuration with Infor IDM + M3 (TOML) selected and empty ION API, IDM mapping and TOML mapping file fields"><figcaption><p>Example of an unsaved TOML export configuration. Select the Infor type, then provide the applicable connection and mapping files. No customer files are shown.</p></figcaption></figure>
+
 1. In the intended organization, open **Settings → Export**. Create a configuration or open the configuration you are authorized to maintain.
 2. Select the intended **Document Type** and, where required, **Sub-Organization**. Under **Export**, choose **Infor**, then choose **Infor IDM + M3 (TOML)** as the **Infor Type**.
-3. Provide the connection and IDM mapping files required by your integration. For the M3 mapping, either select the approved TOML file or use **Select TOML** to select a rule set from [Rule Management](../../../administration-and-setup/settings/document-processing/rule-manager/README.md). Do not substitute the `.properties` M3 mapping used by the non-TOML variant.
+3. Provide the connection and IDM mapping files required by your integration. For the M3 mapping, either select the approved TOML file or use **Select Toml Sample** (called **Select TOML** in some versions) to select a rule set from [Rule Management](../../../administration-and-setup/settings/document-processing/rule-manager/README.md). Do not substitute the `.properties` M3 mapping used by the non-TOML variant.
 4. Review the selected files, document type and scope before saving. Reopen the configuration to check which mapping is assigned. Follow your change-control process when activating or changing an existing configuration.
+5. Back in the export list, locate the row for the same document type and sub-organization. Check that the TOML configuration is active (green indicator) and that **Export Method** is `infor-m3-toml-cloud`. The similarly named `infor-m3-cloud` method uses the other M3 mapping variant. A configuration title can be chosen freely, so check the method and active state rather than relying on its title. Also confirm that the intended TOML is assigned inside that configuration.
+
+An active row and an assigned file establish the configuration shown in DocBits; they do not by themselves prove which mapping a past export used or that a document reached M3. Check the execution result for the specific document as described below.
 
 ## Test and verify
 

@@ -798,6 +798,7 @@
   * [Potwierdzenie zamówienia](infor-integration-and-configuration/exporting-to-infor/order-conformation.md)
   * [Mapowanie eksportu dokumentów](infor-integration-and-configuration/exporting-to-infor/document-export-mapping.md)
   * [M3](infor-integration-and-configuration/exporting-to-infor/m3/README.md)
+    * [Eksport do M3 z mapowaniem TOML](infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
     * [Przykładowy eksport M3](infor-integration-and-configuration/exporting-to-infor/m3/example-export-m3.md)
     * [Obsługa opłat dodatkowych w Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/handling-charges-with-infor-m3.md)
     * [Konfigurowanie eksportu do Infor M3](infor-integration-and-configuration/exporting-to-infor/m3/m3-configuration.md)

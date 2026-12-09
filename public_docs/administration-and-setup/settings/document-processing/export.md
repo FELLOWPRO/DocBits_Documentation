@@ -181,6 +181,8 @@ Questi campi esistono in ogni tipo di esportazione:
 
 ### Infor IDM + M3 (toml) (CloudSuite)
 
+[Esportare in M3 con una mappatura TOML](../../../infor-integration-and-configuration/exporting-to-infor/m3/toml-mapping.md)
+
 <figure><img src="../../../.gitbook/assets/prior-u024-it.png" alt="Bozza di esportazione verso Infor IDM M3 con TOML. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo."><figcaption><p>Bozza di esportazione verso Infor IDM M3 con TOML. Le etichette Informazioni e Tipo di informazione indicano Infor e il relativo sottotipo.</p></figcaption></figure>
 
 | Campo | Descrizione |

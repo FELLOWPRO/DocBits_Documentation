@@ -174,6 +174,7 @@ Każdy dokument może mieć do 20 własnych pól (widoczne jako „20/20”). 21
 ## Wiki, graf wiedzy i galeria
 
 * **Gallery** (karta obok **Documents**): pokazuje obrazy **osadzone w dokumentach** (na przykład w PDF lub Word), pod warunkiem że przetwarzanie obrazów jest włączone. Zdjęcia przesłane osobno się tam nie pojawiają; są odczytywane przez rozpoznawanie tekstu i dostępne w pytaniach. Opisy obrazów były puste w naszych testach („No caption”).
+* **Graf wiedzy:** włącz go dla każdej bazy wiedzy w **ustawieniach** → **Knowledge Graph** (**Włącz ekstrakcję relacji encji**), gdy administrator włączy funkcję **Knowledge graph**. Co robi i ile kosztuje: [Graf wiedzy](knowledge-graph.md).
 * **Wiki i graf wiedzy:** asystent grafu wskazuje dla dokumentu powiązane dokumenty ze źródłami, na przykład które raporty odwołują się do listu przewozowego. Przetestowaliśmy to na osobnej demonstracyjnej bazie wiedzy, jeszcze nie na szablonach branżowych. Traktuj to jako zbudowane, ale jeszcze nieprzetestowane od początku do końca.
 
 ## Przegląd tygodniowy (Automations)

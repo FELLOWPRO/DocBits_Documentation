@@ -26,6 +26,7 @@ Te przypadki szkoleniowe wyjaśniają funkcje raportu. Rekomendacja ani podgląd
 | --- | --- |
 | [Wskaźniki i obliczenia](touchless-metrics.md) | Kategorie wyników, licznik i mianownik, działania AP i obliczenia |
 | [Korzystanie z panelu](touchless-dashboard.md) | Filtry, karty KPI, trendy, pierwsze blokady i elementy sterowania |
+| [Uwzględnienie wcześniejszych dokumentów](touchless-earlier-documents.md) | Odtworzenie wyników dla dokumentów sprzed włączenia Touchless |
 | [Przykłady: cena i ilość](touchless-examples.md) | Fikcyjne faktury i rzeczywiste widoki PO z Dev z różnicami ceny i ilości |
 | [Diagnoza dostawcy i klastry problemów](touchless-supplier-diagnosis.md) | Priorytetyzacja dostawców i powtarzających się przyczyn |
 | [Diagnoza dopasowania PO](touchless-po-matching-diagnosis.md) | Zrozumienie aktywnych reguł, tolerancji i przepływu decyzji |
@@ -45,6 +46,8 @@ Raport odczytuje cztery ustawienia organizacji, które administrator prowadzi w 
 | Minutes per AP intervention | 6 min | Czas, którego pracownik AP potrzebuje na poprawienie i zwolnienie jednego dokumentu. |
 | Cost per AP hour | 40 | Koszt jednej godziny pracy AP w walucie podanej poniżej. |
 | Currency (ISO code) | EUR | Waluta widoku kosztów, jako trzyliterowy kod ISO 4217, na przykład `EUR`, `CHF` lub `USD`. DocBits przechowuje kod wielkimi literami i odrzuca wartość, która nie jest kodem waluty, więc literówka nie trafi do raportu. |
+
+Ta sama karta zawiera także **Uwzględnij wcześniejsze dokumenty w raporcie Touchless**. To jest działanie, a nie ustawienie: zobacz [Uwzględnienie wcześniejszych dokumentów](touchless-earlier-documents.md).
 
 API sprawdza zapisane wartości ponownie i używa wartości domyślnej dla wartości, z którą nie może pracować.
 

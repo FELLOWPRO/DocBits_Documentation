@@ -189,3 +189,5 @@ redirects:
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/united-arab-emirates: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/united-arab-emirates.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/uruguay: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/uruguay.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/vietnam: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/vietnam.md
+    administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
+    administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md

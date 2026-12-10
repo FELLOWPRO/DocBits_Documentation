@@ -96,6 +96,23 @@ Kopiuj identyfikatory i tokeny z rzeczywistych odpowiedzi. Token z podglądem je
 
 Zrzut raportu pokazuje rekomendacje i szacowany wpływ, a nie zastosowanie lub wycofanie. Pomyślne zastosowanie wymaga odpowiedzi o sukcesie i wpisu w historii. Undo jest dostępne tylko tam, gdzie wybrana propozycja je obsługuje; zweryfikuj rzeczywiście przywrócone ustawienie. Ponowne wczytanie historii nie stosuje ustawienia, a wycofanie nie usuwa przeszłych interwencji na dokumentach.
 
+## Znajdź, co powtarzalnie psuje dopasowanie PO u jednego dostawcy
+
+> Jakie powtarzające się wzorce powodują, że automatyczne dopasowanie PO zawodzi u tego dostawcy, i która pojedyncza zmiana zwolniłaby najwięcej faktur? Niczego nie zmieniaj.
+
+Użyj `touchless_get_po_match_patterns` z `supplier_key` zwróconym przez `touchless_rank_supplier_opportunities` lub `touchless_diagnose_supplier`. Narzędzie tylko odczytuje. Bada faktury z **ostatnich 90 dni**, których automatyczne dopasowanie PO się nie powiodło, a które osoba następnie dopasowała ręcznie, i zgłasza każdy powtarzający się wzorzec, od najsilniejszego.
+
+| Wzorzec | Znaczenie | Zwykła poprawka |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | Ta sama pozycja odbiega za każdym razem w ten sam sposób. `proposed_tolerance_pct` to najmniejsza tolerancja pozycji, która zwalnia co najmniej 80% tych dokumentów. | Tolerancja pozycji |
+| `item_price_outdated` | Dostawca stale pobiera nową cenę. | Zaktualizuj cenę w PO lub w umowie; nie poszerzaj tolerancji |
+| `item_unit_ratio` | Ilość odbiega o stały współczynnik, a cena o jego odwrotność (`ratio`). | Korekta jednostki miary lub opakowania, a nie tolerancja |
+| `supplier_identifier_mismatch` | Dostawca nigdy nie przesyła Twojego numeru pozycji, choć cena i ilość się zgadzają. | Reguła PO przypisana do dostawcy z wpisem `activation_conditions` dla `supplier_id` (tylko silnik reguł) |
+
+Każdy wzorzec zawiera `replay`: ile nieudanych dokumentów dostawcy zostałoby dopasowanych po tej jednej zmianie. To **górna granica**, liczona dla par pozycji zaakceptowanych przez osobę, a nie obietnica. Jeśli `other_supplier_doc_count` jest większe niż 0, tolerancja pozycji poluzowałaby dopasowanie także u innych dostawców. `examined: false` oznacza, że nie dało się niczego odczytać, **a nie** że nic nie jest nie tak.
+
+Podejrzyj zmianę za pomocą `touchless_list_change_proposals` i `touchless_preview_change`. Zastosuj ją na stronie ustawień; `touchless_apply_change` nie stosuje zmian dopasowania PO.
+
 ## Powiązane strony
 
 * [Touchless Intelligence](./)

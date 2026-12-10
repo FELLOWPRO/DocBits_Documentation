@@ -15,6 +15,8 @@
 
 Wybrana u góry w DocBits **podorganizacja** zawęża kluczowe wskaźniki i kolejkę dostawców. Klastry problemów i analiza AI zawsze obejmują całą organizację.
 
+Raport obejmuje dokumenty, które DocBits zarejestrował od włączenia Touchless Intelligence. Aby uwzględnić starsze dokumenty, zobacz [Uwzględnienie wcześniejszych dokumentów](touchless-earlier-documents.md).
+
 ### Typ dokumentu u góry a wyuczone propozycje reguł
 
 Górny selektor i typ dokumentu w **Learned rule proposals** są w obecnie sprawdzanej implementacji niezależne. Sekcja ładuje własne dostępne typy i początkowo wybiera pierwszy wpis. Wybranie **ORDER_CONFIRMATION** u góry może więc pozostawić **INVOICE** wybrany poniżej. Te propozycje dotyczą faktur, a nie wybranych do wskaźników potwierdzeń zamówień.
@@ -82,6 +84,18 @@ Wybierz **Dokumenty** przy przyczynie, aby otworzyć panel boczny bez opuszczani
 * Jeśli ładowanie nie powiedzie się, użyj **Spróbuj ponownie**. Pusty wynik i błąd ładowania to różne stany.
 
 Kanał wydań **Vesta** zachowuje opisany powyżej wykres słupkowy. Jeśli strona pokazuje słupki, korzystasz z Vesty; jeśli rozwijaną listę, z Novy. Oba odpowiadają na to samo pytanie, więc pozostała część strony obowiązuje w obu przypadkach.
+
+### Utknęło w potoku
+
+**Utknęło w potoku** to powód, który spotkasz wśród pierwszych blokad. DocBits używa go, gdy dokument nie osiągnął stanu końcowego po **siedmiu dniach**. Taki dokument liczy się wtedy jako **wyjątek procesu**. Bez tej reguły niedokończony dokument pozostawałby **w toku** w nieskończoność i po cichu poprawiałby wskaźnik.
+
+Odczytuj ten powód jako stwierdzenie o **procesie**, a nie o dostawcy: potok nie zakończył dokumentu.
+
+* **Najczęściej musi zadziałać człowiek.** Dokument czekający w kolejce na osobę, na przykład *gotowy do walidacji*, *gotowy do przeglądu*, *zwalidowany, oczekuje na zatwierdzenie*, *oczekuje na drugie zatwierdzenie* lub *wstrzymany*, trafia do tego powodu po siedmiu dniach. Najpierw sprawdź kolejkę.
+* **Oczekiwanie na ERP.** Dokument, który został wyeksportowany, ale nadal czeka na potwierdzenie z ERP, może po siedmiu dniach trafić do tego powodu również.
+* **Zakończony dokument nie jest utknięty.** Dokument, który się zakończył lub został wyeksportowany bez dalszego oczekiwania, nigdy nie jest zgłaszany z tym powodem.
+
+**Przykład.** Wykres słupkowy lub lista pokazuje **Utknęło w potoku** z 30 dokumentami. Otwórz **Dokumenty** dla tego powodu i posortuj według daty otrzymania. Jeśli większość czeka na zatwierdzenie, skróć ścieżkę zatwierdzania lub dodaj osobę zatwierdzającą. Nie zaczynaj od dostawcy.
 
 ### Możliwości u dostawców
 

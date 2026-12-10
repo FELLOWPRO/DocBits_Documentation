@@ -174,6 +174,7 @@ Elk document kan maximaal 20 eigen velden hebben (weergegeven als "20/20"). Een 
 ## Wiki, kennisgrafiek en galerij
 
 * **Gallery** (tabblad naast **Documents**): toont afbeeldingen die **in documenten zijn ingebed** (bijvoorbeeld in PDF of Word), mits de beeldverwerking aan staat. Foto's die apart worden geüpload, verschijnen daar niet; ze worden met tekstherkenning gelezen en zijn beschikbaar voor vragen. De beschrijvingen van de afbeeldingen waren in onze tests leeg ("No caption").
+* **Kennisgrafiek:** schakel ze per kennisbank in onder **instellingen** → **Knowledge Graph** (**Entiteit-relatie-extractie inschakelen**), zodra een beheerder de functie **Knowledge graph** heeft ingeschakeld. Wat ze doet en wat ze kost: [Kennisgrafiek](knowledge-graph.md).
 * **Wiki en kennisgrafiek:** een grafiekassistent noemt voor een document de gerelateerde documenten met bronnen, bijvoorbeeld welke rapporten naar een vrachtbrief verwijzen. Wij hebben dit getest op een aparte demokennisbank, nog niet op de brancheprofielen. Beschouw het als gebouwd, maar nog niet end-to-end getest.
 
 ## Wekelijks overzicht (Automations)

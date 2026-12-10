@@ -819,6 +819,7 @@
   * [Wat is de DocBits-kennisbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Taken en waar u ze vindt](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [De juiste agent kiezen](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Kennisgrafiek: wat ze doet en wanneer u ze inschakelt](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [Verbindingstypen beoordelen](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [Kiezen waar een verbinding vandaan komt](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
   * [Verschillen in maateenheden in de chat laten toelichten](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)

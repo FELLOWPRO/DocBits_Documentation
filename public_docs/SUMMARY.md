@@ -745,6 +745,7 @@
   * [Touchless Intelligence](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
     * [Métricas e cálculo](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-metrics.md)
     * [Usar o painel](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md)
+    * [Incluir documentos anteriores](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-earlier-documents.md)
     * [Exemplos: preço e quantidade](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-examples.md)
     * [Touchless Intelligence: diagnóstico de fornecedores e clusters de problemas](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md)
     * [Touchless Intelligence: diagnóstico de PO Matching](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md)

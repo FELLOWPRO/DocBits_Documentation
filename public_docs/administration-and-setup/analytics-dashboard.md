@@ -197,4 +197,4 @@ Tabela danych zapewnia pełny dostęp do wszystkich podstawowych danych wierszy 
 
 ## Touchless Intelligence
 
-Karta **Touchless Intelligence** pokazuje, ile dokumentów przechodzi przez DocBits bez niczyjej ingerencji i dlaczego pozostałe się zatrzymują. Zobacz [Touchless Intelligence](touchless-intelligence.md).
+Karta **Touchless Intelligence** pokazuje, ile dokumentów przechodzi przez DocBits bez niczyjej ingerencji i dlaczego pozostałe się zatrzymują. Zobacz [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

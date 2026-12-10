@@ -64,6 +64,10 @@ Teksty AI są pisane w języku Twojej organizacji. Jeśli klaster został przean
 
 Jeśli pierwszą blokadą klastra jest powód związany z dopasowaniem PO (na przykład *Niezgodność pozycji PO* lub *Purchase order not found*), karta klastra pokazuje, jak DocBits próbuje dopasować fakturę do zamówienia zakupu. Zobacz [Diagnoza dopasowania PO](touchless-po-matching-diagnosis.md).
 
+### Gdy analiza jest nieaktualna
+
+Analiza AI opisuje dokumenty z dnia, w którym została napisana. Jeśli klaster zmienił się od tamtej pory, karta pokazuje uwagę, na przykład _Analiza z 3 grudnia na podstawie 28 dokumentów, obecnie 41._ Obok niej **Ponowna analiza** zapisuje nową analizę na podstawie bieżących dokumentów. Jak każda analiza AI, jest dostępna dla administratorów. Bez uwagi analiza nadal odpowiada klastrowi.
+
 ## Kto powinien poprawić dane?
 
 | Dowód | Miejsce działania |

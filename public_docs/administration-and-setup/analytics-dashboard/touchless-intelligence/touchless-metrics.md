@@ -26,7 +26,7 @@ Każdy dokument kończy się dokładnie **jednym** wynikiem:
 | **Pure touchless**    | Przetworzony od importu do eksportu **bez żadnego udziału człowieka**                                | Tak, jako sukces                                                                           |
 | **AP touchless**      | Przebiegł automatycznie, a osoba udzieliła tylko **akceptacji biznesowej**. Korekta nie była potrzebna | Tak, jako sukces                                                                        |
 | **AP assisted**       | Zakończony sukcesem, ale osoba musiała **poprawić pole, ponownie uruchomić dokument** lub w inny sposób wkroczyć; może być potrzebne nawet wtedy, gdy ekstrakcja była poprawna | Tak, poza licznikiem touchless; sam z siebie nie wskazuje przyczyny |
-| **Wyjątek procesu**   | Zakończony **błędem**, **odrzucony**, **odrzucony przez ERP** lub **zatrzymany** w potoku           | Tak, jako porażka                                                                          |
+| **Wyjątek procesu**   | Zakończony **błędem**, **odrzucony**, **odrzucony przez ERP** lub **zatrzymany** w potoku na siedem dni (zobacz [Utknęło w potoku](touchless-dashboard.md)) | Tak, jako porażka                                                                          |
 | **W toku**            | Jeszcze niezakończony                                                                               | **Nie**. Nie ma jeszcze wyniku                                                             |
 | **Nie kwalifikuje się** | Usunięty, zarchiwizowany, dokument testowy lub wykluczony typ dokumentu                           | **Nie**                                                                                    |
 

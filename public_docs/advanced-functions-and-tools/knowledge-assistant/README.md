@@ -53,6 +53,7 @@ Lisez [Ce qu'il peut et ne peut pas faire](what-it-can-and-cannot-do.md) avant d
 | --- | --- |
 | [Tâches et où les trouver](tasks-and-where-to-find-them.md) | Trouver où cliquer pour chaque tâche : configuration, téléchargement, questions, vérification des sources et gestion des bases de connaissances |
 | [Choisir le bon agent](choose-the-right-agent.md) | Comprendre les agents intégrés et choisir celui qui convient à votre question |
+| [Graphe de connaissances](knowledge-graph.md) | Comprendre ce que fait le commutateur **Activer l'extraction des relations entité-relation**, ce qu'il coûte et comment utiliser le résultat |
 | [Vérifier les types de connexion](review-connection-types.md) | Approuver, modifier ou rejeter les types de connexion que l'assistant propose pour le graphe de connaissances, et annuler chaque décision |
 | [Choisir d'où provient une connexion](set-connection-source.md) | N'autoriser un type de connexion ou un type d'élément que depuis certaines sources, par exemple les commandes uniquement depuis le tableau |
 | [Faire expliquer les écarts d'unité de mesure dans le chat](uom-reconcile.md) | Demander pourquoi la quantité, l'unité ou le prix d'une facture diffèrent de la commande, de la réception et du connaissement, puis lire la réponse |

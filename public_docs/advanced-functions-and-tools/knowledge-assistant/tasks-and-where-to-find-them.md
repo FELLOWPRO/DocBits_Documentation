@@ -174,6 +174,7 @@ Chaque document peut avoir jusqu'à 20 champs personnalisés (affichés « 20/20
 ## Wiki, graphe de connaissances et galerie
 
 * **Gallery** (onglet à côté de **Documents**) : affiche les images **intégrées dans des documents** (par exemple dans un PDF ou Word), à condition que le traitement des images soit activé. Les photos téléversées seules n'y apparaissent pas ; elles sont lues par reconnaissance de texte et disponibles pour les questions. Les descriptions des images étaient vides lors de nos tests (« No caption »).
+* **Graphe de connaissances :** activez-le par base de connaissances sous **paramètres** → **Knowledge Graph** (**Activer l'extraction des relations entité-relation**) dès qu'un administrateur a activé la fonction **Knowledge graph**. Ce qu'il fait et ce qu'il coûte : [Graphe de connaissances](knowledge-graph.md).
 * **Wiki et graphe de connaissances :** un assistant de graphe nomme, pour un document, les documents liés avec leurs sources, par exemple quels rapports renvoient à une lettre de voiture. Nous l'avons testé sur une base de connaissances de démonstration distincte, pas encore sur les modèles sectoriels. Considérez-le comme construit, mais pas encore testé de bout en bout.
 
 ## Aperçu hebdomadaire (Automations)

@@ -815,6 +815,7 @@
   * [Qu'est-ce que la base de connaissances DocBits ?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Tâches et où les trouver](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Choisir le bon agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Graphe de connaissances : ce qu'il fait et quand l'activer](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [Vérifier les types de connexion](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [Choisir d'où provient une connexion](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
   * [Faire expliquer les écarts d'unité de mesure dans le chat](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)

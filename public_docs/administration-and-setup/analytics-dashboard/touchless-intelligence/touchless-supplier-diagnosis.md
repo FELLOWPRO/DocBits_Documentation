@@ -83,7 +83,7 @@ Narzędzia i klasyfikację działań opisuje [Touchless przez MCP](touchless-mcp
 
 ## Powiązane strony
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnoza dopasowania PO](touchless-po-matching-diagnosis.md)
 * [Ślad dokumentu](touchless-document-trace.md)
 * [Propozycje zmian i raporty](touchless-change-proposals.md)

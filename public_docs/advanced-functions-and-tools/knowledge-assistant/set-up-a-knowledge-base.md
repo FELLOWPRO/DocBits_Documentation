@@ -3,7 +3,7 @@
 Wenn Sie eine Wissensdatenbank anlegen, legen Sie fest, wie DocBits Ihre Dokumente liest. Diese Seite erklärt jede Auswahl mit einem Beispiel, damit Sie gleich beim ersten Mal die richtige treffen. Einiges lässt sich nicht mehr ändern, sobald die Wissensdatenbank Dokumente enthält.
 
 {% hint style="info" %}
-Die Einstellungen einer bestehenden Wissensdatenbank öffnen Sie mit dem Zahnrad neben dem Reiter **Dokumente**. Sie sind in **Grundinformationen**, **Indexierung und Verarbeitung**, **Veröffentlichung** und **Verwaltung und Protokoll** gegliedert.
+Im Dialog **Wissensdatenbank anlegen** sehen Sie zuerst nur den Namen. Öffnen Sie die Zeile **Erweitert**, um Typ, Indexierung, Beschreibung, Chunking und die weiteren Einstellungen unten zu sehen. Die Einstellungen einer bestehenden Wissensdatenbank öffnen Sie mit dem Zahnrad neben dem Reiter **Dokumente**.
 {% endhint %}
 
 ## Schritt 1: Typ wählen
@@ -14,7 +14,11 @@ Die Einstellungen einer bestehenden Wissensdatenbank öffnen Sie mit dem Zahnrad
 | **FAQ (Fragen und Antworten)** | Sie bereits eine Liste von Fragen mit festen Antworten haben. | Die Liste Ihres Supports: „Wie setze ich mein Passwort zurück?“ mit der freigegebenen Antwort. |
 
 * **Dokumentenbasiert** liest ganze Dateien und teilt sie in Abschnitte. Das ist für die meisten Wissensdatenbanken richtig.
-* **FAQ** hält jede Frage mit ihrer Antwort zusammen. Nutzen Sie sie nur für strukturierte Frage-Antwort-Listen, nicht für gewöhnliche Dokumente.
+* **FAQ** ist für strukturierte Frage-Antwort-Listen, nicht für gewöhnliche Dokumente. Eine FAQ-Wissensdatenbank hat eigene **FAQ-Einstellungen** und bietet die Indexierung, das Chunking sowie die erweiterten und die Graph-Einstellungen unten nicht an.
+
+{% hint style="warning" %}
+Den Typ können Sie nicht mehr ändern, sobald die Wissensdatenbank Inhalt enthält.
+{% endhint %}
 
 ## Schritt 2: Indexierung wählen
 
@@ -31,7 +35,7 @@ Die Indexierung können Sie nur ändern, solange die Wissensdatenbank leer ist. 
 
 ## Schritt 3: Wissensdatenbank beschreiben
 
-Die **Beschreibung der Wissensdatenbank** sagt Menschen und Agenten, was darin liegt. Agenten lesen sie, um zu entscheiden, ob eine Frage zu dieser Wissensdatenbank gehört. Eine gute Beschreibung schickt die Fragen also an die richtige Stelle.
+Die **Beschreibung der Wissensdatenbank** (bis zu 200 Zeichen) sagt Menschen und Agenten, was darin liegt. Agenten lesen sie, um zu entscheiden, ob eine Frage zu dieser Wissensdatenbank gehört. Eine gute Beschreibung schickt die Fragen also an die richtige Stelle.
 
 Eine gute Beschreibung nennt:
 
@@ -39,7 +43,7 @@ Eine gute Beschreibung nennt:
 * die Art der Dokumente („unterschriebene PDF-Verträge und Nachträge“),
 * wofür sie nicht gedacht ist („keine Rechnungen, diese liegen in der Wissensdatenbank Rechnungen“).
 
-**KI-generierte Beschreibung:** Laden Sie Dokumente hoch, warten Sie, bis deren Zusammenfassungen fertig sind, und nutzen Sie dann **KI-Beschreibung erzeugen**. DocBits schreibt die Beschreibung aus den Dokumenten. Ihren eigenen Text überschreibt sie nie; mit **Als Beschreibung übernehmen** kopieren Sie sie hinüber und speichern.
+**KI-generierte Beschreibung:** Laden Sie Dokumente hoch, warten Sie, bis deren Zusammenfassungen fertig sind, und nutzen Sie dann **KI-Beschreibung erzeugen**. DocBits schreibt die Beschreibung aus den Dokumenten. Ihren eigenen Text überschreibt sie nie; mit **Als Beschreibung übernehmen** kopieren Sie sie in das Beschreibungsfeld (sie wird auf 200 Zeichen gekürzt) und speichern. Die Karte zeigt außerdem Themen und typische Fragen sowie wann sie erzeugt wurde und aus wie vielen Dokumenten.
 
 {% hint style="info" %}
 Das Erzeugen braucht eine Unterorganisation. Arbeiten Sie in der übergeordneten Organisation, wählen Sie zuerst eine Unterorganisation. In der übergeordneten Organisation kann nichts angelegt oder hochgeladen werden.
@@ -47,7 +51,7 @@ Das Erzeugen braucht eine Unterorganisation. Arbeiten Sie in der übergeordneten
 
 ## Schritt 4: Dokumentart wählen (Chunking)
 
-DocBits zerlegt jedes Dokument in Abschnitte (Chunks). Zu kleine Abschnitte verlieren den Zusammenhang, zu große machen Antworten ungenau. Die Liste **Dokumentart** trägt für die häufigsten Fälle passende Werte ein. Sie können danach jeden Wert noch ändern.
+DocBits zerlegt jedes Dokument in Abschnitte (Chunks). Zu kleine Abschnitte verlieren den Zusammenhang, zu große machen Antworten ungenau. Die Schaltflächen **Dokumentart** tragen für die häufigsten Fälle passende Werte ein. Sie können danach jeden Wert noch ändern.
 
 | Dokumentart | So wird geteilt | Wählen Sie sie für |
 | --- | --- | --- |
@@ -77,7 +81,7 @@ Alle sind optional. Sie verlängern die Verarbeitungszeit eines Dokuments.
 
 ## Schritt 6: Wissensgraph
 
-Der **Wissensgraph** ist eine eigene Einstellung. Schalten Sie **Entitäten-Beziehungs-Extraktion aktivieren** ein, liest DocBits den Text und findet die Dinge darin (Entitäten, zum Beispiel Firmen, Personen oder Produkte) und wie sie zusammenhängen (Beziehungen).
+Der **Wissensgraph** ist eine eigene Einstellung. Er erscheint unter **Indexierung und Verarbeitung** nur, wenn Ihr Administrator die Funktion **Wissensgraph** für die Organisation eingeschaltet hat und Sie in einer Unterorganisation arbeiten. Schalten Sie **Entitäten-Beziehungs-Extraktion aktivieren** ein, liest DocBits den Text und findet die Dinge darin (Entitäten, zum Beispiel Firmen, Personen oder Produkte) und wie sie zusammenhängen (Beziehungen).
 
 Beispiel: Aus dem Satz „Müller GmbH liefert die Pumpe P-200 an das Werk in Hamburg“ behält der Graph *Müller GmbH*, *Pumpe P-200* und *Hamburg* als Entitäten, mit den Beziehungen „liefert“ und „liegt in“.
 

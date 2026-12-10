@@ -46,7 +46,7 @@ To export dashboard data, the option **Export Dashboard Data** in the [General](
   * **All Users**: All users who have been granted the necessary [permissions](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) can assign documents.
 * **Restart**: Defines who may restart documents. The default is **Only Admin and Assignee**.
   * **Only for Admin**: Only users with Admin privileges can restart documents, regardless of permissions granted to non-admin users.
-  * **Only Admin and Assignee**: Only users with Admin privileges and the assigned user can restart the document.
+  * **Only Admin and Assignee**: Only users with Admin privileges and the assigned user can restart the document. The assigned user can restart it from the document's action menu and through the bulk **Restart** action; documents assigned to someone else stay protected.
   * **All Users**: All users who have been granted the necessary [permissions](../groups-users-and-permissions/groups-and-permissions/activating-permissions.md) can restart documents.
   * What a restart discards and when the entry is offered is described in [Row actions](../../../../end-user-and-partner-section/end-user-section/dashboard/row-actions.md#restart).
 

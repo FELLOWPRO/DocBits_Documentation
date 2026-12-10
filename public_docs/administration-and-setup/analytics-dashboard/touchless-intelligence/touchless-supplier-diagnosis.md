@@ -60,6 +60,10 @@ Cada causa muestra su **fuente**, de modo que pueda distinguir un hallazgo deriv
 
 Los textos de IA se escriben en el idioma de su organización. Si un clúster se analizó en otro idioma, utilice **Analyse in this language**.
 
+### Cuando un análisis está desactualizado
+
+Un análisis de IA describe los documentos del día en que se redactó. Si el clúster ha cambiado desde entonces, la tarjeta muestra una nota, por ejemplo _Análisis de 3 de diciembre basado en 28 documentos, actualmente 41._ Junto a ella, **Reanaliza** redacta un análisis nuevo a partir de los documentos actuales. Como todo análisis de IA, está disponible para los administradores. Sin la nota, el análisis sigue correspondiendo al clúster.
+
 ## ¿Quién debe corregir los datos?
 
 | Evidencia | Dónde investigar o corregir |
@@ -79,7 +83,7 @@ Las herramientas y la clasificación de las acciones humanas se explican en [Tou
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnóstico de la coincidencia con la OC](touchless-po-matching-diagnosis.md)
 * [Seguimiento del documento](touchless-document-trace.md)
 * [Propuestas de cambio e informes](touchless-change-proposals.md)

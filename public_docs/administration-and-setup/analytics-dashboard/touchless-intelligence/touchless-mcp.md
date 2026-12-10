@@ -96,6 +96,23 @@ Copie los IDs y tokens de respuestas reales. Un token que previsualiza un valor 
 
 La captura del informe muestra recomendaciones e impacto estimado, no la aplicación ni la reversión. Una aplicación correcta necesita una respuesta de éxito y una entrada en el historial. Undo solo está disponible cuando la propuesta seleccionada lo admite; verifique el ajuste realmente restablecido. Volver a cargar el historial no aplica ningún ajuste, y la reversión no elimina las intervenciones pasadas sobre documentos.
 
+## Encontrar qué hace fallar la coincidencia con la OC de un proveedor
+
+> ¿Qué patrones recurrentes hacen fallar la coincidencia automática con la OC de este proveedor y qué único cambio liberaría más facturas? No cambies nada.
+
+Use `touchless_get_po_match_patterns` con el `supplier_key` devuelto por `touchless_rank_supplier_opportunities` o `touchless_diagnose_supplier`. La herramienta solo lee. Examina las facturas de los **últimos 90 días** cuya coincidencia automática con la OC falló y que una persona emparejó después a mano, e informa de cada patrón recurrente, del más fuerte al más débil.
+
+| Patrón | Significado | Corrección habitual |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | El mismo artículo se desvía siempre de la misma manera. `proposed_tolerance_pct` es la tolerancia de artículo más pequeña que libera al menos el 80 % de esos documentos. | Una tolerancia de artículo |
+| `item_price_outdated` | El proveedor cobra un precio nuevo estable. | Actualizar el precio del pedido o del contrato; no ampliar una tolerancia |
+| `item_unit_ratio` | La cantidad difiere en un factor constante y el precio en su inverso (`ratio`). | Una corrección de unidad de medida o de embalaje, no una tolerancia |
+| `supplier_identifier_mismatch` | El proveedor nunca envía su número de artículo mientras el precio y la cantidad coinciden. | Una regla de OC específica del proveedor con una entrada `activation_conditions` sobre `supplier_id` (solo motor de reglas) |
+
+Cada patrón incluye un `replay`: cuántos de los documentos fallidos del proveedor habrían coincidido tras ese único cambio. Es un **límite superior**, contado sobre los pares de líneas que una persona aceptó, no una promesa. Si `other_supplier_doc_count` es mayor que 0, una tolerancia de artículo también relajaría la coincidencia para otros proveedores. `examined: false` significa que no se pudo leer nada, **no** que no haya ningún problema.
+
+Previsualice un cambio con `touchless_list_change_proposals` y `touchless_preview_change`. Aplíquelo en la página de ajustes; `touchless_apply_change` no aplica cambios de coincidencia con la OC.
+
 ## Páginas relacionadas
 
 * [Touchless Intelligence](./)

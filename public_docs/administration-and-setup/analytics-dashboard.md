@@ -220,4 +220,4 @@ La Tabla de Datos proporciona acceso completo a todos los datos de fila subyacen
 
 ## Touchless Intelligence
 
-La pestaña **Inteligencia sin contacto** muestra cuántos documentos pasan por DocBits sin que nadie los toque y por qué se detienen los demás. Véase [Touchless Intelligence](touchless-intelligence.md).
+La pestaña **Inteligencia sin contacto** muestra cuántos documentos pasan por DocBits sin que nadie los toque y por qué se detienen los demás. Véase [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

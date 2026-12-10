@@ -15,6 +15,8 @@
 
 La **suborganización** que seleccionó en la parte superior de DocBits limita las cifras clave y la cola de proveedores. Los clústeres de problemas y el análisis con IA siempre abarcan toda la organización.
 
+El informe abarca los documentos que DocBits registró desde que se activó Touchless Intelligence. Para incluir documentos más antiguos, véase [Incluir documentos anteriores](touchless-earlier-documents.md).
+
 ### Tipo de documento superior frente a propuestas de reglas aprendidas
 
 El selector superior y el tipo de documento de **Learned rule proposals** son independientes en la implementación comprobada actualmente. Ese apartado carga sus propios tipos disponibles y elige inicialmente la primera entrada. Por tanto, seleccionar **ORDER_CONFIRMATION** arriba puede dejar **INVOICE** seleccionado abajo. Esas propuestas se refieren a facturas, no a las confirmaciones de pedido elegidas para las métricas.
@@ -82,6 +84,18 @@ Seleccione **Documentos** en un motivo para abrir un panel lateral sin salir del
 * Si falla la carga, use **Reintentar**. Un resultado vacío y un error de carga son estados diferentes.
 
 El canal de publicación **Vesta** conserva el gráfico de barras descrito anteriormente. Si su página muestra barras, está en Vesta; si muestra la lista ampliable, está en Nova. Ambos responden a la misma pregunta, por lo que el resto de esta página se aplica en ambos casos.
+
+### Atascado en el proceso
+
+**Atascado en el proceso** es un motivo que se encuentra entre los primeros bloqueos. DocBits lo usa cuando un documento no ha alcanzado un estado final después de **siete días**. El documento cuenta entonces como **Excepción de proceso**. Sin esta regla, un documento sin terminar permanecería **in progress** para siempre y mejoraría la tasa sin que se notara.
+
+Lea el motivo como una afirmación sobre el **proceso**, no sobre el proveedor: el pipeline no terminó el documento.
+
+* **Lo más habitual es que una persona deba actuar.** Un documento que espera en una cola a una persona, por ejemplo *listo para validación*, *listo para revisión*, *validado pendiente de aprobación*, *pendiente de segunda aprobación* o *en espera*, llega a este motivo después de siete días. Mire primero la cola.
+* **A la espera del ERP.** Un documento que se exportó pero sigue esperando la confirmación del ERP también puede llegar a este motivo después de siete días.
+* **Un documento terminado no está atascado.** Un documento que ha terminado o que se ha exportado sin más espera nunca se notifica con este motivo.
+
+**Ejemplo.** El gráfico de barras o la lista muestra **Atascado en el proceso** con 30 documentos. Abra **Documents** para el motivo y ordene por fecha de recepción. Si la mayoría espera una aprobación, acorte la ruta de aprobación o añada un aprobador. No empiece por el proveedor.
 
 ### Oportunidades por proveedor
 

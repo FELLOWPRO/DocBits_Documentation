@@ -26,7 +26,7 @@ Cada documento termina en exactamente **un** resultado:
 | **Pure touchless** | Procesado desde la importación hasta la exportación **sin ninguna intervención humana** | Sí, como éxito |
 | **AP touchless** | Se ejecutó automáticamente y una persona solo dio la **aprobación de negocio**. No se necesitó ninguna corrección | Sí, como éxito |
 | **AP assisted** | Terminó con éxito, pero una persona tuvo que **corregir un campo, reiniciar el documento** o intervenir de otro modo; esto puede ser necesario incluso cuando la extracción fue correcta | Sí, fuera del numerador touchless; no identifica por sí mismo la causa |
-| **Excepción de proceso** | Terminó en **error**, fue **rechazado**, fue **rechazado por el ERP** o se **estancó** en el pipeline | Sí, como fallo |
+| **Excepción de proceso** | Terminó en **error**, fue **rechazado**, fue **rechazado por el ERP** o se **estancó** en el pipeline durante siete días (véase «Atascado en el proceso» en [Usar el panel](touchless-dashboard.md)) | Sí, como fallo |
 | **In progress** | Todavía no ha terminado | **No**. Aún no tiene resultado |
 | **Not eligible** | Eliminado, archivado, un documento de prueba o un tipo de documento excluido | **No** |
 

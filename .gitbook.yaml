@@ -136,3 +136,8 @@ redirects:
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/xrechnung-3-0-2-ubl: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/germany.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/xrechnung-3-0-cii: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/germany.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/xrechnung-3-0-ubl: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/germany.md
+    administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
+    administration-and-setup/touchless-change-proposals: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md
+    administration-and-setup/touchless-document-trace: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-document-trace.md
+    administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md
+    administration-and-setup/touchless-supplier-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md

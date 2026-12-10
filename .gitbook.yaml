@@ -190,3 +190,5 @@ redirects:
     administration-and-setup/workflow/workflow-troubleshooting: administration-and-setup/workflow/workflow-troubleshooting.md
     administration-and-setup/workflow/card-reference-standard: administration-and-setup/workflow/card-reference-standard.md
     administration-and-setup/workflow/advanced-workflow-builder/videos: administration-and-setup/workflow/advanced-workflow-videos.md
+    administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
+    administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md

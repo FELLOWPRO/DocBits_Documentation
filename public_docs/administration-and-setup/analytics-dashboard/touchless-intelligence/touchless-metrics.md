@@ -26,7 +26,7 @@ Every document ends in exactly **one** outcome:
 | **Pure touchless**    | Processed from import to export with **no human involvement at all**                                | Yes, as a success                                                                          |
 | **AP touchless**      | Ran automatically, and a person only gave the **business approval**. No correction was needed       | Yes, as a success                                                                          |
 | **AP assisted**       | Finished successfully, but a person had to **correct a field, restart the document** or otherwise step in; this can be needed even when extraction was correct | Yes, outside the touchless numerator; it does not by itself identify the cause |
-| **Process exception** | Ended in an **error**, was **rejected**, was **refused by the ERP**, or **stalled** in the pipeline | Yes, as a miss                                                                             |
+| **Process exception** | Ended in an **error**, was **rejected**, was **refused by the ERP**, or **stalled** in the pipeline for seven days (see [Stuck in the pipeline](touchless-dashboard.md#stuck-in-the-pipeline)) | Yes, as a miss                                                                             |
 | **In progress**       | Not finished yet                                                                                    | **No**. It has no outcome yet                                                              |
 | **Not eligible**      | Deleted, archived, a test document, or an excluded document type                                    | **No**                                                                                     |
 

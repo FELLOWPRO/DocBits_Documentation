@@ -96,6 +96,23 @@ Copy IDs and tokens from genuine responses. A token previewing one value cannot 
 
 The report screenshot shows recommendations and estimated impact, not application or rollback. A successful apply needs a success response and history entry. Undo is available only where the selected proposal supports it; verify the actual restored setting. Reloading history does not apply a setting, and rollback does not delete past document interventions.
 
+## Find what keeps breaking PO matching for one supplier
+
+> Which recurring patterns make automatic PO matching fail for this supplier, and which single change would release the most invoices? Do not change anything.
+
+Use `touchless_get_po_match_patterns` with the `supplier_key` returned by `touchless_rank_supplier_opportunities` or `touchless_diagnose_supplier`. The tool only reads. It examines invoices of the **last 90 days** whose automatic PO match failed and that a person then matched by hand, and reports each recurring pattern, strongest first.
+
+| Pattern | Meaning | Usual fix |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | The same item deviates in the same way every time. `proposed_tolerance_pct` is the smallest item tolerance that releases at least 80% of those documents. | An item tolerance |
+| `item_price_outdated` | The supplier charges a stable new price. | Update the PO or contract price; do not widen a tolerance |
+| `item_unit_ratio` | The quantity is off by a constant factor and the price by its inverse (`ratio`). | A unit-of-measure or packing correction, not a tolerance |
+| `supplier_identifier_mismatch` | The supplier never sends your item number while price and quantity agree. | A supplier-scoped PO rule with an `activation_conditions` entry on `supplier_id` (rules engine only) |
+
+Each pattern carries a `replay`: how many of the supplier's failed documents would have matched after that one change. It is an **upper bound**, counted over the line pairs a person accepted, not a promise. If `other_supplier_doc_count` is above 0, an item tolerance would also loosen matching for other suppliers. `examined: false` means that nothing could be read, **not** that nothing is wrong.
+
+Preview a change with `touchless_list_change_proposals` and `touchless_preview_change`. Apply it on the settings page; `touchless_apply_change` does not apply PO matching changes.
+
 ## Related pages
 
 * [Touchless Intelligence](./)

@@ -96,6 +96,23 @@ Copiez les identifiants et jetons depuis de véritables réponses. Un jeton qui 
 
 La capture du rapport montre des recommandations et un impact estimé, pas une application ni une annulation. Une application réussie nécessite une réponse de succès et une entrée d'historique. Undo n'est disponible que lorsque la proposition sélectionnée le permet ; vérifiez le paramètre réellement restauré. Recharger l'historique n'applique pas de paramètre, et une annulation ne supprime pas les interventions passées sur les documents.
 
+## Trouver ce qui bloque régulièrement le rapprochement avec le BC pour un fournisseur
+
+> Quels motifs récurrents font échouer le rapprochement automatique avec le BC pour ce fournisseur, et quelle modification unique libérerait le plus de factures ? Ne modifie rien.
+
+Utilisez `touchless_get_po_match_patterns` avec le `supplier_key` renvoyé par `touchless_rank_supplier_opportunities` ou `touchless_diagnose_supplier`. L'outil est en lecture seule. Il examine les factures des **90 derniers jours** dont le rapprochement automatique avec le BC a échoué et qu'une personne a ensuite rapprochées à la main, et signale chaque motif récurrent, du plus fort au plus faible.
+
+| Motif | Signification | Correction habituelle |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | Le même article s'écarte de la même manière à chaque fois. `proposed_tolerance_pct` est la plus petite tolérance par article qui libère au moins 80 % de ces documents. | Une tolérance par article |
+| `item_price_outdated` | Le fournisseur facture un nouveau prix stable. | Mettre à jour le prix du BC ou du contrat ; n'élargissez pas une tolérance |
+| `item_unit_ratio` | La quantité est décalée d'un facteur constant et le prix de son inverse (`ratio`). | Une correction d'unité de mesure ou de conditionnement, pas une tolérance |
+| `supplier_identifier_mismatch` | Le fournisseur n'envoie jamais votre numéro d'article alors que le prix et la quantité concordent. | Une règle de BC propre au fournisseur avec une entrée `activation_conditions` sur `supplier_id` (moteur de règles uniquement) |
+
+Chaque motif comporte un `replay` : combien de documents en échec du fournisseur auraient été rapprochés après cette seule modification. C'est une **limite supérieure**, calculée sur les paires de lignes qu'une personne a acceptées, et non une promesse. Si `other_supplier_doc_count` est supérieur à 0, une tolérance par article assouplirait aussi le rapprochement pour d'autres fournisseurs. `examined: false` signifie que rien n'a pu être lu, **et non** que tout va bien.
+
+Prévisualisez une modification avec `touchless_list_change_proposals` et `touchless_preview_change`. Appliquez-la sur la page des paramètres ; `touchless_apply_change` n'applique pas les modifications du rapprochement avec le BC.
+
 ## Pages associées
 
 * [Touchless Intelligence](./)

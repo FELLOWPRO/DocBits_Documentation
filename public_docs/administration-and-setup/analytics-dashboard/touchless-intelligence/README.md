@@ -26,6 +26,7 @@ Ces cas de formation expliquent les fonctions du rapport. Une recommandation ou 
 | --- | --- |
 | [Indicateurs et calcul](touchless-metrics.md) | Catégories de résultats, numérateur et dénominateur, actions AP et calculs |
 | [Utiliser le tableau de bord](touchless-dashboard.md) | Filtres, cartes d'indicateurs, tendances, premiers blocages et commandes |
+| [Inclure les documents antérieurs](touchless-earlier-documents.md) | Reconstituer les résultats des documents antérieurs à l'activation de Touchless |
 | [Exemples pratiques : prix et quantité](touchless-examples.md) | Factures fictives et vues Dev réelles de PO avec écarts de prix et de quantité |
 | [Diagnostic fournisseur et clusters de problèmes](touchless-supplier-diagnosis.md) | Prioriser les fournisseurs et les causes récurrentes |
 | [Diagnostic du rapprochement avec le BC](touchless-po-matching-diagnosis.md) | Comprendre les règles actives, les tolérances et le déroulement de la décision |
@@ -45,6 +46,8 @@ Le rapport lit quatre paramètres d'organisation qu'un administrateur tient à j
 | Minutes per AP intervention | 6 min | Le temps dont un employé AP a besoin pour corriger et libérer un document. |
 | Cost per AP hour | 40 | Le coût d'une heure de travail AP dans la devise ci-dessous. |
 | Currency (ISO code) | EUR | La devise de la vue des coûts, sous forme de code ISO 4217 à trois lettres comme `EUR`, `CHF` ou `USD`. DocBits stocke le code en majuscules et rejette une valeur qui n'est pas un code de devise ; une faute de frappe ne peut donc pas atteindre le rapport. |
+
+La même carte contient aussi **Inclure les documents antérieurs dans le rapport sans contact**. Il s'agit d'une action, et non d'un paramètre : voir [Inclure les documents antérieurs](touchless-earlier-documents.md).
 
 L'API revérifie les valeurs stockées et utilise la valeur par défaut pour une valeur avec laquelle elle ne peut pas travailler.
 

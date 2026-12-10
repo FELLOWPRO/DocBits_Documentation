@@ -28,6 +28,7 @@ Deze leervoorbeelden verklaren functies van het rapport. Een aanbeveling of voor
 | --- | --- |
 | [Metrieken en berekening](touchless-metrics.md) | Uitkomstcategorieën, teller en noemer, AP-acties en berekeningen |
 | [Het dashboard gebruiken](touchless-dashboard.md) | Filters, KPI-kaarten, trends, eerste blokkades en bediening |
+| [Eerdere documenten opnemen](touchless-earlier-documents.md) | Resultaten reconstrueren voor documenten van vóór de inschakeling van Touchless |
 | [Uitgewerkte voorbeelden: prijs en aantal](touchless-examples.md) | Fictieve facturen en echte Dev-PO-weergaven met prijs- en aantalverschillen |
 | [Leveranciersdiagnose en probleemclusters](touchless-supplier-diagnosis.md) | Leveranciers en terugkerende oorzaken prioriteren |
 | [PO-matchingdiagnose](touchless-po-matching-diagnosis.md) | Actieve regels, toleranties en de beslissingsstroom begrijpen |
@@ -47,6 +48,8 @@ Het rapport leest vier organisatie-instellingen die een beheerder onderhoudt ond
 | Minutes per AP intervention | 6 min | De tijd die een AP-medewerker nodig heeft om één document te corrigeren en vrij te geven. |
 | Cost per AP hour | 40 | De kosten van één uur AP-werk in de valuta hieronder. |
 | Currency (ISO code) | EUR | De valuta van de kostenweergave, als drieletterige ISO 4217-code zoals `EUR`, `CHF` of `USD`. DocBits bewaart de code in hoofdletters en weigert een waarde die geen valutacode is, zodat een typefout het rapport niet kan bereiken. |
+
+Dezelfde kaart bevat ook **Neem eerdere documenten op in het Touchless-rapport**. Dat is een actie, geen instelling: zie [Eerdere documenten opnemen](touchless-earlier-documents.md).
 
 De API controleert de bewaarde waarden opnieuw en gebruikt de standaardwaarde voor een waarde waarmee hij niet kan werken.
 

@@ -197,4 +197,4 @@ De Datatabel biedt volledige toegang tot alle onderliggende rijgegevens voor de 
 
 ## Touchless Intelligence
 
-Het tabblad **Touchless Intelligence** toont hoeveel documenten zonder aanraking door DocBits lopen en waarom de andere stoppen. Zie [Touchless Intelligence](touchless-intelligence.md).
+Het tabblad **Touchless Intelligence** toont hoeveel documenten zonder aanraking door DocBits lopen en waarom de andere stoppen. Zie [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

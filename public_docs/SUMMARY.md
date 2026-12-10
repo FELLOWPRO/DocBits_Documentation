@@ -750,6 +750,7 @@
   * [Touchless Intelligence](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
     * [Metrieken en berekening](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-metrics.md)
     * [Het dashboard gebruiken](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md)
+    * [Eerdere documenten opnemen](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-earlier-documents.md)
     * [Voorbeelden: prijs en aantal](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-examples.md)
     * [Touchless Intelligence: Leveranciersdiagnose en probleemclusters](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md)
     * [Touchless Intelligence: PO-matchingdiagnose](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md)

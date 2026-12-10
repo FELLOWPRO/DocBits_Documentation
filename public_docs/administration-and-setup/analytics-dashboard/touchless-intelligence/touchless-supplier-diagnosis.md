@@ -60,6 +60,10 @@ Elke oorzaak toont zijn **source**, zodat u een afgeleide bevinding van een gok 
 
 AI-teksten worden geschreven in de taal van uw organisatie. Als een cluster in een andere taal is geanalyseerd, gebruikt u **Analyse in this language**.
 
+### Wanneer een analyse verouderd is
+
+Een AI-analyse beschrijft de documenten van de dag waarop ze is geschreven. Als het cluster sindsdien is gewijzigd, toont de kaart een melding, bijvoorbeeld _Analyse van 3 december op basis van 28 documenten, momenteel 41._ Naast de melding schrijft **Heranalyse** een nieuwe analyse op basis van de huidige documenten. Net als elke AI-analyse is deze beschikbaar voor beheerders. Zonder de melding komt de analyse nog overeen met het cluster.
+
 ## PO-matchingclusters
 
 Als de eerste blokkade van een cluster een reden voor PO-matching is (bijvoorbeeld *PO item mismatch* of *Purchase order not found*), toont de clusterkaart hoe DocBits probeert de factuur aan de inkooporder te koppelen. Zie [PO-matchingdiagnose](touchless-po-matching-diagnosis.md).
@@ -79,7 +83,7 @@ Tools en menselijke acties worden uitgelegd bij [Touchless met MCP](touchless-mc
 
 ## Gerelateerde pagina's
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](README.md)
 * [PO-matchingdiagnose](touchless-po-matching-diagnosis.md)
 * [Documentspoor](touchless-document-trace.md)
 * [Wijzigingsvoorstellen en rapporten](touchless-change-proposals.md)

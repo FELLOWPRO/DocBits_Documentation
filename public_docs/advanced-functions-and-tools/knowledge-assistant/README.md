@@ -53,6 +53,7 @@ Lee [Qué puede y qué no puede hacer](what-it-can-and-cannot-do.md) antes de co
 | --- | --- |
 | [Tareas y dónde encontrarlas](tasks-and-where-to-find-them.md) | Saber dónde hacer clic para cada tarea: configurar, cargar, preguntar, comprobar fuentes y gestionar bases de conocimiento |
 | [Elegir el agente adecuado](choose-the-right-agent.md) | Comprender los agentes integrados y elegir el adecuado para tu pregunta |
+| [Grafo de conocimiento](knowledge-graph.md) | Comprender qué hace el interruptor **Habilitar la extracción de entidades y relaciones**, qué cuesta y cómo usar el resultado |
 | [Revisar los tipos de conexión](review-connection-types.md) | Aprobar, modificar o rechazar los tipos de conexión que el asistente propone para el grafo de conocimiento, y deshacer cada decisión |
 | [Elegir de dónde procede una conexión](set-connection-source.md) | Permitir un tipo de conexión o un tipo de elemento solo desde determinadas fuentes, por ejemplo pedidos solo desde la tabla |
 | [Solicitar en el chat una explicación de las diferencias en unidades de medida](uom-reconcile.md) | Preguntar por qué la cantidad, la unidad o el precio de una factura difieren del pedido, la recepción y el conocimiento de embarque, y leer la respuesta |

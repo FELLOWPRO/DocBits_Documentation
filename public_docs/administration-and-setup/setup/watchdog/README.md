@@ -1,5 +1,17 @@
 # WatchDog
 
+**Was WatchDog ist und wo es läuft**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/de.mp4" %}
+
+**Wie es funktioniert und wie es sich von der Cloud unterscheidet**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/de.mp4" %}
+
+**Der Weg eines Dokuments durch das System**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/de.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-overview-infographic.svg" alt="WatchDog-Übersicht"><figcaption></figcaption></figure>
 
 <figure><img src="../../../.gitbook/assets/watchdog-infographic-en.png" alt="WatchDog-Infografik"><figcaption></figcaption></figure>

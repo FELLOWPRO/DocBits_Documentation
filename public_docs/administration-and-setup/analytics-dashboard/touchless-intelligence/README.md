@@ -28,6 +28,7 @@ Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正�
 | --- | --- |
 | [指标与计算](touchless-metrics.md) | 结果类别、分子与分母、AP 操作与计算 |
 | [使用仪表板](touchless-dashboard.md) | 筛选、KPI 卡、趋势、首要阻塞点与控件 |
+| [纳入早期文档](touchless-earlier-documents.md) | 为 Touchless 启用之前的文档重建结果 |
 | [完整示例：价格与数量](touchless-examples.md) | 虚构发票与真实 Dev PO 视图中的价格和数量差异 |
 | [供应商诊断与问题集群](touchless-supplier-diagnosis.md) | 排定供应商和重复原因的优先级 |
 | [PO 匹配诊断](touchless-po-matching-diagnosis.md) | 了解生效规则、容差与决策流程 |
@@ -47,6 +48,8 @@ Touchless Intelligence 回答两个彼此独立的问题：**DocBits 是否正�
 | Minutes per AP intervention | 6 min | AP 员工更正并放行一份文档所需的时间。 |
 | Cost per AP hour | 40 | 按下方货币计的一小时 AP 工作成本。 |
 | Currency (ISO code) | EUR | 成本视图使用的货币，为三位字母的 ISO 4217 代码，例如 `EUR`、`CHF` 或 `USD`。DocBits 以大写形式存储该代码，并拒绝不是货币代码的值，因此拼写错误不会进入报告。 |
+
+同一张卡片还包含 **将早期文件纳入非接触式报告**。它是一项操作，而不是设置：请参阅[纳入早期文档](touchless-earlier-documents.md)。
 
 API 会再次检查存储的值，并对无法使用的值采用默认值。
 

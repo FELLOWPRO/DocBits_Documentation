@@ -96,6 +96,23 @@ Touchless 衡量的是整个流程。即使提取正确，错误或过时的 Inf
 
 报告截图显示的是建议和预计影响，而不是应用或回滚。成功应用需要成功响应和历史条目。只有在所选提案支持时才能撤销；请核实实际恢复的设置。重新加载历史不会应用设置，回滚也不会删除过去对文档的干预。
 
+## 找出反复导致某个供应商 PO 匹配失败的原因
+
+> 哪些反复出现的模式导致该供应商的自动 PO 匹配失败，哪一项单独的变更能放行最多的发票？不要更改任何内容。
+
+请使用 `touchless_get_po_match_patterns`，并传入 `touchless_rank_supplier_opportunities` 或 `touchless_diagnose_supplier` 返回的 `supplier_key`。该工具只读。它会检查**最近 90 天**内自动 PO 匹配失败、随后由人工手动匹配的发票，并按强度从高到低报告每个反复出现的模式。
+
+| 模式 | 含义 | 通常的修复方式 |
+| --- | --- | --- |
+| `item_price_drift`、`item_quantity_drift` | 同一物料每次都以相同方式偏离。`proposed_tolerance_pct` 是能放行至少 80% 这些文档的最小物料容差。 | 物料容差 |
+| `item_price_outdated` | 供应商收取稳定的新价格。 | 更新 PO 或合同价格；不要放宽容差 |
+| `item_unit_ratio` | 数量相差一个固定倍数，价格相差其倒数（`ratio`）。 | 修正计量单位或包装，而不是容差 |
+| `supplier_identifier_mismatch` | 在价格和数量一致的情况下，供应商从不发送您的物料编号。 | 针对供应商的 PO 规则，在 `activation_conditions` 中加入基于 `supplier_id` 的条目（仅限规则引擎） |
+
+每个模式都带有一个 `replay`：在做出这一项变更后，该供应商失败的文档中有多少份本来可以匹配。它是**上限**，按人工接受的行对统计，并不是承诺。如果 `other_supplier_doc_count` 大于 0，则物料容差也会放宽对其他供应商的匹配。`examined: false` 表示什么都没能读取，**并不**表示一切正常。
+
+请使用 `touchless_list_change_proposals` 和 `touchless_preview_change` 预览变更。在设置页面中应用；`touchless_apply_change` 不会应用 PO 匹配变更。
+
 ## 相关页面
 
 * [Touchless Intelligence](./)

@@ -174,6 +174,7 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 ## Wiki、知识图谱和图库
 
 * **Gallery**（**Documents** 旁边的选项卡）：显示**文档中嵌入**的图像（例如在 PDF 或 Word 中），前提是已启用图像处理。单独上传的照片不会出现在那里；它们通过文字识别读取，可用于提问。在我们的测试中，图像的描述为空（“No caption”）。
+* **知识图谱：**在管理员启用功能 **Knowledge graph** 之后，按知识库在**设置** → **Knowledge Graph**（**Enable Entity-Relationship Extraction**）下启用。它的作用和代价：[知识图谱](knowledge-graph.md)。
 * **Wiki 和知识图谱：**图谱助手会针对某个文档列出相关文档及来源，例如哪些报告引用了某张运单。我们在单独的演示知识库上测试了这一点，尚未在行业模板上测试。请将其视为已构建，但尚未经过端到端测试。
 
 ## 每周概览（Automations）

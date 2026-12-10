@@ -53,6 +53,7 @@ Company Brain 是**带来源的研究辅助工具**。它不能取代对原件�
 | --- | --- |
 | [任务及其所在位置](tasks-and-where-to-find-them.md) | 查找每项任务的点击位置：设置、上传、提问、核对来源、管理知识库 |
 | [选择合适的智能体](choose-the-right-agent.md) | 了解内置智能体，并为您的问题选择合适的智能体 |
+| [知识图谱](knowledge-graph.md) | 了解开关 **Enable Entity-Relationship Extraction** 的作用、代价以及如何使用结果 |
 | [审核连接类型](review-connection-types.md) | 批准、修改或拒绝助手为知识图谱提出的连接类型，并可撤销每个决定 |
 | [选择连接的来源](set-connection-source.md) | 仅允许某种连接类型或某类条目来自特定来源，例如订单只来自表格 |
 | [在聊天中解释计量单位差异](uom-reconcile.md) | 询问为什么发票的数量、单位或价格与订单、收货单和提单不一致，并阅读答案 |

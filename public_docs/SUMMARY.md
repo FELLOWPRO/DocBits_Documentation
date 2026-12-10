@@ -821,6 +821,7 @@
   * [什么是 DocBits 知识库？](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [任务及其所在位置](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [选择合适的智能体](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [知识图谱：它的作用以及何时启用](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [审核连接类型](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [选择连接的来源](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
   * [在聊天中解释计量单位差异](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)

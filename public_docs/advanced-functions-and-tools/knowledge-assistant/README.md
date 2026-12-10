@@ -53,6 +53,7 @@ Leggi [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md) prima di af
 | --- | --- |
 | [Attività e dove trovarle](tasks-and-where-to-find-them.md) | Trovare dove fare clic per ogni attività: configurazione, caricamento, domande, verifica delle fonti e gestione delle knowledge base |
 | [Scegliere l'agente giusto](choose-the-right-agent.md) | Comprendere gli agenti integrati e scegliere quello adatto alla tua domanda |
+| [Grafo della conoscenza](knowledge-graph.md) | Capire che cosa fa l'interruttore **Abilita l'estrazione entità-relazione**, quanto costa e come usare il risultato |
 | [Verificare i tipi di connessione](review-connection-types.md) | Approvare, modificare o rifiutare i tipi di connessione che l'assistente propone per il grafo della conoscenza e annullare ogni decisione |
 | [Scegliere da dove proviene una connessione](set-connection-source.md) | Consentire un tipo di connessione o un tipo di elemento solo da determinate fonti, ad esempio ordini solo dalla tabella |
 | [Farsi spiegare in chat le differenze nelle unità di misura](uom-reconcile.md) | Chiedere perché quantità, unità o prezzo di una fattura differiscono da ordine, ricevimento e polizza di carico, e leggere la risposta |

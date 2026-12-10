@@ -197,3 +197,8 @@ redirects:
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/vietnam: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/vietnam.md
     administration-and-setup/settings/global-settings/company-information/settings-assistant-chat: administration-and-setup/settings/settings-assistant/settings-assistant-chat.md
     administration-and-setup/settings/document-processing/line-items-in-export: administration-and-setup/settings/document-processing/export/line-items-in-export.md
+    administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
+    administration-and-setup/touchless-change-proposals: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md
+    administration-and-setup/touchless-document-trace: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-document-trace.md
+    administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md
+    administration-and-setup/touchless-supplier-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md

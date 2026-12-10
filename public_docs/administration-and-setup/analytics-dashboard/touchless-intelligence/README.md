@@ -28,6 +28,7 @@ Diese Schulungsfälle erklären die Berichtsfunktionen. Eine Empfehlung oder Vor
 | --- | --- |
 | [Kennzahlen und Berechnung](touchless-metrics.md) | Ergebniskategorien, Zähler und Nenner, AP-Aktionen und Berechnungen |
 | [Dashboard bedienen](touchless-dashboard.md) | Filter, Kennzahlenkarten, Trends, erste Blocker und Bedienelemente |
+| [Frühere Dokumente einbeziehen](touchless-earlier-documents.md) | Ergebnisse für Dokumente aus der Zeit vor der Aktivierung von Touchless nachträglich berechnen |
 | [Praxisbeispiele: Preis und Menge](touchless-examples.md) | Fiktive Rechnungen und echte Dev-Bestellansichten mit Preis- und Mengenunterschieden |
 | [Lieferantendiagnose und Fehlermuster](touchless-supplier-diagnosis.md) | Lieferanten und wiederkehrende Ursachen priorisieren |
 | [Bestellabgleich-Diagnose](touchless-po-matching-diagnosis.md) | Aktive Regeln, Toleranzen und den Entscheidungsablauf verstehen |
@@ -47,6 +48,8 @@ Ein Administrator pflegt die vier Organisationseinstellungen, die der Bericht li
 | **Minutes per AP intervention** | 6 min | Die Zeit, die ein AP-Mitarbeiter benötigt, um ein Dokument zu korrigieren und freizugeben. |
 | **Cost per AP hour** | 40 | Die Kosten einer Stunde AP-Arbeit in der unten genannten Währung. |
 | **Currency (ISO code)** | EUR | Die Währung der Kostenansicht als dreistelliger ISO-4217-Code wie `EUR`, `CHF` oder `USD`. DocBits speichert den Code in Großbuchstaben und weist jeden Wert zurück, der kein Währungscode ist, sodass ein Tippfehler den Bericht nicht erreichen kann. |
+
+Dieselbe Karte enthält außerdem **Frühere Dokumente in den Touchless-Report aufnehmen**. Das ist eine Aktion, keine Einstellung: siehe [Frühere Dokumente einbeziehen](touchless-earlier-documents.md).
 
 Die API prüft die gespeicherten Werte erneut und verwendet für einen Wert, mit dem sie nicht arbeiten kann, den Standardwert.
 

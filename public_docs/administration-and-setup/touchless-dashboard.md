@@ -120,13 +120,13 @@ Wenn Sie keine Berechtigung haben, zeigt die Seite *Aktion nicht erlaubt, bitte 
 
 ## Weiterführende Seiten
 
-* [Touchless Intelligence](touchless-intelligence.md)
+* [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)
 * [Kennzahlen und Berechnung](touchless-metrics.md)
 * [Praxisbeispiele: Preis und Menge](touchless-examples.md)
-* [Touchless Intelligence: Lieferantendiagnose und Fehlermuster](touchless-supplier-diagnosis.md)
-* [Touchless Intelligence: Bestellabgleich-Diagnose](touchless-po-matching-diagnosis.md)
-* [Touchless Intelligence: Dokumentverlauf](touchless-document-trace.md)
-* [Touchless Intelligence: Änderungsvorschläge und Berichte](touchless-change-proposals.md)
+* [Touchless Intelligence: Lieferantendiagnose und Fehlermuster](analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md)
+* [Touchless Intelligence: Bestellabgleich-Diagnose](analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md)
+* [Touchless Intelligence: Dokumentverlauf](analytics-dashboard/touchless-intelligence/touchless-document-trace.md)
+* [Touchless Intelligence: Änderungsvorschläge und Berichte](analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
 * [Touchless mit MCP erklären und verbessern](touchless-mcp.md)
 
 <!-- Source notes (not shown): screenshots come from the dev test organisation with synthetic demo data (seed script) and fictional supplier names; the PO matching decision flow is illustrated on the matching-diagnosis subpage. facts read from the doc2app code (TouchlessIntelligence pages and components) and the dev UI on 14 Oct 2026; NOVA gates the tab with its own organisation flag, VESTA with the Analytics module. Consulting report export format not verified, so no export is described. -->

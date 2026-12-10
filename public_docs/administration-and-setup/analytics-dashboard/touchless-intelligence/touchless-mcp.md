@@ -96,6 +96,23 @@ Bei korrekter Auslesung und veralteten Bestellungen korrigieren Sie Quelldaten u
 
 Der Berichtsscreenshot zeigt Empfehlungen und geschätzte Wirkung, nicht die Anwendung oder eine Rücknahme. Eine erfolgreiche Anwendung braucht eine Erfolgsmeldung und einen Eintrag in der Historie. Undo ist nur verfügbar, wenn der gewählte Vorschlag es unterstützt; prüfen Sie die tatsächlich wiederhergestellte Einstellung. Das Neuladen der Historie wendet keine Einstellung an, und eine Rücknahme löscht frühere Dokumenteingriffe nicht.
 
+## Herausfinden, was den Bestellabgleich für einen Lieferanten immer wieder scheitern lässt
+
+> Welche wiederkehrenden Muster lassen den automatischen Bestellabgleich bei diesem Lieferanten scheitern, und welche einzelne Änderung würde die meisten Rechnungen freigeben? Ändere nichts.
+
+Verwenden Sie `touchless_get_po_match_patterns` mit dem `supplier_key`, den `touchless_rank_supplier_opportunities` oder `touchless_diagnose_supplier` zurückgibt. Das Werkzeug liest nur. Es untersucht Rechnungen der **letzten 90 Tage**, bei denen der automatische Bestellabgleich fehlgeschlagen ist und die anschließend eine Person von Hand abgeglichen hat, und meldet jedes wiederkehrende Muster, das stärkste zuerst.
+
+| Muster | Bedeutung | Übliche Lösung |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | Derselbe Artikel weicht jedes Mal auf dieselbe Weise ab. `proposed_tolerance_pct` ist die kleinste Artikeltoleranz, die mindestens 80 % dieser Dokumente freigibt. | Eine Artikeltoleranz |
+| `item_price_outdated` | Der Lieferant berechnet dauerhaft einen neuen Preis. | Bestell- oder Vertragspreis aktualisieren; keine Toleranz erweitern |
+| `item_unit_ratio` | Die Menge weicht um einen konstanten Faktor ab und der Preis um dessen Kehrwert (`ratio`). | Eine Korrektur der Mengeneinheit oder Verpackung, keine Toleranz |
+| `supplier_identifier_mismatch` | Der Lieferant sendet Ihre Artikelnummer nie, während Preis und Menge übereinstimmen. | Eine lieferantenbezogene Bestellregel mit einem `activation_conditions`-Eintrag auf `supplier_id` (nur Regel-Engine) |
+
+Jedes Muster enthält ein `replay`: Wie viele der fehlgeschlagenen Dokumente des Lieferanten nach genau dieser einen Änderung abgeglichen worden wären. Das ist eine **Obergrenze**, gezählt über die Positionspaare, die eine Person akzeptiert hat, und kein Versprechen. Liegt `other_supplier_doc_count` über 0, würde eine Artikeltoleranz den Abgleich auch für andere Lieferanten lockern. `examined: false` bedeutet, dass nichts gelesen werden konnte, **nicht**, dass nichts falsch ist.
+
+Eine Änderung zeigen Sie mit `touchless_list_change_proposals` und `touchless_preview_change` in der Vorschau. Wenden Sie sie auf der Einstellungsseite an; `touchless_apply_change` wendet keine Änderungen am Bestellabgleich an.
+
 ## Weiterführende Seiten
 
 * [Touchless Intelligence](./)

@@ -19,17 +19,17 @@ Der folgende Schulungsfall verbindet Original, Auslesung, Quelldaten und Enderge
 Ändern Sie korrekt ausgelesene 10,00 € nicht auf 9,00 €, nur damit eine falsche Bestellung passt. Erweitern Sie auch keine Toleranz allein zum Verdecken der Abweichung. Klären Sie den vereinbarten Wert und korrigieren Sie die verantwortlichen Daten oder die Konfiguration. Der Abgleichblocker zeigt, wo der Prozess stoppt, nicht wer die Ursache gesetzt hat.
 {% endhint %}
 
-Die getrennte Betrachtung der Auslesequalität und die AP-Touchless-Berechnung finden Sie unter [Touchless Intelligence](touchless-intelligence.md), die zu vergleichenden Nachweise unter [Dokumentverlauf](touchless-document-trace.md).
+Die getrennte Betrachtung der Auslesequalität und die AP-Touchless-Berechnung finden Sie unter [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md), die zu vergleichenden Nachweise unter [Dokumentverlauf](analytics-dashboard/touchless-intelligence/touchless-document-trace.md).
 
 ### Welche Nachweise zu diesem Fall gehören
 
 | Station | Was Sie ansehen | Was Sie festhalten |
 | --- | --- | --- |
-| Original und Auslesung | Rechnung über **Dokument** im Dokumentverlauf öffnen, Felder und Positionen vergleichen | 10 × 10,00 € = 100,00 €, vor manueller Korrektur; [Prüfanleitung](touchless-document-trace.md) |
-| Bestellabgleich | Entscheidungsablauf in der [Bestellabgleich-Diagnose](touchless-po-matching-diagnosis.md) und dokumentbezogene Blocker lesen | Tatsächlich angewandter Regelsatz, Preiseinheit und relevante Toleranz; der Organisationsablauf allein belegt noch keine Dokumentwerte |
+| Original und Auslesung | Rechnung über **Dokument** im Dokumentverlauf öffnen, Felder und Positionen vergleichen | 10 × 10,00 € = 100,00 €, vor manueller Korrektur; [Prüfanleitung](analytics-dashboard/touchless-intelligence/touchless-document-trace.md) |
+| Bestellabgleich | Entscheidungsablauf in der [Bestellabgleich-Diagnose](analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md) und dokumentbezogene Blocker lesen | Tatsächlich angewandter Regelsatz, Preiseinheit und relevante Toleranz; der Organisationsablauf allein belegt noch keine Dokumentwerte |
 | Quelle und Import | Importierte Bestellung mit dem aktuellen Infor-Datensatz vergleichen | 10 × 9,00 € = 90,00 €, Importzeitpunkt und fachlich vereinbarter Preis |
 | AP-Aktion | Laufhistorie nach der Quellenkorrektur prüfen | Wer manuell neu gestartet hat und welcher Lauf daraus entstand |
-| Ergebnis und Messung | Nach Abschluss und aktualisiertem Datenstand das Dokumentergebnis prüfen | AP mit Eingriff; [Berechnung und Aktionsmatrix](touchless-intelligence.md) |
+| Ergebnis und Messung | Nach Abschluss und aktualisiertem Datenstand das Dokumentergebnis prüfen | AP mit Eingriff; [Berechnung und Aktionsmatrix](analytics-dashboard/touchless-intelligence/README.md) |
 
 Fehlt ein Nachweis, bleibt genau dieser Teil offen. Insbesondere beweisen weder das Ablaufdiagramm noch ein grüner Verarbeitungsschritt die korrekte Auslesung sämtlicher Rechnungswerte.
 
@@ -53,13 +53,13 @@ Die folgenden Bestellungen wurden eigens für die Dokumentation in **Dev** angel
 
 ## Weiterführende Seiten
 
-* [Touchless Intelligence](touchless-intelligence.md)
+* [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)
 * [Kennzahlen und Berechnung](touchless-metrics.md)
 * [Dashboard bedienen](touchless-dashboard.md)
-* [Touchless Intelligence: Lieferantendiagnose und Fehlermuster](touchless-supplier-diagnosis.md)
-* [Touchless Intelligence: Bestellabgleich-Diagnose](touchless-po-matching-diagnosis.md)
-* [Touchless Intelligence: Dokumentverlauf](touchless-document-trace.md)
-* [Touchless Intelligence: Änderungsvorschläge und Berichte](touchless-change-proposals.md)
+* [Touchless Intelligence: Lieferantendiagnose und Fehlermuster](analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md)
+* [Touchless Intelligence: Bestellabgleich-Diagnose](analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md)
+* [Touchless Intelligence: Dokumentverlauf](analytics-dashboard/touchless-intelligence/touchless-document-trace.md)
+* [Touchless Intelligence: Änderungsvorschläge und Berichte](analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
 * [Touchless mit MCP erklären und verbessern](touchless-mcp.md)
 
 <!-- Source notes (not shown): screenshots come from the dev test organisation with synthetic demo data (seed script) and fictional supplier names; the PO matching decision flow is illustrated on the matching-diagnosis subpage. facts read from the doc2app code (TouchlessIntelligence pages and components) and the dev UI on 14 Oct 2026; NOVA gates the tab with its own organisation flag, VESTA with the Analytics module. Consulting report export format not verified, so no export is described. -->

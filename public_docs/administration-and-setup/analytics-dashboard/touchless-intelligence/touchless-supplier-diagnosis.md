@@ -61,6 +61,10 @@ Every cause shows its **source**, so you can tell a derived finding from a guess
 
 AI texts are written in your organisation's language. If a cluster was analysed in another language, use **Analyse in this language**.
 
+### When an analysis is out of date
+
+An AI analysis describes the documents of the day it was written. If the cluster has changed since, the card shows a note, for example _Analysis from 3 December based on 28 documents, currently 41._ Next to it, **Re-analyse** writes a new analysis from the current documents. Like every AI analysis, it is available to administrators. Without the note the analysis still matches the cluster.
+
 ## Who needs to fix a source-data discrepancy?
 
 Do not equate **AP assisted** with an extraction failure. For each sample document, separate the processing outcome from the confirmed cause:

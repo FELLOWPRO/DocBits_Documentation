@@ -197,4 +197,4 @@ The Data Table provides full access to all underlying row data for the active fi
 
 ## Touchless Intelligence
 
-The **Touchless Intelligence** tab shows how many documents run through DocBits without anyone touching them, and why the others stop. See [Touchless Intelligence](touchless-intelligence.md).
+The **Touchless Intelligence** tab shows how many documents run through DocBits without anyone touching them, and why the others stop. See [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

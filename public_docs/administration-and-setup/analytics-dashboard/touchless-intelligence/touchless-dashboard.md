@@ -15,6 +15,8 @@
 
 The **sub-organisation** you selected at the top of DocBits narrows the key figures and the supplier queue. Issue clusters and the AI analysis always cover the whole organisation.
 
+The report covers the documents DocBits recorded since Touchless Intelligence was switched on. To include older documents, see [Include earlier documents](touchless-earlier-documents.md).
+
 ### Top-level document type versus learned rule proposals
 
 The top selector and the document type in **Learned rule proposals** are independent in the currently checked implementation. The section loads its own available types and initially picks the first entry. Selecting **ORDER_CONFIRMATION** above can therefore leave **INVOICE** selected below. Those proposals concern invoices, not the order confirmations chosen for the metrics.
@@ -82,6 +84,18 @@ Select **Documents** on a reason to open a side panel without leaving the report
 * If loading fails, use **Retry**. An empty result and a loading error are different states.
 
 The **Vesta** release channel keeps the bar chart described above. If your page shows bars, you are on Vesta; if it shows the expandable list, you are on Nova. Both answer the same question, so the rest of this page applies either way.
+
+### Stuck in the pipeline
+
+**Stuck in the pipeline** is a reason you meet among the first blockers. DocBits uses it when a document has not reached a final state after **seven days**. The document then counts as a **Process exception**. Without this rule an unfinished document would stay **in progress** for ever and quietly improve the rate.
+
+Read the reason as a statement about the **process**, not about the supplier: the pipeline did not finish the document.
+
+* **Most often a person has to act.** A document that waits in a queue for a person, for example **ready for validation**, **ready for review**, **validated pending approval**, **pending second approval** or **on hold**, reaches this reason after seven days. Look at the queue first.
+* **Waiting for the ERP.** A document that was exported but is still waiting for the ERP to confirm it can reach the reason after seven days as well.
+* **A finished document is not stuck.** A document that has finished or has been exported without further waiting is never reported with this reason.
+
+**Example.** The bar chart or the list shows **Stuck in the pipeline** with 30 documents. Open **Documents** for the reason and sort by received date. If most of them wait for approval, shorten the approval route or add an approver. Do not start with the supplier.
 
 ### Supplier opportunities
 

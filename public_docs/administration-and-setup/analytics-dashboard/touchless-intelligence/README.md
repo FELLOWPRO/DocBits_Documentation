@@ -28,6 +28,7 @@ These training cases explain report functions. A recommendation or preview prove
 | --- | --- |
 | [Metrics and calculation](touchless-metrics.md) | Outcome categories, numerator and denominator, AP actions and calculations |
 | [Use the dashboard](touchless-dashboard.md) | Filters, KPI cards, trends, first blockers and controls |
+| [Include earlier documents](touchless-earlier-documents.md) | Rebuild results for documents from before Touchless was switched on |
 | [Worked examples: price and quantity](touchless-examples.md) | Fictional invoices and real Dev PO views with price and quantity differences |
 | [Supplier Diagnosis and Issue Clusters](touchless-supplier-diagnosis.md) | Prioritise suppliers and recurring causes |
 | [PO Matching Diagnosis](touchless-po-matching-diagnosis.md) | Understand active rules, tolerances and the decision flow |
@@ -47,6 +48,8 @@ The report reads four organisation settings that an administrator maintains unde
 | Minutes per AP intervention | 6 min | The time an AP employee needs to correct and release one document. |
 | Cost per AP hour | 40 | The cost of one hour of AP work in the currency below. |
 | Currency (ISO code) | EUR | The currency of the cost view, as a three-letter ISO 4217 code such as `EUR`, `CHF` or `USD`. DocBits stores the code in upper case and rejects a value that is not a currency code, so a typo cannot reach the report. |
+
+The same card also holds **Include earlier documents in the Touchless report**. It is an action, not a setting: see [Include earlier documents](touchless-earlier-documents.md).
 
 The API checks the stored values again and uses the default for a value it cannot work with.
 

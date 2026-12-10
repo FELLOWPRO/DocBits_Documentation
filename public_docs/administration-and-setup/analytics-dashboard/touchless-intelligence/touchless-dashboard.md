@@ -15,6 +15,8 @@
 
 A **sub-organização** que você selecionou no topo do DocBits restringe os indicadores principais e a fila de fornecedores. Os clusters de problemas e a análise com IA sempre abrangem a organização inteira.
 
+O relatório abrange os documentos que o DocBits registrou desde a ativação do Touchless Intelligence. Para incluir documentos mais antigos, veja [Incluir documentos anteriores](touchless-earlier-documents.md).
+
 ### Tipo de documento de nível superior versus propostas de regras aprendidas
 
 O seletor superior e o tipo de documento em **Learned rule proposals** são independentes na implementação verificada atualmente. A seção carrega os seus próprios tipos disponíveis e escolhe inicialmente a primeira entrada. Selecionar **ORDER_CONFIRMATION** acima pode, portanto, deixar **INVOICE** selecionado abaixo. Essas propostas dizem respeito a faturas, não às confirmações de pedido escolhidas para as métricas.
@@ -82,6 +84,18 @@ Selecione **Documentos** num motivo para abrir um painel lateral sem sair do rel
 * Se o carregamento falhar, use **Tentar novamente**. Um resultado vazio e um erro de carregamento são estados diferentes.
 
 O canal de lançamento **Vesta** mantém o gráfico de barras descrito acima. Se a sua página mostrar barras, está em Vesta; se mostrar a lista expansível, está em Nova. Ambos respondem à mesma pergunta, portanto o resto desta página aplica-se em ambos os casos.
+
+### Preso no pipeline
+
+**Preso no pipeline** é um motivo que você encontra entre os primeiros bloqueios. O DocBits o usa quando um documento não chegou a um estado final após **sete dias**. O documento passa então a contar como **Process exception**. Sem essa regra, um documento inacabado ficaria **em andamento** para sempre e melhoraria discretamente a taxa.
+
+Leia o motivo como uma afirmação sobre o **processo**, não sobre o fornecedor: o pipeline não concluiu o documento.
+
+* **Na maioria das vezes, uma pessoa precisa agir.** Um documento que espera numa fila por uma pessoa, por exemplo *pronto para validação*, *pronto para revisão*, *validado, aguardando aprovação*, *aguardando segunda aprovação* ou *em espera*, chega a este motivo após sete dias. Olhe primeiro para a fila.
+* **Espera pelo ERP.** Um documento que foi exportado, mas ainda aguarda a confirmação do ERP, também pode chegar a este motivo após sete dias.
+* **Um documento concluído não está preso.** Um documento que terminou ou foi exportado sem outra espera nunca é informado com este motivo.
+
+**Exemplo.** O gráfico de barras ou a lista mostra **Preso no pipeline** com 30 documentos. Abra **Documentos** para o motivo e ordene pela data de receção. Se a maioria espera por aprovação, encurte o fluxo de aprovação ou acrescente um aprovador. Não comece pelo fornecedor.
 
 ### Oportunidades de fornecedores
 

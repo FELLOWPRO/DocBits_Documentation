@@ -60,6 +60,10 @@ Toda causa mostra a sua **fonte**, para que você possa distinguir um achado der
 
 Os textos de IA são escritos no idioma da sua organização. Se um cluster foi analisado em outro idioma, use **Analyse in this language**.
 
+### Quando uma análise está desatualizada
+
+Uma análise de IA descreve os documentos do dia em que foi escrita. Se o cluster mudou desde então, o cartão mostra uma nota, por exemplo _Análise de 3 de dezembro com base em 28 documentos, atualmente 41._ Ao lado, **Reanalisar** escreve uma nova análise a partir dos documentos atuais. Como qualquer análise de IA, está disponível para administradores. Sem a nota, a análise ainda corresponde ao cluster.
+
 ## Clusters de PO Matching
 
 Se o primeiro bloqueio de um cluster for um motivo de PO Matching (por exemplo, *PO item mismatch* ou *Purchase order not found*), o cartão do cluster mostra como o DocBits tenta fazer o match da fatura com o pedido de compra. Veja [Diagnóstico de PO Matching](touchless-po-matching-diagnosis.md).
@@ -79,7 +83,7 @@ Ferramentas e classificação de ações em [Touchless com MCP](touchless-mcp.md
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnóstico de PO Matching](touchless-po-matching-diagnosis.md)
 * [Rastreamento do documento](touchless-document-trace.md)
 * [Propostas de alteração e relatórios](touchless-change-proposals.md)

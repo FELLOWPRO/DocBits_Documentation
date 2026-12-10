@@ -96,6 +96,23 @@ Copie IDs e tokens de respostas genuínas. Um token que pré-visualiza um valor 
 
 A captura do relatório mostra recomendações e impacto estimado, não aplicação ou reversão. Uma aplicação bem-sucedida precisa de uma resposta de sucesso e de uma entrada no histórico. O Undo só está disponível quando a proposta selecionada o suporta; verifique a configuração realmente restaurada. Recarregar o histórico não aplica uma configuração, e a reversão não elimina intervenções passadas nos documentos.
 
+## Descobrir o que impede o PO Matching de um fornecedor
+
+> Que padrões recorrentes fazem o PO Matching automático falhar para este fornecedor, e qual única alteração liberaria mais faturas? Não altere nada.
+
+Use `touchless_get_po_match_patterns` com o `supplier_key` retornado por `touchless_rank_supplier_opportunities` ou `touchless_diagnose_supplier`. A ferramenta apenas lê. Ela examina as faturas dos **últimos 90 dias** cujo PO Matching automático falhou e que uma pessoa depois associou manualmente, e informa cada padrão recorrente, do mais forte ao mais fraco.
+
+| Padrão | Significado | Correção habitual |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | O mesmo item se desvia da mesma forma sempre. `proposed_tolerance_pct` é a menor tolerância de item que libera pelo menos 80 % desses documentos. | Uma tolerância de item |
+| `item_price_outdated` | O fornecedor cobra um novo preço estável. | Atualizar o preço do PO ou do contrato; não ampliar uma tolerância |
+| `item_unit_ratio` | A quantidade está errada por um fator constante e o preço pelo seu inverso (`ratio`). | Uma correção de unidade de medida ou de embalagem, não uma tolerância |
+| `supplier_identifier_mismatch` | O fornecedor nunca envia o seu número de item enquanto preço e quantidade coincidem. | Uma regra de PO específica do fornecedor com uma entrada `activation_conditions` em `supplier_id` (somente no motor de regras) |
+
+Cada padrão traz um `replay`: quantos dos documentos com falha do fornecedor teriam passado no match após essa única alteração. É um **limite superior**, contado sobre os pares de linhas que uma pessoa aceitou, não uma promessa. Se `other_supplier_doc_count` for maior que 0, uma tolerância de item também afrouxaria o match para outros fornecedores. `examined: false` significa que nada pôde ser lido, **não** que nada está errado.
+
+Pré-visualize uma alteração com `touchless_list_change_proposals` e `touchless_preview_change`. Aplique-a na página de configurações; `touchless_apply_change` não aplica alterações de PO Matching.
+
 ## Páginas relacionadas
 
 * [Touchless Intelligence](./)

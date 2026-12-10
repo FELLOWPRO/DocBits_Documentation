@@ -26,6 +26,7 @@ Estes casos de treinamento explicam funções do relatório. Uma recomendação 
 | --- | --- |
 | [Métricas e cálculo](touchless-metrics.md) | Categorias de resultado, numerador e denominador, ações de AP e cálculos |
 | [Usar o painel](touchless-dashboard.md) | Filtros, cartões de KPI, tendências, primeiros bloqueios e controles |
+| [Incluir documentos anteriores](touchless-earlier-documents.md) | Reconstruir os resultados dos documentos de antes da ativação do Touchless |
 | [Exemplos práticos: preço e quantidade](touchless-examples.md) | Faturas fictícias e visões reais de PO em Dev com diferenças de preço e quantidade |
 | [Supplier Diagnosis e clusters de problemas](touchless-supplier-diagnosis.md) | Priorizar fornecedores e causas recorrentes |
 | [PO Matching Diagnosis](touchless-po-matching-diagnosis.md) | Entender regras ativas, tolerâncias e o fluxo de decisão |
@@ -45,6 +46,8 @@ O relatório lê quatro configurações da organização que um administrador ma
 | Minutes per AP intervention | 6 min | O tempo que um funcionário de AP precisa para corrigir e liberar um documento. |
 | Cost per AP hour | 40 | O custo de uma hora de trabalho de AP na moeda abaixo. |
 | Currency (ISO code) | EUR | A moeda da visão de custos, como um código ISO 4217 de três letras, por exemplo `EUR`, `CHF` ou `USD`. O DocBits armazena o código em maiúsculas e rejeita um valor que não seja um código de moeda, para que um erro de digitação não chegue ao relatório. |
+
+O mesmo cartão contém também **Inclua documentos anteriores no relatório Touchless**. É uma ação, não uma configuração: veja [Incluir documentos anteriores](touchless-earlier-documents.md).
 
 A API verifica os valores armazenados novamente e usa o padrão para um valor com o qual não consegue trabalhar.
 

@@ -197,4 +197,4 @@ A Tabela de Dados fornece acesso completo a todos os dados de linha subjacentes 
 
 ## Touchless Intelligence
 
-A aba **Touchless Intelligence** mostra quantos documentos passam pelo DocBits sem que ninguém toque neles e por que os outros param. Veja [Touchless Intelligence](touchless-intelligence.md).
+A aba **Touchless Intelligence** mostra quantos documentos passam pelo DocBits sem que ninguém toque neles e por que os outros param. Veja [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

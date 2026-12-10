@@ -174,6 +174,7 @@ Cada documento pode ter até 20 campos personalizados (apresentados como «20/20
 ## Wiki, grafo de conhecimento e galeria
 
 * **Gallery** (separador junto a **Documents**): mostra imagens **incorporadas em documentos** (por exemplo em PDF ou Word), desde que o processamento de imagens esteja ativado. As fotografias carregadas isoladamente não aparecem aí; são lidas por reconhecimento de texto e ficam disponíveis para perguntas. As descrições das imagens estavam vazias nos nossos testes («No caption»).
+* **Grafo de conhecimento:** ative-o por base de conhecimento em **definições** → **Knowledge Graph** (**Habilitar a extração de entidades e relacionamentos**), depois de um administrador ter ativado a função **Knowledge graph**. O que faz e o que custa: [Grafo de conhecimento](knowledge-graph.md).
 * **Wiki e grafo de conhecimento:** um assistente de grafo indica, para um documento, os documentos relacionados com as fontes, por exemplo que relatórios se referem a uma guia de remessa. Testámos isto numa base de conhecimento de demonstração separada, ainda não nos modelos setoriais. Considere-o construído, mas ainda não testado de ponta a ponta.
 
 ## Resumo semanal (Automations)

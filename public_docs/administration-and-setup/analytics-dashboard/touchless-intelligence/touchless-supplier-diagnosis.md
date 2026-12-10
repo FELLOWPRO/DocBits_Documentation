@@ -83,7 +83,7 @@ Ferramentas e classificação de ações em [Touchless com MCP](touchless-mcp.md
 
 ## Páginas relacionadas
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnóstico de PO Matching](touchless-po-matching-diagnosis.md)
 * [Rastreamento do documento](touchless-document-trace.md)
 * [Propostas de alteração e relatórios](touchless-change-proposals.md)

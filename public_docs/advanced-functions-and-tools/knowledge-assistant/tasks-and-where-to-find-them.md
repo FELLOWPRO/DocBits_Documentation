@@ -174,6 +174,7 @@ Each document can have up to 20 custom fields (shown as "20/20"). A 21st field i
 ## Wiki, knowledge graph and gallery
 
 * **Gallery** (tab next to **Documents**): shows images **embedded in documents** (for example in PDF or Word), provided image processing is on. Photos uploaded on their own do not appear there; they are read by text recognition and are available for questions. The descriptions of the images were empty in our tests ("No caption").
+* **Knowledge graph:** switch it on per knowledge base under **settings** → **Knowledge Graph** (**Enable Entity-Relationship Extraction**) once an administrator has switched on the function **Knowledge graph**. What it does and what it costs: [Knowledge graph](knowledge-graph.md).
 * **Wiki and knowledge graph:** a graph assistant names, for a document, the related documents with sources, for example which reports refer to a consignment note. We tested this on a separate demo knowledge base, not yet on the industry templates. Treat it as built, but not yet tested end to end.
 
 ## Weekly overview (Automations)

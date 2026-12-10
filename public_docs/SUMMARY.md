@@ -825,6 +825,7 @@
   * [What is the DocBits Knowledge Base?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Tasks and where to find them](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Choose the right agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Knowledge graph: what it does and when to switch it on](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [Review connection types](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [Choose where a connection comes from](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
   * [Have unit of measure differences explained in the chat](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)

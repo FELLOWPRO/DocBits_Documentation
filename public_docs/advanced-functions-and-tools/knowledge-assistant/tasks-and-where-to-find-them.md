@@ -180,6 +180,7 @@ Cada documento puede tener hasta 20 campos propios (se muestra como «20/20»). 
 ## Wiki, grafo de conocimiento y galería
 
 * **Gallery** (pestaña junto a **Documents**): muestra imágenes **incrustadas en documentos** (por ejemplo en PDF o Word), siempre que el procesamiento de imágenes esté activado. Las fotos cargadas por sí solas no aparecen allí; se leen mediante reconocimiento de texto y están disponibles para preguntas. Las descripciones de las imágenes estaban vacías en nuestras pruebas («No caption»).
+* **Grafo de conocimiento:** actívalo por base de conocimiento en **configuración** → **Knowledge Graph** (**Habilitar la extracción de entidades y relaciones**) cuando un administrador haya activado la función **Knowledge graph**. Qué hace y qué cuesta: [Grafo de conocimiento](knowledge-graph.md).
 * **Wiki y grafo de conocimiento:** un asistente de grafo nombra, para un documento, los documentos relacionados con sus fuentes, por ejemplo qué informes se refieren a una carta de porte. Lo probamos en una base de conocimiento de demostración aparte, todavía no en las plantillas sectoriales. Considéralo construido, pero todavía no probado de extremo a extremo.
 
 <a href="#weekly-overview-automations" id="weekly-overview-automations"></a>

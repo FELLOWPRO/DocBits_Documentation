@@ -27,7 +27,7 @@ Den Typ können Sie nicht mehr ändern, sobald die Wissensdatenbank Inhalt enth�
 | **RAG-Suche** | Zerlegt jedes Dokument in Abschnitte und macht sie nach Bedeutung und Stichwort durchsuchbar. | Sie genaue Antworten aus bestimmten Abschnitten wollen: „Was steht in Klausel 7?“ |
 | **Wiki-Wissensdatenbank** | Erstellt mithilfe des Sprachmodells verlinkte Zusammenfassungsseiten aus Ihren Dokumenten. | Sie einen Überblick und Zusammenhänge wollen: „Welche Produkte liefert dieser Lieferant?“ |
 
-Sie können beide einschalten. Mindestens eine muss aktiv sein, und die RAG-Suche braucht ein Einbettungsmodell, das DocBits bereitstellt.
+Sie können beide einschalten.
 
 {% hint style="warning" %}
 Die Indexierung können Sie nur ändern, solange die Wissensdatenbank leer ist. Haben Sie schon Dokumente hinzugefügt, müssen Sie die Wissensdatenbank erst leeren.
@@ -91,7 +91,7 @@ Sie können die gesuchten Beziehungstypen eintragen, Anweisungen wie „Fokus au
 Das ist nicht dasselbe wie der Verweisgraph im Wiki. Der Wiki-Graph zeigt Verweise zwischen Wiki-Seiten. Der Wissensgraph zeigt Entitäten und Beziehungen, die aus Ihrem Text gewonnen wurden. Das Ergebnis sehen Sie im [Wissensgraph-Explorer](../knowledge-graph-explorer.md).
 {% endhint %}
 
-<!-- TODO Screenshots (hier nicht erstellt): Anlegen-Dialog mit Typ und Indexierung, Liste Dokumentart, Chunking-Vorschau, Erweiterte Einstellungen, Wissensgraph-Konfiguration, KI-generierte Beschreibung. Video nach finalem Funktionsstand. -->
+<!-- TODO Screenshots (hier nicht erstellt): Anlegen-Dialog mit Typ und Indexierung, Schaltflächen Dokumentart, Chunking-Vorschau, Erweiterte Einstellungen, Wissensgraph-Konfiguration, KI-generierte Beschreibung. Video nach finalem Funktionsstand. -->
 
 ## Nächste Schritte
 

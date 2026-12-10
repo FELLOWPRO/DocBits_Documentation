@@ -15,6 +15,8 @@
 
 Die **Sub-Organisation**, die Sie oben in DocBits gewählt haben, grenzt die Kennzahlen und die Lieferanten-Warteschlange ein. Fehlermuster und die KI-Analyse betreffen immer die gesamte Organisation.
 
+Der Bericht umfasst die Dokumente, die DocBits seit der Aktivierung von Touchless Intelligence aufgezeichnet hat. Ältere Dokumente nehmen Sie wie unter [Frühere Dokumente einbeziehen](touchless-earlier-documents.md) beschrieben auf.
+
 ### Dokumenttyp oben und gelernte Regelvorschläge
 
 Die obere Auswahl und der Dokumenttyp in **Learned rule proposals** sind im derzeit geprüften Stand voneinander unabhängig. Der Abschnitt lädt seine eigenen verfügbaren Typen und wählt zunächst den ersten Eintrag. Wählen Sie oben **ORDER_CONFIRMATION**, kann unten deshalb weiterhin **INVOICE** ausgewählt bleiben. Diese Vorschläge betreffen Rechnungen, nicht die für die Kennzahlen gewählten Auftragsbestätigungen.
@@ -82,6 +84,18 @@ Wählen Sie bei einem Grund **Dokumente**, um ein seitliches Panel zu öffnen, o
 * Verwenden Sie bei einem Ladefehler **Wiederholen**. Ein leeres Ergebnis und ein Ladefehler sind unterschiedliche Zustände.
 
 Der Release-Kanal **Vesta** behält das oben beschriebene Balkendiagramm. Zeigt Ihre Seite Balken, sind Sie auf Vesta; zeigt sie die aufklappbare Liste, sind Sie auf Nova. Beide beantworten dieselbe Frage, daher gilt der Rest dieser Seite in beiden Fällen.
+
+### In der Pipeline stecken geblieben
+
+**In der Pipeline stecken geblieben** ist ein Grund, dem Sie unter den ersten Blockern begegnen. DocBits verwendet ihn, wenn ein Dokument nach **sieben Tagen** noch keinen Endzustand erreicht hat. Das Dokument zählt dann als **Prozessausnahme**. Ohne diese Regel bliebe ein unfertiges Dokument für immer **in Bearbeitung** und würde die Quote stillschweigend verbessern.
+
+Lesen Sie den Grund als Aussage über den **Prozess**, nicht über den Lieferanten: Die Pipeline hat das Dokument nicht abgeschlossen.
+
+* **Am häufigsten muss eine Person handeln.** Ein Dokument, das in einer Warteschlange auf eine Person wartet, zum Beispiel *bereit zur Validierung*, *bereit zur Prüfung*, *Freigabe ausstehend nach Validierung*, **Zweite Genehmigung ausstehend** oder *angehalten*, erreicht diesen Grund nach sieben Tagen. Prüfen Sie zuerst die Warteschlange.
+* **Warten auf das ERP.** Auch ein Dokument, das exportiert wurde, aber noch auf die Bestätigung des ERP wartet, kann diesen Grund nach sieben Tagen erreichen.
+* **Ein abgeschlossenes Dokument steckt nicht fest.** Ein Dokument, das abgeschlossen ist oder ohne weiteres Warten exportiert wurde, wird nie mit diesem Grund gemeldet.
+
+**Beispiel.** Das Balkendiagramm oder die Liste zeigt **In der Pipeline stecken geblieben** mit 30 Dokumenten. Öffnen Sie bei diesem Grund **Dokumente** und sortieren Sie nach Eingangsdatum. Wartet der Großteil auf eine Freigabe, verkürzen Sie den Freigabeweg oder ergänzen Sie einen Genehmiger. Beginnen Sie nicht beim Lieferanten.
 
 ### Lieferantenpotenziale
 

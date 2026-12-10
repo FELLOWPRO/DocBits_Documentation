@@ -197,4 +197,4 @@ Die Datentabelle bietet vollständigen Zugriff auf alle zugrunde liegenden Zeile
 
 ## Touchless Intelligence
 
-Der Tab **Touchless Intelligence** zeigt, wie viele Dokumente ohne menschliches Zutun durch DocBits laufen und warum die anderen stehen bleiben. Siehe [Touchless Intelligence](touchless-intelligence.md).
+Der Tab **Touchless Intelligence** zeigt, wie viele Dokumente ohne menschliches Zutun durch DocBits laufen und warum die anderen stehen bleiben. Siehe [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

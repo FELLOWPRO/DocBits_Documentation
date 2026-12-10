@@ -61,6 +61,10 @@ Jede Ursache nennt ihre **Quelle**, damit Sie einen abgeleiteten Befund von eine
 
 KI-Texte werden in der Sprache Ihrer Organisation geschrieben. Wurde ein Cluster in einer anderen Sprache analysiert, verwenden Sie **Analyse in this language**.
 
+### Wenn eine Analyse veraltet ist
+
+Eine KI-Analyse beschreibt die Dokumente des Tages, an dem sie verfasst wurde. Hat sich das Cluster seitdem verändert, zeigt die Karte einen Hinweis, zum Beispiel _Analyse vom 3. Dezember basiert auf 28 Dokumenten, aktuell 41._ Daneben schreibt **Neu analysieren** eine neue Analyse aus den aktuellen Dokumenten. Wie jede KI-Analyse steht sie Administratoren zur Verfügung. Ohne den Hinweis passt die Analyse noch zum Cluster.
+
 ## Wer muss eine Abweichung in den Quelldaten beheben?
 
 Setzen Sie **AP assisted** nicht mit einem Extraktionsfehler gleich. Trennen Sie bei jedem Beispieldokument das Verarbeitungsergebnis von der bestätigten Ursache:

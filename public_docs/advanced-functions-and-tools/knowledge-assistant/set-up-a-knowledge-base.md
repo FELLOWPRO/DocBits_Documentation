@@ -27,7 +27,7 @@ The type cannot be changed once the knowledge base contains content.
 | **RAG Search** | Cuts each document into passages and makes them searchable by meaning and by keyword. | You want precise answers from specific passages: "What does clause 7 say?" |
 | **Wiki Knowledge Base** | Builds linked summary pages from your documents with the help of the language model. | You want an overview and connections between topics: "Which products does this supplier deliver?" |
 
-You can switch on both. At least one must be on, and RAG Search needs an embedding model, which DocBits provides.
+You can switch on both.
 
 {% hint style="warning" %}
 You can change the indexing only while the knowledge base is empty. If you add documents first, you must empty the knowledge base to change it.
@@ -81,7 +81,7 @@ All of these are optional. They change how long a document takes to process.
 
 ## Step 6: Knowledge Graph
 
-The **Knowledge Graph** is a separate setting. It appears under **Indexing & Parsing** only when your administrator has switched on the function **Knowledge graph** for the organisation and you work in a sub-organisation. When you switch on **Enable Entity-Relationship Extraction**, DocBits reads the text and finds the things in it (entities, such as companies, people or products) and how they are connected (relationships).
+The **Knowledge Graph** is a separate setting. It appears under **Indexing & Parsing** only when your administrator has switched on the function **Knowledge graph** for the organisation and you work in a sub-organisation. Switch on **Enable Entity-Relationship Extraction** and DocBits reads the text and finds the things in it (entities, such as companies, people or products) and how they are connected (relationships).
 
 Example: from the sentence "Müller GmbH delivers the pump P-200 to the plant in Hamburg" the graph keeps *Müller GmbH*, *pump P-200* and *Hamburg* as entities, with the relationships "delivers" and "located in".
 
@@ -91,7 +91,7 @@ You can enter the relationship types to look for, add instructions such as "focu
 This is not the same as the link graph inside a Wiki. The Wiki graph shows references between Wiki pages. The Knowledge Graph shows entities and relationships extracted from your text. The result is shown in the [Knowledge Graph Explorer](../knowledge-graph-explorer.md).
 {% endhint %}
 
-<!-- TODO screenshots (not created here): create dialog with type and indexing, Document kind list, Chunking preview, Advanced Settings, Knowledge Graph Configuration, AI-generated description. Video after the feature set is final. -->
+<!-- TODO screenshots (not created here): create dialog with type and indexing, Document kind buttons, Chunking preview, Advanced Settings, Knowledge Graph Configuration, AI-generated description. Video after the feature set is final. -->
 
 ## Next steps
 

@@ -96,6 +96,23 @@ Copia ID e token dalle risposte reali. Un token che mostra in anteprima un valor
 
 La schermata del report mostra raccomandazioni e impatto stimato, non l'applicazione o l'annullamento. Un'applicazione riuscita richiede una risposta di successo e una voce nella cronologia. Undo è disponibile solo dove la proposta selezionata lo supporta; verifica l'effettiva impostazione ripristinata. Ricaricare la cronologia non applica un'impostazione, e l'annullamento non elimina gli interventi passati sui documenti.
 
+## Trovare che cosa fa fallire continuamente l'abbinamento ordini per un fornitore
+
+> Quali schemi ricorrenti fanno fallire l'abbinamento automatico degli ordini per questo fornitore e quale singola modifica sbloccherebbe più fatture? Non modificare nulla.
+
+Usa `touchless_get_po_match_patterns` con il `supplier_key` restituito da `touchless_rank_supplier_opportunities` o da `touchless_diagnose_supplier`. Lo strumento legge soltanto. Esamina le fatture degli **ultimi 90 giorni** il cui abbinamento automatico dell'ordine è fallito e che una persona ha poi abbinato a mano, e riporta ogni schema ricorrente, dal più forte.
+
+| Schema | Significato | Correzione abituale |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | Lo stesso articolo si discosta ogni volta nello stesso modo. `proposed_tolerance_pct` è la tolleranza articolo più piccola che sblocca almeno l'80% di quei documenti. | Una tolleranza articolo |
+| `item_price_outdated` | Il fornitore applica un nuovo prezzo stabile. | Aggiornare il prezzo dell'ordine o del contratto; non allargare una tolleranza |
+| `item_unit_ratio` | La quantità è sbagliata di un fattore costante e il prezzo del suo inverso (`ratio`). | Una correzione dell'unità di misura o dell'imballaggio, non una tolleranza |
+| `supplier_identifier_mismatch` | Il fornitore non invia mai il tuo numero articolo mentre prezzo e quantità coincidono. | Una regola PO limitata al fornitore con una voce `activation_conditions` su `supplier_id` (solo motore delle regole) |
+
+Ogni schema riporta un `replay`: quanti dei documenti falliti del fornitore sarebbero stati abbinati dopo quella singola modifica. È un **limite superiore**, calcolato sulle coppie di righe accettate da una persona, non una promessa. Se `other_supplier_doc_count` è superiore a 0, una tolleranza articolo allenterebbe l'abbinamento anche per altri fornitori. `examined: false` significa che non si è potuto leggere nulla, **non** che non ci sia nulla di sbagliato.
+
+Mostra in anteprima una modifica con `touchless_list_change_proposals` e `touchless_preview_change`. Applicala nella pagina delle impostazioni; `touchless_apply_change` non applica le modifiche all'abbinamento ordini.
+
 ## Pagine correlate
 
 * [Touchless Intelligence](./)

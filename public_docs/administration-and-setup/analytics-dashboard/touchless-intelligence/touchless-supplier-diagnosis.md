@@ -60,6 +60,10 @@ Ogni causa mostra la sua **source**, così puoi distinguere un risultato derivat
 
 I testi dell'IA sono scritti nella lingua della tua organizzazione. Se un cluster è stato analizzato in un'altra lingua, usa **Analyse in this language**.
 
+### Quando un'analisi è obsoleta
+
+Un'analisi IA descrive i documenti del giorno in cui è stata scritta. Se nel frattempo il cluster è cambiato, la scheda mostra una nota, ad esempio _Analisi da 3 dicembre basata su 28 documenti, attualmente 41._ Accanto, **Rianalizzare** scrive una nuova analisi a partire dai documenti attuali. Come ogni analisi IA, è disponibile per gli amministratori. Senza la nota l'analisi corrisponde ancora al cluster.
+
 ## Cluster di abbinamento ordini
 
 Se il primo blocco di un cluster è un motivo di abbinamento ordini (ad esempio *PO item mismatch* o *Purchase order not found*), la scheda del cluster mostra come DocBits cerca di abbinare la fattura all'ordine d'acquisto. Vedi [Diagnosi dell'abbinamento ordini](touchless-po-matching-diagnosis.md).
@@ -79,7 +83,7 @@ Strumenti e classificazione delle azioni umane sono spiegati in [Touchless con M
 
 ## Pagine correlate
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnosi dell'abbinamento ordini](touchless-po-matching-diagnosis.md)
 * [Tracciamento del documento](touchless-document-trace.md)
 * [Proposte di modifica e report](touchless-change-proposals.md)

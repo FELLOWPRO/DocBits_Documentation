@@ -197,4 +197,4 @@ La Tabella dati fornisce accesso completo a tutti i dati di riga sottostanti per
 
 ## Touchless Intelligence
 
-La scheda **Touchless Intelligence** mostra quanti documenti passano attraverso DocBits senza che nessuno li tocchi e perché gli altri si fermano. Vedi [Touchless Intelligence](touchless-intelligence.md).
+La scheda **Touchless Intelligence** mostra quanti documenti passano attraverso DocBits senza che nessuno li tocchi e perché gli altri si fermano. Vedi [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

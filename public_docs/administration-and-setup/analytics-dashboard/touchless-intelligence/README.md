@@ -26,6 +26,7 @@ Questi casi didattici spiegano le funzioni del report. Una raccomandazione o un'
 | --- | --- |
 | [Metriche e calcolo](touchless-metrics.md) | Categorie di esito, numeratore e denominatore, azioni AP e calcoli |
 | [Usare il pannello](touchless-dashboard.md) | Filtri, schede KPI, andamenti, primi bloccanti e controlli |
+| [Includere i documenti precedenti](touchless-earlier-documents.md) | Ricostruire i risultati dei documenti precedenti all'attivazione di Touchless |
 | [Esempi pratici: prezzo e quantità](touchless-examples.md) | Fatture fittizie e viste PO reali su Dev con differenze di prezzo e quantità |
 | [Diagnosi del fornitore e cluster di problemi](touchless-supplier-diagnosis.md) | Dare priorità ai fornitori e alle cause ricorrenti |
 | [Diagnosi dell'abbinamento ordini](touchless-po-matching-diagnosis.md) | Capire le regole attive, le tolleranze e il flusso decisionale |
@@ -45,6 +46,8 @@ Il report legge quattro impostazioni dell'organizzazione che un amministratore g
 | Minutes per AP intervention | 6 min | Il tempo necessario a un addetto AP per correggere e rilasciare un documento. |
 | Cost per AP hour | 40 | Il costo di un'ora di lavoro AP nella valuta indicata sotto. |
 | Currency (ISO code) | EUR | La valuta della vista dei costi, come codice ISO 4217 di tre lettere, ad esempio `EUR`, `CHF` o `USD`. DocBits memorizza il codice in maiuscolo e rifiuta un valore che non sia un codice di valuta, così un errore di battitura non può arrivare al report. |
+
+La stessa scheda contiene anche **Includi i documenti precedenti nel report Touchless**. È un'azione, non un'impostazione: vedi [Includere i documenti precedenti](touchless-earlier-documents.md).
 
 L'API ricontrolla i valori memorizzati e usa il valore predefinito per un valore con cui non riesce a lavorare.
 

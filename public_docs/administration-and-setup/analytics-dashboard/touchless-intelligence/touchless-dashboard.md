@@ -15,6 +15,8 @@
 
 La **sotto-organizzazione** selezionata in alto in DocBits restringe gli indicatori chiave e la coda dei fornitori. I cluster di problemi e l'analisi IA coprono sempre l'intera organizzazione.
 
+Il report copre i documenti che DocBits ha registrato da quando Touchless Intelligence è stato attivato. Per includere anche i documenti più vecchi, vedi [Includere i documenti precedenti](touchless-earlier-documents.md).
+
 ### Tipo di documento principale e proposte di regole apprese
 
 Il selettore principale e il tipo di documento in **Learned rule proposals** sono indipendenti nell'implementazione attualmente verificata. La sezione carica i propri tipi disponibili e all'inizio sceglie la prima voce. Selezionare **ORDER_CONFIRMATION** in alto può quindi lasciare **INVOICE** selezionato in basso. Tali proposte riguardano le fatture, non le conferme d'ordine scelte per le metriche.
@@ -82,6 +84,18 @@ Seleziona **Documenti** su un motivo per aprire un pannello laterale senza lasci
 * Se il caricamento non riesce, usa **Riprova**. Un risultato vuoto e un errore di caricamento sono stati diversi.
 
 Il canale di rilascio **Vesta** mantiene il grafico a barre descritto sopra. Se la pagina mostra barre, stai usando Vesta; se mostra l'elenco espandibile, stai usando Nova. Entrambi rispondono alla stessa domanda, quindi il resto della pagina si applica in entrambi i casi.
+
+### Bloccato nella tubatura
+
+**Bloccato nella tubatura** è un motivo che si incontra tra i primi blocchi. DocBits lo usa quando un documento non ha raggiunto uno stato finale dopo **sette giorni**. Il documento viene quindi conteggiato come **Process exception**. Senza questa regola un documento non concluso resterebbe **In progress** per sempre e migliorerebbe silenziosamente il tasso.
+
+Leggi il motivo come un'affermazione sul **processo**, non sul fornitore: la pipeline non ha concluso il documento.
+
+* **Nella maggior parte dei casi deve intervenire una persona.** Un documento che attende in una coda l'intervento di una persona, ad esempio *pronto per la convalida*, *pronto per la revisione*, *convalidato in attesa di approvazione*, *in attesa della seconda approvazione* o *in sospeso*, raggiunge questo motivo dopo sette giorni. Controlla prima la coda.
+* **In attesa dell'ERP.** Anche un documento che è stato esportato ma attende ancora la conferma dell'ERP può raggiungere il motivo dopo sette giorni.
+* **Un documento concluso non è bloccato.** Un documento che è terminato o che è stato esportato senza ulteriore attesa non viene mai segnalato con questo motivo.
+
+**Esempio.** Il grafico a barre o l'elenco mostra **Bloccato nella tubatura** con 30 documenti. Apri **Documenti** per il motivo e ordina per data di ricezione. Se la maggior parte attende un'approvazione, accorcia il percorso di approvazione o aggiungi un approvatore. Non iniziare dal fornitore.
 
 ### Opportunità fornitori
 

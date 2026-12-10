@@ -15,6 +15,8 @@
 
 De **suborganisatie** die u bovenaan in DocBits hebt gekozen, beperkt de kerncijfers en de leverancierswachtrij. Probleemclusters en de AI-analyse beslaan altijd de hele organisatie.
 
+Het rapport omvat de documenten die DocBits heeft vastgelegd sinds Touchless Intelligence werd ingeschakeld. Zie [Eerdere documenten opnemen](touchless-earlier-documents.md) om oudere documenten op te nemen.
+
 ### Documenttype bovenaan versus voorstellen voor geleerde regels
 
 De bovenste keuze en het documenttype in **Learned rule proposals** staan in de momenteel gecontroleerde implementatie los van elkaar. De sectie laadt zijn eigen beschikbare typen en kiest aanvankelijk de eerste vermelding. **ORDER_CONFIRMATION** bovenaan kiezen kan daardoor **INVOICE** onderaan geselecteerd laten. Die voorstellen gaan over facturen, niet over de orderbevestigingen die voor de metrieken zijn gekozen.
@@ -82,6 +84,18 @@ Selecteer **Documenten** bij een reden om een zijpaneel te openen zonder het rap
 * Gebruik bij een laadfout **Opnieuw proberen**. Een leeg resultaat en een laadfout zijn verschillende toestanden.
 
 Het **Vesta**-releasekanaal behoudt het hierboven beschreven staafdiagram. Toont uw pagina balken, dan gebruikt u Vesta; toont ze de uitvouwbare lijst, dan gebruikt u Nova. Beide beantwoorden dezelfde vraag, dus de rest van deze pagina geldt in beide gevallen.
+
+### Vastgelopen in de pijplijn
+
+**Vastgelopen in de pijplijn** is een reden die u tegenkomt bij de eerste blokkades. DocBits gebruikt deze wanneer een document na **zeven dagen** nog geen eindstatus heeft bereikt. Het document telt dan als **Process exception**. Zonder deze regel zou een onafgerond document eeuwig **in progress** blijven en het percentage stilletjes verbeteren.
+
+Lees de reden als een uitspraak over het **proces**, niet over de leverancier: de pijplijn heeft het document niet afgerond.
+
+* **Meestal moet een persoon handelen.** Een document dat in een wachtrij op een persoon wacht, bijvoorbeeld *Klaar voor validatie*, *Klaar voor beoordeling*, *In afwachting van goedkeuring*, *In afwachting van tweede goedkeuring* of *In de wacht*, bereikt deze reden na zeven dagen. Kijk eerst naar de wachtrij.
+* **Wachten op het ERP.** Een document dat is geëxporteerd maar nog wacht op bevestiging van het ERP, kan na zeven dagen ook bij deze reden uitkomen.
+* **Een afgerond document is niet vastgelopen.** Een document dat is afgerond of zonder verdere wachttijd is geëxporteerd, wordt nooit met deze reden gemeld.
+
+**Voorbeeld.** Het staafdiagram of de lijst toont **Vastgelopen in de pijplijn** met 30 documenten. Open **Documenten** bij de reden en sorteer op ontvangstdatum. Als de meeste documenten op goedkeuring wachten, verkort dan de goedkeuringsroute of voeg een goedkeurder toe. Begin niet bij de leverancier.
 
 ### Leverancierskansen
 

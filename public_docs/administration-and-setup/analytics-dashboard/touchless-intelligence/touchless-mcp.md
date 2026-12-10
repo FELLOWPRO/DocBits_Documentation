@@ -96,6 +96,23 @@ Kopieer ID's en tokens uit werkelijke antwoorden. Een token dat één waarde voo
 
 De schermopname van het rapport toont aanbevelingen en geschatte impact, niet toepassing of terugdraaien. Een geslaagde toepassing vraagt om een succesantwoord en een regel in de historie. Undo is alleen beschikbaar waar het gekozen voorstel dat ondersteunt; verifieer de werkelijk herstelde instelling. Historie herladen past geen instelling toe, en terugdraaien verwijdert eerdere ingrepen in documenten niet.
 
+## Ontdekken wat de PO-matching voor één leverancier blijft breken
+
+> Welke terugkerende patronen laten de automatische PO-matching voor deze leverancier mislukken, en welke enkele wijziging zou de meeste facturen vrijgeven? Wijzig niets.
+
+Gebruik `touchless_get_po_match_patterns` met de `supplier_key` die `touchless_rank_supplier_opportunities` of `touchless_diagnose_supplier` teruggeeft. De tool leest alleen. Hij onderzoekt facturen van de **laatste 90 dagen** waarvan de automatische PO-match is mislukt en die daarna door een persoon met de hand zijn gematcht, en rapporteert elk terugkerend patroon, het sterkste eerst.
+
+| Patroon | Betekenis | Gebruikelijke oplossing |
+| --- | --- | --- |
+| `item_price_drift`, `item_quantity_drift` | Hetzelfde artikel wijkt telkens op dezelfde manier af. `proposed_tolerance_pct` is de kleinste artikeltolerantie die ten minste 80% van die documenten vrijgeeft. | Een artikeltolerantie |
+| `item_price_outdated` | De leverancier berekent een stabiele nieuwe prijs. | Werk de PO- of contractprijs bij; verbreed geen tolerantie |
+| `item_unit_ratio` | De hoeveelheid wijkt met een constante factor af en de prijs met het omgekeerde ervan (`ratio`). | Een correctie van maateenheid of verpakking, geen tolerantie |
+| `supplier_identifier_mismatch` | De leverancier stuurt nooit uw artikelnummer, terwijl prijs en hoeveelheid overeenkomen. | Een leveranciersgebonden PO-regel met een `activation_conditions`-item op `supplier_id` (alleen regelengine) |
+
+Elk patroon heeft een `replay`: hoeveel van de mislukte documenten van de leverancier na die ene wijziging zouden zijn gematcht. Dit is een **bovengrens**, geteld over de regelparen die een persoon heeft geaccepteerd, geen belofte. Als `other_supplier_doc_count` groter is dan 0, zou een artikeltolerantie de matching ook voor andere leveranciers versoepelen. `examined: false` betekent dat er niets gelezen kon worden, **niet** dat er niets mis is.
+
+Bekijk een wijziging vooraf met `touchless_list_change_proposals` en `touchless_preview_change`. Pas ze toe op de instellingenpagina; `touchless_apply_change` past geen PO-matchingwijzigingen toe.
+
 ## Gerelateerde pagina's
 
 * [Touchless Intelligence](./)

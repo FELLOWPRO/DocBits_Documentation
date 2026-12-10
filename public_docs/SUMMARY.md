@@ -826,6 +826,7 @@
   * [What is the DocBits Knowledge Base?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Set up a knowledge base](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Tasks and where to find them](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
+  * [Knowledge bases: what is read and how to ask](advanced-functions-and-tools/knowledge-assistant/knowledge-bases-and-search.md)
   * [Choose the right agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
   * [Knowledge graph: what it does and when to switch it on](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [Review connection types](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)

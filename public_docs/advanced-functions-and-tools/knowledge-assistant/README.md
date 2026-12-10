@@ -52,6 +52,7 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | Page | Use it to |
 | --- | --- |
 | [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task: set up, upload, ask, check sources, manage knowledge bases |
+| [Knowledge bases: what is read and how to ask](knowledge-bases-and-search.md) | Understand that nothing has to be defined for extraction, what name and description do, and how to ask for exact numbers |
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
 | [Knowledge graph](knowledge-graph.md) | Understand what the switch **Enable Entity-Relationship Extraction** does, what it costs and how to use the result |
 | [Review connection types](review-connection-types.md) | Approve, change or reject the connection types the assistant proposes for the knowledge graph, and undo each decision |

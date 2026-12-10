@@ -190,3 +190,5 @@ redirects:
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/slovenia: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/slovenia.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/singapore: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/singapore.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/thailand: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/thailand.md
+    administration-and-setup/touchless-intelligence: administration-and-setup/analytics-dashboard/touchless-intelligence/README.md
+    administration-and-setup/touchless-po-matching-diagnosis: administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md

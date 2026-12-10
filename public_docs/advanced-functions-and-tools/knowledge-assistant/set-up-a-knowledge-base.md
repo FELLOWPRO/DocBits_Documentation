@@ -3,7 +3,7 @@
 When you create a knowledge base, you decide how DocBits reads your documents. This page explains each choice with an example, so you pick the right one the first time. Some choices cannot be changed once the knowledge base contains documents.
 
 {% hint style="info" %}
-You open the settings of an existing knowledge base with the gear symbol next to the **Documents** tab. Settings are grouped as **Basic Information**, **Indexing & Parsing**, **Publishing** and **Management & Audit**.
+In the **Create Knowledge Base** dialog you first see only the name. Open the **Advanced** row to see the type, indexing, description, chunking and the other settings below. The settings of an existing knowledge base open with the gear symbol next to the **Documents** tab.
 {% endhint %}
 
 ## Step 1: Choose the type
@@ -14,7 +14,11 @@ You open the settings of an existing knowledge base with the gear symbol next to
 | **FAQ Q&A** | You already have a list of questions with fixed answers. | Your support team's list "How do I reset my password?" with the approved answer. |
 
 * **Document-based** reads whole files and splits them into passages. It is the right choice for most knowledge bases.
-* **FAQ Q&A** keeps each question and its answer together. Use it only for structured question-and-answer lists, not for ordinary documents.
+* **FAQ Q&A** is for structured question-and-answer lists, not for ordinary documents. A FAQ knowledge base has its own **FAQ Settings** and does not offer the indexing, chunking, advanced and graph settings below.
+
+{% hint style="warning" %}
+The type cannot be changed once the knowledge base contains content.
+{% endhint %}
 
 ## Step 2: Choose how documents are indexed
 
@@ -31,7 +35,7 @@ You can change the indexing only while the knowledge base is empty. If you add d
 
 ## Step 3: Describe the knowledge base
 
-The **Knowledge Base Description** tells people and agents what is inside. Agents read it to decide whether a question belongs to this knowledge base, so a good description sends the right questions to the right place.
+The **Knowledge Base Description** (up to 200 characters) tells people and agents what is inside. Agents read it to decide whether a question belongs to this knowledge base, so a good description sends the right questions to the right place.
 
 A good description names:
 
@@ -39,7 +43,7 @@ A good description names:
 * the kind of documents ("signed PDF contracts and amendments"),
 * what it is not for ("no invoices, those are in the Invoices knowledge base").
 
-**AI-generated description:** Upload documents, wait until their summaries are finished, then use **Generate AI description**. DocBits writes the description from the documents. It never overwrites your own text; use **Use as description** to copy it over, then save.
+**AI-generated description:** Upload documents, wait until their summaries are finished, then use **Generate AI description**. DocBits writes the description from the documents. It never overwrites your own text; use **Use as description** to copy it into the description field (it is cut to 200 characters), then save. The card also lists topics and typical questions, and shows when it was generated and from how many documents.
 
 {% hint style="info" %}
 Generating needs a sub-organisation. If you work in the parent organisation, choose a sub-organisation first. Nothing can be created or uploaded in the parent organisation.
@@ -47,7 +51,7 @@ Generating needs a sub-organisation. If you work in the parent organisation, cho
 
 ## Step 4: Choose the document kind (chunking)
 
-DocBits cuts every document into passages (chunks). Chunks that are too small lose context; chunks that are too large make answers vague. The **Document kind** list fills in sensible values for the most common cases. You can still change every value afterwards.
+DocBits cuts every document into passages (chunks). Chunks that are too small lose context; chunks that are too large make answers vague. The **Document kind** buttons fill in sensible values for the most common cases. You can still change every value afterwards.
 
 | Document kind | How it splits | Choose it for |
 | --- | --- | --- |
@@ -77,7 +81,7 @@ All of these are optional. They change how long a document takes to process.
 
 ## Step 6: Knowledge Graph
 
-The **Knowledge Graph** is a separate setting. When you switch on **Enable Entity-Relationship Extraction**, DocBits reads the text and finds the things in it (entities, such as companies, people or products) and how they are connected (relationships).
+The **Knowledge Graph** is a separate setting. It appears under **Indexing & Parsing** only when your administrator has switched on the function **Knowledge graph** for the organisation and you work in a sub-organisation. When you switch on **Enable Entity-Relationship Extraction**, DocBits reads the text and finds the things in it (entities, such as companies, people or products) and how they are connected (relationships).
 
 Example: from the sentence "Müller GmbH delivers the pump P-200 to the plant in Hamburg" the graph keeps *Müller GmbH*, *pump P-200* and *Hamburg* as entities, with the relationships "delivers" and "located in".
 

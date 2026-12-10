@@ -53,6 +53,7 @@ Przeczytaj [Co potrafi, a czego nie](what-it-can-and-cannot-do.md), zanim wykorz
 | --- | --- |
 | [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md) | Znalezienie odpowiednich kliknięć dla każdego zadania: konfiguracja, przesyłanie, pytania, sprawdzanie źródeł i zarządzanie bazami wiedzy |
 | [Wybór odpowiedniego agenta](choose-the-right-agent.md) | Poznanie wbudowanych agentów i wybór właściwego do swojego pytania |
+| [Graf wiedzy](knowledge-graph.md) | Zrozumienie, co robi przełącznik **Włącz ekstrakcję relacji encji**, ile kosztuje i jak korzystać z wyniku |
 | [Sprawdzanie typów połączeń](review-connection-types.md) | Zatwierdzanie, zmienianie lub odrzucanie typów połączeń, które asystent proponuje dla grafu wiedzy, i cofanie każdej decyzji |
 | [Wybór, skąd pochodzi połączenie](set-connection-source.md) | Zezwalanie na typ połączenia lub rodzaj elementu tylko z określonych źródeł, na przykład zamówienia wyłącznie z tabeli |
 | [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md) | Zapytanie, dlaczego ilość, jednostka lub cena na fakturze różni się od zamówienia, przyjęcia i konosamentu, oraz odczytanie odpowiedzi |

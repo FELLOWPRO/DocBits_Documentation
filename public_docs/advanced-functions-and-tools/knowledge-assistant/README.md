@@ -53,6 +53,7 @@ Lees [Wat het wel en niet kan](what-it-can-and-cannot-do.md) voordat u erop vert
 | --- | --- |
 | [Taken en waar u ze vindt](tasks-and-where-to-find-them.md) | Te vinden waar u voor elke taak klikt: instellen, uploaden, vragen stellen, bronnen controleren, kennisbanken beheren |
 | [De juiste agent kiezen](choose-the-right-agent.md) | De ingebouwde agents te begrijpen en de juiste voor uw vraag te kiezen |
+| [Kennisgrafiek](knowledge-graph.md) | Te begrijpen wat de schakelaar **Entiteit-relatie-extractie inschakelen** doet, wat hij kost en hoe u het resultaat gebruikt |
 | [Verbindingstypen beoordelen](review-connection-types.md) | De verbindingstypen die de assistent voor de kennisgrafiek voorstelt goed te keuren, te wijzigen of af te wijzen, en elke beslissing ongedaan te maken |
 | [Kiezen waar een verbinding vandaan komt](set-connection-source.md) | Een verbindingstype of een soort item alleen uit bepaalde bronnen toe te staan, bijvoorbeeld orders alleen uit de tabel |
 | [Verschillen in maateenheden in de chat laten toelichten](uom-reconcile.md) | Te vragen waarom hoeveelheid, eenheid of prijs van een factuur afwijken van order, ontvangst en vrachtbrief, en het antwoord te lezen |

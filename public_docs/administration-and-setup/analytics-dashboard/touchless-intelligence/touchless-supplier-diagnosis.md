@@ -83,7 +83,7 @@ Strumenti e classificazione delle azioni umane sono spiegati in [Touchless con M
 
 ## Pagine correlate
 
-* [Touchless Intelligence](../../touchless-intelligence.md)
+* [Touchless Intelligence](./)
 * [Diagnosi dell'abbinamento ordini](touchless-po-matching-diagnosis.md)
 * [Tracciamento del documento](touchless-document-trace.md)
 * [Proposte di modifica e report](touchless-change-proposals.md)

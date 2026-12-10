@@ -61,6 +61,10 @@ Chaque cause affiche sa **source**, ce qui permet de distinguer une conclusion d
 
 Les textes d'IA sont rédigés dans la langue de votre organisation. Si un cluster a été analysé dans une autre langue, utilisez **Analyse in this language**.
 
+### Quand une analyse est périmée
+
+Une analyse par IA décrit les documents du jour où elle a été rédigée. Si le cluster a changé depuis, la carte affiche une note, par exemple _Analyse de 3 décembre basée sur les documents 28, actuellement 41._ À côté, **Réanalyse** rédige une nouvelle analyse à partir des documents actuels. Comme toute analyse par IA, elle est réservée aux administrateurs. Sans la note, l'analyse correspond toujours au cluster.
+
 ## Qui doit corriger un écart de données source ?
 
 N'assimilez pas **AP assisted** à un échec d'extraction. Pour chaque document d'exemple, distinguez le résultat de traitement de la cause confirmée :

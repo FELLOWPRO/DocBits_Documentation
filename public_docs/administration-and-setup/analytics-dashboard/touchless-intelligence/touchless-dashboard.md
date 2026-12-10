@@ -14,6 +14,7 @@
 | **Document ID**                   | Ouvre la **Document Trace** pour un document                                                                                                                                                                                  |
 
 La **sous-organisation** que vous avez sélectionnée en haut de DocBits limite les chiffres clés et la file d'attente des fournisseurs. Les clusters de problèmes et l'analyse IA couvrent toujours l'ensemble de l'organisation.
+Le rapport couvre les documents que DocBits a enregistrés depuis l'activation de Touchless Intelligence. Pour inclure des documents plus anciens, voir [Inclure les documents antérieurs](touchless-earlier-documents.md).
 
 ### Type de document principal et propositions de règles apprises
 
@@ -82,6 +83,18 @@ Sélectionnez **Documents** sur un motif pour ouvrir un panneau latéral sans qu
 * Si le chargement échoue, utilisez **Réessayer**. Un résultat vide et une erreur de chargement sont des états différents.
 
 Le canal de publication **Vesta** conserve le graphique à barres décrit ci-dessus. Si votre page affiche des barres, vous utilisez Vesta ; si elle affiche la liste extensible, vous utilisez Nova. Les deux répondent à la même question et le reste de cette page s'applique dans les deux cas.
+
+### Bloqué dans le pipeline
+
+**Bloqué dans le pipeline** est un motif que l'on rencontre parmi les premiers blocages. DocBits l'utilise lorsqu'un document n'a pas atteint un état final après **sept jours**. Le document est alors compté comme **Process exception**. Sans cette règle, un document inachevé resterait **en cours** indéfiniment et améliorerait discrètement le taux.
+
+Lisez ce motif comme un constat sur le **processus**, et non sur le fournisseur : le pipeline n'a pas terminé le document.
+
+* **Le plus souvent, une personne doit agir.** Un document qui attend dans une file une personne, par exemple *prêt pour validation*, *prêt pour revue*, *validé, en attente d'approbation*, *en attente de deuxième approbation* ou *en suspens*, atteint ce motif au bout de sept jours. Regardez d'abord la file.
+* **Attente de l'ERP.** Un document qui a été exporté mais qui attend encore la confirmation de l'ERP peut lui aussi atteindre ce motif après sept jours.
+* **Un document terminé n'est pas bloqué.** Un document terminé ou exporté sans autre attente n'est jamais signalé avec ce motif.
+
+**Exemple.** Le graphique à barres ou la liste affiche **Bloqué dans le pipeline** avec 30 documents. Ouvrez **Documents** pour ce motif et triez par date de réception. Si la plupart attendent une approbation, raccourcissez le circuit d'approbation ou ajoutez un approbateur. Ne commencez pas par le fournisseur.
 
 ### Opportunités fournisseurs
 

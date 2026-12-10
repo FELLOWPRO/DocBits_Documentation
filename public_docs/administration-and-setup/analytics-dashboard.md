@@ -197,4 +197,4 @@ Le Tableau de données donne un accès complet à toutes les données de ligne s
 
 ## Touchless Intelligence
 
-L'onglet **Intelligence sans contact** montre combien de documents traversent DocBits sans que personne n'intervienne, et pourquoi les autres s'arrêtent. Voir [Touchless Intelligence](touchless-intelligence.md).
+L'onglet **Intelligence sans contact** montre combien de documents traversent DocBits sans que personne n'intervienne, et pourquoi les autres s'arrêtent. Voir [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md).

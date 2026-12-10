@@ -750,6 +750,7 @@
   * [无接触智能](administration-and-setup/analytics-dashboard/touchless-intelligence/README.md)
     * [指标与计算](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-metrics.md)
     * [使用仪表板](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md)
+    * [纳入早期文档](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-earlier-documents.md)
     * [示例：价格与数量](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-examples.md)
     * [供应商诊断与问题集群](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-supplier-diagnosis.md)
     * [采购订单匹配诊断](administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-po-matching-diagnosis.md)

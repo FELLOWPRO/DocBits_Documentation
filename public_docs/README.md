@@ -4,6 +4,8 @@
 
 Du OCR/IDP à la logique métier, aux approbations et à Advanced Workflows.
 
+**[Vidéothèque · Parcourir toutes les vidéos dans le lecteur](video-library.md)**
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/fr.mp4" %}
 
 *90 secondes · FullHD (1920 × 1080) · De l’OCR et de l’IDP à l’automatisation complète*

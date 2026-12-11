@@ -15,11 +15,19 @@ La tabella ha quattro colonne: **Tipo Di Documento**, **Abilitato**, **Blocco** 
 | Interruttore | Cosa fa |
 | --- | --- |
 | **Abilitato** | DocBits convalida ogni fattura elettronica in entrata di questo tipo di documento e salva un [rapporto di convalida](validation-report.md). |
-| **Blocco** | Un risultato di tipo errore blocca il documento, che passa allo stato **Errore**. Quando il blocco è disattivato, DocBits salva il rapporto e il documento prosegue. Puoi attivare **Blocco** solo quando **Abilitato** è attivo. |
+| **Blocco** | Un errore nelle regole aziendali interrompe l’elaborazione. I soli avvisi non la bloccano. |
 
 Entrambi gli interruttori mostrano **Attivo** oppure **Spento**. La colonna **Versioni E Profili Accettati** mostra le versioni XRechnung e i profili ZUGFeRD / Factur-X accettati che valgono per il tipo di documento, come impostati in [Configurazione della validazione e versioni accettate](validation-setup.md). Se un tipo di documento ha impostazioni per sottotipi, la tabella mostra accanto la nota «Le impostazioni del sottotipo hanno la precedenza su questa policy.».
 
-Quando modificare: attiva **Abilitato** per i tipi di documento che arrivano regolarmente come fatture elettroniche. Attiva **Blocco** quando ti fidi delle regole e vuoi che le fatture non valide vengano fermate prima di raggiungere il tuo processo. Rischio di **Blocco**: le fatture con un errore non vengono elaborate finché non sono corrette o rifiutate, quindi se non sei sicuro inizia con **Blocco** disattivato (vedi **Migrazione / Test** nella procedura guidata di configurazione).
+Esempio con una XRechnung in cui manca solo il riferimento dell’acquirente (`BR-DE-15`). Se l’esito cambia in base al sottotipo, verifica prima le relative impostazioni.
+
+| **Abilitato** | **Blocco** | Esito |
+| --- | --- | --- |
+| No | No | DocBits salta la convalida elettronica. |
+| Sì | No | L’errore compare nel rapporto e l’elaborazione prosegue. |
+| Sì | Sì | Un errore nelle regole aziendali interrompe l’elaborazione. I soli avvisi non la bloccano. |
+
+[Le dodici domande della procedura guidata](validation-questions.md)
 
 ## Cambiare un'impostazione
 

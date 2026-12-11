@@ -38,4 +38,4 @@ Riduci la gravità di una regola solo se sei sicuro che il risultato sia innocuo
 
 Il significato di **Errore fatale**, **Errore**, **Avvertimento** e **Informazioni** è spiegato in [Configurazione della validazione e versioni accettate](validation-setup.md#gravita) e nella scheda **Che cosa significano questi livelli di gravità?** della pagina. Una gravità modificata compare anche nel [rapporto di convalida](validation-report.md) nella colonna **Your organisation**.
 
-Nota: eseguire di nuovo la procedura guidata di configurazione [sostituisce tutte le modifiche manuali delle gravità](validation-setup.md#configurazione-della-convalida).
+La procedura guidata conserva i livelli di gravità modificati a mano. Prima di salvare, verifica versioni, profili, blocco e notifiche. I rapporti già salvati restano invariati. [Configurazione della validazione e versioni accettate](validation-setup.md)

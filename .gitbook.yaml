@@ -1,6 +1,7 @@
 root: ./public_docs/
 
 redirects:
+    einvoice: administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md
     administration-and-setup/settings/document-processing/import/test-email-import-and-handling-tests: administration-and-setup/settings/document-processing/import/README.md
     administration-and-setup/settings/document-processing/import/test-file-import-1: administration-and-setup/settings/document-processing/import/README.md
     administration-and-setup/settings/document-processing/import/test-ftp-import-connection: administration-and-setup/settings/document-processing/import/README.md

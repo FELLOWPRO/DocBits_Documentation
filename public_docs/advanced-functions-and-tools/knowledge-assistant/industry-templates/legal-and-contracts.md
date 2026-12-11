@@ -2,6 +2,8 @@
 
 Testen Sie den Fristenwächter mit dem fiktiven Beratungsvertrag BV-2026-061. Er ist unbefristet. Prüfen Sie im Original und in den Nachträgen, ob ein Enddatum vereinbart wurde. Der Film erklärt die erwartete Antwort und den Prüfweg. Ein vollständiger Testlauf der Vertragsvorlage steht noch aus.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Welche Verträge enden bald?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.mp4" %}

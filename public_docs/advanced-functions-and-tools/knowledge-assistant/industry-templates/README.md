@@ -2,6 +2,8 @@
 
 **Kann der Techniker am Freitag kommen?** Die Kopie der Ersatzteilliste nennt drei Tage Lieferzeit, das Original nennt 18. Im Chat fragen Sie einmal nach der Teilenummer und öffnen beide Quellen. Der Einkauf kann gezielt beim Lieferanten nachfragen, bevor der Service einen Termin zusagt.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 [Alle neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v1/de.html)
 
 ## Vom Einzelfall zur regelmäßigen Prüfung

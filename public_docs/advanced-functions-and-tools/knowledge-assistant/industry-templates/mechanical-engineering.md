@@ -1,6 +1,16 @@
 # Company Brain für Maschinen- und Anlagenbau
 
-Ihr Serviceteam beantwortet jede Frage zu Wartung, Ersatzteilen und Lieferanten aus dem gültigen Dokument, mit der Quelle im Blick. So fährt kein Techniker mit dem falschen Teil oder einem überholten Plan los.
+Die Maschine steht. Die Kopie der Teileliste nennt drei Tage Lieferzeit für ET-2607-2048, das Original nennt 18. Fragen Sie im Chat nach dem Unterschied und öffnen Sie beide Fundstellen. So können Sie die Lieferzeit klären, bevor Sie einen Servicetermin zusagen.
+
+## Wann kommt das Ersatzteil?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/mechanical-engineering/v1/de.mp4" %}
 

@@ -1,6 +1,14 @@
 # Company Brain für Recht und Verträge
 
-Welche Verträge hat eine Partei, wann enden sie, und was sagt Klausel 7? Die Antwort kommt mit der Stelle im Vertrag, und die Vertragsabteilung prüft sie dort.
+Testen Sie den Fristenwächter mit dem fiktiven Beratungsvertrag BV-2026-061. Er ist unbefristet. Prüfen Sie im Original und in den Nachträgen, ob ein Enddatum vereinbart wurde. Der Film erklärt die erwartete Antwort und den Prüfweg. Ein vollständiger Testlauf der Vertragsvorlage steht noch aus.
+
+## Welche Verträge enden bald?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:29 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
 
 {% hint style="info" %}
 Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: zehn fiktive Verträge. Firmennamen, Vertragsnummern und Daten sind ausgedacht.

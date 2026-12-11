@@ -1,6 +1,16 @@
 # Company Brain für Elektro und Industriegüter
 
-Bevor ein Zeugnis an Ihren Kunden geht oder Sie eine Garantieleistung zusagen, zeigt eine Antwort, welche Fassung gilt, ob das Dokument abgelaufen ist und ob zwei Kopien einander widersprechen.
+Zwei Prüfzeugnisse nennen für Schmelze SZ-2609-7050 unterschiedliche Zugfestigkeiten. Fragen Sie im Chat nach der Schmelznummer und vergleichen Sie die Angaben von 399 und 625 N/mm² in den Originalen. Klären Sie den Unterschied, bevor Sie das Zeugnis weitergeben.
+
+## Welches Zeugnis passt?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:25 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/electrical/v1/de.mp4" %}
 

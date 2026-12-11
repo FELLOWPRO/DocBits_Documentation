@@ -1,6 +1,16 @@
 # Company Brain für Lebensmittel und Getränke
 
-Vor dem Audit prüfen Sie Angaben und Dokumentstände gezielt, mit den Originalunterlagen direkt daneben: etwa Lieferantenzertifikat, Spezifikation oder CCP-Protokoll, sobald diese Dokumente in Ihrer Wissensdatenbank liegen.
+Für das Audit liegen zwei Fassungen des Zertifikats IFS-2606-4336 vor. Fragen Sie nach dem Ergebnis und dem Versionsvermerk. In Version 2 stehen 78,6 % statt 97,5 %. Öffnen Sie die Quelle und prüfen Sie, ob diese Fassung die frühere ersetzt.
+
+## Welche Fassung zählt beim Audit?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:24 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/de.mp4" %}
 

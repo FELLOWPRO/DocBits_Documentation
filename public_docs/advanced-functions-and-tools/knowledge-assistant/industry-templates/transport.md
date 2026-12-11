@@ -1,6 +1,16 @@
 # Company Brain für Transport, Zoll und Luftfahrtteile
 
-Kommt eine Schadenmeldung oder eine Prüfung, haben Sie die Unterlagen zu einer Sendung schnell beisammen, auch aus einem Scan, und sehen Unterschiede zwischen den Papieren, bevor ein Nachweis verloren geht.
+Die Spedition fragt, wann der Schaden aufgefallen ist. Suchen Sie im Chat nach Sendung CMR-2602-1062 und öffnen Sie den englischen Frachtbrief. Der Eintrag „pallet tipped“ belegt, dass eine gekippte Palette vermerkt wurde. Wer dafür verantwortlich ist, bleibt zu klären.
+
+## Wo steht der Schadenvermerk?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/de.mp4" %}
 

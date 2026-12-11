@@ -1,6 +1,16 @@
 # Company Brain für Bau, Gebäude und Energie
 
-Finden Sie den Vertragswert, den Nachtrag oder das Zertifikat in der gültigen Fassung, mit der genauen Stelle im Dokument. Das hilft, wenn ein Nachtrag, eine Vertragsstrafe oder ein Einbehalt strittig ist.
+Beim Nachtrag liegen zwei Vertragsfassungen auf dem Tisch. Fragen Sie im Chat nach der Vertragsstrafe je Werktag für BV-2611-1818. Im Original stehen 5,5 ‰, in der Kopie 7,3 ‰. Öffnen Sie beide Stellen und klären Sie vor dem Gespräch, welche Fassung vereinbart wurde.
+
+## Was steht im Bauvertrag?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/construction/v1/de.mp4" %}
 

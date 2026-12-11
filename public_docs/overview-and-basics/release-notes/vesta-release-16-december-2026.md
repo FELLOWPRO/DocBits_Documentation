@@ -14,24 +14,35 @@ Administrators can enable Company Brain under **Settings → Modules → Documen
 
 Where enabled, the knowledge graph connects a supplier, an item and its certificates. A team can group these documents in one knowledge base and give an agent the same sources for recurring checks. Administrators choose which models and functions the organisation can use. Web App 11.55.6 includes Company Brain UI package 0.10.23. The service list does not report a separate Company Brain server version.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Set up a knowledge base](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chat with sources](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Order Intake
+
+Order Intake turns a customer’s email or pasted text into a sales order for review. DocBits matches each line to the item master. If a customer orders “two filters” without an item number, you can compare the suggestions and select the right filter before approving the order. For orders received by email, you can also ask the customer for clarification.
+
+Your organisation needs an **AI Workforce** subscription. An administrator grants access to staff and sets up an active export for **Sales Order (Order Intake)**. PDF orders are outside the current scope.
+
+QA confirmed one export to **Infor M3** in the sandbox. Processing pasted orders can still stall. The fix awaits sandbox verification, and other ERP destinations remain unconfirmed.
+
+[Order Intake](../../end-user-and-partner-section/end-user-section/order-intake.md) · [How to activate](../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) · [Check a new order](../../end-user-and-partner-section/end-user-section/order-intake.md#check-a-new-order) · [Set up the ERP export (administrators)](../../end-user-and-partner-section/end-user-section/order-intake.md#set-up-the-erp-export-administrators)
 
 ### From a Touchless Intelligence report to the documents
 
 Select a reason for manual intervention, narrow the period and document type, then open **Documents**. The side panel keeps the reason, affected area, count and filters visible. Search by supplier to see whether the same problem affects several documents. Where a suggested change is available, the detail view shows the problem and a preview. Applying an edited selection is still under test.
 
+[Use the dashboard](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Change Proposals and Reports](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Workflows, requests for information and exports
 
-* **Find a workflow.** Search the log by document ID and open it in a separate window to keep the dashboard in view. A note on a workflow card gives colleagues context at the relevant step. Saving a note and reopening it still needs verification.
+* **Find a workflow.** Search the log by document ID and open it in a separate window to keep the dashboard in view. A note on a workflow card gives colleagues context at the relevant step. Saving a note and reopening it still needs verification. [Workflow Logs](../../administration-and-setup/workflow/workflow-logs.md)
 * **Restart selected workflows.** Select one or more documents in the dashboard and choose which running workflows to restart. QA verified the selection dialog. Execution, permissions and the resulting log are pending final checks.
-* **Request missing information.** With *Pending Input*, a reviewer can answer a question while the document remains read-only. The document then returns to the team. QA exercised this path in the sandbox. Email delivery, reminders and expiry remain open.
+* **Request missing information.** With *Pending Input*, a reviewer can answer a question while the document remains read-only. The document then returns to the team. QA exercised this path in the sandbox. Email delivery, reminders and expiry remain open. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Retry a failed export destination.** If the archive accepts a document but the ERP rejects it, the intended retry targets the ERP alone. The candidate builds contain this change. An end-to-end check with a partial failure is still pending.
 
-### Purchase orders, e-invoices and sales orders
+### Purchase orders and e-invoices
 
-* **Check purchase order lines.** View the PDF and order data side by side and scroll each independently. On narrow screens the PDF sits above the data. A document-type setting can limit the selection to matchable lines, with an option to show all. QA checked the default selection. The enabled filter still needs a complete run.
+* **Check purchase order lines.** View the PDF and order data side by side and scroll each independently. On narrow screens the PDF sits above the data. A document-type setting can limit the selection to matchable lines, with an option to show all. QA checked the default selection. The enabled filter still needs a complete run. [Purchase Order Dashboard](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Trace a value.** The header-field history can show when extraction, a rule, a script or master data supplied a value. Some source sequences are still under review. Scripts can read the original electronic invoice content, including information absent from the rendered document. Selecting this field in the rule editors is still under review.
-* **Create an order from text.** DocNet accepts order text as input for a sales order. One export to Infor M3 succeeded in the sandbox. Further acceptance checks and other ERP destinations remain open.
 
 ## Improvements
 
@@ -39,7 +50,7 @@ The layout editor supports undo, redo and preview. Dashboard exports store amoun
 
 * **Layouts and settings.** Open an existing layout from the overview without creating a new one. The settings assistant can show who deactivated a setting and when, if the history contains those details.
 * **eDocs and email accounts.** Electronic document formats are grouped by country, with previews for XML, JSON and PDF. For an OAuth email account, the edit view exposes the client secret for replacement. QA checked the screen. An import after credential rotation is still pending.
-* **Live Testing.** Import a JSON test template into the signed-in browser or start a run through MCP. After deleting, undoing or reordering recorded steps, the displayed step numbers match the run log.
+* **Live Testing.** Import a JSON test template into the signed-in browser or start a run through MCP. After deleting, undoing or reordering recorded steps, the displayed step numbers match the run log. [Templates](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Performance
 

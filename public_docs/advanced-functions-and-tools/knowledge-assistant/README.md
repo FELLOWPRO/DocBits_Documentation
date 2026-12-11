@@ -1,10 +1,51 @@
 # Company Brain
 
-**Antwort finden. Wissen arbeiten lassen.**
+**Reichen die Nachweise für Pumpe 7 im Mai?**
 
-Company Brain ist der Teil von DocBits, der mit Ihren eigenen Dokumenten arbeitet: Verträge, Zertifikate, Berichte, Handbücher, Protokolle und Scans. Sie fragen in ganzen Sätzen und erhalten die Antwort zusammen mit der Stelle im Original. Jede Antwort nennt das Dokument, aus dem sie stammt, und ein Klick öffnet dieses Dokument neben der Antwort. Sie müssen der Antwort nicht blind vertrauen. Sie öffnen die Quelle und prüfen sie.
+Der Einkauf findet ein Prüfzertifikat, das am 30. April endet. Ein zweiter Nachweis steht nur im Datenblatt der Pumpe. Wer allein nach Ablaufdaten sucht, übersieht ihn leicht, denn sein Zertifikat nennt gar kein Datum. Der Einkauf muss also **eine Erneuerung anfragen und eine Gültigkeit klären**.
 
-Dann beginnt das Wissen zu arbeiten. Ein Agent übernimmt eine wiederkehrende Frage, eine Automatisierung liefert sie jeden Montag, und der Wissensgraph zeigt, was über Dokumente hinweg zusammengehört.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de.html) · [Neun weitere Beispiele aus Ihrer Branche](industry-templates/README.md)
+
+## Mit drei Dokumenten selbst ausprobieren
+
+Verwenden Sie für den Test den **1. April 2027** als Stichtag. Laden Sie die drei fiktiven Dateien herunter und legen Sie sie gemeinsam in einer eigenen Wissensdatenbank ab.
+
+* [Datenblatt P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de/P7.pdf) nennt den Lieferanten Demo Nord und die beiden benötigten Nachweise.
+* [Prüfzertifikat Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de/Z17.pdf) nennt ein Ablaufdatum.
+* [Materialzertifikat Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/de/Z18.pdf) nennt den Werkstoff und enthält kein Ablaufdatum.
+
+### Was die Wissensdatenbank zur Antwort beiträgt
+
+Legen Sie unter **Wissensdatenbank** eine [dokumentenbasierte Wissensdatenbank](set-up-a-knowledge-base.md) namens „Lieferanten“ an. Unter **Erweitert** können Sie **RAG-Suche** und **Wiki** gemeinsam wählen. Legen Sie die Indexierung fest, solange die Wissensdatenbank leer ist. Für das Beispiel schalten Sie zusätzlich den [Wissensgraphen](knowledge-graph.md) in der Organisation und die Beziehungsextraktion in der Wissensdatenbank ein. Laden Sie dann die Dateien hoch und warten Sie die Verarbeitung ab.
+
+| Frage im Team | Wie Company Brain hilft | Was Sie prüfen |
+| --- | --- | --- |
+| „Wann endet Z17?“ | **RAG** steht für *Retrieval-Augmented Generation*. Die Suche holt passende Textstellen und gibt sie dem Sprachmodell für die Antwort im [Chat](chat-with-sources.md) mit. | Öffnen Sie Z17 auf Seite 1 und lesen Sie das Feld „Gültig bis“. |
+| „Was liefert Demo Nord?“ | Das **Wiki** erstellt verlinkte Themenseiten. Eine neue Kollegin kann sich über Lieferant und Produkt informieren und zu den Unterlagen wechseln. | Prüfen Sie die Details in den verlinkten Originalen. |
+| „Was brauchen wir noch für diese Pumpe?“ | Der **Graph** kann Demo Nord mit P7 und P7 mit Z17 und Z18 verbinden. So entdecken Sie auch den zweiten Nachweis, wenn Sie bisher nur die Nummer Z17 kannten. | Vergleichen Sie die erkannten Beziehungen mit dem Datenblatt. Eine Verbindung kann fehlen. |
+
+### Die Prüfung für das Team wiederverwendbar machen
+
+Für eine einzelne Frage genügt der Chat. Damit jeder im Team bei der nächsten Pumpe auch fehlende Daten prüft, wählen Sie **Agenten → Agent erstellen**. Nennen Sie den [Agenten](agents.md) „Nachweisprüfer“, verbinden Sie ihn mit „Lieferanten“ und speichern Sie unter **Prompts** diese Anweisung.
+
+> Nutze nur die Wissensdatenbank Lieferanten. Ermittle für das angefragte Produkt alle laut Datenblatt nötigen Nachweise. Prüfe jeden Nachweis zum angegebenen Stichtag. Liste Ablaufdaten der nächsten 30 Tage und fehlende Angaben getrennt auf. Nenne Produkt, Dokumentnummer, Befund, Quelldatei und Seite. Kennzeichne fehlende Dokumente. Erfinde kein Datum.
+
+Wählen Sie **Nachweisprüfer** im Chat und fragen Sie „Prüfe P7 zum 1. April 2027.“ Vergleichen Sie das Ergebnis mit dieser **erwarteten Prüfliste**.
+
+| Nachweis | Beleg | Nächster Schritt |
+| --- | --- | --- |
+| Z17 läuft innerhalb von 30 Tagen ab | Z17.pdf, Seite 1, gültig bis 30. April 2027 | Erneuerung für Mai anfragen |
+| Z18 hat kein Enddatum | Z18.pdf, Seite 1, keine Angabe zur Gültigkeit | Gültigkeit beim Lieferanten klären. Der fehlende Wert belegt keinen Ablauf. |
+
+### Dieselbe Prüfung jeden Montag ausführen
+
+Öffnen Sie **Automatisierungen → Neue Automatisierung**. Tragen Sie als Aufgabe ein „Lasse den Nachweisprüfer jeden Montag um 07:00 Uhr P7 prüfen. Verwende den Tag des Laufs als Stichtag und zeige die offenen Punkte mit Quellen.“ Wählen Sie die Zeitzone des Teams und **Nur lesen**. Testen Sie den Auftrag zuerst mit **Jetzt ausführen** und prüfen Sie das Ergebnis im Verlauf, bevor Sie die [Automatisierung](automations.md) aktivieren.
+
+Der Einkauf kann jetzt jede Woche mit den offenen Punkten beginnen. Bei einem neuen Zertifikat aktualisiert das Team die Wissensdatenbank. Die Prüfregeln bleiben beim Agenten. Wer einen Nachweis anfordert oder die Pumpe freigibt, entscheidet weiterhin das Team.
+
+## Weitere Einführungen
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/de.mp4" %}
 

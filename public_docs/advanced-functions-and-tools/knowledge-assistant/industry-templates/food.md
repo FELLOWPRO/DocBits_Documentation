@@ -2,6 +2,8 @@
 
 Für das Audit liegen zwei Fassungen des Zertifikats IFS-2606-4336 vor. Fragen Sie nach dem Ergebnis und dem Versionsvermerk. In Version 2 stehen 78,6 % statt 97,5 %. Öffnen Sie die Quelle und prüfen Sie, ob diese Fassung die frühere ersetzt.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Welche Fassung zählt beim Audit?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.mp4" %}

@@ -2,6 +2,8 @@
 
 Beim Nachtrag liegen zwei Vertragsfassungen auf dem Tisch. Fragen Sie im Chat nach der Vertragsstrafe je Werktag für BV-2611-1818. Im Original stehen 5,5 ‰, in der Kopie 7,3 ‰. Öffnen Sie beide Stellen und klären Sie vor dem Gespräch, welche Fassung vereinbart wurde.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Was steht im Bauvertrag?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.mp4" %}

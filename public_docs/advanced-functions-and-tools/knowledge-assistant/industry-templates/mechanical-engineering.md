@@ -2,6 +2,8 @@
 
 Die Maschine steht. Die Kopie der Teileliste nennt drei Tage Lieferzeit für ET-2607-2048, das Original nennt 18. Fragen Sie im Chat nach dem Unterschied und öffnen Sie beide Fundstellen. So können Sie die Lieferzeit klären, bevor Sie einen Servicetermin zusagen.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Wann kommt das Ersatzteil?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.mp4" %}

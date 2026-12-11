@@ -2,6 +2,8 @@
 
 Die Spedition fragt, wann der Schaden aufgefallen ist. Suchen Sie im Chat nach Sendung CMR-2602-1062 und öffnen Sie den englischen Frachtbrief. Der Eintrag „pallet tipped“ belegt, dass eine gekippte Palette vermerkt wurde. Wer dafür verantwortlich ist, bleibt zu klären.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Wo steht der Schadenvermerk?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.mp4" %}

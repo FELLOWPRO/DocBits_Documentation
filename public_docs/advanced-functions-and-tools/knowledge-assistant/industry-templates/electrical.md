@@ -2,6 +2,8 @@
 
 Zwei Prüfzeugnisse nennen für Schmelze SZ-2609-7050 unterschiedliche Zugfestigkeiten. Fragen Sie im Chat nach der Schmelznummer und vergleichen Sie die Angaben von 399 und 625 N/mm² in den Originalen. Klären Sie den Unterschied, bevor Sie das Zeugnis weitergeben.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Welches Zeugnis passt?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.mp4" %}

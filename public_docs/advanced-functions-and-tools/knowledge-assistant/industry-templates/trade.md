@@ -2,6 +2,8 @@
 
 Für Artikel AR-2605-3582 nennt das deutsche Datenblatt 123 Stück, das englische 84. Fragen Sie im Chat nach der Verpackungseinheit und öffnen Sie beide Quellen. Mit den zwei Fundstellen können Sie die Packungsgröße vor der Bestellung bestätigen lassen.
 
+[Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
+
 ## Wie viele Stück sind im Karton?
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.mp4" %}

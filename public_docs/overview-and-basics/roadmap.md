@@ -1,7 +1,5 @@
 # Roadmap
 
-**NOVA N2611 availability:** Available in the sandbox since **16 October 2026**. The production release is planned for **4 November 2026**.
-
 _Planning status as of 11 December 2026. Each release lists the planned sandbox date (when customers can test it) and the planned production date. The themes describe what is planned for the release, not what has already shipped; scope and dates can move. Hotfixes between releases are documented in the_ [_Release Notes_](release-notes/)_._
 
 <table data-search="false"><thead><tr><th>Release ID</th><th>Channel</th><th>Sandbox</th><th>Production</th></tr></thead><tbody><tr><td>V2611</td><td>VESTA</td><td>4 November 2026</td><td>18 November 2026</td></tr><tr><td>N2612</td><td>NOVA</td><td>27 November 2026</td><td>2 December 2026</td></tr><tr><td>V2612</td><td>VESTA</td><td>8 December 2026</td><td>16 December 2026</td></tr><tr><td>V2702</td><td>VESTA</td><td>10 February 2027</td><td>17 February 2027</td></tr><tr><td>N2703</td><td>NOVA</td><td>17 February 2027</td><td>3 March 2027</td></tr><tr><td>V2703</td><td>VESTA</td><td>10 March 2027</td><td>17 March 2027</td></tr><tr><td>V2705</td><td>VESTA</td><td>5 May 2027</td><td>12 May 2027</td></tr><tr><td>N2706</td><td>NOVA</td><td>2 June 2027</td><td>16 June 2027</td></tr><tr><td>N2710</td><td>NOVA</td><td>6 October 2027</td><td>20 October 2027</td></tr></tbody></table>

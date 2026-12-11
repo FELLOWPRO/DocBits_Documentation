@@ -4,6 +4,8 @@
 
 Van OCR/IDP naar businesslogica, goedkeuringen en Advanced Workflows.
 
+**[Videotheek · Bekijk alle video’s in de speler](video-library.md)**
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/nl.mp4" %}
 
 *90 seconden · FullHD (1920 × 1080) · Van OCR en IDP naar volledige automatisering*

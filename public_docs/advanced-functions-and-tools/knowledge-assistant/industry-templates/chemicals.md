@@ -8,21 +8,21 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 
-* Sicherheitsdatenblätter und Stoffdaten
-* Chargen und Zertifikate
-* Compliance und Fristen
+* Safety data sheets and substance data (tedesco: Sicherheitsdatenblätter und Stoffdaten)
+* Batches and certificates (tedesco: Chargen und Zertifikate)
+* Compliance and deadlines (tedesco: Compliance und Fristen)
 
-**Assistenti** (ne scegli uno in Chat):
+**Agenti** (ne scegli uno in Chat):
 
-* SDB-Prüfer
-* Rechnungsabgleich Chemie
-* Wochenbericht Fristen und Zertifikate
+* Safety data sheet checker (tedesco: SDB-Prüfer)
+* Invoice reconciliation for chemicals (tedesco: Rechnungsabgleich Chemie)
+* Weekly report of deadlines and certificates (tedesco: Wochenbericht Fristen und Zertifikate)
 
-I nomi e le descrizioni sono forniti con il modello e al momento sono in tedesco. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
+I nomi e le descrizioni sono forniti con il modello. Vengono creati nella lingua della persona che lo attiva; qui il nome tedesco è indicato tra parentesi. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
 
 ## Domande di esempio dal set demo
 

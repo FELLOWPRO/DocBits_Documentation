@@ -1,6 +1,10 @@
-# DocBits Company Brain
+# Company Brain
 
-Company Brain risponde alle domande usando **i tuoi documenti**, direttamente nel client DocBits. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta, nel punto in cui è stata trovata l'informazione. Non devi fidarti alla cieca della risposta: apri la fonte e verificala.
+**Trova la risposta e metti la conoscenza al lavoro.**
+
+Company Brain è la parte di DocBits che lavora con i tuoi documenti: contratti, certificati, rapporti, manuali, verbali e scansioni. Fai domande con frasi normali e ottieni la risposta insieme al passaggio dell'originale. Ogni risposta indica il documento da cui proviene e un clic apre il documento accanto alla risposta. Non devi fidarti alla cieca: apri la fonte e verificala.
+
+Poi la conoscenza si mette al lavoro. Un agente si occupa di una domanda ricorrente, un'automazione la consegna ogni lunedì e il grafo della conoscenza mostra che cosa è collegato tra i documenti.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -14,11 +18,25 @@ _Company Brain: dalla conoscenza condivisa all'automazione con gli agenti · Ita
 
 [Scarica il video Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/it.mp4)
 
+<figure><img src="../../.gitbook/assets/cb-chat-start-it.png" alt="Company Brain con le schede Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space e Settings e una chat vuota con il campo di input"><figcaption><p>Company Brain nel client DocBits: le schede in alto, sotto una chat vuota.</p></figcaption></figure>
+
 <figure><img src="../../.gitbook/assets/ka-source-preview-it.png" alt="Risposta italiana nella chat con la fonte aperta a destra e l'indicazione Trovato sulla pagina 1"><figcaption><p>Una risposta con la sua fonte: il documento si apre accanto alla chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende fittizie, numeri di documento, importi e valori. Servono solo a mostrare come funziona l'assistente. Non sono dati dei clienti né una promessa di risultati con i tuoi documenti.
 {% endhint %}
+
+## I componenti
+
+| Componente | Cos'è | Dove lo trovi |
+| --- | --- | --- |
+| **Base di conoscenza** | Uno scaffale per i tuoi documenti. DocBits li legge, anche scansioni e foto, e li rende consultabili. | Scheda **Knowledge Base**, vedi [Configurare una base di conoscenza](set-up-a-knowledge-base.md) |
+| **Chat** | La conversazione. Fai una domanda, l'agente cerca e mostra la fonte di ogni risposta. | Scheda **Chat**, vedi [Chat con le fonti](chat-with-sources.md) |
+| **Agente** | Uno specialista con istruzioni fisse e basi di conoscenza fisse. Esistono agenti integrati e puoi crearne di tuoi, anche da una sola frase. | Scheda **Agents**, vedi [Agenti](agents.md) |
+| **Automazione** | Un compito che torna da solo, per esempio un rapporto ogni lunedì alle 07:00. | Scheda **Automations**, vedi [Automazioni](automations.md) |
+| **Approvazione** | L'assistente chiede prima di cambiare qualcosa. Scegli tu fin dove può spingersi. | **Settings** → **Assistant**, vedi [Approvazioni e livelli di accesso](approvals.md) |
+| **Grafo della conoscenza** | Una mappa di parti, contratti e date che sono collegati tra i documenti. Facoltativo. | Scheda **Graph** di una base di conoscenza, vedi [Grafo della conoscenza](knowledge-graph.md) |
+| **Modello settoriale** | Tre basi di conoscenza e tre agenti già pronti per il tuo settore. Sono disponibili nove settori. | **Settings** → **Organisation**, vedi [Modelli settoriali](industry-templates/README.md) |
 
 ## Cosa puoi fare
 
@@ -27,14 +45,18 @@ Tutti gli esempi di questa sezione utilizzano **dati demo inventati**: aziende f
 * **Ricevere «non presente nei documenti» invece di un numero inventato.** Se un'informazione non è presente nei documenti caricati, l'assistente lo dichiara. È una risposta utile: il documento manca.
 * **Leggere scansioni e foto di documenti.** I PDF scansionati vengono letti tramite riconoscimento del testo e possono quindi essere consultati e interrogati.
 * **Fare domande nella tua lingua.** Nei nostri test la risposta ha seguito la lingua della domanda (sono stati testati tedesco, inglese e francese), anche quando il documento era scritto in un'altra lingua.
-* **Iniziare con un modello settoriale.** Un amministratore attiva un modello per otto settori e ottiene knowledge base e assistenti già pronti. Vedi [Modelli settoriali](industry-templates/README.md).
+* **Descrivere un agente in una frase.** Company Brain propone le basi di conoscenza e le istruzioni. Vedi [Agenti](agents.md).
+* **Far eseguire una domanda secondo una pianificazione.** Vedi [Automazioni](automations.md).
+* **Iniziare con un modello settoriale.** Un amministratore attiva un modello per uno di nove settori e ottiene basi di conoscenza e agenti già pronti. Vedi [Modelli settoriali](industry-templates/README.md).
 
 ## Come funziona in quattro passaggi
 
-1. **Un amministratore attiva Company Brain** per la tua organizzazione e, se desiderato, un modello settoriale. Vedi [Attività e dove trovarle](tasks-and-where-to-find-them.md#attivare-company-brain-amministratore).
+1. **Un amministratore attiva Company Brain** per la tua organizzazione e, se desiderato, un modello settoriale. Vedi [Amministrazione](administration.md).
 2. **Carichi i documenti** in una knowledge base (PDF, PDF scansionati, Word, Excel, Markdown, testo, foto).
-3. **Fai una domanda nella chat** e scegli un agente. Vedi [Scegliere l'agente giusto](choose-the-right-agent.md).
+3. **Fai una domanda nella chat** e scegli un agente. Vedi [Chat con le fonti](chat-with-sources.md).
 4. **Apri la fonte** sotto la risposta e confermi il valore nel documento.
+
+Quando una domanda vale la pena di essere ripetuta, crea un agente per essa e un'automazione che la esegua secondo una pianificazione.
 
 ## Cosa non è
 
@@ -51,20 +73,30 @@ Leggi [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md) prima di af
 
 | Pagina | A cosa serve |
 | --- | --- |
-| [Attività e dove trovarle](tasks-and-where-to-find-them.md) | Trovare dove fare clic per ogni attività: configurazione, caricamento, domande, verifica delle fonti e gestione delle knowledge base |
+| [Che cos'è la base di conoscenza DocBits?](what-is-the-knowledge-base.md) | Capire la base di conoscenza come scaffale per i tuoi documenti |
+| [Configurare una base di conoscenza](set-up-a-knowledge-base.md) | Scegliere tipo, indicizzazione, descrizione e tipo di documento quando crei una base di conoscenza |
+| [Chat con le fonti](chat-with-sources.md) | Fare una domanda, scegliere un agente, aprire la fonte e leggere che cosa mostra ogni risposta |
+| [Agenti](agents.md) | Scegliere un agente integrato, descrivere un nuovo agente in una frase o far collaborare più agenti su un compito |
+| [Automazioni](automations.md) | Eseguire una domanda secondo una pianificazione e leggere il risultato |
+| [Approvazioni e livelli di accesso](approvals.md) | Decidere fin dove può agire l'assistente e approvare o rifiutare le sue modifiche |
+| [Grafo della conoscenza](knowledge-graph.md) | Attivare la mappa di parti, contratti e date e fare domande tra più documenti |
+| [Modelli settoriali](industry-templates/README.md) | Vedere che cosa offre il modello del tuo settore, con esempi di domande |
+| [Crediti e fatturazione](credits-and-billing.md) | Vedere come l'importazione dei documenti usa i crediti |
+| [Amministrazione](administration.md) | Amministratori: attivare Company Brain, modelli, funzioni e sotto-organizzazioni |
+| [Attività e dove trovarle](tasks-and-where-to-find-them.md) | Trovare dove fare clic per ogni attività |
 | [Scegliere l'agente giusto](choose-the-right-agent.md) | Comprendere gli agenti integrati e scegliere quello adatto alla tua domanda |
 | [Verificare i tipi di connessione](review-connection-types.md) | Approvare, modificare o rifiutare i tipi di connessione che l'assistente propone per il grafo della conoscenza e annullare ogni decisione |
-| [Scegliere da dove proviene una connessione](set-connection-source.md) | Consentire un tipo di connessione o un tipo di elemento solo da determinate fonti, ad esempio ordini solo dalla tabella |
-| [Farsi spiegare in chat le differenze nelle unità di misura](uom-reconcile.md) | Chiedere perché quantità, unità o prezzo di una fattura differiscono da ordine, ricevimento e polizza di carico, e leggere la risposta |
+| [Scegliere da dove proviene una connessione](set-connection-source.md) | Consentire un tipo di connessione o un tipo di elemento solo da determinate fonti |
+| [Farsi spiegare in chat le differenze nelle unità di misura](uom-reconcile.md) | Chiedere perché quantità, unità o prezzo di una fattura differiscono da ordine, ricevimento e polizza di carico |
 | [Farsi spiegare in chat i tempi di elaborazione delle fatture](invoice-processing-times.md) | Chiedere perché una fattura è stata pagata in ritardo e leggere la risposta con i giorni per ogni fase |
 | [Configurare i tempi di elaborazione delle fatture](invoice-processing-times-setup.md) | Amministratori: attivare la funzione per organizzazione e verificarla |
 | [Configurare la riconciliazione delle unità di misura](uom-reconcile-setup.md) | Amministratori: attivare la funzione per organizzazione e verificare dati anagrafici e tolleranze |
+| [Basi di conoscenza: cosa viene letto e come fare domande](knowledge-bases-and-search.md) | Scoprire che cosa DocBits legge da un documento e come chiedere un numero esatto |
 | [Risoluzione dei problemi](troubleshooting.md) | Cercare un sintomo e l'azione che aiuta a risolverlo |
 | [Cosa può e cosa non può fare](what-it-can-and-cannot-do.md) | Comprendere i limiti e ciò che è stato testato |
 | [Modelli, limiti e glossario](models-limits-glossary.md) | Vedere quali tipi di modelli vengono usati, dove si trova il grafo della conoscenza, i suoi limiti e i termini impiegati |
-| [Usare la ricerca web nell'assistente](web-search-use.md) | Utenti: fare domande che richiedono informazioni pubbliche, leggere le fonti e conoscere i limiti |
-| [Attivare e controllare la ricerca web](web-search-admin.md) | Amministratori: attivare la ricerca web opzionale, impostare la conferma e comprendere protezione dei dati e limiti |
-| [Modelli settoriali](industry-templates/README.md) | Vedere cosa offre il modello del tuo settore, con esempi di domande |
+| [Usare la ricerca web nell'assistente](web-search-use.md) | Utenti: fare domande che richiedono informazioni pubbliche e conoscere i limiti |
+| [Attivare e controllare la ricerca web](web-search-admin.md) | Amministratori: attivare la ricerca web opzionale e comprendere protezione dei dati e limiti |
 
 {% hint style="warning" %}
 I documenti demo utilizzati nei nostri test sono brevi e puliti. Solo un progetto pilota con i tuoi documenti può mostrare come funzionerà l'assistente, per esempio con contratti lunghi, scrittura a mano o copie di scarsa qualità.

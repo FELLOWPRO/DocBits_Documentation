@@ -10,8 +10,8 @@ Abbiamo misurato il comportamento qui descritto sulla nostra installazione di te
 
 ## Attivarla
 
-1. Apri **Impostazioni** → **Modulo** → **Integrazione documenti**.
-2. Apri la scheda **Company Brain** e vai su **Functions**.
+1. Apri **Company Brain** → **Settings** e scegli la scheda **Organisation**. Solo gli amministratori vedono questa scheda.
+2. Scorri fino a **Functions**.
 3. Attiva **Invoice processing times**.
 
 L'impostazione vale per l'intera organizzazione. Nell'interfaccia in tedesco l'interruttore si chiama **Rechnungs-Durchlaufzeiten**.

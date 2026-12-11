@@ -21,6 +21,7 @@ La maggior parte dei problemi si risolve con **Rebuild Document** (elaborare di 
 | Sintomo | Causa (in breve) | Azione |
 | --- | --- | --- |
 | La risposta è «non presente nei documenti» anche se conosci il documento | Il documento non è ancora Completed, è stato eliminato, oppure il numero nella tua domanda differisce. L'assistente non confonde numeri simili. | Controlla lo stato, copia il numero esattamente dal documento e fai di nuovo la domanda. |
+| La risposta dice che **non può verificare** un numero o un nome stampato nel documento | Il documento è stato indicizzato in modo incompleto, oppure la domanda ha cercato in tutte le basi di conoscenza invece che in quella che contiene il documento. | Seleziona la base di conoscenza con **@**, poi scegli **Rebuild Document** e fai di nuovo la domanda. Vedi [Basi di conoscenza: cosa viene letto e come fare domande](knowledge-bases-and-search.md). |
 | Una domanda di validità («… è ancora valido?») termina con «To be clarified» o «Not unambiguous» invece di Sì o No | Il documento indica una data di validità scaduta ma riporta esso stesso la nota «valid». La risposta resta quindi prudente. | Aggiungi: **«Rispondi con sì o no e indica la data di validità.»** Con questa formulazione l'assistente ha dato un No chiaro con la data nei casi verificati. |
 | Una risposta non ha un riferimento alla fonte cliccabile | In rari casi isolati il valore era corretto ma il riferimento mancava. | Fai di nuovo la domanda o aggiungi «Indica la fonte.» Controlla sempre il valore nel documento. |
 | Il numero di pagina di un documento lungo è sbagliato di uno | In un test la risposta indicava pagina 8; il passaggio era a pagina 7. | Apri sempre l'anteprima e conferma lì la pagina. |
@@ -32,7 +33,7 @@ La maggior parte dei problemi si risolve con **Rebuild Document** (elaborare di 
 
 | Sintomo | Causa (in breve) | Azione |
 | --- | --- | --- |
-| La scheda **Industry templates** manca nelle Impostazioni | Non sei un amministratore. Solo gli amministratori vedono la scheda. | Chiedi al tuo amministratore di attivare il modello. |
+| La scheda **Organisation** con **Industry templates** manca nelle Impostazioni | Non sei un amministratore. Solo gli amministratori vedono la scheda. | Chiedi al tuo amministratore di attivare il modello. |
 | Il modello è attivo, ma gli assistenti mancano in Chat | Hai effettuato l'accesso a un'altra organizzazione, oppure il modello è stato disattivato con **Switch off**. I modelli valgono per organizzazione; gli assistenti scompaiono quando vengono disattivati, i documenti restano. | Controlla l'organizzazione in alto a destra e verifica che la scheda in **Industry templates** mostri «On». |
 | Caricamento, modifica, eliminazione e download non sono offerti | Il tuo ruolo è Viewer. | Chiedi al tuo amministratore di cambiare il tuo ruolo in Contributor. |
 

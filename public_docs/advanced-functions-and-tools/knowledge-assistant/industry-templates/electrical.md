@@ -8,21 +8,21 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 
-* Produktdokumentation und Konformität
-* Lieferanten und Zeugnisse
-* Service, Ersatzteile und Gewährleistung
+* Product documentation and conformity (tedesco: Produktdokumentation und Konformität)
+* Suppliers and certificates (tedesco: Lieferanten und Zeugnisse)
+* Service, spare parts and warranty (tedesco: Service, Ersatzteile und Gewährleistung)
 
-**Assistenti** (ne scegli uno in Chat):
+**Agenti** (ne scegli uno in Chat):
 
-* Konformitäts-Assistent
-* Rechnungsprüfer Industriegüter
-* Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge
+* Conformity assistant (tedesco: Konformitäts-Assistent)
+* Invoice checker for industrial goods (tedesco: Rechnungsprüfer Industriegüter)
+* Weekly report: expiring certificates, declarations and contracts (tedesco: Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge)
 
-I nomi e le descrizioni sono forniti con il modello e al momento sono in tedesco. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
+I nomi e le descrizioni sono forniti con il modello. Vengono creati nella lingua della persona che lo attiva; qui il nome tedesco è indicato tra parentesi. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
 
 ## Domande di esempio dal set demo
 

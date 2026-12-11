@@ -1,7 +1,5 @@
 # Plan rozwoju DocBits
 
-**Dostępność NOVA N2611:** Wersja jest dostępna w środowisku testowym od **16 października 2026 r.** Wydanie produkcyjne jest planowane na **4 listopada 2026 r.**
-
 _Stan planowania na 11 grudnia 2026. Każde wydanie podaje planowaną datę
 udostępnienia na sandboxie (kiedy klienci mogą je testować) oraz planowaną
 datę produkcyjną. Motywy opisują, co jest planowane na dane wydanie, a nie

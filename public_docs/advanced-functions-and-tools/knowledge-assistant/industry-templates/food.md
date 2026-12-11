@@ -8,21 +8,21 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 
-* Lieferanten und Rückverfolgung
-* Spezifikationen und Kennzeichnung
-* Qualitätssystem und HACCP
+* Suppliers and traceability (tedesco: Lieferanten und Rückverfolgung)
+* Specifications and labelling (tedesco: Spezifikationen und Kennzeichnung)
+* Quality system and HACCP (tedesco: Qualitätssystem und HACCP)
 
-**Assistenti** (ne scegli uno in Chat):
+**Agenti** (ne scegli uno in Chat):
 
-* Rückruf- und Rückverfolgungs-Assistent
-* Spezifikations- und Allergen-Assistent
-* Wöchentliche Zertifikats- und Auditfristen
+* Recall and traceability assistant (tedesco: Rückruf- und Rückverfolgungs-Assistent)
+* Specification and allergen assistant (tedesco: Spezifikations- und Allergen-Assistent)
+* Weekly certificate and audit deadlines (tedesco: Wöchentliche Zertifikats- und Auditfristen)
 
-I nomi e le descrizioni sono forniti con il modello e al momento sono in tedesco. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
+I nomi e le descrizioni sono forniti con il modello. Vengono creati nella lingua della persona che lo attiva; qui il nome tedesco è indicato tra parentesi. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
 
 ## Domande di esempio dal set demo
 

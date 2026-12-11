@@ -12,8 +12,8 @@ Abbiamo misurato il comportamento qui descritto sulla nostra installazione di te
 
 ## Attivare la ricerca web
 
-1. Apri **Impostazioni** → **Modulo** → **Integrazione documenti**.
-2. Apri la scheda **Company Brain** e vai su **Functions**.
+1. Apri **Company Brain** → **Settings** e scegli la scheda **Organisation**. Solo gli amministratori vedono questa scheda.
+2. Scorri fino a **Functions**.
 3. Attiva **Web search**.
 
 L'impostazione vale per l'intera organizzazione. Se la ricerca web è disattivata, l'assistente comunica all'utente che un amministratore può attivarla in **Functions**.

@@ -38,7 +38,7 @@ Gli agenti integrati sono impostati per cercare in tutte le basi di conoscenza c
 
 ## Wiki e grafo della conoscenza: cosa aspettarsi
 
-I due agenti specializzati sono utili solo su basi di conoscenza che hanno il relativo indice. Nei modelli settoriali le basi di conoscenza usano la ricerca documentale standard («RAG Search»); non hanno né un Wiki né un grafo della conoscenza. L'opzione Wiki e l'impostazione del grafo della conoscenza sono disponibili nelle impostazioni della base di conoscenza ed entrambi gli agenti compaiono nell'elenco degli agenti. Abbiamo testato Wiki e grafo della conoscenza solo su una base di conoscenza demo separata, non sui modelli settoriali e non end-to-end.
+I due agenti specializzati sono utili solo su basi di conoscenza che hanno il relativo indice. Otto dei nove modelli settoriali usano la ricerca documentale standard («RAG Search») e non hanno né un Wiki né un grafo della conoscenza. Il modello **Diritto e contratti** costruisce un grafo della conoscenza nella sua base di conoscenza **Contracts and amendments** (vedi [Diritto e contratti](industry-templates/legal-and-contracts.md)). L'opzione Wiki e l'impostazione del grafo della conoscenza sono disponibili nelle impostazioni della base di conoscenza ed entrambi gli agenti compaiono nell'elenco degli agenti. Abbiamo testato Wiki e grafo della conoscenza su basi di conoscenza demo separate, non end-to-end sui modelli settoriali.
 
 ## Cosa non è disponibile
 

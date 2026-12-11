@@ -8,21 +8,21 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 
-* Bauverträge, Nachträge und Abnahmen
-* Baustelle, Sicherheit und Bautagebuch
-* Gebäude- und Energienachweise
+* Construction contracts, change orders and acceptances (tedesco: Bauverträge, Nachträge und Abnahmen)
+* Site, safety and site diary (tedesco: Baustelle, Sicherheit und Bautagebuch)
+* Building and energy certificates (tedesco: Gebäude- und Energienachweise)
 
-**Assistenti** (ne scegli uno in Chat):
+**Agenti** (ne scegli uno in Chat):
 
-* Nachtrags- und Vertragsprüfer
-* Fristenwächter Bau
-* Eingangsrechnungs-Check Bau
+* Change order and contract checker (tedesco: Nachtrags- und Vertragsprüfer)
+* Deadline watch for construction (tedesco: Fristenwächter Bau)
+* Incoming invoice check for construction (tedesco: Eingangsrechnungs-Check Bau)
 
-I nomi e le descrizioni sono forniti con il modello e al momento sono in tedesco. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
+I nomi e le descrizioni sono forniti con il modello. Vengono creati nella lingua della persona che lo attiva; qui il nome tedesco è indicato tra parentesi. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
 
 ## Domande di esempio dal set demo
 

@@ -8,21 +8,21 @@ Gli esempi in questa pagina utilizzano **dati demo inventati**: 30 documenti fit
 
 ## Cosa offre il modello
 
-Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
+Un amministratore attiva il modello per questo settore in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore). La scheda mostra poi «On · 3 agents · 3 knowledge bases».
 
 **Basi di conoscenza** (in cui carichi i tuoi documenti):
 
-* Gelenkte Dokumente (SOP-Bibliothek)
-* Regelwerke und Leitlinien (mit Stand)
-* Lieferanten, Qualitätsvereinbarungen und Zertifikate
+* Controlled documents (SOP library) (tedesco: Gelenkte Dokumente (SOP-Bibliothek))
+* Regulations and guidelines (with status date) (tedesco: Regelwerke und Leitlinien (mit Stand))
+* Suppliers, quality agreements and certificates (tedesco: Lieferanten, Qualitätsvereinbarungen und Zertifikate)
 
-**Assistenti** (ne scegli uno in Chat):
+**Agenti** (ne scegli uno in Chat):
 
-* SOP-Auskunft
-* Regulatorik-Rechercheur
-* Wöchentlicher Zertifikats- und Fristenbericht
+* SOP lookup (tedesco: SOP-Auskunft)
+* Regulatory researcher (tedesco: Regulatorik-Rechercheur)
+* Weekly certificate and deadline report (tedesco: Wöchentlicher Zertifikats- und Fristenbericht)
 
-I nomi e le descrizioni sono forniti con il modello e al momento sono in tedesco. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
+I nomi e le descrizioni sono forniti con il modello. Vengono creati nella lingua della persona che lo attiva; qui il nome tedesco è indicato tra parentesi. Gli stessi nomi compaiono in **Knowledge Base** e nella selezione dell'agente in Chat.
 
 ## Domande di esempio dal set demo
 

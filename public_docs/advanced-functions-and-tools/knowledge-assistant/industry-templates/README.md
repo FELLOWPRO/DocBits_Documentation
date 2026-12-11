@@ -1,12 +1,12 @@
 # Modelli settoriali
 
-Un modello settoriale ti offre un punto di partenza: tre basi di conoscenza e tre assistenti adatti alle attività tipiche del tuo settore. Un amministratore lo attiva con un clic in **Company Brain** → **Impostazioni** → **Industry templates**. Poi carichi i tuoi documenti e inizi a fare domande. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore).
+Un modello settoriale ti offre un punto di partenza: tre basi di conoscenza e tre agenti adatti alle attività tipiche del tuo settore. Un amministratore lo attiva con un clic in **Company Brain** → **Impostazioni** → **Organisation** → **Industry templates**. Poi carichi i tuoi documenti e inizi a fare domande. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#attivare-un-modello-settoriale-amministratore).
 
 {% hint style="info" %}
 Tutti gli esempi nelle pagine dei settori utilizzano **dati demo inventati**: 30 documenti fittizi, brevi e puliti, per ogni settore. Aziende, numeri di documento, importi e valori sono inventati. Ogni pagina indica anche che cosa non abbiamo testato.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/ka-industry-templates-en.png" alt="Scheda Industry templates con otto schede di modelli, tutte attivate, ciascuna con tre agenti e tre basi di conoscenza"><figcaption><p>Gli otto modelli settoriali in Company Brain, Impostazioni.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/cb-templates-it.png" alt="Sezione Industry templates con nove schede di modelli, ciascuna con tre agenti e tre basi di conoscenza"><figcaption><p>I nove modelli settoriali in Company Brain, Impostazioni, Organisation.</p></figcaption></figure>
 
 | Settore | Documenti tipici |
 | --- | --- |
@@ -16,12 +16,13 @@ Tutti gli esempi nelle pagine dei settori utilizzano **dati demo inventati**: 30
 | [Trasporti, dogana e ricambi aeronautici](transport.md) | Lettere di vettura, dichiarazioni doganali, certificati di rilascio |
 | [Ingegneria meccanica e impiantistica](mechanical-engineering.md) | Piani di manutenzione, distinte dei ricambi, accordi con i fornitori |
 | [Prodotti elettrici e industriali](electrical.md) | Certificati di collaudo, condizioni di garanzia, rapporti di assistenza |
+| [Diritto e contratti](legal-and-contracts.md) | Contratti e addendum, disdette, modelli di contratto, linee guida |
 | [Chimica](chemicals.md) | Schede di sicurezza, certificati di lotto, rapporti di ispezione, specifiche |
 | [Scienze della vita](life-sciences.md) | Rapporti di audit, accordi di qualità, estratti di linee guida, documenti dei fornitori |
 
 ## Cosa hanno in comune tutti i modelli
 
-* **Disattivati finché non li attivi.** Solo gli amministratori vedono la scheda **Industry templates**. Disattivando un modello gli assistenti vengono rimossi; le basi di conoscenza e i documenti restano e, riattivandolo, non vengono creati duplicati.
+* **Disattivati finché non li attivi.** Solo gli amministratori vedono la scheda **Organisation** con **Industry templates**. Disattivando un modello gli agenti vengono rimossi; le basi di conoscenza e i documenti restano e, riattivandolo, non vengono creati duplicati.
 * **Risposte con prove.** Ogni risposta indica il proprio documento e l'anteprima mostra il passaggio. Se un'informazione manca, la risposta è «non presente nei documenti».
 * **I tuoi documenti.** I modelli includono basi di conoscenza vuote. Nulla viene riempito al posto tuo.
 * **Panoramica settimanale.** Un assistente per modello può compilare ciò che sta per scadere. È disattivato per impostazione predefinita e consegna il risultato nella cronologia dell'assistente, non via e-mail. Vedi [Attività e dove trovarle](../tasks-and-where-to-find-them.md#panoramica-settimanale-automations).

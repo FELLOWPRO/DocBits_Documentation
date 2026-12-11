@@ -1,8 +1,16 @@
 # Company Brain for Electrical and Industrial Goods
 
-Before a certificate goes to your customer or you commit to a warranty payment, one answer shows which version applies, whether the document has expired and whether two copies contradict each other.
+Two certificates refer to heat SZ-2609-7050. Ask the agent to compare the tensile strength readings and open both sources. The readings are 399 and 625 N/mm². Ask the supplier to reconcile them before sending the certificate to the customer.
 
-<!-- VIDEO: rag/electrical/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## One heat number, two readings
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

@@ -1,6 +1,18 @@
 # Company Brain for Transport, Customs and Aviation Parts
 
-When a damage claim or an inspection comes in, you get the documents for a shipment together quickly, even from a scan, and you see differences between the papers before evidence is lost.
+The carrier asks when someone noticed the damage. Ask for the remark on shipment CMR-2602-1062. Open the consignment note and find “pallet tipped”. The entry documents the damage. Responsibility is still open.
+
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Two words on a consignment note
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
+
+## More examples from the demo documents
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/transport/v2/en.mp4" %}
 

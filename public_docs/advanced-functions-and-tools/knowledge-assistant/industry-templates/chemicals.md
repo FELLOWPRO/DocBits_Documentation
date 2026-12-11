@@ -1,8 +1,16 @@
 # Company Brain for Chemicals
 
-Before anyone acts on an old version, a contradictory certificate or an expired specification, one question shows which value applies and where it is written.
+Before releasing batch CH-2601-6586, compare the water content in both certificates. The original says 0.93% and the copy says 1.36%. Ask for both references in chat so the lab can investigate the discrepancy.
 
-<!-- VIDEO: rag/chemicals/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Same batch, almost 50% more water?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

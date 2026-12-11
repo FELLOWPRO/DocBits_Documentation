@@ -1,8 +1,16 @@
 # Company Brain for Construction, Buildings and Energy
 
-Find the contract value, change order or certificate you need in the valid version, with the exact place in the document. This helps when a change order, a contractual penalty or a retention is disputed.
+A change order is in dispute. Ask which penalty applies per working day under contract BV-2611-1818. Open both sources. The original says 5.5 ‰ and the copy says 7.3 ‰. Take both clauses to the meeting and confirm which version the parties agreed to.
 
-<!-- VIDEO: rag/construction/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Two penalties for the same day?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

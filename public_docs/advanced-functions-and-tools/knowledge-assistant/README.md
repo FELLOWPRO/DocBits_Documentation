@@ -1,10 +1,51 @@
 # Company Brain
 
-**Find the answer, and put knowledge to work.**
+**Will we have both certificates for Pump 7 in May?**
 
-Company Brain is the part of DocBits that works with your own documents: contracts, certificates, reports, manuals, protocols and scans. You ask in plain sentences and get the answer together with the passage in the original. Every answer names the document it comes from, and one click opens that document next to the answer. You do not have to trust the answer. You open the source and check it.
+Purchasing finds a certificate that expires on April 30. Searching only for expiry dates would miss a second requirement. The product sheet also lists a material certificate, and that certificate has no end date. The buyer needs to **request one renewal and clarify one missing date**.
 
-Then the knowledge goes to work. An agent takes over a recurring question, an automation delivers it every Monday, and the knowledge graph shows what belongs together across documents.
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en.html) · [Explore nine industry videos](industry-templates/README.md)
+
+## Try it with three documents
+
+Use **April 1, 2027** as the test date. Download these fictional documents and put all three into the same knowledge base.
+
+* [Product sheet P7](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/P7.pdf) names Demo Nord as the supplier and lists both required certificates.
+* [Inspection certificate Z17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z17.pdf) includes an expiry date.
+* [Material certificate Z18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/certificate-review/v1/en/Z18.pdf) lists the material and gives no expiry date.
+
+### How the knowledge base helps you answer the question
+
+Under **Knowledge Base**, [create a document-based knowledge base](set-up-a-knowledge-base.md) called “Suppliers”. Under **Advanced**, choose **RAG Search** and **Wiki** together while the knowledge base is still empty. For this example, also enable the [knowledge graph](knowledge-graph.md) for your organization and relationship extraction for this knowledge base. Upload the files and wait for processing.
+
+| Team question | How Company Brain helps | What to check |
+| --- | --- | --- |
+| “When does Z17 expire?” | **RAG** means *retrieval-augmented generation*. Search retrieves relevant passages and gives them to the language model to answer your question in [chat](chat-with-sources.md). | Open Z17 on page 1 and read “Valid through”. |
+| “What does Demo Nord supply?” | The **wiki** creates linked topic pages. A new colleague can learn about the supplier and product and follow links to the documents. | Confirm details in the original sources. |
+| “What else do we need for this pump?” | The **graph** can link Demo Nord to P7 and P7 to Z17 and Z18. You can discover the second certificate even if you only knew about Z17. | Compare the connections with the product sheet. The graph may miss a link. |
+
+### Save the check so the whole team can repeat it
+
+Chat handles a single question. To make sure everyone checks for missing dates on the next pump, select **Agents → Create Agent**. Name the [agent](agents.md) “Certificate reviewer”, select the Suppliers knowledge base and save this instruction under **Prompts**.
+
+> Use only the Suppliers knowledge base. Find every certificate the product sheet requires for the requested product. Check each certificate as of the date provided. List expiries in the next 30 days separately from missing dates. Include product, certificate ID, finding, source file and page. Flag missing documents. Never invent a date.
+
+Choose **Certificate reviewer** in chat and ask “Check P7 as of April 1, 2027.” Compare the response with this **expected checklist**.
+
+| Finding | Evidence | Next step |
+| --- | --- | --- |
+| Z17 expires within 30 days | Z17.pdf, page 1, valid through April 30, 2027 | Request a renewal for May |
+| Z18 has no end date | Z18.pdf, page 1, no validity period | Confirm validity with the supplier. A missing date does not establish expiry. |
+
+### Run the same review every Monday
+
+Select **Automations → New automation**. Enter “Every Monday at 7 AM, ask the Certificate reviewer to check P7 as of the run date. Show outstanding issues with sources.” Choose the team's time zone and **Read only**. Use **Run now** to test and review the result in the history before enabling the [schedule](automations.md).
+
+Purchasing can start each week with the outstanding issues. When a new certificate arrives, the team updates the knowledge base. The agent keeps the same review rules. The team decides who contacts the supplier and whether the pump can be approved.
+
+## More introductory videos
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 

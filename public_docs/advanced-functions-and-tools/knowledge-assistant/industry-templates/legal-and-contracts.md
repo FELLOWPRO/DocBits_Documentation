@@ -1,6 +1,16 @@
 # Company Brain for Legal and Contracts
 
-Which contracts does a party have, when do they end, and what does clause 7 say? The answer comes with the place in the contract, and the contract department checks it there.
+Test the deadline agent with the fictional consulting agreement BV-2026-061. The term is open-ended, so the expected answer contains no end date. Check the original clause and any amendments. The film walks through the expected result. A full test of the template is still outstanding.
+
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## When should a deadline stay blank?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: ten fictitious contracts. Company names, contract numbers and dates are made up.

@@ -1,6 +1,6 @@
 # Étape suivante et rejet d'un document
 
-Après la lecture du [rapport de validation](validation-report.md), le rapport vous indique quoi faire. Vous pouvez aussi rejeter le document.
+Le rejet manuel enregistre le motif sans envoyer de courriel. Avant de contacter le fournisseur, vérifiez si la validation automatique a déjà déclenché une notification. [Routage des notifications](../notification-routing.md)
 
 ## Que faire ensuite
 
@@ -10,8 +10,8 @@ L'**Assessment** indique en une phrase si la facture est conforme. Le bloc **Nex
 
 | Résultat | Étape suivante |
 | --- | --- |
-| Au moins une **erreur** | Demandez à l'expéditeur une facture corrigée, ou rejetez le document. Une facture corrigée est un nouveau document. |
-| Uniquement des **avertissements** | Vous pouvez poursuivre avec le document. |
+| Au moins une **erreur** | Après un changement de configuration, relancez le traitement. Si le fournisseur a corrigé la facture, traitez le nouveau fichier comme un document distinct. |
+| Uniquement des **avertissements** | Si le contrôle est incomplet, consultez le code avant de demander une correction. Un avertissement peut signaler l’absence de règles. [Codes du rapport de validation](validation-findings.md) |
 
 Les boutons à la fin du rapport :
 

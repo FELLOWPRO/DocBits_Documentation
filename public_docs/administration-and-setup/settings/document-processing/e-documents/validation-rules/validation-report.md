@@ -6,7 +6,7 @@ Cette page s'adresse aux personnes qui traitent les factures. Les administrateur
 
 ## Quand un document passe en erreur
 
-Si la validation est **on** et **blocking** pour le type de document, une facture avec un résultat bloquant obtient le statut **Error**. Une facture que le validateur lui-même a rejetée porte à la place le statut dédié de validation e-invoice, voir [L'écran d'erreur d'une e-invoice rejetée](validation-error-screen.md). Ouvrez le document depuis le tableau de bord. La vue d'erreur affiche le XML à gauche et le motif à droite.
+Si le traitement continue malgré une erreur dans le rapport, vérifiez l’option **Blocage** du type de document. Quand elle est désactivée, DocBits enregistre l’erreur et poursuit le traitement. Si le contrôle est incomplet, consultez le code avant de demander une correction. Un avertissement peut signaler l’absence de règles. [Codes du rapport de validation](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-fr.png" alt="La vue d'erreur : le XML de la facture et le premier résultat bloquant avec une étape suivante. Facture d'exemple avec des noms fictifs."><figcaption><p>La vue d'erreur : le XML de la facture et le premier résultat bloquant avec une étape suivante. Facture d'exemple avec des noms fictifs.</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ Le tableau **Result per level** indique combien d'erreurs, d'avertissements et d
 | **Other rules** | Des règles supplémentaires, par exemple les règles PEPPOL. |
 | **Value checks of DocBits** | Des contrôles ajoutés par DocBits, par exemple l'IBAN et le numéro de TVA. |
 
-> Pour les factures au profil EN 16931 ou EXTENDED, les règles propres à XRechnung sont affichées comme **avertissements**, et non comme erreurs.
+> Pour les factures au profil EN 16931 ou EXTENDED, les règles propres à XRechnung sont affichées comme **avertissements**, et non comme erreurs. Pour MINIMUM, BASIC WL et BASIC, les anomalies liées aux règles métier EN 16931 apparaissent comme des avertissements. Une erreur de structure XML peut toujours bloquer le traitement.
 
 ## Les résultats
 

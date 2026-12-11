@@ -6,7 +6,11 @@ Lorsqu'une facture électronique entrante échoue à la validation, DocBits peut
 
 Ouvrez-le sous **Paramètres** → **Traitement des documents** → **Documents électroniques** → **Actes** (le titre de la page est **Agents de notification de AI Workforce**). Il ne prend effet que si **Valider les factures électroniques entrantes** et **Notifier le fournisseur en cas de rejet** sont activés dans les [paramètres Documents électroniques](README.md).
 
-Chaque résultat bloquant (gravité erreur ou fatale) déclenche exactement un agent : celui dont le préfixe du code de résultat correspond le plus précisément (le préfixe correspondant le plus long). Par exemple, un résultat avec le code `BR-DE-15` est traité par la route **Règles commerciales allemandes** (préfixe `BR-DE-`). Un résultat qui ne correspond à aucune route va à l'agent de notification au fournisseur par défaut ; les organisations qui ne configurent rien conservent donc l'e-mail standard au fournisseur.
+DocBits retient le préfixe le plus long. Ainsi, `BR-DE-15` prime sur `BR-DE-`. Sans correspondance, l’agent par défaut prend le relais. Trois erreurs d’IBAN confiées au même agent donnent lieu à une seule tâche par validation. Une erreur de TVA confiée à un autre agent crée une tâche distincte.
+
+Le rejet active le blocage. Si vous poursuivez, le rapport conserve les erreurs. La journalisation seule les transforme en avertissements sauf si le contrôle a dû s’arrêter. Elle ne bloque aucune facture et n’avertit pas le fournisseur.
+
+Le rejet manuel enregistre le motif sans envoyer de courriel. Avant de contacter le fournisseur, vérifiez si la validation automatique a déjà déclenché une notification. [Étape suivante et rejet d'un document](validation-rules/validation-next-step-and-reject.md)
 
 ## Voies de notification
 
@@ -14,10 +18,10 @@ Choisissez qui gère chaque type de problème de facture. Tout ce qui n'est pas 
 
 | Route | Préfixe de code | Résultats couverts |
 | ----- | --------------- | ------------------ |
-| **Règles commerciales colombiennes** | `BR-CO-` | Résultats de règles métier avec le préfixe `BR-CO-`. |
+| **Règles métier EN 16931** | `BR-CO-` | Identification du vendeur ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **Règles commerciales allemandes** | `BR-DE-` | Résultats des règles métier allemandes de XRechnung. |
 | **IBAN / chèques de compte bancaire** | `VAL-IBAN-` | Résultats sur les données de paiement (somme de contrôle IBAN, longueur, pays). |
-| **Contrôles du numéro de TVA** | `VAL-VAT-` | Résultats sur le format du numéro de TVA. |
+| **TVA** | `VAL-VAT-` | Inclut aussi les restrictions sur les catégories de TVA. |
 | **Tout le reste** | `*` | Le recours par défaut pour tout ce qui n'est pas associé ci-dessus. |
 
 Pour chaque route, choisissez l'agent responsable dans le menu déroulant.

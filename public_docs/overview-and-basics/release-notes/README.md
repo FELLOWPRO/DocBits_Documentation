@@ -13,6 +13,7 @@ Wählen Sie einen Release-Kanal, um zu sehen, welche Änderungen für Ihr Team r
 | Release-Kanal | Versionshinweise | Schwerpunkt |
 | --- | --- | --- |
 | **NOVA November-Release N2611** | [Neuigkeiten für Kunden](nova-minor-release-4-november-2026.md) · **4. November 2026 (geplant)** | Alle ehemaligen VESTA-Beta-Funktionen sowie neue Funktionen und Erweiterungen im Vergleich zu VESTA R1.0.15. |
+| **NOVA: Vertretung im Genehmigungsworkflow (geplant)** | [Neuigkeiten](nova-approval-delegation-release-note.md) · **Datum wird noch bestätigt** | Vertretung für Genehmigungen, mit Teamleitungs-Ansicht und Prüfprotokoll. |
 | **VESTA November-Release V2611 (geplant)** | [18. November 2026 — V2611](vesta-hotfix-18-november-2026.md) | Führt alle ehemaligen VESTA-Beta-Funktionen in den regulären VESTA-Funktionsumfang ein. |
 | **VESTA — Hotfix-Release** | [14. Oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Verbesserungen und Korrekturen für die aktuelle VESTA-Produktionsversion. |
 

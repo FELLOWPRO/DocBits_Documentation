@@ -14,24 +14,35 @@ Les administrateurs peuvent activer Company Brain sous **Paramètres → Modules
 
 Si le graphe de connaissances est activé, il relie par exemple un fournisseur, un article et ses certificats. L’équipe peut regrouper ces pièces dans une base de connaissances et les confier à un agent pour des contrôles récurrents. L’administrateur choisit les modèles et les fonctions disponibles. L’application Web 11.55.6 intègre l’interface Company Brain 0.10.23. La liste des services ne précise pas la version du serveur Company Brain.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Configurer une base de connaissances](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chat avec sources](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Prise de commandes
+
+La prise de commandes (Order Intake) prépare une commande client à partir d’un courriel ou de texte collé. DocBits rapproche chaque ligne du référentiel articles. Si le client demande « deux filtres » sans référence, vous pouvez comparer les suggestions et choisir le bon filtre avant validation. Pour les commandes reçues par courriel, vous pouvez aussi demander des précisions au client.
+
+L’organisation doit disposer de l’abonnement **AI Workforce**. L’administrateur accorde les droits et configure un export actif pour **Sales Order (Order Intake)**. Les commandes PDF ne sont pas encore prises en charge.
+
+Un export vers **Infor M3** a abouti en sandbox. Le traitement du texte collé peut encore se bloquer. La correction reste à vérifier en sandbox et les autres destinations ERP restent à confirmer.
+
+[Prise de commandes](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activation](../../end-user-and-partner-section/end-user-section/order-intake.md#activation) · [Vérifier une nouvelle commande](../../end-user-and-partner-section/end-user-section/order-intake.md#verifier-une-nouvelle-commande) · [Configurer l'export ERP (administrateurs)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurer-lexport-erp-administrateurs)
 
 ### Retrouver les pièces dans Touchless Intelligence
 
 Sélectionnez un motif d’intervention manuelle, une période et un type de document, puis ouvrez **Documents**. Le volet latéral conserve le motif, la zone concernée, le nombre de pièces et les filtres. Recherchez un fournisseur pour vérifier si plusieurs pièces présentent le même problème. Lorsqu’une modification est proposée, la vue détaillée permet de la prévisualiser. L’application d’une sélection modifiée reste à vérifier.
 
+[Utiliser le tableau de bord](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Touchless Intelligence : Propositions de modification et rapports](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Workflows, demandes de renseignements et exports
 
-* **Retrouver un workflow.** Recherchez son journal par identifiant de document et ouvrez-le dans une autre fenêtre pour garder le tableau de bord visible. Une note sur une carte donne des précisions sur l’étape concernée. La persistance de la note après réouverture reste à vérifier.
+* **Retrouver un workflow.** Recherchez son journal par identifiant de document et ouvrez-le dans une autre fenêtre pour garder le tableau de bord visible. Une note sur une carte donne des précisions sur l’étape concernée. La persistance de la note après réouverture reste à vérifier. [Journaux de workflow](../../administration-and-setup/workflow/workflow-logs.md)
 * **Relancer des workflows.** Sélectionnez un ou plusieurs documents, puis les workflows en cours à relancer. La fenêtre de sélection a été testée. L’exécution, les droits et la journalisation restent à vérifier.
-* **Demander une information.** Avec *Pending Input*, le destinataire répond à une question sur un document en lecture seule. La pièce revient ensuite à l’équipe. Ce parcours a été testé en sandbox. Les courriels, les rappels et l’expiration restent à vérifier.
+* **Demander une information.** Avec *Pending Input*, le destinataire répond à une question sur un document en lecture seule. La pièce revient ensuite à l’équipe. Ce parcours a été testé en sandbox. Les courriels, les rappels et l’expiration restent à vérifier. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Relancer une destination d’export.** Si l’archive accepte une pièce mais que l’ERP la refuse, la relance doit cibler uniquement l’ERP. Le code est présent dans les versions candidates. Le test de bout en bout avec échec partiel reste à effectuer.
 
-### Commandes et factures électroniques
+### Commandes d’achat et factures électroniques
 
-* **Lignes de commande.** Le PDF et les données de commande défilent indépendamment. Sur un écran étroit, le PDF apparaît au-dessus des données. Un réglage par type de document limite la liste aux lignes rapprochables, avec une option pour tout afficher. Le parcours par défaut est testé. Le test complet avec filtrage activé reste ouvert.
+* **Lignes de commande.** Le PDF et les données de commande défilent indépendamment. Sur un écran étroit, le PDF apparaît au-dessus des données. Un réglage par type de document limite la liste aux lignes rapprochables, avec une option pour tout afficher. Le parcours par défaut est testé. Le test complet avec filtrage activé reste ouvert. [Tableau de bord des bons de commande](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Origine des valeurs.** L’historique d’un champ d’en-tête peut indiquer si une valeur vient de l’extraction, d’une règle, d’un script ou du référentiel. Certaines séquences restent à vérifier. Les scripts peuvent lire le contenu électronique d’origine, y compris les données absentes du rendu de la facture. La sélection du champ dans les éditeurs de règles reste à vérifier.
-* **Saisie de commande.** DocNet utilise le texte d’une commande pour créer une commande client. Un export vers Infor M3 a abouti en sandbox. Les autres contrôles de recette et destinations ERP restent ouverts.
 
 ## Améliorations
 
@@ -39,7 +50,7 @@ L’éditeur de mise en page permet d’annuler, de rétablir et de prévisualis
 
 * **Modèles et paramètres.** La liste des mises en page ouvre un modèle existant sans en créer un nouveau. L’assistant de configuration indique qui a désactivé un paramètre et à quelle date si l’historique le permet.
 * **eDocs et messagerie.** Les formats électroniques sont regroupés par pays, avec aperçu XML, JSON et PDF. L’écran de modification d’un compte OAuth permet de remplacer le secret client. L’écran a été testé. Un import après rotation du secret reste à vérifier.
-* **Live Testing.** Importez un modèle de test JSON dans le navigateur connecté ou lancez un test via MCP. Après suppression, annulation ou réorganisation d’étapes, leur numérotation correspond au journal d’exécution.
+* **Live Testing.** Importez un modèle de test JSON dans le navigateur connecté ou lancez un test via MCP. Après suppression, annulation ou réorganisation d’étapes, leur numérotation correspond au journal d’exécution. [Modèles](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Performances
 

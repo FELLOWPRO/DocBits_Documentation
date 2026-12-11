@@ -14,24 +14,35 @@ Beheerders kunnen Company Brain inschakelen onder **Instellingen → Modules →
 
 Als de kennisgraaf is ingeschakeld, laat die bijvoorbeeld zien welke leverancier, welk artikel en welke certificaten bij elkaar horen. Een team kan deze documenten in een kennisbank verzamelen en ze door een agent laten gebruiken voor terugkerende controles. De beheerder kiest de beschikbare modellen en functies. Web App 11.55.6 bevat Company Brain-interface 0.10.23. De servicelijst vermeldt geen aparte serverversie voor Company Brain.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Een kennisbank inrichten](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chatten met bronnen](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Orderverwerking
+
+Orderverwerking (Order Intake) maakt van een e-mail van de klant of geplakte tekst een verkooporder ter controle. DocBits vergelijkt elke regel met de artikelstamgegevens. Bestelt een klant ‘twee filters’ zonder artikelnummer, dan kunt u de suggesties vergelijken en vóór goedkeuring het juiste filter kiezen. Bij bestellingen per e-mail kunt u de klant ook om uitleg vragen.
+
+De organisatie heeft **AI Workforce** nodig. De beheerder kent toegangsrechten toe en stelt een actieve export voor **Sales Order (Order Intake)** in. Bestellingen in PDF worden nog niet ondersteund.
+
+In de sandbox is één export naar **Infor M3** geslaagd. De verwerking van geplakte tekst kan nog vastlopen. De correctie moet nog in de sandbox worden getest. Andere ERP-bestemmingen zijn nog niet bevestigd.
+
+[Orderverwerking](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activeren](../../end-user-and-partner-section/end-user-section/order-intake.md#activeren) · [Een nieuwe bestelling controleren](../../end-user-and-partner-section/end-user-section/order-intake.md#een-nieuwe-bestelling-controleren) · [ERP-export instellen (beheerders)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-instellen-beheerders)
 
 ### Van Touchless Intelligence naar de betrokken documenten
 
 Selecteer een reden voor handmatige verwerking, een periode en een documenttype. Open vervolgens **Documenten**. In het zijpaneel blijven de reden, het betrokken onderdeel, het aantal documenten en de filters zichtbaar. Zoek op leverancier om te zien of het probleem bij meerdere documenten speelt. Bij een voorgestelde wijziging toont de detailweergave het probleem en een voorbeeld. Het toepassen van een bewerkte selectie wordt nog getest.
 
+[Het dashboard gebruiken](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Touchless Intelligence: Wijzigingsvoorstellen en rapporten](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Workflows, informatieverzoeken en exports
 
-* **Een workflow terugvinden.** Zoek in het logboek op document-ID en open het in een apart venster om het dashboard in beeld te houden. Een notitie op een workflowkaart geeft collega’s uitleg bij de stap. Of de notitie na opslaan en heropenen behouden blijft, moet nog worden gecontroleerd.
+* **Een workflow terugvinden.** Zoek in het logboek op document-ID en open het in een apart venster om het dashboard in beeld te houden. Een notitie op een workflowkaart geeft collega’s uitleg bij de stap. Of de notitie na opslaan en heropenen behouden blijft, moet nog worden gecontroleerd. [Workflowlogboeken](../../administration-and-setup/workflow/workflow-logs.md)
 * **Lopende workflows herstarten.** Selecteer één of meer documenten en kies welke workflows opnieuw moeten starten. Het selectievenster is getest. Uitvoering, rechten en registratie moeten nog worden gecontroleerd.
-* **Ontbrekende gegevens opvragen.** Met *Pending Input* kan de ontvanger antwoorden terwijl het document alleen-lezen blijft. Daarna gaat het document terug naar het team. Dit traject is getest in de sandbox. E-mail, herinneringen en het verstrijken van de termijn staan nog open.
+* **Ontbrekende gegevens opvragen.** Met *Pending Input* kan de ontvanger antwoorden terwijl het document alleen-lezen blijft. Daarna gaat het document terug naar het team. Dit traject is getest in de sandbox. E-mail, herinneringen en het verstrijken van de termijn staan nog open. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Een exportbestemming opnieuw proberen.** Accepteert het archief het document maar weigert het ERP het, dan hoort de herhaling alleen naar het ERP te gaan. De wijziging zit in de kandidaatversies. Een integrale test met een gedeeltelijke fout staat nog open.
 
-### Inkooporders, e-facturen en verkooporders
+### Inkooporders en e-facturen
 
-* **Orderregels controleren.** De PDF en de ordergegevens kunnen onafhankelijk scrollen. Op smalle schermen staat de PDF boven de gegevens. Per documenttype kan de lijst tot afstembare regels worden beperkt, met de optie om alles te tonen. De standaardselectie is getest. De volledige test met het filter aan staat nog open.
+* **Orderregels controleren.** De PDF en de ordergegevens kunnen onafhankelijk scrollen. Op smalle schermen staat de PDF boven de gegevens. Per documenttype kan de lijst tot afstembare regels worden beperkt, met de optie om alles te tonen. De standaardselectie is getest. De volledige test met het filter aan staat nog open. [Dashboard voor inkooporders](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **De herkomst van een waarde nagaan.** De historie van een kopveld kan laten zien wanneer extractie, een regel, een script of stamgegevens een waarde hebben geleverd. Sommige combinaties worden nog onderzocht. Scripts kunnen de oorspronkelijke elektronische factuurinhoud lezen, ook gegevens die in de weergave ontbreken. De selectie van dit veld in de regeleditors wordt nog gecontroleerd.
-* **Een verkooporder uit tekst maken.** DocNet accepteert de ordertekst als invoer. In de sandbox is één export naar Infor M3 geslaagd. Verdere acceptatietests en andere ERP-bestemmingen staan nog open.
 
 ## Verbeteringen
 
@@ -39,7 +50,7 @@ Met de lay-outeditor kunt u wijzigingen ongedaan maken, opnieuw uitvoeren en voo
 
 * **Lay-outs en instellingen.** Open in het overzicht een bestaande lay-out zonder een nieuwe aan te maken. De instellingenassistent toont wie een instelling heeft uitgezet en wanneer, als dit in de historie staat.
 * **eDocs en e-mailaccounts.** De elektronische formaten zijn per land gegroepeerd, met een voorbeeld voor XML, JSON en PDF. In het bewerkscherm van een OAuth-account kan het clientgeheim worden vervangen. Het scherm is gecontroleerd. Een import na rotatie moet nog worden getest.
-* **Live Testing.** Importeer een JSON-testsjabloon in de aangemelde browser of start een test via MCP. Na verwijderen, ongedaan maken of verplaatsen van opgenomen stappen komen de stapnummers overeen met het logboek.
+* **Live Testing.** Importeer een JSON-testsjabloon in de aangemelde browser of start een test via MCP. Na verwijderen, ongedaan maken of verplaatsen van opgenomen stappen komen de stapnummers overeen met het logboek. [Sjablonen](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Prestaties
 

@@ -2,9 +2,9 @@
 
 ## 18. November 2026
 
-> **Release-ID:** V2611 · **Release-Kanal:** VESTA · **Status:** Geplant · **Sandbox:** 4. November 2026 · **Produktion:** 18. November 2026.
+> **Release-ID:** V2611 · **Release-Kanal:** VESTA · **Status:** Veröffentlicht · **Sandbox:** 4. November 2026 · **Produktion:** 18. November 2026.
 
-Der nächste VESTA-Hotfix bringt **alle Funktionen, die zuvor als Beta in VESTA verfügbar waren, in den regulären VESTA-Funktionsumfang**. Diese Funktionen sind bereits in der [NOVA-Sandbox](nova-minor-release-4-november-2026.md#former-vesta-beta-features-included-in-nova) verfügbar; der NOVA-Produktionsrelease ist für den **4. November 2026** geplant.
+Seit V2611 gehören alle bisherigen VESTA-Betafunktionen zum regulären Funktionsumfang. Administratoren können sie in den Einstellungen des jeweiligen Dokumenttyps aktivieren.
 
 ## Was sich für Ihr Team ändert
 
@@ -14,8 +14,8 @@ Der nächste VESTA-Hotfix bringt **alle Funktionen, die zuvor als Beta in VESTA 
 
 | Release | Verfügbarkeit der früheren VESTA-Beta-Funktionen |
 | --- | --- |
-| **NOVA N2611** | Seit dem 16. Oktober 2026 in der Sandbox verfügbar; Produktionsrelease für den 4. November 2026 geplant. |
-| **VESTA V2611 — Hotfix vom 18. November 2026** | Ab dem 4. November 2026 in der Sandbox verfügbar; Einführung in den regulären VESTA-Funktionsumfang für den 18. November 2026 geplant. |
+| **[NOVA N2611](nova-minor-release-4-november-2026.md)** | Auch NOVA enthält diese Funktionen. In der NOVA-Sandbox stehen sie seit dem 16. Oktober 2026 zur Verfügung. |
+| **VESTA V2611** | 18. November 2026 · Veröffentlicht |
 
 ## Anleitungen zur Einrichtung von Regeln
 
@@ -25,6 +25,4 @@ Der nächste VESTA-Hotfix bringt **alle Funktionen, die zuvor als Beta in VESTA 
 
 [Alle Funktionsvideos durchsuchen](nova-minor-release-4-november-2026.md#watch-the-feature-videos), einschließlich Layouts, Touchless Intelligence, E-Rechnungs-Validierung und der sechsteiligen AI-Table-Serie.
 
-Diese Vorschau kündigt die Bereitstellung der ehemaligen VESTA-Beta-Funktionen an. Die [NOVA-Versionshinweise](nova-minor-release-4-november-2026.md) beschreiben darüber hinaus weitere NOVA-Ergänzungen und Verbesserungen. Die Serviceversionen und etwaige zusätzliche Korrekturen für den VESTA-Hotfix werden aufgeführt, sobald die Release-Details finalisiert sind.
-
-Siehe den [zuletzt veröffentlichten VESTA-Hotfix — 14. Oktober 2026](incremental-updates-14-october-2026.md) und die [Release-Übersicht](README.md).
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · [Versionshinweise](README.md)

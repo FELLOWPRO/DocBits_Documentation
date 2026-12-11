@@ -1,8 +1,16 @@
 # Company Brain for Trade and Wholesale
 
-Before you approve an invoice, file a complaint about a delivery or renew a contract, the agreed term is in front of you together with the place in the document.
+An order is due today. Ask for the pack size of item AR-2605-3582. The original product sheet lists 123 units and the copy lists 84. Open both passages so the supplier can confirm the number of units per carton before you order.
 
-<!-- VIDEO: rag/trade/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## How can ten cartons leave you 390 units short?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

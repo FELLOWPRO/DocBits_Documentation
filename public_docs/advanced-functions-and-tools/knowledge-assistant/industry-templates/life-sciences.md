@@ -1,8 +1,16 @@
 # Company Brain for Life Sciences
 
-Find expired supplier documents, superseded versions and contradictory figures yourself, before an auditor does. Every answer shows the document, its version and status, and the passage.
+Audit report AB-2606-5182 still says “valid”. Ask for the expiry date and check the original. It expired on July 3, 2025. Request a current report and ask the quality team to review the discrepancy.
 
-<!-- VIDEO: rag/life-sciences/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Marked valid but already expired?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

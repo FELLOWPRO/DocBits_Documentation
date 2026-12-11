@@ -1,6 +1,18 @@
 # Company Brain for Food and Beverage
 
-Before an audit you check figures and document versions in a targeted way, with the original documents right next to them: for example a supplier certificate, a specification or a CCP record, once these documents are in your knowledge base.
+The auditor asks why the score changed. Ask for the revision history of certificate IFS-2606-4336. Version 2 gives a score of 78.6% and explicitly replaces the earlier 97.5% result. Show the auditor the revision note.
+
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Which audit score counts, 97.5% or 78.6%?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
+
+## More examples from the demo documents
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/food/v3/en.mp4" %}
 

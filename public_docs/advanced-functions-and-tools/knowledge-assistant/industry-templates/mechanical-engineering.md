@@ -1,8 +1,16 @@
 # Company Brain for Mechanical and Plant Engineering
 
-Your service team gives every answer on maintenance, spare parts and suppliers from the valid document, with the source in view, so no technician sets off with the wrong part or an outdated plan.
+A machine has stopped. Can you promise a service visit on Friday? Ask for the lead time of part ET-2607-2048. The copy of the parts list says three days, while the original says eighteen. Ask the supplier to confirm the lead time before booking a technician.
 
-<!-- VIDEO: rag/mechanical-engineering/v1/en.mp4 noch nicht veröffentlicht -->
+[From chat to a weekly checklist with RAG, wiki, graph and a custom agent – video and three practice files](../README.md)
+
+## Three days or eighteen?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v2/en.mp4" %}
+
+[Watch with English captions](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v2/en.html) · [Download the video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v2/en.mp4)
+
+[Create a knowledge base](../set-up-a-knowledge-base.md) · [Set up an agent](../agents.md) · [All nine industry videos](README.md)
 
 {% hint style="info" %}
 The examples on this page use **invented demo data**: 30 fictitious documents for this industry. Company names, document numbers and values are made up.

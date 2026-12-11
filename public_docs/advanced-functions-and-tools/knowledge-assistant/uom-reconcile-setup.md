@@ -10,8 +10,8 @@
 
 ## 启用
 
-1. 打开 **Settings** → **Module** → **Document Integration**。
-2. 打开卡片 **Company Brain** 并进入 **Functions**。
+1. 打开 **Company Brain** → **设置**，选择 **Organisation** 选项卡。只有管理员能看到该选项卡。
+2. 滚动到 **Functions**。
 3. 启用 **Unit of measure reconcile**。
 
 该设置适用于整个组织。在德文界面中，该开关名为 **Mengeneinheiten-Abgleich**。

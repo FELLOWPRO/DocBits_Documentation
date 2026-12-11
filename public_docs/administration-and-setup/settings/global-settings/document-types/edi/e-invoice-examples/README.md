@@ -1,5 +1,7 @@
 # Exemplos de fatura eletrônica
 
+[Validar faturas eletrónicas com as regras da KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 Esta página mostra o aspecto de uma fatura eletrônica depois de o DocBits processá-la e exportá-la para os sistemas de destino: o sistema de gerenciamento de documentos (IDM), o Infor ERP / SAP e o Infor M3. Cada formato abaixo tem um arquivo de exemplo de entrada que você pode baixar e capturas de tela do resultado. As capturas de tela são exemplos históricos dos sistemas externos; o idioma e o layout da interface deles podem diferir da sua instalação, e os seus próprios campos dependem da sua configuração de exportação. Para o mapeamento de campos dos formatos XRechnung CII, consulte a [visão geral do XRechnung](../xrechnung/README.md).
 
 {% embed url="https://youtu.be/li8KjWO18eU" %}

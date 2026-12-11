@@ -15,11 +15,19 @@ A tabela tem quatro colunas: **Tipo De Documento**, **Habilitado**, **Bloqueio**
 | Interruptor | O que faz |
 | --- | --- |
 | **Habilitado** | O DocBits valida cada fatura eletrónica recebida deste tipo de documento e guarda um [relatório de validação](validation-report.md). |
-| **Bloqueio** | Um resultado que é um erro para o documento. Fica com o estado **Erro**. Com o bloqueio desativado, o DocBits guarda o relatório e o documento continua. Só pode ativar **Bloqueio** quando **Habilitado** está ativo. |
+| **Bloqueio** | Um erro de negócio interrompe o processamento. Os avisos por si só não o bloqueiam. |
 
 Ambos os interruptores mostram **Ativado** ou **Desligado**. A coluna **Versões E Perfis Aceitos** mostra as versões XRechnung e os perfis ZUGFeRD / Factur-X aceites que se aplicam ao tipo de documento, conforme definido em [Configuração da validação e versões aceites](validation-setup.md). Se um tipo de documento tiver definições de subtipo, a tabela mostra ao lado a nota "Subtype settings override this policy.".
 
-Quando alterar: ative **Habilitado** para os tipos de documento que chegam regularmente como faturas eletrónicas. Ative **Bloqueio** quando confiar nas regras e quiser parar as faturas inválidas antes de chegarem ao seu processo. Risco de **Bloqueio**: as faturas com erro não são processadas até serem corrigidas ou rejeitadas; por isso, se tiver dúvidas, comece com **Bloqueio** desativado (ver **Migração / Testes** no assistente de configuração).
+Considere uma XRechnung em que falta apenas a referência do comprador (`BR-DE-15`). Se o resultado variar consoante o subtipo, verifique primeiro as definições desse subtipo.
+
+| **Habilitado** | **Bloqueio** | Resultado |
+| --- | --- | --- |
+| Não | Não | O DocBits ignora a validação eletrónica. |
+| Sim | Não | O relatório mostra o erro e o processamento continua. |
+| Sim | Sim | Um erro de negócio interrompe o processamento. Os avisos por si só não o bloqueiam. |
+
+[As doze perguntas do assistente de validação](validation-questions.md)
 
 ## Alterar uma definição
 

@@ -38,4 +38,4 @@ Baixe a gravidade de uma regra apenas se tiver a certeza de que o resultado é i
 
 O significado de **Erro fatal**, **Erro**, **Aviso** e **Informações** está explicado em [Configuração da validação e versões aceites](validation-setup.md#gravidades) e no cartão **O que significam esses níveis de gravidade?** da página. Uma gravidade alterada também aparece no [relatório de validação](validation-report.md), na coluna **Your organisation**.
 
-Nota: voltar a executar o assistente de configuração [substitui todas as alterações manuais de gravidade](validation-setup.md#configuracao-da-validacao).
+O assistente mantém os níveis de gravidade ajustados manualmente. Antes de guardar, confirme as versões, os perfis, o bloqueio e as notificações. Os relatórios anteriores permanecem inalterados. [Configuração da validação e versões aceites](validation-setup.md)

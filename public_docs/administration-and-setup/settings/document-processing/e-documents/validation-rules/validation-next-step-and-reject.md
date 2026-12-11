@@ -1,6 +1,6 @@
 # Próximo passo e rejeitar um documento
 
-Depois de ler o [relatório de validação](validation-report.md), o relatório diz-lhe o que fazer. Também pode rejeitar o documento.
+A rejeição manual guarda o motivo sem enviar uma mensagem. Antes de contactar o fornecedor, verifique se a validação automática já gerou uma notificação. [Encaminhamento de notificações](../notification-routing.md)
 
 ## O que fazer a seguir
 
@@ -10,8 +10,8 @@ A **Assessment** diz numa frase se a fatura está em conformidade. O bloco **Nex
 
 | Resultado | Próximo passo |
 | --- | --- |
-| Pelo menos um **erro** | Peça ao remetente uma fatura corrigida, ou rejeite o documento. Uma fatura corrigida é um novo documento. |
-| Apenas **avisos** | Pode continuar com o documento. |
+| Pelo menos um **erro** | Se alterou uma definição, reinicie o processamento. Se o fornecedor corrigiu a fatura, processe o novo ficheiro como um documento separado. |
+| Apenas **avisos** | Se a verificação ficou incompleta, consulte o código antes de pedir uma correção. Um aviso pode indicar que faltam regras. [Códigos do relatório de validação](validation-findings.md) |
 
 Os botões no fim do relatório:
 

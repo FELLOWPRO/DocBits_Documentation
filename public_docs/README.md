@@ -4,6 +4,8 @@
 
 从 OCR/IDP 走到业务逻辑、审批与 Advanced Workflows 的演进之旅。
 
+**[视频库 · 在播放器中浏览全部视频](video-library.md)**
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/zh.mp4" %}
 
 *90秒 · FullHD（1920 × 1080）· 从OCR和IDP发展到全面自动化*

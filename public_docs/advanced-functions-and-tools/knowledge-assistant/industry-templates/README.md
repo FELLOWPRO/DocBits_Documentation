@@ -4,7 +4,7 @@
 
 [Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
 
-[Einstieg und neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v2/de.html)
+[Einstieg und neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v3/de.html)
 
 ## Vom Einzelfall zur regelmäßigen Prüfung
 

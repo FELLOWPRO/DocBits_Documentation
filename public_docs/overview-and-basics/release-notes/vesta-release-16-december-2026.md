@@ -14,24 +14,35 @@ Los administradores pueden activar Company Brain en **Configuración → Módulo
 
 Si está habilitado, el grafo de conocimiento relaciona al proveedor con el artículo y sus certificados. El equipo puede reunir estos documentos en una base de conocimiento y asignarlos a un agente para revisiones periódicas. El administrador elige los modelos y las funciones disponibles. La aplicación web 11.55.6 incluye la interfaz de Company Brain 0.10.23. La lista de servicios no indica la versión de su servidor.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Configurar una base de conocimiento](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chat con fuentes](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Recepción de pedidos
+
+La recepción de pedidos (Order Intake) prepara un pedido de venta a partir de un correo del cliente o de texto pegado. DocBits compara cada línea con el maestro de artículos. Si el cliente pide «dos filtros» sin indicar el código, puede comparar las sugerencias y elegir el filtro correcto antes de aprobar el pedido. En pedidos recibidos por correo también puede pedir aclaraciones al cliente.
+
+La organización necesita **AI Workforce**. El administrador concede los permisos y configura una exportación activa para **Sales Order (Order Intake)**. Por ahora no se admiten pedidos en PDF.
+
+Se confirmó una exportación a **Infor M3** en sandbox. El procesamiento de texto pegado puede quedarse bloqueado. Falta verificar la corrección en sandbox y confirmar otros destinos ERP.
+
+[Recepción de pedidos](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Cómo activarla](../../end-user-and-partner-section/end-user-section/order-intake.md#como-activarla) · [Comprobar un pedido nuevo](../../end-user-and-partner-section/end-user-section/order-intake.md#comprobar-un-pedido-nuevo) · [Configurar la exportación al ERP (administradores)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurar-la-exportacion-al-erp-administradores)
 
 ### Del informe Touchless Intelligence a los documentos
 
 Seleccione el motivo de intervención manual, el período y el tipo de documento. Al abrir **Documentos**, el panel lateral conserva el motivo, el área, el recuento y los filtros. Busque un proveedor para saber si varios documentos presentan el mismo problema. Cuando hay una propuesta de cambio, la vista de detalle muestra el problema y una vista previa. La aplicación de una selección editada sigue en pruebas.
 
+[Usar el panel](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Touchless Intelligence: Propuestas de cambio e informes](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Flujos de trabajo, consultas y exportaciones
 
-* **Localizar un flujo.** Busque el registro por ID de documento y ábralo en otra ventana para mantener visible el panel. Las notas de las tarjetas aportan contexto en el paso correspondiente. Falta verificar que se conserven al guardar y volver a abrir.
+* **Localizar un flujo.** Busque el registro por ID de documento y ábralo en otra ventana para mantener visible el panel. Las notas de las tarjetas aportan contexto en el paso correspondiente. Falta verificar que se conserven al guardar y volver a abrir. [Registros de flujos de trabajo](../../administration-and-setup/workflow/workflow-logs.md)
 * **Reiniciar flujos.** Seleccione uno o varios documentos y elija los flujos en curso que desea reiniciar. Se verificó el diálogo de selección. Quedan pendientes la ejecución, los permisos y el registro resultante.
-* **Pedir información.** Con *Pending Input*, el destinatario contesta mientras el documento permanece en modo de solo lectura. Después vuelve al equipo. Este recorrido se probó en sandbox. Quedan por verificar los correos, los recordatorios y el vencimiento.
+* **Pedir información.** Con *Pending Input*, el destinatario contesta mientras el documento permanece en modo de solo lectura. Después vuelve al equipo. Este recorrido se probó en sandbox. Quedan por verificar los correos, los recordatorios y el vencimiento. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Reintentar un destino.** Si el archivo acepta un documento y el ERP lo rechaza, el reintento debe enviarlo solo al ERP. Las versiones candidatas incluyen el cambio. Falta una prueba completa con un fallo parcial.
 
-### Pedidos y facturas electrónicas
+### Pedidos de compra y facturas electrónicas
 
-* **Revisar líneas de pedido.** El PDF y los datos del pedido se desplazan por separado. En pantallas estrechas el PDF aparece encima de los datos. Un ajuste por tipo de documento limita la selección a líneas conciliables, con opción de verlas todas. Se probó la selección predeterminada. Queda pendiente el recorrido completo con el filtro activado.
+* **Revisar líneas de pedido.** El PDF y los datos del pedido se desplazan por separado. En pantallas estrechas el PDF aparece encima de los datos. Un ajuste por tipo de documento limita la selección a líneas conciliables, con opción de verlas todas. Se probó la selección predeterminada. Queda pendiente el recorrido completo con el filtro activado. [Panel de órdenes de compra](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Rastrear un valor.** El historial de un campo de cabecera puede mostrar si un valor procede de la extracción, una regla, un script o los datos maestros. Algunas secuencias siguen en revisión. Los scripts pueden leer el contenido electrónico original, incluso datos ausentes de la representación visual. La selección de este campo en los editores de reglas sigue en revisión.
-* **Crear un pedido de venta desde texto.** DocNet acepta el texto de un pedido como entrada. Se completó una exportación a Infor M3 en sandbox. Quedan pendientes otros criterios de aceptación y destinos ERP.
 
 ## Mejoras
 
@@ -39,7 +50,7 @@ El editor de diseños permite deshacer, rehacer y previsualizar cambios. Las exp
 
 * **Diseños y ajustes.** La lista de diseños permite abrir uno existente sin crear otro. El asistente indica quién desactivó un ajuste y cuándo, si el historial contiene esos datos.
 * **eDocs y correo.** Los formatos electrónicos se agrupan por país, con vista previa de XML, JSON y PDF. La pantalla de edición de una cuenta OAuth permite sustituir el secreto de cliente. Se verificó la pantalla. Falta probar una importación tras la rotación.
-* **Live Testing.** Importe una plantilla de prueba JSON en el navegador con sesión iniciada o inicie una ejecución mediante MCP. Al borrar, deshacer o reordenar pasos grabados, sus números coinciden con el registro.
+* **Live Testing.** Importe una plantilla de prueba JSON en el navegador con sesión iniciada o inicie una ejecución mediante MCP. Al borrar, deshacer o reordenar pasos grabados, sus números coinciden con el registro. [Plantillas](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Rendimiento
 

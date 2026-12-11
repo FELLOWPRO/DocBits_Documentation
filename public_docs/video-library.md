@@ -1,6 +1,6 @@
 # Videothek
 
-**[Alle Videos im Player durchblättern →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html)**
+**[Alle Videos im Player durchblättern →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html)**
 
 Suchen Sie nach einem Begriff wie „Fristen“ oder „Rechnung“. Mit **Thema** und **Zielgruppe** grenzen Sie die Auswahl ein. **Zurück** und **Weiter** wechseln zwischen den Treffern.
 
@@ -14,26 +14,26 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Company Brain (20)</summary>
 
-* [Einstieg · Welchen Nachweis übersieht die Fristensuche?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-certificate-review)
-* [Bau · Zwei Vertragsstrafen für denselben Tag?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-construction)
-* [Handel · Wie können bei zehn Kartons 390 Stück fehlen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-trade)
-* [Lebensmittel · 97,5 oder 78,6 Prozent im Audit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-food)
-* [Transport · Zwei Wörter im Frachtbrief](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-transport)
-* [Maschinenbau · Drei oder 18 Tage Lieferzeit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-mechanical-engineering)
-* [Elektro · Gleiche Schmelze, zwei Messwerte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-electrical)
-* [Recht und Verträge · Wann bleibt die Frist leer?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-legal-and-contracts)
-* [Chemie · Dieselbe Charge, fast 50 % mehr Wasser?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-chemicals)
-* [Life Sciences · Als gültig markiert und doch abgelaufen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-life-sciences)
-* [Company Brain: Fragen an Ihre Dokumente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-brain-overview)
-* [Chemie · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-chemicals)
-* [Bau · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-construction)
-* [Elektro · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-electrical)
-* [Lebensmittel · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-food)
-* [Life Sciences · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-life-sciences)
-* [Maschinenbau · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-mechanical-engineering)
-* [Überblick · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-overview)
-* [Handel · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-trade)
-* [Transport · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transport)
+* [Einstieg · Welchen Nachweis übersieht die Fristensuche?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-certificate-review)
+* [Bau · Zwei Vertragsstrafen für denselben Tag?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-construction)
+* [Handel · Wie können bei zehn Kartons 390 Stück fehlen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-trade)
+* [Lebensmittel · 97,5 oder 78,6 Prozent im Audit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-food)
+* [Transport · Zwei Wörter im Frachtbrief](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-transport)
+* [Maschinenbau · Drei oder 18 Tage Lieferzeit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-mechanical-engineering)
+* [Elektro · Gleiche Schmelze, zwei Messwerte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-electrical)
+* [Recht und Verträge · Wann bleibt die Frist leer?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-legal-and-contracts)
+* [Chemie · Dieselbe Charge, fast 50 % mehr Wasser?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-chemicals)
+* [Life Sciences · Als gültig markiert und doch abgelaufen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-life-sciences)
+* [Company Brain: Fragen an Ihre Dokumente](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-brain-overview)
+* [Chemie · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-chemicals)
+* [Bau · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-construction)
+* [Elektro · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-electrical)
+* [Lebensmittel · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-food)
+* [Life Sciences · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-life-sciences)
+* [Maschinenbau · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-mechanical-engineering)
+* [Überblick · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-overview)
+* [Handel · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-trade)
+* [Transport · Weitere Demo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transport)
 
 </details>
 
@@ -41,26 +41,26 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Dokumentenverarbeitung (20)</summary>
 
-* [Rundgang durch das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=dashboard-tour-preview-customer)
-* [Eine Rechnung finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=dashboard-search-customer)
-* [Dokumentaufgaben bearbeiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=document-tasks-customer)
-* [Rechnung validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=invoice-validation-customer)
-* [Rechnung prüfen und abschließen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=invoice-review-customer)
-* [Neues im Nova-Release](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=nova-release)
-* [Release-Notizen — 14. Oktober 2026](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=release-notes-2026-10-14)
-* [KI-Tabelle, Teil 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=ai-table-part1)
-* [KI-Tabelle, Teil 2](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=ai-table-part2)
-* [KI-Tabelle, Teil 3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=ai-table-part3)
-* [KI-Tabelle, Teil 5](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=ai-table-part5)
-* [Das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=dashboard)
-* [Freigabe-Layouts und Regeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=layouts)
-* [Gesperrte Rechnung korrigieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=blocked-invoices-customer)
-* [Kostenrechnung auf Kostenstellen aufteilen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=cost-invoice-accounting-customer)
-* [Rechnung freigeben oder ablehnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=invoice-approval-customer)
-* [Auftragseingang: Von der Bestellung zum Auftrag in Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=order-intake)
-* [Treffer in der intelligenten Suche sortieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-smart-search-ranking)
-* [DocBits im Überblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-2026-11-07)
-* [Kostenrechnung kontieren und aufteilen · Praxisbeispiel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-cost-invoice-accounting-customer)
+* [Rundgang durch das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=dashboard-tour-preview-customer)
+* [Eine Rechnung finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=dashboard-search-customer)
+* [Dokumentaufgaben bearbeiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=document-tasks-customer)
+* [Rechnung validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=invoice-validation-customer)
+* [Rechnung prüfen und abschließen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=invoice-review-customer)
+* [Neues im Nova-Release](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=nova-release)
+* [Release-Notizen — 14. Oktober 2026](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=release-notes-2026-10-14)
+* [KI-Tabelle, Teil 1](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=ai-table-part1)
+* [KI-Tabelle, Teil 2](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=ai-table-part2)
+* [KI-Tabelle, Teil 3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=ai-table-part3)
+* [KI-Tabelle, Teil 5](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=ai-table-part5)
+* [Das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=dashboard)
+* [Freigabe-Layouts und Regeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=layouts)
+* [Gesperrte Rechnung korrigieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=blocked-invoices-customer)
+* [Rechnung freigeben oder ablehnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=invoice-approval-customer)
+* [Auftragseingang: Von der Bestellung zum Auftrag in Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=order-intake)
+* [Treffer in der intelligenten Suche sortieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-smart-search-ranking)
+* [DocBits im Überblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-2026-11-07)
+* [Kostenrechnung kontieren und aufteilen · Praxisbeispiel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-cost-invoice-accounting-customer)
+* [KI-Tabelle, Teil 6 · Mit dem Assistenten arbeiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=ai-table-part6)
 
 </details>
 
@@ -68,19 +68,19 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Erweiterte Suche (13)</summary>
 
-* [00 · Was ist die erweiterte Suche?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-00-what-is-advanced-search)
-* [01 · Mit und ohne erweiterte Suche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-01-with-or-without-advanced-search)
-* [02 · Rundgang über das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-02-the-dashboard-tour)
-* [03 · Suche mit Stichwörtern](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-03-keyword-search)
-* [04 · Ein Feld durchsuchen (: oder =, Anführungszeichen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-04-one-field)
-* [05 · Zahlen und Daten (&gt;, &lt;, Bereiche)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-05-numbers-and-dates)
-* [06 · Ausschließen und leere Werte (!=)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-06-excluding-and-empty)
-* [07 · AND / OR](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-07-and-or)
-* [08 · Klammern ( )](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-08-brackets)
-* [09 · Suche mit Spalten, Sortierung und Export](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-09-columns-sort-export)
-* [10 · Alltagsrezepte (5 fertige Suchen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-10-everyday-recipes)
-* [11 · Wenn nichts gefunden wird (zuerst die Lizenz prüfen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-11-when-it-finds-nothing)
-* [12 · Abschluss: aus einer Kollegenfrage eine Abfrage machen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-12-capstone)
+* [00 · Was ist die erweiterte Suche?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-00-what-is-advanced-search)
+* [01 · Mit und ohne erweiterte Suche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-01-with-or-without-advanced-search)
+* [02 · Rundgang über das Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-02-the-dashboard-tour)
+* [03 · Suche mit Stichwörtern](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-03-keyword-search)
+* [04 · Ein Feld durchsuchen (: oder =, Anführungszeichen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-04-one-field)
+* [05 · Zahlen und Daten (&gt;, &lt;, Bereiche)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-05-numbers-and-dates)
+* [06 · Ausschließen und leere Werte (!=)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-06-excluding-and-empty)
+* [07 · AND / OR](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-07-and-or)
+* [08 · Klammern ( )](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-08-brackets)
+* [09 · Suche mit Spalten, Sortierung und Export](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-09-columns-sort-export)
+* [10 · Alltagsrezepte (5 fertige Suchen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-10-everyday-recipes)
+* [11 · Wenn nichts gefunden wird (zuerst die Lizenz prüfen)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-11-when-it-finds-nothing)
+* [12 · Abschluss: aus einer Kollegenfrage eine Abfrage machen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-12-capstone)
 
 </details>
 
@@ -88,8 +88,8 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>PO Matching (2)</summary>
 
-* [Rechnung mit Bestellung abgleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=po-matching-customer)
-* [Regeln und Toleranzen für Bestellabgleich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=po-matching-rules-admin)
+* [Rechnung mit Bestellung abgleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=po-matching-customer)
+* [Regeln und Toleranzen für Bestellabgleich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=po-matching-rules-admin)
 
 </details>
 
@@ -97,53 +97,53 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Workflows (47)</summary>
 
-* [DocBits Advanced Workflow — Funktionsüberblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=advanced-workflow-feature)
-* [Einen Standard-Workflow erstellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-standard)
-* [Karten in einem Standard-Workflow testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-standard-test)
-* [Ausführungsreihenfolge von Workflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-order)
-* [Suchen und Filtern im Workflow-Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-filtering)
-* [Die Workflow-Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-list)
-* [Workflow-Begriffe: was ist was](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-terms)
-* [Advanced Workflow Designer: Karten und Pfade](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-advanced-workflow-designer)
-* [Workflow-Beschreibungen und Notizen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-notes)
-* [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-validate)
-* [UND und ODER: Bedingungen verbinden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-merge)
-* [Einen Workflow als JSON herunterladen und hochladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-json)
-* [Karten finden: Suche und Kategorien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-card-search)
-* [Entscheidungstabellen in Zuweisungskarten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-decision-tables)
-* [Zweistufige Genehmigung mit Entscheidungstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-two-step)
-* [Datumstoleranzen und Bereichsprüfungen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-date-tolerances)
-* [Die Version einer Karte ändern](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-card-version)
-* [Karte Status ändern und Schleifenschutz](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-status-change)
-* [Karte: Dokumenttyp ist / ist nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-doc-type)
-* [Karte: Dokumenttyp: einer aus einer Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-doc-type-list)
-* [Karte: Dokumentstatus ist / ist nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-doc-status)
-* [Karte: Dokumentstatus: einer aus einer Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-doc-status-list)
-* [Karte: Dokumentfeld mit einem Wert verglichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-doc-field-value)
-* [Karte: Feld leer oder nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-docfield-status)
-* [Karte: Kontrollkästchen ist aktiviert](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-checkbox)
-* [Karte: Dokument Teil einer Unterorganisation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-sub-org)
-* [Karte: Dokument in einer von mehreren Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-sub-org-list)
-* [Karte: Entscheidungstabelle hat Rückgabewerte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-decision-table)
-* [Karte: Kontrollkästchen setzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-set-checkbox)
-* [Karte: Feld auf Text setzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-set-field-text)
-* [Karte: Dokument einem Benutzer zuweisen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-assign-user)
-* [Karte: Dokument einer Gruppe zuordnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-assign-group)
-* [Karte: Nacheinander per Entscheidungstabelle zuweisen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-card-assign-sequential-dt)
-* [Einen Workflow testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-testing)
-* [Die Workflow-Logs lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-logs)
-* [Erfolg, fehlgeschlagene Bedingung und Fehler in einem Workflow-Lauf](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-results)
-* [Ausführungslimits von Workflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=short-workflow-limits)
-* [Knoten verfolgen und Fehler diagnostizieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-advanced_workflow_logs_diagnosis)
-* [Die passende Ausführung finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-advanced_workflow_logs_search)
-* [Rechnungen im Workflow-Designer weiterleiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-advanced_workflows_canvas-admin)
-* [Knoten und Routen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-advanced_workflows_logic)
-* [Variablen, Tests und Aktivierung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-advanced_workflows_testing)
-* [Die richtige Automatisierung wählen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-choose-automation)
-* [Einen Standard Workflow erstellen und testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-standard-workflow-admin)
-* [Eine Rechnung von der Prüfung bis zum Export begleiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-business-case-admin)
-* [Workflows verstehen und vorbereiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-orientation-admin)
-* [Workflow-Änderungen mit Regressionstests prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-regression-admin)
+* [DocBits Advanced Workflow — Funktionsüberblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=advanced-workflow-feature)
+* [Einen Standard-Workflow erstellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-standard)
+* [Karten in einem Standard-Workflow testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-standard-test)
+* [Ausführungsreihenfolge von Workflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-order)
+* [Suchen und Filtern im Workflow-Dashboard](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-filtering)
+* [Die Workflow-Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-list)
+* [Workflow-Begriffe: was ist was](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-terms)
+* [Advanced Workflow Designer: Karten und Pfade](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-advanced-workflow-designer)
+* [Workflow-Beschreibungen und Notizen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-notes)
+* [Einen Workflow validieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-validate)
+* [UND und ODER: Bedingungen verbinden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-merge)
+* [Einen Workflow als JSON herunterladen und hochladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-json)
+* [Karten finden: Suche und Kategorien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-card-search)
+* [Entscheidungstabellen in Zuweisungskarten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-decision-tables)
+* [Zweistufige Genehmigung mit Entscheidungstabellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-two-step)
+* [Datumstoleranzen und Bereichsprüfungen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-date-tolerances)
+* [Die Version einer Karte ändern](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-card-version)
+* [Karte Status ändern und Schleifenschutz](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-status-change)
+* [Karte: Dokumenttyp ist / ist nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-doc-type)
+* [Karte: Dokumenttyp: einer aus einer Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-doc-type-list)
+* [Karte: Dokumentstatus ist / ist nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-doc-status)
+* [Karte: Dokumentstatus: einer aus einer Liste](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-doc-status-list)
+* [Karte: Dokumentfeld mit einem Wert verglichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-doc-field-value)
+* [Karte: Feld leer oder nicht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-docfield-status)
+* [Karte: Kontrollkästchen ist aktiviert](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-checkbox)
+* [Karte: Dokument Teil einer Unterorganisation](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-sub-org)
+* [Karte: Dokument in einer von mehreren Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-sub-org-list)
+* [Karte: Entscheidungstabelle hat Rückgabewerte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-decision-table)
+* [Karte: Kontrollkästchen setzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-set-checkbox)
+* [Karte: Feld auf Text setzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-set-field-text)
+* [Karte: Dokument einem Benutzer zuweisen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-assign-user)
+* [Karte: Dokument einer Gruppe zuordnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-assign-group)
+* [Karte: Nacheinander per Entscheidungstabelle zuweisen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-card-assign-sequential-dt)
+* [Einen Workflow testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-testing)
+* [Die Workflow-Logs lesen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-logs)
+* [Erfolg, fehlgeschlagene Bedingung und Fehler in einem Workflow-Lauf](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-results)
+* [Ausführungslimits von Workflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-workflow-limits)
+* [Knoten verfolgen und Fehler diagnostizieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-advanced_workflow_logs_diagnosis)
+* [Die passende Ausführung finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-advanced_workflow_logs_search)
+* [Rechnungen im Workflow-Designer weiterleiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-advanced_workflows_canvas-admin)
+* [Knoten und Routen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-advanced_workflows_logic)
+* [Variablen, Tests und Aktivierung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-advanced_workflows_testing)
+* [Die richtige Automatisierung wählen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-choose-automation)
+* [Einen Standard Workflow erstellen und testen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-standard-workflow-admin)
+* [Eine Rechnung von der Prüfung bis zum Export begleiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-business-case-admin)
+* [Workflows verstehen und vorbereiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-orientation-admin)
+* [Workflow-Änderungen mit Regressionstests prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-regression-admin)
 
 </details>
 
@@ -151,13 +151,13 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Workflow-Lernpfad (7)</summary>
 
-* [1. Orientierung und Ausführungsmodell](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-01-admin)
-* [2. Erste eigene Regel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-02-admin)
-* [3. Felder, Datentypen und Grenzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-03-admin)
-* [4. Geschäftsregeln und Freigaben](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-04-admin)
-* [5. Advanced-Kontrollfluss und Unterworkflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-05-admin)
-* [6. Berechnung, Schnittstelle und Export](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-06-admin)
-* [7. Änderungen und Expertenbetrieb](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-learning-step-07-admin)
+* [1. Orientierung und Ausführungsmodell](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-01-admin)
+* [2. Erste eigene Regel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-02-admin)
+* [3. Felder, Datentypen und Grenzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-03-admin)
+* [4. Geschäftsregeln und Freigaben](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-04-admin)
+* [5. Advanced-Kontrollfluss und Unterworkflows](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-05-admin)
+* [6. Berechnung, Schnittstelle und Export](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-06-admin)
+* [7. Änderungen und Expertenbetrieb](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-learning-step-07-admin)
 
 </details>
 
@@ -165,16 +165,16 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Workflow-Karten (10)</summary>
 
-* [Tabellenspalten berechnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-calc-columns-admin)
-* [Aktivierte Kontrollkästchen prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-checkbox-admin)
-* [Dokumentstatus mit einer Liste vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-document-status-list-admin)
-* [Prüfen, ob ein Feld gefüllt ist](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-field-status-admin)
-* [Prüfen, ob ein Modul aktiv ist](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-module-active-admin)
-* [Numerische Feldwerte vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-numeric-comparison-admin)
-* [Feldwert mit Referenz und Toleranz vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-reference-tolerance-admin)
-* [Text in ein Feld schreiben](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-set-field-text-admin)
-* [Einzelnen Dokumentstatus prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-single-document-status-admin)
-* [Zwei Felder mit Toleranz vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-card-two-fields-tolerance-admin)
+* [Tabellenspalten berechnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-calc-columns-admin)
+* [Aktivierte Kontrollkästchen prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-checkbox-admin)
+* [Dokumentstatus mit einer Liste vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-document-status-list-admin)
+* [Prüfen, ob ein Feld gefüllt ist](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-field-status-admin)
+* [Prüfen, ob ein Modul aktiv ist](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-module-active-admin)
+* [Numerische Feldwerte vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-numeric-comparison-admin)
+* [Feldwert mit Referenz und Toleranz vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-reference-tolerance-admin)
+* [Text in ein Feld schreiben](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-set-field-text-admin)
+* [Einzelnen Dokumentstatus prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-single-document-status-admin)
+* [Zwei Felder mit Toleranz vergleichen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-card-two-fields-tolerance-admin)
 
 </details>
 
@@ -182,18 +182,18 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Workflow-Masterclass (12)</summary>
 
-* [Wait ALL, Wait ANY und OR richtig verbinden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-01-admin)
-* [Run Workflow, Zielbedingungen und Fehler verstehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-03-admin)
-* [Entscheidungstabelle bis zur Zuweisung nachvollziehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-06-admin)
-* [Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-07-admin)
-* [Tabellen berechnen und Regex-Abhängigkeit prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-08-admin)
-* [API-Aufruf und Weiterverwendung der Antwort prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-09-admin)
-* [Exportvarianten, offene Aufgaben und Abschlussstatus](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-10-admin)
-* [Vom Test zur kontrollierten Aktivierung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-11-admin)
-* [Workflow-Meldungen richtig einordnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-12-admin)
-* [Workflow ändern und einen gesicherten Stand wiederherstellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-13-admin)
-* [Datum und Uhrzeit im Workflow prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-14-admin)
-* [Card SDK](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-workflow-masterclass-15-admin)
+* [Wait ALL, Wait ANY und OR richtig verbinden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-01-admin)
+* [Run Workflow, Zielbedingungen und Fehler verstehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-03-admin)
+* [Entscheidungstabelle bis zur Zuweisung nachvollziehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-06-admin)
+* [Zuweisung, Aufgabe und sequenzielle Freigabe unterscheiden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-07-admin)
+* [Tabellen berechnen und Regex-Abhängigkeit prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-08-admin)
+* [API-Aufruf und Weiterverwendung der Antwort prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-09-admin)
+* [Exportvarianten, offene Aufgaben und Abschlussstatus](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-10-admin)
+* [Vom Test zur kontrollierten Aktivierung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-11-admin)
+* [Workflow-Meldungen richtig einordnen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-12-admin)
+* [Workflow ändern und einen gesicherten Stand wiederherstellen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-13-admin)
+* [Datum und Uhrzeit im Workflow prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-14-admin)
+* [Card SDK](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-workflow-masterclass-15-admin)
 
 </details>
 
@@ -201,15 +201,15 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Transformationsregeln (9)</summary>
 
-* [Grundlagen und Geltungsbereiche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-01-foundations-preview-admin)
-* [Change case, Trim und Sanitise](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-02-text-cleaning-preview-admin)
-* [Pad, Truncate, Präfix und Suffix](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-03-numbers-and-affixes-preview-admin)
-* [Take a slice, Extract und Find &amp; replace](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-04-substrings-and-patterns-preview-admin)
-* [Map values (je Tabellenzeile)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-05-value-mapping-preview-admin)
-* [Reformat date und Format number](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-06-dates-and-numbers-preview-admin)
-* [Aus einem anderen Feld kopieren, Fix value und Clear](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-07-field-copy-and-defaults-preview-admin)
-* [Tabellenzeilen neu aufbauen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-08-table-rows-preview-admin)
-* [Routing, Reihenfolge, Stammdaten und Wiederholungen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-transformation-rules-09-routing-and-execution-preview-admin)
+* [Grundlagen und Geltungsbereiche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-01-foundations-preview-admin)
+* [Change case, Trim und Sanitise](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-02-text-cleaning-preview-admin)
+* [Pad, Truncate, Präfix und Suffix](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-03-numbers-and-affixes-preview-admin)
+* [Take a slice, Extract und Find &amp; replace](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-04-substrings-and-patterns-preview-admin)
+* [Map values (je Tabellenzeile)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-05-value-mapping-preview-admin)
+* [Reformat date und Format number](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-06-dates-and-numbers-preview-admin)
+* [Aus einem anderen Feld kopieren, Fix value und Clear](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-07-field-copy-and-defaults-preview-admin)
+* [Tabellenzeilen neu aufbauen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-08-table-rows-preview-admin)
+* [Routing, Reihenfolge, Stammdaten und Wiederholungen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-transformation-rules-09-routing-and-execution-preview-admin)
 
 </details>
 
@@ -217,48 +217,48 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>E-Dokumente (42)</summary>
 
-* [E-Rechnungs-Prüfung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=einvoice-validation)
-* [E-Gutschrift erscheint als Rechnung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-credit-note)
-* [E-Dokumente: Argentinien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-argentina)
-* [E-Dokumente: Australien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-australia)
-* [E-Dokumente: Österreich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-austria)
-* [E-Dokumente: Brasilien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-brazil)
-* [E-Dokumente: Chile](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-chile)
-* [E-Dokumente: China](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-china)
-* [E-Dokumente: Kolumbien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-colombia)
-* [E-Dokumente: Costa Rica](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-costa-rica)
-* [E-Dokumente: Dänemark](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-denmark)
-* [E-Dokumente: Ecuador](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-ecuador)
-* [E-Dokumente: Finnland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-finland)
-* [E-Dokumente: Frankreich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-france)
-* [E-Dokumente: Deutschland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-germany)
-* [E-Dokumente: Indien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-india)
-* [E-Dokumente: Indonesien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-indonesia)
-* [E-Dokumente: International](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-international)
-* [E-Dokumente: Italien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-italy)
-* [E-Dokumente: Japan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-japan)
-* [E-Dokumente: Kasachstan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-kazakhstan)
-* [E-Dokumente: Malaysia](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-malaysia)
-* [E-Dokumente: Mexiko](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-mexico)
-* [E-Dokumente: Niederlande](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-netherlands)
-* [E-Dokumente: Neuseeland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-new-zealand)
-* [E-Dokumente: Norwegen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-norway)
-* [E-Dokumente: Paraguay](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-paraguay)
-* [E-Dokumente: Peru](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-peru)
-* [E-Dokumente: Philippinen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-philippines)
-* [E-Dokumente: Polen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-poland)
-* [E-Dokumente: Saudi-Arabien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-saudi-arabia)
-* [E-Dokumente: Singapur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-singapore)
-* [E-Dokumente: Slowenien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-slovenia)
-* [E-Dokumente: Südkorea](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-korea)
-* [E-Dokumente: Spanien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-spain)
-* [E-Dokumente: Schweden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-sweden)
-* [E-Dokumente: Taiwan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-taiwan)
-* [E-Dokumente: Thailand](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-thailand)
-* [E-Dokumente: Türkei](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-turkey)
-* [E-Dokumente: Vereinigte Arabische Emirate](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-united-arab-emirates)
-* [E-Dokumente: Uruguay](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-uruguay)
-* [E-Dokumente: Vietnam](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=edocs-country-vietnam)
+* [E-Rechnungs-Prüfung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=einvoice-validation)
+* [E-Gutschrift erscheint als Rechnung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-credit-note)
+* [E-Dokumente: Argentinien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-argentina)
+* [E-Dokumente: Australien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-australia)
+* [E-Dokumente: Österreich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-austria)
+* [E-Dokumente: Brasilien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-brazil)
+* [E-Dokumente: Chile](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-chile)
+* [E-Dokumente: China](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-china)
+* [E-Dokumente: Kolumbien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-colombia)
+* [E-Dokumente: Costa Rica](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-costa-rica)
+* [E-Dokumente: Dänemark](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-denmark)
+* [E-Dokumente: Ecuador](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-ecuador)
+* [E-Dokumente: Finnland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-finland)
+* [E-Dokumente: Frankreich](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-france)
+* [E-Dokumente: Deutschland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-germany)
+* [E-Dokumente: Indien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-india)
+* [E-Dokumente: Indonesien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-indonesia)
+* [E-Dokumente: International](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-international)
+* [E-Dokumente: Italien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-italy)
+* [E-Dokumente: Japan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-japan)
+* [E-Dokumente: Kasachstan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-kazakhstan)
+* [E-Dokumente: Malaysia](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-malaysia)
+* [E-Dokumente: Mexiko](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-mexico)
+* [E-Dokumente: Niederlande](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-netherlands)
+* [E-Dokumente: Neuseeland](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-new-zealand)
+* [E-Dokumente: Norwegen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-norway)
+* [E-Dokumente: Paraguay](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-paraguay)
+* [E-Dokumente: Peru](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-peru)
+* [E-Dokumente: Philippinen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-philippines)
+* [E-Dokumente: Polen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-poland)
+* [E-Dokumente: Saudi-Arabien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-saudi-arabia)
+* [E-Dokumente: Singapur](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-singapore)
+* [E-Dokumente: Slowenien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-slovenia)
+* [E-Dokumente: Südkorea](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-korea)
+* [E-Dokumente: Spanien](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-spain)
+* [E-Dokumente: Schweden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-sweden)
+* [E-Dokumente: Taiwan](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-taiwan)
+* [E-Dokumente: Thailand](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-thailand)
+* [E-Dokumente: Türkei](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-turkey)
+* [E-Dokumente: Vereinigte Arabische Emirate](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-united-arab-emirates)
+* [E-Dokumente: Uruguay](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-uruguay)
+* [E-Dokumente: Vietnam](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=edocs-country-vietnam)
 
 </details>
 
@@ -266,9 +266,9 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Validierung &amp; Regeln (3)</summary>
 
-* [Transformationsregeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=transformation-rules)
-* [Custom Validation Rules](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=custom-validation-rules)
-* [OCR-Fehler in einer Bestellnummer korrigieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=po-number-ocr-correction)
+* [Transformationsregeln](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=transformation-rules)
+* [Custom Validation Rules](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=custom-validation-rules)
+* [OCR-Fehler in einer Bestellnummer korrigieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=po-number-ocr-correction)
 
 </details>
 
@@ -276,9 +276,9 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Analytics (3)</summary>
 
-* [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=touchless-intelligence)
-* [Funktionen des Touchless-Berichts](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-touchless-intelligence-preview-admin)
-* [Überblick über den Touchless-Bericht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-touchless-report-xiaohei)
+* [Touchless Intelligence](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=touchless-intelligence)
+* [Funktionen des Touchless-Berichts](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-touchless-intelligence-preview-admin)
+* [Überblick über den Touchless-Bericht](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-touchless-report-xiaohei)
 
 </details>
 
@@ -286,30 +286,38 @@ Klappen Sie ein Thema auf und wählen Sie einen Titel. Der Link öffnet den Film
 
 <summary>Administration (24)</summary>
 
-* [Benutzer](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=users)
-* [Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=sub-organizations)
-* [Gruppen und Dokumentzugriff](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=groups-permissions-admin)
-* [Dokumenttypen und Felder](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=document-types-fields-admin)
-* [Skripte verwalten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=doc-config-manage-scripts)
-* [Die wichtigsten Skript-Funktionen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=doc-config-script-functions)
-* [DocBits per MCP administrieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docbits-mcp-admin)
-* [Einstellungen für Bestellung und Finanzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=order-finance)
-* [Einstellungen zur Rechnungsberechnung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=invoice-calculation)
-* [Dokumentablauf](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=document-expiry)
-* [Infrastruktur im Überblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=infrastructure)
-* [Pflichtfeld im Lieferantenlayout](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=supplier-layout-required-field-admin)
-* [Lieferantenverwaltung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=supplier-management-admin)
-* [Lieferantenportal-Zugang](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=supplier-portal-access-admin)
-* [Supportanfrage vorbereiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=support-request-draft-admin)
-* [E-Mail-Import und Fehlersuche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=email-import-admin)
-* [ERP-Exportfehler prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=erp-export-admin)
-* [Rechnungsfreigabe einrichten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=invoice-approval-admin)
-* [Lieferung per Artikelnummer finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=shipment-order-search-admin)
-* [Unternehmen, Abonnement und Audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=company-subscription-audit-admin)
-* [Einstellungsübersicht und Module](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=settings-hub-modules-admin)
-* [Stammdaten und Wertelisten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=master-data-lists-admin)
-* [Testing-Modul: erster Browsertest (Review)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=testing-module-overview-preview-admin)
-* [DocBits MCP einrichten · ausführliches Beispiel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v1/index.html?v=docs-docbits-mcp-admin)
+* [Benutzer](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=users)
+* [Unterorganisationen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=sub-organizations)
+* [Gruppen und Dokumentzugriff](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=groups-permissions-admin)
+* [Dokumenttypen und Felder](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=document-types-fields-admin)
+* [Skripte verwalten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=doc-config-manage-scripts)
+* [Die wichtigsten Skript-Funktionen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=doc-config-script-functions)
+* [DocBits per MCP administrieren](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docbits-mcp-admin)
+* [Einstellungen für Bestellung und Finanzen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=order-finance)
+* [Einstellungen zur Rechnungsberechnung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=invoice-calculation)
+* [Dokumentablauf](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=document-expiry)
+* [Infrastruktur im Überblick](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=infrastructure)
+* [Pflichtfeld im Lieferantenlayout](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=supplier-layout-required-field-admin)
+* [Lieferantenverwaltung](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=supplier-management-admin)
+* [Lieferantenportal-Zugang](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=supplier-portal-access-admin)
+* [Supportanfrage vorbereiten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=support-request-draft-admin)
+* [E-Mail-Import und Fehlersuche](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=email-import-admin)
+* [ERP-Exportfehler prüfen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=erp-export-admin)
+* [Rechnungsfreigabe einrichten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=invoice-approval-admin)
+* [Lieferung per Artikelnummer finden](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=shipment-order-search-admin)
+* [Unternehmen, Abonnement und Audit](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=company-subscription-audit-admin)
+* [Einstellungsübersicht und Module](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=settings-hub-modules-admin)
+* [Stammdaten und Wertelisten](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=master-data-lists-admin)
+* [Testing-Modul: erster Browsertest (Review)](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=testing-module-overview-preview-admin)
+* [DocBits MCP einrichten · ausführliches Beispiel](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=docs-docbits-mcp-admin)
+
+</details>
+
+<details>
+
+<summary>WatchDog (1)</summary>
+
+* [Was ist WatchDog und wo läuft es?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/de/45c205c82584dbf2/index.html?v=short-watchdog-overview-part1)
 
 </details>
 

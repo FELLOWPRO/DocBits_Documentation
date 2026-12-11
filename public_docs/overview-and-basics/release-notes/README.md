@@ -2,7 +2,8 @@
 
 Screenshots illustrate the release described in each section. They are historical examples; menus and settings may differ in later versions. Use the linked feature guides for current configuration instructions.
 
-**NOVA N2611 availability:** Available in the sandbox since **16 October 2026**. The production release is planned for **4 November 2026**.
+> **VESTA December Release V2612** · [16 December 2026 · Planned](vesta-release-16-december-2026.md)
+> Sandbox from 8 December 2026. Production rollout scheduled for Wednesday, 16 December 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/en.mp4" %}
 
@@ -10,12 +11,13 @@ Screenshots illustrate the release described in each section. They are historica
 
 Choose a release channel to see what changes for your team. **The NOVA cycle delivers the new DocBits minor release with additional customer capabilities. VESTA hotfixes improve the current production release.** See the [release lifecycle](../docbits-release-lifecycle-strategy.md) for availability and switching between channels.
 
-**Former VESTA beta features are included in the NOVA sandbox.** All features previously available as beta in VESTA are part of NOVA's regular feature set, available for testing in the sandbox ahead of the planned production release. They will also become regular VESTA features with the [next VESTA hotfix, planned for **18 November 2026**](vesta-hotfix-18-november-2026.md).
+All former VESTA beta features became standard features with V2611. Administrators can enable them in the settings for each document type. NOVA also includes these features. Its sandbox has offered them since 16 October 2026.
 
 | Release channel                            | Release notes                                                                                     | Focus                                                                                             |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| **NOVA November Release N2611**            | [What's new for customers](nova-minor-release-4-november-2026.md) · **4 November 2026 (planned)** | All former VESTA beta features, plus new capabilities and extensions compared with VESTA R1.0.15. |
-| **VESTA November Release V2611 (planned)** | [18 November 2026 — V2611](vesta-hotfix-18-november-2026.md)                                      | Introduces all former VESTA beta features into the regular VESTA feature set.                     |
+| **VESTA December Release V2612 (Planned)** | [16 December 2026 · Planned](vesta-release-16-december-2026.md) | Company Brain, workflow tools, faster document processing and bug fixes |
+| **VESTA November Release V2611** | [18 November 2026 · Released](vesta-hotfix-18-november-2026.md) | All former VESTA beta features became standard features with V2611. Administrators can enable them in the settings for each document type. |
+| **NOVA November Release N2611**            | [What's new for customers](nova-minor-release-4-november-2026.md) | All former VESTA beta features, plus new capabilities and extensions compared with VESTA R1.0.15. |
 | **VESTA — Hotfix Release**                 | [14 October 2026 — R1.0.15](incremental-updates-14-october-2026.md)                               | Improvements and fixes for the current VESTA production release.                                  |
 
 ## NOVA November Release N2611
@@ -48,9 +50,11 @@ Choose a release channel to see what changes for your team. **The NOVA cycle del
 
 ## VESTA — Hotfix Releases
 
-**Next planned hotfix:** [**18 November 2026 — V2611**](vesta-hotfix-18-november-2026.md)**.** All features previously available as beta in VESTA, and now included in NOVA, will become regular VESTA features in this hotfix.
+**VESTA December Release V2612** · [16 December 2026 · Planned](vesta-release-16-december-2026.md)
 
-**Latest released hotfix:** [**14 October 2026 — R1.0.15**](incremental-updates-14-october-2026.md)**.** This VESTA hotfix introduced the Settings Assistant, updated AI tiers, the Header Field Check, sign-in improvements and purchase order charge-matching improvements.
+**VESTA November Release V2611** · [18 November 2026 · Released](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · This VESTA hotfix introduced the Settings Assistant, updated AI tiers, the Header Field Check, sign-in improvements and purchase order charge-matching improvements.
 
 Earlier VESTA hotfix notes:
 

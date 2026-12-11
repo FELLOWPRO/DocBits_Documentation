@@ -1,6 +1,16 @@
 # Company Brain für Chemie
 
-Bevor jemand nach einer alten Fassung, einem widersprüchlichen Zertifikat oder einer abgelaufenen Spezifikation handelt, zeigt eine Frage, welcher Wert gilt und wo er steht.
+Für Charge CH-2601-6586 nennt das Zertifikat 0,93 % Wassergehalt, die Kopie 1,36 %. Fragen Sie im Chat nach Abweichungen und öffnen Sie die Quellen. So kann das Labor gezielt die zwei Messwerte klären, bevor Sie die Charge weitergeben.
+
+## Welcher Messwert stimmt?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/chemicals/v1/de.mp4" %}
 

@@ -1,6 +1,16 @@
 # Company Brain für Life Sciences
 
-Finden Sie abgelaufene Lieferantendokumente, überholte Fassungen und widersprüchliche Angaben selbst, bevor es ein Auditor tut. Jede Antwort zeigt Dokument, Fassung, Status und die Stelle.
+Der Bericht AB-2606-5182 trägt den Status „gültig“. Fragen Sie im Chat nach dem Ablaufdatum und prüfen Sie die Stelle im Original. Dort steht der 3. Juli 2025. Fordern Sie für die Auditmappe einen aktuellen Nachweis an und lassen Sie die Qualitätssicherung entscheiden.
+
+## Ist der Auditbericht noch gültig?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/life-sciences/v1/de.mp4" %}
 

@@ -1,6 +1,16 @@
 # Company Brain für Handel
 
-Bevor Sie eine Rechnung freigeben, eine Lieferung reklamieren oder einen Vertrag verlängern, liegt die vereinbarte Bedingung samt Fundstelle im Dokument vor Ihnen.
+Für Artikel AR-2605-3582 nennt das deutsche Datenblatt 123 Stück, das englische 84. Fragen Sie im Chat nach der Verpackungseinheit und öffnen Sie beide Quellen. Mit den zwei Fundstellen können Sie die Packungsgröße vor der Bestellung bestätigen lassen.
+
+## Wie viele Stück sind im Karton?
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.mp4" %}
+
+[Film mit deutschen Untertiteln · 1:26 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.mp4)
+
+[Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
+
+## Weitere Demo mit Beispieldokumenten
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/trade/v1/de.mp4" %}
 

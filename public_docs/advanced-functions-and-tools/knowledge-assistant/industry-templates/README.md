@@ -1,31 +1,41 @@
 # Branchenvorlagen
 
-Eine Branchenvorlage gibt Ihnen einen Startpunkt: drei Wissensbasen und drei Agenten, die zu typischen Aufgaben Ihrer Branche passen. Ein Administrator schaltet sie mit einem Klick unter **Company Brain** → **Einstellungen** → **Organisation** → **Branchenvorlagen** ein. Danach laden Sie Ihre Dokumente hoch und fangen an zu fragen. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator).
+**Kann der Techniker am Freitag kommen?** Die Kopie der Ersatzteilliste nennt drei Tage Lieferzeit, das Original nennt 18. Im Chat fragen Sie einmal nach der Teilenummer und öffnen beide Quellen. Der Einkauf kann gezielt beim Lieferanten nachfragen, bevor der Service einen Termin zusagt.
 
-<!-- VIDEO: rag/industry-templates/v1/de.mp4 noch nicht veröffentlicht -->
+[Alle neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v1/de.html)
+
+## Vom Einzelfall zur regelmäßigen Prüfung
+
+1. **Unterlagen auswählen.** Ein Administrator aktiviert unter **Company Brain → Einstellungen → Organisation → Branchenvorlagen** die passende Vorlage. Sie erhalten drei Agenten und drei leere Wissensdatenbanken. Alternativ [legen Sie eine eigene Wissensdatenbank an](../set-up-a-knowledge-base.md). Geben Sie ihr einen Namen wie „Service Nord“ und wählen Sie unter **Erweitert** den Typ **Dokumentenbasiert**. Laden Sie beispielsweise Ersatzteillisten, Wartungspläne und Serviceberichte hoch.
+2. **Die passende Suche wählen.** Für eine einzelne Lieferzeit reicht die Textsuche. Ein **Wiki** fasst Themen auf verlinkten Seiten zusammen. Wenn Sie wissen möchten, welche Berichte zu welcher Maschine gehören, kann ein separat aktivierter [Wissensgraph](../knowledge-graph.md) die Verbindungen zeigen. Prüfen Sie die Zuordnung im Original.
+3. **Im [Chat](../chat-with-sources.md) nachfragen.** Wählen Sie die Wissensdatenbank aus, sobald die Dateien verarbeitet sind. Fragen Sie zum Beispiel „Welche Lieferzeiten nennen die Listen für ET-2607-2048? Zeige mir beide Fundstellen.“ Öffnen Sie die Belege und vergleichen Sie Artikelnummer und Dokumentstand.
+4. **Eine wiederkehrende Aufgabe festlegen.** Verbinden Sie einen [Agenten](../agents.md) mit der Wissensdatenbank. Geben Sie ihm die Anweisung „Vergleiche die Lieferzeiten pro Teilenummer. Nenne beide Quellen und markiere fehlende Angaben.“ Im Chat kann das ganze berechtigte Team diesen Agenten für weitere Teile auswählen.
+5. **Regelmäßige Prüfungen planen.** Soll das Team jede Woche erfahren, welche Servicevereinbarungen bald enden? Testen Sie die pausierte [Automatisierung](../automations.md) zuerst mit bekannten Fristen. Prüfen Sie das Ergebnis im Verlauf, bevor Sie den Zeitplan aktivieren.
+
+## Wählen Sie Ihre Branche
 
 {% hint style="info" %}
-Alle Beispiele auf den Branchenseiten verwenden **erfundene Demo-Daten**: 30 kurze, saubere, fiktive Dokumente je Branche. Firmen, Dokumentnummern, Beträge und Werte sind ausgedacht. Jede Seite sagt auch, was wir nicht getestet haben.
+Alle Beispiele verwenden fiktive Dokumente. Der Film zu Recht und Verträgen zeigt, welche Antwort bei einem unbefristeten Vertrag zu erwarten ist.
 {% endhint %}
 
 <figure><img src="../../../.gitbook/assets/cb-templates-de.png" alt="Bereich Branchenvorlagen mit neun Vorlagenkarten, jeweils mit drei Agenten und drei Wissensbasen"><figcaption><p>Die neun Branchenvorlagen unter Company Brain, Einstellungen, Organisation.</p></figcaption></figure>
 
-| Branche | Typische Dokumente |
-| --- | --- |
-| [Bau, Gebäude und Energie](construction.md) | Bauverträge, Nachträge, Bautagebücher, Energieausweise |
-| [Handel](trade.md) | Lieferverträge, Artikelstammdaten, Reklamationen, Lieferantenzertifikate |
-| [Lebensmittel und Getränke](food.md) | Lieferantenzertifikate, Spezifikationen, CCP-Protokolle, Wareneingänge |
-| [Transport, Zoll und Luftfahrtteile](transport.md) | Frachtbriefe, Zollanmeldungen, Freigabebescheinigungen |
-| [Maschinen- und Anlagenbau](mechanical-engineering.md) | Wartungspläne, Ersatzteillisten, Lieferantenvereinbarungen |
-| [Elektro und Industriegüter](electrical.md) | Prüfzeugnisse, Garantiebedingungen, Serviceberichte |
-| [Recht und Verträge](legal-and-contracts.md) | Verträge und Nachträge, Kündigungen, Vertragsmuster, Richtlinien |
-| [Chemie](chemicals.md) | Sicherheitsdatenblätter, Chargenzertifikate, Prüfberichte, Spezifikationen |
-| [Life Sciences](life-sciences.md) | Auditberichte, Qualitätsvereinbarungen, Leitlinienauszüge, Lieferantendokumente |
+| Branche | Typische Dokumente | Film mit Untertiteln |
+| --- | --- | --- |
+| [Bau, Gebäude und Energie](construction.md) | Bauverträge, Nachträge, Bautagebücher, Energieausweise | [Was steht im Bauvertrag?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.html) |
+| [Handel](trade.md) | Lieferverträge, Artikelstammdaten, Reklamationen, Lieferantenzertifikate | [Wie viele Stück sind im Karton?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.html) |
+| [Lebensmittel und Getränke](food.md) | Lieferantenzertifikate, Spezifikationen, CCP-Protokolle, Wareneingänge | [Welche Fassung zählt beim Audit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.html) |
+| [Transport, Zoll und Luftfahrtteile](transport.md) | Frachtbriefe, Zollanmeldungen, Freigabebescheinigungen | [Wo steht der Schadenvermerk?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.html) |
+| [Maschinen- und Anlagenbau](mechanical-engineering.md) | Wartungspläne, Ersatzteillisten, Lieferantenvereinbarungen | [Wann kommt das Ersatzteil?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.html) |
+| [Elektro und Industriegüter](electrical.md) | Prüfzeugnisse, Garantiebedingungen, Serviceberichte | [Welches Zeugnis passt?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.html) |
+| [Recht und Verträge](legal-and-contracts.md) | Verträge und Nachträge, Kündigungen, Vertragsmuster, Richtlinien | [Welche Verträge enden bald?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.html) |
+| [Chemie](chemicals.md) | Sicherheitsdatenblätter, Chargenzertifikate, Prüfberichte, Spezifikationen | [Welcher Messwert stimmt?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v1/de.html) |
+| [Life Sciences](life-sciences.md) | Auditberichte, Qualitätsvereinbarungen, Leitlinienauszüge, Lieferantendokumente | [Ist der Auditbericht noch gültig?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.html) |
 
 ## Was alle Vorlagen gemeinsam haben
 
 * **Aus, bis Sie sie einschalten.** Nur Administratoren sehen den Reiter **Organisation** mit den **Branchenvorlagen**. Beim Ausschalten einer Vorlage verschwinden die Agenten; Wissensdatenbanken und Dokumente bleiben, und beim erneuten Einschalten entstehen keine Duplikate.
-* **Antworten mit Beleg.** Jede Antwort nennt ihr Dokument, und die Vorschau zeigt die Stelle. Fehlt eine Information, lautet die Antwort „nicht in den Unterlagen“.
+* **Quellen prüfen.** Öffnen Sie die Fundstellen in der Vorschau. Fehlt ein Beleg, lassen Sie die Frage offen und prüfen Sie, ob alle relevanten Unterlagen vorliegen.
 * **Ihre eigenen Dokumente.** Vorlagen kommen mit leeren Wissensdatenbanken. Es wird nichts für Sie befüllt.
 * **Wochenübersicht.** Ein Assistent je Vorlage kann zusammenstellen, was bald abläuft. Sie ist standardmäßig aus und liefert ihr Ergebnis in den Verlauf des Assistenten, nicht per E-Mail. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#wochenübersicht-automatisierungen).
 

@@ -38,4 +38,4 @@ Verlaag een regel alleen als u zeker weet dat de bevinding voor uw proces onschu
 
 De betekenis van **Fatale fout**, **Fout**, **Waarschuwing** en **Informatie** staat op [Validatie-instellingen en geaccepteerde versies](validation-setup.md#ernstniveaus) en in de kaart **Wat betekenen deze ernstgraden?** op de pagina. Een gewijzigde ernst ziet u ook in het [validatierapport](validation-report.md) in de kolom **Your organisation**.
 
-Let op: wanneer u de installatiewizard opnieuw uitvoert, [vervangt die alle handmatige ernstwijzigingen](validation-setup.md#validatie-instellingen).
+De wizard behoudt de handmatig ingestelde ernstniveaus. Controleer de versies, profielen, blokkering en meldingen voordat u opslaat. Eerdere rapporten blijven ongewijzigd. [Validatie-instellingen en geaccepteerde versies](validation-setup.md)

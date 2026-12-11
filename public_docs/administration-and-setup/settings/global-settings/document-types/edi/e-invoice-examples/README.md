@@ -1,5 +1,7 @@
 # Voorbeelden van e-facturen
 
+[E-facturen controleren met de regels van KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 {% embed url="https://youtu.be/li8KjWO18eU" %}
 DocBits EDI Configuration Guide: Structure Descriptors, Transformation & Extraction Paths
 {% endembed %}

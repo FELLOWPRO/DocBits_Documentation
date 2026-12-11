@@ -6,7 +6,11 @@ Wanneer een binnenkomende e-factuur de validatie niet doorstaat, kan DocBits de 
 
 Open de pagina via **Instellingen** → **Documentverwerking** → **E-documenten** → **Acties** (de paginatitel is **AI Workforce notificatieagenten**). De routering heeft alleen effect wanneer **Valideer binnenkomende e-facturen** is ingeschakeld en **Informeer de leverancier over de afwijzing** aan staat in de [instellingen van E-documenten](README.md).
 
-Elke blokkerende bevinding (ernst Error of Fatal) activeert precies één agent: die waarvan het prefix van de bevindingscode het specifiekst overeenkomt (het langste overeenkomende prefix). Een bevinding met de code `BR-DE-15` wordt bijvoorbeeld afgehandeld door de route voor **Duitse bedrijfsregels** (prefix `BR-DE-`). Een bevinding die met geen enkele route overeenkomt, gaat naar de standaard leveranciersmelding-agent, zodat organisaties die niets configureren de standaard leveranciers-e-mail behouden.
+DocBits kiest het langste overeenkomende voorvoegsel. Zo gaat `BR-DE-15` voor op `BR-DE-`. Zonder overeenkomst behandelt de standaardagent de melding. Drie IBAN-fouten voor dezelfde agent leveren per validatie één taak op. Een btw-fout voor een andere agent levert een aparte taak op.
+
+Afwijzen schakelt de blokkering in. Bij doorgaan blijven fouten in het rapport staan. Alleen registreren zet fouten om in waarschuwingen, behalve wanneer de controle moest stoppen. In die modus blokkeert DocBits de factuur niet en krijgt de leverancier geen melding.
+
+Bij handmatig afwijzen slaat DocBits de reden op zonder een e-mail te versturen. Controleer of de automatische validatie al een melding heeft verstuurd voordat u de leverancier benadert. [Volgende stap en een document afwijzen](validation-rules/validation-next-step-and-reject.md)
 
 ## Notificatieroutes
 
@@ -14,10 +18,10 @@ Kies wie elk type factuurprobleem afhandelt. Alles wat niet vermeld staat, gaat 
 
 | Route | Codeprefix | Bevindingen die het dekt |
 | ----- | ---------- | ------------------------ |
-| **Colombiaanse bedrijfsregels** | `BR-CO-` | Bedrijfsregelbevindingen met het prefix `BR-CO-`. |
+| **Bedrijfsregels EN 16931** | `BR-CO-` | Identificatie van de verkoper ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **Duitse bedrijfsregels** | `BR-DE-` | Duitse bedrijfsregelbevindingen van XRechnung. |
 | **IBAN / bankrekeningcontroles** | `VAL-IBAN-` | Bevindingen over betaalgegevens (IBAN-controlegetal, lengte, land). |
-| **BTW-ID-controles** | `VAL-VAT-` | Bevindingen over het formaat van het btw-nummer. |
+| **Btw** | `VAL-VAT-` | Ook beperkingen voor btw-categorieën vallen hieronder. |
 | **Al het andere** | `*` | De standaardterugval voor alles dat hierboven niet overeenkomt. |
 
 Kies voor elke route de afhandelende agent in de vervolgkeuzelijst.

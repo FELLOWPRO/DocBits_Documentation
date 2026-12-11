@@ -18,8 +18,12 @@ Ga naar **Instellingen → Documentverwerking → Documenttypen**, selecteer het
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-nl.png" alt="De schakelaars voor e-factuurvalidatie op het documenttype Factuur"><figcaption><p>Schakel e-factuurvalidatie per documenttype in of uit, met optionele leveranciersnotificatie</p></figcaption></figure>
 
-* **Valideer binnenkomende e-facturen** — de hoofdschakelaar. Wanneer **ingeschakeld** wordt elke geüploade factuur gecontroleerd aan de hand van de officiële XRechnung-regels (de KoSIT-regelset), de PDF/A-3-formaateisen van het ingesloten factuurbestand en controles van IBAN en btw-nummer, met de ernstniveaus die u op de pagina [Validatie van elektronische facturen](validation-rules/) hebt ingesteld. Ongeldige facturen worden geblokkeerd. Wanneer **uitgeschakeld** slaan facturen de e-factuurvalidatie volledig over en hebben de pagina's Validatie van elektronische facturen en Notificatierouting geen effect.
-* **Informeer de leverancier over de afwijzing** — verschijnt zodra validatie is ingeschakeld. Wanneer **ingeschakeld** leidt een afgewezen factuur tot een e-mail aan de leverancier met de ontbrekende of onjuiste velden, zodat hij de factuur opnieuw kan indienen. Wie elke bevinding ontvangt en afhandelt, configureert u op de pagina [Notificatierouting](notification-routing.md).
+* **Valideer binnenkomende e-facturen**
+
+  Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder. [E-facturen controleren met de regels van KoSIT](validation-rules/)
+* **Informeer de leverancier over de afwijzing**
+
+  Controleer deze optie ook als blokkering uitstaat. Kies onder **Acties** welke agent de melding behandelt. Bij handmatig afwijzen slaat DocBits de reden op zonder een e-mail te versturen. Controleer of de automatische validatie al een melding heeft verstuurd voordat u de leverancier benadert. [Notificatierouting](notification-routing.md)
 
 > De hier beschreven schakelaar is beschikbaar voor het documenttype **Invoice**. De tabel [Validatie voor elk documenttype](validation-rules/validation-per-document-type.md) op de pagina Validatie van elektronische facturen toont de validatiestatus per documenttype en laat beheerders ook bepalen of een mislukte controle het document blokkeert.
 

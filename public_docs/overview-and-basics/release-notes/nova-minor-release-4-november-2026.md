@@ -2,7 +2,7 @@
 
 ## 4 November 2026
 
-**NOVA N2611 availability:** Available in the sandbox since **16 October 2026**. The production release is planned for **4 November 2026**.
+NOVA also includes these features. Its sandbox has offered them since 16 October 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/en.mp4" %}
 
@@ -18,7 +18,7 @@ The snapshot identifies the builds covered by these notes. For availability in y
 
 **All former VESTA beta features are included in the NOVA sandbox as regular features.** For customers who did not use the VESTA beta, this expands the features available to their team, including **Manage Layouts**, [**Custom Validation Rules**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) and [**Transformation Rules**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/). Organisation settings, document-type switches and access permissions continue to apply.
 
-The same former beta features will become regular VESTA features with the **next VESTA hotfix, planned for** [**18 November 2026**](vesta-hotfix-18-november-2026.md). This announcement covers the former VESTA beta features; the sections below also describe further NOVA additions and improvements.
+All former VESTA beta features became standard features with V2611. Administrators can enable them in the settings for each document type. [VESTA V2611](vesta-hotfix-18-november-2026.md)
 
 ## What NOVA adds for customers
 
@@ -26,7 +26,7 @@ The comparison below covers newly available former beta features, new capabiliti
 
 | Capability                                       | VESTA baseline (including beta)                                                                                   | What customers gain with NOVA                                                                                                                                                                       |
 | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Use former beta features**                     | Features available through VESTA beta                                                                             | **Regular NOVA features:** all former VESTA beta features are included. Their regular VESTA introduction is planned for the 18 November 2026 hotfix.                                                |
+| **Use former beta features**                     | Features available through VESTA beta                                                                             | **Regular NOVA features:** all former VESTA beta features are included. |
 | **Help while validating a document**             | Settings Assistant and Header Field Check                                                                         | **New Validation Assistant:** identify blocking fields, jump to the relevant value, review suggested corrections and keep the chat in a separate window.                                            |
 | **Improve automation from everyday corrections** | Touchless Intelligence dashboard, supplier diagnosis and change proposals                                         | **New review and measurement process:** submit improvement requests, review learned rule proposals, see affected-document evidence, rank opportunities and measure results after activation.        |
 | **Understand and resolve e-invoice errors**      | E-document checks, rule catalogue and XML viewer                                                                  | **Expanded E-Invoice Validation:** reports grouped by validation level, policy controls and change history, rejection from the report and XML inspection inside supported PDF invoices.             |
@@ -106,7 +106,7 @@ The [Settings Assistant](../../administration-and-setup/settings/global-settings
 
 ## Rules and layouts: direct access and better diagnostics
 
-* **Former beta controls become regular features.** Manage Layouts, [Custom Validation Rules](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) and [Transformation Rules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) are visible in NOVA's document-type advanced settings without a beta link. Their enable switches remain under administrator control. These controls are included in the planned 18 November 2026 VESTA hotfix together with all other former VESTA beta features.
+* **Former beta controls become regular features.** Manage Layouts, [Custom Validation Rules](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) and [Transformation Rules](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) are visible in NOVA's document-type advanced settings without a beta link. Their enable switches remain under administrator control.
 * **More useful rule diagnostics.** Layout-selection rules gain a **Log execution** option. Rule search accepts rule identifiers, and opening an editor loads the current saved rule. The existing rule-execution log remains the place to review what ran.
 * **Choose and open layouts with more context.** Search target layouts, preview their content and open the target directly from a selection rule. Approval selection rules correctly accept the supported approval-layout types. Administrators also get a shortcut from document validation to that document type's layout editor.
 * **Select several condition values.** Conditions such as **is one of** support multiple selected values.
@@ -179,7 +179,7 @@ For organisations and partners using the DocBits MCP integration, NOVA adds tool
 
 ## Capabilities already present in VESTA
 
-NOVA also carries forward the functionality listed below. Where access was previously limited to VESTA beta, regular availability is part of this NOVA release and is planned for the VESTA hotfix on 18 November 2026. The list describes the earlier functionality, alongside the availability changes and enhancements explained above:
+The following features are also available in NOVA.
 
 * The original Settings Assistant, its documentation search, basic preview/confirm/undo flow and proactive email/FTP import-health warnings.
 * Fast, Full, Nexus and Auto AI tiers and the vision-mode setting.
@@ -192,7 +192,7 @@ See the [14 October VESTA hotfix](incremental-updates-14-october-2026.md), [15 S
 
 ## NOVA service versions
 
-These are the versions and deployment timestamps of the **NOVA sandbox build available on 16 October 2026**. The production release is planned for **4 November 2026**; this sandbox snapshot does not identify the final production builds. The timestamps describe individual service deployments.
+The table shows the NOVA sandbox builds from 16 October 2026. Production versions may differ.
 
 | Service            | Version   | Deployment timestamp |
 | ------------------ | --------- | -------------------- |

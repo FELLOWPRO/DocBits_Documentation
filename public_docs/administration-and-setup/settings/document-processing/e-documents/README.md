@@ -18,8 +18,12 @@ Vai a **Settings → Document Processing → Document Types**, seleziona l'icona
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-it.png" alt="Gli interruttori di convalida della fattura elettronica sul tipo di documento Fattura"><figcaption><p>Attiva o disattiva la convalida delle fatture elettroniche per tipo di documento, con notifica facoltativa al fornitore</p></figcaption></figure>
 
-* **Convalida le fatture elettroniche in entrata**: l'interruttore principale. Quando è **attivo**, ogni fattura caricata viene controllata con le regole XRechnung ufficiali (il set di regole KoSIT), i requisiti di formato PDF/A-3 del file di fattura incorporato e i controlli di IBAN e partita IVA, usando le gravità impostate nella pagina [Validazione delle fatture elettroniche](validation-rules/README.md). Le fatture non valide vengono bloccate. Quando è **disattivato**, le fatture saltano completamente la convalida delle fatture elettroniche e le pagine Validazione delle fatture elettroniche e Instradamento delle notifiche non hanno effetto.
-* **Notifica al fornitore in caso di rifiuto**: appare una volta attivata la convalida. Quando è **attivo**, una fattura rifiutata invia un'email al fornitore con l'elenco dei campi mancanti o errati così da poterla riemettere. Chi riceve e gestisce ogni risultato si configura nella pagina [Instradamento delle notifiche](notification-routing.md).
+* **Convalida le fatture elettroniche in entrata**
+
+  Se il rapporto mostra un errore ma la fattura prosegue, controlla **Blocco** per il tipo di documento. Quando è disattivato, DocBits registra l’errore e continua a elaborare la fattura. [Controllare le fatture elettroniche con le regole KoSIT](validation-rules/)
+* **Notifica al fornitore in caso di rifiuto**
+
+  Verifica questa opzione anche se il blocco è disattivato. In **Azioni** scegli l’agente che gestisce ogni segnalazione. Il rifiuto manuale salva il motivo senza inviare email. Prima di scrivere al fornitore, verifica se la convalida automatica ha già generato una notifica. [Instradamento delle notifiche](notification-routing.md)
 
 > L'interruttore descritto qui è disponibile per il tipo di documento **Invoice**. La tabella [Validazione per ogni tipo di documento](validation-rules/validation-per-document-type.md) nella pagina E-Invoice Validation mostra lo stato di validazione per tipo di documento e permette agli amministratori di decidere anche se un controllo non superato blocca il documento.
 

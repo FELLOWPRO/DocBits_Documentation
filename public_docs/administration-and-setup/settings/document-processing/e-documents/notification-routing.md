@@ -6,7 +6,11 @@ Quando una fattura elettronica in entrata non supera la validazione, DocBits pu�
 
 Aprila in **Impostazioni** → **Elaborazione documenti** → **Documenti elettronici** → **Azioni** (il titolo della pagina è **Agenti di notifica AI Workforce**). Ha effetto solo quando **Validate incoming e-invoices** e **Notify supplier on rejection** sono attivi nelle [impostazioni E-Documents](README.md).
 
-Ogni risultato bloccante (gravità errore o fatale) attiva esattamente un agente: quello il cui prefisso del codice di risultato corrisponde in modo più specifico (il prefisso corrispondente più lungo). Ad esempio, un risultato con il codice `BR-DE-15` viene gestito dalla rotta per le **regole aziendali tedesche** (prefisso `BR-DE-`). Un risultato che non corrisponde a nessuna rotta va all'agente di notifica al fornitore predefinito, così le organizzazioni che non configurano nulla mantengono l'e-mail standard al fornitore.
+DocBits sceglie il prefisso più lungo che corrisponde al codice. Per esempio, `BR-DE-15` ha la precedenza su `BR-DE-`. Senza corrispondenze interviene l’agente predefinito. Tre errori IBAN assegnati allo stesso agente generano una sola attività per convalida. Un errore IVA assegnato a un agente diverso ne genera un’altra.
+
+Il rifiuto attiva il blocco. Se prosegui, il rapporto conserva gli errori. La sola registrazione li converte in avvisi salvo quando il controllo si interrompe. In questa modalità DocBits non blocca la fattura e non avvisa il fornitore.
+
+Il rifiuto manuale salva il motivo senza inviare email. Prima di scrivere al fornitore, verifica se la convalida automatica ha già generato una notifica. [Passo successivo e rifiuto di un documento](validation-rules/validation-next-step-and-reject.md)
 
 ## Rotte di notifica
 
@@ -14,10 +18,10 @@ Scegli chi gestisce ogni tipo di problema della fattura. Tutto ciò che non è e
 
 | Rotta | Prefisso del codice | Risultati coperti |
 | ----- | ------------------- | ----------------- |
-| **Regole commerciali colombiane** | `BR-CO-` | Risultati delle regole aziendali con il prefisso `BR-CO-`. |
+| **Regole aziendali EN 16931** | `BR-CO-` | Identificazione del venditore ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **Regole commerciali tedesche** | `BR-DE-` | Risultati delle regole aziendali tedesche di XRechnung. |
 | **IBAN / assegni di conto bancario** | `VAL-IBAN-` | Risultati sui dati di pagamento (checksum IBAN, lunghezza, paese). |
-| **verifiche del codice IVA** | `VAL-VAT-` | Risultati sul formato della partita IVA. |
+| **IVA** | `VAL-VAT-` | Include anche le restrizioni sulla categoria IVA. |
 | **Tutto il resto** | `*` | Il fallback predefinito per tutto ciò che non corrisponde sopra. |
 
 Per ogni rotta, scegli l'agente responsabile dal menu a discesa.

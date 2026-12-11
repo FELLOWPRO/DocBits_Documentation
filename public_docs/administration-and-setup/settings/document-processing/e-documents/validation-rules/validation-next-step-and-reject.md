@@ -1,6 +1,6 @@
 # Passo successivo e rifiuto di un documento
 
-Dopo aver letto il [rapporto di convalida](validation-report.md), il rapporto ti dice cosa fare. Puoi anche rifiutare il documento.
+Il rifiuto manuale salva il motivo senza inviare email. Prima di scrivere al fornitore, verifica se la convalida automatica ha già generato una notifica. [Instradamento delle notifiche](../notification-routing.md)
 
 ## Cosa fare dopo
 
@@ -10,8 +10,8 @@ La **Assessment** dice in una frase se la fattura è conforme. Il blocco **Next 
 
 | Risultato | Passo successivo |
 | --- | --- |
-| Almeno un **errore** | Chiedi al mittente una fattura corretta, oppure rifiuta il documento. Una fattura corretta è un nuovo documento. |
-| Solo **avvertenze** | Puoi proseguire con il documento. |
+| Almeno un **errore** | Se hai modificato un’impostazione, riavvia l’elaborazione. Se il fornitore ha corretto la fattura, elabora il nuovo file come documento separato. |
+| Solo **avvertenze** | Se il controllo è incompleto, consulta il codice prima di chiedere una correzione. Un avviso può segnalare la mancanza delle regole. [Codici nel rapporto di convalida](validation-findings.md) |
 
 I pulsanti alla fine del rapporto:
 

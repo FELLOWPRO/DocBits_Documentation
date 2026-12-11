@@ -1,5 +1,7 @@
 # Panoramica di XRechnung
 
+[Controllare le fatture elettroniche con le regole KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 ## Introduzione
 
 XRechnung è uno standard tedesco per la fatturazione elettronica destinato alla pubblica amministrazione. Si basa sullo standard europeo EN 16931 ed esiste in due sintassi tecniche: **UBL** (Universal Business Language) e **CII** (Cross Industry Invoice). DocBits legge le fatture XRechnung, ne estrae i dati strutturati nei campi DocBits e può esportare il risultato verso i sistemi Infor. Le versioni esatte e i limiti per paese sono elencati nelle guide per paese indicate di seguito.

@@ -6,7 +6,7 @@ Questa pagina è per chi elabora le fatture. Gli amministratori impostano le reg
 
 ## Quando un documento riceve un errore
 
-Se la validazione è **on** e **blocking** per il tipo di documento, una fattura con un risultato bloccante passa allo stato **Error**. Una fattura rifiutata dal validatore stesso porta invece lo stato dedicato di validazione e-invoice, vedi [La schermata di errore per una fattura elettronica rifiutata](validation-error-screen.md). Apri il documento dal cruscotto. La vista di errore mostra l'XML a sinistra e il motivo a destra.
+Se il rapporto mostra un errore ma la fattura prosegue, controlla **Blocco** per il tipo di documento. Quando è disattivato, DocBits registra l’errore e continua a elaborare la fattura. Se il controllo è incompleto, consulta il codice prima di chiedere una correzione. Un avviso può segnalare la mancanza delle regole. [Codici nel rapporto di convalida](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-it.png" alt="La vista di errore: l'XML della fattura e il primo risultato bloccante con un passo successivo. Fattura di esempio con nomi fittizi."><figcaption><p>Schermata di errore di una fattura di esempio interamente fittizia.</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ La tabella **Result per level** mostra quanti errori, avvertenze e informazioni 
 | **Other rules** | Ulteriori regole, ad esempio le regole PEPPOL. |
 | **Value checks of DocBits** | Controlli aggiunti da DocBits, ad esempio IBAN e partita IVA. |
 
-> Per le fatture con profilo EN 16931 o EXTENDED, le regole specifiche di XRechnung vengono mostrate come **avvertenze**, non come errori.
+> Per le fatture con profilo EN 16931 o EXTENDED, le regole specifiche di XRechnung vengono mostrate come **avvertenze**, non come errori. Per MINIMUM, BASIC WL e BASIC, le violazioni delle regole aziendali EN 16931 compaiono come avvisi. Gli errori di struttura XML possono ancora bloccare la fattura.
 
 ## I risultati
 

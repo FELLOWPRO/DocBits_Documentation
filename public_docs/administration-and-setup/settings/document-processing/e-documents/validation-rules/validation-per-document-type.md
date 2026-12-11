@@ -15,11 +15,21 @@ The table has four columns: **Document Type**, **Enabled**, **Blocking** and **A
 | Switch       | What it does                                                                                                                                                                                                      |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Enabled**  | DocBits validates every incoming e-invoice of this document type and saves a [validation report](validation-report.md).                                                                                           |
-| **Blocking** | A finding that is an error stops the document. It gets the status **Error**. When blocking is off, DocBits saves the report and the document continues. You can turn **Blocking** on only when **Enabled** is on. |
+| **Blocking** | Once validation is enabled, you can stop processing when an invoice fails a business rule. Warnings alone let the invoice continue. |
 
 Both switches show **On** or **Off**. The column **Accepted Versions And Profiles** shows the accepted XRechnung versions and ZUGFeRD / Factur-X profiles that apply to the document type, as set on [Validation setup and accepted versions](validation-setup.md). If a document type has sub-type settings, the table shows the note "Subtype settings override this policy." next to it.
 
-When to change: switch **Enabled** on for document types that regularly arrive as e-invoices. Switch **Blocking** on once you trust the rules and want invalid invoices stopped before they reach your process. Risk of **Blocking**: invoices with an error are not processed until they are corrected or rejected, so start with **Blocking** off if you are unsure (see **Migration / Testing** in the setup wizard).
+## Example with a missing buyer reference
+
+An XRechnung has no buyer reference. In this example, `BR-DE-15` counts as an error and all other checks pass.
+
+| Enabled | Blocking | What happens to the invoice |
+| --- | --- | --- |
+| Off | Off | DocBits skips e-invoice validation. |
+| On | Off | The error appears in the report. Processing continues. |
+| On | On | Validation stops processing. Open the [error screen](validation-error-screen.md). |
+
+If a subtype behaves differently than expected, check its own settings first. Review the [wizard answers](validation-questions.md) too. In **Log only** mode, validation never blocks an invoice.
 
 ## Change a setting
 

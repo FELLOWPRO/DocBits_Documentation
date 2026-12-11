@@ -1,12 +1,10 @@
 # Validation report
 
-When DocBits rejects an e-invoice, you can read exactly why. The **validation report** lists every finding in plain language, tells you what to fix, and shows the next step. You open it from the document, not from the settings. The screen where you find it is described in [The error screen for a rejected e-invoice](validation-error-screen.md).
+Open the invoice on the dashboard. The report shows which rules DocBits applied and where it found problems in the XML. On the [error screen](validation-error-screen.md), select **View validation details**.
 
-This page is for people who process invoices. Administrators set up the rules on the [E-Invoice Validation](./) page and choose per document type whether a failed check blocks the invoice, see [Validation for each document type](validation-per-document-type.md).
+## Why can an invoice continue with errors?
 
-## When a document gets an error
-
-If validation is **on** and **blocking** for the document type, an invoice with a blocking finding gets the status **Error**. An invoice that the validator itself rejected carries the dedicated e-invoice validation status instead, see [The error screen for a rejected e-invoice](validation-error-screen.md). Open the document from the dashboard. The error view shows the XML on the left and the reason on the right.
+With [Blocking](validation-per-document-type.md) off, DocBits saves the report and continues processing. Check your organisation’s severity alongside the verdict. A technical failure can leave checks incomplete. See the [list of finding codes](validation-findings.md) to identify the cause.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view.png" alt="The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names."><figcaption><p>The error view: the XML of the invoice and the first blocking finding with a next step. Example invoice with fictional names.</p></figcaption></figure>
 
@@ -45,7 +43,7 @@ The table **Result per level** shows how many errors, warnings and information m
 | **Other rules**              | Further rules, for example the PEPPOL rules.            |
 | **Value checks of DocBits**  | Checks that DocBits adds, for example IBAN and VAT ID.  |
 
-> For invoices in the EN 16931 or EXTENDED profile, the XRechnung-specific rules are shown as **warnings**, not as errors.
+> For **EN 16931** and **EXTENDED**, additional XRechnung findings appear at most as warnings. For the **MINIMUM**, **BASIC WL** and **BASIC** CII profiles, DocBits treats EN 16931 business rule findings as warnings. Other checks, such as the XML structure check, can still report errors.
 
 ## The findings
 

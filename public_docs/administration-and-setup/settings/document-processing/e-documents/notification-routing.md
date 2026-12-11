@@ -2,11 +2,15 @@
 
 <figure><img src="../../../../.gitbook/assets/edoc-notification-routing-20261207.png" alt="Notification Routing page with the five notification routes, the collapsed Advanced section and the Available Agents cards"><figcaption><p>Notification Routing: routes, the Advanced section and the available agents.</p></figcaption></figure>
 
-When an incoming e-invoice fails validation, DocBits can notify the supplier about the problem. **Notification Routing** lets you decide which notification agent (an AI Workforce agent that prepares the message) handles which kind of finding, so that, for example, bank-data problems and VAT-ID problems each get a suitable message.
+When the report contains several errors, the number of notifications depends on which agents handle them.
 
 Open it under **Settings** → **Document Processing** → **E-Documents** → **Actions** (the page title is **Notification Routing**). It only takes effect when **Validate incoming e-invoices** is on and **Notify supplier on rejection** is on in the [E-Documents settings](README.md).
 
-Each blocking finding (severity error or fatal) triggers exactly one agent: the one whose finding-code prefix matches most specifically (the longest matching prefix). For example, a finding with the code `BR-DE-15` is handled by the route for **German business rules** (prefix `BR-DE-`). A finding that matches no route goes to the default supplier-notification agent, so organizations that configure nothing keep the standard supplier email.
+DocBits matches each error or fatal finding to the longest code prefix. A rule for `BR-DE-15` takes precedence over `BR-DE-`. The default agent handles unmatched codes.
+
+Each selected agent receives at most one task per validation run. Three IBAN errors routed to the Banking Bot produce one task. If a VAT error also goes to the Tax Bot, that agent gets a separate task.
+
+Review notifications even with **Blocking** off. **Log only** suppresses notifications. [Rejecting a document manually](validation-rules/validation-next-step-and-reject.md) does not itself send an email.
 
 ## Notification Routes
 
@@ -14,10 +18,10 @@ Choose who handles each kind of invoice problem. Anything not listed goes to the
 
 | Route                          | Code prefix | Findings it covers                                            |
 | ------------------------------ | ----------- | ------------------------------------------------------------- |
-| **Colombian business rules**   | `BR-CO-`    | Business-rule findings with the prefix `BR-CO-`.              |
+| **EN 16931 business rules** | `BR-CO-` | For example, [BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/) requires a seller identifier. |
 | **German business rules**      | `BR-DE-`    | German XRechnung business-rule findings.                      |
 | **IBAN / bank-account checks** | `VAL-IBAN-` | Payment-data findings (IBAN checksum, length, country).       |
-| **VAT-ID checks**              | `VAL-VAT-`  | VAT/tax-ID format findings.                                   |
+| **VAT** | `VAL-VAT-` | VAT findings, such as a reverse charge invoice excluded by your policy. |
 | **Everything else**            | `*`         | The default fallback for anything not matched above.          |
 
 For each route, pick the handling agent from the dropdown.
@@ -48,7 +52,6 @@ Check the assignment before you change it: if a route points to the wrong agent,
 {% endhint %}
 
 ## Available Agents
-
 
 <figure><img src="../../../../.gitbook/assets/einvoice-notification-agents.png" alt="Available agents registry"><figcaption><p>Read-only registry of AI Workforce agents</p></figcaption></figure>
 

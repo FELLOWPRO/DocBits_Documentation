@@ -1,6 +1,7 @@
 root: ./public_docs/
 
 redirects:
+    einvoice: administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/ksef-fa2: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/ksef.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/ksef-fa3: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/ksef.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/paraguay-dte: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/paraguay-sifen.md

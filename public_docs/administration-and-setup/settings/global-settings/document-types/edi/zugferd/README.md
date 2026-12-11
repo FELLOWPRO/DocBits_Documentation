@@ -1,5 +1,7 @@
 # ZUGFeRD Overview
 
+See [E-Invoice Validation with KoSIT rules](../../../../document-processing/e-documents/validation-rules/README.md) to find out which checks run and when an error stops processing.
+
 ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) is a German e-invoicing standard. A ZUGFeRD invoice is a PDF/A-3 file that carries its invoice data as structured XML (UN/CEFACT Cross Industry Invoice, CII) inside the PDF. Factur-X is the French counterpart and uses the same CII vocabulary.
 
 DocBits reads the embedded XML instead of interpreting the printed page. It extracts the fields, renders a readable preview and aligns the fields with your ERP export (for Infor ERP / SAP via OAGIS Business Object Documents, BOD). Use this page when you want to know which XML elements end up in which DocBits field, or when you need to adjust the mapping.

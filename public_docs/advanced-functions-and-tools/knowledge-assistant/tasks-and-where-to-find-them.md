@@ -1,10 +1,10 @@
 # Taken en waar u ze vindt
 
-Alles begint in de DocBits-client onder **Company Brain**. Het menu links toont **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** en **Settings**. U stelt vragen in **Chat**, beheert documenten in de **Knowledge Base** en een beheerder schakelt onder **Settings** brancheprofielen in. **Toolbox** en **Shared Space** worden in deze documentatie niet behandeld.
+Alles begint in de DocBits-client onder **Company Brain**. De tabbladen bovenaan tonen **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** en **Settings**. U stelt vragen in **Chat**, beheert documenten in de **Knowledge Base** en een beheerder schakelt onder **Settings** brancheprofielen in. **Toolbox** en **Shared Space** worden in deze documentatie niet behandeld.
 
-De schermen volgen de taal van uw DocBits-gebruiker. Wij hebben Engels en Duits gecontroleerd; de namen hieronder zijn de Engelse, precies zoals ze op het scherm staan. De namen van de kennisbanken en assistenten die bij een brancheprofiel horen, zijn momenteel in het Duits, ook in de Engelse interface.
+De schermen volgen de taal van uw DocBits-gebruiker. Wij hebben Engels en Duits gecontroleerd; de namen hieronder zijn de Engelse, precies zoals ze op het scherm staan. In de Nederlandse interface heten de tabbladen **Chat**, **Kennisbank**, **Agenten**, **Automatiseringen**, **Gereedschapskist**, **Gedeelde ruimte** en **Instellingen**. De namen van de kennisbanken en agents van een brancheprofiel worden aangemaakt in de taal van de persoon die het profiel inschakelt (Duits of Engels) en blijven daarna in die taal.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Menu van Company Brain met Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space en Settings, en de lege chat met het invoerveld en de agentkeuze Quick Answer"><figcaption><p>Het menu van Company Brain en een lege chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-nl.png" alt="Menu van Company Brain met Chat, Kennisbank, Agenten, Automatiseringen, Gereedschapskist, Gedeelde ruimte en Instellingen, en de lege chat met het invoerveld en de agentkeuze Standard"><figcaption><p>Het menu van Company Brain en een lege chat.</p></figcaption></figure>
 
 Kolom Status: **Available** werkt in onze tests. **Limited** werkt met de genoemde beperking. **Not available** is bewust uitgeschakeld of wordt niet aangeboden.
 
@@ -13,11 +13,11 @@ Kolom Status: **Available** werkt in onze tests. **Limited** werkt met de genoem
 | Taak | Klikpad | Wat er gebeurt | Status |
 | --- | --- | --- | --- |
 | Company Brain inschakelen | Settings → Module → Document Integration → kaart **Company Brain** (beheerder) | Het item **Company Brain** verschijnt in het linkermenu. | Available |
-| Webzoekopdrachten inschakelen (optioneel) | Settings → Module → Document Integration → kaart **Company Brain** → **Functions** → **Web search** (beheerder) | De assistent mag het openbare internet doorzoeken; elke zoektekst heeft standaard uw bevestiging nodig. Zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md). | Limited: best effort |
+| Webzoekopdrachten inschakelen (optioneel) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (beheerder) | De assistent mag het openbare internet doorzoeken; elke zoektekst heeft standaard uw bevestiging nodig. Zie [Webzoekopdrachten inschakelen en beheren](web-search-admin.md). | Limited: best effort |
 | Webzoekopdrachten in een vraag gebruiken | Company Brain → Chat → agent **Smart Reasoning** → stel een vraag waarvoor openbare informatie nodig is | De assistent stelt een zoektekst voor; u bevestigt die met **Send**, tenzij uw beheerder de bevestiging heeft uitgeschakeld. Zie [Webzoekopdrachten in de assistent gebruiken](web-search-use.md). | Limited: best effort |
-| Een brancheprofiel inschakelen | Company Brain → Settings → **Industry templates** (beheerder) | Er worden drie kennisbanken en drie assistenten aangemaakt. | Available |
-| Afstemming van maateenheden inschakelen (optioneel) | Settings → Module → Document Integration → kaart **Company Brain** → **Functions** → **Unit of measure reconcile** (beheerder) | De assistent kan verschillen in eenheid, verpakkingsgrootte, hoeveelheid en prijs van één factuur ten opzichte van order, goederenontvangst en vrachtbrief toelichten. Zie [Afstemming van maateenheden instellen](uom-reconcile-setup.md). | Limited: één factuur per vraag, alleen lezen |
-| Verwerkingstijden van facturen inschakelen (optioneel) | Settings → Module → Document Integration → kaart **Company Brain** → **Functions** → **Invoice processing times** (beheerder) | De assistent kan de verwerkingstijd van één factuur stap voor stap toelichten. Zie [Verwerkingstijden van facturen instellen](invoice-processing-times-setup.md). | Limited: één factuur per vraag |
+| Een brancheprofiel inschakelen | Company Brain → Settings → **Organisation** → **Industry templates** (beheerder) | Er worden drie kennisbanken en drie assistenten aangemaakt. | Available |
+| Afstemming van maateenheden inschakelen (optioneel) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (beheerder) | De assistent kan verschillen in eenheid, verpakkingsgrootte, hoeveelheid en prijs van één factuur ten opzichte van order, goederenontvangst en vrachtbrief toelichten. Zie [Afstemming van maateenheden instellen](uom-reconcile-setup.md). | Limited: één factuur per vraag, alleen lezen |
+| Verwerkingstijden van facturen inschakelen (optioneel) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (beheerder) | De assistent kan de verwerkingstijd van één factuur stap voor stap toelichten. Zie [Verwerkingstijden van facturen instellen](invoice-processing-times-setup.md). | Limited: één factuur per vraag |
 | Vragen waarom een factuur te laat is betaald | Company Brain → Chat → agent **Smart Reasoning** → stel de vraag met het factuurnummer of de document-ID | U krijgt de dagen per stap. Zie [Verwerkingstijden van facturen in de chat laten toelichten](invoice-processing-times.md). | Limited: geen bedragen, geen analyse over veel facturen |
 | Vragen waarom hoeveelheden of eenheden van een factuur niet overeenkomen | Company Brain → Chat → agent **Smart Reasoning** → stel de vraag met het factuurnummer, de bestandsnaam of de document-ID | U krijgt de documenten per regel, de omrekeningsfactor met zijn bron en de tolerantie. Zie [Verschillen in maateenheden in de chat laten toelichten](uom-reconcile.md). | Limited: één factuur per vraag, geen wijzigingen aan factoren |
 | Een vraag stellen | Company Brain → Chat → kies onder het invoerveld een agent → typ de vraag | U krijgt een antwoord met een bronverwijzing. | Available |
@@ -55,25 +55,25 @@ Ontbreekt het item **Company Brain** in het linkermenu, dan is de module niet in
 
 ## Een brancheprofiel inschakelen (beheerder)
 
-Open **Company Brain** → **Settings** → **Industry templates**. Er zijn profielen voor Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering en Transport. Zie [Brancheprofielen](industry-templates/README.md) voor wat elk profiel biedt.
+Open **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Er zijn profielen voor Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering, Legal and contracts en Transport. Zie [Brancheprofielen](industry-templates/README.md) voor wat elk profiel biedt.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, tabblad Industry templates: acht kaarten, elk gemarkeerd als On, met 3 agents en 3 knowledge bases en een knop Switch off"><figcaption><p>Het tabblad Industry templates met alle acht profielen ingeschakeld.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-nl.png" alt="Company Brain Instellingen, sectie Industriële sjablonen: negen kaarten, elk met 3 agenten en 3 kennisbanken en een knop Inschakelen"><figcaption><p>De sectie Industriële sjablonen met de negen profielen.</p></figcaption></figure>
 
-1. Open de kaart van uw branche en schakel die in. De kaart toont dan "On" en "3 agents · 3 knowledge bases".
+1. Zoek de kaart van uw branche en kies **Inschakelen**. De kaart toont dan "On" en "3 agents · 3 knowledge bases".
 2. Upload documenten naar de kennisbanken.
 3. Kies **Switch off** om het profiel uit te schakelen. De assistenten verdwijnen; kennisbanken en documenten blijven. Opnieuw inschakelen maakt geen dubbelen aan.
 
-Alleen beheerders zien het tabblad **Industry templates**. Leden zonder beheerdersrechten gebruiken Chat en de bestaande assistenten. **Settings** bevat ook de tabbladen **Assistant**, **Chat history**, **Memory** en **Models**; die worden hier niet behandeld.
+Alleen beheerders zien het tabblad **Organisation** met **Industry templates**. Leden zonder beheerdersrechten gebruiken Chat en de bestaande assistenten. **Settings** bevat ook de tabbladen **Assistant**, **Chat history**, **Memory** en **Models**; die worden hier niet behandeld.
 
 ## Een vraag stellen en de bron openen
 
 Open **Chat**. Onder het invoerveld toont de knop de gekozen agent; **Quick Answer** is de standaard. Kies onder **Custom Agents** een agent om een assistent van een brancheprofiel te gebruiken. De kennisbanken van die assistent verschijnen dan als chips boven het invoerveld. Typ uw vraag en verstuur die. [De juiste agent kiezen](choose-the-right-agent.md) legt uit hoe de ingebouwde agents verschillen.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="De agentkeuze onder de chatinvoer met de kop Select Agent en de lijst met Custom Agents"><figcaption><p>Kies een agent: eerst de ingebouwde agents, daarna de eigen agents van uw profielen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-nl.png" alt="De agentkeuze onder de chatinvoer met de kop Selecteer agent, de ingebouwde agenten en de eigen agents van de profielen"><figcaption><p>Kies een agent: eerst de ingebouwde agents, daarna de eigen agents van uw profielen.</p></figcaption></figure>
 
 Elk antwoord met een herkomstplaats toont onder de tekst een bronverwijzing. Een klik opent het voorbeeld rechts. Dat toont het document, de bijbehorende kennisbank en de pagina waar het antwoord is gevonden. PDF, gescande PDF, Word, Markdown en tekst toonden in onze tests de plaats waar het antwoord is gevonden.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="Chatantwoord op een vraag over een wijzigingsopdracht met de extra hoeveelheid en de eenheidsprijs, en een bronverwijzing onder de tekst"><figcaption><p>Een antwoord met zijn bronverwijzing.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-nl.png" alt="Chatantwoord op een vraag over een wijzigingsopdracht met de extra hoeveelheid en de eenheidsprijs, en een bronverwijzing onder de tekst"><figcaption><p>Een antwoord met zijn bronverwijzing.</p></figcaption></figure>
 
 * **Excel:** Het bestand opent, maar de rij wordt niet gemarkeerd. Het voorbeeld meldt "Could not pinpoint the cited passage; the original is open".
 * **Afbeeldingen en foto's:** Het voorbeeld toont de afbeelding. De tekst erin is niet bevestigd ("exact text not confirmed").
@@ -84,7 +84,7 @@ Elk antwoord met een herkomstplaats toont onder de tekst een bronverwijzing. Een
 
 De kennisbank toont zijn documenten in een lijst met naam, tags en status. **Add Document** opent een menu met **Upload Document**, **Upload Folder** en **Online Edit**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="Lijst met kennisbanken met op elke kaart een beschrijving en het aantal documenten"><figcaption><p>De kennisbanken van uw organisatie.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-nl.png" alt="Lijst met kennisbanken met op elke kaart een beschrijving en het aantal documenten"><figcaption><p>De kennisbanken van uw organisatie.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Documentlijst van een kennisbank met het geopende menu Add Document met Upload Document, Upload Folder en Online Edit"><figcaption><p>Het menu Add Document.</p></figcaption></figure>
 
@@ -174,13 +174,13 @@ Elk document kan maximaal 20 eigen velden hebben (weergegeven als "20/20"). Een 
 ## Wiki, kennisgrafiek en galerij
 
 * **Gallery** (tabblad naast **Documents**): toont afbeeldingen die **in documenten zijn ingebed** (bijvoorbeeld in PDF of Word), mits de beeldverwerking aan staat. Foto's die apart worden geüpload, verschijnen daar niet; ze worden met tekstherkenning gelezen en zijn beschikbaar voor vragen. De beschrijvingen van de afbeeldingen waren in onze tests leeg ("No caption").
-* **Wiki en kennisgrafiek:** een grafiekassistent noemt voor een document de gerelateerde documenten met bronnen, bijvoorbeeld welke rapporten naar een vrachtbrief verwijzen. Wij hebben dit getest op een aparte demokennisbank, nog niet op de brancheprofielen. Beschouw het als gebouwd, maar nog niet end-to-end getest.
+* **Wiki en kennisgrafiek:** de agent **Knowledge Graph Expert** noemt de gerelateerde documenten met bronnen, bijvoorbeeld welke rapporten naar een vrachtbrief verwijzen. Het brancheprofiel Legal and contracts bouwt een grafiek voor zijn kennisbank **Contracts and amendments**. Zie [Kennisgrafiek](knowledge-graph.md).
 
 ## Wekelijks overzicht (Automations)
 
-**Automations** toont per brancheprofiel één wekelijks schema ("Every Mon at 07:00"). Elk schema begint als **Paused**. De assistent erachter stelt samen wat volgens uw documenten binnenkort verloopt, met de herkomstplaats en een opmerking als een datum ontbreekt. In onze tests liep het overzicht bij handmatig starten in alle acht branches succesvol.
+**Automations** toont per brancheprofiel één wekelijks schema ("Every Mon at 07:00"). Elk schema begint als **Paused**. De assistent erachter stelt samen wat volgens uw documenten binnenkort verloopt, met de herkomstplaats en een opmerking als een datum ontbreekt. In onze tests liep het overzicht bij handmatig starten in acht van de negen branches succesvol.
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Lijst Automations met acht wekelijkse schema's, elk Every Mon at 07:00 en gemarkeerd als Paused"><figcaption><p>De wekelijkse schema's van de brancheprofielen, allemaal gepauzeerd.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-nl.png" alt="Lijst Automatiseringen met wekelijkse schema's, elk Elke ma om 07:00 en gemarkeerd als Gepauzeerd"><figcaption><p>De wekelijkse schema's van de brancheprofielen, allemaal gepauzeerd.</p></figcaption></figure>
 
 Beperkingen: het resultaat verschijnt in de geschiedenis van de assistent; er is geen e-mailverzending. Starten vanuit het scherm **Automations** hebben wij niet apart getest. Wij hebben het resultaat gecontroleerd op succes en vorm, niet elke regel op juistheid.
 

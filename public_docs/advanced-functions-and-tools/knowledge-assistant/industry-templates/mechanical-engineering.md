@@ -8,21 +8,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity (Duits: Technische Dokumentation und Konformität)
+* Service, spare parts and faults (Duits: Service, Ersatzteile und Störungen)
+* Suppliers, purchasing and quality records (Duits: Lieferanten, Einkauf und Qualitätsnachweise)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation (Duits: Konformitäts-Assistent Maschinenverordnung)
+* Service assistant spare parts and faults (Duits: Service-Assistent Ersatzteile und Störungen)
+* Weekly deadline and certificate overview (Duits: Wöchentliche Frist- und Zertifikatsübersicht)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

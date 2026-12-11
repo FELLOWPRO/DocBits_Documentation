@@ -14,21 +14,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Lieferanten und Rückverfolgung
-* Spezifikationen und Kennzeichnung
-* Qualitätssystem und HACCP
+* Suppliers and traceability (Duits: Lieferanten und Rückverfolgung)
+* Specifications and labelling (Duits: Spezifikationen und Kennzeichnung)
+* Quality system and HACCP (Duits: Qualitätssystem und HACCP)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* Rückruf- und Rückverfolgungs-Assistent
-* Spezifikations- und Allergen-Assistent
-* Wöchentliche Zertifikats- und Auditfristen
+* Recall and traceability assistant (Duits: Rückruf- und Rückverfolgungs-Assistent)
+* Specification and allergen assistant (Duits: Spezifikations- und Allergen-Assistent)
+* Weekly certificate and audit deadlines (Duits: Wöchentliche Zertifikats- und Auditfristen)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

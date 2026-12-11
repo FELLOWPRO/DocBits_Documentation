@@ -2,7 +2,7 @@
 
 Company Brain is een **onderzoekshulpmiddel met bronnen**. Het vindt wat in uw documenten staat en toont waar. Het vervangt noch de controle aan de bron noch een professionele, juridische of kwaliteitsbeslissing. Met name voor chemie, life sciences en gevaarlijke stoffen geldt: **open de bron en lees de passage zelf voordat u een beslissing neemt.**
 
-Onze tests gebruikten verzonnen, korte en schone demodocumenten (30 per branche, acht branches). De meeste liepen in november 2026 op een aparte testinstallatie. Op de huidige ontwikkelomgeving hebben wij daarnaast de schermen, één voorbeeldvraag met bronvoorbeeld, de brancheprofielen en de documentlijst gecontroleerd. Het verwijderen van documenten, rollen, de scheiding van organisaties en de verwerking van uploads zijn daar niet opnieuw getest. Hoe goed de assistent met uw documenten werkt, kan alleen een pilot met uw eigen documenten laten zien.
+Onze tests gebruikten verzonnen, korte en schone demodocumenten (30 per branche in acht branches; tien testcontracten voor Legal and contracts). De meeste liepen in november 2026 op een aparte testinstallatie. Op de huidige ontwikkelomgeving hebben wij daarnaast de schermen, één voorbeeldvraag met bronvoorbeeld, de brancheprofielen en de documentlijst gecontroleerd. Het verwijderen van documenten, rollen, de scheiding van organisaties en de verwerking van uploads zijn daar niet opnieuw getest. Hoe goed de assistent met uw documenten werkt, kan alleen een pilot met uw eigen documenten laten zien.
 
 Gebruikte labels hieronder:
 
@@ -93,9 +93,9 @@ Vragen over de verwerkingslocatie, het gebruikte taalmodel en verwerkersovereenk
 | Op het scherm kunnen documenten niet tussen kennisbanken worden verplaatst; tussen mappen binnen één kennisbank wel. | Known limitation |
 | De kopie van een kennisbank heeft dezelfde naam als het origineel. | Known limitation |
 | DocBits-documenten (facturen, pakbonnen, contracten) als kennisbron zonder opnieuw uploaden (**From DocBits**): de overdracht is via de interface voor ontwikkelaars geverifieerd en het selectiepaneel bestaat. Wij hebben via het paneel geen documenten toegevoegd. Iedereen die de kennisbank kan openen, kan de toegevoegde inhoud lezen. | Known limitation |
-| Het wekelijkse overzicht (Automations) staat standaard uit, levert zijn resultaat in de geschiedenis van de assistent en verstuurt geen e-mail. In de tests liep het bij handmatig starten in alle acht branches. | Proven in test |
+| Het wekelijkse overzicht (Automations) staat standaard uit, levert zijn resultaat in de geschiedenis van de assistent en verstuurt geen e-mail. In de tests liep het bij handmatig starten in acht van de negen branches. | Proven in test |
 | Hulpmiddelen waarvoor u zich bij een externe dienst moet aanmelden, kunnen in Company Brain momenteel niet worden aangemeld. | Known limitation |
-| Wiki en kennisgrafiek zijn getest op een aparte demokennisbank, niet op de brancheprofielen. | Known limitation |
+| De kennisgrafiek is onderdeel van het brancheprofiel Legal and contracts. Ze is getest op aparte demokennisbanken; voor de tien testcontracten van het profiel bestaan verwachte resultaten, maar nog geen afgeronde acceptatierun. | Known limitation |
 
 ## Responstijden
 

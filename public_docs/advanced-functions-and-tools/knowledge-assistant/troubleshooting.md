@@ -21,6 +21,7 @@ De meeste problemen lost u op met **Rebuild Document** (het document opnieuw ver
 | Symptoom | Oorzaak (kort) | Actie |
 | --- | --- | --- |
 | Het antwoord is "niet in de documenten" hoewel u het document kent | Het document is nog niet Completed, is verwijderd, of het nummer in uw vraag wijkt af. De assistent haalt vergelijkbare nummers niet door elkaar. | Controleer de status, kopieer het nummer exact uit het document en stel de vraag opnieuw. |
+| Het antwoord zegt dat het een nummer of naam die in het document staat **niet kan verifiëren** | Het document is onvolledig geïndexeerd, of de vraag doorzocht alle kennisbanken in plaats van die waarin het document staat. | Kies de kennisbank met **@**, kies daarna **Rebuild Document** en stel de vraag opnieuw. Zie [Kennisbanken: wat wordt gelezen en hoe u vraagt](knowledge-bases-and-search.md). |
 | Een geldigheidsvraag ("Is … nog geldig?") eindigt met "To be clarified" of "Not unambiguous" in plaats van Ja of Nee | Het document noemt een verstreken geldig-tot-datum, maar bevat zelf de aantekening "geldig". Het antwoord blijft dan vaag. | Voeg toe: **"Antwoord met ja of nee en noem de geldig-tot-datum."** Met deze formulering gaf de assistent in de gecontroleerde gevallen een duidelijk Nee met de datum. |
 | Een antwoord heeft geen aanklikbare bronverwijzing | In zeldzame afzonderlijke gevallen was de waarde juist, maar ontbrak de verwijzing. | Stel de vraag opnieuw of voeg toe "Noem de bron." Controleer de waarde altijd in het document. |
 | Een paginanummer bij een lang document is één pagina verschoven | In één testrun noemde het antwoord pagina 8; de passage stond op pagina 7. | Open altijd het voorbeeld en bevestig de pagina daar. |
@@ -32,7 +33,7 @@ De meeste problemen lost u op met **Rebuild Document** (het document opnieuw ver
 
 | Symptoom | Oorzaak (kort) | Actie |
 | --- | --- | --- |
-| Het tabblad **Industry templates** ontbreekt in Settings | U bent geen beheerder. Alleen beheerders zien het tabblad. | Vraag uw beheerder het profiel in te schakelen. |
+| Het tabblad **Organisation** met **Industry templates** ontbreekt in Settings | U bent geen beheerder. Alleen beheerders zien het tabblad. | Vraag uw beheerder het profiel in te schakelen. |
 | Het profiel is ingeschakeld, maar de assistenten ontbreken in Chat | U bent aangemeld bij een andere organisatie, of het profiel is uitgeschakeld met **Switch off**. Profielen gelden per organisatie; assistenten verdwijnen bij uitschakelen, documenten blijven. | Controleer de organisatie rechtsboven en controleer of de kaart onder **Industry templates** "On" toont. |
 | Uploaden, bewerken, verwijderen en downloaden worden niet aangeboden | Uw rol is Viewer. | Vraag uw beheerder uw rol te wijzigen in Contributor. |
 

@@ -10,8 +10,8 @@ Het hier beschreven gedrag hebben wij op 28 november 2026 gemeten op onze DocBit
 
 ## Inschakelen
 
-1. Open **Settings** → **Module** → **Document Integration**.
-2. Open de kaart **Company Brain** en ga naar **Functions**.
+1. Open **Company Brain** → **Settings** en kies het tabblad **Organisation**. Alleen beheerders zien dit tabblad.
+2. Scrol naar **Functions**.
 3. Schakel **Invoice processing times** in.
 
 De instelling geldt voor de hele organisatie. In de Duitse interface heet de schakelaar **Rechnungs-Durchlaufzeiten**; de naam in de Nederlandse interface is niet gecontroleerd.

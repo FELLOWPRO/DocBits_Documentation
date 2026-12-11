@@ -4,6 +4,8 @@
 
 From OCR and IDP to business logic, approvals and Advanced Workflows: discover the evolution of DocBits.
 
+**[Video library · Browse all videos in the player](video-library.md)**
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/marketing/make-room-for-ambition/2026-11-07/v4/en.mp4" %}
 
 _90 seconds · English · FullHD · From OCR and IDP to automation_

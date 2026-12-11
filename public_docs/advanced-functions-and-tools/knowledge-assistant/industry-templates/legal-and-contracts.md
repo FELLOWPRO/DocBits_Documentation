@@ -4,11 +4,11 @@ Testen Sie den Fristenwächter mit dem fiktiven Beratungsvertrag BV-2026-061. Er
 
 [Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
 
-## Welche Verträge enden bald?
+## Wann bleibt die Frist leer?
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/de.mp4" %}
 
-[Film mit deutschen Untertiteln · 1:29 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.mp4)
+[Film mit deutschen Untertiteln · 1:33 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/de.mp4)
 
 [Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
 

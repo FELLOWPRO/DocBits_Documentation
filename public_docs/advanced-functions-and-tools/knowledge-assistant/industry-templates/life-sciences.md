@@ -4,11 +4,11 @@ Der Bericht AB-2606-5182 trägt den Status „gültig“. Fragen Sie im Chat nac
 
 [Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
 
-## Ist der Auditbericht noch gültig?
+## Als gültig markiert und doch abgelaufen?
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/de.mp4" %}
 
-[Film mit deutschen Untertiteln · 1:27 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.mp4)
+[Film mit deutschen Untertiteln · 1:31 Min.](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/de.html) · [Video herunterladen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/de.mp4)
 
 [Eigene Wissensdatenbank einrichten](../set-up-a-knowledge-base.md) · [Agenten einrichten](../agents.md) · [Alle neun Branchenfilme](README.md)
 

@@ -4,7 +4,7 @@
 
 [Vom Chat zur Wochenliste mit RAG, Wiki, Graph und eigenem Agenten – Film und drei Übungsdateien](../README.md)
 
-[Alle neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v1/de.html)
+[Einstieg und neun Branchenfilme mit deutschen Untertiteln ansehen](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v2/de.html)
 
 ## Vom Einzelfall zur regelmäßigen Prüfung
 
@@ -24,15 +24,15 @@ Alle Beispiele verwenden fiktive Dokumente. Der Film zu Recht und Verträgen zei
 
 | Branche | Typische Dokumente | Film mit Untertiteln |
 | --- | --- | --- |
-| [Bau, Gebäude und Energie](construction.md) | Bauverträge, Nachträge, Bautagebücher, Energieausweise | [Was steht im Bauvertrag?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v1/de.html) |
-| [Handel](trade.md) | Lieferverträge, Artikelstammdaten, Reklamationen, Lieferantenzertifikate | [Wie viele Stück sind im Karton?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v1/de.html) |
-| [Lebensmittel und Getränke](food.md) | Lieferantenzertifikate, Spezifikationen, CCP-Protokolle, Wareneingänge | [Welche Fassung zählt beim Audit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v1/de.html) |
-| [Transport, Zoll und Luftfahrtteile](transport.md) | Frachtbriefe, Zollanmeldungen, Freigabebescheinigungen | [Wo steht der Schadenvermerk?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v1/de.html) |
-| [Maschinen- und Anlagenbau](mechanical-engineering.md) | Wartungspläne, Ersatzteillisten, Lieferantenvereinbarungen | [Wann kommt das Ersatzteil?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v1/de.html) |
-| [Elektro und Industriegüter](electrical.md) | Prüfzeugnisse, Garantiebedingungen, Serviceberichte | [Welches Zeugnis passt?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v1/de.html) |
-| [Recht und Verträge](legal-and-contracts.md) | Verträge und Nachträge, Kündigungen, Vertragsmuster, Richtlinien | [Welche Verträge enden bald?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v1/de.html) |
-| [Chemie](chemicals.md) | Sicherheitsdatenblätter, Chargenzertifikate, Prüfberichte, Spezifikationen | [Welcher Messwert stimmt?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v1/de.html) |
-| [Life Sciences](life-sciences.md) | Auditberichte, Qualitätsvereinbarungen, Leitlinienauszüge, Lieferantendokumente | [Ist der Auditbericht noch gültig?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v1/de.html) |
+| [Bau, Gebäude und Energie](construction.md) | Bauverträge, Nachträge, Bautagebücher, Energieausweise | [Zwei Vertragsstrafen für denselben Tag?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-construction/v2/de.html) |
+| [Handel](trade.md) | Lieferverträge, Artikelstammdaten, Reklamationen, Lieferantenzertifikate | [Wie können bei zehn Kartons 390 Stück fehlen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-trade/v2/de.html) |
+| [Lebensmittel und Getränke](food.md) | Lieferantenzertifikate, Spezifikationen, CCP-Protokolle, Wareneingänge | [97,5 oder 78,6 Prozent im Audit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-food/v2/de.html) |
+| [Transport, Zoll und Luftfahrtteile](transport.md) | Frachtbriefe, Zollanmeldungen, Freigabebescheinigungen | [Zwei Wörter im Frachtbrief](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-transport/v2/de.html) |
+| [Maschinen- und Anlagenbau](mechanical-engineering.md) | Wartungspläne, Ersatzteillisten, Lieferantenvereinbarungen | [Drei oder 18 Tage Lieferzeit?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-mechanical-engineering/v2/de.html) |
+| [Elektro und Industriegüter](electrical.md) | Prüfzeugnisse, Garantiebedingungen, Serviceberichte | [Gleiche Schmelze, zwei Messwerte](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-electrical/v2/de.html) |
+| [Recht und Verträge](legal-and-contracts.md) | Verträge und Nachträge, Kündigungen, Vertragsmuster, Richtlinien | [Wann bleibt die Frist leer?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-legal-and-contracts/v2/de.html) |
+| [Chemie](chemicals.md) | Sicherheitsdatenblätter, Chargenzertifikate, Prüfberichte, Spezifikationen | [Dieselbe Charge, fast 50 % mehr Wasser?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-chemicals/v2/de.html) |
+| [Life Sciences](life-sciences.md) | Auditberichte, Qualitätsvereinbarungen, Leitlinienauszüge, Lieferantendokumente | [Als gültig markiert und doch abgelaufen?](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-life-sciences/v2/de.html) |
 
 ## Was alle Vorlagen gemeinsam haben
 

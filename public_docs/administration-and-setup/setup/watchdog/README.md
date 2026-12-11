@@ -1,5 +1,17 @@
 # WatchDog
 
+**Qué es WatchDog y dónde se ejecuta**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part1/v1/es.mp4" %}
+
+**Cómo funciona y en qué se diferencia de la nube**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part2/v1/es.mp4" %}
+
+**El recorrido de un documento por el sistema**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-overview-part3/v1/es.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-overview-es.svg" alt="WatchDog: supervisión de carpetas, procesamiento en DocBits y destinos de exportación."><figcaption><p>WatchDog: supervisión de carpetas, procesamiento en DocBits y destinos de exportación.</p></figcaption></figure>
 
 **WatchDog** es un servicio local basado en Windows que supervisa carpetas locales en busca de documentos entrantes, los carga en la nube de DocBits para su procesamiento y exporta los documentos terminados de vuelta a carpetas locales o a sistemas ERP.

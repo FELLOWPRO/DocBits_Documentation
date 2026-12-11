@@ -1,10 +1,10 @@
-# VESTA Versão de novembro V2611
+# VESTA · Versão de novembro V2611
 
 ## 18 de novembro de 2026
 
-> **ID da versão:** V2611 · **Canal de lançamento:** VESTA · **Estado:** Planeado · **Sandbox:** 4 de novembro de 2026 · **Produção:** 18 de novembro de 2026.
+> **ID da versão:** V2611 · **Canal de lançamento:** VESTA · **Estado:** Publicada · **Sandbox:** 4 de novembro de 2026 · **Produção:** 18 de novembro de 2026.
 
-O próximo hotfix da VESTA integra **todas as funcionalidades anteriormente disponíveis como beta na VESTA no conjunto de funcionalidades regulares da VESTA**. Estas funcionalidades já estão disponíveis no [ambiente de testes da NOVA](nova-minor-release-4-november-2026.md#former-vesta-beta-features-included-in-nova); a entrada da NOVA em produção está prevista para **4 de novembro de 2026**.
+Desde a V2611, todas as antigas funcionalidades beta da VESTA integram a versão normal. Os administradores podem ativá-las nas definições de cada tipo de documento.
 
 ## O que muda para a sua equipa
 
@@ -14,8 +14,8 @@ O próximo hotfix da VESTA integra **todas as funcionalidades anteriormente disp
 
 | Lançamento | Disponibilidade das ex-funcionalidades beta do VESTA |
 | --- | --- |
-| **NOVA N2611** | Disponível no ambiente de testes desde 16 de outubro de 2026; entrada em produção prevista para 4 de novembro de 2026. |
-| **VESTA V2611 — hotfix de 18 de novembro de 2026** | Disponível no ambiente de testes a partir de 4 de novembro de 2026; introdução planeada no conjunto de funcionalidades regular da VESTA a 18 de novembro de 2026. |
+| **[NOVA N2611](nova-minor-release-4-november-2026.md)** | A NOVA também inclui estas funcionalidades, disponíveis no seu ambiente de testes desde 16 de outubro de 2026. |
+| **VESTA V2611** | 18 de novembro de 2026 · Publicada |
 
 ## Guias para configurar regras
 
@@ -25,6 +25,4 @@ O próximo hotfix da VESTA integra **todas as funcionalidades anteriormente disp
 
 [Ver todos os vídeos de funcionalidades](nova-minor-release-4-november-2026.md#watch-the-feature-videos), incluindo layouts, Touchless Intelligence, Validação de Faturas Eletrónicas e a série de seis partes da AI Table.
 
-Esta pré-visualização anuncia a implementação das antigas funcionalidades beta da VESTA. As [notas de lançamento da NOVA](nova-minor-release-4-november-2026.md) também descrevem adições e melhorias adicionais da NOVA. As versões de serviço e quaisquer correções adicionais para o hotfix da VESTA serão listadas quando os detalhes do lançamento forem finalizados.
-
-Consulte o [mais recente hotfix da VESTA lançado — 14 de outubro de 2026](incremental-updates-14-october-2026.md) e a [visão geral do lançamento](README.md).
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · [Notas de versão](README.md)

@@ -12,15 +12,34 @@ Faça perguntas sobre os documentos da sua organização e abra os excertos cita
 
 Os administradores podem ativar o Company Brain em **Definições → Módulos → Integração de documentos**. As equipas podem organizar documentos em bases de conhecimento, partilhar fontes e utilizar agentes para questões recorrentes.
 
+Quando está ativo, o grafo de conhecimento relaciona, por exemplo, um fornecedor, um artigo e os respetivos certificados. A equipa pode reunir estes documentos numa base de conhecimento e atribuí-los a um agente para verificações periódicas. O administrador escolhe os modelos e as funções disponíveis. A aplicação Web 11.55.6 inclui a interface Company Brain 0.10.23. A lista de serviços não indica uma versão separada do servidor Company Brain.
+
 [Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
 
-* **Touchless Intelligence.** Veja por que motivo um documento exigiu intervenção manual. Filtre por fornecedor, período ou tipo de documento e abra os documentos em causa num painel lateral.
-* **Fluxos de trabalho.** Pesquise os registos pelo ID do documento, abra-os numa janela separada e adicione notas aos cartões do fluxo.
-* **Ordens de compra e faturas eletrónicas.** Compare o PDF com os dados da encomenda lado a lado. As regras e os scripts também podem verificar o conteúdo original da fatura eletrónica.
+### Do relatório Touchless Intelligence aos documentos
+
+Selecione um motivo de intervenção manual, o período e o tipo de documento. Ao abrir **Documentos**, o painel lateral mantém visíveis o motivo, a área, a contagem e os filtros. Pesquise um fornecedor para verificar se o problema se repete em vários documentos. Quando existe uma proposta de alteração, o detalhe mostra o problema e uma pré-visualização. A aplicação de uma seleção editada continua em teste.
+
+### Fluxos de trabalho, pedidos de informação e exportações
+
+* **Localizar um fluxo.** Pesquise o registo pelo ID do documento e abra-o noutra janela para manter o painel visível. As notas dos cartões dão contexto à equipa no passo relevante. Falta confirmar que a nota se mantém depois de guardar e voltar a abrir.
+* **Reiniciar fluxos em curso.** Selecione um ou mais documentos e escolha os fluxos a reiniciar. A janela de seleção foi testada. A execução, as permissões e o registo continuam por verificar.
+* **Pedir informações em falta.** Com *Pending Input*, o destinatário responde enquanto o documento permanece em modo de leitura. O documento regressa depois à equipa. Este percurso foi testado no ambiente de testes. O correio eletrónico, os lembretes e o fim do prazo continuam por verificar.
+* **Repetir um destino de exportação.** Se o arquivo aceitar o documento mas o ERP o rejeitar, a repetição deve enviá-lo apenas para o ERP. A alteração está nas versões candidatas. Falta um teste integral com uma falha parcial.
+
+### Ordens de compra, faturas eletrónicas e encomendas de venda
+
+* **Conferir as linhas.** O PDF e os dados da encomenda têm deslocamento independente. Em ecrãs estreitos, o PDF aparece por cima dos dados. Uma definição por tipo de documento limita a seleção às linhas que permitem correspondência, com a opção de mostrar todas. Foi testada a seleção predefinida. Falta o teste completo com o filtro ativo.
+* **Identificar a origem de um valor.** O histórico de um campo do cabeçalho pode indicar quando o valor veio da extração, de uma regra, de um script ou dos dados mestre. Algumas sequências continuam em análise. Os scripts podem ler o conteúdo eletrónico original, incluindo dados ausentes da representação visual da fatura. A seleção do campo nos editores de regras continua em verificação.
+* **Criar uma encomenda de venda a partir de texto.** O DocNet aceita o texto da encomenda como entrada. Uma exportação para o Infor M3 foi concluída no ambiente de testes. Os restantes testes de aceitação e outros destinos ERP continuam em aberto.
 
 ## Melhorias
 
 O editor de esquemas permite anular, refazer e pré-visualizar alterações. As exportações do painel utilizam os formatos de número e de data do Excel para facilitar os cálculos e a ordenação.
+
+* **Esquemas e definições.** A lista de esquemas permite abrir um esquema existente sem criar outro. O assistente indica quem desativou uma definição e quando, se o histórico contiver esses dados.
+* **eDocs e contas de correio.** Os formatos eletrónicos estão agrupados por país, com pré-visualização de XML, JSON e PDF. O ecrã de edição de uma conta OAuth permite substituir o segredo do cliente. O ecrã foi verificado. Falta testar uma importação após a substituição.
+* **Live Testing.** Importe um modelo de teste JSON no navegador com sessão iniciada ou inicie uma execução por MCP. Depois de eliminar, anular ou reordenar passos gravados, a numeração corresponde ao registo de execução.
 
 ## Desempenho
 
@@ -28,14 +47,49 @@ A aplicação obtém os dados das subscrições uma vez por sessão e carrega os
 
 Num ensaio com um documento sintético de 10,02 MB no ambiente de testes, a preparação dos dados demorou **menos 54,8%**. A poupança total depende do tamanho do documento, das regras e da carga do sistema.
 
+* **Arranque.** Duas sessões novas no ambiente de testes efetuaram um pedido de dados da subscrição cada uma. Oito pedidos medidos demoraram entre 50 e 118 ms, com uma média de 77,9 ms. O saldo é carregado ao abrir a vista de consumo.
+* **Gravação de documentos.** No teste acima, a preparação passou de 84,6–93,7 ms para 36,9–41,0 ms. Em 762 gravações observadas não houve erros de limpeza dos dados. A invalidação seletiva da cache foi confirmada em quatro instâncias da API.
+* **Processamento paralelo.** A API agrupa consultas de nomes alternativos nos dados mestre e de regras de validação. O ajuste automático da capacidade considera as tarefas pendentes de prioridade normal. A reparação do índice de pesquisa continua após o primeiro lote e ignora organizações com pesquisa vetorial desativada. O impacto em produção poderá ser medido após a implementação.
+
 ## Correções de erros
 
 * Nas faturas CII, os acréscimos ao preço são incluídos nos encargos de cada linha e no total de encargos do cabeçalho.
 * A opção de divisão por código de barras ou QR mantém-se depois de recarregar a página. A lista do filtro de responsáveis já não regressa ao início ao deslocar-se para baixo.
 * Uma nova importação de uma encomenda de grande dimensão preserva as respetivas linhas. Quando um fluxo atinge o limite de aninhamento, é apresentada a razão da paragem.
 
+* **Extração e correspondência.** Um tempo limite temporário ao ler a estrutura de extração desencadeia nova tentativa. Uma tolerância de quantidade recebida como texto já não bloqueia a exportação. Em pré-produção, a mesma encomenda com 7 000 linhas foi importada duas vezes sem perda de linhas.
+* **Painel e fornecedores.** Uma ligação direta abre o registo do fluxo mesmo que o documento não apareça nos resultados visíveis. A criação de fornecedores continua acessível após a remoção de um campo personalizado antigo. As tarefas respeitam a ordem local do dia e do mês.
+* **Relatórios e exportação.** A taxa de diagnóstico Touchless usa os totais completos do servidor. Uma mensagem explica o bloqueio da exportação duplicada no caso testado. A exportação em lote do painel liberta o bloqueio antes do limite de tempo. Numa versão anterior do ambiente de testes, 472 execuções em oito horas decorreram sem exceder esse limite.
+
 ## A versão em números
 
-De 17 de novembro a 11 de dezembro, os históricos de versões abrangeram 1 804 pedidos de integração, incluindo 53 do pacote Company Brain. Os 16 repositórios de serviços registaram um aumento líquido de 12 864 definições de testes. Foram registados 1 855 novos identificadores de casos de teste e pelo menos 486 712 execuções automatizadas no ambiente de testes, incluindo repetições em diferentes versões.
+* **1 804 pull requests associadas à versão**, de 17 de novembro a 11 de dezembro às 18h05 CET. Destas, 1 751 dizem respeito aos 16 serviços e 53 ao novo pacote Company Brain. Os 17 repositórios registaram 4 679 integrações no total, incluindo trabalho fora das versões comparadas.
+* **15 392 definições de teste adicionadas e 2 528 removidas**, um aumento líquido de 12 864 nos 16 repositórios. Em 594 relatórios distintos foram identificados 1 855 novos identificadores de casos de teste documentados e 9 097 passos com resultado.
+* **Pelo menos 486 712 execuções automatizadas** produziram um resultado nos ambientes de testes da UE e dos EUA. Houve 480 502 resultados positivos e 6 210 falhas. Outras 7 701 execuções foram ignoradas. Os números incluem repetições em várias versões. Em 49 561 execuções com resultado, a revisão ou a árvore de ficheiros coincidiu com a de uma versão candidata.
+
+As verificações finais incluem as permissões do segundo nível de aprovação, a repetição de uma exportação parcialmente bem-sucedida, o processamento OCR e a ativação do Company Brain com acesso às fontes separado por organização.
+
+## Versões em produção e no ambiente de testes a 11 de dezembro
+
+Ambos os ambientes indicam 15/15 serviços carregados. O Ideas indica também uma versão, sem indicador de estado. No Auth Bridge, só diferem os marcadores de versão e de implementação. As 53 PR do Company Brain somam-se às linhas da tabela.
+
+| Componente | Produção | Candidata no ambiente de testes | PR da versão |
+|---|---|---|---:|
+| API Service | 12.83.695.6 | 14.0.70 | 699 |
+| Auth Bridge | 0.5.16.1 | 0.5.16 | 1 |
+| Auth Service | 1.78.137 | 1.94.34 | 104 |
+| Autoaccounting Service | 1.21.33 | 1.27.11 | 37 |
+| Barcode Service | 1.18.42 | 1.23.16 | 29 |
+| Docflow Service | 2.10.94 | 2.22.34 | 85 |
+| Docnet Service | 1.56.43 | 1.62.19 | 32 |
+| Email Service | 1.41.61 | 1.49.20 | 42 |
+| Extraction Service | 1.55.133.3 | 1.71.32 | 63 |
+| FTP Service | 1.32.65 | 1.41.9 | 34 |
+| Fulltext Service | 1.42.88 | 1.52.33 | 90 |
+| Ideas Service | 0.3.18 | 0.3.21 | 3 |
+| OCR Service | 1.10.46 | 1.16.17 | 61 |
+| Operator Service | 1.42.38 | 1.48.11 | 43 |
+| Pomatch Service | 1.59.104 | 1.73.19 | 75 |
+| Web App | 11.35.2.3 | 11.55.6 | 353 |
 
 [Notas de versão](README.md) · [VESTA · Versão de novembro V2611](vesta-hotfix-18-november-2026.md)

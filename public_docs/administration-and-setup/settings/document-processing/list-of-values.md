@@ -82,6 +82,7 @@ Use **Import CSV** to add or update many entries in the selected list at once, i
 
 - The first line names the columns. Names are not case-sensitive and the order does not matter.
 - `value` is required. Add at least one language column using the language codes `en-us`, `de`, `fr`, `es-es`, `it`, `nl` or `zh`. A `synonyms` column is optional.
+- `sub_organization` is optional: the sub-organization the entry belongs to, given as its **name** (not case-sensitive) or as its **UUID**, as shown under **Settings → Organization & Access → Sub-Organizations**. An empty cell, or a file without the column, uses the sub-organization selected in the import dialog; without a selection the entry belongs to the whole organization. A value that matches no sub-organization of your organization, or a name that two of them share, rejects the whole file.
 - Only filled cells are written. An empty cell, or a language column that is missing from the file, leaves the existing label in that language unchanged, so a one-language file never removes labels in other languages.
 - Entries that already exist in the list are updated instead of duplicated; the same value must not appear twice in one file.
 - A value can have at most 100 characters and a label at most 255 characters.

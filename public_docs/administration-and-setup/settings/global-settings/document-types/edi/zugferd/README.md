@@ -1,5 +1,7 @@
 # ZUGFeRD 概览
 
+[使用 KoSIT 规则验证电子发票](../../../../document-processing/e-documents/validation-rules/README.md)
+
 ZUGFeRD（Zentraler User Guide des Forums elektronische Rechnung Deutschland）是一种德国电子发票标准。ZUGFeRD 发票是一个 PDF/A-3 文件，其发票数据以结构化 XML（UN/CEFACT 跨行业发票，CII）的形式嵌入 PDF 中。Factur-X 是法国的对应标准，使用相同的 CII 词汇。
 
 DocBits 读取嵌入的 XML，而不是解读打印页面。它提取字段、渲染可读的预览，并将字段与您的 ERP 导出对齐（对于 Infor ERP / SAP，通过 OAGIS 业务对象文档 BOD）。当您想了解哪些 XML 元素进入哪个 DocBits 字段，或需要调整映射时，请使用本页。

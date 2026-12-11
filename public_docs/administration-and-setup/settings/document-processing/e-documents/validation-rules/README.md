@@ -4,7 +4,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/en.mp4" %}
 
-**电子发票验证**页面用于控制 DocBits 如何验证收到的电子发票，使违反标准的发票不会在不知不觉中进入您的记账流程。该功能基于官方 **KoSIT XRechnung + ZUGFeRD** 规则集，以及 DocBits 的额外检查，并允许您为所在组织调整每条规则的严重级别。在**设置 → 文档处理 → 电子文档 → 电子发票验证**下打开（早期称为 _验证规则_）。侧边栏组**电子文档**还包含**行动**和**税法映射**。
+如果报告中有错误，发票却仍在继续处理，请检查该文档类型的**阻塞**开关。关闭此开关后，DocBits 会记录错误并继续处理发票。
+
+[按文档类型验证](validation-per-document-type.md) · [验证报告中的错误代码](validation-findings.md)
+
+## 使用 KoSIT 规则验证电子发票
+
+对于 XRechnung，DocBits 使用 [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung) 提供的 XML 架构和业务规则检查 UBL 或 CII 文件。除了欧洲标准 EN 16931 的要求，还会检查德国的特定要求，例如买方参考号（`BR-DE-15`）。
+
+对于 ZUGFeRD 和 Factur-X，DocBits 还会检查 PDF 格式和 XML 的嵌入方式。没有嵌入发票 XML 的扫描件按普通 PDF 处理。您的组织还可以设置 IBAN 校验条件和金额舍入容差。
+
+**设置 → 文档处理 → 电子文档 → 电子发票验证**
+
+启用阻塞之前，请在测试环境中准备一张正确的发票和一份带有错误的副本。测试时请关闭供应商通知。对比两份报告，并确认验证使用的规则版本。
+
+[验证向导中的十二个问题](validation-questions.md) · [通知路由](../notification-routing.md)
+
+如果报告显示 `BR-CO-26`，请在 XML 中查找卖方标识符。如果标识符只出现在 PDF 页面上，请让供应商将其补充到 XML 中，再重新发送发票。
+
+[验证报告](validation-report.md)
 
 该页面有两个选项卡：**规则和政策**（所有设置）和**变更日志**（谁更改了什么）。只有组织管理员可以更改这些设置。
 

@@ -1,5 +1,7 @@
 # XRechnung 概览
 
+[使用 KoSIT 规则验证电子发票](../../../../document-processing/e-documents/validation-rules/README.md)
+
 XRechnung 是面向公共行政机构的德国电子发票标准。它基于欧洲标准 EN 16931，有两种技术语法：**UBL**（通用商业语言）和 **CII**（跨行业发票）。DocBits 读取 XRechnung 发票，将其结构化数据提取到 DocBits 字段中，并可将结果导出到 Infor 系统。各国的具体版本和限制列于下方的国家指南中。
 
 ## 本文档中的 XRechnung 版本

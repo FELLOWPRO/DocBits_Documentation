@@ -38,4 +38,4 @@
 
 **致命错误**、**错误**、**警告** 和 **信息** 的含义，请参阅[验证设置和接受的版本](validation-setup.md#severities)以及页面上的 **这些严重程度意味着什么？** 卡片。更改后的严重级别也会显示在[验证报告](validation-report.md)的 **Your organisation** 列中。
 
-注意：再次运行设置向导会[替换所有手动更改的严重级别](validation-setup.md#validation-setup)。
+向导会保留手动调整的严重级别。保存前请核对版本、规范配置、阻塞和通知设置。已保存的报告不会改变。 [验证设置和已接受的版本](validation-setup.md)

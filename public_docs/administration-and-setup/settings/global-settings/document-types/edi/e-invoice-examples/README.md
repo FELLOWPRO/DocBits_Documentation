@@ -1,5 +1,7 @@
 # 电子发票示例
 
+[使用 KoSIT 规则验证电子发票](../../../../document-processing/e-documents/validation-rules/README.md)
+
 本页面展示电子发票在 DocBits 处理并导出到目标系统后的样子：文档管理系统（IDM）、Infor ERP / SAP 和 Infor M3。下面的每种格式都提供可下载的示例输入文件以及结果的截图。这些截图是来自外部系统的历史示例；其界面语言和布局可能与您的安装不同，而您自己的字段取决于您的导出配置。有关 XRechnung CII 格式的字段映射，请参阅 [XRechnung 概览](../xrechnung/README.md)。
 
 {% embed url="https://youtu.be/li8KjWO18eU" %}

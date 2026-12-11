@@ -6,7 +6,7 @@
 
 ## 文档出现错误时
 
-如果该文档类型的验证已**启用**且设为**阻塞**，那么出现阻止处理的校验问题的发票状态会变为**Error**。被校验器本身拒绝的发票则带有专门的电子发票校验状态，参见[被拒绝电子发票的错误界面](validation-error-screen.md)。从仪表板打开文档。错误视图左侧显示 XML，右侧显示原因。
+如果报告中有错误，发票却仍在继续处理，请检查该文档类型的**阻塞**开关。关闭此开关后，DocBits 会记录错误并继续处理发票。 如果验证未完成，请先查看代码，再决定是否需要供应商更正发票。警告也可能表示缺少规则。 [验证报告中的错误代码](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-zh.png" alt="错误视图：发票的 XML 和带有下一步的第一个阻止性校验问题。示例发票使用虚构名称。"><figcaption><p>完全虚构的示例发票错误界面。</p></figcaption></figure>
 
@@ -45,7 +45,7 @@
 | **Other rules**              | 其他规则，例如 PEPPOL 规则。            |
 | **Value checks of DocBits**  | DocBits 添加的检查，例如 IBAN 和 VAT ID。  |
 
-> 对于使用 EN 16931 或 EXTENDED 规范配置的发票，XRechnung 专用规则会显示为**warnings**，而非错误。
+> 对于使用 EN 16931 或 EXTENDED 规范配置的发票，XRechnung 专用规则会显示为警告。 对于 MINIMUM、BASIC WL 和 BASIC，违反 EN 16931 业务规则会显示为警告。XML 结构错误仍可能导致处理停止。
 
 ## 校验问题
 

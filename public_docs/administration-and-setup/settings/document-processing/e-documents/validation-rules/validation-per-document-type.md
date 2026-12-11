@@ -15,11 +15,19 @@ De tabel heeft vier kolommen: **Documenttype**, **Ingeschakeld**, **Blokkeren** 
 | Schakelaar | Wat hij doet |
 | --- | --- |
 | **Ingeschakeld** | DocBits valideert elke binnenkomende e-factuur van dit documenttype en slaat een [validatierapport](validation-report.md) op. |
-| **Blokkeren** | Een bevinding die een fout is, stopt het document. Het krijgt de status **Fout**. Als blokkeren uit staat, slaat DocBits het rapport op en gaat het document verder. U kunt **Blokkeren** alleen inschakelen als **Ingeschakeld** aan staat. |
+| **Blokkeren** | Een fout in een bedrijfsregel stopt de verwerking. Alleen waarschuwingen blokkeren de factuur niet. |
 
 Beide schakelaars tonen **Aan** of **Uit**. De kolom **Geaccepteerde Versies En Profielen** toont de geaccepteerde XRechnung-versies en ZUGFeRD- / Factur-X-profielen die voor het documenttype gelden, zoals ingesteld bij [Validatie-instellingen en geaccepteerde versies](validation-setup.md). Heeft een documenttype instellingen voor subtypen, dan toont de tabel ernaast de opmerking "Subtype-instellingen hebben voorrang op dit beleid.".
 
-Wanneer wijzigen: schakel **Ingeschakeld** in voor documenttypen die regelmatig als e-factuur binnenkomen. Schakel **Blokkeren** in zodra u de regels vertrouwt en ongeldige facturen wilt tegenhouden voordat ze uw proces bereiken. Risico van **Blokkeren**: facturen met een fout worden pas verwerkt nadat ze zijn gecorrigeerd of afgewezen; begin dus met **Blokkeren** uit als u twijfelt (zie **Migratie / Testen** in de installatiewizard).
+Neem een XRechnung waarin alleen de referentie van de koper ontbreekt (`BR-DE-15`). Verschilt het resultaat per subtype, controleer dan eerst de instellingen van dat subtype.
+
+| **Ingeschakeld** | **Blokkeren** | Resultaat |
+| --- | --- | --- |
+| Nee | Nee | DocBits slaat de validatie van de e-factuur over. |
+| Ja | Nee | De fout staat in het rapport en de verwerking gaat door. |
+| Ja | Ja | Een fout in een bedrijfsregel stopt de verwerking. Alleen waarschuwingen blokkeren de factuur niet. |
+
+[De twaalf vragen van de validatiewizard](validation-questions.md)
 
 ## Een instelling wijzigen
 

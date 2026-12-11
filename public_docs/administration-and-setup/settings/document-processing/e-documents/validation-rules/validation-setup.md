@@ -2,7 +2,7 @@
 
 Op deze pagina leest u over de installatiewizard, de geaccepteerde XRechnung-versies en de geaccepteerde ZUGFeRD- / Factur-X-profielen van de pagina [Validatie van elektronische facturen](./) (**Instellingen → Documentverwerking → E-documenten → Validatie van elektronische facturen**, tabblad **Regels en beleid**). Alleen organisatiebeheerders kunnen deze instellingen wijzigen.
 
-Met deze kaarten bepaalt u **welke e-facturen u überhaupt accepteert** en **hoe streng DocBits ze beoordeelt**. Door dit één keer, aan het begin, te doen voorkomt u beide uitersten: facturen afwijzen van leveranciers die u wilt behouden, of facturen doorlaten die uw proces niet aankan.
+[De twaalf vragen van de validatiewizard](validation-questions.md)
 
 ## Validatie-instellingen
 
@@ -14,16 +14,16 @@ In de stap **Instellen** kiest u een van vijf snelprofielen:
 
 | Snelprofiel | Zakelijke situatie | Wat het instelt |
 | --- | --- | --- |
-| **B2G — Overheidscurator** | U ontvangt XRechnung-facturen als Duitse overheidsinstantie. | Strengste controles, accepteert XRechnung-versies 2.2 en nieuwer en alleen het profiel XRECHNUNG, blokkeert ongeldige facturen en meldt dit aan de leverancier. |
-| **B2B binnenlands — Standaard Duitse B2B** (**Standaard**) | Gewone zakelijke facturen (B2B) in Duitsland. | Standaard ernstniveaus (KoSIT-standaard), accepteert XRechnung 2.x en nieuwer en de profielen die aan EN 16931 voldoen, blokkeert niet. |
+| **B2G — Overheidscurator** | U ontvangt XRechnung-facturen als Duitse overheidsinstantie. | XRechnung 2.2, 2.3, 3.0 · XRECHNUNG. Blokkering en meldingen staan aan. |
+| **B2B binnenlands — Standaard Duitse B2B** (**Standaard**) | Gewone zakelijke facturen (B2B) in Duitsland. | XRechnung 2.0–2.3, 3.0 · BASIC, EN 16931, EXTENDED, XRECHNUNG. Blokkering staat uit. |
 | **B2B EU grensoverschrijdend** | Facturen van leveranciers in andere EU-landen. | Strengere identificatie- en belastingcontroles, soepelere bankcontroles (niet-Duitse IBAN's), blokkeert niet. |
-| **Migratie / Testen** | U begint met e-facturen en wilt dat leveranciers zich aanpassen zonder dat u facturen kwijtraakt. | Elke overtreding is alleen een waarschuwing, er wordt niets geblokkeerd. |
+| **Migratie / Testen** | U begint met e-facturen en wilt dat leveranciers zich aanpassen zonder dat u facturen kwijtraakt. | Bekijk het rapport terwijl de verwerking doorgaat. |
 | **Op maat — beantwoord gedetailleerde vragen** | Geen van de bovenstaande past. | Begint bij de basis van B2B binnenlands en leidt u door gedetailleerde vragen (documentformaat, bankgegevens, belasting, identificatie, gedrag). |
 
 In de stap **Beoordeling** ziet u wat de validator na het opslaan afdwingt: de regelcategorieën, de geaccepteerde versies en profielen en het blokkeer- en notificatiegedrag. Selecteer **Opslaan en toepassen** om het te activeren.
 
 {% hint style="warning" %}
-De wizard doet meer dan ernstniveaus instellen. Hij **vervangt ook de geaccepteerde versies en profielen, de blokkeerinstelling en de instelling voor leveranciersnotificatie**, en hij **vervangt elke handmatige ernstwijziging** die u in de [regeltabel](validation-rule-severities.md) hebt aangebracht. DocBits toont een waarschuwing voordat u opslaat. Noteer eerst uw handmatige wijzigingen als u ze wilt kunnen herstellen. Reeds opgeslagen [validatierapporten](validation-report.md) blijven ongewijzigd.
+De wizard behoudt de handmatig ingestelde ernstniveaus. Controleer de versies, profielen, blokkering en meldingen voordat u opslaat. Eerdere rapporten blijven ongewijzigd. [Ernst van regels](validation-rule-severities.md)
 {% endhint %}
 
 Twijfelt u, begin dan met **B2B binnenlands — Standaard Duitse B2B** (het blokkeert niets) en schakel **Blokkeren** later per documenttype in, zie [Validatie voor elk documenttype](validation-per-document-type.md).
@@ -35,12 +35,11 @@ De kaart **Geaccepteerde XRechnung-versies** toont de XRechnung-versies. Elke ve
 <figure><img src="../../../../../.gitbook/assets/einvoice-setup-versions-20261207-nl.png" alt="De kaart Validatie-instellingen en de kaart Geaccepteerde XRechnung-versies met de selectievakjes per versie"><figcaption><p>Geaccepteerde XRechnung-versies.</p></figcaption></figure>
 
 * **Doel:** versies weren die uw proces of ERP niet aankan of die verouderd zijn.
-* **Effect:** een factuur waarvan de versie niet is aangevinkt, wordt vóór elke andere controle afgewezen met de bevindingscode `VAL-VERSION-NOT-ALLOWED`. Deze controle geldt voor het documenttype Invoice.
-* **Vergelijking:** versies worden vergeleken op hoofd- en subversienummer (bijvoorbeeld 3.0). Een XRechnung-factuur vermeldt het patchnummer niet; door `3.0.2` aan te vinken accepteert u dus ook facturen van de 3.0-familie.
+* `VAL-VERSION-NOT-ALLOWED`. Selecteer de versies van uw leveranciers. Bij een uitgesloten versie stopt de validatie vóór de schemacontrole.
+* Met `3.0.2` selecteert u ook de versiefamilie `3.0`.
 * **Alles accepteren:** accepteert elke versie, ook versies die later worden toegevoegd. Dit wordt direct opgeslagen, zonder **Opslaan**. Dit is de standaard als u nooit een beleid hebt ingesteld.
 * **Minstens één item:** een lege selectie kunt u niet opslaan. Wilt u alles accepteren, gebruik dan **Alles accepteren**.
-* **Previewversies** zoals 4.0 Preview worden getoond, maar niet aangevinkt. Vink ze alleen aan voor tests met leveranciers die de nieuwe versie al sturen.
-* **Risico:** verwijdert u een versie die een leverancier nog stuurt, dan worden zijn facturen afgewezen. Controleer uw leveranciersbestand voordat u een **huidige** versie uitvinkt.
+* Gebruik 4.0 Preview alleen voor tests. Bij `VAL-VERSION-NO-BUNDLE` heeft DocBits het schema en de bedrijfsregels niet gecontroleerd. [Codes in het validatierapport](validation-findings.md)
 
 ## Geaccepteerde ZUGFeRD- / Factur-X-profielen
 
@@ -55,7 +54,7 @@ De kaart **Geaccepteerde ZUGFeRD / Factur-X profielen** werkt als de versiekaart
 | **EXTENDED** | Standaard plus uitbreidingen. |
 | **XRECHNUNG (CIUS)** | De Duitse variant voor de overheid. |
 
-Een document dat een profiel buiten uw selectie opgeeft, wordt afgewezen met `VAL-PROFILE-NOT-ALLOWED`. Gewone XRechnung-UBL-bestanden worden hierdoor niet getroffen. Selecteer **Alles accepteren** of vink de profielen aan en selecteer **Opslaan**. Accepteer de profielen die uw leveranciers daadwerkelijk sturen en die uw proces aankan. De profielen met de badge **niet EN 16931** bevatten niet alle gegevens van de Europese standaard; documenten in deze profielen moeten mogelijk handmatig worden aangevuld.
+Een uitgesloten profiel levert `VAL-PROFILE-NOT-ALLOWED` op. De keuze geldt niet voor XRechnung UBL.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-profiles-20261207-nl.png" alt="De kaart Geaccepteerde ZUGFeRD / Factur-X profielen met de selectievakjes per profiel"><figcaption><p>Geaccepteerde ZUGFeRD- en Factur-X-profielen.</p></figcaption></figure>
 
@@ -66,7 +65,7 @@ Elke validatieregel heeft een **ernst** die bepaalt wat er gebeurt wanneer de re
 | Ernst | Effect |
 | --- | --- |
 | **Fatale fout** | Stopt de validatie onmiddellijk. Er wordt geen verdere controle uitgevoerd. Of het document wordt geblokkeerd, hangt ook af van de instelling **Blokkeren** van het documenttype. |
-| **Fout** | Het document wordt afgewezen. Andere bevindingen van hetzelfde document worden nog steeds getoond en de leverancier wordt gemeld als dat is ingeschakeld. Staat **Blokkeren** voor het documenttype uit, dan wordt het document niet gestopt. |
+| **Fout** | Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder. |
 | **Waarschuwing** | Verschijnt in het validatierapport, maar het document gaat normaal door de verwerking. |
 | **Informatie** | Alleen ter informatie vastgelegd. Het document wordt niet afgewezen of geblokkeerd. |
 

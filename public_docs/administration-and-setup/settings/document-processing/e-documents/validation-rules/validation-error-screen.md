@@ -1,10 +1,6 @@
 # Het foutscherm voor een afgewezen e-factuur
 
-Deze pagina is voor iedereen die facturen verwerkt; beheerders gebruiken haar om te zien wat hun gebruikers zien wanneer een controle mislukt. Ze staat hier omdat de inhoud afhangt van de validatie-instellingen van het documenttype.
-
-Wanneer u een onjuiste e-factuur uploadt, raakt DocBits die niet kwijt. Het document krijgt de status **Error** en het foutscherm vertelt u wat er mis is, waar en wat u daarna kunt doen. Deze pagina toont twee voorbeelden: een XML-bestand dat niet goed gevormd is en een factuur die een bedrijfsregel schendt.
-
-> Een factuur krijgt alleen de status **Error** wanneer validatie **on** staat en **blocking** is voor het documenttype. Zie [Validatie voor elk documenttype](validation-per-document-type.md).
+Zoek de code in het rapport en open de aangegeven regel in het XML-bestand. Los leesfouten eerst op, want die kunnen verdere controles verhinderen. [Codes in het validatierapport](validation-findings.md)
 
 Een e-factuur die de validator heeft afgewezen, draagt zijn eigen e-factuurvalidatiestatus in plaats van een gewone **Error**. De statusbadge op het dashboard voegt een tooltip toe die zegt waarom het document stopte, zodat u een afgewezen factuur bij het filteren van de documentlijst van andere fouten kunt onderscheiden. Het foutscherm en het rapport hieronder zijn voor beide gevallen gelijk.
 
@@ -17,7 +13,7 @@ Een leverancier stuurt een XML-bestand waarin een sluittag niet overeenkomt met 
 Het scherm heeft twee kanten:
 
 * **Links: het XML-bestand.** DocBits toont het bestand met regelnummers. De regel met het probleem is rood gemarkeerd. Met de knoppen boven het bestand kopieert u de XML of opent u die in een nieuw tabblad.
-* **Rechts: de uitleg.** De kaart **Rejected by** noemt de controle die het bestand heeft gestopt (hier **L1 · Well-formedness**) en de regelcode (hier `XML-PARSE`). Daaronder ziet u een titel (_Het XML-bestand is niet correct opgebouwd_), een korte uitleg en het blok **Next step**.
+* `XML-PARSE`. Controleer regel en kolom. Laat de afzender een onjuiste XML-tag corrigeren.
 
 Selecteer **View validation details** om het volledige [validatierapport](validation-report.md) te openen.
 
@@ -40,8 +36,7 @@ Niet elke fout is een afwijzing. Kan de validator het bestand helemaal niet leze
 Dit is een technische fout, geen oordeel over de factuur:
 
 * DocBits markeert het document niet als afgewezen.
-* Een herstart kan slagen, omdat de oorzaak in het lezen van het bestand kan liggen. Kies **Restart Processing** voordat u de afzender om een nieuwe factuur vraagt.
-* Verschijnt na een herstart dezelfde code opnieuw, stuur het bestand en de code dan naar uw administrator.
+* Start de verwerking opnieuw bij een vermoedelijk tijdelijke storing. Vraag bij een beschadigd bestand om een nieuwe kopie.
 
 ## Het vak Next step en de knoppen
 
@@ -60,8 +55,8 @@ Selecteer **Show technical details** op de kaart voor de ruwe technische informa
 
 ## Wat u daarna doet
 
-* **Fouten:** vraag de afzender om een gecorrigeerde factuur, of [wijs het document af](validation-next-step-and-reject.md). Een gecorrigeerde factuur is een nieuw document.
-* **Alleen waarschuwingen:** het document wordt niet geblokkeerd. U kunt doorgaan.
+* Start de verwerking opnieuw als u een instelling hebt gewijzigd. Verwerk een gecorrigeerde factuur van de leverancier als een nieuw document.
+* Bekijk bij een onvolledige controle eerst de code voordat u om een correctie vraagt. Een waarschuwing kan betekenen dat er regels ontbreken.
 
 ## Gerelateerde pagina's
 

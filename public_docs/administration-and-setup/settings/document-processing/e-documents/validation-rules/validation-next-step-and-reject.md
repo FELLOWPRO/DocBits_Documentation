@@ -1,6 +1,6 @@
 # Volgende stap en een document afwijzen
 
-Nadat u het [validatierapport](validation-report.md) hebt gelezen, vertelt het rapport u wat u moet doen. U kunt het document ook afwijzen.
+Bij handmatig afwijzen slaat DocBits de reden op zonder een e-mail te versturen. Controleer of de automatische validatie al een melding heeft verstuurd voordat u de leverancier benadert. [Notificatierouting](../notification-routing.md)
 
 ## Wat u hierna doet
 
@@ -10,8 +10,8 @@ Het blok **Assessment** zegt in één zin of de factuur conform is. Het blok **N
 
 | Resultaat | Volgende stap |
 | --- | --- |
-| Minstens één **fout** | Vraag de afzender om een gecorrigeerde factuur, of wijs het document af. Een gecorrigeerde factuur is een nieuw document. |
-| Alleen **waarschuwingen** | U kunt met het document doorgaan. |
+| Minstens één **fout** | Start de verwerking opnieuw als u een instelling hebt gewijzigd. Verwerk een gecorrigeerde factuur van de leverancier als een nieuw document. |
+| Alleen **waarschuwingen** | Bekijk bij een onvolledige controle eerst de code voordat u om een correctie vraagt. Een waarschuwing kan betekenen dat er regels ontbreken. [Codes in het validatierapport](validation-findings.md) |
 
 De knoppen aan het einde van het rapport:
 

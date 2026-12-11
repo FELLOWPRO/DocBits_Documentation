@@ -6,7 +6,7 @@ Deze pagina is bedoeld voor mensen die facturen verwerken. Beheerders stellen de
 
 ## Wanneer een document een fout krijgt
 
-Als validatie **on** staat en **blocking** is voor het documenttype, krijgt een factuur met een blokkerende bevinding de status **Error**. Een factuur die de validator zelf heeft afgewezen, draagt in plaats daarvan de eigen e-factuurvalidatiestatus, zie [Het foutscherm voor een afgewezen e-factuur](validation-error-screen.md). Open het document vanuit het dashboard. De foutweergave toont links de XML en rechts de reden.
+Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder. Bekijk bij een onvolledige controle eerst de code voordat u om een correctie vraagt. Een waarschuwing kan betekenen dat er regels ontbreken. [Codes in het validatierapport](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-nl.png" alt="De foutweergave: de XML van de factuur en de eerste blokkerende bevinding met een volgende stap. Voorbeeldfactuur met fictieve namen."><figcaption><p>Foutscherm van een volledig fictieve voorbeeldfactuur.</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ De tabel **Result per level** toont hoeveel fouten, waarschuwingen en informatie
 | **Other rules** | Andere regels, bijvoorbeeld de PEPPOL-regels. |
 | **Value checks of DocBits** | Controles die DocBits toevoegt, bijvoorbeeld IBAN en btw-nummer. |
 
-> Bij facturen met het profiel EN 16931 of EXTENDED worden de XRechnung-specifieke regels getoond als **waarschuwingen**, niet als fouten.
+> Bij facturen met het profiel EN 16931 of EXTENDED worden de XRechnung-specifieke regels getoond als **waarschuwingen**, niet als fouten. Bij MINIMUM, BASIC WL en BASIC verschijnen overtredingen van de EN 16931-bedrijfsregels als waarschuwingen. Fouten in de XML-structuur kunnen de factuur nog wel blokkeren.
 
 ## De bevindingen
 

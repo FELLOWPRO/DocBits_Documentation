@@ -2,7 +2,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/nl.mp4" %}
 
-De pagina **Validatie van elektronische facturen** bepaalt hoe DocBits binnenkomende e-facturen valideert, zodat facturen die de standaard schenden niet ongemerkt in uw boekingsproces terechtkomen. De pagina is gebaseerd op de officiële regelset **KoSIT XRechnung + ZUGFeRD** plus aanvullende DocBits-controles, en laat u de ernst van elke regel voor uw organisatie aanpassen. Open haar via **Instellingen → Documentverwerking → E-documenten → Validatie van elektronische facturen** (eerder _Validation Rules_ genoemd). De zijbalkgroep **E-documenten** bevat ook **Acties** en **Toewijzing van belastingcodes**.
+Gaat de verwerking door terwijl het rapport een fout vermeldt? Controleer **Blokkeren** voor het documenttype. Als deze optie uitstaat, slaat DocBits de fout op en gaat de factuur verder.
+
+[Validatie voor elk documenttype](validation-per-document-type.md) · [Codes in het validatierapport](validation-findings.md)
+
+## E-facturen controleren met de regels van KoSIT
+
+Bij een XRechnung controleert DocBits het XML-bestand in UBL of CII met de schema’s en regels van [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung). Naast de Europese norm EN 16931 gelden Duitse eisen, zoals de referentie van de koper (`BR-DE-15`).
+
+Bij ZUGFeRD en Factur-X controleert DocBits ook het PDF-formaat en hoe het XML-bestand is ingesloten. Een gescande PDF zonder factuur-XML volgt de gewone PDF-verwerking. Uw organisatie kan ook controles instellen voor IBAN en afronding.
+
+**Instellingen → Documentverwerking → E-documenten → Validatie van elektronische facturen**
+
+Probeer in een testomgeving een correcte factuur en een kopie met een fout voordat u de blokkering inschakelt. Schakel meldingen aan leveranciers uit voor de test. Vergelijk de rapporten en controleer welke versie van de regels is gebruikt.
+
+[De twaalf vragen van de validatiewizard](validation-questions.md) · [Notificatierouting](../notification-routing.md)
+
+Zoek bij `BR-CO-26` de identificatie van de verkoper in het XML-bestand. Staat die alleen op de PDF, vraag de leverancier dan de gegevens aan de XML toe te voegen en de factuur opnieuw te sturen.
+
+[Validatierapport](validation-report.md)
 
 De pagina heeft twee tabbladen: **Regels en beleid** (alle instellingen) en **Wijzigingslogboek** (wie wat heeft gewijzigd). Alleen organisatiebeheerders wijzigen deze instellingen.
 

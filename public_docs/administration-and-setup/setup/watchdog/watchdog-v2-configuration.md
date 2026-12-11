@@ -1,5 +1,21 @@
 # Configuração do WatchDog
 
+**Configuração V2 antiga e configuração V3 atual**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part1/v1/pt.mp4" %}
+
+**Importar um arquivo V2 e criar uma configuração de importação**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part2/v1/pt.mp4" %}
+
+**Mapeamento BOD, sobreposições e configurações de exportação**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part3/v1/pt.mp4" %}
+
+**Como o WatchDog busca e recarrega a configuração**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-configuration-management-part4/v1/pt.mp4" %}
+
 Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Todas as configurações são gerenciadas diretamente em **Configurações → Sistema e Administração → Watchdog**.
 
 <figure><img src="../../../.gitbook/assets/watchdog-configuration-pt.svg" alt="Configuração do WatchDog: funções dos quatro separadores."><figcaption><p>Configuração do WatchDog: funções dos quatro separadores.</p></figcaption></figure>
@@ -7,6 +23,18 @@ Este guia explica como configurar o serviço WatchDog no aplicativo DocBits. Tod
 ---
 
 ## 1. Aba General
+
+**A ideia, a aba General e os comandos**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-remote-management-part1/v1/pt.mp4" %}
+
+**Reinício, atualização e como os comandos viajam**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-remote-management-part2/v1/pt.mp4" %}
+
+**Regras de segurança, arquivos de reinício e trilha de auditoria**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-remote-management-part3/v1/pt.mp4" %}
 
 A aba General oferece instruções de configuração, links de download e opções de atualização.
 
@@ -23,6 +51,18 @@ WatchDog.exe -api YOUR_API_KEY
 ```
 
 ### 1.2 Agenda de atualização automática
+
+**De onde vêm as atualizações e o canal de lançamento**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-auto-update-part1/v1/pt.mp4" %}
+
+**Atualizações automáticas e manuais, passo a passo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-auto-update-part2/v1/pt.mp4" %}
+
+**Verificação de integridade, reversão e após a atualização**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-auto-update-part3/v1/pt.mp4" %}
 
 | Opção | Intervalo |
 | :--- | :--- |
@@ -41,6 +81,22 @@ Crie e gerencie configurações de importação e exportação. Todas as configu
 
 ### 2.1 Configurações de importação
 
+**Configurar uma importação e como o WatchDog percebe os arquivos**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-import-part1/v1/pt.mp4" %}
+
+**Arquivos completos, novas tentativas e tipos de arquivo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-import-part2/v1/pt.mp4" %}
+
+**Arquivos Infor BOD e para onde vão depois**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-import-part3/v1/pt.mp4" %}
+
+**Verificações de pastas e resumo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-import-part4/v1/pt.mp4" %}
+
 Defina onde o WatchDog monitora a chegada de novos documentos.
 
 <figure><img src="../../../.gitbook/assets/watchdog_v2_02.png" alt="Configuração de importação do WatchDog"><figcaption></figcaption></figure>
@@ -54,6 +110,22 @@ Defina onde o WatchDog monitora a chegada de novos documentos.
 | **Sub-Organisation** | Opcional — encaminha os documentos para uma suborganização específica |
 
 ### 2.2 Configurações de exportação
+
+**Noções básicas de exportação: encontrar trabalho e associar configurações**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part1/v1/pt.mp4" %}
+
+**Exportações para pasta e para Infor**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part2/v1/pt.mp4" %}
+
+**Exportações GLS840MI e API REST**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part3/v1/pt.mp4" %}
+
+**Status da exportação e resumo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-file-export-part4/v1/pt.mp4" %}
 
 Defina como e para onde os documentos processados são exportados.
 
@@ -89,6 +161,18 @@ Defina como e para onde os documentos processados são exportados.
 ---
 
 ## 3. Aba Status
+
+**Heartbeat e o cartão de status**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part1/v1/pt.mp4" %}
+
+**Logs locais e o que é enviado ao DocBits**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part2/v1/pt.mp4" %}
+
+**Detecção de falhas, alertas e a aba Logs**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-monitoring-logging-part3/v1/pt.mp4" %}
 
 Monitore a integridade e a atividade do serviço WatchDog.
 
@@ -129,6 +213,18 @@ Veja todos os eventos do WatchDog armazenados no OpenSearch.
 ---
 
 ## 5. Aba XSLT Templates
+
+**O que é um modelo, criação e validação**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-xslt-templates-part1/v1/pt.mp4" %}
+
+**Análise de campos, segurança e entrada do modelo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-xslt-templates-part2/v1/pt.mp4" %}
+
+**Atribuir modelos, processo na exportação e API**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-xslt-templates-part3/v1/pt.mp4" %}
 
 Gerencie os modelos de transformação XSLT usados nas exportações XML.
 

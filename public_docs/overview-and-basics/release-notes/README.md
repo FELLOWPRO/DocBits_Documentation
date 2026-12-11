@@ -15,6 +15,7 @@ Choose a release channel to see what changes for your team. **The NOVA cycle del
 | Release channel                            | Release notes                                                                                     | Focus                                                                                             |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | **NOVA November Release N2611**            | [What's new for customers](nova-minor-release-4-november-2026.md) · **4 November 2026 (planned)** | All former VESTA beta features, plus new capabilities and extensions compared with VESTA R1.0.15. |
+| **NOVA: Approval delegation (planned)** | [What's new](nova-approval-delegation-release-note.md) · **date to be confirmed** | Deputies for approvals, with team lead view and audit trail. |
 | **VESTA November Release V2611 (planned)** | [18 November 2026 — V2611](vesta-hotfix-18-november-2026.md)                                      | Introduces all former VESTA beta features into the regular VESTA feature set.                     |
 | **VESTA — Hotfix Release**                 | [14 October 2026 — R1.0.15](incremental-updates-14-october-2026.md)                               | Improvements and fixes for the current VESTA production release.                                  |
 

@@ -1,6 +1,7 @@
 # Notas de la versión
 
-**Disponibilidad de NOVA N2611:** Disponible en el entorno de pruebas desde el **16 de octubre de 2026**. El lanzamiento en producción está previsto para el **4 de noviembre de 2026**.
+> **VESTA · Versión de diciembre V2612** · [16 de diciembre de 2026 · Prevista](vesta-release-16-december-2026.md)
+> Disponible en el entorno de pruebas desde el 8 de diciembre de 2026. El paso a producción está previsto para el miércoles 16 de diciembre de 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/es.mp4" %}
 
@@ -8,12 +9,13 @@
 
 Elija un canal de versiones para ver qué cambios se aplican a su equipo. **El ciclo NOVA incorpora la nueva versión menor de DocBits con capacidades adicionales para clientes. Los hotfixes de VESTA mejoran la versión de producción actual.** Consulte el [ciclo de vida de versiones](../docbits-release-lifecycle-strategy.md) para conocer la disponibilidad y el cambio entre canales.
 
-**Las antiguas funciones beta de VESTA están incluidas en el entorno de pruebas de NOVA.** Todas las funciones anteriormente disponibles como beta en VESTA forman parte del conjunto de funciones estándar de NOVA y pueden probarse antes del lanzamiento previsto en producción. También se incorporarán al conjunto de funciones estándar de VESTA con el [siguiente hotfix, previsto para el **18 de noviembre de 2026**](vesta-hotfix-18-november-2026.md).
+Desde V2611, todas las funciones beta de VESTA forman parte de la versión estándar. Los administradores pueden activarlas en la configuración de cada tipo de documento. NOVA también incluye estas funciones, disponibles en su entorno de pruebas desde el 16 de octubre de 2026.
 
 | Canal de versiones | Notas de la versión | Enfoque |
 | --- | --- | --- |
-| **NOVA Versión de noviembre N2611** | [Novedades para clientes](nova-minor-release-4-november-2026.md) · **4 de noviembre de 2026 (previsto)** | Todas las funciones que antes estaban en beta en VESTA, además de nuevas capacidades y extensiones en comparación con VESTA R1.0.15. |
-| **VESTA Versión de noviembre V2611 (planificado)** | [18 de noviembre de 2026 — V2611](vesta-hotfix-18-november-2026.md) | Introduce todas las funciones que antes estaban en beta en VESTA en el conjunto de funciones regular de VESTA. |
+| **VESTA · Versión de diciembre V2612 (Prevista)** | [16 de diciembre de 2026 · Prevista](vesta-release-16-december-2026.md) | Company Brain, herramientas de flujo de trabajo, procesamiento más rápido y correcciones |
+| **VESTA · Versión de noviembre V2611** | [18 de noviembre de 2026 · Publicada](vesta-hotfix-18-november-2026.md) | Desde V2611, todas las funciones beta de VESTA forman parte de la versión estándar. Los administradores pueden activarlas en la configuración de cada tipo de documento. |
+| **NOVA Versión de noviembre N2611** | [Novedades para clientes](nova-minor-release-4-november-2026.md) | Todas las funciones que antes estaban en beta en VESTA, además de nuevas capacidades y extensiones en comparación con VESTA R1.0.15. |
 | **VESTA — Versión hotfix** | [14 de octubre de 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Mejoras y correcciones para la versión de producción actual de VESTA. |
 
 ## NOVA Versión de noviembre N2611
@@ -46,9 +48,11 @@ Elija un canal de versiones para ver qué cambios se aplican a su equipo. **El c
 
 ## VESTA — Lanzamientos de hotfix <a href="#vesta-hotfix-releases" id="vesta-hotfix-releases"></a>
 
-**Siguiente hotfix planificado: [18 de noviembre de 2026 — V2611](vesta-hotfix-18-november-2026.md).** Todas las funciones previamente disponibles como beta en VESTA, y ahora incluidas en NOVA, se convertirán en funciones regulares de VESTA en este hotfix.
+**VESTA · Versión de diciembre V2612** · [16 de diciembre de 2026 · Prevista](vesta-release-16-december-2026.md)
 
-**Hotfix más reciente publicado: [14 de octubre de 2026 — R1.0.15](incremental-updates-14-october-2026.md).** Este hotfix de VESTA introdujo el Asistente de configuración, niveles de IA actualizados, el Header Field Check, mejoras en el inicio de sesión y mejoras en la conciliación de cargos de órdenes de compra.
+**VESTA · Versión de noviembre V2611** · [18 de noviembre de 2026 · Publicada](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · Este hotfix de VESTA introdujo el Asistente de configuración, niveles de IA actualizados, el Header Field Check, mejoras en el inicio de sesión y mejoras en la conciliación de cargos de órdenes de compra.
 
 Notas de hotfix anteriores de VESTA:
 

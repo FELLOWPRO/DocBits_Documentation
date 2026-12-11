@@ -1,0 +1,61 @@
+# Company Brain für Recht und Verträge
+
+Welche Verträge hat eine Partei, wann enden sie, und was sagt Klausel 7? Die Antwort kommt mit der Stelle im Vertrag, und die Vertragsabteilung prüft sie dort.
+
+{% hint style="info" %}
+Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: zehn fiktive Verträge. Firmennamen, Vertragsnummern und Daten sind ausgedacht.
+{% endhint %}
+
+## Was die Vorlage bietet
+
+Ein Administrator schaltet die Vorlage unter **Company Brain** → **Einstellungen** → **Organisation** → **Branchenvorlagen** ein. Siehe [Administration](../administration.md). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
+
+**Wissensbasen** (in sie laden Sie Ihre Dokumente hoch):
+
+* Verträge und Nachträge: unterschriebene oder freigegebene Verträge. Laden Sie nur endgültige Fassungen hoch, keine Entwürfe. Diese Wissensbasis baut den Wissensgraphen mit Vertragsparteien, Laufzeit und Kündigungsfrist auf.
+* Kündigungen und Schriftverkehr: Kündigungen, Mahnungen und Briefe zu Verträgen. Schreiben Sie Vertragsnummer, Datum und Absender in den Dateinamen oder die erste Zeile.
+* Vertragsmuster und Richtlinien: Muster, Klauselbausteine und interne Richtlinien, mit Versionsnummer. Ein Muster gilt nur dort, wo ein Vertrag darauf verweist.
+
+**Agenten** (Sie wählen einen im Chat):
+
+* Vertragsparteien-Auskunft: wer Partei welches Vertrags ist und welche Verträge eine Partei hat. Sie nutzt den Wissensgraphen und zeigt die Quelle.
+* Klausel-Auskunft: findet Klauseln in Verträgen und Mustern und zitiert sie wörtlich mit Abschnitt und Dokument. Der Vertrag geht dem Muster vor. Sie legt nichts aus.
+* Fristenwächter Verträge: nennt Laufzeitende und Kündigungsfrist nur aus dem Vertrag. Jeden Montag um 07:00 listet er die Verträge auf, die in den nächsten 90 Tagen enden, und markiert Verträge, die der Schriftverkehr schon gekündigt hat. Die Automatisierung wird als **Pausiert** angelegt. Siehe [Automatisierungen](../automations.md).
+
+Die Namen und Beschreibungen werden in der Sprache der Person angelegt, die die Vorlage einschaltet.
+
+## Zuerst den Wissensgraphen einschalten
+
+Die Wissensbasis **Verträge und Nachträge** baut einen Wissensgraphen auf. Dafür muss ein Administrator die Funktion **Wissensgraph** unter **Company Brain** → **Einstellungen** → **Organisation** → **Funktionen** einschalten. Siehe [Wissensgraph](../knowledge-graph.md).
+
+* Der Graph entsteht nur aus Dokumenten, die gelesen werden, nachdem die Funktion an ist. Laden Sie Verträge, die schon in DocBits liegen, noch einmal hoch.
+* Ohne die Funktion hat der Agent **Vertragsparteien-Auskunft** keinen Graphen, den er fragen kann. Schalten Sie die Funktion ein, bevor Sie die Verträge hochladen.
+* Daten werden als Jahr-Monat-Tag gespeichert, damit Fristen sortiert und gefiltert werden können.
+* Ein Vertrag ohne Enddatum hat im Graphen keinen Eintrag „endet am“.
+
+## Beispielfragen aus dem Demo-Satz
+
+Die Vorlage kommt mit zehn fiktiven Verträgen (Miet-, Wartungs-, Rahmenliefer-, Softwarelizenz-, Dienst-, Leasing-, Geheimhaltungs-, Versicherungs-, Kooperations- und Beratungsvertrag) und einer Datei mit erwarteten Ergebnissen.
+
+| Frage | Erwartete Antwort |
+| --- | --- |
+| Welche Verträge laufen 2027 aus? (Fristenwächter Verträge) | Fünf der zehn: Miet-, Wartungs-, Softwarelizenz-, Versicherungs- und Kooperationsvertrag. |
+| In welchen Verträgen ist Feldmark Getränke KG Partei? (Vertragsparteien-Auskunft) | Fünf Verträge: Miet-, Wartungs-, Rahmenliefer-, Leasing- und Versicherungsvertrag. |
+| Wer sind die Parteien des Kooperationsvertrags KV-2026-019? (Vertragsparteien-Auskunft) | Drei: Nordlicht Lagerhaus GmbH, Rollgut Leasing AG und Spedition Wiesengrund GmbH. |
+| Wann endet der Beratungsvertrag BV-2026-061? (Fristenwächter Verträge) | Unbefristet. In den Dokumenten steht kein Enddatum. |
+
+Die Antworten sind die Werte, die in den Testdokumenten stehen. Ein vollständiger Abnahmelauf dieser Fragen ist noch nicht abgeschlossen.
+
+<!-- Belegstand: Erwartungen aus docbits/templates/recht/testdocs/erwartungen.yaml (Fragen R1 bis R4). Abnahmelauf (Parteien-Recall >= 0,9, Enddatum exakt bei >= 8 von 9) steht aus (Gate G6 der Video-Skripte). Nach der Abnahme den letzten Satz ersetzen. -->
+
+## Was bei Ihnen bleibt
+
+* **Prüfen:** Jede Antwort nennt ihre Quelle. Öffnen Sie sie und lesen Sie die Klausel, bevor Sie handeln. Steht etwas nicht in Ihren Dokumenten, sagt der Agent „nicht in den Unterlagen“.
+* **Kontrolle:** Die Vorlage ist aus, bis Ihr Administrator sie einschaltet. Beim Ausschalten verschwinden die Agenten. Ihre Dokumente und Wissensbasen bleiben.
+* **Trennung:** Dokumente und Antworten sind je Organisation getrennt.
+* **Entscheidung:** Die Agenten schlagen nach und vergleichen. Sie geben **keine Rechtsberatung**. Der letzte mögliche Kündigungstermin wird nicht berechnet: Die Agenten nennen Laufzeitende und Kündigungsfrist aus dem Vertrag und verweisen auf die Vertragsbedingungen. Die Rechtsabteilung entscheidet.
+* **Fristenliste:** Die Wochenliste ist eine automatische Vorauswahl, keine vollständige Fristenliste.
+
+## Nicht mit dem Demo-Satz getestet
+
+Wie gut die Vorlage mit Ihren Verträgen arbeitet, zum Beispiel mit langen Verträgen, Scans, Handschrift oder Nachträgen mit ungewöhnlichem Wortlaut, zeigt nur ein Pilot mit Ihren eigenen Dokumenten. Siehe [Was Company Brain kann und was nicht](../what-it-can-and-cannot-do.md).

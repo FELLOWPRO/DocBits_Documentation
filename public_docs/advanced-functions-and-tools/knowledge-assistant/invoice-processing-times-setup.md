@@ -10,8 +10,8 @@ Das hier beschriebene Verhalten haben wir am 28. November 2026 auf unserer DocBi
 
 ## Einschalten
 
-1. Öffnen Sie **Einstellungen** → **Module** → **Dokumentenintegration**.
-2. Öffnen Sie die Karte **Company Brain** und gehen Sie zu **Funktionen**.
+1. Öffnen Sie **Company Brain** → **Einstellungen** und wählen Sie den Reiter **Organisation**. Nur Administratoren sehen diesen Reiter.
+2. Scrollen Sie zu **Funktionen**.
 3. Schalten Sie **Rechnungs-Durchlaufzeiten** ein.
 
 Die Einstellung gilt für die ganze Organisation. In der englischen Oberfläche heißt der Schalter **Invoice processing times**.

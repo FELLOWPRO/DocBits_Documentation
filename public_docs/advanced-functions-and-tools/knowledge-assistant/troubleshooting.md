@@ -21,6 +21,7 @@ Die meisten Probleme lösen Sie mit **Dokument neu aufbauen** (das Dokument erne
 | Symptom | Ursache (kurz) | Maßnahme |
 | --- | --- | --- |
 | Die Antwort lautet „nicht in den Unterlagen“, obwohl Sie das Dokument kennen | Das Dokument ist noch nicht Completed, wurde gelöscht, oder die Nummer in Ihrer Frage weicht ab. Der Assistent verwechselt ähnliche Nummern nicht. | Status prüfen, die Nummer exakt aus dem Dokument kopieren und die Frage wiederholen. |
+| Die Antwort sagt, dass sie eine Nummer oder einen Namen **nicht verifizieren** kann, obwohl er im Dokument steht | Das Dokument wurde unvollständig indexiert, oder die Frage durchsuchte alle Wissensdatenbanken statt der, in der das Dokument liegt. | Wählen Sie die Wissensdatenbank mit **@**, wählen Sie dann **Dokument neu aufbauen** und fragen Sie erneut. Siehe [Wissensbasen: was gelesen wird und wie Sie fragen](knowledge-bases-and-search.md). |
 | Eine Gültigkeitsfrage („Ist … noch gültig?“) endet mit „To be clarified“ oder „Not unambiguous“ statt mit Ja oder Nein | Das Dokument nennt ein abgelaufenes Gültig-bis-Datum, trägt selbst aber den Vermerk „gültig“. Die Antwort fällt dann vorsichtig aus. | Ergänzen Sie: **„Antworte mit Ja oder Nein und nenne das Gültig-bis-Datum.“** Mit dieser Formulierung gab der Assistent in den geprüften Fällen ein klares Nein mit Datum. |
 | Eine Antwort hat keinen anklickbaren Quellenhinweis | In seltenen Einzelfällen war der Wert richtig, der Hinweis fehlte. | Die Frage wiederholen oder ergänzen: „Nenne die Quelle.“ Prüfen Sie den Wert immer im Dokument. |
 | Eine Seitenangabe bei einem langen Dokument ist um eins daneben | In einem Testlauf nannte die Antwort Seite 8; die Stelle stand auf Seite 7. | Öffnen Sie immer die Vorschau und bestätigen Sie die Seite dort. |
@@ -32,7 +33,7 @@ Die meisten Probleme lösen Sie mit **Dokument neu aufbauen** (das Dokument erne
 
 | Symptom | Ursache (kurz) | Maßnahme |
 | --- | --- | --- |
-| Der Reiter **Branchenvorlagen** fehlt in den Einstellungen | Sie sind kein Administrator. Nur Administratoren sehen den Reiter. | Bitten Sie Ihren Administrator, die Vorlage einzuschalten. |
+| Der Reiter **Organisation** mit den **Branchenvorlagen** fehlt in den Einstellungen | Sie sind kein Administrator. Nur Administratoren sehen den Reiter. | Bitten Sie Ihren Administrator, die Vorlage einzuschalten. |
 | Die Vorlage ist an, aber die Assistenten fehlen im Chat | Sie sind in einer anderen Organisation angemeldet, oder die Vorlage wurde mit **Ausschalten** ausgeschaltet. Vorlagen gelten je Organisation; beim Ausschalten verschwinden die Assistenten, die Dokumente bleiben. | Organisation oben rechts prüfen und prüfen, ob die Karte unter **Branchenvorlagen** „On“ zeigt. |
 | Hochladen, Bearbeiten, Löschen und Herunterladen werden nicht angeboten | Ihre Rolle ist Viewer. | Bitten Sie Ihren Administrator, Ihre Rolle auf Contributor zu ändern. |
 

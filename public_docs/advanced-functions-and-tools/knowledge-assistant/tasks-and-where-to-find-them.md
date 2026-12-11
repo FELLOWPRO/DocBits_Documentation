@@ -1,10 +1,10 @@
 # Aufgaben und wo Sie sie finden
 
-Alles beginnt im DocBits-Client unter **Company Brain**. Das Menü links zeigt **Chat**, **Wissensdatenbank**, **Agenten**, **Automatisierungen**, **Werkzeuge**, **Gemeinsamer Bereich** und **Einstellungen**. Im **Chat** stellen Sie Fragen, in der **Wissensdatenbank** verwalten Sie Dokumente, und ein Administrator schaltet unter **Einstellungen** Branchenvorlagen ein. **Werkzeuge** und **Gemeinsamer Bereich** werden in dieser Dokumentation nicht behandelt.
+Alles beginnt im DocBits-Client unter **Company Brain**. Die Reiter oben zeigen **Chat**, **Wissensdatenbank**, **Agenten**, **Automatisierungen**, **Werkzeuge**, **Gemeinsamer Bereich** und **Einstellungen**. Im **Chat** stellen Sie Fragen, in der **Wissensdatenbank** verwalten Sie Dokumente, und ein Administrator schaltet unter **Einstellungen** Branchenvorlagen ein. **Werkzeuge** und **Gemeinsamer Bereich** werden in dieser Dokumentation nicht behandelt.
 
-Die Oberfläche folgt der Sprache Ihres DocBits-Benutzers. Wir haben Englisch und Deutsch geprüft; die Bezeichnungen unten sind die deutschen, genau so, wie sie auf dem Bildschirm erscheinen. Die Namen der Wissensdatenbanken und Assistenten, die mit einer Branchenvorlage kommen, sind derzeit deutsch, auch in der englischen Oberfläche.
+Die Oberfläche folgt der Sprache Ihres DocBits-Benutzers. Wir haben Englisch und Deutsch geprüft; die Bezeichnungen unten sind die deutschen, genau so, wie sie auf dem Bildschirm erscheinen. Die Namen der Wissensbasen und Agenten einer Branchenvorlage werden in der Sprache der Person angelegt, die die Vorlage einschaltet (Deutsch oder Englisch), und bleiben danach in dieser Sprache.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-de.png" alt="Menü von Company Brain mit Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen sowie der leere Chat mit Eingabefeld und der Agentenauswahl Quick Answer"><figcaption><p>Das Menü von Company Brain und ein leerer Chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-de.png" alt="Menü von Company Brain mit Chat, Wissensdatenbank, Agenten, Automatisierungen, Werkzeuge, Gemeinsamer Bereich und Einstellungen sowie der leere Chat mit Eingabefeld und der Agentenauswahl Standard"><figcaption><p>Das Menü von Company Brain und ein leerer Chat.</p></figcaption></figure>
 
 Spalte Status: **Verfügbar** funktioniert in unseren Tests. **Eingeschränkt** funktioniert mit der genannten Einschränkung. **Nicht verfügbar** ist bewusst abgeschaltet oder wird nicht angeboten.
 
@@ -13,11 +13,11 @@ Spalte Status: **Verfügbar** funktioniert in unseren Tests. **Eingeschränkt** 
 | Aufgabe | Klickweg | Was passiert | Status |
 | --- | --- | --- | --- |
 | Company Brain einschalten | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** (Administrator) | Der Eintrag **Company Brain** erscheint im linken Menü. | Verfügbar |
-| Websuche einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Websuche** (Administrator) | Der Assistent darf im öffentlichen Internet suchen; jeder Suchtext braucht standardmäßig Ihre Bestätigung. Siehe [Websuche aktivieren und steuern](web-search-admin.md). | Eingeschränkt: Best Effort |
+| Websuche einschalten (optional) | Company Brain → Einstellungen → **Organisation** → **Funktionen** → **Websuche** (Administrator) | Der Assistent darf im öffentlichen Internet suchen; jeder Suchtext braucht standardmäßig Ihre Bestätigung. Siehe [Websuche aktivieren und steuern](web-search-admin.md). | Eingeschränkt: Best Effort |
 | Websuche in einer Frage nutzen | Company Brain → Chat → Agent **Smart Reasoning** → eine Frage stellen, die öffentliche Informationen braucht | Der Assistent schlägt einen Suchtext vor; Sie bestätigen ihn mit **Senden**, sofern Ihr Administrator die Rückfrage nicht abgeschaltet hat. Siehe [Websuche im Assistenten nutzen](web-search-use.md). | Eingeschränkt: Best Effort |
-| Branchenvorlage einschalten | Company Brain → Einstellungen → **Branchenvorlagen** (Administrator) | Drei Wissensdatenbanken und drei Assistenten werden angelegt. | Verfügbar |
-| Mengeneinheiten-Abgleich einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Mengeneinheiten-Abgleich** (Administrator) | Der Assistent kann Einheiten-, Packungsgrößen-, Mengen- und Preisabweichungen einer einzelnen Rechnung gegenüber Bestellung, Wareneingang und Frachtbrief erklären. Siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md). | Eingeschränkt: eine Rechnung pro Frage, nur lesend |
-| Rechnungs-Durchlaufzeiten einschalten (optional) | Einstellungen → Module → Dokumentenintegration → Karte **Company Brain** → **Funktionen** → **Rechnungs-Durchlaufzeiten** (Administrator) | Der Assistent kann die Durchlaufzeit einer einzelnen Rechnung Schritt für Schritt erklären. Siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md). | Eingeschränkt: eine Rechnung pro Frage |
+| Branchenvorlage einschalten | Company Brain → Einstellungen → **Organisation** → **Branchenvorlagen** (Administrator) | Drei Wissensdatenbanken und drei Assistenten werden angelegt. | Verfügbar |
+| Mengeneinheiten-Abgleich einschalten (optional) | Company Brain → Einstellungen → **Organisation** → **Funktionen** → **Mengeneinheiten-Abgleich** (Administrator) | Der Assistent kann Einheiten-, Packungsgrößen-, Mengen- und Preisabweichungen einer einzelnen Rechnung gegenüber Bestellung, Wareneingang und Frachtbrief erklären. Siehe [Mengeneinheiten-Abgleich einrichten](uom-reconcile-setup.md). | Eingeschränkt: eine Rechnung pro Frage, nur lesend |
+| Rechnungs-Durchlaufzeiten einschalten (optional) | Company Brain → Einstellungen → **Organisation** → **Funktionen** → **Rechnungs-Durchlaufzeiten** (Administrator) | Der Assistent kann die Durchlaufzeit einer einzelnen Rechnung Schritt für Schritt erklären. Siehe [Rechnungs-Durchlaufzeiten einrichten](invoice-processing-times-setup.md). | Eingeschränkt: eine Rechnung pro Frage |
 | Fragen, warum eine Rechnung zu spät bezahlt wurde | Company Brain → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer oder Dokument-ID fragen | Sie erhalten die Tage je Schritt. Siehe [Rechnungs-Durchlaufzeiten im Chat erklären lassen](invoice-processing-times.md). | Eingeschränkt: keine Beträge, keine Auswertung über viele Rechnungen |
 | Fragen, warum Mengen oder Einheiten einer Rechnung nicht übereinstimmen | Company Brain → Chat → Agent **Smart Reasoning** → mit Rechnungsnummer, Dateiname oder Dokument-ID fragen | Sie erhalten die Belege je Zeile, den Umrechnungsfaktor mit Quelle und die Toleranz. Siehe [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md). | Eingeschränkt: eine Rechnung pro Frage, keine Änderung von Faktoren |
 | Eine Frage stellen | Company Brain → Chat → unter dem Eingabefeld einen Agenten wählen → Frage eintippen | Sie erhalten eine Antwort mit Quellenhinweis. | Verfügbar |
@@ -55,25 +55,25 @@ Fehlt der Eintrag **Company Brain** im linken Menü, ist das Modul für Ihre Org
 
 ## Eine Branchenvorlage einschalten (Administrator)
 
-Öffnen Sie **Company Brain** → **Einstellungen** → **Branchenvorlagen**. Vorlagen gibt es für Bau, Chemie, Elektro, Handel, Lebensmittel, Life Sciences, Maschinenbau und Transport. Was jede Vorlage bietet, steht unter [Branchenvorlagen](industry-templates/README.md).
+Öffnen Sie **Company Brain** → **Einstellungen** → **Organisation** → **Branchenvorlagen**. Vorlagen gibt es für Bau, Chemie, Elektro, Handel, Lebensmittel, Life Sciences, Maschinenbau, Recht und Verträge und Transport. Was jede Vorlage bietet, steht unter [Branchenvorlagen](industry-templates/README.md).
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-de.png" alt="Einstellungen von Company Brain, Reiter Branchenvorlagen: acht Karten, jeweils mit An, 3 Agenten und 3 Wissensbasen und der Schaltfläche Ausschalten"><figcaption><p>Der Reiter Branchenvorlagen mit allen acht eingeschalteten Vorlagen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-de.png" alt="Einstellungen von Company Brain, Bereich Branchenvorlagen: neun Karten mit 3 Agenten und 3 Wissensbasen und der Schaltfläche Einschalten oder Ausschalten"><figcaption><p>Der Bereich Branchenvorlagen mit den neun Vorlagen.</p></figcaption></figure>
 
 1. Öffnen Sie die Karte Ihrer Branche und schalten Sie sie ein. Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
 2. Laden Sie Dokumente in die Wissensdatenbanken hoch.
-3. Zum Ausschalten wählen Sie **Ausschalten**. Die Assistenten verschwinden; Wissensdatenbanken und Dokumente bleiben. Beim erneuten Einschalten entstehen keine Duplikate.
+3. Zum Ausschalten wählen Sie **Ausschalten**. Die Agenten verschwinden; Wissensdatenbanken und Dokumente bleiben. Beim erneuten Einschalten entstehen keine Duplikate.
 
-Nur Administratoren sehen den Reiter **Branchenvorlagen**. Mitglieder ohne Administratorrechte nutzen den Chat und die vorhandenen Assistenten. Die **Einstellungen** enthalten außerdem die Reiter **Assistent**, **Chatverlauf**, **Gedächtnis** und **Modelle**; sie werden hier nicht behandelt.
+Nur Administratoren sehen den Reiter **Organisation** mit den **Branchenvorlagen**. Mitglieder ohne Administratorrechte nutzen den Chat und die vorhandenen Agenten. Die **Einstellungen** enthalten außerdem die Reiter **Assistent**, **Chatverlauf**, **Gedächtnis** und **Modelle**; sie werden hier nicht behandelt.
 
 ## Eine Frage stellen und die Quelle öffnen
 
-Öffnen Sie den **Chat**. Unter dem Eingabefeld zeigt die Schaltfläche den gewählten Agenten; **Quick Answer** ist die Voreinstellung. Wählen Sie unter **Eigene Agenten** einen Agenten, um einen Assistenten einer Branchenvorlage zu nutzen. Die Wissensdatenbanken dieses Assistenten erscheinen dann als Chips über dem Eingabefeld. Tippen Sie Ihre Frage und senden Sie sie ab. [Den richtigen Agenten wählen](choose-the-right-agent.md) erklärt, wie sich die integrierten Agenten unterscheiden.
+Öffnen Sie den **Chat**. Unter dem Eingabefeld zeigt die Schaltfläche den gewählten Agenten; **Standard** ist die Voreinstellung. Wählen Sie unter **Eigene Agenten** einen Agenten, um einen Assistenten einer Branchenvorlage zu nutzen. Die Wissensdatenbanken dieses Assistenten erscheinen dann als Chips über dem Eingabefeld. Tippen Sie Ihre Frage und senden Sie sie ab. [Den richtigen Agenten wählen](choose-the-right-agent.md) erklärt, wie sich die integrierten Agenten unterscheiden.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-de.png" alt="Die Agentenauswahl unter dem Chat-Eingabefeld mit der Überschrift Agent auswählen und der Liste der eigenen Agenten"><figcaption><p>Agent auswählen: zuerst die integrierten Agenten, dann die eigenen Agenten Ihrer Vorlagen.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-de.png" alt="Die Agentenauswahl unter dem Chat-Eingabefeld mit der Überschrift Agent auswählen und der Liste der eigenen Agenten"><figcaption><p>Agent auswählen: zuerst die integrierten Agenten, dann die eigenen Agenten Ihrer Vorlagen.</p></figcaption></figure>
 
 Jede Antwort mit Fundstelle zeigt unter dem Text einen Quellenhinweis. Ein Klick öffnet die Vorschau rechts. Sie zeigt das Dokument, seine Wissensdatenbank und die Seite, auf der die Antwort gefunden wurde („Auf Seite 1 gefunden“). Bei PDF, gescanntem PDF, Word, Markdown und Text zeigte die Vorschau in unseren Tests die Fundstelle.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-de.png" alt="Chat-Antwort auf eine Frage zu einem Nachtrag mit Mehrmenge und Einheitspreis und einem Quellenhinweis unter dem Text"><figcaption><p>Eine Antwort mit ihrem Quellenhinweis.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-de.png" alt="Chat-Antwort auf eine Frage zu einem Nachtrag mit Mehrmenge und Einheitspreis und einem Quellenhinweis unter dem Text"><figcaption><p>Eine Antwort mit ihrem Quellenhinweis.</p></figcaption></figure>
 
 * **Excel:** Die Datei öffnet sich, die Zeile wird nicht markiert. Die Vorschau meldet, dass die zitierte Stelle nicht genau bestimmt werden konnte und das Original geöffnet ist.
 * **Bilder und Fotos:** Die Vorschau zeigt das Bild. Der darin enthaltene Text ist nicht bestätigt.
@@ -84,7 +84,7 @@ Jede Antwort mit Fundstelle zeigt unter dem Text einen Quellenhinweis. Ein Klick
 
 Die Wissensdatenbank zeigt ihre Dokumente in einer Liste mit Name, Tags und Status. **Dokument hinzufügen** öffnet ein Menü mit **Dokument hochladen**, **Ordner hochladen** und **Online bearbeiten**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-de.png" alt="Liste der Wissensdatenbanken mit Beschreibung und Dokumentanzahl auf jeder Karte"><figcaption><p>Die Wissensdatenbanken Ihrer Organisation.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-de.png" alt="Liste der Wissensdatenbanken mit Beschreibung und Dokumentanzahl auf jeder Karte"><figcaption><p>Die Wissensdatenbanken Ihrer Organisation.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-de.png" alt="Dokumentliste einer Wissensdatenbank mit geöffnetem Menü Dokument hinzufügen: Dokument hochladen, Ordner hochladen und Online bearbeiten"><figcaption><p>Das Menü Dokument hinzufügen.</p></figcaption></figure>
 
@@ -176,19 +176,19 @@ Jedes Dokument kann bis zu 20 eigene Felder haben. Ein 21. Feld wird abgewiesen.
 ## Wiki, Wissensgraph und Galerie
 
 * **Galerie** (Reiter neben **Dokumente**): zeigt **in Dokumente eingebettete** Bilder (zum Beispiel in PDF oder Word), sofern die Bildverarbeitung eingeschaltet ist. Einzeln hochgeladene Fotos erscheinen dort nicht; sie werden per Texterkennung gelesen und stehen für Fragen bereit. Die Beschreibungen der Bilder waren in unseren Tests leer.
-* **Wiki und Wissensgraph:** Ein Graph-Assistent nennt zu einem Dokument die zugehörigen Dokumente mit Quellen, zum Beispiel welche Berichte auf einen Frachtbrief verweisen. Wir haben das an einer eigenen Demo-Wissensdatenbank getestet, noch nicht an den Branchenvorlagen. Betrachten Sie es als gebaut, aber noch nicht durchgängig getestet.
+* **Wiki und Wissensgraph:** Der Agent **Knowledge Graph Expert** nennt die zugehörigen Dokumente mit Quellen, zum Beispiel welche Berichte auf einen Frachtbrief verweisen. Die Branchenvorlage Recht und Verträge baut einen Graphen für ihre Wissensdatenbank **Verträge und Nachträge**. Siehe [Wissensgraph](knowledge-graph.md).
 
 ## Wochenübersicht (Automatisierungen)
 
-**Automatisierungen** listet je Branchenvorlage einen Wochenplan („Jeden Mo um 07:00“). Jeder Plan beginnt als **Pausiert**. Der Assistent dahinter stellt zusammen, was laut Ihren Dokumenten bald abläuft, mit Fundstelle und einem Hinweis, wo ein Datum fehlt. In unseren Tests lief die Übersicht bei manuellem Start in allen acht Branchen erfolgreich.
+**Automatisierungen** listet je Branchenvorlage einen Wochenplan („Jeden Mo um 07:00“). Jeder Plan beginnt als **Pausiert**. Der Assistent dahinter stellt zusammen, was laut Ihren Dokumenten bald abläuft, mit Fundstelle und einem Hinweis, wo ein Datum fehlt. In unseren Tests lief die Übersicht bei manuellem Start in acht der neun Branchen erfolgreich.
 
-<figure><img src="../../.gitbook/assets/ka-automations-de.png" alt="Liste der Automatisierungen mit acht Wochenplänen, jeweils Jeden Mo um 07:00 und als Pausiert gekennzeichnet"><figcaption><p>Die Wochenpläne der Branchenvorlagen, alle pausiert.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-de.png" alt="Liste der Automatisierungen mit Wochenplänen, jeweils Jeden Mo um 07:00 und als Pausiert gekennzeichnet"><figcaption><p>Die Wochenpläne der Branchenvorlagen, alle pausiert.</p></figcaption></figure>
 
 Einschränkungen: Das Ergebnis erscheint im Verlauf des Assistenten; es gibt keinen E-Mail-Versand. Den Start über die Oberfläche **Automatisierungen** haben wir nicht gesondert getestet. Wir haben das Ergebnis auf Erfolg und Form geprüft, nicht jede Zeile auf Richtigkeit.
 
 ## Rollen
 
-* **Administrator:** schaltet das Modul und die Branchenvorlagen ein und aus.
+* **Administrator:** schaltet das Modul, die Branchenvorlagen und die Funktionen ein und aus.
 * **Contributor (Standardrolle für Mitglieder):** lädt hoch, bearbeitet und löscht eigene Wissensdatenbanken und legt neue an.
 * **Viewer:** liest und fragt. Hochladen, Bearbeiten, Löschen, Anlegen und Herunterladen sind für Viewer gesperrt und werden in der Oberfläche nicht angeboten.
 

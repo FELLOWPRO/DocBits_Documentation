@@ -14,7 +14,7 @@ Die Beispiele auf dieser Seite verwenden **erfundene Demo-Daten**: 30 fiktive Do
 
 ## Was die Vorlage bietet
 
-Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Einstellungen** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
+Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** → **Einstellungen** → **Organisation** → **Branchenvorlagen** ein. Siehe [Aufgaben und wo Sie sie finden](../tasks-and-where-to-find-them.md#eine-branchenvorlage-einschalten-administrator). Die Karte zeigt dann „An“ und „3 Agenten · 3 Wissensbasen“.
 
 **Wissensdatenbanken** (in sie laden Sie Ihre Dokumente hoch):
 
@@ -22,13 +22,13 @@ Ein Administrator schaltet die Vorlage dieser Branche unter **Company Brain** �
 * Artikel- und Produktdokumentation
 * Lieferanten-Compliance und Zertifikate
 
-**Assistenten** (Sie wählen einen unter **Eigene Agenten** im Chat):
+**Agenten** (Sie wählen einen unter **Eigene Agenten** im Chat):
 
 * Konditionen-Prüfer
 * Reklamations-Assistent
 * Wöchentlicher Fristenbericht
 
-Die Namen und Beschreibungen kommen mit der Vorlage. Dieselben Namen erscheinen unter **Wissensdatenbank** und in der Agentenauswahl im Chat.
+Die Namen und Beschreibungen kommen mit der Vorlage. Sie werden in der Sprache der Person angelegt, die die Vorlage einschaltet; hier stehen die deutschen Namen. Dieselben Namen erscheinen unter **Wissensdatenbank** und in der Agentenauswahl im Chat.
 
 ## Beispielfragen aus dem Demo-Satz
 

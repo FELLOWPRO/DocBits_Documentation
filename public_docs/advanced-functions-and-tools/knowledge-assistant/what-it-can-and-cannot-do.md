@@ -2,7 +2,7 @@
 
 Company Brain ist eine **Recherchehilfe mit Quellen**. Es findet, was in Ihren Dokumenten steht, und zeigt, wo. Es ersetzt weder die Prüfung an der Quelle noch eine fachliche, rechtliche oder qualitätssichernde Entscheidung. Besonders bei Chemie, Life Sciences und Gefahrgut gilt: **Öffnen Sie vor jeder Entscheidung die Quelle und lesen Sie die Stelle selbst.**
 
-Unsere Tests nutzten erfundene, kurze und saubere Demo-Dokumente (30 je Branche, acht Branchen). Die meisten liefen im November 2026 auf einer separaten Testinstallation. Auf der aktuellen Entwicklungsumgebung haben wir zusätzlich die Oberfläche, eine Beispielfrage mit Quellenvorschau, die Branchenvorlagen und die Dokumentliste geprüft. Löschen von Dokumenten, Rollen, die Trennung von Organisationen und die Verarbeitung von Uploads haben wir dort nicht erneut getestet. Wie gut der Assistent mit Ihren Dokumenten arbeitet, zeigt nur ein Pilot mit Ihren eigenen Dokumenten.
+Unsere Tests nutzten erfundene, kurze und saubere Demo-Dokumente (30 je Branche in acht Branchen; zehn Testverträge für Recht und Verträge). Die meisten liefen im November 2026 auf einer separaten Testinstallation. Auf der aktuellen Entwicklungsumgebung haben wir zusätzlich die Oberfläche, eine Beispielfrage mit Quellenvorschau, die Branchenvorlagen und die Dokumentliste geprüft. Löschen von Dokumenten, Rollen, die Trennung von Organisationen und die Verarbeitung von Uploads haben wir dort nicht erneut getestet. Wie gut der Assistent mit Ihren Dokumenten arbeitet, zeigt nur ein Pilot mit Ihren eigenen Dokumenten.
 
 Kennzeichnungen in der letzten Spalte:
 
@@ -93,9 +93,9 @@ Fragen zu Verarbeitungsort, eingesetztem Sprachmodell und Auftragsverarbeitung b
 | In der Oberfläche lassen sich Dokumente nicht zwischen Wissensdatenbanken verschieben; zwischen Ordnern innerhalb einer Wissensdatenbank schon. | Bekannte Einschränkung |
 | Die Kopie einer Wissensdatenbank trägt denselben Namen wie das Original. | Bekannte Einschränkung |
 | DocBits-Dokumente (Rechnungen, Lieferscheine, Verträge) als Wissensquelle ohne erneutes Hochladen (**Aus DocBits**): Die Übernahme haben wir über die Schnittstelle für Entwickler geprüft, das Auswahlpanel ist vorhanden. Dokumente über das Panel haben wir nicht hinzugefügt. Wer die Wissensdatenbank öffnen darf, kann den hinzugefügten Inhalt lesen. | Bekannte Einschränkung |
-| Die Wochenübersicht (Automations) ist standardmäßig aus, liefert ihr Ergebnis in den Verlauf des Assistenten und versendet keine E-Mail. In den Tests lief sie bei manuellem Start in allen acht Branchen. | Im Test belegt |
+| Die Wochenübersicht (Automations) ist standardmäßig aus, liefert ihr Ergebnis in den Verlauf des Assistenten und versendet keine E-Mail. In den Tests lief sie bei manuellem Start in acht der neun Branchen. | Im Test belegt |
 | Werkzeuge, die eine Anmeldung bei einem externen Dienst verlangen, lassen sich in Company Brain derzeit nicht anmelden. | Bekannte Einschränkung |
-| Wiki und Wissensgraph wurden an einer eigenen Demo-Wissensdatenbank getestet, nicht an den Branchenvorlagen. | Bekannte Einschränkung |
+| Der Wissensgraph gehört zur Branchenvorlage Recht und Verträge. Er wurde an eigenen Demo-Wissensdatenbanken getestet; für die zehn Testverträge der Vorlage gibt es erwartete Ergebnisse, aber noch keinen abgeschlossenen Abnahmelauf. | Bekannte Einschränkung |
 
 ## Antwortzeiten
 

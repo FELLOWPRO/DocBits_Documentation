@@ -1,10 +1,10 @@
 # Tasks and where to find them
 
-Everything starts in the DocBits client under **Company Brain**. The menu on the left shows **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** and **Settings**. You ask questions in **Chat**, manage documents in the **Knowledge Base**, and an administrator switches on industry templates under **Settings**. **Toolbox** and **Shared Space** are not covered in this documentation.
+Everything starts in the DocBits client under **Company Brain**. The tabs at the top show **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** and **Settings**. You ask questions in **Chat**, manage documents in the **Knowledge Base**, and an administrator switches on industry templates under **Settings**. **Toolbox** and **Shared Space** are not covered in this documentation.
 
-The screens follow the language of your DocBits user. We checked English and German; the names below are the English ones, exactly as they appear on screen. The names of the knowledge bases and assistants that come with an industry template are currently in German, also in the English interface.
+The screens follow the language of your DocBits user. We checked English and German; the names below are the English ones, exactly as they appear on screen. The names of the knowledge bases and agents of an industry template are created in the language of the person who switches the template on (German or English) and stay in that language afterwards.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Company Brain menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Quick Answer"><figcaption><p>The Company Brain menu and an empty chat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-en.png" alt="Company Brain menu with Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and the empty chat with the input field and the agent selection Quick Answer"><figcaption><p>The Company Brain menu and an empty chat.</p></figcaption></figure>
 
 Status column: **Available** works in our tests. **Limited** works with the stated limitation. **Not available** is deliberately switched off or not offered.
 
@@ -13,11 +13,11 @@ Status column: **Available** works in our tests. **Limited** works with the stat
 | Task | Click path | What happens | Status |
 | --- | --- | --- | --- |
 | Switch on Company Brain | Settings → Module → Document Integration → card **Company Brain** (administrator) | The **Company Brain** entry appears in the left menu. | Available |
-| Switch on web search (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Web search** (administrator) | The assistant may search the public internet; every search text needs your confirmation by default. See [Switch on and control web search](web-search-admin.md). | Limited: best effort |
+| Switch on web search (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (administrator) | The assistant may search the public internet; every search text needs your confirmation by default. See [Switch on and control web search](web-search-admin.md). | Limited: best effort |
 | Use web search in a question | Company Brain → Chat → agent **Smart Reasoning** → ask a question that needs public information | The assistant proposes a search text; you confirm it with **Send**, unless your administrator switched confirmation off. See [Use web search in the assistant](web-search-use.md). | Limited: best effort |
-| Switch on an industry template | Company Brain → Settings → **Industry templates** (administrator) | Three knowledge bases and three assistants are created. | Available |
-| Switch on unit of measure reconcile (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Unit of measure reconcile** (administrator) | The assistant can explain unit, pack size, quantity and price differences of a single invoice against order, goods receipt and bill of lading. See [Set up unit of measure reconcile](uom-reconcile-setup.md). | Limited: one invoice per question, read only |
-| Switch on invoice processing times (optional) | Settings → Module → Document Integration → card **Company Brain** → **Functions** → **Invoice processing times** (administrator) | The assistant can explain the processing time of a single invoice step by step. See [Set up invoice processing times](invoice-processing-times-setup.md). | Limited: one invoice per question |
+| Switch on an industry template | Company Brain → Settings → **Organisation** → **Industry templates** (administrator) | Three knowledge bases and three assistants are created. | Available |
+| Switch on unit of measure reconcile (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (administrator) | The assistant can explain unit, pack size, quantity and price differences of a single invoice against order, goods receipt and bill of lading. See [Set up unit of measure reconcile](uom-reconcile-setup.md). | Limited: one invoice per question, read only |
+| Switch on invoice processing times (optional) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (administrator) | The assistant can explain the processing time of a single invoice step by step. See [Set up invoice processing times](invoice-processing-times-setup.md). | Limited: one invoice per question |
 | Ask why an invoice was paid late | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number or document ID | You get the days per step. See [Have invoice processing times explained in the chat](invoice-processing-times.md). | Limited: no amounts, no evaluation across many invoices |
 | Ask why quantities or units of an invoice do not agree | Company Brain → Chat → agent **Smart Reasoning** → ask with the invoice number, file name or document ID | You get the documents per line, the conversion factor with its source and the tolerance. See [Have unit of measure differences explained in the chat](uom-reconcile.md). | Limited: one invoice per question, no changes to factors |
 | Ask a question | Company Brain → Chat → choose an agent below the input field → type the question | You get an answer with a source reference. | Available |
@@ -55,25 +55,25 @@ If the **Company Brain** entry is missing in the left menu, the module is not sw
 
 ## Switch on an industry template (administrator)
 
-Open **Company Brain** → **Settings** → **Industry templates**. Templates exist for Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering and Transport. See [Industry templates](industry-templates/README.md) for what each one provides.
+Open **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Templates exist for Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering, Legal and contracts and Transport. See [Industry templates](industry-templates/README.md) for what each one provides.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, Industry templates tab: eight cards, each marked On, with 3 agents and 3 knowledge bases and a Switch off button"><figcaption><p>The Industry templates tab with all eight templates switched on.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-en.png" alt="Company Brain Settings, Industry templates section: nine cards, each marked On, with 3 agents and 3 knowledge bases and a Switch off button"><figcaption><p>The Industry templates section with the nine templates.</p></figcaption></figure>
 
 1. Open the card of your industry and switch it on. The card then shows "On" and "3 agents · 3 knowledge bases".
 2. Upload documents to the knowledge bases.
 3. To switch it off, choose **Switch off**. The assistants disappear; knowledge bases and documents stay. Switching it on again creates no duplicates.
 
-Only administrators see the **Industry templates** tab. Members without administrator rights use Chat and the existing assistants. **Settings** also contains the tabs **Assistant**, **Chat history**, **Memory** and **Models**; they are not covered here.
+Only administrators see the **Organisation** tab with **Industry templates**. Members without administrator rights use Chat and the existing assistants. **Settings** also contains the tabs **Assistant**, **Chat history**, **Memory** and **Models**; they are not covered here.
 
 ## Ask a question and open the source
 
 Open **Chat**. Below the input field the button shows the selected agent; **Quick Answer** is the default. Choose an agent under **Custom Agents** to use an assistant of an industry template. The knowledge bases of that assistant then appear as chips above the input field. Type your question and send it. [Choose the right agent](choose-the-right-agent.md) explains how the built-in agents differ.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="The agent selection below the chat input with the heading Select Agent and the list of Custom Agents"><figcaption><p>Choose an agent: built-in agents first, then the custom agents of your templates.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-en.png" alt="The agent selection below the chat input with the heading Select Agent and the list of Custom Agents"><figcaption><p>Choose an agent: built-in agents first, then the custom agents of your templates.</p></figcaption></figure>
 
 Every answer with a place of origin shows a source reference below the text. A click opens the preview on the right. It shows the document, its knowledge base and the page where the answer was found. PDF, scanned PDF, Word, Markdown and text showed the place where the answer was found in our tests.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="Chat answer to a question about a change order with the additional quantity and the unit price, and a source reference below the text"><figcaption><p>An answer with its source reference.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-en.png" alt="Chat answer to a question about a change order with the additional quantity and the unit price, and a source reference below the text"><figcaption><p>An answer with its source reference.</p></figcaption></figure>
 
 * **Excel:** The file opens, but the row is not highlighted. The preview says "Could not pinpoint the cited passage; the original is open".
 * **Images and photos:** The preview shows the image. The text inside is not confirmed ("exact text not confirmed").
@@ -84,7 +84,7 @@ Every answer with a place of origin shows a source reference below the text. A c
 
 The knowledge base shows its documents in a list with name, tags and status. **Add Document** opens a menu with **Upload Document**, **Upload Folder** and **Online Edit**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="List of knowledge bases with a description and a document count on each card"><figcaption><p>The knowledge bases of your organization.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-en.png" alt="List of knowledge bases with a description and a document count on each card"><figcaption><p>The knowledge bases of your organization.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Document list of a knowledge base with the open Add Document menu showing Upload Document, Upload Folder and Online Edit"><figcaption><p>The Add Document menu.</p></figcaption></figure>
 
@@ -177,13 +177,13 @@ Each document can have up to 20 custom fields (shown as "20/20"). A 21st field i
 
 * **Gallery** (tab next to **Documents**): shows images **embedded in documents** (for example in PDF or Word), provided image processing is on. Photos uploaded on their own do not appear there; they are read by text recognition and are available for questions. The descriptions of the images were empty in our tests ("No caption").
 * **Knowledge graph:** switch it on per knowledge base under **settings** → **Knowledge Graph** (**Enable Entity-Relationship Extraction**) once an administrator has switched on the function **Knowledge graph**. What it does and what it costs: [Knowledge graph](knowledge-graph.md).
-* **Wiki and knowledge graph:** a graph assistant names, for a document, the related documents with sources, for example which reports refer to a consignment note. We tested this on a separate demo knowledge base, not yet on the industry templates. Treat it as built, but not yet tested end to end.
+* **Wiki and knowledge graph:** the agent **Knowledge Graph Expert** names the related documents with sources, for example which reports refer to a consignment note. The industry template Legal and contracts builds a graph for its knowledge base **Contracts and amendments**. See [Knowledge graph](knowledge-graph.md).
 
 ## Weekly overview (Automations)
 
-**Automations** lists one weekly schedule per industry template ("Every Mon at 07:00"). Each schedule starts as **Paused**. The assistant behind it compiles what is about to expire according to your documents, with the place of origin and a note where a date is missing. In our tests the overview ran successfully on manual start in all eight industries.
+**Automations** lists one weekly schedule per industry template ("Every Mon at 07:00"). Each schedule starts as **Paused**. The assistant behind it compiles what is about to expire according to your documents, with the place of origin and a note where a date is missing. In our tests the overview ran successfully on manual start in eight of the nine industries.
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Automations list with eight weekly schedules, each Every Mon at 07:00 and marked Paused"><figcaption><p>The weekly schedules of the industry templates, all paused.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-en.png" alt="Automations list with weekly schedules, each Every Mon at 07:00 and marked Paused"><figcaption><p>The weekly schedules of the industry templates, all paused.</p></figcaption></figure>
 
 Limitations: the result appears in the assistant's history; there is no e-mail delivery. We did not separately test starting it from the **Automations** screen. We checked the result for success and form, not every line for correctness.
 

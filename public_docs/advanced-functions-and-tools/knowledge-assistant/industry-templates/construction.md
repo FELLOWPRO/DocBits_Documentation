@@ -10,21 +10,21 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
-* Bauverträge, Nachträge und Abnahmen
-* Baustelle, Sicherheit und Bautagebuch
-* Gebäude- und Energienachweise
+* Construction contracts, change orders and acceptances (German: Bauverträge, Nachträge und Abnahmen)
+* Site, safety and site diary (German: Baustelle, Sicherheit und Bautagebuch)
+* Building and energy certificates (German: Gebäude- und Energienachweise)
 
-**Assistants** (you choose one in Chat):
+**Agents** (you choose one in Chat):
 
-* Nachtrags- und Vertragsprüfer
-* Fristenwächter Bau
-* Eingangsrechnungs-Check Bau
+* Change order and contract checker (German: Nachtrags- und Vertragsprüfer)
+* Deadline watch for construction (German: Fristenwächter Bau)
+* Incoming invoice check for construction (German: Eingangsrechnungs-Check Bau)
 
-The names and descriptions come with the template and are currently in German. The same names appear under **Knowledge Base** and in the agent selection in Chat.
+The names and descriptions come with the template. They are created in the language of the person who switches it on; the German name is shown in brackets here. The same names appear under **Knowledge Base** and in the agent selection in Chat.
 
 ## Example questions from the demo set
 

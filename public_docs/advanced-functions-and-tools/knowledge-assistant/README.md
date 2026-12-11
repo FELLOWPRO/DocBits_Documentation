@@ -1,6 +1,10 @@
-# DocBits Company Brain
+# Company Brain
 
-DocBits Company Brain answers questions from **your own documents**, inside the DocBits client. Every answer names the document it comes from, and one click opens that document next to the answer at the place where the information was found. You do not have to trust the answer: you open the source and check it.
+**Find the answer, and put knowledge to work.**
+
+Company Brain is the part of DocBits that works with your own documents: contracts, certificates, reports, manuals, protocols and scans. You ask in plain sentences and get the answer together with the passage in the original. Every answer names the document it comes from, and one click opens that document next to the answer. You do not have to trust the answer. You open the source and check it.
+
+Then the knowledge goes to work. An agent takes over a recurring question, an automation delivers it every Monday, and the knowledge graph shows what belongs together across documents.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -14,11 +18,25 @@ _Company Brain: from shared knowledge to agent automation · English · 2:22 min
 
 [Download Company Brain video](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/en.mp4)
 
+<figure><img src="../../.gitbook/assets/cb-chat-start-en.png" alt="Company Brain with the tabs Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space and Settings, and an empty chat with the input field"><figcaption><p>Company Brain in the DocBits client: the tabs at the top, an empty chat below.</p></figcaption></figure>
+
 <figure><img src="../../.gitbook/assets/ka-source-preview-en.png" alt="Chat answer about a change order with the source preview on the right showing the scanned document and the note Found on page 1"><figcaption><p>An answer with its source: the document opens next to the chat.</p></figcaption></figure>
 
 {% hint style="info" %}
 All examples in this section use **invented demo data**: fictitious companies, document numbers, amounts and values. They only show how the assistant works. They are not customer data and not a promise of results with your documents.
 {% endhint %}
+
+## The building blocks
+
+| Building block | What it is | Where you find it |
+| --- | --- | --- |
+| **Knowledge base** | A shelf for your documents. DocBits reads them, also scans and photos, and makes them searchable. | **Knowledge Base** tab, see [Set up a knowledge base](set-up-a-knowledge-base.md) |
+| **Chat** | The conversation. You ask, the agent looks things up and shows the source of each answer. | **Chat** tab, see [Chat with sources](chat-with-sources.md) |
+| **Agent** | A specialist with fixed instructions and fixed knowledge bases. Built-in agents exist, and you can create your own, even from one sentence. | **Agents** tab, see [Agents](agents.md) |
+| **Automation** | A task that comes back on its own, for example a report every Monday at 07:00. | **Automations** tab, see [Automations](automations.md) |
+| **Approval** | The assistant asks before it changes anything. You choose how far it may act. | **Settings** → **Assistant**, see [Approvals and access levels](approvals.md) |
+| **Knowledge graph** | A map of the parties, contracts and dates that belong together across documents. Optional. | **Graph** tab of a knowledge base, see [Knowledge graph](knowledge-graph.md) |
+| **Industry template** | Three ready-made knowledge bases and three agents for your industry. Nine industries are available. | **Settings** → **Organisation**, see [Industry templates](industry-templates/README.md) |
 
 ## What you can do with it
 
@@ -27,14 +45,18 @@ All examples in this section use **invented demo data**: fictitious companies, d
 * **Get "not in the documents" instead of an invented number.** If the information is not in your uploaded documents, the assistant says so. That is an answer you can act on: the document is missing.
 * **Read scans and photos of documents.** Scanned PDFs are read by text recognition and can then be searched and queried.
 * **Ask in your language.** In our tests the answer followed the language of the question (German, English and French were tested), even when the document was written in another language.
-* **Start from an industry template.** An administrator switches on a template for eight industries and gets ready-made knowledge bases and assistants. See [Industry templates](industry-templates/README.md).
+* **Describe an agent in one sentence.** Company Brain proposes the knowledge bases and the instructions. See [Agents](agents.md).
+* **Let a question run on a schedule.** See [Automations](automations.md).
+* **Start from an industry template.** An administrator switches on a template for one of nine industries and gets ready-made knowledge bases and agents. See [Industry templates](industry-templates/README.md).
 
 ## How it works in four steps
 
-1. **An administrator switches Company Brain on** for your organization and, if wanted, an industry template. See [Tasks and where to find them](tasks-and-where-to-find-them.md#switch-on-company-brain-administrator).
+1. **An administrator switches Company Brain on** for your organization and, if wanted, an industry template. See [Administration](administration.md).
 2. **You upload documents** into a knowledge base (PDF, scanned PDF, Word, Excel, Markdown, text, photos).
-3. **You ask a question in Chat** and choose an agent. See [Choose the right agent](choose-the-right-agent.md).
+3. **You ask a question in Chat** and choose an agent. See [Chat with sources](chat-with-sources.md).
 4. **You open the source** below the answer and confirm the value in the document.
+
+Once a question is worth repeating, create an agent for it and an automation that runs it on a schedule.
 
 ## What it is not
 
@@ -51,22 +73,30 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 
 | Page | Use it to |
 | --- | --- |
-| [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task: set up, upload, ask, check sources, manage knowledge bases |
-| [Knowledge bases: what is read and how to ask](knowledge-bases-and-search.md) | Understand that nothing has to be defined for extraction, what name and description do, and how to ask for exact numbers |
+| [What is the DocBits Knowledge Base?](what-is-the-knowledge-base.md) | Understand the knowledge base as a shelf for your documents |
+| [Set up a knowledge base](set-up-a-knowledge-base.md) | Choose type, indexing, description and document kind when you create a knowledge base |
+| [Chat with sources](chat-with-sources.md) | Ask a question, choose an agent, open the source and read what each answer shows |
+| [Agents](agents.md) | Pick a built-in agent, describe a new agent in one sentence, or let several agents share a task |
+| [Automations](automations.md) | Run a question on a schedule and read the result |
+| [Approvals and access levels](approvals.md) | Decide how far the assistant may act and approve or reject its changes |
+| [Knowledge graph](knowledge-graph.md) | Switch on the map of parties, contracts and dates, and ask questions across documents |
+| [Industry templates](industry-templates/README.md) | See what the template for your industry provides, with example questions |
+| [Credits and billing](credits-and-billing.md) | See how importing documents uses credits |
+| [Administration](administration.md) | Administrators: switch on Company Brain, templates, functions and sub-organizations |
+| [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task |
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
-| [Knowledge graph](knowledge-graph.md) | Understand what the switch **Enable Entity-Relationship Extraction** does, what it costs and how to use the result |
 | [Review connection types](review-connection-types.md) | Approve, change or reject the connection types the assistant proposes for the knowledge graph, and undo each decision |
-| [Choose where a connection comes from](set-connection-source.md) | Allow a connection type or a kind of entry only from certain sources, for example orders only from the table |
-| [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |
+| [Choose where a connection comes from](set-connection-source.md) | Allow a connection type or a kind of entry only from certain sources |
+| [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading |
 | [Have invoice processing times explained in the chat](invoice-processing-times.md) | Ask why an invoice was paid late and read the answer with days per step |
 | [Set up invoice processing times](invoice-processing-times-setup.md) | Administrators: switch on the function per organization and check it |
 | [Set up unit of measure reconcile](uom-reconcile-setup.md) | Administrators: switch on the function per organization, check master data and tolerances |
+| [Knowledge bases: what is read and how to ask](knowledge-bases-and-search.md) | Learn what DocBits reads from a document and how to ask for an exact number |
 | [Troubleshooting](troubleshooting.md) | Look up a symptom and the action that helps |
 | [What it can and cannot do](what-it-can-and-cannot-do.md) | Understand the limits and what has been tested |
 | [Models, limits and glossary](models-limits-glossary.md) | See which kinds of models are used, where the knowledge graph is kept, its limits and the terms used |
-| [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information, read the sources and know the limits |
-| [Switch on and control web search](web-search-admin.md) | Administrators: switch on the optional web search, set confirmation, and understand data protection and limits |
-| [Industry templates](industry-templates/README.md) | See what the template for your industry provides, with example questions |
+| [Use web search in the assistant](web-search-use.md) | Users: ask questions that need public information and know the limits |
+| [Switch on and control web search](web-search-admin.md) | Administrators: switch on the optional web search and understand data protection and limits |
 
 {% hint style="warning" %}
 The demo documents we tested with are short and clean. How well the assistant works with your documents, for example long contracts, handwriting or poor copies, only a pilot with your own documents can show.

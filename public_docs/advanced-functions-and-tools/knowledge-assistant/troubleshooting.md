@@ -33,7 +33,7 @@ Most problems are solved with **Rebuild Document** (process the document again) 
 
 | Symptom | Cause (short) | Action |
 | --- | --- | --- |
-| The **Industry templates** tab is missing in Settings | You are not an administrator. Only administrators see the tab. | Ask your administrator to switch the template on. |
+| The **Organisation** tab with **Industry templates** is missing in Settings | You are not an administrator. Only administrators see the tab. | Ask your administrator to switch the template on. |
 | The template is on, but the assistants are missing in Chat | You are signed in to another organization, or the template was switched off with **Switch off**. Templates apply per organization; assistants disappear when switched off, documents stay. | Check the organization at the top right and check that the card under **Industry templates** shows "On". |
 | Upload, edit, delete and download are not offered | Your role is Viewer. | Ask your administrator to change your role to Contributor. |
 

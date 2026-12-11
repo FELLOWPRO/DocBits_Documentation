@@ -10,21 +10,21 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity (German: Technische Dokumentation und Konformität)
+* Service, spare parts and faults (German: Service, Ersatzteile und Störungen)
+* Suppliers, purchasing and quality records (German: Lieferanten, Einkauf und Qualitätsnachweise)
 
-**Assistants** (you choose one in Chat):
+**Agents** (you choose one in Chat):
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation (German: Konformitäts-Assistent Maschinenverordnung)
+* Service assistant spare parts and faults (German: Service-Assistent Ersatzteile und Störungen)
+* Weekly deadline and certificate overview (German: Wöchentliche Frist- und Zertifikatsübersicht)
 
-The names and descriptions come with the template and are currently in German. The same names appear under **Knowledge Base** and in the agent selection in Chat.
+The names and descriptions come with the template. They are created in the language of the person who switches it on; the German name is shown in brackets here. The same names appear under **Knowledge Base** and in the agent selection in Chat.
 
 ## Example questions from the demo set
 

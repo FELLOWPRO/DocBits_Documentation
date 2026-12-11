@@ -2,7 +2,7 @@
 
 Company Brain is a **research aid with sources**. It finds what is in your documents and shows where. It replaces neither checking at the source nor a professional, legal or quality-assurance decision. For chemistry, life sciences and dangerous goods in particular: **open the source and read the passage yourself before every decision.**
 
-Our tests used invented, short and clean demo documents (30 per industry, eight industries). Most of them ran on a separate test installation in November 2026. On the current development environment we additionally checked the screens, one example question with its source preview, the industry templates and the document list. Deleting documents, roles, the separation of organizations and the processing of uploads were not re-tested there. How well the assistant works with your documents only a pilot with your own documents can show.
+Our tests used invented, short and clean demo documents (30 per industry in eight industries; ten test contracts for Legal and contracts). Most of them ran on a separate test installation in November 2026. On the current development environment we additionally checked the screens, one example question with its source preview, the industry templates and the document list. Deleting documents, roles, the separation of organizations and the processing of uploads were not re-tested there. How well the assistant works with your documents only a pilot with your own documents can show.
 
 Labels used below:
 
@@ -93,9 +93,9 @@ Questions about processing location, the language model used and data processing
 | On screen, documents cannot be moved between knowledge bases; between folders within one knowledge base they can. | Known limitation |
 | The copy of a knowledge base has the same name as the original. | Known limitation |
 | DocBits documents (invoices, delivery notes, contracts) as a knowledge source without uploading again (**From DocBits**): the transfer was verified through the interface for developers and the selection panel exists. We did not add documents through the panel. Everyone who can open the knowledge base can read the added content. | Known limitation |
-| The weekly overview (Automations) is off by default, delivers its result into the assistant's history and sends no e-mail. In the tests it ran on manual start in all eight industries. | Proven in test |
+| The weekly overview (Automations) is off by default, delivers its result into the assistant's history and sends no e-mail. In the tests it ran on manual start in eight of the nine industries. | Proven in test |
 | Tools that require signing in to an external service cannot currently be signed in to in Company Brain. | Known limitation |
-| Wiki and knowledge graph were tested on a separate demo knowledge base, not on the industry templates. | Known limitation |
+| The knowledge graph is part of the industry template Legal and contracts. It was tested on separate demo knowledge bases; the ten test contracts of the template have expected results but no completed acceptance run yet. | Known limitation |
 
 ## Response times
 

@@ -10,8 +10,8 @@ We measured the behavior described here on our DocBits Local test installation o
 
 ## Switch it on
 
-1. Open **Settings** → **Module** → **Document Integration**.
-2. Open the card **Company Brain** and go to **Functions**.
+1. Open **Company Brain** → **Settings** and choose the **Organisation** tab. Only administrators see this tab.
+2. Scroll to **Functions**.
 3. Switch on **Invoice processing times**.
 
 The setting applies to the whole organization. In the German interface the switch is called **Rechnungs-Durchlaufzeiten**.

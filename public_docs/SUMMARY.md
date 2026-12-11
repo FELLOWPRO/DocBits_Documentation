@@ -4,6 +4,7 @@
 
 * [DocBits](README.md)
   * [DocBits 的主要功能](overview-and-basics/readme/key-features-of-docbits.md)
+* [视频库](video-library.md)
 * [功能视频](feature-videos/README.md)
   * [DocBits Advanced Workflow](feature-videos/advanced-workflow.md)
 * [关于我们的培训视频](about-training-videos.md)

@@ -14,21 +14,21 @@ Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 
 
 ## Qué ofrece la plantilla
 
-Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+Un administrador activa la plantilla de este sector en **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
 
 **Bases de conocimiento** (en ellas cargas tus documentos):
 
-* Frachtverträge und Schadensfälle
-* Zoll und Gefahrgut
-* Luftfahrt: Teile und Freigaben
+* Contratos de transporte y siniestros (alemán: Frachtverträge und Schadensfälle)
+* Aduanas y mercancías peligrosas (alemán: Zoll und Gefahrgut)
+* Aviación: piezas y liberaciones (alemán: Luftfahrt: Teile und Freigaben)
 
-**Asistentes** (eliges uno en Chat):
+**Agentes** (eliges uno en Chat):
 
-* Frachtschaden-Assistent CMR
-* Nachweis-Wächter
-* Teile-Herkunftsprüfer
+* Asistente de daños en el transporte CMR (alemán: Frachtschaden-Assistent CMR)
+* Control de comprobantes (alemán: Nachweis-Wächter)
+* Verificador del origen de piezas (alemán: Teile-Herkunftsprüfer)
 
-Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+Los nombres y las descripciones vienen con la plantilla. Se crean en el idioma de la persona que la activa; aquí se muestra entre paréntesis el nombre en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
 
 ## Preguntas de ejemplo del conjunto de demostración
 

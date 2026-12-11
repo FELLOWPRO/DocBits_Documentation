@@ -10,8 +10,8 @@ Hemos medido el comportamiento descrito aquí en nuestra instalación de pruebas
 
 ## Activarla
 
-1. Abre **Settings** → **Module** → **Document Integration**.
-2. Abre la tarjeta **Company Brain** y ve a **Functions**.
+1. Abre **Company Brain** → **Ajustes** y elige la pestaña **Organisation**. Solo los administradores ven esta pestaña.
+2. Desplázate hasta **Functions**.
 3. Activa **Invoice processing times**.
 
 El ajuste se aplica a toda la organización. En la interfaz en alemán el interruptor se llama **Rechnungs-Durchlaufzeiten**.

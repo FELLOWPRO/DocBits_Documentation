@@ -26,11 +26,11 @@ Hemos probado en detalle los asistentes de las plantillas sectoriales. No hemos 
 
 Si no estás seguro, empieza con **Quick Answer** o con el asistente de tu plantilla, y abre la fuente.
 
-## Asistentes de las plantillas sectoriales
+## Agentes de las plantillas sectoriales
 
-Los **Custom Agents** de la lista son los asistentes de tus plantillas sectoriales (consulta [Plantillas sectoriales](industry-templates/README.md)). Están preparados para los documentos de un sector: cada uno tiene instrucciones fijas y trabaja con las bases de conocimiento de su plantilla. Todos trabajan en varios pasos y usan la búsqueda, la lectura de documentos y el listado de documentos; algunos también pueden hacerte una pregunta.
+Los **Custom Agents** de la lista son los agentes de tus plantillas sectoriales (consulta [Plantillas sectoriales](industry-templates/README.md)). Están preparados para los documentos de un sector: cada uno tiene instrucciones fijas y trabaja con las bases de conocimiento de su plantilla. Todos trabajan en varios pasos y usan la búsqueda, la lectura de documentos y el listado de documentos; algunos también pueden hacerte una pregunta. <!-- docbits/templates/*/agents.yaml: 27 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 17 with ask_user, 2 with query_knowledge_graph -->
 
-Al elegir uno, sus bases de conocimiento aparecen como chips encima del campo de entrada. Para preguntas sobre los documentos de tu sector, elige el asistente correspondiente en lugar de un agente integrado.
+Al elegir uno, sus bases de conocimiento aparecen como chips encima del campo de entrada. Para preguntas sobre los documentos de tu sector, elige el agente correspondiente en lugar de un agente integrado.
 
 ## Elegir las bases de conocimiento
 
@@ -38,7 +38,7 @@ Los agentes integrados están configurados para buscar en todas las bases de con
 
 ## Wiki y grafo de conocimiento: qué esperar
 
-Los dos agentes especializados solo ayudan en bases de conocimiento que tienen el índice correspondiente. En las plantillas sectoriales, las bases de conocimiento usan la búsqueda de documentos estándar («RAG Search»); no tienen ni Wiki ni grafo de conocimiento. La opción Wiki y el ajuste del grafo de conocimiento se ofrecen en los ajustes de la base de conocimiento, y ambos agentes aparecen en la lista de agentes. Hemos probado el Wiki y el grafo de conocimiento solo en una base de conocimiento de demostración aparte, no en las plantillas sectoriales ni de extremo a extremo.
+Los dos agentes especializados solo ayudan en bases de conocimiento que tienen el índice correspondiente. Ocho de las nueve plantillas sectoriales usan la búsqueda de documentos estándar («RAG Search») y no tienen ni Wiki ni grafo de conocimiento. La plantilla **Jurídico y contratos** construye un grafo de conocimiento en su base de conocimiento **Contratos y adendas** (consulta [Jurídico y contratos](industry-templates/legal-and-contracts.md)). La opción Wiki y el ajuste del grafo de conocimiento se ofrecen en los ajustes de la base de conocimiento, y ambos agentes aparecen en la lista de agentes. Hemos probado el Wiki y el grafo de conocimiento en bases de conocimiento de demostración aparte, no de extremo a extremo en las plantillas sectoriales. <!-- docbitsEmbed.ts 187-243: wiki not hidden; graph shown only when the backend reports the graph capability -->
 
 ## Qué no está disponible
 

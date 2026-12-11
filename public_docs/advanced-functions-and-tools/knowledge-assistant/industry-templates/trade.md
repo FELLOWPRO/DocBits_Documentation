@@ -8,21 +8,21 @@ Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 
 
 ## Qué ofrece la plantilla
 
-Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+Un administrador activa la plantilla de este sector en **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
 
 **Bases de conocimiento** (en ellas cargas tus documentos):
 
-* Lieferantenverträge und Konditionen
-* Artikel- und Produktdokumentation
-* Lieferanten-Compliance und Zertifikate
+* Contratos y condiciones de proveedores (alemán: Lieferantenverträge und Konditionen)
+* Documentación de artículos y productos (alemán: Artikel- und Produktdokumentation)
+* Cumplimiento de proveedores y certificados (alemán: Lieferanten-Compliance und Zertifikate)
 
-**Asistentes** (eliges uno en Chat):
+**Agentes** (eliges uno en Chat):
 
-* Konditionen-Prüfer
-* Reklamations-Assistent
-* Wöchentlicher Fristenbericht
+* Verificador de condiciones (alemán: Konditionen-Prüfer)
+* Asistente de reclamaciones (alemán: Reklamations-Assistent)
+* Informe semanal de plazos (alemán: Wöchentlicher Fristenbericht)
 
-Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+Los nombres y las descripciones vienen con la plantilla. Se crean en el idioma de la persona que la activa; aquí se muestra entre paréntesis el nombre en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
 
 ## Preguntas de ejemplo del conjunto de demostración
 

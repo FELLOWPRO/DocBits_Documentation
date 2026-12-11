@@ -12,8 +12,8 @@ Hemos medido el comportamiento descrito aquí en nuestra instalación de pruebas
 
 ## Activar la búsqueda web
 
-1. Abre **Settings** → **Module** → **Document Integration**.
-2. Abre la tarjeta **Company Brain** y ve a **Functions**.
+1. Abre **Company Brain** → **Ajustes** y elige la pestaña **Organisation**. Solo los administradores ven esta pestaña.
+2. Desplázate hasta **Functions**.
 3. Activa **Web search**.
 
 El ajuste se aplica a toda la organización. Si la búsqueda web está desactivada, el asistente indica al usuario que un administrador puede activarla en **Functions**.

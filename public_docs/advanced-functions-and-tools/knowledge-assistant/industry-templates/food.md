@@ -14,21 +14,21 @@ Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 
 
 ## Qué ofrece la plantilla
 
-Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+Un administrador activa la plantilla de este sector en **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
 
 **Bases de conocimiento** (en ellas cargas tus documentos):
 
-* Lieferanten und Rückverfolgung
-* Spezifikationen und Kennzeichnung
-* Qualitätssystem und HACCP
+* Proveedores y trazabilidad (alemán: Lieferanten und Rückverfolgung)
+* Especificaciones y etiquetado (alemán: Spezifikationen und Kennzeichnung)
+* Sistema de calidad y APPCC (HACCP) (alemán: Qualitätssystem und HACCP)
 
-**Asistentes** (eliges uno en Chat):
+**Agentes** (eliges uno en Chat):
 
-* Rückruf- und Rückverfolgungs-Assistent
-* Spezifikations- und Allergen-Assistent
-* Wöchentliche Zertifikats- und Auditfristen
+* Asistente de retiradas y trazabilidad (alemán: Rückruf- und Rückverfolgungs-Assistent)
+* Asistente de especificaciones y alérgenos (alemán: Spezifikations- und Allergen-Assistent)
+* Plazos semanales de certificados y auditorías (alemán: Wöchentliche Zertifikats- und Auditfristen)
 
-Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+Los nombres y las descripciones vienen con la plantilla. Se crean en el idioma de la persona que la activa; aquí se muestra entre paréntesis el nombre en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
 
 ## Preguntas de ejemplo del conjunto de demostración
 

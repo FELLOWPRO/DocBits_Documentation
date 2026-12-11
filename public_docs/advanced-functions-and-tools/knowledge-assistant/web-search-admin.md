@@ -12,8 +12,8 @@ Opisane tu zachowanie zmierzyliśmy na naszej instalacji testowej DocBits Local 
 
 ## Włączanie wyszukiwania internetowego
 
-1. Otwórz **Settings** → **Module** → **Document Integration**.
-2. Otwórz kartę **Company Brain** i przejdź do **Functions**.
+1. Otwórz **Company Brain** → **Ustawienia** i wybierz kartę **Organisation**. Tę kartę widzą tylko administratorzy.
+2. Przewiń do **Functions**.
 3. Włącz **Web search**.
 
 Ustawienie dotyczy całej organizacji. Jeśli wyszukiwanie internetowe jest wyłączone, asystent informuje użytkownika, że administrator może je włączyć w **Functions**.

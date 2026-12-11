@@ -10,8 +10,8 @@ Opisane tu zachowanie zmierzyliśmy na naszej instalacji testowej DocBits Local 
 
 ## Włączanie
 
-1. Otwórz **Settings** → **Module** → **Document Integration**.
-2. Otwórz kartę **Company Brain** i przejdź do **Functions**.
+1. Otwórz **Company Brain** → **Ustawienia** i wybierz kartę **Organisation**. Tę kartę widzą tylko administratorzy.
+2. Przewiń do **Functions**.
 3. Włącz **Invoice processing times**.
 
 Ustawienie dotyczy całej organizacji. W interfejsie niemieckim przełącznik nazywa się **Rechnungs-Durchlaufzeiten**.

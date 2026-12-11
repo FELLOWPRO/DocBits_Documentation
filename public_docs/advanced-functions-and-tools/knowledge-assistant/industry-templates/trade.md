@@ -10,21 +10,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
 **Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
 
-* Lieferantenverträge und Konditionen
-* Artikel- und Produktdokumentation
-* Lieferanten-Compliance und Zertifikate
+* Supplier contracts and terms (niem. Lieferantenverträge und Konditionen)
+* Article and product documentation (niem. Artikel- und Produktdokumentation)
+* Supplier compliance and certificates (niem. Lieferanten-Compliance und Zertifikate)
 
-**Asystenci** (jednego wybierasz w Chat):
+**Agenci** (jednego wybierasz w Czacie):
 
-* Konditionen-Prüfer
-* Reklamations-Assistent
-* Wöchentlicher Fristenbericht
+* Terms checker (niem. Konditionen-Prüfer)
+* Complaints assistant (niem. Reklamations-Assistent)
+* Weekly deadline report (niem. Wöchentlicher Fristenbericht)
 
-Nazwy i opisy pochodzą z szablonu i są obecnie po niemiecku. Te same nazwy pojawiają się w **Knowledge Base** i w wyborze agenta w Chat.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

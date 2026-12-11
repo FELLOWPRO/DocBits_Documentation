@@ -1,6 +1,10 @@
-# DocBits Company Brain
+# Company Brain
 
-Company Brain odpowiada na pytania na podstawie **Twoich własnych dokumentów**, bezpośrednio w kliencie DocBits. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi w miejscu, w którym znaleziono informację. Nie musisz ufać odpowiedzi bez sprawdzenia: otwórz źródło i zweryfikuj ją.
+**Znajdź odpowiedź i wykorzystaj wiedzę w działaniu.**
+
+Company Brain to ta część DocBits, która pracuje z Twoimi własnymi dokumentami: umowami, certyfikatami, raportami, instrukcjami, protokołami i skanami. Pytasz pełnymi zdaniami i dostajesz odpowiedź razem z fragmentem oryginału. Każda odpowiedź wskazuje dokument źródłowy, a jedno kliknięcie otwiera go obok odpowiedzi. Nie musisz ufać odpowiedzi bez sprawdzenia: otwierasz źródło i weryfikujesz ją.
+
+Potem wiedza zaczyna pracować. Agent przejmuje powtarzające się pytanie, automatyzacja dostarcza je w każdy poniedziałek, a graf wiedzy pokazuje, co łączy się ze sobą w różnych dokumentach.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
@@ -14,11 +18,25 @@ _Company Brain: od wspólnej wiedzy do automatyzacji przez agentów · Polski ·
 
 [Pobierz film Company Brain](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/company-brain-xiaohei/v1/pl.mp4)
 
+<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Company Brain z kartami Czat, Baza wiedzy, Agenty, Automatyzacje, Narzędzia, Przestrzeń współdzielona i Ustawienia oraz pusty czat z polem wprowadzania"><figcaption><p>Company Brain w kliencie DocBits: karty u góry, pod nimi pusty czat.</p></figcaption></figure>
+
 <figure><img src="../../.gitbook/assets/ka-source-preview-pl.png" alt="Polska odpowiedź na czacie ze źródłem otwartym po prawej stronie i informacją Znaleziono na stronie 1"><figcaption><p>Odpowiedź ze źródłem: dokument otwiera się obok czatu.</p></figcaption></figure>
 
 {% hint style="info" %}
 Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne**: fikcyjne firmy, numery dokumentów, kwoty i wartości. Pokazują jedynie sposób działania asystenta. Nie są to dane klientów ani obietnica rezultatów z Twoimi dokumentami.
 {% endhint %}
+
+## Elementy składowe
+
+| Element | Czym jest | Gdzie go znajdziesz |
+| --- | --- | --- |
+| **Baza wiedzy** | Półka na Twoje dokumenty. DocBits je odczytuje, także skany i zdjęcia, i czyni przeszukiwalnymi. | Karta **Baza wiedzy**, zobacz [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) |
+| **Czat** | Rozmowa. Pytasz, agent wyszukuje i pokazuje źródło każdej odpowiedzi. | Karta **Czat**, zobacz [Czat ze źródłami](chat-with-sources.md) |
+| **Agent** | Specjalista ze stałymi instrukcjami i stałymi bazami wiedzy. Są agenci wbudowani, a własnych możesz tworzyć, nawet z jednego zdania. | Karta **Agenty**, zobacz [Agenci](agents.md) |
+| **Automatyzacja** | Zadanie, które wraca samo, na przykład raport w każdy poniedziałek o 07:00. | Karta **Automatyzacje**, zobacz [Automatyzacje](automations.md) |
+| **Zatwierdzenie** | Asystent pyta, zanim cokolwiek zmieni. Ty wybierasz, jak daleko może się posunąć. | **Ustawienia** → **Assistant**, zobacz [Zatwierdzenia i poziomy dostępu](approvals.md) |
+| **Graf wiedzy** | Mapa stron, umów i terminów, które łączą się ze sobą w różnych dokumentach. Opcjonalny. | Karta **Graph** bazy wiedzy, zobacz [Graf wiedzy](knowledge-graph.md) |
+| **Szablon branżowy** | Trzy gotowe bazy wiedzy i trzech agentów dla Twojej branży. Dostępnych jest dziewięć branż. | **Ustawienia** → **Organisation**, zobacz [Szablony branżowe](industry-templates/README.md) |
 
 ## Co możesz zrobić
 
@@ -27,14 +45,18 @@ Wszystkie przykłady w tej sekcji wykorzystują **wymyślone dane demonstracyjne
 * **Otrzymać informację „nie ma w dokumentach” zamiast wymyślonej liczby.** Jeśli informacji nie ma w przesłanych dokumentach, asystent to komunikuje. To przydatna odpowiedź: brakuje dokumentu.
 * **Odczytywać skany i zdjęcia dokumentów.** Zeskanowane pliki PDF są odczytywane przez rozpoznawanie tekstu, dzięki czemu można je przeszukiwać i analizować.
 * **Zadawać pytania w swoim języku.** W naszych testach odpowiedź była zgodna z językiem pytania (testowano niemiecki, angielski i francuski), nawet gdy dokument był napisany w innym języku.
-* **Rozpocząć od szablonu branżowego.** Administrator włącza szablon dla ośmiu branż i otrzymuje gotowe bazy wiedzy oraz asystentów. Zobacz [Szablony branżowe](industry-templates/README.md).
+* **Opisać agenta jednym zdaniem.** Company Brain proponuje bazy wiedzy i instrukcje. Zobacz [Agenci](agents.md).
+* **Uruchamiać pytanie według harmonogramu.** Zobacz [Automatyzacje](automations.md).
+* **Rozpocząć od szablonu branżowego.** Administrator włącza szablon dla jednej z dziewięciu branż i otrzymuje gotowe bazy wiedzy oraz agentów. Zobacz [Szablony branżowe](industry-templates/README.md).
 
 ## Jak to działa w czterech krokach
 
-1. **Administrator włącza Company Brain** dla Twojej organizacji oraz, jeśli jest to potrzebne, szablon branżowy. Zobacz [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md#wlaczanie-company-brain-administrator).
+1. **Administrator włącza Company Brain** dla Twojej organizacji oraz, jeśli jest to potrzebne, szablon branżowy. Zobacz [Administracja](administration.md).
 2. **Przesyłasz dokumenty** do bazy wiedzy (PDF, zeskanowane PDF, Word, Excel, Markdown, tekst, zdjęcia).
-3. **Zadajesz pytanie na czacie** i wybierasz agenta. Zobacz [Wybór odpowiedniego agenta](choose-the-right-agent.md).
+3. **Zadajesz pytanie na czacie** i wybierasz agenta. Zobacz [Czat ze źródłami](chat-with-sources.md).
 4. **Otwierasz źródło** pod odpowiedzią i potwierdzasz wartość w dokumencie.
+
+Gdy pytanie warto powtarzać, utwórz dla niego agenta i automatyzację, która uruchamia je według harmonogramu.
 
 ## Czym nie jest
 
@@ -51,20 +73,30 @@ Przeczytaj [Co potrafi, a czego nie](what-it-can-and-cannot-do.md), zanim wykorz
 
 | Strona | Do czego służy |
 | --- | --- |
-| [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md) | Znalezienie odpowiednich kliknięć dla każdego zadania: konfiguracja, przesyłanie, pytania, sprawdzanie źródeł i zarządzanie bazami wiedzy |
+| [Czym jest baza wiedzy DocBits?](what-is-the-knowledge-base.md) | Zrozumienie bazy wiedzy jako półki na Twoje dokumenty |
+| [Konfiguracja bazy wiedzy](set-up-a-knowledge-base.md) | Wybór typu, indeksowania, opisu i rodzaju dokumentu przy tworzeniu bazy wiedzy |
+| [Czat ze źródłami](chat-with-sources.md) | Zadawanie pytań, wybór agenta, otwieranie źródła i czytanie tego, co pokazuje każda odpowiedź |
+| [Agenci](agents.md) | Wybór wbudowanego agenta, opisanie nowego agenta jednym zdaniem albo podział zadania między kilku agentów |
+| [Automatyzacje](automations.md) | Uruchamianie pytania według harmonogramu i czytanie wyniku |
+| [Zatwierdzenia i poziomy dostępu](approvals.md) | Decydowanie, jak daleko asystent może się posunąć, oraz zatwierdzanie i odrzucanie jego zmian |
+| [Graf wiedzy](knowledge-graph.md) | Włączenie mapy stron, umów i terminów oraz zadawanie pytań obejmujących wiele dokumentów |
+| [Szablony branżowe](industry-templates/README.md) | Sprawdzenie, co oferuje szablon dla Twojej branży, wraz z przykładowymi pytaniami |
+| [Kredyty i rozliczenia](credits-and-billing.md) | Sprawdzenie, jak import dokumentów zużywa kredyty |
+| [Administracja](administration.md) | Administratorzy: włączenie Company Brain, szablonów, funkcji i sub-organizacji |
+| [Zadania i gdzie je znaleźć](tasks-and-where-to-find-them.md) | Znalezienie odpowiednich kliknięć dla każdego zadania |
 | [Wybór odpowiedniego agenta](choose-the-right-agent.md) | Poznanie wbudowanych agentów i wybór właściwego do swojego pytania |
 | [Sprawdzanie typów połączeń](review-connection-types.md) | Zatwierdzanie, zmienianie lub odrzucanie typów połączeń, które asystent proponuje dla grafu wiedzy, i cofanie każdej decyzji |
-| [Wybór, skąd pochodzi połączenie](set-connection-source.md) | Zezwalanie na typ połączenia lub rodzaj elementu tylko z określonych źródeł, na przykład zamówienia wyłącznie z tabeli |
-| [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md) | Zapytanie, dlaczego ilość, jednostka lub cena na fakturze różni się od zamówienia, przyjęcia i konosamentu, oraz odczytanie odpowiedzi |
+| [Wybór, skąd pochodzi połączenie](set-connection-source.md) | Zezwalanie na typ połączenia lub rodzaj elementu tylko z określonych źródeł |
+| [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md) | Zapytanie, dlaczego ilość, jednostka lub cena na fakturze różni się od zamówienia, przyjęcia i konosamentu |
 | [Wyjaśnienie czasu przetwarzania faktur na czacie](invoice-processing-times.md) | Zapytanie, dlaczego faktura została opłacona z opóźnieniem, oraz odczytanie odpowiedzi z liczbą dni dla każdego etapu |
 | [Konfiguracja czasu przetwarzania faktur](invoice-processing-times-setup.md) | Administratorzy: włączenie funkcji dla organizacji i jej sprawdzenie |
 | [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md) | Administratorzy: włączenie funkcji dla organizacji oraz sprawdzenie danych podstawowych i tolerancji |
+| [Bazy wiedzy: co jest odczytywane i jak pytać](knowledge-bases-and-search.md) | Poznanie tego, co DocBits odczytuje z dokumentu, i sposobu pytania o dokładny numer |
 | [Rozwiązywanie problemów](troubleshooting.md) | Wyszukanie objawu i działania, które pomaga go rozwiązać |
 | [Co potrafi, a czego nie](what-it-can-and-cannot-do.md) | Zrozumienie ograniczeń i zakresu testów |
 | [Modele, ograniczenia i słownik pojęć](models-limits-glossary.md) | Sprawdzenie, jakich rodzajów modeli używa asystent, gdzie przechowywany jest graf wiedzy, jakie ma ograniczenia i jakie pojęcia występują w tej sekcji |
-| [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md) | Użytkownicy: zadawanie pytań wymagających informacji publicznych, czytanie źródeł i poznanie ograniczeń |
-| [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md) | Administratorzy: włączenie opcjonalnego wyszukiwania internetowego, ustawienie potwierdzania oraz zrozumienie ochrony danych i ograniczeń |
-| [Szablony branżowe](industry-templates/README.md) | Sprawdzenie, co oferuje szablon dla Twojej branży, wraz z przykładowymi pytaniami |
+| [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md) | Użytkownicy: zadawanie pytań wymagających informacji publicznych i poznanie ograniczeń |
+| [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md) | Administratorzy: włączenie opcjonalnego wyszukiwania internetowego oraz zrozumienie ochrony danych i ograniczeń |
 
 {% hint style="warning" %}
 Dokumenty demonstracyjne użyte w naszych testach są krótkie i czytelne. Dopiero pilotaż z własnymi dokumentami pokaże, jak asystent poradzi sobie na przykład z długimi umowami, pismem odręcznym lub kopiami o słabej jakości.

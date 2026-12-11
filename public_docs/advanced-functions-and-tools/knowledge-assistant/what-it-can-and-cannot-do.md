@@ -2,7 +2,7 @@
 
 Company Brain to **narzędzie badawcze ze źródłami**. Znajduje to, co jest w Twoich dokumentach, i pokazuje, gdzie. Nie zastępuje sprawdzenia w źródle ani decyzji specjalisty, prawnika czy działu zapewnienia jakości. Zwłaszcza w chemii, naukach przyrodniczych i przy towarach niebezpiecznych: **przed każdą decyzją otwórz źródło i samodzielnie przeczytaj fragment.**
 
-W naszych testach użyliśmy wymyślonych, krótkich i czytelnych dokumentów demonstracyjnych (30 na branżę, osiem branż). Większość z nich uruchomiono na osobnej instalacji testowej w listopadzie 2026 r. W bieżącym środowisku deweloperskim dodatkowo sprawdziliśmy ekrany, jedno przykładowe pytanie z podglądem źródła, szablony branżowe i listę dokumentów. Usuwania dokumentów, ról, rozdzielenia organizacji i przetwarzania przesłanych plików tam nie testowaliśmy ponownie. To, jak asystent radzi sobie z Twoimi dokumentami, pokaże dopiero pilotaż z własnymi dokumentami.
+W naszych testach użyliśmy wymyślonych, krótkich i czytelnych dokumentów demonstracyjnych (30 na branżę w ośmiu branżach; dziesięć umów testowych dla szablonu Legal and contracts). Większość z nich uruchomiono na osobnej instalacji testowej w listopadzie 2026 r. W bieżącym środowisku deweloperskim dodatkowo sprawdziliśmy ekrany, jedno przykładowe pytanie z podglądem źródła, szablony branżowe i listę dokumentów. Usuwania dokumentów, ról, rozdzielenia organizacji i przetwarzania przesłanych plików tam nie testowaliśmy ponownie. To, jak asystent radzi sobie z Twoimi dokumentami, pokaże dopiero pilotaż z własnymi dokumentami.
 
 Użyte poniżej oznaczenia:
 
@@ -93,9 +93,9 @@ Pytania o miejsce przetwarzania, używany model językowy i umowy o powierzenie 
 | Na ekranie nie można przenosić dokumentów między bazami wiedzy; między folderami w jednej bazie wiedzy można. | Known limitation |
 | Kopia bazy wiedzy ma taką samą nazwę jak oryginał. | Known limitation |
 | Dokumenty DocBits (faktury, dokumenty dostawy, umowy) jako źródło wiedzy bez ponownego przesyłania (**From DocBits**): przekazanie zweryfikowano przez interfejs dla programistów, a panel wyboru istnieje. Nie dodawaliśmy dokumentów przez panel. Każdy, kto może otworzyć bazę wiedzy, może czytać dodaną treść. | Known limitation |
-| Przegląd tygodniowy (Automations) jest domyślnie wyłączony, dostarcza wynik do historii asystenta i nie wysyła e-maili. W testach uruchomił się po ręcznym starcie we wszystkich ośmiu branżach. | Proven in test |
+| Przegląd tygodniowy (Automations) jest domyślnie wyłączony, dostarcza wynik do historii asystenta i nie wysyła e-maili. W testach uruchomił się po ręcznym starcie w ośmiu z dziewięciu branż. | Proven in test |
 | Narzędzia wymagające logowania do usługi zewnętrznej nie mogą być obecnie zalogowane w Company Brain. | Known limitation |
-| Wiki i graf wiedzy przetestowano na osobnej demonstracyjnej bazie wiedzy, nie na szablonach branżowych. | Known limitation |
+| Graf wiedzy jest częścią szablonu branżowego Legal and contracts. Przetestowano go na osobnych demonstracyjnych bazach wiedzy; dziesięć umów testowych szablonu ma oczekiwane wyniki, ale pełny przebieg odbiorczy jeszcze się nie odbył. | Known limitation |
 
 ## Czasy odpowiedzi
 

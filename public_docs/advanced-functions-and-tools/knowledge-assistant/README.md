@@ -53,6 +53,7 @@ Read [What it can and cannot do](what-it-can-and-cannot-do.md) before you rely o
 | --- | --- |
 | [Tasks and where to find them](tasks-and-where-to-find-them.md) | Find where to click for each task: set up, upload, ask, check sources, manage knowledge bases |
 | [Choose the right agent](choose-the-right-agent.md) | Understand the built-in agents and pick the right one for your question |
+| [Knowledge graph](knowledge-graph.md) | Understand what the switch **Enable Entity-Relationship Extraction** does, what it costs and how to use the result |
 | [Review connection types](review-connection-types.md) | Approve, change or reject the connection types the assistant proposes for the knowledge graph, and undo each decision |
 | [Choose where a connection comes from](set-connection-source.md) | Allow a connection type or a kind of entry only from certain sources, for example orders only from the table |
 | [Have unit of measure differences explained in the chat](uom-reconcile.md) | Ask why quantity, unit or price of an invoice differ from order, receipt and bill of lading, and read the answer |

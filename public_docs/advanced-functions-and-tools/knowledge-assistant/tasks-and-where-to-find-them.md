@@ -1,10 +1,10 @@
 # Tarefas e onde encontrá-las
 
-Tudo começa no cliente DocBits, em **Company Brain**. O menu à esquerda mostra **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** e **Settings**. Faz perguntas no **Chat**, gere documentos na **Knowledge Base** e um administrador ativa os modelos setoriais em **Settings**. **Toolbox** e **Shared Space** não são abordados nesta documentação.
+Tudo começa no cliente DocBits, em **Company Brain**. Os separadores no topo mostram **Chat**, **Base de conhecimento**, **Agentes**, **Automações**, **Ferramentas**, **Espaço Compartilhado** e **Configurações** (em inglês: Knowledge Base, Agents, Automations, Toolbox, Shared Space, Settings). Faz perguntas no **Chat**, gere documentos na **Knowledge Base** e um administrador ativa os modelos setoriais em **Settings**. **Toolbox** e **Shared Space** não são abordados nesta documentação.
 
-Os ecrãs seguem o idioma do seu utilizador DocBits. Verificámos o inglês e o alemão; os nomes abaixo são os ingleses, exatamente como aparecem no ecrã. Os nomes das bases de conhecimento e dos assistentes que acompanham um modelo setorial estão atualmente em alemão, também na interface em inglês.
+Os ecrãs seguem o idioma do seu utilizador DocBits. Verificámos o inglês e o alemão; os nomes abaixo são os ingleses, exatamente como aparecem no ecrã. Os nomes das bases de conhecimento e dos agentes de um modelo setorial são criados no idioma da pessoa que ativa o modelo (alemão ou inglês) e mantêm-se nesse idioma depois.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Menu Company Brain com Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space e Settings, e o chat vazio com o campo de introdução e a seleção de agente Quick Answer"><figcaption><p>O menu Company Brain e um chat vazio. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-pt.png" alt="Menu Company Brain com Chat, Base de conhecimento, Agentes, Automações, Ferramentas, Espaço Compartilhado e Configurações, e o chat vazio com o campo de introdução e a seleção de agente Standard"><figcaption><p>O menu Company Brain e um chat vazio.</p></figcaption></figure>
 
 Coluna de estado: **Disponível** funciona nos nossos testes. **Limitado** funciona com a limitação indicada. **Não disponível** está deliberadamente desativado ou não é oferecido.
 
@@ -13,11 +13,11 @@ Coluna de estado: **Disponível** funciona nos nossos testes. **Limitado** funci
 | Tarefa | Caminho de cliques | O que acontece | Estado |
 | --- | --- | --- | --- |
 | Ativar o Company Brain | Settings → Module → Document Integration → cartão **Company Brain** (administrador) | A entrada **Company Brain** aparece no menu à esquerda. | Disponível |
-| Ativar a pesquisa web (opcional) | Settings → Module → Document Integration → cartão **Company Brain** → **Functions** → **Web search** (administrador) | O assistente pode pesquisar na internet pública; por predefinição, cada texto de pesquisa exige a sua confirmação. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). | Limitado: melhor esforço |
+| Ativar a pesquisa web (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Web search** (administrador) | O assistente pode pesquisar na internet pública; por predefinição, cada texto de pesquisa exige a sua confirmação. Consulte [Ativar e controlar a pesquisa web](web-search-admin.md). | Limitado: melhor esforço |
 | Usar a pesquisa web numa pergunta | Company Brain → Chat → agente **Smart Reasoning** → fazer uma pergunta que exija informação pública | O assistente propõe um texto de pesquisa; confirma-o com **Send**, a não ser que o seu administrador tenha desativado a confirmação. Consulte [Utilizar a pesquisa web no assistente](web-search-use.md). | Limitado: melhor esforço |
-| Ativar um modelo setorial | Company Brain → Settings → **Industry templates** (administrador) | São criadas três bases de conhecimento e três assistentes. | Disponível |
-| Ativar a reconciliação de unidades de medida (opcional) | Settings → Module → Document Integration → cartão **Company Brain** → **Functions** → **Unit of measure reconcile** (administrador) | O assistente pode explicar diferenças de unidade, tamanho da embalagem, quantidade e preço de uma única fatura em relação à encomenda, à receção de mercadorias e ao conhecimento de embarque. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). | Limitado: uma fatura por pergunta, só leitura |
-| Ativar os tempos de processamento de faturas (opcional) | Settings → Module → Document Integration → cartão **Company Brain** → **Functions** → **Invoice processing times** (administrador) | O assistente pode explicar passo a passo o tempo de processamento de uma única fatura. Consulte [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md). | Limitado: uma fatura por pergunta |
+| Ativar um modelo setorial | Company Brain → Settings → **Organisation** → **Industry templates** (administrador) | São criadas três bases de conhecimento e três assistentes. | Disponível |
+| Ativar a reconciliação de unidades de medida (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile** (administrador) | O assistente pode explicar diferenças de unidade, tamanho da embalagem, quantidade e preço de uma única fatura em relação à encomenda, à receção de mercadorias e ao conhecimento de embarque. Consulte [Configurar a reconciliação de unidades de medida](uom-reconcile-setup.md). | Limitado: uma fatura por pergunta, só leitura |
+| Ativar os tempos de processamento de faturas (opcional) | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times** (administrador) | O assistente pode explicar passo a passo o tempo de processamento de uma única fatura. Consulte [Configurar os tempos de processamento de faturas](invoice-processing-times-setup.md). | Limitado: uma fatura por pergunta |
 | Perguntar por que motivo uma fatura foi paga com atraso | Company Brain → Chat → agente **Smart Reasoning** → perguntar com o número da fatura ou o ID do documento | Obtém os dias por etapa. Consulte [Pedir no chat a explicação dos tempos de processamento de faturas](invoice-processing-times.md). | Limitado: sem montantes, sem avaliação de muitas faturas |
 | Perguntar por que motivo as quantidades ou unidades de uma fatura não coincidem | Company Brain → Chat → agente **Smart Reasoning** → perguntar com o número da fatura, o nome do ficheiro ou o ID do documento | Obtém os documentos por linha, o fator de conversão com a sua fonte e a tolerância. Consulte [Pedir no chat a explicação de diferenças nas unidades de medida](uom-reconcile.md). | Limitado: uma fatura por pergunta, sem alterações aos fatores |
 | Fazer uma pergunta | Company Brain → Chat → escolher um agente por baixo do campo de introdução → escrever a pergunta | Obtém uma resposta com uma referência de fonte. | Disponível |
@@ -55,25 +55,25 @@ Se a entrada **Company Brain** não existir no menu à esquerda, o módulo não 
 
 ## Ativar um modelo setorial (administrador)
 
-Abra **Company Brain** → **Settings** → **Industry templates**. Existem modelos para Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering e Transport. Consulte [Modelos setoriais](industry-templates/README.md) para saber o que cada um oferece.
+Abra **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Existem modelos para Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering, Legal and contracts e Transport. Consulte [Modelos setoriais](industry-templates/README.md) para saber o que cada um oferece.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, separador Industry templates: oito cartões, todos marcados On, com 3 agents e 3 knowledge bases e um botão Switch off"><figcaption><p>O separador Industry templates com os oito modelos ativados. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-pt.png" alt="Company Brain Settings, secção Modelos da indústria: nove cartões, cada um com 3 agentes e 3 bases de conhecimento e um botão Ligar"><figcaption><p>A secção Modelos da indústria com os nove modelos.</p></figcaption></figure>
 
 1. Abra o cartão do seu setor e ative-o. O cartão passa a mostrar «On» e «3 agents · 3 knowledge bases».
 2. Carregue documentos para as bases de conhecimento.
 3. Para o desativar, escolha **Switch off**. Os assistentes desaparecem; as bases de conhecimento e os documentos mantêm-se. Voltar a ativá-lo não cria duplicados.
 
-Apenas os administradores veem o separador **Industry templates**. Os membros sem direitos de administrador utilizam o Chat e os assistentes existentes. **Settings** contém também os separadores **Assistant**, **Chat history**, **Memory** e **Models**; não são abordados aqui.
+Apenas os administradores veem o separador **Organisation** com **Industry templates**. Os membros sem direitos de administrador utilizam o Chat e os assistentes existentes. **Settings** contém também os separadores **Assistant**, **Chat history**, **Memory** e **Models**; não são abordados aqui.
 
 ## Fazer uma pergunta e abrir a fonte
 
 Abra o **Chat**. Por baixo do campo de introdução, o botão mostra o agente selecionado; **Quick Answer** é o predefinido. Escolha um agente em **Custom Agents** para usar um assistente de um modelo setorial. As bases de conhecimento desse assistente aparecem então como chips acima do campo de introdução. Escreva a sua pergunta e envie-a. [Escolher o agente certo](choose-the-right-agent.md) explica como os agentes integrados diferem.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="A seleção de agente por baixo da introdução do chat, com o título Select Agent e a lista de Custom Agents"><figcaption><p>Escolha um agente: primeiro os agentes integrados, depois os agentes personalizados dos seus modelos. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-pt.png" alt="A seleção de agente por baixo da introdução do chat, com o título Selecionar agente, os agentes integrados e os agentes personalizados"><figcaption><p>Escolha um agente: primeiro os agentes integrados, depois os agentes personalizados dos seus modelos.</p></figcaption></figure>
 
 Cada resposta com um local de origem mostra uma referência de fonte por baixo do texto. Um clique abre a pré-visualização à direita. Mostra o documento, a sua base de conhecimento e a página onde a resposta foi encontrada. PDF, PDF digitalizado, Word, Markdown e texto mostraram nos nossos testes o local onde a resposta foi encontrada.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="Resposta no chat a uma pergunta sobre um trabalho adicional, com a quantidade adicional e o preço unitário, e uma referência de fonte por baixo do texto"><figcaption><p>Uma resposta com a respetiva referência de fonte. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-pt.png" alt="Resposta no chat a uma pergunta sobre uma remessa, com uma referência de fonte por baixo do texto"><figcaption><p>Uma resposta com a respetiva referência de fonte.</p></figcaption></figure>
 
 * **Excel:** o ficheiro abre-se, mas a linha não é realçada. A pré-visualização indica «Could not pinpoint the cited passage; the original is open».
 * **Imagens e fotografias:** a pré-visualização mostra a imagem. O texto no seu interior não é confirmado («exact text not confirmed»).
@@ -84,7 +84,7 @@ Cada resposta com um local de origem mostra uma referência de fonte por baixo d
 
 A base de conhecimento mostra os seus documentos numa lista com nome, etiquetas e estado. **Add Document** abre um menu com **Upload Document**, **Upload Folder** e **Online Edit**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="Lista de bases de conhecimento com uma descrição e uma contagem de documentos em cada cartão"><figcaption><p>As bases de conhecimento da sua organização. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-pt.png" alt="Lista de bases de conhecimento com uma descrição e uma contagem de documentos em cada cartão"><figcaption><p>As bases de conhecimento da sua organização.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista de documentos de uma base de conhecimento com o menu Add Document aberto, a mostrar Upload Document, Upload Folder e Online Edit"><figcaption><p>O menu Add Document. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
 
@@ -174,13 +174,14 @@ Cada documento pode ter até 20 campos personalizados (apresentados como «20/20
 ## Wiki, grafo de conhecimento e galeria
 
 * **Gallery** (separador junto a **Documents**): mostra imagens **incorporadas em documentos** (por exemplo em PDF ou Word), desde que o processamento de imagens esteja ativado. As fotografias carregadas isoladamente não aparecem aí; são lidas por reconhecimento de texto e ficam disponíveis para perguntas. As descrições das imagens estavam vazias nos nossos testes («No caption»).
-* **Wiki e grafo de conhecimento:** um assistente de grafo indica, para um documento, os documentos relacionados com as fontes, por exemplo que relatórios se referem a uma guia de remessa. Testámos isto numa base de conhecimento de demonstração separada, ainda não nos modelos setoriais. Considere-o construído, mas ainda não testado de ponta a ponta.
+* **Grafo de conhecimento:** ative-o por base de conhecimento em **settings** → **Knowledge Graph** (**Enable Entity-Relationship Extraction**), depois de um administrador ter ativado a função **Knowledge graph**. O que faz e o que custa: [Grafo de conhecimento](knowledge-graph.md).
+* **Wiki e grafo de conhecimento:** o agente **Knowledge Graph Expert** indica os documentos relacionados com as fontes, por exemplo que relatórios se referem a uma guia de remessa. O modelo setorial Legal and contracts constrói um grafo para a sua base de conhecimento **Contracts and amendments**. Consulte [Grafo de conhecimento](knowledge-graph.md).
 
 ## Resumo semanal (Automations)
 
-**Automations** lista um calendário semanal por modelo setorial («Every Mon at 07:00»). Cada calendário começa como **Paused**. O assistente por detrás compila o que está prestes a caducar de acordo com os seus documentos, com o local de origem e uma nota quando falta uma data. Nos nossos testes, o resumo foi executado com sucesso no arranque manual nos oito setores.
+**Automations** lista um calendário semanal por modelo setorial («Every Mon at 07:00»). Cada calendário começa como **Paused**. O assistente por detrás compila o que está prestes a caducar de acordo com os seus documentos, com o local de origem e uma nota quando falta uma data. Nos nossos testes, o resumo foi executado com sucesso no arranque manual em oito dos nove setores.
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Lista de Automations com oito calendários semanais, cada um Every Mon at 07:00 e marcado Paused"><figcaption><p>Os calendários semanais dos modelos setoriais, todos em pausa. A captura de ecrã mostra a interface em inglês.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-pt.png" alt="Lista de automações com calendários semanais, cada um Todo seg. em 07:00 e marcado Em pausa"><figcaption><p>Os calendários semanais dos modelos setoriais, todos em pausa.</p></figcaption></figure>
 
 Limitações: o resultado aparece no histórico do assistente; não há envio por e-mail. Não testámos separadamente o arranque a partir do ecrã **Automations**. Verificámos o resultado quanto ao êxito e à forma, não cada linha quanto à correção.
 

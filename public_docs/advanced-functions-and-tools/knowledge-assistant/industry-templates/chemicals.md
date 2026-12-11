@@ -8,21 +8,21 @@ Os exemplos desta página utilizam **dados de demonstração inventados**: 30 do
 
 ## O que o modelo oferece
 
-Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
+Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
 
 **Bases de conhecimento** (carrega os seus documentos nelas):
 
-* Sicherheitsdatenblätter und Stoffdaten
-* Chargen und Zertifikate
-* Compliance und Fristen
+* Safety data sheets and substance data (alemão: Sicherheitsdatenblätter und Stoffdaten)
+* Batches and certificates (alemão: Chargen und Zertifikate)
+* Compliance and deadlines (alemão: Compliance und Fristen)
 
-**Assistentes** (escolhe um no Chat):
+**Agentes** (escolhe um no Chat):
 
-* SDB-Prüfer
-* Rechnungsabgleich Chemie
-* Wochenbericht Fristen und Zertifikate
+* Safety data sheet checker (alemão: SDB-Prüfer)
+* Invoice reconciliation for chemicals (alemão: Rechnungsabgleich Chemie)
+* Weekly report of deadlines and certificates (alemão: Wochenbericht Fristen und Zertifikate)
 
-Os nomes e as descrições vêm com o modelo e estão atualmente em alemão. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
+Os nomes e as descrições vêm com o modelo. São criados no idioma da pessoa que o ativa; aqui, o nome alemão aparece entre parênteses. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
 
 ## Exemplos de perguntas do conjunto de demonstração
 

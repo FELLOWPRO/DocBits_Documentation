@@ -8,21 +8,21 @@ Os exemplos desta página utilizam **dados de demonstração inventados**: 30 do
 
 ## O que o modelo oferece
 
-Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
+Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
 
 **Bases de conhecimento** (carrega os seus documentos nelas):
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity (alemão: Technische Dokumentation und Konformität)
+* Service, spare parts and faults (alemão: Service, Ersatzteile und Störungen)
+* Suppliers, purchasing and quality records (alemão: Lieferanten, Einkauf und Qualitätsnachweise)
 
-**Assistentes** (escolhe um no Chat):
+**Agentes** (escolhe um no Chat):
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation (alemão: Konformitäts-Assistent Maschinenverordnung)
+* Service assistant spare parts and faults (alemão: Service-Assistent Ersatzteile und Störungen)
+* Weekly deadline and certificate overview (alemão: Wöchentliche Frist- und Zertifikatsübersicht)
 
-Os nomes e as descrições vêm com o modelo e estão atualmente em alemão. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
+Os nomes e as descrições vêm com o modelo. São criados no idioma da pessoa que o ativa; aqui, o nome alemão aparece entre parênteses. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
 
 ## Exemplos de perguntas do conjunto de demonstração
 

@@ -10,8 +10,8 @@ Medimos o comportamento aqui descrito na nossa instalação de teste DocBits Loc
 
 ## Ativar
 
-1. Abra **Settings** → **Module** → **Document Integration**.
-2. Abra o cartão **Company Brain** e vá a **Functions**.
+1. Abra **Company Brain** → **Settings** e escolha o separador **Organisation**. Apenas os administradores veem este separador.
+2. Desloque-se até **Functions**.
 3. Ative **Invoice processing times**.
 
 A definição aplica-se a toda a organização. Na interface em alemão, o interruptor chama-se **Rechnungs-Durchlaufzeiten**.

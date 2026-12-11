@@ -10,8 +10,8 @@ O comportamento da função com os seus documentos e no seu ambiente não é abr
 
 ## Ativar
 
-1. Abra **Settings** → **Module** → **Document Integration**.
-2. Abra o cartão **Company Brain** e vá a **Functions**.
+1. Abra **Company Brain** → **Settings** e escolha o separador **Organisation**. Apenas os administradores veem este separador.
+2. Desloque-se até **Functions**.
 3. Ative **Unit of measure reconcile**.
 
 A definição aplica-se a toda a organização. Na interface em alemão, o interruptor chama-se **Mengeneinheiten-Abgleich**.

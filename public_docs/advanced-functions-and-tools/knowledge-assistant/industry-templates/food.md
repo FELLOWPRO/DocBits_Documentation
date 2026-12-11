@@ -14,21 +14,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
 **Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
 
-* Lieferanten und Rückverfolgung
-* Spezifikationen und Kennzeichnung
-* Qualitätssystem und HACCP
+* Suppliers and traceability (niem. Lieferanten und Rückverfolgung)
+* Specifications and labelling (niem. Spezifikationen und Kennzeichnung)
+* Quality system and HACCP (niem. Qualitätssystem und HACCP)
 
-**Asystenci** (jednego wybierasz w Chat):
+**Agenci** (jednego wybierasz w Czacie):
 
-* Rückruf- und Rückverfolgungs-Assistent
-* Spezifikations- und Allergen-Assistent
-* Wöchentliche Zertifikats- und Auditfristen
+* Recall and traceability assistant (niem. Rückruf- und Rückverfolgungs-Assistent)
+* Specification and allergen assistant (niem. Spezifikations- und Allergen-Assistent)
+* Weekly certificate and audit deadlines (niem. Wöchentliche Zertifikats- und Auditfristen)
 
-Nazwy i opisy pochodzą z szablonu i są obecnie po niemiecku. Te same nazwy pojawiają się w **Knowledge Base** i w wyborze agenta w Chat.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

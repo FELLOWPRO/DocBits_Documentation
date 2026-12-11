@@ -10,8 +10,8 @@ To, jak funkcja zachowuje się z Twoimi dokumentami i w Twoim środowisku, nie j
 
 ## Włączanie
 
-1. Otwórz **Settings** → **Module** → **Document Integration**.
-2. Otwórz kartę **Company Brain** i przejdź do **Functions**.
+1. Otwórz **Company Brain** → **Ustawienia** i wybierz kartę **Organisation**. Tę kartę widzą tylko administratorzy.
+2. Przewiń do **Functions**.
 3. Włącz **Unit of measure reconcile**.
 
 Ustawienie dotyczy całej organizacji. W interfejsie niemieckim przełącznik nazywa się **Mengeneinheiten-Abgleich**.

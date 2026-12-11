@@ -38,7 +38,7 @@ Wbudowani agenci są skonfigurowani tak, aby przeszukiwać wszystkie bazy wiedzy
 
 ## Wiki i graf wiedzy: czego się spodziewać
 
-Dwaj wyspecjalizowani agenci pomagają tylko w bazach wiedzy z odpowiednim indeksem. W szablonach branżowych bazy wiedzy korzystają ze standardowego wyszukiwania dokumentów („RAG Search”); nie mają ani Wiki, ani grafu wiedzy. Opcja Wiki i ustawienie grafu wiedzy są dostępne w ustawieniach bazy wiedzy, a obaj agenci pojawiają się na liście agentów. Wiki i graf wiedzy przetestowaliśmy tylko na osobnej demonstracyjnej bazie wiedzy, nie na szablonach branżowych i nie od początku do końca.
+Dwaj wyspecjalizowani agenci pomagają tylko w bazach wiedzy z odpowiednim indeksem. Osiem z dziewięciu szablonów branżowych korzysta ze standardowego wyszukiwania dokumentów („RAG Search”) i nie ma ani Wiki, ani grafu wiedzy. Szablon **Legal and contracts** buduje graf wiedzy w swojej bazie wiedzy **Contracts and amendments** (zobacz [Legal and contracts](industry-templates/legal-and-contracts.md)). Opcja Wiki i ustawienie grafu wiedzy są dostępne w ustawieniach bazy wiedzy, a obaj agenci pojawiają się na liście agentów. Wiki i graf wiedzy przetestowaliśmy na osobnych demonstracyjnych bazach wiedzy, nie od początku do końca na szablonach branżowych.
 
 ## Co jest niedostępne
 

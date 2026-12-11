@@ -10,21 +10,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
 **Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity (niem. Technische Dokumentation und Konformität)
+* Service, spare parts and faults (niem. Service, Ersatzteile und Störungen)
+* Suppliers, purchasing and quality records (niem. Lieferanten, Einkauf und Qualitätsnachweise)
 
-**Asystenci** (jednego wybierasz w Chat):
+**Agenci** (jednego wybierasz w Czacie):
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation (niem. Konformitäts-Assistent Maschinenverordnung)
+* Service assistant spare parts and faults (niem. Service-Assistent Ersatzteile und Störungen)
+* Weekly deadline and certificate overview (niem. Wöchentliche Frist- und Zertifikatsübersicht)
 
-Nazwy i opisy pochodzą z szablonu i są obecnie po niemiecku. Te same nazwy pojawiają się w **Knowledge Base** i w wyborze agenta w Chat.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

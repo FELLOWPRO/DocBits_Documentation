@@ -22,6 +22,7 @@ Większość problemów rozwiązuje **Rebuild Document** (ponowne przetworzenie 
 | --- | --- | --- |
 | Odpowiedź brzmi „nie ma w dokumentach”, choć znasz dokument | Dokument nie ma jeszcze statusu Completed, został usunięty albo numer w pytaniu jest inny. Asystent nie myli podobnych numerów. | Sprawdź status, skopiuj numer dokładnie z dokumentu i zapytaj ponownie. |
 | Pytanie o ważność („Czy … jest jeszcze ważne?”) kończy się „To be clarified” lub „Not unambiguous” zamiast Tak lub Nie | Dokument podaje przeterminowaną datę ważności, ale sam zawiera adnotację „valid”. Odpowiedź jest wtedy asekuracyjna. | Dodaj: **„Odpowiedz tak lub nie i podaj datę ważności.”** Przy takim sformułowaniu asystent w sprawdzonych przypadkach dawał jednoznaczne Nie wraz z datą. |
+| Odpowiedź mówi, że **nie może zweryfikować** numeru lub nazwy, które są wydrukowane w dokumencie | Dokument został zaindeksowany niekompletnie albo pytanie przeszukiwało wszystkie bazy wiedzy zamiast tej, która zawiera dokument. | Wybierz bazę wiedzy przyciskiem **@**, następnie użyj **Rebuild Document** i zapytaj ponownie. Zobacz [Bazy wiedzy: co jest odczytywane i jak pytać](knowledge-bases-and-search.md). |
 | Odpowiedź nie ma klikalnego odwołania do źródła | W rzadkich pojedynczych przypadkach wartość była poprawna, ale brakowało odwołania. | Zapytaj ponownie lub dodaj „Podaj źródło.” Zawsze sprawdzaj wartość w dokumencie. |
 | Numer strony w długim dokumencie jest przesunięty o jeden | W jednym przebiegu testowym odpowiedź podała stronę 8; fragment był na stronie 7. | Zawsze otwieraj podgląd i potwierdzaj stronę tam. |
 | Pytanie o zdjęcie pozostaje bez odpowiedzi albo galeria jest pusta („No caption”) | Zdjęcia przesłane osobno są odczytywane przez rozpoznawanie tekstu: pytaj o **tekst** na zdjęciu, a nie o to, co przedstawia obraz. Galeria pokazuje tylko obrazy osadzone w dokumentach, a opisy są obecnie puste. | Pytaj o wartości zapisane na zdjęciu, na przykład numery, klasy lub ilości. Aby galeria działała, przetwarzanie obrazów bazy wiedzy musi być włączone. |
@@ -32,8 +33,8 @@ Większość problemów rozwiązuje **Rebuild Document** (ponowne przetworzenie 
 
 | Objaw | Przyczyna (krótko) | Działanie |
 | --- | --- | --- |
-| Brakuje karty **Industry templates** w Settings | Nie jesteś administratorem. Kartę widzą tylko administratorzy. | Poproś administratora o włączenie szablonu. |
-| Szablon jest włączony, ale asystentów brakuje w Chat | Jesteś zalogowany do innej organizacji albo szablon został wyłączony przyciskiem **Switch off**. Szablony obowiązują dla organizacji; po wyłączeniu asystenci znikają, dokumenty zostają. | Sprawdź organizację w prawym górnym rogu i upewnij się, że karta w **Industry templates** pokazuje „On”. |
+| Brakuje karty **Organisation** z sekcją **Szablony branżowe** w Ustawieniach | Nie jesteś administratorem. Kartę widzą tylko administratorzy. | Poproś administratora o włączenie szablonu. |
+| Szablon jest włączony, ale asystentów brakuje w Chat | Jesteś zalogowany do innej organizacji albo szablon został wyłączony przyciskiem **Switch off**. Szablony obowiązują dla organizacji; po wyłączeniu asystenci znikają, dokumenty zostają. | Sprawdź organizację w prawym górnym rogu i upewnij się, że karta w sekcji **Szablony branżowe** pokazuje „On”. |
 | Przesyłanie, edycja, usuwanie i pobieranie nie są oferowane | Twoja rola to Viewer. | Poproś administratora o zmianę roli na Contributor. |
 
 ## Obsługa

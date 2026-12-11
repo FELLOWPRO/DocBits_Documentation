@@ -1,10 +1,10 @@
 # Zadania i gdzie je znaleźć
 
-Wszystko zaczyna się w kliencie DocBits w sekcji **Company Brain**. Menu po lewej stronie zawiera pozycje **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** i **Settings**. Pytania zadajesz w **Chat**, dokumentami zarządzasz w **Knowledge Base**, a szablony branżowe włącza administrator w **Settings**. **Toolbox** i **Shared Space** nie są omówione w tej dokumentacji.
+Wszystko zaczyna się w kliencie DocBits w sekcji **Company Brain**. Karty u góry pokazują **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** i **Settings** (w interfejsie polskim: **Czat**, **Baza wiedzy**, **Agenty**, **Automatyzacje**, **Narzędzia**, **Przestrzeń współdzielona** i **Ustawienia**). Pytania zadajesz w **Chat**, dokumentami zarządzasz w **Knowledge Base**, a szablony branżowe włącza administrator w **Settings**. **Toolbox** i **Shared Space** nie są omówione w tej dokumentacji.
 
-Ekrany zależą od języka użytkownika DocBits. Sprawdziliśmy język angielski i niemiecki; poniższe nazwy są angielskie, dokładnie takie, jak na ekranie. Nazwy baz wiedzy i asystentów dostarczanych z szablonem branżowym są obecnie po niemiecku, również w interfejsie angielskim.
+Ekrany zależą od języka użytkownika DocBits. Sprawdziliśmy język angielski i niemiecki; poniższe nazwy są angielskie, dokładnie takie, jak na ekranie. Tam, gdzie interfejs polski ma własną nazwę (na przykład **Ustawienia** i **Szablony branżowe**), podajemy ją w treści. Nazwy baz wiedzy i agentów szablonu branżowego są tworzone w języku osoby, która włącza szablon (niemiecki lub angielski), i pozostają w tym języku.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Menu Company Brain z pozycjami Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space i Settings oraz pusty czat z polem wprowadzania i wyborem agenta Quick Answer"><figcaption><p>Menu Company Brain i pusty czat.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-pl.png" alt="Menu Company Brain z pozycjami Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space i Settings oraz pusty czat z polem wprowadzania i wyborem agenta Quick Answer"><figcaption><p>Menu Company Brain i pusty czat.</p></figcaption></figure>
 
 Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited** (ograniczone) działa z podanym ograniczeniem. **Not available** (niedostępne) jest celowo wyłączone lub nieoferowane.
 
@@ -13,11 +13,11 @@ Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited**
 | Zadanie | Ścieżka kliknięć | Co się dzieje | Status |
 | --- | --- | --- | --- |
 | Włączenie Company Brain | Settings → Module → Document Integration → karta **Company Brain** (administrator) | W lewym menu pojawia się pozycja **Company Brain**. | Available |
-| Włączenie wyszukiwania internetowego (opcjonalnie) | Settings → Module → Document Integration → karta **Company Brain** → **Functions** → **Web search** (administrator) | Asystent może przeszukiwać publiczny internet; domyślnie każdy tekst wyszukiwania wymaga Twojego potwierdzenia. Zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md). | Limited: best effort |
+| Włączenie wyszukiwania internetowego (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Web search** (administrator) | Asystent może przeszukiwać publiczny internet; domyślnie każdy tekst wyszukiwania wymaga Twojego potwierdzenia. Zobacz [Włączanie i kontrolowanie wyszukiwania internetowego](web-search-admin.md). | Limited: best effort |
 | Użycie wyszukiwania internetowego w pytaniu | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie wymagające informacji publicznych | Asystent proponuje tekst wyszukiwania; potwierdzasz go przyciskiem **Send**, chyba że administrator wyłączył potwierdzanie. Zobacz [Korzystanie z wyszukiwania internetowego w asystencie](web-search-use.md). | Limited: best effort |
-| Włączenie szablonu branżowego | Company Brain → Settings → **Industry templates** (administrator) | Tworzone są trzy bazy wiedzy i trzech asystentów. | Available |
-| Włączenie uzgadniania jednostek miary (opcjonalnie) | Settings → Module → Document Integration → karta **Company Brain** → **Functions** → **Unit of measure reconcile** (administrator) | Asystent może wyjaśnić różnice w jednostce, wielkości opakowania, ilości i cenie pojedynczej faktury względem zamówienia, przyjęcia towaru i konosamentu. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). | Limited: jedna faktura na pytanie, tylko odczyt |
-| Włączenie czasu przetwarzania faktur (opcjonalnie) | Settings → Module → Document Integration → karta **Company Brain** → **Functions** → **Invoice processing times** (administrator) | Asystent może wyjaśnić krok po kroku czas przetwarzania pojedynczej faktury. Zobacz [Konfiguracja czasu przetwarzania faktur](invoice-processing-times-setup.md). | Limited: jedna faktura na pytanie |
+| Włączenie szablonu branżowego | Company Brain → Ustawienia → **Organisation** → **Szablony branżowe** (administrator) | Tworzone są trzy bazy wiedzy i trzech agentów. | Available |
+| Włączenie uzgadniania jednostek miary (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Unit of measure reconcile** (administrator) | Asystent może wyjaśnić różnice w jednostce, wielkości opakowania, ilości i cenie pojedynczej faktury względem zamówienia, przyjęcia towaru i konosamentu. Zobacz [Konfiguracja uzgadniania jednostek miary](uom-reconcile-setup.md). | Limited: jedna faktura na pytanie, tylko odczyt |
+| Włączenie czasu przetwarzania faktur (opcjonalnie) | Company Brain → Ustawienia → **Organisation** → **Functions** → **Invoice processing times** (administrator) | Asystent może wyjaśnić krok po kroku czas przetwarzania pojedynczej faktury. Zobacz [Konfiguracja czasu przetwarzania faktur](invoice-processing-times-setup.md). | Limited: jedna faktura na pytanie |
 | Zapytanie, dlaczego faktura została opłacona z opóźnieniem | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie z numerem faktury lub identyfikatorem dokumentu | Otrzymujesz liczbę dni dla każdego etapu. Zobacz [Wyjaśnienie czasu przetwarzania faktur na czacie](invoice-processing-times.md). | Limited: bez kwot, bez analizy wielu faktur |
 | Zapytanie, dlaczego ilości lub jednostki na fakturze się nie zgadzają | Company Brain → Chat → agent **Smart Reasoning** → zadaj pytanie z numerem faktury, nazwą pliku lub identyfikatorem dokumentu | Otrzymujesz dokumenty dla każdej pozycji, przelicznik wraz ze źródłem oraz tolerancję. Zobacz [Wyjaśnienie różnic jednostek miary na czacie](uom-reconcile.md). | Limited: jedna faktura na pytanie, bez zmian przeliczników |
 | Zadanie pytania | Company Brain → Chat → wybierz agenta pod polem wprowadzania → wpisz pytanie | Otrzymujesz odpowiedź z odwołaniem do źródła. | Available |
@@ -45,7 +45,7 @@ Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited**
 ## Włączanie Company Brain (administrator)
 
 1. Otwórz **Settings** → **Module** → **Document Integration**.
-2. Znajdź kartę **Company Brain** i włącz ją. Karta zawiera opis: „Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.” oraz „After you switch this on, Company Brain appears in the left menu.”
+2. Znajdź kartę **Company Brain** i włącz ją. Karta zawiera opis: „Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.” oraz „After you switch this on, Company Brain appears in the left menu.” Funkcje Company Brain (wyszukiwanie internetowe, graf wiedzy i inne) ustawia się w **Company Brain** → **Ustawienia** → **Organisation** → **Functions**. Zobacz [Administracja](administration.md).
 
 <figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: karta Company Brain z opisem i włączonym przełącznikiem"><figcaption><p>Karta Company Brain w sekcji Document Integration.</p></figcaption></figure>
 
@@ -55,25 +55,25 @@ Jeśli pozycji **Company Brain** brakuje w lewym menu, moduł nie jest włączon
 
 ## Włączanie szablonu branżowego (administrator)
 
-Otwórz **Company Brain** → **Settings** → **Industry templates**. Szablony istnieją dla branż: budownictwo, chemia, elektrotechnika, handel, żywność, nauki przyrodnicze, budowa maszyn i transport. Zobacz [Szablony branżowe](industry-templates/README.md), aby sprawdzić, co zapewnia każdy z nich.
+Otwórz **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Szablony istnieją dla branż: budownictwo, chemia, elektrotechnika, handel, żywność, nauki przyrodnicze, budowa maszyn, prawo i umowy (Legal and contracts) oraz transport. Zobacz [Szablony branżowe](industry-templates/README.md), aby sprawdzić, co zapewnia każdy z nich.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, karta Industry templates: osiem kart, każda oznaczona On, z 3 agentami i 3 bazami wiedzy oraz przyciskiem Switch off"><figcaption><p>Karta Industry templates ze wszystkimi ośmioma włączonymi szablonami.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-pl.png" alt="Company Brain Ustawienia, sekcja Szablony branżowe: dziewięć kart z 3 agentami i 3 bazami wiedzy oraz przyciskiem Włączać"><figcaption><p>Sekcja Szablony branżowe z dziewięcioma szablonami.</p></figcaption></figure>
 
-1. Otwórz kartę swojej branży i włącz ją. Karta pokazuje wtedy „On” oraz „3 agents · 3 knowledge bases”.
+1. Otwórz kartę swojej branży i włącz ją przyciskiem **Włączać**. Karta pokazuje wtedy „On” oraz „3 agents · 3 knowledge bases”.
 2. Prześlij dokumenty do baz wiedzy.
-3. Aby wyłączyć szablon, wybierz **Switch off**. Asystenci znikają; bazy wiedzy i dokumenty zostają. Ponowne włączenie nie tworzy duplikatów.
+3. Aby wyłączyć szablon, wybierz **Switch off**. Agenci znikają; bazy wiedzy i dokumenty zostają. Ponowne włączenie nie tworzy duplikatów.
 
-Kartę **Industry templates** widzą tylko administratorzy. Członkowie bez uprawnień administratora korzystają z czatu i istniejących asystentów. **Settings** zawiera także karty **Assistant**, **Chat history**, **Memory** i **Models**; nie są tu omówione.
+Kartę **Organisation** z sekcją **Szablony branżowe** widzą tylko administratorzy. Członkowie bez uprawnień administratora korzystają z czatu i istniejących agentów. **Ustawienia** zawierają także karty **Assistant**, **Chat history**, **Memory** i **Models**; poza kartą **Assistant** (zobacz [Zatwierdzenia i poziomy dostępu](approvals.md)) nie są tu omówione.
 
 ## Zadawanie pytania i otwieranie źródła
 
 Otwórz **Chat**. Pod polem wprowadzania przycisk pokazuje wybranego agenta; domyślnie jest to **Quick Answer**. Wybierz agenta w sekcji **Custom Agents**, aby użyć asystenta z szablonu branżowego. Bazy wiedzy tego asystenta pojawią się wtedy jako znaczniki nad polem wprowadzania. Wpisz pytanie i wyślij je. [Wybór odpowiedniego agenta](choose-the-right-agent.md) wyjaśnia, czym różnią się wbudowani agenci.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="Wybór agenta pod polem wprowadzania czatu z nagłówkiem Select Agent i listą Custom Agents"><figcaption><p>Wybierz agenta: najpierw wbudowani, potem custom agents z Twoich szablonów.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-pl.png" alt="Wybór agenta pod polem wprowadzania czatu z nagłówkiem Select Agent i listą Custom Agents"><figcaption><p>Wybierz agenta: najpierw wbudowani, potem custom agents z Twoich szablonów.</p></figcaption></figure>
 
 Każda odpowiedź z miejscem pochodzenia pokazuje pod tekstem odwołanie do źródła. Kliknięcie otwiera podgląd po prawej stronie. Pokazuje dokument, jego bazę wiedzy i stronę, na której znaleziono odpowiedź. W naszych testach PDF, zeskanowany PDF, Word, Markdown i tekst pokazywały miejsce, w którym znaleziono odpowiedź.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="Odpowiedź na czacie na pytanie o zlecenie zmiany z ilością dodatkową i ceną jednostkową oraz odwołaniem do źródła pod tekstem"><figcaption><p>Odpowiedź z odwołaniem do źródła.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-pl.png" alt="Odpowiedź na czacie na pytanie o zlecenie zmiany z ilością dodatkową i ceną jednostkową oraz odwołaniem do źródła pod tekstem"><figcaption><p>Odpowiedź z odwołaniem do źródła.</p></figcaption></figure>
 
 * **Excel:** plik się otwiera, ale wiersz nie jest podświetlony. Podgląd pokazuje komunikat „Could not pinpoint the cited passage; the original is open”.
 * **Obrazy i zdjęcia:** podgląd pokazuje obraz. Tekst wewnątrz nie jest potwierdzony („exact text not confirmed”).
@@ -84,7 +84,7 @@ Każda odpowiedź z miejscem pochodzenia pokazuje pod tekstem odwołanie do źr�
 
 Baza wiedzy pokazuje dokumenty na liście z nazwą, tagami i statusem. **Add Document** otwiera menu z pozycjami **Upload Document**, **Upload Folder** i **Online Edit**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="Lista baz wiedzy z opisem i liczbą dokumentów na każdej karcie"><figcaption><p>Bazy wiedzy Twojej organizacji.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-pl.png" alt="Lista baz wiedzy z opisem i liczbą dokumentów na każdej karcie"><figcaption><p>Bazy wiedzy Twojej organizacji.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista dokumentów bazy wiedzy z otwartym menu Add Document z pozycjami Upload Document, Upload Folder i Online Edit"><figcaption><p>Menu Add Document.</p></figcaption></figure>
 
@@ -174,13 +174,13 @@ Każdy dokument może mieć do 20 własnych pól (widoczne jako „20/20”). 21
 ## Wiki, graf wiedzy i galeria
 
 * **Gallery** (karta obok **Documents**): pokazuje obrazy **osadzone w dokumentach** (na przykład w PDF lub Word), pod warunkiem że przetwarzanie obrazów jest włączone. Zdjęcia przesłane osobno się tam nie pojawiają; są odczytywane przez rozpoznawanie tekstu i dostępne w pytaniach. Opisy obrazów były puste w naszych testach („No caption”).
-* **Wiki i graf wiedzy:** asystent grafu wskazuje dla dokumentu powiązane dokumenty ze źródłami, na przykład które raporty odwołują się do listu przewozowego. Przetestowaliśmy to na osobnej demonstracyjnej bazie wiedzy, jeszcze nie na szablonach branżowych. Traktuj to jako zbudowane, ale jeszcze nieprzetestowane od początku do końca.
+* **Wiki i graf wiedzy:** agent **Knowledge Graph Expert** wskazuje powiązane dokumenty ze źródłami, na przykład które raporty odwołują się do listu przewozowego. Szablon branżowy Legal and contracts buduje graf dla swojej bazy wiedzy **Contracts and amendments**. Zobacz [Graf wiedzy](knowledge-graph.md).
 
 ## Przegląd tygodniowy (Automations)
 
-**Automations** wyświetla jeden tygodniowy harmonogram dla każdego szablonu branżowego („Every Mon at 07:00”). Każdy harmonogram zaczyna jako **Paused**. Stojący za nim asystent zestawia, co wkrótce wygaśnie według Twoich dokumentów, z miejscem pochodzenia i uwagą, gdy brakuje daty. W naszych testach przegląd uruchomiony ręcznie zakończył się powodzeniem we wszystkich ośmiu branżach.
+**Automations** wyświetla jeden tygodniowy harmonogram dla każdego szablonu branżowego („Every Mon at 07:00”). Każdy harmonogram zaczyna jako **Paused**. Stojący za nim asystent zestawia, co wkrótce wygaśnie według Twoich dokumentów, z miejscem pochodzenia i uwagą, gdy brakuje daty. W naszych testach przegląd uruchomiony ręcznie zakończył się powodzeniem w ośmiu z dziewięciu branż.
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Lista Automations z ośmioma harmonogramami tygodniowymi, każdy Every Mon at 07:00 i oznaczony Paused"><figcaption><p>Tygodniowe harmonogramy szablonów branżowych, wszystkie wstrzymane.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-pl.png" alt="Lista Automatyzacji z harmonogramami tygodniowymi, każdy „Co pon. o 07:00” i oznaczony „Wstrzymano”"><figcaption><p>Tygodniowe harmonogramy szablonów branżowych, wszystkie wstrzymane.</p></figcaption></figure>
 
 Ograniczenia: wynik pojawia się w historii asystenta; nie ma dostarczania e-mailem. Nie testowaliśmy osobno uruchamiania z ekranu **Automations**. Sprawdziliśmy wynik pod kątem powodzenia i formy, a nie poprawność każdego wiersza.
 

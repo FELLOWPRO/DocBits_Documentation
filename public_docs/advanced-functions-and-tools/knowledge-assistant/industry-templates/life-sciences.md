@@ -10,21 +10,21 @@ Przykłady na tej stronie wykorzystują **wymyślone dane demonstracyjne**: 30 f
 
 ## Co zapewnia szablon
 
-Administrator włącza szablon dla tej branży w **Company Brain** → **Settings** → **Industry templates**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
+Administrator włącza szablon dla tej branży w **Company Brain** → **Ustawienia** → **Organisation** → **Szablony branżowe**. Zobacz [Zadania i gdzie je znaleźć](../tasks-and-where-to-find-them.md#wlaczanie-szablonu-branzowego-administrator). Karta pokazuje wtedy „On · 3 agents · 3 knowledge bases”.
 
 **Bazy wiedzy** (przesyłasz do nich swoje dokumenty):
 
-* Gelenkte Dokumente (SOP-Bibliothek)
-* Regelwerke und Leitlinien (mit Stand)
-* Lieferanten, Qualitätsvereinbarungen und Zertifikate
+* Controlled documents (SOP library) (niem. Gelenkte Dokumente (SOP-Bibliothek))
+* Regulations and guidelines (with status date) (niem. Regelwerke und Leitlinien (mit Stand))
+* Suppliers, quality agreements and certificates (niem. Lieferanten, Qualitätsvereinbarungen und Zertifikate)
 
-**Asystenci** (jednego wybierasz w Chat):
+**Agenci** (jednego wybierasz w Czacie):
 
-* SOP-Auskunft
-* Regulatorik-Rechercheur
-* Wöchentlicher Zertifikats- und Fristenbericht
+* SOP lookup (niem. SOP-Auskunft)
+* Regulatory researcher (niem. Regulatorik-Rechercheur)
+* Weekly certificate and deadline report (niem. Wöchentlicher Zertifikats- und Fristenbericht)
 
-Nazwy i opisy pochodzą z szablonu i są obecnie po niemiecku. Te same nazwy pojawiają się w **Knowledge Base** i w wyborze agenta w Chat.
+Nazwy i opisy pochodzą z szablonu. Są tworzone w języku osoby, która włącza szablon; niemiecka nazwa jest tu podana w nawiasie. Te same nazwy pojawiają się na karcie **Baza wiedzy** i w wyborze agenta w Czacie.
 
 ## Przykładowe pytania ze zbioru demonstracyjnego
 

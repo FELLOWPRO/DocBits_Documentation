@@ -4,6 +4,7 @@
 
 * [DocBits](README.md)
   * [Funzionalità chiave di DocBits](overview-and-basics/docbits/key-features-of-docbits.md)
+* [Videoteca](video-library.md)
 * [Video delle funzionalità](feature-videos/README.md)
   * [DocBits Advanced Workflow](feature-videos/advanced-workflow.md)
 * [Informazioni sui nostri video formativi](about-training-videos.md)

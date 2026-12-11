@@ -1,5 +1,21 @@
 # Installation de WatchDog
 
+**Avant de commencer : prérequis et dossiers**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part1/v1/fr.mp4" %}
+
+**Télécharger, relier et installer le service**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part2/v1/fr.mp4" %}
+
+**Démarrer, vérifier, arrêter et supprimer**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part3/v1/fr.mp4" %}
+
+**Options de ligne de commande et authentification**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/fr.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-installation-fr.svg" alt="Installation de WatchDog et principaux prérequis."><figcaption><p>Installation de WatchDog et principaux prérequis.</p></figcaption></figure>
 
 ## Prérequis

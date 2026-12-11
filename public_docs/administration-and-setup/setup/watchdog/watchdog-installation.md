@@ -1,5 +1,21 @@
 # Installazione di WatchDog
 
+**Prima di iniziare: prerequisiti e cartelle**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part1/v1/it.mp4" %}
+
+**Scaricare, collegare e installare il servizio**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part2/v1/it.mp4" %}
+
+**Avviare, verificare, arrestare e rimuovere**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part3/v1/it.mp4" %}
+
+**Opzioni da riga di comando e autenticazione**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/it.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-installation-it.svg" alt="Sequenza indicativa di installazione: cartelle e download, configurazione API prima dell’installazione del servizio, avvio e verifica. Requisiti e dipendenze dipendono dal pacchetto; il file JSON V1 non è un requisito del percorso moderno."><figcaption><p>Sequenza indicativa di installazione: cartelle e download, configurazione API prima dell’installazione del servizio, avvio e verifica. Requisiti e dipendenze dipendono dal pacchetto; il file JSON V1 non è un requisito del percorso moderno.</p></figcaption></figure>
 
 > **Consigliato:** Utilizza la configurazione moderna descritta di seguito. Le configurazioni di WatchDog vengono ora create direttamente nell'applicazione DocBits — non è richiesto il download manuale del file storico `watchdog-config.json`. Il pacchetto può comunque gestire propri file locali e dipendenze.

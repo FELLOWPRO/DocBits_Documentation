@@ -1,5 +1,21 @@
 # FAQ do Administrador do WatchDog e Solução de Problemas
 
+**Problemas de método, instalação e conexão**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part1/v1/pt.mp4" %}
+
+**Problemas de configuração e importação**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part2/v1/pt.mp4" %}
+
+**Problemas de exportação e atualização, e onde procurar**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part3/v1/pt.mp4" %}
+
+**Script de limpeza do build runner e resumo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part4/v1/pt.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-pt.svg" alt="Diagnóstico de problemas de importação, exportação e ligação do WatchDog."><figcaption><p>Diagnóstico de problemas de importação, exportação e ligação do WatchDog.</p></figcaption></figure>
 
 Esta documentação ajuda os administradores a entender as mensagens de erro do WatchDog e a solucionar problemas.
@@ -217,6 +233,18 @@ O WatchDog envia um heartbeat ao DocBits a cada ~10 segundos com informações d
 ---
 
 ## 9. Comandos de Linha de Comando
+
+**Endpoints da API e como o WatchDog se comunica**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part1/v1/pt.mp4" %}
+
+**Campos de configuração e valores de tempo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part2/v1/pt.mp4" %}
+
+**Versões, histórico e encerramento da série**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part3/v1/pt.mp4" %}
 
 ```bash
 # Configure API connection

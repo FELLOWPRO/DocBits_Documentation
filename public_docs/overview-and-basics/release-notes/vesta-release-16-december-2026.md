@@ -14,24 +14,35 @@
 
 如果启用了知识图谱，就可以查看供应商、采购物料及其证书之间的关系。团队可以把这些文档归入同一知识库，并指定智能体使用这些来源进行定期核查。管理员负责选择组织可以使用的模型和功能。Web App 11.55.6 包含 Company Brain 界面包 0.10.23。服务列表未单独列出 Company Brain 的服务器版本。
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [设置知识库](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [带来源的聊天](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### 订单接收
+
+订单接收（Order Intake）可从客户邮件或粘贴的文本中生成待审核的销售订单。DocBits 会将每个订单行与物料主数据进行匹配。例如，客户订购了“两个过滤器”却没有提供物料编号，您可以比较候选物料，在审批前选出正确的过滤器。如果订单来自邮件，还可以向客户询问详情。
+
+组织需订阅 **AI Workforce**。管理员需分配访问权限，并为 **Sales Order (Order Intake)** 配置有效的导出规则。目前暂不支持 PDF 订单。
+
+沙盒中已确认成功向 **Infor M3** 导出一份订单。粘贴文本后，处理过程仍可能停滞。修复方案尚待在沙盒验证，其他 ERP 目标也有待确认。
+
+[订单接收](../../end-user-and-partner-section/end-user-section/order-intake.md) · [如何激活](../../end-user-and-partner-section/end-user-section/order-intake.md#ru-he-ji-huo) · [检查新订单](../../end-user-and-partner-section/end-user-section/order-intake.md#jian-cha-xin-ding-dan) · [设置 ERP 导出（管理员）](../../end-user-and-partner-section/end-user-section/order-intake.md#she-zhi-erp-dao-chu-guan-li-yuan)
 
 ### 从 Touchless Intelligence 报告查到具体单据
 
 选择人工干预原因，限定时间范围和文档类型，然后打开**文档**。侧栏会保留原因、受影响的环节、文档数量和筛选条件。按供应商搜索，即可查看同一问题是否影响多份单据。如果系统给出了修改建议，可以在详情中查看问题描述和修改预览。编辑所选建议后能否按预期应用，仍在测试中。
 
+[使用仪表板](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [变更提案和报告](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### 工作流、信息补充与导出
 
-* **查找工作流。** 按文档 ID 搜索日志，在独立窗口中打开即可同时查看仪表板。在工作流卡片上添加备注，可让同事了解该步骤的背景。保存并重新打开卡片后备注能否保留，仍待验证。
+* **查找工作流。** 按文档 ID 搜索日志，在独立窗口中打开即可同时查看仪表板。在工作流卡片上添加备注，可让同事了解该步骤的背景。保存并重新打开卡片后备注能否保留，仍待验证。 [工作流日志](../../administration-and-setup/workflow/workflow-logs.md)
 * **重新启动运行中的工作流。** 在仪表板上选择一份或多份文档，再指定需要重启的工作流。测试已确认可以通过对话框进行选择。实际执行、权限检查和日志记录仍待验证。
-* **补充缺失信息。** 使用 *Pending Input* 时，接收人可以回答问题，文档本身保持只读。回复后，单据会返回团队。这一流程已在沙盒验证。邮件送达、提醒和到期处理仍待验证。
+* **补充缺失信息。** 使用 *Pending Input* 时，接收人可以回答问题，文档本身保持只读。回复后，单据会返回团队。这一流程已在沙盒验证。邮件送达、提醒和到期处理仍待验证。 [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **重试失败的导出目标。** 如果归档系统已接收单据，但 ERP 拒收，重试应只向 ERP 发送。候选版本已包含这项改动，尚待通过部分导出失败的场景进行端到端测试。
 
-### 采购订单、电子发票与销售订单
+### 采购订单和电子发票
 
-* **核对采购订单行。** PDF 与订单数据可分别滚动，小屏幕上 PDF 显示在数据上方。可按文档类型设置只列出可匹配的订单行，并通过“显示全部”展开。默认选择路径已验证，启用筛选后的完整流程仍待测试。
+* **核对采购订单行。** PDF 与订单数据可分别滚动，小屏幕上 PDF 显示在数据上方。可按文档类型设置只列出可匹配的订单行，并通过“显示全部”展开。默认选择路径已验证，启用筛选后的完整流程仍待测试。 [采购订单仪表板](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **追溯字段值。** 表头字段历史可以显示某个值何时来自数据提取、规则、脚本或主数据。部分来源组合仍在核查。脚本可读取电子发票的原始内容，包括发票预览中未显示的信息。在规则编辑器中选择该字段的功能仍待验证。
-* **从文本创建销售订单。** DocNet 可使用订单文本作为输入。在沙盒中已成功向 Infor M3 导出一份订单。其他验收场景和 ERP 目标仍待验证。
 
 ## 功能改进
 
@@ -39,7 +50,7 @@
 
 * **布局与设置。** 可在布局列表中打开现有布局，系统不会自动新建布局。如果历史记录包含相关信息，设置助手会显示谁在何时停用了某项设置。
 * **eDocs 与邮件账户。** 电子文档格式按国家分组，支持预览 XML、JSON 和 PDF。管理员可以在 OAuth 邮件账户的编辑页面更换客户端密钥。该页面已经验证，更换密钥后的实际导入仍待测试。
-* **Live Testing。** 可在已登录的浏览器中导入 JSON 测试模板，也可通过 MCP 启动测试。删除、撤销或调整已录制步骤的顺序后，页面上的步骤编号与执行日志一致。
+* **Live Testing。** 可在已登录的浏览器中导入 JSON 测试模板，也可通过 MCP 启动测试。删除、撤销或调整已录制步骤的顺序后，页面上的步骤编号与执行日志一致。 [模板](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## 性能优化
 

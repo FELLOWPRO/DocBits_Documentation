@@ -18,8 +18,12 @@ Accédez à **Paramètres → Traitement des documents → Types de document**, 
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-fr.png" alt="Les interrupteurs de validation des factures électroniques sur le type de document Facture"><figcaption><p>Activez ou désactivez la validation des factures électroniques par type de document, avec notification facultative du fournisseur</p></figcaption></figure>
 
-* **Valider les factures électroniques entrantes** — l'interrupteur principal. Lorsqu'il est **activé**, chaque facture téléversée est vérifiée selon les règles officielles XRechnung (le jeu de règles KoSIT), les exigences de format PDF/A-3 du fichier de facture intégré et des contrôles de l'IBAN et du numéro de TVA, avec les gravités que vous avez définies sur la page [Validation des factures électroniques](validation-rules/README.md). Les factures non valides sont bloquées. Lorsqu'il est **désactivé**, les factures ignorent entièrement la validation des factures électroniques et les pages Validation des factures électroniques et Routage des notifications n'ont aucun effet.
-* **Notifier le fournisseur en cas de rejet** — apparaît une fois la validation activée. Lorsqu'il est **activé**, une facture rejetée déclenche un e-mail au fournisseur répertoriant les champs manquants ou incorrects afin qu'il puisse la réémettre. Qui reçoit et traite chaque résultat se configure sur la page [Routage des notifications](notification-routing.md).
+* **Valider les factures électroniques entrantes**
+
+  Si le traitement continue malgré une erreur dans le rapport, vérifiez l’option **Blocage** du type de document. Quand elle est désactivée, DocBits enregistre l’erreur et poursuit le traitement. [Valider les factures électroniques avec les règles de KoSIT](validation-rules/)
+* **Notifier le fournisseur en cas de rejet**
+
+  Vérifiez cette option même si le blocage est désactivé. Choisissez l’agent chargé de chaque anomalie dans **Actions**. Le rejet manuel enregistre le motif sans envoyer de courriel. Avant de contacter le fournisseur, vérifiez si la validation automatique a déjà déclenché une notification. [Routage des notifications](notification-routing.md)
 
 > L'interrupteur décrit ici est disponible pour le type de document **Facture**. Le tableau [Validation pour chaque type de document](validation-rules/validation-per-document-type.md) de la page Validation des factures électroniques indique l'état de la validation par type de document et permet aux administrateurs de décider aussi si un contrôle en échec bloque le document.
 

@@ -38,4 +38,4 @@ Ne rétrogradez une règle que si vous êtes certain que le résultat est sans c
 
 La signification de **Erreur fatale**, **Erreur**, **Avertissement** et **Information** est expliquée sur [Configuration de la validation et versions acceptées](validation-setup.md#gravites) et dans la carte **Que signifient ces niveaux de gravité ?** de la page. Une gravité modifiée apparaît aussi dans le [rapport de validation](validation-report.md) dans la colonne **Your organisation**.
 
-Remarque : relancer l'assistant de configuration [remplace toutes les modifications manuelles de gravité](validation-setup.md#configuration-de-la-validation).
+L’assistant conserve les niveaux de gravité modifiés manuellement. Avant d’enregistrer, vérifiez les versions, les profils, le blocage et les notifications. Les rapports existants restent inchangés. [Configuration de la validation et versions acceptées](validation-setup.md)

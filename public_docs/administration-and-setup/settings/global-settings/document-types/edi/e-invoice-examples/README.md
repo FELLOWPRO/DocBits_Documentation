@@ -1,5 +1,7 @@
 # Exemples de Factures Électroniques
 
+[Valider les factures électroniques avec les règles de KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 {% embed url="https://youtu.be/li8KjWO18eU" %}
 DocBits Tutoriel sur la facture électronique : traiter XRechnung et ZUGFeRD/Factur-X, valider les données et automatiser les flux de travail
 {% endembed %}

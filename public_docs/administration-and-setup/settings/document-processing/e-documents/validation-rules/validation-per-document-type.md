@@ -15,11 +15,19 @@ Le tableau comporte quatre colonnes : **Type De Document**, **Activé**, **Bloca
 | Interrupteur | Ce qu'il fait |
 | --- | --- |
 | **Activé** | DocBits valide chaque facture électronique entrante de ce type de document et enregistre un [rapport de validation](validation-report.md). |
-| **Blocage** | Un résultat de type erreur arrête le document. Il obtient le statut **Erreur**. Lorsque le blocage est désactivé, DocBits enregistre le rapport et le document continue. Vous ne pouvez activer **Blocage** que si **Activé** est activé. |
+| **Blocage** | Une erreur métier arrête le traitement. Les avertissements seuls ne le bloquent pas. |
 
 Les deux interrupteurs affichent **Activé** ou **Désactivé**. La colonne **Versions Et Profils Acceptés** indique les versions XRechnung et les profils ZUGFeRD / Factur-X acceptés qui s'appliquent au type de document, tels que définis sur [Configuration de la validation et versions acceptées](validation-setup.md). Si un type de document a des paramètres de sous-type, le tableau affiche à côté la remarque « Les paramètres de sous-type prévalent sur cette politique. ».
 
-Quand modifier : activez **Activé** pour les types de document qui arrivent régulièrement sous forme de factures électroniques. Activez **Blocage** lorsque vous avez confiance dans les règles et voulez que les factures non valides soient arrêtées avant d'atteindre votre processus. Risque de **Blocage** : les factures avec une erreur ne sont pas traitées tant qu'elles ne sont pas corrigées ou rejetées ; en cas de doute, commencez donc avec **Blocage** désactivé (voir **Migration / Tests** dans l'assistant de configuration).
+Prenons une XRechnung dont la seule erreur est l’absence de référence de l’acheteur (`BR-DE-15`). Si le résultat varie selon le sous-type, vérifiez d’abord les réglages de celui-ci.
+
+| **Activé** | **Blocage** | Résultat |
+| --- | --- | --- |
+| Non | Non | DocBits ignore la validation électronique. |
+| Oui | Non | L’erreur figure dans le rapport et le traitement continue. |
+| Oui | Oui | Une erreur métier arrête le traitement. Les avertissements seuls ne le bloquent pas. |
+
+[Les douze questions de l’assistant de validation](validation-questions.md)
 
 ## Modifier un paramètre
 

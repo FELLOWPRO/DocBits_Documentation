@@ -2,7 +2,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/fr.mp4" %}
 
-La page **Validation des factures électroniques** détermine comment DocBits valide les factures électroniques entrantes, afin que les factures qui enfreignent la norme n'atteignent pas votre processus de comptabilisation sans être remarquées. Elle s'appuie sur le jeu de règles officiel **KoSIT XRechnung + ZUGFeRD** ainsi que sur des contrôles DocBits supplémentaires, et permet d'ajuster la gravité de chaque règle pour votre organisation. Ouvrez-la sous **Paramètres → Traitement des documents → Documents électroniques → Validation des factures électroniques** (anciennement nommée _Validation Rules_). Le groupe **Documents électroniques** de la barre latérale contient aussi **Actes** et **Cartographie du code fiscal**.
+Si le traitement continue malgré une erreur dans le rapport, vérifiez l’option **Blocage** du type de document. Quand elle est désactivée, DocBits enregistre l’erreur et poursuit le traitement.
+
+[Validation pour chaque type de document](validation-per-document-type.md) · [Codes du rapport de validation](validation-findings.md)
+
+## Valider les factures électroniques avec les règles de KoSIT
+
+Pour une XRechnung, DocBits vérifie le XML UBL ou CII à l’aide des schémas et des règles de [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung). Aux règles européennes EN 16931 s’ajoutent les exigences allemandes, dont la référence de l’acheteur (`BR-DE-15`).
+
+Pour ZUGFeRD et Factur-X, DocBits vérifie aussi le format du PDF et la façon dont le XML y est intégré. Un PDF numérisé sans XML de facture suit le circuit habituel des PDF. Votre organisation peut aussi définir des contrôles sur l’IBAN et les arrondis.
+
+**Paramètres → Traitement des documents → Documents électroniques → Validation des factures électroniques**
+
+Avant d’activer le blocage, comparez les rapports d’une facture correcte et d’une copie comportant une erreur dans un environnement de test. Désactivez les notifications aux fournisseurs pour cet essai. Vérifiez la version des règles utilisée.
+
+[Les douze questions de l’assistant de validation](validation-questions.md) · [Routage des notifications](../notification-routing.md)
+
+Si le rapport indique `BR-CO-26`, recherchez l’identifiant du vendeur dans le XML. S’il figure uniquement sur le PDF, demandez au fournisseur de l’ajouter au XML et de renvoyer la facture.
+
+[Rapport de validation](validation-report.md)
 
 La page comporte deux onglets : **Règles et politique** (tous les paramètres) et **Journal des modifications** (qui a changé quoi). Seuls les administrateurs de l'organisation modifient ces paramètres.
 

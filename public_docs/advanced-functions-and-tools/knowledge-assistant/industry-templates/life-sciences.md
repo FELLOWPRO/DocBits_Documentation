@@ -10,21 +10,21 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
-* Gelenkte Dokumente (SOP-Bibliothek)
-* Regelwerke und Leitlinien (mit Stand)
-* Lieferanten, Qualitätsvereinbarungen und Zertifikate
+* Controlled documents (SOP library) (German: Gelenkte Dokumente (SOP-Bibliothek))
+* Regulations and guidelines (with status date) (German: Regelwerke und Leitlinien (mit Stand))
+* Suppliers, quality agreements and certificates (German: Lieferanten, Qualitätsvereinbarungen und Zertifikate)
 
-**Assistants** (you choose one in Chat):
+**Agents** (you choose one in Chat):
 
-* SOP-Auskunft
-* Regulatorik-Rechercheur
-* Wöchentlicher Zertifikats- und Fristenbericht
+* SOP lookup (German: SOP-Auskunft)
+* Regulatory researcher (German: Regulatorik-Rechercheur)
+* Weekly certificate and deadline report (German: Wöchentlicher Zertifikats- und Fristenbericht)
 
-The names and descriptions come with the template and are currently in German. The same names appear under **Knowledge Base** and in the agent selection in Chat.
+The names and descriptions come with the template. They are created in the language of the person who switches it on; the German name is shown in brackets here. The same names appear under **Knowledge Base** and in the agent selection in Chat.
 
 ## Example questions from the demo set
 

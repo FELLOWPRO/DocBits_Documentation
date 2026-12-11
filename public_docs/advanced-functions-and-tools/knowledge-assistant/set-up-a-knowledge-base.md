@@ -91,7 +91,9 @@ You can enter the relationship types to look for, add instructions such as "focu
 This is not the same as the link graph inside a Wiki. The Wiki graph shows references between Wiki pages. The Knowledge Graph shows entities and relationships extracted from your text. The result is shown in the [Knowledge Graph Explorer](../knowledge-graph-explorer.md).
 {% endhint %}
 
-<!-- TODO screenshots (not created here): create dialog with type and indexing, Document kind buttons, Chunking preview, Advanced Settings, Knowledge Graph Configuration, AI-generated description. Video after the feature set is final. -->
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-en.png" alt="Knowledge Base tab with the button Create Knowledge Base, a note about organisation-wide knowledge bases and cards of knowledge bases with their document counts"><figcaption><p>The Knowledge Base tab.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/cb-kb-create-en.png" alt="Dialog Create Knowledge Base, Basic Information, with name, type Document-based or FAQ Q&A, indexing strategy RAG Search or Wiki Knowledge Base and description"><figcaption><p>The dialog "Create Knowledge Base".</p></figcaption></figure>
 
 ## Next steps
 

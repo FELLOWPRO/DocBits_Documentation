@@ -14,21 +14,21 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
-* Frachtverträge und Schadensfälle
-* Zoll und Gefahrgut
-* Luftfahrt: Teile und Freigaben
+* Freight contracts and damage claims (German: Frachtverträge und Schadensfälle)
+* Customs and dangerous goods (German: Zoll und Gefahrgut)
+* Aviation: parts and releases (German: Luftfahrt: Teile und Freigaben)
 
-**Assistants** (you choose one in Chat):
+**Agents** (you choose one in Chat):
 
-* Frachtschaden-Assistent CMR
-* Nachweis-Wächter
-* Teile-Herkunftsprüfer
+* Freight damage assistant CMR (German: Frachtschaden-Assistent CMR)
+* Evidence watch (German: Nachweis-Wächter)
+* Parts provenance checker (German: Teile-Herkunftsprüfer)
 
-The names and descriptions come with the template and are currently in German. The same names appear under **Knowledge Base** and in the agent selection in Chat.
+The names and descriptions come with the template. They are created in the language of the person who switches it on; the German name is shown in brackets here. The same names appear under **Knowledge Base** and in the agent selection in Chat.
 
 ## Example questions from the demo set
 

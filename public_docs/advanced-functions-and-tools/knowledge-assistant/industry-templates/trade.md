@@ -10,21 +10,21 @@ The examples on this page use **invented demo data**: 30 fictitious documents fo
 
 ## What the template provides
 
-An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
+An administrator switches on the template for this industry under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). The card then shows "On · 3 agents · 3 knowledge bases".
 
 **Knowledge bases** (you upload your documents into them):
 
-* Lieferantenverträge und Konditionen
-* Artikel- und Produktdokumentation
-* Lieferanten-Compliance und Zertifikate
+* Supplier contracts and terms (German: Lieferantenverträge und Konditionen)
+* Article and product documentation (German: Artikel- und Produktdokumentation)
+* Supplier compliance and certificates (German: Lieferanten-Compliance und Zertifikate)
 
-**Assistants** (you choose one in Chat):
+**Agents** (you choose one in Chat):
 
-* Konditionen-Prüfer
-* Reklamations-Assistent
-* Wöchentlicher Fristenbericht
+* Terms checker (German: Konditionen-Prüfer)
+* Complaints assistant (German: Reklamations-Assistent)
+* Weekly deadline report (German: Wöchentlicher Fristenbericht)
 
-The names and descriptions come with the template and are currently in German. The same names appear under **Knowledge Base** and in the agent selection in Chat.
+The names and descriptions come with the template. They are created in the language of the person who switches it on; the German name is shown in brackets here. The same names appear under **Knowledge Base** and in the agent selection in Chat.
 
 ## Example questions from the demo set
 

@@ -21,6 +21,7 @@ Most problems are solved with **Rebuild Document** (process the document again) 
 | Symptom | Cause (short) | Action |
 | --- | --- | --- |
 | The answer is "not in the documents" although you know the document | The document is not yet Completed, was deleted, or the number in your question differs. The assistant does not mix up similar numbers. | Check the status, copy the number exactly from the document and ask again. |
+| The answer says it **cannot verify** a number or name that is printed in the document | The document was indexed incompletely, or the question searched all knowledge bases instead of the one that holds the document. | Select the knowledge base with **@**, then choose **Rebuild Document** and ask again. See [Knowledge bases: what is read and how to ask](knowledge-bases-and-search.md). |
 | A validity question ("Is … still valid?") ends with "To be clarified" or "Not unambiguous" instead of Yes or No | The document names an expired valid-until date but itself carries the note "valid". The answer then hedges. | Add: **"Answer with yes or no and state the valid-until date."** With this wording the assistant gave a clear No with the date in the cases we checked. |
 | An answer has no clickable source reference | In rare individual cases the value was correct but the reference was missing. | Ask again or add "Name the source." Always check the value in the document. |
 | A page number for a long document is off by one | In one test run the answer said page 8; the passage was on page 7. | Always open the preview and confirm the page there. |
@@ -32,7 +33,7 @@ Most problems are solved with **Rebuild Document** (process the document again) 
 
 | Symptom | Cause (short) | Action |
 | --- | --- | --- |
-| The **Industry templates** tab is missing in Settings | You are not an administrator. Only administrators see the tab. | Ask your administrator to switch the template on. |
+| The **Organisation** tab with **Industry templates** is missing in Settings | You are not an administrator. Only administrators see the tab. | Ask your administrator to switch the template on. |
 | The template is on, but the assistants are missing in Chat | You are signed in to another organization, or the template was switched off with **Switch off**. Templates apply per organization; assistants disappear when switched off, documents stay. | Check the organization at the top right and check that the card under **Industry templates** shows "On". |
 | Upload, edit, delete and download are not offered | Your role is Viewer. | Ask your administrator to change your role to Contributor. |
 

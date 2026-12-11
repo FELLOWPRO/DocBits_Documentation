@@ -1,6 +1,6 @@
 # Industry templates
 
-An industry template gives you a starting point: three knowledge bases and three assistants that fit typical tasks in your industry. An administrator switches it on with one click under **Company Brain** → **Settings** → **Industry templates**. You then upload your documents and start asking. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator).
+An industry template gives you a starting point: three knowledge bases and three agents that fit typical tasks in your industry. An administrator switches it on with one click under **Company Brain** → **Settings** → **Organisation** → **Industry templates**. You then upload your documents and start asking. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator).
 
 <!-- VIDEO: rag/industry-templates/v1/en.mp4 noch nicht veröffentlicht -->
 
@@ -8,7 +8,7 @@ An industry template gives you a starting point: three knowledge bases and three
 All examples on the industry pages use **invented demo data**: 30 short, clean fictitious documents per industry. Companies, document numbers, amounts and values are made up. Each page also says what we did not test.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/ka-industry-templates-en.png" alt="Industry templates tab with eight template cards, each switched on, showing three agents and three knowledge bases"><figcaption><p>The eight industry templates under Company Brain, Settings.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/cb-templates-en.png" alt="Industry templates section with nine template cards showing three agents and three knowledge bases each"><figcaption><p>The nine industry templates under Company Brain, Settings, Organisation.</p></figcaption></figure>
 
 | Industry | Typical documents |
 | --- | --- |
@@ -18,12 +18,13 @@ All examples on the industry pages use **invented demo data**: 30 short, clean f
 | [Transport, Customs and Aviation Parts](transport.md) | Consignment notes, customs declarations, release certificates |
 | [Mechanical and Plant Engineering](mechanical-engineering.md) | Maintenance plans, spare parts lists, supplier agreements |
 | [Electrical and Industrial Goods](electrical.md) | Test certificates, warranty terms, service reports |
+| [Legal and Contracts](legal-and-contracts.md) | Contracts and amendments, notices, contract templates, policies |
 | [Chemicals](chemicals.md) | Safety data sheets, batch certificates, inspection reports, specifications |
 | [Life Sciences](life-sciences.md) | Audit reports, quality agreements, guideline excerpts, supplier documents |
 
 ## What every template has in common
 
-* **Off until you switch it on.** Only administrators see the **Industry templates** tab. Switching a template off removes the assistants; knowledge bases and documents stay, and switching it on again creates no duplicates.
+* **Off until you switch it on.** Only administrators see the **Organisation** tab with **Industry templates**. Switching a template off removes the assistants; knowledge bases and documents stay, and switching it on again creates no duplicates.
 * **Answers with evidence.** Every answer names its document, and the preview shows the passage. If information is missing, the answer is "not in the documents".
 * **Your own documents.** Templates come with empty knowledge bases. Nothing is filled in for you.
 * **Weekly overview.** One assistant per template can compile what is about to expire. It is off by default and delivers its result into the assistant's history, not by e-mail. See [Tasks and where to find them](../tasks-and-where-to-find-them.md#weekly-overview-automations).

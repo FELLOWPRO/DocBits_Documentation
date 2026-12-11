@@ -30,7 +30,7 @@ If you are unsure, start with **Quick Answer** or the assistant of your template
 
 ## Assistants of the industry templates
 
-The **Custom Agents** in the list are the assistants of your industry templates (see [Industry templates](industry-templates/README.md)). They are ready for the documents of one industry: each has fixed instructions and works with the knowledge bases of its template. All of them work in several steps and use search, reading documents and listing documents; some can also ask you a question. <!-- docbits/templates/*/agents.yaml: 24 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 16 with ask_user -->
+The **Custom Agents** in the list are the assistants of your industry templates (see [Industry templates](industry-templates/README.md)). They are ready for the documents of one industry: each has fixed instructions and works with the knowledge bases of its template. All of them work in several steps and use search, reading documents and listing documents; some can also ask you a question. <!-- docbits/templates/*/agents.yaml: 27 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 17 with ask_user, 2 with query_knowledge_graph -->
 
 When you choose one, its knowledge bases appear as chips above the input field. For questions on the documents of your industry, choose the matching assistant instead of a built-in agent.
 
@@ -40,7 +40,7 @@ The built-in agents are set up to search all knowledge bases you may read. <!-- 
 
 ## Wiki and knowledge graph: what to expect
 
-The two specialist agents only help on knowledge bases that have the matching index. In the industry templates, the knowledge bases use the standard document search ("RAG Search"); they have neither a Wiki nor a knowledge graph. <!-- docbits/templates/*/knowledge_bases.yaml: no wiki or graph setting in any of the eight templates --> The Wiki option and the knowledge graph setting are offered in the knowledge base settings, and both agents appear in the agent list. We tested Wiki and knowledge graph only on a separate demo knowledge base, not on the industry templates and not end to end. <!-- docbitsEmbed.ts 187-243: wiki not hidden; graph shown only when the backend reports the graph capability -->
+The two specialist agents only help on knowledge bases that have the matching index. Eight of the nine industry templates use the standard document search ("RAG Search") and have neither a Wiki nor a knowledge graph. The template **Legal and contracts** builds a knowledge graph in its knowledge base **Contracts and amendments** (see [Legal and contracts](industry-templates/legal-and-contracts.md)). The Wiki option and the knowledge graph setting are offered in the knowledge base settings, and both agents appear in the agent list. We tested Wiki and knowledge graph on separate demo knowledge bases, not end to end on the industry templates. <!-- docbitsEmbed.ts 187-243: wiki not hidden; graph shown only when the backend reports the graph capability -->
 
 ## What is not available
 

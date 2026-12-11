@@ -12,8 +12,8 @@ We measured the behavior described here on our DocBits Local test installation o
 
 ## Switch on web search
 
-1. Open **Settings** → **Module** → **Document Integration**.
-2. Open the card **Company Brain** and go to **Functions**.
+1. Open **Company Brain** → **Settings** and choose the **Organisation** tab. Only administrators see this tab.
+2. Scroll to **Functions**.
 3. Switch on **Web search**.
 
 The setting applies to the whole organization. If web search is off, the assistant tells the user that an administrator can switch it on under **Functions**.

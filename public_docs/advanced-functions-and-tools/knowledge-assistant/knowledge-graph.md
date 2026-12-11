@@ -28,7 +28,7 @@ Two settings have to be on before a knowledge base builds a graph:
 
 | Setting | Who | Where |
 | --- | --- | --- |
-| **Knowledge graph** (function for the whole organization) | Administrator | **Settings** → **Module** → **Document Integration**, card **Company Brain**, **Functions**. Off by default. See [Tasks and where to find them](tasks-and-where-to-find-them.md#switch-on-company-brain-administrator). |
+| **Knowledge graph** (function for the whole organization) | Administrator | **Company Brain** → **Settings** → **Organisation** → **Functions**. Off by default. See [Tasks and where to find them](tasks-and-where-to-find-them.md#switch-on-company-brain-administrator). |
 | **Enable Entity-Relationship Extraction** (per knowledge base) | Anyone who may edit the knowledge base | Knowledge base > **settings** (gear symbol) > **Knowledge Graph** |
 
 If the **Knowledge Graph** section is missing in the settings of a knowledge base, the function is off for your organization, or no graph storage is available. Ask your administrator.

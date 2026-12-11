@@ -1,6 +1,6 @@
 # 视频库
 
-**[在播放器中浏览全部视频 →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html)**
+**[在播放器中浏览全部视频 →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html)**
 
 展开主题，点击标题即可打开视频。播放器仅显示中文视频。
 
@@ -12,18 +12,18 @@
 
 <summary>文档处理 (12)</summary>
 
-* [看板导览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=dashboard-tour-customer)
-* [查找发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=dashboard-search-customer)
-* [处理文档任务](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=document-tasks-customer)
-* [校验发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=invoice-validation-customer)
-* [审核并完成发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=invoice-review-customer)
-* [Nova 版本新功能](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=nova-release)
-* [更正被阻止的发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=blocked-invoices-customer)
-* [将费用发票拆分到多个成本中心](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=cost-invoice-accounting-customer)
-* [批准或拒绝发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=invoice-approval-customer)
-* [订单接收：从客户订单到 Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=order-intake)
-* [智能搜索结果排序](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-smart-search-ranking)
-* [DocBits 概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-2026-11-07)
+* [看板导览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=dashboard-tour-customer)
+* [查找发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=dashboard-search-customer)
+* [处理文档任务](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=document-tasks-customer)
+* [校验发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=invoice-validation-customer)
+* [审核并完成发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=invoice-review-customer)
+* [Nova 版本新功能](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=nova-release)
+* [更正被阻止的发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=blocked-invoices-customer)
+* [将费用发票拆分到多个成本中心](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=cost-invoice-accounting-customer)
+* [批准或拒绝发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=invoice-approval-customer)
+* [订单接收：从客户订单到 Infor M3](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=order-intake)
+* [智能搜索结果排序](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-smart-search-ranking)
+* [DocBits 概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-2026-11-07)
 
 </details>
 
@@ -31,8 +31,8 @@
 
 <summary>PO Matching (2)</summary>
 
-* [将发票与采购订单进行匹配](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=po-matching-customer)
-* [PO Matching 规则与容差](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=po-matching-rules-admin)
+* [将发票与采购订单进行匹配](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=po-matching-customer)
+* [PO Matching 规则与容差](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=po-matching-rules-admin)
 
 </details>
 
@@ -40,54 +40,54 @@
 
 <summary>工作流 (48)</summary>
 
-* [DocBits Advanced Workflow — 功能概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=advanced-workflow-feature)
-* [创建标准 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-standard)
-* [在标准 Workflow 中测试卡片](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-standard-test)
-* [Workflow 的执行顺序](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-order)
-* [在 Workflow 仪表板中搜索和筛选](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-filtering)
-* [Workflow 列表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-list)
-* [Workflow 术语：各是什么](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-terms)
-* [Advanced Workflow 设计器：卡片和路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-advanced-workflow-designer)
-* [Workflow 描述和笔记](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-notes)
-* [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-validate)
-* [且与或：组合条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-merge)
-* [以 JSON 格式下载和上传 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-json)
-* [查找卡片：搜索和类别](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-card-search)
-* [分配卡中的决策表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-decision-tables)
-* [使用决策表的两步审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-two-step)
-* [日期容差和范围检查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-date-tolerances)
-* [更改卡片的版本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-card-version)
-* [“更改状态”卡与循环防护](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-status-change)
-* [卡片: 文档类型 是 / 不是](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-doc-type)
-* [卡片: 文档类型：列表中之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-doc-type-list)
-* [卡片: 文档状态 是 / 不是](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-doc-status)
-* [卡片: 文档状态：列表中之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-doc-status-list)
-* [卡片: 文档字段与值比较](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-doc-field-value)
-* [卡片: 字段是否为空](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-docfield-status)
-* [卡片: 复选框已选中](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-checkbox)
-* [卡片: 文档属于某个子组织](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-sub-org)
-* [卡片: 文档属于多个子组织之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-sub-org-list)
-* [卡片: 决策表具有返回值](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-decision-table)
-* [卡片: 设置复选框](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-set-checkbox)
-* [卡片: 将字段设置为文本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-set-field-text)
-* [卡片: 将文档分配给用户](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-assign-user)
-* [卡片: 将文档分配给组](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-assign-group)
-* [卡片: 按决策表依次分配](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-card-assign-sequential-dt)
-* [测试 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-testing)
-* [阅读 Workflow 日志](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-logs)
-* [Workflow 运行中的成功、条件失败和错误](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-results)
-* [Workflow 的执行次数限制](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-workflow-limits)
-* [在 DocBits 中配置发票处理路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-advanced_workflows_canvas-admin)
-* [节点与路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-advanced_workflows_logic)
-* [计算表格列](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-card-calc-columns-admin)
-* [复制字段值](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-card-copy-field-admin)
-* [检查文档状态是否在列表中](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-card-document-status-list-admin)
-* [检查字段是否已填写](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-card-field-status-admin)
-* [理解并准备工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-orientation-admin)
-* [追踪节点并诊断工作流问题](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-advanced_workflow_logs_diagnosis)
-* [查找相关的工作流执行记录](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-advanced_workflow_logs_search)
-* [使用变量、测试并启用工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-advanced_workflows_testing)
-* [创建并测试标准工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-standard-workflow-admin)
+* [DocBits Advanced Workflow — 功能概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=advanced-workflow-feature)
+* [创建标准 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-standard)
+* [在标准 Workflow 中测试卡片](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-standard-test)
+* [Workflow 的执行顺序](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-order)
+* [在 Workflow 仪表板中搜索和筛选](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-filtering)
+* [Workflow 列表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-list)
+* [Workflow 术语：各是什么](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-terms)
+* [Advanced Workflow 设计器：卡片和路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-advanced-workflow-designer)
+* [Workflow 描述和笔记](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-notes)
+* [验证 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-validate)
+* [且与或：组合条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-merge)
+* [以 JSON 格式下载和上传 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-json)
+* [查找卡片：搜索和类别](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-card-search)
+* [分配卡中的决策表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-decision-tables)
+* [使用决策表的两步审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-two-step)
+* [日期容差和范围检查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-date-tolerances)
+* [更改卡片的版本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-card-version)
+* [“更改状态”卡与循环防护](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-status-change)
+* [卡片: 文档类型 是 / 不是](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-doc-type)
+* [卡片: 文档类型：列表中之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-doc-type-list)
+* [卡片: 文档状态 是 / 不是](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-doc-status)
+* [卡片: 文档状态：列表中之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-doc-status-list)
+* [卡片: 文档字段与值比较](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-doc-field-value)
+* [卡片: 字段是否为空](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-docfield-status)
+* [卡片: 复选框已选中](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-checkbox)
+* [卡片: 文档属于某个子组织](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-sub-org)
+* [卡片: 文档属于多个子组织之一](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-sub-org-list)
+* [卡片: 决策表具有返回值](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-decision-table)
+* [卡片: 设置复选框](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-set-checkbox)
+* [卡片: 将字段设置为文本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-set-field-text)
+* [卡片: 将文档分配给用户](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-assign-user)
+* [卡片: 将文档分配给组](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-assign-group)
+* [卡片: 按决策表依次分配](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-card-assign-sequential-dt)
+* [测试 Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-testing)
+* [阅读 Workflow 日志](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-logs)
+* [Workflow 运行中的成功、条件失败和错误](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-results)
+* [Workflow 的执行次数限制](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-workflow-limits)
+* [在 DocBits 中配置发票处理路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-advanced_workflows_canvas-admin)
+* [节点与路径](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-advanced_workflows_logic)
+* [计算表格列](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-card-calc-columns-admin)
+* [复制字段值](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-card-copy-field-admin)
+* [检查文档状态是否在列表中](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-card-document-status-list-admin)
+* [检查字段是否已填写](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-card-field-status-admin)
+* [理解并准备工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-orientation-admin)
+* [追踪节点并诊断工作流问题](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-advanced_workflow_logs_diagnosis)
+* [查找相关的工作流执行记录](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-advanced_workflow_logs_search)
+* [使用变量、测试并启用工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-advanced_workflows_testing)
+* [创建并测试标准工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-standard-workflow-admin)
 
 </details>
 
@@ -95,13 +95,13 @@
 
 <summary>工作流课程 (7)</summary>
 
-* [1. 认识产品与执行模型](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-01-admin)
-* [2. 构建第一条规则](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-02-admin)
-* [3. 字段、类型与边界](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-03-admin)
-* [4. 业务规则与审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-04-admin)
-* [5. Advanced 控制流与子工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-05-admin)
-* [6. 计算、接口与导出](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-06-admin)
-* [7. 变更与专家运维](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-workflow-learning-step-07-admin)
+* [1. 认识产品与执行模型](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-01-admin)
+* [2. 构建第一条规则](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-02-admin)
+* [3. 字段、类型与边界](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-03-admin)
+* [4. 业务规则与审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-04-admin)
+* [5. Advanced 控制流与子工作流](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-05-admin)
+* [6. 计算、接口与导出](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-06-admin)
+* [7. 变更与专家运维](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-workflow-learning-step-07-admin)
 
 </details>
 
@@ -109,15 +109,15 @@
 
 <summary>转换规则 (9)</summary>
 
-* [基础和作用域](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-01-foundations-preview-admin)
-* [Change case、Trim 和 Sanitise](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-02-text-cleaning-preview-admin)
-* [Pad、Truncate、前缀和后缀](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-03-numbers-and-affixes-preview-admin)
-* [Take a slice、Extract 和 Find &amp; replace](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-04-substrings-and-patterns-preview-admin)
-* [Map values（按表格行）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-05-value-mapping-preview-admin)
-* [Reformat date 和 Format number](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-06-dates-and-numbers-preview-admin)
-* [从另一个字段复制、Fix value 和 Clear](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-07-field-copy-and-defaults-preview-admin)
-* [重建表格行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-08-table-rows-preview-admin)
-* [Routing、顺序、主数据和重复执行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-transformation-rules-09-routing-and-execution-preview-admin)
+* [基础和作用域](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-01-foundations-preview-admin)
+* [Change case、Trim 和 Sanitise](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-02-text-cleaning-preview-admin)
+* [Pad、Truncate、前缀和后缀](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-03-numbers-and-affixes-preview-admin)
+* [Take a slice、Extract 和 Find &amp; replace](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-04-substrings-and-patterns-preview-admin)
+* [Map values（按表格行）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-05-value-mapping-preview-admin)
+* [Reformat date 和 Format number](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-06-dates-and-numbers-preview-admin)
+* [从另一个字段复制、Fix value 和 Clear](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-07-field-copy-and-defaults-preview-admin)
+* [重建表格行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-08-table-rows-preview-admin)
+* [Routing、顺序、主数据和重复执行](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-transformation-rules-09-routing-and-execution-preview-admin)
 
 </details>
 
@@ -125,47 +125,47 @@
 
 <summary>电子文档 (41)</summary>
 
-* [电子贷项通知单显示为发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-credit-note)
-* [电子文档：阿根廷](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-argentina)
-* [电子文档：澳大利亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-australia)
-* [电子文档：奥地利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-austria)
-* [电子文档：巴西](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-brazil)
-* [电子文档：智利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-chile)
-* [电子文档：中国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-china)
-* [电子文档：哥伦比亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-colombia)
-* [电子文档：哥斯达黎加](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-costa-rica)
-* [电子文档：丹麦](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-denmark)
-* [电子文档：厄瓜多尔](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-ecuador)
-* [电子文档：芬兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-finland)
-* [电子文档：法国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-france)
-* [电子文档：德国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-germany)
-* [电子文档：印度](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-india)
-* [电子文档：印度尼西亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-indonesia)
-* [电子文档：国际](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-international)
-* [电子文档：意大利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-italy)
-* [电子文档：日本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-japan)
-* [电子文档：哈萨克斯坦](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-kazakhstan)
-* [电子文档：马来西亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-malaysia)
-* [电子文档：墨西哥](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-mexico)
-* [电子文档：荷兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-netherlands)
-* [电子文档：新西兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-new-zealand)
-* [电子文档：挪威](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-norway)
-* [电子文档：巴拉圭](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-paraguay)
-* [电子文档：秘鲁](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-peru)
-* [电子文档：菲律宾](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-philippines)
-* [电子文档：波兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-poland)
-* [电子文档：沙特阿拉伯](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-saudi-arabia)
-* [电子文档：新加坡](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-singapore)
-* [电子文档：斯洛文尼亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-slovenia)
-* [电子文档：韩国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-korea)
-* [电子文档：西班牙](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-spain)
-* [电子文档：瑞典](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-sweden)
-* [电子文档：中国台湾](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-taiwan)
-* [电子文档：泰国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-thailand)
-* [电子文档：土耳其](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-turkey)
-* [电子文档：阿拉伯联合酋长国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-united-arab-emirates)
-* [电子文档：乌拉圭](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-uruguay)
-* [电子文档：越南](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=edocs-country-vietnam)
+* [电子贷项通知单显示为发票](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-credit-note)
+* [电子文档：阿根廷](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-argentina)
+* [电子文档：澳大利亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-australia)
+* [电子文档：奥地利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-austria)
+* [电子文档：巴西](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-brazil)
+* [电子文档：智利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-chile)
+* [电子文档：中国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-china)
+* [电子文档：哥伦比亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-colombia)
+* [电子文档：哥斯达黎加](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-costa-rica)
+* [电子文档：丹麦](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-denmark)
+* [电子文档：厄瓜多尔](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-ecuador)
+* [电子文档：芬兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-finland)
+* [电子文档：法国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-france)
+* [电子文档：德国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-germany)
+* [电子文档：印度](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-india)
+* [电子文档：印度尼西亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-indonesia)
+* [电子文档：国际](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-international)
+* [电子文档：意大利](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-italy)
+* [电子文档：日本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-japan)
+* [电子文档：哈萨克斯坦](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-kazakhstan)
+* [电子文档：马来西亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-malaysia)
+* [电子文档：墨西哥](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-mexico)
+* [电子文档：荷兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-netherlands)
+* [电子文档：新西兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-new-zealand)
+* [电子文档：挪威](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-norway)
+* [电子文档：巴拉圭](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-paraguay)
+* [电子文档：秘鲁](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-peru)
+* [电子文档：菲律宾](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-philippines)
+* [电子文档：波兰](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-poland)
+* [电子文档：沙特阿拉伯](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-saudi-arabia)
+* [电子文档：新加坡](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-singapore)
+* [电子文档：斯洛文尼亚](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-slovenia)
+* [电子文档：韩国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-korea)
+* [电子文档：西班牙](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-spain)
+* [电子文档：瑞典](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-sweden)
+* [电子文档：中国台湾](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-taiwan)
+* [电子文档：泰国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-thailand)
+* [电子文档：土耳其](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-turkey)
+* [电子文档：阿拉伯联合酋长国](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-united-arab-emirates)
+* [电子文档：乌拉圭](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-uruguay)
+* [电子文档：越南](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=edocs-country-vietnam)
 
 </details>
 
@@ -173,27 +173,27 @@
 
 <summary>管理 (21)</summary>
 
-* [用户](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=users)
-* [子组织](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=sub-organizations)
-* [用户组与文档权限](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=groups-permissions-admin)
-* [文档类型与字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=document-types-fields-admin)
-* [管理脚本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=doc-config-manage-scripts)
-* [最重要的脚本函数](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=doc-config-script-functions)
-* [通过 MCP 管理 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docbits-mcp-admin)
-* [订单与财务设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=order-finance)
-* [发票计算设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=invoice-calculation)
-* [文档过期](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=document-expiry)
-* [基础设施概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=infrastructure)
-* [供应商管理](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=supplier-management-admin)
-* [供应商门户访问](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=supplier-portal-access-admin)
-* [邮件导入与故障排查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=email-import-admin)
-* [检查 ERP 导出错误](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=erp-export-admin)
-* [设置发票审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=invoice-approval-admin)
-* [按物料 ID 查找发货](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=shipment-order-search-admin)
-* [公司、订阅与审计](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=company-subscription-audit-admin)
-* [设置概览与模块](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=settings-hub-modules-admin)
-* [主数据与值列表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=master-data-lists-admin)
-* [Testing 模块：首次浏览器测试（审核版）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=testing-module-overview-preview-admin)
+* [用户](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=users)
+* [子组织](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=sub-organizations)
+* [用户组与文档权限](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=groups-permissions-admin)
+* [文档类型与字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=document-types-fields-admin)
+* [管理脚本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=doc-config-manage-scripts)
+* [最重要的脚本函数](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=doc-config-script-functions)
+* [通过 MCP 管理 DocBits](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docbits-mcp-admin)
+* [订单与财务设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=order-finance)
+* [发票计算设置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=invoice-calculation)
+* [文档过期](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=document-expiry)
+* [基础设施概览](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=infrastructure)
+* [供应商管理](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=supplier-management-admin)
+* [供应商门户访问](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=supplier-portal-access-admin)
+* [邮件导入与故障排查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=email-import-admin)
+* [检查 ERP 导出错误](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=erp-export-admin)
+* [设置发票审批](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=invoice-approval-admin)
+* [按物料 ID 查找发货](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=shipment-order-search-admin)
+* [公司、订阅与审计](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=company-subscription-audit-admin)
+* [设置概览与模块](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=settings-hub-modules-admin)
+* [主数据与值列表](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=master-data-lists-admin)
+* [Testing 模块：首次浏览器测试（审核版）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=testing-module-overview-preview-admin)
 
 </details>
 
@@ -201,7 +201,7 @@
 
 <summary>分析 (1)</summary>
 
-* [Touchless 报告功能](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-touchless-intelligence-preview-admin)
+* [Touchless 报告功能](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-touchless-intelligence-preview-admin)
 
 </details>
 
@@ -209,27 +209,29 @@
 
 <summary>高级搜索 (13)</summary>
 
-* [什么是高级搜索？](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-00-what-is-advanced-search)
-* [比较普通搜索与高级搜索](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-01-with-or-without-advanced-search)
-* [认识搜索面板](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-02-the-dashboard-tour)
-* [按关键词搜索](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-03-keyword-search)
-* [使用运算符和引号查询单个字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-04-one-field)
-* [按数值和日期筛选](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-05-numbers-and-dates)
-* [排除指定值并查找空字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-06-excluding-and-empty)
-* [用 AND 和 OR 组合条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-07-and-or)
-* [用括号分组搜索条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-08-brackets)
-* [选择列、排序和导出](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-09-columns-sort-export)
-* [日常查询示例](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-10-everyday-recipes)
-* [没有搜索结果时如何排查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-11-when-it-finds-nothing)
-* [把业务问题转成查询语句](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=docs-12-capstone)
+* [什么是高级搜索？](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-00-what-is-advanced-search)
+* [比较普通搜索与高级搜索](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-01-with-or-without-advanced-search)
+* [认识搜索面板](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-02-the-dashboard-tour)
+* [按关键词搜索](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-03-keyword-search)
+* [使用运算符和引号查询单个字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-04-one-field)
+* [按数值和日期筛选](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-05-numbers-and-dates)
+* [排除指定值并查找空字段](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-06-excluding-and-empty)
+* [用 AND 和 OR 组合条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-07-and-or)
+* [用括号分组搜索条件](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-08-brackets)
+* [选择列、排序和导出](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-09-columns-sort-export)
+* [日常查询示例](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-10-everyday-recipes)
+* [没有搜索结果时如何排查](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-11-when-it-finds-nothing)
+* [把业务问题转成查询语句](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=docs-12-capstone)
 
 </details>
 
 <details>
 
-<summary>Company Brain (1)</summary>
+<summary>Company Brain (3)</summary>
 
-* [食品审计：97.5%还是78.6%？用Company Brain核实证书版本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=company-brain-food)
+* [食品审计：97.5%还是78.6%？用Company Brain核实证书版本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=company-brain-food)
+* [从这里开始：过期搜索遗漏的证书](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=company-brain-certificate-review)
+* [建筑业：合同约定的每日违约金是多少？](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=company-brain-construction)
 
 </details>
 
@@ -237,6 +239,6 @@
 
 <summary>WatchDog (1)</summary>
 
-* [WatchDog 是什么及运行位置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/3503760e8b4b36aa/index.html?v=short-watchdog-overview-part1)
+* [WatchDog 是什么及运行位置](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/df092c5f64140ad2/index.html?v=short-watchdog-overview-part1)
 
 </details>

@@ -14,24 +14,35 @@ Gli amministratori possono attivare Company Brain in **Impostazioni → Moduli �
 
 Se abilitato, il grafo della conoscenza collega il fornitore, l’articolo e i relativi certificati. Il team può riunire i documenti in una base di conoscenza e assegnarli a un agente per controlli periodici. L’amministratore sceglie i modelli e le funzioni disponibili. L’app web 11.55.6 include l’interfaccia Company Brain 0.10.23. L’elenco dei servizi non indica la versione del server Company Brain.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Configurare una base di conoscenza](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chat con le fonti](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Acquisizione ordini
+
+L’acquisizione ordini (Order Intake) prepara un ordine di vendita da un’email del cliente o da testo incollato. DocBits confronta ogni riga con l’anagrafica articoli. Se il cliente chiede «due filtri» senza codice, è possibile confrontare i suggerimenti e scegliere il filtro corretto prima dell’approvazione. Per gli ordini via email si possono anche chiedere chiarimenti al cliente.
+
+L’organizzazione deve disporre di **AI Workforce**. L’amministratore assegna i permessi e configura un’esportazione attiva per **Sales Order (Order Intake)**. Gli ordini in PDF non sono ancora supportati.
+
+In sandbox è riuscita un’esportazione verso **Infor M3**. L’elaborazione del testo incollato può ancora bloccarsi. Restano da verificare la correzione in sandbox e le altre destinazioni ERP.
+
+[Acquisizione ordini](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Attivazione](../../end-user-and-partner-section/end-user-section/order-intake.md#attivazione) · [Controllare un nuovo ordine](../../end-user-and-partner-section/end-user-section/order-intake.md#controllare-un-nuovo-ordine) · [Configurare l'esportazione ERP (amministratori)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurare-lesportazione-erp-amministratori)
 
 ### Dal rapporto Touchless Intelligence ai documenti
 
 Selezionare un motivo di intervento manuale, il periodo e il tipo di documento, quindi aprire **Documenti**. Il pannello laterale mantiene visibili il motivo, l’area interessata, il conteggio e i filtri. La ricerca per fornitore permette di capire se più documenti presentano lo stesso problema. Quando è disponibile una proposta di modifica, il dettaglio mostra il problema e l’anteprima. L’applicazione delle modifiche selezionate è ancora in verifica.
 
+[Usare il pannello](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Touchless Intelligence: Proposte di modifica e report](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Flussi di lavoro, richieste di informazioni ed esportazioni
 
-* **Individuare un flusso.** Cercare il registro tramite l’ID documento e aprirlo in un’altra finestra per lasciare visibile la dashboard. Le note sulle schede forniscono indicazioni nel passaggio pertinente. Resta da verificare la persistenza dopo il salvataggio e la riapertura.
+* **Individuare un flusso.** Cercare il registro tramite l’ID documento e aprirlo in un’altra finestra per lasciare visibile la dashboard. Le note sulle schede forniscono indicazioni nel passaggio pertinente. Resta da verificare la persistenza dopo il salvataggio e la riapertura. [Registri dei flussi di lavoro](../../administration-and-setup/workflow/workflow-logs.md)
 * **Riavviare i flussi in corso.** Selezionare uno o più documenti, quindi i flussi da riavviare. È stata verificata la finestra di selezione. Restano da verificare l’esecuzione, i permessi e il registro.
-* **Richiedere informazioni.** Con *Pending Input* il destinatario risponde mentre il documento rimane in sola lettura. Il documento torna quindi al team. Il percorso è stato provato in sandbox. Email, promemoria e scadenza restano da verificare.
+* **Richiedere informazioni.** Con *Pending Input* il destinatario risponde mentre il documento rimane in sola lettura. Il documento torna quindi al team. Il percorso è stato provato in sandbox. Email, promemoria e scadenza restano da verificare. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Riprovare l’esportazione verso una destinazione.** Se l’archivio accetta il documento ma l’ERP lo rifiuta, il nuovo invio deve riguardare solo l’ERP. La modifica è inclusa nelle versioni candidate. Manca una prova completa con errore parziale.
 
-### Ordini e fatture elettroniche
+### Ordini di acquisto e fatture elettroniche
 
-* **Verificare le righe d’ordine.** Il PDF e i dati dell’ordine scorrono indipendentemente. Su schermi stretti il PDF compare sopra i dati. Un’impostazione per tipo di documento limita l’elenco alle righe abbinabili e permette di mostrarle tutte. È stato verificato il percorso predefinito. Il test completo con filtro attivo è ancora aperto.
+* **Verificare le righe d’ordine.** Il PDF e i dati dell’ordine scorrono indipendentemente. Su schermi stretti il PDF compare sopra i dati. Un’impostazione per tipo di documento limita l’elenco alle righe abbinabili e permette di mostrarle tutte. È stato verificato il percorso predefinito. Il test completo con filtro attivo è ancora aperto. [Dashboard degli ordini di acquisto](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Riscontrare l’origine di un valore.** La cronologia dei campi di testata può indicare se il valore proviene dall’estrazione, da una regola, da uno script o dai dati anagrafici. Alcune sequenze sono ancora in verifica. Gli script possono leggere il contenuto elettronico originale, compresi i dati assenti dalla rappresentazione visiva. Resta da verificare la selezione del campo negli editor delle regole.
-* **Creare un ordine di vendita da testo.** DocNet usa il testo dell’ordine come input. In sandbox è riuscita un’esportazione verso Infor M3. Altri controlli di accettazione e altre destinazioni ERP restano aperti.
 
 ## Miglioramenti
 
@@ -39,7 +50,7 @@ L’editor di layout consente di annullare, ripristinare e visualizzare in antep
 
 * **Layout e impostazioni.** Dall’elenco si può aprire un layout esistente senza crearne uno nuovo. L’assistente indica chi ha disattivato un’impostazione e quando, se queste informazioni figurano nella cronologia.
 * **eDocs e posta elettronica.** I formati sono raggruppati per paese, con anteprima XML, JSON e PDF. La schermata di modifica di un account OAuth permette di sostituire il client secret. È stata verificata la schermata. Resta da provare un’importazione dopo la rotazione.
-* **Live Testing.** Importare un modello di test JSON nel browser autenticato o avviare un’esecuzione tramite MCP. Dopo l’eliminazione, l’annullamento o il riordino di passaggi registrati, la numerazione corrisponde al registro.
+* **Live Testing.** Importare un modello di test JSON nel browser autenticato o avviare un’esecuzione tramite MCP. Dopo l’eliminazione, l’annullamento o il riordino di passaggi registrati, la numerazione corrisponde al registro. [Modelli](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Prestazioni
 

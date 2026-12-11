@@ -8,21 +8,21 @@ Les exemples de cette page utilisent des **données de démonstration inventées
 
 ## Ce que le modèle fournit
 
-Un administrateur active le modèle de ce secteur sous **Company Brain** → **Settings** → **Industry templates**. Voir [Tâches et où les trouver](../tasks-and-where-to-find-them.md#activer-un-modele-sectoriel-administrateur). La carte affiche alors « On · 3 agents · 3 knowledge bases ».
+Un administrateur active le modèle de ce secteur sous **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Voir [Tâches et où les trouver](../tasks-and-where-to-find-them.md#activer-un-modele-sectoriel-administrateur). La carte affiche alors « On · 3 agents · 3 knowledge bases ».
 
 **Bases de connaissances** (vous y téléversez vos documents) :
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity (allemand : Technische Dokumentation und Konformität)
+* Service, spare parts and faults (allemand : Service, Ersatzteile und Störungen)
+* Suppliers, purchasing and quality records (allemand : Lieferanten, Einkauf und Qualitätsnachweise)
 
-**Assistants** (vous en choisissez un dans Chat) :
+**Agents** (vous en choisissez un dans Chat) :
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation (allemand : Konformitäts-Assistent Maschinenverordnung)
+* Service assistant spare parts and faults (allemand : Service-Assistent Ersatzteile und Störungen)
+* Weekly deadline and certificate overview (allemand : Wöchentliche Frist- und Zertifikatsübersicht)
 
-Les noms et les descriptions sont fournis avec le modèle et sont actuellement en allemand. Les mêmes noms apparaissent sous **Knowledge Base** et dans la sélection de l'agent dans Chat.
+Les noms et les descriptions sont fournis avec le modèle. Ils sont créés dans la langue de la personne qui l'active ; le nom allemand figure ici entre parenthèses. Les mêmes noms apparaissent sous **Knowledge Base** et dans la sélection de l'agent dans Chat.
 
 ## Exemples de questions issues du jeu de démonstration
 

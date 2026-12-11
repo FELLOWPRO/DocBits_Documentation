@@ -14,21 +14,21 @@ Les exemples de cette page utilisent des **données de démonstration inventées
 
 ## Ce que le modèle fournit
 
-Un administrateur active le modèle de ce secteur sous **Company Brain** → **Settings** → **Industry templates**. Voir [Tâches et où les trouver](../tasks-and-where-to-find-them.md#activer-un-modele-sectoriel-administrateur). La carte affiche alors « On · 3 agents · 3 knowledge bases ».
+Un administrateur active le modèle de ce secteur sous **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Voir [Tâches et où les trouver](../tasks-and-where-to-find-them.md#activer-un-modele-sectoriel-administrateur). La carte affiche alors « On · 3 agents · 3 knowledge bases ».
 
 **Bases de connaissances** (vous y téléversez vos documents) :
 
-* Frachtverträge und Schadensfälle
-* Zoll und Gefahrgut
-* Luftfahrt: Teile und Freigaben
+* Freight contracts and damage claims (allemand : Frachtverträge und Schadensfälle)
+* Customs and dangerous goods (allemand : Zoll und Gefahrgut)
+* Aviation: parts and releases (allemand : Luftfahrt: Teile und Freigaben)
 
-**Assistants** (vous en choisissez un dans Chat) :
+**Agents** (vous en choisissez un dans Chat) :
 
-* Frachtschaden-Assistent CMR
-* Nachweis-Wächter
-* Teile-Herkunftsprüfer
+* Freight damage assistant CMR (allemand : Frachtschaden-Assistent CMR)
+* Evidence watch (allemand : Nachweis-Wächter)
+* Parts provenance checker (allemand : Teile-Herkunftsprüfer)
 
-Les noms et les descriptions sont fournis avec le modèle et sont actuellement en allemand. Les mêmes noms apparaissent sous **Knowledge Base** et dans la sélection de l'agent dans Chat.
+Les noms et les descriptions sont fournis avec le modèle. Ils sont créés dans la langue de la personne qui l'active ; le nom allemand figure ici entre parenthèses. Les mêmes noms apparaissent sous **Knowledge Base** et dans la sélection de l'agent dans Chat.
 
 ## Exemples de questions issues du jeu de démonstration
 

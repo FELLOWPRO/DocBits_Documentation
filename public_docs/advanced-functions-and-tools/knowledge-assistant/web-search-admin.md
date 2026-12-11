@@ -12,8 +12,8 @@ Nous avons mesuré le comportement décrit ici sur notre installation de test Do
 
 ## Activer la recherche web
 
-1. Ouvrez **Settings** → **Module** → **Document Integration**.
-2. Ouvrez la carte **Company Brain** et allez à **Functions**.
+1. Ouvrez **Company Brain** → **Settings** et choisissez l'onglet **Organisation**. Seuls les administrateurs voient cet onglet.
+2. Faites défiler jusqu'à **Functions**.
 3. Activez **Web search**.
 
 Le paramètre s'applique à toute l'organisation. Si la recherche web est désactivée, l'assistant indique à l'utilisateur qu'un administrateur peut l'activer sous **Functions**.

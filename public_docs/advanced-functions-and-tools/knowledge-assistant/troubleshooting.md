@@ -32,7 +32,7 @@ A maioria dos problemas resolve-se com **Rebuild Document** (processar o documen
 
 | Sintoma | Causa (resumo) | Ação |
 | --- | --- | --- |
-| O separador **Industry templates** não existe em Settings | Não é administrador. Apenas os administradores veem o separador. | Peça ao seu administrador que ative o modelo. |
+| O separador **Organisation** com **Industry templates** não existe em Settings | Não é administrador. Apenas os administradores veem o separador. | Peça ao seu administrador que ative o modelo. |
 | O modelo está ativado, mas os assistentes não aparecem no Chat | Iniciou sessão noutra organização ou o modelo foi desativado com **Switch off**. Os modelos aplicam-se por organização; os assistentes desaparecem quando desativados, os documentos mantêm-se. | Verifique a organização no canto superior direito e confirme que o cartão em **Industry templates** mostra «On». |
 | Carregar, editar, eliminar e descarregar não são oferecidos | A sua função é Viewer. | Peça ao seu administrador que altere a sua função para Contributor. |
 

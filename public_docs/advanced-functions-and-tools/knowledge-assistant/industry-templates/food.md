@@ -14,21 +14,21 @@ Os exemplos desta página utilizam **dados de demonstração inventados**: 30 do
 
 ## O que o modelo oferece
 
-Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
+Um administrador ativa o modelo deste setor em **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Consulte [Tarefas e onde encontrá-las](../tasks-and-where-to-find-them.md#ativar-um-modelo-setorial-administrador). O cartão passa então a indicar «On · 3 agents · 3 knowledge bases».
 
 **Bases de conhecimento** (carrega os seus documentos nelas):
 
-* Lieferanten und Rückverfolgung
-* Spezifikationen und Kennzeichnung
-* Qualitätssystem und HACCP
+* Suppliers and traceability (alemão: Lieferanten und Rückverfolgung)
+* Specifications and labelling (alemão: Spezifikationen und Kennzeichnung)
+* Quality system and HACCP (alemão: Qualitätssystem und HACCP)
 
-**Assistentes** (escolhe um no Chat):
+**Agentes** (escolhe um no Chat):
 
-* Rückruf- und Rückverfolgungs-Assistent
-* Spezifikations- und Allergen-Assistent
-* Wöchentliche Zertifikats- und Auditfristen
+* Recall and traceability assistant (alemão: Rückruf- und Rückverfolgungs-Assistent)
+* Specification and allergen assistant (alemão: Spezifikations- und Allergen-Assistent)
+* Weekly certificate and audit deadlines (alemão: Wöchentliche Zertifikats- und Auditfristen)
 
-Os nomes e as descrições vêm com o modelo e estão atualmente em alemão. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
+Os nomes e as descrições vêm com o modelo. São criados no idioma da pessoa que o ativa; aqui, o nome alemão aparece entre parênteses. Os mesmos nomes aparecem em **Knowledge Base** e na seleção de agentes no Chat.
 
 ## Exemplos de perguntas do conjunto de demonstração
 

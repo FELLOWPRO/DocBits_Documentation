@@ -12,8 +12,8 @@ Medimos o comportamento aqui descrito na nossa instalação de teste DocBits Loc
 
 ## Ativar a pesquisa web
 
-1. Abra **Settings** → **Module** → **Document Integration**.
-2. Abra o cartão **Company Brain** e vá a **Functions**.
+1. Abra **Company Brain** → **Settings** e escolha o separador **Organisation**. Apenas os administradores veem este separador.
+2. Desloque-se até **Functions**.
 3. Ative **Web search**.
 
 A definição aplica-se a toda a organização. Se a pesquisa web estiver desativada, o assistente informa o utilizador de que um administrador a pode ativar em **Functions**.

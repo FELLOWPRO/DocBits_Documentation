@@ -26,9 +26,9 @@ Testámos em detalhe os assistentes dos modelos setoriais. Não testámos sistem
 
 Se tiver dúvidas, comece com o **Quick Answer** ou com o assistente do seu modelo e abra a fonte.
 
-## Assistentes dos modelos setoriais
+## Agentes dos modelos setoriais
 
-Os **Custom Agents** na lista são os assistentes dos seus modelos setoriais (consulte [Modelos setoriais](industry-templates/README.md)). Estão preparados para os documentos de um setor: cada um tem instruções fixas e trabalha com as bases de conhecimento do respetivo modelo. Todos trabalham em vários passos e utilizam a pesquisa, a leitura de documentos e a listagem de documentos; alguns podem também fazer-lhe uma pergunta.
+Os **Custom Agents** na lista são os assistentes dos seus modelos setoriais (consulte [Modelos setoriais](industry-templates/README.md)). Estão preparados para os documentos de um setor: cada um tem instruções fixas e trabalha com as bases de conhecimento do respetivo modelo. Todos trabalham em vários passos e utilizam a pesquisa, a leitura de documentos e a listagem de documentos; alguns podem também fazer-lhe uma pergunta. <!-- docbits/templates/*/agents.yaml: 27 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 17 with ask_user, 2 with query_knowledge_graph -->
 
 Quando escolhe um, as respetivas bases de conhecimento aparecem como chips acima do campo de introdução. Para perguntas sobre os documentos do seu setor, escolha o assistente correspondente em vez de um agente integrado.
 
@@ -38,7 +38,7 @@ Os agentes integrados estão configurados para pesquisar todas as bases de conhe
 
 ## Wiki e grafo de conhecimento: o que esperar
 
-Os dois agentes especializados só ajudam em bases de conhecimento que tenham o índice correspondente. Nos modelos setoriais, as bases de conhecimento utilizam a pesquisa de documentos padrão («RAG Search»); não têm Wiki nem grafo de conhecimento. A opção Wiki e a definição do grafo de conhecimento são oferecidas nas definições da base de conhecimento, e ambos os agentes aparecem na lista de agentes. Testámos o Wiki e o grafo de conhecimento apenas numa base de conhecimento de demonstração separada, não nos modelos setoriais e não de ponta a ponta.
+Os dois agentes especializados só ajudam em bases de conhecimento que tenham o índice correspondente. Oito dos nove modelos setoriais utilizam a pesquisa de documentos padrão («RAG Search») e não têm Wiki nem grafo de conhecimento. O modelo **Legal and contracts** constrói um grafo de conhecimento na sua base de conhecimento **Contracts and amendments** (consulte [Legal and Contracts](industry-templates/legal-and-contracts.md)). A opção Wiki e a definição do grafo de conhecimento são oferecidas nas definições da base de conhecimento, e ambos os agentes aparecem na lista de agentes. Testámos o Wiki e o grafo de conhecimento em bases de conhecimento de demonstração separadas, não de ponta a ponta nos modelos setoriais.
 
 ## O que não está disponível
 

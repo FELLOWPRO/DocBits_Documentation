@@ -2,7 +2,7 @@
 
 ## 4 novembre 2026
 
-**Disponibilité de NOVA N2611 :** Disponible dans l’environnement de test depuis le **16 octobre 2026**. La mise en production est prévue le **4 novembre 2026**.
+NOVA inclut aussi ces fonctionnalités, disponibles dans son environnement de test depuis le 16 octobre 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/fr.mp4" %}
 
@@ -18,7 +18,7 @@ L'instantané identifie les builds couverts par ces notes. Pour la disponibilit�
 
 **Toutes les anciennes fonctionnalités bêta de VESTA sont incluses comme fonctionnalités standard dans l’environnement de test de NOVA.** Pour les clients qui n'utilisaient pas la bêta VESTA, cela élargit les fonctionnalités disponibles pour leur équipe, notamment **Gestion des mises en page**, [**Règles de validation personnalisées**](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) et [**Règles de transformation**](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/). Les paramètres de l'organisation, les interrupteurs de type de document et les autorisations d'accès continuent de s'appliquer.
 
-Les mêmes anciennes fonctionnalités bêta deviendront des fonctionnalités standard VESTA avec le **prochain correctif VESTA, prévu pour le [18 novembre 2026](vesta-hotfix-18-november-2026.md)**. Cette annonce couvre les anciennes fonctionnalités bêta VESTA ; les sections ci-dessous décrivent également d'autres ajouts et améliorations NOVA.
+Depuis la version V2611, toutes les anciennes fonctionnalités bêta de VESTA font partie de la version standard. Les administrateurs peuvent les activer dans les paramètres de chaque type de document. [VESTA V2611](vesta-hotfix-18-november-2026.md)
 
 ## Ce que NOVA apporte aux clients <a href="#what-nova-adds-for-customers" id="what-nova-adds-for-customers"></a>
 
@@ -26,7 +26,7 @@ La comparaison ci-dessous couvre les anciennes fonctionnalités bêta nouvelleme
 
 | Capacité | Base de référence VESTA (y compris bêta) | Ce que les clients obtiennent avec NOVA |
 | --- | --- | --- |
-| **Utiliser les anciennes fonctionnalités bêta** | Fonctionnalités disponibles via la bêta VESTA | **Fonctionnalités régulières NOVA :** toutes les anciennes fonctionnalités bêta VESTA sont incluses. Leur introduction régulière dans VESTA est prévue pour le correctif du 18 novembre 2026. |
+| **Utiliser les anciennes fonctionnalités bêta** | Fonctionnalités disponibles via la bêta VESTA | **Fonctionnalités régulières NOVA :** toutes les anciennes fonctionnalités bêta VESTA sont incluses. |
 | **Aide lors de la validation d'un document** | Assistant de configuration et Vérification des champs d'en-tête | **Nouvel Assistant de validation :** identifier les champs bloquants, accéder à la valeur concernée, examiner les corrections suggérées et conserver le chat dans une fenêtre séparée. |
 | **Améliorer l'automatisation à partir des corrections quotidiennes** | Tableau de bord Touchless Intelligence, diagnostic fournisseur et propositions de modification | **Nouveau processus d'examen et de mesure :** soumettre des demandes d'amélioration, examiner les propositions de règles apprises, consulter les preuves sur les documents affectés, classer les opportunités et mesurer les résultats après activation. |
 | **Comprendre et résoudre les erreurs de factures électroniques** | Contrôles des documents électroniques, catalogue de règles et visionneuse XML | **Validation des factures électroniques étendue :** rapports regroupés par niveau de validation, contrôles de politique et historique des modifications, rejet depuis le rapport et inspection XML dans les factures PDF prises en charge. |
@@ -106,7 +106,7 @@ L'[Assistant de configuration](../../administration-and-setup/settings/settings-
 
 ## Règles et mises en page : accès direct et meilleurs diagnostics
 
-* **Les anciennes fonctionnalités bêta deviennent des fonctionnalités standard.** Gérer les mises en page, les [règles de validation personnalisées](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) et les [règles de transformation](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) sont visibles dans les paramètres avancés du type de document de NOVA sans lien bêta. Leurs interrupteurs d'activation restent sous le contrôle de l'administrateur. Ces fonctionnalités sont incluses dans le correctif VESTA prévu le 18 novembre 2026 avec toutes les autres anciennes fonctionnalités bêta de VESTA.
+* **Les anciennes fonctionnalités bêta deviennent des fonctionnalités standard.** Gérer les mises en page, les [règles de validation personnalisées](../../administration-and-setup/settings/global-settings/document-types/custom-validation-rules.md) et les [règles de transformation](../../administration-and-setup/settings/global-settings/document-types/transformation-rules/) sont visibles dans les paramètres avancés du type de document de NOVA sans lien bêta. Leurs interrupteurs d'activation restent sous le contrôle de l'administrateur.
 * **Des diagnostics de règles plus utiles.** Les règles de sélection de mise en page gagnent une option **Journaliser l'exécution**. La recherche de règles accepte les identifiants de règles, et l'ouverture d'un éditeur charge la règle enregistrée actuelle. Le journal d'exécution des règles existant reste l'endroit pour examiner ce qui a été exécuté.
 * **Choisir et ouvrir des mises en page avec plus de contexte.** Recherchez les mises en page cibles, prévisualisez leur contenu et ouvrez directement la cible depuis une règle de sélection. Les règles de sélection d'approbation acceptent correctement les types de mise en page d'approbation pris en charge. Les administrateurs disposent également d'un raccourci depuis la validation de document vers l'éditeur de mise en page du type de document concerné.
 * **Sélectionner plusieurs valeurs de condition.** Les conditions telles que **est l'une des** prennent en charge la sélection de plusieurs valeurs.
@@ -179,7 +179,7 @@ Pour les organisations et les partenaires utilisant l'intégration DocBits MCP, 
 
 ## Fonctionnalités déjà présentes dans VESTA
 
-NOVA reprend également les fonctionnalités listées ci-dessous. Lorsque l'accès était auparavant limité à la bêta VESTA, la disponibilité standard fait partie de cette version NOVA et est prévue pour le correctif VESTA du 18 novembre 2026. La liste décrit les fonctionnalités antérieures, ainsi que les changements de disponibilité et les améliorations expliqués ci-dessus :
+Les fonctionnalités suivantes sont également disponibles dans NOVA.
 
 * L'Assistant de configuration original, sa recherche de documentation, le flux de base prévisualisation/confirmation/annulation et les alertes proactives de santé des imports e-mail/FTP.
 * Les niveaux IA Fast, Full, Nexus et Auto ainsi que le paramètre de mode vision.
@@ -192,7 +192,7 @@ Consultez le [correctif VESTA du 14 octobre](incremental-updates-14-october-2026
 
 ## Versions des services NOVA
 
-Voici les versions et les horodatages de déploiement de la **version NOVA disponible dans l’environnement de test depuis le 16 octobre 2026**. La mise en production est prévue le **4 novembre 2026** ; cet instantané de test ne définit pas les versions définitives de production. Les horodatages correspondent aux déploiements individuels des services.
+Le tableau présente les versions de l’environnement de test NOVA au 16 octobre 2026. Les versions en production peuvent être différentes.
 
 | Service | Version | Horodatage de déploiement |
 | --- | --- | --- |

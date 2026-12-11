@@ -1,10 +1,10 @@
-# VESTA version de novembre V2611
+# VESTA · Version de novembre V2611
 
 ## 18 novembre 2026
 
-> **ID de version :** V2611 · **Canal de publication :** VESTA · **Statut :** Prévu · **Environnement de test :** 4 novembre 2026 · **Production :** 18 novembre 2026.
+> **ID de version :** V2611 · **Canal de publication :** VESTA · **Statut :** Publiée · **Environnement de test :** 4 novembre 2026 · **Production :** 18 novembre 2026.
 
-Le prochain correctif VESTA intègre **toutes les fonctionnalités précédemment disponibles en bêta dans VESTA aux fonctionnalités standard de VESTA**. Ces fonctionnalités sont déjà disponibles dans l’[environnement de test de NOVA](nova-minor-release-4-november-2026.md#former-vesta-beta-features-included-in-nova) ; la mise en production de NOVA est prévue le **4 novembre 2026**.
+Depuis la version V2611, toutes les anciennes fonctionnalités bêta de VESTA font partie de la version standard. Les administrateurs peuvent les activer dans les paramètres de chaque type de document.
 
 ## Ce qui change pour votre équipe
 
@@ -14,8 +14,8 @@ Le prochain correctif VESTA intègre **toutes les fonctionnalités précédemmen
 
 | Version | Disponibilité des anciennes fonctionnalités bêta VESTA |
 | --- | --- |
-| **NOVA N2611** | Disponible dans l’environnement de test depuis le 16 octobre 2026 ; mise en production prévue le 4 novembre 2026. |
-| **VESTA V2611 — correctif du 18 novembre 2026** | Disponible dans l’environnement de test à partir du 4 novembre 2026 ; introduction prévue dans l'ensemble de fonctionnalités standard de VESTA le 18 novembre 2026. |
+| **[NOVA N2611](nova-minor-release-4-november-2026.md)** | NOVA inclut aussi ces fonctionnalités, disponibles dans son environnement de test depuis le 16 octobre 2026. |
+| **VESTA V2611** | 18 novembre 2026 · Publiée |
 
 ## Guides pour la configuration des règles
 
@@ -25,6 +25,4 @@ Le prochain correctif VESTA intègre **toutes les fonctionnalités précédemmen
 
 [Parcourir toutes les vidéos des fonctionnalités](nova-minor-release-4-november-2026.md#watch-the-feature-videos), y compris les mises en page, Touchless Intelligence, la validation des factures électroniques et la série en six parties sur AI Table.
 
-Cette préversion annonce le déploiement des anciennes fonctionnalités bêta de VESTA. Les [notes de version NOVA](nova-minor-release-4-november-2026.md) décrivent également d'autres ajouts et améliorations NOVA. Les versions de service et les correctifs supplémentaires pour le correctif VESTA seront indiqués lorsque les détails de la version seront finalisés.
-
-Consultez le [dernier correctif VESTA publié — 14 octobre 2026](incremental-updates-14-october-2026.md) et l'[aperçu des versions](README.md).
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · [Notes de version](README.md)

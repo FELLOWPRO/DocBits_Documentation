@@ -1,6 +1,7 @@
 # Note di rilascio
 
-**Disponibilità di NOVA N2611:** Disponibile nell’ambiente di test dal **16 ottobre 2026**. Il rilascio in produzione è previsto per il **4 novembre 2026**.
+> **VESTA · Versione di dicembre V2612** · [16 dicembre 2026 · Prevista](vesta-release-16-december-2026.md)
+> Disponibile nell’ambiente di prova dall’8 dicembre 2026. Il passaggio in produzione è previsto per mercoledì 16 dicembre 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/it.mp4" %}
 
@@ -8,12 +9,13 @@
 
 Scegli un canale di rilascio per vedere cosa cambia per il tuo team. **Il ciclo NOVA introduce il nuovo rilascio minore di DocBits con capacità aggiuntive per i clienti. Gli hotfix di VESTA migliorano la release di produzione attuale.** Vedi il [ciclo di vita del rilascio](../docbits-release-lifecycle-strategy.md) per la disponibilità e il passaggio tra i canali.
 
-**Le precedenti funzionalità beta di VESTA sono incluse nell’ambiente di test di NOVA.** Tutte le funzionalità precedentemente disponibili in versione beta in VESTA fanno parte delle funzionalità standard di NOVA e possono essere provate prima del rilascio previsto in produzione. Diventeranno anche funzionalità standard di VESTA con il [prossimo hotfix, previsto per l’**18 novembre 2026**](vesta-hotfix-18-november-2026.md).
+Con V2611 tutte le funzionalità beta di VESTA sono diventate standard. Gli amministratori possono attivarle nelle impostazioni di ciascun tipo di documento. Anche NOVA include queste funzionalità, disponibili nel suo ambiente di prova dal 16 ottobre 2026.
 
 | Canale di rilascio | Note di rilascio | Focus |
 | --- | --- | --- |
-| **NOVA Rilascio di novembre N2611** | [Novità per i clienti](nova-minor-release-4-november-2026.md) · **4 novembre 2026 (previsto)** | Tutte le ex funzionalità beta di VESTA, più nuove capacità ed estensioni rispetto a VESTA R1.0.15. |
-| **VESTA Rilascio di novembre V2611 (pianificato)** | [18 novembre 2026 — V2611](vesta-hotfix-18-november-2026.md) | Introduce tutte le ex funzionalità beta di VESTA nel set di funzionalità standard di VESTA. |
+| **VESTA · Versione di dicembre V2612 (Prevista)** | [16 dicembre 2026 · Prevista](vesta-release-16-december-2026.md) | Company Brain, strumenti per i flussi di lavoro, elaborazione più rapida e correzioni |
+| **VESTA · Versione di novembre V2611** | [18 novembre 2026 · Pubblicata](vesta-hotfix-18-november-2026.md) | Con V2611 tutte le funzionalità beta di VESTA sono diventate standard. Gli amministratori possono attivarle nelle impostazioni di ciascun tipo di documento. |
+| **NOVA Rilascio di novembre N2611** | [Novità per i clienti](nova-minor-release-4-november-2026.md) | Tutte le ex funzionalità beta di VESTA, più nuove capacità ed estensioni rispetto a VESTA R1.0.15. |
 | **VESTA — Rilascio hotfix** | [14 ottobre 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Miglioramenti e correzioni per la release di produzione attuale di VESTA. |
 
 ## NOVA Rilascio di novembre N2611
@@ -46,9 +48,11 @@ Scegli un canale di rilascio per vedere cosa cambia per il tuo team. **Il ciclo 
 
 ## VESTA — Rilasci hotfix <a href="#vesta-hotfix-releases" id="vesta-hotfix-releases"></a>
 
-**Prossimo hotfix pianificato: [18 novembre 2026 — V2611](vesta-hotfix-18-november-2026.md).** Tutte le funzionalità precedentemente disponibili come beta in VESTA, e ora incluse in NOVA, diventeranno funzionalità VESTA regolari in questo hotfix.
+**VESTA · Versione di dicembre V2612** · [16 dicembre 2026 · Prevista](vesta-release-16-december-2026.md)
 
-**Ultimo hotfix rilasciato: [14 ottobre 2026 — R1.0.15](incremental-updates-14-october-2026.md).** Questo hotfix VESTA ha introdotto l'Assistente impostazioni, i livelli AI aggiornati, il Controllo campo intestazione, miglioramenti all'accesso e miglioramenti all'abbinamento dei costi degli ordini di acquisto.
+**VESTA · Versione di novembre V2611** · [18 novembre 2026 · Pubblicata](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · Questo hotfix VESTA ha introdotto l'Assistente impostazioni, i livelli AI aggiornati, il Controllo campo intestazione, miglioramenti all'accesso e miglioramenti all'abbinamento dei costi degli ordini di acquisto.
 
 Note degli hotfix VESTA precedenti:
 

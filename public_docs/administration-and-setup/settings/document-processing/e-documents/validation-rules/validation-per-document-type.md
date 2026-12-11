@@ -15,11 +15,21 @@ Die Tabelle hat vier Spalten: **Dokumenttyp**, **Aktiviert**, **Blockierend** un
 | Schalter | Was er bewirkt |
 | --- | --- |
 | **Aktiviert** | DocBits prüft jede eingehende E-Rechnung dieses Dokumenttyps und speichert einen [Prüfbericht](validation-report.md). |
-| **Blockierend** | Ein Befund mit dem Schweregrad Fehler stoppt das Dokument. Es erhält den Status **Fehler**. Ist die Blockierung aus, speichert DocBits den Bericht und das Dokument läuft weiter. **Blockierend** können Sie nur einschalten, wenn **Aktiviert** eingeschaltet ist. |
+| **Blockierend** | Bei eingeschalteter Prüfung können Sie die Verarbeitung bei fachlichen Fehlern stoppen. Warnungen allein halten die Rechnung nicht auf. |
 
 Beide Schalter zeigen **Ein** oder **Aus**. Die Spalte **Akzeptierte Versionen Und Profile** zeigt die akzeptierten XRechnung-Versionen und ZUGFeRD-/Factur-X-Profile, die für den Dokumenttyp gelten, so wie sie unter [Validierungs-Setup und akzeptierte Versionen](validation-setup.md) festgelegt sind. Hat ein Dokumenttyp Einstellungen für Untertypen, zeigt die Tabelle daneben den Hinweis „Einstellungen für Untertypen haben Vorrang vor dieser Richtlinie.“
 
-Wann ändern: Schalten Sie **Aktiviert** für Dokumenttypen ein, die regelmäßig als E-Rechnung eintreffen. Schalten Sie **Blockierend** ein, sobald Sie den Regeln vertrauen und ungültige Rechnungen stoppen möchten, bevor sie Ihren Prozess erreichen. Risiko von **Blockierend**: Rechnungen mit einem Fehler werden nicht verarbeitet, bis sie korrigiert oder abgelehnt sind; beginnen Sie daher bei Unsicherheit mit ausgeschaltetem **Blockierend** (siehe **Migration / Testbetrieb** im Setup-Assistenten).
+## Beispiel mit fehlender Käuferreferenz
+
+Eine XRechnung enthält keine Käuferreferenz. Für dieses Beispiel gilt `BR-DE-15` als Fehler. Alle übrigen Prüfungen bestehen.
+
+| Aktiviert | Blockierend | Was mit der Rechnung passiert |
+| --- | --- | --- |
+| Aus | Aus | DocBits überspringt die E-Rechnungsprüfung. |
+| Ein | Aus | Der Fehler steht im Bericht. Die Rechnung läuft weiter. |
+| Ein | Ein | Die E-Rechnungsprüfung stoppt die Verarbeitung. Öffnen Sie die [Fehleransicht](validation-error-screen.md). |
+
+Wenn ein Untertyp anders reagiert als erwartet, prüfen Sie zuerst dessen eigene Einstellungen. Kontrollieren Sie auch die [Antworten im Assistenten](validation-questions.md). Im Modus **Nur protokollieren** blockiert die Prüfung keine Rechnung.
 
 ## Eine Einstellung ändern
 

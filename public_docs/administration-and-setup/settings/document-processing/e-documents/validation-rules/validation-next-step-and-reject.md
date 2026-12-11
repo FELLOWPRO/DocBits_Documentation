@@ -1,6 +1,6 @@
 # Nächster Schritt und Dokument ablehnen
 
-Nachdem Sie den [Prüfbericht](validation-report.md) gelesen haben, sagt Ihnen der Bericht, was zu tun ist. Sie können das Dokument auch ablehnen.
+Mit **Dokument ablehnen** setzen Sie den Status des Dokuments und speichern Ihre Begründung. Diese Aktion sendet keine E-Mail. Prüfen Sie vor einer separaten Nachricht, ob bereits die automatische [Lieferantenbenachrichtigung](../notification-routing.md) ausgelöst wurde.
 
 ## Was als Nächstes zu tun ist
 
@@ -10,8 +10,9 @@ Die **Gesamtbewertung** sagt in einem Satz, ob die Rechnung konform ist. Der Blo
 
 | Ergebnis | Nächster Schritt |
 | --- | --- |
-| Mindestens ein **Fehler** | Bitten Sie den Absender um eine korrigierte Rechnung oder lehnen Sie das Dokument ab. Eine korrigierte Rechnung ist ein neues Dokument. |
-| Nur **Warnungen** | Sie können mit dem Dokument fortfahren. |
+| Fachlicher Fehler | Bitten Sie den Absender um eine korrigierte Rechnung. Verarbeiten Sie diese als neues Dokument. |
+| Prüfung unvollständig | Prüfen Sie den [Fehlercode](validation-findings.md), bevor Sie den Lieferanten um eine Korrektur bitten. |
+| Nur Warnungen | Die Rechnung kann weiterlaufen. Klären Sie Hinweise auf ausgelassene Prüfungen vor der Freigabe. |
 
 Die Schaltflächen am Ende des Berichts:
 

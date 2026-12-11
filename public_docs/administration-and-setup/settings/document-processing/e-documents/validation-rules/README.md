@@ -2,17 +2,43 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/de.mp4" %}
 
-Die Seite **E-Rechnungs-Prüfung** steuert, wie DocBits eingehende E-Rechnungen validiert, damit Rechnungen, die gegen den Standard verstoßen, Ihren Buchungsprozess nicht unbemerkt erreichen. Sie beruht auf dem offiziellen Regelsatz **KoSIT XRechnung + ZUGFeRD** sowie auf zusätzlichen DocBits-Prüfungen und erlaubt es, den Schweregrad jeder Regel für Ihre Organisation anzupassen. Öffnen Sie sie unter **Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung** (früher _Validation Rules_). Die Seitenleistengruppe **E-Dokumente** enthält außerdem **Aktionen** und **Steuercode-Mapping**.
+Ihre Rechnung läuft weiter, obwohl der [Prüfbericht](validation-report.md) einen Fehler zeigt? Sehen Sie zuerst unter [Prüfung je Dokumenttyp](validation-per-document-type.md) nach. Ist **Blockierend** ausgeschaltet, speichert DocBits den Befund und verarbeitet die Rechnung weiter.
 
-Die Seite hat zwei Tabs: **Regeln und Richtlinie** (alle Einstellungen) und **Änderungsprotokoll** (wer was geändert hat). Nur Organisationsadministratoren ändern diese Einstellungen.
+## Was prüft DocBits mit den KoSIT-Regeln?
 
-> Diese Seite gilt für **E-Rechnungen** (XRechnung, ZUGFeRD, Factur-X). Sie ist nicht dasselbe wie **Data Validation Rules**, die extrahierte Dokumentfelder prüfen.
+Bei einer XRechnung liest DocBits die XML-Datei. Bei ZUGFeRD und Factur-X steckt das XML meist in einer PDF-Datei. In diesem Fall prüft DocBits auch das PDF-Format und die Einbettung des Anhangs. Ein gewöhnlicher PDF-Scan ohne Rechnungs-XML durchläuft diese E-Rechnungsprüfung nicht.
 
-## Was auf dieser Seite steht
+DocBits verwendet XML-Schemata und Geschäftsregeln aus der [KoSIT-Konfiguration für XRechnung](https://github.com/itplr-kosit/validator-configuration-xrechnung). Welche Regeln zur Rechnung passen, hängt vom Format und vom angegebenen Profil ab.
+
+| Was liegt vor? | Worauf Sie im Bericht achten sollten |
+| --- | --- |
+| XRechnung als UBL oder CII | UBL und CII sind zwei XML-Formate. Neben den europäischen Regeln der EN 16931 gelten für XRechnung deutsche Vorgaben, etwa `BR-DE-15` zur Käuferreferenz. |
+| ZUGFeRD oder Factur-X | Prüfen Sie das Profil im XML. Eine zusätzliche XRechnung-Regel kann bei **EN 16931** oder **EXTENDED** als Warnung erscheinen, obwohl sie eine XRechnung stoppen würde. |
+| Eigene Vorgaben Ihrer Organisation | DocBits prüft zum Beispiel die IBAN und berücksichtigt Ihre Rundungstoleranz. Die Spalte **Ihre Organisation** zeigt, wo Sie einen Schweregrad geändert haben. |
+
+Unter **Regelwerke** sehen Sie, welche Fassung DocBits für dieses Dokument verwendet hat. Wenn eine Prüfung ausfiel, lesen Sie den [Hinweis zum Fehlercode](validation-findings.md), bevor Sie die Rechnung freigeben. Für eine zugelassene Version kann das passende Regelwerk fehlen.
+
+## So richten Sie die Prüfung ein
+
+Öffnen Sie **Einstellungen → Dokumentenverarbeitung → E-Dokumente → E-Rechnungs-Prüfung**. Nur Organisationsadministratoren können die Einstellungen ändern.
+
+1. Aktivieren Sie die Prüfung für den gewünschten Dokumenttyp. Lassen Sie **Blockierend** für einen ersten Test ausgeschaltet.
+2. Wählen Sie im [Validierungs-Setup](validation-setup.md) ein Profil oder beantworten Sie die [zwölf Detailfragen](validation-questions.md). Prüfen Sie vor dem Speichern noch einmal, ob das Profil die Blockierung oder die Lieferantenbenachrichtigung einschaltet.
+3. Testen Sie mit einer bekannten Rechnung und einer fehlerhaften Kopie in einer Testumgebung. Schalten Sie dabei die [Lieferantenbenachrichtigung](../notification-routing.md) aus. Vergleichen Sie beide Berichte, bevor Sie die Blockierung einschalten.
+
+## Beispiel aus der Rechnungsprüfung
+
+Der Bericht zeigt `BR-CO-26`. Öffnen Sie den Befund und wählen Sie **Im XML anzeigen**. Suchen Sie nach der Verkäuferkennung, der Registrierungsnummer oder der Umsatzsteuer-ID des Verkäufers. Fehlen alle drei, bitten Sie den Lieferanten, eine davon in der XML-Datei zu ergänzen und die Rechnung erneut zu senden. Ein Eintrag im sichtbaren PDF allein reicht dafür nicht.
+
+Wenn Sie die Lieferantenrechnung manuell [ablehnen](validation-next-step-and-reject.md), speichert DocBits die Begründung am Dokument. Ob DocBits den Lieferanten schon bei der automatischen Prüfung benachrichtigt, legen Sie separat fest.
+
+## Einstellungen und Prüfbericht
+
+
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-settings-table-20261207-de.png" alt="Seite E-Rechnungs-Prüfung, Tab Regeln und Richtlinie, mit der Tabelle Prüfung je Dokumenttyp und den Schaltern Aktiviert und Blockierend"><figcaption><p>Prüfung und Blockierung je Dokumenttyp.</p></figcaption></figure>
 
-Der Tab **Regeln und Richtlinie** enthält von oben nach unten: die Tabelle **Prüfung je Dokumenttyp**, die Karte **Validierungs-Setup**, die Karten **Akzeptierte XRechnung-Versionen** und **Akzeptierte ZUGFeRD / Factur-X Profile**, die Erklärung **Was bedeuten diese Schweregrade?** und die Regeltabelle mit allen Regeln.
+Auf dem Tab **Regeln und Richtlinie** ändern Sie die Prüfung. Öffnen Sie **Änderungsprotokoll**, um eine frühere Änderung nachzuvollziehen. Für bereits extrahierte Dokumentfelder gibt es eigene **Data Validation Rules**.
 
 | Thema | Was es bewirkt | Für wen |
 | --- | --- | --- |

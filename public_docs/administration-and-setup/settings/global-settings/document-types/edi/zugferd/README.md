@@ -1,5 +1,7 @@
 # ZUGFeRD-Überblick
 
+Wie DocBits die Rechnung prüft und wann ein Fehler die Verarbeitung stoppt, lesen Sie unter [E-Rechnungs-Prüfung mit KoSIT-Regeln](../../../../document-processing/e-documents/validation-rules/README.md).
+
 ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) ist ein deutscher E-Rechnungsstandard. Eine ZUGFeRD-Rechnung ist eine PDF/A-3-Datei, die ihre Rechnungsdaten als strukturiertes XML (UN/CEFACT Cross Industry Invoice, CII) im PDF mitführt. Factur-X ist das französische Gegenstück und verwendet dasselbe CII-Vokabular.
 
 DocBits liest das eingebettete XML, statt die gedruckte Seite zu interpretieren. Es extrahiert die Felder, erzeugt eine lesbare Vorschau und gleicht die Felder mit Ihrem ERP-Export ab (für Infor ERP / SAP über OAGIS Business Object Documents, BOD). Nutzen Sie diese Seite, wenn Sie wissen möchten, welche XML-Elemente in welchem DocBits-Feld landen, oder wenn Sie die Zuordnung anpassen müssen.

@@ -1,5 +1,7 @@
 # XRechnung Überblick
 
+Wie DocBits die Rechnung prüft und wann ein Fehler die Verarbeitung stoppt, lesen Sie unter [E-Rechnungs-Prüfung mit KoSIT-Regeln](../../../../document-processing/e-documents/validation-rules/README.md).
+
 ## Einführung
 
 XRechnung ist ein deutscher Standard für die elektronische Rechnungsstellung in der öffentlichen Verwaltung. Er basiert auf der europäischen Norm EN 16931 und existiert in zwei technischen Syntaxen: **UBL** (Universal Business Language) und **CII** (Cross Industry Invoice). DocBits liest XRechnung-Rechnungen, extrahiert ihre strukturierten Daten in DocBits-Felder und kann das Ergebnis in Infor-Systeme exportieren. Die genauen Versionen und Grenzen je Land stehen in den Länderanleitungen unten.

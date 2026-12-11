@@ -1,12 +1,10 @@
 # Prüfbericht
 
-Wenn DocBits eine E-Rechnung ablehnt, können Sie genau nachlesen, warum. Der **Prüfbericht** listet jeden Befund in verständlicher Sprache auf, sagt Ihnen, was zu korrigieren ist, und zeigt den nächsten Schritt. Sie öffnen ihn am Dokument, nicht in den Einstellungen. Die Ansicht, in der Sie ihn finden, ist beschrieben unter [Die Fehleransicht einer abgelehnten E-Rechnung](validation-error-screen.md).
+Öffnen Sie die Rechnung im Dashboard. Im Prüfbericht sehen Sie, welche Regeln DocBits angewendet hat und an welcher Stelle im XML ein Problem aufgetreten ist. In der [Fehleransicht](validation-error-screen.md) öffnen Sie den Bericht über **Validierungs-Details anzeigen**.
 
-Diese Seite richtet sich an Personen, die Rechnungen bearbeiten. Administratoren legen die Regeln auf der Seite [E-Rechnungs-Prüfung](./) fest und wählen je Dokumenttyp, ob eine fehlgeschlagene Prüfung die Rechnung blockiert, siehe [Prüfung je Dokumenttyp](validation-per-document-type.md).
+## Warum läuft eine Rechnung mit Fehlern weiter?
 
-## Wann ein Dokument einen Fehler erhält
-
-Ist die Prüfung für den Dokumenttyp **eingeschaltet** und **blockierend**, erhält eine Rechnung mit einem blockierenden Befund den Status **Fehler**. Eine Rechnung, die der Validator selbst zurückgewiesen hat, trägt stattdessen den eigenen E-Rechnungs-Validierungsstatus, siehe [Die Fehleransicht einer abgelehnten E-Rechnung](validation-error-screen.md). Öffnen Sie das Dokument über das Dashboard. Die Fehleransicht zeigt links das XML und rechts den Grund.
+Ist [Blockierend](validation-per-document-type.md) aus, speichert DocBits den Bericht und verarbeitet die Rechnung weiter. Prüfen Sie neben dem Urteil den Schweregrad Ihrer Organisation. Bei einem technischen Abbruch kann ein Teil der Prüfung fehlen. Die [Liste der Fehlercodes](validation-findings.md) hilft bei der Einordnung.
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-de.png" alt="Die Fehleransicht: das XML der Rechnung und der erste blockierende Befund mit einem nächsten Schritt. Beispielrechnung mit fiktiven Namen."><figcaption><p>Die Fehleransicht: das XML der Rechnung und der erste blockierende Befund mit einem nächsten Schritt. Beispielrechnung mit fiktiven Namen.</p></figcaption></figure>
 
@@ -45,7 +43,7 @@ Die Tabelle **Ergebnis je Ebene** zeigt, wie viele Fehler, Warnungen und Hinweis
 | **Sonstige Regeln** | Weitere Regeln, zum Beispiel die PEPPOL-Regeln. |
 | **Werteprüfungen von DocBits** | Prüfungen, die DocBits ergänzt, zum Beispiel IBAN und USt-IdNr. |
 
-> Bei Rechnungen im Profil EN 16931 oder EXTENDED werden die XRechnung-spezifischen Regeln als **Warnungen** angezeigt, nicht als Fehler.
+> Bei **EN 16931** und **EXTENDED** erscheinen zusätzliche XRechnung-Befunde höchstens als Warnungen. Bei **MINIMUM**, **BASIC WL** und **BASIC** stuft DocBits Befunde aus den EN-16931-Geschäftsregeln für diese CII-Profile als Warnungen ein. Andere Prüfungen, etwa der XML-Struktur, können weiterhin Fehler melden.
 
 ## Die Befunde
 

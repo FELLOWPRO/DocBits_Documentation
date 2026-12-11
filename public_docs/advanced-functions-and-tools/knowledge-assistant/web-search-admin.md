@@ -12,8 +12,8 @@
 
 ## 启用网络搜索
 
-1. 打开 **Settings** → **Module** → **Document Integration**。
-2. 打开卡片 **Company Brain** 并进入 **Functions**。
+1. 打开 **Company Brain** → **设置**，选择 **Organisation** 选项卡。只有管理员能看到该选项卡。
+2. 滚动到 **Functions**。
 3. 启用 **Web search**。
 
 该设置适用于整个组织。如果网络搜索处于关闭状态，助手会告诉用户，管理员可以在 **Functions** 下启用它。

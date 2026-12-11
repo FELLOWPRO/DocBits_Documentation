@@ -10,21 +10,21 @@
 
 ## 模板提供什么
 
-管理员在 **Company Brain** → **Settings** → **Industry templates** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。随后卡片显示“On · 3 agents · 3 knowledge bases”。
+管理员在 **Company Brain** → **设置** → **Organisation** → **行业模板** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。随后卡片显示“3 代理 · 3 知识库”。
 
 **知识库**（您将文档上传到其中）：
 
-* Technische Dokumentation und Konformität
-* Service, Ersatzteile und Störungen
-* Lieferanten, Einkauf und Qualitätsnachweise
+* Technical documentation and conformity（德语：Technische Dokumentation und Konformität）
+* Service, spare parts and faults（德语：Service, Ersatzteile und Störungen）
+* Suppliers, purchasing and quality records（德语：Lieferanten, Einkauf und Qualitätsnachweise）
 
-**助手**（您在 Chat 中选择其一）：
+**智能体**（您在聊天中选择其一）：
 
-* Konformitäts-Assistent Maschinenverordnung
-* Service-Assistent Ersatzteile und Störungen
-* Wöchentliche Frist- und Zertifikatsübersicht
+* Conformity assistant machinery regulation（德语：Konformitäts-Assistent Maschinenverordnung）
+* Service assistant spare parts and faults（德语：Service-Assistent Ersatzteile und Störungen）
+* Weekly deadline and certificate overview（德语：Wöchentliche Frist- und Zertifikatsübersicht）
 
-名称和说明随模板提供，目前为德文。相同的名称会出现在 **Knowledge Base** 下和 Chat 的智能体选择中。
+名称和说明随模板提供。它们以开启该模板的人所用的语言创建；此处括号中给出德语名称。相同的名称会出现在 **Knowledge Base** 下和 聊天的智能体选择中。
 
 ## 演示集中的示例问题
 

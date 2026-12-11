@@ -1,6 +1,6 @@
 # 行业模板
 
-行业模板为您提供一个起点：三个知识库和三个适合您所在行业典型任务的助手。管理员只需在 **Company Brain** → **Settings** → **Industry templates** 下点击一次即可启用。随后您上传文档并开始提问。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。
+行业模板为您提供一个起点：三个知识库和三个适合您所在行业典型任务的智能体。管理员只需在 **Company Brain** → **设置** → **Organisation** → **行业模板**下点击一次即可启用。随后您上传文档并开始提问。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。
 
 <!-- VIDEO: rag/industry-templates/v1/en.mp4 noch nicht veröffentlicht -->
 
@@ -8,7 +8,7 @@
 行业页面上的所有示例均使用**虚构的演示数据**：每个行业 30 份简短、清晰的虚构文档。公司、文档编号、金额和数值均为编造。每个页面还会说明我们没有测试的内容。
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/ka-industry-templates-en.png" alt="Industry templates 选项卡，包含八张模板卡片，均已启用，显示三个智能体和三个知识库"><figcaption><p>Company Brain、Settings 下的八个行业模板。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/cb-templates-zh.png" alt="“行业模板”部分，包含九张模板卡片，每张均显示三个智能体和三个知识库"><figcaption><p>Company Brain、设置、Organisation 下的九个行业模板。</p></figcaption></figure>
 
 | 行业 | 典型文档 |
 | --- | --- |
@@ -18,12 +18,13 @@
 | [运输、海关与航空零部件](transport.md) | 运单、报关单、放行证书 |
 | [机械与设备工程](mechanical-engineering.md) | 维护计划、备件清单、供应商协议 |
 | [电气与工业产品](electrical.md) | 检验证书、质保条款、服务报告 |
+| [法务与合同](legal-and-contracts.md) | 合同及补充协议、终止通知、合同模板、政策 |
 | [化工](chemicals.md) | 安全数据表、批次证书、检验报告、规格 |
 | [生命科学](life-sciences.md) | 审核报告、质量协议、指南摘录、供应商文档 |
 
 ## 所有模板的共同点
 
-* **启用之前处于关闭状态。**只有管理员能看到 **Industry templates** 选项卡。关闭模板会移除助手；知识库和文档保留，再次启用不会产生重复项。
+* **启用之前处于关闭状态。**只有管理员能看到带有**行业模板**的 **Organisation** 选项卡。关闭模板会移除智能体；知识库和文档保留，再次启用不会产生重复项。
 * **答案附带证据。**每个答案都注明其文档，预览显示相关段落。如果缺少信息，答案是“文档中没有”。
 * **您自己的文档。**模板自带空的知识库。不会为您预先填充任何内容。
 * **每周概览。**每个模板有一个助手可以汇总即将到期的内容。它默认关闭，并将结果送入助手的历史记录，而不是通过电子邮件发送。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。

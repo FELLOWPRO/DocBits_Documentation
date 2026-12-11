@@ -10,21 +10,21 @@
 
 ## 模板提供什么
 
-管理员在 **Company Brain** → **Settings** → **Industry templates** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。随后卡片显示“On · 3 agents · 3 knowledge bases”。
+管理员在 **Company Brain** → **设置** → **Organisation** → **行业模板** 下为该行业启用模板。请参阅[任务及其所在位置](../tasks-and-where-to-find-them.md)。随后卡片显示“3 代理 · 3 知识库”。
 
 **知识库**（您将文档上传到其中）：
 
-* Gelenkte Dokumente (SOP-Bibliothek)
-* Regelwerke und Leitlinien (mit Stand)
-* Lieferanten, Qualitätsvereinbarungen und Zertifikate
+* Controlled documents (SOP library)（德语：Gelenkte Dokumente (SOP-Bibliothek)）
+* Regulations and guidelines (with status date)（德语：Regelwerke und Leitlinien (mit Stand)）
+* Suppliers, quality agreements and certificates（德语：Lieferanten, Qualitätsvereinbarungen und Zertifikate）
 
-**助手**（您在 Chat 中选择其一）：
+**智能体**（您在聊天中选择其一）：
 
-* SOP-Auskunft
-* Regulatorik-Rechercheur
-* Wöchentlicher Zertifikats- und Fristenbericht
+* SOP lookup（德语：SOP-Auskunft）
+* Regulatory researcher（德语：Regulatorik-Rechercheur）
+* Weekly certificate and deadline report（德语：Wöchentlicher Zertifikats- und Fristenbericht）
 
-名称和说明随模板提供，目前为德文。相同的名称会出现在 **Knowledge Base** 下和 Chat 的智能体选择中。
+名称和说明随模板提供。它们以开启该模板的人所用的语言创建；此处括号中给出德语名称。相同的名称会出现在 **Knowledge Base** 下和 聊天的智能体选择中。
 
 ## 演示集中的示例问题
 

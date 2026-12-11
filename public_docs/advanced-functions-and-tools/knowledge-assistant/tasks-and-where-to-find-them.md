@@ -1,10 +1,10 @@
 # 任务及其所在位置
 
-一切都从 DocBits 客户端的 **Company Brain** 开始。左侧菜单显示 **Chat**、**Knowledge Base**、**Agents**、**Automations**、**Toolbox**、**Shared Space** 和 **Settings**。您在 **Chat** 中提问，在 **Knowledge Base** 中管理文档，管理员在 **Settings** 下启用行业模板。**Toolbox** 和 **Shared Space** 不在本文档的涵盖范围内。
+一切都从 DocBits 客户端的 **Company Brain** 开始。顶部的选项卡显示 **聊天**、**知识库**、**智能体**、**自动化**、**工具箱**、**共享空间** 和 **设置**（英文界面中为 Chat、Knowledge Base、Agents、Automations、Toolbox、Shared Space 和 Settings；下表使用这些英文名称）。您在 **聊天** 中提问，在 **知识库** 中管理文档，管理员在 **设置** 下启用行业模板。**Toolbox** 和 **Shared Space** 不在本文档的涵盖范围内。
 
-界面语言跟随您的 DocBits 用户语言。我们检查了英文和德文；下面的名称是界面上显示的英文名称，与屏幕上完全一致。随行业模板提供的知识库和助手的名称目前为德文，即使在英文界面中也是如此。
+界面语言跟随您的 DocBits 用户语言。我们检查了英文和德文；下面的名称是界面上显示的英文名称，与屏幕上完全一致。行业模板的知识库和智能体的名称，会以开启该模板的人所用的语言（德文或英文）创建，之后一直保持该语言。
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Company Brain 菜单，包含 Chat、Knowledge Base、Agents、Automations、Toolbox、Shared Space 和 Settings，以及带有输入框和智能体选择 Quick Answer 的空聊天"><figcaption><p>Company Brain 菜单和一个空聊天。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-zh.png" alt="Company Brain 的选项卡聊天、知识库、智能体、自动化、工具箱、共享空间和设置，以及带有输入框的空聊天"><figcaption><p>Company Brain 菜单和一个空聊天。</p></figcaption></figure>
 
 “状态”列：**可用**表示在我们的测试中可以正常工作。**有限**表示在所述限制下可以工作。**不可用**表示被有意关闭或未提供。
 
@@ -13,11 +13,11 @@
 | 任务 | 点击路径 | 结果 | 状态 |
 | --- | --- | --- | --- |
 | 启用 Company Brain | Settings → Module → Document Integration → 卡片 **Company Brain**（管理员） | 左侧菜单中出现 **Company Brain** 条目。 | 可用 |
-| 启用网络搜索（可选） | Settings → Module → Document Integration → 卡片 **Company Brain** → **Functions** → **Web search**（管理员） | 助手可以搜索公共互联网；默认情况下每个搜索文本都需要您确认。请参阅[启用并控制网络搜索](web-search-admin.md)。 | 有限：尽力而为 |
+| 启用网络搜索（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Web search**（管理员） | 助手可以搜索公共互联网；默认情况下每个搜索文本都需要您确认。请参阅[启用并控制网络搜索](web-search-admin.md)。 | 有限：尽力而为 |
 | 在提问时使用网络搜索 | Company Brain → Chat → 智能体 **Smart Reasoning** → 提出需要公开信息的问题 | 助手提出一个搜索文本；您用 **Send** 确认，除非管理员关闭了确认。请参阅[在助手中使用网络搜索](web-search-use.md)。 | 有限：尽力而为 |
-| 启用行业模板 | Company Brain → Settings → **Industry templates**（管理员） | 创建三个知识库和三个助手。 | 可用 |
-| 启用计量单位核对（可选） | Settings → Module → Document Integration → 卡片 **Company Brain** → **Functions** → **Unit of measure reconcile**（管理员） | 助手可以将单张发票的单位、包装规格、数量和价格差异与订单、收货单和提单进行对照并加以解释。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 | 有限：每个问题一张发票，只读 |
-| 启用发票处理时间（可选） | Settings → Module → Document Integration → 卡片 **Company Brain** → **Functions** → **Invoice processing times**（管理员） | 助手可以逐步解释单张发票的处理时间。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 | 有限：每个问题一张发票 |
+| 启用行业模板 | Company Brain → Settings → **Organisation** → **Industry templates**（管理员） | 创建三个知识库和三个助手。 | 可用 |
+| 启用计量单位核对（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Unit of measure reconcile**（管理员） | 助手可以将单张发票的单位、包装规格、数量和价格差异与订单、收货单和提单进行对照并加以解释。请参阅[设置计量单位核对](uom-reconcile-setup.md)。 | 有限：每个问题一张发票，只读 |
+| 启用发票处理时间（可选） | Company Brain → Settings → **Organisation** → **Functions** → **Invoice processing times**（管理员） | 助手可以逐步解释单张发票的处理时间。请参阅[设置发票处理时间](invoice-processing-times-setup.md)。 | 有限：每个问题一张发票 |
 | 询问发票为何延迟付款 | Company Brain → Chat → 智能体 **Smart Reasoning** → 附上发票号码或文档 ID 提问 | 您会得到每个步骤的天数。请参阅[在聊天中解释发票处理时间](invoice-processing-times.md)。 | 有限：不含金额，不对多张发票进行评估 |
 | 询问发票的数量或单位为何不一致 | Company Brain → Chat → 智能体 **Smart Reasoning** → 附上发票号码、文件名或文档 ID 提问 | 您会得到每个行项目对应的文档、带来源的换算系数以及容差。请参阅[在聊天中解释计量单位差异](uom-reconcile.md)。 | 有限：每个问题一张发票，不会更改系数 |
 | 提问 | Company Brain → Chat → 在输入框下方选择一个智能体 → 输入问题 | 您会得到带来源引用的答案。 | 可用 |
@@ -55,25 +55,25 @@
 
 ## 启用行业模板（管理员）
 
-打开 **Company Brain** → **Settings** → **Industry templates**。模板涵盖建筑、化工、电气、贸易、食品、生命科学、机械工程和运输。每个模板提供什么，请参阅[行业模板](industry-templates/README.md)。
+打开 **Company Brain** → **Settings** → **Organisation** → **Industry templates**。模板涵盖建筑、化工、电气、贸易、食品、生命科学、机械工程、法务与合同和运输。每个模板提供什么，请参阅[行业模板](industry-templates/README.md)。
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings，Industry templates 选项卡：八张卡片，均标记为 On，显示 3 个智能体和 3 个知识库以及 Switch off 按钮"><figcaption><p>八个行业模板全部启用的 Industry templates 选项卡。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-zh.png" alt="Company Brain 设置，“行业模板”部分：九张卡片，显示 3 个智能体和 3 个知识库，以及“打开”按钮"><figcaption><p>带有九个模板的“行业模板”部分。</p></figcaption></figure>
 
 1. 打开您所在行业的卡片并将其启用。卡片随后显示“On”和“3 agents · 3 knowledge bases”。
 2. 将文档上传到这些知识库。
 3. 要关闭，请选择 **Switch off**。助手会消失；知识库和文档保留。再次启用不会产生重复项。
 
-只有管理员能看到 **Industry templates** 选项卡。没有管理员权限的成员使用 Chat 和现有的助手。**Settings** 还包含 **Assistant**、**Chat history**、**Memory** 和 **Models** 选项卡；此处不作介绍。
+只有管理员能看到带有 **Industry templates** 的 **Organisation** 选项卡。没有管理员权限的成员使用 Chat 和现有的助手。**Settings** 还包含 **Assistant**、**Chat history**、**Memory** 和 **Models** 选项卡；此处不作介绍。
 
 ## 提问并打开来源
 
 打开 **Chat**。输入框下方的按钮显示所选的智能体；默认是 **Quick Answer**。在 **Custom Agents** 下选择一个智能体，即可使用行业模板的助手。该助手的知识库随后会显示为输入框上方的标签。输入问题并发送。[选择合适的智能体](choose-the-right-agent.md)说明了内置智能体之间的区别。
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="聊天输入框下方的智能体选择，标题为 Select Agent，下方是 Custom Agents 列表"><figcaption><p>选择智能体：先是内置智能体，然后是您的模板的自定义智能体。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-zh.png" alt="聊天输入框下方的智能体选择，标题为“选择智能体”，下方是内置智能体和自定义智能体列表"><figcaption><p>选择智能体：先是内置智能体，然后是您的模板的自定义智能体。</p></figcaption></figure>
 
 每个有出处的答案都会在文本下方显示来源引用。点击后会在右侧打开预览，显示文档、其知识库以及找到答案的页面。在我们的测试中，PDF、扫描版 PDF、Word、Markdown 和文本都能显示找到答案的位置。
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="关于变更订单的追加数量和单价的聊天答案，文本下方有来源引用"><figcaption><p>带来源引用的答案。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-zh.png" alt="关于变更订单的追加数量和单价的聊天答案，文本下方有来源引用"><figcaption><p>带来源引用的答案。</p></figcaption></figure>
 
 * **Excel：**文件会打开，但不会高亮显示相应的行。预览提示“Could not pinpoint the cited passage; the original is open”。
 * **图像和照片：**预览显示图像。其中的文字未得到确认（“exact text not confirmed”）。
@@ -84,7 +84,7 @@
 
 知识库以列表形式显示其文档，包含名称、标签和状态。**Add Document** 会打开一个菜单，包含 **Upload Document**、**Upload Folder** 和 **Online Edit**。
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="知识库列表，每张卡片带有说明和文档数量"><figcaption><p>您组织的知识库。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-zh.png" alt="知识库列表，每张卡片带有说明和文档数量"><figcaption><p>您组织的知识库。</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="知识库的文档列表，已打开的 Add Document 菜单显示 Upload Document、Upload Folder 和 Online Edit"><figcaption><p>Add Document 菜单。</p></figcaption></figure>
 
@@ -174,13 +174,13 @@ Knowledge Base → **Create Knowledge Base**。您需要选择：
 ## Wiki、知识图谱和图库
 
 * **Gallery**（**Documents** 旁边的选项卡）：显示**文档中嵌入**的图像（例如在 PDF 或 Word 中），前提是已启用图像处理。单独上传的照片不会出现在那里；它们通过文字识别读取，可用于提问。在我们的测试中，图像的描述为空（“No caption”）。
-* **Wiki 和知识图谱：**图谱助手会针对某个文档列出相关文档及来源，例如哪些报告引用了某张运单。我们在单独的演示知识库上测试了这一点，尚未在行业模板上测试。请将其视为已构建，但尚未经过端到端测试。
+* **Wiki 和知识图谱：**智能体 **Knowledge Graph Expert** 会列出相关文档及来源，例如哪些报告引用了某张运单。行业模板“法务与合同”为其知识库 **Contracts and amendments** 构建图谱。请参阅[知识图谱](knowledge-graph.md)。
 
 ## 每周概览（Automations）
 
-**Automations** 为每个行业模板列出一个每周计划（“Every Mon at 07:00”）。每个计划最初都是 **Paused**。其背后的助手根据您的文档汇总即将到期的内容，附带出处，并在缺少日期时给出提示。在我们的测试中，该概览在八个行业中手动启动时都成功运行。
+**Automations** 为每个行业模板列出一个每周计划（“Every Mon at 07:00”）。每个计划最初都是 **Paused**。其背后的助手根据您的文档汇总即将到期的内容，附带出处，并在缺少日期时给出提示。在我们的测试中，该概览在九个行业中的八个手动启动时成功运行。
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Automations 列表，包含八个每周计划，均为 Every Mon at 07:00 并标记为 Paused"><figcaption><p>行业模板的每周计划，全部处于暂停状态。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-zh.png" alt="自动化列表，包含每周计划，均为“每周 周一 07:00”并标记为“已暂停”"><figcaption><p>行业模板的每周计划，全部处于暂停状态。</p></figcaption></figure>
 
 限制：结果出现在助手的历史记录中；不提供电子邮件发送。我们没有单独测试从 **Automations** 屏幕启动。我们检查了结果是否成功以及格式，没有逐行检查其正确性。
 

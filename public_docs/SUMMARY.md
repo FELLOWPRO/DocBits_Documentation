@@ -824,6 +824,7 @@
 * [Knowledge Graph Explorer](advanced-functions-and-tools/knowledge-graph-explorer.md)
 * [Company Brain](advanced-functions-and-tools/knowledge-assistant/README.md)
   * [What is the DocBits Knowledge Base?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
+  * [Set up a knowledge base](advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md)
   * [Tasks and where to find them](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Choose the right agent](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
   * [Knowledge graph: what it does and when to switch it on](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)

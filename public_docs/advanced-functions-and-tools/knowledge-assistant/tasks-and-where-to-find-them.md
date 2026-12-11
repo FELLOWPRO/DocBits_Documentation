@@ -125,6 +125,8 @@ Status: we verified the transfer of DocBits documents through the interface for 
 
 ## Create a knowledge base
 
+What each choice means, with examples, is explained in [Set up a knowledge base](set-up-a-knowledge-base.md).
+
 Knowledge Base → **Create Knowledge Base**. You choose:
 
 * **Content type:** Documents or FAQ.

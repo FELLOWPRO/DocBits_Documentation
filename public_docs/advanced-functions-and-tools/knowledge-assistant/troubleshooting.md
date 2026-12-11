@@ -21,6 +21,7 @@ La plupart des problèmes se résolvent avec **Rebuild Document** (traiter à no
 | Symptôme | Cause (brève) | Action |
 | --- | --- | --- |
 | La réponse est « pas dans les documents » alors que vous connaissez le document | Le document n'est pas encore Completed, a été supprimé, ou le numéro de votre question diffère. L'assistant ne confond pas des numéros proches. | Vérifiez l'état, copiez exactement le numéro depuis le document et posez de nouveau la question. |
+| La réponse indique qu'elle **ne peut pas vérifier** un numéro ou un nom pourtant imprimé dans le document | Le document a été indexé de façon incomplète, ou la question a cherché dans toutes les bases de connaissances au lieu de celle qui contient le document. | Sélectionnez la base de connaissances avec **@**, puis choisissez **Rebuild Document** et posez de nouveau la question. Voir [Bases de connaissances : ce qui est lu et comment poser une question](knowledge-bases-and-search.md). |
 | Une question de validité (« … est-il encore valable ? ») se termine par « À clarifier » ou « Pas univoque » au lieu de Oui ou Non | Le document indique une date de fin de validité dépassée mais porte lui-même la mention « valid ». La réponse reste alors hésitante. | Ajoutez : **« Répondez par oui ou non et indiquez la date de fin de validité. »** Avec cette formulation, l'assistant a donné un Non clair avec la date dans les cas que nous avons contrôlés. |
 | Une réponse n'a pas de référence de source cliquable | Dans de rares cas isolés, la valeur était correcte mais la référence manquait. | Posez de nouveau la question ou ajoutez « Nommez la source. » Vérifiez toujours la valeur dans le document. |
 | Un numéro de page pour un long document est décalé de un | Lors d'une exécution de test, la réponse indiquait la page 8 ; le passage se trouvait à la page 7. | Ouvrez toujours l'aperçu et confirmez-y la page. |
@@ -32,7 +33,7 @@ La plupart des problèmes se résolvent avec **Rebuild Document** (traiter à no
 
 | Symptôme | Cause (brève) | Action |
 | --- | --- | --- |
-| L'onglet **Industry templates** est absent dans Settings | Vous n'êtes pas administrateur. Seuls les administrateurs voient l'onglet. | Demandez à votre administrateur d'activer le modèle. |
+| L'onglet **Organisation** avec **Industry templates** est absent dans Settings | Vous n'êtes pas administrateur. Seuls les administrateurs voient l'onglet. | Demandez à votre administrateur d'activer le modèle. |
 | Le modèle est activé, mais les assistants sont absents dans Chat | Vous êtes connecté à une autre organisation, ou le modèle a été désactivé avec **Switch off**. Les modèles s'appliquent par organisation ; les assistants disparaissent lorsqu'ils sont désactivés, les documents restent. | Vérifiez l'organisation en haut à droite et vérifiez que la carte sous **Industry templates** affiche « On ». |
 | Le téléversement, la modification, la suppression et le téléchargement ne sont pas proposés | Votre rôle est Viewer. | Demandez à votre administrateur de changer votre rôle en Contributor. |
 

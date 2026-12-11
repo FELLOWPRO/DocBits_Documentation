@@ -10,8 +10,8 @@ Le comportement de la fonction avec vos documents et dans votre environnement n'
 
 ## L'activer
 
-1. Ouvrez **Settings** → **Module** → **Document Integration**.
-2. Ouvrez la carte **Company Brain** et allez à **Functions**.
+1. Ouvrez **Company Brain** → **Settings** et choisissez l'onglet **Organisation**. Seuls les administrateurs voient cet onglet.
+2. Faites défiler jusqu'à **Functions**.
 3. Activez **Unit of measure reconcile**.
 
 Le paramètre s'applique à toute l'organisation. Dans l'interface allemande, le commutateur s'appelle **Mengeneinheiten-Abgleich**.

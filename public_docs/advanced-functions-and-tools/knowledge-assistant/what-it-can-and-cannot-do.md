@@ -2,7 +2,7 @@
 
 Company Brain est une **aide à la recherche avec sources**. Il trouve ce qui figure dans vos documents et montre où. Il ne remplace ni la vérification à la source, ni une décision professionnelle, juridique ou d'assurance qualité. Pour la chimie, les sciences de la vie et les marchandises dangereuses en particulier : **ouvrez la source et lisez vous-même le passage avant chaque décision.**
 
-Nos tests ont utilisé des documents de démonstration inventés, courts et propres (30 par secteur, huit secteurs). La plupart ont été exécutés sur une installation de test distincte en novembre 2026. Sur l'environnement de développement actuel, nous avons en outre vérifié les écrans, un exemple de question avec son aperçu de source, les modèles sectoriels et la liste des documents. La suppression de documents, les rôles, la séparation des organisations et le traitement des téléversements n'y ont pas été testés à nouveau. Seul un pilote avec vos propres documents peut montrer dans quelle mesure l'assistant fonctionne avec vos documents.
+Nos tests ont utilisé des documents de démonstration inventés, courts et propres (30 par secteur dans huit secteurs ; dix contrats de test pour Juridique et contrats). La plupart ont été exécutés sur une installation de test distincte en novembre 2026. Sur l'environnement de développement actuel, nous avons en outre vérifié les écrans, un exemple de question avec son aperçu de source, les modèles sectoriels et la liste des documents. La suppression de documents, les rôles, la séparation des organisations et le traitement des téléversements n'y ont pas été testés à nouveau. Seul un pilote avec vos propres documents peut montrer dans quelle mesure l'assistant fonctionne avec vos documents.
 
 Libellés utilisés ci-dessous :
 
@@ -93,9 +93,9 @@ Les questions sur le lieu de traitement, le modèle de langage utilisé et les c
 | À l'écran, les documents ne peuvent pas être déplacés entre bases de connaissances ; ils peuvent l'être entre dossiers d'une même base de connaissances. | Limite connue |
 | La copie d'une base de connaissances porte le même nom que l'original. | Limite connue |
 | Documents DocBits (factures, bons de livraison, contrats) comme source de connaissances sans nouveau téléversement (**From DocBits**) : le transfert a été vérifié via l'interface pour développeurs et le panneau de sélection existe. Nous n'avons pas ajouté de documents par ce panneau. Toute personne qui peut ouvrir la base de connaissances peut lire le contenu ajouté. | Limite connue |
-| L'aperçu hebdomadaire (Automations) est désactivé par défaut, livre son résultat dans l'historique de l'assistant et n'envoie aucun e-mail. Lors des tests, il s'est exécuté sur démarrage manuel dans les huit secteurs. | Prouvé en test |
+| L'aperçu hebdomadaire (Automations) est désactivé par défaut, livre son résultat dans l'historique de l'assistant et n'envoie aucun e-mail. Lors des tests, il s'est exécuté sur démarrage manuel dans huit des neuf secteurs. | Prouvé en test |
 | Les outils qui exigent une connexion à un service externe ne peuvent actuellement pas être connectés dans Company Brain. | Limite connue |
-| Le Wiki et le graphe de connaissances ont été testés sur une base de connaissances de démonstration distincte, pas sur les modèles sectoriels. | Limite connue |
+| Le graphe de connaissances fait partie du modèle sectoriel Juridique et contrats. Il a été testé sur des bases de connaissances de démonstration distinctes ; les dix contrats de test du modèle ont des résultats attendus, mais aucun test d'acceptation complet n'est encore terminé. | Limite connue |
 
 ## Temps de réponse
 

@@ -28,7 +28,7 @@ En cas de doute, commencez avec **Quick Answer** ou avec l'assistant de votre mo
 
 ## Assistants des modèles sectoriels
 
-Les **Custom Agents** de la liste sont les assistants de vos modèles sectoriels (voir [Modèles sectoriels](industry-templates/README.md)). Ils sont prêts pour les documents d'un secteur : chacun a des instructions fixes et travaille avec les bases de connaissances de son modèle. Tous travaillent en plusieurs étapes et utilisent la recherche, la lecture de documents et la liste des documents ; certains peuvent aussi vous poser une question.
+Les **Custom Agents** de la liste sont les assistants de vos modèles sectoriels (voir [Modèles sectoriels](industry-templates/README.md)). Ils sont prêts pour les documents d'un secteur : chacun a des instructions fixes et travaille avec les bases de connaissances de son modèle. Tous travaillent en plusieurs étapes et utilisent la recherche, la lecture de documents et la liste des documents ; certains peuvent aussi vous poser une question. <!-- docbits/templates/*/agents.yaml: 27 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 17 with ask_user, 2 with query_knowledge_graph -->
 
 Lorsque vous en choisissez un, ses bases de connaissances s'affichent sous forme de pastilles au-dessus du champ de saisie. Pour des questions sur les documents de votre secteur, choisissez l'assistant correspondant plutôt qu'un agent intégré.
 
@@ -38,7 +38,7 @@ Les agents intégrés sont configurés pour chercher dans toutes les bases de co
 
 ## Wiki et graphe de connaissances : à quoi s'attendre
 
-Les deux agents spécialisés ne sont utiles que sur des bases de connaissances disposant de l'index correspondant. Dans les modèles sectoriels, les bases de connaissances utilisent la recherche documentaire standard (« RAG Search ») ; elles n'ont ni Wiki ni graphe de connaissances. L'option Wiki et le paramètre du graphe de connaissances sont proposés dans les paramètres de la base de connaissances, et les deux agents apparaissent dans la liste des agents. Nous n'avons testé le Wiki et le graphe de connaissances que sur une base de connaissances de démonstration distincte, pas sur les modèles sectoriels et pas de bout en bout.
+Les deux agents spécialisés ne sont utiles que sur des bases de connaissances disposant de l'index correspondant. Huit des neuf modèles sectoriels utilisent la recherche documentaire standard (« RAG Search ») et n'ont ni Wiki ni graphe de connaissances. Le modèle **Juridique et contrats** construit un graphe de connaissances dans sa base de connaissances **Contracts and amendments** (voir [Juridique et contrats](industry-templates/legal-and-contracts.md)). L'option Wiki et le paramètre du graphe de connaissances sont proposés dans les paramètres de la base de connaissances, et les deux agents apparaissent dans la liste des agents. Nous avons testé le Wiki et le graphe de connaissances sur des bases de connaissances de démonstration distinctes, pas de bout en bout sur les modèles sectoriels.
 
 ## Ce qui n'est pas disponible
 

@@ -1,5 +1,21 @@
 # WatchDog Admin-FAQ und Fehlerbehebung
 
+**Probleme mit Methode, Installation und Verbindung**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part1/v1/de.mp4" %}
+
+**Konfigurations- und Importprobleme**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part2/v1/de.mp4" %}
+
+**Export- und Updateprobleme und wo man nachsieht**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part3/v1/de.mp4" %}
+
+**Aufräumskript für den Build-Runner und Zusammenfassung**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part4/v1/de.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-infographic.svg" alt="WatchDog-Kurzreferenz zur Fehlerbehebung"><figcaption></figcaption></figure>
 
 Diese Dokumentation hilft Administratoren, WatchDog-Fehlermeldungen zu verstehen und Probleme zu beheben.
@@ -217,6 +233,18 @@ WatchDog sendet etwa alle 10 Sekunden einen Heartbeat mit Systeminformationen an
 ---
 
 ## 9. Befehlszeilenbefehle
+
+**API-Endpunkte und wie WatchDog kommuniziert**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part1/v1/de.mp4" %}
+
+**Konfigurationsfelder und Zeitwerte**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part2/v1/de.mp4" %}
+
+**Versionen, Verlauf und Abschluss der Serie**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part3/v1/de.mp4" %}
 
 ```bash
 # Configure API connection

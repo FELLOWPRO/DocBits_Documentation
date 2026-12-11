@@ -1,6 +1,6 @@
 # Next step and reject a document
 
-After you read the [validation report](validation-report.md), the report tells you what to do. You can also reject the document.
+**Reject document** changes the document status and saves your reason. This action sends no email. Before contacting the supplier, check whether validation already triggered a [supplier notification](../notification-routing.md).
 
 ## What to do next
 
@@ -10,8 +10,9 @@ The **Assessment** says in one sentence whether the invoice conforms. The block 
 
 | Result                 | Next step                                                                                              |
 | ---------------------- | ------------------------------------------------------------------------------------------------------ |
-| At least one **error** | Ask the sender for a corrected invoice, or reject the document. A corrected invoice is a new document. |
-| Only **warnings**      | You can continue with the document.                                                                    |
+| Business rule failure | Ask the sender for a corrected invoice. Process it as a new document. |
+| Incomplete check | Look up the [finding code](validation-findings.md) before asking the supplier to make a correction. |
+| Warnings only | Processing can continue. Check for skipped rules before approval. |
 
 The buttons at the end of the report:
 

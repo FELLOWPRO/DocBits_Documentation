@@ -1,12 +1,9 @@
 # The error screen for a rejected e-invoice
 
-This page is for everyone who processes invoices; administrators use it to see what their users see when a check fails. It belongs here because its content depends on the validation settings of the document type.
+Open the invoice on the dashboard and read the code on the right. It helps you decide whether the supplier needs to correct the invoice or DocBits was unable to finish a check.
 
-When you upload an e-invoice that is wrong, DocBits does not lose it. The document gets the status **Error**, and the error screen tells you what is wrong, where, and what to do next. This page shows two examples: an XML file that is not well-formed, and an invoice that breaks a business rule.
 
-> An invoice gets the status **Error** only when validation is **on** and **blocking** for its document type. See [Validation for each document type](validation-per-document-type.md).
-
-An e-invoice that the validator rejected carries its own e-invoice validation status instead of a plain **Error**. The status badge on the dashboard adds a tooltip that says why the document stopped, so you can tell a rejected invoice from other errors while you filter the document list. The error screen and the report below are the same for both.
+An invoice that fails business rules can have its own e-invoice rejection status. Hover over the status badge on the dashboard for the reason. The [document type settings](validation-per-document-type.md) determine whether validation stops processing.
 
 ## Example 1: the XML file is damaged
 
@@ -17,7 +14,7 @@ A supplier sends an XML file in which a closing tag does not match its opening t
 The screen has two sides:
 
 * **Left: the XML file.** DocBits shows the file with line numbers. The line with the problem is marked in red. Use the buttons above the file to copy the XML or open it in a new tab.
-* **Right: the explanation.** The card **Rejected by** names the check that stopped the file (here **L1 · Well-formedness**) and the rule code (here `XML-PARSE`). Below you see a title in plain language (_XML is not well-formed_), a short explanation and the block **Next step**.
+* **On the right**, look for `XML-PARSE` and the affected check. DocBits could not read the XML, so the business rules could not run.
 
 Select **View validation details** to open the full [validation report](validation-report.md).
 
@@ -37,11 +34,10 @@ Here the card names the layer **L3 · Business Rules** and the code `BR-CO-26`. 
 
 Not every error is a rejection. If the validator cannot read the file at all, the message starts with _could not check this document_ and names the check that stopped it, for example `XML-PARSE` for a damaged XML file or `PDF-UNREADABLE` for a PDF that cannot be opened. DocBits shows the same explanation card as for a rejected invoice, with the check name, the code and the technical message.
 
-This is a technical failure, not a verdict about the invoice:
+A technical failure leaves the business checks incomplete.
 
-* DocBits does not mark the document as rejected.
-* A restart can succeed, because the cause may lie in reading the file. Select **Restart Processing** before you ask the sender for a new invoice.
-* If the same code appears again after a restart, send the file and the code to your administrator.
+* If an XML tag is broken, ask the sender for a corrected file. Restarting cannot repair the contents.
+* If you can open the file and suspect a temporary issue, select **Restart Processing**. If the error returns, give your administrator the [finding code](validation-findings.md) and the time of the check.
 
 ## The next step box and the buttons
 
@@ -60,8 +56,8 @@ Select **Show technical details** on the card for the raw technical information.
 
 ## What to do next
 
-* **Errors:** ask the sender for a corrected invoice, or [reject the document](validation-next-step-and-reject.md). A corrected invoice is a new document.
-* **Only warnings:** the document is not blocked. You can continue.
+* For a business rule failure, request a corrected invoice or [reject the document](validation-next-step-and-reject.md).
+* Warnings alone let the invoice continue. Before approval, check whether a warning indicates a missing rule set.
 
 ## Related pages
 

@@ -31,11 +31,11 @@ Select a new value in the **Severity** dropdown of the rule. The options are **F
 The red link **Reset all rule adjustments (n)** above the table returns every changed rule to its default. `n` is the number of rules you changed. Use it if the settings became confusing. Removed adjustments appear in the [change log](validation-change-log.md) with the action **Override removed**.
 
 {% hint style="warning" %}
-Lower a rule only if you are sure that the finding is harmless for your process. The rules come from the official standards. If you lower the severity of a rule, invoices that break the standard are accepted, which can matter if the invoice has to be legally valid, for example for tax purposes.
+Lowering the severity can allow an invoice to continue despite a rule violation. Check the requirement with the team responsible before changing the rule.
 {% endhint %}
 
 ## Meaning of the severities
 
 The meaning of **Fatal error**, **Error**, **Warning** and **Information** is explained on [Validation setup and accepted versions](validation-setup.md#severities) and in the card **What do these severities mean?** on the page. A changed severity also appears in the [validation report](validation-report.md) in the column **Your organisation**.
 
-Note: running the setup wizard again [replaces all manual severity changes](validation-setup.md#validation-setup).
+The [setup wizard](validation-setup.md) preserves manual severity changes. To restore the original severity for one rule, select the default value shown for that rule.

@@ -1,5 +1,7 @@
 # XRechnung overview
 
+See [E-Invoice Validation with KoSIT rules](../../../../document-processing/e-documents/validation-rules/README.md) to find out which checks run and when an error stops processing.
+
 ## Introduction
 
 XRechnung is a German electronic invoicing standard for public administration. It is based on the European standard EN 16931 and exists in two technical syntaxes: **UBL** (Universal Business Language) and **CII** (Cross Industry Invoice). DocBits reads XRechnung invoices, extracts their structured data into DocBits fields and can export the result to Infor systems. The exact versions and limits per country are listed in the country guides below.

@@ -1,5 +1,7 @@
 # E-Invoice examples
 
+See [E-Invoice Validation with KoSIT rules](../../../../document-processing/e-documents/validation-rules/README.md) to find out which checks run and when an error stops processing.
+
 This page shows what an e-invoice looks like after DocBits has processed it and exported it to the target systems: the document management system (IDM), Infor ERP / SAP and Infor M3. Each format below has an example input file you can download and screenshots of the result. The screenshots are historical examples from the external systems; their interface language and layout can differ from your installation, and your own fields depend on your export configuration. For the field mapping of the XRechnung CII formats, see the [XRechnung overview](../xrechnung/README.md).
 
 {% embed url="https://youtu.be/li8KjWO18eU" %}

@@ -1,10 +1,6 @@
 # O ecrã de erro de uma fatura eletrónica rejeitada
 
-Esta página destina-se a todos os que processam faturas; os administradores usam-na para ver o que os seus utilizadores veem quando uma verificação falha. Pertence a este local porque o seu conteúdo depende das definições de validação do tipo de documento.
-
-Quando carrega uma fatura eletrónica incorreta, o DocBits não a perde. O documento fica com o estado **Error** e o ecrã de erro diz-lhe o que está errado, onde, e o que fazer a seguir. Esta página mostra dois exemplos: um ficheiro XML que não está bem formado e uma fatura que viola uma regra de negócio.
-
-> Uma fatura só fica com o estado **Error** quando a validação está **on** e **blocking** para o seu tipo de documento. Ver [Validação para cada tipo de documento](validation-per-document-type.md).
+Procure o código no relatório e abra a linha indicada no XML. Resolva primeiro os erros de leitura, que podem impedir outras verificações. [Códigos do relatório de validação](validation-findings.md)
 
 Uma e-invoice rejeitada pelo validador tem o seu próprio estado de validação de e-invoice em vez de um simples **Error**. O badge de estado no dashboard acrescenta um tooltip que indica porque é que o documento parou, para poder distinguir uma fatura rejeitada dos outros erros ao filtrar a lista de documentos. O ecrã de erro e o relatório abaixo são iguais nos dois casos.
 
@@ -17,7 +13,7 @@ Um fornecedor envia um ficheiro XML em que uma etiqueta de fecho não correspond
 O ecrã tem dois lados:
 
 * **Esquerda: o ficheiro XML.** O DocBits mostra o ficheiro com números de linha. A linha com o problema está marcada a vermelho. Use os botões acima do ficheiro para copiar o XML ou abri-lo num novo separador.
-* **Direita: a explicação.** O cartão **Rejected by** indica a verificação que parou o ficheiro (aqui **L1 · Well-formedness**) e o código da regra (aqui `XML-PARSE`). Abaixo vê um título em linguagem simples (*O XML não está bem formado*), uma explicação curta e o bloco **Next step**.
+* `XML-PARSE`. Verifique a linha e a coluna indicadas. Peça a correção de etiquetas XML inválidas.
 
 Selecione **View validation details** para abrir o [relatório de validação](validation-report.md) completo.
 
@@ -40,8 +36,7 @@ Nem todo o erro é uma rejeição. Se o validador não conseguir ler o ficheiro,
 Trata-se de uma falha técnica, não de um veredicto sobre a fatura:
 
 * O DocBits não marca o documento como rejeitado.
-* Um reinício pode resultar, porque a causa pode estar na leitura do ficheiro. Selecione **Restart Processing** antes de pedir ao remetente uma nova fatura.
-* Se o mesmo código voltar a aparecer após um reinício, envie o ficheiro e o código ao seu administrador.
+* Reinicie o processamento se suspeitar de uma falha temporária. Um ficheiro danificado exige uma cópia corrigida.
 
 ## A caixa Next step e os botões
 
@@ -60,8 +55,8 @@ Selecione **Show technical details** no cartão para ver a informação técnica
 
 ## O que fazer a seguir
 
-* **Erros:** peça ao remetente uma fatura corrigida ou [rejeite o documento](validation-next-step-and-reject.md). Uma fatura corrigida é um novo documento.
-* **Apenas avisos:** o documento não fica bloqueado. Pode continuar.
+* Se alterou uma definição, reinicie o processamento. Se o fornecedor corrigiu a fatura, processe o novo ficheiro como um documento separado.
+* Se a verificação ficou incompleta, consulte o código antes de pedir uma correção. Um aviso pode indicar que faltam regras.
 
 ## Páginas relacionadas
 

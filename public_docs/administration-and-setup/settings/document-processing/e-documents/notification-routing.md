@@ -6,7 +6,11 @@ Quando uma fatura eletrónica recebida falha na validação, o DocBits pode noti
 
 Abra-o em **Configurações** → **Processamento de Documentos** → **Documentos eletrônicos** → **Ações** (o título da página é **Agentes de notificação da força de trabalho com IA**). Só tem efeito quando **Validate incoming e-invoices** e **Notify supplier on rejection** estão ativados nas [definições de Documentos eletrónicos](README.md).
 
-Cada resultado bloqueante (gravidade erro ou fatal) aciona exatamente um agente: aquele cujo prefixo do código de resultado corresponde de forma mais específica (o prefixo correspondente mais longo). Por exemplo, um resultado com o código `BR-DE-15` é tratado pela rota **regras comerciais alemãs** (prefixo `BR-DE-`). Um resultado que não corresponde a nenhuma rota vai para o agente de notificação ao fornecedor predefinido, pelo que as organizações que não configuram nada mantêm o e-mail padrão ao fornecedor.
+O DocBits escolhe o prefixo mais longo que corresponde ao código. Por exemplo, `BR-DE-15` tem prioridade sobre `BR-DE-`. Sem correspondência, intervém o agente predefinido. Três erros de IBAN atribuídos ao mesmo agente geram uma só tarefa por validação. Um erro de IVA atribuído a outro agente gera uma tarefa separada.
+
+A rejeição ativa o bloqueio. Se prosseguir, o relatório mantém os erros. O modo de registo apenas converte erros em avisos, exceto quando a verificação teve de parar. Nesse modo não há bloqueio nem notificação ao fornecedor.
+
+A rejeição manual guarda o motivo sem enviar uma mensagem. Antes de contactar o fornecedor, verifique se a validação automática já gerou uma notificação. [Próximo passo e rejeitar um documento](validation-rules/validation-next-step-and-reject.md)
 
 ## Rotas de notificação
 
@@ -14,10 +18,10 @@ Escolha quem trata cada tipo de problema de fatura. Tudo o que não estiver list
 
 | Rota | Prefixo de código | Resultados que abrange |
 |------|-------------------|------------------------|
-| **Regras comerciais colombianas** | `BR-CO-` | Resultados de regras de negócio com o prefixo `BR-CO-`. |
+| **Regras de negócio EN 16931** | `BR-CO-` | Identificação do vendedor ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **regras comerciais alemãs** | `BR-DE-` | Resultados de regras de negócio alemãs do XRechnung. |
 | **Verificações de IBAN / conta bancária** | `VAL-IBAN-` | Resultados sobre dados de pagamento (dígito de controlo do IBAN, comprimento, país). |
-| **Verificações de número de identificação fiscal (IVA)** | `VAL-VAT-` | Resultados sobre o formato do NIF/IVA. |
+| **IVA** | `VAL-VAT-` | Inclui também as restrições à categoria de IVA. |
 | **Todo o resto** | `*` | O recurso predefinido para tudo o que não corresponde acima. |
 
 Para cada rota, escolha o agente responsável no menu pendente.

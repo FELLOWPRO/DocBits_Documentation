@@ -18,8 +18,12 @@ Vá a **Settings → Document Processing → Document Types**, selecione o ícon
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-pt.png" alt="Os interruptores de validação de faturas eletrónicas no tipo de documento Fatura"><figcaption><p>Ative ou desative a validação de faturas eletrónicas por tipo de documento, com notificação opcional ao fornecedor</p></figcaption></figure>
 
-* **Validar faturas eletrónicas recebidas** — o interruptor principal. Quando **ativado**, cada fatura carregada é verificada segundo as regras oficiais do XRechnung (o conjunto de regras KoSIT), os requisitos de formato PDF/A-3 do ficheiro de fatura incorporado e as verificações do IBAN e do número de IVA, usando as gravidades que definiu na página [Validação de faturas eletrónicas](validation-rules/README.md). As faturas inválidas são bloqueadas. Quando **desativado**, as faturas ignoram totalmente a validação de faturas eletrónicas e as páginas Validação de faturas eletrónicas e Encaminhamento de notificações não têm efeito.
-* **Notificar o fornecedor em caso de rejeição** — aparece assim que a validação é ativada. Quando **ativado**, uma fatura rejeitada gera um e-mail ao fornecedor com os campos em falta ou incorretos para que possa reemiti-la. Quem recebe e trata cada resultado configura-se na página [Encaminhamento de notificações](notification-routing.md).
+* **Validar faturas eletrónicas recebidas**
+
+  Se o relatório indicar um erro mas a fatura continuar a ser processada, verifique a opção **Bloqueio** do tipo de documento. Quando está desativada, o DocBits regista o erro e prossegue com o processamento. [Validar faturas eletrónicas com as regras da KoSIT](validation-rules/)
+* **Notificar o fornecedor em caso de rejeição**
+
+  Reveja esta opção mesmo com o bloqueio desativado. Em **Ações**, escolha o agente para cada ocorrência. A rejeição manual guarda o motivo sem enviar uma mensagem. Antes de contactar o fornecedor, verifique se a validação automática já gerou uma notificação. [Encaminhamento de notificações](notification-routing.md)
 
 > O interruptor descrito aqui está disponível para o tipo de documento **Fatura**. A tabela [Validação para cada tipo de documento](validation-rules/validation-per-document-type.md) na página E-Invoice Validation mostra o estado da validação por tipo de documento e permite aos administradores decidir também se uma verificação falhada bloqueia o documento.
 

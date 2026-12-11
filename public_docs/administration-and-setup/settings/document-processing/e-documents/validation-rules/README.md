@@ -2,7 +2,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pt.mp4" %}
 
-A página **Validação de faturas eletrônicas** controla como o DocBits valida as faturas eletrónicas recebidas, para que as faturas que infringem a norma não cheguem despercebidas ao seu processo de contabilização. Baseia-se no conjunto de regras oficial **KoSIT XRechnung + ZUGFeRD** e em verificações adicionais do DocBits, e permite ajustar a gravidade de cada regra para a sua organização. Abra-a em **Configurações → Processamento de Documentos → Documentos eletrônicos → Validação de faturas eletrônicas** (anteriormente _Validation Rules_). O grupo **Documentos eletrônicos** da barra lateral contém também **Ações** e **Mapeamento do Código Tributário**.
+Se o relatório indicar um erro mas a fatura continuar a ser processada, verifique a opção **Bloqueio** do tipo de documento. Quando está desativada, o DocBits regista o erro e prossegue com o processamento.
+
+[Validação para cada tipo de documento](validation-per-document-type.md) · [Códigos do relatório de validação](validation-findings.md)
+
+## Validar faturas eletrónicas com as regras da KoSIT
+
+Numa XRechnung, o DocBits verifica o XML em UBL ou CII com os esquemas e as regras da [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung). Aos requisitos europeus da EN 16931 juntam-se os alemães, como a referência do comprador (`BR-DE-15`).
+
+Em ZUGFeRD e Factur-X, o DocBits verifica também o formato do PDF e a forma como o XML está incorporado. Um PDF digitalizado sem o XML da fatura segue o processamento habitual dos PDF. A organização pode ainda definir verificações para o IBAN e os arredondamentos.
+
+**Configurações → Processamento de Documentos → Documentos eletrônicos → Validação de faturas eletrônicas**
+
+Antes de ativar o bloqueio, experimente uma fatura correta e uma cópia com um erro num ambiente de teste. Desative as notificações ao fornecedor durante o teste. Compare os relatórios e confirme a versão das regras aplicadas.
+
+[As doze perguntas do assistente de validação](validation-questions.md) · [Encaminhamento de notificações](../notification-routing.md)
+
+Se aparecer `BR-CO-26`, procure o identificador do vendedor no XML. Se constar apenas do PDF, peça ao fornecedor que o inclua no XML e reenvie a fatura.
+
+[Relatório de validação](validation-report.md)
 
 A página tem dois separadores: **Regras e políticas** (todas as definições) e **Registro de alterações** (quem alterou o quê). Apenas os administradores da organização alteram estas definições.
 

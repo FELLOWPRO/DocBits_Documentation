@@ -1,5 +1,7 @@
 # Przykłady e-faktur
 
+[Sprawdzanie e-faktur według reguł KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 Ta strona pokazuje, jak wygląda e-faktura po przetworzeniu przez DocBits i wyeksportowaniu do systemów docelowych: systemu zarządzania dokumentami (IDM), Infor ERP / SAP oraz Infor M3. Każdy z poniższych formatów ma przykładowy plik wejściowy do pobrania i zrzuty ekranu wyniku. Zrzuty ekranu to historyczne przykłady z systemów zewnętrznych; język interfejsu i układ mogą różnić się od Twojej instalacji, a Twoje własne pola zależą od konfiguracji eksportu. Mapowanie pól dla formatów XRechnung CII opisuje [przegląd XRechnung](../xrechnung/README.md).
 
 {% embed url="https://youtu.be/li8KjWO18eU" %}

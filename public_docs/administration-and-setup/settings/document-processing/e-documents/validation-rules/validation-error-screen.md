@@ -1,10 +1,6 @@
 # Ekran błędu odrzuconej e-faktury
 
-Ta strona jest przeznaczona dla wszystkich, którzy przetwarzają faktury; administratorzy używają jej, aby zobaczyć, co widzą ich użytkownicy, gdy kontrola się nie powiedzie. Znajduje się tutaj, ponieważ jej treść zależy od ustawień walidacji typu dokumentu.
-
-Gdy wgrasz błędną e-fakturę, DocBits jej nie gubi. Dokument dostaje status **Error**, a ekran błędu pokazuje, co jest nie tak, gdzie i co zrobić dalej. Ta strona pokazuje dwa przykłady: plik XML, który nie jest poprawnie sformułowany, oraz fakturę, która łamie regułę biznesową.
-
-> Faktura dostaje status **Error** tylko wtedy, gdy walidacja jest **on** i **blocking** dla jej typu dokumentu. Zobacz [Walidacja dla każdego typu dokumentu](validation-per-document-type.md).
+Znajdź kod w raporcie i otwórz wskazany wiersz XML. Zacznij od błędów odczytu, bo mogą uniemożliwić dalszą kontrolę. [Kody w raporcie walidacyjnym](validation-findings.md)
 
 E-faktura odrzucona przez walidator ma własny status walidacji e-faktur zamiast zwykłego **Error**. Odznaka statusu na Dashboardzie dodaje podpowiedź, która mówi, dlaczego dokument się zatrzymał, dzięki czemu podczas filtrowania listy dokumentów odróżnisz odrzuconą fakturę od innych błędów. Ekran błędu i raport poniżej są w obu przypadkach takie same.
 
@@ -17,7 +13,7 @@ Dostawca wysyła plik XML, w którym znacznik zamykający nie pasuje do znacznik
 Ekran ma dwie strony:
 
 * **Po lewej: plik XML.** DocBits pokazuje plik z numerami linii. Linia z problemem jest zaznaczona na czerwono. Przyciskami nad plikiem skopiujesz XML lub otworzysz go w nowej karcie.
-* **Po prawej: wyjaśnienie.** Karta **Rejected by** wskazuje kontrolę, która zatrzymała plik (tutaj **L1 · Well-formedness**), oraz kod reguły (tutaj `XML-PARSE`). Poniżej widzisz tytuł (_XML is not well-formed_), krótkie wyjaśnienie i blok **Next step**.
+* `XML-PARSE`. Sprawdź wskazany wiersz i kolumnę. Poproś o poprawienie błędnego znacznika XML.
 
 Wybierz **View validation details**, aby otworzyć pełny [raport walidacyjny](validation-report.md).
 
@@ -40,8 +36,7 @@ Nie każdy błąd jest odrzuceniem. Jeśli walidator w ogóle nie może odczyta�
 To awaria techniczna, a nie werdykt o fakturze:
 
 * DocBits nie oznacza dokumentu jako odrzuconego.
-* Ponowne uruchomienie może się udać, bo przyczyna może leżeć w odczycie pliku. Wybierz **Restart Processing**, zanim poprosisz nadawcę o nową fakturę.
-* Jeśli po ponownym uruchomieniu ten sam kod pojawi się ponownie, prześlij plik i kod administratorowi.
+* Jeśli podejrzewasz chwilową awarię, ponów przetwarzanie. W przypadku uszkodzonego pliku potrzebna jest poprawiona kopia.
 
 ## Pole Next step i przyciski
 
@@ -60,8 +55,8 @@ Wybierz **Show technical details** na karcie, aby zobaczyć surowe informacje te
 
 ## Co zrobić dalej
 
-* **Błędy:** poproś nadawcę o poprawioną fakturę lub [odrzuć dokument](validation-next-step-and-reject.md). Poprawiona faktura to nowy dokument.
-* **Tylko ostrzeżenia:** dokument nie jest blokowany. Możesz kontynuować.
+* Po zmianie ustawień uruchom przetwarzanie ponownie. Jeśli dostawca poprawił fakturę, przetwórz nowy plik jako osobny dokument.
+* Jeżeli kontrola była niepełna, sprawdź kod, zanim poprosisz o poprawkę. Ostrzeżenie może oznaczać brak reguł.
 
 ## Powiązane strony
 

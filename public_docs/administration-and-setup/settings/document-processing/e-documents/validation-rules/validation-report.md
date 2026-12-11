@@ -6,7 +6,7 @@ Ta strona jest dla osób, które przetwarzają faktury. Administratorzy ustawiaj
 
 ## Kiedy dokument otrzymuje status Error
 
-Jeśli walidacja jest **on** i **blocking** dla danego typu dokumentu, faktura z błędem blokującym otrzymuje status **Error**. Faktura odrzucona przez sam walidator ma natomiast dedykowany status walidacji e-faktur, zobacz [Ekran błędu odrzuconej e-faktury](validation-error-screen.md). Otwórz dokument z Dashboardu. Widok błędu pokazuje XML po lewej stronie, a powód po prawej.
+Jeśli raport zawiera błąd, a faktura przechodzi dalej, sprawdź ustawienie blokady dla danego typu dokumentu. Gdy blokada jest wyłączona, DocBits zapisuje błąd i kontynuuje przetwarzanie. Jeżeli kontrola była niepełna, sprawdź kod, zanim poprosisz o poprawkę. Ostrzeżenie może oznaczać brak reguł. [Kody w raporcie walidacyjnym](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-pl.png" alt="Widok błędu: XML faktury i pierwszy blokujący wynik z następnym krokiem. Przykładowa faktura z fikcyjnymi nazwami."><figcaption><p>Widok błędu: XML faktury i pierwszy blokujący wynik z następnym krokiem. Przykładowa faktura z fikcyjnymi nazwami.</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ Tabela **Result per level** pokazuje, ile błędów, ostrzeżeń i informacji zn
 | **Other rules** | Dalsze reguły, na przykład reguły PEPPOL. |
 | **Value checks of DocBits** | Kontrole dodawane przez DocBits, na przykład IBAN i numer VAT. |
 
-> Dla faktur w profilu EN 16931 lub EXTENDED reguły specyficzne dla XRechnung są pokazywane jako **ostrzeżenia**, a nie jako błędy.
+> Dla faktur w profilu EN 16931 lub EXTENDED reguły specyficzne dla XRechnung są pokazywane jako **ostrzeżenia**, a nie jako błędy. Dla MINIMUM, BASIC WL i BASIC naruszenia reguł biznesowych EN 16931 pojawiają się jako ostrzeżenia. Błędy struktury XML nadal mogą zatrzymać fakturę.
 
 ## Wyniki
 

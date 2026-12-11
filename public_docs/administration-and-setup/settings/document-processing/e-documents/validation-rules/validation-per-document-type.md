@@ -15,11 +15,19 @@ Tabela ma cztery kolumny: **Typ Dokumentu**, **Włączony**, **Bloking** i **Akc
 | Przełącznik | Co robi |
 | ----------- | ------- |
 | **Włączony** | DocBits waliduje każdą przychodzącą e-fakturę tego typu dokumentu i zapisuje [raport walidacyjny](validation-report.md). |
-| **Bloking** | Wynik będący błędem zatrzymuje dokument. Dokument dostaje status **Błąd**. Gdy blokowanie jest wyłączone, DocBits zapisuje raport, a dokument przechodzi dalej. **Bloking** możesz włączyć tylko wtedy, gdy włączony jest **Włączony**. |
+| **Bloking** | Błąd reguły biznesowej zatrzymuje przetwarzanie. Same ostrzeżenia go nie blokują. |
 
 Oba przełączniki pokazują **Włączony** lub **Wyłączony**. Kolumna **Akceptowane Wersje I Profile** pokazuje akceptowane wersje XRechnung i profile ZUGFeRD / Factur-X obowiązujące dla typu dokumentu, ustawione na stronie [Konfiguracja walidacji i akceptowane wersje](validation-setup.md). Jeśli typ dokumentu ma ustawienia dla podtypów, tabela pokazuje obok niego uwagę „Ustawienia podtypu zastępują tę zasadę.".
 
-Kiedy zmieniać: włącz **Włączony** dla typów dokumentów, które regularnie przychodzą jako e-faktury. Włącz **Bloking**, gdy ufasz regułom i chcesz zatrzymywać nieprawidłowe faktury, zanim trafią do Twojego procesu. Ryzyko **Bloking**: faktury z błędem nie są przetwarzane, dopóki nie zostaną poprawione lub odrzucone, więc jeśli nie masz pewności, zacznij z wyłączonym **Bloking** (zobacz **Migracja / Testowanie** w kreatorze konfiguracji).
+Przykład dotyczy XRechnung, w której brakuje tylko numeru referencyjnego nabywcy (`BR-DE-15`). Jeśli wynik zależy od podtypu, sprawdź najpierw ustawienia tego podtypu.
+
+| Walidacja | Blokada | Wynik |
+| --- | --- | --- |
+| Nie | Nie | DocBits pomija walidację e-faktury. |
+| Tak | Nie | Raport zawiera błąd, a faktura przechodzi dalej. |
+| Tak | Tak | Błąd reguły biznesowej zatrzymuje przetwarzanie. Same ostrzeżenia go nie blokują. |
+
+[Dwanaście pytań w kreatorze walidacji](validation-questions.md)
 
 ## Zmiana ustawienia
 

@@ -2,7 +2,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/pl.mp4" %}
 
-Strona **Walidacja e-faktury** steruje tym, jak DocBits waliduje przychodzące e-faktury, tak aby faktury łamiące standard nie trafiały niezauważone do procesu księgowania. Opiera się na oficjalnym zestawie reguł **KoSIT XRechnung + ZUGFeRD** oraz dodatkowych kontrolach DocBits i pozwala dostosować poziom ważności każdej reguły dla Twojej organizacji. Otwórz ją w **Ustawienia → Przetwarzanie dokumentów → Dokumenty elektroniczne → Walidacja e-faktury** (wcześniej _Validation Rules_). Grupa **Dokumenty elektroniczne** w menu bocznym zawiera także **Akcje** oraz **Mapowanie kodów podatkowych**.
+Jeśli raport zawiera błąd, a faktura przechodzi dalej, sprawdź ustawienie blokady dla danego typu dokumentu. Gdy blokada jest wyłączona, DocBits zapisuje błąd i kontynuuje przetwarzanie.
+
+[Walidacja dla każdego typu dokumentu](validation-per-document-type.md) · [Kody w raporcie walidacyjnym](validation-findings.md)
+
+## Sprawdzanie e-faktur według reguł KoSIT
+
+W przypadku XRechnung DocBits sprawdza XML w formacie UBL lub CII według schematów i reguł [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung). Oprócz europejskiej normy EN 16931 obowiązują wymogi niemieckie, m.in. numer referencyjny nabywcy (`BR-DE-15`).
+
+W przypadku ZUGFeRD i Factur-X DocBits sprawdza również format PDF i sposób osadzenia pliku XML. Skan PDF bez danych faktury w XML trafia do zwykłego przetwarzania PDF. Organizacja może też określić zasady kontroli numerów IBAN i zaokrągleń.
+
+**Ustawienia → Przetwarzanie dokumentów → Dokumenty elektroniczne → Walidacja e-faktury**
+
+Przed włączeniem blokady porównaj w środowisku testowym raporty dla poprawnej faktury i jej kopii z błędem. Na czas próby wyłącz powiadomienia dla dostawcy. Sprawdź wersję zastosowanych reguł.
+
+[Dwanaście pytań w kreatorze walidacji](validation-questions.md) · [Routing powiadomień](../notification-routing.md)
+
+Gdy pojawi się `BR-CO-26`, odszukaj identyfikator sprzedawcy w XML. Jeśli widnieje tylko na PDF, poproś dostawcę o dodanie go do XML i ponowne przesłanie faktury.
+
+[Raport walidacyjny](validation-report.md)
 
 Strona ma dwie zakładki: **Zasady i polityka** (wszystkie ustawienia) oraz **Dziennik zmian** (kto co zmienił). Te ustawienia mogą zmieniać tylko administratorzy organizacji.
 

@@ -18,8 +18,12 @@ Przejdź do **Ustawienia → Przetwarzanie dokumentów → Typy dokumentów**, w
 
 <figure><img src="../../../../.gitbook/assets/einvoice-enable-toggle-pl.png" alt="Przełączniki walidacji e-faktur przy typie dokumentu Faktura"><figcaption><p>Włącz lub wyłącz walidację e-faktur dla każdego typu dokumentu, z opcjonalnym powiadomieniem dostawcy</p></figcaption></figure>
 
-* **Waliduj przychodzące e-faktury** — przełącznik główny. Gdy jest **włączony**, każda przesłana faktura jest sprawdzana według oficjalnych reguł XRechnung (zestaw reguł KoSIT), wymagań formatu PDF/A-3 dla osadzonego pliku faktury oraz kontroli numeru IBAN i numeru VAT, z poziomami ważności ustawionymi na stronie [Walidacja e-faktur](validation-rules/). Nieprawidłowe faktury są blokowane. Gdy jest **wyłączony**, faktury całkowicie pomijają walidację e-faktur, a strony Walidacja e-faktur i Routing powiadomień nie mają żadnego efektu.
-* **Powiadom dostawcę o odrzuceniu** — pojawia się po włączeniu walidacji. Gdy jest **włączony**, odrzucona faktura wyzwala e-mail do dostawcy z listą brakujących lub nieprawidłowych pól, aby mógł wystawić ją ponownie. To, kto otrzymuje i obsługuje każdy wynik, konfiguruje się na stronie [Routing powiadomień](notification-routing.md).
+* **Waliduj przychodzące e-faktury**
+
+  Jeśli raport zawiera błąd, a faktura przechodzi dalej, sprawdź ustawienie blokady dla danego typu dokumentu. Gdy blokada jest wyłączona, DocBits zapisuje błąd i kontynuuje przetwarzanie. [Sprawdzanie e-faktur według reguł KoSIT](validation-rules/)
+* **Powiadom dostawcę o odrzuceniu**
+
+  Sprawdź tę opcję również przy wyłączonej blokadzie. W sekcji **Akcje** wybierz agenta dla danego zgłoszenia. Ręczne odrzucenie zapisuje przyczynę bez wysyłania wiadomości. Zanim napiszesz do dostawcy, sprawdź, czy automatyczna walidacja uruchomiła już powiadomienie. [Routing powiadomień](notification-routing.md)
 
 > Opisany tu przełącznik jest dostępny dla typu dokumentu **Faktura**. Tabela [Walidacja dla każdego typu dokumentu](validation-rules/validation-per-document-type.md) na stronie Walidacja e-faktur pokazuje status walidacji dla każdego typu dokumentu i pozwala administratorom zdecydować także, czy nieudana kontrola blokuje dokument.
 

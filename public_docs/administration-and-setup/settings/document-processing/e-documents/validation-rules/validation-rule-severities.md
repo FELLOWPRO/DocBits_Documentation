@@ -31,11 +31,11 @@ Wählen Sie im Dropdown **Schweregrad** der Regel einen neuen Wert. Die Optionen
 Der rote Link **Alle Regelanpassungen zurücksetzen (n)** über der Tabelle setzt jede geänderte Regel auf ihren Standard zurück. `n` ist die Anzahl der Regeln, die Sie geändert haben. Nutzen Sie ihn, wenn die Einstellungen unübersichtlich geworden sind. Entfernte Anpassungen erscheinen im [Änderungsprotokoll](validation-change-log.md) mit der Aktion **Regelanpassung entfernt**.
 
 {% hint style="warning" %}
-Stufen Sie eine Regel nur herab, wenn Sie sicher sind, dass der Befund für Ihren Prozess harmlos ist. Die Regeln stammen aus den offiziellen Standards. Wenn Sie den Schweregrad einer Regel senken, werden Rechnungen akzeptiert, die gegen den Standard verstoßen; das kann relevant sein, wenn die Rechnung rechtlich gültig sein muss, zum Beispiel für steuerliche Zwecke.
+Eine herabgestufte Regel kann dazu führen, dass eine Rechnung trotz eines Verstoßes weiterläuft. Prüfen Sie die Anforderung mit dem zuständigen Fachbereich, bevor Sie die Regel ändern.
 {% endhint %}
 
 ## Bedeutung der Schweregrade
 
 Die Bedeutung von **Kritischer Fehler**, **Fehler**, **Warnung** und **Hinweis** ist unter [Validierungs-Setup und akzeptierte Versionen](validation-setup.md#schweregrade) und in der Karte **Was bedeuten diese Schweregrade?** auf der Seite erklärt. Ein geänderter Schweregrad erscheint außerdem im [Prüfbericht](validation-report.md) in der Spalte **Ihre Organisation**.
 
-Hinweis: Wenn Sie den Setup-Assistenten erneut ausführen, [ersetzt er alle manuellen Schweregrad-Änderungen](validation-setup.md#validierungs-setup).
+Der [Setup-Assistent](validation-setup.md) behält manuell geänderte Schweregrade bei. Soll eine einzelne Regel wieder ihren Standard verwenden, wählen Sie für diese Regel den angezeigten Standardwert.

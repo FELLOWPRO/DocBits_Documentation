@@ -1,5 +1,7 @@
 # E-Rechnungs-Beispiele
 
+Wie DocBits die Rechnung prüft und wann ein Fehler die Verarbeitung stoppt, lesen Sie unter [E-Rechnungs-Prüfung mit KoSIT-Regeln](../../../../document-processing/e-documents/validation-rules/README.md).
+
 Diese Seite zeigt, wie eine E-Rechnung aussieht, nachdem DocBits sie verarbeitet und in die Zielsysteme exportiert hat: das Dokumentenmanagementsystem (IDM), Infor ERP / SAP und Infor M3. Zu jedem Format unten gibt es eine Beispieleingabedatei zum Herunterladen und Screenshots des Ergebnisses. Die Screenshots sind historische Beispiele aus den externen Systemen; Oberflächensprache und Layout können von Ihrer Installation abweichen, und Ihre eigenen Felder hängen von Ihrer Exportkonfiguration ab. Die Feldzuordnung der XRechnung-CII-Formate finden Sie in der [XRechnung-Übersicht](../xrechnung/README.md).
 
 {% embed url="https://youtu.be/li8KjWO18eU" %}

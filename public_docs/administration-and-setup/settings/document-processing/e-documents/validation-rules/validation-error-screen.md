@@ -1,12 +1,9 @@
 # Die Fehleransicht einer abgelehnten E-Rechnung
 
-Diese Seite richtet sich an alle, die Rechnungen bearbeiten; Administratoren sehen hier, was ihre Benutzer sehen, wenn eine Prüfung fehlschlägt. Sie gehört hierher, weil ihr Inhalt von den Validierungseinstellungen des Dokumenttyps abhängt.
+Öffnen Sie die Rechnung im Dashboard und lesen Sie den Code auf der rechten Seite. Er hilft Ihnen zu entscheiden, ob der Lieferant die Rechnung ändern muss oder ob DocBits die Prüfung nicht abschließen konnte.
 
-Wenn Sie eine fehlerhafte E-Rechnung hochladen, geht sie in DocBits nicht verloren. Das Dokument erhält den Status **Fehler**, und die Fehleransicht sagt Ihnen, was falsch ist, wo und was Sie als Nächstes tun können. Diese Seite zeigt zwei Beispiele: eine XML-Datei, die nicht wohlgeformt ist, und eine Rechnung, die gegen eine Geschäftsregel verstößt.
 
-> Eine Rechnung erhält den Status **Fehler** nur, wenn die Prüfung für ihren Dokumenttyp **eingeschaltet** und **blockierend** ist. Siehe [Prüfung je Dokumenttyp](validation-per-document-type.md).
-
-Eine E-Rechnung, die der Validator zurückgewiesen hat, trägt ihren eigenen E-Rechnungs-Validierungsstatus anstelle eines einfachen **Fehler**. Das Statusabzeichen im Dashboard ergänzt einen Tooltip, der den Grund für den Stopp des Dokuments nennt, sodass Sie eine zurückgewiesene Rechnung beim Filtern der Dokumentliste von anderen Fehlern unterscheiden können. Die Fehleransicht und der Bericht unten sind in beiden Fällen gleich.
+Eine fachlich zurückgewiesene Rechnung hat einen eigenen E-Rechnungsstatus. Im Dashboard sehen Sie den Grund, wenn Sie den Mauszeiger über das Statussymbol bewegen. Ob die Prüfung die Verarbeitung anhält, hängt von den [Einstellungen des Dokumenttyps](validation-per-document-type.md) ab.
 
 ## Beispiel 1: Die XML-Datei ist beschädigt
 
@@ -17,7 +14,7 @@ Ein Lieferant sendet eine XML-Datei, in der ein schließendes Tag nicht zum öff
 Die Ansicht hat zwei Seiten:
 
 * **Links: die XML-Datei.** DocBits zeigt die Datei mit Zeilennummern. Die Zeile mit dem Problem ist rot markiert. Mit den Schaltflächen über der Datei kopieren Sie das XML oder öffnen es in einem neuen Tab.
-* **Rechts: die Erklärung.** Die Karte **Abgelehnt durch** nennt die Prüfung, die die Datei gestoppt hat (hier **L1 · XML-Wohlgeformtheit**), und den Regelcode (hier `XML-PARSE`). Darunter sehen Sie einen Titel in verständlicher Sprache (_XML ist nicht wohlgeformt_), eine kurze Erklärung und den Block **Nächster Schritt**.
+* **Rechts** sehen Sie `XML-PARSE` und die betroffene Prüfung. Das XML ließ sich nicht lesen. Die Geschäftsregeln konnten daher nicht laufen.
 
 Wählen Sie **Validierungs-Details anzeigen**, um den vollständigen [Prüfbericht](validation-report.md) zu öffnen.
 
@@ -37,11 +34,10 @@ Hier nennt die Karte die Ebene **L3 · Geschäftsregeln** und den Code `BR-CO-26
 
 Nicht jeder Fehler ist eine Zurückweisung. Kann der Validator die Datei überhaupt nicht lesen, beginnt die Meldung mit _could not check this document_ (die Meldung erscheint in der Oberfläche auf Englisch) und nennt die Prüfung, an der sie gestoppt ist, zum Beispiel `XML-PARSE` bei einer beschädigten XML-Datei oder `PDF-UNREADABLE` bei einem PDF, das sich nicht öffnen lässt. DocBits zeigt dieselbe Erklärungskarte wie bei einer zurückgewiesenen Rechnung, mit dem Namen der Prüfung, dem Code und der technischen Meldung.
 
-Das ist ein technischer Fehlschlag, kein Urteil über die Rechnung:
+Bei einem technischen Abbruch bleibt die fachliche Prüfung offen.
 
-* DocBits markiert das Dokument nicht als zurückgewiesen.
-* Ein Neustart kann gelingen, weil die Ursache im Lesen der Datei liegen kann. Wählen Sie **Verarbeitung neu starten**, bevor Sie den Absender um eine neue Rechnung bitten.
-* Erscheint nach einem Neustart derselbe Code erneut, senden Sie die Datei und den Code an Ihren Administrator.
+* Ist ein XML-Tag beschädigt, bitten Sie den Absender um eine korrigierte Datei. Ein Neustart kann den Inhalt nicht reparieren.
+* Lässt sich die Datei öffnen und vermuten Sie eine vorübergehende Störung, wählen Sie **Verarbeitung neu starten**. Tritt der Fehler erneut auf, geben Sie Ihrer Administration den [Fehlercode](validation-findings.md) und den Prüfzeitpunkt.
 
 ## Die Next-step-Box und die Schaltflächen
 
@@ -60,8 +56,8 @@ Wählen Sie **Technische Details anzeigen** auf der Karte, um die technischen Ro
 
 ## Was Sie als Nächstes tun
 
-* **Fehler:** Bitten Sie den Absender um eine korrigierte Rechnung oder [lehnen Sie das Dokument ab](validation-next-step-and-reject.md). Eine korrigierte Rechnung ist ein neues Dokument.
-* **Nur Warnungen:** Das Dokument ist nicht blockiert. Sie können fortfahren.
+* Bei einem fachlichen Fehler bitten Sie um eine korrigierte Rechnung oder [lehnen das Dokument ab](validation-next-step-and-reject.md).
+* Warnungen allein blockieren die Rechnung nicht. Prüfen Sie vor der Freigabe, ob eine Warnung auf ein fehlendes Regelwerk hinweist.
 
 ## Verwandte Seiten
 

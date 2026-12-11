@@ -2,11 +2,15 @@
 
 <figure><img src="../../../../.gitbook/assets/edoc-notification-routing-20261207-de.png" alt="Seite Benachrichtigungs-Routing mit den fünf Routing-Regeln, dem eingeklappten Bereich Erweitert und den Karten der verfügbaren Agenten"><figcaption><p>Benachrichtigungs-Routing: Routen, der Bereich Erweitert und die verfügbaren Agenten.</p></figcaption></figure>
 
-Wenn eine eingehende E-Rechnung die Validierung nicht besteht, kann DocBits den Lieferanten über das Problem benachrichtigen. Mit dem **Benachrichtigungsrouting** legen Sie fest, welcher Benachrichtigungs-Agent (ein KI-Workforce-Agent, der die Nachricht vorbereitet) welche Art von Befund bearbeitet, sodass zum Beispiel Bankdaten-Probleme und USt-ID-Probleme jeweils eine passende Nachricht erhalten.
+Wenn der Prüfbericht mehrere Fehler enthält, hängt die Zahl der Benachrichtigungen davon ab, welche Agenten die Fehler bearbeiten.
 
 Öffnen Sie die Seite unter **Einstellungen** → **Dokumentenverarbeitung** → **E-Dokumente** → **Aktionen** (der Seitentitel lautet **Benachrichtigungs-Routing**). Sie wirkt nur, wenn **Eingehende E-Rechnungen validieren** und **Lieferant bei Ablehnung benachrichtigen** in den [E-Dokumente-Einstellungen](README.md) eingeschaltet sind.
 
-Jeder blockierende Befund (Schweregrad Fehler oder Fatal) löst genau einen Agenten aus: denjenigen, dessen Befund-Code-Präfix am genauesten übereinstimmt (das längste passende Präfix). Ein Befund mit dem Code `BR-DE-15` wird zum Beispiel von der Route für **Deutsche Geschäftsregeln** (Präfix `BR-DE-`) bearbeitet. Ein Befund, der zu keiner Route passt, geht an den Standard-Agenten für Lieferantenbenachrichtigungen; Organisationen, die nichts konfigurieren, behalten damit die standardmäßige Lieferanten-E-Mail.
+DocBits sucht für jeden Fehler oder kritischen Fehler das längste passende Code-Präfix. Eine Regel für `BR-DE-15` hat Vorrang vor `BR-DE-`. Ohne Treffer übernimmt der Standard-Agent.
+
+Pro Prüflauf erhält jeder ausgewählte Agent höchstens einen Auftrag. Drei IBAN-Fehler, die alle beim Banking Bot landen, ergeben einen Auftrag. Kommt ein Steuerfehler für den Tax Bot hinzu, erhält dieser einen eigenen Auftrag.
+
+Prüfen Sie die Benachrichtigung auch dann, wenn **Blockierend** aus ist. Im Modus **Nur protokollieren** entfällt die Nachricht. Die [manuelle Ablehnung](validation-rules/validation-next-step-and-reject.md) versendet selbst keine E-Mail.
 
 ## Benachrichtigungs-Routen
 
@@ -14,10 +18,10 @@ Legen Sie fest, wer welche Art von Rechnungsproblem bearbeitet. Alles, was nicht
 
 | Route | Code-Präfix | Abgedeckte Befunde |
 | --- | --- | --- |
-| **Kolumbianische Geschäftsregeln** | `BR-CO-` | Befunde zu Geschäftsregeln mit dem Präfix `BR-CO-`. |
+| **Geschäftsregeln der EN 16931** | `BR-CO-` | Beispielsweise verlangt [BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/) eine Kennung des Verkäufers. |
 | **Deutsche Geschäftsregeln** | `BR-DE-` | Befunde zu den deutschen XRechnung-Geschäftsregeln. |
 | **IBAN-/Bankverbindungs-Prüfungen** | `VAL-IBAN-` | Befunde zu Zahlungsdaten (IBAN-Prüfsumme, Länge, Land). |
-| **USt-ID-Prüfungen** | `VAL-VAT-` | Befunde zum Format der USt-IdNr. bzw. Steuer-ID. |
+| **Umsatzsteuer** | `VAL-VAT-` | Befunde zu Steuerangaben, etwa einer ausgeschlossenen Reverse-Charge-Rechnung. |
 | **Alles andere** | `*` | Der Standard-Rückfall für alles, was oben nicht zutrifft. |
 
 Wählen Sie für jede Route den bearbeitenden Agenten aus dem Dropdown.

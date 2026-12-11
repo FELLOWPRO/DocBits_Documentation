@@ -14,24 +14,35 @@ Administratoren können Company Brain unter **Einstellungen → Module → Dokum
 
 Ist der Wissensgraph aktiviert, zeigt er beispielsweise, welcher Lieferant zu einem Artikel gehört und welche Zertifikate dafür vorliegen. Das Team kann diese Unterlagen in einer Wissensbasis bündeln und einem Agenten für wiederkehrende Prüfungen zuweisen. Administratoren legen die verfügbaren Modelle und Funktionen fest. Web App 11.55.6 enthält die Company-Brain-Oberfläche 0.10.23. Die Serviceübersicht weist keine eigene Serverversion für Company Brain aus.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Eine Wissensdatenbank einrichten](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Chat mit Quellen](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Auftragseingang
+
+Mit dem Auftragseingang (Order Intake) bereitet DocBits Kundenaufträge aus E-Mails oder eingefügtem Text als Verkaufsaufträge zur Prüfung vor. DocBits gleicht jede Position mit dem Artikelstamm ab. Bestellt ein Kunde „zwei Filter“ ohne Artikelnummer, können Sie die Vorschläge vergleichen und vor der Freigabe den richtigen Filter auswählen. Bei E-Mail-Aufträgen können Sie direkt beim Kunden nachfragen.
+
+Die Organisation benötigt **AI Workforce**. Administratoren vergeben die Zugriffsrechte und richten einen aktiven Export für **Sales Order (Order Intake)** ein. PDF-Aufträge werden derzeit nicht unterstützt.
+
+Auf der Sandbox wurde ein erfolgreicher Export nach **Infor M3** bestätigt. Die Verarbeitung eingefügter Auftragstexte kann noch hängen bleiben. Die Korrektur muss auf der Sandbox geprüft werden. Weitere ERP-Ziele sind noch offen.
+
+[Auftragseingang](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Aktivieren](../../end-user-and-partner-section/end-user-section/order-intake.md#aktivieren) · [Einen neuen Auftrag prüfen](../../end-user-and-partner-section/end-user-section/order-intake.md#einen-neuen-auftrag-prufen) · [ERP-Export einrichten (Administratoren)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-einrichten-administratoren)
 
 ### Vom Touchless-Bericht zu den betroffenen Belegen
 
 Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokumenttyp ein und öffnen Sie **Dokumente**. Im Seitenbereich bleiben Grund, betroffener Bereich, Anzahl und Filter sichtbar. Über die Lieferantensuche erkennen Sie, ob dasselbe Problem bei mehreren Belegen auftritt. Gibt es einen Änderungsvorschlag, zeigt die Detailansicht das Problem und eine Vorschau. Die Übernahme bearbeiteter Vorschläge ist noch in Prüfung.
 
+[Dashboard bedienen](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Änderungsvorschläge und Berichte](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Workflows, Rückfragen und Exporte
 
-* **Einen Workflow nachvollziehen.** Suchen Sie über die Dokument-ID im Protokoll und öffnen Sie es in einem eigenen Fenster. So bleibt das Dashboard sichtbar. An einer Workflow-Karte können Sie Hinweise für Kollegen hinterlegen. Das Speichern und erneute Öffnen der Notiz ist noch zu prüfen.
+* **Einen Workflow nachvollziehen.** Suchen Sie über die Dokument-ID im Protokoll und öffnen Sie es in einem eigenen Fenster. So bleibt das Dashboard sichtbar. An einer Workflow-Karte können Sie Hinweise für Kollegen hinterlegen. Das Speichern und erneute Öffnen der Notiz ist noch zu prüfen. [Workflow-Protokolle](../../administration-and-setup/workflow/workflow-logs.md)
 * **Laufende Workflows neu starten.** Wählen Sie im Dashboard einen oder mehrere Belege und anschließend die neu zu startenden Workflows aus. Die Qualitätssicherung hat den Auswahldialog geprüft. Ausführung, Berechtigungen und Protokollierung sind noch offen.
-* **Fehlende Angaben anfordern.** Mit *Pending Input* kann eine Person auf eine Rückfrage antworten, während der Beleg schreibgeschützt bleibt. Anschließend kehrt er zum Team zurück. Dieser Ablauf wurde auf der Sandbox geprüft. E-Mail-Zustellung, Erinnerung und Fristablauf sind noch offen.
+* **Fehlende Angaben anfordern.** Mit *Pending Input* kann eine Person auf eine Rückfrage antworten, während der Beleg schreibgeschützt bleibt. Anschließend kehrt er zum Team zurück. Dieser Ablauf wurde auf der Sandbox geprüft. E-Mail-Zustellung, Erinnerung und Fristablauf sind noch offen. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Fehlgeschlagenes Exportziel erneut beliefern.** Hat das Archiv den Beleg angenommen und das ERP ihn abgelehnt, soll die Wiederholung nur das ERP ansprechen. Die Änderung ist in den vorgesehenen Builds enthalten. Der durchgängige Test mit einem Teilfehler steht aus.
 
-### Bestellungen, E-Rechnungen und Auftragseingang
+### Bestellungen und E-Rechnungen
 
-* **Bestellpositionen prüfen.** PDF und Bestelldaten lassen sich nebeneinander unabhängig scrollen. Auf schmalen Bildschirmen steht das PDF über den Daten. Pro Dokumenttyp lässt sich die Auswahl auf abgleichbare Positionen beschränken und über „Alle anzeigen“ erweitern. Der Standardpfad ist geprüft. Für den aktivierten Filter fehlt der vollständige Durchlauf.
+* **Bestellpositionen prüfen.** PDF und Bestelldaten lassen sich nebeneinander unabhängig scrollen. Auf schmalen Bildschirmen steht das PDF über den Daten. Pro Dokumenttyp lässt sich die Auswahl auf abgleichbare Positionen beschränken und über „Alle anzeigen“ erweitern. Der Standardpfad ist geprüft. Für den aktivierten Filter fehlt der vollständige Durchlauf. [Dashboard für Bestellungen](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Herkunft eines Werts nachvollziehen.** Die Historie eines Kopffelds kann zeigen, wann Extraktion, Regel, Skript oder Stammdaten den Wert geliefert haben. Einzelne Abfolgen sind noch in Prüfung. Skripte können auf den Originalinhalt einer E-Rechnung zugreifen, auch auf Angaben, die in der Ansicht fehlen. Die Auswahl dieses Felds in den Regeleditoren ist noch in Prüfung.
-* **Aus Text einen Verkaufsauftrag erstellen.** DocNet übernimmt Auftragstext als Eingabe. Ein Export nach Infor M3 war auf der Sandbox erfolgreich. Weitere Abnahmefälle und andere ERP-Ziele sind offen.
 
 ## Verbesserungen
 
@@ -39,7 +50,7 @@ Im Layout-Editor lassen sich Änderungen rückgängig machen, wiederholen und in
 
 * **Layouts und Einstellungen.** Die Layoutübersicht öffnet ein bestehendes Layout, ohne ein neues anzulegen. Der Einstellungsassistent zeigt bei deaktivierten Einstellungen Zeitpunkt und Benutzer an, sofern diese Angaben in der Historie stehen.
 * **eDocs und E-Mail-Konten.** Elektronische Dokumentformate sind nach Ländern gruppiert. Für XML, JSON und PDF gibt es eine Vorschau. Bei OAuth-E-Mail-Konten lässt sich das Client Secret in der Bearbeitungsansicht ersetzen. Die Oberfläche wurde geprüft. Ein Import nach dem Austausch steht noch aus.
-* **Live Testing.** JSON-Testvorlagen lassen sich im angemeldeten Browser importieren. Ein Lauf kann auch über MCP starten. Nach Löschen, Rückgängig oder Umsortieren aufgezeichneter Schritte entsprechen die angezeigten Nummern dem Laufprotokoll.
+* **Live Testing.** JSON-Testvorlagen lassen sich im angemeldeten Browser importieren. Ein Lauf kann auch über MCP starten. Nach Löschen, Rückgängig oder Umsortieren aufgezeichneter Schritte entsprechen die angezeigten Nummern dem Laufprotokoll. [Templates](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Performance
 

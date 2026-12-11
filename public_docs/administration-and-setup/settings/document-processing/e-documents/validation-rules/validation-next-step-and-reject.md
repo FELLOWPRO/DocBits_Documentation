@@ -1,6 +1,6 @@
 # Następny krok i odrzucenie dokumentu
 
-Po przeczytaniu [raportu walidacyjnego](validation-report.md) raport podpowiada, co zrobić. Możesz też odrzucić dokument.
+Ręczne odrzucenie zapisuje przyczynę bez wysyłania wiadomości. Zanim napiszesz do dostawcy, sprawdź, czy automatyczna walidacja uruchomiła już powiadomienie. [Routing powiadomień](../notification-routing.md)
 
 ## Co zrobić dalej
 
@@ -10,8 +10,8 @@ Po przeczytaniu [raportu walidacyjnego](validation-report.md) raport podpowiada,
 
 | Wynik | Następny krok |
 | --- | --- |
-| Co najmniej jeden **błąd** | Poproś nadawcę o poprawioną fakturę albo odrzuć dokument. Poprawiona faktura to nowy dokument. |
-| Tylko **ostrzeżenia** | Możesz kontynuować pracę z dokumentem. |
+| Co najmniej jeden **błąd** | Po zmianie ustawień uruchom przetwarzanie ponownie. Jeśli dostawca poprawił fakturę, przetwórz nowy plik jako osobny dokument. |
+| Tylko **ostrzeżenia** | Jeżeli kontrola była niepełna, sprawdź kod, zanim poprosisz o poprawkę. Ostrzeżenie może oznaczać brak reguł. [Kody w raporcie walidacyjnym](validation-findings.md) |
 
 Przyciski na końcu raportu:
 

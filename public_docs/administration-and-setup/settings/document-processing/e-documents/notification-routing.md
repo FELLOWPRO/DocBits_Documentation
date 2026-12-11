@@ -6,7 +6,11 @@ Gdy przychodząca e-faktura nie przejdzie walidacji, DocBits może powiadomić d
 
 Otwórz go w **Ustawienia** → **Przetwarzanie dokumentów** → **Dokumenty elektroniczne** → **Akcje** (tytuł strony to **Agenci powiadomień dla pracowników AI**). Działa tylko wtedy, gdy w [ustawieniach Dokumentów elektronicznych](README.md) włączone są **Waliduj przychodzące e-faktury** oraz **Powiadom dostawcę o odrzuceniu**.
 
-Każdy blokujący wynik (poziom ważności błąd lub błąd krytyczny) uruchamia dokładnie jednego agenta: tego, którego prefiks kodu wyniku pasuje najdokładniej (najdłuższy pasujący prefiks). Na przykład wynik o kodzie `BR-DE-15` obsługuje trasa dla **niemieckich zasad biznesowych** (prefiks `BR-DE-`). Wynik, który nie pasuje do żadnej trasy, trafia do domyślnego agenta powiadomień dostawcy, dzięki czemu organizacje, które nic nie konfigurują, nadal wysyłają standardową wiadomość e-mail do dostawcy.
+DocBits wybiera najdłuższy pasujący prefiks. Na przykład `BR-DE-15` ma pierwszeństwo przed `BR-DE-`. Gdy nic nie pasuje, zgłoszenie trafia do domyślnego agenta. Trzy błędy IBAN przypisane temu samemu agentowi tworzą jedno zadanie na walidację. Błąd VAT przypisany innemu agentowi tworzy osobne zadanie.
+
+Odrzucenie włącza blokadę. Przy kontynuacji raport zachowuje błędy. Tryb samego rejestrowania zamienia je na ostrzeżenia, chyba że kontrola została przerwana. W tym trybie DocBits nie blokuje faktury i nie powiadamia dostawcy.
+
+Ręczne odrzucenie zapisuje przyczynę bez wysyłania wiadomości. Zanim napiszesz do dostawcy, sprawdź, czy automatyczna walidacja uruchomiła już powiadomienie. [Następny krok i odrzucenie dokumentu](validation-rules/validation-next-step-and-reject.md)
 
 ## Trasy powiadomień
 
@@ -14,10 +18,10 @@ Wybierz, kto obsługuje każdy rodzaj problemu z fakturą. Wszystko, co nie jest
 
 | Trasa | Prefiks kodu | Obsługiwane wyniki |
 | ----- | ------------ | ------------------ |
-| **Kolumbijskie zasady biznesowe** | `BR-CO-` | Wyniki reguł biznesowych z prefiksem `BR-CO-`. |
+| **Reguły biznesowe EN 16931** | `BR-CO-` | Identyfikacja sprzedawcy ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **Niemieckie zasady biznesowe** | `BR-DE-` | Wyniki niemieckich reguł biznesowych XRechnung. |
 | **IBAN / sprawdzanie rachunków bankowych** | `VAL-IBAN-` | Wyniki dotyczące danych płatności (suma kontrolna IBAN, długość, kraj). |
-| **Weryfikacja numeru VAT** | `VAL-VAT-` | Wyniki dotyczące formatu numeru VAT / identyfikatora podatkowego. |
+| **VAT** | `VAL-VAT-` | Obejmuje też ograniczenia dotyczące kategorii VAT. |
 | **Wszystko inne** | `*` | Domyślne przypisanie dla wszystkiego, co nie pasuje powyżej. |
 
 Dla każdej trasy wybierz obsługującego agenta z listy rozwijanej.

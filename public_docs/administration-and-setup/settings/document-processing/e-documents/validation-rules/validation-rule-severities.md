@@ -38,4 +38,4 @@ Obniżaj regułę tylko wtedy, gdy masz pewność, że wynik jest nieszkodliwy d
 
 Znaczenie poziomów **Błąd krytyczny**, **Błąd**, **Ostrzeżenie** i **Informacje** opisano na stronie [Konfiguracja walidacji i akceptowane wersje](validation-setup.md#poziomy-ważności) oraz na karcie **Co oznaczają te stopnie powagi?** na stronie. Zmieniony poziom ważności pojawia się też w [raporcie walidacyjnym](validation-report.md), w kolumnie **Your organisation**.
 
-Uwaga: ponowne uruchomienie kreatora konfiguracji [zastępuje wszystkie ręczne zmiany poziomów ważności](validation-setup.md#konfiguracja-walidacji).
+Kreator zachowuje ręcznie ustawione poziomy ważności. Przed zapisaniem sprawdź wersje, profile, blokadę i powiadomienia. Wcześniejsze raporty pozostają bez zmian. [Konfiguracja walidacji i akceptowane wersje](validation-setup.md)

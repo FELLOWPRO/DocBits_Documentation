@@ -8,21 +8,21 @@ Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 
 
 ## Qué ofrece la plantilla
 
-Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+Un administrador activa la plantilla de este sector en **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
 
 **Bases de conocimiento** (en ellas cargas tus documentos):
 
-* Bauverträge, Nachträge und Abnahmen
-* Baustelle, Sicherheit und Bautagebuch
-* Gebäude- und Energienachweise
+* Contratos de obra, órdenes de cambio y recepciones (alemán: Bauverträge, Nachträge und Abnahmen)
+* Obra, seguridad y diario de obra (alemán: Baustelle, Sicherheit und Bautagebuch)
+* Certificados de edificios y energéticos (alemán: Gebäude- und Energienachweise)
 
-**Asistentes** (eliges uno en Chat):
+**Agentes** (eliges uno en Chat):
 
-* Nachtrags- und Vertragsprüfer
-* Fristenwächter Bau
-* Eingangsrechnungs-Check Bau
+* Verificador de órdenes de cambio y contratos (alemán: Nachtrags- und Vertragsprüfer)
+* Control de plazos para construcción (alemán: Fristenwächter Bau)
+* Control de facturas recibidas para construcción (alemán: Eingangsrechnungs-Check Bau)
 
-Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+Los nombres y las descripciones vienen con la plantilla. Se crean en el idioma de la persona que la activa; aquí se muestra entre paréntesis el nombre en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
 
 ## Preguntas de ejemplo del conjunto de demostración
 

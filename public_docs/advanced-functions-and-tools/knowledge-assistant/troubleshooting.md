@@ -21,6 +21,7 @@ La mayoría de los problemas se resuelven con **Rebuild Document** (procesar de 
 | Síntoma | Causa (breve) | Acción |
 | --- | --- | --- |
 | La respuesta es «no está en los documentos» aunque conoces el documento | El documento todavía no está en Completed, se eliminó o el número de tu pregunta difiere. El asistente no confunde números parecidos. | Comprueba el estado, copia el número exactamente del documento y vuelve a preguntar. |
+| La respuesta dice que **no puede verificar** un número o un nombre impreso en el documento | El documento se indexó de forma incompleta, o la pregunta buscó en todas las bases de conocimiento en lugar de en la que contiene el documento. | Selecciona la base de conocimiento con **@**, elige después **Rebuild Document** y vuelve a preguntar. Consulta [Bases de conocimiento: qué se lee y cómo preguntar](knowledge-bases-and-search.md). |
 | Una pregunta de vigencia («¿Sigue vigente …?») acaba en «To be clarified» o «Not unambiguous» en lugar de Sí o No | El documento indica una fecha de validez caducada pero lleva él mismo la nota «valid». La respuesta se matiza entonces. | Añade: **«Responde con sí o no e indica la fecha de validez.»** Con esta formulación, el asistente dio un No claro con la fecha en los casos que comprobamos. |
 | Una respuesta no tiene ninguna referencia de fuente en la que se pueda hacer clic | En casos individuales poco frecuentes el valor era correcto pero faltaba la referencia. | Vuelve a preguntar o añade «Nombra la fuente.» Comprueba siempre el valor en el documento. |
 | El número de página de un documento largo está desplazado en una unidad | En una ejecución de prueba la respuesta dijo página 8; el pasaje estaba en la página 7. | Abre siempre la vista previa y confirma allí la página. |
@@ -32,8 +33,8 @@ La mayoría de los problemas se resuelven con **Rebuild Document** (procesar de 
 
 | Síntoma | Causa (breve) | Acción |
 | --- | --- | --- |
-| Falta la pestaña **Industry templates** en Settings | No eres administrador. Solo los administradores ven la pestaña. | Pide a tu administrador que active la plantilla. |
-| La plantilla está activada, pero faltan los asistentes en Chat | Has iniciado sesión en otra organización, o la plantilla se desactivó con **Switch off**. Las plantillas se aplican por organización; los asistentes desaparecen al desactivarlas, los documentos se conservan. | Comprueba la organización en la parte superior derecha y que la tarjeta de **Industry templates** muestre «On». |
+| Falta la pestaña **Organisation** con **Plantillas de la industria** en Ajustes | No eres administrador. Solo los administradores ven la pestaña. | Pide a tu administrador que active la plantilla. |
+| La plantilla está activada, pero faltan los agentes en Chat | Has iniciado sesión en otra organización, o la plantilla se desactivó con **Switch off**. Las plantillas se aplican por organización; los agentes desaparecen al desactivarlas, los documentos se conservan. | Comprueba la organización en la parte superior derecha y que la tarjeta de **Plantillas de la industria** muestre «On». |
 | No se ofrecen cargar, editar, eliminar ni descargar | Tu rol es Viewer. | Pide a tu administrador que cambie tu rol a Contributor. |
 
 ## Funcionamiento

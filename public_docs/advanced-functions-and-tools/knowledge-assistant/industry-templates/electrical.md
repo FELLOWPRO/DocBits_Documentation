@@ -8,21 +8,21 @@ Los ejemplos de esta página utilizan **datos de demostración inventados**: 30 
 
 ## Qué ofrece la plantilla
 
-Un administrador activa la plantilla de este sector en **Company Brain** → **Settings** → **Industry templates**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
+Un administrador activa la plantilla de este sector en **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Consulta [Tareas y dónde encontrarlas](../tasks-and-where-to-find-them.md#switch-on-an-industry-template-administrator). La tarjeta muestra entonces «On · 3 agents · 3 knowledge bases».
 
 **Bases de conocimiento** (en ellas cargas tus documentos):
 
-* Produktdokumentation und Konformität
-* Lieferanten und Zeugnisse
-* Service, Ersatzteile und Gewährleistung
+* Documentación de productos y conformidad (alemán: Produktdokumentation und Konformität)
+* Proveedores y certificados (alemán: Lieferanten und Zeugnisse)
+* Servicio, repuestos y garantía (alemán: Service, Ersatzteile und Gewährleistung)
 
-**Asistentes** (eliges uno en Chat):
+**Agentes** (eliges uno en Chat):
 
-* Konformitäts-Assistent
-* Rechnungsprüfer Industriegüter
-* Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge
+* Asistente de conformidad (alemán: Konformitäts-Assistent)
+* Verificador de facturas para bienes industriales (alemán: Rechnungsprüfer Industriegüter)
+* Informe semanal: certificados, declaraciones y contratos que caducan (alemán: Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge)
 
-Los nombres y las descripciones vienen con la plantilla y, por ahora, están en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
+Los nombres y las descripciones vienen con la plantilla. Se crean en el idioma de la persona que la activa; aquí se muestra entre paréntesis el nombre en alemán. Los mismos nombres aparecen en **Knowledge Base** y en la selección de agentes del Chat.
 
 ## Preguntas de ejemplo del conjunto de demostración
 

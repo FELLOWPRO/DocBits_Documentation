@@ -1,10 +1,10 @@
 # Tareas y dónde encontrarlas
 
-Todo empieza en el cliente de DocBits, en **Company Brain**. El menú de la izquierda muestra **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** y **Settings**. Haces preguntas en **Chat**, gestionas los documentos en **Knowledge Base** y un administrador activa las plantillas sectoriales en **Settings**. **Toolbox** y **Shared Space** no se tratan en esta documentación.
+Todo empieza en el cliente de DocBits, en **Company Brain**. Las pestañas de la parte superior muestran **Chat**, **Knowledge Base**, **Agents**, **Automations**, **Toolbox**, **Shared Space** y **Settings** (en la interfaz en español: **Chat**, **Base de conocimientos**, **Agentes**, **Automatizaciones**, **Herramientas**, **Espacio compartido** y **Ajustes**). Haces preguntas en **Chat**, gestionas los documentos en **Knowledge Base** y un administrador activa las plantillas sectoriales en **Settings**. **Toolbox** y **Shared Space** no se tratan en esta documentación.
 
-Las pantallas siguen el idioma de tu usuario de DocBits. Comprobamos inglés y alemán; los nombres que figuran a continuación son los ingleses, exactamente como aparecen en pantalla. Los nombres de las bases de conocimiento y de los asistentes que vienen con una plantilla sectorial están, por ahora, en alemán, también en la interfaz en inglés.
+Las pantallas siguen el idioma de tu usuario de DocBits. Comprobamos inglés y alemán; los nombres que figuran a continuación son los ingleses, exactamente como aparecen en pantalla. Los nombres de las bases de conocimiento y de los agentes de una plantilla sectorial se crean en el idioma de la persona que activa la plantilla (alemán o inglés) y después se conservan en ese idioma.
 
-<figure><img src="../../.gitbook/assets/ka-chat-start-en.png" alt="Menú de Company Brain con Chat, Knowledge Base, Agents, Automations, Toolbox, Shared Space y Settings, y el chat vacío con el campo de entrada y la selección de agente Quick Answer"><figcaption><p>El menú de Company Brain y un chat vacío. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-start-es.png" alt="Pestañas de Company Brain con Chat, Base de conocimientos, Agentes, Automatizaciones, Herramientas, Espacio compartido y Ajustes, y el chat vacío con el campo de entrada y la selección de agente Standard"><figcaption><p>Las pestañas de Company Brain y un chat vacío. La captura muestra la interfaz en español.</p></figcaption></figure>
 
 Columna de estado: **Disponible** funciona en nuestras pruebas. **Limitado** funciona con la limitación indicada. **No disponible** está desactivado deliberadamente o no se ofrece.
 
@@ -13,11 +13,11 @@ Columna de estado: **Disponible** funciona en nuestras pruebas. **Limitado** fun
 | Tarea | Ruta de clics | Qué ocurre | Estado |
 | --- | --- | --- | --- |
 | Activar Company Brain | Settings → Module → Document Integration → tarjeta **Company Brain** (administrador) | La entrada **Company Brain** aparece en el menú de la izquierda. | Disponible |
-| Activar la búsqueda web (opcional) | Settings → Module → Document Integration → tarjeta **Company Brain** → **Functions** → **Web search** (administrador) | El asistente puede buscar en internet público; de forma predeterminada, cada texto de búsqueda necesita tu confirmación. Consulta [Activar y controlar la búsqueda web](web-search-admin.md). | Limitado: mejor esfuerzo |
+| Activar la búsqueda web (opcional) | Company Brain → Ajustes → **Organisation** → **Functions** → **Web search** (administrador) | El asistente puede buscar en internet público; de forma predeterminada, cada texto de búsqueda necesita tu confirmación. Consulta [Activar y controlar la búsqueda web](web-search-admin.md). | Limitado: mejor esfuerzo |
 | Usar la búsqueda web en una pregunta | Company Brain → Chat → agente **Smart Reasoning** → haz una pregunta que requiera información pública | El asistente propone un texto de búsqueda; lo confirmas con **Send**, salvo que tu administrador haya desactivado la confirmación. Consulta [Usar la búsqueda web en el asistente](web-search-use.md). | Limitado: mejor esfuerzo |
-| Activar una plantilla sectorial | Company Brain → Settings → **Industry templates** (administrador) | Se crean tres bases de conocimiento y tres asistentes. | Disponible |
-| Activar la conciliación de unidades de medida (opcional) | Settings → Module → Document Integration → tarjeta **Company Brain** → **Functions** → **Unit of measure reconcile** (administrador) | El asistente puede explicar las diferencias de unidad, tamaño de envase, cantidad y precio de una sola factura frente al pedido, la recepción de mercancías y el conocimiento de embarque. Consulta [Configurar la conciliación de unidades de medida](uom-reconcile-setup.md). | Limitado: una factura por pregunta, solo lectura |
-| Activar los tiempos de procesamiento de facturas (opcional) | Settings → Module → Document Integration → tarjeta **Company Brain** → **Functions** → **Invoice processing times** (administrador) | El asistente puede explicar paso a paso el tiempo de procesamiento de una sola factura. Consulta [Configurar los tiempos de procesamiento de facturas](invoice-processing-times-setup.md). | Limitado: una factura por pregunta |
+| Activar una plantilla sectorial | Company Brain → Ajustes → **Organisation** → **Plantillas de la industria** (administrador) | Se crean tres bases de conocimiento y tres agentes. | Disponible |
+| Activar la conciliación de unidades de medida (opcional) | Company Brain → Ajustes → **Organisation** → **Functions** → **Unit of measure reconcile** (administrador) | El asistente puede explicar las diferencias de unidad, tamaño de envase, cantidad y precio de una sola factura frente al pedido, la recepción de mercancías y el conocimiento de embarque. Consulta [Configurar la conciliación de unidades de medida](uom-reconcile-setup.md). | Limitado: una factura por pregunta, solo lectura |
+| Activar los tiempos de procesamiento de facturas (opcional) | Company Brain → Ajustes → **Organisation** → **Functions** → **Invoice processing times** (administrador) | El asistente puede explicar paso a paso el tiempo de procesamiento de una sola factura. Consulta [Configurar los tiempos de procesamiento de facturas](invoice-processing-times-setup.md). | Limitado: una factura por pregunta |
 | Preguntar por qué una factura se pagó tarde | Company Brain → Chat → agente **Smart Reasoning** → pregunta con el número de factura o el ID de documento | Obtienes los días de cada paso. Consulta [Solicitar en el chat una explicación de los tiempos de procesamiento de facturas](invoice-processing-times.md). | Limitado: sin importes, sin evaluación de muchas facturas |
 | Preguntar por qué no coinciden las cantidades o unidades de una factura | Company Brain → Chat → agente **Smart Reasoning** → pregunta con el número de factura, el nombre de archivo o el ID de documento | Obtienes los documentos por línea, el factor de conversión con su fuente y la tolerancia. Consulta [Solicitar en el chat una explicación de las diferencias en unidades de medida](uom-reconcile.md). | Limitado: una factura por pregunta, sin cambios en los factores |
 | Hacer una pregunta | Company Brain → Chat → elige un agente debajo del campo de entrada → escribe la pregunta | Obtienes una respuesta con una referencia de fuente. | Disponible |
@@ -59,15 +59,15 @@ Si falta la entrada **Company Brain** en el menú de la izquierda, el módulo no
 
 ## Activar una plantilla sectorial (administrador)
 
-Abre **Company Brain** → **Settings** → **Industry templates**. Existen plantillas para Construction, Chemicals, Electrical, Trade, Food, Life sciences, Mechanical engineering y Transport. Consulta [Plantillas sectoriales](industry-templates/README.md) para saber qué ofrece cada una.
+Abre **Company Brain** → **Ajustes** → **Organisation** → **Plantillas de la industria**. Existen plantillas para Construcción, Productos químicos, Eléctrico, Comercio, Alimento, Ciencias de la vida, Ingeniería mecánica, Jurídico y contratos (Legal and contracts) y Transporte. Consulta [Plantillas sectoriales](industry-templates/README.md) para saber qué ofrece cada una.
 
-<figure><img src="../../.gitbook/assets/ka-industry-templates-en.png" alt="Company Brain Settings, pestaña Industry templates: ocho tarjetas, cada una marcada como On, con 3 agentes y 3 bases de conocimiento y un botón Switch off"><figcaption><p>La pestaña Industry templates con las ocho plantillas activadas. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-templates-es.png" alt="Company Brain Ajustes, sección Plantillas de la industria: nueve tarjetas con 3 agentes y 3 bases de conocimiento y un botón Encender"><figcaption><p>La sección Plantillas de la industria con las nueve plantillas. En la captura todas están todavía apagadas.</p></figcaption></figure>
 
 1. Abre la tarjeta de tu sector y actívala. La tarjeta muestra entonces «On» y «3 agents · 3 knowledge bases».
 2. Carga documentos en las bases de conocimiento.
-3. Para desactivarla, elige **Switch off**. Los asistentes desaparecen; las bases de conocimiento y los documentos se conservan. Al volver a activarla no se crean duplicados.
+3. Para desactivarla, elige **Switch off**. Los agentes desaparecen; las bases de conocimiento y los documentos se conservan. Al volver a activarla no se crean duplicados.
 
-Solo los administradores ven la pestaña **Industry templates**. Los miembros sin derechos de administrador usan el Chat y los asistentes existentes. **Settings** contiene además las pestañas **Assistant**, **Chat history**, **Memory** y **Models**; no se tratan aquí.
+Solo los administradores ven la pestaña **Organisation** con **Plantillas de la industria**. Los miembros sin derechos de administrador usan el Chat y los agentes existentes. **Settings** contiene además las pestañas **Assistant**, **Chat history**, **Memory** y **Models**; no se tratan aquí.
 
 <a href="#ask-a-question-and-open-the-source" id="ask-a-question-and-open-the-source"></a>
 
@@ -75,11 +75,11 @@ Solo los administradores ven la pestaña **Industry templates**. Los miembros si
 
 Abre **Chat**. Debajo del campo de entrada, el botón muestra el agente seleccionado; **Quick Answer** es el predeterminado. Elige un agente en **Custom Agents** para usar un asistente de una plantilla sectorial. Las bases de conocimiento de ese asistente aparecen entonces como chips encima del campo de entrada. Escribe tu pregunta y envíala. [Elegir el agente adecuado](choose-the-right-agent.md) explica en qué se diferencian los agentes integrados.
 
-<figure><img src="../../.gitbook/assets/ka-agent-picker-en.png" alt="La selección de agente debajo de la entrada del chat con el encabezado Select Agent y la lista de Custom Agents"><figcaption><p>Elige un agente: primero los agentes integrados y después los agentes personalizados de tus plantillas. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-agent-picker-es.png" alt="La selección de agente debajo de la entrada del chat con el encabezado Seleccionar agente y la lista de agentes integrados y personalizados"><figcaption><p>Elige un agente: primero los agentes integrados y después los agentes personalizados de tus plantillas. La captura muestra la interfaz en español.</p></figcaption></figure>
 
 Cada respuesta con un lugar de origen muestra una referencia de fuente debajo del texto. Un clic abre la vista previa a la derecha. Muestra el documento, su base de conocimiento y la página donde se encontró la respuesta. PDF, PDF escaneados, Word, Markdown y texto mostraron en nuestras pruebas el lugar donde se encontró la respuesta.
 
-<figure><img src="../../.gitbook/assets/ka-chat-answer-en.png" alt="Respuesta del chat a una pregunta sobre una orden de cambio con la cantidad adicional y el precio unitario, y una referencia de fuente debajo del texto"><figcaption><p>Una respuesta con su referencia de fuente. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-chat-answer-es.png" alt="Respuesta del chat a una pregunta sobre una orden de cambio con la cantidad adicional y el precio unitario, y una referencia de fuente debajo del texto"><figcaption><p>Una respuesta con su referencia de fuente. La captura muestra la interfaz en español.</p></figcaption></figure>
 
 * **Excel:** el archivo se abre, pero la fila no aparece resaltada. La vista previa dice «Could not pinpoint the cited passage; the original is open».
 * **Imágenes y fotos:** la vista previa muestra la imagen. El texto que contiene no se confirma («exact text not confirmed»).
@@ -90,7 +90,7 @@ Cada respuesta con un lugar de origen muestra una referencia de fuente debajo de
 
 La base de conocimiento muestra sus documentos en una lista con nombre, etiquetas y estado. **Add Document** abre un menú con **Upload Document**, **Upload Folder** y **Online Edit**.
 
-<figure><img src="../../.gitbook/assets/ka-knowledge-base-list-en.png" alt="Lista de bases de conocimiento con una descripción y un recuento de documentos en cada tarjeta"><figcaption><p>Las bases de conocimiento de tu organización. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-es.png" alt="Lista de bases de conocimiento con una descripción y un recuento de documentos en cada tarjeta"><figcaption><p>Las bases de conocimiento de tu organización. La captura muestra la interfaz en español.</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista de documentos de una base de conocimiento con el menú Add Document abierto que muestra Upload Document, Upload Folder y Online Edit"><figcaption><p>El menú Add Document. La captura muestra la interfaz en inglés.</p></figcaption></figure>
 
@@ -180,15 +180,15 @@ Cada documento puede tener hasta 20 campos propios (se muestra como «20/20»). 
 ## Wiki, grafo de conocimiento y galería
 
 * **Gallery** (pestaña junto a **Documents**): muestra imágenes **incrustadas en documentos** (por ejemplo en PDF o Word), siempre que el procesamiento de imágenes esté activado. Las fotos cargadas por sí solas no aparecen allí; se leen mediante reconocimiento de texto y están disponibles para preguntas. Las descripciones de las imágenes estaban vacías en nuestras pruebas («No caption»).
-* **Wiki y grafo de conocimiento:** un asistente de grafo nombra, para un documento, los documentos relacionados con sus fuentes, por ejemplo qué informes se refieren a una carta de porte. Lo probamos en una base de conocimiento de demostración aparte, todavía no en las plantillas sectoriales. Considéralo construido, pero todavía no probado de extremo a extremo.
+* **Wiki y grafo de conocimiento:** el agente **Knowledge Graph Expert** nombra los documentos relacionados con sus fuentes, por ejemplo qué informes se refieren a una carta de porte. La plantilla sectorial Jurídico y contratos construye un grafo para su base de conocimiento **Contratos y adendas**. Consulta [Grafo de conocimiento](knowledge-graph.md).
 
 <a href="#weekly-overview-automations" id="weekly-overview-automations"></a>
 
 ## Resumen semanal (Automations)
 
-**Automations** enumera una programación semanal por plantilla sectorial («Every Mon at 07:00»). Cada programación comienza como **Paused**. El asistente que hay detrás recopila lo que está a punto de caducar según tus documentos, con el lugar de origen y una nota cuando falta una fecha. En nuestras pruebas, el resumen se ejecutó correctamente con inicio manual en los ocho sectores.
+**Automations** enumera una programación semanal por plantilla sectorial («Every Mon at 07:00»). Cada programación comienza como **Paused**. El asistente que hay detrás recopila lo que está a punto de caducar según tus documentos, con el lugar de origen y una nota cuando falta una fecha. En nuestras pruebas, el resumen se ejecutó correctamente con inicio manual en ocho de las nueve plantillas sectoriales.
 
-<figure><img src="../../.gitbook/assets/ka-automations-en.png" alt="Lista de Automations con ocho programaciones semanales, cada una Every Mon at 07:00 y marcada como Paused"><figcaption><p>Las programaciones semanales de las plantillas sectoriales, todas en pausa. La captura muestra la interfaz en inglés.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cb-automations-es.png" alt="Lista de Automatizaciones con programaciones semanales, cada una Cada lun a las 07:00 y marcada como Pausa"><figcaption><p>Las programaciones semanales de las plantillas sectoriales, todas en pausa. La captura muestra la interfaz en español.</p></figcaption></figure>
 
 Limitaciones: el resultado aparece en el historial del asistente; no hay entrega por correo electrónico. No probamos por separado el inicio desde la pantalla **Automations**. Comprobamos el resultado en cuanto a éxito y forma, no la corrección de cada línea.
 

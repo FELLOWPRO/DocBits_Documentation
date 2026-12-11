@@ -2,7 +2,7 @@
 
 Company Brain es una **herramienta de investigación con fuentes**. Encuentra lo que hay en tus documentos y muestra dónde. No sustituye ni la comprobación en la fuente ni una decisión profesional, jurídica o de aseguramiento de la calidad. Especialmente en química, ciencias de la vida y mercancías peligrosas: **abre la fuente y lee tú mismo el pasaje antes de cada decisión.**
 
-Nuestras pruebas utilizaron documentos de demostración inventados, breves y limpios (30 por sector, ocho sectores). La mayoría se ejecutó en una instalación de pruebas aparte en noviembre de 2026. En el entorno de desarrollo actual comprobamos además las pantallas, una pregunta de ejemplo con su vista previa de la fuente, las plantillas sectoriales y la lista de documentos. La eliminación de documentos, los roles, la separación de organizaciones y el procesamiento de las cargas no se volvieron a probar allí. Cómo funciona el asistente con tus documentos solo puede mostrarlo una prueba piloto con tus propios documentos.
+Nuestras pruebas utilizaron documentos de demostración inventados, breves y limpios (30 por sector en ocho sectores; diez contratos de prueba para Jurídico y contratos). La mayoría se ejecutó en una instalación de pruebas aparte en noviembre de 2026. En el entorno de desarrollo actual comprobamos además las pantallas, una pregunta de ejemplo con su vista previa de la fuente, las plantillas sectoriales y la lista de documentos. La eliminación de documentos, los roles, la separación de organizaciones y el procesamiento de las cargas no se volvieron a probar allí. Cómo funciona el asistente con tus documentos solo puede mostrarlo una prueba piloto con tus propios documentos.
 
 Etiquetas utilizadas a continuación:
 
@@ -95,9 +95,9 @@ Las preguntas sobre el lugar de procesamiento, el modelo de lenguaje utilizado y
 | En pantalla no se pueden mover documentos entre bases de conocimiento; entre carpetas de una misma base de conocimiento sí. | Known limitation |
 | La copia de una base de conocimiento tiene el mismo nombre que el original. | Known limitation |
 | Documentos de DocBits (facturas, albaranes, contratos) como fuente de conocimiento sin volver a cargarlos (**From DocBits**): la transferencia se verificó a través de la interfaz para desarrolladores y el panel de selección existe. No añadimos documentos mediante el panel. Todas las personas que pueden abrir la base de conocimiento pueden leer el contenido añadido. | Known limitation |
-| El resumen semanal (Automations) está desactivado de forma predeterminada, entrega su resultado en el historial del asistente y no envía ningún correo electrónico. En las pruebas se ejecutó con inicio manual en los ocho sectores. | Proven in test |
+| El resumen semanal (Automations) está desactivado de forma predeterminada, entrega su resultado en el historial del asistente y no envía ningún correo electrónico. En las pruebas se ejecutó con inicio manual en ocho de las nueve plantillas sectoriales. | Proven in test |
 | Las herramientas que requieren iniciar sesión en un servicio externo no permiten por ahora iniciar sesión en Company Brain. | Known limitation |
-| El Wiki y el grafo de conocimiento se probaron en una base de conocimiento de demostración aparte, no en las plantillas sectoriales. | Known limitation |
+| El grafo de conocimiento forma parte de la plantilla sectorial Jurídico y contratos. Se probó en bases de conocimiento de demostración aparte; los diez contratos de prueba de la plantilla tienen resultados esperados, pero todavía no una prueba de aceptación completa. | Known limitation |
 
 ## Tiempos de respuesta
 

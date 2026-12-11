@@ -1,6 +1,7 @@
 # Notatki do wydania
 
-**Dostępność NOVA N2611:** Wersja jest dostępna w środowisku testowym od **16 października 2026 r.** Wydanie produkcyjne jest planowane na **4 listopada 2026 r.**
+> **VESTA · Wydanie grudniowe V2612** · [16 grudnia 2026 r. · Planowane](vesta-release-16-december-2026.md)
+> W środowisku testowym od 8 grudnia 2026 r. Wdrożenie produkcyjne zaplanowano na środę 16 grudnia 2026 r.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/pl.mp4" %}
 
@@ -8,12 +9,13 @@
 
 Wybierz kanał wydania, aby zobaczyć zmiany dotyczące Twojego zespołu. **Cykl NOVA wprowadza nowe wydanie minor DocBits z dodatkowymi funkcjami dla klientów. Hotfixy VESTA ulepszają bieżącą wersję produkcyjną.** Zobacz [cykl życia wydania](../docbits-release-lifecycle-strategy.md), aby poznać dostępność i możliwość przełączania między kanałami.
 
-**Funkcje dostępne wcześniej w wersji beta VESTA są zawarte w środowisku testowym NOVA.** Wszystkie te funkcje należą do standardowego zestawu funkcji NOVA i można je przetestować przed planowanym wydaniem produkcyjnym. Staną się również standardowymi funkcjami VESTA wraz z [następną poprawką VESTA, planowaną na **18 listopada 2026 r.**](vesta-hotfix-18-november-2026.md).
+Od wydania V2611 wszystkie dotychczasowe funkcje beta VESTA należą do wersji standardowej. Administratorzy mogą je włączać w ustawieniach poszczególnych typów dokumentów. Funkcje te są również częścią NOVA. W środowisku testowym NOVA są dostępne od 16 października 2026 r.
 
 | Kanał wydania | Notatki do wydania | Zakres |
 | --- | --- | --- |
-| **NOVA Wydanie listopadowe N2611** | [Nowości dla klientów](nova-minor-release-4-november-2026.md) · **4 listopada 2026 r. (planowane)** | Wszystkie funkcje, które wcześniej były w wersji beta VESTA, plus nowe możliwości i rozszerzenia w porównaniu z VESTA R1.0.15. |
-| **VESTA Wydanie listopadowe V2611 (planowane)** | [18 listopada 2026 r. — V2611](vesta-hotfix-18-november-2026.md) | Wprowadza wszystkie funkcje, które wcześniej były w wersji beta VESTA, do standardowego zestawu funkcji VESTA. |
+| **VESTA · Wydanie grudniowe V2612 (Planowane)** | [16 grudnia 2026 r. · Planowane](vesta-release-16-december-2026.md) | Company Brain, narzędzia do obsługi przepływów pracy, szybsze przetwarzanie i poprawki |
+| **VESTA · Wydanie listopadowe V2611** | [18 listopada 2026 r. · Opublikowane](vesta-hotfix-18-november-2026.md) | Od wydania V2611 wszystkie dotychczasowe funkcje beta VESTA należą do wersji standardowej. Administratorzy mogą je włączać w ustawieniach poszczególnych typów dokumentów. |
+| **NOVA Wydanie listopadowe N2611** | [Nowości dla klientów](nova-minor-release-4-november-2026.md) | Wszystkie funkcje, które wcześniej były w wersji beta VESTA, plus nowe możliwości i rozszerzenia w porównaniu z VESTA R1.0.15. |
 | **VESTA — Wydanie hotfix** | [14 października 2026 r. — R1.0.15](incremental-updates-14-october-2026.md) | Ulepszenia i poprawki dla bieżącej wersji produkcyjnej VESTA. |
 
 ## NOVA Wydanie listopadowe N2611
@@ -46,9 +48,11 @@ Wybierz kanał wydania, aby zobaczyć zmiany dotyczące Twojego zespołu. **Cykl
 
 ## VESTA — Wydania poprawek <a href="#vesta-hotfix-releases" id="vesta-hotfix-releases"></a>
 
-**Następne planowane wydanie poprawki: [18 listopada 2026 — V2611](vesta-hotfix-18-november-2026.md).** Wszystkie funkcje wcześniej dostępne w VESTA jako beta, a obecnie włączone do NOVA, staną się standardowymi funkcjami VESTA w tym wydaniu poprawki.
+**VESTA · Wydanie grudniowe V2612** · [16 grudnia 2026 r. · Planowane](vesta-release-16-december-2026.md)
 
-**Najnowsze wydane wydanie poprawki: [14 października 2026 — R1.0.15](incremental-updates-14-october-2026.md).** To wydanie poprawki VESTA wprowadziło Asystenta ustawień, zaktualizowane poziomy AI, Kontrolę pól nagłówka, ulepszenia logowania oraz ulepszenia dopasowywania kosztów zamówień zakupu.
+**VESTA · Wydanie listopadowe V2611** · [18 listopada 2026 r. · Opublikowane](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · To wydanie poprawki VESTA wprowadziło Asystenta ustawień, zaktualizowane poziomy AI, Kontrolę pól nagłówka, ulepszenia logowania oraz ulepszenia dopasowywania kosztów zamówień zakupu.
 
 Wcześniejsze notatki dotyczące wydań poprawek VESTA:
 

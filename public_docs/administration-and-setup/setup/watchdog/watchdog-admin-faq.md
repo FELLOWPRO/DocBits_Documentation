@@ -1,5 +1,21 @@
 # FAQ per Amministratori di WatchDog e Risoluzione dei Problemi
 
+**Problemi di metodo, installazione e connessione**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part1/v1/it.mp4" %}
+
+**Problemi di configurazione e importazione**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part2/v1/it.mp4" %}
+
+**Problemi di esportazione e aggiornamento, e dove cercare**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part3/v1/it.mp4" %}
+
+**Script di pulizia del build runner e riepilogo**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-troubleshooting-part4/v1/it.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-troubleshooting-it.svg" alt="Diagnosi indicativa di importazione, esportazione e connessione. Dopo la correzione verifica la ripresa nei registri; il diagramma non garantisce una riattivazione automatica."><figcaption><p>Diagnosi indicativa di importazione, esportazione e connessione. Dopo la correzione verifica la ripresa nei registri; il diagramma non garantisce una riattivazione automatica.</p></figcaption></figure>
 
 Questa documentazione aiuta gli amministratori a comprendere i messaggi di errore di WatchDog e a risolvere i problemi.
@@ -169,6 +185,18 @@ WatchDog comunica il proprio stato a DocBits. Frequenza e campi dipendono dalla 
 ---
 
 ## 9. Comandi da Riga di Comando
+
+**Endpoint dell’API e come comunica WatchDog**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part1/v1/it.mp4" %}
+
+**Campi di configurazione e valori di temporizzazione**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part2/v1/it.mp4" %}
+
+**Versioni, cronologia e conclusione della serie**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-technical-reference-part3/v1/it.mp4" %}
 
 ```bash
 # Configure API connection

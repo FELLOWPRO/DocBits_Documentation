@@ -15,11 +15,19 @@ La tabla tiene cuatro columnas: **Tipo De Documento**, **Activado**, **Bloqueo**
 | Interruptor | Qué hace |
 | --- | --- |
 | **Activado** | DocBits valida cada factura electrónica entrante de este tipo de documento y guarda un [informe de validación](validation-report.md). |
-| **Bloqueo** | Un hallazgo que es un error detiene el documento. Recibe el estado **Error**. Con el bloqueo desactivado, DocBits guarda el informe y el documento continúa. Solo puede activar **Bloqueo** cuando **Activado** está activado. |
+| **Bloqueo** | Un error de negocio detiene el procesamiento. Los avisos por sí solos no lo detienen. |
 
 Ambos interruptores muestran **Activado** o **Apagado**. La columna **Versiones Y Perfiles Aceptados** muestra las versiones de XRechnung y los perfiles de ZUGFeRD / Factur-X aceptados que se aplican al tipo de documento, según se definen en [Configuración de validación y versiones aceptadas](validation-setup.md). Si un tipo de documento tiene ajustes de subtipo, la tabla muestra junto a él la nota «La configuración del subtipo anula esta política.».
 
-Cuándo cambiarlo: active **Activado** para los tipos de documento que llegan con regularidad como facturas electrónicas. Active **Bloqueo** cuando confíe en las reglas y quiera detener las facturas no válidas antes de que lleguen a su proceso. Riesgo de **Bloqueo**: las facturas con un error no se procesan hasta que se corrigen o se rechazan, así que empiece con **Bloqueo** desactivado si tiene dudas (véase **Migración / Pruebas** en el asistente de configuración).
+Ejemplo con una XRechnung sin referencia del comprador (`BR-DE-15`) y sin otros errores. Si el resultado cambia según el subtipo, revise primero sus ajustes.
+
+| **Activado** | **Bloqueo** | Resultado |
+| --- | --- | --- |
+| No | No | Sin validación, DocBits omite esta comprobación. |
+| Sí | No | El error figura en el informe y la factura sigue su curso. |
+| Sí | Sí | Un error de negocio detiene el procesamiento. Los avisos por sí solos no lo detienen. |
+
+[Las doce preguntas del asistente de validación](validation-questions.md)
 
 ## Cambiar un ajuste
 

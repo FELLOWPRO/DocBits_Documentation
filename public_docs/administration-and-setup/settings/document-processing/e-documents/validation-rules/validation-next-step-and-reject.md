@@ -1,6 +1,6 @@
 # Siguiente paso y rechazar un documento
 
-Después de leer el [informe de validación](validation-report.md), el informe le indica qué hacer. También puede rechazar el documento.
+El rechazo manual guarda el motivo sin enviar un correo. Antes de escribir al proveedor, compruebe si la validación automática ya generó un aviso. [Enrutamiento de notificaciones](../notification-routing.md)
 
 ## Qué hacer después
 
@@ -10,8 +10,8 @@ La **Assessment** dice en una frase si la factura es conforme. El bloque **Next 
 
 | Resultado | Siguiente paso |
 | --- | --- |
-| Al menos un **error** | Solicite al remitente una factura corregida o rechace el documento. Una factura corregida es un documento nuevo. |
-| Solo **advertencias** | Puede continuar con el documento. |
+| Al menos un **error** | Si cambia un ajuste, reinicie el procesamiento. Si el proveedor corrige la factura, tramite el nuevo archivo como un documento aparte. |
+| Solo **advertencias** | Si DocBits no pudo terminar la comprobación, consulte el código antes de pedir una corrección. Un aviso puede indicar que faltan reglas. [Códigos del informe de validación](validation-findings.md) |
 
 Los botones al final del informe:
 

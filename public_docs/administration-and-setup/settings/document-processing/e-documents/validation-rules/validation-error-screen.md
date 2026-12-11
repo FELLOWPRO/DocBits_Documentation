@@ -1,10 +1,6 @@
 # La pantalla de error de una factura electrónica rechazada
 
-Esta página es para todas las personas que procesan facturas; los administradores la utilizan para ver lo que ven sus usuarios cuando falla una comprobación. Está aquí porque su contenido depende de los ajustes de validación del tipo de documento.
-
-Cuando carga una factura electrónica incorrecta, DocBits no la pierde. El documento recibe el estado **Error** y la pantalla de error le indica qué está mal, dónde y qué hacer a continuación. Esta página muestra dos ejemplos: un archivo XML que no está bien formado y una factura que infringe una regla de negocio.
-
-> Una factura recibe el estado **Error** solo cuando la validación está **activada** y es **bloqueante** para su tipo de documento. Consulte [Validación para cada tipo de documento](validation-per-document-type.md).
+Busque el código en el informe y abra la línea indicada del XML. Resuelva primero los errores de lectura, ya que pueden impedir otras comprobaciones. [Códigos del informe de validación](validation-findings.md)
 
 Una factura electrónica que el validador ha rechazado lleva su propio estado de validación de facturas electrónicas en lugar de un simple **Error**. La insignia de estado del panel añade una información emergente que indica por qué se detuvo el documento, de modo que puede distinguir una factura rechazada de otros errores mientras filtra la lista de documentos. La pantalla de error y el informe que se describen a continuación son iguales en ambos casos.
 
@@ -17,7 +13,7 @@ Un proveedor envía un archivo XML en el que una etiqueta de cierre no coincide 
 La pantalla tiene dos lados:
 
 * **Izquierda: el archivo XML.** DocBits muestra el archivo con números de línea. La línea con el problema está marcada en rojo. Use los botones situados sobre el archivo para copiar el XML o abrirlo en una pestaña nueva.
-* **Derecha: la explicación.** La tarjeta **Rejected by** indica la comprobación que detuvo el archivo (aquí **L1 · Well-formedness**) y el código de la regla (aquí `XML-PARSE`). Debajo verá un título en lenguaje claro (*El XML no está bien formado*), una breve explicación y el bloque **Next step**.
+* `XML-PARSE`. Revise la línea y la columna. Si una etiqueta es incorrecta, pida que corrijan el XML.
 
 Seleccione **View validation details** para abrir el [informe de validación](validation-report.md) completo.
 
@@ -40,8 +36,7 @@ No todo error es un rechazo. Si el validador no puede leer el archivo en absolut
 Se trata de un fallo técnico, no de un veredicto sobre la factura:
 
 * DocBits no marca el documento como rechazado.
-* Un reinicio puede tener éxito, porque la causa puede estar en la lectura del archivo. Seleccione **Restart Processing** antes de pedir al remitente una nueva factura.
-* Si el mismo código vuelve a aparecer tras un reinicio, envíe el archivo y el código a su administrador.
+* Reinicie el procesamiento si sospecha un problema temporal. Un archivo dañado requiere una copia corregida.
 
 ## El cuadro Next step y los botones
 
@@ -60,8 +55,8 @@ Seleccione **Show technical details** en la tarjeta para ver la información té
 
 ## Qué hacer a continuación
 
-* **Errores:** solicite al remitente una factura corregida o [rechace el documento](validation-next-step-and-reject.md). Una factura corregida es un documento nuevo.
-* **Solo advertencias:** el documento no está bloqueado. Puede continuar.
+* Si cambia un ajuste, reinicie el procesamiento. Si el proveedor corrige la factura, tramite el nuevo archivo como un documento aparte.
+* Si DocBits no pudo terminar la comprobación, consulte el código antes de pedir una corrección. Un aviso puede indicar que faltan reglas.
 
 ## Páginas relacionadas
 

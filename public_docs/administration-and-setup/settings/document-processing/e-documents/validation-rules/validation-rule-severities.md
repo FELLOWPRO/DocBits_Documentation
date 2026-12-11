@@ -38,4 +38,4 @@ Baje la gravedad de una regla solo si está seguro de que el hallazgo es inofens
 
 El significado de **Error fatal**, **Error**, **Advertencia** e **Información** se explica en [Configuración de validación y versiones aceptadas](validation-setup.md#gravedades) y en la tarjeta **¿Qué significan estos niveles de gravedad?** de la página. Una gravedad modificada también aparece en el [informe de validación](validation-report.md), en la columna **Your organisation**.
 
-Nota: volver a ejecutar el asistente de configuración [sustituye todos los cambios manuales de gravedad](validation-setup.md#configuracion-de-validacion).
+El asistente conserva los niveles de gravedad ajustados manualmente. Antes de guardar, revise las versiones, los perfiles, el bloqueo y las notificaciones. Los informes anteriores no cambian. [Configuración de validación y versiones aceptadas](validation-setup.md)

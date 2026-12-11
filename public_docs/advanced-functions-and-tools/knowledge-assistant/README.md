@@ -53,6 +53,7 @@ Lesen Sie [Was Company Brain kann und was nicht](what-it-can-and-cannot-do.md), 
 | --- | --- |
 | [Aufgaben und wo Sie sie finden](tasks-and-where-to-find-them.md) | Klickweg für jede Aufgabe: einrichten, hochladen, fragen, Quellen prüfen, Wissensdatenbanken verwalten |
 | [Den richtigen Agenten wählen](choose-the-right-agent.md) | Die integrierten Agenten verstehen und den passenden für Ihre Frage wählen |
+| [Wissensgraph](knowledge-graph.md) | Verstehen, was der Schalter **Extraktion von Entitäten und Beziehungen aktivieren** bewirkt, was er kostet und wie Sie das Ergebnis nutzen |
 | [Verbindungsarten prüfen](review-connection-types.md) | Die vom Assistenten für den Wissensgraphen vorgeschlagenen Verbindungsarten freigeben, ändern oder ablehnen und jede Entscheidung zurücknehmen |
 | [Festlegen, woher eine Verbindung kommt](set-connection-source.md) | Eine Verbindungsart oder eine Art von Eintrag nur aus bestimmten Quellen zulassen, zum Beispiel Bestellungen nur aus der Tabelle |
 | [Mengeneinheiten-Abweichungen im Chat erklären lassen](uom-reconcile.md) | Fragen, warum Menge, Einheit oder Preis einer Rechnung von Bestellung, Wareneingang und Frachtbrief abweichen, und die Antwort lesen |

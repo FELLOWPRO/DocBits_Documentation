@@ -176,6 +176,7 @@ Jedes Dokument kann bis zu 20 eigene Felder haben. Ein 21. Feld wird abgewiesen.
 ## Wiki, Wissensgraph und Galerie
 
 * **Galerie** (Reiter neben **Dokumente**): zeigt **in Dokumente eingebettete** Bilder (zum Beispiel in PDF oder Word), sofern die Bildverarbeitung eingeschaltet ist. Einzeln hochgeladene Fotos erscheinen dort nicht; sie werden per Texterkennung gelesen und stehen für Fragen bereit. Die Beschreibungen der Bilder waren in unseren Tests leer.
+* **Wissensgraph:** Schalten Sie ihn je Wissensdatenbank unter **Einstellungen** → **Wissensgraph** ein (**Extraktion von Entitäten und Beziehungen aktivieren**), sobald ein Administrator die Funktion **Wissensgraph** eingeschaltet hat. Was er leistet und was er kostet: [Wissensgraph](knowledge-graph.md).
 * **Wiki und Wissensgraph:** Ein Graph-Assistent nennt zu einem Dokument die zugehörigen Dokumente mit Quellen, zum Beispiel welche Berichte auf einen Frachtbrief verweisen. Wir haben das an einer eigenen Demo-Wissensdatenbank getestet, noch nicht an den Branchenvorlagen. Betrachten Sie es als gebaut, aber noch nicht durchgängig getestet.
 
 ## Wochenübersicht (Automatisierungen)

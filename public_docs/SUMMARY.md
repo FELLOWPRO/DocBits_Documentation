@@ -824,6 +824,7 @@
   * [Was ist die DocBits Wissensdatenbank?](advanced-functions-and-tools/knowledge-assistant/what-is-the-knowledge-base.md)
   * [Aufgaben und wo Sie sie finden](advanced-functions-and-tools/knowledge-assistant/tasks-and-where-to-find-them.md)
   * [Den richtigen Agenten wählen](advanced-functions-and-tools/knowledge-assistant/choose-the-right-agent.md)
+  * [Wissensgraph: was er leistet und wann Sie ihn einschalten](advanced-functions-and-tools/knowledge-assistant/knowledge-graph.md)
   * [Verbindungsarten prüfen](advanced-functions-and-tools/knowledge-assistant/review-connection-types.md)
   * [Festlegen, woher eine Verbindung kommt](advanced-functions-and-tools/knowledge-assistant/set-connection-source.md)
   * [Mengeneinheiten-Abweichungen im Chat erklären lassen](advanced-functions-and-tools/knowledge-assistant/uom-reconcile.md)

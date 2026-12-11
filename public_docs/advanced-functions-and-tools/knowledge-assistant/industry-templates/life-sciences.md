@@ -8,21 +8,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Gelenkte Dokumente (SOP-Bibliothek)
-* Regelwerke und Leitlinien (mit Stand)
-* Lieferanten, Qualitätsvereinbarungen und Zertifikate
+* Controlled documents (SOP library) (Duits: Gelenkte Dokumente (SOP-Bibliothek))
+* Regulations and guidelines (with status date) (Duits: Regelwerke und Leitlinien (mit Stand))
+* Suppliers, quality agreements and certificates (Duits: Lieferanten, Qualitätsvereinbarungen und Zertifikate)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* SOP-Auskunft
-* Regulatorik-Rechercheur
-* Wöchentlicher Zertifikats- und Fristenbericht
+* SOP lookup (Duits: SOP-Auskunft)
+* Regulatory researcher (Duits: Regulatorik-Rechercheur)
+* Weekly certificate and deadline report (Duits: Wöchentlicher Zertifikats- und Fristenbericht)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

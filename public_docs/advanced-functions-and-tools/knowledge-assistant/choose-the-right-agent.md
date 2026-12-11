@@ -28,7 +28,7 @@ Weet u het niet zeker, begin dan met **Quick Answer** of de assistent van uw pro
 
 ## Assistenten van de brancheprofielen
 
-De **Custom Agents** in de lijst zijn de assistenten van uw brancheprofielen (zie [Brancheprofielen](industry-templates/README.md)). Ze zijn klaar voor de documenten van één branche: elk heeft vaste instructies en werkt met de kennisbanken van zijn profiel. Ze werken allemaal in meerdere stappen en gebruiken zoeken, documenten lezen en documenten weergeven; sommige kunnen u ook een vraag stellen.
+De **Custom Agents** in de lijst zijn de assistenten van uw brancheprofielen (zie [Brancheprofielen](industry-templates/README.md)). Ze zijn klaar voor de documenten van één branche: elk heeft vaste instructies en werkt met de kennisbanken van zijn profiel. Ze werken allemaal in meerdere stappen en gebruiken zoeken, documenten lezen en documenten weergeven; sommige kunnen u ook een vraag stellen. <!-- docbits/templates/*/agents.yaml: 27 agents, all mode smart-reasoning, tools search_knowledge, read_document, list_documents, 17 with ask_user, 2 with query_knowledge_graph -->
 
 Kiest u er een, dan verschijnen de bijbehorende kennisbanken als chips boven het invoerveld. Kies voor vragen over de documenten van uw branche de passende assistent in plaats van een ingebouwde agent.
 
@@ -38,7 +38,7 @@ De ingebouwde agents zijn ingesteld om alle kennisbanken te doorzoeken die u mag
 
 ## Wiki en kennisgrafiek: wat u kunt verwachten
 
-De twee gespecialiseerde agents helpen alleen bij kennisbanken met de bijbehorende index. In de brancheprofielen gebruiken de kennisbanken de standaard documentzoekopdracht ("RAG Search"); ze hebben noch een Wiki noch een kennisgrafiek. De optie Wiki en de instelling voor de kennisgrafiek worden aangeboden in de instellingen van de kennisbank, en beide agents verschijnen in de agentlijst. Wij hebben Wiki en kennisgrafiek alleen getest op een aparte demokennisbank, niet op de brancheprofielen en niet end-to-end.
+De twee gespecialiseerde agents helpen alleen bij kennisbanken met de bijbehorende index. Acht van de negen brancheprofielen gebruiken de standaard documentzoekopdracht ("RAG Search") en hebben noch een Wiki noch een kennisgrafiek. Het profiel **Legal and contracts** bouwt een kennisgrafiek in zijn kennisbank **Contracts and amendments** (zie [Juridisch en contracten](industry-templates/legal-and-contracts.md)). De optie Wiki en de instelling voor de kennisgrafiek worden aangeboden in de instellingen van de kennisbank, en beide agents verschijnen in de agentlijst. Wij hebben Wiki en kennisgrafiek getest op aparte demokennisbanken, niet end-to-end op de brancheprofielen.
 
 ## Wat niet beschikbaar is
 

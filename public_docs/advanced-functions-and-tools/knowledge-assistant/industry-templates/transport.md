@@ -14,21 +14,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Frachtverträge und Schadensfälle
-* Zoll und Gefahrgut
-* Luftfahrt: Teile und Freigaben
+* Freight contracts and damage claims (Duits: Frachtverträge und Schadensfälle)
+* Customs and dangerous goods (Duits: Zoll und Gefahrgut)
+* Aviation: parts and releases (Duits: Luftfahrt: Teile und Freigaben)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* Frachtschaden-Assistent CMR
-* Nachweis-Wächter
-* Teile-Herkunftsprüfer
+* Freight damage assistant CMR (Duits: Frachtschaden-Assistent CMR)
+* Evidence watch (Duits: Nachweis-Wächter)
+* Parts provenance checker (Duits: Teile-Herkunftsprüfer)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

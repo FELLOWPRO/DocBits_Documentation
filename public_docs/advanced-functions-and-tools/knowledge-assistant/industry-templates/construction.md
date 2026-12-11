@@ -8,21 +8,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Bauverträge, Nachträge und Abnahmen
-* Baustelle, Sicherheit und Bautagebuch
-* Gebäude- und Energienachweise
+* Construction contracts, change orders and acceptances (Duits: Bauverträge, Nachträge und Abnahmen)
+* Site, safety and site diary (Duits: Baustelle, Sicherheit und Bautagebuch)
+* Building and energy certificates (Duits: Gebäude- und Energienachweise)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* Nachtrags- und Vertragsprüfer
-* Fristenwächter Bau
-* Eingangsrechnungs-Check Bau
+* Change order and contract checker (Duits: Nachtrags- und Vertragsprüfer)
+* Deadline watch for construction (Duits: Fristenwächter Bau)
+* Incoming invoice check for construction (Duits: Eingangsrechnungs-Check Bau)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

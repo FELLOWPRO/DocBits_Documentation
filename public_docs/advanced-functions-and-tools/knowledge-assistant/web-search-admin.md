@@ -12,8 +12,8 @@ Het hier beschreven gedrag hebben wij op 28 november 2026 gemeten op onze DocBit
 
 ## Webzoekopdrachten inschakelen
 
-1. Open **Settings** → **Module** → **Document Integration**.
-2. Open de kaart **Company Brain** en ga naar **Functions**.
+1. Open **Company Brain** → **Settings** en kies het tabblad **Organisation**. Alleen beheerders zien dit tabblad.
+2. Scrol naar **Functions**.
 3. Schakel **Web search** in.
 
 De instelling geldt voor de hele organisatie. Staan webzoekopdrachten uit, dan vertelt de assistent de gebruiker dat een beheerder ze onder **Functions** kan inschakelen.

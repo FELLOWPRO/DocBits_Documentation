@@ -8,21 +8,21 @@ De voorbeelden op deze pagina gebruiken **verzonnen demogegevens**: 30 fictieve 
 
 ## Wat het profiel biedt
 
-Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
+Een beheerder schakelt het profiel voor deze branche in onder **Company Brain** → **Settings** → **Organisation** → **Industry templates**. Zie [Taken en waar u ze vindt](../tasks-and-where-to-find-them.md#een-brancheprofiel-inschakelen-beheerder). De kaart toont dan "On · 3 agents · 3 knowledge bases".
 
 **Kennisbanken** (u uploadt er uw documenten in):
 
-* Produktdokumentation und Konformität
-* Lieferanten und Zeugnisse
-* Service, Ersatzteile und Gewährleistung
+* Product documentation and conformity (Duits: Produktdokumentation und Konformität)
+* Suppliers and certificates (Duits: Lieferanten und Zeugnisse)
+* Service, spare parts and warranty (Duits: Service, Ersatzteile und Gewährleistung)
 
-**Assistenten** (u kiest er een in Chat):
+**Agents** (u kiest er een in Chat):
 
-* Konformitäts-Assistent
-* Rechnungsprüfer Industriegüter
-* Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge
+* Conformity assistant (Duits: Konformitäts-Assistent)
+* Invoice checker for industrial goods (Duits: Rechnungsprüfer Industriegüter)
+* Weekly report: expiring certificates, declarations and contracts (Duits: Wochenbericht: ablaufende Zeugnisse, Erklärungen und Verträge)
 
-De namen en beschrijvingen horen bij het profiel en zijn momenteel in het Duits. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
+De namen en beschrijvingen horen bij het profiel. Ze worden aangemaakt in de taal van de persoon die het profiel inschakelt; de Duitse naam staat hier tussen haakjes. Dezelfde namen verschijnen onder **Knowledge Base** en in de agentkeuze in Chat.
 
 ## Voorbeeldvragen uit de demoset
 

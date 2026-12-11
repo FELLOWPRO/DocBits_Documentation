@@ -1,5 +1,21 @@
 # Instalación de WatchDog
 
+**Antes de empezar: requisitos y carpetas**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part1/v1/es.mp4" %}
+
+**Descargar, vincular e instalar el servicio**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part2/v1/es.mp4" %}
+
+**Iniciar, comprobar, detener y eliminar**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part3/v1/es.mp4" %}
+
+**Opciones de línea de comandos y autenticación**
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/watchdog-installation-setup-part4/v1/es.mp4" %}
+
 <figure><img src="../../../.gitbook/assets/watchdog-installation-es.svg" alt="Instalación de WatchDog y requisitos principales."><figcaption><p>Instalación de WatchDog y requisitos principales.</p></figcaption></figure>
 
 > **Recomendado:** Utilice la configuración moderna que se describe a continuación. Las configuraciones de WatchDog ahora se crean directamente en la aplicación DocBits, sin necesidad de archivos de configuración locales.

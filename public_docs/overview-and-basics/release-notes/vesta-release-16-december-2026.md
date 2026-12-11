@@ -12,15 +12,34 @@ Stellen Sie Fragen zu den Dokumenten Ihrer Organisation und prüfen Sie die Antw
 
 Administratoren können Company Brain unter **Einstellungen → Module → Dokumentenintegration** aktivieren. Teams können Dokumente in Wissensbasen organisieren, Quellen teilen und Agenten für wiederkehrende Fragen einsetzen.
 
+Ist der Wissensgraph aktiviert, zeigt er beispielsweise, welcher Lieferant zu einem Artikel gehört und welche Zertifikate dafür vorliegen. Das Team kann diese Unterlagen in einer Wissensbasis bündeln und einem Agenten für wiederkehrende Prüfungen zuweisen. Administratoren legen die verfügbaren Modelle und Funktionen fest. Web App 11.55.6 enthält die Company-Brain-Oberfläche 0.10.23. Die Serviceübersicht weist keine eigene Serverversion für Company Brain aus.
+
 [Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
 
-* **Touchless Intelligence.** Sehen Sie, warum ein Dokument manuell bearbeitet werden musste. Filtern Sie nach Lieferant, Zeitraum oder Dokumenttyp und öffnen Sie die betroffenen Belege in einem Seitenbereich.
-* **Workflows.** Suchen Sie Protokolle über die Dokument-ID, öffnen Sie sie in einem eigenen Fenster und hinterlegen Sie Notizen an Workflow-Karten.
-* **Bestellungen und E-Rechnungen.** Vergleichen Sie das PDF direkt neben den Bestelldaten. Regeln und Skripte können auch den Originalinhalt der elektronischen Rechnung prüfen.
+### Vom Touchless-Bericht zu den betroffenen Belegen
+
+Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokumenttyp ein und öffnen Sie **Dokumente**. Im Seitenbereich bleiben Grund, betroffener Bereich, Anzahl und Filter sichtbar. Über die Lieferantensuche erkennen Sie, ob dasselbe Problem bei mehreren Belegen auftritt. Gibt es einen Änderungsvorschlag, zeigt die Detailansicht das Problem und eine Vorschau. Die Übernahme bearbeiteter Vorschläge ist noch in Prüfung.
+
+### Workflows, Rückfragen und Exporte
+
+* **Einen Workflow nachvollziehen.** Suchen Sie über die Dokument-ID im Protokoll und öffnen Sie es in einem eigenen Fenster. So bleibt das Dashboard sichtbar. An einer Workflow-Karte können Sie Hinweise für Kollegen hinterlegen. Das Speichern und erneute Öffnen der Notiz ist noch zu prüfen.
+* **Laufende Workflows neu starten.** Wählen Sie im Dashboard einen oder mehrere Belege und anschließend die neu zu startenden Workflows aus. Die Qualitätssicherung hat den Auswahldialog geprüft. Ausführung, Berechtigungen und Protokollierung sind noch offen.
+* **Fehlende Angaben anfordern.** Mit *Pending Input* kann eine Person auf eine Rückfrage antworten, während der Beleg schreibgeschützt bleibt. Anschließend kehrt er zum Team zurück. Dieser Ablauf wurde auf der Sandbox geprüft. E-Mail-Zustellung, Erinnerung und Fristablauf sind noch offen.
+* **Fehlgeschlagenes Exportziel erneut beliefern.** Hat das Archiv den Beleg angenommen und das ERP ihn abgelehnt, soll die Wiederholung nur das ERP ansprechen. Die Änderung ist in den vorgesehenen Builds enthalten. Der durchgängige Test mit einem Teilfehler steht aus.
+
+### Bestellungen, E-Rechnungen und Auftragseingang
+
+* **Bestellpositionen prüfen.** PDF und Bestelldaten lassen sich nebeneinander unabhängig scrollen. Auf schmalen Bildschirmen steht das PDF über den Daten. Pro Dokumenttyp lässt sich die Auswahl auf abgleichbare Positionen beschränken und über „Alle anzeigen“ erweitern. Der Standardpfad ist geprüft. Für den aktivierten Filter fehlt der vollständige Durchlauf.
+* **Herkunft eines Werts nachvollziehen.** Die Historie eines Kopffelds kann zeigen, wann Extraktion, Regel, Skript oder Stammdaten den Wert geliefert haben. Einzelne Abfolgen sind noch in Prüfung. Skripte können auf den Originalinhalt einer E-Rechnung zugreifen, auch auf Angaben, die in der Ansicht fehlen. Die Auswahl dieses Felds in den Regeleditoren ist noch in Prüfung.
+* **Aus Text einen Verkaufsauftrag erstellen.** DocNet übernimmt Auftragstext als Eingabe. Ein Export nach Infor M3 war auf der Sandbox erfolgreich. Weitere Abnahmefälle und andere ERP-Ziele sind offen.
 
 ## Verbesserungen
 
 Im Layout-Editor lassen sich Änderungen rückgängig machen, wiederholen und in der Vorschau prüfen. Dashboard-Exporte enthalten Beträge als Zahlen und Datumsangaben als Excel-Datumswerte. So können Sie direkt rechnen und sortieren.
+
+* **Layouts und Einstellungen.** Die Layoutübersicht öffnet ein bestehendes Layout, ohne ein neues anzulegen. Der Einstellungsassistent zeigt bei deaktivierten Einstellungen Zeitpunkt und Benutzer an, sofern diese Angaben in der Historie stehen.
+* **eDocs und E-Mail-Konten.** Elektronische Dokumentformate sind nach Ländern gruppiert. Für XML, JSON und PDF gibt es eine Vorschau. Bei OAuth-E-Mail-Konten lässt sich das Client Secret in der Bearbeitungsansicht ersetzen. Die Oberfläche wurde geprüft. Ein Import nach dem Austausch steht noch aus.
+* **Live Testing.** JSON-Testvorlagen lassen sich im angemeldeten Browser importieren. Ein Lauf kann auch über MCP starten. Nach Löschen, Rückgängig oder Umsortieren aufgezeichneter Schritte entsprechen die angezeigten Nummern dem Laufprotokoll.
 
 ## Performance
 
@@ -28,14 +47,49 @@ Die App ruft Abonnementdaten einmal pro Sitzung ab und lädt Guthaben erst bei B
 
 In einem Sandbox-Test mit einem synthetischen Dokument von 10,02 MB benötigte die Datenaufbereitung **54,8 % weniger Zeit**. Die Ersparnis für das gesamte Dokument hängt von Größe, Regeln und Systemlast ab.
 
+* **App-Start.** Zwei neue Sandbox-Sitzungen lösten jeweils einen Abruf der Abonnementdaten aus. Acht gemessene Abrufe dauerten 50–118 ms, im Mittel 77,9 ms. Erst die Verbrauchsansicht lädt das Guthaben.
+* **Speichern großer Belege.** Im obigen Test sank die Aufbereitungszeit von 84,6–93,7 ms auf 36,9–41,0 ms. Bei 762 beobachteten Speichervorgängen auf der Sandbox trat kein Fehler bei der Datenbereinigung auf. Auf vier API-Instanzen wurde die gezielte Cache-Leerung bestätigt.
+* **Parallele Verarbeitung.** Die API bündelt Abfragen zu Stammdaten-Aliasen und Validierungsregeln. Die automatische Skalierung berücksichtigt den Rückstau regulärer Aufgaben. Die Reparatur der Suchindizes läuft nach dem ersten Block weiter und überspringt Organisationen mit deaktivierter Vektorsuche. Die Auswirkungen auf Production lassen sich nach dem Wechsel messen.
+
 ## Fehlerbehebungen
 
 * Bei CII-Rechnungen fließen Preiszuschläge in die Positionszuschläge und die Zuschlagssumme im Belegkopf ein.
 * Die Einstellung zum Aufteilen per Barcode oder QR-Code bleibt nach dem Neuladen erhalten. Beim Scrollen im Filter „Zugewiesen an“ springt die Liste nicht mehr an den Anfang.
 * Beim erneuten Import umfangreicher Bestellungen bleiben die Positionen erhalten. Erreicht ein Workflow die maximale Verschachtelungstiefe, zeigt DocBits den Grund für den Abbruch an.
 
+* **Extraktion und Bestellabgleich.** Bei einem vorübergehenden Datenbank-Zeitlimit lädt die Extraktion die Feldstruktur erneut. Eine als Text gelieferte Mengentoleranz blockiert den Export nicht mehr. Auf Stage ließ sich dieselbe Bestellung mit 7.000 Positionen zweimal einlesen, ohne Positionen zu verlieren.
+* **Dashboard und Lieferanten.** Ein Direktlink öffnet das Workflow-Protokoll auch dann, wenn der Beleg im Dashboard gerade nicht sichtbar ist. Der Dialog zum Anlegen eines Lieferanten öffnet sich auch nach dem Entfernen eines früher konfigurierten Zusatzfelds. Aufgabenansichten zeigen Tag und Monat in der lokalen Reihenfolge.
+* **Berichte und Export.** Die Diagnosequote im Touchless-Bericht verwendet die vollständigen Zählerstände des Servers. Bei gesperrtem Doppelexport erklärt eine Meldung den geprüften Fehlerfall. Der Sammellauf für Dashboard-Exporte gibt seine Sperre vor dem Zeitlimit frei. Auf einem früheren Sandbox-Build liefen 472 Durchläufe in acht Stunden ohne Zeitüberschreitung.
+
 ## Das Release in Zahlen
 
-Vom 17. November bis 11. Dezember umfassten die Versionshistorien 1.804 Pull Requests, davon 53 aus dem Company-Brain-Paket. Die 16 Service-Repositories enthalten netto 12.864 zusätzliche Testdefinitionen. Die Qualitätssicherung erfasste 1.855 neue Testfall-IDs und mindestens 486.712 automatisierte Testausführungen auf der Sandbox, einschließlich Wiederholungen mit verschiedenen Builds.
+* **1.804 releasebezogene Pull Requests** vom 17. November bis 11. Dezember, 18:05 Uhr MEZ. Davon entfallen 1.751 auf die 16 Servicehistorien und 53 auf das neue Company-Brain-Paket. Insgesamt wurden in den 17 Repositories 4.679 PRs gemergt, einschließlich Änderungen außerhalb dieser Builds.
+* **15.392 Testdefinitionen kamen hinzu, 2.528 entfielen.** Damit enthalten die 16 Service-Repositories netto 12.864 zusätzliche Definitionen. In 594 unterschiedlichen QA-Protokollen finden sich 1.855 erstmals dokumentierte Testfall-IDs und 9.097 Prüfschritte mit Ergebnis.
+* **Mindestens 486.712 automatisierte Testausführungen** auf den Sandbox-Umgebungen in der EU und den USA lieferten ein Ergebnis. 480.502 bestanden und 6.210 schlugen fehl. Weitere 7.701 wurden übersprungen. Wiederholungen über mehrere Builds sind enthalten. Bei 49.561 Ausführungen mit Ergebnis stimmte der getestete Commit oder Dateibaum mit einem der aufgeführten Versionsstände überein.
+
+Für die endgültige Freigabe stehen unter anderem die Berechtigungen der zweiten Freigabestufe, die Wiederholung eines teilweise erfolgreichen Exports, die OCR-Verarbeitung sowie Aktivierung und organisationsgetrennter Quellenzugriff bei Company Brain zur Prüfung an.
+
+## Versionsvergleich vom 11. Dezember
+
+Beide Umgebungen melden 15/15 geladene Dienste. Ideas zeigt zusätzlich eine Version ohne Zustandsanzeige. Bei Auth Bridge unterscheiden sich die verglichenen Dateibäume nur in den Versions- und Deploymentmarkierungen. Die 53 PRs von Company Brain sind zusätzlich zu den Tabellenzeilen gezählt.
+
+| Komponente | Production | Sandbox-Kandidat | Releasebezogene PRs |
+|---|---|---|---:|
+| API Service | 12.83.695.6 | 14.0.70 | 699 |
+| Auth Bridge | 0.5.16.1 | 0.5.16 | 1 |
+| Auth Service | 1.78.137 | 1.94.34 | 104 |
+| Autoaccounting Service | 1.21.33 | 1.27.11 | 37 |
+| Barcode Service | 1.18.42 | 1.23.16 | 29 |
+| Docflow Service | 2.10.94 | 2.22.34 | 85 |
+| Docnet Service | 1.56.43 | 1.62.19 | 32 |
+| Email Service | 1.41.61 | 1.49.20 | 42 |
+| Extraction Service | 1.55.133.3 | 1.71.32 | 63 |
+| FTP Service | 1.32.65 | 1.41.9 | 34 |
+| Fulltext Service | 1.42.88 | 1.52.33 | 90 |
+| Ideas Service | 0.3.18 | 0.3.21 | 3 |
+| OCR Service | 1.10.46 | 1.16.17 | 61 |
+| Operator Service | 1.42.38 | 1.48.11 | 43 |
+| Pomatch Service | 1.59.104 | 1.73.19 | 75 |
+| Web App | 11.35.2.3 | 11.55.6 | 353 |
 
 [Versionshinweise](README.md) · [VESTA November-Release V2611](vesta-hotfix-18-november-2026.md)

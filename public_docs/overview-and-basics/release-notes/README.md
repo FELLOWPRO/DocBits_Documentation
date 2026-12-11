@@ -1,6 +1,7 @@
 # Versionshinweise
 
-**Verfügbarkeit von NOVA N2611:** Seit dem **16. Oktober 2026** in der Sandbox verfügbar. Der Produktionsrelease ist für den **4. November 2026** geplant.
+> **VESTA Dezember-Release V2612** · [16. Dezember 2026 · Geplant](vesta-release-16-december-2026.md)
+> Seit dem 8. Dezember 2026 in der Sandbox. Der Produktionswechsel ist für Mittwoch, den 16. Dezember 2026, geplant.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/de.mp4" %}
 
@@ -8,12 +9,13 @@
 
 Wählen Sie einen Release-Kanal, um zu sehen, welche Änderungen für Ihr Team relevant sind. **Im NOVA-Zyklus erscheint das neue DocBits-Minor-Release mit zusätzlichen Kundenfunktionen. VESTA-Hotfixes verbessern die aktuelle Produktionsversion.** Siehe den [Release-Lebenszyklus](../docbits-release-lifecycle-strategy.md) für Verfügbarkeit und Wechsel zwischen den Kanälen.
 
-**Ehemalige VESTA-Beta-Funktionen sind in der NOVA-Sandbox enthalten.** Alle Funktionen, die zuvor als Beta in VESTA verfügbar waren, gehören zum regulären Funktionsumfang von NOVA und können vor dem geplanten Produktionsrelease in der Sandbox getestet werden. Sie werden mit dem [nächsten VESTA-Hotfix, geplant für den **18. November 2026**](vesta-hotfix-18-november-2026.md) auch zum regulären VESTA-Funktionsumfang.
+Seit V2611 gehören alle bisherigen VESTA-Betafunktionen zum regulären Funktionsumfang. Administratoren können sie in den Einstellungen des jeweiligen Dokumenttyps aktivieren. Auch NOVA enthält diese Funktionen. In der NOVA-Sandbox stehen sie seit dem 16. Oktober 2026 zur Verfügung.
 
 | Release-Kanal | Versionshinweise | Schwerpunkt |
 | --- | --- | --- |
-| **NOVA November-Release N2611** | [Neuigkeiten für Kunden](nova-minor-release-4-november-2026.md) · **4. November 2026 (geplant)** | Alle ehemaligen VESTA-Beta-Funktionen sowie neue Funktionen und Erweiterungen im Vergleich zu VESTA R1.0.15. |
-| **VESTA November-Release V2611 (geplant)** | [18. November 2026 — V2611](vesta-hotfix-18-november-2026.md) | Führt alle ehemaligen VESTA-Beta-Funktionen in den regulären VESTA-Funktionsumfang ein. |
+| **VESTA Dezember-Release V2612 (Geplant)** | [16. Dezember 2026 · Geplant](vesta-release-16-december-2026.md) | Company Brain, Workflow-Werkzeuge, schnellere Dokumentverarbeitung und Fehlerbehebungen |
+| **VESTA November-Release V2611** | [18. November 2026 · Veröffentlicht](vesta-hotfix-18-november-2026.md) | Seit V2611 gehören alle bisherigen VESTA-Betafunktionen zum regulären Funktionsumfang. Administratoren können sie in den Einstellungen des jeweiligen Dokumenttyps aktivieren. |
+| **NOVA November-Release N2611** | [Neuigkeiten für Kunden](nova-minor-release-4-november-2026.md) | Alle ehemaligen VESTA-Beta-Funktionen sowie neue Funktionen und Erweiterungen im Vergleich zu VESTA R1.0.15. |
 | **VESTA — Hotfix-Release** | [14. Oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Verbesserungen und Korrekturen für die aktuelle VESTA-Produktionsversion. |
 
 ## NOVA November-Release N2611
@@ -46,9 +48,11 @@ Wählen Sie einen Release-Kanal, um zu sehen, welche Änderungen für Ihr Team r
 
 ## VESTA — Hotfix-Releases <a href="#vesta-hotfix-releases" id="vesta-hotfix-releases"></a>
 
-**Nächster geplanter Hotfix: [18. November 2026 — V2611](vesta-hotfix-18-november-2026.md).** Alle Funktionen, die zuvor als Beta in VESTA verfügbar waren und nun in NOVA enthalten sind, werden in diesem Hotfix zu regulären VESTA-Funktionen.
+**VESTA Dezember-Release V2612** · [16. Dezember 2026 · Geplant](vesta-release-16-december-2026.md)
 
-**Zuletzt veröffentlichter Hotfix: [14. Oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md).** Dieser VESTA-Hotfix führte den Einstellungs-Assistenten, aktualisierte KI-Stufen, den Header Field Check, Verbesserungen bei der Anmeldung und Verbesserungen beim Bestellabgleich von Kostenpositionen ein.
+**VESTA November-Release V2611** · [18. November 2026 · Veröffentlicht](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · Dieser VESTA-Hotfix führte den Einstellungs-Assistenten, aktualisierte KI-Stufen, den Header Field Check, Verbesserungen bei der Anmeldung und Verbesserungen beim Bestellabgleich von Kostenpositionen ein.
 
 Frühere VESTA-Hotfix-Hinweise:
 

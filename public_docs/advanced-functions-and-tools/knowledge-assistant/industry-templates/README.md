@@ -14,7 +14,7 @@
 
 ## Choose your industry
 
-[Watch the introduction and all nine industry videos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v2/en.html)
+[Watch the introduction and all nine industry videos](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/knowledge-assistant/industry-series/v3/en.html)
 
 {% hint style="info" %}
 These examples use fictional documents. The legal and contracts video presents an expected result for an open-ended agreement.

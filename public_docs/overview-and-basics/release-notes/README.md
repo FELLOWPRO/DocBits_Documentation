@@ -1,6 +1,7 @@
 # 发行说明
 
-**NOVA N2611 发布安排：** 自 **2026 年 10 月 16 日** 起可在沙盒环境中使用。生产环境计划于 **2026 年 11 月 4 日** 发布。
+> **VESTA 12 月版本 V2612** · [2026 年 12 月 16 日 · 计划发布](vesta-release-16-december-2026.md)
+> 自 2026 年 12 月 8 日起在沙盒环境提供，计划于 2026 年 12 月 16 日（星期三）部署到生产环境。
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/zh.mp4" %}
 
@@ -8,12 +9,13 @@
 
 选择发布渠道，了解团队将获得哪些变化。 **NOVA 周期推出全新的 DocBits 次版本，并提供更多客户功能。VESTA 热修复则改进当前生产版本。** 有关可用情况和渠道切换方式，请参阅[发布生命周期](../docbits-release-lifecycle-strategy.md)。
 
-**此前在 VESTA 中作为测试版提供的功能已纳入 NOVA 沙盒。** 此前在 VESTA 中作为测试版提供的所有功能，现已成为 NOVA 常规功能集的一部分，可在计划的生产版本发布前于沙盒中进行测试。这些功能也将在[计划于 **2026 年 11 月 18 日** 发布的下一次 VESTA 热修复](vesta-hotfix-18-november-2026.md)中成为 VESTA 常规功能。
+自 V2611 起，VESTA 原有的测试版功能均已成为正式功能。管理员可在相应文档类型的设置中启用这些功能。 NOVA 也包含这些功能，自 2026 年 10 月 16 日起即可在其沙盒环境中使用。
 
 | 发布渠道 | 发行说明 | 重点 |
 | --- | --- | --- |
-| **NOVA 11 月版本 N2611** | [客户新增功能](nova-minor-release-4-november-2026.md) · **2026 年 11 月 4 日（计划）** | 此前所有 VESTA 测试版功能，以及相较于 VESTA R1.0.15 的新功能和扩展。 |
-| **VESTA 11 月版本 V2611（计划中）** | [2026 年 11 月 18 日 — V2611](vesta-hotfix-18-november-2026.md) | 将此前所有 VESTA 测试版功能纳入 VESTA 常规功能集。 |
+| **VESTA 12 月版本 V2612（计划发布）** | [2026 年 12 月 16 日 · 计划发布](vesta-release-16-december-2026.md) | Company Brain、工作流工具、文档处理性能优化和错误修复 |
+| **VESTA 11 月版本 V2611** | [2026 年 11 月 18 日 · 已发布](vesta-hotfix-18-november-2026.md) | 自 V2611 起，VESTA 原有的测试版功能均已成为正式功能。管理员可在相应文档类型的设置中启用这些功能。 |
+| **NOVA 11 月版本 N2611** | [客户新增功能](nova-minor-release-4-november-2026.md) | 此前所有 VESTA 测试版功能，以及相较于 VESTA R1.0.15 的新功能和扩展。 |
 | **VESTA — 热修复版本** | [2026 年 10 月 14 日 — R1.0.15](incremental-updates-14-october-2026.md) | 改进并修复当前 VESTA 生产版本。 |
 
 ## NOVA 11 月版本 N2611
@@ -46,9 +48,11 @@
 
 ## VESTA — 热修复版本 <a id="vesta-hotfix-releases"></a>
 
-**下一次计划发布的热修复：[2026 年 11 月 18 日 — V2611](vesta-hotfix-18-november-2026.md)。** 此前在 VESTA 中作为测试版提供、现已纳入 NOVA 的所有功能，都将在此次热修复中成为 VESTA 常规功能。
+**VESTA 12 月版本 V2612** · [2026 年 12 月 16 日 · 计划发布](vesta-release-16-december-2026.md)
 
-**最新发布的热修复：[2026 年 10 月 14 日 — R1.0.15](incremental-updates-14-october-2026.md)。** 此次 VESTA 热修复引入了设置助手、更新后的 AI 层级、页眉字段检查、登录改进和采购订单费用匹配改进。
+**VESTA 11 月版本 V2611** · [2026 年 11 月 18 日 · 已发布](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · 此次 VESTA 热修复引入了设置助手、更新后的 AI 层级、页眉字段检查、登录改进和采购订单费用匹配改进。
 
 此前的 VESTA 热修复说明：
 

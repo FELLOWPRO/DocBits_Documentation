@@ -2,9 +2,9 @@
 
 ## 2026 年 11 月 18 日
 
-> **版本 ID：** V2611 · **发布渠道：** VESTA · **状态：** 计划中 · **沙盒：** 2026 年 11 月 4 日 · **生产环境：** 2026 年 11 月 18 日。
+> **版本 ID：** V2611 · **发布渠道：** VESTA · **状态：** 已发布 · **沙盒：** 2026 年 11 月 4 日 · **生产环境：** 2026 年 11 月 18 日。
 
-下一个 VESTA 热修复将**把此前在 VESTA 中作为测试版提供的所有功能纳入 VESTA 常规功能集**。这些功能已在 [NOVA 沙盒](nova-minor-release-4-november-2026.md#former-vesta-beta-features-included-in-nova)中开放；NOVA 生产环境发布计划于 **2026 年 11 月 4 日** 进行。
+自 V2611 起，VESTA 原有的测试版功能均已成为正式功能。管理员可在相应文档类型的设置中启用这些功能。
 
 ## 对您团队的影响
 
@@ -14,8 +14,8 @@
 
 | 发布版本 | 原 VESTA 测试版功能的可用性 |
 | --- | --- |
-| **NOVA N2611** | 自 2026 年 10 月 16 日起在沙盒中可用；生产环境发布计划于 2026 年 11 月 4 日进行。 |
-| **VESTA V2611 — 2026 年 11 月 18 日热修复** | 自 2026 年 11 月 4 日起在沙盒中可用；计划于 2026 年 11 月 18 日纳入常规 VESTA 功能集。 |
+| **[NOVA N2611](nova-minor-release-4-november-2026.md)** | NOVA 也包含这些功能，自 2026 年 10 月 16 日起即可在其沙盒环境中使用。 |
+| **VESTA V2611** | 2026 年 11 月 18 日 · 已发布 |
 
 ## 规则设置指南
 
@@ -25,6 +25,4 @@
 
 [浏览所有功能视频](nova-minor-release-4-november-2026.md#watch-the-feature-videos)，包括布局、Touchless Intelligence、电子发票验证以及六部分 AI Table 系列。
 
-此预告介绍了原 VESTA 测试版功能的正式开放。[NOVA 发布说明](nova-minor-release-4-november-2026.md) 还介绍了 NOVA 的其他新增功能和改进。VESTA 热修复的服务版本及任何额外修复将在发布细节确定后列出。
-
-请参阅 [最新发布的 VESTA 热修复 — 2026 年 10 月 14 日](incremental-updates-14-october-2026.md) 和 [发布概览](README.md)。
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · [发行说明](README.md)

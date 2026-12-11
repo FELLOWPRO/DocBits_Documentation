@@ -6,7 +6,11 @@ Cuando una factura electrónica entrante no supera la validación, DocBits puede
 
 Ábralo en **Ajustes** → **Procesamiento de documentos** → **Documentos electrónicos** → **Acciones** (el título de la página es **Agentes de notificación de AI Workforce**). Solo surte efecto cuando **Validar facturas electrónicas entrantes** y **Notificar al proveedor en caso de rechazo** están activados en los [ajustes de Documentos electrónicos](README.md).
 
-Cada hallazgo bloqueante (gravedad error o fatal) activa exactamente un agente: aquel cuyo prefijo de código de hallazgo coincide de forma más específica (el prefijo coincidente más largo). Por ejemplo, un hallazgo con el código `BR-DE-15` lo gestiona la ruta de **Reglas comerciales alemanas** (prefijo `BR-DE-`). Un hallazgo que no coincide con ninguna ruta va al agente de notificación al proveedor predeterminado, de modo que las organizaciones que no configuran nada mantienen el correo estándar al proveedor.
+Cada código se asigna al prefijo más largo que coincida. Por ejemplo, `BR-DE-15` tiene prioridad sobre `BR-DE-`. Sin coincidencia se usa el agente predeterminado. Tres errores de IBAN asignados al mismo agente generan una sola tarea por validación. Un error fiscal asignado a otro agente genera otra tarea.
+
+Rechazar activa el bloqueo. Continuar conserva los errores en el informe. El modo de solo registro los convierte en avisos salvo si se interrumpió la comprobación. En ese modo no se bloquea ni se avisa al proveedor.
+
+El rechazo manual guarda el motivo sin enviar un correo. Antes de escribir al proveedor, compruebe si la validación automática ya generó un aviso. [Siguiente paso y rechazar un documento](validation-rules/validation-next-step-and-reject.md)
 
 ## Rutas de notificación
 
@@ -14,10 +18,10 @@ Elija quién gestiona cada tipo de problema de factura. Todo lo que no figure va
 
 | Ruta | Prefijo de código | Hallazgos que cubre |
 | ---- | ----------------- | ------------------- |
-| **Reglas comerciales colombianas** | `BR-CO-` | Hallazgos de reglas de negocio con el prefijo `BR-CO-`. |
+| **Reglas de negocio EN 16931** | `BR-CO-` | Identificación del vendedor ([BR-CO-26](https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-26/)) |
 | **Reglas comerciales alemanas** | `BR-DE-` | Hallazgos de reglas de negocio de XRechnung alemana. |
 | **IBAN / comprobaciones de cuenta bancaria** | `VAL-IBAN-` | Hallazgos de datos de pago (suma de control del IBAN, longitud, país). |
-| **comprobaciones del número de identificación fiscal (IVA)** | `VAL-VAT-` | Hallazgos sobre el formato del NIF-IVA. |
+| **IVA** | `VAL-VAT-` | También incluye las restricciones sobre la categoría fiscal. |
 | **Todo lo demás** | `*` | El respaldo predeterminado para todo lo no coincidente. |
 
 Para cada ruta, elija el agente responsable en el menú desplegable.

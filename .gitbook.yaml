@@ -1,6 +1,7 @@
 root: ./public_docs/
 
 redirects:
+    einvoice: administration-and-setup/settings/document-processing/e-documents/validation-rules/README.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/countries/costa-rica: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/costa-rica: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/README.md
     administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/austria-ebinterface-6-0: administration-and-setup/settings/global-settings/document-types/edi/supported-electronic-documents/austria-ebinterface.md

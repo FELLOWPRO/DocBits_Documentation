@@ -1,5 +1,7 @@
 # Descripción general de la asignación de campos de ZUGFeRD
 
+[Validación de facturas electrónicas con las reglas de KoSIT](../../../../document-processing/e-documents/validation-rules/README.md)
+
 ZUGFeRD (Zentraler User Guide des Forums elektronische Rechnung Deutschland) es un estándar alemán de facturación electrónica. Una factura ZUGFeRD es un archivo PDF/A-3 que lleva sus datos de factura como XML estructurado (UN/CEFACT Cross Industry Invoice, CII) dentro del PDF. Factur-X es su equivalente francés y utiliza el mismo vocabulario CII.
 
 DocBits lee el XML incrustado en lugar de interpretar la página impresa. Extrae los campos, genera una vista previa legible y alinea los campos con su exportación al ERP (para Infor ERP / SAP mediante los documentos de objeto de negocio OAGIS, BOD). Utilice esta página cuando quiera saber qué elementos XML acaban en qué campo de DocBits o cuando necesite ajustar la asignación.

@@ -2,7 +2,25 @@
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/einvoice-validation/v1/es.mp4" %}
 
-La página **Validación de facturas electrónicas** controla cómo valida DocBits las facturas electrónicas entrantes, para que las facturas que incumplen el estándar no lleguen sin ser detectadas a su proceso contable. Se basa en el conjunto de reglas oficial **KoSIT XRechnung + ZUGFeRD** y en comprobaciones adicionales de DocBits, y permite ajustar la gravedad de cada regla para su organización. Ábrala en **Ajustes → Procesamiento de documentos → Documentos electrónicos → Validación de facturas electrónicas** (antes llamada _Validation Rules_). El grupo **Documentos electrónicos** de la barra lateral contiene además **Acciones** y **Mapeo del código tributario**.
+Si el informe muestra un error pero la factura avanza, revise la opción **Bloqueo** del tipo de documento. Cuando está desactivada, DocBits guarda el resultado y sigue procesando la factura.
+
+[Validación para cada tipo de documento](validation-per-document-type.md) · [Códigos del informe de validación](validation-findings.md)
+
+## Validación de facturas electrónicas con las reglas de KoSIT
+
+En una XRechnung, DocBits comprueba el XML en formato UBL o CII con los esquemas y las reglas de [KoSIT](https://github.com/itplr-kosit/validator-configuration-xrechnung). A las reglas europeas EN 16931 se añaden requisitos alemanes, como la referencia del comprador (`BR-DE-15`).
+
+En ZUGFeRD y Factur-X, DocBits comprueba también el PDF y cómo se adjunta el XML. Un PDF escaneado sin XML de factura sigue el proceso habitual de PDF. DocBits aplica además los controles de su organización, por ejemplo, sobre el IBAN y el redondeo.
+
+**Ajustes → Procesamiento de documentos → Documentos electrónicos → Validación de facturas electrónicas**
+
+Antes de activar el bloqueo, pruebe en un entorno de pruebas una factura correcta y una copia con un error. Desactive los avisos al proveedor y compare los informes. Compruebe qué versión de las reglas se aplicó.
+
+[Las doce preguntas del asistente de validación](validation-questions.md) · [Enrutamiento de notificaciones](../notification-routing.md)
+
+Si aparece `BR-CO-26`, busque el identificador del vendedor en el XML. Si solo figura en el PDF, pida al proveedor que lo incluya en el XML y reenvíe la factura.
+
+[Informe de validación](validation-report.md)
 
 La página tiene dos pestañas: **Normas y políticas** (todos los ajustes) y **Registro de cambios** (quién cambió qué). Solo los administradores de la organización pueden cambiar estos ajustes.
 

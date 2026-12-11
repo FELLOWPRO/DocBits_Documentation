@@ -6,7 +6,7 @@ Esta página es para las personas que procesan facturas. Los administradores con
 
 ## Cuando un documento recibe un error
 
-Si la validación está **activada** y es **bloqueante** para el tipo de documento, una factura con un hallazgo bloqueante recibe el estado **Error**. Una factura que el propio validador ha rechazado lleva en su lugar el estado dedicado de validación de facturas electrónicas, véase [La pantalla de error de una factura electrónica rechazada](validation-error-screen.md). Abra el documento desde el panel de control. La vista de error muestra el XML a la izquierda y el motivo a la derecha.
+Si el informe muestra un error pero la factura avanza, revise la opción **Bloqueo** del tipo de documento. Cuando está desactivada, DocBits guarda el resultado y sigue procesando la factura. Si DocBits no pudo terminar la comprobación, consulte el código antes de pedir una corrección. Un aviso puede indicar que faltan reglas. [Códigos del informe de validación](validation-findings.md)
 
 <figure><img src="../../../../../.gitbook/assets/einvoice-error-view-es.png" alt="La vista de error: el XML de la factura y el primer hallazgo bloqueante con un siguiente paso. Factura de ejemplo con nombres ficticios."><figcaption><p>La vista de error: el XML de la factura y el primer hallazgo bloqueante con un siguiente paso. Factura de ejemplo con nombres ficticios.</p></figcaption></figure>
 
@@ -45,7 +45,7 @@ La tabla **Result per level** muestra cuántos errores, advertencias y mensajes 
 | **Other rules** | Otras reglas, por ejemplo las reglas PEPPOL. |
 | **Value checks of DocBits** | Comprobaciones que añade DocBits, por ejemplo IBAN e IVA. |
 
-> En las facturas con perfil EN 16931 o EXTENDED, las reglas específicas de XRechnung se muestran como **advertencias**, no como errores.
+> En las facturas con perfil EN 16931 o EXTENDED, las reglas específicas de XRechnung se muestran como **advertencias**, no como errores. Con MINIMUM, BASIC WL y BASIC, las incidencias de las reglas de negocio EN 16931 se muestran como avisos. Los errores de estructura XML pueden seguir bloqueando la factura.
 
 ## Los hallazgos
 

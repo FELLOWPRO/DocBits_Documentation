@@ -1,6 +1,7 @@
 # Releaseopmerkingen
 
-**Beschikbaarheid van NOVA N2611:** Sinds **16 oktober 2026** beschikbaar in de sandbox. De productierelease staat gepland voor **4 november 2026**.
+> **VESTA decemberrelease V2612** · [16 december 2026 · Gepland](vesta-release-16-december-2026.md)
+> Sinds 8 december 2026 beschikbaar in de sandbox. De uitrol naar productie staat gepland voor woensdag 16 december 2026.
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/nova-release/v2/nl.mp4" %}
 
@@ -8,12 +9,13 @@
 
 Kies een releasekanaal om te zien wat er verandert voor uw team. **In de NOVA-cyclus verschijnt de nieuwe DocBits-minor-release met extra klantmogelijkheden. VESTA-hotfixes verbeteren de huidige productierelease.** Zie de [releaselifecycle](../docbits-release-lifecycle-strategy.md) voor beschikbaarheid en het wisselen tussen kanalen.
 
-**Voormalige VESTA-bètafuncties zijn opgenomen in de NOVA-sandbox.** Alle functies die eerder als bèta in VESTA beschikbaar waren, maken deel uit van de reguliere functies van NOVA en kunnen vóór de geplande productierelease in de sandbox worden getest. Ze worden ook reguliere VESTA-functies met de [volgende VESTA-hotfix, gepland voor **18 november 2026**](vesta-hotfix-18-november-2026.md).
+Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standaardversie. Beheerders kunnen ze per documenttype inschakelen. NOVA bevat deze functies ook. Ze zijn sinds 16 oktober 2026 beschikbaar in de NOVA-sandbox.
 
 | Releasekanaal | Releaseopmerkingen | Focus |
 | --- | --- | --- |
-| **NOVA novemberrelease N2611** | [Wat is er nieuw voor klanten](nova-minor-release-4-november-2026.md) · **4 november 2026 (gepland)** | Alle voormalige VESTA-bètafuncties, plus nieuwe mogelijkheden en uitbreidingen ten opzichte van VESTA R1.0.15. |
-| **VESTA novemberrelease V2611 (gepland)** | [18 november 2026 — V2611](vesta-hotfix-18-november-2026.md) | Introduceert alle voormalige VESTA-bètafuncties in de reguliere VESTA-functieset. |
+| **VESTA decemberrelease V2612 (Gepland)** | [16 december 2026 · Gepland](vesta-release-16-december-2026.md) | Company Brain, hulpmiddelen voor workflows, snellere documentverwerking en foutoplossingen |
+| **VESTA novemberrelease V2611** | [18 november 2026 · Uitgebracht](vesta-hotfix-18-november-2026.md) | Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standaardversie. Beheerders kunnen ze per documenttype inschakelen. |
+| **NOVA novemberrelease N2611** | [Wat is er nieuw voor klanten](nova-minor-release-4-november-2026.md) | Alle voormalige VESTA-bètafuncties, plus nieuwe mogelijkheden en uitbreidingen ten opzichte van VESTA R1.0.15. |
 | **VESTA — Hotfix-release** | [14 oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Verbeteringen en fixes voor de huidige VESTA-productierelease. |
 
 ## NOVA novemberrelease N2611
@@ -46,9 +48,11 @@ Kies een releasekanaal om te zien wat er verandert voor uw team. **In de NOVA-cy
 
 ## VESTA — Hotfix-releases <a href="#vesta-hotfix-releases" id="vesta-hotfix-releases"></a>
 
-**Volgende geplande hotfix: [18 november 2026 — V2611](vesta-hotfix-18-november-2026.md).** Alle functies die eerder als bèta in VESTA beschikbaar waren en nu in NOVA zijn opgenomen, worden in deze hotfix reguliere VESTA-functies.
+**VESTA decemberrelease V2612** · [16 december 2026 · Gepland](vesta-release-16-december-2026.md)
 
-**Laatst uitgebrachte hotfix: [14 oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md).** Deze VESTA-hotfix introduceerde de Instellingenassistent, bijgewerkte AI-niveaus, de Header Field Check, verbeteringen voor aanmelden en verbeteringen voor de matching van inkooporderkosten.
+**VESTA novemberrelease V2611** · [18 november 2026 · Uitgebracht](vesta-hotfix-18-november-2026.md)
+
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · Deze VESTA-hotfix introduceerde de Instellingenassistent, bijgewerkte AI-niveaus, de Header Field Check, verbeteringen voor aanmelden en verbeteringen voor de matching van inkooporderkosten.
 
 Eerdere VESTA-hotfix-opmerkingen:
 

@@ -2,9 +2,9 @@
 
 ## 18 november 2026
 
-> **Release-ID:** V2611 · **Releasekanaal:** VESTA · **Status:** Gepland · **Sandbox:** 4 november 2026 · **Productie:** 18 november 2026.
+> **Release-ID:** V2611 · **Releasekanaal:** VESTA · **Status:** Uitgebracht · **Sandbox:** 4 november 2026 · **Productie:** 18 november 2026.
 
-De volgende VESTA-hotfix brengt **alle functies die eerder als bèta in VESTA beschikbaar waren, naar de reguliere VESTA-functieset**. Deze functies zijn al beschikbaar in de [NOVA-sandbox](nova-minor-release-4-november-2026.md#former-vesta-beta-features-included-in-nova); de NOVA-productierelease staat gepland voor **4 november 2026**.
+Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standaardversie. Beheerders kunnen ze per documenttype inschakelen.
 
 ## Wat verandert er voor uw team
 
@@ -14,8 +14,8 @@ De volgende VESTA-hotfix brengt **alle functies die eerder als bèta in VESTA be
 
 | Release | Beschikbaarheid van de voormalige VESTA-bètafuncties |
 | --- | --- |
-| **NOVA N2611** | Sinds 16 oktober 2026 beschikbaar in de sandbox; productierelease gepland voor 4 november 2026. |
-| **VESTA V2611 — hotfix van 18 november 2026** | Vanaf 4 november 2026 beschikbaar in de sandbox; geplande introductie in de reguliere VESTA-functieset op 18 november 2026. |
+| **[NOVA N2611](nova-minor-release-4-november-2026.md)** | NOVA bevat deze functies ook. Ze zijn sinds 16 oktober 2026 beschikbaar in de NOVA-sandbox. |
+| **VESTA V2611** | 18 november 2026 · Uitgebracht |
 
 ## Handleidingen voor het instellen van regels
 
@@ -25,6 +25,4 @@ De volgende VESTA-hotfix brengt **alle functies die eerder als bèta in VESTA be
 
 [Bekijk alle featurevideo's](nova-minor-release-4-november-2026.md#watch-the-feature-videos), inclusief lay-outs, Touchless Intelligence, e-invoicevalidatie en de zesdelige AI Table-serie.
 
-Deze preview kondigt de uitrol aan van de voormalige VESTA-bètafuncties. De [NOVA-releaseopmerkingen](nova-minor-release-4-november-2026.md) beschrijven ook verdere NOVA-toevoegingen en verbeteringen. De serviceversies en eventuele extra fixes voor de VESTA-hotfix worden vermeld zodra de releasedetails definitief zijn.
-
-Zie de [laatst uitgebrachte VESTA-hotfix — 14 oktober 2026](incremental-updates-14-october-2026.md) en het [releaseoverzicht](README.md).
+[VESTA R1.0.15](incremental-updates-14-october-2026.md) · [Releaseopmerkingen](README.md)

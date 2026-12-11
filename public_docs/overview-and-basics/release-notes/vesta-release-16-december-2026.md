@@ -14,24 +14,35 @@ Administratorzy mogą włączyć Company Brain w sekcji **Ustawienia → Moduły
 
 Po włączeniu grafu wiedzy można sprawdzić, które certyfikaty dotyczą danego artykułu i dostawcy. Zespół może zebrać te dokumenty w bazie wiedzy i wskazać je agentowi jako źródła do cyklicznych kontroli. Administrator wybiera modele i funkcje dostępne dla organizacji. Aplikacja webowa 11.55.6 zawiera interfejs Company Brain 0.10.23. Lista usług nie podaje osobnej wersji serwera Company Brain.
 
-[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md)
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/README.md) · [Konfiguracja bazy wiedzy](../../advanced-functions-and-tools/knowledge-assistant/set-up-a-knowledge-base.md) · [Czat ze źródłami](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md)
+
+### Przyjmowanie zamówień
+
+Funkcja przyjmowania zamówień (Order Intake) przygotowuje zamówienie sprzedaży do weryfikacji na podstawie wiadomości e-mail klienta lub wklejonego tekstu. DocBits porównuje każdą pozycję z kartoteką artykułów. Jeśli klient zamówi „dwa filtry” bez podania kodu, można porównać propozycje i wybrać właściwy filtr przed zatwierdzeniem. W przypadku zamówień e-mail można też poprosić klienta o wyjaśnienie.
+
+Organizacja potrzebuje subskrypcji **AI Workforce**. Administrator nadaje uprawnienia i konfiguruje aktywny eksport dla **Sales Order (Order Intake)**. Zamówienia w PDF nie są obecnie obsługiwane.
+
+W środowisku sandbox potwierdzono jeden udany eksport do **Infor M3**. Przetwarzanie wklejonego tekstu może się zatrzymać. Poprawka czeka na weryfikację w środowisku sandbox. Inne systemy ERP wymagają potwierdzenia.
+
+[Przyjmowanie zamówień](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Jak aktywować](../../end-user-and-partner-section/end-user-section/order-intake.md#jak-aktywowac) · [Sprawdzanie nowego zamówienia](../../end-user-and-partner-section/end-user-section/order-intake.md#sprawdzanie-nowego-zamowienia) · [Konfiguracja eksportu do ERP (administratorzy)](../../end-user-and-partner-section/end-user-section/order-intake.md#konfiguracja-eksportu-do-erp-administratorzy)
 
 ### Od raportu Touchless Intelligence do dokumentów
 
 Wybierz przyczynę interwencji ręcznej, okres i typ dokumentu, a następnie otwórz **Dokumenty**. Panel boczny zachowuje przyczynę, obszar, liczbę dokumentów i filtry. Wyszukaj dostawcę, aby sprawdzić, czy problem powtarza się w kilku dokumentach. Jeśli dostępna jest propozycja zmiany, widok szczegółowy pokazuje problem i podgląd rozwiązania. Zastosowanie zmodyfikowanej propozycji jest jeszcze testowane.
 
+[Korzystanie z panelu](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-dashboard.md) · [Touchless Intelligence: Propozycje zmian i raporty](../../administration-and-setup/analytics-dashboard/touchless-intelligence/touchless-change-proposals.md)
+
 ### Przepływy pracy, zapytania i eksport
 
-* **Odszukanie przepływu.** Wyszukaj dziennik według identyfikatora dokumentu i otwórz go w osobnym oknie, aby zachować widok pulpitu. Notatka na karcie przepływu dostarcza wskazówek do danego kroku. Zachowanie notatki po zapisie i ponownym otwarciu wymaga jeszcze sprawdzenia.
+* **Odszukanie przepływu.** Wyszukaj dziennik według identyfikatora dokumentu i otwórz go w osobnym oknie, aby zachować widok pulpitu. Notatka na karcie przepływu dostarcza wskazówek do danego kroku. Zachowanie notatki po zapisie i ponownym otwarciu wymaga jeszcze sprawdzenia. [Dzienniki przepływów pracy](../../administration-and-setup/workflow/workflow-logs.md)
 * **Ponowne uruchomienie przepływów.** Zaznacz jeden lub kilka dokumentów i wybierz aktywne przepływy do ponownego uruchomienia. Sprawdzono okno wyboru. Wykonanie, uprawnienia i zapis w dzienniku czekają na weryfikację.
-* **Prośba o brakujące dane.** W trybie *Pending Input* odbiorca odpowiada na pytanie, a dokument pozostaje tylko do odczytu. Następnie wraca do zespołu. Ten przebieg sprawdzono w środowisku sandbox. Poczta, przypomnienia i upływ terminu wymagają weryfikacji.
+* **Prośba o brakujące dane.** W trybie *Pending Input* odbiorca odpowiada na pytanie, a dokument pozostaje tylko do odczytu. Następnie wraca do zespołu. Ten przebieg sprawdzono w środowisku sandbox. Poczta, przypomnienia i upływ terminu wymagają weryfikacji. [Pending Input](../../end-user-and-partner-section/end-user-section/pending-input.md)
 * **Ponowienie eksportu do jednego systemu.** Jeśli archiwum przyjęło dokument, a ERP go odrzucił, ponowienie powinno wysłać dokument wyłącznie do ERP. Zmiana znajduje się w wersjach kandydujących. Pełny test częściowego niepowodzenia jest jeszcze otwarty.
 
-### Zamówienia i faktury elektroniczne
+### Zamówienia zakupu i faktury elektroniczne
 
-* **Pozycje zamówienia.** Plik PDF i dane zamówienia można przewijać niezależnie. Na wąskim ekranie PDF pojawia się nad danymi. Ustawienie typu dokumentu ogranicza wybór do pozycji, które można dopasować, z opcją wyświetlenia wszystkich. Sprawdzono wybór domyślny. Pozostaje pełny test z włączonym filtrem.
+* **Pozycje zamówienia.** Plik PDF i dane zamówienia można przewijać niezależnie. Na wąskim ekranie PDF pojawia się nad danymi. Ustawienie typu dokumentu ogranicza wybór do pozycji, które można dopasować, z opcją wyświetlenia wszystkich. Sprawdzono wybór domyślny. Pozostaje pełny test z włączonym filtrem. [Pulpit nawigacyjny zamówienia zakupu](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Źródło wartości.** Historia pola nagłówka może wskazać, kiedy wartość pochodziła z ekstrakcji, reguły, skryptu lub danych podstawowych. Niektóre sekwencje są jeszcze sprawdzane. Skrypty mogą odczytać oryginalną treść e-faktury, także dane niewidoczne w podglądzie. Wybór tego pola w edytorach reguł wymaga dalszej weryfikacji.
-* **Zamówienie sprzedaży z tekstu.** DocNet przyjmuje treść zamówienia jako dane wejściowe. W środowisku sandbox zakończono pomyślnie jeden eksport do Infor M3. Pozostałe warunki odbioru i inne systemy ERP czekają na sprawdzenie.
 
 ## Ulepszenia
 
@@ -39,7 +50,7 @@ Edytor układu pozwala cofać, ponawiać i przeglądać zmiany przed zapisaniem.
 
 * **Układy i ustawienia.** Lista układów pozwala otworzyć istniejący układ bez tworzenia nowego. Asystent ustawień pokazuje, kto i kiedy wyłączył ustawienie, o ile historia zawiera te dane.
 * **eDocs i konta pocztowe.** Formaty dokumentów są pogrupowane według kraju. Dostępny jest podgląd XML, JSON i PDF. Ekran edycji konta OAuth pozwala wymienić sekret klienta. Sprawdzono ekran, a import po wymianie wymaga testu.
-* **Live Testing.** Szablon testowy JSON można zaimportować w przeglądarce z aktywną sesją lub uruchomić test przez MCP. Po usunięciu, cofnięciu lub zmianie kolejności nagranych kroków ich numeracja zgadza się z dziennikiem.
+* **Live Testing.** Szablon testowy JSON można zaimportować w przeglądarce z aktywną sesją lub uruchomić test przez MCP. Po usunięciu, cofnięciu lub zmianie kolejności nagranych kroków ich numeracja zgadza się z dziennikiem. [Szablony](../../administration-and-setup/setup/testing/testing-module/templates.md)
 
 ## Wydajność
 

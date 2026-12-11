@@ -91,7 +91,9 @@ Sie können die gesuchten Beziehungstypen eintragen, Anweisungen wie „Fokus au
 Das ist nicht dasselbe wie der Verweisgraph im Wiki. Der Wiki-Graph zeigt Verweise zwischen Wiki-Seiten. Der Wissensgraph zeigt Entitäten und Beziehungen, die aus Ihrem Text gewonnen wurden. Das Ergebnis sehen Sie im [Wissensgraph-Explorer](../knowledge-graph-explorer.md).
 {% endhint %}
 
-<!-- TODO Screenshots (hier nicht erstellt): Anlegen-Dialog mit Typ und Indexierung, Schaltflächen Dokumentart, Chunking-Vorschau, Erweiterte Einstellungen, Wissensgraph-Konfiguration, KI-generierte Beschreibung. Video nach finalem Funktionsstand. -->
+<figure><img src="../../.gitbook/assets/cb-knowledge-bases-de.png" alt="Reiter Wissensdatenbank mit der Schaltfläche Wissensdatenbank erstellen, einem Hinweis zu organisationsweiten Wissensbasen und Karten von Wissensdatenbanken mit ihrer Dokumentanzahl"><figcaption><p>Der Reiter Wissensdatenbank.</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/cb-kb-create-de.png" alt="Dialog Wissensdatenbank erstellen, Allgemeine Informationen, mit Name, Typ Dokumentbasiert oder FAQ (Fragen und Antworten), Indexierungsstrategie RAG-Suche oder Wiki-Wissensdatenbank und Beschreibung"><figcaption><p>Der Dialog „Wissensdatenbank erstellen“.</p></figcaption></figure>
 
 ## Nächste Schritte
 

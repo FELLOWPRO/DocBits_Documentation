@@ -32,7 +32,7 @@ Sind Sie unsicher, beginnen Sie mit **Schnelle Antwort** oder dem Assistenten Ih
 
 ## Assistenten der Branchenvorlagen
 
-Die **Eigenen Agenten** in der Liste sind die Assistenten Ihrer Branchenvorlagen (siehe [Branchenvorlagen](industry-templates/README.md)). Sie sind auf die Dokumente einer Branche eingerichtet: Jeder hat feste Anweisungen und arbeitet mit den Wissensdatenbanken seiner Vorlage. Alle arbeiten in mehreren Schritten und nutzen Suchen, Dokumente lesen und Dokumente auflisten; einige können Ihnen auch eine Rückfrage stellen. <!-- docbits/templates/*/agents.yaml: 24 Agenten, alle mode smart-reasoning, Werkzeuge search_knowledge, read_document, list_documents, 16 mit ask_user -->
+Die **Eigenen Agenten** in der Liste sind die Assistenten Ihrer Branchenvorlagen (siehe [Branchenvorlagen](industry-templates/README.md)). Sie sind auf die Dokumente einer Branche eingerichtet: Jeder hat feste Anweisungen und arbeitet mit den Wissensdatenbanken seiner Vorlage. Alle arbeiten in mehreren Schritten und nutzen Suchen, Dokumente lesen und Dokumente auflisten; einige können Ihnen auch eine Rückfrage stellen. <!-- docbits/templates/*/agents.yaml: 27 Agenten, alle mode smart-reasoning, Werkzeuge search_knowledge, read_document, list_documents, 17 mit ask_user, 2 mit query_knowledge_graph -->
 
 Wählen Sie einen davon, erscheinen seine Wissensdatenbanken als Chips über dem Eingabefeld. Für Fragen zu den Dokumenten Ihrer Branche wählen Sie den passenden Assistenten statt eines integrierten Agenten.
 
@@ -42,7 +42,7 @@ Die integrierten Agenten sind so eingerichtet, dass sie alle Wissensdatenbanken 
 
 ## Wiki und Wissensgraph: was Sie erwarten können
 
-Die beiden Spezialagenten helfen nur bei Wissensdatenbanken, die den passenden Index haben. In den Branchenvorlagen nutzen die Wissensdatenbanken die normale Dokumentensuche („RAG Search“); sie haben weder ein Wiki noch einen Wissensgraphen. <!-- docbits/templates/*/knowledge_bases.yaml: keine Wiki- oder Graph-Einstellung in einer der acht Vorlagen --> Die Wiki-Option und die Einstellung für den Wissensgraphen werden in den Einstellungen der Wissensdatenbank angeboten, und beide Agenten erscheinen in der Agentenliste. Wiki und Wissensgraph haben wir nur an einer eigenen Demo-Wissensdatenbank getestet, nicht an den Branchenvorlagen und nicht durchgängig. <!-- docbitsEmbed.ts 187-243: Wiki nicht ausgeblendet; Graph nur sichtbar, wenn das Backend die Graph-Fähigkeit meldet -->
+Die beiden Spezialagenten helfen nur bei Wissensdatenbanken, die den passenden Index haben. Acht der neun Branchenvorlagen nutzen die normale Dokumentensuche („RAG-Suche“) und haben weder ein Wiki noch einen Wissensgraphen. Die Vorlage **Recht und Verträge** baut in ihrer Wissensdatenbank **Verträge und Nachträge** einen Wissensgraphen auf (siehe [Recht und Verträge](industry-templates/legal-and-contracts.md)). Die Wiki-Option und die Einstellung für den Wissensgraphen werden in den Einstellungen der Wissensdatenbank angeboten, und beide Agenten erscheinen in der Agentenliste. Wiki und Wissensgraph haben wir an eigenen Demo-Wissensdatenbanken getestet, nicht durchgängig an den Branchenvorlagen. <!-- docbitsEmbed.ts 187-243: Wiki nicht ausgeblendet; Graph nur sichtbar, wenn das Backend die Graph-Fähigkeit meldet -->
 
 ## Was nicht verfügbar ist
 

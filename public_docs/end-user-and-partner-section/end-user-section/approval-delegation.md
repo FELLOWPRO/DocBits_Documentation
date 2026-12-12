@@ -37,7 +37,7 @@ Open the calendar entry. Select **Edit deputy** to adjust the dates. If you retu
 ## Approve for someone else
 
 {% hint style="info" %}
-Hover over the orange delegation icon on the dashboard to see who you are covering for. Click it to filter the list to open approvals you can act on for those people. Click again to clear the filter.
+Hover over the orange delegation icon on the dashboard to see who you are covering for. Click it to filter the list to open approvals you can act on for those people. Click again to clear the filter. If all your delegations start in the future, the icon is grey. Clicking it keeps you on the dashboard and shows an empty list until the first delegation starts. Use the sidebar to manage delegations.
 {% endhint %}
 
 ![Dashboard filtered by two people](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-en.png)
@@ -86,6 +86,7 @@ Turning the feature off hides the menu entries and pages. Saved rules remain in 
 
 As an organisation administrator, open **Delegations > My team > Org chart > Cards**. The assignment lets a lead manage delegations for their team. It grants no document access or approval rights.
 
+* **Place a card.** Drag a person from **Without manager** onto an empty part of the chart. Drag the card to reposition it. Only your browser saves the position for your account and organisation. Drop the card onto the manager’s card to save the reporting line for the team.
 * **Connect two people.** Drag a line from the bottom connection point on the manager’s card to the top point on the team member’s card. You can also start at the top of the team member’s card and drag to the manager.
 * **Remove a connection.** Select the line and click **×**. Select **Undo** to restore it.
 * **Assign people.** Drag a person from **Without manager** onto the manager’s card. To assign several people, select their names, choose **Assign selection** and search for the manager.

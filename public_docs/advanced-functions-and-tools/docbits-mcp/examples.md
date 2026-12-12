@@ -74,6 +74,62 @@ Gebruikt `set_preference` (waardoor de cache automatisch wordt gewist) + `get_pr
 
 Gebruikt `list_document_types` + `get_field_settings`.
 
+## Instellingen controleren en problemen onderzoeken met MCP
+
+Bekijk welke hulpmiddelen uw verbinding aanbiedt. Dit hangt af van uw versie, rechten en actieve modules. De schermafbeeldingen laten zien waar u de resultaten in DocBits controleert. Bevestig elke wijziging afzonderlijk, ook als u deze terugdraait.
+
+### Welke documenttypen veranderen?
+
+> Toon de huidige instellingen voor creditnota’s en een voorbeeld van de wijzigingen. Wacht op mijn toestemming.
+
+![Documenttypen met aparte schakelaars voor activering en extractie](../../.gitbook/assets/doctypes-activation-20261207-nl.png)
+
+Controleer de rij en de schakelaar. Vraag een nieuw voorbeeld aan als de huidige waarde verandert.
+
+| Taak|MCP-hulpmiddelen |
+| --- | --- |
+| Instelling zoeken|`find_setting` zoekt instellingen. `run_config_checks` controleert de configuratie. `search_docs` doorzoekt de openbare documentatie. |
+| Eén waarde wijzigen|`apply_setting` toont een voorbeeld. Na toestemming slaat `confirm_setting_change` de waarde op. `undo_setting_change` herstelt de vorige waarde. |
+| Samenhangende instellingen wijzigen|Controleer de gevolgen met `preview_settings_action`. Bevestig met `confirm_settings_action` en gebruik `undo_settings_action` om de wijziging na toestemming terug te draaien. |
+
+### Waarom ontbreken er importen?
+
+> Vergelijk fouten bij e-mail en FTP zonder verbindingsgegevens te tonen of iets te wijzigen.
+
+![FTP-importopties voor bestandsselectie en nieuwe pogingen](../../.gitbook/assets/import-ftp-wizard-options-20261207-nl.png)
+
+Controleer het bestandsnaampatroon en de wachttijd tussen pogingen. Het verbindingsoverzicht bevat geen paden of patronen.
+
+| Taak|MCP-hulpmiddelen |
+| --- | --- |
+| Bronnen controleren|`read_import_email` toont de postvakken. `read_import_ftp` toont de FTP-status en mislukte pogingen. Vergelijk beide met de laatste geslaagde import. |
+
+### Waarom is een veld gemarkeerd?
+
+> Toon de opgeslagen resultaten voor deze factuur. Test één regel zonder wijzigingen op te slaan.
+
+![Logboek van regeluitvoeringen met filters voor document en resultaat](../../.gitbook/assets/rule-execution-logs-page-20261207-nl.png)
+
+Zoek de uitvoering in NOVA op document-ID. Een actieve regel is niet noodzakelijk uitgevoerd.
+
+| Taak|MCP-hulpmiddelen |
+| --- | --- |
+| Resultaten bekijken|`list_validation_rules` toont de regels voor het documenttype. `explain_document_rules` verklaart de opgeslagen resultaten. |
+| Eén regel testen|Geef `document_id` en precies één van `rule_id` of `rule` door aan `test_validation_rule`. Bekijk verbetervoorstellen afzonderlijk met `list_improvement_requests`. |
+
+### Waarom is de inkooporder niet gekoppeld?
+
+> Controleer of de order is ontvangen en toon terugkerende afwijkingen voor deze leverancier. Laat de toleranties ongewijzigd.
+
+![Orderinstellingen met toleranties voor hoeveelheid en eenheidsprijs](../../.gitbook/assets/doc-type-settings-po-card-20261207-nl.png)
+
+Controleer de maateenheid voordat u een hogere tolerantie overweegt.
+
+| Taak|MCP-hulpmiddelen |
+| --- | --- |
+| Import controleren|`get_po_sync_status` zoekt het exacte ordernummer. `read_po_matching` toont de huidige instellingen voor de koppeling. |
+| Patronen herkennen|`touchless_get_po_match_patterns` gebruikt `supplier_key` om mislukte automatische koppelingen te analyseren die gebruikers in de afgelopen 90 dagen handmatig hebben hersteld. |
+
 ## Status en diagnose
 
 > *"Zijn de DocBits API en de verwerkingsworker op dit moment gezond? Als wie ben ik verbonden?"*

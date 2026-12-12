@@ -6,6 +6,56 @@ Zodra DocBits MCP is verbonden (zie [Installatie en configuratie](setup-and-conf
 Deze werken hetzelfde in Claude Code, Gemini CLI en Codex — de prompts zijn natuurlijke taal, geen commando's.
 {% endhint %}
 
+## Snel hulp krijgen in de DocBits-chat
+
+Open **Instellingen** in DocBits en klik op de **gloeilamp**. Stel op de juiste pagina een korte vraag en druk op **Enter**. U hoeft geen toolnaam te kennen. De assistent gebruikt soms Engelse namen. Volg dan de Nederlandstalige kaart onder het antwoord. De beelden tonen de navigatie in een testorganisatie en bewijzen geen MCP-aanroep.
+
+Uw taak bepaalt de vraag. Voor de chat hebt u toegang tot de instellingen en een ingeschakelde assistent nodig. Alleen organisatiebeheerders kunnen voorgestelde wijzigingen bevestigen. Hebt u geen toegang, stuur de vraag dan door naar uw beheerder. De validatieassistent in een document legt blokkerende velden uit en kan geen instellingen wijzigen.
+
+### Klant · facturen ontbreken
+
+> Is de FTP-import actief en waar vind ik de instelling FTP Import? Geen verbindingsgegevens tonen en niets wijzigen.
+
+Open de importpagina en vraag of de FTP-import actief is. Open via de kaart de instelling. Controleer de verbinding en de laatste import. Ook als er geen aanmeldfouten zijn, kan de import zijn mislukt.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-nl.png" alt="Instellingenassistent · Is de FTP-import actief en waar vind ik de instelling FTP Import?" width="375"><figcaption><p>Instellingenassistent · Is de FTP-import actief en waar vind ik de instelling FTP Import?</p></figcaption></figure>
+
+### Junior consultant · creditnota’s instellen
+
+> Waar vind ik de veldinstellingen voor creditnota’s (CREDIT_NOTE)? Toon de link zonder iets te wijzigen.
+
+Vraag bij de documenttypen waar de velden voor creditnota’s staan. Open de kaart voor velden en controleer de juiste veldgroep voordat u een nieuw veld toevoegt.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-nl.png" alt="Instellingenassistent · Waar vind ik de veldinstellingen voor creditnota’s (CREDIT_NOTE)?" width="375"><figcaption><p>Instellingenassistent · Waar vind ik de veldinstellingen voor creditnota’s (CREDIT_NOTE)?</p></figcaption></figure>
+
+### Senior consultant · een regel controleren
+
+> Waar vind ik het uitvoeringslogboek van aangepaste validatieregels (Rule Execution Log)? Toon de link zonder iets te wijzigen.
+
+Open het genoemde logboek en zoek de uitvoering op met de document-ID. Achterhaal welke regel het veld heeft gemarkeerd voordat u een wijziging overweegt.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-nl.png" alt="Instellingenassistent · Waar vind ik het uitvoeringslogboek van aangepaste validatieregels (Rule Execution Log)?" width="375"><figcaption><p>Instellingenassistent · Waar vind ik het uitvoeringslogboek van aangepaste validatieregels (Rule Execution Log)?</p></figcaption></figure>
+
+### Senior consultant · afwijking bij een inkooporder
+
+> Waar controleer ik de toleranties voor hoeveelheid en eenheidsprijs bij het koppelen van inkooporders (PO Matching)? Wijzig niets.
+
+Open de instellingen van het documenttype. Vergelijk de toleranties voor hoeveelheid en eenheidsprijs met het document. Controleer de maateenheid voordat u de grenzen aanpast.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-nl.png" alt="Instellingenassistent · Waar controleer ik de toleranties voor hoeveelheid en eenheidsprijs bij het koppelen van inkooporders (PO Matching)?" width="375"><figcaption><p>Instellingenassistent · Waar controleer ik de toleranties voor hoeveelheid en eenheidsprijs bij het koppelen van inkooporders (PO Matching)?</p></figcaption></figure>
+
+### Organisatiebeheerder · QR-code-extractie wijzigen
+
+> Stel voor om de extractie van QR-codes (QR_CODE_EXTRACTION) uit te schakelen. Toon de wijziging ter bevestiging.
+
+Vraag wat er verandert als u de extractie van QR-codes uitschakelt. De technische naam op de afbeelding is optioneel. De koppeling opent de instelling. **Toepassen** opent het voorbeeld.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a02-20261212-nl.png" alt="Organisatiebeheerder · QR-code-extractie wijzigen" width="375"><figcaption><p>Organisatiebeheerder · QR-code-extractie wijzigen</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-confirm-20261212-nl.png" alt="Voorbeeld van de QR-code-extractie voor de hele organisatie" width="375"><figcaption><p>Voorbeeld van de QR-code-extractie voor de hele organisatie</p></figcaption></figure>
+
+Controleer de organisatie en de wijziging van **aan naar uit**. Als u annuleert, zoals in dit voorbeeld, blijft de waarde gelijk. Bevestig pas nadat u de wijziging hebt gecontroleerd en goedgekeurd. Lees de waarde opnieuw. Controleer hoeveel tijd u hebt om de wijziging ongedaan te maken als deze optie beschikbaar is.
+
 ## Bekijk de video-voorbeelden
 
 Zie [DocBits MCP in de praktijk](video-examples/README.md): dagelijks werk, beheer, workflowplanning en Infor-inzichten met grafieken en ochtendbriefings.

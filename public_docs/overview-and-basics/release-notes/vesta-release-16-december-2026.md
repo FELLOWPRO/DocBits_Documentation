@@ -28,6 +28,12 @@ W środowisku sandbox potwierdzono jeden udany eksport do **Infor M3**. Przetwar
 
 [Przyjmowanie zamówień](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Jak aktywować](../../end-user-and-partner-section/end-user-section/order-intake.md#jak-aktywowac) · [Sprawdzanie nowego zamówienia](../../end-user-and-partner-section/end-user-section/order-intake.md#sprawdzanie-nowego-zamowienia) · [Konfiguracja eksportu do ERP (administratorzy)](../../end-user-and-partner-section/end-user-section/order-intake.md#konfiguracja-eksportu-do-erp-administratorzy)
 
+### Zastępstwo przy zatwierdzaniu
+
+**Zapowiedź · Dostępność w V2612 wymaga potwierdzenia**
+
+Wybierz osobę, która może zatwierdzać dokumenty przypisane do Ciebie podczas urlopu. W razie nagłej nieobecności kierownik może od razu ustawić zastępstwo. [Zastępstwo przy zatwierdzaniu](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Od raportu Touchless Intelligence do dokumentów
 
 Wybierz przyczynę interwencji ręcznej, okres i typ dokumentu, a następnie otwórz **Dokumenty**. Panel boczny zachowuje przyczynę, obszar, liczbę dokumentów i filtry. Wyszukaj dostawcę, aby sprawdzić, czy problem powtarza się w kilku dokumentach. Jeśli dostępna jest propozycja zmiany, widok szczegółowy pokazuje problem i podgląd rozwiązania. Zastosowanie zmodyfikowanej propozycji jest jeszcze testowane.

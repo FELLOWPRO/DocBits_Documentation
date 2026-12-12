@@ -26,6 +26,16 @@ Se confirmó una exportación a **Infor M3** en sandbox. El procesamiento de tex
 
 [Recepción de pedidos](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Cómo activarla](../../end-user-and-partner-section/end-user-section/order-intake.md#como-activarla) · [Comprobar un pedido nuevo](../../end-user-and-partner-section/end-user-section/order-intake.md#comprobar-un-pedido-nuevo) · [Configurar la exportación al ERP (administradores)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurar-la-exportacion-al-erp-administradores)
 
+### Nexus OCR · Nexus Classic
+
+En los **ajustes de OCR** se puede elegir **Nexus** o **Nexus Classic**. Ambos usan el mismo motor. Nexus conserva `D-64372` como una unidad. Classic devuelve `D`, `-` y `64372` por separado para las reglas de extracción existentes. Si una línea genera dudas, DocBits puede recurrir a un segundo servicio OCR y conservar las líneas fiables.
+
+En una comparación de 45 documentos de la UE, Nexus con respaldo por línea recuperó el **95,5 %** de las palabras de referencia en páginas con texto de referencia exacto. Google Document AI por sí solo alcanzó el **95,6 %**. Aproximadamente la mitad de las páginas procesadas no necesitó OCR externo. Ambas opciones estaban visibles en el sandbox V2612. Falta la verificación final del respaldo de Classic.
+
+![Reconocimiento de palabras en 45 documentos](../../.gitbook/assets/v2612-nexus-es.png)
+
+[Ajustes de OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### Del informe Touchless Intelligence a los documentos
 
 Seleccione el motivo de intervención manual, el período y el tipo de documento. Al abrir **Documentos**, el panel lateral conserva el motivo, el área, el recuento y los filtros. Busque un proveedor para saber si varios documentos presentan el mismo problema. Cuando hay una propuesta de cambio, la vista de detalle muestra el problema y una vista previa. La aplicación de una selección editada sigue en pruebas.

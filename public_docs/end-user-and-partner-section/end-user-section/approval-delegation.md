@@ -18,7 +18,7 @@ Utilice la búsqueda `/sitemap?q=Vertretung` para encontrar las páginas disponi
 4. Revise la vista previa. Solo si el período incluye el día de hoy, **Actualmente abierto: N** indica el número de aprobaciones pendientes en este momento. Si no hay ninguna, se omite la cifra. No se hacen previsiones para períodos futuros.
 5. Seleccione **Salven al diputado**. La delegación finaliza automáticamente al terminar el último día.
 
-![Un período con la persona representada fijada y una vista previa del día de hoy](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Nueva delegación con el correo electrónico activado](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Solo una persona puede sustituirle cada día. Si los períodos se solapan y la regla existente está disponible, DocBits muestra el nombre de quien le sustituye y el período correspondiente. Seleccione **Abrir la delegación existente** o cambie las fechas.
 
@@ -27,7 +27,7 @@ Solo una persona puede sustituirle cada día. Si los períodos se solapan y la r
 En **Mi delegación** encontrará la tarjeta **Avisos**. Un punto en la barra lateral indica que hay avisos sin leer. No hay una campana específica para las delegaciones.
 
 {% hint style="info" %}
-**Pendiente de confirmación.** Está previsto que la opción **Informar por correo electrónico a la persona delegada y recordárselo al inicio** envíe un correo de inmediato y un recordatorio el primer día. El servidor solo muestra los comentarios guardados a la persona representada y a quien la sustituye. El diálogo actual aún no envía el comentario al guardar.
+Para avisar a su suplente, active la opción de correo electrónico antes de guardar. Está desactivada de forma predeterminada. El suplente recibirá un aviso al guardar y un recordatorio el primer día. Ambos pueden incluir su comentario. Si la delegación comienza hoy, los dos mensajes pueden llegar hoy.
 {% endhint %}
 
 ### Modificar o revocar una delegación
@@ -37,10 +37,10 @@ Abra la entrada del calendario. Seleccione **Editar adjunto** para ajustar el pe
 ## Aprobar en nombre de otras personas
 
 {% hint style="info" %}
-**Filtro previsto para el panel, pendiente de confirmación.** Cuando haya reglas que le designen como sustituto, está previsto que aparezca un icono en la barra de herramientas. Al pasar el puntero por encima se mostrarán los períodos. El icono solo se pondrá de color naranja si hoy sustituye a alguien. Haga clic en él para filtrar la lista de documentos por todas las personas a las que sustituye en ese momento, aunque sean varias a la vez.
+Pase el cursor sobre el icono naranja de delegación en el panel para ver a quién sustituye. Haga clic para mostrar solo las aprobaciones pendientes que puede tramitar en nombre de esas personas. Haga clic de nuevo para quitar el filtro.
 {% endhint %}
 
-![Filtro previsto para el panel con los períodos de varias personas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Panel filtrado por dos personas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Abra el documento con su propia cuenta. Compruebe en el formulario de aprobación a quién representa y en qué etapa interviene.
 2. Revise el documento. Al actuar en nombre de otra persona, solo puede utilizar **Aprobar** y **Aprobar y corregir**. Las opciones **Rechazar**, **En espera** y **Rechazar y corregir** quedan excluidas.

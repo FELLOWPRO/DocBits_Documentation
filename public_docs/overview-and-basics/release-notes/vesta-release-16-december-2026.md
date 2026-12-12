@@ -6,6 +6,8 @@ Opis dotyczy środowiska testowego z 11 grudnia. Dostępność zależy od ostate
 
 ## Nowe funkcje
 
+W wydaniu V2612 DocBits wprowadza dwie wersje OCR, **Nexus** i **Nexus Classic**.
+
 ### Company Brain
 
 Zadawaj pytania dotyczące dokumentów organizacji i otwieraj wskazane fragmenty, aby sprawdzić odpowiedzi. Porównaj na przykład kartę produktu z certyfikatami dostawcy, aby ustalić, który certyfikat wygaśnie najwcześniej, a który nie ma daty ważności.

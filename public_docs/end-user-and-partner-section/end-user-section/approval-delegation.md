@@ -86,6 +86,8 @@ Turning the feature off hides the menu entries and pages. Saved rules remain in 
 
 As an organisation administrator, open **Delegations > My team > Org chart > Cards**. The assignment lets a lead manage delegations for their team. It grants no document access or approval rights.
 
+If your organisation has enabled the settings assistant, you can open it as an organisation admin in your own delegation view, in My team and in the org chart. Ask how to assign a manager, use group suggestions or import a CSV file. You make the changes in the chart yourself.
+
 * **Place a card.** Drag a person from **Without manager** onto an empty part of the chart. Drag the card to reposition it. Only your browser saves the position for your account and organisation. Drop the card onto the manager’s card to save the reporting line for the team.
 * **Connect two people.** Drag a line from the bottom connection point on the manager’s card to the top point on the team member’s card. You can also start at the top of the team member’s card and drag to the manager.
 * **Remove a connection.** Select the line and click **×**. Select **Undo** to restore it.

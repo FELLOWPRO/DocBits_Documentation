@@ -6,6 +6,56 @@ Depois de o DocBits MCP estar ligado (consulte [Configuração e instalação](s
 Funcionam da mesma forma no Claude Code, no Gemini CLI e no Codex — os pedidos são em linguagem natural, não comandos.
 {% endhint %}
 
+## Ajuda rápida no chat do DocBits
+
+Abra as **Configurações** do DocBits e clique na **lâmpada**. Faça uma pergunta breve na página relevante e pressione **Enter**. Não é preciso saber o nome da ferramenta. As imagens mostram a navegação em uma organização de teste e não comprovam que uma ferramenta MCP foi executada.
+
+A pergunta depende da sua tarefa. O chat requer acesso às configurações e o assistente deve estar ativo. Apenas administradores da organização podem confirmar as alterações propostas. Se não tiver acesso, encaminhe a pergunta ao administrador. O assistente de validação do documento explica os campos que bloqueiam o processo e não altera as configurações.
+
+### Cliente · faltam faturas
+
+> Onde verifico falhas de importação FTP e o intervalo entre tentativas? Não mostre dados de conexão nem altere nada.
+
+Abra a página de importação e pergunte sobre os erros de FTP. Acesse a configuração pelo cartão e confira a conexão e a última importação. A ausência de erros de autenticação não garante o sucesso da importação.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-pt.png" alt="Assistente de configurações · Onde verifico falhas de importação FTP e o intervalo entre tentativas?" width="375"><figcaption><p>Assistente de configurações · Onde verifico falhas de importação FTP e o intervalo entre tentativas?</p></figcaption></figure>
+
+### Consultoria júnior · configurar notas de crédito
+
+> Onde encontro as configurações dos campos das notas de crédito (CREDIT_NOTE)? Mostre o link sem alterar nada.
+
+Na página de tipos de documento, pergunte onde estão os campos das notas de crédito. Abra o cartão de campos e confira o grupo correspondente antes de criar um campo.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-pt.png" alt="Assistente de configurações · Onde encontro as configurações dos campos das notas de crédito (CREDIT_NOTE)?" width="375"><figcaption><p>Assistente de configurações · Onde encontro as configurações dos campos das notas de crédito (CREDIT_NOTE)?</p></figcaption></figure>
+
+### Consultoria sênior · verificar uma regra
+
+> Onde está o registro de execução das regras de validação personalizadas (Rule Execution Log)? Mostre o link sem alterar nada.
+
+Abra o registro indicado e procure a execução pelo ID do documento. Identifique a regra que sinalizou o campo antes de considerar uma alteração.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-pt.png" alt="Assistente de configurações · Onde está o registro de execução das regras de validação personalizadas (Rule Execution Log)?" width="375"><figcaption><p>Assistente de configurações · Onde está o registro de execução das regras de validação personalizadas (Rule Execution Log)?</p></figcaption></figure>
+
+### Consultoria sênior · divergência em um pedido
+
+> Onde verifico as tolerâncias de quantidade e preço unitário na associação de pedidos (PO Matching)? Não altere nada.
+
+Abra as configurações do tipo de documento. Compare as tolerâncias de quantidade e preço unitário com o documento. Verifique a unidade de medida antes de alterar os limites.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-pt.png" alt="Assistente de configurações · Onde verifico as tolerâncias de quantidade e preço unitário na associação de pedidos (PO Matching)?" width="375"><figcaption><p>Assistente de configurações · Onde verifico as tolerâncias de quantidade e preço unitário na associação de pedidos (PO Matching)?</p></figcaption></figure>
+
+### Administração da organização · alterar a extração de códigos QR
+
+> Proponha desativar a extração de códigos QR (QR_CODE_EXTRACTION). Mostre a alteração para confirmação.
+
+Peça ao assistente que mostre o que mudaria ao desativar a extração de códigos QR. O nome técnico na imagem é opcional. O link abre a página de configuração. **Aplicar** abre a prévia.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a02-20261212-pt.png" alt="Administração da organização · alterar a extração de códigos QR" width="375"><figcaption><p>Administração da organização · alterar a extração de códigos QR</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-confirm-20261212-pt.png" alt="Prévia da extração de códigos QR para toda a organização" width="375"><figcaption><p>Prévia da extração de códigos QR para toda a organização</p></figcaption></figure>
+
+Confira a organização e a mudança de **Ativado para Desligado**. Ao cancelar, como neste exemplo, o valor permanece igual. Confirme apenas depois de verificar e aprovar a alteração. Consulte o valor novamente e confira o prazo para desfazer, se a opção estiver disponível.
+
 ## Ver os exemplos em vídeo
 
 Consulte [O DocBits MCP na prática](video-examples/README.md): trabalho diário, administração, planeamento de Workflow e informações do Infor com gráficos e briefings matinais.
@@ -73,6 +123,62 @@ Utiliza `set_preference` (que limpa a cache automaticamente) + `get_preference` 
 > *"Liste os nossos tipos de documento e mostre as definições de campos de 'Invoice'."*
 
 Utiliza `list_document_types` + `get_field_settings`.
+
+## Verificar configurações e diagnosticar problemas com o MCP
+
+Consulte as ferramentas disponíveis na sua conexão. Elas dependem da versão, das permissões e dos módulos ativos. As capturas de tela mostram onde conferir os resultados no DocBits. Confirme cada alteração separadamente, inclusive ao desfazê-la.
+
+### Quais tipos de documento seriam alterados?
+
+> Mostre as configurações das notas de crédito e uma prévia das alterações. Aguarde minha autorização.
+
+![Tipos de documento com controles separados para ativação e extração](../../.gitbook/assets/doctypes-activation-20261207-pt.png)
+
+Confira a linha e o controle. Se o valor atual mudar, solicite outra prévia.
+
+| Tarefa|Ferramentas MCP |
+| --- | --- |
+| Localizar uma configuração|`find_setting` localiza configurações. `run_config_checks` verifica a configuração atual. `search_docs` pesquisa a ajuda pública. |
+| Alterar um valor|`apply_setting` exibe a prévia. Após a confirmação, `confirm_setting_change` salva o valor. `undo_setting_change` restaura o valor anterior. |
+| Alterar configurações relacionadas|Verifique o alcance com `preview_settings_action`. Confirme com `confirm_settings_action` e use `undo_settings_action` para desfazer a alteração após autorização. |
+
+### Por que faltam importações?
+
+> Compare as falhas de e-mail e FTP sem revelar dados da conexão nem fazer alterações.
+
+![Opções de importação FTP para selecionar arquivos e repetir tentativas](../../.gitbook/assets/import-ftp-wizard-options-20261207-pt.png)
+
+Verifique o padrão do nome do arquivo e o intervalo entre tentativas. O resumo da conexão omite caminhos e padrões.
+
+| Tarefa|Ferramentas MCP |
+| --- | --- |
+| Verificar as fontes|`read_import_email` lista as caixas de correio. `read_import_ftp` mostra o estado do FTP e as tentativas com falha. Compare com a última importação bem-sucedida. |
+
+### Por que o campo foi sinalizado?
+
+> Mostre os resultados registrados para esta fatura. Teste uma regra sem salvar alterações.
+
+![Registro de execução de regras com filtros de documento e resultado](../../.gitbook/assets/rule-execution-logs-dashboard-dialog-20261207-pt.png)
+
+No NOVA, use o ID do documento para localizar a execução. Uma regra ativa pode não ter sido executada.
+
+| Tarefa|Ferramentas MCP |
+| --- | --- |
+| Verificar os resultados|`list_validation_rules` lista as regras do tipo de documento. `explain_document_rules` explica os resultados registrados. |
+| Testar uma regra|Passe `document_id` e apenas um dos parâmetros `rule_id` ou `rule` para `test_validation_rule`. Consulte as propostas de melhoria separadamente com `list_improvement_requests`. |
+
+### Por que o pedido não foi associado?
+
+> Verifique se o pedido chegou e mostre divergências recorrentes para este fornecedor. Mantenha as tolerâncias atuais.
+
+![Configurações do pedido com tolerâncias de quantidade e preço unitário](../../.gitbook/assets/doc-type-settings-po-card-20261207-pt.png)
+
+Verifique a unidade de medida antes de considerar um aumento da tolerância.
+
+| Tarefa|Ferramentas MCP |
+| --- | --- |
+| Verificar a importação|`get_po_sync_status` busca o número exato do pedido. `read_po_matching` mostra as configurações atuais de associação. |
+| Identificar padrões|`touchless_get_po_match_patterns` usa `supplier_key` para analisar falhas de associação automática resolvidas manualmente nos últimos 90 dias. |
 
 ## Estado e diagnóstico
 

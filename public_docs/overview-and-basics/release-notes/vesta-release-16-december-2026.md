@@ -26,6 +26,16 @@ W środowisku sandbox potwierdzono jeden udany eksport do **Infor M3**. Przetwar
 
 [Przyjmowanie zamówień](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Jak aktywować](../../end-user-and-partner-section/end-user-section/order-intake.md#jak-aktywowac) · [Sprawdzanie nowego zamówienia](../../end-user-and-partner-section/end-user-section/order-intake.md#sprawdzanie-nowego-zamowienia) · [Konfiguracja eksportu do ERP (administratorzy)](../../end-user-and-partner-section/end-user-section/order-intake.md#konfiguracja-eksportu-do-erp-administratorzy)
 
+### Nexus OCR · Nexus Classic
+
+W **ustawieniach OCR** organizacja może wybrać **Nexus** lub **Nexus Classic**. Oba warianty korzystają z tego samego silnika. Nexus zachowuje `D-64372` jako całość. Classic zwraca osobno `D`, `-` i `64372` dla istniejących reguł ekstrakcji. Przy niepewnym wierszu DocBits może skorzystać z drugiej usługi OCR i zachować wiarygodne wiersze.
+
+W porównaniu obejmującym 45 dokumentów z UE Nexus z dodatkową weryfikacją wierszy odnalazł **95,5%** słów wzorcowych na stronach z dokładnym tekstem odniesienia. Sam Google Document AI osiągnął **95,6%**. Około połowy przetworzonych stron nie wymagało zewnętrznej usługi OCR. Obie opcje były widoczne w środowisku testowym V2612. Końcowa weryfikacja mechanizmu rezerwowego Classic jest w toku.
+
+![Rozpoznawanie słów w 45 dokumentach](../../.gitbook/assets/v2612-nexus-pl.png)
+
+[Ustawienia OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### Od raportu Touchless Intelligence do dokumentów
 
 Wybierz przyczynę interwencji ręcznej, okres i typ dokumentu, a następnie otwórz **Dokumenty**. Panel boczny zachowuje przyczynę, obszar, liczbę dokumentów i filtry. Wyszukaj dostawcę, aby sprawdzić, czy problem powtarza się w kilku dokumentach. Jeśli dostępna jest propozycja zmiany, widok szczegółowy pokazuje problem i podgląd rozwiązania. Zastosowanie zmodyfikowanej propozycji jest jeszcze testowane.

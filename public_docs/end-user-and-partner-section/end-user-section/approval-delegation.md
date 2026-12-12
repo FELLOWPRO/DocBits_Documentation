@@ -37,7 +37,7 @@ Aktivieren Sie vor dem Speichern die E-Mail-Option, wenn Sie Ihre Vertretung ben
 ## Für andere genehmigen
 
 {% hint style="info" %}
-Zeigen Sie im Dashboard auf das orange Vertretungssymbol, um zu sehen, wen Sie vertreten. Ein Klick zeigt nur offene Genehmigungen, die Sie für diese Personen übernehmen können. Ein erneuter Klick hebt den Filter auf.
+Zeigen Sie im Dashboard auf das orange Vertretungssymbol, um zu sehen, wen Sie vertreten. Ein Klick zeigt nur offene Genehmigungen, die Sie für diese Personen übernehmen können. Ein erneuter Klick hebt den Filter auf. Wenn alle Vertretungen erst später beginnen, ist das Symbol grau. Ein Klick filtert die Liste direkt im Dashboard. Bis zum Beginn der ersten Vertretung bleibt sie leer. Die Verwaltung öffnen Sie über das Seitenmenü.
 {% endhint %}
 
 ![Dashboard nach zwei vertretenen Personen gefiltert](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ Wenn Sie die Funktion ausschalten, verschwinden die Menüeinträge und Seiten. G
 
 Öffnen Sie als Organisationsadministrator **Vertretungen > Mein Team > Orgchart > Karten**. Die Zuordnung erlaubt einer Leitung, Vertretungen im eigenen Team zu verwalten. Sie gewährt weder Dokumentzugriff noch Genehmigungsrechte.
 
+* **Karte platzieren.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf eine freie Stelle im Orgchart. Ziehen Sie die Karte an die gewünschte Position. Ihr Browser merkt sich die Position für Ihr Konto und Ihre Organisation. Um die Zuordnung für das Team zu speichern, ziehen Sie die Karte auf die Karte der Leitung.
 * **Verbindung erstellen.** Ziehen Sie eine Linie vom unteren Andockpunkt der Leitung zum oberen Andockpunkt des Teammitglieds. Sie können auch oben beim Teammitglied beginnen und die Linie zur Leitung ziehen.
 * **Verbindung lösen.** Klicken Sie auf die Linie und dann auf **×**. Mit **Rückgängig** stellen Sie die Verbindung wieder her.
 * **Personen zuordnen.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf die Karte der Leitung. Für mehrere Personen markieren Sie die Namen, wählen **Auswahl zuordnen** und suchen die Leitung.

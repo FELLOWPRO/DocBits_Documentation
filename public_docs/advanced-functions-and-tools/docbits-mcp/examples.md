@@ -74,6 +74,62 @@ Utiliza `set_preference` (que borra la caché automáticamente) + `get_preferenc
 
 Utiliza `list_document_types` + `get_field_settings`.
 
+## Comprobar la configuración y diagnosticar problemas con MCP
+
+Consulte las herramientas que ofrece su conexión. La disponibilidad depende de la versión, los permisos y los módulos activos. Las capturas muestran dónde comprobar los resultados en DocBits. Confirme cada cambio por separado, incluso al deshacerlo.
+
+### ¿Qué tipos de documento cambiarían?
+
+> Muestra la configuración de los abonos y una vista previa de los cambios. Espera mi autorización.
+
+![Tipos de documento con controles independientes para la activación y la extracción](../../.gitbook/assets/doctypes-activation-20261207-es.png)
+
+Compruebe la fila y el control. Si cambia el valor actual, solicite otra vista previa.
+
+| Tarea|Herramientas MCP |
+| --- | --- |
+| Buscar un ajuste|`find_setting` busca ajustes. `run_config_checks` comprueba la configuración. `search_docs` consulta la ayuda pública. |
+| Cambiar un valor|`apply_setting` genera la vista previa. Tras la autorización, `confirm_setting_change` guarda el valor. `undo_setting_change` restaura el valor anterior. |
+| Modificar ajustes relacionados|Revise el alcance con `preview_settings_action`. Confirme con `confirm_settings_action` y use `undo_settings_action` si se autoriza deshacer el cambio. |
+
+### ¿Por qué faltan importaciones?
+
+> Compara los fallos de correo y FTP sin revelar los datos de conexión ni modificar nada.
+
+![Opciones de importación FTP para seleccionar archivos y programar reintentos](../../.gitbook/assets/import-ftp-wizard-options-20261207-es.png)
+
+Revise el patrón de nombres y el intervalo entre reintentos. El resumen de conexión omite las rutas y los patrones.
+
+| Tarea|Herramientas MCP |
+| --- | --- |
+| Comprobar orígenes|`read_import_email` enumera los buzones. `read_import_ftp` muestra el estado de FTP y los intentos fallidos. Compare ambos con la última importación correcta. |
+
+### ¿Por qué se ha marcado un campo?
+
+> Muestra los resultados guardados de esta factura. Prueba una regla sin guardar cambios.
+
+![Registro de ejecución de reglas con filtros de documento y resultado](../../.gitbook/assets/rule-execution-logs-page-20261207-es.png)
+
+En NOVA, busque la ejecución por el ID del documento. Que una regla esté activa no demuestra que se haya ejecutado.
+
+| Tarea|Herramientas MCP |
+| --- | --- |
+| Revisar resultados|`list_validation_rules` enumera las reglas del tipo de documento. `explain_document_rules` explica los resultados guardados. |
+| Probar una regla|Pase `document_id` y una de las opciones `rule_id` o `rule` a `test_validation_rule`. Revise las propuestas de mejora por separado con `list_improvement_requests`. |
+
+### ¿Por qué no se ha conciliado el pedido?
+
+> Comprueba si llegó el pedido y muestra las diferencias recurrentes de este proveedor. Mantén las tolerancias actuales.
+
+![Ajustes del pedido con tolerancias de cantidad y precio unitario](../../.gitbook/assets/doc-type-settings-po-card-20261207-es.png)
+
+Compruebe la unidad de medida antes de plantearse aumentar la tolerancia.
+
+| Tarea|Herramientas MCP |
+| --- | --- |
+| Comprobar la importación|`get_po_sync_status` busca el número exacto del pedido. `read_po_matching` muestra los ajustes actuales de conciliación. |
+| Detectar patrones|`touchless_get_po_match_patterns` utiliza `supplier_key` para analizar los fallos de conciliación automática que se resolvieron manualmente en los últimos 90 días. |
+
 ## Estado y diagnóstico
 
 > *"¿Están bien ahora mismo la API de DocBits y el worker de procesamiento? ¿Con qué usuario estoy conectado?"*

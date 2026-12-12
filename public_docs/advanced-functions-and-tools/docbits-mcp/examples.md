@@ -78,9 +78,13 @@ Utilise `list_document_types` + `get_field_settings`.
 
 Consultez les outils proposés par votre connexion. Leur disponibilité dépend de la version, des autorisations et des modules actifs. Les captures indiquent où contrôler les résultats dans DocBits. Confirmez chaque modification séparément, y compris une annulation.
 
+Ces conversations proviennent de l’assistant de configuration d’une organisation de test. Posez la question dans les paramètres. Vérifiez le lien pertinent et comparez la réponse à votre configuration. Les réponses peuvent varier. Les captures illustrent la navigation sans attester d’un appel MCP.
+
 ### Quels types de documents seraient modifiés ?
 
 > Affiche les paramètres des avoirs et un aperçu des modifications. Attends mon accord.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-fr.png" alt="Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?" width="375"><figcaption><p>Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?</p></figcaption></figure>
 
 ![Types de documents avec commandes distinctes pour l’activation et l’extraction](../../.gitbook/assets/doctypes-activation-20261207-fr.png)
 
@@ -96,6 +100,8 @@ Vérifiez la ligne et le bouton concernés. Si la valeur actuelle change, demand
 
 > Compare les échecs par e-mail et FTP sans révéler les données de connexion ni modifier les paramètres.
 
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-fr.png" alt="Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?" width="375"><figcaption><p>Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?</p></figcaption></figure>
+
 ![Options d’import FTP pour la sélection des fichiers et les nouvelles tentatives](../../.gitbook/assets/import-ftp-wizard-options-20261207-fr.png)
 
 Vérifiez ici le motif du nom de fichier et le délai entre deux tentatives. Le résumé de connexion omet les chemins et les motifs.
@@ -107,6 +113,8 @@ Vérifiez ici le motif du nom de fichier et le délai entre deux tentatives. Le 
 ### Pourquoi ce champ est-il signalé ?
 
 > Montre les résultats enregistrés pour cette facture. Teste une règle sans enregistrer de modification.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-fr.png" alt="Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?" width="375"><figcaption><p>Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?</p></figcaption></figure>
 
 ![Journal d’exécution des règles avec filtres par document et résultat](../../.gitbook/assets/rule-execution-logs-page-20261207-fr.png)
 
@@ -120,6 +128,8 @@ Dans NOVA, recherchez l’exécution avec l’identifiant du document. Une règl
 ### Pourquoi le rapprochement a-t-il échoué ?
 
 > Vérifie la réception de la commande et indique les écarts récurrents pour ce fournisseur. Conserve les tolérances actuelles.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-fr.png" alt="Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?" width="375"><figcaption><p>Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?</p></figcaption></figure>
 
 ![Paramètres de rapprochement avec tolérances de quantité et de prix unitaire](../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png)
 

@@ -6,6 +6,8 @@ Cet aperçu reflète l’environnement de test au 11 décembre. La disponibilit�
 
 ## Nouvelles fonctionnalités
 
+Avec V2612, DocBits introduit deux versions de reconnaissance optique de caractères, **Nexus** et **Nexus Classic**.
+
 ### Company Brain
 
 Posez des questions sur les documents de votre organisation et ouvrez les passages cités pour vérifier les réponses. Comparez par exemple une fiche produit aux certificats du fournisseur pour déterminer lequel expire en premier et lequel ne précise aucune date d’expiration.
@@ -25,16 +27,6 @@ L’organisation doit disposer de l’abonnement **AI Workforce**. L’administr
 Un export vers **Infor M3** a abouti en sandbox. Le traitement du texte collé peut encore se bloquer. La correction reste à vérifier en sandbox et les autres destinations ERP restent à confirmer.
 
 [Prise de commandes](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activation](../../end-user-and-partner-section/end-user-section/order-intake.md#activation) · [Vérifier une nouvelle commande](../../end-user-and-partner-section/end-user-section/order-intake.md#verifier-une-nouvelle-commande) · [Configurer l'export ERP (administrateurs)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurer-lexport-erp-administrateurs)
-
-### Nexus OCR · Nexus Classic
-
-Dans les **paramètres OCR**, les organisations peuvent choisir **Nexus** ou **Nexus Classic**. Les deux utilisent le même moteur. Nexus conserve `D-64372` en un seul élément. Classic sépare `D`, `-` et `64372` pour les règles d’extraction existantes. En cas de doute sur une ligne, DocBits peut consulter un second service OCR et conserver les lignes fiables.
-
-Sur 45 documents de l’UE, Nexus avec recours au second service par ligne a retrouvé **95,5 %** des mots de référence sur les pages dotées d’un texte de référence exact. Google Document AI seul a atteint **95,6 %**. Environ la moitié des pages traitées n’ont nécessité aucun appel OCR externe. Les deux options étaient visibles en sandbox V2612. La vérification finale du mécanisme de secours de Classic reste ouverte.
-
-![Reconnaissance des mots sur 45 documents](../../.gitbook/assets/v2612-nexus-fr.png)
-
-[Paramètres OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
 
 ### Retrouver les pièces dans Touchless Intelligence
 

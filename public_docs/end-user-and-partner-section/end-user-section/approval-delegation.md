@@ -18,7 +18,7 @@ Utilisez la recherche `/sitemap?q=Vertretung` pour trouver les pages accessibles
 4. Vérifiez l’aperçu. Le libellé **Actuellement en cours : N** indique le nombre d’approbations en attente uniquement si la période inclut la journée en cours. Si ce nombre est nul, il ne s’affiche pas. Aucune prévision n’est fournie pour les périodes à venir.
 5. Sélectionnez **Sauver le député**. La délégation prend fin automatiquement à l’issue du dernier jour.
 
-![Période unique avec personne représentée prédéfinie et aperçu pour la journée en cours](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Nouvelle délégation avec envoi par e-mail activé](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Une seule personne peut vous remplacer par jour. Si les périodes se chevauchent et que la règle existante est disponible, DocBits affiche le nom de la personne qui vous remplace et la période correspondante. Sélectionnez **Ouvrir la délégation existante** ou modifiez les dates.
 
@@ -27,7 +27,7 @@ Une seule personne peut vous remplacer par jour. Si les périodes se chevauchent
 Dans **Ma délégation**, vous trouverez la carte **Avis**. Un point dans la barre latérale signale les avis non lus. Il n’y a pas de cloche distincte pour les délégations.
 
 {% hint style="info" %}
-**À confirmer.** L’option prévue **Informer le suppléant par e-mail et lui envoyer un rappel au début de la délégation** devrait envoyer un e-mail immédiatement et un rappel le premier jour. Le serveur n’affiche les commentaires enregistrés qu’à la personne représentée et à son suppléant. La boîte de dialogue actuelle ne transmet pas encore le commentaire lors de l’enregistrement.
+Pour prévenir la personne qui vous remplace, activez l’envoi par e-mail avant d’enregistrer. Cette option est désactivée par défaut. La personne reçoit une notification à l’enregistrement et un rappel le premier jour. Les deux messages peuvent contenir votre note. Si la délégation débute aujourd’hui, les deux messages peuvent arriver aujourd’hui.
 {% endhint %}
 
 ### Modifier ou révoquer une délégation
@@ -37,10 +37,10 @@ Ouvrez l’entrée du calendrier. Sélectionnez **Adjoint de modification** pour
 ## Approuver au nom d’autres personnes
 
 {% hint style="info" %}
-**Filtre du tableau de bord prévu, à confirmer.** Dès qu’une règle vous désigne comme suppléant, une icône devrait apparaître dans la barre d’outils. Son infobulle indique les périodes. L’icône ne devient orange que si vous remplacez effectivement quelqu’un aujourd’hui. Un clic filtre la liste des documents pour toutes les personnes que vous remplacez actuellement, même si vous en remplacez plusieurs à la fois.
+Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre.
 {% endhint %}
 
-![Filtre prévu pour le tableau de bord avec les périodes de plusieurs personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Tableau de bord filtré sur deux personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Ouvrez le document avec votre propre compte. Vérifiez dans le formulaire d’approbation au nom de qui et à quel niveau vous intervenez.
 2. Vérifiez le document. En tant que suppléant, vous ne pouvez utiliser que **Approuver** et **Approuver et corriger**. Les actions **Rejeter**, **En attente** et **Rejeter et corriger** sont exclues.

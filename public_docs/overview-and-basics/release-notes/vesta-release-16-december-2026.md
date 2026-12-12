@@ -6,6 +6,8 @@ Dit overzicht is gebaseerd op de sandbox van 11 december. De beschikbaarheid han
 
 ## Nieuwe functies
 
+Met V2612 introduceert DocBits twee OCR-versies, **Nexus** en **Nexus Classic**.
+
 ### Company Brain
 
 Stel vragen over documenten van uw organisatie en open de aangehaalde passages om de antwoorden te controleren. Vergelijk bijvoorbeeld een productblad met leverancierscertificaten om te zien welk certificaat het eerst verloopt en bij welk certificaat de vervaldatum ontbreekt.
@@ -25,16 +27,6 @@ De organisatie heeft **AI Workforce** nodig. De beheerder kent toegangsrechten t
 In de sandbox is één export naar **Infor M3** geslaagd. De verwerking van geplakte tekst kan nog vastlopen. De correctie moet nog in de sandbox worden getest. Andere ERP-bestemmingen zijn nog niet bevestigd.
 
 [Orderverwerking](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activeren](../../end-user-and-partner-section/end-user-section/order-intake.md#activeren) · [Een nieuwe bestelling controleren](../../end-user-and-partner-section/end-user-section/order-intake.md#een-nieuwe-bestelling-controleren) · [ERP-export instellen (beheerders)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-instellen-beheerders)
-
-### Nexus OCR · Nexus Classic
-
-In de **OCR-instellingen** kunnen organisaties **Nexus** of **Nexus Classic** kiezen. Beide gebruiken dezelfde herkenning. Nexus houdt `D-64372` bij elkaar. Classic geeft `D`, `-` en `64372` apart terug voor bestaande extractieregels. Bij twijfel over een regel kan DocBits een tweede OCR-dienst raadplegen en de betrouwbare regels behouden.
-
-Bij een vergelijking op 45 EU-documenten vond Nexus met terugval per regel **95,5%** van de referentiewoorden terug op pagina’s met een exacte referentietekst. Google Document AI alleen haalde **95,6%**. Ongeveer de helft van de verwerkte pagina’s had geen externe OCR-aanroep nodig. Beide opties waren zichtbaar in de V2612-sandbox. De laatste controle van de terugval bij Classic staat nog open.
-
-![Woordherkenning op 45 documenten](../../.gitbook/assets/v2612-nexus-nl.png)
-
-[OCR-instellingen](../../administration-and-setup/settings/document-processing/ocr-settings.md)
 
 ### Van Touchless Intelligence naar de betrokken documenten
 

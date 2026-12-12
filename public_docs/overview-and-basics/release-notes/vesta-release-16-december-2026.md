@@ -26,6 +26,16 @@ Auf der Sandbox wurde ein erfolgreicher Export nach **Infor M3** bestätigt. Die
 
 [Auftragseingang](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Aktivieren](../../end-user-and-partner-section/end-user-section/order-intake.md#aktivieren) · [Einen neuen Auftrag prüfen](../../end-user-and-partner-section/end-user-section/order-intake.md#einen-neuen-auftrag-prufen) · [ERP-Export einrichten (Administratoren)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-einrichten-administratoren)
 
+### Nexus OCR · Nexus Classic
+
+Unter **Einstellungen → OCR** stehen **Nexus** und **Nexus Classic** zur Auswahl. Beide nutzen dieselbe Texterkennung. Nexus erhält eine gedruckte Kennung wie `D-64372` als Einheit. Classic gibt `D`, `-` und `64372` für bestehende Extraktionsregeln getrennt aus. Bei unsicheren Zeilen kann DocBits einen zweiten OCR-Dienst hinzuziehen und die zuverlässig erkannten Zeilen beibehalten.
+
+Im Vergleich mit 45 EU-Dokumenten fand Nexus mit zeilenweisem Rückgriff auf den zweiten Dienst **95,5 %** der Referenzwörter auf Seiten mit exaktem Vergleichstext wieder. Google Document AI allein erreichte **95,6 %**. Rund die Hälfte der verarbeiteten Seiten kam ohne externen OCR-Aufruf aus. Beide Optionen waren in der V2612-Sandbox sichtbar. Die abschließende Prüfung des Rückfalls bei Classic steht aus.
+
+![Worterkennung auf 45 Dokumenten](../../.gitbook/assets/v2612-nexus-de.png)
+
+[OCR-Einstellungen](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### Vom Touchless-Bericht zu den betroffenen Belegen
 
 Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokumenttyp ein und öffnen Sie **Dokumente**. Im Seitenbereich bleiben Grund, betroffener Bereich, Anzahl und Filter sichtbar. Über die Lieferantensuche erkennen Sie, ob dasselbe Problem bei mehreren Belegen auftritt. Gibt es einen Änderungsvorschlag, zeigt die Detailansicht das Problem und eine Vorschau. Die Übernahme bearbeiteter Vorschläge ist noch in Prüfung.

@@ -6,6 +6,8 @@ Este avance refleja el entorno de pruebas del 11 de diciembre. La disponibilidad
 
 ## Nuevas funciones
 
+V2612 incorpora dos versiones de OCR en DocBits, **Nexus** y **Nexus Classic**.
+
 ### Company Brain
 
 Haga preguntas sobre los documentos de su organización y abra los fragmentos citados para comprobar las respuestas. Por ejemplo, compare una ficha de producto con los certificados del proveedor para saber cuál vence primero y cuál carece de fecha de caducidad.
@@ -25,16 +27,6 @@ La organización necesita **AI Workforce**. El administrador concede los permiso
 Se confirmó una exportación a **Infor M3** en sandbox. El procesamiento de texto pegado puede quedarse bloqueado. Falta verificar la corrección en sandbox y confirmar otros destinos ERP.
 
 [Recepción de pedidos](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Cómo activarla](../../end-user-and-partner-section/end-user-section/order-intake.md#como-activarla) · [Comprobar un pedido nuevo](../../end-user-and-partner-section/end-user-section/order-intake.md#comprobar-un-pedido-nuevo) · [Configurar la exportación al ERP (administradores)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurar-la-exportacion-al-erp-administradores)
-
-### Nexus OCR · Nexus Classic
-
-En los **ajustes de OCR** se puede elegir **Nexus** o **Nexus Classic**. Ambos usan el mismo motor. Nexus conserva `D-64372` como una unidad. Classic devuelve `D`, `-` y `64372` por separado para las reglas de extracción existentes. Si una línea genera dudas, DocBits puede recurrir a un segundo servicio OCR y conservar las líneas fiables.
-
-En una comparación de 45 documentos de la UE, Nexus con respaldo por línea recuperó el **95,5 %** de las palabras de referencia en páginas con texto de referencia exacto. Google Document AI por sí solo alcanzó el **95,6 %**. Aproximadamente la mitad de las páginas procesadas no necesitó OCR externo. Ambas opciones estaban visibles en el sandbox V2612. Falta la verificación final del respaldo de Classic.
-
-![Reconocimiento de palabras en 45 documentos](../../.gitbook/assets/v2612-nexus-es.png)
-
-[Ajustes de OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
 
 ### Del informe Touchless Intelligence a los documentos
 

@@ -26,6 +26,16 @@ QA confirmed one export to **Infor M3** in the sandbox. Processing pasted orders
 
 [Order Intake](../../end-user-and-partner-section/end-user-section/order-intake.md) · [How to activate](../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) · [Check a new order](../../end-user-and-partner-section/end-user-section/order-intake.md#check-a-new-order) · [Set up the ERP export (administrators)](../../end-user-and-partner-section/end-user-section/order-intake.md#set-up-the-erp-export-administrators)
 
+### Nexus OCR · Nexus Classic
+
+Under **Settings → OCR**, organisations can select **Nexus** or **Nexus Classic**. Both use the same recognition engine. Nexus keeps a printed identifier such as `D-64372` together. Classic returns `D`, `-` and `64372` separately for existing extraction rules. When a line is uncertain, DocBits can use a second OCR service and keep the reliable lines.
+
+In a comparison of 45 EU documents, Nexus with line-level fallback recovered **95.5%** of reference words on pages with exact reference text. Google Document AI alone recovered **95.6%**. About half of OCR-processed pages needed no external OCR call. Both options were visible in the V2612 sandbox. Final verification of the Classic fallback path is pending.
+
+![Word recognition on 45 documents](../../.gitbook/assets/v2612-nexus-en.png)
+
+[OCR settings](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### From a Touchless Intelligence report to the documents
 
 Select a reason for manual intervention, narrow the period and document type, then open **Documents**. The side panel keeps the reason, affected area, count and filters visible. Search by supplier to see whether the same problem affects several documents. Where a suggested change is available, the detail view shows the problem and a preview. Applying an edited selection is still under test.

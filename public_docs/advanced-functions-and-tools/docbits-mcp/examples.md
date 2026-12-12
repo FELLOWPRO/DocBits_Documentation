@@ -74,6 +74,62 @@ Usa `set_preference` (che svuota automaticamente la cache) + `get_preference` pe
 
 Usa `list_document_types` + `get_field_settings`.
 
+## Verificare le impostazioni e diagnosticare i problemi con MCP
+
+Consultare gli strumenti disponibili nella connessione. Dipendono dalla versione, dai permessi e dai moduli attivi. Le schermate mostrano dove verificare i risultati in DocBits. Confermare separatamente ogni modifica, anche per annullarla.
+
+### Quali tipi di documento cambierebbero?
+
+> Mostra le impostazioni delle note di credito e un’anteprima delle modifiche. Attendi la mia conferma.
+
+![Tipi di documento con comandi distinti per attivazione ed estrazione](../../.gitbook/assets/doctypes-activation-20261207-it.png)
+
+Controllare la riga e il comando. Se il valore attuale cambia, richiedere una nuova anteprima.
+
+| Attività|Strumenti MCP |
+| --- | --- |
+| Trovare un’impostazione|`find_setting` cerca le impostazioni. `run_config_checks` verifica la configurazione. `search_docs` consulta la guida pubblica. |
+| Modificare un valore|`apply_setting` mostra l’anteprima. Dopo la conferma, `confirm_setting_change` salva il valore. `undo_setting_change` ripristina quello precedente. |
+| Modificare impostazioni correlate|Verificare l’ambito con `preview_settings_action`. Confermare con `confirm_settings_action` e utilizzare `undo_settings_action` per un annullamento autorizzato. |
+
+### Perché mancano delle importazioni?
+
+> Confronta gli errori di posta elettronica e FTP senza mostrare dati di connessione né modificare nulla.
+
+![Opzioni di importazione FTP per la selezione dei file e i nuovi tentativi](../../.gitbook/assets/import-ftp-wizard-options-20261207-it.png)
+
+Controllare il modello del nome file e l’intervallo tra tentativi. Il riepilogo della connessione omette percorsi e modelli.
+
+| Attività|Strumenti MCP |
+| --- | --- |
+| Verificare le origini|`read_import_email` elenca le caselle di posta. `read_import_ftp` mostra lo stato FTP e i tentativi falliti. Confrontare con l’ultima importazione riuscita. |
+
+### Perché il campo è stato segnalato?
+
+> Mostra i risultati registrati per questa fattura. Prova una regola senza salvare modifiche.
+
+![Registro di esecuzione delle regole con filtri per documento e risultato](../../.gitbook/assets/rule-execution-logs-page-20261207-it.png)
+
+In NOVA cercare l’esecuzione tramite l’ID del documento. Una regola attiva potrebbe non essere stata eseguita.
+
+| Attività|Strumenti MCP |
+| --- | --- |
+| Esaminare i risultati|`list_validation_rules` elenca le regole del tipo di documento. `explain_document_rules` spiega i risultati registrati. |
+| Provare una regola|Passare `document_id` e uno solo tra `rule_id` e `rule` a `test_validation_rule`. Esaminare separatamente le proposte di miglioramento con `list_improvement_requests`. |
+
+### Perché l’ordine non è stato abbinato?
+
+> Verifica se l’ordine è arrivato e mostra gli scostamenti ricorrenti per questo fornitore. Lascia invariate le tolleranze.
+
+![Impostazioni dell’ordine con tolleranze per quantità e prezzo unitario](../../.gitbook/assets/doc-type-settings-po-card-20261207-it.png)
+
+Controllare l’unità di misura prima di valutare un aumento della tolleranza.
+
+| Attività|Strumenti MCP |
+| --- | --- |
+| Verificare l’importazione|`get_po_sync_status` cerca il numero esatto dell’ordine. `read_po_matching` mostra le impostazioni di abbinamento. |
+| Individuare ricorrenze|`touchless_get_po_match_patterns` usa `supplier_key` per analizzare gli abbinamenti automatici falliti e risolti manualmente negli ultimi 90 giorni. |
+
 ## Stato di salute e diagnostica
 
 > *"L’API DocBits e il worker di elaborazione sono attivi in questo momento? Con quale utente sono collegato?"*

@@ -74,6 +74,62 @@ Używa `set_preference` (które automatycznie czyści pamięć podręczną) oraz
 
 Używa `list_document_types` oraz `get_field_settings`.
 
+## Sprawdzanie ustawień i diagnozowanie problemów za pomocą MCP
+
+Sprawdź listę narzędzi dostępnych dla połączenia. Zależy ona od wersji, uprawnień i włączonych modułów. Zrzuty ekranu pokazują, gdzie sprawdzić wyniki w DocBits. Każdą zmianę i jej cofnięcie potwierdź osobno.
+
+### Które typy dokumentów ulegną zmianie?
+
+> Pokaż bieżące ustawienia faktur korygujących i podgląd zmian. Poczekaj na moją zgodę.
+
+![Typy dokumentów z osobnymi przełącznikami aktywacji i ekstrakcji](../../.gitbook/assets/doctypes-activation-20261207-pl.png)
+
+Sprawdź wiersz i przełącznik. Jeśli bieżąca wartość się zmieniła, poproś o nowy podgląd.
+
+| Zadanie|Narzędzia MCP |
+| --- | --- |
+| Znajdź ustawienie|`find_setting` wyszukuje ustawienia. `run_config_checks` sprawdza konfigurację. `search_docs` przeszukuje publiczną dokumentację. |
+| Zmień jedną wartość|`apply_setting` wyświetla podgląd. Po zatwierdzeniu `confirm_setting_change` zapisuje wartość. `undo_setting_change` przywraca poprzednią wartość. |
+| Zmień powiązane ustawienia|Sprawdź zakres za pomocą `preview_settings_action`. Potwierdź przez `confirm_settings_action`. Po uzyskaniu zgody cofnij zmianę za pomocą `undo_settings_action`. |
+
+### Dlaczego brakuje importów?
+
+> Porównaj błędy poczty i FTP. Nie pokazuj danych połączenia ani nie zmieniaj ustawień.
+
+![Opcje importu FTP dotyczące wyboru plików i ponawiania prób](../../.gitbook/assets/import-ftp-wizard-options-20261207-pl.png)
+
+Sprawdź wzorzec nazwy pliku i odstęp między próbami. Podsumowanie połączenia pomija ścieżki i wzorce.
+
+| Zadanie|Narzędzia MCP |
+| --- | --- |
+| Sprawdź źródła|`read_import_email` wyświetla skrzynki pocztowe. `read_import_ftp` pokazuje stan FTP i nieudane próby. Porównaj je z ostatnim udanym importem. |
+
+### Dlaczego oznaczono pole?
+
+> Pokaż zapisane wyniki dla tej faktury. Przetestuj jedną regułę bez zapisywania zmian.
+
+![Dziennik wykonania reguł z filtrami dokumentu i wyniku](../../.gitbook/assets/rule-execution-logs-page-20261207-pl.png)
+
+W NOVA znajdź wykonanie po identyfikatorze dokumentu. Sama aktywność reguły nie dowodzi jej wykonania.
+
+| Zadanie|Narzędzia MCP |
+| --- | --- |
+| Sprawdź wyniki|`list_validation_rules` wyświetla reguły dla typu dokumentu. `explain_document_rules` wyjaśnia zapisane wyniki. |
+| Przetestuj regułę|Przekaż do `test_validation_rule` parametr `document_id` i dokładnie jeden z parametrów `rule_id` lub `rule`. Propozycje ulepszeń sprawdź osobno za pomocą `list_improvement_requests`. |
+
+### Dlaczego nie dopasowano zamówienia?
+
+> Sprawdź, czy zamówienie dotarło, i pokaż powtarzające się różnice dla dostawcy. Nie zmieniaj tolerancji.
+
+![Ustawienia zamówień z tolerancjami ilości i ceny jednostkowej](../../.gitbook/assets/doc-type-settings-po-card-20261207-pl.png)
+
+Przed rozważeniem większej tolerancji sprawdź jednostkę miary.
+
+| Zadanie|Narzędzia MCP |
+| --- | --- |
+| Sprawdź import|`get_po_sync_status` wyszukuje dokładny numer zamówienia. `read_po_matching` pokazuje bieżące ustawienia dopasowania. |
+| Znajdź wzorce|`touchless_get_po_match_patterns` wykorzystuje `supplier_key` do analizy przypadków, w których w ciągu ostatnich 90 dni użytkownicy ręcznie dopasowali pozycje po nieudanej próbie automatycznej. |
+
 ## Stan i diagnostyka
 
 > *"Czy API DocBits i proces roboczy przetwarzania działają teraz poprawnie? Jako kto jestem połączony?"*

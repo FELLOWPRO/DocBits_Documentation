@@ -74,6 +74,62 @@ Utilise `set_preference` (qui vide automatiquement le cache) + `get_preference` 
 
 Utilise `list_document_types` + `get_field_settings`.
 
+## Vérifier les paramètres et diagnostiquer les erreurs avec MCP
+
+Consultez les outils proposés par votre connexion. Leur disponibilité dépend de la version, des autorisations et des modules actifs. Les captures indiquent où contrôler les résultats dans DocBits. Confirmez chaque modification séparément, y compris une annulation.
+
+### Quels types de documents seraient modifiés ?
+
+> Affiche les paramètres des avoirs et un aperçu des modifications. Attends mon accord.
+
+![Types de documents avec commandes distinctes pour l’activation et l’extraction](../../.gitbook/assets/doctypes-activation-20261207-fr.png)
+
+Vérifiez la ligne et le bouton concernés. Si la valeur actuelle change, demandez un nouvel aperçu.
+
+| Tâche|Outils MCP |
+| --- | --- |
+| Rechercher un paramètre|`find_setting` propose des paramètres. `run_config_checks` vérifie la configuration. `search_docs` consulte l’aide publique. |
+| Modifier une valeur|`apply_setting` affiche un aperçu. Après accord, `confirm_setting_change` enregistre la valeur. `undo_setting_change` rétablit la valeur précédente. |
+| Modifier des paramètres liés|Vérifiez la portée avec `preview_settings_action`. Confirmez avec `confirm_settings_action` et utilisez `undo_settings_action` pour une annulation autorisée. |
+
+### Pourquoi des imports manquent-ils ?
+
+> Compare les échecs par e-mail et FTP sans révéler les données de connexion ni modifier les paramètres.
+
+![Options d’import FTP pour la sélection des fichiers et les nouvelles tentatives](../../.gitbook/assets/import-ftp-wizard-options-20261207-fr.png)
+
+Vérifiez ici le motif du nom de fichier et le délai entre deux tentatives. Le résumé de connexion omet les chemins et les motifs.
+
+| Tâche|Outils MCP |
+| --- | --- |
+| Contrôler les sources|`read_import_email` liste les boîtes de réception. `read_import_ftp` indique l’état FTP et les échecs. Comparez avec le dernier import réussi. |
+
+### Pourquoi ce champ est-il signalé ?
+
+> Montre les résultats enregistrés pour cette facture. Teste une règle sans enregistrer de modification.
+
+![Journal d’exécution des règles avec filtres par document et résultat](../../.gitbook/assets/rule-execution-logs-page-20261207-fr.png)
+
+Dans NOVA, recherchez l’exécution avec l’identifiant du document. Une règle active n’a pas forcément été exécutée.
+
+| Tâche|Outils MCP |
+| --- | --- |
+| Vérifier les résultats|`list_validation_rules` liste les règles du type de document. `explain_document_rules` explique les résultats enregistrés. |
+| Tester une règle|Transmettez `document_id` et soit `rule_id`, soit `rule` à `test_validation_rule`. Consultez séparément les propositions d’amélioration avec `list_improvement_requests`. |
+
+### Pourquoi le rapprochement a-t-il échoué ?
+
+> Vérifie la réception de la commande et indique les écarts récurrents pour ce fournisseur. Conserve les tolérances actuelles.
+
+![Paramètres de rapprochement avec tolérances de quantité et de prix unitaire](../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png)
+
+Vérifiez l’unité de mesure avant d’envisager une tolérance supérieure.
+
+| Tâche|Outils MCP |
+| --- | --- |
+| Vérifier l’import|`get_po_sync_status` recherche le numéro exact de commande. `read_po_matching` affiche les paramètres de rapprochement. |
+| Détecter les tendances|`touchless_get_po_match_patterns` utilise `supplier_key` pour analyser les échecs de rapprochement automatique résolus manuellement au cours des 90 derniers jours. |
+
 ## Santé et diagnostics
 
 > *« L’API DocBits et le worker de traitement sont-ils opérationnels en ce moment ? Avec quel compte suis-je connecté ? »*

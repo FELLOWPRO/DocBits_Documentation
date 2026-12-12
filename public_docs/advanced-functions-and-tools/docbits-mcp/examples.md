@@ -6,6 +6,56 @@ Una volta collegato DocBits MCP (vedi [Configurazione e setup](setup-and-configu
 Funzionano allo stesso modo in Claude Code, Gemini CLI e Codex: i prompt sono in linguaggio naturale, non comandi.
 {% endhint %}
 
+## Assistenza rapida nella chat di DocBits
+
+Apri le **Impostazioni** di DocBits e fai clic sulla **lampadina**. Scrivi una breve domanda nella pagina pertinente e premi **Invio**. Non serve conoscere il nome dello strumento. Le immagini mostrano la navigazione in un’organizzazione di prova e non dimostrano l’esecuzione di una chiamata MCP.
+
+Il ruolo orienta la domanda. Per la chat occorre accedere alle impostazioni e l’assistente deve essere attivo. Solo gli amministratori dell’organizzazione possono confermare le modifiche proposte. Se non hai accesso, inoltra la domanda all’amministratore. L’assistente di convalida nel documento spiega i campi bloccanti e non può cambiare le impostazioni.
+
+### Cliente · mancano delle fatture
+
+> Dove controllo gli errori di importazione FTP e l’intervallo tra tentativi? Non mostrare dati di connessione e non modificare nulla.
+
+Apri la pagina di importazione e chiedi dove controllare gli errori FTP. Apri le impostazioni dalla scheda e controlla la connessione e l’ultima importazione. L’assenza di errori di autenticazione non garantisce il successo dell’importazione.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-it.png" alt="Assistente delle impostazioni · Dove controllo gli errori di importazione FTP e l’intervallo tra tentativi?" width="375"><figcaption><p>Assistente delle impostazioni · Dove controllo gli errori di importazione FTP e l’intervallo tra tentativi?</p></figcaption></figure>
+
+### Consulente junior · configurare le note di credito
+
+> Dove trovo le impostazioni dei campi delle note di credito (CREDIT_NOTE)? Mostra il link senza modificare nulla.
+
+Nei tipi di documento, chiedi dove si trovano i campi delle note di credito. Apri la scheda dei campi e verifica il gruppo interessato prima di aggiungere un campo.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-it.png" alt="Assistente delle impostazioni · Dove trovo le impostazioni dei campi delle note di credito (CREDIT_NOTE)?" width="375"><figcaption><p>Assistente delle impostazioni · Dove trovo le impostazioni dei campi delle note di credito (CREDIT_NOTE)?</p></figcaption></figure>
+
+### Consulente senior · verificare una regola
+
+> Dove si trova il registro di esecuzione delle regole di validazione personalizzate (Rule Execution Log)? Mostra il link senza modificare nulla.
+
+Apri il registro indicato e cerca l’esecuzione tramite l’ID del documento. Individua la regola che ha segnalato il campo prima di considerare una modifica.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-it.png" alt="Assistente delle impostazioni · Dove si trova il registro di esecuzione delle regole di validazione personalizzate (Rule Execution Log)?" width="375"><figcaption><p>Assistente delle impostazioni · Dove si trova il registro di esecuzione delle regole di validazione personalizzate (Rule Execution Log)?</p></figcaption></figure>
+
+### Consulente senior · differenze in un ordine
+
+> Dove verifico le tolleranze di quantità e prezzo unitario per l’abbinamento degli ordini (PO Matching)? Non modificare nulla.
+
+Apri le impostazioni del tipo di documento. Confronta le tolleranze di quantità e prezzo unitario con il documento. Prima di modificare i limiti, controlla l’unità di misura.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-it.png" alt="Assistente delle impostazioni · Dove verifico le tolleranze di quantità e prezzo unitario per l’abbinamento degli ordini (PO Matching)?" width="375"><figcaption><p>Assistente delle impostazioni · Dove verifico le tolleranze di quantità e prezzo unitario per l’abbinamento degli ordini (PO Matching)?</p></figcaption></figure>
+
+### Amministratore dell’organizzazione · modificare l’estrazione dei codici QR
+
+> Proponi di disattivare l’estrazione dei codici QR (QR_CODE_EXTRACTION). Mostrami la modifica da confermare.
+
+Chiedi di mostrare cosa cambierebbe disattivando l’estrazione dei codici QR. Il nome tecnico nell’immagine è facoltativo. Il collegamento apre la pagina delle impostazioni. **Applicare** apre l’anteprima.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a02-20261212-it.png" alt="Amministratore dell’organizzazione · modificare l’estrazione dei codici QR" width="375"><figcaption><p>Amministratore dell’organizzazione · modificare l’estrazione dei codici QR</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-confirm-20261212-it.png" alt="Anteprima dell’estrazione dei codici QR per tutta l’organizzazione" width="375"><figcaption><p>Anteprima dell’estrazione dei codici QR per tutta l’organizzazione</p></figcaption></figure>
+
+Verifica l’organizzazione e il passaggio da **Attivo** a **Spento**. Se annulli, come in questo esempio, il valore resta invariato. Conferma solo dopo aver verificato e approvato la modifica. Rileggi il valore e controlla il tempo per annullare la modifica, se l’opzione è disponibile.
+
 ## Guarda gli esempi video
 
 Vedi [DocBits MCP in pratica](video-examples/README.md): lavoro quotidiano, amministrazione, pianificazione dei Workflow e approfondimenti Infor con grafici e briefing mattutini.

@@ -6,6 +6,56 @@ Po połączeniu DocBits MCP (zobacz [Konfiguracja](setup-and-configuration.md)) 
 Działa to tak samo w Claude Code, Gemini CLI i Codex — polecenia są pisane językiem naturalnym, a nie komendami.
 {% endhint %}
 
+## Szybka pomoc na czacie DocBits
+
+Otwórz **Ustawienia** w DocBits i kliknij **żarówkę**. Wpisz krótkie pytanie na odpowiedniej stronie i naciśnij **Enter**. Nie musisz znać nazwy narzędzia. Asystent może używać angielskich nazw. W takim przypadku wybierz polską kartę pod odpowiedzią. Zrzuty przedstawiają nawigację w organizacji testowej i nie potwierdzają wywołania narzędzia MCP.
+
+Pytanie zależy od zadania. Czat wymaga dostępu do ustawień i włączonego asystenta. Tylko administrator organizacji może zatwierdzić proponowane zmiany. Jeśli nie masz dostępu, przekaż pytanie administratorowi. Asystent walidacji w dokumencie wyjaśnia blokujące pola i nie może zmienić ustawień.
+
+### Klient · brakuje faktur
+
+> Gdzie sprawdzę błędy importu FTP i odstęp między próbami? Nie pokazuj danych połączenia i nic nie zmieniaj.
+
+Otwórz stronę importu i zapytaj o błędy FTP. Przejdź do ustawienia z karty i sprawdź połączenie oraz ostatni import. Brak błędów uwierzytelniania nie gwarantuje udanego importu.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-pl.png" alt="Asystent ustawień · Gdzie sprawdzę błędy importu FTP i odstęp między próbami?" width="375"><figcaption><p>Asystent ustawień · Gdzie sprawdzę błędy importu FTP i odstęp między próbami?</p></figcaption></figure>
+
+### Młodszy konsultant · konfiguracja faktur korygujących
+
+> Gdzie znajdę ustawienia pól faktur korygujących (CREDIT_NOTE)? Pokaż link bez wprowadzania zmian.
+
+W typach dokumentów zapytaj o pola faktur korygujących. Otwórz kartę pól i sprawdź odpowiednią grupę przed utworzeniem nowego pola.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-pl.png" alt="Asystent ustawień · Gdzie znajdę ustawienia pól faktur korygujących (CREDIT_NOTE)?" width="375"><figcaption><p>Asystent ustawień · Gdzie znajdę ustawienia pól faktur korygujących (CREDIT_NOTE)?</p></figcaption></figure>
+
+### Starszy konsultant · sprawdzanie reguły
+
+> Gdzie jest dziennik wykonania niestandardowych reguł walidacji (Rule Execution Log)? Pokaż link bez wprowadzania zmian.
+
+Otwórz wskazany dziennik i odszukaj wykonanie według identyfikatora dokumentu. Ustal, która reguła oznaczyła pole, zanim rozważysz zmianę.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-pl.png" alt="Asystent ustawień · Gdzie jest dziennik wykonania niestandardowych reguł walidacji (Rule Execution Log)?" width="375"><figcaption><p>Asystent ustawień · Gdzie jest dziennik wykonania niestandardowych reguł walidacji (Rule Execution Log)?</p></figcaption></figure>
+
+### Starszy konsultant · różnice w zamówieniu
+
+> Gdzie sprawdzę tolerancje ilości i ceny jednostkowej przy dopasowaniu zamówień (PO Matching)? Nic nie zmieniaj.
+
+Otwórz ustawienia typu dokumentu. Porównaj tolerancje ilości i ceny jednostkowej z dokumentem. Sprawdź jednostkę miary przed zmianą limitów.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-pl.png" alt="Asystent ustawień · Gdzie sprawdzę tolerancje ilości i ceny jednostkowej przy dopasowaniu zamówień (PO Matching)?" width="375"><figcaption><p>Asystent ustawień · Gdzie sprawdzę tolerancje ilości i ceny jednostkowej przy dopasowaniu zamówień (PO Matching)?</p></figcaption></figure>
+
+### Administrator organizacji · zmiana odczytu kodów QR
+
+> Zaproponuj wyłączenie odczytu kodów QR (QR_CODE_EXTRACTION). Pokaż zmianę do zatwierdzenia.
+
+Poproś o pokazanie skutków wyłączenia odczytu kodów QR. Nazwa techniczna na zrzucie jest opcjonalna. Łącze otwiera ustawienie. Przycisk **Zastosuj** otwiera podgląd.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a02-20261212-pl.png" alt="Administrator organizacji · zmiana odczytu kodów QR" width="375"><figcaption><p>Administrator organizacji · zmiana odczytu kodów QR</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-confirm-20261212-pl.png" alt="Podgląd zmiany odczytu kodów QR dla całej organizacji" width="375"><figcaption><p>Podgląd zmiany odczytu kodów QR dla całej organizacji</p></figcaption></figure>
+
+Sprawdź organizację i zmianę z **włączone na wyłączone**. Anulowanie pozostawi wartość bez zmian, jak w tym przykładzie. Potwierdź dopiero po weryfikacji i akceptacji zmiany. Odczytaj wartość ponownie i sprawdź czas na cofnięcie, jeśli ta opcja jest dostępna.
+
 ## Obejrzyj przykłady wideo
 
 Zobacz [DocBits MCP w praktyce](video-examples/README.md): codzienna praca, administracja, planowanie Workflow oraz analizy Infor z wykresami i porannymi przeglądami.

@@ -16,6 +16,7 @@
 | **VESTA 12 月版本 V2612（计划发布）** | [2026 年 12 月 16 日 · 计划发布](vesta-release-16-december-2026.md) | Company Brain、工作流工具、文档处理性能优化和错误修复 |
 | **VESTA 11 月版本 V2611** | [2026 年 11 月 18 日 · 已发布](vesta-hotfix-18-november-2026.md) | 自 V2611 起，VESTA 原有的测试版功能均已成为正式功能。管理员可在相应文档类型的设置中启用这些功能。 |
 | **NOVA 11 月版本 N2611** | [客户新增功能](nova-minor-release-4-november-2026.md) | 此前所有 VESTA 测试版功能，以及相较于 VESTA R1.0.15 的新功能和扩展。 |
+| **NOVA：审批工作流程中的授权（计划中）** | [新增功能](nova-approval-delegation-release-note.md) · **日期待确认** | 支持委托他人审批，提供团队负责人视图和审计日志。 |
 | **VESTA — 热修复版本** | [2026 年 10 月 14 日 — R1.0.15](incremental-updates-14-october-2026.md) | 改进并修复当前 VESTA 生产版本。 |
 
 ## NOVA 11 月版本 N2611

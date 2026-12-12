@@ -6,6 +6,8 @@ This preview reflects the sandbox as of 11 December. Availability depends on the
 
 ## New features
 
+V2612 introduces two OCR versions in DocBits, **Nexus** and **Nexus Classic**.
+
 ### Company Brain
 
 Ask questions across your organisation’s documents and open the source passages to check the answers. For example, compare a product specification with supplier certificates to find out which certificate expires next and which one has no expiry date.
@@ -25,16 +27,6 @@ Your organisation needs an **AI Workforce** subscription. An administrator grant
 QA confirmed one export to **Infor M3** in the sandbox. Processing pasted orders can still stall. The fix awaits sandbox verification, and other ERP destinations remain unconfirmed.
 
 [Order Intake](../../end-user-and-partner-section/end-user-section/order-intake.md) · [How to activate](../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) · [Check a new order](../../end-user-and-partner-section/end-user-section/order-intake.md#check-a-new-order) · [Set up the ERP export (administrators)](../../end-user-and-partner-section/end-user-section/order-intake.md#set-up-the-erp-export-administrators)
-
-### Nexus OCR · Nexus Classic
-
-Under **Settings → OCR**, organisations can select **Nexus** or **Nexus Classic**. Both use the same recognition engine. Nexus keeps a printed identifier such as `D-64372` together. Classic returns `D`, `-` and `64372` separately for existing extraction rules. When a line is uncertain, DocBits can use a second OCR service and keep the reliable lines.
-
-In a comparison of 45 EU documents, Nexus with line-level fallback recovered **95.5%** of reference words on pages with exact reference text. Google Document AI alone recovered **95.6%**. About half of OCR-processed pages needed no external OCR call. Both options were visible in the V2612 sandbox. Final verification of the Classic fallback path is pending.
-
-![Word recognition on 45 documents](../../.gitbook/assets/v2612-nexus-en.png)
-
-[OCR settings](../../administration-and-setup/settings/document-processing/ocr-settings.md)
 
 ### From a Touchless Intelligence report to the documents
 

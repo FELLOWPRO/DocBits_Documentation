@@ -18,7 +18,7 @@ Use the sitemap search `/sitemap?q=Vertretung` to find the pages available to yo
 4. Check the preview. **Currently open: N** shows the number of open approvals only if the period includes today. Zero counts are omitted. The preview does not predict future counts.
 5. Select **Save deputy**. Delegation ends automatically after the last day.
 
-![One period with the represented person fixed and a preview for today](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-en.png)
+![New delegation with email enabled](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-en.png)
 
 Only one deputy can cover you on any given day. If periods overlap, DocBits shows the existing deputy’s name and dates when the rule is available. Select **Open the existing delegation** or change the dates.
 
@@ -27,7 +27,7 @@ Only one deputy can cover you on any given day. If periods overlap, DocBits show
 On **My delegation**, look for the **Notices** card. A dot in the sidebar indicates unread notices. There is no separate notification bell for delegations.
 
 {% hint style="info" %}
-**Pending confirmation.** The planned email option would notify the deputy immediately and send a reminder on the first day. The server shows saved comments only to the person being covered and their deputy. The current dialog does not yet send the comment when you save.
+To notify your delegate by email, select the email option before saving. It is off by default. Your delegate receives a message when you save and a reminder on the first day. Both messages can include your note. If the delegation starts today, both messages can arrive today.
 {% endhint %}
 
 ### Change or revoke a delegation
@@ -37,10 +37,10 @@ Open the calendar entry. Select **Edit deputy** to adjust the dates. If you retu
 ## Approve for someone else
 
 {% hint style="info" %}
-**Planned dashboard filter, pending confirmation.** A toolbar icon is intended to appear when a rule names you as a deputy. Its tooltip lists the periods. The icon turns orange only when you are covering someone today. Select it to filter the document list to everyone you currently cover, including several people at once.
+Hover over the orange delegation icon on the dashboard to see who you are covering for. Click it to filter the list to open approvals you can act on for those people. Click again to clear the filter.
 {% endhint %}
 
-![Planned dashboard filter showing periods for several people](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-en.png)
+![Dashboard filtered by two people](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-en.png)
 
 1. Open the document with your own account. Check the approval form for the person you cover and the approval stage.
 2. Review the document. As a deputy, you can only **Approve** or **Approve And Correct**. You cannot reject, put on hold or reject with corrections.

@@ -28,6 +28,12 @@ Auf der Sandbox wurde ein erfolgreicher Export nach **Infor M3** bestätigt. Die
 
 [Auftragseingang](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Aktivieren](../../end-user-and-partner-section/end-user-section/order-intake.md#aktivieren) · [Einen neuen Auftrag prüfen](../../end-user-and-partner-section/end-user-section/order-intake.md#einen-neuen-auftrag-prufen) · [ERP-Export einrichten (Administratoren)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-einrichten-administratoren)
 
+### Vertreterregel für Genehmigungen
+
+**Vorschau · Freigabe für V2612 noch offen**
+
+Bei Urlaub bestimmen Sie, wer Ihre persönlichen Freigaben für einen Zeitraum übernehmen darf. Bei einem ungeplanten Ausfall kann die Teamleitung die Vertretung sofort einrichten. [Vertreterregel für Genehmigungen](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Vom Touchless-Bericht zu den betroffenen Belegen
 
 Wählen Sie einen Grund für manuelle Eingriffe, grenzen Sie Zeitraum und Dokumenttyp ein und öffnen Sie **Dokumente**. Im Seitenbereich bleiben Grund, betroffener Bereich, Anzahl und Filter sichtbar. Über die Lieferantensuche erkennen Sie, ob dasselbe Problem bei mehreren Belegen auftritt. Gibt es einen Änderungsvorschlag, zeigt die Detailansicht das Problem und eine Vorschau. Die Übernahme bearbeiteter Vorschläge ist noch in Prüfung.

@@ -91,6 +91,7 @@
     * [Fehlerbehebung](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/README.md)
       * [Fehlender Text in der OCR-Extraktion](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/missing-text-in-ocr-extraction.md)
   * [Rechnung genehmigen oder ablehnen](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md)
+  * [Vertreterregel für Genehmigungen](end-user-and-partner-section/end-user-section/approval-delegation.md)
   * [Zweck und Verwendung](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Bildschirm für den Bestellabgleich](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
   * [Angebotspositionen und Preise prüfen](end-user-and-partner-section/end-user-section/review-quote-details.md)

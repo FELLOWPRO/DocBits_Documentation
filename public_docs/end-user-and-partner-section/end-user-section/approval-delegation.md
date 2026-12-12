@@ -37,7 +37,7 @@ Open de vermelding in de kalender. Selecteer **Bewerk plaatsvervanger** om de pe
 ## Namens anderen goedkeuren
 
 {% hint style="info" %}
-Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen.
+Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen. Als alle vervangingen later beginnen, is het pictogram grijs. Klik erop om de lijst op het dashboard te filteren. De lijst blijft leeg tot de eerste vervanging begint. Via het zijmenu beheer je de vervangingen.
 {% endhint %}
 
 ![Dashboard gefilterd op twee personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ Als u de functie uitschakelt, verdwijnen de menuopties en pagina’s. Opgeslagen
 
 Open als organisatiebeheerder **Delegaties > Mijn team > Organigram > Kaarten**. Door de toewijzing kan een teamleider delegaties binnen het eigen team beheren. De toewijzing geeft geen toegang tot documenten of goedkeuringsrechten.
 
+* **Een kaart plaatsen.** Sleep een persoon uit **Zonder manager** naar een lege plek in het organigram. Sleep de kaart naar de gewenste positie. Je browser onthoudt de positie voor je account en organisatie. Sleep de kaart naar die van de leidinggevende om de hiërarchische relatie voor het team op te slaan.
 * **Een verbinding maken.** Trek een lijn van het onderste verbindingspunt op de kaart van de leidinggevende naar het bovenste punt op de kaart van het teamlid. U kunt ook bovenaan de kaart van het teamlid beginnen en de lijn naar de leidinggevende slepen.
 * **Een verbinding verwijderen.** Klik op de lijn en vervolgens op **×**. Met **Ongedaan maken** herstelt u de verbinding.
 * **Personen toewijzen.** Sleep een persoon uit **Zonder manager** naar de kaart van de leidinggevende. Voor meerdere personen selecteert u de namen, kiest u **Selectie toewijzen** en zoekt u de leidinggevende.

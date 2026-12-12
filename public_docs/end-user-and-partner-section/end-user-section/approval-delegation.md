@@ -18,7 +18,7 @@ Wyszukaj strony dostępne dla Twojej roli za pomocą zapytania `/sitemap?q=Vertr
 4. Sprawdź podgląd. Tylko jeśli okres obejmuje dzisiejszy dzień, wskaźnik **Aktualnie otwarte: N** podaje liczbę spraw oczekujących obecnie na zatwierdzenie. Jeśli wynosi ona zero, liczba się nie pojawia. Dla przyszłych okresów nie ma prognoz.
 5. Wybierz **Zastępca ratownika**. Zastępstwo kończy się automatycznie po upływie ostatniego dnia.
 
-![Jeden okres z ustawioną na stałe osobą zastępowaną i podglądem na dziś](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Nowe zastępstwo z włączonym powiadomieniem e-mail](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Każdego dnia może Cię zastępować tylko jedna osoba. Jeśli okresy się pokrywają i istniejąca reguła jest dostępna, DocBits wyświetla imię i nazwisko zastępcy oraz okres zastępstwa. Wybierz **Otwórz istniejącą delegację** lub zmień daty.
 
@@ -27,7 +27,7 @@ Każdego dnia może Cię zastępować tylko jedna osoba. Jeśli okresy się pokr
 Na stronie **Moja delegacja** znajdziesz kartę **Powiadomienia**. Kropka na pasku bocznym sygnalizuje nieprzeczytane powiadomienia. Zastępstwa nie mają osobnej ikony dzwonka.
 
 {% hint style="info" %}
-**Jeszcze niepotwierdzone.** Planowana opcja **Powiadom zastępcę e-mailem i wyślij przypomnienie na początku zastępstwa** ma powodować wysłanie wiadomości e-mail od razu, a przypomnienia w pierwszym dniu zastępstwa. Serwer wyświetla zapisane komentarze tylko osobie zastępowanej i jej zastępcy. Obecna wersja okna dialogowego nie przesyła jeszcze komentarza podczas zapisywania.
+Aby powiadomić zastępcę e-mailem, włącz tę opcję przed zapisem. Domyślnie jest wyłączona. Zastępca otrzyma wiadomość po zapisaniu i przypomnienie pierwszego dnia. Obie wiadomości mogą zawierać Twoją notatkę. Jeśli zastępstwo zaczyna się dzisiaj, obie wiadomości mogą dotrzeć dzisiaj.
 {% endhint %}
 
 ### Zmiana lub odwołanie zastępstwa
@@ -37,10 +37,10 @@ Otwórz wpis w kalendarzu. Wybierz **Edytuj zastępcę**, aby zmienić okres. Je
 ## Zatwierdzanie w imieniu innych osób
 
 {% hint style="info" %}
-**Planowany filtr na pulpicie, jeszcze niepotwierdzony.** Gdy powstanie reguła wyznaczająca Cię na zastępcę, na pasku narzędzi ma się pojawić ikona. Etykieta wyświetlana po najechaniu na nią kursorem pokazuje okresy zastępstw. Ikona zmienia kolor na pomarańczowy tylko wtedy, gdy dziś faktycznie kogoś zastępujesz. Kliknij ją, aby przefiltrować listę dokumentów według wszystkich osób, które obecnie zastępujesz, nawet jeśli jest ich kilka jednocześnie.
+Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr.
 {% endhint %}
 
-![Planowany filtr na pulpicie z okresami zastępstw kilku osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Pulpit z filtrem dla dwóch zastępowanych osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Otwórz dokument na własnym koncie. Sprawdź w formularzu zatwierdzania, w czyim imieniu i na którym poziomie działasz.
 2. Sprawdź dokument. W ramach zastępstwa dostępne są tylko działania **Zatwierdzić** i **Zatwierdź i popraw**. Opcje **Odrzucić**, **Trzymać** i **Odrzuć i popraw** są wykluczone.

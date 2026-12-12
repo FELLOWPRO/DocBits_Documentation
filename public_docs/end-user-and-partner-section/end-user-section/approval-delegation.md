@@ -37,7 +37,7 @@ Abra a entrada no calendário. Selecione **Editar deputado** para ajustar o per�
 ## Aprovar em nome de outras pessoas
 
 {% hint style="info" %}
-Passe o cursor sobre o ícone laranja de delegação no painel para ver quem está a substituir. Clique para ver apenas as aprovações pendentes que pode tratar em nome dessas pessoas. Volte a clicar para remover o filtro.
+Passe o cursor sobre o ícone laranja de delegação no painel para ver quem está a substituir. Clique para ver apenas as aprovações pendentes que pode tratar em nome dessas pessoas. Volte a clicar para remover o filtro. Se todas as delegações começarem mais tarde, o ícone fica cinzento. Clique no ícone para filtrar a lista no painel. A lista fica vazia até ao início da primeira delegação. Use o menu lateral para gerir as delegações.
 {% endhint %}
 
 ![Painel filtrado por duas pessoas](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ Ao desativar a funcionalidade, as entradas de menu e as páginas desaparecem. As
 
 Como administrador da organização, abra **Delegações > Minha equipe > Organograma > Cartas**. A atribuição permite ao responsável gerir as delegações da sua equipa. Não concede acesso a documentos nem permissões de aprovação.
 
+* **Posicionar um cartão.** Arraste uma pessoa de **Sem gerente** para uma área livre do organigrama. Mova o cartão para a posição pretendida. O navegador guarda a posição para a sua conta e organização. Para guardar a relação hierárquica da equipa, largue o cartão sobre o cartão do responsável.
 * **Criar uma ligação.** Trace uma linha desde o ponto de ligação inferior do cartão do responsável até ao ponto superior do cartão do membro da equipa. Também pode começar na parte superior do cartão do membro da equipa e arrastar a linha até ao responsável.
 * **Remover uma ligação.** Clique na linha e depois em **×**. Selecione **Desfazer** para restabelecer a ligação.
 * **Atribuir pessoas.** Arraste uma pessoa de **Sem gerente** para o cartão do responsável. Para atribuir várias pessoas, marque os nomes, escolha **Atribuir seleção** e procure o responsável.

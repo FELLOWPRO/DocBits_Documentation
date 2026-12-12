@@ -100,6 +100,7 @@
     * [Troubleshooting](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/README.md)
       * [Missing Text in OCR Extraction](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/missing-text-in-ocr-extraction.md)
   * [Approve or reject an invoice](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md)
+  * [Approval delegation](end-user-and-partner-section/end-user-section/approval-delegation.md)
   * [Purpose and Use](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Purchase Order Matching Screen](end-user-and-partner-section/end-user-section/purchase-order-matching.md)
   * [Review quote details and line prices](end-user-and-partner-section/end-user-section/review-quote-details/README.md)

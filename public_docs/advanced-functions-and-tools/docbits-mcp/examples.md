@@ -6,6 +6,56 @@ Une fois DocBits MCP connecté (voir [Installation et configuration](setup-and-c
 Ces exemples fonctionnent de la même manière dans Claude Code, Gemini CLI et Codex — les invites sont en langage naturel, pas des commandes.
 {% endhint %}
 
+## Obtenir de l’aide dans le chat DocBits
+
+Ouvrez les **Paramètres** de DocBits et cliquez sur l’**ampoule**. Posez une courte question sur la page concernée et appuyez sur **Entrée**. Le nom de l’outil est facultatif. Ces captures montrent la navigation dans une organisation de test et ne prouvent pas qu’un outil MCP a été exécuté.
+
+Votre rôle oriente la question. Le chat nécessite l’accès aux paramètres et l’activation de l’assistant. Seuls les administrateurs de l’organisation peuvent confirmer les modifications proposées. Si vous n’avez pas accès au chat, transmettez la question à votre administrateur. Dans un document, l’assistant de validation explique les champs bloquants sans pouvoir modifier les paramètres.
+
+### Client · des factures manquent
+
+> Où vérifier les échecs des imports FTP et le délai entre tentatives ? Ne montre pas les données de connexion et ne modifie rien.
+
+Ouvrez **Importer** et demandez où consulter les erreurs FTP. Cliquez sur **Ouvrir le paramètre** pour vérifier la connexion et la dernière importation. L’absence d’erreur d’authentification ne garantit pas la réussite de l’importation.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-fr.png" alt="Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?" width="375"><figcaption><p>Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?</p></figcaption></figure>
+
+### Consultant junior · configurer les avoirs
+
+> Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ? Montre le lien sans rien modifier.
+
+Dans **Types de documents**, demandez où trouver les champs des avoirs. Ouvrez la carte **Champs** et vérifiez le groupe concerné avant de créer un champ.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-fr.png" alt="Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?" width="375"><figcaption><p>Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?</p></figcaption></figure>
+
+### Consultant senior · vérifier une règle
+
+> Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ? Montre le lien sans rien modifier.
+
+Ouvrez le journal indiqué et recherchez l’exécution à partir de l’identifiant du document. Identifiez la règle qui a signalé le champ avant d’envisager une modification.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-fr.png" alt="Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?" width="375"><figcaption><p>Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?</p></figcaption></figure>
+
+### Consultant senior · écart sur un bon de commande
+
+> Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ? Ne modifie rien.
+
+Ouvrez les paramètres du type de document. Comparez les tolérances de quantité et de prix unitaire avec le document. Vérifiez l’unité de mesure avant de modifier les seuils.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-fr.png" alt="Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?" width="375"><figcaption><p>Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?</p></figcaption></figure>
+
+### Administrateur de l’organisation · modifier l’extraction des codes QR
+
+> Propose de désactiver l’extraction des codes QR (QR_CODE_EXTRACTION). Montre-moi la modification à confirmer.
+
+Demandez à l’assistant de montrer ce qui changerait si vous désactiviez l’extraction des codes QR. Le nom technique est facultatif. **Ouvrir le paramètre** affiche la page. **Appliquer** ouvre l’aperçu.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a02-20261212-fr.png" alt="Administrateur de l’organisation · modifier l’extraction des codes QR" width="375"><figcaption><p>Administrateur de l’organisation · modifier l’extraction des codes QR</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-confirm-20261212-fr.png" alt="Aperçu de l’extraction des codes QR pour toute l’organisation" width="375"><figcaption><p>Aperçu de l’extraction des codes QR pour toute l’organisation</p></figcaption></figure>
+
+Vérifiez l’organisation et le passage de l’état **activé à désactivé**. Si vous annulez, comme ici, la valeur reste inchangée. Confirmez uniquement après vérification et approbation. Relisez la valeur, puis vérifiez le délai d’annulation si cette option est proposée.
+
 ## Regarder les exemples vidéo
 
 Voir [DocBits MCP en pratique](video-examples/README.md) : travail quotidien, administration, planification de Workflow et analyses Infor avec graphiques et briefings matinaux.
@@ -78,13 +128,9 @@ Utilise `list_document_types` + `get_field_settings`.
 
 Consultez les outils proposés par votre connexion. Leur disponibilité dépend de la version, des autorisations et des modules actifs. Les captures indiquent où contrôler les résultats dans DocBits. Confirmez chaque modification séparément, y compris une annulation.
 
-Ces conversations proviennent de l’assistant de configuration d’une organisation de test. Posez la question dans les paramètres. Vérifiez le lien pertinent et comparez la réponse à votre configuration. Les réponses peuvent varier. Les captures illustrent la navigation sans attester d’un appel MCP.
-
 ### Quels types de documents seraient modifiés ?
 
 > Affiche les paramètres des avoirs et un aperçu des modifications. Attends mon accord.
-
-<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-fr.png" alt="Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?" width="375"><figcaption><p>Assistant de configuration · Où trouver les paramètres des champs des avoirs (CREDIT_NOTE) ?</p></figcaption></figure>
 
 ![Types de documents avec commandes distinctes pour l’activation et l’extraction](../../.gitbook/assets/doctypes-activation-20261207-fr.png)
 
@@ -100,8 +146,6 @@ Vérifiez la ligne et le bouton concernés. Si la valeur actuelle change, demand
 
 > Compare les échecs par e-mail et FTP sans révéler les données de connexion ni modifier les paramètres.
 
-<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-fr.png" alt="Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?" width="375"><figcaption><p>Assistant de configuration · Où vérifier les échecs des imports FTP et le délai entre tentatives ?</p></figcaption></figure>
-
 ![Options d’import FTP pour la sélection des fichiers et les nouvelles tentatives](../../.gitbook/assets/import-ftp-wizard-options-20261207-fr.png)
 
 Vérifiez ici le motif du nom de fichier et le délai entre deux tentatives. Le résumé de connexion omet les chemins et les motifs.
@@ -113,8 +157,6 @@ Vérifiez ici le motif du nom de fichier et le délai entre deux tentatives. Le 
 ### Pourquoi ce champ est-il signalé ?
 
 > Montre les résultats enregistrés pour cette facture. Teste une règle sans enregistrer de modification.
-
-<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-fr.png" alt="Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?" width="375"><figcaption><p>Assistant de configuration · Où est le journal d’exécution des règles de validation personnalisées (Rule Execution Log) ?</p></figcaption></figure>
 
 ![Journal d’exécution des règles avec filtres par document et résultat](../../.gitbook/assets/rule-execution-logs-page-20261207-fr.png)
 
@@ -128,8 +170,6 @@ Dans NOVA, recherchez l’exécution avec l’identifiant du document. Une règl
 ### Pourquoi le rapprochement a-t-il échoué ?
 
 > Vérifie la réception de la commande et indique les écarts récurrents pour ce fournisseur. Conserve les tolérances actuelles.
-
-<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-fr.png" alt="Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?" width="375"><figcaption><p>Assistant de configuration · Où consulter les tolérances de quantité et de prix unitaire pour le rapprochement des commandes (PO Matching) ?</p></figcaption></figure>
 
 ![Paramètres de rapprochement avec tolérances de quantité et de prix unitaire](../../.gitbook/assets/doc-type-settings-po-card-20261207-fr.png)
 

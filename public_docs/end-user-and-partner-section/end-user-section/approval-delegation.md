@@ -1,0 +1,101 @@
+# Delegatie in de goedkeuringsworkflow
+
+Tijdens uw afwezigheid kan iemand anders namens u documenten goedkeuren. De documenten blijven aan u toegewezen. U kunt ze ook zelf blijven goedkeuren.
+
+## Delegaties openen
+
+Open **Delegaties** in de zijbalk om direct naar **Mijn delegatie** te gaan. Voor teamleiders en beheerders bevat de groep **Delegaties** twee opties, **Mijn delegatie** en **Mijn team**. In de ingeklapte zijbalk opent u het submenu met één pictogram.
+
+Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die voor uw rol beschikbaar zijn. Ontbreekt de optie, vraag dan aan uw organisatiebeheerder of de functie is ingeschakeld.
+
+![Delegaties in de ingeklapte zijbalk met het submenu geopend](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
+
+## Uw eigen vervanging plannen
+
+1. Selecteer onder **Mijn delegatie** de knop **Een delegatie instellen**. Het veld **Vertegenwoordigde persoon** heeft de vaste waarde **Jij**.
+2. Kies bij **Periode** precies één periode. Deze omvat hele dagen in de weergegeven tijdzone, inclusief de laatste dag. Open het dialoogvenster opnieuw voor een volgende periode.
+3. Zoek onder **Delegeren** op naam en selecteer iemand die beschikbaar is.
+4. Controleer het voorbeeld. Alleen als vandaag binnen de periode valt, geeft **Momenteel open: N** aan hoeveel goedkeuringen er nu openstaan. Bij nul wordt het aantal weggelaten. Voor toekomstige perioden wordt geen schatting gegeven.
+5. Selecteer **Red de plaatsvervanger**. De delegatie eindigt automatisch na de laatste dag.
+
+![Eén periode met een vast ingestelde vertegenwoordigde persoon en een voorbeeld voor vandaag](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+Per dag kan slechts één persoon u vervangen. Als perioden elkaar overlappen en de bestaande regel beschikbaar is, toont DocBits de naam van de plaatsvervanger en de bijbehorende periode. Selecteer **Open de bestaande delegatie** of wijzig de datums.
+
+### Mededelingen en opmerkingen
+
+Op **Mijn delegatie** vindt u de kaart **Mededelingen**. Een stip in de zijbalk geeft aan dat er ongelezen mededelingen zijn. Er is geen aparte meldingsbel voor delegaties.
+
+{% hint style="info" %}
+**Nog niet bevestigd.** Met de geplande optie **De plaatsvervanger per e-mail informeren en bij aanvang een herinnering sturen** zou de plaatsvervanger direct een e-mail krijgen en op de eerste dag een herinnering. De server toont opgeslagen opmerkingen alleen aan de persoon die wordt vervangen en diens plaatsvervanger. Het huidige dialoogvenster stuurt de opmerking bij het opslaan nog niet mee.
+{% endhint %}
+
+### Een delegatie wijzigen of intrekken
+
+Open de vermelding in de kalender. Selecteer **Bewerk plaatsvervanger** om de periode aan te passen. Komt u eerder terug, selecteer dan **intrekken plaatsvervanger**. De persoon die wordt vervangen, diens huidige teamleider en de organisatiebeheerders mogen de regel beheren. De plaatsvervanger mag de regel niet wijzigen of intrekken.
+
+## Namens anderen goedkeuren
+
+{% hint style="info" %}
+**Gepland dashboardfilter, nog niet bevestigd.** Zodra er regels zijn die u als plaatsvervanger aanwijzen, zou er een pictogram op de werkbalk moeten verschijnen. De tooltip toont de perioden. Het pictogram wordt alleen oranje als u vandaag daadwerkelijk iemand vervangt. Klik erop om de documentenlijst te filteren op iedereen die u op dat moment vervangt, ook als u meerdere personen tegelijk vervangt.
+{% endhint %}
+
+![Gepland dashboardfilter met de perioden van meerdere personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+
+1. Open het document met uw eigen account. Controleer in het goedkeuringsformulier namens wie en op welk niveau u handelt.
+2. Controleer het document. Als plaatsvervanger kunt u alleen **Goedkeuren** en **Goedkeuren en corrigeren** gebruiken. De opties **Afwijzen**, **Uitstel** en **Afwijzen en corrigeren** zijn uitgesloten.
+3. Controleer de goedkeuringsgeschiedenis. Daarin staat dat u de beslissing hebt genomen en namens wie u het document hebt goedgekeurd.
+
+![Goedkeuringsgeschiedenis met de plaatsvervanger en de persoon die wordt vervangen](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+### Wanneer delegatie niet van toepassing is
+
+* Alleen persoonlijk toegewezen stappen kunnen worden gedelegeerd. Een groepsstap blijft bij de groep, ook als er daarnaast een persoon is vermeld.
+* De persoon die u vervangt, moet de stap zelf mogen goedkeuren. U hebt toestemming nodig voor hetzelfde niveau en hetzelfde documenttype. U kunt de delegatie niet doorgeven.
+* De server handhaaft de **vierogenregel**. Als u in dezelfde goedkeuringsronde voor dit document al een beslissing hebt genomen, kunt u geen andere stap als plaatsvervanger goedkeuren. Hebt u als plaatsvervanger goedgekeurd, dan mag u in die ronde ook niet meer rechtstreeks een beslissing nemen.
+* Als de server een bedraglimiet of valuta niet kan controleren, staat hij geen goedkeuring door een plaatsvervanger toe. Momenteel leest de server deze waarden bij de beslissing niet uit. Regels met een dergelijke beperking gelden daarom voor **geen enkel document**.
+
+{% hint style="warning" %}
+In een weergave uit de cache kan een nieuwe delegatie pas zichtbaar worden nadat de cache is verlopen. Laad de weergave dan opnieuw. Er is geen vaste wachttijd bevestigd.
+{% endhint %}
+
+## Vervanging voor een teamlid regelen
+
+1. Open **Delegaties > Mijn team > Kalender**. Teamleiders zien hun eigen tak van de hiërarchie en organisatiebeheerders zien de hele organisatie. De kalender toont vier weken tegelijk.
+2. Zoek op naam of selecteer een teamleider onder **Domein**. De kalender toont dan de tak van die teamleider. Met **Status** kunt u bijvoorbeeld filteren op personen met of zonder plaatsvervanger.
+3. Selecteer de eerste dag in de rij van de persoon. Stel de periode in en kies de plaatsvervanger. Selecteer **Activeer nu** of, voor een latere ingangsdatum, **Rooster voor …**.
+
+![Teamkalender voor vier weken met filters voor domein en status](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
+
+{% hint style="warning" %}
+**Zonder plaatsvervanger** betekent niet automatisch **Vandaag ontdekt**. Een afwezigheid zonder vervanging wordt alleen gemeld als de persoon vandaag aantoonbaar afwezig is en er geen geldige vervanging is. In de productieomgeving is momenteel geen gegevensbron voor afwezigheid gekoppeld. Zonder deze gegevens blijft het overzicht van afwezigheden zonder vervanging leeg. Controleer bekende afwezigheden zelf in de kalender.
+{% endhint %}
+
+## Delegatie instellen voor uw organisatie
+
+Alleen organisatiebeheerders kunnen de functie in- en uitschakelen. De functie is standaard uitgeschakeld.
+
+1. Open **Instellingen > Bedrijfsinformatie**.
+2. Open het gedeelte **Delegatie in de goedkeuringsworkflow** en zet **Delegaties inschakelen** aan.
+
+![Schakelaar voor delegaties onder bedrijfsinformatie](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+Als u de functie uitschakelt, verdwijnen de menuopties en pagina’s. Opgeslagen regels blijven behouden. DocBits controleert goedkeuringen weer zoals vóór het inschakelen. Niemand kan nog als plaatsvervanger goedkeuren.
+
+### De hiërarchie in het organigram bewerken
+
+Open als organisatiebeheerder **Delegaties > Mijn team > Organigram > Kaarten**. Door de toewijzing kan een teamleider delegaties binnen het eigen team beheren. De toewijzing geeft geen toegang tot documenten of goedkeuringsrechten.
+
+* **Een verbinding maken.** Trek een lijn van het onderste verbindingspunt op de kaart van de leidinggevende naar het bovenste punt op de kaart van het teamlid. U kunt ook bovenaan de kaart van het teamlid beginnen en de lijn naar de leidinggevende slepen.
+* **Een verbinding verwijderen.** Klik op de lijn en vervolgens op **×**. Met **Ongedaan maken** herstelt u de verbinding.
+* **Personen toewijzen.** Sleep een persoon uit **Zonder manager** naar de kaart van de leidinggevende. Voor meerdere personen selecteert u de namen, kiest u **Selectie toewijzen** en zoekt u de leidinggevende.
+
+DocBits weigert toewijzingen die een kring vormen, de maximale diepte van de hiërarchie overschrijden of iemand meerdere directe leidinggevenden geven. Gebruik **CSV importeren** en **Suggesties van groepen** onder **Organisatie opzetten** als uitgangspunt. Controleer de toewijzingen voordat u ze toepast.
+
+![Organigram met verbindingspunten en personen zonder leidinggevende](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+## Gerelateerde pagina’s
+
+* [Een factuur goedkeuren of afwijzen](approve-or-reject-invoices.md)
+* [Factuurgoedkeuringen configureren en testen](../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md)
+* [Gebruikersconfiguratie-opties](user-configuration-options.md)

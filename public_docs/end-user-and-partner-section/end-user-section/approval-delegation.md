@@ -86,6 +86,8 @@ Wenn Sie die Funktion ausschalten, verschwinden die Menüeinträge und Seiten. G
 
 Öffnen Sie als Organisationsadministrator **Vertretungen > Mein Team > Orgchart > Karten**. Die Zuordnung erlaubt einer Leitung, Vertretungen im eigenen Team zu verwalten. Sie gewährt weder Dokumentzugriff noch Genehmigungsrechte.
 
+Hat Ihre Organisation den Einstellungsassistenten aktiviert, können Sie ihn als Organisationsadministrator unter **Meine Vertretung**, **Mein Team** und im **Orgchart** über **Assistent anzeigen** öffnen. Fragen Sie zum Beispiel, wie Sie eine Führungskraft zuordnen, Gruppenvorschläge nutzen oder eine CSV-Datei importieren. Die Änderungen nehmen Sie selbst im Orgchart vor.
+
 * **Karte platzieren.** Ziehen Sie eine Person aus **Ohne Vorgesetzte** auf eine freie Stelle im Orgchart. Ziehen Sie die Karte an die gewünschte Position. Ihr Browser merkt sich die Position für Ihr Konto und Ihre Organisation. Um die Zuordnung für das Team zu speichern, ziehen Sie die Karte auf die Karte der Leitung.
 * **Verbindung erstellen.** Ziehen Sie eine Linie vom unteren Andockpunkt der Leitung zum oberen Andockpunkt des Teammitglieds. Sie können auch oben beim Teammitglied beginnen und die Linie zur Leitung ziehen.
 * **Verbindung lösen.** Klicken Sie auf die Linie und dann auf **×**. Mit **Rückgängig** stellen Sie die Verbindung wieder her.

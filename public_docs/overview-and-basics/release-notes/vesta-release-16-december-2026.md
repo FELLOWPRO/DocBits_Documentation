@@ -28,6 +28,12 @@ In sandbox è riuscita un’esportazione verso **Infor M3**. L’elaborazione de
 
 [Acquisizione ordini](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Attivazione](../../end-user-and-partner-section/end-user-section/order-intake.md#attivazione) · [Controllare un nuovo ordine](../../end-user-and-partner-section/end-user-section/order-intake.md#controllare-un-nuovo-ordine) · [Configurare l'esportazione ERP (amministratori)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurare-lesportazione-erp-amministratori)
 
+### Delega delle approvazioni
+
+**Anteprima · Disponibilità da confermare per V2612**
+
+Scegli chi può gestire le tue approvazioni personali durante le ferie. In caso di assenza imprevista il responsabile può attivare subito la sostituzione. [Delega delle approvazioni](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Dal rapporto Touchless Intelligence ai documenti
 
 Selezionare un motivo di intervento manuale, il periodo e il tipo di documento, quindi aprire **Documenti**. Il pannello laterale mantiene visibili il motivo, l’area interessata, il conteggio e i filtri. La ricerca per fornitore permette di capire se più documenti presentano lo stesso problema. Quando è disponibile una proposta di modifica, il dettaglio mostra il problema e l’anteprima. L’applicazione delle modifiche selezionate è ancora in verifica.

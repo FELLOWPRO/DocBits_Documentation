@@ -78,9 +78,13 @@ Uses `list_document_types` + `get_field_settings`.
 
 Use the tools listed by your connection. Availability depends on your release, permissions and enabled modules. The screenshots show where to check the results in DocBits. Ask for a separate confirmation before each change, including an undo.
 
+The chat examples below come from the Settings Assistant in a test organisation. Ask the question in Settings. Check the first relevant link and compare the result with your own configuration. Answers may vary. These examples show navigation, not a record of MCP calls.
+
 ### Which document types would change?
 
 > Show the current settings for credit notes and preview any changes. Wait for my approval.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-en.png" alt="Settings Assistant · Where do I find the field settings for credit notes?" width="375"><figcaption><p>Settings Assistant · Where do I find the field settings for credit notes?</p></figcaption></figure>
 
 ![Document types with separate switches for activation and extraction](../../.gitbook/assets/doctypes-activation-20261207.png)
 
@@ -96,6 +100,8 @@ Check the correct row and switch. If the current value changes, request a fresh 
 
 > Compare email and FTP failures without revealing connection details or changing anything.
 
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-en.png" alt="Settings Assistant · Where do I check failed FTP imports and retry intervals?" width="375"><figcaption><p>Settings Assistant · Where do I check failed FTP imports and retry intervals?</p></figcaption></figure>
+
 ![FTP import options for file selection and retries](../../.gitbook/assets/import-ftp-wizard-options-20261207.png)
 
 Check the file pattern and retry interval here. The connection summary omits paths and file patterns.
@@ -107,6 +113,8 @@ Check the file pattern and retry interval here. The connection summary omits pat
 ### Why was a field flagged?
 
 > Show the stored evidence for this invoice. Check one rule without saving a change.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-en.png" alt="Settings Assistant · Where is the Rule Execution Log for custom validation rules?" width="375"><figcaption><p>Settings Assistant · Where is the Rule Execution Log for custom validation rules?</p></figcaption></figure>
 
 ![Rule execution log with filters for document and result](../../.gitbook/assets/rule-execution-logs-page-20261207.png)
 
@@ -120,6 +128,8 @@ In NOVA, use the document ID to find the run. An active rule alone does not prov
 ### Why did a purchase order fail to match?
 
 > Check whether the order arrived and show recurring differences for this supplier. Leave tolerances unchanged.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-en.png" alt="Settings Assistant · Where can I check quantity and unit price tolerances for purchase order matching?" width="375"><figcaption><p>Settings Assistant · Where can I check quantity and unit price tolerances for purchase order matching?</p></figcaption></figure>
 
 ![Purchase order settings for quantity and unit price tolerances](../../.gitbook/assets/doc-type-settings-po-card-20261207.png)
 

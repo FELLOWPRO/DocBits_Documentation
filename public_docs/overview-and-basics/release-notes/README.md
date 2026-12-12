@@ -16,6 +16,7 @@ Desde V2611, todas las funciones beta de VESTA forman parte de la versión está
 | **VESTA · Versión de diciembre V2612 (Prevista)** | [16 de diciembre de 2026 · Prevista](vesta-release-16-december-2026.md) | Company Brain, herramientas de flujo de trabajo, procesamiento más rápido y correcciones |
 | **VESTA · Versión de noviembre V2611** | [18 de noviembre de 2026 · Publicada](vesta-hotfix-18-november-2026.md) | Desde V2611, todas las funciones beta de VESTA forman parte de la versión estándar. Los administradores pueden activarlas en la configuración de cada tipo de documento. |
 | **NOVA Versión de noviembre N2611** | [Novedades para clientes](nova-minor-release-4-november-2026.md) | Todas las funciones que antes estaban en beta en VESTA, además de nuevas capacidades y extensiones en comparación con VESTA R1.0.15. |
+| **NOVA: Delegación en el flujo de trabajo de aprobación (prevista)** | [Novedades](nova-approval-delegation-release-note.md) · **fecha por confirmar** | Delegación de aprobaciones con vista para responsables de equipo y registro de auditoría. |
 | **VESTA — Versión hotfix** | [14 de octubre de 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Mejoras y correcciones para la versión de producción actual de VESTA. |
 
 ## NOVA Versión de noviembre N2611

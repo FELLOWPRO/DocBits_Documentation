@@ -78,9 +78,13 @@ Utiliza `list_document_types` + `get_field_settings`.
 
 Consulte las herramientas que ofrece su conexión. La disponibilidad depende de la versión, los permisos y los módulos activos. Las capturas muestran dónde comprobar los resultados en DocBits. Confirme cada cambio por separado, incluso al deshacerlo.
 
+Estos chats proceden del asistente de configuración de una organización de prueba. Haga la pregunta en Configuración. Revise el enlace pertinente y compare el resultado con su configuración. Las respuestas pueden variar. Las imágenes muestran la navegación y no acreditan llamadas a MCP.
+
 ### ¿Qué tipos de documento cambiarían?
 
 > Muestra la configuración de los abonos y una vista previa de los cambios. Espera mi autorización.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-es.png" alt="Asistente de configuración · ¿Dónde encuentro los ajustes de campos de las notas de crédito (CREDIT_NOTE)?" width="375"><figcaption><p>Asistente de configuración · ¿Dónde encuentro los ajustes de campos de las notas de crédito (CREDIT_NOTE)?</p></figcaption></figure>
 
 ![Tipos de documento con controles independientes para la activación y la extracción](../../.gitbook/assets/doctypes-activation-20261207-es.png)
 
@@ -96,6 +100,8 @@ Compruebe la fila y el control. Si cambia el valor actual, solicite otra vista p
 
 > Compara los fallos de correo y FTP sin revelar los datos de conexión ni modificar nada.
 
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-es.png" alt="Asistente de configuración · ¿Dónde reviso los errores de importación FTP y el intervalo de reintentos?" width="375"><figcaption><p>Asistente de configuración · ¿Dónde reviso los errores de importación FTP y el intervalo de reintentos?</p></figcaption></figure>
+
 ![Opciones de importación FTP para seleccionar archivos y programar reintentos](../../.gitbook/assets/import-ftp-wizard-options-20261207-es.png)
 
 Revise el patrón de nombres y el intervalo entre reintentos. El resumen de conexión omite las rutas y los patrones.
@@ -107,6 +113,8 @@ Revise el patrón de nombres y el intervalo entre reintentos. El resumen de cone
 ### ¿Por qué se ha marcado un campo?
 
 > Muestra los resultados guardados de esta factura. Prueba una regla sin guardar cambios.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-es.png" alt="Asistente de configuración · ¿Dónde está el registro de ejecución de reglas de validación personalizadas (Rule Execution Log)?" width="375"><figcaption><p>Asistente de configuración · ¿Dónde está el registro de ejecución de reglas de validación personalizadas (Rule Execution Log)?</p></figcaption></figure>
 
 ![Registro de ejecución de reglas con filtros de documento y resultado](../../.gitbook/assets/rule-execution-logs-page-20261207-es.png)
 
@@ -120,6 +128,8 @@ En NOVA, busque la ejecución por el ID del documento. Que una regla esté activ
 ### ¿Por qué no se ha conciliado el pedido?
 
 > Comprueba si llegó el pedido y muestra las diferencias recurrentes de este proveedor. Mantén las tolerancias actuales.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-es.png" alt="Asistente de configuración · ¿Dónde compruebo las tolerancias de cantidad y precio unitario para conciliar pedidos (PO Matching)?" width="375"><figcaption><p>Asistente de configuración · ¿Dónde compruebo las tolerancias de cantidad y precio unitario para conciliar pedidos (PO Matching)?</p></figcaption></figure>
 
 ![Ajustes del pedido con tolerancias de cantidad y precio unitario](../../.gitbook/assets/doc-type-settings-po-card-20261207-es.png)
 

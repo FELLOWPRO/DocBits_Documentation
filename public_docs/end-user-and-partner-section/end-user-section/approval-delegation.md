@@ -37,7 +37,7 @@ Apri la voce nel calendario. Seleziona **vice responsabile editoriale** per modi
 ## Approvare per conto di altre persone
 
 {% hint style="info" %}
-Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro.
+Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro. Se tutte le deleghe iniziano in futuro, l’icona è grigia. Un clic filtra l’elenco nella dashboard. L’elenco resta vuoto fino all’inizio della prima delega. Per gestire le deleghe, usa il menu laterale.
 {% endhint %}
 
 ![Dashboard filtrata per due persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ Se disattivi la funzione, le voci di menu e le pagine scompaiono. Le regole salv
 
 Come amministratore dell’organizzazione, apri **Delegazioni > La mia squadra > Organigramma > Schede**. L’assegnazione consente al responsabile di gestire le deleghe del proprio team. Non concede accesso ai documenti né diritti di approvazione.
 
+* **Posizionare una scheda.** Trascina una persona da **Senza manager** in uno spazio libero dell’organigramma. Sposta la scheda nella posizione desiderata. Il browser memorizza la posizione per il tuo account e la tua organizzazione. Per salvare il rapporto gerarchico del team, rilascia la scheda su quella del responsabile.
 * **Creare un collegamento.** Traccia una linea dal punto di connessione inferiore della scheda del responsabile a quello superiore della scheda del membro del team. Puoi anche partire dall’alto della scheda del membro del team e trascinare la linea fino al responsabile.
 * **Rimuovere un collegamento.** Fai clic sulla linea e poi su **×**. Per ripristinare il collegamento, seleziona **Disfare**.
 * **Assegnare le persone.** Trascina una persona da **Senza manager** sulla scheda del responsabile. Per assegnare più persone, seleziona i nomi, scegli **Assegna selezione** e cerca il responsabile.

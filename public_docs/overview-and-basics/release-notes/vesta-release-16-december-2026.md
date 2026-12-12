@@ -28,6 +28,12 @@ In de sandbox is één export naar **Infor M3** geslaagd. De verwerking van gepl
 
 [Orderverwerking](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activeren](../../end-user-and-partner-section/end-user-section/order-intake.md#activeren) · [Een nieuwe bestelling controleren](../../end-user-and-partner-section/end-user-section/order-intake.md#een-nieuwe-bestelling-controleren) · [ERP-export instellen (beheerders)](../../end-user-and-partner-section/end-user-section/order-intake.md#erp-export-instellen-beheerders)
 
+### Goedkeuringen delegeren
+
+**Vooruitblik · Beschikbaarheid voor V2612 nog te bevestigen**
+
+Kies wie tijdens uw vakantie uw persoonlijke goedkeuringen mag afhandelen. Bij onverwachte afwezigheid kan de teamleider direct vervanging regelen. [Goedkeuringen delegeren](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Van Touchless Intelligence naar de betrokken documenten
 
 Selecteer een reden voor handmatige verwerking, een periode en een documenttype. Open vervolgens **Documenten**. In het zijpaneel blijven de reden, het betrokken onderdeel, het aantal documenten en de filters zichtbaar. Zoek op leverancier om te zien of het probleem bij meerdere documenten speelt. Bij een voorgestelde wijziging toont de detailweergave het probleem en een voorbeeld. Het toepassen van een bewerkte selectie wordt nog getest.

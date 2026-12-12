@@ -91,6 +91,7 @@
     * [Probleemoplossing](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/README.md)
       * [Ontbrekend Tekst in OCR Extractie](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/missing-text-in-ocr-extraction.md)
   * [Een factuur goedkeuren of afwijzen](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md)
+  * [Goedkeuringen delegeren](end-user-and-partner-section/end-user-section/approval-delegation.md)
   * [Doel en Gebruik](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Inkooporder Matching Scherm](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
   * [Offerteregels en prijzen controleren](end-user-and-partner-section/end-user-section/review-quote-details.md)

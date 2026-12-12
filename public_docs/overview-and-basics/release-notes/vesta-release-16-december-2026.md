@@ -26,6 +26,16 @@ Un export vers **Infor M3** a abouti en sandbox. Le traitement du texte collé p
 
 [Prise de commandes](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activation](../../end-user-and-partner-section/end-user-section/order-intake.md#activation) · [Vérifier une nouvelle commande](../../end-user-and-partner-section/end-user-section/order-intake.md#verifier-une-nouvelle-commande) · [Configurer l'export ERP (administrateurs)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurer-lexport-erp-administrateurs)
 
+### Nexus OCR · Nexus Classic
+
+Dans les **paramètres OCR**, les organisations peuvent choisir **Nexus** ou **Nexus Classic**. Les deux utilisent le même moteur. Nexus conserve `D-64372` en un seul élément. Classic sépare `D`, `-` et `64372` pour les règles d’extraction existantes. En cas de doute sur une ligne, DocBits peut consulter un second service OCR et conserver les lignes fiables.
+
+Sur 45 documents de l’UE, Nexus avec recours au second service par ligne a retrouvé **95,5 %** des mots de référence sur les pages dotées d’un texte de référence exact. Google Document AI seul a atteint **95,6 %**. Environ la moitié des pages traitées n’ont nécessité aucun appel OCR externe. Les deux options étaient visibles en sandbox V2612. La vérification finale du mécanisme de secours de Classic reste ouverte.
+
+![Reconnaissance des mots sur 45 documents](../../.gitbook/assets/v2612-nexus-fr.png)
+
+[Paramètres OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### Retrouver les pièces dans Touchless Intelligence
 
 Sélectionnez un motif d’intervention manuelle, une période et un type de document, puis ouvrez **Documents**. Le volet latéral conserve le motif, la zone concernée, le nombre de pièces et les filtres. Recherchez un fournisseur pour vérifier si plusieurs pièces présentent le même problème. Lorsqu’une modification est proposée, la vue détaillée permet de la prévisualiser. L’application d’une sélection modifiée reste à vérifier.

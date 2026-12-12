@@ -37,7 +37,7 @@ Ouvrez l’entrée du calendrier. Sélectionnez **Adjoint de modification** pour
 ## Approuver au nom d’autres personnes
 
 {% hint style="info" %}
-Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre.
+Survolez l’icône orange de délégation du tableau de bord pour voir qui vous remplacez. Cliquez pour afficher uniquement les approbations en attente que vous pouvez traiter pour ces personnes. Cliquez à nouveau pour retirer le filtre. Si toutes vos délégations commencent plus tard, l’icône est grise. Un clic filtre la liste dans le tableau de bord. Elle reste vide jusqu’au début de la première délégation. Utilisez le menu latéral pour gérer vos délégations.
 {% endhint %}
 
 ![Tableau de bord filtré sur deux personnes](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ La désactivation masque les entrées de menu et les pages. Les règles enregist
 
 En tant qu’administrateur de l’organisation, ouvrez **Délégations > Mon équipe > Organigramme > Cartes**. Le rattachement permet au responsable de gérer les délégations de son équipe. Il n’accorde aucun accès aux documents ni aucun droit d’approbation.
 
+* **Placer une carte.** Faites glisser une personne depuis **Sans gestionnaire** vers un espace libre de l’organigramme. Déplacez la carte à l’endroit souhaité. Votre navigateur mémorise sa position pour votre compte et votre organisation. Pour enregistrer le lien hiérarchique de l’équipe, déposez la carte sur celle du responsable.
 * **Créer un lien.** Tracez une ligne du point de connexion inférieur de la carte du responsable au point supérieur de celle du membre de l’équipe. Vous pouvez aussi partir du haut de la carte du membre de l’équipe et tirer la ligne vers le responsable.
 * **Supprimer un lien.** Cliquez sur la ligne, puis sur **×**. Sélectionnez **Défaire** pour rétablir le lien.
 * **Rattacher des personnes.** Faites glisser une personne depuis **Sans gestionnaire** sur la carte du responsable. Pour rattacher plusieurs personnes, cochez leurs noms, sélectionnez **Attribuer la sélection** et recherchez le responsable.

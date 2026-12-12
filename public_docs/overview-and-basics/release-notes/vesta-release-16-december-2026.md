@@ -26,6 +26,16 @@ In sandbox è riuscita un’esportazione verso **Infor M3**. L’elaborazione de
 
 [Acquisizione ordini](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Attivazione](../../end-user-and-partner-section/end-user-section/order-intake.md#attivazione) · [Controllare un nuovo ordine](../../end-user-and-partner-section/end-user-section/order-intake.md#controllare-un-nuovo-ordine) · [Configurare l'esportazione ERP (amministratori)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurare-lesportazione-erp-amministratori)
 
+### Nexus OCR · Nexus Classic
+
+Nelle **impostazioni OCR** si può scegliere **Nexus** o **Nexus Classic**. Entrambi usano lo stesso motore. Nexus mantiene unito `D-64372`. Classic restituisce `D`, `-` e `64372` separatamente per le regole di estrazione esistenti. Se una riga è incerta, DocBits può consultare un secondo servizio OCR mantenendo le righe affidabili.
+
+Nel confronto su 45 documenti UE, Nexus con il supporto del secondo servizio per riga ha ritrovato il **95,5%** delle parole di riferimento nelle pagine con testo di riferimento esatto. Google Document AI da solo ha raggiunto il **95,6%**. Circa la metà delle pagine elaborate non ha richiesto OCR esterno. Entrambe le opzioni erano visibili nella sandbox V2612. Resta da verificare il percorso di ripiego di Classic.
+
+![Riconoscimento delle parole su 45 documenti](../../.gitbook/assets/v2612-nexus-it.png)
+
+[Impostazioni OCR](../../administration-and-setup/settings/document-processing/ocr-settings.md)
+
 ### Dal rapporto Touchless Intelligence ai documenti
 
 Selezionare un motivo di intervento manuale, il periodo e il tipo di documento, quindi aprire **Documenti**. Il pannello laterale mantiene visibili il motivo, l’area interessata, il conteggio e i filtri. La ricerca per fornitore permette di capire se più documenti presentano lo stesso problema. Quando è disponibile una proposta di modifica, il dettaglio mostra il problema e l’anteprima. L’applicazione delle modifiche selezionate è ancora in verifica.

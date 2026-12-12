@@ -74,6 +74,62 @@ Uses `set_preference` (which clears the cache automatically) + `get_preference` 
 
 Uses `list_document_types` + `get_field_settings`.
 
+## Check settings and troubleshoot with MCP
+
+Use the tools listed by your connection. Availability depends on your release, permissions and enabled modules. The screenshots show where to check the results in DocBits. Ask for a separate confirmation before each change, including an undo.
+
+### Which document types would change?
+
+> Show the current settings for credit notes and preview any changes. Wait for my approval.
+
+![Document types with separate switches for activation and extraction](../../.gitbook/assets/doctypes-activation-20261207.png)
+
+Check the correct row and switch. If the current value changes, request a fresh preview.
+
+| Task|MCP tools |
+| --- | --- |
+| Find the setting|`find_setting` returns matching settings. `run_config_checks` checks the configuration. `search_docs` searches public help. |
+| Change one value|`apply_setting` only previews the value. After approval, `confirm_setting_change` saves it. `undo_setting_change` restores the previous value. |
+| Change several related settings|Check the scope with `preview_settings_action`. Confirm with `confirm_settings_action` and use `undo_settings_action` for an authorised undo. |
+
+### Why are imports missing?
+
+> Compare email and FTP failures without revealing connection details or changing anything.
+
+![FTP import options for file selection and retries](../../.gitbook/assets/import-ftp-wizard-options-20261207.png)
+
+Check the file pattern and retry interval here. The connection summary omits paths and file patterns.
+
+| Task|MCP tools |
+| --- | --- |
+| Check sources|`read_import_email` lists mailboxes. `read_import_ftp` shows FTP status and failed attempts. Compare both with the last successful import. |
+
+### Why was a field flagged?
+
+> Show the stored evidence for this invoice. Check one rule without saving a change.
+
+![Rule execution log with filters for document and result](../../.gitbook/assets/rule-execution-logs-page-20261207.png)
+
+In NOVA, use the document ID to find the run. An active rule alone does not prove that it ran.
+
+| Task|MCP tools |
+| --- | --- |
+| Inspect the evidence|`list_validation_rules` lists rules for the document type. `explain_document_rules` explains the stored results. |
+| Test one rule|Pass `document_id` and either `rule_id` or `rule` to `test_validation_rule`. Use `list_improvement_requests` to review proposed improvements separately. |
+
+### Why did a purchase order fail to match?
+
+> Check whether the order arrived and show recurring differences for this supplier. Leave tolerances unchanged.
+
+![Purchase order settings for quantity and unit price tolerances](../../.gitbook/assets/doc-type-settings-po-card-20261207.png)
+
+Check the unit of measure before considering a higher tolerance.
+
+| Task|MCP tools |
+| --- | --- |
+| Check the import|`get_po_sync_status` looks up the exact order number. `read_po_matching` shows the current matching settings. |
+| Find patterns|`touchless_get_po_match_patterns` uses `supplier_key` to analyse failed automatic matches that users resolved manually in the last 90 days. |
+
 ## Health & diagnostics
 
 > *"Is the DocBits API and the processing worker healthy right now? Who am I connected as?"*

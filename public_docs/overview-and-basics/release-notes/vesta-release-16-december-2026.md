@@ -28,6 +28,12 @@ V2612 为 DocBits 引入了两个 OCR 版本，分别是 **Nexus** 和 **Nexus C
 
 [订单接收](../../end-user-and-partner-section/end-user-section/order-intake.md) · [如何激活](../../end-user-and-partner-section/end-user-section/order-intake.md#ru-he-ji-huo) · [检查新订单](../../end-user-and-partner-section/end-user-section/order-intake.md#jian-cha-xin-ding-dan) · [设置 ERP 导出（管理员）](../../end-user-and-partner-section/end-user-section/order-intake.md#she-zhi-erp-dao-chu-guan-li-yuan)
 
+### 审批代理
+
+**功能预告 · V2612 上线时间待确认**
+
+休假期间，可指定代理人处理分配给您个人的审批。如遇临时缺勤，团队负责人可以立即设置代理。 [审批代理](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### 从 Touchless Intelligence 报告查到具体单据
 
 选择人工干预原因，限定时间范围和文档类型，然后打开**文档**。侧栏会保留原因、受影响的环节、文档数量和筛选条件。按供应商搜索，即可查看同一问题是否影响多份单据。如果系统给出了修改建议，可以在详情中查看问题描述和修改预览。编辑所选建议后能否按预期应用，仍在测试中。

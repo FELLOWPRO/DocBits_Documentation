@@ -96,6 +96,7 @@
     * [故障排查](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/README.md)
       * [OCR 提取中缺少文本](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/missing-text-in-ocr-extraction.md)
   * [批准或拒绝发票](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md)
+  * [审批代理](end-user-and-partner-section/end-user-section/approval-delegation.md)
   * [用途与使用方法](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [采购订单匹配界面](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
   * [检查报价明细和行价格](end-user-and-partner-section/end-user-section/review-quote-details.md)

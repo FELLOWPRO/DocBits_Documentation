@@ -86,6 +86,8 @@ La désactivation masque les entrées de menu et les pages. Les règles enregist
 
 En tant qu’administrateur de l’organisation, ouvrez **Délégations > Mon équipe > Organigramme > Cartes**. Le rattachement permet au responsable de gérer les délégations de son équipe. Il n’accorde aucun accès aux documents ni aucun droit d’approbation.
 
+Si votre organisation a activé l’assistant de configuration, vous pouvez l’ouvrir en tant qu’administrateur de l’organisation dans votre vue des délégations, dans Mon équipe et dans l’organigramme. Demandez comment affecter un responsable, utiliser les suggestions de groupes ou importer un fichier CSV. Vous effectuez vous-même les modifications dans l’organigramme.
+
 * **Placer une carte.** Faites glisser une personne depuis **Sans gestionnaire** vers un espace libre de l’organigramme. Déplacez la carte à l’endroit souhaité. Votre navigateur mémorise sa position pour votre compte et votre organisation. Pour enregistrer le lien hiérarchique de l’équipe, déposez la carte sur celle du responsable.
 * **Créer un lien.** Tracez une ligne du point de connexion inférieur de la carte du responsable au point supérieur de celle du membre de l’équipe. Vous pouvez aussi partir du haut de la carte du membre de l’équipe et tirer la ligne vers le responsable.
 * **Supprimer un lien.** Cliquez sur la ligne, puis sur **×**. Sélectionnez **Défaire** pour rétablir le lien.

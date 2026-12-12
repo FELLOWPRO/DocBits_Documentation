@@ -86,6 +86,8 @@ Ao desativar a funcionalidade, as entradas de menu e as páginas desaparecem. As
 
 Como administrador da organização, abra **Delegações > Minha equipe > Organograma > Cartas**. A atribuição permite ao responsável gerir as delegações da sua equipa. Não concede acesso a documentos nem permissões de aprovação.
 
+Se a sua organização tiver ativado o assistente de definições, pode abri-lo como administrador da organização na vista das suas delegações, na vista da equipa e no organograma. Pergunte como atribuir um responsável, utilizar sugestões de grupos ou importar um ficheiro CSV. Faça as alterações diretamente no organograma.
+
 * **Posicionar um cartão.** Arraste uma pessoa de **Sem gerente** para uma área livre do organigrama. Mova o cartão para a posição pretendida. O navegador guarda a posição para a sua conta e organização. Para guardar a relação hierárquica da equipa, largue o cartão sobre o cartão do responsável.
 * **Criar uma ligação.** Trace uma linha desde o ponto de ligação inferior do cartão do responsável até ao ponto superior do cartão do membro da equipa. Também pode começar na parte superior do cartão do membro da equipa e arrastar a linha até ao responsável.
 * **Remover uma ligação.** Clique na linha e depois em **×**. Selecione **Desfazer** para restabelecer a ligação.

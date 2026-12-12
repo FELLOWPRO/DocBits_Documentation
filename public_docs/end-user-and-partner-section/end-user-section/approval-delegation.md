@@ -86,6 +86,8 @@ Se disattivi la funzione, le voci di menu e le pagine scompaiono. Le regole salv
 
 Come amministratore dell’organizzazione, apri **Delegazioni > La mia squadra > Organigramma > Schede**. L’assegnazione consente al responsabile di gestire le deleghe del proprio team. Non concede accesso ai documenti né diritti di approvazione.
 
+Se la tua organizzazione ha attivato l’assistente per le impostazioni, come amministratore puoi aprirlo nella vista delle tue deleghe, nella vista del team e nell’organigramma. Chiedi come assegnare un responsabile, usare i suggerimenti dei gruppi o importare un file CSV. Apporta tu le modifiche nell’organigramma.
+
 * **Posizionare una scheda.** Trascina una persona da **Senza manager** in uno spazio libero dell’organigramma. Sposta la scheda nella posizione desiderata. Il browser memorizza la posizione per il tuo account e la tua organizzazione. Per salvare il rapporto gerarchico del team, rilascia la scheda su quella del responsabile.
 * **Creare un collegamento.** Traccia una linea dal punto di connessione inferiore della scheda del responsabile a quello superiore della scheda del membro del team. Puoi anche partire dall’alto della scheda del membro del team e trascinare la linea fino al responsabile.
 * **Rimuovere un collegamento.** Fai clic sulla linea e poi su **×**. Per ripristinare il collegamento, seleziona **Disfare**.

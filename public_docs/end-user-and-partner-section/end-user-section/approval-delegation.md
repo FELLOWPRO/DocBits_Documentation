@@ -18,7 +18,7 @@ Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die v
 4. Controleer het voorbeeld. Alleen als vandaag binnen de periode valt, geeft **Momenteel open: N** aan hoeveel goedkeuringen er nu openstaan. Bij nul wordt het aantal weggelaten. Voor toekomstige perioden wordt geen schatting gegeven.
 5. Selecteer **Red de plaatsvervanger**. De delegatie eindigt automatisch na de laatste dag.
 
-![Eén periode met een vast ingestelde vertegenwoordigde persoon en een voorbeeld voor vandaag](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Nieuwe vervanging met e-mail ingeschakeld](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Per dag kan slechts één persoon u vervangen. Als perioden elkaar overlappen en de bestaande regel beschikbaar is, toont DocBits de naam van de plaatsvervanger en de bijbehorende periode. Selecteer **Open de bestaande delegatie** of wijzig de datums.
 
@@ -27,7 +27,7 @@ Per dag kan slechts één persoon u vervangen. Als perioden elkaar overlappen en
 Op **Mijn delegatie** vindt u de kaart **Mededelingen**. Een stip in de zijbalk geeft aan dat er ongelezen mededelingen zijn. Er is geen aparte meldingsbel voor delegaties.
 
 {% hint style="info" %}
-**Nog niet bevestigd.** Met de geplande optie **De plaatsvervanger per e-mail informeren en bij aanvang een herinnering sturen** zou de plaatsvervanger direct een e-mail krijgen en op de eerste dag een herinnering. De server toont opgeslagen opmerkingen alleen aan de persoon die wordt vervangen en diens plaatsvervanger. Het huidige dialoogvenster stuurt de opmerking bij het opslaan nog niet mee.
+Wil je je vervanger per e-mail informeren, schakel deze optie dan in voordat je opslaat. De optie staat standaard uit. Je vervanger krijgt een bericht bij het opslaan en een herinnering op de eerste dag. Beide berichten kunnen je notitie bevatten. Begint de vervanging vandaag, dan kunnen beide berichten vandaag aankomen.
 {% endhint %}
 
 ### Een delegatie wijzigen of intrekken
@@ -37,10 +37,10 @@ Open de vermelding in de kalender. Selecteer **Bewerk plaatsvervanger** om de pe
 ## Namens anderen goedkeuren
 
 {% hint style="info" %}
-**Gepland dashboardfilter, nog niet bevestigd.** Zodra er regels zijn die u als plaatsvervanger aanwijzen, zou er een pictogram op de werkbalk moeten verschijnen. De tooltip toont de perioden. Het pictogram wordt alleen oranje als u vandaag daadwerkelijk iemand vervangt. Klik erop om de documentenlijst te filteren op iedereen die u op dat moment vervangt, ook als u meerdere personen tegelijk vervangt.
+Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen.
 {% endhint %}
 
-![Gepland dashboardfilter met de perioden van meerdere personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Dashboard gefilterd op twee personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Open het document met uw eigen account. Controleer in het goedkeuringsformulier namens wie en op welk niveau u handelt.
 2. Controleer het document. Als plaatsvervanger kunt u alleen **Goedkeuren** en **Goedkeuren en corrigeren** gebruiken. De opties **Afwijzen**, **Uitstel** en **Afwijzen en corrigeren** zijn uitgesloten.

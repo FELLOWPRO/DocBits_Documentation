@@ -28,6 +28,12 @@ QA confirmed one export to **Infor M3** in the sandbox. Processing pasted orders
 
 [Order Intake](../../end-user-and-partner-section/end-user-section/order-intake.md) · [How to activate](../../end-user-and-partner-section/end-user-section/order-intake.md#how-to-activate) · [Check a new order](../../end-user-and-partner-section/end-user-section/order-intake.md#check-a-new-order) · [Set up the ERP export (administrators)](../../end-user-and-partner-section/end-user-section/order-intake.md#set-up-the-erp-export-administrators)
 
+### Approval delegation
+
+**Preview · V2612 availability pending**
+
+Choose who can handle your personal approvals during leave. For an unexpected absence, a team lead can set up immediate cover. [Approval delegation](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### From a Touchless Intelligence report to the documents
 
 Select a reason for manual intervention, narrow the period and document type, then open **Documents**. The side panel keeps the reason, affected area, count and filters visible. Search by supplier to see whether the same problem affects several documents. Where a suggested change is available, the detail view shows the problem and a preview. Applying an edited selection is still under test.

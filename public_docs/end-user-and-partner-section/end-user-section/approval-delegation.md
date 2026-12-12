@@ -37,7 +37,7 @@ Otwórz wpis w kalendarzu. Wybierz **Edytuj zastępcę**, aby zmienić okres. Je
 ## Zatwierdzanie w imieniu innych osób
 
 {% hint style="info" %}
-Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr.
+Najedź na pomarańczową ikonę zastępstwa na pulpicie, aby sprawdzić, kogo zastępujesz. Kliknij, aby wyświetlić tylko oczekujące zatwierdzenia, które możesz obsłużyć w imieniu tych osób. Kliknij ponownie, aby wyłączyć filtr. Jeśli wszystkie zastępstwa rozpoczną się później, ikona jest szara. Kliknij ją, aby przefiltrować listę na pulpicie. Lista pozostanie pusta do początku pierwszego zastępstwa. Zastępstwami możesz zarządzać w menu bocznym.
 {% endhint %}
 
 ![Pulpit z filtrem dla dwóch zastępowanych osób](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,6 +86,7 @@ Po wyłączeniu funkcji znikają pozycje menu i strony. Zapisane reguły pozosta
 
 Jako administrator organizacji otwórz **Delegacje > Mój zespół > Schemat organizacyjny > Karty**. Przypisanie pozwala kierownikowi zarządzać zastępstwami we własnym zespole. Nie daje dostępu do dokumentów ani uprawnień do zatwierdzania.
 
+* **Umieszczanie karty.** Przeciągnij osobę z listy **Bez menedżera** na wolne miejsce na schemacie organizacyjnym. Przesuń kartę w wybrane miejsce. Przeglądarka zapamięta położenie dla Twojego konta i organizacji. Aby zapisać zależność służbową w zespole, upuść kartę na karcie przełożonego.
 * **Tworzenie połączenia.** Przeciągnij linię od dolnego punktu połączenia na karcie kierownika do górnego punktu na karcie członka zespołu. Możesz też zacząć u góry karty członka zespołu i przeciągnąć linię do kierownika.
 * **Usuwanie połączenia.** Kliknij linię, a następnie **×**. Aby przywrócić połączenie, wybierz **Anulować**.
 * **Przypisywanie osób.** Przeciągnij osobę z listy **Bez menedżera** na kartę kierownika. Aby przypisać kilka osób, zaznacz ich imiona i nazwiska, wybierz **Przypisz wybór** i wyszukaj kierownika.

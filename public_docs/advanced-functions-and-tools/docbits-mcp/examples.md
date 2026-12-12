@@ -78,9 +78,13 @@ Verwendet `list_document_types` + `get_field_settings`.
 
 Welche Werkzeuge Sie nutzen können, hängt von Version, Berechtigungen und aktivierten Modulen ab. Prüfen Sie die Werkzeugliste Ihrer Verbindung. Die Bilder zeigen, wo Sie die Ergebnisse in DocBits kontrollieren. Bestätigen Sie jede Änderung und jede Rücknahme einzeln.
 
+Die Chatbeispiele stammen aus dem Einstellungsassistenten einer Testorganisation. Stellen Sie die Frage in den Einstellungen. Prüfen Sie den passenden Link und vergleichen Sie das Ergebnis mit Ihrer Konfiguration. Die Antworten können abweichen. Die Bilder zeigen die Navigation und belegen keine MCP-Ausführung.
+
 ### Welche Dokumenttypen wären betroffen?
 
 > Zeige die aktuellen Einstellungen für Gutschriften und eine Vorschau der Änderungen. Warte auf meine Freigabe.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-a03-20261212-de.png" alt="Einstellungsassistent · Wo finde ich die Felder des Dokumenttyps Gutschrift (CREDIT_NOTE)?" width="375"><figcaption><p>Einstellungsassistent · Wo finde ich die Felder des Dokumenttyps Gutschrift (CREDIT_NOTE)?</p></figcaption></figure>
 
 ![Dokumenttypen mit getrennten Schaltern für Aktivierung und Extraktion](../../.gitbook/assets/doctypes-activation-20261207-de.png)
 
@@ -96,6 +100,8 @@ Prüfen Sie Zeile und Schalter. Hat sich der Istwert geändert, fordern Sie eine
 
 > Vergleiche die Fehler bei E-Mail und FTP. Zeige keine Verbindungsdaten und ändere nichts.
 
+<figure><img src="../../.gitbook/assets/mcp-assistant-a04-20261212-de.png" alt="Einstellungsassistent · Wo prüfe ich fehlgeschlagene FTP-Importe und das Wiederholungsintervall?" width="375"><figcaption><p>Einstellungsassistent · Wo prüfe ich fehlgeschlagene FTP-Importe und das Wiederholungsintervall?</p></figcaption></figure>
+
 ![FTP-Importoptionen für Dateiauswahl und Wiederholungen](../../.gitbook/assets/import-ftp-wizard-options-20261207-de.png)
 
 Prüfen Sie hier Dateimuster und Wiederholungsintervall. Die Verbindungsübersicht enthält keine Pfade oder Dateimuster.
@@ -107,6 +113,8 @@ Prüfen Sie hier Dateimuster und Wiederholungsintervall. Die Verbindungsübersic
 ### Warum wurde ein Feld beanstandet?
 
 > Zeige die gespeicherten Prüfergebnisse der Rechnung. Teste eine Regel, ohne Änderungen zu speichern.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-u04-20261212-de.png" alt="Einstellungsassistent · Wo ist das Ausführungsprotokoll (Rule Execution Log) für Rechnungen?" width="375"><figcaption><p>Einstellungsassistent · Wo ist das Ausführungsprotokoll (Rule Execution Log) für Rechnungen?</p></figcaption></figure>
 
 ![Protokoll der Regelausführung mit Filtern für Dokument und Ergebnis](../../.gitbook/assets/rule-execution-logs-page-20261207-de.png)
 
@@ -120,6 +128,8 @@ Suchen Sie in NOVA mit der Dokument-ID nach dem Lauf. Eine aktive Regel allein b
 ### Warum schlug der Bestellabgleich fehl?
 
 > Prüfe, ob die Bestellung eingetroffen ist, und zeige wiederkehrende Abweichungen für diesen Lieferanten. Lass die Toleranzen unverändert.
+
+<figure><img src="../../.gitbook/assets/mcp-assistant-s11-20261212-de.png" alt="Einstellungsassistent · Wo prüfe ich die Mengen- und Einzelpreistoleranzen beim Bestellabgleich (PO Matching) unter Weitere Einstellungen?" width="375"><figcaption><p>Einstellungsassistent · Wo prüfe ich die Mengen- und Einzelpreistoleranzen beim Bestellabgleich (PO Matching) unter Weitere Einstellungen?</p></figcaption></figure>
 
 ![Bestellabgleich mit Toleranzen für Menge und Einzelpreis](../../.gitbook/assets/doc-type-settings-po-card-20261207-de.png)
 

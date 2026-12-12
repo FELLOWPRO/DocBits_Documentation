@@ -86,6 +86,8 @@ Als u de functie uitschakelt, verdwijnen de menuopties en pagina’s. Opgeslagen
 
 Open als organisatiebeheerder **Delegaties > Mijn team > Organigram > Kaarten**. Door de toewijzing kan een teamleider delegaties binnen het eigen team beheren. De toewijzing geeft geen toegang tot documenten of goedkeuringsrechten.
 
+Als uw organisatie de instellingenassistent heeft ingeschakeld, kunt u als organisatiebeheerder de assistent openen bij uw eigen vervangingen, in Mijn team en in het organigram. Vraag hoe u een leidinggevende toewijst, groepssuggesties gebruikt of een CSV-bestand importeert. U brengt de wijzigingen zelf aan in het organigram.
+
 * **Een kaart plaatsen.** Sleep een persoon uit **Zonder manager** naar een lege plek in het organigram. Sleep de kaart naar de gewenste positie. Je browser onthoudt de positie voor je account en organisatie. Sleep de kaart naar die van de leidinggevende om de hiërarchische relatie voor het team op te slaan.
 * **Een verbinding maken.** Trek een lijn van het onderste verbindingspunt op de kaart van de leidinggevende naar het bovenste punt op de kaart van het teamlid. U kunt ook bovenaan de kaart van het teamlid beginnen en de lijn naar de leidinggevende slepen.
 * **Een verbinding verwijderen.** Klik op de lijn en vervolgens op **×**. Met **Ongedaan maken** herstelt u de verbinding.

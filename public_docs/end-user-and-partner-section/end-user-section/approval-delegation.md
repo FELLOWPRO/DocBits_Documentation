@@ -86,6 +86,8 @@ Po wyłączeniu funkcji znikają pozycje menu i strony. Zapisane reguły pozosta
 
 Jako administrator organizacji otwórz **Delegacje > Mój zespół > Schemat organizacyjny > Karty**. Przypisanie pozwala kierownikowi zarządzać zastępstwami we własnym zespole. Nie daje dostępu do dokumentów ani uprawnień do zatwierdzania.
 
+Jeśli organizacja włączyła asystenta ustawień, jako administrator organizacji możesz go otworzyć w widoku swoich zastępstw, w widoku zespołu i na schemacie organizacyjnym. Zapytaj, jak przypisać przełożonego, skorzystać z sugestii grup lub zaimportować plik CSV. Zmiany na schemacie wprowadzasz samodzielnie.
+
 * **Umieszczanie karty.** Przeciągnij osobę z listy **Bez menedżera** na wolne miejsce na schemacie organizacyjnym. Przesuń kartę w wybrane miejsce. Przeglądarka zapamięta położenie dla Twojego konta i organizacji. Aby zapisać zależność służbową w zespole, upuść kartę na karcie przełożonego.
 * **Tworzenie połączenia.** Przeciągnij linię od dolnego punktu połączenia na karcie kierownika do górnego punktu na karcie członka zespołu. Możesz też zacząć u góry karty członka zespołu i przeciągnąć linię do kierownika.
 * **Usuwanie połączenia.** Kliknij linię, a następnie **×**. Aby przywrócić połączenie, wybierz **Anulować**.

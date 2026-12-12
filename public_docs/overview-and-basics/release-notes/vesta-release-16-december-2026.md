@@ -28,6 +28,12 @@ Foi confirmada uma exportação para o **Infor M3** no ambiente de testes. O pro
 
 [Entrada de Pedidos](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Como ativar](../../end-user-and-partner-section/end-user-section/order-intake.md#como-ativar) · [Verificar um novo pedido](../../end-user-and-partner-section/end-user-section/order-intake.md#verificar-um-novo-pedido) · [Configurar a exportação para o ERP (administradores)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurar-a-exportacao-para-o-erp-administradores)
 
+### Delegação de aprovações
+
+**Antevisão · Disponibilidade por confirmar na V2612**
+
+Escolha quem pode tratar das suas aprovações pessoais durante as férias. Em caso de ausência imprevista, a chefia pode ativar a substituição de imediato. [Delegação de aprovações](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Do relatório Touchless Intelligence aos documentos
 
 Selecione um motivo de intervenção manual, o período e o tipo de documento. Ao abrir **Documentos**, o painel lateral mantém visíveis o motivo, a área, a contagem e os filtros. Pesquise um fornecedor para verificar se o problema se repete em vários documentos. Quando existe uma proposta de alteração, o detalhe mostra o problema e uma pré-visualização. A aplicação de uma seleção editada continua em teste.

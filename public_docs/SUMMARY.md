@@ -91,6 +91,7 @@
     * [Solução de problemas](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/README.md)
       * [Texto Ausente na Extração de OCR](end-user-and-partner-section/end-user-section/validation-screen/troubleshooting/missing-text-in-ocr-extraction.md)
   * [Aprovar ou rejeitar uma fatura](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md)
+  * [Delegação de aprovações](end-user-and-partner-section/end-user-section/approval-delegation.md)
   * [Propósito e Uso](end-user-and-partner-section/end-user-section/purpose-and-use.md)
   * [Tela de Correspondência de Ordem de Compra](end-user-and-partner-section/end-user-section/purchase-order-matching/README.md)
   * [Verificar linhas e preços de uma proposta](end-user-and-partner-section/end-user-section/review-quote-details.md)

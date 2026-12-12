@@ -28,6 +28,12 @@ Un export vers **Infor M3** a abouti en sandbox. Le traitement du texte collé p
 
 [Prise de commandes](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Activation](../../end-user-and-partner-section/end-user-section/order-intake.md#activation) · [Vérifier une nouvelle commande](../../end-user-and-partner-section/end-user-section/order-intake.md#verifier-une-nouvelle-commande) · [Configurer l'export ERP (administrateurs)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurer-lexport-erp-administrateurs)
 
+### Délégation des approbations
+
+**Aperçu · Disponibilité à confirmer pour V2612**
+
+Choisissez qui peut traiter vos approbations personnelles pendant vos congés. En cas d’absence imprévue, le responsable peut activer le remplacement immédiatement. [Délégation des approbations](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Retrouver les pièces dans Touchless Intelligence
 
 Sélectionnez un motif d’intervention manuelle, une période et un type de document, puis ouvrez **Documents**. Le volet latéral conserve le motif, la zone concernée, le nombre de pièces et les filtres. Recherchez un fournisseur pour vérifier si plusieurs pièces présentent le même problème. Lorsqu’une modification est proposée, la vue détaillée permet de la prévisualiser. L’application d’une sélection modifiée reste à vérifier.

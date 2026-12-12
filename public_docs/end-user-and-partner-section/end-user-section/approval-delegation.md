@@ -86,6 +86,8 @@ Al desactivar la función, desaparecen las entradas del menú y las páginas. La
 
 Como administrador de la organización, abra **Delegaciones > Mi equipo > Organigrama > Tarjetas**. La asignación permite al responsable gestionar las delegaciones de su equipo. No concede acceso a documentos ni permisos de aprobación.
 
+Si su organización ha activado el asistente de configuración, como administrador de la organización puede abrirlo en su vista de suplencias, en Mi equipo y en el organigrama. Pregunte cómo asignar un responsable, usar las sugerencias de grupos o importar un archivo CSV. Usted realiza los cambios en el organigrama.
+
 * **Colocar una tarjeta.** Arrastre a una persona desde **Sin gerente** a un espacio libre del organigrama. Mueva la tarjeta a la posición deseada. El navegador guarda la posición para su cuenta y organización. Para guardar la relación jerárquica del equipo, suelte la tarjeta sobre la del responsable.
 * **Crear una conexión.** Trace una línea desde el punto de conexión inferior de la tarjeta del responsable hasta el punto superior de la tarjeta del miembro del equipo. También puede empezar en la parte superior de la tarjeta del miembro del equipo y arrastrar la línea hasta el responsable.
 * **Eliminar una conexión.** Haga clic en la línea y luego en **×**. Para restablecer la conexión, seleccione **Deshacer**.

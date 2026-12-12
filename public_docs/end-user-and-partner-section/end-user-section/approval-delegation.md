@@ -18,7 +18,7 @@ Usa la ricerca `/sitemap?q=Vertretung` per trovare le pagine disponibili per il 
 4. Controlla l’anteprima. Solo se il periodo comprende la giornata odierna, **Attualmente aperte: N** indica il numero di approvazioni attualmente in sospeso. Se il numero è zero, non viene visualizzato. Per i periodi futuri non sono previste stime.
 5. Seleziona **Salva il vice**. La delega termina automaticamente alla fine dell’ultimo giorno.
 
-![Un solo periodo con la persona rappresentata preimpostata e l’anteprima per oggi](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Nuova delega con e-mail attivata](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Solo una persona al giorno può sostituirti. Se i periodi si sovrappongono e la regola esistente è disponibile, DocBits mostra il nome di chi ti sostituisce e il relativo periodo. Seleziona **Aprire la delega esistente** o modifica le date.
 
@@ -27,7 +27,7 @@ Solo una persona al giorno può sostituirti. Se i periodi si sovrappongono e la 
 In **La mia delegazione** trovi la scheda **Avvisi**. Un punto nella barra laterale segnala gli avvisi non letti. Non c’è una campanella separata per le deleghe.
 
 {% hint style="info" %}
-**Da confermare.** L’opzione prevista **Avvisa il delegato via e-mail e inviagli un promemoria all’inizio della delega** dovrebbe inviare subito un’e-mail e un promemoria il primo giorno. Il server mostra i commenti salvati solo alla persona rappresentata e al suo delegato. La finestra di dialogo attuale non trasmette ancora il commento al momento del salvataggio.
+Per avvisare chi ti sostituisce, attiva l’opzione e-mail prima di salvare. Per impostazione predefinita è disattivata. Il delegato riceve un avviso al salvataggio e un promemoria il primo giorno. Entrambi possono includere la tua nota. Se la delega inizia oggi, entrambi i messaggi possono arrivare oggi.
 {% endhint %}
 
 ### Modificare o revocare una delega
@@ -37,10 +37,10 @@ Apri la voce nel calendario. Seleziona **vice responsabile editoriale** per modi
 ## Approvare per conto di altre persone
 
 {% hint style="info" %}
-**Filtro previsto per la dashboard, da confermare.** Quando una regola ti designa come delegato, nella barra degli strumenti dovrebbe comparire un’icona. Il suggerimento mostra i periodi. L’icona diventa arancione solo se oggi sostituisci effettivamente qualcuno. Fai clic sull’icona per filtrare l’elenco dei documenti in base a tutte le persone che sostituisci al momento, anche se sono più di una.
+Passa il puntatore sull’icona arancione della delega nella dashboard per vedere chi sostituisci. Fai clic per mostrare solo le approvazioni in sospeso che puoi gestire per queste persone. Fai di nuovo clic per rimuovere il filtro.
 {% endhint %}
 
-![Filtro previsto per la dashboard con i periodi di più persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Dashboard filtrata per due persone](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Apri il documento con il tuo account. Verifica nel modulo di approvazione per conto di chi agisci e a quale livello.
 2. Controlla il documento. Come delegato puoi usare solo **Approvare** e **Approvare e correggere**. Le opzioni **Rifiuto**, **In sospeso** e **Rifiutare e correggere** sono escluse.

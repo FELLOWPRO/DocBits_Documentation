@@ -28,6 +28,12 @@ Se confirmó una exportación a **Infor M3** en sandbox. El procesamiento de tex
 
 [Recepción de pedidos](../../end-user-and-partner-section/end-user-section/order-intake.md) · [Cómo activarla](../../end-user-and-partner-section/end-user-section/order-intake.md#como-activarla) · [Comprobar un pedido nuevo](../../end-user-and-partner-section/end-user-section/order-intake.md#comprobar-un-pedido-nuevo) · [Configurar la exportación al ERP (administradores)](../../end-user-and-partner-section/end-user-section/order-intake.md#configurar-la-exportacion-al-erp-administradores)
 
+### Delegación de aprobaciones
+
+**Vista previa · Pendiente de confirmación para V2612**
+
+Elija quién puede asumir sus aprobaciones personales durante las vacaciones. En una ausencia imprevista, el responsable del equipo puede activar la sustitución de inmediato. [Delegación de aprobaciones](../../end-user-and-partner-section/end-user-section/approval-delegation.md)
+
 ### Del informe Touchless Intelligence a los documentos
 
 Seleccione el motivo de intervención manual, el período y el tipo de documento. Al abrir **Documentos**, el panel lateral conserva el motivo, el área, el recuento y los filtros. Busque un proveedor para saber si varios documentos presentan el mismo problema. Cuando hay una propuesta de cambio, la vista de detalle muestra el problema y una vista previa. La aplicación de una selección editada sigue en pruebas.

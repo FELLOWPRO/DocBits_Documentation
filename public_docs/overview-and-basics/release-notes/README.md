@@ -16,6 +16,7 @@ Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standa
 | **VESTA decemberrelease V2612 (Gepland)** | [16 december 2026 · Gepland](vesta-release-16-december-2026.md) | Company Brain, hulpmiddelen voor workflows, snellere documentverwerking en foutoplossingen |
 | **VESTA novemberrelease V2611** | [18 november 2026 · Uitgebracht](vesta-hotfix-18-november-2026.md) | Sinds V2611 maken alle voormalige bètafuncties van VESTA deel uit van de standaardversie. Beheerders kunnen ze per documenttype inschakelen. |
 | **NOVA novemberrelease N2611** | [Wat is er nieuw voor klanten](nova-minor-release-4-november-2026.md) | Alle voormalige VESTA-bètafuncties, plus nieuwe mogelijkheden en uitbreidingen ten opzichte van VESTA R1.0.15. |
+| **NOVA: Delegatie in de goedkeuringsworkflow (gepland)** | [Wat is er nieuw?](nova-approval-delegation-release-note.md) · **datum nog te bevestigen** | Delegatie van goedkeuringen met een overzicht voor teamleiders en een auditlogboek. |
 | **VESTA — Hotfix-release** | [14 oktober 2026 — R1.0.15](incremental-updates-14-october-2026.md) | Verbeteringen en fixes voor de huidige VESTA-productierelease. |
 
 ## NOVA novemberrelease N2611

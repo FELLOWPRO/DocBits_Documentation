@@ -18,7 +18,7 @@ Während Ihrer Abwesenheit kann eine andere Person Dokumente für Sie genehmigen
 4. Prüfen Sie die Vorschau. Nur wenn der Zeitraum den heutigen Tag einschließt, zeigt **Derzeit offen: N** die Zahl der aktuell offenen Genehmigungen. Bei null entfällt die Zahl. Für künftige Zeiträume gibt es keine Prognose.
 5. Wählen Sie **Vertretung speichern**. Nach dem letzten Tag endet die Vertretung automatisch.
 
-![Ein Zeitraum mit fest eingestellter Person und Vorschau für heute](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+![Neue Vertretung mit aktivierter E-Mail-Option](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
 Pro Tag kann Sie nur eine Person vertreten. Bei einer Überschneidung nennt DocBits den Namen und Zeitraum der bestehenden Vertretung, sofern die Regel vorliegt. Wählen Sie **Bestehende Vertretung ansehen** oder ändern Sie die Daten.
 
@@ -27,7 +27,7 @@ Pro Tag kann Sie nur eine Person vertreten. Bei einer Überschneidung nennt DocB
 Auf **Meine Vertretung** finden Sie die Karte **Mitteilungen**. Ein Punkt in der Seitenleiste weist auf ungelesene Mitteilungen hin. Eine eigene Glocke für Vertretungen gibt es nicht.
 
 {% hint style="info" %}
-**Noch nicht bestätigt.** Die vorgesehene Option **Vertreter per E-Mail informieren und zum Start erinnern** soll sofort eine E-Mail und am ersten Tag eine Erinnerung senden. Der Server zeigt gespeicherte Kommentare nur der vertretenen Person und ihrer Vertretung. Der aktuelle Dialog übermittelt den Kommentar beim Speichern noch nicht.
+Aktivieren Sie vor dem Speichern die E-Mail-Option, wenn Sie Ihre Vertretung benachrichtigen möchten. Die Option ist standardmäßig aus. Ihre Vertretung erhält eine Nachricht beim Speichern und eine Erinnerung am ersten Tag. Beide können Ihren Kommentar enthalten. Beginnt die Vertretung heute, können beide Nachrichten heute eintreffen.
 {% endhint %}
 
 ### Vertretung ändern oder aufheben
@@ -37,10 +37,10 @@ Auf **Meine Vertretung** finden Sie die Karte **Mitteilungen**. Ein Punkt in der
 ## Für andere genehmigen
 
 {% hint style="info" %}
-**Geplanter Dashboard-Filter, noch nicht bestätigt.** Sobald für Sie als Vertretung Regeln bestehen, soll in der Werkzeugleiste ein Symbol erscheinen. Der Tooltip zeigt die Zeiträume. Das Symbol wird nur orange, wenn Sie heute tatsächlich jemanden vertreten. Ein Klick filtert die Dokumentliste auf alle Personen, die Sie gerade vertreten, auch wenn es mehrere gleichzeitig sind.
+Zeigen Sie im Dashboard auf das orange Vertretungssymbol, um zu sehen, wen Sie vertreten. Ein Klick zeigt nur offene Genehmigungen, die Sie für diese Personen übernehmen können. Ein erneuter Klick hebt den Filter auf.
 {% endhint %}
 
-![Geplanter Dashboard-Filter mit den Zeiträumen mehrerer Personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
+![Dashboard nach zwei vertretenen Personen gefiltert](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
 1. Öffnen Sie das Dokument mit Ihrem eigenen Konto. Prüfen Sie im Genehmigungsformular, für wen und für welche Stufe Sie handeln.
 2. Prüfen Sie den Beleg. In Vertretung sind nur **Genehmigen** und **Genehmigen und korrigieren** möglich. **Ablehnen**, **Zurückhalten** und **Ablehnen und korrigieren** sind ausgeschlossen.

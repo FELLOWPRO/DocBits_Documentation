@@ -1,5 +1,7 @@
 # 验证界面
 
+[视频库](../../../video-library.md) · 用户 · 1:28 · [章节和字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.html) · [文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.txt)
+
 将 OCR 文本与原件对照，再查找标记该字段的规则。
 
 [15 分钟核对第一张发票](../../../practice/first-invoice.md) · [页眉字段检查：数据来源](header-field-check.md) · [规则执行日志](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)

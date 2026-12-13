@@ -1098,3 +1098,8 @@ redirects:
     guan-li-yu-she-zhi/setup/supplier-portal-old: administration-and-setup/setup/supplier-portal/README.md
     infor-ji-cheng-yu-pei-zhi/importing-customer-master-data/m3_old: infor-integration-and-configuration/importing-customer-master-data/m3_old.md
     administration-and-setup/workflow/advanced-workflow-builder/advanced-workflow-videos: administration-and-setup/workflow/advanced-workflow-builder/videos.md
+    end-user-and-partner-section/end-user-section/review-quote-details/purchase-order-matching-tools: end-user-and-partner-section/end-user-section/purchase-order-matching/purchase-order-matching-tools.md
+    end-user-and-partner-section/end-user-section/review-quote-details/discounts: end-user-and-partner-section/end-user-section/purchase-order-matching/discounts.md
+    end-user-and-partner-section/end-user-section/review-quote-details/automatic-purchase-order-data-matching: end-user-and-partner-section/end-user-section/purchase-order-matching/automatic-purchase-order-data-matching.md
+    end-user-and-partner-section/end-user-section/review-quote-details/supplier-item-number-map: end-user-and-partner-section/end-user-section/purchase-order-matching/supplier-item-number-map.md
+    end-user-and-partner-section/end-user-section/review-quote-details/keyboard-shortcuts: end-user-and-partner-section/end-user-section/purchase-order-matching/keyboard-shortcuts.md

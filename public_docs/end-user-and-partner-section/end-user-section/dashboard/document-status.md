@@ -1,5 +1,25 @@
 # 文档状态
 
+责任分工仅供参考。界面名称和可见状态因模块和工作流而异。
+
+| 状态 | 检查 | 负责人 | 下一步 |
+| --- | --- | --- | --- |
+| `new` · `classified` · `running` · `validating` · `restarted` · `restart_in_progress` | 处理中 | 管理员 | [文档流程](document-flow.md) |
+| `ready_for_review` · `in_review` · `ready_for_validation` | 待验证 | 财务 | [验证界面](../validation-screen/README.md) |
+| `workflow` · `pending_workflow_execution` · `pending_data_fetch` | 处理中 | 管理员 | [工作流](../../../administration-and-setup/workflow/README.md) |
+| `on_hold` · `pending_confirmation` | 等待回复 | 用户 | [文档流程](document-flow.md) |
+| `Pending Input` | 等待回复 | 用户 | [Pending Input](../pending-input.md) |
+| `validated_pending_approval` · `approved_pending_second_approval` · `pending_erp_approval` | 审批 | 用户 | [审批历史](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `rejected` | 错误 | 财务 | [审批历史](../../../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md) |
+| `validated_pending_export` · `approved_pending_export` · `pending_export` · `pending_watcher_export` · `pending_watcher_alternate_export` | 导出 | 管理员 | [导出](../../../administration-and-setup/settings/document-processing/export/README.md) |
+| `exporting` · `ai_exporting` · `restart_export` | 导出 | 管理员 | [文档流程](document-flow.md) |
+| `pending_vertex_verification` · `vertex_invoice_verification` | 税额 | 财务 | [文档流程](document-flow.md) |
+| `vertex_tax_rejected` | 错误 | 财务 | [文档流程](document-flow.md) |
+| `error` · `export_error` | 错误 | 管理员 | [错误视图](../error-page.md) |
+| `finished` · `exported` · `archived` | 已完成 | 财务 | [LN 和 CSD 集成检查清单](../../../infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+
+重新发送前，请核对目标、时间和外部 ID。 [按症状排查问题](../../../practice/diagnosis.md)
+
 ## 三个状态问题而不是单个状态链
 
 <figure><img src="../../../.gitbook/assets/process-status-zh-20261028.png" alt="正确分类文档状态: 处理、审批和导出是不同的状态。"><figcaption><p>处理、审批和导出是不同的状态。 该图是示意性的；您组织的活动设置决定了实际行为。</p></figcaption></figure>
@@ -29,7 +49,6 @@
 使用复选框选择多个文档，然后打开表头中的菜单，执行允许的批量操作，例如分配、合并、重新启动、重新导出或删除。请仔细检查所选文档和每次确认。这些操作可能更改文档；保存视图只会更改工作列表的显示方式。
 
 搜索、文档操作和已保存视图的说明请参阅[仪表板指南](README.md)。
-
 
 ## 视频教程: 处理受阻发票
 

@@ -1,5 +1,7 @@
 # 视频库
 
+[验证界面](end-user-and-partner-section/end-user-section/validation-screen/README.md) · 用户 · 1:28 · [章节和字幕](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.html) · [文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/zh.txt)
+
 **[在播放器中浏览全部视频 →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/zh/fe13bd32715ad751/index.html)**
 
 展开主题，点击标题即可打开视频。播放器仅显示中文视频。

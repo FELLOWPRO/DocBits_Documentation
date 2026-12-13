@@ -1,5 +1,9 @@
 # 设置
 
+[配置与验收](../../practice/implementation.md) · [使用 DocBits 测试发票自动化](../../end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md)
+
+[Infor LN](../../practice/erp-ln.md) · [Infor M3](../../practice/erp-m3.md) · [Infor CSD](../../practice/erp-csd.md) · [SAP](../../practice/erp-sap.md)
+
 每天检查待处理的导入和导出。每周按来源和规则汇总错误。每月检查组权限和审批代理设置。每次更改都要记录组织、原值和预期效果。
 
 [您想在 DocBits 中做什么？](../../practice/README.md) · [设置助手](settings-assistant/README.md) · [按任务查找 50 个实践案例](../../practice/50-cases.md)

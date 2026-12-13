@@ -1,5 +1,7 @@
 # 错误视图
 
+[5 分钟核对发票](../../practice/invoice-check.md) · [按症状排查问题](../../practice/diagnosis.md) · [文档状态](dashboard/document-status.md)
+
 错误视图展示文档可用的技术错误信息。示例使用虚构文档，没有已记录的错误消息；它展示界面，不是复现的故障。
 
 ## 消息和异常

@@ -54,6 +54,28 @@ V2612 为 DocBits 引入了两个 OCR 版本，分别是 **Nexus** 和 **Nexus C
 * **核对采购订单行。** PDF 与订单数据可分别滚动，小屏幕上 PDF 显示在数据上方。可按文档类型设置只列出可匹配的订单行，并通过“显示全部”展开。默认选择路径已验证，启用筛选后的完整流程仍待测试。 [采购订单仪表板](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **追溯字段值。** 表头字段历史可以显示某个值何时来自数据提取、规则、脚本或主数据。部分来源组合仍在核查。脚本可读取电子发票的原始内容，包括发票预览中未显示的信息。在规则编辑器中选择该字段的功能仍待验证。
 
+## 合作伙伴与咨询团队
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/zh.mp4" %}
+
+**能为客户留出多少时间？** 用日常语言向 Company Brain 提问，即可在上传的客户指南中查找相关原文。通过 DocBits 聊天助手检查设置，再用 MCP 对比目标字段、整理交接事项。由客户核对 ERP 接收结果并审批变更。
+
+> 以下为重复配置的估算，前提是已有 Infor 连接、已验证的字段配置和准备好的模板。尚未开展工时研究。
+
+| 手动 | 使用聊天助手 | 使用 MCP |
+| ---: | ---: | ---: |
+| 240 分钟 | 175 分钟 | 159 分钟 |
+
+在本示例中，核对字段的预计用时从 60 分钟降至 32 分钟。总计已包含这部分节省的时间。
+
+每月使用 MCP 完成十次完整配置，预计可省 13.5 小时，还需扣除准备及返工时间。
+
+[**测试模块**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · 保存的测试可以在 DocBits 或通过已连接的 MCP 智能体重复运行和评估。此估算未计入复用测试步骤节省的时间。初级顾问可以直接提问，无需背诵菜单路径和字段名。
+
+Infor 示例需要启用相应功能并具备所需权限。要通过 MCP 运行测试，组织管理员需在**设置 → Testing → 输入**中允许外部启动，并保持该标签页开启。
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [设置助手](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## 功能改进
 
 布局编辑器支持撤销、重做和预览。仪表板导出的金额采用数值格式，日期采用 Excel 日期格式，可直接用于计算和排序。

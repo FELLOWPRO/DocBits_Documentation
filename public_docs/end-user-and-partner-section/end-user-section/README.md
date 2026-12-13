@@ -1,5 +1,9 @@
 # Secção Utilizador Final
 
+[Receção](how-to-import-documents/manual-import.md) → [Processamento](dashboard/document-status.md) → [Verificação](validation-screen/README.md) → [Encomenda](purchase-order-matching/README.md) → [Aprovação](approve-or-reject-invoices.md) → [Exportação](../../administration-and-setup/settings/document-processing/export.md)
+
+[Verificar uma fatura em 5 minutos](../../practice/invoice-check.md) · [20 exemplos de pesquisa](../../practice/search-examples.md) · [Diagnóstico por sintoma](../../practice/diagnosis.md) · [Pending Input](pending-input.md) · [Criar um ticket](technical-support-in-docbits/create-a-ticket.md)
+
 Verifique a organização e o estado da fatura. Abra o documento e compare a área assinalada com o original. Se não tiver acesso às definições, indique ao administrador o ID do documento e a hora.
 
 [A primeira fatura em 15 minutos](../../practice/first-invoice.md) · [Importação Manual](how-to-import-documents/manual-import.md) · [Pesquisa Rápida Global](global-quick-search.md) · [Ecrã de validação](validation-screen/README.md) · [Tela de Correspondência de Ordem de Compra](purchase-order-matching/README.md) · [50 casos práticos por tarefa](../../practice/50-cases.md)

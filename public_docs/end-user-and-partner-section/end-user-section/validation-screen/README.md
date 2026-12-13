@@ -1,5 +1,7 @@
 # Ecrã de validação
 
+[Videoteca](../../../video-library.md) · Utilizadores · 1:46 · [Capítulos e legendas](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pt.html) · [Transcrição](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/pt.txt)
+
 Compare o texto OCR com o original e localize a regra que assinalou o campo.
 
 [A primeira fatura em 15 minutos](../../../practice/first-invoice.md) · [Verificação de campos de cabeçalho: de onde vêm os dados](header-field-check.md) · [Registos de Execução de Regras](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)

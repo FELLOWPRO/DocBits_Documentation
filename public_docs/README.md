@@ -1,5 +1,14 @@
 # DocBits
 
+**[Verificar uma fatura em 5 minutos](practice/invoice-check.md)** · **[Diagnóstico por sintoma](practice/diagnosis.md)**
+
+| Público | Tarefa |
+| --- | --- |
+| [Utilizadores](end-user-and-partner-section/end-user-section/README.md) | [Obter acesso e iniciar sessão](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 exemplos de pesquisa](practice/search-examples.md) · [Aprovar ou rejeitar uma fatura](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Administração](administration-and-setup/settings/README.md) | [Configuração e aceitação](practice/implementation.md) · [Grupos, usuários e permissões](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Parceiros](end-user-and-partner-section/partner-section/README.md) | [Teste de Automação de Faturas com DocBits](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [Lista de verificação das integrações LN e CSD](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Programadores](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Importar e exportar dados com a API do DocBits](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [A primeira fatura em 15 minutos](practice/first-invoice.md) · [50 casos práticos por tarefa](practice/50-cases.md) · [Exemplos](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[O que pretende fazer no DocBits?](practice/README.md)**
@@ -41,7 +50,6 @@ A seguir, um resumo de seus recursos e benefícios exclusivos:
 2. **Inteligência de enxame**
    * Aproveita o poder da inteligência de enxame de IA para gerar benefícios compartilhados entre os clientes.
    * Aprimora o treinamento dos modelos de classificação e extração com a contribuição de uma ampla gama de usuários.
-   * Oferece mais de 96% de precisão na extração e na classificação de dados.
 3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * Automatiza a conciliação de pedidos de compra com as faturas recebidas.
    * Garante transações financeiras precisas e trata as divergências rapidamente.
@@ -57,17 +65,15 @@ A seguir, um resumo de seus recursos e benefícios exclusivos:
    * Integra-se perfeitamente aos sistemas Infor IDM (Intelligent Document Management) e Infor ERP (Enterprise Resource Planning), incluindo [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) e [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Oferece suporte à importação de dados por [e-mail](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) ou conexão [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e à exportação para os módulos de ERP relevantes.
 7. **Interface fácil de usar**
-   * Oferece uma interface moderna e simples, que não exige recursos de TI para configuração e manutenção.
-   * Conta com um painel interativo com tipos de documento ilimitados e colunas extraídas personalizadas.
+   * [Pesquisa rápida](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Ecrã de validação](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Solução em nuvem segura**
-   * Hospedada em uma nuvem segura na Alemanha, garantindo privacidade e segurança dos dados.
+   * [Armazenamento por região](security/data-storage-and-retention.md)
    * Facilita a migração a partir de soluções legadas.
 
 **Benefícios**
 
 * **Eficiência**: automatiza tarefas repetitivas, reduzindo a digitação manual e os erros.
 * **Precisão**: alta precisão na extração de dados e na classificação de documentos.
-* **Escalabilidade**: lida com tipos de documento e volumes ilimitados.
 * **Conformidade**: mantém uma trilha de auditoria para conformidade e revisão.
 * **Economia de custos**: reduz a necessidade de armazenamento físico e de processamento manual.
 

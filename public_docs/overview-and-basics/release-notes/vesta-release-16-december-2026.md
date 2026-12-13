@@ -54,6 +54,28 @@ Wybierz przyczynę interwencji ręcznej, okres i typ dokumentu, a następnie otw
 * **Pozycje zamówienia.** Plik PDF i dane zamówienia można przewijać niezależnie. Na wąskim ekranie PDF pojawia się nad danymi. Ustawienie typu dokumentu ogranicza wybór do pozycji, które można dopasować, z opcją wyświetlenia wszystkich. Sprawdzono wybór domyślny. Pozostaje pełny test z włączonym filtrem. [Pulpit nawigacyjny zamówienia zakupu](../../end-user-and-partner-section/end-user-section/purchase-order-dashboard.md)
 * **Źródło wartości.** Historia pola nagłówka może wskazać, kiedy wartość pochodziła z ekstrakcji, reguły, skryptu lub danych podstawowych. Niektóre sekwencje są jeszcze sprawdzane. Skrypty mogą odczytać oryginalną treść e-faktury, także dane niewidoczne w podglądzie. Wybór tego pola w edytorach reguł wymaga dalszej weryfikacji.
 
+## Partnerzy i konsultanci
+
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/pl.mp4" %}
+
+**Ile czasu zostaje dla klientów?** Zapytaj Company Brain o fragment przesłanej instrukcji klienta. Czat DocBits pomaga sprawdzić ustawienia. Dzięki MCP porównasz pola docelowe i przygotujesz listę otwartych kwestii. Klient potwierdza odbiór w ERP i zatwierdza zmiany.
+
+> Szacunek dla powtarzalnej konfiguracji z istniejącym połączeniem Infor, sprawdzonym profilem pól i gotowym szablonem. Nie przeprowadzono jeszcze badania czasu pracy.
+
+| Ręcznie | Z czatem | Z MCP |
+| ---: | ---: | ---: |
+| 240 min | 175 min | 159 min |
+
+W tym przykładzie porównanie pól ma zająć 32 minuty zamiast 60. Łączny wynik uwzględnia już tę oszczędność.
+
+Dziesięć pełnych konfiguracji z MCP może dać miesięcznie 13,5 godziny oszczędności przed odliczeniem przygotowania i poprawek.
+
+[**Moduł testów**](../../administration-and-setup/setup/testing/testing-module/start-a-test.md) · Zapisany test można powtarzać i oceniać w DocBits lub przez połączonego agenta MCP. Szacunki nie obejmują korzyści z ponownego użycia kroków. Młodsi konsultanci mogą pytać bez zapamiętywania menu i nazw pól.
+
+Przykład z Infor wymaga włączonych funkcji i odpowiednich uprawnień. Aby uruchamiać testy przez MCP, administrator organizacji zezwala na zdalne uruchamianie w sekcji **Ustawienia → Testing → Dane wejściowe** i pozostawia kartę otwartą.
+
+[Company Brain](../../advanced-functions-and-tools/knowledge-assistant/chat-with-sources.md) · [Asystent ustawień](../../administration-and-setup/settings/settings-assistant/README.md) · [DocBits MCP](../../advanced-functions-and-tools/docbits-mcp/README.md)
+
 ## Ulepszenia
 
 Edytor układu pozwala cofać, ponawiać i przeglądać zmiany przed zapisaniem. Dane wyeksportowane z pulpitu mają format liczb i dat programu Excel, co ułatwia obliczenia oraz sortowanie.

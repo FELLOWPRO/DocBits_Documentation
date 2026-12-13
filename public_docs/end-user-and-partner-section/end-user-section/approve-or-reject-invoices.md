@@ -1,5 +1,7 @@
 # 批准或拒绝发票
 
+[5 分钟核对发票](../../practice/invoice-check.md) · [按症状排查问题](../../practice/diagnosis.md) · [文档状态](dashboard/document-status.md)
+
 ## 业务批准决定之后会发生什么
 
 <figure><img src="../../.gitbook/assets/process-approval-zh-20261028.png" alt="批准或拒绝发票: 区分数据检查、审批决定和后续传输。"><figcaption><p>区分数据检查、审批决定和后续传输。 该图是示意性的；您组织的活动设置决定了实际行为。</p></figcaption></figure>

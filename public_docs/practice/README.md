@@ -1,5 +1,7 @@
 # 您想在 DocBits 中做什么？
 
+[5 分钟核对发票](invoice-check.md) · [20 个搜索示例](search-examples.md) · [按症状排查问题](diagnosis.md) · [配置与验收](implementation.md)
+
 [15 分钟核对第一张发票](first-invoice.md) · [按任务查找 50 个实践案例](50-cases.md) · [示例](../advanced-functions-and-tools/docbits-mcp/examples.md)
 
 ## 遇到了什么问题？

@@ -1,5 +1,11 @@
 # 发行说明
 
+| Release | 适用对象 | 任务 |
+| --- | --- | --- |
+| [VESTA 12 月版本 V2612（计划发布）](vesta-release-16-december-2026.md) | 用户 · 管理员 | [批准或拒绝发票](../../end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) · [工作流](../../administration-and-setup/workflow/README.md) |
+| [VESTA 11 月版本 V2611](vesta-hotfix-18-november-2026.md) | 管理员 | [文档类型](../../administration-and-setup/settings/global-settings/document-types/README.md) |
+| [NOVA 11 月版本 N2611](nova-minor-release-4-november-2026.md) | 管理员 | [设置](../../administration-and-setup/settings/README.md) |
+
 > **VESTA 12 月版本 V2612** · [2026 年 12 月 16 日 · 计划发布](vesta-release-16-december-2026.md)
 > 自 2026 年 12 月 8 日起在沙盒环境提供，计划于 2026 年 12 月 16 日（星期三）部署到生产环境。
 
@@ -68,6 +74,11 @@
 * [2026 年 6 月 21–25 日](incremental-updates-21-25-june-2026.md)
 
 以下保留原始版本公告以供参考。
+
+## 归档 · 2024–2026
+
+<details>
+<summary>归档 · R1.0 / 2026 / 2025 / 2024</summary>
 
 ## **版本 R1.0 2026 年 6 月 13/14 日**
 
@@ -1091,3 +1102,5 @@ DocBits 的新规则管理器将于 7 月推出，可帮助您自动完成这一
 #### 运营变更：
 
 ▪ 将多个开发阶段合并到沙盒和预发布分支（stage），反映多项新功能和修复的重大集成。
+
+</details>

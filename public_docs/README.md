@@ -1,5 +1,14 @@
 # DocBits
 
+**[5 分钟核对发票](practice/invoice-check.md)** · **[按症状排查问题](practice/diagnosis.md)**
+
+| 适用对象 | 任务 |
+| --- | --- |
+| [用户](end-user-and-partner-section/end-user-section/README.md) | [获取访问权限并登录](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 个搜索示例](practice/search-examples.md) · [批准或拒绝发票](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [管理员](administration-and-setup/settings/README.md) | [配置与验收](practice/implementation.md) · [用户组、用户和权限](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [合作伙伴](end-user-and-partner-section/partner-section/README.md) | [使用 DocBits 测试发票自动化](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [LN 和 CSD 集成检查清单](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [开发人员](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [使用 DocBits API 导入和导出数据](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [15 分钟核对第一张发票](practice/first-invoice.md) · [按任务查找 50 个实践案例](practice/50-cases.md) · [示例](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[您想在 DocBits 中做什么？](practice/README.md)**
@@ -41,7 +50,6 @@
 2. **群体智能**
    * 利用 AI 群体智能的力量，为所有客户带来共同收益。
    * 汇集广泛用户的输入，改进分类和提取模型的训练。
-   * 数据提取和分类准确率超过 96%。
 3. [**采购订单匹配**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * 自动将采购订单与收到的发票进行核对。
    * 确保财务交易准确，并及时处理差异。
@@ -57,17 +65,15 @@
    * 可与 Infor IDM（智能文档管理）和 Infor ERP（企业资源规划）系统无缝集成，包括 [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) 和 [LN](infor-integration-and-configuration/importing-customer-master-data/ln/)。
    * 支持通过[电子邮件](end-user-and-partner-section/end-user-section/how-to-import-documents/email/)或 [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) 连接导入数据，并将数据导出到相关 ERP 模块。
 7. **易于使用的界面**
-   * 提供现代、简洁的 UI，设置和维护无需 IT 资源。
-   * 提供交互式仪表板，支持不限数量的文档类型和自定义提取列。
+   * [快速搜索](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [验证界面](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **安全的云端解决方案**
-   * 托管在德国的安全云端，确保数据隐私与安全。
+   * [各区域的数据存储](security/data-storage-and-retention.md)
    * 便于从旧版解决方案迁移。
 
 **优势**
 
 * **效率**：自动执行重复性任务，减少手动录入和错误。
 * **准确性**：提高数据提取和文档分类的准确度。
-* **可扩展性**：可处理不限数量的文档类型和文档量。
 * **合规性**：保留审计跟踪，便于合规检查与审查。
 * **节省成本**：减少对实体存储和人工处理的需求。
 

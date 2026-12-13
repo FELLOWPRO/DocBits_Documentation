@@ -4,7 +4,7 @@
 
 Opis dotyczy środowiska testowego z 11 grudnia. Dostępność zależy od ostatecznej wersji, włączonych modułów i uprawnień użytkownika.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-pl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v6/pl.mp4" %}
 
 ## Nowe funkcje
 

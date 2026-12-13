@@ -13,14 +13,16 @@ Gebruik de zoekopdracht `/sitemap?q=Vertretung` om de pagina’s te vinden die v
 ## Uw eigen vervanging plannen
 
 1. Selecteer onder **Mijn delegatie** de knop **Een delegatie instellen**. Het veld **Vertegenwoordigde persoon** heeft de vaste waarde **Jij**.
-2. Kies bij **Periode** precies één periode. Deze omvat hele dagen in de weergegeven tijdzone, inclusief de laatste dag. Open het dialoogvenster opnieuw voor een volgende periode.
+2. Kies hele dagen of geef de begin- en eindtijd op in de getoonde tijdzone. Bij hele dagen telt de laatste dag mee. De datumnotatie volgt je accountinstelling.
 3. Zoek onder **Delegeren** op naam en selecteer iemand die beschikbaar is.
-4. Controleer het voorbeeld. Alleen als vandaag binnen de periode valt, geeft **Momenteel open: N** aan hoeveel goedkeuringen er nu openstaan. Bij nul wordt het aantal weggelaten. Voor toekomstige perioden wordt geen schatting gegeven.
-5. Selecteer **Red de plaatsvervanger**. De delegatie eindigt automatisch na de laatste dag.
+4. Controleer in het voorbeeld hoeveel openstaande goedkeuringen je vervanger kan afhandelen. DocBits controleert de rechten opnieuw bij de goedkeuring.
+5. Sla de vervanging op. Deze eindigt automatisch op het gekozen tijdstip.
 
 ![Nieuwe vervanging met e-mail ingeschakeld](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
 
-Per dag kan slechts één persoon u vervangen. Als perioden elkaar overlappen en de bestaande regel beschikbaar is, toont DocBits de naam van de plaatsvervanger en de bijbehorende periode. Selecteer **Open de bestaande delegatie** of wijzig de datums.
+Een vervanging kan direct na de vorige beginnen. Open bij overlap de bestaande vervanging of pas de tijden aan.
+
+Je kunt een reservevervanger kiezen. Die neemt het pas over als je de wissel activeert. De eerdere overdrachtsnotitie wordt dan verwijderd.
 
 ### Mededelingen en opmerkingen
 
@@ -37,7 +39,7 @@ Open de vermelding in de kalender. Selecteer **Bewerk plaatsvervanger** om de pe
 ## Namens anderen goedkeuren
 
 {% hint style="info" %}
-Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen. Als alle vervangingen later beginnen, is het pictogram grijs. Klik erop om de lijst op het dashboard te filteren. De lijst blijft leeg tot de eerste vervanging begint. Via het zijmenu beheer je de vervangingen.
+Beweeg de muis over het oranje vervangingspictogram op het dashboard om te zien wie je vervangt. Klik om alleen de openstaande goedkeuringen te tonen die je namens hen kunt afhandelen. Klik nogmaals om het filter te verwijderen. Als alle vervangingen later beginnen, is het pictogram grijs. Klik erop om de lijst op het dashboard te filteren. De lijst blijft leeg tot de eerste vervanging begint. Via het zijmenu beheer je de vervangingen. Het getal op het pictogram geeft aan hoeveel goedkeuringen je kunt afhandelen. Vervang je meerdere personen, klik dan op het pictogram en kies één persoon of iedereen.
 {% endhint %}
 
 ![Dashboard gefilterd op twee personen](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
@@ -86,9 +88,9 @@ Als u de functie uitschakelt, verdwijnen de menuopties en pagina’s. Opgeslagen
 
 Open als organisatiebeheerder **Delegaties > Mijn team > Organigram > Kaarten**. Door de toewijzing kan een teamleider delegaties binnen het eigen team beheren. De toewijzing geeft geen toegang tot documenten of goedkeuringsrechten.
 
-Als uw organisatie de instellingenassistent heeft ingeschakeld, kunt u als organisatiebeheerder de assistent openen bij uw eigen vervangingen, in Mijn team en in het organigram. Vraag hoe u een leidinggevende toewijst, groepssuggesties gebruikt of een CSV-bestand importeert. U brengt de wijzigingen zelf aan in het organigram.
+Als uw organisatie de instellingenassistent heeft ingeschakeld, kunt u als organisatiebeheerder de assistent openen bij uw eigen vervangingen, in Mijn team en in het organigram. Vraag hoe u een leidinggevende toewijst, groepssuggesties gebruikt of een CSV-bestand importeert. U brengt de wijzigingen zelf aan in het organigram. Wil je teamgegevens met de assistent delen, kies dan de kerncijfers of de structuur zonder namen.
 
-* **Een kaart plaatsen.** Sleep een persoon uit **Zonder manager** naar een lege plek in het organigram. Sleep de kaart naar de gewenste positie. Je browser onthoudt de positie voor je account en organisatie. Sleep de kaart naar die van de leidinggevende om de hiërarchische relatie voor het team op te slaan.
+* **Een kaart plaatsen.** Sleep een persoon uit **Zonder manager** naar een lege plek in het organigram. Sleep de kaart naar de gewenste positie. DocBits slaat de positie op voor je account binnen deze organisatie. Sleep de kaart naar die van de leidinggevende om de hiërarchische relatie voor het team op te slaan.
 * **Een verbinding maken.** Trek een lijn van het onderste verbindingspunt op de kaart van de leidinggevende naar het bovenste punt op de kaart van het teamlid. U kunt ook bovenaan de kaart van het teamlid beginnen en de lijn naar de leidinggevende slepen.
 * **Een verbinding verwijderen.** Klik op de lijn en vervolgens op **×**. Met **Ongedaan maken** herstelt u de verbinding.
 * **Personen toewijzen.** Sleep een persoon uit **Zonder manager** naar de kaart van de leidinggevende. Voor meerdere personen selecteert u de namen, kiest u **Selectie toewijzen** en zoekt u de leidinggevende.

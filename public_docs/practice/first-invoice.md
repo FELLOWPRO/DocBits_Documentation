@@ -8,15 +8,13 @@ Descargue el paquete de formación y abra la factura de ejemplo. Compruebe el n�
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Paquete de formación de workflows](../administration-and-setup/workflow/workflow-training-kit.md)
 
-[Cliente · faltan facturas](50-cases.md#chat-1)
-
 ## 3–6 min · Importación Manual
 
 Importe el PDF una vez en la organización de prueba. Anote el ID. Si tarda, consulte el historial y busque el número antes de considerar otra carga.
 
 [Importación Manual](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Estado del documento](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Flujo de documentos](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Consultoría júnior · configurar notas de crédito](50-cases.md#chat-2)
+[Cliente · faltan facturas](50-cases.md#chat-1)
 
 ## 6–10 min · Pantalla de Validación
 
@@ -33,8 +31,6 @@ Compare ambas líneas con el original. Si hay diferencias, compruebe por orden e
 ## 10–15 min · Caso Advanced: enrutamiento de facturas
 
 Lea las respuestas guardadas. Los importes superiores a 1.000 EUR pasan a revisión, incluida esta factura. Las acciones simuladas no acreditan una aprobación ni un asiento en el ERP.
-
-[Administración de la organización · cambiar la extracción de códigos QR](50-cases.md#chat-5)
 
 [Caso Advanced: enrutamiento de facturas](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Configurar y probar aprobaciones de facturas](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Historial de aprobaciones](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

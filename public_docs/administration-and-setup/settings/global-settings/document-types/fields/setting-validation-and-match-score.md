@@ -32,3 +32,5 @@ De waarde **Overeenkomstscore** is de minimale matchscore (0 tot 100) die een wa
 Een veld wordt in deze volgorde gecontroleerd: **Vereist** (waarde ontbreekt), daarna **Force Validatie**, daarna de drempels voor OCR en Match Score.
 
 Voor de andere kolommen zie [Velden](README.md) en [Veldeigenschappen configureren](configuring-field-properties-1.md).
+
+**Wanneer is een overeenkomst betrouwbaar?** · [Foutanalyse](../../../../../practice/50-cases.md#set-6)

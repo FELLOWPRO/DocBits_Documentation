@@ -45,3 +45,5 @@ Om dit probleem op te lossen, schakel je de functie E-tekst uit—ofwel voor de 
 <figure><img src="../../../../.gitbook/assets/ocr-general-20261207-nl.png" alt="Algemene OCR-instellingen met de optie voor elektronische tekst."><figcaption><p>Algemene OCR-instellingen met de optie voor elektronische tekst.</p></figcaption></figure>
 
 De afbeeldingen gebruiken een fictieve factuur met beschikbare OCR-tekst. Ze tonen interfacecontroles, geen gereproduceerd incident met ontbrekende tekst.
+
+**Waarom ontbreekt tekst in het OCR-resultaat?** · [Documentcontrole](../../../../practice/50-cases.md#set-2)

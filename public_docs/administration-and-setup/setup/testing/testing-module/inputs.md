@@ -50,3 +50,5 @@ editor en bevestigt u. Als u een invoer verwijdert, worden de bijbehorende logbo
 Als uw organisatie **testcases** bijhoudt, toont de link **Testcases** in het filtermenu van het tabblad Invoer hun
 cases en laat zien welke een sjabloon hebben. Een case zonder sjabloon kan handmatig worden bevestigd door een bevoegd persoon.
 {% endhint %}
+
+**Hoe voeg ik een tweede voorbeeldbestand toe?** · [Testuitvoering](../../../../practice/50-cases.md#set-8)

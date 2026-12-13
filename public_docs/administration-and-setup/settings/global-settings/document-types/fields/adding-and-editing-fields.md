@@ -43,3 +43,5 @@ Voor een bestaand veld is er geen bewerkingsdialoog. De naam die gebruikers zien
 **Nieuwe groep maken** in de paginakop vraagt om een **Naam** (zonder spaties) en een **Titel** en maakt de groep direct aan. Een groep die u zelf hebt gemaakt, kunt u met het prullenbakpictogram in de groepskop verwijderen; standaardgroepen niet. Om velden tussen groepen te verplaatsen, vinkt u ze aan in de eerste kolom en kiest u **Veldgroep opnieuw toewijzen**.
 
 Meer over de veldlijst en het zoeken staat in [Velden](README.md).
+
+**Waar voeg ik een veld toe?** · [Velden en regels](../../../../../practice/50-cases.md#set-3) · [Junior consultant · creditnota’s instellen](../../../../../practice/50-cases.md#chat-2)

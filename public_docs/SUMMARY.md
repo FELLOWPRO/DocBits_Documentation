@@ -3,6 +3,9 @@
 ## Overzicht en basisprincipes <a href="#overview-and-basics" id="overview-and-basics"></a>
 
 * [DocBits](README.md)
+* [Wat wilt u doen in DocBits?](practice/README.md)
+  * [Uw eerste factuur in 15 minuten](practice/first-invoice.md)
+  * [50 praktijkvoorbeelden per taak](practice/50-cases.md)
   * [Belangrijkste functies van DocBits](overview-and-basics/docbits/key-features-of-docbits.md)
 * [Videotheek](video-library.md)
 * [Functievideo’s](feature-videos/README.md)

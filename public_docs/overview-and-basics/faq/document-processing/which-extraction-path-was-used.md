@@ -70,3 +70,5 @@ De DocBits MCP-tools worden beschreven in de documentatie van de DocBits MCP.
 * [Training Line Fields / Tabeltraining](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [AI Tabel](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Loginstellingen](../../../administration-and-setup/settings/log-settings/README.md)
+
+**Welke methode herkende de waarde?** · [Foutanalyse](../../../practice/50-cases.md#set-6)

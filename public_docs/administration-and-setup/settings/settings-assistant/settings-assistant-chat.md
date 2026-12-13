@@ -175,3 +175,5 @@ Een vraag kan maximaal 4000 tekens bevatten, een gesprek bewaart de laatste 50 b
 * [Settings Assistant](README.md)
 * [Analytics Dashboard](../../analytics-dashboard.md)
 * [DocBits MCP](../../../advanced-functions-and-tools/docbits-mcp/README.md)
+
+**Hoe controleer ik een wijzigingsvoorstel?** · [Beheer en overdracht](../../../practice/50-cases.md#set-9) · [Organisatiebeheerder · QR-code-extractie wijzigen](../../../practice/50-cases.md#chat-5)

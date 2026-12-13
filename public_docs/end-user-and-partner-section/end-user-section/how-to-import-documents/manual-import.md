@@ -14,3 +14,5 @@ DocBits Tutorial importeren: documenten uploaden, slepen en neerzetten + handmat
 * Zodra het bestand is verwerkt, krijgt het de status "Ready For Validation". Je kunt nu het validatieproces starten.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-nl.png" alt="Venster voor handmatige documentimport."><figcaption><p>Venster voor handmatige documentimport.</p></figcaption></figure>
+
+**Hoe upload ik één factuur?** · [Importeren en zoeken](../../../practice/50-cases.md#set-1)

@@ -83,3 +83,5 @@ Als het probleem niet is opgelost na het volgen van de bovenstaande stappen:
 3. **Schakel hulp in van** een ontwikkelaar:
    * Inclusief alle gegevens en bevindingen
    * Markeer vermoedelijke probleemgebieden
+
+**Waarom wees M3 de factuur af?** · [Infor en export](../../../practice/50-cases.md#set-7)

@@ -29,3 +29,5 @@ De instelling geldt voor één documenttype. Bepaal wie de beslissingen mag zien
 ## Het resultaat controleren
 
 Keur een testdocument van dit type goed of wijs het af, open de goedkeuringsweergave en vergelijk de geschiedenis met wat u hebt gedaan: beoordelaar, tijd en notitie. Is er geen geschiedenis zichtbaar, controleer dan het documenttype, de status van de workflow, de schakelaar en de weergavemachtigingen.
+
+**Wie heeft al beslist?** · [Goedkeuring en workflow](../../../../../../practice/50-cases.md#set-5)

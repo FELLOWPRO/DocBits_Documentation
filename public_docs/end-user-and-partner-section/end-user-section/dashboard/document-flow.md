@@ -36,3 +36,5 @@ Selecteer een kaart om de beschikbare details en logboeken te bekijken.
 Onderzoek meldingen van een wachtende of mislukte fase voordat u de verwerking opnieuw start. Sommige diagnostische titels kunnen in het product Engelstalig blijven.
 
 De details van een fase tonen de verwerkingscomponent, status, duur en beschikbare technische logboeken.
+
+**Waar zie ik de laatste verwerkingsstap?** · [Importeren en zoeken](../../../practice/50-cases.md#set-1)

@@ -60,3 +60,5 @@ Vervang routemarkeringen door geconfigureerde toewijzings- en goedkeuringsacties
 Voer de zeven gevallen uit en noteer amount-uitgang, route, status, complete en totaalresultaat. Accepteer test en echte uitvoering apart. Een afgehandelde fout is geen foutloze uitvoering doordat complete slaagt.
 
 [Leerpad](workflow-learning-path.md)
+
+**Wat gebeurt er bij precies 1.000 EUR?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5)

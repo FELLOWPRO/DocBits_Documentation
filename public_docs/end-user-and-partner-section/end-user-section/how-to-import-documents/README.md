@@ -1,5 +1,9 @@
 # Hoe Documenten te Importeren
 
+Controleer filters en de laatste geslaagde import voordat u opnieuw uploadt.
+
+[Handmatige Import](manual-import.md) · [Importeren](../../../administration-and-setup/settings/document-processing/import/README.md) · [Uw eerste factuur in 15 minuten](../../../practice/first-invoice.md)
+
 ## Van ontvangst tot een document dat klaar is voor beoordeling
 
 <figure><img src="../../../.gitbook/assets/process-import-nl-20261028.png" alt="Documenten importeren: Van ontvangst via verwerking tot beoordeling."><figcaption><p>Van ontvangst via verwerking tot beoordeling. Het diagram is schematisch; de actieve instellingen van uw organisatie bepalen het daadwerkelijke gedrag.</p></figcaption></figure>

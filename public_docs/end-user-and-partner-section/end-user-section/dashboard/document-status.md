@@ -56,3 +56,5 @@ Bij de taken op het document maak ik een duidelijke taak voor onze testbeheerder
 Na het opnieuw laden controleer ik of de taak is opgeslagen en aan de juiste persoon is toegewezen. De taak blijft open totdat de oorzaak is opgehelderd. Een aangemaakte taak is nog geen succesvolle export.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-nl-recovery-export-v1.png" alt="Opgeslagen overdrachtstaak toegewezen aan de beheerder"><figcaption><p>Opgeslagen overdrachtstaak toegewezen aan de beheerder</p></figcaption></figure>
+
+**Wat betekent de huidige status?** · [Importeren en zoeken](../../../practice/50-cases.md#set-1)

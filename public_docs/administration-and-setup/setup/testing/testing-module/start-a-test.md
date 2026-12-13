@@ -110,3 +110,5 @@ De aanroep en een voorbeeld staan op [Voor ontwikkelaars](for-developers.md).
 In sandbox en productie is de badge **Omgeving** rood. Tests die gegevens wijzigen vereisen bij elke start een expliciete bevestiging, en
 exporteer-, verwijder- of goedkeurstappen worden geblokkeerd, tenzij het sjabloon aangeeft dat het gegevens schrijft. Voer
 schrijvende tests waar mogelijk uit in een testomgeving.
+
+**Hoe start ik de test in het juiste tabblad?** · [Testuitvoering](../../../../practice/50-cases.md#set-8)

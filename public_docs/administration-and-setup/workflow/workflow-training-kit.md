@@ -49,3 +49,5 @@ Een geslaagde Advanced-test bevestigt verwerking van de aangeleverde gegevens. G
 Pak v2 uit, pas de organisatie met prepare_inputs.py aan en voer verify_results.py uit. decision-table-setup.json helpt bij configuratie en acceptance-record-template.json is een verslagmodel; geen van beide importeert workflows. Bevestig vóór import de inactieve toestand.
 
 [Leerpad](workflow-learning-path.md)
+
+**Hoe test ik een ontbrekend totaal?** · [Goedkeuring en workflow](../../practice/50-cases.md#set-5)

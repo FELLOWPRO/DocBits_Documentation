@@ -7,3 +7,5 @@ Controleer eerst organisatie, actieve weergave, documenttype, zoektekst en filte
 Gebruik Ctrl op Windows/Linux en Cmd op macOS. Sneltoetsen van browser of besturingssysteem kunnen voorrang hebben.
 
 De [dashboardhandleiding](README.md) beschrijft zoeken, documentacties en opgeslagen weergaven.
+
+**Waarom toont het dashboard andere documenten?** · [Foutanalyse](../../../practice/50-cases.md#set-6)

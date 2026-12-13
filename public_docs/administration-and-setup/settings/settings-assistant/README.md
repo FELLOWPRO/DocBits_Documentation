@@ -65,3 +65,5 @@ Noem de instelling of de taak die u wilt afronden. Heeft een antwoord geen bruik
 
 * [Instellingenassistent: wat de chat kan doen](settings-assistant-chat.md)
 * [Bedrijfsinformatie](../global-settings/company-information/README.md)
+
+**Waarom ontbreekt de gloeilamp?** · [Verbindingen en rechten](../../../practice/50-cases.md#set-4)

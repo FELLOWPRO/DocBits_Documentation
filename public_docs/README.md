@@ -1,5 +1,15 @@
 # DocBits
 
+[Uw eerste factuur in 15 minuten](practice/first-invoice.md) · [50 praktijkvoorbeelden per taak](practice/50-cases.md) · [Voorbeelden](advanced-functions-and-tools/docbits-mcp/examples.md)
+
+**[Wat wilt u doen in DocBits?](practice/README.md)**
+
+* [Klant](practice/README.md#role-1) · Een factuur zoeken en controleren
+* [Junior consultant](practice/README.md#role-2) · Een documenttype instellen
+* [Senior consultant](practice/README.md#role-3) · De oorzaak van een fout vinden
+* [Organisatiebeheerder](practice/README.md#role-4) · Toegang en beheer controleren
+* [Partner](practice/README.md#role-5) · De klantacceptatie voorbereiden
+
 **DocBits. Maak ruimte voor ambitie.**
 
 Van OCR/IDP naar businesslogica, goedkeuringen en Advanced Workflows.

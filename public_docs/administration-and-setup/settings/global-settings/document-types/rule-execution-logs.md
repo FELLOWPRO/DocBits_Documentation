@@ -97,3 +97,5 @@ De details tonen deze velden: **outcome**, **executed**, **rule_type**, **rule_k
 * [Transformatieregels](transformation-rules/README.md)
 * [Regelvoorwaarden (Applies when)](rule-conditions-applies-when.md)
 * [Lay-outselectieregels](layout-manager/layout-selection-rules.md)
+
+**Welke regel markeerde het veld?** · [Foutanalyse](../../../../practice/50-cases.md#set-6) · [Senior consultant · een regel controleren](../../../../practice/50-cases.md#chat-3)

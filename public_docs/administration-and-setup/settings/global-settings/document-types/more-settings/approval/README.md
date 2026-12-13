@@ -79,3 +79,5 @@ Zie [Navigeren in de Layout Builder](../../layout-manager/navigating-the-layout-
 - [Groepen, gebruikers en machtigingen](../../../groups-users-and-permissions/README.md)
 - [Goedkeuringsgeschiedenis](approval-history.md)
 - [Goedkeuringsstempel](approval-stamp.md)
+
+**Wie geeft de tweede goedkeuring?** · [Goedkeuring en workflow](../../../../../../practice/50-cases.md#set-5)

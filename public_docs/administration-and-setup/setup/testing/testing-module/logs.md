@@ -72,3 +72,5 @@ Het bestand opent rechtstreeks in Excel (UTF-8). Tijden zijn in UTC. Het bevat d
 gevoelige waarden, geen pagina-inhoud.
 
 <figure><img src="../../../../.gitbook/assets/testing-21-export-csv-nl.png" alt="CSV exporteren in de werkbalk van het Logboek"><figcaption><p>CSV exporteren in de werkbalk van het Logboek.</p></figcaption></figure>
+
+**Welke stap mislukte als eerste?** · [Testuitvoering](../../../../practice/50-cases.md#set-8)

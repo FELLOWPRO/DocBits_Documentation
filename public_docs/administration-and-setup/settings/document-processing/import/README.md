@@ -201,3 +201,5 @@ De video toont het inkomende DocBits-adres (los van een gekoppeld postvak). Bela
 * Beperk de inbox tot goedgekeurde afzenders, sla op en open de instelling opnieuw om te bevestigen dat de afzenderlijst is behouden.
 * Controleer in het logboek onderwerp, afzender en bijlage, open daarna het aangemaakte document en vergelijk bestandsnaam, factuurnummer, leverancier en bedrag. Een geslaagde import zegt niets over een goedkeuring of een ERP-boeking.
 * Zoek bij een geweigerd bericht in het inkomende logboek met het foutenfilter. De details noemen de oorzaak (bijvoorbeeld een niet-goedgekeurde afzender). Controleer de afzenderlijst en geef bij technische fouten de trace-ID en de foutmelding door aan support, in plaats van de import herhaaldelijk te starten.
+
+**Welke e-mails worden geïmporteerd?** · [Verbindingen en rechten](../../../../practice/50-cases.md#set-4) · Waar controleer ik de FTP-map? [Klant · facturen ontbreken](../../../../practice/50-cases.md#chat-1)

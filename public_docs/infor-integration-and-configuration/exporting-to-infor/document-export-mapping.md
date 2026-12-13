@@ -8,3 +8,5 @@
 * **Factuur**: geëxporteerd naar **APS450**
 * **Orderbevestiging**: geëxporteerd naar **PPS250**
 * **Voorafgaande verzendingskennisgeving (ASN)**: geëxporteerd naar **MHS850**
+
+**Welk doelveld krijgt het factuurnummer?** · [Infor en export](../../practice/50-cases.md#set-7)

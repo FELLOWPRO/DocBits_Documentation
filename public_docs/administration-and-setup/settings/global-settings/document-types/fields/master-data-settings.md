@@ -80,3 +80,5 @@ Selecteer **Creëren** om de configuratie op te slaan. Klap die uit om de velden
 <figure><img src="../../../../../.gitbook/assets/dbdc-35-lov-config-nl-20261101.png" alt="Leeg LOV-formulier Mastergegevensconfiguratie maken met dataset, contexttype, zoeklabelveld, zoekwaardeveld, Buitenveld, Annuleren en Creëren"><figcaption><p>Koppel de waarde van een dataset en het zichtbare label daarvan aan een documentveld.</p></figcaption></figure>
 
 Selecteer **Creëren** in een uitgeklapte LOV-configuratie en kies een **Opzoekveld** en een **Filterveld** om afhankelijke keuzelijsten te maken. De waarde van het filterveld beperkt de keuzes die de opzoeking teruggeeft. U kunt ook een vaste **Filterwaarde** instellen en een veld als **Vereist** markeren. Gebruik het driepuntsmenu van de rij om een aangepast filterveld te bewerken of te verwijderen.
+
+**Welke stamgegevens leveren deze waarde?** · [Velden en regels](../../../../../practice/50-cases.md#set-3)

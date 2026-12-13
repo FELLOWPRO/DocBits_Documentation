@@ -55,3 +55,5 @@ Dit document schetst het testplan voor factuurautomatisering met behulp van DocB
 
 * **Training Verfrissing**: Bied een opfristraining aan indien nodig.
 * **Ondersteuningsplan**: Ontwikkel een ondersteuningsplan voor de initiële livegangfase om een soepele overgang te waarborgen.
+
+**Hoe leg ik de klantacceptatie vast?** · [Beheer en overdracht](../../practice/50-cases.md#set-9)

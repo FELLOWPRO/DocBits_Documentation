@@ -32,3 +32,5 @@ Onthouden waarden blijven behouden over de herlading heen, behalve waarden die u
 * De test gaat verder in hetzelfde browsertabblad en met dezelfde gebruiker. Als de browser het tabblad de voortgang niet laat opslaan
   (bijvoorbeeld omdat opslag is geblokkeerd), mislukt de herlaadstap voordat de pagina opnieuw wordt geladen.
 * De test vereist sjabloonschema 1.3, dat de editor instelt wanneer u de stap toevoegt.
+
+**Hoe ga ik na het herladen verder?** · [Testuitvoering](../../../../practice/50-cases.md#set-8)

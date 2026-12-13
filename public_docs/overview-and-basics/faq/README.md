@@ -1,5 +1,9 @@
 # FAQ
 
+Wat gaat er mis?
+
+[Wat wilt u doen in DocBits?](../../practice/README.md) · [50 praktijkvoorbeelden per taak](../../practice/50-cases.md) · [Maak een ticket aan](../../end-user-and-partner-section/end-user-section/technical-support-in-docbits/create-a-ticket.md)
+
 ## FAQ - Veelgestelde vragen
 
 Welkom op de FAQ-pagina! Hieronder vindt u links naar verschillende categorieën die u kunnen helpen snel de informatie te vinden die u nodig heeft.

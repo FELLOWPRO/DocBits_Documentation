@@ -47,3 +47,5 @@ Als de acht zichtbare resultaten niet genoeg zijn, klik op de link **Alle result
 | <kbd>↑</kbd> / <kbd>↓</kbd> | Tussen resultaten bewegen |
 | <kbd>Enter</kbd> | Het gemarkeerde resultaat openen |
 | <kbd>Esc</kbd> | Het venster sluiten |
+
+**Hoe zoek ik op factuurnummer?** · [Importeren en zoeken](../../practice/50-cases.md#set-1)

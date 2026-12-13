@@ -38,7 +38,7 @@
 
 * [ ] En esta siguiente ventana selecciona “Sync” y Next.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/8fbed442-7deb-4c1e-9295-5038fe124331.png)
+Antes de continuar, compruebe el mensaje de proveedor · [Asignación del BOD de proveedor](bod-mappings/supplier-bod-mapping.md)
 
 Después de finalizar todos estos pasos, habrás activado el BOD para importar todos los proveedores desde la tabla CIDMAS. Después de algunos minutos deberías ver el proveedor en DocBits.
 

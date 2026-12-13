@@ -1,5 +1,7 @@
 # Approvare o rifiutare una fattura
 
+[Verificare una fattura in 5 minuti](../../practice/invoice-check.md) · [Diagnosi per sintomo](../../practice/diagnosis.md) · [Stato dei documenti](dashboard/document-status.md)
+
 ## Ciò che segue una decisione di approvazione aziendale
 
 <figure><img src="../../.gitbook/assets/process-approval-it-20261028.png" alt="Approvare o rifiutare la fattura: Distinguere verifica, decisione e trasmissione successiva."><figcaption><p>Distinguere verifica, decisione e trasmissione successiva. Il diagramma è schematico; le impostazioni attive della tua organizzazione determinano il comportamento effettivo.</p></figcaption></figure>

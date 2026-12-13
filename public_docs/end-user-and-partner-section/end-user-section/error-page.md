@@ -1,5 +1,7 @@
 # Vista di errore
 
+[Verificare una fattura in 5 minuti](../../practice/invoice-check.md) · [Diagnosi per sintomo](../../practice/diagnosis.md) · [Stato dei documenti](dashboard/document-status.md)
+
 Quando un’elaborazione non riesce, la vista di errore consente di esaminare la fase interessata, il messaggio e l’eccezione disponibili.
 
 ## Esaminare i dettagli

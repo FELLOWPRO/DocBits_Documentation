@@ -1,5 +1,7 @@
 # Videoteca
 
+[Schermo di validazione](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Utenti · 1:35 · [Capitoli e sottotitoli](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/it.html) · [Trascrizione](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/it.txt)
+
 **[Sfoglia tutti i video nel lettore →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/it/d6b72f78d768a04b/index.html)**
 
 Scegli un argomento e seleziona un titolo per aprire il video. Il lettore mostra solo video in italiano.

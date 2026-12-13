@@ -1,5 +1,14 @@
 # DocBits
 
+**[Verificare una fattura in 5 minuti](practice/invoice-check.md)** · **[Diagnosi per sintomo](practice/diagnosis.md)**
+
+| Destinatari | Attività |
+| --- | --- |
+| [Utenti](end-user-and-partner-section/end-user-section/README.md) | [Ottenere l'accesso e accedere](end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [20 esempi di ricerca](practice/search-examples.md) · [Approvare o rifiutare una fattura](end-user-and-partner-section/end-user-section/approve-or-reject-invoices.md) |
+| [Amministrazione](administration-and-setup/settings/README.md) | [Configurazione e collaudo](practice/implementation.md) · [Gruppi, Utenti e Autorizzazioni](administration-and-setup/settings/global-settings/groups-users-and-permissions/README.md) |
+| [Partner](end-user-and-partner-section/partner-section/README.md) | [Automazione dei Test delle Fatture con DocBits](end-user-and-partner-section/partner-section/invoice-automation-testing-with-docbits.md) · [Checklist delle integrazioni LN e CSD](infor-integration-and-configuration/exporting-to-infor/integration-checklist.md) |
+| [Sviluppatori](advanced-functions-and-tools/api-integration/README.md) | [Webhook](end-user-and-partner-section/end-user-section/how-to-import-documents/webhook.md) · [Importare ed esportare dati con l’API DocBits](advanced-functions-and-tools/api-integration/import-and-export.md) |
+
 [La prima fattura in 15 minuti](practice/first-invoice.md) · [50 casi pratici per attività](practice/50-cases.md) · [Esempi](advanced-functions-and-tools/docbits-mcp/examples.md)
 
 **[Cosa vuoi fare in DocBits?](practice/README.md)**
@@ -41,7 +50,6 @@ Di seguito trovi una sintesi delle sue caratteristiche e dei suoi vantaggi princ
 2. **Swarm Intelligence**
    * Sfrutta la swarm intelligence (intelligenza di sciame) dell'IA per offrire vantaggi condivisi a tutti i clienti.
    * Migliora l'addestramento dei modelli di classificazione ed estrazione con il contributo di un'ampia base di utenti.
-   * Garantisce un'accuratezza superiore al 96% nell'estrazione e nella classificazione dei dati.
 3. [**PO Matching**](end-user-and-partner-section/end-user-section/purchase-order-matching/)
    * Automatizza la riconciliazione degli ordini d'acquisto con le fatture in arrivo.
    * Assicura transazioni finanziarie accurate e segnala tempestivamente le discrepanze.
@@ -57,17 +65,15 @@ Di seguito trovi una sintesi delle sue caratteristiche e dei suoi vantaggi princ
    * Si integra senza interruzioni con i sistemi Infor IDM (Intelligent Document Management) e Infor ERP (Enterprise Resource Planning), tra cui [M3](infor-integration-and-configuration/importing-customer-master-data/m3/) e [LN](infor-integration-and-configuration/importing-customer-master-data/ln/).
    * Supporta l'importazione dei dati tramite connessione [email](end-user-and-partner-section/end-user-section/how-to-import-documents/email/) o [FTP](end-user-and-partner-section/end-user-section/how-to-import-documents/ftp.md) e l'esportazione verso i moduli ERP pertinenti.
 7. **Interfaccia intuitiva**
-   * Offre un'interfaccia moderna e semplice che non richiede risorse IT per la configurazione e la manutenzione.
-   * Include un dashboard interattivo con tipi di documento illimitati e colonne estratte personalizzate.
+   * [Ricerca rapida](end-user-and-partner-section/end-user-section/dashboard/quick-search.md) · [Schermo di validazione](end-user-and-partner-section/end-user-section/validation-screen/README.md)
 8. **Soluzione cloud sicura**
-   * Ospitata in un cloud sicuro in Germania, a garanzia di privacy e sicurezza dei dati.
+   * [Archiviazione per regione](security/data-storage-and-retention.md)
    * Facilita la migrazione dalle soluzioni legacy.
 
 **Vantaggi**
 
 * **Efficienza**: automatizza le attività ripetitive, riducendo l'inserimento manuale e gli errori.
 * **Accuratezza**: elevata accuratezza nell'estrazione dei dati e nella classificazione dei documenti.
-* **Scalabilità**: gestisce tipi di documento e volumi illimitati.
 * **Conformità**: mantiene un audit trail per conformità e verifiche.
 * **Risparmio sui costi**: riduce la necessità di archiviazione fisica e di elaborazione manuale.
 

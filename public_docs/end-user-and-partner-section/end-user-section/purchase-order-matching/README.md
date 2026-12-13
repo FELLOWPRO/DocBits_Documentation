@@ -1,5 +1,7 @@
 # Schermata di Abbinamento Ordini di Acquisto
 
+[Verificare una fattura in 5 minuti](../../../practice/invoice-check.md) · [Diagnosi per sintomo](../../../practice/diagnosis.md) · [Stato dei documenti](../dashboard/document-status.md)
+
 **Ordine non corrispondente** · Verifica numero, fornitore e unità. Se abbini 50 EUR su 118 EUR, restano 68 EUR. [Consulente senior · differenze in un ordine](../../../practice/50-cases.md#chat-4)
 
 Usa **PO Matching** per confrontare le righe dell’ordine di acquisto caricate per un documento con le righe di fattura estratte. I dati dell’ordine di acquisto possono provenire da un’integrazione ERP o da un’altra importazione configurata. La schermata mostra il documento accanto alle due tabelle, così puoi controllare numeri, quantità, prezzi e differenze prima di salvare o esportare.

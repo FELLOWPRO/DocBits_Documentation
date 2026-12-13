@@ -1,0 +1,49 @@
+name: Check all documentation languages
+on:
+  push:
+    branches: [main, de, es, fr, it, nl, pl, pt, zh]
+    paths: ['public_docs/**', '.gitbook.yaml', 'script/quality/audit_docs.py', '.github/workflows/docs-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /script/quality/
+            /public_docs/**/*.md
+            !/public_docs/.gitbook/
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install markdown-it-py==4.0.0
+      - name: Verify the auditor
+        run: |
+          cd script/quality
+          python -m unittest test_audit_docs
+          cp audit_docs.py "$RUNNER_TEMP/audit_docs.py"
+      - name: Audit the nine publication branches
+        run: |
+          set -eu
+          for lang in en de es fr it nl pl pt zh; do
+            ref="$lang"
+            if [ "$lang" = en ]; then ref=main; fi
+            git fetch --no-tags --filter=blob:none --depth=1 origin "+refs/heads/$ref:refs/remotes/origin/$ref"
+            git checkout --quiet --detach "origin/$ref"
+            git rev-parse HEAD > "$RUNNER_TEMP/$lang.sha"
+            python "$RUNNER_TEMP/audit_docs.py" --language "$lang" --out "$RUNNER_TEMP/report"
+            cp "$RUNNER_TEMP/$lang.sha" "$RUNNER_TEMP/report/"
+          done
+          python "$RUNNER_TEMP/audit_docs.py" --out "$RUNNER_TEMP/report"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: docs-quality
+          path: ${{ runner.temp }}/report/
+          retention-days: 14

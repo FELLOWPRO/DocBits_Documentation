@@ -25,3 +25,5 @@ Sprawdź dziennik karty, historię eksportu, status dokumentu i autoryzowane mie
 **Oczekiwany wynik i kontrprzykład:** Akcja żąda eksportu przez tę alternatywną konfigurację i sprawdza oczekujące zadania. Sprawdź oddzielnie wynik eksportu i miejsce docelowe testu. Wyłączenie alternatywnego eksportu powoduje niepowodzenie; brak ustawienia aktywacji lub konfiguracji nie oznacza pomyślnego eksportu. Nie uruchamiaj tego przykładu w odniesieniu do miejsca docelowego rozliczania.
 
 To jest ilustracyjna konfiguracja testu i oczekiwany wynik; nie zostało ono wykonane. Skorzystaj z danych i odbiorców skonfigurowanych w Twojej organizacji testowej.
+
+**Powiązane instrukcje** · [P1: wariant eksportu, otwarte zadania i status końcowy](../../masterclass/export-lifecycle.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

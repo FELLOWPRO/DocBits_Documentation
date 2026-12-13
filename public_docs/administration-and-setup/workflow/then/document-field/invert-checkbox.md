@@ -43,3 +43,5 @@ Karta przepływu pracy **"Invert checkbox \[Field Name]"** oferuje proste, ale p
 **Oczekiwany wynik i kontrprzykład:** Jedno wykonanie daje `true`; drugie wykonanie sprawia, że ​​jest to ponownie `false`. Zamiast tego użyj pola wyboru Ustaw, jeśli ponowne próby muszą zawsze pozostawiać tę samą wartość.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

@@ -36,3 +36,5 @@ Karta przepływu pracy **„Zatwierdź dokument”** jest kluczowym komponentem 
 **Oczekiwany wynik i kontrprzykład:** Akcja zatwierdza ten dokument. Dokument, który nie spełnia wcześniejszego warunku, nigdy nie osiąga tego działania; Samo zatwierdzenie nie jest dowodem ukończenia eksportu do systemu ERP.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

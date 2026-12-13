@@ -37,3 +37,5 @@ Powyższe kody to te, których używa logika automatyczna. To, czy można je zmi
 {% endhint %}
 
 Osoby weryfikujące nadal mogą zmienić kod podatkowy na ekranie walidacji przed zatwierdzeniem dokumentu.
+
+**Powiązane instrukcje** · [Classification And Extraction](README.md)

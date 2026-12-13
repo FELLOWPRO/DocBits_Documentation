@@ -32,3 +32,5 @@ Ta karta przepływu pracy służy do porównania informacji o dostawcy na faktur
 ## **Podsumowanie:**
 
 Karta przepływu pracy **Supplier on Invoice** zapewnia, że właściwy dostawca wystawia fakturę za zamówienie zakupu, pomagając zapobiegać rozbieżnościom i błędom w procesie zakupowym. Automatycznie weryfikując informacje o dostawcy, organizacje mogą usprawnić proces zatwierdzania faktur i zmniejszyć ryzyko oszustwa lub błędów w rozliczeniach dostawców.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

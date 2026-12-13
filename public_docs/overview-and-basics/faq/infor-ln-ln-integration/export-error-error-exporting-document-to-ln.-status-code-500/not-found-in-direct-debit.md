@@ -39,3 +39,5 @@ Powinno to wyglądać następująco:
 2. Prześlij zedytowany plik **mapowania LN** z nowymi aktualizacjami.
 
 ## Jeśli nadal napotykasz **Błąd eksportu dokumentu do LN** ze statusem kodu **500**, skontaktuj się z nami
+
+**Powiązane instrukcje** · [Błąd eksportu: "Błąd eksportu dokumentu do LN. Kod stanu: 500"](README.md)

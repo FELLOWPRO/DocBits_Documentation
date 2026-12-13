@@ -88,3 +88,5 @@ Gdy faktura zostanie sklasyfikowana jako faktura kosztowa, DocBits proponuje lin
     "Usage7": "//DataArea/ChartOfAccounts/DimensionProfileSet/DimensionProfile/DimensionUsage[6]/Usage"
 }
 ```
+
+**Powiązane instrukcje** · [Mapowania pól](../../field-mappings.md) · [Mapowania BOD](README.md)

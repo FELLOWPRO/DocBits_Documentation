@@ -65,3 +65,4 @@ Na przykład faktury są przypisywane tylko wtedy, gdy są gotowe do walidacji: 
 
 </details>
 
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md)

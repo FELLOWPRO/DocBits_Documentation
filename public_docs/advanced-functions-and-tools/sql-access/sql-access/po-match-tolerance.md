@@ -107,3 +107,5 @@ Tabela `public.po_match_tolerance` służy do zarządzania i przechowywania pozi
 * **Typowa zawartość**: Ciąg znaków, często 'value', wskazujący typ miary tolerancji.
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd każdego pola w tabeli `public.po_match_tolerance`, przedstawiając ich potencjalną zawartość i role w kontekście zarządzania zamówieniami zakupu.
+
+**Powiązane instrukcje** · [Pozycja zamówienia zakupu](purchase-order-line.md) · [Dostęp SQL](README.md)

@@ -201,3 +201,5 @@ Sprawdź jawnie każde połączenie wyniku, w tym kierowanie failed_condition i 
 Sprawdź ustawienia eksportu, opcje walidacji i obsługę oczekujących zadań w odniesieniu do własnych wymagań. Skonfigurowane działanie eksportu ani zapis węzła z wynikiem success nie są dowodem odbioru przez system zewnętrzny.
 
 Zweryfikuj dostosowany workflow w autoryzowanym środowisku testowym, uwzględniając każdy istotny wynik warunku oraz brakujące dane przypisania. Te przykłady produkcyjne odczytano bez zmieniania ani ponownego uruchamiania.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

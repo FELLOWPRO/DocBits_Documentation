@@ -23,3 +23,5 @@ Ta karta jest szczególnie przydatna dla administratorów lub menedżerów syste
 * Użytkownik konfiguruje kartę, aby sprawdzić, czy moduł **„Przetwarzanie dokumentów”** **jest aktywny.** Jeśli moduł jest aktywny, przepływ pracy jest kontynuowany, wyzwalając zautomatyzowane zadania przetwarzania dokumentów. Jeśli moduł jest nieaktywny, przepływ pracy zostaje zatrzymany, zapobiegając niepotrzebnym akcjom.
 
 Korzystając z karty "Module Active Check", organizacje mogą poprawić niezawodność przepływu pracy, uniknąć błędów spowodowanych nieaktywnymi modułami i zapewnić zgodność procesów z konfiguracją systemu.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

@@ -28,3 +28,5 @@ Wybierz przycisk odświeżania w kolumnie **Start now**. DocBits potwierdza komu
 {% hint style="warning" %}
 Zadanie uruchomione ręcznie działa dla całej Twojej organizacji, dodatkowo do normalnego harmonogramu. Uruchamiaj zadanie tylko wtedy, gdy wiesz, co robi, i nie uruchamiaj tego samego zadania wielokrotnie, dopóki jeszcze trwa. Jeśli nie wiesz, które zadanie uruchomić, najpierw zapytaj pomoc techniczną DocBits.
 {% endhint %}
+
+**Powiązane instrukcje** · [Rejestrowanie aktywności](README.md)

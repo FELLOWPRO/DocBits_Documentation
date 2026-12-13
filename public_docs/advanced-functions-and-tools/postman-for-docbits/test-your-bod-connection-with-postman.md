@@ -10,22 +10,22 @@ Ta strona wyjaśnia, jak zweryfikować pomyślne przetwarzanie twojego BOD (Busi
 
 1.  Przejdź do **Settings → System i administracja → Integracja i SSO**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_integration.png)
+    Otwórz ustawienia integracji · [Integracja i SSO](../../administration-and-setup/settings/global-settings/integration/README.md)
 2.  Możesz ręcznie skopiować swój **Klucz API** lub kliknąć przycisk kopiowania, aby skopiować go do schowka.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_1.png)
+    Skopiuj tylko klucz właściwego systemu. Nie umieszczaj go w przykładach ani na zrzutach ekranu. · [Zarządzanie kluczami API](../../administration-and-setup/settings/global-settings/integration/api-key-management.md)
 
 ### **Pobieranie Pliku mapowania BOD**
 
 1.  Przejdź do **Settings → Document Processing → Eksport**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/settings_export.png)
+    Porównaj konfigurację eksportu z instrukcją · [Eksport](../../administration-and-setup/settings/document-processing/export.md)
 2.  W kolumnie **Akcje** odpowiedniego wpisu eksportu kliknij menu z trzema kropkami i wybierz **Redagować**.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_2.png)
+    Sprawdź, czy wpis odpowiada typowi dokumentu i systemowi docelowemu.
 3.  Zlokalizuj **Plik mapowania BOD** i kliknij przycisk **Pobierać**, aby go zapisać.
 
-    ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_3.png)
+    Porównaj pobrany plik z instrukcją · [Tworzenie pliku mapowania BOD](../../infor-integration-and-configuration/exporting-to-infor/creating-a-bod-mapping-file.md)
 
 ## Przetestuj punkt końcowy w Postman
 
@@ -64,3 +64,5 @@ Ta strona wyjaśnia, jak zweryfikować pomyślne przetwarzanie twojego BOD (Busi
     Sprawdź odpowiedź, aby potwierdzić, że twój BOD został pomyślnie przetworzony.
 
     ![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/test_bod_connection_postman_9.png)
+
+**Powiązane instrukcje** · [Postman dla DocBits](README.md)

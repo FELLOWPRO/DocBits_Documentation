@@ -49,3 +49,5 @@ Ta karta jest przydatna dla menedżerów dokumentów i administratorów, którzy
 * Użytkownik przesyła dokument oznaczony jako „Debit Note”. Za pomocą operatora „Is” karta potwierdza, że typ dokumentu rzeczywiście jest „Debit Note”, co pozwala systemowi zastosować odpowiednie reguły przetwarzania i właściwie go skategoryzować.
 
 Dzięki zastosowaniu karty „Document Type” organizacje mogą zautomatyzować klasyfikację dokumentów, zapewnić spójność w obsłudze dokumentów i zwiększyć wydajność przepływów pracy związanych z zarządzaniem dokumentami.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

@@ -106,3 +106,5 @@ Tabela `public.organisation_document_type` służy do zarządzania i przechowywa
 - **Uwaga**: Dostarcza dodatkowego kontekstu dla struktury organizacji.
 
 ```
+
+**Powiązane instrukcje** · [Typ dokumentu](document-type.md) · [Dostęp SQL](README.md)

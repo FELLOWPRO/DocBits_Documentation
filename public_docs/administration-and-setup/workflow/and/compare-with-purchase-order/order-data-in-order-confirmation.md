@@ -53,3 +53,5 @@ Ta karta przepływu pracy służy do porównania określonych pól — **Cena je
 ## **Podsumowanie**
 
 Karta przepływu pracy "\[Unit Price/Discount/Quantity] in Order Confirmation" zapewnia praktyczne rozwiązanie zapewniające spójność dokumentów. Automatycznie oznaczając rozbieżności i wpisując odpowiedni tekst do określonych pól, zwiększa efektywność i redukuje błędy w procesach zarządzania zamówieniami.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

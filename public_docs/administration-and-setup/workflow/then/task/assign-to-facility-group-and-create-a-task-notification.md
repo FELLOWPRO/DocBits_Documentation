@@ -57,3 +57,5 @@ Ta karta przepływu pracy dodaje grupę odpowiedzialną za obiekt zamówienia za
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign to Facility Group and Create a Task/Notification” umieszcza odpowiedzialny zespół obiektu w określonym miejscu sekwencyjnego zatwierdzania i przydziela mu jasne zadanie dla jego kroku. Jedna karta obejmuje wszystkie obiekty, o ile grupy użytkowników stosują spójny schemat nazewnictwa z kodem obiektu w nazwie.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

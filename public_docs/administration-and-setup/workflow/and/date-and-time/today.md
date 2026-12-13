@@ -39,3 +39,5 @@ Ta karta przepływu pracy porównuje dzisiejszą datę z datą ustawioną na kar
 ## Podsumowanie:
 
 Karta przepływu pracy „Today” zamienia datę kalendarzową w warunek przepływu pracy. Reguły oparte na dacie, takie jak data rozpoczęcia lub zakończenia procesu, można skonfigurować raz, a następnie zaczynają obowiązywać automatycznie.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

@@ -111,3 +111,5 @@ Opcje usuwania i zamykania zadań są zapisywane, gdy tylko wybierzesz wartość
 * **Widoczność obciążenia**: Włącz również opcję Liczba zadań na pulpicie, gdy zespół ma widzieć na stronie Panel, które dokumenty wciąż mają otwarte zadania.
 * **Zadania, które może zamknąć tylko administrator lub decyzja**: Ustaw **Zamykanie zadań przez użytkowników niebędących administratorami** na **Tylko dla administratorów** lub **Administratorzy i przypisani użytkownicy**, a **Usuwanie zadań przez użytkowników niebędących administratorami** na **Żadne**, jeśli użytkownicy nie mogą usuwać zadań, które w rzeczywistości nie zostały wykonane.
 * **Konfiguracje jednoosobowe lub w pełni zautomatyzowane**: Możesz pozostawić wyłączone, jeśli nikt nie musi przypisywać dokumentów ani śledzić zadań.
+
+**Powiązane instrukcje** · [Moduł](README.md)

@@ -92,3 +92,5 @@ Tabela `public.api_credentials` służy do przechowywania i zarządzania informa
 - **Rola**: Pole techniczne.
 - **Typowa zawartość**: Ciąg znaków reprezentujący identyfikator użytkownika lub `None`.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

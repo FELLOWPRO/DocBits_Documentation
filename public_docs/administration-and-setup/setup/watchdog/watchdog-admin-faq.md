@@ -265,3 +265,5 @@ INFO  - 2026-03-26 10:00:00 - module_name - Message - function=func_name - line=
 **Poziom logowania:** DEBUG, INFO, WARNING, ERROR
 
 **Logi zdalne:** WatchDog wysyła logi także do DocBits (widoczne na karcie Logs) oraz opcjonalnie do chmurowego systemu logowania Logtail.
+
+**Powiązane instrukcje** · [WatchDog](README.md)

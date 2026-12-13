@@ -31,3 +31,5 @@ Ta karta jest szczególnie przydatna w scenariuszach wymagających złożonej lo
 * Użytkownik konfiguruje kartę, aby porównać kolumny "Quantity" i "Threshold" w tabeli "Stock" z warunkiem **Ilość ≥ próg**. Porównanie to odbywa się tylko wtedy, gdy kolumna "Item Code" odpowiada wzorcowi regex dla określonych formatów kodów, takich jak **^A\d{3}$** (wskazujący kod pozycji zaczynający się od "A", po którym następują trzy cyfry).
 
 Korzystając z karty "Conditional Column Comparison", organizacje mogą tworzyć zaawansowane, zależne od wzorców porównania w zbiorach danych, umożliwiając precyzyjne przetwarzanie danych i zwiększoną dokładność w warunkowych przepływach pracy.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

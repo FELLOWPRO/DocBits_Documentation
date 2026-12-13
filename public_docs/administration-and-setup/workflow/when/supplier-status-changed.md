@@ -42,3 +42,5 @@ Ta karta przepływu pracy uruchamia przepływ pracy (wyzwalacz), gdy zmienia si�
 ## Podsumowanie:
 
 Karta „Supplier status changed” łączy zarządzanie dostawcami z przepływami pracy. Zatwierdzenia, odrzucenia i inne zmiany statusu mogą bezpośrednio wyzwalać powiadomienia i kolejne kroki, dzięki czemu wdrażanie dostawców nie zależy od ręcznych kontroli.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

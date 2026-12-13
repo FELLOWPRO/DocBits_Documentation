@@ -34,3 +34,5 @@
 * W całym przepływie pracy znajdują się różne punkty decyzyjne, w których faktura może zostać zatwierdzona, odrzucona lub odesłana w celu uzyskania dodatkowych informacji. Powiadomienia są wysyłane po opóźnieniach, zapewniając terminowe przetwarzanie.
 
 Te przepływy pracy zostaną uwzględnione w Standard Workflow
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

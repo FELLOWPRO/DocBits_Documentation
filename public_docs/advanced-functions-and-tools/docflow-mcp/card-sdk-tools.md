@@ -299,3 +299,5 @@ Gdy administrator organizacji zatwierdzi kartę partnerską, staje się ona dost
 
 Jeśli nie jesteś pierwotnym autorem karty, przejrzyj jej kod źródłowy (a po wydaniu 1.1 skorzystaj z podglądu kodu źródłowego karty partnerskiej) przed jej zatwierdzeniem.
 {% endhint %}
+
+**Powiązane instrukcje** · [DocFlow MCP](README.md)

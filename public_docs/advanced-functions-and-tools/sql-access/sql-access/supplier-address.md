@@ -123,3 +123,5 @@ Tabela `public.supplier_address` służy do przechowywania informacji dotyczący
 - **Typowa zawartość**: UUID reprezentujący rekord.
 
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

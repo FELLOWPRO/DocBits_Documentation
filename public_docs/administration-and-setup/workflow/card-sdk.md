@@ -12,3 +12,5 @@
 - **Zgłoszenia** — śledź status przesłanych przez siebie kart.
 
 Po zweryfikowaniu i zaakceptowaniu Twoje niestandardowe karty pojawią się w bibliotece **Dodaj kartę** obok kart wbudowanych.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](workflow-troubleshooting.md)

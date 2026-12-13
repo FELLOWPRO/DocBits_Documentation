@@ -18,6 +18,8 @@ Claude korzysta z uprawnień Twojego konta DocBits. Rekordy ERP, o które możes
 
 Zacznij od zamówienia zakupu i poproś Claude'a o sprawdzenie go względem dokumentów dostawy i faktur. W tej samej rozmowie możesz dopytać o każdą różnicę i zapytać, których dokumentów użył.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Jeśli Twoje rekordy zawierają uzgodnione terminy dostaw i faktyczne daty odbio
 > Którzy dostawcy dostarczyli po uzgodnionym terminie? Pokaż opóźnione dostawy na wykresie. Wymień rekordy, w których brakuje dat, abym wiedział, czego nie mogłeś zweryfikować.
 
 ## Analizy Infor i poranne przeglądy: objaśnienie
+
+*Język filmu · angielski*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

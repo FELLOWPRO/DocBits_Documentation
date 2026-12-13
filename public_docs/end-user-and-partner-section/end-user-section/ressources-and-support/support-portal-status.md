@@ -28,3 +28,5 @@ Aby zapewnić lepszą widoczność Twoich zgłoszeń, oto co oznacza każdy stat
   – To zgłoszenie jest ważne, ale nie znajduje się w naszym obecnym planie działania. Będziemy je przechowywać w plikach do przyszłej priorytetyzacji.
 * **Spam**\
   – To zgłoszenie zostało zidentyfikowane jako niezwiązane z produktem (np. bot lub niezwiązane zapytanie) i zostało zamknięte.
+
+**Powiązane instrukcje** · [Wsparcie Użytkownika](user-support.md)

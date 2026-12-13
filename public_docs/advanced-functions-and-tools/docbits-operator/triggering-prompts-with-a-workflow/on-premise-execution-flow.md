@@ -14,3 +14,5 @@ Dla klientów korzystających z Operatora DocBits lokalnie, poniższa sekwencja 
    * Dla każdego kroku—sukcesu lub niepowodzenia—agent rejestruje szczegółowe logi (działania, statusy, znaczniki czasu). Po zakończeniu kompiluje pełny dziennik i ostateczny status.
 7. **Zwracanie i Wyświetlanie Wyników**
    * Agent wysyła logi i status z powrotem do DocBits. Historia uruchomień pierwotnego przepływu jest aktualizowana, a użytkownicy mogą przejrzeć szczegóły w zakładce **Logi Przepływu**.
+
+**Powiązane instrukcje** · [Uruchamianie monitów za pomocą przepływu pracy](README.md)

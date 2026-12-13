@@ -112,3 +112,5 @@ Tabela `public.email_template` służy do przechowywania szablonów wiadomości 
 - **Typowa zawartość**: Ciągi znaków wskazujące typ dokumentu.
 - **Uwaga**: Może odnosić się do formatu lub kategorii treści wiadomości e-mail.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

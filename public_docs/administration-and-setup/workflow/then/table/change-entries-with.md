@@ -60,3 +60,5 @@ Karta przepływu pracy **"Change Entries in Table"** umożliwia zautomatyzowane 
 **Oczekiwany wynik i kontrprzykład:** Istniejąca ilość `2` staje się `3`. Powtarzanie tej czynności daje `4`, więc używaj jej tylko wtedy, gdy planowane jest wielokrotne dodawanie.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

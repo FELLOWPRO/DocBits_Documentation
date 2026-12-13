@@ -34,3 +34,5 @@ Każda grupa jest pokazana jako rozwijana sekcja z listą przypisanych użytkown
 * Użyj menu z trzema kropkami, aby usunąć mapowanie.
 
 Jeśli użytkownik nie widzi dostawców, za których odpowiada, sprawdź, czy jest przypisany do odpowiedniej grupy dostawców.
+
+**Powiązane instrukcje** · [Ustawienia Dostawcy](README.md)

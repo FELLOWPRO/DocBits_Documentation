@@ -86,3 +86,5 @@ Tabela `public.document_status_trigger` służy do zarządzania statusem dokumen
 * **Typowa zawartość**: Wartości logiczne, `True` lub `False`.
 
 Tabela ta zapewnia uporządkowane podejście do zarządzania statusami dokumentów i powiązanymi wyzwalaczami w systemie przepływów pracy organizacji, dzięki czemu działania mogą być podejmowane automatycznie w miarę przechodzenia dokumentów przez kolejne stany.
+
+**Powiązane instrukcje** · [public.document\_log](public.document_log.md) · [Dostęp SQL](README.md)

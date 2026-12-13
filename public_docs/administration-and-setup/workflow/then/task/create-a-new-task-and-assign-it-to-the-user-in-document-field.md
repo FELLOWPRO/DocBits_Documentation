@@ -77,3 +77,5 @@ Karta przepływu pracy **„Utwórz zadanie lub powiadomienie oparte na polu”*
 **Oczekiwany wynik i kontrprzykład:** Rozpoznawalny użytkownik w terenie otrzymuje zadanie. Puste lub nierozwiązane pole wykorzystuje skonfigurowaną opcję rezerwową; przetestuj obie ścieżki.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

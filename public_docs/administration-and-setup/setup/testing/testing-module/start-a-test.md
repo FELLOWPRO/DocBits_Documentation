@@ -88,8 +88,8 @@ Znak **?** obok zakładek i w oknie uruchamiania otwiera odpowiednią stronę te
 
 ## Uruchamianie z asystenta AI (MCP)
 
-Jeśli Twój asystent AI jest połączony z DocBits (zobacz [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)
-oraz [Konfigurowanie DocBits przez Claude lub Codex](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex)):
+Jeśli Twój asystent AI jest połączony z DocBits (zobacz [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)
+oraz [Konfigurowanie DocBits przez Claude lub Codex](../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md)):
 
 1. Zezwól na uruchamianie z zewnątrz w karcie przeglądarki (zobacz wyżej).
 2. Poproś asystenta, na przykład: *„Wyświetl moje dane wejściowe testów DocBits i uruchom »Invoice LT-2026-0001 ready for validation«

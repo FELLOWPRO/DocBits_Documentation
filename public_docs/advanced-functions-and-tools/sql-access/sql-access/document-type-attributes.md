@@ -82,3 +82,5 @@ Tabela `public.document_type_attributes` służy do zarządzania atrybutami powi
 ```
 
 Niniejsza dokumentacja zawiera uporządkowany przegląd tabeli `public.document_type_attributes`, pozwalając programistom zrozumieć przeznaczenie i sposób użycia każdej kolumny.
+
+**Powiązane instrukcje** · [Typ dokumentu](document-type.md) · [Dostęp SQL](README.md)

@@ -13,3 +13,5 @@ Karty tej kategorii w przeglądarce **Dodaj kartę** Kreatora przepływów:
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · wersja 2
 
 Wybierz jest jedną z i skonfigurowanych organizacji podrzędnych `Demo North` i `Demo South`. Dokument należący do którejkolwiek z wybranych jednostek przechodzi; `Demo Default` kończy się niepowodzeniem. Sprawdza to podorganizację dokumentu; to tego nie zmienia.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

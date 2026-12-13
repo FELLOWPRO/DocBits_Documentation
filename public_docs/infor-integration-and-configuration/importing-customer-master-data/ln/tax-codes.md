@@ -179,3 +179,5 @@ Jeśli chcesz opublikować BOD, wybierz PROCESS.
 Wynik końcowy powinien dać podobną tabelę w twoim środowisku DocBits.
 
 ![Lista dokumentów w DocBits z zaimportowanymi dokumentami kodów podatkowych i ich statusem przetwarzania](https://lh7-us.googleusercontent.com/4wK-mfKl0UNqvp5ngolE54miiwAKxAcOERO2mSDWzZ5t838VhFZrZGzCMeIyg7WDPpHvNzkeWRJV7ZZdsaxwXiFS9uxm29QZUYHhs9gU2v6QgSz07vfjpHXW3oTb5ZiiiTjI93gmV9MDTHbNWJmrvHY)
+
+**Powiązane instrukcje** · [LN](README.md) · [Mapowania pól](../field-mappings.md)

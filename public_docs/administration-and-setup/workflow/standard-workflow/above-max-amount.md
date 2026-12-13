@@ -26,3 +26,5 @@ Ten tytuł wskazuje, że reguła została zaprojektowana do obsługi przypadków
 Celem tej reguły jest zapewnienie, że faktury przekraczające określone progi finansowe są przeglądane przez osoby zatwierdzające z odpowiednimi poziomami uprawnień. Pomaga to w utrzymaniu kontroli i nadzoru finansowego, zapewniając, że wydatki są przeglądane przez personel z wymaganymi limitami zatwierdzania, chroniąc tym samym organizację przed nieautoryzowanymi lub niewłaściwymi wydatkami.
 
 Ta reguła, podobnie jak poprzednia, pomaga zautomatyzować przepływ pracy, redukując wysiłek ręczny i zwiększając zgodność z politykami finansowymi organizacji. Jest to przykład, jak automatyzacja przepływu pracy może być skutecznie wykorzystywana do zarządzania złożonymi procesami finansowymi w firmie.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

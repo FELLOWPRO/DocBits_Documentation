@@ -38,6 +38,8 @@
 
 * [ ] W kolejnym oknie wybierz “Sync” i Next.
 
-![](https://raw.githubusercontent.com/FELLOWPRO/DocBits_Documentation/refs/heads/main/public_docs/.gitbook/assets/8fbed442-7deb-4c1e-9295-5038fe124331.png)
+Przed przejściem dalej sprawdź komunikat dostawcy · [Mapowanie BOD dostawcy](bod-mappings/supplier-bod-mapping.md)
 
 Po zakończeniu wszystkich tych kroków aktywowałeś BOD do importu wszystkich dostawców z tabeli CIDMAS. Po kilku minutach powinieneś zobaczyć dostawców w DocBits.
+
+**Powiązane instrukcje** · [M3](README.md) · [Mapowania pól](../field-mappings.md)

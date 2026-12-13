@@ -16,4 +16,4 @@ Możesz znaleźć to pod: **Ustawienia** → **Przetwarzanie dokumentów** → *
 
 Aby uzyskać szczegółowe instrukcje dotyczące konfiguracji każdego typu eksportu, w tym zrzuty ekranu i opisy pól, odwiedź pełny przewodnik:
 
-[Zobacz Przewodnik Konfiguracji Eksportu](https://docs.docbits.com/administration-and-setup/settings/document-processing/export)
+[Zobacz Przewodnik Konfiguracji Eksportu](../../administration-and-setup/settings/document-processing/export.md)

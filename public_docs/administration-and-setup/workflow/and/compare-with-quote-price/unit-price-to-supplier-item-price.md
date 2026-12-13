@@ -54,3 +54,5 @@ Ta karta przepływu pracy porównuje cenę jednostkową w każdym wierszu dokume
 ## Podsumowanie:
 
 Karta przepływu pracy „Unit Price to Supplier Item Price” sprawdza ceny z oferty względem ceny zarządzanej lub ostatniej zapłaconej ceny. Wiersze bez ceny po którejkolwiek stronie są pomijane, dzięki czemu pojedynczy niekompletny wiersz nie przesądza o wyniku, a dokument bez żadnego porównywalnego wiersza jest zgłaszany jako brakujące dane.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](../compare-with-purchase-order/po-matching-complete-guide.md)

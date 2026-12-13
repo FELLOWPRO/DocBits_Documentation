@@ -81,3 +81,5 @@ Karta przepływu pracy **„Utwórz zadanie grupowe lub powiadomienie”** upras
 **Oczekiwany wynik i kontrprzykład:** Grupa otrzymuje zadanie. Potwierdź tytuł i osobę przypisaną na liście zadań; Dostarczanie wiadomości e-mail podlega oddzielnej kontroli, jeśli jest włączone.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

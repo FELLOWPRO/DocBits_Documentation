@@ -1,6 +1,6 @@
 # DocBits Infor na miejscu Klienta
 
-Aby wysłać dane do klienta Infor na miejscu, oferujemy dwa sposoby: Site2Site z IPsec lub [WatchDog](https://docs.docbits.com/administration-and-setup/setup/watchdog)
+Aby wysłać dane do klienta Infor na miejscu, oferujemy dwa sposoby: Site2Site z IPsec lub [WatchDog](../../administration-and-setup/setup/watchdog/README.md)
 
 Wysyłanie danych do klienta Infor na miejscu
 

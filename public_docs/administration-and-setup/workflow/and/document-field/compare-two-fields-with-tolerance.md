@@ -60,3 +60,5 @@ Karta przepływu pracy "Compare Two Fields with Tolerance" jest potężnym narz�
 **Oczekiwany wynik i kontrprzykład:** Różnica wynosi `3`, więc mieści się w granicach tolerancji. W przypadku `110` i `100` różnica wynosi `10` i warunek równości z tolerancją nie jest spełniony.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

@@ -76,3 +76,5 @@ Karta przepływu pracy **„Oblicz za pomocą zależności wyrażeń regularnych
 **Oczekiwany wynik i kontrprzykład:** Wybrany wiersz z `2` i `10` otrzymuje `20`. Niepasujący wiersz należy sprawdzić osobno, aby potwierdzić, że nie został wybrany do obliczeń.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

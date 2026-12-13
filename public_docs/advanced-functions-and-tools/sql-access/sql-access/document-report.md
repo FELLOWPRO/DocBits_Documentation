@@ -121,3 +121,5 @@ Tabela `public.document_report` służy do przechowywania szczegółowych inform
 - **Rola**: Klucz obcy
 - **Typowa zawartość**: UUID wskazujący podorganizację.
 ```
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

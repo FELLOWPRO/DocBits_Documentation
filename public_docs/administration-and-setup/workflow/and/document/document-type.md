@@ -45,3 +45,5 @@ Karta przepływu pracy **Document Type** pozwala kontynuować przepływ pracy ty
 **Oczekiwany wynik i kontrprzykład:** Faktura przechodzi. Nota kredytowa nie spełnia tego warunku.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

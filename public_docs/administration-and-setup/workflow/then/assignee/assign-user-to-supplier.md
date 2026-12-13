@@ -27,3 +27,5 @@ Ta karta przepływu pracy ustawia przypisanego użytkownika zarejestrowanego dos
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign User to Supplier” automatycznie nadaje każdemu dostawcy odpowiedzialną osobę kontaktową, gdy zmienia się jego status, na przykład po rejestracji. Na tym przypisaniu mogą opierać się dalsze kroki, takie jak wiadomości e-mail do przypisanego użytkownika.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

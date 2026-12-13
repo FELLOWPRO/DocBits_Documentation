@@ -53,3 +53,5 @@ Wersje 1 i 2 karty mają te same ustawienia i działają tak samo.
 ## Podsumowanie:
 
 Karta przepływu pracy „Calculate Columns with” automatycznie dodaje obliczone wartości do wierszy tabeli. Sumy pozycji i podobne wartości są dostępne dla kolejnych kart i dla eksportu bez ręcznego obliczania.
+
+**Powiązane instrukcje** · [P1: obliczanie kolumn i zależności od regex](../../masterclass/table-calculations.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

@@ -43,3 +43,5 @@ Ta karta przepływu pracy sprawdza, czy kolumna danych zamówienia zakupu jest p
 ## Podsumowanie:
 
 Karta przepływu pracy „Purchase Order Column Empty” sprawdza kompletność samych danych zamówienia zakupu. Pomaga wcześnie zatrzymać dokumenty, gdy w zamówieniu zakupu brakuje wartości, od której zależy zatwierdzenie, eksport lub inne kroki przepływu pracy.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -25,3 +25,5 @@ Przykład poprawia znany wzorzec ekstrakcji. Nie potwierdza dokładności OCR, i
 ## Dlaczego dwa kroki afiksu?
 
 Obecny edytor wymaga osobnego pola źródłowego dla kroków zależnych od pozycji, takich jak **Znajdź i zamień**, nawet przy włączonej opcji **Uruchom tylko raz na dokument**. Dwa kroki prefiksu działają na tym samym polu. Po poprawce wartość nie zaczyna się już od `060`, więc warunek zapobiega kolejnym zmianom przy ponownym zapisie.
+
+**Powiązane instrukcje** · [Zasady transformacji](README.md)

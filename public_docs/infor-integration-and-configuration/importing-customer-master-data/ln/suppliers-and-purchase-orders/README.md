@@ -103,3 +103,5 @@ Po zakończeniu naciśnij przycisk PROCESS, a BOD-y zostaną wyzwolone. Na ekran
 Jeśli operacja zakończyła się powodzeniem, tabele dostawców i zamówień zakupu powinny być teraz dostępne w Ustawienia → Master Data Lookup.
 
 \\
+
+**Powiązane instrukcje** · [LN](../README.md) · [Mapowania pól](../../field-mappings.md)

@@ -105,3 +105,5 @@ Tabela `public.inbound_emails` służy do przechowywania i zarządzania informac
 * **Znaczenie**: Znacznik czasu oznaczenia rekordu jako usuniętego.
 * **Rola**: Pole metadanych.
 * **Typowa zawartość**: Wartość daty i godziny wskazująca czas usunięcia lub domyślna data, jeśli nie dotyczy, np. `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Powiązane instrukcje** · [Dziennik importu dokumentów](document-import-log.md) · [Dostęp SQL](README.md)

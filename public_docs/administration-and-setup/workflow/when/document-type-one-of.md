@@ -47,3 +47,5 @@ Ta karta jest idealna dla menedżerów dokumentów i administratorów, którzy m
 * Użytkownik przesyła dokument, który może być "Invoice" lub "Debit Note". Przy użyciu operatora "Is" karta potwierdza, że dokument odpowiada jednemu z wybranych typów, umożliwiając systemowi zastosowanie odpowiednich reguł i kategoryzacji.
 
 Korzystając z karty "Multiple Document Type Validation", organizacje mogą zwiększyć elastyczność przepływu pracy, zautomatyzować kategoryzację i zapewnić właściwą obsługę dokumentów nawet wtedy, gdy zastosowanie ma wiele typów.
+
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md)

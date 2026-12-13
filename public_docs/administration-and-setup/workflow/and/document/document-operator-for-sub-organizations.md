@@ -67,3 +67,5 @@ Karta przepływu pracy **Document Operator for Sub-Organizations** uruchamia akc
 **Oczekiwany wynik i kontrprzykład:** Dokument w `Demo North` przechodzi pomyślnie. Dokument w `Demo South` kończy się niepowodzeniem.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

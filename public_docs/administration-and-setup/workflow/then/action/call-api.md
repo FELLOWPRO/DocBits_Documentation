@@ -25,3 +25,5 @@ Tekst odpowiedzi jest konwertowany na wartość logiczną: samo `true`, `1`, `ye
 Użyj tej karty po wymaganych warunkach, gdy potrzebujesz wartości logicznej ze skonfigurowanego punktu końcowego API DocBits. W izolowanym teście wybierz istniejący, udokumentowany punkt tylko do odczytu z odpowiednim kontraktem odpowiedzi logicznej i właściwą metodą, np. `GET`. Używaj wyłącznie obsługiwanych parametrów demonstracyjnych.
 
 Oczekiwany wynik i kontrprzykład: hipotetyczna odpowiedź HTTP `200` o pełnej treści `true` daje prawdę; `false` daje fałsz. Obiekt taki jak `{"approved": true}` nie jest automatycznie mapowany na prawdę. Oddzielnie sprawdź rzeczywistą odpowiedź i logi. Przykład zweryfikowano w kodzie wykonawczym; nie wykonano żądania ani przepływu.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

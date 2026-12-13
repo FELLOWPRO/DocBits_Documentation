@@ -31,3 +31,5 @@ Punkty integracji między różnymi modułami (Zakupy, Magazyn, Finanse) opieraj
 ### 5. Skorzystaj z dokumentacji i wsparcia:
 
 Jeśli wewnętrzne kontrole nie rozwiążą problemu, skorzystaj z dokumentacji systemu lub skontaktuj się z zespołem wsparcia ERP. Może on pomóc sprawdzić, czy kod spółki logistycznej jest poprawnie skonfigurowany lub czy potrzebne są dodatkowe kroki konfiguracyjne.
+
+**Powiązane instrukcje** · [Dostawcy i zamówienia zakupu](README.md) · [Mapowania pól](../../field-mappings.md)

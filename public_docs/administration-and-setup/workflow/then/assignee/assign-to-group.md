@@ -69,3 +69,5 @@ Karta przepływu pracy **"Assign to Group"** automatyzuje przypisywanie dokument
 **Oczekiwany wynik i kontrprzykład:** Dokument jest przypisany do wybranej grupy. To jest przypisanie dokumentu, a nie obietnica utworzenia dodatkowego zadania lub e-maila.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

@@ -27,3 +27,5 @@ Ta karta jest szczególnie cenna dla zespołów zakupowych, planistów zapasów 
 * Zamówienie zakupu jest sklasyfikowane jako "IGR". System używa operatora "Equals", aby zweryfikować, że ten typ zamówienia jest zgodny z zamierzoną klasyfikacją do przetwarzania.
 
 Korzystając z karty "Compare with Purchase Order: Order Type", organizacje mogą zautomatyzować walidację typów zamówień, zapewniając spójność priorytetów przetwarzania i redukując ręczne błędy klasyfikacji.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

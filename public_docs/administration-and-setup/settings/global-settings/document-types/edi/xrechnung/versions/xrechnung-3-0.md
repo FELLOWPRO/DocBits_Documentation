@@ -126,3 +126,5 @@ TRANSFORMATION XSLT zastępuje numeryczną wartość `TypeCode` przyjazną etyki
 | `UNIT` | `SupplierInvoiceDetail/InvoicedQuantity/@unitCode` |
 | `UNIT_PRICE` | `SupplierInvoiceDetail/UnitPrice/Amount` |
 | `TOTAL_AMOUNT` | `SupplierInvoiceDetail/ExtendedAmount` |
+
+**Powiązane instrukcje** · [Przegląd XRechnung](../README.md)

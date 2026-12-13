@@ -67,3 +67,5 @@ Karta przepływu pracy **"Set Checkbox"** jest prostym i skutecznym narzędziem 
 **Oczekiwany wynik i kontrprzykład:** Pole zostaje zaznaczone. Uruchom akcję za pomocą `false` w oddzielnym teście, gdy chcesz wyczyścić flagę.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

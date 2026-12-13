@@ -17,3 +17,5 @@ Ta funkcja znajduje się w menu nad obszarem podglądu dokumentu, jak poniżej
 Po kliknięciu zostanie wyświetlony następujący formularz zgłoszenia.
 
 Tutaj wypełnisz swoje dane oraz opiszesz błąd. Możesz również, jeśli to możliwe, dołączyć zrzut ekranu problemu i załączyć odpowiedni plik.
+
+**Powiązane instrukcje** · [Wsparcie Użytkownika](../ressources-and-support/user-support.md) · [Status Portalu Wsparcia](../ressources-and-support/support-portal-status.md)

@@ -22,3 +22,5 @@ Teraz prześlij fakturę odpowiadającą ilości i cenom jednostkowym utworzoneg
 Pozycje zamówienia zakupu i faktury powinny zostać automatycznie dopasowane. Następnie wybierz eksport i sprawdź, czy dokument jest eksportowany bez błędów. W razie błędu eksportu utwórz zgłoszenie do zespołu wsparcia DocBits. Instrukcję tworzenia zgłoszeń znajdziesz w dokumentacji z przeglądem funkcji DocBits.
 
 \
+
+**Powiązane instrukcje** · [Testowanie](README.md)

@@ -61,3 +61,5 @@ Użyj trybu korekcji, gdy:
 * **Ręcznie dostosuj wartości** w mapowanych kolumnach (np. napraw nieprawidłowe rozmieszczenie).
 * **Usuń wiersze**, które nie powinny być częścią tabeli.
 * **Dodaj wiersze**, które zostały całkowicie pominięte podczas wyodrębniania.
+
+**Powiązane instrukcje** · [Trenowanie dokumentów](../README.md)

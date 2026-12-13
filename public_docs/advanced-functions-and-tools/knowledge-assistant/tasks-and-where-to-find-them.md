@@ -47,7 +47,7 @@ Kolumna Status: **Available** (dostępne) działa w naszych testach. **Limited**
 1. Otwórz **Settings** → **Module** → **Document Integration**.
 2. Znajdź kartę **Company Brain** i włącz ją. Karta zawiera opis: „Chat with your documents. Answers cite their sources. Includes knowledge bases, agents and automations.” oraz „After you switch this on, Company Brain appears in the left menu.” Funkcje Company Brain (wyszukiwanie internetowe, graf wiedzy i inne) ustawia się w **Company Brain** → **Ustawienia** → **Organisation** → **Functions**. Zobacz [Administracja](administration.md).
 
-<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: karta Company Brain z opisem i włączonym przełącznikiem"><figcaption><p>Karta Company Brain w sekcji Document Integration.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-module-card-en.png" alt="Settings, Module, Document Integration: karta Company Brain z opisem i włączonym przełącznikiem"><figcaption><p><em>Ilustracja · angielski</em> — Karta Company Brain w sekcji Document Integration.</p></figcaption></figure>
 
 {% hint style="info" %}
 Jeśli pozycji **Company Brain** brakuje w lewym menu, moduł nie jest włączony dla Twojej organizacji. Zapytaj administratora.
@@ -86,7 +86,7 @@ Baza wiedzy pokazuje dokumenty na liście z nazwą, tagami i statusem. **Add Doc
 
 <figure><img src="../../.gitbook/assets/cb-knowledge-bases-pl.png" alt="Lista baz wiedzy z opisem i liczbą dokumentów na każdej karcie"><figcaption><p>Bazy wiedzy Twojej organizacji.</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista dokumentów bazy wiedzy z otwartym menu Add Document z pozycjami Upload Document, Upload Folder i Online Edit"><figcaption><p>Menu Add Document.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-add-document-menu-en.png" alt="Lista dokumentów bazy wiedzy z otwartym menu Add Document z pozycjami Upload Document, Upload Folder i Online Edit"><figcaption><p><em>Ilustracja · angielski</em> — Menu Add Document.</p></figcaption></figure>
 
 1. Knowledge Base → otwórz bazę wiedzy → **Add Document** → **Upload Document**.
 2. Wybierz pliki. Na stronie potwierdzenia możesz ustawić tagi i opcje, na przykład czy tworzone jest podsumowanie. Następnie wybierz **Upload and parse**.
@@ -109,7 +109,7 @@ Uwagi o plikach:
 
 Kliknij dokument, aby zobaczyć jego szczegóły: **Basic info**, **Custom metadata**, **Summary** oraz **File Content** z **Preview** i **View Chunks**. Symbol potoku u góry szczegółów otwiera **Processing pipeline**. Pokazuje czas trwania, główne etapy i etapy na osi czasu: **Document parsing**, **Chunking**, **Vectorization**, **Multimodal recognition** i **Post-processing**. Symbol informacji pokazuje, jakiej konfiguracji odczytu użyło uruchomienie, na przykład „Using knowledge base defaults”.
 
-<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Potok przetwarzania dokumentu ze statusem Done, czasem trwania, głównymi etapami, osią czasu etapów i podpowiedzią Parse config for this run: Using knowledge base defaults"><figcaption><p>Potok przetwarzania zakończonego dokumentu.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-processing-pipeline-en.png" alt="Potok przetwarzania dokumentu ze statusem Done, czasem trwania, głównymi etapami, osią czasu etapów i podpowiedzią Parse config for this run: Using knowledge base defaults"><figcaption><p><em>Ilustracja · angielski</em> — Potok przetwarzania zakończonego dokumentu.</p></figcaption></figure>
 
 Gdy wykryte zostanie zatrzymanie, pojawia się komunikat: „No progress for N minutes; this may be stuck”. Gdy zatrzymanie kończy się automatycznie, komunikat błędu brzmi „task stuck in processing…”. Użyj **Rebuild Document**, aby spróbować ponownie. Te komunikaty widzieliśmy we wcześniejszych wersjach testowych.
 
@@ -151,7 +151,7 @@ Modele do osadzania, podsumowania i przetwarzania obrazów są predefiniowane; n
 
 Zaznaczaj dokumenty polami wyboru. Pasek na dole pokazuje, ile jest zaznaczonych, oraz akcje **Download selected**, **Rebuild Document**, **Batch Tag**, **Move to folder** i **Delete selected**.
 
-<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Lista dokumentów z dwoma zaznaczonymi dokumentami i paskiem akcji z Download selected, Rebuild Document, Batch Tag, Move to folder i Delete selected"><figcaption><p>Pasek akcji dla zaznaczonych dokumentów.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-multi-select-en.png" alt="Lista dokumentów z dwoma zaznaczonymi dokumentami i paskiem akcji z Download selected, Rebuild Document, Batch Tag, Move to folder i Delete selected"><figcaption><p><em>Ilustracja · angielski</em> — Pasek akcji dla zaznaczonych dokumentów.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Delete selected** usuwa zaznaczone dokumenty. Sprawdź zaznaczenie, zanim potwierdzisz.

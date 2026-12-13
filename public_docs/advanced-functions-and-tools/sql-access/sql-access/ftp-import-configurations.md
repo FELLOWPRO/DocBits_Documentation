@@ -166,3 +166,5 @@ Tabela `public.ftp_import_configurations` służy do przechowywania szczegółó
 ```
 
 Niniejsza dokumentacja zapewnia kompleksowe zrozumienie każdej kolumny w tabeli `public.ftp_import_configurations`, wyjaśniając jej przeznaczenie, rolę i typową zawartość na podstawie podanych danych i nazw kolumn.
+
+**Powiązane instrukcje** · [Dziennik importu dokumentów](document-import-log.md) · [Dostęp SQL](README.md)

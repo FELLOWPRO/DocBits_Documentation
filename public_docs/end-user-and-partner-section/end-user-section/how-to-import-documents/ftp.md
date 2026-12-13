@@ -22,3 +22,5 @@ Przejdź do opcji i konfiguracji. Sprawdź całe połączenie przed zapisaniem.
 ## Archiwizowanie plików
 
 Jeżeli połączenie obsługuje archiwizację, ustaw ją w opcjach importu. Sprawdź, czy konto może zapisywać w katalogu archiwum, i przetestuj działanie na przykładowym pliku. Dawny oddzielny formularz archiwizacji został zastąpiony aktualnym kreatorem.
+
+**Powiązane instrukcje** · [Import](../../../administration-and-setup/settings/document-processing/import/README.md)

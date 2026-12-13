@@ -80,3 +80,5 @@ Tabela `public.sub_organisation_cache` służy prawdopodobnie do przechowywania 
 * **Uwaga**: To pole obsługuje miękkie usuwanie, umożliwiając w razie potrzeby odzyskanie usuniętych wpisów.
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd struktury i przeznaczenia tabeli `public.sub_organisation_cache`, ułatwiając jej zrozumienie i wykorzystanie przez programistów i administratorów baz danych.
+
+**Powiązane instrukcje** · [Dostęp SQL](README.md) · [Połączenie przez bazę danych tylko do odczytu](../../powerbi/connect-via-read-only-database.md)

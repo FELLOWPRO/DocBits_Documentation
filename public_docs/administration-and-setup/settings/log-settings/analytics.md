@@ -57,3 +57,5 @@ Jeżeli brakuje danych, spróbuj rozszerzyć **Zakres czasu** lub zmniejszyć li
 Jeśli ta karta jest dostępna, etykieta środowiska określa zakres błędów, na przykład **tylko dev**. Karta pokazuje niedawne wyjątki przeglądarki, z ograniczeniem do 24 godzin. **Skopiuj cały JSON** kopiuje wpisy aktualnie wczytane do tej karty, a nie cały dziennik zdarzeń. Przycisk jest nieaktywny, gdy lista jest pusta.
 
 Jeżeli wpis jest dostępny, kliknij jego komunikat, aby rozwinąć ślad stosu. Akcje wiersza kopiują ten wpis jako JSON lub kopiują jego ślad stosu. Łącze do śladu pojawia się tylko wtedy, gdy wpis ma identyfikator śladu.
+
+**Powiązane instrukcje** · [Rejestrowanie aktywności](README.md)

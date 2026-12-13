@@ -149,6 +149,7 @@
   * [Tagowanie tabeli AI](end-user-and-partner-section/end-user-section/ai-table/ai-table-tags.md)
   * [Wyjaśnianie ekstrakcji i diagnostyka](end-user-and-partner-section/end-user-section/ai-table/explain-extraction.md)
   * [Asystent i uprawnienia](end-user-and-partner-section/end-user-section/ai-table/assistant-and-permissions.md)
+  * [Filmy](end-user-and-partner-section/end-user-section/ai-table/videos.md)
 
 ## Administracja i konfiguracja <a href="#administration-and-setup" id="administration-and-setup"></a>
 

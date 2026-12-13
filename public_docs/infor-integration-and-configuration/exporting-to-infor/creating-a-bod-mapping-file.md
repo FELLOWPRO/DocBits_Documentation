@@ -51,3 +51,5 @@ Następnie wstaw ten logiczny ID do odpowiedniej sekcji pliku mapowania BOD i za
 Przeciągnij i upuść plik do konfiguracji eksportu w DocBits. Jest to dostępne w Ustawieniach → Eksportuj.
 
 ![](https://lh7-us.googleusercontent.com/AqCo7QgC-kaAxbaIJD8MYeKGLBXbwGVJPGx9\_2yfUp3R2MYxJPowVAjnO80uxQ9qMDxNoXy1eY3WH-mEpaeWwatwi91edm\_0lS9Hg93FSAjQGtDAR5y7Ptce-ARfetSiXIBJKiGwujSggVXXHUhG77U)
+
+**Powiązane instrukcje** · [Eksport do Infor](README.md)

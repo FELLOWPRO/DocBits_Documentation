@@ -21,3 +21,5 @@ Zamówienie zakupu ma trzy linie, ale dostawca przesyła potwierdzenie zamówien
 * **uwzględnione w eksporcie**, jeśli ustawienie jest włączone.
 
 <figure><picture><source srcset="../../../../../../.gitbook/assets/intro-process-03-po-export-pl-dark-20261029.png" media="(prefers-color-scheme: dark)"><img src="../../../../../../.gitbook/assets/intro-process-03-po-export-pl-light-20261029.png" alt="Zrozumienie zakresu eksportu dzięki trzem wierszom zamówienia"></picture><figcaption><p>Zakres eksportu przy trzech liniach zamówienia zakupu, z których jedna jest dopasowana.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Zasady Dopasowywania Zamówień Zakupu](purchase-order-matching-rules.md) · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../../../../workflow/masterclass/tolerances-and-po.md)

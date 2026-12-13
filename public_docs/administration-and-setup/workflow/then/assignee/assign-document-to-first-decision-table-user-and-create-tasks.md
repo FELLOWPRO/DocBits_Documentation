@@ -51,3 +51,5 @@ Użytkownicy pochodzą z tabeli decyzyjnej ocenianej wcześniej w tym samym prze
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign Document to First Decision Table User and Create Tasks” łączy jasną odpowiedzialność za dokument z informacją dla wszystkich osób wskazanych przez tabelę decyzyjną. Jest przydatna, gdy jedna osoba powinna być właścicielem dokumentu, a pozostałe powinny być zaangażowane lub informowane na bieżąco.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

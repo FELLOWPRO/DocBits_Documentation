@@ -62,4 +62,4 @@ Każda grupa jest konfigurowana osobno, więc dwie grupy mogą widzieć różne 
 **Puste = tylko administratorzy organizacji.** Jeśli dla grupy nie zaznaczono żadnej karty, członkowie tej grupy nie widzą żadnej z kart objętych ograniczeniem; dostęp do nich zachowują tylko administratorzy organizacji.
 {% endhint %}
 
-<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Szczegóły grupy z sekcją Menu tabs"><figcaption><p>Wybranie grupy otwiera jej szczegóły, w tym sekcję <strong>Menu tabs</strong>.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/settings-roles-menu-tabs-en-20261010.png" alt="Szczegóły grupy z sekcją Menu tabs"><figcaption><p><em>Ilustracja · angielski</em> — Wybranie grupy otwiera jej szczegóły, w tym sekcję <strong>Menu tabs</strong>.</p></figcaption></figure>

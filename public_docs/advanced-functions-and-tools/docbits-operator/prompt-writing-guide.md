@@ -44,3 +44,5 @@ Aby otworzyć okno dialogowe zmiennych polecenia, kliknij ikonę **koła zębate
 * **Ikona usuwania (Kosz):** Gdy istnieje wiele par klucz-wartość, wszystkie pary oprócz pierwszej pokazują małą ikonę kosza, aby usunąć tę konkretną parę.
 * **Przycisk Wyczyść:** Resetuje okno dialogowe, czyściąc wszystkie pary klucz-wartość i wprowadzone wartości.
 * **Przycisk Zapisz:** Zapisuje wszystkie zdefiniowane zmienne i ich wartości dla bieżącego polecenia.
+
+**Powiązane instrukcje** · [Operator DocBits](README.md)

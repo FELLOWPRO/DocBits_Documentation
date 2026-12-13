@@ -36,3 +36,5 @@ Karta przepływu pracy **„Odrzuć dokument”** jest niezbędnym narzędziem d
 **Oczekiwany wynik i kontrprzykład:** Dokument został odrzucony. Ważny dokument musi podążać za inną gałęzią i nie może wykonywać tej akcji.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

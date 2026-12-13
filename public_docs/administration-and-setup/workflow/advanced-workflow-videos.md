@@ -227,3 +227,5 @@ Dla Wait ALL sprawdź każde źródło i połączony wynik. Dla ANY lub OR znajd
 Zapisz nazwę workflow, odwołanie dokumentu, czas, węzeł i dokładny komunikat. Popraw konfigurację lub dane i przetestuj powtarzalny scenariusz. Zapisz i sprawdź aktywację. Porównaj nowe wykonanie ze starym; wcześniejsze dzienniki opisują wcześniejsze zachowanie.
 
 </details>
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](workflow-troubleshooting.md)

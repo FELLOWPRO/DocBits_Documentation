@@ -13,3 +13,5 @@ Te historyczne przykłady pokazują fakturę w zewnętrznych systemach docelowyc
 ## Eksport do Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (177).png" alt="Historyczny przykład otrzymanej faktury dostawcy w Infor M3. Zewnętrzny interfejs ERP używa języka angielskiego."><figcaption><p>Historyczny przykład otrzymanej faktury dostawcy w Infor M3. Zewnętrzny interfejs ERP używa języka angielskiego.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Przykłady E-Faktur](README.md)

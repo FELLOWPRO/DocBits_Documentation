@@ -65,3 +65,4 @@ Na przykład przypomnienie wychodzi, gdy faktura ma status Gotowy do walidacji l
 
 </details>
 
+**Powiązane instrukcje** · [Zmiana statusu bez ponownego uruchamiania Workflow](../../masterclass/status-and-reentry.md) · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md)

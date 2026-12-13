@@ -34,3 +34,5 @@ Ta karta przepływu pracy dodaje grupę odpowiedzialną za obiekt zamówienia za
 ## Podsumowanie:
 
 Karta przepływu pracy „Assign Sequentially to Facility Group” umieszcza odpowiedzialny zespół obiektu w określonym miejscu sekwencyjnego zatwierdzania. W połączeniu z innymi kartami sekwencyjnymi umożliwia tworzenie łańcuchów zatwierdzeń, w których zespół obiektu jest jednym z kilku kroków.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

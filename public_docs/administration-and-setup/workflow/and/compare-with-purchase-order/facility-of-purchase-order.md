@@ -46,3 +46,5 @@ Dopasowanie zamówienia zakupu powinno zostać wykonane przed tą kartą. Bez do
 ## Podsumowanie:
 
 Karta przepływu pracy „Facility of Purchase Order” udostępnia obiekt zamówionych towarów jako warunek przepływu pracy. Dzięki temu jeden przepływ pracy może różnie traktować dokumenty dla różnych obiektów na podstawie danych zamówienia zakupu, a nie tego, co jest wydrukowane na dokumencie.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

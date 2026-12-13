@@ -219,3 +219,5 @@ Aby połączyć linię podatkową z linią kosztów:
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="Plik mapowania eksportu z wpisem ICF_TaxLine obok pól kosztów faktury"><figcaption></figcaption></figure>
+
+**Powiązane instrukcje** · [Integracja z Infor LN](README.md) · [Eksport do Infor](../README.md)

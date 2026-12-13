@@ -9,3 +9,5 @@ Karuzela Wideo pojawia się na Pulpicie Przygotowania, podczas gdy dokumenty są
 ## Korzystanie
 
 Wskazówki odtwarzają się jedna po drugiej z krótkim podpisem pod spodem. Kliknij punkty pod filmem, aby przejść do konkretnej wskazówki. Nie ma dźwięku — przeczytaj podpis, aby dowiedzieć się, czego dotyczy każda wskazówka.
+
+**Powiązane instrukcje** · [Szybkie wyszukiwanie](quick-search.md) · [Status dokumentów](document-status.md)

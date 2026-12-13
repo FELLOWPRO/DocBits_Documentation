@@ -64,3 +64,5 @@ Ten przykład pokazuje, jak zgrupować łączne kwoty według tygodnia ich utwor
 ## Dodatkowe zasoby
 
 Aby uzyskać dalszą pomoc lub zaawansowaną konfigurację, skontaktuj się z naszym zespołem wsparcia lub skorzystaj z naszych obszernych szkoleń wideo dostępnych w sekcji pomocy.
+
+**Powiązane instrukcje** · [Połączenie przez bazę danych tylko do odczytu](../powerbi/connect-via-read-only-database.md)

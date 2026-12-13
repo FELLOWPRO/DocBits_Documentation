@@ -135,7 +135,7 @@ Po włączeniu reguły transformacji tabeli jednego dostawcy wskaźnik dopasowan
 * [Document Trace](touchless-document-trace.md)
 * [Change Proposals i raporty](touchless-change-proposals.md)
 * [Purchase Order Matching Rules](../../settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md)
-* [PO Matching Cards: Complete Guide](../../workflow/cards-overview/po-matching-complete-guide.md)
+* [PO Matching Cards: Complete Guide](../../workflow/and/compare-with-purchase-order/po-matching-complete-guide.md)
 
 <!-- Documentation review 2026-11-04: extraction quality vs process outcomes; KPI and terminal-outcome definitions checked against DocBits_API c51f350c728acb8ac964098d15f7b006bce273f4, module/automation_intelligence/kpi.py and bucket.py. Existing native screenshots retained and checked separately from illustrative examples. -->
 

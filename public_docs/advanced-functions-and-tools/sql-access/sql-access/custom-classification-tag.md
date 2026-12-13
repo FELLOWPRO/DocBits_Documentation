@@ -63,3 +63,5 @@ Tabela `public.custom_classification_tag` służy do zarządzania niestandardowy
 * **Znaczenie**: Flaga wskazująca, czy tag klasyfikacji został oznaczony jako usunięty.
 * **Rola**: Pole techniczne.
 * **Typowa zawartość**: Wartość logiczna (`True` lub `False`), gdzie `False` oznacza, że tag jest aktywny, a `True`, że został usunięty lub dezaktywowany.
+
+**Powiązane instrukcje** · [Typ dokumentu](document-type.md) · [Dostęp SQL](README.md)

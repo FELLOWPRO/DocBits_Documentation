@@ -42,3 +42,5 @@ Karta **„Uruchom przepływ pracy”** oferuje wygodny i efektywny sposób łą
 **Oczekiwany wynik i kontrprzykład:** Wybrany przepływ pracy jest wywoływany w obsługiwanym kontekście wykonania. Zweryfikuj swój własny wynik w dzienniku i polu; nie łącz go z powrotem z rodzicem w pętli.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

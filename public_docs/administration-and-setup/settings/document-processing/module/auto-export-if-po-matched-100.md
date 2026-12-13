@@ -36,3 +36,5 @@ Mniej kroków ręcznych przy fakturach w pełni zgodnych z PO: dopasowanie i eks
 ## Kiedy używać tej funkcji?
 
 Użyj jej przy dużych wolumenach rutynowych zakupów, w których ilości i ceny są spójne, na przykład przy cyklicznych dostawach od tych samych dostawców, oraz gdy w pełni dopasowane faktury mają być eksportowane bez dalszej kontroli. Przełącznik jest przeznaczony dla administratora finansowego, który ufa regułom dopasowania PO.
+
+**Powiązane instrukcje** · [Moduł](README.md)

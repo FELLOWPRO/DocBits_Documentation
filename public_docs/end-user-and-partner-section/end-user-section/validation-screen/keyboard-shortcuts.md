@@ -23,3 +23,5 @@ Pracując z tabelami w sekcji walidacji pola, dostępne są dodatkowe skróty:
 * **Arrow Left** – Przenosi kursor do poprzedniej kolumny w tym samym wierszu.
 * **Arrow Up** – Przenosi kursor do wiersza powyżej w tabeli.
 * **Arrow Down** – Przenosi kursor do wiersza poniżej w tabeli.
+
+**Powiązane instrukcje** · [Ekran walidacji](README.md) · [Sprawdź fakturę w 5 minut](../../../practice/invoice-check.md)

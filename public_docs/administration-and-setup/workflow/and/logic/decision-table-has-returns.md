@@ -47,3 +47,5 @@ Ta karta jest idealna dla przepływów pracy obejmujących logikę warunkową lu
 * Użytkownik konfiguruje kartę, aby sprawdzić tabelę decyzyjną **„Zasady przetwarzania faktur”** pod kątem wartości zwracanych. Ustawienie **Wartość logiczna** ustawiono na **True**, co wskazuje, że dane zwracane (np. wymagania dotyczące zatwierdzania) zostaną wykorzystane w późniejszych kartach do kierowania decyzjami przepływu pracy.
 
 Korzystając z karty "Decision Table Check", organizacje mogą zwiększyć elastyczność przepływu pracy, usprawnić przetwarzanie oparte na regułach i zapewnić spójność w podejmowaniu decyzji w zautomatyzowanych przepływach pracy.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../../workflow-execution-model.md) · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md)

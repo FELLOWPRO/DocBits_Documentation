@@ -100,3 +100,5 @@ Wersja 2 również porównuje opłatę po opłacie i łączy wyniki w skali doku
 ## **Wnioski:**
 
 Karta "Any / All Charges" automatyzuje sprawdzenie, że zafakturowane lub potwierdzone opłaty dodatkowe odpowiadają zamówionym opłatom dodatkowym. Ponieważ brak opłat po obu stronach liczy się w wersjach 3 i 4 jako zgodność, dokumenty bez opłat dodatkowych przechodzą bez ręcznej interwencji, natomiast opłaty występujące tylko po jednej stronie są wstrzymywane do weryfikacji, o ile nie zostanie to celowo dopuszczone.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

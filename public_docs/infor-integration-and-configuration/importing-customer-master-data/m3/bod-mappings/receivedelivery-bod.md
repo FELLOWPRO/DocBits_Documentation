@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Uwaga**</mark>: Jeśli ścieżka XPath jest niedostępna, zostanie użyta ścieżka XPath zastępcza.
+
+**Powiązane instrukcje** · [Mapowania pól](../../field-mappings.md) · [Mapowania BOD](README.md)

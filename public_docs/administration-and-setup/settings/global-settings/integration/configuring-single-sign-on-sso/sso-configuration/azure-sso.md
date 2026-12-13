@@ -27,3 +27,5 @@ W konfiguracji SAML aplikacji Entra pobierz **Federation Metadata XML**. Microso
 ## 4. Przetestuj logowanie
 
 Poproś przypisanego użytkownika testowego o rozpoczęcie nowej sesji przeglądarki i zalogowanie się przez skonfigurowane konto Microsoft. Sprawdź, czy użytkownik trafia do właściwej organizacji DocBits i ma oczekiwany dostęp. Jeśli logowanie się nie powiedzie, porównaj w obu systemach Entity ID, adres ACS, tenanta, przypisania, oświadczenia i metadane, zanim zmienisz konfigurację.
+
+**Powiązane instrukcje** · [Konfigurowanie logowania jednokrotnego (SSO)](../README.md) · [Połącz DocBits z Infor SSO](../../../../../../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md)

@@ -34,3 +34,5 @@ Nazwy krajów zapisane jako kod są stałymi wartościami wejściowymi w tym prz
 Obsługuj osobno brakujące pola i puste wartości kraju: mogą zwrócić wynik braku danych zamiast zwykłego braku dopasowania.
 
 Analiza kodu źródłowego wersji rozwojowej z 22 października 2026 r. wykazuje błąd konwersji danych ISO, takich jak `DE` i `DEU`. Dlatego przykłady używają pełnych nazw krajów. Osobno sprawdź obsługę kodów ISO w zainstalowanej wersji.
+
+**Powiązane instrukcje** · [Wybór Field is, Docfield is lub Compare two Fields](../../masterclass/field-conditions.md) · [Zrozumieć i skonfigurować karty workflow](../../card-reference-standard.md)

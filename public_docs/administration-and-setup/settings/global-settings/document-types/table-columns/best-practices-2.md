@@ -31,3 +31,5 @@ Po zmianie uruchom ponownie jeden istniejący dokument danego typu i otwórz go:
 ## Jedna tabela na strukturę pozycji
 
 Drugą tabelę utwórz tylko wtedy, gdy typ dokumentu naprawdę ma dwie niezależne tabele (na przykład pozycje artykułowe i osobna tabela opłat). Dodatkowe puste tabele pojawiają się w każdym dokumencie tego typu.
+
+**Powiązane instrukcje** · [Kolumny tabeli](README.md)

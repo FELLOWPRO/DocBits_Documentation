@@ -10,6 +10,8 @@ Opisz proces, który chcesz zautomatyzować, i omów go z Claude'em. Możesz wyb
 
 Zacznij od reguły, którą już stosujesz w swojej firmie. Tutaj faktury powyżej 1,000 trafiają do przeglądu, a sumy 1,000 lub mniej podążają standardową ścieżką. Claude pomaga wyjaśnić te decyzje i przetestować warunek niestandardowy. Następnie możesz sprawdzić połączony przepływ w DocBits Workflow Builder.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.mp4" %}
 
 [Obejrzyj z angielskimi napisami](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.html)
@@ -19,6 +21,8 @@ Zacznij od reguły, którą już stosujesz w swojej firmie. Tutaj faktury powyż
 Osiem testów w filmie obejmuje warunek niestandardowy. Workflow pokazany w DocBits to szkic zbudowany ze standardowych kart. Kartę niestandardową przejrzyj i zainstaluj osobno, a pełny proces przetestuj w swoim środowisku przed aktywacją.
 
 ## Planowanie Workflow: objaśnienie
+
+*Język filmu · angielski*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflows-feature/v1/en.mp4" %}
 
@@ -36,7 +40,7 @@ Poproś Claude'a o wyjaśnienie wyniku testu, gdy ścieżka zachowuje się inacz
 
 ## Czytaj dalej w dokumentacji
 
-- [Workflows & Cards z DocFlow MCP](../docflow-mcp/README.md)
-- [Narzędzia Workflow](../docflow-mcp/workflow-tools.md)
-- [Narzędzia Card SDK dla programistów](../docflow-mcp/card-sdk-tools.md)
+- [Workflows & Cards z DocFlow MCP](../../docflow-mcp/README.md)
+- [Narzędzia Workflow](../../docflow-mcp/workflow-tools.md)
+- [Narzędzia Card SDK dla programistów](../../docflow-mcp/card-sdk-tools.md)
 - [Zobacz wszystkie przykłady wideo](README.md)

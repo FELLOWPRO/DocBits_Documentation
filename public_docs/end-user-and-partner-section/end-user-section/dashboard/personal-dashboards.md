@@ -34,3 +34,5 @@ Najedź na własny pulpit w przycisku widoku, aby zobaczyć ikony **Edytuj** i *
 ## Usuwanie pulpitu
 
 Wybierz ikonę kosza przy własnym pulpicie i potwierdź przez **Usuwać**. Usunięcie widoku nie usuwa dokumentów, do których się odwoływał. Pulpit udostępniony Ci przez inną osobę możesz otworzyć i używać, ale nie możesz go zmienić ani usunąć na swoim koncie.
+
+**Powiązane instrukcje** · [Szybkie wyszukiwanie](quick-search.md) · [Status dokumentów](document-status.md)

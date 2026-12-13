@@ -111,3 +111,5 @@ Zostaniesz przeniesiony do następującego menu, gdzie będziesz musiał zmieni�
 Po uruchomieniu BOD otrzymasz powiadomienie potwierdzające to.
 
 Jeśli wszystko się powiedzie, tabele dostawców i zamówień zakupu powinny być teraz dostępne w obszarze Ustawienia → Wyszukiwanie danych podstawowych.
+
+**Powiązane instrukcje** · [M3](README.md) · [Mapowania pól](../field-mappings.md)

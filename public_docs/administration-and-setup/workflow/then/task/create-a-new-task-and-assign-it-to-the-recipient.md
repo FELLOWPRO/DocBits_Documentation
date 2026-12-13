@@ -66,3 +66,5 @@ Karta przepływu pracy **„Utwórz zadanie z opcją powrotu”** zapewnia bezpr
 **Oczekiwany wynik i kontrprzykład:** Kiedy nabywca może zostać rozstrzygnięty, nowe zadanie jest przydzielane temu użytkownikowi. Jeśli nie można rozpoznać roli, używana jest skonfigurowana funkcja zastępcza. Zweryfikuj rzeczywistą własność zadania; brak głównego odbiorcy nie jest dowodem na istnienie użytkownika zastępczego ani na to, że utworzono zadanie.
 
 To jest ilustracyjna konfiguracja testu i oczekiwany wynik; nie zostało ono wykonane. Skorzystaj z danych i odbiorców skonfigurowanych w Twojej organizacji testowej.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

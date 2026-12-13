@@ -250,3 +250,5 @@ Tabela `public.field` służy prawdopodobnie do zarządzania metadanymi i konfig
 
 Niniejsza dokumentacja zawiera szczegółowy przegląd struktury i przeznaczenia każdej kolumny w tabeli `public.field`. Stanowi przewodnik dla programistów, który pomaga zrozumieć model danych i jego zastosowanie w systemie.
 ```
+
+**Powiązane instrukcje** · [Dane wyodrębnione z dokumentu](document-extracted-data.md) · [Dostęp SQL](README.md)

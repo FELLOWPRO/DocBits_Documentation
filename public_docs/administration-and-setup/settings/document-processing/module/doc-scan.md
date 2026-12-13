@@ -62,3 +62,5 @@ sudo bash /Library/doc2scan/uninstall.sh
 sane-airscan to backend SANE dla Apple AirScan/eSCL i Microsoft WSD (WS-Scan, Web Services for Devices). Są to protokoły skanowania sieciowego.
 
 Sprawdź [aktualizowane informacje o zgodności sane-airscan](https://github.com/alexpevzner/sane-airscan), aby poznać zgłoszone wsparcie urządzeń i protokołów. Dostępność protokołu lub zgłoszenie dotyczące sane-airscan nie gwarantuje, że każda funkcja urządzenia działa w Doc Scan. Przetestuj skaner w wymaganym procesie pracy z Doc Scan.
+
+**Powiązane instrukcje** · [Moduł](README.md)

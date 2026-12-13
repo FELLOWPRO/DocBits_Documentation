@@ -84,3 +84,5 @@ Tabela `public.ephesoft_po_matching` służy do przechowywania danych związanyc
 * **Znaczenie**: Flaga wskazująca, czy rekord został oznaczony jako usunięty.
 * **Rola**: Pole techniczne służące do miękkiego usuwania.
 * **Typowa zawartość**: Wartość logiczna, `true`, jeśli rekord jest usunięty, w przeciwnym razie `false`.
+
+**Powiązane instrukcje** · [Pozycja zamówienia zakupu](purchase-order-line.md) · [Dostęp SQL](README.md)

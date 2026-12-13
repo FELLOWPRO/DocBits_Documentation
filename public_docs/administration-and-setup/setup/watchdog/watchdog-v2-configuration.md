@@ -150,3 +150,5 @@ Przegląd wszystkich aktywnych konfiguracji eksportu ze stanem połączenia.
 * Monitoruj znacznik czasu ostatniego udanego połączenia
 * Zarządzaj konfiguracjami bezpośrednio na liście (edycja, kopiowanie, usuwanie)
 * Kopiuj zbiorczo konfiguracje między podorganizacjami
+
+**Powiązane instrukcje** · [WatchDog](README.md)

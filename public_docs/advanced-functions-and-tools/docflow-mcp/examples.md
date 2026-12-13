@@ -235,3 +235,5 @@ Dla prywatnych repozytoriow dolacz token GitHub:
 ```
 
 Po imporcie karty przechodza automatyczna walidacje. Sprawdz ich status za pomoca `sdk_list_submissions` i zatwierdz je za pomoca `sdk_approve_card`.
+
+**Powiązane instrukcje** · [DocFlow MCP](README.md)

@@ -50,3 +50,5 @@ Ta karta przepływu pracy służy do oceny, czy wartość podatku w polu dokumen
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Tax in Document Field Comparison" zapewnia, że wartości podatku w dokumentach są zgodne ze szczegółami zamówienia zakupu, dopuszczając drobne rozbieżności na podstawie określonych tolerancji. Automatyzując tę kontrolę, organizacje mogą zminimalizować błędy w obliczeniach podatku i usprawnić procesy zakupowe, redukując potrzebę ręcznej interwencji lub zatwierdzeń.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

@@ -77,3 +77,5 @@ Karta przepływu pracy **"Assign Document to User"** ułatwia efektywne kierowan
 **Oczekiwany wynik i kontrprzykład:** Dokument jest przypisany do tego użytkownika. Potwierdź wynikowe przypisanie dokumentu; ta karta sama w sobie nie tworzy osobnego zadania przeglądu.
 
 To jest ilustracyjna konfiguracja i oczekiwany wynik. Korzystaj z pól, użytkowników i grup skonfigurowanych w Twojej organizacji testowej; nie jest to twierdzenie, że ten przykład został wykonany.
+
+**Powiązane instrukcje** · [P1: przypisanie, zadanie i zatwierdzanie sekwencyjne](../../masterclass/assignment-task-sequential.md) · [Dzienniki przepływów pracy](../../workflow-logs.md)

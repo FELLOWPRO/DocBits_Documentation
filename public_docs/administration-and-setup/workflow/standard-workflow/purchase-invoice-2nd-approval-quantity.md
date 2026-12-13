@@ -24,3 +24,5 @@ Ten tytuł wskazuje, że reguła dotyczy konkretnie obsługi faktur zakupowych p
 * **Wzmocniony nadzór finansowy**: Wymaganie drugiego zatwierdzenia dla weryfikacji ilości wzmacnia kontrole finansowe i odpowiedzialność w organizacji.
 
 Ta konfiguracja stanowi przykład, jak automatyzacja przepływu pracy może być wykorzystana do zwiększenia wydajności operacyjnej i zapewnienia integralności finansowej, szczególnie w zarządzaniu złożonymi procesami zakupowymi w firmie.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

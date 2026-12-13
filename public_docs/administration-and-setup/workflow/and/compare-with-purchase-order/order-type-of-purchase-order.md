@@ -40,3 +40,5 @@ Ta karta przepływu pracy służy do porównania typu zamówienia w zamówieniu 
 ## **Podsumowanie:**
 
 Karta przepływu pracy "Order Type of Purchase Order" zapewnia, że zamówienia zakupu są prawidłowo sklasyfikowane zgodnie z określonym typem zamówienia. Automatyzując porównanie typów zamówień, organizacje mogą zapewnić, że zamówienia zakupu są przetwarzane zgodnie z oczekiwanymi klasyfikacjami, pomagając egzekwować zgodność i usprawnić przepływy pracy zakupowe.
+
+**Powiązane instrukcje** · [Jednoznaczny punkt odniesienia tolerancji i porównania PO](../../masterclass/tolerances-and-po.md) · [Karty dopasowywania PO - kompletny przewodnik](po-matching-complete-guide.md)

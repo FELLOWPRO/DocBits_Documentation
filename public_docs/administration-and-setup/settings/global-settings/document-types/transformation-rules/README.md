@@ -2,7 +2,7 @@
 
 ## Od wyodrębnionej wartości do późniejszej weryfikacji
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Wyodrębniona wartość staje się wartością odpowiednio przetworzoną. Schemat jest poglądowy; o rzeczywistym zachowaniu decydują aktywne ustawienia Twojej organizacji.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Ilustracja · angielski</em> — Wyodrębniona wartość staje się wartością odpowiednio przetworzoną. Schemat jest poglądowy; o rzeczywistym zachowaniu decydują aktywne ustawienia Twojej organizacji.</p></figcaption></figure>
 
 Transformacja zmienia istniejące dane; nie wykonuje ponownie OCR. Odczytuje wartość wejściową, sprawdza jej warunek, wykonuje skonfigurowane kroki i zapisuje wynik z powrotem. Jeśli warunek nie jest spełniony, reguła jest pomijana.
 

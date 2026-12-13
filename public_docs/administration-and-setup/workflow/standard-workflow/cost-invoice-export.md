@@ -23,3 +23,5 @@ Ten tytuł wskazuje, że reguła została specjalnie skonfigurowana do zarządza
 * **Integracja i raportowanie**: Akcja eksportu sugeruje, że gdy faktury są w pełni zatwierdzone, mogą zostać zintegrowane z innymi systemami w celu dalszego przetwarzania lub analizy, co jest kluczowe dla raportowania finansowego i audytów.
 
 Tego rodzaju reguła jest niezbędna dla organizacji, które mają do czynienia z różnymi typami faktur i muszą zapewnić, że każdy typ jest obsługiwany zgodnie z określonymi protokołami. Redukuje ryzyko błędów i zapewnia zgodność z kontrolami wewnętrznymi oraz przepisami zewnętrznymi.
+
+**Powiązane instrukcje** · [Kiedy uruchamia się mój workflow?](../workflow-execution-model.md) · [Systematyczna diagnostyka problemów workflow](../workflow-troubleshooting.md)

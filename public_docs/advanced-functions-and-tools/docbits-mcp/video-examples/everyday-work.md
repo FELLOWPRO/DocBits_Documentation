@@ -6,6 +6,8 @@ description: Zapytaj Claude'a, dlaczego faktura oczekuje, i uzyskaj jasny nastę
 
 Poświęcaj mniej czasu na szukanie dokumentu, przeglądanie jego historii i pytanie innych, co poszło nie tak. Poproś Claude'a o zebranie dostępnych dowodów.
 
+*Język filmu · angielski*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Otwórz odtwarzacz wideo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ Dopytaj:
 > Porównaj dotknięte pola z oryginalnym dokumentem. Co powinienem sprawdzić przed jego poprawieniem?
 
 ## Szybkie spojrzenie na dzień pracy
+
+*Język filmu · angielski*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

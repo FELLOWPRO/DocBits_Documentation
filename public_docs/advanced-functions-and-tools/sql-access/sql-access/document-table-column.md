@@ -115,3 +115,5 @@ Tabela `public.document_table_column` służy do przechowywania metadanych o kol
 - **Uwaga**: Pomaga zarządzać miękkim usuwaniem bez fizycznego usuwania danych.
 
 ```
+
+**Powiązane instrukcje** · [Dane wyodrębnione z dokumentu](document-extracted-data.md) · [Dostęp SQL](README.md)

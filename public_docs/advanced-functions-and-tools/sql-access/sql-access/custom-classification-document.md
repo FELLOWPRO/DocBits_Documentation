@@ -72,3 +72,5 @@ Tabela `public.custom_classification_document` służy do przechowywania szczeg�
 * **Typowa zawartość**: Wartość logiczna (`True` lub `False`) pokazująca status usunięcia wpisu dokumentu.
 
 Ta tabela zapewnia solidną strukturę do zarządzania danymi dokumentów, gwarantując, że każdy dokument może być jednoznacznie zidentyfikowany, powiązany z organizacją i śledzony w całym cyklu tworzenia i modyfikacji.
+
+**Powiązane instrukcje** · [Typ dokumentu](document-type.md) · [Dostęp SQL](README.md)

@@ -128,3 +128,5 @@ Tabela `public.lookup_field_configuration` jest prawdopodobnie tabelą konfigura
 * **Typowa zawartość**: Ciąg UUID lub `None`, jeśli wpis nie został usunięty.
 
 Niniejsza dokumentacja zawiera szczegółowy opis struktury i przeznaczenia każdej kolumny w tabeli `public.lookup_field_configuration`, dając programistom pełny obraz tego, jak pola wyszukiwania są konfigurowane i zarządzane w systemie.
+
+**Powiązane instrukcje** · [Konfiguracja wyszukiwania](lookup-configuration.md) · [Dostęp SQL](README.md)

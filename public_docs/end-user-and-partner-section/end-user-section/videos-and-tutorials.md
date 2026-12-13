@@ -47,3 +47,5 @@ Wybierz **Uznawać**, gdy obejrzysz film. Zostanie on oznaczony jako obejrzany w
 {% hint style="info" %}
 Zrzuty ekranu przedstawiają testową organizację DocBits z aplikacją ustawioną na język polski.
 {% endhint %}
+
+**Powiązane instrukcje** · [Sekcja użytkownika końcowego](README.md)

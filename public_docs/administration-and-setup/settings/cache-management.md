@@ -4,7 +4,7 @@ DocBits przechowuje część danych tymczasowo w pamięci podręcznej, aby stron
 
 Otwórz **Settings → System & Administration → System Licenses → Cache Management**. Strona jest dostępna dla administratorów.
 
-<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Strona Cache Management z przyciskiem Clear Cache"><figcaption><p>Cache Management z przyciskiem Clear Cache.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/site-complete-cache-context-en.png" alt="Strona Cache Management z przyciskiem Clear Cache"><figcaption><p><em>Ilustracja · angielski</em> — Cache Management z przyciskiem Clear Cache.</p></figcaption></figure>
 
 ## Wyczyść pamięć podręczną
 
@@ -17,3 +17,5 @@ Wyczyszczenie pamięci podręcznej nie usuwa żadnych dokumentów ani ustawień.
 {% hint style="info" %}
 **Clear Cache** to jedyna akcja na tej stronie. Nie ma przełączników ani limitów czasu dla poszczególnych pamięci podręcznych.
 {% endhint %}
+
+**Powiązane instrukcje** · [Infrastruktura](infrastructure.md)

@@ -15,3 +15,5 @@ Atrybuty dokumentu pokazują wartości, które DocBits wyodrębnił z pliku, tak
 ## Eksport do Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (169).png" alt="Wiersz siatki Infor dla faktury dostawcy z kwotą, nazwą dostawcy i identyfikatorem korelacji"><figcaption><p>Faktura jako wiersz faktury dostawcy w Infor M3.</p></figcaption></figure>
+
+**Powiązane instrukcje** · [Przykłady E-Faktur](README.md)

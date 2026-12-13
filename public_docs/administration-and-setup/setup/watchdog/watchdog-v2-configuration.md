@@ -167,3 +167,5 @@ Indique **Nombre de la plantilla** y **Contenido XSLT**. **Validar contra** sele
 <figure><img src="../../../.gitbook/assets/site-complete-watchdog-xslt-new-dialog-es.png" alt="Editor inicial sin guardar de Administrar plantillas XSLT, con Nombre de la plantilla, Contenido XSLT y Validar contra. Los nombres de las plantillas existentes están ocultos; el editor está vacío y no se ejecutó una validación."><figcaption><p>Editor inicial sin guardar de Administrar plantillas XSLT, con Nombre de la plantilla, Contenido XSLT y Validar contra. Los nombres de las plantillas existentes están ocultos; el editor está vacío y no se ejecutó una validación.</p></figcaption></figure>
 
 Vincule la plantilla desde la configuración de exportación cuando el método lo requiera. Revise su uso antes de modificar una plantilla compartida. Las imágenes muestran los formularios iniciales; no representan una configuración guardada ni una exportación realizada.
+
+**Guías relacionadas** · [WatchDog](README.md)

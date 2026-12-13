@@ -52,3 +52,5 @@ Este documento ofrece información detallada sobre cómo DocBits se integra con 
 | Costing Operator            | Hay que definir su relevancia                                        |
 
 \
+
+**Guías relacionadas** · [M3](README.md) · [Guía de diagnóstico de exportación de la API M3](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

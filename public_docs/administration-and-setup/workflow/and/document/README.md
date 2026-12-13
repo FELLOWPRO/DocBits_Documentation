@@ -13,3 +13,5 @@ Las tarjetas de esta categoría en el selector **Agregar tarjeta** del Workflow 
 `CONDITION_SUB_ORG_IS_ISNOT_IN_LIST` · versión 2
 
 Seleccione es una de las suborganizaciones configuradas `Demo North` y `Demo South`. Pasa un documento perteneciente a cualquiera de las unidades seleccionadas; `Demo Default` falla. Esto verifica la suborganización del documento; no lo cambia.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -34,3 +34,5 @@ Cada grupo se muestra como una sección desplegable que enumera a sus usuarios a
 * Utilice el menú de tres puntos para eliminar una asignación.
 
 Si un usuario no ve a los proveedores de los que es responsable, compruebe que está asignado al grupo de proveedores correspondiente.
+
+**Guías relacionadas** · [Configuración del Proveedor](README.md)

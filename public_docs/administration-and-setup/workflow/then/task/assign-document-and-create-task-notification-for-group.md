@@ -74,3 +74,5 @@ La tarjeta de flujo de trabajo "Assign Document and Create Task/Notification for
 **Resultado esperado y contraejemplo:** Verifique la asignación del documento del grupo y la tarea/notificación por separado. Una tarea por sí sola no es evidencia de la aprobación de un documento completo.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -1,6 +1,6 @@
 # Gestor de diseños
 
-<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Diseños y reglas de selección del tipo de documento Invoice: las pestañas Diseños y Reglas de selección, el chip de tipo de documento, las pestañas de pantalla Validación de campos, Aprobación, Rechazar y Revisar, las tarjetas de diseño con su distintivo A medida y las acciones Editar, Clon y Borrar, y el botón Nuevo diseño"><figcaption>El Gestor de diseños para el tipo de documento Invoice.</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-manager-overview-en.png" alt="Diseños y reglas de selección del tipo de documento Invoice: las pestañas Diseños y Reglas de selección, el chip de tipo de documento, las pestañas de pantalla Validación de campos, Aprobación, Rechazar y Revisar, las tarjetas de diseño con su distintivo A medida y las acciones Editar, Clon y Borrar, y el botón Nuevo diseño"><figcaption><em>Imagen · inglés</em> — El Gestor de diseños para el tipo de documento Invoice.</figcaption></figure>
 
 El **Gestor de diseños** decide cómo ve un tipo de documento quien valida, aprueba, rechaza y revisa documentos: qué campos y grupos aparecen en la pantalla, en qué orden y cómo se comporta cada campo. Cada tipo de documento tiene sus propios diseños.
 

@@ -58,3 +58,5 @@ Para comparar con una sola suborganización, se puede utilizar la tarjeta **Docu
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Document Operator for Sub-Organizations one of» permite que una sola condición cubra varias suborganizaciones a la vez. Así los flujos de trabajo siguen siendo cortos cuando varias suborganizaciones comparten las mismas reglas de procesamiento, y los documentos se tratan en el contexto organizativo correcto.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -60,3 +60,5 @@ La tarjeta de flujo de trabajo **"Change Entries in Table"** posibilita actualiz
 **Resultado esperado y contraejemplo:** Una cantidad existente de `2` se convierte en `3`. Repetir esta acción produce `4`, así que úselo solo cuando pretenda realizar sumas repetidas.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

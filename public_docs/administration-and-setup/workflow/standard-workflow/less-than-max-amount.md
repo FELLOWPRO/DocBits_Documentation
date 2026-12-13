@@ -26,3 +26,5 @@ Este título sugiere que la regla o condición que se está configurando está d
 Esta configuración está diseñada para agilizar el proceso de aprobación de facturas dirigiéndolas automáticamente al aprobador adecuado según el importe y garantizando que solo las que se encuentran dentro de un determinado umbral se gestionen de esta manera automatizada. Ayuda a gestionar los controles financieros y acelera el flujo de trabajo al reducir las comprobaciones manuales de cada factura.
 
 \
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

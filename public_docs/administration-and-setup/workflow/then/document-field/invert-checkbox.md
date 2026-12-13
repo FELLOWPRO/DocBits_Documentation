@@ -43,3 +43,5 @@ La tarjeta de flujo de trabajo **"Invert checkbox \[Field Name]"** ofrece una he
 **Resultado esperado y contraejemplo:** Una ejecución lo convierte en `true`; una segunda ejecución hace que sea `false` nuevamente. Utilice la casilla de verificación Establecer en su lugar cuando los reintentos deban dejar siempre el mismo valor.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

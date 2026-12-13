@@ -24,3 +24,5 @@ Esta tarjeta es especialmente útil para escenarios en los que una tabla contien
 * Un usuario configura la tarjeta para buscar entradas en la columna "Email Address" de la tabla "Customers", usando un patrón regex para formatos de correo electrónico válidos. Si al menos una dirección de correo electrónico de la columna coincide con el patrón, la tarjeta dispara el siguiente paso del flujo de trabajo, garantizando que el sistema procese la entrada válida.
 
 Al usar la tarjeta "Regex Pattern Matching", las organizaciones pueden automatizar flujos de trabajo basados en validaciones dinámicas basadas en patrones, agilizando los procesos y garantizando que solo las entradas pertinentes disparen acciones adicionales.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

@@ -44,3 +44,5 @@ La conciliación de la orden de compra debería ejecutarse antes de esta tarjeta
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Purchase Order Line Value» incorpora los datos de las líneas de orden de compra al flujo de trabajo como una condición sencilla. Permite que un flujo de trabajo reaccione a cómo se pidieron los bienes, incluso cuando esa información no aparece en el propio documento.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

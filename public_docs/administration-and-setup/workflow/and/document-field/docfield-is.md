@@ -128,3 +128,5 @@ La tarjeta comprueba un único campo del documento frente a un valor, una lista 
 **Resultado esperado y contraejemplo:** Un valor de `1200` cumple la condición. `1000` y `900` no la cumplen: el operador `>` exige un valor estrictamente mayor que `1000`.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

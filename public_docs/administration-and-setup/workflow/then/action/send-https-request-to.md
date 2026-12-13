@@ -51,3 +51,5 @@ La tarjeta de flujo de trabajo **"Send HTTPS Request"** permite a los usuarios e
 ## Conclusión:
 
 La tarjeta de flujo de trabajo **"Send HTTPS Request"** simplifica la integración de API al permitir a los usuarios realizar solicitudes personalizadas a servicios externos directamente desde sus flujos de trabajo. Al automatizar el proceso de envío de solicitudes HTTPS y la gestión de las respuestas, esta tarjeta mejora la flexibilidad y la funcionalidad del flujo de trabajo.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

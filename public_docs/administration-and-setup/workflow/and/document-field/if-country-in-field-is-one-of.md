@@ -34,3 +34,5 @@ Los nombres de países mostrados como código son valores de entrada fijos para 
 Gestione por separado los campos ausentes y los valores de país vacíos; pueden devolver un resultado de datos faltantes en lugar de una falta de coincidencia normal.
 
 La revisión del código fuente de la versión de desarrollo del 22 de octubre de 2026 muestra un error de conversión para entradas ISO como `DE` y `DEU`. Por eso, estos ejemplos utilizan nombres de países completos. Compruebe por separado el tratamiento de códigos ISO en su versión instalada.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

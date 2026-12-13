@@ -103,3 +103,5 @@ Una vez hecho esto, pulse el botón PROCESS y se activarán los BOD. Aparecerá 
 Si el proceso se ha completado correctamente, las tablas de proveedores (Supplier) y órdenes de compra (Purchase Order) deberían estar disponibles en Settings → Master Data Lookup.
 
 \\
+
+**Guías relacionadas** · [LN](../README.md) · [Asignación de campos](../../field-mappings.md)

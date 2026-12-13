@@ -6,6 +6,8 @@ description: Encuentre los ajustes de DocBits con Claude y entienda qué efecto 
 
 Empiece por la tarea que necesita realizar, incluso cuando no conozca el nombre del ajuste. Pida a Claude que encuentre la configuración relevante y explique su valor actual.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [Abrir el reproductor de vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

@@ -27,3 +27,5 @@ La comunicación con nuestros servidores se realiza únicamente mediante HTTPS. 
 La flexibilidad es clave, y ofrecemos tanto soluciones en la nube como en las instalaciones. Con nuestra opción en las instalaciones, no es necesario abrir ningún puerto, asegurando que la seguridad de su red permanezca intacta. Ya sea que esté en la nube o manteniendo las cosas internas, lo tenemos cubierto.
 
 <figure><img src="../.gitbook/assets/inforInfrastructure3.webp" alt=""><figcaption></figcaption></figure>
+
+**Guías relacionadas** · [Conectar DocBits con Infor SSO](../advanced-functions-and-tools/course/connect-docbits-with-infor-sso.md) · [Infraestructura](../administration-and-setup/settings/infrastructure.md)

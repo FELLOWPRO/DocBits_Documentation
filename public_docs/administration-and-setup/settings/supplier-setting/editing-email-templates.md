@@ -81,3 +81,5 @@ Al definir correctamente el \{{magic\_link\}} en sus plantillas de correo electr
 
 
 Esta documentación ofrece instrucciones paso a paso para que los administradores definan y utilicen el \{{magic\_link\}} en las plantillas de correo electrónico, de modo que los correos sean funcionales y visualmente atractivos.
+
+**Guías relacionadas** · [Configuración del Proveedor](README.md)

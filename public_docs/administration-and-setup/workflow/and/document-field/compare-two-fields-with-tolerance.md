@@ -60,3 +60,5 @@ La tarjeta de flujo de trabajo "Compare Two Fields with Tolerance" es una herram
 **Resultado esperado y contraejemplo:** La diferencia es `3`, por lo que está dentro de la tolerancia. Con `110` y `100`, la diferencia es `10` y la condición de igualdad con tolerancia falla.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

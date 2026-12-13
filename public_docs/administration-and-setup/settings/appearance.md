@@ -31,7 +31,7 @@ Debajo de la cabecera, la página muestra estas tarjetas, de arriba abajo. En pa
 
 Un único **Guardar** cubre todas las tarjetas. No hay un guardado independiente para el Color de la aplicación.
 
-<figure><img src="../.gitbook/assets/appearance-page-20261207-es.png" alt="Página Apariencia con la barra de cabecera, las tarjetas Plantillas, Color de la aplicación, General y Bandera y el panel Vista previa"><figcaption><p>La página Apariencia: barra de cabecera con Importar JSON, Exportar, Restablecer tema y Guardar, las tarjetas a la izquierda y la Vista previa a la derecha.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-page-20261207-es.png" alt="Página Apariencia con la barra de cabecera, las tarjetas Plantillas, Color de la aplicación, General y Bandera y el panel Vista previa"><figcaption><p>La página Apariencia: barra de cabecera con Importar JSON, Exportar, Restablecer tema y Guardar, las tarjetas a la izquierda y la Vista previa a la derecha.</p></figcaption></figure>
 
 {% hint style="warning" %}
 **Organisation themes are not available for this organisation.** Si la página muestra este aviso, el servicio de temas no responde para su organización, lo que ocurre cuando la organización no está en el [canal de publicación](global-settings/company-information/README.md) Nova. Entonces quedan desactivados aplicar plantillas, guardar y restablecer el tema, y sigue activo el tema predeterminado de DocBits. La tarjeta Color de la aplicación sigue funcionando y se puede guardar.
@@ -41,7 +41,7 @@ Un único **Guardar** cubre todas las tarjetas. No hay un guardado independiente
 
 Cada color tiene una muestra (haga clic en ella para abrir el selector de color del navegador) y un campo hexadecimal junto a ella en el que puede escribir o pegar. Deje un color vacío para mantener el valor predeterminado de DocBits para ese color: el campo muestra el valor predeterminado como texto de marcador y la muestra tiene un borde discontinuo mientras está vacía. El botón de borrar situado junto a un campo lo vacía de nuevo. Cambie entre las pestañas **Light** / **Dark** para ajustar el otro modo; un color que no establezca para el modo oscuro conserva su propio valor predeterminado de DocBits para oscuro y no copia el valor claro.
 
-<figure><img src="../.gitbook/assets/appearance-colours-dark-20261207-es.png" alt="Tarjeta Bandera en la pestaña Oscuro junto a la Vista previa"><figcaption><p>La tarjeta de colores (Bandera) en la pestaña Oscuro. La Vista previa muestra el resultado en modo oscuro.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-colours-dark-20261207-es.png" alt="Tarjeta Bandera en la pestaña Oscuro junto a la Vista previa"><figcaption><p>La tarjeta de colores (Bandera) en la pestaña Oscuro. La Vista previa muestra el resultado en modo oscuro.</p></figcaption></figure>
 
 {% hint style="info" %}
 Los colores se introducen en hexadecimal: `#rrggbb` o `#rrggbbaa` (con alfa). No se aceptan nombres ni valores `rgb()`, aunque el mensaje de error del campo mencione `rgb()`.
@@ -64,7 +64,7 @@ Para un token de diseño que los controles anteriores no ofrecen directamente (p
 
 Una anulación por línea, `--token: value`, como máximo 100 líneas y con valores de hasta 64 caracteres. Una línea no válida (sintaxis incorrecta, token duplicado, token desconocido, token que no se puede personalizar, valor prohibido o demasiado largo, o un valor que no encaja con lo que el token espera) se muestra como error bajo la caja. **Mientras alguna línea no sea válida, el tema no se puede guardar ni exportar**: corrija o elimine primero la línea. Entretanto, un Color de la aplicación modificado sí se puede guardar.
 
-<figure><img src="../.gitbook/assets/appearance-overrides-error-20261207-es.png" alt="Campo Anulaciones avanzadas con una línea no válida, el mensaje de error y el botón Guardar desactivado"><figcaption><p>Una línea de anulación no válida muestra un error y mantiene Guardar desactivado.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-overrides-error-20261207-es.png" alt="Campo Anulaciones avanzadas con una línea no válida, el mensaje de error y el botón Guardar desactivado"><figcaption><p>Una línea de anulación no válida muestra un error y mantiene Guardar desactivado.</p></figcaption></figure>
 
 ## Vista previa
 
@@ -76,7 +76,7 @@ La única excepción es el **Color de la aplicación**: mientras escribe o elige
 
 * **Guardar** escribe el Color de la aplicación y el tema para toda la organización. Está desactivado hasta que algo ha cambiado. La parte del tema solo se guarda cuando es válida y los temas de organización están disponibles. Tras un guardado correcto, todos ven el cambio después de su siguiente carga de página.
 * **Restablecer tema** pide confirmación («¿Eliminar el tema de la organización y volver al aspecto predeterminado?») y después elimina el tema guardado de la organización y devuelve a todos al tema predeterminado de DocBits. **No** cambia el Color de la aplicación; para ello use el botón **Reset** de la tarjeta Color de la aplicación. Un restablecimiento no se puede deshacer desde la página: los colores tienen que volver a introducirse o reimportarse.
-<figure><img src="../.gitbook/assets/appearance-reset-dialog-20261207-es.png" alt="Diálogo de confirmación para eliminar el tema de la organización"><figcaption><p>El diálogo de confirmación de Restablecer tema. Cancelar deja intacto el tema guardado.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/appearance-reset-dialog-20261207-es.png" alt="Diálogo de confirmación para eliminar el tema de la organización"><figcaption><p>El diálogo de confirmación de Restablecer tema. Cancelar deja intacto el tema guardado.</p></figcaption></figure>
 
 * Un guardado o restablecimiento que falla muestra el problema encima del editor y deja la página como estaba.
 

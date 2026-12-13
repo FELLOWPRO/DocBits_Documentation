@@ -72,3 +72,5 @@ La tarjeta de flujo de trabajo "Assign Document to Procurement Group and Create 
 **Resultado esperado y contraejemplo:** El objetivo de adquisición configurado recibe la asignación y la tarea/notificación documentadas. Verifique ambos y sus prioridades en el resultado.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

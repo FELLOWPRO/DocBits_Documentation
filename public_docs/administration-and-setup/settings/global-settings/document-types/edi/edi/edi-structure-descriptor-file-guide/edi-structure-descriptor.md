@@ -84,3 +84,5 @@ Cada clave de primer nivel es un grupo de segmentos. `fields` enumera los segmen
     }
 }
 ```
+
+**Guías relacionadas** · [Guía del Archivo de Descriptores de Estructura EDI](README.md)

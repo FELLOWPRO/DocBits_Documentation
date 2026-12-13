@@ -54,3 +54,5 @@ La tarjeta de flujo de trabajo "Compare Two Fields" es una herramienta esencial 
 **Resultado esperado y contraejemplo:** Los valores `PO-DEMO-001` y `PO-DEMO-001` pasan. Un segundo valor de `PO-DEMO-002` falla.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md) · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md)

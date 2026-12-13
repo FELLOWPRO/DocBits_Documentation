@@ -39,3 +39,5 @@ En términos más simples, a medida que aumenta el número de documentos pendien
 **Cuándo se Restablece el Contador**
 
 El contador de documentos pendientes se restablece a cero si ha pasado más del intervalo de restablecimiento (**1500** segundos) desde la última actualización. Este mecanismo asegura que ningún cliente pueda acumular documentos pendientes indefinidamente y acaparar los recursos del sistema. Al restablecer periódicamente el contador, garantizamos que cada cliente obtenga una parte justa del tiempo de procesamiento.
+
+**Guías relacionadas** · [Estado del documento](dashboard/document-status.md)

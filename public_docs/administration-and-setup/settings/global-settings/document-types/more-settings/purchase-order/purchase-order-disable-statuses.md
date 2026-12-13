@@ -28,7 +28,7 @@ En la [pantalla de conciliación de órdenes de compra](../../../../../../end-us
 1. Haga clic en el campo **PO disable statuses** para abrir los estados disponibles.
 2. Marque las casillas de los estados que su proceso excluye de la conciliación. Desmarque una casilla para quitar ese estado de la selección.
 
-<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Selector PO disable statuses con las once casillas de estado y el botón Apply"><figcaption><p>Los estados disponibles con una casilla cada uno, y el botón Apply.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/po-disable-statuses-options-native-en-20261102.png" alt="Selector PO disable statuses con las once casillas de estado y el botón Apply"><figcaption><p><em>Imagen · inglés</em> — Los estados disponibles con una casilla cada uno, y el botón Apply.</p></figcaption></figure>
 
 3. Haga clic en **Aplicar** para guardar la selección para este tipo de documento. Abrir el selector por sí solo no guarda ningún cambio.
 

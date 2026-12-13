@@ -84,3 +84,5 @@ La tabla `public.ephesoft_po_matching` está diseñada para almacenar y gestiona
 * **Significado**: Indicador que señala si el registro está marcado como eliminado.
 * **Función**: Campo técnico para la eliminación lógica.
 * **Contenido típico**: Booleano, `true` si el registro está eliminado, `false` en caso contrario.
+
+**Guías relacionadas** · [Línea de la orden de compra](purchase-order-line.md) · [Acceso SQL](README.md)

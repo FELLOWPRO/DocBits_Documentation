@@ -42,7 +42,7 @@ Las reglas de tabla guardadas adecuadas pueden determinar la extracción de la t
 
 La guía de diagnóstico [¿Qué ruta de extracción se utilizó?](../../../../overview-and-basics/faq/document-processing/which-extraction-path-was-used.md) explica pestañas, identificadores de origen y protocolos. La página [AI model](ai-model.md) explica el estándar de la organización y las anulaciones relacionadas con la plantilla.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Clasificación y extracción con General, Classification Rules y AI Models, además de Document Splitting y Document Processing"><figcaption><p>General contiene los ajustes de procesamiento. AI Models es visible aquí porque el módulo está habilitado; sus modelos de clasificación personalizados son independientes del selector de nivel de extracción.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-general-overview-en-20261030.png" alt="Clasificación y extracción con General, Classification Rules y AI Models, además de Document Splitting y Document Processing"><figcaption><p><em>Imagen · inglés</em> — General contiene los ajustes de procesamiento. AI Models es visible aquí porque el módulo está habilitado; sus modelos de clasificación personalizados son independientes del selector de nivel de extracción.</p></figcaption></figure>
 
 {% hint style="warning" %}
 Los ajustes de aquí se aplican a toda la organización y a los documentos que se procesen después. Reinicie un documento para volver a extraerlo con un ajuste modificado.
@@ -59,7 +59,7 @@ La pestaña **General** agrupa los ajustes en secciones plegables. La mayoría d
 * **Do not split uploaded documents** – el valor predeterminado; el documento se procesa como un solo archivo.
 * **Split by Barcode/QR-Code** – el documento se divide en cada código de barras detectado.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la división por código de barras y código QR, los tipos de código de barras seleccionados y el campo Barcode Pattern oculto"><figcaption><p>Revise el método de división y los tipos de código de barras antes de cambiarlos.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-splitting-en-20261030.png" alt="Document Splitting con la división por código de barras y código QR, los tipos de código de barras seleccionados y el campo Barcode Pattern oculto"><figcaption><p><em>Imagen · inglés</em> — Revise el método de división y los tipos de código de barras antes de cambiarlos.</p></figcaption></figure>
 
 Cuando se selecciona **Split by Barcode/QR-Code**, aparecen dos campos más:
 
@@ -74,7 +74,7 @@ Tras una división correcta, el documento principal se elimina y las páginas co
 
 **Pages to process** limita cuántas páginas se someten a OCR, se clasifican y se extraen por documento.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing con Pages to process ajustado a 10 y la explicación de que las páginas posteriores permanecen almacenadas y son de solo lectura"><figcaption><p>Este ejemplo tiene un límite de 10 páginas procesadas. El campo explica que vacío o 0 significa todas las páginas; el valor mostrado no se ha modificado.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-document-processing-en-20261030.png" alt="Document Processing con Pages to process ajustado a 10 y la explicación de que las páginas posteriores permanecen almacenadas y son de solo lectura"><figcaption><p><em>Imagen · inglés</em> — Este ejemplo tiene un límite de 10 páginas procesadas. El campo explica que vacío o 0 significa todas las páginas; el valor mostrado no se ha modificado.</p></figcaption></figure>
 
 * Vacío o **0** significa que se procesan todas las páginas.
 * Un número *N* limita el OCR, la clasificación y la extracción a las primeras *N* páginas. El documento completo se sigue almacenando, mostrando y exportando; las páginas que superan el límite se muestran en modo de solo lectura.
@@ -83,7 +83,7 @@ Tras una división correcta, el documento principal se elimina y las páginas co
 
 Dos interruptores controlan cómo se comparan los importes con los datos maestros y los pedidos.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting con Allow Rounding During Amount Comparison y Require Exact Match for Amount Comparison"><figcaption><p>Los dos interruptores de comparación de importes aparecen desactivados en este ejemplo. Inspeccione la política prevista antes de cambiar cualquiera de los dos.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-amount-formatting-en-20261030.png" alt="Amount Formatting con Allow Rounding During Amount Comparison y Require Exact Match for Amount Comparison"><figcaption><p><em>Imagen · inglés</em> — Los dos interruptores de comparación de importes aparecen desactivados en este ejemplo. Inspeccione la política prevista antes de cambiar cualquiera de los dos.</p></figcaption></figure>
 
 | Allow Rounding | Require Exact Match | Diferencia permitida al comparar importes |
 | --- | --- | --- |
@@ -106,7 +106,7 @@ Solo uno de los dos interruptores puede estar activo a la vez; activar uno desac
 
 Puede extraer tablas de los documentos activando **Table Extraction** o **AI Table Extraction**. Una tabla entrenada (ya sea basada en IA o manual) siempre está vinculada a un proveedor concreto.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controles de extracción para la extracción de tablas por reglas y por IA, el modo de visión, la extracción estructurada, los campos ocultos y el selector de modelo de IA"><figcaption><p>El selector de nivel de extracción está dentro de General → Extraction.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-table-extraction-en-20261030.png" alt="Controles de extracción para la extracción de tablas por reglas y por IA, el modo de visión, la extracción estructurada, los campos ocultos y el selector de modelo de IA"><figcaption><p><em>Imagen · inglés</em> — El selector de nivel de extracción está dentro de General → Extraction.</p></figcaption></figure>
 
 **Table Extraction:** activa la extracción de tablas basada en reglas. Las tablas se entrenan por proveedor en la pantalla de validación (*Go to table extraction view*).\
 Más información sobre el entrenamiento [aquí](../../../setup/document-training/training-line-fields-table-training/defining-tables-and-columns.md).
@@ -120,7 +120,7 @@ Más información sobre el entrenamiento [aquí](../../../setup/document-trainin
 * **Hybrid (text and images)** – la capa de texto y la imagen de la página se combinan en la misma solicitud.
 * **Auto (decided per document)** – DocBits elige la entrada de solo texto o híbrida para cada documento.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Desplegable Vision actual en inglés con Off (text only), Images only, Hybrid (text and images) y Auto (decided per document)"><figcaption><p>Los cuatro modos de entrada.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-3-four-vision-options-en-20261031.png" alt="Desplegable Vision actual en inglés con Off (text only), Images only, Hybrid (text and images) y Auto (decided per document)"><figcaption><p><em>Imagen · inglés</em> — Los cuatro modos de entrada.</p></figcaption></figure>
 
 **Use Structured Extraction (AI):** el interruptor establece el valor predeterminado de salida estructurada de la organización. Las columnas solicitadas dependen de la selección de tres estados de Use AI; las anulaciones de plantilla y el entrenamiento del proveedor también influyen. Lea la [guía completa de configuración, vista previa y ejemplo](../../../../end-user-and-partner-section/end-user-section/ai-table/structured-output.md) para Structured Output para tablas.
 
@@ -194,7 +194,7 @@ Notas:
 
 La lista de versiones de **ZUGFeRD** compatibles se encuentra [aquí](../../global-settings/document-types/edi/zugferd/README.md).
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document con el interruptor Process Unsupported ZUGFeRD PDF"><figcaption><p>Electronic Document contiene la opción para PDF ZUGFeRD no compatibles. Su estado mostrado es un ajuste existente; no se realizó ningún procesamiento de documentos para esta captura.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-electronic-document-en-20261030.png" alt="Electronic Document con el interruptor Process Unsupported ZUGFeRD PDF"><figcaption><p><em>Imagen · inglés</em> — Electronic Document contiene la opción para PDF ZUGFeRD no compatibles. Su estado mostrado es un ajuste existente; no se realizó ningún procesamiento de documentos para esta captura.</p></figcaption></figure>
 
 ## Classification Rules
 
@@ -202,7 +202,7 @@ La pestaña **Classification Rules** lista las reglas que asignan un tipo de doc
 
 Cambie a la pestaña haciendo clic en **Classification Rules** en la parte superior de la página.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add y las cabeceras de la tabla de reglas"><figcaption><p>Busque reglas existentes o elija Add para preparar una regla.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rules-list-en-20261030.png" alt="Classification Rules con Search by column, Add y las cabeceras de la tabla de reglas"><figcaption><p><em>Imagen · inglés</em> — Busque reglas existentes o elija Add para preparar una regla.</p></figcaption></figure>
 
 La tabla tiene una fila por regla con estas columnas:
 
@@ -219,7 +219,7 @@ El campo de búsqueda situado encima de la tabla filtra todas las columnas, incl
 
 1.  Haga clic en **Add** encima de la tabla.
 
-    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Diálogo Configure classification Rule vacío con Pattern, Show help, Type, organización, tipo de documento, Cancel y Save"><figcaption><p>Add abre este formulario de regla vacío.</p></figcaption></figure>
+    <figure><img src="../../../../.gitbook/assets/dbdc-193-rule-add-en-20261030.png" alt="Diálogo Configure classification Rule vacío con Pattern, Show help, Type, organización, tipo de documento, Cancel y Save"><figcaption><p><em>Imagen · inglés</em> — Add abre este formulario de regla vacío.</p></figcaption></figure>
 2. Rellene los campos:
    * **Pattern** (obligatorio) – la regex que busca la regla.
    * **Type** (obligatorio) – **Barcode** o **E-Mail**. Esto decide contra qué nombre de origen se compara el patrón.
@@ -237,7 +237,7 @@ El interruptor **Show help** situado debajo del campo de patrón abre una refere
 * **O365** – `Shared Email + Folder › Shared Email › Folder › Email › Id`
 * **Gmail** – `Email + Folder › Folder › Email › Id`
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Ayuda del patrón con los formatos de nombre de origen de O365 y Gmail, ejemplos de expresiones regulares y consejos de coincidencia"><figcaption><p>Show help explica contra qué nombre de origen se compara la regex. La referencia y los ejemplos se muestran sin introducir ni guardar ninguna regla.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-rule-pattern-help-en-20261030.png" alt="Ayuda del patrón con los formatos de nombre de origen de O365 y Gmail, ejemplos de expresiones regulares y consejos de coincidencia"><figcaption><p><em>Imagen · inglés</em> — Show help explica contra qué nombre de origen se compara la regex. La referencia y los ejemplos se muestran sin introducir ni guardar ninguna regla.</p></figcaption></figure>
 
 Ejemplos incluidos en el panel:
 
@@ -268,7 +268,7 @@ La regla se elimina de la lista de inmediato. Eliminar una regla no cambia los d
 
 La pestaña **AI Models** muestra los modelos entrenados a medida disponibles para la clasificación de documentos y sus etiquetas. Solo aparece cuando el módulo de modelos y etiquetas está habilitado para su organización.
 
-<figure><img src="../../../../.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Pestaña AI Models seleccionada con No Record Found en la organización actual"><figcaption><p>AI Models es una pestaña opcional para modelos de clasificación personalizados y etiquetas. En esta organización su lectura correcta de la lista no devolvió modelos; esto no describe el ajuste de nivel de extracción.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-193-ai-models-empty-en-20261030.png" alt="Pestaña AI Models seleccionada con No Record Found en la organización actual"><figcaption><p><em>Imagen · inglés</em> — AI Models es una pestaña opcional para modelos de clasificación personalizados y etiquetas. En esta organización su lectura correcta de la lista no devolvió modelos; esto no describe el ajuste de nivel de extracción.</p></figcaption></figure>
 
 Si no hay ningún modelo personalizado disponible para la organización, la pestaña muestra *No Record Found!*.
 

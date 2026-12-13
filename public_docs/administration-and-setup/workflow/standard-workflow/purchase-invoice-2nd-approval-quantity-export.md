@@ -24,3 +24,5 @@ Este título indica que la regla está configurada para gestionar la segunda fas
 * **Mejorar el cumplimiento y la supervisión**: Exigir una segunda aprobación para la verificación de cantidades añade una capa adicional de supervisión, crucial para el cumplimiento de las políticas y controles financieros.
 
 Esta regla es un claro ejemplo de cómo la automatización de flujos de trabajo puede utilizarse eficazmente para garantizar un tratamiento preciso y eficiente de los documentos financieros dentro de una organización, especialmente en el contexto de los procesos de compra que implican grandes volúmenes de transacciones que requieren una validación meticulosa.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

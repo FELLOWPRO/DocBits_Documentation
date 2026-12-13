@@ -30,7 +30,7 @@ Los layouts basados en reglas los activa **por tipo de documento** un **administ
 2. Haga clic en el icono de **settings** (engranaje) de la tarjeta del tipo de documento.
 3. Abra **Manage Layouts** y active el interruptor.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="La sección Manage Layouts en los ajustes adicionales de un tipo de documento, con el subtítulo Enable Layout Management y el interruptor Manage Layouts activado."><figcaption><p>El interruptor Manage Layouts en los ajustes adicionales de un tipo de documento</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-manage-layouts-toggle-en-20261102.png" alt="La sección Manage Layouts en los ajustes adicionales de un tipo de documento, con el subtítulo Enable Layout Management y el interruptor Manage Layouts activado."><figcaption><p><em>Imagen · inglés</em> — El interruptor Manage Layouts en los ajustes adicionales de un tipo de documento</p></figcaption></figure>
 
 El enlace **Layouts** de la tarjeta del tipo de documento abre siempre **Layouts & Selection Rules**. Lo que cambia el interruptor es cómo se elige el layout y cómo se abre: con **Manage Layouts** activado, las [reglas de selección](#cómo-se-elige-un-layout) eligen el layout y los layouts se abren en el creador basado en reglas; con él desactivado, la página solo muestra los layouts, estos se abren en el creador basado en el origen ([Origin Layouts](../../../../setup/document-types/origin-layouts.md)) y el origen del documento elige el layout. La pestaña **Selection rules** sigue visible en ambos casos.
 
@@ -41,7 +41,7 @@ DocBits convierte sus layouts existentes basados en el origen en reglas, una sol
 * El layout del origen **DEFAULT** pasa a ser el **layout predeterminado** (el de reserva).
 * Cada layout de un origen concreto pasa a ser una regla **"Layout for XX"** con la condición _Document Origin is XX_, que apunta a ese layout. Estas reglas reciben prioridades en pasos de 10 (por ejemplo 2000, 2010, 2020 …), de modo que puede colocar sus propias reglas antes, entre o después de ellas.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="La parte inferior de la lista de reglas de selección: las últimas reglas de origen Layout for UY y Layout for VN, seguidas de la fila FALLBACK Default layout marcada como is_default, que se usa cuando ninguna regla anterior coincide."><figcaption><p>Las reglas de origen creadas al activar, seguidas del layout predeterminado (FALLBACK)</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-default-layout-row-en-20261102.png" alt="La parte inferior de la lista de reglas de selección: las últimas reglas de origen Layout for UY y Layout for VN, seguidas de la fila FALLBACK Default layout marcada como is_default, que se usa cuando ninguna regla anterior coincide."><figcaption><p><em>Imagen · inglés</em> — Las reglas de origen creadas al activar, seguidas del layout predeterminado (FALLBACK)</p></figcaption></figure>
 
 No se elimina ni se modifica nada en los propios layouts. Por tanto, justo después de la activación cada documento recibe exactamente el layout que recibía antes. El comportamiento solo cambia cuando usted añade o modifica reglas.
 
@@ -49,7 +49,7 @@ No se elimina ni se modifica nada en los propios layouts. Por tanto, justo despu
 
 ## La pantalla Layouts & Selection Rules
 
-<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="La pestaña Layouts de Layouts & Selection Rules para el tipo de documento INVOICE: las pestañas de pantalla Field Validation, Approval, Reject y Review, el filtro All, My layouts y System, el botón New layout y tarjetas de layout con Edit, Clone y Delete."><figcaption><p>La pestaña Layouts: cada layout del tipo de documento como una tarjeta</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-layouts-overview-en-20261102.png" alt="La pestaña Layouts de Layouts & Selection Rules para el tipo de documento INVOICE: las pestañas de pantalla Field Validation, Approval, Reject y Review, el filtro All, My layouts y System, el botón New layout y tarjetas de layout con Edit, Clone y Delete."><figcaption><p><em>Imagen · inglés</em> — La pestaña Layouts: cada layout del tipo de documento como una tarjeta</p></figcaption></figure>
 
 * **Layouts / Selection rules** (en la cabecera de la página) alternan entre la lista de layouts y la lista de reglas. Los números indican cuántos hay.
 * **Field Validation / Approval / Reject / Review** cambian la **pantalla**. Cada pantalla tiene sus propios layouts, sus propias reglas y su propio layout predeterminado: una regla de Approval nunca cambia la pantalla de validación.
@@ -97,7 +97,7 @@ El layout se elige siempre a partir de los valores **actuales** del documento. S
 
 ## Gestionar las reglas de selección
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="La pestaña Selection rules de la pantalla Field Validation: una tabla con las columnas Priority, Rule y condiciones, Target layout, Source y Active, la primera fila marcada como FIRST, tiradores de arrastre a la izquierda y un menú de tres puntos en cada fila."><figcaption><p>La pestaña Selection rules de la pantalla Field Validation</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rules-list-en-20261102.png" alt="La pestaña Selection rules de la pantalla Field Validation: una tabla con las columnas Priority, Rule y condiciones, Target layout, Source y Active, la primera fila marcada como FIRST, tiradores de arrastre a la izquierda y un menú de tres puntos en cada fila."><figcaption><p><em>Imagen · inglés</em> — La pestaña Selection rules de la pantalla Field Validation</p></figcaption></figure>
 
 Cada fila muestra la **prioridad** (la primera fila está marcada como **FIRST**), el **nombre y la clave de la regla** con sus **condiciones**, el **layout de destino**, la insignia de **origen** y un interruptor **Active**.
 
@@ -130,7 +130,7 @@ Para usar otro layout de reserva, cree una regla **sin ninguna condición** y as
 
 Haga clic en **New rule** en la pestaña Selection rules de la pantalla que desea cambiar.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="El editor de reglas de selección de layout para una factura: la frase resumen en la parte superior, después Step 1 Scope and priority con Rule name, Rule key, Document Type, Layout Type, Priority y una casilla Log execution, Step 2 Applies when con la condición Document Origin is AR y los botones Add Condition y Add nested group, Step 3 Target layout con el Field Validation Layout (AR) seleccionado, y el panel de vista previa en vivo a la derecha con Sample document, matched_by, Resolved layout, Priority hit y watched_fields."><figcaption><p>El editor de reglas: ámbito y prioridad, las condiciones, el layout de destino y la vista previa en vivo de lo que haría la regla.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-en-20261104.png" alt="El editor de reglas de selección de layout para una factura: la frase resumen en la parte superior, después Step 1 Scope and priority con Rule name, Rule key, Document Type, Layout Type, Priority y una casilla Log execution, Step 2 Applies when con la condición Document Origin is AR y los botones Add Condition y Add nested group, Step 3 Target layout con el Field Validation Layout (AR) seleccionado, y el panel de vista previa en vivo a la derecha con Sample document, matched_by, Resolved layout, Priority hit y watched_fields."><figcaption><p><em>Imagen · inglés</em> — El editor de reglas: ámbito y prioridad, las condiciones, el layout de destino y la vista previa en vivo de lo que haría la regla.</p></figcaption></figure>
 
 La frase de la parte superior resume la regla a medida que la construye: "When doc.doc_origin = AR, an INVOICE document gets the origin-ar layout for Field validation. Checked at priority 0 — the first matching rule wins."
 
@@ -196,7 +196,7 @@ Pantalla **Approval** · prioridad **10** · _Total Amount greater than 10000_ �
 
 Pantalla **Approval** · prioridad **5** · _Document Status is Pending second approval_ · destino _Second Approval Layout_. Los documentos en la primera fase de aprobación no coinciden y reciben el layout predeterminado de Approval.
 
-<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Una regla de selección de Approval en el editor: Rule name Layout for DE, prioridad 2000, las condiciones Document Status is Pending second approval y Document Origin is Deutsch, el layout de destino Second Approval Layout (DE) y la vista previa en vivo que muestra el documento de muestra, matched_by rule, el layout resuelto y priority hit 2000."><figcaption><p>Una regla de Approval para la segunda fase de aprobación: la vista previa en vivo de la derecha ya muestra que esta regla gana con la prioridad 2000.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/lsr-rule-editor-approval-en-20261104.png" alt="Una regla de selección de Approval en el editor: Rule name Layout for DE, prioridad 2000, las condiciones Document Status is Pending second approval y Document Origin is Deutsch, el layout de destino Second Approval Layout (DE) y la vista previa en vivo que muestra el documento de muestra, matched_by rule, el layout resuelto y priority hit 2000."><figcaption><p><em>Imagen · inglés</em> — Una regla de Approval para la segunda fase de aprobación: la vista previa en vivo de la derecha ya muestra que esta regla gana con la prioridad 2000.</p></figcaption></figure>
 
 ### Una pantalla de rechazo especial para algunos proveedores
 

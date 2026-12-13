@@ -39,9 +39,9 @@ Elimine del CSV las columnas que no correspondan. Revise algunas filas, incluido
 5. Revise **On Conflict**, **Replace All** y **Auto Generate Id** con su administrador antes de cargar. Estas opciones pueden modificar los datos importados existentes. **Cancel** cierra el cuadro de diálogo sin importar; **Upload** inicia la importación una vez comprobados el CSV y las opciones.
 6. Tras la importación, abra la nueva entrada en **Imported** y confirme que se ven los códigos y las descripciones de elementos de costo esperados.
 
-<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Pantalla actual de DocBits Lookup Master Data en inglés con el grupo Imported y su botón más"><figcaption><p>El botón más junto a Imported abre el cuadro de diálogo de carga de CSV.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="Pantalla actual de DocBits Lookup Master Data en inglés con el grupo Imported y su botón más"><figcaption><p><em>Imagen · inglés</em> — El botón más junto a Imported abre el cuadro de diálogo de carga de CSV.</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Cuadro de diálogo actual Upload CSV en inglés con Data Type, File, Delimiter, On Conflict, Replace All y Auto Generate Id"><figcaption><p>Haga coincidir el delimitador con su archivo y revise las opciones de reemplazo antes de cargar.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="Cuadro de diálogo actual Upload CSV en inglés con Data Type, File, Delimiter, On Conflict, Replace All y Auto Generate Id"><figcaption><p><em>Imagen · inglés</em> — Haga coincidir el delimitador con su archivo y revise las opciones de reemplazo antes de cargar.</p></figcaption></figure>
 
 ## 4. Comprobar el ajuste de extracción
 
@@ -50,3 +50,5 @@ Abra **Settings → Document Processing → Classification and Extraction → Ex
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="Pantalla actual de DocBits Classification and Extraction, sección Extraction, con el ajuste Table extraction for costing element"><figcaption><p>El ajuste se encuentra en la sección Extraction de Classification and Extraction.</p></figcaption></figure>
 
 Las capturas de Sandbox de los cuadros de diálogo Lookup Master Data y Upload CSV muestran los controles actuales en la organización sintética **DocBits Documentation Test A**. Durante la preparación de esta guía no se cargó ninguna exportación de M3 ni ningún CSV, por lo que el resultado de la importación debe comprobarse en su propio entorno.
+
+**Guías relacionadas** · [M3](README.md) · [Asignación de campos](../field-mappings.md)

@@ -29,3 +29,5 @@ Esta tarjeta es ideal para analistas de datos, equipos de control de calidad o r
 * Un usuario configura la tarjeta para comprobar si los valores de la columna "Current Stock" son **mayores o iguales que (≥)** los valores de la columna "Minimum Stock Level" de la tabla "Inventory". Si todos los valores cumplen esta condición, el flujo de trabajo continúa, confirmando que los niveles de existencias son adecuados.
 
 Al usar la tarjeta "Column Value Comparison", las organizaciones pueden garantizar la coherencia de los datos, mantener los estándares de calidad y validar las relaciones de datos dentro de las tablas.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

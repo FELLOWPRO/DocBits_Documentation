@@ -16,7 +16,7 @@ Para activar el módulo IDM ACL Updater:
 
 La búsqueda de ajustes encuentra la entrada rápidamente: escriba `IDM ACL`.
 
-<figure><img src="../../../../.gitbook/assets/idm-acl-updater-module-en.png" alt="Ajustes de Document Integration con el interruptor IDM ACL Updater activado, el campo ION-Mapping File y la tabla de asignaciones de ACL"><figcaption><p>El módulo está en la sección Document Type de Document Integration. Una vez activado, aparecen el campo ION-Mapping File y la tabla de asignaciones.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/idm-acl-updater-module-en.png" alt="Ajustes de Document Integration con el interruptor IDM ACL Updater activado, el campo ION-Mapping File y la tabla de asignaciones de ACL"><figcaption><p><em>Imagen · inglés</em> — El módulo está en la sección Document Type de Document Integration. Una vez activado, aparecen el campo ION-Mapping File y la tabla de asignaciones.</p></figcaption></figure>
 
 ### Añadir información de ACL
 
@@ -34,4 +34,6 @@ Seleccione **Save** para guardar la asignación o **Cancel** para cerrar el cuad
 Una asignación incorrecta da a los documentos exportados los derechos de acceso equivocados en Infor IDM. Pruebe primero una asignación con un tipo de documento no crítico.
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Cuadro de diálogo Add IDM ACL Mapping con los campos IDM Document Type, Current IDM ACL status y New IDM ACL status, y los botones Cancel y Save"><figcaption><p>Una nueva asignación se introduce en el cuadro de diálogo Add IDM ACL Mapping.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Cuadro de diálogo Add IDM ACL Mapping con los campos IDM Document Type, Current IDM ACL status y New IDM ACL status, y los botones Cancel y Save"><figcaption><p><em>Imagen · inglés</em> — Una nueva asignación se introduce en el cuadro de diálogo Add IDM ACL Mapping.</p></figcaption></figure>
+
+**Guías relacionadas** · [Módulo](README.md)

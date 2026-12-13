@@ -481,3 +481,5 @@ Las listas siguientes muestran, para cada elemento de origen, el destino en el X
   * **Puede aparecer varias veces**: No.
 
 </details>
+
+**Guías relacionadas** · [Peppol BIS Billing 3.0](README.md)

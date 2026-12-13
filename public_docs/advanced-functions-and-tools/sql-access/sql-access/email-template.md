@@ -112,3 +112,5 @@ La tabla `public.email_template` está diseñada para almacenar las plantillas d
 - **Contenido típico**: Cadenas que indican el tipo de documento.
 - **Nota**: Podría estar relacionado con el formato o la categoría del contenido del correo electrónico.
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

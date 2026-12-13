@@ -106,3 +106,5 @@ La tabla `public.organisation_document_type` está diseñada para gestionar y al
 - **Nota**: Aporta contexto adicional sobre la estructura de la organización.
 
 ```
+
+**Guías relacionadas** · [Tipo de documento](document-type.md) · [Acceso SQL](README.md)

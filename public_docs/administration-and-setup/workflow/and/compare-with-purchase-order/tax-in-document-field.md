@@ -50,3 +50,5 @@ Esta tarjeta de flujo de trabajo está diseñada para evaluar si el valor de imp
 ## **Conclusión:**
 
 La tarjeta de flujo de trabajo "Tax in Document Field Comparison" garantiza que los valores de impuesto de los documentos se ajusten a los detalles de la orden de compra, permitiendo pequeñas discrepancias según las tolerancias especificadas. Al automatizar esta comprobación, las organizaciones pueden minimizar los errores en los cálculos de impuestos y agilizar los procesos de compras, reduciendo la necesidad de intervención o aprobaciones manuales.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

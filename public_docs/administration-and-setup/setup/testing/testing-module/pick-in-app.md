@@ -49,3 +49,5 @@ La barra permanece y su lista sigue a la página. Seleccione **Seleccionar ahora
 En el modo **Usar la app**, un clic es un clic real: puede guardar, borrar o enviar datos en su organización.
 Vuelva a **Seleccionar ahora** antes de hacer clic en algo que no desea hacer.
 {% endhint %}
+
+**Guías relacionadas** · [Módulo Testing](README.md)

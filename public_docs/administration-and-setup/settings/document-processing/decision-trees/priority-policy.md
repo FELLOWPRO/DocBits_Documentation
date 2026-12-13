@@ -15,3 +15,5 @@ Si el importe total es **1500**, las reglas evaluadas serán:
 * **Regla 5**: Total Amount <= 5000 (coincide)
 
 Dado que la prioridad se aplica en el orden **5, 4, 3, 2, 1**, la regla coincidente de mayor prioridad será la **Regla 5** (**GROUP_5**). El árbol de decisión devolverá **GROUP_5** porque la **Regla 5** tiene la prioridad más alta (prioridad 1).
+
+**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

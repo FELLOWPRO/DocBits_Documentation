@@ -28,3 +28,5 @@ Seleccione el **Tipo de despliegue** adecuado: **NUBE** o **EN LAS INSTALACIONES
 Después de que el administrador valide la ruta de ION, guarde la configuración y pruebe un documento fuera de producción. Compruebe su estado tanto en DocBits como en Infor ION. Un formulario guardado o una entrada en los metadatos no prueban que la exportación haya finalizado correctamente.
 
 Para esta revisión de la documentación se consultaron la lista y el formulario nuevo en español, sin cargar archivos, guardar, activar configuraciones, probar conexiones ni exportar documentos. No se inició sesión en un tenant de Infor ni se configuró un endpoint o flujo de documentos.
+
+**Guías relacionadas** · [Exportación a Infor](README.md)

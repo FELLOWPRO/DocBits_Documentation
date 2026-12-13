@@ -37,3 +37,5 @@ Al igual que **Assign User to Supplier**, la tarjeta no trabaja sobre un documen
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Assign First Decision Table User to Supplier» asigna un contacto responsable a un proveedor según reglas mantenidas en una tabla de decisión. El correo electrónico opcional permite que los usuarios devueltos conozcan de inmediato al proveedor.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

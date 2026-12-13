@@ -8,9 +8,9 @@ Para encontrar la configuración de una factura:
 2. Busque la tarjeta **Invoice** y seleccione su icono de engranaje (**More Settings**).
 3. Abra la sección **Purchase Order** para revisar sus opciones de coincidencia y validación.
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p>La tarjeta Invoice. Use el icono de engranaje para abrir More Settings; los demás controles se aplican al tipo de documento.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226228-invoice-card-en-20261030.png" alt="English Invoice document type card with the More Settings gear at the upper right"><figcaption><p><em>Imagen · inglés</em> — La tarjeta Invoice. Use el icono de engranaje para abrir More Settings; los demás controles se aplican al tipo de documento.</p></figcaption></figure>
 
-<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p>La sección Purchase Order en More Settings, mostrada cerrada. Despliegue su encabezado para ver las opciones.</p></figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/dbdc226-po-section-en-20261030.png" alt="Closed Purchase Order section labelled PO Matching and Validation"><figcaption><p><em>Imagen · inglés</em> — La sección Purchase Order en More Settings, mostrada cerrada. Despliegue su encabezado para ver las opciones.</p></figcaption></figure>
 
 Empiece por las reglas de coincidencia y las tolerancias y después ajuste el comportamiento en torno a la coincidencia y la exportación:
 

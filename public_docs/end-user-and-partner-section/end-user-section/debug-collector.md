@@ -37,3 +37,5 @@ Si desea una copia local de la instantánea, use **Copy Debug Data** para copiar
 
 
 Abra el informe de diagnóstico desde los controles de soporte, describa el problema y revise los datos recopilados antes de compartirlos. El informe reúne evidencias; por sí solo no identifica la causa.
+
+**Guías relacionadas** · [Soporte para usuarios](ressources-and-support/user-support.md)

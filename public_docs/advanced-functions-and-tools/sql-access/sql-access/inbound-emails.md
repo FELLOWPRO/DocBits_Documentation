@@ -105,3 +105,5 @@ La tabla `public.inbound_emails` está diseñada para almacenar y gestionar info
 * **Significado**: Marca de tiempo de cuándo se marcó el registro como eliminado.
 * **Función**: Campo de metadatos.
 * **Contenido típico**: Un valor de fecha y hora que indica el momento de la eliminación, o una fecha predeterminada si no procede, p. ej., `datetime.datetime(2, 1, 1, 11, 0, tzinfo=datetime.timezone.utc)`.
+
+**Guías relacionadas** · [Registro de importación de documentos](document-import-log.md) · [Acceso SQL](README.md)

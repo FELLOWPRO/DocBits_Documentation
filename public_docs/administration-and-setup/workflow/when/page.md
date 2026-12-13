@@ -49,3 +49,5 @@ Esta tarjeta es útil para los administradores de documentos y administradores q
 * Un usuario carga un documento etiquetado como "Nota de Débito". Utilizando el operador "Es", la tarjeta confirma que el tipo de documento es realmente "Nota de Débito", lo que permite que el sistema aplique reglas de procesamiento relevantes y lo categorice adecuadamente.
 
 Al implementar la tarjeta "Tipo de Documento", las organizaciones pueden automatizar la clasificación de documentos, garantizar la consistencia en el manejo de documentos y mejorar la eficiencia de los flujos de trabajo de gestión de documentos.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

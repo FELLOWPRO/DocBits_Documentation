@@ -136,3 +136,5 @@ Cerrar sesión en la **aplicación web de DocBits no desconecta el MCP**: el MCP
 | `401` tras conectar | El token ha caducado y no hay token de actualización (el modo de clave de API nunca se actualiza): vuelva a conectar / inicie sesión de nuevo. |
 | Faltan herramientas | Es posible que su usuario o clave de API no tenga permiso para esas funciones; compruebe su rol en DocBits. |
 | Datos / región incorrectos | Asegúrese de haber utilizado el endpoint de **su** región (UE o EE. UU.). |
+
+**Guías relacionadas** · [DocBits MCP](README.md)

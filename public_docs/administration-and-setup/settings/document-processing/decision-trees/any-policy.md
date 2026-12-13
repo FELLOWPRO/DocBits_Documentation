@@ -31,3 +31,5 @@ Para que **Cualquier** se aplique, todas las reglas coincidentes deben devolver 
 | 3    | Total Amount <= 3000 | GROUP_B     |
 
 Si el importe total es **800**, coinciden las reglas 1 y 2. Ambas devuelven **GROUP_A**, por lo que el resultado es **GROUP_A**. La regla 3 no coincide, porque solo cuentan las reglas cuyas condiciones son verdaderas.
+
+**Guías relacionadas** · [Árboles de Decisión](../decision-trees.md) · [P1: Seguir la tabla de decisión hasta la asignación](../../../workflow/masterclass/decision-table-routing.md)

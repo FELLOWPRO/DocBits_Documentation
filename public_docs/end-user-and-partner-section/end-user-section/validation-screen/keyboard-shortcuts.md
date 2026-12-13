@@ -23,3 +23,5 @@ Para trabajar con tablas en la sección de validación de campos, estos atajos a
 * **Arrow Left** – Mueve el cursor a la columna anterior dentro de la misma fila.
 * **Arrow Up** – Mueve el cursor a la fila superior dentro de la tabla.
 * **Arrow Down** – Mueve el cursor a la fila inferior dentro de la tabla.
+
+**Guías relacionadas** · [Pantalla de Validación](README.md) · [Revise una factura en 5 minutos](../../../practice/invoice-check.md)

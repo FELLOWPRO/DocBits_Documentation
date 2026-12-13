@@ -14,3 +14,5 @@ Para los clientes que ejecutan el Operador de DocBits en las instalaciones, la s
    * Para cada paso—éxito o fallo—el agente registra registros detallados (acciones, estados, marcas de tiempo). Al completarse, compila el registro completo y el estado final.
 7. **Retorno y Visualización de Resultados**
    * El agente envía los registros y el estado de vuelta a DocBits. El historial de ejecución del flujo de trabajo de origen se actualiza, y los usuarios pueden revisar detalles en la pestaña de **Registros de Flujo de Trabajo**.
+
+**Guías relacionadas** · [Activación de Prompts con un Flujo de Trabajo](README.md)

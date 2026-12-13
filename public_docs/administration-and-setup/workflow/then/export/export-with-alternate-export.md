@@ -25,3 +25,5 @@ Inspeccione el registro de la tarjeta, el historial de exportaciones, el estado 
 **Resultado esperado y contraejemplo:** La acción solicita la exportación a través de esa configuración alternativa y verifica las tareas pendientes. Verifique el resultado de la exportación y el destino de la prueba por separado. La desactivación de la exportación alternativa provoca una condición fallida; una configuración o configuración de activación ausente no es una exportación exitosa. No ejecute este ejemplo en un destino de contabilidad.
 
 Esta es una configuración de prueba ilustrativa y el resultado esperado; no fue ejecutado. Utilice datos y destinatarios configurados en su organización de prueba.
+
+**Guías relacionadas** · [P1: Elegir exportación, tareas abiertas y estado final](../../masterclass/export-lifecycle.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

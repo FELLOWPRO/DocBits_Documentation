@@ -29,3 +29,5 @@ Esta tarjeta es adecuada para los equipos de control de calidad, los responsable
 * Un usuario configura la tarjeta para comprobar si **todos los artículos** tienen una vida útil **mayor o igual que 30 días**. Si todos los artículos cumplen esta condición, el flujo de trabajo continúa, confirmando que todos los artículos tienen suficiente vida útil para su venta o distribución.
 
 Al usar la tarjeta "Shelf Life Validation", las organizaciones pueden aplicar estándares de vida útil, mantener la calidad de los productos y garantizar la precisión del flujo de trabajo según las condiciones de vida útil de los artículos.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

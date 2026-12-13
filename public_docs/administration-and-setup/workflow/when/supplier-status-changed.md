@@ -42,3 +42,5 @@ Esta tarjeta de flujo de trabajo inicia un flujo de trabajo (disparador) cuando 
 ## Conclusión:
 
 La tarjeta «Supplier status changed» conecta la gestión de proveedores con los flujos de trabajo. Las aprobaciones, los rechazos y otros cambios de estado pueden disparar directamente notificaciones y pasos de seguimiento, de modo que la incorporación de proveedores no depende de comprobaciones manuales.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

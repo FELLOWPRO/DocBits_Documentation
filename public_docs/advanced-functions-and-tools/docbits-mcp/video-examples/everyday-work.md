@@ -6,6 +6,8 @@ description: Pregunte a Claude por qué está pendiente una factura y obtenga un
 
 Dedique menos tiempo a buscar el documento, revisar su historial y preguntar a alguien qué ha fallado. Pida a Claude que reúna los datos disponibles.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.mp4" %}
 
 [Abrir el reproductor de vídeo](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-feature/v2/en.html)
@@ -21,6 +23,8 @@ A continuación, pregunte:
 > Compara los campos afectados con el documento original. ¿Qué debo comprobar antes de corregirlo?
 
 ## Un vistazo rápido a la jornada de trabajo
+
+*Idioma del vídeo · inglés*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 

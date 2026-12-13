@@ -111,3 +111,5 @@ Se le dirigirá al siguiente menú, donde deberá cambiar el verbo BOD a Sincron
 Una vez que active los BOD, recibirá una notificación que lo confirmará.
 
 Si se hace correctamente, las tablas Proveedor y Orden de compra ahora deberían estar disponibles en Configuración → Búsqueda de datos maestros.
+
+**Guías relacionadas** · [M3](README.md) · [Asignación de campos](../field-mappings.md)

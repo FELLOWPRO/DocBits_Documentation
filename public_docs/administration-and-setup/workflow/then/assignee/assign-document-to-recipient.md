@@ -34,3 +34,5 @@ La acción se evalúa cuando el flujo alcanza su ruta configurada. Asignar un do
 **Resultado esperado y contraejemplo:** Un destinatario que se puede resolver recibe el documento. Si no puede resolverse, pruebe que se utiliza el usuario alternativo configurado. Un usuario inexistente o sin acceso no constituye un respaldo válido.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos de su organización de prueba; este ejemplo no afirma que se haya ejecutado una asignación.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

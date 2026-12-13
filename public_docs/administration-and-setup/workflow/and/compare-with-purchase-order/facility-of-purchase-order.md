@@ -46,3 +46,5 @@ La conciliación de la orden de compra debería ejecutarse antes de esta tarjeta
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Facility of Purchase Order» pone la instalación de los bienes pedidos a disposición como condición del flujo de trabajo. Así, un mismo flujo de trabajo puede tratar de forma diferente los documentos de distintas instalaciones, basándose en los datos de la orden de compra y no en lo que figura impreso en el documento.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

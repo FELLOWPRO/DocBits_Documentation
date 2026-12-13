@@ -45,3 +45,5 @@ La tarjeta de flujo de trabajo "Assign the Document Sequentially to User" garant
 **Resultado esperado y contraejemplo:** Las asignaciones llevan las prioridades configuradas; el valor numérico más bajo tiene mayor prioridad. Verifique la secuencia de las tareas, no solo el orden de las tarjetas en el lienzo.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

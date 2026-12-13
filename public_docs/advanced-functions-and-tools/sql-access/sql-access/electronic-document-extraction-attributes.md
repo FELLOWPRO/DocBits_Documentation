@@ -128,3 +128,5 @@ La tabla `public.electronic_document_extraction_attributes` parece gestionar los
 * **Nota**: Registra quién realizó la acción de eliminación.
 
 Esta documentación ofrece una visión detallada de la estructura de la tabla y de sus columnas, lo que facilita su comprensión y su uso por parte de desarrolladores y administradores de bases de datos.
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

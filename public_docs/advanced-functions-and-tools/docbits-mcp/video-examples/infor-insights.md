@@ -18,6 +18,8 @@ Claude utiliza los permisos de su cuenta de DocBits. Los registros del ERP por l
 
 Empiece con una orden de compra y pida a Claude que la compare con los albaranes de entrega y las facturas. Puede hacer un seguimiento de cualquier diferencia en la misma conversación y preguntar qué documentos utilizó.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [Ver con subtítulos en inglés](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Si sus registros incluyen fechas de entrega acordadas y fechas de recepción rea
 > ¿Qué proveedores entregaron después de la fecha acordada? Muestra las entregas tardías en un gráfico. Enumera los registros en los que faltan fechas para que sepa qué no pudiste verificar.
 
 ## Infor insights y briefings matutinos: explicación
+
+*Idioma del vídeo · inglés*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

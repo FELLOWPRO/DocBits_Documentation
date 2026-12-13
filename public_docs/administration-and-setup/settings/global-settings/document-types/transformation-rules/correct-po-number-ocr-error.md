@@ -25,3 +25,5 @@ Este ejemplo corrige un patrón de extracción conocido. No demuestra la precisi
 ## ¿Por qué dos pasos de afijo?
 
 El editor actual exige un campo de origen separado para pasos dependientes de la posición, como **Buscar y reemplazar**, incluso con **Ejecutar solo una vez por documento** activado. Los dos pasos de prefijo funcionan sobre el mismo campo. Tras la corrección, el valor ya no empieza por `060`, por lo que la condición evita nuevas modificaciones al guardar de nuevo.
+
+**Guías relacionadas** · [Reglas de transformación](README.md)

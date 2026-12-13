@@ -259,3 +259,5 @@ La tabla `public.purchase_order_line` está diseñada para almacenar informació
 * **Significado**: Importe ampliado de la línea de artículo.
 * **Función**: Campo descriptivo.
 * **Contenido típico**: Un valor numérico que representa el importe ampliado, que puede ser igual a total\_amount si no se aplican descuentos ni cargos adicionales.
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

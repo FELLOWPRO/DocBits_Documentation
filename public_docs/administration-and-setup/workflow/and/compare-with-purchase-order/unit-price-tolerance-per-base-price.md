@@ -56,3 +56,5 @@ La conciliación de la orden de compra debería ejecutarse antes de esta tarjeta
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Unit Price Tolerance per Base Price» aplica una tolerancia dependiente del precio a la comparación del precio unitario con la orden de compra. Así, con una sola tarjeta, se puede aplicar una tolerancia estrecha a los artículos de precio bajo y una más amplia a los de precio alto.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

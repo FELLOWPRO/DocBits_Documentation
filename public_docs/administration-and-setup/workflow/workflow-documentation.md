@@ -168,3 +168,5 @@ Después de calcular los recargos, es posible que desee notificar a un usuario c
 <figure><img src="../../.gitbook/assets/workflow-notification-card-20261207-es.png" alt="La tarjeta Tarea/Notificación en la sección Entonces de un borrador de flujo de trabajo sin guardar"><figcaption></figcaption></figure>
 
 Según la configuración, al usuario se le asigna una nueva tarea en DocBits y, opcionalmente, un correo electrónico para notificarle su nueva tarea.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-troubleshooting.md)

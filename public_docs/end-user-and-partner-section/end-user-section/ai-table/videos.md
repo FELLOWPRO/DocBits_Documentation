@@ -14,17 +14,23 @@ Qué ve en la pantalla de validación y qué hace cada icono, columna y botón. 
 
 ### 2. Corregir una columna y enseñar a DocBits
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part2/v1/en.mp4" %}
 
 Cómo elegir la columna correcta, dar instrucciones a la IA, probar un cambio y conservarlo para las próximas facturas. Unos 1,7 minutos.
 
 ### 3. Tres problemas típicos
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part3/v1/en.mp4" %}
 
 Una columna rellena tres campos, un precio unitario incorrecto y filas adicionales de flete y recargo. Qué ve, qué escribir, cómo comprobarlo. Unos 1,7 minutos.
 
 ### 4. Descuento, impuestos y líneas con cantidad cero
+
+*Idioma del vídeo · inglés*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part4/v1/en.mp4" %}
 
@@ -37,6 +43,10 @@ Descuento e impuestos que faltan en facturas canadienses y británicas, y línea
 Cinco diseños de factura poco habituales que DocBits lee bien sin ayuda, y qué hacer primero.
 
 ### 6. El asistente y quién puede cambiar qué
+
+*Idioma del vídeo · inglés*
+
+[▶ Español](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v1/es.mp4)
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/ai-table-part6/v2/en.mp4" %}
 

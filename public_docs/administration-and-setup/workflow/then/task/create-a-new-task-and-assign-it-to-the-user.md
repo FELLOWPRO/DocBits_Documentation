@@ -88,3 +88,5 @@ La tarjeta de flujo de trabajo **"Crear tarea o notificación"** es una herramie
 **Resultado esperado y contraejemplo:** El usuario seleccionado recibe la nueva tarea. Confirmar el título de la tarea y el responsable; la tarea aún debe ser completada por el revisor.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

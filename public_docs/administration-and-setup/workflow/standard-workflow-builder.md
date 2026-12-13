@@ -176,3 +176,5 @@ Guarde con **Guardar flujo de trabajo**, o guarde el diseño como una plantilla 
 - Vea qué hace cada tarjeta en la sección **Tarjetas**.
 - Combine tarjetas en soluciones probadas con las **Guías de patrones de flujo**.
 - Para flujos con ramificaciones y rutas paralelas (Wait ALL / Wait ANY / OR), utilice el constructor **Flujo de trabajo avanzado**.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-troubleshooting.md)

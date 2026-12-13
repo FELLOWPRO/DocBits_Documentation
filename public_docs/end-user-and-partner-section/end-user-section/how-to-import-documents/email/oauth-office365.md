@@ -31,3 +31,5 @@ Si deseas que la importación de correos electrónicos acceda a una bandeja de e
 Si deseas importar todos los correos electrónicos, no solo los no leídos, y que se muevan a la papelera, entonces activa esto. De lo contrario, solo revisará los correos electrónicos no leídos, importará los documentos, marcará el correo electrónico como leído y lo dejará en su lugar actual.
 
 En caso de que recibas un mensaje de error que indique que no tienes los derechos para establecer tal conexión, alguien con derechos de administrador dentro de Azure deberá autorizar esta conexión. Para obtener más información, visita la siguiente página: [https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent?pivots=portal#grant-tenant-wide-admin-consent-in-enterprise-apps)
+
+**Guías relacionadas** · [Importación Manual](../manual-import.md) · [Cómo Importar Documentos](../README.md)

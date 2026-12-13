@@ -10,7 +10,7 @@ Abra **Ajustes → Sistema y Administración → Panel**, expanda **Filtros** y 
 * **Estático** muestra una lista predefinida más corta.
 * **A medida** le permite elegir los estados que necesita su organización.
 
-<figure><img src="../../../../.gitbook/assets/dbdc168-status-filter-options-en.png" alt="Lista desplegable Estilo de filtro de estado con las opciones Todos, Estático y A medida"><figcaption><p>Los tres estilos de filtro de estado.</p></figcaption></figure>
+Para limitar los estados a los que usa su equipo, elija **A medida** (en la captura aparece como **Custom**).
 
 El cambio de estilo se guarda en cuanto lo selecciona.
 
@@ -26,7 +26,7 @@ Los administradores de la organización establecen el valor predeterminado para 
 4. Seleccione **Aplicar** para guardar la selección. Una selección vacía restablece **Todos**.
 5. Vuelva al panel para utilizar los estados configurados.
 
-<figure><img src="../../../../.gitbook/assets/prior-u015-es.png" alt="Ajustes del filtro de estado del panel con A medida seleccionado, el selector de estados y el botón Aplicar."><figcaption><p>A medida seleccionado, con el selector de estados y el botón Aplicar.</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/site-complete-dashboard-status-filters-es.png" alt="Filtros del panel con el estilo Custom y el estado Confirmación pendiente"><figcaption><p>Elija los estados del filtro personalizado y pulse Aplicar.</p></figcaption></figure>
 
 ## Restablecer las opciones estándar
 

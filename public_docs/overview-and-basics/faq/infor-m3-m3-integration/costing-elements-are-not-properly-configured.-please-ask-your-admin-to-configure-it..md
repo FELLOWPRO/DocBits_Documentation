@@ -8,4 +8,4 @@ Si encuentra el mensaje de error **"Los elementos de costeo no están configurad
    * En este caso, vaya a la página de configuración y configure los elementos de costeo requeridos.
    * Página de configuración:
 
-[Elemento de Extracción de Tabla para Costeo](https://docs.docbits.com/infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element)
+[Elemento de Extracción de Tabla para Costeo](../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)

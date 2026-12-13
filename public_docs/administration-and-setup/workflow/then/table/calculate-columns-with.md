@@ -53,3 +53,5 @@ Las versiones 1 y 2 de la tarjeta tienen los mismos ajustes y funcionan de la mi
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Calculate Columns with» añade automáticamente valores calculados a las filas de la tabla. Los totales de línea y valores similares están disponibles para las tarjetas siguientes y para la exportación sin cálculo manual.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

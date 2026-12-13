@@ -2,7 +2,7 @@
 
 ## Del valor extraído a la verificación posterior
 
-<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p>Un valor extraído se convierte en un valor procesado de forma específica. El diagrama es esquemático; la configuración activa de su organización determina el comportamiento real.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/process-transformation-en-20261103.png" alt="How transformation rules work: An extracted value becomes a specifically processed value."><figcaption><p><em>Imagen · inglés</em> — Un valor extraído se convierte en un valor procesado de forma específica. El diagrama es esquemático; la configuración activa de su organización determina el comportamiento real.</p></figcaption></figure>
 
 Una transformación modifica datos existentes; no vuelve a ejecutar el OCR. Lee una entrada, comprueba su condición, ejecuta los pasos configurados y vuelve a escribir el resultado. Si la condición no se cumple, la regla se omite.
 
@@ -15,7 +15,7 @@ Una transformación modifica datos existentes; no vuelve a ejecutar el OCR. Lee 
 
 **Compruebe las repeticiones:** Una regla no debe cambiar su valor ya preparado cada vez que se guarda. Utilice pasos idempotentes adecuados, una fuente sin cambios o la ejecución única prevista. Los detalles y ejemplos aparecen a continuación; [las reglas de comparación de pedidos](../more-settings/purchase-order/purchase-order-matching-rules.md) explican la asignación posterior.
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/transformation-rules/v1/es.mp4" %}
 
 ## Ejemplo práctico
 

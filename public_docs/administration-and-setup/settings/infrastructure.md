@@ -19,7 +19,7 @@ La página tiene seis pestañas. **Flujo del documento** se abre por defecto. Ca
 
 La pestaña **Flujo del documento** muestra un diagrama estático del camino que sigue un documento. No está animado.
 
-<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-es.png" alt="Diagrama de flujo del documento desde Bandeja de entrada, Carpeta FTP y Carga web a través de API, OCR, Extracción, PO Matching, Contabilidad automática y Exportar, con la barra Almacenes de datos"><figcaption><p>La pestaña Flujo del documento.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-document-flow-20261207-es.png" alt="Diagrama de flujo del documento desde Bandeja de entrada, Carpeta FTP y Carga web a través de API, OCR, Extracción, PO Matching, Contabilidad automática y Exportar, con la barra Almacenes de datos"><figcaption><p>La pestaña Flujo del documento.</p></figcaption></figure>
 
 * **Entrada:** **Bandeja de entrada del correo electrónico**, **Carpeta FTP** y **Web upload**. Email y FTP muestran un contador como «2 of 3 active» o «not set up», además de una insignia de región; al hacer clic en ellos se abre **Canales de importación**. Web upload siempre está activado.
 * **Etapas:** API, OCR, Extraction, PO Matching, Auto Accounting y Export.
@@ -31,7 +31,7 @@ PO Matching y Auto Accounting son opcionales. Cada uno lleva una insignia **Acti
 
 La pestaña **Canales de importación** enumera las fuentes que alimentan su organización. Use el conmutador de la parte superior para mostrar **Carpeta FTP** o **Bandeja de entrada del correo electrónico**. El botón **Edit** abre los ajustes de importación, donde se cambian.
 
-<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-es.png" alt="Pestaña Canales de importación con el interruptor Carpeta FTP, el aviso de región y una fuente inactiva"><figcaption><p>La pestaña Canales de importación con las carpetas FTP.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-import-channels-20261207-es.png" alt="Pestaña Canales de importación con el interruptor Carpeta FTP, el aviso de región y una fuente inactiva"><figcaption><p>La pestaña Canales de importación con las carpetas FTP.</p></figcaption></figure>
 
 * **FTP folder:** un aviso de región indica si el destino FTP se ejecuta en la región de su organización y nombra el host de destino. Debajo, cada fuente muestra su tipo y la URL del servidor, una insignia **Active** o **Inactive**, el directorio de importación, el directorio de archivo, si se incluyen subcarpetas y una región alternativa si se ha establecido. Las credenciales nunca se muestran.
 * **Email inbox:** cada buzón muestra su dirección, protocolo, carpeta, si es un buzón compartido y una insignia **Active** o **Inactive**.
@@ -42,7 +42,7 @@ Si no hay nada configurado, la pestaña lo indica. Si la carga falla, use **Retr
 
 La pestaña **Índice de búsqueda** muestra hasta qué punto están indexados sus documentos para la búsqueda.
 
-<figure><img src="../.gitbook/assets/infrastructure-search-index-20261207-es.png" alt="Pestaña Índice de búsqueda con Postgres y Spaces que alimentan el índice de OpenSearch y las barras de cobertura slim, text y vector"><figcaption><p>La pestaña Índice de búsqueda con sus barras de cobertura.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-search-index-20261207-es.png" alt="Pestaña Índice de búsqueda con Postgres y Spaces que alimentan el índice de OpenSearch y las barras de cobertura slim, text y vector"><figcaption><p>La pestaña Índice de búsqueda con sus barras de cobertura.</p></figcaption></figure>
 
 * Si el módulo de búsqueda de texto completo está desactivado, un aviso indica que no está activo y ofrece **Activate**, que lleva a los ajustes del módulo **Dashboards & Analytics**.
 * En caso contrario, la pestaña muestra el camino desde la base de datos hasta el índice de búsqueda con insignias de región y tres barras de cobertura: **slim**, **text** y **vector**. Cada barra compara los documentos indexados con los documentos de la base de datos y muestra un porcentaje. La barra vector indica **off** cuando la búsqueda vectorial no está habilitada para su organización.
@@ -52,7 +52,7 @@ La pestaña **Índice de búsqueda** muestra hasta qué punto están indexados s
 
 La pestaña **Arquitectura** dibuja la plataforma como carriles de tarjetas de componentes: Edge / Web, Core API, Import, Background Services, Modules, Data y Authentication. Las flechas muestran las conexiones entre las tarjetas. No hay conmutador de vista ni control de reproducción o «live»; el diagrama es una instantánea tomada al abrir la pestaña.
 
-<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-es.png" alt="Pestaña Arquitectura con los carriles de componentes, las insignias de región y los puntos de estado"><figcaption><p>La pestaña Arquitectura.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-architecture-20261207-es.png" alt="Pestaña Arquitectura con los carriles de componentes, las insignias de región y los puntos de estado"><figcaption><p>La pestaña Arquitectura.</p></figcaption></figure>
 
 Un aviso encima del diagrama resume la comprobación de regiones:
 
@@ -78,7 +78,7 @@ Las tarjetas de Full-Text Search, DocFlow, Auto-Accounting y DocNet llevan una i
 
 La pestaña **Tratamiento** muestra cuándo se ejecutó por última vez cada paso del procesamiento de documentos de su organización. **Refresh** vuelve a cargar las cifras.
 
-<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-es.png" alt="Pestaña Tratamiento con los pasos de procesamiento, las últimas ejecuciones y las insignias de estado"><figcaption><p>La pestaña Tratamiento.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-processing-20261207-es.png" alt="Pestaña Tratamiento con los pasos de procesamiento, las últimas ejecuciones y las insignias de estado"><figcaption><p>La pestaña Tratamiento.</p></figcaption></figure>
 
 | Columna | Descripción |
 |--------|-------------|
@@ -98,7 +98,7 @@ Como los errores y las tareas abiertas se cuentan por separado, un paso puede mo
 
 La pestaña **Tareas programadas** enumera las tareas recurrentes en segundo plano que mantienen DocBits en funcionamiento, por ejemplo actualizaciones de caché, alertas de estado, tiempos de espera de documentos y sincronizaciones salientes. Estas tareas pertenecen a toda la instancia de DocBits, no a su organización, por lo que la lista es la misma para todas las organizaciones de esa instancia. **Refresh** vuelve a cargar las cifras.
 
-<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-es.png" alt="Pestaña Tareas programadas con los trabajos en segundo plano, la última ejecución y el estado"><figcaption><p>La pestaña Tareas programadas.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-scheduled-tasks-20261207-es.png" alt="Pestaña Tareas programadas con los trabajos en segundo plano, la última ejecución y el estado"><figcaption><p>La pestaña Tareas programadas.</p></figcaption></figure>
 
 | Columna | Descripción |
 |--------|-------------|
@@ -111,3 +111,5 @@ La pestaña **Tareas programadas** enumera las tareas recurrentes en segundo pla
 | **On schedule** (verde) | La tarea se ejecuta en el intervalo previsto. |
 | **Delayed** (rojo) | La siguiente ejecución está atrasada. Investíguelo o consúltelo con el soporte. |
 | **Unknown** (gris) | No se ha podido determinar el estado de la programación. |
+
+**Guías relacionadas** · [Flujo de documentos](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infraestructura de Infor](../../overview-and-basics/infor-infrastructure.md)

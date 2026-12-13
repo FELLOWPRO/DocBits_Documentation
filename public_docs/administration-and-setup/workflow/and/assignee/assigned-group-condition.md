@@ -49,3 +49,5 @@ La tarjeta de flujo de trabajo "Assigned Group Condition" es esencial para gesti
 **Resultado esperado y contraejemplo:** Se aprueba un documento asignado a cualquiera de los grupos seleccionados. Un documento asignado únicamente a `Demo Support` falla.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

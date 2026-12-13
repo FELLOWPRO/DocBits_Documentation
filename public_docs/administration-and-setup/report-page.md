@@ -58,3 +58,5 @@ Debajo del gráfico hay cuatro tarjetas. Están contraídas de forma predetermin
 <figure><img src="../.gitbook/assets/report-status-statistic-es.png" alt="La tarjeta Estadísticas de estado expandida con las columnas Tipo, Estado y Número"><figcaption><p><strong>Estadísticas de estado</strong>.</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/dbdc-19-report-export-stats-native-20261103-es.png" alt="Estadísticas de exportación con una sección de organización expandida. Los nombres de las organizaciones y los valores de las filas están enmascarados; la imagen muestra estadísticas existentes."><figcaption><p>Estadísticas de exportación con una sección de organización expandida. Los nombres de las organizaciones y los valores de las filas están enmascarados; la imagen muestra estadísticas existentes.</p></figcaption></figure>
+
+**Guías relacionadas** · [Touchless Intelligence](analytics-dashboard/touchless-intelligence/README.md)

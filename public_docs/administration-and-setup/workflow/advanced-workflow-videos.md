@@ -227,3 +227,5 @@ En Wait ALL, compruebe cada origen y resultado conectado. En ANY u OR, busque un
 Anote workflow, referencia del documento, fecha, nodo y mensaje exacto. Corrija datos o configuración y pruebe un escenario repetible. Guarde y compruebe la activación. Compare una ejecución nueva con la antigua; los registros anteriores conservan el comportamiento anterior.
 
 </details>
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](workflow-troubleshooting.md)

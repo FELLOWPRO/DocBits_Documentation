@@ -22,3 +22,5 @@ Ahora cargue su factura que coincida con la cantidad y los precios unitarios de 
 Las líneas de pedido PO y la factura deben coincidir automáticamente, luego simplemente seleccione la opción de exportación y verifique si el documento se exporta sin errores. Si encuentra un error de exportación, cree un ticket para que el equipo de soporte de DocBits lo ayude. Si no está seguro de cómo crear un ticket dentro de DocBits, consulte nuestra documentación de descripción general de DocBits para obtener ayuda.
 
 \
+
+**Guías relacionadas** · [Pruebas](README.md)

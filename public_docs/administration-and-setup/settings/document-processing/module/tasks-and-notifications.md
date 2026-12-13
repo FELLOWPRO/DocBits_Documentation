@@ -110,3 +110,5 @@ Las opciones de eliminación y finalización se guardan en cuanto elige un valor
 * **Visibilidad de la carga de trabajo**: Active también **Recuento de tareas del cuadro de mando** cuando el equipo deba ver en el Panel qué documentos siguen teniendo tareas abiertas.
 * **Tareas que solo deben cerrar los administradores o una decisión**: Ponga **Cierre de tareas por no administradores** en **Solo para administradores** o **Administradores y usuarios asignados**, y **Eliminación de tareas por no administradores** en **Ninguno**, cuando los usuarios no deban quitar tareas que en realidad no se han hecho.
 * **Configuraciones de un solo usuario o totalmente automatizadas**: Puede dejarla desactivada si nadie necesita asignar documentos ni seguir tareas.
+
+**Guías relacionadas** · [Módulo](README.md)

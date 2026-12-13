@@ -37,3 +37,5 @@ Los códigos anteriores son los que utiliza la lógica automática. Aquí no se 
 {% endhint %}
 
 Los revisores todavía pueden cambiar el código fiscal en la pantalla de validación antes de aprobar un documento.
+
+**Guías relacionadas** · [Clasificación y extracción](README.md)

@@ -23,3 +23,5 @@ Esta tarjeta es útil en escenarios donde se necesitan rutas de flujo de trabajo
 * Un usuario configura la tarjeta con una **probabilidad del 30 %**. Cuando el flujo de trabajo llega a esta tarjeta, hay un 30 % de probabilidad de que el flujo de trabajo continúe con el siguiente paso. Esta configuración es ideal para escenarios donde se desea un muestreo aleatorio o un procesamiento parcial.
 
 Al usar la tarjeta "Conditional Continuation", las organizaciones pueden introducir aleatoriedad controlada en los flujos de trabajo, facilitar experimentos de procesos y mejorar la toma de decisiones con condiciones probabilísticas.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

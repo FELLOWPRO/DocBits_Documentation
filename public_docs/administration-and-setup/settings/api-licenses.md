@@ -7,3 +7,5 @@ La encontrará en **Ajustes → Sistema y administración → Licencias del sist
 Utilícela, por ejemplo, cuando su equipo jurídico o de cumplimiento pregunte qué licencias de código abierto se aplican al software sobre el que se ha construido DocBits. Solo los administradores pueden abrirla.
 
 La página **Licencias API** de los ajustes lista todos los paquetes de software de terceros que utiliza DocBits con su **Nombre**, su **Licencia** y su **Versión**. La página es de solo lectura y sirve para el cumplimiento y la transparencia: consúltela para ver qué licencias de código abierto utiliza su instalación de DocBits.
+
+**Guías relacionadas** · [Administración de claves API](global-settings/integration/api-key-management.md)

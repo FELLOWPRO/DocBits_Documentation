@@ -36,3 +36,5 @@ La tarjeta de flujo de trabajo **"Aprobar el documento"** es un componente clave
 **Resultado esperado y contraejemplo:** La acción aprueba ese documento. Un documento que no cumpla una condición anterior nunca llega a esta acción; la aprobación por sí sola no es prueba de una exportación de ERP completa.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -332,3 +332,5 @@ A continuación, el pedido pasa a **Exportado** y muestra el número de pedido d
 Para detener un pedido (p. ej., un duplicado o algo que no es un pedido real), abra la flecha situada junto a **Aprobar y exportar** y haga clic en **Rechazar**. Si lo desea, añada un motivo. No se transfiere nada al ERP.
 
 Si DocBits detecta que un pedido puede ser un **duplicado** de otro anterior (mismo cliente y número de pedido, o posiciones muy similares), un banner ofrece **Rechazar como duplicado**, **Ver duplicados** y **Proceder de todos modos**.
+
+**Guías relacionadas** · [Herramientas de coincidencia de órdenes de compra](purchase-order-matching/purchase-order-matching-tools.md) · [Definir la referencia de tolerancias y comparación PO](../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

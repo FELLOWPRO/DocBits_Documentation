@@ -377,3 +377,5 @@ tuvieron cambios visibles para el cliente._
   discrepancias en lugar de producir falsas discrepancias.
 - Cuando faltan columnas obligatorias de coincidencia de PO, el resultado las
   nombra.
+
+**Guías relacionadas** · [Notas de la versión](README.md) · [Estrategia del ciclo de vida de versiones de DocBits](../docbits-release-lifecycle-strategy.md)

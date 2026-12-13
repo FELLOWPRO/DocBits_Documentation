@@ -24,3 +24,5 @@ Este título indica que la regla se refiere específicamente al tratamiento de l
 * **Mayor supervisión financiera**: Exigir una aprobación secundaria para las verificaciones de cantidad refuerza los controles financieros y la rendición de cuentas dentro de la organización.
 
 Esta configuración ejemplifica cómo la automatización de flujos de trabajo puede utilizarse para mejorar la eficiencia operativa y garantizar la integridad financiera, especialmente en la gestión de procesos de compra complejos dentro de una empresa.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

@@ -31,3 +31,5 @@ Tras un cambio, reinicie un documento existente del tipo de documento y ábralo:
 ## Una tabla por estructura de líneas
 
 Cree una segunda tabla solo cuando un tipo de documento tenga realmente dos tablas independientes (por ejemplo, líneas de artículos y una tabla de cargos aparte). Las tablas vacías adicionales aparecen en todos los documentos del tipo.
+
+**Guías relacionadas** · [Columnas de tabla](README.md)

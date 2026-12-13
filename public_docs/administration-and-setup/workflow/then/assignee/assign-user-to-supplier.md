@@ -27,3 +27,5 @@ Esta tarjeta de flujo de trabajo establece el usuario asignado de un proveedor r
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Assign User to Supplier» asigna automáticamente a cada proveedor un contacto responsable cuando cambia su estado, por ejemplo después del registro. Los pasos posteriores, como los correos electrónicos al usuario asignado, pueden basarse en esta asignación.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

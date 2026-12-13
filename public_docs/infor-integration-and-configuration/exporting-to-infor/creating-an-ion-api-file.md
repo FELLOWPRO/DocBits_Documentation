@@ -27,3 +27,5 @@ Una vez que haya descargado el archivo ION API de Infor, puede cargarlo yendo a 
 ![](https://lh7-us.googleusercontent.com/ONyqYFVhCO3PTyBM6Y-OLrwdXGSQgYBoq4M-7Uof7XKjNhYvemhbjtjcgT4mKZ2-dVc4TWkesSgOWwXGf\_a4xLj0X27Y7ZloQSwTD0ey1yIUBNkkvcTX8rf6l24ljltClVoVCJlUWsyVxmzMhWdLDnI)
 
 \
+
+**Guías relacionadas** · [Exportación a Infor](README.md)

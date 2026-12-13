@@ -67,3 +67,5 @@ La conciliación de la orden de compra debería ejecutarse antes de esta tarjeta
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Purchase Order Column and Extracted Table Column» comprueba una sola columna de las líneas de artículo frente a la orden de compra emparejada, fila por fila. Puede utilizarse para cualquier columna que exista en ambos lados, y la versión 3 también cubre los casos en los que los dos lados utilizan códigos diferentes para el mismo valor.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](po-matching-complete-guide.md)

@@ -17,3 +17,5 @@ Vaciar la caché no elimina ningún documento ni ajuste. Los datos que estaban e
 {% hint style="info" %}
 **Borrar caché** es la única acción de esta página. No hay interruptores ni límites de tiempo para cachés individuales.
 {% endhint %}
+
+**Guías relacionadas** · [Infraestructura](infrastructure.md)

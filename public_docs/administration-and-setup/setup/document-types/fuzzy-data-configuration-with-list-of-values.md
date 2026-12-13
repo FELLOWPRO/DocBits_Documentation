@@ -60,3 +60,5 @@ Para añadir un nuevo campo dentro de un grupo:
 #### **Paso final: Añadir campos al diseño**
 
 Después de configurar los campos de la Lista de Valores, **asegúrese de añadirlos al diseño utilizando el Constructor de Diseños**. Si los campos no se añaden al diseño, no estarán disponibles para su uso.
+
+**Guías relacionadas** · [Tipos de Documentos](README.md)

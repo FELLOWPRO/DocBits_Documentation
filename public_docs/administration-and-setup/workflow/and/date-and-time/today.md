@@ -39,3 +39,5 @@ Esta tarjeta de flujo de trabajo compara la fecha de hoy con una fecha estableci
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Today» convierte la fecha del calendario en una condición del flujo de trabajo. Las reglas basadas en fechas, como una fecha de inicio o de fin de un proceso, se pueden configurar una sola vez y se aplican automáticamente.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../../workflow-execution-model.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

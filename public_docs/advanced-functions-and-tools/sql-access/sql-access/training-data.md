@@ -150,3 +150,5 @@ La tabla `public.training_data` parece estar diseñada para almacenar diversos d
 * **Función**: Campo técnico.
 * **Contenido típico**: Valor booleano (`True` o `False`).
 * **Nota**: Se diferencia de las muestras de entrenamiento generales y se centra en los datos de tablas.
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

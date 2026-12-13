@@ -140,3 +140,5 @@ La tabla `public.field_validation_rules` parece almacenar metadatos y reglas de 
 - **Función**: Campo descriptivo.
 - **Contenido típico**: Texto, con frecuencia nulo en los datos de ejemplo.
 ```
+
+**Guías relacionadas** · [Datos extraídos del documento](document-extracted-data.md) · [Acceso SQL](README.md)

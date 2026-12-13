@@ -100,3 +100,5 @@ La tabla `public.chat_log` parece estar diseñada para almacenar el historial de
 * **Contenido típico**: Una cadena que indica el tipo de chat, posiblemente para categorizar los mensajes (p. ej., 'text', 'image', 'system').
 
 Esta documentación ofrece una visión detallada de la estructura de la tabla `public.chat_log` y ayuda a los desarrolladores a comprender la finalidad de cada columna y su función en el sistema.
+
+**Guías relacionadas** · [public.document\_log](public.document_log.md) · [Acceso SQL](README.md)

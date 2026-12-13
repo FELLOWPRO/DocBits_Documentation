@@ -35,3 +35,5 @@ Menos pasos manuales para las facturas que coinciden completamente con su PO: la
 ## Cuándo utilizarla
 
 Úsela para grandes volúmenes de compras habituales con cantidades y precios estables, por ejemplo entregas recurrentes de los mismos proveedores, y cuando las facturas con coincidencia completa deban exportarse sin una comprobación adicional. El interruptor está pensado para un administrador de finanzas que confía en las reglas de PO matching.
+
+**Guías relacionadas** · [Módulo](README.md)

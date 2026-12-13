@@ -10,7 +10,7 @@ Los ejemplos utilizan el tipo de documento **Factura** y uno de sus diseños de 
 
 El creador tiene tres zonas: el panel de la izquierda con las pestañas **Estructura**, **Campos** y **Elementos**, el lienzo en el centro y el panel **Propiedades** a la derecha. La cabecera muestra el nombre del diseño junto con los selectores **Tipo de Documento** y **Tipo de diseño**.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="El Creador de diseño para un diseño de Validación de campos de Factura: el panel izquierdo con las pestañas Estructura, Campos y Elementos, el lienzo en el centro con las pestañas Diseño principal y Tabla y el botón Documento, y el panel Propiedades a la derecha."><figcaption><p>El Creador de diseño: estructura y campos a la izquierda, el lienzo del diseño en el centro, propiedades a la derecha.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-builder-overview-en-20261102.png" alt="El Creador de diseño para un diseño de Validación de campos de Factura: el panel izquierdo con las pestañas Estructura, Campos y Elementos, el lienzo en el centro con las pestañas Diseño principal y Tabla y el botón Documento, y el panel Propiedades a la derecha."><figcaption><p><em>Imagen · inglés</em> — El Creador de diseño: estructura y campos a la izquierda, el lienzo del diseño en el centro, propiedades a la derecha.</p></figcaption></figure>
 
 ## El lienzo: Diseño principal y Tabla
 
@@ -38,17 +38,17 @@ Seleccione **Cargar** (el botón de flecha hacia arriba) en la cabecera del pane
 
 Conserve como ejemplo un documento típico del tipo que está configurando, para que lo que ve coincida con el aspecto de los documentos en producción. El botón de carga no se ofrece en los diseños de **Sistema** de solo lectura.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="El panel Documento del Creador de diseño con el área de carga abierta: la cabecera del panel con los botones de acercar, alejar, cargar y cerrar, y una zona de arrastre con la etiqueta Arrastre y suelte archivos aquí y un botón Cargar."><figcaption><p>Sustitución del documento de ejemplo en el panel Documento.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-document-upload-en-20261102.png" alt="El panel Documento del Creador de diseño con el área de carga abierta: la cabecera del panel con los botones de acercar, alejar, cargar y cerrar, y una zona de arrastre con la etiqueta Arrastre y suelte archivos aquí y un botón Cargar."><figcaption><p><em>Imagen · inglés</em> — Sustitución del documento de ejemplo en el panel Documento.</p></figcaption></figure>
 
 ## Añadir elementos y ajustar campos
 
 - La pestaña **Elementos** enumera los **Grupos** del diseño y la paleta de **Elementos de formulario**: Text, Label, Check Box, Horizontal Separator, Multi Check Box, Table Of Checkboxes y más. Arrastre un elemento al lienzo para añadirlo.
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="La pestaña Elementos del panel izquierdo del Creador de diseño con la sección Grupos y la paleta de Elementos de formulario, que enumera Text, Label, Check Box, Horizontal Separator, Multi Check Box y Table Of Checkboxes."><figcaption><p>La pestaña Elementos: los grupos del diseño y la paleta de Elementos de formulario.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-form-elements-en-20261102.png" alt="La pestaña Elementos del panel izquierdo del Creador de diseño con la sección Grupos y la paleta de Elementos de formulario, que enumera Text, Label, Check Box, Horizontal Separator, Multi Check Box y Table Of Checkboxes."><figcaption><p><em>Imagen · inglés</em> — La pestaña Elementos: los grupos del diseño y la paleta de Elementos de formulario.</p></figcaption></figure>
 
 - El panel **Propiedades** de la derecha muestra la configuración del campo seleccionado en cuatro secciones: **Visualización**, **Comportamiento**, **Valores y listas** y **Automatización**. El nombre técnico del campo aparece encima de estas secciones. Las opciones disponibles se describen en [Configurar las propiedades de un campo](configuring-field-properties.md).
 
-<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="El Creador de diseño con el campo Número de factura seleccionado en el lienzo y su panel Propiedades a la derecha, que muestra el nombre del campo invoice_id y las secciones Visualización, Comportamiento, Valores y listas y Automatización."><figcaption><p>El panel Propiedades de un campo seleccionado.</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/template-preview-field-properties-en-20261102.png" alt="El Creador de diseño con el campo Número de factura seleccionado en el lienzo y su panel Propiedades a la derecha, que muestra el nombre del campo invoice_id y las secciones Visualización, Comportamiento, Valores y listas y Automatización."><figcaption><p><em>Imagen · inglés</em> — El panel Propiedades de un campo seleccionado.</p></figcaption></figure>
 
 ## Guardar los cambios
 

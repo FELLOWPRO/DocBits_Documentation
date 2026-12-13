@@ -25,3 +25,5 @@ El texto de respuesta se convierte en un booleano: `true`, `1`, `yes` u `on` sin
 Utilice esta tarjeta después de las condiciones necesarias cuando necesite un booleano de un endpoint configurado de la API de DocBits. Para una prueba aislada, seleccione un endpoint existente, documentado y de solo lectura con el contrato de respuesta booleano adecuado y el método correspondiente, por ejemplo `GET`. Use únicamente los parámetros de demostración admitidos.
 
 Resultado esperado y contraejemplo: una respuesta HTTP `200` hipotética cuyo texto completo sea `true` produce verdadero; `false` produce falso. Un objeto como `{"approved": true}` no se convierte automáticamente en verdadero. Compruebe por separado la respuesta real y los registros. Ejemplo revisado contra el código de ejecución; no se ejecutó ninguna petición ni flujo.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

@@ -85,3 +85,5 @@ La tabla `public.auto_test_document` está diseñada para almacenar metadatos y 
 - **Nota**: Proporciona una referencia al archivo físico asociado a la entrada del documento.
 
 ```
+
+**Guías relacionadas** · [Acceso SQL](README.md) · [Conectar a través de la base de datos de solo lectura](../../powerbi/connect-via-read-only-database.md)

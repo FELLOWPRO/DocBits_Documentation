@@ -103,3 +103,5 @@ Configure la verificación por correo desde el diálogo de autenticación de dos
 
 
 Configure una aplicación de autenticación desde el diálogo de dos factores. Registre el secreto solo en su aplicación aprobada y confirme con el código temporal actual.
+
+**Guías relacionadas** · [Obtener acceso e iniciar sesión](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [Almacenamiento seguro de credenciales](secure-storage-of-credentials.md)

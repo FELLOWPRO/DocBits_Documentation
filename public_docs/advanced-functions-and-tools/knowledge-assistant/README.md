@@ -6,6 +6,8 @@ Company Brain es la parte de DocBits que trabaja con tus propios documentos: con
 
 Después el conocimiento se pone a trabajar. Un agente se encarga de una pregunta recurrente, una automatización la entrega cada lunes y el grafo de conocimiento muestra qué documentos están relacionados entre sí.
 
+*Idioma del vídeo · inglés*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/rag/overview/v2/en.mp4" %}
 
 _Demostración con datos inventados · Inglés · 1:23 min · Full HD_

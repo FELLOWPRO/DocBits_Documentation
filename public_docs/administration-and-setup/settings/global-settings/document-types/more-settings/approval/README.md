@@ -62,7 +62,7 @@ Con **Aprobar antes de la exportación** activado, el panel muestra un enlace ju
 
 Un enlace aparece solo cuando la etapa correspondiente está activada. La fila **Formulario de diseño en revisión** se muestra mientras **Aprobar antes de la exportación** esté activado; la fila **Diseñar el formulario de rechazo** está siempre disponible en el panel. El panel del ejemplo anterior tiene **Aprobar antes de la exportación** activado, por lo que ya muestra el enlace **Formulario de aprobación de diseño** más las filas **Formulario de diseño en revisión** y **Diseñar el formulario de rechazo**:
 
-<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Panel Aprobación y rechazo con el enlace Design Approval Form y las filas Design In Review Form y Design Reject Form"><figcaption>Las etapas de aprobación y sus enlaces de diseño. Cada enlace abre el creador de formularios de esa etapa.</figcaption></figure>
+<figure><img src="../../../../../../.gitbook/assets/approval-design-form-buttons-en-20261012.png" alt="Panel Aprobación y rechazo con el enlace Design Approval Form y las filas Design In Review Form y Design Reject Form"><figcaption><em>Imagen · inglés</em> — Las etapas de aprobación y sus enlaces de diseño. Cada enlace abre el creador de formularios de esa etapa.</figcaption></figure>
 
 Al seleccionar un enlace se abre el **creador de formularios** de ese formulario. Es el mismo creador que se usa para los diseños de documentos: la barra superior empieza con el selector de origen de idioma (aquí **DEFAULT**) seguido de una insignia de color que nombra el formulario que está editando: **Approval**, **Review** o **Reject**. El panel izquierdo tiene tres pestañas:
 

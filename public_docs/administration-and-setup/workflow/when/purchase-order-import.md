@@ -34,3 +34,5 @@ Esta tarjeta de flujo de trabajo inicia un flujo de trabajo (disparador) cuando 
 ## Conclusión:
 
 La tarjeta «Purchase order import» permite que los flujos de trabajo reaccionen en cuanto se crean o actualizan datos de órdenes de compra, sin esperar a un documento. Así los procesos de seguimiento se mantienen al día con las órdenes de compra que llegan del sistema ERP.
+
+**Guías relacionadas** · [Cambiar el estado sin volver a iniciar su Workflow](../masterclass/status-and-reentry.md) · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md)

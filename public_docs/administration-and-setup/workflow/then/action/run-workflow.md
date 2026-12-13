@@ -42,3 +42,5 @@ La tarjeta **"Ejecutar flujo de trabajo"** ofrece una forma cómoda y eficiente 
 **Resultado esperado y contraejemplo:** El flujo de trabajo seleccionado se invoca en su contexto de ejecución admitido. Verifique su propio registro y resultado de campo; no lo vincule nuevamente al padre en un bucle.
 
 Esta es una configuración ilustrativa y un resultado esperado. Utilice campos, usuarios y grupos configurados en su organización de prueba; no es una afirmación de que este ejemplo haya sido ejecutado.
+
+**Guías relacionadas** · [Comprender y configurar tarjetas de workflow](../../card-reference-standard.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

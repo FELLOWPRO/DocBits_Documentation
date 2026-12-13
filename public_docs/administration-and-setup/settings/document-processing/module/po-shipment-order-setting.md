@@ -38,3 +38,5 @@ Una vez habilitada, la sección de PO Orden de envío se hace visible en la inte
 *   **Indicador de Retraso**
 
     Muestra el número de días que la entrega se retrasa según la **Fecha de Entrega Prometida**.
+
+**Guías relacionadas** · [Módulo](README.md)

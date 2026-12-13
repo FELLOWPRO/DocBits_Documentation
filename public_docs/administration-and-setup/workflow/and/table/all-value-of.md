@@ -24,3 +24,5 @@ Esta tarjeta es ideal para los casos en los que se requiere uniformidad de datos
 * Un usuario configura la tarjeta para comprobar la columna "Phone Number" de la tabla "Contacts", usando un patrón regex para validar los formatos de los números de teléfono. Si todas las entradas de números de teléfono de la columna coinciden con el patrón, la tarjeta dispara el siguiente paso del flujo de trabajo, confirmando un formato de datos uniforme.
 
 Al usar la tarjeta "All Values Regex Pattern Matching", las organizaciones pueden aplicar estándares de datos estrictos y mejorar la precisión del flujo de trabajo, garantizando que todas las entradas de una columna especificada cumplan el formato requerido antes de continuar.
+
+**Guías relacionadas** · [P1: Calcular columnas y comprobar dependencias regex](../../masterclass/table-calculations.md) · [Elegir Field is, Docfield is o Compare two Fields](../../masterclass/field-conditions.md)

@@ -60,3 +60,5 @@ OR
 ```
 
 <mark style="color:red;">**Nota**</mark>: Si el XPath no está disponible, se utilizará el XPath alternativo.
+
+**Guías relacionadas** · [Asignación de campos](../../field-mappings.md) · [Asignaciones BOD](README.md)

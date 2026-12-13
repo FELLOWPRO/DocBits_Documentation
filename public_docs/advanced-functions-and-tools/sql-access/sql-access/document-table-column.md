@@ -115,3 +115,5 @@ La tabla `public.document_table_column` parece estar diseñada para almacenar me
 - **Nota**: Ayuda a gestionar las eliminaciones lógicas sin eliminar físicamente los datos.
 
 ```
+
+**Guías relacionadas** · [Datos extraídos del documento](document-extracted-data.md) · [Acceso SQL](README.md)

@@ -299,3 +299,5 @@ Cuando un administrador de la organización aprueba una tarjeta de socio, esta p
 
 Si usted no es el autor original de la tarjeta, revise el código fuente (y, cuando se publique la 1.1, utilice el visor del código fuente de la tarjeta de socio) antes de aprobarla.
 {% endhint %}
+
+**Guías relacionadas** · [DocFlow MCP](README.md)

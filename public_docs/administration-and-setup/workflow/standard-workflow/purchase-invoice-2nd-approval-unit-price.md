@@ -20,3 +20,5 @@ Configure un destinatario principal y un respaldo válidos, con los permisos nec
 ## Propósito de la revisión
 
 La regla ayuda a dirigir las discrepancias al personal responsable para que revise el precio. La asignación no constituye una aprobación, un control de fraude completo, un pago ni una exportación. El resultado depende de la configuración y de los datos disponibles.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

@@ -33,3 +33,5 @@ Mientras el servicio está desactivado, los filtros y la tabla del registro no p
 | **Export** | Descarga los datos actuales del registro de auditoría como archivo JSON. |
 
 Las tarjetas de resumen muestran el total de acciones y las creadas, actualizadas y eliminadas para los filtros seleccionados. En la tabla, **Timestamp** indica cuándo ocurrió un evento, **User** identifica al actor, **Action** nombra el cambio y **Resource** identifica el elemento afectado. Abra el control de detalles de una fila para examinar el cambio registrado. Si no aparece ningún evento, compruebe que el servicio está activado y amplíe el rango de tiempo antes de modificar los demás filtros.
+
+**Guías relacionadas** · [Configuración de Registros](README.md)

@@ -55,3 +55,5 @@ Para una tarjeta que, además, asigna el documento al grupo de instalación como
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Create a New Task and assign it to Facility Group» incorpora al proceso al equipo de la instalación adecuada sin cambiar a quién está asignado el documento. Una sola tarjeta cubre todas las instalaciones, siempre que los grupos de usuarios sigan un esquema de nombres coherente con el código de instalación en sus nombres.
+
+**Guías relacionadas** · [P1: Diferenciar asignación, tarea y aprobación secuencial](../../masterclass/assignment-task-sequential.md) · [Registros de flujos de trabajo](../../workflow-logs.md)

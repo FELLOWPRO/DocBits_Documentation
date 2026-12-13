@@ -201,3 +201,5 @@ Compruebe explícitamente cada conexión de resultado, incluido el enrutamiento 
 Revise los ajustes de exportación, las opciones de validación y el tratamiento de tareas pendientes según sus requisitos. Una acción de exportación configurada o un registro de nodo con resultado success no demuestra la recepción por un sistema externo.
 
 Valide el workflow adaptado en un entorno de pruebas autorizado, incluidos todos los resultados relevantes de las condiciones y los datos de asignación ausentes. Estos ejemplos de producción se leyeron sin modificarlos ni volver a ejecutarlos.
+
+**Guías relacionadas** · [¿Cuándo se ejecuta mi workflow?](../workflow-execution-model.md) · [Diagnosticar problemas de workflow sistemáticamente](../workflow-troubleshooting.md)

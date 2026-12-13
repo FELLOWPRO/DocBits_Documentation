@@ -32,3 +32,5 @@ Esta tarjeta de flujo de trabajo comprueba el tipo de proveedor de los artículo
 ## Conclusión:
 
 La tarjeta de flujo de trabajo «Supplier Type» permite que un flujo de trabajo de cotizaciones se bifurque según el tipo de proveedor de los artículos, de modo que los artículos de contrato, los gestionados y los no gestionados puedan tratarse cada uno con sus propias reglas.
+
+**Guías relacionadas** · [Definir la referencia de tolerancias y comparación PO](../../masterclass/tolerances-and-po.md) · [Tarjetas coincidentes de PO: guía completa](../compare-with-purchase-order/po-matching-complete-guide.md)

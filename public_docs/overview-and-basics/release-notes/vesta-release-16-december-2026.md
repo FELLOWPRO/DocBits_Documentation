@@ -56,7 +56,7 @@ Wybierz przyczynę interwencji ręcznej, okres i typ dokumentu, a następnie otw
 
 ## Partnerzy i konsultanci
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/pl.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v3/pl.mp4" %}
 
 **Ile czasu zostaje dla klientów?** Zapytaj Company Brain o fragment przesłanej instrukcji klienta. Czat DocBits pomaga sprawdzić ustawienia. Dzięki MCP porównasz pola docelowe i przygotujesz listę otwartych kwestii. Klient potwierdza odbiór w ERP i zatwierdza zmiany.
 

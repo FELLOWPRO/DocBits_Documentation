@@ -8,15 +8,13 @@ Pobierz pakiet szkoleniowy i otwórz przykładową fakturę. Sprawdź numer i wa
 
 **WF-TRAINING-001** · EUR · `training-invoice.pdf` · [Pakiet szkoleniowy workflow](../administration-and-setup/workflow/workflow-training-kit.md)
 
-[Klient · brakuje faktur](50-cases.md#chat-1)
-
 ## 3–6 min · Ręczny Import
 
 Zaimportuj PDF tylko raz do organizacji testowej. Zapisz identyfikator. Jeśli przetwarzanie się przedłuża, sprawdź historię i wyszukaj numer przed ponownym przesłaniem.
 
 [Ręczny Import](../end-user-and-partner-section/end-user-section/how-to-import-documents/manual-import.md) · [Status dokumentów](../end-user-and-partner-section/end-user-section/dashboard/document-status.md) · [Przepływ Dokumentów](../end-user-and-partner-section/end-user-section/dashboard/document-flow.md)
 
-[Młodszy konsultant · konfiguracja faktur korygujących](50-cases.md#chat-2)
+[Klient · brakuje faktur](50-cases.md#chat-1)
 
 ## 6–10 min · Ekran walidacji
 
@@ -33,8 +31,6 @@ Porównaj obie pozycje z oryginałem. W razie różnic sprawdź kolejno tekst OC
 ## 10–15 min · Przykład Advanced: kierowanie faktur
 
 Przejrzyj zapisane odpowiedzi. Kwoty powyżej 1 000 EUR, w tym ta faktura, wymagają weryfikacji. Symulacja nie potwierdza zatwierdzenia ani zaksięgowania w ERP.
-
-[Administrator organizacji · zmiana odczytu kodów QR](50-cases.md#chat-5)
 
 [Przykład Advanced: kierowanie faktur](../administration-and-setup/workflow/advanced-workflow-case-study.md) · [Konfiguruj i testuj zatwierdzenia faktur](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/README.md) · [Historia zatwierdzeń](../administration-and-setup/settings/global-settings/document-types/more-settings/approval/approval-history.md)
 

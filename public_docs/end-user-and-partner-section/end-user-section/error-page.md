@@ -1,5 +1,7 @@
 # Vue d’erreur
 
+[Vérifier une facture en 5 minutes](../../practice/invoice-check.md) · [Diagnostic par symptôme](../../practice/diagnosis.md) · [Statut des documents](dashboard/document-status.md)
+
 Lorsqu’un traitement échoue, la vue d’erreur permet d’examiner l’étape concernée, le message et l’exception disponibles.
 
 ## Examiner les détails

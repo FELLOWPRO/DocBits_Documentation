@@ -1,5 +1,7 @@
 # Recherche rapide
 
+Utilisez Ctrl/Cmd + K pour les pages et le tableau de bord pour les documents. Combinez les filtres avec AND ou OR. Les champs extraits nécessitent la recherche plein texte. [20 exemples de recherche](../../../practice/search-examples.md) · [Recherche Rapide Globale](../global-quick-search.md)
+
 La **Recherche rapide** est le moyen le plus rapide de trouver des documents sur le tableau de bord. Vous tapez ce que vous cherchez — un nom, un statut, un montant, une date — et la liste des documents se filtre instantanément.
 
 Ce guide est organisé selon la façon dont la recherche se construit :

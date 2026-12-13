@@ -1,5 +1,7 @@
 # Vidéothèque
 
+[Écran de validation](end-user-and-partner-section/end-user-section/validation-screen/README.md) · Utilisateurs · 1:42 · [Chapitres et sous-titres](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/fr.html) · [Transcription](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/invoice-validation-customer/v1/fr.txt)
+
 **[Parcourir toutes les vidéos dans le lecteur →](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/fr/965640b7c7fad209/index.html)**
 
 Choisissez un thème puis un titre pour ouvrir la vidéo. Le lecteur affiche uniquement les vidéos en français.

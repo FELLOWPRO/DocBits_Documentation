@@ -1,5 +1,7 @@
 # Écran de Correspondance des Bons de Commande
 
+[Vérifier une facture en 5 minutes](../../../practice/invoice-check.md) · [Diagnostic par symptôme](../../../practice/diagnosis.md) · [Statut des documents](../dashboard/document-status.md)
+
 **Écart sur la commande** · Vérifiez numéro, fournisseur et unité. Sur 118 EUR, si 50 EUR sont rapprochés, il reste 68 EUR. [Consultant senior · écart sur un bon de commande](../../../practice/50-cases.md#chat-4)
 
 Utilisez **PO Matching** pour comparer les lignes de bon de commande chargées pour un document avec les lignes de facture extraites. Les données du bon de commande peuvent provenir d’une intégration ERP ou d’un autre import configuré. L’écran affiche le document à côté des deux tableaux afin que vous puissiez vérifier les montants, les quantités, les prix et les écarts avant d’enregistrer ou d’exporter.

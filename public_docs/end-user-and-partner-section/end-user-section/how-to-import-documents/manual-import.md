@@ -1,5 +1,7 @@
 # Importation Manuelle
 
+[Vérifier une facture en 5 minutes](../../../practice/invoice-check.md) · [Diagnostic par symptôme](../../../practice/diagnosis.md) · [Statut des documents](../dashboard/document-status.md)
+
 Si vous souhaitez importer des documents manuellement dans DocBits, suivez ces étapes simples :
 
 {% embed url="https://youtu.be/5_11Q0JbeaU" %}
@@ -13,6 +15,10 @@ Tutoriel d’importation DocBits : téléverser des documents, glisser-déposer 
 * Une fois les fichiers importés, ils auront le statut initial de "En cours". Pendant ce temps, l'importation est en cours de traitement et l'édition du fichier n'est pas possible. Le temps de traitement peut varier en fonction de la taille et de la complexité du fichier.
 * Une fois le fichier traité, il recevra le statut "Prêt pour la validation". Vous pouvez maintenant commencer le processus de validation.
 
-<figure><img src="../../../.gitbook/assets/s150-manual-import1-fr.png" alt="Dialogue d’import manuel de documents."><figcaption><p>Dialogue d’import manuel de documents.</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/s150-manual-import1-fr.png" alt="Dialogue d’import manuel de documents."><figcaption><p>① Choisir le fichier</p></figcaption></figure>
+
+② [Recherche rapide](../dashboard/quick-search.md) · `status=ready_for_validation`
+
+<figure><img src="../../../.gitbook/assets/s150-quick_search_05_status-fr.png" alt="Saisie du filtre de statut technique ready_for_validation."><figcaption><p>② Saisie du filtre de statut technique ready_for_validation.</p></figcaption></figure>
 
 **Comment importer une seule facture ?** · [Import et recherche](../../../practice/50-cases.md#set-1)

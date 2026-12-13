@@ -4,6 +4,8 @@
 
 Dit overzicht is gebaseerd op de sandbox van 11 december. De beschikbaarheid hangt af van de uiteindelijke versie, de ingeschakelde modules en de toegangsrechten.
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-nl.mp4" %}
+
 ## Nieuwe functies
 
 Met V2612 introduceert DocBits twee OCR-versies, **Nexus** en **Nexus Classic**.

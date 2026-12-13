@@ -1,5 +1,9 @@
 # Pantalla de Validación
 
+Compare el texto OCR con el original y localice la regla que marcó el campo.
+
+[Su primera factura en 15 minutos](../../../practice/first-invoice.md) · [Comprobación de campos de cabecera: de dónde vienen los datos](header-field-check.md) · [Registros de ejecución de reglas](../../../administration-and-setup/settings/global-settings/document-types/rule-execution-logs.md)
+
 ## Corregir y guardar una factura como revisora
 
 Compare la factura original con los campos y sus tres líneas, corrija el número, guarde y recargue para comprobar el valor almacenado. La grabación utiliza una factura electrónica sintética y una cuenta de revisión normal. Guardar esta corrección es distinto del entrenamiento de extracción, la aprobación y la exportación.

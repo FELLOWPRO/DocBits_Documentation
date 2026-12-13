@@ -332,3 +332,5 @@ Campo de encabezado · Error · *Orden de Compra* · Aplica cuando *Monto Total*
 * [Transformation Rules](transformation-rules/) — corrija los valores antes de que se validen
 * [Layout Selection Rules](layout-manager/layout-selection-rules.md) — elija el diseño que utiliza un documento
 * [Validación de configuración y puntuación de coincidencia](fields/setting-validation-and-match-score.md) — ajustes de validación por campo
+
+**¿Cómo hago obligatorio el número de factura?** · [Campos y reglas](../../../../practice/50-cases.md#set-3)

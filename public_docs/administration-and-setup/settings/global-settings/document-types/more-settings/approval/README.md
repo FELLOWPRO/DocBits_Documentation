@@ -79,3 +79,5 @@ Consulte [Navegando el Administrador de Diseño](../../layout-manager/navigating
 - [Grupos, usuarios y permisos](../../../groups-users-and-permissions/README.md)
 - [Historial de aprobaciones](approval-history.md)
 - [Sello de aprobación](approval-stamp.md)
+
+**¿Quién da la segunda aprobación?** · [Aprobación y flujo](../../../../../../practice/50-cases.md#set-5)

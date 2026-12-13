@@ -70,3 +70,5 @@ Las herramientas del DocBits MCP se describen en la documentación de [DocBits M
 * [Entrenamiento de Campos de Línea / Tabla de Entrenamiento](../../../administration-and-setup/setup/document-training/training-line-fields-table-training/README.md)
 * [Tabla AI](../../../end-user-and-partner-section/end-user-section/ai-table/README.md)
 * [Configuración de Registros](../../../administration-and-setup/settings/log-settings/README.md)
+
+**¿Qué método extrajo el valor?** · [Diagnóstico](../../../practice/50-cases.md#set-6)

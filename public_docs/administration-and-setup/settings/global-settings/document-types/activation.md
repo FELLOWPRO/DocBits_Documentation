@@ -15,3 +15,5 @@ Un tipo desactivado ya no está disponible para el procesamiento. Antes de desac
 {% endhint %}
 
 Un **tipo de documento personalizado recién creado está inactivo de forma predeterminada**. Active **Activar** cuando termine el asistente de creación; de lo contrario, el tipo no procesa documentos. DocBits proporciona los tipos de documento predeterminados, que no se pueden eliminar. También puede crear y gestionar tipos personalizados, y eliminarlos con el icono de papelera de su tarjeta (consulte [Tipos de documentos](README.md#eliminar-un-tipo-de-documento-personalizado)). Consulte [Agregar y editar tipos de documentos](adding-editing-document-types.md) para conocer los siguientes pasos de configuración y [Columnas de tabla](table-columns/README.md) para configurar las posiciones extraídas.
+
+**¿Está activo el tipo de documento?** · [Campos y reglas](../../../../practice/50-cases.md#set-3) · [Consultoría júnior · configurar notas de crédito](../../../../practice/50-cases.md#chat-2)

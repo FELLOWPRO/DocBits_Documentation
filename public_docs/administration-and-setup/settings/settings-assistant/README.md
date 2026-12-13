@@ -64,3 +64,5 @@ Mencione el ajuste o la tarea que quiere completar. Si una respuesta no tiene un
 
 * [Settings Assistant: qué puede hacer el chat](settings-assistant-chat.md)
 * [Información de la empresa](../global-settings/company-information/README.md)
+
+**¿Por qué no veo la bombilla?** · [Conexiones y acceso](../../../practice/50-cases.md#set-4)

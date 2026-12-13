@@ -73,3 +73,5 @@ Importe total factura = Importe neto + Importe iva
 ```
 
 <mark style="color:red;">**Nota:**</mark> Si el valor extraído y el valor validado no coinciden, el documento no puede ser procesado. Aparecerá un error de **Desajuste de Montos** para el campo correspondiente.
+
+**¿Qué bloquea la validación?** · [Revisión del documento](../../../practice/50-cases.md#set-2)

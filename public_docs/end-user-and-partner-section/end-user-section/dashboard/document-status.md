@@ -56,3 +56,5 @@ En las tareas del documento, creo una tarea concreta para nuestro administrador 
 Tras volver a cargar, compruebo que la tarea está guardada y asignada a la persona adecuada. La tarea permanece abierta hasta que se aclare la causa. Crear una tarea no es todavía una exportación exitosa.
 
 <figure><img src="../../../.gitbook/assets/customer-verify-es-recovery-export-v1.png" alt="Tarea guardada y asignada al administrador"><figcaption><p>Tarea guardada y asignada al administrador</p></figcaption></figure>
+
+**¿Qué significa el estado actual?** · [Importación y búsqueda](../../../practice/50-cases.md#set-1)

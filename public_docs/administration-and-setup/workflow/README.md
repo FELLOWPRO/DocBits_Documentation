@@ -165,3 +165,5 @@ Al ensamblar estos tres componentes—Disparador, Condición y Acción—el Moto
 ## Aprendizaje desde principiante hasta experto
 
 [Aprendizaje desde principiante hasta experto](workflow-learning-path.md). Recorra los niveles en orden. Leer no basta: cada nivel termina con una configuración propia, una expectativa verificable y pruebas. P0 evita errores básicos de ejecución; P1 profundiza en datos, decisiones de negocio e integraciones.
+
+**¿Cuándo se inicia el flujo?** · [Aprobación y flujo](../../practice/50-cases.md#set-5) · [Validar un Workflow](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/training/library/v3/es/7899ff8f93d664b0/index.html?v=short-workflow-validate)

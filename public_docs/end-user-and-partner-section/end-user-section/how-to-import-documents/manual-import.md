@@ -14,3 +14,5 @@ DocBits Tutorial de importación: cargar documentos, arrastrar y soltar + clasif
 * Una vez que el archivo haya sido procesado, recibirá el estado de "Listo para Validación". Ahora puedes iniciar el proceso de validación.
 
 <figure><img src="../../../.gitbook/assets/s150-manual-import1-es.png" alt="Diálogo de carga manual de documentos."><figcaption><p>Diálogo de carga manual de documentos.</p></figcaption></figure>
+
+**¿Cómo cargo una sola factura?** · [Importación y búsqueda](../../../practice/50-cases.md#set-1)

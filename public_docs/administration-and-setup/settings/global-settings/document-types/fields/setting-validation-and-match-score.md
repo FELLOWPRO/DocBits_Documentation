@@ -32,3 +32,5 @@ El valor de **Puntuación de coincidencia** es la puntuación de coincidencia m�
 Un campo se comprueba en este orden: **Requerido** (falta el valor), después **Forzar la validación** y, por último, los umbrales de OCR y Puntuación de coincidencia.
 
 Para las demás columnas, consulte [Campos](README.md) y [Configuración de Propiedades de Campo](configuring-field-properties-1.md).
+
+**¿Cuándo es fiable una coincidencia?** · [Diagnóstico](../../../../../practice/50-cases.md#set-6)

@@ -97,3 +97,5 @@ Los detalles enumeran estos campos: **outcome**, **executed**, **rule_type**, **
 * [Reglas de transformación](transformation-rules/README.md)
 * [Condiciones de la regla (se aplica cuando)](rule-conditions-applies-when.md)
 * [Reglas de selección de diseño](layout-manager/layout-selection-rules.md)
+
+**¿Qué regla ha marcado el campo?** · [Diagnóstico](../../../../practice/50-cases.md#set-6) · [Consultoría sénior · comprobar una regla](../../../../practice/50-cases.md#chat-3)

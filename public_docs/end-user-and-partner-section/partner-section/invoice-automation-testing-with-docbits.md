@@ -55,3 +55,5 @@ Este documento describe el plan de pruebas para la automatización de facturas u
 
 * **Refresco de Capacitación**: Ofrecer una sesión de capacitación de repaso si es necesario.
 * **Plan de Soporte**: Desarrollar un plan de soporte para la fase inicial de implementación para asegurar una transición fluida.
+
+**¿Cómo documento la aceptación del cliente?** · [Operación y entrega](../../practice/50-cases.md#set-9)

@@ -4,6 +4,8 @@
 
 本预告基于 12 月 11 日的沙盒版本。具体功能取决于最终发布的版本、已启用的模块及用户权限。
 
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/v2612-zh.mp4" %}
+
 ## 新功能
 
 V2612 为 DocBits 引入了两个 OCR 版本，分别是 **Nexus** 和 **Nexus Classic**。

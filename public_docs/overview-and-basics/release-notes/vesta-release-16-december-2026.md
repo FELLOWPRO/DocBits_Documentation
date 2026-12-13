@@ -56,7 +56,7 @@ V2612 为 DocBits 引入了两个 OCR 版本，分别是 **Nexus** 和 **Nexus C
 
 ## 合作伙伴与咨询团队
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v1/zh.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/zh.mp4" %}
 
 **能为客户留出多少时间？** 用日常语言向 Company Brain 提问，即可在上传的客户指南中查找相关原文。通过 DocBits 聊天助手检查设置，再用 MCP 对比目标字段、整理交接事项。由客户核对 ERP 接收结果并审批变更。
 

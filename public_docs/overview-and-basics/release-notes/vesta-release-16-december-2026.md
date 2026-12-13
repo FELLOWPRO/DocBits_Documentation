@@ -56,7 +56,7 @@ Selezionare un motivo di intervento manuale, il periodo e il tipo di documento, 
 
 ## Partner e consulenza
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/it.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v3/it.mp4" %}
 
 **Quanto tempo puoi dedicare ai clienti?** Chiedi a Company Brain di trovare il passaggio nella guida cliente caricata. La chat DocBits aiuta a verificare le impostazioni. Con MCP puoi confrontare i campi di destinazione e preparare i punti aperti. Il cliente controlla la ricezione nell’ERP e approva le modifiche.
 

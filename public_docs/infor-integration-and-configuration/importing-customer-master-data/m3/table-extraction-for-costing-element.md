@@ -39,9 +39,9 @@
 5. 上传前，请与管理员一起检查 **On Conflict**、**Replace All** 和 **Auto Generate Id**。这些选择可能会更改已导入的数据。**Cancel** 关闭对话框而不导入；在确认 CSV 和选项后，**Upload** 开始导入。
 6. 导入后，在 **Imported** 下打开新条目，确认可以看到预期的成本要素代码和描述。
 
-<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="当前 DocBits 英文界面的 Lookup Master Data 页面，显示 Imported 组及其加号按钮"><figcaption><p>Imported 旁边的加号按钮用于打开 CSV 上传对话框。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-lookup-master-data-en.png" alt="当前 DocBits 英文界面的 Lookup Master Data 页面，显示 Imported 组及其加号按钮"><figcaption><p><em>图示语言 · 英语</em> — Imported 旁边的加号按钮用于打开 CSV 上传对话框。</p></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="当前英文界面的 Upload CSV 对话框，显示 Data Type、File、Delimiter、On Conflict、Replace All 和 Auto Generate Id"><figcaption><p>上传前请使文件的分隔符与设置一致，并检查替换选项。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/dbdc160-upload-csv-en.png" alt="当前英文界面的 Upload CSV 对话框，显示 Data Type、File、Delimiter、On Conflict、Replace All 和 Auto Generate Id"><figcaption><p><em>图示语言 · 英语</em> — 上传前请使文件的分隔符与设置一致，并检查替换选项。</p></figcaption></figure>
 
 ## 4. 检查提取设置
 
@@ -50,3 +50,5 @@
 <figure><img src="../../../.gitbook/assets/table-extraction-costing-element-20261207.png" alt="当前 DocBits 英文界面的 Classification and Extraction 页面，Extraction 部分显示 Table extraction for costing element 设置"><figcaption><p>该设置位于 Classification and Extraction 的 Extraction 部分。</p></figcaption></figure>
 
 Lookup Master Data 和 Upload CSV 对话框的 Sandbox 截图展示了合成组织 **DocBits Documentation Test A** 中的当前控件。编写本指南时没有上传任何 M3 导出文件或 CSV，因此必须在您自己的环境中核实导入结果。
+
+**相关指南** · [M3](README.md) · [字段映射](../field-mappings.md)

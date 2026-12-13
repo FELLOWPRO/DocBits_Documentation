@@ -95,3 +95,5 @@
 在双因素身份验证窗口中配置邮件验证。输入自己账户收到的代码，并按流程确认。
 
 在双因素身份验证窗口中配置身份验证应用。仅在获准的应用中保存密钥，并使用当前临时代码确认。
+
+**相关指南** · [获取访问权限并登录](../end-user-and-partner-section/end-user-section/getting-access-and-signing-in.md) · [凭据的安全存储](secure-storage-of-credentials.md)

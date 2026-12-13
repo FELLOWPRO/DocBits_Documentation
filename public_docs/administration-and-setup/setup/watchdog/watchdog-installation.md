@@ -134,3 +134,5 @@ WatchDog.exe start
    <!-- Obsolete illustration retired: Retire obsolete English V1 configuration illustration. The complete explicitly deprecated V1 instructions remain in their historical section, without substituting an unrelated modern screen. -->
 
 </details>
+
+**相关指南** · [WatchDog](README.md)

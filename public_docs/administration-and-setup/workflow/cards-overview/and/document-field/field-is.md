@@ -62,3 +62,5 @@
 [打开带中文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/zh-theme-v4.html)
 
 [阅读文字稿](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-card-field-status-admin/v1/zh.txt)
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

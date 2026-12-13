@@ -1,5 +1,7 @@
 # 选择合适的自动化工具
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/choose-automation/v1/en.mp4" %}
 
 这段五分钟的视频分为四部分，讲解相同的主题：**0:00** 各工具在文档流程中的运行位置，**1:27** 代码、工作流与对比，**2:33** 各工具能做什么和不能做什么，**3:33** 最佳实践和常见错误。

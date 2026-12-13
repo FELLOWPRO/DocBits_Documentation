@@ -77,8 +77,8 @@ AI 助手或 Playwright 脚本无法自行点击；它们会请求 DocBits 在 *
 
 ## 从 AI 助手启动（MCP）
 
-如果您的 AI 助手已连接到 DocBits（请参阅 [DocBits MCP](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp)
-和[使用 Claude 或 Codex 配置 DocBits](https://docs.docbits.com/advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex)）：
+如果您的 AI 助手已连接到 DocBits（请参阅 [DocBits MCP](../../../../advanced-functions-and-tools/docbits-mcp/README.md)
+和[使用 Claude 或 Codex 配置 DocBits](../../../../advanced-functions-and-tools/docbits-mcp/configuration-with-claude-or-codex.md)）：
 
 1. 在某个浏览器标签页中允许从外部启动（见上文）。
 2. 向助手发出请求，例如：*“列出我的 DocBits 测试输入，并在我已注册的浏览器标签页中启动‘Invoice LT-2026-0001 ready for validation’。然后告诉我结果。”*

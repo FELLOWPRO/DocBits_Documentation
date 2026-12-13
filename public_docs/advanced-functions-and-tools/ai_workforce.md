@@ -1,6 +1,6 @@
 # AI 工作团队
 
-<figure><img src="../.gitbook/assets/docnet-agents-infographic-en.png" alt="AI 工作团队智能体信息图"><figcaption><p>DocBits 多智能体系统，用于自主处理文档</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/docnet-agents-infographic-en.png" alt="AI 工作团队智能体信息图"><figcaption><p><em>图示语言 · 英语</em> — DocBits 多智能体系统，用于自主处理文档</p></figcaption></figure>
 
 ## 概览
 

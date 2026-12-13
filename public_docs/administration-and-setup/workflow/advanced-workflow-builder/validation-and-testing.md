@@ -6,12 +6,12 @@ description: "验证结构，选择文档或自定义测试输入，查看节点
 
 ## 视频：变量、测试与激活
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4" %}
 
-[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/en.vtt) · 1:53
+[打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/advanced_workflows_testing/v3/zh.vtt) · 1:50
 
 <details>
-<summary>转录文本（英文）</summary>
+<summary>转录文本</summary>
 
 使用大括号图标打开 Variables。选择 Text、Number、Yes or No 或 Document。Search 会查找变量名称。Document 变量存储由专用 Workflow 操作设置的引用。此表单不接受文档值。
 
@@ -33,29 +33,29 @@ description: "验证结构，选择文档或自定义测试输入，查看节点
 
 ## 验证
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.mp4" %}
 
-**Video:** 验证一个 Workflow · 0:50 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.vtt)
+**Video:** 验证一个 Workflow · 0:44 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.vtt)
 
 <details>
 
-<summary>文字稿（英文）</summary>
+<summary>中文讲解要点</summary>
 
-**Validate checks how the workflow is built** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.mp4#t=0.25)
+**验证检查 Workflow 的结构** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.mp4#t=0.25)
 
-Before you save, click Validate in the toolbar. It checks how the workflow is built: whether a When card starts it, whether every card is connected, and whether the paths make sense. Problems are listed above the canvas.
+保存前，单击工具栏中的 Validate 检查触发卡片、节点连接和工作流结构。
 
-**Click a message to find the card** · [0:16](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.mp4#t=16.416)
+**点击消息找到卡片** · [0:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.mp4#t=14.083)
 
-Click a message to jump to the card it is about. Here the assign card is not connected, so it would never run. Connect it.
+单击提示跳转到相应卡片。示例中的分配卡片没有连接，无法执行，请先连接卡片。
 
-**No messages: the workflow is valid** · [0:27](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.mp4#t=27.416)
+**没有消息：Workflow 有效** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.mp4#t=22.916)
 
-Validate again. When nothing is left, the workflow is valid and you can save it.
+再次验证。解决所有提示后再保存。
 
-**Validate first, then test** · [0:33](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/en.mp4#t=33.95)
+**先验证，再测试** · [0:28](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-validate/v1/zh.mp4#t=28.816)
 
-Save runs the same checks, but it saves the workflow even if problems are left, so validate first. Validate does not check your data or the settings inside the cards. To see what a workflow does with a real document, test it.
+保存时也会检查结构，但存在问题的工作流仍可能被保存。验证不会检查实际数据或卡片中的业务配置，请另行测试。
 
 </details>
 
@@ -78,51 +78,51 @@ Save runs the same checks, but it saves the workflow even if problems are left, 
 
 ## 选择测试输入
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4" %}
 
-**Video:** 测试一个 Workflow · 1:42 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.vtt)
+**Video:** 测试一个 Workflow · 1:28 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.vtt)
 
 <details>
 
-<summary>文字稿（英文）</summary>
+<summary>中文讲解要点</summary>
 
-**Test before you switch it on** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=0.25)
+**启用之前先测试** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=0.25)
 
-Test a workflow before you switch it on. A test runs what is on the canvas right now, also changes you have not saved yet. Actions such as assigning or exporting are only simulated, so the document stays as it is.
+启用前先测试。测试使用画布上的当前配置，包括尚未保存的更改。
 
-**Test the whole workflow** · [0:15](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=15.75)
+**测试整个 Workflow** · [0:12](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=12.683)
 
-Here is a workflow that is not saved yet. To test the whole workflow, click Test Workflow in the toolbar.
+单击工具栏中的 Test Workflow，测试整个工作流。
 
-**Choose a test document** · [0:23](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=23.65)
+**选择测试文档** · [0:20](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=20.283)
 
-Choose the document to test with. Workflows that do not need a document can also be tested without one. Search for the document by its name, select it and click Test.
+按文档名称搜索并选择测试文档。无需文档的工作流也可以直接测试。
 
-**Read the result on the canvas** · [0:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=37.016)
+**在画布上查看结果** · [0:31](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=31.55)
 
-The test follows the path the document takes. This invoice is not pending approval, so the And card ends with a failed condition, and the orange path continues to the assign card. Paths that were not taken are greyed out, and the banner at the top shows the result and how long the test took.
+观察执行路径。示例发票并非待批准状态，因此 And 卡片的条件不满足，测试沿橙色路径继续。
 
-**Details for every card** · [0:55](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=55.95)
+**每张卡片的详情** · [0:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=46.95)
 
-Click Details to see every card with its result and message. Re-test runs the test again after you have changed something.
+打开 Details 查看每张卡片的结果和消息。修改后使用 Re-test 重新测试。
 
-**Test a single card** · [1:05](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=65.85)
+**测试单张卡片** · [0:54](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=54.383)
 
-To test a single card, hover over it and click the play button. You can also right-click the card and choose Test from this node. The test starts at this card, with the same choice of document.
+将鼠标移到卡片上并单击播放按钮，或右键选择 Test from this node，从该节点开始测试。
 
-**Hover the badge for details** · [1:19](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=79.75)
+**悬停徽标查看细节** · [1:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=66.75)
 
-Only this card and the cards after it run. Hover over the badge to see the card's result. Change the card and test again until it does what you expect.
+这时只有该卡片和后续卡片会运行。将鼠标移到标记上查看结果，修改后再次测试。
 
-**What the colours mean** · [1:30](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/en.mp4#t=90.916)
+**颜色的含义** · [1:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-testing/v1/zh.mp4#t=78.15)
 
-In short: green means success, orange a failed condition, and red an error. Cards that did not run are faded and get a grey badge.
+绿色表示成功，橙色表示条件不满足，红色表示错误。未运行的卡片会变淡并显示灰色标记。
 
 </details>
 
 使用工具栏的 **play-circle** 或 **Cmd/Ctrl + Shift + T** 打开 **Select Test Document**。
 
-<figure><img src="../../../.gitbook/assets/advanced_workflows_test_picker_en.png" alt="Select Test Document 包含文档搜索、自定义数据和 Test Without Document"><figcaption><p>选择你的卡片所需的输入。与文档无关的测试无法验证依赖文档的条件。</p></figcaption></figure>
+要比较同一工作流在不同输入下的行为，请先用 **Search Document** 选择测试文档，再用 **Custom Data** 测试边界值。
 
 | 选项 | 方式 | 适用场景 |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ In short: green means success, orange a failed condition, and red an error. Card
 | **Custom Data** | 输入有效的 document-data JSON 并测试。这需要 document-data 结构，而不是任意的键值 JSON。 | 当你已知结构时，用于受控输入和边界情况。 |
 | **Test Without Document** | 不选择文档直接运行。 | 与文档无关的卡片和控制流检查。 |
 
-<figure><img src="../../../.gitbook/assets/advanced_workflows_custom_data_en.png" alt="Custom Data 选项卡，包含 document-data JSON 输入"><figcaption><p>对受控场景使用完整的 document-data JSON。仅凭占位符注释并不能提供依赖文档的卡片所需的字段。</p></figcaption></figure>
+**边界值测试** — 保留测试文档的数据结构，仅修改要验证的字段。例如对“大于 500”的条件，分别使用 499、500 和 501，记录每次选中的分支。
 
 **Start play control**会直接测试，不打开选择器。节点上的 **Test from here** 从该点开始。必需的下游上下文仍必须存在。部分测试不会验证被省略的触发器和上游检查。
 

@@ -52,3 +52,5 @@
 | 成本核算运算符 | 需要定义其相关性 |
 
 \
+
+**相关指南** · [M3](README.md) · [M3 API 导出诊断指南](../../../overview-and-basics/faq/infor-m3-m3-integration/m3-api-export-diagnostic-guide.md)

@@ -19,3 +19,5 @@ PO 匹配界面提供专用快捷键，以简化匹配流程：
 * **Control + C / Alt + C** – 选择采购订单行，以开始将其映射到发票行项目并设置映射流程。
 * **Control + V / Alt + V** – 将选中的采购订单行映射到发票行项目，高效关联数据。
 * **Option + Shift + Left Click** – 选择第一条和最后一条已选行之间的所有采购订单行，简化批量选择流程。
+
+**相关指南** · [采购订单匹配规则](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

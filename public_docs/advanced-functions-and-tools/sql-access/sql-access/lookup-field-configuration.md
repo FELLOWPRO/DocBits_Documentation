@@ -128,3 +128,5 @@
 * **典型内容**：UUID 字符串；如果未删除，则为 `None`。
 
 本文档详细介绍了 `public.lookup_field_configuration` 表中每一列的结构和用途，帮助开发人员全面了解系统中查找字段的配置和管理方式。
+
+**相关指南** · [查找配置](lookup-configuration.md) · [SQL 访问](README.md)

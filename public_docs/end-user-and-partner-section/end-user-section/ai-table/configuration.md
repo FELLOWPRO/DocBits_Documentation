@@ -13,7 +13,7 @@
 * **使用结构化提取（人工智能）**: 此开关设置组织的结构化输出默认值。实际请求的列取决于 Use AI 的默认/是/否选择、模板覆盖及供应商训练。完整指南说明配置、预览及示例。 [表格的 Structured Output](structured-output.md).
 * **Save extraction rules (Admin only)**：开启后，只有组织管理员可以保存和导出提取规则。
 
-<figure><img src="../../../.gitbook/assets/ai-table-settings-extraction-admin-only-en.png" alt="Save extraction rules (Admin only) 开关"><figcaption><p><strong>Save extraction rules (Admin only)</strong> 用于控制谁可以使用 <strong>Save as training</strong>。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-settings-extraction-admin-only-en.png" alt="Save extraction rules (Admin only) 开关"><figcaption><p><em>图示语言 · 英语</em> — <strong>Save extraction rules (Admin only)</strong> 用于控制谁可以使用 <strong>Save as training</strong>。</p></figcaption></figure>
 
 ### 按列使用 AI <a id="use-ai-per-column"></a>
 

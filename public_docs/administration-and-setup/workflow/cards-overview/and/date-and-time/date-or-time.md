@@ -39,3 +39,5 @@
 ## 结论：
 
 “日期或时间”工作流卡片将运行时间变为工作流条件。无需每次修改工作流，即可将步骤限制在固定时段或某个计划的时间窗口内。
+
+**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

@@ -10,6 +10,8 @@ description: 使用 Claude 和 DocBits MCP 设计发票 Workflow，选择其中�
 
 从你业务中已经在使用的一条规则开始。在这里，金额超过 1,000 的发票进入审核，而总额为 1,000 或以下的发票走标准路径。Claude 帮助说明这些决策并测试自定义条件。之后你可以在 DocBits Workflow Builder 中检查已连接的流程。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.mp4" %}
 
 [观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflow-design-office-preview-admin/v5/en.html)
@@ -19,6 +21,8 @@ description: 使用 Claude 和 DocBits MCP 设计发票 Workflow，选择其中�
 视频中的八个测试覆盖了该自定义条件。DocBits 中展示的 Workflow 是使用标准卡片构建的草稿。请单独审核并安装自定义卡片，并在激活前在你的环境中测试完整流程。
 
 ## Workflow 规划：讲解
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-workflows-feature/v1/en.mp4" %}
 

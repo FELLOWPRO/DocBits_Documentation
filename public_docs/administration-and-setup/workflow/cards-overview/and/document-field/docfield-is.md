@@ -128,3 +128,5 @@
 **预期结果及反例：** `1200` 满足条件。`1000` 和 `900` 均不满足条件，因为运算符 `>` 要求字段值严格大于 `1000`。
 
 这是说明性配置和预期结果。使用测试组织中配置的字段、用户和组；这并不是说这个例子已经被执行了。
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

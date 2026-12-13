@@ -17,3 +17,5 @@ DocBits 中的各处都设有帮助图标，帮助您了解各项功能的实际
 点击后，系统会显示以下工单表单。
 
 您可以在此填写详细信息并描述错误。如果适用，您还可以附上问题截图和相关文件。
+
+**相关指南** · [用户支持](../ressources-and-support/user-support.md) · [支持门户状态](../ressources-and-support/support-portal-status.md)

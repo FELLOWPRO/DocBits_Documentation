@@ -13,6 +13,8 @@ R1.0.15）中的变更，涵盖自 [9 月 15 日热修复版本](incremental-upd
 
 发布概览视频（英文）：
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-10-14/en.mp4" %}
 
 ---

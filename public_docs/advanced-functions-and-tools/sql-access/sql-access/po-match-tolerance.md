@@ -107,3 +107,5 @@
 * **典型内容**：字符串，通常为 'value'，表示容差的计量类型。
 
 本文档详细介绍了 `public.po_match_tolerance` 表中的每个字段，说明了它们在采购订单管理中的潜在内容和作用。
+
+**相关指南** · [采购订单行](purchase-order-line.md) · [SQL 访问](README.md)

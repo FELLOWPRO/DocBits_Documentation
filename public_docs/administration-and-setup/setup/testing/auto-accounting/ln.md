@@ -9,3 +9,5 @@
 ![](https://lh7-us.googleusercontent.com/pbvFiudy0xpItlMyi2h047J3edFK7Vmz5zxJqk5q82XVwT42EHnCdscu-P0I-Yg4L9Fv7iA9dIipiJY5FlUMFxsXHNTftgodKWiXRRLeQoAcTfxkfySVWxqBzMvrJfx\_eFijHC-Mnz7laYSrr3utkSI)
 
 在此处，您可以确认这些行项目是否与您使用自动会计功能导出的内容一致。
+
+**相关指南** · [测试自动记账](README.md)

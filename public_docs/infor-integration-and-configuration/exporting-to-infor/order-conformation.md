@@ -203,3 +203,5 @@ TNV_InvoiceTable_name=InvoiceRows
 {% hint style="info" %}
 请参阅此处的[示例](https://github.com/Fellow-Consulting-AG/docbits/tree/main/M3_CaptureDocumentToProcessPurchaseOrder2.xml)：Infor OS 工作流 - 2024 年 6 月 11 日更新
 {% endhint %}
+
+**相关指南** · [导出至 Infor](README.md)

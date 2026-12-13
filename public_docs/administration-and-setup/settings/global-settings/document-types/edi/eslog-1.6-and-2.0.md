@@ -7,9 +7,9 @@
 1. 前往 **Settings → Document Types → Invoice → E-Doc**。
 2. 展开 **E-SLOG 1.6** 或 **E-SLOG 2.0**。每种格式都有自己的三项配置。
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-142-eslog-16-en.png" alt="英文 Sandbox 中的 E-SLOG 1.6 格式，包含 Transformation、Preview 和 Extraction Paths 行"><figcaption>Invoice E-Doc 列表中的 E-SLOG 1.6。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-142-eslog-16-en.png" alt="英文 Sandbox 中的 E-SLOG 1.6 格式，包含 Transformation、Preview 和 Extraction Paths 行"><figcaption><em>图示语言 · 英语</em> — Invoice E-Doc 列表中的 E-SLOG 1.6。</figcaption></figure>
 
-<figure><img src="../../../../../.gitbook/assets/dbdc-142-eslog-20-en.png" alt="英文 Sandbox 中的 E-SLOG 2.0 格式，包含 Transformation、Preview 和 Extraction Paths 行"><figcaption>E-SLOG 2.0 为相同的三个步骤提供了单独的配置。</figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/dbdc-142-eslog-20-en.png" alt="英文 Sandbox 中的 E-SLOG 2.0 格式，包含 Transformation、Preview 和 Extraction Paths 行"><figcaption><em>图示语言 · 英语</em> — E-SLOG 2.0 为相同的三个步骤提供了单独的配置。</figcaption></figure>
 
 | 条目 | 控制内容 | 后续指南 |
 | --- | --- | --- |

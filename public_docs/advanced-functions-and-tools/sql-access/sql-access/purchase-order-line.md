@@ -259,3 +259,5 @@
 * **含义**：行项目的扩展金额。
 * **作用**：描述性字段。
 * **典型内容**：表示扩展金额的数值；如果没有折扣或额外费用，可能等于 total\_amount。
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

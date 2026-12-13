@@ -384,3 +384,5 @@ except ValueError:
 | `score_description` | string | 分数说明 |
 | `page` | int | 找到字段的页码 |
 | `rule` | string | 应用的提取规则 |
+
+**相关指南** · [DocBits 中的脚本编写](README.md)

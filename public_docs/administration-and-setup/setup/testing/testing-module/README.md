@@ -31,7 +31,7 @@
 
 ## 谁可以使用
 
-该模块面向 **组织管理员**（请参阅[管理员权限](https://docs.docbits.com/administration-and-setup/settings/global-settings/groups-users-and-permissions/users/admin-privileges)）。
+该模块面向 **组织管理员**（请参阅[管理员权限](../../../settings/global-settings/groups-users-and-permissions/users/admin-privileges.md)）。
 在组织管理员将其开启之前，所有组织均默认关闭该模块。
 
 1. 打开 **设置**。在侧边栏的 **系统与管理** 下，选择 **Testing**。

@@ -96,3 +96,5 @@
 默认情况下，表格涵盖当前日历月。使用 **Select** 打开日历并选择其他范围，然后用 **OK** 确认（或用 **Close** 退出）。选择单个日期时，只报告该日。要排序，请点击 **Type**、**From**、**To** 或 **Remaining tokens** 标签旁边的小上下箭头；点击标签本身不会排序。
 
 <figure><img src="../../../.gitbook/assets/subscriptions-usage-calendar-20261207-zh.png" alt="打开了选择日历的订阅使用情况表格"><figcaption><p>用于选择其他期间的选择日历。</p></figcaption></figure>
+
+**相关指南** · [全局设置](README.md)

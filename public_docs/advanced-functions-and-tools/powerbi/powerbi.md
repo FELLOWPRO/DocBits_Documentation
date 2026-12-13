@@ -34,3 +34,5 @@ description: 通过 ODBC 将 Power BI 连接到 ClickHouse
 报表准备好后，可发布到 Power BI Service。计划刷新取决于工作区的许可证或容量及连接模式。为 ODBC 数据源配置可访问的网关，并准备匹配的驱动程序、DSN 和凭据。启用日常计划之前，先执行刷新并检查刷新历史记录。
 
 [ODBC 连接器文档](https://learn.microsoft.com/en-us/power-query/connectors/odbc) · [计划刷新文档](https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-scheduled-refresh)
+
+**相关指南** · [通过只读数据库连接](connect-via-read-only-database.md) · [SQL 访问](../sql-access/sql-access/README.md)

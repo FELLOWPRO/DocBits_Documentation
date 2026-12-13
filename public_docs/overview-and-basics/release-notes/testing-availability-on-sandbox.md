@@ -37,3 +37,5 @@ hidden: true
 ***
 
 **注意**：此页面将定期更新，以反映沙盒环境中测试可用性和即将开放测试的更新信息。
+
+**相关指南** · [发行说明](README.md) · [DocBits 发布生命周期策略](../docbits-release-lifecycle-strategy.md)

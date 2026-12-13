@@ -8,7 +8,7 @@
 2. 停留在 **General**，并展开 **Extraction**。
 3. 在表格提取所需字段下方找到 **Table extraction for costing element**。管理员可以为组织启用此开关。
 
-<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><strong>Table extraction for costing element</strong> 开关位于 <strong>Use Structured Extraction (AI)</strong> 和 <strong>Auto extract tax code</strong> 之间。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/costing-table-extraction-setting-en.png" alt="The Extraction section of the Classification and Extraction settings with the switches Table Extraction, AI Table extraction, Use Table Extraction Vision, Use Structured Extraction, Table extraction for costing element, Auto extract tax code, Save extraction rules, Extract hidden fields and the AI model selector"><figcaption><p><em>图示语言 · 英语</em> — <strong>Table extraction for costing element</strong> 开关位于 <strong>Use Structured Extraction (AI)</strong> 和 <strong>Auto extract tax code</strong> 之间。</p></figcaption></figure>
 
 {% hint style="info" %}
 仅启用该开关不会创建成本要素或发票行。请先配置这些要素并导入所需数据。链接的[成本要素设置指南](../../../../infor-integration-and-configuration/importing-customer-master-data/m3/table-extraction-for-costing-element.md)介绍了 M3 示例。其他提取控制项请参阅 [Classification and Extraction](README.md)。

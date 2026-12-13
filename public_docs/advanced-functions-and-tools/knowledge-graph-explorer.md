@@ -2,7 +2,7 @@
 
 知识图谱探索器可帮助你查看供应商、文档、采购订单及其他记录之间的关联。想要追踪某种关系或查看有多少关联项时，可以使用它。以下示例展示了英文沙盒测试组织中的空图谱。
 
-<figure><img src="../.gitbook/assets/graph-explorer-en.png" alt="DocBits Documentation Test A 中的英文知识图谱探索器，图谱为空，包含搜索框、视图选择器、类型筛选器、节点和边的计数、置信度区域、Rebuild Graph 按钮和 Analytics 标签"><figcaption><p>空图谱的节点数和边数均为零。搜索项目或重建图谱即可开始使用。</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/graph-explorer-en.png" alt="DocBits Documentation Test A 中的英文知识图谱探索器，图谱为空，包含搜索框、视图选择器、类型筛选器、节点和边的计数、置信度区域、Rebuild Graph 按钮和 Analytics 标签"><figcaption><p><em>图示语言 · 英语</em> — 空图谱的节点数和边数均为零。搜索项目或重建图谱即可开始使用。</p></figcaption></figure>
 
 ## 开始使用
 

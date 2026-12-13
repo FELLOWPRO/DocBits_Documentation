@@ -79,3 +79,5 @@ Synchronous Processing 用于确定接收到 BOD 后的后续流程失败时要�
 **是否存在某些情况下无法按预期看到 PurchaseOrderBOD 更新？**
 
 是。如果 BOD 配置不正确（Public、Staging 或 Synchronous Processing 设置有误），或者自定义 BOD 实施不符合流程要求，更新可能无法按预期触发。请在 _bobod1100m000_ 会话中检查配置，并确保所有参数都符合预期的流程。
+
+**相关指南** · [供应商和采购订单](README.md) · [字段映射](../../field-mappings.md)

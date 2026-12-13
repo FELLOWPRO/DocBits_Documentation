@@ -6,6 +6,8 @@ description: 通过 Claude 找到 DocBits 设置，并了解某项配置更改�
 
 从你需要完成的工作入手，即使你不知道设置的名称。请 Claude 找到相关配置并说明其当前值。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.mp4" %}
 
 [打开视频播放器](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-administration-feature/v2/en.html)

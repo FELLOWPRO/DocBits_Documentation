@@ -36,3 +36,5 @@ Swagger 2.0 规范将文件上传声明为 `in: formData, type: file`，Infor �
 {% hint style="info" %}
 集成的其他所有内容 — 身份验证（API 密钥 / 令牌）、端点和有效负载 — 均保持不变。只有导入 Infor 的规范方言不同。
 {% endhint %}
+
+**相关指南** · [M3 导出](m3-export.md) · [课程](README.md)

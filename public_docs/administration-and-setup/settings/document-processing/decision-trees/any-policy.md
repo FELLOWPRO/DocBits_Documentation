@@ -31,3 +31,5 @@
 | 3    | 总金额 <= 3000 | GROUP_B     |
 
 如果总金额为 **800**，规则 1 和规则 2 匹配。两者都返回 **GROUP_A**，因此结果为 **GROUP_A**。规则 3 不匹配，因为只有条件成立的规则才会被计入。
+
+**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/masterclass/decision-table-routing.md)

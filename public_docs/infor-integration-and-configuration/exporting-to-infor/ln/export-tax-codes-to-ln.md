@@ -230,3 +230,5 @@
    `ICF_TaxLine = TF_position`
 
 <figure><img src="../../../.gitbook/assets/TaxCodeMulti_10.png" alt="导出映射代码片段：InvoiceCostFields 包含 TaxLine，ICF_TaxLine 映射到 TF_position。技术字段名必须保持原文；请按实际导出配置验证映射。"><figcaption><p>导出映射代码片段：InvoiceCostFields 包含 TaxLine，ICF_TaxLine 映射到 TF_position。技术字段名必须保持原文；请按实际导出配置验证映射。</p></figcaption></figure>
+
+**相关指南** · [Infor LN 集成](README.md) · [导出至 Infor](../README.md)

@@ -19,7 +19,7 @@
 
 **Document flow** 选项卡显示文档所经路径的静态图。它没有动画。
 
-<figure><img src="../.gitbook/assets/infrastructure-document-flow-20261207-zh.png" alt="文档流选项卡：从电子邮件收件箱、FTP 文件夹和网络上传，经 API、OCR、提取、采购订单匹配、自动会计到导出的流程图，下方是数据存储条"><figcaption><p>文档流选项卡。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-document-flow-20261207-zh.png" alt="文档流选项卡：从电子邮件收件箱、FTP 文件夹和网络上传，经 API、OCR、提取、采购订单匹配、自动会计到导出的流程图，下方是数据存储条"><figcaption><p>文档流选项卡。</p></figcaption></figure>
 
 * **入口：** **Email inbox**、**FTP folder** 和 **Web upload**。Email 和 FTP 显示诸如“2 of 3 active”或“not set up”的计数器以及区域标记；点击它们会打开 **Import channels**。Web upload 始终开启。
 * **阶段：** API、OCR、Extraction、PO Matching、Auto Accounting 和 Export。
@@ -31,7 +31,7 @@ PO Matching 和 Auto Accounting 是可选的。每个都带有 **Active** 或 **
 
 **Import channels** 选项卡列出向您的组织导入文档的来源。使用顶部的开关显示 **FTP folder** 或 **Email inbox**。**Edit** 按钮会打开导入设置，您可以在那里进行更改。
 
-<figure><img src="../.gitbook/assets/infrastructure-import-channels-20261207-zh.png" alt="进口渠道选项卡，包含 FTP 文件夹开关、区域横幅和一个未激活的来源"><figcaption><p>进口渠道选项卡，显示 FTP 文件夹。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-import-channels-20261207-zh.png" alt="进口渠道选项卡，包含 FTP 文件夹开关、区域横幅和一个未激活的来源"><figcaption><p>进口渠道选项卡，显示 FTP 文件夹。</p></figcaption></figure>
 
 * **FTP folder：** 区域横幅显示 FTP 目标是否运行在您组织的区域内，并给出目标主机名。其下每个来源显示其类型和服务器 URL、**Active** 或 **Inactive** 标签、导入目录、归档目录、是否包含子文件夹，以及（如已设置）区域覆盖。凭据从不显示。
 * **Email inbox：** 每个邮箱显示其地址、协议、文件夹、是否为共享邮箱，以及 **Active** 或 **Inactive** 标签。
@@ -50,7 +50,7 @@ PO Matching 和 Auto Accounting 是可选的。每个都带有 **Active** 或 **
 
 **Architecture** 选项卡把平台绘制成由组件卡片组成的泳道：Edge / Web、Core API、Import、Background Services、Modules、Data 和 Authentication。箭头表示卡片之间的连接。没有视图切换，也没有实时或播放控件；该图是您打开选项卡时的快照。
 
-<figure><img src="../.gitbook/assets/infrastructure-architecture-20261207-zh.png" alt="建筑学选项卡，包含各组件泳道、区域标记和状态点"><figcaption><p>建筑学选项卡。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-architecture-20261207-zh.png" alt="建筑学选项卡，包含各组件泳道、区域标记和状态点"><figcaption><p>建筑学选项卡。</p></figcaption></figure>
 
 图表上方的横幅汇总区域检查结果：
 
@@ -76,7 +76,7 @@ Full-Text Search、DocFlow、Auto-Accounting 和 DocNet 的卡片带有 **Active
 
 **Processing** 选项卡显示每个文档处理步骤针对您的组织上次运行的时间。**Refresh** 会重新加载数字。
 
-<figure><img src="../.gitbook/assets/infrastructure-processing-20261207-zh.png" alt="加工选项卡，包含各处理步骤、上次运行时间和状态标记"><figcaption><p>加工选项卡。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-processing-20261207-zh.png" alt="加工选项卡，包含各处理步骤、上次运行时间和状态标记"><figcaption><p>加工选项卡。</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|
@@ -96,7 +96,7 @@ Full-Text Search、DocFlow、Auto-Accounting 和 DocNet 的卡片带有 **Active
 
 **Scheduled Tasks** 选项卡列出维持 DocBits 运行的周期性后台任务，例如缓存刷新、状态告警、文档超时和出站同步。这些任务属于整个 DocBits 实例，而不属于您的组织，因此该实例上每个组织看到的列表都相同。**Refresh** 会重新加载数字。
 
-<figure><img src="../.gitbook/assets/infrastructure-scheduled-tasks-20261207-zh.png" alt="计划任务选项卡，列出后台任务及其上次运行和状态"><figcaption><p>计划任务选项卡。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/infrastructure-scheduled-tasks-20261207-zh.png" alt="计划任务选项卡，列出后台任务及其上次运行和状态"><figcaption><p>计划任务选项卡。</p></figcaption></figure>
 
 | Column | Description |
 |--------|-------------|
@@ -109,3 +109,5 @@ Full-Text Search、DocFlow、Auto-Accounting 和 DocNet 的卡片带有 **Active
 | **On schedule**（绿色） | 任务按预期间隔运行。 |
 | **Delayed**（红色） | 下一次运行已逾期。请排查或向支持团队反映。 |
 | **Unknown**（灰色） | 无法确定计划状态。 |
+
+**相关指南** · [文档流程](../../end-user-and-partner-section/end-user-section/dashboard/document-flow.md) · [Infor 基础设施](../../overview-and-basics/infor-infrastructure.md)

@@ -31,3 +31,5 @@
 * 用户配置此卡片，在“Stock”表中比较“Quantity”和“Threshold”列，条件为 **数量≥阈值**。只有当“Item Code”列与特定代码格式的正则表达式模式匹配时，才会执行此比较，例如 **^A\d{3}$**（表示物料代码以“A”开头，后跟三位数字）。
 
 借助“条件列比较”卡片，组织可以在数据集中创建高级的、依赖模式的比较，从而实现精细的数据处理，并提高条件工作流的准确性。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

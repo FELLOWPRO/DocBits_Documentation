@@ -32,3 +32,5 @@
 ## 结论：
 
 “将文档字段复制到文档字段”工作流卡片无需人工操作即可在字段之间传递值。它能使相关字段保持一致，并让工作流的后续步骤以其所需的字段名称使用该值。
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

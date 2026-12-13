@@ -16,7 +16,7 @@ Infor IDM 中的 ACL（访问控制列表）定义了谁可以查看或处理某
 
 使用设置搜索可以快速找到该条目：输入 `IDM ACL`。
 
-<figure><img src="../../../../.gitbook/assets/idm-acl-updater-module-en.png" alt="Document Integration 设置，IDM ACL Updater 开关已开启，显示 ION-Mapping File 字段和 ACL 映射表"><figcaption><p>该模块位于 Document Integration 的 Document Type 部分。开启后，会显示 ION-Mapping File 字段和映射表。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/idm-acl-updater-module-en.png" alt="Document Integration 设置，IDM ACL Updater 开关已开启，显示 ION-Mapping File 字段和 ACL 映射表"><figcaption><p><em>图示语言 · 英语</em> — 该模块位于 Document Integration 的 Document Type 部分。开启后，会显示 ION-Mapping File 字段和映射表。</p></figcaption></figure>
 
 ### 添加 ACL 信息
 
@@ -34,4 +34,6 @@ Infor IDM 中的 ACL（访问控制列表）定义了谁可以查看或处理某
 错误的映射会使导出的文档在 Infor IDM 中获得错误的访问权限。请先用非关键文档类型测试映射。
 {% endhint %}
 
-<figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Add IDM ACL Mapping 对话框，包含 IDM Document Type、Current IDM ACL status 和 New IDM ACL status 字段，以及 Cancel 和 Save 按钮"><figcaption><p>在 Add IDM ACL Mapping 对话框中输入新的映射。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/idm-acl-mapping-dialog-en.png" alt="Add IDM ACL Mapping 对话框，包含 IDM Document Type、Current IDM ACL status 和 New IDM ACL status 字段，以及 Cancel 和 Save 按钮"><figcaption><p><em>图示语言 · 英语</em> — 在 Add IDM ACL Mapping 对话框中输入新的映射。</p></figcaption></figure>
+
+**相关指南** · [模块](README.md)

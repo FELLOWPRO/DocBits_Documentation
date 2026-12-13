@@ -10,7 +10,7 @@
 2. 在要更改的布局上选择 **Edit**。Layout Builder 会在 **Fields** 选项卡上打开。
 3. 在画布上选择该字段，或在 **Structure** 或 **Fields** 选项卡中选择一行。该字段会在画布上高亮显示，**Properties** 面板会显示它：标签，以及标题正下方带有复制图标的技术字段名称。
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder：画布上选中了 Invoice number 字段；右侧的 Properties 面板显示标签 Invoice number、带复制图标的技术名称 invoice_id，以及 Display 部分，其中 Element Width in Percentage 为 50，预设值为 25、33、50、66、75 和 100"><figcaption><p>Properties 面板显示所选字段，这里是技术名称为 <code>invoice_id</code> 的 <strong>Invoice number</strong>。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-field-properties-en-20261102.png" alt="Layout Builder：画布上选中了 Invoice number 字段；右侧的 Properties 面板显示标签 Invoice number、带复制图标的技术名称 invoice_id，以及 Display 部分，其中 Element Width in Percentage 为 50，预设值为 25、33、50、66、75 和 100"><figcaption><p><em>图示语言 · 英语</em> — Properties 面板显示所选字段，这里是技术名称为 <code>invoice_id</code> 的 <strong>Invoice number</strong>。</p></figcaption></figure>
 
 更改选项之前，请先阅读技术字段名称。两个字段可能带有相同的标签，例如两个名为 **Delivery date** 的字段，只有技术名称才能区分它们。
 
@@ -18,7 +18,7 @@
 
 面板将其选项分为可折叠的部分。只会显示适用于所选元素的部分，例如文本元素就没有 **Behaviour** 部分。选择某个部分的标题即可展开或折叠它。
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Invoice number 字段的 Properties 面板：Display 部分已展开，显示 Label、Field Name、Display Label On Left、Element Width in Percentage（预设值 25 到 100）和 Is Textarea；Behaviour 部分已展开，显示 Readonly、Hidden 和 Tab index"><figcaption><p>所选字段的 <strong>Display</strong> 和 <strong>Behaviour</strong>。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-display-en-20261102.png" alt="Invoice number 字段的 Properties 面板：Display 部分已展开，显示 Label、Field Name、Display Label On Left、Element Width in Percentage（预设值 25 到 100）和 Is Textarea；Behaviour 部分已展开，显示 Readonly、Hidden 和 Tab index"><figcaption><p><em>图示语言 · 英语</em> — 所选字段的 <strong>Display</strong> 和 <strong>Behaviour</strong>。</p></figcaption></figure>
 
 | 部分 | 选项 | 更改的内容 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@
 
 **Element Width in Percentage** 接受一个数字；旁边的预设值 **25**、**33**、**50**、**66**、**75** 和 **100** 可一键设置。设为 **50** 的字段占其所在行的一半；两个设为 **50** 的字段可以并排放置。
 
-<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties 面板滚动到 Behaviour、Values & lists 和 Automation 部分：Readonly、Hidden 和 Tab index，然后是 Select AI modeltype、Select list of values、Field length 和 Banned keywords，再然后是 Run workflow on change 和 Run script on Change"><figcaption><p>同一字段的 <strong>Values & lists</strong> 和 <strong>Automation</strong>。</p></figcaption></figure>
+<figure><img src="../../../../../.gitbook/assets/layout-builder-properties-values-automation-en-20261102.png" alt="Properties 面板滚动到 Behaviour、Values & lists 和 Automation 部分：Readonly、Hidden 和 Tab index，然后是 Select AI modeltype、Select list of values、Field length 和 Banned keywords，再然后是 Run workflow on change 和 Run script on Change"><figcaption><p><em>图示语言 · 英语</em> — 同一字段的 <strong>Values & lists</strong> 和 <strong>Automation</strong>。</p></figcaption></figure>
 
 **Banned keywords** 接受以逗号分隔的列表，例如 `_, *`。**Field length** 限制字段接受的字符数。
 

@@ -140,3 +140,5 @@
 * **含义**：提醒所用电子邮件模板的标识符。
 * **作用**：外键（推测）。
 * **典型内容**：通常为 UUID；示例数据中显示为 `None`，表明此字段可能是可选的。
+
+**相关指南** · [public.document_log](public.document_log.md) · [SQL 访问](README.md)

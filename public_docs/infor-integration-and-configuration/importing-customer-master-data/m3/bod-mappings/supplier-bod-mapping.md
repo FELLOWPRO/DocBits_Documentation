@@ -131,3 +131,5 @@ M3 BOD 接收路径目前会读取 `PartyIDs/TaxID`，而不按 `schemeName` 过
 ### 我想同步每个供应商的所有银行账户，而不只是最后一个。如何设置？
 
 启用偏好设置 `ALLOW_MULTIPLE_SUPPLIER_ACCOUNTS_SYNC`。启用此标记后，BOD 中的每个 `FinancialParty` 条目都会保存到 `supplier_account` 表（IBAN、金融账户 ID、货币代码、偏好指示符）。为保持向后兼容，旧版 `bank_id` 标头列仍会存储最后一个条目。
+
+**相关指南** · [字段映射](../../field-mappings.md) · [BOD 映射](README.md)

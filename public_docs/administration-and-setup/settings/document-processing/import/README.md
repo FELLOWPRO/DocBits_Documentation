@@ -127,17 +127,17 @@
 1. 在**电子邮件导入**中点击**新的**，并在 **Protocol** 下选择 **IMAP**。
 2. 在 **Email Server Setup** 中，输入服务器名称、端口、加密方式（**SSL** 或 **TLS**）、用户名、电子邮件地址和密码。使用您的邮件提供商要求的值；993 是常用的 IMAP over SSL 端口，但必须与您的提供商一致。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup，包含协议、服务器、端口、加密、账户凭据和 Next"><figcaption><p>在点击 Next 之前填写所需的服务器和账户字段。密码区域已被遮盖；此示例未提交任何邮箱凭据。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-step1-en-20261030.png" alt="IMAP Email Server Setup，包含协议、服务器、端口、加密、账户凭据和 Next"><figcaption><p><em>图示语言 · 英语</em> — 在点击 Next 之前填写所需的服务器和账户字段。密码区域已被遮盖；此示例未提交任何邮箱凭据。</p></figcaption></figure>
 
 **Password** 旁的复制图标会将输入的密码复制到剪贴板。**Cancel** 或关闭图标会在不保存的情况下离开此新连接向导。
 
 3. 点击 **Next** 打开 **Options**。选择 **Merge attached documents** 或 **Block duplicate filename import**。**Email Notification** 会在导入后启用确认电子邮件；仅当需要该行为时才启用它。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="IMAP Options 步骤，显示合并附件、重复文件名过滤、电子邮件通知、Back 和 Next"><figcaption><p>Options 将导入行为与电子邮件通知分开。在此未保存的示例中，两个复选框和通知开关均处于关闭状态。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-options-en-20261030.png" alt="IMAP Options 步骤，显示合并附件、重复文件名过滤、电子邮件通知、Back 和 Next"><figcaption><p><em>图示语言 · 英语</em> — Options 将导入行为与电子邮件通知分开。在此未保存的示例中，两个复选框和通知开关均处于关闭状态。</p></figcaption></figure>
 
 4. 点击 **Next** 打开 **Config**。选择所需的 **Sub-Organizations**，检查现有的 **API Key**，设置导入错误的接收方，并检查 **Document Routing**。仅在流程需要其他选项时才展开 **Advanced Settings**。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="IMAP Config 步骤，包含组织、被遮盖的 API 密钥、错误通知、文档路由、Advanced Settings 和 Save"><figcaption><p>Config 汇集了组织分配、现有密钥、错误通知和路由。密钥已被遮盖，且尚未使用 Save。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-imap-config-en-20261030.png" alt="IMAP Config 步骤，包含组织、被遮盖的 API 密钥、错误通知、文档路由、Advanced Settings 和 Save"><figcaption><p><em>图示语言 · 英语</em> — Config 汇集了组织分配、现有密钥、错误通知和路由。密钥已被遮盖，且尚未使用 Save。</p></figcaption></figure>
 
 在 **Config** 中，眼睛图标显示或隐藏现有的 **API Key**，**Copy** 将其复制到剪贴板。这两个控件都不会生成新密钥。
 
@@ -154,7 +154,7 @@
 1. 在**电子邮件导入**中点击**新的**，并在 **Protocol** 下选择 **OAuth Office365**。对于由管理员管理的租户应用程序，选择 **OAuth Office365 - Tenant** 并按照 [O365 Tenant](o365-tenant.md) 操作。
 2. 在身份验证之前检查 **Document Routing**。
 
-<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365 设置，显示 Document Routing 和 Microsoft 身份验证之前的 Authenticate 按钮"><figcaption><p>在 Authenticate 之前选择路由。此视图处于登录之前；尚未启动 Microsoft 身份验证。</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/dbdc-179-email-oauth-before-authentication-en-20261030.png" alt="OAuth Office365 设置，显示 Document Routing 和 Microsoft 身份验证之前的 Authenticate 按钮"><figcaption><p><em>图示语言 · 英语</em> — 在 Authenticate 之前选择路由。此视图处于登录之前；尚未启动 Microsoft 身份验证。</p></figcaption></figure>
 
 3. 邮箱连接获得授权后点击 **Authenticate**。使用 DocBits 显示的代码完成 Microsoft 设备代码登录，然后返回并选择 **Finish Authentication**。
 4. 身份验证后，检查为该连接提供的组织、文件夹、共享邮箱、移动文件夹和错误通知选项。当 **Next** 可用时使用它继续前往 **Config**，然后保存预期设置。

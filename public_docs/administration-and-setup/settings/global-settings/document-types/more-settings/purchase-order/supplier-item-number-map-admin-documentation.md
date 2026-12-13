@@ -32,3 +32,5 @@
 {% hint style="warning" %}
 删除条目后无法在此表中撤销。确认之前，请核对供应商 ID 和两个物料编号。
 {% endhint %}
+
+**相关指南** · [采购订单匹配规则](purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../../../workflow/masterclass/tolerances-and-po.md)

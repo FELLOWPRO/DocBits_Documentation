@@ -17,3 +17,5 @@ DocBits 的此功能可作为模型分类的替代方案，让您为文档类型
 “正则表达式”步骤会显示已有的正则表达式模型，每个模型都列出来源和模式，并提供用于创建新正则表达式模型的“添加”按钮。使用每行末尾的操作菜单来管理对应条目。点击“下一个”继续配置“字段和组”。
 
 <!-- Obsolete illustration retired: Retire obsolete English configured-pattern list. Current native create form remains above; keep full regex procedure and do not create a document type or pattern merely for an illustration. -->
+
+**相关指南** · [文档类型](README.md)

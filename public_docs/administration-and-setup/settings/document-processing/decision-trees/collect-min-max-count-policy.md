@@ -28,3 +28,5 @@
 3. 如果选择 **Collect (count)** 选项，结果将对**匹配规则的数量**进行计数。
    * 对于上述相同的评估，结果如下：
    * **结果**：**3**（因为有 3 条规则匹配）。
+
+**相关指南** · [决策树](README.md) · [P1：从决策表追踪到文档分配](../../../workflow/masterclass/decision-table-routing.md)

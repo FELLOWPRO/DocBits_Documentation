@@ -19,7 +19,7 @@ Company Brain 读取您的文档时，可以构建一个**知识图谱**：包�
 
 您需要拥有该知识库的**编辑**权限。打开 **Graph** 标签页。在“Showing all … entities”一行旁边，有一个显示 **N suggestions to review** 的按钮。如果没有待处理的内容，按钮显示 **Manage connection types**，这样您仍可查看已批准和已拒绝的类型。
 
-<figure><img src="../../.gitbook/assets/ka-ontology-review-list-en.png" alt="知识库的 Graph 标签页，右侧是 Review connection types 面板：To review、Approved 和 Rejected 标签页，以及提议的连接类型列表，每个类型显示连接数量和一个示例"><figcaption><p>图谱旁边的 Review connection types 面板。每种类型显示其连接数量和一个示例。截图显示的是英文界面。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-ontology-review-list-en.png" alt="知识库的 Graph 标签页，右侧是 Review connection types 面板：To review、Approved 和 Rejected 标签页，以及提议的连接类型列表，每个类型显示连接数量和一个示例"><figcaption><p><em>图示语言 · 英语</em> — 图谱旁边的 Review connection types 面板。每种类型显示其连接数量和一个示例。截图显示的是英文界面。</p></figcaption></figure>
 
 ## 三个列表
 
@@ -52,7 +52,7 @@ Company Brain 读取您的文档时，可以构建一个**知识图谱**：包�
 * 在 **Approved** 中，选择 **Change …** 可以重命名某个类型，或将其合并到另一个已批准的类型，也可以选择 **Take approval back**。该类型会回到 **To review**，其连接再次被隐藏。
 * 在 **Rejected** 中，选择 **Restore**。该类型会回到 **To review**。
 
-<figure><img src="../../.gitbook/assets/ka-ontology-approve-undo-en.png" alt="Review connection types 面板，显示某个类型已被批准并且现在在搜索和聊天中可见的消息，以及 Undo 链接"><figcaption><p>做出决定后，面板会说明发生了什么变化，并提供 Undo。截图显示的是英文界面。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-ontology-approve-undo-en.png" alt="Review connection types 面板，显示某个类型已被批准并且现在在搜索和聊天中可见的消息，以及 Undo 链接"><figcaption><p><em>图示语言 · 英语</em> — 做出决定后，面板会说明发生了什么变化，并提供 Undo。截图显示的是英文界面。</p></figcaption></figure>
 
 {% hint style="warning" %}
 **合并无法一键撤销。** 选择 **It is the same as …** 之后，连接会被移到另一个类型中。如果拿不准，请使用 **Give it another name** 或 **Reject**；这两种操作都可以撤回。
@@ -62,7 +62,7 @@ Company Brain 读取您的文档时，可以构建一个**知识图谱**：包�
 
 被拒绝的类型会保留其隐藏的连接，以便您恢复它。在 **Rejected** 列表中使用 **Delete for good** 会永久删除这些连接，删除前会有一次确认，并说明将删除多少条连接。在您恢复之前，该类型仍保持拒绝状态。这是唯一无法撤销的步骤。
 
-<figure><img src="../../.gitbook/assets/ka-ontology-rejected-en.png" alt="Rejected 标签页，显示一个被拒绝的类型、它的示例连接以及 Restore 和 Delete for good 按钮"><figcaption><p>被拒绝的类型，带有 Restore 和 Delete for good。截图显示的是英文界面。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ka-ontology-rejected-en.png" alt="Rejected 标签页，显示一个被拒绝的类型、它的示例连接以及 Restore 和 Delete for good 按钮"><figcaption><p><em>图示语言 · 英语</em> — 被拒绝的类型，带有 Restore 和 Delete for good。截图显示的是英文界面。</p></figcaption></figure>
 
 ## “隐藏”是什么意思
 

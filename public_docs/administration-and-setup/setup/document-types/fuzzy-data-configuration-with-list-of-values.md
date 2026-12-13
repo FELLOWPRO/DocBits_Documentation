@@ -60,3 +60,5 @@ Settings → Document Processing → Document Types → Invoice → Fields → �
 #### **最后一步：将字段添加到布局**
 
 配置好值列表字段后，**请务必使用布局构建器将其添加到布局中**。如果字段未添加到布局，则无法使用。
+
+**相关指南** · [文档类型](README.md)

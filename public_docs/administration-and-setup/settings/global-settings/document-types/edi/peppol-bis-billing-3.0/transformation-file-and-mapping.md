@@ -480,3 +480,5 @@
   * **可出现多次**：否。
 
 </details>
+
+**相关指南** · [Peppol BIS Billing 3.0](README.md)

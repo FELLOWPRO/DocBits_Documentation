@@ -13,3 +13,5 @@
 ## 导出到 Infor M3
 
 <figure><img src="../../../../../../.gitbook/assets/image (177).png" alt="Infor M3 中已接收供应商发票的历史示例。外部 ERP 界面使用英语。"><figcaption><p>Infor M3 中已接收供应商发票的历史示例。外部 ERP 界面使用英语。</p></figcaption></figure>
+
+**相关指南** · [电子发票示例](README.md)

@@ -39,3 +39,5 @@
 ## 结论：
 
 “今天”工作流卡片将日历日期变为工作流条件。基于日期的规则（例如流程的开始日期或结束日期）只需设置一次，即可自动生效。
+
+**相关指南** · [我的工作流何时运行？](../../../workflow-execution-model.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

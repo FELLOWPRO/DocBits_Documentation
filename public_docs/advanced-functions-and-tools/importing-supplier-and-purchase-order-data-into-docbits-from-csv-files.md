@@ -187,3 +187,5 @@ YYYY-MM-DD HH:MM:SS
 4. 核对环境、组织／子组织、完整密钥、数据类型、分隔符及替换范围后，点击 **“Execute”** 才会实际写入。检查响应中的成功状态、插入／更新数量，并在主数据列表核对代表性记录；本次文档检查未执行导入。
 
     <figure><img src="../.gitbook/assets/import_csv_5.png" alt="历史英文 OpenAPI 表单中 replace_all=true 且 sub_org_id 为空，这是完整替换示例，可能删除组织范围内该类型的现有数据，切勿直接照搬。增量导入通常保持 false；本次未执行请求。"><figcaption><p>历史英文 OpenAPI 表单中 replace_all=true 且 sub_org_id 为空，这是完整替换示例，可能删除组织范围内该类型的现有数据，切勿直接照搬。增量导入通常保持 false；本次未执行请求。</p></figcaption></figure>
+
+**相关指南** · [字段映射](../infor-integration-and-configuration/importing-customer-master-data/field-mappings.md) · [导入主数据](../infor-integration-and-configuration/importing-customer-master-data/README.md)

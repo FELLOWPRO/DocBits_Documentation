@@ -16,6 +16,8 @@
 
 ![侧边栏收起时展开的委托子菜单](../../.gitbook/assets/approval-delegation/approval-delegation-menu-entry-de.png)
 
+*图示语言 · 德语*
+
 ## 安排他人代您审批
 
 1. 在 **我的代表团** 页面上，选择 **设置委托** 按钮。**受委托人** 字段的值固定为 **你**。
@@ -25,6 +27,8 @@
 5. 选择 **拯救副手**。最后一天结束后，委托自动失效。
 
 ![新建代理并启用邮件通知](../../.gitbook/assets/approval-delegation/approval-delegation-dialog-preview-de.png)
+
+*图示语言 · 德语*
 
 每天只能有一人代您审批。如果时间段重叠且已有规则可用，DocBits 会显示现有代理人的姓名和代理时间段。请选择 **打开现有委托** 或更改日期。
 
@@ -48,11 +52,15 @@
 
 ![按两位被代理人筛选的仪表板](../../.gitbook/assets/approval-delegation/approval-delegation-inbox-for-others-de.png)
 
+*图示语言 · 德语*
+
 1. 使用您自己的账号打开文档。在审批表单中确认您代表谁审批，以及您负责哪个审批层级。
 2. 核对单据。代理审批时只能使用 **批准** 和 **批准并更正**。不能使用 **拒绝**、**抓住** 和 **拒绝并纠正**。
 3. 查看审批历史记录。记录会将您列为决策人，并显示您代表谁批准了文档。
 
 ![审批历史记录中的代理人和被代理人](../../.gitbook/assets/approval-delegation/approval-delegation-history-de.png)
+
+*图示语言 · 德语*
 
 ### 委托不适用的情形
 
@@ -73,6 +81,8 @@
 
 ![显示四周的团队日历，带有范围和状态筛选条件](../../.gitbook/assets/approval-delegation/approval-delegation-team-calendar-de.png)
 
+*图示语言 · 德语*
+
 {% hint style="warning" %}
 **无代理人** 并不一定意味着 **今日揭晓**。只有在确认某人今天缺勤且没有生效的代理安排时，才会出现代理空缺。目前生产环境尚未接入缺勤数据源。没有这些数据，空缺视图就不会显示任何案例。请自行对照日历核查已知的缺勤情况。
 {% endhint %}
@@ -85,6 +95,8 @@
 2. 展开 **审批工作流程中的授权** 部分，打开 **启用委托** 开关。
 
 ![公司信息中的委托开关](../../.gitbook/assets/approval-delegation/approval-delegation-admin-switch-de.png)
+
+*图示语言 · 德语*
 
 停用此功能后，相关菜单项和页面会消失。已保存的规则仍会保留。DocBits 会恢复启用前的审批检查方式。任何人都不能再代他人审批。
 
@@ -102,6 +114,8 @@
 如果分配会形成循环、超出允许的最大层级深度或使某人拥有多位直属上级，DocBits 会拒绝该分配。初次设置时，可以使用 **建立组织** 下的 **导入CSV** 和 **小组建议**。应用前请核对分配关系。
 
 ![组织结构图中的连接点和没有直属上级的人员](../../.gitbook/assets/approval-delegation/approval-delegation-orgchart-de.png)
+
+*图示语言 · 德语*
 
 ## 相关页面
 

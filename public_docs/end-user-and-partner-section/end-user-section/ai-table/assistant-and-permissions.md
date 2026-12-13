@@ -6,11 +6,11 @@
 
 在验证界面中，点击 **Assistant**（Save 旁边的灯泡图标），即可询问有关文档的问题。
 
-<figure><img src="../../../.gitbook/assets/ai-table-assistant-panel-en.png" alt="包含问题卡片和建议问题的 Assistant 面板"><figcaption><p>Assistant 会列出尚未解决的问题，并提供可询问的问题。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-assistant-panel-en.png" alt="包含问题卡片和建议问题的 Assistant 面板"><figcaption><p><em>图示语言 · 英语</em> — Assistant 会列出尚未解决的问题，并提供可询问的问题。</p></figcaption></figure>
 
 **Assistant 可以为表格执行的操作。** 它可以带你定位到某个表格单元格；如果你有权编辑文档，还可以设置单元格的值或添加表格行。这些操作适用于 AI Extracted table 和 Extracted table。你还可以询问 _What is still missing?_ 和 _What can I improve?_ 等问题。
 
-<figure><img src="../../../.gitbook/assets/ai-table-assistant-improve-en.png" alt="Assistant 回答可以改进哪些内容"><figcaption><p>询问 <em>What can I improve?</em>，即可获取简短的待修正事项列表。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-assistant-improve-en.png" alt="Assistant 回答可以改进哪些内容"><figcaption><p><em>图示语言 · 英语</em> — 询问 <em>What can I improve?</em>，即可获取简短的待修正事项列表。</p></figcaption></figure>
 
 **Assistant 不能执行的操作。** Assistant **不会**更改 AI 指令、额外列、列映射或训练。如需执行这些操作，请使用 **AI instructions** 卡片（**Suggest with Nexus**、**Test change**、**Apply**、**Save as training**）。管理员可以询问 _Is the AI set up correctly?_，以查看设置建议，例如如何将 AI 表格读取与已保存的表格规则结合使用。
 
@@ -31,7 +31,7 @@
 
 **管理员看到的内容。** 管理员会收到任务和电子邮件通知。他们可以打开 **Touchless Intelligence**，在 **Open improvements** 下找到建议（_Open_ 选项卡显示待处理建议，_History_ 选项卡显示历史记录）。点击建议后，会打开 _Improvement suggestion_ 侧边栏，其中包含示例文档和预览。管理员可以选择 **Approve** 或 **Reject**。批准时，**Switch on right away** 用于决定是否立即启用新规则；如果未启用该选项，规则会以未启用状态创建，管理员需要在规则列表中将其启用。拒绝时，管理员必须填写原因，也可以附上给请求者的备注。参见 [Touchless Intelligence](../../../administration-and-setup/analytics-dashboard/touchless-intelligence/)。
 
-<figure><img src="../../../.gitbook/assets/ai-table-touchless-open-improvements-en.png" alt="Touchless Intelligence 中的 Open improvements 区域，当前为空"><figcaption><p>管理员可以在 **Open improvements** 下找到建议。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/ai-table-touchless-open-improvements-en.png" alt="Touchless Intelligence 中的 Open improvements 区域，当前为空"><figcaption><p><em>图示语言 · 英语</em> — 管理员可以在 **Open improvements** 下找到建议。</p></figcaption></figure>
 
 ## 谁可以执行哪些操作 <a id="who-can-do-what"></a>
 

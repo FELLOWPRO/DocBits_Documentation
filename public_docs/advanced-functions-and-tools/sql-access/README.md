@@ -64,3 +64,5 @@ GROUP BY week_start
 ## 其他资源
 
 如需进一步协助或高级配置，请联系支持团队，或在帮助部分观看我们提供的完整视频培训。
+
+**相关指南** · [通过只读数据库连接](../powerbi/connect-via-read-only-database.md)

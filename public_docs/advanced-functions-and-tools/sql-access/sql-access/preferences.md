@@ -81,3 +81,5 @@
 
 `public.preferences` 表提供了一种灵活而全面的方式，用于管理不同组织实体的配置设置，确保可以动态调整偏好并随时间进行跟踪。
 ```
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

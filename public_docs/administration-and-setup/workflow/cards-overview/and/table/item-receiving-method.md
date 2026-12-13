@@ -25,3 +25,5 @@
 * 用户将卡片配置为检查**所有项目**的接收方式是否**等于“直接交付”**。如果每个项目都符合此条件，工作流就会继续，从而确认所有项目均计划直接交付。
 
 使用“接收方式验证”卡片，组织可以确保符合接收协议、改进物流工作流，并根据具体接收方式保持项目处理的准确性。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

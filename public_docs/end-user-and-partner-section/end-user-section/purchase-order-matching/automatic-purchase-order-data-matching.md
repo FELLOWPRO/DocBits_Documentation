@@ -29,3 +29,5 @@ Docbits 是一款先进的系统，旨在自动将采购订单（PO）数据与�
 * **不匹配：** 一个或多个数据点存在较大偏差，需要立即更正或进一步调查。
 
 准确定义这些规则并设置容差范围，对于提高自动匹配效率和减少人工干预至关重要。Docbits 支持灵活配置这些参数，以满足不同企业和行业的需求。
+
+**相关指南** · [采购订单匹配规则](../../../administration-and-setup/settings/global-settings/document-types/more-settings/purchase-order/purchase-order-matching-rules.md) · [明确容差参考侧与采购订单比较方向](../../../administration-and-setup/workflow/masterclass/tolerances-and-po.md)

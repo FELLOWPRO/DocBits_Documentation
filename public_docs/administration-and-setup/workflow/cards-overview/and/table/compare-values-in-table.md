@@ -29,3 +29,5 @@
 * 用户配置此卡片，检查“库存当前数量”列中的值是否**大于或等于 (≥)**“最低库存水平”列中的值，且两列都位于“库存”表格中。如果所有值都满足此条件，工作流将继续，确认库存水平充足。
 
 使用“列值比较”卡片，组织可以确保数据一致性、维持质量标准并验证表格中的数据关系。
+
+**相关指南** · [P1：计算表格列并检查正则依赖](../../../masterclass/table-calculations.md) · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md)

@@ -6,6 +6,8 @@ description: 了解 DocBits MCP 和 Claude 如何将文档与 ERP 上下文转�
 
 就你的工作提出问题。让 Claude 使用你可以访问的 DocBits 信息来说明正在发生什么、创建图表，或帮助规划下一步。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.mp4" %}
 
 [打开带英文字幕的视频播放器](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-everyday-work-admin/v3/en.html)

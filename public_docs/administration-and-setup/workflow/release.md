@@ -691,3 +691,5 @@ v4: + "Compare as [param1] [param2]"
 ***
 
 **最后更新：**2025 年 10 月 23 日 **状态：**版本历史完整 **数据库来源：**postgres-dev-docflow
+
+**相关指南** · [我的工作流何时运行？](workflow-execution-model.md) · [系统诊断工作流问题](workflow-troubleshooting.md)

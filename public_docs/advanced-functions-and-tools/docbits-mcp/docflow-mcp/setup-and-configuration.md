@@ -159,3 +159,5 @@ async def connect():
 {% hint style="info" %}
 如果遇到身份验证错误，请确认 API 密钥正确，并且已发送 `Authorization` 请求头。某些 MCP 客户端在更改配置后需要重启。
 {% endhint %}
+
+**相关指南** · [DocFlow MCP](README.md)

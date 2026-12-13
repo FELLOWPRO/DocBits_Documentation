@@ -100,3 +100,5 @@
 * **典型内容**：指示聊天类型的字符串，可用于对消息进行分类（例如，'text'、'image'、'system'）。
 
 本文档详细介绍了 `public.chat_log` 表的结构，帮助开发人员了解各列的用途及其在系统中的作用。
+
+**相关指南** · [public.document_log](public.document_log.md) · [SQL 访问](README.md)

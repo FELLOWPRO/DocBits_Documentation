@@ -15,7 +15,7 @@ _如需包含段详细信息的完整示例，请参见_ [_结构描述示例_](
 
 1. 转到 **设置 → 文档处理 → 文档类型**，并为要配置的文档类型打开 **电子文档**（例如 _采购订单_）。这些文件通常由管理员维护。
 
-    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="电子文档页面，EDI 格式已展开，结构描述 JSON 行列在转换、预览和提取路径上方"><figcaption>为您的文档类型打开电子文档；EDI 格式会列出其配置文件。</figcaption></figure>
+    <figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-list-en.png" alt="电子文档页面，EDI 格式已展开，结构描述 JSON 行列在转换、预览和提取路径上方"><figcaption><em>图示语言 · 英语</em> — 为您的文档类型打开电子文档；EDI 格式会列出其配置文件。</figcaption></figure>
 
 2. 展开 **EDI** 格式。其步骤以流水线卡片的形式显示，结构描述与该格式的其他属性一起列出。
 3. 选择 **结构描述**（类型 JSON）将其打开。
@@ -30,7 +30,7 @@ _如需包含段详细信息的完整示例，请参见_ [_结构描述示例_](
 * JSON 无效时，**保存** 处于禁用状态。
   * <mark style="color:red;">**注意**</mark>：激活新版本会**自动停用**先前的版本。
 
-<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="结构描述 JSON 编辑器，左侧版本列表显示版本 1 标记为 Active，并有一个用于创建草稿的铅笔图标"><figcaption>结构描述文件及其版本列表；铅笔图标用于创建可编辑的草稿。</figcaption></figure>
+<figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-detail-en.png" alt="结构描述 JSON 编辑器，左侧版本列表显示版本 1 标记为 Active，并有一个用于创建草稿的铅笔图标"><figcaption><em>图示语言 · 英语</em> — 结构描述文件及其版本列表；铅笔图标用于创建可编辑的草稿。</figcaption></figure>
 
 ## 3. 使用示例文档测试（解析输出）
 
@@ -42,7 +42,7 @@ _如需包含段详细信息的完整示例，请参见_ [_结构描述示例_](
 * 按上文所述打开 **结构描述** 文件。
 * 在 **示例文档** 下，从最新文档列表中选择所上传的文件，或粘贴其文档 ID 或 URL。
 
-    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="结构描述页面，测试面板已打开，显示文档 ID 输入字段和测试按钮" width="560"><figcaption>旧视图中的测试面板；如今您选择一个示例文档并点击运行所有步骤。</figcaption></figure></div>
+    <div align="left"><figure><img src="../../../../../../../.gitbook/assets/dbdc-139-edi-sd-preview-en.png" alt="结构描述页面，测试面板已打开，显示文档 ID 输入字段和测试按钮" width="560"><figcaption><em>图示语言 · 英语</em> — 旧视图中的测试面板；如今您选择一个示例文档并点击运行所有步骤。</figcaption></figure></div>
 
 * 点击 **运行所有步骤**。
 * 生成的**结构化输出**会显示在编辑器旁边。

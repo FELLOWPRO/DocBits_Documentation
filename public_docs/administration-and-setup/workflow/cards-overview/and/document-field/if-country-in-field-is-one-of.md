@@ -34,3 +34,5 @@
 请单独处理缺失字段和空的国家值；这些情况可能返回数据缺失结果，而不是普通的不匹配结果。
 
 对 2026 年 10 月 22 日开发版本的源代码检查表明，`DE`、`DEU` 等 ISO 输入会发生转换错误。因此，本例使用完整国家名称。请针对您安装的版本单独验证 ISO 代码的处理。
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

@@ -64,3 +64,5 @@
     检查 HTTP 状态和响应正文，再到目标组织的相应主数据列表中核对唯一测试标识及关键字段。`success: true` 只说明该 API 请求的处理结果，不能单独证明整个 ION 路由、全部数据或后续导出成功。下图是历史响应示例，本次检查未发送 BOD。
 
     <figure><img src="../../.gitbook/assets/test_bod_connection_postman_9.png" alt="历史英文 Postman 响应示例：HTTP 200、success=true、BOD processed successfully。它不是本次测试结果，也不能单独证明整条 ION 集成或下游业务成功。"><figcaption><p>历史英文 Postman 响应示例：HTTP 200、success=true、BOD processed successfully。它不是本次测试结果，也不能单独证明整条 ION 集成或下游业务成功。</p></figcaption></figure>
+
+**相关指南** · [DocBits 的 Postman 使用指南](README.md)

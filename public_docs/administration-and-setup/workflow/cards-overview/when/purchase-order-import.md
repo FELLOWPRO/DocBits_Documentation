@@ -34,3 +34,5 @@
 ## 结论：
 
 “采购订单导入”卡片让工作流在采购订单数据创建或更新后立即作出响应，而无需等待文档。这样，后续流程就能与来自 ERP 系统的采购订单保持同步。
+
+**相关指南** · [更改状态而不重新启动 Workflow](../../masterclass/status-and-reentry.md) · [我的工作流何时运行？](../../workflow-execution-model.md)

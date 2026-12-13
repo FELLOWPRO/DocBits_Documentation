@@ -103,3 +103,5 @@
 如果操作成功，供应商和采购订单表现在应可在 Settings → Master Data Lookup 下查看。
 
 \\
+
+**相关指南** · [LN](../README.md) · [字段映射](../../field-mappings.md)

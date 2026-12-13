@@ -18,6 +18,8 @@ Claude 使用你的 DocBits 账户的权限。你可以询问的 ERP 记录，�
 
 从一张采购订单开始，请 Claude 将其与交货单和发票进行核对。你可以在同一对话中跟进任何差异，并询问它使用了哪些文档。
 
+*视频语言 · 英语*
+
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.mp4" %}
 
 [观看带英文字幕的视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-erp-insights-office-preview-admin/v5/en.html)
@@ -35,6 +37,8 @@ Claude 使用你的 DocBits 账户的权限。你可以询问的 ERP 记录，�
 > 哪些供应商在约定日期之后交货？用图表显示这些延迟交货。列出任何缺少日期的记录，以便我知道你无法核实哪些内容。
 
 ## Infor 洞察与晨间简报：讲解
+
+*视频语言 · 英语*
 
 {% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/mcp-infor-insights-feature/v1/en.mp4" %}
 

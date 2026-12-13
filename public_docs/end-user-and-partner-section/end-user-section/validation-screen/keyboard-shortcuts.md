@@ -16,3 +16,5 @@
 * **Options + R / Alt + R** – 拒绝文档，将其标记为无效或需要进一步审核。
 * **Control + T / Alt + T** – 直接跳转到文档的表格区域。
 * **Control + plus (+) / Alt + plus (+)** 新建一行表格。
+
+**相关指南** · [验证界面](README.md) · [5 分钟核对发票](../../../practice/invoice-check.md)

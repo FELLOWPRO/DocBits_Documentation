@@ -111,3 +111,5 @@ Table: MPHEAD
 触发 BOD 后，您会收到确认通知。
 
 如果操作成功，供应商和采购订单表现在应该会显示在 Settings → Master Data Lookup 下。
+
+**相关指南** · [M3](README.md) · [字段映射](../field-mappings.md)

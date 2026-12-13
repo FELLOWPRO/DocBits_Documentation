@@ -96,3 +96,5 @@
 * **说明**：有助于将交易关联到特定文档或记录，以便追溯。
 
 本文档详细介绍了 `public.auto_accounting` 表，说明其结构以及各列的用途，帮助开发人员和数据库管理员理解并有效使用这些数据。
+
+**相关指南** · [SQL 访问](README.md) · [通过只读数据库连接](../../powerbi/connect-via-read-only-database.md)

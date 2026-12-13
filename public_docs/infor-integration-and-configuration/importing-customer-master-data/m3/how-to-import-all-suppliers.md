@@ -41,3 +41,5 @@
 <figure><img src="../../../.gitbook/assets/8fbed442-7deb-4c1e-9295-5038fe124331.png" alt=""><figcaption></figcaption></figure>
 
 完成上述所有步骤后，您便已激活用于从 CIDMAS 表导入所有供应商的 BOD。几分钟后，您应该就能在 DocBits 中看到供应商。
+
+**相关指南** · [M3](README.md) · [字段映射](../field-mappings.md)

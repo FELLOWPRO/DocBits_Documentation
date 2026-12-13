@@ -4,59 +4,33 @@
 
 ## 创建并测试 Standard Workflow <a id="standard-workflow-tutorial"></a>
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4" %}
 
-**视频：** 构建 Standard Workflow · 1:09 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.vtt)
-
-<details>
-
-<summary>文字稿（英文）</summary>
-
-**New Workflow, Standard** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4#t=0.25)
-
-A Standard workflow is the simple way to automate a document. Click New Workflow and choose Standard.
-
-**One When card starts it** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4#t=10.65)
-
-Give the workflow a name. Every Standard workflow has exactly one When card: it decides when the workflow starts. Here: when the document type is Invoice.
-
-**And cards: all must succeed** · [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4#t=25.116)
-
-And cards filter further. Add as many as you need, or none: all of them must succeed, otherwise the workflow stops here.
-
-**Then cards act, in order** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4#t=35.516)
-
-Then cards do the work, one after the other. Here the invoice is assigned to a user. Save it with Save Workflow, not Save Template. A saved workflow is active right away.
-
-**Limits of Standard workflows** · [0:49](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/en.mp4#t=49.816)
-
-Standard workflows are kept simple. They have one When card, the And cards must all succeed, and there are no other paths: if a condition fails, the workflow just stops. Cards are tested one at a time. For branches, error handling, variables or notes, use an Advanced workflow.
-
-</details>
-
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.mp4" %}
-
-**视频：** 在 Standard Workflow 中测试卡片 · 0:51 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.vtt)
+**视频：** 构建 Standard Workflow · 1:02 · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.vtt)
 
 <details>
 
-<summary>文字稿（英文）</summary>
+<summary>中文讲解要点</summary>
 
-**Test Card: one card at a time** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.mp4#t=0.25)
+**新工作流程，标准** · [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4#t=0.25)
 
-In a Standard workflow, you test one card at a time. Open the menu of a card, here the And card, and choose Test Card. Search for a document to test it on.
+选择“新工作流程”，然后选择标准工作流。
 
-**The result and the card logs** · [0:13](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.mp4#t=13.35)
+**一张“当”卡启动它** · [0:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4#t=10.216)
 
-Click Test on Document. The invoice is ready for validation, not pending approval, so the condition fails. The card logs say why.
+给工作流命名。每个标准工作流只有一张 When 卡片，决定工作流何时启动。示例中的触发条件是文档类型为发票。
 
-**Testing an action changes nothing** · [0:24](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.mp4#t=24.183)
+**和卡：必须全部成功** · [0:22](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4#t=22.416)
 
-Actions can be tested too. The result shows what the card would do, but the document is not changed.
+可以添加多张 And 卡片，也可以不添加。所有条件都必须满足，工作流才能继续。
 
-**One card, current settings, no changes** · [0:35](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard-test/v1/en.mp4#t=35.516)
+**然后卡：按顺序执行** · [0:32](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4#t=32.816)
 
-Test Card uses the settings on the screen, even before you save. It tests one card, not the whole workflow, so it does not show whether the next card would run. To test a whole flow at once, use an Advanced workflow.
+Then 卡片依次执行操作。示例把发票分配给用户。使用 Save Workflow 保存工作流，Save Template 用于保存模板。保存后请检查启用状态。
+
+**标准 Workflow 的限制** · [0:43](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/workflow-standard/v1/zh.mp4#t=43.916)
+
+如果需要在条件不满足时走另一条路径，请使用高级工作流。标准工作流会在条件不满足时停止。
 
 </details>
 
@@ -88,30 +62,30 @@ Test Card uses the settings on the screen, even before you save. It tests one ca
 
 在真实的 DocBits 界面中创建一个完整的 Standard Workflow：匹配发票、检查其编号以及高于 1000 的金额、分配审核人并更改状态。保存该规则，运行三个测试场景，并确认文档的实际结果。
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4" %}
 
-[通过字幕观看](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.html) · [打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.vtt) · [转录文本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.txt) · 4:24
+[通过字幕观看](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.html) · [打开视频](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4) · [字幕（WebVTT）](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.vtt) · [转录文本](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.txt) · 3:41
 
 <details>
 <summary>章节与转录文本</summary>
 
 | 章节 | 开始 |
 | --- | --- |
-| 此 Workflow 的作用 | [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=0.000) |
-| 命名 Workflow | [0:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=17.000) |
-| When：文档类型 | [0:29](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=29.583) |
-| And：发票编号 | [0:44](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=44.167) |
-| And：金额高于 1000 | [0:59](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=59.875) |
-| Then：分配审核人 | [1:17](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=77.458) |
-| Then：更改状态 | [1:33](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=93.625) |
-| 检查并保存 | [1:48](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=108.167) |
-| 检查已保存的规则 | [2:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=126.708) |
-| 准备测试场景 | [2:21](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=141.542) |
-| 运行正向测试 | [2:45](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=165.042) |
-| 测试边界值 | [3:07](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=187.083) |
-| 测试另一个发票编号 | [3:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=206.083) |
-| 检查文档结果 | [3:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=226.375) |
-| 启用已测试的规则 | [4:06](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/en.mp4#t=246.833) |
+| 此 Workflow 的作用 | [0:00](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=0.1) |
+| 命名 Workflow | [0:14](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=14.142) |
+| When：文档类型 | [0:25](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=25.517) |
+| And：发票编号 | [0:37](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=37.475) |
+| And：金额高于 1000 | [0:51](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=51.767) |
+| Then：分配审核人 | [1:04](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=64.767) |
+| Then：更改状态 | [1:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=78.809) |
+| 检查并保存 | [1:30](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=90.309) |
+| 检查已保存的规则 | [1:46](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=106.6) |
+| 准备测试场景 | [1:58](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=118.642) |
+| 运行正向测试 | [2:18](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=138.934) |
+| 测试边界值 | [2:36](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=156.642) |
+| 测试另一个发票编号 | [2:53](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=173.559) |
+| 检查文档结果 | [3:10](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=190.434) |
+| 启用已测试的规则 | [3:26](https://docbits-videos.fra1.cdn.digitaloceanspaces.com/settings-assistant/standard-workflow-admin/v2/zh.mp4#t=206.684) |
 
 **此 Workflow 的作用**
 
@@ -179,7 +153,7 @@ Test Card uses the settings on the screen, even before you save. It tests one ca
 
 打开 **Workflow Dashboard → Workflow List**，然后点击 **New Workflow** 创建新的 Standard Workflow，或点击现有的 Workflow 进行编辑。
 
-<figure><img src="../../../.gitbook/assets/prior-u033-en.png" alt="Workflow list and import actions."><figcaption><p>Workflow 列表和导入操作。</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/prior-u033-zh.png" alt="在工作流列表中搜索现有规则，或选择“新工作流程”。"><figcaption><p>在工作流列表中搜索现有规则，或选择“新工作流程”。</p></figcaption></figure>
 
 ## When / And / Then 模型
 
@@ -191,9 +165,11 @@ Test Card uses the settings on the screen, even before you save. It tests one ca
 
 ## 添加卡片
 
-在任意分组中点击 **Add Card** 打开卡片库。卡片按类别组织，便于你找到所需的构建块：
+点击 **Add Card** 打开卡片库。以下示例展示了三个分组的用法。
 
-<figure><img src="../../../.gitbook/assets/workflow_add_card_picker.png" alt="Add Card library grouped by category"><figcaption><p><strong>Add Card</strong> 库——条件卡片、比较卡片、操作卡片等，按类别分组。</p></figcaption></figure>
+* **When** — 先选择触发事件，例如文档状态发生变化。
+* **And** — 添加筛选条件，例如发票总金额大于 500。
+* **Then** — 选择符合条件后执行的操作，例如创建审核任务。
 
 使用 **Save Workflow** 保存，或使用 **Save Template** 将布局保存为可复用的模板。
 
@@ -214,3 +190,5 @@ Workflow 工具栏中的 **Templates** 按钮会打开 **Workflow Templates** �
 * 在 **Cards** 章节中查看每张卡片的作用。
 * 使用 **Workflow Pattern Guides** 将卡片组合成经过验证的解决方案。
 * 对于包含并行路径（Wait ALL / Wait ANY / OR）的分支流程，请使用 **Advanced Workflow** 构建器。
+
+**相关指南** · [我的工作流何时运行？](../workflow-execution-model.md) · [系统诊断工作流问题](../workflow-troubleshooting.md)

@@ -250,3 +250,5 @@
 
 本文档详细介绍了 `public.field` 表中各列的结构和用途，可帮助开发者理解该系统中的数据模型及其应用方式。
 ```
+
+**相关指南** · [文档提取数据](document-extracted-data.md) · [SQL 访问](README.md)

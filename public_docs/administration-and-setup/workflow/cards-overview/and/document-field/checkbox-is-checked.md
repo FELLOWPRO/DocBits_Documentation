@@ -60,3 +60,5 @@
 ## 结论：
 
 “复选框已选中”工作流卡片将文档上的复选框变为工作流条件。这样，工作流可以先等待某个手动步骤（例如审核完成），再执行后续操作。
+
+**相关指南** · [选择 Field is、Docfield is 或 Compare two Fields](../../../masterclass/field-conditions.md) · [理解并配置工作流卡片](../../../card-reference-standard.md)

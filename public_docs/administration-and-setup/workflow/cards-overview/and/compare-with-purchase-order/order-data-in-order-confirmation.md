@@ -53,3 +53,5 @@
 ## **结论**
 
 “\[单价/折扣/数量] in Order Confirmation”工作流卡为确保文档一致性提供了实用方案。它可以自动标记差异，并将相关文本写入指定字段，从而提升订单管理流程的效率并减少错误。
+
+**相关指南** · [明确容差参考侧与采购订单比较方向](../../../masterclass/tolerances-and-po.md) · [PO 匹配卡 - 完整指南](../../po-matching-complete-guide.md)

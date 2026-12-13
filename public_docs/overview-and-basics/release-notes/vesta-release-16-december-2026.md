@@ -56,7 +56,7 @@ Sélectionnez un motif d’intervention manuelle, une période et un type de doc
 
 ## Partenaires et conseil
 
-{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v2/fr.mp4" %}
+{% embed url="https://docbits-videos.fra1.cdn.digitaloceanspaces.com/release-notes/2026-12-16/partner/v3/fr.mp4" %}
 
 **Combien de temps pour vos clients ?** Posez une question à Company Brain pour retrouver la source dans le guide client importé. Le chat DocBits aide à vérifier les paramètres. MCP aide à comparer les champs cibles et à préparer les questions en suspens. Le client vérifie la réception dans l’ERP et valide les changements.
 
